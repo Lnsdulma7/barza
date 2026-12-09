@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { goalXp } from '../../engine/xp'
   // M1 · Statistiques (maquette validée le 2026-12-09). Les barres comptent les cartes révisées par jour,
   // comme l'objectif du jour (décision du 2026-12-09, en attendant l'XP de la phase 4).
   import { liveQuery } from 'dexie'
@@ -16,7 +17,8 @@
     const c = $ctx
     if (!c) return null
     const now = new Date()
-    const goal = c.profile.dailyGoal
+    // Les barres comptent des cartes : l'objectif en XP (v0.11) est ramené en cartes (10 XP ≈ 1 révision).
+    const goal = Math.round(goalXp(c.profile) / 10)
     const start = periodStart(period, now)
     const bars = reviewBars(c.log, period, goal, now)
     const max = Math.max(goal, ...bars.map((b) => b.count), 1)
@@ -48,7 +50,7 @@
     <div class="card block">
       <div class="row">
         <span class="label">{period === 'tout' ? 'Cartes révisées par semaine' : 'Cartes révisées par jour'}</span>
-        {#if period !== 'tout'}<span class="muted small12">objectif {view.goal}</span>{/if}
+        {#if period !== 'tout'}<span class="muted small12">objectif ≈ {view.goal}</span>{/if}
       </div>
       <div
         class="bars" class:dense={view.bars.length > 7}

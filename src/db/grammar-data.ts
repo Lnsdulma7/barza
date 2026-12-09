@@ -8,7 +8,9 @@ import {
 import { indexItems } from '../engine/packs'
 import type { Verdict } from '../engine/quiz'
 import { isSkillDue, newSkill, reviewSkill, skillId, type Skill } from '../engine/skills'
-import { makeScheduler } from '../engine/srs'
+import { makeScheduler, Rating } from '../engine/srs'
+import { startOfDay } from '../engine/queue'
+import { XP_BASE, XP_LESSON_BONUS_REASON } from '../engine/xp'
 import { db, DEFAULT_PROFILE, DEFAULT_SETTINGS, type BarzaDB } from './db'
 
 const RECENT_DAYS = 30
@@ -70,13 +72,19 @@ export async function recordGramAnswer(q: GramQuestion, verdict: Verdict, answer
  * au premier essai. La carte est créée à la première acquisition (≥ 80 %). Renvoie la carte notée, s'il y en a une.
  */
 export async function recordLessonResult(lessonId: string, rate: number, now = new Date(), base: BarzaDB = db): Promise<Skill | undefined> {
-  return base.transaction('rw', [base.skills, base.settings], async () => {
+  return base.transaction('rw', [base.skills, base.settings, base.xpLog], async () => {
     const id = skillId('lecon', lessonId)
     const prev = await base.skills.get(id)
     if (!shouldGradeLesson(!!prev, rate)) return undefined
     const settings = { ...DEFAULT_SETTINGS, ...(await base.settings.get('me')) }
-    const next = reviewSkill(prev ?? newSkill('lecon', lessonId, now), lessonGrade(rate), now, makeScheduler(settings.retention))
+    const grade = lessonGrade(rate)
+    const next = reviewSkill(prev ?? newSkill('lecon', lessonId, now), grade, now, makeScheduler(settings.retention))
     await base.skills.put(next)
+    // Barème X1 : rappel d'une leçon arrivée à échéance réussi = +15 XP (une fois par jour et par leçon).
+    if (prev && isSkillDue(prev, now) && grade === Rating.Good) {
+      const already = await base.xpLog.where('at').aboveOrEqual(startOfDay(now)).filter((e) => e.reason === XP_LESSON_BONUS_REASON && e.itemId === lessonId).count()
+      if (!already) await base.xpLog.add({ at: now, amount: XP_BASE.rappelLecon, reason: XP_LESSON_BONUS_REASON, itemId: lessonId })
+    }
     return next
   })
 }

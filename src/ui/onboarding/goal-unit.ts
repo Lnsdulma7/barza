@@ -1,6 +1,6 @@
-// Unité de l'objectif du jour affichée en O3. En v0.2, Léo a choisi « cartes révisées »
-// en attendant l'XP pondérée de la phase 4.
+// Unité de l'objectif du jour affichée en O3. v0.2 à v0.10 : cartes révisées ;
+// v0.11 (VALIDÉ par Léo) : XP du jour, toutes activités confondues.
 export const GOAL_UNIT = {
-  court: ' cartes',
-  explication: 'Compté en cartes révisées, jamais en minutes.',
+  court: ' XP',
+  explication: 'Compté en XP, jamais en minutes : révisions, quiz, grammaire et conjugaisons.',
 }

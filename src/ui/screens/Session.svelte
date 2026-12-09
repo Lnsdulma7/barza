@@ -5,23 +5,23 @@
   import type { CardItem } from '../../engine/packs'
   import { themeOf } from '../../engine/packs'
   import {
-    advanceSession, cardsReviewedToday, currentCardId, newStartedToday, startSession, todayQueue, type SessionState,
+    advanceSession, currentCardId, newStartedToday, startSession, todayQueue, type SessionState,
   } from '../../engine/queue'
   import { formatInterval, isNew, makeScheduler, previewDue, type Grade, type StoredCard } from '../../engine/srs'
-  import { db } from '../../db/db'
   import { loadReviewContext } from '../../db/review-data'
   import { recordReview } from '../../db/reviews'
   import Cigogne from '../Cigogne.svelte'
   import { go } from '../router.svelte'
   import { buzz, canSpeak, speakRo } from '../speech'
+  import Combo from '../xp/Combo.svelte'
+  import XpFin from '../xp/XpFin.svelte'
 
   let loading = $state(true)
   let cards = $state<Record<string, StoredCard>>({})
   let items = $state<Map<string, CardItem>>(new Map())
   let session = $state<SessionState>(startSession([]))
   let retention = $state(0.9)
-  let dailyGoal = $state(20)
-  let reviewedToday = $state(0)
+  const since = new Date()
   let flipped = $state(false)
   let busy = $state(false)
   let confirmExit = $state(false)
@@ -40,7 +40,6 @@
     cards = Object.fromEntries(list.map((c) => [c.id, c]))
     items = ctx.items
     retention = ctx.settings.retention
-    dailyGoal = ctx.profile.dailyGoal
     session = startSession(list.map((c) => c.id))
     loading = false
     shownAt = Date.now()
@@ -94,7 +93,6 @@
       const r = await recordReview($state.snapshot(before) as StoredCard, g, { now, retention, durationMs: Date.now() - shownAt })
       cards[r.card.id] = r.card
       session = advanceSession(session, r.card, g === Rating.Again, now)
-      reviewedToday = cardsReviewedToday(await db.reviewLog.where('reviewedAt').aboveOrEqual(startToday()).toArray(), now)
       if (g === Rating.Again) buzz(40)
       if (!before.leech && r.card.leech) showToast('Carte ajoutée aux points faibles')
       else if (r.unlocked) showToast('Bien ancré : la carte FR → RO est débloquée')
@@ -103,12 +101,6 @@
       busy = false
       shownAt = Date.now()
     }
-  }
-
-  function startToday() {
-    const d = new Date()
-    d.setHours(0, 0, 0, 0)
-    return d
   }
 
   let toastTimer: ReturnType<typeof setTimeout> | undefined
@@ -164,14 +156,7 @@
     <div class="frise" aria-hidden="true"></div>
 
     {#if session.total}
-      <div class="card goal">
-        <span class="muted small12">Objectif du jour</span>
-        <span class="bold">{Math.min(reviewedToday, dailyGoal)} / {dailyGoal} cartes</span>
-        <div class="meter" role="progressbar" aria-label="Objectif du jour" aria-valuemin="0" aria-valuemax={dailyGoal} aria-valuenow={Math.min(reviewedToday, dailyGoal)}>
-          <div style:width="{Math.min(1, reviewedToday / dailyGoal) * 100}%"></div>
-        </div>
-        {#if reviewedToday >= dailyGoal}<span class="muted small12">Objectif atteint aujourd'hui.</span>{/if}
-      </div>
+      <XpFin {since} />
 
       {#if failedWords.length}
         <div class="card errors">
@@ -203,6 +188,7 @@
       <span class="muted small12">
         {card.direction === 'ro-fr' ? 'RO → FR' : 'FR → RO'} · {item.level}{themeOf(item) ? ` · ${themeOf(item)}` : ''}
       </span>
+      <span class="combo"><Combo {since} /></span>
     </div>
 
     <div class="face" class:front={!flipped}>
@@ -304,6 +290,7 @@
   .meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   .badge { font-size: 11px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--ocre); border: 1px solid var(--line); border-radius: 6px; padding: 2px 6px; }
   .badge.weak { color: var(--accent); }
+  .combo { margin-left: auto; }
 
   .face { flex: 1; position: relative; overflow: hidden; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 24px 20px; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; margin-top: 6px; }
   .face.front { cursor: pointer; }
@@ -344,7 +331,5 @@
   .end-head { display: flex; align-items: center; gap: 14px; padding-top: 8px; }
   .end-title { display: flex; flex-direction: column; gap: 4px; }
   .end-title h1 { margin: 0; font-size: 26px; font-weight: 700; }
-  .goal, .errors { display: flex; flex-direction: column; gap: 6px; padding: 12px 14px; }
-  .meter { height: 8px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
-  .meter div { height: 100%; background: var(--accent); }
+  .errors { display: flex; flex-direction: column; gap: 6px; padding: 12px 14px; }
 </style>

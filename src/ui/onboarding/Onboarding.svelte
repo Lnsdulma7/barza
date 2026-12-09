@@ -15,6 +15,7 @@
   import { finishOnboarding, hasProgress, patchSettings, saveDailyGoal, savePlacement } from '../../db/onboarding'
   import { GOAL_CHOICES, initialGoal, RECOMMENDED_GOAL, type PlacementResult as Result } from '../../engine/placement'
   import { GOAL_UNIT } from './goal-unit'
+  import { goalXp } from '../../engine/xp'
 
   type Step = 'o1' | 'o2' | 'o3' | 'o4' | 'o5' | 'o6'
   const ORDER: Step[] = ['o1', 'o2', 'o3', 'o4', 'o5', 'o6']
@@ -44,10 +45,10 @@
   // ——— O3 : objectif ———
   let goal = $state(RECOMMENDED_GOAL)
   const GOALS: Record<number, [string, string]> = {
-    20: ['Tranquille', 'Quelques minutes, pour garder le fil'],
-    40: ['Régulier', 'Le bon rythme pour progresser vers B2'],
-    60: ['Soutenu', 'Pour les jours où tu as du temps'],
-    90: ['Intensif', 'Avant un voyage en Moldavie'],
+    200: ['Tranquille', '≈ 20 révisions, pour garder le fil'],
+    400: ['Régulier', '≈ 40 révisions, le bon rythme vers B2'],
+    600: ['Soutenu', '≈ 60 révisions, les jours où tu as du temps'],
+    900: ['Intensif', '≈ 90 révisions, avant un voyage en Moldavie'],
   }
 
   // ——— O6 : sauvegarde ———
@@ -57,7 +58,7 @@
 
   onMount(async () => {
     const [profile, progress] = await Promise.all([db.profile.get('me'), hasProgress()])
-    goal = initialGoal(profile?.dailyGoal, progress)
+    goal = initialGoal(profile ? goalXp(profile) : undefined, progress)
   })
 
   $effect(() => {

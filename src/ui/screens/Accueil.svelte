@@ -1,67 +1,177 @@
 <script lang="ts">
+  // A0 · Accueil (maquettes validées A0-xp, A0-atteint, A0-gel du lot 8) : objectif du jour en XP,
+  // série et gels (bleu givre), cigogne, « Session du jour ».
   import { liveQuery } from 'dexie'
-  import { cardsReviewedToday, newStartedToday, queueStats } from '../../engine/queue'
+  import { newStartedToday, queueStats } from '../../engine/queue'
   import { loadReviewContext } from '../../db/review-data'
+  import { countDueLessons } from '../../db/grammar-data'
+  import { dayKey, STREAK_MIN_XP } from '../../engine/xp'
   import Cigogne from '../Cigogne.svelte'
   import { go } from '../router.svelte'
+  import { GIVRE, xpLive } from '../xp/store'
 
   const ctx = liveQuery(() => loadReviewContext())
+  const lessons = liveQuery(() => countDueLessons())
+  const xp = xpLive()
 
-  let todayCount = $derived.by(() => {
+  let counts = $derived.by(() => {
     const c = $ctx
-    if (!c) return 0
+    if (!c) return { due: 0, fresh: 0 }
     const now = new Date()
     const s = queueStats(c.cards, now, { newPerDay: c.settings.newPerDay, newStartedToday: newStartedToday(c.todayLog, now), liveItems: c.liveItems })
-    return s.due + s.newToday
+    return { due: s.due, fresh: s.newToday }
   })
-  // Objectif du jour en v0.2 : cartes révisées (validé le 2026-12-09), l'XP prendra le relais en phase 4.
-  let goal = $derived($ctx?.profile.dailyGoal ?? 20)
-  let reviewed = $derived($ctx ? cardsReviewedToday($ctx.todayLog, new Date()) : 0)
-  let done = $derived(Math.min(reviewed, goal))
-  let dueCount = $derived(todayCount)
-  let profile = $derived($ctx?.profile)
+  let dueLessons = $derived($lessons ?? 0)
+  let today = $derived($xp?.today ?? 0)
+  let goal = $derived($xp?.goal ?? 400)
+  let reached = $derived(today >= goal)
+  let streak = $derived($xp?.streak)
+
+  // Bandeau « gel utilisé » / « nouvelle série » : une fois par jour, refermable.
+  const noticeKey = `barza.bandeau.${dayKey(new Date())}`
+  let noticeClosed = $state(localStorage.getItem(noticeKey) === '1')
+  let notice = $derived(!noticeClosed && streak && (streak.yesterday === 'gel' || streak.yesterday === 'perdue') ? streak.yesterday : null)
+  function closeNotice() {
+    localStorage.setItem(noticeKey, '1')
+    noticeClosed = true
+  }
+
+  const now = new Date()
+  const greet = now.getHours() < 12 ? 'Bună dimineața' : now.getHours() < 18 ? 'Bună ziua' : 'Bună seara'
+  const dateLabel = now.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }).replace(/^./, (c) => c.toUpperCase())
+
+  // Anneau (maquette : rayon 46, trait 12).
+  const R = 46
+  const C = 2 * Math.PI * R
+  let arc = $derived(Math.min(1, today / goal) * C)
+
+  let bubble = $derived(
+    reached ? ['Gata pe azi!', 'C’est bon pour aujourd’hui !']
+    : notice === 'perdue' ? ['Bine ai revenit!', 'Content de te revoir !']
+    : today > 0 ? ['Hai, încă puțin!', 'Allez, encore un peu !']
+    : ['Hai, începem!', 'Allez, on commence !'],
+  )
+  let sessionSub = $derived(
+    [
+      counts.due ? `${counts.due} à revoir` : '',
+      counts.fresh ? `${counts.fresh} nouveau${counts.fresh > 1 ? 'x' : ''} mot${counts.fresh > 1 ? 's' : ''}` : '',
+      dueLessons ? `${dueLessons} leçon${dueLessons > 1 ? 's' : ''} à revoir` : '',
+    ].filter(Boolean).join(' · '),
+  )
+  function startSession() {
+    if (counts.due + counts.fresh > 0) go('reviser', 'session')
+    else if (dueLessons) go('apprendre')
+    else go('reviser')
+  }
 </script>
 
-<section>
-  <div class="hero">
-    <div class="stage"><Cigogne humeur={(dueCount ?? 0) > 0 ? 'encourage' : 'endormie'} taille={120} /></div>
-    <div>
-      <h1>Bună, Léo !</h1>
-      <p class="muted">
-        {#if (dueCount ?? 0) > 0}
-          {dueCount} carte{dueCount > 1 ? 's' : ''} au programme aujourd'hui.
-        {:else}
-          Rien à revoir pour l'instant.
-        {/if}
-      </p>
+<section class="home">
+  <div class="head">
+    <div class="hello">
+      <span class="muted s13">{dateLabel}</span>
+      <h1 lang="ro">{greet}, Léo</h1>
     </div>
+    {#if streak}
+      <div class="pills">
+        <div class="pill" class:hi={streak.todayValidated} aria-label="Série de {streak.streak} jour{streak.streak > 1 ? 's' : ''}">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)" aria-hidden="true"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4-1-6 1-9z"/></svg>{streak.streak}
+        </div>
+        <div class="pill" aria-label="{streak.freezes} gel{streak.freezes > 1 ? 's' : ''} de série">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke={GIVRE} stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M3 7l18 10M21 7L3 17"/></svg>{streak.freezes}
+        </div>
+      </div>
+    {/if}
   </div>
-
   <div class="frise" aria-hidden="true"></div>
 
-  <div class="card goal">
-    <div class="goal-head">
-      <h2>Objectif du jour</h2>
-      <span class="muted">{done} / {goal} cartes</span>
+  {#if notice && streak}
+    <div class="notice" class:gel={notice === 'gel'} role="status">
+      {#if notice === 'gel'}
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke={GIVRE} stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M3 7l18 10M21 7L3 17"/></svg>
+        <span class="n-txt"><span class="n-t">Un gel a protégé ta série</span>
+          <span class="muted s13">Tu n’as pas pratiqué hier : un gel s’est utilisé tout seul. Ta série de {streak.streak} jour{streak.streak > 1 ? 's' : ''} continue. Il t’en reste {streak.freezes}.</span></span>
+      {:else}
+        <span class="n-txt"><span class="n-t">Nouvelle série, c’est reparti</span>
+          <span class="muted s13">Ton record reste à {streak.record} jour{streak.record > 1 ? 's' : ''}. La série se valide dès {STREAK_MIN_XP} XP, et un gel se gagne au 7e jour.</span></span>
+      {/if}
+      <button class="n-close" aria-label="Fermer" onclick={closeNotice}>×</button>
     </div>
-    <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax={goal} aria-valuenow={done}>
-      <div style:width="{(done / goal) * 100}%"></div>
+  {/if}
+
+  <div class="goal">
+    <div class="ring">
+      <svg width="112" height="112" viewBox="0 0 112 112" role="img" aria-label="Objectif du jour : {today} XP sur {goal}">
+        <circle cx="56" cy="56" r={R} fill="none" stroke="var(--surface-2)" stroke-width="12" />
+        {#if today > 0}
+          <circle cx="56" cy="56" r={R} fill="none" stroke={reached ? 'var(--ocre)' : 'var(--accent)'} stroke-width="12" stroke-linecap="round" stroke-dasharray="{arc} {C}" transform="rotate(-90 56 56)" class="arc" />
+        {/if}
+      </svg>
+      <div class="ring-n"><span class="num">{today}</span><span class="muted s12">sur {goal} XP</span></div>
     </div>
-    <p class="muted small">Série : {profile?.streakDays ?? 0} jour(s)</p>
+    <div class="goal-txt">
+      <span class="label">Objectif du jour</span>
+      {#if reached}
+        <span class="g-big">Objectif atteint</span>
+        <span class="muted s13">Ce que tu fais en plus compte quand même, sans pression.</span>
+      {:else}
+        <span class="g-big">Encore {goal - today} XP</span>
+        <span class="muted s13">
+          Environ {Math.ceil((goal - today) / 10)} révisions.
+          {#if streak?.todayValidated}Ta série est déjà validée pour aujourd’hui.{:else}La série se valide dès {STREAK_MIN_XP} XP.{/if}
+        </span>
+      {/if}
+    </div>
   </div>
 
-  <button class="btn block" onclick={() => go('reviser')}>Réviser</button>
+  <div class="stage">
+    <Cigogne humeur={reached ? 'endormie' : 'encourage'} taille={notice ? 110 : 140} />
+    <div class="bubble"><span lang="ro" class="b-ro">{bubble[0]}</span><span class="muted s13">{bubble[1]}</span></div>
+  </div>
 
+  {#if reached}
+    <button class="more" onclick={startSession}>
+      <span class="m-txt"><span class="m-t">Continuer quand même</span><span class="muted s13">{sessionSub || 'Leçons et conjugaisons ouvertes'}</span></span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+  {:else}
+    <button class="today" onclick={startSession}>
+      <span class="t-t">Session du jour</span>
+      <span class="t-s">{sessionSub || 'Rien à revoir : quiz, leçons et conjugaisons t’attendent'}</span>
+    </button>
+  {/if}
 </section>
 
 <style>
-  section { display: grid; gap: 16px; }
-  .hero { display: flex; align-items: center; gap: 12px; padding-top: 8px; }
-  .stage { flex: none; display: grid; place-items: center; width: 150px; aspect-ratio: 1; border-radius: 16px; background: #3b2418; }
-  .hero h1 { margin-bottom: .2em; }
-  .goal-head { display: flex; justify-content: space-between; align-items: baseline; }
-  .goal h2 { margin: 0; font-size: 1.1rem; }
-  .bar { height: 12px; border-radius: 6px; background: var(--surface-2); overflow: hidden; margin: 10px 0 8px; }
-  .bar div { height: 100%; background: var(--ocre); transition: width .4s ease; }
-  .small { font-size: .875rem; margin: 0; }
+  .home { display: flex; flex-direction: column; gap: 14px; min-height: calc(100dvh - var(--tabbar-h) - 48px - env(safe-area-inset-top)); }
+  .head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 4px; }
+  .hello { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .hello h1 { margin: 0; font-size: 24px; font-weight: 700; }
+  .pills { display: flex; gap: 8px; flex: none; }
+  .pill { display: flex; align-items: center; gap: 4px; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 10px; font-weight: 700; font-size: 14px; }
+  .pill.hi { border-color: var(--ocre); }
+  .s12 { font-size: 12px; }
+  .s13 { font-size: 13px; line-height: 1.4; }
+  .notice { display: flex; gap: 12px; align-items: flex-start; background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--ocre); border-radius: var(--radius-s); padding: 12px 14px; }
+  .notice.gel { border-left-color: #8fcbea; background: #1d2328; }
+  .notice svg { flex: none; margin-top: 2px; }
+  .n-txt { display: flex; flex-direction: column; gap: 4px; }
+  .n-t { font-size: 15px; font-weight: 700; }
+  .n-close { margin-left: auto; width: 36px; height: 36px; flex: none; background: none; border: 0; color: var(--text-2); font-size: 20px; cursor: pointer; }
+  .goal { display: flex; gap: 16px; align-items: center; }
+  .ring { position: relative; width: 112px; height: 112px; flex: none; }
+  .arc { transition: stroke-dasharray .6s ease; }
+  .ring-n { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  .num { font-family: var(--font-title); font-size: 26px; font-weight: 700; line-height: 1; }
+  .goal-txt { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .g-big { font-size: 16px; font-weight: 600; line-height: 1.3; }
+  .stage { flex: 1; display: flex; align-items: flex-end; gap: 12px; min-height: 150px; }
+  .bubble { background: var(--surface-2); border-radius: var(--radius-s); padding: 12px 14px; margin-bottom: 60px; display: flex; flex-direction: column; gap: 4px; }
+  .b-ro { font-size: 16px; font-weight: 700; }
+  .today { display: flex; flex-direction: column; gap: 4px; text-align: left; background: var(--accent-btn); color: #fff; border: 0; border-radius: var(--radius); padding: 18px 20px; box-shadow: 0 4px 0 rgba(0,0,0,.35); cursor: pointer; }
+  .t-t { font-family: var(--font-title); font-size: 22px; font-weight: 700; }
+  .t-s { font-size: 14px; font-weight: 600; opacity: .85; }
+  .more { display: flex; align-items: center; gap: 12px; text-align: left; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-s); padding: 14px; min-height: 44px; color: var(--text); cursor: pointer; }
+  .m-txt { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+  .m-t { font-size: 15px; font-weight: 600; }
 </style>

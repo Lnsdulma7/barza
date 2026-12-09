@@ -1,0 +1,71 @@
+<script lang="ts">
+  // S3 · Fin de session, partie XP (maquette validée, lot 8) : XP détaillée, objectif du jour, série.
+  // Commune aux révisions, quiz, leçons et conjugaisons. `since` : début de la session.
+  import { summarizeSession } from '../../engine/xp'
+  import Bareme from './Bareme.svelte'
+  import { CATEGORY_LABEL, xpLive } from './store'
+
+  let { since }: { since: Date } = $props()
+  const xp = xpLive()
+  let showBareme = $state(false)
+  let sum = $derived($xp ? summarizeSession($xp.todayAwards, since) : undefined)
+  let bonus = $derived(($xp?.todayBonuses ?? []).filter((b) => b.at.getTime() >= since.getTime()).reduce((n, b) => n + b.amount, 0))
+  let pct = $derived($xp ? Math.min(1, $xp.today / $xp.goal) : 0)
+</script>
+
+{#if $xp && sum}
+  <div class="card xp">
+    <span class="label">XP gagnée</span>
+    {#each sum.lines as l}
+      <div class="line"><span class="muted">{CATEGORY_LABEL[l.category]} ({l.count})</span><span class="v">+{l.xp}</span></div>
+    {/each}
+    {#if bonus}<div class="line"><span class="muted">Rappel de leçon réussi</span><span class="v">+{bonus}</span></div>{/if}
+    {#if sum.comboXp}<div class="line"><span class="muted">Bonus de combo</span><span class="v">+{sum.comboXp}</span></div>{/if}
+    {#if sum.reduced.count}
+      <div class="line"><span class="muted">Déjà travaillés aujourd’hui ou maîtrisés ({sum.reduced.count})<span class="sub">comptent moins</span></span><span class="v dim">+{sum.reduced.xp}</span></div>
+    {/if}
+    {#if sum.errors}
+      <div class="line"><span class="muted">Erreurs ({sum.errors})<span class="sub">jamais de malus</span></span><span class="v dim">0</span></div>
+    {/if}
+    <div class="sep"></div>
+    <div class="total"><span class="bold">Total</span><span class="big">+{sum.total + bonus} XP</span></div>
+  </div>
+
+  <div class="tiles">
+    <div class="card tile">
+      <span class="muted s12">Objectif du jour</span>
+      <span class="bold">{$xp.today} / {$xp.goal} XP</span>
+      <div class="meter" role="progressbar" aria-label="Objectif du jour" aria-valuemin="0" aria-valuemax={$xp.goal} aria-valuenow={Math.min($xp.today, $xp.goal)}><div style:width="{pct * 100}%"></div></div>
+    </div>
+    <div class="card tile">
+      <span class="muted s12">Série</span>
+      <span class="bold streak">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)" aria-hidden="true"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4-1-6 1-9z"/></svg>
+        {$xp.streak.streak} jour{$xp.streak.streak > 1 ? 's' : ''}
+      </span>
+      <span class="muted s12">{$xp.streak.todayValidated ? 'validée aujourd’hui' : `encore ${Math.max(0, 100 - $xp.today)} XP pour la valider`}</span>
+    </div>
+  </div>
+  <button class="link" onclick={() => (showBareme = true)}>Comment l’XP est calculée →</button>
+  {#if showBareme}<Bareme onclose={() => (showBareme = false)} />{/if}
+{/if}
+
+<style>
+  .xp { padding: 12px 14px; display: flex; flex-direction: column; }
+  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); margin-bottom: 2px; }
+  .line { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; font-size: 14px; padding: 4px 0; }
+  .sub { display: block; font-size: 12px; }
+  .v { font-weight: 600; white-space: nowrap; }
+  .v.dim { color: var(--text-2); }
+  .sep { height: 1px; background: var(--line); margin: 6px 0; }
+  .total { display: flex; justify-content: space-between; align-items: baseline; }
+  .big { font-family: var(--font-title); font-size: 26px; font-weight: 700; color: var(--ocre); }
+  .bold { font-weight: 700; }
+  .s12 { font-size: 12px; }
+  .tiles { display: flex; gap: 10px; }
+  .tile { flex: 1; padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .streak { display: flex; align-items: center; gap: 4px; }
+  .meter { height: 8px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
+  .meter div { height: 100%; background: var(--accent); }
+  .link { align-self: flex-start; min-height: 44px; background: none; border: 0; padding: 0; color: var(--ocre); font-size: 14px; font-weight: 600; cursor: pointer; }
+</style>

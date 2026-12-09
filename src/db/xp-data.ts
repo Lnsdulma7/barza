@@ -1,0 +1,116 @@
+// XP côté base locale : événements tirés de l'historique, jours figés dans `xpLog`, objectif et série.
+// Voir engine/xp.ts pour le barème. Ne modifie jamais les cartes, les compétences ni l'historique.
+import type { Pack } from '../engine/content-types'
+import { startOfDay } from '../engine/queue'
+import { isMastered, skillId } from '../engine/skills'
+import { SKILL_MASTERED_DAYS } from '../engine/skills'
+import {
+  attemptEvent, computeStreak, conjTenseOf, dayKey, goalXp, groupByDay, reviewEvent, scoreDay, totalXp,
+  XP_RULES_VERSION, type StreakState, type XpAward, type XpEvent,
+} from '../engine/xp'
+import { State } from '../engine/srs'
+import { db, DEFAULT_PROFILE, type BarzaDB, type XpEntry } from './db'
+
+/** Niveau CECR de chaque élément des packs (mots, phrases, exercices, leçons, verbes). */
+export function levelIndex(packs: Pack[]): Map<string, string> {
+  const m = new Map<string, string>()
+  for (const p of packs) for (const it of p.items as { id: string; level?: string }[]) if (it.level) m.set(it.id, it.level)
+  return m
+}
+
+// Les packs pèsent lourd : l'index des niveaux n'est recalculé que si la liste des packs change.
+const levelCache = new WeakMap<BarzaDB, { sig: string; levels: Map<string, string> }>()
+async function cachedLevels(base: BarzaDB): Promise<Map<string, string>> {
+  const sig = (await base.packs.toCollection().primaryKeys()).join('|') + '#' + (await base.packs.count())
+  const hit = levelCache.get(base)
+  if (hit && hit.sig === sig) return hit.levels
+  const levels = levelIndex((await base.packs.toArray()).map((p) => p.data))
+  levelCache.set(base, { sig, levels })
+  return levels
+}
+
+/** Tous les événements d'XP de l'historique, à partir de `since` (inclus) s'il est donné. */
+export async function collectEvents(base: BarzaDB = db, since?: Date): Promise<XpEvent[]> {
+  const [log, attempts, levels, cards, skills] = await Promise.all([
+    base.reviewLog.orderBy('reviewedAt').toArray(),
+    since ? base.attempts.where('at').aboveOrEqual(since).toArray() : base.attempts.toArray(),
+    cachedLevels(base),
+    base.cards.toArray(),
+    base.skills.where('kind').equals('conj').toArray(),
+  ])
+  // « Maîtrisé » = même seuil que Mes cartes (stabilité ≥ 21 jours), état actuel.
+  const masteredItems = new Set(cards.filter((c) => c.direction === 'ro-fr' && c.state === State.Review && c.stability >= SKILL_MASTERED_DAYS).map((c) => c.itemId))
+  const masteredConj = new Set(skills.filter((s) => isMastered(s)).map((s) => s.id))
+  const out: XpEvent[] = []
+  const prev = new Map<string, Date>()
+  const from = since?.getTime() ?? -Infinity
+  for (const l of log) {
+    if (l.reviewedAt.getTime() >= from) {
+      const itemId = l.cardId.slice(0, l.cardId.lastIndexOf('#'))
+      out.push(reviewEvent(l, prev.get(l.cardId), levels.get(itemId)))
+    }
+    prev.set(l.cardId, l.reviewedAt)
+  }
+  for (const a of attempts) {
+    const tense = conjTenseOf(a.exercise)
+    const mastered = tense ? masteredConj.has(skillId('conj', a.itemId, tense)) && !a.exercise.startsWith('conj-tableau:') : a.exercise.startsWith('qcm') || ['taper', 'trous', 'ordre'].includes(a.exercise) ? masteredItems.has(a.itemId) : false
+    const e = attemptEvent(a, levels.get(a.itemId), mastered)
+    if (e) out.push(e)
+  }
+  return out
+}
+
+/**
+ * Fige le total des journées terminées qui ne le sont pas encore (première ouverture de la v0.11 :
+ * tout l'historique). Idempotent. Renvoie le nombre de jours figés.
+ */
+export async function freezePastDays(now = new Date(), base: BarzaDB = db): Promise<number> {
+  const today = dayKey(now)
+  const log = await base.xpLog.toArray()
+  const frozen = new Set(log.filter((e) => e.reason === 'jour').map((e) => e.day))
+  const bonus = new Map<string, number>()
+  for (const e of log) if (e.reason.startsWith('bonus:')) bonus.set(dayKey(e.at), (bonus.get(dayKey(e.at)) ?? 0) + e.amount)
+  const byDay = groupByDay(await collectEvents(base))
+  const keys = new Set([...byDay.keys(), ...bonus.keys()])
+  const rows = [...keys].sort()
+    .filter((k) => k < today && !frozen.has(k))
+    .map((k) => {
+      const [y, m, d] = k.split('-').map(Number)
+      return { at: new Date(y, m - 1, d), amount: totalXp(scoreDay(byDay.get(k) ?? [])) + (bonus.get(k) ?? 0), reason: 'jour', day: k, rules: XP_RULES_VERSION }
+    })
+  if (rows.length) await base.xpLog.bulkAdd(rows)
+  return rows.length
+}
+
+export interface XpContext {
+  total: number
+  today: number
+  goal: number
+  todayAwards: XpAward[]
+  /** Bonus du jour (rappels de leçon), hors réponses. */
+  todayBonuses: XpEntry[]
+  streak: StreakState
+}
+
+/** Tout ce qu'affichent l'accueil, la fin de session et le profil. */
+export async function loadXpContext(now = new Date(), base: BarzaDB = db): Promise<XpContext> {
+  const start = startOfDay(now)
+  const [entries, todayEvents, profile] = await Promise.all([
+    base.xpLog.toArray(),
+    collectEvents(base, start),
+    base.profile.get('me'),
+  ])
+  const todayAwards = scoreDay(todayEvents.filter((e) => e.at.getTime() >= start.getTime()))
+  const todayBonuses = entries.filter((e) => e.reason.startsWith('bonus:') && e.at.getTime() >= start.getTime())
+  const today = totalXp(todayAwards) + todayBonuses.reduce((n, e) => n + e.amount, 0)
+  const days = new Map<string, number>()
+  let total = today
+  for (const e of entries) {
+    if (e.reason !== 'jour' || !e.day || e.day >= dayKey(now)) continue
+    if (days.has(e.day)) continue
+    days.set(e.day, e.amount)
+    total += e.amount
+  }
+  days.set(dayKey(now), today)
+  return { total, today, goal: goalXp({ ...DEFAULT_PROFILE, ...profile }), todayAwards, todayBonuses, streak: computeStreak(days, now) }
+}

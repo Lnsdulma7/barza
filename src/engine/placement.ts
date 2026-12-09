@@ -153,9 +153,9 @@ export function checkPlacementTest(test: PlacementTest): string[] {
 
 export const ONBOARDING_VERSION = 1
 
-/** Objectifs du jour proposés en O3 (validés sur maquette ; 40 conseillé). */
-export const GOAL_CHOICES = [20, 40, 60, 90] as const
-export const RECOMMENDED_GOAL = 40
+/** Objectifs du jour proposés en O3, en XP depuis la v0.11 (anciennement 20/40/60/90 cartes ; 1 carte = 10 XP). */
+export const GOAL_CHOICES = [200, 400, 600, 900] as const
+export const RECOMMENDED_GOAL = 400
 
 /**
  * Le parcours s'affiche tant qu'il n'a pas été terminé ou passé (version courante).
@@ -172,7 +172,7 @@ export function shouldShowOnboarding(
   return true
 }
 
-/** Objectif présélectionné en O3 : l'objectif actuel s'il a été choisi, sinon le conseillé. */
+/** Objectif présélectionné en O3 (en XP) : l'objectif actuel s'il a été choisi, sinon le conseillé. */
 export function initialGoal(current: number | undefined, hasProgress: boolean): number {
   if (hasProgress && current && (GOAL_CHOICES as readonly number[]).includes(current)) return current
   return RECOMMENDED_GOAL
