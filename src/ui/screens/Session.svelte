@@ -12,7 +12,8 @@
   import { recordReview } from '../../db/reviews'
   import Cigogne from '../Cigogne.svelte'
   import { go } from '../router.svelte'
-  import { buzz, canSpeak, speakRo } from '../speech'
+  import { canSpeak, speakRo } from '../speech'
+  import { answerFeedback } from '../sfx'
   import Combo from '../xp/Combo.svelte'
   import XpFin from '../xp/XpFin.svelte'
 
@@ -93,7 +94,7 @@
       const r = await recordReview($state.snapshot(before) as StoredCard, g, { now, retention, durationMs: Date.now() - shownAt })
       cards[r.card.id] = r.card
       session = advanceSession(session, r.card, g === Rating.Again, now)
-      if (g === Rating.Again) buzz(40)
+      answerFeedback(g === Rating.Again ? 'faux' : 'juste')
       if (!before.leech && r.card.leech) showToast('Carte ajoutée aux points faibles')
       else if (r.unlocked) showToast('Bien ancré : la carte FR → RO est débloquée')
     } finally {

@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.11.1 — 2026-12-09
+
+Habillage sonore et vibrations, petit lot à part avant la v0.12.
+
+- Sons générés en code sur le téléphone (Web Audio) : aucun fichier audio, aucune banque de sons, aucun appel réseau, environ 3 Ko. Créations originales, écoutées et choisies sur la page d'écoute (timbre « Bois », petit marimba doux).
+- Événements sonorisés : bonne réponse, mauvaise réponse (deux notes graves et douces, jamais de buzzer), presque juste (diacritiques), palier de combo, objectif du jour atteint, gel utilisé (au moment où l'on referme le bandeau de l'accueil, car le navigateur bloque le son à l'ouverture de l'app). Prêts pour plus tard : nouvelle étape, boss vaincu, boss raté, coffre (`feedback('etape')`, etc.).
+- Partout pareil : révisions, quiz, leçons de grammaire, conjugaisons (tableau, sprint, roulette, choix du temps, boss).
+- Vibrations : rien sur une bonne réponse, 40 ms sur une erreur, motifs courts pour presque juste, combo, objectif et gel.
+- Réglages Sons et Vibrations du Profil désormais branchés : activer Sons joue un petit son d'essai, activer Vibrations une courte vibration. Les sons suivent le volume multimédia d'Android (une app web ne peut pas lire le mode silencieux).
+- Un palier (combo, objectif) attend la fin du son de réponse, et la voix roumaine attend la fin du son en cours : rien ne se recouvre.
+- 8 nouveaux tests (motifs courts, erreur grave et douce, vibrations bornées, interrupteurs respectés, appareil sans Web Audio) : 276 au total.
+
 ## 0.11.0 — 2026-12-09
 
 Gamification, 1re étape (phase 4), d'après les maquettes validées du lot 8 (A0, S1, S3, X1, M6). Le voyage et les rangs (v0.12), les boss de module et coffres (v0.13), puis succès, garde-robe et fantôme (v0.14) suivent.

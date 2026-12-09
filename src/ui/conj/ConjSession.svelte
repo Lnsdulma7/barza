@@ -14,7 +14,8 @@
   import Combo from '../xp/Combo.svelte'
   import XpFin from '../xp/XpFin.svelte'
   import { go } from '../router.svelte'
-  import { buzz, canSpeak, speakRo } from '../speech'
+  import { canSpeak, speakRo } from '../speech'
+  import { answerFeedback } from '../sfx'
   import { conjSession, type ConjSessionConfig } from './state.svelte'
   import './conj.css'
 
@@ -152,7 +153,7 @@
     cells.forEach((c, i) => {
       if (cellVerdicts![i] === 'faux') misses = [...misses, { wrong: typedCells[i], right: c.expected, what: `${current!.inf} · ${TENSE_BY_ID[currentTense!].au} · ${c.person}` }]
     })
-    if (cellVerdicts.some((v) => v === 'faux')) buzz(40)
+    answerFeedback(cellVerdicts.some((v) => v === 'faux') ? 'faux' : cellVerdicts.some((v) => v === 'presque') ? 'presque' : 'juste')
     await recordTable(current.id, currentTense, $state.snapshot(cells) as Slot[], $state.snapshot(typedCells) as string[], $state.snapshot(cellVerdicts) as Verdict[])
   }
 
@@ -185,10 +186,8 @@
     if (v !== 'faux') correct += 1
     combo = v === 'juste' ? combo + 1 : v === 'presque' ? combo : 0
     bestCombo = Math.max(bestCombo, combo)
-    if (v === 'faux') {
-      misses = [...misses, { wrong: typed, right: prompt.expected, what }]
-      buzz(40)
-    }
+    answerFeedback(v)
+    if (v === 'faux') misses = [...misses, { wrong: typed, right: prompt.expected, what }]
     const p = $state.snapshot(prompt) as FormPrompt
     recordForm(p, mode, v, typed)
     if (mode === 'sprint') {
@@ -252,10 +251,8 @@
     if (v === 'juste') correct += 1
     combo = v === 'juste' ? combo + 1 : 0
     bestCombo = Math.max(bestCombo, combo)
-    if (v === 'faux') {
-      misses = [...misses, { wrong: q.options[picked], right: q.options[q.answerIndex], what: q.before + '…' }]
-      buzz(40)
-    }
+    answerFeedback(v)
+    if (v === 'faux') misses = [...misses, { wrong: q.options[picked], right: q.options[q.answerIndex], what: q.before + '…' }]
     if (q.verbId && q.tense) recordForm({ verbId: q.verbId, tense: q.tense, expected: q.accepted[0] }, 'choix', v, q.options[picked])
   }
 
