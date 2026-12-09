@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import pack from '../content/packs/core.b1.grammaire-1.json'
 import type { ExerciseItem, LessonItem, Pack } from '../src/engine/content-types'
 import {
-  answerGram, gradeGram, indexGrammar, latestByExercise, lessonProgress, lessonQuestions, markdownTables,
+  answerGram, gradeGram, indexGrammar, lessonGrade, recallQuestions, RECALL_SIZE, shouldGradeLesson, latestByExercise, lessonProgress, lessonQuestions, markdownTables,
   recentMisses, recommendLesson, startGramSession, themesWithLessons, toQuestion, type AttemptLike, type LessonProgress,
 } from '../src/engine/grammar'
 import { renderMarkdown } from '../src/engine/markdown'
@@ -170,5 +170,26 @@ describe('contrôle des exercices (check:content)', async () => {
   })
   it('accepte un exercice bien formé', () => {
     expect(checkExercise({ ...base, kind: 'cloze', prompt: 'O {{a}} b', options: ['al', 'a'], accept: { '1': ['a'] } })).toEqual([])
+  })
+})
+
+describe('rappel espacé des leçons (une carte FSRS par leçon)', () => {
+  it('note : ≥ 80 % Good, ≥ 50 % Hard, sinon Again (rappel de 3 : 3/3, 2/3, 1/3)', async () => {
+    const { Rating } = await import('../src/engine/skills')
+    expect(lessonGrade(1)).toBe(Rating.Good)
+    expect(lessonGrade(7 / 8)).toBe(Rating.Good)
+    expect(lessonGrade(2 / 3)).toBe(Rating.Hard)
+    expect(lessonGrade(1 / 3)).toBe(Rating.Again)
+  })
+  it('la carte naît à la première acquisition, puis chaque série la note', () => {
+    expect(shouldGradeLesson(false, 0.5)).toBe(false)
+    expect(shouldGradeLesson(false, 0.8)).toBe(true)
+    expect(shouldGradeLesson(true, 0.2)).toBe(true)
+  })
+  it('un rappel = 3 exercices de la leçon', () => {
+    const lesson = idx.lessons[0]
+    const qs = recallQuestions(lesson, idx, seededRng(5))
+    expect(qs).toHaveLength(RECALL_SIZE)
+    for (const q of qs) expect(lesson.exercises).toContain(q.exerciseId)
   })
 })

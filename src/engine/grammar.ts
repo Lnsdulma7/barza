@@ -1,9 +1,11 @@
 // Grammaire (L0, G1-G4) : leçons, exercices rédigés, état des leçons, leçon conseillée.
 // Logique pure, sans base de données, testée dans tests/grammar.test.ts.
 // Décisions (2026-12-09) : maquettes Lot 6 validées ; une leçon est « acquise » à 80 % de ses exercices
-// réussis à la dernière tentative ; l'accès aux leçons est libre, avec une leçon conseillée.
+// réussis à la dernière tentative ; l'accès aux leçons est libre, avec une leçon conseillée ;
+// une carte FSRS par leçon acquise (table `skills`, kind « lecon »), rappelée par 3 exercices.
 import type { ExerciseItem, LessonItem, Pack } from './content-types'
 import { gradeText, normalize, sentenceTiles, shuffle, type Rng, type Verdict } from './quiz'
+import { Rating } from './skills'
 
 /** Thèmes de grammaire, dans l'ordre d'affichage. La clé est le 2e segment de l'ID (`gram.<thème>.<slug>`). */
 export const GRAM_THEMES: { id: string; title: string; summary: string; topics: string }[] = [
@@ -338,4 +340,32 @@ export function markdownTables(md: string): string[] {
 /** Durée estimée d'une leçon, en minutes (lecture + ~40 s par exercice). */
 export function lessonMinutes(lesson: LessonItem): number {
   return Math.max(3, Math.round(2 + (lesson.exercises.length * 40) / 60))
+}
+
+// ————— Rappel espacé des leçons (validé par Léo le 2026-12-09 : une carte FSRS par leçon) —————
+
+/** Nombre d'exercices d'un rappel de leçon (« À revoir »). */
+export const RECALL_SIZE = 3
+
+/**
+ * Note FSRS d'une série d'exercices d'après la réussite au premier essai :
+ * ≥ 80 % → Good, ≥ 50 % → Hard, sinon Again (rappel de 3 : 3/3 Good, 2/3 Hard, 0-1/3 Again).
+ */
+export function lessonGrade(rate: number): Rating.Good | Rating.Hard | Rating.Again {
+  if (rate >= MASTERY_RATIO) return Rating.Good
+  if (rate >= 0.5) return Rating.Hard
+  return Rating.Again
+}
+
+/**
+ * Faut-il noter la carte de la leçon à la fin d'une série ? La carte est créée à la première
+ * acquisition (≥ 80 %) ; ensuite, chaque série complète ou chaque rappel la note.
+ */
+export function shouldGradeLesson(hasSkill: boolean, rate: number): boolean {
+  return hasSkill || rate >= MASTERY_RATIO
+}
+
+/** Les questions d'un rappel : RECALL_SIZE exercices de la leçon tirés au hasard. */
+export function recallQuestions(lesson: LessonItem, idx: GrammarIndex, rng: Rng): GramQuestion[] {
+  return lessonQuestions(lesson, idx, rng).slice(0, RECALL_SIZE)
 }

@@ -2,18 +2,21 @@
   // G3 · Exercices de leçon (maquettes validées le 2026-12-09) : moteur de session commun (S1),
   // correction (S2) avec renvoi à la règle, sortie (S6) et fin de session (S3).
   import { onMount, tick } from 'svelte'
-  import { loadGrammarContext, recordGramAnswer } from '../../db/grammar-data'
+  import { loadGrammarContext, recordGramAnswer, recordLessonResult } from '../../db/grammar-data'
   import {
-    answerGram, givenText, gradeGram, isGramRetry, lessonQuestions, MASTERY_RATIO, startGramSession, themeOfLesson,
+    answerGram, givenText, gradeGram, isGramRetry, lessonQuestions, MASTERY_RATIO, recallQuestions, startGramSession, themeOfLesson,
     type GramQuestion, type GramSession,
   } from '../../engine/grammar'
+  import type { Skill } from '../../engine/skills'
   import type { LessonItem } from '../../engine/content-types'
   import { seededRng, type Verdict } from '../../engine/quiz'
   import Cigogne from '../Cigogne.svelte'
   import { go } from '../router.svelte'
   import { buzz, canSpeak, speakRo } from '../speech'
 
-  let { lessonId }: { lessonId: string } = $props()
+  /** `rappel` : 3 exercices tirés au hasard, pour la carte de révision de la leçon (« À revoir »). */
+  let { lessonId, mode = 'lecon' }: { lessonId: string; mode?: 'lecon' | 'rappel' } = $props()
+  let recall = $derived(mode === 'rappel')
 
   const LETTERS = ['ă', 'â', 'î', 'ș', 'ț']
 
@@ -34,7 +37,10 @@
     loading = true
     const c = await loadGrammarContext()
     lesson = c.idx.lessonById.get(lessonId)
-    s = startGramSession(lesson ? lessonQuestions(lesson, c.idx, seededRng(Date.now())) : [])
+    const rng = seededRng(Date.now())
+    s = startGramSession(lesson ? (recall ? recallQuestions(lesson, c.idx, rng) : lessonQuestions(lesson, c.idx, rng)) : [])
+    graded = false
+    skill = undefined
     reset()
     loading = false
   }
@@ -42,6 +48,18 @@
 
   let q = $derived<GramQuestion | undefined>(s.queue[0])
   let finished = $derived(!loading && !q)
+
+  // Fin de série : la carte de rappel de la leçon est notée une seule fois.
+  let graded = false
+  let skill = $state<Skill | undefined>(undefined)
+  $effect(() => {
+    if (finished && s.total > 0 && !graded) {
+      graded = true
+      recordLessonResult(lessonId, s.firstTry / s.total).then((sk) => (skill = sk))
+    }
+  })
+  const dateFr = (d: Date) =>
+    d.toDateString() === new Date().toDateString() ? 'plus tard aujourd’hui' : `le ${d.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' })}`
   let isText = $derived(!!q && !q.choices && !q.tokens)
   let ready = $derived.by(() => {
     if (!q) return false
@@ -128,7 +146,7 @@
       <Cigogne humeur={rate >= MASTERY_RATIO ? 'fiere' : 'encourage'} taille={104} />
       <div class="end-title">
         <span lang="ro" class="ocre bold small14">{rate >= MASTERY_RATIO ? 'Bravo, Léo!' : 'Bine, Léo!'}</span>
-        <h1>{rate >= MASTERY_RATIO ? 'Leçon acquise' : 'Leçon terminée'}</h1>
+        <h1>{recall ? 'Rappel terminé' : rate >= MASTERY_RATIO ? 'Leçon acquise' : 'Leçon terminée'}</h1>
         <span class="muted small14">{s.firstTry} réussite{s.firstTry > 1 ? 's' : ''} sur {s.total} du premier coup</span>
       </div>
     </div>
@@ -138,16 +156,25 @@
     {/if}
     <div class="card">
       <p class="small14 nomargin">
-        {#if rate >= MASTERY_RATIO}
+        {#if recall}
+          {rate >= MASTERY_RATIO ? 'La règle tient bien.' : rate >= 0.5 ? 'Presque : la règle reviendra un peu plus tôt.' : 'Elle reviendra vite : relis la règle si besoin.'}
+          {#if skill}Prochain rappel {dateFr(skill.due)}.{/if}
+        {:else if rate >= MASTERY_RATIO}
           Tu as réussi au moins {Math.round(MASTERY_RATIO * 100)} % des exercices : la leçon est acquise.
+          {#if skill}Elle reviendra dans « À revoir » {dateFr(skill.due)}, en 3 exercices.{/if}
         {:else}
           Il faut {Math.round(MASTERY_RATIO * 100)} % de réussite au premier essai pour acquérir la leçon. Relis la règle, puis réessaie : seule ta dernière réponse à chaque exercice compte.
         {/if}
       </p>
     </div>
     <div class="spacer"></div>
-    <button class="btn secondary block" onclick={setup}>Refaire les exercices</button>
-    <button class="btn block big" onclick={() => go('apprendre', lesson ? `grammaire/theme/${themeOfLesson(lesson.id)}` : '')}>Continuer</button>
+    {#if recall}
+      <button class="btn secondary block" onclick={quit}>Relire la leçon</button>
+      <button class="btn block big" onclick={() => go('reviser')}>Continuer</button>
+    {:else}
+      <button class="btn secondary block" onclick={setup}>Refaire les exercices</button>
+      <button class="btn block big" onclick={() => go('apprendre', lesson ? `grammaire/theme/${themeOfLesson(lesson.id)}` : '')}>Continuer</button>
+    {/if}
   </section>
 {:else if q}
   <section class="session">
@@ -161,7 +188,7 @@
       </button>
     </div>
     <div class="meta">
-      <span class="muted small12">Leçon · {lesson?.title}{isGramRetry(q) ? ' · deuxième essai' : ''}</span>
+      <span class="muted small12">{recall ? 'Rappel' : 'Leçon'} · {lesson?.title}{isGramRetry(q) ? ' · deuxième essai' : ''}</span>
       {#if s.combo >= 2}<span class="combo" aria-label="Combo de {s.combo}">Combo ×{s.combo}</span>{/if}
     </div>
 

@@ -13,7 +13,7 @@ export interface BackupFile {
 
 export const BACKUP_TABLES = [
   'profile', 'settings', 'cards', 'reviewLog', 'attempts', 'errors',
-  'xpLog', 'achievements', 'canDo', 'journal', 'importedPacks',
+  'xpLog', 'achievements', 'canDo', 'journal', 'importedPacks', 'skills',
 ] as const
 
 const DATE_KEYS = new Set(['due', 'lastReview', 'createdAt', 'reviewedAt', 'at', 'lastAt', 'updatedAt', 'installedAt', 'resetAt'])

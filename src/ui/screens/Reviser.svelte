@@ -3,6 +3,7 @@
   import { liveQuery } from 'dexie'
   import { forecast, newStartedToday, queueStats } from '../../engine/queue'
   import { loadReviewContext } from '../../db/review-data'
+  import { loadGrammarContext } from '../../db/grammar-data'
   import { go } from '../router.svelte'
   import { themeSlugs } from '../../engine/quiz'
   import QuizSheet from '../QuizSheet.svelte'
@@ -10,6 +11,9 @@
   let quizOpen = $state(false)
 
   const ctx = liveQuery(() => loadReviewContext())
+  // Leçons de grammaire dont le rappel espacé est dû (une carte FSRS par leçon, validé le 2026-12-09).
+  const gram = liveQuery(() => loadGrammarContext())
+  let dueLessons = $derived($gram?.dueLessons ?? [])
 
   const JOURS = ['Dim', 'Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam']
 
@@ -99,6 +103,15 @@
       </div>
     </div>
 
+    {#if dueLessons.length}
+      <a class="card lessons" href="#/apprendre/grammaire/rappel/{encodeURIComponent(dueLessons[0].id)}">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6c3-1.5 5.5-1.5 8 0 2.5-1.5 5-1.5 8 0v13c-3-1.5-5.5-1.5-8 0-2.5-1.5-5-1.5-8 0zM12 6v13"/></svg>
+        <span class="grow"><span class="t">{plural(dueLessons.length, 'leçon')} à revoir</span>
+          <span class="small muted">{dueLessons[0].title} · 3 exercices</span></span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+      </a>
+    {/if}
+
     <div class="card list">
       <a href="#/reviser/points-faibles" class="row">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--ocre)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9L2 18a2 2 0 0 0 1.7 3h16.6a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>
@@ -167,4 +180,5 @@
   .empty { display: grid; justify-items: center; text-align: center; gap: 8px; padding: 16px 24px; }
   .empty h2 { margin: 0; font-size: 22px; }
   .empty p { margin: 0; }
+  .lessons { display: flex; align-items: center; gap: 12px; padding: 12px 14px; text-decoration: none; color: var(--text); min-height: 56px; }
 </style>

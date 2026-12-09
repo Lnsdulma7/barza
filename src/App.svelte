@@ -31,7 +31,7 @@
   let inSession = $derived(
     onboarding.open ||
       (route.tab === 'reviser' && (route.sub === 'session' || route.sub === 'quiz')) ||
-      (route.tab === 'apprendre' && route.sub.startsWith('grammaire/exercices/')),
+      (route.tab === 'apprendre' && (route.sub.startsWith('grammaire/exercices/') || route.sub.startsWith('grammaire/rappel/'))),
   )
 
   $effect(() => {
@@ -71,6 +71,8 @@
       <Lecon lessonId={decodeURIComponent(route.sub.slice(16))} />
     {:else if route.sub.startsWith('grammaire/exercices/')}
       {#key route.sub}<GramSession lessonId={decodeURIComponent(route.sub.slice(20))} />{/key}
+    {:else if route.sub.startsWith('grammaire/rappel/')}
+      {#key route.sub}<GramSession mode="rappel" lessonId={decodeURIComponent(route.sub.slice(17))} />{/key}
     {:else if route.sub === 'grammaire/memo'}
       <Memo />
     {:else}

@@ -104,6 +104,9 @@
     {/if}
 
     <div class="bottom">
+      {#if $ctx?.progress.get(lesson.id)?.state === 'arevoir'}
+        <button class="btn secondary block" onclick={() => go('apprendre', `grammaire/rappel/${encodeURIComponent(lesson.id)}`)}>Rappel du jour · 3 exercices</button>
+      {/if}
       <button class="btn block big" onclick={() => go('apprendre', `grammaire/exercices/${encodeURIComponent(lesson.id)}`)}>
         S’exercer · {lesson.exercises.length} exercices
       </button>
