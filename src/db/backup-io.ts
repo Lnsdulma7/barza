@@ -15,6 +15,7 @@ export async function exportAll(appVersion: string, reason: BackupFile['reason']
     canDo: await base.canDo.toArray(),
     journal: await base.journal.toArray(),
     importedPacks: (await base.packs.toArray()).filter((p) => p.source === 'importé'),
+    skills: await base.skills.toArray(),
   }
   return buildBackup(data, { appVersion, reason })
 }
@@ -25,9 +26,9 @@ export async function importAll(text: string, base: BarzaDB = db) {
   const rows = <T>(k: string) => (Array.isArray(data[k]) ? (data[k] as T[]) : [])
   await base.transaction(
     'rw',
-    [base.profile, base.settings, base.cards, base.reviewLog, base.attempts, base.errors, base.xpLog, base.achievements, base.canDo, base.journal, base.packs],
+    [base.profile, base.settings, base.cards, base.reviewLog, base.attempts, base.errors, base.xpLog, base.achievements, base.canDo, base.journal, base.packs, base.skills],
     async () => {
-      for (const t of [base.profile, base.settings, base.cards, base.reviewLog, base.attempts, base.errors, base.xpLog, base.achievements, base.canDo, base.journal])
+      for (const t of [base.profile, base.settings, base.cards, base.reviewLog, base.attempts, base.errors, base.xpLog, base.achievements, base.canDo, base.journal, base.skills])
         await t.clear()
       await base.profile.bulkPut(rows('profile'))
       await base.settings.bulkPut(rows('settings'))
@@ -40,6 +41,7 @@ export async function importAll(text: string, base: BarzaDB = db) {
       await base.canDo.bulkPut(rows('canDo'))
       await base.journal.bulkPut(rows('journal'))
       await base.packs.bulkPut(rows('importedPacks'))
+      await base.skills.bulkPut(rows('skills'))
     },
   )
   return summary

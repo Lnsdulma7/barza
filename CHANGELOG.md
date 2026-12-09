@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.8.0 — 2026-12-09
+
+Conjugaisons (phase 3), d'après les maquettes validées du lot 7 (C0 à C5, B1). Numérotée 0.8 parce que la Grammaire (v0.7) est en cours en parallèle.
+
+- Pack `core.b1.conjugaisons-1` : 60 verbes fréquents × 7 temps (présent, passé composé, imparfait, futur sous ses 3 formes, subjonctif, impératif et impératif négatif, conditionnel), avec participe, gérondif, alternances et variantes acceptées, plus 42 phrases pour le choix du temps. Relu par deux agents relecteurs indépendants ; corrections dans le changelog du pack (dont le futur « am să » : am/ai/are/avem/aveți/au să).
+- Apprendre > Conjugaisons (C0) : verbe du jour, 4 modes, carte du boss, accès aux verbes et aux temps. Tous les verbes (C1) avec recherche et filtres par groupe, fiche verbe (C2) avec alternances surlignées, fiches des 7 temps (C3, relues par un agent : 7 remarques appliquées).
+- Préparer (C5) puis 4 modes (C4) : tableau à compléter avec corrigé, sprint de 60 secondes avec record, roulette verbe/temps/personne, choix du temps en contexte. Clavier ă â î ș ț, réponse sans diacritiques = « presque juste ». Transformer, repérer l'erreur et l'oral arrivent plus tard (« bientôt »).
+- Boss des irréguliers (B1) : 8 verbes, présent et passé composé, 20 questions, 3 cœurs ; débloqué à 80 % des tableaux réussis.
+- Suivi propre (VALIDÉ par Léo) : une fiche FSRS par couple verbe + temps dans la nouvelle table `skills` (partagée avec la Grammaire). Les révisions de vocabulaire ne changent pas. Les erreurs vont au journal d'erreurs, regroupées par temps.
+- Schéma Dexie v2 et sauvegarde v2, avec migration 1 → 2 testée et fixture. Une sauvegarde v1 s'importe toujours.
+- 23 nouveaux tests : 131 au total.
+
 ## 0.6.0 — 2026-12-09
 
 Progression (fin de la phase 2), d'après les maquettes validées M0 à M3.

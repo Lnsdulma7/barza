@@ -15,6 +15,7 @@ const sample = {
   canDo: [],
   journal: [{ id: 'j1', text: 'Am fost la piață.', createdAt: new Date('2026-12-09T08:00:00Z'), updatedAt: new Date('2026-12-09T08:00:00Z') }],
   importedPacks: [],
+  skills: [{ id: 'conj:verb.a#prezent', kind: 'conj', ref: 'verb.a', tense: 'prezent', due: new Date('2026-12-12T08:00:00Z'), stability: 2, difficulty: 5, scheduledDays: 2, learningSteps: 0, reps: 1, lapses: 0, state: 2, createdAt: new Date('2026-12-10T08:00:00Z') }],
 }
 
 describe('sauvegarde', () => {
@@ -54,5 +55,18 @@ describe('sauvegarde', () => {
     const text = readFileSync('tests/fixtures/backup-v1.json', 'utf8')
     const { summary } = await parseBackup(text)
     expect(summary.cards).toBe(1)
+  })
+
+  it('migre une sauvegarde du schéma 1 : table skills vide ajoutée', async () => {
+    const { data } = await parseBackup(readFileSync('tests/fixtures/backup-v1.json', 'utf8'))
+    expect(data.skills).toEqual([])
+  })
+
+  it('lit toujours la sauvegarde figée du schéma 2 (suivi des conjugaisons)', async () => {
+    const { data, summary } = await parseBackup(readFileSync('tests/fixtures/backup-v2.json', 'utf8'))
+    expect(summary.schemaVersion).toBe(2)
+    const s = (data.skills as { id: string; due: Date }[])[0]
+    expect(s.id).toBe('conj:verb.conj.merge#imperfect')
+    expect(s.due).toBeInstanceOf(Date)
   })
 })

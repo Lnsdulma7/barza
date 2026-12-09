@@ -4,6 +4,7 @@ import type { Pack } from '../engine/content-types'
 import type { ReviewLogEntry, StoredCard } from '../engine/srs'
 import type { QuizConfig } from '../engine/quiz'
 import type { PlacementResult } from '../engine/placement'
+import type { Skill } from '../engine/skills'
 
 export interface InstalledPack {
   id: string
@@ -58,6 +59,8 @@ export interface Settings {
   newPerDay?: number
   /** Derniers réglages de l'écran « Préparer un quiz » (R5). */
   quiz?: QuizConfig
+  /** Derniers réglages de « Préparer un entraînement » (C5), par mode. */
+  conj?: Record<string, unknown>
   /** Vérification de la voix roumaine (O2). */
   voiceCheck?: 'ok' | 'absente' | 'plus-tard'
 }
@@ -95,6 +98,7 @@ export class BarzaDB extends Dexie {
   journal!: EntityTable<JournalEntry, 'id'>
   recordings!: EntityTable<Recording, 'id'>
   settings!: EntityTable<Settings, 'id'>
+  skills!: EntityTable<Skill, 'id'>
 
   constructor(name = 'barza') {
     super(name)
@@ -113,6 +117,8 @@ export class BarzaDB extends Dexie {
       recordings: 'id, sentenceRef',
       settings: 'id',
     })
+    // Version 2 (v0.7) : suivi FSRS des conjugaisons (verbe + temps) et des leçons de grammaire.
+    this.version(2).stores({ skills: 'id, kind, ref, due' })
   }
 }
 

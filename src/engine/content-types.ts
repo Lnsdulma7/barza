@@ -43,6 +43,8 @@ export interface ExerciseItem extends ItemBase {
   prompt: string
   accept: Record<string, string[]>
   explain?: string
+  /** Choix proposés (bonne réponse comprise), pour kind « choice ». */
+  options?: string[]
 }
 
 export interface LessonItem extends ItemBase {
