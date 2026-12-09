@@ -29,3 +29,13 @@ if (goalErrs.length) {
   process.exit(1)
 }
 console.log(`✓ ${goals.length} objectifs CECR valides.`)
+
+// Voyage et alliés (v0.12) : seuils croissants, alliés connus, virgules roumaines, ponctuation.
+import { validateVoyage, type VoyageFile } from '../src/engine/journey.ts'
+const voyage: VoyageFile = JSON.parse(readFileSync('content/voyage/voyage.json', 'utf8'))
+const voyageErrs = validateVoyage(voyage)
+if (voyageErrs.length) {
+  for (const e of voyageErrs) console.error(`✗ [voyage] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ voyage valide : ${voyage.stages.length} étapes, ${voyage.allies.length} alliés.`)

@@ -1,0 +1,75 @@
+<script lang="ts">
+  // M7 · Fiche d'un allié : présentation, façon de parler, répliques avec l'audio (planche des fiches validée).
+  import SubHead from '../progress/SubHead.svelte'
+  import { allyStage, type AllyId } from '../../engine/journey'
+  import { ALLIES, STAGES } from '../../db/journey-data'
+  import { allySprite, speakAlly, type AllyMood } from './assets'
+  import { journeyLive } from './store'
+
+  let { allyId }: { allyId: string } = $props()
+  const j = journeyLive()
+  let a = $derived(ALLIES.get(allyId as AllyId))
+  let met = $derived(!!$j && $j.met.includes(allyId as AllyId))
+  let mood = $state<AllyMood>('content')
+  function say(text: string) {
+    mood = 'parle'
+    speakAlly(allyId as AllyId, text)
+    setTimeout(() => (mood = 'content'), 1800)
+  }
+</script>
+
+<section class="fiche">
+  {#if a && met}
+    <SubHead over="Carnet de famille" title={a.name} back="#/profil/carnet" />
+    <div class="card who">
+      <img src={allySprite(a.id, mood)} alt="{a.name}{mood === 'parle' ? ' parle' : ''}" width="96" height="103" />
+      <div class="id">
+        <span class="meta">{a.age} · {a.place}</span>
+        <span class="muted s13">Rencontré à {STAGES[allyStage(STAGES, a.id)].name}</span>
+      </div>
+    </div>
+    <p class="bio">{a.bio}</p>
+    <div class="card facts">
+      <div><span class="label">Façon de parler</span><span>{a.register}</span></div>
+      <div><span class="label">Grammaire travaillée avec</span><span>{a.grammar}</span></div>
+      <div><span class="label">Sujets</span><span>{a.themes}</span></div>
+    </div>
+    <div class="card lines">
+      <span class="label">Répliques</span>
+      {#each a.lines as l (l.ro)}
+        <button class="line" onclick={() => say(l.ro)}>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--ocre)" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>
+          <span class="l-t"><span lang="ro" class="ro">{l.ro}</span><span class="muted s13">{l.fr}</span>
+            {#if l.md}<span class="md"><b>MD</b> {l.md}</span>{/if}</span>
+        </button>
+      {/each}
+    </div>
+    {#if a.review.status !== 'ok'}
+      <p class="muted s12">Répliques à faire relire par un natif{a.review.status === 'natif-requis' ? ' (tournures moldaves)' : ''}.</p>
+    {/if}
+  {:else if $j}
+    <SubHead title="Pas encore rencontré" back="#/profil/carnet" />
+  {/if}
+</section>
+
+<style>
+  .fiche { display: flex; flex-direction: column; gap: 12px; }
+  .who { display: flex; gap: 14px; align-items: center; padding: 14px; }
+  .who img { image-rendering: pixelated; flex: none; }
+  .id { display: flex; flex-direction: column; gap: 4px; }
+  .meta { font-size: 14px; color: var(--ocre); font-weight: 600; }
+  .bio { margin: 0; font-size: 15px; line-height: 1.5; }
+  .facts { display: flex; flex-direction: column; gap: 10px; padding: 12px 14px; font-size: 14px; }
+  .facts div { display: flex; flex-direction: column; gap: 2px; }
+  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .lines { display: flex; flex-direction: column; padding: 10px 14px 4px; }
+  .line { display: flex; gap: 10px; align-items: flex-start; text-align: left; background: none; border: 0; border-top: 1px solid var(--line); padding: 10px 0; color: var(--text); font: inherit; cursor: pointer; min-height: 48px; }
+  .label + .line { border-top: 0; }
+  .line svg { margin-top: 3px; flex: none; }
+  .l-t { display: flex; flex-direction: column; gap: 2px; }
+  .ro { font-size: 16px; font-weight: 600; }
+  .md { font-size: 12px; color: var(--text-2); }
+  .md b { color: var(--ocre); margin-right: 4px; }
+  .s13 { font-size: 13px; }
+  .s12 { font-size: 12px; }
+</style>

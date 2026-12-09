@@ -6,6 +6,9 @@
   import fiere from '../assets/cigogne/fiere.svg?raw'
   import endormie from '../assets/cigogne/endormie.svg?raw'
   import triste from '../assets/cigogne/triste.svg?raw'
+  import { liveQuery } from 'dexie'
+  import { db } from '../db/db'
+  import { ACCESSOIRES, withAccessory } from './accessoires'
 
   export type Humeur = 'contente' | 'encourage' | 'surprise' | 'fiere' | 'endormie' | 'triste'
   const SPRITES: Record<Humeur, string> = { contente, encourage, surprise, fiere, endormie, triste }
@@ -18,11 +21,15 @@
     triste: 'La cigogne est triste',
   }
 
-  let { humeur = 'encourage', taille = 140 }: { humeur?: Humeur; taille?: number } = $props()
+  // `accessoire` : absent = celui que porte la cigogne (profil), `null` = aucun.
+  let { humeur = 'encourage', taille = 140, accessoire }: { humeur?: Humeur; taille?: number; accessoire?: string | null } = $props()
+  const profile = liveQuery(() => db.profile.get('me'))
+  let acc = $derived(accessoire === undefined ? $profile?.accessory : accessoire ?? undefined)
+  let label = $derived(LABELS[humeur] + (acc && acc in ACCESSOIRES ? `, avec son ${ACCESSOIRES[acc as keyof typeof ACCESSOIRES].nom.toLowerCase()}` : ''))
 </script>
 
-<div class="cigogne" role="img" aria-label={LABELS[humeur]} style:width="{taille}px">
-  {@html SPRITES[humeur]}
+<div class="cigogne" role="img" aria-label={label} style:width="{taille}px">
+  {@html withAccessory(SPRITES[humeur], acc)}
 </div>
 
 <style>
