@@ -1,0 +1,371 @@
+// Grammaire (L0, G1-G4) : leçons, exercices rédigés, état des leçons, leçon conseillée.
+// Logique pure, sans base de données, testée dans tests/grammar.test.ts.
+// Décisions (2026-12-09) : maquettes Lot 6 validées ; une leçon est « acquise » à 80 % de ses exercices
+// réussis à la dernière tentative ; l'accès aux leçons est libre, avec une leçon conseillée ;
+// une carte FSRS par leçon acquise (table `skills`, kind « lecon »), rappelée par 3 exercices.
+import type { ExerciseItem, LessonItem, Pack } from './content-types'
+import { gradeText, normalize, sentenceTiles, shuffle, type Rng, type Verdict } from './quiz'
+import { Rating } from './skills'
+
+/** Thèmes de grammaire, dans l'ordre d'affichage. La clé est le 2e segment de l'ID (`gram.<thème>.<slug>`). */
+export const GRAM_THEMES: { id: string; title: string; summary: string; topics: string }[] = [
+  { id: 'noms', title: 'Noms et articles', summary: 'Genres, pluriels, article défini collé au nom.', topics: 'genres, neutre, pluriels, article défini' },
+  { id: 'cas', title: 'Les cas', summary: 'Qui possède quoi, à qui on donne : les terminaisons qui changent la fin des noms.', topics: 'génitif-datif, al/a/ai/ale, datif' },
+  { id: 'pronoms', title: 'Pronoms', summary: 'Les petits mots qui remplacent un nom, avant le verbe ou collés à lui.', topics: 'COD, COI, îl văd pe Ion, mi-l, ți-o' },
+  { id: 'adjectifs', title: 'Adjectifs et comparaison', summary: 'Accords, place de l’adjectif, cel mai.', topics: 'accords, place, cel mai' },
+  { id: 'nombres', title: 'Prépositions et nombres', summary: 'Compter, dire l’heure et les prix, prépositions et leur cas.', topics: 'doi/două, « de » dès 20, heures, prix' },
+  { id: 'syntaxe', title: 'Syntaxe et négation', summary: 'Relatives, double négation, discours rapporté.', topics: 'care/căruia, double négation' },
+]
+
+export const MASTERY_RATIO = 0.8
+
+export function themeOfLesson(id: string): string {
+  return id.split('.')[1] ?? 'divers'
+}
+
+export function themeTitle(id: string): string {
+  return GRAM_THEMES.find((t) => t.id === id)?.title ?? id
+}
+
+export interface GrammarIndex {
+  /** Leçons dans l'ordre des packs. */
+  lessons: LessonItem[]
+  lessonById: Map<string, LessonItem>
+  exercises: Map<string, ExerciseItem>
+  /** Exercice → leçon qui le contient. */
+  lessonOfExercise: Map<string, string>
+}
+
+export function indexGrammar(packs: Pack[]): GrammarIndex {
+  const lessons: LessonItem[] = []
+  const exercises = new Map<string, ExerciseItem>()
+  for (const p of packs)
+    for (const it of p.items) {
+      if (it.deprecated) continue
+      if (it.type === 'lesson') lessons.push(it)
+      else if (it.type === 'exercise') exercises.set(it.id, it)
+    }
+  const lessonOfExercise = new Map<string, string>()
+  for (const l of lessons) for (const e of l.exercises) if (!lessonOfExercise.has(e)) lessonOfExercise.set(e, l.id)
+  return { lessons, lessonById: new Map(lessons.map((l) => [l.id, l])), exercises, lessonOfExercise }
+}
+
+/** Thèmes qui ont au moins une leçon, dans l'ordre de GRAM_THEMES (les inconnus à la fin). */
+export function themesWithLessons(idx: GrammarIndex): { id: string; title: string; lessons: LessonItem[] }[] {
+  const by = new Map<string, LessonItem[]>()
+  for (const l of idx.lessons) {
+    const t = themeOfLesson(l.id)
+    by.set(t, [...(by.get(t) ?? []), l])
+  }
+  const known = GRAM_THEMES.filter((t) => by.has(t.id)).map((t) => ({ id: t.id, title: t.title, lessons: by.get(t.id)! }))
+  const other = [...by.keys()].filter((k) => !GRAM_THEMES.some((t) => t.id === k)).map((k) => ({ id: k, title: k, lessons: by.get(k)! }))
+  return [...known, ...other]
+}
+
+// ————— Questions —————
+
+export type GramKind = ExerciseItem['kind']
+
+export interface GramQuestion {
+  key: string
+  exerciseId: string
+  kind: GramKind
+  instruction: string
+  /** cloze : texte avant / après le trou. */
+  cloze?: { before: string; after: string }
+  /** Énoncé (transform, choice) ou phrase à corriger (error-spot). */
+  prompt: string
+  /** Propositions (cloze à choix, choice). */
+  choices?: string[]
+  /** error-spot : les mots à toucher. order : les tuiles mélangées. */
+  tokens?: string[]
+  /** Indices des mots fautifs (error-spot). */
+  wrongTokens?: number[]
+  /** Réponses acceptées (texte). */
+  accepted: string[]
+  /** Réponse affichée à la correction. */
+  answer: string
+  /** Phrase roumaine complète et correcte, pour l'audio. */
+  speak: string
+  translation: string
+  explain?: string
+}
+
+const DEFAULT_INSTRUCTIONS: Record<GramKind, string> = {
+  cloze: 'Complète la phrase',
+  order: 'Remets les mots dans l’ordre',
+  transform: 'Transforme',
+  'error-spot': 'Touche le mot faux',
+  'minimal-pair': 'Écoute et choisis',
+  choice: 'Choisis la bonne réponse',
+}
+
+const HOLE = /\{\{(.+?)\}\}/
+
+/** Mots d'une phrase à toucher (error-spot) : séparés par les espaces, ponctuation collée gardée. */
+export function wordsOf(sentence: string): string[] {
+  return sentence.trim().split(/\s+/)
+}
+
+/** Construit la question d'un exercice. Renvoie undefined si l'exercice est mal formé. */
+export function toQuestion(ex: ExerciseItem, rng: Rng, n = 0): GramQuestion | undefined {
+  const base = {
+    key: `${ex.id}#${n}`,
+    exerciseId: ex.id,
+    kind: ex.kind,
+    instruction: ex.instruction ?? DEFAULT_INSTRUCTIONS[ex.kind],
+    translation: ex.fr,
+    explain: ex.explain,
+  }
+  const first = ex.accept['1'] ?? []
+  switch (ex.kind) {
+    case 'cloze': {
+      const m = ex.prompt.match(HOLE)
+      if (!m || m.index === undefined || !first.length) return undefined
+      const before = ex.prompt.slice(0, m.index)
+      const after = ex.prompt.slice(m.index + m[0].length)
+      const answer = first[0]
+      const choices = ex.options ? shuffle(ex.options, rng) : undefined
+      return { ...base, cloze: { before, after }, prompt: ex.prompt, choices, accepted: first, answer, speak: before + answer + after }
+    }
+    case 'choice': {
+      if (!ex.options || !first.length) return undefined
+      return { ...base, prompt: ex.prompt, choices: shuffle(ex.options, rng), accepted: first, answer: first[0], speak: first[0] }
+    }
+    case 'transform':
+      if (!first.length) return undefined
+      return { ...base, prompt: ex.prompt, accepted: first, answer: first[0], speak: first[0] }
+    case 'order': {
+      const answer = first[0] ?? ex.prompt
+      const tiles = sentenceTiles(answer)
+      let mixed = shuffle(tiles, rng)
+      for (let i = 0; i < 5 && mixed.join(' ') === tiles.join(' ') && tiles.length > 1; i++) mixed = shuffle(tiles, rng)
+      return { ...base, prompt: '', tokens: mixed, accepted: first.length ? first : [ex.prompt], answer, speak: answer }
+    }
+    case 'error-spot': {
+      const tokens = wordsOf(ex.prompt)
+      const faux = (ex.accept.faux ?? []).map(normalize)
+      const wrongTokens = tokens.map((t, i) => (faux.includes(normalize(t)) ? i : -1)).filter((i) => i >= 0)
+      const correct = ex.accept.correct ?? []
+      if (!wrongTokens.length || !correct.length) return undefined
+      return { ...base, prompt: ex.prompt, tokens, wrongTokens, accepted: correct, answer: correct[0], speak: correct[0] }
+    }
+    default:
+      return undefined
+  }
+}
+
+/** Les questions d'une leçon, mélangées. */
+export function lessonQuestions(lesson: LessonItem, idx: GrammarIndex, rng: Rng): GramQuestion[] {
+  const out: GramQuestion[] = []
+  for (const id of shuffle(lesson.exercises, rng)) {
+    const ex = idx.exercises.get(id)
+    const q = ex && toQuestion(ex, rng)
+    if (q) out.push(q)
+  }
+  return out
+}
+
+/**
+ * Correction. `answer` : texte tapé, proposition choisie, phrase reconstituée (order)
+ * ou indice du mot touché (error-spot).
+ */
+export function gradeGram(q: GramQuestion, answer: string | number): Verdict {
+  if (q.kind === 'error-spot') return typeof answer === 'number' && q.wrongTokens!.includes(answer) ? 'juste' : 'faux'
+  if (q.choices) return q.accepted.map(normalize).includes(normalize(String(answer))) ? 'juste' : 'faux'
+  return gradeText(String(answer), q.accepted)
+}
+
+/** Texte de la réponse donnée, pour le journal (error-spot : le mot touché). */
+export function givenText(q: GramQuestion, answer: string | number): string {
+  return typeof answer === 'number' ? (q.tokens?.[answer] ?? '') : answer
+}
+
+// ————— Session de leçon —————
+
+export interface GramSession {
+  queue: GramQuestion[]
+  total: number
+  answered: number
+  firstTry: number
+  combo: number
+  bestCombo: number
+  /** Exercices ratés au premier essai. */
+  missed: string[]
+}
+
+export function startGramSession(questions: GramQuestion[]): GramSession {
+  return { queue: questions, total: questions.length, answered: 0, firstTry: 0, combo: 0, bestCombo: 0, missed: [] }
+}
+
+/**
+ * Passe à la suite. Une question ratée revient une fois, en fin de file (deuxième essai, non compté dans le score).
+ * « presque » compte comme réussi mais casse le combo (décision du 2026-12-09).
+ */
+export function answerGram(s: GramSession, verdict: Verdict): GramSession {
+  const [q, ...rest] = s.queue
+  if (!q) return s
+  const retry = q.key.endsWith('#retry')
+  const ok = verdict !== 'faux'
+  const next: GramSession = { ...s, queue: rest, answered: retry ? s.answered : s.answered + 1 }
+  if (!retry) {
+    if (ok) next.firstTry++
+    else next.missed = [...s.missed, q.exerciseId]
+  }
+  next.combo = verdict === 'juste' ? s.combo + 1 : 0
+  next.bestCombo = Math.max(s.bestCombo, next.combo)
+  if (!ok && !retry) next.queue = [...rest, { ...q, key: `${q.exerciseId}#retry` }]
+  return next
+}
+
+export function isGramRetry(q: GramQuestion): boolean {
+  return q.key.endsWith('#retry')
+}
+
+// ————— État des leçons —————
+
+export interface AttemptLike {
+  itemId: string
+  exercise: string
+  correct: boolean
+  verdict?: Verdict
+  at: Date
+}
+
+export type LessonState = 'nouvelle' | 'encours' | 'acquise' | 'arevoir'
+
+export interface LessonProgress {
+  state: LessonState
+  /** Part des exercices dont la dernière tentative est réussie. */
+  score: number
+  done: number
+  total: number
+  lastAt?: Date
+}
+
+/** Préfixe des tentatives d'exercices de grammaire dans la table `attempts`. */
+export const GRAM_ATTEMPT = 'gram:'
+
+/** Dernière tentative de chaque exercice. */
+export function latestByExercise(attempts: AttemptLike[]): Map<string, AttemptLike> {
+  const m = new Map<string, AttemptLike>()
+  for (const a of attempts) {
+    if (!a.exercise.startsWith(GRAM_ATTEMPT)) continue
+    const prev = m.get(a.itemId)
+    if (!prev || prev.at.getTime() <= a.at.getTime()) m.set(a.itemId, a)
+  }
+  return m
+}
+
+/**
+ * État d'une leçon d'après la dernière tentative de chacun de ses exercices.
+ * `due` : rappel de la leçon arrivé à échéance (révision espacée, à brancher) → « à revoir ».
+ */
+export function lessonProgress(lesson: LessonItem, latest: Map<string, AttemptLike>, due = false): LessonProgress {
+  const total = lesson.exercises.length
+  let done = 0
+  let ok = 0
+  let lastAt: Date | undefined
+  for (const id of lesson.exercises) {
+    const a = latest.get(id)
+    if (!a) continue
+    done++
+    if (a.correct) ok++
+    if (!lastAt || a.at > lastAt) lastAt = a.at
+  }
+  const score = total ? ok / total : 0
+  let state: LessonState = done === 0 ? 'nouvelle' : score >= MASTERY_RATIO ? 'acquise' : 'encours'
+  if (state === 'acquise' && due) state = 'arevoir'
+  return { state, score, done, total, lastAt }
+}
+
+/** Erreurs récentes (ratés) par leçon, à partir des tentatives de grammaire. */
+export function recentMisses(attempts: AttemptLike[], idx: GrammarIndex, since: Date): Map<string, number> {
+  const m = new Map<string, number>()
+  for (const a of attempts) {
+    if (!a.exercise.startsWith(GRAM_ATTEMPT) || a.correct || a.at < since) continue
+    const l = idx.lessonOfExercise.get(a.itemId)
+    if (l) m.set(l, (m.get(l) ?? 0) + 1)
+  }
+  return m
+}
+
+/**
+ * Leçon conseillée (L0) : d'abord une leçon « à revoir », puis la leçon non acquise qui a le plus d'erreurs
+ * récentes, puis une leçon en cours, puis la première nouvelle (en commençant par le niveau du test).
+ */
+export function recommendLesson(
+  idx: GrammarIndex,
+  progress: Map<string, LessonProgress>,
+  misses: Map<string, number>,
+  level?: string,
+): { lesson: LessonItem; reason: string } | undefined {
+  const ls = idx.lessons
+  const st = (l: LessonItem) => progress.get(l.id)?.state ?? 'nouvelle'
+  const due = ls.find((l) => st(l) === 'arevoir')
+  if (due) return { lesson: due, reason: 'Leçon à revoir aujourd’hui' }
+  const withMisses = ls
+    .filter((l) => st(l) !== 'acquise' && (misses.get(l.id) ?? 0) > 0)
+    .sort((a, b) => (misses.get(b.id) ?? 0) - (misses.get(a.id) ?? 0))[0]
+  if (withMisses) {
+    const n = misses.get(withMisses.id)!
+    return { lesson: withMisses, reason: `${n} erreur${n > 1 ? 's' : ''} récente${n > 1 ? 's' : ''} sur ce point` }
+  }
+  const started = ls.find((l) => st(l) === 'encours')
+  if (started) return { lesson: started, reason: 'Leçon commencée' }
+  const fresh = ls.filter((l) => st(l) === 'nouvelle')
+  const atLevel = level ? fresh.find((l) => l.level.startsWith(level.slice(0, 2))) : undefined
+  const pick = atLevel ?? fresh[0]
+  if (pick) return { lesson: pick, reason: 'Prochaine leçon' }
+  return undefined
+}
+
+// ————— Mémo (G4) —————
+
+/** Tableaux Markdown d'un texte, chacun avec la ligne de texte qui le précède s'il y en a une. */
+export function markdownTables(md: string): string[] {
+  const out: string[] = []
+  let cur: string[] = []
+  for (const line of md.split('\n')) {
+    if (line.trim().startsWith('|')) cur.push(line)
+    else if (cur.length) {
+      out.push(cur.join('\n'))
+      cur = []
+    }
+  }
+  if (cur.length) out.push(cur.join('\n'))
+  return out
+}
+
+/** Durée estimée d'une leçon, en minutes (lecture + ~40 s par exercice). */
+export function lessonMinutes(lesson: LessonItem): number {
+  return Math.max(3, Math.round(2 + (lesson.exercises.length * 40) / 60))
+}
+
+// ————— Rappel espacé des leçons (validé par Léo le 2026-12-09 : une carte FSRS par leçon) —————
+
+/** Nombre d'exercices d'un rappel de leçon (« À revoir »). */
+export const RECALL_SIZE = 3
+
+/**
+ * Note FSRS d'une série d'exercices d'après la réussite au premier essai :
+ * ≥ 80 % → Good, ≥ 50 % → Hard, sinon Again (rappel de 3 : 3/3 Good, 2/3 Hard, 0-1/3 Again).
+ */
+export function lessonGrade(rate: number): Rating.Good | Rating.Hard | Rating.Again {
+  if (rate >= MASTERY_RATIO) return Rating.Good
+  if (rate >= 0.5) return Rating.Hard
+  return Rating.Again
+}
+
+/**
+ * Faut-il noter la carte de la leçon à la fin d'une série ? La carte est créée à la première
+ * acquisition (≥ 80 %) ; ensuite, chaque série complète ou chaque rappel la note.
+ */
+export function shouldGradeLesson(hasSkill: boolean, rate: number): boolean {
+  return hasSkill || rate >= MASTERY_RATIO
+}
+
+/** Les questions d'un rappel : RECALL_SIZE exercices de la leçon tirés au hasard. */
+export function recallQuestions(lesson: LessonItem, idx: GrammarIndex, rng: Rng): GramQuestion[] {
+  return lessonQuestions(lesson, idx, rng).slice(0, RECALL_SIZE)
+}

@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.9.0 — 2026-12-09
+
+Grammaire (phase 3), d'après les maquettes validées L0, G1 à G4 (Lot 6).
+
+- Onglet Apprendre (L0) : sélecteur Grammaire / Conjugaisons (le côté Conjugaisons vient de la v0.8), leçon conseillée, thèmes avec leur avancement. Leçon conseillée : d'abord celle qui a le plus d'erreurs récentes (30 jours), puis une leçon commencée, puis la suivante au niveau du test.
+- Thème (G1) : leçons avec leur état (nouvelle, en cours avec %, acquise). Boss du thème annoncé pour la phase 4.
+- Leçon (G2) : règle courte avec tableaux, exemples avec audio et mots touchables (traduction + « Ajouter aux révisions » si le mot est dans un pack), piège à éviter, note MD, puis « S'exercer ».
+- Exercices (G3) : phrase à trous (à choix ou à taper), choix, transformation à taper, mots dans l'ordre, repérage d'erreur. Correction avec explication et lien « Revoir la règle » ; un exercice raté revient une fois en fin de série. Une leçon est acquise à 80 % de réussite (dernière réponse de chaque exercice).
+- Mémo (G4) : les tableaux des leçons, par thème, avec lien vers la leçon.
+- Rappel espacé (VALIDÉ par Léo : une carte FSRS par leçon) : la carte naît quand la leçon est acquise ; à l'échéance, la leçon apparaît dans Réviser (« N leçons à revoir ») et en tête de la leçon conseillée, pour un rappel de 3 exercices tirés au hasard (3/3 = Good, 2/3 = Hard, sinon Again). Refaire toute la leçon note aussi la carte. Accès libre aux leçons et lot « mix conversation » VALIDÉS par Léo.
+- Journal d'erreurs : les erreurs des exercices sont regroupées par leçon ; « S'entraîner dessus » relance ses exercices.
+- Pack « Grammaire · cas, pronoms et nombres » (8 leçons, 64 exercices, B1 à B2) : génitif-datif, al/a/ai/ale, datif, pronoms COD et COI, reprise du complément, combinaisons de pronoms, nombres/prix/heures. Relu par un agent relecteur indépendant (2 erreurs et 14 améliorations corrigées, consignées dans le pack). 1 élément MD à faire vérifier par un natif (« la » + nom à la place du datif).
+- Schéma du contenu : champs facultatifs `instruction` et `options` (exercices), `teaser` et `pitfall` (leçons). `check:content` contrôle aussi les exercices (un seul trou, bonne réponse présente une seule fois dans les options, mot fautif présent…).
+- Base locale v2 et sauvegarde schéma 2 : table `skills` commune avec les Conjugaisons (migration 1→2 qui l'ajoute vide, fixture `backup-v2.json`), reprise à l'identique de la PR des Conjugaisons pour une fusion sans conflit.
+- 90 nouveaux tests (questions de chaque exercice du pack, correction, session, état des leçons, leçon conseillée, journal, Markdown, rappel des leçons en base, migration de sauvegarde) : 219 au total avec les Conjugaisons.
+
 ## 0.8.0 — 2026-12-09
 
 Conjugaisons (phase 3), d'après les maquettes validées du lot 7 (C0 à C5, B1). Numérotée 0.8 parce que la Grammaire (v0.7) est en cours en parallèle.

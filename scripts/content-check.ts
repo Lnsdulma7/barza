@@ -69,6 +69,34 @@ function checkRoleplay(item: Extract<ContentItem, { type: 'roleplay' }>): string
   return out
 }
 
+/** Cohérence d'un exercice rédigé (voir ExerciseItem dans content-types.ts). */
+export function checkExercise(item: Extract<ContentItem, { type: 'exercise' }>): string[] {
+  const out: string[] = []
+  const norm = (s: string) => s.normalize('NFC').toLowerCase().replace(/[.,!?;:«»"]/g, '').trim()
+  const first = item.accept['1'] ?? []
+  if (item.kind === 'cloze') {
+    const holes = item.prompt.match(/\{\{.+?\}\}/g) ?? []
+    if (holes.length !== 1) out.push(`phrase à trous : ${holes.length} trou(s) au lieu de 1`)
+    if (!first.length) out.push('phrase à trous : accept["1"] manquant')
+    else if (holes[0] && norm(holes[0].slice(2, -2)) !== norm(first[0])) out.push('phrase à trous : le trou et accept["1"][0] diffèrent')
+  }
+  if (item.kind === 'choice' && !item.options) out.push('choix : options manquantes')
+  if (item.options) {
+    const good = item.options.filter((o) => first.some((a) => norm(a) === norm(o)))
+    if (good.length !== 1) out.push(`options : ${good.length} bonne(s) réponse(s) au lieu de 1`)
+    if (new Set(item.options.map(norm)).size !== item.options.length) out.push('options en double')
+  }
+  if (item.kind === 'error-spot') {
+    const words = item.prompt.split(/\s+/).map(norm)
+    const faux = item.accept.faux ?? []
+    if (!faux.length || !(item.accept.correct ?? []).length) out.push('repérage d\'erreur : accept.faux et accept.correct sont requis')
+    for (const f of faux) if (!words.includes(norm(f))) out.push(`repérage d'erreur : « ${f} » absent de la phrase`)
+  }
+  if (item.kind === 'order' && first.length && norm(first[0]) !== norm(item.prompt)) out.push('ordre : accept["1"][0] doit être la phrase du prompt')
+  if (['transform', 'order'].includes(item.kind) && !first.length) out.push('accept["1"] manquant')
+  return out
+}
+
 /**
  * Vérifie un ensemble de packs.
  * `previousIds` : IDs publiés dans les versions précédentes (aucun ne doit disparaître).
@@ -102,6 +130,8 @@ export function checkPacks(packs: Pack[], previousIds: Iterable<string> = []): P
       allIds.set(item.id, pid)
       if (item.type === 'roleplay')
         for (const m of checkRoleplay(item)) problems.push({ pack: pid, item: item.id, message: m })
+      if (item.type === 'exercise')
+        for (const m of checkExercise(item)) problems.push({ pack: pid, item: item.id, message: m })
     }
   }
 

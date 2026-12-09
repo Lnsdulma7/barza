@@ -2,6 +2,7 @@
 // Logique pure, testée dans tests/progress.test.ts.
 import type { CefrLevel } from './content-types'
 import { itemStatus } from './cards-list'
+import type { GrammarIndex } from './grammar'
 import type { CardItem } from './packs'
 import { findCloze, normalize, themeLabel, type QuizKind } from './quiz'
 import { startOfDay } from './queue'
@@ -202,6 +203,8 @@ export interface ErrorGroup {
   /** Types d'exercice conseillés pour « S'entraîner dessus ». */
   kinds: QuizKind[]
   lastAt: Date
+  /** Erreurs d'exercices de grammaire : la leçon à refaire (« S'entraîner dessus » ouvre ses exercices). */
+  lessonId?: string
 }
 
 /** Clé de forme travaillée par la phrase à trous de cet élément (sgDef, pl…), si c'est une forme fléchie. */
@@ -263,12 +266,27 @@ function verdictOf(a: AttemptLike): 'juste' | 'presque' | 'faux' {
  * Journal d'erreurs (M3) : erreurs de quiz de la période, regroupées par point.
  * Ordre : grammaire et diacritiques d'abord, puis vocabulaire ; à nature égale, le plus d'erreurs d'abord.
  */
-export function groupErrors(attempts: AttemptLike[], items: Map<string, CardItem>, start?: Date, verbs?: Map<string, { id: string; inf: string }>): ErrorGroup[] {
+export function groupErrors(attempts: AttemptLike[], items: Map<string, CardItem>, start?: Date, verbs?: Map<string, { id: string; inf: string }>, grammar?: GrammarIndex): ErrorGroup[] {
   const groups = new Map<string, ErrorGroup>()
   const sorted = [...attempts].sort((a, b) => b.at.getTime() - a.at.getTime())
   for (const a of sorted) {
     const v = verdictOf(a)
     if (v === 'juste' || !inPeriod(a.at, start)) continue
+    const lessonId = grammar?.lessonOfExercise.get(a.itemId)
+    const lesson = lessonId ? grammar!.lessonById.get(lessonId) : undefined
+    if (lesson) {
+      // Exercice de grammaire : regroupé par leçon (les diacritiques gardent leur propre groupe).
+      const c: Omit<ErrorGroup, 'count' | 'examples' | 'itemIds' | 'lastAt'> = v === 'presque'
+        ? { id: 'diacritiques', label: 'Diacritiques (ă, â, î, ș, ț)', nature: 'diacritiques', kinds: ['taper', 'trous'] }
+        : { id: `lecon:${lesson.id}`, label: lesson.title, nature: 'grammaire', kinds: [], lessonId: lesson.id }
+      const g = groups.get(c.id) ?? { ...c, count: 0, examples: [], itemIds: [], lastAt: a.at }
+      g.count++
+      const right = a.expected
+      const wrong = a.answer?.trim()
+      if (right && wrong && g.examples.length < 2 && !g.examples.some((e) => e.right === right)) g.examples.push({ wrong, right })
+      groups.set(c.id, g)
+      continue
+    }
     // Conjugaisons (v0.7) : exercice `conj-<mode>:<temps>`, un groupe par temps ; les diacritiques gardent leur groupe.
     const conj = a.exercise.match(/^conj-[a-z]+:(\w+)$/)
     if (conj && verbs?.has(a.itemId)) {

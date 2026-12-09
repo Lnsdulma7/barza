@@ -17,6 +17,10 @@
   import Cecr from './ui/screens/Cecr.svelte'
   import Erreurs from './ui/screens/Erreurs.svelte'
   import Apprendre from './ui/screens/Apprendre.svelte'
+  import GramTheme from './ui/screens/GramTheme.svelte'
+  import Lecon from './ui/screens/Lecon.svelte'
+  import GramSession from './ui/screens/GramSession.svelte'
+  import Memo from './ui/screens/Memo.svelte'
   import ConjAccueil from './ui/conj/ConjAccueil.svelte'
   import ConjVerbes from './ui/conj/ConjVerbes.svelte'
   import ConjVerbe from './ui/conj/ConjVerbe.svelte'
@@ -33,7 +37,8 @@
   let inSession = $derived(
     onboarding.open ||
       (route.tab === 'reviser' && (route.sub === 'session' || route.sub === 'quiz')) ||
-      (route.tab === 'apprendre' && /^conjugaisons\/(session|boss)/.test(route.sub)),
+      (route.tab === 'apprendre' &&
+        (route.sub.startsWith('grammaire/exercices/') || route.sub.startsWith('grammaire/rappel/') || /^conjugaisons\/(session|boss)/.test(route.sub))),
   )
 
   $effect(() => {
@@ -67,7 +72,17 @@
       <Reviser />
     {/if}
   {:else if route.tab === 'apprendre'}
-    {#if route.sub === 'conjugaisons/verbes'}
+    {#if route.sub.startsWith('grammaire/theme/')}
+      <GramTheme themeId={decodeURIComponent(route.sub.slice(16))} />
+    {:else if route.sub.startsWith('grammaire/lecon/')}
+      <Lecon lessonId={decodeURIComponent(route.sub.slice(16))} />
+    {:else if route.sub.startsWith('grammaire/exercices/')}
+      {#key route.sub}<GramSession lessonId={decodeURIComponent(route.sub.slice(20))} />{/key}
+    {:else if route.sub.startsWith('grammaire/rappel/')}
+      {#key route.sub}<GramSession mode="rappel" lessonId={decodeURIComponent(route.sub.slice(17))} />{/key}
+    {:else if route.sub === 'grammaire/memo'}
+      <Memo />
+    {:else if route.sub === 'conjugaisons/verbes'}
       <ConjVerbes />
     {:else if route.sub.startsWith('conjugaisons/verbe/')}
       <ConjVerbe verbId={decodeURIComponent(route.sub.slice(19))} />
