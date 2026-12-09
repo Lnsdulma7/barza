@@ -1,0 +1,108 @@
+{
+  "formatVersion": 1,
+  "pack": {
+    "id": "demo.reviser",
+    "version": "1.0.0",
+    "title": "Jeu d'exemple (développement seulement)",
+    "level": "B1",
+    "tags": ["theme:famille", "theme:marche"],
+    "reviewedAt": "2026-12-09",
+    "changelog": [{ "version": "1.0.0", "date": "2026-12-09", "note": "Mini jeu pour développer l'écran Réviser, chargé seulement en mode dev. Remplacé par le pack « Famille et quotidien »." }]
+  },
+  "items": [
+    {
+      "type": "vocab", "id": "voc.demo.socru", "level": "B1", "tags": ["theme:famille"],
+      "ro": "socru", "fr": "beau-père (père du conjoint)", "pos": "nom", "gender": "m",
+      "forms": { "sgDef": "socrul", "pl": "socri", "plDef": "socrii" },
+      "examples": [{ "ro": "Socrul meu ne așteaptă la gară.", "fr": "Mon beau-père nous attend à la gare." }],
+      "review": { "status": "ok" }
+    },
+    {
+      "type": "vocab", "id": "voc.demo.soacra", "level": "B1", "tags": ["theme:famille"],
+      "ro": "soacră", "fr": "belle-mère (mère du conjoint)", "pos": "nom", "gender": "f",
+      "forms": { "sgDef": "soacra", "pl": "soacre", "plDef": "soacrele" },
+      "examples": [{ "ro": "Soacra mea face cele mai bune sarmale.", "fr": "Ma belle-mère fait les meilleures sarmale." }],
+      "review": { "status": "ok" }
+    },
+    {
+      "type": "vocab", "id": "voc.demo.nora", "level": "B1", "tags": ["theme:famille"],
+      "ro": "noră", "fr": "belle-fille (épouse du fils)", "pos": "nom", "gender": "f",
+      "forms": { "sgDef": "nora", "pl": "nurori", "plDef": "nurorile" },
+      "examples": [{ "ro": "Nora lor e din Bălți.", "fr": "Leur belle-fille est de Bălți." }],
+      "review": { "status": "ok" }
+    },
+    {
+      "type": "vocab", "id": "voc.demo.ginere", "level": "B1", "tags": ["theme:famille"],
+      "ro": "ginere", "fr": "gendre", "pos": "nom", "gender": "m",
+      "forms": { "sgDef": "ginerele", "pl": "gineri", "plDef": "ginerii" },
+      "examples": [{ "ro": "Ginerele a venit cu flori.", "fr": "Le gendre est venu avec des fleurs." }],
+      "review": { "status": "ok" }
+    },
+    {
+      "type": "vocab", "id": "voc.demo.nanas", "level": "B1", "tags": ["theme:famille"],
+      "ro": "nănaș", "fr": "parrain (de mariage ou de baptême)", "pos": "nom", "gender": "m",
+      "forms": { "sgDef": "nănașul", "pl": "nănași", "plDef": "nănașii" },
+      "md": { "note": "Forme courante en Moldavie ; en Roumanie on dit surtout « naș ». Les nănași ont un rôle central dans la famille." },
+      "examples": [{ "ro": "Nănașii au venit primii la nuntă.", "fr": "Les parrains sont arrivés les premiers au mariage." }],
+      "review": { "status": "doute", "note": "Répartition naș / nănaș à confirmer par un natif." }
+    },
+    {
+      "type": "vocab", "id": "voc.demo.descurca", "level": "B1", "tags": ["theme:quotidien"],
+      "ro": "a se descurca", "fr": "se débrouiller", "pos": "verbe",
+      "forms": { "prez1sg": "mă descurc", "prez3sg": "se descurcă", "participiu": "descurcat" },
+      "examples": [
+        { "ro": "Mă descurc singur, mulțumesc.", "fr": "Je me débrouille seul, merci." },
+        { "ro": "Te descurci cu româna?", "fr": "Tu t'en sors avec le roumain ?" }
+      ],
+      "review": { "status": "ok" }
+    },
+    {
+      "type": "vocab", "id": "voc.demo.cumpara", "level": "B1", "tags": ["theme:marche"],
+      "ro": "a cumpăra", "fr": "acheter", "pos": "verbe",
+      "forms": { "prez1sg": "cumpăr", "prez3sg": "cumpără", "participiu": "cumpărat" },
+      "examples": [{ "ro": "Am cumpărat pâine de la piață.", "fr": "J'ai acheté du pain au marché." }],
+      "review": { "status": "ok" }
+    },
+    {
+      "type": "vocab", "id": "voc.demo.piata", "level": "B1", "tags": ["theme:marche"],
+      "ro": "piață", "fr": "marché ; place", "pos": "nom", "gender": "f",
+      "forms": { "sgDef": "piața", "pl": "piețe", "plDef": "piețele" },
+      "examples": [{ "ro": "Mergem la piață sâmbătă dimineață.", "fr": "On va au marché samedi matin." }],
+      "review": { "status": "ok" }
+    },
+    {
+      "type": "vocab", "id": "voc.demo.rosie", "level": "B1", "tags": ["theme:marche"],
+      "ro": "roșie", "fr": "tomate", "pos": "nom", "gender": "f",
+      "forms": { "sgDef": "roșia", "pl": "roșii", "plDef": "roșiile" },
+      "md": { "note": "En Moldavie on entend aussi « pătlăgele roșii »." },
+      "examples": [{ "ro": "Roșiile de la țară sunt mai gustoase.", "fr": "Les tomates de la campagne ont plus de goût." }],
+      "review": { "status": "natif-requis" }
+    },
+    {
+      "type": "vocab", "id": "voc.demo.rutiera", "level": "B1", "tags": ["theme:transport"],
+      "ro": "rutieră", "fr": "minibus (marchroutka)", "pos": "nom", "gender": "f",
+      "forms": { "sgDef": "rutiera", "pl": "rutiere", "plDef": "rutierele" },
+      "md": { "note": "Mot courant en Moldavie. En Roumanie on dit plutôt « microbuz » ou « maxi-taxi »." },
+      "examples": [{ "ro": "Iau rutiera până la Orhei.", "fr": "Je prends le minibus jusqu'à Orhei." }],
+      "review": { "status": "natif-requis" }
+    },
+    {
+      "type": "phrase", "id": "exp.demo.nu-mi-pasa", "level": "B1", "tags": ["theme:quotidien"],
+      "ro": "Nu-mi pasă.", "fr": "Ça m'est égal.", "register": "courant",
+      "examples": [{ "ro": "Nu-mi pasă ce zic vecinii.", "fr": "Je me fiche de ce que disent les voisins." }],
+      "review": { "status": "ok" }
+    },
+    {
+      "type": "phrase", "id": "exp.demo.pofta-buna", "level": "B1", "tags": ["theme:repas"],
+      "ro": "Poftă bună!", "fr": "Bon appétit !", "register": "courant",
+      "examples": [{ "ro": "— Poftă bună! — Mulțumesc, la fel.", "fr": "— Bon appétit ! — Merci, toi aussi." }],
+      "review": { "status": "ok" }
+    },
+    {
+      "type": "phrase", "id": "exp.demo.noroc", "level": "B1", "tags": ["theme:repas"],
+      "ro": "Noroc!", "fr": "Santé ! (pour trinquer)", "register": "courant", "literal": "chance",
+      "examples": [{ "ro": "Noroc și sănătate!", "fr": "Santé et bonheur !" }],
+      "review": { "status": "ok" }
+    }
+  ]
+}

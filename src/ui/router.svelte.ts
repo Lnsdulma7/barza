@@ -9,17 +9,26 @@ export const TABS = [
 
 export type TabId = (typeof TABS)[number]['id']
 
-function current(): TabId {
-  const id = location.hash.replace(/^#\/?/, '').split('/')[0]
-  return (TABS.some((t) => t.id === id) ? id : 'accueil') as TabId
+function parse(): { tab: TabId; sub: string } {
+  const [id, ...rest] = location.hash.replace(/^#\/?/, '').split('/')
+  const tab = (TABS.some((t) => t.id === id) ? id : 'accueil') as TabId
+  return { tab, sub: rest.join('/') }
 }
 
-export const route = $state({ tab: current() })
+/** Onglet courant et sous-écran éventuel (#/reviser/session → tab « reviser », sub « session »). */
+export const route = $state(parse())
 
 window.addEventListener('hashchange', () => {
-  route.tab = current()
+  Object.assign(route, parse())
+  window.scrollTo(0, 0)
 })
 
-export function go(tab: TabId) {
-  location.hash = `#/${tab}`
+export function go(tab: TabId, sub = '') {
+  location.hash = sub ? `#/${tab}/${sub}` : `#/${tab}`
+}
+
+/** Remplace l'écran courant sans ajouter d'entrée à l'historique (fin de session…). */
+export function replace(tab: TabId, sub = '') {
+  history.replaceState(null, '', sub ? `#/${tab}/${sub}` : `#/${tab}`)
+  Object.assign(route, parse())
 }

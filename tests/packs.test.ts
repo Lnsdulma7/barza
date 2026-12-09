@@ -1,0 +1,91 @@
+import 'fake-indexeddb/auto'
+import { describe, expect, it } from 'vitest'
+import { readFileSync } from 'node:fs'
+import { Rating } from 'ts-fsrs'
+import type { Pack } from '../src/engine/content-types'
+import { cardsToCreate, compareSemver, indexItems, themeOf } from '../src/engine/packs'
+import { checkPacks } from '../scripts/content-check'
+import { BarzaDB } from '../src/db/db'
+import { recordReview, setSuspended, syncEmbeddedPacks } from '../src/db/reviews'
+
+const demo: Pack = JSON.parse(readFileSync('content/demo/demo.json', 'utf8'))
+const now = new Date('2026-12-10T10:00:00')
+
+describe('packs → cartes', () => {
+  it('le jeu d’exemple passe les contrôles du contenu', () => {
+    expect(checkPacks([demo])).toEqual([])
+  })
+
+  it('crée une carte RO→FR par mot ou expression, sans doublon, dans l’ordre du pack', () => {
+    const cards = cardsToCreate(demo, new Set(), now)
+    const n = demo.items.filter((i) => i.type === 'vocab' || i.type === 'phrase').length
+    expect(cards).toHaveLength(n)
+    expect(cards.every((c) => c.direction === 'ro-fr')).toBe(true)
+    expect(cards[0].createdAt.getTime()).toBeLessThan(cards[1].createdAt.getTime())
+    expect(cardsToCreate(demo, new Set(cards.map((c) => c.id)), now)).toHaveLength(0)
+  })
+
+  it('ignore les éléments retirés (deprecated)', () => {
+    const p: Pack = { ...demo, items: demo.items.map((it, i) => (i === 0 ? { ...it, deprecated: true } : it)) }
+    expect(cardsToCreate(p, new Set(), now).some((c) => c.itemId === demo.items[0].id)).toBe(false)
+    expect(indexItems([p]).has(demo.items[0].id)).toBe(false)
+  })
+
+  it('compare les versions et lit le thème', () => {
+    expect(compareSemver('1.2.0', '1.10.0')).toBeLessThan(0)
+    expect(compareSemver('2.0.0', '2.0.0')).toBe(0)
+    expect(themeOf({ tags: ['gram:nom', 'theme:vie-courante'] })).toBe('vie courante')
+  })
+})
+
+describe('base locale', () => {
+  it('installe les packs puis ne touche jamais à la progression existante', async () => {
+    const db = new BarzaDB('t-sync')
+    expect((await syncEmbeddedPacks([demo], db, now)).created).toBeGreaterThan(0)
+    const card = (await db.cards.get('voc.demo.socru#ro-fr'))!
+    await recordReview(card, Rating.Good, { now, base: db })
+    const after = (await db.cards.get(card.id))!
+
+    // Nouvelle version du pack avec un mot en plus : seul ce mot est ajouté.
+    const v2: Pack = {
+      ...demo,
+      pack: { ...demo.pack, version: '1.1.0' },
+      items: [...demo.items, { ...demo.items[0], id: 'voc.demo.bunic', ro: 'bunic', fr: 'grand-père' } as Pack['items'][number]],
+    }
+    expect((await syncEmbeddedPacks([v2], db, now)).created).toBe(1)
+    expect(await db.cards.get(card.id)).toEqual(after)
+    expect((await db.packs.get('demo.reviser'))!.version).toBe('1.1.0')
+    expect((await syncEmbeddedPacks([v2], db, now)).created).toBe(0)
+    db.close()
+  })
+
+  it('enregistre la note, journalise, et crée la carte FR→RO une seule fois', async () => {
+    const db = new BarzaDB('t-review')
+    await syncEmbeddedPacks([demo], db, now)
+    let card = (await db.cards.get('voc.demo.piata#ro-fr'))!
+    let t = now
+    for (let i = 0; i < 12; i++) {
+      const r = await recordReview(card, Rating.Easy, { now: t, base: db })
+      card = r.card
+      t = new Date(card.due.getTime() + 60_000)
+    }
+    expect(await db.reviewLog.where('cardId').equals(card.id).count()).toBe(12)
+    expect(await db.cards.where('itemId').equals('voc.demo.piata').count()).toBe(2)
+    db.close()
+  })
+
+  it('suspend et réactive sans perdre l’historique', async () => {
+    const db = new BarzaDB('t-suspend')
+    await syncEmbeddedPacks([demo], db, now)
+    const card = (await db.cards.get('voc.demo.nora#ro-fr'))!
+    await recordReview(card, Rating.Again, { now, base: db })
+    await setSuspended([card.id], true, db)
+    expect((await db.cards.get(card.id))!.suspended).toBe(true)
+    await setSuspended([card.id], false, db)
+    const back = (await db.cards.get(card.id))!
+    expect(back.suspended).toBe(false)
+    expect(back.reps).toBe(1)
+    expect(await db.reviewLog.where('cardId').equals(card.id).count()).toBe(1)
+    db.close()
+  })
+})

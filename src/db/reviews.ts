@@ -1,0 +1,60 @@
+// Opérations de révision sur la base locale. Chaque note est enregistrée tout de suite :
+// quitter une session ne perd rien.
+import type { Pack } from '../engine/content-types'
+import { cardsToCreate, compareSemver } from '../engine/packs'
+import { cardId, review, type Grade, type StoredCard } from '../engine/srs'
+import { makeScheduler } from '../engine/srs'
+import { db, type BarzaDB } from './db'
+
+/**
+ * Installe ou met à jour les packs embarqués, puis crée les cartes manquantes.
+ * Idempotent : peut tourner à chaque démarrage. Ne modifie jamais une carte existante.
+ */
+export async function syncEmbeddedPacks(packs: Pack[], base: BarzaDB = db, now = new Date()) {
+  let created = 0
+  await base.transaction('rw', [base.packs, base.cards], async () => {
+    for (const pack of packs) {
+      const installed = await base.packs.get(pack.pack.id)
+      if (!installed || compareSemver(pack.pack.version, installed.version) !== 0 || installed.source !== 'embarqué') {
+        if (installed?.source === 'importé' && compareSemver(installed.version, pack.pack.version) > 0) continue
+        await base.packs.put({ id: pack.pack.id, version: pack.pack.version, source: 'embarqué', installedAt: now, data: pack })
+      }
+    }
+    const all = await base.packs.toArray()
+    const existing = new Set((await base.cards.toCollection().primaryKeys()) as string[])
+    for (const p of all) {
+      const fresh = cardsToCreate(p.data, existing, now)
+      fresh.forEach((c) => existing.add(c.id))
+      created += fresh.length
+      if (fresh.length) await base.cards.bulkAdd(fresh)
+    }
+  })
+  return { created }
+}
+
+/** Enregistre une note : carte mise à jour, journal, et carte FR→RO créée si elle vient d'être débloquée. */
+export async function recordReview(
+  card: StoredCard,
+  rating: Grade,
+  opts: { now?: Date; durationMs?: number; retention?: number; base?: BarzaDB } = {},
+) {
+  const base = opts.base ?? db
+  const now = opts.now ?? new Date()
+  return base.transaction('rw', [base.cards, base.reviewLog], async () => {
+    const hasProductionCard = card.direction === 'ro-fr' && !!(await base.cards.get(cardId(card.itemId, 'fr-ro')))
+    const r = review(card, rating, now, {
+      scheduler: makeScheduler(opts.retention),
+      hasProductionCard,
+      durationMs: opts.durationMs,
+    })
+    await base.cards.put(r.card)
+    await base.reviewLog.add(r.log)
+    if (r.unlocked) await base.cards.add(r.unlocked)
+    return r
+  })
+}
+
+/** Suspendre (ou réactiver) des cartes : elles sortent des sessions, l'historique reste. */
+export async function setSuspended(ids: string[], suspended: boolean, base: BarzaDB = db) {
+  await base.cards.where('id').anyOf(ids).modify({ suspended })
+}

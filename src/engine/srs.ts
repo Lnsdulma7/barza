@@ -12,6 +12,8 @@ export type Direction = 'ro-fr' | 'fr-ro'
 export const DEFAULT_RETENTION = 0.9
 export const PRODUCTION_UNLOCK_STABILITY_DAYS = 7
 export const LEECH_LAPSES = 6
+/** Au moins 2 rappels réussis : un seul « Facile » sur une carte neuve ne suffit pas à débloquer FR→RO. */
+export const PRODUCTION_UNLOCK_MIN_REPS = 2
 
 export interface StoredCard {
   /** `<itemId>#<sens>`, ex. `voc.famille.socru#ro-fr` */
@@ -28,6 +30,8 @@ export interface StoredCard {
   state: State
   lastReview?: Date
   leech: boolean
+  /** Suspendue par l'utilisateur : hors des sessions, historique conservé. */
+  suspended?: boolean
   createdAt: Date
 }
 
@@ -119,6 +123,8 @@ export function review(
   if (
     card.direction === 'ro-fr' &&
     !opts.hasProductionCard &&
+    rating !== Rating.Again &&
+    updated.reps >= PRODUCTION_UNLOCK_MIN_REPS &&
     updated.stability >= PRODUCTION_UNLOCK_STABILITY_DAYS
   ) {
     result.unlocked = newCard(card.itemId, 'fr-ro', now)
@@ -128,4 +134,39 @@ export function review(
 
 export function isDue(card: StoredCard, now: Date): boolean {
   return card.due.getTime() <= now.getTime()
+}
+
+/** Le planificateur considère-t-il cette carte comme jamais vue ? */
+export function isNew(card: StoredCard): boolean {
+  return card.state === State.New
+}
+
+/** Échéance prévue pour chacune des 4 notes, sans modifier la carte (libellés des boutons). */
+export function previewDue(
+  card: StoredCard,
+  now: Date,
+  scheduler: ReturnType<typeof makeScheduler> = makeScheduler(),
+): Record<Grade, Date> {
+  const preview = scheduler.repeat(toFsrs(card), now)
+  return {
+    [Rating.Again]: preview[Rating.Again].card.due,
+    [Rating.Hard]: preview[Rating.Hard].card.due,
+    [Rating.Good]: preview[Rating.Good].card.due,
+    [Rating.Easy]: preview[Rating.Easy].card.due,
+  } as Record<Grade, Date>
+}
+
+/** Intervalle lisible : « < 10 min », « 1 h », « 5 j », « 2 mois », « 1,5 an ». */
+export function formatInterval(from: Date, to: Date): string {
+  const min = Math.max(0, (to.getTime() - from.getTime()) / 60_000)
+  if (min < 10) return '< 10 min'
+  if (min < 60) return `${Math.round(min)} min`
+  const h = min / 60
+  if (h < 24) return `${Math.round(h)} h`
+  const d = h / 24
+  if (d < 30) return `${Math.round(d)} j`
+  const m = d / 30
+  if (m < 12) return `${Math.round(m)} mois`
+  const y = Math.round((d / 365) * 10) / 10
+  return `${String(y).replace('.', ',')} an${y >= 2 ? 's' : ''}`
 }
