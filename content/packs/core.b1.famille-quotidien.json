@@ -1,0 +1,4673 @@
+{
+  "$schema": "../schema/pack-1.schema.json",
+  "formatVersion": 1,
+  "pack": {
+    "id": "core.b1.famille-quotidien",
+    "version": "1.0.0",
+    "title": "Famille et quotidien",
+    "level": "B1",
+    "tags": [
+      "theme:famille",
+      "theme:politesse",
+      "theme:repas",
+      "theme:marche",
+      "theme:transport"
+    ],
+    "reviewedAt": "2026-12-09",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-09",
+        "note": "Création du premier pack. Relecture indépendante (agent relecteur) : 1 erreur corrigée (clitique fautif dans l'exemple de « Mă descurc »), 9 améliorations (registres, majuscule, traductions de compot, cuptor, colț, cumătră, note de « Fiți amabil »), notes MD nuancées (găluște, pătlăgele, taxatoare, zeamă), ajout de « poamă » (MD), étiquette familier retirée de « neam »."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.famille.socru",
+      "level": "B1",
+      "tags": [
+        "theme:famille"
+      ],
+      "ro": "socru",
+      "fr": "beau-père (père du conjoint)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "socrul",
+        "pl": "socri",
+        "plDef": "socrii"
+      },
+      "examples": [
+        {
+          "ro": "Socrul meu ne așteaptă la gară.",
+          "fr": "Mon beau-père nous attend à la gare."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.soacra",
+      "level": "B1",
+      "tags": [
+        "theme:famille"
+      ],
+      "ro": "soacră",
+      "fr": "belle-mère (mère du conjoint)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "soacra",
+        "pl": "soacre",
+        "plDef": "soacrele"
+      },
+      "examples": [
+        {
+          "ro": "Soacra mea face cele mai bune plăcinte din sat.",
+          "fr": "Ma belle-mère fait les meilleures plăcinte du village."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.ginere",
+      "level": "B1",
+      "tags": [
+        "theme:famille"
+      ],
+      "ro": "ginere",
+      "fr": "gendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "ginerele",
+        "pl": "gineri",
+        "plDef": "ginerii"
+      },
+      "examples": [
+        {
+          "ro": "Ginerele lor e din Bălți, dar lucrează la Chișinău.",
+          "fr": "Leur gendre est de Bălți, mais il travaille à Chișinău."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.nora",
+      "level": "B1",
+      "tags": [
+        "theme:famille",
+        "gram:pluriel-irregulier"
+      ],
+      "ro": "noră",
+      "fr": "belle-fille (épouse du fils)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "nora",
+        "pl": "nurori",
+        "plDef": "nurorile"
+      },
+      "examples": [
+        {
+          "ro": "Nora lor e foarte harnică.",
+          "fr": "Leur belle-fille est très travailleuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.cumnat",
+      "level": "B1",
+      "tags": [
+        "theme:famille"
+      ],
+      "ro": "cumnat",
+      "fr": "beau-frère",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "cumnatul",
+        "pl": "cumnați",
+        "plDef": "cumnații"
+      },
+      "examples": [
+        {
+          "ro": "Cumnatul meu ne ajută să mutăm mobila.",
+          "fr": "Mon beau-frère nous aide à déménager les meubles."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.cumnata",
+      "level": "B1",
+      "tags": [
+        "theme:famille"
+      ],
+      "ro": "cumnată",
+      "fr": "belle-sœur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "cumnata",
+        "pl": "cumnate",
+        "plDef": "cumnatele"
+      },
+      "examples": [
+        {
+          "ro": "M-am împrietenit repede cu cumnata mea.",
+          "fr": "Je suis vite devenu ami avec ma belle-sœur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.nas",
+      "level": "B1",
+      "tags": [
+        "theme:famille"
+      ],
+      "ro": "naș",
+      "fr": "parrain (de baptême ou de mariage)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "nașul",
+        "pl": "nași",
+        "plDef": "nașii"
+      },
+      "examples": [
+        {
+          "ro": "Nașul meu de botez locuiește la Orhei.",
+          "fr": "Mon parrain de baptême habite à Orhei."
+        },
+        {
+          "ro": "Nașii ne-au cununat acum cinci ans.",
+          "fr": "Nos parrains nous ont mariés il y a cinq ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.nasa",
+      "level": "B1",
+      "tags": [
+        "theme:famille"
+      ],
+      "ro": "nașă",
+      "fr": "marraine (de baptême ou de mariage)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "nașa",
+        "pl": "nașe",
+        "plDef": "nașele"
+      },
+      "examples": [
+        {
+          "ro": "Nașa mi-a dăruit o carte de ziua mea.",
+          "fr": "Ma marraine m'a offert un livre pour mon anniversaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.fin",
+      "level": "B1",
+      "tags": [
+        "theme:famille"
+      ],
+      "ro": "fin",
+      "fr": "filleul (de baptême ou de mariage)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "finul",
+        "pl": "fini",
+        "plDef": "finii"
+      },
+      "examples": [
+        {
+          "ro": "Finul nostru se însoară la vară.",
+          "fr": "Notre filleul se marie cet été."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.cumatru",
+      "level": "B1+",
+      "tags": [
+        "theme:famille",
+        "gram:alternance-vocalique"
+      ],
+      "ro": "cumătru",
+      "fr": "compère : le parrain de son enfant, ou le père de son filleul",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "cumătrul",
+        "pl": "cumetri",
+        "plDef": "cumetrii"
+      },
+      "examples": [
+        {
+          "ro": "Cumătrul meu vine la noi în fiecare an de Crăciun.",
+          "fr": "Mon compère vient chez nous chaque année à Noël."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.cumatra",
+      "level": "B1+",
+      "tags": [
+        "theme:famille",
+        "gram:alternance-vocalique"
+      ],
+      "ro": "cumătră",
+      "fr": "commère (sens ancien) : la marraine de son enfant, ou la mère de son filleul ; en français moderne « commère » veut surtout dire « bavarde »",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "cumătra",
+        "pl": "cumetre",
+        "plDef": "cumetrele"
+      },
+      "examples": [
+        {
+          "ro": "Mama stă la o cafea cu cumătra ei.",
+          "fr": "Ma mère prend un café avec sa commère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.cuscru",
+      "level": "B1+",
+      "tags": [
+        "theme:famille"
+      ],
+      "ro": "cuscru",
+      "fr": "père du gendre ou de la belle-fille (au pluriel : les beaux-parents de son enfant)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "cuscrul",
+        "pl": "cuscri",
+        "plDef": "cuscrii"
+      },
+      "examples": [
+        {
+          "ro": "Cuscrii vin duminică la masă.",
+          "fr": "Les beaux-parents de notre fille viennent déjeuner dimanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.var",
+      "level": "B1",
+      "tags": [
+        "theme:famille",
+        "gram:alternance-vocalique"
+      ],
+      "ro": "văr",
+      "fr": "cousin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "vărul",
+        "pl": "veri",
+        "plDef": "verii"
+      },
+      "examples": [
+        {
+          "ro": "Vărul meu are o vie lângă Cricova.",
+          "fr": "Mon cousin a une vigne près de Cricova."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.vara-cousine",
+      "level": "B1",
+      "tags": [
+        "theme:famille",
+        "gram:alternance-vocalique"
+      ],
+      "ro": "vară",
+      "fr": "cousine (≠ vară « été »)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "vara",
+        "pl": "vere",
+        "plDef": "verele"
+      },
+      "examples": [
+        {
+          "ro": "Vara mea locuiește la Cahul.",
+          "fr": "Ma cousine habite à Cahul."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.nepot",
+      "level": "B1",
+      "tags": [
+        "theme:famille"
+      ],
+      "ro": "nepot",
+      "fr": "neveu ; petit-fils",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "nepotul",
+        "pl": "nepoți",
+        "plDef": "nepoții"
+      },
+      "examples": [
+        {
+          "ro": "Bunica își așteaptă nepoții în vacanță.",
+          "fr": "La grand-mère attend ses petits-enfants pour les vacances."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.nepoata",
+      "level": "B1",
+      "tags": [
+        "theme:famille"
+      ],
+      "ro": "nepoată",
+      "fr": "nièce ; petite-fille",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "nepoata",
+        "pl": "nepoate",
+        "plDef": "nepoatele"
+      },
+      "examples": [
+        {
+          "ro": "Nepoata mea a început școala anul acesta.",
+          "fr": "Ma nièce a commencé l'école cette année."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.bunel",
+      "level": "B1",
+      "tags": [
+        "theme:famille"
+      ],
+      "ro": "bunel",
+      "fr": "grand-père (au pluriel : les grands-parents)",
+      "md": {
+        "note": "En Moldavie, « bunel » (grand-père) et « buneii » (les grands-parents) sont l'usage courant. En Roumanie, on dit « bunic » et « bunicii ». « Bunică » (grand-mère) est commun aux deux."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "bunelul",
+        "pl": "bunei",
+        "plDef": "buneii"
+      },
+      "examples": [
+        {
+          "ro": "Vara o petrec mereu la bunei, la țară.",
+          "fr": "Je passe toujours l'été chez mes grands-parents, à la campagne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.matusa",
+      "level": "B1",
+      "tags": [
+        "theme:famille"
+      ],
+      "ro": "mătușă",
+      "fr": "tante",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "mătușa",
+        "pl": "mătuși",
+        "plDef": "mătușile"
+      },
+      "examples": [
+        {
+          "ro": "Mătușa Ana ne-a invitat la ea de Paști.",
+          "fr": "Tante Ana nous a invités chez elle pour Pâques."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.unchi",
+      "level": "B1",
+      "tags": [
+        "theme:famille"
+      ],
+      "ro": "unchi",
+      "fr": "oncle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "unchiul",
+        "pl": "unchi",
+        "plDef": "unchii"
+      },
+      "examples": [
+        {
+          "ro": "Unchiul meu e șofer de rutieră.",
+          "fr": "Mon oncle est chauffeur de minibus."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.ruda",
+      "level": "B1",
+      "tags": [
+        "theme:famille"
+      ],
+      "ro": "rudă",
+      "fr": "parent, membre de la famille",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "ruda",
+        "pl": "rude",
+        "plDef": "rudele"
+      },
+      "examples": [
+        {
+          "ro": "Avem multe rude la țară.",
+          "fr": "Nous avons beaucoup de parents à la campagne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.neam",
+      "level": "B1+",
+      "tags": [
+        "theme:famille",
+        "gram:genre-neutre"
+      ],
+      "ro": "neam",
+      "fr": "parenté, famille élargie (populaire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "neamul",
+        "pl": "neamuri",
+        "plDef": "neamurile"
+      },
+      "examples": [
+        {
+          "ro": "La nuntă a venit tot neamul.",
+          "fr": "Toute la parenté est venue au mariage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.sot",
+      "level": "B1",
+      "tags": [
+        "theme:famille"
+      ],
+      "ro": "soț",
+      "fr": "mari",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "soțul",
+        "pl": "soți",
+        "plDef": "soții"
+      },
+      "examples": [
+        {
+          "ro": "Soțul ei e plecat la muncă în Italia.",
+          "fr": "Son mari est parti travailler en Italie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.sotie",
+      "level": "B1",
+      "tags": [
+        "theme:famille",
+        "gram:reprise-complement"
+      ],
+      "ro": "soție",
+      "fr": "épouse, femme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "soția",
+        "pl": "soții",
+        "plDef": "soțiile"
+      },
+      "examples": [
+        {
+          "ro": "Ți-o prezint pe soția mea, Mariana.",
+          "fr": "Je te présente ma femme, Mariana."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.logodnic",
+      "level": "B1",
+      "tags": [
+        "theme:famille"
+      ],
+      "ro": "logodnic",
+      "fr": "fiancé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "logodnicul",
+        "pl": "logodnici",
+        "plDef": "logodnicii"
+      },
+      "examples": [
+        {
+          "ro": "Logodnicul ei e din Soroca.",
+          "fr": "Son fiancé est de Soroca."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.mezin",
+      "level": "B1+",
+      "tags": [
+        "theme:famille"
+      ],
+      "ro": "mezin",
+      "fr": "cadet, petit dernier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "mezinul",
+        "pl": "mezini",
+        "plDef": "mezinii"
+      },
+      "examples": [
+        {
+          "ro": "Mezinul familiei are doar cinci ani.",
+          "fr": "Le petit dernier de la famille n'a que cinq ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.se-casatori",
+      "level": "B1",
+      "tags": [
+        "theme:famille",
+        "gram:verbe",
+        "gram:reflechi"
+      ],
+      "ro": "a se căsători",
+      "fr": "se marier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "mă căsătoresc",
+        "prez3sg": "se căsătorește",
+        "participiu": "căsătorit"
+      },
+      "examples": [
+        {
+          "ro": "Ne-am căsătorit acum trei ani, la Orhei.",
+          "fr": "Nous nous sommes mariés il y a trois ans, à Orhei."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.se-marita",
+      "level": "B1",
+      "tags": [
+        "theme:famille",
+        "gram:verbe",
+        "gram:reflechi"
+      ],
+      "ro": "a se mărita",
+      "fr": "se marier (en parlant d'une femme) : a se mărita cu…",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "mă mărit",
+        "prez3sg": "se mărită",
+        "participiu": "măritat"
+      },
+      "examples": [
+        {
+          "ro": "Sora mea s-a măritat cu un băiat din Ungheni.",
+          "fr": "Ma sœur s'est mariée avec un garçon d'Ungheni."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.se-insura",
+      "level": "B1",
+      "tags": [
+        "theme:famille",
+        "gram:verbe",
+        "gram:reflechi",
+        "gram:alternance-vocalique"
+      ],
+      "ro": "a se însura",
+      "fr": "se marier (en parlant d'un homme)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "mă însor",
+        "prez3sg": "se însoară",
+        "participiu": "însurat"
+      },
+      "examples": [
+        {
+          "ro": "Fratele meu s-a însurat anul trecut.",
+          "fr": "Mon frère s'est marié l'an dernier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.creste",
+      "level": "B1",
+      "tags": [
+        "theme:famille",
+        "gram:verbe"
+      ],
+      "ro": "a crește",
+      "fr": "grandir ; élever (un enfant)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "cresc",
+        "prez3sg": "crește",
+        "participiu": "crescut"
+      },
+      "examples": [
+        {
+          "ro": "Bunica m-a crescut până la șapte ani.",
+          "fr": "C'est ma grand-mère qui m'a élevé jusqu'à sept ans."
+        },
+        {
+          "ro": "Cum au crescut copiii!",
+          "fr": "Comme les enfants ont grandi !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.semana",
+      "level": "B1",
+      "tags": [
+        "theme:famille",
+        "gram:verbe",
+        "gram:alternance-vocalique"
+      ],
+      "ro": "a semăna",
+      "fr": "ressembler : a semăna cu…",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "semăn",
+        "prez3sg": "seamănă",
+        "participiu": "semănat"
+      },
+      "examples": [
+        {
+          "ro": "Semeni leit cu tatăl tău!",
+          "fr": "Tu es le portrait craché de ton père !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.famille.se-intelege",
+      "level": "B1",
+      "tags": [
+        "theme:famille",
+        "gram:verbe",
+        "gram:reflechi"
+      ],
+      "ro": "a se înțelege",
+      "fr": "s'entendre (avec quelqu'un) : a se înțelege cu…",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "mă înțeleg",
+        "prez3sg": "se înțelege",
+        "participiu": "înțeles"
+      },
+      "examples": [
+        {
+          "ro": "Mă înțeleg foarte bine cu soacra mea.",
+          "fr": "Je m'entends très bien avec ma belle-mère."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.famille.a-avea-grija-de",
+      "level": "B1",
+      "tags": [
+        "theme:famille"
+      ],
+      "ro": "a avea grijă de cineva",
+      "fr": "s'occuper de quelqu'un, prendre soin de",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Cine are grijă de copii cât sunteți la nuntă?",
+          "fr": "Qui s'occupe des enfants pendant que vous êtes au mariage ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.famille.ce-mai-face-familia",
+      "level": "B1",
+      "tags": [
+        "theme:famille"
+      ],
+      "ro": "Ce mai face familia?",
+      "fr": "Comment va la famille ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "— Ce mai face familia? — Toți sunt bine, mulțumesc.",
+          "fr": "— Comment va la famille ? — Tout le monde va bien, merci."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.famille.sa-va-traiasca",
+      "level": "B1",
+      "tags": [
+        "theme:famille"
+      ],
+      "ro": "Să vă trăiască!",
+      "fr": "Félicitations ! (aux parents d'un nouveau-né, aux jeunes mariés)",
+      "review": {
+        "status": "ok"
+      },
+      "literal": "Qu'il/elle vous vive !",
+      "examples": [
+        {
+          "ro": "Ați avut o fetiță? Să vă trăiască!",
+          "fr": "Vous avez eu une petite fille ? Félicitations !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.famille.casa-de-piatra",
+      "level": "B1",
+      "tags": [
+        "theme:famille"
+      ],
+      "ro": "Casă de piatră!",
+      "fr": "Tous nos vœux de bonheur ! (aux mariés)",
+      "review": {
+        "status": "ok"
+      },
+      "literal": "Une maison de pierre !",
+      "examples": [
+        {
+          "ro": "Vă dorim casă de piatră și mulți copii!",
+          "fr": "Nous vous souhaitons beaucoup de bonheur et beaucoup d'enfants !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.politesse.dumneata",
+      "level": "B1+",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "dumneata",
+      "fr": "vous (politesse intermédiaire, avec le verbe au singulier)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "ro": "Dumneata de unde ești?",
+          "fr": "Et vous, d'où êtes-vous ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.politesse.dumneavoastra",
+      "level": "B1",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "dumneavoastră",
+      "fr": "vous (politesse)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "ro": "Dumneavoastră sunteți doamna Rusu?",
+          "fr": "C'est vous, madame Rusu ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.poftim",
+      "level": "B1",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "Poftim?",
+      "fr": "Pardon ? (pour faire répéter) ; tenez, voilà",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Poftim? N-am auzit bine.",
+          "fr": "Pardon ? Je n'ai pas bien entendu."
+        },
+        {
+          "ro": "Poftim restul.",
+          "fr": "Voici votre monnaie."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.poftiti",
+      "level": "B1",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "Poftiți!",
+      "fr": "Entrez ! ; servez-vous ! ; je vous en prie",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Poftiți în casă!",
+          "fr": "Entrez donc !"
+        },
+        {
+          "ro": "Poftiți la masă!",
+          "fr": "Passez à table !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.cu-placere",
+      "level": "B1",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "Cu plăcere!",
+      "fr": "Avec plaisir ! ; de rien",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "— Mulțumesc pentru ajutor! — Cu plăcere!",
+          "fr": "— Merci pour ton aide ! — De rien !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.cu-drag",
+      "level": "B1",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "Cu drag!",
+      "fr": "Avec plaisir ! (chaleureux)",
+      "review": {
+        "status": "ok"
+      },
+      "literal": "Avec affection !",
+      "examples": [
+        {
+          "ro": "— Mulțumesc pentru cadou! — Cu drag!",
+          "fr": "— Merci pour le cadeau ! — Avec plaisir !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.n-aveti-pentru-ce",
+      "level": "B1",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "N-aveți pentru ce.",
+      "fr": "Il n'y a pas de quoi.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "— Vă mulțumesc mult! — N-aveți pentru ce.",
+          "fr": "— Merci beaucoup ! — Il n'y a pas de quoi."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.nu-va-suparati",
+      "level": "B1",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "Nu vă supărați, …",
+      "fr": "Excusez-moi… (pour aborder quelqu'un)",
+      "review": {
+        "status": "ok"
+      },
+      "literal": "Ne vous fâchez pas…",
+      "examples": [
+        {
+          "ro": "Nu vă supărați, unde e stația de troleibuz?",
+          "fr": "Excusez-moi, où est l'arrêt du trolleybus ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.ma-scuzati",
+      "level": "B1",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "Mă scuzați.",
+      "fr": "Excusez-moi ; pardon.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Mă scuzați, pot să trec?",
+          "fr": "Pardon, je peux passer ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.imi-pare-rau",
+      "level": "B1",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "Îmi pare rău.",
+      "fr": "Je suis désolé(e).",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Îmi pare rău că am întârziat.",
+          "fr": "Je suis désolé d'être en retard."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.nu-i-nimic",
+      "level": "B1",
+      "tags": [
+        "theme:politesse",
+        "registre:familier"
+      ],
+      "ro": "Nu-i nimic.",
+      "fr": "Ce n'est rien ; ce n'est pas grave.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "familier",
+      "examples": [
+        {
+          "ro": "— Am vărsat puțin vin pe fața de masă. — Nu-i nimic!",
+          "fr": "— J'ai renversé un peu de vin sur la nappe. — Ce n'est rien !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.va-rog-frumos",
+      "level": "B1",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "Vă rog frumos.",
+      "fr": "S'il vous plaît (avec insistance polie).",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Vă rog frumos, vorbiți mai rar.",
+          "fr": "S'il vous plaît, parlez plus lentement."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.multumesc-frumos",
+      "level": "B1",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "Mulțumesc frumos!",
+      "fr": "Merci beaucoup !",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Mulțumesc frumos pentru flori!",
+          "fr": "Merci beaucoup pour les fleurs !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.va-multumesc-din-suflet",
+      "level": "B1",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "Vă mulțumesc din suflet.",
+      "fr": "Je vous remercie du fond du cœur.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Vă mulțumesc din suflet pentru tot ce ați făcut pentru noi.",
+          "fr": "Je vous remercie du fond du cœur pour tout ce que vous avez fait pour nous."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.sa-fiti-sanatosi",
+      "level": "B1",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "Să fiți sănătoși!",
+      "fr": "Merci ! ; portez-vous bien ! (remerciement ou au revoir chaleureux)",
+      "md": {
+        "note": "Très fréquent en Moldavie pour remercier ou prendre congé, surtout avec les aînés. Compris et employé aussi en Roumanie."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "literal": "Soyez en bonne santé !",
+      "examples": [
+        {
+          "ro": "Mulțumim pentru masă, să fiți sănătoși!",
+          "fr": "Merci pour le repas, portez-vous bien !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.bine-ati-venit",
+      "level": "B1",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "Bine ați venit!",
+      "fr": "Bienvenue !",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Bine ați venit la noi! Intrați, vă rog.",
+          "fr": "Bienvenue chez nous ! Entrez, je vous en prie."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.noroc",
+      "level": "B1",
+      "tags": [
+        "theme:politesse",
+        "registre:familier"
+      ],
+      "ro": "Noroc!",
+      "fr": "Salut ! ; santé ! (en trinquant)",
+      "md": {
+        "note": "En Moldavie, « Noroc ! » sert couramment de salut familier, pour dire bonjour comme au revoir. En Roumanie, il sert surtout à trinquer."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "register": "familier",
+      "literal": "Chance !",
+      "examples": [
+        {
+          "ro": "Noroc, Ioane! Ce mai faci?",
+          "fr": "Salut, Ion ! Comment ça va ?"
+        },
+        {
+          "ro": "Noroc și sănătate!",
+          "fr": "Santé et bonheur !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.sanatate",
+      "level": "B1",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "Sănătate!",
+      "fr": "À tes souhaits ! / À vos souhaits ! (après un éternuement)",
+      "review": {
+        "status": "ok"
+      },
+      "literal": "Santé !",
+      "examples": [
+        {
+          "ro": "— Hapciu! — Sănătate! — Mulțumesc.",
+          "fr": "— Atchoum ! — À tes souhaits ! — Merci."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.la-multi-ani",
+      "level": "B1",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "La mulți ani!",
+      "fr": "Joyeux anniversaire ! ; bonne année ! ; bonne fête !",
+      "review": {
+        "status": "ok"
+      },
+      "literal": "À beaucoup d'années !",
+      "examples": [
+        {
+          "ro": "La mulți ani, mamă! Să ne trăiești!",
+          "fr": "Joyeux anniversaire, maman ! Longue vie à toi !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.hristos-a-inviat",
+      "level": "B1",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "Hristos a înviat! — Adevărat a înviat!",
+      "fr": "Christ est ressuscité ! — Il est vraiment ressuscité ! (salut de Pâques)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "De Paști, bunica ne întâmpină cu „Hristos a înviat!”.",
+          "fr": "À Pâques, grand-mère nous accueille avec « Christ est ressuscité ! »."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.sarbatori-fericite",
+      "level": "B1",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "Sărbători fericite!",
+      "fr": "Joyeuses fêtes !",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Sărbători fericite și la mulți ani!",
+          "fr": "Joyeuses fêtes et bonne année !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.toate-cele-bune",
+      "level": "B1",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "Toate cele bune!",
+      "fr": "Bonne continuation ! ; tout de bon !",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Mulțumesc pentru tot și toate cele bune!",
+          "fr": "Merci pour tout et bonne continuation !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.sa-auzim-numai-de-bine",
+      "level": "B1",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "Să auzim numai de bine!",
+      "fr": "Donnez-nous de bonnes nouvelles ! (formule d'au revoir)",
+      "review": {
+        "status": "ok"
+      },
+      "literal": "Que nous n'entendions que du bien !",
+      "examples": [
+        {
+          "ro": "Pe curând și să auzim numai de bine!",
+          "fr": "À bientôt, et j'espère n'entendre que de bonnes nouvelles !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.pe-curand",
+      "level": "B1",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "Pe curând!",
+      "fr": "À bientôt !",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Pe curând! Vă mai așteptăm.",
+          "fr": "À bientôt ! Revenez nous voir."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.cu-ce-va-pot-ajuta",
+      "level": "B1",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "Cu ce vă pot ajuta?",
+      "fr": "En quoi puis-je vous aider ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Bună ziua! Cu ce vă pot ajuta?",
+          "fr": "Bonjour ! En quoi puis-je vous aider ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.nu-va-deranjati",
+      "level": "B1",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "Nu vă deranjați!",
+      "fr": "Ne vous dérangez pas !",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Nu vă deranjați, mă descurc singur.",
+          "fr": "Ne vous dérangez pas, je me débrouille tout seul."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.ma-descurc",
+      "level": "B1",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "Mă descurc.",
+      "fr": "Je me débrouille.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Nu vorbesc perfect româna, dar mă descurc.",
+          "fr": "Je ne parle pas parfaitement roumain, mais je me débrouille."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.nu-ti-face-griji",
+      "level": "B1",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "Nu-ți face griji!",
+      "fr": "Ne t'inquiète pas ! (Nu vă faceți griji : ne vous inquiétez pas)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Nu-ți face griji, ajung la timp.",
+          "fr": "Ne t'inquiète pas, j'arrive à l'heure."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.fiti-amabil",
+      "level": "B1",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "Fiți amabil, …",
+      "fr": "Soyez aimable…, s'il vous plaît (pour demander poliment)",
+      "md": {
+        "note": "Très courant en Moldavie pour aborder quelqu'un ou demander un service ; probablement calqué sur le russe « будьте любезны ». La formule existe aussi en Roumanie, mais y paraît plus formelle et plus rare : on dit plutôt « Nu vă supărați… » ou « Vă rog… ». Accord : « amabil » (à un homme), « amabilă » (à une femme)."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "examples": [
+        {
+          "ro": "Fiți amabilă, spuneți-mi unde e strada Pușkin.",
+          "fr": "Soyez aimable, madame, dites-moi où est la rue Pouchkine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.mancare",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "mâncare",
+      "fr": "nourriture ; plat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "mâncarea",
+        "pl": "mâncăruri",
+        "plDef": "mâncărurile"
+      },
+      "examples": [
+        {
+          "ro": "Mâncarea e gata, veniți la masă!",
+          "fr": "Le repas est prêt, venez à table !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.masa",
+      "level": "B1",
+      "tags": [
+        "theme:repas",
+        "gram:alternance-vocalique"
+      ],
+      "ro": "masă",
+      "fr": "table ; repas",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "masa",
+        "pl": "mese",
+        "plDef": "mesele"
+      },
+      "examples": [
+        {
+          "ro": "Duminică facem o masă mare pentru toată familia.",
+          "fr": "Dimanche, on fait un grand repas pour toute la famille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.pranz",
+      "level": "B1",
+      "tags": [
+        "theme:repas",
+        "gram:genre-neutre"
+      ],
+      "ro": "prânz",
+      "fr": "déjeuner (repas de midi)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "prânzul",
+        "pl": "prânzuri",
+        "plDef": "prânzurile"
+      },
+      "examples": [
+        {
+          "ro": "La prânz mănânc de obicei o supă.",
+          "fr": "À midi, je mange d'habitude une soupe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.cina",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "cină",
+      "fr": "dîner (repas du soir)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "cina",
+        "pl": "cine",
+        "plDef": "cinele"
+      },
+      "examples": [
+        {
+          "ro": "Ce facem la cină?",
+          "fr": "Qu'est-ce qu'on fait pour le dîner ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.mic-dejun",
+      "level": "B1",
+      "tags": [
+        "theme:repas",
+        "gram:genre-neutre"
+      ],
+      "ro": "mic dejun",
+      "fr": "petit-déjeuner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "micul dejun"
+      },
+      "examples": [
+        {
+          "ro": "La micul dejun beau doar o cafea.",
+          "fr": "Au petit-déjeuner, je bois juste un café."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.farfurie",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "farfurie",
+      "fr": "assiette",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "farfuria",
+        "pl": "farfurii",
+        "plDef": "farfuriile"
+      },
+      "examples": [
+        {
+          "ro": "Mai pune o farfurie pentru Andrei.",
+          "fr": "Ajoute une assiette pour Andrei."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.lingura",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "lingură",
+      "fr": "cuillère",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "lingura",
+        "pl": "linguri",
+        "plDef": "lingurile"
+      },
+      "examples": [
+        {
+          "ro": "Supa se mănâncă cu lingura.",
+          "fr": "La soupe se mange à la cuillère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.furculita",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "furculiță",
+      "fr": "fourchette",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "furculița",
+        "pl": "furculițe",
+        "plDef": "furculițele"
+      },
+      "examples": [
+        {
+          "ro": "Îmi dați, vă rog, o furculiță?",
+          "fr": "Vous pouvez me donner une fourchette, s'il vous plaît ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.cutit",
+      "level": "B1",
+      "tags": [
+        "theme:repas",
+        "gram:genre-neutre"
+      ],
+      "ro": "cuțit",
+      "fr": "couteau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "cuțitul",
+        "pl": "cuțite",
+        "plDef": "cuțitele"
+      },
+      "examples": [
+        {
+          "ro": "Cuțitul ăsta nu taie bine.",
+          "fr": "Ce couteau ne coupe pas bien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.pahar",
+      "level": "B1",
+      "tags": [
+        "theme:repas",
+        "gram:genre-neutre"
+      ],
+      "ro": "pahar",
+      "fr": "verre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "paharul",
+        "pl": "pahare",
+        "plDef": "paharele"
+      },
+      "examples": [
+        {
+          "ro": "Încă un pahar de vin?",
+          "fr": "Encore un verre de vin ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.cana",
+      "level": "B1",
+      "tags": [
+        "theme:repas",
+        "gram:alternance-vocalique"
+      ],
+      "ro": "cană",
+      "fr": "tasse, mug ; pichet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "cana",
+        "pl": "căni",
+        "plDef": "cănile"
+      },
+      "examples": [
+        {
+          "ro": "Vrei o cană de ceai?",
+          "fr": "Tu veux une tasse de thé ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.oala",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "oală",
+      "fr": "casserole, marmite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "oala",
+        "pl": "oale",
+        "plDef": "oalele"
+      },
+      "examples": [
+        {
+          "ro": "Supa fierbe în oală.",
+          "fr": "La soupe bout dans la marmite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.tigaie",
+      "level": "B1",
+      "tags": [
+        "theme:repas",
+        "gram:alternance-vocalique"
+      ],
+      "ro": "tigaie",
+      "fr": "poêle (à frire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "tigaia",
+        "pl": "tigăi",
+        "plDef": "tigăile"
+      },
+      "examples": [
+        {
+          "ro": "Prăjește ceapa în tigaie.",
+          "fr": "Fais revenir l'oignon dans la poêle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.cuptor",
+      "level": "B1",
+      "tags": [
+        "theme:repas",
+        "gram:genre-neutre"
+      ],
+      "ro": "cuptor",
+      "fr": "four",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "cuptorul",
+        "pl": "cuptoare",
+        "plDef": "cuptoarele"
+      },
+      "examples": [
+        {
+          "ro": "Pune plăcinta în cuptor pentru o jumătate de oră.",
+          "fr": "Mets la plăcintă au four pour une demi-heure."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.gati",
+      "level": "B1",
+      "tags": [
+        "theme:repas",
+        "gram:verbe"
+      ],
+      "ro": "a găti",
+      "fr": "cuisiner, faire à manger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "gătesc",
+        "prez3sg": "gătește",
+        "participiu": "gătit"
+      },
+      "examples": [
+        {
+          "ro": "Cine gătește azi?",
+          "fr": "Qui fait à manger aujourd'hui ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.fierbe",
+      "level": "B1",
+      "tags": [
+        "theme:repas",
+        "gram:verbe"
+      ],
+      "ro": "a fierbe",
+      "fr": "bouillir ; faire bouillir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "fierb",
+        "prez3sg": "fierbe",
+        "participiu": "fiert"
+      },
+      "examples": [
+        {
+          "ro": "Apa fierbe, poți pune pastele.",
+          "fr": "L'eau bout, tu peux mettre les pâtes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.praji",
+      "level": "B1",
+      "tags": [
+        "theme:repas",
+        "gram:verbe"
+      ],
+      "ro": "a prăji",
+      "fr": "frire, faire revenir ; griller",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "prăjesc",
+        "prez3sg": "prăjește",
+        "participiu": "prăjit"
+      },
+      "examples": [
+        {
+          "ro": "Bunica prăjește plăcintele în ulei.",
+          "fr": "Grand-mère fait frire les plăcinte dans l'huile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.coace",
+      "level": "B1",
+      "tags": [
+        "theme:repas",
+        "gram:verbe"
+      ],
+      "ro": "a coace",
+      "fr": "cuire au four",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "coc",
+        "prez3sg": "coace",
+        "participiu": "copt"
+      },
+      "examples": [
+        {
+          "ro": "Mama coace cozonac de Paști.",
+          "fr": "Maman fait un cozonac (brioche) pour Pâques."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.taia",
+      "level": "B1",
+      "tags": [
+        "theme:repas",
+        "gram:verbe"
+      ],
+      "ro": "a tăia",
+      "fr": "couper",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "tai",
+        "prez3sg": "taie",
+        "participiu": "tăiat"
+      },
+      "examples": [
+        {
+          "ro": "Taie pâinea, te rog.",
+          "fr": "Coupe le pain, s'il te plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.amesteca",
+      "level": "B1",
+      "tags": [
+        "theme:repas",
+        "gram:verbe"
+      ],
+      "ro": "a amesteca",
+      "fr": "mélanger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "amestec",
+        "prez3sg": "amestecă",
+        "participiu": "amestecat"
+      },
+      "examples": [
+        {
+          "ro": "Amestecă bine smântâna cu usturoiul.",
+          "fr": "Mélange bien la crème avec l'ail."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.gusta",
+      "level": "B1",
+      "tags": [
+        "theme:repas",
+        "gram:verbe"
+      ],
+      "ro": "a gusta",
+      "fr": "goûter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "gust",
+        "prez3sg": "gustă",
+        "participiu": "gustat"
+      },
+      "examples": [
+        {
+          "ro": "Gustă și spune-mi dacă e destul de sărat.",
+          "fr": "Goûte et dis-moi si c'est assez salé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.se-satura",
+      "level": "B1",
+      "tags": [
+        "theme:repas",
+        "gram:verbe",
+        "gram:reflechi",
+        "gram:alternance-vocalique"
+      ],
+      "ro": "a se sătura",
+      "fr": "être rassasié ; (de qqch) en avoir assez",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "mă satur",
+        "prez3sg": "se satură",
+        "participiu": "săturat"
+      },
+      "examples": [
+        {
+          "ro": "Mulțumesc, m-am săturat.",
+          "fr": "Merci, je n'ai plus faim."
+        },
+        {
+          "ro": "M-am săturat de ploaia asta!",
+          "fr": "J'en ai marre de cette pluie !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.satul",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "sătul",
+      "fr": "rassasié",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "sătulă",
+        "mPl": "sătui",
+        "fPl": "sătule"
+      },
+      "examples": [
+        {
+          "ro": "Nu mai pot, sunt sătul.",
+          "fr": "Je n'en peux plus, je suis rassasié."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.flamand",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "flămând",
+      "fr": "affamé, qui a faim",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "flămândă",
+        "mPl": "flămânzi",
+        "fPl": "flămânde"
+      },
+      "examples": [
+        {
+          "ro": "Copiii vin flămânzi de la școală.",
+          "fr": "Les enfants rentrent de l'école affamés."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.gustos",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "gustos",
+      "fr": "savoureux, bon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "gustoasă",
+        "mPl": "gustoși",
+        "fPl": "gustoase"
+      },
+      "examples": [
+        {
+          "ro": "Ce supă gustoasă!",
+          "fr": "Quelle bonne soupe !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.sarat",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "sărat",
+      "fr": "salé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "sărată",
+        "mPl": "sărați",
+        "fPl": "sărate"
+      },
+      "examples": [
+        {
+          "ro": "Ciorba e prea sărată.",
+          "fr": "La ciorbă est trop salée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.acru",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "acru",
+      "fr": "aigre, acide",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "acră",
+        "mPl": "acri",
+        "fPl": "acre"
+      },
+      "examples": [
+        {
+          "ro": "Ciorba trebuie să fie puțin acră.",
+          "fr": "La ciorbă doit être un peu aigre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.usturoi",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "usturoi",
+      "fr": "ail",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "usturoiul"
+      },
+      "examples": [
+        {
+          "ro": "Nu pune prea mult usturoi!",
+          "fr": "Ne mets pas trop d'ail !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.ceapa",
+      "level": "B1",
+      "tags": [
+        "theme:repas",
+        "gram:alternance-vocalique"
+      ],
+      "ro": "ceapă",
+      "fr": "oignon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "ceapa",
+        "pl": "cepe",
+        "plDef": "cepele"
+      },
+      "examples": [
+        {
+          "ro": "Taie mărunt o ceapă.",
+          "fr": "Hache finement un oignon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.varza",
+      "level": "B1",
+      "tags": [
+        "theme:repas",
+        "gram:alternance-vocalique"
+      ],
+      "ro": "varză",
+      "fr": "chou",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "varza",
+        "pl": "verze",
+        "plDef": "verzele"
+      },
+      "examples": [
+        {
+          "ro": "Plăcintele cu varză sunt preferatele mele.",
+          "fr": "Les plăcinte au chou sont mes préférées."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.smantana",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "smântână",
+      "fr": "crème fraîche épaisse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "smântâna"
+      },
+      "examples": [
+        {
+          "ro": "Sarmalele se servesc cu smântână.",
+          "fr": "On sert les sarmale avec de la crème fraîche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.branza",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "brânză",
+      "fr": "fromage (surtout frais, de brebis ou de vache)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "brânza",
+        "pl": "brânzeturi",
+        "plDef": "brânzeturile"
+      },
+      "examples": [
+        {
+          "ro": "Am cumpărat brânză de oaie de la piață.",
+          "fr": "J'ai acheté du fromage de brebis au marché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.mamaliga",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "mămăligă",
+      "fr": "mămăligă, polenta de maïs",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "mămăliga",
+        "pl": "mămăligi",
+        "plDef": "mămăligile"
+      },
+      "examples": [
+        {
+          "ro": "Mămăliga cu brânză și smântână e un clasic.",
+          "fr": "La mămăligă avec du fromage et de la crème, c'est un classique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.sarmale",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "sarmale",
+      "fr": "sarmale (feuilles de chou ou de vigne farcies)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sg": "sarma",
+        "plDef": "sarmalele"
+      },
+      "examples": [
+        {
+          "ro": "De sărbători facem sarmale în foi de varză.",
+          "fr": "Pour les fêtes, on fait des sarmale dans des feuilles de chou."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.galuste",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "găluște",
+      "fr": "sarmale, feuilles farcies (en Moldavie)",
+      "md": {
+        "note": "En République de Moldavie (comme dans la Moldavie roumaine et en Bucovine), « găluște » désigne les sarmale (feuilles de chou ou de vigne farcies). Ailleurs en Roumanie, « găluște » désigne plutôt des boulettes de pâte, comme les « găluște cu prune »."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "plDef": "găluștele"
+      },
+      "examples": [
+        {
+          "ro": "Soacra a făcut găluște cu carne pentru toată familia.",
+          "fr": "Ma belle-mère a fait des feuilles farcies à la viande pour toute la famille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.placinta",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "plăcintă",
+      "fr": "plăcintă : galette fine farcie (fromage, chou, pommes de terre…)",
+      "md": {
+        "note": "En Moldavie, la plăcintă est une galette fine et farcie, souvent cuite à la poêle. En Roumanie, le mot désigne plutôt une tourte ou un gâteau cuit au four."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "plăcinta",
+        "pl": "plăcinte",
+        "plDef": "plăcintele"
+      },
+      "examples": [
+        {
+          "ro": "Bunica face plăcinte cu brânză în fiecare duminică.",
+          "fr": "Grand-mère fait des plăcinte au fromage tous les dimanches."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.zeama",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "zeamă",
+      "fr": "zeamă : soupe de poule aux nouilles maison",
+      "md": {
+        "note": "En Moldavie, « zeamă » (souvent « zeamă de găină ») est la soupe de poule aux nouilles maison, plat très courant, servi aussi aux fêtes et aux mariages. En roumain standard, « zeamă » signifie « jus, bouillon »."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "zeama"
+      },
+      "examples": [
+        {
+          "ro": "Duminică bunica face zeamă de găină.",
+          "fr": "Dimanche, grand-mère fait de la soupe de poule."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.compot",
+      "level": "B1",
+      "tags": [
+        "theme:repas",
+        "gram:genre-neutre"
+      ],
+      "ro": "compot",
+      "fr": "compote à boire (boisson de fruits cuits)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "compotul",
+        "pl": "compoturi",
+        "plDef": "compoturile"
+      },
+      "examples": [
+        {
+          "ro": "Vara bem compot de vișine rece.",
+          "fr": "L'été, on boit du compot de griottes bien frais (boisson aux fruits)."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.castravete",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "castravete",
+      "fr": "concombre ; castraveți murați : cornichons",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "castravetele",
+        "pl": "castraveți",
+        "plDef": "castraveții"
+      },
+      "examples": [
+        {
+          "ro": "Pune niște castraveți murați pe masă.",
+          "fr": "Mets des cornichons sur la table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.muraturi",
+      "level": "B1+",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "murături",
+      "fr": "légumes marinés (conserves au vinaigre ou en saumure)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "plDef": "murăturile"
+      },
+      "examples": [
+        {
+          "ro": "Toamna facem murături pentru toată iarna.",
+          "fr": "En automne, on fait des conserves de légumes pour tout l'hiver."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.vanata",
+      "level": "B1",
+      "tags": [
+        "theme:repas",
+        "gram:alternance-vocalique"
+      ],
+      "ro": "vânătă",
+      "fr": "aubergine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "vânăta",
+        "pl": "vinete",
+        "plDef": "vinetele"
+      },
+      "examples": [
+        {
+          "ro": "Salata de vinete e mai bună cu ceapă.",
+          "fr": "La salade d'aubergines est meilleure avec de l'oignon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.ardei",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "ardei",
+      "fr": "poivron ; ardei iute : piment",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "ardeiul",
+        "pl": "ardei",
+        "plDef": "ardeii"
+      },
+      "examples": [
+        {
+          "ro": "Azi la prânz avem ardei umpluți.",
+          "fr": "Aujourd'hui à midi, on a des poivrons farcis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.repas.cartof",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "cartof",
+      "fr": "pomme de terre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "cartoful",
+        "pl": "cartofi",
+        "plDef": "cartofii"
+      },
+      "examples": [
+        {
+          "ro": "Facem piure de cartofi?",
+          "fr": "On fait de la purée ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.repas.pofta-buna",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "Poftă bună!",
+      "fr": "Bon appétit !",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "— Poftă bună! — Mulțumesc, la fel!",
+          "fr": "— Bon appétit ! — Merci, à vous aussi !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.repas.multumesc-pentru-masa",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "Mulțumesc pentru masă!",
+      "fr": "Merci pour le repas !",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Mulțumim pentru masă, a fost foarte bună!",
+          "fr": "Merci pour le repas, c'était très bon !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.repas.sa-va-fie-de-bine",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "Să vă fie de bine!",
+      "fr": "Je vous en prie, ça m'a fait plaisir ! (réponse à « merci pour le repas »)",
+      "review": {
+        "status": "ok"
+      },
+      "literal": "Que cela vous soit bénéfique !",
+      "examples": [
+        {
+          "ro": "— Mulțumim pentru masă! — Să vă fie de bine!",
+          "fr": "— Merci pour le repas ! — Avec plaisir, que ça vous profite !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.repas.hai-la-masa",
+      "level": "B1",
+      "tags": [
+        "theme:repas",
+        "registre:familier"
+      ],
+      "ro": "Hai la masă!",
+      "fr": "À table !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "familier",
+      "examples": [
+        {
+          "ro": "Copii, hai la masă, se răcește mâncarea!",
+          "fr": "Les enfants, à table, ça refroidit !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.repas.mai-puneti-mi",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "Mai puneți-mi puțin, vă rog.",
+      "fr": "Resservez-moi un peu, s'il vous plaît.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Ce bună e zeama! Mai puneți-mi puțin, vă rog.",
+          "fr": "Qu'elle est bonne, cette soupe ! Resservez-moi un peu, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.repas.nu-mai-pot",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "Nu mai pot.",
+      "fr": "Je n'en peux plus (je n'ai plus faim).",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Nu mai pot, am mâncat prea mult.",
+          "fr": "Je n'en peux plus, j'ai trop mangé."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.repas.imi-dati-reteta",
+      "level": "B1",
+      "tags": [
+        "theme:repas"
+      ],
+      "ro": "Îmi dați rețeta?",
+      "fr": "Vous me donnez la recette ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Ce bună e plăcinta! Îmi dați rețeta?",
+          "fr": "Qu'elle est bonne, cette plăcintă ! Vous me donnez la recette ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.piata",
+      "level": "B1",
+      "tags": [
+        "theme:marche",
+        "gram:alternance-vocalique",
+        "lieu:chisinau"
+      ],
+      "ro": "piață",
+      "fr": "marché ; place (de ville)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "piața",
+        "pl": "piețe",
+        "plDef": "piețele"
+      },
+      "examples": [
+        {
+          "ro": "Sâmbăta merg la Piața Centrală.",
+          "fr": "Le samedi, je vais au Marché central."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.vanzatoare",
+      "level": "B1",
+      "tags": [
+        "theme:marche"
+      ],
+      "ro": "vânzătoare",
+      "fr": "vendeuse (masc. vânzător)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "vânzătoarea",
+        "pl": "vânzătoare",
+        "plDef": "vânzătoarele"
+      },
+      "examples": [
+        {
+          "ro": "Vânzătoarea mi-a dat să gust brânza.",
+          "fr": "La vendeuse m'a fait goûter le fromage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.taraba",
+      "level": "B1",
+      "tags": [
+        "theme:marche"
+      ],
+      "ro": "tarabă",
+      "fr": "étal, stand",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "taraba",
+        "pl": "tarabe",
+        "plDef": "tarabele"
+      },
+      "examples": [
+        {
+          "ro": "Taraba cu legume e lângă intrare.",
+          "fr": "L'étal de légumes est près de l'entrée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.pret",
+      "level": "B1",
+      "tags": [
+        "theme:marche",
+        "gram:genre-neutre"
+      ],
+      "ro": "preț",
+      "fr": "prix",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "prețul",
+        "pl": "prețuri",
+        "plDef": "prețurile"
+      },
+      "examples": [
+        {
+          "ro": "Prețurile au crescut mult anul ăsta.",
+          "fr": "Les prix ont beaucoup augmenté cette année."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.costa",
+      "level": "B1",
+      "tags": [
+        "theme:marche",
+        "gram:verbe"
+      ],
+      "ro": "a costa",
+      "fr": "coûter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez3sg": "costă",
+        "participiu": "costat"
+      },
+      "examples": [
+        {
+          "ro": "Cât costă un kilogram de mere?",
+          "fr": "Combien coûte un kilo de pommes ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.ieftin",
+      "level": "B1",
+      "tags": [
+        "theme:marche"
+      ],
+      "ro": "ieftin",
+      "fr": "bon marché, pas cher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "ieftină",
+        "mPl": "ieftini",
+        "fPl": "ieftine"
+      },
+      "examples": [
+        {
+          "ro": "La piață legumele sunt mai ieftine decât la supermarket.",
+          "fr": "Au marché, les légumes sont moins chers qu'au supermarché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.scump",
+      "level": "B1",
+      "tags": [
+        "theme:marche"
+      ],
+      "ro": "scump",
+      "fr": "cher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "scumpă",
+        "mPl": "scumpi",
+        "fPl": "scumpe"
+      },
+      "examples": [
+        {
+          "ro": "Strugurii sunt cam scumpi azi.",
+          "fr": "Le raisin est un peu cher aujourd'hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.proaspat",
+      "level": "B1",
+      "tags": [
+        "theme:marche",
+        "gram:alternance-vocalique"
+      ],
+      "ro": "proaspăt",
+      "fr": "frais",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "proaspătă",
+        "mPl": "proaspeți",
+        "fPl": "proaspete"
+      },
+      "examples": [
+        {
+          "ro": "Ouăle sunt proaspete, de azi-dimineață.",
+          "fr": "Les œufs sont frais, de ce matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.copt",
+      "level": "B1",
+      "tags": [
+        "theme:marche",
+        "gram:alternance-vocalique"
+      ],
+      "ro": "copt",
+      "fr": "mûr (fruit) ; cuit au four",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "coaptă",
+        "mPl": "copți",
+        "fPl": "coapte"
+      },
+      "examples": [
+        {
+          "ro": "Caisele astea nu sunt încă coapte.",
+          "fr": "Ces abricots ne sont pas encore mûrs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.jumatate",
+      "level": "B1",
+      "tags": [
+        "theme:marche"
+      ],
+      "ro": "jumătate",
+      "fr": "moitié ; o jumătate de… : un demi-…",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "jumătatea",
+        "pl": "jumătăți",
+        "plDef": "jumătățile"
+      },
+      "examples": [
+        {
+          "ro": "Dați-mi o jumătate de kilogram de brânză.",
+          "fr": "Donnez-moi une livre de fromage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.bucata",
+      "level": "B1",
+      "tags": [
+        "theme:marche"
+      ],
+      "ro": "bucată",
+      "fr": "morceau ; pièce",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "bucata",
+        "pl": "bucăți",
+        "plDef": "bucățile"
+      },
+      "examples": [
+        {
+          "ro": "Cât costă bucata?",
+          "fr": "Combien coûte la pièce ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.legatura",
+      "level": "B1",
+      "tags": [
+        "theme:marche"
+      ],
+      "ro": "legătură",
+      "fr": "botte (de persil, d'oignons…) ; lien",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "legătura",
+        "pl": "legături",
+        "plDef": "legăturile"
+      },
+      "examples": [
+        {
+          "ro": "O legătură de mărar, vă rog.",
+          "fr": "Une botte d'aneth, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.punga",
+      "level": "B1",
+      "tags": [
+        "theme:marche"
+      ],
+      "ro": "pungă",
+      "fr": "sachet, sac (en plastique ou en papier)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "punga",
+        "pl": "pungi",
+        "plDef": "pungile"
+      },
+      "examples": [
+        {
+          "ro": "Vă trebuie o pungă?",
+          "fr": "Il vous faut un sachet ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.pachet",
+      "level": "B1",
+      "tags": [
+        "theme:marche",
+        "gram:genre-neutre"
+      ],
+      "ro": "pachet",
+      "fr": "sachet en plastique (en Moldavie) ; paquet",
+      "md": {
+        "note": "En Moldavie, on dit couramment « pachet » pour le sachet en plastique (influence probable du russe « пакет »). En roumain standard, on dit « pungă » ; « pachet » y signifie « paquet, colis »."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "pachetul",
+        "pl": "pachete",
+        "plDef": "pachetele"
+      },
+      "examples": [
+        {
+          "ro": "Aveți un pachet? Nu mi-am luat geanta.",
+          "fr": "Vous avez un sachet ? Je n'ai pas pris mon sac."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.rest",
+      "level": "B1",
+      "tags": [
+        "theme:marche",
+        "gram:genre-neutre"
+      ],
+      "ro": "rest",
+      "fr": "monnaie (rendue) ; reste",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "restul",
+        "pl": "resturi",
+        "plDef": "resturile"
+      },
+      "examples": [
+        {
+          "ro": "Păstrați restul!",
+          "fr": "Gardez la monnaie !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.maruntis",
+      "level": "B1+",
+      "tags": [
+        "theme:marche",
+        "gram:genre-neutre"
+      ],
+      "ro": "mărunțiș",
+      "fr": "petite monnaie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "mărunțișul"
+      },
+      "examples": [
+        {
+          "ro": "N-am mărunțiș. Aveți rest de la două sute?",
+          "fr": "Je n'ai pas de monnaie. Vous pouvez me rendre sur deux cents ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.reducere",
+      "level": "B1",
+      "tags": [
+        "theme:marche"
+      ],
+      "ro": "reducere",
+      "fr": "réduction, remise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "reducerea",
+        "pl": "reduceri",
+        "plDef": "reducerile"
+      },
+      "examples": [
+        {
+          "ro": "Dacă iau trei kilograme, îmi faceți o reducere?",
+          "fr": "Si j'en prends trois kilos, vous me faites une réduction ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.cantari",
+      "level": "B1",
+      "tags": [
+        "theme:marche",
+        "gram:verbe"
+      ],
+      "ro": "a cântări",
+      "fr": "peser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "cântăresc",
+        "prez3sg": "cântărește",
+        "participiu": "cântărit"
+      },
+      "examples": [
+        {
+          "ro": "Îmi cântăriți, vă rog, roșiile astea?",
+          "fr": "Vous pouvez me peser ces tomates, s'il vous plaît ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.alege",
+      "level": "B1",
+      "tags": [
+        "theme:marche",
+        "gram:verbe"
+      ],
+      "ro": "a alege",
+      "fr": "choisir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "aleg",
+        "prez3sg": "alege",
+        "participiu": "ales"
+      },
+      "examples": [
+        {
+          "ro": "Pot să aleg eu merele?",
+          "fr": "Je peux choisir les pommes moi-même ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.se-tocmi",
+      "level": "B1+",
+      "tags": [
+        "theme:marche",
+        "gram:verbe",
+        "gram:reflechi"
+      ],
+      "ro": "a se tocmi",
+      "fr": "marchander",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "mă tocmesc",
+        "prez3sg": "se tocmește",
+        "participiu": "tocmit"
+      },
+      "examples": [
+        {
+          "ro": "La piață toată lumea se tocmește.",
+          "fr": "Au marché, tout le monde marchande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.leu",
+      "level": "B1",
+      "tags": [
+        "theme:marche",
+        "gram:numeraux"
+      ],
+      "ro": "leu",
+      "fr": "leu (monnaie moldave et roumaine)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "leul",
+        "pl": "lei",
+        "plDef": "leii"
+      },
+      "examples": [
+        {
+          "ro": "Costă douăzeci și cinci de lei.",
+          "fr": "Ça coûte vingt-cinq lei."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.ban",
+      "level": "B1",
+      "tags": [
+        "theme:marche"
+      ],
+      "ro": "ban",
+      "fr": "ban (centime) ; au pluriel bani : argent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "banul",
+        "pl": "bani",
+        "plDef": "banii"
+      },
+      "examples": [
+        {
+          "ro": "N-am destui bani la mine.",
+          "fr": "Je n'ai pas assez d'argent sur moi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.strugure",
+      "level": "B1",
+      "tags": [
+        "theme:marche"
+      ],
+      "ro": "strugure",
+      "fr": "raisin (au pluriel : des raisins, du raisin)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "strugurele",
+        "pl": "struguri",
+        "plDef": "strugurii"
+      },
+      "examples": [
+        {
+          "ro": "Strugurii din Moldova sunt foarte dulci.",
+          "fr": "Le raisin de Moldavie est très sucré."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.poama",
+      "level": "B1",
+      "tags": [
+        "theme:marche"
+      ],
+      "ro": "poamă",
+      "fr": "raisin (en Moldavie)",
+      "md": {
+        "note": "En Moldavie, on dit couramment « poamă » (collectif, au singulier) pour le raisin ; « struguri » est le terme standard, plus livresque là-bas. En roumain standard, « poamă » signifie « fruit »."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "poama"
+      },
+      "examples": [
+        {
+          "ro": "Anul ăsta poama s-a copt devreme.",
+          "fr": "Cette année, le raisin a mûri tôt."
+        },
+        {
+          "ro": "Am cumpărat două kilograme de poamă pentru vin.",
+          "fr": "J'ai acheté deux kilos de raisin pour le vin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.nuca",
+      "level": "B1",
+      "tags": [
+        "theme:marche"
+      ],
+      "ro": "nucă",
+      "fr": "noix",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "nuca",
+        "pl": "nuci",
+        "plDef": "nucile"
+      },
+      "examples": [
+        {
+          "ro": "Bunica pune nuci în cozonac.",
+          "fr": "Grand-mère met des noix dans le cozonac."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.caisa",
+      "level": "B1",
+      "tags": [
+        "theme:marche"
+      ],
+      "ro": "caisă",
+      "fr": "abricot",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "caisa",
+        "pl": "caise",
+        "plDef": "caisele"
+      },
+      "examples": [
+        {
+          "ro": "Am luat un kilogram de caise pentru compot.",
+          "fr": "J'ai pris un kilo d'abricots pour la compote."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.ou",
+      "level": "B1",
+      "tags": [
+        "theme:marche",
+        "gram:pluriel-irregulier",
+        "gram:genre-neutre"
+      ],
+      "ro": "ou",
+      "fr": "œuf",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "oul",
+        "pl": "ouă",
+        "plDef": "ouăle"
+      },
+      "examples": [
+        {
+          "ro": "Zece ouă de casă, vă rog.",
+          "fr": "Dix œufs fermiers, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.rosie",
+      "level": "B1",
+      "tags": [
+        "theme:marche"
+      ],
+      "ro": "roșie",
+      "fr": "tomate",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "roșia",
+        "pl": "roșii",
+        "plDef": "roșiile"
+      },
+      "examples": [
+        {
+          "ro": "Roșiile de la țară au alt gust.",
+          "fr": "Les tomates de la campagne ont un autre goût."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.patlagele-rosii",
+      "level": "B1",
+      "tags": [
+        "theme:marche"
+      ],
+      "ro": "pătlăgele roșii",
+      "fr": "tomates (en Moldavie)",
+      "md": {
+        "note": "En Moldavie, on entend « pătlăgele roșii » pour les tomates, surtout à la campagne et chez les aînés ; « roșii » (standard) est aussi très courant, notamment à Chișinău."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sg": "pătlăgea roșie",
+        "plDef": "pătlăgelele roșii"
+      },
+      "examples": [
+        {
+          "ro": "Un kilogram de pătlăgele roșii, vă rog.",
+          "fr": "Un kilo de tomates, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.patlagele-vinete",
+      "level": "B1",
+      "tags": [
+        "theme:marche"
+      ],
+      "ro": "pătlăgele vinete",
+      "fr": "aubergines (en Moldavie)",
+      "md": {
+        "note": "« Pătlăgele vinete » (aubergines) est courant en Moldavie et dans une partie de la Roumanie ; le standard dit « vinete »."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sg": "pătlăgea vânătă",
+        "plDef": "pătlăgelele vinete"
+      },
+      "examples": [
+        {
+          "ro": "Fac salată din pătlăgele vinete coapte.",
+          "fr": "Je fais une salade d'aubergines grillées."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.marar",
+      "level": "B1",
+      "tags": [
+        "theme:marche"
+      ],
+      "ro": "mărar",
+      "fr": "aneth",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "mărarul"
+      },
+      "examples": [
+        {
+          "ro": "Pune mărar în supă.",
+          "fr": "Mets de l'aneth dans la soupe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.patrunjel",
+      "level": "B1",
+      "tags": [
+        "theme:marche"
+      ],
+      "ro": "pătrunjel",
+      "fr": "persil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "pătrunjelul"
+      },
+      "examples": [
+        {
+          "ro": "O legătură de pătrunjel costă cinci lei.",
+          "fr": "Une botte de persil coûte cinq lei."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.marche.verdeata",
+      "level": "B1",
+      "tags": [
+        "theme:marche"
+      ],
+      "ro": "verdeață",
+      "fr": "fines herbes (aneth, persil, ciboule…)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "verdeața",
+        "pl": "verdețuri",
+        "plDef": "verdețurile"
+      },
+      "examples": [
+        {
+          "ro": "Salata e mai bună cu multă verdeață.",
+          "fr": "La salade est meilleure avec beaucoup de fines herbes."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.marche.cat-va-dau",
+      "level": "B1",
+      "tags": [
+        "theme:marche"
+      ],
+      "ro": "Cât vă dau?",
+      "fr": "Combien je vous dois ?",
+      "review": {
+        "status": "ok"
+      },
+      "literal": "Combien je vous donne ?",
+      "examples": [
+        {
+          "ro": "Cât vă dau pentru tot?",
+          "fr": "Combien je vous dois pour le tout ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.marche.cat-face",
+      "level": "B1",
+      "tags": [
+        "theme:marche",
+        "registre:familier"
+      ],
+      "ro": "Cât face?",
+      "fr": "Ça fait combien ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "familier",
+      "examples": [
+        {
+          "ro": "Cât face cu totul?",
+          "fr": "Ça fait combien en tout ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.marche.mai-doriti-ceva",
+      "level": "B1",
+      "tags": [
+        "theme:marche"
+      ],
+      "ro": "Mai doriți ceva?",
+      "fr": "Vous désirez autre chose ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "— Mai doriți ceva? — Nu, asta-i tot, mulțumesc.",
+          "fr": "— Vous désirez autre chose ? — Non, c'est tout, merci."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.marche.pot-sa-gust",
+      "level": "B1",
+      "tags": [
+        "theme:marche"
+      ],
+      "ro": "Pot să gust?",
+      "fr": "Je peux goûter ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Pot să gust brânza înainte s-o cumpăr?",
+          "fr": "Je peux goûter le fromage avant de l'acheter ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.marche.e-de-casa",
+      "level": "B1",
+      "tags": [
+        "theme:marche"
+      ],
+      "ro": "E de casă?",
+      "fr": "C'est fait maison ? (ou : de la ferme ?)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Smântâna e de casă?",
+          "fr": "La crème est faite maison ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.marche.nu-mi-lasati-mai-ieftin",
+      "level": "B1",
+      "tags": [
+        "theme:marche",
+        "registre:familier"
+      ],
+      "ro": "Nu-mi lăsați mai ieftin?",
+      "fr": "Vous me faites un prix ?",
+      "review": {
+        "status": "doute",
+        "note": "Formule de marchandage orale : vérifier qu'elle est naturelle (variante : « Îmi lăsați mai ieftin? »)."
+      },
+      "register": "familier",
+      "literal": "Vous ne me laissez pas moins cher ?",
+      "examples": [
+        {
+          "ro": "Iau două kilograme. Nu-mi lăsați mai ieftin?",
+          "fr": "J'en prends deux kilos. Vous me faites un prix ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.marche.dati-mi-va-rog",
+      "level": "B1",
+      "tags": [
+        "theme:marche",
+        "gram:imperatif"
+      ],
+      "ro": "Dați-mi, vă rog, …",
+      "fr": "Donnez-moi, s'il vous plaît…",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Dați-mi, vă rog, un kilogram de roșii.",
+          "fr": "Donnez-moi un kilo de tomates, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.rutiera",
+      "level": "B1",
+      "tags": [
+        "theme:transport",
+        "lieu:chisinau"
+      ],
+      "ro": "rutieră",
+      "fr": "minibus (marchroutka)",
+      "md": {
+        "note": "Mot courant en Moldavie. En Roumanie, on dit plutôt « microbuz » ou « maxi-taxi ». À l'oral, on entend aussi « marșrutca », du russe."
+      },
+      "review": {
+        "status": "natif-requis",
+        "note": "Confirmer la forme orale « marșrutca »."
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "rutiera",
+        "pl": "rutiere",
+        "plDef": "rutierele"
+      },
+      "examples": [
+        {
+          "ro": "Iau rutiera până la Orhei.",
+          "fr": "Je prends le minibus jusqu'à Orhei."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.troleibuz",
+      "level": "B1",
+      "tags": [
+        "theme:transport",
+        "lieu:chisinau",
+        "gram:genre-neutre"
+      ],
+      "ro": "troleibuz",
+      "fr": "trolleybus",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "troleibuzul",
+        "pl": "troleibuze",
+        "plDef": "troleibuzele"
+      },
+      "examples": [
+        {
+          "ro": "Iau troleibuzul până în centru.",
+          "fr": "Je prends le trolleybus jusqu'au centre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.autogara",
+      "level": "B1",
+      "tags": [
+        "theme:transport"
+      ],
+      "ro": "autogară",
+      "fr": "gare routière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "autogara",
+        "pl": "autogări",
+        "plDef": "autogările"
+      },
+      "examples": [
+        {
+          "ro": "Rutierele spre Orhei pleacă de la autogară.",
+          "fr": "Les minibus pour Orhei partent de la gare routière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.gara",
+      "level": "B1",
+      "tags": [
+        "theme:transport"
+      ],
+      "ro": "gară",
+      "fr": "gare (ferroviaire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "gara",
+        "pl": "gări",
+        "plDef": "gările"
+      },
+      "examples": [
+        {
+          "ro": "Trenul pleacă din gară la ora șapte.",
+          "fr": "Le train part de la gare à sept heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.bilet",
+      "level": "B1",
+      "tags": [
+        "theme:transport",
+        "gram:genre-neutre"
+      ],
+      "ro": "bilet",
+      "fr": "billet, ticket",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "biletul",
+        "pl": "bilete",
+        "plDef": "biletele"
+      },
+      "examples": [
+        {
+          "ro": "Am cumpărat biletele de autobuz pe internet.",
+          "fr": "J'ai acheté les billets de bus sur internet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.statie",
+      "level": "B1",
+      "tags": [
+        "theme:transport"
+      ],
+      "ro": "stație",
+      "fr": "arrêt (de bus) ; station",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "stația",
+        "pl": "stații",
+        "plDef": "stațiile"
+      },
+      "examples": [
+        {
+          "ro": "Ne vedem la stația de lângă piață.",
+          "fr": "On se retrouve à l'arrêt près du marché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.cobori",
+      "level": "B1",
+      "tags": [
+        "theme:transport",
+        "gram:verbe",
+        "gram:alternance-vocalique"
+      ],
+      "ro": "a coborî",
+      "fr": "descendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "cobor",
+        "prez3sg": "coboară",
+        "participiu": "coborât"
+      },
+      "examples": [
+        {
+          "ro": "Cobor la următoarea stație.",
+          "fr": "Je descends au prochain arrêt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.urca",
+      "level": "B1",
+      "tags": [
+        "theme:transport",
+        "gram:verbe"
+      ],
+      "ro": "a urca",
+      "fr": "monter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "urc",
+        "prez3sg": "urcă",
+        "participiu": "urcat"
+      },
+      "examples": [
+        {
+          "ro": "Urcați repede, pleacă rutiera!",
+          "fr": "Montez vite, le minibus part !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.se-grabi",
+      "level": "B1",
+      "tags": [
+        "theme:transport",
+        "gram:verbe",
+        "gram:reflechi"
+      ],
+      "ro": "a se grăbi",
+      "fr": "se dépêcher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "mă grăbesc",
+        "prez3sg": "se grăbește",
+        "participiu": "grăbit"
+      },
+      "examples": [
+        {
+          "ro": "Grăbește-te, pierdem autobuzul!",
+          "fr": "Dépêche-toi, on va rater le bus !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.intarzia",
+      "level": "B1",
+      "tags": [
+        "theme:transport",
+        "gram:verbe"
+      ],
+      "ro": "a întârzia",
+      "fr": "être en retard ; retarder",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "întârzii",
+        "prez3sg": "întârzie",
+        "participiu": "întârziat"
+      },
+      "examples": [
+        {
+          "ro": "Rutiera a întârziat o jumătate de oră.",
+          "fr": "Le minibus a eu une demi-heure de retard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.ajunge",
+      "level": "B1",
+      "tags": [
+        "theme:transport",
+        "gram:verbe"
+      ],
+      "ro": "a ajunge",
+      "fr": "arriver ; suffire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "ajung",
+        "prez3sg": "ajunge",
+        "participiu": "ajuns"
+      },
+      "examples": [
+        {
+          "ro": "La ce oră ajungem la Soroca?",
+          "fr": "À quelle heure arrive-t-on à Soroca ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.opri",
+      "level": "B1",
+      "tags": [
+        "theme:transport",
+        "gram:verbe"
+      ],
+      "ro": "a opri",
+      "fr": "arrêter ; s'arrêter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "opresc",
+        "prez3sg": "oprește",
+        "participiu": "oprit"
+      },
+      "examples": [
+        {
+          "ro": "Opriți aici, vă rog!",
+          "fr": "Arrêtez-vous ici, s'il vous plaît !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.schimba",
+      "level": "B1",
+      "tags": [
+        "theme:transport",
+        "gram:verbe"
+      ],
+      "ro": "a schimba",
+      "fr": "changer (de bus, de train) ; échanger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "schimb",
+        "prez3sg": "schimbă",
+        "participiu": "schimbat"
+      },
+      "examples": [
+        {
+          "ro": "Trebuie să schimbați rutiera la Bălți.",
+          "fr": "Vous devez changer de minibus à Bălți."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.sofer",
+      "level": "B1",
+      "tags": [
+        "theme:transport"
+      ],
+      "ro": "șofer",
+      "fr": "chauffeur, conducteur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "șoferul",
+        "pl": "șoferi",
+        "plDef": "șoferii"
+      },
+      "examples": [
+        {
+          "ro": "Șoferul nu oprește dacă nu-i spui.",
+          "fr": "Le chauffeur ne s'arrête pas si tu ne le lui dis pas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.taxatoare",
+      "level": "B1",
+      "tags": [
+        "theme:transport",
+        "lieu:chisinau"
+      ],
+      "ro": "taxatoare",
+      "fr": "receveuse (qui vend les tickets à bord)",
+      "md": {
+        "note": "À Chișinău, une receveuse vendait traditionnellement les tickets à bord des trolleybus et des bus ; le paiement électronique progresse, situation actuelle à vérifier. Mot surtout entendu en Moldavie (masculin : taxator)."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "taxatoarea",
+        "pl": "taxatoare",
+        "plDef": "taxatoarele"
+      },
+      "examples": [
+        {
+          "ro": "Plătiți biletul la taxatoare.",
+          "fr": "Payez le ticket à la receveuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.calator",
+      "level": "B1",
+      "tags": [
+        "theme:transport"
+      ],
+      "ro": "călător",
+      "fr": "voyageur, passager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "călătorul",
+        "pl": "călători",
+        "plDef": "călătorii"
+      },
+      "examples": [
+        {
+          "ro": "Rutiera era plină de călători.",
+          "fr": "Le minibus était plein de passagers."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.calatorie",
+      "level": "B1",
+      "tags": [
+        "theme:transport"
+      ],
+      "ro": "călătorie",
+      "fr": "voyage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "călătoria",
+        "pl": "călătorii",
+        "plDef": "călătoriile"
+      },
+      "examples": [
+        {
+          "ro": "Călătorie plăcută!",
+          "fr": "Bon voyage !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.loc",
+      "level": "B1",
+      "tags": [
+        "theme:transport",
+        "gram:genre-neutre"
+      ],
+      "ro": "loc",
+      "fr": "place ; endroit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "locul",
+        "pl": "locuri",
+        "plDef": "locurile"
+      },
+      "examples": [
+        {
+          "ro": "E liber locul acesta?",
+          "fr": "Cette place est libre ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.traseu",
+      "level": "B1",
+      "tags": [
+        "theme:transport",
+        "gram:genre-neutre"
+      ],
+      "ro": "traseu",
+      "fr": "itinéraire ; ligne (de bus, de minibus)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "traseul",
+        "pl": "trasee",
+        "plDef": "traseele"
+      },
+      "examples": [
+        {
+          "ro": "Ce traseu face rutiera asta?",
+          "fr": "Quel trajet fait ce minibus ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.drum",
+      "level": "B1",
+      "tags": [
+        "theme:transport",
+        "gram:genre-neutre"
+      ],
+      "ro": "drum",
+      "fr": "route ; chemin ; trajet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "drumul",
+        "pl": "drumuri",
+        "plDef": "drumurile"
+      },
+      "examples": [
+        {
+          "ro": "Drumul până la Cahul durează vreo trei ore.",
+          "fr": "Le trajet jusqu'à Cahul prend environ trois heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.semafor",
+      "level": "B1",
+      "tags": [
+        "theme:transport",
+        "gram:genre-neutre"
+      ],
+      "ro": "semafor",
+      "fr": "feu (de circulation)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "semaforul",
+        "pl": "semafoare",
+        "plDef": "semafoarele"
+      },
+      "examples": [
+        {
+          "ro": "Opriți după semafor, vă rog.",
+          "fr": "Arrêtez-vous après le feu, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.colt",
+      "level": "B1",
+      "tags": [
+        "theme:transport",
+        "gram:genre-neutre"
+      ],
+      "ro": "colț",
+      "fr": "coin (de rue)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "colțul",
+        "pl": "colțuri",
+        "plDef": "colțurile"
+      },
+      "examples": [
+        {
+          "ro": "Stația e după colț.",
+          "fr": "L'arrêt est juste au coin de la rue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.aglomerat",
+      "level": "B1",
+      "tags": [
+        "theme:transport"
+      ],
+      "ro": "aglomerat",
+      "fr": "bondé, encombré",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "aglomerată",
+        "mPl": "aglomerați",
+        "fPl": "aglomerate"
+      },
+      "examples": [
+        {
+          "ro": "Dimineața rutierele sunt foarte aglomerate.",
+          "fr": "Le matin, les minibus sont bondés."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.bagaj",
+      "level": "B1",
+      "tags": [
+        "theme:transport",
+        "gram:genre-neutre"
+      ],
+      "ro": "bagaj",
+      "fr": "bagage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "bagajul",
+        "pl": "bagaje",
+        "plDef": "bagajele"
+      },
+      "examples": [
+        {
+          "ro": "Puneți bagajele în portbagaj.",
+          "fr": "Mettez les bagages dans le coffre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.cursa",
+      "level": "B1",
+      "tags": [
+        "theme:transport"
+      ],
+      "ro": "cursă",
+      "fr": "liaison, trajet (bus, avion) ; course",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "cursa",
+        "pl": "curse",
+        "plDef": "cursele"
+      },
+      "examples": [
+        {
+          "ro": "Ultima cursă spre Orhei e la ora opt.",
+          "fr": "Le dernier départ pour Orhei est à huit heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.vama",
+      "level": "B1",
+      "tags": [
+        "theme:transport",
+        "gram:alternance-vocalique"
+      ],
+      "ro": "vamă",
+      "fr": "douane",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "vama",
+        "pl": "vămi",
+        "plDef": "vămile"
+      },
+      "examples": [
+        {
+          "ro": "La vamă am stat două ore.",
+          "fr": "On est restés deux heures à la douane."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.granita",
+      "level": "B1",
+      "tags": [
+        "theme:transport"
+      ],
+      "ro": "graniță",
+      "fr": "frontière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "granița",
+        "pl": "granițe",
+        "plDef": "granițele"
+      },
+      "examples": [
+        {
+          "ro": "Am trecut granița noaptea.",
+          "fr": "Nous avons passé la frontière de nuit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.dus-intors",
+      "level": "B1",
+      "tags": [
+        "theme:transport"
+      ],
+      "ro": "dus-întors",
+      "fr": "aller-retour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "ro": "Un bilet dus-întors la Bălți, vă rog.",
+          "fr": "Un aller-retour pour Bălți, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.transport.pe-jos",
+      "level": "B1",
+      "tags": [
+        "theme:transport"
+      ],
+      "ro": "pe jos",
+      "fr": "à pied",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Până la piață mergem pe jos.",
+          "fr": "Jusqu'au marché, on y va à pied."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.transport.coborati-la-urmatoarea",
+      "level": "B1",
+      "tags": [
+        "theme:transport"
+      ],
+      "ro": "Coborâți la următoarea?",
+      "fr": "Vous descendez au prochain arrêt ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Nu vă supărați, coborâți la următoarea?",
+          "fr": "Excusez-moi, vous descendez au prochain arrêt ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.transport.transmiteti-va-rog",
+      "level": "B1",
+      "tags": [
+        "theme:transport"
+      ],
+      "ro": "Transmiteți, vă rog!",
+      "fr": "Faites passer, s'il vous plaît ! (l'argent au chauffeur)",
+      "md": {
+        "note": "Dans les rutiere, on fait passer l'argent de main en main jusqu'au chauffeur. Usage typiquement moldave, probablement calqué sur le russe « передайте »."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "examples": [
+        {
+          "ro": "Transmiteți, vă rog, banii șoferului.",
+          "fr": "Faites passer l'argent au chauffeur, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.transport.drum-bun",
+      "level": "B1",
+      "tags": [
+        "theme:transport"
+      ],
+      "ro": "Drum bun!",
+      "fr": "Bon voyage ! ; bonne route !",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Drum bun și sunați-ne când ajungeți!",
+          "fr": "Bon voyage, et appelez-nous quand vous arrivez !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.transport.cat-costa-biletul",
+      "level": "B1",
+      "tags": [
+        "theme:transport"
+      ],
+      "ro": "Cât costă biletul până la…?",
+      "fr": "Combien coûte le billet jusqu'à… ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Cât costă biletul până la Orhei?",
+          "fr": "Combien coûte le billet jusqu'à Orhei ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.transport.mergeti-prin-centru",
+      "level": "B1",
+      "tags": [
+        "theme:transport"
+      ],
+      "ro": "Mergeți prin centru?",
+      "fr": "Vous passez par le centre ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Scuzați, mergeți prin centru?",
+          "fr": "Pardon, vous passez par le centre ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.transport.am-pierdut-rutiera",
+      "level": "B1",
+      "tags": [
+        "theme:transport"
+      ],
+      "ro": "Am pierdut rutiera.",
+      "fr": "J'ai raté le minibus.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Am pierdut ultima rutieră, iau un taxi.",
+          "fr": "J'ai raté le dernier minibus, je prends un taxi."
+        }
+      ]
+    }
+  ]
+}

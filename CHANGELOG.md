@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.2.0 — non publiée
+## 0.2.0 — 2026-12-09
 
 Écran Réviser (phase 2, deuxième étape), d'après les maquettes validées R0, R1, R2, S3, S6, S8.
 
@@ -12,6 +12,8 @@
 - Carte FR→RO débloquée à 7 jours de stabilité et au moins 2 rappels réussis.
 - Packs embarqués : tout fichier de content/packs/ est installé au démarrage, les cartes manquantes sont créées sans toucher à la progression. Jeu d'exemple chargé seulement en mode dev.
 - 37 tests automatisés (file du jour, session, installation des packs, enregistrement des notes).
+- Contenu : premier pack « Famille et quotidien » (core.b1.famille-quotidien 1.0.0), 189 éléments (famille élargie, politesse, repas, marché, transports), relu par un agent relecteur ; 14 éléments MD à faire vérifier par un natif.
+- IDs du pack ajoutés à content/published-ids.json (aucun ne pourra disparaître sans passer en deprecated).
 
 ## 0.1.0 — 2026-12-09
 
