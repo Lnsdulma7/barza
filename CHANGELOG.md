@@ -13,7 +13,14 @@ Gamification, 1re étape (phase 4), d'après les maquettes validées du lot 8 (A
 - Fin de session (S3) : XP détaillée par catégorie, bonus de combo, réponses comptées moins, erreurs à 0, objectif du jour et série ; lien vers le barème (X1).
 - Profil : XP totale, série et record, gels. Statistiques : l'objectif est ramené en cartes (≈ XP / 10).
 - Pas de nouvelle version de la base ni de la sauvegarde : les jours figés vont dans la table `xpLog` existante, une sauvegarde plus ancienne est recalculée à l'identique (testé).
-- 31 nouveaux tests (barème, combo, anti-farming, résumé de session, série et gels, jours figés, bonus de leçon, aller-retour de sauvegarde) : 249 au total.
+- 31 nouveaux tests (barème, combo, anti-farming, résumé de session, série et gels, jours figés, bonus de leçon, aller-retour de sauvegarde) : 259 au total avec la vérification de l’ordre des réponses.
+
+Aussi dans cette version (vérification demandée par Léo) :
+
+- Vérification de l'ordre des réponses (signalé par Léo : « en compréhension orale, la bonne réponse était souvent la première ») : pas de biais trouvé. Test de niveau, quiz, grammaire et conjugaisons mélangent déjà les choix avec un Fisher-Yates correct, et le contenu n'est pas en cause puisqu'il est mélangé à l'affichage. Sur 70 000 tirages du bloc écoute, la bonne réponse sort en position 1 à 4 à 24,8 / 25,2 / 24,9 / 25,1 %.
+- Le test de niveau utilise désormais le même mélange que le reste de l'app (une seule implémentation).
+- 10 nouveaux tests de répartition des positions (test de niveau par bloc, QCM du quiz dans les deux sens, grammaire, conjugaisons) : 230 au total.
+
 
 ## 0.9.1 — 2026-12-09
 
