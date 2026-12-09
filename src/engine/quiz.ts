@@ -309,7 +309,7 @@ export function themeLabel(slug: string): string {
 /**
  * Éléments retenus pour le quiz, dans l'ordre de priorité :
  * d'abord ceux déjà vus en révision (mélangés), puis les autres (mélangés).
- * (Décision par défaut, à confirmer par Léo.)
+ * (Validé par Léo le 2026-12-09.)
  */
 export function selectItems(
   items: CardItem[],
@@ -419,7 +419,7 @@ export function isRetry(q: Question): boolean {
 }
 
 /**
- * Effet d'une erreur sur le planning des révisions (décision par défaut) :
+ * Effet d'une erreur sur le planning des révisions (validé par Léo le 2026-12-09) :
  * une carte déjà apprise redevient due tout de suite ; sa mémoire (stabilité) n'est pas touchée,
  * c'est la prochaine révision qui notera vraiment le rappel. Les cartes nouvelles ne bougent pas.
  */
