@@ -176,6 +176,20 @@ describe('enregistrement en base', () => {
     expect(groups[0]).toMatchObject({ id: 'conj:imperfect', label: 'Conjugaison · Imparfait', count: 1, examples: [{ wrong: 'mergeam', right: 'mergeau' }] })
   })
 
+  it('le journal d\'erreurs (contexte de progression) reconnaît les verbes des packs installés', async () => {
+    const { loadProgressContext } = await import('../src/db/progress-data')
+    const db = new BarzaDB('t-conj-journal')
+    await db.packs.put({ id: pack.pack.id, version: pack.pack.version, source: 'embarqué', installedAt: now, data: pack })
+    const v = V('merge')
+    const cells = slots(v, 'prezent')
+    const answers = ['merg', 'mergi', 'merge', 'mergem', 'mergeți', 'merg']
+    await recordTable(v.id, 'prezent', cells, answers, answers.map((a, i) => gradeForm(a, cells[i].accepted)), 'tableau', now, db)
+    await recordTable(v.id, 'prezent', cells, ['merg', 'mergi', 'merge', 'mergem', 'mergeți', 'mergi'], cells.map((c, i) => gradeForm(i === 5 ? 'mergi' : answers[i], c.accepted)), 'tableau', now, db)
+    const ctx = await loadProgressContext(db)
+    const groups = groupErrors(ctx.attempts, ctx.items, undefined, ctx.verbs, ctx.grammar)
+    expect(groups.map((g) => g.id)).toContain('conj:prezent')
+  })
+
   it('une erreur de sprint rend le couple dû tout de suite, sans toucher un suivi juste', async () => {
     const db = new BarzaDB('t-conj-form')
     const v = V('veni')

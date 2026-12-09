@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.1 — 2026-12-09
+
+- Journal d'erreurs : les erreurs de conjugaison (tableau, sprint, roulette, choix du temps, boss) apparaissent enfin, regroupées par temps (« Conjugaison · Imparfait »…). « S'entraîner dessus » lance des tableaux sur les verbes ratés à ce temps.
+- 1 nouveau test : 220 au total.
+
 ## 0.9.0 — 2026-12-09
 
 Grammaire (phase 3), d'après les maquettes validées L0, G1 à G4 (Lot 6).

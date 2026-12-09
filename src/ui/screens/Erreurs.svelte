@@ -5,6 +5,8 @@
   import { loadProgressContext } from '../../db/progress-data'
   import { groupErrors, PERIODS, periodStart, type ErrorGroup, type Period } from '../../engine/progress'
   import { practice } from '../practice.svelte'
+  import { conjSession } from '../conj/state.svelte'
+  import type { TenseId } from '../../engine/conj'
   import { go } from '../router.svelte'
   import Segmented from '../progress/Segmented.svelte'
   import SubHead from '../progress/SubHead.svelte'
@@ -12,10 +14,17 @@
   const ctx = liveQuery(() => loadProgressContext())
   let period = $state<Period>('30j')
 
-  let groups = $derived($ctx ? groupErrors($ctx.attempts, $ctx.items, periodStart(period, new Date()), undefined, $ctx.grammar) : null)
+  let groups = $derived($ctx ? groupErrors($ctx.attempts, $ctx.items, periodStart(period, new Date()), $ctx.verbs, $ctx.grammar) : null)
 
   function train(g: ErrorGroup) {
     if (g.lessonId) return go('apprendre', `grammaire/exercices/${encodeURIComponent(g.lessonId)}`)
+    if (g.id.startsWith('conj:')) {
+      // Tableaux des verbes ratés à ce temps (au plus 10).
+      const tense = g.id.slice(5) as TenseId
+      const verbIds = g.itemIds.slice(0, 10)
+      conjSession.current = { mode: 'tableau', title: g.label, verbIds, tenses: [tense], length: verbIds.length, pairs: verbIds.map((verbId) => ({ verbId, tense })) }
+      return go('apprendre', 'conjugaisons/session')
+    }
     practice.current = { title: g.label, itemIds: [...g.itemIds], kinds: [...g.kinds] }
     go('reviser', 'quiz')
   }
