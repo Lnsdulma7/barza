@@ -15,7 +15,11 @@ export default defineConfig({
     VitePWA({
       // « prompt » : l'app affiche « Nouvelle version disponible » au lieu de se mettre à jour seule.
       registerType: 'prompt',
-      includeAssets: ['icons/favicon-64.png', 'icons/apple-touch-icon.png'],
+      // Service worker écrit à la main (src/sw.ts) pour les rappels discrets (v0.10).
+      strategies: 'injectManifest',
+      srcDir: 'src',
+      filename: 'sw.ts',
+      includeAssets: ['icons/favicon-64.png', 'icons/apple-touch-icon.png', 'icons/badge-96.png'],
       manifest: {
         name: 'Barza — roumain de Moldavie',
         short_name: 'Barza',
@@ -33,9 +37,8 @@ export default defineConfig({
           { src: 'icons/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
         ],
       },
-      workbox: {
+      injectManifest: {
         globPatterns: ['**/*.{js,css,html,svg,png,woff2,json}'],
-        navigateFallback: 'index.html',
       },
     }),
   ],

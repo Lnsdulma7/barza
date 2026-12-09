@@ -1,10 +1,21 @@
 # Changelog
 
-## Non publié
+## 0.10.0 — 2026-12-09
+
+Rappels discrets (changement de périmètre : les notifications étaient hors périmètre, Léo les réintroduit sous cette forme), d'après les maquettes P-R1 à P-R4.
+
+- Profil > Rappels : « Rappels discrets », désactivés par défaut. À l'activation, Android demande l'autorisation des notifications. Si Barza est ouverte dans un onglet ou un autre navigateur, ou si les notifications sont bloquées, le réglage explique pourquoi il est indisponible.
+- Pas d'horaire fixe : Chrome réveille l'app installée quand il le décide (Periodic Background Sync, au moins 12 h entre deux réveils, plus souvent si Barza est utilisée). Aucun serveur, aucun appel réseau : Barza compte les cartes à revoir sur le téléphone.
+- Règles (VALIDÉES par Léo) : au plus un rappel par jour ; seulement s'il y a des cartes « À revoir » et si Barza n'a pas été ouverte ce jour-là ; aucun rappel de 22 h à 8 h. Texte (ton A) : « 12 cartes à revoir · Quand tu veux, ça prend 5 minutes. » Toucher le rappel ouvre Réviser ; ouvrir Barza efface le rappel affiché.
+- Bouton « Voir un exemple de rappel ». Petite icône de barre d'état : silhouette de la cigogne.
+- Service worker écrit à la main (`src/sw.ts`, stratégie injectManifest) : même précache versionné et même message « Nouvelle version disponible » qu'avant. `workbox-precaching` et `workbox-routing` passent en dépendances directes (déjà utilisées en interne par vite-plugin-pwa).
+- 9 nouveaux tests (plage de nuit, un rappel par jour, ouverture du jour, comptage des cartes à revoir) ; réveil Chrome simulé de bout en bout (notification affichée, pas de second rappel le même jour).
+
+Aussi dans cette version (vérification de l'ordre des réponses, PR 11) :
 
 - Vérification de l'ordre des réponses (signalé par Léo : « en compréhension orale, la bonne réponse était souvent la première ») : pas de biais trouvé. Test de niveau, quiz, grammaire et conjugaisons mélangent déjà les choix avec un Fisher-Yates correct, et le contenu n'est pas en cause puisqu'il est mélangé à l'affichage. Sur 70 000 tirages du bloc écoute, la bonne réponse sort en position 1 à 4 à 24,8 / 25,2 / 24,9 / 25,1 %.
 - Le test de niveau utilise désormais le même mélange que le reste de l'app (une seule implémentation).
-- 10 nouveaux tests de répartition des positions (test de niveau par bloc, QCM du quiz dans les deux sens, grammaire, conjugaisons) : 230 au total.
+- 10 nouveaux tests de répartition des positions (test de niveau par bloc, QCM du quiz dans les deux sens, grammaire, conjugaisons) : 239 au total avec les rappels.
 
 ## 0.9.1 — 2026-12-09
 
