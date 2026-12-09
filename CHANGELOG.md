@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.5.0 — 2026-12-09
+
+Premier lancement (phase 2), d'après les maquettes validées O1 à O6.
+
+- O1 Bienvenue : la cigogne se présente ; rappel que la voix a l'accent roumain standard et que « MD » marque les usages moldaves.
+- O2 Voix : test de la voix roumaine du téléphone, choix de la voix s'il y en a plusieurs, aide pas à pas pour installer la voix Google si elle manque.
+- O3 Objectif du jour : 20, 40 (conseillé), 60 ou 90 cartes révisées ; aussi modifiable dans Profil > Réglages.
+- O4 Test de positionnement : 4 blocs de 7 questions (vocabulaire, grammaire, verbes, écoute), de B1 à C1, avec « Je ne sais pas ». Pas de correction pendant le test. Le bloc écoute est passé automatiquement sans voix roumaine. Contenu relu par un agent relecteur (5 corrections).
+- O5 Résultat : niveau estimé (B1 palier 1 à 3, B2 palier 1 à 3, C1), points forts et points à travailler. Gardé dans le profil ; « Refaire le test » dans Profil.
+- O6 Sauvegarde : stockage durable demandé, export de la sauvegarde, installation de l'app.
+- Toutes les étapes après O1 se passent avec « Passer ». Le parcours ne touche jamais à la progression : seuls l'objectif du jour, le niveau estimé, la voix et la fin du parcours sont enregistrés (test automatisé qui le vérifie sur une base avec cartes et historique).
+- 15 nouveaux tests (barème du niveau, contenu du test, premier lancement) : 83 au total.
+
 ## 0.3.0 — 2026-12-09
 
 Quiz (phase 2, troisième étape), d'après les maquettes validées R5, S1, S2, S3, S6.

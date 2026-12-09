@@ -1,0 +1,43 @@
+// Écritures du premier lancement. Règle : ne jamais écraser la progression existante.
+// On ne touche qu'à des champs précis du profil et des réglages, en fusionnant avec l'existant ;
+// cartes, historique, tentatives, journal… ne sont jamais lus en écriture ici.
+import { db, DEFAULT_PROFILE, DEFAULT_SETTINGS, type BarzaDB, type Profile, type Settings } from './db'
+import { ONBOARDING_VERSION, shouldShowOnboarding, type PlacementResult } from '../engine/placement'
+
+/** Fusionne un changement dans le profil (créé avec les valeurs par défaut s'il n'existe pas). */
+export async function patchProfile(patch: Partial<Omit<Profile, 'id'>>, base: BarzaDB = db) {
+  await base.transaction('rw', base.profile, async () => {
+    const cur = await base.profile.get('me')
+    await base.profile.put({ ...DEFAULT_PROFILE, ...cur, ...patch, id: 'me' })
+  })
+}
+
+export async function patchSettings(patch: Partial<Omit<Settings, 'id'>>, base: BarzaDB = db) {
+  await base.transaction('rw', base.settings, async () => {
+    const cur = await base.settings.get('me')
+    await base.settings.put({ ...DEFAULT_SETTINGS, ...cur, ...patch, id: 'me' })
+  })
+}
+
+/** Y a-t-il déjà de la progression (au moins une révision) ? */
+export async function hasProgress(base: BarzaDB = db): Promise<boolean> {
+  return (await base.reviewLog.count()) > 0
+}
+
+export async function needsOnboarding(base: BarzaDB = db): Promise<boolean> {
+  const [profile, progress] = await Promise.all([base.profile.get('me'), hasProgress(base)])
+  return shouldShowOnboarding(profile, progress)
+}
+
+export async function saveDailyGoal(goal: number, base: BarzaDB = db) {
+  await patchProfile({ dailyGoal: goal }, base)
+}
+
+export async function savePlacement(result: PlacementResult, base: BarzaDB = db) {
+  await patchProfile({ placement: result }, base)
+}
+
+/** Fin du parcours (terminé ou passé) : il ne s'affichera plus. */
+export async function finishOnboarding(base: BarzaDB = db, now = new Date()) {
+  await patchProfile({ onboarding: { version: ONBOARDING_VERSION, at: now } }, base)
+}

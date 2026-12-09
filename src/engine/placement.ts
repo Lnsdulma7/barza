@@ -1,0 +1,182 @@
+// Test de positionnement (écrans O4 et O5) et règles du premier lancement. Logique pure, testée.
+// Barème (avis, documenté dans le journal des décisions) : taux de réussite par niveau CECR,
+// « Je ne sais pas » compte comme une erreur, un bloc passé (ou sans voix) ne compte pas.
+
+export type Level = 'B1' | 'B2' | 'C1'
+
+export interface PlacementQuestion {
+  id: string
+  level: Level
+  skill: string
+  instruction: string
+  /** Phrase roumaine : `____` = trou, `**mot**` = mot ciblé. */
+  ro: string
+  fr?: string
+  answer: string
+  distractors: string[]
+}
+export interface PlacementBlock { id: string; title: string; audio?: boolean; questions: PlacementQuestion[] }
+export interface PlacementTest {
+  id: string
+  version: string
+  skills: Record<string, string>
+  blocks: PlacementBlock[]
+}
+
+/** Réponse à une question : juste, fausse ou « Je ne sais pas » (= fausse). */
+export type Outcome = 'juste' | 'faux' | 'ne-sait-pas'
+
+export interface PlacementResult {
+  testVersion: string
+  level: Level
+  /** Palier dans le niveau (1 à 3) ; absent pour C1. */
+  tier?: 1 | 2 | 3
+  label: string
+  correct: number
+  total: number
+  strengths: string[]
+  weaknesses: string[]
+  skippedBlocks: string[]
+  at: Date
+}
+
+/** Les choix d'une question dans un ordre mélangé (rng injectable pour les tests). */
+export function shuffledChoices(q: PlacementQuestion, rng: () => number = Math.random): string[] {
+  const a = [q.answer, ...q.distractors]
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1))
+    ;[a[i], a[j]] = [a[j], a[i]]
+  }
+  return a
+}
+
+const rate = (ok: number, n: number) => (n === 0 ? null : ok / n)
+
+/**
+ * Calcule le niveau estimé.
+ * - C1 si ≥ 60 % de réussite en C1 et ≥ 70 % en B2 ;
+ * - sinon B2 si ≥ 60 % en B2 et ≥ 70 % en B1 ;
+ * - sinon B1 (plancher : les rangs de l'app vont de B1 à C1).
+ * Palier B1 : 3 si ≥ 40 % en B2, 2 si ≥ 70 % en B1, sinon 1.
+ * Palier B2 : 3 si ≥ 40 % en C1, 2 si ≥ 80 % en B2, sinon 1.
+ * Un niveau sans question répondue (blocs passés) est traité comme non atteint.
+ */
+export function scorePlacement(
+  test: PlacementTest,
+  answers: Record<string, Outcome>,
+  now = new Date(),
+): PlacementResult {
+  const questions = test.blocks.flatMap((b) => b.questions)
+  const answered = questions.filter((q) => answers[q.id] !== undefined)
+  const ok = (q: PlacementQuestion) => answers[q.id] === 'juste'
+
+  const byLevel = (l: Level) => {
+    const qs = answered.filter((q) => q.level === l)
+    return rate(qs.filter(ok).length, qs.length)
+  }
+  const b1 = byLevel('B1') ?? 0
+  const b2 = byLevel('B2') ?? 0
+  const c1 = byLevel('C1') ?? 0
+
+  let level: Level
+  let tier: 1 | 2 | 3 | undefined
+  if (c1 >= 0.6 && b2 >= 0.7) level = 'C1'
+  else if (b2 >= 0.6 && b1 >= 0.7) {
+    level = 'B2'
+    tier = c1 >= 0.4 ? 3 : b2 >= 0.8 ? 2 : 1
+  } else {
+    level = 'B1'
+    tier = b2 >= 0.4 ? 3 : b1 >= 0.7 ? 2 : 1
+  }
+
+  // Points forts et points à travailler, par compétence.
+  const skills = new Map<string, { ok: number; n: number; minLevel: Level }>()
+  for (const q of answered) {
+    const s = skills.get(q.skill) ?? { ok: 0, n: 0, minLevel: q.level }
+    s.n++
+    if (ok(q)) s.ok++
+    if (q.level < s.minLevel) s.minLevel = q.level
+    skills.set(q.skill, s)
+  }
+  const entries = [...skills.entries()].map(([id, s]) => ({ id, r: s.ok / s.n, n: s.n, minLevel: s.minLevel }))
+  const label = (id: string) => test.skills[id] ?? id
+  const strengths = entries
+    .filter((e) => e.n >= 2 && e.r >= 0.75)
+    .sort((a, b) => b.r - a.r || b.n - a.n)
+    .slice(0, 3)
+    .map((e) => label(e.id))
+  const weaknesses = entries
+    .filter((e) => e.r < 0.5)
+    // Le C1 raté n'est pas un « point à travailler » prioritaire pour un niveau B1.
+    .filter((e) => !(e.id === 'nuances-c1' && level === 'B1'))
+    .sort((a, b) => a.r - b.r || a.minLevel.localeCompare(b.minLevel))
+    .slice(0, 3)
+    .map((e) => label(e.id))
+
+  const skippedBlocks = test.blocks
+    .filter((b) => b.questions.every((q) => answers[q.id] === undefined))
+    .map((b) => b.id)
+
+  return {
+    testVersion: test.version,
+    level,
+    tier,
+    label: tier ? `${level} · palier ${tier}` : level,
+    correct: answered.filter(ok).length,
+    total: answered.length,
+    strengths,
+    weaknesses,
+    skippedBlocks,
+    at: now,
+  }
+}
+
+/** Problèmes de structure ou d'orthographe du test (vérifiés par les tests automatisés). */
+export function checkPlacementTest(test: PlacementTest): string[] {
+  const out: string[] = []
+  const ids = new Set<string>()
+  for (const b of test.blocks)
+    for (const q of b.questions) {
+      if (ids.has(q.id)) out.push(`ID en double : ${q.id}`)
+      ids.add(q.id)
+      if (!q.id.startsWith('placement.')) out.push(`ID sans préfixe placement. : ${q.id}`)
+      if (!test.skills[q.skill]) out.push(`${q.id} : compétence inconnue « ${q.skill} »`)
+      if (q.distractors.length !== 3) out.push(`${q.id} : il faut 3 distracteurs`)
+      const all = [q.answer, ...q.distractors]
+      if (new Set(all).size !== all.length) out.push(`${q.id} : choix en double`)
+      for (const s of [q.ro, q.answer, ...q.distractors, q.fr ?? ''])
+        if (/[şţŞŢ]/u.test(s)) out.push(`${q.id} : cédille interdite dans « ${s} »`)
+      if (!b.audio && !q.ro.includes('____') && !q.ro.includes('**') && !q.instruction.includes('phrase') && !q.instruction.includes('expression'))
+        out.push(`${q.id} : rien n'est ciblé dans la phrase`)
+    }
+  return out
+}
+
+// ——— Premier lancement ———
+
+export const ONBOARDING_VERSION = 1
+
+/** Objectifs du jour proposés en O3 (validés sur maquette ; 40 conseillé). */
+export const GOAL_CHOICES = [20, 40, 60, 90] as const
+export const RECOMMENDED_GOAL = 40
+
+/**
+ * Le parcours s'affiche tant qu'il n'a pas été terminé ou passé (version courante).
+ * `existingUsers` : « proposer » l'affiche aussi à qui a déjà de la progression ;
+ * « nouveaux » le réserve aux installations sans aucune révision.
+ */
+export function shouldShowOnboarding(
+  profile: { onboarding?: { version: number } } | undefined,
+  hasProgress: boolean,
+  existingUsers: 'proposer' | 'nouveaux' = 'proposer',
+): boolean {
+  if ((profile?.onboarding?.version ?? 0) >= ONBOARDING_VERSION) return false
+  if (hasProgress && existingUsers === 'nouveaux') return false
+  return true
+}
+
+/** Objectif présélectionné en O3 : l'objectif actuel s'il a été choisi, sinon le conseillé. */
+export function initialGoal(current: number | undefined, hasProgress: boolean): number {
+  if (hasProgress && current && (GOAL_CHOICES as readonly number[]).includes(current)) return current
+  return RECOMMENDED_GOAL
+}

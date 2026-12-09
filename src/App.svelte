@@ -12,9 +12,13 @@
   import Quiz from './ui/screens/Quiz.svelte'
   import PointsFaibles from './ui/screens/PointsFaibles.svelte'
   import './db/startup'
+  import Onboarding from './ui/onboarding/Onboarding.svelte'
+  import { checkOnboarding, onboarding } from './ui/onboarding/state.svelte'
+
+  checkOnboarding()
 
   // Pendant une session de révision, pas de barre d'onglets (maquette R1).
-  let inSession = $derived(route.tab === 'reviser' && (route.sub === 'session' || route.sub === 'quiz'))
+  let inSession = $derived(onboarding.open || (route.tab === 'reviser' && (route.sub === 'session' || route.sub === 'quiz')))
 
   $effect(() => {
     document.documentElement.classList.toggle('no-tabbar', inSession)
@@ -26,6 +30,9 @@
   })
 </script>
 
+{#if onboarding.open}
+  <Onboarding />
+{:else}
 <main class:focus={inSession}>
   {#if route.tab === 'accueil'}
     <Accueil />
@@ -50,8 +57,10 @@
   {/if}
 </main>
 
-<UpdatePrompt />
 {#if !inSession}<TabBar />{/if}
+{/if}
+
+<UpdatePrompt />
 
 <style>
   main.focus { padding-bottom: 16px; }

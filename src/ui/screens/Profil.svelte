@@ -1,10 +1,15 @@
 <script lang="ts">
   import { liveQuery } from 'dexie'
-  import { db, DEFAULT_SETTINGS, requestPersistence, type Settings } from '../../db/db'
+  import { db, DEFAULT_PROFILE, DEFAULT_SETTINGS, requestPersistence, type Settings } from '../../db/db'
+  import { saveDailyGoal } from '../../db/onboarding'
+  import { GOAL_CHOICES } from '../../engine/placement'
+  import { openPlacementTest } from '../onboarding/state.svelte'
   import { exportAll, downloadBackup, importAll } from '../../db/backup-io'
   import { parseBackup, type ParsedBackup } from '../../db/backup'
 
   const settings = liveQuery(() => db.settings.get('me'))
+  const profile = liveQuery(() => db.profile.get('me'))
+  let goal = $derived($profile?.dailyGoal ?? DEFAULT_PROFILE.dailyGoal)
   let s = $derived<Settings>({ ...DEFAULT_SETTINGS, ...($settings ?? {}) })
 
   let persisted = $state<boolean | null>(null)
@@ -53,7 +58,16 @@
 
   <div class="card">
     <h2>Progression</h2>
-    <p class="muted">Statistiques, journal d'erreurs, checklist CECR et voyage à travers la Moldavie : bientôt.</p>
+    {#if $profile?.placement}
+      <p>
+        Niveau estimé : <b>{$profile.placement.label ?? $profile.placement.level}</b>
+        <span class="muted">· test du {new Date($profile.placement.at).toLocaleDateString('fr-FR')}</span>
+      </p>
+    {/if}
+    <button class="btn secondary block" onclick={openPlacementTest}>
+      {$profile?.placement ? 'Refaire le test de positionnement' : 'Faire le test de positionnement'}
+    </button>
+    <p class="muted small">Statistiques, journal d'erreurs, checklist CECR et voyage à travers la Moldavie : bientôt.</p>
   </div>
 
   <div class="card">
@@ -88,6 +102,11 @@
 
   <div class="card">
     <h2>Réglages</h2>
+    <label class="toggle"><span>Objectif du jour</span>
+      <select value={goal} onchange={(e) => saveDailyGoal(Number(e.currentTarget.value))}>
+        {#each [...new Set([...GOAL_CHOICES, goal])].sort((a, b) => a - b) as g}<option value={g}>{g} cartes</option>{/each}
+      </select>
+    </label>
     <label class="toggle"><span>Sons</span><input type="checkbox" checked={s.sounds} onchange={(e) => save({ sounds: e.currentTarget.checked })} /></label>
     <label class="toggle"><span>Vibrations</span><input type="checkbox" checked={s.vibrations} onchange={(e) => save({ vibrations: e.currentTarget.checked })} /></label>
     <label class="toggle"><span>Réduire les animations</span><input type="checkbox" checked={s.reduceMotion} onchange={(e) => save({ reduceMotion: e.currentTarget.checked })} /></label>
@@ -110,5 +129,6 @@
   .center { text-align: center; }
   .toggle { display: flex; justify-content: space-between; align-items: center; min-height: 48px; border-bottom: 1px solid var(--line); }
   .toggle input { width: 24px; height: 24px; accent-color: var(--accent-btn); }
+  .toggle select { min-height: 40px; background: var(--surface-2); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 0 8px; font: inherit; }
   .link { background: none; border: 0; padding: 0; color: var(--ocre); text-decoration: underline; cursor: pointer; }
 </style>
