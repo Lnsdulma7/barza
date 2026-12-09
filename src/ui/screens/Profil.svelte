@@ -1,8 +1,9 @@
 <script lang="ts">
   import { liveQuery } from 'dexie'
   import { db, DEFAULT_PROFILE, DEFAULT_SETTINGS, requestPersistence, type Settings } from '../../db/db'
-  import { saveDailyGoal } from '../../db/onboarding'
-  import { GOAL_CHOICES } from '../../engine/placement'
+  import { goalXp } from '../../engine/xp'
+  import GoalSheet from '../xp/GoalSheet.svelte'
+  import { GIVRE, xpLive } from '../xp/store'
   import { openPlacementTest } from '../onboarding/state.svelte'
   import { exportAll, downloadBackup, importAll } from '../../db/backup-io'
   import { parseBackup, type ParsedBackup } from '../../db/backup'
@@ -32,7 +33,11 @@
 
   const settings = liveQuery(() => db.settings.get('me'))
   const profile = liveQuery(() => db.profile.get('me'))
-  let goal = $derived($profile?.dailyGoal ?? DEFAULT_PROFILE.dailyGoal)
+  let goal = $derived(goalXp({ ...DEFAULT_PROFILE, ...($profile ?? {}) }))
+  // Objectif choisi avant la v0.11 (en cartes) et jamais revu depuis : on montre la conversion.
+  let converted = $derived($profile && !$profile.dailyGoalXp ? $profile.dailyGoal : undefined)
+  let goalOpen = $state(false)
+  const xp = xpLive()
   let s = $derived<Settings>({ ...DEFAULT_SETTINGS, ...($settings ?? {}) })
 
   let persisted = $state<boolean | null>(null)
@@ -100,6 +105,13 @@
         <div><b>{pct(hub.retention)}</b><span>rétention</span></div>
       </div>
     {/if}
+    {#if $xp}
+      <div class="tiles">
+        <div><b>{$xp.total.toLocaleString('fr-FR')}</b><span>XP</span></div>
+        <div><b>{$xp.streak.streak} j</b><span>série (record {$xp.streak.record})</span></div>
+        <div><b style:color={GIVRE}>{$xp.streak.freezes}</b><span>gel{$xp.streak.freezes > 1 ? 's' : ''}</span></div>
+      </div>
+    {/if}
   </div>
 
   <nav class="card menu" aria-label="Progression">
@@ -159,11 +171,9 @@
 
   <div class="card">
     <h2>Réglages</h2>
-    <label class="toggle"><span>Objectif du jour</span>
-      <select value={goal} onchange={(e) => saveDailyGoal(Number(e.currentTarget.value))}>
-        {#each [...new Set([...GOAL_CHOICES, goal])].sort((a, b) => a - b) as g}<option value={g}>{g} cartes</option>{/each}
-      </select>
-    </label>
+    <div class="toggle"><span>Objectif du jour</span>
+      <button class="goal-btn" onclick={() => (goalOpen = true)}>{goal} XP ›</button>
+    </div>
     <label class="toggle"><span>Sons</span><input type="checkbox" checked={s.sounds} onchange={(e) => save({ sounds: e.currentTarget.checked })} /></label>
     <label class="toggle"><span>Vibrations</span><input type="checkbox" checked={s.vibrations} onchange={(e) => save({ vibrations: e.currentTarget.checked })} /></label>
     <label class="toggle"><span>Réduire les animations</span><input type="checkbox" checked={s.reduceMotion} onchange={(e) => save({ reduceMotion: e.currentTarget.checked })} /></label>
@@ -174,6 +184,8 @@
 
   <p class="muted small center">Barza {__APP_VERSION__}</p>
 </section>
+
+{#if goalOpen}<GoalSheet current={goal} {converted} onclose={() => (goalOpen = false)} />{/if}
 
 <style>
   section { display: grid; gap: 16px; }
@@ -186,12 +198,12 @@
   .center { text-align: center; }
   .toggle { display: flex; justify-content: space-between; align-items: center; min-height: 48px; border-bottom: 1px solid var(--line); }
   .toggle input { width: 24px; height: 24px; accent-color: var(--accent-btn); }
-  .toggle select { min-height: 40px; background: var(--surface-2); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 0 8px; font: inherit; }
   .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
   .small12 { font-size: 12px; }
   .rank { display: flex; flex-direction: column; gap: 2px; }
   .rank-name { font-family: var(--font-title); font-size: 26px; font-weight: 700; color: var(--ocre); }
   .tiles { display: flex; gap: 8px; margin-top: 12px; }
+  .goal-btn { min-height: 44px; background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--radius-s); padding: 0 12px; color: var(--text); font-weight: 600; cursor: pointer; }
   .tiles div { flex: 1; display: flex; flex-direction: column; align-items: center; background: var(--surface-2); border-radius: 8px; padding: 8px 4px; }
   .tiles b { font-family: var(--font-title); font-size: 20px; }
   .tiles span { font-size: 12px; color: var(--text-2); }

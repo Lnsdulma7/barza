@@ -29,8 +29,9 @@ export async function needsOnboarding(base: BarzaDB = db): Promise<boolean> {
   return shouldShowOnboarding(profile, progress)
 }
 
-export async function saveDailyGoal(goal: number, base: BarzaDB = db) {
-  await patchProfile({ dailyGoal: goal }, base)
+/** Objectif du jour en XP (v0.11). L'ancien champ `dailyGoal` (cartes) est gardé pour les anciennes versions. */
+export async function saveDailyGoal(goalXp: number, base: BarzaDB = db) {
+  await patchProfile({ dailyGoalXp: goalXp, dailyGoal: Math.round(goalXp / 10) }, base)
 }
 
 export async function savePlacement(result: PlacementResult, base: BarzaDB = db) {

@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.11.0 — 2026-12-09
+
+Gamification, 1re étape (phase 4), d'après les maquettes validées du lot 8 (A0, S1, S3, X1, M6). Le voyage et les rangs (v0.12), les boss de module et coffres (v0.13), puis succès, garde-robe et fantôme (v0.14) suivent.
+
+- XP pondérée (barème X1 VALIDÉ par Léo) : révision à l'échéance 10, mot presque oublié retrouvé 15 (rétrievabilité FSRS < 0,8), nouveau mot 5, quiz 4 à 6, exercice de grammaire 8 (+15 pour un rappel de leçon réussi à l'échéance), conjugaison 2 à 5 ; niveau B1 ×1 à C1 ×1,4 ; combo de 5 / 10 / 20 : +10 / +20 / +30 % ; « presque juste » ½ sans combo ; anti-farming : même élément le même jour ½ puis ¼ puis 0, mot maîtrisé travaillé hors échéance ½. Une erreur rapporte 0, jamais de malus.
+- L'XP se déduit de l'historique (révisions et exercices), jour par jour. Les journées terminées sont figées dans le journal d'XP : un futur changement de barème ne retire jamais d'XP gagnée. Tout l'historique d'avant la v0.11 est compté (VALIDÉ par Léo). Rien n'est modifié dans les cartes ni dans l'historique.
+- Objectif du jour en XP (VALIDÉ par Léo) : 200, 400 (conseillé), 600 ou 900 XP, toutes activités confondues. L'ancien objectif en cartes est converti (40 cartes = 400 XP). Réglage dans Profil, et au premier lancement (O3).
+- Série de jours : un jour compte dès 100 XP. Un gel se gagne tous les 7 jours de série (2 au plus) et protège tout seul un jour manqué ; l'accueil le dit une fois, sans message culpabilisant. Gels en bleu givre (demande de Léo).
+- Accueil (A0) refait : date, salutation roumaine selon l'heure, série et gels, anneau de l'objectif en XP, cigogne qui encourage (endormie une fois l'objectif atteint), « Session du jour » avec révisions, nouveaux mots et leçons à revoir.
+- Sessions (révisions, quiz, leçons, conjugaisons) : combo d'XP commun, « +N XP » à chaque bonne réponse, cigogne fière en coin à 5, 10 et 20 d'affilée avec une courte vibration.
+- Fin de session (S3) : XP détaillée par catégorie, bonus de combo, réponses comptées moins, erreurs à 0, objectif du jour et série ; lien vers le barème (X1).
+- Profil : XP totale, série et record, gels. Statistiques : l'objectif est ramené en cartes (≈ XP / 10).
+- Pas de nouvelle version de la base ni de la sauvegarde : les jours figés vont dans la table `xpLog` existante, une sauvegarde plus ancienne est recalculée à l'identique (testé).
+- 31 nouveaux tests (barème, combo, anti-farming, résumé de session, série et gels, jours figés, bonus de leçon, aller-retour de sauvegarde) : 249 au total.
+
 ## 0.9.1 — 2026-12-09
 
 - Journal d'erreurs : les erreurs de conjugaison (tableau, sprint, roulette, choix du temps, boss) apparaissent enfin, regroupées par temps (« Conjugaison · Imparfait »…). « S'entraîner dessus » lance des tableaux sur les verbes ratés à ce temps.

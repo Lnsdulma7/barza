@@ -26,7 +26,11 @@ export interface Attempt {
   at: Date
 }
 export interface ErrorEntry { id: string; itemId: string; kind: string; count: number; lastAt: Date; note?: string }
-export interface XpEntry { id?: number; at: Date; amount: number; reason: string; itemId?: string }
+/**
+ * Journal d'XP. Depuis la v0.11, une ligne `reason: 'jour'` par journée terminée fige son total
+ * (calculé depuis l'historique, voir engine/xp.ts) : un changement de barème ne retire jamais d'XP gagnée.
+ */
+export interface XpEntry { id?: number; at: Date; amount: number; reason: string; itemId?: string; day?: string; rules?: number }
 export interface Profile {
   id: 'me'
   rank: string
@@ -34,7 +38,10 @@ export interface Profile {
   streakDays: number
   lastActiveDay?: string
   freezes: number
+  /** Ancien objectif en cartes (v0.2 à v0.10), gardé pour la conversion : 1 carte = 10 XP. */
   dailyGoal: number
+  /** Objectif du jour en XP (v0.11, VALIDÉ par Léo : l'objectif compte l'XP du jour). */
+  dailyGoalXp?: number
   accessory?: string
   /** Résultat du dernier test de positionnement (O5). Les champs détaillés arrivent en v0.4. */
   placement?: { level: string; at: Date } & Partial<Omit<PlacementResult, 'level' | 'at'>>

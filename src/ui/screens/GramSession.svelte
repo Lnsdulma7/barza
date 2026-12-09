@@ -11,6 +11,8 @@
   import type { LessonItem } from '../../engine/content-types'
   import { seededRng, type Verdict } from '../../engine/quiz'
   import Cigogne from '../Cigogne.svelte'
+  import Combo from '../xp/Combo.svelte'
+  import XpFin from '../xp/XpFin.svelte'
   import { go } from '../router.svelte'
   import { buzz, canSpeak, speakRo } from '../speech'
 
@@ -33,8 +35,11 @@
   let given = $state('')
   let input = $state<HTMLInputElement | undefined>(undefined)
 
+  let since = $state(new Date())
+
   async function setup() {
     loading = true
+    since = new Date()
     const c = await loadGrammarContext()
     lesson = c.idx.lessonById.get(lessonId)
     const rng = seededRng(Date.now())
@@ -151,6 +156,7 @@
       </div>
     </div>
     <div class="frise" aria-hidden="true"></div>
+    <XpFin {since} />
     {#if s.bestCombo >= 3}
       <div class="card row-card"><span class="muted small12">Meilleur combo</span><span class="bold ocre">×{s.bestCombo}</span></div>
     {/if}
@@ -189,7 +195,7 @@
     </div>
     <div class="meta">
       <span class="muted small12">{recall ? 'Rappel' : 'Leçon'} · {lesson?.title}{isGramRetry(q) ? ' · deuxième essai' : ''}</span>
-      {#if s.combo >= 2}<span class="combo" aria-label="Combo de {s.combo}">Combo ×{s.combo}</span>{/if}
+      <Combo {since} />
     </div>
 
     <div class="prompt" class:dim={!!verdict && q.kind === 'error-spot'}>

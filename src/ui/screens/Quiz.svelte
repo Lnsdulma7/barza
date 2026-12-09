@@ -11,6 +11,8 @@
   import { loadReviewContext } from '../../db/review-data'
   import { addItemToReviews, loadQuizConfig, recordQuizAnswer } from '../../db/quiz-data'
   import Cigogne from '../Cigogne.svelte'
+  import Combo from '../xp/Combo.svelte'
+  import XpFin from '../xp/XpFin.svelte'
   import { go } from '../router.svelte'
   import { buzz, canSpeak, speakRo } from '../speech'
 
@@ -31,8 +33,11 @@
   let added = $state(false)
   let input = $state<HTMLInputElement | undefined>(undefined)
 
+  let since = $state(new Date())
+
   async function setup() {
     loading = true
+    since = new Date()
     const [ctx, config] = await Promise.all([loadReviewContext(), loadQuizConfig()])
     const rng = seededRng(Date.now())
     const pool = [...ctx.items.values()]
@@ -173,6 +178,7 @@
       </div>
     </div>
     <div class="frise" aria-hidden="true"></div>
+    <XpFin {since} />
 
     {#if quiz.bestCombo >= 3}
       <div class="card row-card">
@@ -207,7 +213,7 @@
     </div>
     <div class="meta">
       <span class="muted small12">{practice.current ? practice.current.title : 'Quiz'}{isRetry(q) ? ' · deuxième essai' : ''}{item ? ` · ${item.level}` : ''}</span>
-      {#if quiz.combo >= 2}<span class="combo" aria-label="Combo de {quiz.combo}">Combo ×{quiz.combo}</span>{/if}
+      <Combo {since} />
     </div>
 
     <div class="prompt">

@@ -102,9 +102,9 @@ describe('premier lancement', () => {
     expect(shouldShowOnboarding({}, true, 'nouveaux')).toBe(false)
   })
   it('présélectionne 40, ou l’objectif actuel si on a déjà de la progression', () => {
-    expect(initialGoal(20, false)).toBe(40)
-    expect(initialGoal(20, true)).toBe(20)
-    expect(initialGoal(33, true)).toBe(40)
+    expect(initialGoal(200, false)).toBe(400)
+    expect(initialGoal(200, true)).toBe(200)
+    expect(initialGoal(330, true)).toBe(400)
   })
 
   it('ne touche jamais à la progression existante', async () => {
@@ -116,7 +116,7 @@ describe('premier lancement', () => {
     const before = await exportAll('test', 'manual', db)
 
     expect(await needsOnboarding(db)).toBe(true)
-    await saveDailyGoal(40, db)
+    await saveDailyGoal(400, db)
     await savePlacement(scorePlacement(test_, answersFor({ B1: 12, B2: 5 })), db)
     await finishOnboarding(db)
     expect(await needsOnboarding(db)).toBe(false)
@@ -125,16 +125,16 @@ describe('premier lancement', () => {
     for (const k of ['cards', 'reviewLog', 'attempts', 'errors', 'xpLog', 'achievements', 'canDo', 'journal', 'settings'])
       expect(after.data[k], k).toEqual(before.data[k])
     const p = (after.data.profile as Record<string, unknown>[])[0]
-    expect(p).toMatchObject({ streakDays: 5, freezes: 1, accessory: 'mărțișor', dailyGoal: 40 })
+    expect(p).toMatchObject({ streakDays: 5, freezes: 1, accessory: 'mărțișor', dailyGoal: 40, dailyGoalXp: 400 })
     expect(p.placement).toMatchObject({ label: 'B1 · palier 3' })
     db.close()
   })
 
   it('crée un profil complet sur une installation neuve', async () => {
     const db = new BarzaDB('onboarding-neuf')
-    await saveDailyGoal(60, db)
+    await saveDailyGoal(600, db)
     await finishOnboarding(db)
-    expect(await db.profile.get('me')).toMatchObject({ rank: 'B1', streakDays: 0, dailyGoal: 60, onboarding: { version: ONBOARDING_VERSION } })
+    expect(await db.profile.get('me')).toMatchObject({ rank: 'B1', streakDays: 0, dailyGoal: 60, dailyGoalXp: 600, onboarding: { version: ONBOARDING_VERSION } })
     db.close()
   })
 })
