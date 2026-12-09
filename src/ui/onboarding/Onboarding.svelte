@@ -100,7 +100,7 @@
       const ok = await promptInstall()
       installMsg = ok ? '' : 'Installation annulée. Tu pourras la faire plus tard depuis le menu du navigateur.'
     } else {
-      installMsg = 'Dans Chrome : menu ⋮ en haut à droite, puis « Ajouter à l’écran d’accueil » ou « Installer l’application ».'
+      installMsg = 'Dans Chrome : menu ⋮, puis « Installer l’application ». Si tu ne vois que « Ajouter à l’écran d’accueil », choisis « Installer » et pas « Créer un raccourci ».'
     }
   }
 
