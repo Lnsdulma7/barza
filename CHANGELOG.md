@@ -1,5 +1,10 @@
 # Changelog
 
+## Non publié
+
+- Contenu : premier pack « Famille et quotidien » (core.b1.famille-quotidien 1.0.0), 189 éléments (famille élargie, politesse, repas, marché, transports), relu par un agent relecteur ; 14 éléments MD à faire vérifier par un natif.
+- IDs du pack ajoutés à content/published-ids.json (aucun ne pourra disparaître sans passer en deprecated).
+
 ## 0.1.0 — 2026-12-09
 
 Socle de l'app (phase 2, première étape).
