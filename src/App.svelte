@@ -11,6 +11,8 @@
   import Session from './ui/screens/Session.svelte'
   import Quiz from './ui/screens/Quiz.svelte'
   import PointsFaibles from './ui/screens/PointsFaibles.svelte'
+  import MesCartes from './ui/screens/MesCartes.svelte'
+  import FicheCarte from './ui/screens/FicheCarte.svelte'
   import './db/startup'
 
   // Pendant une session de révision, pas de barre d'onglets (maquette R1).
@@ -36,6 +38,10 @@
       <Quiz />
     {:else if route.sub === 'points-faibles'}
       <PointsFaibles />
+    {:else if route.sub === 'cartes'}
+      <MesCartes />
+    {:else if route.sub.startsWith('carte/')}
+      <FicheCarte itemId={decodeURIComponent(route.sub.slice(6))} />
     {:else}
       <Reviser />
     {/if}
