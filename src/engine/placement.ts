@@ -2,6 +2,8 @@
 // Barème (avis, documenté dans le journal des décisions) : taux de réussite par niveau CECR,
 // « Je ne sais pas » compte comme une erreur, un bloc passé (ou sans voix) ne compte pas.
 
+import { shuffle } from './quiz'
+
 export type Level = 'B1' | 'B2' | 'C1'
 
 export interface PlacementQuestion {
@@ -42,12 +44,7 @@ export interface PlacementResult {
 
 /** Les choix d'une question dans un ordre mélangé (rng injectable pour les tests). */
 export function shuffledChoices(q: PlacementQuestion, rng: () => number = Math.random): string[] {
-  const a = [q.answer, ...q.distractors]
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(rng() * (i + 1))
-    ;[a[i], a[j]] = [a[j], a[i]]
-  }
-  return a
+  return shuffle([q.answer, ...q.distractors], rng)
 }
 
 const rate = (ok: number, n: number) => (n === 0 ? null : ok / n)

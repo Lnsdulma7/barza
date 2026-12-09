@@ -11,6 +11,12 @@ Rappels discrets (changement de périmètre : les notifications étaient hors p�
 - Service worker écrit à la main (`src/sw.ts`, stratégie injectManifest) : même précache versionné et même message « Nouvelle version disponible » qu'avant. `workbox-precaching` et `workbox-routing` passent en dépendances directes (déjà utilisées en interne par vite-plugin-pwa).
 - 9 nouveaux tests (plage de nuit, un rappel par jour, ouverture du jour, comptage des cartes à revoir) ; réveil Chrome simulé de bout en bout (notification affichée, pas de second rappel le même jour).
 
+Aussi dans cette version (vérification de l'ordre des réponses, PR 11) :
+
+- Vérification de l'ordre des réponses (signalé par Léo : « en compréhension orale, la bonne réponse était souvent la première ») : pas de biais trouvé. Test de niveau, quiz, grammaire et conjugaisons mélangent déjà les choix avec un Fisher-Yates correct, et le contenu n'est pas en cause puisqu'il est mélangé à l'affichage. Sur 70 000 tirages du bloc écoute, la bonne réponse sort en position 1 à 4 à 24,8 / 25,2 / 24,9 / 25,1 %.
+- Le test de niveau utilise désormais le même mélange que le reste de l'app (une seule implémentation).
+- 10 nouveaux tests de répartition des positions (test de niveau par bloc, QCM du quiz dans les deux sens, grammaire, conjugaisons) : 239 au total avec les rappels.
+
 ## 0.9.1 — 2026-12-09
 
 - Journal d'erreurs : les erreurs de conjugaison (tableau, sprint, roulette, choix du temps, boss) apparaissent enfin, regroupées par temps (« Conjugaison · Imparfait »…). « S'entraîner dessus » lance des tableaux sur les verbes ratés à ce temps.
