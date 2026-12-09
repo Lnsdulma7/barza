@@ -1,0 +1,99 @@
+// Voyage à travers la Moldavie (phase 4, v0.12) : étapes débloquées par l'XP totale, alliés rencontrés.
+// Les textes et les seuils viennent de content/voyage/voyage.json (seuils VALIDÉS par Léo le 2026-12-09).
+// Moteur pur, sans accès à la base.
+
+export type AllyId = 'bunica' | 'nanas' | 'cumatra' | 'andrei' | 'nicu' | 'lilia'
+export const ALLY_IDS: AllyId[] = ['andrei', 'nicu', 'lilia', 'bunica', 'cumatra', 'nanas']
+export type IconId = 'sac' | 'carnet' | 'bol' | 'parchemin'
+
+export interface Line { ro: string; fr: string; md?: string }
+export interface Stage {
+  id: string
+  name: string
+  xp: number
+  tagline: string
+  intro: string
+  allies: AllyId[]
+  greeting: Line & { ally: AllyId }
+  accessory?: 'sac'
+  /** `route` : boss déjà jouable (sinon il arrive en v0.13). */
+  boss: { id: string; name: string; topic: string; route?: string }
+  culture: { icon: IconId; title: string; sub: string }
+}
+export interface Ally {
+  id: AllyId
+  name: string
+  age: string
+  place: string
+  bio: string
+  register: string
+  grammar: string
+  themes: string
+  voice: { pitch: number; rate: number }
+  lines: Line[]
+  review: { status: 'ok' | 'doute' | 'natif-requis' }
+}
+export interface VoyageFile { version: string; stages: Stage[]; allies: Ally[] }
+
+/** Indice de l'étape atteinte avec `xp` (0 = Chișinău). */
+export function stageIndex(stages: Pick<Stage, 'xp'>[], xp: number): number {
+  let i = 0
+  for (let k = 1; k < stages.length; k++) if (xp >= stages[k].xp) i = k
+  return i
+}
+
+export interface JourneyProgress {
+  index: number
+  stage: Stage
+  next?: Stage
+  /** XP restante avant l'étape suivante (0 à la dernière). */
+  toNext: number
+  /** Avancée vers l'étape suivante, de 0 à 1 (1 à la dernière). */
+  ratio: number
+}
+
+export function journeyProgress(stages: Stage[], xp: number): JourneyProgress {
+  const index = stageIndex(stages, xp)
+  const stage = stages[index]
+  const next = stages[index + 1]
+  if (!next) return { index, stage, toNext: 0, ratio: 1 }
+  return { index, stage, next, toNext: next.xp - xp, ratio: (xp - stage.xp) / (next.xp - stage.xp) }
+}
+
+/** Alliés rencontrés : ceux des étapes atteintes, dans l'ordre du voyage. */
+export function metAllies(stages: Stage[], index: number): AllyId[] {
+  return stages.slice(0, index + 1).flatMap((s) => s.allies)
+}
+
+/** Où l'on rencontre chaque allié (indice d'étape). */
+export function allyStage(stages: Stage[], id: AllyId): number {
+  return stages.findIndex((s) => s.allies.includes(id))
+}
+
+const CEDILLA = /[şţŞŢ]/
+// Ponctuation roumaine : pas d'espace avant « ! ? : ; » (contrairement au français).
+const RO_SPACE = /\s[!?:;]/
+
+/** Contrôle du fichier du voyage (npm run check:content et tests). */
+export function validateVoyage(v: VoyageFile): string[] {
+  const errs: string[] = []
+  const allyIds = new Set(v.allies.map((a) => a.id))
+  if (v.stages[0]?.xp !== 0) errs.push('la première étape doit être à 0 XP')
+  const seen = new Set<string>()
+  v.stages.forEach((s, i) => {
+    if (seen.has(s.id)) errs.push(`étape ${s.id} en double`)
+    seen.add(s.id)
+    if (i > 0 && s.xp <= v.stages[i - 1].xp) errs.push(`étape ${s.id} : seuil non croissant`)
+    for (const a of [...s.allies, s.greeting.ally]) if (!allyIds.has(a)) errs.push(`étape ${s.id} : allié inconnu ${a}`)
+  })
+  for (const a of ALLY_IDS) {
+    const n = v.stages.filter((s) => s.allies.includes(a)).length
+    if (n !== 1) errs.push(`allié ${a} : rencontré dans ${n} étape(s) au lieu d'une`)
+  }
+  const ro = [...v.stages.map((s) => s.greeting.ro), ...v.allies.flatMap((a) => a.lines.map((l) => l.ro))]
+  for (const t of ro) {
+    if (CEDILLA.test(t)) errs.push(`cédille au lieu de la virgule : « ${t} »`)
+    if (RO_SPACE.test(t)) errs.push(`espace avant la ponctuation : « ${t} »`)
+  }
+  return errs
+}

@@ -16,12 +16,14 @@ export function canSpeak(): boolean {
 }
 
 /** Lit un texte roumain avec la voix et le débit choisis dans les réglages. */
-export async function speakRo(text: string, opts: { slower?: boolean } = {}) {
+export async function speakRo(text: string, opts: { slower?: boolean; pitch?: number; rate?: number } = {}) {
   if (!canSpeak()) return
   const s = { ...DEFAULT_SETTINGS, ...(await db.settings.get('me')) }
   const u = new SpeechSynthesisUtterance(text)
   u.lang = 'ro-RO'
-  u.rate = opts.slower ? Math.max(0.5, s.speechRate - 0.25) : s.speechRate
+  u.rate = (opts.slower ? Math.max(0.5, s.speechRate - 0.25) : s.speechRate) * (opts.rate ?? 1)
+  // Voix des alliés (v0.12) : même voix système, hauteur et débit propres à chacun.
+  if (opts.pitch) u.pitch = opts.pitch
   const voice = voices.find((v) => v.voiceURI === s.voiceURI) ?? voices.find((v) => v.lang.replace('_', '-').startsWith('ro'))
   if (voice) u.voice = voice
   await afterSfx()

@@ -27,6 +27,12 @@
   import ConjTemps from './ui/conj/ConjTemps.svelte'
   import ConjSession from './ui/conj/ConjSession.svelte'
   import BossIntro from './ui/conj/BossIntro.svelte'
+  import Voyage from './ui/voyage/Voyage.svelte'
+  import Etape from './ui/voyage/Etape.svelte'
+  import Carnet from './ui/voyage/Carnet.svelte'
+  import Allie from './ui/voyage/Allie.svelte'
+  import Recompense from './ui/voyage/Recompense.svelte'
+  import { journeyLive } from './ui/voyage/store'
   import './db/startup'
   import Onboarding from './ui/onboarding/Onboarding.svelte'
   import { checkOnboarding, onboarding } from './ui/onboarding/state.svelte'
@@ -45,6 +51,10 @@
     document.documentElement.classList.toggle('no-tabbar', inSession)
   })
 
+  // S5 : récompense (étape, palier) montrée hors des sessions, au retour sur un écran calme.
+  const journey = journeyLive()
+  let reward = $derived(!inSession && $journey?.pending ? $journey.pending : undefined)
+
   const settings = liveQuery(() => db.settings.get('me'))
   $effect(() => {
     document.documentElement.classList.toggle('reduce-motion', !!$settings?.reduceMotion)
@@ -56,7 +66,13 @@
 {:else}
 <main class:focus={inSession}>
   {#if route.tab === 'accueil'}
-    <Accueil />
+    {#if route.sub === 'voyage'}
+      <Voyage />
+    {:else if route.sub.startsWith('etape/')}
+      {#key route.sub}<Etape stageId={route.sub.slice(6)} />{/key}
+    {:else}
+      <Accueil />
+    {/if}
   {:else if route.tab === 'reviser'}
     {#if route.sub === 'session'}
       <Session />
@@ -106,12 +122,20 @@
     <Cecr />
   {:else if route.sub === 'erreurs'}
     <Erreurs />
+  {:else if route.sub === 'carnet'}
+    <Carnet />
+  {:else if route.sub.startsWith('carnet/')}
+    <Allie allyId={route.sub.slice(7)} />
   {:else}
     <Profil />
   {/if}
 </main>
 
 {#if !inSession}<TabBar />{/if}
+{/if}
+
+{#if reward && $journey}
+  {#key reward.kind + reward.index}<Recompense {reward} ctx={$journey} />{/key}
 {/if}
 
 <UpdatePrompt />

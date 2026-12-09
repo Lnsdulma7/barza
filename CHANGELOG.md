@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.12.0 — 2026-12-09
+
+Gamification, 2e étape (phase 4) : le voyage à travers la Moldavie, les rangs à paliers, les récompenses et les alliés, d'après les maquettes validées du lot 9 (A0, A1, A2, S5, M0, M7).
+
+- Voyage en 8 étapes débloquées par l'XP totale (seuils VALIDÉS par Léo) : Chișinău (départ), Orhei 1 500, Soroca 4 000, Bălți 8 000, Cahul 13 000, Saharna 19 000, Cricova 26 000, Ungheni 34 000 XP. L'XP figée ne baisse jamais, donc une étape atteinte le reste.
+- Accueil (A0) : bandeau de l'étape en cours et XP restante avant la suivante. Carte du voyage (A1) et écran d'étape (A2) : l'allié qui t'accueille avec sa réplique et l'audio, le lieu, ce qui est débloqué (accessoire, carnet, boss de l'étape, fiche culture de la phase 5).
+- Rangs CECR à paliers (VALIDÉ par Léo : « je peux » ET XP) : B1 · palier 2 = 8 « je peux » B1 sur 24 et 3 000 XP, B1 · palier 3 = 16 et 8 000 XP ; même logique ensuite jusqu'à C1 · palier 3 (palier 1 d'un niveau = tous les « je peux » du niveau précédent). Un palier obtenu reste acquis, même si un « je peux » est décoché.
+- Récompenses (S5) : nouvelle étape (Nea Nicu annonce l'arrivée, confettis en canvas, son et vibration de la v0.11.1) et nouveau palier (cigogne fière, avancée vers le palier suivant). Montrées hors des sessions, une seule fois ; à la première ouverture, une seule fête pour la plus haute étape déjà atteinte.
+- Sac de voyage débloqué à Orhei : la cigogne le porte partout (calque pixel par-dessus ses six humeurs) si elle n'a pas déjà un accessoire.
+- Alliés (piste A validée) : Vărul Andrei, Nea Nicu et Doamna Lilia dès Chișinău, Bunica Ileana à Orhei, Cumătra Tania à Soroca, Nănașul Vasile à Bălți. Carnet de famille (M7, nouveau code) dans Profil, avec une fiche par allié : présentation, façon de parler, grammaire, sujets, répliques lues avec une voix propre (hauteur et débit). Répliques à faire relire par un natif.
+- Profil (M0) : rang et prochain palier, étape du voyage. Toutes les icônes d'objets sont en pixel art (sac, carnet, bol, parchemin), jamais d'émoji.
+- Contenu à part : `content/voyage/voyage.json` (étapes et alliés), contrôlé par `npm run check:content` (seuils croissants, alliés connus, virgules roumaines, pas d'espace avant « ! ? »).
+- Pas de nouvelle version de la base ni de la sauvegarde : les récompenses vues vont dans la table `achievements` existante (« etape:orhei », « palier:B1-2 »).
+- 14 nouveaux tests (voyage, paliers, plancher de rang, récompenses en base, accessoire) : 290 au total.
+
 ## 0.11.1 — 2026-12-09
 
 Habillage sonore et vibrations, petit lot à part avant la v0.12.

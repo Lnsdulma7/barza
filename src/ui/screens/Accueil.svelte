@@ -1,6 +1,6 @@
 <script lang="ts">
   // A0 · Accueil (maquettes validées A0-xp, A0-atteint, A0-gel du lot 8) : objectif du jour en XP,
-  // série et gels (bleu givre), cigogne, « Session du jour ».
+  // série et gels (bleu givre), cigogne, « Session du jour ». v0.12 : étape du voyage (A0-voyage, lot 9).
   import { liveQuery } from 'dexie'
   import { newStartedToday, queueStats } from '../../engine/queue'
   import { loadReviewContext } from '../../db/review-data'
@@ -9,6 +9,7 @@
   import Cigogne from '../Cigogne.svelte'
   import { go } from '../router.svelte'
   import { GIVRE, xpLive } from '../xp/store'
+  import StageStrip from '../voyage/StageStrip.svelte'
   import { feedback } from '../sfx'
 
   const ctx = liveQuery(() => loadReviewContext())
@@ -100,6 +101,8 @@
       <button class="n-close" aria-label="Fermer" onclick={closeNotice}>×</button>
     </div>
   {/if}
+
+  <StageStrip />
 
   <div class="goal">
     <div class="ring">

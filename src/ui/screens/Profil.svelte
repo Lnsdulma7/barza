@@ -12,8 +12,13 @@
   import { disableReminders, enableReminders, reminderSupport, showExampleReminder, type ReminderSupport } from '../reminders'
   import { CANDO_GOALS, loadProgressContext, syncCanDo } from '../../db/progress-data'
   import { groupErrors, levelProgress, pct, periodStart, retention, wordsSeen, cardsByState } from '../../engine/progress'
+  import { palierLabel } from '../../engine/rank'
+  import { ALLIES, STAGES } from '../../db/journey-data'
+  import { journeyLive } from '../voyage/store'
+  import Cigogne from '../Cigogne.svelte'
 
-  // M0 · Profil : niveau, chiffres clés et entrées vers M1 (statistiques), M2 (objectifs CECR), M3 (erreurs).
+  const journey = journeyLive()
+  // M0 · Profil (maquette M0-rang, lot 9) : rang à paliers, étape, chiffres clés et entrées vers M1 (statistiques), M2 (objectifs CECR), M3 (erreurs).
   const progress = liveQuery(() => loadProgressContext())
   onMount(() => { syncCanDo() })
   let hub = $derived.by(() => {
@@ -114,27 +119,38 @@
   <div class="frise" aria-hidden="true"></div>
 
   <div class="card rank">
-    <span class="label">Niveau estimé</span>
-    {#if $profile?.placement}
-      <span class="rank-name">{$profile.placement.label ?? $profile.placement.level}</span>
-      <span class="muted small12">test du {new Date($profile.placement.at).toLocaleDateString('fr-FR')}</span>
-    {:else}
-      <span class="rank-name">B1</span>
-      <span class="muted small12">pas encore de test de positionnement</span>
-    {/if}
-    {#if hub}
-      <div class="tiles">
-        <div><b>{hub.seen}</b><span>mots vus</span></div>
-        <div><b>{hub.mastered}</b><span>maîtrisés</span></div>
-        <div><b>{pct(hub.retention)}</b><span>rétention</span></div>
+    <div class="rank-top">
+      <Cigogne humeur="contente" taille={86} />
+      <div class="rank-txt">
+        <span class="label">Rang</span>
+        {#if $journey}
+          <span class="rank-name">{palierLabel($journey.palier)}</span>
+          {#if $journey.next}
+            {@const n = $journey.next}
+            <span class="muted small12">Prochain : {n.canDo ? `${n.canDo.needed} « je peux » ${n.canDo.level} et ` : ''}{n.xp.needed.toLocaleString('fr-FR')} XP</span>
+            <span class="bar" aria-hidden="true"><span style:width="{Math.round(n.ratio * 100)}%"></span></span>
+          {:else}
+            <span class="muted small12">Dernier palier atteint</span>
+          {/if}
+        {/if}
       </div>
-    {/if}
+    </div>
     {#if $xp}
       <div class="tiles">
         <div><b>{$xp.total.toLocaleString('fr-FR')}</b><span>XP</span></div>
         <div><b>{$xp.streak.streak} j</b><span>série (record {$xp.streak.record})</span></div>
         <div><b style:color={GIVRE}>{$xp.streak.freezes}</b><span>gel{$xp.streak.freezes > 1 ? 's' : ''}</span></div>
       </div>
+    {/if}
+    {#if hub}
+      <div class="tiles">
+        {#if $journey}<a href="#/accueil/voyage"><b>{$journey.journey.stage.name}</b><span>étape {$journey.journey.index + 1} sur {STAGES.length}</span></a>{/if}
+        <div><b>{hub.seen}</b><span>mots vus</span></div>
+        <div><b>{pct(hub.retention)}</b><span>rétention</span></div>
+      </div>
+    {/if}
+    {#if $profile?.placement}
+      <span class="muted small12 placed">Test de positionnement du {new Date($profile.placement.at).toLocaleDateString('fr-FR')} : {$profile.placement.label ?? $profile.placement.level}</span>
     {/if}
   </div>
 
@@ -147,15 +163,16 @@
       <span><b>Objectifs CECR</b><span class="muted">{hub ? `${hub.cando.done} sur ${hub.cando.total} « je peux » validés en ${hub.level}` : 'Ce que je sais faire'}</span></span>
       {@render chevron()}
     </a>
+    <a href="#/profil/carnet">
+      <span><b>Carnet de famille</b><span class="muted">{$journey ? `${$journey.met.length} allié${$journey.met.length > 1 ? 's' : ''} rencontré${$journey.met.length > 1 ? 's' : ''} sur ${ALLIES.size}` : 'Les gens rencontrés en route'}</span></span>
+      {@render chevron()}
+    </a>
     <a href="#/profil/erreurs">
       <span><b>Journal d'erreurs</b><span class="muted">{hub ? (hub.errorPoints ? `${hub.errorPoints} point${hub.errorPoints > 1 ? 's' : ''} à retravailler (30 jours)` : 'Rien à retravailler sur 30 jours') : 'Erreurs des quiz, par point'}</span></span>
       {@render chevron()}
     </a>
     <div class="soon">
-      <span><b>Succès</b><span class="muted">Badges obtenus et à obtenir</span></span><span class="tag">bientôt</span>
-    </div>
-    <div class="soon">
-      <span><b>Garde-robe de la cigogne</b><span class="muted">Mărțișor, chapeau traditionnel…</span></span><span class="tag">bientôt</span>
+      <span><b>Succès et garde-robe</b><span class="muted">Badges, accessoires de la cigogne</span></span><span class="tag">bientôt</span>
     </div>
   </nav>
 
@@ -253,8 +270,13 @@
   .rank-name { font-family: var(--font-title); font-size: 26px; font-weight: 700; color: var(--ocre); }
   .tiles { display: flex; gap: 8px; margin-top: 12px; }
   .goal-btn { min-height: 44px; background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--radius-s); padding: 0 12px; color: var(--text); font-weight: 600; cursor: pointer; }
-  .tiles div { flex: 1; display: flex; flex-direction: column; align-items: center; background: var(--surface-2); border-radius: 8px; padding: 8px 4px; }
-  .tiles b { font-family: var(--font-title); font-size: 20px; }
+  .tiles > * { flex: 1; color: var(--text); text-decoration: none; display: flex; flex-direction: column; align-items: center; background: var(--surface-2); border-radius: 8px; padding: 8px 4px; }
+  .tiles b { font-family: var(--font-title); font-size: 20px; text-align: center; }
+  .rank-top { display: flex; gap: 14px; align-items: center; }
+  .rank-txt { flex: 1; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .bar { height: 6px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
+  .bar span { display: block; height: 100%; background: var(--ocre); }
+  .placed { margin-top: 10px; }
   .tiles span { font-size: 12px; color: var(--text-2); }
   .menu { padding: 0; display: flex; flex-direction: column; }
   .menu a, .menu .soon {
