@@ -15,6 +15,10 @@
   // Pendant une session de révision, pas de barre d'onglets (maquette R1).
   let inSession = $derived(route.tab === 'reviser' && route.sub === 'session')
 
+  $effect(() => {
+    document.documentElement.classList.toggle('no-tabbar', inSession)
+  })
+
   const settings = liveQuery(() => db.settings.get('me'))
   $effect(() => {
     document.documentElement.classList.toggle('reduce-motion', !!$settings?.reduceMotion)
