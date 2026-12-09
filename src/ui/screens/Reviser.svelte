@@ -107,11 +107,11 @@
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
       </a>
       <div class="sep"></div>
-      <div class="row off">
+      <a href="#/reviser/cartes" class="row">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--ocre)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg>
-        <span class="grow"><span class="t">Mes cartes</span><span class="small muted">Rechercher, filtrer par niveau, tag, pack</span></span>
-        <span class="soon">bientôt</span>
-      </div>
+        <span class="grow"><span class="t">Mes cartes</span><span class="small muted">Rechercher, filtrer par niveau, thème, pack, état</span></span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+      </a>
     </div>
 
     <div class="actions">
@@ -155,11 +155,9 @@
   .bar.today { background: var(--accent); }
   .list { padding: 0; }
   .row { display: flex; align-items: center; gap: 12px; padding: 12px 14px; min-height: 56px; color: var(--text); text-decoration: none; }
-  .row.off { opacity: .55; }
   .grow { flex: 1; display: flex; flex-direction: column; gap: 2px; }
   .t { font-size: 15px; font-weight: 600; }
   .sep { height: 1px; background: var(--line); margin: 0 14px; }
-  .soon { font-size: 10px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--text-2); border: 1px solid var(--line); border-radius: 6px; padding: 0 5px; }
   .actions { display: flex; gap: 10px; }
   .quiz { flex: 0 0 34%; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 2px; background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 8px; cursor: pointer; text-align: center; }
   .go { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 2px; background: var(--accent-btn); color: #fff; border: 0; border-radius: var(--radius); padding: 14px 18px; min-height: 64px; box-shadow: 0 4px 0 rgba(0,0,0,.35); cursor: pointer; text-align: left; }

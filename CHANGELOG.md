@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.4.0 — 2026-12-09
+
+Mes cartes (phase 2), d'après les maquettes validées R3 et R4. L'entrée « Mes cartes » de l'onglet Réviser est active.
+
+- Liste (R3) : une ligne par mot ou expression (ses sens RO → FR et FR → RO regroupés), badge MD, état : À revoir, Point faible, En cours, Nouvelle, Maîtrisée (intervalle ≥ 21 jours), Suspendue.
+- Recherche en roumain ou en français, formes fléchies comprises, sans tenir compte des diacritiques ni des majuscules (« patlagele » trouve « pătlăgele »).
+- Filtres Niveau, Thème, Pack, État (sélecteurs natifs Android). Recherche, filtres et position dans la liste sont gardés au retour d'une fiche.
+- Fiche carte (R4) : écoute, traduction, nature et genre, niveau, thèmes, pack, note « Usage moldave » (avec « à faire confirmer par un locuteur natif » si besoin), exemples, historique daté (sens, 1re fois, réinitialisation), prochaine échéance.
+- Suspendre / Réactiver : le mot sort des révisions, progression et historique gardés.
+- Réinitialiser (avec confirmation) : RO → FR redevient nouvelle, FR → RO est retirée et se redébloquera ; l'historique reste visible avec la mention « Réinitialisée ».
+- 10 nouveaux tests (états, liste, recherche, filtres, réinitialisation et suspension en base, historique) : 79 au total.
+
 ## 0.3.0 — 2026-12-09
 
 Quiz (phase 2, troisième étape), d'après les maquettes validées R5, S1, S2, S3, S6.

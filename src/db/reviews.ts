@@ -3,7 +3,7 @@
 import type { Pack } from '../engine/content-types'
 import { cardsToCreate, compareSemver } from '../engine/packs'
 import { cardId, review, type Grade, type StoredCard } from '../engine/srs'
-import { makeScheduler } from '../engine/srs'
+import { makeScheduler, resetCard } from '../engine/srs'
 import { db, type BarzaDB } from './db'
 
 /**
@@ -57,4 +57,18 @@ export async function recordReview(
 /** Suspendre (ou réactiver) des cartes : elles sortent des sessions, l'historique reste. */
 export async function setSuspended(ids: string[], suspended: boolean, base: BarzaDB = db) {
   await base.cards.where('id').anyOf(ids).modify({ suspended })
+}
+
+/**
+ * Réinitialise un mot : sa carte RO→FR redevient nouvelle et la carte FR→RO est retirée
+ * (elle se redébloquera). Le journal des révisions est conservé.
+ */
+export async function resetItem(itemId: string, opts: { now?: Date; base?: BarzaDB } = {}) {
+  const base = opts.base ?? db
+  const now = opts.now ?? new Date()
+  await base.transaction('rw', [base.cards], async () => {
+    const recall = await base.cards.get(cardId(itemId, 'ro-fr'))
+    if (recall) await base.cards.put(resetCard(recall, now))
+    await base.cards.delete(cardId(itemId, 'fr-ro'))
+  })
 }
