@@ -1,9 +1,12 @@
+import 'fake-indexeddb/auto'
 import { describe, expect, it } from 'vitest'
 import { State } from 'ts-fsrs'
 import pack from '../content/packs/core.b1.famille-quotidien.json'
 import type { Pack } from '../src/engine/content-types'
 import { indexItems, type CardItem } from '../src/engine/packs'
 import { newCard, type StoredCard } from '../src/engine/srs'
+import { BarzaDB } from '../src/db/db'
+import { addItemToReviews, loadQuizConfig, recordQuizAnswer, saveQuizConfig } from '../src/db/quiz-data'
 import {
   acceptedForms, addToReviews, answerQuiz, buildQuestion, buildQuiz, DEFAULT_QUIZ_CONFIG, dueNowAfterMiss, findCloze,
   grade, gradeText, isRetry, kindsFor, normalize, pickDistractors, QUIZ_KINDS, RETRY_GAP, seededRng, selectItems,
@@ -230,10 +233,7 @@ describe('effet sur les révisions', () => {
   })
 })
 
-describe('quiz et base locale', async () => {
-  await import('fake-indexeddb/auto')
-  const { BarzaDB } = await import('../src/db/db')
-  const { addItemToReviews, loadQuizConfig, recordQuizAnswer, saveQuizConfig } = await import('../src/db/quiz-data')
+describe('quiz et base locale', () => {
   const q = buildQuestion(byId('voc.famille.socru'), 'taper', items, seededRng(1), 'k')
 
   it('garde les réglages de R5', async () => {
