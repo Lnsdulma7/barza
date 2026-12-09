@@ -1,0 +1,42 @@
+// Quiz côté base locale : réglages de R5, tentatives, journal d'erreurs, effet sur les révisions.
+import { addToReviews, DEFAULT_QUIZ_CONFIG, dueNowAfterMiss, type Question, type QuizConfig, type Verdict } from '../engine/quiz'
+import { cardId } from '../engine/srs'
+import { db, DEFAULT_SETTINGS, type BarzaDB } from './db'
+
+export async function loadQuizConfig(base: BarzaDB = db): Promise<QuizConfig> {
+  const s = await base.settings.get('me')
+  return { ...DEFAULT_QUIZ_CONFIG, ...s?.quiz }
+}
+
+export async function saveQuizConfig(quiz: QuizConfig, base: BarzaDB = db) {
+  const s = await base.settings.get('me')
+  await base.settings.put({ ...DEFAULT_SETTINGS, ...s, quiz })
+}
+
+/**
+ * Enregistre une réponse : tentative (statistiques), journal d'erreurs si faux ou presque,
+ * et, en cas d'erreur, la carte RO→FR déjà apprise redevient due (elle sera notée en révision).
+ */
+export async function recordQuizAnswer(q: Question, verdict: Verdict, answer: string, now = new Date(), base: BarzaDB = db) {
+  await base.transaction('rw', [base.attempts, base.errors, base.cards], async () => {
+    await base.attempts.add({ itemId: q.itemId, exercise: q.kind, correct: verdict !== 'faux', answer, at: now })
+    if (verdict !== 'juste') {
+      const id = `${q.itemId}|${q.kind}${verdict === 'presque' ? '|diacritiques' : ''}`
+      const prev = await base.errors.get(id)
+      await base.errors.put({ id, itemId: q.itemId, kind: verdict === 'presque' ? 'diacritiques' : q.kind, count: (prev?.count ?? 0) + 1, lastAt: now, note: answer || undefined })
+    }
+    if (verdict === 'faux') {
+      const card = await base.cards.get(cardId(q.itemId, 'ro-fr'))
+      const updated = card && dueNowAfterMiss(card, now)
+      if (updated) await base.cards.put(updated)
+    }
+  })
+}
+
+/** Bouton « Ajouter aux révisions » de la correction (S2). */
+export async function addItemToReviews(itemId: string, now = new Date(), base: BarzaDB = db) {
+  const card = await base.cards.get(cardId(itemId, 'ro-fr'))
+  if (!card) return false
+  await base.cards.put({ ...addToReviews(card, now), suspended: false })
+  return true
+}

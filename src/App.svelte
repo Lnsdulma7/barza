@@ -9,11 +9,12 @@
   import Profil from './ui/screens/Profil.svelte'
   import Reviser from './ui/screens/Reviser.svelte'
   import Session from './ui/screens/Session.svelte'
+  import Quiz from './ui/screens/Quiz.svelte'
   import PointsFaibles from './ui/screens/PointsFaibles.svelte'
   import './db/startup'
 
   // Pendant une session de révision, pas de barre d'onglets (maquette R1).
-  let inSession = $derived(route.tab === 'reviser' && route.sub === 'session')
+  let inSession = $derived(route.tab === 'reviser' && (route.sub === 'session' || route.sub === 'quiz'))
 
   $effect(() => {
     document.documentElement.classList.toggle('no-tabbar', inSession)
@@ -31,6 +32,8 @@
   {:else if route.tab === 'reviser'}
     {#if route.sub === 'session'}
       <Session />
+    {:else if route.sub === 'quiz'}
+      <Quiz />
     {:else if route.sub === 'points-faibles'}
       <PointsFaibles />
     {:else}

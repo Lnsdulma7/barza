@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.3.0 — 2026-12-09
+
+Quiz (phase 2, troisième étape), d'après les maquettes validées R5, S1, S2, S3, S6.
+
+- Préparer un quiz (R5) : mélange automatique, ou choix des types et des thèmes (tirés des tags `theme:*` des packs, plus « Mes points faibles ») ; longueur 10, 20 ou 30. Les derniers réglages sont gardés.
+- Cinq types : QCM roumain → français, QCM français → roumain, traduction à taper (rangée ă â î ș ț), phrase à trous (forme fléchie tirée de l'exemple, forme de base en indice), mots dans l'ordre. Le type change à chaque question.
+- Correction (S2) : « Juste », « Presque juste » (diacritiques manquants : accepté, sans bonus de combo) ou « Pas tout à fait ». Les cédilles ş ţ sont acceptées comme ș ț. Une question ratée ou presque juste revient plus loin, une fois. Aucune pénalité.
+- « Ajouter aux révisions » : un mot déjà vu devient à revoir aujourd'hui, un mot nouveau passe en tête des nouvelles.
+- Effet sur le planning : une réussite au quiz ne change pas les intervalles ; une erreur sur un mot déjà appris le rend « à revoir » tout de suite, sans toucher sa mémoire FSRS (c'est la révision qui le notera).
+- Choix des mots : d'abord ceux déjà vus en révision, puis le reste du pack.
+- Chaque réponse est enregistrée (tentatives et journal d'erreurs, pour les statistiques à venir).
+- Fin de quiz (S3) : réussites du premier coup, meilleur combo, erreurs à revoir, « Refaire un quiz ».
+- 31 nouveaux tests (correction, diacritiques, génération des 5 types sur tout le pack 1, déroulé, base locale) : 68 au total.
+
 ## 0.2.0 — 2026-12-09
 
 Écran Réviser (phase 2, deuxième étape), d'après les maquettes validées R0, R1, R2, S3, S6, S8.
