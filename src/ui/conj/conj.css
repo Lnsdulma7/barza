@@ -1,0 +1,24 @@
+/* Écrans Conjugaisons (lot 7, validé le 2026-12-09). Classes préfixées cj- pour ne rien heurter. */
+.cj-head { display: flex; flex-direction: column; gap: 2px; padding: 4px 4px 12px; }
+.cj-head h1 { margin: 0; font-size: 28px; font-weight: 700; }
+.cj-sub { font-size: 13px; color: var(--text-2); }
+.cj-label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+.cj-card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+.cj-back { display: flex; align-items: center; gap: 4px; margin: -4px 0 8px -12px; }
+.cj-back h1 { margin: 0; font-size: 24px; font-weight: 700; }
+.cj-icon { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; color: var(--text); flex: none; }
+.cj-listen { width: 44px; height: 44px; display: grid; place-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; cursor: pointer; padding: 0; flex: none; }
+.cj-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.cj-chip { display: inline-flex; align-items: center; min-height: 40px; padding: 0 12px; border-radius: 999px; font-size: 13px; font-weight: 600; background: var(--surface-2); color: var(--text); border: 1px solid var(--line); cursor: pointer; }
+.cj-chip[aria-pressed='true'], .cj-chip[aria-selected='true'], .cj-chip.on { background: var(--ocre); color: #1c140c; border-color: var(--ocre); }
+.cj-badge { font-size: 10px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--text-2); border: 1px solid var(--line); border-radius: 6px; padding: 1px 5px; }
+.cj-badge.ocre { color: var(--ocre); border-color: var(--ocre); }
+.cj-row { display: flex; align-items: center; gap: 10px; padding: 0 14px; min-height: 48px; text-decoration: none; color: var(--text); background: none; border: 0; width: 100%; text-align: left; font: inherit; cursor: pointer; }
+.cj-sep { height: 1px; background: var(--line); margin: 0 14px; }
+.cj-big { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; box-shadow: 0 4px 0 rgba(0,0,0,.35); flex-direction: column; gap: 2px; }
+.cj-big small { font-family: var(--font-text); font-size: 13px; font-weight: 600; opacity: .9; }
+.cj-big:disabled { background: var(--surface-2); color: var(--text-2); box-shadow: none; cursor: default; }
+mark.cj-alt { background: var(--ocre); color: #1c140c; border-radius: 3px; padding: 0 2px; }
+.cj-dots { display: flex; gap: 3px; }
+.cj-dots span { width: 7px; height: 7px; border-radius: 2px; background: var(--line); }
+.cj-dots span.on { background: var(--ocre); }

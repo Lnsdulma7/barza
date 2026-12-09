@@ -194,3 +194,35 @@ it('PERSONS et TENSES couvrent les 7 temps validés', () => {
   expect(TENSES.map((t) => t.id)).toEqual(['prezent', 'perfectCompus', 'imperfect', 'viitor', 'conjunctiv', 'imperativ', 'conditional'])
   expect((V('fi') as VerbItem).boss).toBe(true)
 })
+
+import { highlightAlternation } from '../src/engine/conj-display'
+describe('surlignage des alternances', () => {
+  const show = (f: string, r: string) => highlightAlternation(f, r).map((p) => (p.mark ? `[${p.text}]` : p.text)).join('')
+  it('marque la voyelle qui change', () => {
+    expect(show('port', 'purtăm')).toBe('p[o]rt')
+    expect(show('poartă', 'purtăm')).toBe('p[oa]rtă')
+    expect(show('pleacă', 'plecăm')).toBe('pl[ea]că')
+    expect(show('doarme', 'dormim')).toBe('d[oa]rme')
+    expect(show('să poarte', 'purtăm')).toBe('să p[oa]rte')
+  })
+  it('ne marque rien quand seule la terminaison change', () => {
+    expect(show('lucrez', 'lucrăm')).toBe('lucrez')
+    expect(show('purtăm', 'purtăm')).toBe('purtăm')
+    expect(show('merg', 'mergem')).toBe('merg')
+  })
+})
+
+describe('fiches de temps (C3)', () => {
+  it('couvre les 7 temps du lot, sans cédille, avec 3 exemples traduits', async () => {
+    const { default: file } = await import('../content/conjugaisons/fiches-temps.json')
+    const fiches = (file as { fiches: Record<string, { formation: string; emplois: string; exemples: { ro: string; fr: string }[] }> }).fiches
+    const { TENSES } = await import('../src/engine/conj')
+    for (const t of TENSES) {
+      const f = fiches[t.id]
+      expect(f, t.id).toBeTruthy()
+      expect(f.exemples.length).toBe(3)
+      for (const e of f.exemples) expect(e.ro && e.fr).toBeTruthy()
+    }
+    expect(JSON.stringify(fiches)).not.toMatch(/[şţŞŢ]/)
+  })
+})

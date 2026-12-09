@@ -1,0 +1,81 @@
+<script lang="ts">
+  // C3 · Fiche temps ou mode : formation, emplois, exemples. Maquette validée le 2026-12-09.
+  import fichesFile from '../../../content/conjugaisons/fiches-temps.json'
+  import { liveQuery } from 'dexie'
+  import { loadConjContext } from '../../db/conj-data'
+  import { pickTables, TENSE_BY_ID, TENSES, type TenseId } from '../../engine/conj'
+  import { seededRng } from '../../engine/quiz'
+  import { go, replace } from '../router.svelte'
+  import { canSpeak, speakRo } from '../speech'
+  import { conjSession } from './state.svelte'
+  import './conj.css'
+
+  interface Fiche { badges: string[]; formation: string; emplois: string; exemples: { ro: string; fr: string }[] }
+  const FICHES = fichesFile.fiches as Record<TenseId, Fiche>
+
+  let { tense }: { tense: string } = $props()
+  let t = $derived((tense in TENSE_BY_ID ? tense : 'prezent') as TenseId)
+  let fiche = $derived(FICHES[t])
+  const ctx = liveQuery(() => loadConjContext())
+
+  function train() {
+    const c = $ctx
+    if (!c) return
+    const pairs = pickTables({ verbs: c.verbs, tenses: [t], count: 5, skills: c.skills, now: new Date(), rng: seededRng(Date.now()) })
+    conjSession.current = { mode: 'tableau', title: TENSE_BY_ID[t].label, verbIds: [], tenses: [t], length: pairs.length, pairs }
+    go('apprendre', 'conjugaisons/session')
+  }
+</script>
+
+<section>
+  <div class="cj-back">
+    <button class="cj-icon" aria-label="Retour" onclick={() => go('apprendre', 'conjugaisons')}>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+    </button>
+    <div><span class="cj-sub">Temps et modes</span><h1>{TENSE_BY_ID[t].label}</h1></div>
+  </div>
+
+  <div class="tabs" role="tablist" aria-label="Temps">
+    {#each TENSES as x}
+      <button class="cj-chip" role="tab" aria-selected={x.id === t} onclick={() => replace('apprendre', `conjugaisons/temps/${x.id}`)}>{x.short}</button>
+    {/each}
+  </div>
+
+  <div class="badges">{#each fiche.badges as b, i}<span class="cj-badge" class:ocre={i === 0}>{b}</span>{/each}</div>
+
+  <div class="sec">
+    <span class="cj-label">Formation</span>
+    <p>{@html fiche.formation}</p>
+  </div>
+  <div class="sec">
+    <span class="cj-label">Emplois</span>
+    <p>{@html fiche.emplois}</p>
+  </div>
+  <div class="sec">
+    <span class="cj-label">Exemples</span>
+    {#each fiche.exemples as ex}
+      <div class="ex">
+        <span class="grow"><span lang="ro" class="ro">{ex.ro}</span><span class="muted fr">{ex.fr}</span></span>
+        {#if canSpeak()}
+          <button class="cj-listen" aria-label="Écouter" onclick={() => speakRo(ex.ro)}>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--ocre)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>
+          </button>
+        {/if}
+      </div>
+    {/each}
+  </div>
+
+  <button class="btn block cj-big" onclick={train}>S'exercer : {TENSE_BY_ID[t].label.toLowerCase()}</button>
+</section>
+
+<style>
+  .tabs { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 12px; scrollbar-width: none; }
+  .tabs .cj-chip { flex: none; }
+  .badges { display: flex; gap: 6px; margin-bottom: 12px; }
+  .sec { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+  .sec p { margin: 0; font-size: 15px; line-height: 1.55; }
+  .ex { display: flex; align-items: center; gap: 10px; }
+  .grow { flex: 1; display: flex; flex-direction: column; }
+  .ro { font-size: 15px; font-weight: 600; }
+  .fr { font-size: 13px; }
+</style>

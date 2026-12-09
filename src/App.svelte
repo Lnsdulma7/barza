@@ -16,6 +16,13 @@
   import Stats from './ui/screens/Stats.svelte'
   import Cecr from './ui/screens/Cecr.svelte'
   import Erreurs from './ui/screens/Erreurs.svelte'
+  import Apprendre from './ui/screens/Apprendre.svelte'
+  import ConjAccueil from './ui/conj/ConjAccueil.svelte'
+  import ConjVerbes from './ui/conj/ConjVerbes.svelte'
+  import ConjVerbe from './ui/conj/ConjVerbe.svelte'
+  import ConjTemps from './ui/conj/ConjTemps.svelte'
+  import ConjSession from './ui/conj/ConjSession.svelte'
+  import BossIntro from './ui/conj/BossIntro.svelte'
   import './db/startup'
   import Onboarding from './ui/onboarding/Onboarding.svelte'
   import { checkOnboarding, onboarding } from './ui/onboarding/state.svelte'
@@ -23,7 +30,11 @@
   checkOnboarding()
 
   // Pendant une session de révision, pas de barre d'onglets (maquette R1).
-  let inSession = $derived(onboarding.open || (route.tab === 'reviser' && (route.sub === 'session' || route.sub === 'quiz')))
+  let inSession = $derived(
+    onboarding.open ||
+      (route.tab === 'reviser' && (route.sub === 'session' || route.sub === 'quiz')) ||
+      (route.tab === 'apprendre' && /^conjugaisons\/(session|boss)/.test(route.sub)),
+  )
 
   $effect(() => {
     document.documentElement.classList.toggle('no-tabbar', inSession)
@@ -56,8 +67,21 @@
       <Reviser />
     {/if}
   {:else if route.tab === 'apprendre'}
-    <Bientot titre="Apprendre" phase="phase 3"
-      contenu={['Leçons de grammaire et leurs exercices', 'Conjugaisons, boss des irréguliers']} />
+    {#if route.sub === 'conjugaisons/verbes'}
+      <ConjVerbes />
+    {:else if route.sub.startsWith('conjugaisons/verbe/')}
+      <ConjVerbe verbId={decodeURIComponent(route.sub.slice(19))} />
+    {:else if route.sub.startsWith('conjugaisons/temps')}
+      <ConjTemps tense={route.sub.slice(19)} />
+    {:else if route.sub === 'conjugaisons/session'}
+      <ConjSession />
+    {:else if route.sub.startsWith('conjugaisons/boss')}
+      <BossIntro />
+    {:else}
+      <Apprendre side={route.sub.startsWith('conjugaisons') ? 'conjugaisons' : 'grammaire'}>
+        {#snippet conjugaisons()}<ConjAccueil />{/snippet}
+      </Apprendre>
+    {/if}
   {:else if route.tab === 'lire'}
     <Bientot titre="Lire & parler" phase="phase 5"
       contenu={['Histoires et dialogues en Moldavie', 'Jeux de rôle', "Journal d'écriture", 'Fiches culture']} />
