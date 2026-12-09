@@ -2,6 +2,7 @@
 // Pas d'attente de `packsReady` (voir cards-data.ts) : la requête reste suivie par liveQuery.
 import goalsFile from '../../content/cecr/objectifs-cecr.json'
 import { indexGrammar } from '../engine/grammar'
+import { verbsOf } from '../engine/conj'
 import { indexItems } from '../engine/packs'
 import { newlyMet, toggleState, type CanDoGoal, type CanDoState } from '../engine/progress'
 import { db, DEFAULT_PROFILE, type BarzaDB } from './db'
@@ -21,6 +22,7 @@ export async function loadProgressContext(base: BarzaDB = db) {
   return {
     items,
     grammar: indexGrammar(packs.map((p) => p.data)),
+    verbs: new Map(verbsOf(packs.map((p) => p.data)).map((v) => [v.id, v])),
     liveItems: new Set(items.keys()),
     cards,
     log,
