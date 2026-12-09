@@ -1,0 +1,68 @@
+/* Direction visuelle « Broderie » (validée le 2026-12-09). */
+:root {
+  --bg: #17120f;
+  --surface: #221b17;
+  --surface-2: #2d2420;
+  --line: #3b302a;
+  --text: #f6eee4;
+  --text-2: #bbaa98;
+  --accent: #ef6a5c;
+  --accent-btn: #c4402f;
+  --ocre: #e9b872;
+  --radius: 12px;
+  --radius-s: 10px;
+  --tabbar-h: 64px;
+  --font-title: 'Fraunces', Georgia, serif;
+  --font-text: 'Inter', system-ui, sans-serif;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-text);
+  font-size: 17px;
+  line-height: 1.5;
+  -webkit-tap-highlight-color: transparent;
+}
+h1, h2, h3 { font-family: var(--font-title); font-weight: 600; line-height: 1.2; margin: 0 0 .5em; }
+h1 { font-size: 1.75rem; }
+h2 { font-size: 1.3rem; }
+p { margin: 0 0 .75em; }
+a { color: var(--ocre); }
+
+button { font: inherit; color: inherit; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5em;
+  min-height: 52px; padding: 0 1.25em; border: 0; border-radius: var(--radius);
+  background: var(--accent-btn); color: #fff; font-weight: 600; cursor: pointer;
+}
+.btn:active { transform: translateY(1px); }
+.btn.secondary { background: var(--surface-2); color: var(--text); border: 1px solid var(--line); }
+.btn.block { width: 100%; }
+
+.card {
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 16px;
+}
+.muted { color: var(--text-2); }
+
+/* Frise brodée en damier, rouge et ocre. */
+.frise {
+  height: 8px;
+  background:
+    conic-gradient(var(--accent) 25%, var(--ocre) 0 50%, var(--accent) 0 75%, var(--ocre) 0) 0 0 / 8px 8px;
+  opacity: .9;
+}
+
+:focus-visible { outline: 3px solid var(--ocre); outline-offset: 2px; }
+
+/* Réduction des animations : préférence système OU réglage de l'app. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+:root.reduce-motion *, :root.reduce-motion *::before, :root.reduce-motion *::after {
+  animation: none !important; transition: none !important;
+}

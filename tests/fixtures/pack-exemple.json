@@ -1,0 +1,67 @@
+{
+  "formatVersion": 1,
+  "pack": {
+    "id": "test.exemple",
+    "version": "1.0.0",
+    "title": "Pack d'exemple pour les tests",
+    "level": "B1",
+    "tags": ["theme:famille"],
+    "reviewedAt": "2026-12-09",
+    "changelog": [{ "version": "1.0.0", "date": "2026-12-09", "note": "Création (fixture de test, pas du contenu d'apprentissage)." }]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.famille.socru",
+      "level": "B1",
+      "tags": ["theme:famille"],
+      "ro": "socru",
+      "fr": "beau-père (père du conjoint)",
+      "pos": "nom",
+      "gender": "m",
+      "forms": { "sgDef": "socrul", "pl": "socri", "plDef": "socrii" },
+      "examples": [{ "ro": "Socrul meu ne așteaptă la gară.", "fr": "Mon beau-père nous attend à la gare." }],
+      "review": { "status": "ok" }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport.rutiera",
+      "level": "B1",
+      "tags": ["theme:transport", "lieu:chisinau"],
+      "ro": "rutieră",
+      "fr": "minibus (marchroutka)",
+      "pos": "nom",
+      "gender": "f",
+      "forms": { "sgDef": "rutiera", "pl": "rutiere", "plDef": "rutierele" },
+      "md": { "note": "Mot courant en Moldavie. En Roumanie on dit plutôt « microbuz » ou « maxi-taxi »." },
+      "examples": [{ "ro": "Iau rutiera până la Orhei.", "fr": "Je prends le minibus jusqu'à Orhei." }],
+      "review": { "status": "natif-requis" }
+    },
+    {
+      "type": "roleplay",
+      "id": "jdr.piata.rosii",
+      "level": "B1",
+      "tags": ["theme:marche"],
+      "fr": "Acheter des tomates au marché",
+      "title": "La piață",
+      "start": "debut",
+      "nodes": {
+        "debut": {
+          "speaker": "Vânzătoarea",
+          "ro": "Bună ziua! Ce doriți?",
+          "fr": "Bonjour ! Que désirez-vous ?",
+          "choices": [
+            { "ro": "Un kilogram de roșii, vă rog.", "fr": "Un kilo de tomates, s'il vous plaît.", "next": "fin", "ok": true },
+            { "ro": "Dă-mi roșii.", "fr": "Donne-moi des tomates.", "next": "fin", "ok": false, "remark": "Trop direct : avec une inconnue, on vouvoie (« dați-mi », « vă rog »)." }
+          ]
+        },
+        "fin": {
+          "speaker": "Vânzătoarea",
+          "ro": "Poftim. Cincisprezece lei.",
+          "fr": "Voilà. Quinze lei.",
+          "choices": [{ "ro": "Mulțumesc, la revedere!", "fr": "Merci, au revoir !", "next": null, "ok": true }]
+        }
+      }
+    }
+  ]
+}

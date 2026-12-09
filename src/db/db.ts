@@ -1,0 +1,102 @@
+// Base locale (IndexedDB via Dexie). Voir le doc de schéma, section « Données locales ».
+import Dexie, { type EntityTable } from 'dexie'
+import type { Pack } from '../engine/content-types'
+import type { ReviewLogEntry, StoredCard } from '../engine/srs'
+
+export interface InstalledPack {
+  id: string
+  version: string
+  source: 'embarqué' | 'importé'
+  installedAt: Date
+  data: Pack
+}
+export interface Attempt { id?: number; itemId: string; exercise: string; correct: boolean; answer?: string; at: Date }
+export interface ErrorEntry { id: string; itemId: string; kind: string; count: number; lastAt: Date; note?: string }
+export interface XpEntry { id?: number; at: Date; amount: number; reason: string; itemId?: string }
+export interface Profile {
+  id: 'me'
+  rank: string
+  journeyStage: string
+  streakDays: number
+  lastActiveDay?: string
+  freezes: number
+  dailyGoal: number
+  accessory?: string
+  placement?: { level: string; at: Date }
+}
+export interface Achievement { id: string; at: Date }
+export interface CanDo { id: string; at: Date }
+export interface JournalEntry { id: string; prompt?: string; text: string; correction?: string; createdAt: Date; updatedAt: Date }
+export interface Recording { id: string; sentenceRef: string; audio: Blob; at: Date }
+export interface Settings {
+  id: 'me'
+  sounds: boolean
+  vibrations: boolean
+  theme: 'sombre' | 'clair' | 'système'
+  voiceURI?: string
+  speechRate: number
+  retention: number
+  reduceMotion: boolean
+}
+
+export const DEFAULT_SETTINGS: Settings = {
+  id: 'me',
+  sounds: true,
+  vibrations: true,
+  theme: 'sombre',
+  speechRate: 0.9,
+  retention: 0.9,
+  reduceMotion: false,
+}
+
+export const DEFAULT_PROFILE: Profile = {
+  id: 'me',
+  rank: 'B1',
+  journeyStage: 'chisinau',
+  streakDays: 0,
+  freezes: 0,
+  dailyGoal: 20,
+}
+
+export class BarzaDB extends Dexie {
+  packs!: EntityTable<InstalledPack, 'id'>
+  cards!: EntityTable<StoredCard, 'id'>
+  reviewLog!: EntityTable<ReviewLogEntry & { id?: number }, 'id'>
+  attempts!: EntityTable<Attempt, 'id'>
+  errors!: EntityTable<ErrorEntry, 'id'>
+  xpLog!: EntityTable<XpEntry, 'id'>
+  profile!: EntityTable<Profile, 'id'>
+  achievements!: EntityTable<Achievement, 'id'>
+  canDo!: EntityTable<CanDo, 'id'>
+  journal!: EntityTable<JournalEntry, 'id'>
+  recordings!: EntityTable<Recording, 'id'>
+  settings!: EntityTable<Settings, 'id'>
+
+  constructor(name = 'barza') {
+    super(name)
+    // Version 1 du schéma local. Toute évolution = nouvelle version + upgrade() + migration de sauvegarde.
+    this.version(1).stores({
+      packs: 'id',
+      cards: 'id, itemId, due, leech',
+      reviewLog: '++id, cardId, reviewedAt',
+      attempts: '++id, itemId, at',
+      errors: 'id, itemId, lastAt',
+      xpLog: '++id, at',
+      profile: 'id',
+      achievements: 'id',
+      canDo: 'id',
+      journal: 'id, updatedAt',
+      recordings: 'id, sentenceRef',
+      settings: 'id',
+    })
+  }
+}
+
+export const db = new BarzaDB()
+
+/** Demande au navigateur de ne pas effacer les données en cas de manque d'espace. */
+export async function requestPersistence(): Promise<boolean> {
+  if (!navigator.storage?.persist) return false
+  if (await navigator.storage.persisted()) return true
+  return navigator.storage.persist()
+}

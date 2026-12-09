@@ -1,0 +1,46 @@
+/// <reference types="vitest/config" />
+import { svelte } from '@sveltejs/vite-plugin-svelte'
+import { defineConfig } from 'vite'
+import { VitePWA } from 'vite-plugin-pwa'
+import pkg from './package.json' with { type: 'json' }
+
+// L'app est servie par GitHub Pages sous /barza/.
+const base = process.env.BARZA_BASE ?? '/barza/'
+
+export default defineConfig({
+  base,
+  define: { __APP_VERSION__: JSON.stringify(pkg.version) },
+  plugins: [
+    svelte(),
+    VitePWA({
+      // « prompt » : l'app affiche « Nouvelle version disponible » au lieu de se mettre à jour seule.
+      registerType: 'prompt',
+      includeAssets: ['icons/favicon-64.png', 'icons/apple-touch-icon.png'],
+      manifest: {
+        name: 'Barza — roumain de Moldavie',
+        short_name: 'Barza',
+        description: 'Apprendre le roumain parlé en Moldavie, hors-ligne.',
+        lang: 'fr',
+        start_url: base,
+        scope: base,
+        display: 'standalone',
+        orientation: 'portrait',
+        background_color: '#17120F',
+        theme_color: '#17120F',
+        icons: [
+          { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png' },
+          { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' },
+          { src: 'icons/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+        ],
+      },
+      workbox: {
+        globPatterns: ['**/*.{js,css,html,svg,png,woff2,json}'],
+        navigateFallback: 'index.html',
+      },
+    }),
+  ],
+  test: {
+    environment: 'node',
+    include: ['tests/**/*.test.ts'],
+  },
+})
