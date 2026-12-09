@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { playMotif } from '../sfx'
   import { liveQuery } from 'dexie'
   import { db, DEFAULT_PROFILE, DEFAULT_SETTINGS, requestPersistence, type Settings } from '../../db/db'
   import { goalXp } from '../../engine/xp'
@@ -222,8 +223,8 @@
     <div class="toggle"><span>Objectif du jour</span>
       <button class="goal-btn" onclick={() => (goalOpen = true)}>{goal} XP ›</button>
     </div>
-    <label class="toggle"><span>Sons</span><input type="checkbox" checked={s.sounds} onchange={(e) => save({ sounds: e.currentTarget.checked })} /></label>
-    <label class="toggle"><span>Vibrations</span><input type="checkbox" checked={s.vibrations} onchange={(e) => save({ vibrations: e.currentTarget.checked })} /></label>
+    <label class="toggle"><span>Sons</span><input type="checkbox" checked={s.sounds} onchange={(e) => { save({ sounds: e.currentTarget.checked }); if (e.currentTarget.checked) playMotif('juste') }} /></label>
+    <label class="toggle"><span>Vibrations</span><input type="checkbox" checked={s.vibrations} onchange={(e) => { save({ vibrations: e.currentTarget.checked }); if (e.currentTarget.checked) navigator.vibrate?.(40) }} /></label>
     <label class="toggle"><span>Réduire les animations</span><input type="checkbox" checked={s.reduceMotion} onchange={(e) => save({ reduceMotion: e.currentTarget.checked })} /></label>
     <p class="muted small">
       Prononciation : voix roumaine de ton téléphone. Elle a l'accent du roumain standard, pas l'accent moldave.

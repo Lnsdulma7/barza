@@ -1,0 +1,163 @@
+// Sons et vibrations (v0.11.1). Synthèse Web Audio sur le téléphone : aucun fichier, aucun appel réseau.
+// Les sons suivent le volume multimédia d'Android (une app web ne peut pas lire le mode silencieux)
+// et l'interrupteur « Sons » du Profil ; les vibrations suivent l'interrupteur « Vibrations ».
+import { db, DEFAULT_SETTINGS } from '../db/db'
+import { BASE_DECAY, MOTIFS, VIBRATIONS, masterGain, midiToHz, motifDuration, type SfxEvent, type Timbre } from '../engine/sfx-motifs'
+
+export type { SfxEvent }
+
+/** Timbre retenu pour toute l'app. */
+export const TIMBRE: Timbre = 'bois'
+const VOLUME = 0.55
+
+let ctx: AudioContext | undefined
+let master: GainNode | undefined
+/** Fin du dernier son joué (horloge `performance.now()`), pour ne pas couvrir la voix roumaine. */
+let busyUntil = 0
+
+function audio(): AudioContext | undefined {
+  const AC = typeof window !== 'undefined' ? (window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext) : undefined
+  if (!AC) return undefined
+  if (!ctx) {
+    ctx = new AC()
+    const comp = ctx.createDynamicsCompressor()
+    comp.threshold.value = -18
+    comp.ratio.value = 4
+    master = ctx.createGain()
+    master.gain.value = masterGain(VOLUME)
+    master.connect(comp)
+    comp.connect(ctx.destination)
+  }
+  if (ctx.state === 'suspended') void ctx.resume().catch(() => {})
+  return ctx
+}
+
+function envelope(g: GainNode, t: number, attack: number, peak: number, decay: number) {
+  g.gain.setValueAtTime(0.0001, t)
+  g.gain.linearRampToValueAtTime(Math.max(0.0002, peak), t + attack)
+  g.gain.exponentialRampToValueAtTime(0.0001, t + attack + decay)
+}
+
+function bois(c: AudioContext, out: AudioNode, f: number, t: number, v: number, len: number) {
+  const lp = c.createBiquadFilter()
+  lp.type = 'lowpass'
+  lp.frequency.value = 2800
+  lp.connect(out)
+  for (const [ratio, amp, decay] of [[1, 1, BASE_DECAY.bois * len], [3.98, 0.22, 0.07], [9.2, 0.05, 0.03]]) {
+    const o = c.createOscillator()
+    const g = c.createGain()
+    o.frequency.value = f * ratio
+    o.connect(g)
+    g.connect(lp)
+    envelope(g, t, 0.004, v * amp, decay)
+    o.start(t)
+    o.stop(t + decay + 0.05)
+  }
+}
+
+const ksCache = new Map<number, AudioBuffer>()
+function tambal(c: AudioContext, out: AudioNode, f: number, t: number, v: number, len: number) {
+  const key = Math.round(f)
+  let buf = ksCache.get(key)
+  if (!buf) {
+    // Corde pincée (Karplus-Strong), deux cordes légèrement désaccordées comme au țambal.
+    const sr = c.sampleRate
+    const n = Math.floor(sr * 1.1)
+    buf = c.createBuffer(1, n, sr)
+    const d = buf.getChannelData(0)
+    for (const [ff, amp] of [[f, 1], [f * 1.003, 0.8]]) {
+      const N = Math.max(2, Math.round(sr / ff))
+      const ring = new Float32Array(N).map(() => (Math.random() * 2 - 1) * 0.5)
+      for (let i = 0, p = 0; i < n; i++, p = (p + 1) % N) {
+        const cur = ring[p]
+        ring[p] = 0.4985 * (cur + ring[(p + 1) % N]) * 0.997
+        d[i] += cur * amp * 0.6
+      }
+    }
+    ksCache.set(key, buf)
+  }
+  const s = c.createBufferSource()
+  s.buffer = buf
+  const lp = c.createBiquadFilter()
+  lp.type = 'lowpass'
+  lp.frequency.value = Math.min(3200, f * 5)
+  const g = c.createGain()
+  const dur = Math.min(1.05, BASE_DECAY.tambal * len)
+  g.gain.setValueAtTime(v * 0.9, t)
+  g.gain.setValueAtTime(v * 0.9, t + dur * 0.4)
+  g.gain.exponentialRampToValueAtTime(0.0001, t + dur)
+  s.connect(lp)
+  lp.connect(g)
+  g.connect(out)
+  s.start(t)
+  s.stop(t + dur + 0.02)
+}
+
+function cloche(c: AudioContext, out: AudioNode, f: number, t: number, v: number, len: number) {
+  const car = c.createOscillator()
+  const mod = c.createOscillator()
+  const mg = c.createGain()
+  const g = c.createGain()
+  car.frequency.value = f
+  mod.frequency.value = f * 3.5
+  mg.gain.setValueAtTime(f * 1.2, t)
+  mg.gain.exponentialRampToValueAtTime(f * 0.05, t + 0.4)
+  mod.connect(mg)
+  mg.connect(car.frequency)
+  car.connect(g)
+  g.connect(out)
+  const d = BASE_DECAY.cloche * len
+  envelope(g, t, 0.003, v * 0.22, d)
+  for (const o of [car, mod]) {
+    o.start(t)
+    o.stop(t + d + 0.05)
+  }
+}
+
+const VOICES = { bois, tambal, cloche }
+
+/** Joue le motif d'un événement, sans lire les réglages (page d'essai, tests). */
+export function playMotif(ev: SfxEvent, timbre: Timbre = TIMBRE): boolean {
+  const c = audio()
+  if (!c || !master) return false
+  const t = c.currentTime + 0.02
+  const motif = MOTIFS[ev]
+  for (const [n, at, vel, len = 1] of motif.notes) {
+    const note = timbre === 'tambal' && n > 90 ? n - 12 : n
+    VOICES[timbre](c, master, midiToHz(note), t + at, vel, len)
+    if (motif.frost && timbre !== 'cloche') cloche(c, master, midiToHz(note + 12), t + at + 0.01, vel * 0.35, len * 0.6)
+  }
+  busyUntil = performance.now() + motifDuration(ev, timbre) * 1000
+  return true
+}
+
+/** Retour d'un événement : son et vibration, chacun selon son interrupteur. */
+export async function feedback(ev: SfxEvent): Promise<void> {
+  const s = { ...DEFAULT_SETTINGS, ...(await db.settings.get('me')) }
+  // Un palier (combo, objectif) suit le son de la réponse au lieu de le recouvrir.
+  if (ev === 'combo' || ev === 'objectif') await afterSfx()
+  if (s.sounds) {
+    try {
+      playMotif(ev)
+    } catch {
+      // Audio indisponible : on reste silencieux.
+    }
+  }
+  const pattern = VIBRATIONS[ev]
+  if (s.vibrations && pattern && typeof navigator !== 'undefined' && navigator.vibrate) {
+    try {
+      navigator.vibrate(pattern)
+    } catch {
+      // Vibration refusée par le navigateur.
+    }
+  }
+}
+
+/** Retour d'une réponse notée. */
+export const answerFeedback = (v: 'juste' | 'presque' | 'faux') => feedback(v)
+
+/** Attend la fin du son en cours (la voix roumaine ne le recouvre jamais). */
+export function afterSfx(): Promise<void> {
+  const wait = busyUntil - performance.now()
+  return wait > 0 ? new Promise((r) => setTimeout(r, Math.min(wait, 1200))) : Promise.resolve()
+}

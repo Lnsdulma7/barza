@@ -2,7 +2,7 @@
   // S1 · Combo et XP de la dernière réponse (maquette validée, lot 8). La cigogne fière apparaît
   // brièvement à 5, 10 et 20 bonnes réponses d'affilée, avec une vibration courte.
   import Cigogne from '../Cigogne.svelte'
-  import { buzz } from '../speech'
+  import { feedback } from '../sfx'
   import { xpLive } from './store'
 
   let { since }: { since: Date } = $props()
@@ -29,11 +29,16 @@
       clearTimeout(tPop)
       tPop = setTimeout(() => (pop = null), 1400)
     }
+    // Objectif du jour franchi par cette réponse : son et vibration dédiés (prioritaires sur le combo).
+    const today = $xp?.today ?? 0
+    const goal = $xp?.goal ?? Infinity
+    const crossed = a.xp > 0 && today >= goal && today - a.xp < goal
+    if (crossed) feedback('objectif')
     const c = CHEERS[a.combo]
     if (c && a.event.outcome === 'juste') {
       cheer = c[0]
       cheerFr = c[1]
-      buzz([20, 40, 20])
+      if (!crossed) feedback('combo')
       clearTimeout(tCheer)
       tCheer = setTimeout(() => (cheer = null), 2200)
     }

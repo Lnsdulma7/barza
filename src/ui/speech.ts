@@ -1,5 +1,6 @@
 // Prononciation par la synthèse vocale du système (voix roumaine de Google sur Android).
 import { db, DEFAULT_SETTINGS } from '../db/db'
+import { afterSfx } from './sfx'
 
 let voices: SpeechSynthesisVoice[] = []
 function loadVoices() {
@@ -23,6 +24,7 @@ export async function speakRo(text: string, opts: { slower?: boolean } = {}) {
   u.rate = opts.slower ? Math.max(0.5, s.speechRate - 0.25) : s.speechRate
   const voice = voices.find((v) => v.voiceURI === s.voiceURI) ?? voices.find((v) => v.lang.replace('_', '-').startsWith('ro'))
   if (voice) u.voice = voice
+  await afterSfx()
   window.speechSynthesis.cancel()
   window.speechSynthesis.speak(u)
 }
