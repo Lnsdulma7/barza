@@ -2,6 +2,7 @@
 import Dexie, { type EntityTable } from 'dexie'
 import type { Pack } from '../engine/content-types'
 import type { ReviewLogEntry, StoredCard } from '../engine/srs'
+import type { QuizConfig } from '../engine/quiz'
 
 export interface InstalledPack {
   id: string
@@ -39,6 +40,8 @@ export interface Settings {
   reduceMotion: boolean
   /** Nouvelles cartes par jour (validé : 10). */
   newPerDay?: number
+  /** Derniers réglages de l'écran « Préparer un quiz » (R5). */
+  quiz?: QuizConfig
 }
 
 export const DEFAULT_SETTINGS: Settings = {

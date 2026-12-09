@@ -4,6 +4,10 @@
   import { forecast, newStartedToday, queueStats } from '../../engine/queue'
   import { loadReviewContext } from '../../db/review-data'
   import { go } from '../router.svelte'
+  import { themeSlugs } from '../../engine/quiz'
+  import QuizSheet from '../QuizSheet.svelte'
+
+  let quizOpen = $state(false)
 
   const ctx = liveQuery(() => loadReviewContext())
 
@@ -25,7 +29,10 @@
       d.setDate(d.getDate() + i)
       return JOURS[d.getDay()]
     })
-    return { stats, days, labels, max: Math.max(1, ...days), packCount: c.packCount, tomorrow: days[1] }
+    return {
+      stats, days, labels, max: Math.max(1, ...days), packCount: c.packCount, tomorrow: days[1],
+      themes: themeSlugs(c.items.values()),
+    }
   })
 
   let todo = $derived(view ? view.stats.due + view.stats.newToday : 0)
@@ -108,9 +115,9 @@
     </div>
 
     <div class="actions">
-      <div class="quiz off" aria-disabled="true">
-        <span class="big">Quiz</span><span class="small muted">bientôt</span>
-      </div>
+      <button class="quiz" onclick={() => (quizOpen = true)}>
+        <span class="big">Quiz</span><span class="small muted">types et thèmes mélangés</span>
+      </button>
       <button class="go" disabled={todo === 0} onclick={() => go('reviser', 'session')}>
         <span class="big">Réviser</span>
         <span class="small">
@@ -123,6 +130,10 @@
     </div>
   {/if}
 </section>
+
+{#if quizOpen && view}
+  <QuizSheet themes={view.themes} hasWeak={view.stats.leeches > 0} onclose={() => (quizOpen = false)} />
+{/if}
 
 <style>
   section { display: grid; gap: 16px; }
@@ -150,7 +161,7 @@
   .sep { height: 1px; background: var(--line); margin: 0 14px; }
   .soon { font-size: 10px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--text-2); border: 1px solid var(--line); border-radius: 6px; padding: 0 5px; }
   .actions { display: flex; gap: 10px; }
-  .quiz { flex: 0 0 34%; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 2px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 8px; opacity: .55; }
+  .quiz { flex: 0 0 34%; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 2px; background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 8px; cursor: pointer; text-align: center; }
   .go { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 2px; background: var(--accent-btn); color: #fff; border: 0; border-radius: var(--radius); padding: 14px 18px; min-height: 64px; box-shadow: 0 4px 0 rgba(0,0,0,.35); cursor: pointer; text-align: left; }
   .go:disabled { background: var(--surface-2); color: var(--text-2); box-shadow: none; cursor: default; }
   .go .small { font-size: 13px; font-weight: 600; opacity: .9; }

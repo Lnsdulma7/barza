@@ -1,0 +1,374 @@
+<script lang="ts">
+  // S1 · Session de quiz (QCM, traduction à taper, phrase à trous, mots dans l'ordre),
+  // S2 · correction, S6 · confirmation de sortie, S3 · fin de session. Maquettes validées le 2026-12-09.
+  import { onMount, tick } from 'svelte'
+  import type { CardItem } from '../../engine/packs'
+  import {
+    answerQuiz, buildQuiz, grade, isRetry, seededRng, selectItems, startQuiz, type Question, type QuizState, type Verdict,
+  } from '../../engine/quiz'
+  import { loadReviewContext } from '../../db/review-data'
+  import { addItemToReviews, loadQuizConfig, recordQuizAnswer } from '../../db/quiz-data'
+  import Cigogne from '../Cigogne.svelte'
+  import { go } from '../router.svelte'
+  import { buzz, canSpeak, speakRo } from '../speech'
+
+  const LETTERS = ['ă', 'â', 'î', 'ș', 'ț']
+
+  let loading = $state(true)
+  let items = $state<Map<string, CardItem>>(new Map())
+  let quiz = $state<QuizState>(startQuiz([]))
+  let confirmExit = $state(false)
+
+  // Réponse en cours
+  let picked = $state<number | undefined>(undefined)
+  let typed = $state('')
+  let placed = $state<number[]>([])
+  // Correction
+  let verdict = $state<Verdict | undefined>(undefined)
+  let given = $state('')
+  let added = $state(false)
+  let input = $state<HTMLInputElement | undefined>(undefined)
+
+  async function setup() {
+    loading = true
+    const [ctx, config] = await Promise.all([loadReviewContext(), loadQuizConfig()])
+    const rng = seededRng(Date.now())
+    const pool = [...ctx.items.values()]
+    const chosen = selectItems(pool, ctx.cards, config.auto ? [] : config.themes, rng)
+    items = ctx.items
+    quiz = startQuiz(buildQuiz(chosen, pool, config, rng))
+    resetAnswer()
+    loading = false
+  }
+  onMount(setup)
+
+  let q = $derived<Question | undefined>(quiz.queue[0])
+  let item = $derived(q ? items.get(q.itemId) : undefined)
+  let finished = $derived(!loading && !q)
+  let done = $derived(quiz.answered.length)
+  let isText = $derived(!!q && !q.choices && !q.tiles)
+
+  let ready = $derived.by(() => {
+    if (!q) return false
+    if (q.choices) return picked !== undefined
+    if (q.tiles) return placed.length === q.tiles.length
+    return typed.trim().length > 0
+  })
+
+  function resetAnswer() {
+    picked = undefined
+    typed = ''
+    placed = []
+    verdict = undefined
+    given = ''
+    added = false
+  }
+
+  async function validate() {
+    if (!q || !ready || verdict) return
+    const answer = q.choices ? picked! : q.tiles ? placed.map((i) => q!.tiles![i]).join(' ') : typed
+    given = q.choices ? q.choices[picked!] : String(answer)
+    verdict = grade(q, answer)
+    if (verdict === 'faux') buzz(40)
+    await recordQuizAnswer($state.snapshot(q) as Question, verdict, given)
+  }
+
+  async function next() {
+    if (!q || !verdict) return
+    quiz = answerQuiz(quiz, verdict, isRetry(q))
+    resetAnswer()
+    await tick()
+    input?.focus()
+  }
+
+  async function addToReviews() {
+    if (!q || added) return
+    added = await addItemToReviews(q.itemId)
+  }
+
+  function insertLetter(l: string) {
+    if (!input) {
+      typed += l
+      return
+    }
+    const start = input.selectionStart ?? typed.length
+    const end = input.selectionEnd ?? typed.length
+    typed = typed.slice(0, start) + l + typed.slice(end)
+    tick().then(() => {
+      input?.setSelectionRange(start + l.length, start + l.length)
+    })
+  }
+
+  function onKey(e: KeyboardEvent) {
+    if (confirmExit || finished || loading) return
+    if (e.key === 'Enter') {
+      e.preventDefault()
+      if (verdict) next()
+      else validate()
+    } else if (e.key === 'Escape') {
+      confirmExit = true
+    } else if (q?.choices && !verdict && ['1', '2', '3', '4'].includes(e.key)) {
+      picked = Number(e.key) - 1
+    }
+  }
+
+  function quit() {
+    go('reviser')
+  }
+
+  let missedWords = $derived(quiz.missed.map((id) => items.get(id)?.ro ?? id))
+  let rate = $derived(quiz.total ? quiz.firstTry / quiz.total : 0)
+  const plural = (n: number, w: string) => `${n} ${w}${n > 1 ? 's' : ''}`
+  const VERDICTS: Record<Verdict, string> = { juste: 'Juste !', presque: 'Presque juste', faux: 'Pas tout à fait' }
+</script>
+
+<svelte:window onkeydown={onKey} />
+
+{#snippet listen(text: string, size = 52)}
+  {#if canSpeak()}
+    <button class="listen" style:width="{size}px" style:height="{size}px" aria-label="Écouter" onclick={() => speakRo(text)}>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+    </button>
+  {/if}
+{/snippet}
+
+{#if loading}
+  <p class="muted center">Préparation du quiz…</p>
+{:else if finished && quiz.total === 0}
+  <section class="end">
+    <div class="end-head">
+      <Cigogne humeur="endormie" taille={104} />
+      <div class="end-title">
+        <h1>Rien à interroger</h1>
+        <span class="muted small14">Aucun mot ne correspond à ces réglages. Coche d'autres thèmes ou active le mélange automatique.</span>
+      </div>
+    </div>
+    <div class="spacer"></div>
+    <button class="btn block big-btn" onclick={quit}>Retour</button>
+  </section>
+{:else if finished}
+  <!-- S3 · Fin du quiz -->
+  <section class="end">
+    <div class="end-head">
+      <Cigogne humeur={rate >= 0.7 ? 'fiere' : 'encourage'} taille={104} />
+      <div class="end-title">
+        <span lang="ro" class="ocre bold small14">{rate >= 0.7 ? 'Bravo, Léo!' : 'Bine, Léo!'}</span>
+        <h1>Quiz terminé</h1>
+        <span class="muted small14">{quiz.firstTry} réussite{quiz.firstTry > 1 ? 's' : ''} sur {quiz.total} du premier coup</span>
+      </div>
+    </div>
+    <div class="frise" aria-hidden="true"></div>
+
+    {#if quiz.bestCombo >= 3}
+      <div class="card row-card">
+        <span class="muted small12">Meilleur combo</span>
+        <span class="bold ocre">×{quiz.bestCombo}</span>
+      </div>
+    {/if}
+
+    {#if missedWords.length}
+      <div class="card errors">
+        <span class="bold">{plural(missedWords.length, 'erreur')} à revoir</span>
+        <span lang="ro" class="muted small12">{missedWords.join(' · ')}</span>
+        <span class="muted small12">Les mots déjà appris reviennent dans tes révisions d'aujourd'hui.</span>
+      </div>
+    {/if}
+
+    <div class="spacer"></div>
+    <button class="btn secondary block" onclick={setup}>Refaire un quiz</button>
+    <button class="btn block big-btn" onclick={quit}>Continuer</button>
+  </section>
+{:else if q}
+  <!-- S1 · Question -->
+  <section class="session">
+    <div class="top">
+      <div class="progress" role="progressbar" aria-label="Progression" aria-valuemin="0" aria-valuemax={quiz.total} aria-valuenow={Math.min(done, quiz.total)}>
+        <div style:width="{(Math.min(done, quiz.total) / Math.max(1, quiz.total)) * 100}%"></div>
+      </div>
+      <span class="count">{Math.min(done, quiz.total)}/{quiz.total}</span>
+      <button class="icon" aria-label="Quitter le quiz" onclick={() => (confirmExit = true)}>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="meta">
+      <span class="muted small12">Quiz{isRetry(q) ? ' · deuxième essai' : ''}{item ? ` · ${item.level}` : ''}</span>
+      {#if quiz.combo >= 2}<span class="combo" aria-label="Combo de {quiz.combo}">Combo ×{quiz.combo}</span>{/if}
+    </div>
+
+    <div class="prompt">
+      <span class="muted small14">{q.instruction}</span>
+      {#if q.cloze}
+        <p lang="ro" class="cloze">{q.cloze.before}<span class="hole">{typed || '…'}</span>{q.cloze.after}</p>
+        <span class="muted small14">« {q.cloze.translation} » · forme de base : <b lang="ro">{q.cloze.hint}</b></span>
+      {:else if q.promptLang === 'ro'}
+        <div class="with-listen">
+          {@render listen(q.speak)}
+          <span lang="ro" class="big-prompt">{q.prompt}</span>
+        </div>
+      {:else}
+        <span class="big-prompt">{q.prompt}</span>
+      {/if}
+    </div>
+
+    <div class="spacer"></div>
+
+    {#if !verdict}
+      {#if q.choices}
+        <div class="choices" role="radiogroup" aria-label="Propositions">
+          {#each q.choices as c, i}
+            <button role="radio" aria-checked={picked === i} class="choice" class:sel={picked === i}
+              lang={q.kind === 'qcm-fr-ro' ? 'ro' : undefined} onclick={() => (picked = i)}>{c}</button>
+          {/each}
+        </div>
+      {:else if q.tiles}
+        <div class="line-answer" aria-label="Ta phrase">
+          {#each placed as ti, pos}
+            <button class="tile placed" lang="ro" onclick={() => (placed = placed.filter((_, k) => k !== pos))}>{q.tiles[ti]}</button>
+          {:else}
+            <span class="muted small14">Touche les mots dans l'ordre.</span>
+          {/each}
+        </div>
+        <div class="tiles">
+          {#each q.tiles as t, i}
+            <button class="tile" lang="ro" disabled={placed.includes(i)} onclick={() => (placed = [...placed, i])}>{t}</button>
+          {/each}
+        </div>
+      {:else}
+        <label class="field">
+          <span class="muted small12">Ta réponse</span>
+          <!-- svelte-ignore a11y_autofocus -->
+          <input bind:this={input} bind:value={typed} lang="ro" autocomplete="off" autocapitalize="off" spellcheck="false" autofocus
+            {...{ autocorrect: 'off' }} />
+        </label>
+        <span class="muted small12">Les diacritiques comptent : ș et ț avec virgule.</span>
+      {/if}
+    {/if}
+
+    {#if verdict}
+      <!-- S2 · Correction -->
+      <div class="feedback {verdict}" role="status">
+        <span class="v-title">{VERDICTS[verdict]}</span>
+        {#if verdict !== 'juste'}
+          <div class="pair"><span class="muted small12">Ta réponse</span><span lang={q.kind === 'qcm-ro-fr' ? undefined : 'ro'} class="strike">{given}</span></div>
+        {/if}
+        <div class="pair expected">
+          <span class="grow">
+            <span class="muted small12">{verdict === 'juste' ? 'Réponse' : 'Réponse attendue'}</span>
+            <span lang={q.kind === 'qcm-ro-fr' ? undefined : 'ro'} class="bold">{q.answer}</span>
+          </span>
+          {@render listen(q.speak, 44)}
+        </div>
+        {#if verdict === 'presque'}
+          <p class="small14">Juste, mais attention aux diacritiques (ă, â, î, ș, ț). Pas de bonus de combo cette fois.</p>
+        {/if}
+        {#if item && (q.kind === 'trous' || q.kind === 'ordre' || verdict !== 'juste')}
+          <p class="small14 muted"><b lang="ro">{item.ro}</b> : {item.fr}</p>
+        {/if}
+        {#if verdict !== 'juste'}
+          <button class="btn secondary block" disabled={added} onclick={addToReviews}>
+            {added ? 'Ajouté aux révisions' : 'Ajouter aux révisions'}
+          </button>
+        {/if}
+        <button class="btn block big-btn" onclick={next}>Continuer</button>
+        {#if verdict !== 'juste' && !isRetry(q)}
+          <span class="muted small12 center">Cette question reviendra plus loin dans le quiz.</span>
+        {/if}
+      </div>
+    {:else}
+      <div class="bottom">
+        {#if isText}
+          <div class="letters" aria-label="Lettres roumaines">
+            {#each LETTERS as l}
+              <button class="letter" onpointerdown={(e) => e.preventDefault()} onclick={() => insertLetter(l)}>{l}</button>
+            {/each}
+          </div>
+        {/if}
+        <button class="btn block big-btn" disabled={!ready} onclick={validate}>Valider</button>
+      </div>
+    {/if}
+  </section>
+
+  {#if confirmExit}
+    <!-- S6 · Quitter le quiz ? -->
+    <div class="scrim" role="presentation" onclick={() => (confirmExit = false)}></div>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="exit-title">
+      <div class="handle" aria-hidden="true"></div>
+      <h1 id="exit-title">Quitter le quiz ?</h1>
+      <p class="muted">
+        {#if done}Tes {done} réponse{done > 1 ? 's sont gardées' : ' est gardée'} dans tes statistiques.{:else}Rien n'est perdu.{/if}
+      </p>
+      <!-- svelte-ignore a11y_autofocus -->
+      <button class="btn block big-btn" autofocus onclick={() => (confirmExit = false)}>Continuer le quiz</button>
+      <button class="btn secondary block" onclick={quit}>Quitter</button>
+    </div>
+  {/if}
+{/if}
+
+<style>
+  .center { text-align: center; }
+  .bold { font-weight: 700; }
+  .ocre { color: var(--ocre); }
+  .small12 { font-size: 12px; }
+  .small14 { font-size: 14px; }
+  .spacer { flex: 1; }
+  .grow { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .big-btn { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; box-shadow: 0 4px 0 rgba(0,0,0,.35); }
+  .big-btn:disabled { background: var(--surface-2); color: var(--text-2); box-shadow: none; cursor: default; }
+  .btn.secondary:disabled { opacity: .7; cursor: default; }
+
+  .session { display: flex; flex-direction: column; gap: 12px; min-height: calc(100dvh - 40px - env(safe-area-inset-top)); }
+  .top { display: flex; align-items: center; gap: 14px; }
+  .progress { flex: 1; height: 10px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
+  .progress div { height: 100%; background: var(--ocre); transition: width .3s ease; }
+  .count { font-size: 13px; font-weight: 600; color: var(--text-2); }
+  .icon { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; }
+  .meta { display: flex; justify-content: space-between; align-items: center; min-height: 28px; }
+  .combo { font-size: 13px; font-weight: 700; color: var(--ocre); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; }
+
+  .prompt { display: flex; flex-direction: column; gap: 12px; padding-top: 16px; }
+  .with-listen { display: flex; align-items: center; gap: 14px; }
+  .big-prompt { font-family: var(--font-title); font-size: 24px; font-weight: 700; line-height: 1.25; overflow-wrap: anywhere; }
+  .cloze { font-family: var(--font-title); font-size: 22px; font-weight: 600; line-height: 1.4; margin: 0; }
+  .hole { display: inline-block; min-width: 3em; border-bottom: 2px solid var(--ocre); color: var(--ocre); padding: 0 4px; text-align: center; }
+  .listen { flex: none; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); display: grid; place-items: center; cursor: pointer; padding: 0; }
+
+  .choices { display: flex; flex-direction: column; gap: 10px; }
+  .choice { width: 100%; min-height: 56px; text-align: left; padding: 12px 16px; background: var(--surface); color: var(--text); border: 2px solid var(--line); border-radius: 10px; font-size: 16px; font-weight: 500; cursor: pointer; }
+  .choice.sel { background: var(--surface-2); border-color: var(--ocre); }
+
+  .line-answer { min-height: 64px; display: flex; flex-wrap: wrap; gap: 8px; align-content: flex-start; padding: 10px 0; border-bottom: 2px solid var(--line); }
+  .tiles { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tile { min-height: 44px; padding: 0 14px; border-radius: 10px; background: var(--surface); color: var(--text); border: 1px solid var(--line); border-bottom-width: 3px; font-size: 16px; font-weight: 600; cursor: pointer; }
+  .tile:disabled { opacity: .25; cursor: default; }
+  .tile.placed { background: var(--surface-2); border-color: var(--ocre); }
+
+  .field { display: flex; flex-direction: column; gap: 6px; }
+  .field input { min-height: 56px; padding: 0 14px; background: var(--surface); color: var(--text); border: 2px solid var(--line); border-radius: 10px; font-size: 18px; }
+  .field input:focus { border-color: var(--ocre); outline: none; }
+
+  .bottom { display: flex; flex-direction: column; gap: 10px; padding: 8px 0 calc(8px + env(safe-area-inset-bottom)); }
+  .letters { display: flex; gap: 8px; }
+  .letter { flex: 1; min-height: 48px; background: var(--surface-2); color: var(--text); border: 1px solid var(--line); border-radius: 10px; font-size: 20px; font-weight: 600; cursor: pointer; }
+
+  .feedback { display: flex; flex-direction: column; gap: 10px; background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--ocre); border-radius: 14px; padding: 14px 16px calc(14px + env(safe-area-inset-bottom)); }
+  .feedback.faux { border-top-color: var(--accent); }
+  .v-title { font-family: var(--font-title); font-size: 22px; font-weight: 700; color: var(--ocre); }
+  .feedback.faux .v-title { color: var(--accent); }
+  .feedback p { margin: 0; }
+  .pair { display: flex; flex-direction: column; gap: 2px; }
+  .pair.expected { flex-direction: row; align-items: center; gap: 12px; background: var(--surface-2); border-radius: 10px; padding: 10px 12px; }
+  .strike { text-decoration: line-through; text-decoration-color: var(--accent); }
+
+  .scrim { position: fixed; inset: 0; background: rgba(0,0,0,.55); z-index: 20; }
+  .sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 21; max-width: 560px; margin: 0 auto; background: var(--surface); border-top: 1px solid var(--line); border-radius: 18px 18px 0 0; padding: 10px 20px calc(28px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 14px; }
+  .sheet h1 { margin: 0; font-size: 24px; font-weight: 700; }
+  .sheet p { margin: 0; font-size: 15px; }
+  .handle { width: 44px; height: 5px; border-radius: 999px; background: var(--line); align-self: center; }
+
+  .end { display: flex; flex-direction: column; gap: 14px; min-height: calc(100dvh - 40px - env(safe-area-inset-top)); }
+  .end-head { display: flex; align-items: center; gap: 14px; padding-top: 8px; }
+  .end-title { display: flex; flex-direction: column; gap: 4px; }
+  .end-title h1 { margin: 0; font-size: 26px; font-weight: 700; }
+  .errors, .row-card { display: flex; flex-direction: column; gap: 6px; padding: 12px 14px; }
+  .row-card { flex-direction: row; justify-content: space-between; align-items: center; }
+</style>
