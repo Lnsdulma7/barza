@@ -17,3 +17,15 @@ if (problems.length) {
   process.exit(1)
 }
 console.log(`✓ ${files.length} pack(s) valides, ${packs.reduce((n, p) => n + p.items.length, 0)} élément(s).`)
+
+// Objectifs CECR « je peux… » (M2) : IDs stables, niveaux, critères sur des thèmes existants.
+import { validateCanDo, type CanDoGoal } from '../src/engine/progress.ts'
+import { themeSlugs } from '../src/engine/quiz.ts'
+import { indexItems, type CardItem } from '../src/engine/packs.ts'
+const goals: CanDoGoal[] = JSON.parse(readFileSync('content/cecr/objectifs-cecr.json', 'utf8')).goals
+const goalErrs = validateCanDo(goals, new Set(themeSlugs(indexItems(packs).values() as Iterable<CardItem>)))
+if (goalErrs.length) {
+  for (const e of goalErrs) console.error(`✗ [objectifs CECR] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ ${goals.length} objectifs CECR valides.`)

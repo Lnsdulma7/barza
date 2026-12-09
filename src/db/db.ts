@@ -12,7 +12,18 @@ export interface InstalledPack {
   installedAt: Date
   data: Pack
 }
-export interface Attempt { id?: number; itemId: string; exercise: string; correct: boolean; answer?: string; at: Date }
+export interface Attempt {
+  id?: number
+  itemId: string
+  exercise: string
+  /** Réussi (« presque juste » compris). */
+  correct: boolean
+  answer?: string
+  /** Depuis la v0.6 : verdict exact et réponse attendue (journal d'erreurs M3). */
+  verdict?: 'juste' | 'presque' | 'faux'
+  expected?: string
+  at: Date
+}
 export interface ErrorEntry { id: string; itemId: string; kind: string; count: number; lastAt: Date; note?: string }
 export interface XpEntry { id?: number; at: Date; amount: number; reason: string; itemId?: string }
 export interface Profile {
@@ -30,7 +41,8 @@ export interface Profile {
   onboarding?: { version: number; at: Date }
 }
 export interface Achievement { id: string; at: Date }
-export interface CanDo { id: string; at: Date }
+/** Objectif « je peux… » (M2). `by` : qui l'a coché ; `off` : décoché par moi (l'app ne le recoche plus). */
+export interface CanDo { id: string; at: Date; by?: 'app' | 'moi'; off?: boolean }
 export interface JournalEntry { id: string; prompt?: string; text: string; correction?: string; createdAt: Date; updatedAt: Date }
 export interface Recording { id: string; sentenceRef: string; audio: Blob; at: Date }
 export interface Settings {
