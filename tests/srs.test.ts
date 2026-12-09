@@ -59,6 +59,12 @@ describe('srs', () => {
     expect(review(c, Rating.Good, now, { scheduler: sched, hasProductionCard: true }).unlocked).toBeUndefined()
   })
 
+  it('un seul « Facile » sur une carte neuve ne débloque pas FR→RO', () => {
+    const r = review(newCard('voc.a.b', 'ro-fr', t0), Rating.Easy, t0, { scheduler: sched })
+    expect(r.card.stability).toBeGreaterThanOrEqual(PRODUCTION_UNLOCK_STABILITY_DAYS)
+    expect(r.unlocked).toBeUndefined()
+  })
+
   it('ne débloque rien depuis une carte FR→RO', () => {
     let c = newCard('voc.a.b', 'fr-ro', t0)
     let now = t0
@@ -69,5 +75,34 @@ describe('srs', () => {
       now = new Date(c.due.getTime() + 60_000)
     }
     expect(c.stability).toBeGreaterThan(PRODUCTION_UNLOCK_STABILITY_DAYS)
+  })
+})
+
+describe('libellés des boutons', () => {
+  it('prévoit une échéance croissante d’« À revoir » à « Facile »', async () => {
+    const { previewDue } = await import('../src/engine/srs')
+    const c = newCard('voc.a.b', 'ro-fr', t0)
+    const p = previewDue(c, t0, sched)
+    expect(p[Rating.Again].getTime()).toBeLessThanOrEqual(p[Rating.Hard].getTime())
+    expect(p[Rating.Good].getTime()).toBeLessThan(p[Rating.Easy].getTime())
+    // L'aperçu ne modifie pas la carte.
+    expect(c.reps).toBe(0)
+  })
+
+  it('formate les intervalles en français', async () => {
+    const { formatInterval } = await import('../src/engine/srs')
+    const at = (min: number) => new Date(t0.getTime() + min * 60_000)
+    expect(formatInterval(t0, at(1))).toBe('< 10 min')
+    expect(formatInterval(t0, at(15))).toBe('15 min')
+    expect(formatInterval(t0, at(180))).toBe('3 h')
+    expect(formatInterval(t0, at(5 * 1440))).toBe('5 j')
+    expect(formatInterval(t0, at(65 * 1440))).toBe('2 mois')
+    expect(formatInterval(t0, at(400 * 1440))).toBe('1,1 an')
+    expect(formatInterval(t0, at(800 * 1440))).toBe('2,2 ans')
+  })
+
+  it('garde la suspension après une révision', () => {
+    const c = { ...newCard('voc.a.b', 'ro-fr', t0), suspended: true }
+    expect(review(c, Rating.Good, t0, { scheduler: sched }).card.suspended).toBe(true)
   })
 })

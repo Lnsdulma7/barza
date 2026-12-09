@@ -1,0 +1,49 @@
+// Packs de contenu → cartes de révision. Logique pure, testée dans tests/packs.test.ts.
+import type { ContentItem, Pack, PhraseItem, VocabItem } from './content-types'
+import { cardId, newCard, type StoredCard } from './srs'
+
+export type CardItem = VocabItem | PhraseItem
+
+/** Les éléments qui donnent des cartes de révision en v0.2 : vocabulaire et expressions. */
+export function isCardItem(item: ContentItem): item is CardItem {
+  return (item.type === 'vocab' || item.type === 'phrase') && !item.deprecated
+}
+
+/** Compare deux versions semver simples (x.y.z). */
+export function compareSemver(a: string, b: string): number {
+  const pa = a.split('.').map(Number)
+  const pb = b.split('.').map(Number)
+  for (let i = 0; i < 3; i++) {
+    const d = (pa[i] ?? 0) - (pb[i] ?? 0)
+    if (d !== 0) return d
+  }
+  return 0
+}
+
+/**
+ * Cartes RO→FR à créer pour un pack : une par élément qui n'en a pas encore.
+ * Les cartes existantes (et donc la progression) ne sont jamais touchées.
+ * Les `createdAt` sont espacés d'1 ms pour garder l'ordre du pack dans la file des nouvelles.
+ */
+export function cardsToCreate(pack: Pack, existingIds: Set<string>, now: Date): StoredCard[] {
+  const out: StoredCard[] = []
+  let i = 0
+  for (const item of pack.items) {
+    if (!isCardItem(item)) continue
+    if (existingIds.has(cardId(item.id, 'ro-fr'))) continue
+    out.push(newCard(item.id, 'ro-fr', new Date(now.getTime() + i++)))
+  }
+  return out
+}
+
+/** Index id → élément pour tous les packs installés. */
+export function indexItems(packs: Pack[]): Map<string, CardItem> {
+  const m = new Map<string, CardItem>()
+  for (const p of packs) for (const it of p.items) if (isCardItem(it)) m.set(it.id, it)
+  return m
+}
+
+/** Thème lisible d'un élément, d'après son tag `theme:*`. */
+export function themeOf(item: { tags: string[] }): string | undefined {
+  return item.tags.find((t) => t.startsWith('theme:'))?.slice(6).replace(/-/g, ' ')
+}

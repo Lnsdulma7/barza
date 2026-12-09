@@ -1,0 +1,28 @@
+// Lectures pour les écrans de révision (requêtes Dexie réutilisées par l'accueil et l'onglet Réviser).
+import { indexItems } from '../engine/packs'
+import { startOfDay } from '../engine/queue'
+import { db, DEFAULT_PROFILE, DEFAULT_SETTINGS } from './db'
+import { packsReady } from './startup'
+
+export async function loadReviewContext(now = new Date()) {
+  await packsReady
+  const [cards, packs, todayLog, settings, profile] = await Promise.all([
+    db.cards.toArray(),
+    db.packs.toArray(),
+    db.reviewLog.where('reviewedAt').aboveOrEqual(startOfDay(now)).toArray(),
+    db.settings.get('me'),
+    db.profile.get('me'),
+  ])
+  const items = indexItems(packs.map((p) => p.data))
+  return {
+    cards,
+    items,
+    liveItems: new Set(items.keys()),
+    packCount: packs.length,
+    todayLog,
+    settings: { ...DEFAULT_SETTINGS, ...settings },
+    profile: { ...DEFAULT_PROFILE, ...profile },
+  }
+}
+
+export type ReviewContext = Awaited<ReturnType<typeof loadReviewContext>>

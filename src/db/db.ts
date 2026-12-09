@@ -37,6 +37,8 @@ export interface Settings {
   speechRate: number
   retention: number
   reduceMotion: boolean
+  /** Nouvelles cartes par jour (validé : 10). */
+  newPerDay?: number
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -47,6 +49,7 @@ export const DEFAULT_SETTINGS: Settings = {
   speechRate: 0.9,
   retention: 0.9,
   reduceMotion: false,
+  newPerDay: 10,
 }
 
 export const DEFAULT_PROFILE: Profile = {

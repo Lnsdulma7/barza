@@ -7,6 +7,17 @@
   import Accueil from './ui/screens/Accueil.svelte'
   import Bientot from './ui/screens/Bientot.svelte'
   import Profil from './ui/screens/Profil.svelte'
+  import Reviser from './ui/screens/Reviser.svelte'
+  import Session from './ui/screens/Session.svelte'
+  import PointsFaibles from './ui/screens/PointsFaibles.svelte'
+  import './db/startup'
+
+  // Pendant une session de révision, pas de barre d'onglets (maquette R1).
+  let inSession = $derived(route.tab === 'reviser' && route.sub === 'session')
+
+  $effect(() => {
+    document.documentElement.classList.toggle('no-tabbar', inSession)
+  })
 
   const settings = liveQuery(() => db.settings.get('me'))
   $effect(() => {
@@ -14,12 +25,17 @@
   })
 </script>
 
-<main>
+<main class:focus={inSession}>
   {#if route.tab === 'accueil'}
     <Accueil />
   {:else if route.tab === 'reviser'}
-    <Bientot titre="Réviser" phase="version 0.2"
-      contenu={['À revoir : tes cartes du jour (FSRS)', 'Points faibles', 'Quiz mélangés']} />
+    {#if route.sub === 'session'}
+      <Session />
+    {:else if route.sub === 'points-faibles'}
+      <PointsFaibles />
+    {:else}
+      <Reviser />
+    {/if}
   {:else if route.tab === 'apprendre'}
     <Bientot titre="Apprendre" phase="phase 3"
       contenu={['Leçons de grammaire et leurs exercices', 'Conjugaisons, boss des irréguliers']} />
@@ -32,9 +48,10 @@
 </main>
 
 <UpdatePrompt />
-<TabBar />
+{#if !inSession}<TabBar />{/if}
 
 <style>
+  main.focus { padding-bottom: 16px; }
   main {
     max-width: 560px; margin: 0 auto;
     padding: calc(16px + env(safe-area-inset-top)) 16px calc(var(--tabbar-h) + 24px + env(safe-area-inset-bottom));
