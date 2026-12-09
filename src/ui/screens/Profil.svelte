@@ -8,6 +8,7 @@
   import { exportAll, downloadBackup, importAll } from '../../db/backup-io'
   import { parseBackup, type ParsedBackup } from '../../db/backup'
   import { onMount } from 'svelte'
+  import { disableReminders, enableReminders, reminderSupport, showExampleReminder, type ReminderSupport } from '../reminders'
   import { CANDO_GOALS, loadProgressContext, syncCanDo } from '../../db/progress-data'
   import { groupErrors, levelProgress, pct, periodStart, retention, wordsSeen, cardsByState } from '../../engine/progress'
 
@@ -42,6 +43,28 @@
 
   let persisted = $state<boolean | null>(null)
   navigator.storage?.persisted?.().then((p) => (persisted = p))
+
+  // Rappels discrets (P-R1 à P-R3).
+  let support = $state<ReminderSupport | null>(null)
+  let remindersBusy = $state(false)
+  reminderSupport().then((r) => (support = r))
+  let remindersOn = $derived(!!s.reminders && support === 'ok')
+  async function toggleReminders(box: HTMLInputElement) {
+    remindersBusy = true
+    try {
+      if (box.checked) support = await enableReminders()
+      else await disableReminders()
+    } finally {
+      remindersBusy = false
+      // Permission refusée ou ignorée : la case revient à l'état réel.
+      box.checked = remindersOn
+    }
+  }
+  function lastShownLabel(day?: string): string {
+    if (!day) return 'aucun pour l’instant'
+    const [y, m, d] = day.split('-').map(Number)
+    return 'le ' + new Date(y, m - 1, d).toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' })
+  }
 
   let message = $state('')
   let pending = $state<{ text: string; preview: ParsedBackup['summary'] } | null>(null)
@@ -170,6 +193,31 @@
   </div>
 
   <div class="card">
+    <h2>Rappels</h2>
+    <label class="toggle"><span>Rappels discrets</span>
+      <input type="checkbox" checked={remindersOn} disabled={remindersBusy || (support !== null && support !== 'ok')}
+        onchange={(e) => toggleReminders(e.currentTarget)} />
+    </label>
+    {#if support === 'pas-installee' || support === 'non-supporte'}
+      <p class="warn">Disponible seulement dans l'app Barza installée avec Chrome. Ici, Barza est ouverte dans un onglet (ou un autre navigateur).</p>
+    {:else if support === 'bloquees'}
+      <p class="warn">Les notifications de Barza sont bloquées. Pour les autoriser : Paramètres Android › Applications › Barza › Notifications.</p>
+    {:else if remindersOn}
+      <p class="muted small"><strong class="ok">Actifs.</strong> Dernier rappel : {lastShownLabel(s.reminderLastShownDay)}.</p>
+      <p class="muted small">
+        Chrome décide du moment : parfois un par jour, parfois aucun pendant plusieurs jours. Plus tu ouvres Barza,
+        plus Chrome lui laisse de créneaux. Aucun rappel la nuit (22 h – 8 h).
+      </p>
+      <button class="btn secondary wide" onclick={() => showExampleReminder()}>Voir un exemple de rappel</button>
+    {:else}
+      <p class="muted small">
+        Désactivés. Si tu les actives, Chrome choisit lui-même le moment, sans horaire fixe. Au plus un rappel par jour,
+        et seulement s'il y a des cartes à revoir et que tu n'as pas encore ouvert Barza ce jour-là.
+      </p>
+    {/if}
+  </div>
+
+  <div class="card">
     <h2>Réglages</h2>
     <div class="toggle"><span>Objectif du jour</span>
       <button class="goal-btn" onclick={() => (goalOpen = true)}>{goal} XP ›</button>
@@ -217,5 +265,8 @@
   .menu .muted { font-size: 13px; }
   .menu .soon { opacity: .55; }
   .tag { font-size: 10px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--text-2); border: 1px solid var(--line); border-radius: 6px; padding: 0 5px; }
+  .warn { margin: 12px 0 0; padding: 8px 10px; border-left: 3px solid var(--accent); background: var(--surface-2); border-radius: 8px; font-size: .875rem; }
+  .ok { color: var(--ocre); }
+  .wide { width: 100%; margin-top: 12px; }
   .link { background: none; border: 0; padding: 0; color: var(--ocre); text-decoration: underline; cursor: pointer; }
 </style>
