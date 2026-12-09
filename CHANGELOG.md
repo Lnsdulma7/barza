@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.6.0 — 2026-12-09
+
+Progression (fin de la phase 2), d'après les maquettes validées M0 à M3.
+
+- Profil (M0) : niveau estimé, mots vus, mots maîtrisés, rétention sur 30 jours, et entrées vers Statistiques, Objectifs CECR, Journal d'erreurs (Succès et Garde-robe : « bientôt »). Le rang, l'XP et la série arrivent en phase 4.
+- Statistiques (M1) : sur 7 jours, 30 jours ou tout, les cartes révisées par jour (le même compte que l'objectif du jour ; par semaine pour « Tout »), les jours où l'objectif est atteint, la rétention (cartes retrouvées à l'échéance), le taux de réussite des quiz, les cartes par état.
+- Objectifs CECR (M2) : 78 objectifs « Je peux… » (24 B1, 28 B2, 26 C1), par compétence. VALIDÉ par Léo : l'app coche les objectifs mesurables (80 % des mots d'un thème maîtrisés : famille, politesse, repas, marché, transports) ; les autres se cochent à la main en attendant leurs exercices. Une coche de l'app n'est jamais retirée, et l'app ne recoche jamais ce que Léo a décoché. Onglet de départ = niveau estimé. Objectifs relus par un agent relecteur indépendant (10 remarques, 9 appliquées) ; contrôle automatique dans `check:content`.
+- Journal d'erreurs (M3) : erreurs des quiz sur 7 jours, 30 jours ou tout, regroupées par point : diacritiques, forme fléchie de la phrase à trous (article défini, pluriel, accord de l'adjectif, présent, participe), tags `gram:*` des packs (verbes pronominaux, alternances…), ordre des mots, puis vocabulaire par thème. Deux exemples « réponse → attendu » par point. « S'entraîner dessus » lance un quiz ciblé sur les mots du point, puis ramène au journal.
+- Les réponses de quiz gardent désormais leur verdict exact et la réponse attendue. Pas de changement de schéma Dexie ni de sauvegarde (champs optionnels).
+- 14 nouveaux tests (barres, rétention, taux, regroupement des erreurs, objectifs en base et dans la sauvegarde) : 108 au total.
+
 ## 0.5.0 — 2026-12-09
 
 Premier lancement (phase 2), d'après les maquettes validées O1 à O6.

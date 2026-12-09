@@ -6,6 +6,29 @@
   import { openPlacementTest } from '../onboarding/state.svelte'
   import { exportAll, downloadBackup, importAll } from '../../db/backup-io'
   import { parseBackup, type ParsedBackup } from '../../db/backup'
+  import { onMount } from 'svelte'
+  import { CANDO_GOALS, loadProgressContext, syncCanDo } from '../../db/progress-data'
+  import { groupErrors, levelProgress, pct, periodStart, retention, wordsSeen, cardsByState } from '../../engine/progress'
+
+  // M0 · Profil : niveau, chiffres clés et entrées vers M1 (statistiques), M2 (objectifs CECR), M3 (erreurs).
+  const progress = liveQuery(() => loadProgressContext())
+  onMount(() => { syncCanDo() })
+  let hub = $derived.by(() => {
+    const c = $progress
+    if (!c) return null
+    const now = new Date()
+    const lvl = c.profile.placement?.level?.slice(0, 2)
+    const level = (lvl === 'B2' || lvl === 'C1' ? lvl : 'B1') as 'B1' | 'B2' | 'C1'
+    const thirty = periodStart('30j', now)
+    return {
+      seen: wordsSeen(c.cards, c.liveItems),
+      mastered: cardsByState(c.cards, c.liveItems, now).maitrisees,
+      retention: retention(c.log, thirty),
+      level,
+      cando: levelProgress(CANDO_GOALS, c.canDo, level),
+      errorPoints: groupErrors(c.attempts, c.items, thirty).length,
+    }
+  })
 
   const settings = liveQuery(() => db.settings.get('me'))
   const profile = liveQuery(() => db.profile.get('me'))
@@ -53,22 +76,56 @@
   }
 </script>
 
+{#snippet chevron()}
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+{/snippet}
+
 <section>
   <h1>Profil</h1>
+  <div class="frise" aria-hidden="true"></div>
 
-  <div class="card">
-    <h2>Progression</h2>
+  <div class="card rank">
+    <span class="label">Niveau estimé</span>
     {#if $profile?.placement}
-      <p>
-        Niveau estimé : <b>{$profile.placement.label ?? $profile.placement.level}</b>
-        <span class="muted">· test du {new Date($profile.placement.at).toLocaleDateString('fr-FR')}</span>
-      </p>
+      <span class="rank-name">{$profile.placement.label ?? $profile.placement.level}</span>
+      <span class="muted small12">test du {new Date($profile.placement.at).toLocaleDateString('fr-FR')}</span>
+    {:else}
+      <span class="rank-name">B1</span>
+      <span class="muted small12">pas encore de test de positionnement</span>
     {/if}
-    <button class="btn secondary block" onclick={openPlacementTest}>
-      {$profile?.placement ? 'Refaire le test de positionnement' : 'Faire le test de positionnement'}
-    </button>
-    <p class="muted small">Statistiques, journal d'erreurs, checklist CECR et voyage à travers la Moldavie : bientôt.</p>
+    {#if hub}
+      <div class="tiles">
+        <div><b>{hub.seen}</b><span>mots vus</span></div>
+        <div><b>{hub.mastered}</b><span>maîtrisés</span></div>
+        <div><b>{pct(hub.retention)}</b><span>rétention</span></div>
+      </div>
+    {/if}
   </div>
+
+  <nav class="card menu" aria-label="Progression">
+    <a href="#/profil/stats">
+      <span><b>Statistiques</b><span class="muted">Révisions, rétention, cartes par état</span></span>
+      {@render chevron()}
+    </a>
+    <a href="#/profil/cecr">
+      <span><b>Objectifs CECR</b><span class="muted">{hub ? `${hub.cando.done} sur ${hub.cando.total} « je peux » validés en ${hub.level}` : 'Ce que je sais faire'}</span></span>
+      {@render chevron()}
+    </a>
+    <a href="#/profil/erreurs">
+      <span><b>Journal d'erreurs</b><span class="muted">{hub ? (hub.errorPoints ? `${hub.errorPoints} point${hub.errorPoints > 1 ? 's' : ''} à retravailler (30 jours)` : 'Rien à retravailler sur 30 jours') : 'Erreurs des quiz, par point'}</span></span>
+      {@render chevron()}
+    </a>
+    <div class="soon">
+      <span><b>Succès</b><span class="muted">Badges obtenus et à obtenir</span></span><span class="tag">bientôt</span>
+    </div>
+    <div class="soon">
+      <span><b>Garde-robe de la cigogne</b><span class="muted">Mărțișor, chapeau traditionnel…</span></span><span class="tag">bientôt</span>
+    </div>
+  </nav>
+
+  <button class="btn secondary block" onclick={openPlacementTest}>
+    {$profile?.placement ? 'Refaire le test de positionnement' : 'Faire le test de positionnement'}
+  </button>
 
   <div class="card">
     <h2>Sauvegarde</h2>
@@ -130,5 +187,23 @@
   .toggle { display: flex; justify-content: space-between; align-items: center; min-height: 48px; border-bottom: 1px solid var(--line); }
   .toggle input { width: 24px; height: 24px; accent-color: var(--accent-btn); }
   .toggle select { min-height: 40px; background: var(--surface-2); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 0 8px; font: inherit; }
+  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .small12 { font-size: 12px; }
+  .rank { display: flex; flex-direction: column; gap: 2px; }
+  .rank-name { font-family: var(--font-title); font-size: 26px; font-weight: 700; color: var(--ocre); }
+  .tiles { display: flex; gap: 8px; margin-top: 12px; }
+  .tiles div { flex: 1; display: flex; flex-direction: column; align-items: center; background: var(--surface-2); border-radius: 8px; padding: 8px 4px; }
+  .tiles b { font-family: var(--font-title); font-size: 20px; }
+  .tiles span { font-size: 12px; color: var(--text-2); }
+  .menu { padding: 0; display: flex; flex-direction: column; }
+  .menu a, .menu .soon {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    min-height: 60px; padding: 10px 14px; color: var(--text); text-decoration: none; border-bottom: 1px solid var(--line);
+  }
+  .menu > :last-child { border-bottom: 0; }
+  .menu a > span, .menu .soon > span:first-child { display: flex; flex-direction: column; }
+  .menu .muted { font-size: 13px; }
+  .menu .soon { opacity: .55; }
+  .tag { font-size: 10px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--text-2); border: 1px solid var(--line); border-radius: 6px; padding: 0 5px; }
   .link { background: none; border: 0; padding: 0; color: var(--ocre); text-decoration: underline; cursor: pointer; }
 </style>

@@ -13,6 +13,9 @@
   import PointsFaibles from './ui/screens/PointsFaibles.svelte'
   import MesCartes from './ui/screens/MesCartes.svelte'
   import FicheCarte from './ui/screens/FicheCarte.svelte'
+  import Stats from './ui/screens/Stats.svelte'
+  import Cecr from './ui/screens/Cecr.svelte'
+  import Erreurs from './ui/screens/Erreurs.svelte'
   import './db/startup'
   import Onboarding from './ui/onboarding/Onboarding.svelte'
   import { checkOnboarding, onboarding } from './ui/onboarding/state.svelte'
@@ -58,6 +61,12 @@
   {:else if route.tab === 'lire'}
     <Bientot titre="Lire & parler" phase="phase 5"
       contenu={['Histoires et dialogues en Moldavie', 'Jeux de rôle', "Journal d'écriture", 'Fiches culture']} />
+  {:else if route.sub === 'stats'}
+    <Stats />
+  {:else if route.sub === 'cecr'}
+    <Cecr />
+  {:else if route.sub === 'erreurs'}
+    <Erreurs />
   {:else}
     <Profil />
   {/if}

@@ -1,11 +1,13 @@
 <script lang="ts">
   // S1 · Session de quiz (QCM, traduction à taper, phrase à trous, mots dans l'ordre),
   // S2 · correction, S6 · confirmation de sortie, S3 · fin de session. Maquettes validées le 2026-12-09.
-  import { onMount, tick } from 'svelte'
+  import { onDestroy, onMount, tick } from 'svelte'
   import type { CardItem } from '../../engine/packs'
   import {
-    answerQuiz, buildQuiz, grade, isRetry, seededRng, selectItems, startQuiz, type Question, type QuizState, type Verdict,
+    answerQuiz, buildQuiz, DEFAULT_QUIZ_CONFIG, grade, isRetry, seededRng, selectItems, shuffle, startQuiz,
+    type Question, type QuizState, type Verdict,
   } from '../../engine/quiz'
+  import { practice } from '../practice.svelte'
   import { loadReviewContext } from '../../db/review-data'
   import { addItemToReviews, loadQuizConfig, recordQuizAnswer } from '../../db/quiz-data'
   import Cigogne from '../Cigogne.svelte'
@@ -34,9 +36,20 @@
     const [ctx, config] = await Promise.all([loadReviewContext(), loadQuizConfig()])
     const rng = seededRng(Date.now())
     const pool = [...ctx.items.values()]
-    const chosen = selectItems(pool, ctx.cards, config.auto ? [] : config.themes, rng)
     items = ctx.items
-    quiz = startQuiz(buildQuiz(chosen, pool, config, rng))
+    const p = practice.current
+    if (p) {
+      // Entraînement ciblé (M3) : les mots du point, avec les types conseillés s'ils sont possibles.
+      const chosen = shuffle(pool.filter((it) => p.itemIds.includes(it.id) && !it.deprecated), rng)
+      const length = Math.min(10, Math.max(5, chosen.length * 2))
+      const target = { ...DEFAULT_QUIZ_CONFIG, auto: !p.kinds.length, kinds: p.kinds, length }
+      let questions = buildQuiz(chosen, pool, target, rng)
+      if (!questions.length) questions = buildQuiz(chosen, pool, { ...DEFAULT_QUIZ_CONFIG, length }, rng)
+      quiz = startQuiz(questions)
+    } else {
+      const chosen = selectItems(pool, ctx.cards, config.auto ? [] : config.themes, rng)
+      quiz = startQuiz(buildQuiz(chosen, pool, config, rng))
+    }
     resetAnswer()
     loading = false
   }
@@ -113,8 +126,10 @@
   }
 
   function quit() {
-    go('reviser')
+    if (practice.current) go('profil', 'erreurs')
+    else go('reviser')
   }
+  onDestroy(() => (practice.current = null))
 
   let missedWords = $derived(quiz.missed.map((id) => items.get(id)?.ro ?? id))
   let rate = $derived(quiz.total ? quiz.firstTry / quiz.total : 0)
@@ -191,7 +206,7 @@
       </button>
     </div>
     <div class="meta">
-      <span class="muted small12">Quiz{isRetry(q) ? ' · deuxième essai' : ''}{item ? ` · ${item.level}` : ''}</span>
+      <span class="muted small12">{practice.current ? practice.current.title : 'Quiz'}{isRetry(q) ? ' · deuxième essai' : ''}{item ? ` · ${item.level}` : ''}</span>
       {#if quiz.combo >= 2}<span class="combo" aria-label="Combo de {quiz.combo}">Combo ×{quiz.combo}</span>{/if}
     </div>
 
