@@ -14,7 +14,8 @@
   import Combo from '../xp/Combo.svelte'
   import XpFin from '../xp/XpFin.svelte'
   import { go } from '../router.svelte'
-  import { buzz, canSpeak, speakRo } from '../speech'
+  import { canSpeak, speakRo } from '../speech'
+  import { answerFeedback } from '../sfx'
 
   const LETTERS = ['ă', 'â', 'î', 'ș', 'ț']
 
@@ -87,7 +88,7 @@
     const answer = q.choices ? picked! : q.tiles ? placed.map((i) => q!.tiles![i]).join(' ') : typed
     given = q.choices ? q.choices[picked!] : String(answer)
     verdict = grade(q, answer)
-    if (verdict === 'faux') buzz(40)
+    answerFeedback(verdict)
     await recordQuizAnswer($state.snapshot(q) as Question, verdict, given)
   }
 

@@ -10,6 +10,7 @@
   import { go } from '../router.svelte'
   import { GIVRE, xpLive } from '../xp/store'
   import StageStrip from '../voyage/StageStrip.svelte'
+  import { feedback } from '../sfx'
 
   const ctx = liveQuery(() => loadReviewContext())
   const lessons = liveQuery(() => countDueLessons())
@@ -33,6 +34,8 @@
   let noticeClosed = $state(localStorage.getItem(noticeKey) === '1')
   let notice = $derived(!noticeClosed && streak && (streak.yesterday === 'gel' || streak.yesterday === 'perdue') ? streak.yesterday : null)
   function closeNotice() {
+    // Son de givre au geste de l'utilisateur (le navigateur bloque le son à l'ouverture de l'app).
+    if (notice === 'gel') feedback('gel')
     localStorage.setItem(noticeKey, '1')
     noticeClosed = true
   }

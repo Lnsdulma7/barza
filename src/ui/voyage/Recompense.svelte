@@ -6,7 +6,7 @@
   import Confetti from './Confetti.svelte'
   import { acknowledgeReward, ALLIES, STAGES, type JourneyContext, type Reward } from '../../db/journey-data'
   import { palierLabel } from '../../engine/rank'
-  import { buzz } from '../speech'
+  import { feedback } from '../sfx'
   import { go } from '../router.svelte'
   import { allySprite, iconUrl, speakAlly } from './assets'
   import { fmt } from './store'
@@ -16,7 +16,8 @@
   let btn = $state<HTMLButtonElement>()
 
   onMount(() => {
-    buzz([30, 60, 30, 60, 80])
+    // Son et vibration selon les réglages (v0.11.1).
+    feedback(reward.kind === 'etape' ? 'etape' : 'victoire')
     btn?.focus()
   })
 

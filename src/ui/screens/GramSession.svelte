@@ -14,7 +14,8 @@
   import Combo from '../xp/Combo.svelte'
   import XpFin from '../xp/XpFin.svelte'
   import { go } from '../router.svelte'
-  import { buzz, canSpeak, speakRo } from '../speech'
+  import { canSpeak, speakRo } from '../speech'
+  import { answerFeedback } from '../sfx'
 
   /** `rappel` : 3 exercices tirés au hasard, pour la carte de révision de la leçon (« À revoir »). */
   let { lessonId, mode = 'lecon' }: { lessonId: string; mode?: 'lecon' | 'rappel' } = $props()
@@ -89,7 +90,7 @@
       q.kind === 'error-spot' ? tokenPicked! : q.choices ? picked! : q.kind === 'order' ? placed.map((i) => q!.tokens![i]).join(' ') : typed
     verdict = gradeGram(q, answer)
     given = givenText(q, answer)
-    if (verdict === 'faux') buzz(40)
+    answerFeedback(verdict)
     await recordGramAnswer($state.snapshot(q) as GramQuestion, verdict, given)
   }
 

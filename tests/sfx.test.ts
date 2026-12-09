@@ -1,0 +1,110 @@
+import 'fake-indexeddb/auto'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+import { BASE_DECAY, MOTIFS, VIBRATIONS, masterGain, motifDuration, type SfxEvent, type Timbre } from '../src/engine/sfx-motifs'
+
+const EVENTS = Object.keys(MOTIFS) as SfxEvent[]
+const TIMBRES = Object.keys(BASE_DECAY) as Timbre[]
+const ANSWERS: SfxEvent[] = ['juste', 'presque', 'faux']
+const total = (p: number | number[]) => (Array.isArray(p) ? p.reduce((a, b) => a + b, 0) : p)
+
+describe('motifs sonores', () => {
+  it('couvre les 10 événements, notes triées et vélocités raisonnables', () => {
+    expect(EVENTS.sort()).toEqual(['coffre', 'combo', 'echec', 'etape', 'faux', 'gel', 'juste', 'objectif', 'presque', 'victoire'])
+    for (const ev of EVENTS) {
+      const notes = MOTIFS[ev].notes
+      expect(notes.length).toBeGreaterThan(0)
+      notes.forEach(([midi, at, vel], i) => {
+        expect(midi).toBeGreaterThanOrEqual(40)
+        expect(midi).toBeLessThanOrEqual(100)
+        expect(vel).toBeGreaterThan(0)
+        expect(vel).toBeLessThanOrEqual(1)
+        if (i) expect(at).toBeGreaterThanOrEqual(notes[i - 1][1])
+      })
+    }
+  })
+
+  it('les sons de réponse sont courts, le combo reste sous 1,3 s, tout sous 1,8 s', () => {
+    for (const t of TIMBRES) {
+      for (const ev of ANSWERS) expect(motifDuration(ev, t)).toBeLessThan(1)
+      for (const ev of EVENTS) expect(motifDuration(ev, t)).toBeLessThanOrEqual(1.8)
+      expect(motifDuration('combo', t)).toBeLessThan(1.3)
+    }
+  })
+
+  it("l'erreur est grave, douce et jamais plus forte qu'une bonne réponse", () => {
+    const faux = MOTIFS.faux.notes
+    expect(Math.max(...faux.map((n) => n[0]))).toBeLessThan(60)
+    expect(Math.max(...faux.map((n) => n[2]))).toBeLessThan(Math.max(...MOTIFS.juste.notes.map((n) => n[2])))
+    // Boss raté : finit sur la tonique, pas sur une note qui reste en suspens.
+    const last = MOTIFS.echec.notes.at(-1)!
+    expect(last[0] % 12).toBe(0)
+  })
+
+  it('vibrations : rien sur une bonne réponse, des motifs courts ailleurs', () => {
+    expect(VIBRATIONS.juste).toBe(0)
+    expect(total(VIBRATIONS.faux)).toBeLessThanOrEqual(50)
+    for (const ev of EVENTS) expect(total(VIBRATIONS[ev])).toBeLessThanOrEqual(300)
+  })
+
+  it('volume maître plafonné et borné', () => {
+    expect(masterGain(0)).toBe(0)
+    expect(masterGain(2)).toBeCloseTo(0.6)
+    expect(masterGain(-1)).toBe(0)
+    expect(masterGain(0.55)).toBeLessThan(0.3)
+  })
+})
+
+describe('feedback selon les réglages', () => {
+  const created: number[] = []
+  const vibrate = vi.fn()
+
+  class FakeParam { value = 0; setValueAtTime() {} linearRampToValueAtTime() {} exponentialRampToValueAtTime() {} }
+  class FakeNode { gain = new FakeParam(); frequency = new FakeParam(); threshold = new FakeParam(); ratio = new FakeParam(); type = ''; connect() {} start() {} stop() {} }
+  class FakeCtx {
+    state = 'running'; currentTime = 0; sampleRate = 8000; destination = new FakeNode()
+    constructor() { created.push(1) }
+    createGain() { return new FakeNode() } createOscillator() { return new FakeNode() }
+    createBiquadFilter() { return new FakeNode() } createDynamicsCompressor() { return new FakeNode() }
+    resume() { return Promise.resolve() }
+  }
+
+  beforeEach(() => {
+    created.length = 0
+    vibrate.mockReset()
+    vi.resetModules()
+    vi.stubGlobal('window', { AudioContext: FakeCtx })
+    vi.stubGlobal('navigator', { vibrate })
+  })
+  afterEach(() => vi.unstubAllGlobals())
+
+  async function withSettings(sounds: boolean, vibrations: boolean) {
+    const { db } = await import('../src/db/db')
+    await db.settings.put({ id: 'me', sounds, vibrations, theme: 'sombre', speechRate: 0.9, retention: 0.9, reduceMotion: false, newPerDay: 10 })
+    return import('../src/ui/sfx')
+  }
+
+  it('sons et vibrations actifs : joue et vibre (sauf bonne réponse)', async () => {
+    const { feedback } = await withSettings(true, true)
+    await feedback('faux')
+    expect(created.length).toBe(1)
+    expect(vibrate).toHaveBeenCalledWith(40)
+    vibrate.mockReset()
+    await feedback('juste')
+    expect(vibrate).not.toHaveBeenCalled()
+  })
+
+  it('Sons coupé : aucun contexte audio créé ; Vibrations coupé : aucune vibration', async () => {
+    const { feedback } = await withSettings(false, false)
+    await feedback('objectif')
+    await feedback('faux')
+    expect(created.length).toBe(0)
+    expect(vibrate).not.toHaveBeenCalled()
+  })
+
+  it("sans Web Audio ni vibration, rien ne plante", async () => {
+    vi.stubGlobal('window', {})
+    vi.stubGlobal('navigator', {})
+    const { feedback } = await withSettings(true, true)
+    await expect(feedback('gel')).resolves.toBeUndefined()
+  })
+})
