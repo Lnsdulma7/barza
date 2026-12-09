@@ -3,6 +3,7 @@ import Dexie, { type EntityTable } from 'dexie'
 import type { Pack } from '../engine/content-types'
 import type { ReviewLogEntry, StoredCard } from '../engine/srs'
 import type { QuizConfig } from '../engine/quiz'
+import type { PlacementResult } from '../engine/placement'
 
 export interface InstalledPack {
   id: string
@@ -23,7 +24,10 @@ export interface Profile {
   freezes: number
   dailyGoal: number
   accessory?: string
-  placement?: { level: string; at: Date }
+  /** Résultat du dernier test de positionnement (O5). Les champs détaillés arrivent en v0.4. */
+  placement?: { level: string; at: Date } & Partial<Omit<PlacementResult, 'level' | 'at'>>
+  /** Premier lancement terminé ou passé (O1-O6). Absent = parcours à proposer. */
+  onboarding?: { version: number; at: Date }
 }
 export interface Achievement { id: string; at: Date }
 export interface CanDo { id: string; at: Date }
@@ -42,6 +46,8 @@ export interface Settings {
   newPerDay?: number
   /** Derniers réglages de l'écran « Préparer un quiz » (R5). */
   quiz?: QuizConfig
+  /** Vérification de la voix roumaine (O2). */
+  voiceCheck?: 'ok' | 'absente' | 'plus-tard'
 }
 
 export const DEFAULT_SETTINGS: Settings = {

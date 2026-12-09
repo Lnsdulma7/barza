@@ -8,6 +8,8 @@ import '@fontsource/fraunces/latin-600.css'
 import '@fontsource/fraunces/latin-ext-600.css'
 import './app.css'
 import App from './App.svelte'
+// Tôt, pour ne pas rater l'événement « beforeinstallprompt » (bouton Installer en O6).
+import './ui/install.svelte'
 
 const app = mount(App, { target: document.getElementById('app')! })
 
