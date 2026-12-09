@@ -63,6 +63,12 @@ export interface Settings {
   conj?: Record<string, unknown>
   /** Vérification de la voix roumaine (O2). */
   voiceCheck?: 'ok' | 'absente' | 'plus-tard'
+  /** Rappels discrets via Chrome (v0.10), désactivés par défaut. */
+  reminders?: boolean
+  /** Jour local (AAAA-MM-JJ) du dernier rappel affiché (écrit par le service worker). */
+  reminderLastShownDay?: string
+  /** Jour local de la dernière ouverture de Barza (pas de rappel ce jour-là). */
+  lastOpenedDay?: string
 }
 
 export const DEFAULT_SETTINGS: Settings = {

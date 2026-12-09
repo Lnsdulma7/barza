@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.10.0 — 2026-12-09
+
+Rappels discrets (changement de périmètre : les notifications étaient hors périmètre, Léo les réintroduit sous cette forme), d'après les maquettes P-R1 à P-R4.
+
+- Profil > Rappels : « Rappels discrets », désactivés par défaut. À l'activation, Android demande l'autorisation des notifications. Si Barza est ouverte dans un onglet ou un autre navigateur, ou si les notifications sont bloquées, le réglage explique pourquoi il est indisponible.
+- Pas d'horaire fixe : Chrome réveille l'app installée quand il le décide (Periodic Background Sync, au moins 12 h entre deux réveils, plus souvent si Barza est utilisée). Aucun serveur, aucun appel réseau : Barza compte les cartes à revoir sur le téléphone.
+- Règles (VALIDÉES par Léo) : au plus un rappel par jour ; seulement s'il y a des cartes « À revoir » et si Barza n'a pas été ouverte ce jour-là ; aucun rappel de 22 h à 8 h. Texte (ton A) : « 12 cartes à revoir · Quand tu veux, ça prend 5 minutes. » Toucher le rappel ouvre Réviser ; ouvrir Barza efface le rappel affiché.
+- Bouton « Voir un exemple de rappel ». Petite icône de barre d'état : silhouette de la cigogne.
+- Service worker écrit à la main (`src/sw.ts`, stratégie injectManifest) : même précache versionné et même message « Nouvelle version disponible » qu'avant. `workbox-precaching` et `workbox-routing` passent en dépendances directes (déjà utilisées en interne par vite-plugin-pwa).
+- 9 nouveaux tests (plage de nuit, un rappel par jour, ouverture du jour, comptage des cartes à revoir) ; réveil Chrome simulé de bout en bout (notification affichée, pas de second rappel le même jour).
+
 ## 0.9.1 — 2026-12-09
 
 - Journal d'erreurs : les erreurs de conjugaison (tableau, sprint, roulette, choix du temps, boss) apparaissent enfin, regroupées par temps (« Conjugaison · Imparfait »…). « S'entraîner dessus » lance des tableaux sur les verbes ratés à ce temps.
