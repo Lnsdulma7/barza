@@ -32,6 +32,8 @@ export interface StoredCard {
   leech: boolean
   /** Suspendue par l'utilisateur : hors des sessions, historique conservé. */
   suspended?: boolean
+  /** Dernière réinitialisation par l'utilisateur (l'historique d'avant est gardé). */
+  resetAt?: Date
   createdAt: Date
 }
 
@@ -130,6 +132,15 @@ export function review(
     result.unlocked = newCard(card.itemId, 'fr-ro', now)
   }
   return result
+}
+
+/**
+ * Réinitialise une carte : elle redevient nouvelle (progression FSRS et oublis à zéro, plus « point faible »).
+ * Garde son identité, sa date de création (place dans la file des nouvelles) et sa suspension éventuelle.
+ */
+export function resetCard(card: StoredCard, now: Date): StoredCard {
+  const fresh = newCard(card.itemId, card.direction, now)
+  return { ...fresh, createdAt: card.createdAt, suspended: card.suspended, resetAt: now }
 }
 
 export function isDue(card: StoredCard, now: Date): boolean {
