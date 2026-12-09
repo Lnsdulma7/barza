@@ -133,7 +133,7 @@ describe('journal d’erreurs', () => {
         { itemId: 'ex.cas.possessif-01', exercise: 'gram:cloze', correct: false, verdict: 'faux', answer: 'al', expected: 'a', at: at('10:00') },
         { itemId: 'ex.cas.possessif-02', exercise: 'gram:cloze', correct: false, verdict: 'faux', answer: 'a', expected: 'al', at: at('10:01') },
       ],
-      new Map(), undefined, idx,
+      new Map(), undefined, undefined, idx,
     )
     expect(groups).toHaveLength(1)
     expect(groups[0]).toMatchObject({ id: 'lecon:gram.cas.article-possessif', lessonId: 'gram.cas.article-possessif', count: 2, nature: 'grammaire' })

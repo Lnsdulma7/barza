@@ -1,10 +1,10 @@
 # Changelog
 
-## 0.7.0 — 2026-12-09
+## 0.9.0 — 2026-12-09
 
 Grammaire (phase 3), d'après les maquettes validées L0, G1 à G4 (Lot 6).
 
-- Onglet Apprendre (L0) : sélecteur Grammaire / Conjugaisons (le côté Conjugaisons arrive avec son propre lot), leçon conseillée, thèmes avec leur avancement. Leçon conseillée : d'abord celle qui a le plus d'erreurs récentes (30 jours), puis une leçon commencée, puis la suivante au niveau du test.
+- Onglet Apprendre (L0) : sélecteur Grammaire / Conjugaisons (le côté Conjugaisons vient de la v0.8), leçon conseillée, thèmes avec leur avancement. Leçon conseillée : d'abord celle qui a le plus d'erreurs récentes (30 jours), puis une leçon commencée, puis la suivante au niveau du test.
 - Thème (G1) : leçons avec leur état (nouvelle, en cours avec %, acquise). Boss du thème annoncé pour la phase 4.
 - Leçon (G2) : règle courte avec tableaux, exemples avec audio et mots touchables (traduction + « Ajouter aux révisions » si le mot est dans un pack), piège à éviter, note MD, puis « S'exercer ».
 - Exercices (G3) : phrase à trous (à choix ou à taper), choix, transformation à taper, mots dans l'ordre, repérage d'erreur. Correction avec explication et lien « Revoir la règle » ; un exercice raté revient une fois en fin de série. Une leçon est acquise à 80 % de réussite (dernière réponse de chaque exercice).
@@ -14,7 +14,19 @@ Grammaire (phase 3), d'après les maquettes validées L0, G1 à G4 (Lot 6).
 - Pack « Grammaire · cas, pronoms et nombres » (8 leçons, 64 exercices, B1 à B2) : génitif-datif, al/a/ai/ale, datif, pronoms COD et COI, reprise du complément, combinaisons de pronoms, nombres/prix/heures. Relu par un agent relecteur indépendant (2 erreurs et 14 améliorations corrigées, consignées dans le pack). 1 élément MD à faire vérifier par un natif (« la » + nom à la place du datif).
 - Schéma du contenu : champs facultatifs `instruction` et `options` (exercices), `teaser` et `pitfall` (leçons). `check:content` contrôle aussi les exercices (un seul trou, bonne réponse présente une seule fois dans les options, mot fautif présent…).
 - Base locale v2 et sauvegarde schéma 2 : table `skills` commune avec les Conjugaisons (migration 1→2 qui l'ajoute vide, fixture `backup-v2.json`), reprise à l'identique de la PR des Conjugaisons pour une fusion sans conflit.
-- 90 nouveaux tests (questions de chaque exercice du pack, correction, session, état des leçons, leçon conseillée, journal, Markdown, rappel des leçons en base, migration de sauvegarde) : 198 au total.
+- 90 nouveaux tests (questions de chaque exercice du pack, correction, session, état des leçons, leçon conseillée, journal, Markdown, rappel des leçons en base, migration de sauvegarde) : 219 au total avec les Conjugaisons.
+
+## 0.8.0 — 2026-12-09
+
+Conjugaisons (phase 3), d'après les maquettes validées du lot 7 (C0 à C5, B1). Numérotée 0.8 parce que la Grammaire (v0.7) est en cours en parallèle.
+
+- Pack `core.b1.conjugaisons-1` : 60 verbes fréquents × 7 temps (présent, passé composé, imparfait, futur sous ses 3 formes, subjonctif, impératif et impératif négatif, conditionnel), avec participe, gérondif, alternances et variantes acceptées, plus 42 phrases pour le choix du temps. Relu par deux agents relecteurs indépendants ; corrections dans le changelog du pack (dont le futur « am să » : am/ai/are/avem/aveți/au să).
+- Apprendre > Conjugaisons (C0) : verbe du jour, 4 modes, carte du boss, accès aux verbes et aux temps. Tous les verbes (C1) avec recherche et filtres par groupe, fiche verbe (C2) avec alternances surlignées, fiches des 7 temps (C3, relues par un agent : 7 remarques appliquées).
+- Préparer (C5) puis 4 modes (C4) : tableau à compléter avec corrigé, sprint de 60 secondes avec record, roulette verbe/temps/personne, choix du temps en contexte. Clavier ă â î ș ț, réponse sans diacritiques = « presque juste ». Transformer, repérer l'erreur et l'oral arrivent plus tard (« bientôt »).
+- Boss des irréguliers (B1) : 8 verbes, présent et passé composé, 20 questions, 3 cœurs ; débloqué à 80 % des tableaux réussis.
+- Suivi propre (VALIDÉ par Léo) : une fiche FSRS par couple verbe + temps dans la nouvelle table `skills` (partagée avec la Grammaire). Les révisions de vocabulaire ne changent pas. Les erreurs vont au journal d'erreurs, regroupées par temps.
+- Schéma Dexie v2 et sauvegarde v2, avec migration 1 → 2 testée et fixture. Une sauvegarde v1 s'importe toujours.
+- 23 nouveaux tests : 131 au total.
 
 ## 0.6.0 — 2026-12-09
 

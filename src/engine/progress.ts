@@ -181,6 +181,12 @@ const FORM_GROUPS: Record<string, { id: string; label: string }> = {
   participiu: { id: 'forme:participe', label: 'Participe (passé composé)' },
 }
 
+/** Libellés des temps (mêmes que src/engine/conj.ts, sans import circulaire). */
+const CONJ_TENSE_LABELS: Record<string, string> = {
+  prezent: 'Présent', perfectCompus: 'Passé composé', imperfect: 'Imparfait', viitor: 'Futur',
+  conjunctiv: 'Subjonctif', imperativ: 'Impératif', conditional: 'Conditionnel',
+}
+
 /** Exercices de production (où une erreur peut venir de la grammaire, pas seulement du sens). */
 const PRODUCTION: string[] = ['taper', 'trous', 'ordre']
 
@@ -260,7 +266,7 @@ function verdictOf(a: AttemptLike): 'juste' | 'presque' | 'faux' {
  * Journal d'erreurs (M3) : erreurs de quiz de la période, regroupées par point.
  * Ordre : grammaire et diacritiques d'abord, puis vocabulaire ; à nature égale, le plus d'erreurs d'abord.
  */
-export function groupErrors(attempts: AttemptLike[], items: Map<string, CardItem>, start?: Date, grammar?: GrammarIndex): ErrorGroup[] {
+export function groupErrors(attempts: AttemptLike[], items: Map<string, CardItem>, start?: Date, verbs?: Map<string, { id: string; inf: string }>, grammar?: GrammarIndex): ErrorGroup[] {
   const groups = new Map<string, ErrorGroup>()
   const sorted = [...attempts].sort((a, b) => b.at.getTime() - a.at.getTime())
   for (const a of sorted) {
@@ -278,6 +284,21 @@ export function groupErrors(attempts: AttemptLike[], items: Map<string, CardItem
       const right = a.expected
       const wrong = a.answer?.trim()
       if (right && wrong && g.examples.length < 2 && !g.examples.some((e) => e.right === right)) g.examples.push({ wrong, right })
+      groups.set(c.id, g)
+      continue
+    }
+    // Conjugaisons (v0.7) : exercice `conj-<mode>:<temps>`, un groupe par temps ; les diacritiques gardent leur groupe.
+    const conj = a.exercise.match(/^conj-[a-z]+:(\w+)$/)
+    if (conj && verbs?.has(a.itemId)) {
+      const label = CONJ_TENSE_LABELS[conj[1]] ?? conj[1]
+      const c = v === 'presque'
+        ? { id: 'diacritiques', label: 'Diacritiques (ă, â, î, ș, ț)', nature: 'diacritiques' as const, kinds: ['taper', 'trous'] as QuizKind[] }
+        : { id: `conj:${conj[1]}`, label: `Conjugaison · ${label}`, nature: 'grammaire' as const, kinds: [] as QuizKind[] }
+      const g = groups.get(c.id) ?? { ...c, count: 0, examples: [], itemIds: [], lastAt: a.at }
+      g.count++
+      if (!g.itemIds.includes(a.itemId)) g.itemIds.push(a.itemId)
+      const wrong = a.answer?.trim()
+      if (a.expected && wrong && g.examples.length < 2 && !g.examples.some((e) => e.right === a.expected)) g.examples.push({ wrong, right: a.expected })
       groups.set(c.id, g)
       continue
     }
