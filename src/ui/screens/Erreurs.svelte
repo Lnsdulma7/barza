@@ -12,9 +12,10 @@
   const ctx = liveQuery(() => loadProgressContext())
   let period = $state<Period>('30j')
 
-  let groups = $derived($ctx ? groupErrors($ctx.attempts, $ctx.items, periodStart(period, new Date())) : null)
+  let groups = $derived($ctx ? groupErrors($ctx.attempts, $ctx.items, periodStart(period, new Date()), $ctx.grammar) : null)
 
   function train(g: ErrorGroup) {
+    if (g.lessonId) return go('apprendre', `grammaire/exercices/${encodeURIComponent(g.lessonId)}`)
     practice.current = { title: g.label, itemIds: [...g.itemIds], kinds: [...g.kinds] }
     go('reviser', 'quiz')
   }
@@ -27,7 +28,7 @@
   {#if groups && groups.length === 0}
     <div class="card empty">
       <p>Aucune erreur sur cette période.</p>
-      <p class="muted small13">Les erreurs des quiz arrivent ici, rangées par point : article, pluriel, diacritiques, vocabulaire d'un thème…</p>
+      <p class="muted small13">Les erreurs des quiz et des leçons arrivent ici, rangées par point : article, pluriel, diacritiques, vocabulaire d'un thème…</p>
     </div>
   {:else if groups}
     {#each groups as g (g.id)}

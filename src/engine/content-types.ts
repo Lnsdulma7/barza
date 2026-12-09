@@ -40,7 +40,16 @@ export interface PhraseItem extends ItemBase {
 export interface ExerciseItem extends ItemBase {
   type: 'exercise'
   kind: 'cloze' | 'order' | 'transform' | 'error-spot' | 'minimal-pair' | 'choice'
+  /** Consigne en français (« Complète la phrase », « Touche le mot faux »…). */
+  instruction?: string
+  /**
+   * cloze : texte avec {{réponse}} ; error-spot : phrase fautive ; transform : texte de départ ;
+   * order : la phrase correcte (mélangée par l'app) ; choice : la question.
+   */
   prompt: string
+  /** Propositions (cloze à un trou, choice). Absent = réponse à taper. */
+  options?: string[]
+  /** cloze/transform/order/choice : { "1": [...] } ; error-spot : { faux: [mots fautifs], correct: [phrases corrigées] }. */
   accept: Record<string, string[]>
   explain?: string
 }
@@ -48,7 +57,14 @@ export interface ExerciseItem extends ItemBase {
 export interface LessonItem extends ItemBase {
   type: 'lesson'
   title: string
+  /** Extrait roumain affiché sous le titre (« casa vecinului · cartea Mariei »). */
+  teaser?: string
+  /** Markdown court : paragraphes, **gras**, *italique*, listes, tableaux. */
   body: string
+  /** Exemples avec audio et mots touchables. */
+  examples?: Example[]
+  /** Piège à éviter (Markdown court). */
+  pitfall?: string
   exercises: string[]
   boss?: string
 }

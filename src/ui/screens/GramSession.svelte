@@ -1,0 +1,355 @@
+<script lang="ts">
+  // G3 · Exercices de leçon (maquettes validées le 2026-12-09) : moteur de session commun (S1),
+  // correction (S2) avec renvoi à la règle, sortie (S6) et fin de session (S3).
+  import { onMount, tick } from 'svelte'
+  import { loadGrammarContext, recordGramAnswer } from '../../db/grammar-data'
+  import {
+    answerGram, givenText, gradeGram, isGramRetry, lessonQuestions, MASTERY_RATIO, startGramSession, themeOfLesson,
+    type GramQuestion, type GramSession,
+  } from '../../engine/grammar'
+  import type { LessonItem } from '../../engine/content-types'
+  import { seededRng, type Verdict } from '../../engine/quiz'
+  import Cigogne from '../Cigogne.svelte'
+  import { go } from '../router.svelte'
+  import { buzz, canSpeak, speakRo } from '../speech'
+
+  let { lessonId }: { lessonId: string } = $props()
+
+  const LETTERS = ['ă', 'â', 'î', 'ș', 'ț']
+
+  let loading = $state(true)
+  let lesson = $state<LessonItem | undefined>(undefined)
+  let s = $state<GramSession>(startGramSession([]))
+  let confirmExit = $state(false)
+
+  let picked = $state<string | undefined>(undefined)
+  let tokenPicked = $state<number | undefined>(undefined)
+  let typed = $state('')
+  let placed = $state<number[]>([])
+  let verdict = $state<Verdict | undefined>(undefined)
+  let given = $state('')
+  let input = $state<HTMLInputElement | undefined>(undefined)
+
+  async function setup() {
+    loading = true
+    const c = await loadGrammarContext()
+    lesson = c.idx.lessonById.get(lessonId)
+    s = startGramSession(lesson ? lessonQuestions(lesson, c.idx, seededRng(Date.now())) : [])
+    reset()
+    loading = false
+  }
+  onMount(setup)
+
+  let q = $derived<GramQuestion | undefined>(s.queue[0])
+  let finished = $derived(!loading && !q)
+  let isText = $derived(!!q && !q.choices && !q.tokens)
+  let ready = $derived.by(() => {
+    if (!q) return false
+    if (q.kind === 'error-spot') return tokenPicked !== undefined
+    if (q.choices) return picked !== undefined
+    if (q.kind === 'order') return placed.length === q.tokens!.length
+    return typed.trim().length > 0
+  })
+
+  function reset() {
+    picked = undefined
+    tokenPicked = undefined
+    typed = ''
+    placed = []
+    verdict = undefined
+    given = ''
+  }
+
+  async function validate() {
+    if (!q || !ready || verdict) return
+    const answer: string | number =
+      q.kind === 'error-spot' ? tokenPicked! : q.choices ? picked! : q.kind === 'order' ? placed.map((i) => q!.tokens![i]).join(' ') : typed
+    verdict = gradeGram(q, answer)
+    given = givenText(q, answer)
+    if (verdict === 'faux') buzz(40)
+    await recordGramAnswer($state.snapshot(q) as GramQuestion, verdict, given)
+  }
+
+  async function next() {
+    if (!q || !verdict) return
+    s = answerGram(s, verdict)
+    reset()
+    await tick()
+    input?.focus()
+  }
+
+  function insertLetter(l: string) {
+    if (!input) return void (typed += l)
+    const start = input.selectionStart ?? typed.length
+    const end = input.selectionEnd ?? typed.length
+    typed = typed.slice(0, start) + l + typed.slice(end)
+    tick().then(() => input?.setSelectionRange(start + l.length, start + l.length))
+  }
+
+  function onKey(e: KeyboardEvent) {
+    if (confirmExit || finished || loading) return
+    if (e.key === 'Enter') {
+      e.preventDefault()
+      if (verdict) next()
+      else validate()
+    } else if (e.key === 'Escape') confirmExit = true
+  }
+
+  function quit() {
+    go('apprendre', `grammaire/lecon/${encodeURIComponent(lessonId)}`)
+  }
+
+  let rate = $derived(s.total ? s.firstTry / s.total : 0)
+  const TITLES: Record<Verdict, string> = { juste: 'Juste !', presque: 'Presque juste', faux: 'Pas tout à fait' }
+</script>
+
+<svelte:window onkeydown={onKey} />
+
+{#snippet listen(text: string, size = 52)}
+  {#if canSpeak()}
+    <button class="listen" style:width="{size}px" style:height="{size}px" aria-label="Écouter" onclick={() => speakRo(text)}>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+    </button>
+  {/if}
+{/snippet}
+
+{#if loading}
+  <p class="muted center">Préparation des exercices…</p>
+{:else if finished && s.total === 0}
+  <section class="end">
+    <h1>Pas d’exercice</h1>
+    <p class="muted">Cette leçon n’a pas encore d’exercices.</p>
+    <button class="btn block big" onclick={quit}>Retour</button>
+  </section>
+{:else if finished}
+  <!-- S3 · Fin de la leçon -->
+  <section class="end">
+    <div class="end-head">
+      <Cigogne humeur={rate >= MASTERY_RATIO ? 'fiere' : 'encourage'} taille={104} />
+      <div class="end-title">
+        <span lang="ro" class="ocre bold small14">{rate >= MASTERY_RATIO ? 'Bravo, Léo!' : 'Bine, Léo!'}</span>
+        <h1>{rate >= MASTERY_RATIO ? 'Leçon acquise' : 'Leçon terminée'}</h1>
+        <span class="muted small14">{s.firstTry} réussite{s.firstTry > 1 ? 's' : ''} sur {s.total} du premier coup</span>
+      </div>
+    </div>
+    <div class="frise" aria-hidden="true"></div>
+    {#if s.bestCombo >= 3}
+      <div class="card row-card"><span class="muted small12">Meilleur combo</span><span class="bold ocre">×{s.bestCombo}</span></div>
+    {/if}
+    <div class="card">
+      <p class="small14 nomargin">
+        {#if rate >= MASTERY_RATIO}
+          Tu as réussi au moins {Math.round(MASTERY_RATIO * 100)} % des exercices : la leçon est acquise.
+        {:else}
+          Il faut {Math.round(MASTERY_RATIO * 100)} % de réussite au premier essai pour acquérir la leçon. Relis la règle, puis réessaie : seule ta dernière réponse à chaque exercice compte.
+        {/if}
+      </p>
+    </div>
+    <div class="spacer"></div>
+    <button class="btn secondary block" onclick={setup}>Refaire les exercices</button>
+    <button class="btn block big" onclick={() => go('apprendre', lesson ? `grammaire/theme/${themeOfLesson(lesson.id)}` : '')}>Continuer</button>
+  </section>
+{:else if q}
+  <section class="session">
+    <div class="top">
+      <div class="progress" role="progressbar" aria-label="Progression" aria-valuemin="0" aria-valuemax={s.total} aria-valuenow={Math.min(s.answered, s.total)}>
+        <div style:width="{(Math.min(s.answered, s.total) / Math.max(1, s.total)) * 100}%"></div>
+      </div>
+      <span class="count">{Math.min(s.answered, s.total)}/{s.total}</span>
+      <button class="icon" aria-label="Quitter les exercices" onclick={() => (confirmExit = true)}>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="meta">
+      <span class="muted small12">Leçon · {lesson?.title}{isGramRetry(q) ? ' · deuxième essai' : ''}</span>
+      {#if s.combo >= 2}<span class="combo" aria-label="Combo de {s.combo}">Combo ×{s.combo}</span>{/if}
+    </div>
+
+    <div class="prompt" class:dim={!!verdict && q.kind === 'error-spot'}>
+      <span class="muted small14">{q.instruction}</span>
+      {#if q.cloze}
+        <p lang="ro" class="sentence">{q.cloze.before}<span class="hole">{(q.choices ? picked : typed) || '…'}</span>{q.cloze.after}</p>
+        <span class="muted small14">{q.translation}</span>
+      {:else if q.kind === 'error-spot'}
+        <div class="tokens">
+          {#each q.tokens! as t, i}
+            <button lang="ro" class="tok" class:sel={tokenPicked === i} disabled={!!verdict} onclick={() => (tokenPicked = i)}>{t}</button>
+          {/each}
+        </div>
+        <span class="muted small14">{q.translation}</span>
+      {:else if q.kind === 'order'}
+        <span class="big-prompt fr">{q.translation}</span>
+      {:else if q.kind === 'choice'}
+        <span class="big-prompt fr">{q.prompt}</span>
+      {:else}
+        <span lang="ro" class="big-prompt">{q.prompt}</span>
+        <span class="muted small14 arrow">→ {q.translation}</span>
+      {/if}
+    </div>
+
+    <div class="spacer"></div>
+
+    {#if !verdict}
+      {#if q.choices && q.kind === 'cloze'}
+        <div class="chips" role="radiogroup" aria-label="Propositions">
+          {#each q.choices as c}
+            <button role="radio" aria-checked={picked === c} lang="ro" class="chip" class:sel={picked === c} onclick={() => (picked = c)}>{c}</button>
+          {/each}
+        </div>
+      {:else if q.choices}
+        <div class="choices" role="radiogroup" aria-label="Propositions">
+          {#each q.choices as c}
+            <button role="radio" aria-checked={picked === c} lang="ro" class="choice" class:sel={picked === c} onclick={() => (picked = c)}>{c}</button>
+          {/each}
+        </div>
+      {:else if q.kind === 'order'}
+        <div class="line-answer" aria-label="Ta phrase">
+          {#each placed as ti, pos}
+            <button class="tile placed" lang="ro" onclick={() => (placed = placed.filter((_, k) => k !== pos))}>{q.tokens![ti]}</button>
+          {:else}
+            <span class="muted small14">Touche les mots dans l’ordre.</span>
+          {/each}
+        </div>
+        <div class="tiles">
+          {#each q.tokens! as t, i}
+            <button class="tile" lang="ro" disabled={placed.includes(i)} onclick={() => (placed = [...placed, i])}>{t}</button>
+          {/each}
+        </div>
+      {:else if isText}
+        <label class="field">
+          <span class="muted small12">Ta réponse</span>
+          <!-- svelte-ignore a11y_autofocus -->
+          <input bind:this={input} bind:value={typed} lang="ro" autocomplete="off" autocapitalize="off" spellcheck="false" autofocus {...{ autocorrect: 'off' }} />
+        </label>
+      {/if}
+    {/if}
+
+    {#if verdict}
+      <div class="feedback {verdict}" role="status">
+        <span class="v-title">{q.kind === 'error-spot' && verdict === 'juste' ? 'Bien vu !' : TITLES[verdict]}</span>
+        {#if verdict === 'faux' && given}
+          <div class="pair"><span class="muted small12">{q.kind === 'error-spot' ? 'Tu as touché' : 'Ta réponse'}</span><span lang="ro" class="strike">{given}</span></div>
+        {/if}
+        <div class="pair expected">
+          <span class="grow">
+            <span class="muted small12">{q.kind === 'error-spot' ? 'Phrase corrigée' : verdict === 'juste' ? 'Réponse' : 'Réponse attendue'}</span>
+            <span lang="ro" class="bold">{q.kind === 'cloze' ? q.speak : q.answer}</span>
+          </span>
+          {@render listen(q.speak, 44)}
+        </div>
+        {#if verdict === 'presque'}
+          <p class="small14">Juste, mais attention aux diacritiques (ă, â, î, ș, ț).</p>
+        {/if}
+        {#if q.explain}
+          <p class="explain small14">{q.explain} <a href="#/apprendre/grammaire/lecon/{encodeURIComponent(lessonId)}">Revoir la règle</a></p>
+        {/if}
+        <button class="btn block big" onclick={next}>Continuer</button>
+        {#if verdict === 'faux' && !isGramRetry(q)}
+          <span class="muted small12 center">Cet exercice reviendra en fin de série.</span>
+        {/if}
+      </div>
+    {:else}
+      <div class="bottom">
+        {#if isText}
+          <div class="letters" aria-label="Lettres roumaines">
+            {#each LETTERS as l}
+              <button class="letter" onpointerdown={(e) => e.preventDefault()} onclick={() => insertLetter(l)}>{l}</button>
+            {/each}
+          </div>
+        {/if}
+        <button class="btn block big" disabled={!ready} onclick={validate}>Valider</button>
+      </div>
+    {/if}
+  </section>
+
+  {#if confirmExit}
+    <div class="scrim" role="presentation" onclick={() => (confirmExit = false)}></div>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="exit-title">
+      <div class="handle" aria-hidden="true"></div>
+      <h1 id="exit-title">Quitter les exercices ?</h1>
+      <p class="muted">{s.answered ? 'Tes réponses sont gardées : elles comptent pour l’état de la leçon.' : 'Rien n’est perdu.'}</p>
+      <!-- svelte-ignore a11y_autofocus -->
+      <button class="btn block big" autofocus onclick={() => (confirmExit = false)}>Continuer</button>
+      <button class="btn secondary block" onclick={quit}>Quitter</button>
+    </div>
+  {/if}
+{/if}
+
+<style>
+  .center { text-align: center; }
+  .bold { font-weight: 700; }
+  .ocre { color: var(--ocre); }
+  .small12 { font-size: 12px; }
+  .small14 { font-size: 14px; }
+  .nomargin { margin: 0; }
+  .spacer { flex: 1; }
+  .grow { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .big { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; box-shadow: 0 4px 0 rgba(0,0,0,.35); }
+  .big:disabled { background: var(--surface-2); color: var(--text-2); box-shadow: none; cursor: default; }
+
+  .session { display: flex; flex-direction: column; gap: 12px; min-height: calc(100dvh - 40px - env(safe-area-inset-top)); }
+  .top { display: flex; align-items: center; gap: 14px; }
+  .progress { flex: 1; height: 10px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
+  .progress div { height: 100%; background: var(--ocre); transition: width .3s ease; }
+  .count { font-size: 13px; font-weight: 600; color: var(--text-2); }
+  .icon { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; }
+  .meta { display: flex; justify-content: space-between; align-items: center; min-height: 28px; gap: 8px; }
+  .combo { font-size: 13px; font-weight: 700; color: var(--ocre); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; white-space: nowrap; }
+
+  .prompt { display: flex; flex-direction: column; gap: 12px; padding-top: 16px; }
+  .prompt.dim { opacity: .55; }
+  .big-prompt { font-family: var(--font-title); font-size: 24px; font-weight: 700; line-height: 1.3; overflow-wrap: anywhere; }
+  .big-prompt.fr { font-size: 20px; }
+  .sentence { font-family: var(--font-title); font-size: 23px; font-weight: 700; line-height: 1.45; margin: 0; }
+  .hole { display: inline-block; min-width: 2.4em; border-bottom: 3px solid var(--ocre); color: var(--ocre); padding: 0 4px; text-align: center; }
+  .listen { flex: none; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); display: grid; place-items: center; cursor: pointer; padding: 0; }
+
+  .tokens { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tok { min-height: 44px; padding: 0 12px; background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 10px; font-size: 17px; font-weight: 600; cursor: pointer; }
+  .tok.sel { background: var(--surface-2); border: 2px solid var(--ocre); }
+  .tok:disabled { cursor: default; }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+  .chip { min-width: 72px; min-height: 52px; padding: 0 16px; background: var(--surface); color: var(--text); border: 2px solid var(--line); border-radius: 10px; font-size: 18px; font-weight: 700; cursor: pointer; }
+  .chip.sel { background: var(--surface-2); border-color: var(--ocre); }
+  .choices { display: flex; flex-direction: column; gap: 10px; }
+  .choice { width: 100%; min-height: 56px; text-align: left; padding: 12px 16px; background: var(--surface); color: var(--text); border: 2px solid var(--line); border-radius: 10px; font-size: 16px; font-weight: 500; cursor: pointer; }
+  .choice.sel { background: var(--surface-2); border-color: var(--ocre); }
+
+  .line-answer { min-height: 64px; display: flex; flex-wrap: wrap; gap: 8px; align-content: flex-start; padding: 10px 0; border-bottom: 2px solid var(--line); }
+  .tiles { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tile { min-height: 44px; padding: 0 14px; border-radius: 10px; background: var(--surface); color: var(--text); border: 1px solid var(--line); border-bottom-width: 3px; font-size: 16px; font-weight: 600; cursor: pointer; }
+  .tile:disabled { opacity: .25; cursor: default; }
+  .tile.placed { background: var(--surface-2); border-color: var(--ocre); }
+
+  .field { display: flex; flex-direction: column; gap: 6px; }
+  .field input { min-height: 56px; padding: 0 14px; background: var(--surface); color: var(--text); border: 2px solid var(--line); border-radius: 10px; font-size: 18px; }
+  .field input:focus { border-color: var(--ocre); outline: none; }
+
+  .bottom { display: flex; flex-direction: column; gap: 10px; padding: 8px 0 calc(8px + env(safe-area-inset-bottom)); }
+  .letters { display: flex; gap: 8px; }
+  .letter { flex: 1; min-height: 48px; background: var(--surface-2); color: var(--text); border: 1px solid var(--line); border-radius: 10px; font-size: 20px; font-weight: 600; cursor: pointer; }
+
+  .feedback { display: flex; flex-direction: column; gap: 10px; background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--ocre); border-radius: 14px; padding: 14px 16px calc(14px + env(safe-area-inset-bottom)); }
+  .feedback.faux { border-top-color: var(--accent); }
+  .v-title { font-family: var(--font-title); font-size: 22px; font-weight: 700; color: var(--ocre); }
+  .feedback.faux .v-title { color: var(--accent); }
+  .feedback p { margin: 0; }
+  .explain { background: var(--surface-2); border-radius: 10px; padding: 10px 12px; line-height: 1.45; }
+  .explain a { font-weight: 600; color: var(--accent); }
+  .pair { display: flex; flex-direction: column; gap: 2px; }
+  .pair.expected { flex-direction: row; align-items: center; gap: 12px; }
+  .strike { text-decoration: line-through; text-decoration-color: var(--accent); }
+
+  .scrim { position: fixed; inset: 0; background: rgba(0,0,0,.55); z-index: 20; }
+  .sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 21; max-width: 560px; margin: 0 auto; background: var(--surface); border-top: 1px solid var(--line); border-radius: 18px 18px 0 0; padding: 10px 20px calc(28px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 14px; }
+  .sheet h1 { margin: 0; font-size: 24px; font-weight: 700; }
+  .sheet p { margin: 0; font-size: 15px; }
+  .handle { width: 44px; height: 5px; border-radius: 999px; background: var(--line); align-self: center; }
+
+  .end { display: flex; flex-direction: column; gap: 14px; min-height: calc(100dvh - 40px - env(safe-area-inset-top)); }
+  .end-head { display: flex; align-items: center; gap: 14px; padding-top: 8px; }
+  .end-title { display: flex; flex-direction: column; gap: 4px; }
+  .end-title h1 { margin: 0; font-size: 26px; font-weight: 700; }
+  .row-card { display: flex; justify-content: space-between; align-items: center; padding: 12px 14px; }
+</style>

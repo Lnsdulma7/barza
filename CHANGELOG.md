@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.7.0 — 2026-12-09
+
+Grammaire (phase 3), d'après les maquettes validées L0, G1 à G4 (Lot 6).
+
+- Onglet Apprendre (L0) : sélecteur Grammaire / Conjugaisons (le côté Conjugaisons arrive avec son propre lot), leçon conseillée, thèmes avec leur avancement. Leçon conseillée : d'abord celle qui a le plus d'erreurs récentes (30 jours), puis une leçon commencée, puis la suivante au niveau du test.
+- Thème (G1) : leçons avec leur état (nouvelle, en cours avec %, acquise). Boss du thème annoncé pour la phase 4.
+- Leçon (G2) : règle courte avec tableaux, exemples avec audio et mots touchables (traduction + « Ajouter aux révisions » si le mot est dans un pack), piège à éviter, note MD, puis « S'exercer ».
+- Exercices (G3) : phrase à trous (à choix ou à taper), choix, transformation à taper, mots dans l'ordre, repérage d'erreur. Correction avec explication et lien « Revoir la règle » ; un exercice raté revient une fois en fin de série. Une leçon est acquise à 80 % de réussite (dernière réponse de chaque exercice).
+- Mémo (G4) : les tableaux des leçons, par thème, avec lien vers la leçon.
+- Journal d'erreurs : les erreurs des exercices sont regroupées par leçon ; « S'entraîner dessus » relance ses exercices.
+- Pack « Grammaire · cas, pronoms et nombres » (8 leçons, 64 exercices, B1 à B2) : génitif-datif, al/a/ai/ale, datif, pronoms COD et COI, reprise du complément, combinaisons de pronoms, nombres/prix/heures. Relu par un agent relecteur indépendant (2 erreurs et 14 améliorations corrigées, consignées dans le pack). 1 élément MD à faire vérifier par un natif (« la » + nom à la place du datif).
+- Schéma du contenu : champs facultatifs `instruction` et `options` (exercices), `teaser` et `pitfall` (leçons). `check:content` contrôle aussi les exercices (un seul trou, bonne réponse présente une seule fois dans les options, mot fautif présent…).
+- Pas de changement de base locale ni de sauvegarde : les réponses vont dans la table des tentatives existante.
+- 84 nouveaux tests (questions de chaque exercice du pack, correction, session, état des leçons, leçon conseillée, journal, Markdown) : 192 au total.
+
 ## 0.6.0 — 2026-12-09
 
 Progression (fin de la phase 2), d'après les maquettes validées M0 à M3.

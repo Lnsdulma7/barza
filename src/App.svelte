@@ -16,6 +16,11 @@
   import Stats from './ui/screens/Stats.svelte'
   import Cecr from './ui/screens/Cecr.svelte'
   import Erreurs from './ui/screens/Erreurs.svelte'
+  import Apprendre from './ui/screens/Apprendre.svelte'
+  import GramTheme from './ui/screens/GramTheme.svelte'
+  import Lecon from './ui/screens/Lecon.svelte'
+  import GramSession from './ui/screens/GramSession.svelte'
+  import Memo from './ui/screens/Memo.svelte'
   import './db/startup'
   import Onboarding from './ui/onboarding/Onboarding.svelte'
   import { checkOnboarding, onboarding } from './ui/onboarding/state.svelte'
@@ -23,7 +28,11 @@
   checkOnboarding()
 
   // Pendant une session de révision, pas de barre d'onglets (maquette R1).
-  let inSession = $derived(onboarding.open || (route.tab === 'reviser' && (route.sub === 'session' || route.sub === 'quiz')))
+  let inSession = $derived(
+    onboarding.open ||
+      (route.tab === 'reviser' && (route.sub === 'session' || route.sub === 'quiz')) ||
+      (route.tab === 'apprendre' && route.sub.startsWith('grammaire/exercices/')),
+  )
 
   $effect(() => {
     document.documentElement.classList.toggle('no-tabbar', inSession)
@@ -56,8 +65,17 @@
       <Reviser />
     {/if}
   {:else if route.tab === 'apprendre'}
-    <Bientot titre="Apprendre" phase="phase 3"
-      contenu={['Leçons de grammaire et leurs exercices', 'Conjugaisons, boss des irréguliers']} />
+    {#if route.sub.startsWith('grammaire/theme/')}
+      <GramTheme themeId={decodeURIComponent(route.sub.slice(16))} />
+    {:else if route.sub.startsWith('grammaire/lecon/')}
+      <Lecon lessonId={decodeURIComponent(route.sub.slice(16))} />
+    {:else if route.sub.startsWith('grammaire/exercices/')}
+      {#key route.sub}<GramSession lessonId={decodeURIComponent(route.sub.slice(20))} />{/key}
+    {:else if route.sub === 'grammaire/memo'}
+      <Memo />
+    {:else}
+      <Apprendre side={route.sub.startsWith('conjugaisons') ? 'conjugaisons' : 'grammaire'} />
+    {/if}
   {:else if route.tab === 'lire'}
     <Bientot titre="Lire & parler" phase="phase 5"
       contenu={['Histoires et dialogues en Moldavie', 'Jeux de rôle', "Journal d'écriture", 'Fiches culture']} />

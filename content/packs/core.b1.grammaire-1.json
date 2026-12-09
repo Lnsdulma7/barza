@@ -1,0 +1,1942 @@
+{
+  "$schema": "../schema/pack-1.schema.json",
+  "formatVersion": 1,
+  "pack": {
+    "id": "core.b1.grammaire-1",
+    "version": "1.0.0",
+    "title": "Grammaire · cas, pronoms et nombres",
+    "level": "B1",
+    "tags": [
+      "gram:genitif-datif",
+      "gram:pronom-cod",
+      "gram:numeraux"
+    ],
+    "reviewedAt": "2026-12-09",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-09",
+        "note": "Premier lot : 8 leçons, 64 exercices. Relecture indépendante : tableau des combinaisons corrigé (mi le, ți le… sans trait d'union), « telefon » neutre, règles précisées (pe + reprise, ni-/vi-/li-, « de » après la centaine, féminin du génitif), variantes ajoutées (N-am văzut-o, ordres alternatifs), distracteurs ambigus remplacés, « a ști » remplacé par « a cunoaște »."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "lesson",
+      "id": "gram.cas.genitif-datif",
+      "level": "B1",
+      "tags": [
+        "gram:genitif-datif"
+      ],
+      "fr": "Le génitif-datif : les formes",
+      "title": "Le génitif-datif : les formes",
+      "teaser": "casa vecinului · cartea Mariei · jucăriile copiilor",
+      "body": "Le génitif (« de ») et le datif (« à ») ont **la même forme**. Elle se colle à la fin du nom, à la place de l'article défini.\n\n| | Nominatif | Génitif-datif |\n|---|---|---|\n| masc., neutre sg | vecinul, fratele | vecin**ului**, frate**lui** |\n| féminin sg | casa, mama | cas**ei**, mam**ei** |\n| pluriel | vecinii, casele | vecini**lor**, case**lor** |\n\n**Féminin singulier**, règle pratique pour la plupart des noms : on part du pluriel et on ajoute **-i** : *carte → cărți → cărț**ii***, *soră → surori → surori**i***, *fată → fete → fet**ei*** (le pluriel *fete* + i).\n\n**Prénoms et parenté** : *lui* devant un nom masculin (*lui Ion*, *lui tata*), *-ei* sur un prénom féminin en -a (*Mariei*, *Anei*).\n\nIndéfini : **unui** (m., n.), **unei** (f.), **unor** (pl.).",
+      "examples": [
+        {
+          "ro": "Mașina vecinului e în fața porții.",
+          "fr": "La voiture du voisin est devant le portail."
+        },
+        {
+          "ro": "Cartea Mariei e pe masă.",
+          "fr": "Le livre de Maria est sur la table."
+        },
+        {
+          "ro": "Am vorbit cu mama lui Ion.",
+          "fr": "J'ai parlé avec la mère d'Ion."
+        },
+        {
+          "ro": "Camera copiilor e sus.",
+          "fr": "La chambre des enfants est en haut."
+        }
+      ],
+      "pitfall": "Au féminin, ne pas ajouter -i au singulier : *casă → cas**ei***, et non *casăi*. Pars toujours du pluriel : *case* → *casei*.",
+      "exercises": [
+        "ex.cas.gendat-01",
+        "ex.cas.gendat-02",
+        "ex.cas.gendat-03",
+        "ex.cas.gendat-04",
+        "ex.cas.gendat-05",
+        "ex.cas.gendat-06",
+        "ex.cas.gendat-07",
+        "ex.cas.gendat-08"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.cas.gendat-01",
+      "level": "B1",
+      "tags": [
+        "gram:genitif-datif"
+      ],
+      "kind": "cloze",
+      "instruction": "Complète avec le génitif de « vecinul ».",
+      "prompt": "Mașina {{vecinului}} e nouă.",
+      "fr": "La voiture du voisin est neuve.",
+      "accept": {
+        "1": [
+          "vecinului"
+        ]
+      },
+      "explain": "Masculin singulier : vecinul → vecinului.",
+      "see": [
+        "gram.cas.genitif-datif"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.cas.gendat-02",
+      "level": "B1",
+      "tags": [
+        "gram:genitif-datif"
+      ],
+      "kind": "cloze",
+      "prompt": "Cartea {{fetei}} e pe masă.",
+      "options": [
+        "fetei",
+        "fatei",
+        "fetii",
+        "fata"
+      ],
+      "fr": "Le livre de la fille est sur la table.",
+      "accept": {
+        "1": [
+          "fetei"
+        ]
+      },
+      "explain": "Féminin : on part du pluriel « fete » et on ajoute -i : fetei.",
+      "see": [
+        "gram.cas.genitif-datif"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.cas.gendat-03",
+      "level": "B1",
+      "tags": [
+        "gram:genitif-datif"
+      ],
+      "kind": "cloze",
+      "prompt": "Jucăriile {{copiilor}} sunt peste tot.",
+      "options": [
+        "copiilor",
+        "copiilui",
+        "copiii",
+        "copiilor lor"
+      ],
+      "fr": "Les jouets des enfants sont partout.",
+      "accept": {
+        "1": [
+          "copiilor"
+        ]
+      },
+      "explain": "Pluriel : copiii → copiilor.",
+      "see": [
+        "gram.cas.genitif-datif"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.cas.gendat-04",
+      "level": "B1",
+      "tags": [
+        "gram:genitif-datif"
+      ],
+      "kind": "cloze",
+      "prompt": "Casa {{lui}} Ion e la marginea satului.",
+      "options": [
+        "lui",
+        "a",
+        "al",
+        "ui"
+      ],
+      "fr": "La maison d'Ion est au bout du village.",
+      "accept": {
+        "1": [
+          "lui"
+        ]
+      },
+      "explain": "Devant un prénom masculin, le génitif se marque par « lui ».",
+      "see": [
+        "gram.cas.genitif-datif"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.cas.gendat-05",
+      "level": "B1",
+      "tags": [
+        "gram:genitif-datif"
+      ],
+      "kind": "transform",
+      "instruction": "Relie les deux mots avec le génitif.",
+      "prompt": "prietena / Maria",
+      "fr": "l'amie de Maria",
+      "accept": {
+        "1": [
+          "prietena Mariei"
+        ]
+      },
+      "explain": "Prénom féminin en -a : Maria → Mariei.",
+      "see": [
+        "gram.cas.genitif-datif"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.cas.gendat-06",
+      "level": "B1",
+      "tags": [
+        "gram:genitif-datif"
+      ],
+      "kind": "transform",
+      "instruction": "Relie les deux mots avec le génitif.",
+      "prompt": "ușa / camera",
+      "fr": "la porte de la chambre",
+      "accept": {
+        "1": [
+          "ușa camerei"
+        ]
+      },
+      "explain": "camera → pluriel camere → camerei.",
+      "see": [
+        "gram.cas.genitif-datif"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.cas.gendat-07",
+      "level": "B1",
+      "tags": [
+        "gram:genitif-datif"
+      ],
+      "kind": "error-spot",
+      "instruction": "Touche le mot faux.",
+      "prompt": "Am găsit cheile surorei mele.",
+      "fr": "J'ai trouvé les clés de ma sœur.",
+      "accept": {
+        "faux": [
+          "surorei"
+        ],
+        "correct": [
+          "Am găsit cheile surorii mele."
+        ]
+      },
+      "explain": "soră → pluriel surori → génitif surorii (pluriel + i).",
+      "see": [
+        "gram.cas.genitif-datif"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.cas.gendat-08",
+      "level": "B1",
+      "tags": [
+        "gram:genitif-datif"
+      ],
+      "kind": "transform",
+      "instruction": "Relie les deux mots avec le génitif.",
+      "prompt": "cartea / un student",
+      "fr": "le livre d'un étudiant",
+      "accept": {
+        "1": [
+          "cartea unui student"
+        ]
+      },
+      "explain": "Indéfini masculin : un → unui.",
+      "see": [
+        "gram.cas.genitif-datif"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.cas.article-possessif",
+      "level": "B1",
+      "tags": [
+        "gram:article-possessif"
+      ],
+      "fr": "L'article possessif al, a, ai, ale",
+      "title": "L'article possessif al, a, ai, ale",
+      "teaser": "un prieten al lui Ion · Casa e a părinților.",
+      "body": "Quand le nom possédé **n'a pas l'article défini collé juste avant** le génitif, on ajoute **al, a, ai, ale**. Il s'accorde avec **l'objet possédé**, jamais avec le possesseur.\n\n| Objet possédé | Singulier | Pluriel |\n|---|---|---|\n| masculin | **al** | **ai** |\n| neutre | **al** | **ale** |\n| féminin | **a** | **ale** |\n\nOn l'emploie :\n- après un article indéfini : *un prieten **al** lui Ion*, *o colegă **a** mamei* ;\n- après un verbe : *Casa e **a** părinților mei.* ;\n- quand un mot sépare le nom du génitif : *casa nouă **a** vecinului*.\n\nC'est aussi la base des possessifs : *al meu, a mea, ai mei, ale mele*.",
+      "examples": [
+        {
+          "ro": "Un prieten al lui Ion vine diseară.",
+          "fr": "Un ami d'Ion vient ce soir."
+        },
+        {
+          "ro": "O vecină a bunicii ne-a adus plăcinte.",
+          "fr": "Une voisine de grand-mère nous a apporté des feuilletés."
+        },
+        {
+          "ro": "Casa asta e a părinților mei.",
+          "fr": "Cette maison est à mes parents."
+        },
+        {
+          "ro": "Mașina nouă a fratelui meu e roșie.",
+          "fr": "La nouvelle voiture de mon frère est rouge."
+        }
+      ],
+      "pitfall": "Pas d'article possessif quand l'article défini est collé : *casa vecinului*, mais *o casă **a** vecinului*.",
+      "exercises": [
+        "ex.cas.possessif-01",
+        "ex.cas.possessif-02",
+        "ex.cas.possessif-03",
+        "ex.cas.possessif-04",
+        "ex.cas.possessif-05",
+        "ex.cas.possessif-06",
+        "ex.cas.possessif-07",
+        "ex.cas.possessif-08"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.cas.possessif-01",
+      "level": "B1",
+      "tags": [
+        "gram:article-possessif"
+      ],
+      "kind": "cloze",
+      "prompt": "O prietenă {{a}} Mariei vine diseară la noi.",
+      "options": [
+        "al",
+        "a",
+        "ai",
+        "ale"
+      ],
+      "fr": "Une amie de Maria vient chez nous ce soir.",
+      "accept": {
+        "1": [
+          "a"
+        ]
+      },
+      "explain": "prietenă est féminin singulier : a.",
+      "see": [
+        "gram.cas.article-possessif"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.cas.possessif-02",
+      "level": "B1",
+      "tags": [
+        "gram:article-possessif"
+      ],
+      "kind": "cloze",
+      "prompt": "Un coleg {{al}} fratelui meu lucrează la Chișinău.",
+      "options": [
+        "al",
+        "a",
+        "ai",
+        "ale"
+      ],
+      "fr": "Un collègue de mon frère travaille à Chișinău.",
+      "accept": {
+        "1": [
+          "al"
+        ]
+      },
+      "explain": "coleg est masculin singulier : al.",
+      "see": [
+        "gram.cas.article-possessif"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.cas.possessif-03",
+      "level": "B1",
+      "tags": [
+        "gram:article-possessif"
+      ],
+      "kind": "cloze",
+      "prompt": "Niște prieteni {{ai}} lui Ion ne-au ajutat.",
+      "options": [
+        "al",
+        "a",
+        "ai",
+        "ale"
+      ],
+      "fr": "Des amis d'Ion nous ont aidés.",
+      "accept": {
+        "1": [
+          "ai"
+        ]
+      },
+      "explain": "prieteni est masculin pluriel : ai.",
+      "see": [
+        "gram.cas.article-possessif"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.cas.possessif-04",
+      "level": "B1",
+      "tags": [
+        "gram:article-possessif"
+      ],
+      "kind": "cloze",
+      "prompt": "Cheile astea sunt {{ale}} vecinei.",
+      "options": [
+        "al",
+        "a",
+        "ai",
+        "ale"
+      ],
+      "fr": "Ces clés sont à la voisine.",
+      "accept": {
+        "1": [
+          "ale"
+        ]
+      },
+      "explain": "chei est féminin pluriel : ale.",
+      "see": [
+        "gram.cas.article-possessif"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.cas.possessif-05",
+      "level": "B1",
+      "tags": [
+        "gram:article-possessif"
+      ],
+      "kind": "error-spot",
+      "instruction": "Touche le mot faux.",
+      "prompt": "Niște colegi ale fratelui meu lucrează la Chișinău.",
+      "fr": "Des collègues de mon frère travaillent à Chișinău.",
+      "accept": {
+        "faux": [
+          "ale"
+        ],
+        "correct": [
+          "Niște colegi ai fratelui meu lucrează la Chișinău."
+        ]
+      },
+      "explain": "colegi est masculin pluriel : l'article possessif suit l'objet possédé, donc ai.",
+      "see": [
+        "gram.cas.article-possessif"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.cas.possessif-06",
+      "level": "B1",
+      "tags": [
+        "gram:article-possessif"
+      ],
+      "kind": "transform",
+      "instruction": "Mets « o » devant le nom.",
+      "prompt": "mașina vecinului",
+      "fr": "une voiture du voisin",
+      "accept": {
+        "1": [
+          "o mașină a vecinului"
+        ]
+      },
+      "explain": "Avec l'indéfini « o », l'article défini disparaît : il faut « a ».",
+      "see": [
+        "gram.cas.article-possessif"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.cas.possessif-07",
+      "level": "B1",
+      "tags": [
+        "gram:article-possessif"
+      ],
+      "kind": "error-spot",
+      "instruction": "Touche le mot faux.",
+      "prompt": "Scaunele noi al bunicului sunt în curte.",
+      "fr": "Les nouvelles chaises de grand-père sont dans la cour.",
+      "accept": {
+        "faux": [
+          "al"
+        ],
+        "correct": [
+          "Scaunele noi ale bunicului sunt în curte."
+        ]
+      },
+      "explain": "scaune est un neutre pluriel : ale.",
+      "see": [
+        "gram.cas.article-possessif"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.cas.possessif-08",
+      "level": "B1",
+      "tags": [
+        "gram:article-possessif"
+      ],
+      "kind": "order",
+      "instruction": "Remets les mots dans l'ordre.",
+      "prompt": "Grădina asta e a bunicilor mei.",
+      "fr": "Ce jardin est à mes grands-parents.",
+      "accept": {
+        "1": [
+          "Grădina asta e a bunicilor mei."
+        ]
+      },
+      "explain": "Après le verbe « a fi », le possesseur est introduit par l'article possessif : e a bunicilor.",
+      "see": [
+        "gram.cas.article-possessif"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.cas.datif-personnes",
+      "level": "B1+",
+      "tags": [
+        "gram:datif"
+      ],
+      "fr": "Le datif : donner, dire, plaire",
+      "title": "Le datif : donner, dire, plaire",
+      "teaser": "Îi dau mamei un cadou. · Copiilor le place.",
+      "body": "Le datif répond à **« à qui ? »**. Il a la même forme que le génitif : *mamei, fratelui, copiilor, lui Ion*.\n\nOn le trouve avec les verbes de don et de parole : **a da, a spune, a trimite, a arăta, a explica**…\n\nEt surtout avec les verbes où la personne est « à qui ça arrive » :\n- *a plăcea* : ***Mamei** îi place ceaiul.* (le thé plaît à maman)\n- *a trebui* : *Ce **îți** trebuie ?*\n- *a fi* + état : ***Copiilor** le e foame.*, *Mi-e dor de tine.*\n\nLe nom au datif est presque toujours **repris par un pronom** (*îi, le*) : *Îi dau **mamei** un cadou.* On verra ce point en détail dans la leçon sur la reprise.",
+      "examples": [
+        {
+          "ro": "Îi dau mamei un cadou.",
+          "fr": "Je donne un cadeau à maman."
+        },
+        {
+          "ro": "Le-am spus copiilor o poveste.",
+          "fr": "J'ai raconté une histoire aux enfants."
+        },
+        {
+          "ro": "Bunicului îi place să lucreze în grădină.",
+          "fr": "Grand-père aime travailler au jardin."
+        },
+        {
+          "ro": "Copiilor le e frig.",
+          "fr": "Les enfants ont froid."
+        }
+      ],
+      "pitfall": "Avec *a plăcea*, ce qui plaît est le sujet : *Îmi plac **merele**.* (pluriel), mais *Îmi place **mărul**.*",
+      "exercises": [
+        "ex.cas.datif-01",
+        "ex.cas.datif-02",
+        "ex.cas.datif-03",
+        "ex.cas.datif-04",
+        "ex.cas.datif-05",
+        "ex.cas.datif-06",
+        "ex.cas.datif-07",
+        "ex.cas.datif-08"
+      ],
+      "md": {
+        "note": "En Moldavie (et dans le roumain parlé populaire), on entend souvent « la » + nom à la place du datif : « i-am dat la mama », « le-am spus la copii ». À comprendre, mais à éviter quand on veut parler un roumain standard."
+      },
+      "review": {
+        "status": "natif-requis",
+        "note": "Vérifier la note MD sur « la » + nom à la place du datif."
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.cas.datif-01",
+      "level": "B1+",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "prompt": "Îi dau {{mamei}} florile.",
+      "options": [
+        "mamei",
+        "mama",
+        "mamii",
+        "la mama"
+      ],
+      "fr": "Je donne les fleurs à maman.",
+      "accept": {
+        "1": [
+          "mamei"
+        ]
+      },
+      "explain": "À qui ? À maman : datif mamei.",
+      "see": [
+        "gram.cas.datif-personnes"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.cas.datif-02",
+      "level": "B1+",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "instruction": "Mets « părinții » au datif.",
+      "prompt": "Le-am trimis {{părinților}} o scrisoare.",
+      "fr": "J'ai envoyé une lettre à mes parents.",
+      "accept": {
+        "1": [
+          "părinților"
+        ]
+      },
+      "explain": "Pluriel : părinții → părinților.",
+      "see": [
+        "gram.cas.datif-personnes"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.cas.datif-03",
+      "level": "B1+",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "prompt": "{{Bunicii}} îi place cafeaua cu lapte.",
+      "options": [
+        "Bunicii",
+        "Bunica",
+        "Bunicei",
+        "Lui bunica"
+      ],
+      "fr": "Grand-mère aime le café au lait.",
+      "accept": {
+        "1": [
+          "Bunicii"
+        ]
+      },
+      "explain": "bunica → pluriel bunici → datif bunicii.",
+      "see": [
+        "gram.cas.datif-personnes"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.cas.datif-04",
+      "level": "B1+",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "prompt": "Îmi {{plac}} plăcintele cu brânză.",
+      "options": [
+        "plac",
+        "place",
+        "plăcea",
+        "plăcem"
+      ],
+      "fr": "J'aime les feuilletés au fromage (plăcinte).",
+      "accept": {
+        "1": [
+          "plac"
+        ]
+      },
+      "explain": "Le sujet est « plăcintele » (pluriel) : îmi plac.",
+      "see": [
+        "gram.cas.datif-personnes"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.cas.datif-05",
+      "level": "B1+",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "choice",
+      "instruction": "Quelle phrase est en roumain standard ?",
+      "prompt": "Les enfants ont faim.",
+      "options": [
+        "Copiilor le e foame.",
+        "La copii e foame.",
+        "Copiii le e foame.",
+        "Copiii au foame."
+      ],
+      "fr": "Les enfants ont faim.",
+      "accept": {
+        "1": [
+          "Copiilor le e foame."
+        ]
+      },
+      "explain": "La personne qui a faim est au datif, reprise par « le ». « La copii e foame » n'est pas du roumain standard.",
+      "see": [
+        "gram.cas.datif-personnes"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.cas.datif-06",
+      "level": "B1+",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "transform",
+      "instruction": "Fais une phrase avec « a plăcea ».",
+      "prompt": "Ion – a plăcea – muzica",
+      "fr": "Ion aime la musique.",
+      "accept": {
+        "1": [
+          "Lui Ion îi place muzica.",
+          "Lui Ion îi place muzica",
+          "Îi place lui Ion muzica.",
+          "Muzica îi place lui Ion.",
+          "Îi place muzica lui Ion."
+        ]
+      },
+      "explain": "Le datif de Ion est « lui Ion », repris par « îi ».",
+      "see": [
+        "gram.cas.datif-personnes"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.cas.datif-07",
+      "level": "B1+",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "order",
+      "instruction": "Remets les mots dans l'ordre.",
+      "prompt": "Ce le-ai spus vecinilor?",
+      "fr": "Qu'est-ce que tu as dit aux voisins ?",
+      "accept": {
+        "1": [
+          "Ce le-ai spus vecinilor?",
+          "Vecinilor ce le-ai spus?"
+        ]
+      },
+      "explain": "« le » reprend « vecinilor » (datif pluriel).",
+      "see": [
+        "gram.cas.datif-personnes"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.cas.datif-08",
+      "level": "B1+",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "prompt": "Mi-e {{dor}} de casă.",
+      "options": [
+        "dor",
+        "foame",
+        "sete",
+        "rău"
+      ],
+      "fr": "Ma maison me manque.",
+      "accept": {
+        "1": [
+          "dor"
+        ]
+      },
+      "explain": "« Mi-e dor de… » : quelqu'un ou quelque chose me manque.",
+      "see": [
+        "gram.cas.datif-personnes"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pronoms.cod",
+      "level": "B1",
+      "tags": [
+        "gram:pronom-cod"
+      ],
+      "fr": "Les pronoms compléments directs",
+      "title": "Les pronoms compléments directs",
+      "teaser": "Te aștept. · L-am văzut. · Am văzut-o.",
+      "body": "Les pronoms COD courts se placent **avant le verbe** :\n\n| | sg | pl |\n|---|---|---|\n| 1re | **mă** | **ne** |\n| 2e | **te** | **vă** |\n| 3e m. | **îl** | **îi** |\n| 3e f. | **o** | **le** |\n\nAu **passé composé**, ils se raccourcissent et se collent à l'auxiliaire : *m-a văzut, te-a văzut, l-a văzut, ne-a văzut, v-a văzut, i-a văzut, le-a văzut*.\n\nException : **o** passe **après** le participe : *am văzut-**o***, *a sunat-**o***.\n\nÀ la négation, *nu* se colle aussi : ***Nu-l** cunosc.*, ***Nu-i** văd.*",
+      "examples": [
+        {
+          "ro": "Te aștept la gară.",
+          "fr": "Je t'attends à la gare."
+        },
+        {
+          "ro": "Îl cunosc de mult.",
+          "fr": "Je le connais depuis longtemps."
+        },
+        {
+          "ro": "Am sunat-o ieri pe mama.",
+          "fr": "J'ai appelé maman hier."
+        },
+        {
+          "ro": "Ne-a invitat la nuntă.",
+          "fr": "Il nous a invités au mariage."
+        }
+      ],
+      "pitfall": "*o* ne se met jamais devant l'auxiliaire : *am văzut-o*, et non *o am văzut*.",
+      "exercises": [
+        "ex.pronoms.cod-01",
+        "ex.pronoms.cod-02",
+        "ex.pronoms.cod-03",
+        "ex.pronoms.cod-04",
+        "ex.pronoms.cod-05",
+        "ex.pronoms.cod-06",
+        "ex.pronoms.cod-07",
+        "ex.pronoms.cod-08"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.cod-01",
+      "level": "B1",
+      "tags": [
+        "gram:pronom-cod"
+      ],
+      "kind": "cloze",
+      "prompt": "Pe Ana {{o}} văd mâine.",
+      "options": [
+        "o",
+        "îl",
+        "le",
+        "îi"
+      ],
+      "fr": "Ana, je la vois demain.",
+      "accept": {
+        "1": [
+          "o"
+        ]
+      },
+      "explain": "Ana est féminin singulier : o.",
+      "see": [
+        "gram.pronoms.cod"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.cod-02",
+      "level": "B1",
+      "tags": [
+        "gram:pronom-cod"
+      ],
+      "kind": "cloze",
+      "prompt": "Pe frații mei {{îi}} văd rar.",
+      "options": [
+        "îi",
+        "le",
+        "îl",
+        "o"
+      ],
+      "fr": "Mes frères, je les vois rarement.",
+      "accept": {
+        "1": [
+          "îi"
+        ]
+      },
+      "explain": "frați est masculin pluriel : îi.",
+      "see": [
+        "gram.pronoms.cod"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.cod-03",
+      "level": "B1",
+      "tags": [
+        "gram:pronom-cod"
+      ],
+      "kind": "cloze",
+      "prompt": "Mă suni diseară? – Da, {{te}} sun.",
+      "options": [
+        "te",
+        "mă",
+        "îți",
+        "ți"
+      ],
+      "fr": "Tu m'appelles ce soir ? – Oui, je t'appelle.",
+      "accept": {
+        "1": [
+          "te"
+        ]
+      },
+      "explain": "Je t'appelle : te sun.",
+      "see": [
+        "gram.pronoms.cod"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.cod-04",
+      "level": "B1",
+      "tags": [
+        "gram:pronom-cod"
+      ],
+      "kind": "transform",
+      "instruction": "Remplace le complément par un pronom.",
+      "prompt": "Am văzut filmul.",
+      "fr": "J'ai vu le film. → Je l'ai vu.",
+      "accept": {
+        "1": [
+          "L-am văzut.",
+          "L-am văzut"
+        ]
+      },
+      "explain": "filmul est neutre : au singulier il se reprend comme un masculin, îl devient l- devant am.",
+      "see": [
+        "gram.pronoms.cod"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.cod-05",
+      "level": "B1",
+      "tags": [
+        "gram:pronom-cod"
+      ],
+      "kind": "transform",
+      "instruction": "Garde seulement le pronom.",
+      "prompt": "Am sunat-o pe bunica.",
+      "fr": "J'ai appelé grand-mère. → Je l'ai appelée.",
+      "accept": {
+        "1": [
+          "Am sunat-o.",
+          "Am sunat-o"
+        ]
+      },
+      "explain": "Au passé composé, o se place après le participe : am sunat-o.",
+      "see": [
+        "gram.pronoms.cod"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.cod-06",
+      "level": "B1",
+      "tags": [
+        "gram:pronom-cod"
+      ],
+      "kind": "error-spot",
+      "instruction": "Touche le mot mal placé.",
+      "prompt": "Nu o am văzut azi.",
+      "fr": "Je ne l'ai pas vue aujourd'hui.",
+      "accept": {
+        "faux": [
+          "o"
+        ],
+        "correct": [
+          "Nu am văzut-o azi.",
+          "N-am văzut-o azi."
+        ]
+      },
+      "explain": "o se met après le participe : Nu am văzut-o (ou n-am văzut-o).",
+      "see": [
+        "gram.pronoms.cod"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.cod-07",
+      "level": "B1",
+      "tags": [
+        "gram:pronom-cod"
+      ],
+      "kind": "cloze",
+      "prompt": "Pe colegele tale {{le}} cunosc.",
+      "options": [
+        "le",
+        "îi",
+        "o",
+        "îl"
+      ],
+      "fr": "Tes collègues (f.), je les connais.",
+      "accept": {
+        "1": [
+          "le"
+        ]
+      },
+      "explain": "colege est féminin pluriel : le.",
+      "see": [
+        "gram.pronoms.cod"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.cod-08",
+      "level": "B1",
+      "tags": [
+        "gram:pronom-cod"
+      ],
+      "kind": "order",
+      "instruction": "Remets les mots dans l'ordre.",
+      "prompt": "Nu-l cunosc pe vecinul nou.",
+      "fr": "Je ne connais pas le nouveau voisin.",
+      "accept": {
+        "1": [
+          "Nu-l cunosc pe vecinul nou.",
+          "Pe vecinul nou nu-l cunosc."
+        ]
+      },
+      "explain": "nu + îl → nu-l, avant le verbe.",
+      "see": [
+        "gram.pronoms.cod"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pronoms.coi",
+      "level": "B1",
+      "tags": [
+        "gram:pronom-coi"
+      ],
+      "fr": "Les pronoms compléments indirects",
+      "title": "Les pronoms compléments indirects",
+      "teaser": "Îmi spui? · Ți-am dat. · Le place.",
+      "body": "Les pronoms datifs (« à moi, à toi… ») se placent aussi **avant le verbe** :\n\n| | sg | pl |\n|---|---|---|\n| 1re | **îmi** (mi-) | **ne** (ni-) |\n| 2e | **îți** (ți-) | **vă** (vi-) |\n| 3e | **îi** (i-) | **le** (li-) |\n\nAu **passé composé** : *mi-a dat, ți-a spus, i-am scris, ne-a adus, v-am trimis, le-a explicat*.\n\nLes formes *ni-, vi-, li-* n'apparaissent que devant un second pronom (*ni-l, vi-o, li-l*). Devant l'auxiliaire, on dit *ne-a, v-am, le-a*.\n\nCe sont les pronoms de *a plăcea*, *a trebui*, *a părea* : ***Îmi** place.* ***Îți** trebuie ceva?* ***Mi**-e frig.*\n\nAttention, *îi* sert à deux choses : COD masculin pluriel (*îi văd* : je les vois) et COI singulier (*îi dau* : je lui donne).",
+      "examples": [
+        {
+          "ro": "Îmi dai sarea, te rog?",
+          "fr": "Tu me passes le sel, s'il te plaît ?"
+        },
+        {
+          "ro": "Ți-am trimis poza.",
+          "fr": "Je t'ai envoyé la photo."
+        },
+        {
+          "ro": "I-am spus adevărul.",
+          "fr": "Je lui ai dit la vérité."
+        },
+        {
+          "ro": "Ne-a adus vin de casă.",
+          "fr": "Il nous a apporté du vin maison."
+        }
+      ],
+      "pitfall": "Ne confonds pas *îți* (à toi) et *te* (toi, COD) : ***Îți** dau* (je te donne) mais ***Te** văd* (je te vois).",
+      "exercises": [
+        "ex.pronoms.coi-01",
+        "ex.pronoms.coi-02",
+        "ex.pronoms.coi-03",
+        "ex.pronoms.coi-04",
+        "ex.pronoms.coi-05",
+        "ex.pronoms.coi-06",
+        "ex.pronoms.coi-07",
+        "ex.pronoms.coi-08"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.coi-01",
+      "level": "B1",
+      "tags": [
+        "gram:pronom-coi"
+      ],
+      "kind": "cloze",
+      "prompt": "{{Îți}} place Chișinăul?",
+      "options": [
+        "Îți",
+        "Te",
+        "Îmi",
+        "Ți"
+      ],
+      "fr": "Tu aimes Chișinău ?",
+      "accept": {
+        "1": [
+          "Îți"
+        ]
+      },
+      "explain": "a plăcea : à toi → îți.",
+      "see": [
+        "gram.pronoms.coi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.coi-02",
+      "level": "B1",
+      "tags": [
+        "gram:pronom-coi"
+      ],
+      "kind": "cloze",
+      "prompt": "{{Mi}}-a dat numărul lui.",
+      "options": [
+        "Mi",
+        "M",
+        "Îmi",
+        "Mă"
+      ],
+      "fr": "Il m'a donné son numéro.",
+      "accept": {
+        "1": [
+          "Mi"
+        ]
+      },
+      "explain": "Au passé composé, îmi devient mi- : mi-a dat.",
+      "see": [
+        "gram.pronoms.coi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.coi-03",
+      "level": "B1",
+      "tags": [
+        "gram:pronom-coi"
+      ],
+      "kind": "cloze",
+      "prompt": "Ce {{le}} cumperi copiilor?",
+      "options": [
+        "le",
+        "îi",
+        "li",
+        "lor"
+      ],
+      "fr": "Qu'est-ce que tu achètes aux enfants ?",
+      "accept": {
+        "1": [
+          "le"
+        ]
+      },
+      "explain": "À eux (pluriel) : le.",
+      "see": [
+        "gram.pronoms.coi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.coi-04",
+      "level": "B1",
+      "tags": [
+        "gram:pronom-coi"
+      ],
+      "kind": "error-spot",
+      "instruction": "Touche le mot faux.",
+      "prompt": "Te dau cheia mâine.",
+      "fr": "Je te donne la clé demain.",
+      "accept": {
+        "faux": [
+          "Te"
+        ],
+        "correct": [
+          "Îți dau cheia mâine."
+        ]
+      },
+      "explain": "Donner à quelqu'un : datif. Îți dau cheia.",
+      "see": [
+        "gram.pronoms.coi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.coi-05",
+      "level": "B1",
+      "tags": [
+        "gram:pronom-coi"
+      ],
+      "kind": "transform",
+      "instruction": "Remplace le complément par un pronom.",
+      "prompt": "Am scris profesorului.",
+      "fr": "J'ai écrit au professeur. → Je lui ai écrit.",
+      "accept": {
+        "1": [
+          "I-am scris.",
+          "I-am scris"
+        ]
+      },
+      "explain": "Au passé composé, îi devient i- : i-am scris.",
+      "see": [
+        "gram.pronoms.coi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.coi-06",
+      "level": "B1",
+      "tags": [
+        "gram:pronom-coi"
+      ],
+      "kind": "cloze",
+      "prompt": "Ne {{trebuie}} o mașină mai mare.",
+      "options": [
+        "trebuie",
+        "trebuim",
+        "trebuiți",
+        "trebui"
+      ],
+      "fr": "Il nous faut une voiture plus grande.",
+      "accept": {
+        "1": [
+          "trebuie"
+        ]
+      },
+      "explain": "a trebui s'emploie avec un datif : ne trebuie.",
+      "see": [
+        "gram.pronoms.coi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.coi-07",
+      "level": "B1",
+      "tags": [
+        "gram:pronom-coi"
+      ],
+      "kind": "order",
+      "instruction": "Remets les mots dans l'ordre.",
+      "prompt": "Vă aduc ceva de băut?",
+      "fr": "Je vous apporte quelque chose à boire ?",
+      "accept": {
+        "1": [
+          "Vă aduc ceva de băut?"
+        ]
+      },
+      "explain": "vă (à vous) se place avant le verbe.",
+      "see": [
+        "gram.pronoms.coi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.coi-08",
+      "level": "B1",
+      "tags": [
+        "gram:pronom-coi"
+      ],
+      "kind": "cloze",
+      "prompt": "Nu {{mi}}-e foame acum.",
+      "options": [
+        "mi",
+        "mă",
+        "îmi",
+        "mie"
+      ],
+      "fr": "Je n'ai pas faim maintenant.",
+      "accept": {
+        "1": [
+          "mi"
+        ]
+      },
+      "explain": "a fi + état : mi-e foame (litt. « à moi est faim »).",
+      "see": [
+        "gram.pronoms.coi"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pronoms.reprise",
+      "level": "B1+",
+      "tags": [
+        "gram:reprise-complement"
+      ],
+      "fr": "La reprise du complément : îl văd pe Ion",
+      "title": "La reprise du complément : îl văd pe Ion",
+      "teaser": "Îl văd pe Ion. · Îi dau lui Ion.",
+      "body": "En roumain, un complément **déjà connu** est annoncé (ou repris) par un pronom, en plus du nom. Ce n'est pas une faute : c'est obligatoire.\n\n**COD de personne avec *pe*** : le pronom est obligatoire.\n- ***Îl** văd **pe Ion**.* ***O** aștept **pe mama**.*\n- ***Pe colegii mei** **îi** cunosc bine.*\n\n**COD de chose placé en tête** : on le reprend aussi.\n- ***Cartea** **am citit-o** deja.*\n\n**COI au datif** : la reprise est la norme à l'oral.\n- ***Îi** dau **lui Ion** cheile.* ***Le**-am spus **copiilor**.*\n\n*pe* s'emploie devant un COD de **personne** (ou animal familier) défini : ***Îl** văd **pe** Ion*, mais *Văd **o** casă*.",
+      "examples": [
+        {
+          "ro": "Îl aștept pe Andrei la gară.",
+          "fr": "J'attends Andrei à la gare."
+        },
+        {
+          "ro": "Pe vecina noastră o cunoaște tot satul.",
+          "fr": "Tout le village connaît notre voisine."
+        },
+        {
+          "ro": "I-am dat mamei banii.",
+          "fr": "J'ai donné l'argent à maman."
+        },
+        {
+          "ro": "Cartea asta am citit-o de două ori.",
+          "fr": "Ce livre, je l'ai lu deux fois."
+        }
+      ],
+      "pitfall": "Sans pronom, *Văd pe Ion* sonne faux. Avec *pe* + personne, pense toujours au pronom : ***Îl** văd pe Ion.*",
+      "exercises": [
+        "ex.pronoms.reprise-01",
+        "ex.pronoms.reprise-02",
+        "ex.pronoms.reprise-03",
+        "ex.pronoms.reprise-04",
+        "ex.pronoms.reprise-05",
+        "ex.pronoms.reprise-06",
+        "ex.pronoms.reprise-07",
+        "ex.pronoms.reprise-08"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.reprise-01",
+      "level": "B1+",
+      "tags": [
+        "gram:reprise-complement"
+      ],
+      "kind": "cloze",
+      "prompt": "{{Îl}} văd pe Ion la piață.",
+      "options": [
+        "Îl",
+        "Îi",
+        "O",
+        "Pe"
+      ],
+      "fr": "Je vois Ion au marché.",
+      "accept": {
+        "1": [
+          "Îl"
+        ]
+      },
+      "explain": "Le complément introduit par « pe » est repris par un pronom : îl.",
+      "see": [
+        "gram.pronoms.reprise"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.reprise-02",
+      "level": "B1+",
+      "tags": [
+        "gram:reprise-complement"
+      ],
+      "kind": "cloze",
+      "prompt": "{{O}} aștept pe Maria de o oră.",
+      "options": [
+        "O",
+        "Îl",
+        "Îi",
+        "Le"
+      ],
+      "fr": "J'attends Maria depuis une heure.",
+      "accept": {
+        "1": [
+          "O"
+        ]
+      },
+      "explain": "Maria est féminin : o.",
+      "see": [
+        "gram.pronoms.reprise"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.reprise-03",
+      "level": "B1+",
+      "tags": [
+        "gram:reprise-complement"
+      ],
+      "kind": "error-spot",
+      "instruction": "Touche l'endroit où il manque un mot.",
+      "prompt": "Văd pe bunicul în grădină.",
+      "fr": "Je vois grand-père dans le jardin.",
+      "accept": {
+        "faux": [
+          "Văd"
+        ],
+        "correct": [
+          "Îl văd pe bunicul în grădină."
+        ]
+      },
+      "explain": "Avec pe + personne, le pronom est obligatoire : Îl văd pe bunicul.",
+      "see": [
+        "gram.pronoms.reprise"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.reprise-04",
+      "level": "B1+",
+      "tags": [
+        "gram:reprise-complement"
+      ],
+      "kind": "cloze",
+      "prompt": "Pe prietenele tale {{le}} cunosc de la școală.",
+      "options": [
+        "le",
+        "îi",
+        "o",
+        "îl"
+      ],
+      "fr": "Tes amies, je les connais depuis l'école.",
+      "accept": {
+        "1": [
+          "le"
+        ]
+      },
+      "explain": "prietene est féminin pluriel : le.",
+      "see": [
+        "gram.pronoms.reprise"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.reprise-05",
+      "level": "B1+",
+      "tags": [
+        "gram:reprise-complement"
+      ],
+      "kind": "cloze",
+      "prompt": "{{I}}-am dat lui Ion cheile.",
+      "options": [
+        "I",
+        "L",
+        "Îi",
+        "Le"
+      ],
+      "fr": "J'ai donné les clés à Ion.",
+      "accept": {
+        "1": [
+          "I"
+        ]
+      },
+      "explain": "« lui Ion » (datif) est repris par îi, qui devient i- au passé composé.",
+      "see": [
+        "gram.pronoms.reprise"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.reprise-06",
+      "level": "B1+",
+      "tags": [
+        "gram:reprise-complement"
+      ],
+      "kind": "cloze",
+      "prompt": "Văd {{o}} casă mare la capătul străzii.",
+      "options": [
+        "o",
+        "pe",
+        "pe o",
+        "o pe"
+      ],
+      "fr": "Je vois une grande maison au bout de la rue.",
+      "accept": {
+        "1": [
+          "o"
+        ]
+      },
+      "explain": "Une chose indéfinie : ni « pe », ni pronom de reprise. Ici « o » est l'article indéfini.",
+      "see": [
+        "gram.pronoms.reprise"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.reprise-07",
+      "level": "B1+",
+      "tags": [
+        "gram:reprise-complement"
+      ],
+      "kind": "order",
+      "instruction": "Remets les mots dans l'ordre.",
+      "prompt": "Pe vecinii noștri îi cunoaște tot satul.",
+      "fr": "Tout le village connaît nos voisins.",
+      "accept": {
+        "1": [
+          "Pe vecinii noștri îi cunoaște tot satul.",
+          "Tot satul îi știe pe vecinii noștri."
+        ]
+      },
+      "explain": "Complément en tête avec pe, repris par îi.",
+      "see": [
+        "gram.pronoms.reprise"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.reprise-08",
+      "level": "B1+",
+      "tags": [
+        "gram:reprise-complement"
+      ],
+      "kind": "transform",
+      "instruction": "Commence la phrase par « Cartea ».",
+      "prompt": "Am citit cartea.",
+      "fr": "J'ai lu le livre. → Le livre, je l'ai lu.",
+      "accept": {
+        "1": [
+          "Cartea am citit-o.",
+          "Cartea am citit-o"
+        ]
+      },
+      "explain": "Un COD placé en tête est repris par un pronom : cartea am citit-o.",
+      "see": [
+        "gram.pronoms.reprise"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pronoms.combinaisons",
+      "level": "B2",
+      "tags": [
+        "gram:combinaison-clitiques"
+      ],
+      "fr": "Deux pronoms ensemble : mi-l, ți-o, i-am dat-o",
+      "title": "Deux pronoms ensemble : mi-l, ți-o, i-am dat-o",
+      "teaser": "Mi-l dai? · Ți-o aduc mâine. · I-am dat-o.",
+      "body": "Quand il y a un pronom datif (à qui) et un pronom COD (quoi), le **datif vient en premier** et prend une forme courte avec trait d'union :\n\n| | + îl | + o | + îi | + le |\n|---|---|---|---|---|\n| à moi | **mi-l** | **mi-o** | **mi-i** | **mi le** |\n| à toi | **ți-l** | **ți-o** | **ți-i** | **ți le** |\n| à lui, elle | **i-l** | **i-o** | **i-i** | **i le** |\n| à nous | **ni-l** | **ni-o** | **ni-i** | **ni le** |\n| à vous | **vi-l** | **vi-o** | **vi-i** | **vi le** |\n| à eux | **li-l** | **li-o** | **li-i** | **li le** |\n\nAvec *le*, pas de trait d'union : *le* garde sa propre syllabe (*Ți le aduc.*).\n\nAu **passé composé** :\n- avec *l, i, le* : *mi **l**-a dat, ți **le**-am trimis, i **i**-am arătat* ;\n- avec *o*, qui passe après le participe : *mi-a dat-**o**, i-am trimis-**o***.",
+      "examples": [
+        {
+          "ro": "Mi-l dai și mie?",
+          "fr": "Tu me le donnes à moi aussi ?"
+        },
+        {
+          "ro": "Ți-o aduc mâine.",
+          "fr": "Je te l'apporte demain."
+        },
+        {
+          "ro": "I-am dat-o ieri.",
+          "fr": "Je la lui ai donnée hier."
+        },
+        {
+          "ro": "Ți le-am trimis pe e-mail.",
+          "fr": "Je te les ai envoyées par e-mail."
+        }
+      ],
+      "pitfall": "*mi-l, ți-l, mi-o, ți-o* et, au passé composé, *i l-am dat* sont très courants. Au présent, *i-l* et *li-l* sont plus rares : on garde souvent le nom.",
+      "exercises": [
+        "ex.pronoms.combi-01",
+        "ex.pronoms.combi-02",
+        "ex.pronoms.combi-03",
+        "ex.pronoms.combi-04",
+        "ex.pronoms.combi-05",
+        "ex.pronoms.combi-06",
+        "ex.pronoms.combi-07",
+        "ex.pronoms.combi-08"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.combi-01",
+      "level": "B2",
+      "tags": [
+        "gram:combinaison-clitiques"
+      ],
+      "kind": "cloze",
+      "prompt": "Ai cartea mea? {{Mi-o}} dai înapoi?",
+      "options": [
+        "Mi-o",
+        "Mi-l",
+        "Mă-o",
+        "Îmi o"
+      ],
+      "fr": "Tu as mon livre ? Tu me le rends ?",
+      "accept": {
+        "1": [
+          "Mi-o"
+        ]
+      },
+      "explain": "à moi + cartea (f.) : mi-o.",
+      "see": [
+        "gram.pronoms.combinaisons"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.combi-02",
+      "level": "B2",
+      "tags": [
+        "gram:combinaison-clitiques"
+      ],
+      "kind": "cloze",
+      "prompt": "Unde e telefonul? – {{Ți-l}} aduc imediat.",
+      "options": [
+        "Ți-l",
+        "Ți-o",
+        "Te-l",
+        "Îți îl"
+      ],
+      "fr": "Où est le téléphone ? – Je te l'apporte tout de suite.",
+      "accept": {
+        "1": [
+          "Ți-l"
+        ]
+      },
+      "explain": "telefonul est neutre, repris comme un masculin au singulier : ți-l.",
+      "see": [
+        "gram.pronoms.combinaisons"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.combi-03",
+      "level": "B2",
+      "tags": [
+        "gram:combinaison-clitiques"
+      ],
+      "kind": "cloze",
+      "prompt": "Cheile? {{I}} le-am dat lui Ion.",
+      "options": [
+        "I",
+        "Îi",
+        "Le",
+        "Li"
+      ],
+      "fr": "Les clés ? Je les ai données à Ion.",
+      "accept": {
+        "1": [
+          "I"
+        ]
+      },
+      "explain": "Au passé composé avec le : i le-am dat (sans trait d'union entre i et le).",
+      "see": [
+        "gram.pronoms.combinaisons"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.combi-04",
+      "level": "B2",
+      "tags": [
+        "gram:combinaison-clitiques"
+      ],
+      "kind": "transform",
+      "instruction": "Remplace « cartea » par un pronom.",
+      "prompt": "I-am dat cartea.",
+      "fr": "Je lui ai donné le livre. → Je le lui ai donné.",
+      "accept": {
+        "1": [
+          "I-am dat-o.",
+          "I-am dat-o"
+        ]
+      },
+      "explain": "cartea est féminin : o se place après le participe → i-am dat-o.",
+      "see": [
+        "gram.pronoms.combinaisons"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.combi-05",
+      "level": "B2",
+      "tags": [
+        "gram:combinaison-clitiques"
+      ],
+      "kind": "transform",
+      "instruction": "Remplace « pozele » par un pronom.",
+      "prompt": "Ți-am trimis pozele.",
+      "fr": "Je t'ai envoyé les photos. → Je te les ai envoyées.",
+      "accept": {
+        "1": [
+          "Ți le-am trimis.",
+          "Ți le-am trimis"
+        ]
+      },
+      "explain": "à toi + le (f. pl.) au passé composé : ți le-am trimis.",
+      "see": [
+        "gram.pronoms.combinaisons"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.combi-06",
+      "level": "B2",
+      "tags": [
+        "gram:combinaison-clitiques"
+      ],
+      "kind": "error-spot",
+      "instruction": "Touche le mot faux.",
+      "prompt": "Îmi îl dai?",
+      "fr": "Tu me le donnes ?",
+      "accept": {
+        "faux": [
+          "Îmi",
+          "îl"
+        ],
+        "correct": [
+          "Mi-l dai?"
+        ]
+      },
+      "explain": "Deux pronoms se combinent : îmi + îl → mi-l.",
+      "see": [
+        "gram.pronoms.combinaisons"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.combi-07",
+      "level": "B2",
+      "tags": [
+        "gram:combinaison-clitiques"
+      ],
+      "kind": "order",
+      "instruction": "Remets les mots dans l'ordre.",
+      "prompt": "Mi l-a împrumutat un prieten.",
+      "fr": "C'est un ami qui me l'a prêté.",
+      "accept": {
+        "1": [
+          "Mi l-a împrumutat un prieten.",
+          "Un prieten mi l-a împrumutat."
+        ]
+      },
+      "explain": "Au passé composé : mi l-a + participe.",
+      "see": [
+        "gram.pronoms.combinaisons"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pronoms.combi-08",
+      "level": "B2",
+      "tags": [
+        "gram:combinaison-clitiques"
+      ],
+      "kind": "cloze",
+      "prompt": "Rețeta? Ți-am scris-{{o}} pe hârtie.",
+      "options": [
+        "o",
+        "l",
+        "le",
+        "i"
+      ],
+      "fr": "La recette ? Je te l'ai écrite sur un papier.",
+      "accept": {
+        "1": [
+          "o"
+        ]
+      },
+      "explain": "rețeta est féminin : o, après le participe.",
+      "see": [
+        "gram.pronoms.combinaisons"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.nombres.numeraux",
+      "level": "B1",
+      "tags": [
+        "gram:numeraux"
+      ],
+      "fr": "Compter : doi/două, « de » dès 20, prix et heures",
+      "title": "Compter : doi/două, « de » dès 20, prix et heures",
+      "teaser": "două mere · douăzeci de lei · la ora două",
+      "body": "**1 et 2 s'accordent** :\n- *un frate, **o** soră* ; seul : *unu, una*.\n- ***doi** frați*, ***două** surori*, ***două** scaune* (neutre pluriel = féminin). De même *doisprezece / douăsprezece*, *douăzeci și doi / douăzeci și două*.\n\n**À partir de 20, on ajoute *de*** : *nouăsprezece lei*, mais *douăzeci **de** lei*, *o sută **de** lei*, *douăzeci și cinci **de** ani*.\nAprès la centaine, le *de* disparaît si les deux derniers chiffres vont de 01 à 19 : *o sută cinci lei*, *o sută doisprezece lei*, mais *o sută douăzeci **de** lei*.\n\n**L'heure** est féminine : *e ora **unu***, *e ora **două***, *la ora trei și un sfert*, *la două fără zece*.\n\n**Prix** : *Cât costă?* – *Costă cincisprezece lei.* / *douăzeci și cinci **de** lei* ; les centimes : *bani*.",
+      "examples": [
+        {
+          "ro": "Am doi frați și două surori.",
+          "fr": "J'ai deux frères et deux sœurs."
+        },
+        {
+          "ro": "Un kilogram de mere costă douăzeci de lei.",
+          "fr": "Un kilo de pommes coûte vingt lei."
+        },
+        {
+          "ro": "Ne vedem la ora două.",
+          "fr": "On se voit à deux heures."
+        },
+        {
+          "ro": "Bunicul are optzeci și doi de ani.",
+          "fr": "Grand-père a quatre-vingt-deux ans."
+        }
+      ],
+      "pitfall": "Pas de *de* entre 1 et 19 : *cincisprezece lei*, *zece ani*. Le *de* commence à 20.",
+      "exercises": [
+        "ex.nombres.numeraux-01",
+        "ex.nombres.numeraux-02",
+        "ex.nombres.numeraux-03",
+        "ex.nombres.numeraux-04",
+        "ex.nombres.numeraux-05",
+        "ex.nombres.numeraux-06",
+        "ex.nombres.numeraux-07",
+        "ex.nombres.numeraux-08"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.nombres.numeraux-01",
+      "level": "B1",
+      "tags": [
+        "gram:numeraux"
+      ],
+      "kind": "cloze",
+      "prompt": "Am {{două}} surori.",
+      "options": [
+        "două",
+        "doi",
+        "doua",
+        "de două"
+      ],
+      "fr": "J'ai deux sœurs.",
+      "accept": {
+        "1": [
+          "două"
+        ]
+      },
+      "explain": "soră est féminin : două.",
+      "see": [
+        "gram.nombres.numeraux"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.nombres.numeraux-02",
+      "level": "B1",
+      "tags": [
+        "gram:numeraux"
+      ],
+      "kind": "cloze",
+      "prompt": "Pe masă sunt {{două}} pahare.",
+      "options": [
+        "două",
+        "doi",
+        "două de",
+        "doi de"
+      ],
+      "fr": "Il y a deux verres sur la table.",
+      "accept": {
+        "1": [
+          "două"
+        ]
+      },
+      "explain": "pahar est neutre : au pluriel il se comporte comme un féminin → două.",
+      "see": [
+        "gram.nombres.numeraux"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.nombres.numeraux-03",
+      "level": "B1",
+      "tags": [
+        "gram:numeraux"
+      ],
+      "kind": "cloze",
+      "prompt": "Costă douăzeci {{de}} lei.",
+      "options": [
+        "de",
+        "cu",
+        "și",
+        "la"
+      ],
+      "fr": "Ça coûte vingt lei.",
+      "accept": {
+        "1": [
+          "de"
+        ]
+      },
+      "explain": "À partir de 20, on ajoute « de ».",
+      "see": [
+        "gram.nombres.numeraux"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.nombres.numeraux-04",
+      "level": "B1",
+      "tags": [
+        "gram:numeraux"
+      ],
+      "kind": "error-spot",
+      "instruction": "Touche le mot en trop.",
+      "prompt": "Biletul costă cincisprezece de lei.",
+      "fr": "Le billet coûte quinze lei.",
+      "accept": {
+        "faux": [
+          "de"
+        ],
+        "correct": [
+          "Biletul costă cincisprezece lei."
+        ]
+      },
+      "explain": "Entre 1 et 19, pas de « de » : cincisprezece lei.",
+      "see": [
+        "gram.nombres.numeraux"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.nombres.numeraux-05",
+      "level": "B1",
+      "tags": [
+        "gram:numeraux"
+      ],
+      "kind": "cloze",
+      "prompt": "Ne vedem la ora {{două}}.",
+      "options": [
+        "două",
+        "doi",
+        "doua",
+        "două de"
+      ],
+      "fr": "On se voit à deux heures.",
+      "accept": {
+        "1": [
+          "două"
+        ]
+      },
+      "explain": "ora est féminin : la ora două.",
+      "see": [
+        "gram.nombres.numeraux"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.nombres.numeraux-06",
+      "level": "B1",
+      "tags": [
+        "gram:numeraux"
+      ],
+      "kind": "transform",
+      "instruction": "Écris en lettres.",
+      "prompt": "21 + ani",
+      "fr": "vingt et un ans",
+      "accept": {
+        "1": [
+          "douăzeci și unu de ani"
+        ]
+      },
+      "explain": "21 se termine par 1 mais est au-dessus de 20 : on garde « de ».",
+      "see": [
+        "gram.nombres.numeraux"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.nombres.numeraux-07",
+      "level": "B1",
+      "tags": [
+        "gram:numeraux"
+      ],
+      "kind": "cloze",
+      "prompt": "Bunica are {{șaptezeci și două}} de găini.",
+      "options": [
+        "șaptezeci și două",
+        "șaptezeci și doi",
+        "șaptezeci doi",
+        "șaptezeci și două de"
+      ],
+      "fr": "Grand-mère a soixante-douze poules.",
+      "accept": {
+        "1": [
+          "șaptezeci și două"
+        ]
+      },
+      "explain": "găină est féminin : șaptezeci și două.",
+      "see": [
+        "gram.nombres.numeraux"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.nombres.numeraux-08",
+      "level": "B1",
+      "tags": [
+        "gram:numeraux"
+      ],
+      "kind": "order",
+      "instruction": "Remets les mots dans l'ordre.",
+      "prompt": "Trenul pleacă la ora unu și un sfert.",
+      "fr": "Le train part à une heure et quart.",
+      "accept": {
+        "1": [
+          "Trenul pleacă la ora unu și un sfert.",
+          "La ora unu și un sfert pleacă trenul."
+        ]
+      },
+      "explain": "Pour l'heure, on dit « ora unu » (et non « una »).",
+      "see": [
+        "gram.nombres.numeraux"
+      ]
+    }
+  ]
+}
