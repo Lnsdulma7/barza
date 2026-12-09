@@ -64,6 +64,7 @@ export function seededRng(seed: number): Rng {
   }
 }
 
+/** Mélange de Fisher-Yates : toutes les permutations sont équiprobables. Seul mélange de l'app (QCM, tuiles, sélection). */
 export function shuffle<T>(list: readonly T[], rng: Rng): T[] {
   const a = [...list]
   for (let i = a.length - 1; i > 0; i--) {
