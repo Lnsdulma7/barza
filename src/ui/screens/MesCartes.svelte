@@ -6,6 +6,7 @@
   import { themeLabel, themeSlugs } from '../../engine/quiz'
   import { loadCardsContext } from '../../db/cards-data'
   import { cardFilters as f, listView } from '../cards-filter.svelte'
+  import PickSheet, { type PickOption } from '../PickSheet.svelte'
 
   const ctx = liveQuery(() => loadCardsContext())
   const LEVELS = ['B1', 'B1+', 'B2', 'B2+', 'C1'] as const
@@ -21,6 +22,38 @@
       themes: themeSlugs(rows.map((r) => r.item)),
       packs: $ctx.packs.map((p) => ({ id: p.pack.id, title: p.pack.title })),
       statuses: STATUS_ORDER.map((s) => ({ s, n: count(s) })),
+    }
+  })
+
+  // Filtres en feuilles dans la DA (v0.12.5) : plus de menus natifs d'Android.
+  type FilterKey = 'level' | 'theme' | 'pack' | 'status'
+  const FILTERS: FilterKey[] = ['level', 'theme', 'pack', 'status']
+  const TITLES: Record<FilterKey, string> = { level: 'Niveau', theme: 'Thème', pack: 'Pack', status: 'État' }
+  let open = $state<FilterKey | null>(null)
+  function chipLabel(k: FilterKey): string {
+    const v = f[k]
+    if (!v || !options) return TITLES[k]
+    if (k === 'theme') return themeLabel(v)
+    if (k === 'pack') return options.packs.find((p) => p.id === v)?.title ?? TITLES[k]
+    if (k === 'status') return STATUS_LABELS[v as CardStatus]
+    return v
+  }
+  let sheetOptions = $derived.by((): PickOption[] | null => {
+    if (!open || !options || !rows) return null
+    const r = rows
+    switch (open) {
+      case 'level':
+        return [{ value: '', label: 'Tous les niveaux', count: r.length },
+          ...options.levels.map((l) => ({ value: l, label: l, count: r.filter((x) => x.item.level === l).length }))]
+      case 'theme':
+        return [{ value: '', label: 'Tous les thèmes', count: r.length },
+          ...options.themes.map((t) => ({ value: t, label: themeLabel(t), count: r.filter((x) => x.item.tags?.includes(`theme:${t}`)).length }))]
+      case 'pack':
+        return [{ value: '', label: 'Tous les packs', count: r.length },
+          ...options.packs.map((p) => ({ value: p.id, label: p.title, count: r.filter((x) => x.packId === p.id).length }))]
+      case 'status':
+        return [{ value: '', label: 'Tous les états', count: r.length },
+          ...options.statuses.map(({ s, n }) => ({ value: s, label: STATUS_LABELS[s], count: n }))]
     }
   })
   let filtered = $derived(!!(f.query || f.level || f.theme || f.pack || f.status))
@@ -66,40 +99,17 @@
 
   {#if options}
     <div class="chips">
-      {#snippet chip(label: string, on: boolean)}
-        <span>{label}</span>
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-        {#if on}<span class="sr">(filtre actif)</span>{/if}
-      {/snippet}
-      <label class="chip" class:on={!!f.level}>
-        {@render chip(f.level || 'Niveau', !!f.level)}
-        <select bind:value={f.level} aria-label="Niveau">
-          <option value="">Tous les niveaux</option>
-          {#each options.levels as l}<option value={l}>{l}</option>{/each}
-        </select>
-      </label>
-      <label class="chip" class:on={!!f.theme}>
-        {@render chip(f.theme ? themeLabel(f.theme) : 'Thème', !!f.theme)}
-        <select bind:value={f.theme} aria-label="Thème">
-          <option value="">Tous les thèmes</option>
-          {#each options.themes as t}<option value={t}>{themeLabel(t)}</option>{/each}
-        </select>
-      </label>
-      <label class="chip" class:on={!!f.pack}>
-        {@render chip(f.pack ? (options.packs.find((p) => p.id === f.pack)?.title ?? 'Pack') : 'Pack', !!f.pack)}
-        <select bind:value={f.pack} aria-label="Pack">
-          <option value="">Tous les packs</option>
-          {#each options.packs as p}<option value={p.id}>{p.title}</option>{/each}
-        </select>
-      </label>
-      <label class="chip" class:on={!!f.status}>
-        {@render chip(f.status ? STATUS_LABELS[f.status] : 'État', !!f.status)}
-        <select bind:value={f.status} aria-label="État">
-          <option value="">Tous les états</option>
-          {#each options.statuses as { s, n }}<option value={s}>{STATUS_LABELS[s]} ({n})</option>{/each}
-        </select>
-      </label>
+      {#each FILTERS as k (k)}
+        <button class="chip" class:on={!!f[k]} onclick={() => (open = k)} aria-haspopup="dialog">
+          <span>{chipLabel(k)}</span>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          {#if f[k]}<span class="sr">(filtre actif)</span>{/if}
+        </button>
+      {/each}
     </div>
+  {/if}
+  {#if open && sheetOptions}
+    <PickSheet title={TITLES[open]} options={sheetOptions} value={f[open]} onpick={(v) => (f[open!] = v)} onclose={() => (open = null)} />
   {/if}
 
   {#if rows && rows.length === 0}
@@ -148,8 +158,7 @@
   .chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 0 -16px; padding: 0 16px; }
   .chip { position: relative; display: inline-flex; align-items: center; gap: 4px; min-height: 40px; padding: 0 12px; border-radius: 999px; font-size: 13px; font-weight: 600; background: var(--surface-2); color: var(--text); border: 1px solid var(--line); white-space: nowrap; flex: none; }
   .chip.on { background: var(--ocre); color: #1c140c; border-color: var(--ocre); }
-  .chip:focus-within { outline: 3px solid var(--ocre); outline-offset: 2px; }
-  .chip select { position: absolute; inset: 0; opacity: 0; width: 100%; font-size: 16px; cursor: pointer; }
+  .chip { font-family: inherit; cursor: pointer; }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   .list { padding: 0; }
   .row { display: flex; align-items: center; gap: 10px; padding: 12px 14px; min-height: 56px; color: var(--text); text-decoration: none; }

@@ -345,7 +345,8 @@
   .grades { display: flex; gap: 8px; }
   .grade { flex: 1; min-width: 0; min-height: 64px; background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: var(--radius-s); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; cursor: pointer; }
   .grade.again { color: var(--accent); border-color: var(--accent); }
-  .grade.good { background: var(--accent-btn); border-color: var(--accent-btn); color: #fff; }
+  .grade.hard { color: var(--flamme); border-color: var(--flamme); }
+  .grade.good { color: var(--juste); border: 2px solid var(--juste); }
   .grade.easy { color: var(--ocre); }
   .g-label { font-size: 14px; font-weight: 700; }
   .g-when { font-size: 12px; opacity: .85; min-height: 1.2em; }
