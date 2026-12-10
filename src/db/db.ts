@@ -52,6 +52,10 @@ export interface Profile {
   /** Objectif du jour en XP (v0.11, VALIDÉ par Léo : l'objectif compte l'XP du jour). */
   dailyGoalXp?: number
   accessory?: string
+  /** Vestiaire (v0.12.5) : thème, frise, timbre et titre portés ; absent = Broderie, damier, Bois, sans titre. */
+  look?: { theme?: string; frise?: string; timbre?: string; titre?: string }
+  /** Objet épinglé dans la liste de souhaits de la boutique. */
+  wish?: string
   /** Résultat du dernier test de positionnement (O5). Les champs détaillés arrivent en v0.4. */
   placement?: { level: string; at: Date } & Partial<Omit<PlacementResult, 'level' | 'at'>>
   /** Premier lancement terminé ou passé (O1-O6). Absent = parcours à proposer. */

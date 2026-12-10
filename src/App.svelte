@@ -1,5 +1,6 @@
 <script lang="ts">
   import { liveQuery } from 'dexie'
+  import { setTimbre } from './ui/sfx'
   import { db } from './db/db'
   import { route } from './ui/router.svelte'
   import TabBar from './ui/TabBar.svelte'
@@ -30,6 +31,9 @@
   import Voyage from './ui/voyage/Voyage.svelte'
   import Etape from './ui/voyage/Etape.svelte'
   import Carnet from './ui/voyage/Carnet.svelte'
+  import Boutique from './ui/boutique/Boutique.svelte'
+  import ObjetFiche from './ui/boutique/ObjetFiche.svelte'
+  import Vestiaire from './ui/boutique/Vestiaire.svelte'
   import Allie from './ui/voyage/Allie.svelte'
   import Recompense from './ui/voyage/Recompense.svelte'
   import { journeyLive } from './ui/voyage/store'
@@ -57,6 +61,17 @@
   let reward = $derived(!inSession && $journey?.pending ? $journey.pending : undefined)
 
   const settings = liveQuery(() => db.settings.get('me'))
+  // Vestiaire (v0.12.5) : thème, frise et timbre portés.
+  const look = liveQuery(async () => (await db.profile.get('me'))?.look)
+  $effect(() => {
+    const l = $look
+    const root = document.documentElement
+    if (l?.theme && l.theme !== 'broderie') root.dataset.theme = l.theme
+    else delete root.dataset.theme
+    if (l?.frise && l.frise !== 'damier') root.dataset.frise = l.frise
+    else delete root.dataset.frise
+    setTimbre(l?.timbre)
+  })
   $effect(() => {
     document.documentElement.classList.toggle('reduce-motion', !!$settings?.reduceMotion)
     // Copie synchrone pour l'animation d'ouverture, qui démarre avant la lecture de la base.
@@ -131,6 +146,12 @@
     <Erreurs />
   {:else if route.sub === 'carnet'}
     <Carnet />
+  {:else if route.sub === 'boutique'}
+    <Boutique />
+  {:else if route.sub.startsWith('boutique/')}
+    {#key route.sub}<ObjetFiche id={decodeURIComponent(route.sub.slice(9))} />{/key}
+  {:else if route.sub === 'vestiaire'}
+    <Vestiaire />
   {:else if route.sub.startsWith('carnet/')}
     <Allie allyId={route.sub.slice(7)} />
   {:else}

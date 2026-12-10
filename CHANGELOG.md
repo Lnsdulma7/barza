@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.12.5 — 2026-12-10
+
+Lei, 2e temps : la boutique et le vestiaire, d'après les maquettes validées du lot 12 (M0, M8, M9).
+
+- Boutique (Profil → Boutique) : solde, rayons (cigogne, thèmes, frises, sons, titres, utile), vente du jour à −20 % qui change chaque jour (ni thème ni gel), liste de souhaits avec la jauge « encore X lei ». Fiche de chaque objet avec aperçu : la cigogne qui le porte, l'écran d'accueil aux couleurs du thème, la frise, l'écoute du timbre, le titre sous ton nom. Si le solde ne suffit pas : ce qui manque et une estimation en jours à ton rythme.
+- Premier lot (prix VALIDÉS, niveau serré) : 4 accessoires à 350 lei (chapeau de paille, lunettes de soleil, perce-neige, cozonac, dessinés en pixel sur la cigogne), 2 thèmes complets à 1 600 lei (Nuit de Cricova, Iarnă), 3 frises à 500 lei (vigne, étoile, épis), 2 timbres à 700 lei (Țambal, Clochette), 5 titres à 150 lei (Ucenic, Călător, Vorbăreț, Povestitor, Gospodar), gel de série à 300 lei (un seul acheté en réserve, utilisé après les gels gagnés).
+- Vestiaire (Profil → Vestiaire) : ce que tu portes (accessoire, thème, frise, sons, titre) et tout ce que tu possèdes, achats et objets gagnés ensemble (sac de voyage d'Orhei). Un objet par emplacement.
+- Jamais de contenu d'apprentissage ni d'objet bonus de boss en vente ; pas d'alliés à vendre (tenues d'alliés plus tard).
+- 12 nouveaux tests (catalogue, vente du jour, achat unique, solde, gel en réserve et dans la série, vestiaire) : 325 au total.
+- Pas de nouvelle version de la base ni de la sauvegarde : un achat est une ligne `lei:achat` négative du journal `xpLog`, ce qu'on porte va dans le profil (`look`, `accessory`, `wish`).
+
 ## 0.12.4 — 2026-12-10
 
 Lei, 1er temps : note de fin d'exercice D → S+ et monnaie du jeu (lei moldaves), d'après les maquettes validées du lot 12 (S3-note, S3-note-lent, X2). La boutique et le vestiaire arrivent au 2e temps.

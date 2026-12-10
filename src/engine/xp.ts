@@ -274,6 +274,8 @@ export interface StreakState {
   yesterday: 'valide' | 'gel' | 'perdue' | 'rien'
   /** Longueur de la série perdue hier (bandeau « Nouvelle série »). */
   lostStreak: number
+  /** Gels achetés en boutique (v0.12.5) pas encore utilisés. */
+  boughtLeft: number
 }
 
 function addDays(d: Date, n: number): Date {
@@ -287,16 +289,22 @@ function addDays(d: Date, n: number): Date {
  * automatiquement un gel s'il en reste (la série continue sans augmenter), sinon la série repart à zéro.
  * Aujourd'hui, pas encore validé, ne casse jamais la série.
  */
-export function computeStreak(dayXp: Map<string, number>, now: Date, minXp = STREAK_MIN_XP): StreakState {
+export function computeStreak(dayXp: Map<string, number>, now: Date, minXp = STREAK_MIN_XP, bought: string[] = []): StreakState {
   const days = [...dayXp.entries()].filter(([, xp]) => xp >= minXp).map(([k]) => k).sort()
   const today = dayKey(now)
-  const st: StreakState = { streak: 0, freezes: 0, record: 0, todayValidated: false, frozenDays: [], yesterday: 'rien', lostStreak: 0 }
+  // Gels achetés (jour d'achat) : disponibles à partir du lendemain, utilisés après les gels gagnés.
+  const buys = [...bought].sort()
+  const st: StreakState = { streak: 0, freezes: 0, record: 0, todayValidated: false, frozenDays: [], yesterday: 'rien', lostStreak: 0, boughtLeft: buys.length }
   if (!days.length) return st
+  let spare = 0
+  let nextBuy = 0
+  st.boughtLeft = 0
   const yesterdayKey = dayKey(addDays(startOfDay(now), -1))
   const ok = new Set(days)
   const [y, m, d] = days[0].split('-').map(Number)
   for (let cur = new Date(y, m - 1, d); dayKey(cur) <= today; cur = addDays(cur, 1)) {
     const k = dayKey(cur)
+    while (nextBuy < buys.length && buys[nextBuy] < k) { spare++; nextBuy++ }
     if (ok.has(k)) {
       st.streak++
       if (st.streak % FREEZE_EVERY === 0 && st.freezes < FREEZE_MAX) st.freezes++
@@ -305,8 +313,9 @@ export function computeStreak(dayXp: Map<string, number>, now: Date, minXp = STR
       if (k === yesterdayKey) st.yesterday = 'valide'
     } else if (k === today) {
       break
-    } else if (st.streak > 0 && st.freezes > 0) {
-      st.freezes--
+    } else if (st.streak > 0 && (st.freezes > 0 || spare > 0)) {
+      if (st.freezes > 0) st.freezes--
+      else spare--
       st.frozenDays.push(k)
       if (k === yesterdayKey) st.yesterday = 'gel'
     } else {
@@ -314,5 +323,6 @@ export function computeStreak(dayXp: Map<string, number>, now: Date, minXp = STR
       st.streak = 0
     }
   }
+  st.boughtLeft = spare + (buys.length - nextBuy)
   return st
 }

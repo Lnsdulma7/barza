@@ -25,7 +25,7 @@
   // M0 · Profil (maquette M0-rang, lot 9) : rang à paliers, étape, chiffres clés et entrées vers M1 (statistiques), M2 (objectifs CECR), M3 (erreurs).
   const progress = liveQuery(() => loadProgressContext())
   onMount(() => { syncCanDo(); syncLeiBonuses() })
-  // Lei (v0.12.4) : solde ; la boutique et le vestiaire arrivent dans la version suivante.
+  // Lei (v0.12.4) : solde, titre porté ; boutique et vestiaire (v0.12.5).
   const lei = liveQuery(() => leiBalance())
   let leiOpen = $state(false)
   let hub = $derived.by(() => {
@@ -146,13 +146,17 @@
       <div class="tiles">
         <div><b>{$xp.total.toLocaleString('fr-FR')}</b><span>XP</span></div>
         <div><b>{$xp.streak.streak} j</b><span>série (record {$xp.streak.record})</span></div>
-        <div><b style:color={GIVRE}>{$xp.streak.freezes}</b><span>gel{$xp.streak.freezes > 1 ? 's' : ''}</span></div>
+        <div><b style:color={GIVRE}>{($xp.streak.freezes + $xp.streak.boughtLeft)}</b><span>gel{($xp.streak.freezes + $xp.streak.boughtLeft) > 1 ? 's' : ''}</span></div>
       </div>
     {/if}
     <div class="lei">
       <Leu size={28} />
-      <span class="lei-txt"><b>{($lei ?? 0).toLocaleString('fr-FR')} lei</b><span class="muted small12">Boutique et vestiaire : bientôt</span></span>
+      <span class="lei-txt"><b>{($lei ?? 0).toLocaleString('fr-FR')} lei</b>{#if $profile?.look?.titre}<span class="muted small12" lang="ro">« {$profile.look.titre} »</span>{/if}</span>
       <button class="lei-link" onclick={() => (leiOpen = true)}>Comment gagner des lei →</button>
+    </div>
+    <div class="shop-links">
+      <a class="btn secondary" href="#/profil/boutique">Boutique</a>
+      <a class="btn secondary" href="#/profil/vestiaire">Vestiaire</a>
     </div>
     {#if leiOpen}<LeiBareme onclose={() => (leiOpen = false)} />{/if}
     {#if hub}
@@ -285,6 +289,8 @@
   .goal-btn { min-height: 44px; background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--radius-s); padding: 0 12px; color: var(--text); font-weight: 600; cursor: pointer; }
   .tiles > * { flex: 1; color: var(--text); text-decoration: none; display: flex; flex-direction: column; align-items: center; background: var(--surface-2); border-radius: 8px; padding: 8px 4px; }
   .tiles b { font-family: var(--font-title); font-size: 20px; text-align: center; }
+  .shop-links { display: flex; gap: 10px; margin-top: 4px; }
+  .shop-links .btn { flex: 1; min-height: 48px; text-decoration: none; }
   .lei { display: flex; align-items: center; gap: 10px; padding: 8px 0 2px; border-top: 1px solid var(--line); margin-top: 6px; }
   .lei-txt { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
   .lei-txt b { color: var(--ocre); font-size: 16px; }
