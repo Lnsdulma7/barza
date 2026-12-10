@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.12.4 — 2026-12-10
+## 0.12.5 — 2026-12-10
 
 Musique d'ouverture.
 

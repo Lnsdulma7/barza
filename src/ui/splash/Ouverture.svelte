@@ -15,7 +15,7 @@
   const points = losange()
   const bonjour = salut(new Date().getHours())
 
-  // Musique « Point par point » (v0.12.4), selon l'interrupteur Sons. Chrome laisse jouer le son sans geste
+  // Musique « Point par point » (v0.12.5), selon l'interrupteur Sons. Chrome laisse jouer le son sans geste
   // pour une app installée sur l'écran d'accueil ; sinon elle part au premier toucher pendant l'animation.
   // Rien n'est programmé tant que l'audio est bloqué : le son ne part jamais en retard, hors de l'ouverture.
   let joue = false

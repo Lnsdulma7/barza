@@ -8,7 +8,7 @@ export type SfxEvent =
   | 'etape' | 'victoire' | 'echec' | 'coffre'
   // v0.12.1 : fin d'une session, d'un quiz, d'une leçon ou d'un exercice.
   | 'fin'
-  // v0.12.4 : musique d'ouverture, calée sur l'animation « Point de croix ».
+  // v0.12.5 : musique d'ouverture, calée sur l'animation « Point de croix ».
   | 'ouverture'
 
 export type Timbre = 'bois' | 'tambal' | 'cloche'
