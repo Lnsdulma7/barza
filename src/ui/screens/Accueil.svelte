@@ -130,7 +130,7 @@
   </div>
 
   <div class="stage">
-    <Cigogne humeur={reached ? 'endormie' : 'encourage'} taille={notice ? 110 : 140} />
+    <Cigogne humeur={reached ? 'endormie' : 'encourage'} taille={notice ? 110 : 140} touchable />
     <div class="bubble"><span lang="ro" class="b-ro">{bubble[0]}</span><span class="muted s13">{bubble[1]}</span></div>
   </div>
 
