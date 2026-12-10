@@ -67,6 +67,11 @@ export interface XpEvent {
   level?: CefrLevel | string
   /** Élément déjà maîtrisé et travaillé hors échéance (quiz, conjugaison hors révision). */
   mastered?: boolean
+  /** Élément de contenu (mot, exercice, verbe) et type d'exercice : note de fin d'exercice (lei). */
+  item?: string
+  exercise?: string
+  /** Temps de réflexion chronométré (ms), depuis la v0.12.3. */
+  ms?: number
 }
 
 export interface XpAward {
@@ -101,7 +106,8 @@ export function reviewEvent(log: Pick<ReviewLogEntry, 'cardId' | 'reviewedAt' | 
     const days = (log.reviewedAt.getTime() - prevAt.getTime()) / 86_400_000
     if (retrievability(days, log.stabilityBefore) < FORGOTTEN_R) category = 'oublie'
   }
-  return { at: log.reviewedAt, key: `carte|${log.cardId}`, category, base: XP_BASE[category], outcome, level }
+  const item = log.cardId.includes('#') ? log.cardId.slice(0, log.cardId.lastIndexOf('#')) : log.cardId
+  return { at: log.reviewedAt, key: `carte|${log.cardId}`, category, base: XP_BASE[category], outcome, level, item, exercise: 'revision' }
 }
 
 /** Tentative d'exercice (quiz, grammaire, conjugaison) telle qu'enregistrée dans `attempts`. */
@@ -112,6 +118,7 @@ export interface AttemptLike {
   verdict?: Outcome
   expected?: string
   at: Date
+  ms?: number
 }
 
 /** Catégorie et base d'une tentative, d'après son type d'exercice. `undefined` : ne rapporte pas d'XP. */
@@ -130,7 +137,7 @@ export function attemptEvent(a: AttemptLike, level?: string, mastered = false): 
   const outcome: Outcome = a.verdict ?? (a.correct ? 'juste' : 'faux')
   // Une case de tableau se distingue par sa forme attendue (6 personnes d'un même verbe).
   const key = `${a.exercise}|${a.itemId}|${b.category === 'conjugaison' ? (a.expected ?? '') : ''}`
-  return { at: a.at, key, category: b.category, base: b.base, outcome, level, mastered }
+  return { at: a.at, key, category: b.category, base: b.base, outcome, level, mastered, item: a.itemId, exercise: a.exercise, ms: a.ms }
 }
 
 /** Temps d'une tentative de conjugaison (`conj-<mode>:<temps>`), pour savoir si le couple est maîtrisé. */

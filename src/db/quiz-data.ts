@@ -2,6 +2,7 @@
 import { addToReviews, DEFAULT_QUIZ_CONFIG, dueNowAfterMiss, type Question, type QuizConfig, type Verdict } from '../engine/quiz'
 import { cardId } from '../engine/srs'
 import { db, DEFAULT_SETTINGS, type BarzaDB } from './db'
+import { chrono } from '../engine/chrono'
 
 export async function loadQuizConfig(base: BarzaDB = db): Promise<QuizConfig> {
   const s = await base.settings.get('me')
@@ -17,9 +18,9 @@ export async function saveQuizConfig(quiz: QuizConfig, base: BarzaDB = db) {
  * Enregistre une réponse : tentative (statistiques), journal d'erreurs si faux ou presque,
  * et, en cas d'erreur, la carte RO→FR déjà apprise redevient due (elle sera notée en révision).
  */
-export async function recordQuizAnswer(q: Question, verdict: Verdict, answer: string, now = new Date(), base: BarzaDB = db) {
+export async function recordQuizAnswer(q: Question, verdict: Verdict, answer: string, now = new Date(), base: BarzaDB = db, ms = chrono.take()) {
   await base.transaction('rw', [base.attempts, base.errors, base.cards], async () => {
-    await base.attempts.add({ itemId: q.itemId, exercise: q.kind, correct: verdict !== 'faux', answer, verdict, expected: q.answer, at: now })
+    await base.attempts.add({ itemId: q.itemId, exercise: q.kind, correct: verdict !== 'faux', answer, verdict, expected: q.answer, at: now, ms })
     if (verdict !== 'juste') {
       const id = `${q.itemId}|${q.kind}${verdict === 'presque' ? '|diacritiques' : ''}`
       const prev = await base.errors.get(id)

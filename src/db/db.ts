@@ -24,13 +24,22 @@ export interface Attempt {
   verdict?: 'juste' | 'presque' | 'faux'
   expected?: string
   at: Date
+  /** Depuis la v0.12.3 : temps de réflexion (ms, audio exclu) pour la note de fin d'exercice. */
+  ms?: number
 }
 export interface ErrorEntry { id: string; itemId: string; kind: string; count: number; lastAt: Date; note?: string }
 /**
  * Journal d'XP. Depuis la v0.11, une ligne `reason: 'jour'` par journée terminée fige son total
  * (calculé depuis l'historique, voir engine/xp.ts) : un changement de barème ne retire jamais d'XP gagnée.
  */
-export interface XpEntry { id?: number; at: Date; amount: number; reason: string; itemId?: string; day?: string; rules?: number }
+export interface XpEntry {
+  id?: number; at: Date; amount: number; reason: string; itemId?: string; day?: string; rules?: number
+  /**
+   * Depuis la v0.12.3, le même journal garde aussi les LEI (raison `lei:…`, jamais comptée dans l'XP) :
+   * `key` unique (session, jour d'objectif, étape…), note et score d'une fin d'exercice. Voir db/lei-data.ts.
+   */
+  key?: string; grade?: string; score?: number; kind?: string; n?: number
+}
 export interface Profile {
   id: 'me'
   rank: string

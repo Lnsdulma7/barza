@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { chrono } from '../../engine/chrono'
   // G3 · Exercices de leçon (maquettes validées le 2026-12-09) : moteur de session commun (S1),
   // correction (S2) avec renvoi à la règle, sortie (S6) et fin de session (S3).
   import { onMount, tick } from 'svelte'
@@ -53,6 +54,8 @@
   onMount(setup)
 
   let q = $derived<GramQuestion | undefined>(s.queue[0])
+  // Rythme de la note de fin d'exercice : le chrono part quand une question s'affiche.
+  $effect(() => { if (q) chrono.start() })
   let finished = $derived(!loading && !q)
 
   // Fin de série : la carte de rappel de la leçon est notée une seule fois.

@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.12.3 — 2026-12-10
+
+Lei, 1er temps : note de fin d'exercice D → S+ et monnaie du jeu (lei moldaves), d'après les maquettes validées du lot 12 (S3-note, S3-note-lent, X2). La boutique et le vestiaire arrivent au 2e temps.
+
+- Note de fin d'exercice (VALIDÉ par Léo) : score sur 100 = précision 80 (presque juste = ½) + rythme 10 + rattrapage 10. Notes : S+ 97 et plus sans faute, S 90, A 80, B 65, C 50, D en dessous. Tout juste mais lent = A : le temps ne fait que monter la note.
+- Rythme : temps moyen des bonnes réponses face à une cible par type (QCM 6 s, à taper 15 s, grammaire 12 s, case de conjugaison 5 s, forme isolée 7 s). La lecture audio est exclue du chrono. Pas de chrono en révisions (10 points d'office).
+- Rattrapage : +5 par élément déjà raté avant la session et réussi du premier coup, 10 au plus. Un deuxième essai après correction ne compte pas dans la note.
+- Lei pour 10 questions : D 1, C 3, B 5, A 8, S 12, S+ 16 ; 20 questions comptées au plus ; niveau du contenu et gains dégressifs comme l'XP (même élément le même jour ½, ¼, puis 0 ; mot maîtrisé ½). Autres gains : objectif du jour 10, tous les 7 jours de série 20, étape du voyage 50, palier de rang 100, record personnel battu 5. Les étapes et paliers déjà atteints sont crédités une fois.
+- Écran de fin (révisions, quiz, grammaire, conjugaisons) : tampon brodé de la note, détail précision / rythme / rattrapage, lei gagnés et tas de pièces qui tombent (idée de Léo) : plus de lei, plus gros tas (15 pièces au plus), moins de 1,5 s, petit tintement doux, un toucher passe l'animation, rien ne bouge si « Réduire les animations » est activé.
+- Profil : solde de lei et page « Comment gagner des lei » (X2). Pièce de 1 leu en pixel art (création originale).
+- Pas de nouvelle version de la base ni de la sauvegarde : les lei vont dans le journal `xpLog` existant (raison `lei:…`, clé unique, jamais comptée dans l'XP) ; les tentatives gardent leur temps de réflexion (`ms`, champ facultatif).
+- 19 nouveaux tests (seuils, rythme sans pénalité, rattrapage, barème, anti-farming, tas, chrono, crédit unique en base, record, bonus) : 309 au total.
+
 ## 0.12.0 — 2026-12-09
 
 Gamification, 2e étape (phase 4) : le voyage à travers la Moldavie, les rangs à paliers, les récompenses et les alliés, d'après les maquettes validées du lot 9 (A0, A1, A2, S5, M0, M7).

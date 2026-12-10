@@ -90,7 +90,7 @@ export async function parseBackup(text: string): Promise<ParsedBackup> {
       schemaVersion: file.schemaVersion,
       cards: arr('cards').length,
       reviews: arr('reviewLog').length,
-      xp: arr('xpLog').reduce<number>((n, e) => n + (Number((e as { amount?: number }).amount) || 0), 0),
+      xp: arr('xpLog').filter((e) => !String((e as { reason?: string }).reason ?? '').startsWith('lei:')).reduce<number>((n, e) => n + (Number((e as { amount?: number }).amount) || 0), 0),
     },
   }
 }

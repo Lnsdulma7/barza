@@ -1,6 +1,7 @@
 // Prononciation par la synthèse vocale du système (voix roumaine de Google sur Android).
 import { db, DEFAULT_SETTINGS } from '../db/db'
 import { afterSfx } from './sfx'
+import { chrono } from '../engine/chrono'
 
 let voices: SpeechSynthesisVoice[] = []
 function loadVoices() {
@@ -26,6 +27,9 @@ export async function speakRo(text: string, opts: { slower?: boolean; pitch?: nu
   if (opts.pitch) u.pitch = opts.pitch
   const voice = voices.find((v) => v.voiceURI === s.voiceURI) ?? voices.find((v) => v.lang.replace('_', '-').startsWith('ro'))
   if (voice) u.voice = voice
+  // Le temps d'écoute ne compte pas dans le rythme de la note de fin d'exercice.
+  u.onstart = () => chrono.pause()
+  u.onend = u.onerror = () => chrono.resume()
   await afterSfx()
   window.speechSynthesis.cancel()
   window.speechSynthesis.speak(u)

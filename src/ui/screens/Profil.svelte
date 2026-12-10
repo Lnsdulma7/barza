@@ -16,11 +16,17 @@
   import { ALLIES, STAGES } from '../../db/journey-data'
   import { journeyLive } from '../voyage/store'
   import Cigogne from '../Cigogne.svelte'
+  import Leu from '../lei/Leu.svelte'
+  import LeiBareme from '../lei/LeiBareme.svelte'
+  import { leiBalance, syncLeiBonuses } from '../../db/lei-data'
 
   const journey = journeyLive()
   // M0 · Profil (maquette M0-rang, lot 9) : rang à paliers, étape, chiffres clés et entrées vers M1 (statistiques), M2 (objectifs CECR), M3 (erreurs).
   const progress = liveQuery(() => loadProgressContext())
-  onMount(() => { syncCanDo() })
+  onMount(() => { syncCanDo(); syncLeiBonuses() })
+  // Lei (v0.12.3) : solde ; la boutique et le vestiaire arrivent dans la version suivante.
+  const lei = liveQuery(() => leiBalance())
+  let leiOpen = $state(false)
   let hub = $derived.by(() => {
     const c = $progress
     if (!c) return null
@@ -142,6 +148,12 @@
         <div><b style:color={GIVRE}>{$xp.streak.freezes}</b><span>gel{$xp.streak.freezes > 1 ? 's' : ''}</span></div>
       </div>
     {/if}
+    <div class="lei">
+      <Leu size={28} />
+      <span class="lei-txt"><b>{($lei ?? 0).toLocaleString('fr-FR')} lei</b><span class="muted small12">Boutique et vestiaire : bientôt</span></span>
+      <button class="lei-link" onclick={() => (leiOpen = true)}>Comment gagner des lei →</button>
+    </div>
+    {#if leiOpen}<LeiBareme onclose={() => (leiOpen = false)} />{/if}
     {#if hub}
       <div class="tiles">
         {#if $journey}<a href="#/accueil/voyage"><b>{$journey.journey.stage.name}</b><span>étape {$journey.journey.index + 1} sur {STAGES.length}</span></a>{/if}
@@ -272,6 +284,10 @@
   .goal-btn { min-height: 44px; background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--radius-s); padding: 0 12px; color: var(--text); font-weight: 600; cursor: pointer; }
   .tiles > * { flex: 1; color: var(--text); text-decoration: none; display: flex; flex-direction: column; align-items: center; background: var(--surface-2); border-radius: 8px; padding: 8px 4px; }
   .tiles b { font-family: var(--font-title); font-size: 20px; text-align: center; }
+  .lei { display: flex; align-items: center; gap: 10px; padding: 8px 0 2px; border-top: 1px solid var(--line); margin-top: 6px; }
+  .lei-txt { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .lei-txt b { color: var(--ocre); font-size: 16px; }
+  .lei-link { min-height: 44px; background: none; border: 0; padding: 0; color: var(--ocre); font-size: 13px; font-weight: 600; cursor: pointer; text-align: right; }
   .rank-top { display: flex; gap: 14px; align-items: center; }
   .rank-txt { flex: 1; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
   .bar { height: 6px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
