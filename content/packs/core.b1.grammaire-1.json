@@ -3,7 +3,7 @@
   "formatVersion": 1,
   "pack": {
     "id": "core.b1.grammaire-1",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "title": "Grammaire · cas, pronoms et nombres",
     "level": "B1",
     "tags": [
@@ -17,6 +17,11 @@
         "version": "1.0.0",
         "date": "2026-12-09",
         "note": "Premier lot : 8 leçons, 64 exercices. Relecture indépendante : tableau des combinaisons corrigé (mi le, ți le… sans trait d'union), « telefon » neutre, règles précisées (pe + reprise, ni-/vi-/li-, « de » après la centaine, féminin du génitif), variantes ajoutées (N-am văzut-o, ordres alternatifs), distracteurs ambigus remplacés, « a ști » remplacé par « a cunoaște »."
+      },
+      {
+        "version": "1.1.0",
+        "date": "2026-12-10",
+        "note": "Leçons réécrites pour être plus pédagogiques : l'idée en partant du français, une scène de la vraie vie, la règle pas à pas avec petits tests, à retenir, mots de grammaire reliés au glossaire. IDs inchangés."
       }
     ]
   },
@@ -28,10 +33,10 @@
       "tags": [
         "gram:genitif-datif"
       ],
-      "fr": "Le génitif-datif : les formes",
-      "title": "Le génitif-datif : les formes",
+      "fr": "« De » et « à » : la fin du mot change (vecinului, mamei)",
+      "title": "« De » et « à » : la fin du mot change (vecinului, mamei)",
       "teaser": "casa vecinului · cartea Mariei · jucăriile copiilor",
-      "body": "Le génitif (« de ») et le datif (« à ») ont **la même forme**. Elle se colle à la fin du nom, à la place de l'article défini.\n\n| | Nominatif | Génitif-datif |\n|---|---|---|\n| masc., neutre sg | vecinul, fratele | vecin**ului**, frate**lui** |\n| féminin sg | casa, mama | cas**ei**, mam**ei** |\n| pluriel | vecinii, casele | vecini**lor**, case**lor** |\n\n**Féminin singulier**, règle pratique pour la plupart des noms : on part du pluriel et on ajoute **-i** : *carte → cărți → cărț**ii***, *soră → surori → surori**i***, *fată → fete → fet**ei*** (le pluriel *fete* + i).\n\n**Prénoms et parenté** : *lui* devant un nom masculin (*lui Ion*, *lui tata*), *-ei* sur un prénom féminin en -a (*Mariei*, *Anei*).\n\nIndéfini : **unui** (m., n.), **unei** (f.), **unor** (pl.).",
+      "body": "- Une seule forme pour « de » et pour « à ».\n- Masculin, neutre : **-ului**, **-lui** ; pluriel : **-lor**.\n- Féminin : le pluriel + **-i** (*case → casei*).\n- Prénom masculin : **lui** devant (*lui Ion*).\n\n| | le, la, les | de… / à… |\n|---|---|---|\n| masc., neutre sg | vecinul, fratele | vecin**ului**, frate**lui** |\n| féminin sg | casa, mama | cas**ei**, mam**ei** |\n| pluriel | vecinii, casele | vecini**lor**, case**lor** |",
       "examples": [
         {
           "ro": "Mașina vecinului e în fața porții.",
@@ -63,7 +68,68 @@
       ],
       "review": {
         "status": "ok"
-      }
+      },
+      "idea": "En français, on dit *la maison **du** voisin* et *je donne **à** maman*. Le roumain n'a besoin ni de « de » ni de « à » : il **change la fin du nom**. Et bonne nouvelle : c'est **la même forme** pour les deux. *mamei* veut dire « de maman » ou « à maman », selon la phrase.",
+      "scene": {
+        "where": "au marché central de Chișinău",
+        "lines": [
+          {
+            "who": "Lilia",
+            "ro": "A cui e mașina asta?",
+            "fr": "À qui est cette voiture ?"
+          },
+          {
+            "who": "Toi",
+            "ro": "E mașina vecinului.",
+            "fr": "C'est la voiture du voisin."
+          },
+          {
+            "who": "Lilia",
+            "ro": "Și florile astea?",
+            "fr": "Et ces fleurs ?"
+          },
+          {
+            "who": "Toi",
+            "ro": "Sunt pentru ziua mamei.",
+            "fr": "C'est pour l'anniversaire de maman."
+          }
+        ],
+        "note": "*vecinului* = du voisin, *mamei* = de maman. Pas de petit mot « de » : c'est la fin du mot qui fait le travail. Tu en as besoin dès que tu parles de la famille : la maison de bunica, la voiture du frère, l'anniversaire de maman…"
+      },
+      "steps": [
+        {
+          "title": "Une seule forme pour « de » et « à »",
+          "body": "Le roumain a deux [[cas]] qui ont la même forme : le [[génitif#genitif]] (« de » : *la maison du voisin*) et le [[datif]] (« à » : *je donne au voisin*). On les apprend donc ensemble.\n- *casa **vecinului*** = la maison **du voisin**\n- *Îi dau **vecinului** cheia.* = Je donne la clé **au voisin**.\n\nC'est le même mot, *vecinului*. Le reste de la phrase dit si c'est « de » ou « à ».",
+          "check": {
+            "q": "Dans *cartea **Mariei*** et dans *Îi scriu **Mariei***, que veut dire *Mariei* ?",
+            "a": "« de Maria » dans le premier (le livre de Maria), « à Maria » dans le second (j'écris à Maria)."
+          }
+        },
+        {
+          "title": "Masculin et neutre : -ului ; pluriel : -lor",
+          "body": "On part de la forme avec l'[[article défini#article-defini]] (le « le » collé à la fin : *vecin**ul***, *frate**le***) :\n\n| le … | du … / au … |\n|---|---|\n| vecin**ul** (le voisin) | vecin**ului** |\n| frate**le** (le frère) | frate**lui** |\n| scaun**ul** (la chaise) | scaun**ului** |\n\nAu **pluriel**, tous les genres font pareil : on ajoute **-lor** à la forme « les … » :\n\n| les … | des … / aux … |\n|---|---|\n| vecinii | vecini**lor** |\n| casele | case**lor** |\n| copiii | copii**lor** |",
+          "check": {
+            "q": "« Les jouets **des enfants** » (*copiii* = les enfants, *jucăriile* = les jouets) ?",
+            "a": "*jucăriile **copiilor***."
+          }
+        },
+        {
+          "title": "Féminin singulier : pars du pluriel",
+          "body": "C'est la seule partie un peu délicate. L'astuce : prends le **pluriel** (*des filles, des maisons*) et ajoute **-i** :\n\n| une… | des… | de la… / à la… |\n|---|---|---|\n| fată (fille) | fete | **fetei** |\n| casă (maison) | case | **casei** |\n| carte (livre) | cărți | **cărții** |\n| soră (sœur) | surori | **surorii** |\n\nDe même : *mama → **mamei***, *bunica → **bunicii***.",
+          "check": {
+            "q": "*soră* (sœur) a pour pluriel *surori*. Comment dire « la chambre **de la sœur** » ? (*camera* = la chambre)",
+            "a": "*camera **surorii***."
+          }
+        },
+        {
+          "title": "Prénoms, « un » et « une »",
+          "body": "Devant un **prénom masculin** ou *tata*, le mot ne change pas : on met **lui** devant : *casa **lui Ion***, *mașina **lui tata***.\n\nLes **prénoms féminins** en *-a* prennent **-ei** : *Maria → **Mariei***, *Ana → **Anei***.\n\nAvec *un, o* ([[article indéfini#article-indefini]]) : **unui** (masc., neutre), **unei** (fém.), **unor** (pluriel) : *casa **unui** prieten* (la maison d'un ami).",
+          "check": {
+            "q": "« La voiture de Ion » ?",
+            "a": "*mașina **lui Ion***."
+          }
+        }
+      ]
     },
     {
       "type": "exercise",
@@ -258,10 +324,10 @@
       "tags": [
         "gram:article-possessif"
       ],
-      "fr": "L'article possessif al, a, ai, ale",
-      "title": "L'article possessif al, a, ai, ale",
+      "fr": "Al, a, ai, ale : le petit pont du « de » (un prieten al lui Ion)",
+      "title": "Al, a, ai, ale : le petit pont du « de » (un prieten al lui Ion)",
       "teaser": "un prieten al lui Ion · Casa e a părinților.",
-      "body": "Quand le nom possédé **n'a pas l'article défini collé juste avant** le génitif, on ajoute **al, a, ai, ale**. Il s'accorde avec **l'objet possédé**, jamais avec le possesseur.\n\n| Objet possédé | Singulier | Pluriel |\n|---|---|---|\n| masculin | **al** | **ai** |\n| neutre | **al** | **ale** |\n| féminin | **a** | **ale** |\n\nOn l'emploie :\n- après un article indéfini : *un prieten **al** lui Ion*, *o colegă **a** mamei* ;\n- après un verbe : *Casa e **a** părinților mei.* ;\n- quand un mot sépare le nom du génitif : *casa nouă **a** vecinului*.\n\nC'est aussi la base des possessifs : *al meu, a mea, ai mei, ale mele*.",
+      "body": "- Le petit pont **al, a, ai, ale** sert quand le nom et le « de » ne se touchent pas : après *un, o*, après *e*, ou avec un adjectif entre les deux.\n- Il s'accorde avec **la chose possédée**.\n\n| ce qu'on possède | un seul | plusieurs |\n|---|---|---|\n| masculin | **al** | **ai** |\n| neutre | **al** | **ale** |\n| féminin | **a** | **ale** |",
       "examples": [
         {
           "ro": "Un prieten al lui Ion vine diseară.",
@@ -293,7 +359,63 @@
       ],
       "review": {
         "status": "ok"
-      }
+      },
+      "before": [
+        "gram.cas.genitif-datif"
+      ],
+      "idea": "D'habitude, *la maison du voisin* se dit *casa vecinului* : les deux mots se touchent. Mais parfois ils ne peuvent pas se toucher : *une* maison du voisin, la maison *est* au voisin. Alors on ajoute un petit pont : **al, a, ai, ale**.",
+      "scene": {
+        "where": "au mariage d'une cousine, à Bălți",
+        "lines": [
+          {
+            "who": "Nicu",
+            "ro": "Cine e băiatul ăla?",
+            "fr": "C'est qui, ce garçon ?"
+          },
+          {
+            "who": "Toi",
+            "ro": "E un prieten al mirelui.",
+            "fr": "C'est un ami du marié."
+          },
+          {
+            "who": "Nicu",
+            "ro": "Și mașina albă e a lui?",
+            "fr": "Et la voiture blanche, c'est la sienne ?"
+          },
+          {
+            "who": "Toi",
+            "ro": "Nu, e a nașilor.",
+            "fr": "Non, c'est celle des parrains."
+          }
+        ],
+        "note": "*un prieten **al** mirelui* : à cause de *un*, on ne peut pas coller *prieten* et *mirelui*, donc on ajoute *al*. *e **a** nașilor* : après *e* (est), pareil. Tu t'en serviras pour présenter les gens : un ami de…, une collègue de…, un cousin de…"
+      },
+      "steps": [
+        {
+          "title": "Quand faut-il le petit pont ?",
+          "body": "Le [[génitif#genitif]] (« de ») se colle directement à un nom qui a son article collé : *casa vecinului*. Il faut **al, a, ai, ale** dans les autres cas :\n- après **un, o** : *un prieten **al** lui Ion* (un ami de Ion) ;\n- après **e, sunt** (est, sont) : *Casa e **a** părinților.* (La maison est aux parents.) ;\n- quand un adjectif se glisse entre les deux : *casa nouă **a** vecinului* (la nouvelle maison du voisin).",
+          "check": {
+            "q": "Faut-il *al* ou *a* dans « *mașina … vecinului* » (la voiture du voisin) ?",
+            "a": "Non : *mașina* a son article collé (*-a*) et touche *vecinului*. On dit *mașina vecinului*."
+          }
+        },
+        {
+          "title": "Il s'accorde avec ce qu'on possède",
+          "body": "Le choix entre *al, a, ai, ale* dépend de **la chose possédée**, jamais du propriétaire. C'est comme *le mien, la mienne* en français.\n\n| ce qu'on possède | un seul | plusieurs |\n|---|---|---|\n| masculin | **al** | **ai** |\n| neutre | **al** | **ale** |\n| féminin | **a** | **ale** |\n\n- *un prieten **al** Mariei* (un ami de Maria : *prieten* est masculin, même si Maria est une femme)\n- *o prietenă **a** lui Ion* (une amie de Ion)\n- *niște prieteni **ai** lui Ion* (des amis de Ion)\n- *niște cărți **ale** mamei* (des livres de maman)",
+          "check": {
+            "q": "« Une sœur de Nicu » (*o soră*) : *al, a, ai* ou *ale* ?",
+            "a": "*o soră **a** lui Nicu* : *soră* est féminin singulier."
+          }
+        },
+        {
+          "title": "« Le mien », « c'est à moi »",
+          "body": "Le même petit mot sert pour dire « c'est à moi » et « un de mes… » :\n- *Cartea e **a mea**.* (Le livre est à moi.)\n- *un prieten **al meu*** (un de mes amis, mot à mot « un ami le mien »)\n\n| | à moi | à toi |\n|---|---|---|\n| masc. sg | al meu | al tău |\n| fém. sg | a mea | a ta |\n| masc. pl | ai mei | ai tăi |\n| fém. pl | ale mele | ale tale |",
+          "check": {
+            "q": "« C'est un collègue à moi » (*un coleg*) ?",
+            "a": "*E un coleg **al meu**.*"
+          }
+        }
+      ]
     },
     {
       "type": "exercise",
@@ -496,10 +618,10 @@
       "tags": [
         "gram:datif"
       ],
-      "fr": "Le datif : donner, dire, plaire",
-      "title": "Le datif : donner, dire, plaire",
+      "fr": "Le datif : dire « à qui » (îi dau mamei, îmi place)",
+      "title": "Le datif : dire « à qui » (îi dau mamei, îmi place)",
       "teaser": "Îi dau mamei un cadou. · Copiilor le place.",
-      "body": "Le datif répond à **« à qui ? »**. Il a la même forme que le génitif : *mamei, fratelui, copiilor, lui Ion*.\n\nOn le trouve avec les verbes de don et de parole : **a da, a spune, a trimite, a arăta, a explica**…\n\nEt surtout avec les verbes où la personne est « à qui ça arrive » :\n- *a plăcea* : ***Mamei** îi place ceaiul.* (le thé plaît à maman)\n- *a trebui* : *Ce **îți** trebuie ?*\n- *a fi* + état : ***Copiilor** le e foame.*, *Mi-e dor de tine.*\n\nLe nom au datif est presque toujours **repris par un pronom** (*îi, le*) : *Îi dau **mamei** un cadou.* On verra ce point en détail dans la leçon sur la reprise.",
+      "body": "- Datif = la personne **« à qui »**.\n- On dit : petit pronom + verbe + nom au datif : ***Îi** dau **mamei** un cadou.*\n- *îmi place*, *îmi trebuie*, *mi-e frig* : la personne est au datif.",
       "examples": [
         {
           "ro": "Îi dau mamei un cadou.",
@@ -535,7 +657,63 @@
       "review": {
         "status": "natif-requis",
         "note": "Vérifier la note MD sur « la » + nom à la place du datif."
-      }
+      },
+      "before": [
+        "gram.cas.genitif-datif"
+      ],
+      "idea": "Le [[datif]], c'est simplement **la personne « à qui »** : à qui tu donnes, à qui tu parles, à qui quelque chose plaît. En français, on met « à » (*je donne **à** maman*). En roumain, on change la fin du mot (*mam**ei***) et on ajoute un petit pronom devant le verbe (*îi*) : ***Îi** dau **mamei** un cadou.*",
+      "scene": {
+        "where": "à table chez la belle-famille, à Cahul",
+        "lines": [
+          {
+            "who": "Belle-mère",
+            "ro": "Îți place zeama?",
+            "fr": "Elle te plaît, la zeamă ?"
+          },
+          {
+            "who": "Toi",
+            "ro": "Da, îmi place mult!",
+            "fr": "Oui, je l'aime beaucoup !"
+          },
+          {
+            "who": "Belle-mère",
+            "ro": "Dă-i și copilului puțină.",
+            "fr": "Donnes-en un peu à l'enfant aussi."
+          },
+          {
+            "who": "Toi",
+            "ro": "Imediat. Le mai trebuie ceva copiilor?",
+            "fr": "Tout de suite. Les enfants ont besoin d'autre chose ?"
+          }
+        ],
+        "note": "Quatre répliques, quatre datifs : *îți place* (ça te plaît), *îmi place* (ça me plaît), *dă-i copilului* (donne à l'enfant), *le trebuie copiilor* (il faut aux enfants). Sans le datif, impossible de dire ce qu'on aime, ce dont on a besoin, ou d'offrir quelque chose."
+      },
+      "steps": [
+        {
+          "title": "À quoi ça sert ?",
+          "body": "Chaque fois qu'en français tu peux poser la question **« à qui ? »**, c'est un datif :\n- *Je donne un cadeau **à maman**.* → à qui ? à maman.\n- *J'ai dit la vérité **aux enfants**.* → à qui ? aux enfants.\n- *Je **lui** écris.* → à qui ? à lui.\n\nLes verbes qui en ont le plus souvent besoin : **a da** (donner), **a spune** (dire), **a trimite** (envoyer), **a arăta** (montrer), **a explica** (expliquer), **a scrie** (écrire).",
+          "check": {
+            "q": "Dans « Je montre la ville **à mes amis** », où est le datif ?",
+            "a": "*à mes amis* (à qui ? à mes amis)."
+          }
+        },
+        {
+          "title": "Comment on le dit : deux morceaux",
+          "body": "Pour dire « à maman », le roumain utilise **deux morceaux** :\n- la **fin du nom** change : *mama → **mamei***, *copiii → **copiilor***, *Ion → **lui Ion*** (formes vues dans la leçon précédente) ;\n- un **petit pronom** devant le verbe annonce la personne : ***îi*** (à lui, à elle), ***le*** (à eux).\n\n| français | roumain |\n|---|---|\n| Je donne un cadeau à maman. | ***Îi** dau **mamei** un cadou.* |\n| Je l'ai dit aux enfants. | ***Le**-am spus **copiilor**.* |\n| J'écris à Ion. | ***Îi** scriu **lui Ion**.* |\n\nMot à mot : « je **lui** donne à maman ». Ça paraît répété, mais c'est la façon normale de parler (la [[reprise]]).",
+          "check": {
+            "q": "« J'envoie une lettre à grand-mère » (*bunica → bunicii*, *trimit* = j'envoie) ?",
+            "a": "***Îi** trimit **bunicii** o scrisoare.*"
+          }
+        },
+        {
+          "title": "« Ça me plaît », « il me faut », « j'ai froid »",
+          "body": "Certains verbes se construisent « à l'envers » par rapport au français. On ne dit pas *j'aime le thé* mais **« le thé me plaît »** : la personne est au datif.\n- *a plăcea* (plaire) : ***Îmi** place ceaiul.* (J'aime le thé.) ***Mamei îi** place ceaiul.* (Maman aime le thé.)\n- *a trebui* (falloir) : *Ce **îți** trebuie?* (De quoi as-tu besoin ?)\n- *a fi* + sensation : ***Mi**-e frig.* (J'ai froid.) ***Copiilor le** e foame.* (Les enfants ont faim.) ***Mi**-e dor de tine.* (Tu me manques.)\n\nLes petits pronoms « à moi, à toi… » sont ***îmi, îți, îi, ne, vă, le*** : la leçon « Je lui parle » les détaille.",
+          "check": {
+            "q": "Comment dire « J'ai froid » ?",
+            "a": "***Mi-e frig.*** (mot à mot « à moi est froid »)"
+          }
+        }
+      ]
     },
     {
       "type": "exercise",
@@ -743,10 +921,10 @@
       "tags": [
         "gram:pronom-cod"
       ],
-      "fr": "Les pronoms compléments directs",
-      "title": "Les pronoms compléments directs",
+      "fr": "Je le vois : les petits pronoms « qui ? quoi ? » (îl, o, îi, le)",
+      "title": "Je le vois : les petits pronoms « qui ? quoi ? » (îl, o, îi, le)",
       "teaser": "Te aștept. · L-am văzut. · Am văzut-o.",
-      "body": "Les pronoms COD courts se placent **avant le verbe** :\n\n| | sg | pl |\n|---|---|---|\n| 1re | **mă** | **ne** |\n| 2e | **te** | **vă** |\n| 3e m. | **îl** | **îi** |\n| 3e f. | **o** | **le** |\n\nAu **passé composé**, ils se raccourcissent et se collent à l'auxiliaire : *m-a văzut, te-a văzut, l-a văzut, ne-a văzut, v-a văzut, i-a văzut, le-a văzut*.\n\nException : **o** passe **après** le participe : *am văzut-**o***, *a sunat-**o***.\n\nÀ la négation, *nu* se colle aussi : ***Nu-l** cunosc.*, ***Nu-i** văd.*",
+      "body": "- Avant le verbe : ***îl** văd*, ***o** cunosc*.\n- Au passé composé : *m-a, te-a, l-a, i-a văzut*…\n- … mais ***o*** part à la fin : *a văzut-**o***.",
       "examples": [
         {
           "ro": "Te aștept la gară.",
@@ -778,7 +956,56 @@
       ],
       "review": {
         "status": "ok"
-      }
+      },
+      "idea": "Pour ne pas répéter un nom, le français dit *je **le** vois*, *je **la** connais*. Le roumain a les mêmes petits mots, placés aussi **avant le verbe** : ***îl** văd* (je le vois), ***o** cunosc* (je la connais).",
+      "scene": {
+        "where": "à la gare routière de Chișinău",
+        "lines": [
+          {
+            "who": "Andrei",
+            "ro": "Ai văzut-o pe Lilia?",
+            "fr": "Tu as vu Lilia ?"
+          },
+          {
+            "who": "Toi",
+            "ro": "Nu, n-am văzut-o. O aștept de o oră.",
+            "fr": "Non, je ne l'ai pas vue. Je l'attends depuis une heure."
+          },
+          {
+            "who": "Andrei",
+            "ro": "Și pe Nicu?",
+            "fr": "Et Nicu ?"
+          },
+          {
+            "who": "Toi",
+            "ro": "Pe el îl sun acum.",
+            "fr": "Lui, je l'appelle maintenant."
+          }
+        ],
+        "note": "*o* = la (Lilia), *îl* = le (Nicu). Sans ces petits mots, il faudrait répéter les prénoms à chaque phrase."
+      },
+      "steps": [
+        {
+          "title": "Les formes",
+          "body": "Ces pronoms remplacent le [[COD#cod]] : la personne ou la chose qu'on voit, qu'on appelle, qu'on attend… (la réponse à « qui ? » ou « quoi ? », sans « à »).\n\n| français | roumain |\n|---|---|\n| me | **mă** |\n| te | **te** |\n| le | **îl** |\n| la | **o** |\n| nous | **ne** |\n| vous | **vă** |\n| les (masc.) | **îi** |\n| les (fém.) | **le** |\n\nComme en français, ils se placent **avant le verbe** : ***Te** iubesc.* (Je t'aime.) ***Îi** cunosc.* (Je les connais.)",
+          "check": {
+            "q": "« Je la vois » ?",
+            "a": "***O** văd.*"
+          }
+        },
+        {
+          "title": "Au passé composé, ils raccourcissent",
+          "body": "Au [[passé composé#passe-compose]], le pronom se colle à *am, a, au…* avec un trait d'union, et perd une lettre :\n- *mă → **m-**a văzut* (il m'a vu)\n- *te → **te-**a văzut* (il t'a vu)\n- *îl → **l-**a văzut* (il l'a vu)\n- *îi → **i-**a văzut* (il les a vus)\n\nUne seule exception, ***o*** (la) : il part **après** le [[participe]] : *a văzut-**o*** (il l'a vue).",
+          "check": {
+            "q": "« Je l'ai appelée » (*am sunat* = j'ai appelé) ?",
+            "a": "*Am sunat-**o**.* Le *o* va après le participe."
+          }
+        },
+        {
+          "title": "Avec « ne… pas »",
+          "body": "*nu* (ne… pas) se colle lui aussi au pronom quand c'est possible :\n- ***Nu-l** cunosc.* (Je ne le connais pas.)\n- ***Nu-i** văd.* (Je ne les vois pas.)\n- ***Nu te** aud.* (Je ne t'entends pas.)"
+        }
+      ]
     },
     {
       "type": "exercise",
@@ -982,10 +1209,10 @@
       "tags": [
         "gram:pronom-coi"
       ],
-      "fr": "Les pronoms compléments indirects",
-      "title": "Les pronoms compléments indirects",
+      "fr": "Je lui parle : les petits pronoms « à qui ? » (îmi, îți, îi)",
+      "title": "Je lui parle : les petits pronoms « à qui ? » (îmi, îți, îi)",
       "teaser": "Îmi spui? · Ți-am dat. · Le place.",
-      "body": "Les pronoms datifs (« à moi, à toi… ») se placent aussi **avant le verbe** :\n\n| | sg | pl |\n|---|---|---|\n| 1re | **îmi** (mi-) | **ne** (ni-) |\n| 2e | **îți** (ți-) | **vă** (vi-) |\n| 3e | **îi** (i-) | **le** (li-) |\n\nAu **passé composé** : *mi-a dat, ți-a spus, i-am scris, ne-a adus, v-am trimis, le-a explicat*.\n\nLes formes *ni-, vi-, li-* n'apparaissent que devant un second pronom (*ni-l, vi-o, li-l*). Devant l'auxiliaire, on dit *ne-a, v-am, le-a*.\n\nCe sont les pronoms de *a plăcea*, *a trebui*, *a părea* : ***Îmi** place.* ***Îți** trebuie ceva?* ***Mi**-e frig.*\n\nAttention, *îi* sert à deux choses : COD masculin pluriel (*îi văd* : je les vois) et COI singulier (*îi dau* : je lui donne).",
+      "body": "- « À qui ? » : ***îmi, îți, îi, ne, vă, le***, avant le verbe.\n- Au passé composé : *mi-a dat, ți-a spus, i-am scris*.\n- *te văd* (qui ?) n'est pas *îți dau* (à qui ?).",
       "examples": [
         {
           "ro": "Îmi dai sarea, te rog?",
@@ -1017,7 +1244,59 @@
       ],
       "review": {
         "status": "ok"
-      }
+      },
+      "before": [
+        "gram.cas.datif-personnes",
+        "gram.pronoms.cod"
+      ],
+      "idea": "En français : *je **lui** parle*, *il **me** donne*. Ces petits mots répondent à « **à qui ?** » : c'est le [[datif]]. En roumain : ***îi** vorbesc*, ***îmi** dă*. Ils se placent aussi avant le verbe.",
+      "scene": {
+        "where": "à l'anniversaire de bunica",
+        "lines": [
+          {
+            "who": "Bunica",
+            "ro": "Ce mi-ai adus?",
+            "fr": "Qu'est-ce que tu m'as apporté ?"
+          },
+          {
+            "who": "Toi",
+            "ro": "Ți-am adus flori. Îți plac?",
+            "fr": "Je t'ai apporté des fleurs. Elles te plaisent ?"
+          },
+          {
+            "who": "Bunica",
+            "ro": "Îmi plac foarte mult! Mulțumesc!",
+            "fr": "Je les adore ! Merci !"
+          }
+        ],
+        "note": "*mi-* (à moi), *ți-* (à toi), *îți*, *îmi* : la personne qui reçoit, ou à qui ça plaît. C'est le duo de base pour offrir, remercier et dire ce qu'on aime."
+      },
+      "steps": [
+        {
+          "title": "Les formes",
+          "body": "| à qui ? | roumain |\n|---|---|\n| à moi | **îmi** |\n| à toi | **îți** |\n| à lui, à elle | **îi** |\n| à nous | **ne** |\n| à vous | **vă** |\n| à eux, à elles | **le** |\n\nIls se placent avant le verbe : ***Îmi** dai sarea?* (Tu me passes le sel ?) ***Îi** scriu mâine.* (Je lui écris demain.)",
+          "check": {
+            "q": "« Je te dis la vérité » (*spun adevărul* = je dis la vérité) ?",
+            "a": "***Îți** spun adevărul.*"
+          }
+        },
+        {
+          "title": "Au passé composé",
+          "body": "Devant *am, a…*, ils raccourcissent et prennent un trait d'union :\n- *îmi → **mi-**a dat* (il m'a donné)\n- *îți → **ți-**a spus* (il t'a dit)\n- *îi → **i-**am scris* (je lui ai écrit)\n- *ne → **ne-**a adus* (il nous a apporté)\n- *vă → **v-**am trimis* (je vous ai envoyé)\n- *le → **le-**a explicat* (il leur a expliqué)\n\nLes formes *ni-, vi-, li-* n'apparaissent que collées à un 2e pronom (*ni-l, vi-o*) : c'est la leçon « Je te le donne ».",
+          "check": {
+            "q": "« Il m'a dit » (*a spus* = il a dit) ?",
+            "a": "***Mi-a** spus.*"
+          }
+        },
+        {
+          "title": "Ne pas confondre avec mă, te",
+          "body": "En français, *te* sert pour « je **te** vois » et pour « je **te** donne ». En roumain, ce sont deux mots différents, selon la question :\n\n| question | moi | toi |\n|---|---|---|\n| **qui ? quoi ?** ([[COD#cod]]) | mă | te |\n| **à qui ?** ([[datif]]) | îmi | îți |\n\n- ***Te** văd.* (Je te vois : je vois qui ? toi.)\n- ***Îți** dau.* (Je te donne : je donne à qui ? à toi.)\n\nEt ***îi*** a deux sens : *îi văd* (je **les** vois) et *îi dau* (je **lui** donne).",
+          "check": {
+            "q": "« Je t'appelle » (*a suna* = appeler quelqu'un) : *te* ou *îți* ?",
+            "a": "***Te** sun.* On appelle qui ? toi. Pas de « à », donc *te*."
+          }
+        }
+      ]
     },
     {
       "type": "exercise",
@@ -1223,10 +1502,10 @@
       "tags": [
         "gram:reprise-complement"
       ],
-      "fr": "La reprise du complément : îl văd pe Ion",
-      "title": "La reprise du complément : îl văd pe Ion",
+      "fr": "Îl văd pe Ion : pourquoi un pronom en plus ?",
+      "title": "Îl văd pe Ion : pourquoi un pronom en plus ?",
       "teaser": "Îl văd pe Ion. · Îi dau lui Ion.",
-      "body": "En roumain, un complément **déjà connu** est annoncé (ou repris) par un pronom, en plus du nom. Ce n'est pas une faute : c'est obligatoire.\n\n**COD de personne avec *pe*** : le pronom est obligatoire.\n- ***Îl** văd **pe Ion**.* ***O** aștept **pe mama**.*\n- ***Pe colegii mei** **îi** cunosc bine.*\n\n**COD de chose placé en tête** : on le reprend aussi.\n- ***Cartea** **am citit-o** deja.*\n\n**COI au datif** : la reprise est la norme à l'oral.\n- ***Îi** dau **lui Ion** cheile.* ***Le**-am spus **copiilor**.*\n\n*pe* s'emploie devant un COD de **personne** (ou animal familier) défini : ***Îl** văd **pe** Ion*, mais *Văd **o** casă*.",
+      "body": "- *pe* + personne : pronom obligatoire : ***Îl** văd pe Ion.*\n- Chose connue en tête de phrase : pronom : *Cartea am citit-**o**.*\n- Personne au datif : presque toujours : ***Îi** dau lui Ion…*",
       "examples": [
         {
           "ro": "Îl aștept pe Andrei la gară.",
@@ -1258,7 +1537,55 @@
       ],
       "review": {
         "status": "ok"
-      }
+      },
+      "before": [
+        "gram.pronoms.cod",
+        "gram.pronoms.coi"
+      ],
+      "idea": "En roumain, on dit ***Îl** văd pe Ion*, mot à mot « je **le** vois Ion ». Ce n'est pas une répétition fautive : c'est **obligatoire** quand on parle d'une personne précise avec *pe*. Le petit pronom annonce la personne, un peu comme le français parlé : *tu **la** connais, Lilia ?*",
+      "scene": {
+        "where": "dans une marshrutka",
+        "lines": [
+          {
+            "who": "Lilia",
+            "ro": "O cunoști pe vecina nouă?",
+            "fr": "Tu connais la nouvelle voisine ?"
+          },
+          {
+            "who": "Toi",
+            "ro": "Da, o cunosc. Pe soțul ei nu-l cunosc.",
+            "fr": "Oui, je la connais. Son mari, je ne le connais pas."
+          },
+          {
+            "who": "Lilia",
+            "ro": "Îi spun lui Andrei să vină și el.",
+            "fr": "Je dis à Andrei de venir aussi."
+          }
+        ],
+        "note": "*O cunoști **pe** vecina* : « tu **la** connais, la voisine ». En français, on ne le dit qu'à l'oral familier. En roumain, c'est la norme, même à l'écrit."
+      },
+      "steps": [
+        {
+          "title": "« pe » + une personne : pronom obligatoire",
+          "body": "Devant une personne précise qui est [[COD#cod]] (Ion, maman, mon collègue), on met ***pe***, et on ajoute le petit pronom :\n- ***Îl** văd **pe** Ion.* (Je vois Ion.)\n- ***O** aștept **pe** mama.* (J'attends maman.)\n- ***Îi** cunosc **pe** colegii mei.* (Je connais mes collègues.)\n\nIci, *pe* ne veut pas dire « sur » : il signale juste « attention, une personne ». Pour une chose, ni *pe* ni pronom : *Văd **o casă**.*",
+          "check": {
+            "q": "« J'attends Nicu » (*aștept* = j'attends) ?",
+            "a": "***Îl** aștept **pe** Nicu.*"
+          }
+        },
+        {
+          "title": "Une chose déjà connue, placée en tête",
+          "body": "Quand la phrase commence par une chose dont on parle déjà, on la reprend aussi par un pronom, comme en français parlé (*le livre, je l'ai lu*) :\n- ***Cartea** am citit-**o** deja.* (Le livre, je l'ai déjà lu.)\n- ***Pâinea o** cumpăr eu.* (Le pain, c'est moi qui l'achète.)",
+          "check": {
+            "q": "« La soupe, je l'ai mangée » (*supa*, *am mâncat*) ?",
+            "a": "*Supa am mâncat-**o**.*"
+          }
+        },
+        {
+          "title": "Avec le « à qui » : presque toujours",
+          "body": "Avec une personne au [[datif]], on ajoute aussi ***îi*** ou ***le*** (voir la leçon sur le datif) :\n- ***Îi** dau **lui Ion** cheile.* (Je donne les clés à Ion.)\n- ***Le**-am spus **copiilor**.* (Je l'ai dit aux enfants.)\n\nSans le pronom, ce n'est pas faux, mais ça sonne raide."
+        }
+      ]
     },
     {
       "type": "exercise",
@@ -1768,7 +2095,7 @@
       "fr": "Compter : doi/două, « de » dès 20, prix et heures",
       "title": "Compter : doi/două, « de » dès 20, prix et heures",
       "teaser": "două mere · douăzeci de lei · la ora două",
-      "body": "**1 et 2 s'accordent** :\n- *un frate, **o** soră* ; seul : *unu, una*.\n- ***doi** frați*, ***două** surori*, ***două** scaune* (neutre pluriel = féminin). De même *doisprezece / douăsprezece*, *douăzeci și doi / douăzeci și două*.\n\n**À partir de 20, on ajoute *de*** : *nouăsprezece lei*, mais *douăzeci **de** lei*, *o sută **de** lei*, *douăzeci și cinci **de** ani*.\nAprès la centaine, le *de* disparaît si les deux derniers chiffres vont de 01 à 19 : *o sută cinci lei*, *o sută doisprezece lei*, mais *o sută douăzeci **de** lei*.\n\n**L'heure** est féminine : *e ora **unu***, *e ora **două***, *la ora trei și un sfert*, *la două fără zece*.\n\n**Prix** : *Cât costă?* – *Costă cincisprezece lei.* / *douăzeci și cinci **de** lei* ; les centimes : *bani*.",
+      "body": "- 1 et 2 s'accordent : *doi frați*, *două surori*.\n- **de** à partir de 20 : *douăzeci de lei*.\n- L'heure est féminine : *ora două*.",
       "examples": [
         {
           "ro": "Am doi frați și două surori.",
@@ -1800,7 +2127,60 @@
       ],
       "review": {
         "status": "ok"
-      }
+      },
+      "idea": "Trois réflexes suffisent : **1 et 2 changent** selon le [[genre]] (*doi frați*, *două surori*), on ajoute **de** à partir de 20 (*douăzeci **de** lei*), et l'**heure** se dit au féminin (*ora două*).",
+      "scene": {
+        "where": "au marché de Soroca",
+        "lines": [
+          {
+            "who": "Toi",
+            "ro": "Cât costă un kilogram de mere?",
+            "fr": "Combien coûte un kilo de pommes ?"
+          },
+          {
+            "who": "Vendeuse",
+            "ro": "Doisprezece lei.",
+            "fr": "Douze lei."
+          },
+          {
+            "who": "Toi",
+            "ro": "Dați-mi două kilograme. Și castraveții?",
+            "fr": "Donnez-m'en deux kilos. Et les concombres ?"
+          },
+          {
+            "who": "Vendeuse",
+            "ro": "Douăzeci și cinci de lei kilogramul.",
+            "fr": "Vingt-cinq lei le kilo."
+          }
+        ],
+        "note": "*două kilograme* (*kilogram* est neutre, donc *două* au pluriel), *doisprezece lei* (pas de *de* avant 20), *douăzeci și cinci **de** lei* (*de* à partir de 20). Au marché, les trois règles arrivent en dix secondes."
+      },
+      "steps": [
+        {
+          "title": "1 et 2 s'accordent",
+          "body": "Comme *un, une* en français, mais aussi pour 2 :\n\n| | masculin | féminin |\n|---|---|---|\n| 1 | **un** frate | **o** soră |\n| 2 | **doi** frați | **două** surori |\n| 12 | **doisprezece** frați | **douăsprezece** surori |\n| 22 | douăzeci și **doi** | douăzeci și **două** |\n\nUn nom [[neutre]] fait comme le masculin pour 1 (*un scaun*) et comme le féminin pour 2 (***două** scaune*). Sans nom, en comptant : *unu, doi*.",
+          "check": {
+            "q": "« Deux enfants » (*copii*, masculin) et « deux filles » (*fete*) ?",
+            "a": "***doi** copii*, ***două** fete*."
+          }
+        },
+        {
+          "title": "À partir de 20, on ajoute « de »",
+          "body": "De 1 à 19, le nom vient directement : *cinci lei*, *nouăsprezece ani*.\n\n**À partir de 20**, on ajoute ***de*** : *douăzeci **de** lei*, *o sută **de** ani*, *douăzeci și cinci **de** lei*.\n\nAprès 100, le *de* disparaît si le nombre finit par 01 à 19 : *o sută cinci lei*, mais *o sută douăzeci **de** lei*.",
+          "check": {
+            "q": "« 30 lei » et « 15 lei » ?",
+            "a": "*treizeci **de** lei* ; *cincisprezece lei* (pas de *de*)."
+          }
+        },
+        {
+          "title": "L'heure et les prix",
+          "body": "L'heure est féminine (*ora*) : *e ora **unu***, *e ora **două***, *la ora trei și un sfert* (à trois heures et quart), *la două fără zece* (à deux heures moins dix).\n\nLes prix : *Cât costă?* (Combien ça coûte ?) *Costă cincisprezece lei.* Les centimes s'appellent *bani*.",
+          "check": {
+            "q": "« À deux heures » ?",
+            "a": "*la ora **două***."
+          }
+        }
+      ]
     },
     {
       "type": "exercise",

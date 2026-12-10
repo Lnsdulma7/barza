@@ -2,6 +2,8 @@
   // C3 · Fiche temps ou mode : formation, emplois, exemples. Maquette validée le 2026-12-09.
   import fichesFile from '../../../content/conjugaisons/fiches-temps.json'
   import { liveQuery } from 'dexie'
+  import type { LessonScene, LessonStep } from '../../engine/content-types'
+  import LeconBlocs from '../LeconBlocs.svelte'
   import { loadConjContext } from '../../db/conj-data'
   import { pickTables, TENSE_BY_ID, TENSES, type TenseId } from '../../engine/conj'
   import { seededRng } from '../../engine/quiz'
@@ -10,7 +12,17 @@
   import { conjSession } from './state.svelte'
   import './conj.css'
 
-  interface Fiche { badges: string[]; formation: string; emplois: string; exemples: { ro: string; fr: string }[] }
+  /** formation/emplois (HTML) : ancienne fiche, affichée seulement si la version pas à pas manque. */
+  interface Fiche {
+    badges: string[]
+    formation: string
+    emplois: string
+    exemples: { ro: string; fr: string }[]
+    idee?: string
+    scene?: LessonScene
+    etapes?: LessonStep[]
+    retenir?: string
+  }
   const FICHES = fichesFile.fiches as Record<TenseId, Fiche>
 
   let { tense }: { tense: string } = $props()
@@ -43,16 +55,22 @@
 
   <div class="badges">{#each fiche.badges as b, i}<span class="cj-badge" class:ocre={i === 0}>{b}</span>{/each}</div>
 
+  {#if fiche.etapes?.length}
+    <div class="sec">
+      <LeconBlocs idea={fiche.idee} scene={fiche.scene} steps={fiche.etapes} recap={fiche.retenir} />
+    </div>
+  {:else}
+    <div class="sec">
+      <span class="cj-label">Formation</span>
+      <p>{@html fiche.formation}</p>
+    </div>
+    <div class="sec">
+      <span class="cj-label">Emplois</span>
+      <p>{@html fiche.emplois}</p>
+    </div>
+  {/if}
   <div class="sec">
-    <span class="cj-label">Formation</span>
-    <p>{@html fiche.formation}</p>
-  </div>
-  <div class="sec">
-    <span class="cj-label">Emplois</span>
-    <p>{@html fiche.emplois}</p>
-  </div>
-  <div class="sec">
-    <span class="cj-label">Exemples</span>
+    <span class="cj-label">Autres exemples</span>
     {#each fiche.exemples as ex}
       <div class="ex">
         <span class="grow"><span lang="ro" class="ro">{ex.ro}</span><span class="muted fr">{ex.fr}</span></span>
