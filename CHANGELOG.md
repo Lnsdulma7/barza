@@ -10,6 +10,7 @@ Corrections après usage sur le téléphone (retours de Léo sur les sons et les
 - Session du jour : toucher la carte la retourne, avec une animation de demi-tour (coupée si « Réduire les animations » est actif). Le bouton « Afficher la réponse » reste.
 - Son de victoire à la fin d'une session de révision, d'un quiz, d'une leçon de grammaire ou d'un exercice de conjugaison (sauf boss raté). Proposition recommandée « Petite hora », à valider sur la page d'écoute.
 - Barza claque du bec quand on la touche (accueil et Profil) : 5 cris en boucle, petite vibration et un sautillement (coupé si « Réduire les animations »). Piste recommandée « Claquements de bec », à valider sur la page d'écoute.
+- Flamme de la série plus jaune-orangée (orange #FF8C1A, cœur jaune #FFD23F), à l'accueil et en fin de session.
 - Plus d'ouverture automatique du clavier dans les exercices de saisie (quiz, leçons, conjugaisons) : il s'ouvre quand on touche la case. Les lettres ă â î ș ț ne l'ouvrent pas non plus si on n'est pas en train de taper.
 
 ## 0.12.0 — 2026-12-09
