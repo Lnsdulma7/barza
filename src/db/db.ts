@@ -47,6 +47,8 @@ export interface Profile {
   placement?: { level: string; at: Date } & Partial<Omit<PlacementResult, 'level' | 'at'>>
   /** Premier lancement terminé ou passé (O1-O6). Absent = parcours à proposer. */
   onboarding?: { version: number; at: Date }
+  /** Date d'anniversaire « MM-JJ » (fêtes, v0.13). Absente = celle de Léo, 08-07. */
+  birthday?: string
 }
 export interface Achievement { id: string; at: Date }
 /** Objectif « je peux… » (M2). `by` : qui l'a coché ; `off` : décoché par moi (l'app ne le recoche plus). */
