@@ -29,7 +29,8 @@ export interface Ally {
   register: string
   grammar: string
   themes: string
-  voice: { pitch: number; rate: number }
+  /** `gender` : voix d'homme ou de femme (2026-12-10). */
+  voice: { pitch: number; rate: number; gender?: 'm' | 'f' }
   lines: Line[]
   review: { status: 'ok' | 'doute' | 'natif-requis' }
 }

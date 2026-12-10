@@ -74,7 +74,7 @@ export function buildRows(packs: Pack[], cards: StoredCard[], now: Date): CardRo
       if (!own?.length) continue
       seen.add(item.id)
       own.sort((a, b) => (a.direction === b.direction ? 0 : a.direction === 'ro-fr' ? -1 : 1))
-      const forms = item.type === 'vocab' && item.forms ? Object.values(item.forms) : []
+      const forms = item.type === 'vocab' ? [...Object.values(item.forms ?? {}), ...(item.alt ?? []).map((a) => a.ro)] : []
       rows.push({
         item,
         cards: own,
