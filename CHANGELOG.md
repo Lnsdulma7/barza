@@ -13,7 +13,7 @@ Lei, 1er temps : note de fin d'exercice D → S+ et monnaie du jeu (lei moldaves
 - Écran de fin (révisions, quiz, grammaire, conjugaisons) : tampon brodé de la note, détail précision / rythme / rattrapage, lei gagnés et tas de pièces qui tombent (idée de Léo) : plus de lei, plus gros tas (15 pièces au plus), moins de 1,5 s, petit tintement doux, un toucher passe l'animation, rien ne bouge si « Réduire les animations » est activé.
 - Profil : solde de lei et page « Comment gagner des lei » (X2). Pièce de 1 leu en pixel art (création originale).
 - Pas de nouvelle version de la base ni de la sauvegarde : les lei vont dans le journal `xpLog` existant (raison `lei:…`, clé unique, jamais comptée dans l'XP) ; les tentatives gardent leur temps de réflexion (`ms`, champ facultatif).
-- 19 nouveaux tests (seuils, rythme sans pénalité, rattrapage, barème, anti-farming, tas, chrono, crédit unique en base, record, bonus)
+- 19 nouveaux tests (seuils, rythme sans pénalité, rattrapage, barème, anti-farming, tas, chrono, crédit unique en base, record, bonus).
 Musique d'ouverture.
 
 - « Point par point » (CHOISIE par Léo parmi 3 sur la page d'écoute) : au timbre Bois de l'app, une note par rang du losange qui se brode, un accord quand Barza surgit, une dernière note quand le titre monte. 1,3 s, générée en code (aucun fichier audio).
