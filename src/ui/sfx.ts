@@ -8,6 +8,11 @@ export type { SfxEvent }
 
 /** Timbre retenu pour toute l'app. */
 export const TIMBRE: Timbre = 'bois'
+// Timbre porté (vestiaire, v0.12.5) : Bois par défaut, Țambal ou Clochette achetés en boutique.
+let current: Timbre = TIMBRE
+export function setTimbre(t: string | undefined) {
+  current = t === 'tambal' || t === 'cloche' ? t : TIMBRE
+}
 const VOLUME = 0.55
 
 let ctx: AudioContext | undefined
@@ -134,7 +139,7 @@ export async function unlockAudio(ms = 300): Promise<boolean> {
 }
 
 /** Joue le motif d'un événement, sans lire les réglages (page d'essai, tests). */
-export function playMotif(ev: SfxEvent, timbre: Timbre = TIMBRE): boolean {
+export function playMotif(ev: SfxEvent, timbre: Timbre = current): boolean {
   const c = audio()
   if (!c || !master) return false
   const t = c.currentTime + 0.02

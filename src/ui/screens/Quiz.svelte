@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { chrono } from '../../engine/chrono'
   // S1 · Session de quiz (QCM, traduction à taper, phrase à trous, mots dans l'ordre),
   // S2 · correction, S6 · confirmation de sortie, S3 · fin de session. Maquettes validées le 2026-12-09.
   import { onDestroy, onMount, tick } from 'svelte'
@@ -73,6 +74,8 @@
   onMount(setup)
 
   let q = $derived<Question | undefined>(quiz.queue[0])
+  // Rythme de la note de fin d'exercice : le chrono part quand une question s'affiche.
+  $effect(() => { if (q) chrono.start() })
   let item = $derived(q ? items.get(q.itemId) : undefined)
   let finished = $derived(!loading && !q)
   // Son de victoire en fin de quiz (v0.12.1), une seule fois.
