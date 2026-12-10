@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.12.2 — 2026-12-10
+
+Animation d'ouverture, petit lot avant les cœurs (v0.13).
+
+- Ouverture « Point de croix » (VALIDÉE par Léo parmi 4 propositions) : un losange brodé rouge et ocre se dessine du centre vers les bords, puis la cigogne surgit au milieu, avec « Barza » et un salut selon l'heure (bună dimineața, bună ziua, bună seara). 1,2 s, en SVG et CSS : aucune image, vidéo ni bibliothèque en plus.
+- Jouée une fois par lancement de l'app, pas en revenant d'un autre onglet. Un toucher l'interrompt. L'app se charge pendant l'animation.
+- Animations réduites (réglage du Profil ou du téléphone) : écran fixe de 0,3 s, sans mouvement.
+- Fin de session : la mention « jamais de malus » disparaît, à la demande de Léo (les cœurs arrivent en v0.13).
+- 3 nouveaux tests (salut selon l’heure, losange, durée) : 294 au total.
+
 ## 0.12.1 — 2026-12-10
 
 Corrections après usage sur le téléphone (retours de Léo sur les sons et les interactions).

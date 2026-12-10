@@ -25,7 +25,7 @@
       <div class="line"><span class="muted">Déjà travaillés aujourd’hui ou maîtrisés ({sum.reduced.count})<span class="sub">comptent moins</span></span><span class="v dim">+{sum.reduced.xp}</span></div>
     {/if}
     {#if sum.errors}
-      <div class="line"><span class="muted">Erreurs ({sum.errors})<span class="sub">jamais de malus</span></span><span class="v dim">0</span></div>
+      <div class="line"><span class="muted">Erreurs ({sum.errors})</span><span class="v dim">0</span></div>
     {/if}
     <div class="sep"></div>
     <div class="total"><span class="bold">Total</span><span class="big">+{sum.total + bonus} XP</span></div>
