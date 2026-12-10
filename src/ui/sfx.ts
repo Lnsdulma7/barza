@@ -2,7 +2,7 @@
 // Les sons suivent le volume multimédia d'Android (une app web ne peut pas lire le mode silencieux)
 // et l'interrupteur « Sons » du Profil ; les vibrations suivent l'interrupteur « Vibrations ».
 import { db, DEFAULT_SETTINGS } from '../db/db'
-import { BASE_DECAY, MOTIFS, VIBRATIONS, masterGain, midiToHz, motifDuration, type SfxEvent, type Timbre } from '../engine/sfx-motifs'
+import { BASE_DECAY, CRIS, MOTIFS, VIBRATIONS, VIBRATION_CRI, clacks, masterGain, midiToHz, motifDuration, type SfxEvent, type Timbre } from '../engine/sfx-motifs'
 
 export type { SfxEvent }
 
@@ -125,8 +125,10 @@ export function playMotif(ev: SfxEvent, timbre: Timbre = TIMBRE): boolean {
   for (const [n, at, vel, len = 1] of motif.notes) {
     const note = timbre === 'tambal' && n > 90 ? n - 12 : n
     VOICES[timbre](c, master, midiToHz(note), t + at, vel, len)
+    if (motif.octave) VOICES[timbre](c, master, midiToHz(note + 12), t + at, vel * motif.octave, len * 0.8)
     if (motif.frost && timbre !== 'cloche') cloche(c, master, midiToHz(note + 12), t + at + 0.01, vel * 0.35, len * 0.6)
   }
+  for (const [n, at, vel, len = 1] of motif.bells ?? []) cloche(c, master, midiToHz(n), t + at, vel, len)
   busyUntil = performance.now() + motifDuration(ev, timbre) * 1000
   return true
 }
@@ -135,7 +137,7 @@ export function playMotif(ev: SfxEvent, timbre: Timbre = TIMBRE): boolean {
 export async function feedback(ev: SfxEvent): Promise<void> {
   const s = { ...DEFAULT_SETTINGS, ...(await db.settings.get('me')) }
   // Un palier (combo, objectif) suit le son de la réponse au lieu de le recouvrir.
-  if (ev === 'combo' || ev === 'objectif') await afterSfx()
+  if (ev === 'combo' || ev === 'objectif' || ev === 'fin') await afterSfx()
   if (s.sounds) {
     try {
       playMotif(ev)
@@ -149,6 +151,64 @@ export async function feedback(ev: SfxEvent): Promise<void> {
       navigator.vibrate(pattern)
     } catch {
       // Vibration refusée par le navigateur.
+    }
+  }
+}
+
+let noiseBuf: AudioBuffer | undefined
+/** Un claquement de bec : bruit très court filtré, plus un petit « toc » boisé. */
+function clack(c: AudioContext, out: AudioNode, t: number, v: number, f: number) {
+  if (!noiseBuf) {
+    noiseBuf = c.createBuffer(1, Math.floor(c.sampleRate * 0.1), c.sampleRate)
+    const d = noiseBuf.getChannelData(0)
+    for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1
+  }
+  const n = c.createBufferSource()
+  n.buffer = noiseBuf
+  const bp = c.createBiquadFilter()
+  bp.type = 'bandpass'
+  bp.frequency.value = f
+  bp.Q.value = 6
+  const g = c.createGain()
+  n.connect(bp)
+  bp.connect(g)
+  g.connect(out)
+  envelope(g, t, 0.001, v * 1.6, 0.025)
+  n.start(t)
+  n.stop(t + 0.06)
+  const o = c.createOscillator()
+  const og = c.createGain()
+  o.frequency.setValueAtTime(f * 0.42, t)
+  o.frequency.exponentialRampToValueAtTime(f * 0.3, t + 0.03)
+  o.connect(og)
+  og.connect(out)
+  envelope(og, t, 0.001, v * 0.5, 0.03)
+  o.start(t)
+  o.stop(t + 0.06)
+}
+
+let criIndex = 0
+/** Barza claque du bec quand on la touche : le cri suivant de la série, en boucle, et une petite vibration. */
+export async function cri(): Promise<void> {
+  const s = { ...DEFAULT_SETTINGS, ...(await db.settings.get('me')) }
+  const serie = CRIS[criIndex]
+  criIndex = (criIndex + 1) % CRIS.length
+  if (s.sounds) {
+    try {
+      const c = audio()
+      if (c && master) {
+        const t = c.currentTime + 0.02
+        for (const [at, f, v] of clacks(serie)) clack(c, master, t + at, v * 0.6, f)
+      }
+    } catch {
+      // Audio indisponible.
+    }
+  }
+  if (s.vibrations && typeof navigator !== 'undefined' && navigator.vibrate) {
+    try {
+      navigator.vibrate(VIBRATION_CRI)
+    } catch {
+      // Vibration refusée.
     }
   }
 }

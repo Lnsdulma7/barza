@@ -2,7 +2,7 @@
 
 ## 0.12.3 — 2026-12-10
 
-Fêtes du calendrier moldave (maquettes du lot 10 : A0-fete, E1, E2, E3, E4, A0-anniversaire). Numérotée après les PR ouvertes 0.12.1 et 0.12.2.
+Fêtes du calendrier moldave (maquettes du lot 10 : A0-fete, E1, E2, E3, E4, A0-anniversaire).
 
 - Fête du jour : carte brodée en haut de l'accueil, et la session du jour commence par elle. Elle reste tant qu'elle n'est pas faite, jusqu'à la fête suivante (l'ancienne reste rejouable depuis le calendrier). Aucune fête antérieure à l'installation de cette version n'est proposée.
 - Fiche de la fête (E1) : courte explication culturelle, note MD, phrases du jour avec l'audio. Session de 12 exercices sur les mots de la fête (QCM, à taper, à trous, ordre), qui compte dans l'XP et l'objectif du jour comme un quiz.
@@ -13,6 +13,29 @@ Fêtes du calendrier moldave (maquettes du lot 10 : A0-fete, E1, E2, E3, E4, A0-
 - Contenu : `content/fetes/` (calendrier + un pack par fête, 292 mots et expressions, 15 icônes pixel 16×16). Relecture indépendante par deux passes d'agent relecteur (35 corrections sur les 6 premiers packs, une trentaine sur les 9 suivants : genre de mărțișor, « Bogdaproste », « Să fim sănătoși! », le Hram du 14 octobre = Acoperământul Maicii Domnului et non la fête de la cathédrale, etc.) (naturel des exemples, « revelion » en minuscule, « casa de cultură », notes MD sur les calques du russe, dates de l'urat et du colindat en Moldavie, Métropoles de Moldavie et de Bessarabie). 27 éléments à faire vérifier par un natif (statut natif-requis ou doute). `npm run check:content` valide aussi les packs et le calendrier des fêtes.
 - Pas de nouvelle version de la base ni de la sauvegarde : fêtes faites dans `achievements` (« fete:craciun:2026 »), packs des fêtes installés seulement à l'ajout des mots, réinstallés au démarrage après l'import d'une sauvegarde.
 - 22 nouveaux tests (Pâques orthodoxe 2024-2030, règles de dates, fête en attente, ajout des mots, réinstallation) : 312 au total.
+
+## 0.12.2 — 2026-12-10
+
+Animation d'ouverture, petit lot avant les cœurs (v0.13).
+
+- Ouverture « Point de croix » (VALIDÉE par Léo parmi 4 propositions) : un losange brodé rouge et ocre se dessine du centre vers les bords, puis la cigogne surgit au milieu, avec « Barza » et un salut selon l'heure (bună dimineața, bună ziua, bună seara). 1,2 s, en SVG et CSS : aucune image, vidéo ni bibliothèque en plus.
+- Jouée une fois par lancement de l'app, pas en revenant d'un autre onglet. Un toucher l'interrompt. L'app se charge pendant l'animation.
+- Animations réduites (réglage du Profil ou du téléphone) : écran fixe de 0,3 s, sans mouvement.
+- Fin de session : la mention « jamais de malus » disparaît, à la demande de Léo (les cœurs arrivent en v0.13).
+- 3 nouveaux tests (salut selon l’heure, losange, durée) : 294 au total.
+
+## 0.12.1 — 2026-12-10
+
+Corrections après usage sur le téléphone (retours de Léo sur les sons et les interactions).
+
+- Équilibre des sons : la bonne réponse baisse d'environ 40 % ; l'erreur, trop grave pour un haut-parleur de téléphone, monte d'un cran et est doublée à l'octave, tout en restant deux notes douces qui descendent (jamais de buzzer).
+- Vibration d'erreur nettement plus forte : 70 ms, pause, 110 ms (au lieu de 40 ms). Le test de l'interrupteur « Vibrations » du Profil utilise ce motif.
+- Bonne réponse en vert sauge (`--juste`, #8FC489) au lieu de l'ocre, dans les quiz, les leçons et les conjugaisons. « Presque juste » reste ocre, l'erreur reste rouge.
+- Session du jour : toucher la carte la retourne, avec une animation de demi-tour (coupée si « Réduire les animations » est actif). Le bouton « Afficher la réponse » reste.
+- Son de victoire à la fin d'une session de révision, d'un quiz, d'une leçon de grammaire ou d'un exercice de conjugaison (sauf boss raté). « Clochettes » (choix de Léo) : trois clochettes qui montent, puis un accord Bois avec un voile cristallin.
+- Barza claque du bec quand on la touche (accueil et Profil) : 5 cris en boucle, petite vibration et un sautillement (coupé si « Réduire les animations »). « Claquements de bec » (choix de Léo), comme une vraie cigogne blanche.
+- Flamme de la série plus jaune-orangée (orange #FF8C1A, cœur jaune #FFD23F), à l'accueil et en fin de session.
+- Plus d'ouverture automatique du clavier dans les exercices de saisie (quiz, leçons, conjugaisons) : il s'ouvre quand on touche la case. Les lettres ă â î ș ț ne l'ouvrent pas non plus si on n'est pas en train de taper.
 
 ## 0.12.0 — 2026-12-09
 
