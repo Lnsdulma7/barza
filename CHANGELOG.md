@@ -8,8 +8,8 @@ Corrections après usage sur le téléphone (retours de Léo sur les sons et les
 - Vibration d'erreur nettement plus forte : 70 ms, pause, 110 ms (au lieu de 40 ms). Le test de l'interrupteur « Vibrations » du Profil utilise ce motif.
 - Bonne réponse en vert sauge (`--juste`, #8FC489) au lieu de l'ocre, dans les quiz, les leçons et les conjugaisons. « Presque juste » reste ocre, l'erreur reste rouge.
 - Session du jour : toucher la carte la retourne, avec une animation de demi-tour (coupée si « Réduire les animations » est actif). Le bouton « Afficher la réponse » reste.
-- Son de victoire à la fin d'une session de révision, d'un quiz, d'une leçon de grammaire ou d'un exercice de conjugaison (sauf boss raté). Proposition recommandée « Petite hora », à valider sur la page d'écoute.
-- Barza claque du bec quand on la touche (accueil et Profil) : 5 cris en boucle, petite vibration et un sautillement (coupé si « Réduire les animations »). Piste recommandée « Claquements de bec », à valider sur la page d'écoute.
+- Son de victoire à la fin d'une session de révision, d'un quiz, d'une leçon de grammaire ou d'un exercice de conjugaison (sauf boss raté). « Clochettes » (choix de Léo) : trois clochettes qui montent, puis un accord Bois avec un voile cristallin.
+- Barza claque du bec quand on la touche (accueil et Profil) : 5 cris en boucle, petite vibration et un sautillement (coupé si « Réduire les animations »). « Claquements de bec » (choix de Léo), comme une vraie cigogne blanche.
 - Flamme de la série plus jaune-orangée (orange #FF8C1A, cœur jaune #FFD23F), à l'accueil et en fin de session.
 - Plus d'ouverture automatique du clavier dans les exercices de saisie (quiz, leçons, conjugaisons) : il s'ouvre quand on touche la case. Les lettres ă â î ș ț ne l'ouvrent pas non plus si on n'est pas en train de taper.
 

@@ -20,6 +20,8 @@ export interface Motif {
   frost?: boolean
   /** Double chaque note à l'octave, à cette fraction de vélocité (présence sur un haut-parleur de téléphone). */
   octave?: number
+  /** Notes jouées en clochette, quel que soit le timbre (son de fin « Clochettes »). */
+  bells?: Note[]
 }
 
 export const MOTIFS: Record<SfxEvent, Motif> = {
@@ -35,8 +37,8 @@ export const MOTIFS: Record<SfxEvent, Motif> = {
   etape: { notes: [[74, 0, 0.55], [76, 0.12, 0.55], [77, 0.24, 0.6], [81, 0.36, 0.75], [79, 0.58, 0.6], [81, 0.7, 0.9, 2]] },
   victoire: { notes: [[67, 0, 0.6], [72, 0.1, 0.65], [76, 0.2, 0.7], [79, 0.3, 0.75], [84, 0.46, 1, 2.2], [76, 0.46, 0.5, 2.2], [79, 0.46, 0.55, 2.2]] },
   echec: { notes: [[76, 0, 0.45], [74, 0.18, 0.45], [72, 0.36, 0.5], [67, 0.6, 0.35, 1.8], [72, 0.6, 0.45, 1.8]] },
-  // « Petite hora » : une ronde rapide qui se pose sur un accord (page d'écoute v0.12.1).
-  fin: { notes: [[67, 0, 0.5], [69, 0.07, 0.5], [71, 0.14, 0.55], [72, 0.21, 0.6], [74, 0.3, 0.6], [72, 0.37, 0.55], [71, 0.44, 0.55], [72, 0.52, 0.65], [72, 0.66, 0.5, 2], [76, 0.66, 0.7, 2], [79, 0.66, 0.6, 2], [84, 0.66, 0.85, 2]] },
+  // « Clochettes » (V2, choisi par Léo le 2026-12-10) : trois clochettes qui montent, puis un accord Bois avec un voile cristallin.
+  fin: { bells: [[79, 0, 0.6], [84, 0.12, 0.65], [88, 0.24, 0.7], [96, 0.44, 0.5, 1.8]], notes: [[72, 0.42, 0.6, 2.2], [79, 0.42, 0.55, 2.2], [84, 0.42, 0.7, 2.4]] },
   coffre: { notes: [[72, 0, 0.4], [74, 0.035, 0.42], [76, 0.07, 0.44], [79, 0.105, 0.46], [81, 0.14, 0.48], [84, 0.175, 0.5], [86, 0.21, 0.52], [88, 0.245, 0.55], [96, 0.42, 0.6, 1.6], [100, 0.5, 0.55, 1.8]] },
 }
 
@@ -63,7 +65,11 @@ export const midiToHz = (n: number) => 440 * 2 ** ((n - 69) / 12)
 
 /** Durée totale d'un motif (dernière note + sa queue), en s. */
 export function motifDuration(ev: SfxEvent, timbre: Timbre): number {
-  return Math.max(...MOTIFS[ev].notes.map(([, at, , len = 1]) => at + BASE_DECAY[timbre] * len))
+  const m = MOTIFS[ev]
+  return Math.max(
+    ...m.notes.map(([, at, , len = 1]) => at + BASE_DECAY[timbre] * len),
+    ...(m.bells ?? []).map(([, at, , len = 1]) => at + BASE_DECAY.cloche * len),
+  )
 }
 
 /** Volume (0..1) du réglage vers le gain maître : courbe douce, plafonné bas. */

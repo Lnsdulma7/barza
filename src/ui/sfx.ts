@@ -128,6 +128,7 @@ export function playMotif(ev: SfxEvent, timbre: Timbre = TIMBRE): boolean {
     if (motif.octave) VOICES[timbre](c, master, midiToHz(note + 12), t + at, vel * motif.octave, len * 0.8)
     if (motif.frost && timbre !== 'cloche') cloche(c, master, midiToHz(note + 12), t + at + 0.01, vel * 0.35, len * 0.6)
   }
+  for (const [n, at, vel, len = 1] of motif.bells ?? []) cloche(c, master, midiToHz(n), t + at, vel, len)
   busyUntil = performance.now() + motifDuration(ev, timbre) * 1000
   return true
 }
