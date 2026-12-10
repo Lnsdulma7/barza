@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.12.5 — 2026-12-10
+## 0.12.6 — 2026-12-10
 
 Peaufinage des exercices après usage sur le téléphone (retours de Léo).
 
@@ -14,6 +14,15 @@ Peaufinage des exercices après usage sur le téléphone (retours de Léo).
 - Carnet de famille : chaque allié a un genre de voix. Les hommes (Nănașul Vasile, Vărul Andrei, Nea Nicu) parlent nettement plus grave ; si le téléphone a une vraie voix roumaine d'homme, elle est utilisée.
 - Pack « Famille et quotidien » 1.1.0 : « verișor » et « verișoară » ajoutés comme variantes de « văr » et « vară » (acceptées en traduction tapée, affichées sur la fiche « On dit aussi », trouvées par la recherche). Nouveau champ `alt` dans le schéma.
 - 11 nouveaux tests.
+
+## 0.12.5 — 2026-12-10
+
+Musique d'ouverture.
+
+- « Point par point » (CHOISIE par Léo parmi 3 sur la page d'écoute) : au timbre Bois de l'app, une note par rang du losange qui se brode, un accord quand Barza surgit, une dernière note quand le titre monte. 1,3 s, générée en code (aucun fichier audio).
+- Suit l'interrupteur Sons du Profil et le volume multimédia. Jouée aussi quand les animations sont réduites.
+- Chrome laisse jouer le son sans toucher l'écran pour une app installée sur l'écran d'accueil. Ailleurs, elle part si l'on touche l'animation ; sinon l'ouverture reste silencieuse, et le son ne part jamais en retard.
+- L'écran de l'icône au démarrage est celui d'Android : on n'y touche pas (choix de Léo).
 
 ## 0.12.3 — 2026-12-10
 

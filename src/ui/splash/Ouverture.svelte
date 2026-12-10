@@ -4,6 +4,7 @@
   // par lancement de l'app ; un toucher l'interrompt. Animations réduites : écran fixe 0,3 s.
   import contente from '../../assets/cigogne/contente.svg?raw'
   import { dureeOuverture, losange, salut } from '../../engine/salut'
+  import { feedback, unlockAudio } from '../sfx'
 
   let visible = $state(true)
   let sortie = $state(false)
@@ -14,6 +15,22 @@
   const points = losange()
   const bonjour = salut(new Date().getHours())
 
+  // Musique « Point par point » (v0.12.5), selon l'interrupteur Sons. Chrome laisse jouer le son sans geste
+  // pour une app installée sur l'écran d'accueil ; sinon elle part au premier toucher pendant l'animation.
+  // Rien n'est programmé tant que l'audio est bloqué : le son ne part jamais en retard, hors de l'ouverture.
+  let joue = false
+  async function musique() {
+    if (joue) return
+    if (!(await unlockAudio()) || joue) return
+    joue = true
+    void feedback('ouverture')
+  }
+  void musique()
+
+  function toucher() {
+    void musique()
+    fermer()
+  }
   function fermer() {
     if (sortie) return
     sortie = true
@@ -24,7 +41,7 @@
 
 {#if visible}
   <!-- svelte-ignore a11y_click_events_have_key_events -->
-  <div class="ouv" class:sortie class:fixe={reduire} onclick={fermer} role="presentation" aria-hidden="true">
+  <div class="ouv" class:sortie class:fixe={reduire} onclick={toucher} role="presentation" aria-hidden="true">
     <div class="bx">
       <svg class="los" viewBox="0 0 13 13" shape-rendering="crispEdges">
         {#each points as p}
