@@ -9,7 +9,7 @@ import { BarzaDB } from '../src/db/db'
 import { addItemToReviews, loadQuizConfig, recordQuizAnswer, saveQuizConfig } from '../src/db/quiz-data'
 import {
   acceptedForms, addToReviews, answerQuiz, buildQuestion, buildQuiz, DEFAULT_QUIZ_CONFIG, dueNowAfterMiss, findCloze,
-  grade, gradeText, isRetry, kindsFor, normalize, pickDistractors, QUIZ_KINDS, RETRY_GAP, seededRng, selectItems,
+  grade, gradeText, isRetry, kindsFor, normalize, orderExtras, pickDistractors, QUIZ_KINDS, RETRY_GAP, seededRng, selectItems,
   sentenceTiles, startQuiz, stripDiacritics, themeLabel, themeSlugs, WEAK_THEME, type Question,
 } from '../src/engine/quiz'
 
@@ -274,5 +274,57 @@ describe('quiz et base locale', () => {
     expect(after?.suspended).toBe(false)
     expect(after?.due).toEqual(now)
     expect(await addItemToReviews('voc.x.inconnu', now, base)).toBe(false)
+  })
+})
+
+describe('mots en trop dans « mots dans l’ordre » (2026-12-10)', () => {
+  const withOrder = items.filter((it) => kindsFor(it, items).includes('ordre'))
+
+  it('la difficulté monte : 0, puis 1, puis 2 mots en trop', () => {
+    expect([0, 1, 2, 3, 7].map(orderExtras)).toEqual([0, 1, 2, 2, 2])
+    const qs = buildQuiz(withOrder.slice(0, 6), items, { ...DEFAULT_QUIZ_CONFIG, auto: false, kinds: ['ordre'], length: 6 }, seededRng(3))
+    expect(qs.map((q) => q.extra ?? 0)).toEqual([0, 1, 2, 2, 2, 2])
+  })
+
+  it('les mots en trop ne sont pas dans la phrase, et la phrase reste faisable', () => {
+    for (const [i, it] of withOrder.slice(0, 20).entries()) {
+      const q = buildQuestion(it, 'ordre', items, seededRng(i + 1), 'k', { extra: 2 })
+      const words = q.answer.split(' ')
+      expect(q.tiles!.length).toBe(words.length + (q.extra ?? 0))
+      expect(q.extra).toBe(2)
+      const rest = [...q.tiles!]
+      for (const w of words) rest.splice(rest.indexOf(w), 1)
+      expect(rest).toHaveLength(2)
+      for (const w of rest) expect(words.map(normalize)).not.toContain(normalize(w))
+    }
+  })
+})
+
+describe('variantes acceptées (verișor, verișoară)', () => {
+  it('la traduction tapée accepte la variante', () => {
+    const q = buildQuestion(byId('voc.famille.vara-cousine'), 'taper', items, seededRng(1), 'k')
+    expect(gradeText('verișoară', q.accepted!)).toBe('juste')
+    expect(gradeText('vară', q.accepted!)).toBe('juste')
+  })
+})
+
+describe('erreur de quiz : en révision d’office (2026-12-10)', () => {
+  const q = buildQuestion(byId('voc.famille.socru'), 'taper', items, seededRng(1), 'k')
+
+  it('une carte nouvelle passe en tête des nouvelles', async () => {
+    const base = new BarzaDB('quiz-auto-new')
+    const c = newCard(q.itemId, 'ro-fr', now)
+    await base.cards.put(c)
+    expect(await recordQuizAnswer(q, 'faux', 'x', now, base)).toBe(true)
+    expect((await base.cards.get(c.id))?.createdAt.getTime()).toBe(0)
+  })
+
+  it('une carte suspendue reste suspendue, une réussite ne l’ajoute pas', async () => {
+    const base = new BarzaDB('quiz-auto-susp')
+    const c = seen(newCard(q.itemId, 'ro-fr', now), { suspended: true })
+    await base.cards.put(c)
+    expect(await recordQuizAnswer(q, 'faux', 'x', now, base)).toBe(false)
+    expect((await base.cards.get(c.id))?.suspended).toBe(true)
+    expect(await recordQuizAnswer(q, 'juste', 'socru', now, base)).toBe(false)
   })
 })

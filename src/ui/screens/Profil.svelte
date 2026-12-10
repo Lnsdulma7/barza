@@ -25,7 +25,7 @@
   // M0 · Profil (maquette M0-rang, lot 9) : rang à paliers, étape, chiffres clés et entrées vers M1 (statistiques), M2 (objectifs CECR), M3 (erreurs).
   const progress = liveQuery(() => loadProgressContext())
   onMount(() => { syncCanDo(); syncLeiBonuses() })
-  // Lei (v0.12.4) : solde, titre porté ; boutique et vestiaire (v0.12.5).
+  // Lei (v0.12.7) : solde, titre porté ; boutique et vestiaire (v0.12.7).
   const lei = liveQuery(() => leiBalance())
   let leiOpen = $state(false)
   let hub = $derived.by(() => {

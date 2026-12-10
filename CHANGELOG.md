@@ -1,19 +1,10 @@
 # Changelog
 
-## 0.12.5 — 2026-12-10
+## 0.12.7 — 2026-12-10
 
-Lei, 2e temps : la boutique et le vestiaire, d'après les maquettes validées du lot 12 (M0, M8, M9).
+### Note de fin d’exercice et lei (1er temps)
 
-- Boutique (Profil → Boutique) : solde, rayons (cigogne, thèmes, frises, sons, titres, utile), vente du jour à −20 % qui change chaque jour (ni thème ni gel), liste de souhaits avec la jauge « encore X lei ». Fiche de chaque objet avec aperçu : la cigogne qui le porte, l'écran d'accueil aux couleurs du thème, la frise, l'écoute du timbre, le titre sous ton nom. Si le solde ne suffit pas : ce qui manque et une estimation en jours à ton rythme.
-- Premier lot (prix VALIDÉS, niveau serré) : 4 accessoires à 350 lei (chapeau de paille, lunettes de soleil, perce-neige, cozonac, dessinés en pixel sur la cigogne), 2 thèmes complets à 1 600 lei (Nuit de Cricova, Iarnă), 3 frises à 500 lei (vigne, étoile, épis), 2 timbres à 700 lei (Țambal, Clochette), 5 titres à 150 lei (Ucenic, Călător, Vorbăreț, Povestitor, Gospodar), gel de série à 300 lei (un seul acheté en réserve, utilisé après les gels gagnés).
-- Vestiaire (Profil → Vestiaire) : ce que tu portes (accessoire, thème, frise, sons, titre) et tout ce que tu possèdes, achats et objets gagnés ensemble (sac de voyage d'Orhei). Un objet par emplacement.
-- Jamais de contenu d'apprentissage ni d'objet bonus de boss en vente ; pas d'alliés à vendre (tenues d'alliés plus tard).
-- 12 nouveaux tests (catalogue, vente du jour, achat unique, solde, gel en réserve et dans la série, vestiaire) : 325 au total.
-- Pas de nouvelle version de la base ni de la sauvegarde : un achat est une ligne `lei:achat` négative du journal `xpLog`, ce qu'on porte va dans le profil (`look`, `accessory`, `wish`).
-
-## 0.12.4 — 2026-12-10
-
-Lei, 1er temps : note de fin d'exercice D → S+ et monnaie du jeu (lei moldaves), d'après les maquettes validées du lot 12 (S3-note, S3-note-lent, X2). La boutique et le vestiaire arrivent au 2e temps.
+Lei, 1er temps : note de fin d'exercice D → S+ et monnaie du jeu (lei moldaves), d'après les maquettes validées du lot 12 (S3-note, S3-note-lent, X2). 
 
 - Note de fin d'exercice (VALIDÉ par Léo) : score sur 100 = précision 80 (presque juste = ½) + rythme 10 + rattrapage 10. Notes : S+ 97 et plus sans faute, S 90, A 80, B 65, C 50, D en dessous. Tout juste mais lent = A : le temps ne fait que monter la note.
 - Rythme : temps moyen des bonnes réponses face à une cible par type (QCM 6 s, à taper 15 s, grammaire 12 s, case de conjugaison 5 s, forme isolée 7 s). La lecture audio est exclue du chrono. Pas de chrono en révisions (10 points d'office).
@@ -22,13 +13,39 @@ Lei, 1er temps : note de fin d'exercice D → S+ et monnaie du jeu (lei moldaves
 - Écran de fin (révisions, quiz, grammaire, conjugaisons) : tampon brodé de la note, détail précision / rythme / rattrapage, lei gagnés et tas de pièces qui tombent (idée de Léo) : plus de lei, plus gros tas (15 pièces au plus), moins de 1,5 s, petit tintement doux, un toucher passe l'animation, rien ne bouge si « Réduire les animations » est activé.
 - Profil : solde de lei et page « Comment gagner des lei » (X2). Pièce de 1 leu en pixel art (création originale).
 - Pas de nouvelle version de la base ni de la sauvegarde : les lei vont dans le journal `xpLog` existant (raison `lei:…`, clé unique, jamais comptée dans l'XP) ; les tentatives gardent leur temps de réflexion (`ms`, champ facultatif).
-- 19 nouveaux tests (seuils, rythme sans pénalité, rattrapage, barème, anti-farming, tas, chrono, crédit unique en base, record, bonus) : 313 au total.
+- 19 nouveaux tests (seuils, rythme sans pénalité, rattrapage, barème, anti-farming, tas, chrono, crédit unique en base, record, bonus)
 Musique d'ouverture.
 
 - « Point par point » (CHOISIE par Léo parmi 3 sur la page d'écoute) : au timbre Bois de l'app, une note par rang du losange qui se brode, un accord quand Barza surgit, une dernière note quand le titre monte. 1,3 s, générée en code (aucun fichier audio).
 - Suit l'interrupteur Sons du Profil et le volume multimédia. Jouée aussi quand les animations sont réduites.
 - Chrome laisse jouer le son sans toucher l'écran pour une app installée sur l'écran d'accueil. Ailleurs, elle part si l'on touche l'animation ; sinon l'ouverture reste silencieuse, et le son ne part jamais en retard.
 - L'écran de l'icône au démarrage est celui d'Android : on n'y touche pas (choix de Léo).
+
+### Boutique et vestiaire (2e temps)
+
+Lei, 2e temps : la boutique et le vestiaire, d'après les maquettes validées du lot 12 (M0, M8, M9).
+
+- Boutique (Profil → Boutique) : solde, rayons (cigogne, thèmes, frises, sons, titres, utile), vente du jour à −20 % qui change chaque jour (ni thème ni gel), liste de souhaits avec la jauge « encore X lei ». Fiche de chaque objet avec aperçu : la cigogne qui le porte, l'écran d'accueil aux couleurs du thème, la frise, l'écoute du timbre, le titre sous ton nom. Si le solde ne suffit pas : ce qui manque et une estimation en jours à ton rythme.
+- Premier lot (prix VALIDÉS, niveau serré) : 4 accessoires à 350 lei (chapeau de paille, lunettes de soleil, perce-neige, cozonac, dessinés en pixel sur la cigogne), 2 thèmes complets à 1 600 lei (Nuit de Cricova, Iarnă), 3 frises à 500 lei (vigne, étoile, épis), 2 timbres à 700 lei (Țambal, Clochette), 5 titres à 150 lei (Ucenic, Călător, Vorbăreț, Povestitor, Gospodar), gel de série à 300 lei (un seul acheté en réserve, utilisé après les gels gagnés).
+- Vestiaire (Profil → Vestiaire) : ce que tu portes (accessoire, thème, frise, sons, titre) et tout ce que tu possèdes, achats et objets gagnés ensemble (sac de voyage d'Orhei). Un objet par emplacement.
+- Jamais de contenu d'apprentissage ni d'objet bonus de boss en vente ; pas d'alliés à vendre (tenues d'alliés plus tard).
+- 12 nouveaux tests (catalogue, vente du jour, achat unique, solde, gel en réserve et dans la série, vestiaire) : 358 au total.
+- Pas de nouvelle version de la base ni de la sauvegarde : un achat est une ligne `lei:achat` négative du journal `xpLog`, ce qu'on porte va dans le profil (`look`, `accessory`, `wish`).
+
+## 0.12.6 — 2026-12-10
+
+Peaufinage des exercices après usage sur le téléphone (retours de Léo).
+
+- Corrections variées : « Juste ! », « Bravo ! », « Bien joué ! », « Exact ! », « Bine! »… sans répéter deux fois de suite ; côté erreurs : « Pas encore », « Pas cette fois », « On y reviendra »… « Excellent ! » est réservé aux séries (5 bonnes réponses d'affilée et plus), avec un contour violet (`--excellent`). Quiz, leçons et conjugaisons.
+- Mots dans l'ordre : la difficulté monte dans le quiz. 1re phrase sans piège, 2e avec 1 mot en trop, ensuite 2 (d'abord une autre forme du même mot, puis des mots d'autres phrases). Une ligne prévient du nombre de mots à laisser de côté.
+- Une erreur de quiz part d'office en révision (plus de bouton « Ajouter aux révisions ») : carte apprise due tout de suite, carte nouvelle en tête des prochaines nouvelles ; une carte suspendue reste suspendue. La correction l'indique.
+- Bouton « Je ne sais pas » sous « Valider » : quiz (traduction, phrase à trous, ordre), leçons de grammaire, conjugaisons (tableau, roulette, boss ; pas en sprint). Dans un tableau, les cases vides comptent comme ratées, les autres sont corrigées.
+- « Continuer » coupe net la voix (et tout changement d'écran aussi).
+- Écran de fin : la ligne « comptent moins » devient « XP réduite : déjà vus aujourd'hui ou maîtrisés (n) ».
+- Mes cartes : les filtres Niveau, Thème, Pack et État s'ouvrent dans une feuille « Broderie » (titre Fraunces, frise, coches ocre) au lieu de la liste native d'Android. Badges : « En cours » bleu lin, « Nouvelle » turquoise.
+- Carnet de famille : chaque allié a un genre de voix. Les hommes (Nănașul Vasile, Vărul Andrei, Nea Nicu) parlent nettement plus grave ; si le téléphone a une vraie voix roumaine d'homme, elle est utilisée.
+- Pack « Famille et quotidien » 1.1.0 : « verișor » et « verișoară » ajoutés comme variantes de « văr » et « vară » (acceptées en traduction tapée, affichées sur la fiche « On dit aussi », trouvées par la recherche). Nouveau champ `alt` dans le schéma.
+- 11 nouveaux tests.
 
 ## 0.12.5 — 2026-12-10
 
@@ -134,7 +151,6 @@ Aussi dans cette version (vérification de l'ordre des réponses, PR 11) :
 - Vérification de l'ordre des réponses (signalé par Léo : « en compréhension orale, la bonne réponse était souvent la première ») : pas de biais trouvé. Test de niveau, quiz, grammaire et conjugaisons mélangent déjà les choix avec un Fisher-Yates correct, et le contenu n'est pas en cause puisqu'il est mélangé à l'affichage. Sur 70 000 tirages du bloc écoute, la bonne réponse sort en position 1 à 4 à 24,8 / 25,2 / 24,9 / 25,1 %.
 - Le test de niveau utilise désormais le même mélange que le reste de l'app (une seule implémentation).
 - 10 nouveaux tests de répartition des positions (test de niveau par bloc, QCM du quiz dans les deux sens, grammaire, conjugaisons) : 239 au total avec les rappels.
-
 
 ## 0.9.1 — 2026-12-09
 

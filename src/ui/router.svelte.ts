@@ -1,4 +1,6 @@
 // Routeur par hash (compatible GitHub Pages et hors-ligne) : #/reviser, #/profil…
+import { stopSpeech } from './speech'
+
 export const TABS = [
   { id: 'accueil', label: 'Accueil' },
   { id: 'reviser', label: 'Réviser' },
@@ -19,6 +21,8 @@ function parse(): { tab: TabId; sub: string } {
 export const route = $state(parse())
 
 window.addEventListener('hashchange', () => {
+  // Changer d'écran coupe la voix (2026-12-10).
+  stopSpeech()
   Object.assign(route, parse())
   window.scrollTo(0, 0)
 })

@@ -70,7 +70,7 @@ export interface XpEvent {
   /** Élément de contenu (mot, exercice, verbe) et type d'exercice : note de fin d'exercice (lei). */
   item?: string
   exercise?: string
-  /** Temps de réflexion chronométré (ms), depuis la v0.12.4. */
+  /** Temps de réflexion chronométré (ms), depuis la v0.12.7. */
   ms?: number
 }
 
@@ -274,7 +274,7 @@ export interface StreakState {
   yesterday: 'valide' | 'gel' | 'perdue' | 'rien'
   /** Longueur de la série perdue hier (bandeau « Nouvelle série »). */
   lostStreak: number
-  /** Gels achetés en boutique (v0.12.5) pas encore utilisés. */
+  /** Gels achetés en boutique (v0.12.7) pas encore utilisés. */
   boughtLeft: number
 }
 

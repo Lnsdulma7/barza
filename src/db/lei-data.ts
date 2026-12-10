@@ -1,4 +1,4 @@
-// Lei côté base locale (v0.12.4). Les lei sont rangés dans le journal `xpLog` avec une raison `lei:…`
+// Lei côté base locale (v0.12.7). Les lei sont rangés dans le journal `xpLog` avec une raison `lei:…`
 // (jamais comptée dans l'XP) et une clé unique : pas de nouvelle table, pas de migration de sauvegarde.
 // Solde = somme des lignes `lei:` (les achats de la boutique seront des lignes négatives).
 import { gradeSession, LEI_BONUS, RECORD_MIN_QUESTIONS, sessionLei, type Answer, type SessionGrade } from '../engine/lei'

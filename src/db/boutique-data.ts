@@ -1,4 +1,4 @@
-// Boutique et vestiaire côté base locale (v0.12.5). Un achat = une ligne `lei:achat` négative dans `xpLog`
+// Boutique et vestiaire côté base locale (v0.12.7). Un achat = une ligne `lei:achat` négative dans `xpLog`
 // (clé unique `achat:<objet>`, ou `achat:gel:<horodatage>` pour le gel, consommable). Ce qu'on porte va dans
 // le profil (`accessory`, `look`). Pas de nouvelle table, pas de migration de sauvegarde.
 import { BY_ID, canBuy, CATALOGUE, DEFAULT_LOOK, saleOfDay, type Emplacement, type Objet } from '../engine/boutique'

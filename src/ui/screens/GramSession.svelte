@@ -15,7 +15,8 @@
   import Combo from '../xp/Combo.svelte'
   import XpFin from '../xp/XpFin.svelte'
   import { go } from '../router.svelte'
-  import { canSpeak, speakRo } from '../speech'
+  import { canSpeak, speakRo, stopSpeech } from '../speech'
+  import { verdictTitle, type Title } from '../../engine/praise'
   import { answerFeedback, feedback } from '../sfx'
 
   /** `rappel` : 3 exercices tirés au hasard, pour la carte de révision de la leçon (« À revoir »). */
@@ -35,6 +36,8 @@
   let placed = $state<number[]>([])
   let verdict = $state<Verdict | undefined>(undefined)
   let given = $state('')
+  let title = $state<Title | undefined>(undefined)
+  let gaveUp = $state(false)
   let input = $state<HTMLInputElement | undefined>(undefined)
 
   let since = $state(new Date())
@@ -86,20 +89,27 @@
     placed = []
     verdict = undefined
     given = ''
+    title = undefined
+    gaveUp = false
   }
 
-  async function validate() {
-    if (!q || !ready || verdict) return
+  async function validate(giveUp = false) {
+    if (!q || (!ready && !giveUp) || verdict) return
     const answer: string | number =
       q.kind === 'error-spot' ? tokenPicked! : q.choices ? picked! : q.kind === 'order' ? placed.map((i) => q!.tokens![i]).join(' ') : typed
-    verdict = gradeGram(q, answer)
-    given = givenText(q, answer)
+    gaveUp = giveUp
+    verdict = giveUp ? 'faux' : gradeGram(q, answer)
+    given = giveUp ? '' : givenText(q, answer)
+    title = q.kind === 'error-spot' && verdict === 'juste' && s.combo + 1 < 5
+      ? { text: 'Bien vu !', tone: 'juste' }
+      : verdictTitle(verdict, verdict === 'juste' ? s.combo + 1 : 0, { gaveUp })
     answerFeedback(verdict)
     await recordGramAnswer($state.snapshot(q) as GramQuestion, verdict, given)
   }
 
   async function next() {
     if (!q || !verdict) return
+    stopSpeech()
     s = answerGram(s, verdict)
     reset()
     // Pas de focus automatique (v0.12.1) : le clavier s'ouvre seulement quand on touche la case.
@@ -127,7 +137,6 @@
   }
 
   let rate = $derived(s.total ? s.firstTry / s.total : 0)
-  const TITLES: Record<Verdict, string> = { juste: 'Juste !', presque: 'Presque juste', faux: 'Pas tout à fait' }
 </script>
 
 <svelte:window onkeydown={onKey} />
@@ -261,8 +270,8 @@
     {/if}
 
     {#if verdict}
-      <div class="feedback {verdict}" role="status">
-        <span class="v-title">{q.kind === 'error-spot' && verdict === 'juste' ? 'Bien vu !' : TITLES[verdict]}</span>
+      <div class="feedback {title?.tone ?? verdict}" role="status">
+        <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
         {#if verdict === 'faux' && given}
           <div class="pair"><span class="muted small12">{q.kind === 'error-spot' ? 'Tu as touché' : 'Ta réponse'}</span><span lang="ro" class="strike">{given}</span></div>
         {/if}
@@ -293,7 +302,12 @@
             {/each}
           </div>
         {/if}
-        <button class="btn block big" disabled={!ready} onclick={validate}>Valider</button>
+        <div class="actions">
+          <button class="btn big block" disabled={!ready} onclick={() => validate()}>Valider</button>
+          {#if isText || q.kind === 'order'}
+            <button class="dunno" onclick={() => validate(true)}>Je ne sais pas</button>
+          {/if}
+        </div>
       </div>
     {/if}
   </section>
@@ -372,6 +386,12 @@
   .v-title { font-family: var(--font-title); font-size: 22px; font-weight: 700; color: var(--juste); }
   .feedback.presque .v-title { color: var(--ocre); }
   .feedback.faux .v-title { color: var(--accent); }
+  .feedback.abandon { border-top-color: var(--text-2); }
+  .feedback.abandon .v-title { color: var(--text); }
+  .feedback.excellent { border-top-color: var(--excellent); border-color: color-mix(in srgb, var(--excellent) 55%, var(--line)); }
+  .feedback.excellent .v-title { color: var(--excellent); }
+  .actions { display: flex; flex-direction: column; gap: 2px; }
+  .dunno { align-self: center; background: none; border: 0; min-height: 44px; padding: 0 16px; font-size: 14px; font-weight: 600; color: var(--text-2); cursor: pointer; }
   .feedback p { margin: 0; }
   .explain { background: var(--surface-2); border-radius: 10px; padding: 10px 12px; line-height: 1.45; }
   .explain a { font-weight: 600; color: var(--accent); }

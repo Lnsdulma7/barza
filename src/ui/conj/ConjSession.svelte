@@ -15,13 +15,13 @@
   import Combo from '../xp/Combo.svelte'
   import XpFin from '../xp/XpFin.svelte'
   import { go } from '../router.svelte'
-  import { canSpeak, speakRo } from '../speech'
+  import { canSpeak, speakRo, stopSpeech } from '../speech'
+  import { verdictTitle, type Title } from '../../engine/praise'
   import { answerFeedback, feedback } from '../sfx'
   import { conjSession, type ConjSessionConfig } from './state.svelte'
   import './conj.css'
 
   const LETTERS = ['ă', 'â', 'î', 'ș', 'ț']
-  const VERDICTS: Record<Verdict, string> = { juste: 'Juste !', presque: 'Presque juste', faux: 'Pas tout à fait' }
 
   let cfg = $state<ConjSessionConfig | null>(null)
   let ctx = $state<ConjContext | null>(null)
@@ -61,6 +61,8 @@
   let prompts = $state<FormPrompt[]>([])
   let typed = $state('')
   let verdict = $state<Verdict | null>(null)
+  let title = $state<Title | undefined>(undefined)
+  let gaveUp = $state(false)
   let single = $state<HTMLInputElement | undefined>(undefined)
   let relaunches = $state(ROULETTE_RELAUNCHES)
   let history = $state<{ ok: Verdict; text: string; expected: string; what: string }[]>([])
@@ -153,15 +155,18 @@
 
   let tableReady = $derived(typedCells.length > 0 && typedCells.every((t) => t.trim()))
 
-  async function validateTable() {
-    if (!tableReady || cellVerdicts || !current || !currentTense) return
-    cellVerdicts = cells.map((c, i) => gradeForm(typedCells[i], c.accepted))
+  async function validateTable(giveUp = false) {
+    if ((!tableReady && !giveUp) || cellVerdicts || !current || !currentTense) return
+    // « Je ne sais pas » : les cases vides comptent comme ratées, les autres sont corrigées.
+    gaveUp = giveUp
+    cellVerdicts = cells.map((c, i) => (typedCells[i].trim() ? gradeForm(typedCells[i], c.accepted) : 'faux'))
     const ok = cellVerdicts.filter((v) => v !== 'faux').length
     answered += cells.length
     correct += ok
     const allGood = cellVerdicts.every((v) => v === 'juste')
     combo = allGood ? combo + 1 : 0
     bestCombo = Math.max(bestCombo, combo)
+    title = verdictTitle(allGood ? 'juste' : 'faux', combo)
     cells.forEach((c, i) => {
       if (cellVerdicts![i] === 'faux') misses = [...misses, { wrong: typedCells[i], right: c.expected, what: `${current!.inf} · ${TENSE_BY_ID[currentTense!].au} · ${c.person}` }]
     })
@@ -170,6 +175,9 @@
   }
 
   function nextTable() {
+    // « Continuer » coupe net la récitation (retour de Léo, 2026-12-10).
+    stopSpeech()
+    gaveUp = false
     index += 1
     if (index >= tables.length) finished = true
     else loadTable()
@@ -177,8 +185,10 @@
 
   // ————— Formes isolées —————
   function nextPrompt() {
+    stopSpeech()
     typed = ''
     verdict = null
+    gaveUp = false
     if (mode === 'boss') prompt = prompts[boss.index] ?? null
     else prompt = randomPrompt(verbs, cfg!.tenses, rng, prompt ?? undefined)
   }
@@ -189,9 +199,11 @@
     nextPrompt()
   }
 
-  async function validateSingle() {
-    if (!prompt || verdict || !typed.trim()) return
-    const v = gradeForm(typed, prompt.accepted)
+  async function validateSingle(giveUp = false) {
+    if (!prompt || verdict || (!typed.trim() && !giveUp)) return
+    if (giveUp) typed = ''
+    gaveUp = giveUp
+    const v: Verdict = giveUp ? 'faux' : gradeForm(typed, prompt.accepted)
     const what = `${prompt.inf} · ${TENSE_BY_ID[prompt.tense].au} · ${prompt.person}`
     answered += 1
     if (v !== 'faux') correct += 1
@@ -207,6 +219,7 @@
       nextPrompt()
       return
     }
+    title = verdictTitle(v, combo, { gaveUp: giveUp })
     verdict = v
     if (mode === 'boss') {
       boss = answerBoss(boss, v, total)
@@ -262,12 +275,14 @@
     if (v === 'juste') correct += 1
     combo = v === 'juste' ? combo + 1 : 0
     bestCombo = Math.max(bestCombo, combo)
+    title = verdictTitle(v, combo)
     answerFeedback(v)
     if (v === 'faux') misses = [...misses, { wrong: q.options[picked], right: q.options[q.answerIndex], what: q.before + '…' }]
     if (q.verbId && q.tense) recordForm({ verbId: q.verbId, tense: q.tense, expected: q.accepted[0] }, 'choix', v, q.options[picked])
   }
 
   function nextChoice() {
+    stopSpeech()
     index += 1
     picked = undefined
     verdict = null
@@ -308,6 +323,7 @@
   }
 
   function quit() {
+    stopSpeech()
     clearInterval(timer)
     conjSession.current = null
     go('apprendre', 'conjugaisons')
@@ -429,14 +445,14 @@
 
     {#if cellVerdicts}
       {@const ok = cellVerdicts.filter((v) => v !== 'faux').length}
-      <div class="panel" class:bad={ok < cells.length} role="status">
+      <div class="panel" class:bad={ok < cells.length} class:excellent={title?.tone === 'excellent'} role="status">
         <div class="panel-top"><span class="score">{ok} sur {cells.length}</span>{@render listen(cells.map((c) => c.expected).join(', '))}</div>
         {#if ok < cells.length}
           <p class="small14">Les formes ratées vont au journal d'erreurs, et ce tableau reviendra plus tôt.</p>
         {:else if cellVerdicts.some((v) => v === 'presque')}
           <p class="small14">Juste, attention aux diacritiques (ă, â, î, ș, ț).</p>
         {:else}
-          <p class="small14">Parfait.</p>
+          <p class="small14 praise" lang={title?.lang}>{title?.text ?? 'Parfait.'}</p>
         {/if}
         {#if current.alternations?.length && ok < cells.length}<p lang="ro" class="muted small12">Alternances : {current.alternations.join(' ; ')}</p>{/if}
         <button class="btn block cj-big" onclick={nextTable}>Continuer</button>
@@ -444,7 +460,10 @@
     {:else}
       <div class="bottom">
         {@render letters()}
-        <button class="btn block cj-big" disabled={!tableReady} onclick={validateTable}>Valider</button>
+        <div class="actions">
+          <button class="btn cj-big block" disabled={!tableReady} onclick={() => validateTable()}>Valider</button>
+          <button class="dunno" onclick={() => validateTable(true)}>Je ne sais pas</button>
+        </div>
       </div>
     {/if}
   </section>
@@ -464,8 +483,8 @@
     </div>
     <div class="grow"></div>
     {#if verdict}
-      <div class="panel" class:bad={verdict === 'faux'} class:mid={verdict === 'presque'} role="status">
-        <span class="v-title">{VERDICTS[verdict]}</span>
+      <div class="panel" class:bad={verdict === 'faux' && !gaveUp} class:mid={verdict === 'presque'} class:excellent={title?.tone === 'excellent'} class:abandon={gaveUp} role="status">
+        <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
         {#if verdict === 'faux'}<span class="small14">Ta réponse : <s lang="ro">{q.options[picked!]}</s></span>{/if}
         <div class="expected"><span class="grow2"><span lang="ro" class="bold">{q.before}{q.options[q.answerIndex]}{q.after}</span><span class="muted small14">{q.fr}</span></span>{@render listen(q.before + q.options[q.answerIndex] + q.after)}</div>
         {#if q.explain}<p class="small14">{q.explain}</p>{/if}
@@ -542,9 +561,9 @@
     <div class="grow"></div>
 
     {#if verdict}
-      <div class="panel" class:bad={verdict === 'faux'} class:mid={verdict === 'presque'} role="status">
-        <span class="v-title">{VERDICTS[verdict]}</span>
-        {#if verdict !== 'juste'}<span class="small14">Ta réponse : <s lang="ro">{typed}</s></span>{/if}
+      <div class="panel" class:bad={verdict === 'faux' && !gaveUp} class:mid={verdict === 'presque'} class:excellent={title?.tone === 'excellent'} class:abandon={gaveUp} role="status">
+        <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
+        {#if verdict !== 'juste' && !gaveUp}<span class="small14">Ta réponse : <s lang="ro">{typed}</s></span>{/if}
         <div class="expected"><span class="grow2"><span class="muted small12">{verdict === 'juste' ? 'Réponse' : 'Réponse attendue'}</span><span lang="ro" class="bold">{prompt.expected}</span>{#if prompt.accepted.length > 1}<span lang="ro" class="muted small12">aussi : {prompt.accepted.filter((a) => a !== prompt!.expected).join(', ')}</span>{/if}</span>{@render listen(prompt.expected)}</div>
         {#if verdict === 'presque'}<p class="small14">Juste, attention aux diacritiques.{mode === 'boss' ? ' Pas de cœur perdu.' : ''}</p>{/if}
         {#if mode === 'boss' && verdict === 'faux'}<p class="small14">{boss.hearts > 0 ? `Encore ${boss.hearts} cœur${boss.hearts > 1 ? 's' : ''}.` : 'Plus de cœur.'}</p>{/if}
@@ -553,7 +572,10 @@
     {:else}
       <div class="bottom">
         {@render letters()}
-        <button class="btn block cj-big" disabled={!typed.trim()} onclick={validateSingle}>Valider</button>
+        <div class="actions">
+          <button class="btn cj-big block" disabled={!typed.trim()} onclick={() => validateSingle()}>Valider</button>
+          {#if mode !== 'sprint'}<button class="dunno" onclick={() => validateSingle(true)}>Je ne sais pas</button>{/if}
+        </div>
       </div>
     {/if}
   </section>
@@ -610,6 +632,13 @@
   .panel-top { display: flex; align-items: center; justify-content: space-between; }
   .score { font-family: var(--font-title); font-size: 22px; font-weight: 700; color: var(--juste); }
   .panel.bad .score, .panel.bad .v-title { color: var(--accent); }
+  .panel.abandon { border-top-color: var(--text-2); }
+  .panel.abandon .v-title { color: var(--text); }
+  /* « Excellent » : réservé aux séries, en violet (2026-12-10). */
+  .panel.excellent { border-top-color: var(--excellent); border-color: color-mix(in srgb, var(--excellent) 55%, var(--line)); }
+  .panel.excellent .v-title, .panel.excellent .praise { color: var(--excellent); font-weight: 700; }
+  .actions { display: flex; flex-direction: column; gap: 2px; }
+  .dunno { align-self: center; background: none; border: 0; min-height: 44px; padding: 0 16px; font-size: 14px; font-weight: 600; color: var(--text-2); cursor: pointer; }
   .v-title { font-family: var(--font-title); font-size: 22px; font-weight: 700; color: var(--juste); }
   .expected { display: flex; align-items: center; gap: 12px; background: var(--surface-2); border-radius: 10px; padding: 10px 12px; }
   .sentence { font-family: var(--font-title); font-size: 23px; font-weight: 700; line-height: 1.4; margin: 6px 0 0; }

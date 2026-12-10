@@ -2,7 +2,7 @@
 // Calque extrait de la planche des accessoires (cigogne/gen-accessoires.py). Un seul porté à la fois.
 export type Accessoire = 'sac' | 'chapeau' | 'lunettes' | 'ghiocel' | 'cozonac'
 
-// Boutique (v0.12.5) : chapeau de paille, lunettes, perce-neige et cozonac, calques dessinés sur la grille de la cigogne.
+// Boutique (v0.12.7) : chapeau de paille, lunettes, perce-neige et cozonac, calques dessinés sur la grille de la cigogne.
 export const ACCESSOIRES: Record<Accessoire, { nom: string; avec?: string; calque: string }> = {
   sac: {
     nom: 'Sac de voyage',

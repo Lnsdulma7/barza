@@ -1,4 +1,4 @@
-// Boutique et vestiaire (2e temps des lei, v0.12.5). Logique pure, testée dans tests/boutique.test.ts.
+// Boutique et vestiaire (2e temps des lei, v0.12.7). Logique pure, testée dans tests/boutique.test.ts.
 // Prix VALIDÉS par Léo le 2026-12-10 (niveau « serré », environ 55 lei par jour en jouant normalement) :
 // titre 150, accessoire 350, frise 500, timbre 700, thème 1 600, gel 300 (un seul acheté en réserve).
 // Jamais de contenu d'apprentissage ni d'objet bonus de boss en vente (cartes validées).

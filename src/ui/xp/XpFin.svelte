@@ -25,7 +25,7 @@
     {#if bonus}<div class="line"><span class="muted">Rappel de leçon réussi</span><span class="v">+{bonus}</span></div>{/if}
     {#if sum.comboXp}<div class="line"><span class="muted">Bonus de combo</span><span class="v">+{sum.comboXp}</span></div>{/if}
     {#if sum.reduced.count}
-      <div class="line"><span class="muted">Déjà travaillés aujourd’hui ou maîtrisés ({sum.reduced.count})<span class="sub">comptent moins</span></span><span class="v dim">+{sum.reduced.xp}</span></div>
+      <div class="line"><span class="muted">XP réduite : déjà vus aujourd’hui ou maîtrisés ({sum.reduced.count})</span><span class="v dim">+{sum.reduced.xp}</span></div>
     {/if}
     {#if sum.errors}
       <div class="line"><span class="muted">Erreurs ({sum.errors})</span><span class="v dim">0</span></div>
@@ -57,7 +57,6 @@
   .xp { padding: 12px 14px; display: flex; flex-direction: column; }
   .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); margin-bottom: 2px; }
   .line { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; font-size: 14px; padding: 4px 0; }
-  .sub { display: block; font-size: 12px; }
   .v { font-weight: 600; white-space: nowrap; }
   .v.dim { color: var(--text-2); }
   .sep { height: 1px; background: var(--line); margin: 6px 0; }
