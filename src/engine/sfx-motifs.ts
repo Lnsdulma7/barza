@@ -8,6 +8,8 @@ export type SfxEvent =
   | 'etape' | 'victoire' | 'echec' | 'coffre'
   // v0.12.1 : fin d'une session, d'un quiz, d'une leçon ou d'un exercice.
   | 'fin'
+  // v0.12.4 : musique d'ouverture, calée sur l'animation « Point de croix ».
+  | 'ouverture'
 
 export type Timbre = 'bois' | 'tambal' | 'cloche'
 
@@ -39,6 +41,9 @@ export const MOTIFS: Record<SfxEvent, Motif> = {
   echec: { notes: [[76, 0, 0.45], [74, 0.18, 0.45], [72, 0.36, 0.5], [67, 0.6, 0.35, 1.8], [72, 0.6, 0.45, 1.8]] },
   // « Clochettes » (V2, choisi par Léo le 2026-12-10) : trois clochettes qui montent, puis un accord Bois avec un voile cristallin.
   fin: { bells: [[79, 0, 0.6], [84, 0.12, 0.65], [88, 0.24, 0.7], [96, 0.44, 0.5, 1.8]], notes: [[72, 0.42, 0.6, 2.2], [79, 0.42, 0.55, 2.2], [84, 0.42, 0.7, 2.4]] },
+  // « Point par point » (A, choisi par Léo le 2026-12-10) : une note par rang du losange qui se brode
+  // (0, 0,24, 0,40, 0,48 s), un accord quand Barza surgit (0,6 s), une dernière note quand le titre monte.
+  ouverture: { notes: [[62, 0, 0.5], [65, 0.24, 0.55], [69, 0.4, 0.6], [74, 0.48, 0.65], [74, 0.6, 0.42, 1.6], [78, 0.6, 0.42, 1.6], [81, 0.6, 0.42, 1.6], [86, 0.92, 0.28, 1.2]] },
   coffre: { notes: [[72, 0, 0.4], [74, 0.035, 0.42], [76, 0.07, 0.44], [79, 0.105, 0.46], [81, 0.14, 0.48], [84, 0.175, 0.5], [86, 0.21, 0.52], [88, 0.245, 0.55], [96, 0.42, 0.6, 1.6], [100, 0.5, 0.55, 1.8]] },
 }
 
@@ -56,6 +61,7 @@ export const VIBRATIONS: Record<SfxEvent, number | number[]> = {
   echec: 30,
   coffre: [15, 30, 15, 30, 40],
   fin: [30, 60, 30, 60, 80],
+  ouverture: 0,
 }
 
 /** Durée de chaque timbre pour une note de longueur relative 1, en s. */
