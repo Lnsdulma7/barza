@@ -70,7 +70,7 @@ export interface XpEvent {
   /** Élément de contenu (mot, exercice, verbe) et type d'exercice : note de fin d'exercice (lei). */
   item?: string
   exercise?: string
-  /** Temps de réflexion chronométré (ms), depuis la v0.12.3. */
+  /** Temps de réflexion chronométré (ms), depuis la v0.12.4. */
   ms?: number
 }
 

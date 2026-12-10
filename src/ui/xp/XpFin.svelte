@@ -28,7 +28,7 @@
       <div class="line"><span class="muted">Déjà travaillés aujourd’hui ou maîtrisés ({sum.reduced.count})<span class="sub">comptent moins</span></span><span class="v dim">+{sum.reduced.xp}</span></div>
     {/if}
     {#if sum.errors}
-      <div class="line"><span class="muted">Erreurs ({sum.errors})<span class="sub">jamais de malus</span></span><span class="v dim">0</span></div>
+      <div class="line"><span class="muted">Erreurs ({sum.errors})</span><span class="v dim">0</span></div>
     {/if}
     <div class="sep"></div>
     <div class="total"><span class="bold">Total</span><span class="big">+{sum.total + bonus} XP</span></div>
@@ -43,7 +43,7 @@
     <div class="card tile">
       <span class="muted s12">Série</span>
       <span class="bold streak">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)" aria-hidden="true"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4-1-6 1-9z"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="var(--flamme)" d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4-1-6 1-9z"/><path fill="var(--flamme-coeur)" d="M12 11c.6 2 3 3 3 6a3 3 0 0 1-6 0c0-1.5 1-2.5 1.5-3 .2 1 .8 1.5 1.5 1.5 0-2-.6-3 0-4.5z"/></svg>
         {$xp.streak.streak} jour{$xp.streak.streak > 1 ? 's' : ''}
       </span>
       <span class="muted s12">{$xp.streak.todayValidated ? 'validée aujourd’hui' : `encore ${Math.max(0, 100 - $xp.today)} XP pour la valider`}</span>

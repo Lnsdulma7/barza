@@ -1,5 +1,6 @@
 <script lang="ts">
   import { playMotif } from '../sfx'
+  import { VIBRATIONS } from '../../engine/sfx-motifs'
   import { liveQuery } from 'dexie'
   import { db, DEFAULT_PROFILE, DEFAULT_SETTINGS, requestPersistence, type Settings } from '../../db/db'
   import { goalXp } from '../../engine/xp'
@@ -24,7 +25,7 @@
   // M0 · Profil (maquette M0-rang, lot 9) : rang à paliers, étape, chiffres clés et entrées vers M1 (statistiques), M2 (objectifs CECR), M3 (erreurs).
   const progress = liveQuery(() => loadProgressContext())
   onMount(() => { syncCanDo(); syncLeiBonuses() })
-  // Lei (v0.12.3) : solde ; la boutique et le vestiaire arrivent dans la version suivante.
+  // Lei (v0.12.4) : solde ; la boutique et le vestiaire arrivent dans la version suivante.
   const lei = liveQuery(() => leiBalance())
   let leiOpen = $state(false)
   let hub = $derived.by(() => {
@@ -126,7 +127,7 @@
 
   <div class="card rank">
     <div class="rank-top">
-      <Cigogne humeur="contente" taille={86} />
+      <Cigogne humeur="contente" taille={86} touchable />
       <div class="rank-txt">
         <span class="label">Rang</span>
         {#if $journey}
@@ -253,7 +254,7 @@
       <button class="goal-btn" onclick={() => (goalOpen = true)}>{goal} XP ›</button>
     </div>
     <label class="toggle"><span>Sons</span><input type="checkbox" checked={s.sounds} onchange={(e) => { save({ sounds: e.currentTarget.checked }); if (e.currentTarget.checked) playMotif('juste') }} /></label>
-    <label class="toggle"><span>Vibrations</span><input type="checkbox" checked={s.vibrations} onchange={(e) => { save({ vibrations: e.currentTarget.checked }); if (e.currentTarget.checked) navigator.vibrate?.(40) }} /></label>
+    <label class="toggle"><span>Vibrations</span><input type="checkbox" checked={s.vibrations} onchange={(e) => { save({ vibrations: e.currentTarget.checked }); if (e.currentTarget.checked) navigator.vibrate?.(VIBRATIONS.faux) }} /></label>
     <label class="toggle"><span>Réduire les animations</span><input type="checkbox" checked={s.reduceMotion} onchange={(e) => save({ reduceMotion: e.currentTarget.checked })} /></label>
     <p class="muted small">
       Prononciation : voix roumaine de ton téléphone. Elle a l'accent du roumain standard, pas l'accent moldave.

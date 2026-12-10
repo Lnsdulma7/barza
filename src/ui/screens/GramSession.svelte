@@ -16,7 +16,7 @@
   import XpFin from '../xp/XpFin.svelte'
   import { go } from '../router.svelte'
   import { canSpeak, speakRo } from '../speech'
-  import { answerFeedback } from '../sfx'
+  import { answerFeedback, feedback } from '../sfx'
 
   /** `rappel` : 3 exercices tirés au hasard, pour la carte de révision de la leçon (« À revoir »). */
   let { lessonId, mode = 'lecon' }: { lessonId: string; mode?: 'lecon' | 'rappel' } = $props()
@@ -64,6 +64,7 @@
   $effect(() => {
     if (finished && s.total > 0 && !graded) {
       graded = true
+      feedback('fin')
       recordLessonResult(lessonId, s.firstTry / s.total).then((sk) => (skill = sk))
     }
   })
@@ -101,8 +102,7 @@
     if (!q || !verdict) return
     s = answerGram(s, verdict)
     reset()
-    await tick()
-    input?.focus()
+    // Pas de focus automatique (v0.12.1) : le clavier s'ouvre seulement quand on touche la case.
   }
 
   function insertLetter(l: string) {
@@ -255,8 +255,7 @@
       {:else if isText}
         <label class="field">
           <span class="muted small12">Ta réponse</span>
-          <!-- svelte-ignore a11y_autofocus -->
-          <input bind:this={input} bind:value={typed} lang="ro" autocomplete="off" autocapitalize="off" spellcheck="false" autofocus {...{ autocorrect: 'off' }} />
+          <input bind:this={input} bind:value={typed} lang="ro" autocomplete="off" autocapitalize="off" spellcheck="false" {...{ autocorrect: 'off' }} />
         </label>
       {/if}
     {/if}
@@ -367,9 +366,11 @@
   .letters { display: flex; gap: 8px; }
   .letter { flex: 1; min-height: 48px; background: var(--surface-2); color: var(--text); border: 1px solid var(--line); border-radius: 10px; font-size: 20px; font-weight: 600; cursor: pointer; }
 
-  .feedback { display: flex; flex-direction: column; gap: 10px; background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--ocre); border-radius: 14px; padding: 14px 16px calc(14px + env(safe-area-inset-bottom)); }
+  .feedback { display: flex; flex-direction: column; gap: 10px; background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--juste); border-radius: 14px; padding: 14px 16px calc(14px + env(safe-area-inset-bottom)); }
+  .feedback.presque { border-top-color: var(--ocre); }
   .feedback.faux { border-top-color: var(--accent); }
-  .v-title { font-family: var(--font-title); font-size: 22px; font-weight: 700; color: var(--ocre); }
+  .v-title { font-family: var(--font-title); font-size: 22px; font-weight: 700; color: var(--juste); }
+  .feedback.presque .v-title { color: var(--ocre); }
   .feedback.faux .v-title { color: var(--accent); }
   .feedback p { margin: 0; }
   .explain { background: var(--surface-2); border-radius: 10px; padding: 10px 12px; line-height: 1.45; }

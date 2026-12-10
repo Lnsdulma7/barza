@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.12.3 — 2026-12-10
+## 0.12.4 — 2026-12-10
 
 Lei, 1er temps : note de fin d'exercice D → S+ et monnaie du jeu (lei moldaves), d'après les maquettes validées du lot 12 (S3-note, S3-note-lent, X2). La boutique et le vestiaire arrivent au 2e temps.
 
@@ -11,7 +11,29 @@ Lei, 1er temps : note de fin d'exercice D → S+ et monnaie du jeu (lei moldaves
 - Écran de fin (révisions, quiz, grammaire, conjugaisons) : tampon brodé de la note, détail précision / rythme / rattrapage, lei gagnés et tas de pièces qui tombent (idée de Léo) : plus de lei, plus gros tas (15 pièces au plus), moins de 1,5 s, petit tintement doux, un toucher passe l'animation, rien ne bouge si « Réduire les animations » est activé.
 - Profil : solde de lei et page « Comment gagner des lei » (X2). Pièce de 1 leu en pixel art (création originale).
 - Pas de nouvelle version de la base ni de la sauvegarde : les lei vont dans le journal `xpLog` existant (raison `lei:…`, clé unique, jamais comptée dans l'XP) ; les tentatives gardent leur temps de réflexion (`ms`, champ facultatif).
-- 19 nouveaux tests (seuils, rythme sans pénalité, rattrapage, barème, anti-farming, tas, chrono, crédit unique en base, record, bonus) : 309 au total.
+- 19 nouveaux tests (seuils, rythme sans pénalité, rattrapage, barème, anti-farming, tas, chrono, crédit unique en base, record, bonus) : 313 au total.
+## 0.12.2 — 2026-12-10
+
+Animation d'ouverture, petit lot avant les cœurs (v0.13).
+
+- Ouverture « Point de croix » (VALIDÉE par Léo parmi 4 propositions) : un losange brodé rouge et ocre se dessine du centre vers les bords, puis la cigogne surgit au milieu, avec « Barza » et un salut selon l'heure (bună dimineața, bună ziua, bună seara). 1,2 s, en SVG et CSS : aucune image, vidéo ni bibliothèque en plus.
+- Jouée une fois par lancement de l'app, pas en revenant d'un autre onglet. Un toucher l'interrompt. L'app se charge pendant l'animation.
+- Animations réduites (réglage du Profil ou du téléphone) : écran fixe de 0,3 s, sans mouvement.
+- Fin de session : la mention « jamais de malus » disparaît, à la demande de Léo (les cœurs arrivent en v0.13).
+- 3 nouveaux tests (salut selon l’heure, losange, durée) : 294 au total.
+
+## 0.12.1 — 2026-12-10
+
+Corrections après usage sur le téléphone (retours de Léo sur les sons et les interactions).
+
+- Équilibre des sons : la bonne réponse baisse d'environ 40 % ; l'erreur, trop grave pour un haut-parleur de téléphone, monte d'un cran et est doublée à l'octave, tout en restant deux notes douces qui descendent (jamais de buzzer).
+- Vibration d'erreur nettement plus forte : 70 ms, pause, 110 ms (au lieu de 40 ms). Le test de l'interrupteur « Vibrations » du Profil utilise ce motif.
+- Bonne réponse en vert sauge (`--juste`, #8FC489) au lieu de l'ocre, dans les quiz, les leçons et les conjugaisons. « Presque juste » reste ocre, l'erreur reste rouge.
+- Session du jour : toucher la carte la retourne, avec une animation de demi-tour (coupée si « Réduire les animations » est actif). Le bouton « Afficher la réponse » reste.
+- Son de victoire à la fin d'une session de révision, d'un quiz, d'une leçon de grammaire ou d'un exercice de conjugaison (sauf boss raté). « Clochettes » (choix de Léo) : trois clochettes qui montent, puis un accord Bois avec un voile cristallin.
+- Barza claque du bec quand on la touche (accueil et Profil) : 5 cris en boucle, petite vibration et un sautillement (coupé si « Réduire les animations »). « Claquements de bec » (choix de Léo), comme une vraie cigogne blanche.
+- Flamme de la série plus jaune-orangée (orange #FF8C1A, cœur jaune #FFD23F), à l'accueil et en fin de session.
+- Plus d'ouverture automatique du clavier dans les exercices de saisie (quiz, leçons, conjugaisons) : il s'ouvre quand on touche la case. Les lettres ă â î ș ț ne l'ouvrent pas non plus si on n'est pas en train de taper.
 
 ## 0.12.0 — 2026-12-09
 

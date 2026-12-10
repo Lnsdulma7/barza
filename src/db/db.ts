@@ -24,7 +24,7 @@ export interface Attempt {
   verdict?: 'juste' | 'presque' | 'faux'
   expected?: string
   at: Date
-  /** Depuis la v0.12.3 : temps de réflexion (ms, audio exclu) pour la note de fin d'exercice. */
+  /** Depuis la v0.12.4 : temps de réflexion (ms, audio exclu) pour la note de fin d'exercice. */
   ms?: number
 }
 export interface ErrorEntry { id: string; itemId: string; kind: string; count: number; lastAt: Date; note?: string }
@@ -35,7 +35,7 @@ export interface ErrorEntry { id: string; itemId: string; kind: string; count: n
 export interface XpEntry {
   id?: number; at: Date; amount: number; reason: string; itemId?: string; day?: string; rules?: number
   /**
-   * Depuis la v0.12.3, le même journal garde aussi les LEI (raison `lei:…`, jamais comptée dans l'XP) :
+   * Depuis la v0.12.4, le même journal garde aussi les LEI (raison `lei:…`, jamais comptée dans l'XP) :
    * `key` unique (session, jour d'objectif, étape…), note et score d'une fin d'exercice. Voir db/lei-data.ts.
    */
   key?: string; grade?: string; score?: number; kind?: string; n?: number

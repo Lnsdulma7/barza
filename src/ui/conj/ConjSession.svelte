@@ -16,7 +16,7 @@
   import XpFin from '../xp/XpFin.svelte'
   import { go } from '../router.svelte'
   import { canSpeak, speakRo } from '../speech'
-  import { answerFeedback } from '../sfx'
+  import { answerFeedback, feedback } from '../sfx'
   import { conjSession, type ConjSessionConfig } from './state.svelte'
   import './conj.css'
 
@@ -28,6 +28,15 @@
   let loading = $state(true)
   let confirmExit = $state(false)
   let finished = $state(false)
+  // Son de victoire en fin d'exercice (v0.12.1), sauf boss raté. Remis à zéro avec `finished`.
+  let cheered = false
+  $effect(() => {
+    if (!finished) cheered = false
+    else if (!cheered && (mode === 'boss' ? boss.won : mode === 'sprint' || total > 0)) {
+      cheered = true
+      feedback('fin')
+    }
+  })
   let rng = seededRng(Date.now())
 
   // Suivi commun
@@ -139,7 +148,7 @@
     typedCells = cells.map(() => '')
     cellVerdicts = null
     focusIdx = 0
-    tick().then(() => inputs[0]?.focus())
+    // Pas de focus automatique (v0.12.1) : le clavier s'ouvre seulement quand on touche une case.
   }
 
   let tableReady = $derived(typedCells.length > 0 && typedCells.every((t) => t.trim()))
@@ -172,7 +181,6 @@
     verdict = null
     if (mode === 'boss') prompt = prompts[boss.index] ?? null
     else prompt = randomPrompt(verbs, cfg!.tenses, rng, prompt ?? undefined)
-    tick().then(() => single?.focus())
   }
 
   function relaunch() {
@@ -272,11 +280,13 @@
     const get = () => (mode === 'tableau' ? typedCells[focusIdx] : typed)
     const set = (s: string) => (mode === 'tableau' ? (typedCells[focusIdx] = s) : (typed = s))
     const val = get()
+    // On ne rouvre pas le clavier si la case n'était pas déjà en cours de saisie (v0.12.1).
+    const typing = !!el && document.activeElement === el
     const startPos = el?.selectionStart ?? val.length
     const end = el?.selectionEnd ?? val.length
     set(val.slice(0, startPos) + l + val.slice(end))
     tick().then(() => {
-      el?.focus()
+      if (typing) el?.focus()
       el?.setSelectionRange(startPos + l.length, startPos + l.length)
     })
   }
@@ -449,12 +459,12 @@
     <div class="meta"><span class="muted small12">Choix du temps en contexte</span><Combo {since} /></div>
     <div class="ask">
       <span class="muted small14">Choisis la forme qui convient</span>
-      <p lang="ro" class="sentence">{q.before}<span class="hole">{verdict ? q.options[q.answerIndex] : picked !== undefined ? q.options[picked] : ' '}</span>{q.after}</p>
+      <p lang="ro" class="sentence">{q.before}<span class="hole" class:ok={!!verdict}>{verdict ? q.options[q.answerIndex] : picked !== undefined ? q.options[picked] : ' '}</span>{q.after}</p>
       {#if !verdict}<details class="tr"><summary>Voir la traduction</summary><span>{q.fr}</span></details>{/if}
     </div>
     <div class="grow"></div>
     {#if verdict}
-      <div class="panel" class:bad={verdict === 'faux'} role="status">
+      <div class="panel" class:bad={verdict === 'faux'} class:mid={verdict === 'presque'} role="status">
         <span class="v-title">{VERDICTS[verdict]}</span>
         {#if verdict === 'faux'}<span class="small14">Ta réponse : <s lang="ro">{q.options[picked!]}</s></span>{/if}
         <div class="expected"><span class="grow2"><span lang="ro" class="bold">{q.before}{q.options[q.answerIndex]}{q.after}</span><span class="muted small14">{q.fr}</span></span>{@render listen(q.before + q.options[q.answerIndex] + q.after)}</div>
@@ -518,8 +528,7 @@
     {#if !verdict}
       <label class="field">
         <span class="muted small12">Ta réponse</span>
-        <!-- svelte-ignore a11y_autofocus -->
-        <input bind:this={single} bind:value={typed} lang="ro" autocomplete="off" autocapitalize="off" spellcheck="false" autofocus {...{ autocorrect: 'off' }} />
+        <input bind:this={single} bind:value={typed} lang="ro" autocomplete="off" autocapitalize="off" spellcheck="false" {...{ autocorrect: 'off' }} />
       </label>
       {#if mode === 'sprint'}
         <div class="hist" aria-label="Dernières réponses" aria-live="polite">
@@ -533,7 +542,7 @@
     <div class="grow"></div>
 
     {#if verdict}
-      <div class="panel" class:bad={verdict === 'faux'} role="status">
+      <div class="panel" class:bad={verdict === 'faux'} class:mid={verdict === 'presque'} role="status">
         <span class="v-title">{VERDICTS[verdict]}</span>
         {#if verdict !== 'juste'}<span class="small14">Ta réponse : <s lang="ro">{typed}</s></span>{/if}
         <div class="expected"><span class="grow2"><span class="muted small12">{verdict === 'juste' ? 'Réponse' : 'Réponse attendue'}</span><span lang="ro" class="bold">{prompt.expected}</span>{#if prompt.accepted.length > 1}<span lang="ro" class="muted small12">aussi : {prompt.accepted.filter((a) => a !== prompt!.expected).join(', ')}</span>{/if}</span>{@render listen(prompt.expected)}</div>
@@ -585,7 +594,7 @@
   .person { width: 92px; flex: none; white-space: nowrap; font-size: 15px; color: var(--text-2); }
   .row input, .field input { flex: 1; min-width: 0; min-height: 48px; padding: 0 12px; background: var(--surface); color: var(--text); border: 2px solid var(--line); border-radius: 10px; font-size: 18px; }
   .row input:focus, .field input:focus { border-color: var(--ocre); outline: none; }
-  .res { flex: 1; min-height: 48px; display: flex; align-items: center; gap: 8px; padding: 0 12px; border-radius: 10px; font-size: 18px; border: 1px solid #5e8c5a; background: #1e2a1e; }
+  .res { flex: 1; min-height: 48px; display: flex; align-items: center; gap: 8px; padding: 0 12px; border-radius: 10px; font-size: 18px; border: 1px solid var(--juste); background: #1e2a1e; }
   .res.presque { border-color: var(--ocre); background: var(--surface-2); }
   .res.faux { border-color: var(--accent); background: #2e1a17; }
   .field { display: flex; flex-direction: column; gap: 6px; }
@@ -593,16 +602,19 @@
   .bottom { display: flex; flex-direction: column; gap: 10px; padding: 8px 0 calc(8px + env(safe-area-inset-bottom)); }
   .letters { display: flex; gap: 6px; }
   .letter { flex: 1; min-height: 48px; background: var(--surface-2); color: var(--text); border: 1px solid var(--line); border-radius: 8px; font-size: 20px; font-weight: 600; cursor: pointer; }
-  .panel { display: flex; flex-direction: column; gap: 10px; background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--ocre); border-radius: 14px; padding: 14px 16px calc(14px + env(safe-area-inset-bottom)); }
+  .panel { display: flex; flex-direction: column; gap: 10px; background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--juste); border-radius: 14px; padding: 14px 16px calc(14px + env(safe-area-inset-bottom)); }
+  .panel.mid { border-top-color: var(--ocre); }
+  .panel.mid .v-title { color: var(--ocre); }
   .panel.bad { border-top-color: var(--accent); }
   .panel p { margin: 0; }
   .panel-top { display: flex; align-items: center; justify-content: space-between; }
-  .score { font-family: var(--font-title); font-size: 22px; font-weight: 700; color: var(--ocre); }
+  .score { font-family: var(--font-title); font-size: 22px; font-weight: 700; color: var(--juste); }
   .panel.bad .score, .panel.bad .v-title { color: var(--accent); }
-  .v-title { font-family: var(--font-title); font-size: 22px; font-weight: 700; color: var(--ocre); }
+  .v-title { font-family: var(--font-title); font-size: 22px; font-weight: 700; color: var(--juste); }
   .expected { display: flex; align-items: center; gap: 12px; background: var(--surface-2); border-radius: 10px; padding: 10px 12px; }
   .sentence { font-family: var(--font-title); font-size: 23px; font-weight: 700; line-height: 1.4; margin: 6px 0 0; }
   .hole { display: inline-block; min-width: 3.5em; border-bottom: 3px solid var(--ocre); color: var(--ocre); padding: 0 4px; text-align: center; }
+  .hole.ok { border-bottom-color: var(--juste); color: var(--juste); }
   .tr summary { min-height: 44px; display: flex; align-items: center; color: var(--text-2); font-size: 13px; text-decoration: underline; cursor: pointer; list-style: none; }
   .tr span { font-size: 14px; color: var(--text-2); }
   .choices { display: flex; flex-direction: column; gap: 10px; }
@@ -615,7 +627,7 @@
   .sprint-score { display: flex; flex-direction: column; gap: 2px; }
   .big-num { font-family: var(--font-title); font-size: 34px; font-weight: 700; color: var(--accent); line-height: 1; }
   .hist { display: flex; flex-direction: column; gap: 4px; font-size: 13px; min-height: 60px; }
-  .hist .juste, .hist .presque { color: #8fc489; }
+  .hist .juste, .hist .presque { color: var(--juste); }
   .hist .faux { color: var(--accent); }
   .reels { display: flex; gap: 8px; padding-top: 16px; }
   .reel { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 6px; min-width: 0; }
