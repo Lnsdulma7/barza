@@ -1,5 +1,6 @@
 // Conjugaisons côté base locale : contenu des packs installés, suivi `skills`, tentatives et journal d'erreurs.
 // Pas d'attente de `packsReady` : la requête reste suivie par liveQuery (voir cards-data.ts).
+import { chrono } from '../engine/chrono'
 import { attemptKind, choiceExercisesOf, conjSkillId, tableRating, verbsOf, type FormPrompt, type Slot, type TenseId } from '../engine/conj'
 import type { Verdict } from '../engine/quiz'
 import { dueNow, newSkill, reviewSkill, Rating, type Skill } from '../engine/skills'
@@ -19,8 +20,8 @@ export async function loadConjContext(base: BarzaDB = db) {
 
 export type ConjContext = Awaited<ReturnType<typeof loadConjContext>>
 
-async function logAnswer(base: BarzaDB, verbId: string, kind: string, verdict: Verdict, answer: string, expected: string, now: Date) {
-  await base.attempts.add({ itemId: verbId, exercise: kind, correct: verdict !== 'faux', answer, verdict, expected, at: now })
+async function logAnswer(base: BarzaDB, verbId: string, kind: string, verdict: Verdict, answer: string, expected: string, now: Date, ms?: number) {
+  await base.attempts.add({ itemId: verbId, exercise: kind, correct: verdict !== 'faux', answer, verdict, expected, at: now, ms })
   if (verdict !== 'juste') {
     const id = `${verbId}|${kind}${verdict === 'presque' ? '|diacritiques' : ''}`
     const prev = await base.errors.get(id)
@@ -29,9 +30,11 @@ async function logAnswer(base: BarzaDB, verbId: string, kind: string, verdict: V
 }
 
 /** Un tableau complété : une tentative par case, puis une note FSRS pour le couple verbe + temps. */
-export async function recordTable(verbId: string, tense: TenseId, cells: Slot[], answers: string[], verdicts: Verdict[], mode = 'tableau', now = new Date(), base: BarzaDB = db) {
+export async function recordTable(verbId: string, tense: TenseId, cells: Slot[], answers: string[], verdicts: Verdict[], mode = 'tableau', now = new Date(), base: BarzaDB = db, ms = chrono.take()) {
+  // Temps du tableau entier réparti sur ses cases (cible : 5 s par case).
+  const perCell = ms !== undefined && cells.length ? Math.round(ms / cells.length) : undefined
   await base.transaction('rw', [base.attempts, base.errors, base.skills], async () => {
-    for (let i = 0; i < cells.length; i++) await logAnswer(base, verbId, attemptKind(mode, tense), verdicts[i], answers[i] ?? '', cells[i].expected, now)
+    for (let i = 0; i < cells.length; i++) await logAnswer(base, verbId, attemptKind(mode, tense), verdicts[i], answers[i] ?? '', cells[i].expected, now, perCell)
     const id = conjSkillId(verbId, tense)
     const skill = (await base.skills.get(id)) ?? newSkill('conj', verbId, now, tense)
     await base.skills.put(reviewSkill(skill, tableRating(verdicts), now))
@@ -42,9 +45,9 @@ export async function recordTable(verbId: string, tense: TenseId, cells: Slot[],
  * Une forme isolée (sprint, roulette, boss, choix du temps). Pas de note FSRS sur une seule forme ;
  * en cas d'erreur, le couple verbe + temps revient tout de suite dans « À revoir » (créé s'il n'existait pas).
  */
-export async function recordForm(p: Pick<FormPrompt, 'verbId' | 'tense' | 'expected'>, mode: string, verdict: Verdict, answer: string, now = new Date(), base: BarzaDB = db) {
+export async function recordForm(p: Pick<FormPrompt, 'verbId' | 'tense' | 'expected'>, mode: string, verdict: Verdict, answer: string, now = new Date(), base: BarzaDB = db, ms = chrono.take()) {
   await base.transaction('rw', [base.attempts, base.errors, base.skills], async () => {
-    await logAnswer(base, p.verbId, attemptKind(mode, p.tense), verdict, answer, p.expected, now)
+    await logAnswer(base, p.verbId, attemptKind(mode, p.tense), verdict, answer, p.expected, now, ms)
     if (verdict !== 'faux') return
     const id = conjSkillId(p.verbId, p.tense)
     const skill = await base.skills.get(id)

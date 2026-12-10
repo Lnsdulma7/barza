@@ -114,5 +114,7 @@ export async function loadXpContext(now = new Date(), base: BarzaDB = db): Promi
     total += e.amount
   }
   days.set(dayKey(now), today)
-  return { total, today, goal: goalXp({ ...DEFAULT_PROFILE, ...profile }), todayAwards, todayBonuses, streak: computeStreak(days, now), days }
+  // Gels achetés en boutique (lignes `lei:achat` de l'objet « gel »), par jour d'achat.
+  const bought = entries.filter((e) => e.reason === 'lei:achat' && e.itemId === 'gel').map((e) => dayKey(e.at))
+  return { total, today, goal: goalXp({ ...DEFAULT_PROFILE, ...profile }), todayAwards, todayBonuses, streak: computeStreak(days, now, undefined, bought), days }
 }

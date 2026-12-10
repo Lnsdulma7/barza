@@ -83,7 +83,7 @@
       <div class="tile"><b class="flamme">{$xp.streak.streak} j</b><span>série en cours</span></div>
       <div class="tile"><b>{$xp.streak.record} j</b><span>record</span></div>
       <div class="tile"><b>{activeDays(days)}</b><span>jour{activeDays(days) > 1 ? 's' : ''} actif{activeDays(days) > 1 ? 's' : ''} ce mois</span></div>
-      <div class="tile"><b style:color={GIVRE}>{$xp.streak.freezes}</b><span>gel{$xp.streak.freezes > 1 ? 's' : ''} en réserve</span></div>
+      <div class="tile"><b style:color={GIVRE}>{$xp.streak.freezes + $xp.streak.boughtLeft}</b><span>gel{$xp.streak.freezes + $xp.streak.boughtLeft > 1 ? 's' : ''} en réserve</span></div>
     </div>
   {/if}
 
