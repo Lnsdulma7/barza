@@ -1,0 +1,484 @@
+{
+  "$schema": "../schema/pack-1.schema.json",
+  "formatVersion": 1,
+  "pack": {
+    "id": "fete.independenta",
+    "version": "1.0.0",
+    "title": "Fête : Ziua Independenței (27 août)",
+    "level": "B1",
+    "tags": [
+      "theme:fete-independenta"
+    ],
+    "reviewedAt": "2026-12-10",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-10",
+        "note": "Création du pack de la fête. Relecture indépendante (agent relecteur, 2026-12-10) : description des armoiries (écu à tête d’aurochs), aurochs attesté dès le XIVe siècle, « dor de casă »."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.fete.independenta",
+      "level": "B1",
+      "tags": [
+        "theme:fete-independenta"
+      ],
+      "fr": "Le 27 août, fête de l’indépendance",
+      "title": "Le 27 août, fête de l’indépendance",
+      "body": "Le 27 août 1991, le Parlement de la République de Moldavie a proclamé l’**independență** du pays, à la fin de l’URSS. C’est la fête nationale : défilé ou cérémonie sur la **Piața Marii Adunări Naționale** à Chișinău, concerts, et le soir des **artificii**.\n\nLe **drapel** (drapeau) est un **tricolor** bleu, jaune, rouge, avec au centre la **stemă** (armoiries) : un aigle qui tient une croix dans son bec, un sceptre et un rameau d’olivier, avec sur son poitrail un écu à tête d’aurochs (**bour**), symbole historique de la Moldavie.",
+      "vocab": [
+        "voc.fete-independenta.independenta",
+        "voc.fete-independenta.independent",
+        "voc.fete-independenta.proclama",
+        "voc.fete-independenta.tara",
+        "voc.fete-independenta.patrie",
+        "voc.fete-independenta.drapel",
+        "voc.fete-independenta.tricolor",
+        "voc.fete-independenta.stema",
+        "voc.fete-independenta.bour",
+        "voc.fete-independenta.imn",
+        "voc.fete-independenta.parada",
+        "voc.fete-independenta.piata",
+        "voc.fete-independenta.cetatean",
+        "voc.fete-independenta.national",
+        "voc.fete-independenta.sarbatori",
+        "exp.fete-independenta.la-multi-ani-moldova",
+        "exp.fete-independenta.ziua-independentei"
+      ],
+      "md": {
+        "note": "Le mot « bour » (aurochs) est le même que dans les armoiries anciennes de la principauté de Moldavie, attesté dès le XIVe siècle."
+      },
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-independenta.independenta",
+      "level": "B1",
+      "tags": [
+        "theme:fete-independenta"
+      ],
+      "ro": "independență",
+      "fr": "indépendance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "independența"
+      },
+      "examples": [
+        {
+          "ro": "Moldova și-a proclamat independența în 1991.",
+          "fr": "La Moldavie a proclamé son indépendance en 1991."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-independenta.independent",
+      "level": "B1",
+      "tags": [
+        "theme:fete-independenta"
+      ],
+      "ro": "independent",
+      "fr": "indépendant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "independentă",
+        "mPl": "independenți",
+        "fPl": "independente"
+      },
+      "examples": [
+        {
+          "ro": "Fiica mea vrea să fie independentă și să locuiască singură.",
+          "fr": "Ma fille veut être indépendante et vivre seule."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-independenta.proclama",
+      "level": "B1",
+      "tags": [
+        "theme:fete-independenta",
+        "gram:verbe"
+      ],
+      "ro": "a proclama",
+      "fr": "proclamer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "proclam",
+        "prez3sg": "proclamă",
+        "participiu": "proclamat"
+      },
+      "examples": [
+        {
+          "ro": "Parlamentul a proclamat independența pe 27 august.",
+          "fr": "Le Parlement a proclamé l’indépendance le 27 août."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-independenta.tara",
+      "level": "B1",
+      "tags": [
+        "theme:fete-independenta"
+      ],
+      "ro": "țară",
+      "fr": "pays",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "țara",
+        "pl": "țări",
+        "plDef": "țările"
+      },
+      "examples": [
+        {
+          "ro": "Moldova e o țară mică, dar frumoasă.",
+          "fr": "La Moldavie est un petit pays, mais beau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-independenta.patrie",
+      "level": "B1",
+      "tags": [
+        "theme:fete-independenta"
+      ],
+      "ro": "patrie",
+      "fr": "patrie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "patria",
+        "pl": "patrii",
+        "plDef": "patriile"
+      },
+      "examples": [
+        {
+          "ro": "Mulți tineri pleacă, dar le e dor de casă.",
+          "fr": "Beaucoup de jeunes partent, mais le pays leur manque."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-independenta.drapel",
+      "level": "B1",
+      "tags": [
+        "theme:fete-independenta"
+      ],
+      "ro": "drapel",
+      "fr": "drapeau (national)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "drapelul",
+        "pl": "drapele",
+        "plDef": "drapelele"
+      },
+      "examples": [
+        {
+          "ro": "Drapelul Moldovei e albastru, galben și roșu.",
+          "fr": "Le drapeau de la Moldavie est bleu, jaune et rouge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-independenta.tricolor",
+      "level": "B1",
+      "tags": [
+        "theme:fete-independenta"
+      ],
+      "ro": "tricolor",
+      "fr": "drapeau tricolore",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "tricolorul",
+        "pl": "tricoloruri",
+        "plDef": "tricolorurile"
+      },
+      "examples": [
+        {
+          "ro": "Copiii fluturau tricolorul în piață.",
+          "fr": "Les enfants agitaient le tricolore sur la place."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-independenta.stema",
+      "level": "B1",
+      "tags": [
+        "theme:fete-independenta"
+      ],
+      "ro": "stemă",
+      "fr": "armoiries",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "stema",
+        "pl": "steme",
+        "plDef": "stemele"
+      },
+      "examples": [
+        {
+          "ro": "Pe stema Moldovei, vulturul are pe piept un scut cu un cap de bour.",
+          "fr": "Sur les armoiries de la Moldavie, l’aigle porte sur la poitrine un écu à tête d’aurochs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-independenta.bour",
+      "level": "B1",
+      "tags": [
+        "theme:fete-independenta"
+      ],
+      "ro": "bour",
+      "fr": "aurochs",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "bourul",
+        "pl": "bouri",
+        "plDef": "bourii"
+      },
+      "examples": [
+        {
+          "ro": "Capul de bour e un simbol vechi al Moldovei.",
+          "fr": "La tête d’aurochs est un vieux symbole de la Moldavie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-independenta.imn",
+      "level": "B1",
+      "tags": [
+        "theme:fete-independenta"
+      ],
+      "ro": "imn",
+      "fr": "hymne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "imnul",
+        "pl": "imnuri",
+        "plDef": "imnurile"
+      },
+      "examples": [
+        {
+          "ro": "Toată sala s-a ridicat la imn.",
+          "fr": "Toute la salle s’est levée pour l’hymne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-independenta.parada",
+      "level": "B1",
+      "tags": [
+        "theme:fete-independenta"
+      ],
+      "ro": "paradă",
+      "fr": "défilé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "parada",
+        "pl": "parăzi",
+        "plDef": "parăzile"
+      },
+      "examples": [
+        {
+          "ro": "Am privit parada de la balcon.",
+          "fr": "On a regardé le défilé depuis le balcon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-independenta.piata",
+      "level": "B1",
+      "tags": [
+        "theme:fete-independenta"
+      ],
+      "ro": "piață",
+      "fr": "place ; marché",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "piața",
+        "pl": "piețe",
+        "plDef": "piețele"
+      },
+      "examples": [
+        {
+          "ro": "Concertul are loc în Piața Marii Adunări Naționale.",
+          "fr": "Le concert a lieu sur la place de la Grande Assemblée nationale."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-independenta.cetatean",
+      "level": "B1",
+      "tags": [
+        "theme:fete-independenta"
+      ],
+      "ro": "cetățean",
+      "fr": "citoyen",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "cetățeanul",
+        "pl": "cetățeni",
+        "plDef": "cetățenii"
+      },
+      "examples": [
+        {
+          "ro": "Toți cetățenii sunt invitați la concert.",
+          "fr": "Tous les citoyens sont invités au concert."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-independenta.national",
+      "level": "B1",
+      "tags": [
+        "theme:fete-independenta"
+      ],
+      "ro": "național",
+      "fr": "national",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "națională",
+        "mPl": "naționali",
+        "fPl": "naționale"
+      },
+      "examples": [
+        {
+          "ro": "Ziua Independenței e sărbătoarea națională.",
+          "fr": "Le jour de l’indépendance est la fête nationale."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-independenta.sarbatori",
+      "level": "B1",
+      "tags": [
+        "theme:fete-independenta",
+        "gram:verbe",
+        "gram:sous-groupe-esc"
+      ],
+      "ro": "a sărbători",
+      "fr": "fêter, célébrer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "sărbătoresc",
+        "prez3sg": "sărbătorește",
+        "participiu": "sărbătorit"
+      },
+      "examples": [
+        {
+          "ro": "Anul acesta sărbătorim la Chișinău.",
+          "fr": "Cette année, on fête à Chișinău."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-independenta.la-multi-ani-moldova",
+      "level": "B1",
+      "tags": [
+        "theme:fete-independenta"
+      ],
+      "ro": "La mulți ani, Moldova!",
+      "fr": "Joyeux anniversaire, Moldavie ! (vœu du 27 août)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "La mulți ani, Moldova! Să fii liberă și înfloritoare!",
+          "fr": "Joyeux anniversaire, Moldavie ! Sois libre et prospère !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-independenta.ziua-independentei",
+      "level": "B1",
+      "tags": [
+        "theme:fete-independenta"
+      ],
+      "ro": "Ziua Independenței",
+      "fr": "le jour de l’Indépendance",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "De Ziua Independenței am fost la concertul din centru.",
+          "fr": "Pour le jour de l’Indépendance, on est allés au concert du centre-ville."
+        }
+      ]
+    }
+  ]
+}
