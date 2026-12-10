@@ -93,7 +93,21 @@ export interface CardFilters {
   level: CefrLevel | ''
   theme: string
   pack: string
-  status: CardStatus | ''
+  /** « vus » : mots déjà vus en révision (au moins une carte non nouvelle), comme « mots vus » du Profil. */
+  status: CardStatus | 'vus' | ''
+}
+
+/** Libellé du filtre « Déjà vus » (lot 13, ouvert depuis « mots vus » du Profil). */
+export const SEEN_LABEL = 'Déjà vus'
+
+/** Mot déjà vu en révision : au moins une carte non nouvelle (même règle que wordsSeen). */
+export function isSeen(r: Pick<CardRow, 'cards'>): boolean {
+  return r.cards.some((c) => !isNew(c))
+}
+
+/** Dernière révision d'un mot (toutes cartes confondues), 0 si jamais. */
+export function lastSeen(r: Pick<CardRow, 'cards'>): number {
+  return Math.max(0, ...r.cards.map((c) => c.lastReview?.getTime() ?? 0))
 }
 
 export const EMPTY_FILTERS: CardFilters = { query: '', level: '', theme: '', pack: '', status: '' }
@@ -101,14 +115,16 @@ export const EMPTY_FILTERS: CardFilters = { query: '', level: '', theme: '', pac
 /** Recherche sans tenir compte des diacritiques ni de la casse (« patlagele » trouve « pătlăgele »). */
 export function filterRows(rows: CardRow[], f: CardFilters): CardRow[] {
   const q = stripDiacritics(f.query)
-  return rows.filter(
+  const out = rows.filter(
     (r) =>
       (!q || r.haystack.includes(q)) &&
       (!f.level || r.item.level === f.level) &&
       (!f.theme || r.item.tags.includes(`theme:${f.theme}`)) &&
       (!f.pack || r.packId === f.pack) &&
-      (!f.status || r.status === f.status),
+      (!f.status || (f.status === 'vus' ? isSeen(r) : r.status === f.status)),
   )
+  // Mots déjà vus : les plus récemment révisés d'abord (maquette K4).
+  return f.status === 'vus' ? out.sort((a, b) => lastSeen(b) - lastSeen(a)) : out
 }
 
 export const GRADE_LABELS: Record<Grade, string> = {

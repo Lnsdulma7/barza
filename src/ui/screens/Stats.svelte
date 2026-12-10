@@ -5,13 +5,15 @@
   import { liveQuery } from 'dexie'
   import { loadProgressContext } from '../../db/progress-data'
   import {
-    cardsByState, goalDays, pct, PERIODS, periodStart, retention, reviewBars, successRate, type Period,
+    cardsByState, goalDays, pct, PERIODS, periodStart, retentionCounts, reviewBars, successRate, type Period,
   } from '../../engine/progress'
   import Segmented from '../progress/Segmented.svelte'
   import SubHead from '../progress/SubHead.svelte'
+  import InfoSheet from '../progress/InfoSheet.svelte'
 
   const ctx = liveQuery(() => loadProgressContext())
   let period = $state<Period>('7j')
+  let info = $state<'retention' | 'etats' | null>(null)
 
   let view = $derived.by(() => {
     const c = $ctx
@@ -24,13 +26,15 @@
     const max = Math.max(goal, ...bars.map((b) => b.count), 1)
     const states = cardsByState(c.cards, c.liveItems, now)
     const totalWords = states.nouvelles + states.enCours + states.maitrisees
+    const ret = retentionCounts(c.log, start)
     return {
       goal,
       bars,
       max,
       total: bars.reduce((n, b) => n + b.count, 0),
       reached: goalDays(bars),
-      retention: retention(c.log, start),
+      retention: ret.reviewed ? ret.recalled / ret.reviewed : undefined,
+      ret,
       success: successRate(c.attempts, start),
       states,
       totalWords,
@@ -41,6 +45,10 @@
   const fmt = (d: Date) => d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' })
   const revised = (n: number) => `${n} carte${n > 1 ? 's' : ''} révisée${n > 1 ? 's' : ''}`
 </script>
+
+{#snippet infoIcon()}
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+{/snippet}
 
 <section>
   <SubHead title="Statistiques" />
@@ -78,11 +86,11 @@
     </div>
 
     <div class="tiles">
-      <div class="card tile">
-        <span class="label">Rétention</span>
+      <button class="card tile tap" onclick={() => (info = 'retention')} aria-haspopup="dialog">
+        <span class="t-head"><span class="label">Rétention</span>{@render infoIcon()}</span>
         <span class="big ocre">{pct(view.retention)}</span>
-        <span class="muted small12">{view.retention === undefined ? 'pas encore de carte arrivée à échéance' : "cartes retrouvées à l'échéance"}</span>
-      </div>
+        <span class="muted small12">{view.retention === undefined ? 'pas encore de carte arrivée à échéance' : `retrouvées à l'échéance · ${view.ret.reviewed} carte${view.ret.reviewed > 1 ? 's' : ''}`}</span>
+      </button>
       <div class="card tile">
         <span class="label">Taux de réussite</span>
         <span class="big">{pct(view.success)}</span>
@@ -90,22 +98,36 @@
       </div>
     </div>
 
-    <div class="card block">
-      <span class="label">Cartes par état</span>
-      <div class="split" role="img" aria-label={`${view.states.nouvelles} nouvelles, ${view.states.enCours} en cours, ${view.states.maitrisees} maîtrisées`}>
-        <div style:width="{share(view.states.nouvelles, view.totalWords)}%" class="s-new"></div>
-        <div style:width="{share(view.states.enCours, view.totalWords)}%" class="s-mid"></div>
-        <div style:width="{share(view.states.maitrisees, view.totalWords)}%" class="s-done"></div>
-      </div>
-      <div class="row muted small12">
-        <span>Nouvelles {view.states.nouvelles}</span><span>En cours {view.states.enCours}</span><span>Maîtrisées {view.states.maitrisees}</span>
-      </div>
-      {#if view.states.suspendues}<span class="muted small12">Suspendues : {view.states.suspendues}</span>{/if}
-    </div>
+    <button class="card block tap" onclick={() => (info = 'etats')} aria-haspopup="dialog">
+      <span class="t-head"><span class="label">Mots par état</span>{@render infoIcon()}</span>
+      <span class="split" role="img" aria-label={`${view.states.nouvelles} pas encore vus, ${view.states.enCours} en cours, ${view.states.maitrisees} maîtrisés`}>
+        <span style:width="{share(view.states.nouvelles, view.totalWords)}%" class="s-new"></span>
+        <span style:width="{share(view.states.enCours, view.totalWords)}%" class="s-mid"></span>
+        <span style:width="{share(view.states.maitrisees, view.totalWords)}%" class="s-done"></span>
+      </span>
+      <span class="row muted small12">
+        <span class="lg"><i class="dot s-new"></i>Pas encore vus {view.states.nouvelles}</span>
+        <span class="lg"><i class="dot s-mid"></i>En cours {view.states.enCours}</span>
+        <span class="lg"><i class="dot s-done"></i>Maîtrisés {view.states.maitrisees}</span>
+      </span>
+      {#if view.states.suspendues}<span class="muted small12">Suspendus : {view.states.suspendues}</span>{/if}
+    </button>
   {/if}
 </section>
 
+{#if info === 'retention' && view}
+  <InfoSheet kind="retention" value={view.retention} reviewed={view.ret.reviewed} recalled={view.ret.recalled}
+    periodLabel={PERIODS.find((p) => p.id === period)?.label === 'Tout' ? 'depuis le début' : `sur ${PERIODS.find((p) => p.id === period)?.label}`}
+    onclose={() => (info = null)} />
+{:else if info === 'etats' && view}
+  <InfoSheet kind="etats" states={view.states} onclose={() => (info = null)} />
+{/if}
+
 <style>
+  .tap { text-align: left; color: var(--text); font: inherit; cursor: pointer; width: 100%; }
+  .t-head { display: flex; justify-content: space-between; align-items: center; gap: 6px; width: 100%; }
+  .lg { display: flex; align-items: center; gap: 5px; }
+  .dot { width: 9px; height: 9px; border-radius: 3px; display: inline-block; }
   section { display: grid; gap: 14px; }
   .block { display: flex; flex-direction: column; gap: 10px; padding: 14px; }
   .row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
@@ -125,7 +147,7 @@
   .big { font-family: var(--font-title); font-size: 28px; font-weight: 700; }
   .ocre { color: var(--ocre); }
   .split { display: flex; height: 14px; border-radius: 999px; overflow: hidden; background: var(--surface-2); }
-  .s-new { background: var(--surface-2); }
+  .s-new { background: #4a3d35; }
   .s-mid { background: var(--ocre); }
   .s-done { background: var(--accent); }
 </style>

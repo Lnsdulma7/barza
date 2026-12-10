@@ -90,6 +90,8 @@ export interface XpContext {
   /** Bonus du jour (rappels de leçon), hors réponses. */
   todayBonuses: XpEntry[]
   streak: StreakState
+  /** XP par jour (clé AAAA-MM-JJ) : jours figés et aujourd'hui. Pour le calendrier de série. */
+  days: Map<string, number>
 }
 
 /** Tout ce qu'affichent l'accueil, la fin de session et le profil. */
@@ -112,5 +114,5 @@ export async function loadXpContext(now = new Date(), base: BarzaDB = db): Promi
     total += e.amount
   }
   days.set(dayKey(now), today)
-  return { total, today, goal: goalXp({ ...DEFAULT_PROFILE, ...profile }), todayAwards, todayBonuses, streak: computeStreak(days, now) }
+  return { total, today, goal: goalXp({ ...DEFAULT_PROFILE, ...profile }), todayAwards, todayBonuses, streak: computeStreak(days, now), days }
 }

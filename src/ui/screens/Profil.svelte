@@ -12,11 +12,15 @@
   import { onMount } from 'svelte'
   import { disableReminders, enableReminders, reminderSupport, showExampleReminder, type ReminderSupport } from '../reminders'
   import { CANDO_GOALS, loadProgressContext, syncCanDo } from '../../db/progress-data'
-  import { groupErrors, levelProgress, pct, periodStart, retention, wordsSeen, cardsByState } from '../../engine/progress'
+  import { groupErrors, levelProgress, pct, periodStart, retention, retentionCounts, wordsSeen, cardsByState } from '../../engine/progress'
   import { palierLabel } from '../../engine/rank'
   import { ALLIES, STAGES } from '../../db/journey-data'
   import { journeyLive } from '../voyage/store'
   import Cigogne from '../Cigogne.svelte'
+  import InfoSheet from '../progress/InfoSheet.svelte'
+  import { openSeenWords } from '../cards-filter.svelte'
+
+  let retentionOpen = $state(false)
 
   const journey = journeyLive()
   // M0 · Profil (maquette M0-rang, lot 9) : rang à paliers, étape, chiffres clés et entrées vers M1 (statistiques), M2 (objectifs CECR), M3 (erreurs).
@@ -33,6 +37,7 @@
       seen: wordsSeen(c.cards, c.liveItems),
       mastered: cardsByState(c.cards, c.liveItems, now).maitrisees,
       retention: retention(c.log, thirty),
+      ret: retentionCounts(c.log, thirty),
       level,
       cando: levelProgress(CANDO_GOALS, c.canDo, level),
       errorPoints: groupErrors(c.attempts, c.items, thirty).length,
@@ -139,15 +144,15 @@
     {#if $xp}
       <div class="tiles">
         <div><b>{$xp.total.toLocaleString('fr-FR')}</b><span>XP</span></div>
-        <div><b>{$xp.streak.streak} j</b><span>série (record {$xp.streak.record})</span></div>
+        <a href="#/profil/calendrier" aria-label="Série de {$xp.streak.streak} jours, record {$xp.streak.record} : ouvrir le calendrier"><b>{$xp.streak.streak} j</b><span>série (record {$xp.streak.record})</span></a>
         <div><b style:color={GIVRE}>{$xp.streak.freezes}</b><span>gel{$xp.streak.freezes > 1 ? 's' : ''}</span></div>
       </div>
     {/if}
     {#if hub}
       <div class="tiles">
         {#if $journey}<a href="#/accueil/voyage"><b>{$journey.journey.stage.name}</b><span>étape {$journey.journey.index + 1} sur {STAGES.length}</span></a>{/if}
-        <div><b>{hub.seen}</b><span>mots vus</span></div>
-        <div><b>{pct(hub.retention)}</b><span>rétention</span></div>
+        <a href="#/reviser/cartes" onclick={openSeenWords} aria-label="{hub.seen} mots vus : voir la liste"><b>{hub.seen}</b><span>mots vus</span></a>
+        <button onclick={() => (retentionOpen = true)} aria-haspopup="dialog"><b>{pct(hub.retention)}</b><span>rétention</span></button>
       </div>
     {/if}
     {#if $profile?.placement}
@@ -157,7 +162,7 @@
 
   <nav class="card menu" aria-label="Progression">
     <a href="#/profil/stats">
-      <span><b>Statistiques</b><span class="muted">Révisions, rétention, cartes par état</span></span>
+      <span><b>Statistiques</b><span class="muted">Révisions, rétention, mots par état</span></span>
       {@render chevron()}
     </a>
     <a href="#/profil/cecr">
@@ -275,6 +280,7 @@
   .rank-name { font-family: var(--font-title); font-size: 26px; font-weight: 700; color: var(--ocre); }
   .tiles { display: flex; gap: 8px; margin-top: 12px; }
   .goal-btn { min-height: 44px; background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--radius-s); padding: 0 12px; color: var(--text); font-weight: 600; cursor: pointer; }
+  .tiles > button { border: none; font: inherit; cursor: pointer; }
   .tiles > * { flex: 1; color: var(--text); text-decoration: none; display: flex; flex-direction: column; align-items: center; background: var(--surface-2); border-radius: 8px; padding: 8px 4px; }
   .tiles b { font-family: var(--font-title); font-size: 20px; text-align: center; }
   .rank-top { display: flex; gap: 14px; align-items: center; }

@@ -7,6 +7,7 @@
   import { go } from '../router.svelte'
   import { themeSlugs } from '../../engine/quiz'
   import QuizSheet from '../QuizSheet.svelte'
+  import { listView } from '../cards-filter.svelte'
 
   let quizOpen = $state(false)
 
@@ -89,8 +90,9 @@
       </div>
     {/if}
 
-    <div class="card">
-      <span class="kicker">7 prochains jours</span>
+    <a class="card forecast" href="#/reviser/calendrier">
+      <span class="f-head"><span class="kicker">7 prochains jours</span><span class="small cal-link">Calendrier
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span></span>
       <div class="chart" role="img"
         aria-label="Prévision des révisions : {view.days[0]} aujourd'hui, puis {view.days.slice(1).join(', ')}">
         {#each view.days as n, i}
@@ -101,7 +103,7 @@
           </div>
         {/each}
       </div>
-    </div>
+    </a>
 
     {#if dueLessons.length}
       <a class="card lessons" href="#/apprendre/grammaire/rappel/{encodeURIComponent(dueLessons[0].id)}">
@@ -120,7 +122,7 @@
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
       </a>
       <div class="sep"></div>
-      <a href="#/reviser/cartes" class="row">
+      <a href="#/reviser/cartes" class="row" onclick={() => (listView.from = 'reviser')}>
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--ocre)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg>
         <span class="grow"><span class="t">Mes cartes</span><span class="small muted">Rechercher, filtrer par niveau, thème, pack, état</span></span>
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
@@ -149,6 +151,9 @@
 {/if}
 
 <style>
+  .forecast { display: block; color: inherit; text-decoration: none; }
+  .f-head { display: flex; justify-content: space-between; align-items: center; }
+  .cal-link { display: flex; align-items: center; gap: 2px; color: var(--ocre); font-weight: 600; }
   section { display: grid; gap: 16px; }
   header { display: grid; gap: 2px; }
   header h1 { margin: 0; font-size: 28px; font-weight: 700; }

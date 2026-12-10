@@ -103,9 +103,14 @@ export function goalDays(bars: Bar[]): number {
  * Seules les révisions de cartes déjà apprises (état Révision) comptent. undefined si aucune.
  */
 export function retention(log: Pick<ReviewLogEntry, 'reviewedAt' | 'rating' | 'stateBefore'>[], start?: Date): number | undefined {
+  const { reviewed, recalled } = retentionCounts(log, start)
+  return reviewed ? recalled / reviewed : undefined
+}
+
+/** Révisions de cartes déjà apprises sur la période, et combien ont été retrouvées (explication K2). */
+export function retentionCounts(log: Pick<ReviewLogEntry, 'reviewedAt' | 'rating' | 'stateBefore'>[], start?: Date): { reviewed: number; recalled: number } {
   const rel = log.filter((l) => l.stateBefore === State.Review && inPeriod(l.reviewedAt, start))
-  if (!rel.length) return undefined
-  return rel.filter((l) => l.rating !== Rating.Again).length / rel.length
+  return { reviewed: rel.length, recalled: rel.filter((l) => l.rating !== Rating.Again).length }
 }
 
 export interface AttemptLike {
