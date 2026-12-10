@@ -6,6 +6,8 @@ export type SfxEvent =
   | 'juste' | 'faux' | 'presque' | 'combo' | 'objectif' | 'gel'
   // Branchés plus tard : voyage (v0.12), boss et coffres (v0.13).
   | 'etape' | 'victoire' | 'echec' | 'coffre'
+  // v0.12.1 : fin d'une session, d'un quiz, d'une leçon ou d'un exercice.
+  | 'fin'
 
 export type Timbre = 'bois' | 'tambal' | 'cloche'
 
@@ -16,12 +18,18 @@ export interface Motif {
   notes: Note[]
   /** Ajoute un voile de clochette une octave au-dessus (gel). */
   frost?: boolean
+  /** Double chaque note à l'octave, à cette fraction de vélocité (présence sur un haut-parleur de téléphone). */
+  octave?: number
+  /** Notes jouées en clochette, quel que soit le timbre (son de fin « Clochettes »). */
+  bells?: Note[]
 }
 
 export const MOTIFS: Record<SfxEvent, Motif> = {
-  juste: { notes: [[76, 0, 0.7], [81, 0.085, 0.9]] },
-  // Jamais de buzzer : deux notes graves, courtes et douces.
-  faux: { notes: [[57, 0, 0.55, 1.2], [55, 0.13, 0.4, 1.4]] },
+  // v0.12.1 (retour de Léo) : bonne réponse baissée d'environ 40 %, erreur plus audible.
+  juste: { notes: [[76, 0, 0.42], [81, 0.085, 0.54]] },
+  // Jamais de buzzer : deux notes graves et douces qui descendent. Remontées d'un cran et doublées à l'octave,
+  // car un haut-parleur de téléphone ne rend presque rien sous 300 Hz.
+  faux: { octave: 0.55, notes: [[62, 0, 0.95, 1.2], [57, 0.14, 0.9, 1.5]] },
   presque: { notes: [[76, 0, 0.6], [79, 0.1, 0.5], [76, 0.2, 0.45]] },
   combo: { notes: [[72, 0, 0.55], [76, 0.07, 0.65], [79, 0.14, 0.75], [84, 0.21, 0.9]] },
   objectif: { notes: [[72, 0, 0.55], [76, 0.09, 0.6], [79, 0.18, 0.65], [84, 0.27, 0.75], [88, 0.42, 0.9, 2], [79, 0.42, 0.4, 2], [84, 0.42, 0.5, 2]] },
@@ -29,13 +37,16 @@ export const MOTIFS: Record<SfxEvent, Motif> = {
   etape: { notes: [[74, 0, 0.55], [76, 0.12, 0.55], [77, 0.24, 0.6], [81, 0.36, 0.75], [79, 0.58, 0.6], [81, 0.7, 0.9, 2]] },
   victoire: { notes: [[67, 0, 0.6], [72, 0.1, 0.65], [76, 0.2, 0.7], [79, 0.3, 0.75], [84, 0.46, 1, 2.2], [76, 0.46, 0.5, 2.2], [79, 0.46, 0.55, 2.2]] },
   echec: { notes: [[76, 0, 0.45], [74, 0.18, 0.45], [72, 0.36, 0.5], [67, 0.6, 0.35, 1.8], [72, 0.6, 0.45, 1.8]] },
+  // « Clochettes » (V2, choisi par Léo le 2026-12-10) : trois clochettes qui montent, puis un accord Bois avec un voile cristallin.
+  fin: { bells: [[79, 0, 0.6], [84, 0.12, 0.65], [88, 0.24, 0.7], [96, 0.44, 0.5, 1.8]], notes: [[72, 0.42, 0.6, 2.2], [79, 0.42, 0.55, 2.2], [84, 0.42, 0.7, 2.4]] },
   coffre: { notes: [[72, 0, 0.4], [74, 0.035, 0.42], [76, 0.07, 0.44], [79, 0.105, 0.46], [81, 0.14, 0.48], [84, 0.175, 0.5], [86, 0.21, 0.52], [88, 0.245, 0.55], [96, 0.42, 0.6, 1.6], [100, 0.5, 0.55, 1.8]] },
 }
 
 /** Vibrations (API Vibration), en ms. 0 = aucune. */
 export const VIBRATIONS: Record<SfxEvent, number | number[]> = {
   juste: 0,
-  faux: 40,
+  // v0.12.1 : l'erreur doit se sentir (40 ms passait inaperçu).
+  faux: [70, 50, 110],
   presque: [15, 60, 15],
   combo: [20, 40, 20],
   objectif: [30, 60, 30, 60, 60],
@@ -44,6 +55,7 @@ export const VIBRATIONS: Record<SfxEvent, number | number[]> = {
   victoire: [30, 60, 30, 60, 80],
   echec: 30,
   coffre: [15, 30, 15, 30, 40],
+  fin: [30, 60, 30, 60, 80],
 }
 
 /** Durée de chaque timbre pour une note de longueur relative 1, en s. */
@@ -53,8 +65,44 @@ export const midiToHz = (n: number) => 440 * 2 ** ((n - 69) / 12)
 
 /** Durée totale d'un motif (dernière note + sa queue), en s. */
 export function motifDuration(ev: SfxEvent, timbre: Timbre): number {
-  return Math.max(...MOTIFS[ev].notes.map(([, at, , len = 1]) => at + BASE_DECAY[timbre] * len))
+  const m = MOTIFS[ev]
+  return Math.max(
+    ...m.notes.map(([, at, , len = 1]) => at + BASE_DECAY[timbre] * len),
+    ...(m.bells ?? []).map(([, at, , len = 1]) => at + BASE_DECAY.cloche * len),
+  )
 }
 
 /** Volume (0..1) du réglage vers le gain maître : courbe douce, plafonné bas. */
 export const masterGain = (volume: number) => Math.max(0, Math.min(1, volume)) ** 1.6 * 0.6
+
+/** Rafale de claquements de bec : départ (s), nombre, cadence (Hz), fréquence du claquement,
+ *  accélération (facteur de l'intervalle à chaque coup) et montée (facteur de fréquence à chaque coup). */
+export interface Rafale { at: number; n: number; rate: number; f: number; accel?: number; rise?: number }
+
+/** Cris de Barza (v0.12.1) : la cigogne blanche est presque muette et « parle » en claquant du bec.
+ *  Cinq cris joués en boucle quand on la touche. Page d'écoute : https://claude.ai/artifact/8LSXhVvBXG7onQ5ovQvA76 */
+export const CRIS: Rafale[][] = [
+  [{ at: 0, n: 6, rate: 15, f: 1900 }],
+  [{ at: 0, n: 14, rate: 10, f: 1700, accel: 0.94 }],
+  [{ at: 0, n: 3, rate: 18, f: 2000 }, { at: 0.3, n: 3, rate: 18, f: 2200 }],
+  [{ at: 0, n: 4, rate: 7, f: 1400 }],
+  [{ at: 0, n: 10, rate: 16, f: 1500, rise: 1.05 }],
+]
+
+/** Instants (s) et fréquences de chaque claquement d'un cri. */
+export function clacks(cri: Rafale[]): [at: number, f: number, vel: number][] {
+  const out: [number, number, number][] = []
+  for (const r of cri) {
+    let t = r.at
+    let per = 1 / r.rate
+    for (let i = 0; i < r.n; i++) {
+      out.push([t, r.f * (r.rise ?? 1) ** i, 0.75 + 0.25 * Math.sin(i)])
+      t += per
+      per *= r.accel ?? 1
+    }
+  }
+  return out
+}
+
+/** Vibration d'un cri : petits tapotements, comme le bec. */
+export const VIBRATION_CRI = [12, 25, 12, 25, 12]

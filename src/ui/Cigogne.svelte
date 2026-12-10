@@ -9,6 +9,7 @@
   import { liveQuery } from 'dexie'
   import { db } from '../db/db'
   import { ACCESSOIRES, withAccessory } from './accessoires'
+  import { cri } from './sfx'
 
   export type Humeur = 'contente' | 'encourage' | 'surprise' | 'fiere' | 'endormie' | 'triste'
   const SPRITES: Record<Humeur, string> = { contente, encourage, surprise, fiere, endormie, triste }
@@ -22,18 +23,34 @@
   }
 
   // `accessoire` : absent = celui que porte la cigogne (profil), `null` = aucun.
-  let { humeur = 'encourage', taille = 140, accessoire }: { humeur?: Humeur; taille?: number; accessoire?: string | null } = $props()
+  // `touchable` : on peut la toucher, elle sautille et claque du bec (v0.12.1, écrans d'accueil).
+  let { humeur = 'encourage', taille = 140, accessoire, touchable = false }: { humeur?: Humeur; taille?: number; accessoire?: string | null; touchable?: boolean } = $props()
+  let poke = $state(false)
+  function touch() {
+    cri()
+    poke = false
+    requestAnimationFrame(() => (poke = true))
+  }
   const profile = liveQuery(() => db.profile.get('me'))
   let acc = $derived(accessoire === undefined ? $profile?.accessory : accessoire ?? undefined)
   let label = $derived(LABELS[humeur] + (acc && acc in ACCESSOIRES ? `, avec son ${ACCESSOIRES[acc as keyof typeof ACCESSOIRES].nom.toLowerCase()}` : ''))
 </script>
 
-<div class="cigogne" role="img" aria-label={label} style:width="{taille}px">
-  {@html withAccessory(SPRITES[humeur], acc)}
-</div>
+{#if touchable}
+  <button class="cigogne touch" class:poke aria-label="{label}. Touche-la pour qu’elle claque du bec." style:width="{taille}px" onclick={touch} onanimationend={() => (poke = false)}>
+    {@html withAccessory(SPRITES[humeur], acc)}
+  </button>
+{:else}
+  <div class="cigogne" role="img" aria-label={label} style:width="{taille}px">
+    {@html withAccessory(SPRITES[humeur], acc)}
+  </div>
+{/if}
 
 <style>
   .cigogne { aspect-ratio: 32 / 33; }
+  .touch { display: block; flex: none; background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; transform-origin: 50% 100%; }
+  .touch.poke { animation: poke .45s ease-out; }
+  @keyframes poke { 0% { transform: none; } 25% { transform: translateY(-10px) rotate(-6deg) scale(1.04, .97); } 55% { transform: rotate(4deg); } 80% { transform: rotate(-2deg); } 100% { transform: none; } }
   .cigogne :global(svg) { width: 100%; height: auto; overflow: visible; image-rendering: pixelated; }
   .cigogne :global(.x-happy) { animation: hop 1.4s ease-in-out infinite; transform-origin: 50% 100%; }
   .cigogne :global(.x-enc) { animation: hop 2.4s ease-in-out infinite; transform-origin: 50% 100%; }
