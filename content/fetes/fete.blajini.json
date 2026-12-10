@@ -1,0 +1,482 @@
+{
+  "$schema": "../schema/pack-1.schema.json",
+  "formatVersion": 1,
+  "pack": {
+    "id": "fete.blajini",
+    "version": "1.0.0",
+    "title": "Fête : Paștele Blajinilor",
+    "level": "B1",
+    "tags": [
+      "theme:fete-blajini"
+    ],
+    "reviewedAt": "2026-12-10",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-10",
+        "note": "Création du pack de la fête. Relecture indépendante (agent relecteur, 2026-12-10) : sens de « Bogdaproste », formule « de sufletul », « ștergar » au lieu de « prosop », huit jours après Pâques."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.fete.blajini",
+      "level": "B1",
+      "tags": [
+        "theme:fete-blajini"
+      ],
+      "fr": "Paștele Blajinilor, la Pâques des défunts",
+      "title": "Paștele Blajinilor, la Pâques des défunts",
+      "body": "Le lundi qui suit le dimanche de saint Thomas, huit jours après Pâques, on fête les **Blajini** : c’est la « Pâques des défunts », jour férié en Moldavie. Les familles se rendent au **cimitir** (cimetière), nettoient les **morminte** (tombes), allument des **lumânări** et y déposent des œufs rouges, des colaci et des bonbons.\n\nOn donne de la **pomană** (offrande en mémoire des défunts) aux voisins, aux enfants et aux passants, « de sufletul » (pour l’âme) du défunt ; on répond « Bogdaproste » ou « Dumnezeu să-l ierte ». Souvent, la famille partage un repas près des tombes. Dans les croyances populaires, les Blajini sont aussi des êtres doux et paisibles qui vivent au bout du monde, au bord des eaux.",
+      "vocab": [
+        "voc.fete-blajini.blajini",
+        "voc.fete-blajini.blajin",
+        "voc.fete-blajini.cimitir",
+        "voc.fete-blajini.mormant",
+        "voc.fete-blajini.pomana",
+        "voc.fete-blajini.pomeni",
+        "voc.fete-blajini.raposat",
+        "voc.fete-blajini.se-stinge",
+        "voc.fete-blajini.amintire",
+        "voc.fete-blajini.dor",
+        "voc.fete-blajini.stergar",
+        "voc.fete-blajini.drum",
+        "voc.fete-blajini.curata",
+        "exp.fete-blajini.sa-fie-primit",
+        "exp.fete-blajini.bogdaproste",
+        "exp.fete-blajini.dumnezeu-sa-l-ierte",
+        "exp.fete-blajini.odihneasca-se-in-pace"
+      ],
+      "md": {
+        "note": "C’est l’une des fêtes les plus moldaves : en Roumanie, elle n’est pas fériée et elle est moins suivie."
+      },
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-blajini.blajini",
+      "level": "B1",
+      "tags": [
+        "theme:fete-blajini"
+      ],
+      "ro": "Blajini",
+      "fr": "les Blajini (défunts ; êtres doux des légendes)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sg": "Blajin",
+        "plDef": "Blajinii"
+      },
+      "examples": [
+        {
+          "ro": "De Paștele Blajinilor ne amintim de cei plecați.",
+          "fr": "À la Pâques des Blajini, on se souvient de ceux qui sont partis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-blajini.blajin",
+      "level": "B1",
+      "tags": [
+        "theme:fete-blajini"
+      ],
+      "ro": "blajin",
+      "fr": "doux, paisible",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "blajină",
+        "mPl": "blajini",
+        "fPl": "blajine"
+      },
+      "examples": [
+        {
+          "ro": "Bunelul era un om blajin, nu ridica niciodată vocea.",
+          "fr": "Grand-père était un homme doux, il n’élevait jamais la voix."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-blajini.cimitir",
+      "level": "B1",
+      "tags": [
+        "theme:fete-blajini"
+      ],
+      "ro": "cimitir",
+      "fr": "cimetière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "cimitirul",
+        "pl": "cimitire",
+        "plDef": "cimitirele"
+      },
+      "examples": [
+        {
+          "ro": "Toată familia se adună la cimitir.",
+          "fr": "Toute la famille se retrouve au cimetière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-blajini.mormant",
+      "level": "B1",
+      "tags": [
+        "theme:fete-blajini"
+      ],
+      "ro": "mormânt",
+      "fr": "tombe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "mormântul",
+        "pl": "morminte",
+        "plDef": "mormintele"
+      },
+      "examples": [
+        {
+          "ro": "Am curățat mormântul bunicii și am pus flori.",
+          "fr": "On a nettoyé la tombe de grand-mère et mis des fleurs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-blajini.pomana",
+      "level": "B1",
+      "tags": [
+        "theme:fete-blajini"
+      ],
+      "ro": "pomană",
+      "fr": "offrande en mémoire d’un défunt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "pomana",
+        "pl": "pomeni",
+        "plDef": "pomenile"
+      },
+      "examples": [
+        {
+          "ro": "Mama a dat de pomană ouă și colaci vecinilor.",
+          "fr": "Maman a donné en offrande des œufs et des colaci aux voisins."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-blajini.pomeni",
+      "level": "B1",
+      "tags": [
+        "theme:fete-blajini",
+        "gram:verbe",
+        "gram:sous-groupe-esc"
+      ],
+      "ro": "a pomeni",
+      "fr": "commémorer, évoquer (un défunt)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "pomenesc",
+        "prez3sg": "pomenește",
+        "participiu": "pomenit"
+      },
+      "examples": [
+        {
+          "ro": "Îi pomenim pe toți cei din neam care nu mai sunt.",
+          "fr": "On commémore tous ceux de la famille qui ne sont plus là."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-blajini.raposat",
+      "level": "B1",
+      "tags": [
+        "theme:fete-blajini"
+      ],
+      "ro": "răposat",
+      "fr": "défunt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "răposatul",
+        "pl": "răposați",
+        "plDef": "răposații"
+      },
+      "examples": [
+        {
+          "ro": "Am aprins o lumânare pentru răposați.",
+          "fr": "On a allumé un cierge pour les défunts."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-blajini.se-stinge",
+      "level": "B1",
+      "tags": [
+        "theme:fete-blajini",
+        "gram:verbe",
+        "gram:reflechi"
+      ],
+      "ro": "a se stinge",
+      "fr": "mourir (s’éteindre) ; s’éteindre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "mă sting",
+        "prez3sg": "se stinge",
+        "participiu": "stins"
+      },
+      "examples": [
+        {
+          "ro": "Bunelul s-a stins acum doi ani.",
+          "fr": "Grand-père s’est éteint il y a deux ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-blajini.amintire",
+      "level": "B1",
+      "tags": [
+        "theme:fete-blajini"
+      ],
+      "ro": "amintire",
+      "fr": "souvenir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "amintirea",
+        "pl": "amintiri",
+        "plDef": "amintirile"
+      },
+      "examples": [
+        {
+          "ro": "Am multe amintiri frumoase cu bunica.",
+          "fr": "J’ai beaucoup de beaux souvenirs avec grand-mère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-blajini.dor",
+      "level": "B1",
+      "tags": [
+        "theme:fete-blajini"
+      ],
+      "ro": "dor",
+      "fr": "manque, nostalgie (de quelqu’un)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "dorul",
+        "pl": "doruri",
+        "plDef": "dorurile"
+      },
+      "examples": [
+        {
+          "ro": "Mi-e dor de bunei.",
+          "fr": "Mes grands-parents me manquent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-blajini.stergar",
+      "level": "B1",
+      "tags": [
+        "theme:fete-blajini"
+      ],
+      "ro": "ștergar",
+      "fr": "linge brodé (rituel)",
+      "md": {
+        "note": "« Ștergar » est le mot moldave du linge brodé rituel ; « prosop » est la serviette de tous les jours."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "ștergarul",
+        "pl": "ștergare",
+        "plDef": "ștergarele"
+      },
+      "examples": [
+        {
+          "ro": "Colacii se dau cu o lumânare și un ștergar.",
+          "fr": "On offre les colaci avec un cierge et un linge brodé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-blajini.drum",
+      "level": "B1",
+      "tags": [
+        "theme:fete-blajini"
+      ],
+      "ro": "drum",
+      "fr": "route, chemin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "drumul",
+        "pl": "drumuri",
+        "plDef": "drumurile"
+      },
+      "examples": [
+        {
+          "ro": "Pe drum spre cimitir am întâlnit toată mahalaua.",
+          "fr": "Sur le chemin du cimetière, on a croisé tout le quartier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-blajini.curata",
+      "level": "B1",
+      "tags": [
+        "theme:fete-blajini",
+        "gram:verbe"
+      ],
+      "ro": "a curăța",
+      "fr": "nettoyer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "curăț",
+        "prez3sg": "curăță",
+        "participiu": "curățat"
+      },
+      "examples": [
+        {
+          "ro": "Am curățat mormintele și am vopsit gardul.",
+          "fr": "On a nettoyé les tombes et repeint la clôture."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-blajini.sa-fie-primit",
+      "level": "B1",
+      "tags": [
+        "theme:fete-blajini"
+      ],
+      "ro": "Să fie primit!",
+      "fr": "Que ce soit accepté ! (à propos d’une pomană)",
+      "review": {
+        "status": "doute",
+        "note": "Qui dit « Să fie primit », celui qui donne ou celui qui reçoit ? Usage variable : à confirmer par un natif."
+      },
+      "examples": [
+        {
+          "ro": "— Să fie primit, de sufletul bunelului. — Bogdaproste!",
+          "fr": "— Que ce soit accepté, pour l’âme de grand-père. — Merci, paix à son âme !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-blajini.bogdaproste",
+      "level": "B1",
+      "tags": [
+        "theme:fete-blajini"
+      ],
+      "ro": "Bogdaproste!",
+      "fr": "Merci, paix à son âme ! (en recevant une pomană)",
+      "md": {
+        "note": "Mot d’origine slave, bien vivant en Moldavie chez les aînés et à la campagne (enterrements, pomană)."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "literal": "que Dieu pardonne (slavon « Bog da prosti »)",
+      "examples": [
+        {
+          "ro": "— E de sufletul bunicii. — Bogdaproste, Dumnezeu s-o ierte!",
+          "fr": "— C’est pour l’âme de grand-mère. — Merci, paix à son âme !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-blajini.dumnezeu-sa-l-ierte",
+      "level": "B1",
+      "tags": [
+        "theme:fete-blajini"
+      ],
+      "ro": "Dumnezeu să-l ierte!",
+      "fr": "Paix à son âme ! (litt. : que Dieu lui pardonne)",
+      "review": {
+        "status": "ok"
+      },
+      "literal": "que Dieu lui pardonne",
+      "examples": [
+        {
+          "ro": "Bunelul tău era un om bun, Dumnezeu să-l ierte!",
+          "fr": "Ton grand-père était un homme bon, paix à son âme !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-blajini.odihneasca-se-in-pace",
+      "level": "B1",
+      "tags": [
+        "theme:fete-blajini"
+      ],
+      "ro": "Odihnească-se în pace!",
+      "fr": "Qu’il ou elle repose en paix !",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Bunica a fost o femeie minunată. Odihnească-se în pace!",
+          "fr": "Grand-mère était une femme merveilleuse. Qu’elle repose en paix !"
+        }
+      ]
+    }
+  ]
+}

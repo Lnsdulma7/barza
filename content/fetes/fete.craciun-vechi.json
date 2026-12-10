@@ -1,0 +1,599 @@
+{
+  "$schema": "../schema/pack-1.schema.json",
+  "formatVersion": 1,
+  "pack": {
+    "id": "fete.craciun-vechi",
+    "version": "1.0.0",
+    "title": "Fête : Crăciunul pe stil vechi (7 janvier)",
+    "level": "B1",
+    "tags": [
+      "theme:fete-craciun-vechi"
+    ],
+    "reviewedAt": "2026-12-10",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-10",
+        "note": "Création du pack de la fête. Relecture indépendante (agent relecteur, 2026-12-10) : corrections consignées dans le fil du projet (naturel des exemples, minuscule de « revelion », « casa de cultură », notes MD sur les calques du russe, dates de l’urat et du colindat en Moldavie, Métropoles de Moldavie et de Bessarabie)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.fete.craciun-vechi",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun-vechi"
+      ],
+      "fr": "Le Noël « sur le vieux style »",
+      "title": "Le Noël « sur le vieux style »",
+      "body": "La Métropole de Moldavie, l’Église orthodoxe majoritaire, suit l’ancien calendrier, le **stil vechi** : Noël y tombe le 7 janvier, et les 7 et 8 janvier sont fériés.\n\nAvant Noël, beaucoup de familles font le **post** (le jeûne) pendant quarante jours : ni viande, ni lait, ni œufs (le poisson est permis certains jours). Le soir du 6 janvier, on dresse une table **de post**, puis le 7 on va à la **slujbă** (l’office) et on retrouve les plats **de dulce**. Les garçons **umblă cu steaua**, l’étoile en papier, et on joue parfois encore, surtout à l’école, le **Vicleim**, une petite pièce sur la naissance du Christ.",
+      "vocab": [
+        "voc.fete-craciun-vechi.stil-vechi",
+        "voc.fete-craciun-vechi.stil-nou",
+        "voc.fete-craciun-vechi.calendar",
+        "voc.fete-craciun-vechi.post",
+        "voc.fete-craciun-vechi.posti",
+        "voc.fete-craciun-vechi.de-post",
+        "voc.fete-craciun-vechi.de-dulce",
+        "voc.fete-craciun-vechi.slujba",
+        "voc.fete-craciun-vechi.biserica",
+        "voc.fete-craciun-vechi.preot",
+        "voc.fete-craciun-vechi.stea",
+        "exp.fete-craciun-vechi.a-umbla-cu-steaua",
+        "voc.fete-craciun-vechi.vicleim",
+        "voc.fete-craciun-vechi.nasterea-domnului",
+        "voc.fete-craciun-vechi.uzvar",
+        "voc.fete-craciun-vechi.lumanare",
+        "voc.fete-craciun-vechi.binecuvanta",
+        "voc.fete-craciun-vechi.se-inchina",
+        "voc.fete-craciun-vechi.credincios",
+        "exp.fete-craciun-vechi.hristos-se-naste",
+        "exp.fete-craciun-vechi.sarbatoare-fericita",
+        "exp.fete-craciun-vechi.tineti-postul"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun-vechi.stil-vechi",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun-vechi"
+      ],
+      "ro": "stil vechi",
+      "fr": "ancien calendrier (julien)",
+      "md": {
+        "note": "« Pe stil vechi » / « pe stil nou » s’entend tous les jours en Moldavie pour les fêtes religieuses ; en Roumanie, presque tout le monde suit le nouveau calendrier."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "stilul vechi"
+      },
+      "examples": [
+        {
+          "ro": "Noi sărbătorim Crăciunul pe stil vechi, pe 7 ianuarie.",
+          "fr": "Nous fêtons Noël selon l’ancien calendrier, le 7 janvier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun-vechi.stil-nou",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun-vechi"
+      ],
+      "ro": "stil nou",
+      "fr": "nouveau calendrier (grégorien)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "stilul nou"
+      },
+      "examples": [
+        {
+          "ro": "Unii prieteni fac Crăciunul pe stil nou, alții pe stil vechi.",
+          "fr": "Certains amis fêtent Noël selon le nouveau calendrier, d’autres selon l’ancien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun-vechi.calendar",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun-vechi"
+      ],
+      "ro": "calendar",
+      "fr": "calendrier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "calendarul",
+        "pl": "calendare",
+        "plDef": "calendarele"
+      },
+      "examples": [
+        {
+          "ro": "În calendarul bisericesc, Crăciunul e pe 7 ianuarie.",
+          "fr": "Dans le calendrier de l’Église, Noël est le 7 janvier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun-vechi.post",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun-vechi"
+      ],
+      "ro": "post",
+      "fr": "jeûne, carême",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "postul",
+        "pl": "posturi",
+        "plDef": "posturile"
+      },
+      "examples": [
+        {
+          "ro": "Postul Crăciunului ține patruzeci de zile.",
+          "fr": "Le jeûne de Noël dure quarante jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun-vechi.posti",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun-vechi",
+        "gram:verbe",
+        "gram:sous-groupe-esc"
+      ],
+      "ro": "a posti",
+      "fr": "jeûner, faire maigre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "postesc",
+        "prez3sg": "postește",
+        "participiu": "postit"
+      },
+      "examples": [
+        {
+          "ro": "Bunica postește tot anul, miercurea și vinerea.",
+          "fr": "Grand-mère fait maigre toute l’année, le mercredi et le vendredi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun-vechi.de-post",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun-vechi"
+      ],
+      "ro": "de post",
+      "fr": "maigre (sans viande ni laitage)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "ro": "În Ajun avem numai mâncare de post.",
+          "fr": "La veille, on ne mange que maigre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun-vechi.de-dulce",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun-vechi"
+      ],
+      "ro": "de dulce",
+      "fr": "gras (avec viande, lait, œufs)",
+      "md": {
+        "note": "« De dulce » est l’usage courant en Moldavie ; « de frupt » s’entend surtout en Roumanie."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "ro": "De Crăciun trecem din nou la mâncare de dulce.",
+          "fr": "À Noël, on revient aux plats gras."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun-vechi.slujba",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun-vechi"
+      ],
+      "ro": "slujbă",
+      "fr": "office religieux, messe",
+      "review": {
+        "status": "doute",
+        "note": "Horaire variable selon les paroisses (nuit du 6 au 7 ou tôt le matin)."
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "slujba",
+        "pl": "slujbe",
+        "plDef": "slujbele"
+      },
+      "examples": [
+        {
+          "ro": "Slujba de Crăciun începe la miezul nopții.",
+          "fr": "L’office de Noël commence à minuit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun-vechi.biserica",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun-vechi"
+      ],
+      "ro": "biserică",
+      "fr": "église",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "biserica",
+        "pl": "biserici",
+        "plDef": "bisericile"
+      },
+      "examples": [
+        {
+          "ro": "Mergem la biserică cu toată familia.",
+          "fr": "Nous allons à l’église en famille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun-vechi.preot",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun-vechi"
+      ],
+      "ro": "preot",
+      "fr": "prêtre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "preotul",
+        "pl": "preoți",
+        "plDef": "preoții"
+      },
+      "examples": [
+        {
+          "ro": "Preotul a venit să binecuvânteze casa.",
+          "fr": "Le prêtre est venu bénir la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun-vechi.stea",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun-vechi"
+      ],
+      "ro": "stea",
+      "fr": "étoile",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "steaua",
+        "pl": "stele",
+        "plDef": "stelele"
+      },
+      "examples": [
+        {
+          "ro": "Băieții umblă cu steaua prin tot satul.",
+          "fr": "Les garçons vont de maison en maison avec l’étoile, dans tout le village."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-craciun-vechi.a-umbla-cu-steaua",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun-vechi"
+      ],
+      "ro": "a umbla cu steaua",
+      "fr": "porter l’étoile de maison en maison (en chantant)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Când eram mic, umblam cu steaua cu frații mei.",
+          "fr": "Quand j’étais petit, j’allais porter l’étoile avec mes frères."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun-vechi.vicleim",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun-vechi"
+      ],
+      "ro": "Vicleim",
+      "fr": "Vicleim (petite pièce populaire de Noël)",
+      "review": {
+        "status": "doute",
+        "note": "Tradition attestée en Moldavie et en Roumanie ; vérifier si elle reste vivante dans les villages moldaves."
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "Vicleimul"
+      },
+      "examples": [
+        {
+          "ro": "Copiii de la școală au jucat Vicleimul la casa de cultură.",
+          "fr": "Les enfants de l’école ont joué le Vicleim à la maison de la culture."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun-vechi.nasterea-domnului",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun-vechi"
+      ],
+      "ro": "Nașterea Domnului",
+      "fr": "la Nativité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "Nașterea Domnului"
+      },
+      "examples": [
+        {
+          "ro": "Pe 7 ianuarie, Biserica sărbătorește Nașterea Domnului.",
+          "fr": "Le 7 janvier, l’Église fête la Nativité."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun-vechi.uzvar",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun-vechi"
+      ],
+      "ro": "uzvar",
+      "fr": "compote de fruits secs",
+      "md": {
+        "note": "Mot venu de l’ukrainien, très courant en Moldavie pour la compote de fruits secs servie aux fêtes. En Roumanie, on dirait « compot de fructe uscate »."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "uzvarul"
+      },
+      "examples": [
+        {
+          "ro": "Mama face uzvar din mere și pere uscate.",
+          "fr": "Maman fait une compote de pommes et de poires séchées."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun-vechi.lumanare",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun-vechi"
+      ],
+      "ro": "lumânare",
+      "fr": "bougie, cierge",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "lumânarea",
+        "pl": "lumânări",
+        "plDef": "lumânările"
+      },
+      "examples": [
+        {
+          "ro": "Am aprins o lumânare la biserică.",
+          "fr": "J’ai allumé un cierge à l’église."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun-vechi.binecuvanta",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun-vechi",
+        "gram:verbe",
+        "gram:sous-groupe-ez"
+      ],
+      "ro": "a binecuvânta",
+      "fr": "bénir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "binecuvântez",
+        "prez3sg": "binecuvântează",
+        "participiu": "binecuvântat"
+      },
+      "examples": [
+        {
+          "ro": "Preotul binecuvântează masa de sărbătoare.",
+          "fr": "Le prêtre bénit la table de fête."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun-vechi.se-inchina",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun-vechi",
+        "gram:verbe",
+        "gram:reflechi"
+      ],
+      "ro": "a se închina",
+      "fr": "se signer, prier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "mă închin",
+        "prez3sg": "se închină",
+        "participiu": "închinat"
+      },
+      "examples": [
+        {
+          "ro": "Bunelul se închină înainte de masă.",
+          "fr": "Grand-père se signe avant le repas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun-vechi.credincios",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun-vechi"
+      ],
+      "ro": "credincios",
+      "fr": "croyant, pratiquant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "credincioasă",
+        "mPl": "credincioși",
+        "fPl": "credincioase"
+      },
+      "examples": [
+        {
+          "ro": "Părinții mei nu sunt foarte credincioși, dar țin sărbătorile.",
+          "fr": "Mes parents ne sont pas très pratiquants, mais ils respectent les fêtes."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-craciun-vechi.hristos-se-naste",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun-vechi"
+      ],
+      "ro": "Hristos se naște! — Slăviți-L!",
+      "fr": "Le Christ naît ! — Glorifiez-le ! (salutation de Noël)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "— Hristos se naște! — Slăviți-L! Intrați, vă rog.",
+          "fr": "— Le Christ naît ! — Glorifiez-le ! Entrez, je vous en prie."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-craciun-vechi.sarbatoare-fericita",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun-vechi"
+      ],
+      "ro": "Sărbătoare fericită!",
+      "fr": "Bonne fête ! (vœu pour une fête religieuse)",
+      "md": {
+        "note": "À l’oral, en Moldavie, on entend très souvent « Cu sărbătoarea! » (calque du russe « С праздником »), à comprendre mais à éviter à l’écrit."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "examples": [
+        {
+          "ro": "Sărbătoare fericită și multă sănătate!",
+          "fr": "Bonne fête et beaucoup de santé !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-craciun-vechi.tineti-postul",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun-vechi"
+      ],
+      "ro": "Țineți postul?",
+      "fr": "Vous faites le jeûne ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "— Țineți postul? — Mama îl ține, noi nu prea.",
+          "fr": "— Vous faites le jeûne ? — Maman oui, nous pas trop."
+        }
+      ]
+    }
+  ]
+}

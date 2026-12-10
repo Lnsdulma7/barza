@@ -1,0 +1,115 @@
+// Fêtes du calendrier moldave (v0.13) côté base locale.
+// Fête faite = ligne `achievements` « fete:craciun:2026 ». Mise en service = « fetes:debut » (date de la
+// première ouverture de la v0.13) : aucune fête plus ancienne n'est proposée.
+// Les packs des fêtes ne donnent pas de cartes d'office : ils ne sont installés (table `packs`) que si
+// j'ajoute leurs mots à mes révisions, ce qui crée alors les cartes, en tête des nouveaux mots.
+import calendrierFile from '../../content/fetes/calendrier.json'
+import type { Pack } from '../engine/content-types'
+import { feteAchievement, occurrencesBetween, pendingFete, type CalendrierFile, type Fete, type Occurrence } from '../engine/fetes'
+import { cardsToCreate, compareSemver, isCardItem, type CardItem } from '../engine/packs'
+import { db, type BarzaDB } from './db'
+
+export const CALENDRIER = calendrierFile as CalendrierFile
+export const FETES: Fete[] = CALENDRIER.fetes
+
+const files = import.meta.glob<Pack>('/content/fetes/fete.*.json', { eager: true, import: 'default' })
+export const FETE_PACKS = new Map<string, Pack>(Object.values(files).map((p) => [p.pack.id, p]))
+
+/** Anniversaire de Léo (VALIDÉ : 7 août) quand le profil n'en a pas d'autre. */
+export const DEFAULT_BIRTHDAY = '08-07'
+export const START_KEY = 'fetes:debut'
+
+export function feteById(id: string): Fete | undefined {
+  return FETES.find((f) => f.id === id)
+}
+
+export function packOf(fete: Fete): Pack | undefined {
+  return FETE_PACKS.get(fete.pack)
+}
+
+/** Mots et expressions de la fête (pour la session et l'ajout aux révisions). */
+export function feteItems(fete: Fete): CardItem[] {
+  return (packOf(fete)?.items ?? []).filter(isCardItem)
+}
+
+export function feteCulture(fete: Fete) {
+  const it = packOf(fete)?.items.find((i) => i.type === 'culture')
+  return it?.type === 'culture' ? it : undefined
+}
+
+/** Clé « craciun:2026 » → occurrence (pour les routes). */
+export function parseOccurrence(key: string, birthday = DEFAULT_BIRTHDAY): Occurrence | undefined {
+  const [id, y] = key.split(':')
+  const fete = feteById(id)
+  const year = Number(y)
+  if (!fete || !Number.isInteger(year)) return undefined
+  const all = occurrencesBetween([fete], new Date(year, 0, 1), new Date(year, 11, 31), birthday)
+  return all[0]
+}
+
+export interface FetesContext {
+  pending?: Occurrence
+  done: Set<string>
+  birthday: string
+  since: Date
+  /** Fêtes dont les mots sont déjà dans mes révisions. */
+  added: Set<string>
+}
+
+export async function loadFetesContext(now = new Date(), base: BarzaDB = db): Promise<FetesContext> {
+  const [achievements, profile, packs] = await Promise.all([
+    base.achievements.where('id').startsWith('fete').toArray(),
+    base.profile.get('me'),
+    base.packs.where('id').startsWith('fete.').primaryKeys(),
+  ])
+  const start = achievements.find((a) => a.id === START_KEY)
+  const since = start?.at ?? now
+  const done = new Set(achievements.filter((a) => a.id.startsWith('fete:')).map((a) => a.id.slice(5)))
+  const birthday = profile?.birthday ?? DEFAULT_BIRTHDAY
+  return { pending: pendingFete(FETES, done, now, since, birthday), done, birthday, since, added: new Set(packs as string[]) }
+}
+
+/** Première ouverture de la v0.13 : note la date de mise en service (idempotent). */
+export async function markFetesStart(now = new Date(), base: BarzaDB = db) {
+  if (!(await base.achievements.get(START_KEY))) await base.achievements.put({ id: START_KEY, at: now })
+}
+
+/** Fête faite (fin de la session de fête). */
+export async function completeFete(o: Pick<Occurrence, 'key'>, now = new Date(), base: BarzaDB = db) {
+  const id = feteAchievement(o)
+  if (!(await base.achievements.get(id))) await base.achievements.put({ id, at: now })
+}
+
+/**
+ * Ajoute les mots d'une fête à mes révisions : installe son pack et crée ses cartes RO→FR,
+ * datées du 1er janvier 2000 pour passer en tête des nouveaux mots (10 par jour, comme les autres).
+ * Ne touche jamais une carte existante. Renvoie le nombre de cartes créées.
+ */
+export async function addFeteWords(fete: Fete, now = new Date(), base: BarzaDB = db): Promise<number> {
+  const pack = packOf(fete)
+  if (!pack) return 0
+  return base.transaction('rw', [base.packs, base.cards], async () => {
+    await base.packs.put({ id: pack.pack.id, version: pack.pack.version, source: 'embarqué', installedAt: now, data: pack })
+    const existing = new Set((await base.cards.toCollection().primaryKeys()) as string[])
+    const fresh = cardsToCreate(pack, existing, new Date(2000, 0, 1))
+    if (fresh.length) await base.cards.bulkAdd(fresh)
+    return fresh.length
+  })
+}
+
+/**
+ * Au démarrage : met à jour les packs de fêtes déjà installés, et réinstalle ceux dont j'ai des cartes
+ * (après l'import d'une sauvegarde, qui n'emporte pas les packs embarqués). Idempotent.
+ */
+export async function syncFetePacks(base: BarzaDB = db, now = new Date()) {
+  await base.transaction('rw', [base.packs, base.cards], async () => {
+    for (const pack of FETE_PACKS.values()) {
+      const installed = await base.packs.get(pack.pack.id)
+      const prefix = (pack.items.find(isCardItem)?.id ?? '').replace(/\.[^.]+$/, '.')
+      const needed = installed
+        ? compareSemver(pack.pack.version, installed.version) !== 0
+        : !!prefix && (await base.cards.where('itemId').startsWith(prefix).count()) > 0
+      if (needed) await base.packs.put({ id: pack.pack.id, version: pack.pack.version, source: 'embarqué', installedAt: now, data: pack })
+    }
+  })
+}

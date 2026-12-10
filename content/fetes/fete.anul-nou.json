@@ -1,0 +1,585 @@
+{
+  "$schema": "../schema/pack-1.schema.json",
+  "formatVersion": 1,
+  "pack": {
+    "id": "fete.anul-nou",
+    "version": "1.0.0",
+    "title": "Fête : Anul Nou (1er janvier)",
+    "level": "B1",
+    "tags": [
+      "theme:fete-anul-nou"
+    ],
+    "reviewedAt": "2026-12-10",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-10",
+        "note": "Création du pack de la fête. Relecture indépendante (agent relecteur, 2026-12-10) : corrections consignées dans le fil du projet (naturel des exemples, minuscule de « revelion », « casa de cultură », notes MD sur les calques du russe, dates de l’urat et du colindat en Moldavie, Métropoles de Moldavie et de Bessarabie)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.fete.anul-nou",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anul-nou"
+      ],
+      "fr": "Le Nouvel An",
+      "title": "Le Nouvel An",
+      "body": "Le **revelion**, la nuit du 31 décembre, se fête en famille ou entre amis. À **miezul nopții**, on trinque au champagne et on regarde les **artificii**.\n\nLe 1er janvier, les enfants passent dans les maisons avec la **sorcova**, un bâton orné de fleurs en papier : ils en touchent les gens en leur souhaitant santé et longue vie, et reçoivent des bonbons ou de l’argent. Les garçons font aussi le **Plugușorul**, une longue **urătură** (récitation de vœux) avec cloches et fouets : le 31 décembre, ou très souvent en Moldavie le soir du 13 janvier, avec la chèvre (capra) et l’ours (ursul).",
+      "vocab": [
+        "voc.fete-anul-nou.revelion",
+        "voc.fete-anul-nou.an-nou",
+        "voc.fete-anul-nou.miezul-noptii",
+        "voc.fete-anul-nou.artificii",
+        "voc.fete-anul-nou.sampanie",
+        "voc.fete-anul-nou.ciocni",
+        "voc.fete-anul-nou.petrece",
+        "voc.fete-anul-nou.petrecere",
+        "voc.fete-anul-nou.sorcova",
+        "voc.fete-anul-nou.plugusorul",
+        "voc.fete-anul-nou.uratura",
+        "voc.fete-anul-nou.ura",
+        "voc.fete-anul-nou.semana",
+        "voc.fete-anul-nou.malanca",
+        "voc.fete-anul-nou.mos-gerila",
+        "voc.fete-anul-nou.rezolutie",
+        "voc.fete-anul-nou.trecut",
+        "exp.fete-anul-nou.an-nou-fericit",
+        "exp.fete-anul-nou.sanatate-si-noroc",
+        "exp.fete-anul-nou.la-anul-si-la-multi-ani",
+        "exp.fete-anul-nou.hai-sa-ciocnim"
+      ],
+      "md": {
+        "note": "Le Nouvel An « sur le vieux style » se fête aussi, la nuit du 13 au 14 janvier : dans le nord de la Moldavie, la **Malanca** promène dans les villages des personnages déguisés. Le 14 au matin, les garçons **semănă** : ils lancent des grains (blé, parfois riz ou maïs) sur les hôtes et dans la maison, avec une formule de vœux pour une bonne récolte."
+      },
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anul-nou.revelion",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anul-nou"
+      ],
+      "ro": "revelion",
+      "fr": "réveillon du Nouvel An",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "revelionul",
+        "pl": "revelioane",
+        "plDef": "revelioanele"
+      },
+      "examples": [
+        {
+          "ro": "Unde faceți revelionul anul acesta?",
+          "fr": "Où est-ce que vous passez le réveillon cette année ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anul-nou.an-nou",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anul-nou"
+      ],
+      "ro": "Anul Nou",
+      "fr": "le Nouvel An",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "Anul Nou"
+      },
+      "examples": [
+        {
+          "ro": "De Anul Nou am fost la prieteni, la Bălți.",
+          "fr": "Pour le Nouvel An, on était chez des amis à Bălți."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anul-nou.miezul-noptii",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anul-nou"
+      ],
+      "ro": "miezul nopții",
+      "fr": "minuit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "miezul nopții"
+      },
+      "examples": [
+        {
+          "ro": "La miezul nopții toată lumea s-a sărutat.",
+          "fr": "À minuit, tout le monde s’est embrassé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anul-nou.artificii",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anul-nou"
+      ],
+      "ro": "artificii",
+      "fr": "feux d’artifice",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sg": "artificiu",
+        "plDef": "artificiile"
+      },
+      "examples": [
+        {
+          "ro": "Am văzut artificiile din Piața Marii Adunări Naționale.",
+          "fr": "On a vu les feux d’artifice depuis la place de la Grande Assemblée nationale."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anul-nou.sampanie",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anul-nou"
+      ],
+      "ro": "șampanie",
+      "fr": "champagne, vin mousseux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "șampania",
+        "pl": "șampanii",
+        "plDef": "șampaniile"
+      },
+      "examples": [
+        {
+          "ro": "Am deschis o sticlă de șampanie de la Cricova.",
+          "fr": "On a ouvert une bouteille de mousseux de Cricova."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anul-nou.ciocni",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anul-nou",
+        "gram:verbe",
+        "gram:sous-groupe-esc"
+      ],
+      "ro": "a ciocni",
+      "fr": "trinquer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "ciocnesc",
+        "prez3sg": "ciocnește",
+        "participiu": "ciocnit"
+      },
+      "examples": [
+        {
+          "ro": "Hai să ciocnim pentru anul care vine!",
+          "fr": "Trinquons à l’année qui vient !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anul-nou.petrece",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anul-nou",
+        "gram:verbe"
+      ],
+      "ro": "a petrece",
+      "fr": "faire la fête ; passer (du temps)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "petrec",
+        "prez3sg": "petrece",
+        "participiu": "petrecut"
+      },
+      "examples": [
+        {
+          "ro": "Am petrecut până la patru dimineața.",
+          "fr": "On a fait la fête jusqu’à quatre heures du matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anul-nou.petrecere",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anul-nou"
+      ],
+      "ro": "petrecere",
+      "fr": "fête, soirée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "petrecerea",
+        "pl": "petreceri",
+        "plDef": "petrecerile"
+      },
+      "examples": [
+        {
+          "ro": "Petrecerea a ținut până dimineață.",
+          "fr": "La soirée a duré jusqu’au matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anul-nou.sorcova",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anul-nou"
+      ],
+      "ro": "sorcovă",
+      "fr": "sorcova (bâton fleuri des vœux du Nouvel An)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "sorcova",
+        "pl": "sorcove",
+        "plDef": "sorcovele"
+      },
+      "examples": [
+        {
+          "ro": "Nepoțica a venit cu sorcova la noi.",
+          "fr": "La petite nièce est venue chez nous avec la sorcova."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anul-nou.plugusorul",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anul-nou"
+      ],
+      "ro": "Plugușorul",
+      "fr": "le Plugușor (vœux du Nouvel An, avec cloches et fouets)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "Plugușorul"
+      },
+      "examples": [
+        {
+          "ro": "Flăcăii au umblat cu Plugușorul toată noaptea.",
+          "fr": "Les jeunes gens ont fait le Plugușor toute la nuit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anul-nou.uratura",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anul-nou"
+      ],
+      "ro": "urătură",
+      "fr": "récitation de vœux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "urătura",
+        "pl": "urături",
+        "plDef": "urăturile"
+      },
+      "examples": [
+        {
+          "ro": "Băiatul a spus o urătură lungă fără să greșească.",
+          "fr": "Le garçon a récité une longue formule de vœux sans se tromper."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anul-nou.ura",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anul-nou",
+        "gram:verbe",
+        "gram:sous-groupe-ez"
+      ],
+      "ro": "a ura",
+      "fr": "souhaiter, présenter ses vœux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "urez",
+        "prez3sg": "urează",
+        "participiu": "urat"
+      },
+      "examples": [
+        {
+          "ro": "Vă urez un an plin de sănătate!",
+          "fr": "Je vous souhaite une année pleine de santé !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anul-nou.semana",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anul-nou",
+        "gram:verbe",
+        "gram:alternance-vocalique"
+      ],
+      "ro": "a semăna",
+      "fr": "semer ; (14 janvier) lancer du grain en souhaitant une bonne année",
+      "md": {
+        "note": "La coutume du « semănat » le matin du 14 janvier (Nouvel An selon l’ancien calendrier) est très vivante en Moldavie."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "semăn",
+        "prez3sg": "seamănă",
+        "participiu": "semănat"
+      },
+      "examples": [
+        {
+          "ro": "Pe 14 ianuarie, băieții vin să semene la noi.",
+          "fr": "Le 14 janvier, les garçons viennent semer chez nous."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anul-nou.malanca",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anul-nou"
+      ],
+      "ro": "Malanca",
+      "fr": "Malanca (défilé masqué du Nouvel An, nord de la Moldavie)",
+      "md": {
+        "note": "Coutume du nord de la Moldavie (région de Briceni, Ocnița, Edineț) et de Bucovine, la nuit du 13 au 14 janvier."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "Malanca"
+      },
+      "examples": [
+        {
+          "ro": "La Malanca vin oameni mascați din tot raionul.",
+          "fr": "À la Malanca, des gens masqués viennent de tout le district."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anul-nou.mos-gerila",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anul-nou"
+      ],
+      "ro": "Moș Gerilă",
+      "fr": "Grand-Père Gel (qui apporte les cadeaux au Nouvel An)",
+      "md": {
+        "note": "Héritage de l’époque soviétique (Ded Moroz) : en Moldavie, Moș Gerilă apporte encore souvent les cadeaux au Nouvel An, à côté de Moș Crăciun."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "Moș Gerilă"
+      },
+      "examples": [
+        {
+          "ro": "La grădiniță, copiii îl așteaptă pe Moș Gerilă.",
+          "fr": "À la maternelle, les enfants attendent Grand-Père Gel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anul-nou.rezolutie",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anul-nou"
+      ],
+      "ro": "promisiune de Anul Nou",
+      "fr": "bonne résolution",
+      "review": {
+        "status": "doute",
+        "note": "On entend aussi « rezoluție de Anul Nou » (calque de l’anglais). Vérifier l’usage le plus naturel."
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "promisiunea de Anul Nou",
+        "pl": "promisiuni de Anul Nou"
+      },
+      "examples": [
+        {
+          "ro": "Promisiunea mea de Anul Nou: să vorbesc româna în fiecare zi.",
+          "fr": "Ma bonne résolution : je parle roumain tous les jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anul-nou.trecut",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anul-nou"
+      ],
+      "ro": "trecut",
+      "fr": "dernier, passé (l’an dernier)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "trecută",
+        "mPl": "trecuți",
+        "fPl": "trecute"
+      },
+      "examples": [
+        {
+          "ro": "Anul trecut am fost la Paris de revelion.",
+          "fr": "L’an dernier, on était à Paris pour le réveillon."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-anul-nou.an-nou-fericit",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anul-nou"
+      ],
+      "ro": "Un an nou fericit!",
+      "fr": "Bonne année !",
+      "md": {
+        "note": "En Moldavie, on entend surtout « La mulți ani! » et, à l’oral, « Cu Anul Nou! » (calque du russe « С Новым годом »)."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "examples": [
+        {
+          "ro": "Un an nou fericit și numai bine!",
+          "fr": "Bonne année et tout le meilleur !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-anul-nou.sanatate-si-noroc",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anul-nou"
+      ],
+      "ro": "Sănătate și noroc în noul an!",
+      "fr": "Santé et chance pour la nouvelle année !",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Sănătate și noroc în noul an, dragii mei!",
+          "fr": "Santé et chance pour la nouvelle année, mes chers amis !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-anul-nou.la-anul-si-la-multi-ani",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anul-nou"
+      ],
+      "ro": "La anul și la mulți ani!",
+      "fr": "À l’année prochaine, et pour de nombreuses années !",
+      "review": {
+        "status": "doute",
+        "note": "Formule finale traditionnelle des urături ; vérifier sa fréquence en Moldavie."
+      },
+      "examples": [
+        {
+          "ro": "La anul și la mulți ani! — Să dea Domnul!",
+          "fr": "À l’année prochaine et pour de nombreuses années ! — Que Dieu le veuille !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-anul-nou.hai-sa-ciocnim",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anul-nou"
+      ],
+      "ro": "Hai să ciocnim!",
+      "fr": "Trinquons !",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Hai să ciocnim pentru sănătatea gazdelor!",
+          "fr": "Trinquons à la santé de nos hôtes !"
+        }
+      ]
+    }
+  ]
+}

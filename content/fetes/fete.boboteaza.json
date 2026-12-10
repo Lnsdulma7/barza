@@ -1,0 +1,514 @@
+{
+  "$schema": "../schema/pack-1.schema.json",
+  "formatVersion": 1,
+  "pack": {
+    "id": "fete.boboteaza",
+    "version": "1.0.0",
+    "title": "Fête : Boboteaza (19 janvier)",
+    "level": "B1",
+    "tags": [
+      "theme:fete-boboteaza"
+    ],
+    "reviewedAt": "2026-12-10",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-10",
+        "note": "Création du pack de la fête. Relecture indépendante (agent relecteur, 2026-12-10) : corrections consignées dans le fil du projet (naturel des exemples, minuscule de « revelion », « casa de cultură », notes MD sur les calques du russe, dates de l’urat et du colindat en Moldavie, Métropoles de Moldavie et de Bessarabie)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.fete.boboteaza",
+      "level": "B1",
+      "tags": [
+        "theme:fete-boboteaza"
+      ],
+      "fr": "Boboteaza, le baptême du Christ",
+      "title": "Boboteaza, le baptême du Christ",
+      "body": "Le 19 janvier (le 6 selon le nouveau calendrier), on fête le **Botezul Domnului**, le baptême du Christ dans le Jourdain. Le prêtre bénit l’eau : c’est l’**agheasmă**, que chacun rapporte à la maison dans une bouteille et garde toute l’année.\n\nLes plus courageux se baignent dans une **copcă**, un trou taillé dans la glace en forme de croix. Le **ger** de ces jours-là s’appelle le « gerul Bobotezei ». Le lendemain, le 20, c’est la Saint-Jean : Ion, Ioana, Ionel, Ivan… tous font la fête.",
+      "vocab": [
+        "voc.fete-boboteaza.boboteaza",
+        "voc.fete-boboteaza.iordan",
+        "voc.fete-boboteaza.botez",
+        "voc.fete-boboteaza.agheasma",
+        "voc.fete-boboteaza.sfinti",
+        "voc.fete-boboteaza.stropi",
+        "voc.fete-boboteaza.busuioc",
+        "voc.fete-boboteaza.cruce",
+        "voc.fete-boboteaza.gheata",
+        "voc.fete-boboteaza.copca",
+        "voc.fete-boboteaza.scufunda",
+        "voc.fete-boboteaza.inghetat",
+        "voc.fete-boboteaza.rau",
+        "voc.fete-boboteaza.curajos",
+        "voc.fete-boboteaza.ziua-onomastica",
+        "voc.fete-boboteaza.sfantul-ion",
+        "exp.fete-boboteaza.la-multi-ani-ion",
+        "exp.fete-boboteaza.ger-de-crapa-pietrele"
+      ],
+      "md": {
+        "note": "En Moldavie, on appelle souvent cette fête « Iordanul » (le Jourdain), et l’on dit « de Iordan »."
+      },
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-boboteaza.boboteaza",
+      "level": "B1",
+      "tags": [
+        "theme:fete-boboteaza"
+      ],
+      "ro": "Bobotează",
+      "fr": "Épiphanie (baptême du Christ)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "Boboteaza"
+      },
+      "examples": [
+        {
+          "ro": "Se zice că de Bobotează e cel mai mare ger.",
+          "fr": "On dit qu’à l’Épiphanie il fait le plus grand froid."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-boboteaza.iordan",
+      "level": "B1",
+      "tags": [
+        "theme:fete-boboteaza"
+      ],
+      "ro": "Iordan",
+      "fr": "le Jourdain ; la fête de l’Épiphanie",
+      "md": {
+        "note": "« Iordanul » / « de Iordan » est le nom courant de la fête en Moldavie."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "Iordanul"
+      },
+      "examples": [
+        {
+          "ro": "De Iordan mergem la râu cu tot satul.",
+          "fr": "Pour l’Épiphanie, tout le village va à la rivière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-boboteaza.botez",
+      "level": "B1",
+      "tags": [
+        "theme:fete-boboteaza"
+      ],
+      "ro": "botez",
+      "fr": "baptême",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "botezul",
+        "pl": "botezuri",
+        "plDef": "botezurile"
+      },
+      "examples": [
+        {
+          "ro": "Am fost nași la botezul fetiței lor.",
+          "fr": "Nous avons été parrain et marraine au baptême de leur fille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-boboteaza.agheasma",
+      "level": "B1",
+      "tags": [
+        "theme:fete-boboteaza"
+      ],
+      "ro": "agheasmă",
+      "fr": "eau bénite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "agheasma",
+        "pl": "aghesme",
+        "plDef": "aghesmele"
+      },
+      "examples": [
+        {
+          "ro": "Am adus acasă o sticlă de agheasmă.",
+          "fr": "On a rapporté une bouteille d’eau bénite à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-boboteaza.sfinti",
+      "level": "B1",
+      "tags": [
+        "theme:fete-boboteaza",
+        "gram:verbe",
+        "gram:sous-groupe-esc"
+      ],
+      "ro": "a sfinți",
+      "fr": "bénir, consacrer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "sfințesc",
+        "prez3sg": "sfințește",
+        "participiu": "sfințit"
+      },
+      "examples": [
+        {
+          "ro": "Preotul sfințește apa la râu.",
+          "fr": "Le prêtre bénit l’eau à la rivière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-boboteaza.stropi",
+      "level": "B1",
+      "tags": [
+        "theme:fete-boboteaza",
+        "gram:verbe",
+        "gram:sous-groupe-esc"
+      ],
+      "ro": "a stropi",
+      "fr": "asperger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "stropesc",
+        "prez3sg": "stropește",
+        "participiu": "stropit"
+      },
+      "examples": [
+        {
+          "ro": "Preotul ne-a stropit cu agheasmă.",
+          "fr": "Le prêtre nous a aspergés d’eau bénite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-boboteaza.busuioc",
+      "level": "B1",
+      "tags": [
+        "theme:fete-boboteaza"
+      ],
+      "ro": "busuioc",
+      "fr": "basilic",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "busuiocul"
+      },
+      "examples": [
+        {
+          "ro": "Preotul stropește casa cu un mănunchi de busuioc.",
+          "fr": "Le prêtre asperge la maison avec un bouquet de basilic."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-boboteaza.cruce",
+      "level": "B1",
+      "tags": [
+        "theme:fete-boboteaza"
+      ],
+      "ro": "cruce",
+      "fr": "croix",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "crucea",
+        "pl": "cruci",
+        "plDef": "crucile"
+      },
+      "examples": [
+        {
+          "ro": "Au tăiat o cruce mare în gheață.",
+          "fr": "Ils ont taillé une grande croix dans la glace."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-boboteaza.gheata",
+      "level": "B1",
+      "tags": [
+        "theme:fete-boboteaza"
+      ],
+      "ro": "gheață",
+      "fr": "glace",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "gheața",
+        "pl": "ghețuri",
+        "plDef": "ghețurile"
+      },
+      "examples": [
+        {
+          "ro": "Gheața de pe lac e destul de groasă.",
+          "fr": "La glace du lac est assez épaisse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-boboteaza.copca",
+      "level": "B1",
+      "tags": [
+        "theme:fete-boboteaza"
+      ],
+      "ro": "copcă",
+      "fr": "trou dans la glace",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "copca",
+        "pl": "copci",
+        "plDef": "copcile"
+      },
+      "examples": [
+        {
+          "ro": "Trei bărbați s-au aruncat în copcă.",
+          "fr": "Trois hommes ont sauté dans le trou de glace."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-boboteaza.scufunda",
+      "level": "B1",
+      "tags": [
+        "theme:fete-boboteaza",
+        "gram:verbe",
+        "gram:reflechi"
+      ],
+      "ro": "a se scufunda",
+      "fr": "plonger, s’immerger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "mă scufund",
+        "prez3sg": "se scufundă",
+        "participiu": "scufundat"
+      },
+      "examples": [
+        {
+          "ro": "Preotul se scufundă de trei ori în apa rece.",
+          "fr": "Le prêtre s’immerge trois fois dans l’eau froide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-boboteaza.inghetat",
+      "level": "B1",
+      "tags": [
+        "theme:fete-boboteaza"
+      ],
+      "ro": "înghețat",
+      "fr": "gelé, glacé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "înghețată",
+        "mPl": "înghețați",
+        "fPl": "înghețate"
+      },
+      "examples": [
+        {
+          "ro": "Râul e înghețat de o săptămână.",
+          "fr": "La rivière est gelée depuis une semaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-boboteaza.rau",
+      "level": "B1",
+      "tags": [
+        "theme:fete-boboteaza"
+      ],
+      "ro": "râu",
+      "fr": "rivière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "râul",
+        "pl": "râuri",
+        "plDef": "râurile"
+      },
+      "examples": [
+        {
+          "ro": "Slujba se face pe malul râului.",
+          "fr": "L’office a lieu au bord de la rivière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-boboteaza.curajos",
+      "level": "B1",
+      "tags": [
+        "theme:fete-boboteaza"
+      ],
+      "ro": "curajos",
+      "fr": "courageux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "curajoasă",
+        "mPl": "curajoși",
+        "fPl": "curajoase"
+      },
+      "examples": [
+        {
+          "ro": "Numai cei mai curajoși intră în apă.",
+          "fr": "Seuls les plus courageux entrent dans l’eau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-boboteaza.ziua-onomastica",
+      "level": "B1",
+      "tags": [
+        "theme:fete-boboteaza"
+      ],
+      "ro": "zi onomastică",
+      "fr": "fête (du prénom)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "ziua onomastică",
+        "pl": "zile onomastice",
+        "plDef": "zilele onomastice"
+      },
+      "examples": [
+        {
+          "ro": "Mâine e ziua onomastică a lui Ion.",
+          "fr": "Demain, c’est la fête de Ion."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-boboteaza.sfantul-ion",
+      "level": "B1",
+      "tags": [
+        "theme:fete-boboteaza"
+      ],
+      "ro": "Sfântul Ion",
+      "fr": "la Saint-Jean (20 janvier)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "Sfântul Ion"
+      },
+      "examples": [
+        {
+          "ro": "De Sfântul Ion sunt sărbătoriți toți Ionii și toate Ioanele.",
+          "fr": "À la Saint-Jean, on fête tous les Ion et toutes les Ioana."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-boboteaza.la-multi-ani-ion",
+      "level": "B1",
+      "tags": [
+        "theme:fete-boboteaza"
+      ],
+      "ro": "La mulți ani de ziua numelui!",
+      "fr": "Bonne fête ! (pour le prénom)",
+      "md": {
+        "note": "À l’oral en Moldavie, on dit aussi « Cu ziua îngerului! » (calque du russe), très fréquent."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "examples": [
+        {
+          "ro": "Ioana, la mulți ani de Sfântul Ion!",
+          "fr": "Ioana, bonne fête de la Saint-Jean !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-boboteaza.ger-de-crapa-pietrele",
+      "level": "B1",
+      "tags": [
+        "theme:fete-boboteaza"
+      ],
+      "ro": "E un ger de crapă pietrele.",
+      "fr": "Il fait un froid de canard (litt. : à fendre les pierres).",
+      "review": {
+        "status": "ok"
+      },
+      "literal": "un gel qui fend les pierres",
+      "examples": [
+        {
+          "ro": "Nu ieși fără căciulă, e un ger de crapă pietrele!",
+          "fr": "Ne sors pas sans bonnet, il fait un froid de canard !"
+        }
+      ]
+    }
+  ]
+}

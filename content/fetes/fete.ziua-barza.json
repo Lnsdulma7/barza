@@ -1,0 +1,431 @@
+{
+  "$schema": "../schema/pack-1.schema.json",
+  "formatVersion": 1,
+  "pack": {
+    "id": "fete.ziua-barza",
+    "version": "1.0.0",
+    "title": "Fête : l’anniversaire de Barza",
+    "level": "B1",
+    "tags": [
+      "theme:fete-ziua-barza"
+    ],
+    "reviewedAt": "2026-12-10",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-10",
+        "note": "Création du pack de la fête. Relecture indépendante (agent relecteur, 2026-12-10) : corrections consignées dans le fil du projet (naturel des exemples, minuscule de « revelion », « casa de cultură », notes MD sur les calques du russe, dates de l’urat et du colindat en Moldavie, Métropoles de Moldavie et de Bessarabie)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.fete.ziua-barza",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-barza"
+      ],
+      "fr": "La cigogne et le raisin",
+      "title": "La cigogne et le raisin",
+      "body": "Une légende moldave raconte qu’une forteresse assiégée allait se rendre, faute d’eau et de vivres. Des **berze** (cigognes) sont alors arrivées, chacune avec une **grappe de raisin** dans le bec, et les ont laissées tomber aux soldats, qui ont tenu bon.\n\nDepuis, la cigogne portant une grappe est un symbole du pays et de son vin. Et une cigogne qui fait son **cuib** (nid) sur ta maison porte bonheur.",
+      "vocab": [
+        "voc.fete-ziua-barza.barza",
+        "voc.fete-ziua-barza.cuib",
+        "voc.fete-ziua-barza.cioc",
+        "voc.fete-ziua-barza.aripa",
+        "voc.fete-ziua-barza.strugure",
+        "voc.fete-ziua-barza.ciorchine",
+        "voc.fete-ziua-barza.cetate",
+        "voc.fete-ziua-barza.legenda",
+        "voc.fete-ziua-barza.ostean",
+        "voc.fete-ziua-barza.zbura",
+        "voc.fete-ziua-barza.se-intoarce",
+        "exp.fete-ziua-barza.a-aduce-noroc",
+        "voc.fete-ziua-barza.simbol",
+        "exp.fete-ziua-barza.la-multi-ani-barza",
+        "exp.fete-ziua-barza.a-tine-piept"
+      ],
+      "md": {
+        "note": "La légende se raconte avec plusieurs forteresses et plusieurs époques, souvent au temps d’Étienne le Grand (Ștefan cel Mare) : c’est une légende, pas un fait historique."
+      },
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-ziua-barza.barza",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-barza",
+        "gram:alternance-vocalique"
+      ],
+      "ro": "barză",
+      "fr": "cigogne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "barza",
+        "pl": "berze",
+        "plDef": "berzele"
+      },
+      "examples": [
+        {
+          "ro": "O barză și-a făcut cuib pe stâlpul de lângă casă.",
+          "fr": "Une cigogne a fait son nid sur le poteau à côté de la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-ziua-barza.cuib",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-barza"
+      ],
+      "ro": "cuib",
+      "fr": "nid",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "cuibul",
+        "pl": "cuiburi",
+        "plDef": "cuiburile"
+      },
+      "examples": [
+        {
+          "ro": "Berzele se întorc în același cuib în fiecare primăvară.",
+          "fr": "Les cigognes reviennent au même nid chaque printemps."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-ziua-barza.cioc",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-barza"
+      ],
+      "ro": "cioc",
+      "fr": "bec",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "ciocul",
+        "pl": "ciocuri",
+        "plDef": "ciocurile"
+      },
+      "examples": [
+        {
+          "ro": "Barza ține un strugure în cioc.",
+          "fr": "La cigogne tient une grappe dans son bec."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-ziua-barza.aripa",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-barza"
+      ],
+      "ro": "aripă",
+      "fr": "aile",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "aripa",
+        "pl": "aripi",
+        "plDef": "aripile"
+      },
+      "examples": [
+        {
+          "ro": "Barza are penele albe, iar marginea aripilor e neagră.",
+          "fr": "La cigogne a les plumes blanches et le bord des ailes noir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-ziua-barza.strugure",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-barza"
+      ],
+      "ro": "strugure",
+      "fr": "raisin ; grappe de raisin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "strugurele",
+        "pl": "struguri",
+        "plDef": "strugurii"
+      },
+      "examples": [
+        {
+          "ro": "Strugurii din grădina bunicii sunt foarte dulci.",
+          "fr": "Le raisin du jardin de grand-mère est très sucré."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-ziua-barza.ciorchine",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-barza"
+      ],
+      "ro": "ciorchine",
+      "fr": "grappe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "ciorchinele",
+        "pl": "ciorchini",
+        "plDef": "ciorchinii"
+      },
+      "examples": [
+        {
+          "ro": "Fiecare barză aducea un ciorchine de struguri.",
+          "fr": "Chaque cigogne apportait une grappe de raisin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-ziua-barza.cetate",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-barza"
+      ],
+      "ro": "cetate",
+      "fr": "forteresse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "cetatea",
+        "pl": "cetăți",
+        "plDef": "cetățile"
+      },
+      "examples": [
+        {
+          "ro": "Cetatea Soroca e pe malul Nistrului.",
+          "fr": "La forteresse de Soroca est au bord du Dniestr."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-ziua-barza.legenda",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-barza"
+      ],
+      "ro": "legendă",
+      "fr": "légende",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "legenda",
+        "pl": "legende",
+        "plDef": "legendele"
+      },
+      "examples": [
+        {
+          "ro": "Bunica știe multe legende despre Ștefan cel Mare.",
+          "fr": "Grand-mère connaît beaucoup de légendes sur Étienne le Grand."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-ziua-barza.ostean",
+      "level": "B1+",
+      "tags": [
+        "theme:fete-ziua-barza"
+      ],
+      "ro": "oștean",
+      "fr": "soldat (ancien), guerrier",
+      "review": {
+        "status": "ok",
+        "note": "Registre littéraire, courant dans les légendes ; au quotidien : « soldat »."
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "oșteanul",
+        "pl": "oșteni",
+        "plDef": "oștenii"
+      },
+      "examples": [
+        {
+          "ro": "Oștenii lui Ștefan nu mai aveau apă.",
+          "fr": "Les soldats d’Étienne n’avaient plus d’eau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-ziua-barza.zbura",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-barza",
+        "gram:verbe",
+        "gram:alternance-vocalique"
+      ],
+      "ro": "a zbura",
+      "fr": "voler (dans les airs)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "zbor",
+        "prez3sg": "zboară",
+        "participiu": "zburat"
+      },
+      "examples": [
+        {
+          "ro": "Berzele zboară spre sud la sfârșitul verii.",
+          "fr": "Les cigognes partent vers le sud à la fin de l’été."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-ziua-barza.se-intoarce",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-barza",
+        "gram:verbe",
+        "gram:reflechi"
+      ],
+      "ro": "a se întoarce",
+      "fr": "revenir, rentrer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "mă întorc",
+        "prez3sg": "se întoarce",
+        "participiu": "întors"
+      },
+      "examples": [
+        {
+          "ro": "Când se întorc berzele, vine primăvara.",
+          "fr": "Quand les cigognes reviennent, le printemps arrive."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-ziua-barza.a-aduce-noroc",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-barza"
+      ],
+      "ro": "a aduce noroc",
+      "fr": "porter bonheur",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Se zice că barza pe casă aduce noroc.",
+          "fr": "On dit qu’une cigogne sur la maison porte bonheur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-ziua-barza.simbol",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-barza"
+      ],
+      "ro": "simbol",
+      "fr": "symbole",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "simbolul",
+        "pl": "simboluri",
+        "plDef": "simbolurile"
+      },
+      "examples": [
+        {
+          "ro": "Barza cu strugurele e un simbol al Moldovei.",
+          "fr": "La cigogne au raisin est un symbole de la Moldavie."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-ziua-barza.la-multi-ani-barza",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-barza"
+      ],
+      "ro": "La mulți ani, Barza!",
+      "fr": "Joyeux anniversaire, Barza !",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Un an de română cu tine: la mulți ani, Barza!",
+          "fr": "Un an de roumain avec toi : joyeux anniversaire, Barza !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-ziua-barza.a-tine-piept",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-barza"
+      ],
+      "ro": "a ține piept",
+      "fr": "tenir tête, résister",
+      "review": {
+        "status": "ok"
+      },
+      "literal": "tenir poitrine",
+      "examples": [
+        {
+          "ro": "Cetatea a ținut piept asediului.",
+          "fr": "La forteresse a résisté au siège."
+        }
+      ]
+    }
+  ]
+}

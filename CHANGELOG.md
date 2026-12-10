@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.12.3 — 2026-12-10
+## 0.12.5 — 2026-12-10
 
 Peaufinage des exercices après usage sur le téléphone (retours de Léo).
 
@@ -13,7 +13,21 @@ Peaufinage des exercices après usage sur le téléphone (retours de Léo).
 - Mes cartes : les filtres Niveau, Thème, Pack et État s'ouvrent dans une feuille « Broderie » (titre Fraunces, frise, coches ocre) au lieu de la liste native d'Android. Badges : « En cours » bleu lin, « Nouvelle » turquoise.
 - Carnet de famille : chaque allié a un genre de voix. Les hommes (Nănașul Vasile, Vărul Andrei, Nea Nicu) parlent nettement plus grave ; si le téléphone a une vraie voix roumaine d'homme, elle est utilisée.
 - Pack « Famille et quotidien » 1.1.0 : « verișor » et « verișoară » ajoutés comme variantes de « văr » et « vară » (acceptées en traduction tapée, affichées sur la fiche « On dit aussi », trouvées par la recherche). Nouveau champ `alt` dans le schéma.
-- 11 nouveaux tests : 305 au total.
+- 11 nouveaux tests.
+
+## 0.12.3 — 2026-12-10
+
+Fêtes du calendrier moldave (maquettes du lot 10 : A0-fete, E1, E2, E3, E4, A0-anniversaire).
+
+- Fête du jour : carte brodée en haut de l'accueil, et la session du jour commence par elle. Elle reste tant qu'elle n'est pas faite, jusqu'à la fête suivante (l'ancienne reste rejouable depuis le calendrier). Aucune fête antérieure à l'installation de cette version n'est proposée.
+- Fiche de la fête (E1) : courte explication culturelle, note MD, phrases du jour avec l'audio. Session de 12 exercices sur les mots de la fête (QCM, à taper, à trous, ordre), qui compte dans l'XP et l'objectif du jour comme un quiz.
+- Fin (E3) : la fête est marquée faite, un souvenir pixel rejoint le calendrier, et je peux ajouter ses mots à mes révisions : ils passent en tête des nouveaux mots, au rythme habituel de 10 par jour. Sans ce choix, les mots des fêtes ne créent aucune carte.
+- Calendrier des fêtes (E4, Profil) : douze mois passés (faites, rejouables) et douze à venir.
+- Les 15 fêtes validées : Anul Nou (1er janvier), Crăciunul pe stil vechi (7 janvier), Boboteaza (19 janvier), Mărțișor (1er mars), Ziua Femeii (8 mars), Paște, Paștele Blajinilor (Pâques + 8 jours), Ziua Victoriei (9 mai), Ziua Independenței (27 août), Limba noastră (31 août), Ziua Vinului (1er samedi d'octobre), Hramul Chișinăului (14 octobre), Crăciun (25 décembre), ton anniversaire (7 août, VALIDÉ) et l'anniversaire de Barza (9 décembre, VALIDÉ, à partir de 2027).
+- Moteur des dates (`engine/fetes.ts`) : Pâques orthodoxe calculée (algorithme julien), Paștele Blajinilor à Pâques + 8 jours, premier samedi d'octobre pour Ziua Vinului. Dates vérifiées le 2026-12-10 (timeanddate, officeholidays, Moldpres).
+- Contenu : `content/fetes/` (calendrier + un pack par fête, 292 mots et expressions, 15 icônes pixel 16×16). Relecture indépendante par deux passes d'agent relecteur (35 corrections sur les 6 premiers packs, une trentaine sur les 9 suivants : genre de mărțișor, « Bogdaproste », « Să fim sănătoși! », le Hram du 14 octobre = Acoperământul Maicii Domnului et non la fête de la cathédrale, etc.) (naturel des exemples, « revelion » en minuscule, « casa de cultură », notes MD sur les calques du russe, dates de l'urat et du colindat en Moldavie, Métropoles de Moldavie et de Bessarabie). 27 éléments à faire vérifier par un natif (statut natif-requis ou doute). `npm run check:content` valide aussi les packs et le calendrier des fêtes.
+- Pas de nouvelle version de la base ni de la sauvegarde : fêtes faites dans `achievements` (« fete:craciun:2026 »), packs des fêtes installés seulement à l'ajout des mots, réinstallés au démarrage après l'import d'une sauvegarde.
+- 22 nouveaux tests (Pâques orthodoxe 2024-2030, règles de dates, fête en attente, ajout des mots, réinstallation) : 312 au total.
 
 ## 0.12.2 — 2026-12-10
 

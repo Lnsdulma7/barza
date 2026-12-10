@@ -1,0 +1,487 @@
+{
+  "$schema": "../schema/pack-1.schema.json",
+  "formatVersion": 1,
+  "pack": {
+    "id": "fete.hram-chisinau",
+    "version": "1.0.0",
+    "title": "Fête : Hramul Chișinăului (14 octobre)",
+    "level": "B1",
+    "tags": [
+      "theme:fete-hram-chisinau"
+    ],
+    "reviewedAt": "2026-12-10",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-10",
+        "note": "Création du pack de la fête. Relecture indépendante (agent relecteur, 2026-12-10) : retrait de la cathédrale (dédiée à la Nativité), 1436 sans mois, population, « La mulți ani de hram! »."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.fete.hram-chisinau",
+      "level": "B1",
+      "tags": [
+        "theme:fete-hram-chisinau"
+      ],
+      "fr": "Le Hram, la fête de Chișinău",
+      "title": "Le Hram, la fête de Chișinău",
+      "body": "Chaque village et chaque ville de Moldavie a son **hram** : la fête de son église, devenue la fête de toute la localité. Ce jour-là, on reçoit la famille et les amis, on met une grande table et l’on se promène au **iarmaroc** (foire).\n\nLe hram de Chișinău est fêté le 14 octobre depuis 2000, jour de l’**Acoperământul Maicii Domnului** (la Protection de la Mère de Dieu) selon l’ancien calendrier. Au programme : office à la **catedrală**, foire d’artisans, stands de nourriture et grand **concert** le soir, sur la place centrale. La ville apparaît pour la première fois dans un document en 1436.",
+      "vocab": [
+        "voc.fete-hram-chisinau.hram",
+        "voc.fete-hram-chisinau.oras",
+        "voc.fete-hram-chisinau.sat",
+        "voc.fete-hram-chisinau.iarmaroc",
+        "voc.fete-hram-chisinau.mester",
+        "voc.fete-hram-chisinau.catedrala",
+        "voc.fete-hram-chisinau.concert",
+        "voc.fete-hram-chisinau.scena",
+        "voc.fete-hram-chisinau.fanfara",
+        "voc.fete-hram-chisinau.hora",
+        "voc.fete-hram-chisinau.dansa",
+        "voc.fete-hram-chisinau.locuitor",
+        "voc.fete-hram-chisinau.oaspete",
+        "voc.fete-hram-chisinau.primarie",
+        "exp.fete-hram-chisinau.la-multi-ani-chisinau",
+        "exp.fete-hram-chisinau.la-multi-ani-de-hram",
+        "exp.fete-hram-chisinau.veniti-la-noi"
+      ],
+      "md": {
+        "note": "Le jour du hram est chômé dans chaque localité, à sa propre date : le 14 octobre ne vaut que pour Chișinău."
+      },
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-hram-chisinau.hram",
+      "level": "B1",
+      "tags": [
+        "theme:fete-hram-chisinau"
+      ],
+      "ro": "hram",
+      "fr": "fête patronale (d’une église, d’un village)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "hramul",
+        "pl": "hramuri",
+        "plDef": "hramurile"
+      },
+      "examples": [
+        {
+          "ro": "La hramul satului vin rudele din toată țara.",
+          "fr": "Pour la fête du village, la famille vient de tout le pays."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-hram-chisinau.oras",
+      "level": "B1",
+      "tags": [
+        "theme:fete-hram-chisinau"
+      ],
+      "ro": "oraș",
+      "fr": "ville",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "orașul",
+        "pl": "orașe",
+        "plDef": "orașele"
+      },
+      "examples": [
+        {
+          "ro": "Chișinăul e cel mai mare oraș din țară.",
+          "fr": "Chișinău est la plus grande ville du pays."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-hram-chisinau.sat",
+      "level": "B1",
+      "tags": [
+        "theme:fete-hram-chisinau"
+      ],
+      "ro": "sat",
+      "fr": "village",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "satul",
+        "pl": "sate",
+        "plDef": "satele"
+      },
+      "examples": [
+        {
+          "ro": "Satul nostru își face hramul pe 21 noiembrie.",
+          "fr": "Notre village fête son hram le 21 novembre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-hram-chisinau.iarmaroc",
+      "level": "B1",
+      "tags": [
+        "theme:fete-hram-chisinau"
+      ],
+      "ro": "iarmaroc",
+      "fr": "foire",
+      "md": {
+        "note": "« Iarmaroc » (de l’allemand Jahrmarkt, via l’ukrainien et le russe) est courant en Moldavie ; en Roumanie on dit plutôt « târg »."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "iarmarocul",
+        "pl": "iarmaroace",
+        "plDef": "iarmaroacele"
+      },
+      "examples": [
+        {
+          "ro": "La iarmaroc am cumpărat miere și covoare.",
+          "fr": "À la foire, on a acheté du miel et des tapis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-hram-chisinau.mester",
+      "level": "B1",
+      "tags": [
+        "theme:fete-hram-chisinau"
+      ],
+      "ro": "meșter",
+      "fr": "artisan",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "meșterul",
+        "pl": "meșteri",
+        "plDef": "meșterii"
+      },
+      "examples": [
+        {
+          "ro": "Meșterii populari își vând lucrurile în parc.",
+          "fr": "Les artisans vendent leurs objets dans le parc."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-hram-chisinau.catedrala",
+      "level": "B1",
+      "tags": [
+        "theme:fete-hram-chisinau"
+      ],
+      "ro": "catedrală",
+      "fr": "cathédrale",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "catedrala",
+        "pl": "catedrale",
+        "plDef": "catedralele"
+      },
+      "examples": [
+        {
+          "ro": "Catedrala e chiar în centrul orașului.",
+          "fr": "La cathédrale est en plein centre-ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-hram-chisinau.concert",
+      "level": "B1",
+      "tags": [
+        "theme:fete-hram-chisinau"
+      ],
+      "ro": "concert",
+      "fr": "concert",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "concertul",
+        "pl": "concerte",
+        "plDef": "concertele"
+      },
+      "examples": [
+        {
+          "ro": "Seara e un concert mare în piață.",
+          "fr": "Le soir, il y a un grand concert sur la place."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-hram-chisinau.scena",
+      "level": "B1",
+      "tags": [
+        "theme:fete-hram-chisinau"
+      ],
+      "ro": "scenă",
+      "fr": "scène",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "scena",
+        "pl": "scene",
+        "plDef": "scenele"
+      },
+      "examples": [
+        {
+          "ro": "Pe scenă cântă o fanfară din sud.",
+          "fr": "Sur scène joue une fanfare du sud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-hram-chisinau.fanfara",
+      "level": "B1",
+      "tags": [
+        "theme:fete-hram-chisinau"
+      ],
+      "ro": "fanfară",
+      "fr": "fanfare",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "fanfara",
+        "pl": "fanfare",
+        "plDef": "fanfarele"
+      },
+      "examples": [
+        {
+          "ro": "Fanfara a cântat toată seara.",
+          "fr": "La fanfare a joué toute la soirée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-hram-chisinau.hora",
+      "level": "B1",
+      "tags": [
+        "theme:fete-hram-chisinau"
+      ],
+      "ro": "horă",
+      "fr": "hora (ronde dansée)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "hora",
+        "pl": "hore",
+        "plDef": "horele"
+      },
+      "examples": [
+        {
+          "ro": "Toată lumea s-a prins în horă.",
+          "fr": "Tout le monde est entré dans la ronde."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-hram-chisinau.dansa",
+      "level": "B1",
+      "tags": [
+        "theme:fete-hram-chisinau",
+        "gram:verbe",
+        "gram:sous-groupe-ez"
+      ],
+      "ro": "a dansa",
+      "fr": "danser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "dansez",
+        "prez3sg": "dansează",
+        "participiu": "dansat"
+      },
+      "examples": [
+        {
+          "ro": "Bunicii au dansat mai bine decât noi!",
+          "fr": "Les grands-parents ont mieux dansé que nous !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-hram-chisinau.locuitor",
+      "level": "B1",
+      "tags": [
+        "theme:fete-hram-chisinau"
+      ],
+      "ro": "locuitor",
+      "fr": "habitant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "locuitorul",
+        "pl": "locuitori",
+        "plDef": "locuitorii"
+      },
+      "examples": [
+        {
+          "ro": "Chișinăul are peste o jumătate de milion de locuitori.",
+          "fr": "Chișinău compte plus d’un demi-million d’habitants."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-hram-chisinau.oaspete",
+      "level": "B1",
+      "tags": [
+        "theme:fete-hram-chisinau"
+      ],
+      "ro": "oaspete",
+      "fr": "invité, hôte (qu’on reçoit)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "oaspetele",
+        "pl": "oaspeți",
+        "plDef": "oaspeții"
+      },
+      "examples": [
+        {
+          "ro": "De hram avem mereu oaspeți la masă.",
+          "fr": "Pour le hram, on a toujours des invités à table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-hram-chisinau.primarie",
+      "level": "B1",
+      "tags": [
+        "theme:fete-hram-chisinau"
+      ],
+      "ro": "primărie",
+      "fr": "mairie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "primăria",
+        "pl": "primării",
+        "plDef": "primăriile"
+      },
+      "examples": [
+        {
+          "ro": "Primăria a organizat un târg în centru.",
+          "fr": "La mairie a organisé une foire dans le centre."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-hram-chisinau.la-multi-ani-chisinau",
+      "level": "B1",
+      "tags": [
+        "theme:fete-hram-chisinau"
+      ],
+      "ro": "La mulți ani, Chișinău!",
+      "fr": "Joyeux anniversaire, Chișinău !",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "La mulți ani, Chișinău, orașul meu drag!",
+          "fr": "Joyeux anniversaire, Chișinău, ma chère ville !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-hram-chisinau.la-multi-ani-de-hram",
+      "level": "B1",
+      "tags": [
+        "theme:fete-hram-chisinau"
+      ],
+      "ro": "La mulți ani de hram!",
+      "fr": "Bonne fête patronale ! (vœu aux hôtes)",
+      "md": {
+        "note": "À l’oral, on entend aussi « Cu hramul! » (calque du russe), très répandu."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "examples": [
+        {
+          "ro": "La mulți ani de hram și să ne vedem la anul!",
+          "fr": "Bonne fête et à l’année prochaine !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-hram-chisinau.veniti-la-noi",
+      "level": "B1",
+      "tags": [
+        "theme:fete-hram-chisinau"
+      ],
+      "ro": "Veniți la noi de hram!",
+      "fr": "Venez chez nous pour la fête du village !",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Veniți la noi de hram, facem masă mare!",
+          "fr": "Venez chez nous pour la fête du village, on fait un grand repas !"
+        }
+      ]
+    }
+  ]
+}

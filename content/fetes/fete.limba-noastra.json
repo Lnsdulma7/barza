@@ -1,0 +1,480 @@
+{
+  "$schema": "../schema/pack-1.schema.json",
+  "formatVersion": 1,
+  "pack": {
+    "id": "fete.limba-noastra",
+    "version": "1.0.0",
+    "title": "Fête : Limba noastră (31 août)",
+    "level": "B1",
+    "tags": [
+      "theme:fete-limba-noastra"
+    ],
+    "reviewedAt": "2026-12-10",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-10",
+        "note": "Création du pack de la fête. Relecture indépendante (agent relecteur, 2026-12-10) : Soviet suprême de la RSS de Moldavie, fête depuis 1990, strophes de l’hymne, exemples de « chirilică » et « carte »."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.fete.limba-noastra",
+      "level": "B1",
+      "tags": [
+        "theme:fete-limba-noastra"
+      ],
+      "fr": "Le 31 août, « Notre langue »",
+      "title": "Le 31 août, « Notre langue »",
+      "body": "Le 31 août 1989, au moment du « réveil national », le Soviet suprême de la RSS de Moldavie a fait du roumain (appelé alors « moldave ») la langue officielle, et a rendu l’**alfabet latin**. Depuis 1990, le 31 août est férié : c’est la fête « **Limba noastră** » (notre langue).\n\nLe nom vient du poème d’Alexei Mateevici, « Limba noastră » (1917), dont plusieurs strophes forment l’**imn** national depuis 1994 : « Limba noastră-i o comoară… ». En 2023, une loi a remplacé « langue moldave » par « langue roumaine » dans tous les textes de loi.",
+      "vocab": [
+        "voc.fete-limba-noastra.limba",
+        "voc.fete-limba-noastra.comoara",
+        "voc.fete-limba-noastra.alfabet",
+        "voc.fete-limba-noastra.litera",
+        "voc.fete-limba-noastra.chirilica",
+        "voc.fete-limba-noastra.poet",
+        "voc.fete-limba-noastra.poezie",
+        "voc.fete-limba-noastra.recita",
+        "voc.fete-limba-noastra.carte",
+        "voc.fete-limba-noastra.cuvant",
+        "voc.fete-limba-noastra.graiul",
+        "voc.fete-limba-noastra.matern",
+        "voc.fete-limba-noastra.vorbi",
+        "voc.fete-limba-noastra.accent",
+        "exp.fete-limba-noastra.limba-noastra-i-o-comoara",
+        "exp.fete-limba-noastra.cum-se-spune",
+        "exp.fete-limba-noastra.nu-am-inteles"
+      ],
+      "md": {
+        "note": "Le nom de la langue a longtemps été un sujet politique en Moldavie. Dans la vie de tous les jours, beaucoup disent simplement « vorbesc românește »."
+      },
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-limba-noastra.limba",
+      "level": "B1",
+      "tags": [
+        "theme:fete-limba-noastra"
+      ],
+      "ro": "limbă",
+      "fr": "langue",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "limba",
+        "pl": "limbi",
+        "plDef": "limbile"
+      },
+      "examples": [
+        {
+          "ro": "Limba română are cinci litere speciale.",
+          "fr": "La langue roumaine a cinq lettres spéciales."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-limba-noastra.comoara",
+      "level": "B1",
+      "tags": [
+        "theme:fete-limba-noastra"
+      ],
+      "ro": "comoară",
+      "fr": "trésor",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "comoara",
+        "pl": "comori",
+        "plDef": "comorile"
+      },
+      "examples": [
+        {
+          "ro": "„Limba noastră-i o comoară”, a scris Mateevici.",
+          "fr": "« Notre langue est un trésor », a écrit Mateevici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-limba-noastra.alfabet",
+      "level": "B1",
+      "tags": [
+        "theme:fete-limba-noastra"
+      ],
+      "ro": "alfabet",
+      "fr": "alphabet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "alfabetul",
+        "pl": "alfabete",
+        "plDef": "alfabetele"
+      },
+      "examples": [
+        {
+          "ro": "În 1989 s-a revenit la alfabetul latin.",
+          "fr": "En 1989, on est revenu à l’alphabet latin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-limba-noastra.litera",
+      "level": "B1",
+      "tags": [
+        "theme:fete-limba-noastra"
+      ],
+      "ro": "literă",
+      "fr": "lettre (de l’alphabet)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "litera",
+        "pl": "litere",
+        "plDef": "literele"
+      },
+      "examples": [
+        {
+          "ro": "Literele ș și ț se scriu cu virgulă.",
+          "fr": "Les lettres ș et ț s’écrivent avec une virgule."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-limba-noastra.chirilica",
+      "level": "B1",
+      "tags": [
+        "theme:fete-limba-noastra"
+      ],
+      "ro": "chirilică",
+      "fr": "alphabet cyrillique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "chirilica"
+      },
+      "examples": [
+        {
+          "ro": "Bunelul a învățat să scrie cu litere chirilice.",
+          "fr": "Grand-père a appris à écrire en cyrillique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-limba-noastra.poet",
+      "level": "B1",
+      "tags": [
+        "theme:fete-limba-noastra"
+      ],
+      "ro": "poet",
+      "fr": "poète",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "poetul",
+        "pl": "poeți",
+        "plDef": "poeții"
+      },
+      "examples": [
+        {
+          "ro": "Eminescu e poetul preferat al mamei.",
+          "fr": "Eminescu est le poète préféré de maman."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-limba-noastra.poezie",
+      "level": "B1",
+      "tags": [
+        "theme:fete-limba-noastra"
+      ],
+      "ro": "poezie",
+      "fr": "poème ; poésie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "poezia",
+        "pl": "poezii",
+        "plDef": "poeziile"
+      },
+      "examples": [
+        {
+          "ro": "Copiii recită o poezie la serbare.",
+          "fr": "Les enfants récitent un poème à la fête de l’école."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-limba-noastra.recita",
+      "level": "B1",
+      "tags": [
+        "theme:fete-limba-noastra",
+        "gram:verbe"
+      ],
+      "ro": "a recita",
+      "fr": "réciter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "recit",
+        "prez3sg": "recită",
+        "participiu": "recitat"
+      },
+      "examples": [
+        {
+          "ro": "Fetița a recitat „Limba noastră” fără greșeală.",
+          "fr": "La petite fille a récité « Limba noastră » sans faute."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-limba-noastra.carte",
+      "level": "B1",
+      "tags": [
+        "theme:fete-limba-noastra",
+        "gram:alternance-vocalique"
+      ],
+      "ro": "carte",
+      "fr": "livre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "cartea",
+        "pl": "cărți",
+        "plDef": "cărțile"
+      },
+      "examples": [
+        {
+          "ro": "De Limba noastră, oamenii cumpără cărți la târgul de carte.",
+          "fr": "Pour la fête de la langue, les gens achètent des livres au salon du livre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-limba-noastra.cuvant",
+      "level": "B1",
+      "tags": [
+        "theme:fete-limba-noastra",
+        "gram:alternance-vocalique"
+      ],
+      "ro": "cuvânt",
+      "fr": "mot",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "cuvântul",
+        "pl": "cuvinte",
+        "plDef": "cuvintele"
+      },
+      "examples": [
+        {
+          "ro": "Care e cuvântul tău preferat în română?",
+          "fr": "Quel est ton mot préféré en roumain ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-limba-noastra.graiul",
+      "level": "B1",
+      "tags": [
+        "theme:fete-limba-noastra"
+      ],
+      "ro": "grai",
+      "fr": "parler (régional), langue parlée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "graiul",
+        "pl": "graiuri",
+        "plDef": "graiurile"
+      },
+      "examples": [
+        {
+          "ro": "În graiul din nord se spune altfel.",
+          "fr": "Dans le parler du nord, on dit autrement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-limba-noastra.matern",
+      "level": "B1",
+      "tags": [
+        "theme:fete-limba-noastra"
+      ],
+      "ro": "matern",
+      "fr": "maternel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "maternă",
+        "mPl": "materni",
+        "fPl": "materne"
+      },
+      "examples": [
+        {
+          "ro": "Româna e limba mea maternă.",
+          "fr": "Le roumain est ma langue maternelle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-limba-noastra.vorbi",
+      "level": "B1",
+      "tags": [
+        "theme:fete-limba-noastra",
+        "gram:verbe",
+        "gram:sous-groupe-esc"
+      ],
+      "ro": "a vorbi românește",
+      "fr": "parler roumain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "vorbesc",
+        "prez3sg": "vorbește",
+        "participiu": "vorbit"
+      },
+      "examples": [
+        {
+          "ro": "Vorbești românește foarte bine!",
+          "fr": "Tu parles très bien roumain !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-limba-noastra.accent",
+      "level": "B1",
+      "tags": [
+        "theme:fete-limba-noastra"
+      ],
+      "ro": "accent",
+      "fr": "accent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "accentul",
+        "pl": "accente",
+        "plDef": "accentele"
+      },
+      "examples": [
+        {
+          "ro": "Se aude că ai accent franțuzesc, dar se înțelege tot.",
+          "fr": "On entend que tu as un accent français, mais on comprend tout."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-limba-noastra.limba-noastra-i-o-comoara",
+      "level": "B1",
+      "tags": [
+        "theme:fete-limba-noastra"
+      ],
+      "ro": "Limba noastră-i o comoară.",
+      "fr": "Notre langue est un trésor. (premier vers de l’hymne)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Toată sala a cântat: „Limba noastră-i o comoară…”",
+          "fr": "Toute la salle a chanté : « Notre langue est un trésor… »"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-limba-noastra.cum-se-spune",
+      "level": "B1",
+      "tags": [
+        "theme:fete-limba-noastra"
+      ],
+      "ro": "Cum se spune pe românește…?",
+      "fr": "Comment on dit en roumain… ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Cum se spune pe românește „à bientôt”? — „Pe curând!”",
+          "fr": "Comment on dit « à bientôt » en roumain ? — « Pe curând ! »"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-limba-noastra.nu-am-inteles",
+      "level": "B1",
+      "tags": [
+        "theme:fete-limba-noastra"
+      ],
+      "ro": "N-am înțeles, puteți repeta?",
+      "fr": "Je n’ai pas compris, vous pouvez répéter ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Scuzați, n-am înțeles, puteți repeta mai rar?",
+          "fr": "Pardon, je n’ai pas compris, vous pouvez répéter plus lentement ?"
+        }
+      ]
+    }
+  ]
+}
