@@ -1,6 +1,6 @@
 import 'fake-indexeddb/auto'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import { BASE_DECAY, MOTIFS, VIBRATIONS, masterGain, motifDuration, type SfxEvent, type Timbre } from '../src/engine/sfx-motifs'
+import { BASE_DECAY, CRIS, clacks, MOTIFS, VIBRATIONS, masterGain, motifDuration, type SfxEvent, type Timbre } from '../src/engine/sfx-motifs'
 
 const EVENTS = Object.keys(MOTIFS) as SfxEvent[]
 const TIMBRES = Object.keys(BASE_DECAY) as Timbre[]
@@ -48,6 +48,20 @@ describe('motifs sonores', () => {
     expect(total(VIBRATIONS.faux)).toBeGreaterThanOrEqual(200)
     expect(total(VIBRATIONS.faux)).toBeLessThanOrEqual(300)
     for (const ev of EVENTS) expect(total(VIBRATIONS[ev])).toBeLessThanOrEqual(300)
+  })
+
+  it('cris de Barza : 5 rafales de claquements, courtes et croissantes dans le temps', () => {
+    expect(CRIS).toHaveLength(5)
+    for (const cri of CRIS) {
+      const c = clacks(cri)
+      expect(c.length).toBeGreaterThan(2)
+      expect(c.at(-1)![0]).toBeLessThan(1.5)
+      for (const [, f, v] of c) {
+        expect(f).toBeGreaterThan(500)
+        expect(v).toBeGreaterThan(0)
+        expect(v).toBeLessThanOrEqual(1)
+      }
+    }
   })
 
   it('volume maître plafonné et borné', () => {
