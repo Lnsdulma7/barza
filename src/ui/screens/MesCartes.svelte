@@ -2,7 +2,7 @@
   // R3 · Mes cartes : toutes les cartes, recherche (RO ou FR, sans diacritiques) et filtres.
   import { liveQuery } from 'dexie'
   import { tick } from 'svelte'
-  import { buildRows, filterRows, STATUS_LABELS, STATUS_ORDER, type CardStatus } from '../../engine/cards-list'
+  import { buildRows, filterRows, isSeen, SEEN_LABEL, STATUS_LABELS, STATUS_ORDER, type CardStatus } from '../../engine/cards-list'
   import { themeLabel, themeSlugs } from '../../engine/quiz'
   import { loadCardsContext } from '../../db/cards-data'
   import { cardFilters as f, listView } from '../cards-filter.svelte'
@@ -22,6 +22,7 @@
       themes: themeSlugs(rows.map((r) => r.item)),
       packs: $ctx.packs.map((p) => ({ id: p.pack.id, title: p.pack.title })),
       statuses: STATUS_ORDER.map((s) => ({ s, n: count(s) })),
+      seen: rows.filter(isSeen).length,
     }
   })
   // Filtres en feuilles « Broderie » (2026-12-10) au lieu des listes déroulantes natives.
@@ -36,7 +37,7 @@
       case 'level': return [{ value: '', label: 'Tous les niveaux' }, ...options.levels.map((l) => ({ value: l, label: l }))]
       case 'theme': return [{ value: '', label: 'Tous les thèmes' }, ...options.themes.map((t) => ({ value: t, label: themeLabel(t) }))]
       case 'pack': return [{ value: '', label: 'Tous les packs' }, ...options.packs.map((p) => ({ value: p.id, label: p.title }))]
-      case 'status': return [{ value: '', label: 'Tous les états' }, ...options.statuses.map(({ s, n }) => ({ value: s, label: STATUS_LABELS[s], count: n }))]
+      case 'status': return [{ value: '', label: 'Tous les états' }, { value: 'vus', label: SEEN_LABEL, count: options.seen }, ...options.statuses.map(({ s, n }) => ({ value: s, label: STATUS_LABELS[s], count: n }))]
     }
   }
   function current(k: FilterKey): string {
@@ -65,7 +66,7 @@
 
 <section>
   <div class="head">
-    <a href="#/reviser" aria-label="Retour" class="back">
+    <a href={listView.from === 'profil' ? '#/profil' : '#/reviser'} aria-label="Retour" class="back">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
     </a>
     <div>
@@ -92,7 +93,8 @@
       {/snippet}
       {#each FILTERS as k}
         {@const on = !!f[k]}
-        <button class="chip" class:on aria-haspopup="dialog" onclick={() => (open = k)}>
+        <!-- Ouvert depuis « mots vus » du Profil : le filtre « Déjà vus » passe en tête, visible sans défiler. -->
+        <button class="chip" class:on class:lead={k === 'status' && f.status === 'vus'} aria-haspopup="dialog" onclick={() => (open = k)}>
           {@render chip(on ? current(k) : PLACEHOLDER[k], on)}
         </button>
       {/each}
@@ -147,6 +149,7 @@
   .search { display: flex; align-items: center; gap: 10px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-s); padding: 0 12px; min-height: 48px; }
   .search input { flex: 1; min-width: 0; background: none; border: 0; color: var(--text); font: inherit; font-size: 16px; outline: none; }
   .search:focus-within { outline: 3px solid var(--ocre); outline-offset: 2px; }
+  .chip.lead { order: -1; }
   .chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 0 -16px; padding: 0 16px; }
   .chip { position: relative; display: inline-flex; align-items: center; gap: 4px; min-height: 40px; padding: 0 12px; border-radius: 999px; font-size: 13px; font-weight: 600; background: var(--surface-2); color: var(--text); border: 1px solid var(--line); white-space: nowrap; flex: none; }
   .chip.on { background: var(--ocre); color: #1c140c; border-color: var(--ocre); }

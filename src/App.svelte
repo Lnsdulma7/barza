@@ -39,6 +39,7 @@
   import { journeyLive } from './ui/voyage/store'
   import Fete from './ui/fetes/Fete.svelte'
   import Calendrier from './ui/fetes/Calendrier.svelte'
+  import Serie from './ui/calendrier/Serie.svelte'
   import './db/startup'
   import Onboarding from './ui/onboarding/Onboarding.svelte'
   import Ouverture from './ui/splash/Ouverture.svelte'
@@ -92,6 +93,8 @@
   {#if route.tab === 'accueil'}
     {#if route.sub === 'voyage'}
       <Voyage />
+    {:else if route.sub === 'calendrier'}
+      <Serie back="#/accueil" />
     {:else if route.sub.startsWith('fete/')}
       {#key route.sub}<Fete occKey={decodeURIComponent(route.sub.slice(5))} />{/key}
     {:else if route.sub.startsWith('etape/')}
@@ -106,6 +109,8 @@
       <Quiz />
     {:else if route.sub === 'points-faibles'}
       <PointsFaibles />
+    {:else if route.sub === 'calendrier'}
+      <Serie back="#/reviser" />
     {:else if route.sub === 'cartes'}
       <MesCartes />
     {:else if route.sub.startsWith('carte/')}
@@ -144,6 +149,8 @@
       contenu={['Histoires et dialogues en Moldavie', 'Jeux de rôle', "Journal d'écriture", 'Fiches culture']} />
   {:else if route.sub === 'stats'}
     <Stats />
+  {:else if route.sub === 'calendrier'}
+    <Serie back="#/profil" />
   {:else if route.sub === 'cecr'}
     <Cecr />
   {:else if route.sub === 'erreurs'}
