@@ -11,10 +11,14 @@
   import { GIVRE, xpLive } from '../xp/store'
   import StageStrip from '../voyage/StageStrip.svelte'
   import { feedback } from '../sfx'
+  import FeteCard from '../fetes/FeteCard.svelte'
+  import { fetesLive } from '../fetes/store'
 
   const ctx = liveQuery(() => loadReviewContext())
   const lessons = liveQuery(() => countDueLessons())
   const xp = xpLive()
+  const fetes = fetesLive()
+  let fete = $derived($fetes?.pending)
 
   let counts = $derived.by(() => {
     const c = $ctx
@@ -51,6 +55,7 @@
 
   let bubble = $derived(
     reached ? ['Gata pe azi!', 'C’est bon pour aujourd’hui !']
+    : fete ? [`${fete.fete.salut.ro}`, fete.fete.salut.fr]
     : notice === 'perdue' ? ['Bine ai revenit!', 'Content de te revoir !']
     : today > 0 ? ['Hai, încă puțin!', 'Allez, encore un peu !']
     : ['Hai, începem!', 'Allez, on commence !'],
@@ -63,7 +68,9 @@
     ].filter(Boolean).join(' · '),
   )
   function startSession() {
-    if (counts.due + counts.fresh > 0) go('reviser', 'session')
+    // Fête en attente (v0.13) : la session du jour commence par elle.
+    if (fete) go('accueil', `fete/${fete.key}`)
+    else if (counts.due + counts.fresh > 0) go('reviser', 'session')
     else if (dueLessons) go('apprendre')
     else go('reviser')
   }
@@ -102,7 +109,7 @@
     </div>
   {/if}
 
-  <StageStrip />
+  {#if fete}<FeteCard occ={fete} />{:else}<StageStrip />{/if}
 
   <div class="goal">
     <div class="ring">
@@ -142,7 +149,7 @@
   {:else}
     <button class="today" onclick={startSession}>
       <span class="t-t">Session du jour</span>
-      <span class="t-s">{sessionSub || 'Rien à revoir : quiz, leçons et conjugaisons t’attendent'}</span>
+      <span class="t-s">{fete ? `Commence par ${fete.fete.ro}${sessionSub ? ` · puis ${sessionSub}` : ''}` : sessionSub || 'Rien à revoir : quiz, leçons et conjugaisons t’attendent'}</span>
     </button>
   {/if}
 </section>

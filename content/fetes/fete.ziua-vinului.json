@@ -1,0 +1,498 @@
+{
+  "$schema": "../schema/pack-1.schema.json",
+  "formatVersion": 1,
+  "pack": {
+    "id": "fete.ziua-vinului",
+    "version": "1.0.0",
+    "title": "Fête : Ziua Vinului (octobre)",
+    "level": "B1",
+    "tags": [
+      "theme:fete-ziua-vinului"
+    ],
+    "reviewedAt": "2026-12-10",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-10",
+        "note": "Création du pack de la fête. Relecture indépendante (agent relecteur, 2026-12-10) : « Să vă fie de bine! » remis dans son vrai usage, ajout de « Să fim sănătoși! », note « beci », longueur des caves."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.fete.ziua-vinului",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-vinului"
+      ],
+      "fr": "Ziua Națională a Vinului",
+      "title": "Ziua Națională a Vinului",
+      "body": "Depuis 2002, le premier week-end d’octobre, la Moldavie fête son vin. Sur la place centrale de Chișinău, des dizaines de **crame** (domaines viticoles) installent leurs stands : on y fait des **degustări** (dégustations) des vins de l’année, on danse et on mange.\n\nLa vigne est partout dans le pays : presque chaque famille de village a sa **vie** (vigne) et fait son **vin de casă**. Les grandes caves souterraines de Cricova et de Mileștii Mici, longues de plus de cent kilomètres, se visitent.",
+      "vocab": [
+        "voc.fete-ziua-vinului.vin",
+        "voc.fete-ziua-vinului.vie",
+        "voc.fete-ziua-vinului.crama",
+        "voc.fete-ziua-vinului.pivnita",
+        "voc.fete-ziua-vinului.must",
+        "voc.fete-ziua-vinului.butoi",
+        "voc.fete-ziua-vinului.cules",
+        "voc.fete-ziua-vinului.degusta",
+        "voc.fete-ziua-vinului.degustare",
+        "voc.fete-ziua-vinului.pahar",
+        "voc.fete-ziua-vinului.sec",
+        "voc.fete-ziua-vinului.demidulce",
+        "voc.fete-ziua-vinului.vin-de-casa",
+        "voc.fete-ziua-vinului.podgorie",
+        "exp.fete-ziua-vinului.noroc",
+        "exp.fete-ziua-vinului.sa-fim-sanatosi",
+        "exp.fete-ziua-vinului.sa-fie-de-bine",
+        "exp.fete-ziua-vinului.ce-vin-imi-recomandati"
+      ],
+      "md": {
+        "note": "Le **must** (moût, vin nouveau à peine fermenté) se boit à l’automne, juste après les **vendanges** (« culesul viilor »)."
+      },
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-ziua-vinului.vin",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-vinului"
+      ],
+      "ro": "vin",
+      "fr": "vin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "vinul",
+        "pl": "vinuri",
+        "plDef": "vinurile"
+      },
+      "examples": [
+        {
+          "ro": "Preferi vinul roșu sau alb?",
+          "fr": "Tu préfères le vin rouge ou le blanc ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-ziua-vinului.vie",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-vinului"
+      ],
+      "ro": "vie",
+      "fr": "vigne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "via",
+        "pl": "vii",
+        "plDef": "viile"
+      },
+      "examples": [
+        {
+          "ro": "Bunelul are o vie mică în spatele casei.",
+          "fr": "Grand-père a une petite vigne derrière la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-ziua-vinului.crama",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-vinului"
+      ],
+      "ro": "cramă",
+      "fr": "cave, domaine viticole",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "crama",
+        "pl": "crame",
+        "plDef": "cramele"
+      },
+      "examples": [
+        {
+          "ro": "Am vizitat o cramă lângă Ialoveni.",
+          "fr": "On a visité un domaine viticole près de Ialoveni."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-ziua-vinului.pivnita",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-vinului"
+      ],
+      "ro": "pivniță",
+      "fr": "cave",
+      "md": {
+        "note": "En Moldavie, on dit très souvent « beci » pour la cave de la maison."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "pivnița",
+        "pl": "pivnițe",
+        "plDef": "pivnițele"
+      },
+      "examples": [
+        {
+          "ro": "Vinul de casă îl ținem în pivniță.",
+          "fr": "Le vin maison, on le garde à la cave."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-ziua-vinului.must",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-vinului"
+      ],
+      "ro": "must",
+      "fr": "moût, vin nouveau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "mustul",
+        "pl": "musturi",
+        "plDef": "musturile"
+      },
+      "examples": [
+        {
+          "ro": "Toamna bem must dulce, direct din butoi.",
+          "fr": "À l’automne, on boit du moût sucré, directement au tonneau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-ziua-vinului.butoi",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-vinului"
+      ],
+      "ro": "butoi",
+      "fr": "tonneau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "butoiul",
+        "pl": "butoaie",
+        "plDef": "butoaiele"
+      },
+      "examples": [
+        {
+          "ro": "În beci sunt trei butoaie de vin.",
+          "fr": "Dans la cave, il y a trois tonneaux de vin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-ziua-vinului.cules",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-vinului"
+      ],
+      "ro": "culesul viilor",
+      "fr": "les vendanges",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "culesul viilor"
+      },
+      "examples": [
+        {
+          "ro": "La culesul viilor vine toată familia să ajute.",
+          "fr": "Aux vendanges, toute la famille vient aider."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-ziua-vinului.degusta",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-vinului",
+        "gram:verbe"
+      ],
+      "ro": "a degusta",
+      "fr": "déguster",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "degust",
+        "prez3sg": "degustă",
+        "participiu": "degustat"
+      },
+      "examples": [
+        {
+          "ro": "Am degustat zece vinuri în două ore.",
+          "fr": "On a dégusté dix vins en deux heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-ziua-vinului.degustare",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-vinului"
+      ],
+      "ro": "degustare",
+      "fr": "dégustation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "degustarea",
+        "pl": "degustări",
+        "plDef": "degustările"
+      },
+      "examples": [
+        {
+          "ro": "Biletul include o degustare de cinci vinuri.",
+          "fr": "Le billet comprend une dégustation de cinq vins."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-ziua-vinului.pahar",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-vinului"
+      ],
+      "ro": "pahar de vin",
+      "fr": "verre de vin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "paharul de vin",
+        "pl": "pahare de vin",
+        "plDef": "paharele de vin"
+      },
+      "examples": [
+        {
+          "ro": "Mai vrei un pahar de vin?",
+          "fr": "Tu veux encore un verre de vin ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-ziua-vinului.sec",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-vinului"
+      ],
+      "ro": "sec",
+      "fr": "sec",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "seacă",
+        "mPl": "seci",
+        "fPl": "seci"
+      },
+      "examples": [
+        {
+          "ro": "Prefer un vin sec, nu dulce.",
+          "fr": "Je préfère un vin sec, pas sucré."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-ziua-vinului.demidulce",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-vinului"
+      ],
+      "ro": "demidulce",
+      "fr": "demi-doux, moelleux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "demidulce",
+        "mPl": "demidulci",
+        "fPl": "demidulci"
+      },
+      "examples": [
+        {
+          "ro": "Mama bea doar vin demidulce.",
+          "fr": "Maman ne boit que du vin moelleux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-ziua-vinului.vin-de-casa",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-vinului"
+      ],
+      "ro": "vin de casă",
+      "fr": "vin maison",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "vinul de casă",
+        "pl": "vinuri de casă"
+      },
+      "examples": [
+        {
+          "ro": "Socrul ne-a dat cinci litri de vin de casă.",
+          "fr": "Mon beau-père nous a donné cinq litres de vin maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-ziua-vinului.podgorie",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-vinului"
+      ],
+      "ro": "podgorie",
+      "fr": "vignoble",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "podgoria",
+        "pl": "podgorii",
+        "plDef": "podgoriile"
+      },
+      "examples": [
+        {
+          "ro": "Pe drum spre Purcari sunt podgorii cât vezi cu ochii.",
+          "fr": "Sur la route de Purcari, il y a des vignobles à perte de vue."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-ziua-vinului.noroc",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-vinului"
+      ],
+      "ro": "Noroc!",
+      "fr": "Santé ! (en trinquant)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Noroc și sănătate! — Noroc!",
+          "fr": "À ta santé ! — Santé !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-ziua-vinului.sa-fim-sanatosi",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-vinului"
+      ],
+      "ro": "Să fim sănătoși!",
+      "fr": "À notre santé ! (toast)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Hai, să fim sănătoși și să ne vedem la anul!",
+          "fr": "Allez, à notre santé, et à l’année prochaine !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-ziua-vinului.sa-fie-de-bine",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-vinului"
+      ],
+      "ro": "Să vă fie de bine!",
+      "fr": "Je vous en prie, bon appétit ! (réponse à « merci pour le repas »)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "— Mulțumim pentru masă! — Să vă fie de bine!",
+          "fr": "— Merci pour le repas ! — Je vous en prie, avec plaisir !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-ziua-vinului.ce-vin-imi-recomandati",
+      "level": "B1",
+      "tags": [
+        "theme:fete-ziua-vinului"
+      ],
+      "ro": "Ce vin îmi recomandați?",
+      "fr": "Quel vin me conseillez-vous ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Ce vin îmi recomandați la friptură?",
+          "fr": "Quel vin me conseillez-vous avec la viande rôtie ?"
+        }
+      ]
+    }
+  ]
+}

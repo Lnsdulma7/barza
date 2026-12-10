@@ -23,6 +23,36 @@ Lei, 1er temps : note de fin d'exercice D → S+ et monnaie du jeu (lei moldaves
 - Profil : solde de lei et page « Comment gagner des lei » (X2). Pièce de 1 leu en pixel art (création originale).
 - Pas de nouvelle version de la base ni de la sauvegarde : les lei vont dans le journal `xpLog` existant (raison `lei:…`, clé unique, jamais comptée dans l'XP) ; les tentatives gardent leur temps de réflexion (`ms`, champ facultatif).
 - 19 nouveaux tests (seuils, rythme sans pénalité, rattrapage, barème, anti-farming, tas, chrono, crédit unique en base, record, bonus) : 313 au total.
+Musique d'ouverture.
+
+- « Point par point » (CHOISIE par Léo parmi 3 sur la page d'écoute) : au timbre Bois de l'app, une note par rang du losange qui se brode, un accord quand Barza surgit, une dernière note quand le titre monte. 1,3 s, générée en code (aucun fichier audio).
+- Suit l'interrupteur Sons du Profil et le volume multimédia. Jouée aussi quand les animations sont réduites.
+- Chrome laisse jouer le son sans toucher l'écran pour une app installée sur l'écran d'accueil. Ailleurs, elle part si l'on touche l'animation ; sinon l'ouverture reste silencieuse, et le son ne part jamais en retard.
+- L'écran de l'icône au démarrage est celui d'Android : on n'y touche pas (choix de Léo).
+
+## 0.12.5 — 2026-12-10
+
+Musique d'ouverture.
+
+- « Point par point » (CHOISIE par Léo parmi 3 sur la page d'écoute) : au timbre Bois de l'app, une note par rang du losange qui se brode, un accord quand Barza surgit, une dernière note quand le titre monte. 1,3 s, générée en code (aucun fichier audio).
+- Suit l'interrupteur Sons du Profil et le volume multimédia. Jouée aussi quand les animations sont réduites.
+- Chrome laisse jouer le son sans toucher l'écran pour une app installée sur l'écran d'accueil. Ailleurs, elle part si l'on touche l'animation ; sinon l'ouverture reste silencieuse, et le son ne part jamais en retard.
+- L'écran de l'icône au démarrage est celui d'Android : on n'y touche pas (choix de Léo).
+
+## 0.12.3 — 2026-12-10
+
+Fêtes du calendrier moldave (maquettes du lot 10 : A0-fete, E1, E2, E3, E4, A0-anniversaire).
+
+- Fête du jour : carte brodée en haut de l'accueil, et la session du jour commence par elle. Elle reste tant qu'elle n'est pas faite, jusqu'à la fête suivante (l'ancienne reste rejouable depuis le calendrier). Aucune fête antérieure à l'installation de cette version n'est proposée.
+- Fiche de la fête (E1) : courte explication culturelle, note MD, phrases du jour avec l'audio. Session de 12 exercices sur les mots de la fête (QCM, à taper, à trous, ordre), qui compte dans l'XP et l'objectif du jour comme un quiz.
+- Fin (E3) : la fête est marquée faite, un souvenir pixel rejoint le calendrier, et je peux ajouter ses mots à mes révisions : ils passent en tête des nouveaux mots, au rythme habituel de 10 par jour. Sans ce choix, les mots des fêtes ne créent aucune carte.
+- Calendrier des fêtes (E4, Profil) : douze mois passés (faites, rejouables) et douze à venir.
+- Les 15 fêtes validées : Anul Nou (1er janvier), Crăciunul pe stil vechi (7 janvier), Boboteaza (19 janvier), Mărțișor (1er mars), Ziua Femeii (8 mars), Paște, Paștele Blajinilor (Pâques + 8 jours), Ziua Victoriei (9 mai), Ziua Independenței (27 août), Limba noastră (31 août), Ziua Vinului (1er samedi d'octobre), Hramul Chișinăului (14 octobre), Crăciun (25 décembre), ton anniversaire (7 août, VALIDÉ) et l'anniversaire de Barza (9 décembre, VALIDÉ, à partir de 2027).
+- Moteur des dates (`engine/fetes.ts`) : Pâques orthodoxe calculée (algorithme julien), Paștele Blajinilor à Pâques + 8 jours, premier samedi d'octobre pour Ziua Vinului. Dates vérifiées le 2026-12-10 (timeanddate, officeholidays, Moldpres).
+- Contenu : `content/fetes/` (calendrier + un pack par fête, 292 mots et expressions, 15 icônes pixel 16×16). Relecture indépendante par deux passes d'agent relecteur (35 corrections sur les 6 premiers packs, une trentaine sur les 9 suivants : genre de mărțișor, « Bogdaproste », « Să fim sănătoși! », le Hram du 14 octobre = Acoperământul Maicii Domnului et non la fête de la cathédrale, etc.) (naturel des exemples, « revelion » en minuscule, « casa de cultură », notes MD sur les calques du russe, dates de l'urat et du colindat en Moldavie, Métropoles de Moldavie et de Bessarabie). 27 éléments à faire vérifier par un natif (statut natif-requis ou doute). `npm run check:content` valide aussi les packs et le calendrier des fêtes.
+- Pas de nouvelle version de la base ni de la sauvegarde : fêtes faites dans `achievements` (« fete:craciun:2026 »), packs des fêtes installés seulement à l'ajout des mots, réinstallés au démarrage après l'import d'une sauvegarde.
+- 22 nouveaux tests (Pâques orthodoxe 2024-2030, règles de dates, fête en attente, ajout des mots, réinstallation) : 312 au total.
+
 ## 0.12.2 — 2026-12-10
 
 Animation d'ouverture, petit lot avant les cœurs (v0.13).
