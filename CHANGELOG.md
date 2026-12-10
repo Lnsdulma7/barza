@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.12.5 — 2026-12-10
+
+Musique d'ouverture.
+
+- « Point par point » (CHOISIE par Léo parmi 3 sur la page d'écoute) : au timbre Bois de l'app, une note par rang du losange qui se brode, un accord quand Barza surgit, une dernière note quand le titre monte. 1,3 s, générée en code (aucun fichier audio).
+- Suit l'interrupteur Sons du Profil et le volume multimédia. Jouée aussi quand les animations sont réduites.
+- Chrome laisse jouer le son sans toucher l'écran pour une app installée sur l'écran d'accueil. Ailleurs, elle part si l'on touche l'animation ; sinon l'ouverture reste silencieuse, et le son ne part jamais en retard.
+- L'écran de l'icône au démarrage est celui d'Android : on n'y touche pas (choix de Léo).
+
 ## 0.12.3 — 2026-12-10
 
 Fêtes du calendrier moldave (maquettes du lot 10 : A0-fete, E1, E2, E3, E4, A0-anniversaire).
