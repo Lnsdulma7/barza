@@ -33,6 +33,8 @@
   import Allie from './ui/voyage/Allie.svelte'
   import Recompense from './ui/voyage/Recompense.svelte'
   import { journeyLive } from './ui/voyage/store'
+  import Fete from './ui/fetes/Fete.svelte'
+  import Calendrier from './ui/fetes/Calendrier.svelte'
   import './db/startup'
   import Onboarding from './ui/onboarding/Onboarding.svelte'
   import Ouverture from './ui/splash/Ouverture.svelte'
@@ -75,6 +77,8 @@
   {#if route.tab === 'accueil'}
     {#if route.sub === 'voyage'}
       <Voyage />
+    {:else if route.sub.startsWith('fete/')}
+      {#key route.sub}<Fete occKey={decodeURIComponent(route.sub.slice(5))} />{/key}
     {:else if route.sub.startsWith('etape/')}
       {#key route.sub}<Etape stageId={route.sub.slice(6)} />{/key}
     {:else}
@@ -129,6 +133,10 @@
     <Cecr />
   {:else if route.sub === 'erreurs'}
     <Erreurs />
+  {:else if route.sub === 'fetes'}
+    <Calendrier />
+  {:else if route.sub.startsWith('fete/')}
+    {#key route.sub}<Fete occKey={decodeURIComponent(route.sub.slice(5))} from="calendrier" />{/key}
   {:else if route.sub === 'carnet'}
     <Carnet />
   {:else if route.sub.startsWith('carnet/')}

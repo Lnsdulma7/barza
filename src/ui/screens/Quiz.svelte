@@ -16,6 +16,8 @@
   import { go } from '../router.svelte'
   import { canSpeak, speakRo } from '../speech'
   import { answerFeedback, feedback } from '../sfx'
+  import FeteFin from '../fetes/FeteFin.svelte'
+  import { feteIcon } from '../fetes/store'
 
   const LETTERS = ['ă', 'â', 'î', 'ș', 'ț']
 
@@ -44,7 +46,12 @@
     const pool = [...ctx.items.values()]
     items = ctx.items
     const p = practice.current
-    if (p) {
+    if (p?.pool) {
+      // Session de fête (v0.13) : 12 questions sur les mots de la fête, tous types mélangés.
+      for (const it of p.pool) items.set(it.id, it)
+      const chosen = shuffle(p.pool, rng)
+      quiz = startQuiz(buildQuiz(chosen, p.pool, { ...DEFAULT_QUIZ_CONFIG, auto: true, length: 12 }, rng))
+    } else if (p) {
       // Entraînement ciblé (M3) : les mots du point, avec les types conseillés s'ils sont possibles.
       const chosen = shuffle(pool.filter((it) => p.itemIds.includes(it.id) && !it.deprecated), rng)
       const length = Math.min(10, Math.max(5, chosen.length * 2))
@@ -139,7 +146,8 @@
   }
 
   function quit() {
-    if (practice.current) go('profil', 'erreurs')
+    if (practice.current?.fete) go('accueil')
+    else if (practice.current) go('profil', 'erreurs')
     else go('reviser')
   }
   onDestroy(() => (practice.current = null))
@@ -174,6 +182,9 @@
     <div class="spacer"></div>
     <button class="btn block big-btn" onclick={quit}>Retour</button>
   </section>
+{:else if finished && practice.current?.fete}
+  <!-- E3 · Fête accomplie -->
+  <FeteFin occKey={practice.current.fete.key} firstTry={quiz.firstTry} total={quiz.total} {since} />
 {:else if finished}
   <!-- S3 · Fin du quiz -->
   <section class="end">
@@ -214,7 +225,7 @@
       <div class="progress" role="progressbar" aria-label="Progression" aria-valuemin="0" aria-valuemax={quiz.total} aria-valuenow={Math.min(done, quiz.total)}>
         <div style:width="{(Math.min(done, quiz.total) / Math.max(1, quiz.total)) * 100}%"></div>
       </div>
-      <span class="count">{Math.min(done, quiz.total)}/{quiz.total}</span>
+      <span class="count">{#if practice.current?.fete}<img class="fete-ico" src={feteIcon(practice.current.fete.icone)} alt="" width="20" height="20" />{/if}{Math.min(done, quiz.total)}/{quiz.total}</span>
       <button class="icon" aria-label="Quitter le quiz" onclick={() => (confirmExit = true)}>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
@@ -349,6 +360,8 @@
   .progress { flex: 1; height: 10px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
   .progress div { height: 100%; background: var(--ocre); transition: width .3s ease; }
   .count { font-size: 13px; font-weight: 600; color: var(--text-2); }
+  .count { display: inline-flex; align-items: center; gap: 6px; }
+  .fete-ico { image-rendering: pixelated; }
   .icon { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; }
   .meta { display: flex; justify-content: space-between; align-items: center; min-height: 28px; }
   .combo { font-size: 13px; font-weight: 700; color: var(--ocre); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; }

@@ -168,6 +168,10 @@
       <span><b>Carnet de famille</b><span class="muted">{$journey ? `${$journey.met.length} allié${$journey.met.length > 1 ? 's' : ''} rencontré${$journey.met.length > 1 ? 's' : ''} sur ${ALLIES.size}` : 'Les gens rencontrés en route'}</span></span>
       {@render chevron()}
     </a>
+    <a href="#/profil/fetes">
+      <span><b>Calendrier des fêtes</b><span class="muted">Fêtes moldaves et anniversaires, souvenirs</span></span>
+      {@render chevron()}
+    </a>
     <a href="#/profil/erreurs">
       <span><b>Journal d'erreurs</b><span class="muted">{hub ? (hub.errorPoints ? `${hub.errorPoints} point${hub.errorPoints > 1 ? 's' : ''} à retravailler (30 jours)` : 'Rien à retravailler sur 30 jours') : 'Erreurs des quiz, par point'}</span></span>
       {@render chevron()}
