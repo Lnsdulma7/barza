@@ -35,6 +35,7 @@
   import { journeyLive } from './ui/voyage/store'
   import './db/startup'
   import Onboarding from './ui/onboarding/Onboarding.svelte'
+  import Ouverture from './ui/splash/Ouverture.svelte'
   import { checkOnboarding, onboarding } from './ui/onboarding/state.svelte'
 
   checkOnboarding()
@@ -58,8 +59,14 @@
   const settings = liveQuery(() => db.settings.get('me'))
   $effect(() => {
     document.documentElement.classList.toggle('reduce-motion', !!$settings?.reduceMotion)
+    // Copie synchrone pour l'animation d'ouverture, qui démarre avant la lecture de la base.
+    if ($settings) {
+      try { localStorage.setItem('barza.reduceMotion', $settings.reduceMotion ? '1' : '0') } catch { /* stockage indisponible */ }
+    }
   })
 </script>
+
+<Ouverture />
 
 {#if onboarding.open}
   <Onboarding />
