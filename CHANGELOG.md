@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.12.7 — 2026-12-10
+
+Leçons d'Apprendre beaucoup plus pédagogiques, à la demande de Léo (« je ne sais même pas ce qu'est le datif »). Modèle VALIDÉ par Léo sur la leçon « Je te le donne ».
+
+- Nouveau modèle de leçon : À voir avant, L'idée (en partant du français), Dans la vraie vie (une petite scène moldave avec l'audio, puis à quoi sert la règle), Pas à pas (étapes numérotées, petits tableaux, « Petit test » à révéler), À retenir, puis exemples et piège.
+- Glossaire de 30 mots de grammaire (datif, COD, participe, subjonctif…) : dans les leçons, ils sont soulignés, et un toucher ouvre une explication simple avec un exemple. Contrôlé au build (aucun renvoi cassé).
+- Les 8 leçons de grammaire et les 7 fiches de temps de Conjugaisons sont réécrites sur ce modèle. IDs inchangés, progression intacte.
+- Relecture indépendante : formes corrigées devant « o » (ne-o, v-o, le-o au lieu de ni-o, vi-o, li-o, une erreur présente depuis la v0.9), trait d'union au passé composé (mi l-a dat), noms en -ie (familiei), subjonctif de « a fi », « si » + conditionnel limité aux situations imaginées, et d'autres précisions.
+- Typographie : plus de retour à la ligne avant « ? » ou « : », ni au milieu de « dat-o ».
+- 5 nouveaux tests (renvois au glossaire, gras dans l'italique, typographie).
+
 ## 0.12.6 — 2026-12-10
 
 Peaufinage des exercices après usage sur le téléphone (retours de Léo).
