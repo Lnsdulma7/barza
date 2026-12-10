@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.12.6 — 2026-12-10
+
+Peaufinage des exercices après usage sur le téléphone (retours de Léo).
+
+- Corrections variées : « Juste ! », « Bravo ! », « Bien joué ! », « Exact ! », « Bine! »… sans répéter deux fois de suite ; côté erreurs : « Pas encore », « Pas cette fois », « On y reviendra »… « Excellent ! » est réservé aux séries (5 bonnes réponses d'affilée et plus), avec un contour violet (`--excellent`). Quiz, leçons et conjugaisons.
+- Mots dans l'ordre : la difficulté monte dans le quiz. 1re phrase sans piège, 2e avec 1 mot en trop, ensuite 2 (d'abord une autre forme du même mot, puis des mots d'autres phrases). Une ligne prévient du nombre de mots à laisser de côté.
+- Une erreur de quiz part d'office en révision (plus de bouton « Ajouter aux révisions ») : carte apprise due tout de suite, carte nouvelle en tête des prochaines nouvelles ; une carte suspendue reste suspendue. La correction l'indique.
+- Bouton « Je ne sais pas » sous « Valider » : quiz (traduction, phrase à trous, ordre), leçons de grammaire, conjugaisons (tableau, roulette, boss ; pas en sprint). Dans un tableau, les cases vides comptent comme ratées, les autres sont corrigées.
+- « Continuer » coupe net la voix (et tout changement d'écran aussi).
+- Écran de fin : la ligne « comptent moins » devient « XP réduite : déjà vus aujourd'hui ou maîtrisés (n) ».
+- Mes cartes : les filtres Niveau, Thème, Pack et État s'ouvrent dans une feuille « Broderie » (titre Fraunces, frise, coches ocre) au lieu de la liste native d'Android. Badges : « En cours » bleu lin, « Nouvelle » turquoise.
+- Carnet de famille : chaque allié a un genre de voix. Les hommes (Nănașul Vasile, Vărul Andrei, Nea Nicu) parlent nettement plus grave ; si le téléphone a une vraie voix roumaine d'homme, elle est utilisée.
+- Pack « Famille et quotidien » 1.1.0 : « verișor » et « verișoară » ajoutés comme variantes de « văr » et « vară » (acceptées en traduction tapée, affichées sur la fiche « On dit aussi », trouvées par la recherche). Nouveau champ `alt` dans le schéma.
+- 11 nouveaux tests.
+
 ## 0.12.5 — 2026-12-10
 
 Musique d'ouverture.
