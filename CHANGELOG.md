@@ -9,7 +9,8 @@ Calendrier de série et statistiques expliquées (maquettes du lot 13 : K1, K2, 
 - Statistiques : les cases Rétention et « Mots par état » portent un ⓘ et ouvrent une explication (K2, K3). La rétention indique le nombre de cartes sur lequel elle est calculée. « Cartes par état » devient « Mots par état » (Pas encore vus, En cours, Maîtrisés), parce que la case compte des mots et non des cartes. La case rétention du Profil ouvre la même explication.
 - « mots vus » (Profil) ouvre Mes cartes filtré sur « Déjà vus » (K4), les mots les plus récemment révisés en tête, avec leur traduction et leur fiche. Le retour ramène au Profil. Le filtre est aussi proposé dans la liste « État » de Mes cartes.
 - Aucune nouvelle table ni nouvelle version de sauvegarde : tout est lu dans l'historique existant (XP figée par jour, journal de révisions, exercices, cartes).
-- 12 nouveaux tests (grille du mois, états des jours, cartes prévues, rétention détaillée, filtre « Déjà vus ») : 328 au total.
+- 12 nouveaux tests (grille du mois, états des jours, cartes prévues, rétention détaillée, filtre « Déjà vus ») : 339 au total.
+
 ## 0.12.6 — 2026-12-10
 
 Peaufinage des exercices après usage sur le téléphone (retours de Léo).
