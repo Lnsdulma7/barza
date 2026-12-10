@@ -1,5 +1,5 @@
 // Quiz côté base locale : réglages de R5, tentatives, journal d'erreurs, effet sur les révisions.
-import { addToReviews, DEFAULT_QUIZ_CONFIG, dueNowAfterMiss, type Question, type QuizConfig, type Verdict } from '../engine/quiz'
+import { addToReviews, DEFAULT_QUIZ_CONFIG, type Question, type QuizConfig, type Verdict } from '../engine/quiz'
 import { cardId } from '../engine/srs'
 import { db, DEFAULT_SETTINGS, type BarzaDB } from './db'
 
@@ -15,9 +15,12 @@ export async function saveQuizConfig(quiz: QuizConfig, base: BarzaDB = db) {
 
 /**
  * Enregistre une réponse : tentative (statistiques), journal d'erreurs si faux ou presque,
- * et, en cas d'erreur, la carte RO→FR déjà apprise redevient due (elle sera notée en révision).
+ * et, en cas d'erreur, la carte RO→FR part d'office en révision (décision du 2026-12-10) :
+ * déjà apprise, elle redevient due ; nouvelle, elle passe en tête des nouvelles. Une carte
+ * suspendue le reste. Renvoie `true` si la carte est (ou était déjà) dans les révisions.
  */
-export async function recordQuizAnswer(q: Question, verdict: Verdict, answer: string, now = new Date(), base: BarzaDB = db) {
+export async function recordQuizAnswer(q: Question, verdict: Verdict, answer: string, now = new Date(), base: BarzaDB = db): Promise<boolean> {
+  let queued = false
   await base.transaction('rw', [base.attempts, base.errors, base.cards], async () => {
     await base.attempts.add({ itemId: q.itemId, exercise: q.kind, correct: verdict !== 'faux', answer, verdict, expected: q.answer, at: now })
     if (verdict !== 'juste') {
@@ -27,10 +30,13 @@ export async function recordQuizAnswer(q: Question, verdict: Verdict, answer: st
     }
     if (verdict === 'faux') {
       const card = await base.cards.get(cardId(q.itemId, 'ro-fr'))
-      const updated = card && dueNowAfterMiss(card, now)
-      if (updated) await base.cards.put(updated)
+      if (card && !card.suspended) {
+        await base.cards.put(addToReviews(card, now))
+        queued = true
+      }
     }
   })
+  return queued
 }
 
 /** Bouton « Ajouter aux révisions » de la correction (S2). */

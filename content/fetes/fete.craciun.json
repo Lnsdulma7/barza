@@ -1,0 +1,695 @@
+{
+  "$schema": "../schema/pack-1.schema.json",
+  "formatVersion": 1,
+  "pack": {
+    "id": "fete.craciun",
+    "version": "1.0.0",
+    "title": "Fête : Crăciun (25 décembre)",
+    "level": "B1",
+    "tags": [
+      "theme:fete-craciun"
+    ],
+    "reviewedAt": "2026-12-10",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-10",
+        "note": "Création du pack de la fête. Relecture indépendante (agent relecteur, 2026-12-10) : corrections consignées dans le fil du projet (naturel des exemples, minuscule de « revelion », « casa de cultură », notes MD sur les calques du russe, dates de l’urat et du colindat en Moldavie, Métropoles de Moldavie et de Bessarabie)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.fete.craciun",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun"
+      ],
+      "fr": "Crăciun, le Noël du 25 décembre",
+      "title": "Crăciun, le Noël du 25 décembre",
+      "body": "La veille, l’**Ajunul Crăciunului**, les **colindători** passent de maison en maison chanter des **colinde**. La **gazdă** les remercie avec des colaci, des noix, des bonbons ou quelques lei.\n\nLe lendemain, la famille se retrouve autour d’une grande table : sarmale, răcituri, cozonac. En Moldavie, beaucoup gardent pourtant le grand colindat pour le soir du 6 janvier, et le **brad** décoré et les cadeaux restent souvent liés au Nouvel An, un héritage de l’époque soviétique.",
+      "vocab": [
+        "voc.fete-craciun.craciun",
+        "voc.fete-craciun.ajun",
+        "voc.fete-craciun.colinda",
+        "voc.fete-craciun.colinda-verbe",
+        "voc.fete-craciun.colindator",
+        "voc.fete-craciun.gazda",
+        "voc.fete-craciun.colac",
+        "voc.fete-craciun.brad",
+        "voc.fete-craciun.impodobi",
+        "voc.fete-craciun.globulet",
+        "voc.fete-craciun.mos-craciun",
+        "voc.fete-craciun.cadou",
+        "voc.fete-craciun.cozonac",
+        "voc.fete-craciun.sarmale",
+        "voc.fete-craciun.racituri",
+        "voc.fete-craciun.masa-festiva",
+        "voc.fete-craciun.aduna",
+        "voc.fete-craciun.sarbatoare",
+        "voc.fete-craciun.ger",
+        "voc.fete-craciun.darui",
+        "voc.fete-craciun.fericit",
+        "exp.fete-craciun.craciun-fericit",
+        "exp.fete-craciun.sarbatori-fericite",
+        "exp.fete-craciun.primiti-colindatorii",
+        "exp.fete-craciun.ce-ti-a-adus"
+      ],
+      "md": {
+        "note": "Deux Noëls : le 25 décembre est férié en Moldavie depuis 2013, mais une grande partie des familles fêtent surtout le 7 janvier. La Métropole de Moldavie, majoritaire, suit l’ancien calendrier ; la Métropole de Bessarabie suit le nouveau. Beaucoup de familles fêtent les deux."
+      },
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun.craciun",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun"
+      ],
+      "ro": "Crăciun",
+      "fr": "Noël",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "Crăciunul",
+        "pl": "Crăciunuri",
+        "plDef": "Crăciunurile"
+      },
+      "examples": [
+        {
+          "ro": "De Crăciun mergem la părinții soției.",
+          "fr": "À Noël, nous allons chez les parents de ma femme."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun.ajun",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun"
+      ],
+      "ro": "ajun",
+      "fr": "veille (d’une fête)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "ajunul",
+        "pl": "ajunuri",
+        "plDef": "ajunurile"
+      },
+      "examples": [
+        {
+          "ro": "În Ajunul Crăciunului toată casa miroase a cozonac.",
+          "fr": "La veille de Noël, toute la maison sent le cozonac."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun.colinda",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun"
+      ],
+      "ro": "colindă",
+      "fr": "chant de Noël (colindă)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "colinda",
+        "pl": "colinde",
+        "plDef": "colindele"
+      },
+      "examples": [
+        {
+          "ro": "Copiii cântă o colindă la ușa vecinilor.",
+          "fr": "Les enfants chantent un chant de Noël à la porte des voisins."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun.colinda-verbe",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun",
+        "gram:verbe"
+      ],
+      "ro": "a colinda",
+      "fr": "aller chanter les colinde de maison en maison",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "colind",
+        "prez3sg": "colindă",
+        "participiu": "colindat"
+      },
+      "examples": [
+        {
+          "ro": "Anul acesta mergem să colindăm la bunei.",
+          "fr": "Cette année, on va chanter les colinde chez les grands-parents."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun.colindator",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun"
+      ],
+      "ro": "colindător",
+      "fr": "chanteur de colinde",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "colindătorul",
+        "pl": "colindători",
+        "plDef": "colindătorii"
+      },
+      "examples": [
+        {
+          "ro": "Colindătorii au primit nuci, mere și bomboane.",
+          "fr": "Les chanteurs ont reçu des noix, des pommes et des bonbons."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun.gazda",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun"
+      ],
+      "ro": "gazdă",
+      "fr": "maître ou maîtresse de maison, hôte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "gazda",
+        "pl": "gazde",
+        "plDef": "gazdele"
+      },
+      "examples": [
+        {
+          "ro": "Gazda ne-a poftit la masă imediat.",
+          "fr": "La maîtresse de maison nous a tout de suite invités à table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun.colac",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun"
+      ],
+      "ro": "colac",
+      "fr": "colac (pain tressé en couronne)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "colacul",
+        "pl": "colaci",
+        "plDef": "colacii"
+      },
+      "examples": [
+        {
+          "ro": "Bunica a copt colaci pentru colindători.",
+          "fr": "Grand-mère a cuit des colaci pour les chanteurs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun.brad",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun"
+      ],
+      "ro": "brad",
+      "fr": "sapin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "bradul",
+        "pl": "brazi",
+        "plDef": "brazii"
+      },
+      "examples": [
+        {
+          "ro": "Am cumpărat un brad mic de la piață.",
+          "fr": "On a acheté un petit sapin au marché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun.impodobi",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun",
+        "gram:verbe",
+        "gram:sous-groupe-esc"
+      ],
+      "ro": "a împodobi",
+      "fr": "décorer, orner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "împodobesc",
+        "prez3sg": "împodobește",
+        "participiu": "împodobit"
+      },
+      "examples": [
+        {
+          "ro": "Împodobim bradul cu toată familia.",
+          "fr": "Nous décorons le sapin en famille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun.globulet",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun"
+      ],
+      "ro": "globuleț",
+      "fr": "boule de Noël",
+      "review": {
+        "status": "doute",
+        "note": "En Moldavie on entend aussi « jucării de brad » ou « globuri »."
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "globulețul",
+        "pl": "globulețe",
+        "plDef": "globulețele"
+      },
+      "examples": [
+        {
+          "ro": "Fetița a agățat un globuleț roșu în brad.",
+          "fr": "La petite fille a accroché une boule rouge dans le sapin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun.mos-craciun",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun"
+      ],
+      "ro": "Moș Crăciun",
+      "fr": "le Père Noël",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "Moș Crăciun"
+      },
+      "examples": [
+        {
+          "ro": "Ce ți-a adus Moș Crăciun anul acesta?",
+          "fr": "Qu’est-ce que le Père Noël t’a apporté cette année ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun.cadou",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun"
+      ],
+      "ro": "cadou",
+      "fr": "cadeau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "cadoul",
+        "pl": "cadouri",
+        "plDef": "cadourile"
+      },
+      "examples": [
+        {
+          "ro": "Ce cadou i-ai luat mamei?",
+          "fr": "Quel cadeau as-tu acheté à ta mère ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun.cozonac",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun"
+      ],
+      "ro": "cozonac",
+      "fr": "cozonac (brioche aux noix)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "cozonacul",
+        "pl": "cozonaci",
+        "plDef": "cozonacii"
+      },
+      "examples": [
+        {
+          "ro": "Bunica a copt trei cozonaci cu nucă și stafide.",
+          "fr": "Grand-mère a cuit trois cozonaci aux noix et aux raisins secs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun.sarmale",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun"
+      ],
+      "ro": "sarmale",
+      "fr": "sarmale (feuilles de chou farcies)",
+      "md": {
+        "note": "En Moldavie, on dit très souvent « găluște » pour les sarmale, surtout en feuilles de vigne et à la campagne. « Sarmale » est compris partout."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sg": "sarma",
+        "plDef": "sarmalele"
+      },
+      "examples": [
+        {
+          "ro": "Mama face sarmale în foi de varză și în foi de viță.",
+          "fr": "Maman fait des sarmale dans des feuilles de chou et de vigne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun.racituri",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun"
+      ],
+      "ro": "răcituri",
+      "fr": "gelée de viande (aspic)",
+      "md": {
+        "note": "« Răcituri » est le mot courant en Moldavie (et en Moldavie roumaine) ; ailleurs en Roumanie on dit plutôt « piftie ». À l’oral, on entend aussi « holodeț » (du russe)."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sg": "răcitură",
+        "plDef": "răciturile"
+      },
+      "examples": [
+        {
+          "ro": "Răciturile se fac cu o zi înainte, ca să se răcească.",
+          "fr": "On prépare l’aspic la veille, pour qu’il refroidisse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun.masa-festiva",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun"
+      ],
+      "ro": "masă festivă",
+      "fr": "repas de fête",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "masa festivă",
+        "pl": "mese festive",
+        "plDef": "mesele festive"
+      },
+      "examples": [
+        {
+          "ro": "La masa festivă eram cincisprezece oameni.",
+          "fr": "Au repas de fête, on était quinze."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun.aduna",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun",
+        "gram:verbe",
+        "gram:reflechi"
+      ],
+      "ro": "a se aduna",
+      "fr": "se réunir, se rassembler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "mă adun",
+        "prez3sg": "se adună",
+        "participiu": "adunat"
+      },
+      "examples": [
+        {
+          "ro": "De sărbători toată familia se adună la bunei.",
+          "fr": "Pour les fêtes, toute la famille se réunit chez les grands-parents."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun.sarbatoare",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun"
+      ],
+      "ro": "sărbătoare",
+      "fr": "fête",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "sărbătoarea",
+        "pl": "sărbători",
+        "plDef": "sărbătorile"
+      },
+      "examples": [
+        {
+          "ro": "Sărbătorile de iarnă sunt cele mai lungi din an.",
+          "fr": "Les fêtes d’hiver sont les plus longues de l’année."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun.ger",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun"
+      ],
+      "ro": "ger",
+      "fr": "grand froid, gel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "gerul",
+        "pl": "geruri",
+        "plDef": "gerurile"
+      },
+      "examples": [
+        {
+          "ro": "Afară e ger, dar în casă e cald și bine.",
+          "fr": "Dehors il gèle, mais à la maison il fait bon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun.darui",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun",
+        "gram:verbe",
+        "gram:sous-groupe-esc"
+      ],
+      "ro": "a dărui",
+      "fr": "offrir, faire cadeau de",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "dăruiesc",
+        "prez3sg": "dăruiește",
+        "participiu": "dăruit"
+      },
+      "examples": [
+        {
+          "ro": "Ce le dăruiești copiilor de Crăciun?",
+          "fr": "Qu’est-ce que tu offres aux enfants pour Noël ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-craciun.fericit",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun"
+      ],
+      "ro": "fericit",
+      "fr": "heureux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "fericită",
+        "mPl": "fericiți",
+        "fPl": "fericite"
+      },
+      "examples": [
+        {
+          "ro": "Suntem fericiți că am ajuns acasă de sărbători.",
+          "fr": "Nous sommes heureux d’être rentrés à la maison pour les fêtes."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-craciun.craciun-fericit",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun"
+      ],
+      "ro": "Crăciun fericit!",
+      "fr": "Joyeux Noël !",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Crăciun fericit și sănătate la toată familia!",
+          "fr": "Joyeux Noël et la santé à toute la famille !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-craciun.sarbatori-fericite",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun"
+      ],
+      "ro": "Sărbători fericite!",
+      "fr": "Joyeuses fêtes !",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Vă dorim sărbători fericite și liniștite!",
+          "fr": "Nous vous souhaitons de joyeuses et paisibles fêtes !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-craciun.primiti-colindatorii",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun"
+      ],
+      "ro": "Primiți colindătorii?",
+      "fr": "Vous accueillez les chanteurs de colinde ?",
+      "review": {
+        "status": "doute",
+        "note": "Formule d’entrée des colindători : variantes régionales (« Primiți cu colinda? »). À confirmer par un natif."
+      },
+      "examples": [
+        {
+          "ro": "— Primiți colindătorii? — Primim, intrați!",
+          "fr": "— Vous accueillez les chanteurs ? — Oui, entrez !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-craciun.ce-ti-a-adus",
+      "level": "B1",
+      "tags": [
+        "theme:fete-craciun"
+      ],
+      "ro": "Ce ți-a adus Moș Crăciun?",
+      "fr": "Qu’est-ce que le Père Noël t’a apporté ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "— Ce ți-a adus Moș Crăciun? — O bicicletă!",
+          "fr": "— Qu’est-ce que le Père Noël t’a apporté ? — Un vélo !"
+        }
+      ]
+    }
+  ]
+}

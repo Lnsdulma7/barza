@@ -26,6 +26,8 @@ export interface VocabItem extends ItemBase {
   pos: 'nom' | 'verbe' | 'adjectif' | 'adverbe' | 'pronom' | 'préposition' | 'conjonction' | 'numéral' | 'interjection' | 'autre'
   gender?: 'm' | 'f' | 'n'
   forms?: Record<string, string>
+  /** Variantes acceptées et affichées (ex. diminutifs courants : verișor pour văr). */
+  alt?: { ro: string; note?: string }[]
   examples: Example[]
 }
 

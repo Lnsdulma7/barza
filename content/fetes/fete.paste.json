@@ -1,0 +1,528 @@
+{
+  "$schema": "../schema/pack-1.schema.json",
+  "formatVersion": 1,
+  "pack": {
+    "id": "fete.paste",
+    "version": "1.0.0",
+    "title": "Fête : Paștele (Pâques orthodoxe)",
+    "level": "B1",
+    "tags": [
+      "theme:fete-paste"
+    ],
+    "reviewedAt": "2026-12-10",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-10",
+        "note": "Création du pack de la fête. Relecture indépendante (agent relecteur, 2026-12-10) : panier de Pâques, pască « souvent » au fromage blanc, note « de Paști », traduction de « a ciocni ouăle »."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.fete.paste",
+      "level": "B1",
+      "tags": [
+        "theme:fete-paste"
+      ],
+      "fr": "Paștele, la Pâques orthodoxe",
+      "title": "Paștele, la Pâques orthodoxe",
+      "body": "Pâques est la plus grande fête de l’année. Pendant la **Săptămâna Mare** (semaine sainte), on fait le ménage, on peint les **ouă roșii** (œufs rouges) et on cuit la **pască**, une brioche ronde souvent garnie de fromage blanc, ainsi que des cozonaci.\n\nLa nuit de samedi à dimanche, on va à l’église avec un **coș** (panier) garni de pască, d’œufs, de sel et de vin, que le prêtre bénit, et l’on rapporte la **Lumina**, la flamme de la Résurrection. Le dimanche, on se salue par « Hristos a înviat! » et l’on répond « Adevărat a înviat! ». À table, on **ciocnește ouăle** : celui dont l’œuf reste intact a gagné.",
+      "vocab": [
+        "voc.fete-paste.paste",
+        "voc.fete-paste.pasca",
+        "voc.fete-paste.ou",
+        "voc.fete-paste.vopsi",
+        "voc.fete-paste.ciocni",
+        "voc.fete-paste.cos",
+        "voc.fete-paste.se-spovedi",
+        "voc.fete-paste.lumina",
+        "voc.fete-paste.candela",
+        "voc.fete-paste.saptamana-mare",
+        "voc.fete-paste.vinerea-mare",
+        "voc.fete-paste.inviere",
+        "voc.fete-paste.invia",
+        "voc.fete-paste.miel",
+        "voc.fete-paste.curatenie",
+        "voc.fete-paste.intreg",
+        "exp.fete-paste.hristos-a-inviat",
+        "exp.fete-paste.paste-fericit",
+        "exp.fete-paste.sarbatori-luminoase"
+      ],
+      "md": {
+        "note": "En Moldavie, la flamme de Jérusalem arrive en avion à Chișinău le samedi soir, puis elle est distribuée dans les églises de tout le pays."
+      },
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-paste.paste",
+      "level": "B1",
+      "tags": [
+        "theme:fete-paste"
+      ],
+      "ro": "Paște",
+      "fr": "Pâques",
+      "md": {
+        "note": "En Moldavie on dit très souvent « de Paști » et « Paști fericit! »."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "Paștele"
+      },
+      "examples": [
+        {
+          "ro": "De Paște mergem la socri, la Ungheni.",
+          "fr": "À Pâques, on va chez mes beaux-parents, à Ungheni."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-paste.pasca",
+      "level": "B1",
+      "tags": [
+        "theme:fete-paste"
+      ],
+      "ro": "pască",
+      "fr": "pască (brioche de Pâques au fromage blanc)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "pasca",
+        "pl": "păști",
+        "plDef": "păștile"
+      },
+      "examples": [
+        {
+          "ro": "Soacra mea face cea mai bună pască din sat.",
+          "fr": "Ma belle-mère fait la meilleure pască du village."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-paste.ou",
+      "level": "B1",
+      "tags": [
+        "theme:fete-paste"
+      ],
+      "ro": "ou",
+      "fr": "œuf",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "oul",
+        "pl": "ouă",
+        "plDef": "ouăle"
+      },
+      "examples": [
+        {
+          "ro": "Am vopsit treizeci de ouă roșii.",
+          "fr": "On a teint trente œufs rouges."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-paste.vopsi",
+      "level": "B1",
+      "tags": [
+        "theme:fete-paste",
+        "gram:verbe",
+        "gram:sous-groupe-esc"
+      ],
+      "ro": "a vopsi",
+      "fr": "teindre, peindre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "vopsesc",
+        "prez3sg": "vopsește",
+        "participiu": "vopsit"
+      },
+      "examples": [
+        {
+          "ro": "Copiii vopsesc ouăle în Joia Mare.",
+          "fr": "Les enfants teignent les œufs le Jeudi saint."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-paste.ciocni",
+      "level": "B1",
+      "tags": [
+        "theme:fete-paste",
+        "gram:verbe",
+        "gram:sous-groupe-esc"
+      ],
+      "ro": "a ciocni ouăle",
+      "fr": "trinquer avec les œufs (jeu de Pâques)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "ciocnesc",
+        "prez3sg": "ciocnește",
+        "participiu": "ciocnit"
+      },
+      "examples": [
+        {
+          "ro": "Hai să ciocnim ouăle! Al meu a rămas întreg!",
+          "fr": "Allez, on cogne les œufs ! Le mien est resté intact !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-paste.cos",
+      "level": "B1",
+      "tags": [
+        "theme:fete-paste"
+      ],
+      "ro": "coș",
+      "fr": "panier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "coșul",
+        "pl": "coșuri",
+        "plDef": "coșurile"
+      },
+      "examples": [
+        {
+          "ro": "Am dus coșul cu pască și ouă la biserică.",
+          "fr": "On a porté le panier avec la pască et les œufs à l’église."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-paste.se-spovedi",
+      "level": "B1",
+      "tags": [
+        "theme:fete-paste",
+        "gram:verbe",
+        "gram:reflechi",
+        "gram:sous-groupe-esc"
+      ],
+      "ro": "a se spovedi",
+      "fr": "se confesser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "mă spovedesc",
+        "prez3sg": "se spovedește",
+        "participiu": "spovedit"
+      },
+      "examples": [
+        {
+          "ro": "Înainte de Paște, bunica se spovedește și se împărtășește.",
+          "fr": "Avant Pâques, grand-mère se confesse et communie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-paste.lumina",
+      "level": "B1",
+      "tags": [
+        "theme:fete-paste"
+      ],
+      "ro": "Lumina",
+      "fr": "la Lumière (flamme sainte de Pâques)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "Lumina"
+      },
+      "examples": [
+        {
+          "ro": "Am adus Lumina acasă într-o candelă.",
+          "fr": "On a rapporté la Lumière à la maison dans une veilleuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-paste.candela",
+      "level": "B1",
+      "tags": [
+        "theme:fete-paste"
+      ],
+      "ro": "candelă",
+      "fr": "veilleuse (lampe à huile)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "candela",
+        "pl": "candele",
+        "plDef": "candelele"
+      },
+      "examples": [
+        {
+          "ro": "Bunica aprinde candela în fiecare duminică.",
+          "fr": "Grand-mère allume la veilleuse chaque dimanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-paste.saptamana-mare",
+      "level": "B1",
+      "tags": [
+        "theme:fete-paste"
+      ],
+      "ro": "Săptămâna Mare",
+      "fr": "la semaine sainte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "Săptămâna Mare"
+      },
+      "examples": [
+        {
+          "ro": "În Săptămâna Mare facem curățenie în toată casa.",
+          "fr": "Pendant la semaine sainte, on fait le ménage dans toute la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-paste.vinerea-mare",
+      "level": "B1",
+      "tags": [
+        "theme:fete-paste"
+      ],
+      "ro": "Vinerea Mare",
+      "fr": "le Vendredi saint",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "Vinerea Mare"
+      },
+      "examples": [
+        {
+          "ro": "În Vinerea Mare mulți nu mănâncă nimic.",
+          "fr": "Le Vendredi saint, beaucoup ne mangent rien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-paste.inviere",
+      "level": "B1",
+      "tags": [
+        "theme:fete-paste"
+      ],
+      "ro": "Înviere",
+      "fr": "Résurrection",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "Învierea"
+      },
+      "examples": [
+        {
+          "ro": "Slujba de Înviere începe la miezul nopții.",
+          "fr": "L’office de la Résurrection commence à minuit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-paste.invia",
+      "level": "B1",
+      "tags": [
+        "theme:fete-paste",
+        "gram:verbe"
+      ],
+      "ro": "a învia",
+      "fr": "ressusciter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "înviez",
+        "prez3sg": "înviază",
+        "participiu": "înviat"
+      },
+      "examples": [
+        {
+          "ro": "Credincioșii cântă: Hristos a înviat din morți!",
+          "fr": "Les fidèles chantent : le Christ est ressuscité des morts !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-paste.miel",
+      "level": "B1",
+      "tags": [
+        "theme:fete-paste"
+      ],
+      "ro": "miel",
+      "fr": "agneau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "mielul",
+        "pl": "miei",
+        "plDef": "mieii"
+      },
+      "examples": [
+        {
+          "ro": "De Paște, la noi se face friptură de miel.",
+          "fr": "Pour Pâques, chez nous, on fait de l’agneau rôti."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-paste.curatenie",
+      "level": "B1",
+      "tags": [
+        "theme:fete-paste"
+      ],
+      "ro": "curățenie",
+      "fr": "ménage, nettoyage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "curățenia"
+      },
+      "examples": [
+        {
+          "ro": "Am făcut curățenie generală înainte de Paște.",
+          "fr": "On a fait le grand ménage avant Pâques."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-paste.intreg",
+      "level": "B1",
+      "tags": [
+        "theme:fete-paste"
+      ],
+      "ro": "întreg",
+      "fr": "entier, intact",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "întreagă",
+        "mPl": "întregi",
+        "fPl": "întregi"
+      },
+      "examples": [
+        {
+          "ro": "Oul meu a rămas întreg, am câștigat!",
+          "fr": "Mon œuf est resté intact, j’ai gagné !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-paste.hristos-a-inviat",
+      "level": "B1",
+      "tags": [
+        "theme:fete-paste"
+      ],
+      "ro": "Hristos a înviat! — Adevărat a înviat!",
+      "fr": "Le Christ est ressuscité ! — En vérité, il est ressuscité !",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "— Hristos a înviat! — Adevărat a înviat! Intrați, masa e pusă.",
+          "fr": "— Le Christ est ressuscité ! — En vérité, il est ressuscité ! Entrez, la table est mise."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-paste.paste-fericit",
+      "level": "B1",
+      "tags": [
+        "theme:fete-paste"
+      ],
+      "ro": "Paște fericit!",
+      "fr": "Joyeuses Pâques !",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Paște fericit și sărbători luminoase!",
+          "fr": "Joyeuses Pâques et belles fêtes lumineuses !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-paste.sarbatori-luminoase",
+      "level": "B1",
+      "tags": [
+        "theme:fete-paste"
+      ],
+      "ro": "Sărbători luminoase!",
+      "fr": "Lumineuses fêtes (de Pâques) !",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Vă dorim sărbători luminoase alături de cei dragi!",
+          "fr": "Nous vous souhaitons de lumineuses fêtes auprès de vos proches !"
+        }
+      ]
+    }
+  ]
+}

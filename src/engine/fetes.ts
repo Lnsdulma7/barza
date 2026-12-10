@@ -1,0 +1,139 @@
+// Fêtes du calendrier moldave et anniversaires (v0.13). Logique pure, testée dans tests/fetes.test.ts.
+// Une fête « en attente » reste en tête de l'accueil tant qu'elle n'est pas faite, jusqu'à la fête suivante.
+// Dates vérifiées le 2026-12-10 (timeanddate, officeholidays, Moldpres) : voir content/fetes/calendrier.json.
+
+export type DateRule =
+  /** Même jour chaque année (mois 1-12). */
+  | { type: 'fixe'; mois: number; jour: number }
+  /** Pâques orthodoxe + décalage en jours (Paștele Blajinilor = +8, le lundi). */
+  | { type: 'paques'; decalage: number }
+  /** Premier samedi du mois (Ziua Vinului : premier week-end d'octobre). */
+  | { type: 'premier-samedi'; mois: number }
+  /** Anniversaire de l'utilisateur, date du profil (« MM-JJ »). */
+  | { type: 'anniversaire' }
+
+export interface Fete {
+  id: string
+  ro: string
+  fr: string
+  /** Vœu du jour, affiché sur l'accueil et la fiche. */
+  salut: { ro: string; fr: string }
+  date: DateRule
+  /** Icône pixel (src/assets/fetes/<icone>.svg). */
+  icone: string
+  /** Pack de la fête (content/fetes/<pack>.json). */
+  pack: string
+  /** Jour férié officiel en Moldavie. */
+  ferie: boolean
+  /** Première année où la fête existe dans l'app (ex. anniversaire de Barza : 2027). */
+  depuis?: number
+  /** Libellé de date quand la règle n'est pas fixe (« dimanche, date mobile »…). */
+  quand?: string
+}
+
+export interface CalendrierFile {
+  fetes: Fete[]
+}
+
+export interface Occurrence {
+  fete: Fete
+  /** Jour local, à minuit. */
+  date: Date
+  /** Clé de l'occurrence : « craciun:2026 ». */
+  key: string
+}
+
+/** Pâques orthodoxe (dimanche, calendrier grégorien), algorithme julien de Meeus, valable 1900-2099. */
+export function orthodoxEaster(year: number): Date {
+  const a = year % 4
+  const b = year % 7
+  const c = year % 19
+  const d = (19 * c + 15) % 30
+  const e = (2 * a + 4 * b - d + 34) % 7
+  const month = Math.floor((d + e + 114) / 31)
+  const day = ((d + e + 114) % 31) + 1
+  // Date julienne → grégorienne : +13 jours entre 1900 et 2099.
+  return new Date(year, month - 1, day + 13)
+}
+
+function firstSaturday(year: number, month: number): Date {
+  const d = new Date(year, month - 1, 1)
+  d.setDate(1 + ((6 - d.getDay() + 7) % 7))
+  return d
+}
+
+/** Date de la fête pour une année donnée, ou rien (anniversaire inconnu, fête pas encore créée). */
+export function dateOf(fete: Fete, year: number, birthday?: string): Date | undefined {
+  if (fete.depuis && year < fete.depuis) return undefined
+  const r = fete.date
+  switch (r.type) {
+    case 'fixe':
+      return new Date(year, r.mois - 1, r.jour)
+    case 'paques': {
+      const e = orthodoxEaster(year)
+      return new Date(year, e.getMonth(), e.getDate() + r.decalage)
+    }
+    case 'premier-samedi':
+      return firstSaturday(year, r.mois)
+    case 'anniversaire': {
+      const m = birthday?.match(/^(\d{2})-(\d{2})$/)
+      return m ? new Date(year, Number(m[1]) - 1, Number(m[2])) : undefined
+    }
+  }
+}
+
+function dayStart(d: Date): Date {
+  return new Date(d.getFullYear(), d.getMonth(), d.getDate())
+}
+
+/** Toutes les occurrences entre deux jours inclus, dans l'ordre (puis dans l'ordre du calendrier). */
+export function occurrencesBetween(fetes: Fete[], from: Date, to: Date, birthday?: string): Occurrence[] {
+  const a = dayStart(from).getTime()
+  const b = dayStart(to).getTime()
+  const out: Occurrence[] = []
+  for (let y = from.getFullYear(); y <= to.getFullYear(); y++) {
+    fetes.forEach((fete) => {
+      const date = dateOf(fete, y, birthday)
+      if (date && date.getTime() >= a && date.getTime() <= b) out.push({ fete, date, key: `${fete.id}:${y}` })
+    })
+  }
+  const order = new Map(fetes.map((f, i) => [f.id, i]))
+  return out.sort((x, y) => x.date.getTime() - y.date.getTime() || order.get(x.fete.id)! - order.get(y.fete.id)!)
+}
+
+/**
+ * Fête à proposer aujourd'hui (VALIDÉ par Léo : elle reste tant qu'elle n'est pas faite).
+ * C'est la plus récente fête passée ou du jour ; dès que la suivante arrive, elle la remplace
+ * (l'ancienne reste rejouable depuis le calendrier). Les fêtes d'avant `since` (mise en service
+ * des fêtes sur le téléphone) ne sont jamais proposées. Le même jour, la première non faite.
+ */
+export function pendingFete(fetes: Fete[], done: Set<string>, today: Date, since: Date, birthday?: string): Occurrence | undefined {
+  const from = new Date(today.getFullYear() - 1, today.getMonth(), today.getDate())
+  const past = occurrencesBetween(fetes, from, today, birthday)
+  if (!past.length) return undefined
+  const lastDay = past[past.length - 1].date.getTime()
+  if (lastDay < dayStart(since).getTime()) return undefined
+  return past.filter((o) => o.date.getTime() === lastDay).find((o) => !done.has(o.key))
+}
+
+/** Clé de l'achievement « fête faite ». */
+export function feteAchievement(o: Pick<Occurrence, 'key'>): string {
+  return `fete:${o.key}`
+}
+
+/** Contrôles du fichier calendrier (check:content) : IDs uniques, règles valides, virgules roumaines. */
+export function validateCalendrier(file: CalendrierFile, packIds: Set<string>): string[] {
+  const errs: string[] = []
+  const seen = new Set<string>()
+  for (const f of file.fetes) {
+    if (seen.has(f.id)) errs.push(`id en double : ${f.id}`)
+    seen.add(f.id)
+    if (!/^[a-z0-9-]+$/.test(f.id)) errs.push(`${f.id} : id invalide`)
+    if (!packIds.has(f.pack)) errs.push(`${f.id} : pack inconnu ${f.pack}`)
+    const r = f.date
+    if (r.type === 'fixe' && (r.mois < 1 || r.mois > 12 || r.jour < 1 || r.jour > 31)) errs.push(`${f.id} : date invalide`)
+    if (r.type === 'premier-samedi' && (r.mois < 1 || r.mois > 12)) errs.push(`${f.id} : mois invalide`)
+    for (const s of [f.ro, f.salut.ro]) if (/[şţŞŢ]/.test(s)) errs.push(`${f.id} : cédille au lieu de la virgule dans « ${s} »`)
+  }
+  return errs
+}

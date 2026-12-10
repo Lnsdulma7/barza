@@ -1,11 +1,16 @@
-// npm run check:content — valide tous les packs de content/packs/ (bloquant en CI).
+// npm run check:content — valide tous les packs de content/packs/ et content/fetes/ (bloquant en CI).
 import { readdirSync, readFileSync, existsSync } from 'node:fs'
 import { join } from 'node:path'
 import { checkPacks } from './content-check.ts'
 
 const dir = 'content/packs'
-const files = readdirSync(dir).filter((f) => f.endsWith('.json'))
-const packs = files.map((f) => JSON.parse(readFileSync(join(dir, f), 'utf8')))
+// Packs des fêtes (v0.13) : même format, validés avec les autres (IDs uniques sur l'ensemble).
+const FETES = 'content/fetes'
+const files = [
+  ...readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => join(dir, f)),
+  ...readdirSync(FETES).filter((f) => /^fete\..+\.json$/.test(f)).map((f) => join(FETES, f)),
+]
+const packs = files.map((f) => JSON.parse(readFileSync(f, 'utf8')))
 const previous: string[] = existsSync('content/published-ids.json')
   ? JSON.parse(readFileSync('content/published-ids.json', 'utf8'))
   : []
@@ -39,6 +44,16 @@ if (voyageErrs.length) {
   process.exit(1)
 }
 console.log(`✓ voyage valide : ${voyage.stages.length} étapes, ${voyage.allies.length} alliés.`)
+
+// Fêtes (v0.13) : calendrier cohérent avec les packs des fêtes.
+import { validateCalendrier, type CalendrierFile } from '../src/engine/fetes.ts'
+const calendrier: CalendrierFile = JSON.parse(readFileSync(join(FETES, 'calendrier.json'), 'utf8'))
+const calErrs = validateCalendrier(calendrier, new Set(packs.map((p) => p.pack.id)))
+if (calErrs.length) {
+  for (const e of calErrs) console.error(`✗ [fêtes] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ calendrier des fêtes valide : ${calendrier.fetes.length} fête(s).`)
 
 // Glossaire (v0.13) : chaque [[terme]] d'une leçon ou d'une fiche de temps existe.
 import { checkGlossary, GLOSSARY } from '../src/engine/glossary.ts'

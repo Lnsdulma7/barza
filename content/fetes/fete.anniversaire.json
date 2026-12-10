@@ -1,0 +1,518 @@
+{
+  "$schema": "../schema/pack-1.schema.json",
+  "formatVersion": 1,
+  "pack": {
+    "id": "fete.anniversaire",
+    "version": "1.0.0",
+    "title": "Fête : ton anniversaire",
+    "level": "B1",
+    "tags": [
+      "theme:fete-anniversaire"
+    ],
+    "reviewedAt": "2026-12-10",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-10",
+        "note": "Création du pack de la fête. Relecture indépendante (agent relecteur, 2026-12-10) : corrections consignées dans le fil du projet (naturel des exemples, minuscule de « revelion », « casa de cultură », notes MD sur les calques du russe, dates de l’urat et du colindat en Moldavie, Métropoles de Moldavie et de Bessarabie)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.fete.anniversaire",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "fr": "Un anniversaire à la moldave",
+      "title": "Un anniversaire à la moldave",
+      "body": "En Moldavie, on fête son anniversaire en invitant famille et amis à table, et c’est souvent celui qui fête qui régale. Les invités arrivent avec des fleurs (en nombre impair : un nombre pair est réservé aux enterrements) et un cadeau.\n\nOn porte des toasts un par un, chacun avec ses vœux : santé, bonheur, longue vie. Et quand on chante, c’est « **Mulți ani trăiască** », la chanson d’anniversaire.",
+      "vocab": [
+        "voc.fete-anniversaire.zi-de-nastere",
+        "voc.fete-anniversaire.aniversare",
+        "voc.fete-anniversaire.implini",
+        "voc.fete-anniversaire.tort",
+        "voc.fete-anniversaire.sufla",
+        "voc.fete-anniversaire.dorinta",
+        "voc.fete-anniversaire.felicita",
+        "voc.fete-anniversaire.felicitare",
+        "voc.fete-anniversaire.invitat",
+        "voc.fete-anniversaire.invita",
+        "voc.fete-anniversaire.buchet",
+        "voc.fete-anniversaire.impar",
+        "voc.fete-anniversaire.toast",
+        "exp.fete-anniversaire.a-si-face-ziua",
+        "exp.fete-anniversaire.la-multi-ani",
+        "exp.fete-anniversaire.sa-ne-traiesti",
+        "exp.fete-anniversaire.cati-ani-implinesti",
+        "exp.fete-anniversaire.multi-ani-traiasca",
+        "exp.fete-anniversaire.sa-fii-sanatos"
+      ],
+      "md": {
+        "note": "Le nombre impair de fleurs pour une fête est une règle très suivie en Moldavie : un bouquet pair se porte aux défunts."
+      },
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anniversaire.zi-de-nastere",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "ro": "zi de naștere",
+      "fr": "anniversaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "ziua de naștere",
+        "pl": "zile de naștere",
+        "plDef": "zilele de naștere"
+      },
+      "examples": [
+        {
+          "ro": "Când e ziua ta de naștere?",
+          "fr": "C’est quand, ton anniversaire ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anniversaire.aniversare",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "ro": "aniversare",
+      "fr": "anniversaire (d’un événement)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "aniversarea",
+        "pl": "aniversări",
+        "plDef": "aniversările"
+      },
+      "examples": [
+        {
+          "ro": "Părinții mei își sărbătoresc aniversarea de nuntă.",
+          "fr": "Mes parents fêtent leur anniversaire de mariage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anniversaire.implini",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anniversaire",
+        "gram:verbe",
+        "gram:sous-groupe-esc"
+      ],
+      "ro": "a împlini",
+      "fr": "avoir (tel âge), fêter ses … ans",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "împlinesc",
+        "prez3sg": "împlinește",
+        "participiu": "împlinit"
+      },
+      "examples": [
+        {
+          "ro": "Fratele meu împlinește treizeci de ani.",
+          "fr": "Mon frère fête ses trente ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anniversaire.tort",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "ro": "tort",
+      "fr": "gâteau (d’anniversaire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "tortul",
+        "pl": "torturi",
+        "plDef": "torturile"
+      },
+      "examples": [
+        {
+          "ro": "Mama a făcut un tort cu frișcă și căpșuni.",
+          "fr": "Maman a fait un gâteau à la chantilly et aux fraises."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anniversaire.sufla",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anniversaire",
+        "gram:verbe"
+      ],
+      "ro": "a sufla",
+      "fr": "souffler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "suflu",
+        "prez3sg": "suflă",
+        "participiu": "suflat"
+      },
+      "examples": [
+        {
+          "ro": "Suflă în lumânări și pune-ți o dorință!",
+          "fr": "Souffle les bougies et fais un vœu !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anniversaire.dorinta",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "ro": "dorință",
+      "fr": "vœu, souhait",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "dorința",
+        "pl": "dorințe",
+        "plDef": "dorințele"
+      },
+      "examples": [
+        {
+          "ro": "Nu-ți spun dorința, altfel nu se împlinește.",
+          "fr": "Je ne te dis pas mon vœu, sinon il ne se réalise pas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anniversaire.felicita",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anniversaire",
+        "gram:verbe"
+      ],
+      "ro": "a felicita",
+      "fr": "féliciter, souhaiter (un anniversaire)",
+      "md": {
+        "note": "Le calque du russe « Te felicit cu ziua de naștere! » est très courant à l’oral en Moldavie ; à comprendre, mais on écrira « de ziua ta »."
+      },
+      "review": {
+        "status": "natif-requis"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "felicit",
+        "prez3sg": "felicită",
+        "participiu": "felicitat"
+      },
+      "examples": [
+        {
+          "ro": "Toți colegii m-au felicitat de ziua mea.",
+          "fr": "Tous les collègues m’ont souhaité mon anniversaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anniversaire.felicitare",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "ro": "felicitare",
+      "fr": "carte de vœux ; félicitations",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "felicitarea",
+        "pl": "felicitări",
+        "plDef": "felicitările"
+      },
+      "examples": [
+        {
+          "ro": "Am primit o felicitare frumoasă de la nepoți.",
+          "fr": "J’ai reçu une jolie carte de mes neveux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anniversaire.invitat",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "ro": "invitat",
+      "fr": "invité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "invitatul",
+        "pl": "invitați",
+        "plDef": "invitații"
+      },
+      "examples": [
+        {
+          "ro": "Am avut douăzeci de invitați la masă.",
+          "fr": "On avait vingt invités à table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anniversaire.invita",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anniversaire",
+        "gram:verbe"
+      ],
+      "ro": "a invita",
+      "fr": "inviter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "invit",
+        "prez3sg": "invită",
+        "participiu": "invitat"
+      },
+      "examples": [
+        {
+          "ro": "Te invit la mine sâmbătă, îmi fac ziua.",
+          "fr": "Je t’invite chez moi samedi, je fête mon anniversaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anniversaire.buchet",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "ro": "buchet",
+      "fr": "bouquet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "buchetul",
+        "pl": "buchete",
+        "plDef": "buchetele"
+      },
+      "examples": [
+        {
+          "ro": "I-am dus un buchet de trandafiri.",
+          "fr": "Je lui ai apporté un bouquet de roses."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anniversaire.impar",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "ro": "impar",
+      "fr": "impair",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "impară",
+        "mPl": "impari",
+        "fPl": "impare"
+      },
+      "examples": [
+        {
+          "ro": "Florile se dau în număr impar.",
+          "fr": "On offre les fleurs en nombre impair."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fete-anniversaire.toast",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "ro": "toast",
+      "fr": "toast (discours en levant son verre)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "toastul",
+        "pl": "toasturi",
+        "plDef": "toasturile"
+      },
+      "examples": [
+        {
+          "ro": "Nănașul a ținut un toast foarte frumos.",
+          "fr": "Le parrain (nănaș) a porté un très beau toast."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-anniversaire.a-si-face-ziua",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "ro": "a-și face ziua",
+      "fr": "fêter son anniversaire",
+      "review": {
+        "status": "ok"
+      },
+      "register": "familier",
+      "examples": [
+        {
+          "ro": "Unde îți faci ziua anul acesta?",
+          "fr": "Où est-ce que tu fêtes ton anniversaire cette année ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-anniversaire.la-multi-ani",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "ro": "La mulți ani!",
+      "fr": "Joyeux anniversaire ! (litt. : à de nombreuses années)",
+      "review": {
+        "status": "ok"
+      },
+      "literal": "à de nombreuses années",
+      "examples": [
+        {
+          "ro": "La mulți ani, Léo, și multă sănătate!",
+          "fr": "Joyeux anniversaire, Léo, et beaucoup de santé !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-anniversaire.sa-ne-traiesti",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "ro": "Să ne trăiești!",
+      "fr": "Longue vie à toi !",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "La mulți ani și să ne trăiești!",
+          "fr": "Joyeux anniversaire et longue vie à toi !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-anniversaire.cati-ani-implinesti",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "ro": "Câți ani împlinești?",
+      "fr": "Tu as quel âge aujourd’hui ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "— Câți ani împlinești? — Asta nu se întreabă!",
+          "fr": "— Tu fêtes quel âge ? — Ça ne se demande pas !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-anniversaire.multi-ani-traiasca",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "ro": "Mulți ani trăiască!",
+      "fr": "Qu’il ou elle vive longtemps ! (chanson d’anniversaire)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Toată masa a cântat „Mulți ani trăiască!”",
+          "fr": "Toute la table a chanté « Mulți ani trăiască ! »"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fete-anniversaire.sa-fii-sanatos",
+      "level": "B1",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "ro": "Să fii sănătos și fericit!",
+      "fr": "Sois en bonne santé et heureux !",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Îți doresc să fii sănătos și fericit!",
+          "fr": "Je te souhaite d’être en bonne santé et heureux !"
+        }
+      ]
+    }
+  ]
+}

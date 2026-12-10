@@ -16,17 +16,52 @@ export function canSpeak(): boolean {
 }
 
 /** Lit un texte roumain avec la voix et le débit choisis dans les réglages. */
-export async function speakRo(text: string, opts: { slower?: boolean; pitch?: number; rate?: number } = {}) {
+let ticket = 0
+
+/** Coupe net la lecture en cours (ou sur le point de partir). Appelé par « Continuer » (2026-12-10). */
+export function stopSpeech() {
+  ticket += 1
+  if (canSpeak()) window.speechSynthesis.cancel()
+}
+
+/** Voix d'homme ou de femme pour les alliés : voix dédiée si l'appareil en a une, sinon hauteur. */
+export type VoiceGender = 'm' | 'f'
+const MALE_HINT = /\b(male|man|bărbat|barbat|masculin)\b|#male/i
+const FEMALE_HINT = /\b(female|woman|femeie|feminin)\b|#female/i
+
+/** Voix roumaine la plus proche du genre voulu ; `undefined` si rien ne le distingue. */
+export function voiceForGender<V extends Pick<SpeechSynthesisVoice, 'name' | 'voiceURI' | 'lang'>>(list: V[], gender: VoiceGender): V | undefined {
+  const ro = list.filter((v) => v.lang.replace('_', '-').toLowerCase().startsWith('ro'))
+  const hint = gender === 'm' ? MALE_HINT : FEMALE_HINT
+  return ro.find((v) => hint.test(`${v.name} ${v.voiceURI}`))
+}
+
+/**
+ * Hauteur effective pour un allié. La voix roumaine de Google sur Android est féminine : sans voix
+ * d'homme sur l'appareil, la hauteur du fichier (nettement plus grave pour les hommes) fait le travail.
+ * Avec une vraie voix d'homme, on la garde naturelle.
+ */
+export function allyPitch(pitch: number, gender: VoiceGender | undefined, hasGenderVoice: boolean): number {
+  if (gender === 'm' && hasGenderVoice) return 1
+  return pitch
+}
+
+export async function speakRo(text: string, opts: { slower?: boolean; pitch?: number; rate?: number; gender?: VoiceGender } = {}) {
   if (!canSpeak()) return
+  const mine = ++ticket
   const s = { ...DEFAULT_SETTINGS, ...(await db.settings.get('me')) }
   const u = new SpeechSynthesisUtterance(text)
   u.lang = 'ro-RO'
   u.rate = (opts.slower ? Math.max(0.5, s.speechRate - 0.25) : s.speechRate) * (opts.rate ?? 1)
   // Voix des alliés (v0.12) : même voix système, hauteur et débit propres à chacun.
-  if (opts.pitch) u.pitch = opts.pitch
-  const voice = voices.find((v) => v.voiceURI === s.voiceURI) ?? voices.find((v) => v.lang.replace('_', '-').startsWith('ro'))
+  const gendered = opts.gender ? voiceForGender(voices, opts.gender) : undefined
+  const pitch = opts.gender ? allyPitch(opts.pitch ?? 1, opts.gender, !!gendered) : opts.pitch
+  if (pitch) u.pitch = pitch
+  const voice = gendered ?? voices.find((v) => v.voiceURI === s.voiceURI) ?? voices.find((v) => v.lang.replace('_', '-').startsWith('ro'))
   if (voice) u.voice = voice
   await afterSfx()
+  // « Continuer » touché pendant l'attente : on ne parle plus.
+  if (mine !== ticket) return
   window.speechSynthesis.cancel()
   window.speechSynthesis.speak(u)
 }
