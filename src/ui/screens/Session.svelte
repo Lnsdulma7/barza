@@ -13,7 +13,7 @@
   import Cigogne from '../Cigogne.svelte'
   import { go } from '../router.svelte'
   import { canSpeak, speakRo } from '../speech'
-  import { answerFeedback } from '../sfx'
+  import { answerFeedback, feedback } from '../sfx'
   import Combo from '../xp/Combo.svelte'
   import XpFin from '../xp/XpFin.svelte'
 
@@ -52,6 +52,14 @@
   })
   let item = $derived(card ? items.get(card.itemId) : undefined)
   let finished = $derived(!loading && !card)
+  // Son de victoire en fin de session (v0.12.1), une seule fois.
+  let cheered = false
+  $effect(() => {
+    if (finished && session.total > 0 && !cheered) {
+      cheered = true
+      feedback('fin')
+    }
+  })
   let done = $derived(session.seen.length)
   let scheduler = $derived(makeScheduler(retention))
   let intervals = $derived.by(() => {
@@ -80,9 +88,22 @@
     return Object.entries(it.forms).map(([k, v]) => `${FORM_LABELS[k] ?? k} : ${v}`).join(' · ')
   }
 
+  // Toucher la carte la retourne (v0.12.1) : demi-tour du recto, puis le verso arrive.
+  // Sans animation si « Réduire les animations » est actif (réglage ou système).
+  let turning = $state(false)
+  const reduceMotion = () =>
+    document.documentElement.classList.contains('reduce-motion') || !!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
   function flip() {
-    if (!card || flipped) return
-    flipped = true
+    if (!card || flipped || turning) return
+    if (reduceMotion()) {
+      flipped = true
+      return
+    }
+    turning = true
+    setTimeout(() => {
+      flipped = true
+      turning = false
+    }, 160)
   }
 
   async function grade(g: Grade) {
@@ -192,14 +213,18 @@
       <span class="combo"><Combo {since} /></span>
     </div>
 
-    <div class="face" class:front={!flipped}>
+    <!-- svelte-ignore a11y_no_noninteractive_tabindex -->
+    <div class="face" class:front={!flipped} class:turning class:revealed={flipped}
+      role={flipped ? undefined : 'button'} tabindex={flipped ? undefined : 0}
+      aria-label={flipped ? undefined : 'Retourner la carte'} onclick={flip}
+      onkeydown={(e) => { if (!flipped && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); e.stopPropagation(); flip() } }}>
       <div class="frise-top" aria-hidden="true"></div>
       {#if !flipped}
         <div class="spacer"></div>
         {#if card.direction === 'ro-fr'}
           <span lang="ro" class="word">{item.ro}</span>
           {#if canSpeak()}
-            <button class="listen" aria-label="Écouter" onclick={() => speakRo(item.ro)}>
+            <button class="listen" aria-label="Écouter" onclick={(e) => { e.stopPropagation(); speakRo(item.ro) }}>
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
             </button>
           {/if}
@@ -208,7 +233,7 @@
         {/if}
         <div class="spacer"></div>
         <span class="muted small13">
-          {card.direction === 'ro-fr' ? 'Traduis mentalement, puis retourne la carte.' : 'Dis-le en roumain, puis retourne la carte.'}
+          {card.direction === 'ro-fr' ? 'Traduis mentalement, puis touche la carte pour la retourner.' : 'Dis-le en roumain, puis touche la carte pour la retourner.'}
         </span>
       {:else}
         <span lang="ro" class="word back">{item.ro}</span>
@@ -294,7 +319,12 @@
   .combo { margin-left: auto; }
 
   .face { flex: 1; position: relative; overflow: hidden; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 24px 20px; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; margin-top: 6px; }
-  .face.front { cursor: pointer; }
+  .face.front { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .face.front:active { transform: scale(.99); }
+  .face.turning { animation: flip-out .16s ease-in forwards; }
+  .face.revealed { animation: flip-in .2s ease-out; }
+  @keyframes flip-out { to { transform: perspective(900px) rotateY(90deg); } }
+  @keyframes flip-in { from { transform: perspective(900px) rotateY(-90deg); } to { transform: perspective(900px) rotateY(0); } }
   .frise-top { position: absolute; inset: 0 0 auto 0; height: 6px; opacity: .6;
     background: linear-gradient(45deg, var(--accent) 25%, transparent 25%), linear-gradient(-45deg, var(--accent) 25%, transparent 25%);
     background-size: 8px 8px; }

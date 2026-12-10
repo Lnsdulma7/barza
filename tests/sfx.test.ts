@@ -1,6 +1,6 @@
 import 'fake-indexeddb/auto'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import { BASE_DECAY, MOTIFS, VIBRATIONS, masterGain, motifDuration, type SfxEvent, type Timbre } from '../src/engine/sfx-motifs'
+import { BASE_DECAY, CRIS, clacks, MOTIFS, VIBRATIONS, masterGain, motifDuration, type SfxEvent, type Timbre } from '../src/engine/sfx-motifs'
 
 const EVENTS = Object.keys(MOTIFS) as SfxEvent[]
 const TIMBRES = Object.keys(BASE_DECAY) as Timbre[]
@@ -9,7 +9,7 @@ const total = (p: number | number[]) => (Array.isArray(p) ? p.reduce((a, b) => a
 
 describe('motifs sonores', () => {
   it('couvre les 10 événements, notes triées et vélocités raisonnables', () => {
-    expect(EVENTS.sort()).toEqual(['coffre', 'combo', 'echec', 'etape', 'faux', 'gel', 'juste', 'objectif', 'presque', 'victoire'])
+    expect(EVENTS.sort()).toEqual(['coffre', 'combo', 'echec', 'etape', 'faux', 'fin', 'gel', 'juste', 'objectif', 'presque', 'victoire'])
     for (const ev of EVENTS) {
       const notes = MOTIFS[ev].notes
       expect(notes.length).toBeGreaterThan(0)
@@ -31,10 +31,13 @@ describe('motifs sonores', () => {
     }
   })
 
-  it("l'erreur est grave, douce et jamais plus forte qu'une bonne réponse", () => {
+  it("l'erreur reste grave et descendante, mais s'entend au moins autant qu'une bonne réponse (v0.12.1)", () => {
     const faux = MOTIFS.faux.notes
-    expect(Math.max(...faux.map((n) => n[0]))).toBeLessThan(60)
-    expect(Math.max(...faux.map((n) => n[2]))).toBeLessThan(Math.max(...MOTIFS.juste.notes.map((n) => n[2])))
+    expect(Math.max(...faux.map((n) => n[0]))).toBeLessThan(64)
+    expect(faux.at(-1)![0]).toBeLessThan(faux[0][0])
+    const energy = (ev: SfxEvent) => MOTIFS[ev].notes.reduce((a, n) => a + n[2] * (1 + (MOTIFS[ev].octave ?? 0)), 0)
+    expect(energy('faux')).toBeGreaterThan(energy('juste') * 1.5)
+    expect(Math.max(...MOTIFS.juste.notes.map((n) => n[2]))).toBeLessThanOrEqual(0.6)
     // Boss raté : finit sur la tonique, pas sur une note qui reste en suspens.
     const last = MOTIFS.echec.notes.at(-1)!
     expect(last[0] % 12).toBe(0)
@@ -42,8 +45,23 @@ describe('motifs sonores', () => {
 
   it('vibrations : rien sur une bonne réponse, des motifs courts ailleurs', () => {
     expect(VIBRATIONS.juste).toBe(0)
-    expect(total(VIBRATIONS.faux)).toBeLessThanOrEqual(50)
+    expect(total(VIBRATIONS.faux)).toBeGreaterThanOrEqual(200)
+    expect(total(VIBRATIONS.faux)).toBeLessThanOrEqual(300)
     for (const ev of EVENTS) expect(total(VIBRATIONS[ev])).toBeLessThanOrEqual(300)
+  })
+
+  it('cris de Barza : 5 rafales de claquements, courtes et croissantes dans le temps', () => {
+    expect(CRIS).toHaveLength(5)
+    for (const cri of CRIS) {
+      const c = clacks(cri)
+      expect(c.length).toBeGreaterThan(2)
+      expect(c.at(-1)![0]).toBeLessThan(1.5)
+      for (const [, f, v] of c) {
+        expect(f).toBeGreaterThan(500)
+        expect(v).toBeGreaterThan(0)
+        expect(v).toBeLessThanOrEqual(1)
+      }
+    }
   })
 
   it('volume maître plafonné et borné', () => {
@@ -87,7 +105,7 @@ describe('feedback selon les réglages', () => {
     const { feedback } = await withSettings(true, true)
     await feedback('faux')
     expect(created.length).toBe(1)
-    expect(vibrate).toHaveBeenCalledWith(40)
+    expect(vibrate).toHaveBeenCalledWith([70, 50, 110])
     vibrate.mockReset()
     await feedback('juste')
     expect(vibrate).not.toHaveBeenCalled()
