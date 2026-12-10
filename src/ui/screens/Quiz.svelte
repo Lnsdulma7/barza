@@ -9,12 +9,13 @@
   } from '../../engine/quiz'
   import { practice } from '../practice.svelte'
   import { loadReviewContext } from '../../db/review-data'
-  import { addItemToReviews, loadQuizConfig, recordQuizAnswer } from '../../db/quiz-data'
+  import { loadQuizConfig, recordQuizAnswer } from '../../db/quiz-data'
+  import { verdictTitle, type Title } from '../../engine/praise'
   import Cigogne from '../Cigogne.svelte'
   import Combo from '../xp/Combo.svelte'
   import XpFin from '../xp/XpFin.svelte'
   import { go } from '../router.svelte'
-  import { canSpeak, speakRo } from '../speech'
+  import { canSpeak, speakRo, stopSpeech } from '../speech'
   import { answerFeedback, feedback } from '../sfx'
 
   const LETTERS = ['ă', 'â', 'î', 'ș', 'ț']
@@ -31,7 +32,10 @@
   // Correction
   let verdict = $state<Verdict | undefined>(undefined)
   let given = $state('')
-  let added = $state(false)
+  let title = $state<Title | undefined>(undefined)
+  let gaveUp = $state(false)
+  /** L'erreur est partie d'office dans les révisions (2026-12-10). */
+  let queued = $state(false)
   let input = $state<HTMLInputElement | undefined>(undefined)
 
   let since = $state(new Date())
@@ -78,7 +82,7 @@
   let ready = $derived.by(() => {
     if (!q) return false
     if (q.choices) return picked !== undefined
-    if (q.tiles) return placed.length === q.tiles.length
+    if (q.tiles) return placed.length === q.tiles.length - (q.extra ?? 0)
     return typed.trim().length > 0
   })
 
@@ -88,28 +92,28 @@
     placed = []
     verdict = undefined
     given = ''
-    added = false
+    title = undefined
+    gaveUp = false
+    queued = false
   }
 
-  async function validate() {
-    if (!q || !ready || verdict) return
+  async function validate(giveUp = false) {
+    if (!q || (!ready && !giveUp) || verdict) return
     const answer = q.choices ? picked! : q.tiles ? placed.map((i) => q!.tiles![i]).join(' ') : typed
-    given = q.choices ? q.choices[picked!] : String(answer)
-    verdict = grade(q, answer)
+    given = giveUp ? '' : q.choices ? q.choices[picked!] : String(answer)
+    gaveUp = giveUp
+    verdict = giveUp ? 'faux' : grade(q, answer)
+    title = verdictTitle(verdict, verdict === 'juste' ? quiz.combo + 1 : 0, { gaveUp })
     answerFeedback(verdict)
-    await recordQuizAnswer($state.snapshot(q) as Question, verdict, given)
+    queued = await recordQuizAnswer($state.snapshot(q) as Question, verdict, given)
   }
 
   async function next() {
     if (!q || !verdict) return
+    stopSpeech()
     quiz = answerQuiz(quiz, verdict, isRetry(q))
     resetAnswer()
     // Pas de focus automatique (v0.12.1) : le clavier s'ouvre seulement quand on touche la case.
-  }
-
-  async function addToReviews() {
-    if (!q || added) return
-    added = await addItemToReviews(q.itemId)
   }
 
   function insertLetter(l: string) {
@@ -147,7 +151,6 @@
   let missedWords = $derived(quiz.missed.map((id) => items.get(id)?.ro ?? id))
   let rate = $derived(quiz.total ? quiz.firstTry / quiz.total : 0)
   const plural = (n: number, w: string) => `${n} ${w}${n > 1 ? 's' : ''}`
-  const VERDICTS: Record<Verdict, string> = { juste: 'Juste !', presque: 'Presque juste', faux: 'Pas tout à fait' }
 </script>
 
 <svelte:window onkeydown={onKey} />
@@ -199,7 +202,7 @@
       <div class="card errors">
         <span class="bold">{plural(missedWords.length, 'erreur')} à revoir</span>
         <span lang="ro" class="muted small12">{missedWords.join(' · ')}</span>
-        <span class="muted small12">Les mots déjà appris reviennent dans tes révisions d'aujourd'hui.</span>
+        <span class="muted small12">Ils sont partis d'office dans tes révisions : les mots déjà appris reviennent aujourd'hui, les nouveaux passent en tête des prochains.</span>
       </div>
     {/if}
 
@@ -257,6 +260,9 @@
             <span class="muted small14">Touche les mots dans l'ordre.</span>
           {/each}
         </div>
+        {#if q.extra}
+          <span class="muted small12 extra-hint">Attention : {q.extra} mot{q.extra > 1 ? 's' : ''} en trop, à laisser de côté.</span>
+        {/if}
         <div class="tiles">
           {#each q.tiles as t, i}
             <button class="tile" lang="ro" disabled={placed.includes(i)} onclick={() => (placed = [...placed, i])}>{t}</button>
@@ -274,9 +280,9 @@
 
     {#if verdict}
       <!-- S2 · Correction -->
-      <div class="feedback {verdict}" role="status">
-        <span class="v-title">{VERDICTS[verdict]}</span>
-        {#if verdict !== 'juste'}
+      <div class="feedback {title?.tone ?? verdict}" role="status">
+        <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
+        {#if verdict !== 'juste' && !gaveUp}
           <div class="pair"><span class="muted small12">Ta réponse</span><span lang={q.kind === 'qcm-ro-fr' ? undefined : 'ro'} class="strike">{given}</span></div>
         {/if}
         <div class="pair expected">
@@ -292,10 +298,8 @@
         {#if item && (q.kind === 'trous' || q.kind === 'ordre' || verdict !== 'juste')}
           <p class="small14 muted"><b lang="ro">{item.ro}</b> : {item.fr}</p>
         {/if}
-        {#if verdict !== 'juste'}
-          <button class="btn secondary block" disabled={added} onclick={addToReviews}>
-            {added ? 'Ajouté aux révisions' : 'Ajouter aux révisions'}
-          </button>
+        {#if verdict === 'faux' && queued}
+          <p class="small12 queued">Ajouté d'office à tes révisions.</p>
         {/if}
         <button class="btn block big-btn" onclick={next}>Continuer</button>
         {#if verdict !== 'juste' && !isRetry(q)}
@@ -311,7 +315,12 @@
             {/each}
           </div>
         {/if}
-        <button class="btn block big-btn" disabled={!ready} onclick={validate}>Valider</button>
+        <div class="actions">
+          <button class="btn big-btn block" disabled={!ready} onclick={() => validate()}>Valider</button>
+          {#if isText || q.tiles}
+            <button class="dunno" onclick={() => validate(true)}>Je ne sais pas</button>
+          {/if}
+        </div>
       </div>
     {/if}
   </section>
@@ -384,6 +393,15 @@
   .v-title { font-family: var(--font-title); font-size: 22px; font-weight: 700; color: var(--juste); }
   .feedback.presque .v-title { color: var(--ocre); }
   .feedback.faux .v-title { color: var(--accent); }
+  .feedback.abandon { border-top-color: var(--text-2); }
+  .feedback.abandon .v-title { color: var(--text); }
+  /* « Excellent » : réservé aux séries, en violet (2026-12-10). */
+  .feedback.excellent { border-top-color: var(--excellent); border-color: color-mix(in srgb, var(--excellent) 55%, var(--line)); }
+  .feedback.excellent .v-title { color: var(--excellent); }
+  .queued { margin: 0; color: var(--text-2); }
+  .actions { display: flex; flex-direction: column; gap: 2px; }
+  .dunno { align-self: center; background: none; border: 0; min-height: 44px; padding: 0 16px; font-size: 14px; font-weight: 600; color: var(--text-2); cursor: pointer; }
+  .extra-hint { color: var(--ocre); }
   .feedback p { margin: 0; }
   .pair { display: flex; flex-direction: column; gap: 2px; }
   .pair.expected { flex-direction: row; align-items: center; gap: 12px; background: var(--surface-2); border-radius: 10px; padding: 10px 12px; }
