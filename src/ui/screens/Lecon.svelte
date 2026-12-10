@@ -1,9 +1,12 @@
 <script lang="ts">
-  // G2 · Leçon (maquette validée le 2026-12-09) : règle courte, tableau, exemples avec audio
-  // et mots touchables, piège à éviter, puis « S'exercer ».
+  // G2 · Leçon (maquette validée le 2026-12-09, version pédagogique v0.13) : à voir avant, l'idée,
+  // une scène de la vraie vie, la règle pas à pas avec petits tests, à retenir, exemples avec audio
+  // et mots touchables, piège à éviter, puis « S'exercer ». Les mots de grammaire soulignés
+  // ouvrent leur explication (glossaire).
   import { liveQuery } from 'dexie'
   import { loadGrammarContext } from '../../db/grammar-data'
   import { addItemToReviews } from '../../db/quiz-data'
+  import { GLOSSARY, type GlossaryTerm } from '../../engine/glossary'
   import { themeOfLesson, themeTitle } from '../../engine/grammar'
   import { renderMarkdown } from '../../engine/markdown'
   import type { CardItem } from '../../engine/packs'
@@ -41,6 +44,20 @@
     word = { text: t.replace(/[.,!?;:«»"“”]/g, ''), item: lexicon.get(normalize(t)) }
   }
 
+  let term = $state<GlossaryTerm | null>(null)
+  let revealed = $state<Record<number, boolean>>({})
+  $effect(() => {
+    void lessonId
+    revealed = {}
+  })
+
+  /** Un mot de grammaire touché (bouton .term rendu par le Markdown) ouvre son explication. */
+  function onTermClick(e: MouseEvent) {
+    const el = (e.target as HTMLElement).closest<HTMLElement>('.term')
+    if (!el?.dataset.term) return
+    term = GLOSSARY[el.dataset.term] ?? null
+  }
+
   async function add() {
     if (word?.item) added = await addItemToReviews(word.item.id)
   }
@@ -54,10 +71,17 @@
   {/if}
 {/snippet}
 
+{#snippet roLine(text: string)}
+  <span lang="ro" class="ro">
+    {#each text.split(' ') as t, i}{#if i}{' '}{/if}<button class="w" onclick={() => tap(t)}>{t}</button>{/each}
+  </span>
+{/snippet}
+
 {#if $ctx && !lesson}
   <p class="muted">Cette leçon n’existe plus. <a href="#/apprendre">Retour</a></p>
 {:else if lesson}
-  <section>
+  <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
+  <section onclick={onTermClick}>
     <div class="head">
       <a href="#/apprendre/grammaire/theme/{themeOfLesson(lesson.id)}" aria-label="Retour" class="icon">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
@@ -72,16 +96,66 @@
     </div>
     <div class="frise" aria-hidden="true"></div>
 
-    <div class="md">{@html renderMarkdown(lesson.body)}</div>
+    {#if lesson.before?.length}
+      <p class="before">
+        <span class="muted">À voir avant :</span>
+        {#each lesson.before as id, i}{#if i}<span class="muted">{' · '}</span>{/if}<a href="#/apprendre/grammaire/lecon/{encodeURIComponent(id)}">{$ctx?.idx.lessonById.get(id)?.title ?? id}</a>{/each}
+      </p>
+    {/if}
+
+    {#if lesson.idea}
+      <div class="idea">
+        <span class="label">L’idée</span>
+        <div class="md">{@html renderMarkdown(lesson.idea)}</div>
+      </div>
+    {/if}
+
+    {#if lesson.scene}
+      <span class="label">Dans la vraie vie · {lesson.scene.where}</span>
+      <div class="scene">
+        {#each lesson.scene.lines as l}
+          <div class="line">
+            {#if l.who}<span class="who">{l.who}</span>{/if}
+            <div class="ex bare">
+              <span class="grow">{@render roLine(l.ro)}<span class="muted fr">{l.fr}</span></span>
+              {@render listen(l.ro)}
+            </div>
+          </div>
+        {/each}
+        <div class="md small why">{@html renderMarkdown(lesson.scene.note)}</div>
+      </div>
+    {/if}
+
+    {#if lesson.steps?.length}
+      <span class="label">Pas à pas</span>
+      {#each lesson.steps as st, i}
+        <div class="step">
+          <h2><span class="num">{i + 1}</span>{st.title}</h2>
+          <div class="md">{@html renderMarkdown(st.body)}</div>
+          {#if st.check}
+            <div class="check">
+              <div class="md small"><strong class="q">Petit test :</strong> {@html renderMarkdown(st.check.q)}</div>
+              {#if revealed[i]}
+                <div class="md small answer">{@html renderMarkdown(st.check.a)}</div>
+              {:else}
+                <button class="btn secondary reveal" onclick={() => (revealed[i] = true)}>Voir la réponse</button>
+              {/if}
+            </div>
+          {/if}
+        </div>
+      {/each}
+      <span class="label">À retenir</span>
+      <div class="md recap">{@html renderMarkdown(lesson.body)}</div>
+    {:else}
+      <div class="md">{@html renderMarkdown(lesson.body)}</div>
+    {/if}
 
     {#if lesson.examples?.length}
       <span class="label">Exemples · touche un mot</span>
       {#each lesson.examples as ex}
         <div class="ex">
           <span class="grow">
-            <span lang="ro" class="ro">
-              {#each ex.ro.split(' ') as t, i}{#if i}{' '}{/if}<button class="w" onclick={() => tap(t)}>{t}</button>{/each}
-            </span>
+            {@render roLine(ex.ro)}
             <span class="muted fr">{ex.fr}</span>
           </span>
           {@render listen(ex.ro)}
@@ -131,6 +205,25 @@
       <button class="btn block" onclick={() => (word = null)}>Fermer</button>
     </div>
   {/if}
+
+  {#if term}
+    <div class="scrim" role="presentation" onclick={() => (term = null)}></div>
+    <div class="sheet" role="dialog" aria-modal="true" aria-label={term.titre}>
+      <div class="handle" aria-hidden="true"></div>
+      <span class="label">Mot de grammaire</span>
+      <span class="wt">{term.titre}</span>
+      <p class="court">{term.court}</p>
+      <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
+      <div class="md small" onclick={onTermClick}>{@html renderMarkdown(term.explication)}</div>
+      {#if term.exemple}
+        <div class="ex">
+          <span class="grow"><span lang="ro" class="ro">{term.exemple.ro}</span><span class="muted fr">{term.exemple.fr}</span></span>
+          {@render listen(term.exemple.ro)}
+        </div>
+      {/if}
+      <button class="btn block" onclick={() => (term = null)}>J’ai compris</button>
+    </div>
+  {/if}
 {/if}
 
 <style>
@@ -153,6 +246,30 @@
   .md :global(th), .md :global(td) { text-align: left; padding: 7px 8px; border-top: 1px solid var(--line); vertical-align: top; }
   .md :global(thead th) { border-top: 0; font-size: 12px; color: var(--text-2); font-weight: 600; }
   .md :global(tbody th) { font-size: 13px; color: var(--text-2); font-weight: 500; }
+  .md :global(.term) { background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; text-decoration: underline dotted var(--ocre); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  .md :global(strong .term) { color: var(--ocre); }
+
+  .before { margin: 0; font-size: 14px; line-height: 1.5; }
+  .before a { color: var(--ocre); }
+  .idea { display: flex; flex-direction: column; gap: 6px; padding: 12px 14px; border-left: 4px solid var(--ocre); background: var(--surface); border-radius: 10px; }
+  .idea .label { margin-top: 0; }
+  .idea .md { font-size: 16px; }
+  .scene { display: flex; flex-direction: column; gap: 8px; padding: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+  .line { display: flex; flex-direction: column; gap: 2px; }
+  .who { font-size: 12px; font-weight: 600; color: var(--ocre); }
+  .ex.bare { padding: 0; background: none; border: 0; }
+  .why { border-top: 1px dashed var(--line); padding-top: 8px; }
+  .step { display: flex; flex-direction: column; gap: 8px; padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+  .step h2 { margin: 0; display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 700; font-family: var(--font-title); }
+  .num { flex: none; width: 26px; height: 26px; border-radius: 999px; background: var(--ocre); color: #1c140c; display: grid; place-items: center; font-family: var(--font-body, inherit); font-size: 14px; }
+  .step .md :global(table) { background: var(--bg); }
+  .check { display: flex; flex-direction: column; gap: 8px; padding: 10px 12px; background: var(--surface-2); border-radius: 10px; }
+  .check .md :global(p) { display: inline; }
+  .q { color: var(--text) !important; }
+  .answer { color: var(--text); border-left: 3px solid var(--ocre); padding-left: 10px; }
+  .reveal { align-self: flex-start; min-height: 40px; padding: 0 14px; }
+  .recap { padding: 12px 14px; border: 1px dashed var(--ocre); border-radius: 12px; }
+  .court { margin: 0; font-weight: 600; line-height: 1.45; }
 
   .ex { display: flex; align-items: center; gap: 12px; padding: 10px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
   .ro { font-size: 16px; font-weight: 600; line-height: 1.5; }

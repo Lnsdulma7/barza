@@ -39,3 +39,13 @@ if (voyageErrs.length) {
   process.exit(1)
 }
 console.log(`✓ voyage valide : ${voyage.stages.length} étapes, ${voyage.allies.length} alliés.`)
+
+// Glossaire (v0.13) : chaque [[terme]] d'une leçon ou d'une fiche de temps existe.
+import { checkGlossary, GLOSSARY } from '../src/engine/glossary.ts'
+const fiches = JSON.parse(readFileSync('content/conjugaisons/fiches-temps.json', 'utf8'))
+const glossErrs = checkGlossary(packs.flatMap((p) => p.items), GLOSSARY, [JSON.stringify(fiches)])
+if (glossErrs.length) {
+  for (const e of glossErrs) console.error(`✗ [glossaire] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ glossaire valide : ${Object.keys(GLOSSARY).length} termes.`)

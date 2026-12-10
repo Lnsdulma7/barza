@@ -1465,10 +1465,10 @@
       "tags": [
         "gram:combinaison-clitiques"
       ],
-      "fr": "Deux pronoms ensemble : mi-l, ți-o, i-am dat-o",
-      "title": "Deux pronoms ensemble : mi-l, ți-o, i-am dat-o",
+      "fr": "Je te le donne : deux petits pronoms ensemble (ți-l, mi-o)",
+      "title": "Je te le donne : deux petits pronoms ensemble (ți-l, mi-o)",
       "teaser": "Mi-l dai? · Ți-o aduc mâine. · I-am dat-o.",
-      "body": "Quand il y a un pronom datif (à qui) et un pronom COD (quoi), le **datif vient en premier** et prend une forme courte avec trait d'union :\n\n| | + îl | + o | + îi | + le |\n|---|---|---|---|---|\n| à moi | **mi-l** | **mi-o** | **mi-i** | **mi le** |\n| à toi | **ți-l** | **ți-o** | **ți-i** | **ți le** |\n| à lui, elle | **i-l** | **i-o** | **i-i** | **i le** |\n| à nous | **ni-l** | **ni-o** | **ni-i** | **ni le** |\n| à vous | **vi-l** | **vi-o** | **vi-i** | **vi le** |\n| à eux | **li-l** | **li-o** | **li-i** | **li le** |\n\nAvec *le*, pas de trait d'union : *le* garde sa propre syllabe (*Ți le aduc.*).\n\nAu **passé composé** :\n- avec *l, i, le* : *mi **l**-a dat, ți **le**-am trimis, i **i**-am arătat* ;\n- avec *o*, qui passe après le participe : *mi-a dat-**o**, i-am trimis-**o***.",
+      "body": "- D'abord **à qui**, puis **quoi** : ***ți-l** dau* (je te le donne).\n- Un trait d'union entre les deux, sauf devant ***le*** : ***ți le** dau*.\n- Au passé composé, ***o*** part à la fin : *i-am dat-**o***.",
       "examples": [
         {
           "ro": "Mi-l dai și mie?",
@@ -1500,7 +1500,68 @@
       ],
       "review": {
         "status": "ok"
-      }
+      },
+      "idea": "Tu le fais déjà en français : *je **te le** donne*. Deux petits mots avant le verbe, l'un pour **à qui** (*te*), l'autre pour **quoi** (*le*). Le roumain fait pareil, mais il **colle** les deux avec un trait d'union : ***ți-l** dau*.",
+      "before": [
+        "gram.pronoms.cod",
+        "gram.pronoms.coi"
+      ],
+      "scene": {
+        "where": "chez bunica, à Orhei",
+        "lines": [
+          {
+            "who": "Bunica",
+            "ro": "Unde sunt cheile de la mașină?",
+            "fr": "Où sont les clés de la voiture ?"
+          },
+          {
+            "who": "Toi",
+            "ro": "Sunt la mine. Ți le dau imediat.",
+            "fr": "C'est moi qui les ai. Je te les donne tout de suite."
+          },
+          {
+            "who": "Bunica",
+            "ro": "Și plăcinta? I-ai dat-o lui Nicu?",
+            "fr": "Et la tourte ? Tu l'as donnée à Nicu ?"
+          },
+          {
+            "who": "Toi",
+            "ro": "Da, i-am dat-o azi-dimineață.",
+            "fr": "Oui, je la lui ai donnée ce matin."
+          }
+        ],
+        "note": "Sans ces petits mots, il faudrait tout répéter : « je te donne **les clés** », « tu as donné **la tourte** à Nicu ». Avec eux, la phrase est courte et naturelle, exactement comme *je te les donne* en français. Tu les entendras partout dès qu'on se passe des objets à table ou au marché."
+      },
+      "steps": [
+        {
+          "title": "Les deux petits mots",
+          "body": "Dans *je **te le** donne*, il y a deux [[pronoms#pronom-court]] :\n- ***te*** = à toi. Il répond à « **à qui ?** ». Son nom savant : le [[datif]].\n- ***le*** = le livre, le gâteau… Il répond à « **quoi ?** ». Son nom savant : le [[COD#cod]].\n\nTu connais déjà leurs formes courtes en roumain (leçons précédentes). Les voici côte à côte :\n\n| à qui ? | roumain |\n|---|---|\n| à moi | **mi** |\n| à toi | **ți** |\n| à lui, à elle | **i** |\n| à nous | **ni** |\n| à vous | **vi** |\n| à eux, à elles | **li** |\n\n| quoi ? | roumain |\n|---|---|\n| le (masculin ou neutre) | **l** |\n| la | **o** |\n| les (masculin) | **i** |\n| les (féminin ou neutre) | **le** |",
+          "check": {
+            "q": "Dans « Je **vous la** montre », quel mot répond à « à qui ? », et comment se dit-il en roumain ?",
+            "a": "*vous* (à vous) → ***vi***. Et *la* (quoi ?) → ***o***. Donc : ***Vi-o** arăt.*"
+          }
+        },
+        {
+          "title": "D'abord « à qui », puis « quoi »",
+          "body": "On met toujours **« à qui » en premier**, puis **« quoi »**, et on les relie par un trait d'union. Le verbe vient après :\n- *ți* + *l* → ***ți-l** dau* (je te le donne)\n- *mi* + *o* → ***mi-o** dai?* (tu me la donnes ?)\n- *i* + *l* → ***i-l** dau* (je le lui donne)\n\nSeule exception : devant ***le*** (les, féminin), **pas de trait d'union** : ***ți le** dau* (je te les donne).\n\nAttention, avec *lui* et *leur*, le français inverse l'ordre (*je **le lui** donne*). Le roumain, lui, ne change jamais : **à qui d'abord** (*i-l dau*).",
+          "check": {
+            "q": "Comment dire « Je te la donne » ?",
+            "a": "***Ți-o** dau.* (*ți* = à toi, *o* = la)"
+          }
+        },
+        {
+          "title": "Le tableau complet",
+          "body": "Pas besoin de tout apprendre par cœur : les lignes **à moi** et **à toi** servent dans la grande majorité des conversations.\n\n| à qui ? | le | la | les (m.) | les (f.) |\n|---|---|---|---|---|\n| à moi | **mi-l** | **mi-o** | **mi-i** | **mi le** |\n| à toi | **ți-l** | **ți-o** | **ți-i** | **ți le** |\n| à lui, elle | **i-l** | **i-o** | **i-i** | **i le** |\n| à nous | **ni-l** | **ni-o** | **ni-i** | **ni le** |\n| à vous | **vi-l** | **vi-o** | **vi-i** | **vi le** |\n| à eux | **li-l** | **li-o** | **li-i** | **li le** |"
+        },
+        {
+          "title": "Au passé composé",
+          "body": "Rappel : le [[passé composé#passe-compose]] se forme avec *am, ai, a…* (le petit verbe « avoir », l'[[auxiliaire]]) + le [[participe]] (*dat* = donné, *trimis* = envoyé).\n\nLes deux petits mots se placent **devant *am, a…***. Avec ***l, i, le***, rien de spécial :\n- *Mi **l**-a dat.* (Il me l'a donné.)\n- *Ți **le**-am trimis.* (Je te les ai envoyées.)\n\nMais ***o*** (la) part **tout à la fin**, après le participe :\n- *I-am dat-**o**.* (Je la lui ai donnée.)\n- *Mi-a adus-**o**.* (Il me l'a apportée.)",
+          "check": {
+            "q": "Ta voisine t'a apporté la tourte. Comment dire « Elle me l'a apportée » ?",
+            "a": "***Mi-a adus-o.*** Le *o* part à la fin, après *adus*."
+          }
+        }
+      ]
     },
     {
       "type": "exercise",

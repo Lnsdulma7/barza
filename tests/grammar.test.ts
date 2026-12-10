@@ -5,7 +5,8 @@ import {
   answerGram, gradeGram, indexGrammar, lessonGrade, recallQuestions, RECALL_SIZE, shouldGradeLesson, latestByExercise, lessonProgress, lessonQuestions, markdownTables,
   recentMisses, recommendLesson, startGramSession, themesWithLessons, toQuestion, type AttemptLike, type LessonProgress,
 } from '../src/engine/grammar'
-import { renderMarkdown } from '../src/engine/markdown'
+import { renderMarkdown, termKeys } from '../src/engine/markdown'
+import { checkGlossary } from '../src/engine/glossary'
 import { groupErrors } from '../src/engine/progress'
 import { seededRng } from '../src/engine/quiz'
 
@@ -152,7 +153,23 @@ describe('markdown des leçons', () => {
   })
   it('extrait les tableaux pour le mémo', () => {
     const lesson = idx.lessonById.get('gram.pronoms.combinaisons')!
-    expect(markdownTables(lesson.body)).toHaveLength(1)
+    expect([lesson.body, ...(lesson.steps ?? []).map((s) => s.body)].flatMap(markdownTables)).toHaveLength(3)
+  })
+  it('rend gras dans italique (***mot** suite*)', () => {
+    // Dans l'italique (roumain), le trait d'union devient insécable : « dat-o » ne se coupe pas.
+    expect(renderMarkdown('***ți-l** dau*')).toBe('<p><em><strong>ți\u2011l</strong> dau</em></p>')
+    expect(renderMarkdown('*i-am dat-**o***')).toBe('<p><em>i\u2011am dat\u2011<strong>o</strong></em></p>')
+    expect(renderMarkdown('*[[x#pronom-court]]*')).toContain('data-term="pronom-court"')
+    expect(renderMarkdown('« à qui ? »')).toBe('<p>«\u00a0à qui\u00a0?\u00a0»</p>')
+  })
+  it('rend les renvois au glossaire', () => {
+    expect(renderMarkdown('le [[datif]] et le [[COD#cod]]')).toBe(
+      '<p>le <button type="button" class="term" data-term="datif">datif</button> et le <button type="button" class="term" data-term="cod">COD</button></p>',
+    )
+    expect(termKeys('[[a]] [[b c#d]]')).toEqual(['a', 'd'])
+  })
+  it('chaque renvoi au glossaire existe', () => {
+    expect(checkGlossary([...idx.lessons])).toEqual([])
   })
 })
 

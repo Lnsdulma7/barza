@@ -54,13 +54,40 @@ export interface ExerciseItem extends ItemBase {
   explain?: string
 }
 
+export interface LessonScene {
+  /** Lieu et personnages (« Chez bunica, à Orhei »). */
+  where: string
+  lines: { who?: string; ro: string; fr: string }[]
+  /** Markdown : ce que la règle apporte dans cette scène. */
+  note: string
+}
+
+export interface LessonStep {
+  title: string
+  /** Markdown (même syntaxe que body). */
+  body: string
+  /** Petit test à révéler : question, puis réponse (Markdown). */
+  check?: { q: string; a: string }
+}
+
 export interface LessonItem extends ItemBase {
   type: 'lesson'
   title: string
   /** Extrait roumain affiché sous le titre (« casa vecinului · cartea Mariei »). */
   teaser?: string
-  /** Markdown court : paragraphes, **gras**, *italique*, listes, tableaux. */
+  /**
+   * « À retenir » : résumé court de la règle (Markdown : paragraphes, **gras**, *italique*, listes,
+   * tableaux, [[terme|libellé]] pour un mot du glossaire). Ses tableaux alimentent le Mémo.
+   */
   body: string
+  /** « L'idée » : la règle en une ou deux phrases simples, en partant du français. */
+  idea?: string
+  /** Leçons à lire avant (IDs). */
+  before?: string[]
+  /** « Dans la vraie vie » : une petite scène où la règle sert, puis pourquoi elle sert. */
+  scene?: LessonScene
+  /** « Pas à pas » : la règle découpée en petites étapes, chacune avec un petit test facultatif. */
+  steps?: LessonStep[]
   /** Exemples avec audio et mots touchables. */
   examples?: Example[]
   /** Piège à éviter (Markdown court). */
