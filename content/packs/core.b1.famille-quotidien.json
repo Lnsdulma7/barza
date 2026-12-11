@@ -3,7 +3,7 @@
   "formatVersion": 1,
   "pack": {
     "id": "core.b1.famille-quotidien",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "title": "Famille et quotidien",
     "level": "B1",
     "tags": [
@@ -24,6 +24,11 @@
         "version": "1.1.0",
         "date": "2026-12-10",
         "note": "Variantes « verișor » et « verișoară » (diminutifs courants à l'oral, signalés par Léo) ajoutées à « văr » et « vară » : acceptées en traduction tapée et affichées sur la fiche."
+      },
+      {
+        "version": "1.2.0",
+        "date": "2026-12-11",
+        "note": "Passe de vérification (dexonline, fréquences de sous-titres, corpus MOROCO) : « verișoară » devient la forme principale de « cousine » (« vară » acceptée), variantes orales acceptées « nevastă », « bărbat », « tanti », « Ieșiți la următoarea? » ; ajout de « Mersi! » (familier, très fréquent). Relecture indépendante des scènes : 3 erreurs corrigées (traduction ambiguë, « că » illogique, forme « Să-ți fie de bine » ajoutée en variante), 9 améliorations."
       }
     ]
   },
@@ -385,31 +390,34 @@
       "id": "voc.famille.vara-cousine",
       "level": "B1",
       "tags": [
-        "theme:famille",
-        "gram:alternance-vocalique"
+        "theme:famille"
       ],
-      "ro": "vară",
-      "fr": "cousine (≠ vară « été »)",
+      "ro": "verișoară",
+      "fr": "cousine",
       "review": {
         "status": "ok"
       },
       "pos": "nom",
       "gender": "f",
       "forms": {
-        "sgDef": "vara",
-        "pl": "vere",
-        "plDef": "verele"
+        "sgDef": "verișoara",
+        "pl": "verișoare",
+        "plDef": "verișoarele"
       },
       "examples": [
         {
-          "ro": "Vara mea locuiește la Cahul.",
+          "ro": "Verișoara mea locuiește la Cahul.",
           "fr": "Ma cousine habite à Cahul."
+        },
+        {
+          "ro": "Vara mea vine și ea la nuntă.",
+          "fr": "Ma cousine vient aussi au mariage."
         }
       ],
       "alt": [
         {
-          "ro": "verișoară",
-          "note": "Diminutif affectueux de « vară », très courant à l'oral, et sans confusion possible avec « vară » (été) (pl. verișoare)."
+          "ro": "vară",
+          "note": "Forme standard du dictionnaire (art. vara, pl. vere), plus rare à l'oral et ambiguë avec vară « été »."
         }
       ]
     },
@@ -518,6 +526,12 @@
           "ro": "Mătușa Ana ne-a invitat la ea de Paști.",
           "fr": "Tante Ana nous a invités chez elle pour Pâques."
         }
+      ],
+      "alt": [
+        {
+          "ro": "tanti",
+          "note": "Familier, invariable ; sert aussi à appeler une femme plus âgée (« tanti Ileana »)."
+        }
       ]
     },
     {
@@ -623,6 +637,12 @@
           "ro": "Soțul ei e plecat la muncă în Italia.",
           "fr": "Son mari est parti travailler en Italie."
         }
+      ],
+      "alt": [
+        {
+          "ro": "bărbat",
+          "note": "À l'oral, « bărbatul meu » = mon mari (populaire)."
+        }
       ]
     },
     {
@@ -649,6 +669,12 @@
         {
           "ro": "Ți-o prezint pe soția mea, Mariana.",
           "fr": "Je te présente ma femme, Mariana."
+        }
+      ],
+      "alt": [
+        {
+          "ro": "nevastă",
+          "note": "Très courant à l'oral (« nevasta mea »), un peu populaire ; soție reste la forme neutre."
         }
       ]
     },
@@ -1187,6 +1213,30 @@
         {
           "ro": "Vă rog frumos, vorbiți mai rar.",
           "fr": "S'il vous plaît, parlez plus lentement."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.politesse.mersi",
+      "level": "B1",
+      "tags": [
+        "theme:politesse"
+      ],
+      "ro": "Mersi!",
+      "fr": "Merci !",
+      "register": "familier",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "ro": "Mersi, ești o scumpă!",
+          "fr": "Merci, tu es un amour !"
+        },
+        {
+          "ro": "— Poftim cafeaua. — Mersi frumos!",
+          "fr": "— Voilà ton café. — Merci beaucoup !"
         }
       ]
     },
@@ -2715,6 +2765,12 @@
         {
           "ro": "— Mulțumim pentru masă! — Să vă fie de bine!",
           "fr": "— Merci pour le repas ! — Avec plaisir, que ça vous profite !"
+        }
+      ],
+      "alt": [
+        {
+          "ro": "Să-ți fie de bine!",
+          "note": "À une seule personne que l'on tutoie."
         }
       ]
     },
@@ -4579,12 +4635,19 @@
       "ro": "Coborâți la următoarea?",
       "fr": "Vous descendez au prochain arrêt ?",
       "review": {
-        "status": "ok"
+        "status": "natif-requis",
+        "note": "Fréquence de « Ieșiți la următoarea? » en rutieră à Chișinău à confirmer."
       },
       "examples": [
         {
           "ro": "Nu vă supărați, coborâți la următoarea?",
           "fr": "Excusez-moi, vous descendez au prochain arrêt ?"
+        }
+      ],
+      "alt": [
+        {
+          "ro": "Ieșiți la următoarea?",
+          "note": "Variante moldave très courante à l'oral (calque du russe « выходите? »), peu employée en Roumanie."
         }
       ]
     },

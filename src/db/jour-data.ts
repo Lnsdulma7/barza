@@ -1,0 +1,70 @@
+// Session du jour en 4 temps (v0.14.x) : plan, scènes faites, réponses aux exercices, notation des mots
+// nouveaux et chemin du jour. Scène faite = ligne `achievements` « scene:<id> ».
+import scenesFile from '../../content/scenes/scenes-1.json'
+import { cheminBump, cheminToday, planJour, type CheminState, type ScenesFile } from '../engine/jour'
+import { dayKey } from '../engine/xp'
+import { cardId, type StoredCard } from '../engine/srs'
+import { Rating } from 'ts-fsrs'
+import { db, type BarzaDB } from './db'
+import { loadReviewContext } from './review-data'
+import { recordReview } from './reviews'
+
+export const SCENES = (scenesFile as ScenesFile).scenes
+
+export async function doneScenes(base: BarzaDB = db): Promise<Set<string>> {
+  const rows = await base.achievements.where('id').startsWith('scene:').toArray()
+  return new Set(rows.map((r) => r.id.slice(6)))
+}
+
+/** Prépare la session : contexte des révisions, plan (échauffement, scène, mots nouveaux). */
+export async function loadJour(warmup: boolean, now = new Date()) {
+  const [ctx, done] = await Promise.all([loadReviewContext(now), doneScenes()])
+  const plan = planJour(ctx.cards, now, { scenes: SCENES, doneScenes: done, liveItems: ctx.liveItems, warmup })
+  return { ctx, plan }
+}
+
+/** Réponse à un exercice : tentative (XP, note de fin) et journal d'erreurs. Le planning est noté en fin d'exercices. */
+export async function recordJourAnswer(
+  a: { itemId: string; exercise: string; correct: boolean; answer: string; expected: string; ms?: number },
+  now = new Date(),
+  base: BarzaDB = db,
+) {
+  await base.transaction('rw', [base.attempts, base.errors], async () => {
+    await base.attempts.add({ itemId: a.itemId, exercise: a.exercise, correct: a.correct, answer: a.answer, verdict: a.correct ? 'juste' : 'faux', expected: a.expected, at: now, ms: a.ms })
+    if (!a.correct) {
+      const id = `${a.itemId}|${a.exercise}`
+      const prev = await base.errors.get(id)
+      await base.errors.put({ id, itemId: a.itemId, kind: a.exercise, count: (prev?.count ?? 0) + 1, lastAt: now, note: a.answer || undefined })
+    }
+  })
+}
+
+/**
+ * Fin des exercices : chaque mot nouveau entre dans les révisions (carte RO → FR notée) :
+ * « Bien » s'il n'a jamais été raté, « À revoir » sinon (il revient vite dans Réviser).
+ */
+export async function gradeFresh(itemIds: string[], missed: Set<string>, retention: number, now = new Date(), base: BarzaDB = db) {
+  for (const id of itemIds) {
+    const card = (await base.cards.get(cardId(id, 'ro-fr'))) as StoredCard | undefined
+    if (!card) continue
+    await recordReview(card, missed.has(id) ? Rating.Again : Rating.Good, { now, retention, base })
+  }
+}
+
+export async function markSceneDone(sceneId: string, now = new Date(), base: BarzaDB = db) {
+  const id = `scene:${sceneId}`
+  if (!(await base.achievements.get(id))) await base.achievements.put({ id, at: now })
+}
+
+/** Avance le chemin du jour (session du jour, leçon ou conjugaison terminée, quiz terminé). */
+export async function bumpChemin(what: 'jour' | 'apprendre' | 'quiz', now = new Date(), base: BarzaDB = db) {
+  await base.transaction('rw', base.profile, async () => {
+    const cur = await base.profile.get('me')
+    if (!cur) return
+    await base.profile.put({ ...cur, chemin: cheminBump(cur.chemin, dayKey(now), what) })
+  })
+}
+
+export async function loadChemin(now = new Date(), base: BarzaDB = db): Promise<CheminState> {
+  return cheminToday((await base.profile.get('me'))?.chemin, dayKey(now))
+}

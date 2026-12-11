@@ -64,6 +64,8 @@ export interface Profile {
   birthday?: string
   /** Cœurs (v0.13) : état brut, la recharge se calcule à la lecture (engine/hearts.ts). Absent = 5 cœurs. */
   hearts?: import('../engine/hearts').HeartsState
+  /** Chemin du jour (session du jour → 2 leçons → quiz), remis à zéro chaque jour. */
+  chemin?: import('../engine/jour').CheminState
   /** Objets bonus et coffres pas encore ouverts (v0.14). Absent = sac vide. */
   objets?: import('../engine/objets').Inventory
 }

@@ -110,6 +110,8 @@ export interface SessionState {
   failed: string[]
   /** Première réponse réussie (ni « À revoir ») par carte. */
   firstTrySuccess: number
+  /** Session du jour : une carte ratée ne revient qu'une fois (cartes déjà revenues). */
+  returned?: string[]
 }
 
 export function startSession(cardIds: string[]): SessionState {
@@ -120,7 +122,7 @@ export function startSession(cardIds: string[]): SessionState {
  * Met à jour la session après une note. `failed` = note « À revoir ».
  * Si la nouvelle échéance tombe dans `SAME_SESSION_MS`, la carte est replacée en fin de file.
  */
-export function advanceSession(s: SessionState, updated: StoredCard, failed: boolean, now: Date): SessionState {
+export function advanceSession(s: SessionState, updated: StoredCard, failed: boolean, now: Date, opts: { once?: boolean } = {}): SessionState {
   const [head, ...rest] = s.queue
   if (head !== updated.id) throw new Error(`Carte inattendue : ${updated.id} (attendu ${head})`)
   const first = !s.seen.includes(head)
@@ -130,6 +132,16 @@ export function advanceSession(s: SessionState, updated: StoredCard, failed: boo
     seen: first ? [...s.seen, head] : s.seen,
     failed: failed && !s.failed.includes(head) ? [...s.failed, head] : s.failed,
     firstTrySuccess: s.firstTrySuccess + (first && !failed ? 1 : 0),
+    ...(s.returned ? { returned: s.returned } : {}),
+  }
+  if (opts.once) {
+    // Session du jour (2026-12-10) : seule une carte ratée revient, et une seule fois, en fin de file.
+    const returned = s.returned ?? []
+    if (failed && !returned.includes(head)) {
+      next.queue = [...next.queue, head]
+      next.returned = [...returned, head]
+    }
+    return next
   }
   const comesBack = updated.state !== State.Review && updated.due.getTime() - now.getTime() <= SAME_SESSION_MS
   if (comesBack) next.queue = [...next.queue, head]

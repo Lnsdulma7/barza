@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { bumpChemin } from '../../db/jour-data'
   import { chrono } from '../../engine/chrono'
   // S1 · Session de quiz (QCM, traduction à taper, phrase à trous, mots dans l'ordre),
   // S2 · correction, S6 · confirmation de sortie, S3 · fin de session. Maquettes validées le 2026-12-09.
@@ -122,6 +123,7 @@
     if (finished && quiz.total > 0 && !cheered) {
       cheered = true
       feedback('fin')
+      if (!practice.current) bumpChemin('quiz')
     }
   })
   let done = $derived(quiz.answered.length)

@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.14.1 — 2026-12-11
+
+Session du jour repensée en 4 temps, d'après les maquettes S0-S6 et G1-G4 (choix de Léo du 2026-12-10).
+
+- Session du jour (accueil) : échauffement (10 cartes dues au plus), scène des alliés, 9 exercices sur les 5 mots du jour, bilan. Elle a une vraie fin : une carte ratée à l'échauffement revient une seule fois, puis FSRS la reprend.
+- Scènes : 8 dialogues courts entre alliés (40 mots du pack « Famille et quotidien »), relus par un relecteur indépendant (3 erreurs corrigées). Mots du jour surlignés, toucher = traduction, écoute par réplique (voix de chaque allié) ou en entier, français à la demande. Fichier content/scenes/scenes-1.json, contrôlé en test.
+- Exercices mélangés : écouter et choisir, associer les paires, compléter une réplique de la scène, FR → RO, remettre une réplique dans l'ordre. Pas de cœur perdu dans la session du jour. En fin d'exercices, chaque mot entre dans les révisions : « Bien » s'il n'a jamais été raté, « À revoir » sinon.
+- « Encore 5 mots » : nouvelle scène sans échauffement, depuis le bilan ou l'accueil.
+- Chemin du jour sur l'accueil : session du jour → 2 leçons ou conjugaisons → quiz mélangé. L'onglet de l'étape suivante s'allume (halo ocre, 3 pulsations puis fixe), et la bulle de Barza propose d'y aller avec un bouton.
+- Boutons de notation : « Bien » en contour vert, « Difficile » en orange.
+- Pack « Famille et quotidien » 1.2.0 (passe de vérification : dexonline, fréquences de sous-titres, corpus MOROCO) : « verișoară » devient la forme principale de « cousine » (« vară » acceptée) ; variantes orales acceptées et affichées au dos de la carte : nevastă, bărbat, tanti, « Să-ți fie de bine! », « Ieșiți la următoarea? » ; ajout de « Mersi! ».
+- 15 nouveaux tests (scènes, plan, reprise unique, exercices, chemin du jour).
 ## 0.14.0 — 2026-12-11
 
 Boss de grammaire, coffres et objets bonus (phase 4), d'après les maquettes du lot 15 (B0 à B3, C1, C2, O1 à O4) VALIDÉES telles quelles par Léo.

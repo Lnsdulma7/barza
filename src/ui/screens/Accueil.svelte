@@ -4,7 +4,6 @@
   import { liveQuery } from 'dexie'
   import { newStartedToday, queueStats } from '../../engine/queue'
   import { loadReviewContext } from '../../db/review-data'
-  import { countDueLessons } from '../../db/grammar-data'
   import { dayKey, STREAK_MIN_XP } from '../../engine/xp'
   import Cigogne from '../Cigogne.svelte'
   import { go } from '../router.svelte'
@@ -17,13 +16,15 @@
   import { heartsLive, hhmm, objetIcon } from '../coeurs/store'
   import { readPaused } from '../coeurs/paused'
   import CarteJeu from '../minijeu/CarteJeu.svelte'
+  import Chemin from '../jour/Chemin.svelte'
+  import { cheminLive } from '../jour/store'
+  import { JOUR_DUE_MAX, JOUR_NEW } from '../../engine/jour'
   import { onMount } from 'svelte'
   import { inventoryLive } from '../objets/session.svelte'
   import { drink, syncChests } from '../../db/objets-data'
   import { count, PLUME_GAIN } from '../../engine/objets'
 
   const ctx = liveQuery(() => loadReviewContext())
-  const lessons = liveQuery(() => countDueLessons())
   const xp = xpLive()
   const fetes = fetesLive()
   let fete = $derived($fetes?.pending)
@@ -35,7 +36,10 @@
     const s = queueStats(c.cards, now, { newPerDay: c.settings.newPerDay, newStartedToday: newStartedToday(c.todayLog, now), liveItems: c.liveItems })
     return { due: s.due, fresh: s.newToday }
   })
-  let dueLessons = $derived($lessons ?? 0)
+  // Chemin du jour (maquettes G1-G4) : session du jour → 2 leçons → quiz mélangé.
+  const chemin = cheminLive()
+  let step = $derived($chemin?.step ?? 'jour')
+  let jourSub = $derived([counts.due ? `${Math.min(counts.due, JOUR_DUE_MAX)} à revoir` : '', `${JOUR_NEW} mots`].filter(Boolean).join(' · '))
   let today = $derived($xp?.today ?? 0)
   let goal = $derived($xp?.goal ?? 400)
   let reached = $derived(today >= goal)
@@ -74,26 +78,25 @@
   const C = 2 * Math.PI * R
   let arc = $derived(Math.min(1, today / goal) * C)
 
+  // Bulle de Barza : elle guide vers l'étape suivante du chemin du jour, avec un bouton direct.
+  let nudge = $derived<{ ro: string; fr: string; label: string; go: () => void } | null>(
+    step === 'apprendre' ? { ro: 'Bravo! Acum, puțină gramatică?', fr: 'Bravo ! Un peu de grammaire, maintenant ?', label: 'Aller à Apprendre', go: () => go('apprendre') }
+    : step === 'quiz' ? { ro: 'Un quiz scurt, ca să fixăm tot?', fr: 'Un petit quiz pour tout fixer ?', label: 'Lancer le quiz', go: () => go('reviser', 'quiz') }
+    : null,
+  )
   let bubble = $derived(
-    reached ? ['Gata pe azi!', 'C’est bon pour aujourd’hui !']
+    step === 'fini' ? ['Gata pe azi! Ne vedem mâine.', 'C’est bon pour aujourd’hui ! À demain.']
+    : nudge ? [nudge.ro, nudge.fr]
+    : reached ? ['Gata pe azi!', 'C’est bon pour aujourd’hui !']
     : fete ? [`${fete.fete.salut.ro}`, fete.fete.salut.fr]
     : notice === 'perdue' ? ['Bine ai revenit!', 'Content de te revoir !']
     : today > 0 ? ['Hai, încă puțin!', 'Allez, encore un peu !']
     : ['Hai, începem!', 'Allez, on commence !'],
   )
-  let sessionSub = $derived(
-    [
-      counts.due ? `${counts.due} à revoir` : '',
-      counts.fresh ? `${counts.fresh} nouveau${counts.fresh > 1 ? 'x' : ''} mot${counts.fresh > 1 ? 's' : ''}` : '',
-      dueLessons ? `${dueLessons} leçon${dueLessons > 1 ? 's' : ''} à revoir` : '',
-    ].filter(Boolean).join(' · '),
-  )
   function startSession() {
     // Fête en attente (v0.13) : la session du jour commence par elle.
     if (fete) go('accueil', `fete/${fete.key}`)
-    else if (counts.due + counts.fresh > 0) go('reviser', 'session')
-    else if (dueLessons) go('apprendre')
-    else go('reviser')
+    else go('accueil', 'jour')
   }
 </script>
 
@@ -186,6 +189,8 @@
     </div>
   </div>
 
+  {#if $chemin}<Chemin state={$chemin.state} {step} sub={jourSub} />{/if}
+
   {#if h}
     <a class="hearts" href="#/profil/coeurs">
       <CoeursLigne count={h.count} size={16} />
@@ -197,8 +202,10 @@
 
   {#if !pause}
   <div class="stage">
-    <Cigogne humeur={pause ? 'encourage' : reached ? 'endormie' : 'encourage'} taille={notice || pause ? 110 : 140} touchable />
-    <div class="bubble"><span lang="ro" class="b-ro">{bubble[0]}</span><span class="muted s13">{bubble[1]}</span></div>
+    <Cigogne humeur={step === 'fini' || reached ? 'endormie' : step !== 'jour' ? 'fiere' : 'encourage'} taille={notice ? 76 : 88} touchable />
+    <div class="bubble" class:nudge={!!nudge}><span lang="ro" class="b-ro">{bubble[0]}</span><span class="muted s13">{bubble[1]}</span>
+      {#if nudge && !pause}<button class="b-go" onclick={nudge.go}>{nudge.label}<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>{/if}
+    </div>
   </div>
   {:else}
   <div class="grow"></div>
@@ -217,15 +224,18 @@
       <span class="t-s">{counts.due ? `${counts.due} à revoir · sans cœurs` : 'Les révisions ne coûtent jamais de cœur'}</span>
     </button>
     <CarteJeu compact />
-  {:else if reached}
-    <button class="more" onclick={startSession}>
-      <span class="m-txt"><span class="m-t">Continuer quand même</span><span class="muted s13">{sessionSub || 'Leçons et conjugaisons ouvertes'}</span></span>
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
-    </button>
-  {:else}
+  {:else if step === 'jour' && !reached}
     <button class="today" onclick={startSession}>
       <span class="t-t">Session du jour</span>
-      <span class="t-s">{fete ? `Commence par ${fete.fete.ro}${sessionSub ? ` · puis ${sessionSub}` : ''}` : sessionSub || 'Rien à revoir : quiz, leçons et conjugaisons t’attendent'}</span>
+      <span class="t-s">{fete ? `Commence par ${fete.fete.ro} · puis ${jourSub}` : `${jourSub} · ≈ 9 min`}</span>
+    </button>
+  {:else}
+    <button class="more" onclick={() => (step === 'jour' ? startSession() : go('accueil', `jour/encore/${Date.now()}`))}>
+      <span class="m-txt">
+        <span class="m-t">{step === 'jour' ? 'Session du jour' : step === 'fini' ? 'Continuer quand même' : 'Encore 5 mots'}</span>
+        <span class="muted s13">{step === 'jour' ? jourSub : step === 'fini' ? 'Encore 5 mots · leçons · quiz' : 'Une nouvelle scène avec tes alliés'}</span>
+      </span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
     </button>
   {/if}
 </section>
@@ -268,9 +278,11 @@
   .goal-txt { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
   .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
   .g-big { font-size: 16px; font-weight: 600; line-height: 1.3; }
-  .stage { flex: 1; display: flex; align-items: flex-end; gap: 12px; min-height: 150px; }
-  .bubble { background: var(--surface-2); border-radius: var(--radius-s); padding: 12px 14px; margin-bottom: 60px; display: flex; flex-direction: column; gap: 4px; }
+  .stage { flex: 1; display: flex; align-items: flex-end; gap: 12px; min-height: 92px; }
+  .bubble { background: var(--surface-2); border-radius: var(--radius-s); padding: 12px 14px; margin-bottom: 30px; display: flex; flex-direction: column; gap: 4px; }
   .b-ro { font-size: 16px; font-weight: 700; }
+  .bubble.nudge { margin-bottom: 16px; }
+  .b-go { margin-top: 6px; align-self: flex-start; display: flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: 999px; background: var(--ocre); color: #1c140c; border: 0; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
   .today { display: flex; flex-direction: column; gap: 4px; text-align: left; background: var(--accent-btn); color: #fff; border: 0; border-radius: var(--radius); padding: 18px 20px; box-shadow: 0 4px 0 rgba(0,0,0,.35); cursor: pointer; }
   .t-t { font-family: var(--font-title); font-size: 22px; font-weight: 700; }
   .t-s { font-size: 14px; font-weight: 600; opacity: .85; }

@@ -16,6 +16,11 @@
   import { answerFeedback, feedback } from '../sfx'
   import Combo from '../xp/Combo.svelte'
   import XpFin from '../xp/XpFin.svelte'
+  import Stepper from '../jour/Stepper.svelte'
+
+  // Session du jour (v0.14.x) : échauffement sur des cartes données, une seule reprise par carte ratée,
+  // pas d'écran de fin (la session du jour enchaîne sur la scène).
+  let { jour }: { jour?: { ids: string[]; onend: (r: { failed: string[]; total: number; firstTry: number }) => void; onquit: () => void } } = $props()
 
   let loading = $state(true)
   let cards = $state<Record<string, StoredCard>>({})
@@ -32,12 +37,18 @@
   onMount(async () => {
     const ctx = await loadReviewContext()
     const now = new Date()
-    const { due, fresh } = todayQueue(ctx.cards, now, {
-      newPerDay: ctx.settings.newPerDay,
-      newStartedToday: newStartedToday(ctx.todayLog, now),
-      liveItems: ctx.liveItems,
-    })
-    const list = [...due, ...fresh]
+    let list: StoredCard[]
+    if (jour) {
+      const byId = new Map(ctx.cards.map((c) => [c.id, c]))
+      list = jour.ids.map((id) => byId.get(id)).filter((c): c is StoredCard => !!c)
+    } else {
+      const { due, fresh } = todayQueue(ctx.cards, now, {
+        newPerDay: ctx.settings.newPerDay,
+        newStartedToday: newStartedToday(ctx.todayLog, now),
+        liveItems: ctx.liveItems,
+      })
+      list = [...due, ...fresh]
+    }
     cards = Object.fromEntries(list.map((c) => [c.id, c]))
     items = ctx.items
     retention = ctx.settings.retention
@@ -54,8 +65,15 @@
   let finished = $derived(!loading && !card)
   // Son de victoire en fin de session (v0.12.1), une seule fois.
   let cheered = false
+  let ended = false
   $effect(() => {
-    if (finished && session.total > 0 && !cheered) {
+    if (jour && finished && !ended) {
+      ended = true
+      jour.onend({ failed: [...session.failed], total: session.total, firstTry: session.firstTrySuccess })
+    }
+  })
+  $effect(() => {
+    if (!jour && finished && session.total > 0 && !cheered) {
       cheered = true
       feedback('fin')
     }
@@ -114,7 +132,7 @@
     try {
       const r = await recordReview($state.snapshot(before) as StoredCard, g, { now, retention, durationMs: Date.now() - shownAt })
       cards[r.card.id] = r.card
-      session = advanceSession(session, r.card, g === Rating.Again, now)
+      session = advanceSession(session, r.card, g === Rating.Again, now, { once: !!jour })
       answerFeedback(g === Rating.Again ? 'faux' : 'juste')
       if (!before.leech && r.card.leech) showToast('Carte ajoutée aux points faibles')
       else if (r.unlocked) showToast('Bien ancré : la carte FR → RO est débloquée')
@@ -145,6 +163,7 @@
   }
 
   function quit() {
+    if (jour) return jour.onquit()
     go('reviser')
   }
 
@@ -162,6 +181,8 @@
 
 {#if loading}
   <p class="muted center">Chargement…</p>
+{:else if finished && jour}
+  <p class="muted center">…</p>
 {:else if finished}
   <!-- S3 · Fin de session -->
   <section class="end">
@@ -194,7 +215,8 @@
   </section>
 {:else if card && item}
   <!-- R1 · Session -->
-  <section class="session">
+  <section class="session" class:jour={!!jour}>
+    {#if !jour}
     <div class="top">
       <div class="progress" role="progressbar" aria-label="Progression" aria-valuemin="0" aria-valuemax={session.total} aria-valuenow={done}>
         <div style:width="{(done / Math.max(1, session.total)) * 100}%"></div>
@@ -204,6 +226,9 @@
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
     </div>
+    {:else}
+      <Stepper phase={0} n={done} total={session.total} onquit={() => (confirmExit = true)} />
+    {/if}
     <div class="meta">
       <span class="badge">{isNew(card) ? 'Nouvelle' : 'À revoir'}</span>
       {#if card.leech}<span class="badge weak">Point faible</span>{/if}
@@ -254,6 +279,9 @@
           </div>
         {/each}
         {#if formsLine(item)}<div lang="ro" class="muted small12 left">{formsLine(item)}</div>{/if}
+        {#if item.alt?.length}
+          <div class="muted small12 left">On dit aussi : {#each item.alt as a, i}{i ? ' · ' : ''}<b lang="ro">{a.ro}</b>{/each}</div>
+        {/if}
         {#if item.md}
           <div class="md"><span class="md-badge">MD</span><span class="small12">{item.md.note}</span></div>
         {/if}
@@ -287,7 +315,7 @@
       <h1 id="exit-title">Quitter la session ?</h1>
       <p class="muted">
         {#if done}Tes {done} réponse{done > 1 ? 's sont gardées' : ' est gardée'}.{:else}Rien n'est perdu.{/if}
-        Tu pourras reprendre depuis l'onglet Réviser.
+        {jour ? 'Tu pourras reprendre la session du jour depuis l’accueil.' : 'Tu pourras reprendre depuis l\'onglet Réviser.'}
       </p>
       <!-- svelte-ignore a11y_autofocus -->
       <button class="btn block big-btn" autofocus onclick={() => (confirmExit = false)}>Continuer la session</button>
@@ -345,7 +373,8 @@
   .grades { display: flex; gap: 8px; }
   .grade { flex: 1; min-width: 0; min-height: 64px; background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: var(--radius-s); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; cursor: pointer; }
   .grade.again { color: var(--accent); border-color: var(--accent); }
-  .grade.good { background: var(--accent-btn); border-color: var(--accent-btn); color: #fff; }
+  .grade.hard { color: var(--flamme); border-color: var(--flamme); }
+  .grade.good { color: var(--juste); border: 2px solid var(--juste); }
   .grade.easy { color: var(--ocre); }
   .g-label { font-size: 14px; font-weight: 700; }
   .g-when { font-size: 12px; opacity: .85; min-height: 1.2em; }
