@@ -70,6 +70,8 @@ export interface Profile {
   chemin?: import('../engine/jour').CheminState
   /** Objets bonus et coffres pas encore ouverts (v0.14). Absent = sac vide. */
   objets?: import('../engine/objets').Inventory
+  /** Histoires graduées (v0.16) : reprise, mots touchés, meilleur score. Absent = rien lu. */
+  histoires?: Record<string, import('../engine/histoires').StoryProgress>
 }
 export interface Achievement { id: string; at: Date }
 /** Objectif « je peux… » (M2). `by` : qui l'a coché ; `off` : décoché par moi (l'app ne le recoche plus). */

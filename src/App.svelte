@@ -6,7 +6,9 @@
   import TabBar from './ui/TabBar.svelte'
   import UpdatePrompt from './ui/UpdatePrompt.svelte'
   import Accueil from './ui/screens/Accueil.svelte'
-  import Bientot from './ui/screens/Bientot.svelte'
+  import LireParler from './ui/lire/LireParler.svelte'
+  import Histoires from './ui/lire/Histoires.svelte'
+  import Lecteur from './ui/lire/Lecteur.svelte'
   import Profil from './ui/screens/Profil.svelte'
   import Reviser from './ui/screens/Reviser.svelte'
   import Session from './ui/screens/Session.svelte'
@@ -61,6 +63,7 @@
       (route.tab === 'reviser' && (route.sub === 'session' || route.sub === 'quiz')) ||
       (route.tab === 'accueil' && /^(jeu|jour)(\/|$)/.test(route.sub)) ||
       (route.tab === 'profil' && route.sub.startsWith('coffre/')) ||
+      (route.tab === 'lire' && route.sub.startsWith('histoire/')) ||
       (route.tab === 'apprendre' &&
         (route.sub.startsWith('grammaire/exercices/') || route.sub.startsWith('grammaire/rappel/') || /^grammaire\/boss\/[^/]+\/combat/.test(route.sub) || /^conjugaisons\/(session|boss)/.test(route.sub))),
   )
@@ -163,8 +166,13 @@
       </Apprendre>
     {/if}
   {:else if route.tab === 'lire'}
-    <Bientot titre="Lire & parler" phase="phase 5"
-      contenu={['Histoires et dialogues en Moldavie', 'Jeux de rôle', "Journal d'écriture", 'Fiches culture']} />
+    {#if route.sub === 'histoires'}
+      <Histoires />
+    {:else if route.sub.startsWith('histoire/')}
+      {#key route.sub}<Lecteur id={decodeURIComponent(route.sub.slice(9))} />{/key}
+    {:else}
+      <LireParler />
+    {/if}
   {:else if route.sub === 'stats'}
     <Stats />
   {:else if route.sub === 'calendrier'}

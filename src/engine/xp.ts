@@ -31,6 +31,8 @@ export const XP_BASE = {
   conjCase: 2,
   conjForme: 5,
   rappelLecon: 15,
+  /** Question de compréhension d'une histoire (v0.16). */
+  lecture: 10,
 } as const
 
 /** Bonus enregistré dans `xpLog` (non déductible de l'historique) : rappel de leçon réussi à l'échéance. */
@@ -54,7 +56,7 @@ export const STREAK_MIN_XP = 100
 export const FREEZE_EVERY = 7
 export const FREEZE_MAX = 2
 
-export type XpCategory = 'echeance' | 'oublie' | 'nouveau' | 'quiz' | 'grammaire' | 'conjugaison'
+export type XpCategory = 'echeance' | 'oublie' | 'nouveau' | 'quiz' | 'grammaire' | 'conjugaison' | 'lecture'
 export type Outcome = 'juste' | 'presque' | 'faux'
 
 export interface XpEvent {
@@ -126,6 +128,7 @@ export function attemptBase(exercise: string): { category: XpCategory; base: num
   if (exercise === 'qcm-ro-fr' || exercise === 'qcm-fr-ro') return { category: 'quiz', base: XP_BASE.qcm }
   if (exercise === 'taper' || exercise === 'trous' || exercise === 'ordre') return { category: 'quiz', base: XP_BASE.production }
   if (exercise.startsWith('gram:')) return { category: 'grammaire', base: XP_BASE.grammaire }
+  if (exercise.startsWith('hist:')) return { category: 'lecture', base: XP_BASE.lecture }
   if (exercise.startsWith('conj-tableau:')) return { category: 'conjugaison', base: XP_BASE.conjCase }
   if (exercise.startsWith('conj-')) return { category: 'conjugaison', base: XP_BASE.conjForme }
   return undefined
