@@ -36,6 +36,7 @@
         "level": { "$ref": "#/definitions/level" },
         "tags": { "type": "array", "items": { "$ref": "#/definitions/tag" } },
         "requires": { "type": "array", "items": { "$ref": "#/definitions/id" } },
+        "optIn": { "type": "boolean", "description": "Pack « à la demande » (v0.16) : aucune carte créée d’office, seulement quand l’apprenant ajoute un mot (histoires)." },
         "unlock": {
           "type": "object",
           "additionalProperties": false,

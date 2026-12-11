@@ -1,0 +1,490 @@
+<script lang="ts">
+  // L3-L6 · Lecteur d'histoire (lot 18, VALIDÉ sur recos) : récit en Literata + bulles des alliés, page par page ;
+  // écoute de la page (vitesse 1× ou 0,8×), français à la demande, mot touché = fiche et ajout aux révisions ;
+  // puis 4 questions de compréhension et bilan (XP sur les bonnes réponses, lei à la 1re lecture, mots à ajouter).
+  import { onDestroy, tick } from 'svelte'
+  import { addStoryWords, finishStory, loadStoriesProgress, recordStoryAnswer, saveStoryPos, storyById, touchWord, wordStates, type WordState } from '../../db/histoires-data'
+  import { collectEvents } from '../../db/xp-data'
+  import { ALLIES } from '../../db/journey-data'
+  import { addableRefs, frNb, plain, prepareQuestions, segments, wordCount, type Story, type StoryBlock } from '../../engine/histoires'
+  import { startOfDay } from '../../engine/queue'
+  import { scoreDay, dayKey } from '../../engine/xp'
+  import { seededRng } from '../../engine/quiz'
+  import Cigogne from '../Cigogne.svelte'
+  import Leu from '../lei/Leu.svelte'
+  import { go } from '../router.svelte'
+  import { feedback } from '../sfx'
+  import { canSpeak, speakRo, stopSpeech } from '../speech'
+  import { allySprite } from '../voyage/assets'
+  import { ALL_ITEMS } from './store'
+
+  let { id }: { id: string } = $props()
+  // Un lecteur par histoire : App.svelte le recrée ({#key}) quand l'id change.
+  // svelte-ignore state_referenced_locally
+  const story: Story | undefined = storyById(id)
+
+  // ————— Pages : un paragraphe de récit et les répliques qui le suivent —————
+  const pages: number[][] = []
+  story?.blocks.forEach((b, i) => {
+    if (!b.who || !pages.length) pages.push([i])
+    else pages[pages.length - 1].push(i)
+  })
+
+  let phase = $state<'lire' | 'questions' | 'bilan'>('lire')
+  let page = $state(0)
+  let showFr = $state(false)
+  let slow = $state(false)
+  let size = $state(Number(localStorage.getItem('barza.lire.taille') ?? 18))
+  let touched = $state<string[]>([])
+  let open = $state<{ key: string; block: number } | null>(null)
+  let states = $state(new Map<string, WordState>())
+  const learned = (ref?: string) => !!ref && states.get(ref) === 'apprise'
+  let speaking = $state<number | null>(null)
+  let playing = $state(false)
+  let run = 0
+
+  loadStoriesProgress().then(async (all) => {
+    const p = story ? all[story.id] : undefined
+    if (!story) return
+    touched = p?.touched ?? []
+    if (p && !p.doneAt && p.pos > 0) page = Math.min(pages.length - 1, pages.findIndex((g) => g.includes(Math.min(p.pos, story.blocks.length - 1))))
+    states = await wordStates(Object.values(story.words).flatMap((w) => (w.ref ? [w.ref] : [])))
+  })
+
+  function cycleSize() {
+    size = size >= 20 ? 16 : size + 2
+    localStorage.setItem('barza.lire.taille', String(size))
+  }
+
+  // ————— Écoute —————
+  function voiceOf(b: StoryBlock) {
+    const a = b.who && b.who !== 'leo' ? ALLIES.get(b.who as never) : undefined
+    return a?.voice ? { pitch: a.voice.pitch, rate: a.voice.rate, gender: a.voice.gender } : {}
+  }
+  async function waitEnd(mine: number) {
+    await new Promise((r) => setTimeout(r, 400))
+    while (mine === run && window.speechSynthesis?.speaking) await new Promise((r) => setTimeout(r, 150))
+  }
+  async function playPage() {
+    if (!story) return
+    if (playing) { stop(); return }
+    const mine = ++run
+    playing = true
+    for (const i of pages[page]) {
+      if (mine !== run) break
+      speaking = i
+      const v = voiceOf(story.blocks[i])
+      speakRo(plain(story.blocks[i].ro), { ...v, rate: (v.rate ?? 1) * (slow ? 0.8 : 1) })
+      await waitEnd(mine)
+      if (mine === run) await new Promise((r) => setTimeout(r, 300))
+    }
+    if (mine === run) { playing = false; speaking = null }
+  }
+  function stop() {
+    run++
+    playing = false
+    speaking = null
+    stopSpeech()
+  }
+  function replay() {
+    stop()
+    playPage()
+  }
+  onDestroy(stop)
+
+  // ————— Mots touchés —————
+  function tap(key: string, block: number) {
+    open = { key, block }
+    if (story && !touched.includes(key)) {
+      touched = [...touched, key]
+      touchWord(story.id, key)
+    }
+  }
+  async function addNow(ref: string) {
+    await addStoryWords([ref])
+    states = new Map(states).set(ref, 'prioritaire')
+    feedback('juste')
+  }
+
+  async function next() {
+    if (!story) return
+    stop()
+    open = null
+    if (page < pages.length - 1) {
+      page++
+      saveStoryPos(story.id, pages[page][0])
+      await tick()
+      document.getElementById(`p${page}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    } else {
+      saveStoryPos(story.id, story.blocks.length)
+      startQuestions()
+    }
+  }
+
+  // ————— Questions (L5) —————
+  let qs = $state<ReturnType<typeof prepareQuestions>>([])
+  let qi = $state(0)
+  let picked = $state<number | null>(null)
+  let results = $state<boolean[]>([])
+  let since = new Date()
+  let shownAt = Date.now()
+
+  function startQuestions() {
+    if (!story) return
+    qs = prepareQuestions(story, seededRng(Date.now()))
+    qi = 0
+    picked = null
+    results = []
+    since = new Date()
+    shownAt = Date.now()
+    phase = 'questions'
+    window.scrollTo(0, 0)
+  }
+  async function choose(i: number) {
+    if (!story || picked !== null) return
+    picked = i
+    const q = qs[qi]
+    const ok = i === q.answer
+    results = [...results, ok]
+    feedback(ok ? 'juste' : 'faux')
+    await recordStoryAnswer(story, qi, { correct: ok, answer: q.options[i], expected: q.options[q.answer], ms: Date.now() - shownAt })
+  }
+  async function nextQuestion() {
+    if (qi < qs.length - 1) {
+      qi++
+      picked = null
+      shownAt = Date.now()
+      window.scrollTo(0, 0)
+    } else await finish()
+  }
+
+  // ————— Bilan (L6) —————
+  let xp = $state(0)
+  let lei = $state(0)
+  let choice = $state(new Set<string>())
+  let added = $state(0)
+  let good = $derived(results.filter(Boolean).length)
+  let refs = $derived(story ? addableRefs(story, touched) : [])
+
+  async function finish() {
+    if (!story) return
+    const r = await finishStory(story, good)
+    lei = r.lei
+    const day = dayKey(since)
+    const awards = scoreDay((await collectEvents(undefined, startOfDay(since))).filter((e) => dayKey(e.at) === day))
+    xp = awards.filter((a) => a.event.at >= since && a.event.exercise?.startsWith(`hist:${story.id}#`)).reduce((n, a) => n + a.xp, 0)
+    states = await wordStates(refs)
+    choice = new Set(refs.filter((r) => states.get(r) === 'aucune' || states.get(r) === 'nouvelle'))
+    phase = 'bilan'
+    feedback('fin')
+    window.scrollTo(0, 0)
+  }
+  function toggle(ref: string) {
+    const c = new Set(choice)
+    if (c.has(ref)) c.delete(ref)
+    else c.add(ref)
+    choice = c
+  }
+  async function addChosen() {
+    added = await addStoryWords([...choice])
+    const m = new Map(states)
+    for (const r of choice) m.set(r, 'prioritaire')
+    states = m
+    choice = new Set()
+  }
+  function reread() {
+    page = 0
+    phase = 'lire'
+    window.scrollTo(0, 0)
+  }
+  const SHORT: Record<string, string> = { andrei: 'Andrei', bunica: 'Bunica', cumatra: 'Tania', nicu: 'Nea Nicu', lilia: 'Lilia', nanas: 'Nașul', leo: 'Léo' }
+  const nameOf = (b: StoryBlock): string => b.name ?? SHORT[b.who ?? ''] ?? b.who ?? ''
+</script>
+
+{#if !story}
+  <section class="card"><p>Cette histoire n’existe pas.</p><a href="#/lire/histoires">Retour aux histoires</a></section>
+{:else if phase === 'lire'}
+  <section class="reader" style={`--read-size: ${size}px`}>
+    <header class="top">
+      <a href="#/lire/histoires" class="round" aria-label="Retour aux histoires">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+      </a>
+      <div class="titles">
+        <h1 lang="ro">{story.title}</h1>
+        <span class="muted s12">{story.level} · {story.where} · paragraphe {page + 1} sur {pages.length}</span>
+      </div>
+      <button class="round aa" onclick={cycleSize} aria-label={`Taille du texte : ${size} pixels`}>Aa</button>
+    </header>
+    <div class="progress" aria-hidden="true"><span style={`width: ${Math.round((100 * (page + 1)) / pages.length)}%`}></span></div>
+
+    <div class="text">
+      {#each pages.slice(0, page + 1) as g, pi}
+        <div class="page" id={`p${pi}`}>
+          {#each g as bi}
+            {@const b = story.blocks[bi]}
+            {#if !b.who}
+              <p lang="ro" class="para" class:on={speaking === bi || (pi === page && speaking === null && pi > 0 && bi === g[0])}>
+                {#each segments(b.ro) as seg}
+                  {#if seg.key}
+                    {@const w = story.words[seg.key]}
+                    <button class="w" class:k={learned(w?.ref)} class:open={open?.key === seg.key && open.block === bi} onclick={() => tap(seg.key!, bi)}>{seg.t}</button>
+                  {:else}{seg.t}{/if}
+                {/each}
+                {#if showFr}<span class="fr">{frNb(b.fr)}</span>{/if}
+              </p>
+            {:else}
+              {@const right = b.who === 'leo'}
+              <div class="line" class:right>
+                <div class="who">
+                  {#if b.who !== 'leo' && ALLIES.has(b.who as never)}
+                    <img src={allySprite(b.who as never, speaking === bi ? 'parle' : b.mood ?? 'content')} alt="" width="38" height="41" />
+                  {:else}
+                    <span class="init" class:leo={b.who === 'leo'} aria-hidden="true">{nameOf(b).slice(0, 1)}</span>
+                  {/if}
+                  <span>{nameOf(b)}</span>
+                </div>
+                <div class="bubble" class:on={speaking === bi}>
+                  <span lang="ro">
+                    {#each segments(b.ro) as seg}
+                      {#if seg.key}
+                        {@const w = story.words[seg.key]}
+                        <button class="w" class:k={learned(w?.ref)} class:open={open?.key === seg.key && open.block === bi} onclick={() => tap(seg.key!, bi)}>{seg.t}</button>
+                      {:else}{seg.t}{/if}
+                    {/each}
+                  </span>
+                  {#if showFr}<span class="fr">{frNb(b.fr)}</span>{/if}
+                </div>
+              </div>
+            {/if}
+          {/each}
+        </div>
+      {/each}
+      {#if page === 0}
+        <p class="hint muted s13">Touche un mot souligné pour sa traduction. L’accent de la voix est celui du roumain standard.</p>
+      {/if}
+      {#if story.md && page === pages.length - 1}
+        <p class="md s13"><b>MD</b> {story.md.note}</p>
+      {/if}
+    </div>
+
+    <div class="player">
+      {#if canSpeak()}
+        <button class="ghost" onclick={replay} aria-label="Réécouter la page">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+        </button>
+        <button class="play" onclick={playPage} aria-label={playing ? 'Pause' : 'Écouter la page'}>
+          {#if playing}
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+          {:else}
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>
+          {/if}
+        </button>
+        <button class="chip" aria-pressed={slow} onclick={() => (slow = !slow)} aria-label="Vitesse de lecture">{slow ? '0,8×' : '1×'}</button>
+      {/if}
+      <span class="grow"></span>
+      <button class="chip" aria-pressed={showFr} onclick={() => (showFr = !showFr)} aria-label="Afficher le français">FR</button>
+      <button class="btn suite" onclick={next}>{page < pages.length - 1 ? 'Suite' : 'Questions'}</button>
+    </div>
+  </section>
+
+  {#if open}
+    {@const w = story.words[open.key]}
+    {@const it = w?.ref ? ALL_ITEMS.get(w.ref) : undefined}
+    <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
+    <div class="veil" onclick={() => (open = null)}></div>
+    <div class="sheet" role="dialog" aria-label={`Mot : ${open.key}`}>
+      <span class="grip" aria-hidden="true"></span>
+      <div class="sh-head">
+        <span class="sh-w" lang="ro">{segments(`[${open.key}]`)[0].t}</span>
+        {#if canSpeak()}
+          <button class="round" aria-label="Écouter" onclick={() => speakRo(open!.key, { rate: slow ? 0.8 : 1 })}>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>
+          </button>
+        {/if}
+      </div>
+      <span class="sh-fr">{frNb(w?.fr ?? '')}</span>
+      {#if it}
+        <div class="sh-base">
+          <span class="label">Forme de base</span>
+          <span lang="ro"><b>{it.ro}</b></span>
+          <span class="muted s13">{frNb(it.fr)}</span>
+          {#if it.md}<span class="s12"><b class="mdtag">MD</b> {it.md.note}</span>{/if}
+        </div>
+        {@const st = states.get(it.id) ?? 'aucune'}
+        {#if st === 'apprise'}
+          <span class="in">Déjà dans tes révisions</span>
+        {:else if st === 'prioritaire'}
+          <span class="in">Ajouté : il arrive en tête de tes nouvelles cartes.</span>
+        {:else}
+          <button class="btn block big" onclick={() => addNow(it.id)}>{st === 'nouvelle' ? 'Le réviser en priorité' : 'Ajouter aux révisions'}</button>
+          <span class="muted s12 c">{st === 'nouvelle' ? 'Ce mot attend déjà dans tes nouvelles cartes : il passera en tête.' : 'Tu peux aussi l’ajouter à la fin, avec les autres mots touchés.'}</span>
+        {/if}
+      {:else}
+        <span class="muted s12">Mot d’usage ou nom propre : pas de carte de révision.</span>
+      {/if}
+    </div>
+  {/if}
+{:else if phase === 'questions'}
+  {@const q = qs[qi]}
+  <section class="quest">
+    <header class="top">
+      <button class="round" aria-label="Revenir à la lecture" onclick={() => (phase = 'lire')}>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+      </button>
+      <div class="titles"><h1 lang="ro">{story.title}</h1><span class="muted s12">Question {qi + 1} sur {qs.length}</span></div>
+    </header>
+    <div class="steps" aria-hidden="true">
+      {#each qs as _, i}<span class:ok={results[i] === true} class:ko={results[i] === false} class:cur={i === qi && results[i] === undefined}></span>{/each}
+    </div>
+    <div class="ask">
+      <img src={allySprite(story.ally, 'pensif')} alt="" width="56" height="60" />
+      <div class="ask-b"><span lang="ro" class="ask-q">{q.q}</span><span class="muted s13">{frNb(q.fr)}</span></div>
+    </div>
+    <div class="opts" role="radiogroup" aria-label="Réponses">
+      {#each q.options as o, i}
+        <button role="radio" aria-checked={picked === i} class="opt" class:good={picked !== null && i === q.answer} class:bad={picked === i && i !== q.answer} disabled={picked !== null && picked !== i && i !== q.answer} onclick={() => choose(i)}>
+          <span lang="ro">{o}</span>
+          {#if picked !== null && i === q.answer}<span class="tick" aria-hidden="true">✓</span>{/if}
+        </button>
+      {/each}
+    </div>
+    {#if picked !== null}
+      <div class="verdict" class:ko={picked !== q.answer} role="status">
+        <b>{picked === q.answer ? 'Juste !' : 'Pas tout à fait.'}</b>
+        <span lang="ro">« {q.proof} »</span>
+        <span class="muted s12">La phrase du texte qui donne la réponse.</span>
+      </div>
+      <span class="grow"></span>
+      <button class="btn block big" onclick={nextQuestion}>{qi < qs.length - 1 ? 'Continuer' : 'Voir le bilan'}</button>
+    {/if}
+  </section>
+{:else}
+  <section class="bilan">
+    <div class="b-head">
+      <Cigogne humeur={good === qs.length ? 'fiere' : good >= qs.length / 2 ? 'contente' : 'encourage'} taille={84} />
+      <div class="col">
+        <span class="label">Histoire terminée</span>
+        <span class="b-t" lang="ro">{story.title}</span>
+        <span class="muted s14">{good} question{good > 1 ? 's' : ''} sur {qs.length} · {wordCount(story)} mots lus</span>
+      </div>
+    </div>
+    <div class="frise" aria-hidden="true"></div>
+    <div class="gains">
+      <div class="gain"><span class="g-n xp">+{xp} XP</span><span class="muted s12">{xp ? 'sur les bonnes réponses' : 'pas d’XP cette fois'}</span></div>
+      <div class="gain"><span class="g-n"><Leu size={22} /> +{lei} lei</span><span class="muted s12">{lei ? '1re lecture' : 'déjà lue'}</span></div>
+    </div>
+    <div class="words">
+      <span class="label">Les mots que tu as touchés ({touched.length})</span>
+      {#if !touched.length}
+        <span class="muted s13">Aucun cette fois. À la relecture, touche les mots qui te résistent.</span>
+      {/if}
+      {#each touched as k}
+        {@const w = story.words[k]}
+        {@const it = w?.ref ? ALL_ITEMS.get(w.ref) : undefined}
+        <div class="wrow">
+          <span class="col"><b lang="ro">{it?.ro ?? k}</b><span class="muted s13">{it?.fr ?? w?.fr}</span></span>
+          {#if !it}
+            <span class="muted s12">sans carte</span>
+          {:else if states.get(it.id) === 'apprise' || states.get(it.id) === 'prioritaire'}
+            <span class="muted s12">{states.get(it.id) === 'apprise' ? 'dans tes cartes' : 'ajouté'}</span>
+          {:else}
+            <button class="box" role="checkbox" aria-checked={choice.has(it.id)} aria-label={`Ajouter ${it.ro}`} onclick={() => toggle(it.id)}>{choice.has(it.id) ? '✓' : ''}</button>
+          {/if}
+        </div>
+      {/each}
+    </div>
+    <span class="grow"></span>
+    {#if added}<p class="in" role="status">{added} mot{added > 1 ? 's' : ''} ajouté{added > 1 ? 's' : ''} : {added > 1 ? 'ils arrivent' : 'il arrive'} en tête de tes nouvelles cartes.</p>{/if}
+    {#if choice.size}
+      <button class="btn block big" onclick={addChosen}>Ajouter {choice.size} mot{choice.size > 1 ? 's' : ''} aux révisions</button>
+    {:else}
+      <button class="btn block big" onclick={() => go('lire', 'histoires')}>Autres histoires</button>
+    {/if}
+    <button class="link" onclick={reread}>Relire l’histoire</button>
+  </section>
+{/if}
+
+<style>
+  .s12 { font-size: 12.5px; } .s13 { font-size: 13px; } .s14 { font-size: 14px; }
+  .grow { flex: 1; }
+  .col { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .round { width: 44px; height: 44px; flex: none; display: grid; place-items: center; border-radius: 999px; background: var(--surface); border: 0; color: var(--text); cursor: pointer; text-decoration: none; }
+  .aa { font-size: 13px; font-weight: 700; color: var(--text-2); }
+  .top { display: flex; align-items: center; gap: 10px; }
+  .titles { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+  .titles h1 { margin: 0; font-size: 20px; line-height: 1.2; }
+  .progress { height: 5px; background: var(--surface); border-radius: 99px; overflow: hidden; margin-top: 8px; }
+  .progress span { display: block; height: 100%; background: var(--ocre); border-radius: 99px; transition: width .3s; }
+
+  .reader { display: flex; flex-direction: column; min-height: calc(100dvh - 40px - env(safe-area-inset-top)); }
+  .text { flex: 1; padding: 22px 2px 120px; display: flex; flex-direction: column; gap: 22px; }
+  .page { display: flex; flex-direction: column; gap: 22px; scroll-margin-top: 12px; }
+  .para { margin: 0; font-family: 'Literata', Georgia, serif; font-size: var(--read-size); line-height: 1.75; letter-spacing: .005em; color: #efe6da; padding-left: 16px; }
+  .para.on { border-left: 3px solid var(--ocre); padding: 6px 0 6px 13px; background: rgba(233, 184, 114, .06); border-radius: 0 10px 10px 0; }
+  .fr { display: block; margin-top: 6px; font-family: var(--font-text); font-size: 14px; line-height: 1.45; color: var(--text-2); }
+  .w { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; border-bottom: 1.5px dotted var(--text-2); }
+  .w.k { color: var(--ocre); border-bottom-color: var(--ocre); }
+  .w.open { background: var(--ocre); color: var(--bg); border-radius: 4px; border-bottom-color: transparent; padding: 0 3px; }
+  .line { display: flex; gap: 8px; align-items: flex-start; }
+  .line.right { flex-direction: row-reverse; }
+  .who { width: 50px; flex: none; display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 10.5px; color: var(--text-2); text-align: center; }
+  .who img { image-rendering: pixelated; }
+  .init { width: 38px; height: 38px; border-radius: 99px; background: var(--surface-2); border: 1px solid var(--line); display: grid; place-items: center; font-weight: 700; color: var(--text); }
+  .init.leo { background: var(--accent-btn); border-color: var(--accent-btn); color: #fff; }
+  .bubble { flex: 1; min-width: 0; background: var(--surface-2); border: 1px solid var(--line); border-radius: 14px; padding: 10px 13px; font-size: 16px; line-height: 1.5; }
+  .line.right .bubble { background: var(--surface); }
+  .bubble.on { border-color: var(--ocre); }
+  .hint { margin: 0; padding-left: 16px; }
+  .md { margin: 0; padding: 10px 12px; background: var(--surface); border-radius: 10px; color: var(--text-2); }
+  .md b, .mdtag { color: var(--ocre); font-size: 11px; letter-spacing: .04em; }
+  .player { position: fixed; left: 12px; right: 12px; bottom: calc(10px + env(safe-area-inset-bottom)); max-width: 616px; margin: 0 auto; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 8px; display: flex; align-items: center; gap: 8px; box-shadow: 0 8px 24px rgba(0, 0, 0, .35); }
+  .ghost { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; cursor: pointer; }
+  .play { width: 52px; height: 52px; flex: none; display: grid; place-items: center; border-radius: 99px; background: var(--accent-btn); border: 0; cursor: pointer; }
+  .chip { min-height: 36px; min-width: 44px; font-size: 13px; font-weight: 700; color: var(--text-2); background: none; border: 1px solid var(--line); border-radius: 99px; padding: 0 10px; cursor: pointer; }
+  .chip[aria-pressed='true'] { color: var(--text); border-color: var(--ocre); }
+  .suite { min-height: 48px; padding: 0 16px; }
+
+  .veil { position: fixed; inset: 0; background: rgba(10, 7, 5, .55); z-index: 20; }
+  .sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 21; max-width: 640px; margin: 0 auto; background: var(--surface); border-top: 1px solid var(--line); border-radius: 20px 20px 0 0; padding: 10px 20px calc(22px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 12px; }
+  .grip { width: 40px; height: 4px; border-radius: 99px; background: var(--line); align-self: center; }
+  .sh-head { display: flex; align-items: center; gap: 10px; }
+  .sh-w { flex: 1; font-family: var(--font-title); font-size: 26px; font-weight: 700; }
+  .sh-fr { font-size: 17px; }
+  .sh-base { background: var(--surface-2); border-radius: 12px; padding: 10px 12px; display: flex; flex-direction: column; gap: 3px; }
+  .big { min-height: 56px; font-family: var(--font-title); font-size: 18px; font-weight: 700; box-shadow: 0 4px 0 rgba(0, 0, 0, .35); }
+  .c { text-align: center; }
+  .in { margin: 0; font-size: 14px; font-weight: 600; color: var(--juste); text-align: center; }
+
+  .quest, .bilan { display: flex; flex-direction: column; gap: 14px; min-height: calc(100dvh - 40px - env(safe-area-inset-top)); padding-bottom: env(safe-area-inset-bottom); }
+  .steps { display: flex; gap: 6px; }
+  .steps span { flex: 1; height: 6px; border-radius: 99px; background: var(--surface); }
+  .steps .ok { background: var(--juste); } .steps .ko { background: var(--accent); } .steps .cur { background: var(--ocre); }
+  .ask { display: flex; gap: 12px; align-items: flex-end; margin-top: 8px; }
+  .ask img { image-rendering: pixelated; flex: none; }
+  .ask-b { flex: 1; background: var(--surface-2); border-radius: 14px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; }
+  .ask-q { font-size: 18px; font-weight: 700; line-height: 1.35; }
+  .opts { display: flex; flex-direction: column; gap: 10px; }
+  .opt { display: flex; align-items: center; gap: 10px; text-align: left; min-height: 52px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; font-size: 16px; cursor: pointer; color: var(--text); }
+  .opt span:first-child { flex: 1; }
+  .opt.good { border: 2px solid var(--juste); background: rgba(143, 196, 137, .12); font-weight: 600; }
+  .opt.bad { border: 2px solid var(--accent); background: rgba(239, 106, 92, .1); }
+  .opt:disabled { opacity: .55; cursor: default; }
+  .tick { width: 22px; height: 22px; border-radius: 99px; background: var(--juste); color: var(--bg); display: grid; place-items: center; font-size: 13px; font-weight: 800; }
+  .verdict { background: rgba(143, 196, 137, .1); border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; gap: 3px; }
+  .verdict b { color: var(--juste); }
+  .verdict.ko { background: rgba(239, 106, 92, .08); }
+  .verdict.ko b { color: var(--accent); }
+
+  .b-head { display: flex; gap: 14px; align-items: center; padding-top: 10px; }
+  .b-t { font-family: var(--font-title); font-size: 24px; font-weight: 700; }
+  .gains { display: flex; gap: 10px; }
+  .gain { flex: 1; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px; display: flex; flex-direction: column; }
+  .g-n { font-family: var(--font-title); font-size: 24px; font-weight: 700; display: flex; align-items: center; gap: 6px; }
+  .g-n.xp { color: var(--ocre); }
+  .words { display: flex; flex-direction: column; }
+  .wrow { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .box { width: 28px; height: 28px; flex: none; border-radius: 7px; border: 2px solid var(--line); background: none; color: var(--bg); font-weight: 800; cursor: pointer; }
+  .box[aria-checked='true'] { background: var(--ocre); border-color: var(--ocre); }
+  .link { background: none; border: 0; color: var(--text-2); font-size: 14px; padding: 10px; text-decoration: underline; cursor: pointer; }
+</style>

@@ -51,7 +51,18 @@ export async function collectEvents(base: BarzaDB = db, since?: Date): Promise<X
     }
     prev.set(l.cardId, l.reviewedAt)
   }
+  // Histoires (v0.16) : une question déjà réussie un jour précédent rapporte moitié moins (anti-« farming »).
+  const histDone = new Map<string, number>()
+  const histAll = since ? await base.attempts.filter((a) => a.exercise.startsWith('hist:')).toArray() : attempts
+  for (const a of histAll)
+    if (a.correct && a.exercise.startsWith('hist:')) histDone.set(a.exercise, Math.min(histDone.get(a.exercise) ?? Infinity, a.at.getTime()))
   for (const a of attempts) {
+    if (a.exercise.startsWith('hist:')) {
+      const first = histDone.get(a.exercise)
+      const e = attemptEvent(a, levels.get(a.itemId), first !== undefined && dayKey(new Date(first)) < dayKey(a.at))
+      if (e) out.push(e)
+      continue
+    }
     const tense = conjTenseOf(a.exercise)
     const mastered = tense ? masteredConj.has(skillId('conj', a.itemId, tense)) && !a.exercise.startsWith('conj-tableau:') : a.exercise.startsWith('qcm') || ['taper', 'trous', 'ordre'].includes(a.exercise) ? masteredItems.has(a.itemId) : false
     const e = attemptEvent(a, levels.get(a.itemId), mastered)

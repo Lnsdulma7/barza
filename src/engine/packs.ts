@@ -23,10 +23,12 @@ export function compareSemver(a: string, b: string): number {
 /**
  * Cartes RO→FR à créer pour un pack : une par élément qui n'en a pas encore.
  * Les cartes existantes (et donc la progression) ne sont jamais touchées.
+ * Pack « à la demande » (`optIn`) : aucune carte, elles naissent quand l'apprenant ajoute un mot.
  * Les `createdAt` sont espacés d'1 ms pour garder l'ordre du pack dans la file des nouvelles.
  */
 export function cardsToCreate(pack: Pack, existingIds: Set<string>, now: Date): StoredCard[] {
   const out: StoredCard[] = []
+  if (pack.pack.optIn) return out
   let i = 0
   for (const item of pack.items) {
     if (!isCardItem(item)) continue
@@ -36,10 +38,16 @@ export function cardsToCreate(pack: Pack, existingIds: Set<string>, now: Date): 
   return out
 }
 
-/** Index id → élément pour tous les packs installés. */
-export function indexItems(packs: Pack[]): Map<string, CardItem> {
+/**
+ * Index id → élément pour tous les packs installés. Avec `carded` (éléments qui ont une carte), les mots
+ * d'un pack « à la demande » sans carte sont laissés de côté : ils n'entrent ni dans le quiz, ni dans
+ * Mes cartes, ni dans les statistiques tant que l'apprenant ne les a pas ajoutés.
+ */
+export function indexItems(packs: Pack[], carded?: Set<string>): Map<string, CardItem> {
   const m = new Map<string, CardItem>()
-  for (const p of packs) for (const it of p.items) if (isCardItem(it)) m.set(it.id, it)
+  for (const p of packs)
+    for (const it of p.items)
+      if (isCardItem(it) && (!carded || !p.pack.optIn || carded.has(it.id))) m.set(it.id, it)
   return m
 }
 

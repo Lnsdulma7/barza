@@ -81,6 +81,7 @@ const LABEL: Record<string, string> = {
   'lei:boss': 'Boss vaincu',
   'lei:coffre': 'Trouvé dans un coffre',
   'lei:succes': 'Succès débloqué',
+  'lei:histoire': 'Histoire lue',
 }
 const toGain = (e: XpEntry): LeiGain => ({ reason: e.reason, amount: e.amount, label: LABEL[e.reason] ?? e.reason })
 
