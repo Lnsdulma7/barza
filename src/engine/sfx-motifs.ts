@@ -6,6 +6,8 @@ export type SfxEvent =
   | 'juste' | 'faux' | 'presque' | 'combo' | 'objectif' | 'gel'
   // Branchés plus tard : voyage (v0.12), boss et coffres (v0.13).
   | 'etape' | 'victoire' | 'echec' | 'coffre'
+  // v0.14 : scintillement doux, rejoué tant qu'un coffre est fermé.
+  | 'coffre-boucle'
   // v0.12.1 : fin d'une session, d'un quiz, d'une leçon ou d'un exercice.
   | 'fin'
   // v0.12.5 : musique d'ouverture, calée sur l'animation « Point de croix ».
@@ -44,7 +46,10 @@ export const MOTIFS: Record<SfxEvent, Motif> = {
   // « Point par point » (A, choisi par Léo le 2026-12-10) : une note par rang du losange qui se brode
   // (0, 0,24, 0,40, 0,48 s), un accord quand Barza surgit (0,6 s), une dernière note quand le titre monte.
   ouverture: { notes: [[62, 0, 0.5], [65, 0.24, 0.55], [69, 0.4, 0.6], [74, 0.48, 0.65], [74, 0.6, 0.42, 1.6], [78, 0.6, 0.42, 1.6], [81, 0.6, 0.42, 1.6], [86, 0.92, 0.28, 1.2]] },
-  coffre: { notes: [[72, 0, 0.4], [74, 0.035, 0.42], [76, 0.07, 0.44], [79, 0.105, 0.46], [81, 0.14, 0.48], [84, 0.175, 0.5], [86, 0.21, 0.52], [88, 0.245, 0.55], [96, 0.42, 0.6, 1.6], [100, 0.5, 0.55, 1.8]] },
+  // « Miroitement » (L1, choisi par Léo le 2026-12-11) : deux notes de bois voilées, trois clochettes au-dessus ; rejoué toutes les 1,8 s.
+  'coffre-boucle': { frost: true, notes: [[84, 0, 0.12], [91, 0.5, 0.1]], bells: [[96, 0.1, 0.32], [103, 0.32, 0.26], [100, 0.78, 0.28], [108, 1.0, 0.22, 1.4]] },
+  // « Trésor » (O2, choisi par Léo le 2026-12-11) : « toc » grave du couvercle, trois marches, accord chaud et étincelle.
+  coffre: { notes: [[48, 0, 0.8, 0.8], [60, 0, 0.5, 0.8], [72, 0.2, 0.5], [76, 0.32, 0.55], [79, 0.44, 0.6], [76, 0.6, 0.5, 2.6], [79, 0.6, 0.5, 2.6], [84, 0.6, 0.75, 2.6]], bells: [[96, 0.6, 0.6, 1.4], [103, 0.82, 0.5, 1.6]] },
 }
 
 /** Vibrations (API Vibration), en ms. 0 = aucune. */
@@ -59,7 +64,9 @@ export const VIBRATIONS: Record<SfxEvent, number | number[]> = {
   etape: [30, 60, 30],
   victoire: [30, 60, 30, 60, 80],
   echec: 30,
-  coffre: [15, 30, 15, 30, 40],
+  // Demande de Léo (2026-12-11) : un coup franc sur le « toc » du couvercle, puis un frisson plus long (200 ms de vibration en tout, contre 70 avant).
+  coffre: [70, 50, 40, 50, 90],
+  'coffre-boucle': 0,
   fin: [30, 60, 30, 60, 80],
   ouverture: 0,
 }

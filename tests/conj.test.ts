@@ -127,7 +127,7 @@ describe('sprint, roulette, boss, choix du temps', () => {
     }
   })
 
-  it('le boss pose 20 questions sur les irréguliers, 3 cœurs, presque juste gratuit', () => {
+  it('le boss pose 20 questions sur les irréguliers, 3 erreurs au plus, presque juste gratuit', () => {
     const qs = bossPrompts(verbs, seededRng(4))
     expect(qs).toHaveLength(BOSS_SIZE)
     expect(qs.every((q) => V(q.verbId.slice(10)).boss && ['prezent', 'perfectCompus'].includes(q.tense))).toBe(true)
@@ -135,12 +135,14 @@ describe('sprint, roulette, boss, choix du temps', () => {
     s = answerBoss(s, 'presque', 20)
     s = answerBoss(s, 'faux', 20)
     s = answerBoss(s, 'faux', 20)
-    expect(s).toMatchObject({ hearts: 1, done: false })
+    s = answerBoss(s, 'faux', 20, true)
     s = answerBoss(s, 'faux', 20)
-    expect(s).toMatchObject({ hearts: 0, done: true, won: false })
+    expect(s).toMatchObject({ hearts: 0, done: false })
+    s = answerBoss(s, 'faux', 20)
+    expect(s).toMatchObject({ hearts: -1, done: true, won: false })
     let w = startBoss()
-    for (let i = 0; i < 20; i++) w = answerBoss(w, i < 2 ? 'faux' : 'juste', 20)
-    expect(w).toMatchObject({ done: true, won: true, correct: 18 })
+    for (let i = 0; i < 20; i++) w = answerBoss(w, i < 3 ? 'faux' : 'juste', 20)
+    expect(w).toMatchObject({ done: true, won: true, correct: 17 })
   })
 
   it('une phrase à choix met la bonne réponse parmi les choix, avec majuscule en début de phrase', () => {

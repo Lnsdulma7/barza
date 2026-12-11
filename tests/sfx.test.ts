@@ -8,8 +8,8 @@ const ANSWERS: SfxEvent[] = ['juste', 'presque', 'faux']
 const total = (p: number | number[]) => (Array.isArray(p) ? p.reduce((a, b) => a + b, 0) : p)
 
 describe('motifs sonores', () => {
-  it('couvre les 12 événements, notes triées et vélocités raisonnables', () => {
-    expect(EVENTS.sort()).toEqual(['coffre', 'combo', 'echec', 'etape', 'faux', 'fin', 'gel', 'juste', 'objectif', 'ouverture', 'presque', 'victoire'])
+  it('couvre les 13 événements, notes triées et vélocités raisonnables', () => {
+    expect(EVENTS.sort()).toEqual(['coffre', 'coffre-boucle', 'combo', 'echec', 'etape', 'faux', 'fin', 'gel', 'juste', 'objectif', 'ouverture', 'presque', 'victoire'])
     for (const ev of EVENTS) {
       const notes = MOTIFS[ev].notes
       expect(notes.length).toBeGreaterThan(0)
@@ -26,7 +26,8 @@ describe('motifs sonores', () => {
   it('les sons de réponse sont courts, le combo reste sous 1,3 s, tout sous 1,8 s', () => {
     for (const t of TIMBRES) {
       for (const ev of ANSWERS) expect(motifDuration(ev, t)).toBeLessThan(1)
-      for (const ev of EVENTS) expect(motifDuration(ev, t)).toBeLessThanOrEqual(1.8)
+      // L'ouverture du coffre (« Trésor », choisi par Léo) peut résonner un peu plus : rien ne l'attend derrière.
+      for (const ev of EVENTS) expect(motifDuration(ev, t)).toBeLessThanOrEqual(ev === 'coffre' ? 2.1 : 1.8)
       expect(motifDuration('combo', t)).toBeLessThan(1.3)
     }
   })

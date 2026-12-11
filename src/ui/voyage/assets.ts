@@ -5,12 +5,13 @@ import { ALLIES } from '../../db/journey-data'
 
 const url = (m: Record<string, string>) => Object.fromEntries(Object.entries(m).map(([k, v]) => [k.replace(/^.*\/|\.svg$/g, ''), v]))
 const ALLY_SVG = url(import.meta.glob('../../assets/allies/*.svg', { eager: true, query: '?url', import: 'default' }))
-const BOSS_SVG = url(import.meta.glob('../../assets/boss/*-defi.svg', { eager: true, query: '?url', import: 'default' }))
+const BOSS_SVG = url(import.meta.glob('../../assets/boss/*.svg', { eager: true, query: '?url', import: 'default' }))
 const ICON_SVG = url(import.meta.glob('../../assets/icones/*.svg', { eager: true, query: '?url', import: 'default' }))
 
 export type AllyMood = 'content' | 'parle' | 'surpris' | 'pensif'
 export const allySprite = (id: AllyId, mood: AllyMood = 'content') => ALLY_SVG[`${id}-${mood}`]
-export const bossSprite = (id: string) => BOSS_SVG[`${id}-defi`]
+export type BossMood = 'defi' | 'moqueur' | 'touche' | 'vaincu'
+export const bossSprite = (id: string, mood: BossMood = 'defi') => BOSS_SVG[`${id}-${mood}`] ?? BOSS_SVG[`${id}-defi`]
 export const iconUrl = (id: IconId) => ICON_SVG[id]
 
 /** Lit une réplique avec la voix de l'allié (hauteur et débit propres). */

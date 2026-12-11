@@ -224,12 +224,15 @@ export function startBoss(): BossState {
   return { index: 0, hearts: BOSS_HEARTS, correct: 0, done: false, won: false }
 }
 
-/** « Presque juste » (diacritiques) ne coûte pas de cœur. */
-export function answerBoss(s: BossState, verdict: Verdict, total: number): BossState {
-  const hearts = verdict === 'faux' ? s.hearts - 1 : s.hearts
+/**
+ * « Presque juste » (diacritiques) ne coûte rien. `hearts` = erreurs encore permises : 3 erreurs au plus, la 4e fait
+ * perdre (règle commune aux boss, VALIDÉE le 2026-12-11). Une erreur évitée par un objet (`saved`) ne compte pas.
+ */
+export function answerBoss(s: BossState, verdict: Verdict, total: number, saved = false): BossState {
+  const hearts = verdict === 'faux' && !saved ? s.hearts - 1 : s.hearts
   const correct = s.correct + (verdict === 'faux' ? 0 : 1)
   const index = s.index + 1
-  const lost = hearts <= 0
+  const lost = hearts < 0
   const done = lost || index >= total
   return { index, hearts, correct, done, won: done && !lost }
 }

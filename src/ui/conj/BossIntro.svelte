@@ -45,17 +45,14 @@
 
   <div class="cj-card facts">
     <div><span class="muted">Épreuve</span><span class="b">{BOSS_SIZE} questions à taper</span></div>
-    <div><span class="muted">Droit à l'erreur</span>
-      <span class="hearts" role="img" aria-label="{BOSS_HEARTS} cœurs">
-        {#each Array(BOSS_HEARTS) as _}<svg width="18" height="18" viewBox="0 0 24 24" fill="var(--accent)" aria-hidden="true"><path d="M12 21s-7-4.4-9.3-9A5 5 0 0 1 12 6a5 5 0 0 1 9.3 6c-2.3 4.6-9.3 9-9.3 9z"/></svg>{/each}
-      </span>
-    </div>
-    <div><span class="muted">Récompense</span><span class="b ocre">La grappe de raisin{$won ? ' (gagnée)' : ''}</span></div>
+    <div><span class="muted">Droit à l'erreur</span><span class="b">{BOSS_HEARTS} erreurs au plus</span></div>
+    <div><span class="muted">Tes cœurs</span><span class="b">une erreur = un cœur</span></div>
+    <div><span class="muted">1re victoire</span><span class="b ocre">{$won ? 'Coffre gagné' : 'Coffre · 40 lei'}</span></div>
   </div>
 
   <p class="muted note">
     {#if unlocked}
-      Débloqué. Les erreurs de diacritiques ne coûtent pas de cœur, et tu peux retenter autant que tu veux.
+      Débloqué. Les erreurs de diacritiques ne coûtent rien, et tu peux retenter autant que tu veux. Après la 1re victoire, chaque victoire a 1 chance sur 3 de lâcher un objet (une fois par jour).
     {:else}
       Se débloque quand tu réussis {Math.round(BOSS_UNLOCK * 100)} % de ces tableaux (présent et passé composé). Tu en es à {Math.round(progress * 100)} %.
     {/if}
@@ -83,7 +80,6 @@
   .facts > div { display: flex; justify-content: space-between; align-items: center; }
   .b { font-weight: 600; }
   .ocre { color: var(--ocre); }
-  .hearts { display: flex; gap: 4px; }
   .note { font-size: 13px; text-align: center; margin: 0; }
   .grow { flex: 1; }
   .later { min-height: 44px; background: none; border: 0; color: var(--text-2); font-size: 14px; font-weight: 600; cursor: pointer; }

@@ -23,6 +23,10 @@
   import { loseHeart } from '../../db/hearts-data'
   import PlusDeCoeurs from '../coeurs/PlusDeCoeurs.svelte'
   import PerteCoeur from '../coeurs/PerteCoeur.svelte'
+  import ObjetsBarre from '../objets/ObjetsBarre.svelte'
+  import ProtectionMsg from '../objets/Protection.svelte'
+  import { ObjetsSession } from '../objets/session.svelte'
+  import { lanternKeep, lanternStart, type Protection } from '../../engine/objets'
   import CoeursFin from '../coeurs/CoeursFin.svelte'
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import { heartsLive } from '../coeurs/store'
@@ -54,12 +58,25 @@
   let reste = $state<number | undefined>(undefined)
   let gate = $state(false)
   type Saved = { quiz: QuizState; items: CardItem[]; since: number; lost: number }
+  // Objets (v0.14) : bouclier, lanterne, fer à cheval.
+  const obj = new ObjetsSession()
+  let keep = $state<Set<number> | undefined>(undefined)
+  let hint = $state<string | undefined>(undefined)
+  let prot = $state<Protection | undefined>(undefined)
+
+  function onLantern() {
+    if (!q) return
+    if (q.choices) keep = lanternKeep(q.choices.map((_, i) => i), (i) => i === q!.answerIndex, seededRng(Date.now()))
+    else if (q.tiles) hint = q.answer.split(' ')[0]
+    else hint = lanternStart(q.accepted?.[0] ?? q.answer)
+  }
 
   async function setup() {
     loading = true
     since = new Date()
     lostHearts = 0
     gate = false
+    obj.reset()
     const [ctx, config] = await Promise.all([loadReviewContext(), loadQuizConfig()])
     const rng = seededRng(Date.now())
     const pool = [...ctx.items.values()]
@@ -137,6 +154,9 @@
 
   function resetAnswer() {
     reste = undefined
+    keep = undefined
+    hint = undefined
+    prot = undefined
     picked = undefined
     typed = ''
     placed = []
@@ -156,8 +176,11 @@
     title = verdictTitle(verdict, verdict === 'juste' ? quiz.combo + 1 : 0, { gaveUp })
     answerFeedback(verdict)
     if (verdict === 'faux') {
-      lostHearts += 1
-      reste = await loseHeart()
+      prot = await obj.miss(q.key)
+      if (!prot) {
+        lostHearts += 1
+        reste = await loseHeart()
+      }
     }
     queued = await recordQuizAnswer($state.snapshot(q) as Question, verdict, given)
   }
@@ -247,7 +270,7 @@
       </div>
     </div>
     <div class="frise" aria-hidden="true"></div>
-    <XpFin {since} />
+    <XpFin {since} cap={obj.cap} />
     <CoeursFin lost={lostHearts} />
 
     {#if quiz.bestCombo >= 3}
@@ -288,6 +311,7 @@
       </span>
       <Combo {since} />
     </div>
+    <ObjetsBarre {obj} qKey={verdict ? undefined : q.key} started={done > 0 || !!verdict} onlantern={onLantern} />
 
     <div class="prompt">
       <span class="muted small14">{q.instruction}</span>
@@ -302,6 +326,7 @@
       {:else}
         <span class="big-prompt">{q.prompt}</span>
       {/if}
+      {#if hint && !verdict}<span class="lhint">Lanterne : la réponse commence par <b lang="ro">« {hint}… »</b></span>{/if}
     </div>
 
     <div class="spacer"></div>
@@ -310,7 +335,7 @@
       {#if q.choices}
         <div class="choices" role="radiogroup" aria-label="Propositions">
           {#each q.choices as c, i}
-            <button role="radio" aria-checked={picked === i} class="choice" class:sel={picked === i}
+            <button role="radio" aria-checked={picked === i} class="choice" class:sel={picked === i} class:off={keep && !keep.has(i)} disabled={keep && !keep.has(i)}
               lang={q.kind === 'qcm-fr-ro' ? 'ro' : undefined} onclick={() => (picked = i)}>{c}</button>
           {/each}
         </div>
@@ -345,6 +370,7 @@
       <div class="feedback {title?.tone ?? verdict}" role="status">
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
         {#if reste !== undefined}<PerteCoeur {reste} />{/if}
+        {#if prot}<ProtectionMsg by={prot} />{/if}
         {#if verdict !== 'juste' && !gaveUp}
           <div class="pair"><span class="muted small12">Ta réponse</span><span lang={q.kind === 'qcm-ro-fr' ? undefined : 'ro'} class="strike">{given}</span></div>
         {/if}
@@ -440,6 +466,8 @@
   .listen { flex: none; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); display: grid; place-items: center; cursor: pointer; padding: 0; }
 
   .choices { display: flex; flex-direction: column; gap: 10px; }
+  .choice.off { text-decoration: line-through; opacity: .45; }
+  .lhint { font-size: 13px; color: var(--ocre); }
   .choice { width: 100%; min-height: 56px; text-align: left; padding: 12px 16px; background: var(--surface); color: var(--text); border: 2px solid var(--line); border-radius: 10px; font-size: 16px; font-weight: 500; cursor: pointer; }
   .choice.sel { background: var(--surface-2); border-color: var(--ocre); }
 

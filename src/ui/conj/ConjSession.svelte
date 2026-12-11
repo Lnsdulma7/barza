@@ -22,6 +22,13 @@
   import { loseHeart } from '../../db/hearts-data'
   import PlusDeCoeurs from '../coeurs/PlusDeCoeurs.svelte'
   import PerteCoeur from '../coeurs/PerteCoeur.svelte'
+  import ObjetsBarre from '../objets/ObjetsBarre.svelte'
+  import ProtectionMsg from '../objets/Protection.svelte'
+  import { ObjetsSession } from '../objets/session.svelte'
+  import type { Protection } from '../../engine/objets'
+  import { winBoss } from '../../db/objets-data'
+  import { objetIcon } from '../coeurs/store'
+  import type { BossReward } from '../../engine/objets'
   import CoeursFin from '../coeurs/CoeursFin.svelte'
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import { heartsLive } from '../coeurs/store'
@@ -114,9 +121,17 @@
   let lostHearts = $state(0)
   let reste = $state<number | undefined>(undefined)
   let gate = $state(false)
-  async function heartMiss() {
+  // Objets (v0.14) : bouclier et fer à cheval (pas de lanterne en conjugaison).
+  const obj = new ObjetsSession()
+  let prot = $state<Protection | undefined>(undefined)
+  let loot = $state<(BossReward & { chestKey?: string }) | undefined>(undefined)
+  /** Une erreur : -1 cœur, sauf si un objet la protège. Renvoie true si elle est protégée. */
+  async function heartMiss(key = `q${answered}`): Promise<boolean> {
+    prot = await obj.miss(key)
+    if (prot) return true
     lostHearts += 1
     reste = await loseHeart()
+    return false
   }
   // Pendant un sprint, pas d'interruption : la fenêtre ne s'ouvre qu'avant la première réponse (chrono arrêté).
   let waiting = $derived(mode === 'tableau' ? !cellVerdicts : mode === 'sprint' ? answered === 0 : !verdict)
@@ -134,7 +149,7 @@
   function start() {
     if (!cfg || !ctx) return
     rng = seededRng(Date.now())
-    index = 0; correct = 0; answered = 0; combo = 0; bestCombo = 0; misses = []; history = []; lostHearts = 0; reste = undefined
+    index = 0; correct = 0; answered = 0; combo = 0; bestCombo = 0; misses = []; history = []; lostHearts = 0; reste = undefined; prot = undefined; loot = undefined; obj.reset()
     since = new Date()
     finished = false; newRecord = false; confirmExit = false
     if (mode === 'tableau') {
@@ -208,6 +223,7 @@
     stopSpeech()
     gaveUp = false
     reste = undefined
+    prot = undefined
     index += 1
     if (index >= tables.length) finished = true
     else loadTable()
@@ -219,7 +235,7 @@
     typed = ''
     verdict = null
     gaveUp = false
-    if (mode !== 'sprint') reste = undefined
+    if (mode !== 'sprint') { reste = undefined; prot = undefined }
     if (mode === 'boss') prompt = prompts[boss.index] ?? null
     else prompt = randomPrompt(verbs, cfg!.tenses, rng, prompt ?? undefined)
   }
@@ -241,9 +257,11 @@
     combo = v === 'juste' ? combo + 1 : v === 'presque' ? combo : 0
     bestCombo = Math.max(bestCombo, combo)
     answerFeedback(v)
+    let saved = false
     if (v === 'faux') {
       misses = [...misses, { wrong: typed, right: prompt.expected, what }]
-      heartMiss()
+      if (mode === 'sprint') heartMiss()
+      else saved = await heartMiss()
     }
     const p = $state.snapshot(prompt) as FormPrompt
     recordForm(p, mode, v, typed)
@@ -256,7 +274,7 @@
     title = verdictTitle(v, combo, { gaveUp: giveUp })
     verdict = v
     if (mode === 'boss') {
-      boss = answerBoss(boss, v, total)
+      boss = answerBoss(boss, v, total, saved)
       if (v === 'faux') bossMood = 'encourage'
     }
   }
@@ -292,6 +310,7 @@
     finished = true
     if (boss.won) {
       bossMood = 'fiere'
+      loot = await winBoss('spiridus')
       await recordBossWin()
     } else {
       // Cigogne triste brièvement après un boss raté, puis elle encourage (décision du 2026-12-09).
@@ -324,6 +343,7 @@
     picked = undefined
     verdict = null
     reste = undefined
+    prot = undefined
     if (index >= total) finished = true
   }
 
@@ -425,10 +445,13 @@
       </div>
     </div>
     <div class="frise" aria-hidden="true"></div>
-    {#if total > 0 || mode === 'sprint'}<XpFin {since} /><CoeursFin lost={lostHearts} />{/if}
-    {#if mode === 'boss' && boss.won}
-      <div class="cj-card row-card"><span>La cigogne gagne la grappe de raisin</span><span class="ocre bold">🍇</span></div>
-      <p class="muted small14">L'accessoire sera visible avec le voyage à travers la Moldavie (prochaine phase).</p>
+    {#if total > 0 || mode === 'sprint'}<XpFin {since} cap={obj.cap} /><CoeursFin lost={lostHearts} />{/if}
+    {#if mode === 'boss' && boss.won && loot}
+      {#if loot.chest}
+        <a class="cj-card row-card loot" href="#/profil/coffre/{encodeURIComponent(loot.chestKey ?? '')}"><img src={objetIcon('coffre')} alt="" width="32" height="32" /><span class="grow-t"><b>Coffre de Chișinău</b><span class="muted small12">+{loot.lei} lei · Ouvrir le coffre</span></span></a>
+      {:else if loot.objet}
+        <div class="cj-card row-card loot"><img src={objetIcon(loot.objet)} alt="" width="32" height="32" /><span class="grow-t"><b>Spiridușul lâche un objet</b><span class="muted small12">Rangé dans ton sac</span></span></div>
+      {/if}
     {:else if mode === 'boss'}
       <p class="muted small14">Les formes ratées reviennent dans « À revoir ». Retente quand tu veux, rien n'est perdu.</p>
     {/if}
@@ -459,6 +482,7 @@
       {@render closeBtn()}
     </div>
     <div class="meta"><span class="meta-l"><span class="muted small12">{cfg?.title && cfg.title !== 'Tableau' ? `Tableau · ${cfg.title}` : 'Tableau'}</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={14} />{/if}</span><Combo {since} /></div>
+    <ObjetsBarre {obj} started={answered > 0} lanternOk={false} />
     <div class="ask">
       <span class="muted small14">Conjugue au <b class="ocre">{TENSE_BY_ID[currentTense].au}</b></span>
       <div class="verb"><span lang="ro" class="inf">{current.inf}</span><span class="muted">{current.fr}</span></div>
@@ -485,7 +509,7 @@
       {@const ok = cellVerdicts.filter((v) => v !== 'faux').length}
       <div class="panel" class:bad={ok < cells.length} class:excellent={title?.tone === 'excellent'} role="status">
         <div class="panel-top"><span class="score">{ok} sur {cells.length}</span>{@render listen(cells.map((c) => c.expected).join(', '))}</div>
-        {#if reste !== undefined}<PerteCoeur {reste} />{/if}
+        {#if reste !== undefined}<PerteCoeur {reste} />{/if}{#if prot}<ProtectionMsg by={prot} />{/if}
         {#if ok < cells.length}
           <p class="small14">Les formes ratées vont au journal d'erreurs, et ce tableau reviendra plus tôt.</p>
         {:else if cellVerdicts.some((v) => v === 'presque')}
@@ -515,6 +539,7 @@
       {@render closeBtn()}
     </div>
     <div class="meta"><span class="meta-l"><span class="muted small12">Choix du temps en contexte</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={14} />{/if}</span><Combo {since} /></div>
+    <ObjetsBarre {obj} started={answered > 0} lanternOk={false} />
     <div class="ask">
       <span class="muted small14">Choisis la forme qui convient</span>
       <p lang="ro" class="sentence">{q.before}<span class="hole" class:ok={!!verdict}>{verdict ? q.options[q.answerIndex] : picked !== undefined ? q.options[picked] : ' '}</span>{q.after}</p>
@@ -524,7 +549,7 @@
     {#if verdict}
       <div class="panel" class:bad={verdict === 'faux' && !gaveUp} class:mid={verdict === 'presque'} class:excellent={title?.tone === 'excellent'} class:abandon={gaveUp} role="status">
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
-        {#if reste !== undefined}<PerteCoeur {reste} />{/if}
+        {#if reste !== undefined}<PerteCoeur {reste} />{/if}{#if prot}<ProtectionMsg by={prot} />{/if}
         {#if verdict === 'faux'}<span class="small14">Ta réponse : <s lang="ro">{q.options[picked!]}</s></span>{/if}
         <div class="expected"><span class="grow2"><span lang="ro" class="bold">{q.before}{q.options[q.answerIndex]}{q.after}</span><span class="muted small14">{q.fr}</span></span>{@render listen(q.before + q.options[q.answerIndex] + q.after)}</div>
         {#if q.explain}<p class="small14">{q.explain}</p>{/if}
@@ -555,13 +580,12 @@
         {@render closeBtn()}
       </div>
       <div class="meta">
-        <span class="meta-l"><span class="muted small12">{mode === 'boss' ? 'Boss : les irréguliers' : 'Roulette · au hasard'}</span>{#if $heartsLive && mode !== 'boss'}<CoeursLigne count={$heartsLive.count} size={14} />{/if}</span>
+        <span class="meta-l"><span class="muted small12">{mode === 'boss' ? 'Boss : les irréguliers' : 'Roulette · au hasard'}</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={14} />{/if}</span>
         {#if mode === 'boss'}
-          <span class="hearts" role="img" aria-label="{boss.hearts} cœur{boss.hearts > 1 ? 's' : ''} sur {BOSS_HEARTS}">
-            {#each Array(BOSS_HEARTS) as _, k}<svg width="18" height="18" viewBox="0 0 24 24" fill={k < boss.hearts ? 'var(--accent)' : 'none'} stroke="var(--accent)" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-4.4-9.3-9A5 5 0 0 1 12 6a5 5 0 0 1 9.3 6c-2.3 4.6-9.3 9-9.3 9z"/></svg>{/each}
-          </span>
+          <span class="muted small12">Erreurs <b class="accent-t">{BOSS_HEARTS - boss.hearts}</b> / {BOSS_HEARTS}</span>
         {:else}<Combo {since} />{/if}
       </div>
+      <ObjetsBarre {obj} started={answered > 0} lanternOk={false} />
     {/if}
 
     {#if mode === 'roulette'}
@@ -603,7 +627,7 @@
     {#if verdict}
       <div class="panel" class:bad={verdict === 'faux' && !gaveUp} class:mid={verdict === 'presque'} class:excellent={title?.tone === 'excellent'} class:abandon={gaveUp} role="status">
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
-        {#if reste !== undefined}<PerteCoeur {reste} />{/if}
+        {#if reste !== undefined}<PerteCoeur {reste} />{/if}{#if prot}<ProtectionMsg by={prot} />{/if}
         {#if verdict !== 'juste' && !gaveUp}<span class="small14">Ta réponse : <s lang="ro">{typed}</s></span>{/if}
         <div class="expected"><span class="grow2"><span class="muted small12">{verdict === 'juste' ? 'Réponse' : 'Réponse attendue'}</span><span lang="ro" class="bold">{prompt.expected}</span>{#if prompt.accepted.length > 1}<span lang="ro" class="muted small12">aussi : {prompt.accepted.filter((a) => a !== prompt!.expected).join(', ')}</span>{/if}</span>{@render listen(prompt.expected)}</div>
         {#if verdict === 'presque'}<p class="small14">Juste, attention aux diacritiques.{mode === 'boss' ? ' Pas de cœur perdu.' : ''}</p>{/if}
@@ -693,6 +717,10 @@
   .tr summary { min-height: 44px; display: flex; align-items: center; color: var(--text-2); font-size: 13px; text-decoration: underline; cursor: pointer; list-style: none; }
   .tr span { font-size: 14px; color: var(--text-2); }
   .choices { display: flex; flex-direction: column; gap: 10px; }
+  .loot { display: flex; gap: 12px; align-items: center; color: var(--text); text-decoration: none; }
+  .loot img { image-rendering: pixelated; }
+  .grow-t { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+  .accent-t { color: var(--accent); }
   .choice { width: 100%; min-height: 56px; text-align: left; padding: 0 16px; background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 10px; font-size: 18px; font-weight: 600; cursor: pointer; }
   .choice.sel { background: var(--surface-2); border: 2px solid var(--ocre); }
   .static { cursor: default; }
