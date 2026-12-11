@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.13.1 — 2026-12-11
+
+Jeu du jour avec Vulpița (phase 4), d'après les maquettes du lot 14 (J1 à J6) VALIDÉES telles quelles par Léo.
+
+- Deux jeux qui alternent un jour sur deux, ouverts depuis la carte « Jeu du jour » de l'accueil (H0), et depuis un bouton pendant la pause des exercices (H5) : le jeu reste jouable à 0 cœur.
+- Vendange : 60 s, des grappes tombent avec un mot, on touche celles qui suivent la règle du jour (noms féminins, masculins ou neutres, à tour de rôle). Gagné à 12 grappes, 3 erreurs au plus ; une bonne grappe laissée tomber ne compte pas. Les grappes tombent un peu plus vite au fil du jeu.
+- Marché : Vulpița tient le stand, 8 clients. Le prix et le billet du client sont dits (synthèse vocale) et écrits en toutes lettres, jamais en chiffres. On rend la monnaie en 1, 2, 5, 10, 20 et 50 lei. Gagné à 6 justes. La correction explique les pièges « treisprezece / treizeci ».
+- Victoire : +1 cœur une fois par jour, même au-delà de 5 (jusqu'à 10). Rejouable sans limite, jamais de cœur perdu, ni XP ni lei (pas de récompense du temps passé).
+- Fin de partie (J3, J6) : Vulpița fière ou déçue, et un « À retenir » (genre et pluriel des mots ratés, nombres confondus, « de » à partir de 20).
+- Au-delà de 5 cœurs, l'accueil et le sac disent « 6 cœurs, bonus compris ».
+- 31 nouveaux tests (alternance, règle du jour, partie gagnable, fin de partie, nombres en lettres, monnaie, +1 cœur par jour) : 415 au total.
+
 ## 0.13.0 — 2026-12-11
 
 Cœurs et quiz de récupération (phase 4), d'après les maquettes validées du lot 11 (H0 à H6, S3-cœurs). Le jeu du jour avec Vulpița (Vendange et Marché) suit en v0.13.1, après maquettes (choix de Léo).

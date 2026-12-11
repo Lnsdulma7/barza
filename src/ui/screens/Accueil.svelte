@@ -16,6 +16,7 @@
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import { heartsLive, hhmm, objetIcon } from '../coeurs/store'
   import { readPaused } from '../coeurs/paused'
+  import CarteJeu from '../minijeu/CarteJeu.svelte'
 
   const ctx = liveQuery(() => loadReviewContext())
   const lessons = liveQuery(() => countDueLessons())
@@ -167,9 +168,10 @@
   {#if h}
     <a class="hearts" href="#/profil/coeurs">
       <CoeursLigne count={h.count} size={16} />
-      <span class="muted s13">{h.count} sur 5{h.nextAt ? ` · +1 à ${hhmm(h.nextAt)}` : ' · +1 toutes les 4 h'}</span>
+      <span class="muted s13">{h.count > 5 ? `${h.count} cœurs, bonus compris` : `${h.count} sur 5`}{h.nextAt ? ` · +1 à ${hhmm(h.nextAt)}` : h.count > 5 ? '' : ' · +1 toutes les 4 h'}</span>
     </a>
   {/if}
+  <CarteJeu />
   {/if}
 
   {#if !pause}
@@ -193,6 +195,7 @@
       <span class="t-t">Faire mes révisions</span>
       <span class="t-s">{counts.due ? `${counts.due} à revoir · sans cœurs` : 'Les révisions ne coûtent jamais de cœur'}</span>
     </button>
+    <CarteJeu compact />
   {:else if reached}
     <button class="more" onclick={startSession}>
       <span class="m-txt"><span class="m-t">Continuer quand même</span><span class="muted s13">{sessionSub || 'Leçons et conjugaisons ouvertes'}</span></span>
