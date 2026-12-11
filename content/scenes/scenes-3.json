@@ -1,0 +1,643 @@
+{
+  "version": "1.0.0",
+  "pack": "core.b1.famille-quotidien",
+  "note": "Scènes de la session du jour, lot 3 (19 à 28). Même format que scenes-1.json.",
+  "scenes": [
+    {
+      "id": "scene.famille.cumnati",
+      "title": "Noua familie a lui Andrei",
+      "where": "Chez Bunica, à Orhei",
+      "words": [
+        "voc.famille.cumnat",
+        "voc.famille.cumnata",
+        "voc.famille.mezin",
+        "voc.famille.semana",
+        "voc.famille.nepoata"
+      ],
+      "lines": [
+        {
+          "who": "bunica",
+          "ro": "Andrei, știi că fratele Irinei o să-ți fie [cumnat]?",
+          "fr": "Andrei, tu sais que le frère d'Irina va être ton beau-frère ?",
+          "refs": [
+            "voc.famille.cumnat"
+          ]
+        },
+        {
+          "who": "andrei",
+          "ro": "Da, Mihai. Și sora ei, Olga, o să-mi fie [cumnată].",
+          "fr": "Oui, Mihai. Et sa sœur Olga va être ma belle-sœur.",
+          "refs": [
+            "voc.famille.cumnata"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "bunica",
+          "ro": "Olga e [mezina] familiei, nu?",
+          "fr": "Olga, c'est la petite dernière de la famille, non ?",
+          "refs": [
+            "voc.famille.mezin"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "andrei",
+          "ro": "Da, are doar paisprezece ani. [Seamănă] mult cu Irina.",
+          "fr": "Oui, elle n'a que quatorze ans. Elle ressemble beaucoup à Irina.",
+          "refs": [
+            "voc.famille.semana"
+          ]
+        },
+        {
+          "who": "bunica",
+          "ro": "Ce bine! Atunci o să mai am o [nepoată], de suflet.",
+          "fr": "Comme c'est bien ! Alors j'aurai encore une petite-fille, de cœur.",
+          "refs": [
+            "voc.famille.nepoata"
+          ],
+          "mood": "content"
+        }
+      ],
+      "review": {
+        "status": "ok",
+        "note": "nepoată = nièce OU petite-fille ; ici « petite-fille de cœur »."
+      }
+    },
+    {
+      "id": "scene.repas.zeama",
+      "title": "Zeamă de găină",
+      "where": "Dans la cuisine de Bunica",
+      "words": [
+        "voc.repas.gati",
+        "voc.repas.zeama",
+        "voc.repas.oala",
+        "voc.repas.fierbe",
+        "voc.repas.ceapa"
+      ],
+      "lines": [
+        {
+          "who": "cumatra",
+          "ro": "Ce [gătiți] azi, tanti Ileana?",
+          "fr": "Qu'est-ce que vous cuisinez aujourd'hui, tante Ileana ?",
+          "refs": [
+            "voc.repas.gati"
+          ]
+        },
+        {
+          "who": "bunica",
+          "ro": "[Zeamă] de găină, ca la noi. Pune [oala] mare pe foc.",
+          "fr": "Une zeamă de poule, comme chez nous. Mets la grande marmite sur le feu.",
+          "refs": [
+            "voc.repas.zeama",
+            "voc.repas.oala"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "cumatra",
+          "ro": "Și cât trebuie să [fiarbă] găina?",
+          "fr": "Et la poule doit bouillir combien de temps ?",
+          "refs": [
+            "voc.repas.fierbe"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "bunica",
+          "ro": "Vreo două ore, la foc mic. Pui și o [ceapă] întreagă, iar la urmă tăițeii de casă.",
+          "fr": "Environ deux heures, à feu doux. Tu mets aussi un oignon entier, et à la fin les nouilles maison.",
+          "refs": [
+            "voc.repas.ceapa"
+          ]
+        },
+        {
+          "who": "cumatra",
+          "ro": "Ehe, zeama dumneavoastră e cea mai bună din tot raionul!",
+          "fr": "Eh bien, votre zeamă est la meilleure de tout le district !",
+          "refs": [],
+          "mood": "content"
+        }
+      ],
+      "review": {
+        "status": "natif-requis",
+        "note": "« tanti Ileana » (Tania vouvoie Bunica), « raion » (district, MD)."
+      }
+    },
+    {
+      "id": "scene.marche.pret",
+      "title": "Brânză de oi",
+      "where": "Au marché central, à l'étal de Doamna Lilia",
+      "words": [
+        "voc.marche.costa",
+        "voc.marche.pret",
+        "voc.marche.jumatate",
+        "voc.marche.bucata",
+        "exp.marche.cat-va-dau"
+      ],
+      "lines": [
+        {
+          "who": "andrei",
+          "ro": "Cât [costă] brânza de oi?",
+          "fr": "Combien coûte le fromage de brebis ?",
+          "refs": [
+            "voc.marche.costa"
+          ]
+        },
+        {
+          "who": "lilia",
+          "ro": "[Prețul] e o sută douăzeci de lei kilogramul.",
+          "fr": "Le prix, c'est cent vingt lei le kilo.",
+          "refs": [
+            "voc.marche.pret"
+          ]
+        },
+        {
+          "who": "andrei",
+          "ro": "E cam mult pentru mine. Îmi dați o [jumătate] de kilogram?",
+          "fr": "C'est un peu beaucoup pour moi. Vous me donnez un demi-kilo ?",
+          "refs": [
+            "voc.marche.jumatate"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "lilia",
+          "ro": "Sigur. Uitați o [bucată] frumoasă, fix jumătate.",
+          "fr": "Bien sûr. Tenez, un beau morceau, pile un demi-kilo.",
+          "refs": [
+            "voc.marche.bucata"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "andrei",
+          "ro": "Mulțumesc! [Cât vă dau]?",
+          "fr": "Merci ! Combien je vous dois ?",
+          "refs": [
+            "exp.marche.cat-va-dau"
+          ]
+        },
+        {
+          "who": "lilia",
+          "ro": "Șaizeci de lei.",
+          "fr": "Soixante lei.",
+          "refs": [],
+          "mood": "content"
+        }
+      ],
+      "review": {
+        "status": "doute",
+        "note": "Prix de la brânză de oi (120 lei/kg) plausible mais non vérifié."
+      }
+    },
+    {
+      "id": "scene.transport.gara",
+      "title": "La gară",
+      "where": "À la gare ferroviaire de Chișinău",
+      "words": [
+        "voc.transport.gara",
+        "voc.transport.bagaj",
+        "voc.transport.loc",
+        "voc.transport.calator",
+        "exp.transport.drum-bun"
+      ],
+      "lines": [
+        {
+          "who": "andrei",
+          "ro": "Nașule, am ajuns la [gară] la timp!",
+          "fr": "Parrain, on est arrivés à la gare à l'heure !",
+          "refs": [
+            "voc.transport.gara"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "nanas",
+          "ro": "Bravo. Trenul de București pleacă în zece minute. Ajută-mă, te rog, cu [bagajul].",
+          "fr": "Bravo. Le train pour Bucarest part dans dix minutes. Aide-moi avec mon bagage, s'il te plaît.",
+          "refs": [
+            "voc.transport.bagaj"
+          ]
+        },
+        {
+          "who": "andrei",
+          "ro": "Sigur. În ce vagon sunteți?",
+          "fr": "Bien sûr. Vous êtes dans quelle voiture ?",
+          "refs": []
+        },
+        {
+          "who": "nanas",
+          "ro": "Vagonul cinci, [locul] doisprezece. Sper să am [călători] liniștiți în compartiment.",
+          "fr": "Voiture cinq, place douze. J'espère avoir des voyageurs tranquilles dans le compartiment.",
+          "refs": [
+            "voc.transport.loc",
+            "voc.transport.calator"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "andrei",
+          "ro": "[Drum bun], nașule! Sunați-ne când ajungeți.",
+          "fr": "Bon voyage, parrain ! Appelez-nous quand vous arrivez.",
+          "refs": [
+            "exp.transport.drum-bun"
+          ],
+          "mood": "content"
+        }
+      ],
+      "review": {
+        "status": "doute",
+        "note": "Liaison ferroviaire Chișinău–Bucarest en 2026 (directe ? voiture/place) à vérifier."
+      }
+    },
+    {
+      "id": "scene.politesse.ziua-bunicii",
+      "title": "Ziua bunicii",
+      "where": "Chez Bunica, à Orhei",
+      "words": [
+        "exp.politesse.la-multi-ani",
+        "exp.politesse.va-multumesc-din-suflet",
+        "exp.politesse.noroc",
+        "exp.politesse.sanatate",
+        "exp.politesse.sa-fiti-sanatosi"
+      ],
+      "lines": [
+        {
+          "who": "nanas",
+          "ro": "Doamnă Ileana, azi e ziua dumneavoastră. [La mulți ani]!",
+          "fr": "Madame Ileana, c'est votre anniversaire aujourd'hui. Joyeux anniversaire !",
+          "refs": [
+            "exp.politesse.la-multi-ani"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "bunica",
+          "ro": "[Vă mulțumesc din suflet], Vasile!",
+          "fr": "Je vous remercie du fond du cœur, Vasile !",
+          "refs": [
+            "exp.politesse.va-multumesc-din-suflet"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "nanas",
+          "ro": "Ridicăm paharele: [noroc] și numai bine!",
+          "fr": "Levons nos verres : santé, et tout le bonheur possible !",
+          "refs": [
+            "exp.politesse.noroc"
+          ]
+        },
+        {
+          "who": "bunica",
+          "ro": "Hapciu!",
+          "fr": "Atchoum !",
+          "refs": [],
+          "mood": "surpris"
+        },
+        {
+          "who": "nanas",
+          "ro": "[Sănătate]!",
+          "fr": "À vos souhaits !",
+          "refs": [
+            "exp.politesse.sanatate"
+          ]
+        },
+        {
+          "who": "bunica",
+          "ro": "[Să fiți sănătoși]! Hai, mâncați, că se răcește totul.",
+          "fr": "Merci, santé à vous tous ! (litt. Soyez en bonne santé !) Allez, mangez, sinon tout va refroidir.",
+          "refs": [
+            "exp.politesse.sa-fiti-sanatosi"
+          ],
+          "mood": "content"
+        }
+      ],
+      "review": {
+        "status": "ok",
+        "note": "« Să fiți sănătoși! » sert ici de remerciement."
+      }
+    },
+    {
+      "id": "scene.famille.nepotel",
+      "title": "Un nepoțel la Soroca",
+      "where": "Au téléphone, entre Soroca et Bălți",
+      "words": [
+        "exp.famille.sa-va-traiasca",
+        "voc.famille.ruda",
+        "voc.famille.neam",
+        "voc.famille.creste",
+        "exp.famille.a-avea-grija-de"
+      ],
+      "lines": [
+        {
+          "who": "cumatra",
+          "ro": "Domnule Vasile, s-a născut nepoțelul meu, Ionuț!",
+          "fr": "Monsieur Vasile, mon petit-fils Ionuț est né !",
+          "refs": [],
+          "mood": "surpris"
+        },
+        {
+          "who": "nanas",
+          "ro": "Ce veste bună! [Să vă trăiască]!",
+          "fr": "Quelle bonne nouvelle ! Félicitations !",
+          "refs": [
+            "exp.famille.sa-va-traiasca"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "cumatra",
+          "ro": "Mulțumim! Acum toate [rudele] vor să vină să-l vadă, normal.",
+          "fr": "Merci ! Maintenant, toute la famille veut venir le voir, évidemment.",
+          "refs": [
+            "voc.famille.ruda"
+          ]
+        },
+        {
+          "who": "nanas",
+          "ro": "Așa e la noi: tot [neamul] se adună. Să [crească] mare și sănătos!",
+          "fr": "C'est comme ça chez nous : toute la parenté se réunit. Qu'il devienne grand et fort !",
+          "refs": [
+            "voc.famille.neam",
+            "voc.famille.creste"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "cumatra",
+          "ro": "Iar fiica mea o să [aibă grijă de] el ca de ochii din cap.",
+          "fr": "Et ma fille va prendre soin de lui comme de la prunelle de ses yeux.",
+          "refs": [
+            "exp.famille.a-avea-grija-de"
+          ],
+          "mood": "content"
+        }
+      ],
+      "review": {
+        "status": "natif-requis",
+        "note": "« ca de ochii din cap » : comme la prunelle de ses yeux. « normal » (= évidemment) : russisme oral MD."
+      }
+    },
+    {
+      "id": "scene.repas.cartofi",
+      "title": "Cartofi prăjiți",
+      "where": "Dans la cuisine de Bunica",
+      "words": [
+        "voc.repas.praji",
+        "voc.repas.cartof",
+        "voc.repas.taia",
+        "voc.repas.tigaie",
+        "voc.repas.usturoi"
+      ],
+      "lines": [
+        {
+          "who": "andrei",
+          "ro": "Bunico, cum se [prăjesc] [cartofii] ca la tine?",
+          "fr": "Mamie, comment on fait frire les pommes de terre comme toi ?",
+          "refs": [
+            "voc.repas.praji",
+            "voc.repas.cartof"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "bunica",
+          "ro": "Întâi îi [tai] felii subțiri.",
+          "fr": "D'abord, tu les coupes en tranches fines.",
+          "refs": [
+            "voc.repas.taia"
+          ]
+        },
+        {
+          "who": "andrei",
+          "ro": "Și apoi îi pun în [tigaie]?",
+          "fr": "Et ensuite je les mets dans la poêle ?",
+          "refs": [
+            "voc.repas.tigaie"
+          ]
+        },
+        {
+          "who": "bunica",
+          "ro": "Da, în ulei încins. La sfârșit pui puțin [usturoi] și mărar.",
+          "fr": "Oui, dans l'huile bien chaude. À la fin, tu mets un peu d'ail et d'aneth.",
+          "refs": [
+            "voc.repas.usturoi"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "andrei",
+          "ro": "Miroase minunat!",
+          "fr": "Ça sent merveilleusement bon !",
+          "refs": [],
+          "mood": "content"
+        }
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "scene.marche.maruntis",
+      "title": "Mărunțiș",
+      "where": "Au marché central, à l'étal de Doamna Lilia",
+      "words": [
+        "exp.marche.dati-mi-va-rog",
+        "voc.marche.punga",
+        "voc.marche.leu",
+        "voc.marche.ban",
+        "voc.marche.maruntis"
+      ],
+      "lines": [
+        {
+          "who": "nicu",
+          "ro": "Bună ziua, doamnă Lilia. [Dați-mi, vă rog], un kilogram de mere.",
+          "fr": "Bonjour, madame Lilia. Donnez-moi un kilo de pommes, s'il vous plaît.",
+          "refs": [
+            "exp.marche.dati-mi-va-rog"
+          ]
+        },
+        {
+          "who": "lilia",
+          "ro": "Uitați. Vreți și o [pungă]?",
+          "fr": "Voilà. Vous voulez aussi un sachet ?",
+          "refs": [
+            "voc.marche.punga"
+          ]
+        },
+        {
+          "who": "nicu",
+          "ro": "Nu, am sacoșa mea. Cât face?",
+          "fr": "Non, j'ai mon cabas. Ça fait combien ?",
+          "refs": []
+        },
+        {
+          "who": "lilia",
+          "ro": "Cincisprezece [lei] și cincizeci de [bani].",
+          "fr": "Quinze lei et cinquante bani.",
+          "refs": [
+            "voc.marche.leu",
+            "voc.marche.ban"
+          ]
+        },
+        {
+          "who": "nicu",
+          "ro": "Am [mărunțiș], stați să vă dau fix.",
+          "fr": "J'ai de la monnaie, attendez, je vous fais l'appoint.",
+          "refs": [
+            "voc.marche.maruntis"
+          ]
+        },
+        {
+          "who": "lilia",
+          "ro": "Ce bine! Azi nimeni nu are mărunțiș.",
+          "fr": "Super ! Aujourd'hui, personne n'a de monnaie.",
+          "refs": [],
+          "mood": "content"
+        }
+      ],
+      "review": {
+        "status": "ok",
+        "note": "« sacoșă » (cabas) : usage courant MD. Au marché MD on entend aussi « pachet » pour « pungă »."
+      }
+    },
+    {
+      "id": "scene.transport.strada-ismail",
+      "title": "Pe strada Ismail",
+      "where": "Dans la rutieră de Nea Nicu, à Chișinău",
+      "words": [
+        "voc.transport.traseu",
+        "voc.transport.urca",
+        "voc.transport.colt",
+        "voc.transport.cobori",
+        "voc.transport.semafor"
+      ],
+      "lines": [
+        {
+          "who": "andrei",
+          "ro": "Nea Nicu, strada Ismail e pe [traseul] dumneavoastră?",
+          "fr": "Nea Nicu, la rue Ismail est sur votre ligne ?",
+          "refs": [
+            "voc.transport.traseu"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "nicu",
+          "ro": "Este. [Urcă], te las la [colțul] cu Ștefan cel Mare.",
+          "fr": "Oui. Monte, je te dépose au coin de Ștefan cel Mare.",
+          "refs": [
+            "voc.transport.urca",
+            "voc.transport.colt"
+          ]
+        },
+        {
+          "who": "andrei",
+          "ro": "Și de acolo?",
+          "fr": "Et à partir de là ?",
+          "refs": []
+        },
+        {
+          "who": "nicu",
+          "ro": "[Cobori], treci strada la [semafor] și ai ajuns.",
+          "fr": "Tu descends, tu traverses au feu et tu y es.",
+          "refs": [
+            "voc.transport.cobori",
+            "voc.transport.semafor"
+          ]
+        },
+        {
+          "who": "andrei",
+          "ro": "Super, mulțumesc!",
+          "fr": "Super, merci !",
+          "refs": [],
+          "mood": "content"
+        }
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "scene.politesse.miere",
+      "title": "Miere de albine",
+      "where": "Au marché central, à l'étal de Doamna Lilia",
+      "words": [
+        "exp.politesse.nu-va-suparati",
+        "exp.politesse.cu-ce-va-pot-ajuta",
+        "exp.politesse.poftim",
+        "exp.politesse.fiti-amabil",
+        "exp.politesse.cu-placere"
+      ],
+      "lines": [
+        {
+          "who": "nanas",
+          "ro": "[Nu vă supărați], doamnă…",
+          "fr": "Excusez-moi, madame…",
+          "refs": [
+            "exp.politesse.nu-va-suparati"
+          ]
+        },
+        {
+          "who": "lilia",
+          "ro": "Da, [cu ce vă pot ajuta]?",
+          "fr": "Oui, en quoi puis-je vous aider ?",
+          "refs": [
+            "exp.politesse.cu-ce-va-pot-ajuta"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "nanas",
+          "ro": "[Poftim]? E cam multă gălăgie aici.",
+          "fr": "Pardon ? Il y a pas mal de bruit ici.",
+          "refs": [
+            "exp.politesse.poftim"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "lilia",
+          "ro": "Vă întrebam cu ce vă pot ajuta.",
+          "fr": "Je vous demandais en quoi je peux vous aider.",
+          "refs": []
+        },
+        {
+          "who": "nanas",
+          "ro": "[Fiți amabilă] și spuneți-mi unde găsesc miere de albine.",
+          "fr": "Auriez-vous l'amabilité de me dire où je trouve du miel ?",
+          "refs": [
+            "exp.politesse.fiti-amabil"
+          ]
+        },
+        {
+          "who": "lilia",
+          "ro": "Al treilea rând, pe dreapta.",
+          "fr": "Troisième rangée, à droite.",
+          "refs": []
+        },
+        {
+          "who": "nanas",
+          "ro": "Vă mulțumesc!",
+          "fr": "Je vous remercie !",
+          "refs": []
+        },
+        {
+          "who": "lilia",
+          "ro": "[Cu plăcere]!",
+          "fr": "Avec plaisir !",
+          "refs": [
+            "exp.politesse.cu-placere"
+          ],
+          "mood": "content"
+        }
+      ],
+      "review": {
+        "status": "ok",
+        "note": "« Fiți amabilă » : forme féminine de « Fiți amabil »."
+      }
+    }
+  ]
+}

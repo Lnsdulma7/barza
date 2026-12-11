@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.15.1 — 2026-12-11
+
+Scènes des alliés : les 30 suivantes (lots 2 à 4), comme décidé avec Léo (moteur + 8 scènes, puis lots de 10).
+
+- 30 nouvelles scènes de session du jour (content/scenes/scenes-2.json, -3, -4) : les 150 mots restants du pack « Famille et quotidien » ont chacun leur scène. Les 190 éléments du pack sont couverts par 38 scènes.
+- Fil conducteur : les fiançailles d'Andrei avec Irina (socrii, cumnații, nunta), la cuisine de Bunica, le marché de Doamna Lilia, la rutieră de Nea Nicu, les fêtes (anniversaire, Pâques, naissance).
+- Chaque lot a été relu par un relecteur indépendant (grammaire, accords, diacritiques, naturel, tutoiement/vouvoiement, traductions, faits pratiques) : 13 + 12 + 11 corrections appliquées. Les points à confirmer par un natif sont notés dans chaque scène (`review.status` : natif-requis ou doute).
+
 ## 0.15.0 — 2026-12-11
 
 Succès, garde-robe et défi fantôme (phase 4), d'après les maquettes du lot 16 (U1 à U3, V1, V2, F1 à F4) VALIDÉES telles quelles par Léo.
