@@ -44,7 +44,7 @@ describe('contenu des histoires', () => {
     for (const it of hist.items) expect(used.has(it.id)).toBe(true)
   })
   it('détecte un mot entre crochets sans traduction et une preuve absente', () => {
-    const bad: StoriesFile = { ...file, stories: [{ ...story, blocks: [{ ro: 'Un [cuvânt] nou.', fr: 'Un mot nouveau.' }], words: {}, questions: story.questions }] }
+    const bad: StoriesFile = { ...file, stories: [{ ...story, blocks: [{ ro: 'Un [cuvânt] nou.', fr: 'Un mot nouveau.', title: 'Titre' }], words: {}, questions: story.questions }] }
     const errs = checkStories(bad, ids)
     expect(errs.some((e) => e.includes('sans traduction'))).toBe(true)
     expect(errs.some((e) => e.includes('preuve absente'))).toBe(true)
@@ -61,6 +61,11 @@ describe('découpage du texte', () => {
   it('français : espaces fines insécables', async () => {
     const { frNb } = await import('../src/engine/histoires')
     expect(frNb('Vous désirez ? « Oui » !')).toBe('Vous désirez\u202f? «\u202fOui\u202f»\u202f!')
+  })
+  it('titres des parties : titre du paragraphe, puis dialogue avec les noms', async () => {
+    const { sectionTitles } = await import('../src/engine/histoires')
+    const t = sectionTitles(story.blocks.slice(0, 6), (b) => b.who === 'leo' ? 'Léo' : b.who === 'lilia' ? 'Lilia' : '?')
+    expect([...t]).toEqual([[0, 'La liste de courses'], [1, 'Au marché'], [2, 'Dialogue · Lilia et Léo'], [5, 'À l’étal de Lilia']])
   })
   it('phrases pour l’écoute', () => {
     expect(sentences('Bună! Ce doriți? Roșiile sunt [proaspete].')).toEqual(['Bună!', 'Ce doriți?', 'Roșiile sunt proaspete.'])

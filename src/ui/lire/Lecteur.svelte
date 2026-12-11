@@ -6,7 +6,7 @@
   import { addStoryWords, finishStory, loadStoriesProgress, recordStoryAnswer, saveStoryPos, storyById, touchWord, wordStates, type WordState } from '../../db/histoires-data'
   import { collectEvents } from '../../db/xp-data'
   import { ALLIES } from '../../db/journey-data'
-  import { addableRefs, frNb, plain, prepareQuestions, segments, wordCount, type Story, type StoryBlock } from '../../engine/histoires'
+  import { addableRefs, frNb, plain, prepareQuestions, sectionTitles, segments, wordCount, type Story, type StoryBlock } from '../../engine/histoires'
   import { startOfDay } from '../../engine/queue'
   import { scoreDay, dayKey } from '../../engine/xp'
   import { seededRng } from '../../engine/quiz'
@@ -199,6 +199,9 @@
   }
   const SHORT: Record<string, string> = { andrei: 'Andrei', bunica: 'Bunica', cumatra: 'Tania', nicu: 'Nea Nicu', lilia: 'Lilia', nanas: 'Nașul', leo: 'Léo' }
   const nameOf = (b: StoryBlock): string => b.name ?? SHORT[b.who ?? ''] ?? b.who ?? ''
+  // Titres calculés page par page : une page qui commence par des répliques rouvre une partie.
+  const titles = new Map<number, string>()
+  if (story) for (const g of pages) for (const [k, v] of sectionTitles(g.map((i) => story.blocks[i]), nameOf)) titles.set(g[k], v)
 </script>
 
 {#if !story}
@@ -222,6 +225,7 @@
         <div class="page" id={`p${pi}`}>
           {#each g as bi}
             {@const b = story.blocks[bi]}
+            {#if titles.has(bi)}<h2 class="sec" class:talk={!!b.who}>{titles.get(bi)}</h2>{/if}
             {#if !b.who}
               <p lang="ro" class="para" class:on={speaking === bi || (pi === page && speaking === null && pi > 0 && bi === g[0])}>
                 {#each segments(b.ro) as seg}
@@ -436,6 +440,9 @@
   .line.right .bubble { background: var(--surface); }
   .bubble.on { border-color: var(--ocre); }
   .hint { margin: 0; padding-left: 16px; }
+  .sec { margin: 0 0 -10px; padding-left: 16px; font-family: var(--font-text); font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--text-2); display: flex; align-items: center; gap: 8px; }
+  .sec::after { content: ''; flex: 1; height: 1px; background: var(--line); }
+  .sec.talk { padding-left: 0; color: var(--ocre); }
   .md { margin: 0; padding: 10px 12px; background: var(--surface); border-radius: 10px; color: var(--text-2); }
   .md b, .mdtag { color: var(--ocre); font-size: 11px; letter-spacing: .04em; }
   .player { position: fixed; left: 12px; right: 12px; bottom: calc(10px + env(safe-area-inset-bottom)); max-width: 616px; margin: 0 auto; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 8px; display: flex; align-items: center; gap: 8px; box-shadow: 0 8px 24px rgba(0, 0, 0, .35); }

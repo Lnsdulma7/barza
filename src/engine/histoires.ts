@@ -10,7 +10,7 @@ export type StoryMood = 'content' | 'parle' | 'surpris' | 'pensif'
  * Un bloc : paragraphe de récit (sans `who`) ou réplique. `who` = un allié, `leo`, ou un autre
  * personnage nommé par `name` (sans sprite). Les mots touchables sont entre [crochets].
  */
-export interface StoryBlock { ro: string; fr: string; who?: AllyId | 'leo' | string; mood?: StoryMood; name?: string }
+export interface StoryBlock { ro: string; fr: string; who?: AllyId | 'leo' | string; mood?: StoryMood; name?: string; title?: string }
 /** Mot touchable : traduction dans ce contexte, et l'élément de pack à ajouter aux révisions s'il y en a un. */
 export interface StoryWord { fr: string; ref?: string }
 /** Question de compréhension : la première option est la bonne (mélangée à l'affichage). */
@@ -102,6 +102,30 @@ export function prepareQuestions(story: Story, rng: () => number = Math.random):
   })
 }
 
+/**
+ * Titres des parties (demande de Léo, 2026-12-11) : le titre du paragraphe (sinon « Récit ») pour une suite de paragraphes,
+ * « Dialogue · Lilia et Léo » pour une suite de répliques. Renvoie le titre à poser avant chaque bloc qui ouvre une partie.
+ */
+export function sectionTitles(blocks: StoryBlock[], nameOf: (b: StoryBlock) => string): Map<number, string> {
+  const out = new Map<number, string>()
+  let i = 0
+  while (i < blocks.length) {
+    const talk = !!blocks[i].who
+    let j = i
+    const names: string[] = []
+    while (j < blocks.length && !!blocks[j].who === talk) {
+      const n = talk ? nameOf(blocks[j]) : ''
+      if (talk && !names.includes(n)) names.push(n)
+      j++
+    }
+    out.set(i, talk ? `Dialogue · ${names.length > 1 ? `${names.slice(0, -1).join(', ')} et ${names[names.length - 1]}` : names[0]}` : blocks[i].title ?? 'Récit')
+    // Plusieurs paragraphes de suite : chacun garde son titre.
+    if (!talk) for (let k = i + 1; k < j; k++) if (blocks[k].title) out.set(k, blocks[k].title!)
+    i = j
+  }
+  return out
+}
+
 /** Id de l'exercice d'une question (journal des tentatives → XP). */
 export const questionExercise = (storyId: string, i: number) => `hist:${storyId}#${i + 1}`
 
@@ -132,6 +156,7 @@ export function checkStories(file: StoriesFile, items: Set<string>): string[] {
     for (const b of s.blocks) {
       if (b.who && b.who !== 'leo' && !ALLIES.includes(b.who) && !b.name) errs.push(`${s.id} : personnage ${b.who} sans nom`)
       if (!b.ro.trim() || !b.fr.trim()) errs.push(`${s.id} : bloc sans texte ou sans traduction`)
+      if (!b.who && !b.title?.trim()) errs.push(`${s.id} : paragraphe sans titre « ${b.ro.slice(0, 30)}… »`)
       if (/\[[^\]]*\[|\][^[]*\]/.test(b.ro)) errs.push(`${s.id} : crochets mal fermés dans « ${b.ro} »`)
       for (const m of b.ro.matchAll(/\[([^\]]+)\]/g)) marks.add(wordKey(m[1]))
     }
