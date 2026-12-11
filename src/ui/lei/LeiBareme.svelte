@@ -14,7 +14,9 @@
     ['7 jours de série', LEI_BONUS.serie7],
     ['Nouvelle étape du voyage', LEI_BONUS.etape],
     ['Nouveau palier de rang', LEI_BONUS.palier],
-    ['Record personnel battu', LEI_BONUS.record, 'meilleur score sur ce type d’exercice, 8 questions ou plus'],
+    ['Record personnel battu', LEI_BONUS.record, 'tu bats ton fantôme : meilleur score sur ce type d’exercice, 8 questions ou plus'],
+    ['Boss vaincu (1re fois)', LEI_BONUS.boss, 'avec un coffre'],
+    ['Badge de succès', 10, 'bronze 10, argent 25, or 50'],
   ]
 </script>
 

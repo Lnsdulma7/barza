@@ -39,6 +39,8 @@ export interface XpEntry {
    * `key` unique (session, jour d'objectif, étape…), note et score d'une fin d'exercice. Voir db/lei-data.ts.
    */
   key?: string; grade?: string; score?: number; kind?: string; n?: number
+  /** v0.15 : erreurs au premier essai d'une fin d'exercice (succès « Sans faute »). */
+  faults?: number
 }
 export interface Profile {
   id: 'me'

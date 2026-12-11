@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.15.0 — 2026-12-11
+
+Succès, garde-robe et défi fantôme (phase 4), d'après les maquettes du lot 16 (U1 à U3, V1, V2, F1 à F4) VALIDÉES telles quelles par Léo.
+
+- Succès (Profil > Succès) : 16 succès en 6 familles (régularité, mémoire, grammaire, conjugaison, voyage, exploits), chacun en bronze, argent et or : 48 badges brodés en pixel art. Un niveau atteint = 10, 25 ou 50 lei, jamais d'XP (VALIDÉ). Les mesures viennent de l'historique, donc les badges déjà mérités sont donnés à la mise à jour, sans fête. Fiche de chaque succès (U2) et nouveau badge sur l'écran de fin d'exercice (U3).
+- Garde-robe dans le Vestiaire (VALIDÉ) : 5 accessoires d'exploit, d'après la planche du 9 décembre (déblocages VALIDÉS) : căciulă (« Fidèle » argent, 30 jours de série), couronne de fleurs (« Mots en poche » argent, 100 mots), grappe de raisin (« Chasseur de boss » bronze), toque de diplômée (rang C1), mărțișor (le 1er mars, porté tout le mois, avec un écran de fête). Ceux qui restent à gagner sont grisés, avec un cadenas, la condition et la jauge.
+- Défi fantôme (VALIDÉ : contre ton record sur ce type) : pendant un quiz, une leçon ou un rappel de grammaire et les conjugaisons (tableau, choix du temps), une pastille dit « Toi 6 · fantôme 5 · tu mènes ». En fin d'exercice : « Fantôme battu ! » ou « Le record tient encore », avec le détail question par question, sur un ton neutre. Pas de fantôme en révisions, ni dans le boss.
+- Mes records (Profil) : le record de chaque type d'exercice (quiz, grammaire, conjugaisons) et celui du sprint.
+- Barème des lei : badges de succès et boss ajoutés.
+- Pas de nouvelle version de la base ni de la sauvegarde : badges dans `achievements`, lei dans `xpLog` (`lei:succes`).
+- 13 nouveaux tests (succès, accessoires, fantôme).
+
 ## 0.14.1 — 2026-12-11
 
 Session du jour repensée en 4 temps, d'après les maquettes S0-S6 et G1-G4 (choix de Léo du 2026-12-10).

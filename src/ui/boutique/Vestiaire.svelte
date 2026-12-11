@@ -8,6 +8,12 @@
   import SubHead from '../progress/SubHead.svelte'
   import Icone from './Icone.svelte'
   import { shopLive } from './store'
+  import { onMount } from 'svelte'
+  import { exploitAccessories, type Exploit } from '../../db/succes-data'
+
+  // V1 · Accessoires d'exploit à gagner (lot 16, VALIDÉ : dans le Vestiaire, avec cadenas et condition).
+  let exploits = $state<Exploit[]>([])
+  onMount(async () => { exploits = await exploitAccessories() })
 
   const shop = shopLive()
   const SLOTS: { slot: Emplacement; label: string; icone: string; vide: string }[] = [
@@ -25,7 +31,7 @@
     return wearable(slot, $shop).find((w) => w.value === value)?.nom
   }
   const iconOf = (slot: Emplacement, value?: string) =>
-    CATALOGUE.find((o) => o.slot === slot && o.value === value) ?? (slot === 'accessoire' && value === 'sac' ? { icone: 'sac' } : { icone: SLOTS.find((s) => s.slot === slot)!.icone })
+    CATALOGUE.find((o) => o.slot === slot && o.value === value) ?? (slot === 'accessoire' && value ? { icone: value } : { icone: SLOTS.find((s) => s.slot === slot)!.icone })
 </script>
 
 <section class="vest">
@@ -59,6 +65,18 @@
         {/if}
       {/each}
     </div>
+    {#if exploits.some((x) => !x.earned)}
+      <span class="label">Accessoires à gagner</span>
+      {#each exploits.filter((x) => !x.earned) as x (x.value)}
+        <div class="card lock">
+          <span class="ico"><Icone objet={{ icone: x.value }} size={30} /></span>
+          <span class="st"><b>{x.nom}</b><span class="muted s12">{x.desc}</span>
+            {#if x.progress}<span class="bar" aria-hidden="true"><span style:width="{(x.progress[0] / x.progress[1]) * 100}%"></span></span>{/if}
+            <span class="ocre s12">{x.condition}{x.progress ? ` · ${x.progress[0]} / ${x.progress[1]}` : ''}</span></span>
+          <Icone objet={{ icone: 'cadenas' }} size={22} />
+        </div>
+      {/each}
+    {/if}
     <p class="muted s12">Les objets gagnés (voyage, exploits, coffres) et achetés sont rangés ici ensemble. <a href="#/profil/boutique">Aller à la boutique →</a></p>
   {/if}
 </section>
@@ -74,5 +92,12 @@
   .opt { min-height: 44px; border: 1px solid var(--line); background: var(--surface-2); border-radius: 10px; padding: 0 12px; font-size: 14px; cursor: pointer; }
   .opt.on { border: 2px solid var(--accent); font-weight: 700; }
   .s12 { font-size: 12px; }
+  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .lock { display: flex; gap: 12px; align-items: center; padding: 10px 12px; }
+  .lock .ico { width: 48px; height: 48px; flex: none; display: grid; place-items: center; background: var(--surface-2); border-radius: 10px; filter: grayscale(1) brightness(1.1); opacity: .6; }
+  .lock b { color: var(--text-2); }
+  .bar { display: block; height: 6px; background: var(--surface-2); border-radius: 999px; overflow: hidden; margin: 3px 0; }
+  .bar span { display: block; height: 100%; background: var(--ocre); }
+  .ocre { color: var(--ocre); }
   p { margin: 0; }
 </style>

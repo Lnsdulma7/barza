@@ -22,6 +22,7 @@
   import { onMount } from 'svelte'
   import { inventoryLive } from '../objets/session.svelte'
   import { drink, syncChests } from '../../db/objets-data'
+  import { syncSucces } from '../../db/succes-data'
   import { count, PLUME_GAIN } from '../../engine/objets'
 
   const ctx = liveQuery(() => loadReviewContext())
@@ -53,7 +54,8 @@
   let inv = $derived($inventoryLive)
   let chest = $derived(inv.coffres[0])
   let plumes = $derived(count(inv, 'plume'))
-  onMount(() => { void syncChests() })
+  // v0.15 : badges déjà mérités donnés en silence à l'ouverture (la fin d'exercice ne montre que les nouveaux).
+  onMount(() => { void syncChests().then(() => syncSucces()) })
   async function plume() {
     if ((await drink('plume')) !== undefined) feedback('objectif')
   }

@@ -38,6 +38,8 @@ export async function winMinigame(now = Date.now(), base: BarzaDB = db): Promise
     gained = minigameAvailable(h, day)
     return minigameWin(h, day, now)
   }, now, base)
+  // v0.15 : un jour gagné compte pour le succès « Amie de Vulpița ».
+  if (!(await base.achievements.get(`jeu:${day}`))) await base.achievements.put({ id: `jeu:${day}`, at: new Date(now) })
   return { gained, count: s.count }
 }
 

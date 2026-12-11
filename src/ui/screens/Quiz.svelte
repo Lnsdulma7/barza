@@ -25,6 +25,7 @@
   import PlusDeCoeurs from '../coeurs/PlusDeCoeurs.svelte'
   import PerteCoeur from '../coeurs/PerteCoeur.svelte'
   import ObjetsBarre from '../objets/ObjetsBarre.svelte'
+  import FantomeChip from '../succes/FantomeChip.svelte'
   import ProtectionMsg from '../objets/Protection.svelte'
   import { ObjetsSession } from '../objets/session.svelte'
   import { lanternKeep, lanternStart, type Protection } from '../../engine/objets'
@@ -313,6 +314,7 @@
       </span>
       <Combo {since} />
     </div>
+    <div class="ghost-l"><FantomeChip kind="quiz" {since} tick={done} /></div>
     <ObjetsBarre {obj} qKey={verdict ? undefined : q.key} started={done > 0 || !!verdict} onlantern={onLantern} />
 
     <div class="prompt">
@@ -437,6 +439,8 @@
 {/if}
 
 <style>
+  .ghost-l:empty { display: none; }
+  .ghost-l { display: flex; }
   .meta-l { display: flex; flex-direction: column; gap: 4px; }
   .center { text-align: center; }
   .bold { font-weight: 700; }

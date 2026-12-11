@@ -41,6 +41,9 @@
   import JeuDuJour from './ui/minijeu/JeuDuJour.svelte'
   import BossGramIntro from './ui/boss/BossIntro.svelte'
   import Coffre from './ui/objets/Coffre.svelte'
+  import Succes from './ui/succes/Succes.svelte'
+  import Records from './ui/succes/Records.svelte'
+  import Martisor from './ui/succes/Martisor.svelte'
   import { journeyLive } from './ui/voyage/store'
   import Fete from './ui/fetes/Fete.svelte'
   import Calendrier from './ui/fetes/Calendrier.svelte'
@@ -172,6 +175,10 @@
     <Erreurs />
   {:else if route.sub === 'coeurs'}
     <Sac />
+  {:else if route.sub === 'succes'}
+    <Succes />
+  {:else if route.sub === 'records'}
+    <Records />
   {:else if route.sub.startsWith('coffre/')}
     {#key route.sub}<Coffre chestKey={decodeURIComponent(route.sub.slice(7))} />{/key}
   {:else if route.sub === 'fetes'}
@@ -198,6 +205,8 @@
 
 {#if reward && $journey}
   {#key reward.kind + reward.index}<Recompense {reward} ctx={$journey} />{/key}
+{:else if !inSession && route.tab === 'accueil'}
+  <Martisor />
 {/if}
 
 <UpdatePrompt />

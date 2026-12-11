@@ -27,6 +27,7 @@
   import { heartsLive } from '../coeurs/store'
   import { savePaused, takePaused } from '../coeurs/paused'
   import ObjetsBarre from '../objets/ObjetsBarre.svelte'
+  import FantomeChip from '../succes/FantomeChip.svelte'
   import ProtectionMsg from '../objets/Protection.svelte'
   import { ObjetsSession } from '../objets/session.svelte'
   import { lanternKeep, lanternStart, type Protection } from '../../engine/objets'
@@ -330,6 +331,7 @@
       </span>
       <Combo {since} />
     </div>
+    <div class="ghost-l"><FantomeChip kind="grammaire" {since} tick={s.answered} /></div>
     {/if}
     <ObjetsBarre {obj} qKey={verdict ? undefined : q.key} started={s.answered > 0 || !!verdict} lanternOk={q.kind !== 'error-spot'} onlantern={onLantern} />
 
@@ -455,6 +457,8 @@
 {/if}
 
 <style>
+  .ghost-l:empty { display: none; }
+  .ghost-l { display: flex; }
   .meta-l { display: flex; flex-direction: column; gap: 4px; }
   .bosscard { display: flex; gap: 12px; align-items: center; padding: 10px 12px; }
   .bosscard .px { image-rendering: pixelated; }
