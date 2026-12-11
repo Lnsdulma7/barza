@@ -20,7 +20,7 @@
   {#if h}
     <div class="card top">
       <CoeursLigne count={h.count} size={22} />
-      <span class="muted s13">{h.count} sur 5{h.nextAt ? ` · +1 à ${hhmm(h.nextAt)}` : ''}{h.count <= 0 ? ` · ${h.tries} essai${h.tries > 1 ? 's' : ''} de récupération aujourd’hui` : ''}</span>
+      <span class="muted s13">{h.count > 5 ? `${h.count} cœurs, bonus compris` : `${h.count} sur 5`}{h.nextAt ? ` · +1 à ${hhmm(h.nextAt)}` : ''}{h.count <= 0 ? ` · ${h.tries} essai${h.tries > 1 ? 's' : ''} de récupération aujourd’hui` : ''}</span>
     </div>
   {/if}
   {#each OBJETS as o (o.id)}

@@ -1,6 +1,6 @@
 // Cœurs (v0.13) côté base : état dans `profile.hearts` (pas de nouvelle version Dexie ni de sauvegarde).
 // Les révisions FSRS ne coûtent jamais de cœur (VALIDÉ par Léo) : seuls quiz, grammaire, conjugaisons et boss appellent loseHeart.
-import { add, initial, lose, recoveryAttempt, regen, type HeartsState } from '../engine/hearts'
+import { add, initial, lose, minigameAvailable, minigameWin, recoveryAttempt, regen, type HeartsState } from '../engine/hearts'
 import { buildQuiz, DEFAULT_QUIZ_CONFIG, shuffle, seededRng, addToReviews, type Question, type Verdict } from '../engine/quiz'
 import { dayKey } from '../engine/xp'
 import type { CardItem } from '../engine/packs'
@@ -28,6 +28,17 @@ export async function loseHeart(now = Date.now(), base: BarzaDB = db): Promise<n
 
 export async function addHearts(n: number, now = Date.now(), base: BarzaDB = db): Promise<number> {
   return (await update((s) => add(s, n, now), now, base)).count
+}
+
+/** Jeu du jour gagné : +1 cœur la première fois du jour (même au-delà de 5). */
+export async function winMinigame(now = Date.now(), base: BarzaDB = db): Promise<{ gained: boolean; count: number }> {
+  const day = dayKey(new Date(now))
+  let gained = false
+  const s = await update((h) => {
+    gained = minigameAvailable(h, day)
+    return minigameWin(h, day, now)
+  }, now, base)
+  return { gained, count: s.count }
 }
 
 /** Fin d'un quiz de récupération (réussi = +3, dans tous les cas un essai du jour en moins). */
