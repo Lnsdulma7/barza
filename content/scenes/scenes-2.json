@@ -1,0 +1,632 @@
+{
+  "version": "1.0.0",
+  "pack": "core.b1.famille-quotidien",
+  "note": "Scènes de la session du jour, lot 2 (9 à 18). Même format que scenes-1.json.",
+  "scenes": [
+    {
+      "id": "scene.famille.logodna",
+      "title": "Andrei se însoară",
+      "where": "Chez Nănașul Vasile, à Bălți",
+      "words": [
+        "voc.famille.se-insura",
+        "voc.famille.se-casatori",
+        "voc.famille.se-marita",
+        "voc.famille.logodnic",
+        "exp.famille.casa-de-piatra"
+      ],
+      "lines": [
+        {
+          "who": "nanas",
+          "ro": "Am auzit o veste mare: te [însori], Andrei!",
+          "fr": "J'ai appris une grande nouvelle : tu te maries, Andrei !",
+          "refs": [
+            "voc.famille.se-insura"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "andrei",
+          "ro": "Da, nașule! Ne [căsătorim] în august, la Orhei.",
+          "fr": "Oui, parrain ! Nous nous marions en août, à Orhei.",
+          "refs": [
+            "voc.famille.se-casatori"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "nanas",
+          "ro": "Și părinții Irinei sunt de acord să se [mărite] fata așa de tânără?",
+          "fr": "Et les parents d'Irina sont d'accord pour que leur fille se marie si jeune ?",
+          "refs": [
+            "voc.famille.se-marita"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "andrei",
+          "ro": "Sunt de acord. Mama ei zice că sunt cel mai bun [logodnic] din Chișinău.",
+          "fr": "Oui. Sa mère dit que je suis le meilleur fiancé de Chișinău.",
+          "refs": [
+            "voc.famille.logodnic"
+          ]
+        },
+        {
+          "who": "nanas",
+          "ro": "Atunci ridic paharul: [Casă de piatră]!",
+          "fr": "Alors je lève mon verre : « Maison de pierre ! » (vœu aux mariés : un foyer solide)",
+          "refs": [
+            "exp.famille.casa-de-piatra"
+          ],
+          "mood": "content"
+        }
+      ],
+      "review": {
+        "status": "ok",
+        "note": "a se însura (homme) / a se mărita (femme) / a se căsători (les deux)."
+      }
+    },
+    {
+      "id": "scene.repas.mic-dejun",
+      "title": "Micul dejun la bunica",
+      "where": "Chez Bunica, à Orhei",
+      "words": [
+        "voc.repas.flamand",
+        "voc.repas.mic-dejun",
+        "voc.repas.mamaliga",
+        "voc.repas.smantana",
+        "voc.repas.cana"
+      ],
+      "lines": [
+        {
+          "who": "andrei",
+          "ro": "Bună dimineața, bunico! Sunt [flămând] ca un lup.",
+          "fr": "Bonjour, Mamie ! J'ai une faim de loup.",
+          "refs": [
+            "voc.repas.flamand"
+          ]
+        },
+        {
+          "who": "bunica",
+          "ro": "Atunci hai la [micul dejun]: am făcut [mămăligă] caldă.",
+          "fr": "Alors viens prendre le petit-déjeuner : j'ai fait de la mămăligă chaude.",
+          "refs": [
+            "voc.repas.mic-dejun",
+            "voc.repas.mamaliga"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "andrei",
+          "ro": "Cu brânză și [smântână]?",
+          "fr": "Avec du fromage et de la crème fraîche ?",
+          "refs": [
+            "voc.repas.smantana"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "bunica",
+          "ro": "Sigur că da! Și o [cană] de lapte cald, să ai putere.",
+          "fr": "Bien sûr ! Et une tasse de lait chaud, pour avoir des forces.",
+          "refs": [
+            "voc.repas.cana"
+          ]
+        },
+        {
+          "who": "andrei",
+          "ro": "Mulțumesc, bunico! Nimeni nu face mămăliga ca tine.",
+          "fr": "Merci, Mamie ! Personne ne fait la mămăligă comme toi.",
+          "refs": [],
+          "mood": "content"
+        }
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "scene.transport.autogara",
+      "title": "La autogară",
+      "where": "Dans la rutieră de Nea Nicu, à Chișinău",
+      "words": [
+        "voc.transport.autogara",
+        "voc.transport.cursa",
+        "exp.transport.cat-costa-biletul",
+        "voc.transport.bilet",
+        "voc.transport.dus-intors"
+      ],
+      "lines": [
+        {
+          "who": "andrei",
+          "ro": "Nea Nicu, de la ce [autogară] pleacă rutierele spre Soroca?",
+          "fr": "Nea Nicu, de quelle gare routière partent les minibus pour Soroca ?",
+          "refs": [
+            "voc.transport.autogara"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "nicu",
+          "ro": "De la Gara de Nord. Prima [cursă] e dis-de-dimineață.",
+          "fr": "De la gare du Nord. Le premier départ est très tôt le matin.",
+          "refs": [
+            "voc.transport.cursa"
+          ]
+        },
+        {
+          "who": "andrei",
+          "ro": "Și [cât costă biletul până la] Soroca?",
+          "fr": "Et combien coûte le billet jusqu'à Soroca ?",
+          "refs": [
+            "exp.transport.cat-costa-biletul"
+          ]
+        },
+        {
+          "who": "nicu",
+          "ro": "Cam o sută de lei.",
+          "fr": "Dans les cent lei.",
+          "refs": []
+        },
+        {
+          "who": "andrei",
+          "ro": "Pot să iau [bilet] [dus-întors]?",
+          "fr": "Je peux prendre un billet aller-retour ?",
+          "refs": [
+            "voc.transport.bilet",
+            "voc.transport.dus-intors"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "nicu",
+          "ro": "Nu, băiete. Iei doar dus, iar la întoarcere cumperi la Soroca.",
+          "fr": "Non, mon gars. Tu prends juste l'aller, et pour le retour tu achètes à Soroca.",
+          "refs": []
+        },
+        {
+          "who": "andrei",
+          "ro": "Am înțeles, mulțumesc! O zi bună!",
+          "fr": "Compris, merci ! Bonne journée !",
+          "refs": [],
+          "mood": "content"
+        }
+      ],
+      "review": {
+        "status": "natif-requis",
+        "note": "Départ des cars pour Soroca depuis la Gara de Nord (autogara Nord) et prix « cam o sută de lei », billets aller-retour non vendus : à confirmer."
+      }
+    },
+    {
+      "id": "scene.politesse.oaspeti",
+      "title": "Oaspeți la Orhei",
+      "where": "Devant la porte de Bunica, à Orhei",
+      "words": [
+        "exp.politesse.bine-ati-venit",
+        "exp.politesse.poftiti",
+        "exp.politesse.va-rog-frumos",
+        "exp.politesse.multumesc-frumos",
+        "exp.politesse.cu-drag"
+      ],
+      "lines": [
+        {
+          "who": "bunica",
+          "ro": "Vai, Vasile, Maria! [Bine ați venit]!",
+          "fr": "Oh, Vasile, Maria ! Bienvenue !",
+          "refs": [
+            "exp.politesse.bine-ati-venit"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "nanas",
+          "ro": "Sărut mâna, doamnă Ileana. Vă mulțumim că ne primiți.",
+          "fr": "Mes hommages, madame Ileana. Merci de nous recevoir.",
+          "refs": []
+        },
+        {
+          "who": "bunica",
+          "ro": "[Poftiți] în casă, masa e gata!",
+          "fr": "Entrez, la table est prête !",
+          "refs": [
+            "exp.politesse.poftiti"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "nanas",
+          "ro": "Am adus o sticlă de vin de casă. Gustați-l, [vă rog frumos]!",
+          "fr": "J'ai apporté une bouteille de vin maison. Goûtez-le, je vous en prie !",
+          "refs": [
+            "exp.politesse.va-rog-frumos"
+          ]
+        },
+        {
+          "who": "bunica",
+          "ro": "[Mulțumesc frumos]! Nu trebuia să vă deranjați.",
+          "fr": "Merci beaucoup ! Il ne fallait pas vous déranger.",
+          "refs": [
+            "exp.politesse.multumesc-frumos"
+          ]
+        },
+        {
+          "who": "nanas",
+          "ro": "[Cu drag]!",
+          "fr": "Avec plaisir !",
+          "refs": [
+            "exp.politesse.cu-drag"
+          ],
+          "mood": "content"
+        }
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "scene.marche.caise",
+      "title": "Caise din grădină",
+      "where": "À l'étal de Doamna Lilia, au marché central",
+      "words": [
+        "voc.marche.caisa",
+        "voc.marche.copt",
+        "exp.marche.pot-sa-gust",
+        "exp.marche.e-de-casa",
+        "voc.marche.alege"
+      ],
+      "lines": [
+        {
+          "who": "bunica",
+          "ro": "Lilia, dragă, ai [caise]?",
+          "fr": "Lilia, ma chère, tu as des abricots ?",
+          "refs": [
+            "voc.marche.caisa"
+          ]
+        },
+        {
+          "who": "lilia",
+          "ro": "Am, doamnă Ileana! Uitați ce [coapte] sunt.",
+          "fr": "Oui, madame Ileana ! Regardez comme ils sont mûrs.",
+          "refs": [
+            "voc.marche.copt"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "bunica",
+          "ro": "[Pot să gust] una?",
+          "fr": "Je peux en goûter un ?",
+          "refs": [
+            "exp.marche.pot-sa-gust"
+          ]
+        },
+        {
+          "who": "lilia",
+          "ro": "Sigur, gustați! Totul [e de casă], din grădina mea.",
+          "fr": "Bien sûr, goûtez ! Tout vient de chez moi, de mon jardin.",
+          "refs": [
+            "exp.marche.e-de-casa"
+          ]
+        },
+        {
+          "who": "bunica",
+          "ro": "Ce dulci! Atunci [alege]-mi un kilogram, din cele mai frumoase.",
+          "fr": "Qu'ils sont sucrés ! Alors choisis-m'en un kilo, parmi les plus beaux.",
+          "refs": [
+            "voc.marche.alege"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "lilia",
+          "ro": "Imediat!",
+          "fr": "Tout de suite !",
+          "refs": [],
+          "mood": "content"
+        }
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "scene.famille.socrii",
+      "title": "Socrii lui Andrei",
+      "where": "Au téléphone, entre Soroca et Chișinău",
+      "words": [
+        "voc.famille.socru",
+        "voc.famille.soacra",
+        "voc.famille.ginere",
+        "voc.famille.nora",
+        "voc.famille.cuscru"
+      ],
+      "lines": [
+        {
+          "who": "cumatra",
+          "ro": "Alo, Andrei! Ia spune, cum e viitorul tău [socru]?",
+          "fr": "Allô, Andrei ! Dis donc, il est comment, ton futur beau-père ?",
+          "refs": [
+            "voc.famille.socru"
+          ]
+        },
+        {
+          "who": "andrei",
+          "ro": "Domnul Petru? E strict, dar cumsecade. Iar [soacra] mea gătește ca bunica.",
+          "fr": "Monsieur Petru ? Il est strict, mais brave. Et ma belle-mère cuisine comme Mamie.",
+          "refs": [
+            "voc.famille.soacra"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "cumatra",
+          "ro": "Ehe, atunci o să fii un [ginere] fericit!",
+          "fr": "Eh bien, tu seras un gendre heureux !",
+          "refs": [
+            "voc.famille.ginere"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "andrei",
+          "ro": "Și mama zice că Irina o să fie o [noră] de aur.",
+          "fr": "Et maman dit qu'Irina sera une belle-fille en or.",
+          "refs": [
+            "voc.famille.nora"
+          ]
+        },
+        {
+          "who": "cumatra",
+          "ro": "Iar tatăl tău și domnul Petru o să fie [cuscri]. Bine, davai, că am treabă!",
+          "fr": "Et ton père et monsieur Petru vont être « cuscri » (parents des deux mariés, l'un pour l'autre). Bon, allez, j'ai à faire !",
+          "refs": [
+            "voc.famille.cuscru"
+          ],
+          "mood": "content"
+        }
+      ],
+      "review": {
+        "status": "natif-requis",
+        "note": "« davai » : russisme oral MD (Tania). « viitorul socru » vs « soacra mea » avant le mariage."
+      }
+    },
+    {
+      "id": "scene.repas.punem-masa",
+      "title": "Punem masa",
+      "where": "Dans la cuisine de Bunica",
+      "words": [
+        "voc.repas.farfurie",
+        "voc.repas.lingura",
+        "voc.repas.furculita",
+        "voc.repas.cutit",
+        "voc.repas.pahar"
+      ],
+      "lines": [
+        {
+          "who": "bunica",
+          "ro": "Tania, pune, te rog, câte o [farfurie] pentru fiecare.",
+          "fr": "Tania, mets une assiette pour chacun, s'il te plaît.",
+          "refs": [
+            "voc.repas.farfurie"
+          ]
+        },
+        {
+          "who": "cumatra",
+          "ro": "Gata. Și [lingurile] pentru ciorbă?",
+          "fr": "C'est fait. Et les cuillères pour la soupe ?",
+          "refs": [
+            "voc.repas.lingura"
+          ]
+        },
+        {
+          "who": "bunica",
+          "ro": "Lângă farfurii. [Furculița] la stânga, [cuțitul] la dreapta.",
+          "fr": "À côté des assiettes. La fourchette à gauche, le couteau à droite.",
+          "refs": [
+            "voc.repas.furculita",
+            "voc.repas.cutit"
+          ]
+        },
+        {
+          "who": "cumatra",
+          "ro": "Știu, știu, doar nu-s mică! Și [paharele] pentru vin?",
+          "fr": "Je sais, je sais, je ne suis plus une gamine ! Et les verres pour le vin ?",
+          "refs": [
+            "voc.repas.pahar"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "bunica",
+          "ro": "Pe raft, cele mari. Azi avem musafiri!",
+          "fr": "Sur l'étagère, les grands. Aujourd'hui, on a des invités !",
+          "refs": [],
+          "mood": "content"
+        }
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "scene.transport.intarziere",
+      "title": "Am pierdut rutiera",
+      "where": "À un arrêt de Chișinău",
+      "words": [
+        "exp.transport.am-pierdut-rutiera",
+        "voc.transport.se-grabi",
+        "voc.transport.intarzia",
+        "voc.transport.ajunge",
+        "exp.transport.pe-jos"
+      ],
+      "lines": [
+        {
+          "who": "andrei",
+          "ro": "Nea Nicu, ce bine că sunteți aici! [Am pierdut rutiera] mea!",
+          "fr": "Nea Nicu, heureusement que vous êtes là ! J'ai raté mon minibus !",
+          "refs": [
+            "exp.transport.am-pierdut-rutiera"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "nicu",
+          "ro": "Urcă repede. Unde [te grăbești] așa?",
+          "fr": "Monte vite. Où tu cours comme ça ?",
+          "refs": [
+            "voc.transport.se-grabi"
+          ]
+        },
+        {
+          "who": "andrei",
+          "ro": "La universitate. Dacă [întârzii] la examen, profesorul nu mă mai primește.",
+          "fr": "À l'université. Si j'arrive en retard à l'examen, le prof ne me laisse plus entrer.",
+          "refs": [
+            "voc.transport.intarzia"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "nicu",
+          "ro": "Stai liniștit, [ajungem] în zece minute.",
+          "fr": "T'inquiète, on arrive dans dix minutes.",
+          "refs": [
+            "voc.transport.ajunge"
+          ]
+        },
+        {
+          "who": "andrei",
+          "ro": "Mulțumesc! Altfel mergeam [pe jos] o oră.",
+          "fr": "Merci ! Sinon, j'aurais marché une heure.",
+          "refs": [
+            "exp.transport.pe-jos"
+          ],
+          "mood": "content"
+        }
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "scene.politesse.scuze",
+      "title": "Merele Liliei",
+      "where": "Au marché central, à l'étal de Doamna Lilia",
+      "words": [
+        "exp.politesse.ma-scuzati",
+        "exp.politesse.nu-i-nimic",
+        "exp.politesse.imi-pare-rau",
+        "exp.politesse.nu-ti-face-griji",
+        "exp.politesse.n-aveti-pentru-ce"
+      ],
+      "lines": [
+        {
+          "who": "andrei",
+          "ro": "Vai, [mă scuzați]! V-am răsturnat merele.",
+          "fr": "Oh, excusez-moi ! J'ai renversé vos pommes.",
+          "refs": [
+            "exp.politesse.ma-scuzati"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "lilia",
+          "ro": "[Nu-i nimic], se întâmplă.",
+          "fr": "Ce n'est rien, ça arrive.",
+          "refs": [
+            "exp.politesse.nu-i-nimic"
+          ]
+        },
+        {
+          "who": "andrei",
+          "ro": "Chiar [îmi pare rău]! Vă ajut să le strângeți.",
+          "fr": "Je suis vraiment désolé ! Je vous aide à les ramasser.",
+          "refs": [
+            "exp.politesse.imi-pare-rau"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "lilia",
+          "ro": "[Nu-ți face griji], nu s-a stricat niciunul. Mulțumesc de ajutor!",
+          "fr": "Ne t'inquiète pas, aucune n'est abîmée. Merci pour ton aide !",
+          "refs": [
+            "exp.politesse.nu-ti-face-griji"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "andrei",
+          "ro": "[N-aveți pentru ce]!",
+          "fr": "Il n'y a pas de quoi !",
+          "refs": [
+            "exp.politesse.n-aveti-pentru-ce"
+          ],
+          "mood": "content"
+        }
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "scene.marche.lista",
+      "title": "Lista bunicii",
+      "where": "Au marché central, à l'étal de Doamna Lilia",
+      "words": [
+        "voc.marche.patlagele-rosii",
+        "voc.marche.patlagele-vinete",
+        "voc.marche.marar",
+        "voc.marche.patrunjel",
+        "voc.marche.legatura"
+      ],
+      "lines": [
+        {
+          "who": "andrei",
+          "ro": "Doamnă Lilia, bunica mi-a dat o listă. Ce înseamnă „[pătlăgele roșii]”?",
+          "fr": "Madame Lilia, Mamie m'a donné une liste. Ça veut dire quoi, « pătlăgele roșii » ?",
+          "refs": [
+            "voc.marche.patlagele-rosii"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "lilia",
+          "ro": "Roșii, băiete! La noi bunicile le zic așa. Iar [pătlăgelele vinete] sunt vinetele.",
+          "fr": "Des tomates, mon garçon ! Chez nous, les grands-mères les appellent comme ça. Et les « pătlăgele vinete », ce sont les aubergines.",
+          "refs": [
+            "voc.marche.patlagele-vinete"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "andrei",
+          "ro": "Aha! Și mai scrie: [mărar] și [pătrunjel].",
+          "fr": "Ah ! Et il y a aussi : aneth et persil.",
+          "refs": [
+            "voc.marche.marar",
+            "voc.marche.patrunjel"
+          ]
+        },
+        {
+          "who": "lilia",
+          "ro": "Câte o [legătură] din fiecare? Uite, sunt proaspete.",
+          "fr": "Une botte de chaque ? Tiens, elles sont fraîches.",
+          "refs": [
+            "voc.marche.legatura"
+          ]
+        },
+        {
+          "who": "andrei",
+          "ro": "Perfect, mulțumesc! Bunica o să fie mândră de mine.",
+          "fr": "Parfait, merci ! Mamie va être fière de moi.",
+          "refs": [],
+          "mood": "content"
+        }
+      ],
+      "review": {
+        "status": "natif-requis",
+        "note": "pătlăgele roșii / vinete : usage MD (rural, âgé)."
+      }
+    }
+  ]
+}
