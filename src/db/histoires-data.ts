@@ -1,0 +1,93 @@
+// Histoires graduées (v0.16) côté base locale : progression (profil), réponses aux questions (attempts → XP),
+// lei de première lecture (xpLog), et ajout des mots touchés aux révisions (cartes « picked »).
+import histoiresB1 from '../../content/histoires/histoires-b1-1.json'
+import { addableRefs, questionExercise, storyLei, type StoriesFile, type Story, type StoryProgress } from '../engine/histoires'
+import { cardId, isNew, newCard } from '../engine/srs'
+import { dayKey } from '../engine/xp'
+import { db, DEFAULT_PROFILE, type BarzaDB } from './db'
+
+/** Histoires dans l'ordre de lecture conseillé. */
+export const STORIES: Story[] = [histoiresB1].flatMap((f) => (f as unknown as StoriesFile).stories)
+export const storyById = (id: string) => STORIES.find((s) => s.id === id)
+
+export async function loadStoriesProgress(base: BarzaDB = db): Promise<Record<string, StoryProgress>> {
+  return (await base.profile.get('me'))?.histoires ?? {}
+}
+
+async function patch(id: string, f: (p: StoryProgress) => StoryProgress, base: BarzaDB) {
+  await base.transaction('rw', base.profile, async () => {
+    const cur = (await base.profile.get('me')) ?? DEFAULT_PROFILE
+    const all = { ...(cur.histoires ?? {}) }
+    all[id] = f(all[id] ?? { pos: 0, touched: [] })
+    await base.profile.put({ ...cur, histoires: all })
+  })
+}
+
+/** Reprise : dernier bloc lu (ne recule jamais). */
+export function saveStoryPos(id: string, pos: number, base: BarzaDB = db) {
+  return patch(id, (p) => ({ ...p, pos: Math.max(p.pos, pos) }), base)
+}
+
+export function touchWord(id: string, key: string, base: BarzaDB = db) {
+  return patch(id, (p) => (p.touched.includes(key) ? p : { ...p, touched: [...p.touched, key] }), base)
+}
+
+/** Réponse à une question : tentative (XP via engine/xp) et journal d'erreurs. */
+export async function recordStoryAnswer(story: Story, i: number, a: { correct: boolean; answer: string; expected: string; ms?: number }, now = new Date(), base: BarzaDB = db) {
+  const exercise = questionExercise(story.id, i)
+  await base.transaction('rw', [base.attempts, base.errors], async () => {
+    await base.attempts.add({ itemId: story.id, exercise, correct: a.correct, answer: a.answer, verdict: a.correct ? 'juste' : 'faux', expected: a.expected, at: now, ms: a.ms })
+    if (!a.correct) {
+      const id = `${story.id}|${exercise}`
+      const prev = await base.errors.get(id)
+      await base.errors.put({ id, itemId: story.id, kind: exercise, count: (prev?.count ?? 0) + 1, lastAt: now, note: a.answer || undefined })
+    }
+  })
+}
+
+/** Fin des questions : meilleur score, date de première fin, lei de première lecture (une seule fois). */
+export async function finishStory(story: Story, good: number, now = new Date(), base: BarzaDB = db): Promise<{ lei: number; first: boolean }> {
+  const before = (await loadStoriesProgress(base))[story.id]
+  const first = !before?.doneAt
+  await patch(story.id, (p) => ({ ...p, pos: story.blocks.length, best: Math.max(p.best ?? 0, good), doneAt: p.doneAt ?? now }), base)
+  const lei = storyLei(good, first)
+  if (lei > 0) {
+    const key = `histoire:${story.id}`
+    await base.transaction('rw', base.xpLog, async () => {
+      const exists = (await base.xpLog.toArray()).some((e) => e.key === key)
+      if (!exists) await base.xpLog.add({ at: now, amount: lei, reason: 'lei:histoire', key, day: dayKey(now) })
+    })
+  }
+  return { lei, first }
+}
+
+/**
+ * État des mots dans les révisions : `aucune` (pas de carte), `nouvelle` (carte jamais vue),
+ * `prioritaire` (nouvelle, ajoutée depuis une histoire : elle passe en tête), `apprise` (déjà révisée).
+ */
+export type WordState = 'aucune' | 'nouvelle' | 'prioritaire' | 'apprise'
+export async function wordStates(refs: string[], base: BarzaDB = db): Promise<Map<string, WordState>> {
+  const cards = await base.cards.bulkGet(refs.map((r) => cardId(r, 'ro-fr')))
+  return new Map(refs.map((r, i) => {
+    const c = cards[i]
+    return [r, !c ? 'aucune' : !isNew(c) ? 'apprise' : c.picked ? 'prioritaire' : 'nouvelle'] as const
+  }))
+}
+
+/**
+ * Ajoute des mots aux révisions : carte RO→FR neuve, marquée `picked` (elle passe avant les autres
+ * nouvelles). Un mot qui a déjà une carte jamais vue passe en tête aussi ; une carte déjà révisée
+ * n'est pas touchée. Renvoie le nombre de mots ajoutés ou avancés.
+ */
+export async function addStoryWords(refs: string[], now = new Date(), base: BarzaDB = db): Promise<number> {
+  return base.transaction('rw', base.cards, async () => {
+    const have = await base.cards.bulkGet(refs.map((r) => cardId(r, 'ro-fr')))
+    const fresh = refs.filter((_, i) => !have[i]).map((r, i) => ({ ...newCard(r, 'ro-fr', new Date(now.getTime() + i)), picked: true }))
+    const bumped = have.filter((c): c is NonNullable<typeof c> => !!c && isNew(c) && !c.picked).map((c) => ({ ...c, picked: true }))
+    if (fresh.length) await base.cards.bulkAdd(fresh)
+    if (bumped.length) await base.cards.bulkPut(bumped)
+    return fresh.length + bumped.length
+  })
+}
+
+export { addableRefs }

@@ -1,0 +1,178 @@
+// Histoires graduées (v0.16, phase 5) : format, découpage des mots touchables, contrôles et barème.
+// Logique pure, testée dans tests/histoires.test.ts. Maquettes L1-L6 (lot 18).
+import type { AllyId } from './journey'
+import type { CefrLevel } from './content-types'
+import { shuffle } from './quiz'
+
+export type StoryMood = 'content' | 'parle' | 'surpris' | 'pensif'
+
+/**
+ * Un bloc : paragraphe de récit (sans `who`) ou réplique. `who` = un allié, `leo`, ou un autre
+ * personnage nommé par `name` (sans sprite). Les mots touchables sont entre [crochets].
+ */
+export interface StoryBlock { ro: string; fr: string; who?: AllyId | 'leo' | string; mood?: StoryMood; name?: string; title?: string }
+/** Mot touchable : traduction dans ce contexte, et l'élément de pack à ajouter aux révisions s'il y en a un. */
+export interface StoryWord { fr: string; ref?: string }
+/** Question de compréhension : la première option est la bonne (mélangée à l'affichage). */
+export interface StoryQuestion { q: string; fr: string; options: string[]; proof: string }
+
+export interface Story {
+  id: string
+  level: CefrLevel
+  title: string
+  titleFr: string
+  where: string
+  ally: AllyId
+  tags: string[]
+  blocks: StoryBlock[]
+  /** Clé = texte entre crochets, en minuscules. */
+  words: Record<string, StoryWord>
+  questions: StoryQuestion[]
+  md?: { note: string }
+  review?: { status: string; note?: string }
+}
+
+export interface StoriesFile { version: string; note?: string; stories: Story[] }
+
+/** Progression d'une histoire, gardée dans le profil. */
+export interface StoryProgress {
+  /** Dernier bloc lu (reprise). */
+  pos: number
+  /** Clés des mots touchés, dans l'ordre. */
+  touched: string[]
+  /** Meilleur score aux questions (0-4) et date de la première fin. */
+  best?: number
+  doneAt?: Date
+}
+
+export const STORY_QUESTIONS = 4
+/** XP par bonne réponse (base, comme une question de grammaire ; pondérée par niveau et répétition). */
+export const STORY_XP = 10
+/** Lei à la première fin : 2 par bonne réponse. */
+export const STORY_LEI_PER_GOOD = 2
+
+const ALLIES: string[] = ['bunica', 'nanas', 'cumatra', 'andrei', 'nicu', 'lilia']
+
+export const wordKey = (t: string) => t.toLowerCase()
+
+/** Découpe un texte en segments, les mots touchables portant leur clé. Les traits d'union deviennent insécables. */
+export function segments(ro: string): { t: string; key?: string }[] {
+  const out: { t: string; key?: string }[] = []
+  let last = 0
+  for (const m of ro.matchAll(/\[([^\]]+)\]/g)) {
+    const i = m.index ?? 0
+    if (i > last) out.push({ t: nbHyphen(ro.slice(last, i)) })
+    out.push({ t: nbHyphen(m[1]), key: wordKey(m[1]) })
+    last = i + m[0].length
+  }
+  if (last < ro.length) out.push({ t: nbHyphen(ro.slice(last)) })
+  return out
+}
+
+/** « i-a », « s-o » : le trait d'union ne coupe jamais la ligne (U+2011). */
+export function nbHyphen(s: string): string {
+  return s.replace(/(\p{L})-(\p{L})/gu, '$1‑$2')
+}
+
+/** Français : espace fine insécable devant ? ! : ; » et après « (pas de ponctuation seule en début de ligne). */
+export function frNb(s: string): string {
+  return s.replace(/ ([?!:;»])/g, '\u202f$1').replace(/« /g, '«\u202f')
+}
+
+/** Texte sans crochets, pour la synthèse vocale. */
+export function plain(ro: string): string {
+  return ro.replace(/\[([^\]]+)\]/g, '$1')
+}
+
+/** Phrases d'un bloc, pour l'écoute phrase par phrase. */
+export function sentences(ro: string): string[] {
+  const t = plain(ro)
+  return (t.match(/[^.!?…]+(?:[.!?…]+[”»"]?|$)/gu) ?? [t]).map((s) => s.trim()).filter(Boolean)
+}
+
+export function wordCount(story: Story): number {
+  return story.blocks.reduce((n, b) => n + plain(b.ro).split(/\s+/).filter((w) => /\p{L}/u.test(w)).length, 0)
+}
+
+/** Questions dans l'ordre, options mélangées ; `answer` = index de la bonne option après mélange. */
+export function prepareQuestions(story: Story, rng: () => number = Math.random): { q: string; fr: string; options: string[]; answer: number; proof: string }[] {
+  return story.questions.map((q) => {
+    const opts = shuffle(q.options.map((o, i) => ({ o, ok: i === 0 })), rng)
+    return { q: q.q, fr: q.fr, options: opts.map((x) => x.o), answer: opts.findIndex((x) => x.ok), proof: q.proof }
+  })
+}
+
+/**
+ * Titres des parties (demande de Léo, 2026-12-11) : le titre du paragraphe (sinon « Récit ») pour une suite de paragraphes,
+ * « Dialogue · Lilia et Léo » pour une suite de répliques. Renvoie le titre à poser avant chaque bloc qui ouvre une partie.
+ */
+export function sectionTitles(blocks: StoryBlock[], nameOf: (b: StoryBlock) => string): Map<number, string> {
+  const out = new Map<number, string>()
+  let i = 0
+  while (i < blocks.length) {
+    const talk = !!blocks[i].who
+    let j = i
+    const names: string[] = []
+    while (j < blocks.length && !!blocks[j].who === talk) {
+      const n = talk ? nameOf(blocks[j]) : ''
+      if (talk && !names.includes(n)) names.push(n)
+      j++
+    }
+    out.set(i, talk ? `Dialogue · ${names.length > 1 ? `${names.slice(0, -1).join(', ')} et ${names[names.length - 1]}` : names[0]}` : blocks[i].title ?? 'Récit')
+    // Plusieurs paragraphes de suite : chacun garde son titre.
+    if (!talk) for (let k = i + 1; k < j; k++) if (blocks[k].title) out.set(k, blocks[k].title!)
+    i = j
+  }
+  return out
+}
+
+/** Id de l'exercice d'une question (journal des tentatives → XP). */
+export const questionExercise = (storyId: string, i: number) => `hist:${storyId}#${i + 1}`
+
+/** Mots touchés qu'on peut ajouter : ceux qui renvoient à un élément, sans doublon. */
+export function addableRefs(story: Story, touched: string[]): string[] {
+  const out: string[] = []
+  for (const k of touched) {
+    const r = story.words[k]?.ref
+    if (r && !out.includes(r)) out.push(r)
+  }
+  return out
+}
+
+export function storyLei(good: number, firstTime: boolean): number {
+  return firstTime ? good * STORY_LEI_PER_GOOD : 0
+}
+
+/** Contrôles bloquants : ids, personnages, crochets ↔ mots, renvois, questions, preuves, cédilles. */
+export function checkStories(file: StoriesFile, items: Set<string>): string[] {
+  const errs: string[] = []
+  const ids = new Set<string>()
+  for (const s of file.stories) {
+    if (!/^hist\.[a-z0-9]+\.[a-z0-9-]+$/.test(s.id)) errs.push(`${s.id} : id invalide (hist.<niveau>.<slug>)`)
+    if (ids.has(s.id)) errs.push(`${s.id} : id en double`)
+    ids.add(s.id)
+    if (!ALLIES.includes(s.ally)) errs.push(`${s.id} : allié inconnu ${s.ally}`)
+    const marks = new Set<string>()
+    for (const b of s.blocks) {
+      if (b.who && b.who !== 'leo' && !ALLIES.includes(b.who) && !b.name) errs.push(`${s.id} : personnage ${b.who} sans nom`)
+      if (!b.ro.trim() || !b.fr.trim()) errs.push(`${s.id} : bloc sans texte ou sans traduction`)
+      if (!b.who && !b.title?.trim()) errs.push(`${s.id} : paragraphe sans titre « ${b.ro.slice(0, 30)}… »`)
+      if (/\[[^\]]*\[|\][^[]*\]/.test(b.ro)) errs.push(`${s.id} : crochets mal fermés dans « ${b.ro} »`)
+      for (const m of b.ro.matchAll(/\[([^\]]+)\]/g)) marks.add(wordKey(m[1]))
+    }
+    for (const k of marks) if (!s.words[k]) errs.push(`${s.id} : mot touchable sans traduction « ${k} »`)
+    for (const [k, w] of Object.entries(s.words)) {
+      if (!marks.has(k)) errs.push(`${s.id} : mot « ${k} » jamais entre crochets`)
+      if (w.ref && !items.has(w.ref)) errs.push(`${s.id} : renvoi inconnu ${w.ref}`)
+    }
+    if (s.questions.length !== STORY_QUESTIONS) errs.push(`${s.id} : ${s.questions.length} questions au lieu de ${STORY_QUESTIONS}`)
+    const text = s.blocks.map((b) => plain(b.ro)).join(' ')
+    for (const q of s.questions) {
+      if (q.options.length !== 4) errs.push(`${s.id} : « ${q.q} » n'a pas 4 options`)
+      if (new Set(q.options).size !== q.options.length) errs.push(`${s.id} : options en double dans « ${q.q} »`)
+      if (!text.includes(q.proof)) errs.push(`${s.id} : preuve absente du texte « ${q.proof} »`)
+    }
+    if (/[şţŞŢ]/u.test(JSON.stringify(s))) errs.push(`${s.id} : cédille (ş ţ) au lieu de la virgule`)
+  }
+  return errs
+}

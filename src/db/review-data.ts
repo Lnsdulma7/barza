@@ -13,7 +13,7 @@ export async function loadReviewContext(now = new Date()) {
     db.settings.get('me'),
     db.profile.get('me'),
   ])
-  const items = indexItems(packs.map((p) => p.data))
+  const items = indexItems(packs.map((p) => p.data), new Set(cards.map((c) => c.itemId)))
   return {
     cards,
     items,

@@ -106,3 +106,14 @@ describe('conjugaisons : choix du temps en contexte', () => {
     for (const [k, pos] of byK) if (pos.length >= 1000) expectUniform(pos, k)
   })
 })
+
+describe('histoires : questions de compréhension', () => {
+  it('position de la bonne réponse uniforme (4 choix)', async () => {
+    const { prepareQuestions } = await import('../src/engine/histoires')
+    const file = JSON.parse(readFileSync('content/histoires/histoires-b1-1.json', 'utf8'))
+    const rng = seededRng(11)
+    const pos: number[] = []
+    for (let i = 0; pos.length < N; i++) for (const q of prepareQuestions(file.stories[i % file.stories.length], rng)) pos.push(q.answer)
+    expectUniform(pos, 4)
+  })
+})

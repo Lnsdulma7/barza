@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.15.3 — 2026-12-11
+## 0.16.1 — 2026-12-11
 
 Peaufinage de l'accueil et de la session du jour (retours de Léo).
 
@@ -8,6 +8,18 @@ Peaufinage de l'accueil et de la session du jour (retours de Léo).
 - « Chemin du jour » devient « Aujourd'hui ». Une étape faite n'a plus « · fait » à côté : le texte barré suffit.
 - « Apprendre » dans Aujourd'hui lance directement les exercices de la leçon conseillée (ou son rappel), puis enchaîne sur 3 tableaux de conjugaison (À revoir s'il y en a, sinon verbes fréquents), puis revient à l'accueil. Même chose depuis le bilan de la session du jour.
 - « + Encore 5 mots » devient un encadré discret en pointillés ocre, avec un « + » et un chevron. La première fois qu'on revient à l'accueil après une session, il apparaît en glissant avec un halo et l'étiquette « Nouveau » (désactivé si les animations sont réduites).
+## 0.16.0 — 2026-12-11
+
+Phase 5, premier lot : l'onglet Lire & parler s'ouvre avec les histoires graduées, d'après les maquettes du lot 18 (L1 à L6) et les choix de Léo (récit + dialogues, 4 questions + mots, shadowing en v0.16.1, 8 histoires B1).
+
+- Lire & parler (L1) : reprise de l'histoire en cours, Histoires ; jeux de rôle, journal et culture marqués « bientôt ».
+- 8 histoires B1 de 170 à 210 mots, situées en Moldavie : la rutieră de Nea Nicu, le marché de Doamna Lilia, les plăcinte de Bunica, le pețit d'Andrei, la route de Soroca, le café chez Tania, la nuntă, les vendanges. Récit en paragraphes et répliques des alliés en bulles.
+- Lecteur (L3) : le récit est en Literata (police de lecture, demandée par Léo à la place de Fraunces), 18 px, interligne large ; taille réglable (Aa). Page par page, écoute de la page avec la voix de chaque allié, vitesse 1× ou 0,8×, français à la demande. Les traits d'union (i-a, s-o) ne coupent plus la ligne. Chaque partie a son titre (demande de Léo) : un titre par paragraphe de récit (« Au marché », « Le pressoir »…) et « Dialogue · Lilia et Léo » au-dessus des répliques.
+- Mot touché (L4) : traduction dans le contexte, forme de base, note MD, et « Ajouter aux révisions ». Un mot déjà en attente parmi les nouvelles cartes peut passer en priorité.
+- Questions (L5) : 4 questions de compréhension en roumain (traduction dessous), avec la phrase du texte qui donne la réponse.
+- Bilan (L6) : 10 XP par bonne réponse (moitié pour une question déjà réussie un autre jour, anti-« farming »), 2 lei par bonne réponse à la première lecture, et la liste des mots touchés à ajouter d'un geste.
+- Mots ajoutés : ils passent en tête des nouvelles cartes de Réviser. Les 50 mots nouveaux des histoires sont dans un pack « à la demande » (core.b1.histoires-1) : aucune carte n'est créée tant que tu ne les ajoutes pas, et ils restent hors du quiz, de Mes cartes et des statistiques jusque-là.
+- Relecture indépendante du lot : 7 erreurs corrigées (faux ami « compote », « consuegros » remplacé par « cuscri » expliqué, formule du pețit, place de la forteresse de Soroca, ordre des histoires), plusieurs améliorations reprises. Les éléments à faire confirmer par un natif sont marqués `natif-requis` ou `doute`.
 
 ## 0.15.2 — 2026-12-11
 

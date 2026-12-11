@@ -48,7 +48,8 @@ export interface QueueOptions {
 
 /**
  * Cartes à présenter aujourd'hui : d'abord les révisions dues (les plus en retard d'abord),
- * puis les nouvelles dans la limite du jour (RO→FR avant FR→RO, ordre de création).
+ * puis les nouvelles dans la limite du jour (RO→FR avant FR→RO, mots ajoutés depuis une histoire
+ * d'abord, puis ordre de création).
  */
 export function todayQueue(cards: StoredCard[], now: Date, opts: QueueOptions = {}): { due: StoredCard[]; fresh: StoredCard[] } {
   const active = cards.filter((c) => isActive(c, opts.liveItems))
@@ -61,6 +62,7 @@ export function todayQueue(cards: StoredCard[], now: Date, opts: QueueOptions = 
     .sort((a, b) =>
       a.direction !== b.direction
         ? a.direction === 'ro-fr' ? -1 : 1
+        : !!b.picked !== !!a.picked ? (a.picked ? -1 : 1)
         : a.createdAt.getTime() - b.createdAt.getTime() || a.id.localeCompare(b.id),
     )
     .slice(0, left)

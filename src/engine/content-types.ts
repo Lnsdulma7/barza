@@ -160,6 +160,8 @@ export interface PackManifest {
   level: CefrLevel
   tags: string[]
   requires?: string[]
+  /** Pack « à la demande » (v0.16, mots des histoires) : une carte n'est créée que si l'apprenant ajoute le mot. */
+  optIn?: boolean
   unlock?: { lieu?: string; rang?: CefrLevel }
   reviewedAt: string
   changelog: { version: string; date: string; note: string }[]

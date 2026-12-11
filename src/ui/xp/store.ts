@@ -13,6 +13,7 @@ export const CATEGORY_LABEL = {
   quiz: 'Questions de quiz',
   grammaire: 'Exercices de grammaire',
   conjugaison: 'Conjugaisons',
+  lecture: 'Questions sur une histoire',
 } as const
 
 export const GIVRE = '#8fcbea'

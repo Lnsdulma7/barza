@@ -16,7 +16,7 @@ export const BACKUP_TABLES = [
   'xpLog', 'achievements', 'canDo', 'journal', 'importedPacks', 'skills',
 ] as const
 
-const DATE_KEYS = new Set(['due', 'lastReview', 'createdAt', 'reviewedAt', 'at', 'lastAt', 'updatedAt', 'installedAt', 'resetAt'])
+const DATE_KEYS = new Set(['due', 'lastReview', 'createdAt', 'reviewedAt', 'at', 'lastAt', 'updatedAt', 'installedAt', 'resetAt', 'doneAt'])
 
 /** JSON stable (clés triées) pour un checksum reproductible. */
 function stable(value: unknown): string {

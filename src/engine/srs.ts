@@ -32,6 +32,8 @@ export interface StoredCard {
   leech: boolean
   /** Suspendue par l'utilisateur : hors des sessions, historique conservé. */
   suspended?: boolean
+  /** Ajoutée à la main depuis une histoire (v0.16) : passe avant les autres nouvelles cartes. */
+  picked?: boolean
   /** Dernière réinitialisation par l'utilisateur (l'historique d'avant est gardé). */
   resetAt?: Date
   createdAt: Date
