@@ -62,6 +62,8 @@ export interface Profile {
   onboarding?: { version: number; at: Date }
   /** Date d'anniversaire « MM-JJ » (fêtes, v0.13). Absente = celle de Léo, 08-07. */
   birthday?: string
+  /** Cœurs (v0.13) : état brut, la recharge se calcule à la lecture (engine/hearts.ts). Absent = 5 cœurs. */
+  hearts?: import('../engine/hearts').HeartsState
 }
 export interface Achievement { id: string; at: Date }
 /** Objectif « je peux… » (M2). `by` : qui l'a coché ; `off` : décoché par moi (l'app ne le recoche plus). */

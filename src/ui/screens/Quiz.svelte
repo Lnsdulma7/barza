@@ -20,6 +20,13 @@
   import { answerFeedback, feedback } from '../sfx'
   import FeteFin from '../fetes/FeteFin.svelte'
   import { feteIcon } from '../fetes/store'
+  import { loseHeart } from '../../db/hearts-data'
+  import PlusDeCoeurs from '../coeurs/PlusDeCoeurs.svelte'
+  import PerteCoeur from '../coeurs/PerteCoeur.svelte'
+  import CoeursFin from '../coeurs/CoeursFin.svelte'
+  import CoeursLigne from '../coeurs/CoeursLigne.svelte'
+  import { heartsLive } from '../coeurs/store'
+  import { savePaused, takePaused } from '../coeurs/paused'
 
   const LETTERS = ['ă', 'â', 'î', 'ș', 'ț']
 
@@ -42,16 +49,30 @@
   let input = $state<HTMLInputElement | undefined>(undefined)
 
   let since = $state(new Date())
+  // Cœurs (v0.13) : perdus pendant ce quiz, restants après la dernière erreur, fenêtre « Plus de cœurs ».
+  let lostHearts = $state(0)
+  let reste = $state<number | undefined>(undefined)
+  let gate = $state(false)
+  type Saved = { quiz: QuizState; items: CardItem[]; since: number; lost: number }
 
   async function setup() {
     loading = true
     since = new Date()
+    lostHearts = 0
+    gate = false
     const [ctx, config] = await Promise.all([loadReviewContext(), loadQuizConfig()])
     const rng = seededRng(Date.now())
     const pool = [...ctx.items.values()]
     items = ctx.items
     const p = practice.current
-    if (p?.pool) {
+    const saved = p ? undefined : takePaused<Saved>(location.hash)
+    if (saved) {
+      // Reprise d'un quiz gardé à l'écran « Plus de cœurs ».
+      for (const it of saved.data.items) if (!items.has(it.id)) items.set(it.id, it)
+      quiz = saved.data.quiz
+      since = new Date(saved.data.since)
+      lostHearts = saved.data.lost
+    } else if (p?.pool) {
       // Session de fête (v0.13) : 12 questions sur les mots de la fête, tous types mélangés.
       for (const it of p.pool) items.set(it.id, it)
       const chosen = shuffle(p.pool, rng)
@@ -96,7 +117,26 @@
     return typed.trim().length > 0
   })
 
+  // À 0 cœur, la question suivante est remplacée par la fenêtre « Plus de cœurs » (H2).
+  $effect(() => {
+    if (!loading && q && !verdict && $heartsLive && $heartsLive.count <= 0) gate = true
+  })
+
+  function leave(keepPlace: boolean) {
+    if (keepPlace) {
+      const snap = $state.snapshot(quiz) as QuizState
+      const ids = new Set(snap.queue.map((x) => x.itemId))
+      savePaused<Saved>({
+        route: location.hash, question: Math.min(done + 1, quiz.total), kind: 'quiz', label: 'quiz',
+        data: { quiz: snap, items: [...ids].map((id) => items.get(id)).filter((x): x is CardItem => !!x), since: since.getTime(), lost: lostHearts },
+      })
+    }
+    gate = false
+    quit()
+  }
+
   function resetAnswer() {
+    reste = undefined
     picked = undefined
     typed = ''
     placed = []
@@ -115,6 +155,10 @@
     verdict = giveUp ? 'faux' : grade(q, answer)
     title = verdictTitle(verdict, verdict === 'juste' ? quiz.combo + 1 : 0, { gaveUp })
     answerFeedback(verdict)
+    if (verdict === 'faux') {
+      lostHearts += 1
+      reste = await loseHeart()
+    }
     queued = await recordQuizAnswer($state.snapshot(q) as Question, verdict, given)
   }
 
@@ -204,6 +248,7 @@
     </div>
     <div class="frise" aria-hidden="true"></div>
     <XpFin {since} />
+    <CoeursFin lost={lostHearts} />
 
     {#if quiz.bestCombo >= 3}
       <div class="card row-card">
@@ -237,7 +282,10 @@
       </button>
     </div>
     <div class="meta">
-      <span class="muted small12">{practice.current ? practice.current.title : 'Quiz'}{isRetry(q) ? ' · deuxième essai' : ''}{item ? ` · ${item.level}` : ''}</span>
+      <span class="meta-l">
+        <span class="muted small12">{practice.current ? practice.current.title : 'Quiz'}{isRetry(q) ? ' · deuxième essai' : ''}{item ? ` · ${item.level}` : ''}</span>
+        {#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={14} />{/if}
+      </span>
       <Combo {since} />
     </div>
 
@@ -296,6 +344,7 @@
       <!-- S2 · Correction -->
       <div class="feedback {title?.tone ?? verdict}" role="status">
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
+        {#if reste !== undefined}<PerteCoeur {reste} />{/if}
         {#if verdict !== 'juste' && !gaveUp}
           <div class="pair"><span class="muted small12">Ta réponse</span><span lang={q.kind === 'qcm-ro-fr' ? undefined : 'ro'} class="strike">{given}</span></div>
         {/if}
@@ -355,7 +404,12 @@
   {/if}
 {/if}
 
+{#if gate && q}
+  <PlusDeCoeurs question={Math.min(done + 1, quiz.total)} nom="quiz" keep={!practice.current} onresume={() => (gate = false)} onquit={leave} />
+{/if}
+
 <style>
+  .meta-l { display: flex; flex-direction: column; gap: 4px; }
   .center { text-align: center; }
   .bold { font-weight: 700; }
   .ocre { color: var(--ocre); }
