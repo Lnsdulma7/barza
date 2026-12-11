@@ -1,7 +1,7 @@
 // Lei côté base locale (v0.12.7). Les lei sont rangés dans le journal `xpLog` avec une raison `lei:…`
 // (jamais comptée dans l'XP) et une clé unique : pas de nouvelle table, pas de migration de sauvegarde.
 // Solde = somme des lignes `lei:` (les achats de la boutique seront des lignes négatives).
-import { gradeSession, LEI_BONUS, RECORD_MIN_QUESTIONS, sessionLei, type Answer, type SessionGrade } from '../engine/lei'
+import { capGrade, gradeSession, LEI_BONUS, RECORD_MIN_QUESTIONS, sessionLei, type Answer, type Grade, type SessionGrade } from '../engine/lei'
 import { dayKey, scoreDay, type XpAward, type XpCategory } from '../engine/xp'
 import { db, type BarzaDB, type XpEntry } from './db'
 import { collectEvents, loadXpContext } from './xp-data'
@@ -73,6 +73,8 @@ const LABEL: Record<string, string> = {
   'lei:etape': 'Nouvelle étape du voyage',
   'lei:palier': 'Nouveau palier de rang',
   'lei:record': 'Record battu (fantôme)',
+  'lei:boss': 'Boss vaincu',
+  'lei:coffre': 'Trouvé dans un coffre',
 }
 const toGain = (e: XpEntry): LeiGain => ({ reason: e.reason, amount: e.amount, label: LABEL[e.reason] ?? e.reason })
 
@@ -95,7 +97,7 @@ export async function syncLeiBonuses(now = new Date(), base: BarzaDB = db): Prom
  * Fin d'exercice : note D → S+ des réponses données depuis `since`, lei crédités une seule fois
  * (clé de session), record personnel et bonus du moment. `undefined` si aucune réponse.
  */
-export async function settleSession(since: Date, now = new Date(), base: BarzaDB = db): Promise<SessionLei | undefined> {
+export async function settleSession(since: Date, now = new Date(), base: BarzaDB = db, cap?: Grade): Promise<SessionLei | undefined> {
   const events = await collectEvents(base)
   const s = since.getTime()
   const day = dayKey(since)
@@ -103,7 +105,9 @@ export async function settleSession(since: Date, now = new Date(), base: BarzaDB
   const mine = firstTries(awards.filter((a) => a.event.at.getTime() >= s && a.event.at.getTime() <= now.getTime()))
   if (!mine.length) return undefined
   const missedBefore = new Set(events.filter((e) => e.at.getTime() < s && e.outcome === 'faux').map((e) => e.item ?? e.key))
-  const grade = gradeSession(sessionAnswers(mine, missedBefore))!
+  const raw = gradeSession(sessionAnswers(mine, missedBefore))!
+  // Objets (v0.14) : la lanterne plafonne la note à A, le fer à cheval à S.
+  const grade = { ...raw, grade: capGrade(raw.grade, cap) }
   const kind = sessionKind(mine)
   const lei = sessionLei(grade.grade, mine)
   const key = `session:${s}`

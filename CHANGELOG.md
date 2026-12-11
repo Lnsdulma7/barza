@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.14.0 — 2026-12-11
+
+Boss de grammaire, coffres et objets bonus (phase 4), d'après les maquettes du lot 15 (B0 à B3, C1, C2, O1 à O4) VALIDÉES telles quelles par Léo.
+
+- Deux boss de grammaire jouables (VALIDÉ) : Zmeul à Soroca (les cas, 3 leçons) et Păcală à Bălți (les pronoms, 4 leçons). Ouverts depuis l'étape du voyage et depuis le thème de grammaire. Les autres boss s'ouvriront avec leurs leçons.
+- Combat (B1) : 15 questions mélangées tirées des leçons du boss, sans second essai. Le boss a 12 points de vie, une bonne réponse = un coup. 3 erreurs au plus, et chaque erreur coûte aussi un cœur (VALIDÉ). Le boss des irréguliers passe à la même règle (« Erreurs n / 3 », cœurs pixel).
+- Victoire (B2) : la 1re fois, un coffre et 40 lei. Ensuite, 1 chance sur 3 d'un objet bonus, au plus une fois par jour et par boss (VALIDÉ). Défaite (B3) : « À retenir » sur les erreurs. Les lei du boss des irréguliers déjà vaincu sont versés au premier lancement.
+- Coffres (C1, C2) : gagnés à la 1re victoire contre chaque boss, à chaque étape du voyage atteinte et tous les 7 jours de série (VALIDÉ), y compris ceux déjà mérités avant cette version. Contenu : 1 objet bonus, souvent 20 à 60 lei, 1 chance sur 4 d'un accessoire pas encore possédé, parfois un gel. Le coffre fermé scintille en boucle, avec un son à l'ouverture (motifs provisoires en attendant la page d'écoute).
+- Objets bonus : potion (+3 cœurs, à boire dans le sac), plume (+5 cœurs à 0, à la place de la récupération, aussi depuis la pause de l'accueil), bouclier (aucun cœur perdu jusqu'à la fin de l'exercice), lanterne (2 propositions écartées ou la 1re lettre, pas de cœur perdu sur cette question, note plafonnée à A), fer à cheval (annule la prochaine erreur, note plafonnée à S : le S+ reste réservé au sans-faute, VALIDÉ). Barre d'objets dans les quiz, leçons, conjugaisons et boss (O1, O2).
+- Sac « Cœurs et objets » (O4) : vrais nombres, coffres à ouvrir. Accueil : carte « coffre à ouvrir ».
+- Pas de nouvelle version de la base ni de la sauvegarde : l'inventaire va dans `profile.objets`.
+- 13 nouveaux tests (tirages, protections, plafonds de note, boss, coffres, potion et plume) : 428 au total.
+
 ## 0.13.1 — 2026-12-11
 
 Jeu du jour avec Vulpița (phase 4), d'après les maquettes du lot 14 (J1 à J6) VALIDÉES telles quelles par Léo.

@@ -4,6 +4,8 @@
   import { loadGrammarContext } from '../../db/grammar-data'
   import { GRAM_THEMES, themeOfLesson, themeTitle, type LessonState } from '../../engine/grammar'
   import SubHead from '../progress/SubHead.svelte'
+  import { GRAM_BOSSES } from '../../engine/boss'
+  import { bossSprite } from '../voyage/assets'
 
   let { themeId }: { themeId: string } = $props()
 
@@ -24,6 +26,8 @@
     return { lessons, acquired }
   })
   let theme = $derived(GRAM_THEMES.find((t) => t.id === themeId))
+  // v0.14 : boss jouables (Zmeul pour les cas, Păcală pour les pronoms).
+  let boss = $derived(GRAM_BOSSES.find((b) => themeOfLesson(b.lessons[0]) === themeId))
 </script>
 
 <section>
@@ -54,11 +58,19 @@
       </a>
     {/each}
 
+    {#if boss}
+    <a class="boss open" href="#/apprendre/grammaire/boss/{boss.id}">
+      <img src={bossSprite(boss.id)} alt="" width="34" height="38" />
+      <span class="grow"><span class="t small">Boss : {boss.name}</span><span class="muted xs">Étape {boss.stageName} · 15 questions mélangées</span></span>
+      <span class="badge ocre">ouvert</span>
+    </a>
+    {:else}
     <div class="boss">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--ocre)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14v6a7 7 0 0 1-14 0z"/><path d="M9 21h6"/><path d="M12 17v4"/></svg>
-      <span class="grow"><span class="t small">Boss du thème</span><span class="muted xs">Arrive avec la phase 4, quand toutes les leçons sont acquises</span></span>
+      <span class="grow"><span class="t small">Boss du thème</span><span class="muted xs">Arrivera avec les leçons de ce thème</span></span>
       <span class="badge">bientôt</span>
     </div>
+    {/if}
   {/if}
 </section>
 
@@ -82,5 +94,7 @@
   .ring.due { background: conic-gradient(var(--accent) var(--deg, 0deg), var(--surface-2) 0); }
   .ring > span { width: 26px; height: 26px; border-radius: 999px; background: var(--surface); display: grid; place-items: center; font-size: 12px; font-weight: 700; color: var(--text-2); }
   .ring.done { background: var(--ocre); }
+  .boss.open { opacity: 1; border: 1px solid var(--ocre); text-decoration: none; color: var(--text); }
+  .boss img { image-rendering: pixelated; }
   .boss { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border: 1px dashed var(--line); border-radius: 12px; opacity: .75; margin-top: 6px; }
 </style>

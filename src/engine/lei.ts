@@ -42,6 +42,11 @@ export function gradeOf(score: number, faults: number): Grade {
   return 'D'
 }
 
+/** Note plafonnée par un objet (lanterne : A, fer à cheval : S). */
+export function capGrade(g: Grade, cap?: Grade): Grade {
+  return cap && GRADES.indexOf(g) > GRADES.indexOf(cap) ? cap : g
+}
+
 export interface Answer {
   outcome: Outcome
   /** Temps de réflexion (ms) ; absent = non chronométré. */

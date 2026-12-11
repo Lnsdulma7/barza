@@ -10,6 +10,10 @@
   import { grade, type Verdict } from '../../engine/quiz'
   import { RECOVERY_FAULTS, RECOVERY_GAIN, RECOVERY_QUESTIONS, RECOVERY_TRIES } from '../../engine/hearts'
   import { answerFeedback, feedback } from '../sfx'
+  import { drink } from '../../db/objets-data'
+  import { count, PLUME_GAIN } from '../../engine/objets'
+  import { inventoryLive } from '../objets/session.svelte'
+  import { objetIcon } from './store'
 
   let { question, nom = 'quiz', keep = true, onresume, onquit }: {
     /** Numéro de la question où l'on s'est arrêté. */
@@ -32,6 +36,18 @@
   let busy = $state(false)
 
   let h = $derived($heartsLive)
+  // Plume de résurrection (v0.14, maquette O3) : +5 à la place de la récupération.
+  let plumes = $derived(count($inventoryLive, 'plume'))
+  async function plume() {
+    if (busy) return
+    busy = true
+    const n = await drink('plume')
+    busy = false
+    if (n !== undefined) {
+      feedback('fin')
+      onresume()
+    }
+  }
   let tries = $derived(h?.tries ?? RECOVERY_TRIES)
   let faults = $derived(marks.filter((m) => m === 'faux').length)
   let essai = $derived(RECOVERY_TRIES - tries + 1)
@@ -108,7 +124,9 @@
         <span class="muted s13">{RECOVERY_QUESTIONS} questions tirées de tes erreurs fréquentes, {RECOVERY_FAULTS} faute permise. Réussi : +{RECOVERY_GAIN} cœurs.</span>
         <span class="ocre s12">Essai {essai} sur {RECOVERY_TRIES} aujourd’hui</span>
       </div>
-      <button class="btn block big" disabled={busy} onclick={start}>Lancer la récupération</button>
+{#if plumes > 0}<button class="btn block big plume" disabled={busy} onclick={plume}><img src={objetIcon('plume')} alt="" width="26" height="26" />Utiliser une plume · +{PLUME_GAIN}</button>{/if}
+      <button class="btn block big" class:secondary={plumes > 0} disabled={busy} onclick={start}>Lancer la récupération</button>
+      {#if plumes > 0}<span class="muted s12 center-t">Tu as {plumes} plume{plumes > 1 ? 's' : ''} de résurrection. Elle remplace le quiz de récupération.</span>{/if}
       <button class="later" onclick={() => onquit(keep)}>{keep ? 'Quitter et garder ma place' : 'Quitter'}</button>
     </div>
   {:else if phase === 'recup' && cur}
@@ -165,7 +183,8 @@
       <h1 id="gate-title">Pas cette fois</h1>
       <span class="muted s14 txt">Deux fautes : la récupération n’est pas validée. Il te reste un essai aujourd’hui, avec d’autres questions.</span>
       <div class="grow"></div>
-      <button class="btn block big" disabled={busy} onclick={start}>Réessayer · essai {RECOVERY_TRIES} sur {RECOVERY_TRIES}</button>
+{#if plumes > 0}<button class="btn block big plume" disabled={busy} onclick={plume}><img src={objetIcon('plume')} alt="" width="26" height="26" />Utiliser une plume · +{PLUME_GAIN}</button>{/if}
+      <button class="btn block big" class:secondary={plumes > 0} disabled={busy} onclick={start}>Réessayer · essai {RECOVERY_TRIES} sur {RECOVERY_TRIES}</button>
       <button class="later" onclick={() => onquit(keep)}>{keep ? 'Quitter et garder ma place' : 'Quitter'}</button>
     </section>
   {:else}
@@ -178,7 +197,8 @@
       <span class="muted s14 txt">Les {RECOVERY_TRIES} essais de récupération sont utilisés pour aujourd’hui.{keep ? ` ${gardé}` : ''} Tes révisions « À revoir », la lecture des leçons et Mes cartes restent ouvertes.</span>
       <CoeursLigne count={0} size={18} />
       <div class="grow"></div>
-      <button class="btn block big" onclick={() => onquit(keep)}>{keep ? 'Quitter et garder ma place' : 'Quitter'}</button>
+      {#if plumes > 0}<button class="btn block big plume" disabled={busy} onclick={plume}><img src={objetIcon('plume')} alt="" width="26" height="26" />Utiliser une plume · +{PLUME_GAIN}</button>{/if}
+      <button class="btn block big" class:secondary={plumes > 0} onclick={() => onquit(keep)}>{keep ? 'Quitter et garder ma place' : 'Quitter'}</button>
     </section>
   {/if}
 </div>
@@ -196,6 +216,9 @@
   h2 { margin: 0; font-family: var(--font-title); font-size: 26px; font-weight: 700; }
   .info { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; background: var(--surface-2); }
   .big { min-height: 56px; font-size: 17px; }
+  .plume { display: flex; align-items: center; justify-content: center; gap: 10px; }
+  .plume img { image-rendering: pixelated; }
+  .center-t { text-align: center; }
   .later { min-height: 44px; background: none; border: 0; color: var(--text-2); font-size: 14px; cursor: pointer; }
   .label { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
   .ocre { color: var(--ocre); }

@@ -6,6 +6,8 @@ export type SfxEvent =
   | 'juste' | 'faux' | 'presque' | 'combo' | 'objectif' | 'gel'
   // Branchés plus tard : voyage (v0.12), boss et coffres (v0.13).
   | 'etape' | 'victoire' | 'echec' | 'coffre'
+  // v0.14 : scintillement doux, rejoué tant qu'un coffre est fermé (motif provisoire, page d'écoute à venir).
+  | 'coffre-boucle'
   // v0.12.1 : fin d'une session, d'un quiz, d'une leçon ou d'un exercice.
   | 'fin'
   // v0.12.5 : musique d'ouverture, calée sur l'animation « Point de croix ».
@@ -44,6 +46,7 @@ export const MOTIFS: Record<SfxEvent, Motif> = {
   // « Point par point » (A, choisi par Léo le 2026-12-10) : une note par rang du losange qui se brode
   // (0, 0,24, 0,40, 0,48 s), un accord quand Barza surgit (0,6 s), une dernière note quand le titre monte.
   ouverture: { notes: [[62, 0, 0.5], [65, 0.24, 0.55], [69, 0.4, 0.6], [74, 0.48, 0.65], [74, 0.6, 0.42, 1.6], [78, 0.6, 0.42, 1.6], [81, 0.6, 0.42, 1.6], [86, 0.92, 0.28, 1.2]] },
+  'coffre-boucle': { notes: [[91, 0, 0.12, 0.6], [96, 0.09, 0.1, 0.6], [98, 0.2, 0.08, 0.8]] },
   coffre: { notes: [[72, 0, 0.4], [74, 0.035, 0.42], [76, 0.07, 0.44], [79, 0.105, 0.46], [81, 0.14, 0.48], [84, 0.175, 0.5], [86, 0.21, 0.52], [88, 0.245, 0.55], [96, 0.42, 0.6, 1.6], [100, 0.5, 0.55, 1.8]] },
 }
 
@@ -60,6 +63,7 @@ export const VIBRATIONS: Record<SfxEvent, number | number[]> = {
   victoire: [30, 60, 30, 60, 80],
   echec: 30,
   coffre: [15, 30, 15, 30, 40],
+  'coffre-boucle': 0,
   fin: [30, 60, 30, 60, 80],
   ouverture: 0,
 }

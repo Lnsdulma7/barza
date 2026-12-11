@@ -25,10 +25,40 @@
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import { heartsLive } from '../coeurs/store'
   import { savePaused, takePaused } from '../coeurs/paused'
+  import ObjetsBarre from '../objets/ObjetsBarre.svelte'
+  import ProtectionMsg from '../objets/Protection.svelte'
+  import { ObjetsSession } from '../objets/session.svelte'
+  import { lanternKeep, lanternStart, type Protection } from '../../engine/objets'
+  import { BOSS_LIFE, BOSS_MAX_ERRORS, bossEnd, bossQuestions, GRAM_BOSS_BY_ID, type BossEnd } from '../../engine/boss'
+  import BossFin from '../boss/BossFin.svelte'
+  import { bossSprite } from '../voyage/assets'
+  import type { Retenir } from '../minijeu/assets'
+  import { untrack } from 'svelte'
 
   /** `rappel` : 3 exercices tirés au hasard, pour la carte de révision de la leçon (« À revoir »). */
-  let { lessonId, mode = 'lecon' }: { lessonId: string; mode?: 'lecon' | 'rappel' } = $props()
+  /** `boss` (v0.14) : combat contre un boss de grammaire (`bossId`), sans deuxième essai. */
+  let { lessonId = '', mode = 'lecon', bossId }: { lessonId?: string; mode?: 'lecon' | 'rappel' | 'boss'; bossId?: string } = $props()
   let recall = $derived(mode === 'rappel')
+  const boss = untrack(() => (mode === 'boss' && bossId ? GRAM_BOSS_BY_ID.get(bossId) : undefined))
+  // Combat : coups au but, erreurs comptées (3 au plus), fin du combat.
+  let hits = $state(0)
+  let errors = $state(0)
+  let bossOver = $state<BossEnd>(undefined)
+  let bossMood = $state<'defi' | 'touche' | 'moqueur'>('defi')
+  let bossRetenir = $state<Retenir[]>([])
+  // Objets (v0.14).
+  const obj = new ObjetsSession()
+  let keep = $state<Set<number> | undefined>(undefined)
+  let hint = $state<string | undefined>(undefined)
+  let prot = $state<Protection | undefined>(undefined)
+  let lessonOf = $state<Map<string, string>>(new Map())
+
+  function onLantern() {
+    if (!q) return
+    if (q.choices) keep = lanternKeep(q.choices.map((_, i) => i), (i) => q!.accepted.map((a) => a.toLowerCase()).includes(q!.choices![i].toLowerCase()), seededRng(Date.now()))
+    else if (q.kind === 'order') hint = q.answer.split(' ')[0]
+    else hint = lanternStart(q.accepted[0] ?? q.answer)
+  }
 
   const LETTERS = ['ă', 'â', 'î', 'ș', 'ț']
 
@@ -59,11 +89,19 @@
     since = new Date()
     lostHearts = 0
     gate = false
+    obj.reset()
+    hits = 0
+    errors = 0
+    bossOver = undefined
+    bossMood = 'defi'
+    bossRetenir = []
     const c = await loadGrammarContext()
-    lesson = c.idx.lessonById.get(lessonId)
+    lessonOf = c.idx.lessonOfExercise
+    lesson = c.idx.lessonById.get(boss ? boss.lessons[0] : lessonId)
     const rng = seededRng(Date.now())
-    const saved = takePaused<Saved>(location.hash)
-    if (saved) {
+    const saved = boss ? undefined : takePaused<Saved>(location.hash)
+    if (boss) s = startGramSession(bossQuestions(boss, c.idx, rng))
+    else if (saved) {
       s = saved.data.s
       since = new Date(saved.data.since)
       lostHearts = saved.data.lost
@@ -78,13 +116,13 @@
   let q = $derived<GramQuestion | undefined>(s.queue[0])
   // Rythme de la note de fin d'exercice : le chrono part quand une question s'affiche.
   $effect(() => { if (q) chrono.start() })
-  let finished = $derived(!loading && !q)
+  let finished = $derived(!loading && (!q || !!bossOver))
 
   // Fin de série : la carte de rappel de la leçon est notée une seule fois.
   let graded = false
   let skill = $state<Skill | undefined>(undefined)
   $effect(() => {
-    if (finished && s.total > 0 && !graded) {
+    if (finished && s.total > 0 && !graded && !boss) {
       graded = true
       feedback('fin')
       recordLessonResult(lessonId, s.firstTry / s.total).then((sk) => (skill = sk))
@@ -116,6 +154,9 @@
 
   function reset() {
     reste = undefined
+    keep = undefined
+    hint = undefined
+    prot = undefined
     picked = undefined
     tokenPicked = undefined
     typed = ''
@@ -138,8 +179,19 @@
       : verdictTitle(verdict, verdict === 'juste' ? s.combo + 1 : 0, { gaveUp })
     answerFeedback(verdict)
     if (verdict === 'faux') {
-      lostHearts += 1
-      reste = await loseHeart()
+      prot = await obj.miss(q.key)
+      if (!prot) {
+        lostHearts += 1
+        reste = await loseHeart()
+        if (boss) {
+          errors += 1
+          bossMood = 'moqueur'
+          if (bossRetenir.length < 3) bossRetenir = [...bossRetenir, { ro: q.kind === 'cloze' ? q.speak : q.answer, note: q.explain ?? q.translation }]
+        }
+      }
+    } else if (boss) {
+      hits += 1
+      bossMood = 'touche'
     }
     await recordGramAnswer($state.snapshot(q) as GramQuestion, verdict, given)
   }
@@ -147,8 +199,12 @@
   async function next() {
     if (!q || !verdict) return
     stopSpeech()
-    s = answerGram(s, verdict)
+    s = answerGram(s, verdict, !boss)
     reset()
+    if (boss) {
+      bossMood = 'defi'
+      bossOver = bossEnd({ hits, errors, asked: s.answered }, s.total)
+    }
     // Pas de focus automatique (v0.12.1) : le clavier s'ouvre seulement quand on touche la case.
   }
 
@@ -170,7 +226,8 @@
   }
 
   function quit() {
-    go('apprendre', `grammaire/lecon/${encodeURIComponent(lessonId)}`)
+    if (boss) go('apprendre', `grammaire/boss/${boss.id}`)
+    else go('apprendre', `grammaire/lecon/${encodeURIComponent(lessonId)}`)
   }
 
   let rate = $derived(s.total ? s.firstTry / s.total : 0)
@@ -194,6 +251,13 @@
     <p class="muted">Cette leçon n’a pas encore d’exercices.</p>
     <button class="btn block big" onclick={quit}>Retour</button>
   </section>
+{:else if finished && boss}
+  <!-- B2 · Boss vaincu / B3 · boss raté -->
+  <BossFin {boss} won={bossOver === 'gagne'} sub="{hits} coup{hits > 1 ? 's' : ''} sur {BOSS_LIFE} · {errors} erreur{errors > 1 ? 's' : ''}" retenir={bossRetenir}
+    onretry={setup} onlesson={() => go('apprendre', `grammaire/lecon/${encodeURIComponent(boss.lessons[0])}`)} onclose={() => go('apprendre', 'grammaire')}>
+    <XpFin {since} cap={obj.cap} />
+    <CoeursFin lost={lostHearts} />
+  </BossFin>
 {:else if finished}
   <!-- S3 · Fin de la leçon -->
   <section class="end">
@@ -206,7 +270,7 @@
       </div>
     </div>
     <div class="frise" aria-hidden="true"></div>
-    <XpFin {since} />
+    <XpFin {since} cap={obj.cap} />
     <CoeursFin lost={lostHearts} />
     {#if s.bestCombo >= 3}
       <div class="card row-card"><span class="muted small12">Meilleur combo</span><span class="bold ocre">×{s.bestCombo}</span></div>
@@ -244,6 +308,19 @@
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
     </div>
+    {#if boss}
+      <div class="card bosscard">
+        <img class="px" src={bossSprite(boss.id, bossMood)} alt={boss.name} width="60" height="64" />
+        <div class="life">
+          <span class="life-t"><b>{boss.name}</b><span class="muted">{BOSS_LIFE - hits} / {BOSS_LIFE}</span></span>
+          <div class="lifebar" role="meter" aria-label="Vie de {boss.name} : {BOSS_LIFE - hits} sur {BOSS_LIFE}" aria-valuemin="0" aria-valuemax={BOSS_LIFE} aria-valuenow={BOSS_LIFE - hits}><div style:width="{((BOSS_LIFE - hits) / BOSS_LIFE) * 100}%"></div></div>
+        </div>
+      </div>
+      <div class="meta">
+        {#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}
+        <span class="muted small12">Erreurs <b class="accent-t">{errors}</b> / {BOSS_MAX_ERRORS}</span>
+      </div>
+    {:else}
     <div class="meta">
       <span class="meta-l">
         <span class="muted small12">{recall ? 'Rappel' : 'Leçon'} · {lesson?.title}{isGramRetry(q) ? ' · deuxième essai' : ''}</span>
@@ -251,6 +328,8 @@
       </span>
       <Combo {since} />
     </div>
+    {/if}
+    <ObjetsBarre {obj} qKey={verdict ? undefined : q.key} started={s.answered > 0 || !!verdict} lanternOk={q.kind !== 'error-spot'} onlantern={onLantern} />
 
     <div class="prompt" class:dim={!!verdict && q.kind === 'error-spot'}>
       <span class="muted small14">{q.instruction}</span>
@@ -272,6 +351,7 @@
         <span lang="ro" class="big-prompt">{q.prompt}</span>
         <span class="muted small14 arrow">→ {q.translation}</span>
       {/if}
+      {#if hint && !verdict}<span class="lhint">Lanterne : la réponse commence par <b lang="ro">« {hint}… »</b></span>{/if}
     </div>
 
     <div class="spacer"></div>
@@ -279,14 +359,14 @@
     {#if !verdict}
       {#if q.choices && q.kind === 'cloze'}
         <div class="chips" role="radiogroup" aria-label="Propositions">
-          {#each q.choices as c}
-            <button role="radio" aria-checked={picked === c} lang="ro" class="chip" class:sel={picked === c} onclick={() => (picked = c)}>{c}</button>
+          {#each q.choices as c, ci}
+            <button role="radio" aria-checked={picked === c} lang="ro" class="chip" class:sel={picked === c} class:off={keep && !keep.has(ci)} disabled={keep && !keep.has(ci)} onclick={() => (picked = c)}>{c}</button>
           {/each}
         </div>
       {:else if q.choices}
         <div class="choices" role="radiogroup" aria-label="Propositions">
-          {#each q.choices as c}
-            <button role="radio" aria-checked={picked === c} lang="ro" class="choice" class:sel={picked === c} onclick={() => (picked = c)}>{c}</button>
+          {#each q.choices as c, ci}
+            <button role="radio" aria-checked={picked === c} lang="ro" class="choice" class:sel={picked === c} class:off={keep && !keep.has(ci)} disabled={keep && !keep.has(ci)} onclick={() => (picked = c)}>{c}</button>
           {/each}
         </div>
       {:else if q.kind === 'order'}
@@ -314,6 +394,7 @@
       <div class="feedback {title?.tone ?? verdict}" role="status">
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
         {#if reste !== undefined}<PerteCoeur {reste} />{/if}
+        {#if prot}<ProtectionMsg by={prot} />{/if}
         {#if verdict === 'faux' && given}
           <div class="pair"><span class="muted small12">{q.kind === 'error-spot' ? 'Tu as touché' : 'Ta réponse'}</span><span lang="ro" class="strike">{given}</span></div>
         {/if}
@@ -328,10 +409,10 @@
           <p class="small14">Juste, mais attention aux diacritiques (ă, â, î, ș, ț).</p>
         {/if}
         {#if q.explain}
-          <p class="explain small14">{q.explain} <a href="#/apprendre/grammaire/lecon/{encodeURIComponent(lessonId)}">Revoir la règle</a></p>
+          <p class="explain small14">{q.explain}{#if !boss} <a href="#/apprendre/grammaire/lecon/{encodeURIComponent(lessonOf.get(q.exerciseId) ?? lessonId)}">Revoir la règle</a>{/if}</p>
         {/if}
         <button class="btn block big" onclick={next}>Continuer</button>
-        {#if verdict === 'faux' && !isGramRetry(q)}
+        {#if verdict === 'faux' && !isGramRetry(q) && !boss && !prot}
           <span class="muted small12 center">Cet exercice reviendra en fin de série.</span>
         {/if}
       </div>
@@ -367,12 +448,21 @@
   {/if}
 {/if}
 
-{#if gate && q}
-  <PlusDeCoeurs question={Math.min(s.answered + 1, s.total)} nom={recall ? 'rappel' : 'leçon'} onresume={() => (gate = false)} onquit={leave} />
+{#if gate && q && !finished}
+  <PlusDeCoeurs question={Math.min(s.answered + 1, s.total)} nom={boss ? 'combat' : recall ? 'rappel' : 'leçon'} keep={!boss} onresume={() => (gate = false)} onquit={leave} />
 {/if}
 
 <style>
   .meta-l { display: flex; flex-direction: column; gap: 4px; }
+  .bosscard { display: flex; gap: 12px; align-items: center; padding: 10px 12px; }
+  .bosscard .px { image-rendering: pixelated; }
+  .life { flex: 1; display: flex; flex-direction: column; gap: 4px; }
+  .life-t { display: flex; justify-content: space-between; font-size: 13px; }
+  .lifebar { height: 12px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 3px; overflow: hidden; }
+  .lifebar div { height: 100%; background: repeating-linear-gradient(90deg, #8fc489 0 8px, #7ab074 8px 10px); transition: width .3s; }
+  .accent-t { color: var(--accent); }
+  .lhint { font-size: 13px; color: var(--ocre); }
+  .chip.off, .choice.off { text-decoration: line-through; opacity: .45; }
   .center { text-align: center; }
   .bold { font-weight: 700; }
   .ocre { color: var(--ocre); }
