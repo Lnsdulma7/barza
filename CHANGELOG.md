@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.15.1 — 2026-12-11
+
+Accueil repensé, plus aéré, d'après la proposition A « Le fil du jour » du lot 17, VALIDÉE par Léo.
+
+- Barza se tient dans l'anneau de l'objectif du jour, avec sa bulle à côté et l'XP en une ligne. Il n'y a plus de bloc « Objectif du jour » séparé.
+- Le Chemin du jour se lit de haut en bas : l'étape en cours devient le grand bouton rouge (Session du jour, Apprendre puis Quiz mélangé) et les autres étapes sont de simples lignes. L'ancien chemin horizontal et le bouton « Session du jour » faisaient doublon. Une fois le chemin terminé, il reste « Continuer quand même ».
+- La ligne de cœurs est retirée de l'accueil. La pastille cœur en haut reste (VALIDÉ) et ouvre le sac.
+- En bas, à portée de pouce : la tuile Jeu du jour en vert vigne (VALIDÉ) et la tuile de l'étape du voyage, en pointillés.
+- Le coffre à ouvrir s'affiche dans un ruban doré, au lieu d'une carte de plus.
+- Rien ne change pour l'écran de pause (plus de cœurs), les fêtes ni l'avis de gel.
+
 ## 0.15.0 — 2026-12-11
 
 Succès, garde-robe et défi fantôme (phase 4), d'après les maquettes du lot 16 (U1 à U3, V1, V2, F1 à F4) VALIDÉES telles quelles par Léo.
