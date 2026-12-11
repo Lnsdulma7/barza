@@ -1,0 +1,227 @@
+<script lang="ts">
+  // H2 · Plus de cœurs, H3 · quiz de récupération, H4 · cœurs regagnés, H5 · pause (maquettes du lot 11).
+  // Règles VALIDÉES par Léo : 5 questions, 1 faute permise, +3 cœurs, 2 essais par jour ; ensuite pause
+  // jusqu'à la recharge (+1 toutes les 4 h), les révisions restant ouvertes. Cigogne triste ici (demande de Léo).
+  import Cigogne from '../Cigogne.svelte'
+  import CoeursLigne from './CoeursLigne.svelte'
+  import { heartsLive, hhmm } from './store'
+  import { buildRecovery, finishRecovery, recordRecoveryAnswer, type RecoveryQuestion } from '../../db/hearts-data'
+  import { loadReviewContext } from '../../db/review-data'
+  import { grade, type Verdict } from '../../engine/quiz'
+  import { RECOVERY_FAULTS, RECOVERY_GAIN, RECOVERY_QUESTIONS, RECOVERY_TRIES } from '../../engine/hearts'
+  import { answerFeedback, feedback } from '../sfx'
+
+  let { question, nom = 'quiz', keep = true, onresume, onquit }: {
+    /** Numéro de la question où l'on s'est arrêté. */
+    question: number
+    /** Nom de l'exercice : « Ton quiz est gardé… », « Ta leçon… ». */
+    nom?: string
+    /** La place peut être gardée (sinon « Quitter » tout court). */
+    keep?: boolean
+    onresume: () => void
+    onquit: (keepPlace: boolean) => void
+  } = $props()
+
+  type Phase = 'vide' | 'recup' | 'gagne' | 'rate' | 'pause'
+  let phase = $state<Phase>('vide')
+  let qs = $state<RecoveryQuestion[]>([])
+  let k = $state(0)
+  let marks = $state<Verdict[]>([])
+  let picked = $state<number | undefined>()
+  let verdict = $state<Verdict | undefined>()
+  let busy = $state(false)
+
+  let h = $derived($heartsLive)
+  let tries = $derived(h?.tries ?? RECOVERY_TRIES)
+  let faults = $derived(marks.filter((m) => m === 'faux').length)
+  let essai = $derived(RECOVERY_TRIES - tries + 1)
+  let fem = $derived(['leçon', 'session', 'série', 'séance'].includes(nom))
+  let gardé = $derived(`${fem ? 'Ta' : 'Ton'} ${nom} est ${fem ? 'gardée' : 'gardé'} à la question ${question}.`)
+
+  $effect(() => {
+    if (phase === 'vide' && h && h.tries <= 0) phase = 'pause'
+  })
+
+  async function start() {
+    if (busy) return
+    busy = true
+    const ctx = await loadReviewContext()
+    qs = await buildRecovery(ctx.items)
+    k = 0
+    marks = []
+    picked = undefined
+    verdict = undefined
+    busy = false
+    phase = 'recup'
+  }
+
+  async function pick(i: number) {
+    const cur = qs[k]
+    if (!cur || verdict) return
+    picked = i
+    verdict = grade(cur.q, i)
+    answerFeedback(verdict)
+    marks = [...marks, verdict]
+    await recordRecoveryAnswer($state.snapshot(cur.q), verdict)
+  }
+
+  async function next() {
+    if (busy) return
+    if (faults > RECOVERY_FAULTS) return end(false)
+    if (k + 1 >= qs.length) return end(true)
+    k += 1
+    picked = undefined
+    verdict = undefined
+  }
+
+  async function end(success: boolean) {
+    busy = true
+    const s = await finishRecovery(success)
+    busy = false
+    if (success) {
+      feedback('fin')
+      phase = 'gagne'
+    } else {
+      phase = s.recoveryTries !== undefined && s.recoveryTries >= RECOVERY_TRIES ? 'pause' : 'rate'
+    }
+  }
+
+  let cur = $derived(qs[k])
+  let left = $derived(RECOVERY_QUESTIONS - marks.length)
+</script>
+
+<div class="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+  {#if phase === 'vide'}
+    <div class="sheet">
+      <span class="handle" aria-hidden="true"></span>
+      <div class="head">
+        <Cigogne humeur="triste" taille={84} />
+        <div class="h-txt">
+          <CoeursLigne count={0} size={18} />
+          <h1 id="gate-title">Plus de cœurs</h1>
+          <span class="muted s14">{keep ? `${gardé} Regagne des cœurs pour ${fem ? 'la' : 'le'} finir.` : 'Regagne des cœurs pour continuer.'}</span>
+        </div>
+      </div>
+      <div class="frise" aria-hidden="true"></div>
+      <div class="card info">
+        <b>Quiz de récupération</b>
+        <span class="muted s13">{RECOVERY_QUESTIONS} questions tirées de tes erreurs fréquentes, {RECOVERY_FAULTS} faute permise. Réussi : +{RECOVERY_GAIN} cœurs.</span>
+        <span class="ocre s12">Essai {essai} sur {RECOVERY_TRIES} aujourd’hui</span>
+      </div>
+      <button class="btn block big" disabled={busy} onclick={start}>Lancer la récupération</button>
+      <button class="later" onclick={() => onquit(keep)}>{keep ? 'Quitter et garder ma place' : 'Quitter'}</button>
+    </div>
+  {:else if phase === 'recup' && cur}
+    <section class="recup">
+      <div class="r-top">
+        <span class="label ocre">Récupération</span>
+        <span class="steps" aria-hidden="true">
+          {#each Array(RECOVERY_QUESTIONS) as _, i}<span class="step" class:ok={marks[i] && marks[i] !== 'faux'} class:ko={marks[i] === 'faux'}></span>{/each}
+        </span>
+        <span class="muted s13">{marks.length}/{RECOVERY_QUESTIONS}</span>
+      </div>
+      <div class="r-sub">
+        <span class="muted s12">{cur.misses ? `Tirée de ton journal d’erreurs (${cur.misses} fois ratée${cur.misses > 1 ? 's' : ''})` : 'Un mot que tu as déjà vu'}</span>
+        {#if faults >= 1}<span class="bad s12">Faute permise utilisée</span>{/if}
+      </div>
+      <span class="muted s14 instr">{cur.q.instruction}</span>
+      <h2 id="gate-title" lang={cur.q.promptLang === 'ro' ? 'ro' : undefined}>{cur.q.prompt}</h2>
+      <div class="choices">
+        {#each cur.q.choices ?? [] as c, i}
+          <button class="choice" class:sel={picked === i && verdict !== 'faux'} class:wrong={picked === i && verdict === 'faux'}
+            class:right={verdict === 'faux' && c === cur.q.answer} disabled={!!verdict}
+            lang={cur.q.kind === 'qcm-fr-ro' ? 'ro' : undefined} onclick={() => pick(i)}>{c}</button>
+        {/each}
+      </div>
+      <div class="grow"></div>
+      {#if verdict}
+        <div class="panel" class:bad-panel={verdict === 'faux'} role="status">
+          {#if verdict === 'faux'}
+            <b>Pas tout à fait.</b> Réponse : <span lang={cur.q.kind === 'qcm-ro-fr' ? undefined : 'ro'}>{cur.q.answer}</span>.
+            {faults > RECOVERY_FAULTS ? ' Deuxième faute : la récupération s’arrête là.' : ' C’était ta faute permise.'}
+          {:else}
+            <b>Juste !</b> {left > 0 ? `Encore ${left} question${left > 1 ? 's' : ''}.` : 'C’était la dernière.'}
+          {/if}
+        </div>
+        <button class="btn block big" disabled={busy} onclick={next}>Continuer</button>
+      {/if}
+    </section>
+  {:else if phase === 'gagne'}
+    <section class="center-col">
+      <div class="grow"></div>
+      <Cigogne humeur="fiere" taille={140} />
+      <span class="ocre s14 bold">{RECOVERY_QUESTIONS - faults} sur {RECOVERY_QUESTIONS}{faults ? '' : ' · sans faute'}</span>
+      <h1 id="gate-title">Cœurs regagnés</h1>
+      <span class="gain"><CoeursLigne count={h?.count ?? RECOVERY_GAIN} size={24} /><b class="plus">+{RECOVERY_GAIN}</b></span>
+      <span class="muted s14 txt">Tes points faibles viennent d’être revus. Une réponse ratée repart d’office dans tes révisions.</span>
+      <div class="grow"></div>
+      <div class="frise full" aria-hidden="true"></div>
+      <button class="btn block big" onclick={onresume}>{keep ? `Reprendre · question ${question}` : 'Reprendre'}</button>
+    </section>
+  {:else if phase === 'rate'}
+    <section class="center-col">
+      <div class="grow"></div>
+      <Cigogne humeur="encourage" taille={130} />
+      <h1 id="gate-title">Pas cette fois</h1>
+      <span class="muted s14 txt">Deux fautes : la récupération n’est pas validée. Il te reste un essai aujourd’hui, avec d’autres questions.</span>
+      <div class="grow"></div>
+      <button class="btn block big" disabled={busy} onclick={start}>Réessayer · essai {RECOVERY_TRIES} sur {RECOVERY_TRIES}</button>
+      <button class="later" onclick={() => onquit(keep)}>{keep ? 'Quitter et garder ma place' : 'Quitter'}</button>
+    </section>
+  {:else}
+    <section class="center-col">
+      <div class="grow"></div>
+      <Cigogne humeur="triste" taille={120} />
+      <span class="label">Exercices en pause</span>
+      <h1 id="gate-title">{h?.nextAt ? `Reprise à ${hhmm(h.nextAt)}` : 'Reprise bientôt'}</h1>
+      <span class="muted s13">+1 cœur toutes les 4 h</span>
+      <span class="muted s14 txt">Les {RECOVERY_TRIES} essais de récupération sont utilisés pour aujourd’hui.{keep ? ` ${gardé}` : ''} Tes révisions « À revoir », la lecture des leçons et Mes cartes restent ouvertes.</span>
+      <CoeursLigne count={0} size={18} />
+      <div class="grow"></div>
+      <button class="btn block big" onclick={() => onquit(keep)}>{keep ? 'Quitter et garder ma place' : 'Quitter'}</button>
+    </section>
+  {/if}
+</div>
+
+<style>
+  .gate { position: fixed; inset: 0; z-index: 40; background: rgb(0 0 0 / .6); display: flex; flex-direction: column; justify-content: flex-end; }
+  .gate > section { flex: 1; background: var(--bg); display: flex; flex-direction: column; gap: 12px; padding: calc(20px + env(safe-area-inset-top)) max(20px, calc(50% - 260px)) calc(20px + env(safe-area-inset-bottom)); overflow-y: auto; }
+  .sheet { background: var(--surface); border-radius: 20px 20px 0 0; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 12px; padding: 10px max(20px, calc(50% - 260px)) calc(20px + env(safe-area-inset-bottom)); animation: up .25s ease-out; }
+  :global(html.reduce-motion) .sheet { animation: none; }
+  @keyframes up { from { transform: translateY(40px); opacity: 0; } }
+  .handle { align-self: center; width: 40px; height: 4px; border-radius: 4px; background: var(--line); }
+  .head { display: flex; gap: 14px; align-items: center; }
+  .h-txt { display: flex; flex-direction: column; gap: 6px; }
+  h1 { margin: 0; font-size: 26px; font-weight: 700; }
+  h2 { margin: 0; font-family: var(--font-title); font-size: 26px; font-weight: 700; }
+  .info { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; background: var(--surface-2); }
+  .big { min-height: 56px; font-size: 17px; }
+  .later { min-height: 44px; background: none; border: 0; color: var(--text-2); font-size: 14px; cursor: pointer; }
+  .label { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .ocre { color: var(--ocre); }
+  .bad { color: var(--accent); }
+  .bold { font-weight: 700; }
+  .s14 { font-size: 14px; } .s13 { font-size: 13px; } .s12 { font-size: 12px; }
+  .r-top { display: flex; align-items: center; gap: 10px; }
+  .r-top .label { color: var(--ocre); }
+  .steps { flex: 1; display: flex; gap: 4px; }
+  .step { flex: 1; height: 6px; border-radius: 4px; background: var(--surface-2); }
+  .step.ok { background: var(--ocre); }
+  .step.ko { background: var(--accent); }
+  .r-sub { display: flex; justify-content: space-between; gap: 12px; }
+  .instr { margin-top: 8px; }
+  .choices { display: flex; flex-direction: column; gap: 10px; margin-top: 8px; }
+  .choice { min-height: 52px; text-align: left; padding: 0 16px; border-radius: var(--radius); background: var(--surface); border: 1.5px solid var(--line); color: var(--text); font-size: 16px; font-weight: 600; cursor: pointer; }
+  .choice:disabled { cursor: default; }
+  .choice.sel, .choice.right { border-color: var(--ocre); }
+  .choice.wrong { border-color: var(--accent); }
+  .panel { padding: 10px 14px; border-left: 3px solid var(--ocre); background: var(--surface); border-radius: 8px; font-size: 14px; }
+  .panel.bad-panel { border-left-color: var(--accent); }
+  .grow { flex: 1; }
+  .center-col { align-items: center; text-align: center; }
+  .center-col .btn, .center-col .later { align-self: stretch; }
+  .txt { max-width: 320px; line-height: 1.45; }
+  .gain { display: inline-flex; align-items: center; gap: 8px; }
+  .plus { font-family: var(--font-title); font-size: 22px; color: var(--accent); }
+  .frise.full { align-self: stretch; }
+</style>

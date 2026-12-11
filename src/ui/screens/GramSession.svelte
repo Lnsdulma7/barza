@@ -18,6 +18,13 @@
   import { canSpeak, speakRo, stopSpeech } from '../speech'
   import { verdictTitle, type Title } from '../../engine/praise'
   import { answerFeedback, feedback } from '../sfx'
+  import { loseHeart } from '../../db/hearts-data'
+  import PlusDeCoeurs from '../coeurs/PlusDeCoeurs.svelte'
+  import PerteCoeur from '../coeurs/PerteCoeur.svelte'
+  import CoeursFin from '../coeurs/CoeursFin.svelte'
+  import CoeursLigne from '../coeurs/CoeursLigne.svelte'
+  import { heartsLive } from '../coeurs/store'
+  import { savePaused, takePaused } from '../coeurs/paused'
 
   /** `rappel` : 3 exercices tirés au hasard, pour la carte de révision de la leçon (« À revoir »). */
   let { lessonId, mode = 'lecon' }: { lessonId: string; mode?: 'lecon' | 'rappel' } = $props()
@@ -41,14 +48,26 @@
   let input = $state<HTMLInputElement | undefined>(undefined)
 
   let since = $state(new Date())
+  // Cœurs (v0.13), comme au quiz.
+  let lostHearts = $state(0)
+  let reste = $state<number | undefined>(undefined)
+  let gate = $state(false)
+  type Saved = { s: GramSession; since: number; lost: number }
 
   async function setup() {
     loading = true
     since = new Date()
+    lostHearts = 0
+    gate = false
     const c = await loadGrammarContext()
     lesson = c.idx.lessonById.get(lessonId)
     const rng = seededRng(Date.now())
-    s = startGramSession(lesson ? (recall ? recallQuestions(lesson, c.idx, rng) : lessonQuestions(lesson, c.idx, rng)) : [])
+    const saved = takePaused<Saved>(location.hash)
+    if (saved) {
+      s = saved.data.s
+      since = new Date(saved.data.since)
+      lostHearts = saved.data.lost
+    } else s = startGramSession(lesson ? (recall ? recallQuestions(lesson, c.idx, rng) : lessonQuestions(lesson, c.idx, rng)) : [])
     graded = false
     skill = undefined
     reset()
@@ -82,7 +101,21 @@
     return typed.trim().length > 0
   })
 
+  $effect(() => {
+    if (!loading && q && !verdict && $heartsLive && $heartsLive.count <= 0) gate = true
+  })
+
+  function leave(keepPlace: boolean) {
+    if (keepPlace) savePaused<Saved>({
+      route: location.hash, question: Math.min(s.answered + 1, s.total), kind: 'gram', label: recall ? 'rappel' : 'leçon',
+      data: { s: $state.snapshot(s) as GramSession, since: since.getTime(), lost: lostHearts },
+    })
+    gate = false
+    quit()
+  }
+
   function reset() {
+    reste = undefined
     picked = undefined
     tokenPicked = undefined
     typed = ''
@@ -104,6 +137,10 @@
       ? { text: 'Bien vu !', tone: 'juste' }
       : verdictTitle(verdict, verdict === 'juste' ? s.combo + 1 : 0, { gaveUp })
     answerFeedback(verdict)
+    if (verdict === 'faux') {
+      lostHearts += 1
+      reste = await loseHeart()
+    }
     await recordGramAnswer($state.snapshot(q) as GramQuestion, verdict, given)
   }
 
@@ -170,6 +207,7 @@
     </div>
     <div class="frise" aria-hidden="true"></div>
     <XpFin {since} />
+    <CoeursFin lost={lostHearts} />
     {#if s.bestCombo >= 3}
       <div class="card row-card"><span class="muted small12">Meilleur combo</span><span class="bold ocre">×{s.bestCombo}</span></div>
     {/if}
@@ -207,7 +245,10 @@
       </button>
     </div>
     <div class="meta">
-      <span class="muted small12">{recall ? 'Rappel' : 'Leçon'} · {lesson?.title}{isGramRetry(q) ? ' · deuxième essai' : ''}</span>
+      <span class="meta-l">
+        <span class="muted small12">{recall ? 'Rappel' : 'Leçon'} · {lesson?.title}{isGramRetry(q) ? ' · deuxième essai' : ''}</span>
+        {#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={14} />{/if}
+      </span>
       <Combo {since} />
     </div>
 
@@ -272,6 +313,7 @@
     {#if verdict}
       <div class="feedback {title?.tone ?? verdict}" role="status">
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
+        {#if reste !== undefined}<PerteCoeur {reste} />{/if}
         {#if verdict === 'faux' && given}
           <div class="pair"><span class="muted small12">{q.kind === 'error-spot' ? 'Tu as touché' : 'Ta réponse'}</span><span lang="ro" class="strike">{given}</span></div>
         {/if}
@@ -325,7 +367,12 @@
   {/if}
 {/if}
 
+{#if gate && q}
+  <PlusDeCoeurs question={Math.min(s.answered + 1, s.total)} nom={recall ? 'rappel' : 'leçon'} onresume={() => (gate = false)} onquit={leave} />
+{/if}
+
 <style>
+  .meta-l { display: flex; flex-direction: column; gap: 4px; }
   .center { text-align: center; }
   .bold { font-weight: 700; }
   .ocre { color: var(--ocre); }

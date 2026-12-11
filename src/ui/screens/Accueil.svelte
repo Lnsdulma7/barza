@@ -13,6 +13,9 @@
   import { feedback } from '../sfx'
   import FeteCard from '../fetes/FeteCard.svelte'
   import { fetesLive } from '../fetes/store'
+  import CoeursLigne from '../coeurs/CoeursLigne.svelte'
+  import { heartsLive, hhmm, objetIcon } from '../coeurs/store'
+  import { readPaused } from '../coeurs/paused'
 
   const ctx = liveQuery(() => loadReviewContext())
   const lessons = liveQuery(() => countDueLessons())
@@ -32,6 +35,11 @@
   let goal = $derived($xp?.goal ?? 400)
   let reached = $derived(today >= goal)
   let streak = $derived($xp?.streak)
+  // Cœurs (v0.13, maquettes H0 et H5) : pause des exercices quand il n'y a plus de cœur ni d'essai de récupération.
+  let h = $derived($heartsLive)
+  let pause = $derived(!!h && h.count <= 0 && h.tries <= 0)
+  const paused = readPaused()
+  const pausedFem = paused?.label === 'leçon'
 
   // Bandeau « gel utilisé » / « nouvelle série » : une fois par jour, refermable.
   const noticeKey = `barza.bandeau.${dayKey(new Date())}`
@@ -87,9 +95,11 @@
         <a class="pill" href="#/accueil/calendrier" class:hi={streak.todayValidated} aria-label="Série de {streak.streak} jour{streak.streak > 1 ? 's' : ''} : ouvrir le calendrier">
           <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="var(--flamme)" d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4-1-6 1-9z"/><path fill="var(--flamme-coeur)" d="M12 11c.6 2 3 3 3 6a3 3 0 0 1-6 0c0-1.5 1-2.5 1.5-3 .2 1 .8 1.5 1.5 1.5 0-2-.6-3 0-4.5z"/></svg>{streak.streak}
         </a>
-        <a class="pill" href="#/accueil/calendrier" aria-label="{streak.freezes + streak.boughtLeft} gel{streak.freezes + streak.boughtLeft > 1 ? 's' : ''} de série : ouvrir le calendrier">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke={GIVRE} stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M3 7l18 10M21 7L3 17"/></svg>{streak.freezes + streak.boughtLeft}
-        </a>
+        {#if h}
+          <a class="pill" href="#/profil/coeurs" aria-label="{h.count} cœur{h.count > 1 ? 's' : ''} : ouvrir le sac">
+            <img src={objetIcon(h.count > 0 ? 'coeur' : 'coeur-vide')} alt="" width="16" height="16" class="px" />{h.count}
+          </a>
+        {/if}
       </div>
     {/if}
   </div>
@@ -111,6 +121,24 @@
 
   {#if fete}<FeteCard occ={fete} />{:else}<StageStrip />{/if}
 
+  {#if pause && h}
+    <div class="card pause">
+      <div class="p-top">
+        <Cigogne humeur="triste" taille={72} />
+        <div class="p-txt">
+          <span class="label">Exercices en pause</span>
+          <span class="p-big">{h.nextAt ? `Reprise à ${hhmm(h.nextAt)}` : 'Reprise bientôt'}</span>
+          <span class="muted s13">+1 cœur toutes les 4 h</span>
+        </div>
+      </div>
+      <span class="muted s14">Les 2 essais de récupération sont utilisés pour aujourd’hui.{paused ? ` ${pausedFem ? 'Ta' : 'Ton'} ${paused.label} reste ${pausedFem ? 'gardée' : 'gardé'} à la question ${paused.question}.` : ''}</span>
+      <CoeursLigne count={0} size={16} />
+    </div>
+    <div class="card open">
+      <span class="label">Toujours ouvert</span>
+      <span class="s14">Révisions « À revoir » · Lecture des leçons · Mes cartes · Progression</span>
+    </div>
+  {:else}
   <div class="goal">
     <div class="ring">
       <svg width="112" height="112" viewBox="0 0 112 112" role="img" aria-label="Objectif du jour : {today} XP sur {goal}">
@@ -136,12 +164,36 @@
     </div>
   </div>
 
+  {#if h}
+    <a class="hearts" href="#/profil/coeurs">
+      <CoeursLigne count={h.count} size={16} />
+      <span class="muted s13">{h.count} sur 5{h.nextAt ? ` · +1 à ${hhmm(h.nextAt)}` : ' · +1 toutes les 4 h'}</span>
+    </a>
+  {/if}
+  {/if}
+
+  {#if !pause}
   <div class="stage">
-    <Cigogne humeur={reached ? 'endormie' : 'encourage'} taille={notice ? 110 : 140} touchable />
+    <Cigogne humeur={pause ? 'encourage' : reached ? 'endormie' : 'encourage'} taille={notice || pause ? 110 : 140} touchable />
     <div class="bubble"><span lang="ro" class="b-ro">{bubble[0]}</span><span class="muted s13">{bubble[1]}</span></div>
   </div>
+  {:else}
+  <div class="grow"></div>
+  {/if}
 
-  {#if reached}
+  {#if paused && !pause}
+    <a class="more" href={paused.route}>
+      <span class="m-txt"><span class="m-t">Reprendre {pausedFem ? 'ta' : 'ton'} {paused.label}</span><span class="muted s13">{pausedFem ? 'gardée' : 'gardé'} à la question {paused.question}</span></span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+    </a>
+  {/if}
+
+  {#if pause}
+    <button class="today" onclick={() => go('reviser', counts.due + counts.fresh > 0 ? 'session' : '')}>
+      <span class="t-t">Faire mes révisions</span>
+      <span class="t-s">{counts.due ? `${counts.due} à revoir · sans cœurs` : 'Les révisions ne coûtent jamais de cœur'}</span>
+    </button>
+  {:else if reached}
     <button class="more" onclick={startSession}>
       <span class="m-txt"><span class="m-t">Continuer quand même</span><span class="muted s13">{sessionSub || 'Leçons et conjugaisons ouvertes'}</span></span>
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
@@ -171,6 +223,16 @@
   .n-txt { display: flex; flex-direction: column; gap: 4px; }
   .n-t { font-size: 15px; font-weight: 700; }
   .n-close { margin-left: auto; width: 36px; height: 36px; flex: none; background: none; border: 0; color: var(--text-2); font-size: 20px; cursor: pointer; }
+  .px { image-rendering: pixelated; }
+  .grow { flex: 1; }
+  .hearts { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; min-height: 32px; }
+  .pause { display: flex; flex-direction: column; gap: 10px; padding: 14px; }
+  .p-top { display: flex; gap: 14px; align-items: center; }
+  .p-txt { display: flex; flex-direction: column; gap: 4px; }
+  .p-big { font-family: var(--font-title); font-size: 22px; font-weight: 700; }
+  .s14 { font-size: 14px; line-height: 1.45; }
+  .open { display: flex; flex-direction: column; gap: 6px; padding: 12px 14px; }
+  a.more { text-decoration: none; }
   .goal { display: flex; gap: 16px; align-items: center; }
   .ring { position: relative; width: 112px; height: 112px; flex: none; }
   .arc { transition: stroke-dasharray .6s ease; }

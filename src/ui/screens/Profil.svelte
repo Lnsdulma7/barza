@@ -16,6 +16,7 @@
   import { palierLabel } from '../../engine/rank'
   import { ALLIES, STAGES } from '../../db/journey-data'
   import { journeyLive } from '../voyage/store'
+  import { heartsLive, hhmm } from '../coeurs/store'
   import Cigogne from '../Cigogne.svelte'
   import Leu from '../lei/Leu.svelte'
   import LeiBareme from '../lei/LeiBareme.svelte'
@@ -183,6 +184,10 @@
     </a>
     <a href="#/profil/cecr">
       <span><b>Objectifs CECR</b><span class="muted">{hub ? `${hub.cando.done} sur ${hub.cando.total} « je peux » validés en ${hub.level}` : 'Ce que je sais faire'}</span></span>
+      {@render chevron()}
+    </a>
+    <a href="#/profil/coeurs">
+      <span><b>Cœurs et objets</b><span class="muted">{$heartsLive ? `${$heartsLive.count} cœur${$heartsLive.count > 1 ? 's' : ''} sur 5${$heartsLive.nextAt ? ` · +1 à ${hhmm($heartsLive.nextAt)}` : ''}` : 'Cœurs, objets bonus'}</span></span>
       {@render chevron()}
     </a>
     <a href="#/profil/carnet">

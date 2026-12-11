@@ -36,6 +36,7 @@
   import Vestiaire from './ui/boutique/Vestiaire.svelte'
   import Allie from './ui/voyage/Allie.svelte'
   import Recompense from './ui/voyage/Recompense.svelte'
+  import Sac from './ui/coeurs/Sac.svelte'
   import { journeyLive } from './ui/voyage/store'
   import Fete from './ui/fetes/Fete.svelte'
   import Calendrier from './ui/fetes/Calendrier.svelte'
@@ -155,6 +156,8 @@
     <Cecr />
   {:else if route.sub === 'erreurs'}
     <Erreurs />
+  {:else if route.sub === 'coeurs'}
+    <Sac />
   {:else if route.sub === 'fetes'}
     <Calendrier />
   {:else if route.sub.startsWith('fete/')}

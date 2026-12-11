@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.13.0 — 2026-12-11
+
+Cœurs et quiz de récupération (phase 4), d'après les maquettes validées du lot 11 (H0 à H6, S3-cœurs). Le jeu du jour avec Vulpița (Vendange et Marché) suit en v0.13.1, après maquettes (choix de Léo).
+
+- 5 cœurs. Une erreur en exercice coûte un cœur : quiz, leçons et rappels de grammaire, conjugaisons (un tableau raté = un seul cœur), boss. Les révisions « À revoir » ne coûtent jamais de cœur (VALIDÉ par Léo). « Presque juste » (diacritiques) ne coûte rien.
+- Recharge seule : +1 cœur toutes les 4 h, jusqu'à 5 (VALIDÉ). Au-delà, jusqu'à 10 : jeu du jour (v0.13.1) et objets (v0.14).
+- À 0 cœur, la fenêtre « Plus de cœurs » (H2) remplace la question suivante, cigogne triste avec sa larme (demande de Léo). Quiz de récupération (H3) : 5 QCM tirés de tes erreurs les plus fréquentes, 1 faute permise, +3 cœurs, 2 essais par jour (VALIDÉ). Pas d'XP ni de lei pour ces réponses ; une erreur y repart d'office dans les révisions.
+- Après 2 essais ratés, exercices en pause jusqu'au prochain cœur (H5), avec l'heure de reprise. Révisions, lecture des leçons, Mes cartes et Progression restent ouvertes.
+- « Quitter et garder ma place » : le quiz ou la leçon en cours est gardé sur le téléphone, et l'accueil propose de le reprendre à la même question. Les séances de conjugaison se relancent en un geste (pas de place gardée, le sprint est chronométré).
+- Accueil (H0) : pastille des cœurs à la place de celle des gels (les gels restent dans le calendrier et le Profil), rangée de cœurs et heure du prochain cœur. Fin d'exercice (S3) : cœurs perdus et prochain cœur. Correction (H1) : « −1 » et cœurs restants.
+- Profil : « Cœurs et objets » (H6, nouveau code) avec les 5 objets bonus validés (potion, plume, bouclier, lanterne, fer à cheval), à ×0 jusqu'à la v0.14 qui les fera gagner. Icônes en pixel art.
+- Pas de nouvelle version de la base ni de la sauvegarde : l'état des cœurs va dans `profile.hearts`.
+- 11 nouveaux tests (recharge, perte, plafond, récupération, tirage des questions, rien dans les tentatives) : 384 au total.
+
 ## 0.12.9 — 2026-12-11
 
 Leçons d'Apprendre beaucoup plus pédagogiques, à la demande de Léo (« je ne sais même pas ce qu'est le datif »). Modèle VALIDÉ par Léo sur la leçon « Je te le donne ».

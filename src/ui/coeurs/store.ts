@@ -1,0 +1,45 @@
+// Cœurs en direct : suit la base (liveQuery) et recalcule la recharge chaque minute.
+import { liveQuery } from 'dexie'
+import { readable } from 'svelte/store'
+import { db } from '../../db/db'
+import { BASE, initial, nextRegenAt, regen, triesLeft, type HeartsState } from '../../engine/hearts'
+import { dayKey } from '../../engine/xp'
+
+export interface HeartsView {
+  count: number
+  /** Prochain cœur rechargé (sous 5). */
+  nextAt?: Date
+  /** Essais de récupération restants aujourd'hui. */
+  tries: number
+  state: HeartsState
+}
+
+export function view(raw: HeartsState | undefined, now = Date.now()): HeartsView {
+  const s = regen(raw ?? initial(now), now)
+  const n = nextRegenAt(s, now)
+  return { count: s.count, nextAt: n ? new Date(n) : undefined, tries: triesLeft(s, dayKey(new Date(now))), state: s }
+}
+
+export const heartsLive = readable<HeartsView | undefined>(undefined, (set) => {
+  let raw: HeartsState | undefined
+  let loaded = false
+  const sub = liveQuery(() => db.profile.get('me')).subscribe((p) => {
+    raw = p?.hearts
+    loaded = true
+    set(view(raw))
+  })
+  const t = setInterval(() => loaded && set(view(raw)), 30_000)
+  return () => {
+    sub.unsubscribe()
+    clearInterval(t)
+  }
+})
+
+export const hhmm = (d: Date) => `${d.getHours()} h ${String(d.getMinutes()).padStart(2, '0')}`
+export { BASE }
+
+const ICONS = Object.fromEntries(
+  Object.entries(import.meta.glob('../../assets/objets/*.svg', { eager: true, query: '?url', import: 'default' }) as Record<string, string>)
+    .map(([k, v]) => [k.replace(/^.*\/|\.svg$/g, ''), v]),
+)
+export const objetIcon = (id: string) => ICONS[id]
