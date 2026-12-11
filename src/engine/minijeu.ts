@@ -1,0 +1,242 @@
+// Jeu du jour (v0.13.1), avec Vulpița. Règles VALIDÉES par Léo le 2026-12-11 (lot 14, J1-J6) :
+// - deux jeux qui alternent un jour sur deux : Vendange (mots qui tombent) et Marché (rendre la monnaie) ;
+// - Vendange : 60 s, toucher les grappes dont le mot suit la règle du jour ; gagné à 12 grappes, 3 erreurs au plus
+//   (une mauvaise grappe touchée compte, une bonne qu'on laisse tomber non) ;
+// - Marché : 8 clients, prix dit ou écrit en toutes lettres (jamais en chiffres), monnaie en 1, 2, 5, 10, 20, 50 lei ;
+//   gagné à 6 justes ;
+// - victoire = +1 cœur une fois par jour, même au-delà de 5 (hearts.minigameWin) ; rejouable sans limite ;
+//   le jeu ne coûte jamais de cœur, ne rapporte ni XP ni lei.
+import type { CardItem } from './packs'
+import type { Rng } from './quiz'
+import { shuffle } from './quiz'
+
+export type MiniGame = 'vendange' | 'marche'
+
+/** Numéro du jour local (AAAA-MM-JJ → jours depuis l'époque), pour l'alternance. */
+export function dayIndex(day: string): number {
+  const [y, m, d] = day.split('-').map(Number)
+  return Math.floor(Date.UTC(y, m - 1, d) / 86_400_000)
+}
+
+export function gameOfDay(day: string): MiniGame {
+  return dayIndex(day) % 2 === 0 ? 'vendange' : 'marche'
+}
+
+// ---------------------------------------------------------------- Vendange
+
+export const VENDANGE_MS = 60_000
+export const VENDANGE_GOAL = 12
+export const VENDANGE_MAX_ERRORS = 3
+
+export type Gender = 'f' | 'm' | 'n'
+
+export interface VendangeRule {
+  gender: Gender
+  /** « Attrape les noms féminins » */
+  title: string
+  /** « féminins » */
+  short: string
+  /** Réplique de Vulpița, en roumain. */
+  ro: string
+  /** Exemples de la consigne : « o casă, o carte ». */
+  sample: string
+}
+
+export const VENDANGE_RULES: VendangeRule[] = [
+  { gender: 'f', title: 'Attrape les noms féminins', short: 'féminins', ro: 'Hai la cules! Doar cuvintele feminine.', sample: 'o casă, două case' },
+  { gender: 'm', title: 'Attrape les noms masculins', short: 'masculins', ro: 'Hai la cules! Doar cuvintele masculine.', sample: 'un pom, doi pomi' },
+  { gender: 'n', title: 'Attrape les noms neutres', short: 'neutres', ro: 'Hai la cules! Doar cuvintele neutre.', sample: 'un scaun, două scaune' },
+]
+
+/** Règle du jour : les jours de Vendange tournent sur féminin, masculin, neutre. */
+export function ruleOfDay(day: string): VendangeRule {
+  const n = Math.floor(dayIndex(day) / 2)
+  return VENDANGE_RULES[((n % 3) + 3) % 3]
+}
+
+export interface Grape {
+  id: number
+  itemId: string
+  word: string
+  gender: Gender
+  /** Le mot suit la règle : à toucher. */
+  ok: boolean
+  /** Départ (ms depuis le début du jeu). */
+  at: number
+  /** Durée de la chute (ms). */
+  fall: number
+  /** Position horizontale, 0..1. */
+  x: number
+}
+
+/** Intervalle entre deux grappes : 1,8 s au début, 1 s à la fin (« un peu plus vite au fil du jeu »). */
+export function spawnGap(t: number): number {
+  const k = Math.min(1, Math.max(0, t / VENDANGE_MS))
+  return Math.round(1800 - 800 * k)
+}
+
+/** Durée de chute : 5,2 s au début, 3,6 s à la fin. */
+export function fallTime(t: number): number {
+  const k = Math.min(1, Math.max(0, t / VENDANGE_MS))
+  return Math.round(5200 - 1600 * k)
+}
+
+type Noun = CardItem & { ro: string; gender: Gender }
+
+export function nounsOf(pool: Iterable<CardItem>): Noun[] {
+  const out: Noun[] = []
+  for (const it of pool) {
+    const v = it as CardItem & { pos?: string; gender?: Gender; ro?: string }
+    if (it.type === 'vocab' && !it.deprecated && v.pos === 'nom' && v.gender && v.ro && !v.ro.includes(' ')) out.push(v as Noun)
+  }
+  return out
+}
+
+/** Suite des grappes d'une partie (environ 45 % à toucher), du début à la fin des 60 s. */
+export function buildVendange(pool: Iterable<CardItem>, rule: VendangeRule, rng: Rng): Grape[] {
+  const nouns = nounsOf(pool)
+  const yes = nouns.filter((n) => n.gender === rule.gender)
+  const no = nouns.filter((n) => n.gender !== rule.gender)
+  if (yes.length === 0 || no.length === 0) return []
+  let bagYes: Noun[] = []
+  let bagNo: Noun[] = []
+  const draw = (ok: boolean): Noun => {
+    if (ok) {
+      if (bagYes.length === 0) bagYes = shuffle(yes, rng)
+      return bagYes.pop()!
+    }
+    if (bagNo.length === 0) bagNo = shuffle(no, rng)
+    return bagNo.pop()!
+  }
+  const times: number[] = []
+  for (let t = 400; t < VENDANGE_MS - 1500; t += spawnGap(t)) times.push(t)
+  // Proportion fixe (45 %, au moins 16) pour que chaque partie soit gagnable, puis mélangée.
+  const nOk = Math.max(16, Math.round(times.length * 0.45))
+  const flags = shuffle(times.map((_, i) => i < nOk), rng)
+  const out: Grape[] = []
+  let lastX = 0.5
+  times.forEach((t, id) => {
+    const ok = flags[id]
+    const n = draw(ok)
+    // Pas deux grappes l'une sur l'autre : on s'écarte d'au moins un tiers de la largeur.
+    let x = rng()
+    if (Math.abs(x - lastX) < 0.3) x = (x + 0.5) % 1
+    lastX = x
+    out.push({ id, itemId: n.id, word: n.ro, gender: n.gender, ok, at: t, fall: fallTime(t), x: x * 0.8 })
+  })
+  return out
+}
+
+export interface VendangeScore {
+  caught: number
+  errors: number
+}
+
+export type VendangeEnd = 'gagne' | 'trop-erreurs' | 'temps' | undefined
+
+/** Fin de partie : 12 grappes (gagné), 4e erreur, ou fin du temps. */
+export function vendangeEnd(s: VendangeScore, elapsed: number): VendangeEnd {
+  if (s.errors > VENDANGE_MAX_ERRORS) return 'trop-erreurs'
+  if (s.caught >= VENDANGE_GOAL) return 'gagne'
+  if (elapsed >= VENDANGE_MS) return 'temps'
+  return undefined
+}
+
+export function vendangeWon(s: VendangeScore): boolean {
+  return s.caught >= VENDANGE_GOAL && s.errors <= VENDANGE_MAX_ERRORS
+}
+
+const GENDER_FR: Record<Gender, string> = { f: 'féminin', m: 'masculin', n: 'neutre' }
+
+/** Note « À retenir » pour un nom : « masculin : un pom, doi pomi ». */
+export function genderNote(word: string, gender: Gender, plural?: string): string {
+  const one = gender === 'f' ? 'o' : 'un'
+  const two = gender === 'm' ? 'doi' : 'două'
+  const ex = plural ? `${one} ${word}, ${two} ${plural}` : `${one} ${word}`
+  const trap = gender === 'm' && /ă$/.test(word) ? ' (malgré le -ă)' : ''
+  return `${GENDER_FR[gender]}${trap} : ${ex}`
+}
+
+// ---------------------------------------------------------------- Marché
+
+export const MARCHE_CLIENTS = 8
+export const MARCHE_GOAL = 6
+export const COINS = [1, 2, 5, 10, 20, 50] as const
+export const NOTES_PAID = [10, 20, 50, 100] as const
+
+const UNITS = ['zero', 'unu', 'doi', 'trei', 'patru', 'cinci', 'șase', 'șapte', 'opt', 'nouă']
+const TEENS = ['zece', 'unsprezece', 'doisprezece', 'treisprezece', 'paisprezece', 'cincisprezece', 'șaisprezece', 'șaptesprezece', 'optsprezece', 'nouăsprezece']
+const TENS = ['', '', 'douăzeci', 'treizeci', 'patruzeci', 'cincizeci', 'șaizeci', 'șaptezeci', 'optzeci', 'nouăzeci']
+
+/** Nombre de 1 à 100 en lettres, accordé au masculin (leu). */
+export function numberRo(n: number): string {
+  if (!Number.isInteger(n) || n < 1 || n > 100) throw new RangeError(`numberRo: ${n}`)
+  if (n === 100) return 'o sută'
+  if (n < 10) return UNITS[n]
+  if (n < 20) return TEENS[n - 10]
+  const t = TENS[Math.floor(n / 10)]
+  const u = n % 10
+  return u === 0 ? t : `${t} și ${UNITS[u]}`
+}
+
+/** Somme en lei, en lettres : « un leu », « doi lei », « douăzeci și unu de lei » (« de » à partir de 20). */
+export function leiRo(n: number): string {
+  if (n === 1) return 'un leu'
+  const w = numberRo(n)
+  return n % 100 === 0 || n % 100 >= 20 ? `${w} de lei` : `${w} lei`
+}
+
+export interface Client {
+  /** « Doamna », « Domnul »… */
+  who: string
+  price: number
+  paid: number
+  /** Réplique de Vulpița : « Face treizeci și șapte de lei. Doamna plătește cu cincizeci. » */
+  line: string
+}
+
+const WHO = ['Doamna', 'Domnul', 'Bunica', 'Bunelul', 'Fata', 'Băiatul', 'Vecina', 'Șoferul']
+
+/** Prix et billet tendu : la monnaie va de 1 à 49 lei ; on glisse des prix « pièges » (13/30, 14/40…). */
+export function buildMarche(rng: Rng, count = MARCHE_CLIENTS): Client[] {
+  const who = shuffle(WHO, rng)
+  const out: Client[] = []
+  for (let i = 0; i < count; i++) {
+    const trap = rng() < 0.4
+    let price: number
+    if (trap) {
+      const d = 3 + Math.floor(rng() * 6) // 3..8
+      price = rng() < 0.5 ? 10 + d : d * 10 // 13..18 ou 30..80
+    } else {
+      price = 3 + Math.floor(rng() * 93) // 3..95
+    }
+    const paid = NOTES_PAID.find((p) => p > price && p - price < 50) ?? 100
+    const w = who[i % who.length]
+    const paidWord = paid === 100 ? 'o sută' : numberRo(paid)
+    out.push({ who: w, price, paid, line: `Face ${leiRo(price)}. ${w} plătește cu ${paidWord}.` })
+  }
+  return out
+}
+
+export function change(c: Pick<Client, 'price' | 'paid'>): number {
+  return c.paid - c.price
+}
+
+export function marcheWon(right: number): boolean {
+  return right >= MARCHE_GOAL
+}
+
+/** Nombre qui sonne presque pareil : 13 ↔ 30, 14 ↔ 40… (-sprezece / -zeci). */
+export function confusable(p: number): number | undefined {
+  if (p >= 12 && p <= 19) return (p - 10) * 10
+  if (p >= 20 && p < 100 && p % 10 === 0) return 10 + p / 10
+  return undefined
+}
+
+/** Explication d'une erreur au Marché (J5) : piège -sprezece / -zeci quand il y en a un. */
+export function marcheHint(c: Pick<Client, 'price'>): string | undefined {
+  const o = confusable(c.price)
+  if (o === undefined) return undefined
+  const [teen, ten] = c.price < o ? [c.price, o] : [o, c.price]
+  return `« ${numberRo(ten)} » = ${ten}, « ${numberRo(teen)} » = ${teen} : ils se ressemblent à l’oreille.`
+}

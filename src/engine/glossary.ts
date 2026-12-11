@@ -1,0 +1,43 @@
+// Glossaire des mots de grammaire (content/glossaire/glossaire.json) : chaque terme technique
+// d'une leçon peut renvoyer à une explication simple, ouverte en touchant le mot.
+import file from '../../content/glossaire/glossaire.json'
+import type { ContentItem } from './content-types'
+import { termKeys } from './markdown'
+
+export interface GlossaryTerm {
+  titre: string
+  court: string
+  explication: string
+  exemple?: { ro: string; fr: string }
+}
+
+export interface GlossaryFile {
+  version: string
+  terms: Record<string, GlossaryTerm>
+}
+
+export const GLOSSARY: Record<string, GlossaryTerm> = (file as GlossaryFile).terms
+
+/** Textes Markdown d'une leçon où un renvoi au glossaire est possible. */
+export function lessonTexts(item: ContentItem): string[] {
+  if (item.type !== 'lesson') return []
+  return [
+    item.body,
+    item.idea ?? '',
+    item.pitfall ?? '',
+    item.scene?.note ?? '',
+    ...(item.steps ?? []).flatMap((s) => [s.body, s.check?.q ?? '', s.check?.a ?? '']),
+  ]
+}
+
+/** Renvois cassés : clés citées mais absentes du glossaire (dans les leçons et dans le glossaire lui-même). */
+export function checkGlossary(items: ContentItem[], terms: Record<string, GlossaryTerm> = GLOSSARY, extra: string[] = []): string[] {
+  const out: string[] = []
+  const known = new Set(Object.keys(terms))
+  for (const it of items)
+    for (const t of lessonTexts(it)) for (const k of termKeys(t)) if (!known.has(k)) out.push(`${it.id} : terme « ${k} » absent du glossaire`)
+  for (const [key, t] of Object.entries(terms))
+    for (const k of termKeys(t.explication)) if (!known.has(k)) out.push(`glossaire ${key} : terme « ${k} » absent du glossaire`)
+  for (const t of extra) for (const k of termKeys(t)) if (!known.has(k)) out.push(`terme « ${k} » absent du glossaire`)
+  return out
+}

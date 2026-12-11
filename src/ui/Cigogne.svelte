@@ -33,7 +33,7 @@
   }
   const profile = liveQuery(() => db.profile.get('me'))
   let acc = $derived(accessoire === undefined ? $profile?.accessory : accessoire ?? undefined)
-  let label = $derived(LABELS[humeur] + (acc && acc in ACCESSOIRES ? `, avec son ${ACCESSOIRES[acc as keyof typeof ACCESSOIRES].nom.toLowerCase()}` : ''))
+  let label = $derived(LABELS[humeur] + (acc && acc in ACCESSOIRES ? `, avec ${ACCESSOIRES[acc as keyof typeof ACCESSOIRES].avec ?? 'son ' + ACCESSOIRES[acc as keyof typeof ACCESSOIRES].nom.toLowerCase()}` : ''))
 </script>
 
 {#if touchable}

@@ -1,6 +1,7 @@
 // Grammaire côté base locale : lecture des leçons et de leur état, enregistrement des réponses,
 // carte de rappel espacé de chaque leçon (table `skills`, kind « lecon »).
 // Pas d'attente de `packsReady` (voir cards-data.ts) : la requête reste suivie par liveQuery.
+import { chrono } from '../engine/chrono'
 import {
   GRAM_ATTEMPT, indexGrammar, latestByExercise, lessonGrade, lessonProgress, recentMisses, shouldGradeLesson,
   type GramQuestion, type LessonProgress,
@@ -55,10 +56,10 @@ export async function countDueLessons(now = new Date(), base: BarzaDB = db): Pro
 }
 
 /** Enregistre une réponse d'exercice : tentative (état de la leçon, statistiques) et journal d'erreurs si raté. */
-export async function recordGramAnswer(q: GramQuestion, verdict: Verdict, answer: string, now = new Date(), base: BarzaDB = db) {
+export async function recordGramAnswer(q: GramQuestion, verdict: Verdict, answer: string, now = new Date(), base: BarzaDB = db, ms = chrono.take()) {
   const exercise = GRAM_ATTEMPT + q.kind
   await base.transaction('rw', [base.attempts, base.errors], async () => {
-    await base.attempts.add({ itemId: q.exerciseId, exercise, correct: verdict !== 'faux', answer, verdict, expected: q.answer, at: now })
+    await base.attempts.add({ itemId: q.exerciseId, exercise, correct: verdict !== 'faux', answer, verdict, expected: q.answer, at: now, ms })
     if (verdict !== 'juste') {
       const id = `${q.exerciseId}|${exercise}${verdict === 'presque' ? '|diacritiques' : ''}`
       const prev = await base.errors.get(id)

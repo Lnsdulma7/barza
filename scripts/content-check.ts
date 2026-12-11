@@ -26,7 +26,7 @@ function* strings(value: unknown, path = ''): Generator<[string, string]> {
 function references(item: ContentItem): string[] {
   const refs = [...(item.see ?? [])]
   if (item.type === 'lesson') {
-    refs.push(...item.exercises)
+    refs.push(...item.exercises, ...(item.before ?? []))
     if (item.boss) refs.push(item.boss)
   }
   if (item.type === 'culture') refs.push(...(item.vocab ?? []))

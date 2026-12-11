@@ -1,0 +1,258 @@
+{
+  "fetes": [
+    {
+      "id": "anul-nou",
+      "ro": "Anul Nou",
+      "fr": "Nouvel An",
+      "salut": {
+        "ro": "Un an nou fericit!",
+        "fr": "Bonne année !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 1,
+        "jour": 1
+      },
+      "icone": "anul-nou",
+      "pack": "fete.anul-nou",
+      "ferie": true
+    },
+    {
+      "id": "craciun-vechi",
+      "ro": "Crăciunul pe stil vechi",
+      "fr": "Noël orthodoxe",
+      "salut": {
+        "ro": "Hristos se naște!",
+        "fr": "Le Christ naît !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 1,
+        "jour": 7
+      },
+      "icone": "craciun-vechi",
+      "pack": "fete.craciun-vechi",
+      "ferie": true
+    },
+    {
+      "id": "boboteaza",
+      "ro": "Boboteaza",
+      "fr": "Épiphanie",
+      "salut": {
+        "ro": "Sărbătoare fericită!",
+        "fr": "Bonne fête !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 1,
+        "jour": 19
+      },
+      "icone": "boboteaza",
+      "pack": "fete.boboteaza",
+      "ferie": false
+    },
+    {
+      "id": "martisor",
+      "ro": "Mărțișorul",
+      "fr": "Arrivée du printemps",
+      "salut": {
+        "ro": "Primăvară frumoasă!",
+        "fr": "Joli printemps !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 3,
+        "jour": 1
+      },
+      "icone": "martisor",
+      "pack": "fete.martisor",
+      "ferie": false
+    },
+    {
+      "id": "ziua-femeii",
+      "ro": "Ziua Femeii",
+      "fr": "Journée des femmes",
+      "salut": {
+        "ro": "La mulți ani de 8 Martie!",
+        "fr": "Bonne fête du 8 mars !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 3,
+        "jour": 8
+      },
+      "icone": "ziua-femeii",
+      "pack": "fete.ziua-femeii",
+      "ferie": true
+    },
+    {
+      "id": "paste",
+      "ro": "Paștele",
+      "fr": "Pâques orthodoxe",
+      "salut": {
+        "ro": "Hristos a înviat!",
+        "fr": "Le Christ est ressuscité !"
+      },
+      "date": {
+        "type": "paques",
+        "decalage": 0
+      },
+      "icone": "paste",
+      "pack": "fete.paste",
+      "ferie": true,
+      "quand": "dimanche, date mobile"
+    },
+    {
+      "id": "blajini",
+      "ro": "Paștele Blajinilor",
+      "fr": "Pâques des défunts",
+      "salut": {
+        "ro": "Hristos a înviat!",
+        "fr": "Le Christ est ressuscité !"
+      },
+      "date": {
+        "type": "paques",
+        "decalage": 8
+      },
+      "icone": "blajini",
+      "pack": "fete.blajini",
+      "ferie": true,
+      "quand": "lundi, 8 jours après Pâques"
+    },
+    {
+      "id": "ziua-victoriei",
+      "ro": "Ziua Victoriei și a Europei",
+      "fr": "Victoire et Europe",
+      "salut": {
+        "ro": "Să nu mai fie război!",
+        "fr": "Plus jamais la guerre !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 5,
+        "jour": 9
+      },
+      "icone": "ziua-victoriei",
+      "pack": "fete.ziua-victoriei",
+      "ferie": true
+    },
+    {
+      "id": "anniversaire",
+      "ro": "Ziua ta de naștere",
+      "fr": "Ton anniversaire",
+      "salut": {
+        "ro": "La mulți ani, Léo!",
+        "fr": "Joyeux anniversaire, Léo !"
+      },
+      "date": {
+        "type": "anniversaire"
+      },
+      "icone": "anniversaire",
+      "pack": "fete.anniversaire",
+      "ferie": false
+    },
+    {
+      "id": "independenta",
+      "ro": "Ziua Independenței",
+      "fr": "Fête de l’indépendance",
+      "salut": {
+        "ro": "La mulți ani, Moldova!",
+        "fr": "Joyeux anniversaire, Moldavie !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 8,
+        "jour": 27
+      },
+      "icone": "independenta",
+      "pack": "fete.independenta",
+      "ferie": true
+    },
+    {
+      "id": "limba-noastra",
+      "ro": "Limba noastră",
+      "fr": "Fête de la langue",
+      "salut": {
+        "ro": "Limba noastră-i o comoară.",
+        "fr": "Notre langue est un trésor."
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 8,
+        "jour": 31
+      },
+      "icone": "limba-noastra",
+      "pack": "fete.limba-noastra",
+      "ferie": true
+    },
+    {
+      "id": "ziua-vinului",
+      "ro": "Ziua Națională a Vinului",
+      "fr": "Fête du vin",
+      "salut": {
+        "ro": "Noroc!",
+        "fr": "Santé !"
+      },
+      "date": {
+        "type": "premier-samedi",
+        "mois": 10
+      },
+      "icone": "ziua-vinului",
+      "pack": "fete.ziua-vinului",
+      "ferie": false,
+      "quand": "premier week-end d’octobre"
+    },
+    {
+      "id": "hram-chisinau",
+      "ro": "Hramul Chișinăului",
+      "fr": "Fête de Chișinău",
+      "salut": {
+        "ro": "La mulți ani, Chișinău!",
+        "fr": "Joyeux anniversaire, Chișinău !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 10,
+        "jour": 14
+      },
+      "icone": "hram-chisinau",
+      "pack": "fete.hram-chisinau",
+      "ferie": false
+    },
+    {
+      "id": "ziua-barza",
+      "ro": "Ziua Barzei",
+      "fr": "Anniversaire de Barza",
+      "salut": {
+        "ro": "La mulți ani, Barza!",
+        "fr": "Joyeux anniversaire, Barza !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 12,
+        "jour": 9
+      },
+      "icone": "ziua-barza",
+      "pack": "fete.ziua-barza",
+      "ferie": false,
+      "depuis": 2027
+    },
+    {
+      "id": "craciun",
+      "ro": "Crăciunul",
+      "fr": "Noël",
+      "salut": {
+        "ro": "Crăciun fericit!",
+        "fr": "Joyeux Noël !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 12,
+        "jour": 25
+      },
+      "icone": "craciun",
+      "pack": "fete.craciun",
+      "ferie": true
+    }
+  ]
+}

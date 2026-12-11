@@ -1,6 +1,8 @@
 <script lang="ts">
-  // G2 · Leçon (maquette validée le 2026-12-09) : règle courte, tableau, exemples avec audio
-  // et mots touchables, piège à éviter, puis « S'exercer ».
+  // G2 · Leçon (maquette validée le 2026-12-09, version pédagogique v0.13) : à voir avant, l'idée,
+  // une scène de la vraie vie, la règle pas à pas avec petits tests, à retenir, exemples avec audio
+  // et mots touchables, piège à éviter, puis « S'exercer ». Les mots de grammaire soulignés
+  // ouvrent leur explication (glossaire).
   import { liveQuery } from 'dexie'
   import { loadGrammarContext } from '../../db/grammar-data'
   import { addItemToReviews } from '../../db/quiz-data'
@@ -9,6 +11,7 @@
   import type { CardItem } from '../../engine/packs'
   import { normalize } from '../../engine/quiz'
   import { go } from '../router.svelte'
+  import LeconBlocs from '../LeconBlocs.svelte'
   import { canSpeak, speakRo } from '../speech'
 
   let { lessonId }: { lessonId: string } = $props()
@@ -54,6 +57,12 @@
   {/if}
 {/snippet}
 
+{#snippet roLine(text: string)}
+  <span lang="ro" class="ro">
+    {#each text.split(' ') as t, i}{#if i}{' '}{/if}<button class="w" onclick={() => tap(t)}>{t}</button>{/each}
+  </span>
+{/snippet}
+
 {#if $ctx && !lesson}
   <p class="muted">Cette leçon n’existe plus. <a href="#/apprendre">Retour</a></p>
 {:else if lesson}
@@ -72,16 +81,25 @@
     </div>
     <div class="frise" aria-hidden="true"></div>
 
-    <div class="md">{@html renderMarkdown(lesson.body)}</div>
+    {#if lesson.before?.length}
+      <p class="before">
+        <span class="muted">À voir avant :</span>
+        {#each lesson.before as id, i}{#if i}<span class="muted">{' · '}</span>{/if}<a href="#/apprendre/grammaire/lecon/{encodeURIComponent(id)}">{$ctx?.idx.lessonById.get(id)?.title ?? id}</a>{/each}
+      </p>
+    {/if}
+
+    {#if lesson.steps?.length}
+      <LeconBlocs idea={lesson.idea} scene={lesson.scene} steps={lesson.steps} recap={lesson.body} onTap={tap} />
+    {:else}
+      <div class="md">{@html renderMarkdown(lesson.body)}</div>
+    {/if}
 
     {#if lesson.examples?.length}
       <span class="label">Exemples · touche un mot</span>
       {#each lesson.examples as ex}
         <div class="ex">
           <span class="grow">
-            <span lang="ro" class="ro">
-              {#each ex.ro.split(' ') as t, i}{#if i}{' '}{/if}<button class="w" onclick={() => tap(t)}>{t}</button>{/each}
-            </span>
+            {@render roLine(ex.ro)}
             <span class="muted fr">{ex.fr}</span>
           </span>
           {@render listen(ex.ro)}
@@ -131,6 +149,7 @@
       <button class="btn block" onclick={() => (word = null)}>Fermer</button>
     </div>
   {/if}
+
 {/if}
 
 <style>
@@ -153,6 +172,8 @@
   .md :global(th), .md :global(td) { text-align: left; padding: 7px 8px; border-top: 1px solid var(--line); vertical-align: top; }
   .md :global(thead th) { border-top: 0; font-size: 12px; color: var(--text-2); font-weight: 600; }
   .md :global(tbody th) { font-size: 13px; color: var(--text-2); font-weight: 500; }
+  .before { margin: 0; font-size: 14px; line-height: 1.5; }
+  .before a { color: var(--ocre); }
 
   .ex { display: flex; align-items: center; gap: 12px; padding: 10px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
   .ro { font-size: 16px; font-weight: 600; line-height: 1.5; }

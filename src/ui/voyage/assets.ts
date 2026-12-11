@@ -16,5 +16,5 @@ export const iconUrl = (id: IconId) => ICON_SVG[id]
 /** Lit une réplique avec la voix de l'allié (hauteur et débit propres). */
 export function speakAlly(id: AllyId, text: string) {
   const v = ALLIES.get(id)?.voice
-  return speakRo(text, v ? { pitch: v.pitch, rate: v.rate } : {})
+  return speakRo(text, v ? { pitch: v.pitch, rate: v.rate, gender: v.gender } : {})
 }

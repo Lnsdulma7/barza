@@ -12,16 +12,27 @@
   import { onMount } from 'svelte'
   import { disableReminders, enableReminders, reminderSupport, showExampleReminder, type ReminderSupport } from '../reminders'
   import { CANDO_GOALS, loadProgressContext, syncCanDo } from '../../db/progress-data'
-  import { groupErrors, levelProgress, pct, periodStart, retention, wordsSeen, cardsByState } from '../../engine/progress'
+  import { groupErrors, levelProgress, pct, periodStart, retention, retentionCounts, wordsSeen, cardsByState } from '../../engine/progress'
   import { palierLabel } from '../../engine/rank'
   import { ALLIES, STAGES } from '../../db/journey-data'
   import { journeyLive } from '../voyage/store'
+  import { heartsLive, hhmm } from '../coeurs/store'
   import Cigogne from '../Cigogne.svelte'
+  import Leu from '../lei/Leu.svelte'
+  import LeiBareme from '../lei/LeiBareme.svelte'
+  import { leiBalance, syncLeiBonuses } from '../../db/lei-data'
+  import InfoSheet from '../progress/InfoSheet.svelte'
+  import { openSeenWords } from '../cards-filter.svelte'
+
+  let retentionOpen = $state(false)
 
   const journey = journeyLive()
   // M0 · Profil (maquette M0-rang, lot 9) : rang à paliers, étape, chiffres clés et entrées vers M1 (statistiques), M2 (objectifs CECR), M3 (erreurs).
   const progress = liveQuery(() => loadProgressContext())
-  onMount(() => { syncCanDo() })
+  onMount(() => { syncCanDo(); syncLeiBonuses() })
+  // Lei (v0.12.7) : solde, titre porté ; boutique et vestiaire (v0.12.7).
+  const lei = liveQuery(() => leiBalance())
+  let leiOpen = $state(false)
   let hub = $derived.by(() => {
     const c = $progress
     if (!c) return null
@@ -33,6 +44,7 @@
       seen: wordsSeen(c.cards, c.liveItems),
       mastered: cardsByState(c.cards, c.liveItems, now).maitrisees,
       retention: retention(c.log, thirty),
+      ret: retentionCounts(c.log, thirty),
       level,
       cando: levelProgress(CANDO_GOALS, c.canDo, level),
       errorPoints: groupErrors(c.attempts, c.items, thirty).length,
@@ -139,15 +151,25 @@
     {#if $xp}
       <div class="tiles">
         <div><b>{$xp.total.toLocaleString('fr-FR')}</b><span>XP</span></div>
-        <div><b>{$xp.streak.streak} j</b><span>série (record {$xp.streak.record})</span></div>
-        <div><b style:color={GIVRE}>{$xp.streak.freezes}</b><span>gel{$xp.streak.freezes > 1 ? 's' : ''}</span></div>
+        <a href="#/profil/calendrier" aria-label="Série de {$xp.streak.streak} jours, record {$xp.streak.record} : ouvrir le calendrier"><b>{$xp.streak.streak} j</b><span>série (record {$xp.streak.record})</span></a>
+        <div><b style:color={GIVRE}>{($xp.streak.freezes + $xp.streak.boughtLeft)}</b><span>gel{($xp.streak.freezes + $xp.streak.boughtLeft) > 1 ? 's' : ''}</span></div>
       </div>
     {/if}
+    <div class="lei">
+      <Leu size={28} />
+      <span class="lei-txt"><b>{($lei ?? 0).toLocaleString('fr-FR')} lei</b>{#if $profile?.look?.titre}<span class="muted small12" lang="ro">« {$profile.look.titre} »</span>{/if}</span>
+      <button class="lei-link" onclick={() => (leiOpen = true)}>Comment gagner des lei →</button>
+    </div>
+    <div class="shop-links">
+      <a class="btn secondary" href="#/profil/boutique">Boutique</a>
+      <a class="btn secondary" href="#/profil/vestiaire">Vestiaire</a>
+    </div>
+    {#if leiOpen}<LeiBareme onclose={() => (leiOpen = false)} />{/if}
     {#if hub}
       <div class="tiles">
         {#if $journey}<a href="#/accueil/voyage"><b>{$journey.journey.stage.name}</b><span>étape {$journey.journey.index + 1} sur {STAGES.length}</span></a>{/if}
-        <div><b>{hub.seen}</b><span>mots vus</span></div>
-        <div><b>{pct(hub.retention)}</b><span>rétention</span></div>
+        <a href="#/reviser/cartes" onclick={openSeenWords} aria-label="{hub.seen} mots vus : voir la liste"><b>{hub.seen}</b><span>mots vus</span></a>
+        <button onclick={() => (retentionOpen = true)} aria-haspopup="dialog"><b>{pct(hub.retention)}</b><span>rétention</span></button>
       </div>
     {/if}
     {#if $profile?.placement}
@@ -157,15 +179,23 @@
 
   <nav class="card menu" aria-label="Progression">
     <a href="#/profil/stats">
-      <span><b>Statistiques</b><span class="muted">Révisions, rétention, cartes par état</span></span>
+      <span><b>Statistiques</b><span class="muted">Révisions, rétention, mots par état</span></span>
       {@render chevron()}
     </a>
     <a href="#/profil/cecr">
       <span><b>Objectifs CECR</b><span class="muted">{hub ? `${hub.cando.done} sur ${hub.cando.total} « je peux » validés en ${hub.level}` : 'Ce que je sais faire'}</span></span>
       {@render chevron()}
     </a>
+    <a href="#/profil/coeurs">
+      <span><b>Cœurs et objets</b><span class="muted">{$heartsLive ? `${$heartsLive.count} cœur${$heartsLive.count > 1 ? 's' : ''} sur 5${$heartsLive.nextAt ? ` · +1 à ${hhmm($heartsLive.nextAt)}` : ''}` : 'Cœurs, objets bonus'}</span></span>
+      {@render chevron()}
+    </a>
     <a href="#/profil/carnet">
       <span><b>Carnet de famille</b><span class="muted">{$journey ? `${$journey.met.length} allié${$journey.met.length > 1 ? 's' : ''} rencontré${$journey.met.length > 1 ? 's' : ''} sur ${ALLIES.size}` : 'Les gens rencontrés en route'}</span></span>
+      {@render chevron()}
+    </a>
+    <a href="#/profil/fetes">
+      <span><b>Calendrier des fêtes</b><span class="muted">Fêtes moldaves et anniversaires, souvenirs</span></span>
       {@render chevron()}
     </a>
     <a href="#/profil/erreurs">
@@ -271,8 +301,15 @@
   .rank-name { font-family: var(--font-title); font-size: 26px; font-weight: 700; color: var(--ocre); }
   .tiles { display: flex; gap: 8px; margin-top: 12px; }
   .goal-btn { min-height: 44px; background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--radius-s); padding: 0 12px; color: var(--text); font-weight: 600; cursor: pointer; }
+  .tiles > button { border: none; font: inherit; cursor: pointer; }
   .tiles > * { flex: 1; color: var(--text); text-decoration: none; display: flex; flex-direction: column; align-items: center; background: var(--surface-2); border-radius: 8px; padding: 8px 4px; }
   .tiles b { font-family: var(--font-title); font-size: 20px; text-align: center; }
+  .shop-links { display: flex; gap: 10px; margin-top: 4px; }
+  .shop-links .btn { flex: 1; min-height: 48px; text-decoration: none; }
+  .lei { display: flex; align-items: center; gap: 10px; padding: 8px 0 2px; border-top: 1px solid var(--line); margin-top: 6px; }
+  .lei-txt { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .lei-txt b { color: var(--ocre); font-size: 16px; }
+  .lei-link { min-height: 44px; background: none; border: 0; padding: 0; color: var(--ocre); font-size: 13px; font-weight: 600; cursor: pointer; text-align: right; }
   .rank-top { display: flex; gap: 14px; align-items: center; }
   .rank-txt { flex: 1; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
   .bar { height: 6px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }

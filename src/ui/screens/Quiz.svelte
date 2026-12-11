@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { chrono } from '../../engine/chrono'
   // S1 · Session de quiz (QCM, traduction à taper, phrase à trous, mots dans l'ordre),
   // S2 · correction, S6 · confirmation de sortie, S3 · fin de session. Maquettes validées le 2026-12-09.
   import { onDestroy, onMount, tick } from 'svelte'
@@ -9,13 +10,23 @@
   } from '../../engine/quiz'
   import { practice } from '../practice.svelte'
   import { loadReviewContext } from '../../db/review-data'
-  import { addItemToReviews, loadQuizConfig, recordQuizAnswer } from '../../db/quiz-data'
+  import { loadQuizConfig, recordQuizAnswer } from '../../db/quiz-data'
+  import { verdictTitle, type Title } from '../../engine/praise'
   import Cigogne from '../Cigogne.svelte'
   import Combo from '../xp/Combo.svelte'
   import XpFin from '../xp/XpFin.svelte'
   import { go } from '../router.svelte'
-  import { canSpeak, speakRo } from '../speech'
+  import { canSpeak, speakRo, stopSpeech } from '../speech'
   import { answerFeedback, feedback } from '../sfx'
+  import FeteFin from '../fetes/FeteFin.svelte'
+  import { feteIcon } from '../fetes/store'
+  import { loseHeart } from '../../db/hearts-data'
+  import PlusDeCoeurs from '../coeurs/PlusDeCoeurs.svelte'
+  import PerteCoeur from '../coeurs/PerteCoeur.svelte'
+  import CoeursFin from '../coeurs/CoeursFin.svelte'
+  import CoeursLigne from '../coeurs/CoeursLigne.svelte'
+  import { heartsLive } from '../coeurs/store'
+  import { savePaused, takePaused } from '../coeurs/paused'
 
   const LETTERS = ['ă', 'â', 'î', 'ș', 'ț']
 
@@ -31,20 +42,42 @@
   // Correction
   let verdict = $state<Verdict | undefined>(undefined)
   let given = $state('')
-  let added = $state(false)
+  let title = $state<Title | undefined>(undefined)
+  let gaveUp = $state(false)
+  /** L'erreur est partie d'office dans les révisions (2026-12-10). */
+  let queued = $state(false)
   let input = $state<HTMLInputElement | undefined>(undefined)
 
   let since = $state(new Date())
+  // Cœurs (v0.13) : perdus pendant ce quiz, restants après la dernière erreur, fenêtre « Plus de cœurs ».
+  let lostHearts = $state(0)
+  let reste = $state<number | undefined>(undefined)
+  let gate = $state(false)
+  type Saved = { quiz: QuizState; items: CardItem[]; since: number; lost: number }
 
   async function setup() {
     loading = true
     since = new Date()
+    lostHearts = 0
+    gate = false
     const [ctx, config] = await Promise.all([loadReviewContext(), loadQuizConfig()])
     const rng = seededRng(Date.now())
     const pool = [...ctx.items.values()]
     items = ctx.items
     const p = practice.current
-    if (p) {
+    const saved = p ? undefined : takePaused<Saved>(location.hash)
+    if (saved) {
+      // Reprise d'un quiz gardé à l'écran « Plus de cœurs ».
+      for (const it of saved.data.items) if (!items.has(it.id)) items.set(it.id, it)
+      quiz = saved.data.quiz
+      since = new Date(saved.data.since)
+      lostHearts = saved.data.lost
+    } else if (p?.pool) {
+      // Session de fête (v0.13) : 12 questions sur les mots de la fête, tous types mélangés.
+      for (const it of p.pool) items.set(it.id, it)
+      const chosen = shuffle(p.pool, rng)
+      quiz = startQuiz(buildQuiz(chosen, p.pool, { ...DEFAULT_QUIZ_CONFIG, auto: true, length: 12 }, rng))
+    } else if (p) {
       // Entraînement ciblé (M3) : les mots du point, avec les types conseillés s'ils sont possibles.
       const chosen = shuffle(pool.filter((it) => p.itemIds.includes(it.id) && !it.deprecated), rng)
       const length = Math.min(10, Math.max(5, chosen.length * 2))
@@ -62,6 +95,8 @@
   onMount(setup)
 
   let q = $derived<Question | undefined>(quiz.queue[0])
+  // Rythme de la note de fin d'exercice : le chrono part quand une question s'affiche.
+  $effect(() => { if (q) chrono.start() })
   let item = $derived(q ? items.get(q.itemId) : undefined)
   let finished = $derived(!loading && !q)
   // Son de victoire en fin de quiz (v0.12.1), une seule fois.
@@ -78,38 +113,61 @@
   let ready = $derived.by(() => {
     if (!q) return false
     if (q.choices) return picked !== undefined
-    if (q.tiles) return placed.length === q.tiles.length
+    if (q.tiles) return placed.length === q.tiles.length - (q.extra ?? 0)
     return typed.trim().length > 0
   })
 
+  // À 0 cœur, la question suivante est remplacée par la fenêtre « Plus de cœurs » (H2).
+  $effect(() => {
+    if (!loading && q && !verdict && $heartsLive && $heartsLive.count <= 0) gate = true
+  })
+
+  function leave(keepPlace: boolean) {
+    if (keepPlace) {
+      const snap = $state.snapshot(quiz) as QuizState
+      const ids = new Set(snap.queue.map((x) => x.itemId))
+      savePaused<Saved>({
+        route: location.hash, question: Math.min(done + 1, quiz.total), kind: 'quiz', label: 'quiz',
+        data: { quiz: snap, items: [...ids].map((id) => items.get(id)).filter((x): x is CardItem => !!x), since: since.getTime(), lost: lostHearts },
+      })
+    }
+    gate = false
+    quit()
+  }
+
   function resetAnswer() {
+    reste = undefined
     picked = undefined
     typed = ''
     placed = []
     verdict = undefined
     given = ''
-    added = false
+    title = undefined
+    gaveUp = false
+    queued = false
   }
 
-  async function validate() {
-    if (!q || !ready || verdict) return
+  async function validate(giveUp = false) {
+    if (!q || (!ready && !giveUp) || verdict) return
     const answer = q.choices ? picked! : q.tiles ? placed.map((i) => q!.tiles![i]).join(' ') : typed
-    given = q.choices ? q.choices[picked!] : String(answer)
-    verdict = grade(q, answer)
+    given = giveUp ? '' : q.choices ? q.choices[picked!] : String(answer)
+    gaveUp = giveUp
+    verdict = giveUp ? 'faux' : grade(q, answer)
+    title = verdictTitle(verdict, verdict === 'juste' ? quiz.combo + 1 : 0, { gaveUp })
     answerFeedback(verdict)
-    await recordQuizAnswer($state.snapshot(q) as Question, verdict, given)
+    if (verdict === 'faux') {
+      lostHearts += 1
+      reste = await loseHeart()
+    }
+    queued = await recordQuizAnswer($state.snapshot(q) as Question, verdict, given)
   }
 
   async function next() {
     if (!q || !verdict) return
+    stopSpeech()
     quiz = answerQuiz(quiz, verdict, isRetry(q))
     resetAnswer()
     // Pas de focus automatique (v0.12.1) : le clavier s'ouvre seulement quand on touche la case.
-  }
-
-  async function addToReviews() {
-    if (!q || added) return
-    added = await addItemToReviews(q.itemId)
   }
 
   function insertLetter(l: string) {
@@ -139,7 +197,8 @@
   }
 
   function quit() {
-    if (practice.current) go('profil', 'erreurs')
+    if (practice.current?.fete) go('accueil')
+    else if (practice.current) go('profil', 'erreurs')
     else go('reviser')
   }
   onDestroy(() => (practice.current = null))
@@ -147,7 +206,6 @@
   let missedWords = $derived(quiz.missed.map((id) => items.get(id)?.ro ?? id))
   let rate = $derived(quiz.total ? quiz.firstTry / quiz.total : 0)
   const plural = (n: number, w: string) => `${n} ${w}${n > 1 ? 's' : ''}`
-  const VERDICTS: Record<Verdict, string> = { juste: 'Juste !', presque: 'Presque juste', faux: 'Pas tout à fait' }
 </script>
 
 <svelte:window onkeydown={onKey} />
@@ -174,6 +232,9 @@
     <div class="spacer"></div>
     <button class="btn block big-btn" onclick={quit}>Retour</button>
   </section>
+{:else if finished && practice.current?.fete}
+  <!-- E3 · Fête accomplie -->
+  <FeteFin occKey={practice.current.fete.key} firstTry={quiz.firstTry} total={quiz.total} {since} />
 {:else if finished}
   <!-- S3 · Fin du quiz -->
   <section class="end">
@@ -187,6 +248,7 @@
     </div>
     <div class="frise" aria-hidden="true"></div>
     <XpFin {since} />
+    <CoeursFin lost={lostHearts} />
 
     {#if quiz.bestCombo >= 3}
       <div class="card row-card">
@@ -199,7 +261,7 @@
       <div class="card errors">
         <span class="bold">{plural(missedWords.length, 'erreur')} à revoir</span>
         <span lang="ro" class="muted small12">{missedWords.join(' · ')}</span>
-        <span class="muted small12">Les mots déjà appris reviennent dans tes révisions d'aujourd'hui.</span>
+        <span class="muted small12">Ils sont partis d'office dans tes révisions : les mots déjà appris reviennent aujourd'hui, les nouveaux passent en tête des prochains.</span>
       </div>
     {/if}
 
@@ -214,13 +276,16 @@
       <div class="progress" role="progressbar" aria-label="Progression" aria-valuemin="0" aria-valuemax={quiz.total} aria-valuenow={Math.min(done, quiz.total)}>
         <div style:width="{(Math.min(done, quiz.total) / Math.max(1, quiz.total)) * 100}%"></div>
       </div>
-      <span class="count">{Math.min(done, quiz.total)}/{quiz.total}</span>
+      <span class="count">{#if practice.current?.fete}<img class="fete-ico" src={feteIcon(practice.current.fete.icone)} alt="" width="20" height="20" />{/if}{Math.min(done, quiz.total)}/{quiz.total}</span>
       <button class="icon" aria-label="Quitter le quiz" onclick={() => (confirmExit = true)}>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
     </div>
     <div class="meta">
-      <span class="muted small12">{practice.current ? practice.current.title : 'Quiz'}{isRetry(q) ? ' · deuxième essai' : ''}{item ? ` · ${item.level}` : ''}</span>
+      <span class="meta-l">
+        <span class="muted small12">{practice.current ? practice.current.title : 'Quiz'}{isRetry(q) ? ' · deuxième essai' : ''}{item ? ` · ${item.level}` : ''}</span>
+        {#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={14} />{/if}
+      </span>
       <Combo {since} />
     </div>
 
@@ -257,6 +322,9 @@
             <span class="muted small14">Touche les mots dans l'ordre.</span>
           {/each}
         </div>
+        {#if q.extra}
+          <span class="muted small12 extra-hint">Attention : {q.extra} mot{q.extra > 1 ? 's' : ''} en trop, à laisser de côté.</span>
+        {/if}
         <div class="tiles">
           {#each q.tiles as t, i}
             <button class="tile" lang="ro" disabled={placed.includes(i)} onclick={() => (placed = [...placed, i])}>{t}</button>
@@ -274,9 +342,10 @@
 
     {#if verdict}
       <!-- S2 · Correction -->
-      <div class="feedback {verdict}" role="status">
-        <span class="v-title">{VERDICTS[verdict]}</span>
-        {#if verdict !== 'juste'}
+      <div class="feedback {title?.tone ?? verdict}" role="status">
+        <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
+        {#if reste !== undefined}<PerteCoeur {reste} />{/if}
+        {#if verdict !== 'juste' && !gaveUp}
           <div class="pair"><span class="muted small12">Ta réponse</span><span lang={q.kind === 'qcm-ro-fr' ? undefined : 'ro'} class="strike">{given}</span></div>
         {/if}
         <div class="pair expected">
@@ -292,10 +361,8 @@
         {#if item && (q.kind === 'trous' || q.kind === 'ordre' || verdict !== 'juste')}
           <p class="small14 muted"><b lang="ro">{item.ro}</b> : {item.fr}</p>
         {/if}
-        {#if verdict !== 'juste'}
-          <button class="btn secondary block" disabled={added} onclick={addToReviews}>
-            {added ? 'Ajouté aux révisions' : 'Ajouter aux révisions'}
-          </button>
+        {#if verdict === 'faux' && queued}
+          <p class="small12 queued">Ajouté d'office à tes révisions.</p>
         {/if}
         <button class="btn block big-btn" onclick={next}>Continuer</button>
         {#if verdict !== 'juste' && !isRetry(q)}
@@ -311,7 +378,12 @@
             {/each}
           </div>
         {/if}
-        <button class="btn block big-btn" disabled={!ready} onclick={validate}>Valider</button>
+        <div class="actions">
+          <button class="btn big-btn block" disabled={!ready} onclick={() => validate()}>Valider</button>
+          {#if isText || q.tiles}
+            <button class="dunno" onclick={() => validate(true)}>Je ne sais pas</button>
+          {/if}
+        </div>
       </div>
     {/if}
   </section>
@@ -332,7 +404,12 @@
   {/if}
 {/if}
 
+{#if gate && q}
+  <PlusDeCoeurs question={Math.min(done + 1, quiz.total)} nom="quiz" keep={!practice.current} onresume={() => (gate = false)} onquit={leave} />
+{/if}
+
 <style>
+  .meta-l { display: flex; flex-direction: column; gap: 4px; }
   .center { text-align: center; }
   .bold { font-weight: 700; }
   .ocre { color: var(--ocre); }
@@ -349,6 +426,8 @@
   .progress { flex: 1; height: 10px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
   .progress div { height: 100%; background: var(--ocre); transition: width .3s ease; }
   .count { font-size: 13px; font-weight: 600; color: var(--text-2); }
+  .count { display: inline-flex; align-items: center; gap: 6px; }
+  .fete-ico { image-rendering: pixelated; }
   .icon { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; }
   .meta { display: flex; justify-content: space-between; align-items: center; min-height: 28px; }
   .combo { font-size: 13px; font-weight: 700; color: var(--ocre); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; }
@@ -384,6 +463,15 @@
   .v-title { font-family: var(--font-title); font-size: 22px; font-weight: 700; color: var(--juste); }
   .feedback.presque .v-title { color: var(--ocre); }
   .feedback.faux .v-title { color: var(--accent); }
+  .feedback.abandon { border-top-color: var(--text-2); }
+  .feedback.abandon .v-title { color: var(--text); }
+  /* « Excellent » : réservé aux séries, en violet (2026-12-10). */
+  .feedback.excellent { border-top-color: var(--excellent); border-color: color-mix(in srgb, var(--excellent) 55%, var(--line)); }
+  .feedback.excellent .v-title { color: var(--excellent); }
+  .queued { margin: 0; color: var(--text-2); }
+  .actions { display: flex; flex-direction: column; gap: 2px; }
+  .dunno { align-self: center; background: none; border: 0; min-height: 44px; padding: 0 16px; font-size: 14px; font-weight: 600; color: var(--text-2); cursor: pointer; }
+  .extra-hint { color: var(--ocre); }
   .feedback p { margin: 0; }
   .pair { display: flex; flex-direction: column; gap: 2px; }
   .pair.expected { flex-direction: row; align-items: center; gap: 12px; background: var(--surface-2); border-radius: 10px; padding: 10px 12px; }

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { chrono } from '../../engine/chrono'
   // C4 · Exercices de conjugaison (tableau, sprint, roulette, choix du temps) et B1 · boss des irréguliers.
   // Maquettes validées le 2026-12-09. Plein écran : la barre d'onglets disparaît.
   import { onDestroy, onMount, tick } from 'svelte'
@@ -14,13 +15,19 @@
   import Combo from '../xp/Combo.svelte'
   import XpFin from '../xp/XpFin.svelte'
   import { go } from '../router.svelte'
-  import { canSpeak, speakRo } from '../speech'
+  import { canSpeak, speakRo, stopSpeech } from '../speech'
+  import { verdictTitle, type Title } from '../../engine/praise'
   import { answerFeedback, feedback } from '../sfx'
   import { conjSession, type ConjSessionConfig } from './state.svelte'
+  import { loseHeart } from '../../db/hearts-data'
+  import PlusDeCoeurs from '../coeurs/PlusDeCoeurs.svelte'
+  import PerteCoeur from '../coeurs/PerteCoeur.svelte'
+  import CoeursFin from '../coeurs/CoeursFin.svelte'
+  import CoeursLigne from '../coeurs/CoeursLigne.svelte'
+  import { heartsLive } from '../coeurs/store'
   import './conj.css'
 
   const LETTERS = ['ă', 'â', 'î', 'ș', 'ț']
-  const VERDICTS: Record<Verdict, string> = { juste: 'Juste !', presque: 'Presque juste', faux: 'Pas tout à fait' }
 
   let cfg = $state<ConjSessionConfig | null>(null)
   let ctx = $state<ConjContext | null>(null)
@@ -60,6 +67,8 @@
   let prompts = $state<FormPrompt[]>([])
   let typed = $state('')
   let verdict = $state<Verdict | null>(null)
+  let title = $state<Title | undefined>(undefined)
+  let gaveUp = $state(false)
   let single = $state<HTMLInputElement | undefined>(undefined)
   let relaunches = $state(ROULETTE_RELAUNCHES)
   let history = $state<{ ok: Verdict; text: string; expected: string; what: string }[]>([])
@@ -83,6 +92,8 @@
   let current = $derived(mode === 'tableau' && ctx ? ctx.byId.get(tables[index]?.verbId ?? '') : undefined)
   let currentTense = $derived(tables[index]?.tense)
   let q = $derived(mode === 'choix' ? choices[index] : undefined)
+  // Rythme de la note de fin d'exercice : le chrono part à chaque tableau, forme ou question affichée.
+  $effect(() => { void cells; void prompt; void q; chrono.start() })
 
   onMount(async () => {
     cfg = conjSession.current
@@ -98,10 +109,32 @@
 
   let since = $state(new Date())
 
+  // Cœurs (v0.13) : une erreur coûte un cœur (un tableau raté = un seul cœur). Pas de « garder ma place » ici :
+  // la séance se relance en un geste depuis Conjugaisons.
+  let lostHearts = $state(0)
+  let reste = $state<number | undefined>(undefined)
+  let gate = $state(false)
+  async function heartMiss() {
+    lostHearts += 1
+    reste = await loseHeart()
+  }
+  // Pendant un sprint, pas d'interruption : la fenêtre ne s'ouvre qu'avant la première réponse (chrono arrêté).
+  let waiting = $derived(mode === 'tableau' ? !cellVerdicts : mode === 'sprint' ? answered === 0 : !verdict)
+  $effect(() => {
+    if (!loading && !finished && waiting && $heartsLive && $heartsLive.count <= 0 && !gate) {
+      gate = true
+      if (mode === 'sprint') clearInterval(timer)
+    }
+  })
+  function resumeFromGate() {
+    gate = false
+    if (mode === 'sprint') start()
+  }
+
   function start() {
     if (!cfg || !ctx) return
     rng = seededRng(Date.now())
-    index = 0; correct = 0; answered = 0; combo = 0; bestCombo = 0; misses = []; history = []
+    index = 0; correct = 0; answered = 0; combo = 0; bestCombo = 0; misses = []; history = []; lostHearts = 0; reste = undefined
     since = new Date()
     finished = false; newRecord = false; confirmExit = false
     if (mode === 'tableau') {
@@ -150,23 +183,31 @@
 
   let tableReady = $derived(typedCells.length > 0 && typedCells.every((t) => t.trim()))
 
-  async function validateTable() {
-    if (!tableReady || cellVerdicts || !current || !currentTense) return
-    cellVerdicts = cells.map((c, i) => gradeForm(typedCells[i], c.accepted))
+  async function validateTable(giveUp = false) {
+    if ((!tableReady && !giveUp) || cellVerdicts || !current || !currentTense) return
+    // « Je ne sais pas » : les cases vides comptent comme ratées, les autres sont corrigées.
+    gaveUp = giveUp
+    cellVerdicts = cells.map((c, i) => (typedCells[i].trim() ? gradeForm(typedCells[i], c.accepted) : 'faux'))
     const ok = cellVerdicts.filter((v) => v !== 'faux').length
     answered += cells.length
     correct += ok
     const allGood = cellVerdicts.every((v) => v === 'juste')
     combo = allGood ? combo + 1 : 0
     bestCombo = Math.max(bestCombo, combo)
+    title = verdictTitle(allGood ? 'juste' : 'faux', combo)
     cells.forEach((c, i) => {
       if (cellVerdicts![i] === 'faux') misses = [...misses, { wrong: typedCells[i], right: c.expected, what: `${current!.inf} · ${TENSE_BY_ID[currentTense!].au} · ${c.person}` }]
     })
     answerFeedback(cellVerdicts.some((v) => v === 'faux') ? 'faux' : cellVerdicts.some((v) => v === 'presque') ? 'presque' : 'juste')
+    if (cellVerdicts.some((v) => v === 'faux')) await heartMiss()
     await recordTable(current.id, currentTense, $state.snapshot(cells) as Slot[], $state.snapshot(typedCells) as string[], $state.snapshot(cellVerdicts) as Verdict[])
   }
 
   function nextTable() {
+    // « Continuer » coupe net la récitation (retour de Léo, 2026-12-10).
+    stopSpeech()
+    gaveUp = false
+    reste = undefined
     index += 1
     if (index >= tables.length) finished = true
     else loadTable()
@@ -174,8 +215,11 @@
 
   // ————— Formes isolées —————
   function nextPrompt() {
+    stopSpeech()
     typed = ''
     verdict = null
+    gaveUp = false
+    if (mode !== 'sprint') reste = undefined
     if (mode === 'boss') prompt = prompts[boss.index] ?? null
     else prompt = randomPrompt(verbs, cfg!.tenses, rng, prompt ?? undefined)
   }
@@ -186,16 +230,21 @@
     nextPrompt()
   }
 
-  async function validateSingle() {
-    if (!prompt || verdict || !typed.trim()) return
-    const v = gradeForm(typed, prompt.accepted)
+  async function validateSingle(giveUp = false) {
+    if (!prompt || verdict || (!typed.trim() && !giveUp)) return
+    if (giveUp) typed = ''
+    gaveUp = giveUp
+    const v: Verdict = giveUp ? 'faux' : gradeForm(typed, prompt.accepted)
     const what = `${prompt.inf} · ${TENSE_BY_ID[prompt.tense].au} · ${prompt.person}`
     answered += 1
     if (v !== 'faux') correct += 1
     combo = v === 'juste' ? combo + 1 : v === 'presque' ? combo : 0
     bestCombo = Math.max(bestCombo, combo)
     answerFeedback(v)
-    if (v === 'faux') misses = [...misses, { wrong: typed, right: prompt.expected, what }]
+    if (v === 'faux') {
+      misses = [...misses, { wrong: typed, right: prompt.expected, what }]
+      heartMiss()
+    }
     const p = $state.snapshot(prompt) as FormPrompt
     recordForm(p, mode, v, typed)
     if (mode === 'sprint') {
@@ -204,6 +253,7 @@
       nextPrompt()
       return
     }
+    title = verdictTitle(v, combo, { gaveUp: giveUp })
     verdict = v
     if (mode === 'boss') {
       boss = answerBoss(boss, v, total)
@@ -259,15 +309,21 @@
     if (v === 'juste') correct += 1
     combo = v === 'juste' ? combo + 1 : 0
     bestCombo = Math.max(bestCombo, combo)
+    title = verdictTitle(v, combo)
     answerFeedback(v)
-    if (v === 'faux') misses = [...misses, { wrong: q.options[picked], right: q.options[q.answerIndex], what: q.before + '…' }]
+    if (v === 'faux') {
+      misses = [...misses, { wrong: q.options[picked], right: q.options[q.answerIndex], what: q.before + '…' }]
+      heartMiss()
+    }
     if (q.verbId && q.tense) recordForm({ verbId: q.verbId, tense: q.tense, expected: q.accepted[0] }, 'choix', v, q.options[picked])
   }
 
   function nextChoice() {
+    stopSpeech()
     index += 1
     picked = undefined
     verdict = null
+    reste = undefined
     if (index >= total) finished = true
   }
 
@@ -305,6 +361,7 @@
   }
 
   function quit() {
+    stopSpeech()
     clearInterval(timer)
     conjSession.current = null
     go('apprendre', 'conjugaisons')
@@ -368,7 +425,7 @@
       </div>
     </div>
     <div class="frise" aria-hidden="true"></div>
-    {#if total > 0 || mode === 'sprint'}<XpFin {since} />{/if}
+    {#if total > 0 || mode === 'sprint'}<XpFin {since} /><CoeursFin lost={lostHearts} />{/if}
     {#if mode === 'boss' && boss.won}
       <div class="cj-card row-card"><span>La cigogne gagne la grappe de raisin</span><span class="ocre bold">🍇</span></div>
       <p class="muted small14">L'accessoire sera visible avec le voyage à travers la Moldavie (prochaine phase).</p>
@@ -401,7 +458,7 @@
       <span class="count">{progressNow}/{total}</span>
       {@render closeBtn()}
     </div>
-    <div class="meta"><span class="muted small12">{cfg?.title && cfg.title !== 'Tableau' ? `Tableau · ${cfg.title}` : 'Tableau'}</span><Combo {since} /></div>
+    <div class="meta"><span class="meta-l"><span class="muted small12">{cfg?.title && cfg.title !== 'Tableau' ? `Tableau · ${cfg.title}` : 'Tableau'}</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={14} />{/if}</span><Combo {since} /></div>
     <div class="ask">
       <span class="muted small14">Conjugue au <b class="ocre">{TENSE_BY_ID[currentTense].au}</b></span>
       <div class="verb"><span lang="ro" class="inf">{current.inf}</span><span class="muted">{current.fr}</span></div>
@@ -426,14 +483,15 @@
 
     {#if cellVerdicts}
       {@const ok = cellVerdicts.filter((v) => v !== 'faux').length}
-      <div class="panel" class:bad={ok < cells.length} role="status">
+      <div class="panel" class:bad={ok < cells.length} class:excellent={title?.tone === 'excellent'} role="status">
         <div class="panel-top"><span class="score">{ok} sur {cells.length}</span>{@render listen(cells.map((c) => c.expected).join(', '))}</div>
+        {#if reste !== undefined}<PerteCoeur {reste} />{/if}
         {#if ok < cells.length}
           <p class="small14">Les formes ratées vont au journal d'erreurs, et ce tableau reviendra plus tôt.</p>
         {:else if cellVerdicts.some((v) => v === 'presque')}
           <p class="small14">Juste, attention aux diacritiques (ă, â, î, ș, ț).</p>
         {:else}
-          <p class="small14">Parfait.</p>
+          <p class="small14 praise" lang={title?.lang}>{title?.text ?? 'Parfait.'}</p>
         {/if}
         {#if current.alternations?.length && ok < cells.length}<p lang="ro" class="muted small12">Alternances : {current.alternations.join(' ; ')}</p>{/if}
         <button class="btn block cj-big" onclick={nextTable}>Continuer</button>
@@ -441,7 +499,10 @@
     {:else}
       <div class="bottom">
         {@render letters()}
-        <button class="btn block cj-big" disabled={!tableReady} onclick={validateTable}>Valider</button>
+        <div class="actions">
+          <button class="btn cj-big block" disabled={!tableReady} onclick={() => validateTable()}>Valider</button>
+          <button class="dunno" onclick={() => validateTable(true)}>Je ne sais pas</button>
+        </div>
       </div>
     {/if}
   </section>
@@ -453,7 +514,7 @@
       <span class="count">{index}/{total}</span>
       {@render closeBtn()}
     </div>
-    <div class="meta"><span class="muted small12">Choix du temps en contexte</span><Combo {since} /></div>
+    <div class="meta"><span class="meta-l"><span class="muted small12">Choix du temps en contexte</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={14} />{/if}</span><Combo {since} /></div>
     <div class="ask">
       <span class="muted small14">Choisis la forme qui convient</span>
       <p lang="ro" class="sentence">{q.before}<span class="hole" class:ok={!!verdict}>{verdict ? q.options[q.answerIndex] : picked !== undefined ? q.options[picked] : ' '}</span>{q.after}</p>
@@ -461,8 +522,9 @@
     </div>
     <div class="grow"></div>
     {#if verdict}
-      <div class="panel" class:bad={verdict === 'faux'} class:mid={verdict === 'presque'} role="status">
-        <span class="v-title">{VERDICTS[verdict]}</span>
+      <div class="panel" class:bad={verdict === 'faux' && !gaveUp} class:mid={verdict === 'presque'} class:excellent={title?.tone === 'excellent'} class:abandon={gaveUp} role="status">
+        <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
+        {#if reste !== undefined}<PerteCoeur {reste} />{/if}
         {#if verdict === 'faux'}<span class="small14">Ta réponse : <s lang="ro">{q.options[picked!]}</s></span>{/if}
         <div class="expected"><span class="grow2"><span lang="ro" class="bold">{q.before}{q.options[q.answerIndex]}{q.after}</span><span class="muted small14">{q.fr}</span></span>{@render listen(q.before + q.options[q.answerIndex] + q.after)}</div>
         {#if q.explain}<p class="small14">{q.explain}</p>{/if}
@@ -493,7 +555,7 @@
         {@render closeBtn()}
       </div>
       <div class="meta">
-        <span class="muted small12">{mode === 'boss' ? 'Boss : les irréguliers' : 'Roulette · au hasard'}</span>
+        <span class="meta-l"><span class="muted small12">{mode === 'boss' ? 'Boss : les irréguliers' : 'Roulette · au hasard'}</span>{#if $heartsLive && mode !== 'boss'}<CoeursLigne count={$heartsLive.count} size={14} />{/if}</span>
         {#if mode === 'boss'}
           <span class="hearts" role="img" aria-label="{boss.hearts} cœur{boss.hearts > 1 ? 's' : ''} sur {BOSS_HEARTS}">
             {#each Array(BOSS_HEARTS) as _, k}<svg width="18" height="18" viewBox="0 0 24 24" fill={k < boss.hearts ? 'var(--accent)' : 'none'} stroke="var(--accent)" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-4.4-9.3-9A5 5 0 0 1 12 6a5 5 0 0 1 9.3 6c-2.3 4.6-9.3 9-9.3 9z"/></svg>{/each}
@@ -539,9 +601,10 @@
     <div class="grow"></div>
 
     {#if verdict}
-      <div class="panel" class:bad={verdict === 'faux'} class:mid={verdict === 'presque'} role="status">
-        <span class="v-title">{VERDICTS[verdict]}</span>
-        {#if verdict !== 'juste'}<span class="small14">Ta réponse : <s lang="ro">{typed}</s></span>{/if}
+      <div class="panel" class:bad={verdict === 'faux' && !gaveUp} class:mid={verdict === 'presque'} class:excellent={title?.tone === 'excellent'} class:abandon={gaveUp} role="status">
+        <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
+        {#if reste !== undefined}<PerteCoeur {reste} />{/if}
+        {#if verdict !== 'juste' && !gaveUp}<span class="small14">Ta réponse : <s lang="ro">{typed}</s></span>{/if}
         <div class="expected"><span class="grow2"><span class="muted small12">{verdict === 'juste' ? 'Réponse' : 'Réponse attendue'}</span><span lang="ro" class="bold">{prompt.expected}</span>{#if prompt.accepted.length > 1}<span lang="ro" class="muted small12">aussi : {prompt.accepted.filter((a) => a !== prompt!.expected).join(', ')}</span>{/if}</span>{@render listen(prompt.expected)}</div>
         {#if verdict === 'presque'}<p class="small14">Juste, attention aux diacritiques.{mode === 'boss' ? ' Pas de cœur perdu.' : ''}</p>{/if}
         {#if mode === 'boss' && verdict === 'faux'}<p class="small14">{boss.hearts > 0 ? `Encore ${boss.hearts} cœur${boss.hearts > 1 ? 's' : ''}.` : 'Plus de cœur.'}</p>{/if}
@@ -550,10 +613,17 @@
     {:else}
       <div class="bottom">
         {@render letters()}
-        <button class="btn block cj-big" disabled={!typed.trim()} onclick={validateSingle}>Valider</button>
+        <div class="actions">
+          <button class="btn cj-big block" disabled={!typed.trim()} onclick={() => validateSingle()}>Valider</button>
+          {#if mode !== 'sprint'}<button class="dunno" onclick={() => validateSingle(true)}>Je ne sais pas</button>{/if}
+        </div>
       </div>
     {/if}
   </section>
+{/if}
+
+{#if gate}
+  <PlusDeCoeurs question={progressNow + 1} nom={mode === 'boss' ? 'boss' : 'séance'} keep={false} onresume={resumeFromGate} onquit={() => { gate = false; quit() }} />
 {/if}
 
 {#if confirmExit}
@@ -569,6 +639,7 @@
 {/if}
 
 <style>
+  .meta-l { display: flex; flex-direction: column; gap: 4px; }
   .bold { font-weight: 700; }
   .ocre { color: var(--ocre); }
   .small12 { font-size: 12px; }
@@ -607,6 +678,13 @@
   .panel-top { display: flex; align-items: center; justify-content: space-between; }
   .score { font-family: var(--font-title); font-size: 22px; font-weight: 700; color: var(--juste); }
   .panel.bad .score, .panel.bad .v-title { color: var(--accent); }
+  .panel.abandon { border-top-color: var(--text-2); }
+  .panel.abandon .v-title { color: var(--text); }
+  /* « Excellent » : réservé aux séries, en violet (2026-12-10). */
+  .panel.excellent { border-top-color: var(--excellent); border-color: color-mix(in srgb, var(--excellent) 55%, var(--line)); }
+  .panel.excellent .v-title, .panel.excellent .praise { color: var(--excellent); font-weight: 700; }
+  .actions { display: flex; flex-direction: column; gap: 2px; }
+  .dunno { align-self: center; background: none; border: 0; min-height: 44px; padding: 0 16px; font-size: 14px; font-weight: 600; color: var(--text-2); cursor: pointer; }
   .v-title { font-family: var(--font-title); font-size: 22px; font-weight: 700; color: var(--juste); }
   .expected { display: flex; align-items: center; gap: 12px; background: var(--surface-2); border-radius: 10px; padding: 10px 12px; }
   .sentence { font-family: var(--font-title); font-size: 23px; font-weight: 700; line-height: 1.4; margin: 6px 0 0; }

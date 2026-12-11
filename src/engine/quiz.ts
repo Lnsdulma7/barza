@@ -42,8 +42,10 @@ export interface Question {
   accepted?: string[]
   /** Phrase à trous : texte avant / après le trou, et la forme de base en indice. */
   cloze?: { before: string; after: string; hint: string; translation: string }
-  /** Mots dans l'ordre : les tuiles mélangées. */
+  /** Mots dans l'ordre : les tuiles mélangées (mots en trop compris). */
   tiles?: string[]
+  /** Mots dans l'ordre : nombre de tuiles en trop, à ne pas utiliser (difficulté croissante). */
+  extra?: number
   /** Texte roumain à faire écouter (énoncé ou correction). */
   speak: string
 }
@@ -200,7 +202,30 @@ export function pickDistractors(item: CardItem, pool: CardItem[], field: 'ro' | 
   return out
 }
 
-export function buildQuestion(item: CardItem, kind: QuizKind, pool: CardItem[], rng: Rng, key: string): Question {
+/** Mots en trop pour « mots dans l'ordre » : d'abord une autre forme du mot, puis des mots d'autres phrases. */
+export function extraWords(item: CardItem, words: string[], pool: CardItem[], count: number, rng: Rng): string[] {
+  if (count <= 0) return []
+  const taken = new Set(words.map((w) => normalize(w)))
+  const ok = (w: string) => /^[\p{L}-]{2,}$/u.test(w) && !taken.has(normalize(w))
+  const own = item.type === 'vocab' ? Object.values(item.forms ?? {}).filter((f) => !f.includes(' ')) : []
+  const others = pool
+    .filter((it) => it.id !== item.id)
+    .flatMap((it) => it.examples.flatMap((e) => sentenceTiles(e.ro)))
+    .map((w) => w.toLocaleLowerCase('ro'))
+  const out: string[] = []
+  for (const w of [...shuffle(own, rng), ...shuffle([...new Set(others)], rng)]) {
+    if (out.length >= count) break
+    if (ok(w) && !out.some((o) => normalize(o) === normalize(w))) out.push(w)
+  }
+  return out
+}
+
+/** Mots en trop selon le rang de la question « ordre » dans le quiz : 0, puis 1, puis 2. */
+export function orderExtras(rank: number): number {
+  return Math.min(rank, 2)
+}
+
+export function buildQuestion(item: CardItem, kind: QuizKind, pool: CardItem[], rng: Rng, key: string, opts: { extra?: number } = {}): Question {
   const base = { key, kind, itemId: item.id }
   switch (kind) {
     case 'qcm-ro-fr':
@@ -226,7 +251,7 @@ export function buildQuestion(item: CardItem, kind: QuizKind, pool: CardItem[], 
         prompt: item.fr,
         promptLang: 'fr',
         answer: item.ro,
-        accepted: acceptedForms(item.ro),
+        accepted: [item.ro, ...(item.type === 'vocab' ? (item.alt ?? []).map((a) => a.ro) : [])].flatMap(acceptedForms),
         speak: item.ro,
       }
     case 'trous': {
@@ -252,12 +277,19 @@ export function buildQuestion(item: CardItem, kind: QuizKind, pool: CardItem[], 
       // Jamais déjà dans le bon ordre.
       for (let i = 0; i < 5 && tiles.join(' ') === words.join(' '); i++) tiles = shuffle(words, rng)
       if (tiles.join(' ') === words.join(' ')) tiles = [...words.slice(1), words[0]]
+      const extras = extraWords(item, words, pool, opts.extra ?? 0, rng)
+      if (extras.length) {
+        tiles = [...tiles]
+        // Glissés au hasard parmi les tuiles, sans toucher à l'ordre mélangé du reste.
+        for (const w of extras) tiles.splice(Math.floor(rng() * (tiles.length + 1)), 0, w)
+      }
       return {
         ...base,
         instruction: 'Remets les mots dans l’ordre',
         prompt: ex.fr,
         promptLang: 'fr',
         tiles,
+        ...(extras.length ? { extra: extras.length } : {}),
         answer: words.join(' '),
         accepted: [words.join(' ')],
         speak: ex.ro,
@@ -352,6 +384,8 @@ export function buildQuiz(chosen: CardItem[], pool: CardItem[], config: QuizConf
   const out: Question[] = []
   const take = chosen.slice(0, config.length)
   let last: QuizKind | undefined
+  // La remise en ordre se corse au fil du quiz : des mots en trop apparaissent (2026-12-10).
+  let orders = 0
   for (let i = 0; out.length < config.length && i < config.length * 3; i++) {
     const item = take[i % take.length]
     const possible = kindsFor(item, pool).filter((k) => kinds.includes(k))
@@ -360,7 +394,8 @@ export function buildQuiz(chosen: CardItem[], pool: CardItem[], config: QuizConf
     const list = varied.length ? varied : possible
     const kind = list[Math.floor(rng() * list.length)]
     last = kind
-    out.push(buildQuestion(item, kind, pool, rng, `${item.id}~${out.length}`))
+    const extra = kind === 'ordre' ? orderExtras(orders++) : 0
+    out.push(buildQuestion(item, kind, pool, rng, `${item.id}~${out.length}`, { extra }))
   }
   return out
 }

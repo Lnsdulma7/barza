@@ -1,5 +1,122 @@
 # Changelog
 
+## 0.13.1 — 2026-12-11
+
+Jeu du jour avec Vulpița (phase 4), d'après les maquettes du lot 14 (J1 à J6) VALIDÉES telles quelles par Léo.
+
+- Deux jeux qui alternent un jour sur deux, ouverts depuis la carte « Jeu du jour » de l'accueil (H0), et depuis un bouton pendant la pause des exercices (H5) : le jeu reste jouable à 0 cœur.
+- Vendange : 60 s, des grappes tombent avec un mot, on touche celles qui suivent la règle du jour (noms féminins, masculins ou neutres, à tour de rôle). Gagné à 12 grappes, 3 erreurs au plus ; une bonne grappe laissée tomber ne compte pas. Les grappes tombent un peu plus vite au fil du jeu.
+- Marché : Vulpița tient le stand, 8 clients. Le prix et le billet du client sont dits (synthèse vocale) et écrits en toutes lettres, jamais en chiffres. On rend la monnaie en 1, 2, 5, 10, 20 et 50 lei. Gagné à 6 justes. La correction explique les pièges « treisprezece / treizeci ».
+- Victoire : +1 cœur une fois par jour, même au-delà de 5 (jusqu'à 10). Rejouable sans limite, jamais de cœur perdu, ni XP ni lei (pas de récompense du temps passé).
+- Fin de partie (J3, J6) : Vulpița fière ou déçue, et un « À retenir » (genre et pluriel des mots ratés, nombres confondus, « de » à partir de 20).
+- Au-delà de 5 cœurs, l'accueil et le sac disent « 6 cœurs, bonus compris ».
+- 31 nouveaux tests (alternance, règle du jour, partie gagnable, fin de partie, nombres en lettres, monnaie, +1 cœur par jour) : 415 au total.
+
+## 0.13.0 — 2026-12-11
+
+Cœurs et quiz de récupération (phase 4), d'après les maquettes validées du lot 11 (H0 à H6, S3-cœurs). Le jeu du jour avec Vulpița (Vendange et Marché) suit en v0.13.1, après maquettes (choix de Léo).
+
+- 5 cœurs. Une erreur en exercice coûte un cœur : quiz, leçons et rappels de grammaire, conjugaisons (un tableau raté = un seul cœur), boss. Les révisions « À revoir » ne coûtent jamais de cœur (VALIDÉ par Léo). « Presque juste » (diacritiques) ne coûte rien.
+- Recharge seule : +1 cœur toutes les 4 h, jusqu'à 5 (VALIDÉ). Au-delà, jusqu'à 10 : jeu du jour (v0.13.1) et objets (v0.14).
+- À 0 cœur, la fenêtre « Plus de cœurs » (H2) remplace la question suivante, cigogne triste avec sa larme (demande de Léo). Quiz de récupération (H3) : 5 QCM tirés de tes erreurs les plus fréquentes, 1 faute permise, +3 cœurs, 2 essais par jour (VALIDÉ). Pas d'XP ni de lei pour ces réponses ; une erreur y repart d'office dans les révisions.
+- Après 2 essais ratés, exercices en pause jusqu'au prochain cœur (H5), avec l'heure de reprise. Révisions, lecture des leçons, Mes cartes et Progression restent ouvertes.
+- « Quitter et garder ma place » : le quiz ou la leçon en cours est gardé sur le téléphone, et l'accueil propose de le reprendre à la même question. Les séances de conjugaison se relancent en un geste (pas de place gardée, le sprint est chronométré).
+- Accueil (H0) : pastille des cœurs à la place de celle des gels (les gels restent dans le calendrier et le Profil), rangée de cœurs et heure du prochain cœur. Fin d'exercice (S3) : cœurs perdus et prochain cœur. Correction (H1) : « −1 » et cœurs restants.
+- Profil : « Cœurs et objets » (H6, nouveau code) avec les 5 objets bonus validés (potion, plume, bouclier, lanterne, fer à cheval), à ×0 jusqu'à la v0.14 qui les fera gagner. Icônes en pixel art.
+- Pas de nouvelle version de la base ni de la sauvegarde : l'état des cœurs va dans `profile.hearts`.
+- 11 nouveaux tests (recharge, perte, plafond, récupération, tirage des questions, rien dans les tentatives) : 384 au total.
+
+## 0.12.9 — 2026-12-11
+
+Leçons d'Apprendre beaucoup plus pédagogiques, à la demande de Léo (« je ne sais même pas ce qu'est le datif »). Modèle VALIDÉ par Léo sur la leçon « Je te le donne ».
+
+- Nouveau modèle de leçon : À voir avant, L'idée (en partant du français), Dans la vraie vie (une petite scène moldave avec l'audio, puis à quoi sert la règle), Pas à pas (étapes numérotées, petits tableaux, « Petit test » à révéler), À retenir, puis exemples et piège.
+- Glossaire de 30 mots de grammaire (datif, COD, participe, subjonctif…) : dans les leçons, ils sont soulignés, et un toucher ouvre une explication simple avec un exemple. Contrôlé au build (aucun renvoi cassé).
+- Les 8 leçons de grammaire et les 7 fiches de temps de Conjugaisons sont réécrites sur ce modèle. IDs inchangés, progression intacte.
+- Relecture indépendante : formes corrigées devant « o » (ne-o, v-o, le-o au lieu de ni-o, vi-o, li-o, une erreur présente depuis la v0.9), trait d'union au passé composé (mi l-a dat), noms en -ie (familiei), subjonctif de « a fi », « si » + conditionnel limité aux situations imaginées, et d'autres précisions.
+- Typographie : plus de retour à la ligne avant « ? » ou « : », ni au milieu de « dat-o ».
+- 5 nouveaux tests (renvois au glossaire, gras dans l'italique, typographie).
+## 0.12.8 — 2026-12-10
+
+Calendrier de série et statistiques expliquées (maquettes du lot 13 : K1, K2, K3, K4, M1, validées telles quelles par Léo).
+
+- Calendrier de série (K1) : il s'ouvre depuis la flamme et le gel de l'accueil, la carte « 7 prochains jours » de Réviser et la case Série du Profil. C'est une vue mensuelle, avec les mois précédents (jusqu'au premier jour d'activité) et les douze mois à venir. Jours passés : rouge = série validée (100 XP et plus), pointillé ocre = révisé sous 100 XP, bleu givre = sauvé par un gel. Aujourd'hui et les jours à venir montrent les cartes prévues. Les fêtes apparaissent en icône pixel.
+- Toucher un jour affiche son détail : XP, cartes révisées et exercices pour un jour passé ; cartes prévues pour un jour à venir ; la fête du jour, avec un lien pour l'ouvrir ou la rejouer si elle est passée.
+- Statistiques : les cases Rétention et « Mots par état » portent un ⓘ et ouvrent une explication (K2, K3). La rétention indique le nombre de cartes sur lequel elle est calculée. « Cartes par état » devient « Mots par état » (Pas encore vus, En cours, Maîtrisés), parce que la case compte des mots et non des cartes. La case rétention du Profil ouvre la même explication.
+- « mots vus » (Profil) ouvre Mes cartes filtré sur « Déjà vus » (K4), les mots les plus récemment révisés en tête, avec leur traduction et leur fiche. Le retour ramène au Profil. Le filtre est aussi proposé dans la liste « État » de Mes cartes.
+- Aucune nouvelle table ni nouvelle version de sauvegarde : tout est lu dans l'historique existant (XP figée par jour, journal de révisions, exercices, cartes).
+- 12 nouveaux tests (grille du mois, états des jours, cartes prévues, rétention détaillée, filtre « Déjà vus ») : 370 au total.
+
+## 0.12.7 — 2026-12-10
+
+### Note de fin d’exercice et lei (1er temps)
+
+Lei, 1er temps : note de fin d'exercice D → S+ et monnaie du jeu (lei moldaves), d'après les maquettes validées du lot 12 (S3-note, S3-note-lent, X2). 
+
+- Note de fin d'exercice (VALIDÉ par Léo) : score sur 100 = précision 80 (presque juste = ½) + rythme 10 + rattrapage 10. Notes : S+ 97 et plus sans faute, S 90, A 80, B 65, C 50, D en dessous. Tout juste mais lent = A : le temps ne fait que monter la note.
+- Rythme : temps moyen des bonnes réponses face à une cible par type (QCM 6 s, à taper 15 s, grammaire 12 s, case de conjugaison 5 s, forme isolée 7 s). La lecture audio est exclue du chrono. Pas de chrono en révisions (10 points d'office).
+- Rattrapage : +5 par élément déjà raté avant la session et réussi du premier coup, 10 au plus. Un deuxième essai après correction ne compte pas dans la note.
+- Lei pour 10 questions : D 1, C 3, B 5, A 8, S 12, S+ 16 ; 20 questions comptées au plus ; niveau du contenu et gains dégressifs comme l'XP (même élément le même jour ½, ¼, puis 0 ; mot maîtrisé ½). Autres gains : objectif du jour 10, tous les 7 jours de série 20, étape du voyage 50, palier de rang 100, record personnel battu 5. Les étapes et paliers déjà atteints sont crédités une fois.
+- Écran de fin (révisions, quiz, grammaire, conjugaisons) : tampon brodé de la note, détail précision / rythme / rattrapage, lei gagnés et tas de pièces qui tombent (idée de Léo) : plus de lei, plus gros tas (15 pièces au plus), moins de 1,5 s, petit tintement doux, un toucher passe l'animation, rien ne bouge si « Réduire les animations » est activé.
+- Profil : solde de lei et page « Comment gagner des lei » (X2). Pièce de 1 leu en pixel art (création originale).
+- Pas de nouvelle version de la base ni de la sauvegarde : les lei vont dans le journal `xpLog` existant (raison `lei:…`, clé unique, jamais comptée dans l'XP) ; les tentatives gardent leur temps de réflexion (`ms`, champ facultatif).
+- 19 nouveaux tests (seuils, rythme sans pénalité, rattrapage, barème, anti-farming, tas, chrono, crédit unique en base, record, bonus).
+Musique d'ouverture.
+
+- « Point par point » (CHOISIE par Léo parmi 3 sur la page d'écoute) : au timbre Bois de l'app, une note par rang du losange qui se brode, un accord quand Barza surgit, une dernière note quand le titre monte. 1,3 s, générée en code (aucun fichier audio).
+- Suit l'interrupteur Sons du Profil et le volume multimédia. Jouée aussi quand les animations sont réduites.
+- Chrome laisse jouer le son sans toucher l'écran pour une app installée sur l'écran d'accueil. Ailleurs, elle part si l'on touche l'animation ; sinon l'ouverture reste silencieuse, et le son ne part jamais en retard.
+- L'écran de l'icône au démarrage est celui d'Android : on n'y touche pas (choix de Léo).
+
+### Boutique et vestiaire (2e temps)
+
+Lei, 2e temps : la boutique et le vestiaire, d'après les maquettes validées du lot 12 (M0, M8, M9).
+
+- Boutique (Profil → Boutique) : solde, rayons (cigogne, thèmes, frises, sons, titres, utile), vente du jour à −20 % qui change chaque jour (ni thème ni gel), liste de souhaits avec la jauge « encore X lei ». Fiche de chaque objet avec aperçu : la cigogne qui le porte, l'écran d'accueil aux couleurs du thème, la frise, l'écoute du timbre, le titre sous ton nom. Si le solde ne suffit pas : ce qui manque et une estimation en jours à ton rythme.
+- Premier lot (prix VALIDÉS, niveau serré) : 4 accessoires à 350 lei (chapeau de paille, lunettes de soleil, perce-neige, cozonac, dessinés en pixel sur la cigogne), 2 thèmes complets à 1 600 lei (Nuit de Cricova, Iarnă), 3 frises à 500 lei (vigne, étoile, épis), 2 timbres à 700 lei (Țambal, Clochette), 5 titres à 150 lei (Ucenic, Călător, Vorbăreț, Povestitor, Gospodar), gel de série à 300 lei (un seul acheté en réserve, utilisé après les gels gagnés).
+- Vestiaire (Profil → Vestiaire) : ce que tu portes (accessoire, thème, frise, sons, titre) et tout ce que tu possèdes, achats et objets gagnés ensemble (sac de voyage d'Orhei). Un objet par emplacement.
+- Jamais de contenu d'apprentissage ni d'objet bonus de boss en vente ; pas d'alliés à vendre (tenues d'alliés plus tard).
+- 12 nouveaux tests (catalogue, vente du jour, achat unique, solde, gel en réserve et dans la série, vestiaire) : 358 au total.
+- Pas de nouvelle version de la base ni de la sauvegarde : un achat est une ligne `lei:achat` négative du journal `xpLog`, ce qu'on porte va dans le profil (`look`, `accessory`, `wish`).
+
+## 0.12.6 — 2026-12-10
+
+Peaufinage des exercices après usage sur le téléphone (retours de Léo).
+
+- Corrections variées : « Juste ! », « Bravo ! », « Bien joué ! », « Exact ! », « Bine! »… sans répéter deux fois de suite ; côté erreurs : « Pas encore », « Pas cette fois », « On y reviendra »… « Excellent ! » est réservé aux séries (5 bonnes réponses d'affilée et plus), avec un contour violet (`--excellent`). Quiz, leçons et conjugaisons.
+- Mots dans l'ordre : la difficulté monte dans le quiz. 1re phrase sans piège, 2e avec 1 mot en trop, ensuite 2 (d'abord une autre forme du même mot, puis des mots d'autres phrases). Une ligne prévient du nombre de mots à laisser de côté.
+- Une erreur de quiz part d'office en révision (plus de bouton « Ajouter aux révisions ») : carte apprise due tout de suite, carte nouvelle en tête des prochaines nouvelles ; une carte suspendue reste suspendue. La correction l'indique.
+- Bouton « Je ne sais pas » sous « Valider » : quiz (traduction, phrase à trous, ordre), leçons de grammaire, conjugaisons (tableau, roulette, boss ; pas en sprint). Dans un tableau, les cases vides comptent comme ratées, les autres sont corrigées.
+- « Continuer » coupe net la voix (et tout changement d'écran aussi).
+- Écran de fin : la ligne « comptent moins » devient « XP réduite : déjà vus aujourd'hui ou maîtrisés (n) ».
+- Mes cartes : les filtres Niveau, Thème, Pack et État s'ouvrent dans une feuille « Broderie » (titre Fraunces, frise, coches ocre) au lieu de la liste native d'Android. Badges : « En cours » bleu lin, « Nouvelle » turquoise.
+- Carnet de famille : chaque allié a un genre de voix. Les hommes (Nănașul Vasile, Vărul Andrei, Nea Nicu) parlent nettement plus grave ; si le téléphone a une vraie voix roumaine d'homme, elle est utilisée.
+- Pack « Famille et quotidien » 1.1.0 : « verișor » et « verișoară » ajoutés comme variantes de « văr » et « vară » (acceptées en traduction tapée, affichées sur la fiche « On dit aussi », trouvées par la recherche). Nouveau champ `alt` dans le schéma.
+- 11 nouveaux tests.
+
+## 0.12.5 — 2026-12-10
+
+Musique d'ouverture.
+
+- « Point par point » (CHOISIE par Léo parmi 3 sur la page d'écoute) : au timbre Bois de l'app, une note par rang du losange qui se brode, un accord quand Barza surgit, une dernière note quand le titre monte. 1,3 s, générée en code (aucun fichier audio).
+- Suit l'interrupteur Sons du Profil et le volume multimédia. Jouée aussi quand les animations sont réduites.
+- Chrome laisse jouer le son sans toucher l'écran pour une app installée sur l'écran d'accueil. Ailleurs, elle part si l'on touche l'animation ; sinon l'ouverture reste silencieuse, et le son ne part jamais en retard.
+- L'écran de l'icône au démarrage est celui d'Android : on n'y touche pas (choix de Léo).
+
+## 0.12.3 — 2026-12-10
+
+Fêtes du calendrier moldave (maquettes du lot 10 : A0-fete, E1, E2, E3, E4, A0-anniversaire).
+
+- Fête du jour : carte brodée en haut de l'accueil, et la session du jour commence par elle. Elle reste tant qu'elle n'est pas faite, jusqu'à la fête suivante (l'ancienne reste rejouable depuis le calendrier). Aucune fête antérieure à l'installation de cette version n'est proposée.
+- Fiche de la fête (E1) : courte explication culturelle, note MD, phrases du jour avec l'audio. Session de 12 exercices sur les mots de la fête (QCM, à taper, à trous, ordre), qui compte dans l'XP et l'objectif du jour comme un quiz.
+- Fin (E3) : la fête est marquée faite, un souvenir pixel rejoint le calendrier, et je peux ajouter ses mots à mes révisions : ils passent en tête des nouveaux mots, au rythme habituel de 10 par jour. Sans ce choix, les mots des fêtes ne créent aucune carte.
+- Calendrier des fêtes (E4, Profil) : douze mois passés (faites, rejouables) et douze à venir.
+- Les 15 fêtes validées : Anul Nou (1er janvier), Crăciunul pe stil vechi (7 janvier), Boboteaza (19 janvier), Mărțișor (1er mars), Ziua Femeii (8 mars), Paște, Paștele Blajinilor (Pâques + 8 jours), Ziua Victoriei (9 mai), Ziua Independenței (27 août), Limba noastră (31 août), Ziua Vinului (1er samedi d'octobre), Hramul Chișinăului (14 octobre), Crăciun (25 décembre), ton anniversaire (7 août, VALIDÉ) et l'anniversaire de Barza (9 décembre, VALIDÉ, à partir de 2027).
+- Moteur des dates (`engine/fetes.ts`) : Pâques orthodoxe calculée (algorithme julien), Paștele Blajinilor à Pâques + 8 jours, premier samedi d'octobre pour Ziua Vinului. Dates vérifiées le 2026-12-10 (timeanddate, officeholidays, Moldpres).
+- Contenu : `content/fetes/` (calendrier + un pack par fête, 292 mots et expressions, 15 icônes pixel 16×16). Relecture indépendante par deux passes d'agent relecteur (35 corrections sur les 6 premiers packs, une trentaine sur les 9 suivants : genre de mărțișor, « Bogdaproste », « Să fim sănătoși! », le Hram du 14 octobre = Acoperământul Maicii Domnului et non la fête de la cathédrale, etc.) (naturel des exemples, « revelion » en minuscule, « casa de cultură », notes MD sur les calques du russe, dates de l'urat et du colindat en Moldavie, Métropoles de Moldavie et de Bessarabie). 27 éléments à faire vérifier par un natif (statut natif-requis ou doute). `npm run check:content` valide aussi les packs et le calendrier des fêtes.
+- Pas de nouvelle version de la base ni de la sauvegarde : fêtes faites dans `achievements` (« fete:craciun:2026 »), packs des fêtes installés seulement à l'ajout des mots, réinstallés au démarrage après l'import d'une sauvegarde.
+- 22 nouveaux tests (Pâques orthodoxe 2024-2030, règles de dates, fête en attente, ajout des mots, réinstallation) : 312 au total.
+
 ## 0.12.2 — 2026-12-10
 
 Animation d'ouverture, petit lot avant les cœurs (v0.13).
@@ -81,7 +198,6 @@ Aussi dans cette version (vérification de l'ordre des réponses, PR 11) :
 - Vérification de l'ordre des réponses (signalé par Léo : « en compréhension orale, la bonne réponse était souvent la première ») : pas de biais trouvé. Test de niveau, quiz, grammaire et conjugaisons mélangent déjà les choix avec un Fisher-Yates correct, et le contenu n'est pas en cause puisqu'il est mélangé à l'affichage. Sur 70 000 tirages du bloc écoute, la bonne réponse sort en position 1 à 4 à 24,8 / 25,2 / 24,9 / 25,1 %.
 - Le test de niveau utilise désormais le même mélange que le reste de l'app (une seule implémentation).
 - 10 nouveaux tests de répartition des positions (test de niveau par bloc, QCM du quiz dans les deux sens, grammaire, conjugaisons) : 239 au total avec les rappels.
-
 
 ## 0.9.1 — 2026-12-09
 

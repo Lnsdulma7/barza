@@ -1,0 +1,16 @@
+<script lang="ts">
+  // H1 · cœur perdu : « −1 » discret dans la correction et le nombre de cœurs restants.
+  import { objetIcon } from './store'
+  let { reste }: { reste: number } = $props()
+</script>
+
+<span class="perte" role="status">
+  <span class="moins"><img src={objetIcon('coeur-vide')} alt="" width="16" height="16" />−1</span>
+  <span class="muted">{reste > 0 ? `Il te reste ${reste} cœur${reste > 1 ? 's' : ''}.` : 'Plus de cœurs.'}</span>
+</span>
+
+<style>
+  .perte { display: flex; align-items: center; gap: 10px; font-size: 13px; }
+  .moins { display: inline-flex; align-items: center; gap: 4px; color: var(--accent); font-weight: 700; }
+  img { image-rendering: pixelated; }
+</style>

@@ -1,0 +1,113 @@
+<script lang="ts">
+  // Jeu du jour (v0.13.1, lot 14 VALIDÉ le 2026-12-11) : consigne (J1), partie (J2 / J4-J5), fin (J3 / J6).
+  // Vendange et Marché alternent un jour sur deux. Victoire = +1 cœur une fois par jour, même au-delà de 5.
+  // Rejouable sans limite ; jamais de cœur perdu ; ni XP ni lei.
+  import { loadReviewContext } from '../../db/review-data'
+  import { winMinigame } from '../../db/hearts-data'
+  import { gameOfDay, MARCHE_CLIENTS, MARCHE_GOAL, ruleOfDay, VENDANGE_GOAL, VENDANGE_MAX_ERRORS, type MiniGame } from '../../engine/minijeu'
+  import { dayKey } from '../../engine/xp'
+  import type { CardItem } from '../../engine/packs'
+  import { go } from '../router.svelte'
+  import { feedback } from '../sfx'
+  import { objetIcon } from '../coeurs/store'
+  import { jeuIcon, vulpita, type Retenir } from './assets'
+  import Vendange from './Vendange.svelte'
+  import Marche from './Marche.svelte'
+  import Fin from './Fin.svelte'
+  import { untrack } from 'svelte'
+
+  let { force }: { force?: string } = $props()
+
+  const today = dayKey(new Date())
+  // Écran recréé à chaque changement d'adresse ({#key}) : le jeu est fixé à l'ouverture.
+  const game: MiniGame = untrack(() => (force === 'vendange' || force === 'marche' ? force : gameOfDay(today)))
+  const rule = ruleOfDay(today)
+  const other = game === 'vendange' ? 'Demain : le Marché, avec les prix en lei.' : 'Demain : la Vendange, avec les noms.'
+
+  let phase = $state<'consigne' | 'jeu' | 'fin'>('consigne')
+  let round = $state(0)
+  let items = $state<Map<string, CardItem>>()
+  let result = $state<{ won: boolean; gained: boolean; sub: string; retenir: Retenir[] }>()
+
+  loadReviewContext().then((c) => (items = c.items))
+
+  function start() {
+    round += 1
+    phase = 'jeu'
+  }
+
+  async function end(r: { won: boolean; sub: string; retenir: Retenir[] }) {
+    let gained = false
+    if (r.won) gained = (await winMinigame()).gained
+    feedback(r.won ? 'victoire' : 'fin')
+    result = { ...r, gained }
+    phase = 'fin'
+  }
+
+  const quit = () => go('accueil')
+</script>
+
+{#if phase === 'jeu'}
+  {#key round}
+    {#if game === 'vendange' && items}
+      <Vendange {rule} {items} onend={end} onquit={quit} />
+    {:else if game === 'marche'}
+      <Marche onend={end} onquit={quit} />
+    {/if}
+  {/key}
+{:else if phase === 'fin' && result}
+  <Fin won={result.won} gained={result.gained} label={game === 'vendange' ? 'Vendange' : 'Marché'} sub={result.sub} retenir={result.retenir} demain={other} onagain={start} onclose={quit} />
+{:else}
+  <section class="cons">
+    <div class="top-bar">
+      <button class="close" aria-label="Quitter" onclick={quit}>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="head">
+      <img class="px" src={vulpita('contente')} alt="Vulpița, contente" width="120" height="129" />
+      {#if game === 'vendange'}
+        <span class="label">Jeu du jour · Vendange</span>
+        <h1>{rule.title}</h1>
+        <span lang="ro" class="muted s15">„{rule.ro}”</span>
+      {:else}
+        <span class="label">Jeu du jour · Marché</span>
+        <h1>Rends la monnaie</h1>
+        <span lang="ro" class="muted s15">„Bună ziua! Ajută-mă la tarabă.”</span>
+      {/if}
+    </div>
+    <div class="card rules">
+      {#if game === 'vendange'}
+        <div class="r"><span class="ic"><img class="px" src={jeuIcon('grappe')} alt="" width="24" height="24" /></span><span>Des grappes tombent, chacune avec un mot. <b>Touche celles dont le mot est {rule.short.replace(/s$/, '')}</b> (<span lang="ro">{rule.sample}</span>), laisse tomber les autres.</span></div>
+        <div class="r"><span class="ic"><b class="big">60</b></span><span>60 secondes. Les grappes tombent un peu plus vite au fil du jeu.</span></div>
+        <div class="r"><span class="ic"><img class="px" src={jeuIcon('panier')} alt="" width="24" height="24" /></span><span><b>{VENDANGE_GOAL} grappes dans le panier</b> pour gagner. {VENDANGE_MAX_ERRORS} erreurs au plus : une mauvaise grappe touchée compte, une bonne qu’on laisse tomber non.</span></div>
+      {:else}
+        <div class="r"><span class="ic"><img class="px" src={jeuIcon('billet')} alt="" width="24" height="24" /></span><span>Vulpița annonce le prix et le billet du client, <b>en toutes lettres</b>, jamais en chiffres. Écoute ou lis.</span></div>
+        <div class="r"><span class="ic"><img class="px" src={jeuIcon('piece')} alt="" width="24" height="24" /></span><span>Rends la monnaie avec des pièces et billets de 1, 2, 5, 10, 20 et 50 lei.</span></div>
+        <div class="r"><span class="ic"><b class="big">{MARCHE_CLIENTS}</b></span><span><b>{MARCHE_CLIENTS} clients</b>, il en faut {MARCHE_GOAL} justes pour gagner. Pas de chrono.</span></div>
+      {/if}
+      <div class="r last"><span class="ic"><img class="px" src={objetIcon('coeur')} alt="" width="24" height="24" /></span><span><b>+1 cœur</b>, même au-delà de 5, une fois par jour. Tu peux rejouer autant que tu veux jusqu’à gagner.</span></div>
+    </div>
+    <div class="grow"></div>
+    <button class="btn block" onclick={start} disabled={game === 'vendange' && !items}>Commencer</button>
+    <button class="link" onclick={quit}>Plus tard</button>
+  </section>
+{/if}
+
+<style>
+  .cons { display: flex; flex-direction: column; gap: 12px; min-height: calc(100dvh - 32px - env(safe-area-inset-top)); }
+  .top-bar { display: flex; justify-content: flex-end; }
+  .close { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; }
+  .head { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; }
+  h1 { margin: 0; font-size: 28px; font-weight: 700; }
+  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ocre); }
+  .rules { padding: 2px 14px; }
+  .r { display: flex; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 14px; line-height: 1.4; }
+  .r.last { border-bottom: 0; }
+  .ic { width: 36px; height: 36px; flex: none; display: grid; place-items: center; background: var(--surface-2); border-radius: 10px; }
+  .big { font-family: var(--font-title); font-size: 15px; }
+  .grow { flex: 1; }
+  .px { image-rendering: pixelated; }
+  .link { min-height: 52px; background: none; border: 0; color: var(--text-2); font: inherit; font-size: 15px; cursor: pointer; }
+  .muted { color: var(--text-2); } .s15 { font-size: 15px; }
+</style>

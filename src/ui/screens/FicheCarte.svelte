@@ -102,6 +102,15 @@
       <span class="meta">Mot à mot : « {item.literal} »</span>
     {/if}
 
+    {#if item.type === 'vocab' && item.alt?.length}
+      <div class="card altbox">
+        <span class="bold small13">On dit aussi</span>
+        {#each item.alt as a}
+          <span class="note"><b lang="ro">{a.ro}</b>{#if a.note} : {a.note}{/if}</span>
+        {/each}
+      </div>
+    {/if}
+
     {#if item.md}
       <div class="card mdbox">
         <span class="mdhead"><span class="md">MD</span><span class="bold">Usage moldave</span></span>
@@ -203,6 +212,7 @@
   .mdhead { display: flex; gap: 8px; align-items: center; font-size: 13px; }
   .md { font-size: 11px; font-weight: 700; color: var(--ocre); border: 1px solid var(--ocre); border-radius: 4px; padding: 0 4px; line-height: 16px; }
   .note { font-size: 13px; line-height: 1.45; }
+  .altbox { padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; }
   .ex { display: flex; flex-direction: column; gap: 4px; }
   .ex-ro { font-size: 15px; font-weight: 600; line-height: 1.4; }
   .hist { padding: 12px 14px; display: flex; flex-direction: column; gap: 2px; }
@@ -215,9 +225,11 @@
   .actions .btn { flex: 1; min-height: 44px; font-size: 14px; border-radius: 8px; }
   .pill { flex: none; font-size: 11px; font-weight: 700; border: 1px solid var(--line); border-radius: 999px; padding: 2px 8px; white-space: nowrap; }
   .st-a-revoir, .st-point-faible { color: var(--accent); }
-  .st-en-cours { color: var(--text); }
+  /* Couleurs distinctes (2026-12-10) : en cours bleu lin, nouvelle turquoise, fond teinté. */
+  .st-en-cours { color: var(--en-cours); border-color: color-mix(in srgb, var(--en-cours) 45%, transparent); background: color-mix(in srgb, var(--en-cours) 12%, transparent); }
   .st-maitrisee { color: var(--ocre); }
-  .st-nouvelle, .st-suspendue { color: var(--text-2); }
+  .st-nouvelle { color: var(--nouvelle); border-color: color-mix(in srgb, var(--nouvelle) 45%, transparent); background: color-mix(in srgb, var(--nouvelle) 12%, transparent); }
+  .st-suspendue { color: var(--text-2); }
   .scrim { position: fixed; inset: 0; background: rgba(0,0,0,.55); z-index: 20; }
   .sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 21; max-width: 560px; margin: 0 auto; background: var(--surface); border-top: 1px solid var(--line); border-radius: 18px 18px 0 0; padding: 10px 20px calc(28px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 14px; }
   .sheet h1 { margin: 0; font-size: 24px; font-weight: 700; }

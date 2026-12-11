@@ -24,13 +24,22 @@ export interface Attempt {
   verdict?: 'juste' | 'presque' | 'faux'
   expected?: string
   at: Date
+  /** Depuis la v0.12.7 : temps de réflexion (ms, audio exclu) pour la note de fin d'exercice. */
+  ms?: number
 }
 export interface ErrorEntry { id: string; itemId: string; kind: string; count: number; lastAt: Date; note?: string }
 /**
  * Journal d'XP. Depuis la v0.11, une ligne `reason: 'jour'` par journée terminée fige son total
  * (calculé depuis l'historique, voir engine/xp.ts) : un changement de barème ne retire jamais d'XP gagnée.
  */
-export interface XpEntry { id?: number; at: Date; amount: number; reason: string; itemId?: string; day?: string; rules?: number }
+export interface XpEntry {
+  id?: number; at: Date; amount: number; reason: string; itemId?: string; day?: string; rules?: number
+  /**
+   * Depuis la v0.12.7, le même journal garde aussi les LEI (raison `lei:…`, jamais comptée dans l'XP) :
+   * `key` unique (session, jour d'objectif, étape…), note et score d'une fin d'exercice. Voir db/lei-data.ts.
+   */
+  key?: string; grade?: string; score?: number; kind?: string; n?: number
+}
 export interface Profile {
   id: 'me'
   rank: string
@@ -43,10 +52,18 @@ export interface Profile {
   /** Objectif du jour en XP (v0.11, VALIDÉ par Léo : l'objectif compte l'XP du jour). */
   dailyGoalXp?: number
   accessory?: string
+  /** Vestiaire (v0.12.7) : thème, frise, timbre et titre portés ; absent = Broderie, damier, Bois, sans titre. */
+  look?: { theme?: string; frise?: string; timbre?: string; titre?: string }
+  /** Objet épinglé dans la liste de souhaits de la boutique. */
+  wish?: string
   /** Résultat du dernier test de positionnement (O5). Les champs détaillés arrivent en v0.4. */
   placement?: { level: string; at: Date } & Partial<Omit<PlacementResult, 'level' | 'at'>>
   /** Premier lancement terminé ou passé (O1-O6). Absent = parcours à proposer. */
   onboarding?: { version: number; at: Date }
+  /** Date d'anniversaire « MM-JJ » (fêtes, v0.13). Absente = celle de Léo, 08-07. */
+  birthday?: string
+  /** Cœurs (v0.13) : état brut, la recharge se calcule à la lecture (engine/hearts.ts). Absent = 5 cœurs. */
+  hearts?: import('../engine/hearts').HeartsState
 }
 export interface Achievement { id: string; at: Date }
 /** Objectif « je peux… » (M2). `by` : qui l'a coché ; `off` : décoché par moi (l'app ne le recoche plus). */

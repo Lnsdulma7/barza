@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { chrono } from '../../engine/chrono'
   // G3 · Exercices de leçon (maquettes validées le 2026-12-09) : moteur de session commun (S1),
   // correction (S2) avec renvoi à la règle, sortie (S6) et fin de session (S3).
   import { onMount, tick } from 'svelte'
@@ -14,8 +15,16 @@
   import Combo from '../xp/Combo.svelte'
   import XpFin from '../xp/XpFin.svelte'
   import { go } from '../router.svelte'
-  import { canSpeak, speakRo } from '../speech'
+  import { canSpeak, speakRo, stopSpeech } from '../speech'
+  import { verdictTitle, type Title } from '../../engine/praise'
   import { answerFeedback, feedback } from '../sfx'
+  import { loseHeart } from '../../db/hearts-data'
+  import PlusDeCoeurs from '../coeurs/PlusDeCoeurs.svelte'
+  import PerteCoeur from '../coeurs/PerteCoeur.svelte'
+  import CoeursFin from '../coeurs/CoeursFin.svelte'
+  import CoeursLigne from '../coeurs/CoeursLigne.svelte'
+  import { heartsLive } from '../coeurs/store'
+  import { savePaused, takePaused } from '../coeurs/paused'
 
   /** `rappel` : 3 exercices tirés au hasard, pour la carte de révision de la leçon (« À revoir »). */
   let { lessonId, mode = 'lecon' }: { lessonId: string; mode?: 'lecon' | 'rappel' } = $props()
@@ -34,17 +43,31 @@
   let placed = $state<number[]>([])
   let verdict = $state<Verdict | undefined>(undefined)
   let given = $state('')
+  let title = $state<Title | undefined>(undefined)
+  let gaveUp = $state(false)
   let input = $state<HTMLInputElement | undefined>(undefined)
 
   let since = $state(new Date())
+  // Cœurs (v0.13), comme au quiz.
+  let lostHearts = $state(0)
+  let reste = $state<number | undefined>(undefined)
+  let gate = $state(false)
+  type Saved = { s: GramSession; since: number; lost: number }
 
   async function setup() {
     loading = true
     since = new Date()
+    lostHearts = 0
+    gate = false
     const c = await loadGrammarContext()
     lesson = c.idx.lessonById.get(lessonId)
     const rng = seededRng(Date.now())
-    s = startGramSession(lesson ? (recall ? recallQuestions(lesson, c.idx, rng) : lessonQuestions(lesson, c.idx, rng)) : [])
+    const saved = takePaused<Saved>(location.hash)
+    if (saved) {
+      s = saved.data.s
+      since = new Date(saved.data.since)
+      lostHearts = saved.data.lost
+    } else s = startGramSession(lesson ? (recall ? recallQuestions(lesson, c.idx, rng) : lessonQuestions(lesson, c.idx, rng)) : [])
     graded = false
     skill = undefined
     reset()
@@ -53,6 +76,8 @@
   onMount(setup)
 
   let q = $derived<GramQuestion | undefined>(s.queue[0])
+  // Rythme de la note de fin d'exercice : le chrono part quand une question s'affiche.
+  $effect(() => { if (q) chrono.start() })
   let finished = $derived(!loading && !q)
 
   // Fin de série : la carte de rappel de la leçon est notée une seule fois.
@@ -76,27 +101,52 @@
     return typed.trim().length > 0
   })
 
+  $effect(() => {
+    if (!loading && q && !verdict && $heartsLive && $heartsLive.count <= 0) gate = true
+  })
+
+  function leave(keepPlace: boolean) {
+    if (keepPlace) savePaused<Saved>({
+      route: location.hash, question: Math.min(s.answered + 1, s.total), kind: 'gram', label: recall ? 'rappel' : 'leçon',
+      data: { s: $state.snapshot(s) as GramSession, since: since.getTime(), lost: lostHearts },
+    })
+    gate = false
+    quit()
+  }
+
   function reset() {
+    reste = undefined
     picked = undefined
     tokenPicked = undefined
     typed = ''
     placed = []
     verdict = undefined
     given = ''
+    title = undefined
+    gaveUp = false
   }
 
-  async function validate() {
-    if (!q || !ready || verdict) return
+  async function validate(giveUp = false) {
+    if (!q || (!ready && !giveUp) || verdict) return
     const answer: string | number =
       q.kind === 'error-spot' ? tokenPicked! : q.choices ? picked! : q.kind === 'order' ? placed.map((i) => q!.tokens![i]).join(' ') : typed
-    verdict = gradeGram(q, answer)
-    given = givenText(q, answer)
+    gaveUp = giveUp
+    verdict = giveUp ? 'faux' : gradeGram(q, answer)
+    given = giveUp ? '' : givenText(q, answer)
+    title = q.kind === 'error-spot' && verdict === 'juste' && s.combo + 1 < 5
+      ? { text: 'Bien vu !', tone: 'juste' }
+      : verdictTitle(verdict, verdict === 'juste' ? s.combo + 1 : 0, { gaveUp })
     answerFeedback(verdict)
+    if (verdict === 'faux') {
+      lostHearts += 1
+      reste = await loseHeart()
+    }
     await recordGramAnswer($state.snapshot(q) as GramQuestion, verdict, given)
   }
 
   async function next() {
     if (!q || !verdict) return
+    stopSpeech()
     s = answerGram(s, verdict)
     reset()
     // Pas de focus automatique (v0.12.1) : le clavier s'ouvre seulement quand on touche la case.
@@ -124,7 +174,6 @@
   }
 
   let rate = $derived(s.total ? s.firstTry / s.total : 0)
-  const TITLES: Record<Verdict, string> = { juste: 'Juste !', presque: 'Presque juste', faux: 'Pas tout à fait' }
 </script>
 
 <svelte:window onkeydown={onKey} />
@@ -158,6 +207,7 @@
     </div>
     <div class="frise" aria-hidden="true"></div>
     <XpFin {since} />
+    <CoeursFin lost={lostHearts} />
     {#if s.bestCombo >= 3}
       <div class="card row-card"><span class="muted small12">Meilleur combo</span><span class="bold ocre">×{s.bestCombo}</span></div>
     {/if}
@@ -195,7 +245,10 @@
       </button>
     </div>
     <div class="meta">
-      <span class="muted small12">{recall ? 'Rappel' : 'Leçon'} · {lesson?.title}{isGramRetry(q) ? ' · deuxième essai' : ''}</span>
+      <span class="meta-l">
+        <span class="muted small12">{recall ? 'Rappel' : 'Leçon'} · {lesson?.title}{isGramRetry(q) ? ' · deuxième essai' : ''}</span>
+        {#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={14} />{/if}
+      </span>
       <Combo {since} />
     </div>
 
@@ -258,8 +311,9 @@
     {/if}
 
     {#if verdict}
-      <div class="feedback {verdict}" role="status">
-        <span class="v-title">{q.kind === 'error-spot' && verdict === 'juste' ? 'Bien vu !' : TITLES[verdict]}</span>
+      <div class="feedback {title?.tone ?? verdict}" role="status">
+        <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
+        {#if reste !== undefined}<PerteCoeur {reste} />{/if}
         {#if verdict === 'faux' && given}
           <div class="pair"><span class="muted small12">{q.kind === 'error-spot' ? 'Tu as touché' : 'Ta réponse'}</span><span lang="ro" class="strike">{given}</span></div>
         {/if}
@@ -290,7 +344,12 @@
             {/each}
           </div>
         {/if}
-        <button class="btn block big" disabled={!ready} onclick={validate}>Valider</button>
+        <div class="actions">
+          <button class="btn big block" disabled={!ready} onclick={() => validate()}>Valider</button>
+          {#if isText || q.kind === 'order'}
+            <button class="dunno" onclick={() => validate(true)}>Je ne sais pas</button>
+          {/if}
+        </div>
       </div>
     {/if}
   </section>
@@ -308,7 +367,12 @@
   {/if}
 {/if}
 
+{#if gate && q}
+  <PlusDeCoeurs question={Math.min(s.answered + 1, s.total)} nom={recall ? 'rappel' : 'leçon'} onresume={() => (gate = false)} onquit={leave} />
+{/if}
+
 <style>
+  .meta-l { display: flex; flex-direction: column; gap: 4px; }
   .center { text-align: center; }
   .bold { font-weight: 700; }
   .ocre { color: var(--ocre); }
@@ -369,6 +433,12 @@
   .v-title { font-family: var(--font-title); font-size: 22px; font-weight: 700; color: var(--juste); }
   .feedback.presque .v-title { color: var(--ocre); }
   .feedback.faux .v-title { color: var(--accent); }
+  .feedback.abandon { border-top-color: var(--text-2); }
+  .feedback.abandon .v-title { color: var(--text); }
+  .feedback.excellent { border-top-color: var(--excellent); border-color: color-mix(in srgb, var(--excellent) 55%, var(--line)); }
+  .feedback.excellent .v-title { color: var(--excellent); }
+  .actions { display: flex; flex-direction: column; gap: 2px; }
+  .dunno { align-self: center; background: none; border: 0; min-height: 44px; padding: 0 16px; font-size: 14px; font-weight: 600; color: var(--text-2); cursor: pointer; }
   .feedback p { margin: 0; }
   .explain { background: var(--surface-2); border-radius: 10px; padding: 10px 12px; line-height: 1.45; }
   .explain a { font-weight: 600; color: var(--accent); }

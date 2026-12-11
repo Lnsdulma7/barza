@@ -1,15 +1,28 @@
 // Markdown court des leçons (G2) → HTML sûr : paragraphes, **gras**, *italique*, listes à puces, tableaux.
+// Mots du glossaire : [[datif]] ou [[au datif#datif]] (libellé#clé) → bouton qui ouvre l'explication.
 // Tout le texte est échappé avant la mise en forme : le contenu ne peut pas injecter de HTML.
 
 function escape(s: string): string {
   return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 }
 
-/** Mise en forme d'une ligne : gras puis italique (le gras peut contenir de l'italique et inversement). */
+/** Renvois au glossaire : [[clé]] ou [[libellé#clé]]. */
+export const TERM_RE = /\[\[([^\]#]+?)(?:#([a-z0-9-]+))?\]\]/g
+
+/** Clés de glossaire citées dans un texte. */
+export function termKeys(md: string): string[] {
+  return [...md.matchAll(TERM_RE)].map((m) => m[2] ?? m[1])
+}
+
+/** Mise en forme d'une ligne : glossaire, gras puis italique (le gras peut contenir de l'italique et inversement). */
 export function inline(s: string): string {
   return escape(s)
-    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
-    .replace(/\*(.+?)\*/g, '<em>$1</em>')
+    .replace(TERM_RE, (_m, label: string, key?: string) => `<button type="button" class="term" data-term="${key ?? label}">${label}</button>`)
+    .replace(/\*\*(?!\*)(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/\*(.+?)\*/g, (_m, t: string) => `<em>${t.replace(/(<[^>]*>)|(?<=\p{L}(?:<[^>]*>)*)-(?=(?:<[^>]*>)*\p{L})/gu, (_t, tag?: string) => tag ?? '\u2011')}</em>`)
+    // Typographie française : pas de retour à la ligne avant ? ! : ; » ni après «.
+    .replace(/ ([?!:;»])/g, '\u00a0$1')
+    .replace(/« /g, '«\u00a0')
 }
 
 function cells(line: string): string[] {

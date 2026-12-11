@@ -3,8 +3,12 @@
 import { EMBEDDED_PACKS } from '../content/embedded'
 import { syncEmbeddedPacks } from './reviews'
 import { freezePastDays } from './xp-data'
+import { markFetesStart, syncFetePacks } from './fetes-data'
 
-export const packsReady: Promise<void> = syncEmbeddedPacks(EMBEDDED_PACKS)
+// Packs des fêtes (v0.13) d'abord : ceux dont j'ai des cartes doivent être installés avant la création des cartes.
+export const packsReady: Promise<void> = syncFetePacks()
+  .then(() => syncEmbeddedPacks(EMBEDDED_PACKS))
+  .then(() => markFetesStart())
   .then(() => undefined)
   .catch((err) => console.error('Installation des packs impossible', err))
 

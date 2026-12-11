@@ -8,6 +8,11 @@ export type { SfxEvent }
 
 /** Timbre retenu pour toute l'app. */
 export const TIMBRE: Timbre = 'bois'
+// Timbre porté (vestiaire, v0.12.5) : Bois par défaut, Țambal ou Clochette achetés en boutique.
+let current: Timbre = TIMBRE
+export function setTimbre(t: string | undefined) {
+  current = t === 'tambal' || t === 'cloche' ? t : TIMBRE
+}
 const VOLUME = 0.55
 
 let ctx: AudioContext | undefined
@@ -116,8 +121,25 @@ function cloche(c: AudioContext, out: AudioNode, f: number, t: number, v: number
 
 const VOICES = { bois, tambal, cloche }
 
+/**
+ * Tente de démarrer l'audio et dit s'il tourne. Sans geste de l'utilisateur, Chrome ne l'autorise que pour
+ * une app installée sur l'écran d'accueil : ailleurs, on attend au plus `ms` puis on renonce.
+ */
+export async function unlockAudio(ms = 300): Promise<boolean> {
+  const c = audio()
+  if (!c) return false
+  if (c.state !== 'running') {
+    try {
+      await Promise.race([c.resume(), new Promise((r) => setTimeout(r, ms))])
+    } catch {
+      // Refusé : on reste silencieux.
+    }
+  }
+  return c.state === 'running'
+}
+
 /** Joue le motif d'un événement, sans lire les réglages (page d'essai, tests). */
-export function playMotif(ev: SfxEvent, timbre: Timbre = TIMBRE): boolean {
+export function playMotif(ev: SfxEvent, timbre: Timbre = current): boolean {
   const c = audio()
   if (!c || !master) return false
   const t = c.currentTime + 0.02
