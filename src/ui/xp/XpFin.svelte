@@ -6,7 +6,7 @@
   import NoteFin from '../lei/NoteFin.svelte'
   import { CATEGORY_LABEL, xpLive } from './store'
 
-  let { since }: { since: Date } = $props()
+  let { since, cap }: { since: Date; cap?: import('../../engine/lei').Grade } = $props()
   const xp = xpLive()
   let showBareme = $state(false)
   let sum = $derived($xp ? summarizeSession($xp.todayAwards, since) : undefined)
@@ -14,7 +14,7 @@
   let pct = $derived($xp ? Math.min(1, $xp.today / $xp.goal) : 0)
 </script>
 
-<NoteFin {since} />
+<NoteFin {since} {cap} />
 
 {#if $xp && sum}
   <div class="card xp">

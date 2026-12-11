@@ -39,6 +39,8 @@
   import Recompense from './ui/voyage/Recompense.svelte'
   import Sac from './ui/coeurs/Sac.svelte'
   import JeuDuJour from './ui/minijeu/JeuDuJour.svelte'
+  import BossGramIntro from './ui/boss/BossIntro.svelte'
+  import Coffre from './ui/objets/Coffre.svelte'
   import { journeyLive } from './ui/voyage/store'
   import Fete from './ui/fetes/Fete.svelte'
   import Calendrier from './ui/fetes/Calendrier.svelte'
@@ -55,8 +57,9 @@
     onboarding.open ||
       (route.tab === 'reviser' && (route.sub === 'session' || route.sub === 'quiz')) ||
       (route.tab === 'accueil' && /^(jeu|jour)(\/|$)/.test(route.sub)) ||
+      (route.tab === 'profil' && route.sub.startsWith('coffre/')) ||
       (route.tab === 'apprendre' &&
-        (route.sub.startsWith('grammaire/exercices/') || route.sub.startsWith('grammaire/rappel/') || /^conjugaisons\/(session|boss)/.test(route.sub))),
+        (route.sub.startsWith('grammaire/exercices/') || route.sub.startsWith('grammaire/rappel/') || /^grammaire\/boss\/[^/]+\/combat/.test(route.sub) || /^conjugaisons\/(session|boss)/.test(route.sub))),
   )
 
   $effect(() => {
@@ -135,6 +138,10 @@
       {#key route.sub}<GramSession lessonId={decodeURIComponent(route.sub.slice(20))} />{/key}
     {:else if route.sub.startsWith('grammaire/rappel/')}
       {#key route.sub}<GramSession mode="rappel" lessonId={decodeURIComponent(route.sub.slice(17))} />{/key}
+    {:else if /^grammaire\/boss\/[^/]+\/combat$/.test(route.sub)}
+      {#key route.sub}<GramSession mode="boss" bossId={route.sub.split('/')[2]} />{/key}
+    {:else if route.sub.startsWith('grammaire/boss/')}
+      {#key route.sub}<BossGramIntro bossId={route.sub.slice(15)} />{/key}
     {:else if route.sub === 'grammaire/memo'}
       <Memo />
     {:else if route.sub === 'conjugaisons/verbes'}
@@ -165,6 +172,8 @@
     <Erreurs />
   {:else if route.sub === 'coeurs'}
     <Sac />
+  {:else if route.sub.startsWith('coffre/')}
+    {#key route.sub}<Coffre chestKey={decodeURIComponent(route.sub.slice(7))} />{/key}
   {:else if route.sub === 'fetes'}
     <Calendrier />
   {:else if route.sub.startsWith('fete/')}

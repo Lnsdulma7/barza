@@ -202,7 +202,7 @@ export function startGramSession(questions: GramQuestion[]): GramSession {
  * Passe à la suite. Une question ratée revient une fois, en fin de file (deuxième essai, non compté dans le score).
  * « presque » compte comme réussi mais casse le combo (décision du 2026-12-09).
  */
-export function answerGram(s: GramSession, verdict: Verdict): GramSession {
+export function answerGram(s: GramSession, verdict: Verdict, retries = true): GramSession {
   const [q, ...rest] = s.queue
   if (!q) return s
   const retry = q.key.endsWith('#retry')
@@ -214,7 +214,7 @@ export function answerGram(s: GramSession, verdict: Verdict): GramSession {
   }
   next.combo = verdict === 'juste' ? s.combo + 1 : 0
   next.bestCombo = Math.max(s.bestCombo, next.combo)
-  if (!ok && !retry) next.queue = [...rest, { ...q, key: `${q.exerciseId}#retry` }]
+  if (!ok && !retry && retries) next.queue = [...rest, { ...q, key: `${q.exerciseId}#retry` }]
   return next
 }
 

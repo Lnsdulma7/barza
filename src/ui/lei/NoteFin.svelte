@@ -10,13 +10,13 @@
   import Leu from './Leu.svelte'
   import TasDePieces from './TasDePieces.svelte'
 
-  let { since }: { since: Date } = $props()
+  let { since, cap }: { since: Date; cap?: Grade } = $props()
   let res = $state<SessionLei | undefined>()
   let showBareme = $state(false)
   const settings = liveQuery(() => db.settings.get('me'))
   let reduce = $derived({ ...DEFAULT_SETTINGS, ...($settings ?? {}) }.reduceMotion)
   onMount(async () => {
-    res = await settleSession(since)
+    res = await settleSession(since, undefined, undefined, cap)
   })
 
   const COL: Record<Grade, string> = { D: '#8c7e72', C: '#b07a4a', B: '#d9c29a', A: 'var(--ocre)', S: 'var(--accent)', 'S+': 'var(--accent)' }

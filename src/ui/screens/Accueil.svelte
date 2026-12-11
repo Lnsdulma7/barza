@@ -19,6 +19,10 @@
   import Chemin from '../jour/Chemin.svelte'
   import { cheminLive } from '../jour/store'
   import { JOUR_DUE_MAX, JOUR_NEW } from '../../engine/jour'
+  import { onMount } from 'svelte'
+  import { inventoryLive } from '../objets/session.svelte'
+  import { drink, syncChests } from '../../db/objets-data'
+  import { count, PLUME_GAIN } from '../../engine/objets'
 
   const ctx = liveQuery(() => loadReviewContext())
   const xp = xpLive()
@@ -45,6 +49,14 @@
   let pause = $derived(!!h && h.count <= 0 && h.tries <= 0)
   const paused = readPaused()
   const pausedFem = paused?.label === 'leçon'
+  // v0.14 : coffres à ouvrir (boss, étapes, 7 jours de série) et plume de résurrection pendant la pause.
+  let inv = $derived($inventoryLive)
+  let chest = $derived(inv.coffres[0])
+  let plumes = $derived(count(inv, 'plume'))
+  onMount(() => { void syncChests() })
+  async function plume() {
+    if ((await drink('plume')) !== undefined) feedback('objectif')
+  }
 
   // Bandeau « gel utilisé » / « nouvelle série » : une fois par jour, refermable.
   const noticeKey = `barza.bandeau.${dayKey(new Date())}`
@@ -125,6 +137,14 @@
 
   {#if fete}<FeteCard occ={fete} />{:else}<StageStrip />{/if}
 
+  {#if chest}
+    <a class="card chest" href={`#/profil/coffre/${encodeURIComponent(chest.key)}`}>
+      <img src={objetIcon('coffre')} alt="" width="36" height="36" />
+      <span class="m-txt"><span class="m-t">{inv.coffres.length > 1 ? `${inv.coffres.length} coffres à ouvrir` : `${chest.label} à ouvrir`}</span><span class="muted s13">{chest.origin}</span></span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+    </a>
+  {/if}
+
   {#if pause && h}
     <div class="card pause">
       <div class="p-top">
@@ -137,6 +157,7 @@
       </div>
       <span class="muted s14">Les 2 essais de récupération sont utilisés pour aujourd’hui.{paused ? ` ${pausedFem ? 'Ta' : 'Ton'} ${paused.label} reste ${pausedFem ? 'gardée' : 'gardé'} à la question ${paused.question}.` : ''}</span>
       <CoeursLigne count={0} size={16} />
+      {#if plumes > 0}<button class="btn block plume" onclick={plume}><img src={objetIcon('plume')} alt="" width="22" height="22" />Utiliser une plume · +{PLUME_GAIN} cœurs</button>{/if}
     </div>
     <div class="card open">
       <span class="label">Toujours ouvert</span>
@@ -239,6 +260,9 @@
   .px { image-rendering: pixelated; }
   .grow { flex: 1; }
   .hearts { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; min-height: 32px; }
+  .chest { display: flex; align-items: center; gap: 12px; padding: 12px 14px; color: var(--text); text-decoration: none; border: 1px solid var(--ocre); }
+  .chest img, .plume img { image-rendering: pixelated; }
+  .plume { display: flex; align-items: center; justify-content: center; gap: 8px; }
   .pause { display: flex; flex-direction: column; gap: 10px; padding: 14px; }
   .p-top { display: flex; gap: 14px; align-items: center; }
   .p-txt { display: flex; flex-direction: column; gap: 4px; }

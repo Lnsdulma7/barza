@@ -66,6 +66,8 @@ export interface Profile {
   hearts?: import('../engine/hearts').HeartsState
   /** Chemin du jour (session du jour → 2 leçons → quiz), remis à zéro chaque jour. */
   chemin?: import('../engine/jour').CheminState
+  /** Objets bonus et coffres pas encore ouverts (v0.14). Absent = sac vide. */
+  objets?: import('../engine/objets').Inventory
 }
 export interface Achievement { id: string; at: Date }
 /** Objectif « je peux… » (M2). `by` : qui l'a coché ; `off` : décoché par moi (l'app ne le recoche plus). */
