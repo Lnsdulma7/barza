@@ -6,7 +6,7 @@
   import { addStoryWords, finishStory, loadStoriesProgress, recordStoryAnswer, saveStoryPos, storyById, touchWord, wordStates, type WordState } from '../../db/histoires-data'
   import { collectEvents } from '../../db/xp-data'
   import { ALLIES } from '../../db/journey-data'
-  import { addableRefs, frNb, plain, prepareQuestions, sectionTitles, segments, wordCount, type Story, type StoryBlock } from '../../engine/histoires'
+  import { addableRefs, frNb, plain, prepareQuestions, sectionTitles, segments, shadowLines, wordCount, type Story, type StoryBlock } from '../../engine/histoires'
   import { startOfDay } from '../../engine/queue'
   import { scoreDay, dayKey } from '../../engine/xp'
   import { seededRng } from '../../engine/quiz'
@@ -377,6 +377,11 @@
       <div class="gain"><span class="g-n xp">+{xp} XP</span><span class="muted s12">{xp ? 'sur les bonnes réponses' : 'pas d’XP cette fois'}</span></div>
       <div class="gain"><span class="g-n"><Leu size={22} /> +{lei} lei</span><span class="muted s12">{lei ? '1re lecture' : 'déjà lue'}</span></div>
     </div>
+    <a class="rep" href={`#/lire/repeter/${encodeURIComponent(story.id)}`}>
+      <span class="rmic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg></span>
+      <span class="col"><span class="r-t">Répéter à voix haute</span><span class="muted s13">{shadowLines(story).length} phrases : écoute, répète, compare ta voix. Sans note.</span></span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+    </a>
     <div class="words">
       <span class="label">Les mots que tu as touchés ({touched.length})</span>
       {#if !touched.length}
@@ -494,4 +499,7 @@
   .box { width: 28px; height: 28px; flex: none; border-radius: 7px; border: 2px solid var(--line); background: none; color: var(--bg); font-weight: 800; cursor: pointer; }
   .box[aria-checked='true'] { background: var(--ocre); border-color: var(--ocre); }
   .link { background: none; border: 0; color: var(--text-2); font-size: 14px; padding: 10px; text-decoration: underline; cursor: pointer; }
+  .rep { display: flex; align-items: center; gap: 12px; background: var(--surface-2); border: 1px solid var(--ocre); border-radius: 16px; padding: 14px; color: var(--text); text-decoration: none; }
+  .rmic { width: 48px; height: 48px; flex: none; border-radius: 99px; background: var(--accent-btn); display: grid; place-items: center; }
+  .r-t { font-family: var(--font-title); font-size: 18px; font-weight: 700; }
 </style>

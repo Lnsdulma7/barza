@@ -43,7 +43,11 @@ export interface StoryProgress {
   /** Meilleur score aux questions (0-4) et date de la première fin. */
   best?: number
   doneAt?: Date
+  /** Mode « Répéter » (shadowing, v0.16.2) : reprise, phrases dites, date de la première fin. */
+  shadow?: ShadowProgress
 }
+
+export interface ShadowProgress { pos: number; said: string[]; doneAt?: Date }
 
 export const STORY_QUESTIONS = 4
 /** XP par bonne réponse (base, comme une question de grammaire ; pondérée par niveau et répétition). */
@@ -87,7 +91,7 @@ export function plain(ro: string): string {
 /** Phrases d'un bloc, pour l'écoute phrase par phrase. */
 export function sentences(ro: string): string[] {
   const t = plain(ro)
-  return (t.match(/[^.!?…]+(?:[.!?…]+[”»"]?|$)/gu) ?? [t]).map((s) => s.trim()).filter(Boolean)
+  return (t.match(/[^.!?…]+(?:[.!?…]+[”»"]?[.!?…]*|$)/gu) ?? [t]).map((s) => s.trim()).filter(Boolean)
 }
 
 export function wordCount(story: Story): number {
@@ -175,4 +179,58 @@ export function checkStories(file: StoriesFile, items: Set<string>): string[] {
     if (/[şţŞŢ]/u.test(JSON.stringify(s))) errs.push(`${s.id} : cédille (ş ţ) au lieu de la virgule`)
   }
   return errs
+}
+
+// ————— Shadowing, mode « Répéter » (v0.16.2, lot 19 : L7-L11) —————
+// Choix de Léo (2026-12-11) : mode dédié après la lecture, dernier essai gardé par phrase, hors sauvegarde,
+// pas d'XP ni de lei (rien n'est noté), juste un repère « répétée ».
+
+/** Une phrase à répéter : son bloc, son texte (sans crochets) et qui la dit. */
+export interface ShadowLine { ref: string; block: number; ro: string; fr?: string; who?: StoryBlock['who']; name?: string }
+
+/** Identifiant stable d'une phrase (clé de l'enregistrement) : histoire, bloc, rang de la phrase. */
+export const shadowRef = (storyId: string, block: number, i: number) => `${storyId}#b${block}.${i + 1}`
+
+/** Toutes les phrases de l'histoire, dans l'ordre. Le français n'est donné que si le bloc tient en une phrase. */
+export function shadowLines(story: Story): ShadowLine[] {
+  return story.blocks.flatMap((b, block) => {
+    const ss = sentences(b.ro)
+    return ss.map((ro, i) => ({ ref: shadowRef(story.id, block, i), block, ro, fr: ss.length === 1 ? b.fr : undefined, who: b.who, name: b.name }))
+  })
+}
+
+/** Durée maximale d'un essai (arrêt automatique). */
+export const SHADOW_MAX_MS = 15000
+
+/** Réduit une suite de niveaux (0-1) à `n` barres : maximum par tranche, normalisé sur le plus fort. */
+export function peaks(levels: number[], n: number): number[] {
+  if (!levels.length) return Array(n).fill(0)
+  const out: number[] = []
+  for (let i = 0; i < n; i++) {
+    const a = Math.floor((i * levels.length) / n)
+    const b = Math.max(a + 1, Math.floor(((i + 1) * levels.length) / n))
+    out.push(Math.max(...levels.slice(a, b)))
+  }
+  const top = Math.max(...out)
+  return top > 0 ? out.map((v) => Math.round((v / top) * 100) / 100) : out
+}
+
+/**
+ * Silhouette décorative du modèle (la synthèse vocale ne donne pas son signal) : une bosse par syllabe
+ * approximative (groupe de voyelles), un creux entre les mots, un silence aux virgules.
+ */
+export function modelBars(ro: string, n: number): number[] {
+  const units: number[] = []
+  for (const w of ro.split(/\s+/).filter(Boolean)) {
+    const syl = Math.max(1, (w.toLowerCase().match(/[aeiouăâîy]+/gu) ?? []).length)
+    for (let k = 0; k < syl; k++) units.push(k === 0 ? 0.95 : 0.7)
+    units.push(/[,;:]$/.test(w) ? 0.05 : 0.3)
+  }
+  return peaks(units, n)
+}
+
+/** Bilan du mode Répéter : phrases dites sur le total. */
+export function shadowCount(lines: ShadowLine[], said: string[]): { said: number; total: number } {
+  const set = new Set(said)
+  return { said: lines.filter((l) => set.has(l.ref)).length, total: lines.length }
 }
