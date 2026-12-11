@@ -1,6 +1,6 @@
 <script lang="ts">
   // C1 · Coffre fermé (scintille, son doux en boucle) et C2 · coffre ouvert (lot 15, VALIDÉ le 2026-12-11).
-  // Sons : 'coffre-boucle' tant qu'il est fermé, 'coffre' à l'ouverture (motifs provisoires, page d'écoute à venir).
+  // Sons choisis par Léo le 2026-12-11 : 'coffre-boucle' « Miroitement » tant qu'il est fermé, 'coffre' « Trésor » à l'ouverture, avec vibration.
   import { onDestroy } from 'svelte'
   import { openChest } from '../../db/objets-data'
   import { BY_ID } from '../../engine/boutique'
