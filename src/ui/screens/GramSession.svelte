@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { bumpChemin } from '../../db/jour-data'
   import { chrono } from '../../engine/chrono'
   // G3 · Exercices de leçon (maquettes validées le 2026-12-09) : moteur de session commun (S1),
   // correction (S2) avec renvoi à la règle, sortie (S6) et fin de session (S3).
@@ -87,6 +88,7 @@
     if (finished && s.total > 0 && !graded) {
       graded = true
       feedback('fin')
+      bumpChemin('apprendre')
       recordLessonResult(lessonId, s.firstTry / s.total).then((sk) => (skill = sk))
     }
   })

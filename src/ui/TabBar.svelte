@@ -1,5 +1,11 @@
 <script lang="ts">
   import { TABS, route, type TabId } from './router.svelte'
+  import { cheminLive } from './jour/store'
+
+  // Chemin du jour (maquettes G2-G3) : l'onglet de l'étape suivante s'allume, sobrement
+  // (halo ocre et point, 3 pulsations puis fixe ; fixe d'emblée si « Réduire les animations »).
+  const chemin = cheminLive()
+  let lit = $derived<TabId | null>($chemin?.step === 'apprendre' ? 'apprendre' : $chemin?.step === 'quiz' ? 'reviser' : null)
 
   // Pictogrammes simples, trait 2 px.
   const ICONS: Record<TabId, string> = {
@@ -13,8 +19,10 @@
 
 <nav aria-label="Navigation principale">
   {#each TABS as tab (tab.id)}
-    <a href="#/{tab.id}" aria-current={route.tab === tab.id ? 'page' : undefined}>
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d={ICONS[tab.id]} /></svg>
+    {@const glow = lit === tab.id && route.tab !== tab.id}
+    <a href="#/{tab.id}" aria-current={route.tab === tab.id ? 'page' : undefined} class:glow
+      aria-label={glow ? `${tab.label} : étape suivante de ton chemin du jour` : undefined}>
+      <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d={ICONS[tab.id]} /></svg>{#if glow}<span class="pt" aria-hidden="true"></span>{/if}</span>
       <span>{tab.label}</span>
     </a>
   {/each}
@@ -33,5 +41,12 @@
     color: var(--text-2); text-decoration: none; font-size: 11.5px; font-weight: 600;
   }
   a[aria-current='page'] { color: var(--accent); }
+  .ico { position: relative; display: grid; place-items: center; width: 44px; height: 30px; border-radius: 999px; }
+  .glow { color: var(--ocre); }
+  .glow .ico { background: color-mix(in srgb, var(--ocre) 14%, transparent); animation: halo 1.6s ease-in-out 3; }
+  .pt { position: absolute; top: -2px; right: 6px; width: 8px; height: 8px; border-radius: 999px; background: var(--ocre); border: 2px solid var(--surface); }
+  @keyframes halo { 0%, 100% { box-shadow: 0 0 0 0 transparent; } 50% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--ocre) 25%, transparent); } }
+  :global(.reduce-motion) .glow .ico { animation: none; }
+  @media (prefers-reduced-motion: reduce) { .glow .ico { animation: none; } }
   svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 </style>

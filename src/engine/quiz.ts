@@ -251,7 +251,7 @@ export function buildQuestion(item: CardItem, kind: QuizKind, pool: CardItem[], 
         prompt: item.fr,
         promptLang: 'fr',
         answer: item.ro,
-        accepted: [item.ro, ...(item.type === 'vocab' ? (item.alt ?? []).map((a) => a.ro) : [])].flatMap(acceptedForms),
+        accepted: [item.ro, ...(item.alt ?? []).map((a) => a.ro)].flatMap(acceptedForms),
         speak: item.ro,
       }
     case 'trous': {

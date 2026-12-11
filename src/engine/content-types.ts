@@ -36,6 +36,8 @@ export interface PhraseItem extends ItemBase {
   ro: string
   register?: 'familier' | 'courant' | 'soutenu'
   literal?: string
+  /** Variantes acceptées et affichées (ex. « Ieșiți la următoarea? »). */
+  alt?: { ro: string; note?: string }[]
   examples: Example[]
 }
 

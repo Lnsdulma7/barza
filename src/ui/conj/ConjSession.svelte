@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { bumpChemin } from '../../db/jour-data'
   import { chrono } from '../../engine/chrono'
   // C4 · Exercices de conjugaison (tableau, sprint, roulette, choix du temps) et B1 · boss des irréguliers.
   // Maquettes validées le 2026-12-09. Plein écran : la barre d'onglets disparaît.
@@ -41,6 +42,7 @@
     else if (!cheered && (mode === 'boss' ? boss.won : mode === 'sprint' || total > 0)) {
       cheered = true
       feedback('fin')
+      bumpChemin('apprendre')
     }
   })
   let rng = seededRng(Date.now())

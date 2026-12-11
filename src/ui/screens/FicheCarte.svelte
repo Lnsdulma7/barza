@@ -102,7 +102,7 @@
       <span class="meta">Mot à mot : « {item.literal} »</span>
     {/if}
 
-    {#if item.type === 'vocab' && item.alt?.length}
+    {#if item.alt?.length}
       <div class="card altbox">
         <span class="bold small13">On dit aussi</span>
         {#each item.alt as a}

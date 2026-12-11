@@ -35,6 +35,7 @@
   import ObjetFiche from './ui/boutique/ObjetFiche.svelte'
   import Vestiaire from './ui/boutique/Vestiaire.svelte'
   import Allie from './ui/voyage/Allie.svelte'
+  import SessionJour from './ui/jour/SessionJour.svelte'
   import Recompense from './ui/voyage/Recompense.svelte'
   import Sac from './ui/coeurs/Sac.svelte'
   import JeuDuJour from './ui/minijeu/JeuDuJour.svelte'
@@ -53,7 +54,7 @@
   let inSession = $derived(
     onboarding.open ||
       (route.tab === 'reviser' && (route.sub === 'session' || route.sub === 'quiz')) ||
-      (route.tab === 'accueil' && /^jeu(\/|$)/.test(route.sub)) ||
+      (route.tab === 'accueil' && /^(jeu|jour)(\/|$)/.test(route.sub)) ||
       (route.tab === 'apprendre' &&
         (route.sub.startsWith('grammaire/exercices/') || route.sub.startsWith('grammaire/rappel/') || /^conjugaisons\/(session|boss)/.test(route.sub))),
   )
@@ -98,6 +99,8 @@
       <Voyage />
     {:else if route.sub === 'jeu' || route.sub.startsWith('jeu/')}
       {#key route.sub}<JeuDuJour force={route.sub.slice(4)} />{/key}
+    {:else if route.sub === 'jour' || route.sub.startsWith('jour/')}
+      {#key route.sub}<SessionJour encore={route.sub.startsWith('jour/encore')} />{/key}
     {:else if route.sub === 'calendrier'}
       <Serie back="#/accueil" />
     {:else if route.sub.startsWith('fete/')}
