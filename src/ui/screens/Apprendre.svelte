@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { endFlow } from '../jour/apprendre'
   // L0 · Apprendre (maquette validée le 2026-12-09) : sélecteur Grammaire / Conjugaisons commun aux deux fils,
   // puis, côté Grammaire, la leçon conseillée et les thèmes avec leur avancement.
   import { liveQuery } from 'dexie'
@@ -35,6 +36,8 @@
   function pick(s: 'grammaire' | 'conjugaisons') {
     go('apprendre', s === 'grammaire' ? '' : 'conjugaisons')
   }
+  // Arrivée normale dans Apprendre : on sort du fil « Aujourd'hui ».
+  endFlow()
 </script>
 
 <section>

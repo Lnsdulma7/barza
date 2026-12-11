@@ -21,7 +21,7 @@
   {#each TABS as tab (tab.id)}
     {@const glow = lit === tab.id && route.tab !== tab.id}
     <a href="#/{tab.id}" aria-current={route.tab === tab.id ? 'page' : undefined} class:glow
-      aria-label={glow ? `${tab.label} : étape suivante de ton chemin du jour` : undefined}>
+      aria-label={glow ? `${tab.label} : étape suivante d’aujourd’hui` : undefined}>
       <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d={ICONS[tab.id]} /></svg>{#if glow}<span class="pt" aria-hidden="true"></span>{/if}</span>
       <span>{tab.label}</span>
     </a>

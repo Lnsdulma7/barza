@@ -17,6 +17,7 @@
   import Scene from './Scene.svelte'
   import Exercices from './Exercices.svelte'
   import Stepper from './Stepper.svelte'
+  import { startApprendre } from './apprendre'
 
   let { encore = false }: { encore?: boolean } = $props()
 
@@ -129,7 +130,7 @@
     {/if}
 
     <div class="spacer"></div>
-    <button class="btn block big-btn" onclick={() => go('apprendre')}>Continuer : une leçon</button>
+    <button class="btn block big-btn" onclick={startApprendre}>Continuer : grammaire</button>
     {#if moreWords}
       <button class="btn secondary block" onclick={() => go('accueil', `jour/encore/${Date.now()}`)}>Encore 5 mots</button>
     {/if}

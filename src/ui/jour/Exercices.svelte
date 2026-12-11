@@ -10,6 +10,7 @@
   import { allySprite, speakAlly } from '../voyage/assets'
   import { canSpeak, speakRo, stopSpeech } from '../speech'
   import { answerFeedback } from '../sfx'
+  import { verdictTitle, type Title } from '../../engine/praise'
   import Stepper from './Stepper.svelte'
 
   let { exercises, items, onend, onquit }: {
@@ -26,6 +27,13 @@
   let verdict = $state<'juste' | 'faux' | undefined>(undefined)
   const missed = new Set<string>()
   let right = 0
+  // Corrections variées (praise.ts, comme les quiz) : « Excellent » en violet à partir de 5 d'affilée.
+  let combo = 0
+  let title = $state<Title | undefined>(undefined)
+  function setTitle(v: 'juste' | 'faux') {
+    combo = v === 'juste' ? combo + 1 : 0
+    title = verdictTitle(v, combo)
+  }
   // Paires : gauche choisie, paires trouvées (indices), erreur affichée brièvement.
   let left = $state<number | undefined>(undefined)
   let found = $state<number[]>([])
@@ -74,6 +82,7 @@
     const answer = ex.kind === 'ordre' ? placed.map((k) => ex.tiles[k]).join(' ') : ex.choices[picked!]
     const ok = ex.kind === 'ordre' ? normalize(answer) === normalize(ex.words.join(' ')) : picked === ex.answerIndex
     verdict = ok ? 'juste' : 'faux'
+    setTitle(verdict)
     answerFeedback(verdict)
     if (ok) right++
     else missed.add(ex.itemId)
@@ -92,6 +101,7 @@
       await recordJourAnswer({ itemId: pair.itemId, exercise: 'qcm-ro-fr', correct: true, answer: pair.fr, expected: pair.fr })
       if (found.length === ex.pairs.length) {
         verdict = pairMiss ? 'faux' : 'juste'
+        setTitle(verdict)
         if (!pairMiss) right++
         answerFeedback(verdict)
         chrono.take()
@@ -200,8 +210,8 @@
     {/if}
 
     {#if verdict}
-      <div class="feedback" class:faux={verdict === 'faux'} role="status">
-        <span class="v-title">{verdict === 'juste' ? 'Juste !' : ex.kind === 'paires' ? 'Toutes trouvées' : 'Pas tout à fait'}</span>
+      <div class="feedback {title?.tone ?? verdict}" role="status">
+        <span class="v-title" lang={title?.lang}>{verdict === 'faux' && ex.kind === 'paires' ? 'Toutes trouvées' : (title?.text ?? '')}</span>
         {#if verdict === 'faux' && ex.kind !== 'paires'}
           <span class="small13">Réponse : <b lang="ro">{expected(ex)}</b></span>
         {/if}
@@ -254,5 +264,7 @@
   .feedback.faux { border-top-color: var(--accent); }
   .v-title { font-size: 17px; font-weight: 700; color: var(--juste); }
   .feedback.faux .v-title { color: var(--accent); }
+  .feedback.excellent { border-top-color: var(--excellent); border-color: color-mix(in srgb, var(--excellent) 55%, var(--line)); }
+  .feedback.excellent .v-title { color: var(--excellent); }
   .big-btn { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; box-shadow: 0 4px 0 rgba(0,0,0,.35); }
 </style>

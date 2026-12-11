@@ -1,5 +1,6 @@
 <script lang="ts">
   import { bumpChemin } from '../../db/jour-data'
+  import { endFlow, inFlow } from '../jour/apprendre'
   import { chrono } from '../../engine/chrono'
   // C4 · Exercices de conjugaison (tableau, sprint, roulette, choix du temps) et B1 · boss des irréguliers.
   // Maquettes validées le 2026-12-09. Plein écran : la barre d'onglets disparaît.
@@ -387,7 +388,9 @@
     stopSpeech()
     clearInterval(timer)
     conjSession.current = null
-    go('apprendre', 'conjugaisons')
+    // Lancée depuis « Aujourd'hui » : retour à l'accueil.
+    if (inFlow()) { endFlow(); go('accueil') }
+    else go('apprendre', 'conjugaisons')
   }
 
   let progressNow = $derived(mode === 'boss' ? boss.index : index)

@@ -20,7 +20,9 @@
   import { readPaused } from '../coeurs/paused'
   import CarteJeu from '../minijeu/CarteJeu.svelte'
   import FilDuJour from '../jour/FilDuJour.svelte'
+  import EncoreMots from '../jour/EncoreMots.svelte'
   import { cheminLive } from '../jour/store'
+  import { startApprendre } from '../jour/apprendre'
   import { JOUR_DUE_MAX, JOUR_NEW } from '../../engine/jour'
   import { onMount } from 'svelte'
   import { inventoryLive } from '../objets/session.svelte'
@@ -204,10 +206,10 @@
 
     {#if $chemin}
       <FilDuJour state={$chemin.state} {step} sub={jourSub} jour={jourCta}
-        apprendre={() => go('apprendre')} quiz={() => go('reviser', 'quiz')}
+        apprendre={startApprendre} quiz={() => go('reviser', 'quiz')}
         fini={{ t: 'Continuer quand même', s: 'Encore 5 mots · leçons · quiz', go: encore }} />
       {#if step === 'apprendre' || step === 'quiz'}
-        <button class="encore" onclick={encore}>+ Encore 5 mots <span class="muted">· nouvelle scène avec tes alliés</span></button>
+        <EncoreMots day={$chemin.state.day} jour={$chemin.state.jour} onclick={encore} />
       {/if}
     {/if}
 
@@ -268,7 +270,6 @@
   .b-ro { font-size: 16px; font-weight: 700; }
   .xp { padding-left: 4px; }
   .xp-n { color: var(--text); font-family: var(--font-title); font-size: 17px; }
-  .encore { align-self: flex-start; text-align: left; margin: -4px 0 0 40px; min-height: 40px; background: none; border: 0; padding: 0; color: var(--text); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
   .today { display: flex; flex-direction: column; gap: 4px; text-align: left; background: var(--accent-btn); color: #fff; border: 0; border-radius: var(--radius); padding: 18px 20px; box-shadow: 0 4px 0 rgba(0,0,0,.35); cursor: pointer; }
   .t-t { font-family: var(--font-title); font-size: 22px; font-weight: 700; }
   .t-s { font-size: 14px; font-weight: 600; opacity: .85; }

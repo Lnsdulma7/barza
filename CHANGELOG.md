@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.16.1 — 2026-12-11
+
+Peaufinage de l'accueil et de la session du jour (retours de Léo).
+
+- Session du jour : les corrections des exercices sont variées (Bravo !, Exact !, Bine!, Pas encore, On y reviendra…) comme dans les quiz, et « Excellent ! » s'affiche en violet après 5 réussites d'affilée. Elles étaient restées figées sur « Juste ! » / « Pas tout à fait » dans ces exercices.
+- « Chemin du jour » devient « Aujourd'hui ». Une étape faite n'a plus « · fait » à côté : le texte barré suffit.
+- « Apprendre » dans Aujourd'hui lance directement les exercices de la leçon conseillée (ou son rappel), puis enchaîne sur 3 tableaux de conjugaison (À revoir s'il y en a, sinon verbes fréquents), puis revient à l'accueil. Même chose depuis le bilan de la session du jour.
+- « + Encore 5 mots » devient un encadré discret en pointillés ocre, avec un « + » et un chevron. La première fois qu'on revient à l'accueil après une session, il apparaît en glissant avec un halo et l'étiquette « Nouveau » (désactivé si les animations sont réduites).
 ## 0.16.0 — 2026-12-11
 
 Phase 5, premier lot : l'onglet Lire & parler s'ouvre avec les histoires graduées, d'après les maquettes du lot 18 (L1 à L6) et les choix de Léo (récit + dialogues, 4 questions + mots, shadowing en v0.16.1, 8 histoires B1).
