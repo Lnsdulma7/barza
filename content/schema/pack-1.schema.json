@@ -120,6 +120,46 @@
         "instruction": { "$ref": "#/definitions/text" },
         "options": { "type": "array", "minItems": 2, "items": { "$ref": "#/definitions/text" } },
         "teaser": { "$ref": "#/definitions/text" },
+        "idea": { "$ref": "#/definitions/text" },
+        "before": { "type": "array", "items": { "$ref": "#/definitions/id" } },
+        "scene": {
+          "type": "object",
+          "required": ["where", "lines", "note"],
+          "additionalProperties": false,
+          "properties": {
+            "where": { "$ref": "#/definitions/text" },
+            "note": { "$ref": "#/definitions/text" },
+            "lines": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "required": ["ro", "fr"],
+                "additionalProperties": false,
+                "properties": { "who": { "type": "string" }, "ro": { "$ref": "#/definitions/text" }, "fr": { "$ref": "#/definitions/text" } }
+              }
+            }
+          }
+        },
+        "steps": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["title", "body"],
+            "additionalProperties": false,
+            "properties": {
+              "title": { "$ref": "#/definitions/text" },
+              "body": { "$ref": "#/definitions/text" },
+              "check": {
+                "type": "object",
+                "required": ["q", "a"],
+                "additionalProperties": false,
+                "properties": { "q": { "$ref": "#/definitions/text" }, "a": { "$ref": "#/definitions/text" } }
+              }
+            }
+          }
+        },
         "pitfall": { "$ref": "#/definitions/text" },
         "title": { "$ref": "#/definitions/text" },
         "body": { "$ref": "#/definitions/text" },

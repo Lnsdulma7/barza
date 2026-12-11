@@ -12,7 +12,7 @@
   let themes = $derived(
     $ctx
       ? themesWithLessons($ctx.idx)
-          .map((t) => ({ ...t, sheets: t.lessons.flatMap((l) => markdownTables(l.body).map((md) => ({ lesson: l, md }))) }))
+          .map((t) => ({ ...t, sheets: t.lessons.flatMap((l) => [l.body, ...(l.steps ?? []).map((st) => st.body)].flatMap(markdownTables).map((md) => ({ lesson: l, md }))) }))
           .filter((t) => t.sheets.length)
       : [],
   )
