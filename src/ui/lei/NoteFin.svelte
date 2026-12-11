@@ -9,14 +9,21 @@
   import LeiBareme from './LeiBareme.svelte'
   import Leu from './Leu.svelte'
   import TasDePieces from './TasDePieces.svelte'
+  import DuelFin from '../succes/DuelFin.svelte'
+  import BadgesFin from '../succes/BadgesFin.svelte'
+  import { syncSucces } from '../../db/succes-data'
+  import type { Badge } from '../../engine/succes'
 
   let { since, cap }: { since: Date; cap?: Grade } = $props()
   let res = $state<SessionLei | undefined>()
   let showBareme = $state(false)
+  let badges = $state<Badge[]>([])
   const settings = liveQuery(() => db.settings.get('me'))
   let reduce = $derived({ ...DEFAULT_SETTINGS, ...($settings ?? {}) }.reduceMotion)
   onMount(async () => {
     res = await settleSession(since, undefined, undefined, cap)
+    // v0.15 : succès débloqués par cette séance (badge, lei, accessoire d'exploit).
+    badges = await syncSucces()
   })
 
   const COL: Record<Grade, string> = { D: '#8c7e72', C: '#b07a4a', B: '#d9c29a', A: 'var(--ocre)', S: 'var(--accent)', 'S+': 'var(--accent)' }
@@ -73,6 +80,8 @@
     </div>
   </div>
   <button class="link" onclick={() => (showBareme = true)}>Comment gagner des lei →</button>
+  {#if res.ghost}<DuelFin duel={res.ghost} score={g.score} record={res.record} />{/if}
+  {#if badges.length}<BadgesFin {badges} />{/if}
   {#if showBareme}<LeiBareme onclose={() => (showBareme = false)} />{/if}
 {/if}
 

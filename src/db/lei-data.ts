@@ -5,6 +5,7 @@ import { capGrade, gradeSession, LEI_BONUS, RECORD_MIN_QUESTIONS, sessionLei, ty
 import { dayKey, scoreDay, type XpAward, type XpCategory } from '../engine/xp'
 import { db, type BarzaDB, type XpEntry } from './db'
 import { collectEvents, loadXpContext } from './xp-data'
+import { loadGhost, mineSince } from './fantome-data'
 
 export const LEI_PREFIX = 'lei:'
 export type SessionKind = 'revision' | 'quiz' | 'grammaire' | 'conjugaison'
@@ -19,7 +20,11 @@ export interface SessionLei {
   /** Bonus du moment (objectif, série, étape, palier, record), déjà crédités. */
   gains: LeiGain[]
   total: number
+  /** v0.15 : duel contre le fantôme (ton record d'avant cette séance), si la séance compte 8 questions ou plus. */
+  ghost?: GhostDuel
 }
+
+export interface GhostDuel { best: number; bestAt: Date; mine: number[]; theirs: number[] }
 
 const REVIEW_CATS: XpCategory[] = ['echeance', 'oublie', 'nouveau']
 
@@ -75,6 +80,7 @@ const LABEL: Record<string, string> = {
   'lei:record': 'Record battu (fantôme)',
   'lei:boss': 'Boss vaincu',
   'lei:coffre': 'Trouvé dans un coffre',
+  'lei:succes': 'Succès débloqué',
 }
 const toGain = (e: XpEntry): LeiGain => ({ reason: e.reason, amount: e.amount, label: LABEL[e.reason] ?? e.reason })
 
@@ -113,14 +119,15 @@ export async function settleSession(since: Date, now = new Date(), base: BarzaDB
   const key = `session:${s}`
   const log = (await base.xpLog.toArray()).filter(isLei)
   const done = log.find((e) => e.key === key)
+  const ghost = await ghostDuel(kind, grade.n, since, now, base)
   if (done) {
     // Écran rouvert : on remontre ce qui a été crédité, sans rien ajouter.
     const rec = log.find((e) => e.key === `record:${s}`)
-    return { grade, kind, lei: done.amount, record: !!rec, gains: rec ? [toGain(rec)] : [], total: done.amount + (rec?.amount ?? 0) }
+    return { grade, kind, lei: done.amount, record: !!rec, gains: rec ? [toGain(rec)] : [], total: done.amount + (rec?.amount ?? 0), ghost }
   }
   const best = Math.max(-1, ...log.filter((e) => e.reason === 'lei:session' && e.kind === kind && (e.n ?? 0) >= RECORD_MIN_QUESTIONS).map((e) => e.score ?? -1))
   const record = grade.n >= RECORD_MIN_QUESTIONS && best >= 0 && grade.score > best
-  const rows: XpEntry[] = [{ at: now, amount: lei, reason: 'lei:session', key, grade: grade.grade, score: grade.score, kind, n: grade.n, day: dayKey(since) }]
+  const rows: XpEntry[] = [{ at: now, amount: lei, reason: 'lei:session', key, grade: grade.grade, score: grade.score, kind, n: grade.n, faults: grade.faults, day: dayKey(since) }]
   if (record) rows.push({ at: now, amount: LEI_BONUS.record, reason: 'lei:record', key: `record:${s}` })
   await base.transaction('rw', base.xpLog, async () => {
     const keys = new Set((await base.xpLog.toArray()).filter(isLei).map((e) => e.key))
@@ -129,5 +136,12 @@ export async function settleSession(since: Date, now = new Date(), base: BarzaDB
   })
   const bonuses = await syncLeiBonuses(now, base)
   const gains = [...(record ? [toGain(rows[1])] : []), ...bonuses]
-  return { grade, kind, lei, record, gains, total: lei + gains.reduce((n, g) => n + g.amount, 0) }
+  return { grade, kind, lei, record, gains, total: lei + gains.reduce((n, g) => n + g.amount, 0), ghost }
+}
+
+async function ghostDuel(kind: SessionKind, n: number, since: Date, now: Date, base: BarzaDB): Promise<GhostDuel | undefined> {
+  if (kind === 'revision' || n < RECORD_MIN_QUESTIONS) return undefined
+  const g = await loadGhost(kind, since.getTime(), base)
+  if (!g) return undefined
+  return { best: g.score, bestAt: g.at, mine: await mineSince(since, now, base), theirs: g.theirs }
 }

@@ -10,8 +10,11 @@ describe('accessoires de la cigogne', () => {
     expect(out).toContain('<g class="acc">')
     expect(out.length).toBeGreaterThan(svg.length)
   })
+  it('v0.15 : les 5 accessoires d’exploit ont un calque', () => {
+    for (const a of ['martisor', 'caciula', 'couronne', 'raisin', 'toque']) expect(withAccessory(svg, a)).toContain('<g class="acc">')
+  })
   it('sans accessoire ou accessoire inconnu : sprite inchangé', () => {
     expect(withAccessory(svg)).toBe(svg)
-    expect(withAccessory(svg, 'martisor')).toBe(svg)
+    expect(withAccessory(svg, 'inconnu')).toBe(svg)
   })
 })

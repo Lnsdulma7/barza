@@ -10,6 +10,7 @@
   import { db } from '../db/db'
   import { ACCESSOIRES, withAccessory } from './accessoires'
   import { cri } from './sfx'
+  import { isMartie } from '../engine/succes'
 
   export type Humeur = 'contente' | 'encourage' | 'surprise' | 'fiere' | 'endormie' | 'triste'
   const SPRITES: Record<Humeur, string> = { contente, encourage, surprise, fiere, endormie, triste }
@@ -32,7 +33,9 @@
     requestAnimationFrame(() => (poke = true))
   }
   const profile = liveQuery(() => db.profile.get('me'))
-  let acc = $derived(accessoire === undefined ? $profile?.accessory : accessoire ?? undefined)
+  let worn = $derived(accessoire === undefined ? $profile?.accessory : accessoire ?? undefined)
+  // Le mărțișor se porte en mars seulement (VALIDÉ : « porté tout le mois »).
+  let acc = $derived(worn === 'martisor' && accessoire === undefined && !isMartie(new Date()) ? undefined : worn)
   let label = $derived(LABELS[humeur] + (acc && acc in ACCESSOIRES ? `, avec ${ACCESSOIRES[acc as keyof typeof ACCESSOIRES].avec ?? 'son ' + ACCESSOIRES[acc as keyof typeof ACCESSOIRES].nom.toLowerCase()}` : ''))
 </script>
 

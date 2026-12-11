@@ -202,9 +202,14 @@
       <span><b>Journal d'erreurs</b><span class="muted">{hub ? (hub.errorPoints ? `${hub.errorPoints} point${hub.errorPoints > 1 ? 's' : ''} à retravailler (30 jours)` : 'Rien à retravailler sur 30 jours') : 'Erreurs des quiz, par point'}</span></span>
       {@render chevron()}
     </a>
-    <div class="soon">
-      <span><b>Succès et garde-robe</b><span class="muted">Badges, accessoires de la cigogne</span></span><span class="tag">bientôt</span>
-    </div>
+    <a href="#/profil/succes">
+      <span><b>Succès</b><span class="muted">Badges brodés, bronze, argent, or</span></span>
+      {@render chevron()}
+    </a>
+    <a href="#/profil/records">
+      <span><b>Mes records</b><span class="muted">Ton fantôme, par type d’exercice</span></span>
+      {@render chevron()}
+    </a>
   </nav>
 
   <button class="btn secondary block" onclick={openPlacementTest}>
@@ -317,15 +322,13 @@
   .placed { margin-top: 10px; }
   .tiles span { font-size: 12px; color: var(--text-2); }
   .menu { padding: 0; display: flex; flex-direction: column; }
-  .menu a, .menu .soon {
+  .menu a {
     display: flex; align-items: center; justify-content: space-between; gap: 8px;
     min-height: 60px; padding: 10px 14px; color: var(--text); text-decoration: none; border-bottom: 1px solid var(--line);
   }
   .menu > :last-child { border-bottom: 0; }
-  .menu a > span, .menu .soon > span:first-child { display: flex; flex-direction: column; }
+  .menu a > span { display: flex; flex-direction: column; }
   .menu .muted { font-size: 13px; }
-  .menu .soon { opacity: .55; }
-  .tag { font-size: 10px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--text-2); border: 1px solid var(--line); border-radius: 6px; padding: 0 5px; }
   .warn { margin: 12px 0 0; padding: 8px 10px; border-left: 3px solid var(--accent); background: var(--surface-2); border-radius: 8px; font-size: .875rem; }
   .ok { color: var(--ocre); }
   .wide { width: 100%; margin-top: 12px; }

@@ -24,6 +24,7 @@
   import PlusDeCoeurs from '../coeurs/PlusDeCoeurs.svelte'
   import PerteCoeur from '../coeurs/PerteCoeur.svelte'
   import ObjetsBarre from '../objets/ObjetsBarre.svelte'
+  import FantomeChip from '../succes/FantomeChip.svelte'
   import ProtectionMsg from '../objets/Protection.svelte'
   import { ObjetsSession } from '../objets/session.svelte'
   import type { Protection } from '../../engine/objets'
@@ -484,6 +485,7 @@
       {@render closeBtn()}
     </div>
     <div class="meta"><span class="meta-l"><span class="muted small12">{cfg?.title && cfg.title !== 'Tableau' ? `Tableau · ${cfg.title}` : 'Tableau'}</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={14} />{/if}</span><Combo {since} /></div>
+    <div class="ghost-l"><FantomeChip kind="conjugaison" {since} tick={answered} /></div>
     <ObjetsBarre {obj} started={answered > 0} lanternOk={false} />
     <div class="ask">
       <span class="muted small14">Conjugue au <b class="ocre">{TENSE_BY_ID[currentTense].au}</b></span>
@@ -541,6 +543,7 @@
       {@render closeBtn()}
     </div>
     <div class="meta"><span class="meta-l"><span class="muted small12">Choix du temps en contexte</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={14} />{/if}</span><Combo {since} /></div>
+    <div class="ghost-l"><FantomeChip kind="conjugaison" {since} tick={answered} /></div>
     <ObjetsBarre {obj} started={answered > 0} lanternOk={false} />
     <div class="ask">
       <span class="muted small14">Choisis la forme qui convient</span>
@@ -665,6 +668,8 @@
 {/if}
 
 <style>
+  .ghost-l:empty { display: none; }
+  .ghost-l { display: flex; }
   .meta-l { display: flex; flex-direction: column; gap: 4px; }
   .bold { font-weight: 700; }
   .ocre { color: var(--ocre); }
