@@ -1,7 +1,10 @@
 import { describe, expect, it } from 'vitest'
 import { State } from 'ts-fsrs'
 import pack from '../content/packs/core.b1.famille-quotidien.json'
-import scenesFile from '../content/scenes/scenes-1.json'
+import scenes1 from '../content/scenes/scenes-1.json'
+import scenes2 from '../content/scenes/scenes-2.json'
+import scenes3 from '../content/scenes/scenes-3.json'
+import scenes4 from '../content/scenes/scenes-4.json'
 import { newCard, type StoredCard } from '../src/engine/srs'
 import { advanceSession, startSession } from '../src/engine/queue'
 import { seededRng } from '../src/engine/quiz'
@@ -13,7 +16,7 @@ import {
 
 const items = (pack as { items: CardItem[] }).items
 const byId = new Map(items.map((i) => [i.id, i]))
-const file = scenesFile as ScenesFile
+const file: ScenesFile = { ...(scenes1 as ScenesFile), scenes: [scenes1, scenes2, scenes3, scenes4].flatMap((f) => (f as ScenesFile).scenes) }
 const now = new Date('2026-12-11T10:00:00')
 
 function allNew(): StoredCard[] {
@@ -26,7 +29,7 @@ function seen(c: StoredCard, dueInDays = 3): StoredCard {
 describe('scènes', () => {
   it('le fichier des scènes passe tous les contrôles', () => {
     expect(checkScenes(file, byId)).toEqual([])
-    expect(file.scenes).toHaveLength(8)
+    expect(file.scenes).toHaveLength(38)
   })
 
   it('détecte crochets en trop, mots absents et cédilles', () => {

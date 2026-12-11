@@ -1,6 +1,9 @@
 // Session du jour en 4 temps (v0.14.x) : plan, scènes faites, réponses aux exercices, notation des mots
 // nouveaux et chemin du jour. Scène faite = ligne `achievements` « scene:<id> ».
-import scenesFile from '../../content/scenes/scenes-1.json'
+import scenes1 from '../../content/scenes/scenes-1.json'
+import scenes2 from '../../content/scenes/scenes-2.json'
+import scenes3 from '../../content/scenes/scenes-3.json'
+import scenes4 from '../../content/scenes/scenes-4.json'
 import { cheminBump, cheminToday, planJour, type CheminState, type ScenesFile } from '../engine/jour'
 import { dayKey } from '../engine/xp'
 import { cardId, type StoredCard } from '../engine/srs'
@@ -9,7 +12,8 @@ import { db, type BarzaDB } from './db'
 import { loadReviewContext } from './review-data'
 import { recordReview } from './reviews'
 
-export const SCENES = (scenesFile as ScenesFile).scenes
+/** Scènes dans l'ordre de jeu : lot 1, puis les lots suivants. */
+export const SCENES = [scenes1, scenes2, scenes3, scenes4].flatMap((f) => (f as ScenesFile).scenes)
 
 export async function doneScenes(base: BarzaDB = db): Promise<Set<string>> {
   const rows = await base.achievements.where('id').startsWith('scene:').toArray()
