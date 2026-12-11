@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { chrono } from '../../engine/chrono'
   // C4 · Exercices de conjugaison (tableau, sprint, roulette, choix du temps) et B1 · boss des irréguliers.
   // Maquettes validées le 2026-12-09. Plein écran : la barre d'onglets disparaît.
   import { onDestroy, onMount, tick } from 'svelte'
@@ -85,6 +86,8 @@
   let current = $derived(mode === 'tableau' && ctx ? ctx.byId.get(tables[index]?.verbId ?? '') : undefined)
   let currentTense = $derived(tables[index]?.tense)
   let q = $derived(mode === 'choix' ? choices[index] : undefined)
+  // Rythme de la note de fin d'exercice : le chrono part à chaque tableau, forme ou question affichée.
+  $effect(() => { void cells; void prompt; void q; chrono.start() })
 
   onMount(async () => {
     cfg = conjSession.current

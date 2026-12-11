@@ -1,5 +1,6 @@
 <script lang="ts">
   import { liveQuery } from 'dexie'
+  import { setTimbre } from './ui/sfx'
   import { db } from './db/db'
   import { route } from './ui/router.svelte'
   import TabBar from './ui/TabBar.svelte'
@@ -30,11 +31,15 @@
   import Voyage from './ui/voyage/Voyage.svelte'
   import Etape from './ui/voyage/Etape.svelte'
   import Carnet from './ui/voyage/Carnet.svelte'
+  import Boutique from './ui/boutique/Boutique.svelte'
+  import ObjetFiche from './ui/boutique/ObjetFiche.svelte'
+  import Vestiaire from './ui/boutique/Vestiaire.svelte'
   import Allie from './ui/voyage/Allie.svelte'
   import Recompense from './ui/voyage/Recompense.svelte'
   import { journeyLive } from './ui/voyage/store'
   import Fete from './ui/fetes/Fete.svelte'
   import Calendrier from './ui/fetes/Calendrier.svelte'
+  import Serie from './ui/calendrier/Serie.svelte'
   import './db/startup'
   import Onboarding from './ui/onboarding/Onboarding.svelte'
   import Ouverture from './ui/splash/Ouverture.svelte'
@@ -59,6 +64,17 @@
   let reward = $derived(!inSession && $journey?.pending ? $journey.pending : undefined)
 
   const settings = liveQuery(() => db.settings.get('me'))
+  // Vestiaire (v0.12.5) : thème, frise et timbre portés.
+  const look = liveQuery(async () => (await db.profile.get('me'))?.look)
+  $effect(() => {
+    const l = $look
+    const root = document.documentElement
+    if (l?.theme && l.theme !== 'broderie') root.dataset.theme = l.theme
+    else delete root.dataset.theme
+    if (l?.frise && l.frise !== 'damier') root.dataset.frise = l.frise
+    else delete root.dataset.frise
+    setTimbre(l?.timbre)
+  })
   $effect(() => {
     document.documentElement.classList.toggle('reduce-motion', !!$settings?.reduceMotion)
     // Copie synchrone pour l'animation d'ouverture, qui démarre avant la lecture de la base.
@@ -77,6 +93,8 @@
   {#if route.tab === 'accueil'}
     {#if route.sub === 'voyage'}
       <Voyage />
+    {:else if route.sub === 'calendrier'}
+      <Serie back="#/accueil" />
     {:else if route.sub.startsWith('fete/')}
       {#key route.sub}<Fete occKey={decodeURIComponent(route.sub.slice(5))} />{/key}
     {:else if route.sub.startsWith('etape/')}
@@ -91,6 +109,8 @@
       <Quiz />
     {:else if route.sub === 'points-faibles'}
       <PointsFaibles />
+    {:else if route.sub === 'calendrier'}
+      <Serie back="#/reviser" />
     {:else if route.sub === 'cartes'}
       <MesCartes />
     {:else if route.sub.startsWith('carte/')}
@@ -129,6 +149,8 @@
       contenu={['Histoires et dialogues en Moldavie', 'Jeux de rôle', "Journal d'écriture", 'Fiches culture']} />
   {:else if route.sub === 'stats'}
     <Stats />
+  {:else if route.sub === 'calendrier'}
+    <Serie back="#/profil" />
   {:else if route.sub === 'cecr'}
     <Cecr />
   {:else if route.sub === 'erreurs'}
@@ -139,6 +161,12 @@
     {#key route.sub}<Fete occKey={decodeURIComponent(route.sub.slice(5))} from="calendrier" />{/key}
   {:else if route.sub === 'carnet'}
     <Carnet />
+  {:else if route.sub === 'boutique'}
+    <Boutique />
+  {:else if route.sub.startsWith('boutique/')}
+    {#key route.sub}<ObjetFiche id={decodeURIComponent(route.sub.slice(9))} />{/key}
+  {:else if route.sub === 'vestiaire'}
+    <Vestiaire />
   {:else if route.sub.startsWith('carnet/')}
     <Allie allyId={route.sub.slice(7)} />
   {:else}

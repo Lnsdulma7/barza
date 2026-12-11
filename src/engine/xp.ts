@@ -67,6 +67,11 @@ export interface XpEvent {
   level?: CefrLevel | string
   /** Élément déjà maîtrisé et travaillé hors échéance (quiz, conjugaison hors révision). */
   mastered?: boolean
+  /** Élément de contenu (mot, exercice, verbe) et type d'exercice : note de fin d'exercice (lei). */
+  item?: string
+  exercise?: string
+  /** Temps de réflexion chronométré (ms), depuis la v0.12.7. */
+  ms?: number
 }
 
 export interface XpAward {
@@ -101,7 +106,8 @@ export function reviewEvent(log: Pick<ReviewLogEntry, 'cardId' | 'reviewedAt' | 
     const days = (log.reviewedAt.getTime() - prevAt.getTime()) / 86_400_000
     if (retrievability(days, log.stabilityBefore) < FORGOTTEN_R) category = 'oublie'
   }
-  return { at: log.reviewedAt, key: `carte|${log.cardId}`, category, base: XP_BASE[category], outcome, level }
+  const item = log.cardId.includes('#') ? log.cardId.slice(0, log.cardId.lastIndexOf('#')) : log.cardId
+  return { at: log.reviewedAt, key: `carte|${log.cardId}`, category, base: XP_BASE[category], outcome, level, item, exercise: 'revision' }
 }
 
 /** Tentative d'exercice (quiz, grammaire, conjugaison) telle qu'enregistrée dans `attempts`. */
@@ -112,6 +118,7 @@ export interface AttemptLike {
   verdict?: Outcome
   expected?: string
   at: Date
+  ms?: number
 }
 
 /** Catégorie et base d'une tentative, d'après son type d'exercice. `undefined` : ne rapporte pas d'XP. */
@@ -130,7 +137,7 @@ export function attemptEvent(a: AttemptLike, level?: string, mastered = false): 
   const outcome: Outcome = a.verdict ?? (a.correct ? 'juste' : 'faux')
   // Une case de tableau se distingue par sa forme attendue (6 personnes d'un même verbe).
   const key = `${a.exercise}|${a.itemId}|${b.category === 'conjugaison' ? (a.expected ?? '') : ''}`
-  return { at: a.at, key, category: b.category, base: b.base, outcome, level, mastered }
+  return { at: a.at, key, category: b.category, base: b.base, outcome, level, mastered, item: a.itemId, exercise: a.exercise, ms: a.ms }
 }
 
 /** Temps d'une tentative de conjugaison (`conj-<mode>:<temps>`), pour savoir si le couple est maîtrisé. */
@@ -267,6 +274,8 @@ export interface StreakState {
   yesterday: 'valide' | 'gel' | 'perdue' | 'rien'
   /** Longueur de la série perdue hier (bandeau « Nouvelle série »). */
   lostStreak: number
+  /** Gels achetés en boutique (v0.12.7) pas encore utilisés. */
+  boughtLeft: number
 }
 
 function addDays(d: Date, n: number): Date {
@@ -280,16 +289,22 @@ function addDays(d: Date, n: number): Date {
  * automatiquement un gel s'il en reste (la série continue sans augmenter), sinon la série repart à zéro.
  * Aujourd'hui, pas encore validé, ne casse jamais la série.
  */
-export function computeStreak(dayXp: Map<string, number>, now: Date, minXp = STREAK_MIN_XP): StreakState {
+export function computeStreak(dayXp: Map<string, number>, now: Date, minXp = STREAK_MIN_XP, bought: string[] = []): StreakState {
   const days = [...dayXp.entries()].filter(([, xp]) => xp >= minXp).map(([k]) => k).sort()
   const today = dayKey(now)
-  const st: StreakState = { streak: 0, freezes: 0, record: 0, todayValidated: false, frozenDays: [], yesterday: 'rien', lostStreak: 0 }
+  // Gels achetés (jour d'achat) : disponibles à partir du lendemain, utilisés après les gels gagnés.
+  const buys = [...bought].sort()
+  const st: StreakState = { streak: 0, freezes: 0, record: 0, todayValidated: false, frozenDays: [], yesterday: 'rien', lostStreak: 0, boughtLeft: buys.length }
   if (!days.length) return st
+  let spare = 0
+  let nextBuy = 0
+  st.boughtLeft = 0
   const yesterdayKey = dayKey(addDays(startOfDay(now), -1))
   const ok = new Set(days)
   const [y, m, d] = days[0].split('-').map(Number)
   for (let cur = new Date(y, m - 1, d); dayKey(cur) <= today; cur = addDays(cur, 1)) {
     const k = dayKey(cur)
+    while (nextBuy < buys.length && buys[nextBuy] < k) { spare++; nextBuy++ }
     if (ok.has(k)) {
       st.streak++
       if (st.streak % FREEZE_EVERY === 0 && st.freezes < FREEZE_MAX) st.freezes++
@@ -298,8 +313,9 @@ export function computeStreak(dayXp: Map<string, number>, now: Date, minXp = STR
       if (k === yesterdayKey) st.yesterday = 'valide'
     } else if (k === today) {
       break
-    } else if (st.streak > 0 && st.freezes > 0) {
-      st.freezes--
+    } else if (st.streak > 0 && (st.freezes > 0 || spare > 0)) {
+      if (st.freezes > 0) st.freezes--
+      else spare--
       st.frozenDays.push(k)
       if (k === yesterdayKey) st.yesterday = 'gel'
     } else {
@@ -307,5 +323,6 @@ export function computeStreak(dayXp: Map<string, number>, now: Date, minXp = STR
       st.streak = 0
     }
   }
+  st.boughtLeft = spare + (buys.length - nextBuy)
   return st
 }

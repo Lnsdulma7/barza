@@ -3,6 +3,7 @@
   // Commune aux révisions, quiz, leçons et conjugaisons. `since` : début de la session.
   import { summarizeSession } from '../../engine/xp'
   import Bareme from './Bareme.svelte'
+  import NoteFin from '../lei/NoteFin.svelte'
   import { CATEGORY_LABEL, xpLive } from './store'
 
   let { since }: { since: Date } = $props()
@@ -12,6 +13,8 @@
   let bonus = $derived(($xp?.todayBonuses ?? []).filter((b) => b.at.getTime() >= since.getTime()).reduce((n, b) => n + b.amount, 0))
   let pct = $derived($xp ? Math.min(1, $xp.today / $xp.goal) : 0)
 </script>
+
+<NoteFin {since} />
 
 {#if $xp && sum}
   <div class="card xp">
