@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { endFlow } from '../jour/apprendre'
   // G2 · Leçon (maquette validée le 2026-12-09, version pédagogique v0.13) : à voir avant, l'idée,
   // une scène de la vraie vie, la règle pas à pas avec petits tests, à retenir, exemples avec audio
   // et mots touchables, piège à éviter, puis « S'exercer ». Les mots de grammaire soulignés
@@ -47,6 +48,8 @@
   async function add() {
     if (word?.item) added = await addItemToReviews(word.item.id)
   }
+  // Arrivée normale dans Apprendre : on sort du fil « Aujourd'hui ».
+  endFlow()
 </script>
 
 {#snippet listen(text: string)}

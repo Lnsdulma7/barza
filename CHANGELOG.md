@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.15.3 — 2026-12-11
+
+Peaufinage de l'accueil et de la session du jour (retours de Léo).
+
+- Session du jour : les corrections des exercices sont variées (Bravo !, Exact !, Bine!, Pas encore, On y reviendra…) comme dans les quiz, et « Excellent ! » s'affiche en violet après 5 réussites d'affilée. Elles étaient restées figées sur « Juste ! » / « Pas tout à fait » dans ces exercices.
+- « Chemin du jour » devient « Aujourd'hui ». Une étape faite n'a plus « · fait » à côté : le texte barré suffit.
+- « Apprendre » dans Aujourd'hui lance directement les exercices de la leçon conseillée (ou son rappel), puis enchaîne sur 3 tableaux de conjugaison (À revoir s'il y en a, sinon verbes fréquents), puis revient à l'accueil. Même chose depuis le bilan de la session du jour.
+- « + Encore 5 mots » devient un encadré discret en pointillés ocre, avec un « + » et un chevron. La première fois qu'on revient à l'accueil après une session, il apparaît en glissant avec un halo et l'étiquette « Nouveau » (désactivé si les animations sont réduites).
+
 ## 0.15.2 — 2026-12-11
 
 Accueil repensé, plus aéré, d'après la proposition A « Le fil du jour » du lot 17, VALIDÉE par Léo.

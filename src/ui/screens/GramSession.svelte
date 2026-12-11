@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { endFlow, inFlow, startConj } from '../jour/apprendre'
   import { bumpChemin } from '../../db/jour-data'
   import { chrono } from '../../engine/chrono'
   // G3 · Exercices de leçon (maquettes validées le 2026-12-09) : moteur de session commun (S1),
@@ -228,7 +229,10 @@
     } else if (e.key === 'Escape') confirmExit = true
   }
 
+  // Lancée depuis « Aujourd'hui » : la fin enchaîne sur la conjugaison, quitter ramène à l'accueil.
+  const flow = !boss && inFlow()
   function quit() {
+    if (flow && !finished) { endFlow(); return go('accueil') }
     if (boss) go('apprendre', `grammaire/boss/${boss.id}`)
     else go('apprendre', `grammaire/lecon/${encodeURIComponent(lessonId)}`)
   }
@@ -294,10 +298,12 @@
     <div class="spacer"></div>
     {#if recall}
       <button class="btn secondary block" onclick={quit}>Relire la leçon</button>
-      <button class="btn block big" onclick={() => go('reviser')}>Continuer</button>
+      {#if flow}<button class="btn block big" onclick={startConj}>Continuer : conjugaison</button>
+      {:else}<button class="btn block big" onclick={() => go('reviser')}>Continuer</button>{/if}
     {:else}
       <button class="btn secondary block" onclick={setup}>Refaire les exercices</button>
-      <button class="btn block big" onclick={() => go('apprendre', lesson ? `grammaire/theme/${themeOfLesson(lesson.id)}` : '')}>Continuer</button>
+      {#if flow}<button class="btn block big" onclick={startConj}>Continuer : conjugaison</button>
+      {:else}<button class="btn block big" onclick={() => go('apprendre', lesson ? `grammaire/theme/${themeOfLesson(lesson.id)}` : '')}>Continuer</button>{/if}
     {/if}
   </section>
 {:else if q}

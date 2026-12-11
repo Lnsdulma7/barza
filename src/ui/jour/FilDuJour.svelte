@@ -12,16 +12,16 @@
   let cur = $derived(step === 'fini' ? 3 : ORDER.indexOf(step))
   let steps = $derived([
     { t: jour.t, s: jour.s, go: jour.go },
-    { t: 'Apprendre', s: `Leçon ou conjugaison · ${Math.min(state.apprendre, CHEMIN_APPRENDRE)}/${CHEMIN_APPRENDRE}`, go: apprendre },
+    { t: 'Apprendre', s: state.apprendre >= 1 ? `Conjugaison · ${Math.min(state.apprendre, CHEMIN_APPRENDRE)}/${CHEMIN_APPRENDRE}` : `Grammaire puis conjugaison · 0/${CHEMIN_APPRENDRE}`, go: apprendre },
     { t: 'Quiz mélangé', s: '10 questions', go: quiz },
   ])
   // Hors étape en cours : texte court.
-  const short = (i: number) => (i === 0 ? sub : i === 1 ? `${CHEMIN_APPRENDRE} leçons ou conjugaisons` : '10 questions')
+  const short = (i: number) => (i === 0 ? sub : i === 1 ? 'grammaire + conjugaison' : '10 questions')
 </script>
 
-<section class="fil" aria-label="Chemin du jour">
+<section class="fil" aria-label="Aujourd’hui">
   <span class="fil-ligne" aria-hidden="true"></span>
-  <span class="label">{cur >= 3 ? 'Chemin du jour terminé' : 'Chemin du jour'}</span>
+  <span class="label">{cur >= 3 ? 'Aujourd’hui · terminé' : 'Aujourd’hui'}</span>
   <ol>
     {#each steps as st, i}
       <li class:done={i < cur} class:cur={i === cur} aria-current={i === cur ? 'step' : undefined}>
@@ -37,7 +37,7 @@
           </button>
         {:else}
           <button class="row" onclick={st.go}>
-            {#if i < cur}<span class="r-t done-t">{st.t}</span><span class="r-s">{" · fait"}</span>
+            {#if i < cur}<span class="r-t done-t">{st.t}</span><span class="vh"> (fait)</span>
             {:else}<span class="r-t">{st.t}</span><span class="r-s">{` · ${short(i)}`}</span>{/if}
           </button>
         {/if}
@@ -70,6 +70,7 @@
   .cur .dot.fin { border-color: var(--ocre); box-shadow: none; }
   .row { flex: 1; min-height: 36px; text-align: left; background: none; border: 0; padding: 0; color: var(--text-2); font: inherit; font-size: 14px; cursor: pointer; }
   .r-t { color: var(--text); font-weight: 600; }
+  .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .r-t.done-t { color: var(--text-2); font-weight: 500; text-decoration: line-through; text-decoration-color: var(--ocre); }
   .cta { flex: 1; min-width: 0; display: flex; align-items: center; gap: 12px; text-align: left; background: var(--accent-btn); color: #fff; border: 0; border-radius: 16px;
     padding: 16px 18px 16px 20px; box-shadow: 0 4px 0 rgba(0,0,0,.35); cursor: pointer; font: inherit; }
