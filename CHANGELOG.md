@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.16.2 — 2026-12-11
+
+Shadowing : le mode « Répéter » des histoires, d'après les maquettes du lot 19 (L7 à L11) et les choix de Léo (mode dédié par histoire, dernier essai gardé par phrase, hors sauvegarde, pas d'XP).
+
+- Entrée (L7) : à la fin d'une histoire, carte « Répéter à voix haute » ; dans la liste, un bouton micro à côté de chaque histoire lue.
+- Écouter (L8) : l'histoire est reprise phrase par phrase, lue par l'allié qui la dit (ou la voix du narrateur), à 0,8× par défaut ou 1×, français à la demande pour les répliques d'une phrase.
+- S'enregistrer (L9) : le micro du téléphone, arrêt au carré ou automatique après 15 secondes, niveau en direct. Chrome demande l'autorisation au premier essai ; si elle est refusée, on peut répéter quand même et passer avec « Je l'ai dite ».
+- Comparer (L10) : modèle, ta voix, ou les deux à la suite ; réessayer autant de fois qu'on veut. Pas de note automatique.
+- Fin (L11) : phrases répétées sur le total, tes derniers essais à réécouter, effacement possible, et le repère « répétée » dans la liste des histoires. Ni XP ni lei : rien n'est noté, donc rien n'est récompensé au temps passé.
+- Seul le dernier essai par phrase est gardé, sur le téléphone ; les enregistrements ne vont pas dans la sauvegarde exportée.
+- Correction : une phrase finie par une citation (« … „Mulțumesc frumos!”. ») perdait son point final dans l'écoute phrase par phrase.
+
 ## 0.16.1 — 2026-12-11
 
 Peaufinage de l'accueil et de la session du jour (retours de Léo).

@@ -9,6 +9,7 @@
   import LireParler from './ui/lire/LireParler.svelte'
   import Histoires from './ui/lire/Histoires.svelte'
   import Lecteur from './ui/lire/Lecteur.svelte'
+  import Repeter from './ui/lire/Repeter.svelte'
   import Profil from './ui/screens/Profil.svelte'
   import Reviser from './ui/screens/Reviser.svelte'
   import Session from './ui/screens/Session.svelte'
@@ -63,7 +64,7 @@
       (route.tab === 'reviser' && (route.sub === 'session' || route.sub === 'quiz')) ||
       (route.tab === 'accueil' && /^(jeu|jour)(\/|$)/.test(route.sub)) ||
       (route.tab === 'profil' && route.sub.startsWith('coffre/')) ||
-      (route.tab === 'lire' && route.sub.startsWith('histoire/')) ||
+      (route.tab === 'lire' && /^(histoire|repeter)\//.test(route.sub)) ||
       (route.tab === 'apprendre' &&
         (route.sub.startsWith('grammaire/exercices/') || route.sub.startsWith('grammaire/rappel/') || /^grammaire\/boss\/[^/]+\/combat/.test(route.sub) || /^conjugaisons\/(session|boss)/.test(route.sub))),
   )
@@ -170,6 +171,8 @@
       <Histoires />
     {:else if route.sub.startsWith('histoire/')}
       {#key route.sub}<Lecteur id={decodeURIComponent(route.sub.slice(9))} />{/key}
+    {:else if route.sub.startsWith('repeter/')}
+      {#key route.sub}<Repeter id={decodeURIComponent(route.sub.slice(8))} />{/key}
     {:else}
       <LireParler />
     {/if}

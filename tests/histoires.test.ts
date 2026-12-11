@@ -2,14 +2,15 @@ import 'fake-indexeddb/auto'
 import { describe, expect, it } from 'vitest'
 import { readFileSync } from 'node:fs'
 import type { Pack } from '../src/engine/content-types'
-import { addableRefs, checkStories, nbHyphen, prepareQuestions, segments, sentences, storyLei, wordCount, type StoriesFile } from '../src/engine/histoires'
+import { addableRefs, checkStories, modelBars, nbHyphen, peaks, plain, prepareQuestions, segments, sentences, shadowCount, shadowLines, shadowRef, storyLei, wordCount, type StoriesFile } from '../src/engine/histoires'
 import { cardsToCreate, indexItems } from '../src/engine/packs'
 import { todayQueue } from '../src/engine/queue'
 import { newCard } from '../src/engine/srs'
 import { attemptBase, scoreDay } from '../src/engine/xp'
 import { seededRng } from '../src/engine/quiz'
 import { BarzaDB } from '../src/db/db'
-import { addStoryWords, finishStory, wordStates, loadStoriesProgress, recordStoryAnswer, saveStoryPos, touchWord } from '../src/db/histoires-data'
+import { addStoryWords, deleteStoryRecordings, finishShadow, finishStory, saveRecording, saveShadow, storyRecordings, wordStates, loadStoriesProgress, recordStoryAnswer, saveStoryPos, touchWord } from '../src/db/histoires-data'
+import { BACKUP_TABLES } from '../src/db/backup'
 import { collectEvents } from '../src/db/xp-data'
 import { syncEmbeddedPacks } from '../src/db/reviews'
 
@@ -162,5 +163,80 @@ describe('histoires en base', () => {
     // Même calcul quand on ne lit que la journée (accueil, bilan).
     expect(scoreDay(await collectEvents(base, d2)).map((a) => a.xp)).toEqual([5, 10])
     expect((await base.errors.toArray()).map((e) => e.kind)).toEqual([`hist:${story.id}#2`])
+  })
+})
+
+describe('mode Répéter (shadowing, v0.16.2)', () => {
+  it('découpe chaque histoire en phrases aux références uniques et stables, sans perdre de texte', () => {
+    for (const s of file.stories) {
+      const lines = shadowLines(s)
+      expect(new Set(lines.map((l) => l.ref)).size).toBe(lines.length)
+      expect(lines.length).toBeGreaterThan(10)
+      for (const l of lines) {
+        expect(l.ref.startsWith(`${s.id}#b`)).toBe(true)
+        expect(l.ro).not.toMatch(/[[\]]/)
+        // Une phrase reste courte à répéter.
+        expect(l.ro.split(/\s+/).length).toBeLessThanOrEqual(25)
+      }
+      const joined = lines.map((l) => l.ro).join(' ').replace(/\s+/g, '')
+      expect(joined).toBe(s.blocks.map((b) => plain(b.ro)).join('').replace(/\s+/g, ''))
+    }
+    const l0 = shadowLines(story)[0]
+    expect(l0.ref).toBe(shadowRef(story.id, 0, 0))
+    expect(l0.ref).toBe(`${story.id}#b0.1`)
+  })
+  it('donne le français seulement aux blocs d’une phrase', () => {
+    const lines = shadowLines(story)
+    for (const l of lines) {
+      const n = lines.filter((x) => x.block === l.block).length
+      expect(!!l.fr).toBe(n === 1)
+    }
+  })
+  it('peaks : n barres normalisées, maximum par tranche ; modelBars de même taille', () => {
+    expect(peaks([0, 0.2, 0.4, 0.1], 2)).toEqual([0.5, 1])
+    expect(peaks([], 3)).toEqual([0, 0, 0])
+    expect(peaks([0.5], 4)).toEqual([1, 1, 1, 1])
+    const m = modelBars('Bună dimineața! Ce doriți?', 30)
+    expect(m).toHaveLength(30)
+    expect(Math.max(...m)).toBe(1)
+    expect(Math.min(...m)).toBeGreaterThanOrEqual(0)
+  })
+  it('garde la reprise et les phrases dites, puis pose le repère « répétée » sans XP ni lei', async () => {
+    const base = await fresh()
+    const [a, b] = shadowLines(story)
+    await saveShadow(story.id, 0, a.ref, base)
+    await saveShadow(story.id, 1, undefined, base)
+    await saveShadow(story.id, 1, a.ref, base)
+    let p = (await loadStoriesProgress(base))[story.id]
+    expect(p.shadow).toEqual({ pos: 1, said: [a.ref] })
+    await saveShadow(story.id, 2, b.ref, base)
+    const xpBefore = await base.xpLog.count()
+    const when = new Date(2026, 11, 11, 21)
+    await finishShadow(story.id, when, base)
+    await finishShadow(story.id, new Date(2026, 11, 12), base)
+    p = (await loadStoriesProgress(base))[story.id]
+    expect(p.shadow).toEqual({ pos: 0, said: [a.ref, b.ref], doneAt: when })
+    expect(shadowCount(shadowLines(story), p.shadow!.said)).toEqual({ said: 2, total: shadowLines(story).length })
+    expect(await base.xpLog.count()).toBe(xpBefore)
+    expect(await base.attempts.count()).toBe(0)
+  })
+  it('un seul enregistrement par phrase : le nouvel essai remplace l’ancien ; effacement par histoire', async () => {
+    const base = await fresh()
+    const [a, b] = shadowLines(story)
+    const other = shadowLines(file.stories[0])[0]
+    await saveRecording(a.ref, new Blob(['un']), { ms: 1000 }, new Date(1), base)
+    const r = await saveRecording(a.ref, new Blob(['deux']), { ms: 2000, peaks: [1] }, new Date(2), base)
+    await saveRecording(b.ref, new Blob(['b']), {}, new Date(3), base)
+    await saveRecording(other.ref, new Blob(['x']), {}, new Date(4), base)
+    expect(r.tries).toBe(2)
+    const mine = await storyRecordings(story.id, base)
+    expect(mine.map((x) => x.id).sort()).toEqual([a.ref, b.ref].sort())
+    expect(mine.find((x) => x.id === a.ref)?.ms).toBe(2000)
+    await deleteStoryRecordings(story.id, base)
+    expect(await storyRecordings(story.id, base)).toEqual([])
+    expect(await base.recordings.count()).toBe(1)
+  })
+  it('les enregistrements restent hors de la sauvegarde exportée', () => {
+    expect(BACKUP_TABLES as readonly string[]).not.toContain('recordings')
   })
 })

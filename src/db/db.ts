@@ -77,7 +77,11 @@ export interface Achievement { id: string; at: Date }
 /** Objectif « je peux… » (M2). `by` : qui l'a coché ; `off` : décoché par moi (l'app ne le recoche plus). */
 export interface CanDo { id: string; at: Date; by?: 'app' | 'moi'; off?: boolean }
 export interface JournalEntry { id: string; prompt?: string; text: string; correction?: string; createdAt: Date; updatedAt: Date }
-export interface Recording { id: string; sentenceRef: string; audio: Blob; at: Date }
+/**
+ * Enregistrement de ma voix (shadowing, v0.16.2) : un seul par phrase (id = sentenceRef, le nouvel essai remplace l'ancien).
+ * Hors sauvegarde exportée (choix de Léo). `peaks` : silhouette 0-1 pour l'affichage, `ms` : durée.
+ */
+export interface Recording { id: string; sentenceRef: string; audio: Blob; at: Date; peaks?: number[]; ms?: number; tries?: number }
 export interface Settings {
   id: 'me'
   sounds: boolean

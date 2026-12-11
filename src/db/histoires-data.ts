@@ -1,10 +1,10 @@
 // Histoires graduées (v0.16) côté base locale : progression (profil), réponses aux questions (attempts → XP),
 // lei de première lecture (xpLog), et ajout des mots touchés aux révisions (cartes « picked »).
 import histoiresB1 from '../../content/histoires/histoires-b1-1.json'
-import { addableRefs, questionExercise, storyLei, type StoriesFile, type Story, type StoryProgress } from '../engine/histoires'
+import { addableRefs, questionExercise, storyLei, type ShadowProgress, type StoriesFile, type Story, type StoryProgress } from '../engine/histoires'
 import { cardId, isNew, newCard } from '../engine/srs'
 import { dayKey } from '../engine/xp'
-import { db, DEFAULT_PROFILE, type BarzaDB } from './db'
+import { db, DEFAULT_PROFILE, type BarzaDB, type Recording } from './db'
 
 /** Histoires dans l'ordre de lecture conseillé. */
 export const STORIES: Story[] = [histoiresB1].flatMap((f) => (f as unknown as StoriesFile).stories)
@@ -88,6 +88,42 @@ export async function addStoryWords(refs: string[], now = new Date(), base: Barz
     if (bumped.length) await base.cards.bulkPut(bumped)
     return fresh.length + bumped.length
   })
+}
+
+// ————— Mode « Répéter » (shadowing, v0.16.2) —————
+const shadowOf = (p: StoryProgress): ShadowProgress => p.shadow ?? { pos: 0, said: [] }
+
+/** Phrase atteinte (reprise) et, si `said`, phrase dite (enregistrée ou cochée « je l'ai dite »). */
+export function saveShadow(id: string, pos: number, said?: string, base: BarzaDB = db) {
+  return patch(id, (p) => {
+    const sh = shadowOf(p)
+    return { ...p, shadow: { ...sh, pos, said: said && !sh.said.includes(said) ? [...sh.said, said] : sh.said } }
+  }, base)
+}
+
+/** Fin du mode Répéter : repère « répétée » (date de la première fin) et reprise remise au début. Ni XP ni lei. */
+export function finishShadow(id: string, now = new Date(), base: BarzaDB = db) {
+  return patch(id, (p) => {
+    const sh = shadowOf(p)
+    return { ...p, shadow: { ...sh, pos: 0, doneAt: sh.doneAt ?? now } }
+  }, base)
+}
+
+/** Garde le dernier essai d'une phrase (remplace le précédent). */
+export async function saveRecording(ref: string, audio: Blob, extra: { peaks?: number[]; ms?: number } = {}, now = new Date(), base: BarzaDB = db) {
+  const prev = await base.recordings.get(ref)
+  const rec: Recording = { id: ref, sentenceRef: ref, audio, at: now, ...extra, tries: (prev?.tries ?? 0) + 1 }
+  await base.recordings.put(rec)
+  return rec
+}
+
+export function storyRecordings(storyId: string, base: BarzaDB = db): Promise<Recording[]> {
+  return base.recordings.where('sentenceRef').startsWith(`${storyId}#`).toArray()
+}
+
+/** Efface mes enregistrements d'une histoire (les phrases dites restent comptées). */
+export function deleteStoryRecordings(storyId: string, base: BarzaDB = db) {
+  return base.recordings.where('sentenceRef').startsWith(`${storyId}#`).delete()
 }
 
 export { addableRefs }
