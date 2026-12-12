@@ -9,7 +9,7 @@ import { newCard } from '../src/engine/srs'
 import { attemptBase, scoreDay } from '../src/engine/xp'
 import { seededRng } from '../src/engine/quiz'
 import { BarzaDB } from '../src/db/db'
-import { addStoryWords, deleteStoryRecordings, finishShadow, finishStory, saveRecording, saveShadow, storyRecordings, wordStates, loadStoriesProgress, recordStoryAnswer, saveStoryPos, touchWord } from '../src/db/histoires-data'
+import { addStoryWords, deleteStoryRecordings, rateRecording, finishShadow, finishStory, saveRecording, saveShadow, storyRecordings, wordStates, loadStoriesProgress, recordStoryAnswer, saveStoryPos, touchWord } from '../src/db/histoires-data'
 import { BACKUP_TABLES } from '../src/db/backup'
 import { collectEvents } from '../src/db/xp-data'
 import { syncEmbeddedPacks } from '../src/db/reviews'
@@ -235,6 +235,19 @@ describe('mode Répéter (shadowing, v0.16.2)', () => {
     await deleteStoryRecordings(story.id, base)
     expect(await storyRecordings(story.id, base)).toEqual([])
     expect(await base.recordings.count()).toBe(1)
+  })
+  it('étoiles : mon avis sur le dernier essai (1-5), effacé au nouvel essai, hors progression', async () => {
+    const base = await fresh()
+    const [a] = shadowLines(story)
+    await saveRecording(a.ref, new Blob(['un']), {}, new Date(1), base)
+    expect(await rateRecording(a.ref, 4, base)).toBe(4)
+    expect(await rateRecording(a.ref, 9, base)).toBe(5)
+    expect((await base.recordings.get(a.ref))?.stars).toBe(5)
+    await saveRecording(a.ref, new Blob(['deux']), {}, new Date(2), base)
+    expect((await base.recordings.get(a.ref))?.stars).toBeUndefined()
+    expect(await base.attempts.count()).toBe(0)
+    expect(await base.xpLog.count()).toBe(0)
+    expect((await loadStoriesProgress(base))[story.id]).toBeUndefined()
   })
   it('les enregistrements restent hors de la sauvegarde exportée', () => {
     expect(BACKUP_TABLES as readonly string[]).not.toContain('recordings')

@@ -117,6 +117,13 @@ export async function saveRecording(ref: string, audio: Blob, extra: { peaks?: n
   return rec
 }
 
+/** Mon avis (1-5 étoiles) sur le dernier essai d'une phrase : indicatif, hors progression, effacé au nouvel essai. */
+export async function rateRecording(ref: string, stars: number, base: BarzaDB = db) {
+  const n = Math.min(5, Math.max(1, Math.round(stars)))
+  await base.recordings.update(ref, { stars: n })
+  return n
+}
+
 export function storyRecordings(storyId: string, base: BarzaDB = db): Promise<Recording[]> {
   return base.recordings.where('sentenceRef').startsWith(`${storyId}#`).toArray()
 }

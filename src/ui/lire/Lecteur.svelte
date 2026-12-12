@@ -379,7 +379,7 @@
     </div>
     <a class="rep" href={`#/lire/repeter/${encodeURIComponent(story.id)}`}>
       <span class="rmic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg></span>
-      <span class="col"><span class="r-t">Répéter à voix haute</span><span class="muted s13">{shadowLines(story).length} phrases : écoute, répète, compare ta voix. Sans note.</span></span>
+      <span class="col"><span class="r-t">Répéter à voix haute</span><span class="muted s13">{shadowLines(story).length} phrases : écoute, répète, compare ta voix, puis donne-toi de 1 à 5 étoiles.</span><span class="muted s12">Pas de notation enregistrée dans ta progression, juste une évaluation à titre indicatif. Ta voix est stockée seulement sur ton téléphone.</span></span>
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
     </a>
     <div class="words">

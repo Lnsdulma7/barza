@@ -79,9 +79,10 @@ export interface CanDo { id: string; at: Date; by?: 'app' | 'moi'; off?: boolean
 export interface JournalEntry { id: string; prompt?: string; text: string; correction?: string; createdAt: Date; updatedAt: Date }
 /**
  * Enregistrement de ma voix (shadowing, v0.16.2) : un seul par phrase (id = sentenceRef, le nouvel essai remplace l'ancien).
- * Hors sauvegarde exportée (choix de Léo). `peaks` : silhouette 0-1 pour l'affichage, `ms` : durée.
+ * Hors sauvegarde exportée (choix de Léo). `peaks` : silhouette 0-1 pour l'affichage, `ms` : durée,
+ * `stars` : mon avis sur l'essai (1-5), indicatif, jamais compté dans la progression.
  */
-export interface Recording { id: string; sentenceRef: string; audio: Blob; at: Date; peaks?: number[]; ms?: number; tries?: number }
+export interface Recording { id: string; sentenceRef: string; audio: Blob; at: Date; peaks?: number[]; ms?: number; tries?: number; stars?: number }
 export interface Settings {
   id: 'me'
   sounds: boolean
