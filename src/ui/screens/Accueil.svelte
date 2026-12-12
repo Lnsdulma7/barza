@@ -22,6 +22,9 @@
   import FilDuJour from '../jour/FilDuJour.svelte'
   import EncoreMots from '../jour/EncoreMots.svelte'
   import { cheminLive } from '../jour/store'
+  import { doneScenes, SCENES } from '../../db/jour-data'
+  import { pickScene } from '../../engine/jour'
+  import { db } from '../../db/db'
   import { startApprendre } from '../jour/apprendre'
   import { JOUR_DUE_MAX, JOUR_NEW } from '../../engine/jour'
   import { onMount } from 'svelte'
@@ -87,7 +90,8 @@
 
   // Bulle de Barza : elle annonce l'étape suivante du chemin du jour (le bouton est dans le fil, juste dessous).
   let nudge = $derived<{ ro: string; fr: string } | null>(
-    step === 'apprendre' ? { ro: 'Bravo! Acum, puțină gramatică?', fr: 'Bravo ! Un peu de grammaire, maintenant ?' }
+    step === 'apprendre' && ($chemin?.state.apprendre ?? 0) >= 1 ? { ro: 'Bine! Acum, puțină conjugare?', fr: 'Bien ! Un peu de conjugaison, maintenant ?' }
+    : step === 'apprendre' ? { ro: 'Bravo! Acum, puțină gramatică?', fr: 'Bravo ! Un peu de grammaire, maintenant ?' }
     : step === 'quiz' ? { ro: 'Un quiz scurt, ca să fixăm tot?', fr: 'Un petit quiz pour tout fixer ?' }
     : null,
   )
@@ -100,6 +104,11 @@
     : today > 0 ? ['Hai, încă puțin!', 'Allez, encore un peu !']
     : ['Hai, începem!', 'Allez, on commence !'],
   )
+  // Allié de la prochaine scène, pour « Découvrir 5 nouveaux mots ? ».
+  const nextScene = liveQuery(async () => {
+    const [cards, done] = await Promise.all([db.cards.toArray(), doneScenes()])
+    return pickScene(SCENES, cards, done)?.scene.lines[0]?.who ?? null
+  })
   const encore = () => go('accueil', `jour/encore/${Date.now()}`)
   let jourCta = $derived({
     t: 'Session du jour',
@@ -198,7 +207,7 @@
       <div class="h-txt">
         <div class="bubble"><span lang="ro" class="b-ro">{bubble[0]}</span><span class="muted s13">{bubble[1]}</span></div>
         <span class="xp muted s13">
-          {#if reached}<b class="xp-n">Objectif atteint</b> · le reste compte quand même
+          {#if reached}<b class="xp-n atteint">Objectif du jour (XP) atteint.</b> Tes prochains succès comptent quand même dans ta progression.
           {:else}<b class="xp-n">{today} / {goal} XP</b> · {streak?.todayValidated ? 'série validée' : `série validée dès ${STREAK_MIN_XP}`}{/if}
         </span>
       </div>
@@ -209,7 +218,7 @@
         apprendre={startApprendre} quiz={() => go('reviser', 'quiz')}
         fini={{ t: 'Continuer quand même', s: 'Encore 5 mots · leçons · quiz', go: encore }} />
       {#if step === 'apprendre' || step === 'quiz'}
-        <EncoreMots day={$chemin.state.day} jour={$chemin.state.jour} onclick={encore} />
+        <EncoreMots day={$chemin.state.day} jour={$chemin.state.jour} who={$nextScene ?? undefined} onclick={encore} />
       {/if}
     {/if}
 
@@ -269,6 +278,7 @@
   .bubble::before { content: ''; position: absolute; left: -7px; top: 20px; border-style: solid; border-width: 7px 8px 7px 0; border-color: transparent var(--surface-2) transparent transparent; }
   .b-ro { font-size: 16px; font-weight: 700; }
   .xp { padding-left: 4px; }
+  .atteint { display: block; margin-bottom: 2px; }
   .xp-n { color: var(--text); font-family: var(--font-title); font-size: 17px; }
   .today { display: flex; flex-direction: column; gap: 4px; text-align: left; background: var(--accent-btn); color: #fff; border: 0; border-radius: var(--radius); padding: 18px 20px; box-shadow: 0 4px 0 rgba(0,0,0,.35); cursor: pointer; }
   .t-t { font-family: var(--font-title); font-size: 22px; font-weight: 700; }
