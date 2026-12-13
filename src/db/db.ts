@@ -26,6 +26,8 @@ export interface Attempt {
   at: Date
   /** Depuis la v0.12.7 : temps de réflexion (ms, audio exclu) pour la note de fin d'exercice. */
   ms?: number
+  /** Depuis la v0.16.3 : bonus « piment » en % (sablier, ardei iute…) d'une bonne réponse. */
+  boost?: number
 }
 export interface ErrorEntry { id: string; itemId: string; kind: string; count: number; lastAt: Date; note?: string }
 /**

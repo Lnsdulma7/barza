@@ -29,6 +29,11 @@ export const chrono = {
       pauseAt = 0
     }
   },
+  /** Temps de réflexion écoulé (ms, audio exclu) sans arrêter le chrono : sablier (v0.16.3). `undefined` à l'arrêt. */
+  peek(now = clock()): number | undefined {
+    if (!running) return undefined
+    return Math.max(0, now - t0 - paused - (pauseAt ? now - pauseAt : 0))
+  },
   /** Temps de réflexion en ms (audio exclu), puis remise à zéro. */
   take(now = clock()): number | undefined {
     if (!running) return undefined

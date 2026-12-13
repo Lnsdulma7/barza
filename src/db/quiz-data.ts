@@ -1,6 +1,7 @@
 // Quiz côté base locale : réglages de R5, tentatives, journal d'erreurs, effet sur les révisions.
 import { addToReviews, DEFAULT_QUIZ_CONFIG, type Question, type QuizConfig, type Verdict } from '../engine/quiz'
 import { cardId } from '../engine/srs'
+import { boostField } from '../engine/piment'
 import { db, DEFAULT_SETTINGS, type BarzaDB } from './db'
 import { chrono } from '../engine/chrono'
 
@@ -23,7 +24,7 @@ export async function saveQuizConfig(quiz: QuizConfig, base: BarzaDB = db) {
 export async function recordQuizAnswer(q: Question, verdict: Verdict, answer: string, now = new Date(), base: BarzaDB = db, ms = chrono.take()): Promise<boolean> {
   let queued = false
   await base.transaction('rw', [base.attempts, base.errors, base.cards], async () => {
-    await base.attempts.add({ itemId: q.itemId, exercise: q.kind, correct: verdict !== 'faux', answer, verdict, expected: q.answer, at: now, ms })
+    await base.attempts.add({ itemId: q.itemId, exercise: q.kind, correct: verdict !== 'faux', answer, verdict, expected: q.answer, at: now, ms, ...boostField(verdict) })
     if (verdict !== 'juste') {
       const id = `${q.itemId}|${q.kind}${verdict === 'presque' ? '|diacritiques' : ''}`
       const prev = await base.errors.get(id)
