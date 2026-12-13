@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.17.0 — 2026-12-13
+
+Accueil plus aéré, nouvelle barre de navigation et Profil repensé, d'après les maquettes du lot 20 validées par Léo (accueil A « Respiration », barre N1 « Brodé pixel », fondu montant, Profil P).
+
+- Profil quitte la barre de navigation : il s'ouvre depuis une pastille ronde avec Barza, en haut à gauche de l'accueil, sur la ligne des flammes et du cœur. « Bună ziua » descend d'un cran.
+- Barre à 4 onglets (Accueil, Réviser, Apprendre, Lire & parler) avec des icônes en pixel art : maison moldave au toit brodé, cartes, livre et plume, bulle. L'onglet actif prend ses couleurs, grandit un peu et a un point de croix dessous.
+- Accueil : beaucoup plus d'espace entre les blocs, un petit titre par section (Pour le plaisir, Ta route, Ta garde-robe), le Jeu du jour et le voyage en pleine largeur, le coffre sous le voyage, et Boutique et Vestiaire côte à côte tout en bas, illustrés par un étal du marché et une armoire peinte.
+- Les sections montent doucement en apparaissant quand on fait défiler (une seule fois, rien si « Réduire les animations »).
+- La bulle de Barza propose la conjugaison dès que la grammaire du jour est faite (elle parlait encore de grammaire).
+- Objectif atteint : « Objectif du jour (XP) atteint. Tes prochains succès comptent quand même dans ta progression. »
+- « Encore 5 mots » devient « Découvrir 5 nouveaux mots ? », avec « Tes alliés discutent dans cette nouvelle scène. » : un allié de la prochaine scène remplace la croix dorée, et un reflet brillant passe dessus.
+- Profil repensé : Barza en grand avec ton titre et ton rang, grandes tuiles de chiffres, tes lei, Boutique et Vestiaire illustrés, la progression en grille de grandes tuiles, puis les réglages et la sauvegarde. Un lien « Accueil » en haut ramène à l'accueil.
+
 ## 0.16.2 — 2026-12-11
 
 Shadowing : le mode « Répéter » des histoires, d'après les maquettes du lot 19 (L7 à L11) et les choix de Léo (mode dédié par histoire, dernier essai gardé par phrase, hors sauvegarde, pas d'XP).

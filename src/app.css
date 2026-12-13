@@ -122,3 +122,9 @@ button { font: inherit; color: inherit; }
     linear-gradient(315deg, var(--accent) 25%, transparent 25%) 0 0 / 8px 8px,
     linear-gradient(45deg, var(--accent) 25%, transparent 25%) 0 0 / 8px 8px;
 }
+
+/* Fondu montant au défilement (lot 20) : voir ui/reveal.ts. */
+.rv { opacity: 0; transform: translateY(22px); transition: opacity .55s ease, transform .55s cubic-bezier(.2, .8, .3, 1); }
+.rv.rv-in { opacity: 1; transform: none; }
+:root.reduce-motion .rv { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .rv { opacity: 1; transform: none; } }

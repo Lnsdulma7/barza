@@ -32,6 +32,8 @@
   import { drink, syncChests } from '../../db/objets-data'
   import { syncSucces } from '../../db/succes-data'
   import { count, PLUME_GAIN } from '../../engine/objets'
+  import BoutiqueVestiaire from '../boutique/BoutiqueVestiaire.svelte'
+  import { reveal } from '../reveal'
 
   const ctx = liveQuery(() => loadReviewContext())
   const xp = xpLive()
@@ -122,12 +124,17 @@
   }
 </script>
 
+{#snippet ruban()}
+    <a class="ruban" use:reveal href={`#/profil/coffre/${encodeURIComponent(chest.key)}`}>
+      <img src={objetIcon('coffre')} alt="" width="30" height="30" class="px" />
+      <span class="r-txt"><b>{inv.coffres.length > 1 ? `${inv.coffres.length} coffres à ouvrir` : `${chest.label} à ouvrir`}</b> <span class="muted">· {chest.origin}</span></span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+    </a>
+{/snippet}
+
 <section class="home">
   <div class="head">
-    <div class="hello">
-      <span class="muted s13">{dateLabel}</span>
-      <h1 lang="ro">{greet}, Léo</h1>
-    </div>
+    <a class="avatar" href="#/profil" aria-label="Profil"><Cigogne humeur="contente" taille={48} /></a>
     {#if streak}
       <div class="pills">
         <a class="pill" href="#/accueil/calendrier" class:hi={streak.todayValidated} aria-label="Série de {streak.streak} jour{streak.streak > 1 ? 's' : ''} : ouvrir le calendrier">
@@ -140,6 +147,10 @@
         {/if}
       </div>
     {/if}
+  </div>
+  <div class="hello">
+    <span class="muted s13">{dateLabel}</span>
+    <h1 lang="ro">{greet}, Léo</h1>
   </div>
   <div class="frise" aria-hidden="true"></div>
 
@@ -159,13 +170,7 @@
 
   {#if fete}<FeteCard occ={fete} />{/if}
 
-  {#if chest}
-    <a class="ruban" href={`#/profil/coffre/${encodeURIComponent(chest.key)}`}>
-      <img src={objetIcon('coffre')} alt="" width="30" height="30" class="px" />
-      <span class="r-txt"><b>{inv.coffres.length > 1 ? `${inv.coffres.length} coffres à ouvrir` : `${chest.label} à ouvrir`}</b> <span class="muted">· {chest.origin}</span></span>
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
-    </a>
-  {/if}
+  {#if chest && pause}{@render ruban()}{/if}
 
   {#if pause && h}
     <div class="card pause">
@@ -229,18 +234,28 @@
       </a>
     {/if}
 
-    <div class="grow"></div>
-    <div class="tiles">
-      <CarteJeu />
-      <StageStrip tile />
-    </div>
+    <span class="lab" use:reveal>Pour le plaisir</span>
+    <div class="sec" use:reveal><CarteJeu /></div>
+    <span class="lab" use:reveal>Ta route</span>
+    <div class="sec" use:reveal><StageStrip tile /></div>
+    {#if chest}{@render ruban()}{/if}
+    <span class="lab" use:reveal>Ta garde-robe</span>
+    <div class="sec" use:reveal><BoutiqueVestiaire /></div>
   {/if}
 </section>
 
 <style>
-  .home { display: flex; flex-direction: column; gap: 14px; min-height: calc(100dvh - var(--tabbar-h) - 48px - env(safe-area-inset-top)); }
-  .head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 4px; }
-  .hello { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  /* Accueil A « Respiration » (lot 20, VALIDÉ le 2026-12-12) : plus d'espace, un petit titre par bloc, ~2 écrans. */
+  .home { display: flex; flex-direction: column; gap: 14px; padding-bottom: 24px; min-height: calc(100dvh - var(--tabbar-h) - 48px - env(safe-area-inset-top)); }
+  .head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 2px; min-height: 44px; }
+  .avatar { width: 44px; height: 44px; flex: none; border-radius: 999px; background: var(--surface); border: 1.5px solid var(--ocre); display: grid; place-items: center; overflow: hidden; }
+  .avatar :global(svg), .avatar :global(img) { margin-top: 12px; }
+  .hello { display: flex; flex-direction: column; gap: 2px; min-width: 0; margin-top: 10px; }
+  .frise { margin-bottom: 20px; }
+  .lab { margin-top: 34px; margin-bottom: -4px; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .sec { display: flex; flex-direction: column; }
+  .home > .ruban { margin-top: 2px; }
+  .home :global(.fil) { margin-top: 26px; }
   .hello h1 { margin: 0; font-size: 24px; font-weight: 700; }
   .pills { display: flex; gap: 8px; flex: none; }
   .pill { display: flex; align-items: center; gap: 4px; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 10px; font-weight: 700; font-size: 14px; }
@@ -288,5 +303,4 @@
   .m-txt { flex: 1; display: flex; flex-direction: column; gap: 2px; }
   .m-t { font-size: 15px; font-weight: 600; }
   /* En bas, à portée de pouce : Jeu du jour (vert vigne) et étape du voyage. */
-  .tiles { display: flex; gap: 10px; }
 </style>
