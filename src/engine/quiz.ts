@@ -449,6 +449,17 @@ export function answerQuiz(s: QuizState, verdict: Verdict, retried = false): Qui
   return next
 }
 
+/**
+ * Épée (v0.16.3) : la question en tête est sautée pour de bon. Elle ne compte ni dans les réponses, ni dans le total
+ * (une question jamais posée sort du total ; un retour d'erreur reste compté comme raté).
+ */
+export function skipQuiz(s: QuizState): QuizState {
+  const [head, ...rest] = s.queue
+  if (!head) return s
+  const fresh = !isRetry(head) && !s.answered.includes(head.key)
+  return { ...s, queue: rest, total: fresh ? s.total - 1 : s.total }
+}
+
 /** La question en tête est-elle un retour (déjà posée une fois) ? */
 export function isRetry(q: Question): boolean {
   return q.key.endsWith('+')

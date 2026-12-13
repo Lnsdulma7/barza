@@ -25,6 +25,9 @@
   import PlusDeCoeurs from '../coeurs/PlusDeCoeurs.svelte'
   import PerteCoeur from '../coeurs/PerteCoeur.svelte'
   import ObjetsBarre from '../objets/ObjetsBarre.svelte'
+  import Sablier from '../objets/Sablier.svelte'
+  import { TIMEOUT_TEXT } from '../objets/session.svelte'
+  import { sablierMs, strictVerdict } from '../../engine/piment'
   import FantomeChip from '../succes/FantomeChip.svelte'
   import ProtectionMsg from '../objets/Protection.svelte'
   import { ObjetsSession } from '../objets/session.svelte'
@@ -116,7 +119,10 @@
     record = (await loadConjSettings('sprintRecord', { best: 0 })).best
     start()
   })
-  onDestroy(() => clearInterval(timer))
+  onDestroy(() => {
+    clearInterval(timer)
+    obj.reset()
+  })
 
   let since = $state(new Date())
 
@@ -137,6 +143,32 @@
     reste = await loseHeart()
     return false
   }
+  // v0.16.3 : épée (tableau, roulette, choix du temps ; jamais en sprint ni en boss), sablier vide, aiguille.
+  let timedOut = $state(false)
+  let swordMsg = $state(false)
+  let aiguille = $derived(obj.has('aiguille'))
+  function onSword() {
+    chrono.take()
+    swordMsg = true
+    total -= 1
+    if (mode === 'tableau') {
+      tables = tables.filter((_, i) => i !== index)
+      if (index >= tables.length) finished = true
+      else loadTable()
+    } else if (mode === 'choix') {
+      choices = choices.filter((_, i) => i !== index)
+      picked = undefined
+      if (index >= choices.length) finished = true
+    } else if (index >= total) finished = true
+    else nextPrompt()
+  }
+  function onTimeout() {
+    timedOut = true
+    if (mode === 'tableau') void validateTable(true)
+    else if (mode === 'choix') void validateChoice(true)
+    else void validateSingle(true)
+  }
+
   // Pendant un sprint, pas d'interruption : la fenêtre ne s'ouvre qu'avant la première réponse (chrono arrêté).
   let waiting = $derived(mode === 'tableau' ? !cellVerdicts : mode === 'sprint' ? answered === 0 : !verdict)
   $effect(() => {
@@ -206,14 +238,15 @@
     if ((!tableReady && !giveUp) || cellVerdicts || !current || !currentTense) return
     // « Je ne sais pas » : les cases vides comptent comme ratées, les autres sont corrigées.
     gaveUp = giveUp
-    cellVerdicts = cells.map((c, i) => (typedCells[i].trim() ? gradeForm(typedCells[i], c.accepted) : 'faux'))
+    swordMsg = false
+    cellVerdicts = cells.map((c, i) => (typedCells[i].trim() && !timedOut ? strictVerdict(gradeForm(typedCells[i], c.accepted), aiguille) : 'faux'))
     const ok = cellVerdicts.filter((v) => v !== 'faux').length
     answered += cells.length
     correct += ok
     const allGood = cellVerdicts.every((v) => v === 'juste')
     combo = allGood ? combo + 1 : 0
     bestCombo = Math.max(bestCombo, combo)
-    title = verdictTitle(allGood ? 'juste' : 'faux', combo)
+    title = timedOut ? { text: 'Temps écoulé', tone: 'faux' } : verdictTitle(allGood ? 'juste' : 'faux', combo)
     cells.forEach((c, i) => {
       if (cellVerdicts![i] === 'faux') misses = [...misses, { wrong: typedCells[i], right: c.expected, what: `${current!.inf} · ${TENSE_BY_ID[currentTense!].au} · ${c.person}` }]
     })
@@ -226,6 +259,7 @@
     // « Continuer » coupe net la récitation (retour de Léo, 2026-12-10).
     stopSpeech()
     gaveUp = false
+    timedOut = false
     reste = undefined
     prot = undefined
     index += 1
@@ -239,6 +273,7 @@
     typed = ''
     verdict = null
     gaveUp = false
+    timedOut = false
     if (mode !== 'sprint') { reste = undefined; prot = undefined }
     if (mode === 'boss') prompt = prompts[boss.index] ?? null
     else prompt = randomPrompt(verbs, cfg!.tenses, rng, prompt ?? undefined)
@@ -254,7 +289,8 @@
     if (!prompt || verdict || (!typed.trim() && !giveUp)) return
     if (giveUp) typed = ''
     gaveUp = giveUp
-    const v: Verdict = giveUp ? 'faux' : gradeForm(typed, prompt.accepted)
+    swordMsg = false
+    const v: Verdict = giveUp ? 'faux' : strictVerdict(gradeForm(typed, prompt.accepted), aiguille && mode !== 'boss')
     const what = `${prompt.inf} · ${TENSE_BY_ID[prompt.tense].au} · ${prompt.person}`
     answered += 1
     if (v !== 'faux') correct += 1
@@ -275,7 +311,7 @@
       nextPrompt()
       return
     }
-    title = verdictTitle(v, combo, { gaveUp: giveUp })
+    title = timedOut ? { text: 'Temps écoulé', tone: 'faux' } : verdictTitle(v, combo, { gaveUp: giveUp })
     verdict = v
     if (mode === 'boss') {
       boss = answerBoss(boss, v, total, saved)
@@ -324,21 +360,23 @@
   }
 
   // ————— Choix du temps —————
-  async function validateChoice() {
-    if (!q || picked === undefined || verdict) return
-    const v: Verdict = picked === q.answerIndex ? 'juste' : 'faux'
+  async function validateChoice(timeout = false) {
+    if (!q || (picked === undefined && !timeout) || verdict) return
+    swordMsg = false
+    const v: Verdict = !timeout && picked === q.answerIndex ? 'juste' : 'faux'
     verdict = v
     answered += 1
     if (v === 'juste') correct += 1
     combo = v === 'juste' ? combo + 1 : 0
     bestCombo = Math.max(bestCombo, combo)
-    title = verdictTitle(v, combo)
+    title = timeout ? { text: 'Temps écoulé', tone: 'faux' } : verdictTitle(v, combo)
     answerFeedback(v)
+    const pickedText = picked === undefined ? '' : q.options[picked]
     if (v === 'faux') {
-      misses = [...misses, { wrong: q.options[picked], right: q.options[q.answerIndex], what: q.before + '…' }]
+      misses = [...misses, { wrong: pickedText, right: q.options[q.answerIndex], what: q.before + '…' }]
       heartMiss()
     }
-    if (q.verbId && q.tense) recordForm({ verbId: q.verbId, tense: q.tense, expected: q.accepted[0] }, 'choix', v, q.options[picked])
+    if (q.verbId && q.tense) recordForm({ verbId: q.verbId, tense: q.tense, expected: q.accepted[0] }, 'choix', v, pickedText)
   }
 
   function nextChoice() {
@@ -346,6 +384,7 @@
     index += 1
     picked = undefined
     verdict = null
+    timedOut = false
     reste = undefined
     prot = undefined
     if (index >= total) finished = true
@@ -404,6 +443,15 @@
     <button class="cj-listen" aria-label="Écouter" onclick={() => speakRo(text)}>
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--ocre)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
     </button>
+  {/if}
+{/snippet}
+
+{#snippet extras(key: string | undefined, limit: number)}
+  {#if swordMsg}
+    <div class="note-obj" role="status"><img src={objetIcon('epee')} alt="" width="22" height="22" /><span><b>Question tranchée à l’épée.</b> Ni XP, ni cœur perdu, ni effet sur la note.</span></div>
+  {/if}
+  {#if obj.has('sablier') && key}
+    <Sablier limitMs={limit} qKey={key} running={!gate && !confirmExit} onexpire={onTimeout} />
   {/if}
 {/snippet}
 
@@ -489,7 +537,8 @@
     </div>
     <div class="meta"><span class="meta-l"><span class="muted small12">{cfg?.title && cfg.title !== 'Tableau' ? `Tableau · ${cfg.title}` : 'Tableau'}</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={14} />{/if}</span><Combo {since} /></div>
     <div class="ghost-l"><FantomeChip kind="conjugaison" {since} tick={answered} /></div>
-    <ObjetsBarre {obj} started={answered > 0} lanternOk={false} />
+    <ObjetsBarre {obj} qKey={cellVerdicts ? undefined : `t${index}`} started={answered > 0} lanternOk={false} onsword={onSword} place="conjugaison" />
+    {@render extras(cellVerdicts ? undefined : `t${index}-${current.id}`, sablierMs('conj-tableau:') * cells.length)}
     <div class="ask">
       <span class="muted small14">Conjugue au <b class="ocre">{TENSE_BY_ID[currentTense].au}</b></span>
       <div class="verb"><span lang="ro" class="inf">{current.inf}</span><span class="muted">{current.fr}</span></div>
@@ -516,7 +565,7 @@
       {@const ok = cellVerdicts.filter((v) => v !== 'faux').length}
       <div class="panel" class:bad={ok < cells.length} class:excellent={title?.tone === 'excellent'} role="status">
         <div class="panel-top"><span class="score">{ok} sur {cells.length}</span>{@render listen(cells.map((c) => c.expected).join(', '))}</div>
-        {#if reste !== undefined}<PerteCoeur {reste} />{/if}{#if prot}<ProtectionMsg by={prot} />{/if}
+        {#if timedOut}<span class="small14">{TIMEOUT_TEXT}</span>{/if}{#if reste !== undefined}<PerteCoeur {reste} />{/if}{#if prot}<ProtectionMsg by={prot} />{/if}
         {#if ok < cells.length}
           <p class="small14">Les formes ratées vont au journal d'erreurs, et ce tableau reviendra plus tôt.</p>
         {:else if cellVerdicts.some((v) => v === 'presque')}
@@ -547,7 +596,8 @@
     </div>
     <div class="meta"><span class="meta-l"><span class="muted small12">Choix du temps en contexte</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={14} />{/if}</span><Combo {since} /></div>
     <div class="ghost-l"><FantomeChip kind="conjugaison" {since} tick={answered} /></div>
-    <ObjetsBarre {obj} started={answered > 0} lanternOk={false} />
+    <ObjetsBarre {obj} qKey={verdict ? undefined : `c${index}`} started={answered > 0} lanternOk={false} onsword={onSword} place="conjugaison" />
+    {@render extras(verdict ? undefined : `c${index}-${q.before}`, sablierMs('conj-choix'))}
     <div class="ask">
       <span class="muted small14">Choisis la forme qui convient</span>
       <p lang="ro" class="sentence">{q.before}<span class="hole" class:ok={!!verdict}>{verdict ? q.options[q.answerIndex] : picked !== undefined ? q.options[picked] : ' '}</span>{q.after}</p>
@@ -557,8 +607,8 @@
     {#if verdict}
       <div class="panel" class:bad={verdict === 'faux' && !gaveUp} class:mid={verdict === 'presque'} class:excellent={title?.tone === 'excellent'} class:abandon={gaveUp} role="status">
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
-        {#if reste !== undefined}<PerteCoeur {reste} />{/if}{#if prot}<ProtectionMsg by={prot} />{/if}
-        {#if verdict === 'faux'}<span class="small14">Ta réponse : <s lang="ro">{q.options[picked!]}</s></span>{/if}
+        {#if timedOut}<span class="small14">{TIMEOUT_TEXT}</span>{/if}{#if reste !== undefined}<PerteCoeur {reste} />{/if}{#if prot}<ProtectionMsg by={prot} />{/if}
+        {#if verdict === 'faux' && picked !== undefined}<span class="small14">Ta réponse : <s lang="ro">{q.options[picked]}</s></span>{/if}
         <div class="expected"><span class="grow2"><span lang="ro" class="bold">{q.before}{q.options[q.answerIndex]}{q.after}</span><span class="muted small14">{q.fr}</span></span>{@render listen(q.before + q.options[q.answerIndex] + q.after)}</div>
         {#if q.explain}<p class="small14">{q.explain}</p>{/if}
         <button class="btn block cj-big" onclick={nextChoice}>Continuer</button>
@@ -569,7 +619,7 @@
           <button role="radio" aria-checked={picked === i} class="choice" class:sel={picked === i} lang="ro" onclick={() => (picked = i)}>{o}</button>
         {/each}
       </div>
-      <div class="bottom"><button class="btn block cj-big" disabled={picked === undefined} onclick={validateChoice}>Valider</button></div>
+      <div class="bottom"><button class="btn block cj-big" disabled={picked === undefined} onclick={() => validateChoice()}>Valider</button></div>
     {/if}
   </section>
 {:else if prompt}
@@ -593,7 +643,12 @@
           <span class="muted small12">Erreurs <b class="accent-t">{BOSS_HEARTS - boss.hearts}</b> / {BOSS_HEARTS}</span>
         {:else}<Combo {since} />{/if}
       </div>
-      <ObjetsBarre {obj} started={answered > 0} lanternOk={false} />
+      {#if mode === 'roulette'}
+        <ObjetsBarre {obj} qKey={verdict ? undefined : `r${answered}`} started={answered > 0} lanternOk={false} onsword={onSword} place="conjugaison" />
+        {@render extras(verdict ? undefined : `r${answered}-${prompt.inf}-${prompt.tense}-${prompt.person}`, sablierMs('conj-roulette'))}
+      {:else}
+        <ObjetsBarre {obj} started={answered > 0} lanternOk={false} />
+      {/if}
     {/if}
 
     {#if mode === 'roulette'}
@@ -635,7 +690,7 @@
     {#if verdict}
       <div class="panel" class:bad={verdict === 'faux' && !gaveUp} class:mid={verdict === 'presque'} class:excellent={title?.tone === 'excellent'} class:abandon={gaveUp} role="status">
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
-        {#if reste !== undefined}<PerteCoeur {reste} />{/if}{#if prot}<ProtectionMsg by={prot} />{/if}
+        {#if timedOut}<span class="small14">{TIMEOUT_TEXT}</span>{/if}{#if reste !== undefined}<PerteCoeur {reste} />{/if}{#if prot}<ProtectionMsg by={prot} />{/if}
         {#if verdict !== 'juste' && !gaveUp}<span class="small14">Ta réponse : <s lang="ro">{typed}</s></span>{/if}
         <div class="expected"><span class="grow2"><span class="muted small12">{verdict === 'juste' ? 'Réponse' : 'Réponse attendue'}</span><span lang="ro" class="bold">{prompt.expected}</span>{#if prompt.accepted.length > 1}<span lang="ro" class="muted small12">aussi : {prompt.accepted.filter((a) => a !== prompt!.expected).join(', ')}</span>{/if}</span>{@render listen(prompt.expected)}</div>
         {#if verdict === 'presque'}<p class="small14">Juste, attention aux diacritiques.{mode === 'boss' ? ' Pas de cœur perdu.' : ''}</p>{/if}

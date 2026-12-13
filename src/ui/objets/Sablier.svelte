@@ -14,7 +14,7 @@
     onexpire: () => void
   } = $props()
 
-  let left = $state(limitMs)
+  let left = $state(0)
   let fired = ''
   const tick = setInterval(() => {
     if (!running) return
