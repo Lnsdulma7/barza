@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.16.3 — 2026-12-13
+
+Retours d'exercice plus vivants (demande de Léo du 2026-12-12 ; choix : cœurs rendus à 75 %, pack de vibrations complet, consigne en bulle de Barza).
+
+- Vibrations plus franches partout : l'API ne règle que la durée, donc des impulsions environ deux fois plus longues. Nouveaux moments : petit tap sur une bonne réponse et une paire trouvée, coup lourd quand on perd un cœur, boss touché, 5 dernières secondes du sprint, bond de Vulpița.
+- Combo : à chaque bonne réponse de la série, la pastille rebondit et un reflet la traverse ; tous les 5 d'affilée (5, 10, 15…), Barza surgit au centre avec rayons, étincelles, confettis et « Cinci la rând! », plus la vibration du combo. Aussi dans la session du jour et au Marché.
+- « Excellent ! » : son propre, un poil plus long, et confettis qui partent du bouton Valider.
+- Son de réponse parfois très faible : sur Android, la voix roumaine qui parle encore baisse le volume des autres sons. Elle est désormais coupée juste avant un son de réponse ou de fin.
+- Marché : corrections variées (fini le « Juste » figé), Vulpița réagit à chaque réponse (bond et réplique en roumain, ou mine déçue), son propre et bond de joie à l'ouverture du jeu du jour. Nouveau tableau des nombres (1 à 100, formes orales, pièges 13/30, « de » à partir de 20) ouvrable depuis l'accueil du jeu et après chaque erreur, sans quitter le client.
+- Un test refuse désormais tout titre de correction écrit en dur dans un écran : tout passe par praise.ts (Marché, histoires, récupération des cœurs corrigés).
+- Cœurs : à 75 % de bonnes réponses ou plus en fin de quiz, leçon ou séance de conjugaison, les cœurs perdus sont rendus. Les boss ne changent pas.
+- Paires : la tuile trouvée saute et passe au vert avant de griser ; la voix dit le mot roumain une seule fois, au match ; plus de « 4 paires sur 5 ».
+- Consigne et question : Barza pose la consigne dans sa bulle, la question est seule, grande et centrée (quiz, grammaire, conjugaisons, session du jour, récupération des cœurs).
+
 ## 0.16.2 — 2026-12-11
 
 Shadowing : le mode « Répéter » des histoires, d'après les maquettes du lot 19 (L7 à L11) et les choix de Léo (mode dédié par histoire, dernier essai gardé par phrase, hors sauvegarde, pas d'XP).

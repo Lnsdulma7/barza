@@ -508,7 +508,7 @@
   .hole { display: inline-block; min-width: 2.4em; border-bottom: 3px solid var(--ocre); color: var(--ocre); padding: 0 4px; text-align: center; }
   .listen { flex: none; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); display: grid; place-items: center; cursor: pointer; padding: 0; }
 
-  .tokens { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tokens { justify-content: center; display: flex; flex-wrap: wrap; gap: 8px; }
   .tok { min-height: 44px; padding: 0 12px; background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 10px; font-size: 17px; font-weight: 600; cursor: pointer; }
   .tok.sel { background: var(--surface-2); border: 2px solid var(--ocre); }
   .tok:disabled { cursor: default; }

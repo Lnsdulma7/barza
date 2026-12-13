@@ -275,9 +275,9 @@
   .pair.hit { opacity: 1; animation: hit .9s ease-out; }
   @keyframes hit {
     0% { transform: scale(1); background: var(--surface); }
-    25% { transform: scale(1.12) translateY(-4px); background: color-mix(in srgb, var(--juste) 55%, var(--surface)); border-color: var(--juste); color: #12200f; }
-    45% { transform: scale(.96); }
-    65% { transform: scale(1.03); background: color-mix(in srgb, var(--juste) 40%, var(--surface)); border-color: var(--juste); }
+    25% { transform: scale(1.12) translateY(-4px); background: var(--juste); border-color: var(--juste); color: #12200f; box-shadow: 0 0 18px color-mix(in srgb, var(--juste) 60%, transparent); }
+    45% { transform: scale(.96); background: var(--juste); color: #12200f; }
+    65% { transform: scale(1.03); background: color-mix(in srgb, var(--juste) 70%, var(--surface)); border-color: var(--juste); color: #12200f; }
     100% { transform: scale(1); opacity: .45; }
   }
   @keyframes shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
