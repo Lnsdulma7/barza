@@ -240,3 +240,39 @@ export function marcheHint(c: Pick<Client, 'price'>): string | undefined {
   const [teen, ten] = c.price < o ? [c.price, o] : [o, c.price]
   return `« ${numberRo(ten)} » = ${ten}, « ${numberRo(teen)} » = ${teen} : ils se ressemblent à l’oreille.`
 }
+
+// ---------------------------------------------------------------- Tableau des nombres (v0.16.3)
+// Aide du Marché (demande de Léo, 2026-12-12) : ouvert depuis l'accueil du jeu et après chaque erreur,
+// en feuille par-dessus l'exercice (on ne le quitte pas).
+
+/** Formes orales courantes de 11 à 19 (« unșpe », « doișpe »…), très entendues au marché. */
+export const TEENS_ORAL: Record<number, string> = {
+  11: 'unșpe', 12: 'doișpe', 13: 'treișpe', 14: 'paișpe', 15: 'cinșpe', 16: 'șaișpe', 17: 'șaptișpe', 18: 'optișpe', 19: 'nouășpe',
+}
+
+export interface NombreLigne {
+  n: number
+  ro: string
+  /** Forme féminine quand elle diffère (o carte, două mere). */
+  fem?: string
+  oral?: string
+}
+
+export interface NombreBloc { title: string; note?: string; rows: NombreLigne[] }
+
+const FEM: Record<number, string> = { 1: 'una (o)', 2: 'două', 12: 'douăsprezece' }
+
+export function nombresTable(): NombreBloc[] {
+  const row = (n: number): NombreLigne => ({ n, ro: numberRo(n), fem: FEM[n], oral: TEENS_ORAL[n] })
+  return [
+    { title: 'De 1 à 10', note: '1 et 2 changent au féminin : un leu, o bancnotă ; doi lei, două monede.', rows: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(row) },
+    { title: 'De 11 à 19', note: 'Chiffre + « sprezece » (« sur dix »). À l’oral on raccourcit : unșpe, doișpe…', rows: [11, 12, 13, 14, 15, 16, 17, 18, 19].map(row) },
+    { title: 'Les dizaines', note: 'Chiffre + « zeci ». Puis « și » + l’unité : douăzeci și trei (23).', rows: [20, 30, 40, 50, 60, 70, 80, 90, 100].map(row) },
+  ]
+}
+
+/** Paires qui se confondent à l'oreille : 13 / 30, 14 / 40… */
+export const PIEGES: [number, number][] = [[13, 30], [14, 40], [15, 50], [16, 60], [17, 70], [18, 80], [19, 90]]
+
+/** Règle « de » du prix, avec exemples tirés de leiRo. */
+export const LEI_EXEMPLES = [1, 2, 19, 20, 21, 35, 100]

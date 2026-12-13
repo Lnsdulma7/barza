@@ -122,3 +122,8 @@ button { font: inherit; color: inherit; }
     linear-gradient(315deg, var(--accent) 25%, transparent 25%) 0 0 / 8px 8px,
     linear-gradient(45deg, var(--accent) 25%, transparent 25%) 0 0 / 8px 8px;
 }
+
+/* Question d'exercice (v0.16.3, proposition B) : seule, très grande, centrée, sous la bulle de consigne de Barza. */
+.question { display: block; margin: 10px 0 0; font-family: var(--font-title); font-size: 30px; font-weight: 700; line-height: 1.2; text-align: center; color: var(--text); overflow-wrap: anywhere; }
+.question.long { font-size: 22px; line-height: 1.4; }
+.question-sub { display: block; text-align: center; font-size: 14px; color: var(--text-2); }

@@ -136,3 +136,30 @@ describe('jeu du jour et cœurs', () => {
     expect((await winMinigame(T0 + 48 * 3600_000 + 60_000, base)).gained).toBe(true)
   })
 })
+
+import { LEI_EXEMPLES, nombresTable, PIEGES, TEENS_ORAL } from '../src/engine/minijeu'
+import { comboRo, isComboMilestone } from '../src/engine/praise'
+describe('tableau des nombres (v0.16.3)', () => {
+  it('1 à 19 et les dizaines, avec les formes féminines et orales', () => {
+    const t = nombresTable()
+    const all = t.flatMap((b) => b.rows)
+    expect(all.map((r) => r.n)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 30, 40, 50, 60, 70, 80, 90, 100])
+    expect(all.find((r) => r.n === 2)?.fem).toBe('două')
+    expect(all.find((r) => r.n === 14)?.ro).toBe('paisprezece')
+    expect(all.filter((r) => r.oral).map((r) => r.n)).toEqual(Object.keys(TEENS_ORAL).map(Number))
+    // Diacritiques à virgule seulement.
+    expect(JSON.stringify(t)).not.toMatch(/[şţŞŢ]/)
+  })
+  it('« de » à partir de 20 dans les exemples de prix', () => {
+    expect(LEI_EXEMPLES.map(leiRo)).toEqual(['un leu', 'doi lei', 'nouăsprezece lei', 'douăzeci de lei', 'douăzeci și unu de lei', 'treizeci și cinci de lei', 'o sută de lei'])
+    expect(PIEGES.every(([a, b]) => b === (a - 10) * 10)).toBe(true)
+  })
+})
+
+describe('combo fêté', () => {
+  it('tous les 5 d’affilée, en roumain', () => {
+    expect([3, 5, 7, 10, 15, 20].filter(isComboMilestone)).toEqual([5, 10, 15, 20])
+    expect(comboRo(5)).toBe('Cinci la rând!')
+    expect(comboRo(25)).toBe('Douăzeci și cinci la rând!')
+  })
+})
