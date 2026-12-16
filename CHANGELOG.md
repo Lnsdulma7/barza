@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.30.0 — 2026-12-16
+
+Deux sections en plus à l'accueil (avis du designer, validé par Léo ; rien ne rapporte d'XP, rien ne mesure le temps passé).
+
+- **« Un mot de chez nous »** (sous « Aujourd'hui ») : un mot moldave (MD) par jour, tiré de tes packs installés par la date, avec écoute, phrase d'exemple et note « chez nous / en Roumanie ». Si le mot est encore « natif-requis », la carte le dit.
+- **« Prochaine fête »** (tout en bas, après « Ta garde-robe ») : la fête suivante du calendrier moldave, compte à rebours doux (« Dans 9 jours »), nombre de mots ; un appui ouvre la fiche (titre « Prochaine fête »). La fête du jour garde sa carte en haut.
+- Logique testée dans tests/motdujour.test.ts.
+
 ## 0.29.1 — 2026-12-16
 
 - **Icône de profil** (accueil, en haut à gauche) : la tête de Barza laisse place à une silhouette de profil en contour, vide, dans la même pastille que la flamme et le cœur (choix de Léo).
