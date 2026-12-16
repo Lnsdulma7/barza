@@ -138,7 +138,7 @@
 
 <section class="home">
   <div class="head">
-    <a class="avatar" class:cadre-brode={$lookLive.cadre === 'brode'} class:cadre-dore={$lookLive.cadre === 'dore'} class:cadre-vigne={$lookLive.cadre === 'vigne'} href="#/profil" aria-label="Profil"><Cigogne humeur="contente" taille={48} /></a>
+    <a class="avatar" class:cadre-brode={$lookLive.cadre === 'brode'} class:cadre-dore={$lookLive.cadre === 'dore'} class:cadre-vigne={$lookLive.cadre === 'vigne'} href="#/profil" aria-label="Profil"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.2 3.6-7 8-7s8 2.8 8 7"/></svg></a>
     {#if streak}
       <div class="pills">
         <a class="pill" href="#/accueil/calendrier" class:hi={streak.todayValidated} aria-label="Série de {streak.streak} jour{streak.streak > 1 ? 's' : ''} : ouvrir le calendrier">
@@ -234,8 +234,8 @@
   /* Accueil A « Respiration » (lot 20, VALIDÉ le 2026-12-12) : plus d'espace, un petit titre par bloc, ~2 écrans. */
   .home { display: flex; flex-direction: column; gap: 14px; padding-bottom: 24px; min-height: calc(100dvh - var(--tabbar-h) - 48px - env(safe-area-inset-top)); }
   .head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 2px; min-height: 44px; }
-  .avatar { width: 44px; height: 44px; flex: none; border-radius: 999px; background: var(--surface); border: 0; display: grid; place-items: center; overflow: hidden; }
-  .avatar :global(svg), .avatar :global(img) { margin-top: 12px; }
+  .avatar { width: 44px; height: 44px; flex: none; border-radius: 999px; background: var(--surface-2); border: 0; display: grid; place-items: center; transition: transform .08s, opacity .08s; }
+  .avatar:active { transform: scale(.9); opacity: .7; }
   .hello { display: flex; flex-direction: column; gap: 2px; min-width: 0; margin-top: 10px; }
   .frise { margin-bottom: 12px; }
   .lab { margin-top: 34px; margin-bottom: -4px; font-size: 17px; font-weight: 700; color: var(--text); }
