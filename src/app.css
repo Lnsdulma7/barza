@@ -232,11 +232,15 @@ button { font: inherit; color: inherit; }
 .feedback.abandon, .panel.abandon { --v-bg: #ece3d8; --v-tx: #3b2a1f; --v-btn: #c4402f; --v-on: #ffffff; }
 .v-title { font-family: var(--font-title); font-size: 26px; font-weight: 800; color: var(--v-tx, var(--juste)); }
 .panel.excellent .praise { color: var(--v-tx); font-weight: 700; }
-.feedback .muted, .panel .muted { color: var(--v-tx); opacity: .85; }
+.feedback .muted, .panel .muted, .feedback .tab-link, .panel .tab-link { color: var(--v-tx) !important; opacity: .9; }
+.feedback .tab-link, .panel .tab-link { font-weight: 700; text-decoration: underline; }
 /* Cartes intérieures (réponse attendue…) : voile blanc sur le fond pastel. */
 .feedback .pair.expected, .panel .pair.expected { background: rgba(255,255,255,.55) !important; color: var(--v-tx) !important; }
 .feedback .queued, .panel .queued, .feedback p, .panel p { color: var(--v-tx) !important; }
-.feedback .listen, .panel .listen { background: #2d2420 !important; color: #fff !important; }
+.feedback .explain, .panel .explain, .feedback .note, .panel .note { background: rgba(255,255,255,.55) !important; color: var(--v-tx) !important; border-radius: 10px; }
+.feedback a, .panel a { color: var(--v-tx) !important; font-weight: 700; text-decoration: underline; }
+.feedback .pair.expected, .panel .pair.expected { border-radius: 10px; }
+.feedback .listen, .panel .listen { background: #2d2420 !important; color: #fff !important; --text: #f6eee4; }
 .feedback .btn, .panel .btn {
   --lip: color-mix(in srgb, var(--v-btn) 55%, #000);
   background: var(--v-btn); color: var(--v-on);

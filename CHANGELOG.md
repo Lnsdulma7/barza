@@ -6,6 +6,7 @@ Retours d'exercice en bandeau droit, bord à bord (demande de Léo).
 
 - **Bandeau droit** : le retour (Juste, Presque juste, Faux, Excellent) touche les deux bords de l'écran et reste collé au bas, sans arrondi, sans pastille, sans dégradé ni contour.
 - **Teintes Pastel clair** : fonds clairs (vert, jaune, rose, lilas), texte foncé de la même teinte, bouton plein. Contrastes ≥ 4,5:1.
+- **Passé en revue** : quiz, session du jour, grammaire, conjugaisons, Marché (marche du jour et Jeu du jour), Lecteur et jeux bonus (drum, plăcinte, coșuri). Textes secondaires, liens, encadré de règle et bouton d'écoute lisibles sur fond pastel, y compris avec le thème Ivoire.
 
 ## 0.31.1 — 2026-12-16
 
