@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.16.3 — 2026-12-13
+
+- Mode Répéter : les 5 étoiles d'auto-évaluation sont retirées (décision de Léo : sans vraie évaluation de la prononciation, elles ne sont pas pertinentes). Le message de la carte « Répéter à voix haute » devient « Pas de notation enregistrée dans ta progression. Ta voix est stockée seulement sur ton téléphone. »
+
 ## 0.16.2 — 2026-12-11
 
 Shadowing : le mode « Répéter » des histoires, d'après les maquettes du lot 19 (L7 à L11) et les choix de Léo (mode dédié par histoire, dernier essai gardé par phrase, hors sauvegarde, pas d'XP).
