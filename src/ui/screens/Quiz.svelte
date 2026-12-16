@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Consigne from '../Consigne.svelte'
   import { bumpChemin } from '../../db/jour-data'
   import { chrono } from '../../engine/chrono'
   // S1 · Session de quiz (QCM, traduction à taper, phrase à trous, mots dans l'ordre),
@@ -6,7 +7,7 @@
   import { onDestroy, onMount, tick } from 'svelte'
   import type { CardItem } from '../../engine/packs'
   import {
-    answerQuiz, buildQuiz, DEFAULT_QUIZ_CONFIG, grade, isRetry, seededRng, selectItems, shuffle, startQuiz,
+    answerQuiz, buildQuiz, DEFAULT_QUIZ_CONFIG, grade, isRetry, seededRng, selectItems, shuffle, skipQuiz, startQuiz,
     type Question, type QuizState, type Verdict,
   } from '../../engine/quiz'
   import { practice } from '../practice.svelte'
@@ -27,9 +28,13 @@
   import ObjetsBarre from '../objets/ObjetsBarre.svelte'
   import FantomeChip from '../succes/FantomeChip.svelte'
   import ProtectionMsg from '../objets/Protection.svelte'
-  import { ObjetsSession } from '../objets/session.svelte'
+  import Sablier from '../objets/Sablier.svelte'
+  import { ObjetsSession, TIMEOUT_TEXT } from '../objets/session.svelte'
+  import { allowedKinds, respin, sablierMs, strictVerdict } from '../../engine/piment'
+  import { objetIcon } from '../coeurs/store'
   import { lanternKeep, lanternStart, type Protection } from '../../engine/objets'
   import CoeursFin from '../coeurs/CoeursFin.svelte'
+  import { heartsRefund } from '../../engine/hearts'
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import { heartsLive } from '../coeurs/store'
   import { savePaused, takePaused } from '../coeurs/paused'
@@ -65,6 +70,32 @@
   let keep = $state<Set<number> | undefined>(undefined)
   let hint = $state<string | undefined>(undefined)
   let prot = $state<Protection | undefined>(undefined)
+  // v0.16.3 : épée (question tranchée), sablier vide, clochette (voix seule).
+  let cut = $state(false)
+  let timedOut = $state(false)
+
+  function onSword() {
+    chrono.take()
+    cut = true
+  }
+
+  function onSpice() {
+    const kinds = allowedKinds(obj.piments)
+    if (kinds) {
+      const snap = $state.snapshot(quiz) as QuizState
+      quiz = { ...snap, queue: respin(snap.queue, [...items.values()], kinds, seededRng(Date.now())) }
+      resetAnswer()
+    }
+  }
+
+  function onTimeout() {
+    if (verdict || cut) return
+    timedOut = true
+    void validate(true)
+  }
+
+  // Clochette : le mot est lu dès qu'il s'affiche, puisqu'il n'est pas écrit.
+  $effect(() => { if (deaf && q) speakRo(q.speak) })
 
   function onLantern() {
     if (!q) return
@@ -117,6 +148,7 @@
   // Rythme de la note de fin d'exercice : le chrono part quand une question s'affiche.
   $effect(() => { if (q) chrono.start() })
   let item = $derived(q ? items.get(q.itemId) : undefined)
+  let deaf = $derived(!!q && obj.has('clochette') && q.promptLang === 'ro' && !q.cloze && !verdict)
   let finished = $derived(!loading && !q)
   // Son de victoire en fin de quiz (v0.12.1), une seule fois.
   let cheered = false
@@ -168,6 +200,8 @@
     title = undefined
     gaveUp = false
     queued = false
+    cut = false
+    timedOut = false
   }
 
   async function validate(giveUp = false) {
@@ -175,9 +209,9 @@
     const answer = q.choices ? picked! : q.tiles ? placed.map((i) => q!.tiles![i]).join(' ') : typed
     given = giveUp ? '' : q.choices ? q.choices[picked!] : String(answer)
     gaveUp = giveUp
-    verdict = giveUp ? 'faux' : grade(q, answer)
-    title = verdictTitle(verdict, verdict === 'juste' ? quiz.combo + 1 : 0, { gaveUp })
-    answerFeedback(verdict)
+    verdict = giveUp ? 'faux' : strictVerdict(grade(q, answer), obj.has('aiguille'))
+    title = timedOut ? { text: 'Temps écoulé', tone: 'faux' } as Title : verdictTitle(verdict, verdict === 'juste' ? quiz.combo + 1 : 0, { gaveUp })
+    answerFeedback(verdict, title.tone)
     if (verdict === 'faux') {
       prot = await obj.miss(q.key)
       if (!prot) {
@@ -189,9 +223,9 @@
   }
 
   async function next() {
-    if (!q || !verdict) return
+    if (!q || (!verdict && !cut)) return
     stopSpeech()
-    quiz = answerQuiz(quiz, verdict, isRetry(q))
+    quiz = cut ? skipQuiz(quiz) : answerQuiz(quiz, verdict!, isRetry(q))
     resetAnswer()
     // Pas de focus automatique (v0.12.1) : le clavier s'ouvre seulement quand on touche la case.
   }
@@ -227,7 +261,10 @@
     else if (practice.current) go('profil', 'erreurs')
     else go('reviser')
   }
-  onDestroy(() => (practice.current = null))
+  onDestroy(() => {
+    practice.current = null
+    obj.reset()
+  })
 
   let missedWords = $derived(quiz.missed.map((id) => items.get(id)?.ro ?? id))
   let rate = $derived(quiz.total ? quiz.firstTry / quiz.total : 0)
@@ -274,7 +311,7 @@
     </div>
     <div class="frise" aria-hidden="true"></div>
     <XpFin {since} cap={obj.cap} />
-    <CoeursFin lost={lostHearts} />
+    <CoeursFin lost={lostHearts} refund={heartsRefund(quiz.firstTry, quiz.total, lostHearts)} key="quiz:{since.getTime()}" />
 
     {#if quiz.bestCombo >= 3}
       <div class="card row-card">
@@ -315,13 +352,20 @@
       <Combo {since} />
     </div>
     <div class="ghost-l"><FantomeChip kind="quiz" {since} tick={done} /></div>
-    <ObjetsBarre {obj} qKey={verdict ? undefined : q.key} started={done > 0 || !!verdict} onlantern={onLantern} />
+    <ObjetsBarre {obj} qKey={verdict || cut ? undefined : q.key} started={done > 0 || !!verdict} onlantern={onLantern} onsword={onSword} place="quiz" onspice={onSpice} />
+    {#if obj.has('sablier') && !cut}
+      <Sablier limitMs={sablierMs(q.kind)} qKey={q.key} running={!verdict && !gate && !confirmExit} onexpire={onTimeout} />
+    {/if}
 
     <div class="prompt">
-      <span class="muted small14">{q.instruction}</span>
+      <Consigne text={q.instruction} />
       {#if q.cloze}
         <p lang="ro" class="cloze">{q.cloze.before}<span class="hole">{typed || '…'}</span>{q.cloze.after}</p>
-        <span class="muted small14">« {q.cloze.translation} » · forme de base : <b lang="ro">{q.cloze.hint}</b></span>
+        <span class="muted small14 center-t">« {q.cloze.translation} » · forme de base : <b lang="ro">{q.cloze.hint}</b></span>
+      {:else if deaf}
+        <button class="deaf" aria-label="Réécouter le mot" onclick={() => speakRo(q!.speak)}>
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1C140C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+        </button>
       {:else if q.promptLang === 'ro'}
         <div class="with-listen">
           {@render listen(q.speak)}
@@ -335,7 +379,10 @@
 
     <div class="spacer"></div>
 
-    {#if !verdict}
+    {#if cut}
+      <div class="note-obj" role="status"><img src={objetIcon('epee')} alt="" width="24" height="24" /><span><b>Question tranchée à l’épée.</b> Elle ne reviendra pas dans cet exercice : ni XP, ni cœur perdu, ni effet sur la note.</span></div>
+      <button class="btn block big-btn" onclick={next}>Question suivante</button>
+    {:else if !verdict}
       {#if q.choices}
         <div class="choices" role="radiogroup" aria-label="Propositions">
           {#each q.choices as c, i}
@@ -373,6 +420,7 @@
       <!-- S2 · Correction -->
       <div class="feedback {title?.tone ?? verdict}" role="status">
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
+        {#if timedOut}<span class="small14">{TIMEOUT_TEXT}</span>{/if}
         {#if reste !== undefined}<PerteCoeur {reste} />{/if}
         {#if prot}<ProtectionMsg by={prot} />{/if}
         {#if verdict !== 'juste' && !gaveUp}
@@ -399,7 +447,7 @@
           <span class="muted small12 center">Cette question reviendra plus loin dans le quiz.</span>
         {/if}
       </div>
-    {:else}
+    {:else if !cut}
       <div class="bottom">
         {#if isText}
           <div class="letters" aria-label="Lettres roumaines">
@@ -464,10 +512,16 @@
   .meta { display: flex; justify-content: space-between; align-items: center; min-height: 28px; }
   .combo { font-size: 13px; font-weight: 700; color: var(--ocre); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; }
 
+  .deaf { width: 84px; height: 84px; border-radius: 50%; background: var(--ocre); border: none; display: grid; place-items: center; cursor: pointer; }
+  .note-obj { display: flex; gap: 10px; align-items: center; padding: 10px 12px; background: #2a2416; border-left: 3px solid var(--ocre); border-radius: 8px; font-size: 14px; line-height: 1.4; margin-bottom: 12px; }
+  .note-obj img { image-rendering: pixelated; flex: none; }
   .prompt { display: flex; flex-direction: column; gap: 12px; padding-top: 16px; }
-  .with-listen { display: flex; align-items: center; gap: 14px; }
-  .big-prompt { font-family: var(--font-title); font-size: 24px; font-weight: 700; line-height: 1.25; overflow-wrap: anywhere; }
-  .cloze { font-family: var(--font-title); font-size: 22px; font-weight: 600; line-height: 1.4; margin: 0; }
+  /* Proposition B (Léo, 2026-12-12) : sous la bulle de consigne de Barza, la question seule, grande et centrée. */
+  .with-listen { display: flex; align-items: center; justify-content: center; gap: 14px; }
+  .big-prompt { font-family: var(--font-title); font-size: 30px; font-weight: 700; line-height: 1.2; overflow-wrap: anywhere; text-align: center; }
+  .prompt > .big-prompt { align-self: center; }
+  .cloze { font-family: var(--font-title); font-size: 24px; font-weight: 700; line-height: 1.4; margin: 0; text-align: center; }
+  .center-t { text-align: center; }
   .hole { display: inline-block; min-width: 3em; border-bottom: 2px solid var(--ocre); color: var(--ocre); padding: 0 4px; text-align: center; }
   .listen { flex: none; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); display: grid; place-items: center; cursor: pointer; padding: 0; }
 

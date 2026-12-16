@@ -14,7 +14,8 @@
   import Vendange from './Vendange.svelte'
   import Marche from './Marche.svelte'
   import Fin from './Fin.svelte'
-  import { untrack } from 'svelte'
+  import TableauNombres from './TableauNombres.svelte'
+  import { onMount, untrack } from 'svelte'
 
   let { force }: { force?: string } = $props()
 
@@ -45,6 +46,14 @@
   }
 
   const quit = () => go('accueil')
+
+  // v0.16.3 : Vulpița accueille avec son petit cri et un bond de joie (on arrive ici d'un toucher, le son peut jouer).
+  let hop = $state(false)
+  onMount(() => {
+    hop = true
+    void feedback('vulpita')
+  })
+  let tableau = $state(false)
 </script>
 
 {#if phase === 'jeu'}
@@ -65,7 +74,7 @@
       </button>
     </div>
     <div class="head">
-      <img class="px" src={vulpita('contente')} alt="Vulpița, contente" width="120" height="129" />
+      <img class="px fox" class:hop src={vulpita(hop ? 'fiere' : 'contente')} alt="Vulpița, contente" width="120" height="129" onanimationend={() => (hop = false)} />
       {#if game === 'vendange'}
         <span class="label">Jeu du jour · Vendange</span>
         <h1>{rule.title}</h1>
@@ -88,11 +97,16 @@
       {/if}
       <div class="r last"><span class="ic"><img class="px" src={objetIcon('coeur')} alt="" width="24" height="24" /></span><span><b>+1 cœur</b>, même au-delà de 5, une fois par jour. Tu peux rejouer autant que tu veux jusqu’à gagner.</span></div>
     </div>
+    {#if game === 'marche'}
+      <button class="tab-link" onclick={() => (tableau = true)}>Réviser les nombres avant de commencer (tableau)</button>
+    {/if}
     <div class="grow"></div>
     <button class="btn block" onclick={start} disabled={game === 'vendange' && !items}>Commencer</button>
     <button class="link" onclick={quit}>Plus tard</button>
   </section>
 {/if}
+
+{#if tableau}<TableauNombres onclose={() => (tableau = false)} />{/if}
 
 <style>
   .cons { display: flex; flex-direction: column; gap: 12px; min-height: calc(100dvh - 32px - env(safe-area-inset-top)); }
@@ -108,6 +122,11 @@
   .big { font-family: var(--font-title); font-size: 15px; }
   .grow { flex: 1; }
   .px { image-rendering: pixelated; }
+  .fox.hop { animation: joy 1s cubic-bezier(.3, 1.5, .5, 1); }
+  @keyframes joy { 0% { transform: translateY(0) scale(1); } 20% { transform: translateY(4px) scale(1.06, .9); } 45% { transform: translateY(-34px) rotate(-8deg); } 65% { transform: translateY(0) scale(1.04, .94); } 80% { transform: translateY(-10px) rotate(4deg); } 100% { transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .fox.hop { animation: none; } }
+  :global(.reduce-motion) .fox.hop { animation: none; }
+  .tab-link { align-self: center; background: none; border: 0; min-height: 44px; color: var(--ocre); font: inherit; font-size: 15px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
   .link { min-height: 52px; background: none; border: 0; color: var(--text-2); font: inherit; font-size: 15px; cursor: pointer; }
   .muted { color: var(--text-2); } .s15 { font-size: 15px; }
 </style>

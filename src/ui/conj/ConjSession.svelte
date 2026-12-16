@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Consigne from '../Consigne.svelte'
   import { bumpChemin } from '../../db/jour-data'
   import { endFlow, inFlow } from '../jour/apprendre'
   import { chrono } from '../../engine/chrono'
@@ -18,14 +19,17 @@
   import XpFin from '../xp/XpFin.svelte'
   import { go } from '../router.svelte'
   import { canSpeak, speakRo, stopSpeech } from '../speech'
-  import { verdictTitle, type Title } from '../../engine/praise'
-  import { answerFeedback, feedback } from '../sfx'
+  import { EXCELLENT_COMBO, verdictTitle, type Title } from '../../engine/praise'
+  import { answerFeedback, feedback, haptic } from '../sfx'
   import { startBossMusic, stopBossMusic } from '../bossMusic'
   import { conjSession, type ConjSessionConfig } from './state.svelte'
   import { loseHeart } from '../../db/hearts-data'
   import PlusDeCoeurs from '../coeurs/PlusDeCoeurs.svelte'
   import PerteCoeur from '../coeurs/PerteCoeur.svelte'
   import ObjetsBarre from '../objets/ObjetsBarre.svelte'
+  import Sablier from '../objets/Sablier.svelte'
+  import { TIMEOUT_TEXT } from '../objets/session.svelte'
+  import { sablierMs, strictVerdict } from '../../engine/piment'
   import FantomeChip from '../succes/FantomeChip.svelte'
   import ProtectionMsg from '../objets/Protection.svelte'
   import { ObjetsSession } from '../objets/session.svelte'
@@ -34,6 +38,7 @@
   import { objetIcon } from '../coeurs/store'
   import type { BossReward } from '../../engine/objets'
   import CoeursFin from '../coeurs/CoeursFin.svelte'
+  import { heartsRefund } from '../../engine/hearts'
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import { heartsLive } from '../coeurs/store'
   import './conj.css'
@@ -120,7 +125,10 @@
     record = (await loadConjSettings('sprintRecord', { best: 0 })).best
     start()
   })
-  onDestroy(() => clearInterval(timer))
+  onDestroy(() => {
+    clearInterval(timer)
+    obj.reset()
+  })
 
   let since = $state(new Date())
 
@@ -141,6 +149,32 @@
     reste = await loseHeart()
     return false
   }
+  // v0.16.3 : épée (tableau, roulette, choix du temps ; jamais en sprint ni en boss), sablier vide, aiguille.
+  let timedOut = $state(false)
+  let swordMsg = $state(false)
+  let aiguille = $derived(obj.has('aiguille'))
+  function onSword() {
+    chrono.take()
+    swordMsg = true
+    total -= 1
+    if (mode === 'tableau') {
+      tables = tables.filter((_, i) => i !== index)
+      if (index >= tables.length) finished = true
+      else loadTable()
+    } else if (mode === 'choix') {
+      choices = choices.filter((_, i) => i !== index)
+      picked = undefined
+      if (index >= choices.length) finished = true
+    } else if (index >= total) finished = true
+    else nextPrompt()
+  }
+  function onTimeout() {
+    timedOut = true
+    if (mode === 'tableau') void validateTable(true)
+    else if (mode === 'choix') void validateChoice(true)
+    else void validateSingle(true)
+  }
+
   // Pendant un sprint, pas d'interruption : la fenêtre ne s'ouvre qu'avant la première réponse (chrono arrêté).
   let waiting = $derived(mode === 'tableau' ? !cellVerdicts : mode === 'sprint' ? answered === 0 : !verdict)
   $effect(() => {
@@ -185,6 +219,8 @@
         clearInterval(timer)
         timer = setInterval(() => {
           left -= 1
+          // Pack de vibrations (v0.16.3) : un tic à chacune des 5 dernières secondes.
+          if (left > 0 && left <= 5) haptic('chrono')
           if (left <= 0) endSprint()
         }, 1000)
       }
@@ -210,18 +246,19 @@
     if ((!tableReady && !giveUp) || cellVerdicts || !current || !currentTense) return
     // « Je ne sais pas » : les cases vides comptent comme ratées, les autres sont corrigées.
     gaveUp = giveUp
-    cellVerdicts = cells.map((c, i) => (typedCells[i].trim() ? gradeForm(typedCells[i], c.accepted) : 'faux'))
+    swordMsg = false
+    cellVerdicts = cells.map((c, i) => (typedCells[i].trim() && !timedOut ? strictVerdict(gradeForm(typedCells[i], c.accepted), aiguille) : 'faux'))
     const ok = cellVerdicts.filter((v) => v !== 'faux').length
     answered += cells.length
     correct += ok
     const allGood = cellVerdicts.every((v) => v === 'juste')
     combo = allGood ? combo + 1 : 0
     bestCombo = Math.max(bestCombo, combo)
-    title = verdictTitle(allGood ? 'juste' : 'faux', combo)
+    title = timedOut ? { text: 'Temps écoulé', tone: 'faux' } : verdictTitle(allGood ? 'juste' : 'faux', combo)
     cells.forEach((c, i) => {
       if (cellVerdicts![i] === 'faux') misses = [...misses, { wrong: typedCells[i], right: c.expected, what: `${current!.inf} · ${TENSE_BY_ID[currentTense!].au} · ${c.person}` }]
     })
-    answerFeedback(cellVerdicts.some((v) => v === 'faux') ? 'faux' : cellVerdicts.some((v) => v === 'presque') ? 'presque' : 'juste')
+    answerFeedback(cellVerdicts.some((v) => v === 'faux') ? 'faux' : cellVerdicts.some((v) => v === 'presque') ? 'presque' : 'juste', title.tone)
     if (cellVerdicts.some((v) => v === 'faux')) await heartMiss()
     await recordTable(current.id, currentTense, $state.snapshot(cells) as Slot[], $state.snapshot(typedCells) as string[], $state.snapshot(cellVerdicts) as Verdict[])
   }
@@ -230,6 +267,7 @@
     // « Continuer » coupe net la récitation (retour de Léo, 2026-12-10).
     stopSpeech()
     gaveUp = false
+    timedOut = false
     reste = undefined
     prot = undefined
     index += 1
@@ -243,6 +281,7 @@
     typed = ''
     verdict = null
     gaveUp = false
+    timedOut = false
     if (mode !== 'sprint') { reste = undefined; prot = undefined }
     if (mode === 'boss') prompt = prompts[boss.index] ?? null
     else prompt = randomPrompt(verbs, cfg!.tenses, rng, prompt ?? undefined)
@@ -258,13 +297,14 @@
     if (!prompt || verdict || (!typed.trim() && !giveUp)) return
     if (giveUp) typed = ''
     gaveUp = giveUp
-    const v: Verdict = giveUp ? 'faux' : gradeForm(typed, prompt.accepted)
+    swordMsg = false
+    const v: Verdict = giveUp ? 'faux' : strictVerdict(gradeForm(typed, prompt.accepted), aiguille && mode !== 'boss')
     const what = `${prompt.inf} · ${TENSE_BY_ID[prompt.tense].au} · ${prompt.person}`
     answered += 1
     if (v !== 'faux') correct += 1
     combo = v === 'juste' ? combo + 1 : v === 'presque' ? combo : 0
     bestCombo = Math.max(bestCombo, combo)
-    answerFeedback(v)
+    answerFeedback(v, v === 'juste' && combo >= EXCELLENT_COMBO ? 'excellent' : undefined)
     let saved = false
     if (v === 'faux') {
       misses = [...misses, { wrong: typed, right: prompt.expected, what }]
@@ -279,11 +319,12 @@
       nextPrompt()
       return
     }
-    title = verdictTitle(v, combo, { gaveUp: giveUp })
+    title = timedOut ? { text: 'Temps écoulé', tone: 'faux' } : verdictTitle(v, combo, { gaveUp: giveUp })
     verdict = v
     if (mode === 'boss') {
       boss = answerBoss(boss, v, total, saved)
       if (v === 'faux') bossMood = 'encourage'
+      else haptic('touche')
     }
   }
 
@@ -328,21 +369,23 @@
   }
 
   // ————— Choix du temps —————
-  async function validateChoice() {
-    if (!q || picked === undefined || verdict) return
-    const v: Verdict = picked === q.answerIndex ? 'juste' : 'faux'
+  async function validateChoice(timeout = false) {
+    if (!q || (picked === undefined && !timeout) || verdict) return
+    swordMsg = false
+    const v: Verdict = !timeout && picked === q.answerIndex ? 'juste' : 'faux'
     verdict = v
     answered += 1
     if (v === 'juste') correct += 1
     combo = v === 'juste' ? combo + 1 : 0
     bestCombo = Math.max(bestCombo, combo)
-    title = verdictTitle(v, combo)
-    answerFeedback(v)
+    title = timeout ? { text: 'Temps écoulé', tone: 'faux' } : verdictTitle(v, combo)
+    answerFeedback(v, title.tone)
+    const pickedText = picked === undefined ? '' : q.options[picked]
     if (v === 'faux') {
-      misses = [...misses, { wrong: q.options[picked], right: q.options[q.answerIndex], what: q.before + '…' }]
+      misses = [...misses, { wrong: pickedText, right: q.options[q.answerIndex], what: q.before + '…' }]
       heartMiss()
     }
-    if (q.verbId && q.tense) recordForm({ verbId: q.verbId, tense: q.tense, expected: q.accepted[0] }, 'choix', v, q.options[picked])
+    if (q.verbId && q.tense) recordForm({ verbId: q.verbId, tense: q.tense, expected: q.accepted[0] }, 'choix', v, pickedText)
   }
 
   function nextChoice() {
@@ -350,6 +393,7 @@
     index += 1
     picked = undefined
     verdict = null
+    timedOut = false
     reste = undefined
     prot = undefined
     if (index >= total) finished = true
@@ -411,6 +455,15 @@
   {/if}
 {/snippet}
 
+{#snippet extras(key: string | undefined, limit: number)}
+  {#if swordMsg}
+    <div class="note-obj" role="status"><img src={objetIcon('epee')} alt="" width="22" height="22" /><span><b>Question tranchée à l’épée.</b> Ni XP, ni cœur perdu, ni effet sur la note.</span></div>
+  {/if}
+  {#if obj.has('sablier') && key}
+    <Sablier limitMs={limit} qKey={key} running={!gate && !confirmExit} onexpire={onTimeout} />
+  {/if}
+{/snippet}
+
 {#snippet letters()}
   <div class="letters" aria-label="Lettres roumaines">
     {#each LETTERS as l}
@@ -455,7 +508,7 @@
       </div>
     </div>
     <div class="frise" aria-hidden="true"></div>
-    {#if total > 0 || mode === 'sprint'}<XpFin {since} cap={obj.cap} /><CoeursFin lost={lostHearts} />{/if}
+    {#if total > 0 || mode === 'sprint'}<XpFin {since} cap={obj.cap} /><CoeursFin lost={lostHearts} refund={heartsRefund(correct, answered, lostHearts, mode === 'boss')} key="conj:{since.getTime()}" />{/if}
     {#if mode === 'boss' && boss.won && loot}
       {#if loot.chest}
         <a class="cj-card row-card loot" href="#/profil/coffre/{encodeURIComponent(loot.chestKey ?? '')}"><img src={objetIcon('coffre')} alt="" width="32" height="32" /><span class="grow-t"><b>Coffre de Chișinău</b><span class="muted small12">+{loot.lei} lei · Ouvrir le coffre</span></span></a>
@@ -493,9 +546,10 @@
     </div>
     <div class="meta"><span class="meta-l"><span class="muted small12">{cfg?.title && cfg.title !== 'Tableau' ? `Tableau · ${cfg.title}` : 'Tableau'}</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={14} />{/if}</span><Combo {since} /></div>
     <div class="ghost-l"><FantomeChip kind="conjugaison" {since} tick={answered} /></div>
-    <ObjetsBarre {obj} started={answered > 0} lanternOk={false} />
+    <ObjetsBarre {obj} qKey={cellVerdicts ? undefined : `t${index}`} started={answered > 0} lanternOk={false} onsword={onSword} place="conjugaison" />
+    {@render extras(cellVerdicts ? undefined : `t${index}-${current.id}`, sablierMs('conj-tableau:') * cells.length)}
     <div class="ask">
-      <span class="muted small14">Conjugue au <b class="ocre">{TENSE_BY_ID[currentTense].au}</b></span>
+      <Consigne>Conjugue au <b class="ocre">{TENSE_BY_ID[currentTense].au}</b></Consigne>
       <div class="verb"><span lang="ro" class="inf">{current.inf}</span><span class="muted">{current.fr}</span></div>
     </div>
 
@@ -520,7 +574,7 @@
       {@const ok = cellVerdicts.filter((v) => v !== 'faux').length}
       <div class="panel" class:bad={ok < cells.length} class:excellent={title?.tone === 'excellent'} role="status">
         <div class="panel-top"><span class="score">{ok} sur {cells.length}</span>{@render listen(cells.map((c) => c.expected).join(', '))}</div>
-        {#if reste !== undefined}<PerteCoeur {reste} />{/if}{#if prot}<ProtectionMsg by={prot} />{/if}
+        {#if timedOut}<span class="small14">{TIMEOUT_TEXT}</span>{/if}{#if reste !== undefined}<PerteCoeur {reste} />{/if}{#if prot}<ProtectionMsg by={prot} />{/if}
         {#if ok < cells.length}
           <p class="small14">Les formes ratées vont au journal d'erreurs, et ce tableau reviendra plus tôt.</p>
         {:else if cellVerdicts.some((v) => v === 'presque')}
@@ -551,9 +605,10 @@
     </div>
     <div class="meta"><span class="meta-l"><span class="muted small12">Choix du temps en contexte</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={14} />{/if}</span><Combo {since} /></div>
     <div class="ghost-l"><FantomeChip kind="conjugaison" {since} tick={answered} /></div>
-    <ObjetsBarre {obj} started={answered > 0} lanternOk={false} />
+    <ObjetsBarre {obj} qKey={verdict ? undefined : `c${index}`} started={answered > 0} lanternOk={false} onsword={onSword} place="conjugaison" />
+    {@render extras(verdict ? undefined : `c${index}-${q.before}`, sablierMs('conj-choix'))}
     <div class="ask">
-      <span class="muted small14">Choisis la forme qui convient</span>
+      <Consigne text="Choisis la forme qui convient" />
       <p lang="ro" class="sentence">{q.before}<span class="hole" class:ok={!!verdict}>{verdict ? q.options[q.answerIndex] : picked !== undefined ? q.options[picked] : ' '}</span>{q.after}</p>
       {#if !verdict}<details class="tr"><summary>Voir la traduction</summary><span>{q.fr}</span></details>{/if}
     </div>
@@ -561,8 +616,8 @@
     {#if verdict}
       <div class="panel" class:bad={verdict === 'faux' && !gaveUp} class:mid={verdict === 'presque'} class:excellent={title?.tone === 'excellent'} class:abandon={gaveUp} role="status">
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
-        {#if reste !== undefined}<PerteCoeur {reste} />{/if}{#if prot}<ProtectionMsg by={prot} />{/if}
-        {#if verdict === 'faux'}<span class="small14">Ta réponse : <s lang="ro">{q.options[picked!]}</s></span>{/if}
+        {#if timedOut}<span class="small14">{TIMEOUT_TEXT}</span>{/if}{#if reste !== undefined}<PerteCoeur {reste} />{/if}{#if prot}<ProtectionMsg by={prot} />{/if}
+        {#if verdict === 'faux' && picked !== undefined}<span class="small14">Ta réponse : <s lang="ro">{q.options[picked]}</s></span>{/if}
         <div class="expected"><span class="grow2"><span lang="ro" class="bold">{q.before}{q.options[q.answerIndex]}{q.after}</span><span class="muted small14">{q.fr}</span></span>{@render listen(q.before + q.options[q.answerIndex] + q.after)}</div>
         {#if q.explain}<p class="small14">{q.explain}</p>{/if}
         <button class="btn block cj-big" onclick={nextChoice}>Continuer</button>
@@ -573,7 +628,7 @@
           <button role="radio" aria-checked={picked === i} class="choice" class:sel={picked === i} lang="ro" onclick={() => (picked = i)}>{o}</button>
         {/each}
       </div>
-      <div class="bottom"><button class="btn block cj-big" disabled={picked === undefined} onclick={validateChoice}>Valider</button></div>
+      <div class="bottom"><button class="btn block cj-big" disabled={picked === undefined} onclick={() => validateChoice()}>Valider</button></div>
     {/if}
   </section>
 {:else if prompt}
@@ -597,7 +652,12 @@
           <span class="muted small12">Erreurs <b class="accent-t">{BOSS_HEARTS - boss.hearts}</b> / {BOSS_HEARTS}</span>
         {:else}<Combo {since} />{/if}
       </div>
-      <ObjetsBarre {obj} started={answered > 0} lanternOk={false} />
+      {#if mode === 'roulette'}
+        <ObjetsBarre {obj} qKey={verdict ? undefined : `r${answered}`} started={answered > 0} lanternOk={false} onsword={onSword} place="conjugaison" />
+        {@render extras(verdict ? undefined : `r${answered}-${prompt.inf}-${prompt.tense}-${prompt.person}`, sablierMs('conj-roulette'))}
+      {:else}
+        <ObjetsBarre {obj} started={answered > 0} lanternOk={false} />
+      {/if}
     {/if}
 
     {#if mode === 'roulette'}
@@ -611,6 +671,7 @@
       {/if}
     {:else}
       <div class="ask">
+        <Consigne text="Écris la forme conjuguée" />
         <div class="cj-chips">
           <span class="cj-chip on static" lang="ro">{prompt.inf}</span>
           <span class="cj-chip static">{TENSE_BY_ID[prompt.tense].label}</span>
@@ -639,7 +700,7 @@
     {#if verdict}
       <div class="panel" class:bad={verdict === 'faux' && !gaveUp} class:mid={verdict === 'presque'} class:excellent={title?.tone === 'excellent'} class:abandon={gaveUp} role="status">
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
-        {#if reste !== undefined}<PerteCoeur {reste} />{/if}{#if prot}<ProtectionMsg by={prot} />{/if}
+        {#if timedOut}<span class="small14">{TIMEOUT_TEXT}</span>{/if}{#if reste !== undefined}<PerteCoeur {reste} />{/if}{#if prot}<ProtectionMsg by={prot} />{/if}
         {#if verdict !== 'juste' && !gaveUp}<span class="small14">Ta réponse : <s lang="ro">{typed}</s></span>{/if}
         <div class="expected"><span class="grow2"><span class="muted small12">{verdict === 'juste' ? 'Réponse' : 'Réponse attendue'}</span><span lang="ro" class="bold">{prompt.expected}</span>{#if prompt.accepted.length > 1}<span lang="ro" class="muted small12">aussi : {prompt.accepted.filter((a) => a !== prompt!.expected).join(', ')}</span>{/if}</span>{@render listen(prompt.expected)}</div>
         {#if verdict === 'presque'}<p class="small14">Juste, attention aux diacritiques.{mode === 'boss' ? ' Pas de cœur perdu.' : ''}</p>{/if}
@@ -693,8 +754,11 @@
   .combo { font-size: 13px; font-weight: 700; color: var(--ocre); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; }
   .hearts { display: flex; gap: 4px; }
   .ask { display: flex; flex-direction: column; gap: 6px; padding-top: 8px; }
-  .verb { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
-  .inf { font-family: var(--font-title); font-size: 28px; font-weight: 700; }
+  /* Proposition B (Léo, 2026-12-12) : sous la bulle de consigne de Barza, la question seule, grande et centrée. */
+  .verb { display: flex; align-items: baseline; justify-content: center; gap: 10px; flex-wrap: wrap; }
+  .inf { font-family: var(--font-title); font-size: 32px; font-weight: 700; }
+  .ask :global(.cj-chips) { justify-content: center; }
+  .ask > .muted.small14 { text-align: center; }
   .rows { display: flex; flex-direction: column; gap: 8px; }
   .row { display: flex; align-items: center; gap: 10px; }
   .person { width: 92px; flex: none; white-space: nowrap; font-size: 15px; color: var(--text-2); }
@@ -725,7 +789,7 @@
   .dunno { align-self: center; background: none; border: 0; min-height: 44px; padding: 0 16px; font-size: 14px; font-weight: 600; color: var(--text-2); cursor: pointer; }
   .v-title { font-family: var(--font-title); font-size: 22px; font-weight: 700; color: var(--juste); }
   .expected { display: flex; align-items: center; gap: 12px; background: var(--surface-2); border-radius: 10px; padding: 10px 12px; }
-  .sentence { font-family: var(--font-title); font-size: 23px; font-weight: 700; line-height: 1.4; margin: 6px 0 0; }
+  .sentence { font-family: var(--font-title); font-size: 24px; font-weight: 700; line-height: 1.4; margin: 6px 0 0; text-align: center; }
   .hole { display: inline-block; min-width: 3.5em; border-bottom: 3px solid var(--ocre); color: var(--ocre); padding: 0 4px; text-align: center; }
   .hole.ok { border-bottom-color: var(--juste); color: var(--juste); }
   .tr summary { min-height: 44px; display: flex; align-items: center; color: var(--text-2); font-size: 13px; text-decoration: underline; cursor: pointer; list-style: none; }

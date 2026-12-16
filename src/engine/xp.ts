@@ -74,6 +74,8 @@ export interface XpEvent {
   exercise?: string
   /** Temps de réflexion chronométré (ms), depuis la v0.12.7. */
   ms?: number
+  /** Bonus « piment » en % (sablier, ardei iute…), depuis la v0.16.3. Sur les bonnes réponses seulement. */
+  boost?: number
 }
 
 export interface XpAward {
@@ -86,6 +88,8 @@ export interface XpAward {
   comboXp: number
   /** Multiplicateur anti-farming appliqué (1, ½, ¼ ou 0). */
   repeat: number
+  /** Part de l'XP due au bonus piment (v0.16.3). */
+  boostXp?: number
 }
 
 // ---------------------------------------------------------------- événements
@@ -121,6 +125,7 @@ export interface AttemptLike {
   expected?: string
   at: Date
   ms?: number
+  boost?: number
 }
 
 /** Catégorie et base d'une tentative, d'après son type d'exercice. `undefined` : ne rapporte pas d'XP. */
@@ -140,7 +145,7 @@ export function attemptEvent(a: AttemptLike, level?: string, mastered = false): 
   const outcome: Outcome = a.verdict ?? (a.correct ? 'juste' : 'faux')
   // Une case de tableau se distingue par sa forme attendue (6 personnes d'un même verbe).
   const key = `${a.exercise}|${a.itemId}|${b.category === 'conjugaison' ? (a.expected ?? '') : ''}`
-  return { at: a.at, key, category: b.category, base: b.base, outcome, level, mastered, item: a.itemId, exercise: a.exercise, ms: a.ms }
+  return { at: a.at, key, category: b.category, base: b.base, outcome, level, mastered, item: a.itemId, exercise: a.exercise, ms: a.ms, ...(a.boost ? { boost: a.boost } : {}) }
 }
 
 /** Temps d'une tentative de conjugaison (`conj-<mode>:<temps>`), pour savoir si le couple est maîtrisé. */
@@ -180,8 +185,9 @@ export function scoreDay(events: XpEvent[]): XpAward[] {
     if (e.outcome === 'juste') combo++
     const pct = e.outcome === 'juste' ? comboPct(combo) : 0
     const raw = e.base * (LEVEL_MULT[e.level ?? 'B1'] ?? 1) * repeat * (e.mastered ? MASTERED_MULT : 1) * (e.outcome === 'presque' ? PRESQUE_MULT : 1)
-    const xp = Math.round(raw * (1 + pct / 100))
-    out.push({ event: e, xp, combo, comboPct: pct, comboXp: xp - Math.round(raw), repeat })
+    const boostXp = e.boost ? Math.round(raw * e.boost / 100) : 0
+    const xp = Math.round(raw * (1 + pct / 100)) + boostXp
+    out.push({ event: e, xp, combo, comboPct: pct, comboXp: xp - boostXp - Math.round(raw), repeat, ...(boostXp ? { boostXp } : {}) })
   }
   return out
 }
@@ -215,6 +221,8 @@ export interface SessionSummary {
   /** Une ligne par catégorie : nombre de bonnes réponses et XP hors combo et hors répétitions. */
   lines: { category: XpCategory; count: number; xp: number }[]
   comboXp: number
+  /** Bonus piment (sablier, ardei iute…), v0.16.3. */
+  boostXp: number
   /** Réponses comptées à moins de 100 % (déjà vues aujourd'hui ou mot maîtrisé). */
   reduced: { count: number; xp: number }
   errors: number
@@ -228,13 +236,15 @@ export function summarizeSession(dayAwards: XpAward[], since: Date): SessionSumm
   const lines = new Map<XpCategory, { count: number; xp: number }>()
   const reduced = { count: 0, xp: 0 }
   let comboXp = 0
+  let boostXp = 0
   let errors = 0
   let bestCombo = 0
   for (const a of mine) {
     bestCombo = Math.max(bestCombo, a.combo)
     if (a.event.outcome === 'faux') { errors++; continue }
     comboXp += a.comboXp
-    const plain = a.xp - a.comboXp
+    boostXp += a.boostXp ?? 0
+    const plain = a.xp - a.comboXp - (a.boostXp ?? 0)
     if (a.repeat < 1 || a.event.mastered) {
       reduced.count++
       reduced.xp += plain
@@ -250,6 +260,7 @@ export function summarizeSession(dayAwards: XpAward[], since: Date): SessionSumm
     total: totalXp(mine),
     lines: order.filter((c) => lines.has(c)).map((c) => ({ category: c, ...lines.get(c)! })),
     comboXp,
+    boostXp,
     reduced,
     errors,
     bestCombo,

@@ -235,5 +235,3 @@ export function shadowCount(lines: ShadowLine[], said: string[]): { said: number
   return { said: lines.filter((l) => set.has(l.ref)).length, total: lines.length }
 }
 
-/** Libellés des étoiles d'auto-évaluation (choix de Léo, 2026-12-11 : évaluation à titre indicatif). */
-export const STAR_LABELS = ['', 'Loin du modèle', 'Encore hésitant', 'Correct, à retravailler', 'Presque comme le modèle', 'Comme le modèle'] as const

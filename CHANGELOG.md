@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.17.0 — 2026-12-16
+## 0.19.0 — 2026-12-16
 
 La quête de Barza (histoire A « Le nid vide » : Barza cherche son frère Cocostârc), d'après les choix de Léo du 2026-12-13 (lot 21). Première étape : le contenu, la page du voyage, les dialogues de défi et les musiques. Les combats contre les super boss et l'ouverture des villes par le super boss arrivent ensuite.
 
@@ -10,6 +10,59 @@ La quête de Barza (histoire A « Le nid vide » : Barza cherche son frère Coco
 - Dialogue de défi (3 bulles, « Passer », écoute de chaque réplique) avant les combats de Zmeul, Păcală et du Spiriduș.
 - Musiques de combat en Web Audio : A1 « Hora espiègle » pendant les boss d'Apprendre ; S1 « Marche de la forteresse » prête pour les super boss. Suivent le réglage Sons.
 - Moteur `engine/quete.ts` : règle d'ouverture (XP de l'étape et super boss de la ville précédente), souvenirs, dialogues ; tests.
+
+## 0.17.1 — 2026-12-16
+
+Grammaire et conjugaison pas à pas dans « Aujourd'hui › Apprendre » (lot 19, proposition A « Petits pas avec Barza », choisie par Léo ; erreurs = 1 cœur partout).
+
+- Chaque notion est découpée en « marches » : Regarder (la notion en une phrase, un exemple d'allié, Barza), puis 6 exercices qui montent doucement (2 avec aide à 2 choix, 2 à 3 choix, 2 à taper), puis Bravo. Une erreur revient une fois en fin de marche ; réussie à 4 sur 6 du premier coup, la marche ne revient plus.
+- 21 marches de grammaire (les 8 leçons) et 18 de conjugaison (être, avoir, -ez, -esc, passé composé, imparfait, futur « o să », subjonctif, impératif, conditionnel), dans content/marches/marches-1.json, relues par un agent indépendant (11 corrections appliquées). Doutes pour un natif : « ora unu », « mi l-a dat ».
+- « Apprendre » de l'accueil lance la prochaine marche de grammaire, puis de conjugaison. Les leçons entières restent dans l'onglet Apprendre.
+- Prochaine étape : les 4 jeux bonus.
+## 0.17.0 — 2026-12-13
+
+Accueil plus aéré, nouvelle barre de navigation et Profil repensé, d'après les maquettes du lot 20 validées par Léo (accueil A « Respiration », barre N1 « Brodé pixel », fondu montant, Profil P).
+
+- Profil quitte la barre de navigation : il s'ouvre depuis une pastille ronde avec Barza, en haut à gauche de l'accueil, sur la ligne des flammes et du cœur. « Bună ziua » descend d'un cran.
+- Barre à 4 onglets (Accueil, Réviser, Apprendre, Lire & parler) avec des icônes en pixel art : maison moldave au toit brodé, cartes, livre et plume, bulle. L'onglet actif prend ses couleurs, grandit un peu et a un point de croix dessous.
+- Accueil : beaucoup plus d'espace entre les blocs, un petit titre par section (Pour le plaisir, Ta route, Ta garde-robe), le Jeu du jour et le voyage en pleine largeur, le coffre sous le voyage, et Boutique et Vestiaire côte à côte tout en bas, illustrés par un étal du marché et une armoire peinte.
+- Les sections montent doucement en apparaissant quand on fait défiler (une seule fois, rien si « Réduire les animations »).
+- La bulle de Barza propose la conjugaison dès que la grammaire du jour est faite (elle parlait encore de grammaire).
+- Objectif atteint : « Objectif du jour (XP) atteint. Tes prochains succès comptent quand même dans ta progression. »
+- « Encore 5 mots » devient « Découvrir 5 nouveaux mots ? », avec « Tes alliés discutent dans cette nouvelle scène. » : un allié de la prochaine scène remplace la croix dorée, et un reflet brillant passe dessus.
+- Profil repensé : Barza en grand avec ton titre et ton rang, grandes tuiles de chiffres, tes lei, Boutique et Vestiaire illustrés, la progression en grille de grandes tuiles, puis les réglages et la sauvegarde. Un lien « Accueil » en haut ramène à l'accueil.
+
+## 0.16.4 — 2026-12-13
+
+Nouveaux objets bonus, d'après les maquettes N1 à N7 et les choix de Léo (sablier serré, temps écoulé = erreur normale, +50 % d'XP, épée partout sauf en boss, 4 objets piment).
+
+- La potion violette s'appelle désormais « Super potion » (+3 cœurs). Même objet : la réserve est gardée.
+- Potion (verte) : +1 cœur, s'il en reste au moins 1. À boire depuis la page Objets.
+- Épée : saute la question affichée. Elle ne revient pas : ni XP, ni cœur perdu, ni effet sur la note. Quiz, grammaire, conjugaison (tableau, roulette, choix du temps) ; jamais en boss ni en sprint.
+- Bouton « Pimenter » dans la barre d'objets, avant la 1re réponse : on allume le sablier et les objets piment. Chaque objet allumé est retiré du sac, et chaque bonne réponse rapporte le bonus (cumul plafonné à +100 %, ligne « Bonus piment » en fin d'exercice). Jamais en boss.
+  - Sablier (+50 %) : un chrono par question, 9 s pour un QCM, 22 s à taper, 18 s en grammaire, 8 s par case de tableau, 10 s pour une autre forme ; la voix ne compte pas. Temps écoulé = erreur normale, -1 cœur (sauf bouclier ou fer à cheval).
+  - Ardei iute (+50 %, quiz) : tout à taper, aucun choix proposé.
+  - Clochette (+30 %, quiz) : voix seule, le mot roumain n'est pas écrit et se lit tout seul.
+  - Aiguille (+30 %, quiz, grammaire, conjugaison) : diacritiques exigés, « presque juste » compte faux.
+  - Miroir (+30 %, quiz) : tout dans le sens français → roumain.
+- Page Objets (N7) : objets rangés en 3 familles (pour les cœurs, pour t'aider, pour pimenter) ; le texte de fin sur la façon de gagner des objets est retiré.
+- Les nouveaux objets tombent des boss et des coffres comme les autres ; la potion verte est la plus fréquente. Icônes pixel 16×16.
+
+## 0.16.3 — 2026-12-13
+
+Retours d'exercice plus vivants (demande de Léo du 2026-12-12 ; choix : cœurs rendus à 75 %, pack de vibrations complet, consigne en bulle de Barza).
+
+- Vibrations plus franches partout : l'API ne règle que la durée, donc des impulsions environ deux fois plus longues. Nouveaux moments : petit tap sur une bonne réponse et une paire trouvée, coup lourd quand on perd un cœur, boss touché, 5 dernières secondes du sprint, bond de Vulpița.
+- Combo : à chaque bonne réponse de la série, la pastille rebondit et un reflet la traverse ; tous les 5 d'affilée (5, 10, 15…), Barza surgit au centre avec rayons, étincelles, confettis et « Cinci la rând! », plus la vibration du combo. Aussi dans la session du jour et au Marché.
+- « Excellent ! » : son propre, un poil plus long, et confettis qui partent du bouton Valider.
+- Son de réponse parfois très faible : sur Android, la voix roumaine qui parle encore baisse le volume des autres sons. Elle est désormais coupée juste avant un son de réponse ou de fin.
+- Marché : corrections variées (fini le « Juste » figé), Vulpița réagit à chaque réponse (bond et réplique en roumain, ou mine déçue), son propre et bond de joie à l'ouverture du jeu du jour. Nouveau tableau des nombres (1 à 100, formes orales, pièges 13/30, « de » à partir de 20) ouvrable depuis l'accueil du jeu et après chaque erreur, sans quitter le client.
+- Un test refuse désormais tout titre de correction écrit en dur dans un écran : tout passe par praise.ts (Marché, histoires, récupération des cœurs corrigés).
+- Cœurs : à 75 % de bonnes réponses ou plus en fin de quiz, leçon ou séance de conjugaison, les cœurs perdus sont rendus. Les boss ne changent pas.
+- Paires : la tuile trouvée saute et passe au vert avant de griser ; la voix dit le mot roumain une seule fois, au match ; plus de « 4 paires sur 5 ».
+- Consigne et question : Barza pose la consigne dans sa bulle, la question est seule, grande et centrée (quiz, grammaire, conjugaisons, session du jour, récupération des cœurs).
+- Mode Répéter : les 5 étoiles d'auto-évaluation sont retirées (décision de Léo : sans vraie évaluation de la prononciation, elles ne sont pas pertinentes). Le message de la carte « Répéter à voix haute » devient « Pas de notation enregistrée dans ta progression. Ta voix est stockée seulement sur ton téléphone. »
+
 
 ## 0.16.2 — 2026-12-11
 

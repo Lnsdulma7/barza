@@ -36,3 +36,12 @@ export function verdictTitle(verdict: Verdict, combo: number, opts: { gaveUp?: b
   const text = pick(PRAISE, rng)
   return { text, tone: 'juste', lang: /!$/.test(text) && !/ !$/.test(text) ? 'ro' : undefined }
 }
+
+import { numberRo } from './minijeu'
+/** Paliers de combo fêtés (v0.16.3) : tous les 5 d'affilée (5, 10, 15, 20…), quel que soit l'exercice. */
+export const isComboMilestone = (n: number) => n >= 5 && n % 5 === 0
+/** « Cinci la rând! » : n bonnes réponses d'affilée, en roumain. */
+export const comboRo = (n: number) => {
+  const w = n <= 100 ? numberRo(n) : String(n)
+  return `${w[0].toUpperCase()}${w.slice(1)} la rând!`
+}

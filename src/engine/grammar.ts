@@ -218,6 +218,13 @@ export function answerGram(s: GramSession, verdict: Verdict, retries = true): Gr
   return next
 }
 
+/** Épée (v0.16.3) : la question en tête est sautée pour de bon, hors du total si elle n'avait jamais été posée. */
+export function skipGram(s: GramSession): GramSession {
+  const [q, ...rest] = s.queue
+  if (!q) return s
+  return { ...s, queue: rest, total: q.key.endsWith('#retry') ? s.total : s.total - 1 }
+}
+
 export function isGramRetry(q: GramQuestion): boolean {
   return q.key.endsWith('#retry')
 }

@@ -2,9 +2,12 @@
 // Les sons suivent le volume multimédia d'Android (une app web ne peut pas lire le mode silencieux)
 // et l'interrupteur « Sons » du Profil ; les vibrations suivent l'interrupteur « Vibrations ».
 import { db, DEFAULT_SETTINGS } from '../db/db'
-import { BASE_DECAY, CRIS, MOTIFS, VIBRATIONS, VIBRATION_CRI, clacks, masterGain, midiToHz, motifDuration, type SfxEvent, type Timbre } from '../engine/sfx-motifs'
+import { confetti, originOf } from './fx/confetti'
+import { BASE_DECAY, CRIS, HAPTICS, MOTIFS, VIBRATIONS, VIBRATION_CRI, clacks, masterGain, midiToHz, motifDuration, type SfxEvent, type Timbre } from '../engine/sfx-motifs'
 
 export type { SfxEvent }
+export type { Haptic } from '../engine/sfx-motifs'
+import type { Haptic } from '../engine/sfx-motifs'
 
 /** Timbre retenu pour toute l'app. */
 export const TIMBRE: Timbre = 'bois'
@@ -158,11 +161,27 @@ export function playMotif(ev: SfxEvent, timbre: Timbre = current): boolean {
   return true
 }
 
+/**
+ * Son de victoire ou d'échec parfois très faible (retour de Léo, 2026-12-12) : sur Android, tant que la voix
+ * roumaine parle, le système baisse (« duck ») le son des autres lectures, dont le nôtre. Avant un son de réponse
+ * ou de fin, on coupe la voix encore en cours et on laisse au système le temps de rendre le volume.
+ */
+const LOUD: ReadonlySet<SfxEvent> = new Set(['juste', 'excellent', 'faux', 'presque', 'combo', 'objectif', 'fin', 'victoire', 'echec', 'etape', 'coffre'])
+export const DUCK_RELEASE_MS = 160
+async function releaseSpeech(ev: SfxEvent): Promise<void> {
+  if (!LOUD.has(ev) || typeof window === 'undefined' || !('speechSynthesis' in window)) return
+  const sp = window.speechSynthesis
+  if (!sp.speaking && !sp.pending) return
+  sp.cancel()
+  await new Promise((r) => setTimeout(r, DUCK_RELEASE_MS))
+}
+
 /** Retour d'un événement : son et vibration, chacun selon son interrupteur. */
 export async function feedback(ev: SfxEvent): Promise<void> {
   const s = { ...DEFAULT_SETTINGS, ...(await db.settings.get('me')) }
   // Un palier (combo, objectif) suit le son de la réponse au lieu de le recouvrir.
   if (ev === 'combo' || ev === 'objectif' || ev === 'fin') await afterSfx()
+  await releaseSpeech(ev)
   if (s.sounds) {
     try {
       playMotif(ev)
@@ -238,8 +257,27 @@ export async function cri(): Promise<void> {
   }
 }
 
-/** Retour d'une réponse notée. */
-export const answerFeedback = (v: 'juste' | 'presque' | 'faux') => feedback(v)
+/** Vibration seule (cœur perdu, boss touché, chrono, tic), selon l'interrupteur « Vibrations ». */
+export async function haptic(h: Haptic): Promise<void> {
+  const s = { ...DEFAULT_SETTINGS, ...(await db.settings.get('me')) }
+  if (!s.vibrations || typeof navigator === 'undefined' || !navigator.vibrate) return
+  try {
+    navigator.vibrate(HAPTICS[h])
+  } catch {
+    // Vibration refusée.
+  }
+}
+
+/** Retour d'une réponse notée. Une bonne réponse « Excellent » (série) a son propre son, plus long. */
+/** « Excellent » : confettis lancés depuis le bouton touché (Valider), en même temps que le son. */
+export function answerFeedback(v: 'juste' | 'presque' | 'faux', tone?: string): Promise<void> {
+  const excellent = v === 'juste' && tone === 'excellent'
+  if (excellent && typeof document !== 'undefined') {
+    const el = document.activeElement
+    confetti(originOf(el instanceof HTMLButtonElement ? el : undefined))
+  }
+  return feedback(excellent ? 'excellent' : v)
+}
 
 /** Attend la fin du son en cours (la voix roumaine ne le recouvre jamais). */
 export function afterSfx(): Promise<void> {

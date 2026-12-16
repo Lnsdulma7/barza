@@ -1,0 +1,351 @@
+<script lang="ts">
+  // Une « marche » d'Aujourd'hui › Apprendre (lot 19, maquettes PA-A1 à PA-A3 validées) : la notion en une phrase (Regarder),
+  // puis 6 exercices qui montent doucement (Avec aide, Tout seul), puis Bravo. Chaque erreur coûte un cœur (choix de Léo).
+  import { onMount } from 'svelte'
+  import { chrono } from '../../engine/chrono'
+  import { verdictTitle, type Title } from '../../engine/praise'
+  import {
+    answerRun, conjPattern, conjQuestions, fill, gradeMarche, gramQuestions, ladderStep, MARCHE_PASS, startRun,
+    type ConjMarche, type GramMarche, type MarcheQ, type MarcheRun,
+  } from '../../engine/marches'
+  import { seededRng, type Verdict } from '../../engine/quiz'
+  import { loadConjContext } from '../../db/conj-data'
+  import { bumpChemin, recordJourAnswer } from '../../db/jour-data'
+  import { loseHeart } from '../../db/hearts-data'
+  import { MARCHE_BY_ID, markMarchePassed, nextMarcheOf } from '../../db/marches-data'
+  import type { VerbItem } from '../../engine/content-types'
+  import Cigogne from '../Cigogne.svelte'
+  import Combo from '../xp/Combo.svelte'
+  import XpFin from '../xp/XpFin.svelte'
+  import PerteCoeur from '../coeurs/PerteCoeur.svelte'
+  import CoeursFin from '../coeurs/CoeursFin.svelte'
+  import CoeursLigne from '../coeurs/CoeursLigne.svelte'
+  import PlusDeCoeurs from '../coeurs/PlusDeCoeurs.svelte'
+  import { heartsLive } from '../coeurs/store'
+  import { allySprite, speakAlly } from '../voyage/assets'
+  import { canSpeak, speakRo, stopSpeech } from '../speech'
+  import { answerFeedback, feedback } from '../sfx'
+  import { endFlow, inFlow, startConj } from './apprendre'
+  import { go } from '../router.svelte'
+
+  let { marcheId }: { marcheId: string } = $props()
+
+  const m = MARCHE_BY_ID.get(marcheId)
+  const isConj = !!m && 'tense' in m
+  const LETTERS = ['ă', 'â', 'î', 'ș', 'ț']
+
+  let loading = $state(true)
+  let verbs = $state<Map<string, VerbItem>>(new Map())
+  let intro = $state(true)
+  let run = $state<MarcheRun>(startRun([]))
+  let picked = $state<string | undefined>(undefined)
+  let typed = $state('')
+  let verdict = $state<Verdict | undefined>(undefined)
+  let title = $state<Title | undefined>(undefined)
+  let given = $state('')
+  let reste = $state<number | undefined>(undefined)
+  let lost = $state(0)
+  let gate = $state(false)
+  let confirmExit = $state(false)
+  let since = $state(new Date())
+  let ended = $state(false)
+  let passed = $state(false)
+  let tries = 0
+  let shown = $state(0)
+
+  let q = $derived<MarcheQ | undefined>(run.queue[0])
+  let ready = $derived(!!q && (q.choices ? picked !== undefined : typed.trim().length > 0))
+  let step = $derived(ladderStep(q, intro))
+  const LADDER = ['Regarder', 'Avec aide', 'Tout seul', 'Bravo']
+  const flow = inFlow()
+
+  onMount(async () => {
+    since = new Date()
+    if (isConj) verbs = (await loadConjContext()).byId
+    build()
+    loading = false
+  })
+
+  function build() {
+    if (!m) return
+    const rng = seededRng(Date.now() + tries++)
+    run = startRun(isConj ? conjQuestions(m as ConjMarche, verbs, rng) : gramQuestions(m as GramMarche, rng))
+    intro = true
+    ended = false
+    reset()
+  }
+  function reset() {
+    picked = undefined
+    typed = ''
+    verdict = undefined
+    title = undefined
+    given = ''
+    reste = undefined
+  }
+
+  $effect(() => { if (!loading && q && !intro && !verdict && $heartsLive && $heartsLive.count <= 0) gate = true })
+  $effect(() => { if (q && !intro) chrono.start() })
+
+  async function validate(giveUp = false) {
+    if (!q || verdict || (!ready && !giveUp)) return
+    const answer = giveUp ? '' : q.choices ? picked! : typed
+    verdict = giveUp ? 'faux' : gradeMarche(q, answer)
+    given = answer
+    title = verdictTitle(verdict, verdict === 'juste' ? run.combo + 1 : 0, { gaveUp: giveUp })
+    answerFeedback(verdict)
+    if (verdict === 'faux') {
+      lost += 1
+      reste = await loseHeart()
+    }
+    await recordJourAnswer({ itemId: q.itemId, exercise: q.exercise, correct: verdict !== 'faux', answer, expected: q.answer, ms: chrono.take() })
+  }
+
+  async function next() {
+    if (!verdict) return
+    stopSpeech()
+    run = answerRun(run, verdict)
+    reset()
+    if (!run.queue.length) {
+      ended = true
+      feedback('fin')
+      passed = run.firstTry >= MARCHE_PASS
+      if (passed && m) await markMarchePassed(m.id)
+      // Une marche terminée avance le chemin du jour (comme une leçon ou une conjugaison).
+      await bumpChemin('apprendre')
+    }
+  }
+
+  function insertLetter(l: string) { typed += l }
+
+  function onKey(e: KeyboardEvent) {
+    if (confirmExit || loading || ended) return
+    if (e.key === 'Enter') {
+      e.preventDefault()
+      if (intro) intro = false
+      else if (verdict) next()
+      else validate()
+    } else if (e.key === 'Escape') confirmExit = true
+  }
+
+  function quit() {
+    endFlow()
+    go('accueil')
+  }
+  async function again() {
+    if (m) go('accueil', `marche/${(await nextMarcheOf(isConj ? 'conj' : 'gram')).id}`)
+  }
+  function listenIntro() {
+    if (m) speakAlly(m.ex.who, m.ex.ro)
+  }
+  let pattern = $derived(isConj && m ? conjPattern(verbs.get((m as ConjMarche).verbs[0])!, m as ConjMarche) : [])
+  let patternVerb = $derived(isConj && m ? verbs.get((m as ConjMarche).verbs[0]) : undefined)
+  $effect(() => { shown = run.total ? Math.min(run.answered, run.total) : 0 })
+</script>
+
+<svelte:window onkeydown={onKey} />
+
+{#snippet ladder()}
+  <div class="ladder" aria-label="Étape : {LADDER[step]}">
+    {#each LADDER as l, i}
+      <span class="rung" class:done={i < step} class:cur={i === step}>{l}</span>
+    {/each}
+  </div>
+{/snippet}
+
+{#snippet top()}
+  <div class="top">
+    <div class="progress" role="progressbar" aria-label="Progression" aria-valuemin="0" aria-valuemax={run.total} aria-valuenow={shown}>
+      <div style:width="{(shown / Math.max(1, run.total)) * 100}%"></div>
+    </div>
+    <span class="count">{shown}/{run.total}</span>
+    <button class="icon" aria-label="Quitter" onclick={() => (confirmExit = true)}>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="ctx">
+    <span>Aujourd’hui · {isConj ? 'conjugaison' : 'grammaire'} · {m?.title}</span>
+    {#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={14} />{/if}
+  </div>
+{/snippet}
+
+{#if !m}
+  <section class="end"><h1>Marche introuvable</h1><button class="btn block big" onclick={quit}>Retour</button></section>
+{:else if loading}
+  <p class="muted center">Préparation…</p>
+{:else if ended}
+  <section class="end">
+    <div class="end-head">
+      <Cigogne humeur={passed ? 'fiere' : 'encourage'} taille={104} />
+      <div class="end-title">
+        <span lang="ro" class="ocre bold">{passed ? 'Bravo, Léo!' : 'Bine, Léo!'}</span>
+        <h1>{passed ? 'Marche franchie' : 'Marche à refaire'}</h1>
+        <span class="muted">{run.firstTry} réussite{run.firstTry > 1 ? 's' : ''} du premier coup sur {run.total}</span>
+      </div>
+    </div>
+    <div class="frise" aria-hidden="true"></div>
+    <XpFin {since} />
+    <CoeursLigne count={$heartsLive?.count ?? 0} size={16} />
+    <CoeursFin {lost} />
+    <div class="card"><p class="nomargin">
+      {#if passed}La notion est posée. Demain, on passe à la marche suivante.
+      {:else}Il faut {MARCHE_PASS} réussites sur {run.total} du premier coup. Relis « En une phrase », puis refais la marche : elle reste proposée tant qu’elle n’est pas franchie.{/if}
+    </p></div>
+    <div class="spacer"></div>
+    {#if !passed}<button class="btn secondary block" onclick={build}>Refaire cette marche</button>{/if}
+    {#if flow && !isConj}<button class="btn block big" onclick={startConj}>Continuer : conjugaison</button>
+    {:else}<button class="btn block big" onclick={quit}>Retour à l’accueil</button>{/if}
+  </section>
+{:else if intro}
+  <section class="session">
+    {@render top()}
+    {@render ladder()}
+    <div class="row-b">
+      <Cigogne humeur="encourage" taille={78} />
+      <div class="bubble"><span>{m.barza}</span></div>
+    </div>
+    <div class="card show">
+      <span class="label">{isConj ? 'Le motif, une personne à la fois' : 'En une phrase'}</span>
+      {#if !isConj}
+        {#each (m as GramMarche).show as r}
+          <div class="show-row">
+            <span lang="ro" class="show-ro">
+              {#if r.hi}{@const i = r.ro.indexOf(r.hi)}{r.ro.slice(0, i)}<b class="hi">{r.hi}</b>{r.ro.slice(i + r.hi.length)}{:else}{r.ro}{/if}
+            </span>
+            <span class="muted small">{r.fr}</span>
+          </div>
+        {/each}
+      {:else}
+        <span class="muted small">{patternVerb?.inf} · {patternVerb?.fr}</span>
+        <div class="pattern" lang="ro">
+          {#each pattern as row}
+            <span class="muted">{row.person}</span>
+            <span class="form">{#each row.parts as p}{#if p.hi}<b class="hi">{p.t}</b>{:else}{p.t}{/if}{/each}</span>
+          {/each}
+        </div>
+      {/if}
+      <div class="ally">
+        <img src={allySprite(m.ex.who, 'parle')} alt="" width="40" height="43" />
+        <span class="grow"><b lang="ro">{m.ex.ro}</b><br /><span class="muted small">{m.ex.fr}</span></span>
+        {#if canSpeak()}<button class="listen" aria-label="Écouter" onclick={listenIntro}>🔊</button>{/if}
+      </div>
+    </div>
+    <p class="muted small tipline">{m.tip}</p>
+    <div class="spacer"></div>
+    <button class="btn block big" onclick={() => (intro = false)}>J’ai compris, on essaie</button>
+  </section>
+{:else if q}
+  <section class="session">
+    {@render top()}
+    {@render ladder()}
+    <div class="prompt">
+      <span class="label">{q.choices ? (q.phase === 'aide' ? 'Choisis le bon mot' : 'Choisis') : 'Écris le mot'}{q.label ? ` · ${q.label}` : ''}</span>
+      <span class="muted">{q.fr}</span>
+      <p lang="ro" class="sentence">{q.ro.split('___')[0]}<span class="hole">{(q.choices ? picked : typed) || '?'}</span>{q.ro.split('___')[1]}</p>
+      {#if q.retry}<span class="muted small">Deuxième essai</span>{/if}
+    </div>
+    <div class="spacer"></div>
+    {#if verdict}
+      <div class="feedback {title?.tone ?? verdict}" role="status">
+        <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
+        {#if reste !== undefined}<PerteCoeur {reste} />{/if}
+        {#if verdict === 'faux' && given}<div class="pair"><span class="muted small">Ta réponse</span><span lang="ro" class="strike">{given}</span></div>{/if}
+        <div class="pair"><span class="grow"><span class="muted small">{verdict === 'juste' ? 'Réponse' : 'Réponse attendue'}</span><span lang="ro" class="bold">{fill(q.ro, q.answer)}</span></span>
+          {#if canSpeak()}<button class="listen" aria-label="Écouter" onclick={() => speakRo(q!.speak)}>🔊</button>{/if}
+        </div>
+        {#if verdict === 'presque'}<p class="small">Juste, mais attention aux diacritiques (ă, â, î, ș, ț).</p>{/if}
+        {#if verdict === 'faux'}<p class="small tip"><b>Coup de pouce</b> · {q.why ?? m.tip}</p>{/if}
+        <button class="btn block big" onclick={next}>Continuer</button>
+      </div>
+    {:else}
+      {#if q.choices}
+        <div class="choices" role="radiogroup" aria-label="Propositions">
+          {#each q.choices as c}
+            <button role="radio" aria-checked={picked === c} lang="ro" class="choice" class:sel={picked === c} onclick={() => (picked = c)}>{c}</button>
+          {/each}
+        </div>
+      {:else}
+        <label class="field"><span class="muted small">Ta réponse</span>
+          <input bind:value={typed} lang="ro" autocomplete="off" autocapitalize="off" spellcheck="false" {...{ autocorrect: 'off' }} />
+        </label>
+        <div class="letters" aria-label="Lettres roumaines">
+          {#each LETTERS as l}<button class="letter" onpointerdown={(e) => e.preventDefault()} onclick={() => insertLetter(l)}>{l}</button>{/each}
+        </div>
+      {/if}
+      <div class="actions">
+        <button class="btn big block" disabled={!ready} onclick={() => validate()}>Valider</button>
+        {#if !q.choices}<button class="dunno" onclick={() => validate(true)}>Je ne sais pas</button>{/if}
+        <div class="combo"><Combo {since} /></div>
+      </div>
+    {/if}
+  </section>
+  {#if confirmExit}
+    <div class="scrim" role="presentation" onclick={() => (confirmExit = false)}></div>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="exit-title">
+      <div class="handle" aria-hidden="true"></div>
+      <h1 id="exit-title">Quitter cette marche ?</h1>
+      <p class="muted">Rien n’est perdu : tes réponses comptent déjà.</p>
+      <!-- svelte-ignore a11y_autofocus -->
+      <button class="btn block big" autofocus onclick={() => (confirmExit = false)}>Continuer</button>
+      <button class="btn secondary block" onclick={quit}>Quitter</button>
+    </div>
+  {/if}
+  {#if gate}
+    <PlusDeCoeurs question={Math.min(run.answered + 1, run.total)} nom="marche" keep={false} onresume={() => (gate = false)} onquit={quit} />
+  {/if}
+{/if}
+
+<style>
+  .session, .end { display: flex; flex-direction: column; gap: 12px; min-height: 100%; padding: 0 20px 20px; box-sizing: border-box; }
+  .top { display: flex; align-items: center; gap: 12px; padding-top: 16px; }
+  .progress { flex: 1; height: 10px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
+  .progress div { height: 100%; background: var(--ocre); transition: width .3s; }
+  .count { font-size: 13px; font-weight: 600; color: var(--text-2); }
+  .icon { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; }
+  .ctx { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 12px; color: var(--text-2); }
+  .ladder { display: flex; gap: 6px; }
+  .rung { flex: 1; text-align: center; font-size: 12px; font-weight: 700; padding: 5px 0; border-radius: 999px; box-sizing: border-box; border: 1px dashed var(--line); color: var(--text-2); }
+  .rung.done { background: var(--ocre); color: #1c140c; border-color: var(--ocre); }
+  .rung.cur { background: var(--surface-2); color: var(--text); border: 2px solid var(--ocre); }
+  .row-b { display: flex; gap: 12px; align-items: flex-start; margin-top: 8px; }
+  .bubble { flex: 1; background: var(--surface-2); border-radius: 14px; padding: 11px 14px; font-size: 15px; line-height: 1.4; }
+  .show { display: flex; flex-direction: column; gap: 12px; padding: 18px; border-radius: 18px; }
+  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ocre); }
+  .show-row { display: flex; flex-direction: column; gap: 2px; }
+  .show-ro { font-family: var(--font-title); font-size: 26px; font-weight: 700; }
+  .hi { color: var(--accent); }
+  .pattern { display: grid; grid-template-columns: 80px 1fr; row-gap: 8px; font-size: 20px; align-items: baseline; }
+  .form { font-weight: 700; }
+  .ally { display: flex; align-items: center; gap: 10px; background: var(--surface-2); border-radius: 12px; padding: 10px 12px; }
+  .ally img { image-rendering: pixelated; }
+  .tipline { margin: 0; line-height: 1.4; }
+  .prompt { display: flex; flex-direction: column; gap: 8px; padding-top: 12px; }
+  .sentence { font-family: var(--font-title); font-size: 28px; font-weight: 700; line-height: 1.3; margin: 4px 0; }
+  .hole { display: inline-block; min-width: 80px; text-align: center; border-bottom: 3px solid var(--ocre); color: var(--ocre); }
+  .choices { display: flex; gap: 10px; flex-wrap: wrap; }
+  .choice { flex: 1; min-width: 90px; min-height: 60px; border-radius: 14px; background: var(--surface); border: 2px solid var(--line); color: var(--text); font-size: 20px; font-weight: 700; cursor: pointer; }
+  .choice.sel { border-color: var(--ocre); background: var(--surface-2); }
+  .field { display: flex; flex-direction: column; gap: 4px; }
+  .field input { min-height: 52px; font-size: 20px; padding: 0 14px; border-radius: 12px; border: 2px solid var(--line); background: var(--surface); color: var(--text); }
+  .letters { display: flex; gap: 8px; }
+  .letter { flex: 1; min-height: 44px; border-radius: 10px; background: var(--surface-2); border: 1px solid var(--line); color: var(--text); font-size: 18px; cursor: pointer; }
+  .actions { display: flex; flex-direction: column; gap: 6px; }
+  .combo:empty { display: none; }
+  .dunno { background: none; border: 0; color: var(--text-2); font-size: 14px; min-height: 40px; cursor: pointer; text-decoration: underline; }
+  .feedback { display: flex; flex-direction: column; gap: 10px; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--ocre); border-radius: 12px; padding: 14px; }
+  .feedback.faux { border-left-color: var(--accent); }
+  .v-title { font-family: var(--font-title); font-size: 20px; font-weight: 700; }
+  .pair { display: flex; align-items: center; gap: 10px; }
+  .strike { text-decoration: line-through; }
+  .tip { margin: 0; }
+  .listen { width: 44px; height: 44px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); cursor: pointer; }
+  .end-head { display: flex; gap: 14px; align-items: center; padding-top: 24px; }
+  .end-title { display: flex; flex-direction: column; gap: 2px; }
+  .small { font-size: 13px; }
+  .center { text-align: center; }
+  .bold { font-weight: 700; }
+  .ocre { color: var(--ocre); }
+  .nomargin { margin: 0; }
+  .spacer { flex: 1; }
+  .grow { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .big { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; box-shadow: 0 4px 0 rgba(0,0,0,.35); }
+</style>
