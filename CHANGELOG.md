@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.27.0 — 2026-12-16
+
+Retours d'exercice en bandeau droit, bord à bord (demande de Léo).
+
+- **Bandeau droit** : le retour (Juste, Presque juste, Faux, Excellent) touche les deux bords de l'écran et reste collé au bas, sans arrondi, sans pastille, sans dégradé ni contour.
+- **Teintes Pastel clair** : fonds clairs (vert, jaune, rose, lilas), texte foncé de la même teinte, bouton plein. Contrastes ≥ 4,5:1.
+
 ## 0.26.0 — 2026-12-16
 
 Session du jour : un jeu au début, les cartes retournées plus tard (demande de Léo).

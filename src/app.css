@@ -191,23 +191,30 @@ button { font: inherit; color: inherit; }
 .question.long { font-size: 22px; line-height: 1.4; }
 .question-sub { display: block; text-align: center; font-size: 14px; color: var(--text-2); }
 
-/* Bandeau de retour (v0.22.0, A1 Flottant) : grande carte pleine qui flotte au-dessus du bas de l'écran,
-   sans contour de couleur ; la couleur du verdict est dans le fond, le titre et le bouton. */
+/* Bandeau de retour (v0.27.0) : bandeau droit, bord à bord, collé au bas de l'écran, en teintes pastel
+   (choix de Léo, 2026-12-16). Pas de contour, pas de dégradé, pas de pastille : la couleur du verdict est dans le fond,
+   le titre et le bouton. Il reste dans le flux (sticky) pour ne jamais masquer la question. */
 .feedback, .panel {
-  --v-bg: var(--juste-bg); --v-tx: var(--juste-tx); --v-btn: var(--juste-btn); --v-on: var(--juste-on);
+  --v-bg: #d9f3cb; --v-tx: #245c18; --v-btn: #58b83f; --v-on: #0e2a0b;
   display: flex; flex-direction: column; gap: 10px;
-  background: var(--v-bg); color: var(--v-tx); border: 0; border-radius: 28px;
-  padding: 18px 18px calc(18px + env(safe-area-inset-bottom));
-  box-shadow: 0 2px 2px rgba(0,0,0,.25), 0 22px 44px -14px rgba(0,0,0,.75), inset 0 1px 0 rgba(255,255,255,.1);
+  position: sticky; bottom: 0; z-index: 5;
+  margin: 12px -16px -16px;
+  background: var(--v-bg); color: var(--v-tx); border: 0; border-radius: 0;
+  padding: 18px 20px calc(18px + env(safe-area-inset-bottom));
+  box-shadow: 0 -10px 28px -12px rgba(0,0,0,.55);
   animation: bandeau-in .28s cubic-bezier(.2, .8, .3, 1);
 }
-.feedback.presque, .panel.mid { --v-bg: var(--presque-bg); --v-tx: var(--presque-tx); --v-btn: var(--presque-btn); --v-on: var(--presque-on); }
-.feedback.faux, .panel.bad { --v-bg: var(--faux-bg); --v-tx: var(--faux-tx); --v-btn: var(--faux-btn); --v-on: var(--faux-on); }
-.feedback.excellent, .panel.excellent { --v-bg: var(--excellent-bg); --v-tx: var(--excellent-tx); --v-btn: var(--excellent-btn); --v-on: var(--excellent-on); }
-.feedback.abandon, .panel.abandon { --v-bg: var(--surface-2); --v-tx: var(--text); --v-btn: var(--accent-btn); --v-on: #fff; }
-.v-title { font-family: var(--font-title); font-size: 24px; font-weight: 800; color: var(--v-tx, var(--juste)); }
+.feedback.presque, .panel.mid { --v-bg: #fff0c6; --v-tx: #7a4f00; --v-btn: #f2b13a; --v-on: #3a2600; }
+.feedback.faux, .panel.bad { --v-bg: #ffdcd6; --v-tx: #a8221a; --v-btn: #d63a2c; --v-on: #ffffff; }
+.feedback.excellent, .panel.excellent { --v-bg: #eadcff; --v-tx: #55279f; --v-btn: #8a55d6; --v-on: #ffffff; }
+.feedback.abandon, .panel.abandon { --v-bg: #ece3d8; --v-tx: #3b2a1f; --v-btn: #c4402f; --v-on: #ffffff; }
+.v-title { font-family: var(--font-title); font-size: 26px; font-weight: 800; color: var(--v-tx, var(--juste)); }
 .panel.excellent .praise { color: var(--v-tx); font-weight: 700; }
-.feedback .muted, .panel .muted { color: color-mix(in srgb, var(--v-tx) 78%, transparent); }
+.feedback .muted, .panel .muted { color: var(--v-tx); opacity: .85; }
+/* Cartes intérieures (réponse attendue…) : voile blanc sur le fond pastel. */
+.feedback .pair.expected, .panel .pair.expected { background: rgba(255,255,255,.55) !important; color: var(--v-tx) !important; }
+.feedback .queued, .panel .queued, .feedback p, .panel p { color: var(--v-tx) !important; }
+.feedback .listen, .panel .listen { background: #2d2420 !important; color: #fff !important; }
 .feedback .btn, .panel .btn {
   --lip: color-mix(in srgb, var(--v-btn) 55%, #000);
   background: var(--v-btn); color: var(--v-on);
