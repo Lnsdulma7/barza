@@ -13,12 +13,14 @@
   import nid from '../../assets/icones/nid.svg'
   import panier from '../../assets/minijeu/panier.svg'
   import { cluster, GRAPPES, sceneArt } from './vendange-art'
+  import { useMiniMusic } from '../miniMusic'
 
   let { rounds, onend, onquit }: {
     rounds: VendangeRound[]
     onend: (r: { misses: Record<string, number>; total: number; firstTry: number }) => void
     onquit: () => void
   } = $props()
+  useMiniMusic('hop')
 
   const art = sceneArt()
   const grapes = rounds.map((x, k) => ({ ...x, pos: GRAPPES[k], svg: cluster(GRAPPES[k][2], k) }))

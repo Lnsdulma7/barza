@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.33.0 — 2026-12-16
+
+Musique des mini-jeux (demande de Léo, pistes écoutées et choisies).
+
+- **Chill hop de la veillée** pendant les jeux du début de session (Rejouer la scène, Vendange), **Hora du marché** pendant le Jeu du jour et les jeux bonus. Générées en Web Audio : aucun fichier, aucun poids ajouté.
+- **Elle baisse pendant la voix roumaine** puis remonte doucement. Elle s'arrête en fondu en quittant le jeu, et continue sans coupure d'un jeu à l'autre de la même session.
+- **Réglages** : interrupteur « Musique des mini-jeux » (activé par défaut, coupé aussi par « Sons ») et volume séparé.
+
 ## 0.32.0 — 2026-12-16
 
 Retours d'exercice en bandeau droit, bord à bord (demande de Léo).
