@@ -1,7 +1,9 @@
 <script lang="ts">
   // S3 · Fin de session, partie XP (maquette validée, lot 8) : XP détaillée, objectif du jour, série.
   // Commune aux révisions, quiz, leçons et conjugaisons. `since` : début de la session.
-  import { summarizeSession } from '../../engine/xp'
+  import { celebrationsFor } from '../../engine/celebration'
+  import { dayKey, summarizeSession } from '../../engine/xp'
+  import Celebration from '../celebration/Celebration.svelte'
   import Bareme from './Bareme.svelte'
   import NoteFin from '../lei/NoteFin.svelte'
   import { CATEGORY_LABEL, xpLive } from './store'
@@ -12,7 +14,27 @@
   let sum = $derived($xp ? summarizeSession($xp.todayAwards, since) : undefined)
   let bonus = $derived(($xp?.todayBonuses ?? []).filter((b) => b.at.getTime() >= since.getTime()).reduce((n, b) => n + b.amount, 0))
   let pct = $derived($xp ? Math.min(1, $xp.today / $xp.goal) : 0)
+
+  // Pages de célébration (v0.28) : une fois par jour et par page, à la séance qui franchit les 100 XP (série) ou l'objectif.
+  let celeb = $state<{ serie: boolean; objectif: boolean; before: number } | undefined>()
+  let decided = false
+  $effect(() => {
+    if (decided || !$xp || !sum) return
+    decided = true
+    const before = Math.max(0, $xp.today - sum.total - bonus)
+    const c = celebrationsFor(before, $xp.today, $xp.goal)
+    const day = dayKey(new Date())
+    const seen = (k: string) => { try { return localStorage.getItem(`barza.celeb.${day}.${k}`) === '1' } catch { return false } }
+    const mark = (k: string) => { try { localStorage.setItem(`barza.celeb.${day}.${k}`, '1') } catch { /* stockage indisponible */ } }
+    const serie = c.serie && !seen('serie')
+    const objectif = c.objectif && !seen('objectif')
+    if (serie) mark('serie')
+    if (objectif) mark('objectif')
+    if (serie || objectif) celeb = { serie, objectif, before }
+  })
 </script>
+
+{#if celeb}<Celebration serie={celeb.serie} objectif={celeb.objectif} before={celeb.before} onclose={() => (celeb = undefined)} />{/if}
 
 <NoteFin {since} {cap} />
 
