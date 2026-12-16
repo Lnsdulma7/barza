@@ -20,6 +20,8 @@ export interface HeartsState {
   recoveryTries?: number
   /** Jour local du dernier jeu du jour gagné. */
   minigameDay?: string
+  /** Jour local du dernier jeu bonus gagné (v0.18, VALIDÉ le 2026-12-12 : cœur séparé de celui du Jeu du jour). */
+  bonusDay?: string
 }
 
 export function initial(now: number): HeartsState {
@@ -80,6 +82,14 @@ export function minigameAvailable(s: HeartsState, day: string): boolean {
 export function minigameWin(s: HeartsState, day: string, now: number): HeartsState {
   if (!minigameAvailable(s, day)) return s
   return add({ ...s, minigameDay: day }, 1, now)
+}
+
+export const bonusAvailable = (s: HeartsState, day: string) => s.bonusDay !== day
+
+/** Jeu bonus gagné : +1 cœur la première fois du jour, en plus de celui du Jeu du jour. */
+export function bonusWin(s: HeartsState, day: string, now: number): HeartsState {
+  if (!bonusAvailable(s, day)) return s
+  return add({ ...s, bonusDay: day }, 1, now)
 }
 
 /** Cœurs rendus en fin d'exercice (v0.16.3, VALIDÉ par Léo le 2026-12-12) : à partir de 75 % de bonnes réponses,

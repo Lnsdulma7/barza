@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.18.0 — 2026-12-16
+
+Quatre jeux bonus après les trois étapes du jour (lot 19, VALIDÉS par Léo : les 4 tels quels, cœur bonus séparé de celui du Jeu du jour).
+
+- Un jeu par jour, en rotation : **La drum** (Nea Nicu : itinéraire dicté, on touche l'arrivée sur le plan), **Plăcintele Bunicii** (quantités en roumain, doi/două, un/o, impératif), **Coșurile Tanei** (pluriels -e ou -uri, 10 mots), **Hora perechilor** (memory de 6 paires tirées des mots vus, voix une fois au match).
+- Il apparaît sur l'accueil comme 4e étape du fil, en violet, avec une étoile qui éclot et un reflet brillant qui balaie le bouton ; une fois gagné, il reste en « fait ».
+- Victoire = +1 cœur, une fois par jour, en plus du cœur du Jeu du jour (jusqu'à 2 par jour). Rejouable ; jamais de cœur perdu ; ni XP ni lei. Écran d'accueil du jeu avec l'allié qui bondit ; corrections variées (praise.ts).
+- Route `#/accueil/bonus[/drum|placinte|cosuri|hora]`.
+
 ## 0.17.1 — 2026-12-16
 
 Grammaire et conjugaison pas à pas dans « Aujourd'hui › Apprendre » (lot 19, proposition A « Petits pas avec Barza », choisie par Léo ; erreurs = 1 cœur partout).
