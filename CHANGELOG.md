@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.28.0 — 2026-12-16
+
+Pages de célébration animées (demande de Léo ; planche validée : S1 « La flamme », coffre « Fer du Zmeu », semaine de coffres, 2 temps, rares 5/5/10/25 % puis garanti).
+
+- **Page de série « La flamme »** : la journée est validée (100 XP) pendant une séance → la flamme jaillit et s'écrase, le chiffre roule, les 7 derniers jours se cochent en cascade (jour gelé en bleu givre), bulle de Barza en roumain (« Șapte zile la rând! »). Une fois par jour. Si l'objectif d'XP tombe dans la même séance, une ligne suffit sur cette page.
+- **Coffre du jour, en 2e temps** : le bouton « Ouvrir mon coffre du jour » mène au coffre (secousse, couvercle, rayons, objet qui jaillit) et à son fil d'Ariane. **Une semaine de série** : jour 1 rien, jours 2 à 6 petits coffres, jour 7 le grand coffre de série existant, puis le fil reprend au coffre 1 le jour 9. Un jour raté remet la série (donc le fil) à zéro ; un gel garde la série, donc le fil. Petit coffre = 1 objet + 5 à 20 lei, ni accessoire ni gel. Rare (plume, super potion, bouclier) : 5 / 5 / 10 / 25 % puis garanti au coffre 5.
+- **Coffre de boss « Fer du Zmeu »** (noir à cornes, rubis) : un objet rare garanti + un 2e objet, plus les lei, l'accessoire ou le gel habituels. Le sac et la page du coffre l'utilisent.
+- **Page « Objectif atteint »** quand l'objectif d'XP tombe sans que la série le fasse : jauge qui se remplit case par case, titre en tampon, Barza qui saute, +10 lei.
+- **4 musiques dédiées** (Web Audio) : « Hora de la flamme » (țambal), « Butin du jour » (cuivres), « Trésor du dragon » (tambour + gamme des boss), « Plein ! » (clochettes), chacune avec sa vibration ; Sons et Vibrations du Profil respectés. Animation réduite : pages sans mouvement.
+- Badge « Rare » en ocre doré (le violet reste celui d'« Excellent »).
+- Règles testées dans tests/celebration.test.ts.
+
 ## 0.27.0 — 2026-12-16
 
 Barza t'encourage aux trois quarts (demande de Léo ; expression B « Hourra », son S1 « Claque et élan »).

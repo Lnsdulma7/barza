@@ -5,7 +5,7 @@ import { db, DEFAULT_SETTINGS } from '../db/db'
 import { confetti, originOf } from './fx/confetti'
 import { CRIS_NOTES } from './cosmetiques'
 import { lookNow } from './look'
-import { BASE_DECAY, CRIS, HAPTICS, MOTIFS, VIBRATIONS, VIBRATION_CRI, clacks, masterGain, midiToHz, motifDuration, type SfxEvent, type Timbre } from '../engine/sfx-motifs'
+import { BASE_DECAY, BRASS_UNIT, CRIS, HAPTICS, MOTIFS, VIBRATIONS, VIBRATION_CRI, clacks, masterGain, midiToHz, motifDuration, type SfxEvent, type Timbre } from '../engine/sfx-motifs'
 
 export type { SfxEvent }
 export type { Haptic } from '../engine/sfx-motifs'
@@ -127,6 +127,44 @@ function cloche(c: AudioContext, out: AudioNode, f: number, t: number, v: number
   }
 }
 
+/** Cuivres : deux dents de scie légèrement désaccordées, filtre qui s'ouvre sur l'attaque. */
+function cuivre(c: AudioContext, out: AudioNode, f: number, t: number, v: number, len: number) {
+  const d = BRASS_UNIT * len
+  const lp = c.createBiquadFilter()
+  lp.type = 'lowpass'
+  lp.frequency.setValueAtTime(f * 1.2, t)
+  lp.frequency.exponentialRampToValueAtTime(f * 5, t + 0.06)
+  lp.frequency.exponentialRampToValueAtTime(f * 2, t + d)
+  const g = c.createGain()
+  g.gain.setValueAtTime(0.0001, t)
+  g.gain.linearRampToValueAtTime(Math.max(0.0002, v * 0.28), t + 0.03)
+  g.gain.setValueAtTime(Math.max(0.0002, v * 0.25), t + d * 0.75)
+  g.gain.exponentialRampToValueAtTime(0.0001, t + d)
+  lp.connect(g)
+  g.connect(out)
+  for (const k of [1, 1.004]) {
+    const o = c.createOscillator()
+    o.type = 'sawtooth'
+    o.frequency.value = f * k
+    o.connect(lp)
+    o.start(t)
+    o.stop(t + d + 0.05)
+  }
+}
+
+/** Tambour grave : une sinusoïde qui plonge. */
+function tambour(c: AudioContext, out: AudioNode, midi: number, t: number, v: number, len: number) {
+  const o = c.createOscillator()
+  const g = c.createGain()
+  o.frequency.setValueAtTime(midiToHz(midi + 12), t)
+  o.frequency.exponentialRampToValueAtTime(midiToHz(midi), t + 0.12)
+  o.connect(g)
+  g.connect(out)
+  envelope(g, t, 0.003, v * 0.8, len)
+  o.start(t)
+  o.stop(t + len + 0.05)
+}
+
 const VOICES = { bois, tambal, cloche }
 
 /**
@@ -159,6 +197,9 @@ export function playMotif(ev: SfxEvent, timbre: Timbre = current): boolean {
     if (motif.frost && timbre !== 'cloche') cloche(c, master, midiToHz(note + 12), t + at + 0.01, vel * 0.35, len * 0.6)
   }
   for (const [n, at, vel, len = 1] of motif.bells ?? []) cloche(c, master, midiToHz(n), t + at, vel, len)
+  for (const [n, at, vel, len = 1] of motif.tambal ?? []) tambal(c, master, midiToHz(n), t + at, vel, len)
+  for (const [n, at, vel, len = 1] of motif.brass ?? []) cuivre(c, master, midiToHz(n), t + at, vel, len)
+  for (const [n, at, vel, len] of motif.drums ?? []) tambour(c, master, n, t + at, vel, len)
   for (const [at, f, v] of clacks(motif.rafales ?? [])) clack(c, master, t + at, v * 0.75, f)
   busyUntil = performance.now() + motifDuration(ev, timbre) * 1000
   return true
@@ -169,7 +210,7 @@ export function playMotif(ev: SfxEvent, timbre: Timbre = current): boolean {
  * roumaine parle, le système baisse (« duck ») le son des autres lectures, dont le nôtre. Avant un son de réponse
  * ou de fin, on coupe la voix encore en cours et on laisse au système le temps de rendre le volume.
  */
-const LOUD: ReadonlySet<SfxEvent> = new Set(['juste', 'excellent', 'faux', 'presque', 'combo', 'objectif', 'fin', 'victoire', 'echec', 'etape', 'coffre', 'encouragement'])
+const LOUD: ReadonlySet<SfxEvent> = new Set(['juste', 'excellent', 'faux', 'presque', 'combo', 'objectif', 'fin', 'victoire', 'echec', 'etape', 'coffre', 'encouragement', 'serie', 'butin', 'dragon', 'plein'])
 export const DUCK_RELEASE_MS = 160
 async function releaseSpeech(ev: SfxEvent): Promise<void> {
   if (!LOUD.has(ev) || typeof window === 'undefined' || !('speechSynthesis' in window)) return

@@ -16,6 +16,10 @@ export type SfxEvent =
   | 'excellent' | 'paire' | 'vulpita'
   // v0.27 : Barza surgit en plein écran aux trois quarts d'une session (« Claque et élan », choisi par Léo le 2026-12-16).
   | 'encouragement'
+  // v0.28 : pages de célébration, une musique dédiée par page (demande de Léo, 2026-12-16).
+  // serie = « Hora de la flamme » (țambal), butin = « Butin du jour » (cuivres), dragon = « Trésor du dragon » (coffre de boss),
+  // plein = « Plein ! » (objectif d'XP atteint).
+  | 'serie' | 'butin' | 'dragon' | 'plein'
 
 export type Timbre = 'bois' | 'tambal' | 'cloche'
 
@@ -32,7 +36,16 @@ export interface Motif {
   bells?: Note[]
   /** Rafales de claquements de bec, jouées avant les notes (voix de Barza). */
   rafales?: Rafale[]
+  /** Notes jouées en țambal, quel que soit le timbre porté (« Hora de la flamme »). */
+  tambal?: Note[]
+  /** Notes de cuivres (petite fanfare), durée relative à BRASS_UNIT. */
+  brass?: Note[]
+  /** Coups de tambour grave : [note MIDI (grave), départ, vélocité, durée en s]. */
+  drums?: [midi: number, at: number, vel: number, len: number][]
 }
+
+/** Durée d'une note de cuivres de longueur relative 1, en s. */
+export const BRASS_UNIT = 0.12
 
 export const MOTIFS: Record<SfxEvent, Motif> = {
   // v0.12.1 (retour de Léo) : bonne réponse baissée d'environ 40 %, erreur plus audible.
@@ -59,6 +72,30 @@ export const MOTIFS: Record<SfxEvent, Motif> = {
     rafales: [{ at: 0, n: 3, rate: 18, f: 2000 }, { at: 0.28, n: 3, rate: 18, f: 2250 }],
     notes: [[67, 0.55, 0.5], [72, 0.66, 0.55], [76, 0.77, 0.62], [79, 0.9, 0.75, 1.5], [74, 0.9, 0.35, 1.5]],
     bells: [[91, 0.9, 0.4, 1.4]],
+  },
+  // « Hora de la flamme » : țambal pincé, ré majeur syncopé, trille final et accord tenu. Page de série.
+  serie: {
+    tambal: [[62, 0, 0.5], [66, 0.12, 0.5], [69, 0.24, 0.5], [74, 0.36, 0.6], [73, 0.54, 0.45], [74, 0.6, 0.5], [76, 0.72, 0.55], [78, 0.84, 0.6], [76, 0.96, 0.4], [78, 1.02, 0.4], [76, 1.08, 0.4], [78, 1.14, 0.45], [81, 1.3, 0.7, 1.6], [74, 1.3, 0.45, 1.6], [66, 1.3, 0.4, 1.6]],
+    notes: [[50, 1.3, 0.5, 1.6]],
+    bells: [[93, 1.3, 0.3, 1.4]],
+  },
+  // « Butin du jour » : petite fanfare de cuivres en sol majeur, jouée quand l'objet du coffre jaillit.
+  butin: {
+    brass: [[67, 0, 0.45, 1.2], [67, 0.15, 0.45, 1.2], [71, 0.3, 0.5, 1.2], [74, 0.45, 0.55, 4], [72, 0.95, 0.45, 1.2], [74, 1.1, 0.5, 1.2], [79, 1.25, 0.6, 8], [71, 1.25, 0.4, 8], [62, 1.25, 0.4, 8]],
+    notes: [[55, 1.25, 0.4, 2.2]],
+    bells: [[98, 1.25, 0.2, 1.4]],
+  },
+  // « Trésor du dragon » : tambour grave, puis la gamme à seconde augmentée sur ré des musiques de boss, accord final et cloche.
+  dragon: {
+    drums: [[33, 0, 0.9, 0.5], [33, 0.3, 0.7, 0.4], [38, 0.6, 0.9, 0.5], [26, 2.1, 1, 1]],
+    brass: [[62, 0.6, 0.5, 1.6], [63, 0.8, 0.5, 1.6], [66, 1, 0.5, 1.6], [67, 1.2, 0.55, 1.6], [69, 1.4, 0.6, 5], [74, 2.1, 0.7, 10], [66, 2.1, 0.5, 10], [57, 2.1, 0.5, 10]],
+    notes: [[50, 2.1, 0.5, 2.4]],
+    bells: [[98, 2.1, 0.3, 2], [105, 2.35, 0.25, 1.8]],
+  },
+  // « Plein ! » : un accord de bois qui monte, puis une pluie de clochettes. Page d'objectif d'XP.
+  plein: {
+    notes: [[72, 0, 0.5, 0.9], [76, 0, 0.45, 0.9], [79, 0.12, 0.5, 0.9], [83, 0.24, 0.6, 3], [76, 0.24, 0.45, 3], [72, 0.24, 0.45, 3]],
+    bells: [[96, 0.4, 0.25], [100, 0.46, 0.25], [103, 0.52, 0.25], [107, 0.58, 0.3, 2.5]],
   },
   // « Clochettes » (V2, choisi par Léo le 2026-12-10) : trois clochettes qui montent, puis un accord Bois avec un voile cristallin.
   fin: { bells: [[79, 0, 0.6], [84, 0.12, 0.65], [88, 0.24, 0.7], [96, 0.44, 0.5, 1.8]], notes: [[72, 0.42, 0.6, 2.2], [79, 0.42, 0.55, 2.2], [84, 0.42, 0.7, 2.4]] },
@@ -88,6 +125,10 @@ export const VIBRATIONS: Record<SfxEvent, number | number[]> = {
   coffre: [90, 50, 60, 50, 150],
   'coffre-boucle': 0,
   fin: [50, 60, 50, 60, 130],
+  serie: [80, 50, 80, 50, 220],
+  butin: [30, 40, 30, 40, 120],
+  dragon: [100, 60, 100, 60, 230],
+  plein: [60, 60, 60, 60, 200],
   ouverture: 0,
   paire: 30,
   vulpita: [25, 40, 25, 40, 70],
@@ -117,6 +158,9 @@ export function motifDuration(ev: SfxEvent, timbre: Timbre): number {
     ...m.notes.map(([, at, , len = 1]) => at + BASE_DECAY[timbre] * len),
     ...(m.bells ?? []).map(([, at, , len = 1]) => at + BASE_DECAY.cloche * len),
     ...(m.rafales ?? []).map((r) => r.at + (r.n / r.rate) + 0.06),
+    ...(m.tambal ?? []).map(([, at, , len = 1]) => at + Math.min(1.05, BASE_DECAY.tambal * len)),
+    ...(m.brass ?? []).map(([, at, , len = 1]) => at + BRASS_UNIT * len + 0.05),
+    ...(m.drums ?? []).map(([, at, , len]) => at + len),
   )
 }
 
