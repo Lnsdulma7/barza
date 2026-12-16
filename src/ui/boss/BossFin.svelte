@@ -12,7 +12,7 @@
   import type { Retenir as Retenu } from '../minijeu/assets'
 
   let { boss, won, sub, retenir, onretry, onlesson, onclose, children }: {
-    boss: GramBoss
+    boss: Pick<GramBoss, 'id' | 'name' | 'stageName' | 'win'>
     won: boolean
     sub: string
     retenir: Retenu[]

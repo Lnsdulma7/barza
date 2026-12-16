@@ -2,6 +2,7 @@
   // Confettis en canvas (section 7) : une seule salve, rien si l'animation est réduite.
   import { onMount } from 'svelte'
   let canvas: HTMLCanvasElement
+  import { confettiStyle } from '../fx/confetti'
   const COLS = ['#ef6a5c', '#e9b872', '#f6eee4', '#8fcbea', '#c4402f']
 
   onMount(() => {
@@ -14,12 +15,13 @@
     canvas.width = W * dpr
     canvas.height = H * dpr
     ctx.scale(dpr, dpr)
+    const style = confettiStyle(COLS)
     const parts = Array.from({ length: 90 }, () => ({
       x: W / 2 + (Math.random() - 0.5) * 60, y: H * 0.3,
       vx: (Math.random() - 0.5) * 9, vy: -Math.random() * 9 - 3,
       w: 4 + Math.random() * 5, h: 6 + Math.random() * 6,
       r: Math.random() * Math.PI, vr: (Math.random() - 0.5) * 0.3,
-      c: COLS[Math.floor(Math.random() * COLS.length)],
+      c: style.colors[Math.floor(Math.random() * style.colors.length)],
     }))
     let raf = 0
     const t0 = performance.now()
@@ -30,7 +32,8 @@
       for (const p of parts) {
         p.vy += 0.25; p.vx *= 0.99; p.x += p.vx; p.y += p.vy; p.r += p.vr
         ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.r); ctx.fillStyle = p.c
-        ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h * Math.abs(Math.cos(p.r * 2)) + 1); ctx.restore()
+        if (style.round) { ctx.beginPath(); ctx.arc(0, 0, p.w * 0.55, 0, Math.PI * 2); ctx.fill() } else ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h * Math.abs(Math.cos(p.r * 2)) + 1)
+        ctx.restore()
       }
       if (age < 3) raf = requestAnimationFrame(step)
       else ctx.clearRect(0, 0, W, H)

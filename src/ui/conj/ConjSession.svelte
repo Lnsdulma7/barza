@@ -21,6 +21,7 @@
   import { canSpeak, speakRo, stopSpeech } from '../speech'
   import { EXCELLENT_COMBO, verdictTitle, type Title } from '../../engine/praise'
   import { answerFeedback, feedback, haptic } from '../sfx'
+  import { startBossMusic, stopBossMusic } from '../bossMusic'
   import { conjSession, type ConjSessionConfig } from './state.svelte'
   import { loseHeart } from '../../db/hearts-data'
   import PlusDeCoeurs from '../coeurs/PlusDeCoeurs.svelte'
@@ -49,6 +50,9 @@
   let loading = $state(true)
   let confirmExit = $state(false)
   let finished = $state(false)
+  // Musique de combat du boss des irréguliers (v0.17) : de la 1re question à la fin.
+  onDestroy(() => stopBossMusic())
+  $effect(() => { if (cfg?.mode === 'boss' && !loading && !finished) void startBossMusic('apprendre'); else stopBossMusic() })
   // Son de victoire en fin d'exercice (v0.12.1), sauf boss raté. Remis à zéro avec `finished`.
   let cheered = false
   $effect(() => {

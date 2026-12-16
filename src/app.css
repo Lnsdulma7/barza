@@ -81,6 +81,30 @@ button { font: inherit; color: inherit; }
 }
 
 /* Thèmes de la boutique (v0.12.5). Même structure que Broderie, contrastes AA vérifiés (texte, boutons). */
+:root[data-theme="vara"], .theme-vara {
+  --bg: #1c160c;
+  --surface: #2b2210;
+  --surface-2: #3a2f16;
+  --line: #55451f;
+  --text: #fbf3dc;
+  --text-2: #d0c29b;
+  --accent: #f2c230;
+  --accent-btn: #8a5a00;
+  --ocre: #f2c230;
+}
+
+/* Cadres de profil (lot 20) : anneau autour de la pastille Barza de l'accueil et de la cigogne du Profil. */
+.cadre-brode { border: 3px dashed var(--accent) !important; box-shadow: 0 0 0 2px var(--ocre); }
+.cadre-dore { border: 3px solid #E9B872 !important; box-shadow: 0 0 0 2px #f6d38a, 0 0 12px rgba(233, 184, 114, .55); }
+.cadre-vigne { border: 3px solid #3A6446 !important; box-shadow: 0 0 0 2px #A9DDB0; }
+
+/* Bulles de Barza (lot 20) : accueil et consignes d'exercice. */
+.bulle-papier { background: #f6eee4 !important; color: #24160f !important; border-color: #d9ccb8 !important; }
+.bulle-papier * { color: #24160f !important; }
+.bulle-brodee { border: 2px dashed var(--accent) !important; }
+.bulle-bois { background: #6e452c !important; border-color: #E9B872 !important; color: #F6EEE4 !important; }
+.bulle-bois * { color: #F6EEE4 !important; }
+
 :root[data-theme="cricova"], .theme-cricova {
   --bg: #1a0f14;
   --surface: #2a1720;

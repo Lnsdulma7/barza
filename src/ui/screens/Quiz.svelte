@@ -4,13 +4,21 @@
   import { chrono } from '../../engine/chrono'
   // S1 · Session de quiz (QCM, traduction à taper, phrase à trous, mots dans l'ordre),
   // S2 · correction, S6 · confirmation de sortie, S3 · fin de session. Maquettes validées le 2026-12-09.
-  import { onDestroy, onMount, tick } from 'svelte'
+  import { onDestroy, onMount, tick, untrack } from 'svelte'
   import type { CardItem } from '../../engine/packs'
   import {
     answerQuiz, buildQuiz, DEFAULT_QUIZ_CONFIG, grade, isRetry, seededRng, selectItems, shuffle, skipQuiz, startQuiz,
     type Question, type QuizState, type Verdict,
   } from '../../engine/quiz'
   import { practice } from '../practice.svelte'
+  import { BOSS_LIFE, BOSS_MAX_ERRORS, BOSS_QUESTIONS, bossEnd } from '../../engine/boss'
+  import { superBossOf } from '../../engine/quete'
+  import { QUETE } from '../../db/quete-data'
+  import { STAGES } from '../../db/journey-data'
+  import BossFin from '../boss/BossFin.svelte'
+  import { bossSprite } from '../voyage/assets'
+  import { duckBossMusic, setBossRage, startBossMusic, stopBossMusic } from '../bossMusic'
+  import { isRage } from '../../engine/boss-music'
   import { loadReviewContext } from '../../db/review-data'
   import { loadQuizConfig, recordQuizAnswer } from '../../db/quiz-data'
   import { verdictTitle, type Title } from '../../engine/praise'
@@ -60,6 +68,15 @@
   let input = $state<HTMLInputElement | undefined>(undefined)
 
   let since = $state(new Date())
+  // Super boss de ville (v0.19) : 15 questions mélangées, 12 coups au but, 3 erreurs au plus, une erreur = un cœur.
+  const sb = untrack(() => practice.current?.superBoss)
+  const sbCity = sb ? superBossOf(QUETE, sb) : undefined
+  let hits = $state(0)
+  let errors = $state(0)
+  let asked = $state(0)
+  let sbMood = $state<'defi' | 'touche' | 'moqueur'>('defi')
+  let sbRetenir = $state<{ ro: string; note: string }[]>([])
+  let sbOver = $derived(sb ? (bossEnd({ hits, errors, asked }, BOSS_QUESTIONS) ?? (!loading && !quiz.queue[0] ? (hits >= BOSS_LIFE ? 'gagne' : 'perdu') : undefined)) : undefined)
   // Cœurs (v0.13) : perdus pendant ce quiz, restants après la dernière erreur, fenêtre « Plus de cœurs ».
   let lostHearts = $state(0)
   let reste = $state<number | undefined>(undefined)
@@ -122,6 +139,10 @@
       quiz = saved.data.quiz
       since = new Date(saved.data.since)
       lostHearts = saved.data.lost
+    } else if (sb) {
+      hits = 0; errors = 0; asked = 0; sbMood = 'defi'; sbRetenir = []
+      const chosen = selectItems(pool, ctx.cards, [], rng)
+      quiz = startQuiz(buildQuiz(chosen, pool, { ...DEFAULT_QUIZ_CONFIG, auto: true, length: BOSS_QUESTIONS }, rng))
     } else if (p?.pool) {
       // Session de fête (v0.13) : 12 questions sur les mots de la fête, tous types mélangés.
       for (const it of p.pool) items.set(it.id, it)
@@ -143,23 +164,27 @@
     loading = false
   }
   onMount(setup)
+  // Musique S1 « Marche de la forteresse » tout au long du combat ; le tempo monte au dernier quart de vie.
+  if (sb) { onMount(() => void startBossMusic('super')); onDestroy(() => stopBossMusic()) }
+  $effect(() => { if (sb) { setBossRage(isRage(BOSS_LIFE - hits, BOSS_LIFE)); if (sbOver) stopBossMusic() } })
 
   let q = $derived<Question | undefined>(quiz.queue[0])
   // Rythme de la note de fin d'exercice : le chrono part quand une question s'affiche.
   $effect(() => { if (q) chrono.start() })
   let item = $derived(q ? items.get(q.itemId) : undefined)
   let deaf = $derived(!!q && obj.has('clochette') && q.promptLang === 'ro' && !q.cloze && !verdict)
-  let finished = $derived(!loading && !q)
+  let finished = $derived(!loading && (!q || !!sbOver))
   // Son de victoire en fin de quiz (v0.12.1), une seule fois.
   let cheered = false
   $effect(() => {
-    if (finished && quiz.total > 0 && !cheered) {
+    if (finished && quiz.total > 0 && !cheered && !sb) {
       cheered = true
       feedback('fin')
       if (!practice.current) bumpChemin('quiz')
     }
   })
-  let done = $derived(quiz.answered.length)
+  let done = $derived(sb ? asked : quiz.answered.length)
+  let totalQ = $derived(sb ? Math.min(BOSS_QUESTIONS, asked + quiz.queue.length) : quiz.total)
   let isText = $derived(!!q && !q.choices && !q.tiles)
 
   let ready = $derived.by(() => {
@@ -219,13 +244,27 @@
         reste = await loseHeart()
       }
     }
+    if (sb) {
+      asked += 1
+      if (verdict === 'faux') {
+        errors += 1
+        sbMood = 'moqueur'
+        if (sbRetenir.length < 3) sbRetenir = [...sbRetenir, { ro: q.answer, note: q.prompt }]
+      } else {
+        hits += 1
+        sbMood = 'touche'
+      }
+      duckBossMusic()
+    }
     queued = await recordQuizAnswer($state.snapshot(q) as Question, verdict, given)
   }
 
   async function next() {
     if (!q || (!verdict && !cut)) return
     stopSpeech()
-    quiz = cut ? skipQuiz(quiz) : answerQuiz(quiz, verdict!, isRetry(q))
+    // Pas de deuxième essai pendant un boss : l'erreur et le « presque » passent leur chemin.
+    quiz = cut || (sb && verdict !== 'juste') ? skipQuiz(quiz) : answerQuiz(quiz, verdict!, isRetry(q))
+    if (sb) sbMood = 'defi'
     resetAnswer()
     // Pas de focus automatique (v0.12.1) : le clavier s'ouvre seulement quand on touche la case.
   }
@@ -295,6 +334,11 @@
     <div class="spacer"></div>
     <button class="btn block big-btn" onclick={quit}>Retour</button>
   </section>
+{:else if finished && sb && sbCity}
+  <!-- B2 · Super boss vaincu / B3 · super boss raté -->
+  <BossFin boss={{ id: sbCity.superBoss.id, name: sbCity.superBoss.name, stageName: STAGES.find((st) => st.id === sbCity.stage)?.name ?? '', win: sbCity.superBoss.lines.vaincu }}
+    won={sbOver === 'gagne'} sub="{hits} coup{hits > 1 ? 's' : ''} sur {BOSS_LIFE} · {errors} erreur{errors > 1 ? 's' : ''}" retenir={sbRetenir}
+    onretry={() => { hits = 0; errors = 0; asked = 0; void setup() }} onlesson={() => go('reviser')} onclose={() => go('accueil', 'voyage')} />
 {:else if finished && practice.current?.fete}
   <!-- E3 · Fête accomplie -->
   <FeteFin occKey={practice.current.fete.key} firstTry={quiz.firstTry} total={quiz.total} {since} />
@@ -336,14 +380,24 @@
   <!-- S1 · Question -->
   <section class="session">
     <div class="top">
-      <div class="progress" role="progressbar" aria-label="Progression" aria-valuemin="0" aria-valuemax={quiz.total} aria-valuenow={Math.min(done, quiz.total)}>
-        <div style:width="{(Math.min(done, quiz.total) / Math.max(1, quiz.total)) * 100}%"></div>
+      <div class="progress" role="progressbar" aria-label="Progression" aria-valuemin="0" aria-valuemax={totalQ} aria-valuenow={Math.min(done, totalQ)}>
+        <div style:width="{(Math.min(done, totalQ) / Math.max(1, totalQ)) * 100}%"></div>
       </div>
-      <span class="count">{#if practice.current?.fete}<img class="fete-ico" src={feteIcon(practice.current.fete.icone)} alt="" width="20" height="20" />{/if}{Math.min(done, quiz.total)}/{quiz.total}</span>
+      <span class="count">{#if practice.current?.fete}<img class="fete-ico" src={feteIcon(practice.current.fete.icone)} alt="" width="20" height="20" />{/if}{Math.min(done, totalQ)}/{totalQ}</span>
       <button class="icon" aria-label="Quitter le quiz" onclick={() => (confirmExit = true)}>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
     </div>
+    {#if sb && sbCity}
+      <div class="card bosscard">
+        <img class="px" src={bossSprite(sbCity.superBoss.id, sbMood)} alt={sbCity.superBoss.name} width="60" height="64" />
+        <div class="life">
+          <span class="life-t"><b>{sbCity.superBoss.name}</b><span class="muted">{BOSS_LIFE - hits} / {BOSS_LIFE}</span></span>
+          <div class="lifebar" role="meter" aria-label="Vie : {BOSS_LIFE - hits} sur {BOSS_LIFE}" aria-valuemin="0" aria-valuemax={BOSS_LIFE} aria-valuenow={BOSS_LIFE - hits}><div style:width="{((BOSS_LIFE - hits) / BOSS_LIFE) * 100}%"></div></div>
+          <span class="muted small12">Erreurs <b class="accent-t">{errors}</b> / {BOSS_MAX_ERRORS} · une erreur = un cœur</span>
+        </div>
+      </div>
+    {/if}
     <div class="meta">
       <span class="meta-l">
         <span class="muted small12">{practice.current ? practice.current.title : 'Quiz'}{isRetry(q) ? ' · deuxième essai' : ''}{item ? ` · ${item.level}` : ''}</span>
@@ -487,6 +541,13 @@
 {/if}
 
 <style>
+  .bosscard { display: flex; gap: 12px; align-items: center; padding: 10px 12px; }
+  .bosscard .px { image-rendering: pixelated; }
+  .life { flex: 1; display: flex; flex-direction: column; gap: 4px; }
+  .life-t { display: flex; justify-content: space-between; font-size: 13px; }
+  .lifebar { height: 12px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 3px; overflow: hidden; }
+  .lifebar div { height: 100%; background: repeating-linear-gradient(90deg, #8fc489 0 8px, #7ab074 8px 10px); transition: width .3s; }
+  .accent-t { color: var(--accent); }
   .ghost-l:empty { display: none; }
   .ghost-l { display: flex; }
   .meta-l { display: flex; flex-direction: column; gap: 4px; }

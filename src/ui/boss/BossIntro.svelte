@@ -7,6 +7,10 @@
   import { heartsLive, objetIcon } from '../coeurs/store'
   import { go } from '../router.svelte'
   import { bossSprite } from '../voyage/assets'
+  import { apprendreBubbles } from '../../db/quete-data'
+  import DefiDialogue from './DefiDialogue.svelte'
+
+  let defi = $state(false)
 
   let { bossId }: { bossId: string } = $props()
   let boss = $derived(GRAM_BOSS_BY_ID.get(bossId))
@@ -38,9 +42,13 @@
   </div>
   <p class="muted note">{$won ? 'Déjà vaincu : chaque nouvelle victoire a 1 chance sur 3 de lâcher un objet bonus (une fois par jour).' : 'Ensuite, chaque victoire a 1 chance sur 3 de lâcher un objet bonus (une fois par jour et par boss).'}</p>
   <div class="grow"></div>
-  <button class="btn block big" disabled={!!h && h.count <= 0} onclick={() => go('apprendre', `grammaire/boss/${boss!.id}/combat`)}>{h && h.count <= 0 ? 'Il te faut au moins 1 cœur' : `Affronter ${boss.name}`}</button>
+  <button class="btn block big" disabled={!!h && h.count <= 0} onclick={() => (defi = true)}>{h && h.count <= 0 ? 'Il te faut au moins 1 cœur' : `Affronter ${boss.name}`}</button>
   <button class="later" onclick={() => go('apprendre', `grammaire/lecon/${encodeURIComponent(boss!.lessons[0])}`)}>Revoir les leçons d’abord</button>
 </section>
+{#if defi}
+  <DefiDialogue bossId={boss.id} name={boss.name} kicker="Boss d’Apprendre · {boss.stageName}" bubbles={apprendreBubbles(boss.id, boss.intro, !!$won)}
+    onstart={() => go('apprendre', `grammaire/boss/${boss!.id}/combat`)} onskip={() => (defi = false)} />
+{/if}
 {/if}
 
 <style>

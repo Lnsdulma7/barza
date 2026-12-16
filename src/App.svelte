@@ -51,14 +51,17 @@
   import Martisor from './ui/succes/Martisor.svelte'
   import { journeyLive } from './ui/voyage/store'
   import Fete from './ui/fetes/Fete.svelte'
+  import SuperBossIntro from './ui/boss/SuperBossIntro.svelte'
   import Calendrier from './ui/fetes/Calendrier.svelte'
   import Serie from './ui/calendrier/Serie.svelte'
   import './db/startup'
+  import { startLook } from './ui/look'
   import Onboarding from './ui/onboarding/Onboarding.svelte'
   import Ouverture from './ui/splash/Ouverture.svelte'
   import { checkOnboarding, onboarding } from './ui/onboarding/state.svelte'
 
   checkOnboarding()
+  startLook()
 
   // Pendant une session de révision, pas de barre d'onglets (maquette R1).
   let inSession = $derived(
@@ -121,6 +124,8 @@
       <Serie back="#/accueil" />
     {:else if route.sub.startsWith('fete/')}
       {#key route.sub}<Fete occKey={decodeURIComponent(route.sub.slice(5))} />{/key}
+    {:else if route.sub.startsWith('superboss/')}
+      {#key route.sub}<SuperBossIntro bossId={route.sub.slice(10)} />{/key}
     {:else if route.sub.startsWith('etape/')}
       {#key route.sub}<Etape stageId={route.sub.slice(6)} />{/key}
     {:else}

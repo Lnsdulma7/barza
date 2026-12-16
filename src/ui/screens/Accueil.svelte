@@ -37,6 +37,8 @@
   import { count, PLUME_GAIN } from '../../engine/objets'
   import BoutiqueVestiaire from '../boutique/BoutiqueVestiaire.svelte'
   import { reveal } from '../reveal'
+  import { lookLive } from '../look'
+  import { decorSvg, type DecorId } from '../cosmetiques'
 
   const ctx = liveQuery(() => loadReviewContext())
   const xp = xpLive()
@@ -141,7 +143,7 @@
 
 <section class="home">
   <div class="head">
-    <a class="avatar" href="#/profil" aria-label="Profil"><Cigogne humeur="contente" taille={48} /></a>
+    <a class="avatar" class:cadre-brode={$lookLive.cadre === 'brode'} class:cadre-dore={$lookLive.cadre === 'dore'} class:cadre-vigne={$lookLive.cadre === 'vigne'} href="#/profil" aria-label="Profil"><Cigogne humeur="contente" taille={48} /></a>
     {#if streak}
       <div class="pills">
         <a class="pill" href="#/accueil/calendrier" class:hi={streak.todayValidated} aria-label="Série de {streak.streak} jour{streak.streak > 1 ? 's' : ''} : ouvrir le calendrier">
@@ -206,6 +208,7 @@
   {:else}
     <div class="hero">
       <div class="ring">
+        {#if $lookLive.decor && $lookLive.decor in {cricova: 1, soroca: 1, orhei: 1}}<span class="decor" aria-hidden="true">{@html decorSvg($lookLive.decor as DecorId)}</span>{/if}
         <svg width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="Objectif du jour : {today} XP sur {goal}">
           <circle cx="60" cy="60" r={R} fill="none" stroke="var(--surface-2)" stroke-width="11" />
           {#if today > 0}
@@ -217,7 +220,7 @@
         </div>
       </div>
       <div class="h-txt">
-        <div class="bubble"><span lang="ro" class="b-ro">{bubble[0]}</span><span class="muted s13">{bubble[1]}</span></div>
+        <div class="bubble" class:bulle-papier={$lookLive.bulle === 'papier'} class:bulle-brodee={$lookLive.bulle === 'brodee'} class:bulle-bois={$lookLive.bulle === 'bois'}><span lang="ro" class="b-ro">{bubble[0]}</span><span class="muted s13">{bubble[1]}</span></div>
         <span class="xp muted s13">
           {#if reached}<b class="xp-n atteint">Objectif du jour (XP) atteint.</b> Tes prochains succès comptent quand même dans ta progression.
           {:else}<b class="xp-n">{today} / {goal} XP</b> · {streak?.todayValidated ? 'série validée' : `série validée dès ${STREAK_MIN_XP}`}{/if}
@@ -295,6 +298,8 @@
   .hero { display: flex; align-items: center; gap: 14px; padding: 6px 0 6px; }
   .ring { position: relative; width: 120px; height: 120px; flex: none; }
   .arc { transition: stroke-dasharray .6s ease; }
+  .decor { position: absolute; inset: 11px; border-radius: 50%; overflow: hidden; opacity: .9; }
+  .decor :global(svg) { width: 100%; height: 100%; display: block; image-rendering: pixelated; }
   .ring-in { position: absolute; inset: 0; display: grid; place-items: center; }
   .h-txt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
   .bubble { position: relative; background: var(--surface-2); border-radius: 14px; padding: 11px 14px; display: flex; flex-direction: column; gap: 3px; }

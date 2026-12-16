@@ -3,12 +3,13 @@
   // Barza pose la consigne dans sa bulle, en petit et gris clair ; la question reste seule, grande (classe .question).
   import type { Snippet } from 'svelte'
   import Cigogne from './Cigogne.svelte'
+  import { lookLive } from './look'
   let { text, children }: { text?: string; children?: Snippet } = $props()
 </script>
 
 <div class="consigne">
   <span class="bird" aria-hidden="true"><Cigogne humeur="contente" taille={44} /></span>
-  <span class="bulle">{#if children}{@render children()}{:else}{text}{/if}</span>
+  <span class="bulle" class:bulle-papier={$lookLive.bulle === 'papier'} class:bulle-brodee={$lookLive.bulle === 'brodee'} class:bulle-bois={$lookLive.bulle === 'bois'}>{#if children}{@render children()}{:else}{text}{/if}</span>
 </div>
 
 <style>
