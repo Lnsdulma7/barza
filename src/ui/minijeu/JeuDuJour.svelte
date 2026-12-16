@@ -126,7 +126,7 @@
   @keyframes joy { 0% { transform: translateY(0) scale(1); } 20% { transform: translateY(4px) scale(1.06, .9); } 45% { transform: translateY(-34px) rotate(-8deg); } 65% { transform: translateY(0) scale(1.04, .94); } 80% { transform: translateY(-10px) rotate(4deg); } 100% { transform: none; } }
   @media (prefers-reduced-motion: reduce) { .fox.hop { animation: none; } }
   :global(.reduce-motion) .fox.hop { animation: none; }
-  .tab-link { align-self: center; background: none; border: 0; min-height: 44px; color: var(--ocre); font: inherit; font-size: 15px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+  .tab-link { align-self: center; background: none; border: 0; min-height: 44px; color: var(--text); font: inherit; font-size: 15px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
   .link { min-height: 52px; background: none; border: 0; color: var(--text-2); font: inherit; font-size: 15px; cursor: pointer; }
   .muted { color: var(--text-2); } .s15 { font-size: 15px; }
 </style>

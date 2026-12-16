@@ -70,5 +70,5 @@
   .streak { display: flex; align-items: center; gap: 4px; }
   .meter { height: 8px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
   .meter div { height: 100%; background: var(--accent); }
-  .link { align-self: flex-start; min-height: 44px; background: none; border: 0; padding: 0; color: var(--ocre); font-size: 14px; font-weight: 600; cursor: pointer; }
+  .link { align-self: flex-start; min-height: 44px; background: none; border: 0; padding: 0; color: var(--text); font-size: 14px; font-weight: 600; cursor: pointer; }
 </style>

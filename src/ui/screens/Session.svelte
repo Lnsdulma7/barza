@@ -333,7 +333,7 @@
   .small14 { font-size: 14px; }
   .left { text-align: left; width: 100%; }
   .spacer { flex: 1; }
-  .big-btn { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; box-shadow: 0 4px 0 rgba(0,0,0,.35); }
+  .big-btn { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; }
 
   .session { display: flex; flex-direction: column; gap: 10px; min-height: calc(100dvh - 40px - env(safe-area-inset-top)); }
   .top { display: flex; align-items: center; gap: 14px; }
@@ -371,11 +371,14 @@
 
   .bottom { display: flex; flex-direction: column; gap: 8px; padding: 8px 0 calc(8px + env(safe-area-inset-bottom)); }
   .grades { display: flex; gap: 8px; }
-  .grade { flex: 1; min-width: 0; min-height: 64px; background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: var(--radius-s); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; cursor: pointer; }
-  .grade.again { color: var(--accent); border-color: var(--accent); }
-  .grade.hard { color: var(--flamme); border-color: var(--flamme); }
-  .grade.good { color: var(--juste); border: 2px solid var(--juste); }
-  .grade.easy { color: var(--ocre); }
+  /* Notation (audit UX) : fonds teintés pleins, sans contour, même relief que les boutons. */
+  .grade { flex: 1; min-width: 0; min-height: 64px; background: var(--surface-2); color: var(--text); border: 0; border-radius: 14px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; cursor: pointer;
+    --lip: color-mix(in srgb, var(--bg) 70%, #000); box-shadow: 0 3px 0 var(--lip); transition: transform .08s ease, box-shadow .08s ease; }
+  .grade:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--lip); }
+  .grade.again { color: var(--faux-tx); background: var(--faux-bg); }
+  .grade.hard { color: #ffbf80; background: #46301a; }
+  .grade.good { color: var(--juste-tx); background: var(--juste-bg); }
+  .grade.easy { color: var(--presque-tx); background: var(--presque-bg); }
   .g-label { font-size: 14px; font-weight: 700; }
   .g-when { font-size: 12px; opacity: .85; min-height: 1.2em; }
 

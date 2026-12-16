@@ -85,9 +85,10 @@
   .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .r-t.done-t { color: var(--text-2); font-weight: 500; text-decoration: line-through; text-decoration-color: var(--ocre); }
   .cta { flex: 1; min-width: 0; display: flex; align-items: center; gap: 12px; text-align: left; background: var(--accent-btn); color: #fff; border: 0; border-radius: 16px;
-    padding: 16px 18px 16px 20px; box-shadow: 0 4px 0 rgba(0,0,0,.35); cursor: pointer; font: inherit; }
-  .cta:active { transform: translateY(1px); }
-  .cta.soft { background: var(--surface); color: var(--text); border: 1px solid var(--line); box-shadow: none; padding: 12px 14px 12px 16px; }
+    padding: 16px 18px 16px 20px; box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 4px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); cursor: pointer; font: inherit; }
+  .cta:active { transform: translateY(3px); box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 1px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); }
+  .cta.soft:active, .cta.bonus:active { box-shadow: none; }
+  .cta.soft { background: var(--surface); color: var(--text); border: 0; box-shadow: none; padding: 12px 14px 12px 16px; }
   .c-txt { flex: 1; display: flex; flex-direction: column; gap: 3px; min-width: 0; }
   .c-t { font-family: var(--font-title); font-size: 22px; font-weight: 700; line-height: 1.15; }
   .soft .c-t { font-family: var(--font-text); font-size: 15px; font-weight: 600; }
@@ -96,11 +97,11 @@
   /* Jeu bonus (lot 19) : violet, distinct du rouge du fil et du vert vigne du Jeu du jour ; reflet qui balaie le bouton. */
   .dot.star { background: #B48CE6; border-color: #B48CE6; color: #1c140c; box-shadow: 0 0 0 6px rgba(180,140,230,.22), 0 0 18px rgba(180,140,230,.55); font-size: 13px; }
   .bonus-li { animation: eclot .6s cubic-bezier(.3, 1.5, .5, 1); }
-  .cta.bonus { position: relative; overflow: hidden; background: linear-gradient(135deg, #5B3F80, #3A2752); border: 1px solid #B48CE6; box-shadow: 0 4px 0 rgba(0,0,0,.35), 0 0 24px rgba(180,140,230,.35); }
+  .cta.bonus { position: relative; overflow: hidden; background: linear-gradient(135deg, #5B3F80, #3A2752); border: 0; box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 4px 0 #2a1c3d, 0 0 24px rgba(180,140,230,.35); }
   .cta.bonus.fait { background: #271D33; box-shadow: none; }
   .c-k { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #E3CCF7; }
   .b-ally { image-rendering: pixelated; position: relative; }
-  .shine { position: absolute; top: -20px; bottom: -20px; left: -40px; width: 34px; background: linear-gradient(90deg, transparent, rgba(255,255,255,.4), transparent); transform: skewX(-22deg); animation: sweep 4s 1s infinite; pointer-events: none; }
+  .shine { position: absolute; top: -20px; bottom: -20px; left: -40px; width: 34px; background: linear-gradient(90deg, transparent, rgba(255,255,255,.4), transparent); transform: skewX(-22deg); animation: sweep 4s 1s 3; pointer-events: none; }
   .fait .shine { display: none; }
   @keyframes sweep { 0%, 70% { left: -40px; } 100% { left: 110%; } }
   @keyframes eclot { 0% { opacity: 0; transform: translateY(14px) scale(.96); } 100% { opacity: 1; transform: none; } }

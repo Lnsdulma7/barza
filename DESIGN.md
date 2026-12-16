@@ -68,7 +68,7 @@ components:
 
 Barza est un tissu brodé qu'on lit à la lampe : fond brun très sombre, surfaces chaudes, et une frise brodée en damier rouge et ocre qui rappelle les motifs traditionnels moldaves. L'écran reste calme et lisible ; la couleur forte est réservée aux actions et aux verdicts. La cigogne pixel, avec son foulard brodé, est le seul personnage récurrent.
 
-L'interface est pensée pour un téléphone tenu d'une main : gros boutons bombés, grandes cartes, bandeau de retour qui flotte en bas de l'écran.
+L'interface est pensée pour un téléphone tenu d'une main : gros boutons en relief net, grandes cartes, bandeau de retour qui flotte en bas de l'écran.
 
 **Key Characteristics:**
 - Fond sombre chaud, jamais noir pur ni bleuté.
@@ -115,7 +115,7 @@ Palette « Broderie » : bruns chauds, rouge corail et ocre. Le thème de base e
 Mobile d'abord, une colonne, usage à une main. Barre d'onglets en bas de 64 px (4 onglets). Cartes avec 16 px de marge intérieure. Le bandeau de retour tient compte de la zone sûre du bas d'écran.
 
 ## Elevation & Depth
-Relief doux et chaud, sans contours. Les cartes portent une ombre large et sombre (`0 1px 1px rgba(0,0,0,.2), 0 14px 28px -14px rgba(0,0,0,.7)`). Les boutons ajoutent un reflet haut et une lueur de leur propre couleur. Le bandeau flotte avec une ombre plus profonde.
+Relief doux et chaud, sans contours. Les cartes portent une ombre large et sombre (`0 1px 1px rgba(0,0,0,.2), 0 14px 28px -14px rgba(0,0,0,.7)`). Les boutons ont un relief net : une lèvre de 4 px de leur propre teinte, plus sombre, sans halo ni reflet. Le bandeau flotte avec une ombre plus profonde.
 
 ### Named Rules
 **The No Outline Rule.** Pas de contour coloré autour des cartes et encadrés : la profondeur vient de l'ombre et du fond.
@@ -125,7 +125,13 @@ Grands arrondis : 18 px pour boutons et cartes, 28 px pour le bandeau de retour,
 
 ## Components
 ### Buttons
-Bombés et francs. Principal : dégradé rouge bouton, texte blanc gras, 56 px de haut minimum, 18 px d'arrondi, reflet clair sur la moitié haute. Au toucher : il s'enfonce de 2 px et se réduit légèrement. Désactivé : 50 % d'opacité, sans ombre. Secondaire : fond étoffe claire, texte lin, sans reflet.
+**Relief net** (choisi par Léo le 2026-12-16). Principal : couleur pleine rouge bouton, texte blanc gras, 56 px de haut minimum, 16 px d'arrondi, lèvre de 4 px de la même teinte en plus sombre. Au toucher, il s'enfonce de 3 px et la lèvre se réduit. Pas de halo, pas de reflet, pas de dégradé. Secondaire : étoffe claire un peu éclaircie, texte lin, même lèvre en brun sombre. Désactivé : un seul aspect (fond étoffe claire, texte éteint, sans relief). Un message ne s'affiche jamais dans un bouton désactivé.
+
+**The One Button Rule.** Un seul composant `.btn` : les écrans ne lui ajoutent ni ombre ni état désactivé à eux.
+
+**Reflet.** Seulement sur une action qui rapporte (coffre, défi de boss, jeu bonus), un par écran, 3 passages puis plus rien, coupé par la réduction des animations.
+
+**Son et vibration.** Aucun son ni vibration au simple toucher d'un bouton. Ils sont réservés aux verdicts et aux moments forts (bonne réponse, paire, cœur perdu, combo, boss, étape, coffre).
 
 ### Cards
 Fond étoffe (#221b17), 18 px d'arrondi, 16 px de marge, ombre douce, aucun contour.
@@ -141,6 +147,7 @@ Anneau ocre de 3 px, décalé de 2 px, sur tout élément focalisé au clavier.
 - **Do** garder le fond brun chaud (#17120f) et les surfaces #221b17 / #2d2420.
 - **Do** réserver rouge et ocre aux actions, à la frise et aux accents.
 - **Do** donner aux boutons au moins 56 px de haut, utilisables d'une main.
+- **Do** réserver l'ocre aux mots à toucher, aux lei et aux récompenses ; les liens sont en couleur du texte, soulignés.
 - **Do** respecter la coupure des animations (réglage et `prefers-reduced-motion`).
 
 ### Don't:

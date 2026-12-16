@@ -259,7 +259,9 @@
   .grow { flex: 1; }
   /* Coffre à ouvrir : ruban doré plutôt qu'une carte de plus. */
   .ruban { display: flex; align-items: center; gap: 10px; padding: 8px 12px 8px 8px; min-height: 46px; box-sizing: border-box; border-radius: 999px; color: var(--text); text-decoration: none;
-    background: linear-gradient(90deg, color-mix(in srgb, var(--ocre) 22%, transparent), color-mix(in srgb, var(--ocre) 4%, transparent)); border: 1px solid color-mix(in srgb, var(--ocre) 55%, transparent); }
+    background: linear-gradient(90deg, color-mix(in srgb, var(--ocre) 22%, transparent), color-mix(in srgb, var(--ocre) 4%, transparent)); border: 0; position: relative; overflow: hidden; }
+  /* Coffre à ouvrir : action qui rapporte, reflet (3 passages, coupé avec la réduction des animations). */
+  .ruban::after { content: ""; position: absolute; top: 0; bottom: 0; width: 60px; left: -80px; pointer-events: none; background: linear-gradient(100deg, transparent, rgba(255,255,255,.35), transparent); animation: btn-shine 6s ease-in-out 1s 3; }
   .r-txt { flex: 1; min-width: 0; font-size: 14px; }
   .plume img { image-rendering: pixelated; }
   .plume { display: flex; align-items: center; justify-content: center; gap: 8px; }
@@ -270,7 +272,8 @@
   .open { display: flex; flex-direction: column; gap: 6px; padding: 12px 14px; }
   .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
   /* Barza dans l'anneau de l'objectif, la bulle à côté : pas de cadre. */
-  .today { display: flex; flex-direction: column; gap: 4px; text-align: left; background: var(--accent-btn); color: #fff; border: 0; border-radius: var(--radius); padding: 18px 20px; box-shadow: 0 4px 0 rgba(0,0,0,.35); cursor: pointer; }
+  .today { display: flex; flex-direction: column; gap: 4px; text-align: left; background: var(--accent-btn); color: #fff; border: 0; border-radius: 16px; padding: 18px 20px; box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 4px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); cursor: pointer; }
+  .today:active { transform: translateY(3px); box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 1px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); }
   .t-t { font-family: var(--font-title); font-size: 22px; font-weight: 700; }
   .t-s { font-size: 14px; font-weight: 600; opacity: .85; }
   a.more { text-decoration: none; }

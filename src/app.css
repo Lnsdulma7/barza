@@ -49,22 +49,39 @@ h1, h2, h3 { font-family: var(--font-title); font-weight: 600; line-height: 1.2;
 h1 { font-size: 1.75rem; }
 h2 { font-size: 1.3rem; }
 p { margin: 0 0 .75em; }
-a { color: var(--ocre); }
+/* Liens en couleur du texte, soulignés : l'ocre est réservé aux mots à toucher, aux lei et aux récompenses. */
+a { color: var(--text); text-decoration-color: color-mix(in srgb, var(--text) 45%, transparent); text-underline-offset: 2px; }
 
 button { font: inherit; color: inherit; }
+/* Boutons « Relief net » (audit UX, choisi par Léo le 2026-12-16) : couleur pleine, lèvre de la même teinte
+   qui s'enfonce au toucher. Pas de halo, pas de reflet, pas de son ni de vibration au toucher.
+   Un seul composant : ne pas lui ajouter d'ombre ou d'état désactivé dans les écrans. */
 .btn {
+  --lip: color-mix(in srgb, var(--accent-btn) 62%, #000);
   display: inline-flex; align-items: center; justify-content: center; gap: .5em;
-  min-height: 56px; padding: 0 1.25em; border: 0; border-radius: 18px; position: relative; overflow: hidden;
-  background: linear-gradient(180deg, color-mix(in srgb, var(--accent-btn) 82%, #fff), var(--accent-btn) 60%, color-mix(in srgb, var(--accent-btn) 90%, #000));
-  color: #fff; font-weight: 700; letter-spacing: .01em; cursor: pointer;
-  box-shadow: 0 1px 1px rgba(0,0,0,.25), 0 6px 10px -2px color-mix(in srgb, var(--accent-btn) 45%, transparent), 0 18px 28px -10px color-mix(in srgb, var(--accent-btn) 75%, transparent), inset 0 1.5px 0 rgba(255,255,255,.35);
-  transition: transform .12s ease, box-shadow .12s ease;
+  min-height: 56px; padding: 0 1.25em; border: 0; border-radius: 16px; position: relative; overflow: hidden;
+  background: var(--accent-btn); color: #fff; font-weight: 700; letter-spacing: .01em; cursor: pointer;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 4px 0 var(--lip);
+  transition: transform .08s ease, box-shadow .08s ease;
 }
-.btn::before { content: ""; position: absolute; inset: 0 0 52% 0; background: linear-gradient(180deg, rgba(255,255,255,.2), rgba(255,255,255,0)); pointer-events: none; }
-.btn:active { transform: translateY(2px) scale(.985); }
-.btn:disabled { opacity: .5; box-shadow: none; }
-.btn.secondary { background: var(--surface-2); color: var(--text); border: 0; box-shadow: 0 10px 22px -10px rgba(0,0,0,.65), inset 0 1px 0 rgba(255,255,255,.07); }
-.btn.secondary::before { display: none; }
+.btn:active { transform: translateY(3px); box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 1px 0 var(--lip); }
+.btn.secondary {
+  --lip: color-mix(in srgb, var(--bg) 70%, #000);
+  background: color-mix(in srgb, var(--surface-2), var(--text) 7%); color: var(--text);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.06), 0 4px 0 var(--lip);
+}
+/* Désactivé : un seul aspect dans toute l'app. */
+.btn:disabled, .btn.secondary:disabled {
+  background: var(--surface-2); color: color-mix(in srgb, var(--text-2) 70%, var(--surface-2));
+  box-shadow: none; transform: none; cursor: default;
+}
+/* Reflet : seulement sur une action qui rapporte (coffre, défi de boss), un par écran ; 3 passages puis plus rien. */
+.btn.shine::after {
+  content: ""; position: absolute; top: 0; bottom: 0; width: 60px; left: -80px; pointer-events: none;
+  background: linear-gradient(100deg, transparent, rgba(255,255,255,.5), transparent);
+  animation: btn-shine 6s ease-in-out 1s 3;
+}
+@keyframes btn-shine { 0%, 70% { left: -80px; } 100% { left: 110%; } }
 .btn.block { width: 100%; }
 
 .card {
@@ -188,8 +205,8 @@ button { font: inherit; color: inherit; }
 .panel.excellent .praise { color: var(--v-tx); font-weight: 700; }
 .feedback .muted, .panel .muted { color: color-mix(in srgb, var(--v-tx) 78%, transparent); }
 .feedback .btn, .panel .btn {
-  background: linear-gradient(180deg, color-mix(in srgb, var(--v-btn) 82%, #fff), var(--v-btn));
-  color: var(--v-on);
-  box-shadow: 0 1px 1px rgba(0,0,0,.25), 0 16px 26px -10px color-mix(in srgb, var(--v-btn) 80%, transparent), inset 0 1.5px 0 rgba(255,255,255,.45);
+  --lip: color-mix(in srgb, var(--v-btn) 55%, #000);
+  background: var(--v-btn); color: var(--v-on);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.25), 0 4px 0 var(--lip);
 }
 @keyframes bandeau-in { from { transform: translateY(24px); opacity: 0; } to { transform: none; opacity: 1; } }

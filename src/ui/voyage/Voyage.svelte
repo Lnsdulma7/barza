@@ -61,7 +61,7 @@
         <img class="px" src={bossSprite(city.superBoss.id)} alt={city.superBoss.name} width="64" height="69" />
         <span><b class="nm">{city.superBoss.name}</b><span class="sm muted">garde : {city.superBoss.place}</span></span>
         {#if beaten.has(city.superBoss.id)}<span class="tag ok">vaincu</span>
-        {:else if xpOk}<a class="fight" href="#/accueil/superboss/{city.superBoss.id}" aria-label="Défier {city.superBoss.name}">Défier</a>
+        {:else if xpOk}<a class="fight btn shine" href="#/accueil/superboss/{city.superBoss.id}" aria-label="Défier {city.superBoss.name}">Défier</a>
         {:else}<span class="tag">dès {fmt(next?.xp ?? 0)} XP</span>{/if}
       </div>
 
@@ -148,7 +148,8 @@
   /* Seuil d'XP et « vaincu » sous le nom du boss, plus sur l'étiquette SUPER BOSS (audit UX, option A). */
   .sup .tag { top: auto; right: auto; bottom: 12px; left: 12px; }
   .tag.ok { color: #1c140c; background: #8FC489; border-color: #8FC489; }
-  .fight { position: absolute; right: 10px; top: 10px; background: var(--accent-btn); color: #fff; border-radius: 10px; padding: 8px 12px; font-size: 13px; font-weight: 700; text-decoration: none; min-height: 36px; display: inline-flex; align-items: center; }
+  /* Défier : action qui rapporte, reflet du composant commun (.btn.shine, 3 passages). */
+  .fight { position: absolute; right: 10px; top: 10px; border-radius: 12px; padding: 0 14px; font-size: 14px; text-decoration: none; min-height: 40px; }
   .tag { position: absolute; right: 10px; top: 10px; font-size: 11px; font-weight: 700; color: var(--text-2); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; }
   .souv { height: 170px; padding: 12px; display: flex; flex-direction: column; justify-content: space-between; }
   .slots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }

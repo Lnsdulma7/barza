@@ -220,7 +220,7 @@
   .kicker { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
   .hrow { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; padding: 3px 0; }
   .dir { font-size: 10px; font-weight: 700; color: var(--text-2); border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; margin-right: 6px; }
-  .more { background: none; border: 0; color: var(--ocre); font-size: 13px; font-weight: 600; padding: 8px 0 0; text-align: left; cursor: pointer; min-height: 36px; }
+  .more { background: none; border: 0; color: var(--text); font-size: 13px; font-weight: 600; padding: 8px 0 0; text-align: left; cursor: pointer; min-height: 36px; }
   .actions { display: flex; gap: 8px; }
   .actions .btn { flex: 1; min-height: 44px; font-size: 14px; border-radius: 8px; }
   .pill { flex: none; font-size: 11px; font-weight: 700; border: 1px solid var(--line); border-radius: 999px; padding: 2px 8px; white-space: nowrap; }

@@ -1,6 +1,6 @@
 <script lang="ts">
   import { liveQuery } from 'dexie'
-  import { setTimbre, tapFeedback } from './ui/sfx'
+  import { setTimbre } from './ui/sfx'
   import { db } from './db/db'
   import { route } from './ui/router.svelte'
   import TabBar from './ui/TabBar.svelte'
@@ -65,14 +65,6 @@
   checkOnboarding()
   void refundRetired()
   startLook()
-
-  // Tic sobre + courte vibration à chaque bouton (v0.22.0). Un bouton peut s'en passer avec data-no-tap.
-  if (typeof document !== 'undefined') {
-    document.addEventListener('pointerdown', (e) => {
-      const b = (e.target as Element | null)?.closest?.('button, a.btn, [role="button"]')
-      if (b && !(b as HTMLButtonElement).disabled && !b.hasAttribute('data-no-tap')) void tapFeedback()
-    }, { passive: true })
-  }
 
   // Pendant une session de révision, pas de barre d'onglets (maquette R1).
   let inSession = $derived(

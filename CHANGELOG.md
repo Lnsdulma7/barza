@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.24.0 — 2026-12-16
+
+Boutons « Relief net » (audit des boutons, style A et retours choisis par Léo).
+
+- **Un seul bouton** : couleur pleine, lèvre de 4 px de la même teinte qui s'enfonce au toucher ; plus de halo rouge flou ni de reflet brillant. Les ombres noires que 17 écrans ajoutaient au bouton (leçon, session du jour, quiz, révision, marché, lecteur, conjugaisons…) sont retirées : le bouton a la même tête partout.
+- **Secondaire** plus lisible (un peu plus clair que les cartes, même lèvre). **Désactivé** : un seul aspect partout.
+- **Notation des cartes** (À revoir, Difficile, Bien, Facile) : fonds teintés pleins, plus de contours de couleur.
+- **CTA de l'accueil, de Réviser et du fil du jour** au même relief et au même arrondi.
+- **Conjugaisons** : « Rien à revoir aujourd'hui » devient une phrase, plus un faux bouton désactivé.
+- **Plus de tic ni de vibration au toucher** des boutons ; sons et vibrations restent sur les verdicts et les moments forts.
+- **Reflet** seulement sur les actions qui rapportent (coffre à ouvrir, Défier un super boss, jeu bonus) : 3 passages puis plus rien.
+- **Ocre recentré** : liens en couleur du texte, soulignés ; plus de pastille « nouveau » sur les histoires non lues.
+- Finition : bouton « Suite » du lecteur réaligné (plus de marge sous les boutons), relief et état appuyé sur le bouton lecture, le haut-parleur des exercices et les CTA de l'accueil et de Réviser ; liens-textes (Calendrier, Mémo des tableaux, fiches, fins d'exercice) en couleur du texte ; « Temps et modes » sur une ligne en 320 px.
+- DESIGN.md mis à jour (boutons, reflet, sons, ocre).
+
 ## 0.23.1 — 2026-12-16
 
 Premières corrections de l'audit UX/UI (option A, maquette avant/après VALIDÉE par Léo).

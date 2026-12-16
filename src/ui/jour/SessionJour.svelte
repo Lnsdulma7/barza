@@ -157,5 +157,5 @@
   .col { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; }
   .next { display: flex; align-items: center; gap: 10px; padding: 10px 14px; }
   .next img { image-rendering: pixelated; }
-  .big-btn { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; box-shadow: 0 4px 0 rgba(0,0,0,.35); }
+  .big-btn { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; }
 </style>

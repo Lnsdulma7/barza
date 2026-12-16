@@ -558,8 +558,7 @@
   .small14 { font-size: 14px; }
   .spacer { flex: 1; }
   .grow { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-  .big-btn { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; box-shadow: 0 4px 0 rgba(0,0,0,.35); }
-  .big-btn:disabled { background: var(--surface-2); color: var(--text-2); box-shadow: none; cursor: default; }
+  .big-btn { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; }
   .btn.secondary:disabled { opacity: .7; cursor: default; }
 
   .session { display: flex; flex-direction: column; gap: 12px; min-height: calc(100dvh - 40px - env(safe-area-inset-top)); }

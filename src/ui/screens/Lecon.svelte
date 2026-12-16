@@ -176,7 +176,7 @@
   .md :global(thead th) { border-top: 0; font-size: 12px; color: var(--text-2); font-weight: 600; }
   .md :global(tbody th) { font-size: 13px; color: var(--text-2); font-weight: 500; }
   .before { margin: 0; font-size: 14px; line-height: 1.5; }
-  .before a { color: var(--ocre); }
+  .before a { color: var(--text); }
 
   .ex { display: flex; align-items: center; gap: 12px; padding: 10px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
   .ro { font-size: 16px; font-weight: 600; line-height: 1.5; }
@@ -192,7 +192,7 @@
 
   /* Collé à la barre d'onglets, sur fond plein : le texte ne passe plus entre le bouton et la barre (audit UX, option A). */
   .bottom { position: sticky; bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 6px; padding: 12px 0 10px; background: var(--bg); box-shadow: 0 -18px 18px -6px var(--bg); }
-  .big { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; box-shadow: 0 4px 0 rgba(0,0,0,.35); }
+  .big { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; }
 
   .scrim { position: fixed; inset: 0; background: rgba(0,0,0,.55); z-index: 20; }
   .sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 21; max-width: 560px; margin: 0 auto; background: var(--surface); border-top: 1px solid var(--line); border-radius: 18px 18px 0 0; padding: 10px 20px calc(24px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 12px; }

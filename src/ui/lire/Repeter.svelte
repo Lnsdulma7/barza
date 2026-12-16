@@ -368,7 +368,7 @@
   .step { display: flex; flex-direction: column; align-items: center; gap: 8px; padding-top: 14px; }
   .listen { width: 72px; height: 72px; border-radius: 99px; background: var(--surface-2); border: 2px solid var(--ocre); display: grid; place-items: center; cursor: pointer; }
   .foot { display: flex; flex-direction: column; gap: 10px; }
-  .big { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; box-shadow: 0 4px 0 rgba(0, 0, 0, .35); }
+  .big { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; }
   .mic { display: flex; align-items: center; justify-content: center; gap: 10px; }
   .nav { display: flex; justify-content: space-between; }
   .link { background: none; border: 0; color: var(--text-2); font-size: 14px; padding: 10px 4px; text-decoration: underline; cursor: pointer; }

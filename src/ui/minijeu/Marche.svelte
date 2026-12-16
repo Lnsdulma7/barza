@@ -189,7 +189,7 @@
   .clear { flex: 0 0 120px; min-height: 60px; }
   .go { flex: 1; min-height: 60px; }
   .btn:disabled { opacity: .5; }
-  .tab-link { align-self: flex-start; background: none; border: 0; padding: 6px 0 0; min-height: 36px; color: var(--ocre); font: inherit; font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+  .tab-link { align-self: flex-start; background: none; border: 0; padding: 6px 0 0; min-height: 36px; color: var(--text); font: inherit; font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
   .tab-link.inline { padding: 0; min-height: 0; font-size: 12px; }
   .react { align-self: flex-start; margin-left: 84px; margin-top: -6px; background: color-mix(in srgb, var(--juste) 18%, var(--surface-2)); border-radius: 4px 12px 12px 12px; padding: 6px 12px; animation: say .3s cubic-bezier(.2, 1.6, .4, 1); }
   .react.bad { background: color-mix(in srgb, var(--accent) 14%, var(--surface-2)); }
