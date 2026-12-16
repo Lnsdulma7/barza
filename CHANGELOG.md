@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.29.1 — 2026-12-16
+
+- **Icône de profil** (accueil, en haut à gauche) : la tête de Barza laisse place à une silhouette de profil en contour, vide, dans la même pastille que la flamme et le cœur (choix de Léo).
+
 ## 0.29.0 — 2026-12-16
 
 Pages de célébration animées (demande de Léo ; planche validée : S1 « La flamme », coffre « Fer du Zmeu », semaine de coffres, 2 temps, rares 5/5/10/25 % puis garanti).
