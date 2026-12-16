@@ -8,7 +8,7 @@
     onNeedRefresh() { needRefresh = true },
     onOfflineReady() {
       offlineReady = true
-      setTimeout(() => (offlineReady = false), 4000)
+      setTimeout(() => (offlineReady = false), 3000)
     },
   })
 </script>
@@ -22,7 +22,7 @@
     </div>
   </div>
 {:else if offlineReady}
-  <div class="toast card" role="status"><p>Barza fonctionne maintenant hors-ligne.</p></div>
+  <div class="toast mini card" role="status"><p>Barza fonctionne maintenant hors-ligne.</p></div>
 {/if}
 
 <style>
@@ -30,6 +30,10 @@
   /* En session (pas de barre d'onglets), le message passe en haut pour ne pas cacher les boutons de note. */
   :global(.no-tabbar) .toast { bottom: auto; top: calc(12px + env(safe-area-inset-top)); }
   .toast p { margin: 0 0 .5em; }
+  /* Message hors-ligne : petite pastille centrée, sous les points de progression du premier lancement (audit UX, option A). */
+  .toast.mini { left: 50%; right: auto; transform: translateX(-50%); width: max-content; max-width: calc(100% - 24px); padding: 8px 14px; border-radius: 999px; font-size: 14px; }
+  :global(.no-tabbar) .toast.mini { top: calc(56px + env(safe-area-inset-top)); }
+  .toast.mini p { margin: 0; }
   .row { display: flex; gap: 8px; }
   .row .btn { flex: 1; }
 </style>
