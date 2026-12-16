@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.19.1 — 2026-12-16
+
+Quatre jeux bonus après les trois étapes du jour (lot 19, VALIDÉS par Léo : les 4 tels quels, cœur bonus séparé de celui du Jeu du jour).
+
+- Un jeu par jour, en rotation : **La drum** (Nea Nicu : itinéraire dicté, on touche l'arrivée sur le plan), **Plăcintele Bunicii** (quantités en roumain, doi/două, un/o, impératif), **Coșurile Tanei** (pluriels -e ou -uri, 10 mots), **Hora perechilor** (memory de 6 paires tirées des mots vus, voix une fois au match).
+- Il apparaît sur l'accueil comme 4e étape du fil, en violet, avec une étoile qui éclot et un reflet brillant qui balaie le bouton ; une fois gagné, il reste en « fait ».
+- Victoire = +1 cœur, une fois par jour, en plus du cœur du Jeu du jour (jusqu'à 2 par jour). Rejouable ; jamais de cœur perdu ; ni XP ni lei. Écran d'accueil du jeu avec l'allié qui bondit ; corrections variées (praise.ts).
+- Route `#/accueil/bonus[/drum|placinte|cosuri|hora]`.
 ## 0.19.0 — 2026-12-16
 
 La quête de Barza (histoire A « Le nid vide » : Barza cherche son frère Cocostârc), d'après les choix de Léo du 2026-12-13 (lot 21). Le contenu, la page du voyage, les dialogues de défi, les musiques, le combat des super boss et l'ouverture des villes par le super boss.
@@ -26,6 +34,7 @@ Boutique : les 8 nouveaux rayons validés par Léo (lot 20). Tout est cosmétiqu
 - Accessoires de Barza (350) : fluier, batistă brodée, coroniță d'épis.
 - Thème Vară (1 600) : tournesol, blé mûr et ciel chaud, contrastes AA vérifiés par un test.
 - Chaque objet a son aperçu dans la boutique (écouter, voir les confettis, tenue sur l'allié…). Icônes pixel dans `src/assets/icones` (générées par `scripts/make-cosmetic-icons.ts` pour les décors, la batistă et la coroniță).
+
 
 ## 0.17.1 — 2026-12-16
 

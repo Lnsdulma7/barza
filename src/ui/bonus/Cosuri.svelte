@@ -1,0 +1,67 @@
+<script lang="ts">
+  // Coșurile Tanei : un mot arrive, on le range dans le panier de son pluriel (-e ou -uri). 10 mots, pas de chrono.
+  import { buildCosuri, COSURI_CARDS, cosuriWon } from '../../engine/bonus'
+  import { seededRng } from '../../engine/quiz'
+  import { speakRo } from '../speech'
+  import { feedback } from '../sfx'
+  import type { Retenir } from '../minijeu/assets'
+
+  let { onend, onquit }: { onend: (r: { won: boolean; sub: string; retenir: Retenir[] }) => void; onquit: () => void } = $props()
+  const words = buildCosuri(seededRng(Date.now()))
+  let i = $state(0)
+  let right = $state(0)
+  let streak = $state(0)
+  let said = $state<'e' | 'uri' | undefined>(undefined)
+  let w = $derived(words[i])
+  const missed: Retenir[] = []
+
+  function pick(end: 'e' | 'uri') {
+    if (said) return
+    said = end
+    const good = end === w.end
+    feedback(good ? 'juste' : 'faux')
+    streak = good ? streak + 1 : 0
+    if (good) right++
+    else if (missed.length < 3) missed.push({ ro: `${w.sg} → ${w.pl}`, note: `pluriel en -${w.end}` })
+    speakRo(w.pl)
+  }
+  function next() {
+    if (i + 1 >= COSURI_CARDS) onend({ won: cosuriWon(right), sub: `${right} bien rangés sur ${COSURI_CARDS}`, retenir: missed.length ? missed : [{ ro: 'scaune · trenuri', note: 'pluriels en -e et en -uri' }] })
+    else { said = undefined; i++ }
+  }
+</script>
+
+<section class="g">
+  <div class="top"><span class="n">{i + 1}/{COSURI_CARDS}</span><span class="n">✓ {right}{streak >= 3 ? ` · série ×${streak}` : ''}</span><button class="x" aria-label="Quitter" onclick={onquit}>✕</button></div>
+  <span class="label">Range le mot dans le bon panier : quel pluriel ?</span>
+  <div class="word" class:ok={said && said === w.end} class:ko={said && said !== w.end}>
+    <span class="muted">un…</span>
+    <span lang="ro" class="big">{w.sg}</span>
+    <span class="muted">{w.fr}</span>
+    {#if said}<span lang="ro" class="pl">{w.pl}</span>{/if}
+  </div>
+  <div class="baskets">
+    <button class="bk" disabled={!!said} onclick={() => pick('e')}><span lang="ro" class="end">-e</span><span lang="ro" class="ex">scaune, orașe</span></button>
+    <button class="bk" disabled={!!said} onclick={() => pick('uri')}><span lang="ro" class="end">-uri</span><span lang="ro" class="ex">trenuri, drumuri</span></button>
+  </div>
+  <div class="grow"></div>
+  {#if said}<button class="btn block" onclick={next}>{i + 1 >= COSURI_CARDS ? 'Terminer' : 'Continuer'}</button>{/if}
+</section>
+
+<style>
+  .g { display: flex; flex-direction: column; gap: 12px; min-height: calc(100dvh - 32px); }
+  .top { display: flex; justify-content: space-between; align-items: center; }
+  .n { font-size: 13px; color: var(--text-2); font-weight: 600; }
+  .x { width: 44px; height: 44px; background: none; border: 0; color: var(--text-2); font-size: 20px; cursor: pointer; }
+  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ocre); }
+  .word { margin-top: 6px; background: var(--surface); border: 2px solid #B48CE6; border-radius: 22px; padding: 28px 14px; display: flex; flex-direction: column; align-items: center; gap: 6px; transform: rotate(-3deg); }
+  .word.ok { border-color: #9CCB7A; } .word.ko { border-color: var(--accent); }
+  .big { font-family: var(--font-title); font-size: 42px; font-weight: 700; }
+  .pl { font-size: 18px; font-weight: 700; color: var(--ocre); }
+  .baskets { display: flex; gap: 12px; margin-top: 8px; }
+  .bk { flex: 1; min-height: 110px; border-radius: 0 0 44px 44px; background: #3A2A1E; border: 2px solid #8A6440; color: var(--text); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; cursor: pointer; font: inherit; }
+  .bk:active:not(:disabled) { transform: scale(.97); }
+  .end { font-size: 28px; font-weight: 800; color: var(--ocre); } .ex { font-size: 12px; color: var(--text-2); }
+  .grow { flex: 1; }
+  .muted { color: var(--text-2); }
+</style>
