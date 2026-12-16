@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.17.0 — 2026-12-16
+
+La quête de Barza (histoire A « Le nid vide » : Barza cherche son frère Cocostârc), d'après les choix de Léo du 2026-12-13 (lot 21). Première étape : le contenu, la page du voyage, les dialogues de défi et les musiques. Les combats contre les super boss et l'ouverture des villes par le super boss arrivent ensuite.
+
+- Contenu : `content/quete/quete.json`, 8 villes, un super boss et un boss d'Apprendre par ville, 4 répliques par boss (défi, moqueur, touché, vaincu), un souvenir du frère par ville. Contrôlé par `check:content` (diacritiques, ponctuation roumaine). Répliques à faire relire par un natif.
+- Sprites : 16 nouveaux boss en 4 humeurs (8 super boss, 8 boss d'Apprendre).
+- Page du voyage en tuiles (M3) : ville en cours, super boss, souvenirs du frère, itinéraire, ville suivante, boss d'Apprendre, allié de l'étape.
+- Dialogue de défi (3 bulles, « Passer », écoute de chaque réplique) avant les combats de Zmeul, Păcală et du Spiriduș.
+- Musiques de combat en Web Audio : A1 « Hora espiègle » pendant les boss d'Apprendre ; S1 « Marche de la forteresse » prête pour les super boss. Suivent le réglage Sons.
+- Moteur `engine/quete.ts` : règle d'ouverture (XP de l'étape et super boss de la ville précédente), souvenirs, dialogues ; tests.
+
 ## 0.16.2 — 2026-12-11
 
 Shadowing : le mode « Répéter » des histoires, d'après les maquettes du lot 19 (L7 à L11) et les choix de Léo (mode dédié par histoire, dernier essai gardé par phrase, hors sauvegarde, pas d'XP).

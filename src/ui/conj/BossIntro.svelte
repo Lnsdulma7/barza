@@ -7,6 +7,10 @@
   import Cigogne from '../Cigogne.svelte'
   import { go } from '../router.svelte'
   import { conjSession } from './state.svelte'
+  import { apprendreBubbles } from '../../db/quete-data'
+  import DefiDialogue from '../boss/DefiDialogue.svelte'
+
+  let defi = $state(false)
   import './conj.css'
 
   const ctx = liveQuery(() => loadConjContext())
@@ -17,6 +21,9 @@
 
   function fight() {
     if (!unlocked) return
+    defi = true
+  }
+  function start() {
     conjSession.current = { mode: 'boss', title: 'Boss : les irréguliers', verbIds: bossVerbs.map((v) => v.id), tenses: ['prezent', 'perfectCompus'], length: BOSS_SIZE }
     go('apprendre', 'conjugaisons/session')
   }
@@ -66,6 +73,10 @@
   {/if}
   <button class="later" onclick={() => go('apprendre', 'conjugaisons')}>Plus tard</button>
 </section>
+{#if defi}
+  <DefiDialogue bossId="spiridus" name="Spiridușul" kicker="Boss d’Apprendre · Chișinău" bubbles={apprendreBubbles('spiridus', { ro: 'Hai, prinde-mă dacă poți!', fr: 'Allez, attrape-moi si tu peux !' }, !!$won)}
+    onstart={start} onskip={() => (defi = false)} />
+{/if}
 
 <style>
   .boss { display: flex; flex-direction: column; gap: 12px; min-height: calc(100dvh - 40px - env(safe-area-inset-top)); }

@@ -1,71 +1,149 @@
 <script lang="ts">
-  // A1 · Carte du voyage (maquette A1-voyage, lot 9) : 8 étapes, de Chișinău à Ungheni.
+  // A1 · Le voyage, version « tableau en tuiles » (maquette M3, lot 21, VALIDÉE le 2026-12-13) :
+  // la ville en cours en grand, puis le super boss, les souvenirs du frère, l'itinéraire, la ville suivante,
+  // les boss d'Apprendre et l'allié de l'étape. Histoire A « Le nid vide ».
+  import { liveQuery } from 'dexie'
+  import { db } from '../../db/db'
+  import { ALLIES, STAGES } from '../../db/journey-data'
+  import { QUETE } from '../../db/quete-data'
+  import { cityOf, souvenirsFound, superBossAchievement } from '../../engine/quete'
   import Cigogne from '../Cigogne.svelte'
   import SubHead from '../progress/SubHead.svelte'
-  import { STAGES } from '../../db/journey-data'
+  import { allySprite, bossSprite } from './assets'
+  import Decor from './Decor.svelte'
   import { fmt, journeyLive } from './store'
 
   const j = journeyLive()
+  const ach = liveQuery(() => db.achievements.toArray())
   let p = $derived($j?.journey)
   let cur = $derived(p?.index ?? 0)
-
-  const pts = STAGES.map((_, k) => [k % 2 ? 140 : 60, 50 + k * 90] as const)
-  const H = pts[pts.length - 1][1] + 50
-  const line = (n: number) => 'M' + pts.slice(0, n).map(([x, y]) => `${x} ${y}`).join(' L')
+  let stage = $derived(STAGES[cur])
+  let next = $derived(STAGES[cur + 1])
+  let city = $derived(cityOf(QUETE, stage?.id ?? ''))
+  let beaten = $derived(new Set(QUETE.cities.filter((c) => ($ach ?? []).some((a) => a.id === superBossAchievement(c.superBoss.id))).map((c) => c.superBoss.id)))
+  let souv = $derived(new Set(souvenirsFound(QUETE, beaten)))
+  let who = $derived(stage ? ALLIES.get(stage.greeting.ally) : undefined)
+  let nextCity = $derived(next ? cityOf(QUETE, next.id) : undefined)
 </script>
 
 <section class="voyage">
-  <SubHead over="Accueil" title="Le voyage" back="#/accueil" />
+  <SubHead over="Accueil" title="Sur la piste de {QUETE.story.brother}" back="#/accueil" />
 
-  {#if p && $j}
-    <div class="card sum">
-      <span class="s14"><b>{fmt($j.xp)} XP</b>
-        <span class="muted">· {p.next ? `encore ${fmt(p.toNext)} XP avant ${p.next.name}` : 'tu as traversé toute la Moldavie'}</span></span>
-      <span class="bar" aria-hidden="true"><span style:width="{Math.round(p.ratio * 100)}%"></span></span>
-      {#if p.next}<span class="muted s12">Nea Nicu t’y conduit en rutieră dès que tu y es.</span>{/if}
-    </div>
+  {#if p && $j && stage && city}
+    <div class="grid">
+      <!-- Ville en cours -->
+      <a class="tile hero" href="#/accueil/etape/{stage.id}" aria-label="{stage.name}, étape {cur + 1} sur {STAGES.length} : continuer">
+        <div class="scene"><Decor ville={stage.id} /></div>
+        <div class="stork"><Cigogne humeur="contente" taille={74} /></div>
+        <span class="chip">EN COURS · {cur + 1}/{STAGES.length}</span>
+        <div class="heroTxt">
+          <span class="city">{stage.name}</span>
+          <span class="sm">{p.next ? `${fmt($j.xp)} / ${fmt(p.next.xp)} XP` : `${fmt($j.xp)} XP`}</span>
+          <span class="go">Continuer</span>
+        </div>
+      </a>
 
-    <div class="map">
-      <svg width="370" height={H} viewBox="0 0 370 {H}" role="img" aria-label="Carte du voyage : {STAGES.length} étapes de Chișinău à Ungheni, tu es à {p.stage.name}">
-        <path d={line(pts.length)} fill="none" stroke="var(--line)" stroke-width="5" stroke-dasharray="2 10" stroke-linecap="round" />
-        {#if cur > 0}<path d={line(cur + 1)} fill="none" stroke="var(--ocre)" stroke-width="5" stroke-linecap="round" />{/if}
-        {#each STAGES as s, k (s.id)}
-          {@const [x, y] = pts[k]}
-          <a href={k <= cur ? `#/accueil/etape/${s.id}` : undefined} aria-label={k <= cur ? `Étape ${k + 1}, ${s.name}` : undefined}>
-            {#if k < cur}
-              <circle cx={x} cy={y} r="13" fill="var(--ocre)" />
-              <path d="M{x - 5} {y} l4 4 l7 -8" fill="none" stroke="#1c140c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-            {:else if k === cur}
-              <circle cx={x} cy={y} r="18" fill="var(--accent-btn)" stroke="var(--text)" stroke-width="3" />
-            {:else}
-              <circle cx={x} cy={y} r="12" fill="var(--surface)" stroke="var(--line)" stroke-width="3" />
-            {/if}
-            <text x="190" y={y - 2} class="t-name" fill={k <= cur ? 'var(--text)' : 'var(--text-2)'}>{s.name}</text>
-            <text x="190" y={y + 16} class="t-sub">{k === cur ? 'tu es ici' : k === 0 ? 'départ' : `${fmt(s.xp)} XP${k > cur ? ` · ${s.tagline}` : ''}`}</text>
-            <rect x="0" y={y - 30} width="370" height="60" fill="transparent" />
-          </a>
-        {/each}
-      </svg>
-      <div class="stork" style:left="{((pts[cur][0] - 80) / 370) * 100}%" style:top="{((pts[cur][1] - 40) / H) * 100}%" style:width="{(52 / 370) * 100}%">
-        <Cigogne humeur="contente" taille={52} />
+      <!-- Super boss -->
+      <div class="tile sup">
+        <span class="kick red">SUPER BOSS</span>
+        <img class="px" src={bossSprite(city.superBoss.id)} alt={city.superBoss.name} width="64" height="69" />
+        <span><b class="nm">{city.superBoss.name}</b><span class="sm muted">garde : {city.superBoss.place}</span></span>
+        <span class="tag">bientôt</span>
       </div>
+
+      <!-- Souvenirs du frère -->
+      <div class="tile souv">
+        <span class="kick ocre">SOUVENIRS DU FRÈRE</span>
+        <div class="slots" aria-hidden="true">
+          {#each QUETE.cities as c (c.stage)}<span class="slot" class:on={souv.has(c.souvenir.id)}>{#if souv.has(c.souvenir.id)}<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--ocre)" stroke-width="2" stroke-linecap="round"><path d="M20 4C11 4 6 10 5 19"/><path d="M20 4c0 8-6 12-12 12"/><path d="M5 19l-2 2"/></svg>{/if}</span>{/each}
+        </div>
+        <span><b class="nm">{souv.size} sur {QUETE.cities.length}</b> <span class="sm muted">{souv.size ? 'trouvés sur la route' : 'un par super boss vaincu'}</span></span>
+      </div>
+
+      <!-- Itinéraire -->
+      <div class="tile wide route">
+        <div class="rt"><span class="kick muted">ITINÉRAIRE</span><span class="sm muted">{STAGES[0].name} → {STAGES[STAGES.length - 1].name}</span></div>
+        <div class="steps" role="img" aria-label="Ville {cur + 1} sur {STAGES.length}">
+          {#each STAGES as s, k (s.id)}
+            <span class="dot" class:done={k < cur} class:now={k === cur}></span>
+            {#if k < STAGES.length - 1}<span class="seg" class:done={k < cur}></span><span class="lozenge" class:done={beaten.has(QUETE.cities[k].superBoss.id)}></span><span class="seg" class:done={k < cur - 1}></span>{/if}
+          {/each}
+        </div>
+        <div class="names">{#each [...new Set([0, cur, Math.min(cur + 1, STAGES.length - 1), STAGES.length - 1])] as k (k)}<span class:now={k === cur}>{STAGES[k].name}</span>{/each}</div>
+      </div>
+
+      <!-- Ville suivante -->
+      {#if next}
+        <div class="tile nxt">
+          <div class="scene"><Decor ville={next.id} gris /></div>
+          <span class="lab"><span class="kick muted">ENSUITE</span><b class="city sm2">{next.name}</b>
+            <span class="sm muted">{fmt(next.xp)} XP + {nextCity ? `le super boss de ${stage.name}` : ''}</span></span>
+        </div>
+      {:else}
+        <div class="tile nxt end"><span class="kick ocre">TERMINUS</span><b class="nm">Tu as traversé la Moldavie</b></div>
+      {/if}
+
+      <!-- Boss d'Apprendre -->
+      <div class="tile bap">
+        <span class="kick muted">BOSS D’APPRENDRE</span>
+        <div class="two">
+          <a href={stage.boss.route ? `#/${stage.boss.route}` : undefined} aria-label={stage.boss.name}><img class="px" src={bossSprite(stage.boss.id)} alt={stage.boss.name} width="44" height="47" /></a>
+          <span class="dim"><img class="px" src={bossSprite(city.apprendreBoss.id)} alt={city.apprendreBoss.name} width="44" height="47" /></span>
+        </div>
+        <span class="nm">{stage.boss.route ? stage.boss.name : 'Bientôt'}</span>
+      </div>
+
+      <!-- Allié -->
+      {#if who}
+        <div class="tile wide ally">
+          <img class="px" src={allySprite(who.id, 'parle')} alt={who.name} width="54" height="58" />
+          <span class="say"><span class="kick muted">{who.name.toUpperCase()}</span><span lang="ro" class="ro">{stage.greeting.ro}</span><span class="sm muted">{stage.greeting.fr}</span></span>
+        </div>
+      {/if}
     </div>
   {/if}
 </section>
 
 <style>
   .voyage { display: flex; flex-direction: column; gap: 12px; }
-  .sum { display: flex; flex-direction: column; gap: 6px; padding: 10px 14px; }
-  .s14 { font-size: 14px; }
-  .s12 { font-size: 12px; }
-  .bar { height: 8px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
-  .bar span { display: block; height: 100%; background: var(--ocre); }
-  .map { position: relative; width: 370px; max-width: 100%; margin: 0 auto; }
-  .map svg { display: block; max-width: 100%; height: auto; }
-  .t-name { font-family: var(--font-title); font-weight: 700; font-size: 17px; }
-  .t-sub { font-family: var(--font-text); font-size: 12px; fill: var(--text-2); }
-  .stork { position: absolute; pointer-events: none; }
-  .stork :global(.cigogne) { width: 100% !important; }
-  a { cursor: pointer; }
-  a:not([href]) { cursor: default; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .tile { position: relative; border-radius: 22px; background: var(--surface); border: 1px solid var(--line); overflow: hidden; min-width: 0; text-decoration: none; color: var(--text); }
+  .wide, .hero { grid-column: span 2; }
+  .muted { color: var(--text-2); }
+  .kick { display: block; font-size: 11px; font-weight: 700; letter-spacing: .06em; }
+  .red { color: #EF6A5C; } .ocre { color: var(--ocre); }
+  .sm { font-size: 12px; display: block; } .nm { font-size: 15px; font-weight: 700; display: block; }
+  .px { image-rendering: pixelated; }
+  .scene { position: absolute; inset: 0; }
+  .hero { height: 230px; box-shadow: 0 0 0 2px #E9B87288; }
+  .hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #17120F00 30%, #17120Fd9 100%); }
+  .stork { position: absolute; left: 22px; bottom: 36px; z-index: 1; }
+  .chip { position: absolute; right: 16px; top: 16px; z-index: 2; font-size: 12px; font-weight: 700; padding: 5px 10px; border-radius: 999px; background: #221B17b8; backdrop-filter: blur(10px); }
+  .heroTxt { position: absolute; right: 16px; bottom: 16px; z-index: 2; display: flex; flex-direction: column; align-items: flex-end; gap: 4px; text-align: right; color: #F6EEE4; }
+  .city { font-family: var(--font-title); font-size: 40px; font-weight: 700; line-height: 1; }
+  .go { margin-top: 6px; background: var(--accent-btn); color: #fff; border-radius: 14px; padding: 10px 16px; font-size: 15px; font-weight: 700; }
+  .sup { height: 170px; padding: 12px; display: flex; flex-direction: column; justify-content: space-between; background: linear-gradient(160deg, #4a1f18, var(--surface)); border-color: #EF6A5C55; }
+  .sup .px { align-self: center; }
+  .tag { position: absolute; right: 10px; top: 10px; font-size: 11px; font-weight: 700; color: var(--text-2); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; }
+  .souv { height: 170px; padding: 12px; display: flex; flex-direction: column; justify-content: space-between; }
+  .slots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+  .slot { height: 26px; border-radius: 8px; background: var(--surface-2); display: grid; place-items: center; }
+  .slot.on { background: #3a2e1a; }
+  .route { padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; }
+  .rt { display: flex; justify-content: space-between; }
+  .steps { display: flex; align-items: center; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--line); flex: none; }
+  .dot.done { background: #8FC489; } .dot.now { width: 14px; height: 14px; background: var(--ocre); box-shadow: 0 0 0 4px #E9B87244; }
+  .seg { flex: 1; height: 2px; background: var(--line); } .seg.done { background: #8FC489; }
+  .lozenge { width: 8px; height: 8px; transform: rotate(45deg); background: #EF6A5C; flex: none; } .lozenge.done { background: #8FC489; }
+  .names { display: flex; justify-content: space-between; font-size: 11px; color: var(--text-2); }
+  .names .now { color: var(--ocre); font-weight: 700; }
+  .nxt { height: 150px; }
+  .nxt .lab { position: absolute; left: 12px; bottom: 10px; right: 8px; z-index: 1; display: flex; flex-direction: column; gap: 1px; text-shadow: 0 1px 6px #000a; }
+  .sm2 { font-family: var(--font-title); font-size: 20px; }
+  .nxt.end { padding: 14px; display: flex; flex-direction: column; justify-content: center; gap: 4px; }
+  .bap { height: 150px; padding: 12px; display: flex; flex-direction: column; justify-content: space-between; }
+  .two { display: flex; gap: 6px; } .dim { opacity: .45; }
+  .ally { height: 96px; padding: 12px; display: flex; gap: 10px; align-items: center; }
+  .say { display: flex; flex-direction: column; gap: 1px; min-width: 0; } .ro { font-size: 15px; font-weight: 700; }
 </style>

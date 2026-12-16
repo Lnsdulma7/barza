@@ -1,0 +1,449 @@
+{
+  "version": "1.0.0",
+  "note": "Quête de Barza (histoire A « Le nid vide », validée par Léo le 2026-12-13). Répliques en roumain à faire relire par un natif.",
+  "review": {
+    "status": "natif-requis"
+  },
+  "story": {
+    "title": "Le nid vide",
+    "brother": "Cocostârc",
+    "defiBarza": {
+      "ro": "Îmi caut fratele. Mă lași să trec?",
+      "fr": "Je cherche mon frère. Tu me laisses passer ?"
+    },
+    "defiBoss": {
+      "ro": "Atunci arată-mi ce știi!",
+      "fr": "Alors montre-moi ce que tu sais !"
+    },
+    "finale": {
+      "ro": "Ai venit! Am învățat și eu românește.",
+      "fr": "Tu es venu ! J’ai appris le roumain, moi aussi."
+    }
+  },
+  "cities": [
+    {
+      "stage": "chisinau",
+      "superBoss": {
+        "id": "statu",
+        "name": "Statu-Palmă-Barbă-Cot",
+        "place": "gare routière",
+        "lines": {
+          "defi": {
+            "ro": "Încotro, păsărică?",
+            "fr": "Où vas-tu, petit oiseau ?"
+          },
+          "moqueur": {
+            "ro": "Ha! Nu așa!",
+            "fr": "Ha ! Pas comme ça !"
+          },
+          "touche": {
+            "ro": "Ia te uită…",
+            "fr": "Tiens donc…"
+          },
+          "vaincu": {
+            "ro": "Bine, treci. Fratele tău a luat-o spre Orhei.",
+            "fr": "Bon, passe. Ton frère est parti vers Orhei."
+          }
+        }
+      },
+      "apprendreBoss": {
+        "id": "ursul",
+        "name": "Ursul",
+        "topic": "Chișinău · genres et pluriels",
+        "lines": {
+          "defi": {
+            "ro": "Coada mea? Nu vorbim despre asta!",
+            "fr": "Ma queue ? On n’en parle pas !"
+          },
+          "moqueur": {
+            "ro": "Mrr! Greșit!",
+            "fr": "Grr ! Faux !"
+          },
+          "touche": {
+            "ro": "Hm, mormăi…",
+            "fr": "Hm, grogne…"
+          },
+          "vaincu": {
+            "ro": "Bine… dar fără glume cu coada.",
+            "fr": "Bon… mais pas de blague sur ma queue."
+          }
+        }
+      },
+      "souvenir": {
+        "id": "plume",
+        "title": "Une plume brodée"
+      }
+    },
+    {
+      "stage": "orhei",
+      "superBoss": {
+        "id": "muma",
+        "name": "Muma Pădurii",
+        "place": "sentier des falaises",
+        "lines": {
+          "defi": {
+            "ro": "Pădurea mea nu e de joacă!",
+            "fr": "Ma forêt n’est pas un terrain de jeu !"
+          },
+          "moqueur": {
+            "ro": "Te-ai rătăcit!",
+            "fr": "Tu t’es perdu !"
+          },
+          "touche": {
+            "ro": "Hm! Știi ceva…",
+            "fr": "Hm ! Tu sais des choses…"
+          },
+          "vaincu": {
+            "ro": "Du-te. Fratele tău a trecut pe aici.",
+            "fr": "Va. Ton frère est passé par ici."
+          }
+        }
+      },
+      "apprendreBoss": {
+        "id": "capra",
+        "name": "Capra",
+        "topic": "Orhei · présent en -ez / -esc",
+        "lines": {
+          "defi": {
+            "ro": "Nu deschid ușa oricui!",
+            "fr": "Je n’ouvre pas la porte à n’importe qui !"
+          },
+          "moqueur": {
+            "ro": "Behehe!",
+            "fr": "Bêêê !"
+          },
+          "touche": {
+            "ro": "Ei, ia uite!",
+            "fr": "Tiens donc !"
+          },
+          "vaincu": {
+            "ro": "Bine, poți trece, puiule.",
+            "fr": "Bon, tu peux passer, mon petit."
+          }
+        }
+      },
+      "souvenir": {
+        "id": "ruban",
+        "title": "Un ruban rouge"
+      }
+    },
+    {
+      "stage": "soroca",
+      "superBoss": {
+        "id": "capcaun",
+        "name": "Căpcăunul",
+        "place": "porte de la forteresse",
+        "lines": {
+          "defi": {
+            "ro": "Pe aici nu trece nimeni!",
+            "fr": "Personne ne passe par ici !"
+          },
+          "moqueur": {
+            "ro": "Ham! Greșit!",
+            "fr": "Ouaf ! Faux !"
+          },
+          "touche": {
+            "ro": "Mârr… nu-i rău.",
+            "fr": "Grrr… pas mal."
+          },
+          "vaincu": {
+            "ro": "Bine, bine… poarta e deschisă.",
+            "fr": "Bon, bon… la porte est ouverte."
+          }
+        }
+      },
+      "apprendreBoss": {
+        "id": "lupul",
+        "name": "Lupul",
+        "topic": "Soroca · passé composé",
+        "lines": {
+          "defi": {
+            "ro": "Am venit, am văzut, am mâncat!",
+            "fr": "Je suis venu, j’ai vu, j’ai mangé !"
+          },
+          "moqueur": {
+            "ro": "Te-am păcălit!",
+            "fr": "Je t’ai eu !"
+          },
+          "touche": {
+            "ro": "Ah! Ai ghicit!",
+            "fr": "Ah ! Tu as deviné !"
+          },
+          "vaincu": {
+            "ro": "Am pierdut… de data asta.",
+            "fr": "J’ai perdu… pour cette fois."
+          }
+        }
+      },
+      "souvenir": {
+        "id": "bouton",
+        "title": "Un bouton de bois"
+      }
+    },
+    {
+      "stage": "balti",
+      "superBoss": {
+        "id": "solomonar",
+        "name": "Solomonarul",
+        "place": "ciel du Nord",
+        "lines": {
+          "defi": {
+            "ro": "Eu comand grindina. Tu ce știi?",
+            "fr": "Je commande la grêle. Et toi, tu sais quoi ?"
+          },
+          "moqueur": {
+            "ro": "Fulger și greșeală!",
+            "fr": "Éclair et erreur !"
+          },
+          "touche": {
+            "ro": "Interesant…",
+            "fr": "Intéressant…"
+          },
+          "vaincu": {
+            "ro": "Cerul e senin. Zboară spre sud.",
+            "fr": "Le ciel est dégagé. Vole vers le sud."
+          }
+        }
+      },
+      "apprendreBoss": {
+        "id": "mosene",
+        "name": "Moș Ene",
+        "topic": "Bălți · imparfait",
+        "lines": {
+          "defi": {
+            "ro": "Pe vremuri, toată lumea dormea…",
+            "fr": "Autrefois, tout le monde dormait…"
+          },
+          "moqueur": {
+            "ro": "Ți se închid ochii?",
+            "fr": "Tes yeux se ferment ?"
+          },
+          "touche": {
+            "ro": "Mă trezeai…",
+            "fr": "Tu me réveillais…"
+          },
+          "vaincu": {
+            "ro": "Bine… mă duceam la culcare oricum.",
+            "fr": "Bon… j’allais me coucher de toute façon."
+          }
+        }
+      },
+      "souvenir": {
+        "id": "grelot",
+        "title": "Un petit grelot"
+      }
+    },
+    {
+      "stage": "cahul",
+      "superBoss": {
+        "id": "ielele",
+        "name": "Ielele",
+        "place": "rives du lac Beleu",
+        "lines": {
+          "defi": {
+            "ro": "Dansează cu noi până la zori!",
+            "fr": "Danse avec nous jusqu’à l’aube !"
+          },
+          "moqueur": {
+            "ro": "Ai călcat strâmb!",
+            "fr": "Tu as fait un faux pas !"
+          },
+          "touche": {
+            "ro": "Oh, frumos!",
+            "fr": "Oh, joli !"
+          },
+          "vaincu": {
+            "ro": "Mergi. Fratele tău a cântat aici.",
+            "fr": "Va. Ton frère a chanté ici."
+          }
+        }
+      },
+      "apprendreBoss": {
+        "id": "praslea",
+        "name": "Prâslea",
+        "topic": "Cahul · les 3 futurs",
+        "lines": {
+          "defi": {
+            "ro": "Mâine voi păzi merele de aur!",
+            "fr": "Demain je garderai les pommes d’or !"
+          },
+          "moqueur": {
+            "ro": "O să mai încerci!",
+            "fr": "Tu réessaieras !"
+          },
+          "touche": {
+            "ro": "Vei reuși, cred…",
+            "fr": "Tu réussiras, je crois…"
+          },
+          "vaincu": {
+            "ro": "Voi fi prietenul tău!",
+            "fr": "Je serai ton ami !"
+          }
+        }
+      },
+      "souvenir": {
+        "id": "epingle",
+        "title": "Une épingle brodée"
+      }
+    },
+    {
+      "stage": "saharna",
+      "superBoss": {
+        "id": "balaur",
+        "name": "Balaurul",
+        "place": "cascades",
+        "lines": {
+          "defi": {
+            "ro": "Trei capete, trei întrebări!",
+            "fr": "Trois têtes, trois questions !"
+          },
+          "moqueur": {
+            "ro": "Ha-ha-ha!",
+            "fr": "Ha ha ha !"
+          },
+          "touche": {
+            "ro": "Aoleu!",
+            "fr": "Aïe aïe !"
+          },
+          "vaincu": {
+            "ro": "Ne-ai bătut pe toți trei…",
+            "fr": "Tu nous as battues toutes les trois…"
+          }
+        }
+      },
+      "apprendreBoss": {
+        "id": "baba",
+        "name": "Baba",
+        "topic": "Saharna · impératif",
+        "lines": {
+          "defi": {
+            "ro": "Vino aici! Spală! Mătură!",
+            "fr": "Viens ici ! Lave ! Balaie !"
+          },
+          "moqueur": {
+            "ro": "Nu așa! Mai repede!",
+            "fr": "Pas comme ça ! Plus vite !"
+          },
+          "touche": {
+            "ro": "Hm! Nu-i rău.",
+            "fr": "Hm ! Pas mal."
+          },
+          "vaincu": {
+            "ro": "Du-te! Și nu te mai întoarce!",
+            "fr": "Va-t’en ! Et ne reviens plus !"
+          }
+        }
+      },
+      "souvenir": {
+        "id": "fil",
+        "title": "Un fil d’or"
+      }
+    },
+    {
+      "stage": "cricova",
+      "superBoss": {
+        "id": "valva",
+        "name": "Vâlva Pivniței",
+        "place": "galeries à vin",
+        "lines": {
+          "defi": {
+            "ro": "Cine umblă prin pivnița mea?",
+            "fr": "Qui se promène dans ma cave ?"
+          },
+          "moqueur": {
+            "ro": "Te-ai pierdut în galerii!",
+            "fr": "Perdu dans les galeries !"
+          },
+          "touche": {
+            "ro": "Lumină…",
+            "fr": "De la lumière…"
+          },
+          "vaincu": {
+            "ro": "Ieșirea e spre Ungheni.",
+            "fr": "La sortie est vers Ungheni."
+          }
+        }
+      },
+      "apprendreBoss": {
+        "id": "setila",
+        "name": "Setilă",
+        "topic": "Cricova · pronoms relatifs",
+        "lines": {
+          "defi": {
+            "ro": "Unde e fântâna care are apă rece?",
+            "fr": "Où est le puits qui a de l’eau fraîche ?"
+          },
+          "moqueur": {
+            "ro": "Glu-glu! Greșit!",
+            "fr": "Glou-glou ! Faux !"
+          },
+          "touche": {
+            "ro": "Ăsta e un răspuns care-mi place!",
+            "fr": "Voilà une réponse qui me plaît !"
+          },
+          "vaincu": {
+            "ro": "Gata… am băut destul.",
+            "fr": "C’est bon… j’ai assez bu."
+          }
+        }
+      },
+      "souvenir": {
+        "id": "grappe",
+        "title": "Un grain de raisin"
+      }
+    },
+    {
+      "stage": "ungheni",
+      "superBoss": {
+        "id": "ursitoare",
+        "name": "Ursitoarele",
+        "place": "pont sur le Prut",
+        "lines": {
+          "defi": {
+            "ro": "Firul tău duce la fratele tău.",
+            "fr": "Ton fil mène à ton frère."
+          },
+          "moqueur": {
+            "ro": "Firul s-a încurcat!",
+            "fr": "Le fil s’est emmêlé !"
+          },
+          "touche": {
+            "ro": "Firul se întărește…",
+            "fr": "Le fil se renforce…"
+          },
+          "vaincu": {
+            "ro": "Firul e întreg. Fratele tău te așteaptă.",
+            "fr": "Le fil est entier. Ton frère t’attend."
+          }
+        }
+      },
+      "apprendreBoss": {
+        "id": "gerila",
+        "name": "Gerilă",
+        "topic": "Ungheni · plus-que-parfait, présomptif",
+        "lines": {
+          "defi": {
+            "ro": "Când ai ajuns, eu înghețasem deja!",
+            "fr": "Quand tu es arrivé, j’avais déjà gelé !"
+          },
+          "moqueur": {
+            "ro": "Brrr! Greșit!",
+            "fr": "Brrr ! Faux !"
+          },
+          "touche": {
+            "ro": "O fi știind ceva…",
+            "fr": "Il saurait donc quelque chose…"
+          },
+          "vaincu": {
+            "ro": "Mă topisem de rușine…",
+            "fr": "J’avais fondu de honte…"
+          }
+        }
+      },
+      "souvenir": {
+        "id": "nid",
+        "title": "Un brin du nid"
+      }
+    }
+  ]
+}

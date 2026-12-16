@@ -4,7 +4,8 @@
   import { chrono } from '../../engine/chrono'
   // G3 · Exercices de leçon (maquettes validées le 2026-12-09) : moteur de session commun (S1),
   // correction (S2) avec renvoi à la règle, sortie (S6) et fin de session (S3).
-  import { onMount, tick } from 'svelte'
+  import { onDestroy, onMount, tick } from 'svelte'
+  import { duckBossMusic, startBossMusic, stopBossMusic } from '../bossMusic'
   import { loadGrammarContext, recordGramAnswer, recordLessonResult } from '../../db/grammar-data'
   import {
     answerGram, givenText, gradeGram, isGramRetry, lessonQuestions, MASTERY_RATIO, recallQuestions, startGramSession, themeOfLesson,
@@ -43,6 +44,9 @@
   let { lessonId = '', mode = 'lecon', bossId }: { lessonId?: string; mode?: 'lecon' | 'rappel' | 'boss'; bossId?: string } = $props()
   let recall = $derived(mode === 'rappel')
   const boss = untrack(() => (mode === 'boss' && bossId ? GRAM_BOSS_BY_ID.get(bossId) : undefined))
+  // Musique de combat (v0.17) : tout au long de l'épreuve, coupée en fondu à la fin.
+  if (boss) { onMount(() => void startBossMusic('apprendre')); onDestroy(() => stopBossMusic()) }
+  $effect(() => { if (boss && bossOver) stopBossMusic() })
   // Combat : coups au but, erreurs comptées (3 au plus), fin du combat.
   let hits = $state(0)
   let errors = $state(0)
