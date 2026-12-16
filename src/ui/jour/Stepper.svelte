@@ -1,13 +1,13 @@
 <script lang="ts">
-  // Barre des 4 temps de la session du jour (maquettes S0-S6) : le segment en cours se remplit.
-  let { phase, n = 0, total = 0, onquit }: { phase: 0 | 1 | 2 | 3; n?: number; total?: number; onquit: () => void } = $props()
-  const NAMES = ['Échauffement', 'Scène', 'Exercices', 'Bilan']
-  const FLEX = [3, 2, 3, 2]
-  const fill = (i: number) => (i < phase ? 100 : i === phase ? (total ? Math.min(100, (n / total) * 100) : phase === 3 ? 100 : 0) : 0)
+  // Barre des 5 temps de la session du jour (jeu, scène, exercices, cartes, bilan) : le segment en cours se remplit.
+  let { phase, n = 0, total = 0, onquit }: { phase: 0 | 1 | 2 | 3 | 4; n?: number; total?: number; onquit: () => void } = $props()
+  const NAMES = ['Jeu', 'Scène', 'Exercices', 'Cartes', 'Bilan']
+  const FLEX = [3, 2, 3, 2, 2]
+  const fill = (i: number) => (i < phase ? 100 : i === phase ? (total ? Math.min(100, (n / total) * 100) : phase === 4 ? 100 : 0) : 0)
 </script>
 
 <div class="top">
-  <div class="segs" role="progressbar" aria-label="Session du jour : {NAMES[phase]}" aria-valuemin="0" aria-valuemax="4" aria-valuenow={phase + 1}>
+  <div class="segs" role="progressbar" aria-label="Session du jour : {NAMES[phase]}" aria-valuemin="0" aria-valuemax="5" aria-valuenow={phase + 1}>
     {#each NAMES as _, i}
       <div class="seg" style:flex={FLEX[i]}><div style:width="{fill(i)}%"></div></div>
     {/each}

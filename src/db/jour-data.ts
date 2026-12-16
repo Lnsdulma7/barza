@@ -1,4 +1,4 @@
-// Session du jour en 4 temps (v0.14.x) : plan, scènes faites, réponses aux exercices, notation des mots
+// Session du jour en 5 temps (v0.26 : jeu, scène, exercices, cartes, bilan) : plan, scènes faites, réponses aux exercices, notation des mots
 // nouveaux et chemin du jour. Scène faite = ligne `achievements` « scene:<id> ».
 import scenes1 from '../../content/scenes/scenes-1.json'
 import scenes2 from '../../content/scenes/scenes-2.json'
@@ -6,6 +6,7 @@ import scenes3 from '../../content/scenes/scenes-3.json'
 import scenes4 from '../../content/scenes/scenes-4.json'
 import { cheminBump, cheminToday, planJour, type CheminState, type ScenesFile } from '../engine/jour'
 import { dayKey } from '../engine/xp'
+import { jeuNote } from '../engine/jeu'
 import { cardId, type StoredCard } from '../engine/srs'
 import { Rating } from 'ts-fsrs'
 import { db, type BarzaDB } from './db'
@@ -71,4 +72,18 @@ export async function bumpChemin(what: 'jour' | 'apprendre' | 'quiz', now = new 
 
 export async function loadChemin(now = new Date(), base: BarzaDB = db): Promise<CheminState> {
   return cheminToday((await base.profile.get('me'))?.chemin, dayKey(now))
+}
+
+/**
+ * Fin du jeu du début : chaque carte due des mots joués est notée d'après les erreurs du mot
+ * (0 = Bien, 1 = Difficile, 2 ou plus = Encore ; jamais Facile).
+ */
+export async function gradeJeu(dueCards: StoredCard[], misses: Record<string, number>, retention: number, now = new Date(), base: BarzaDB = db) {
+  const RATING = { good: Rating.Good, hard: Rating.Hard, again: Rating.Again } as const
+  for (const c of dueCards) {
+    if (!(c.itemId in misses)) continue
+    const fresh = (await base.cards.get(c.id)) as StoredCard | undefined
+    if (!fresh) continue
+    await recordReview(fresh, RATING[jeuNote(misses[c.itemId])], { now, retention, base })
+  }
 }

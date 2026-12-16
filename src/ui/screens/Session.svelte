@@ -18,7 +18,7 @@
   import XpFin from '../xp/XpFin.svelte'
   import Stepper from '../jour/Stepper.svelte'
 
-  // Session du jour (v0.14.x) : échauffement sur des cartes données, une seule reprise par carte ratée,
+  // Session du jour : cartes retournées sur des cartes données (v0.26 : après les exercices), une seule reprise par carte ratée,
   // pas d'écran de fin (la session du jour enchaîne sur la scène).
   let { jour }: { jour?: { ids: string[]; onend: (r: { failed: string[]; total: number; firstTry: number }) => void; onquit: () => void } } = $props()
 
@@ -227,7 +227,7 @@
       </button>
     </div>
     {:else}
-      <Stepper phase={0} n={done} total={session.total} onquit={() => (confirmExit = true)} />
+      <Stepper phase={3} n={done} total={session.total} onquit={() => (confirmExit = true)} />
     {/if}
     <div class="meta">
       {#if card.leech}<span class="badge weak">Point faible</span>{/if}

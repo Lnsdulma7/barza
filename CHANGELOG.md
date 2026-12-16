@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.26.0 — 2026-12-16
+
+Session du jour : un jeu au début, les cartes retournées plus tard (demande de Léo).
+
+- **Nouvel ordre** : jeu de révision → scène → exercices → cartes retournées → bilan. La barre du haut compte 5 temps (Jeu, Scène, Exercices, Cartes, Bilan).
+- **Jeu de révision** (remplace l'échauffement) : 3 à 6 mots dus, donc déjà vus un autre jour, jamais un mot inconnu. Il est sauté s'il y a moins de 3 mots dus. Deux jeux en alternance, un jour sur deux :
+  - **Rejouer la scène** : la réplique d'une scène d'un autre jour (ou la phrase d'exemple du mot) revient avec un trou ; on choisit le mot, l'allié réagit.
+  - **La vendange de Barza** : on entend un mot roumain, on touche la grappe de sa traduction ; Barza la cueille et la porte au panier. Décor et grappes en pixel art. Une grappe ratée revient en fin de partie.
+- **Notes automatiques** : 0 erreur = Bien, 1 = Difficile, 2 ou plus = Encore ; jamais Facile (choisir parmi des propositions est plus facile que se rappeler). Pas de cœur ni de chrono.
+- **Cartes retournées** : déplacées après les exercices ; elles ne portent plus que sur les 5 mots du jour et les mots ratés deux fois au jeu. Les mots du jour ratés aux exercices passent en « Encore » tout de suite.
+- « Encore 5 mots » saute le jeu. Le jeu « Étiquettes sur l'image » (A de la planche) reste à venir : il demande des tableaux à composer.
+
 ## 0.25.0 — 2026-12-16
 
 Reste de l'audit UX/UI appliqué (toutes les recommandations validées par Léo).
