@@ -3,6 +3,8 @@
 // de plancher, un palier obtenu ne se perd jamais. Pas d'attente de `packsReady` (requêtes suivies par liveQuery).
 import voyageFile from '../../content/voyage/voyage.json'
 import { journeyProgress, metAllies, type Ally, type AllyId, type JourneyProgress, type Stage, type VoyageFile } from '../engine/journey'
+import queteFile from '../../content/quete/quete.json'
+import { openStageIndex, superBossAchievement, type QueteFile } from '../engine/quete'
 import { levelProgress, type CanDoState } from '../engine/progress'
 import { CECR_LEVELS, currentPalierIndex, nextPalier, PALIERS, type CanDoCounts, type NextPalier, type Palier } from '../engine/rank'
 import { db, type BarzaDB } from './db'
@@ -45,8 +47,13 @@ export async function loadJourneyContext(now = new Date(), base: BarzaDB = db): 
   const floor = Math.max(0, ...PALIERS.map((p, i) => (done.has(`palier:${p.id}`) ? i : 0)))
   const palierIndex = currentPalierIndex(xp, counts, floor)
   const journey = journeyProgress(STAGES, xp)
+  // Les récompenses d'étape (coffre, allié, accessoire) s'ouvrent comme la ville : XP de l'étape ET super boss de la
+  // précédente vaincu (VALIDÉ le 2026-12-13, appliqué en v0.19.3).
+  const beaten = new Set((queteFile as QueteFile).cities.map((c) => c.superBoss.id).filter((id) => done.has(superBossAchievement(id))))
+  const open = openStageIndex(queteFile as QueteFile, journey.index, beaten)
+  const openStage = STAGES[open]
   let pending: Reward | undefined
-  if (journey.index > 0 && !done.has(`etape:${journey.stage.id}`)) pending = { kind: 'etape', index: journey.index, stage: journey.stage }
+  if (open > 0 && !done.has(`etape:${openStage.id}`)) pending = { kind: 'etape', index: open, stage: openStage }
   else if (palierIndex > 0 && !done.has(`palier:${PALIERS[palierIndex].id}`)) pending = { kind: 'palier', index: palierIndex, palier: PALIERS[palierIndex] }
   return {
     xp,
@@ -55,7 +62,7 @@ export async function loadJourneyContext(now = new Date(), base: BarzaDB = db): 
     palier: PALIERS[palierIndex],
     next: nextPalier(palierIndex, xp, counts),
     counts,
-    met: metAllies(STAGES, journey.index),
+    met: metAllies(STAGES, open),
     pending,
     accessory: profile?.accessory,
   }

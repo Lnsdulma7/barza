@@ -103,10 +103,11 @@ describe('récompenses en base', () => {
   it('première ouverture : une seule fête pour la plus haute étape, puis le palier ; sac porté', async () => {
     const base = fresh()
     await seed(base, 4200, 9)
+    await base.achievements.bulkPut([{ id: 'boss:statu', at: day(9) }, { id: 'boss:muma', at: day(9) }])
     let ctx = await loadJourneyContext(day(9), base)
     expect(ctx.pending).toMatchObject({ kind: 'etape', index: 2 })
     await acknowledgeReward(ctx.pending!, day(9), base)
-    expect((await base.achievements.toArray()).map((a) => a.id).sort()).toEqual(['etape:orhei', 'etape:soroca'])
+    expect((await base.achievements.toArray()).map((a) => a.id).filter((id) => id.startsWith('etape:')).sort()).toEqual(['etape:orhei', 'etape:soroca'])
     expect(await base.profile.get('me')).toMatchObject({ journeyStage: 'soroca', accessory: 'sac' })
     ctx = await loadJourneyContext(day(9), base)
     expect(ctx.pending).toMatchObject({ kind: 'palier', index: 1 })
@@ -117,9 +118,21 @@ describe('récompenses en base', () => {
     expect((await base.profile.get('me'))?.rank).toBe('B1-2')
   })
 
+  it('sans le super boss de la ville précédente, la fête d’étape attend', async () => {
+    const base = fresh()
+    await seed(base, 4200, 9)
+    let ctx = await loadJourneyContext(day(9), base)
+    expect(ctx.pending?.kind).not.toBe('etape')
+    expect(ctx.met).toEqual(['andrei', 'lilia', 'nicu'])
+    await base.achievements.put({ id: 'boss:statu', at: day(9) })
+    ctx = await loadJourneyContext(day(9), base)
+    expect(ctx.pending).toMatchObject({ kind: 'etape', index: 1 })
+  })
+
   it('garde l’accessoire déjà choisi', async () => {
     const base = fresh()
     await seed(base, 1600)
+    await base.achievements.put({ id: 'boss:statu', at: day(9) })
     await base.profile.update('me', { accessory: 'martisor' })
     const ctx = await loadJourneyContext(day(9), base)
     await acknowledgeReward(ctx.pending!, day(9), base)
