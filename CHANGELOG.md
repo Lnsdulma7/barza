@@ -13,6 +13,7 @@ Retours d'exercice plus vivants (demande de Léo du 2026-12-12 ; choix : cœurs 
 - Cœurs : à 75 % de bonnes réponses ou plus en fin de quiz, leçon ou séance de conjugaison, les cœurs perdus sont rendus. Les boss ne changent pas.
 - Paires : la tuile trouvée saute et passe au vert avant de griser ; la voix dit le mot roumain une seule fois, au match ; plus de « 4 paires sur 5 ».
 - Consigne et question : Barza pose la consigne dans sa bulle, la question est seule, grande et centrée (quiz, grammaire, conjugaisons, session du jour, récupération des cœurs).
+- Mode Répéter : les 5 étoiles d'auto-évaluation sont retirées (décision de Léo : sans vraie évaluation de la prononciation, elles ne sont pas pertinentes). Le message de la carte « Répéter à voix haute » devient « Pas de notation enregistrée dans ta progression. Ta voix est stockée seulement sur ton téléphone. »
 
 ## 0.16.2 — 2026-12-11
 
