@@ -307,7 +307,7 @@ export function afterSfx(): Promise<void> {
 }
 
 /**
- * Petit « tic » sobre et courte vibration à chaque toucher de bouton (v0.22.0, demandé par Léo le 2026-12-16).
+ * Petit « tic » sobre et courte vibration à chaque toucher de bouton (v0.23.0, demandé par Léo le 2026-12-16).
  * Suit les interrupteurs Sons et Vibrations ; se tait si une voix ou un son de réponse est en cours.
  */
 export const TAP_VIBRATION = 10

@@ -60,8 +60,10 @@
   import Onboarding from './ui/onboarding/Onboarding.svelte'
   import Ouverture from './ui/splash/Ouverture.svelte'
   import { checkOnboarding, onboarding } from './ui/onboarding/state.svelte'
+  import { refundRetired } from './db/lei-data'
 
   checkOnboarding()
+  void refundRetired()
   startLook()
 
   // Tic sobre + courte vibration à chaque bouton (v0.22.0). Un bouton peut s'en passer avec data-no-tap.

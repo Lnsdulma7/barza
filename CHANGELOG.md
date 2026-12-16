@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.22.0 — 2026-12-16
+## 0.23.0 — 2026-12-16
 
 Boutons, encadrés et bandeaux de retour refaits dans le style « A1 Flottant » choisi par Léo, avec une seule police : Plus Jakarta Sans (remplace Fraunces et Inter).
 
@@ -9,6 +9,18 @@ Boutons, encadrés et bandeaux de retour refaits dans le style « A1 Flottant »
 - Choix, tuiles de mots et lettres roumaines : plus de contour, ombre flottante, choix sélectionné teinté de corail.
 - Tic sobre et vibration de 10 ms à chaque bouton, selon les interrupteurs Sons et Vibrations (`tapFeedback`) ; réduction des animations respectée.
 - Pas encore refait : les contours de couleur d'autres écrans (accueil, boutique, boss, etc.).
+
+## 0.22.0 — 2026-12-16
+
+Accueil : Barza au coin du feu. La scène pixel art remplace l'anneau d'XP (maquettes VALIDÉES par Léo : noyer et vignes, rendu « profondeur », sans cadre brodé).
+
+- **Scène** : Barza assise sur une bûche près d'un feu crépitant, sous un noyer, vignes et clocher au loin. Elle suit l'heure du téléphone : jour, crépuscule du matin, crépuscule du soir, nuit (`engine/moment.ts`, calé sur le lever et le coucher du soleil de Chișinău, calcul hors-ligne, testé). Animations « par à-coups » en CSS : flammes sur 3 images, étincelles, lueur, arbre qui bouge, soleil, étoiles et étoile filante, oiseaux, hibou et lucioles. Figées avec la réduction des animations.
+- **Bulle** : fenêtre de dialogue sobre sous la scène, sans couleur ; les bulles de la boutique (papier, brodée, bois) s'y appliquent toujours.
+- **Toucher Barza** : elle saute (par à-coups), claque du bec (cri) et répond dans la bulle pendant 4 s (4 répliques roumain / français). Zone tactile sur la cigogne, accessible au clavier.
+- **Accessoire** : celui que Barza porte (Profil / Vestiaire) est posé sur la cigogne de la scène, de jour comme de nuit ; le mărțișor reste limité à mars.
+- **Jauge d'XP** : fine et lumineuse, corail puis ocre doré une fois l'objectif atteint ; plus d'espace entre la bulle et les XP.
+- Une seule scène est chargée à la demande (~16 Ko compressés) ; le générateur est dans `scripts/feu-scene/` (`python3 -I scripts/feu-scene/make-scenes.py`).
+- Retiré de l'accueil : l'anneau d'XP. **Décors d'accueil retirés de la boutique et du vestiaire** (choix de Léo) ; les achats déjà faits sont remboursés en lei, une seule fois, au lancement (`lei:remboursement`).
 
 ## 0.21.0 — 2026-12-16
 

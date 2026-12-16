@@ -12,6 +12,7 @@
   import { bonusDone } from '../../db/hearts-data'
   import { allySprite } from '../voyage/assets'
   import Cigogne from '../Cigogne.svelte'
+  import FeuDeCamp from '../home/FeuDeCamp.svelte'
   import { go } from '../router.svelte'
   import { GIVRE, xpLive } from '../xp/store'
   import StageStrip from '../voyage/StageStrip.svelte'
@@ -38,7 +39,6 @@
   import BoutiqueVestiaire from '../boutique/BoutiqueVestiaire.svelte'
   import { reveal } from '../reveal'
   import { lookLive } from '../look'
-  import { decorSvg, type DecorId } from '../cosmetiques'
 
   const ctx = liveQuery(() => loadReviewContext())
   const xp = xpLive()
@@ -93,11 +93,6 @@
   const now = new Date()
   const greet = now.getHours() < 12 ? 'Bună dimineața' : now.getHours() < 18 ? 'Bună ziua' : 'Bună seara'
   const dateLabel = now.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }).replace(/^./, (c) => c.toUpperCase())
-
-  // Anneau autour de Barza (maquette A0v2 : 120 px, trait 11).
-  const R = 54
-  const C = 2 * Math.PI * R
-  let arc = $derived(Math.min(1, today / goal) * C)
 
   // Bulle de Barza : elle annonce l'étape suivante du chemin du jour (le bouton est dans le fil, juste dessous).
   let nudge = $derived<{ ro: string; fr: string } | null>(
@@ -206,27 +201,7 @@
     </button>
     <CarteJeu compact />
   {:else}
-    <div class="hero">
-      <div class="ring">
-        {#if $lookLive.decor && $lookLive.decor in {cricova: 1, soroca: 1, orhei: 1}}<span class="decor" aria-hidden="true">{@html decorSvg($lookLive.decor as DecorId)}</span>{/if}
-        <svg width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="Objectif du jour : {today} XP sur {goal}">
-          <circle cx="60" cy="60" r={R} fill="none" stroke="var(--surface-2)" stroke-width="11" />
-          {#if today > 0}
-            <circle cx="60" cy="60" r={R} fill="none" stroke={reached ? 'var(--ocre)' : 'var(--accent)'} stroke-width="11" stroke-linecap="round" stroke-dasharray="{arc} {C}" transform="rotate(-90 60 60)" class="arc" />
-          {/if}
-        </svg>
-        <div class="ring-in">
-          <Cigogne humeur={step === 'fini' || reached ? 'endormie' : step !== 'jour' ? 'fiere' : 'encourage'} taille={76} touchable />
-        </div>
-      </div>
-      <div class="h-txt">
-        <div class="bubble" class:bulle-papier={$lookLive.bulle === 'papier'} class:bulle-brodee={$lookLive.bulle === 'brodee'} class:bulle-bois={$lookLive.bulle === 'bois'}><span lang="ro" class="b-ro">{bubble[0]}</span><span class="muted s13">{bubble[1]}</span></div>
-        <span class="xp muted s13">
-          {#if reached}<b class="xp-n atteint">Objectif du jour (XP) atteint.</b> Tes prochains succès comptent quand même dans ta progression.
-          {:else}<b class="xp-n">{today} / {goal} XP</b> · {streak?.todayValidated ? 'série validée' : `série validée dès ${STREAK_MIN_XP}`}{/if}
-        </span>
-      </div>
-    </div>
+    <FeuDeCamp {today} {goal} {reached} {bubble} streakText={streak?.todayValidated ? 'Série validée aujourd’hui' : `Série validée dès ${STREAK_MIN_XP} XP`} />
 
     {#if $chemin}
       <FilDuJour state={$chemin.state} {step} sub={jourSub} jour={jourCta}
@@ -295,19 +270,6 @@
   .open { display: flex; flex-direction: column; gap: 6px; padding: 12px 14px; }
   .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
   /* Barza dans l'anneau de l'objectif, la bulle à côté : pas de cadre. */
-  .hero { display: flex; align-items: center; gap: 14px; padding: 6px 0 6px; }
-  .ring { position: relative; width: 120px; height: 120px; flex: none; }
-  .arc { transition: stroke-dasharray .6s ease; }
-  .decor { position: absolute; inset: 11px; border-radius: 50%; overflow: hidden; opacity: .9; }
-  .decor :global(svg) { width: 100%; height: 100%; display: block; image-rendering: pixelated; }
-  .ring-in { position: absolute; inset: 0; display: grid; place-items: center; }
-  .h-txt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
-  .bubble { position: relative; background: var(--surface-2); border-radius: 14px; padding: 11px 14px; display: flex; flex-direction: column; gap: 3px; }
-  .bubble::before { content: ''; position: absolute; left: -7px; top: 20px; border-style: solid; border-width: 7px 8px 7px 0; border-color: transparent var(--surface-2) transparent transparent; }
-  .b-ro { font-size: 16px; font-weight: 700; }
-  .xp { padding-left: 4px; }
-  .atteint { display: block; margin-bottom: 2px; }
-  .xp-n { color: var(--text); font-family: var(--font-title); font-size: 17px; }
   .today { display: flex; flex-direction: column; gap: 4px; text-align: left; background: var(--accent-btn); color: #fff; border: 0; border-radius: var(--radius); padding: 18px 20px; box-shadow: 0 4px 0 rgba(0,0,0,.35); cursor: pointer; }
   .t-t { font-family: var(--font-title); font-size: 22px; font-weight: 700; }
   .t-s { font-size: 14px; font-weight: 600; opacity: .85; }
