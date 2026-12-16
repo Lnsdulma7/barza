@@ -8,6 +8,9 @@
   import { newStartedToday, queueStats } from '../../engine/queue'
   import { loadReviewContext } from '../../db/review-data'
   import { dayKey, STREAK_MIN_XP } from '../../engine/xp'
+  import { BONUS, bonusOfDay } from '../../engine/bonus'
+  import { bonusDone } from '../../db/hearts-data'
+  import { allySprite } from '../voyage/assets'
   import Cigogne from '../Cigogne.svelte'
   import { go } from '../router.svelte'
   import { GIVRE, xpLive } from '../xp/store'
@@ -51,6 +54,10 @@
   })
   // Chemin du jour (maquettes G1-G4) : session du jour → 2 leçons → quiz mélangé.
   const chemin = cheminLive()
+  // Jeu bonus du jour (lot 19) : un par jour, proposé quand les 3 étapes sont finies.
+  const bonusInfo = BONUS[bonusOfDay(dayKey(new Date()))]
+  let bonusFait = $state(false)
+  $effect(() => { void $chemin; void bonusDone().then((d) => (bonusFait = d)) })
   let step = $derived($chemin?.step ?? 'jour')
   let jourSub = $derived([counts.due ? `${Math.min(counts.due, JOUR_DUE_MAX)} à revoir` : '', `${JOUR_NEW} mots`].filter(Boolean).join(' · '))
   let today = $derived($xp?.today ?? 0)
@@ -224,7 +231,8 @@
     {#if $chemin}
       <FilDuJour state={$chemin.state} {step} sub={jourSub} jour={jourCta}
         apprendre={startApprendre} quiz={() => go('reviser', 'quiz')}
-        fini={{ t: 'Continuer quand même', s: 'Encore 5 mots · leçons · quiz', go: encore }} />
+        fini={{ t: 'Continuer quand même', s: 'Encore 5 mots · leçons · quiz', go: encore }}
+        bonus={{ t: bonusInfo.title, s: `${bonusInfo.sub} · +1 cœur`, go: () => go('accueil', 'bonus'), done: bonusFait, ally: allySprite(bonusInfo.host, 'content') }} />
       {#if step === 'apprendre' || step === 'quiz'}
         <EncoreMots day={$chemin.state.day} jour={$chemin.state.jour} who={$nextScene ?? undefined} onclick={encore} />
       {/if}

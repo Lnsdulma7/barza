@@ -4,9 +4,11 @@
   import { CHEMIN_APPRENDRE, type CheminState, type CheminStep } from '../../engine/jour'
 
   type Cta = { t: string; s: string; go: () => void }
-  let { state, step, sub, jour, apprendre, quiz, fini }: {
+  let { state, step, sub, jour, apprendre, quiz, fini, bonus }: {
     state: CheminState; step: CheminStep; sub: string
     jour: Cta; apprendre: () => void; quiz: () => void; fini: Cta
+    /** Jeu bonus du jour (lot 19) : apparaît quand les 3 étapes sont finies. `done` : cœur bonus déjà gagné. */
+    bonus?: Cta & { done: boolean; ally: string }
   } = $props()
   const ORDER: CheminStep[] = ['jour', 'apprendre', 'quiz']
   let cur = $derived(step === 'fini' ? 3 : ORDER.indexOf(step))
@@ -43,6 +45,16 @@
         {/if}
       </li>
     {/each}
+    {#if cur >= 3 && bonus}
+      <li class="cur bonus-li">
+        <span class="dot star" aria-hidden="true">★</span>
+        <button class="cta bonus" class:fait={bonus.done} onclick={bonus.go}>
+          <span class="c-txt"><span class="c-k">{bonus.done ? 'Bonus du jour · fait' : 'Bonus du jour · nouveau'}</span><span class="c-t">{bonus.t}</span><span class="c-s">{bonus.s}</span></span>
+          <img class="b-ally" src={bonus.ally} alt="" width="46" height="49" />
+          <span class="shine" aria-hidden="true"></span>
+        </button>
+      </li>
+    {/if}
     {#if cur >= 3}
       <li class="cur">
         <span class="dot fin" aria-hidden="true">
@@ -81,4 +93,17 @@
   .soft .c-t { font-family: var(--font-text); font-size: 15px; font-weight: 600; }
   .c-s { font-size: 14px; font-weight: 600; opacity: .88; }
   .soft .c-s { font-size: 13px; font-weight: 400; color: var(--text-2); opacity: 1; }
+  /* Jeu bonus (lot 19) : violet, distinct du rouge du fil et du vert vigne du Jeu du jour ; reflet qui balaie le bouton. */
+  .dot.star { background: #B48CE6; border-color: #B48CE6; color: #1c140c; box-shadow: 0 0 0 6px rgba(180,140,230,.22), 0 0 18px rgba(180,140,230,.55); font-size: 13px; }
+  .bonus-li { animation: eclot .6s cubic-bezier(.3, 1.5, .5, 1); }
+  .cta.bonus { position: relative; overflow: hidden; background: linear-gradient(135deg, #5B3F80, #3A2752); border: 1px solid #B48CE6; box-shadow: 0 4px 0 rgba(0,0,0,.35), 0 0 24px rgba(180,140,230,.35); }
+  .cta.bonus.fait { background: #271D33; box-shadow: none; }
+  .c-k { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #E3CCF7; }
+  .b-ally { image-rendering: pixelated; position: relative; }
+  .shine { position: absolute; top: -20px; bottom: -20px; left: -40px; width: 34px; background: linear-gradient(90deg, transparent, rgba(255,255,255,.4), transparent); transform: skewX(-22deg); animation: sweep 4s 1s infinite; pointer-events: none; }
+  .fait .shine { display: none; }
+  @keyframes sweep { 0%, 70% { left: -40px; } 100% { left: 110%; } }
+  @keyframes eclot { 0% { opacity: 0; transform: translateY(14px) scale(.96); } 100% { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .shine, .bonus-li { animation: none; } }
+  :global(.reduce-motion) .shine, :global(.reduce-motion) .bonus-li { animation: none; }
 </style>
