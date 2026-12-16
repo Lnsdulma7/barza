@@ -6,7 +6,7 @@
   import { db } from '../../db/db'
   import { ALLIES, STAGES } from '../../db/journey-data'
   import { QUETE } from '../../db/quete-data'
-  import { cityOf, souvenirsFound, superBossAchievement } from '../../engine/quete'
+  import { cityOf, openStageIndex, souvenirsFound, superBossAchievement } from '../../engine/quete'
   import Cigogne from '../Cigogne.svelte'
   import SubHead from '../progress/SubHead.svelte'
   import { allySprite, bossSprite } from './assets'
@@ -16,14 +16,15 @@
   const j = journeyLive()
   const ach = liveQuery(() => db.achievements.toArray())
   let p = $derived($j?.journey)
-  let cur = $derived(p?.index ?? 0)
+  // La ville ouverte : l'XP de l'étape ET le super boss de la précédente (VALIDÉ le 2026-12-13).
+  let cur = $derived(p ? openStageIndex(QUETE, p.index, beaten) : 0)
+  let xpOk = $derived(!!p && (cur >= STAGES.length - 1 || p.index > cur))
   let stage = $derived(STAGES[cur])
   let next = $derived(STAGES[cur + 1])
   let city = $derived(cityOf(QUETE, stage?.id ?? ''))
   let beaten = $derived(new Set(QUETE.cities.filter((c) => ($ach ?? []).some((a) => a.id === superBossAchievement(c.superBoss.id))).map((c) => c.superBoss.id)))
   let souv = $derived(new Set(souvenirsFound(QUETE, beaten)))
   let who = $derived(stage ? ALLIES.get(stage.greeting.ally) : undefined)
-  let nextCity = $derived(next ? cityOf(QUETE, next.id) : undefined)
 </script>
 
 <section class="voyage">
@@ -48,7 +49,9 @@
         <span class="kick red">SUPER BOSS</span>
         <img class="px" src={bossSprite(city.superBoss.id)} alt={city.superBoss.name} width="64" height="69" />
         <span><b class="nm">{city.superBoss.name}</b><span class="sm muted">garde : {city.superBoss.place}</span></span>
-        <span class="tag">bientôt</span>
+        {#if beaten.has(city.superBoss.id)}<span class="tag ok">vaincu</span>
+        {:else if xpOk}<a class="fight" href="#/accueil/superboss/{city.superBoss.id}" aria-label="Défier {city.superBoss.name}">Défier</a>
+        {:else}<span class="tag">dès {fmt(next?.xp ?? 0)} XP</span>{/if}
       </div>
 
       <!-- Souvenirs du frère -->
@@ -77,7 +80,7 @@
         <div class="tile nxt">
           <div class="scene"><Decor ville={next.id} gris /></div>
           <span class="lab"><span class="kick muted">ENSUITE</span><b class="city sm2">{next.name}</b>
-            <span class="sm muted">{fmt(next.xp)} XP + {nextCity ? `le super boss de ${stage.name}` : ''}</span></span>
+            <span class="sm muted">{fmt(next.xp)} XP + le super boss de {stage.name}</span></span>
         </div>
       {:else}
         <div class="tile nxt end"><span class="kick ocre">TERMINUS</span><b class="nm">Tu as traversé la Moldavie</b></div>
@@ -124,6 +127,8 @@
   .go { margin-top: 6px; background: var(--accent-btn); color: #fff; border-radius: 14px; padding: 10px 16px; font-size: 15px; font-weight: 700; }
   .sup { height: 170px; padding: 12px; display: flex; flex-direction: column; justify-content: space-between; background: linear-gradient(160deg, #4a1f18, var(--surface)); border-color: #EF6A5C55; }
   .sup .px { align-self: center; }
+  .tag.ok { color: #1c140c; background: #8FC489; border-color: #8FC489; }
+  .fight { position: absolute; right: 10px; top: 10px; background: var(--accent-btn); color: #fff; border-radius: 10px; padding: 8px 12px; font-size: 13px; font-weight: 700; text-decoration: none; min-height: 36px; display: inline-flex; align-items: center; }
   .tag { position: absolute; right: 10px; top: 10px; font-size: 11px; font-weight: 700; color: var(--text-2); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; }
   .souv { height: 170px; padding: 12px; display: flex; flex-direction: column; justify-content: space-between; }
   .slots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
