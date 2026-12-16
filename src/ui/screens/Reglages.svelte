@@ -12,6 +12,7 @@
   import { parseBackup, type ParsedBackup } from '../../db/backup'
   import { disableReminders, enableReminders, reminderSupport, showExampleReminder, type ReminderSupport } from '../reminders'
   import Switch from '../kit/Switch.svelte'
+  import SubHead from '../progress/SubHead.svelte'
 
   const settings = liveQuery(() => db.settings.get('me'))
   const profile = liveQuery(() => db.profile.get('me'))
@@ -85,8 +86,7 @@
 </script>
 
 <section>
-  <a class="back" href="#/profil"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Profil</a>
-  <h1>Réglages</h1>
+  <SubHead title="Réglages" />
 
   <div class="card group">
     <button class="row" onclick={() => (goalOpen = true)} aria-haspopup="dialog">
@@ -123,7 +123,7 @@
   {/if}
 
   <h2>Sauvegarde</h2>
-  <p class="muted note">Tes données restent sur ce téléphone. Exporte-les de temps en temps.</p>
+  <p class="muted note">Tes données restent sur ce téléphone. Exporte‑les de temps en temps.</p>
   <div class="stack">
     <button class="btn block" onclick={onExport}>Exporter ma sauvegarde</button>
     <label class="btn secondary block">
@@ -162,8 +162,6 @@
 
 <style>
   section { display: grid; gap: 12px; padding-bottom: 12px; }
-  .back { display: inline-flex; align-items: center; gap: 6px; color: var(--text-2); font-size: 14px; text-decoration: none; min-height: 44px; justify-self: start; }
-  h1 { margin: 0 0 4px; }
   h2 { margin: 20px 0 0; font-size: 1.15rem; font-weight: 700; }
   .group { padding: 4px 16px; display: grid; }
   .group > :global(* + *) { box-shadow: 0 -1px 0 var(--line); }

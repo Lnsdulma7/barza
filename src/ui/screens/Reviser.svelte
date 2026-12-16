@@ -114,12 +114,12 @@
       <a href="#/reviser/points-faibles" class="row">
         <span class="gi"><PixIco name="faible" size={22} /></span>
         <span class="grow"><span class="t">Points faibles</span>
-          <span class="small muted">{view.stats.leeches ? `${plural(view.stats.leeches, 'carte')} à reformuler ou suspendre` : 'Aucune pour l’instant'}</span></span>
+          <span class="small muted">{view.stats.leeches ? `${plural(view.stats.leeches, 'carte')} à reformuler ou suspendre` : 'Aucun pour l’instant'}</span></span>
         {@render chevron()}
       </a>
       <a href="#/reviser/cartes" class="row" onclick={() => (listView.from = 'reviser')}>
         <span class="gi"><PixIco name="cartes" size={22} /></span>
-        <span class="grow"><span class="t">Mes cartes</span><span class="small muted">Rechercher, filtrer par niveau, thème, pack, état</span></span>
+        <span class="grow"><span class="t">Mes cartes</span><span class="small muted">Chercher et filtrer tes cartes</span></span>
         {@render chevron()}
       </a>
       {#if upcoming === 0}

@@ -59,7 +59,7 @@
         {@const list = CATALOGUE.filter((o) => o.rayon === r.id)}
         {#if list.length}
           <div class="shelf-h"><h2>{r.label}</h2><button class="all" onclick={() => (rayon = r.id)}>Tout voir</button></div>
-          <div class="shelf">{#each list as o (o.id)}{@render tile(o)}{/each}</div>
+          <div class="shelf" class:fit={list.length <= 3}>{#each list as o (o.id)}{@render tile(o)}{/each}</div>
         {/if}
       {/each}
     {:else}
@@ -88,8 +88,10 @@
   .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
   .shelf-h { display: flex; align-items: baseline; justify-content: space-between; margin-top: 8px; }
   .shelf-h h2 { margin: 0; font-size: 17px; font-weight: 700; }
-  .all { background: none; border: 0; padding: 10px 0; color: var(--text-2); font-size: 14px; font-weight: 600; cursor: pointer; }
-  .shelf { display: grid; grid-auto-flow: column; grid-auto-columns: 112px; gap: 8px; overflow-x: auto; margin: 0 -16px; padding: 2px 16px 10px; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .all { background: none; border: 0; padding: 0 0 0 12px; min-height: 44px; color: var(--text-2); font-size: 14px; font-weight: 600; cursor: pointer; }
+  .shelf { display: grid; grid-auto-flow: column; grid-auto-columns: 112px; gap: 8px; overflow-x: auto; margin: 0 -16px; padding: 2px 16px 10px; scroll-padding-inline: 16px; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  /* Rayon de 3 objets ou moins : il tient en entier, sans déborder du bord de l'écran. */
+  .shelf.fit { grid-auto-columns: calc((100% - 16px) / 3); overflow-x: visible; }
   .shelf > :global(*) { scroll-snap-align: start; }
   .item { padding: 10px 6px; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; color: var(--text); text-decoration: none; min-height: 44px; }
   .nom { font-size: 13px; font-weight: 600; line-height: 1.2; }

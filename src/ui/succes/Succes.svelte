@@ -36,7 +36,7 @@
         <button class="card row" onclick={() => (open = s)}>
           <span class="ico"><img class="px" src={badgeUrl(s.famille, p.niveau)} alt="" width="40" height="40" /></span>
           <span class="grow">
-            <span class="hd"><b>{s.nom}</b>{#if p.niveau >= 0}<span class="lvl" style:color={TIER_COLOR[p.niveau]}>{NIVEAU_FR[p.niveau as Niveau]}</span>{:else}<span class="muted s12">Pas encore</span>{/if}</span>
+            <span class="hd"><b>{s.nom}</b>{#if p.niveau >= 0}<span class="lvl" style:color={TIER_COLOR[p.niveau]}>{NIVEAU_FR[p.niveau as Niveau]}</span>{/if}</span>
             <span class="bar" aria-hidden="true"><span style:width="{p.ratio * 100}%" style:background={p.niveau >= 0 ? TIER_COLOR[p.niveau] : undefined}></span></span>
             <span class="muted s12">{p.next ? `${v} / ${p.next} ${mesure(s, p.next)}` : `Terminé · ${v} ${mesure(s, v)}`}</span>
             {#if s.accessoire && p.next && p.niveau + 1 === s.accessoire.niveau}<span class="ocre s12">Au niveau {NIVEAU_FR[s.accessoire.niveau].toLowerCase()} : {ACCESSOIRES_EXPLOIT[s.accessoire.value].nom}</span>{/if}

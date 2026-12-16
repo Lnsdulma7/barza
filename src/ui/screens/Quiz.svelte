@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { frNb } from '../../engine/histoires'
   import Consigne from '../Consigne.svelte'
   import { bumpChemin } from '../../db/jour-data'
   import { chrono } from '../../engine/chrono'
@@ -426,7 +427,7 @@
           <span lang="ro" class="big-prompt">{q.prompt}</span>
         </div>
       {:else}
-        <span class="big-prompt">{q.prompt}</span>
+        <span class="big-prompt">{frNb(q.prompt)}</span>
       {/if}
       {#if hint && !verdict}<span class="lhint">Lanterne : la réponse commence par <b lang="ro">« {hint}… »</b></span>{/if}
     </div>
