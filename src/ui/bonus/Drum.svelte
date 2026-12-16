@@ -62,8 +62,11 @@
   <p class="muted hint">Barza part en bas à gauche, face au nord (en haut).</p>
   <div class="grow"></div>
   {#if tapped}
-    <div class="card fb" class:ko={!ok}><b lang={title?.lang}>{title?.text}</b> {ok ? 'C’est bien là.' : 'L’arrivée est la case marquée en vert.'}</div>
-    <button class="btn block" onclick={next}>{i + 1 >= DRUM_ROUNDS ? 'Terminer' : 'Continuer'}</button>
+    <div class="feedback" class:faux={!ok} role="status">
+      <span class="v-title" lang={title?.lang}>{title?.text}</span>
+      <span>{ok ? 'C’est bien là.' : 'L’arrivée est la case marquée en vert.'}</span>
+      <button class="btn block" onclick={next}>{i + 1 >= DRUM_ROUNDS ? 'Terminer' : 'Continuer'}</button>
+    </div>
   {/if}
 </section>
 
@@ -81,10 +84,9 @@
   .cell { aspect-ratio: 1; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); display: grid; place-items: center; padding: 0; font-size: 10px; font-weight: 700; line-height: 1.1; color: var(--text-2); cursor: pointer; text-align: center; overflow: hidden; }
   .cell.lieu { background: #3A2A1E; border-color: #5E4630; color: #D8C9B8; }
   .cell.start { background: var(--surface-2); border-color: var(--ocre); }
-  .cell.good { background: #2C3A24; border: 2px solid #9CCB7A; color: #fff; }
-  .cell.bad { background: #3a1f1b; border: 2px solid var(--accent); }
+  .cell.good { background: color-mix(in srgb, var(--juste) 35%, var(--surface)); border-color: transparent; color: #fff; }
+  .cell.bad { background: color-mix(in srgb, var(--accent) 30%, var(--surface)); border-color: transparent; }
   .hint { font-size: 12px; margin: 0; }
   .grow { flex: 1; }
-  .fb { padding: 12px 14px; border-left: 4px solid #9CCB7A; } .fb.ko { border-left-color: var(--accent); }
   .muted { color: var(--text-2); }
 </style>

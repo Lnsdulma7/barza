@@ -59,8 +59,11 @@
   </div>
   <div class="grow"></div>
   {#if done !== undefined}
-    <div class="card fb" class:ko={!done}><b lang={title?.lang}>{title?.text}</b> <span lang="ro">{r.ro}</span> <span class="muted">— {r.fr}</span></div>
-    <button class="btn block" onclick={next}>{i + 1 >= PLACINTE_ROUNDS ? 'Terminer' : 'Continuer'}</button>
+    <div class="feedback" class:faux={!done} role="status">
+      <span class="v-title" lang={title?.lang}>{title?.text}</span>
+      <span><span lang="ro">{r.ro}</span> <span class="muted">— {r.fr}</span></span>
+      <button class="btn block" onclick={next}>{i + 1 >= PLACINTE_ROUNDS ? 'Terminer' : 'Continuer'}</button>
+    </div>
   {:else}
     <button class="btn block" onclick={bake}>Au four !</button>
   {/if}
@@ -85,6 +88,5 @@
   .cnt { display: flex; align-items: center; justify-content: center; gap: 10px; font-size: 15px; }
   .pm { width: 40px; height: 36px; border-radius: 10px; background: var(--surface-2); border: 1px solid var(--line); color: var(--text); font-size: 18px; cursor: pointer; }
   .grow { flex: 1; }
-  .fb { padding: 12px 14px; border-left: 4px solid #9CCB7A; } .fb.ko { border-left-color: var(--accent); }
   .muted { color: var(--text-2); }
 </style>

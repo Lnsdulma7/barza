@@ -55,7 +55,7 @@
   .sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 41; max-width: 520px; margin: 0 auto; max-height: 88vh; overflow-y: auto; background: var(--surface); border-top: 2px solid #ef6a5c; border-radius: 18px 18px 0 0; padding: 18px 20px calc(18px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; }
   .head { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
   .head div { display: flex; flex-direction: column; }
-  .head b { font-family: var(--font-title, 'Fraunces', serif); font-size: 22px; }
+  .head b { font-family: var(--font-title); font-size: 22px; }
   img { image-rendering: pixelated; flex: none; }
   .row { display: flex; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line); }
   .row.off { opacity: .45; }

@@ -358,13 +358,13 @@
       {/each}
     </div>
     {#if picked !== null}
-      <div class="verdict" class:ko={picked !== q.answer} role="status">
-        <b lang={qTitle?.lang}>{qTitle?.text}</b>
+      <span class="grow"></span>
+      <div class="feedback" class:faux={picked !== q.answer} class:excellent={picked === q.answer && qTitle?.tone === 'excellent'} role="status">
+        <span class="v-title" lang={qTitle?.lang}>{qTitle?.text}</span>
         <span lang="ro">« {q.proof} »</span>
         <span class="muted s12">La phrase du texte qui donne la réponse.</span>
+        <button class="btn block big" onclick={nextQuestion}>{qi < qs.length - 1 ? 'Continuer' : 'Voir le bilan'}</button>
       </div>
-      <span class="grow"></span>
-      <button class="btn block big" onclick={nextQuestion}>{qi < qs.length - 1 ? 'Continuer' : 'Voir le bilan'}</button>
     {/if}
   </section>
 {:else}
@@ -484,14 +484,10 @@
   .opts { display: flex; flex-direction: column; gap: 10px; }
   .opt { display: flex; align-items: center; gap: 10px; text-align: left; min-height: 52px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; font-size: 16px; cursor: pointer; color: var(--text); }
   .opt span:first-child { flex: 1; }
-  .opt.good { border: 2px solid var(--juste); background: rgba(143, 196, 137, .12); font-weight: 600; }
-  .opt.bad { border: 2px solid var(--accent); background: rgba(239, 106, 92, .1); }
+  .opt.good { border-color: transparent; background: color-mix(in srgb, var(--juste) 24%, var(--surface)); color: var(--juste); font-weight: 600; }
+  .opt.bad { border-color: transparent; background: color-mix(in srgb, var(--accent) 22%, var(--surface)); color: var(--accent-soft); }
   .opt:disabled { opacity: .55; cursor: default; }
   .tick { width: 22px; height: 22px; border-radius: 99px; background: var(--juste); color: var(--bg); display: grid; place-items: center; font-size: 13px; font-weight: 800; }
-  .verdict { background: rgba(143, 196, 137, .1); border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; gap: 3px; }
-  .verdict b { color: var(--juste); }
-  .verdict.ko { background: rgba(239, 106, 92, .08); }
-  .verdict.ko b { color: var(--accent); }
 
   .b-head { display: flex; gap: 14px; align-items: center; padding-top: 10px; }
   .b-t { font-family: var(--font-title); font-size: 24px; font-weight: 700; }

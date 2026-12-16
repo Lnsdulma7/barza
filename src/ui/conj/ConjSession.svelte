@@ -773,23 +773,13 @@
   .field input { min-height: 56px; font-size: 22px; }
   .bottom { display: flex; flex-direction: column; gap: 10px; padding: 8px 0 calc(8px + env(safe-area-inset-bottom)); }
   .letters { display: flex; gap: 6px; }
-  .letter { flex: 1; min-height: 48px; background: var(--surface-2); color: var(--text); border: 1px solid var(--line); border-radius: 8px; font-size: 20px; font-weight: 600; cursor: pointer; }
-  .panel { display: flex; flex-direction: column; gap: 10px; background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--juste); border-radius: 14px; padding: 14px 16px calc(14px + env(safe-area-inset-bottom)); }
-  .panel.mid { border-top-color: var(--ocre); }
-  .panel.mid .v-title { color: var(--ocre); }
-  .panel.bad { border-top-color: var(--accent); }
+  .letter{ flex: 1; min-height: 48px; background: var(--surface-2); color: var(--text); border: 0; border-radius: 14px; font-size: 20px; font-weight: 600; cursor: pointer; box-shadow: 0 6px 14px -6px rgba(0,0,0,.6); }
   .panel p { margin: 0; }
   .panel-top { display: flex; align-items: center; justify-content: space-between; }
-  .score { font-family: var(--font-title); font-size: 22px; font-weight: 700; color: var(--juste); }
-  .panel.bad .score, .panel.bad .v-title { color: var(--accent); }
-  .panel.abandon { border-top-color: var(--text-2); }
-  .panel.abandon .v-title { color: var(--text); }
+  .score { font-family: var(--font-title); font-size: 22px; font-weight: 700; color: var(--v-tx); }
   /* « Excellent » : réservé aux séries, en violet (2026-12-10). */
-  .panel.excellent { border-top-color: var(--excellent); border-color: color-mix(in srgb, var(--excellent) 55%, var(--line)); }
-  .panel.excellent .v-title, .panel.excellent .praise { color: var(--excellent); font-weight: 700; }
   .actions { display: flex; flex-direction: column; gap: 2px; }
   .dunno { align-self: center; background: none; border: 0; min-height: 44px; padding: 0 16px; font-size: 14px; font-weight: 600; color: var(--text-2); cursor: pointer; }
-  .v-title { font-family: var(--font-title); font-size: 22px; font-weight: 700; color: var(--juste); }
   .expected { display: flex; align-items: center; gap: 12px; background: var(--surface-2); border-radius: 10px; padding: 10px 12px; }
   .sentence { font-family: var(--font-title); font-size: 24px; font-weight: 700; line-height: 1.4; margin: 6px 0 0; text-align: center; }
   .hole { display: inline-block; min-width: 3.5em; border-bottom: 3px solid var(--ocre); color: var(--ocre); padding: 0 4px; text-align: center; }
@@ -801,8 +791,8 @@
   .loot img { image-rendering: pixelated; }
   .grow-t { flex: 1; display: flex; flex-direction: column; gap: 2px; }
   .accent-t { color: var(--accent); }
-  .choice { width: 100%; min-height: 56px; text-align: left; padding: 0 16px; background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 10px; font-size: 18px; font-weight: 600; cursor: pointer; }
-  .choice.sel { background: var(--surface-2); border: 2px solid var(--ocre); }
+  .choice{ width: 100%; min-height: 56px; text-align: left; padding: 12px 16px; background: var(--surface); color: var(--text); border: 0; border-radius: 18px; font-size: 16px; font-weight: 600; cursor: pointer; box-shadow: 0 10px 24px -10px rgba(0,0,0,.65); }
+  .choice.sel{ background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--accent-soft); box-shadow: 0 12px 26px -10px color-mix(in srgb, var(--accent) 55%, transparent); }
   .static { cursor: default; }
   .sprint-head { display: flex; align-items: center; gap: 18px; }
   .ring { width: 96px; height: 96px; border-radius: 999px; background: conic-gradient(var(--ocre) 0 var(--p), var(--surface-2) var(--p) 100%); display: grid; place-items: center; flex: none; }

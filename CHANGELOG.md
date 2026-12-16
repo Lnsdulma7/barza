@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.23.0 — 2026-12-16
+
+Boutons, encadrés et bandeaux de retour refaits dans le style « A1 Flottant » choisi par Léo, avec une seule police : Plus Jakarta Sans (remplace Fraunces et Inter).
+
+- Boutons : plus bombés, dégradé et reflet, ombre large et douce ; bouton secondaire sans contour. Encadrés (`.card`) sans contour, avec ombre flottante.
+- Bandeau de retour (Quiz, Grammaire, Conjugaisons, exercices d'Aujourd'hui, Marché) : grande carte pleine qui flotte en bas, sans contour de couleur ; fond vert (juste), ocre (presque), rouge (raté), violet (excellent), bouton de la même couleur, texte sombre sur le bouton.
+- Choix, tuiles de mots et lettres roumaines : plus de contour, ombre flottante, choix sélectionné teinté de corail.
+- Tic sobre et vibration de 10 ms à chaque bouton, selon les interrupteurs Sons et Vibrations (`tapFeedback`) ; réduction des animations respectée.
+- Pas encore refait : les contours de couleur d'autres écrans (accueil, boutique, boss, etc.).
+
 ## 0.22.0 — 2026-12-16
 
 Accueil : Barza au coin du feu. La scène pixel art remplace l'anneau d'XP (maquettes VALIDÉES par Léo : noyer et vignes, rendu « profondeur », sans cadre brodé).
