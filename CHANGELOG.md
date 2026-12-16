@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.26.1 — 2026-12-16
+
+Plus aucune question ne donne sa réponse (capture de Léo : « ressembler : a semăna cu… » sous « Traduis en roumain »).
+
+- **Cause** : le français de 15 mots contenait aussi le mot roumain (« ressembler : a semăna cu… », « mămăligă, polenta de maïs », « leu (monnaie…) »…) ; ce texte sert d'énoncé dans la traduction à taper, le QCM français → roumain et les cartes FR → RO. Corrigé dans les packs.
+- **Garde-fou** : les phrases à trous (quiz, session du jour, jeu du début) passent leur tour quand la traduction citerait déjà le mot à trouver.
+- **Contrôle automatique** (tests/no-leak.test.ts) : génère les questions de tous les types avec les vrais moteurs (quiz, grammaire, conjugaison, marches, session du jour, jeu, test de niveau) et échoue si la réponse apparaît dans l'énoncé.
+
 ## 0.26.0 — 2026-12-16
 
 Session du jour : un jeu au début, les cartes retournées plus tard (demande de Léo).

@@ -5,6 +5,7 @@
 import type { CardItem } from './packs'
 import type { AllyId } from './journey'
 import { normalize, sentenceTiles, shuffle, type Rng } from './quiz'
+import { revealsAnswer } from './leak'
 import { isActive, todayQueue } from './queue'
 import { isNew, type StoredCard } from './srs'
 
@@ -176,7 +177,8 @@ function others(item: CardItem, mates: CardItem[], pool: CardItem[], field: 'ro'
 function sceneCloze(scene: Scene, itemId: string): { line: SceneLine; seg: number; segs: ReturnType<typeof lineSegments> } | undefined {
   for (const line of scene.lines) {
     const segs = lineSegments(line)
-    const seg = segs.findIndex((s) => s.ref === itemId && !/\s/.test(s.t))
+    // Une traduction qui cite déjà le mot à trouver (« cuscri ») trahirait la réponse : on cherche une autre réplique.
+    const seg = segs.findIndex((s) => s.ref === itemId && !/\s/.test(s.t) && !revealsAnswer(line.fr, s.t))
     if (seg >= 0) return { line, seg, segs }
   }
   return undefined
