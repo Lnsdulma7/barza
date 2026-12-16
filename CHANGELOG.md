@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.19.1 — 2026-12-16
+
+Scène finale : une fois le dernier super boss (Ungheni) vaincu, la page du voyage montre les retrouvailles avec Cocostârc.
+
 ## 0.19.0 — 2026-12-16
 
 La quête de Barza (histoire A « Le nid vide » : Barza cherche son frère Cocostârc), d'après les choix de Léo du 2026-12-13 (lot 21). Le contenu, la page du voyage, les dialogues de défi, les musiques, le combat des super boss et l'ouverture des villes par le super boss.

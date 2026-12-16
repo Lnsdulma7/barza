@@ -24,6 +24,7 @@
   let next = $derived(STAGES[cur + 1])
   let city = $derived(cityOf(QUETE, stage?.id ?? ''))
   let souv = $derived(new Set(souvenirsFound(QUETE, beaten)))
+  let retrouve = $derived(beaten.has(QUETE.cities[QUETE.cities.length - 1].superBoss.id))
   let who = $derived(stage ? ALLIES.get(stage.greeting.ally) : undefined)
 </script>
 
@@ -43,6 +44,13 @@
           <span class="go">Continuer</span>
         </div>
       </a>
+
+      {#if retrouve}
+        <div class="tile finale" role="status">
+          <span class="kick red">RETROUVAILLES</span>
+          <div class="fr"><Cigogne humeur="fiere" taille={56} /><p><b>{QUETE.story.brother}</b> : « {QUETE.story.finale.ro} »<br /><i>{QUETE.story.finale.fr}</i></p></div>
+        </div>
+      {/if}
 
       <!-- Super boss -->
       <div class="tile sup">
@@ -110,6 +118,9 @@
 <style>
   .voyage { display: flex; flex-direction: column; gap: 12px; }
   .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .finale { grid-column: 1 / -1; padding: 14px; border-color: var(--or, #c9a24a); }
+  .finale .fr { display: flex; gap: 12px; align-items: center; }
+  .finale p { margin: 0; line-height: 1.4; }
   .tile { position: relative; border-radius: 22px; background: var(--surface); border: 1px solid var(--line); overflow: hidden; min-width: 0; text-decoration: none; color: var(--text); }
   .wide, .hero { grid-column: span 2; }
   .muted { color: var(--text-2); }
