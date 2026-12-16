@@ -94,6 +94,12 @@
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span>
     </button>
     <Switch label="Sons" checked={s.sounds} onchange={(e) => { const on = e.currentTarget.checked; save({ sounds: on }); if (on) playMotif('juste') }} />
+    <Switch label="Musique des mini-jeux" checked={s.music !== false} disabled={!s.sounds} onchange={(e) => save({ music: e.currentTarget.checked })} />
+    {#if s.music !== false && s.sounds}
+      <label class="row vol"><span>Volume de la musique</span>
+        <input type="range" min="5" max="100" step="5" value={Math.round((s.musicVolume ?? 0.35) * 100)} aria-label="Volume de la musique"
+          onchange={(e) => save({ musicVolume: Number(e.currentTarget.value) / 100 })} /></label>
+    {/if}
     <Switch label="Vibrations" checked={s.vibrations} onchange={(e) => { const on = e.currentTarget.checked; save({ vibrations: on }); if (on) navigator.vibrate?.(VIBRATIONS.faux) }} />
     <Switch label="Réduire les animations" checked={s.reduceMotion} onchange={(e) => save({ reduceMotion: e.currentTarget.checked })} />
   </div>
@@ -165,6 +171,7 @@
   h2 { margin: 20px 0 0; font-size: 1.15rem; font-weight: 700; }
   .group { padding: 4px 16px; display: grid; }
   .group > :global(* + *) { box-shadow: 0 -1px 0 var(--line); }
+  .vol input { width: 45%; min-height: 44px; accent-color: var(--accent, #D9A441); }
   .row { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; background: none; border: 0; padding: 0; color: var(--text); text-align: left; cursor: pointer; }
   .val { display: inline-flex; align-items: center; gap: 4px; color: var(--text-2); font-weight: 600; }
   .note { font-size: .875rem; margin: 0; }

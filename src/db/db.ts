@@ -89,6 +89,10 @@ export interface Settings {
   id: 'me'
   sounds: boolean
   vibrations: boolean
+  /** Musique des mini-jeux (v0.33), activée par défaut ; coupée aussi par « Sons ». */
+  music?: boolean
+  /** Volume de la musique des mini-jeux, 0,05 à 1 (0,35 par défaut). */
+  musicVolume?: number
   theme: 'sombre' | 'clair' | 'système'
   voiceURI?: string
   speechRate: number

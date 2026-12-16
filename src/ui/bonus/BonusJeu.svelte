@@ -17,8 +17,10 @@
   import Placinte from './Placinte.svelte'
   import Cosuri from './Cosuri.svelte'
   import Hora from './Hora.svelte'
+  import { useMiniMusic } from '../miniMusic'
 
   let { force }: { force?: string } = $props()
+  useMiniMusic('hora')
   const game: BonusGame = untrack(() => (force === 'drum' || force === 'placinte' || force === 'cosuri' || force === 'hora' ? force : bonusOfDay(dayKey(new Date()))))
   const info = BONUS[game]
 

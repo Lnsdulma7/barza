@@ -11,12 +11,14 @@
   import { answerFeedback } from '../sfx'
   import Cigogne from '../Cigogne.svelte'
   import Stepper from './Stepper.svelte'
+  import { useMiniMusic } from '../miniMusic'
 
   let { rounds, onend, onquit }: {
     rounds: TrousRound[]
     onend: (r: { misses: Record<string, number>; total: number; firstTry: number }) => void
     onquit: () => void
   } = $props()
+  useMiniMusic('hop')
 
   const SHORT: Record<string, string> = { andrei: 'Andrei', bunica: 'Bunica', cumatra: 'Tania', nicu: 'Nea Nicu', lilia: 'Lilia', nanas: 'Nașul' }
 

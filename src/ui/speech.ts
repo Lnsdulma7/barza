@@ -3,6 +3,9 @@ import { db, DEFAULT_SETTINGS } from '../db/db'
 import { afterSfx } from './sfx'
 import { chrono } from '../engine/chrono'
 
+/** Crochets de début et de fin de voix (la musique des mini-jeux baisse pendant la voix). */
+export const speechHooks: { start: () => void; end: () => void } = { start: () => {}, end: () => {} }
+
 let voices: SpeechSynthesisVoice[] = []
 function loadVoices() {
   voices = window.speechSynthesis?.getVoices() ?? []
@@ -61,8 +64,8 @@ export async function speakRo(text: string, opts: { slower?: boolean; pitch?: nu
   const voice = gendered ?? voices.find((v) => v.voiceURI === s.voiceURI) ?? voices.find((v) => v.lang.replace('_', '-').startsWith('ro'))
   if (voice) u.voice = voice
   // Le temps d'écoute ne compte pas dans le rythme de la note de fin d'exercice.
-  u.onstart = () => chrono.pause()
-  u.onend = u.onerror = () => chrono.resume()
+  u.onstart = () => { chrono.pause(); speechHooks.start() }
+  u.onend = u.onerror = () => { chrono.resume(); speechHooks.end() }
   await afterSfx()
   // « Continuer » touché pendant l'attente : on ne parle plus.
   if (mine !== ticket) return

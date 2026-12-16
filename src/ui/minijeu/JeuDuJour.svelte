@@ -16,8 +16,10 @@
   import Fin from './Fin.svelte'
   import TableauNombres from './TableauNombres.svelte'
   import { onMount, untrack } from 'svelte'
+  import { useMiniMusic } from '../miniMusic'
 
   let { force }: { force?: string } = $props()
+  useMiniMusic('hora')
 
   const today = dayKey(new Date())
   // Écran recréé à chaque changement d'adresse ({#key}) : le jeu est fixé à l'ouverture.
