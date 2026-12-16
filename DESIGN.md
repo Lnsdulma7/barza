@@ -1,0 +1,150 @@
+---
+name: Barza
+description: Apprendre le roumain de Moldavie, sur un tissu brodé de nuit.
+colors:
+  bg: "#17120f"
+  surface: "#221b17"
+  surface-2: "#2d2420"
+  line: "#3b302a"
+  text: "#f6eee4"
+  text-2: "#bbaa98"
+  accent: "#ef6a5c"
+  accent-btn: "#c4402f"
+  ocre: "#e9b872"
+  juste: "#8fc489"
+  excellent: "#b48ce6"
+  en-cours: "#86b4dc"
+  nouvelle: "#9fd3c7"
+  juste-bg: "#1f3a1d"
+  faux-bg: "#44201c"
+  presque-bg: "#43330f"
+  excellent-bg: "#34244f"
+typography:
+  title:
+    fontFamily: "Plus Jakarta Sans, system-ui, sans-serif"
+    fontSize: "1.75rem"
+    fontWeight: 600
+    lineHeight: 1.2
+  body:
+    fontFamily: "Plus Jakarta Sans, system-ui, sans-serif"
+    fontSize: "17px"
+    fontWeight: 400
+    lineHeight: 1.5
+  question:
+    fontFamily: "Plus Jakarta Sans, system-ui, sans-serif"
+    fontSize: "30px"
+    fontWeight: 700
+    lineHeight: 1.2
+rounded:
+  s: "10px"
+  md: "12px"
+  lg: "18px"
+  xl: "28px"
+spacing:
+  card: "16px"
+  tabbar: "64px"
+components:
+  button-primary:
+    backgroundColor: "{colors.accent-btn}"
+    textColor: "#ffffff"
+    rounded: "{rounded.lg}"
+    height: "56px"
+  button-secondary:
+    backgroundColor: "{colors.surface-2}"
+    textColor: "{colors.text}"
+    rounded: "{rounded.lg}"
+    height: "56px"
+  card:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.text}"
+    rounded: "{rounded.lg}"
+    padding: "16px"
+---
+
+# Design System: Barza
+
+## Overview
+**Creative North Star: "La Broderie de nuit"**
+
+Barza est un tissu brodé qu'on lit à la lampe : fond brun très sombre, surfaces chaudes, et une frise brodée en damier rouge et ocre qui rappelle les motifs traditionnels moldaves. L'écran reste calme et lisible ; la couleur forte est réservée aux actions et aux verdicts. La cigogne pixel, avec son foulard brodé, est le seul personnage récurrent.
+
+L'interface est pensée pour un téléphone tenu d'une main : gros boutons bombés, grandes cartes, bandeau de retour qui flotte en bas de l'écran.
+
+**Key Characteristics:**
+- Fond sombre chaud, jamais noir pur ni bleuté.
+- Boutons et cartes en relief doux, sans contour de couleur.
+- La couleur du verdict (juste, presque, raté, excellent) vit dans le fond, le titre et le bouton du bandeau.
+- Une seule famille de police, Plus Jakarta Sans, avec le gras pour la hiérarchie.
+- Les animations peuvent être coupées (réglage de l'app ou préférence système).
+
+## Colors
+Palette « Broderie » : bruns chauds, rouge corail et ocre. Le thème de base est sombre ; la boutique propose d'autres thèmes de même structure.
+
+### Primary
+- **Rouge broderie** (#ef6a5c) : accent, liens forts, motifs de la frise.
+- **Rouge bouton** (#c4402f) : fond des boutons principaux, texte blanc.
+
+### Secondary
+- **Ocre** (#e9b872) : liens, anneau de focus, deuxième couleur de la frise.
+
+### Neutral
+- **Nuit brune** (#17120f) : fond de l'app.
+- **Étoffe** (#221b17) et **Étoffe claire** (#2d2420) : cartes et boutons secondaires.
+- **Couture** (#3b302a) : séparateurs.
+- **Lin** (#f6eee4) : texte principal ; **Lin éteint** (#bbaa98) : texte secondaire.
+
+### Verdicts
+- **Juste** : fond #1f3a1d, texte #a6e59b, bouton #6cc05c.
+- **Raté** : fond #44201c, texte #ff9c90, bouton #ef5b4d.
+- **Presque** : fond #43330f, texte #ffd488, bouton #f2b13a.
+- **Excellent** : fond #34244f, texte #d2b8ff, bouton #a87bea.
+
+### Named Rules
+**The Verdict Rule.** La couleur d'un résultat remplit le bandeau ; on ne la dessine jamais en contour autour d'une carte.
+
+## Typography
+**Font:** Plus Jakarta Sans (repli system-ui), pour les titres comme pour le texte.
+
+### Hierarchy
+- **Titre** (600, 1.75rem, 1.2) : écrans (h1) ; h2 1.3rem.
+- **Texte** (400, 17px, 1.5) : contenu courant.
+- **Question d'exercice** (700, 30px, centrée ; 22px si longue) : seule et très grande sous la bulle de consigne.
+- **Titre de verdict** (800, 24px) : dans le bandeau de retour.
+
+## Layout
+Mobile d'abord, une colonne, usage à une main. Barre d'onglets en bas de 64 px (4 onglets). Cartes avec 16 px de marge intérieure. Le bandeau de retour tient compte de la zone sûre du bas d'écran.
+
+## Elevation & Depth
+Relief doux et chaud, sans contours. Les cartes portent une ombre large et sombre (`0 1px 1px rgba(0,0,0,.2), 0 14px 28px -14px rgba(0,0,0,.7)`). Les boutons ajoutent un reflet haut et une lueur de leur propre couleur. Le bandeau flotte avec une ombre plus profonde.
+
+### Named Rules
+**The No Outline Rule.** Pas de contour coloré autour des cartes et encadrés : la profondeur vient de l'ombre et du fond.
+
+## Shapes
+Grands arrondis : 18 px pour boutons et cartes, 28 px pour le bandeau de retour, 10 à 12 px pour les petits éléments. La **frise brodée** (8 px de haut, damier rouge et ocre) sert de séparateur signature ; la boutique en propose des variantes (vigne, étoile, épis).
+
+## Components
+### Buttons
+Bombés et francs. Principal : dégradé rouge bouton, texte blanc gras, 56 px de haut minimum, 18 px d'arrondi, reflet clair sur la moitié haute. Au toucher : il s'enfonce de 2 px et se réduit légèrement. Désactivé : 50 % d'opacité, sans ombre. Secondaire : fond étoffe claire, texte lin, sans reflet.
+
+### Cards
+Fond étoffe (#221b17), 18 px d'arrondi, 16 px de marge, ombre douce, aucun contour.
+
+### Feedback banner
+Grande carte flottante de 28 px d'arrondi, qui monte en 0,28 s. Fond, titre et bouton prennent la couleur du verdict ; le bouton y reprend cette couleur.
+
+### Focus
+Anneau ocre de 3 px, décalé de 2 px, sur tout élément focalisé au clavier.
+
+## Do's and Don'ts
+### Do:
+- **Do** garder le fond brun chaud (#17120f) et les surfaces #221b17 / #2d2420.
+- **Do** réserver rouge et ocre aux actions, à la frise et aux accents.
+- **Do** donner aux boutons au moins 56 px de haut, utilisables d'une main.
+- **Do** respecter la coupure des animations (réglage et `prefers-reduced-motion`).
+
+### Don't:
+- **Don't** entourer une carte d'un contour coloré.
+- **Don't** utiliser du noir pur, du bleu froid ou du blanc pur en fond.
+- **Don't** mélanger une seconde police : tout est en Plus Jakarta Sans.
+- **Don't** récompenser ou colorer le temps passé : la couleur sert le verdict, pas la durée.
