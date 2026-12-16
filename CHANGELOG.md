@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.22.0 — 2026-12-16
+
+Accueil : Barza au coin du feu. La scène pixel art remplace l'anneau d'XP (maquettes VALIDÉES par Léo : noyer et vignes, rendu « profondeur », sans cadre brodé).
+
+- **Scène** : Barza assise sur une bûche près d'un feu crépitant, sous un noyer, vignes et clocher au loin. Elle suit l'heure du téléphone : jour, crépuscule du matin, crépuscule du soir, nuit (`engine/moment.ts`, calé sur le lever et le coucher du soleil de Chișinău, calcul hors-ligne, testé). Animations « par à-coups » en CSS : flammes sur 3 images, étincelles, lueur, arbre qui bouge, soleil, étoiles et étoile filante, oiseaux, hibou et lucioles. Figées avec la réduction des animations.
+- **Bulle** : fenêtre de dialogue sobre sous la scène, sans couleur ; les bulles de la boutique (papier, brodée, bois) s'y appliquent toujours.
+- **Jauge d'XP** : fine et lumineuse, corail puis ocre doré une fois l'objectif atteint ; plus d'espace entre la bulle et les XP.
+- Une seule scène est chargée à la demande (~16 Ko compressés) ; le générateur est dans `scripts/feu-scene/` (`python3 -I scripts/feu-scene/make-scenes.py`).
+- Retirés de l'accueil : l'anneau et Barza tactile. Les « décors d'accueil » de la boutique n'ont plus d'emplacement visible (à décider).
+
 ## 0.21.0 — 2026-12-16
 
 Ursul et Setilă deviennent jouables : deux nouvelles leçons de grammaire et deux boss de grammaire (15 questions, 12 coups, 3 erreurs, 1 cœur par erreur, coffre à la 1re victoire).
