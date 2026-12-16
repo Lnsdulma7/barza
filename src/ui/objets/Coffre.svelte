@@ -58,7 +58,7 @@
         <div class="it"><span class="ic"><Icone objet={acc(content.accessoire)!} size={28} /></span><span class="t"><b>Accessoire : {acc(content.accessoire)!.nom}</b><span class="muted s13">Rare (1 chance sur 4). À porter dans le vestiaire.</span></span></div>
       {/if}
       {#if content.gel}
-        <div class="it"><span class="ic"><Icone objet={{ icone: 'gel' }} size={28} /></span><span class="t"><b>Gel de série</b><span class="muted s13">Rangé en réserve : il protège ta série un jour manqué.</span></span></div>
+        <div class="it" data-gel role="button" tabindex="0"><span class="ic"><Icone objet={{ icone: 'gel' }} size={28} /></span><span class="t"><b>Gel de série</b><span class="muted s13">Rangé en réserve : il protège ta série un jour manqué.</span></span></div>
       {/if}
     </div>
     <p class="muted s12 center">Sources de coffres : 1re victoire contre un boss, chaque étape du voyage, tous les 7 jours de série.</p>

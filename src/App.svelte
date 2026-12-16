@@ -5,6 +5,8 @@
   import { route } from './ui/router.svelte'
   import TabBar from './ui/TabBar.svelte'
   import UpdatePrompt from './ui/UpdatePrompt.svelte'
+  import GelInfo from './ui/xp/GelInfo.svelte'
+  import { openGel } from './ui/gel.svelte'
   import Accueil from './ui/screens/Accueil.svelte'
   import LireParler from './ui/lire/LireParler.svelte'
   import Histoires from './ui/lire/Histoires.svelte'
@@ -97,6 +99,18 @@
     if (l?.frise && l.frise !== 'damier') root.dataset.frise = l.frise
     else delete root.dataset.frise
     setTimbre(l?.timbre)
+  })
+  // Toucher un gel (élément marqué data-gel) n'importe où ouvre son explication.
+  $effect(() => {
+    const hit = (e: Event) => {
+      const el = (e.target as Element | null)?.closest?.('[data-gel]')
+      if (!el) return
+      if (e instanceof KeyboardEvent && e.key !== 'Enter' && e.key !== ' ') return
+      e.preventDefault(); e.stopPropagation(); openGel()
+    }
+    addEventListener('click', hit, true)
+    addEventListener('keydown', hit, true)
+    return () => { removeEventListener('click', hit, true); removeEventListener('keydown', hit, true) }
   })
   $effect(() => {
     document.documentElement.classList.toggle('reduce-motion', !!$settings?.reduceMotion)
@@ -240,6 +254,7 @@
 {/if}
 
 <UpdatePrompt />
+<GelInfo />
 
 <style>
   main.focus { padding-bottom: 16px; }

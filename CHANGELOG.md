@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.26.2 — 2026-12-16
+
+- **Gel expliqué partout** : toucher un gel (Profil, calendrier : case et légende, bandeau « Un gel a protégé ta série », coffre) ouvre une feuille qui dit comment en avoir : 1 offert tous les 7 jours de série (2 au plus), achat en boutique (300 lei), coffres ; utilisé tout seul pour un jour manqué.
+- **Calendrier** : phrase du bas supprimée (« Les cartes prévues bougent… »).
+
 ## 0.26.1 — 2026-12-16
 
 Plus aucune question ne donne sa réponse (capture de Léo : « ressembler : a semăna cu… » sous « Traduis en roumain »).

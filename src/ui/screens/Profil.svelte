@@ -79,7 +79,7 @@
     <div class="nums">
       <a href="#/profil/calendrier" aria-label="Série de {$xp.streak.streak} jours, record {$xp.streak.record}, {gels} gel{s(gels)} : ouvrir le calendrier">
         <b>{$xp.streak.streak} j</b><span>série</span>
-        <span class="sub">record {$xp.streak.record}{#if gels} · <span style:color={GIVRE}>{gels} gel{s(gels)}</span>{/if}</span>
+        <span class="sub">record {$xp.streak.record}{#if gels} · <span style:color={GIVRE} data-gel role="button" tabindex="0">{gels} gel{s(gels)}</span>{/if}</span>
       </a>
       <div><b>{$xp.total.toLocaleString('fr-FR')}</b><span>XP</span></div>
       {#if hub}
