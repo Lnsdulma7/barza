@@ -159,6 +159,7 @@ export function playMotif(ev: SfxEvent, timbre: Timbre = current): boolean {
     if (motif.frost && timbre !== 'cloche') cloche(c, master, midiToHz(note + 12), t + at + 0.01, vel * 0.35, len * 0.6)
   }
   for (const [n, at, vel, len = 1] of motif.bells ?? []) cloche(c, master, midiToHz(n), t + at, vel, len)
+  for (const [at, f, v] of clacks(motif.rafales ?? [])) clack(c, master, t + at, v * 0.75, f)
   busyUntil = performance.now() + motifDuration(ev, timbre) * 1000
   return true
 }
@@ -168,7 +169,7 @@ export function playMotif(ev: SfxEvent, timbre: Timbre = current): boolean {
  * roumaine parle, le système baisse (« duck ») le son des autres lectures, dont le nôtre. Avant un son de réponse
  * ou de fin, on coupe la voix encore en cours et on laisse au système le temps de rendre le volume.
  */
-const LOUD: ReadonlySet<SfxEvent> = new Set(['juste', 'excellent', 'faux', 'presque', 'combo', 'objectif', 'fin', 'victoire', 'echec', 'etape', 'coffre'])
+const LOUD: ReadonlySet<SfxEvent> = new Set(['juste', 'excellent', 'faux', 'presque', 'combo', 'objectif', 'fin', 'victoire', 'echec', 'etape', 'coffre', 'encouragement'])
 export const DUCK_RELEASE_MS = 160
 async function releaseSpeech(ev: SfxEvent): Promise<void> {
   if (!LOUD.has(ev) || typeof window === 'undefined' || !('speechSynthesis' in window)) return

@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.27.0 — 2026-12-16
+
+Barza t'encourage aux trois quarts (demande de Léo ; expression B « Hourra », son S1 « Claque et élan »).
+
+- **Page plein écran** : Barza surgit du bas, bec ouvert et ailes levées, avec un message en roumain (« Hai, încă puțin! », « Ești aproape! », « Ține-o tot așa! »), le chemin en losanges et « On continue ! ». Elle reste jusqu'à ce qu'on touche l'écran.
+- **Où** : session du jour (pause entre les exercices et les cartes), leçons de grammaire, marches pas à pas, conjugaison (tableau, roulette, choix du temps) : après la réponse n° arrondi(¾ × total), une seule fois par session, jamais au milieu d'une question.
+- **Jamais** : sous 6 questions, au sprint chronométré, en combat de boss. Aucun gain (ni XP ni lei). Le chrono et le sablier de la question suivante ne partent qu'à la fermeture.
+- **Nouvelle expression « Hourra »** (7e humeur de la cigogne, pixel art, ailes qui battent), compatible avec les accessoires.
+- **Son** : « Claque et élan » (deux rafales de claquements de bec, puis quatre notes de bois en suspens), vibration dédiée ; suit les réglages Sons et Vibrations. Animation réduite : fondu sans saut.
+- Règles testées dans tests/encouragement.test.ts.
+
 ## 0.26.1 — 2026-12-16
 
 Plus aucune question ne donne sa réponse (capture de Léo : « ressembler : a semăna cu… » sous « Traduis en roumain »).

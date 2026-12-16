@@ -17,6 +17,8 @@
   import { seededRng, type Verdict } from '../../engine/quiz'
   import Cigogne from '../Cigogne.svelte'
   import Combo from '../xp/Combo.svelte'
+  import EncouragementPage from '../EncouragementPage.svelte'
+  import { shouldEncourage } from '../../engine/encouragement'
   import XpFin from '../xp/XpFin.svelte'
   import { go } from '../router.svelte'
   import { canSpeak, speakRo, stopSpeech } from '../speech'
@@ -227,11 +229,20 @@
     await recordGramAnswer($state.snapshot(q) as GramQuestion, verdict, given)
   }
 
+  let cheered = false
+  let cheer = $state(false)
+  function endCheer() {
+    cheer = false
+    chrono.start() // le temps de réflexion de la question ne compte qu'à partir d'ici
+  }
+
   async function next() {
     if (!q || (!verdict && !cut)) return
     stopSpeech()
     s = cut ? skipGram(s) : answerGram(s, verdict!, !boss)
     reset()
+    // Aux trois quarts, une seule fois, jamais en combat de boss : Barza encourage (pas de gain).
+    if (!boss && shouldEncourage(s.answered, s.total, cheered)) { cheered = true; cheer = true }
     if (boss) {
       bossMood = 'defi'
       bossOver = bossEnd({ hits, errors, asked: s.answered }, s.total)
@@ -369,7 +380,7 @@
     <ObjetsBarre {obj} qKey={verdict || cut ? undefined : q.key} started={s.answered > 0 || !!verdict} lanternOk={q.kind !== 'error-spot'} onlantern={onLantern}
       onsword={boss ? undefined : onSword} place={boss ? undefined : 'grammaire'} />
     {#if obj.has('sablier') && !cut}
-      <Sablier limitMs={sablierMs('gram:' + q.kind)} qKey={q.key} running={!verdict && !gate && !confirmExit} onexpire={onTimeout} />
+      <Sablier limitMs={sablierMs('gram:' + q.kind)} qKey={q.key} running={!verdict && !gate && !confirmExit && !cheer} onexpire={onTimeout} />
     {/if}
 
     <div class="prompt" class:dim={!!verdict && q.kind === 'error-spot'}>
@@ -491,6 +502,10 @@
       <button class="btn secondary block" onclick={quit}>Quitter</button>
     </div>
   {/if}
+{/if}
+
+{#if cheer && !finished}
+  <EncouragementPage reste={s.total - s.answered} onclose={endCheer} />
 {/if}
 
 {#if gate && q && !finished}

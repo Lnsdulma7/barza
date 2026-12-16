@@ -14,6 +14,8 @@ export type SfxEvent =
   | 'ouverture'
   // v0.16.3 (retours vivants) : bonne réponse en série « Excellent » (plus long), paire trouvée, cri de Vulpița.
   | 'excellent' | 'paire' | 'vulpita'
+  // v0.27 : Barza surgit en plein écran aux trois quarts d'une session (« Claque et élan », choisi par Léo le 2026-12-16).
+  | 'encouragement'
 
 export type Timbre = 'bois' | 'tambal' | 'cloche'
 
@@ -28,6 +30,8 @@ export interface Motif {
   octave?: number
   /** Notes jouées en clochette, quel que soit le timbre (son de fin « Clochettes »). */
   bells?: Note[]
+  /** Rafales de claquements de bec, jouées avant les notes (voix de Barza). */
+  rafales?: Rafale[]
 }
 
 export const MOTIFS: Record<SfxEvent, Motif> = {
@@ -49,6 +53,13 @@ export const MOTIFS: Record<SfxEvent, Motif> = {
   paire: { notes: [[84, 0, 0.32, 0.6]] },
   // Vulpița : petit glapissement joueur (clochettes qui sautillent), joué quand elle bondit.
   vulpita: { notes: [[69, 0, 0.35], [76, 0.27, 0.4]], bells: [[88, 0, 0.5, 0.5], [93, 0.09, 0.55, 0.5], [91, 0.18, 0.5, 0.5], [96, 0.27, 0.6, 1.2]] },
+  // « Claque et élan » (S1, choisi par Léo le 2026-12-16) : deux petites rafales de claquements de bec, puis quatre notes de bois
+  // qui montent et restent en suspens (« à suivre »), avec une clochette tenue. Aucun son existant ne lui ressemble.
+  encouragement: {
+    rafales: [{ at: 0, n: 3, rate: 18, f: 2000 }, { at: 0.28, n: 3, rate: 18, f: 2250 }],
+    notes: [[67, 0.55, 0.5], [72, 0.66, 0.55], [76, 0.77, 0.62], [79, 0.9, 0.75, 1.5], [74, 0.9, 0.35, 1.5]],
+    bells: [[91, 0.9, 0.4, 1.4]],
+  },
   // « Clochettes » (V2, choisi par Léo le 2026-12-10) : trois clochettes qui montent, puis un accord Bois avec un voile cristallin.
   fin: { bells: [[79, 0, 0.6], [84, 0.12, 0.65], [88, 0.24, 0.7], [96, 0.44, 0.5, 1.8]], notes: [[72, 0.42, 0.6, 2.2], [79, 0.42, 0.55, 2.2], [84, 0.42, 0.7, 2.4]] },
   // « Point par point » (A, choisi par Léo le 2026-12-10) : une note par rang du losange qui se brode
@@ -80,6 +91,7 @@ export const VIBRATIONS: Record<SfxEvent, number | number[]> = {
   ouverture: 0,
   paire: 30,
   vulpita: [25, 40, 25, 40, 70],
+  encouragement: [20, 30, 20, 30, 20, 90, 40, 40, 120],
 }
 
 /** Vibrations sans son (v0.16.3) : cœur perdu (remplace celle de l'erreur, en plus lourd), boss touché,
@@ -104,6 +116,7 @@ export function motifDuration(ev: SfxEvent, timbre: Timbre): number {
     0,
     ...m.notes.map(([, at, , len = 1]) => at + BASE_DECAY[timbre] * len),
     ...(m.bells ?? []).map(([, at, , len = 1]) => at + BASE_DECAY.cloche * len),
+    ...(m.rafales ?? []).map((r) => r.at + (r.n / r.rate) + 0.06),
   )
 }
 
