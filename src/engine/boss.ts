@@ -37,6 +37,20 @@ export const GRAM_BOSSES: GramBoss[] = [
     intro: { ro: 'Pe cine cauți? Pe mine? Nu mă prinzi tu!', fr: 'Qui cherches-tu ? Moi ? Tu ne m’attraperas pas !' },
     win: { ro: 'Bravo, m-ai prins! Recunosc, ai câștigat.', fr: 'Bravo, tu m’as eu ! Je le reconnais, tu as gagné.' },
   },
+  {
+    id: 'ursul', name: 'Ursul', stage: 'chisinau', stageName: 'Chișinău', title: 'Ursul et les genres',
+    lessons: ['gram.noms.genres-pluriels'],
+    lessonsLabel: 'masculin, féminin, neutre · pluriels',
+    intro: { ro: 'Câte scaune, câte mese? Numără bine!', fr: 'Combien de chaises, combien de tables ? Compte bien !' },
+    win: { ro: 'Hm… ai numărat bine. Treci.', fr: 'Hm… tu as bien compté. Passe.' },
+  },
+  {
+    id: 'setila', name: 'Setilă', stage: 'cricova', stageName: 'Cricova', title: 'Setilă et les relatifs',
+    lessons: ['gram.syntaxe.relatifs'],
+    lessonsLabel: 'care · pe care o · cu care · căruia',
+    intro: { ro: 'Omul care știe tot… ce știi tu?', fr: 'L’homme qui sait tout… et toi, que sais-tu ?' },
+    win: { ro: 'Ai legat bine vorbele. Bravo!', fr: 'Tu as bien relié les mots. Bravo !' },
+  },
 ]
 
 export const GRAM_BOSS_BY_ID = new Map(GRAM_BOSSES.map((b) => [b.id, b]))

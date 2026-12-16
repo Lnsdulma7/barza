@@ -21,6 +21,7 @@ const SUPER = queteFile.cities.map((c) => c.superBoss)
 export const BOSS_NAMES: Record<string, string> = { spiridus: 'Spiridușul', ...Object.fromEntries(SUPER.map((b) => [b.id, b.name])), ...Object.fromEntries([...GRAM_BOSS_BY_ID].map(([k, b]) => [k, b.name])), ...Object.fromEntries(CONJ_BOSS_TEMPS.map((b) => [b.id, b.name])) }
 const BOSS_STAGE: Record<string, string> = {
   ...Object.fromEntries(STAGES.map((s) => [s.boss.id, s.name])),
+  ...Object.fromEntries([...GRAM_BOSS_BY_ID].map(([k, b]) => [k, b.stageName])),
   ...Object.fromEntries(CONJ_BOSS_TEMPS.map((b) => [b.id, STAGES.find((s) => s.id === b.stage)?.name ?? ''])),
   ...Object.fromEntries(queteFile.cities.map((c) => [c.superBoss.id, STAGES.find((s) => s.id === c.stage)?.name ?? ''])),
 }
