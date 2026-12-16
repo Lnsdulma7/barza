@@ -39,6 +39,8 @@
   import { objetIcon } from '../coeurs/store'
   import type { BossReward } from '../../engine/objets'
   import CoeursFin from '../coeurs/CoeursFin.svelte'
+  import EncouragementPage from '../EncouragementPage.svelte'
+  import { shouldEncourage } from '../../engine/encouragement'
   import { heartsRefund } from '../../engine/hearts'
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import { heartsLive } from '../coeurs/store'
@@ -176,6 +178,18 @@
     else void validateSingle(true)
   }
 
+  // Encouragement de Barza aux trois quarts (v0.27) : une fois par exercice, jamais en sprint (le chrono tourne) ni en boss.
+  let cheerShown = false
+  let cheer = $state(false)
+  function maybeCheer(done: number, count: number) {
+    if (mode === 'sprint' || mode === 'boss' || finished) return
+    if (shouldEncourage(done, count, cheerShown)) { cheerShown = true; cheer = true }
+  }
+  function endCheer() {
+    cheer = false
+    chrono.start() // le temps de réflexion ne compte qu'à partir d'ici
+  }
+
   // Pendant un sprint, pas d'interruption : la fenêtre ne s'ouvre qu'avant la première réponse (chrono arrêté).
   let waiting = $derived(mode === 'tableau' ? !cellVerdicts : mode === 'sprint' ? answered === 0 : !verdict)
   $effect(() => {
@@ -194,7 +208,7 @@
     rng = seededRng(Date.now())
     index = 0; correct = 0; answered = 0; combo = 0; bestCombo = 0; misses = []; history = []; lostHearts = 0; reste = undefined; prot = undefined; loot = undefined; obj.reset()
     since = new Date()
-    finished = false; newRecord = false; confirmExit = false
+    finished = false; newRecord = false; confirmExit = false; cheerShown = false; cheer = false
     if (mode === 'tableau') {
       tables = cfg.pairs?.length
         ? cfg.pairs.filter((p) => ctx!.byId.has(p.verbId))
@@ -274,7 +288,7 @@
     prot = undefined
     index += 1
     if (index >= tables.length) finished = true
-    else loadTable()
+    else { loadTable(); maybeCheer(index, tables.length) }
   }
 
   // ————— Formes isolées —————
@@ -343,6 +357,7 @@
     else {
       relaunches = Math.max(relaunches, 0)
       nextPrompt()
+      maybeCheer(index, total)
     }
   }
 
@@ -399,6 +414,7 @@
     reste = undefined
     prot = undefined
     if (index >= total) finished = true
+    else maybeCheer(index, total)
   }
 
   // ————— Clavier et lettres —————
@@ -462,7 +478,7 @@
     <div class="note-obj" role="status"><img src={objetIcon('epee')} alt="" width="22" height="22" /><span><b>Question tranchée à l’épée.</b> Ni XP, ni cœur perdu, ni effet sur la note.</span></div>
   {/if}
   {#if obj.has('sablier') && key}
-    <Sablier limitMs={limit} qKey={key} running={!gate && !confirmExit} onexpire={onTimeout} />
+    <Sablier limitMs={limit} qKey={key} running={!gate && !confirmExit && !cheer} onexpire={onTimeout} />
   {/if}
 {/snippet}
 
@@ -719,6 +735,10 @@
       </div>
     {/if}
   </section>
+{/if}
+
+{#if cheer && !finished}
+  <EncouragementPage reste={Math.max(1, total - index)} onclose={endCheer} />
 {/if}
 
 {#if gate}

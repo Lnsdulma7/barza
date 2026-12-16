@@ -14,6 +14,8 @@
   import { db } from '../../db/db'
   import Session from '../screens/Session.svelte'
   import Cigogne from '../Cigogne.svelte'
+  import EncouragementPage from '../EncouragementPage.svelte'
+  import { ENCOURAGEMENT_MIN } from '../../engine/encouragement'
   import XpFin from '../xp/XpFin.svelte'
   import { allySprite } from '../voyage/assets'
   import { go } from '../router.svelte'
@@ -46,6 +48,7 @@
   let ex = $state<{ missed: Set<string>; right: number; total: number }>({ missed: new Set(), right: 0, total: 0 })
   let nextScene = $state<{ title: string; who: string[] } | null>(null)
   let moreWords = $state(false)
+  let cheer = $state(false)
 
   onMount(async () => {
     const { ctx, plan: p } = await loadJour(!encore)
@@ -100,6 +103,9 @@
     }
     phase = afterExercises()
     if (phase === 'bilan') await toBilan()
+    // Les exercices finis, il reste les cartes et le bilan : Barza encourage une fois (≈ les trois quarts du chemin),
+    // dans la pause entre deux temps, jamais au milieu d'une question. Sauté si la série d'exercices est très courte.
+    else if (r.total >= ENCOURAGEMENT_MIN) cheer = true
   }
 
   async function toBilan() {
@@ -182,6 +188,10 @@
     {/if}
     <button class="btn secondary block" onclick={quit}>Retour à l’accueil</button>
   </section>
+{/if}
+
+{#if cheer && phase === 'cartes'}
+  <EncouragementPage onclose={() => (cheer = false)} />
 {/if}
 
 <style>

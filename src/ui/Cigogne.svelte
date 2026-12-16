@@ -6,14 +6,15 @@
   import fiere from '../assets/cigogne/fiere.svg?raw'
   import endormie from '../assets/cigogne/endormie.svg?raw'
   import triste from '../assets/cigogne/triste.svg?raw'
+  import hourra from '../assets/cigogne/hourra.svg?raw'
   import { liveQuery } from 'dexie'
   import { db } from '../db/db'
   import { ACCESSOIRES, withAccessory } from './accessoires'
   import { cri } from './sfx'
   import { isMartie } from '../engine/succes'
 
-  export type Humeur = 'contente' | 'encourage' | 'surprise' | 'fiere' | 'endormie' | 'triste'
-  const SPRITES: Record<Humeur, string> = { contente, encourage, surprise, fiere, endormie, triste }
+  export type Humeur = 'contente' | 'encourage' | 'surprise' | 'fiere' | 'endormie' | 'triste' | 'hourra'
+  const SPRITES: Record<Humeur, string> = { contente, encourage, surprise, fiere, endormie, triste, hourra }
   const LABELS: Record<Humeur, string> = {
     contente: 'La cigogne est contente',
     encourage: 'La cigogne t’encourage',
@@ -21,6 +22,7 @@
     fiere: 'La cigogne est fière',
     endormie: 'La cigogne dort',
     triste: 'La cigogne est triste',
+    hourra: 'La cigogne lève les ailes pour t’encourager',
   }
 
   // `accessoire` : absent = celui que porte la cigogne (profil), `null` = aucun.
@@ -36,15 +38,17 @@
   let worn = $derived(accessoire === undefined ? $profile?.accessory : accessoire ?? undefined)
   // Le mărțișor se porte en mars seulement (VALIDÉ : « porté tout le mois »).
   let acc = $derived(worn === 'martisor' && accessoire === undefined && !isMartie(new Date()) ? undefined : worn)
+  // « Hourra » a les ailes levées : sa toile est plus large (41×36 au lieu de 32×33), calée sur la même grille.
+  let ratio = $derived(humeur === 'hourra' ? '41 / 36' : '32 / 33')
   let label = $derived(LABELS[humeur] + (acc && acc in ACCESSOIRES ? `, avec ${ACCESSOIRES[acc as keyof typeof ACCESSOIRES].avec ?? 'son ' + ACCESSOIRES[acc as keyof typeof ACCESSOIRES].nom.toLowerCase()}` : ''))
 </script>
 
 {#if touchable}
-  <button class="cigogne touch" class:poke aria-label="{label}. Touche-la pour qu’elle claque du bec." style:width="{taille}px" onclick={touch} onanimationend={() => (poke = false)}>
+  <button class="cigogne touch" class:poke aria-label="{label}. Touche-la pour qu’elle claque du bec." style:width="{taille}px" style:aspect-ratio={ratio} onclick={touch} onanimationend={() => (poke = false)}>
     {@html withAccessory(SPRITES[humeur], acc)}
   </button>
 {:else}
-  <div class="cigogne" role="img" aria-label={label} style:width="{taille}px">
+  <div class="cigogne" role="img" aria-label={label} style:width="{taille}px" style:aspect-ratio={ratio}>
     {@html withAccessory(SPRITES[humeur], acc)}
   </div>
 {/if}
@@ -56,6 +60,11 @@
   @keyframes poke { 0% { transform: none; } 25% { transform: translateY(-10px) rotate(-6deg) scale(1.04, .97); } 55% { transform: rotate(4deg); } 80% { transform: rotate(-2deg); } 100% { transform: none; } }
   .cigogne :global(svg) { width: 100%; height: auto; overflow: visible; image-rendering: pixelated; }
   .cigogne :global(.x-happy) { animation: hop 1.4s ease-in-out infinite; transform-origin: 50% 100%; }
+  .cigogne :global(.x-hourra) { animation: hop .8s ease-in-out infinite; transform-origin: 50% 100%; }
+  .cigogne :global(.x-hourra .wl) { transform-box: fill-box; transform-origin: 100% 100%; animation: flapl .4s ease-in-out infinite alternate; }
+  .cigogne :global(.x-hourra .wr) { transform-box: fill-box; transform-origin: 0 100%; animation: flapr .4s ease-in-out infinite alternate; }
+  @keyframes flapl { to { transform: rotate(14deg); } }
+  @keyframes flapr { to { transform: rotate(-14deg); } }
   .cigogne :global(.x-enc) { animation: hop 2.4s ease-in-out infinite; transform-origin: 50% 100%; }
   .cigogne :global(.x-wow) { animation: jump 2.4s ease-out infinite; transform-origin: 50% 100%; }
   .cigogne :global(.x-proud) { animation: puff 3s ease-in-out infinite; transform-origin: 50% 100%; }
