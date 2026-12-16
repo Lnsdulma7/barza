@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.26.3 — 2026-12-16
+
+Combo plus marqué et victoire plus festive (choix de Léo : A · Explosion, A · Clochettes en fête).
+
+- **Combo « Explosion »** : flash doré, rayons géants, Barza 180 px qui rebondit, gros texte « CINCI LA RÂND ! » qui claque, léger tremblement, deux salves de confettis (170 + 60), compteur 🔥 en haut à droite ; 2,6 s, ne bloque rien. Vibration plus longue. Animations réduites : texte seul, sans mouvement ni confettis.
+- **Victoire de fin d'exercice « Clochettes en fête »** : la montée de clochettes jouée deux fois, grand accord Bois doublé et cascade d'étincelles ; ≈ 2,6 s au lieu de 1,3 s, environ 4 dB plus fort (gain du motif `fin`, compresseur en aval). Vibration allongée.
+
 ## 0.26.2 — 2026-12-16
 
 - **Gel expliqué partout** : toucher un gel (Profil, calendrier : case et légende, bandeau « Un gel a protégé ta série », coffre) ouvre une feuille qui dit comment en avoir : 1 offert tous les 7 jours de série (2 au plus), achat en boutique (300 lei), coffres ; utilisé tout seul pour un jour manqué.

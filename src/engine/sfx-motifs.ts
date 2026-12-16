@@ -28,6 +28,8 @@ export interface Motif {
   octave?: number
   /** Notes jouées en clochette, quel que soit le timbre (son de fin « Clochettes »). */
   bells?: Note[]
+  /** Gain du motif (1 = normal) : « Clochettes en fête » est jouée environ 4 dB plus fort (compresseur en aval). */
+  gain?: number
 }
 
 export const MOTIFS: Record<SfxEvent, Motif> = {
@@ -50,7 +52,11 @@ export const MOTIFS: Record<SfxEvent, Motif> = {
   // Vulpița : petit glapissement joueur (clochettes qui sautillent), joué quand elle bondit.
   vulpita: { notes: [[69, 0, 0.35], [76, 0.27, 0.4]], bells: [[88, 0, 0.5, 0.5], [93, 0.09, 0.55, 0.5], [91, 0.18, 0.5, 0.5], [96, 0.27, 0.6, 1.2]] },
   // « Clochettes » (V2, choisi par Léo le 2026-12-10) : trois clochettes qui montent, puis un accord Bois avec un voile cristallin.
-  fin: { bells: [[79, 0, 0.6], [84, 0.12, 0.65], [88, 0.24, 0.7], [96, 0.44, 0.5, 1.8]], notes: [[72, 0.42, 0.6, 2.2], [79, 0.42, 0.55, 2.2], [84, 0.42, 0.7, 2.4]] },
+  fin: {
+    gain: 1.6,
+    bells: [[79, 0, 0.72], [84, 0.12, 0.74], [88, 0.24, 0.78], [91, 0.36, 0.82], [84, 0.54, 0.74], [88, 0.66, 0.78], [91, 0.78, 0.82], [96, 0.9, 0.9], [96, 1.05, 0.72, 2], [100, 1.17, 0.62, 1.8], [103, 1.29, 0.58, 1.8], [108, 1.43, 0.55, 2], [103, 1.6, 0.45, 1.6], [108, 1.74, 0.4, 1.8]],
+    notes: [[72, 1.05, 0.8, 2.8], [79, 1.05, 0.74, 2.8], [84, 1.05, 0.9, 3], [88, 1.05, 0.62, 3], [84, 1.05, 0.36, 2.2], [91, 1.05, 0.33, 2.2], [96, 1.05, 0.4, 2.4]],
+  },
   // « Point par point » (A, choisi par Léo le 2026-12-10) : une note par rang du losange qui se brode
   // (0, 0,24, 0,40, 0,48 s), un accord quand Barza surgit (0,6 s), une dernière note quand le titre monte.
   ouverture: { notes: [[62, 0, 0.5], [65, 0.24, 0.55], [69, 0.4, 0.6], [74, 0.48, 0.65], [74, 0.6, 0.42, 1.6], [78, 0.6, 0.42, 1.6], [81, 0.6, 0.42, 1.6], [86, 0.92, 0.28, 1.2]] },
@@ -68,7 +74,7 @@ export const VIBRATIONS: Record<SfxEvent, number | number[]> = {
   excellent: [45, 45, 110],
   faux: [110, 60, 170],
   presque: [40, 60, 40],
-  combo: [60, 40, 60, 40, 150],
+  combo: [70, 40, 70, 40, 70, 40, 220],
   objectif: [60, 60, 60, 60, 170],
   gel: [30, 40, 30, 40, 30],
   etape: [70, 60, 70, 60, 190],
@@ -76,7 +82,7 @@ export const VIBRATIONS: Record<SfxEvent, number | number[]> = {
   echec: [90, 60, 140],
   coffre: [90, 50, 60, 50, 150],
   'coffre-boucle': 0,
-  fin: [50, 60, 50, 60, 130],
+  fin: [40, 50, 40, 50, 40, 50, 60, 60, 200],
   ouverture: 0,
   paire: 30,
   vulpita: [25, 40, 25, 40, 70],

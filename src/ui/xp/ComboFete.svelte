@@ -1,6 +1,7 @@
 <script lang="ts">
-  // Combo fêté (v0.16.3, Léo : « Barza trop discret ») : Barza surgit au centre en rebondissant, rayons qui
-  // tournent, étincelles et petite salve de confettis, plus la vibration du combo. 1,8 s, ne bloque rien.
+  // Combo fêté, version « Explosion » (VALIDÉE par Léo le 2026-12-16) : flash doré, rayons géants, Barza
+  // 180 px qui rebondit, gros texte qui « claque », léger tremblement et grosse salve de confettis. 2,6 s,
+  // ne bloque rien (pointer-events: none). Animations réduites : tout apparaît sans mouvement ni confettis.
   import Cigogne from '../Cigogne.svelte'
   import { comboRo } from '../../engine/praise'
   import { confetti } from '../fx/confetti'
@@ -13,38 +14,47 @@
     if (!fire || fire.id === last) return
     last = fire.id
     show = fire
-    confetti({ x: innerWidth / 2, y: innerHeight * 0.42 }, 46)
+    const at = { x: innerWidth / 2, y: innerHeight * 0.42 }
+    confetti(at, 170)
+    setTimeout(() => confetti(at, 60), 220)
     clearTimeout(t)
-    t = setTimeout(() => (show = null), 1800)
+    t = setTimeout(() => (show = null), 2600)
   })
 </script>
 
 {#if show}
   {#key show.id}
     <div class="fete" role="status" aria-label="{show.n} bonnes réponses d’affilée">
-      <div class="rays" aria-hidden="true"></div>
-      <div class="bird"><Cigogne humeur="fiere" taille={128} /></div>
-      <span class="spark s1" aria-hidden="true">✦</span><span class="spark s2" aria-hidden="true">✦</span><span class="spark s3" aria-hidden="true">✦</span>
-      <div class="banner"><span lang="ro" class="ro">{comboRo(show.n)}</span><span class="fr">{show.n} d’affilée</span></div>
+      <div class="shake">
+        <div class="flash" aria-hidden="true"></div>
+        <div class="rays" aria-hidden="true"></div>
+        <div class="bird"><Cigogne humeur="fiere" taille={180} accessoire={null} /></div>
+        <div class="big"><span lang="ro">{comboRo(show.n).toUpperCase().replace('!', ' !')}</span><small>{show.n} bonnes réponses d’affilée</small></div>
+        <div class="n" aria-hidden="true">🔥 {show.n}</div>
+      </div>
     </div>
   {/key}
 {/if}
 
 <style>
-  .fete { position: fixed; left: 50%; top: 38%; z-index: 40; width: 260px; height: 260px; margin: -130px 0 0 -130px; display: grid; place-items: center; pointer-events: none; animation: out 1.8s ease-in forwards; }
-  .rays { position: absolute; inset: 0; border-radius: 50%; background: repeating-conic-gradient(from 0deg, color-mix(in srgb, var(--ocre) 38%, transparent) 0 12deg, transparent 12deg 30deg); mask: radial-gradient(circle, #000 30%, transparent 70%); -webkit-mask: radial-gradient(circle, #000 30%, transparent 70%); animation: spin 1.8s linear, grow .35s ease-out; }
-  .bird { position: relative; animation: pop .55s cubic-bezier(.2, 1.6, .4, 1) both, wiggle .5s .55s ease-in-out 2; }
-  .banner { position: absolute; bottom: 6px; display: flex; flex-direction: column; align-items: center; background: var(--ocre); color: #1c140c; border-radius: 10px; padding: 6px 16px; box-shadow: 0 4px 0 rgba(0,0,0,.35); animation: pop .45s .18s cubic-bezier(.2, 1.6, .4, 1) both; }
-  .ro { font-family: var(--font-title); font-size: 20px; font-weight: 700; line-height: 1.1; }
-  .fr { font-size: 12px; font-weight: 700; }
-  .spark { position: absolute; color: var(--flamme-coeur); font-size: 22px; animation: twinkle .9s ease-in-out infinite; }
-  .s1 { top: 22px; left: 40px; } .s2 { top: 60px; right: 26px; animation-delay: .25s; font-size: 16px; } .s3 { bottom: 70px; left: 22px; animation-delay: .5s; font-size: 14px; }
-  @keyframes pop { 0% { transform: scale(0) rotate(-12deg); opacity: 0; } 70% { transform: scale(1.18) rotate(4deg); opacity: 1; } 100% { transform: scale(1) rotate(0); } }
-  @keyframes wiggle { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-7deg) translateY(-6px); } 75% { transform: rotate(7deg) translateY(-6px); } }
-  @keyframes spin { to { transform: rotate(140deg); } }
-  @keyframes grow { from { transform: scale(.2); opacity: 0; } }
-  @keyframes twinkle { 0%, 100% { transform: scale(.6); opacity: .4; } 50% { transform: scale(1.2); opacity: 1; } }
-  @keyframes out { 0%, 82% { opacity: 1; } 100% { opacity: 0; transform: translateY(-16px); } }
-  :global(.reduce-motion) .fete *, :global(.reduce-motion) .fete { animation-duration: .01s !important; animation-iteration-count: 1 !important; }
-  @media (prefers-reduced-motion: reduce) { .fete *, .fete { animation-duration: .01s !important; animation-iteration-count: 1 !important; } }
+  .fete { position: fixed; inset: 0; z-index: 40; pointer-events: none; overflow: hidden; }
+  .shake { position: absolute; inset: 0; animation: shake .5s ease-out; }
+  .flash { position: absolute; inset: 0; background: radial-gradient(circle at 50% 42%, rgba(255,210,63,.75), rgba(255,140,26,.35) 40%, transparent 70%); animation: flash .5s ease-out forwards; }
+  .rays { position: absolute; left: 50%; top: 42%; width: 130vmax; height: 130vmax; max-width: 900px; max-height: 900px; transform: translate(-50%, -50%); background: repeating-conic-gradient(from 0deg, rgba(255,210,63,.5) 0 8deg, transparent 8deg 20deg); mask: radial-gradient(circle, #000 12%, transparent 60%); -webkit-mask: radial-gradient(circle, #000 12%, transparent 60%); animation: spin 2.6s linear, grow .4s ease-out, fade 2.6s forwards; }
+  .bird { position: absolute; left: 50%; top: 42%; margin: -95px 0 0 -90px; animation: pop .6s cubic-bezier(.2, 1.7, .4, 1) both, bob .5s .6s ease-in-out 3, fade 2.6s forwards; }
+  .big { position: absolute; left: 0; right: 0; top: calc(42% + 110px); text-align: center; font-weight: 900; font-size: clamp(26px, 8vw, 38px); line-height: 1.05; color: #fff; text-shadow: 0 3px 0 #b3401f, 0 0 22px rgba(255,140,26,.9); animation: slam .5s .15s cubic-bezier(.2, 1.8, .4, 1) both, fade 2.6s forwards; }
+  .big small { display: block; margin-top: 8px; font-size: 15px; font-weight: 700; color: var(--flamme-coeur); text-shadow: none; }
+  .n { position: absolute; right: 16px; top: 16px; font-weight: 900; font-size: 26px; color: var(--flamme-coeur); animation: thump .45s ease-out 3, fade 2.6s forwards; }
+  @keyframes pop { 0% { transform: scale(0) rotate(-12deg); opacity: 0; } 70% { transform: scale(1.18) rotate(4deg); opacity: 1; } 100% { transform: scale(1); } }
+  @keyframes slam { 0% { transform: scale(2.6); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+  @keyframes spin { to { transform: translate(-50%, -50%) rotate(160deg); } }
+  @keyframes grow { from { opacity: 0; } }
+  @keyframes fade { 0%, 78% { opacity: 1; } 100% { opacity: 0; } }
+  @keyframes flash { 0% { opacity: 1; } 100% { opacity: 0; } }
+  @keyframes shake { 0%, 100% { transform: none; } 15% { transform: translate(-6px, 3px); } 30% { transform: translate(6px, -3px); } 45% { transform: translate(-4px, -2px); } 60% { transform: translate(4px, 2px); } 80% { transform: translate(-2px, 0); } }
+  @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px) rotate(3deg); } }
+  @keyframes thump { 0% { transform: scale(1.8); } 100% { transform: scale(1); } }
+  :global(.reduce-motion) .fete *, :global(.reduce-motion) .fete { animation: none !important; }
+  :global(.reduce-motion) .fete .flash, :global(.reduce-motion) .fete .rays { display: none; }
+  @media (prefers-reduced-motion: reduce) { .fete *, .fete { animation: none !important; } .flash, .rays { display: none; } }
 </style>
