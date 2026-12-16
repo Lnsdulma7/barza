@@ -12,14 +12,16 @@ import {
 import { seededRng, type Rng } from '../engine/quiz'
 import { dayKey } from '../engine/xp'
 import { db, type BarzaDB } from './db'
+import { CONJ_BOSS_TEMPS } from '../engine/conj-boss'
 import { STAGES } from './journey-data'
 import queteFile from '../../content/quete/quete.json'
 import { loadXpContext } from './xp-data'
 
 const SUPER = queteFile.cities.map((c) => c.superBoss)
-export const BOSS_NAMES: Record<string, string> = { spiridus: 'Spiridușul', ...Object.fromEntries(SUPER.map((b) => [b.id, b.name])), ...Object.fromEntries([...GRAM_BOSS_BY_ID].map(([k, b]) => [k, b.name])) }
+export const BOSS_NAMES: Record<string, string> = { spiridus: 'Spiridușul', ...Object.fromEntries(SUPER.map((b) => [b.id, b.name])), ...Object.fromEntries([...GRAM_BOSS_BY_ID].map(([k, b]) => [k, b.name])), ...Object.fromEntries(CONJ_BOSS_TEMPS.map((b) => [b.id, b.name])) }
 const BOSS_STAGE: Record<string, string> = {
   ...Object.fromEntries(STAGES.map((s) => [s.boss.id, s.name])),
+  ...Object.fromEntries(CONJ_BOSS_TEMPS.map((b) => [b.id, STAGES.find((s) => s.id === b.stage)?.name ?? ''])),
   ...Object.fromEntries(queteFile.cities.map((c) => [c.superBoss.id, STAGES.find((s) => s.id === c.stage)?.name ?? ''])),
 }
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.19.2 — 2026-12-16
+
+Cinq des 8 nouveaux boss d'Apprendre sont jouables, sur la conjugaison : Capra (présent -ez/-esc), Lupul (passé composé), Moș Ene (imparfait), Prâslea (futurs), Baba (impératif). 20 formes à taper, 3 erreurs au plus, 1 cœur par erreur, coffre à la 1re victoire. Route `#/apprendre/conjugaisons/boss-temps/<id>`, tuile de la page du voyage. Restent « bientôt » : Ursul (genres et pluriels), Setilă (relatifs), Gerilă (plus-que-parfait, temps pas encore dans l'app).
+
 ## 0.19.1 — 2026-12-16
 
 Scène finale : une fois le dernier super boss (Ungheni) vaincu, la page du voyage montre les retrouvailles avec Cocostârc.

@@ -213,8 +213,10 @@ export function randomPrompt(verbs: VerbItem[], tenses: TenseId[], rng: Rng, avo
 }
 
 /** Les questions du boss : 20 formes des irréguliers, au présent et au passé composé, sans doublon. */
-export function bossPrompts(verbs: VerbItem[], rng: Rng): FormPrompt[] {
-  const all = verbs.filter((v) => v.boss).flatMap((v) => BOSS_TENSES.filter((t) => hasTense(v, t)).flatMap((t) => slots(v, t).map((_, i) => formPrompt(v, t, i))))
+export function bossPrompts(verbs: VerbItem[], rng: Rng, opts: { tenses?: TenseId[]; keep?: (v: VerbItem) => boolean } = {}): FormPrompt[] {
+  const tenses = opts.tenses ?? BOSS_TENSES
+  const pool = opts.keep ? verbs.filter(opts.keep) : verbs.filter((v) => v.boss)
+  const all = pool.flatMap((v) => tenses.filter((t) => hasTense(v, t)).flatMap((t) => slots(v, t).map((_, i) => formPrompt(v, t, i))))
   return shuffle(all, rng).slice(0, BOSS_SIZE)
 }
 

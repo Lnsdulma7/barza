@@ -31,6 +31,7 @@
   import ConjTemps from './ui/conj/ConjTemps.svelte'
   import ConjSession from './ui/conj/ConjSession.svelte'
   import BossIntro from './ui/conj/BossIntro.svelte'
+  import BossTemps from './ui/conj/BossTemps.svelte'
   import Voyage from './ui/voyage/Voyage.svelte'
   import Etape from './ui/voyage/Etape.svelte'
   import Carnet from './ui/voyage/Carnet.svelte'
@@ -167,6 +168,8 @@
       <ConjTemps tense={route.sub.slice(19)} />
     {:else if route.sub === 'conjugaisons/session'}
       <ConjSession />
+    {:else if route.sub.startsWith('conjugaisons/boss-temps/')}
+      {#key route.sub}<BossTemps bossId={route.sub.slice(24)} />{/key}
     {:else if route.sub.startsWith('conjugaisons/boss')}
       <BossIntro />
     {:else}

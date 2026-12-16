@@ -34,6 +34,7 @@
   import ProtectionMsg from '../objets/Protection.svelte'
   import { ObjetsSession } from '../objets/session.svelte'
   import type { Protection } from '../../engine/objets'
+  import { CONJ_BOSS_TEMPS_BY_ID } from '../../engine/conj-boss'
   import { winBoss } from '../../db/objets-data'
   import { objetIcon } from '../coeurs/store'
   import type { BossReward } from '../../engine/objets'
@@ -205,7 +206,8 @@
       total = choices.length
       picked = undefined; verdict = null
     } else if (mode === 'boss') {
-      prompts = bossPrompts(ctx.verbs, rng)
+      const bt = cfg.bossId ? CONJ_BOSS_TEMPS_BY_ID.get(cfg.bossId) : undefined
+      prompts = bt ? bossPrompts(ctx.verbs, rng, { tenses: bt.tenses, keep: bt.keep }) : bossPrompts(ctx.verbs, rng)
       total = prompts.length
       boss = startBoss()
       bossMood = 'fiere'
@@ -359,8 +361,8 @@
     finished = true
     if (boss.won) {
       bossMood = 'fiere'
-      loot = await winBoss('spiridus')
-      await recordBossWin()
+      loot = await winBoss(cfg?.bossId ?? 'spiridus')
+      if (!cfg?.bossId) await recordBossWin()
     } else {
       // Cigogne triste brièvement après un boss raté, puis elle encourage (décision du 2026-12-09).
       bossMood = 'triste'
@@ -647,7 +649,7 @@
         {@render closeBtn()}
       </div>
       <div class="meta">
-        <span class="meta-l"><span class="muted small12">{mode === 'boss' ? 'Boss : les irréguliers' : 'Roulette · au hasard'}</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={14} />{/if}</span>
+        <span class="meta-l"><span class="muted small12">{mode === 'boss' ? (cfg?.title ?? 'Boss : les irréguliers') : 'Roulette · au hasard'}</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={14} />{/if}</span>
         {#if mode === 'boss'}
           <span class="muted small12">Erreurs <b class="accent-t">{BOSS_HEARTS - boss.hearts}</b> / {BOSS_HEARTS}</span>
         {:else}<Combo {since} />{/if}
