@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.17.1 — 2026-12-16
+
+Grammaire et conjugaison pas à pas dans « Aujourd'hui › Apprendre » (lot 19, proposition A « Petits pas avec Barza », choisie par Léo ; erreurs = 1 cœur partout).
+
+- Chaque notion est découpée en « marches » : Regarder (la notion en une phrase, un exemple d'allié, Barza), puis 6 exercices qui montent doucement (2 avec aide à 2 choix, 2 à 3 choix, 2 à taper), puis Bravo. Une erreur revient une fois en fin de marche ; réussie à 4 sur 6 du premier coup, la marche ne revient plus.
+- 21 marches de grammaire (les 8 leçons) et 18 de conjugaison (être, avoir, -ez, -esc, passé composé, imparfait, futur « o să », subjonctif, impératif, conditionnel), dans content/marches/marches-1.json, relues par un agent indépendant (11 corrections appliquées). Doutes pour un natif : « ora unu », « mi l-a dat ».
+- « Apprendre » de l'accueil lance la prochaine marche de grammaire, puis de conjugaison. Les leçons entières restent dans l'onglet Apprendre.
+- Prochaine étape : les 4 jeux bonus.
 ## 0.17.0 — 2026-12-13
 
 Accueil plus aéré, nouvelle barre de navigation et Profil repensé, d'après les maquettes du lot 20 validées par Léo (accueil A « Respiration », barre N1 « Brodé pixel », fondu montant, Profil P).
@@ -43,6 +51,7 @@ Retours d'exercice plus vivants (demande de Léo du 2026-12-12 ; choix : cœurs 
 - Paires : la tuile trouvée saute et passe au vert avant de griser ; la voix dit le mot roumain une seule fois, au match ; plus de « 4 paires sur 5 ».
 - Consigne et question : Barza pose la consigne dans sa bulle, la question est seule, grande et centrée (quiz, grammaire, conjugaisons, session du jour, récupération des cœurs).
 - Mode Répéter : les 5 étoiles d'auto-évaluation sont retirées (décision de Léo : sans vraie évaluation de la prononciation, elles ne sont pas pertinentes). Le message de la carte « Répéter à voix haute » devient « Pas de notation enregistrée dans ta progression. Ta voix est stockée seulement sur ton téléphone. »
+
 
 ## 0.16.2 — 2026-12-11
 
