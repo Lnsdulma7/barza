@@ -96,10 +96,10 @@
   .st { flex: 1; display: flex; flex-direction: column; min-width: 0; }
   .chg { min-height: 44px; background: none; border: 0; color: var(--ocre); font-weight: 600; font-size: 14px; cursor: pointer; text-decoration: none; display: flex; align-items: center; }
   .opts { display: flex; flex-wrap: wrap; gap: 8px; padding: 10px 0; border-bottom: 1px solid var(--line); }
-  .opt { min-height: 44px; border: 1px solid var(--line); background: var(--surface-2); border-radius: 10px; padding: 0 12px; font-size: 14px; cursor: pointer; }
-  .opt.on { border: 2px solid var(--accent); font-weight: 700; }
+  .opt { min-height: 44px; border: 0; background: var(--surface-2); border-radius: 10px; padding: 0 12px; font-size: 14px; cursor: pointer; }
+  .opt.on { border: 0; background: var(--sel-bg); font-weight: 700; }
   .s12 { font-size: 12px; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .label { font-size: 13px; font-weight: 700; color: var(--text-2); }
   .lock { display: flex; gap: 12px; align-items: center; padding: 10px 12px; }
   .lock .ico { width: 48px; height: 48px; flex: none; display: grid; place-items: center; background: var(--surface-2); border-radius: 10px; filter: grayscale(1) brightness(1.1); opacity: .6; }
   .lock b { color: var(--text-2); }

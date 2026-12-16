@@ -1,4 +1,5 @@
 <script lang="ts">
+  import PixIco from '../progress/PixIco.svelte'
   // C0 · Conjugaisons (sous le sélecteur de L0). Maquette validée le 2026-12-09.
   import { liveQuery } from 'dexie'
   import { loadConjContext } from '../../db/conj-data'
@@ -54,17 +55,17 @@
     </div>
   {/if}
 
-  <div class="cj-label pad">S'entraîner</div>
+  <div class="cj-label cj-sec pad">S'entraîner</div>
   <div class="grid">
     {#each Object.entries(MODES) as [id, m]}
       <button class="tile" onclick={() => (sheet = id as Exclude<ConjMode, 'boss'>)}><span class="t">{m.label}</span><span class="s">{m.sub}</span></button>
     {/each}
-    <div class="tile off" aria-disabled="true"><span class="t">Transformer</span><span class="s">changer de temps</span><span class="cj-badge">bientôt</span></div>
-    <div class="tile off" aria-disabled="true"><span class="t">Repérer</span><span class="s">l'erreur</span><span class="cj-badge">bientôt</span></div>
   </div>
+  <!-- Audit UX/UI : les exercices à venir regroupés en une ligne, plus de tuiles grisées « bientôt ». -->
+  <p class="cj-soon">Bientôt : Transformer (changer de temps) et Repérer l'erreur.</p>
 
   <a class="boss" href="#/apprendre/conjugaisons/boss">
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--ocre)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2 8 12.7 4 8.8 9.5 8z"/></svg>
+    <PixIco name="etoile" size={24} />
     <span class="grow">
       <span class="bt">Boss : les irréguliers</span>
       <span lang="ro" class="muted small">{view.bossVerbs.slice(0, 4).join(', ')}… · prêt à {Math.round(BOSS_UNLOCK * 100)} %</span>
@@ -102,13 +103,11 @@
   .fr { font-size: 14px; }
   .forms { font-size: 14px; }
   .pad { padding: 14px 0 6px; }
-  .grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
-  .tile { display: flex; flex-direction: column; justify-content: center; gap: 2px; min-height: 62px; padding: 8px 10px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; color: var(--text); text-align: left; cursor: pointer; font: inherit; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .tile { display: flex; flex-direction: column; justify-content: center; gap: 2px; min-height: 62px; padding: 8px 10px; background: var(--surface); border: 0; border-radius: 10px; color: var(--text); text-align: left; cursor: pointer; font: inherit; }
   .tile .t { font-size: 14px; font-weight: 700; line-height: 1.2; }
   .tile .s { font-size: 11px; color: var(--text-2); }
-  .tile.off { opacity: .55; cursor: default; }
-  .tile.off .cj-badge { align-self: flex-start; margin-top: 2px; }
-  .boss { margin-top: 8px; display: flex; align-items: center; gap: 12px; padding: 10px 14px; min-height: 44px; background: var(--surface); border: 1px solid var(--ocre); border-radius: 10px; text-decoration: none; color: var(--text); }
+  .boss { margin-top: 8px; display: flex; align-items: center; gap: 12px; padding: 10px 14px; min-height: 44px; background: var(--surface); border: 0; border-radius: 10px; text-decoration: none; color: var(--text); }
   .grow { flex: 1; display: flex; flex-direction: column; gap: 1px; min-width: 0; }
   .bt { font-size: 15px; font-weight: 700; }
   .small { font-size: 12px; }

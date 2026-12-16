@@ -546,7 +546,7 @@
       <span class="count">{progressNow}/{total}</span>
       {@render closeBtn()}
     </div>
-    <div class="meta"><span class="meta-l"><span class="muted small12">{cfg?.title && cfg.title !== 'Tableau' ? `Tableau · ${cfg.title}` : 'Tableau'}</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={14} />{/if}</span><Combo {since} /></div>
+    <div class="meta"><span class="meta-l"><span class="muted small12">{cfg?.title && cfg.title !== 'Tableau' ? `Tableau · ${cfg.title}` : 'Tableau'}</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}</span><Combo {since} /></div>
     <div class="ghost-l"><FantomeChip kind="conjugaison" {since} tick={answered} /></div>
     <ObjetsBarre {obj} qKey={cellVerdicts ? undefined : `t${index}`} started={answered > 0} lanternOk={false} onsword={onSword} place="conjugaison" />
     {@render extras(cellVerdicts ? undefined : `t${index}-${current.id}`, sablierMs('conj-tableau:') * cells.length)}
@@ -605,7 +605,7 @@
       <span class="count">{index}/{total}</span>
       {@render closeBtn()}
     </div>
-    <div class="meta"><span class="meta-l"><span class="muted small12">Choix du temps en contexte</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={14} />{/if}</span><Combo {since} /></div>
+    <div class="meta"><span class="meta-l"><span class="muted small12">Choix du temps en contexte</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}</span><Combo {since} /></div>
     <div class="ghost-l"><FantomeChip kind="conjugaison" {since} tick={answered} /></div>
     <ObjetsBarre {obj} qKey={verdict ? undefined : `c${index}`} started={answered > 0} lanternOk={false} onsword={onSword} place="conjugaison" />
     {@render extras(verdict ? undefined : `c${index}-${q.before}`, sablierMs('conj-choix'))}
@@ -649,7 +649,7 @@
         {@render closeBtn()}
       </div>
       <div class="meta">
-        <span class="meta-l"><span class="muted small12">{mode === 'boss' ? (cfg?.title ?? 'Boss : les irréguliers') : 'Roulette · au hasard'}</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={14} />{/if}</span>
+        <span class="meta-l"><span class="muted small12">{mode === 'boss' ? (cfg?.title ?? 'Boss : les irréguliers') : 'Roulette · au hasard'}</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}</span>
         {#if mode === 'boss'}
           <span class="muted small12">Erreurs <b class="accent-t">{BOSS_HEARTS - boss.hearts}</b> / {BOSS_HEARTS}</span>
         {:else}<Combo {since} />{/if}
@@ -753,7 +753,7 @@
   .progress div { height: 100%; background: var(--ocre); transition: width .3s ease; }
   .count { font-size: 13px; font-weight: 600; color: var(--text-2); }
   .meta { display: flex; justify-content: space-between; align-items: center; min-height: 28px; }
-  .combo { font-size: 13px; font-weight: 700; color: var(--ocre); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; }
+  .combo { font-size: 13px; font-weight: 700; color: var(--ocre); border: 0; border-radius: 999px; padding: 3px 10px; }
   .hearts { display: flex; gap: 4px; }
   .ask { display: flex; flex-direction: column; gap: 6px; padding-top: 8px; }
   /* Proposition B (Léo, 2026-12-12) : sous la bulle de consigne de Barza, la question seule, grande et centrée. */
@@ -766,14 +766,14 @@
   .person { width: 92px; flex: none; white-space: nowrap; font-size: 15px; color: var(--text-2); }
   .row input, .field input { flex: 1; min-width: 0; min-height: 48px; padding: 0 12px; background: var(--surface); color: var(--text); border: 2px solid var(--line); border-radius: 10px; font-size: 18px; }
   .row input:focus, .field input:focus { border-color: var(--ocre); outline: none; }
-  .res { flex: 1; min-height: 48px; display: flex; align-items: center; gap: 8px; padding: 0 12px; border-radius: 10px; font-size: 18px; border: 1px solid var(--juste); background: #1e2a1e; }
-  .res.presque { border-color: var(--ocre); background: var(--surface-2); }
-  .res.faux { border-color: var(--accent); background: #2e1a17; }
+  .res { flex: 1; min-height: 48px; display: flex; align-items: center; gap: 8px; padding: 0 12px; border-radius: 10px; font-size: 18px; border: 0; background: #1e2a1e; }
+  .res.presque { background: var(--presque-bg); color: var(--presque-tx); }
+  .res.faux { background: var(--faux-bg); color: var(--faux-tx); }
   .field { display: flex; flex-direction: column; gap: 6px; }
   .field input { min-height: 56px; font-size: 22px; }
   .bottom { display: flex; flex-direction: column; gap: 10px; padding: 8px 0 calc(8px + env(safe-area-inset-bottom)); }
   .letters { display: flex; gap: 6px; }
-  .letter{ flex: 1; min-height: 48px; background: var(--surface-2); color: var(--text); border: 0; border-radius: 14px; font-size: 20px; font-weight: 600; cursor: pointer; box-shadow: 0 6px 14px -6px rgba(0,0,0,.6); }
+  .letter{ flex: 1; min-height: 48px; background: var(--surface-2); color: var(--text); border: 0; border-radius: 18px; font-size: 20px; font-weight: 600; cursor: pointer; box-shadow: 0 6px 14px -6px rgba(0,0,0,.6); }
   .panel p { margin: 0; }
   .panel-top { display: flex; align-items: center; justify-content: space-between; }
   .score { font-family: var(--font-title); font-size: 22px; font-weight: 700; color: var(--v-tx); }
@@ -804,8 +804,8 @@
   .hist .faux { color: var(--accent); }
   .reels { display: flex; gap: 8px; padding-top: 16px; }
   .reel { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 6px; min-width: 0; }
-  .box { width: 100%; min-height: 88px; display: grid; place-items: center; background: var(--surface); border: 2px solid var(--ocre); border-radius: 12px; padding: 6px; font-family: var(--font-title); font-size: 17px; font-weight: 700; text-align: center; overflow-wrap: anywhere; }
-  .relaunch { align-self: center; min-height: 44px; padding: 0 16px; background: none; border: 1px solid var(--line); border-radius: 999px; color: var(--text-2); font-size: 14px; font-weight: 600; cursor: pointer; }
+  .box { width: 100%; min-height: 88px; display: grid; place-items: center; background: var(--surface); border: 2px solid var(--ocre); border-radius: 10px; padding: 6px; font-family: var(--font-title); font-size: 17px; font-weight: 700; text-align: center; overflow-wrap: anywhere; }
+  .relaunch { align-self: center; min-height: 44px; padding: 0 16px; background: none; border: 0; border-radius: 999px; color: var(--text-2); font-size: 14px; font-weight: 600; cursor: pointer; }
   .relaunch:disabled { opacity: .5; cursor: default; }
   .end-head { display: flex; align-items: center; gap: 14px; padding-top: 8px; }
   .end-title { display: flex; flex-direction: column; gap: 4px; }

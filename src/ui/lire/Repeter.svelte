@@ -343,7 +343,7 @@
   .grow { flex: 1; }
   .c { text-align: center; }
   .col { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .label { font-size: 13px; font-weight: 700; color: var(--text-2); }
   .round { width: 44px; height: 44px; flex: none; display: grid; place-items: center; border-radius: 999px; background: var(--surface); border: 0; color: var(--text); text-decoration: none; }
   .top { display: flex; align-items: center; gap: 10px; }
   .titles { flex: 1; min-width: 0; display: flex; flex-direction: column; }
@@ -352,21 +352,21 @@
   .progress span { display: block; height: 100%; background: var(--ocre); border-radius: 99px; transition: width .3s; }
 
   .rep, .fin { display: flex; flex-direction: column; gap: 14px; min-height: calc(100dvh - 40px - env(safe-area-inset-top)); padding-bottom: calc(12px + env(safe-area-inset-bottom)); }
-  .phrase { margin-top: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 12px; }
+  .phrase { margin-top: 8px; background: var(--surface); border: 0; border-radius: 18px; padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 12px; }
   .spk { display: flex; align-items: center; gap: 10px; }
   .spk img { image-rendering: pixelated; flex: none; }
-  .init { width: 40px; height: 40px; flex: none; border-radius: 99px; background: var(--surface-2); border: 1px solid var(--line); display: grid; place-items: center; font-weight: 700; }
+  .init { width: 40px; height: 40px; flex: none; border-radius: 99px; background: var(--surface-2); border: 0; display: grid; place-items: center; font-weight: 700; }
   .init.leo { background: var(--accent-btn); border-color: var(--accent-btn); color: #fff; }
   .ro { margin: 0; font-family: 'Literata', Georgia, serif; font-size: 22px; line-height: 1.6; color: #efe6da; }
   .frp { font-weight: 600; color: var(--text-2); }
   .fr { font-size: 14px; line-height: 1.45; color: var(--text-2); }
 
   .chips { display: flex; gap: 8px; align-items: center; }
-  .chip { min-height: 36px; min-width: 44px; font-size: 13px; font-weight: 700; color: var(--text-2); background: none; border: 1px solid var(--line); border-radius: 99px; padding: 0 12px; cursor: pointer; }
-  .chip[aria-pressed='true'] { color: var(--text); border-color: var(--ocre); background: var(--surface-2); }
+  .chip { min-height: 36px; min-width: 44px; font-size: 13px; font-weight: 700; color: var(--text-2); background: none; border: 0; border-radius: 99px; padding: 0 12px; cursor: pointer; }
+  .chip[aria-pressed='true'] { color: var(--text); background: var(--sel-bg); }
 
   .step { display: flex; flex-direction: column; align-items: center; gap: 8px; padding-top: 14px; }
-  .listen { width: 72px; height: 72px; border-radius: 99px; background: var(--surface-2); border: 2px solid var(--ocre); display: grid; place-items: center; cursor: pointer; }
+  .listen { width: 72px; height: 72px; border-radius: 99px; background: var(--surface-2); border: 0; display: grid; place-items: center; cursor: pointer; }
   .foot { display: flex; flex-direction: column; gap: 10px; }
   .big { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; }
   .mic { display: flex; align-items: center; justify-content: center; gap: 10px; }
@@ -374,7 +374,7 @@
   .link { background: none; border: 0; color: var(--text-2); font-size: 14px; padding: 10px 4px; text-decoration: underline; cursor: pointer; }
   .link:disabled { opacity: .4; cursor: default; }
   .link.left { align-self: flex-start; }
-  .warn { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; color: var(--text-2); }
+  .warn { margin: 0; background: var(--surface); border: 0; border-radius: 10px; padding: 10px 12px; color: var(--text-2); }
 
   .recz { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; }
   .live { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; color: var(--accent); }
@@ -397,13 +397,13 @@
   .wave span.off { background: var(--line); }
 
   .cmp { display: flex; flex-direction: column; gap: 10px; }
-  .track { display: flex; align-items: center; gap: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px; }
-  .track.on { border-color: var(--ocre); }
-  .track.me.on { border-color: var(--juste); }
+  .track { display: flex; align-items: center; gap: 12px; background: var(--surface); border: 0; border-radius: 18px; padding: 12px; }
+  .track.on { background: var(--sel-bg); }
+  .track.me.on { background: var(--juste-bg); }
   .tp { width: 48px; height: 48px; flex: none; border-radius: 99px; border: 0; display: grid; place-items: center; cursor: pointer; }
   .tp.model { background: var(--ocre); }
   .tp.mine { background: var(--juste); }
-  .both { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; background: none; border: 1px solid var(--line); border-radius: 12px; color: var(--text); font-size: 15px; font-weight: 600; cursor: pointer; }
+  .both { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; background: none; border: 0; border-radius: 10px; color: var(--text); font-size: 15px; font-weight: 600; cursor: pointer; }
   .row2 { display: flex; gap: 10px; }
   .again { flex: 1; min-height: 60px; display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: 700; font-size: 16px; }
   .nextb { flex: 1.4; }

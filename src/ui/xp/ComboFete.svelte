@@ -34,7 +34,7 @@
   .fete { position: fixed; left: 50%; top: 38%; z-index: 40; width: 260px; height: 260px; margin: -130px 0 0 -130px; display: grid; place-items: center; pointer-events: none; animation: out 1.8s ease-in forwards; }
   .rays { position: absolute; inset: 0; border-radius: 50%; background: repeating-conic-gradient(from 0deg, color-mix(in srgb, var(--ocre) 38%, transparent) 0 12deg, transparent 12deg 30deg); mask: radial-gradient(circle, #000 30%, transparent 70%); -webkit-mask: radial-gradient(circle, #000 30%, transparent 70%); animation: spin 1.8s linear, grow .35s ease-out; }
   .bird { position: relative; animation: pop .55s cubic-bezier(.2, 1.6, .4, 1) both, wiggle .5s .55s ease-in-out 2; }
-  .banner { position: absolute; bottom: 6px; display: flex; flex-direction: column; align-items: center; background: var(--ocre); color: #1c140c; border-radius: 12px; padding: 6px 16px; box-shadow: 0 4px 0 rgba(0,0,0,.35); animation: pop .45s .18s cubic-bezier(.2, 1.6, .4, 1) both; }
+  .banner { position: absolute; bottom: 6px; display: flex; flex-direction: column; align-items: center; background: var(--ocre); color: #1c140c; border-radius: 10px; padding: 6px 16px; box-shadow: 0 4px 0 rgba(0,0,0,.35); animation: pop .45s .18s cubic-bezier(.2, 1.6, .4, 1) both; }
   .ro { font-family: var(--font-title); font-size: 20px; font-weight: 700; line-height: 1.1; }
   .fr { font-size: 12px; font-weight: 700; }
   .spark { position: absolute; color: var(--flamme-coeur); font-size: 22px; animation: twinkle .9s ease-in-out infinite; }

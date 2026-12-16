@@ -58,12 +58,12 @@
   .fin { display: flex; flex-direction: column; gap: 12px; min-height: calc(100dvh - 40px); }
   .head { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; padding-top: 24px; }
   .head h1 { margin: 0; font-size: 30px; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+  .label { font-size: 13px; font-weight: 700; }
   .ocre { color: var(--ocre); }
   .s14 { font-size: 14px; }
   .s13 { font-size: 13px; }
   .stage { display: flex; justify-content: center; align-items: flex-end; gap: 6px; }
-  .souvenir { width: 76px; height: 76px; margin-bottom: 8px; display: grid; place-items: center; background: var(--surface); border: 2px solid var(--ocre); border-radius: 12px; box-shadow: inset 0 0 0 3px var(--surface), inset 0 0 0 4px rgba(239, 106, 92, .55); }
+  .souvenir { width: 76px; height: 76px; margin-bottom: 8px; display: grid; place-items: center; background: var(--surface); border: 0; border-radius: 10px; box-shadow: inset 0 0 0 3px var(--surface), inset 0 0 0 4px rgba(239, 106, 92, .55); }
   .souvenir img, .px { image-rendering: pixelated; }
   .row { display: flex; align-items: center; gap: 8px; padding: 10px 14px; font-size: 14px; }
   .words { display: flex; flex-direction: column; gap: 6px; padding: 12px 14px; line-height: 1.4; }

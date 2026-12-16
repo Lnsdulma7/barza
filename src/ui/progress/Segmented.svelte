@@ -17,7 +17,7 @@
   .seg { display: flex; background: var(--surface-2); border-radius: 10px; padding: 4px; }
   label {
     flex: 1; text-align: center; padding: 9px 0; min-height: 40px; box-sizing: border-box;
-    font-size: 14px; font-weight: 600; color: var(--text-2); border-radius: 8px; cursor: pointer;
+    font-size: 14px; font-weight: 600; color: var(--text-2); border-radius: 10px; cursor: pointer;
     position: relative;
   }
   label.on { color: var(--text); font-weight: 700; background: var(--bg); }

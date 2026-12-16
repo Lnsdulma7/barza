@@ -72,5 +72,5 @@
   .ocre { color: var(--ocre); }
   .ok { margin: 0; color: var(--ocre); }
   .s13 { font-size: 13px; line-height: 1.4; }
-  .fam { margin: 10px 0 0; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .fam { margin: 14px 0 0; font-size: 17px; font-weight: 700; color: var(--text); }
 </style>

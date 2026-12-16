@@ -163,7 +163,7 @@
   .grow { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
   .xs { font-size: 12px; }
   .center { text-align: center; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); margin-top: 4px; }
+  .label { font-size: 13px; font-weight: 700; color: var(--text-2); margin-top: 4px; }
 
   .md { font-size: 15px; line-height: 1.55; }
   .md.small { font-size: 14px; line-height: 1.45; }
@@ -171,24 +171,24 @@
   .md :global(p:last-child) { margin-bottom: 0; }
   .md :global(strong) { color: var(--ocre); }
   .md :global(ul) { margin: 0 0 .6em; padding-left: 1.2em; }
-  .md :global(table) { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; margin: 0 0 .6em; font-size: 14px; }
+  .md :global(table) { width: 100%; border-collapse: collapse; background: var(--surface); border: 0; border-radius: 10px; overflow: hidden; margin: 0 0 .6em; font-size: 14px; }
   .md :global(th), .md :global(td) { text-align: left; padding: 7px 8px; border-top: 1px solid var(--line); vertical-align: top; }
   .md :global(thead th) { border-top: 0; font-size: 12px; color: var(--text-2); font-weight: 600; }
   .md :global(tbody th) { font-size: 13px; color: var(--text-2); font-weight: 500; }
   .before { margin: 0; font-size: 14px; line-height: 1.5; }
   .before a { color: var(--text); }
 
-  .ex { display: flex; align-items: center; gap: 12px; padding: 10px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+  .ex { display: flex; align-items: center; gap: 12px; padding: 10px 12px; background: var(--surface); border: 0; border-radius: 10px; }
   .ro { font-size: 16px; font-weight: 600; line-height: 1.5; }
   .fr { font-size: 13px; }
   .w { background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; border-bottom: 1px dotted var(--text-2); }
-  .listen { flex: none; width: 40px; height: 40px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); display: grid; place-items: center; cursor: pointer; padding: 0; }
+  .listen { flex: none; width: 40px; height: 40px; border-radius: 999px; background: var(--surface-2); border: 0; display: grid; place-items: center; cursor: pointer; padding: 0; }
 
   .pitfall { display: flex; gap: 10px; padding: 10px 12px; background: var(--surface-2); border-radius: 10px; }
   .pitfall svg { flex: none; margin-top: 3px; }
-  .mdnote { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; }
+  .mdnote { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border: 0; border-radius: 10px; }
   .mdnote p { margin: 0; font-size: 14px; line-height: 1.45; }
-  .badge { flex: none; font-size: 11px; font-weight: 700; color: #1c140c; background: var(--ocre); border-radius: 6px; padding: 1px 6px; margin-top: 2px; }
+  .badge { flex: none; font-size: 11px; font-weight: 700; color: #1c140c; background: var(--ocre); border-radius: 10px; padding: 1px 6px; margin-top: 2px; }
 
   /* Collé à la barre d'onglets, sur fond plein : le texte ne passe plus entre le bouton et la barre (audit UX, option A). */
   .bottom { position: sticky; bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 6px; padding: 12px 0 10px; background: var(--bg); box-shadow: 0 -18px 18px -6px var(--bg); }

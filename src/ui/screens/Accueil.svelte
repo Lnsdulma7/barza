@@ -234,23 +234,23 @@
   /* Accueil A « Respiration » (lot 20, VALIDÉ le 2026-12-12) : plus d'espace, un petit titre par bloc, ~2 écrans. */
   .home { display: flex; flex-direction: column; gap: 14px; padding-bottom: 24px; min-height: calc(100dvh - var(--tabbar-h) - 48px - env(safe-area-inset-top)); }
   .head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 2px; min-height: 44px; }
-  .avatar { width: 44px; height: 44px; flex: none; border-radius: 999px; background: var(--surface); border: 1.5px solid var(--ocre); display: grid; place-items: center; overflow: hidden; }
+  .avatar { width: 44px; height: 44px; flex: none; border-radius: 999px; background: var(--surface); border: 0; display: grid; place-items: center; overflow: hidden; }
   .avatar :global(svg), .avatar :global(img) { margin-top: 12px; }
   .hello { display: flex; flex-direction: column; gap: 2px; min-width: 0; margin-top: 10px; }
   .frise { margin-bottom: 12px; }
-  .lab { margin-top: 34px; margin-bottom: -4px; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .lab { margin-top: 34px; margin-bottom: -4px; font-size: 17px; font-weight: 700; color: var(--text); }
   .sec { display: flex; flex-direction: column; }
   .home > .ruban { margin-top: 2px; }
   .home :global(.fil) { margin-top: 18px; }
   .hello h1 { margin: 0; font-size: 24px; font-weight: 700; }
   .pills { display: flex; gap: 8px; flex: none; }
-  .pill { display: flex; align-items: center; gap: 4px; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 10px; font-weight: 700; font-size: 14px; }
-  .pill.hi { border-color: var(--ocre); }
+  .pill { display: flex; align-items: center; gap: 4px; background: var(--surface); border: 0; border-radius: 999px; padding: 6px 10px; font-weight: 700; font-size: 14px; }
+  .pill.hi { background: var(--sel-bg); }
   a.pill { color: var(--text); text-decoration: none; min-height: 36px; box-sizing: border-box; }
   .s13 { font-size: 13px; line-height: 1.4; }
   .s14 { font-size: 14px; line-height: 1.45; }
-  .notice { display: flex; gap: 12px; align-items: flex-start; background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--ocre); border-radius: var(--radius-s); padding: 12px 14px; }
-  .notice.gel { border-left-color: #8fcbea; background: #1d2328; }
+  .notice { display: flex; gap: 12px; align-items: flex-start; background: color-mix(in srgb, var(--ocre) 10%, var(--surface)); border: 0; border-radius: var(--radius-s); padding: 12px 14px; }
+  .notice.gel { background: #1d2328; }
   .notice svg { flex: none; margin-top: 2px; }
   .n-txt { display: flex; flex-direction: column; gap: 4px; }
   .n-t { font-size: 15px; font-weight: 700; }
@@ -270,14 +270,14 @@
   .p-txt { display: flex; flex-direction: column; gap: 4px; }
   .p-big { font-family: var(--font-title); font-size: 22px; font-weight: 700; }
   .open { display: flex; flex-direction: column; gap: 6px; padding: 12px 14px; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .label { font-size: 13px; font-weight: 700; color: var(--text-2); }
   /* Barza dans l'anneau de l'objectif, la bulle à côté : pas de cadre. */
-  .today { display: flex; flex-direction: column; gap: 4px; text-align: left; background: var(--accent-btn); color: #fff; border: 0; border-radius: 16px; padding: 18px 20px; box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 4px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); cursor: pointer; }
+  .today { display: flex; flex-direction: column; gap: 4px; text-align: left; background: var(--accent-btn); color: #fff; border: 0; border-radius: 18px; padding: 18px 20px; box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 4px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); cursor: pointer; }
   .today:active { transform: translateY(3px); box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 1px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); }
   .t-t { font-family: var(--font-title); font-size: 22px; font-weight: 700; }
   .t-s { font-size: 14px; font-weight: 600; opacity: .85; }
   a.more { text-decoration: none; }
-  .more { display: flex; align-items: center; gap: 12px; text-align: left; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-s); padding: 14px; min-height: 44px; color: var(--text); cursor: pointer; }
+  .more { display: flex; align-items: center; gap: 12px; text-align: left; background: var(--surface); border: 0; border-radius: var(--radius-s); padding: 14px; min-height: 44px; color: var(--text); cursor: pointer; }
   .m-txt { flex: 1; display: flex; flex-direction: column; gap: 2px; }
   .m-t { font-size: 15px; font-weight: 600; }
   /* En bas, à portée de pouce : Jeu du jour (vert vigne) et étape du voyage. */

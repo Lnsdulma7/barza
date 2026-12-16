@@ -86,13 +86,13 @@
   .list { display: flex; flex-direction: column; padding: 4px 0; }
   .label {
     margin: 0; padding: 12px 14px 4px; font-family: var(--font-text);
-    font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2);
+    font-size: 13px; font-weight: 700; color: var(--text-2);
   }
   .goal { display: flex; gap: 12px; padding: 10px 14px; align-items: flex-start; cursor: pointer; position: relative; min-height: 44px; }
   .goal input { position: absolute; opacity: 0; width: 1px; height: 1px; }
   .goal:has(input:focus-visible) .box { outline: 3px solid var(--ocre); outline-offset: 2px; }
   .box {
-    width: 22px; height: 22px; margin-top: 1px; border-radius: 6px; flex: none;
+    width: 22px; height: 22px; margin-top: 1px; border-radius: 10px; flex: none;
     display: flex; align-items: center; justify-content: center; border: 2px solid var(--line);
   }
   .box.on { background: var(--ocre); border-color: var(--ocre); }

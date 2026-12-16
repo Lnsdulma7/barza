@@ -61,7 +61,7 @@
   .icon { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; cursor: pointer; }
   .hero { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; }
   .hero h1 { margin: 0; font-size: 30px; font-weight: 700; color: var(--ocre); }
-  .kicker { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ocre); }
+  .kicker { font-size: 13px; font-weight: 700; color: var(--ocre); }
   .facts { display: flex; flex-direction: column; padding: 4px 14px; }
   .facts > div { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
   .facts > div.last { border-bottom: 0; }

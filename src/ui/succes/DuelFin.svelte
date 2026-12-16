@@ -35,8 +35,8 @@
 
 <style>
   .duel { padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; }
-  .duel.won { border: 1.5px solid var(--ocre); }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .duel.won { border: 0; }
+  .label { font-size: 13px; font-weight: 700; color: var(--text-2); }
   .ocre { color: var(--ocre); }
   .s12 { font-size: 12px; }
   .s13 { font-size: 13px; line-height: 1.4; }

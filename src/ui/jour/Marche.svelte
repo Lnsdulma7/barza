@@ -164,7 +164,7 @@
   </div>
   <div class="ctx">
     <span>Aujourd’hui · {isConj ? 'conjugaison' : 'grammaire'} · {m?.title}</span>
-    {#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={14} />{/if}
+    {#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}
   </div>
 {/snippet}
 
@@ -307,15 +307,15 @@
   .rung.done { background: var(--ocre); color: #1c140c; border-color: var(--ocre); }
   .rung.cur { background: var(--surface-2); color: var(--text); border: 2px solid var(--ocre); }
   .row-b { display: flex; gap: 12px; align-items: flex-start; margin-top: 8px; }
-  .bubble { flex: 1; background: var(--surface-2); border-radius: 14px; padding: 11px 14px; font-size: 15px; line-height: 1.4; }
+  .bubble { flex: 1; background: var(--surface-2); border-radius: 18px; padding: 11px 14px; font-size: 15px; line-height: 1.4; }
   .show { display: flex; flex-direction: column; gap: 12px; padding: 18px; border-radius: 18px; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ocre); }
+  .label { font-size: 13px; font-weight: 700; color: var(--ocre); }
   .show-row { display: flex; flex-direction: column; gap: 2px; }
   .show-ro { font-family: var(--font-title); font-size: 26px; font-weight: 700; }
   .hi { color: var(--accent); }
   .pattern { display: grid; grid-template-columns: 80px 1fr; row-gap: 8px; font-size: 20px; align-items: baseline; }
   .form { font-weight: 700; }
-  .ally { display: flex; align-items: center; gap: 10px; background: var(--surface-2); border-radius: 12px; padding: 10px 12px; }
+  .ally { display: flex; align-items: center; gap: 10px; background: var(--surface-2); border-radius: 10px; padding: 10px 12px; }
   .ally img { image-rendering: pixelated; }
   .tipline { margin: 0; line-height: 1.4; }
   .prompt { display: flex; flex-direction: column; gap: 8px; padding-top: 12px; }
@@ -325,16 +325,16 @@
   .choice{ flex: 1; min-width: 90px; min-height: 60px; border-radius: 18px; background: var(--surface); border: 0; color: var(--text); font-size: 17px; font-weight: 600; cursor: pointer; box-shadow: 0 10px 24px -10px rgba(0,0,0,.65); }
   .choice.sel{ background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--accent-soft); box-shadow: 0 12px 26px -10px color-mix(in srgb, var(--accent) 55%, transparent); }
   .field { display: flex; flex-direction: column; gap: 4px; }
-  .field input { min-height: 52px; font-size: 20px; padding: 0 14px; border-radius: 12px; border: 2px solid var(--line); background: var(--surface); color: var(--text); }
+  .field input { min-height: 52px; font-size: 20px; padding: 0 14px; border-radius: 10px; border: 2px solid var(--line); background: var(--surface); color: var(--text); }
   .letters { display: flex; gap: 8px; }
-  .letter{ flex: 1; min-height: 48px; background: var(--surface-2); color: var(--text); border: 0; border-radius: 14px; font-size: 20px; font-weight: 600; cursor: pointer; box-shadow: 0 6px 14px -6px rgba(0,0,0,.6); }
+  .letter{ flex: 1; min-height: 48px; background: var(--surface-2); color: var(--text); border: 0; border-radius: 18px; font-size: 20px; font-weight: 600; cursor: pointer; box-shadow: 0 6px 14px -6px rgba(0,0,0,.6); }
   .actions { display: flex; flex-direction: column; gap: 6px; }
   .combo:empty { display: none; }
   .dunno { background: none; border: 0; color: var(--text-2); font-size: 14px; min-height: 40px; cursor: pointer; text-decoration: underline; }
   .pair { display: flex; align-items: center; gap: 10px; }
   .strike { text-decoration: line-through; }
   .tip { margin: 0; }
-  .listen { width: 44px; height: 44px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); cursor: pointer; }
+  .listen { width: 44px; height: 44px; border-radius: 999px; background: var(--surface-2); border: 0; cursor: pointer; }
   .end-head { display: flex; gap: 14px; align-items: center; padding-top: 24px; }
   .end-title { display: flex; flex-direction: column; gap: 2px; }
   .small { font-size: 13px; }

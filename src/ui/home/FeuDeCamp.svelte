@@ -101,11 +101,11 @@
 <style>
   .feu { display: flex; flex-direction: column; padding: 2px 0 4px; }
   /* Réserve la hauteur pendant le chargement de la scène (pas de saut de page). */
-  .scn { position: relative; line-height: 0; border-radius: 16px; overflow: hidden; aspect-ratio: 2.1 / 1; background: var(--surface); }
+  .scn { position: relative; line-height: 0; border-radius: 18px; overflow: hidden; aspect-ratio: 2.1 / 1; background: var(--surface); }
   /* Zone tactile sur Barza : la scène 120 × 84 est rognée en bandeau (audit UX, option A) :
      on voit 57 lignes à partir de la 18e, Barza y occupe environ 26 % à 85 % de la hauteur. */
   .hit { position: absolute; left: 33%; top: 24%; width: 31%; height: 62%; background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
-  .hit:focus-visible { outline: 2px solid var(--ocre); outline-offset: -2px; border-radius: 8px; }
+  .hit:focus-visible { outline: 2px solid var(--ocre); outline-offset: -2px; border-radius: 10px; }
   /* Saut « par à-coups », comme le reste de la scène. */
   .poke :global(.stork) { animation: feu-poke .5s steps(1) 1 !important; }
   :global(:root.reduce-motion) .poke :global(.stork) { animation: none !important; }
@@ -115,14 +115,14 @@
   .scn :global(svg.sc) { width: 100%; height: auto; display: block; margin-top: -15%; image-rendering: pixelated; }
   /* Phrase de Barza : une simple ligne sous la scène (audit UX, option A). Les bulles de la boutique gardent une forme de bulle. */
   .rpg { margin: 10px 2px 0; color: var(--text-2); font: 400 15px/1.45 var(--font-text); }
-  .rpg:is(.bulle-papier, .bulle-brodee, .bulle-bois) { padding: 9px 13px; border-radius: 12px; background: var(--surface); }
+  .rpg:is(.bulle-papier, .bulle-brodee, .bulle-bois) { padding: 9px 13px; border-radius: 10px; background: var(--surface); }
   .rpg p { margin: 0; }
   .rpg b { font-weight: 800; color: var(--text); }
   .xpbox { margin: 12px 2px 0; }
   .top { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 6px; min-height: 24px; }
   .num b { font: 700 20px/1 var(--font-title); letter-spacing: -.02em; color: var(--text); }
   .num span { font: 600 12px var(--font-text); color: var(--text-2); margin-left: 6px; }
-  .chip { font: 700 11px var(--font-text); color: #ffe2b0; background: #e9b87222; border: 1px solid #e9b87255; border-radius: 999px; padding: 4px 9px; }
+  .chip { font: 700 11px var(--font-text); color: #ffe2b0; background: #e9b87222; border: 0; border-radius: 999px; padding: 4px 9px; }
   .trk { position: relative; height: 8px; border-radius: 999px; background: #ffffff0d; box-shadow: inset 0 0 0 1px #ffffff12; }
   .gf { position: absolute; left: 0; top: 0; bottom: 0; width: var(--p); border-radius: 999px; overflow: hidden; background: linear-gradient(90deg, #c4402f, #ef6a5c 65%, #ff9d7e); box-shadow: 0 0 16px #ef6a5c77; transition: width .9s cubic-bezier(.2, .8, .2, 1); }
   .gf::before { content: ''; position: absolute; left: 6px; right: 6px; top: 1px; height: 2px; border-radius: 2px; background: #ffffff55; }

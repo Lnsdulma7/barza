@@ -69,7 +69,7 @@
   .right { color: var(--text); }
   .train {
     align-self: flex-start; min-height: 44px; padding: 0 14px; background: var(--surface-2); color: var(--text);
-    border: 1px solid var(--line); border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer;
+    border: 0; border-radius: 10px; font-size: 13px; font-weight: 600; cursor: pointer;
   }
   .empty p { margin: 0 0 6px; }
   .small13 { font-size: 13px; line-height: 1.45; }

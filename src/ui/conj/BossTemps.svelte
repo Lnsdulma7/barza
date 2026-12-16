@@ -54,7 +54,7 @@
   .boss { display: flex; flex-direction: column; gap: 12px; min-height: calc(100dvh - 40px - env(safe-area-inset-top)); }
   .hero { display: flex; flex-direction: column; align-items: center; gap: 6px; padding-top: 16px; }
   .px { image-rendering: pixelated; }
-  .kicker { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--ocre); }
+  .kicker { font-size: 13px; font-weight: 700; color: var(--ocre); }
   .hero h1 { margin: 0; font-size: 30px; font-weight: 700; }
   .center { text-align: center; font-size: 14px; }
   .facts { padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; }

@@ -48,27 +48,34 @@ export interface Succes {
   aide: string
   stat: keyof SuccesStats
   seuils: [number, number, number]
+  /** Mesure au singulier (0 ou 1). */
+  mesure1: string
   /** Accessoire d'exploit donné à un niveau. */
   accessoire?: { niveau: Niveau; value: string }
 }
 
+/** Mesure accordée au nombre (audit UX/UI : « 0 / 1 boss vaincu », « 3 boss vaincus »). */
+export function mesure(s: Succes, n: number): string {
+  return n > 1 ? s.mesure : s.mesure1
+}
+
 export const SUCCES: Succes[] = [
-  { id: 'fidele', famille: 'serie', nom: 'Fidèle', mesure: 'jours de série', aide: 'Ta plus longue série de jours validés (100 XP ou plus).', stat: 'bestStreak', seuils: [7, 30, 100], accessoire: { niveau: 1, value: 'caciula' } },
-  { id: 'objectif', famille: 'serie', nom: 'Objectif tenu', mesure: 'objectifs du jour atteints', aide: 'Chaque jour où tu atteins ton objectif d’XP.', stat: 'goals', seuils: [10, 50, 200] },
-  { id: 'mots', famille: 'memoire', nom: 'Mots en poche', mesure: 'mots maîtrisés', aide: 'Un mot est maîtrisé quand sa carte revient à 21 jours ou plus.', stat: 'masteredWords', seuils: [30, 100, 300], accessoire: { niveau: 1, value: 'couronne' } },
-  { id: 'sangsues', famille: 'memoire', nom: 'Sangsues domptées', mesure: 'cartes difficiles devenues maîtrisées', aide: 'Une carte souvent ratée (point faible) qui finit maîtrisée.', stat: 'leechesTamed', seuils: [1, 5, 20] },
-  { id: 'rattrapage', famille: 'memoire', nom: 'Rattrapage', mesure: 'anciennes erreurs réussies', aide: 'Une réponse juste sur un élément raté un jour précédent.', stat: 'catchUps', seuils: [10, 50, 200] },
-  { id: 'lecons', famille: 'grammaire', nom: 'Leçons acquises', mesure: 'leçons de grammaire acquises', aide: 'Une leçon est acquise quand 80 % de ses exercices sont réussis au dernier essai.', stat: 'lessons', seuils: [3, 8, 15] },
-  { id: 'sans-faute', famille: 'grammaire', nom: 'Sans faute', mesure: 'leçons ou rappels sans erreur', aide: 'Des exercices de grammaire terminés sans aucune erreur au premier essai.', stat: 'perfectLessons', seuils: [1, 10, 30] },
-  { id: 'verbes', famille: 'conj', nom: 'Verbes domptés', mesure: 'verbes avec un temps maîtrisé', aide: 'Un verbe compte dès qu’un de ses temps revient à 21 jours ou plus.', stat: 'verbs', seuils: [10, 30, 80] },
-  { id: 'sprint', famille: 'conj', nom: 'Sprinteur', mesure: 'bonnes réponses au sprint (record)', aide: 'Ton record de bonnes réponses en 60 secondes.', stat: 'sprint', seuils: [15, 25, 35] },
-  { id: 'route', famille: 'voyage', nom: 'Route moldave', mesure: 'étapes atteintes', aide: 'Les étapes du voyage, de Chișinău à Ungheni.', stat: 'stages', seuils: [2, 4, 8] },
-  { id: 'boss', famille: 'voyage', nom: 'Chasseur de boss', mesure: 'boss vaincus', aide: 'Chaque boss battu au moins une fois.', stat: 'bosses', seuils: [1, 3, 6], accessoire: { niveau: 0, value: 'raisin' } },
-  { id: 'carnet', famille: 'voyage', nom: 'Carnet d’adresses', mesure: 'alliés rencontrés', aide: 'Les alliés rencontrés en route (carnet de famille).', stat: 'allies', seuils: [2, 4, 6] },
-  { id: 'parfait', famille: 'exploit', nom: 'Note parfaite', mesure: 'notes S+', aide: 'Une fin d’exercice notée S+ : sans faute et au bon rythme.', stat: 'splus', seuils: [1, 10, 50] },
-  { id: 'combo', famille: 'exploit', nom: 'Enchaînement', mesure: 'bonnes réponses d’affilée (record)', aide: 'Ton meilleur combo de bonnes réponses.', stat: 'combo', seuils: [10, 20, 30] },
-  { id: 'fantome', famille: 'exploit', nom: 'Plus fort que le fantôme', mesure: 'records battus', aide: 'Chaque fois que tu bats ton fantôme (ton record sur ce type d’exercice).', stat: 'records', seuils: [1, 10, 30] },
-  { id: 'vulpita', famille: 'exploit', nom: 'Amie de Vulpița', mesure: 'jeux du jour gagnés', aide: 'Les jours où tu gagnes le jeu du jour.', stat: 'minigames', seuils: [5, 30, 100] },
+  { id: 'fidele', famille: 'serie', nom: 'Fidèle', mesure1: 'jour de série', mesure: 'jours de série', aide: 'Ta plus longue série de jours validés (100 XP ou plus).', stat: 'bestStreak', seuils: [7, 30, 100], accessoire: { niveau: 1, value: 'caciula' } },
+  { id: 'objectif', famille: 'serie', nom: 'Objectif tenu', mesure1: 'objectif du jour atteint', mesure: 'objectifs du jour atteints', aide: 'Chaque jour où tu atteins ton objectif d’XP.', stat: 'goals', seuils: [10, 50, 200] },
+  { id: 'mots', famille: 'memoire', nom: 'Mots en poche', mesure1: 'mot maîtrisé', mesure: 'mots maîtrisés', aide: 'Un mot est maîtrisé quand sa carte revient à 21 jours ou plus.', stat: 'masteredWords', seuils: [30, 100, 300], accessoire: { niveau: 1, value: 'couronne' } },
+  { id: 'sangsues', famille: 'memoire', nom: 'Sangsues domptées', mesure1: 'carte difficile devenue maîtrisée', mesure: 'cartes difficiles devenues maîtrisées', aide: 'Une carte souvent ratée (point faible) qui finit maîtrisée.', stat: 'leechesTamed', seuils: [1, 5, 20] },
+  { id: 'rattrapage', famille: 'memoire', nom: 'Rattrapage', mesure1: 'ancienne erreur réussie', mesure: 'anciennes erreurs réussies', aide: 'Une réponse juste sur un élément raté un jour précédent.', stat: 'catchUps', seuils: [10, 50, 200] },
+  { id: 'lecons', famille: 'grammaire', nom: 'Leçons acquises', mesure1: 'leçon de grammaire acquise', mesure: 'leçons de grammaire acquises', aide: 'Une leçon est acquise quand 80 % de ses exercices sont réussis au dernier essai.', stat: 'lessons', seuils: [3, 8, 15] },
+  { id: 'sans-faute', famille: 'grammaire', nom: 'Sans faute', mesure1: 'leçon ou rappel sans erreur', mesure: 'leçons ou rappels sans erreur', aide: 'Des exercices de grammaire terminés sans aucune erreur au premier essai.', stat: 'perfectLessons', seuils: [1, 10, 30] },
+  { id: 'verbes', famille: 'conj', nom: 'Verbes domptés', mesure1: 'verbe avec un temps maîtrisé', mesure: 'verbes avec un temps maîtrisé', aide: 'Un verbe compte dès qu’un de ses temps revient à 21 jours ou plus.', stat: 'verbs', seuils: [10, 30, 80] },
+  { id: 'sprint', famille: 'conj', nom: 'Sprinteur', mesure1: 'bonne réponse au sprint (record)', mesure: 'bonnes réponses au sprint (record)', aide: 'Ton record de bonnes réponses en 60 secondes.', stat: 'sprint', seuils: [15, 25, 35] },
+  { id: 'route', famille: 'voyage', nom: 'Route moldave', mesure1: 'étape atteinte', mesure: 'étapes atteintes', aide: 'Les étapes du voyage, de Chișinău à Ungheni.', stat: 'stages', seuils: [2, 4, 8] },
+  { id: 'boss', famille: 'voyage', nom: 'Chasseur de boss', mesure1: 'boss vaincu', mesure: 'boss vaincus', aide: 'Chaque boss battu au moins une fois.', stat: 'bosses', seuils: [1, 3, 6], accessoire: { niveau: 0, value: 'raisin' } },
+  { id: 'carnet', famille: 'voyage', nom: 'Carnet d’adresses', mesure1: 'allié rencontré', mesure: 'alliés rencontrés', aide: 'Les alliés rencontrés en route (carnet de famille).', stat: 'allies', seuils: [2, 4, 6] },
+  { id: 'parfait', famille: 'exploit', nom: 'Note parfaite', mesure1: 'note S+', mesure: 'notes S+', aide: 'Une fin d’exercice notée S+ : sans faute et au bon rythme.', stat: 'splus', seuils: [1, 10, 50] },
+  { id: 'combo', famille: 'exploit', nom: 'Enchaînement', mesure1: 'bonne réponse d’affilée (record)', mesure: 'bonnes réponses d’affilée (record)', aide: 'Ton meilleur combo de bonnes réponses.', stat: 'combo', seuils: [10, 20, 30] },
+  { id: 'fantome', famille: 'exploit', nom: 'Plus fort que le fantôme', mesure1: 'record battu', mesure: 'records battus', aide: 'Chaque fois que tu bats ton fantôme (ton record sur ce type d’exercice).', stat: 'records', seuils: [1, 10, 30] },
+  { id: 'vulpita', famille: 'exploit', nom: 'Amie de Vulpița', mesure1: 'jeu du jour gagné', mesure: 'jeux du jour gagnés', aide: 'Les jours où tu gagnes le jeu du jour.', stat: 'minigames', seuils: [5, 30, 100] },
 ]
 
 export const SUCCES_BY_ID = new Map(SUCCES.map((s) => [s.id, s]))

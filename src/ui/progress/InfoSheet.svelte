@@ -66,7 +66,7 @@
   p { margin: 0; font-size: 14px; line-height: 1.5; }
   .big-row { display: flex; align-items: baseline; gap: 10px; }
   .big { font-family: var(--font-title); font-size: 34px; font-weight: 700; color: var(--ocre); flex: none; }
-  .scale { background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius-s); padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; font-size: 13px; line-height: 1.4; }
+  .scale { background: var(--bg); border: 0; border-radius: var(--radius-s); padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; font-size: 13px; line-height: 1.4; }
   .ok { color: var(--juste); }
   .ocre { color: var(--ocre); }
   .givre { color: #8fcbea; }
@@ -78,7 +78,7 @@
   .s-new { background: #4a3d35; }
   .s-mid { background: var(--ocre); }
   .s-done { background: var(--accent); }
-  .link { display: flex; justify-content: space-between; align-items: center; background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius-s); padding: 12px 14px; color: var(--text); font-weight: 600; font-size: 14px; text-decoration: none; }
+  .link { display: flex; justify-content: space-between; align-items: center; background: var(--bg); border: 0; border-radius: var(--radius-s); padding: 12px 14px; color: var(--text); font-weight: 600; font-size: 14px; text-decoration: none; }
   .s12 { font-size: 12px; }
   .s13 { font-size: 13px; line-height: 1.45; }
 </style>

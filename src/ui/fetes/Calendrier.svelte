@@ -60,11 +60,11 @@
 <style>
   .cal { display: flex; flex-direction: column; gap: 12px; }
   .tiles { display: flex; gap: 8px; }
-  .tile { flex: 1; display: flex; flex-direction: column; align-items: center; background: var(--surface-2); border-radius: 8px; padding: 8px 4px; font-size: 12px; }
+  .tile { flex: 1; display: flex; flex-direction: column; align-items: center; background: var(--surface-2); border-radius: 10px; padding: 8px 4px; font-size: 12px; }
   .tile b { font-family: var(--font-title); font-size: 20px; }
   .ocre { color: var(--ocre); }
   .list { padding: 0 14px 4px; display: flex; flex-direction: column; }
-  .label { display: block; padding-top: 12px; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .label { display: block; padding-top: 16px; font-size: 17px; font-weight: 700; color: var(--text); }
   .row { display: flex; align-items: center; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line); color: var(--text); text-decoration: none; min-height: 44px; }
   .soon { opacity: .55; }
   .ico { width: 40px; height: 40px; flex: none; display: grid; place-items: center; background: var(--surface-2); border-radius: 10px; }
@@ -72,7 +72,7 @@
   .r-t { flex: 1; display: flex; flex-direction: column; gap: 1px; min-width: 0; font-size: 15px; }
   .r-t b { font-weight: 600; }
   .s12 { font-size: 12px; }
-  .tag { font-size: 11px; font-weight: 700; color: var(--text-2); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; white-space: nowrap; }
-  .tag.faite { background: var(--ocre); border-color: var(--ocre); color: #1C140C; }
-  .tag.afaire { background: var(--accent-btn); border-color: var(--accent-btn); color: #fff; }
+  .tag { font-size: 11px; font-weight: 700; color: var(--text-2); border: 0; border-radius: 10px; padding: 1px 6px; white-space: nowrap; }
+  .tag.faite { background: var(--ocre); color: #1C140C; }
+  .tag.afaire { background: var(--accent-btn); color: #fff; }
 </style>

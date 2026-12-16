@@ -146,13 +146,13 @@
   .m0 { margin: 0; }
   .center { text-align: center; }
   .empty { display: grid; gap: 12px; }
-  .search { display: flex; align-items: center; gap: 10px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-s); padding: 0 12px; min-height: 48px; }
+  .search { display: flex; align-items: center; gap: 10px; background: var(--surface); border: 0; border-radius: var(--radius-s); padding: 0 12px; min-height: 48px; }
   .search input { flex: 1; min-width: 0; background: none; border: 0; color: var(--text); font: inherit; font-size: 16px; outline: none; }
   .search:focus-within { outline: 3px solid var(--ocre); outline-offset: 2px; }
   .chip.lead { order: -1; }
   .chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 0 -16px; padding: 0 16px; }
-  .chip { position: relative; display: inline-flex; align-items: center; gap: 4px; min-height: 40px; padding: 0 12px; border-radius: 999px; font-size: 13px; font-weight: 600; background: var(--surface-2); color: var(--text); border: 1px solid var(--line); white-space: nowrap; flex: none; }
-  .chip.on { background: var(--ocre); color: #1c140c; border-color: var(--ocre); }
+  .chip { position: relative; display: inline-flex; align-items: center; gap: 4px; min-height: 40px; padding: 0 12px; border-radius: 999px; font-size: 13px; font-weight: 600; background: var(--surface-2); color: var(--text); border: 0; white-space: nowrap; flex: none; }
+  .chip.on { background: var(--ocre); color: #1c140c; }
   .chip { cursor: pointer; font-family: inherit; }
   .chip:focus-visible { outline: 3px solid var(--ocre); outline-offset: 2px; }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
@@ -162,9 +162,9 @@
   .ro-line { display: flex; gap: 6px; align-items: center; }
   .ro { font-size: 16px; font-weight: 600; }
   .fr { font-size: 13px; color: var(--text-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .md { font-size: 11px; font-weight: 700; color: var(--ocre); border: 1px solid var(--ocre); border-radius: 4px; padding: 0 4px; line-height: 16px; }
+  .md { font-size: 11px; font-weight: 700; color: var(--ocre); border: 0; border-radius: 4px; padding: 0 4px; line-height: 16px; }
   .sep { height: 1px; background: var(--line); margin: 0 14px; }
-  .pill { font-size: 11px; font-weight: 700; border: 1px solid var(--line); border-radius: 999px; padding: 2px 8px; white-space: nowrap; }
+  .pill { font-size: 11px; font-weight: 700; border: 0; border-radius: 999px; padding: 2px 8px; white-space: nowrap; }
   .st-a-revoir, .st-point-faible { color: var(--accent); }
   /* Couleurs distinctes (2026-12-10) : en cours bleu lin, nouvelle turquoise, fond teinté. */
   .st-en-cours { color: var(--en-cours); border-color: color-mix(in srgb, var(--en-cours) 45%, transparent); background: color-mix(in srgb, var(--en-cours) 12%, transparent); }

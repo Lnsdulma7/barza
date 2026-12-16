@@ -15,5 +15,5 @@
 <style>
   .consigne { display: flex; align-items: flex-end; gap: 8px; margin-top: 6px; }
   .bird { flex: none; display: block; line-height: 0; }
-  .bulle { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 12px 12px 12px 3px; padding: 7px 12px; margin-bottom: 14px; font-family: var(--font-text); font-size: 14px; font-weight: 500; line-height: 1.35; color: var(--text-2); }
+  .bulle { position: relative; background: var(--surface); border: 0; border-radius: 10px 12px 12px 3px; padding: 7px 12px; margin-bottom: 14px; font-family: var(--font-text); font-size: 14px; font-weight: 500; line-height: 1.35; color: var(--text-2); }
 </style>

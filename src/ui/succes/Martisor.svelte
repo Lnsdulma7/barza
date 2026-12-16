@@ -41,7 +41,7 @@
 <style>
   .over { position: fixed; inset: 0; z-index: 60; background: var(--bg); display: flex; flex-direction: column; padding: calc(24px + env(safe-area-inset-top)) 20px calc(20px + env(safe-area-inset-bottom)); }
   .in { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; text-align: center; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ocre); }
+  .label { font-size: 13px; font-weight: 700; color: var(--ocre); }
   h1 { margin: 0; font-size: 28px; }
   .ro { font-size: 16px; }
   p { margin: 0; font-size: 14px; max-width: 34ch; }

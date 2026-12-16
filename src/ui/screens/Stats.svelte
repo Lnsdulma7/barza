@@ -28,7 +28,7 @@
     const totalWords = states.nouvelles + states.enCours + states.maitrisees
     const ret = retentionCounts(c.log, start)
     return {
-      goal,
+      goal, goalXp: goalXp(c.profile),
       bars,
       max,
       total: bars.reduce((n, b) => n + b.count, 0),
@@ -58,8 +58,12 @@
     <div class="card block">
       <div class="row">
         <span class="label">{period === 'tout' ? 'Cartes révisées par semaine' : 'Cartes révisées par jour'}</span>
-        {#if period !== 'tout'}<span class="muted small12">objectif ≈ {view.goal}</span>{/if}
+        {#if period !== 'tout'}<span class="muted small12">objectif {view.goalXp} XP ≈ {view.goal} cartes</span>{/if}
       </div>
+      {#if view.total === 0}
+        <!-- Audit UX/UI : sans données, une phrase plutôt qu'une rangée de zéros. -->
+        <p class="empty muted">Aucune carte révisée sur la période. Fais une session pour voir ton graphique se remplir.</p>
+      {:else}
       <div
         class="bars" class:dense={view.bars.length > 7}
         role="img"
@@ -76,6 +80,7 @@
       {#if view.bars.length > 7}
         <div class="row muted small11"><span>{fmt(view.bars[0].start)}</span><span>{period === 'tout' ? 'cette semaine' : "aujourd'hui"}</span></div>
       {/if}
+      {/if}
       <span class="muted small12">
         {#if period === 'tout'}
           {revised(view.total)} au total
@@ -88,13 +93,13 @@
     <div class="tiles">
       <button class="card tile tap" onclick={() => (info = 'retention')} aria-haspopup="dialog">
         <span class="t-head"><span class="label">Rétention</span>{@render infoIcon()}</span>
-        <span class="big ocre">{pct(view.retention)}</span>
-        <span class="muted small12">{view.retention === undefined ? 'pas encore de carte arrivée à échéance' : `retrouvées à l'échéance · ${view.ret.reviewed} carte${view.ret.reviewed > 1 ? 's' : ''}`}</span>
+        {#if view.retention !== undefined}<span class="big ocre">{pct(view.retention)}</span>{/if}
+        <span class="muted small12">{view.retention === undefined ? 'Pas encore de carte arrivée à échéance.' : `retrouvées à l'échéance · ${view.ret.reviewed} carte${view.ret.reviewed > 1 ? 's' : ''}`}</span>
       </button>
       <div class="card tile">
         <span class="label">Taux de réussite</span>
-        <span class="big">{pct(view.success)}</span>
-        <span class="muted small12">{view.success === undefined ? 'pas encore de quiz sur la période' : 'quiz et exercices'}</span>
+        {#if view.success !== undefined}<span class="big">{pct(view.success)}</span>{/if}
+        <span class="muted small12">{view.success === undefined ? 'Fais ton premier quiz pour voir ton taux.' : 'quiz et exercices'}</span>
       </div>
     </div>
 
@@ -131,7 +136,7 @@
   section { display: grid; gap: 14px; }
   .block { display: flex; flex-direction: column; gap: 10px; padding: 14px; }
   .row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .label { font-size: 13px; font-weight: 700; color: var(--text-2); }
   .small11 { font-size: 11px; }
   .small12 { font-size: 12px; }
   .bars { display: flex; align-items: flex-end; gap: 8px; height: 124px; }
@@ -150,4 +155,5 @@
   .s-new { background: #4a3d35; }
   .s-mid { background: var(--ocre); }
   .s-done { background: var(--accent); }
+  .empty { margin: 14px 0 6px; font-size: 14px; }
 </style>

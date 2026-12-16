@@ -62,12 +62,12 @@
   .top { display: flex; justify-content: space-between; align-items: center; }
   .n { font-size: 13px; color: var(--text-2); font-weight: 600; }
   .x { width: 44px; height: 44px; background: none; border: 0; color: var(--text-2); font-size: 20px; cursor: pointer; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ocre); }
-  .word { margin-top: 6px; background: var(--surface); border: 0; box-shadow: 0 14px 28px -12px rgba(0,0,0,.7); border-radius: 22px; padding: 28px 14px; display: flex; flex-direction: column; align-items: center; gap: 6px; transform: rotate(-3deg); }
+  .label { font-size: 13px; font-weight: 700; color: var(--ocre); }
+  .word { margin-top: 6px; background: var(--surface); border: 0; box-shadow: 0 14px 28px -12px rgba(0,0,0,.7); border-radius: 18px; padding: 28px 14px; display: flex; flex-direction: column; align-items: center; gap: 6px; transform: rotate(-3deg); }
   .big { font-family: var(--font-title); font-size: 42px; font-weight: 700; }
   .pl { font-size: 18px; font-weight: 700; color: var(--ocre); }
   .baskets { display: flex; gap: 12px; margin-top: 8px; }
-  .bk { flex: 1; min-height: 110px; border-radius: 0 0 44px 44px; background: #3A2A1E; border: 2px solid #8A6440; color: var(--text); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; cursor: pointer; font: inherit; }
+  .bk { flex: 1; min-height: 110px; border-radius: 0 0 44px 44px; background: #3A2A1E; border: 0; color: var(--text); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; cursor: pointer; font: inherit; }
   .bk:active:not(:disabled) { transform: scale(.97); }
   .end { font-size: 28px; font-weight: 800; color: var(--ocre); } .ex { font-size: 12px; color: var(--text-2); }
   .grow { flex: 1; }

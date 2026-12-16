@@ -230,10 +230,9 @@
       <Stepper phase={0} n={done} total={session.total} onquit={() => (confirmExit = true)} />
     {/if}
     <div class="meta">
-      <span class="badge">{isNew(card) ? 'Nouvelle' : 'À revoir'}</span>
       {#if card.leech}<span class="badge weak">Point faible</span>{/if}
       <span class="muted small12">
-        {card.direction === 'ro-fr' ? 'RO → FR' : 'FR → RO'} · {item.level}{themeOf(item) ? ` · ${themeOf(item)}` : ''}
+        {isNew(card) ? 'Nouvelle' : 'À revoir'} · {card.direction === 'ro-fr' ? 'RO → FR' : 'FR → RO'} · {item.level}{themeOf(item) ? ` · ${themeOf(item)}` : ''}
       </span>
       <span class="combo"><Combo {since} /></span>
     </div>
@@ -243,7 +242,6 @@
       role={flipped ? undefined : 'button'} tabindex={flipped ? undefined : 0}
       aria-label={flipped ? undefined : 'Retourner la carte'} onclick={flip}
       onkeydown={(e) => { if (!flipped && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); e.stopPropagation(); flip() } }}>
-      <div class="frise-top" aria-hidden="true"></div>
       {#if !flipped}
         <div class="spacer"></div>
         {#if card.direction === 'ro-fr'}
@@ -261,15 +259,17 @@
           {card.direction === 'ro-fr' ? 'Traduis mentalement, puis touche la carte pour la retourner.' : 'Dis-le en roumain, puis touche la carte pour la retourner.'}
         </span>
       {:else}
-        <span lang="ro" class="word back">{item.ro}</span>
+        <!-- Verso (audit UX/UI 2026-12-16) : tout centré, de haut en bas ; haut-parleur à côté du mot. -->
+        <div class="spacer"></div>
         <div class="answer">
+          <span lang="ro" class="word back">{item.ro}</span>
           {#if canSpeak()}
-            <button class="listen" aria-label="Écouter" onclick={() => speakRo(item.ro)}>
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+            <button class="listen sm" aria-label="Écouter" onclick={() => speakRo(item.ro)}>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
             </button>
           {/if}
-          <span class="fr-answer">{item.fr}</span>
         </div>
+        <span class="fr-answer">{item.fr}</span>
         {#if item.type === 'vocab' && item.gender}<span class="muted small12">nom {GENRES[item.gender]}</span>{/if}
         <div class="line"></div>
         {#each item.examples.slice(0, 2) as ex}
@@ -285,6 +285,7 @@
         {#if item.md}
           <div class="md"><span class="md-badge">MD</span><span class="small12">{item.md.note}</span></div>
         {/if}
+        <div class="spacer"></div>
       {/if}
     </div>
 
@@ -331,7 +332,7 @@
   .small12 { font-size: 12px; }
   .small13 { font-size: 13px; }
   .small14 { font-size: 14px; }
-  .left { text-align: left; width: 100%; }
+  .left { text-align: center; width: 100%; }
   .spacer { flex: 1; }
   .big-btn { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; }
 
@@ -342,37 +343,35 @@
   .count { font-size: 13px; font-weight: 600; color: var(--text-2); }
   .icon { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; }
   .meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-  .badge { font-size: 11px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--ocre); border: 1px solid var(--line); border-radius: 6px; padding: 2px 6px; }
-  .badge.weak { color: var(--accent); }
+  .badge { font-size: 12px; font-weight: 700; border-radius: 999px; padding: 2px 9px; }
+  .badge.weak { color: var(--faux-tx); background: var(--faux-bg); }
   .combo { margin-left: auto; }
 
-  .face { flex: 1; position: relative; overflow: hidden; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 24px 20px; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; margin-top: 6px; }
+  .face { flex: 1; position: relative; overflow: hidden; background: var(--surface); border: 0; border-radius: 18px; box-shadow: 0 1px 1px rgba(0,0,0,.2), 0 14px 28px -14px rgba(0,0,0,.7); padding: 24px 20px; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; margin-top: 6px; }
   .face.front { cursor: pointer; -webkit-tap-highlight-color: transparent; }
   .face.front:active { transform: scale(.99); }
   .face.turning { animation: flip-out .16s ease-in forwards; }
   .face.revealed { animation: flip-in .2s ease-out; }
   @keyframes flip-out { to { transform: perspective(900px) rotateY(90deg); } }
   @keyframes flip-in { from { transform: perspective(900px) rotateY(-90deg); } to { transform: perspective(900px) rotateY(0); } }
-  .frise-top { position: absolute; inset: 0 0 auto 0; height: 6px; opacity: .6;
-    background: linear-gradient(45deg, var(--accent) 25%, transparent 25%), linear-gradient(-45deg, var(--accent) 25%, transparent 25%);
-    background-size: 8px 8px; }
   .word { font-family: var(--font-title); font-size: 34px; font-weight: 700; line-height: 1.15; overflow-wrap: anywhere; }
   .word.fr { font-size: 28px; }
   .word.back { font-size: 28px; }
-  .listen { width: 52px; height: 52px; flex: none; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); display: grid; place-items: center; cursor: pointer; }
-  .answer { display: flex; align-items: center; gap: 12px; }
-  .fr-answer { font-size: 20px; font-weight: 600; color: var(--ocre); }
-  .line { width: 100%; height: 1px; background: var(--line); }
-  .example { display: flex; flex-direction: column; gap: 4px; text-align: left; width: 100%; }
+  .listen { width: 52px; height: 52px; flex: none; border-radius: 999px; background: var(--surface-2); border: 0; display: grid; place-items: center; cursor: pointer; }
+  .listen.sm { width: 44px; height: 44px; }
+  .answer { display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap; }
+  .fr-answer { font-size: 24px; font-weight: 700; line-height: 1.25; color: var(--ocre); overflow-wrap: anywhere; }
+  .line { width: 48px; height: 2px; border-radius: 2px; background: var(--line); margin: 4px 0; }
+  .example { display: flex; flex-direction: column; gap: 2px; text-align: center; width: 100%; }
   .ex-ro { font-size: 16px; font-weight: 600; }
   .ex-fr { font-size: 14px; }
-  .md { display: flex; gap: 8px; align-items: flex-start; text-align: left; width: 100%; background: var(--surface-2); border-radius: 8px; padding: 8px 10px; }
-  .md-badge { flex: none; font-size: 11px; font-weight: 700; color: var(--bg); background: var(--ocre); border-radius: 4px; padding: 1px 5px; }
+  .md { display: flex; gap: 8px; align-items: flex-start; text-align: left; width: 100%; background: var(--surface-2); border-radius: 10px; padding: 8px 10px; }
+  .md-badge { flex: none; font-size: 11px; font-weight: 700; color: var(--bg); background: var(--ocre); border-radius: 999px; padding: 1px 6px; }
 
   .bottom { display: flex; flex-direction: column; gap: 8px; padding: 8px 0 calc(8px + env(safe-area-inset-bottom)); }
   .grades { display: flex; gap: 8px; }
   /* Notation (audit UX) : fonds teintés pleins, sans contour, même relief que les boutons. */
-  .grade { flex: 1; min-width: 0; min-height: 64px; background: var(--surface-2); color: var(--text); border: 0; border-radius: 14px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; cursor: pointer;
+  .grade { flex: 1; min-width: 0; min-height: 64px; background: var(--surface-2); color: var(--text); border: 0; border-radius: 18px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; cursor: pointer;
     --lip: color-mix(in srgb, var(--bg) 70%, #000); box-shadow: 0 3px 0 var(--lip); transition: transform .08s ease, box-shadow .08s ease; }
   .grade:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--lip); }
   .grade.again { color: var(--faux-tx); background: var(--faux-bg); }
@@ -382,7 +381,7 @@
   .g-label { font-size: 14px; font-weight: 700; }
   .g-when { font-size: 12px; opacity: .85; min-height: 1.2em; }
 
-  .toast { position: fixed; left: 50%; bottom: calc(110px + env(safe-area-inset-bottom)); transform: translateX(-50%); background: var(--surface-2); border: 1px solid var(--ocre); border-radius: 12px; padding: 10px 14px; font-size: 14px; max-width: 90vw; z-index: 5; }
+  .toast { position: fixed; left: 50%; bottom: calc(110px + env(safe-area-inset-bottom)); transform: translateX(-50%); background: var(--surface-2); border: 0; border-radius: 10px; padding: 10px 14px; font-size: 14px; max-width: 90vw; z-index: 5; }
 
   .scrim { position: fixed; inset: 0; background: rgba(0,0,0,.55); z-index: 20; }
   .sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 21; max-width: 560px; margin: 0 auto; background: var(--surface); border-top: 1px solid var(--line); border-radius: 18px 18px 0 0; padding: 10px 20px calc(28px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 14px; }

@@ -115,9 +115,12 @@
   .block { display: flex; flex-direction: column; gap: 8px; }
   .tenses { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8px; }
   .check { display: flex; align-items: center; gap: 10px; min-height: 40px; font-size: 14px; cursor: pointer; }
-  .check input { width: 22px; height: 22px; accent-color: var(--accent-btn); margin: 0; flex: none; }
-  .verb-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8px; max-height: 200px; overflow-y: auto; border: 1px solid var(--line); border-radius: 10px; padding: 4px 10px; }
+  /* Case dessinée (audit UX/UI) au lieu de la case native du navigateur. */
+  .check input { appearance: none; -webkit-appearance: none; width: 24px; height: 24px; margin: 0; flex: none; border-radius: 10px; background: var(--surface-2); box-shadow: inset 0 0 0 2px var(--line); cursor: pointer; display: grid; place-items: center; }
+  .check input:checked { background: var(--accent-btn) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 16px no-repeat; box-shadow: none; }
+  .check input:focus-visible { outline: 3px solid var(--ocre); outline-offset: 2px; }
+  .verb-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8px; max-height: 200px; overflow-y: auto; border: 0; border-radius: 10px; padding: 4px 10px; }
   .seg { display: flex; background: var(--surface-2); border-radius: 10px; padding: 4px; }
-  .seg button { flex: 1; min-height: 40px; border: 0; border-radius: 8px; background: transparent; color: var(--text-2); font-size: 14px; font-weight: 600; cursor: pointer; }
+  .seg button { flex: 1; min-height: 40px; border: 0; border-radius: 10px; background: transparent; color: var(--text-2); font-size: 14px; font-weight: 600; cursor: pointer; }
   .seg button[aria-checked='true'] { background: var(--bg); color: var(--text); font-weight: 700; }
 </style>

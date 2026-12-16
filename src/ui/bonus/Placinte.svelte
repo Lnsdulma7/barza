@@ -74,19 +74,19 @@
   .top { display: flex; justify-content: space-between; align-items: center; }
   .n { font-size: 13px; color: var(--text-2); font-weight: 600; }
   .x { width: 44px; height: 44px; background: none; border: 0; color: var(--text-2); font-size: 20px; cursor: pointer; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ocre); }
+  .label { font-size: 13px; font-weight: 700; color: var(--ocre); }
   .say { padding: 14px; display: flex; flex-direction: column; gap: 8px; font-size: 18px; line-height: 1.45; }
   .row { display: flex; gap: 8px; flex-wrap: wrap; }
-  .mini { min-height: 36px; padding: 0 12px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); color: var(--text); font: inherit; font-size: 13px; cursor: pointer; }
+  .mini { min-height: 36px; padding: 0 12px; border-radius: 999px; background: var(--surface-2); border: 0; color: var(--text); font: inherit; font-size: 13px; cursor: pointer; }
   .fr { font-size: 14px; }
-  .bowl { min-height: 96px; border-radius: 0 0 90px 90px; background: radial-gradient(ellipse at 50% 0%, #6E4A2E, #3A2A1E); border: 2px solid #8A6440; display: grid; place-items: center; font-size: 28px; padding: 8px 18px; word-break: break-all; text-align: center; }
+  .bowl { min-height: 96px; border-radius: 0 0 90px 90px; background: radial-gradient(ellipse at 50% 0%, #6E4A2E, #3A2A1E); border: 0; display: grid; place-items: center; font-size: 28px; padding: 8px 18px; word-break: break-all; text-align: center; }
   .ings { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
   .ing { display: flex; flex-direction: column; gap: 4px; align-items: stretch; }
-  .add { display: flex; flex-direction: column; align-items: center; gap: 2px; min-height: 76px; border-radius: 14px; background: var(--surface); border: 1px solid var(--line); color: var(--text); cursor: pointer; font: inherit; }
+  .add { display: flex; flex-direction: column; align-items: center; gap: 2px; min-height: 76px; border-radius: 18px; background: var(--surface); border: 0; color: var(--text); cursor: pointer; font: inherit; }
   .add:active { transform: scale(.96); }
   .ic { font-size: 28px; } .nm { font-size: 13px; font-weight: 700; }
   .cnt { display: flex; align-items: center; justify-content: center; gap: 10px; font-size: 15px; }
-  .pm { width: 40px; height: 36px; border-radius: 10px; background: var(--surface-2); border: 1px solid var(--line); color: var(--text); font-size: 18px; cursor: pointer; }
+  .pm { width: 40px; height: 36px; border-radius: 10px; background: var(--surface-2); border: 0; color: var(--text); font-size: 18px; cursor: pointer; }
   .grow { flex: 1; }
   .muted { color: var(--text-2); }
 </style>

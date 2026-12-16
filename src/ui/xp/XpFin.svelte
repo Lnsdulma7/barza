@@ -56,7 +56,7 @@
 
 <style>
   .xp { padding: 12px 14px; display: flex; flex-direction: column; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); margin-bottom: 2px; }
+  .label { font-size: 13px; font-weight: 700; color: var(--text-2); margin-bottom: 2px; }
   .line { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; font-size: 14px; padding: 4px 0; }
   .v { font-weight: 600; white-space: nowrap; }
   .v.dim { color: var(--text-2); }

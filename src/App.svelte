@@ -18,6 +18,7 @@
   import MesCartes from './ui/screens/MesCartes.svelte'
   import FicheCarte from './ui/screens/FicheCarte.svelte'
   import Stats from './ui/screens/Stats.svelte'
+  import Reglages from './ui/screens/Reglages.svelte'
   import Cecr from './ui/screens/Cecr.svelte'
   import Erreurs from './ui/screens/Erreurs.svelte'
   import Apprendre from './ui/screens/Apprendre.svelte'
@@ -220,6 +221,8 @@
     {#key route.sub}<ObjetFiche id={decodeURIComponent(route.sub.slice(9))} />{/key}
   {:else if route.sub === 'vestiaire'}
     <Vestiaire />
+  {:else if route.sub === 'reglages'}
+    <Reglages />
   {:else if route.sub.startsWith('carnet/')}
     <Allie allyId={route.sub.slice(7)} />
   {:else}

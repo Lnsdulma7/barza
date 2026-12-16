@@ -105,7 +105,7 @@
   .close { width: 44px; height: 44px; background: none; border: 0; color: var(--text-2); font-size: 20px; cursor: pointer; }
   .head, .top { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; }
   h1 { margin: 0; font-size: 28px; font-weight: 700; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #B48CE6; }
+  .label { font-size: 13px; font-weight: 700; color: #B48CE6; }
   .rules, .ret { padding: 2px 14px; display: flex; flex-direction: column; }
   .ret { padding: 14px; gap: 6px; }
   .r { display: flex; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 14px; line-height: 1.4; }

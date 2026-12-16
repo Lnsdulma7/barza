@@ -100,7 +100,7 @@
   .icon { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; cursor: pointer; }
   .head { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; padding-top: 8px; }
   h1 { margin: 0; font-size: 28px; font-weight: 700; }
-  .kicker { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ocre); }
+  .kicker { font-size: 13px; font-weight: 700; color: var(--ocre); }
   .stage { position: relative; flex: 1; min-height: 280px; display: grid; place-items: center; background: none; border: 0; cursor: pointer; padding: 0; }
   .glow { position: absolute; width: 260px; height: 260px; border-radius: 50%; background: radial-gradient(circle, rgba(233,184,114,.28), rgba(233,184,114,0) 70%); }
   .chest { position: relative; image-rendering: pixelated; }
@@ -119,8 +119,8 @@
   @keyframes pop { from { transform: scale(.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
   :global(.reduce-motion) .spark, :global(.reduce-motion) .chest.shake, :global(.reduce-motion) .pop { animation: none; }
   .list { display: flex; flex-direction: column; gap: 8px; }
-  .it { display: flex; gap: 12px; align-items: center; padding: 10px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-s); }
-  .it.hi { background: #2a2416; border-color: var(--ocre); }
+  .it { display: flex; gap: 12px; align-items: center; padding: 10px 12px; background: var(--surface); border: 0; border-radius: var(--radius-s); }
+  .it.hi { background: #2a2416; }
   .ic { width: 44px; height: 44px; flex: none; display: grid; place-items: center; background: var(--surface-2); border-radius: 10px; }
   .t { display: flex; flex-direction: column; gap: 2px; }
   .px { image-rendering: pixelated; }

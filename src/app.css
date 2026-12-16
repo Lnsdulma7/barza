@@ -22,7 +22,9 @@
   --vigne-label: #86be90;
   --flamme: #ff8c1a;
   --flamme-coeur: #ffd23f;
-  --radius: 12px;
+  /* Sélection (audit UX/UI) : un fond plus clair teinté d'ocre, jamais un contour. */
+  --sel-bg: color-mix(in srgb, var(--ocre) 18%, var(--surface-2));
+  --radius: 18px;
   --radius-s: 10px;
   --tabbar-h: 64px;
   --font-title: 'Plus Jakarta Sans', system-ui, sans-serif;
@@ -95,7 +97,7 @@ button { font: inherit; color: inherit; }
 .frise {
   height: 8px;
   background:
-    conic-gradient(var(--accent) 25%, var(--ocre) 0 50%, var(--accent) 0 75%, var(--ocre) 0) 0 0 / 8px 8px;
+    conic-gradient(var(--frise-a, var(--accent)) 25%, var(--frise-b, var(--ocre)) 0 50%, var(--frise-a, var(--accent)) 0 75%, var(--frise-b, var(--ocre)) 0) 0 0 / 8px 8px;
   opacity: .9;
 }
 
@@ -120,6 +122,8 @@ button { font: inherit; color: inherit; }
   --accent: #f2c230;
   --accent-btn: #8a5a00;
   --ocre: #f2c230;
+  /* Accent et ocre sont identiques en Vară : la frise prend un brun pour garder son damier (audit UX/UI). */
+  --frise-b: #9a5a1c;
 }
 
 /* Cadres de profil (lot 20) : anneau autour de la pastille Barza de l'accueil et de la cigogne du Profil. */
@@ -165,15 +169,15 @@ button { font: inherit; color: inherit; }
 }
 :root[data-frise="etoile"] .frise, .frise.f-etoile {
   background:
-    radial-gradient(circle, var(--ocre) 0 1.5px, transparent 2px) 0 0 / 8px 8px,
-    conic-gradient(from 45deg, var(--accent) 25%, transparent 0 50%, var(--accent) 0 75%, transparent 0) 4px 0 / 8px 8px;
+    radial-gradient(circle, var(--frise-b, var(--ocre)) 0 1.5px, transparent 2px) 0 0 / 8px 8px,
+    conic-gradient(from 45deg, var(--frise-a, var(--accent)) 25%, transparent 0 50%, var(--frise-a, var(--accent)) 0 75%, transparent 0) 4px 0 / 8px 8px;
 }
 :root[data-frise="epis"] .frise, .frise.f-epis {
   background:
-    linear-gradient(135deg, var(--ocre) 25%, transparent 25%) -4px 0 / 8px 8px,
-    linear-gradient(225deg, var(--ocre) 25%, transparent 25%) -4px 0 / 8px 8px,
-    linear-gradient(315deg, var(--accent) 25%, transparent 25%) 0 0 / 8px 8px,
-    linear-gradient(45deg, var(--accent) 25%, transparent 25%) 0 0 / 8px 8px;
+    linear-gradient(135deg, var(--frise-b, var(--ocre)) 25%, transparent 25%) -4px 0 / 8px 8px,
+    linear-gradient(225deg, var(--frise-b, var(--ocre)) 25%, transparent 25%) -4px 0 / 8px 8px,
+    linear-gradient(315deg, var(--frise-a, var(--accent)) 25%, transparent 25%) 0 0 / 8px 8px,
+    linear-gradient(45deg, var(--frise-a, var(--accent)) 25%, transparent 25%) 0 0 / 8px 8px;
 }
 
 /* Fondu montant au défilement (lot 20) : voir ui/reveal.ts. */

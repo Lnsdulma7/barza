@@ -1,4 +1,5 @@
 <script lang="ts">
+  import PixIco from '../progress/PixIco.svelte'
   // G1 · Thème de grammaire (maquette validée le 2026-12-09) : leçons du thème et leur état.
   import { liveQuery } from 'dexie'
   import { loadGrammarContext } from '../../db/grammar-data'
@@ -66,7 +67,7 @@
     </a>
     {:else}
     <div class="boss">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--ocre)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14v6a7 7 0 0 1-14 0z"/><path d="M9 21h6"/><path d="M12 17v4"/></svg>
+      <PixIco name="etoile" size={24} />
       <span class="grow"><span class="t small">Boss du thème</span><span class="muted xs">Arrivera avec les leçons de ce thème</span></span>
       <span class="badge">bientôt</span>
     </div>
@@ -87,14 +88,14 @@
   .t { font-size: 15px; font-weight: 600; line-height: 1.3; }
   .teaser { font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .badges { display: flex; gap: 6px; }
-  .badge { font-size: 11px; font-weight: 700; color: var(--text-2); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; white-space: nowrap; }
-  .badge.ocre { background: var(--ocre); color: #1c140c; border-color: var(--ocre); }
-  .badge.red { color: var(--accent); border-color: var(--accent); }
+  .badge { font-size: 11px; font-weight: 700; color: var(--text-2); border: 0; border-radius: 10px; padding: 1px 6px; white-space: nowrap; }
+  .badge.ocre { background: var(--ocre); color: #1c140c; }
+  .badge.red { color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, var(--surface-2)); }
   .ring { flex: none; width: 34px; height: 34px; border-radius: 999px; display: grid; place-items: center; background: conic-gradient(var(--ocre) var(--deg, 0deg), var(--surface-2) 0); }
   .ring.due { background: conic-gradient(var(--accent) var(--deg, 0deg), var(--surface-2) 0); }
   .ring > span { width: 26px; height: 26px; border-radius: 999px; background: var(--surface); display: grid; place-items: center; font-size: 12px; font-weight: 700; color: var(--text-2); }
   .ring.done { background: var(--ocre); }
-  .boss.open { opacity: 1; border: 1px solid var(--ocre); text-decoration: none; color: var(--text); }
+  .boss.open { opacity: 1; border: 0; text-decoration: none; color: var(--text); }
   .boss img { image-rendering: pixelated; }
-  .boss { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border: 1px dashed var(--line); border-radius: 12px; opacity: .75; margin-top: 6px; }
+  .boss { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border: 0; border-radius: 10px; opacity: .75; margin-top: 6px; }
 </style>

@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.25.0 — 2026-12-16
+
+Reste de l'audit UX/UI appliqué (toutes les recommandations validées par Léo).
+
+- **Profil** en trois parties : Barza, le rang et 3 chiffres (série, XP, mots vus) ; « Mon carnet » en liste simple (statistiques, objectifs, erreurs, succès, records, alliés, fêtes, cœurs, lei) ; **Réglages et sauvegarde** sur un écran à part, ouvert par la roue dentée. Boutique et Vestiaire restent sur l'accueil.
+- **Réviser** : grand bouton « Réviser · N cartes » en haut, les chiffres en une ligne dessous, Quiz en bouton secondaire ; graphique seulement s'il y a des révisions à venir ; Barza endormie quand tout est à jour.
+- **Verso de carte** centré de haut en bas (mot et haut-parleur, traduction en grand, nature, exemple), plus de pointillé.
+- **Plus de contours** autour des cartes, tuiles, choix et encadrés : une sélection se voit par un fond plus clair ; plus de barre de couleur à gauche des encadrés.
+- **Interrupteurs dessinés** dans les réglages, cases dessinées dans « Préparer » (Conjugaisons).
+- **Plus d'étiquettes en capitales** : titres de section en casse normale, en gras.
+- **Moins de pastilles** : « B1 » seulement quand le niveau change, « bientôt » regroupés en une ligne, « Étape 1 sur 8 » au lieu de « EN COURS · 1/8 ».
+- **Icônes pixel** pour les objets et idées (points faibles, cartes, calendrier, boss) ; cœurs pixel plus nets dans les exercices.
+- **États vides** : une phrase au lieu de 0 % ou d'un graphique vide ; objectif écrit « 200 XP ≈ 20 cartes ».
+- **Thème Vară** : la frise garde son damier (jaune et brun).
+- **Arrondis** harmonisés (10 px, 18 px, pilule). **Succès** : pluriels accordés (« 0 / 1 boss vaincu »), barre à la couleur du rang. **Boutique** en rayons qui défilent sur le côté. **Premier lancement** : sauvegarde en liste simple, « Je n'entends rien ».
+- Passe de finition : marges des rayons, en-tête des Réglages, accords, ponctuation insécable dans le quiz.
+- DESIGN.md : sélection, listes, interrupteurs, icônes, pastilles, états vides, capitales, arrondis, frise par thème, exception Literata pour la lecture.
+
 ## 0.24.0 — 2026-12-16
 
 Boutons « Relief net » (audit des boutons, style A et retours choisis par Léo).

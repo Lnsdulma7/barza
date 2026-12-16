@@ -75,13 +75,13 @@
   .top { display: flex; justify-content: space-between; align-items: center; }
   .n { font-size: 13px; color: var(--text-2); font-weight: 600; }
   .x { width: 44px; height: 44px; background: none; border: 0; color: var(--text-2); font-size: 20px; cursor: pointer; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ocre); }
+  .label { font-size: 13px; font-weight: 700; color: var(--ocre); }
   .say { padding: 14px; display: flex; flex-direction: column; gap: 8px; font-size: 17px; line-height: 1.45; }
   .row { display: flex; gap: 8px; flex-wrap: wrap; }
-  .mini { min-height: 36px; padding: 0 12px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); color: var(--text); font: inherit; font-size: 13px; cursor: pointer; }
+  .mini { min-height: 36px; padding: 0 12px; border-radius: 999px; background: var(--surface-2); border: 0; color: var(--text); font: inherit; font-size: 13px; cursor: pointer; }
   .fr { font-size: 14px; }
   .grid { display: grid; grid-template-columns: repeat(var(--n), 1fr); gap: 5px; }
-  .cell { aspect-ratio: 1; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); display: grid; place-items: center; padding: 0; font-size: 10px; font-weight: 700; line-height: 1.1; color: var(--text-2); cursor: pointer; text-align: center; overflow: hidden; }
+  .cell { aspect-ratio: 1; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); display: grid; place-items: center; padding: 0; font-size: 10px; font-weight: 700; line-height: 1.1; color: var(--text-2); cursor: pointer; text-align: center; overflow: hidden; }
   .cell.lieu { background: #3A2A1E; border-color: #5E4630; color: #D8C9B8; }
   .cell.start { background: var(--surface-2); border-color: var(--ocre); }
   .cell.good { background: color-mix(in srgb, var(--juste) 35%, var(--surface)); border-color: transparent; color: #fff; }

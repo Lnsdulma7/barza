@@ -131,8 +131,8 @@
   .listen { display: flex; flex-direction: column; align-items: center; gap: 4px; padding-top: 16px; }
   .spk { width: 96px; height: 96px; border-radius: 999px; border: 0; background: var(--accent-btn); color: #fff; display: grid; place-items: center; cursor: pointer; }
   .choices { display: flex; flex-wrap: wrap; gap: 10px; }
-  .choices button { flex: 1 1 40%; min-height: 56px; padding: 8px 12px; background: var(--surface); color: var(--text); border: 2px solid var(--line); border-radius: var(--radius-s); font-size: 17px; font-weight: 600; cursor: pointer; }
+  .choices button { flex: 1 1 40%; min-height: 56px; padding: 8px 12px; background: var(--surface); color: var(--text); border: 0; border-radius: var(--radius-s); font-size: 17px; font-weight: 600; cursor: pointer; }
   .choices.long button { flex-basis: 100%; font-size: 15px; text-align: left; }
-  .choices button.sel { border-color: var(--ocre); background: var(--surface-2); }
+  .choices button.sel { background: var(--sel-bg); }
   .btn:disabled { opacity: .45; cursor: default; }
 </style>

@@ -181,7 +181,7 @@
       <div class="ob-cta">
         <button class="btn block" onclick={voiceOk}>Je l'entends bien</button>
         {#if !showHelp}
-          <button class="btn secondary block" onclick={() => (showHelp = true)}>Je n'entends rien : m'aider à installer la voix</button>
+          <button class="btn secondary block" onclick={() => (showHelp = true)}>Je n'entends rien</button>
         {/if}
         <button class="ob-link" onclick={voiceLater}>Plus tard</button>
       </div>
@@ -212,7 +212,7 @@
         <p>Tout reste sur ton téléphone, sans compte. Trois réglages pour ne jamais rien perdre.</p>
       </div>
       <div class="checks">
-        <div class="ob-box row">
+        <div class="row">
           <span class="tick" class:ok={persisted} aria-hidden="true">{#if persisted}✓{/if}</span>
           <div>
             <span class="t">{persisted ? 'Stockage durable activé' : persisted === false ? 'Stockage durable refusé' : 'Stockage durable…'}</span>
@@ -228,7 +228,7 @@
             {/if}
           </div>
         </div>
-        <div class="ob-box row">
+        <div class="row">
           <span class="tick" class:ok={exported} aria-hidden="true">{#if exported}✓{/if}</span>
           <div>
             <span class="t">Sauvegarde exportée</span>
@@ -236,7 +236,7 @@
             <button class="mini" onclick={onExport}>{exported ? 'Exporter à nouveau' : 'Exporter maintenant'}</button>
           </div>
         </div>
-        <div class="ob-box row">
+        <div class="row">
           <span class="tick" class:ok={install.installed} aria-hidden="true">{#if install.installed}✓{/if}</span>
           <div>
             <span class="t">App sur l'écran d'accueil</span>
@@ -270,8 +270,8 @@
   .help ol { margin: 0 0 12px; padding-left: 1.2em; display: grid; gap: 4px; }
 
   .goals { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 10px; padding: 20px 0; }
-  .goal { display: flex; align-items: center; gap: 14px; padding: 14px 16px; background: var(--surface); border: 2px solid var(--line); border-radius: var(--radius); cursor: pointer; }
-  .goal.sel { background: var(--surface-2); border-color: var(--ocre); }
+  .goal { display: flex; align-items: center; gap: 14px; padding: 14px 16px; background: var(--surface); border: 0; border-radius: var(--radius); cursor: pointer; }
+  .goal.sel { background: var(--sel-bg); }
   .goal input { position: absolute; opacity: 0; pointer-events: none; }
   .goal:has(input:focus-visible) { outline: 3px solid var(--ocre); outline-offset: 2px; }
   .radio { width: 22px; height: 22px; flex: none; border-radius: 999px; border: 2px solid var(--line); display: grid; place-items: center; }
@@ -284,10 +284,12 @@
   .n { font-family: var(--font-title); font-size: 24px; font-weight: 700; }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 
-  .checks { display: grid; gap: 10px; padding-top: 20px; }
-  .row { display: flex; gap: 12px; align-items: flex-start; }
+  .checks { display: grid; margin-top: 20px; background: var(--surface); border-radius: 18px; }
+  .row { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; }
+  /* Audit UX/UI : une seule liste, sans cadre par ligne. */
+  .checks .row + .row { box-shadow: inset 0 1px 0 var(--line); }
   .row > div { flex: 1; display: flex; flex-direction: column; gap: 6px; }
   .tick { width: 28px; height: 28px; flex: none; border-radius: 999px; border: 2px solid var(--line); display: grid; place-items: center; font-weight: 700; color: #17120f; }
   .tick.ok { background: var(--ocre); border-color: var(--ocre); }
-  .mini { align-self: flex-start; min-height: 40px; padding: 0 14px; background: var(--surface-2); color: var(--text); border: 1px solid var(--line); border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer; }
+  .mini { align-self: flex-start; min-height: 40px; padding: 0 14px; background: var(--surface-2); color: var(--text); border: 0; border-radius: 10px; font-size: 13px; font-weight: 600; cursor: pointer; }
 </style>

@@ -114,7 +114,7 @@
   .close { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; }
   .head { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; }
   h1 { margin: 0; font-size: 28px; font-weight: 700; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ocre); }
+  .label { font-size: 13px; font-weight: 700; color: var(--ocre); }
   .rules { padding: 2px 14px; }
   .r { display: flex; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 14px; line-height: 1.4; }
   .r.last { border-bottom: 0; }

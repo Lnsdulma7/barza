@@ -94,7 +94,7 @@
   .stamp span.plus { font-size: 34px; }
   .sum { display: flex; flex-direction: column; gap: 3px; }
   .score { font-size: 17px; font-weight: 700; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .label { font-size: 13px; font-weight: 700; color: var(--text-2); }
   .part { display: flex; flex-direction: column; gap: 4px; padding: 5px 0; }
   .ph { display: flex; justify-content: space-between; font-size: 14px; }
   .meter { height: 6px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
