@@ -13,6 +13,8 @@
   import { allySprite } from '../voyage/assets'
   import Cigogne from '../Cigogne.svelte'
   import FeuDeCamp from '../home/FeuDeCamp.svelte'
+  import MotDeChezNous from '../home/MotDeChezNous.svelte'
+  import ProchaineFete from '../home/ProchaineFete.svelte'
   import { go } from '../router.svelte'
   import { GIVRE, xpLive } from '../xp/store'
   import StageStrip from '../voyage/StageStrip.svelte'
@@ -220,6 +222,8 @@
       </a>
     {/if}
 
+    <MotDeChezNous />
+
     <span class="lab" use:reveal>Pour le plaisir</span>
     <div class="sec" use:reveal><CarteJeu /></div>
     <span class="lab" use:reveal>Ta route</span>
@@ -227,6 +231,7 @@
     {#if chest}{@render ruban()}{/if}
     <span class="lab" use:reveal>Ta garde-robe</span>
     <div class="sec" use:reveal><BoutiqueVestiaire /></div>
+    <ProchaineFete />
   {/if}
 </section>
 

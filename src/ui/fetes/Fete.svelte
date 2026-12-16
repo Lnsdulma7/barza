@@ -35,7 +35,7 @@
 
 <section class="fete">
   {#if fete && occ}
-    <SubHead over={from === 'calendrier' ? 'Calendrier des fêtes' : 'Fête du jour'} title={fete.ro} back={from === 'calendrier' ? '#/profil/fetes' : '#/accueil'} />
+    <SubHead over={from === 'calendrier' ? 'Calendrier des fêtes' : occ.date > new Date() && occ.date.toDateString() !== new Date().toDateString() ? 'Prochaine fête' : 'Fête du jour'} title={fete.ro} back={from === 'calendrier' ? '#/profil/fetes' : '#/accueil'} />
     <div class="intro">
       <span class="ico festive"><img src={feteIcon(fete.icone)} alt="" width="64" height="64" /></span>
       <span class="i-t">

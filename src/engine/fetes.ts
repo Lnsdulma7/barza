@@ -137,3 +137,22 @@ export function validateCalendrier(file: CalendrierFile, packIds: Set<string>): 
   }
   return errs
 }
+
+/** Prochaine fête strictement après aujourd'hui (celle du jour, ou en attente, a sa propre carte). */
+export function nextFete(fetes: Fete[], today: Date, birthday?: string): Occurrence | undefined {
+  const from = new Date(today.getFullYear(), today.getMonth(), today.getDate() + 1)
+  const to = new Date(today.getFullYear() + 1, today.getMonth(), today.getDate())
+  return occurrencesBetween(fetes, from, to, birthday)[0]
+}
+
+/** Nombre de jours entre aujourd'hui et une date (minuit local, robuste au changement d'heure). */
+export function daysUntil(date: Date, today: Date): number {
+  const a = Date.UTC(today.getFullYear(), today.getMonth(), today.getDate())
+  const b = Date.UTC(date.getFullYear(), date.getMonth(), date.getDate())
+  return Math.round((b - a) / 86400000)
+}
+
+/** « Demain », « Dans 9 jours » : un compte à rebours doux, jamais un reproche. */
+export function dansLabel(n: number): string {
+  return n <= 1 ? 'Demain' : `Dans ${n} jours`
+}
