@@ -190,7 +190,8 @@
   .mdnote p { margin: 0; font-size: 14px; line-height: 1.45; }
   .badge { flex: none; font-size: 11px; font-weight: 700; color: #1c140c; background: var(--ocre); border-radius: 6px; padding: 1px 6px; margin-top: 2px; }
 
-  .bottom { position: sticky; bottom: calc(var(--tabbar-h) + 8px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 6px; padding-top: 12px; background: linear-gradient(to top, var(--bg) 75%, transparent); }
+  /* Collé à la barre d'onglets, sur fond plein : le texte ne passe plus entre le bouton et la barre (audit UX, option A). */
+  .bottom { position: sticky; bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 6px; padding: 12px 0 10px; background: var(--bg); box-shadow: 0 -18px 18px -6px var(--bg); }
   .big { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; box-shadow: 0 4px 0 rgba(0,0,0,.35); }
 
   .scrim { position: fixed; inset: 0; background: rgba(0,0,0,.55); z-index: 20; }

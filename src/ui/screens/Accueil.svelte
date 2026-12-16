@@ -237,11 +237,11 @@
   .avatar { width: 44px; height: 44px; flex: none; border-radius: 999px; background: var(--surface); border: 1.5px solid var(--ocre); display: grid; place-items: center; overflow: hidden; }
   .avatar :global(svg), .avatar :global(img) { margin-top: 12px; }
   .hello { display: flex; flex-direction: column; gap: 2px; min-width: 0; margin-top: 10px; }
-  .frise { margin-bottom: 20px; }
+  .frise { margin-bottom: 12px; }
   .lab { margin-top: 34px; margin-bottom: -4px; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
   .sec { display: flex; flex-direction: column; }
   .home > .ruban { margin-top: 2px; }
-  .home :global(.fil) { margin-top: 26px; }
+  .home :global(.fil) { margin-top: 18px; }
   .hello h1 { margin: 0; font-size: 24px; font-weight: 700; }
   .pills { display: flex; gap: 8px; flex: none; }
   .pill { display: flex; align-items: center; gap: 4px; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 10px; font-weight: 700; font-size: 14px; }

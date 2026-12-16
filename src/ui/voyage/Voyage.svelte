@@ -143,8 +143,10 @@
   .heroTxt { position: absolute; right: 16px; bottom: 16px; z-index: 2; display: flex; flex-direction: column; align-items: flex-end; gap: 4px; text-align: right; color: #F6EEE4; }
   .city { font-family: var(--font-title); font-size: 40px; font-weight: 700; line-height: 1; }
   .go { margin-top: 6px; background: var(--accent-btn); color: #fff; border-radius: 14px; padding: 10px 16px; font-size: 15px; font-weight: 700; }
-  .sup { height: 170px; padding: 12px; display: flex; flex-direction: column; justify-content: space-between; background: linear-gradient(160deg, #4a1f18, var(--surface)); border-color: #EF6A5C55; }
+  .sup { min-height: 170px; padding: 12px 12px 40px; display: flex; flex-direction: column; justify-content: space-between; background: linear-gradient(160deg, #4a1f18, var(--surface)); border-color: #EF6A5C55; }
   .sup .px { align-self: center; }
+  /* Seuil d'XP et « vaincu » sous le nom du boss, plus sur l'étiquette SUPER BOSS (audit UX, option A). */
+  .sup .tag { top: auto; right: auto; bottom: 12px; left: 12px; }
   .tag.ok { color: #1c140c; background: #8FC489; border-color: #8FC489; }
   .fight { position: absolute; right: 10px; top: 10px; background: var(--accent-btn); color: #fff; border-radius: 10px; padding: 8px 12px; font-size: 13px; font-weight: 700; text-decoration: none; min-height: 36px; display: inline-flex; align-items: center; }
   .tag { position: absolute; right: 10px; top: 10px; font-size: 11px; font-weight: 700; color: var(--text-2); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; }

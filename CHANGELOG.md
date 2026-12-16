@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.23.1 — 2026-12-16
+
+Premières corrections de l'audit UX/UI (option A, maquette avant/après VALIDÉE par Léo).
+
+- **Accueil** : la scène du feu de camp passe en bandeau (rognée en haut, Barza, le feu et le noyer restent entiers) ; la phrase de Barza devient une simple ligne sous la scène, sans cadre ni étiquette « BARZA » (les bulles de la boutique gardent une forme de bulle) ; jauge d'XP plus fine. La Session du jour, Apprendre et Quiz tiennent dans le premier écran. Zone tactile de Barza recalée.
+- **Voyage** : le seuil « dès … XP » (et « vaincu ») passe sous le nom du super boss au lieu de recouvrir « SUPER BOSS ».
+- **Leçon** : le bouton « S'exercer » est collé à la barre d'onglets sur fond plein ; le texte ne passe plus entre les deux.
+- **Message hors-ligne** : petite pastille centrée, sous les points de progression du premier lancement, qui disparaît après 3 s.
+
 ## 0.23.0 — 2026-12-16
 
 Boutons, encadrés et bandeaux de retour refaits dans le style « A1 Flottant » choisi par Léo, avec une seule police : Plus Jakarta Sans (remplace Fraunces et Inter).
