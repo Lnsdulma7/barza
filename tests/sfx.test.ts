@@ -26,8 +26,8 @@ describe('motifs sonores', () => {
   it('les sons de réponse sont courts, le combo reste sous 1,3 s, tout sous 1,8 s', () => {
     for (const t of TIMBRES) {
       for (const ev of ANSWERS) expect(motifDuration(ev, t)).toBeLessThan(1)
-      // L'ouverture du coffre (« Trésor », choisi par Léo) peut résonner un peu plus : rien ne l'attend derrière.
-      for (const ev of EVENTS) expect(motifDuration(ev, t)).toBeLessThanOrEqual(ev === 'coffre' ? 2.1 : ev === 'dragon' ? 3.8 : ['serie', 'butin', 'plein'].includes(ev) ? 2.8 : 1.8)
+      // « Clochettes en fête » (fin, choisie par Léo le 2026-12-16) dure ≈ 2,6 s, plus longue exprès. L'ouverture du coffre (« Trésor », choisi par Léo) peut résonner un peu plus : rien ne l'attend derrière.
+      for (const ev of EVENTS) expect(motifDuration(ev, t)).toBeLessThanOrEqual(ev === 'coffre' ? 2.1 : ev === 'fin' ? 3.2 : ev === 'dragon' ? 3.8 : ['serie', 'butin', 'plein'].includes(ev) ? 2.8 : 1.8)
       expect(motifDuration('combo', t)).toBeLessThan(1.3)
     }
   })

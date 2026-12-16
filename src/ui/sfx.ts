@@ -190,17 +190,24 @@ export function playMotif(ev: SfxEvent, timbre: Timbre = current): boolean {
   if (!c || !master) return false
   const t = c.currentTime + 0.02
   const motif = MOTIFS[ev]
+  let out: AudioNode = master
+  if (motif.gain && motif.gain !== 1) {
+    const bus = c.createGain()
+    bus.gain.value = motif.gain
+    bus.connect(master)
+    out = bus
+  }
   for (const [n, at, vel, len = 1] of motif.notes) {
     const note = timbre === 'tambal' && n > 90 ? n - 12 : n
-    VOICES[timbre](c, master, midiToHz(note), t + at, vel, len)
-    if (motif.octave) VOICES[timbre](c, master, midiToHz(note + 12), t + at, vel * motif.octave, len * 0.8)
-    if (motif.frost && timbre !== 'cloche') cloche(c, master, midiToHz(note + 12), t + at + 0.01, vel * 0.35, len * 0.6)
+    VOICES[timbre](c, out, midiToHz(note), t + at, vel, len)
+    if (motif.octave) VOICES[timbre](c, out, midiToHz(note + 12), t + at, vel * motif.octave, len * 0.8)
+    if (motif.frost && timbre !== 'cloche') cloche(c, out, midiToHz(note + 12), t + at + 0.01, vel * 0.35, len * 0.6)
   }
-  for (const [n, at, vel, len = 1] of motif.bells ?? []) cloche(c, master, midiToHz(n), t + at, vel, len)
-  for (const [n, at, vel, len = 1] of motif.tambal ?? []) tambal(c, master, midiToHz(n), t + at, vel, len)
-  for (const [n, at, vel, len = 1] of motif.brass ?? []) cuivre(c, master, midiToHz(n), t + at, vel, len)
-  for (const [n, at, vel, len] of motif.drums ?? []) tambour(c, master, n, t + at, vel, len)
-  for (const [at, f, v] of clacks(motif.rafales ?? [])) clack(c, master, t + at, v * 0.75, f)
+  for (const [n, at, vel, len = 1] of motif.bells ?? []) cloche(c, out, midiToHz(n), t + at, vel, len)
+  for (const [n, at, vel, len = 1] of motif.tambal ?? []) tambal(c, out, midiToHz(n), t + at, vel, len)
+  for (const [n, at, vel, len = 1] of motif.brass ?? []) cuivre(c, out, midiToHz(n), t + at, vel, len)
+  for (const [n, at, vel, len] of motif.drums ?? []) tambour(c, out, n, t + at, vel, len)
+  for (const [at, f, v] of clacks(motif.rafales ?? [])) clack(c, out, t + at, v * 0.75, f)
   busyUntil = performance.now() + motifDuration(ev, timbre) * 1000
   return true
 }

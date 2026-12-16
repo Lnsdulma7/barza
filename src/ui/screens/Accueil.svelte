@@ -162,7 +162,7 @@
     <div class="notice" class:gel={notice === 'gel'} role="status">
       {#if notice === 'gel'}
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke={GIVRE} stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M3 7l18 10M21 7L3 17"/></svg>
-        <span class="n-txt"><span class="n-t">Un gel a protégé ta série</span>
+        <span class="n-txt"><span class="n-t" data-gel role="button" tabindex="0">Un gel a protégé ta série</span>
           <span class="muted s13">Tu n’as pas pratiqué hier : un gel s’est utilisé tout seul. Ta série de {streak.streak} jour{streak.streak > 1 ? 's' : ''} continue. Il t’en reste {streak.freezes + streak.boughtLeft}.</span></span>
       {:else}
         <span class="n-txt"><span class="n-t">Nouvelle série, c’est reparti</span>

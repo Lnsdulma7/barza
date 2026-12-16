@@ -25,7 +25,7 @@
     <div class="it rare"><Icone objet={acc} size={34} /><span class="t"><b>Accessoire : {acc.nom}</b><span class="muted">À porter dans le vestiaire.</span></span></div>
   {/if}
   {#if content.gel}
-    <div class="it"><Icone objet={{ icone: 'gel' }} size={34} /><span class="t"><b>Gel de série</b><span class="muted">Rangé en réserve : il protège ta série un jour manqué.</span></span></div>
+    <div class="it" data-gel role="button" tabindex="0"><Icone objet={{ icone: 'gel' }} size={34} /><span class="t"><b>Gel de série</b><span class="muted">Rangé en réserve : il protège ta série un jour manqué.</span></span></div>
   {/if}
 </div>
 

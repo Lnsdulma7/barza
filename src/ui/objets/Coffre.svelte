@@ -1,5 +1,5 @@
 <script lang="ts">
-  // Coffre à ouvrir depuis le sac ou la page d'un boss. v0.28 : coffre animé (ChestStage), coffre de boss « Fer du Zmeu »
+  // Coffre à ouvrir depuis le sac ou la page d'un boss. v0.29 : coffre animé (ChestStage), coffre de boss « Fer du Zmeu »
   // (rare garanti), coffre du jour avec son fil d'Ariane. Sons : « Miroitement » fermé, « Trésor » à l'ouverture,
   // « Trésor du dragon » pour un boss (choix de Léo, 2026-12-11 et 2026-12-16), avec vibration.
   import { openChest } from '../../db/objets-data'
