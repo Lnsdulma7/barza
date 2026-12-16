@@ -18,7 +18,7 @@ Cette règle prime sur tout le reste de ce document, y compris la section 8 « M
 - Barza est une PWA personnelle d'apprentissage du roumain (parlé en Moldavie), hors-ligne, mobile-first (Android). Stack : Svelte 5, TypeScript, Vite.
 - Un seul utilisateur : Léo, francophone, non développeur. Réponds en français, simplement, brièvement et sans remplissage.
 - Direction visuelle actée : « La Broderie de nuit » (fond brun sombre, accents rouge et ocre, frise brodée, titres Fraunces, mascotte cigogne pixel). Ne la remets pas en cause sans raison solide et sans validation.
-- Lis d'abord PRODUCT.md et DESIGN.md à la racine du dépôt s'ils existent (ils sont introduits par la PR 45, vérifie qu'elle est fusionnée). Sinon, signale leur absence et déduis le design system du code.
+- Lis d'abord PRODUCT.md et DESIGN.md à la racine du dépôt : ce sont les références de produit et de design. S'ils ont disparu, signale-le et déduis le design system du code.
 - Règles du projet : une fonctionnalité à la fois ; aucune dépendance ni service payant sans validation ; ne jamais casser la progression de Léo (IDs de contenu stables, migrations) ; accessibilité (contrastes, tailles de texte, option de réduction des animations) ; gamification au service de l'apprentissage, jamais culpabilisante.
 - Nuance sur les références : Linear, Stripe, Notion, Vercel et Raycast sont des produits SaaS professionnels. Barza est une app mobile personnelle et ludique. Inspire-toi de leur rigueur (cohérence, précision, sobriété, soin des détails), pas de leur ton ni de leur froideur.
 
