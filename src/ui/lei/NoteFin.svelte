@@ -104,5 +104,5 @@
   .gain { display: flex; align-items: flex-end; gap: 10px; }
   .gtxt { flex: 1; display: flex; flex-direction: column; gap: 4px; padding-bottom: 6px; min-width: 0; }
   .big { font-family: var(--font-title); font-size: 30px; font-weight: 700; color: var(--ocre); display: flex; align-items: center; gap: 6px; }
-  .link { align-self: flex-start; min-height: 44px; background: none; border: 0; padding: 0; color: var(--ocre); font-size: 14px; font-weight: 600; cursor: pointer; }
+  .link { align-self: flex-start; min-height: 44px; background: none; border: 0; padding: 0; color: var(--text); font-size: 14px; font-weight: 600; cursor: pointer; }
 </style>

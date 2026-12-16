@@ -88,7 +88,7 @@
 
     <div class="list-head">
       <span class="label">Thèmes</span>
-      <a href="#/apprendre/grammaire/memo">Mémo des tableaux</a>
+      <a href="#/apprendre/grammaire/memo">Mémo des tableaux <span aria-hidden="true">›</span></a>
     </div>
     {#if view.themes.length}
       <div class="card list">
@@ -128,7 +128,7 @@
   .go { min-height: 52px; font-family: var(--font-title); font-size: 18px; font-weight: 700; }
   .badge { font-size: 11px; font-weight: 700; color: var(--text-2); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; white-space: nowrap; }
   .list-head { display: flex; justify-content: space-between; align-items: baseline; margin-top: 4px; }
-  .list-head a { font-size: 13px; font-weight: 600; text-decoration: none; min-height: 44px; display: flex; align-items: center; }
+  .list-head a { font-size: 13px; font-weight: 600; text-decoration: none; min-height: 44px; display: flex; align-items: center; gap: 4px; }
   .list { padding: 0; }
   .sep { height: 1px; background: var(--line); margin: 0 14px; }
   .row { display: flex; align-items: center; gap: 12px; padding: 12px 14px; text-decoration: none; color: var(--text); min-height: 56px; }

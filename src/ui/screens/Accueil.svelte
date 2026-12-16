@@ -273,6 +273,7 @@
   .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
   /* Barza dans l'anneau de l'objectif, la bulle à côté : pas de cadre. */
   .today { display: flex; flex-direction: column; gap: 4px; text-align: left; background: var(--accent-btn); color: #fff; border: 0; border-radius: 16px; padding: 18px 20px; box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 4px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); cursor: pointer; }
+  .today:active { transform: translateY(3px); box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 1px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); }
   .t-t { font-family: var(--font-title); font-size: 22px; font-weight: 700; }
   .t-s { font-size: 14px; font-weight: 600; opacity: .85; }
   a.more { text-decoration: none; }

@@ -307,5 +307,5 @@
   .warn { margin: 12px 0 0; padding: 8px 10px; border-left: 3px solid var(--accent); background: var(--surface-2); border-radius: 8px; font-size: .875rem; }
   .ok { color: var(--ocre); }
   .wide { width: 100%; margin-top: 12px; }
-  .link { background: none; border: 0; padding: 0; color: var(--ocre); text-decoration: underline; cursor: pointer; }
+  .link { background: none; border: 0; padding: 0; color: var(--text); text-decoration: underline; cursor: pointer; }
 </style>

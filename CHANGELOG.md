@@ -12,6 +12,7 @@ Boutons « Relief net » (audit des boutons, style A et retours choisis par Léo
 - **Plus de tic ni de vibration au toucher** des boutons ; sons et vibrations restent sur les verdicts et les moments forts.
 - **Reflet** seulement sur les actions qui rapportent (coffre à ouvrir, Défier un super boss, jeu bonus) : 3 passages puis plus rien.
 - **Ocre recentré** : liens en couleur du texte, soulignés ; plus de pastille « nouveau » sur les histoires non lues.
+- Finition : bouton « Suite » du lecteur réaligné (plus de marge sous les boutons), relief et état appuyé sur le bouton lecture, le haut-parleur des exercices et les CTA de l'accueil et de Réviser ; liens-textes (Calendrier, Mémo des tableaux, fiches, fins d'exercice) en couleur du texte ; « Temps et modes » sur une ligne en 320 px.
 - DESIGN.md mis à jour (boutons, reflet, sons, ocre).
 
 ## 0.23.1 — 2026-12-16

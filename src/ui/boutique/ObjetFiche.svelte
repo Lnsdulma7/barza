@@ -165,6 +165,6 @@
   .bar { height: 8px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
   .bar span { display: block; height: 100%; background: var(--ocre); }
   .actions { display: flex; flex-direction: column; gap: 10px; align-items: stretch; }
-  .link { min-height: 44px; background: none; border: 0; color: var(--ocre); font-weight: 600; font-size: 14px; cursor: pointer; text-align: center; display: flex; align-items: center; justify-content: center; text-decoration: none; }
+  .link { min-height: 44px; background: none; border: 0; color: var(--text); font-weight: 600; font-size: 14px; cursor: pointer; text-align: center; display: flex; align-items: center; justify-content: center; text-decoration: none; }
   .s12 { font-size: 12px; }
 </style>

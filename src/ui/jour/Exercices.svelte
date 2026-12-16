@@ -252,6 +252,7 @@
   .listen-row { display: flex; align-items: center; justify-content: center; gap: 14px; padding-top: 8px; }
   .listen-row img, .who img { image-rendering: pixelated; }
   .big-listen { width: 76px; height: 76px; border-radius: 999px; background: var(--accent-btn); border: 0; display: grid; place-items: center; box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 4px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); cursor: pointer; }
+  .big-listen:active { transform: translateY(3px); box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 1px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); }
   .slow { align-self: flex-end; width: 52px; height: 52px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); color: var(--text-2); font-size: 12px; font-weight: 700; cursor: pointer; }
   .said { margin: 0; font-size: 18px; font-weight: 700; color: var(--ocre); text-align: center; }
   .line { display: flex; gap: 8px; align-items: flex-start; }

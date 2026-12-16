@@ -86,7 +86,8 @@
   .r-t.done-t { color: var(--text-2); font-weight: 500; text-decoration: line-through; text-decoration-color: var(--ocre); }
   .cta { flex: 1; min-width: 0; display: flex; align-items: center; gap: 12px; text-align: left; background: var(--accent-btn); color: #fff; border: 0; border-radius: 16px;
     padding: 16px 18px 16px 20px; box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 4px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); cursor: pointer; font: inherit; }
-  .cta:active { transform: translateY(3px); }
+  .cta:active { transform: translateY(3px); box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 1px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); }
+  .cta.soft:active, .cta.bonus:active { box-shadow: none; }
   .cta.soft { background: var(--surface); color: var(--text); border: 0; box-shadow: none; padding: 12px 14px 12px 16px; }
   .c-txt { flex: 1; display: flex; flex-direction: column; gap: 3px; min-width: 0; }
   .c-t { font-family: var(--font-title); font-size: 22px; font-weight: 700; line-height: 1.15; }

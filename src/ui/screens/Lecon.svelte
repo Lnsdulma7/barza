@@ -176,7 +176,7 @@
   .md :global(thead th) { border-top: 0; font-size: 12px; color: var(--text-2); font-weight: 600; }
   .md :global(tbody th) { font-size: 13px; color: var(--text-2); font-weight: 500; }
   .before { margin: 0; font-size: 14px; line-height: 1.5; }
-  .before a { color: var(--ocre); }
+  .before a { color: var(--text); }
 
   .ex { display: flex; align-items: center; gap: 12px; padding: 10px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
   .ro { font-size: 16px; font-weight: 600; line-height: 1.5; }

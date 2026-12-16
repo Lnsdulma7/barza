@@ -457,7 +457,8 @@
   .md b, .mdtag { color: var(--ocre); font-size: 11px; letter-spacing: .04em; }
   .player { position: fixed; left: 12px; right: 12px; bottom: calc(10px + env(safe-area-inset-bottom)); max-width: 616px; margin: 0 auto; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 8px; display: flex; align-items: center; gap: 8px; box-shadow: 0 8px 24px rgba(0, 0, 0, .35); }
   .ghost { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; cursor: pointer; }
-  .play { width: 52px; height: 52px; flex: none; display: grid; place-items: center; border-radius: 99px; background: var(--accent-btn); border: 0; cursor: pointer; }
+  .play { width: 52px; height: 52px; flex: none; display: grid; place-items: center; border-radius: 99px; background: var(--accent-btn); border: 0; cursor: pointer; box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 4px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); transition: transform .08s ease, box-shadow .08s ease; }
+  .play:active { transform: translateY(3px); box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 1px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); }
   .chip { min-height: 36px; min-width: 44px; font-size: 13px; font-weight: 700; color: var(--text-2); background: none; border: 1px solid var(--line); border-radius: 99px; padding: 0 10px; cursor: pointer; }
   .chip[aria-pressed='true'] { color: var(--text); border-color: var(--ocre); }
   .suite { min-height: 48px; padding: 0 16px; }
