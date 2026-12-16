@@ -8,8 +8,8 @@ const ANSWERS: SfxEvent[] = ['juste', 'presque', 'faux']
 const total = (p: number | number[]) => (Array.isArray(p) ? p.reduce((a, b) => a + b, 0) : p)
 
 describe('motifs sonores', () => {
-  it('couvre les 16 événements, notes triées et vélocités raisonnables', () => {
-    expect(EVENTS.sort()).toEqual(['coffre', 'coffre-boucle', 'combo', 'echec', 'etape', 'excellent', 'faux', 'fin', 'gel', 'juste', 'objectif', 'ouverture', 'paire', 'presque', 'victoire', 'vulpita'])
+  it('couvre les 17 événements, notes triées et vélocités raisonnables', () => {
+    expect(EVENTS.sort()).toEqual(['coffre', 'coffre-boucle', 'combo', 'echec', 'encouragement', 'etape', 'excellent', 'faux', 'fin', 'gel', 'juste', 'objectif', 'ouverture', 'paire', 'presque', 'victoire', 'vulpita'])
     for (const ev of EVENTS) {
       const notes = MOTIFS[ev].notes
       expect(notes.length).toBeGreaterThan(0)
