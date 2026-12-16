@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.31.1 — 2026-12-16
+
+- **« Un mot de chez nous » retiré de l'accueil** (demande de Léo). Le composant, la logique du mot du jour (`engine/motdujour.ts`) et ses tests sont supprimés. « Prochaine fête » et le reste de l'accueil sont inchangés.
+
 ## 0.31.0 — 2026-12-16
 
 Deux sections en plus à l'accueil (avis du designer, validé par Léo ; rien ne rapporte d'XP, rien ne mesure le temps passé).
