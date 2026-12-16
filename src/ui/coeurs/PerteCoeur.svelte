@@ -1,7 +1,11 @@
 <script lang="ts">
   // H1 · cœur perdu : « −1 » discret dans la correction et le nombre de cœurs restants.
+  import { onMount } from 'svelte'
   import { objetIcon } from './store'
+  import { haptic } from '../sfx'
   let { reste }: { reste: number } = $props()
+  // v0.16.3 : le cœur perdu se sent (remplace la vibration de l'erreur par un motif plus lourd).
+  onMount(() => { const t = setTimeout(() => void haptic('coeur'), 200); return () => clearTimeout(t) })
 </script>
 
 <span class="perte" role="status">
