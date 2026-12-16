@@ -1,12 +1,16 @@
 <script lang="ts">
-  // Session du jour en 4 temps (VALIDÉE par Léo le 2026-12-10, maquettes S0-S6) :
-  // échauffement (10 cartes dues au plus, une seule reprise par carte ratée) → scène des alliés →
-  // 9 exercices variés sur les 5 mots du jour → bilan. « Encore 5 mots » saute l'échauffement.
+  // Session du jour en 5 temps (v0.26, demande de Léo du 2026-12-16) : jeu de révision sur les mots dus
+  // (« Rejouer la scène » ou « La vendange », en alternance ; remplace l'échauffement) → scène des alliés →
+  // 9 exercices variés sur les 5 mots du jour → cartes retournées (mots du jour + mots ratés au jeu) → bilan.
+  // « Encore 5 mots » saute le jeu.
   import { onMount } from 'svelte'
   import type { CardItem } from '../../engine/packs'
   import { buildJourExercises, pickScene, type JourEx, type JourPlan } from '../../engine/jour'
+  import { buildTrous, buildVendange, JEU_MIN, pickJeu, selectJeuItems, type JeuKind, type TrousRound, type VendangeRound } from '../../engine/jeu'
+  import { cardId } from '../../engine/srs'
   import { seededRng } from '../../engine/quiz'
-  import { bumpChemin, doneScenes, gradeFresh, loadJour, markSceneDone, SCENES } from '../../db/jour-data'
+  import { bumpChemin, doneScenes, gradeFresh, gradeJeu, loadJour, markSceneDone, SCENES } from '../../db/jour-data'
+  import { dayKey } from '../../engine/xp'
   import { db } from '../../db/db'
   import Session from '../screens/Session.svelte'
   import Cigogne from '../Cigogne.svelte'
@@ -16,12 +20,14 @@
   import { feedback } from '../sfx'
   import Scene from './Scene.svelte'
   import Exercices from './Exercices.svelte'
+  import JeuTrous from './JeuTrous.svelte'
+  import JeuVendange from './JeuVendange.svelte'
   import Stepper from './Stepper.svelte'
   import { startApprendre } from './apprendre'
 
   let { encore = false }: { encore?: boolean } = $props()
 
-  type Phase = 'chargement' | 'echauffement' | 'scene' | 'exercices' | 'bilan'
+  type Phase = 'chargement' | 'jeu' | 'scene' | 'exercices' | 'cartes' | 'bilan'
   let phase = $state<Phase>('chargement')
   let plan = $state<JourPlan | null>(null)
   let items = $state<Map<string, CardItem>>(new Map())
@@ -29,7 +35,14 @@
   let retention = 0.9
   const since = new Date()
   const t0 = Date.now()
+  /** Jeu du début : mots joués, réussis du premier coup, et mots ratés (2 erreurs ou plus, repris dans les cartes). */
+  let jeu = $state<{ failed: string[]; total: number; firstTry: number }>({ failed: [], total: 0, firstTry: 0 })
+  /** Cartes retournées de la fin (ids de cartes ratées). */
   let warm = $state<{ failed: string[]; total: number; firstTry: number }>({ failed: [], total: 0, firstTry: 0 })
+  let jeuKind = $state<JeuKind>('trous')
+  let trousRounds = $state<TrousRound[]>([])
+  let vendangeRounds = $state<VendangeRound[]>([])
+  let cartesIds = $state<string[]>([])
   let ex = $state<{ missed: Set<string>; right: number; total: number }>({ missed: new Set(), right: 0, total: 0 })
   let nextScene = $state<{ title: string; who: string[] } | null>(null)
   let moreWords = $state(false)
@@ -41,12 +54,37 @@
     retention = ctx.settings.retention
     const fresh = p.fresh.map((id) => ctx.items.get(id)).filter((x): x is CardItem => !!x)
     exercises = buildJourExercises(fresh, [...ctx.items.values()], seededRng(Date.now()), p.scene)
-    phase = p.due.length ? 'echauffement' : afterWarmup()
+    const ids = selectJeuItems(p.due, ctx.items)
+    if (ids.length >= JEU_MIN) {
+      const rng = seededRng(Date.now() + 1)
+      const vend = buildVendange(ids, ctx.items, rng)
+      jeuKind = pickJeu(dayKey(new Date()), vend.length >= JEU_MIN)
+      vendangeRounds = vend
+      trousRounds = buildTrous(ids, ctx.items, [...ctx.items.values()], SCENES, rng)
+      phase = 'jeu'
+    } else phase = afterWarmup()
   })
 
+  /** Fin du jeu : chaque carte due des mots joués est notée ; les mots à 2 erreurs ou plus reviennent dans les cartes de la fin. */
+  async function endJeu(r: { misses: Record<string, number>; total: number; firstTry: number }) {
+    const played = jeuKind === 'vendange' ? vendangeRounds.map((x) => x.itemId) : trousRounds.map((x) => x.itemId)
+    const all = Object.fromEntries(played.map((id) => [id, r.misses[id] ?? 0]))
+    await gradeJeu(plan?.due ?? [], all, retention)
+    jeu = { failed: played.filter((id) => (all[id] ?? 0) >= 2), total: r.total, firstTry: r.firstTry }
+    phase = afterWarmup()
+    if (phase === 'bilan') await toBilan()
+  }
+
   function afterWarmup(): Phase {
-    if (!plan?.fresh.length) return 'bilan'
+    if (!plan?.fresh.length) return afterExercises() === 'cartes' ? 'cartes' : 'bilan'
     return plan.scene ? 'scene' : 'exercices'
+  }
+
+  /** Cartes de la fin : les mots du jour et les mots ratés au jeu du début. */
+  function afterExercises(): Phase {
+    const ids = [...(plan?.fresh ?? []), ...jeu.failed].map((id) => cardId(id, 'ro-fr'))
+    cartesIds = [...new Set(ids)]
+    return cartesIds.length ? 'cartes' : 'bilan'
   }
 
   function quit() {
@@ -56,10 +94,12 @@
   async function finish(r: { missed: Set<string>; right: number; total: number }) {
     ex = r
     if (plan) {
-      await gradeFresh(plan.fresh, r.missed, retention)
+      // Les mots ratés entrent tout de suite en « Encore » ; les autres sont notés par les cartes de la fin.
+      await gradeFresh(plan.fresh.filter((id) => r.missed.has(id)), r.missed, retention)
       if (plan.scene) await markSceneDone(plan.scene.id)
     }
-    await toBilan()
+    phase = afterExercises()
+    if (phase === 'bilan') await toBilan()
   }
 
   async function toBilan() {
@@ -74,42 +114,48 @@
   }
 
   let toRework = $derived.by(() => {
-    const ids = [...warm.failed.map((cid) => cid.slice(0, cid.lastIndexOf('#'))), ...ex.missed]
+    const ids = [...jeu.failed, ...warm.failed.map((cid) => cid.slice(0, cid.lastIndexOf('#'))), ...ex.missed]
     return [...new Set(ids)].map((id) => items.get(id)?.ro ?? id)
   })
   let minutes = $derived(Math.max(1, Math.round((Date.now() - t0) / 60000)))
-  let good = $derived(warm.total + ex.total ? (warm.firstTry + ex.right) / (warm.total + ex.total) : 1)
+  let tot = $derived(jeu.total + warm.total + ex.total)
+  let firstTries = $derived(jeu.firstTry + warm.firstTry + ex.right)
+  let good = $derived(tot ? firstTries / tot : 1)
 </script>
 
 {#if phase === 'chargement'}
   <p class="muted center">Préparation de la session…</p>
-{:else if phase === 'echauffement' && plan}
-  <Session jour={{ ids: plan.due.map((c) => c.id), onend: (r) => { warm = r; phase = afterWarmup(); if (phase === 'bilan') toBilan() }, onquit: quit }} />
+{:else if phase === 'jeu' && jeuKind === 'vendange'}
+  <JeuVendange rounds={vendangeRounds} onend={endJeu} onquit={quit} />
+{:else if phase === 'jeu'}
+  <JeuTrous rounds={trousRounds} onend={endJeu} onquit={quit} />
 {:else if phase === 'scene' && plan?.scene}
   <Scene scene={plan.scene} fresh={plan.fresh} {items} onnext={() => (phase = 'exercices')} onquit={quit} />
 {:else if phase === 'exercices'}
   <Exercices {exercises} {items} onend={finish} onquit={quit} />
+{:else if phase === 'cartes'}
+  <Session jour={{ ids: cartesIds, onend: (r) => { warm = r; toBilan() }, onquit: quit }} />
 {:else if phase === 'bilan'}
   <!-- S6 · Bilan -->
   <section class="end">
-    <Stepper phase={3} onquit={quit} />
+    <Stepper phase={4} onquit={quit} />
     <div class="end-head">
       <Cigogne humeur={good >= 0.7 ? 'fiere' : 'encourage'} taille={96} />
       <div class="end-title">
         <span lang="ro" class="ocre bold s14">{good >= 0.7 ? 'Bravo, Léo!' : 'Bine, Léo!'}</span>
         <h1>{encore ? '5 mots de plus' : 'Session du jour terminée'}</h1>
-        <span class="muted s13">{minutes} min · {warm.firstTry + ex.right} réussite{warm.firstTry + ex.right > 1 ? 's' : ''} sur {warm.total + ex.total} du premier coup</span>
+        <span class="muted s13">{minutes} min · {firstTries} réussite{firstTries > 1 ? 's' : ''} sur {tot} du premier coup</span>
       </div>
     </div>
     <div class="frise" aria-hidden="true"></div>
 
     <div class="stats">
-      {#if !encore}<div class="card stat"><span class="n">{warm.total}</span><span class="muted s12">cartes revues</span></div>{/if}
+      {#if !encore}<div class="card stat"><span class="n">{jeu.total + warm.total}</span><span class="muted s12">mots revus</span></div>{/if}
       <div class="card stat"><span class="n ocre">{plan?.fresh.length ?? 0}</span><span class="muted s12">nouveaux mots</span></div>
       <div class="card stat"><span class="n">{ex.right}/{ex.total}</span><span class="muted s12">exercices</span></div>
     </div>
 
-    {#if warm.total + ex.total > 0}<XpFin {since} />{/if}
+    {#if tot > 0}<XpFin {since} />{/if}
 
     {#if toRework.length}
       <div class="card col">

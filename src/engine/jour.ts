@@ -186,6 +186,21 @@ function surfaceForms(scene: Scene): string[] {
   return scene.lines.flatMap((l) => lineSegments(l).filter((s) => s.ref && !/\s/.test(s.t)).map((s) => s.t))
 }
 
+/** Réplique à trou d'une scène pour un mot (propositions = les autres formes de la scène, même casse). Sert aux exercices et au jeu du début. */
+export function clozeRound(scene: Scene, itemId: string, rng: Rng): { who: AllyId; before: string; after: string; fr: string; choices: string[]; answerIndex: number } | undefined {
+  const c = sceneCloze(scene, itemId)
+  if (!c) return undefined
+  const answer = c.segs[c.seg].t
+  const before = c.segs.slice(0, c.seg).map((s) => s.t).join('')
+  const after = c.segs.slice(c.seg + 1).map((s) => s.t).join('')
+  // Même casse pour toutes les propositions : une majuscule ne doit pas trahir la réponse.
+  const start = !before.trim() || /[.!?…]\s*$/.test(before)
+  const cased = (f: string) => (start ? f.charAt(0).toLocaleUpperCase('ro') + f.slice(1) : f.toLocaleLowerCase('ro'))
+  const forms = [...new Set(surfaceForms(scene).map(cased).filter((f) => normalize(f) !== normalize(answer)))]
+  if (forms.length < 2) return undefined
+  return { who: c.line.who, before, after, fr: c.line.fr, ...qcm(answer, forms, rng) }
+}
+
 /** Phrase à remettre dans l'ordre : une réplique de 3 à 9 mots contenant le mot, sinon un exemple du mot. */
 function orderSource(item: CardItem, scene?: Scene): { ro: string; fr: string; who?: AllyId } | undefined {
   const ok = (ro: string) => {
@@ -216,17 +231,8 @@ export function buildJourExercises(fresh: CardItem[], pool: CardItem[], rng: Rng
   const frro = (it: CardItem): JourEx => ({ kind: 'qcm-fr-ro', key: key('qcm-fr-ro'), itemId: it.id, prompt: shortFr(it.fr), ...qcm(it.ro, others(it, fresh, pool, 'ro', rng), rng) })
   const trous = (it: CardItem): JourEx | undefined => {
     if (!scene) return undefined
-    const c = sceneCloze(scene, it.id)
-    if (!c) return undefined
-    const answer = c.segs[c.seg].t
-    const before = c.segs.slice(0, c.seg).map((s) => s.t).join('')
-    const after = c.segs.slice(c.seg + 1).map((s) => s.t).join('')
-    // Même casse pour toutes les propositions : une majuscule ne doit pas trahir la réponse.
-    const start = !before.trim() || /[.!?…]\s*$/.test(before)
-    const cased = (f: string) => (start ? f.charAt(0).toLocaleUpperCase('ro') + f.slice(1) : f.toLocaleLowerCase('ro'))
-    const forms = [...new Set(surfaceForms(scene).map(cased).filter((f) => normalize(f) !== normalize(answer)))]
-    if (forms.length < 2) return undefined
-    return { kind: 'trous', key: key('trous'), itemId: it.id, who: c.line.who, before, after, fr: c.line.fr, ...qcm(answer, forms, rng) }
+    const r = clozeRound(scene, it.id, rng)
+    return r ? { kind: 'trous', key: key('trous'), itemId: it.id, who: r.who, before: r.before, after: r.after, fr: r.fr, choices: r.choices, answerIndex: r.answerIndex } : undefined
   }
   const ordre = (it: CardItem): JourEx | undefined => {
     const src = orderSource(it, scene)
