@@ -1,12 +1,16 @@
 # Changelog
 
-## 0.30.0 — 2026-12-16
+## 0.31.0 — 2026-12-16
 
 Deux sections en plus à l'accueil (avis du designer, validé par Léo ; rien ne rapporte d'XP, rien ne mesure le temps passé).
 
 - **« Un mot de chez nous »** (sous « Aujourd'hui ») : un mot moldave (MD) par jour, tiré de tes packs installés par la date, avec écoute, phrase d'exemple et note « chez nous / en Roumanie ». Si le mot est encore « natif-requis », la carte le dit.
 - **« Prochaine fête »** (tout en bas, après « Ta garde-robe ») : la fête suivante du calendrier moldave, compte à rebours doux (« Dans 9 jours »), nombre de mots ; un appui ouvre la fiche (titre « Prochaine fête »). La fête du jour garde sa carte en haut.
 - Logique testée dans tests/motdujour.test.ts.
+
+## 0.30.0 — 2026-12-16
+
+- **Thème clair « Ivoire »** (crème #f8f3e8, choix de Léo parmi 4 nuances) : gratuit, à choisir dans Profil > Vestiaire > Thème. Textes bruns, bandeaux de retour pastel, contrastes AA ; la barre du navigateur suit. La scène du feu de camp reste nocturne.
 
 ## 0.29.1 — 2026-12-16
 
