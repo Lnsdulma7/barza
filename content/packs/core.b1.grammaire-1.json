@@ -3,13 +3,15 @@
   "formatVersion": 1,
   "pack": {
     "id": "core.b1.grammaire-1",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "title": "Grammaire · cas, pronoms et nombres",
     "level": "B1",
     "tags": [
       "gram:genitif-datif",
       "gram:pronom-cod",
-      "gram:numeraux"
+      "gram:numeraux",
+      "gram:genres-pluriels",
+      "gram:relatifs"
     ],
     "reviewedAt": "2026-12-09",
     "changelog": [
@@ -22,6 +24,11 @@
         "version": "1.1.0",
         "date": "2026-12-10",
         "note": "Leçons réécrites pour être plus pédagogiques : l'idée en partant du français, une scène de la vraie vie, la règle pas à pas avec petits tests, à retenir, mots de grammaire reliés au glossaire. IDs inchangés. Relecture indépendante : combinaisons devant « o » corrigées (ne-o, v-o, le-o au lieu de ni-o, vi-o, li-o, erreur présente depuis la 1.0.0), trait d'union au passé composé (mi l-a dat), noms en -ie au génitif (familiei), exception « ora unu », traductions de « le-am spus » précisées, piège des combinaisons réécrit."
+      },
+      {
+        "version": "1.2.0",
+        "date": "2026-12-16",
+        "note": "Deux leçons pour les boss d'Apprendre de la quête : genres et pluriels (Ursul), relatifs (Setilă), 16 exercices chacune. Relecture à faire par un natif (statut natif-requis)."
       }
     ]
   },
@@ -2377,6 +2384,933 @@
       "explain": "Pour l'heure, on dit « ora unu » (et non « una »).",
       "see": [
         "gram.nombres.numeraux"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.noms.genres-01",
+      "level": "B1",
+      "tags": [
+        "gram:genres-pluriels"
+      ],
+      "kind": "cloze",
+      "instruction": "Mets « soră » au pluriel.",
+      "prompt": "Am două {{surori}} și un frate.",
+      "fr": "J'ai deux sœurs et un frère.",
+      "accept": {
+        "1": [
+          "surori"
+        ]
+      },
+      "explain": "soră → surori (féminin en -ă, mais pluriel en -i : à apprendre avec le mot).",
+      "see": [
+        "gram.noms.genres-pluriels"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.noms.genres-02",
+      "level": "B1",
+      "tags": [
+        "gram:genres-pluriels"
+      ],
+      "kind": "cloze",
+      "instruction": "Mets « scaun » au pluriel (c'est un neutre).",
+      "prompt": "În cameră sunt trei {{scaune}}.",
+      "fr": "Dans la pièce il y a trois chaises.",
+      "accept": {
+        "1": [
+          "scaune"
+        ]
+      },
+      "explain": "Neutre : un scaun, două scaune. Au pluriel, le neutre se comporte comme un féminin (-e).",
+      "see": [
+        "gram.noms.genres-pluriels"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.noms.genres-03",
+      "level": "B1",
+      "tags": [
+        "gram:genres-pluriels"
+      ],
+      "kind": "cloze",
+      "instruction": "Mets « copil » au pluriel.",
+      "prompt": "Vecinii mei au doi {{copii}}.",
+      "fr": "Mes voisins ont deux enfants.",
+      "accept": {
+        "1": [
+          "copii"
+        ]
+      },
+      "explain": "Masculin : copil → copii (le l tombe, deux i).",
+      "see": [
+        "gram.noms.genres-pluriels"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.noms.genres-04",
+      "level": "B1",
+      "tags": [
+        "gram:genres-pluriels"
+      ],
+      "kind": "cloze",
+      "instruction": "Mets « carte » au pluriel.",
+      "prompt": "Cumpăr două {{cărți}} pentru Maria.",
+      "fr": "J'achète deux livres pour Maria.",
+      "accept": {
+        "1": [
+          "cărți"
+        ]
+      },
+      "explain": "Féminin en -e : pluriel en -i, et le a devient ă : carte → cărți.",
+      "see": [
+        "gram.noms.genres-pluriels"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.noms.genres-05",
+      "level": "B1",
+      "tags": [
+        "gram:genres-pluriels"
+      ],
+      "kind": "transform",
+      "instruction": "Mets au pluriel avec « două ».",
+      "prompt": "un telefon",
+      "fr": "deux téléphones",
+      "accept": {
+        "1": [
+          "două telefoane"
+        ]
+      },
+      "explain": "Neutre : un telefon, două telefoane (-oane après le o).",
+      "see": [
+        "gram.noms.genres-pluriels"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.noms.genres-06",
+      "level": "B1",
+      "tags": [
+        "gram:genres-pluriels"
+      ],
+      "kind": "error-spot",
+      "instruction": "Touche le mot faux.",
+      "prompt": "Pe masă sunt două pahari.",
+      "fr": "Sur la table il y a deux verres.",
+      "accept": {
+        "faux": [
+          "pahari"
+        ],
+        "correct": [
+          "Pe masă sunt două pahare."
+        ]
+      },
+      "explain": "pahar est un neutre : două pahare (-e), pas -i comme les masculins.",
+      "see": [
+        "gram.noms.genres-pluriels"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.noms.genres-07",
+      "level": "B1",
+      "tags": [
+        "gram:genres-pluriels"
+      ],
+      "kind": "choice",
+      "instruction": "Quelle phrase est correcte ?",
+      "prompt": "Les deux garçons dorment.",
+      "fr": "Les deux garçons dorment.",
+      "accept": {
+        "1": [
+          "Cei doi băieți dorm."
+        ]
+      },
+      "explain": "băiat → băieți (le t devient ț devant -i). Avec « doi », on est au masculin.",
+      "see": [
+        "gram.noms.genres-pluriels"
+      ],
+      "options": [
+        "Cei doi băieți dorm.",
+        "Cei doi băiați dorm.",
+        "Cele două băiete dorm.",
+        "Cei două băieți dorm."
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.noms.genres-08",
+      "level": "B1",
+      "tags": [
+        "gram:genres-pluriels"
+      ],
+      "kind": "order",
+      "instruction": "Remets les mots dans l'ordre.",
+      "prompt": "Avem trei locuri libere la masă.",
+      "fr": "Nous avons trois places libres à table.",
+      "accept": {
+        "1": [
+          "Avem trei locuri libere la masă."
+        ]
+      },
+      "explain": "loc est un neutre : trei locuri (-uri).",
+      "see": [
+        "gram.noms.genres-pluriels"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.noms.genres-09",
+      "level": "B1",
+      "tags": [
+        "gram:genres-pluriels"
+      ],
+      "kind": "cloze",
+      "instruction": "Mets « hotel » au pluriel.",
+      "prompt": "În oraș sunt multe {{hoteluri}}.",
+      "fr": "Il y a beaucoup d'hôtels en ville.",
+      "accept": {
+        "1": [
+          "hoteluri"
+        ]
+      },
+      "explain": "Beaucoup de neutres empruntés font -uri : hotel → hoteluri.",
+      "see": [
+        "gram.noms.genres-pluriels"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.noms.genres-10",
+      "level": "B1",
+      "tags": [
+        "gram:genres-pluriels"
+      ],
+      "kind": "cloze",
+      "instruction": "Mets « prieten » au pluriel.",
+      "prompt": "Am trei {{prieteni}} la Orhei.",
+      "fr": "J'ai trois amis à Orhei.",
+      "accept": {
+        "1": [
+          "prieteni"
+        ]
+      },
+      "explain": "Masculin : on ajoute -i. prieten → prieteni.",
+      "see": [
+        "gram.noms.genres-pluriels"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.noms.genres-pluriels",
+      "level": "B1",
+      "tags": [
+        "gram:genres-pluriels"
+      ],
+      "fr": "Masculin, féminin, neutre : le genre et le pluriel",
+      "title": "Masculin, féminin, neutre : le genre et le pluriel",
+      "teaser": "un scaun, două scaune · o casă, două case · doi frați",
+      "body": "- Trois genres : masculin, féminin, **neutre**.\n- Le neutre est **masculin au singulier, féminin au pluriel**.\n- Pluriel : masculin **-i**, féminin **-e** ou **-i**, neutre **-e** ou **-uri**.\n\n| | singulier | pluriel |\n|---|---|---|\n| masculin | un băiat, un vecin | doi băieți, doi vecini |\n| féminin | o casă, o carte | două case, două cărți |\n| neutre | un scaun, un telefon | două scaune, două telefoane |",
+      "examples": [
+        {
+          "ro": "Am doi frați și două surori.",
+          "fr": "J'ai deux frères et deux sœurs."
+        },
+        {
+          "ro": "În sală sunt zece scaune.",
+          "fr": "Dans la salle il y a dix chaises."
+        },
+        {
+          "ro": "Cumpăr două cărți și trei caiete.",
+          "fr": "J'achète deux livres et trois cahiers."
+        },
+        {
+          "ro": "Vecinii au doi copii.",
+          "fr": "Les voisins ont deux enfants."
+        }
+      ],
+      "pitfall": "Le neutre est le piège : un scaun (masculin) mais două scaune (féminin). Retiens le mot avec son pluriel : scaun, scaune.",
+      "exercises": [
+        "ex.noms.genres-01",
+        "ex.noms.genres-02",
+        "ex.noms.genres-03",
+        "ex.noms.genres-04",
+        "ex.noms.genres-05",
+        "ex.noms.genres-06",
+        "ex.noms.genres-07",
+        "ex.noms.genres-08",
+        "ex.noms.genres-09",
+        "ex.noms.genres-10",
+        "ex.noms.genres-11",
+        "ex.noms.genres-12",
+        "ex.noms.genres-13",
+        "ex.noms.genres-14",
+        "ex.noms.genres-15",
+        "ex.noms.genres-16"
+      ],
+      "review": {
+        "status": "natif-requis"
+      },
+      "idea": "En français, un nom est masculin ou féminin. Le roumain ajoute un troisième genre, le **neutre**, qui n'a rien de mystérieux : il va avec « un » au singulier et avec « două » au pluriel. Bonne nouvelle : le pluriel suit quelques réflexes simples, et on les apprend avec les mots.",
+      "scene": {
+        "where": "chez bunica, à Soroca",
+        "lines": [
+          {
+            "who": "Bunica",
+            "ro": "Câți copii are vecinul?",
+            "fr": "Combien d'enfants a le voisin ?"
+          },
+          {
+            "who": "Toi",
+            "ro": "Are doi băieți și două fete.",
+            "fr": "Il a deux garçons et deux filles."
+          },
+          {
+            "who": "Bunica",
+            "ro": "Și câte scaune ne trebuie la masă?",
+            "fr": "Et combien de chaises nous faut-il à table ?"
+          },
+          {
+            "who": "Toi",
+            "ro": "Zece scaune, bunico.",
+            "fr": "Dix chaises, grand-mère."
+          }
+        ],
+        "note": "*doi băieți* (masculin), *două fete* (féminin), *zece scaune* (neutre : le pluriel ressemble à un féminin). Tu en as besoin pour compter ce que tu vois autour de toi."
+      },
+      "steps": [
+        {
+          "title": "Trois genres, pas deux",
+          "body": "Masculin : *un băiat, un vecin, un copil*. Féminin : *o fată, o casă, o carte*. Neutre : *un scaun, un telefon, un loc*.\n\nAstuce : au singulier le neutre dit **un**, comme le masculin. Au pluriel il dit **două**, comme le féminin.",
+          "check": {
+            "q": "« Deux chaises » : *două scaune* ou *doi scaune* ?",
+            "a": "*două scaune* : scaun est un neutre, donc féminin au pluriel."
+          }
+        },
+        {
+          "title": "Masculin : on ajoute -i",
+          "body": "| un… | des… |\n|---|---|\n| vecin | vecini |\n| prieten | prieteni |\n| copil | copii |\n| băiat | băieți |\n| frate | frați |\n\nQuelques consonnes changent devant le -i (*t → ț*, *te → ți*), et *copil* perd son *l*. Ce sont des réflexes à apprendre mot par mot.",
+          "check": {
+            "q": "Pluriel de *prieten* ?",
+            "a": "*prieteni*."
+          }
+        },
+        {
+          "title": "Féminin en -ă : -e",
+          "body": "| o… | două… |\n|---|---|\n| casă | case |\n| masă | mese |\n| fată | fete |\n\nLe *-ă* final devient *-e* (parfois avec un petit changement de voyelle : *masă → mese*). Exception à connaître : *soră → surori*.",
+          "check": {
+            "q": "Pluriel de *casă* ?",
+            "a": "*case*."
+          }
+        },
+        {
+          "title": "Féminin en -e : -i",
+          "body": "| o… | două… |\n|---|---|\n| carte | cărți |\n| noapte | nopți |\n| lecție | lecții |\n\nLe *-e* final devient *-i* et la voyelle d'avant peut changer (*carte → cărți*).",
+          "check": {
+            "q": "Pluriel de *noapte* ?",
+            "a": "*nopți*."
+          }
+        },
+        {
+          "title": "Neutre : -e ou -uri",
+          "body": "| un… | două… |\n|---|---|\n| scaun | scaune |\n| pahar | pahare |\n| telefon | telefoane |\n| loc | locuri |\n| hotel | hoteluri |\n\nPas de règle parfaite : apprends le pluriel avec le mot. *-uri* est fréquent pour les mots courts et les mots empruntés.",
+          "check": {
+            "q": "Pluriel de *loc* ?",
+            "a": "*locuri*."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.syntaxe.relatifs-01",
+      "level": "B1",
+      "tags": [
+        "gram:relatifs"
+      ],
+      "kind": "cloze",
+      "instruction": "Complète avec le relatif.",
+      "prompt": "Omul {{care}} vorbește la telefon e vecinul meu.",
+      "fr": "L'homme qui parle au téléphone est mon voisin.",
+      "accept": {
+        "1": [
+          "care"
+        ]
+      },
+      "explain": "Sujet de la relative : care (qui).",
+      "see": [
+        "gram.syntaxe.relatifs"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.syntaxe.relatifs-02",
+      "level": "B1",
+      "tags": [
+        "gram:relatifs"
+      ],
+      "kind": "cloze",
+      "instruction": "Complète avec le petit mot de reprise.",
+      "prompt": "Cartea pe care {{o}} citesc e foarte bună.",
+      "fr": "Le livre que je lis est très bon.",
+      "accept": {
+        "1": [
+          "o"
+        ]
+      },
+      "explain": "Complément d'objet : pe care + reprise (o pour un féminin) : cartea pe care o citesc.",
+      "see": [
+        "gram.syntaxe.relatifs"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.syntaxe.relatifs-03",
+      "level": "B1",
+      "tags": [
+        "gram:relatifs"
+      ],
+      "kind": "cloze",
+      "instruction": "Complète avec le petit mot de reprise.",
+      "prompt": "Fratele pe care {{îl}} aștept vine azi.",
+      "fr": "Le frère que j'attends arrive aujourd'hui.",
+      "accept": {
+        "1": [
+          "îl"
+        ]
+      },
+      "explain": "Masculin : pe care îl. Le roumain répète l'objet après care.",
+      "see": [
+        "gram.syntaxe.relatifs"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.syntaxe.relatifs-04",
+      "level": "B1",
+      "tags": [
+        "gram:relatifs"
+      ],
+      "kind": "cloze",
+      "instruction": "Complète avec la préposition.",
+      "prompt": "Orașul {{în}} care locuiesc e mic.",
+      "fr": "La ville où j'habite est petite.",
+      "accept": {
+        "1": [
+          "în"
+        ]
+      },
+      "explain": "Préposition + care : în care (dans lequel / où).",
+      "see": [
+        "gram.syntaxe.relatifs"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.syntaxe.relatifs-05",
+      "level": "B1",
+      "tags": [
+        "gram:relatifs"
+      ],
+      "kind": "cloze",
+      "instruction": "Complète avec la préposition.",
+      "prompt": "Femeia {{cu}} care vorbesc e vecina mea.",
+      "fr": "La femme avec qui je parle est ma voisine.",
+      "accept": {
+        "1": [
+          "cu"
+        ]
+      },
+      "explain": "cu care = avec qui, avec lequel.",
+      "see": [
+        "gram.syntaxe.relatifs"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.syntaxe.relatifs-06",
+      "level": "B1+",
+      "tags": [
+        "gram:relatifs"
+      ],
+      "kind": "cloze",
+      "instruction": "Complète avec le relatif au datif (masculin).",
+      "prompt": "Copilul {{căruia}} îi dau cartea e nepotul meu.",
+      "fr": "L'enfant à qui je donne le livre est mon neveu.",
+      "accept": {
+        "1": [
+          "căruia"
+        ]
+      },
+      "explain": "Datif masculin singulier : căruia, repris par îi.",
+      "see": [
+        "gram.syntaxe.relatifs"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.syntaxe.relatifs-07",
+      "level": "B1+",
+      "tags": [
+        "gram:relatifs"
+      ],
+      "kind": "cloze",
+      "instruction": "Complète avec le relatif au datif (féminin).",
+      "prompt": "Fata {{căreia}} îi scriu e prietena mea.",
+      "fr": "La fille à qui j'écris est mon amie.",
+      "accept": {
+        "1": [
+          "căreia"
+        ]
+      },
+      "explain": "Datif féminin singulier : căreia, repris par îi.",
+      "see": [
+        "gram.syntaxe.relatifs"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.syntaxe.relatifs-08",
+      "level": "B1",
+      "tags": [
+        "gram:relatifs"
+      ],
+      "kind": "error-spot",
+      "instruction": "Touche le mot faux.",
+      "prompt": "Omul pe care vorbesc e vecinul meu.",
+      "fr": "L'homme avec qui je parle est mon voisin.",
+      "accept": {
+        "faux": [
+          "pe"
+        ],
+        "correct": [
+          "Omul cu care vorbesc e vecinul meu."
+        ]
+      },
+      "explain": "Parler avec quelqu'un : cu care. « pe care » sert pour un objet direct.",
+      "see": [
+        "gram.syntaxe.relatifs"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.syntaxe.relatifs-09",
+      "level": "B1",
+      "tags": [
+        "gram:relatifs"
+      ],
+      "kind": "error-spot",
+      "instruction": "Touche l'endroit où il manque un mot.",
+      "prompt": "Cartea pe care citesc e bună.",
+      "fr": "Le livre que je lis est bon.",
+      "accept": {
+        "faux": [
+          "citesc"
+        ],
+        "correct": [
+          "Cartea pe care o citesc e bună."
+        ]
+      },
+      "explain": "Avec pe care, il faut la reprise : pe care o citesc.",
+      "see": [
+        "gram.syntaxe.relatifs"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.syntaxe.relatifs-10",
+      "level": "B1",
+      "tags": [
+        "gram:relatifs"
+      ],
+      "kind": "order",
+      "instruction": "Remets les mots dans l'ordre.",
+      "prompt": "Casa în care locuiește bunica e veche.",
+      "fr": "La maison où habite grand-mère est vieille.",
+      "accept": {
+        "1": [
+          "Casa în care locuiește bunica e veche."
+        ]
+      },
+      "explain": "în care = où, dans laquelle. Le verbe vient après le relatif.",
+      "see": [
+        "gram.syntaxe.relatifs"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.syntaxe.relatifs",
+      "level": "B1",
+      "tags": [
+        "gram:relatifs"
+      ],
+      "fr": "Relier deux phrases : care, pe care, căruia",
+      "title": "Relier deux phrases : care, pe care, căruia",
+      "teaser": "omul care vorbește · cartea pe care o citesc · fata căreia îi scriu",
+      "body": "- **care** = qui, que, lequel (il ne change pas).\n- Objet direct : **pe care** + **reprise** (*pe care o citesc*).\n- Avec une préposition : **cu care, în care, despre care**.\n- À qui : **căruia** (masculin), **căreia** (féminin), **cărora** (pluriel).\n\n| français | roumain |\n|---|---|\n| l'homme qui parle | omul **care** vorbește |\n| le livre que je lis | cartea **pe care o** citesc |\n| la femme avec qui je parle | femeia **cu care** vorbesc |\n| l'enfant à qui je donne | copilul **căruia** îi dau |",
+      "examples": [
+        {
+          "ro": "Omul care vorbește e vecinul meu.",
+          "fr": "L'homme qui parle est mon voisin."
+        },
+        {
+          "ro": "Cartea pe care o citesc e bună.",
+          "fr": "Le livre que je lis est bon."
+        },
+        {
+          "ro": "Orașul în care locuiesc e mic.",
+          "fr": "La ville où j'habite est petite."
+        },
+        {
+          "ro": "Fata căreia îi scriu e prietena mea.",
+          "fr": "La fille à qui j'écris est mon amie."
+        }
+      ],
+      "pitfall": "Après « pe care », n'oublie pas la reprise : cartea pe care **o** citesc, fratele pe care **îl** aștept. Sans elle, la phrase sonne faux.",
+      "exercises": [
+        "ex.syntaxe.relatifs-01",
+        "ex.syntaxe.relatifs-02",
+        "ex.syntaxe.relatifs-03",
+        "ex.syntaxe.relatifs-04",
+        "ex.syntaxe.relatifs-05",
+        "ex.syntaxe.relatifs-06",
+        "ex.syntaxe.relatifs-07",
+        "ex.syntaxe.relatifs-08",
+        "ex.syntaxe.relatifs-09",
+        "ex.syntaxe.relatifs-10",
+        "ex.syntaxe.relatifs-11",
+        "ex.syntaxe.relatifs-12",
+        "ex.syntaxe.relatifs-13",
+        "ex.syntaxe.relatifs-14",
+        "ex.syntaxe.relatifs-15",
+        "ex.syntaxe.relatifs-16"
+      ],
+      "review": {
+        "status": "natif-requis"
+      },
+      "idea": "En français, on a *qui, que, dont, où, à qui*. En roumain, presque tout passe par un seul petit mot, **care**, qui ne change pas. Ce sont les petits mots autour (pe, cu, în, et la reprise) qui disent son rôle.",
+      "scene": {
+        "where": "au marché d'Orhei",
+        "lines": [
+          {
+            "who": "Lilia",
+            "ro": "Cine e omul care vinde mere?",
+            "fr": "Qui est l'homme qui vend des pommes ?"
+          },
+          {
+            "who": "Toi",
+            "ro": "E vecinul căruia îi dă bunica nuci.",
+            "fr": "C'est le voisin à qui grand-mère donne des noix."
+          },
+          {
+            "who": "Lilia",
+            "ro": "Și coșul pe care îl ții?",
+            "fr": "Et le panier que tu tiens ?"
+          },
+          {
+            "who": "Toi",
+            "ro": "E coșul în care pun fructele.",
+            "fr": "C'est le panier dans lequel je mets les fruits."
+          }
+        ],
+        "note": "*care vinde* (sujet), *căruia îi dă* (à qui), *pe care îl ții* (que + reprise), *în care pun* (dans lequel). Un seul mot, *care*, fait tout le travail."
+      },
+      "steps": [
+        {
+          "title": "care = qui",
+          "body": "Pour dire « qui » sujet, **care** suffit, quel que soit le genre :\n- *omul **care** vorbește* = l'homme qui parle\n- *femeia **care** vinde* = la femme qui vend",
+          "check": {
+            "q": "« La fille qui chante » ?",
+            "a": "*fata care cântă*."
+          }
+        },
+        {
+          "title": "pe care + reprise = que",
+          "body": "Pour « que » (objet direct), on met **pe care** et on **répète** l'objet avec un petit mot devant le verbe : *îl* (masculin), *o* (féminin), *îi / le* (pluriel).\n- *cartea pe care **o** citesc* = le livre que je lis\n- *fratele pe care **îl** aștept* = le frère que j'attends",
+          "check": {
+            "q": "« Le livre que je lis » ?",
+            "a": "*cartea pe care o citesc*."
+          }
+        },
+        {
+          "title": "Préposition + care",
+          "body": "Avec une préposition, elle se place juste avant **care** :\n- *orașul **în care** locuiesc* = la ville où j'habite\n- *femeia **cu care** vorbesc* = la femme avec qui je parle\n- *filmul **despre care** vorbim* = le film dont nous parlons",
+          "check": {
+            "q": "« La femme avec qui je parle » ?",
+            "a": "*femeia cu care vorbesc*."
+          }
+        },
+        {
+          "title": "căruia, căreia = à qui",
+          "body": "Quand on dit « à qui », on prend le datif de **care** : **căruia** (masculin), **căreia** (féminin), **cărora** (pluriel), repris par *îi* ou *le* devant le verbe.\n- *copilul **căruia** îi dau cartea*\n- *fata **căreia** îi scriu*",
+          "check": {
+            "q": "« La fille à qui j'écris » ?",
+            "a": "*fata căreia îi scriu*."
+          }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.noms.genres-11",
+      "level": "B1",
+      "tags": [
+        "gram:genres-pluriels"
+      ],
+      "kind": "cloze",
+      "instruction": "Mets « fată » au pluriel.",
+      "prompt": "În clasă sunt cinci {{fete}}.",
+      "fr": "Dans la classe il y a cinq filles.",
+      "accept": {
+        "1": [
+          "fete"
+        ]
+      },
+      "explain": "Féminin en -ă : fată → fete.",
+      "see": [
+        "gram.noms.genres-pluriels"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.noms.genres-12",
+      "level": "B1",
+      "tags": [
+        "gram:genres-pluriels"
+      ],
+      "kind": "cloze",
+      "instruction": "Mets « masă » au pluriel.",
+      "prompt": "În restaurant sunt zece {{mese}}.",
+      "fr": "Au restaurant il y a dix tables.",
+      "accept": {
+        "1": [
+          "mese"
+        ]
+      },
+      "explain": "masă → mese (le a devient e).",
+      "see": [
+        "gram.noms.genres-pluriels"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.noms.genres-13",
+      "level": "B1",
+      "tags": [
+        "gram:genres-pluriels"
+      ],
+      "kind": "cloze",
+      "instruction": "Mets « pahar » au pluriel.",
+      "prompt": "Aducem patru {{pahare}} pentru vin.",
+      "fr": "Nous apportons quatre verres pour le vin.",
+      "accept": {
+        "1": [
+          "pahare"
+        ]
+      },
+      "explain": "Neutre : un pahar, patru pahare.",
+      "see": [
+        "gram.noms.genres-pluriels"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.noms.genres-14",
+      "level": "B1",
+      "tags": [
+        "gram:genres-pluriels"
+      ],
+      "kind": "cloze",
+      "instruction": "Mets « noapte » au pluriel.",
+      "prompt": "Stau acolo trei {{nopți}}.",
+      "fr": "Je reste là-bas trois nuits.",
+      "accept": {
+        "1": [
+          "nopți"
+        ]
+      },
+      "explain": "Féminin en -e : noapte → nopți.",
+      "see": [
+        "gram.noms.genres-pluriels"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.noms.genres-15",
+      "level": "B1",
+      "tags": [
+        "gram:genres-pluriels"
+      ],
+      "kind": "error-spot",
+      "instruction": "Touche le mot faux.",
+      "prompt": "Avem două scaune și doi mese.",
+      "fr": "Nous avons deux chaises et deux tables.",
+      "accept": {
+        "faux": [
+          "doi"
+        ],
+        "correct": [
+          "Avem două scaune și două mese."
+        ]
+      },
+      "explain": "mese est féminin : două mese, pas doi.",
+      "see": [
+        "gram.noms.genres-pluriels"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.noms.genres-16",
+      "level": "B1",
+      "tags": [
+        "gram:genres-pluriels"
+      ],
+      "kind": "transform",
+      "instruction": "Mets au pluriel avec « doi » ou « două ».",
+      "prompt": "un vecin",
+      "fr": "deux voisins",
+      "accept": {
+        "1": [
+          "doi vecini"
+        ]
+      },
+      "explain": "Masculin : un vecin → doi vecini.",
+      "see": [
+        "gram.noms.genres-pluriels"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.syntaxe.relatifs-11",
+      "level": "B1",
+      "tags": [
+        "gram:relatifs"
+      ],
+      "kind": "cloze",
+      "instruction": "Complète avec le petit mot de reprise.",
+      "prompt": "Prietena pe care {{o}} văd azi vine de la Cahul.",
+      "fr": "L'amie que je vois aujourd'hui vient de Cahul.",
+      "accept": {
+        "1": [
+          "o"
+        ]
+      },
+      "explain": "pe care + o pour un féminin singulier.",
+      "see": [
+        "gram.syntaxe.relatifs"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.syntaxe.relatifs-12",
+      "level": "B1",
+      "tags": [
+        "gram:relatifs"
+      ],
+      "kind": "cloze",
+      "instruction": "Complète avec le relatif.",
+      "prompt": "Fata {{care}} cântă la nuntă e verișoara mea.",
+      "fr": "La fille qui chante au mariage est ma cousine.",
+      "accept": {
+        "1": [
+          "care"
+        ]
+      },
+      "explain": "Sujet : care.",
+      "see": [
+        "gram.syntaxe.relatifs"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.syntaxe.relatifs-13",
+      "level": "B1",
+      "tags": [
+        "gram:relatifs"
+      ],
+      "kind": "cloze",
+      "instruction": "Complète avec la préposition.",
+      "prompt": "Filmul {{despre}} care vorbim e nou.",
+      "fr": "Le film dont nous parlons est nouveau.",
+      "accept": {
+        "1": [
+          "despre"
+        ]
+      },
+      "explain": "vorbi despre : despre care = dont (de quoi on parle).",
+      "see": [
+        "gram.syntaxe.relatifs"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.syntaxe.relatifs-14",
+      "level": "B1",
+      "tags": [
+        "gram:relatifs"
+      ],
+      "kind": "cloze",
+      "instruction": "Complète avec la préposition.",
+      "prompt": "Casa {{la}} care mergem e a bunicilor.",
+      "fr": "La maison où nous allons est celle de mes grands-parents.",
+      "accept": {
+        "1": [
+          "la"
+        ]
+      },
+      "explain": "a merge la : la care = où (vers).",
+      "see": [
+        "gram.syntaxe.relatifs"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.syntaxe.relatifs-15",
+      "level": "B1+",
+      "tags": [
+        "gram:relatifs"
+      ],
+      "kind": "error-spot",
+      "instruction": "Touche le mot faux.",
+      "prompt": "Fetei căreia îi dau cheia e mică.",
+      "fr": "La fille à qui je donne la clé est petite.",
+      "accept": {
+        "faux": [
+          "Fetei"
+        ],
+        "correct": [
+          "Fata căreia îi dau cheia e mică."
+        ]
+      },
+      "explain": "Le nom avant căreia reste à la forme normale : fata căreia îi dau.",
+      "see": [
+        "gram.syntaxe.relatifs"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.syntaxe.relatifs-16",
+      "level": "B1",
+      "tags": [
+        "gram:relatifs"
+      ],
+      "kind": "order",
+      "instruction": "Remets les mots dans l'ordre.",
+      "prompt": "Omul pe care îl aștept vine mâine.",
+      "fr": "L'homme que j'attends vient demain.",
+      "accept": {
+        "1": [
+          "Omul pe care îl aștept vine mâine."
+        ]
+      },
+      "explain": "pe care îl : objet direct + reprise.",
+      "see": [
+        "gram.syntaxe.relatifs"
       ]
     }
   ]

@@ -17,12 +17,12 @@ const exo = (id: string) => idx.exercises.get(id)!
 const at = (s: string) => new Date(`2026-12-09T${s}:00Z`)
 
 describe('index de grammaire', () => {
-  it('trouve les 8 leçons et leurs exercices', () => {
-    expect(idx.lessons).toHaveLength(8)
+  it('trouve les 10 leçons et leurs exercices', () => {
+    expect(idx.lessons).toHaveLength(10)
     for (const l of idx.lessons) for (const e of l.exercises) expect(idx.exercises.has(e)).toBe(true)
   })
   it('range les leçons par thème dans l’ordre prévu', () => {
-    expect(themesWithLessons(idx).map((t) => t.id)).toEqual(['cas', 'pronoms', 'nombres'])
+    expect(themesWithLessons(idx).map((t) => t.id)).toEqual(['noms', 'cas', 'pronoms', 'nombres', 'syntaxe'])
   })
 })
 

@@ -18,7 +18,7 @@ describe('contenu des marches', () => {
   it('passe tous les contrôles', () => {
     expect(checkMarches(file, { lessons, verbs })).toEqual([])
   })
-  it('couvre les 8 leçons de grammaire', () => {
+  it('couvre les 10 leçons de grammaire', () => {
     expect(new Set(file.grammaire.map((m) => m.lesson))).toEqual(lessons)
   })
   it('signale les erreurs', () => {

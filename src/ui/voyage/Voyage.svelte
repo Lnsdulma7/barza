@@ -6,6 +6,7 @@
   import { db } from '../../db/db'
   import { ALLIES, STAGES } from '../../db/journey-data'
   import { QUETE } from '../../db/quete-data'
+  import { GRAM_BOSS_BY_ID } from '../../engine/boss'
   import { CONJ_BOSS_TEMPS_BY_ID } from '../../engine/conj-boss'
   import { cityOf, openStageIndex, souvenirsFound, superBossAchievement } from '../../engine/quete'
   import Cigogne from '../Cigogne.svelte'
@@ -26,6 +27,7 @@
   let city = $derived(cityOf(QUETE, stage?.id ?? ''))
   let souv = $derived(new Set(souvenirsFound(QUETE, beaten)))
   let retrouve = $derived(beaten.has(QUETE.cities[QUETE.cities.length - 1].superBoss.id))
+  let apprendreRoute = $derived(!city ? undefined : CONJ_BOSS_TEMPS_BY_ID.has(city.apprendreBoss.id) ? `apprendre/conjugaisons/boss-temps/${city.apprendreBoss.id}` : GRAM_BOSS_BY_ID.has(city.apprendreBoss.id) ? `apprendre/grammaire/boss/${city.apprendreBoss.id}` : undefined)
   let who = $derived(stage ? ALLIES.get(stage.greeting.ally) : undefined)
 </script>
 
@@ -100,13 +102,13 @@
         <span class="kick muted">BOSS D’APPRENDRE</span>
         <div class="two">
           <a href={stage.boss.route ? `#/${stage.boss.route}` : undefined} aria-label={stage.boss.name}><img class="px" src={bossSprite(stage.boss.id)} alt={stage.boss.name} width="44" height="47" /></a>
-          {#if CONJ_BOSS_TEMPS_BY_ID.has(city.apprendreBoss.id)}
-            <a href="#/apprendre/conjugaisons/boss-temps/{city.apprendreBoss.id}" aria-label={city.apprendreBoss.name}><img class="px" src={bossSprite(city.apprendreBoss.id)} alt={city.apprendreBoss.name} width="44" height="47" /></a>
+          {#if apprendreRoute}
+            <a href="#/{apprendreRoute}" aria-label={city.apprendreBoss.name}><img class="px" src={bossSprite(city.apprendreBoss.id)} alt={city.apprendreBoss.name} width="44" height="47" /></a>
           {:else}
             <span class="dim"><img class="px" src={bossSprite(city.apprendreBoss.id)} alt={city.apprendreBoss.name} width="44" height="47" /></span>
           {/if}
         </div>
-        <span class="nm">{CONJ_BOSS_TEMPS_BY_ID.has(city.apprendreBoss.id) ? `${stage.boss.name} · ${city.apprendreBoss.name}` : stage.boss.route ? stage.boss.name : 'Bientôt'}</span>
+        <span class="nm">{apprendreRoute ? `${stage.boss.name} · ${city.apprendreBoss.name}` : stage.boss.route ? stage.boss.name : 'Bientôt'}</span>
       </div>
 
       <!-- Allié -->

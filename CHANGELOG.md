@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.21.0 — 2026-12-16
+
+Ursul et Setilă deviennent jouables : deux nouvelles leçons de grammaire et deux boss de grammaire (15 questions, 12 coups, 3 erreurs, 1 cœur par erreur, coffre à la 1re victoire).
+
+- Leçons : « Masculin, féminin, neutre : le genre et le pluriel » (thème Noms et articles, boss Ursul, Chișinău) et « Relier deux phrases : care, pe care, căruia » (thème Syntaxe, boss Setilă, Cricova), 16 exercices chacune. Pack grammaire 1.2.0.
+- Pas à pas : 4 marches (2 par leçon) dans `content/marches/marches-1.json`.
+- Page du voyage : la tuile du boss d'Apprendre mène à Ursul ou à Setilă. Restent « bientôt » : Gerilă (plus-que-parfait, temps absent de l'app).
+- Contenu en statut « natif-requis » : à faire relire.
+
 ## 0.20.0 — 2026-12-16
 
 Les récompenses d'étape (fête, coffre, allié rencontré, accessoire) s'ouvrent comme la ville : XP de l'étape ET super boss de la ville précédente vaincu. Les étapes déjà fêtées ne changent pas.
