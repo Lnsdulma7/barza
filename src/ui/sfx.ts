@@ -305,3 +305,44 @@ export function afterSfx(): Promise<void> {
   const wait = busyUntil - performance.now()
   return wait > 0 ? new Promise((r) => setTimeout(r, Math.min(wait, 1200))) : Promise.resolve()
 }
+
+/**
+ * Petit « tic » sobre et courte vibration à chaque toucher de bouton (v0.22.0, demandé par Léo le 2026-12-16).
+ * Suit les interrupteurs Sons et Vibrations ; se tait si une voix ou un son de réponse est en cours.
+ */
+export const TAP_VIBRATION = 10
+let tapSettings: { sounds: boolean; vibrations: boolean } | undefined
+let tapAt = 0
+let tapRead = 0
+export async function tapFeedback(): Promise<void> {
+  const now = performance.now()
+  if (now - tapAt < 60) return
+  tapAt = now
+  // Réglages relus au plus toutes les 3 s : un toucher ne doit pas attendre la base.
+  if (!tapSettings || now - tapRead > 3000) {
+    const s = { ...DEFAULT_SETTINGS, ...(await db.settings.get('me')) }
+    tapSettings = { sounds: s.sounds, vibrations: s.vibrations }
+    tapRead = now
+  }
+  if (tapSettings.vibrations && typeof navigator !== 'undefined' && navigator.vibrate) {
+    try { navigator.vibrate(TAP_VIBRATION) } catch { /* Vibration refusée. */ }
+  }
+  if (!tapSettings.sounds || performance.now() < busyUntil) return
+  const c = audio()
+  if (!c || !master) return
+  try {
+    const t = c.currentTime + 0.005
+    const o = c.createOscillator()
+    const g = c.createGain()
+    o.type = 'sine'
+    o.frequency.setValueAtTime(520, t)
+    o.frequency.exponentialRampToValueAtTime(300, t + 0.06)
+    envelope(g, t, 0.004, 0.1, 0.07)
+    o.connect(g)
+    g.connect(master)
+    o.start(t)
+    o.stop(t + 0.1)
+  } catch {
+    // Audio indisponible : on reste silencieux.
+  }
+}

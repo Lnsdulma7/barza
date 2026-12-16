@@ -25,8 +25,13 @@
   --radius: 12px;
   --radius-s: 10px;
   --tabbar-h: 64px;
-  --font-title: 'Fraunces', Georgia, serif;
-  --font-text: 'Inter', system-ui, sans-serif;
+  --font-title: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-text: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --accent-soft: #ff9c90;
+  --juste-bg: #1f3a1d; --juste-tx: #a6e59b; --juste-btn: #6cc05c; --juste-on: #0e2a0b;
+  --faux-bg: #44201c; --faux-tx: #ff9c90; --faux-btn: #ef5b4d; --faux-on: #3a0a06;
+  --presque-bg: #43330f; --presque-tx: #ffd488; --presque-btn: #f2b13a; --presque-on: #3a2600;
+  --excellent-bg: #34244f; --excellent-tx: #d2b8ff; --excellent-btn: #a87bea; --excellent-on: #22103f;
   color-scheme: dark;
 }
 
@@ -49,16 +54,23 @@ a { color: var(--ocre); }
 button { font: inherit; color: inherit; }
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: .5em;
-  min-height: 52px; padding: 0 1.25em; border: 0; border-radius: var(--radius);
-  background: var(--accent-btn); color: #fff; font-weight: 600; cursor: pointer;
+  min-height: 56px; padding: 0 1.25em; border: 0; border-radius: 18px; position: relative; overflow: hidden;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--accent-btn) 82%, #fff), var(--accent-btn) 60%, color-mix(in srgb, var(--accent-btn) 90%, #000));
+  color: #fff; font-weight: 700; letter-spacing: .01em; cursor: pointer;
+  box-shadow: 0 1px 1px rgba(0,0,0,.25), 0 6px 10px -2px color-mix(in srgb, var(--accent-btn) 45%, transparent), 0 18px 28px -10px color-mix(in srgb, var(--accent-btn) 75%, transparent), inset 0 1.5px 0 rgba(255,255,255,.35);
+  transition: transform .12s ease, box-shadow .12s ease;
 }
-.btn:active { transform: translateY(1px); }
-.btn.secondary { background: var(--surface-2); color: var(--text); border: 1px solid var(--line); }
+.btn::before { content: ""; position: absolute; inset: 0 0 52% 0; background: linear-gradient(180deg, rgba(255,255,255,.2), rgba(255,255,255,0)); pointer-events: none; }
+.btn:active { transform: translateY(2px) scale(.985); }
+.btn:disabled { opacity: .5; box-shadow: none; }
+.btn.secondary { background: var(--surface-2); color: var(--text); border: 0; box-shadow: 0 10px 22px -10px rgba(0,0,0,.65), inset 0 1px 0 rgba(255,255,255,.07); }
+.btn.secondary::before { display: none; }
 .btn.block { width: 100%; }
 
 .card {
-  background: var(--surface); border: 1px solid var(--line);
-  border-radius: var(--radius); padding: 16px;
+  background: var(--surface); border: 0;
+  border-radius: 18px; padding: 16px;
+  box-shadow: 0 1px 1px rgba(0,0,0,.2), 0 14px 28px -14px rgba(0,0,0,.7);
 }
 .muted { color: var(--text-2); }
 
@@ -157,3 +169,27 @@ button { font: inherit; color: inherit; }
 .question { display: block; margin: 10px 0 0; font-family: var(--font-title); font-size: 30px; font-weight: 700; line-height: 1.2; text-align: center; color: var(--text); overflow-wrap: anywhere; }
 .question.long { font-size: 22px; line-height: 1.4; }
 .question-sub { display: block; text-align: center; font-size: 14px; color: var(--text-2); }
+
+/* Bandeau de retour (v0.22.0, A1 Flottant) : grande carte pleine qui flotte au-dessus du bas de l'écran,
+   sans contour de couleur ; la couleur du verdict est dans le fond, le titre et le bouton. */
+.feedback, .panel {
+  --v-bg: var(--juste-bg); --v-tx: var(--juste-tx); --v-btn: var(--juste-btn); --v-on: var(--juste-on);
+  display: flex; flex-direction: column; gap: 10px;
+  background: var(--v-bg); color: var(--v-tx); border: 0; border-radius: 28px;
+  padding: 18px 18px calc(18px + env(safe-area-inset-bottom));
+  box-shadow: 0 2px 2px rgba(0,0,0,.25), 0 22px 44px -14px rgba(0,0,0,.75), inset 0 1px 0 rgba(255,255,255,.1);
+  animation: bandeau-in .28s cubic-bezier(.2, .8, .3, 1);
+}
+.feedback.presque, .panel.mid { --v-bg: var(--presque-bg); --v-tx: var(--presque-tx); --v-btn: var(--presque-btn); --v-on: var(--presque-on); }
+.feedback.faux, .panel.bad { --v-bg: var(--faux-bg); --v-tx: var(--faux-tx); --v-btn: var(--faux-btn); --v-on: var(--faux-on); }
+.feedback.excellent, .panel.excellent { --v-bg: var(--excellent-bg); --v-tx: var(--excellent-tx); --v-btn: var(--excellent-btn); --v-on: var(--excellent-on); }
+.feedback.abandon, .panel.abandon { --v-bg: var(--surface-2); --v-tx: var(--text); --v-btn: var(--accent-btn); --v-on: #fff; }
+.v-title { font-family: var(--font-title); font-size: 24px; font-weight: 800; color: var(--v-tx, var(--juste)); }
+.panel.excellent .praise { color: var(--v-tx); font-weight: 700; }
+.feedback .muted, .panel .muted { color: color-mix(in srgb, var(--v-tx) 78%, transparent); }
+.feedback .btn, .panel .btn {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--v-btn) 82%, #fff), var(--v-btn));
+  color: var(--v-on);
+  box-shadow: 0 1px 1px rgba(0,0,0,.25), 0 16px 26px -10px color-mix(in srgb, var(--v-btn) 80%, transparent), inset 0 1.5px 0 rgba(255,255,255,.45);
+}
+@keyframes bandeau-in { from { transform: translateY(24px); opacity: 0; } to { transform: none; opacity: 1; } }
