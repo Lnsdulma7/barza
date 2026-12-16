@@ -57,7 +57,7 @@ export interface Profile {
   dailyGoalXp?: number
   accessory?: string
   /** Vestiaire (v0.12.7) : thème, frise, timbre et titre portés ; absent = Broderie, damier, Bois, sans titre. */
-  look?: { theme?: string; frise?: string; timbre?: string; titre?: string }
+  look?: { theme?: string; frise?: string; timbre?: string; titre?: string; decor?: string; confettis?: string; cri?: string; cadre?: string; bulle?: string; tenue_lilia?: string; tenue_nicu?: string; tenue_bunica?: string }
   /** Objet épinglé dans la liste de souhaits de la boutique. */
   wish?: string
   /** Résultat du dernier test de positionnement (O5). Les champs détaillés arrivent en v0.4. */

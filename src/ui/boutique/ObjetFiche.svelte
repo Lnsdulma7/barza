@@ -1,16 +1,24 @@
 <script lang="ts">
   // M8 · Aperçu d'un objet (maquettes M8-apercu et M8-theme, lot 12, validées) : aperçu, prix, achat, souhait.
-  import { BY_ID, canBuy, daysToEarn, priceOf } from '../../engine/boutique'
+  import { BY_ID, canBuy, OPTIONNELS, daysToEarn, priceOf } from '../../engine/boutique'
   import { buy, setWish, wear } from '../../db/boutique-data'
   import type { Timbre } from '../../engine/sfx-motifs'
   import Cigogne from '../Cigogne.svelte'
   import SubHead from '../progress/SubHead.svelte'
   import Leu from '../lei/Leu.svelte'
-  import { feedback, playMotif } from '../sfx'
+  import { cri, feedback, playMotif } from '../sfx'
+  import { confetti } from '../fx/confetti'
+  import { decorSvg, dressAlly, type DecorId, type TenueId } from '../cosmetiques'
+  import { allySprite } from '../voyage/assets'
   import Icone from './Icone.svelte'
   import { shopLive } from './store'
 
   let { id }: { id: string } = $props()
+  // Aperçu d'une tenue : le sprite de l'allié recolorié, même si on ne la porte pas encore.
+  async function apercuTenue(a: TenueId): Promise<string> {
+    const svg = dressAlly(await (await fetch(allySprite(a, 'content'))).text(), a)
+    return `data:image/svg+xml;base64,${btoa(unescape(encodeURIComponent(svg)))}`
+  }
   const shop = shopLive()
   let o = $derived(BY_ID.get(id))
   let error = $state('')
@@ -69,6 +77,23 @@
         <button class="btn secondary" onclick={listen}>Écouter</button>
       {:else if o.slot === 'titre'}
         <span class="ttl"><b>Léo</b><span lang="ro">« {o.value} »</span></span>
+      {:else if o.slot === 'decor'}
+        <span class="dec" aria-hidden="true">{@html decorSvg(o.value as DecorId)}<span class="dec-b"><Cigogne humeur="contente" taille={90} accessoire={null} /></span></span>
+        <span class="muted s12">Derrière Barza, sur l’accueil</span>
+      {:else if o.slot === 'confettis'}
+        <Icone objet={o} size={64} />
+        <button class="btn secondary" onclick={() => confetti({ x: innerWidth / 2, y: innerHeight * 0.4 }, 60, undefined, o!.value)}>Voir les confettis</button>
+      {:else if o.slot === 'cri'}
+        <Icone objet={o} size={64} />
+        <button class="btn secondary" onclick={() => cri(o!.value)}>Écouter</button>
+      {:else if o.slot === 'cadre'}
+        <div class="cadre-p cadre-{o.value}"><Cigogne humeur="contente" taille={110} /></div>
+        <span class="muted s12">Autour de ta pastille et de Barza dans le Profil</span>
+      {:else if o.slot === 'bulle'}
+        <div class="bul bulle-{o.value}"><b lang="ro">Bună ziua, Léo!</b><span>Bonjour, Léo !</span></div>
+      {:else if o.slot?.startsWith('tenue_')}
+        {#await apercuTenue(o.value as TenueId) then src}<img class="px" {src} alt="" width="112" height="120" />{/await}
+        <span class="muted s12">Dans toutes les scènes</span>
       {:else}
         <Icone objet={o} size={72} />
         <span class="muted s12">{$shop.gelReserve ? 'Un gel acheté t’attend déjà en réserve.' : 'Aucun gel acheté en réserve.'}</span>
@@ -95,7 +120,7 @@
     <div class="actions">
       {#if owned && o.slot}
         <button class="btn block" disabled={worn} onclick={() => wear(o!.slot!, o!.value)}>{worn ? 'Porté' : 'Porter'}</button>
-        {#if worn && (o.slot === 'accessoire' || o.slot === 'titre')}<button class="btn secondary block" onclick={() => wear(o!.slot!, undefined)}>Retirer</button>{/if}
+        {#if worn && (OPTIONNELS.includes(o.slot))}<button class="btn secondary block" onclick={() => wear(o!.slot!, undefined)}>Retirer</button>{/if}
       {:else if check.ok}
         <button class="btn block" disabled={busy} onclick={purchase}>Acheter pour {check.price.toLocaleString('fr-FR')} lei</button>
       {:else}
@@ -114,6 +139,12 @@
 {/if}
 
 <style>
+  .dec { position: relative; width: 150px; height: 150px; border-radius: 50%; overflow: hidden; border: 3px solid var(--line); display: block; }
+  .dec :global(svg) { width: 100%; height: 100%; display: block; image-rendering: pixelated; }
+  .dec-b { position: absolute; inset: 0; display: grid; place-items: end center; }
+  .cadre-p { padding: 6px 14px 0; border-radius: 22px; border: 3px solid transparent; }
+  .bul { display: flex; flex-direction: column; gap: 3px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 14px; padding: 12px 16px; font-size: 15px; }
+  .px { image-rendering: pixelated; }
   .fiche { display: flex; flex-direction: column; gap: 14px; }
   .top { position: relative; }
   .bal { position: absolute; right: 0; top: 6px; display: inline-flex; align-items: center; gap: 6px; background: var(--surface); border: 1px solid var(--ocre); border-radius: 999px; padding: 6px 12px; font-weight: 700; color: var(--ocre); font-size: 15px; }

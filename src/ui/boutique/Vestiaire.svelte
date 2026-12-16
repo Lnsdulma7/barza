@@ -2,7 +2,7 @@
   // M9 · Vestiaire (maquette M9-vestiaire, lot 12, validée) : ce que tu portes et tout ce que tu possèdes,
   // achats et objets gagnés ensemble. Un seul objet par emplacement.
   import { wear, wearable } from '../../db/boutique-data'
-  import { CATALOGUE, type Emplacement } from '../../engine/boutique'
+  import { CATALOGUE, OPTIONNELS, type Emplacement } from '../../engine/boutique'
   import { ACCESSOIRES } from '../accessoires'
   import Cigogne from '../Cigogne.svelte'
   import SubHead from '../progress/SubHead.svelte'
@@ -22,6 +22,14 @@
     { slot: 'frise', label: 'Frise', icone: 'frise', vide: 'Damier' },
     { slot: 'timbre', label: 'Sons', icone: 'notes', vide: 'Bois' },
     { slot: 'titre', label: 'Titre', icone: 'titre', vide: 'Aucun' },
+    { slot: 'decor', label: 'Décor d’accueil', icone: 'nid', vide: 'Aucun' },
+    { slot: 'confettis', label: 'Confettis', icone: 'confettis', vide: 'Habituels' },
+    { slot: 'cri', label: 'Cri de Barza', icone: 'fluier', vide: 'Claquement' },
+    { slot: 'cadre', label: 'Cadre de profil', icone: 'frise', vide: 'Aucun' },
+    { slot: 'bulle', label: 'Bulle de Barza', icone: 'souhait', vide: 'Habituelle' },
+    { slot: 'tenue_lilia', label: 'Tenue de Lilia', icone: 'ie', vide: 'Habituelle' },
+    { slot: 'tenue_nicu', label: 'Tenue de Nicu', icone: 'caciula', vide: 'Habituelle' },
+    { slot: 'tenue_bunica', label: 'Tenue de bunica', icone: 'tenue', vide: 'Habituelle' },
   ]
   let open = $state<Emplacement | null>(null)
   const current = (slot: Emplacement) => (slot === 'accessoire' ? $shop?.accessory : $shop?.look[slot])
@@ -45,7 +53,7 @@
         <div class="slot">
           <Icone objet={iconOf(s.slot, v)} size={36} />
           <span class="st"><span class="muted s12">{s.label}</span><b lang={s.slot === 'titre' ? 'ro' : undefined}>{s.slot === 'titre' && v ? `« ${v} »` : nameOf(s.slot, v) ?? s.vide}</b></span>
-          {#if options.length > (s.slot === 'accessoire' || s.slot === 'titre' ? 0 : 1)}
+          {#if options.length > (OPTIONNELS.includes(s.slot) ? 0 : 1)}
             <button class="chg" aria-expanded={open === s.slot} onclick={() => (open = open === s.slot ? null : s.slot)}>Changer</button>
           {:else}
             <a class="chg" href="#/profil/boutique">Boutique</a>
@@ -53,7 +61,7 @@
         </div>
         {#if open === s.slot}
           <div class="opts" role="radiogroup" aria-label={s.label}>
-            {#if s.slot === 'accessoire' || s.slot === 'titre'}
+            {#if OPTIONNELS.includes(s.slot)}
               <button role="radio" aria-checked={!v} class="opt" class:on={!v} onclick={() => wear(s.slot, undefined)}>Aucun</button>
             {/if}
             {#each options as w}

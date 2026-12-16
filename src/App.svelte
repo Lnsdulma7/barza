@@ -53,11 +53,13 @@
   import Calendrier from './ui/fetes/Calendrier.svelte'
   import Serie from './ui/calendrier/Serie.svelte'
   import './db/startup'
+  import { startLook } from './ui/look'
   import Onboarding from './ui/onboarding/Onboarding.svelte'
   import Ouverture from './ui/splash/Ouverture.svelte'
   import { checkOnboarding, onboarding } from './ui/onboarding/state.svelte'
 
   checkOnboarding()
+  startLook()
 
   // Pendant une session de révision, pas de barre d'onglets (maquette R1).
   let inSession = $derived(

@@ -3,6 +3,8 @@
 // et l'interrupteur « Sons » du Profil ; les vibrations suivent l'interrupteur « Vibrations ».
 import { db, DEFAULT_SETTINGS } from '../db/db'
 import { confetti, originOf } from './fx/confetti'
+import { CRIS_NOTES } from './cosmetiques'
+import { lookNow } from './look'
 import { BASE_DECAY, CRIS, HAPTICS, MOTIFS, VIBRATIONS, VIBRATION_CRI, clacks, masterGain, midiToHz, motifDuration, type SfxEvent, type Timbre } from '../engine/sfx-motifs'
 
 export type { SfxEvent }
@@ -230,7 +232,7 @@ function clack(c: AudioContext, out: AudioNode, t: number, v: number, f: number)
 
 let criIndex = 0
 /** Barza claque du bec quand on la touche : le cri suivant de la série, en boucle, et une petite vibration. */
-export async function cri(): Promise<void> {
+export async function cri(apercu?: string): Promise<void> {
   const s = { ...DEFAULT_SETTINGS, ...(await db.settings.get('me')) }
   const serie = CRIS[criIndex]
   criIndex = (criIndex + 1) % CRIS.length
@@ -239,7 +241,26 @@ export async function cri(): Promise<void> {
       const c = audio()
       if (c && master) {
         const t = c.currentTime + 0.02
-        for (const [at, f, v] of clacks(serie)) clack(c, master, t + at, v * 0.6, f)
+        const achete = apercu ?? lookNow().cri
+        if (achete === 'fluier' || achete === 'trille') {
+          // Cris sifflés de la boutique (lot 20) : petites notes pures, avec un léger vibrato.
+          for (const [midi, at, len] of CRIS_NOTES[achete]) {
+            const o = c.createOscillator()
+            const g = c.createGain()
+            o.type = 'sine'
+            o.frequency.setValueAtTime(midiToHz(midi), t + at)
+            o.connect(g)
+            g.connect(master)
+            envelope(g, t + at, 0.01, 0.35, len)
+            o.start(t + at)
+            o.stop(t + at + len + 0.05)
+          }
+        } else if (achete === 'rafale') {
+          // Grande rafale : le long cri suivi de son écho, plus grave.
+          for (const [at, f, v] of clacks([{ at: 0, n: 22, rate: 14, f: 1800, accel: 0.97 }, { at: 1.5, n: 8, rate: 12, f: 1300 }])) clack(c, master, t + at, v * 0.6, f)
+        } else {
+          for (const [at, f, v] of clacks(serie)) clack(c, master, t + at, v * 0.6, f)
+        }
       }
     } catch {
       // Audio indisponible.

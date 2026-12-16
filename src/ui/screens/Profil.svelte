@@ -20,6 +20,7 @@
   import BoutiqueVestiaire from '../boutique/BoutiqueVestiaire.svelte'
   import Icone from '../boutique/Icone.svelte'
   import PixIco from '../progress/PixIco.svelte'
+  import { lookLive as look } from '../look'
   import { allySprite } from '../voyage/assets'
   import Cigogne from '../Cigogne.svelte'
   import Leu from '../lei/Leu.svelte'
@@ -137,7 +138,7 @@
   <!-- Profil repensé (maquette P du lot 20, VALIDÉE le 2026-12-12) : Barza et le titre en tête, grandes tuiles,
        Boutique et Vestiaire illustrés, progression en grille, réglages en bas. -->
   <div class="ph">
-    <Cigogne humeur="fiere" taille={120} touchable />
+    <div class="cadre-p" class:cadre-brode={$look.cadre === 'brode'} class:cadre-dore={$look.cadre === 'dore'} class:cadre-vigne={$look.cadre === 'vigne'}><Cigogne humeur="fiere" taille={120} touchable /></div>
     <h1>Léo</h1>
     {#if $profile?.look?.titre}<span class="tit" lang="ro">« {$profile.look.titre} »</span>{/if}
     {#if $journey}
@@ -268,6 +269,7 @@
   section { display: grid; gap: 16px; padding-bottom: 12px; }
   .back { display: inline-flex; align-items: center; gap: 6px; color: var(--text-2); font-size: 14px; text-decoration: none; min-height: 44px; justify-self: start; }
   .ph { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; }
+  .cadre-p { padding: 6px 14px 0; border-radius: 22px; border: 3px solid transparent; }
   .ph h1 { margin: 0; font-size: 30px; }
   .ph .bar { width: 100%; height: 8px; margin-top: 2px; }
   .tit { font-family: var(--font-title); color: var(--ocre); font-size: 16px; }
