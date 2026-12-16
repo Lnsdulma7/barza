@@ -13,7 +13,6 @@
   import { allySprite } from '../voyage/assets'
   import Cigogne from '../Cigogne.svelte'
   import FeuDeCamp from '../home/FeuDeCamp.svelte'
-  import MotDeChezNous from '../home/MotDeChezNous.svelte'
   import ProchaineFete from '../home/ProchaineFete.svelte'
   import { go } from '../router.svelte'
   import { GIVRE, xpLive } from '../xp/store'
@@ -221,8 +220,6 @@
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
       </a>
     {/if}
-
-    <MotDeChezNous />
 
     <span class="lab" use:reveal>Pour le plaisir</span>
     <div class="sec" use:reveal><CarteJeu /></div>
