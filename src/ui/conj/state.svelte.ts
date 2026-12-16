@@ -13,6 +13,8 @@ export interface ConjSessionConfig {
   length: number
   /** Tableaux imposés (« À revoir », fiche verbe). */
   pairs?: Pair[]
+  /** Boss d'Apprendre par temps (quête) ; absent = boss des irréguliers. */
+  bossId?: string
 }
 
 export const conjSession = $state<{ current: ConjSessionConfig | null }>({ current: null })

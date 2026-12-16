@@ -6,6 +6,7 @@
   import { db } from '../../db/db'
   import { ALLIES, STAGES } from '../../db/journey-data'
   import { QUETE } from '../../db/quete-data'
+  import { CONJ_BOSS_TEMPS_BY_ID } from '../../engine/conj-boss'
   import { cityOf, openStageIndex, souvenirsFound, superBossAchievement } from '../../engine/quete'
   import Cigogne from '../Cigogne.svelte'
   import SubHead from '../progress/SubHead.svelte'
@@ -24,6 +25,7 @@
   let next = $derived(STAGES[cur + 1])
   let city = $derived(cityOf(QUETE, stage?.id ?? ''))
   let souv = $derived(new Set(souvenirsFound(QUETE, beaten)))
+  let retrouve = $derived(beaten.has(QUETE.cities[QUETE.cities.length - 1].superBoss.id))
   let who = $derived(stage ? ALLIES.get(stage.greeting.ally) : undefined)
 </script>
 
@@ -43,6 +45,13 @@
           <span class="go">Continuer</span>
         </div>
       </a>
+
+      {#if retrouve}
+        <div class="tile finale" role="status">
+          <span class="kick red">RETROUVAILLES</span>
+          <div class="fr"><Cigogne humeur="fiere" taille={56} /><p><b>{QUETE.story.brother}</b> : « {QUETE.story.finale.ro} »<br /><i>{QUETE.story.finale.fr}</i></p></div>
+        </div>
+      {/if}
 
       <!-- Super boss -->
       <div class="tile sup">
@@ -91,9 +100,13 @@
         <span class="kick muted">BOSS D’APPRENDRE</span>
         <div class="two">
           <a href={stage.boss.route ? `#/${stage.boss.route}` : undefined} aria-label={stage.boss.name}><img class="px" src={bossSprite(stage.boss.id)} alt={stage.boss.name} width="44" height="47" /></a>
-          <span class="dim"><img class="px" src={bossSprite(city.apprendreBoss.id)} alt={city.apprendreBoss.name} width="44" height="47" /></span>
+          {#if CONJ_BOSS_TEMPS_BY_ID.has(city.apprendreBoss.id)}
+            <a href="#/apprendre/conjugaisons/boss-temps/{city.apprendreBoss.id}" aria-label={city.apprendreBoss.name}><img class="px" src={bossSprite(city.apprendreBoss.id)} alt={city.apprendreBoss.name} width="44" height="47" /></a>
+          {:else}
+            <span class="dim"><img class="px" src={bossSprite(city.apprendreBoss.id)} alt={city.apprendreBoss.name} width="44" height="47" /></span>
+          {/if}
         </div>
-        <span class="nm">{stage.boss.route ? stage.boss.name : 'Bientôt'}</span>
+        <span class="nm">{CONJ_BOSS_TEMPS_BY_ID.has(city.apprendreBoss.id) ? `${stage.boss.name} · ${city.apprendreBoss.name}` : stage.boss.route ? stage.boss.name : 'Bientôt'}</span>
       </div>
 
       <!-- Allié -->
@@ -110,6 +123,9 @@
 <style>
   .voyage { display: flex; flex-direction: column; gap: 12px; }
   .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .finale { grid-column: 1 / -1; padding: 14px; border-color: var(--or, #c9a24a); }
+  .finale .fr { display: flex; gap: 12px; align-items: center; }
+  .finale p { margin: 0; line-height: 1.4; }
   .tile { position: relative; border-radius: 22px; background: var(--surface); border: 1px solid var(--line); overflow: hidden; min-width: 0; text-decoration: none; color: var(--text); }
   .wide, .hero { grid-column: span 2; }
   .muted { color: var(--text-2); }

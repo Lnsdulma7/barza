@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.20.0 — 2026-12-16
+
+Les récompenses d'étape (fête, coffre, allié rencontré, accessoire) s'ouvrent comme la ville : XP de l'étape ET super boss de la ville précédente vaincu. Les étapes déjà fêtées ne changent pas.
+
+### Boss d'Apprendre de conjugaison
+
+Cinq des 8 nouveaux boss d'Apprendre sont jouables, sur la conjugaison : Capra (présent -ez/-esc), Lupul (passé composé), Moș Ene (imparfait), Prâslea (futurs), Baba (impératif). 20 formes à taper, 3 erreurs au plus, 1 cœur par erreur, coffre à la 1re victoire. Route `#/apprendre/conjugaisons/boss-temps/<id>`, tuile de la page du voyage. Restent « bientôt » : Ursul (genres et pluriels), Setilă (relatifs), Gerilă (plus-que-parfait, temps pas encore dans l'app).
+
+### Scène finale
+
+Scène finale : une fois le dernier super boss (Ungheni) vaincu, la page du voyage montre les retrouvailles avec Cocostârc.
+
+
 ## 0.19.1 — 2026-12-16
 
 Quatre jeux bonus après les trois étapes du jour (lot 19, VALIDÉS par Léo : les 4 tels quels, cœur bonus séparé de celui du Jeu du jour).
