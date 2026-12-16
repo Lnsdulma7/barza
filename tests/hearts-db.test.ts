@@ -2,7 +2,7 @@ import 'fake-indexeddb/auto'
 import { describe, expect, it } from 'vitest'
 import { readFileSync } from 'node:fs'
 import { BarzaDB } from '../src/db/db'
-import { buildRecovery, finishRecovery, loseHeart, readHearts, recordRecoveryAnswer } from '../src/db/hearts-data'
+import { winMinigame, buildRecovery, finishRecovery, loseHeart, readHearts, recordRecoveryAnswer } from '../src/db/hearts-data'
 import { indexItems } from '../src/engine/packs'
 import { REGEN_MS } from '../src/engine/hearts'
 
@@ -17,6 +17,16 @@ const items = indexItems([pack])
 const T0 = new Date(2026, 11, 11, 9).getTime()
 
 describe('cœurs en base', () => {
+  it('Jeu du jour : un seul cœur gagné par jour, même après 8 victoires', async () => {
+    const base = await fresh()
+    const r = []
+    for (let i = 0; i < 8; i++) r.push(await winMinigame(T0 + i * 1000, base))
+    expect(r.filter((x) => x.gained)).toHaveLength(1)
+    expect((await readHearts(T0 + 9000, base)).count).toBe(6)
+    // le lendemain, un nouveau cœur est de nouveau possible
+    expect((await winMinigame(T0 + 24 * 3600 * 1000, base)).gained).toBe(true)
+  })
+
   it('5 cœurs au départ, -1 par erreur, recharge au bout de 4 h', async () => {
     const base = await fresh()
     expect((await readHearts(T0, base)).count).toBe(5)
