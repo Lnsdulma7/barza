@@ -1,0 +1,100 @@
+<script lang="ts">
+  // Coffre à ouvrir (pages de célébration, v0.28) : il flotte et scintille tant qu'il est fermé (son « Miroitement »),
+  // se secoue au toucher, le couvercle se soulève, les rayons tournent et le butin jaillit.
+  // Sons : « Trésor » à l'ouverture (coffre en bois) ou « Trésor du dragon » (coffre de boss), puis « Butin du jour ».
+  // Vibrations et sons suivent les réglages du Profil (feedback). Animation réduite : le coffre s'ouvre sans mouvement.
+  import { onDestroy } from 'svelte'
+  import { type ChestContent, type ChestLook } from '../../engine/objets'
+  import { objetIcon } from '../coeurs/store'
+  import { confetti, originOf, reducedMotion } from '../fx/confetti'
+  import leuUrl from '../../assets/icones/leu.svg?url'
+  import { feedback } from '../sfx'
+  import { CHEST_GLOW, chestLayers } from './pixel'
+
+  let { look, ouvrir, onopened }: { look: ChestLook; ouvrir: () => Promise<ChestContent | undefined>; onopened: (c: ChestContent | undefined) => void } = $props()
+  let phase = $state<'ferme' | 'secoue' | 'ouvert'>('ferme')
+  let content = $state<ChestContent | undefined>()
+  let root = $state<HTMLElement>()
+  const layers = $derived(chestLayers(look))
+  const halo = $derived(CHEST_GLOW[look])
+  const lootIcons = $derived(content ? [content.objet, ...(content.extra ? [content.extra] : []), ...(content.lei ? ['leu'] : [])] : [])
+
+  // Scintillement sonore tant que le coffre est fermé.
+  let loop: ReturnType<typeof setInterval> | undefined
+  $effect(() => {
+    if (phase === 'ferme' && !loop) {
+      void feedback('coffre-boucle')
+      loop = setInterval(() => void feedback('coffre-boucle'), 1800)
+    }
+  })
+  const stop = () => { clearInterval(loop); loop = undefined }
+  const timers: ReturnType<typeof setTimeout>[] = []
+  const later = (ms: number, fn: () => void) => { timers.push(setTimeout(fn, reducedMotion() ? Math.min(ms, 60) : ms)) }
+  onDestroy(() => { stop(); timers.forEach(clearTimeout) })
+
+  async function open() {
+    if (phase !== 'ferme') return
+    phase = 'secoue'
+    stop()
+    const got = ouvrir()
+    later(900, async () => {
+      content = await got
+      phase = 'ouvert'
+      void feedback(look === 'boss' ? 'dragon' : 'coffre')
+      confetti(originOf(root), look === 'boss' ? 120 : 80)
+      if (look !== 'boss') later(1100, () => void feedback('butin'))
+      later(look === 'boss' ? 1700 : 1500, () => onopened(content))
+    })
+  }
+</script>
+
+<div class="stage" bind:this={root} class:boss={look === 'boss'} style:--glow={halo.glow} style:--ray={halo.ray}>
+  <div class="rays" class:on={phase === 'ouvert'}></div>
+  <button class="chest" class:idle={phase === 'ferme'} class:shake={phase === 'secoue'} class:open={phase === 'ouvert'} onclick={open} aria-label="Ouvrir le coffre" disabled={phase !== 'ferme'}>
+    <span class="glow"></span>
+    <span class="inner"></span>
+    {@html layers.lid}{@html layers.body}
+  </button>
+  {#if phase === 'ferme'}
+    {#each [[6, 10, 0], [88, 22, 0.6], [10, 78, 1.1], [84, 80, 0.3], [48, 0, 0.9]] as [x, y, d]}
+      <img class="spark px" src={objetIcon('etincelle')} alt="" style:left="{x}%" style:top="{y}%" style:animation-delay="{d}s" />
+    {/each}
+  {/if}
+  {#each lootIcons as icon, i}
+    <img class="loot px" class:on={phase === 'ouvert'} src={icon === 'leu' ? leuUrl : objetIcon(icon)} alt="" style:--lx="{(i - (lootIcons.length - 1) / 2) * 76}px" style:--d="{i * 0.12}s" />
+  {/each}
+</div>
+
+<style>
+  .stage { position: relative; width: 100%; height: 220px; margin-top: 14px; display: grid; place-items: center; }
+  .chest { position: relative; width: 176px; height: 176px; padding: 0; border: 0; background: none; cursor: pointer; }
+  .chest:disabled { cursor: default; }
+  .boss .chest { width: 190px; height: 190px; }
+  .chest :global(svg) { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; }
+  .chest :global(.lid) { transform-origin: 50% 35%; z-index: 2; }
+  .glow { position: absolute; left: 50%; top: 50%; width: 300px; height: 300px; margin: -150px; border-radius: 50%; background: radial-gradient(closest-side, var(--glow), transparent); z-index: -1; animation: breathe 2.2s ease-in-out infinite; }
+  .inner { position: absolute; left: 12%; right: 12%; top: 33%; height: 8%; background: linear-gradient(#fff6c8, #f2c230); filter: blur(2px); z-index: 1; opacity: 0; }
+  .idle { animation: bob 2.2s ease-in-out infinite; }
+  .shake { animation: shake .5s steps(6) 2; }
+  .open :global(.lid) { animation: lid .6s cubic-bezier(.2, 1.4, .4, 1) forwards; }
+  .open .inner { opacity: 1; animation: fade .3s both; }
+  .rays { position: absolute; left: 50%; top: 50%; width: 420px; height: 420px; margin: -210px; border-radius: 50%; opacity: 0; pointer-events: none;
+    background: repeating-conic-gradient(from 0deg, var(--ray) 0 10deg, transparent 10deg 22deg);
+    mask: radial-gradient(closest-side, #000 30%, transparent); -webkit-mask: radial-gradient(closest-side, #000 30%, transparent); }
+  .rays.on { opacity: 1; animation: spin 9s linear infinite, fade .4s both; }
+  .spark { position: absolute; width: 18px; height: 18px; opacity: 0; animation: twk 1.8s ease-in-out infinite; image-rendering: pixelated; }
+  .loot { position: absolute; left: 50%; top: 44%; width: 64px; height: 64px; margin: -32px; opacity: 0; pointer-events: none; z-index: 6; image-rendering: pixelated; }
+  .loot.on { animation: loot .9s cubic-bezier(.2, 1.3, .4, 1) forwards; animation-delay: var(--d); }
+  @keyframes breathe { 50% { transform: scale(1.12); opacity: .7; } }
+  @keyframes bob { 50% { transform: translateY(-8px); } }
+  @keyframes shake { 0%, 100% { transform: none; } 20% { transform: translate(-4px, 0) rotate(-3deg); } 40% { transform: translate(4px, -2px) rotate(3deg); } 60% { transform: translate(-3px, 0) rotate(-2deg); } 80% { transform: translate(3px, -2px) rotate(2deg); } }
+  @keyframes lid { 0% { transform: none; } 35% { transform: translateY(-46px) rotate(-14deg); } 100% { transform: translateY(-34px) rotate(-9deg); } }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes twk { 0%, 100% { opacity: 0; transform: scale(.4); } 50% { opacity: 1; transform: scale(1); } }
+  @keyframes loot { 0% { opacity: 0; transform: translate(0, 30px) scale(.2); } 25% { opacity: 1; } 60% { transform: translate(var(--lx), -104px) scale(1.25); } 100% { opacity: 1; transform: translate(var(--lx), -84px) scale(1); } }
+  @media (prefers-reduced-motion: reduce) { .stage * { animation: none !important; } .open :global(.lid) { transform: translateY(-34px) rotate(-9deg); } .loot.on { opacity: 1; transform: translate(var(--lx), -84px); } .rays.on { animation: none; } }
+  :global(.reduce-motion) .stage * { animation: none !important; }
+  :global(.reduce-motion) .open :global(.lid) { transform: translateY(-34px) rotate(-9deg); }
+  :global(.reduce-motion) .loot.on { opacity: 1; transform: translate(var(--lx), -84px); }
+</style>

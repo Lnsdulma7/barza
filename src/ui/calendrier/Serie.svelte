@@ -83,7 +83,7 @@
       <div class="tile"><b class="flamme">{$xp.streak.streak} j</b><span>série en cours</span></div>
       <div class="tile"><b>{$xp.streak.record} j</b><span>record</span></div>
       <div class="tile"><b>{activeDays(days)}</b><span>jour{activeDays(days) > 1 ? 's' : ''} actif{activeDays(days) > 1 ? 's' : ''} ce mois</span></div>
-      <div class="tile"><b style:color={GIVRE}>{$xp.streak.freezes + $xp.streak.boughtLeft}</b><span>gel{$xp.streak.freezes + $xp.streak.boughtLeft > 1 ? 's' : ''} en réserve</span></div>
+      <div class="tile" data-gel role="button" tabindex="0"><b style:color={GIVRE}>{$xp.streak.freezes + $xp.streak.boughtLeft}</b><span>gel{$xp.streak.freezes + $xp.streak.boughtLeft > 1 ? 's' : ''} en réserve</span></div>
     </div>
   {/if}
 
@@ -114,10 +114,10 @@
     {/each}
   </div>
 
-  <div class="legend" aria-hidden="true">
+  <div class="legend">
     <span><i class="sw st-valide"></i>Série validée</span>
     <span><i class="sw st-actif"></i>Révisé, moins de {STREAK_MIN_XP} XP</span>
-    <span><i class="sw st-gel"></i>Gel</span>
+    <span data-gel role="button" tabindex="0"><i class="sw st-gel"></i>Gel</span>
     <span><span class="planned w14">14</span>Cartes prévues</span>
     <span><img src={feteIcon('craciun')} alt="" width="14" height="14" />Fête</span>
   </div>
@@ -149,7 +149,6 @@
       {#if ev.length}<div class="kv"><span class="muted">Calendrier des fêtes</span><a href="#/profil/fetes">Voir tout ›</a></div>{/if}
     </div>
   {/if}
-  <p class="muted s12">Les cartes prévues bougent à chaque révision : c’est une estimation, sans les nouveaux mots.</p>
 </section>
 
 <style>

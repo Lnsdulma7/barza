@@ -54,14 +54,22 @@ const WEIGHTS: Record<ObjetId, number> = {
   ardei: 9, clochette: 9, aiguille: 9, miroir: 9, plume: 8,
 }
 
-export function rollObjet(rng: Rng): ObjetId {
-  const total = OBJET_IDS.reduce((n, k) => n + WEIGHTS[k], 0)
+/** Les trois objets rares (pages de célébration, 2026-12-16) : sortent rarement des coffres du jour, à coup sûr au coffre 5. */
+export const RARES: ObjetId[] = ['plume', 'potion', 'bouclier']
+
+/** Tirage pondéré parmi `ids` (même poids que partout : plus l'objet est fort, plus il est rare). */
+export function rollObjetIn(rng: Rng, ids: ObjetId[]): ObjetId {
+  const total = ids.reduce((n, k) => n + WEIGHTS[k], 0)
   let r = rng() * total
-  for (const k of OBJET_IDS) {
+  for (const k of ids) {
     r -= WEIGHTS[k]
     if (r < 0) return k
   }
-  return 'potion'
+  return ids[0]
+}
+
+export function rollObjet(rng: Rng): ObjetId {
+  return rollObjetIn(rng, OBJET_IDS)
 }
 
 export interface ChestContent {
@@ -70,6 +78,8 @@ export interface ChestContent {
   /** Id d'un objet du catalogue de la boutique (accessoire de la cigogne). */
   accessoire?: string
   gel?: boolean
+  /** Coffre de boss : un 2e objet en plus du rare garanti. */
+  extra?: ObjetId
 }
 
 /**
@@ -83,6 +93,22 @@ export function rollChest(rng: Rng, accessoires: string[], gelOk: boolean): Ches
   if (accessoires.length && rng() < CHEST_ACC_CHANCE) out.accessoire = accessoires[Math.floor(rng() * accessoires.length)]
   else if (gelOk && rng() < CHEST_GEL_CHANCE) out.gel = true
   return out
+}
+
+/**
+ * Coffre de boss « Fer du Zmeu » (choisi par Léo le 2026-12-16) : plus précieux que les autres. Un objet rare garanti
+ * (plume, super potion ou bouclier) et un 2e objet au hasard, plus les lei, l'accessoire ou le gel des autres coffres.
+ */
+export function rollBossChest(rng: Rng, accessoires: string[], gelOk: boolean): ChestContent {
+  const base = rollChest(rng, accessoires, gelOk)
+  return { ...base, objet: rollObjetIn(rng, RARES), extra: base.objet }
+}
+
+/** Contenu d'un coffre selon son origine : coffre du jour (petit), coffre de boss, ou coffre ordinaire. */
+export function rollChestFor(key: string, daily: number | undefined, rng: Rng, accessoires: string[], gelOk: boolean): ChestContent {
+  if (key.startsWith(JOUR_PREFIX)) return rollDailyChest(rng, daily ?? 1)
+  if (key.startsWith('boss:')) return rollBossChest(rng, accessoires, gelOk)
+  return rollChest(rng, accessoires, gelOk)
 }
 
 export interface BossReward {
@@ -107,6 +133,8 @@ export interface ChestRef {
   label: string
   /** D'où il vient : « Gagné contre Zmeul ». */
   origin: string
+  /** Coffre du jour (1 à 5) : rang dans la semaine de série, pour le fil d'Ariane et le taux de rare. */
+  daily?: number
   at: number
 }
 
@@ -183,3 +211,42 @@ export function lanternStart(answer: string): string {
 export function chestKeyBoss(bossId: string): string { return `boss:${bossId}` }
 export function chestKeyEtape(stageId: string): string { return `etape:${stageId}` }
 export function chestKeySerie(day: string): string { return `serie:${day}` }
+export const JOUR_PREFIX = 'jour:'
+export function chestKeyJour(day: string): string { return `${JOUR_PREFIX}${day}` }
+
+/** Aspect d'un coffre d'après sa clé : « fer du Zmeu » pour les boss, bois pour le reste. */
+export type ChestLook = 'boss' | 'jour' | 'serie' | 'etape'
+export function chestLook(key: string): ChestLook {
+  return key.startsWith('boss:') ? 'boss' : key.startsWith(JOUR_PREFIX) ? 'jour' : key.startsWith('serie:') ? 'serie' : 'etape'
+}
+
+// ————— Coffre du jour (pages de célébration, VALIDÉ par Léo le 2026-12-16) —————
+// Une semaine de série : jour 1 rien, jours 2 à 6 un petit coffre (n°1 à 5), jour 7 le grand coffre de série (déjà
+// existant), jour 8 rien, puis le fil reprend au coffre 1 le jour 9. Un jour raté remet la série à zéro, donc le fil aussi ;
+// un gel garde la série, donc le fil.
+export const SEMAINE = 7
+/** Chance qu'un objet rare sorte, par coffre du jour (1 à 5) : 5 / 5 / 10 / 25 %, puis garanti au coffre 5. */
+export const JOUR_RARE_CHANCE = [0.05, 0.05, 0.1, 0.25, 1] as const
+export const JOUR_LEI = [5, 10, 15, 20] as const
+
+/** Place dans la semaine (1 à 7) du jour de série `streak` (1 = premier jour). */
+export function semainePos(streak: number): number {
+  return streak > 0 ? ((streak - 1) % SEMAINE) + 1 : 0
+}
+
+export type JourCoffre = { kind: 'aucun' } | { kind: 'petit'; n: number } | { kind: 'grand' }
+/** Coffre que donne la série du jour `streak` une fois la journée validée. */
+export function coffreDuJour(streak: number): JourCoffre {
+  const p = semainePos(streak)
+  if (p >= 2 && p <= 6) return { kind: 'petit', n: p - 1 }
+  if (p === 7) return { kind: 'grand' }
+  return { kind: 'aucun' }
+}
+
+/** Petit coffre du jour n° `n` (1 à 5) : 1 objet (rare selon le tableau) et 5 à 20 lei. Ni accessoire ni gel. */
+export function rollDailyChest(rng: Rng, n: number): ChestContent {
+  const i = Math.max(1, Math.min(5, n)) - 1
+  const rare = rng() < JOUR_RARE_CHANCE[i]
+  const ids = rare ? RARES : OBJET_IDS.filter((k) => !RARES.includes(k))
+  return { objet: rollObjetIn(rng, ids), lei: JOUR_LEI[Math.floor(rng() * JOUR_LEI.length)] }
+}

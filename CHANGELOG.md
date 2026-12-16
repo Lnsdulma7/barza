@@ -1,11 +1,74 @@
 # Changelog
 
-## 0.27.0 — 2026-12-16
+## 0.32.0 — 2026-12-16
 
 Retours d'exercice en bandeau droit, bord à bord (demande de Léo).
 
 - **Bandeau droit** : le retour (Juste, Presque juste, Faux, Excellent) touche les deux bords de l'écran et reste collé au bas, sans arrondi, sans pastille, sans dégradé ni contour.
 - **Teintes Pastel clair** : fonds clairs (vert, jaune, rose, lilas), texte foncé de la même teinte, bouton plein. Contrastes ≥ 4,5:1.
+
+## 0.31.1 — 2026-12-16
+
+- **« Un mot de chez nous » retiré de l'accueil** (demande de Léo). Le composant, la logique du mot du jour (`engine/motdujour.ts`) et ses tests sont supprimés. « Prochaine fête » et le reste de l'accueil sont inchangés.
+
+## 0.31.0 — 2026-12-16
+
+Deux sections en plus à l'accueil (avis du designer, validé par Léo ; rien ne rapporte d'XP, rien ne mesure le temps passé).
+
+- **« Un mot de chez nous »** (sous « Aujourd'hui ») : un mot moldave (MD) par jour, tiré de tes packs installés par la date, avec écoute, phrase d'exemple et note « chez nous / en Roumanie ». Si le mot est encore « natif-requis », la carte le dit.
+- **« Prochaine fête »** (tout en bas, après « Ta garde-robe ») : la fête suivante du calendrier moldave, compte à rebours doux (« Dans 9 jours »), nombre de mots ; un appui ouvre la fiche (titre « Prochaine fête »). La fête du jour garde sa carte en haut.
+- Logique testée dans tests/motdujour.test.ts.
+
+## 0.30.0 — 2026-12-16
+
+- **Thème clair « Ivoire »** (crème #f8f3e8, choix de Léo parmi 4 nuances) : gratuit, à choisir dans Profil > Vestiaire > Thème. Textes bruns, bandeaux de retour pastel, contrastes AA ; la barre du navigateur suit. La scène du feu de camp reste nocturne.
+
+## 0.29.1 — 2026-12-16
+
+- **Icône de profil** (accueil, en haut à gauche) : la tête de Barza laisse place à une silhouette de profil en contour, vide, dans la même pastille que la flamme et le cœur (choix de Léo).
+
+## 0.29.0 — 2026-12-16
+
+Pages de célébration animées (demande de Léo ; planche validée : S1 « La flamme », coffre « Fer du Zmeu », semaine de coffres, 2 temps, rares 5/5/10/25 % puis garanti).
+
+- **Page de série « La flamme »** : la journée est validée (100 XP) pendant une séance → la flamme jaillit et s'écrase, le chiffre roule, les 7 derniers jours se cochent en cascade (jour gelé en bleu givre), bulle de Barza en roumain (« Șapte zile la rând! »). Une fois par jour. Si l'objectif d'XP tombe dans la même séance, une ligne suffit sur cette page.
+- **Coffre du jour, en 2e temps** : le bouton « Ouvrir mon coffre du jour » mène au coffre (secousse, couvercle, rayons, objet qui jaillit) et à son fil d'Ariane. **Une semaine de série** : jour 1 rien, jours 2 à 6 petits coffres, jour 7 le grand coffre de série existant, puis le fil reprend au coffre 1 le jour 9. Un jour raté remet la série (donc le fil) à zéro ; un gel garde la série, donc le fil. Petit coffre = 1 objet + 5 à 20 lei, ni accessoire ni gel. Rare (plume, super potion, bouclier) : 5 / 5 / 10 / 25 % puis garanti au coffre 5.
+- **Coffre de boss « Fer du Zmeu »** (noir à cornes, rubis) : un objet rare garanti + un 2e objet, plus les lei, l'accessoire ou le gel habituels. Le sac et la page du coffre l'utilisent.
+- **Page « Objectif atteint »** quand l'objectif d'XP tombe sans que la série le fasse : jauge qui se remplit case par case, titre en tampon, Barza qui saute, +10 lei.
+- **4 musiques dédiées** (Web Audio) : « Hora de la flamme » (țambal), « Butin du jour » (cuivres), « Trésor du dragon » (tambour + gamme des boss), « Plein ! » (clochettes), chacune avec sa vibration ; Sons et Vibrations du Profil respectés. Animation réduite : pages sans mouvement.
+- Badge « Rare » en ocre doré (le violet reste celui d'« Excellent »).
+- Règles testées dans tests/celebration.test.ts.
+
+## 0.28.0 — 2026-12-16
+
+Combo plus marqué et victoire plus festive (choix de Léo : A · Explosion, A · Clochettes en fête).
+
+- **Combo « Explosion »** : flash doré, rayons géants, Barza 180 px qui rebondit, gros texte « CINCI LA RÂND ! » qui claque, léger tremblement, deux salves de confettis (170 + 60), compteur 🔥 en haut à droite ; 2,6 s, ne bloque rien. Vibration plus longue. Animations réduites : texte seul, sans mouvement ni confettis.
+- **Victoire de fin d'exercice « Clochettes en fête »** : la montée de clochettes jouée deux fois, grand accord Bois doublé et cascade d'étincelles ; ≈ 2,6 s au lieu de 1,3 s, environ 4 dB plus fort (gain du motif `fin`, compresseur en aval). Vibration allongée.
+
+## 0.27.1 — 2026-12-16
+
+- **Gel expliqué partout** : toucher un gel (Profil, calendrier : case et légende, bandeau « Un gel a protégé ta série », coffre) ouvre une feuille qui dit comment en avoir : 1 offert tous les 7 jours de série (2 au plus), achat en boutique (300 lei), coffres ; utilisé tout seul pour un jour manqué.
+- **Calendrier** : phrase du bas supprimée (« Les cartes prévues bougent… »).
+
+## 0.27.0 — 2026-12-16
+
+Barza t'encourage aux trois quarts (demande de Léo ; expression B « Hourra », son S1 « Claque et élan »).
+
+- **Page plein écran** : Barza surgit du bas, bec ouvert et ailes levées, avec un message en roumain (« Hai, încă puțin! », « Ești aproape! », « Ține-o tot așa! »), le chemin en losanges et « On continue ! ». Elle reste jusqu'à ce qu'on touche l'écran.
+- **Où** : session du jour (pause entre les exercices et les cartes), leçons de grammaire, marches pas à pas, conjugaison (tableau, roulette, choix du temps) : après la réponse n° arrondi(¾ × total), une seule fois par session, jamais au milieu d'une question.
+- **Jamais** : sous 6 questions, au sprint chronométré, en combat de boss. Aucun gain (ni XP ni lei). Le chrono et le sablier de la question suivante ne partent qu'à la fermeture.
+- **Nouvelle expression « Hourra »** (7e humeur de la cigogne, pixel art, ailes qui battent), compatible avec les accessoires.
+- **Son** : « Claque et élan » (deux rafales de claquements de bec, puis quatre notes de bois en suspens), vibration dédiée ; suit les réglages Sons et Vibrations. Animation réduite : fondu sans saut.
+- Règles testées dans tests/encouragement.test.ts.
+
+## 0.26.1 — 2026-12-16
+
+Plus aucune question ne donne sa réponse (capture de Léo : « ressembler : a semăna cu… » sous « Traduis en roumain »).
+
+- **Cause** : le français de 15 mots contenait aussi le mot roumain (« ressembler : a semăna cu… », « mămăligă, polenta de maïs », « leu (monnaie…) »…) ; ce texte sert d'énoncé dans la traduction à taper, le QCM français → roumain et les cartes FR → RO. Corrigé dans les packs.
+- **Garde-fou** : les phrases à trous (quiz, session du jour, jeu du début) passent leur tour quand la traduction citerait déjà le mot à trouver.
+- **Contrôle automatique** (tests/no-leak.test.ts) : génère les questions de tous les types avec les vrais moteurs (quiz, grammaire, conjugaison, marches, session du jour, jeu, test de niveau) et échoue si la réponse apparaît dans l'énoncé.
 
 ## 0.26.0 — 2026-12-16
 
@@ -104,7 +167,6 @@ Cinq des 8 nouveaux boss d'Apprendre sont jouables, sur la conjugaison : Capra (
 
 Scène finale : une fois le dernier super boss (Ungheni) vaincu, la page du voyage montre les retrouvailles avec Cocostârc.
 
-
 ## 0.19.1 — 2026-12-16
 
 Quatre jeux bonus après les trois étapes du jour (lot 19, VALIDÉS par Léo : les 4 tels quels, cœur bonus séparé de celui du Jeu du jour).
@@ -113,6 +175,7 @@ Quatre jeux bonus après les trois étapes du jour (lot 19, VALIDÉS par Léo : 
 - Il apparaît sur l'accueil comme 4e étape du fil, en violet, avec une étoile qui éclot et un reflet brillant qui balaie le bouton ; une fois gagné, il reste en « fait ».
 - Victoire = +1 cœur, une fois par jour, en plus du cœur du Jeu du jour (jusqu'à 2 par jour). Rejouable ; jamais de cœur perdu ; ni XP ni lei. Écran d'accueil du jeu avec l'allié qui bondit ; corrections variées (praise.ts).
 - Route `#/accueil/bonus[/drum|placinte|cosuri|hora]`.
+
 ## 0.19.0 — 2026-12-16
 
 La quête de Barza (histoire A « Le nid vide » : Barza cherche son frère Cocostârc), d'après les choix de Léo du 2026-12-13 (lot 21). Le contenu, la page du voyage, les dialogues de défi, les musiques, le combat des super boss et l'ouverture des villes par le super boss.
@@ -140,7 +203,6 @@ Boutique : les 8 nouveaux rayons validés par Léo (lot 20). Tout est cosmétiqu
 - Thème Vară (1 600) : tournesol, blé mûr et ciel chaud, contrastes AA vérifiés par un test.
 - Chaque objet a son aperçu dans la boutique (écouter, voir les confettis, tenue sur l'allié…). Icônes pixel dans `src/assets/icones` (générées par `scripts/make-cosmetic-icons.ts` pour les décors, la batistă et la coroniță).
 
-
 ## 0.17.1 — 2026-12-16
 
 Grammaire et conjugaison pas à pas dans « Aujourd'hui › Apprendre » (lot 19, proposition A « Petits pas avec Barza », choisie par Léo ; erreurs = 1 cœur partout).
@@ -149,6 +211,7 @@ Grammaire et conjugaison pas à pas dans « Aujourd'hui › Apprendre » (lot 19
 - 21 marches de grammaire (les 8 leçons) et 18 de conjugaison (être, avoir, -ez, -esc, passé composé, imparfait, futur « o să », subjonctif, impératif, conditionnel), dans content/marches/marches-1.json, relues par un agent indépendant (11 corrections appliquées). Doutes pour un natif : « ora unu », « mi l-a dat ».
 - « Apprendre » de l'accueil lance la prochaine marche de grammaire, puis de conjugaison. Les leçons entières restent dans l'onglet Apprendre.
 - Prochaine étape : les 4 jeux bonus.
+
 ## 0.17.0 — 2026-12-13
 
 Accueil plus aéré, nouvelle barre de navigation et Profil repensé, d'après les maquettes du lot 20 validées par Léo (accueil A « Respiration », barre N1 « Brodé pixel », fondu montant, Profil P).
@@ -193,7 +256,6 @@ Retours d'exercice plus vivants (demande de Léo du 2026-12-12 ; choix : cœurs 
 - Consigne et question : Barza pose la consigne dans sa bulle, la question est seule, grande et centrée (quiz, grammaire, conjugaisons, session du jour, récupération des cœurs).
 - Mode Répéter : les 5 étoiles d'auto-évaluation sont retirées (décision de Léo : sans vraie évaluation de la prononciation, elles ne sont pas pertinentes). Le message de la carte « Répéter à voix haute » devient « Pas de notation enregistrée dans ta progression. Ta voix est stockée seulement sur ton téléphone. »
 
-
 ## 0.16.2 — 2026-12-11
 
 Shadowing : le mode « Répéter » des histoires, d'après les maquettes du lot 19 (L7 à L11) et les choix de Léo (mode dédié par histoire, dernier essai gardé par phrase, hors sauvegarde, pas d'XP).
@@ -214,6 +276,7 @@ Peaufinage de l'accueil et de la session du jour (retours de Léo).
 - « Chemin du jour » devient « Aujourd'hui ». Une étape faite n'a plus « · fait » à côté : le texte barré suffit.
 - « Apprendre » dans Aujourd'hui lance directement les exercices de la leçon conseillée (ou son rappel), puis enchaîne sur 3 tableaux de conjugaison (À revoir s'il y en a, sinon verbes fréquents), puis revient à l'accueil. Même chose depuis le bilan de la session du jour.
 - « + Encore 5 mots » devient un encadré discret en pointillés ocre, avec un « + » et un chevron. La première fois qu'on revient à l'accueil après une session, il apparaît en glissant avec un halo et l'étiquette « Nouveau » (désactivé si les animations sont réduites).
+
 ## 0.16.0 — 2026-12-11
 
 Phase 5, premier lot : l'onglet Lire & parler s'ouvre avec les histoires graduées, d'après les maquettes du lot 18 (L1 à L6) et les choix de Léo (récit + dialogues, 4 questions + mots, shadowing en v0.16.1, 8 histoires B1).
@@ -270,6 +333,7 @@ Session du jour repensée en 4 temps, d'après les maquettes S0-S6 et G1-G4 (cho
 - Boutons de notation : « Bien » en contour vert, « Difficile » en orange.
 - Pack « Famille et quotidien » 1.2.0 (passe de vérification : dexonline, fréquences de sous-titres, corpus MOROCO) : « verișoară » devient la forme principale de « cousine » (« vară » acceptée) ; variantes orales acceptées et affichées au dos de la carte : nevastă, bărbat, tanti, « Să-ți fie de bine! », « Ieșiți la următoarea? » ; ajout de « Mersi! ».
 - 15 nouveaux tests (scènes, plan, reprise unique, exercices, chemin du jour).
+
 ## 0.14.0 — 2026-12-11
 
 Boss de grammaire, coffres et objets bonus (phase 4), d'après les maquettes du lot 15 (B0 à B3, C1, C2, O1 à O4) VALIDÉES telles quelles par Léo.
@@ -319,6 +383,7 @@ Leçons d'Apprendre beaucoup plus pédagogiques, à la demande de Léo (« je ne
 - Relecture indépendante : formes corrigées devant « o » (ne-o, v-o, le-o au lieu de ni-o, vi-o, li-o, une erreur présente depuis la v0.9), trait d'union au passé composé (mi l-a dat), noms en -ie (familiei), subjonctif de « a fi », « si » + conditionnel limité aux situations imaginées, et d'autres précisions.
 - Typographie : plus de retour à la ligne avant « ? » ou « : », ni au milieu de « dat-o ».
 - 5 nouveaux tests (renvois au glossaire, gras dans l'italique, typographie).
+
 ## 0.12.8 — 2026-12-10
 
 Calendrier de série et statistiques expliquées (maquettes du lot 13 : K1, K2, K3, K4, M1, validées telles quelles par Léo).

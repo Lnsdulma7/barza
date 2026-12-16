@@ -126,6 +126,28 @@ button { font: inherit; color: inherit; }
   --frise-b: #9a5a1c;
 }
 
+/* Thème clair « Ivoire » (choisi par Léo le 2026-12-16, gratuit) : crème #f8f3e8, texte brun, bandeaux pastel.
+   Contrastes AA vérifiés : texte 14,8:1, texte secondaire 6,4:1, ocre 5,7:1. */
+:root[data-theme="ivoire"], .theme-ivoire {
+  --bg: #f8f3e8; --surface: #fffdf8; --surface-2: #eee6d6; --line: #e0d5c0;
+  --text: #2a1d16; --text-2: #6a5444; --accent: #b8362a; --accent-btn: #c4402f; --ocre: #8a5410; --accent-soft: #b8362a;
+  --juste: #2f7a28; --excellent: #6b3fb8; --en-cours: #2f6a9a; --nouvelle: #1f7a69;
+  --juste-bg: #d9f3cb; --juste-tx: #245c18; --juste-btn: #58b83f; --juste-on: #fff;
+  --faux-bg: #ffdcd6; --faux-tx: #a8221a; --faux-btn: #d63a2c; --faux-on: #fff;
+  --presque-bg: #fff0c6; --presque-tx: #7a4f00; --presque-btn: #f2b13a; --presque-on: #3a2600;
+  --excellent-bg: #eadcff; --excellent-tx: #55279f; --excellent-btn: #8a55d6; --excellent-on: #fff;
+  --vigne-bg: #e1efd9; --vigne-line: #9cc59a; --vigne-text: #2c5b30; --vigne-label: #3f7a45;
+  --flamme: #e8700a;
+  color-scheme: light;
+}
+:root[data-theme="ivoire"] .card { box-shadow: 0 1px 1px rgba(80,50,20,.08), 0 10px 22px -12px rgba(80,50,20,.28); }
+:root[data-theme="ivoire"] .btn.secondary {
+  --lip: color-mix(in srgb, var(--bg) 78%, #5a3a1a); background: var(--surface); color: var(--text);
+  box-shadow: inset 0 1px 0 #fff, 0 4px 0 var(--lip);
+}
+:root[data-theme="ivoire"] .feedback, :root[data-theme="ivoire"] .panel { box-shadow: 0 -2px 14px rgba(80,50,20,.12); }
+:root[data-theme="ivoire"] .feedback .btn, :root[data-theme="ivoire"] .panel .btn { --lip: color-mix(in srgb, var(--v-btn) 60%, #000); }
+
 /* Cadres de profil (lot 20) : anneau autour de la pastille Barza de l'accueil et de la cigogne du Profil. */
 .cadre-brode { border: 3px dashed var(--accent) !important; box-shadow: 0 0 0 2px var(--ocre); }
 .cadre-dore { border: 3px solid #E9B872 !important; box-shadow: 0 0 0 2px #f6d38a, 0 0 12px rgba(233, 184, 114, .55); }

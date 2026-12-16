@@ -1,0 +1,51 @@
+// Pages de célébration (v0.28) : quand les montrer, ce qu'elles affichent. Logique pure, testée dans tests/celebration.test.ts.
+// VALIDÉ par Léo le 2026-12-16 : page de série « La flamme » en 2 temps (série, puis coffre du jour), l'objectif d'XP tient
+// en une ligne sur la page de série s'il tombe dans la même séance et n'a sa propre page que sinon.
+import { numberRo } from './minijeu'
+import { STREAK_MIN_XP, dayKey } from './xp'
+
+export interface Celebrations {
+  /** La journée vient d'être validée (100 XP) pendant cette séance. */
+  serie: boolean
+  /** L'objectif d'XP vient d'être atteint pendant cette séance. */
+  objectif: boolean
+}
+
+/** Quelles pages montrer après une séance qui a fait passer l'XP du jour de `before` à `today`. */
+export function celebrationsFor(before: number, today: number, goal: number): Celebrations {
+  return {
+    serie: before < STREAK_MIN_XP && today >= STREAK_MIN_XP,
+    objectif: goal > 0 && before < goal && today >= goal,
+  }
+}
+
+export interface WeekDay {
+  key: string
+  /** Initiale du jour : L M M J V S D. */
+  lettre: string
+  statut: 'fait' | 'gel' | 'vide'
+  aujourdhui: boolean
+}
+
+const LETTRES = ['D', 'L', 'M', 'M', 'J', 'V', 'S']
+
+/** Les 7 derniers jours, aujourd'hui en dernier : validé (100 XP), sauvé par un gel, ou vide. */
+export function semaineRecente(now: Date, dayXp: Map<string, number>, frozenDays: string[]): WeekDay[] {
+  const out: WeekDay[] = []
+  for (let i = 6; i >= 0; i--) {
+    const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() - i)
+    const key = dayKey(d)
+    const statut: WeekDay['statut'] = (dayXp.get(key) ?? 0) >= STREAK_MIN_XP ? 'fait' : frozenDays.includes(key) ? 'gel' : 'vide'
+    out.push({ key, lettre: LETTRES[d.getDay()], statut, aujourdhui: i === 0 })
+  }
+  return out
+}
+
+/** Bulle de Barza sur la page de série : roumain et traduction. « Șapte zile la rând ! », « două zile », « douăzeci de zile »… */
+export function serieMessage(streak: number): { ro: string; fr: string } {
+  if (streak <= 1) return { ro: 'Seria începe azi!', fr: 'Ta série commence aujourd’hui. Demain, on vise le 2e jour.' }
+  if (streak > 100) return { ro: `${streak} de zile la rând!`, fr: `${streak} jours d’affilée. Demain, on vise le ${streak + 1}e.` }
+  const nr = numberRo(streak).replace(/doi/g, 'două').replace(/unu$/, 'una')
+  const cap = nr.charAt(0).toUpperCase() + nr.slice(1)
+  return { ro: `${cap}${streak >= 20 ? ' de' : ''} zile la rând!`, fr: `${streak} jours d’affilée. Demain, on vise le ${streak + 1}e.` }
+}

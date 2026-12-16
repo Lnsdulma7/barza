@@ -21,6 +21,8 @@
   import CoeursFin from '../coeurs/CoeursFin.svelte'
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import PlusDeCoeurs from '../coeurs/PlusDeCoeurs.svelte'
+  import EncouragementPage from '../EncouragementPage.svelte'
+  import { shouldEncourage } from '../../engine/encouragement'
   import { heartsLive } from '../coeurs/store'
   import { allySprite, speakAlly } from '../voyage/assets'
   import { canSpeak, speakRo, stopSpeech } from '../speech'
@@ -100,11 +102,20 @@
     await recordJourAnswer({ itemId: q.itemId, exercise: q.exercise, correct: verdict !== 'faux', answer, expected: q.answer, ms: chrono.take() })
   }
 
+  let cheered = false
+  let cheer = $state(false)
+  function endCheer() {
+    cheer = false
+    chrono.start() // le temps de réflexion ne compte qu'à partir d'ici
+  }
+
   async function next() {
     if (!verdict) return
     stopSpeech()
     run = answerRun(run, verdict)
     reset()
+    // Aux trois quarts de la marche, une seule fois : Barza encourage (pas de gain).
+    if (run.queue.length && shouldEncourage(run.answered, run.total, cheered)) { cheered = true; cheer = true }
     if (!run.queue.length) {
       ended = true
       feedback('fin')
@@ -288,6 +299,9 @@
       <button class="btn block big" autofocus onclick={() => (confirmExit = false)}>Continuer</button>
       <button class="btn secondary block" onclick={quit}>Quitter</button>
     </div>
+  {/if}
+  {#if cheer && !ended}
+    <EncouragementPage reste={run.total - run.answered} onclose={endCheer} />
   {/if}
   {#if gate}
     <PlusDeCoeurs question={Math.min(run.answered + 1, run.total)} nom="marche" keep={false} onresume={() => (gate = false)} onquit={quit} />

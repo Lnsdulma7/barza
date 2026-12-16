@@ -22,7 +22,7 @@
   <a class="jeu" href="#/accueil/jeu">
     <span class="label">Jeu du jour · {game === 'vendange' ? 'Vendange' : 'Marché'}</span>
     <span class="t">{title}</span>
-    <span class="s">{open ? (game === 'vendange' ? '60 s' : '8 clients') + ' · +1 cœur' : 'Cœur gagné · pour le plaisir'}</span>
+    <span class="s">{open ? 'Un cœur à gagner par jour.' : 'Cœur gagné !'}</span>
     <img class="px fox" src={vulpita(open ? 'contente' : 'fiere')} alt="Vulpița, mascotte du jeu du jour" width="44" height="47" />
   </a>
 {/if}

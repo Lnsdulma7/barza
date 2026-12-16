@@ -6,8 +6,8 @@ import { add, initial, regen } from '../engine/hearts'
 import { CATALOGUE } from '../engine/boutique'
 import { GRAM_BOSS_BY_ID, bossAchievement } from '../engine/boss'
 import {
-  addObjet, bossReward, chestKeyBoss, chestKeyEtape, chestKeySerie, count, EMPTY_INVENTORY, PLUME_GAIN, POTION_GAIN, POTION_VERTE_GAIN,
-  rollChest, takeObjet, type BossReward, type ChestContent, type ChestRef, type Inventory, type ObjetId,
+  addObjet, bossReward, chestKeyBoss, chestKeyEtape, chestKeyJour, chestKeySerie, coffreDuJour, count, EMPTY_INVENTORY, PLUME_GAIN, POTION_GAIN, POTION_VERTE_GAIN,
+  rollChestFor, takeObjet, type BossReward, type ChestContent, type ChestRef, type Inventory, type ObjetId,
 } from '../engine/objets'
 import { seededRng, type Rng } from '../engine/quiz'
 import { dayKey } from '../engine/xp'
@@ -68,6 +68,11 @@ export async function syncChests(now = new Date(), base: BarzaDB = db): Promise<
   if (xp.streak.todayValidated && xp.streak.streak > 0 && xp.streak.streak % 7 === 0) {
     refs.push({ key: chestKeySerie(dayKey(now)), label: 'Coffre de série', origin: `${xp.streak.streak} jours de série` })
   }
+  // Coffre du jour : petit coffre du jour 2 au jour 6 de la semaine de série (le jour 7 est le coffre de série ci-dessus).
+  if (xp.streak.todayValidated) {
+    const c = coffreDuJour(xp.streak.streak)
+    if (c.kind === 'petit') refs.push({ key: chestKeyJour(dayKey(now)), label: 'Coffre du jour', origin: `Jour ${xp.streak.streak} de série`, daily: c.n })
+  }
   // Lei des boss déjà vaincus avant la v0.14 (boss des irréguliers).
   for (const boss of Object.keys(BOSS_NAMES)) if (ids.has(bossAchievement(boss))) await addLei(`boss:${boss}`, 'lei:boss', 40, now, base)
   let n = 0
@@ -91,8 +96,9 @@ export async function openChest(key: string, now = new Date(), base: BarzaDB = d
   const owned = new Set(log.filter((e) => e.reason === 'lei:achat' && e.itemId).map((e) => e.itemId!))
   const accs = CATALOGUE.filter((o) => o.slot === 'accessoire' && !owned.has(o.id)).map((o) => o.id)
   const xp = await loadXpContext(now, base)
-  const content = rollChest(rng, accs, xp.streak.boughtLeft === 0)
-  await updateInv((i) => ({ ...addObjet(i, content.objet), coffres: i.coffres.filter((c) => c.key !== key) }), base)
+  const ref = inv.coffres.find((c) => c.key === key)
+  const content = rollChestFor(key, ref?.daily, rng, accs, xp.streak.boughtLeft === 0)
+  await updateInv((i) => ({ ...addObjet(content.extra ? addObjet(i, content.extra) : i, content.objet), coffres: i.coffres.filter((c) => c.key !== key) }), base)
   if (content.lei) await addLei(`coffre:${key}`, 'lei:coffre', content.lei, now, base)
   if (content.accessoire) await addLei(`coffre:${key}:acc`, 'lei:achat', 0, now, base, content.accessoire)
   if (content.gel) await addLei(`coffre:${key}:gel`, 'lei:achat', 0, now, base, 'gel')

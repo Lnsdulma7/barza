@@ -3,7 +3,7 @@
   "formatVersion": 1,
   "pack": {
     "id": "core.b1.famille-quotidien",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "title": "Famille et quotidien",
     "level": "B1",
     "tags": [
@@ -29,6 +29,11 @@
         "version": "1.2.0",
         "date": "2026-12-11",
         "note": "Passe de vérification (dexonline, fréquences de sous-titres, corpus MOROCO) : « verișoară » devient la forme principale de « cousine » (« vară » acceptée), variantes orales acceptées « nevastă », « bărbat », « tanti », « Ieșiți la următoarea? » ; ajout de « Mersi! » (familier, très fréquent). Relecture indépendante des scènes : 3 erreurs corrigées (traduction ambiguë, « că » illogique, forme « Să-ți fie de bine » ajoutée en variante), 9 améliorations."
+      },
+      {
+        "version": "1.2.1",
+        "date": "2026-12-16",
+        "note": "Le français de 14 mots ne contient plus le mot roumain (ressembler : a semăna cu…, mămăligă, sarmale, zeamă, leu, ban…) : il servait d'énoncé dans « Traduis en roumain » et révélait la réponse. « Nu vă faceți griji! » devient une variante acceptée."
       }
     ]
   },
@@ -767,7 +772,7 @@
         "gram:reflechi"
       ],
       "ro": "a se mărita",
-      "fr": "se marier (en parlant d'une femme) : a se mărita cu…",
+      "fr": "se marier (en parlant d'une femme)",
       "review": {
         "status": "ok"
       },
@@ -852,7 +857,7 @@
         "gram:alternance-vocalique"
       ],
       "ro": "a semăna",
-      "fr": "ressembler : a semăna cu…",
+      "fr": "ressembler (à quelqu'un)",
       "review": {
         "status": "ok"
       },
@@ -879,7 +884,7 @@
         "gram:reflechi"
       ],
       "ro": "a se înțelege",
-      "fr": "s'entendre (avec quelqu'un) : a se înțelege cu…",
+      "fr": "s'entendre (avec quelqu'un)",
       "review": {
         "status": "ok"
       },
@@ -1550,7 +1555,7 @@
         "theme:politesse"
       ],
       "ro": "Nu-ți face griji!",
-      "fr": "Ne t'inquiète pas ! (Nu vă faceți griji : ne vous inquiétez pas)",
+      "fr": "Ne t'inquiète pas !",
       "review": {
         "status": "ok"
       },
@@ -1558,6 +1563,12 @@
         {
           "ro": "Nu-ți face griji, ajung la timp.",
           "fr": "Ne t'inquiète pas, j'arrive à l'heure."
+        }
+      ],
+      "alt": [
+        {
+          "ro": "Nu vă faceți griji!",
+          "note": "forme de politesse (vous)"
         }
       ]
     },
@@ -2428,7 +2439,7 @@
         "theme:repas"
       ],
       "ro": "mămăligă",
-      "fr": "mămăligă, polenta de maïs",
+      "fr": "polenta de maïs",
       "review": {
         "status": "ok"
       },
@@ -2454,7 +2465,7 @@
         "theme:repas"
       ],
       "ro": "sarmale",
-      "fr": "sarmale (feuilles de chou ou de vigne farcies)",
+      "fr": "feuilles de chou ou de vigne farcies",
       "review": {
         "status": "ok"
       },
@@ -2506,7 +2517,7 @@
         "theme:repas"
       ],
       "ro": "plăcintă",
-      "fr": "plăcintă : galette fine farcie (fromage, chou, pommes de terre…)",
+      "fr": "galette fine farcie (fromage, chou, pommes de terre…)",
       "md": {
         "note": "En Moldavie, la plăcintă est une galette fine et farcie, souvent cuite à la poêle. En Roumanie, le mot désigne plutôt une tourte ou un gâteau cuit au four."
       },
@@ -2535,7 +2546,7 @@
         "theme:repas"
       ],
       "ro": "zeamă",
-      "fr": "zeamă : soupe de poule aux nouilles maison",
+      "fr": "soupe de poule aux nouilles maison",
       "md": {
         "note": "En Moldavie, « zeamă » (souvent « zeamă de găină ») est la soupe de poule aux nouilles maison, plat très courant, servi aussi aux fêtes et aux mariages. En roumain standard, « zeamă » signifie « jus, bouillon »."
       },
@@ -2589,7 +2600,7 @@
         "theme:repas"
       ],
       "ro": "castravete",
-      "fr": "concombre ; castraveți murați : cornichons",
+      "fr": "concombre",
       "review": {
         "status": "ok"
       },
@@ -2666,7 +2677,7 @@
         "theme:repas"
       ],
       "ro": "ardei",
-      "fr": "poivron ; ardei iute : piment",
+      "fr": "poivron",
       "review": {
         "status": "ok"
       },
@@ -2888,7 +2899,7 @@
         "theme:marche"
       ],
       "ro": "vânzătoare",
-      "fr": "vendeuse (masc. vânzător)",
+      "fr": "vendeuse",
       "review": {
         "status": "ok"
       },
@@ -3094,7 +3105,7 @@
         "theme:marche"
       ],
       "ro": "jumătate",
-      "fr": "moitié ; o jumătate de… : un demi-…",
+      "fr": "moitié",
       "review": {
         "status": "ok"
       },
@@ -3386,7 +3397,7 @@
         "gram:numeraux"
       ],
       "ro": "leu",
-      "fr": "leu (monnaie moldave et roumaine)",
+      "fr": "monnaie moldave et roumaine",
       "review": {
         "status": "ok"
       },
@@ -3412,7 +3423,7 @@
         "theme:marche"
       ],
       "ro": "ban",
-      "fr": "ban (centime) ; au pluriel bani : argent",
+      "fr": "centime ; au pluriel, l'argent",
       "review": {
         "status": "ok"
       },
