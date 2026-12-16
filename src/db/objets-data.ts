@@ -13,10 +13,15 @@ import { seededRng, type Rng } from '../engine/quiz'
 import { dayKey } from '../engine/xp'
 import { db, type BarzaDB } from './db'
 import { STAGES } from './journey-data'
+import queteFile from '../../content/quete/quete.json'
 import { loadXpContext } from './xp-data'
 
-export const BOSS_NAMES: Record<string, string> = { spiridus: 'Spiridușul', ...Object.fromEntries([...GRAM_BOSS_BY_ID].map(([k, b]) => [k, b.name])) }
-const BOSS_STAGE: Record<string, string> = Object.fromEntries(STAGES.map((s) => [s.boss.id, s.name]))
+const SUPER = queteFile.cities.map((c) => c.superBoss)
+export const BOSS_NAMES: Record<string, string> = { spiridus: 'Spiridușul', ...Object.fromEntries(SUPER.map((b) => [b.id, b.name])), ...Object.fromEntries([...GRAM_BOSS_BY_ID].map(([k, b]) => [k, b.name])) }
+const BOSS_STAGE: Record<string, string> = {
+  ...Object.fromEntries(STAGES.map((s) => [s.boss.id, s.name])),
+  ...Object.fromEntries(queteFile.cities.map((c) => [c.superBoss.id, STAGES.find((s) => s.id === c.stage)?.name ?? ''])),
+}
 
 export async function readInventory(base: BarzaDB = db): Promise<Inventory> {
   const p = await base.profile.get('me')

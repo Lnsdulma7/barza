@@ -20,6 +20,9 @@ export function setTimbre(t: string | undefined) {
 }
 const VOLUME = 0.55
 
+/** Contexte audio partagé (musique de combat). */
+export const audioContext = () => audio()
+
 let ctx: AudioContext | undefined
 let master: GainNode | undefined
 /** Fin du dernier son joué (horloge `performance.now()`), pour ne pas couvrir la voix roumaine. */

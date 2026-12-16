@@ -11,6 +11,8 @@ export interface Practice {
   /** Session de fête (v0.13) : les mots de la fête, hors des packs installés, et la clé « craciun:2026 ». */
   pool?: CardItem[]
   fete?: { key: string; icone: string }
+  /** Combat contre un super boss de ville (v0.19) : identifiant du boss (« statu », « muma »…). */
+  superBoss?: string
 }
 
 export const practice = $state<{ current: Practice | null }>({ current: null })

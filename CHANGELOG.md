@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.19.0 — 2026-12-16
+
+La quête de Barza (histoire A « Le nid vide » : Barza cherche son frère Cocostârc), d'après les choix de Léo du 2026-12-13 (lot 21). Le contenu, la page du voyage, les dialogues de défi, les musiques, le combat des super boss et l'ouverture des villes par le super boss.
+
+- Contenu : `content/quete/quete.json`, 8 villes, un super boss et un boss d'Apprendre par ville, 4 répliques par boss (défi, moqueur, touché, vaincu), un souvenir du frère par ville. Contrôlé par `check:content` (diacritiques, ponctuation roumaine). Répliques à faire relire par un natif.
+- Sprites : 16 nouveaux boss en 4 humeurs (8 super boss, 8 boss d'Apprendre).
+- Page du voyage en tuiles (M3) : ville en cours, super boss, souvenirs du frère, itinéraire, ville suivante, boss d'Apprendre, allié de l'étape.
+- Dialogue de défi (3 bulles, « Passer », écoute de chaque réplique) avant les combats de Zmeul, Păcală et du Spiriduș.
+- Musiques de combat en Web Audio : A1 « Hora espiègle » pendant les boss d'Apprendre ; S1 « Marche de la forteresse » prête pour les super boss. Suivent le réglage Sons.
+- Super boss de ville : intro (`#/accueil/superboss/<id>`), dialogue de défi doré, puis combat dans le Quiz : 15 questions mélangées de tous les mots, 12 coups au but, 3 erreurs au plus, une erreur = un cœur, pas de deuxième essai, musique S1 (tempo +12 % au dernier quart de vie). Victoire : coffre, lei et butin comme les autres boss, et un souvenir du frère.
+- Une ville s'ouvre avec l'XP de l'étape et la victoire sur le super boss de la précédente (page du voyage ; les récompenses d'étape restent à l'XP).
+- Moteur `engine/quete.ts` : règle d'ouverture (XP de l'étape et super boss de la ville précédente), souvenirs, dialogues ; tests.
+
 ## 0.18.0 — 2026-12-16
 
 Boutique : les 8 nouveaux rayons validés par Léo (lot 20). Tout est cosmétique, rien ne touche à l'apprentissage ni à l'XP, et tout se porte depuis le Vestiaire (avec « Aucun » possible).
