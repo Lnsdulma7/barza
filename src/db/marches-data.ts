@@ -1,0 +1,29 @@
+// Marches de grammaire et de conjugaison (lot 19) : marche réussie = ligne `achievements` « marche:<id> ».
+import marchesFile from '../../content/marches/marches-1.json'
+import { MARCHE_PASS, nextMarche, type ConjMarche, type GramMarche, type MarchesFile } from '../engine/marches'
+import { db, type BarzaDB } from './db'
+
+const FILE = marchesFile as MarchesFile
+export const GRAM_MARCHES: GramMarche[] = FILE.grammaire
+export const CONJ_MARCHES: ConjMarche[] = FILE.conjugaison
+export const MARCHE_BY_ID = new Map<string, GramMarche | ConjMarche>([...GRAM_MARCHES, ...CONJ_MARCHES].map((m) => [m.id, m]))
+
+export async function passedMarches(base: BarzaDB = db): Promise<Set<string>> {
+  const rows = await base.achievements.where('id').startsWith('marche:').toArray()
+  return new Set(rows.map((r) => r.id.slice(7)))
+}
+
+export async function markMarchePassed(id: string, now = new Date(), base: BarzaDB = db) {
+  const key = `marche:${id}`
+  if (!(await base.achievements.get(key))) await base.achievements.put({ id: key, at: now })
+}
+
+/** Réussie du premier coup au moins MARCHE_PASS fois sur 6 : elle ne revient plus. */
+export const isPassed = (firstTry: number) => firstTry >= MARCHE_PASS
+
+/** Prochaine marche du domaine, dans l'ordre du fichier (la dernière reste proposée quand tout est fait). */
+export async function nextMarcheOf(kind: 'gram' | 'conj', base: BarzaDB = db) {
+  const passed = await passedMarches(base)
+  const list = kind === 'gram' ? GRAM_MARCHES : CONJ_MARCHES
+  return nextMarche(list, passed) ?? list[passed.size % list.length]
+}

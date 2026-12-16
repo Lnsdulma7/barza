@@ -1,0 +1,127 @@
+import { describe, expect, it } from 'vitest'
+import gram from '../content/packs/core.b1.grammaire-1.json'
+import conj from '../content/packs/core.b1.conjugaisons-1.json'
+import marches from '../content/marches/marches-1.json'
+import type { VerbItem } from '../src/engine/content-types'
+import { seededRng } from '../src/engine/quiz'
+import {
+  answerRun, checkMarches, conjPattern, conjQuestions, formParts, gradeMarche, gramQuestions, ladderStep, MARCHE_SIZE, nextMarche, PHASES,
+  startRun, stemOf, type MarchesFile,
+} from '../src/engine/marches'
+
+const file = marches as MarchesFile
+const lessons = new Set((gram as { items: { type: string; id: string }[] }).items.filter((i) => i.type === 'lesson').map((i) => i.id))
+const verbs = new Map((conj as { items: VerbItem[] }).items.filter((i) => i.type === 'verb').map((v) => [v.id, v]))
+const rng = () => seededRng(42)
+
+describe('contenu des marches', () => {
+  it('passe tous les contrôles', () => {
+    expect(checkMarches(file, { lessons, verbs })).toEqual([])
+  })
+  it('couvre les 8 leçons de grammaire', () => {
+    expect(new Set(file.grammaire.map((m) => m.lesson))).toEqual(lessons)
+  })
+  it('signale les erreurs', () => {
+    const bad: MarchesFile = {
+      version: 'x',
+      grammaire: [{ ...file.grammaire[0], lesson: 'gram.inconnue', exercises: [{ fr: 'x', ro: 'sans trou', a: 'doi', w: ['doi', 'trei'] }] }],
+      conjugaison: [{ ...file.conjugaison[0], id: file.grammaire[0].id, verbs: ['verb.conj.inconnu'], barza: 'Ţ' }],
+    }
+    const errs = checkMarches(bad, { lessons, verbs }).join('\n')
+    expect(errs).toMatch(/id en double/)
+    expect(errs).toMatch(/leçon inconnue/)
+    expect(errs).toMatch(/1 exercices au lieu de 6/)
+    expect(errs).toMatch(/seul trou/)
+    expect(errs).toMatch(/aussi dans les mauvaises/)
+    expect(errs).toMatch(/verbe inconnu/)
+    expect(errs).toMatch(/cédille/)
+  })
+})
+
+describe('questions de grammaire', () => {
+  const m = file.grammaire[0]
+  const qs = gramQuestions(m, rng())
+  it('suivent l’échelle : 2 avec aide (2 choix), 2 tout seul (3 choix), 2 à taper', () => {
+    expect(qs.map((q) => q.phase)).toEqual(PHASES)
+    expect(qs.map((q) => q.choices?.length ?? 0)).toEqual([2, 2, 3, 3, 0, 0])
+    for (const q of qs) if (q.choices) expect(q.choices).toContain(q.answer)
+  })
+  it('lisent la phrase complète et notent une tentative de grammaire', () => {
+    expect(qs[0].speak).not.toContain('___')
+    expect(qs[0].exercise).toBe('gram:marche')
+  })
+  it('corrigent la saisie (diacritiques oubliés = presque, accepté)', () => {
+    const q = qs[5]
+    expect(gradeMarche(q, q.answer)).toBe('juste')
+    expect(gradeMarche(q, 'doua')).toBe('presque')
+    expect(gradeMarche(q, 'trei')).toBe('faux')
+  })
+})
+
+describe('questions de conjugaison', () => {
+  it('sont construites à partir des formes du pack', () => {
+    const m = file.conjugaison.find((x) => x.id === 'c.pr.5')!
+    const qs = conjQuestions(m, verbs, rng())
+    expect(qs).toHaveLength(MARCHE_SIZE)
+    const lucra = verbs.get('verb.conj.lucra')!.forms.prezent as string[]
+    for (const q of qs) {
+      expect(lucra.slice(0, 3)).toContain(q.answer)
+      if (q.choices) expect(new Set(q.choices).size).toBe(q.choices.length)
+      expect(q.exercise).toBe('conj-marche:prezent')
+    }
+  })
+  it('acceptent les trois futurs en saisie (marche « o să »)', () => {
+    const m = file.conjugaison.find((x) => x.id === 'c.vi.1')!
+    const q = conjQuestions(m, verbs, rng()).find((x) => !x.choices)!
+    expect(q.answer.startsWith('o să ')).toBe(true)
+    expect(q.accepted.some((a) => !a.startsWith('o să'))).toBe(true)
+  })
+  it('acceptent « e » pour « este »', () => {
+    const m = file.conjugaison.find((x) => x.id === 'c.pr.1')!
+    const qs = conjQuestions({ ...m, persons: [2] }, verbs, rng())
+    expect(gradeMarche({ ...qs[4] }, 'e')).toBe('juste')
+  })
+})
+
+describe('motif de conjugaison', () => {
+  it('garde le radical en clair', () => {
+    expect(stemOf(['lucrez', 'lucrezi', 'lucrează'])).toBe('lucre')
+    expect(formParts('lucrezi', ['lucrez', 'lucrezi', 'lucrează'])).toEqual([{ t: 'lucre' }, { t: 'zi', hi: true }])
+  })
+  it('met en valeur le mot qui change dans les formes composées', () => {
+    expect(formParts('ai lucrat', ['am lucrat', 'ai lucrat', 'a lucrat'])).toEqual([{ t: 'ai', hi: true }, { t: ' ' }, { t: 'lucrat' }])
+    const m = file.conjugaison.find((x) => x.id === 'c.vi.1')!
+    const rows = conjPattern(verbs.get('verb.conj.merge')!, m)
+    expect(rows[0].parts.map((p) => p.t).join('')).toBe('o să merg')
+    expect(rows[0].parts.find((p) => p.hi)?.t).toBe('rg')
+  })
+})
+
+describe('déroulé', () => {
+  const qs = gramQuestions(file.grammaire[0], rng())
+  it('une erreur revient une seule fois, en fin de marche', () => {
+    let r = startRun(qs)
+    r = answerRun(r, 'faux')
+    expect(r.queue).toHaveLength(6)
+    expect(r.queue.at(-1)?.retry).toBe(true)
+    for (let i = 0; i < 5; i++) r = answerRun(r, 'juste')
+    expect(r.answered).toBe(6)
+    r = answerRun(r, 'faux')
+    expect(r.queue).toHaveLength(0)
+    expect(r.firstTry).toBe(5)
+  })
+  it('compte le combo et l’échelle', () => {
+    let r = startRun(qs)
+    r = answerRun(answerRun(r, 'juste'), 'juste')
+    expect(r.combo).toBe(2)
+    expect(ladderStep(r.queue[0], true)).toBe(0)
+    expect(ladderStep(qs[0], false)).toBe(1)
+    expect(ladderStep(qs[4], false)).toBe(2)
+    expect(ladderStep(undefined, false)).toBe(3)
+  })
+  it('propose la première marche pas encore réussie', () => {
+    expect(nextMarche(file.grammaire, new Set())?.id).toBe('g.nb.1')
+    expect(nextMarche(file.grammaire, new Set(['g.nb.1']))?.id).toBe('g.gd.1')
+    expect(nextMarche([{ id: 'a' }], new Set(['a']))).toBeUndefined()
+  })
+})

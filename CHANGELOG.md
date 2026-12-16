@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.17.0 — 2026-12-16
+
+Grammaire et conjugaison pas à pas dans « Aujourd'hui › Apprendre » (lot 19, proposition A « Petits pas avec Barza », choisie par Léo ; erreurs = 1 cœur partout).
+
+- Chaque notion est découpée en « marches » : Regarder (la notion en une phrase, un exemple d'allié, Barza), puis 6 exercices qui montent doucement (2 avec aide à 2 choix, 2 à 3 choix, 2 à taper), puis Bravo. Une erreur revient une fois en fin de marche ; réussie à 4 sur 6 du premier coup, la marche ne revient plus.
+- 21 marches de grammaire (les 8 leçons) et 18 de conjugaison (être, avoir, -ez, -esc, passé composé, imparfait, futur « o să », subjonctif, impératif, conditionnel), dans content/marches/marches-1.json, relues par un agent indépendant (11 corrections appliquées). Doutes pour un natif : « ora unu », « mi l-a dat ».
+- « Apprendre » de l'accueil lance la prochaine marche de grammaire, puis de conjugaison. Les leçons entières restent dans l'onglet Apprendre.
+- Prochaine étape : les 4 jeux bonus.
+
 ## 0.16.2 — 2026-12-11
 
 Shadowing : le mode « Répéter » des histoires, d'après les maquettes du lot 19 (L7 à L11) et les choix de Léo (mode dédié par histoire, dernier essai gardé par phrase, hors sauvegarde, pas d'XP).
