@@ -9,6 +9,6 @@
 <div class="prot" role="status"><img src={objetIcon(by)} alt="" width="20" height="20" /><span>{PROTECTION_TEXT[by]}</span></div>
 
 <style>
-  .prot { display: flex; gap: 8px; align-items: center; padding: 8px 10px; background: #2a2416; border-left: 3px solid var(--ocre); border-radius: 8px; font-size: 13px; }
+  .prot { display: flex; gap: 8px; align-items: center; padding: 8px 10px; background: #2a2416; border-radius: 10px; font-size: 13px; }
   img { image-rendering: pixelated; flex: none; }
 </style>

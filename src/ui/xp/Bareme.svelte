@@ -48,7 +48,7 @@
 
 <style>
   .scrim { position: fixed; inset: 0; background: rgba(0,0,0,.55); z-index: 30; }
-  .sheet { position: fixed; left: 0; right: 0; bottom: 0; top: 6vh; z-index: 31; max-width: 560px; margin: 0 auto; background: var(--bg); border: 1px solid var(--line); border-radius: 18px 18px 0 0; display: flex; flex-direction: column; overflow: hidden; }
+  .sheet { position: fixed; left: 0; right: 0; bottom: 0; top: 6vh; z-index: 31; max-width: 560px; margin: 0 auto; background: var(--bg); border: 0; border-radius: 18px 18px 0 0; display: flex; flex-direction: column; overflow: hidden; }
   .head { display: flex; align-items: center; gap: 4px; padding: 10px 12px 8px; }
   .head h1 { margin: 0; font-size: 22px; font-weight: 700; }
   .close { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; cursor: pointer; color: var(--text); }
@@ -56,7 +56,7 @@
   .body { overflow-y: auto; padding: 12px 20px calc(24px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 10px; }
   .intro { font-size: 14px; line-height: 1.45; margin: 0; }
   .blk { padding: 10px 14px; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .label { font-size: 13px; font-weight: 700; color: var(--text-2); }
   .row { display: flex; justify-content: space-between; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
   .row:last-child { border-bottom: 0; }
   .sub { display: block; font-size: 12px; color: var(--text-2); margin-top: 1px; }

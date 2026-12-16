@@ -67,7 +67,7 @@
 </section>
 
 <style>
-  .search { display: flex; align-items: center; gap: 10px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 0 12px; min-height: 48px; margin-bottom: 10px; }
+  .search { display: flex; align-items: center; gap: 10px; background: var(--surface); border: 0; border-radius: 10px; padding: 0 12px; min-height: 48px; margin-bottom: 10px; }
   .search input { flex: 1; background: none; border: 0; color: var(--text); font-size: 16px; min-height: 44px; outline: none; }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   .filters { margin-bottom: 12px; }

@@ -22,7 +22,7 @@
 
 <style>
   .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-  .shop { border-radius: 18px; background: var(--surface); border: 1px solid var(--line); padding: 12px 12px 14px; display: flex; flex-direction: column; gap: 8px; align-items: center; text-align: center; color: var(--text); text-decoration: none; }
+  .shop { border-radius: 18px; background: var(--surface); border: 0; padding: 12px 12px 14px; display: flex; flex-direction: column; gap: 8px; align-items: center; text-align: center; color: var(--text); text-decoration: none; }
   .shop:active { transform: translateY(1px); }
   .pic { width: 100%; }
   b { font-family: var(--font-title); font-size: 18px; }

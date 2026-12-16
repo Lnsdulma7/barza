@@ -2,7 +2,7 @@
   // U1 · Succès et U2 · fiche d'un succès (lot 16, VALIDÉ le 2026-12-11).
   import { onMount } from 'svelte'
   import { loadSucces, syncSucces, ACCESSOIRES_EXPLOIT, type SuccesView } from '../../db/succes-data'
-  import { achievementId, FAMILLES, LEI_NIVEAU, NIVEAU_FR, progressOf, SUCCES, TOTAL_BADGES, type Niveau, type Succes } from '../../engine/succes'
+  import { achievementId, FAMILLES, mesure, LEI_NIVEAU, NIVEAU_FR, progressOf, SUCCES, TOTAL_BADGES, type Niveau, type Succes } from '../../engine/succes'
   import SubHead from '../progress/SubHead.svelte'
   import Icone from '../boutique/Icone.svelte'
   import Leu from '../lei/Leu.svelte'
@@ -29,7 +29,7 @@
       </span>
     </div>
     {#each FAMILLES as f (f.id)}
-      <span class="label">{f.nom}</span>
+      <span class="label sec">{f.nom}</span>
       {#each SUCCES.filter((s) => s.famille === f.id) as s (s.id)}
         {@const v = view.stats[s.stat]}
         {@const p = progressOf(s, v)}
@@ -37,8 +37,8 @@
           <span class="ico"><img class="px" src={badgeUrl(s.famille, p.niveau)} alt="" width="40" height="40" /></span>
           <span class="grow">
             <span class="hd"><b>{s.nom}</b>{#if p.niveau >= 0}<span class="lvl" style:color={TIER_COLOR[p.niveau]}>{NIVEAU_FR[p.niveau as Niveau]}</span>{:else}<span class="muted s12">Pas encore</span>{/if}</span>
-            <span class="bar" aria-hidden="true"><span style:width="{p.ratio * 100}%"></span></span>
-            <span class="muted s12">{p.next ? `${v} / ${p.next} ${s.mesure}` : `Terminé · ${v} ${s.mesure}`}</span>
+            <span class="bar" aria-hidden="true"><span style:width="{p.ratio * 100}%" style:background={p.niveau >= 0 ? TIER_COLOR[p.niveau] : undefined}></span></span>
+            <span class="muted s12">{p.next ? `${v} / ${p.next} ${mesure(s, p.next)}` : `Terminé · ${v} ${mesure(s, v)}`}</span>
             {#if s.accessoire && p.next && p.niveau + 1 === s.accessoire.niveau}<span class="ocre s12">Au niveau {NIVEAU_FR[s.accessoire.niveau].toLowerCase()} : {ACCESSOIRES_EXPLOIT[s.accessoire.value].nom}</span>{/if}
           </span>
         </button>
@@ -61,8 +61,8 @@
       <span class="grow"><span class="label">{FAMILLES.find((f) => f.id === s.famille)?.nom}</span><h2>{s.nom}</h2><span class="muted s13">{s.aide}</span></span>
     </div>
     {#if p.next}
-      <span class="bar" aria-hidden="true"><span style:width="{p.ratio * 100}%"></span></span>
-      <span class="s13">{v} / {p.next} {s.mesure} · encore {p.next - v} pour {NIVEAU_FR[(p.niveau + 1) as Niveau].toLowerCase()}</span>
+      <span class="bar" aria-hidden="true"><span style:width="{p.ratio * 100}%" style:background={p.niveau >= 0 ? TIER_COLOR[p.niveau] : undefined}></span></span>
+      <span class="s13">{v} / {p.next} {mesure(s, p.next)} · encore {p.next - v} pour {NIVEAU_FR[(p.niveau + 1) as Niveau].toLowerCase()}</span>
     {/if}
     <div class="tiers">
       {#each [0, 1, 2] as n}
@@ -70,7 +70,7 @@
         <div class="tier" class:dim={!at}>
           <img class="px" src={badgeUrl(s.famille, n)} alt="" width="40" height="40" />
           <span class="grow">
-            <b style:color={TIER_COLOR[n]}>{NIVEAU_FR[n]} · {s.seuils[n]} {s.mesure}</b>
+            <b style:color={TIER_COLOR[n]}>{NIVEAU_FR[n]} · {s.seuils[n]} {mesure(s, s.seuils[n])}</b>
             <span class="s13 lei"><Leu size={16} /> +{LEI_NIVEAU[n]} lei</span>
             {#if s.accessoire?.niveau === n}<span class="s13 ocre acc"><Icone objet={{ icone: s.accessoire.value }} size={20} /> + {ACCESSOIRES_EXPLOIT[s.accessoire.value].nom} pour Barza</span>{/if}
           </span>
@@ -86,7 +86,8 @@
 <style>
   .succes { display: flex; flex-direction: column; gap: 8px; }
   .top { display: flex; align-items: center; gap: 12px; padding: 12px 14px; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); padding-top: 8px; }
+  .label { font-size: 13px; font-weight: 700; color: var(--text-2); padding-top: 8px; }
+  .label.sec { font-size: 17px; color: var(--text); padding-top: 14px; }
   .row { display: flex; gap: 12px; align-items: center; padding: 10px 12px; text-align: left; color: var(--text); font: inherit; width: 100%; cursor: pointer; }
   .ico { width: 48px; height: 48px; flex: none; display: grid; place-items: center; background: var(--surface-2); border-radius: 10px; }
   .px { image-rendering: pixelated; flex: none; }

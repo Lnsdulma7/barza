@@ -371,7 +371,7 @@
   .bottom { display: flex; flex-direction: column; gap: 8px; padding: 8px 0 calc(8px + env(safe-area-inset-bottom)); }
   .grades { display: flex; gap: 8px; }
   /* Notation (audit UX) : fonds teintés pleins, sans contour, même relief que les boutons. */
-  .grade { flex: 1; min-width: 0; min-height: 64px; background: var(--surface-2); color: var(--text); border: 0; border-radius: 14px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; cursor: pointer;
+  .grade { flex: 1; min-width: 0; min-height: 64px; background: var(--surface-2); color: var(--text); border: 0; border-radius: 18px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; cursor: pointer;
     --lip: color-mix(in srgb, var(--bg) 70%, #000); box-shadow: 0 3px 0 var(--lip); transition: transform .08s ease, box-shadow .08s ease; }
   .grade:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--lip); }
   .grade.again { color: var(--faux-tx); background: var(--faux-bg); }
@@ -381,7 +381,7 @@
   .g-label { font-size: 14px; font-weight: 700; }
   .g-when { font-size: 12px; opacity: .85; min-height: 1.2em; }
 
-  .toast { position: fixed; left: 50%; bottom: calc(110px + env(safe-area-inset-bottom)); transform: translateX(-50%); background: var(--surface-2); border: 1px solid var(--ocre); border-radius: 12px; padding: 10px 14px; font-size: 14px; max-width: 90vw; z-index: 5; }
+  .toast { position: fixed; left: 50%; bottom: calc(110px + env(safe-area-inset-bottom)); transform: translateX(-50%); background: var(--surface-2); border: 0; border-radius: 10px; padding: 10px 14px; font-size: 14px; max-width: 90vw; z-index: 5; }
 
   .scrim { position: fixed; inset: 0; background: rgba(0,0,0,.55); z-index: 20; }
   .sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 21; max-width: 560px; margin: 0 auto; background: var(--surface); border-top: 1px solid var(--line); border-radius: 18px 18px 0 0; padding: 10px 20px calc(28px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 14px; }

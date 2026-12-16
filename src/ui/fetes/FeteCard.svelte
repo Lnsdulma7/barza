@@ -23,11 +23,11 @@
 
 <style>
   .fete { display: flex; gap: 14px; align-items: center; padding: 14px; color: var(--text); text-decoration: none;
-    background: var(--surface); border: 2px solid var(--ocre); border-radius: 12px; box-shadow: inset 0 0 0 3px var(--surface), inset 0 0 0 4px rgba(239, 106, 92, .55); }
+    background: var(--surface); border: 0; border-radius: 10px; box-shadow: inset 0 0 0 3px var(--surface), inset 0 0 0 4px rgba(239, 106, 92, .55); }
   .ico { width: 60px; height: 60px; flex: none; display: grid; place-items: center; background: var(--surface-2); border-radius: 10px; }
   .ico img { image-rendering: pixelated; }
   .txt { flex: 1; display: flex; flex-direction: column; gap: 3px; min-width: 0; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ocre); }
+  .label { font-size: 13px; font-weight: 700; color: var(--ocre); }
   .ro { font-family: var(--font-title); font-size: 20px; font-weight: 700; }
   .s13 { font-size: 13px; }
   .s12 { font-size: 12px; }

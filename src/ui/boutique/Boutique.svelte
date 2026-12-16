@@ -43,18 +43,28 @@
         <span class="muted s12">{$shop.balance >= p ? 'Tu peux l’acheter !' : `Encore ${p - $shop.balance} lei`}</span>
       </a>
     {/if}
-    <div class="grid">
-      {#each items as o (o.id)}
-        {@const owned = o.id !== 'gel' && $shop.owned.has(o.id)}
-        {@const p = priceOf(o, $shop.sale)}
-        <a class="card item" href={href(o)}>
-          <Icone objet={o} size={48} />
-          <span class="nom" lang={o.lang}>{o.nom}</span>
-          {#if owned}<span class="acquis">Acquis</span>
-          {:else}<span class="p" class:cher={p > $shop.balance}><Leu size={14} />{p.toLocaleString('fr-FR')}</span>{/if}
-        </a>
+    {#snippet tile(o: Objet)}
+      {@const owned = o.id !== 'gel' && $shop!.owned.has(o.id)}
+      {@const p = priceOf(o, $shop!.sale)}
+      <a class="card item" href={href(o)}>
+        <Icone objet={o} size={48} />
+        <span class="nom" lang={o.lang}>{o.nom}</span>
+        {#if owned}<span class="acquis">Acquis</span>
+        {:else}<span class="p" class:cher={p > $shop!.balance}><Leu size={14} />{p.toLocaleString('fr-FR')}</span>{/if}
+      </a>
+    {/snippet}
+    {#if rayon === 'tout'}
+      <!-- Audit UX/UI (P3) : un rayon par catégorie, qui défile sur le côté, au lieu d'une seule grille de 33 tuiles. -->
+      {#each RAYONS.filter((r) => r.id !== 'tout') as r (r.id)}
+        {@const list = CATALOGUE.filter((o) => o.rayon === r.id)}
+        {#if list.length}
+          <div class="shelf-h"><h2>{r.label}</h2><button class="all" onclick={() => (rayon = r.id)}>Tout voir</button></div>
+          <div class="shelf">{#each list as o (o.id)}{@render tile(o)}{/each}</div>
+        {/if}
       {/each}
-    </div>
+    {:else}
+      <div class="grid">{#each items as o (o.id)}{@render tile(o)}{/each}</div>
+    {/if}
     <p class="muted s12 note">Les accessoires gagnés en jouant (voyage, exploits) ne s’achètent pas : ils t’attendent au vestiaire.</p>
   {/if}
 </section>
@@ -62,13 +72,13 @@
 <style>
   .shop { display: flex; flex-direction: column; gap: 12px; }
   .top { position: relative; }
-  .bal { position: absolute; right: 0; top: 6px; display: inline-flex; align-items: center; gap: 6px; background: var(--surface); border: 1px solid var(--ocre); border-radius: 999px; padding: 6px 12px; font-weight: 700; color: var(--ocre); font-size: 15px; }
+  .bal { position: absolute; right: 0; top: 6px; display: inline-flex; align-items: center; gap: 6px; background: var(--surface); border: 0; border-radius: 999px; padding: 6px 12px; font-weight: 700; color: var(--ocre); font-size: 15px; }
   .chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
-  .chip { flex: none; min-height: 40px; border: 1px solid var(--line); border-radius: 999px; padding: 0 14px; background: var(--surface); font-size: 14px; font-weight: 600; cursor: pointer; }
-  .chip.on { background: var(--accent); border-color: var(--accent); color: var(--bg); }
-  .sale { display: flex; align-items: center; gap: 12px; background: var(--surface-2); border: 1px solid var(--ocre); border-radius: var(--radius-s); padding: 12px 14px; color: var(--text); text-decoration: none; }
+  .chip { flex: none; min-height: 40px; border: 0; border-radius: 999px; padding: 0 14px; background: var(--surface); font-size: 14px; font-weight: 600; cursor: pointer; }
+  .chip.on { background: var(--accent); color: var(--bg); }
+  .sale { display: flex; align-items: center; gap: 12px; background: var(--surface-2); border: 0; border-radius: var(--radius-s); padding: 12px 14px; color: var(--text); text-decoration: none; }
   .stxt { flex: 1; display: flex; flex-direction: column; gap: 2px; }
-  .lab { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ocre); }
+  .lab { font-size: 13px; font-weight: 700; color: var(--ocre); }
   .price { display: inline-flex; align-items: center; gap: 4px; font-size: 14px; font-weight: 700; color: var(--ocre); }
   .price s { color: var(--text-2); font-weight: 400; }
   .r { text-align: right; }
@@ -76,6 +86,11 @@
   .bar { height: 8px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
   .bar span { display: block; height: 100%; background: var(--ocre); }
   .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .shelf-h { display: flex; align-items: baseline; justify-content: space-between; margin-top: 8px; }
+  .shelf-h h2 { margin: 0; font-size: 17px; font-weight: 700; }
+  .all { background: none; border: 0; padding: 10px 0; color: var(--text-2); font-size: 14px; font-weight: 600; cursor: pointer; }
+  .shelf { display: grid; grid-auto-flow: column; grid-auto-columns: 112px; gap: 8px; overflow-x: auto; margin: 0 -16px; padding: 2px 16px 10px; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .shelf > :global(*) { scroll-snap-align: start; }
   .item { padding: 10px 6px; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; color: var(--text); text-decoration: none; min-height: 44px; }
   .nom { font-size: 13px; font-weight: 600; line-height: 1.2; }
   .p { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; font-weight: 700; color: var(--ocre); }

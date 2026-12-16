@@ -94,7 +94,7 @@
   .handle { width: 44px; height: 5px; border-radius: 999px; background: var(--line); align-self: center; }
   h1 { margin: 0; font-size: 24px; font-weight: 700; }
   .small { font-size: 12px; }
-  .kicker { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); padding: 0; margin-bottom: 6px; }
+  .kicker { font-size: 13px; font-weight: 700; color: var(--text-2); padding: 0; margin-bottom: 6px; }
   fieldset { border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
 
   .auto { display: flex; align-items: center; gap: 12px; background: var(--surface-2); border: 0; border-radius: 10px; padding: 12px 14px; text-align: left; cursor: pointer; }
@@ -107,20 +107,20 @@
 
   .check { display: flex; align-items: center; gap: 12px; min-height: 44px; font-size: 15px; cursor: pointer; }
   .check input { position: absolute; opacity: 0; width: 1px; height: 1px; }
-  .box { width: 22px; height: 22px; border-radius: 6px; flex: none; display: grid; place-items: center; border: 2px solid var(--line); }
+  .box { width: 22px; height: 22px; border-radius: 10px; flex: none; display: grid; place-items: center; border: 2px solid var(--line); }
   .box svg { opacity: 0; }
   .check input:checked + .box { background: var(--accent-btn); border-color: var(--accent-btn); }
   .check input:checked + .box svg { opacity: 1; }
   .check input:focus-visible + .box { outline: 3px solid var(--ocre); outline-offset: 2px; }
   .check.off { opacity: .5; cursor: default; }
-  .soon { margin-left: auto; font-size: 10px; font-weight: 700; text-transform: uppercase; color: var(--text-2); border: 1px solid var(--line); border-radius: 6px; padding: 1px 5px; }
+  .soon { margin-left: auto; font-size: 13px; font-weight: 700; color: var(--text-2); border: 0; border-radius: 10px; padding: 1px 5px; }
 
   .chips { display: flex; flex-wrap: wrap; gap: 8px; }
-  .chip { min-height: 40px; padding: 0 14px; border-radius: 999px; font-size: 14px; font-weight: 600; background: var(--surface-2); color: var(--text); border: 1px solid var(--line); cursor: pointer; }
-  .chip[aria-pressed='true'] { background: var(--ocre); color: #1c140c; border-color: var(--ocre); }
+  .chip { min-height: 40px; padding: 0 14px; border-radius: 999px; font-size: 14px; font-weight: 600; background: var(--surface-2); color: var(--text); border: 0; cursor: pointer; }
+  .chip[aria-pressed='true'] { background: var(--ocre); color: #1c140c; }
 
   .seg { display: flex; background: var(--surface-2); border-radius: 10px; padding: 4px; }
-  .seg button { flex: 1; min-height: 44px; border: 0; background: none; color: var(--text-2); font-size: 15px; font-weight: 600; border-radius: 8px; cursor: pointer; }
+  .seg button { flex: 1; min-height: 44px; border: 0; background: none; color: var(--text-2); font-size: 15px; font-weight: 600; border-radius: 10px; cursor: pointer; }
   .seg button.sel { background: var(--bg); color: var(--text); font-weight: 700; }
 
   .big-btn { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; margin-top: 4px; }

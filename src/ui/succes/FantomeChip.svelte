@@ -31,5 +31,5 @@
 {/if}
 
 <style>
-  .chip { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; color: #c9d6e0; background: #232a30; border: 1px solid #3a4650; border-radius: 999px; padding: 3px 10px; white-space: nowrap; }
+  .chip { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; color: #c9d6e0; background: #232a30; border: 0; border-radius: 999px; padding: 3px 10px; white-space: nowrap; }
 </style>

@@ -139,9 +139,9 @@
   .line.right { flex-direction: row-reverse; }
   .who { flex: none; width: 52px; display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 10.5px; color: var(--text-2); text-align: center; }
   .who img { image-rendering: pixelated; }
-  .bubble { position: relative; flex: 1; min-width: 0; background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 9px 40px 9px 11px; display: flex; flex-direction: column; gap: 4px; }
+  .bubble { position: relative; flex: 1; min-width: 0; background: var(--surface-2); border: 0; border-radius: 10px; padding: 9px 40px 9px 11px; display: flex; flex-direction: column; gap: 4px; }
   .line.right .bubble { background: var(--surface); }
-  .bubble.on { border-color: var(--ocre); }
+  .bubble.on { background: var(--sel-bg); }
   .bubble p { margin: 0; font-size: 16px; line-height: 1.45; }
   .fr { font-size: 13px; color: var(--text-2); }
   .say { position: absolute; top: 7px; right: 7px; width: 30px; height: 30px; border-radius: 999px; background: var(--bg); border: 0; display: grid; place-items: center; cursor: pointer; }
@@ -151,10 +151,10 @@
   .tip b { font-size: 15px; }
   .tip-n { font-size: 11.5px; opacity: .7; }
   .spacer { flex: 1; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .label { font-size: 13px; font-weight: 700; color: var(--text-2); }
   .words { display: flex; flex-direction: column; gap: 6px; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; }
-  .chip { font-size: 13px; font-weight: 600; padding: 5px 10px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); }
+  .chip { font-size: 13px; font-weight: 600; padding: 5px 10px; border-radius: 999px; background: var(--surface); border: 0; }
   .row { display: flex; gap: 8px; }
   .grow { flex: 1; }
   .grow0 { flex: none; padding: 0 16px; }

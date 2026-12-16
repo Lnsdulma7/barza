@@ -31,16 +31,16 @@
 
 <style>
   .encore { position: relative; overflow: hidden; display: flex; align-items: center; gap: 12px; margin: -2px 0 0 40px; min-height: 60px; padding: 10px 14px 10px 10px; box-sizing: border-box; text-align: left;
-    background: color-mix(in srgb, var(--ocre) 8%, transparent); border: 1.5px dashed color-mix(in srgb, var(--ocre) 65%, transparent); border-radius: 14px;
+    background: color-mix(in srgb, var(--ocre) 8%, transparent); border: 0; border-radius: 18px;
     color: var(--text); font: inherit; cursor: pointer; }
   .encore:active { transform: translateY(1px); background: color-mix(in srgb, var(--ocre) 13%, transparent); }
   .ally { flex: none; image-rendering: pixelated; margin: -4px 0; }
-  .plus { width: 28px; height: 28px; flex: none; display: grid; place-items: center; border-radius: 999px; border: 2px solid var(--ocre); box-sizing: border-box; }
+  .plus { width: 28px; height: 28px; flex: none; display: grid; place-items: center; border-radius: 999px; border: 0; box-sizing: border-box; }
   .txt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
   .t { font-size: 15px; font-weight: 700; display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; }
   .s { font-size: 13px; color: var(--text-2); }
   .chev { flex: none; }
-  .tag { font-size: 10px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #1c140c; background: var(--ocre); border-radius: 999px; padding: 2px 7px; }
+  .tag { font-size: 13px; font-weight: 700; color: #1c140c; background: var(--ocre); border-radius: 999px; padding: 2px 7px; }
   /* Reflet brillant : une bande claire traverse l'encadré toutes les 4 s. */
   .reflet { position: absolute; inset: 0; pointer-events: none;
     background: linear-gradient(105deg, transparent 35%, color-mix(in srgb, #fff 22%, transparent) 48%, color-mix(in srgb, var(--ocre) 30%, transparent) 52%, transparent 65%);

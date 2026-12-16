@@ -29,8 +29,8 @@
 
 <style>
   .jeu { position: relative; flex: 1.25; min-width: 0; display: flex; flex-direction: column; gap: 6px; padding: 12px 12px 12px 14px; min-height: 112px; box-sizing: border-box;
-    background: var(--vigne-bg); border: 1px solid var(--vigne-line); border-radius: 20px; color: var(--text); text-decoration: none; overflow: hidden; }
-  .label { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--vigne-label); }
+    background: var(--vigne-bg); border: 0; border-radius: 18px; color: var(--text); text-decoration: none; overflow: hidden; }
+  .label { font-size: 13px; font-weight: 700; color: var(--vigne-label); }
   .t { font-size: 15px; font-weight: 700; line-height: 1.25; }
   .s { margin-top: auto; font-size: 12px; color: var(--vigne-text); padding-right: 46px; }
   .fox { position: absolute; right: 6px; bottom: 4px; }

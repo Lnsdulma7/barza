@@ -2,7 +2,7 @@
   // U3 · Nouveau badge en fin d'exercice (lot 16, VALIDÉ), avec l'accessoire d'exploit éventuel.
   import { wear } from '../../db/boutique-data'
   import { ACCESSOIRES_EXPLOIT } from '../../db/succes-data'
-  import { LEI_NIVEAU, NIVEAU_FR, type Badge } from '../../engine/succes'
+  import { LEI_NIVEAU, mesure, NIVEAU_FR, type Badge } from '../../engine/succes'
   import Cigogne from '../Cigogne.svelte'
   import Leu from '../lei/Leu.svelte'
   import { badgeUrl } from './assets'
@@ -19,7 +19,7 @@
       <img class="px" src={badgeUrl(b.succes.famille, b.niveau)} alt="Badge {b.succes.nom}, {NIVEAU_FR[b.niveau]}" width="64" height="64" />
       <span class="txt">
         <b class="t">{b.succes.nom} · {NIVEAU_FR[b.niveau]}</b>
-        <span class="muted s13">{b.succes.seuils[b.niveau]} {b.succes.mesure}</span>
+        <span class="muted s13">{b.succes.seuils[b.niveau]} {mesure(b.succes, b.succes.seuils[b.niveau])}</span>
         <span class="lei"><Leu size={18} /> <b>+{LEI_NIVEAU[b.niveau]} lei</b></span>
       </span>
     </div>
@@ -34,8 +34,8 @@
 {/each}
 
 <style>
-  .badge { padding: 12px 14px; display: flex; flex-direction: column; gap: 10px; border: 1.5px solid var(--ocre); }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ocre); }
+  .badge { padding: 12px 14px; display: flex; flex-direction: column; gap: 10px; border: 0; }
+  .label { font-size: 13px; font-weight: 700; color: var(--ocre); }
   .row, .acc { display: flex; gap: 14px; align-items: center; }
   .acc { background: var(--surface-2); border-radius: 10px; padding: 10px 12px; }
   .px { image-rendering: pixelated; flex: none; }

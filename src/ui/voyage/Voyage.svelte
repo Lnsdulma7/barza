@@ -40,7 +40,7 @@
       <a class="tile hero" href="#/accueil/etape/{stage.id}" aria-label="{stage.name}, étape {cur + 1} sur {STAGES.length} : continuer">
         <div class="scene"><Decor ville={stage.id} /></div>
         <div class="stork"><Cigogne humeur="contente" taille={74} /></div>
-        <span class="chip">EN COURS · {cur + 1}/{STAGES.length}</span>
+        <span class="chip">Étape {cur + 1} sur {STAGES.length}</span>
         <div class="heroTxt">
           <span class="city">{stage.name}</span>
           <span class="sm">{p.next ? `${fmt($j.xp)} / ${fmt(p.next.xp)} XP` : `${fmt($j.xp)} XP`}</span>
@@ -50,14 +50,14 @@
 
       {#if retrouve}
         <div class="tile finale" role="status">
-          <span class="kick red">RETROUVAILLES</span>
+          <span class="kick red">Retrouvailles</span>
           <div class="fr"><Cigogne humeur="fiere" taille={56} /><p><b>{QUETE.story.brother}</b> : « {QUETE.story.finale.ro} »<br /><i>{QUETE.story.finale.fr}</i></p></div>
         </div>
       {/if}
 
       <!-- Super boss -->
       <div class="tile sup">
-        <span class="kick red">SUPER BOSS</span>
+        <span class="kick red">Super boss</span>
         <img class="px" src={bossSprite(city.superBoss.id)} alt={city.superBoss.name} width="64" height="69" />
         <span><b class="nm">{city.superBoss.name}</b><span class="sm muted">garde : {city.superBoss.place}</span></span>
         {#if beaten.has(city.superBoss.id)}<span class="tag ok">vaincu</span>
@@ -67,7 +67,7 @@
 
       <!-- Souvenirs du frère -->
       <div class="tile souv">
-        <span class="kick ocre">SOUVENIRS DU FRÈRE</span>
+        <span class="kick ocre">Souvenirs du frère</span>
         <div class="slots" aria-hidden="true">
           {#each QUETE.cities as c (c.stage)}<span class="slot" class:on={souv.has(c.souvenir.id)}>{#if souv.has(c.souvenir.id)}<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--ocre)" stroke-width="2" stroke-linecap="round"><path d="M20 4C11 4 6 10 5 19"/><path d="M20 4c0 8-6 12-12 12"/><path d="M5 19l-2 2"/></svg>{/if}</span>{/each}
         </div>
@@ -76,7 +76,7 @@
 
       <!-- Itinéraire -->
       <div class="tile wide route">
-        <div class="rt"><span class="kick muted">ITINÉRAIRE</span><span class="sm muted">{STAGES[0].name} → {STAGES[STAGES.length - 1].name}</span></div>
+        <div class="rt"><span class="kick muted">Itinéraire</span><span class="sm muted">{STAGES[0].name} → {STAGES[STAGES.length - 1].name}</span></div>
         <div class="steps" role="img" aria-label="Ville {cur + 1} sur {STAGES.length}">
           {#each STAGES as s, k (s.id)}
             <span class="dot" class:done={k < cur} class:now={k === cur}></span>
@@ -90,16 +90,16 @@
       {#if next}
         <div class="tile nxt">
           <div class="scene"><Decor ville={next.id} gris /></div>
-          <span class="lab"><span class="kick muted">ENSUITE</span><b class="city sm2">{next.name}</b>
+          <span class="lab"><span class="kick muted">Ensuite</span><b class="city sm2">{next.name}</b>
             <span class="sm muted">{fmt(next.xp)} XP + le super boss de {stage.name}</span></span>
         </div>
       {:else}
-        <div class="tile nxt end"><span class="kick ocre">TERMINUS</span><b class="nm">Tu as traversé la Moldavie</b></div>
+        <div class="tile nxt end"><span class="kick ocre">Terminus</span><b class="nm">Tu as traversé la Moldavie</b></div>
       {/if}
 
       <!-- Boss d'Apprendre -->
       <div class="tile bap">
-        <span class="kick muted">BOSS D’APPRENDRE</span>
+        <span class="kick muted">Boss d’Apprendre</span>
         <div class="two">
           <a href={stage.boss.route ? `#/${stage.boss.route}` : undefined} aria-label={stage.boss.name}><img class="px" src={bossSprite(stage.boss.id)} alt={stage.boss.name} width="44" height="47" /></a>
           {#if apprendreRoute}
@@ -115,7 +115,7 @@
       {#if who}
         <div class="tile wide ally">
           <img class="px" src={allySprite(who.id, 'parle')} alt={who.name} width="54" height="58" />
-          <span class="say"><span class="kick muted">{who.name.toUpperCase()}</span><span lang="ro" class="ro">{stage.greeting.ro}</span><span class="sm muted">{stage.greeting.fr}</span></span>
+          <span class="say"><span class="kick muted">{who.name}</span><span lang="ro" class="ro">{stage.greeting.ro}</span><span class="sm muted">{stage.greeting.fr}</span></span>
         </div>
       {/if}
     </div>
@@ -125,35 +125,35 @@
 <style>
   .voyage { display: flex; flex-direction: column; gap: 12px; }
   .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-  .finale { grid-column: 1 / -1; padding: 14px; border-color: var(--or, #c9a24a); }
+  .finale { grid-column: 1 / -1; padding: 14px; background: color-mix(in srgb, var(--or, #c9a24a) 16%, var(--surface-2)); }
   .finale .fr { display: flex; gap: 12px; align-items: center; }
   .finale p { margin: 0; line-height: 1.4; }
-  .tile { position: relative; border-radius: 22px; background: var(--surface); border: 1px solid var(--line); overflow: hidden; min-width: 0; text-decoration: none; color: var(--text); }
+  .tile { position: relative; border-radius: 18px; background: var(--surface); border: 0; overflow: hidden; min-width: 0; text-decoration: none; color: var(--text); }
   .wide, .hero { grid-column: span 2; }
   .muted { color: var(--text-2); }
-  .kick { display: block; font-size: 11px; font-weight: 700; letter-spacing: .06em; }
+  .kick { display: block; font-size: 13px; font-weight: 700; }
   .red { color: #EF6A5C; } .ocre { color: var(--ocre); }
   .sm { font-size: 12px; display: block; } .nm { font-size: 15px; font-weight: 700; display: block; }
   .px { image-rendering: pixelated; }
   .scene { position: absolute; inset: 0; }
-  .hero { height: 230px; box-shadow: 0 0 0 2px #E9B87288; }
+  .hero { height: 230px; }
   .hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #17120F00 30%, #17120Fd9 100%); }
   .stork { position: absolute; left: 22px; bottom: 36px; z-index: 1; }
   .chip { position: absolute; right: 16px; top: 16px; z-index: 2; font-size: 12px; font-weight: 700; padding: 5px 10px; border-radius: 999px; background: #221B17b8; backdrop-filter: blur(10px); }
   .heroTxt { position: absolute; right: 16px; bottom: 16px; z-index: 2; display: flex; flex-direction: column; align-items: flex-end; gap: 4px; text-align: right; color: #F6EEE4; }
   .city { font-family: var(--font-title); font-size: 40px; font-weight: 700; line-height: 1; }
-  .go { margin-top: 6px; background: var(--accent-btn); color: #fff; border-radius: 14px; padding: 10px 16px; font-size: 15px; font-weight: 700; }
-  .sup { min-height: 170px; padding: 12px 12px 40px; display: flex; flex-direction: column; justify-content: space-between; background: linear-gradient(160deg, #4a1f18, var(--surface)); border-color: #EF6A5C55; }
+  .go { margin-top: 6px; background: var(--accent-btn); color: #fff; border-radius: 18px; padding: 10px 16px; font-size: 15px; font-weight: 700; }
+  .sup { min-height: 170px; padding: 12px 12px 40px; display: flex; flex-direction: column; justify-content: space-between; background: linear-gradient(160deg, #4a1f18, var(--surface)); }
   .sup .px { align-self: center; }
   /* Seuil d'XP et « vaincu » sous le nom du boss, plus sur l'étiquette SUPER BOSS (audit UX, option A). */
   .sup .tag { top: auto; right: auto; bottom: 12px; left: 12px; }
-  .tag.ok { color: #1c140c; background: #8FC489; border-color: #8FC489; }
+  .tag.ok { color: #1c140c; background: #8FC489; }
   /* Défier : action qui rapporte, reflet du composant commun (.btn.shine, 3 passages). */
-  .fight { position: absolute; right: 10px; top: 10px; border-radius: 12px; padding: 0 14px; font-size: 14px; text-decoration: none; min-height: 40px; }
-  .tag { position: absolute; right: 10px; top: 10px; font-size: 11px; font-weight: 700; color: var(--text-2); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; }
+  .fight { position: absolute; right: 10px; top: 10px; border-radius: 10px; padding: 0 14px; font-size: 14px; text-decoration: none; min-height: 40px; }
+  .tag { position: absolute; right: 10px; top: 10px; font-size: 11px; font-weight: 700; color: var(--text-2); border: 0; border-radius: 10px; padding: 1px 6px; }
   .souv { height: 170px; padding: 12px; display: flex; flex-direction: column; justify-content: space-between; }
   .slots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
-  .slot { height: 26px; border-radius: 8px; background: var(--surface-2); display: grid; place-items: center; }
+  .slot { height: 26px; border-radius: 10px; background: var(--surface-2); display: grid; place-items: center; }
   .slot.on { background: #3a2e1a; }
   .route { padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; }
   .rt { display: flex; justify-content: space-between; }

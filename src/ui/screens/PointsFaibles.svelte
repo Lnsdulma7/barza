@@ -78,7 +78,7 @@
   .weak.paused { opacity: .6; }
   .row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
   .word { font-family: var(--font-title); font-size: 20px; font-weight: 700; }
-  .pill { font-size: 11px; font-weight: 700; color: var(--accent); border: 1px solid var(--line); border-radius: 999px; padding: 2px 8px; white-space: nowrap; }
-  .ex { background: var(--surface-2); border-radius: 8px; padding: 10px 12px; display: flex; flex-direction: column; gap: 4px; font-size: 14px; line-height: 1.4; }
+  .pill { font-size: 11px; font-weight: 700; color: var(--accent); border: 0; border-radius: 999px; padding: 2px 8px; white-space: nowrap; }
+  .ex { background: var(--surface-2); border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; gap: 4px; font-size: 14px; line-height: 1.4; }
   .btn { min-height: 44px; font-size: 14px; }
 </style>

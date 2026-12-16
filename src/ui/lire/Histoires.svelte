@@ -11,11 +11,8 @@
 
 <section class="list">
   <SubHead title="Histoires" subtitle="Lis, écoute, puis réponds à 4 questions." back="#/lire" />
-  <div class="levels" role="tablist" aria-label="Niveau">
-    <span class="lv on" role="tab" aria-selected="true">B1</span>
-    <span class="lv" role="tab" aria-selected="false" aria-disabled="true">B2 · bientôt</span>
-    <span class="lv" role="tab" aria-selected="false" aria-disabled="true">C1 · bientôt</span>
-  </div>
+  <!-- Audit UX/UI : le niveau une seule fois, les niveaux à venir en une ligne. -->
+  <p class="levels muted">Niveau B1 · B2 et C1 arrivent bientôt.</p>
   {#each STORIES as s (s.id)}
     {@const p = $progress?.[s.id]}
     {@const state = p?.doneAt ? 'lu' : p && (p.pos > 0 || p.touched.length) ? 'cours' : 'neuf'}
@@ -47,16 +44,14 @@
 
 <style>
   .list { display: flex; flex-direction: column; gap: 8px; }
-  .levels { display: flex; gap: 8px; margin: 6px 0 4px; }
-  .lv { font-size: 13px; font-weight: 600; color: var(--text-2); border: 1px solid var(--line); border-radius: 99px; padding: 6px 14px; }
-  .lv.on { background: var(--accent-btn); color: #fff; border-color: var(--accent-btn); font-weight: 700; }
+  .levels { margin: 4px 0 2px; font-size: 14px; }
   .item { display: flex; gap: 8px; align-items: stretch; }
   .item .story { flex: 1; min-width: 0; }
-  .again { width: 48px; flex: none; display: grid; place-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; }
+  .again { width: 48px; flex: none; display: grid; place-items: center; background: var(--surface); border: 0; border-radius: 18px; }
   .marks { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
   .rep { display: flex; align-items: center; gap: 3px; font-size: 12px; font-weight: 700; color: var(--ocre); }
-  .story { display: flex; gap: 12px; align-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; color: var(--text); text-decoration: none; }
-  .story.cours { border-color: var(--ocre); }
+  .story { display: flex; gap: 12px; align-items: center; background: var(--surface); border: 0; border-radius: 18px; padding: 10px 12px; color: var(--text); text-decoration: none; }
+  .story.cours { background: var(--sel-bg); }
   .av { width: 50px; height: 54px; flex: none; display: grid; place-items: center; background: var(--surface-2); border-radius: 10px; }
   .av img { image-rendering: pixelated; }
   .col { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px; }

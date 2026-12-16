@@ -253,11 +253,11 @@
   .listen-row img, .who img { image-rendering: pixelated; }
   .big-listen { width: 76px; height: 76px; border-radius: 999px; background: var(--accent-btn); border: 0; display: grid; place-items: center; box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 4px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); cursor: pointer; }
   .big-listen:active { transform: translateY(3px); box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 1px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); }
-  .slow { align-self: flex-end; width: 52px; height: 52px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); color: var(--text-2); font-size: 12px; font-weight: 700; cursor: pointer; }
+  .slow { align-self: flex-end; width: 52px; height: 52px; border-radius: 999px; background: var(--surface-2); border: 0; color: var(--text-2); font-size: 12px; font-weight: 700; cursor: pointer; }
   .said { margin: 0; font-size: 18px; font-weight: 700; color: var(--ocre); text-align: center; }
   .line { display: flex; gap: 8px; align-items: flex-start; }
   .who { flex: none; width: 52px; display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 10.5px; color: var(--text-2); }
-  .bubble { flex: 1; margin: 0; background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; font-size: 17px; line-height: 1.5; }
+  .bubble { flex: 1; margin: 0; background: var(--surface-2); border: 0; border-radius: 10px; padding: 10px 12px; font-size: 17px; line-height: 1.5; }
   .hole { display: inline-block; min-width: 72px; border-bottom: 2px solid var(--ocre); color: var(--ocre); font-weight: 700; text-align: center; }
   .tr { margin: 0 0 0 60px; }
   .prompt-fr { flex: 1; margin: 0; font-size: 17px; font-weight: 600; padding-top: 10px; }
@@ -268,17 +268,17 @@
   .choice.ko{ background: color-mix(in srgb, var(--accent) 22%, var(--surface)); color: var(--accent-soft); }
   .choice:disabled { cursor: default; }
   .pairs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-  .pair { min-height: 58px; padding: 6px 8px; background: var(--surface); color: var(--text); border: 2px solid var(--line); border-radius: 10px; font-size: 15px; font-weight: 600; cursor: pointer; }
-  .pair.sel { border-color: var(--ocre); background: var(--surface-2); }
-  .pair.ok { opacity: .45; border-color: color-mix(in srgb, var(--juste) 45%, var(--line)); }
-  .pair.ko { border-color: var(--accent); animation: shake .35s; }
+  .pair { min-height: 58px; padding: 6px 8px; background: var(--surface); color: var(--text); border: 0; border-radius: 10px; font-size: 15px; font-weight: 600; cursor: pointer; }
+  .pair.sel { background: var(--sel-bg); }
+  .pair.ok { opacity: .45; background: var(--juste-bg); }
+  .pair.ko { background: color-mix(in srgb, var(--accent) 16%, var(--surface-2)); animation: shake .35s; }
   /* Match réussi : la tuile saute, passe au vert vif, puis s'efface en grisé. */
   .pair.hit { opacity: 1; animation: hit .9s ease-out; }
   @keyframes hit {
     0% { transform: scale(1); background: var(--surface); }
-    25% { transform: scale(1.12) translateY(-4px); background: var(--juste); border-color: var(--juste); color: #12200f; box-shadow: 0 0 18px color-mix(in srgb, var(--juste) 60%, transparent); }
+    25% { transform: scale(1.12) translateY(-4px); background: var(--juste); color: #12200f; box-shadow: 0 0 18px color-mix(in srgb, var(--juste) 60%, transparent); }
     45% { transform: scale(.96); background: var(--juste); color: #12200f; }
-    65% { transform: scale(1.03); background: color-mix(in srgb, var(--juste) 70%, var(--surface)); border-color: var(--juste); color: #12200f; }
+    65% { transform: scale(1.03); background: color-mix(in srgb, var(--juste) 70%, var(--surface)); color: #12200f; }
     100% { transform: scale(1); opacity: .45; }
   }
   @keyframes shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
@@ -286,7 +286,7 @@
   :global(.reduce-motion) .pair.hit, :global(.reduce-motion) .pair.ko { animation: none; }
   .answer-line { min-height: 100px; border-bottom: 2px solid var(--line); display: flex; flex-wrap: wrap; gap: 8px; align-content: flex-start; padding-bottom: 8px; }
   .tiles { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
-  .tile{ min-height: 46px; padding: 0 14px; border-radius: 14px; background: var(--surface); color: var(--text); border: 0; font-size: 16px; font-weight: 600; cursor: pointer; box-shadow: 0 8px 18px -8px rgba(0,0,0,.6); }
+  .tile{ min-height: 46px; padding: 0 14px; border-radius: 18px; background: var(--surface); color: var(--text); border: 0; font-size: 16px; font-weight: 600; cursor: pointer; box-shadow: 0 8px 18px -8px rgba(0,0,0,.6); }
   .tile:disabled { opacity: .25; cursor: default; }
   .tile.placed{ background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--accent-soft); }
   .big-btn { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; }

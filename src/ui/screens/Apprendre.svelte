@@ -67,7 +67,7 @@
         <span class="label">Leçon conseillée</span>
         <div class="reco-title">
           <span class="t">{r.lesson.title}</span>
-          <span class="badge">{r.lesson.level}</span>
+          {#if r.lesson.level !== 'B1'}<span class="badge">{r.lesson.level}</span>{/if}
         </div>
         {#if r.lesson.teaser}<span lang="ro" class="teaser">{r.lesson.teaser}</span>{/if}
         <span class="why muted">{r.reason}</span>
@@ -87,7 +87,7 @@
     {/if}
 
     <div class="list-head">
-      <span class="label">Thèmes</span>
+      <span class="label sec">Thèmes</span>
       <a href="#/apprendre/grammaire/memo">Mémo des tableaux <span aria-hidden="true">›</span></a>
     </div>
     {#if view.themes.length}
@@ -96,7 +96,7 @@
           {#if i}<div class="sep"></div>{/if}
           <a class="row" href="#/apprendre/grammaire/theme/{t.id}">
             <span class="grow">
-              <span class="name"><span>{t.title}</span><span class="badge">{t.levels}</span></span>
+              <span class="name"><span>{t.title}</span>{#if t.levels !== 'B1'}<span class="badge">{t.levels}</span>{/if}</span>
               <span class="bar" aria-hidden="true"><span style:width="{(t.acquired / t.lessons.length) * 100}%"></span></span>
             </span>
             <span class="num muted">{t.acquired}/{t.lessons.length}</span>
@@ -116,17 +116,18 @@
   header { display: flex; flex-direction: column; gap: 2px; }
   header h1 { margin: 0; font-size: 28px; font-weight: 700; }
   .small { font-size: 13px; }
-  .seg { display: flex; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 4px; }
-  .seg button { flex: 1; min-height: 44px; border: 0; border-radius: 9px; background: transparent; color: var(--text-2); font-size: 15px; font-weight: 600; cursor: pointer; }
+  .seg { display: flex; background: var(--surface); border: 0; border-radius: 10px; padding: 4px; }
+  .seg button { flex: 1; min-height: 44px; border: 0; border-radius: 10px; background: transparent; color: var(--text-2); font-size: 15px; font-weight: 600; cursor: pointer; }
   .seg button.on { background: var(--accent-btn); color: #fff; font-weight: 700; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .label { font-size: 13px; font-weight: 700; color: var(--text-2); }
+  .label.sec { font-size: 17px; color: var(--text); }
   .reco { display: flex; flex-direction: column; gap: 8px; padding: 14px; }
   .reco-title { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
   .reco-title .t { font-family: var(--font-title); font-size: 20px; font-weight: 700; line-height: 1.25; }
   .teaser { font-size: 14px; font-weight: 600; color: var(--ocre); }
   .why { font-size: 13px; }
   .go { min-height: 52px; font-family: var(--font-title); font-size: 18px; font-weight: 700; }
-  .badge { font-size: 11px; font-weight: 700; color: var(--text-2); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; white-space: nowrap; }
+  .badge { font-size: 11px; font-weight: 700; color: var(--text-2); border: 0; border-radius: 10px; padding: 1px 6px; white-space: nowrap; }
   .list-head { display: flex; justify-content: space-between; align-items: baseline; margin-top: 4px; }
   .list-head a { font-size: 13px; font-weight: 600; text-decoration: none; min-height: 44px; display: flex; align-items: center; gap: 4px; }
   .list { padding: 0; }

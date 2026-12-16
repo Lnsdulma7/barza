@@ -174,10 +174,10 @@
   .bubble { flex: 1; background: var(--surface-2); border-radius: var(--radius-s); padding: 10px 12px; display: flex; flex-direction: column; gap: 4px; }
   .who { font-size: 12px; color: var(--ocre); font-weight: 600; }
   .line { font-size: 16px; font-weight: 700; }
-  .listen { align-self: flex-start; min-height: 34px; padding: 0 12px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); color: var(--text); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+  .listen { align-self: flex-start; min-height: 34px; padding: 0 12px; border-radius: 999px; background: var(--surface); border: 0; color: var(--text); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
   .rend { display: flex; justify-content: space-between; align-items: center; padding: 10px 14px; }
   .r-l { display: flex; flex-direction: column; gap: 2px; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .label { font-size: 13px; font-weight: 700; color: var(--text-2); }
   .sum { font-family: var(--font-title); font-size: 26px; }
   .picked { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 2px; max-width: 55%; }
   .coins { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }

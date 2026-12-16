@@ -84,15 +84,15 @@
 
 <style>
   .bar { display: flex; gap: 8px; align-items: center; }
-  .it { position: relative; width: 48px; height: 48px; flex: none; display: grid; place-items: center; background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--radius-s); cursor: pointer; padding: 0; }
+  .it { position: relative; width: 48px; height: 48px; flex: none; display: grid; place-items: center; background: var(--surface); border: 0; border-radius: var(--radius-s); cursor: pointer; padding: 0; }
   .it:disabled { opacity: .4; cursor: default; }
-  .it.on { background: #3a2f1e; border-color: var(--ocre); opacity: 1; }
+  .it.on { background: #3a2f1e; opacity: 1; }
   img { image-rendering: pixelated; flex: none; }
-  .n { position: absolute; bottom: -6px; right: -6px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 999px; font-size: 11px; font-weight: 700; padding: 0 5px; color: var(--text); }
+  .n { position: absolute; bottom: -6px; right: -6px; background: var(--surface-2); border: 0; border-radius: 999px; font-size: 11px; font-weight: 700; padding: 0 5px; color: var(--text); }
   .grow { flex: 1; }
-  .pim { height: 48px; padding: 0 12px; display: flex; align-items: center; gap: 6px; background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--radius-s); color: var(--text); font-weight: 700; font-size: 14px; cursor: pointer; }
+  .pim { height: 48px; padding: 0 12px; display: flex; align-items: center; gap: 6px; background: var(--surface); border: 0; border-radius: var(--radius-s); color: var(--text); font-weight: 700; font-size: 14px; cursor: pointer; }
   .pim:disabled { opacity: .4; cursor: default; }
-  .pim.on { opacity: 1; background: #3a1f1b; border-color: #ef6a5c; color: #ef6a5c; }
+  .pim.on { opacity: 1; background: #3a1f1b; color: #ef6a5c; }
   .hint { font-size: 12px; margin-left: 4px; }
   .muted { color: var(--text-2); }
 </style>

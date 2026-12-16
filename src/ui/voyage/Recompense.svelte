@@ -103,7 +103,7 @@
   @keyframes up { from { transform: translateY(16px); opacity: 0; } }
   .top { position: relative; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; }
   .top h1 { margin: 0; font-size: 34px; font-weight: 700; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .label { font-size: 13px; font-weight: 700; color: var(--text-2); }
   .ocre { color: var(--ocre); }
   .s14 { font-size: 14px; }
   .s13 { font-size: 13px; }

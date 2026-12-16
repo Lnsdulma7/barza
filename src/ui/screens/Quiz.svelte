@@ -401,7 +401,7 @@
     <div class="meta">
       <span class="meta-l">
         <span class="muted small12">{practice.current ? practice.current.title : 'Quiz'}{isRetry(q) ? ' · deuxième essai' : ''}{item ? ` · ${item.level}` : ''}</span>
-        {#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={14} />{/if}
+        {#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}
       </span>
       <Combo {since} />
     </div>
@@ -545,7 +545,7 @@
   .bosscard .px { image-rendering: pixelated; }
   .life { flex: 1; display: flex; flex-direction: column; gap: 4px; }
   .life-t { display: flex; justify-content: space-between; font-size: 13px; }
-  .lifebar { height: 12px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 3px; overflow: hidden; }
+  .lifebar { height: 12px; background: var(--surface-2); border: 0; border-radius: 3px; overflow: hidden; }
   .lifebar div { height: 100%; background: repeating-linear-gradient(90deg, #8fc489 0 8px, #7ab074 8px 10px); transition: width .3s; }
   .accent-t { color: var(--accent); }
   .ghost-l:empty { display: none; }
@@ -570,10 +570,10 @@
   .fete-ico { image-rendering: pixelated; }
   .icon { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; }
   .meta { display: flex; justify-content: space-between; align-items: center; min-height: 28px; }
-  .combo { font-size: 13px; font-weight: 700; color: var(--ocre); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; }
+  .combo { font-size: 13px; font-weight: 700; color: var(--ocre); border: 0; border-radius: 999px; padding: 3px 10px; }
 
   .deaf { width: 84px; height: 84px; border-radius: 50%; background: var(--ocre); border: none; display: grid; place-items: center; cursor: pointer; }
-  .note-obj { display: flex; gap: 10px; align-items: center; padding: 10px 12px; background: #2a2416; border-left: 3px solid var(--ocre); border-radius: 8px; font-size: 14px; line-height: 1.4; margin-bottom: 12px; }
+  .note-obj { display: flex; gap: 10px; align-items: center; padding: 10px 12px; background: #2a2416; border-radius: 10px; font-size: 14px; line-height: 1.4; margin-bottom: 12px; }
   .note-obj img { image-rendering: pixelated; flex: none; }
   .prompt { display: flex; flex-direction: column; gap: 12px; padding-top: 16px; }
   /* Proposition B (Léo, 2026-12-12) : sous la bulle de consigne de Barza, la question seule, grande et centrée. */
@@ -583,7 +583,7 @@
   .cloze { font-family: var(--font-title); font-size: 24px; font-weight: 700; line-height: 1.4; margin: 0; text-align: center; }
   .center-t { text-align: center; }
   .hole { display: inline-block; min-width: 3em; border-bottom: 2px solid var(--ocre); color: var(--ocre); padding: 0 4px; text-align: center; }
-  .listen { flex: none; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); display: grid; place-items: center; cursor: pointer; padding: 0; }
+  .listen { flex: none; border-radius: 999px; background: var(--surface-2); border: 0; display: grid; place-items: center; cursor: pointer; padding: 0; }
 
   .choices { display: flex; flex-direction: column; gap: 10px; }
   .choice.off { text-decoration: line-through; opacity: .45; }
@@ -593,7 +593,7 @@
 
   .line-answer { min-height: 64px; display: flex; flex-wrap: wrap; gap: 8px; align-content: flex-start; padding: 10px 0; border-bottom: 2px solid var(--line); }
   .tiles { display: flex; flex-wrap: wrap; gap: 8px; }
-  .tile{ min-height: 46px; padding: 0 14px; border-radius: 14px; background: var(--surface); color: var(--text); border: 0; font-size: 16px; font-weight: 600; cursor: pointer; box-shadow: 0 8px 18px -8px rgba(0,0,0,.6); }
+  .tile{ min-height: 46px; padding: 0 14px; border-radius: 18px; background: var(--surface); color: var(--text); border: 0; font-size: 16px; font-weight: 600; cursor: pointer; box-shadow: 0 8px 18px -8px rgba(0,0,0,.6); }
   .tile:disabled { opacity: .25; cursor: default; }
   .tile.placed{ background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--accent-soft); }
 
@@ -603,7 +603,7 @@
 
   .bottom { display: flex; flex-direction: column; gap: 10px; padding: 8px 0 calc(8px + env(safe-area-inset-bottom)); }
   .letters { display: flex; gap: 8px; }
-  .letter{ flex: 1; min-height: 48px; background: var(--surface-2); color: var(--text); border: 0; border-radius: 14px; font-size: 20px; font-weight: 600; cursor: pointer; box-shadow: 0 6px 14px -6px rgba(0,0,0,.6); }
+  .letter{ flex: 1; min-height: 48px; background: var(--surface-2); color: var(--text); border: 0; border-radius: 18px; font-size: 20px; font-weight: 600; cursor: pointer; box-shadow: 0 6px 14px -6px rgba(0,0,0,.6); }
 
   /* « Excellent » : réservé aux séries, en violet (2026-12-10). */
   .queued { margin: 0; color: var(--text-2); }

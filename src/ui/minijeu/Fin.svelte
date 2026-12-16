@@ -58,7 +58,7 @@
   .gain { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
   .gain b { font-family: var(--font-title); font-size: 22px; color: var(--accent); }
   .ret { display: flex; flex-direction: column; gap: 6px; padding: 10px 14px; font-size: 14px; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ocre); }
+  .label { font-size: 13px; font-weight: 700; color: var(--ocre); }
   .ret .label { color: var(--text-2); }
   .px { image-rendering: pixelated; }
   .link { min-height: 52px; background: none; border: 0; color: var(--text-2); font: inherit; font-size: 15px; cursor: pointer; }

@@ -5,7 +5,7 @@ import { itemStatus } from '../engine/cards-list'
 import { bossAchievement } from '../engine/boss'
 import { isMastered } from '../engine/skills'
 import { State } from '../engine/srs'
-import { achievementId, countCatchUps, isMartie, LEI_NIVEAU, longestRun, newBadges, SUCCES, type Badge, type SuccesStats } from '../engine/succes'
+import { achievementId, countCatchUps, isMartie, mesure, LEI_NIVEAU, longestRun, newBadges, SUCCES, type Badge, type SuccesStats } from '../engine/succes'
 import { dayKey, groupByDay, scoreDay, STREAK_MIN_XP } from '../engine/xp'
 import { loadConjSettings } from './conj-data'
 import { db, type BarzaDB } from './db'
@@ -114,7 +114,7 @@ export async function exploitAccessories(now = new Date(), base: BarzaDB = db): 
     const seuil = s.seuils[s.accessoire.niveau]
     out.push({
       value: s.accessoire.value, nom: a.nom, desc: a.desc,
-      condition: `${s.nom}, ${lvl} : ${seuil} ${s.mesure}`,
+      condition: `${s.nom}, ${lvl} : ${seuil} ${mesure(s, seuil)}`,
       origine: `succès « ${s.nom} », ${lvl}`,
       earned: ids.has(achievementId(s.id, s.accessoire.niveau)),
       progress: [Math.min(view[s.stat], seuil), seuil],

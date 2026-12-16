@@ -117,7 +117,7 @@
 
 <style>
   .blocs { display: flex; flex-direction: column; gap: 12px; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); margin-top: 4px; }
+  .label { font-size: 13px; font-weight: 700; color: var(--text-2); margin-top: 4px; }
   .grow { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
   .md { font-size: 15px; line-height: 1.55; }
   .md.small { font-size: 14px; line-height: 1.45; }
@@ -126,38 +126,38 @@
   .md :global(strong) { color: var(--ocre); }
   .md :global(ul) { margin: 0 0 .6em; padding-left: 1.2em; }
   .md :global(ul:last-child) { margin-bottom: 0; }
-  .md :global(table) { width: 100%; border-collapse: collapse; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; margin: 0 0 .6em; font-size: 14px; }
+  .md :global(table) { width: 100%; border-collapse: collapse; background: var(--bg); border: 0; border-radius: 10px; overflow: hidden; margin: 0 0 .6em; font-size: 14px; }
   .md :global(table:last-child) { margin-bottom: 0; }
   .md :global(th), .md :global(td) { text-align: left; padding: 7px 8px; border-top: 1px solid var(--line); vertical-align: top; }
   .md :global(thead th) { border-top: 0; font-size: 12px; color: var(--text-2); font-weight: 600; }
   .md :global(tbody th) { font-size: 13px; color: var(--text-2); font-weight: 500; }
   .md :global(.term) { background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; text-decoration: underline dotted var(--ocre); text-decoration-thickness: 2px; text-underline-offset: 3px; }
 
-  .idea { display: flex; flex-direction: column; gap: 6px; padding: 12px 14px; border-left: 4px solid var(--ocre); background: var(--surface); border-radius: 10px; }
+  .idea { display: flex; flex-direction: column; gap: 6px; padding: 12px 14px; background: color-mix(in srgb, var(--ocre) 10%, var(--surface)); border-radius: 10px; }
   .idea .label { margin-top: 0; }
   .idea .md { font-size: 16px; }
-  .scene { display: flex; flex-direction: column; gap: 8px; padding: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+  .scene { display: flex; flex-direction: column; gap: 8px; padding: 12px; background: var(--surface); border: 0; border-radius: 10px; }
   .line { display: flex; flex-direction: column; gap: 2px; }
   .who { font-size: 12px; font-weight: 600; color: var(--ocre); }
   .row { display: flex; align-items: center; gap: 12px; }
   .ro { font-size: 16px; font-weight: 600; line-height: 1.5; }
   .fr { font-size: 13px; }
   .w { background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; border-bottom: 1px dotted var(--text-2); }
-  .listen { flex: none; width: 40px; height: 40px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); display: grid; place-items: center; cursor: pointer; padding: 0; }
-  .why { border-top: 1px dashed var(--line); padding-top: 8px; }
-  .step { display: flex; flex-direction: column; gap: 8px; padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+  .listen { flex: none; width: 40px; height: 40px; border-radius: 999px; background: var(--surface-2); border: 0; display: grid; place-items: center; cursor: pointer; padding: 0; }
+  .why { border-top: 1px solid var(--line); padding-top: 8px; }
+  .step { display: flex; flex-direction: column; gap: 8px; padding: 12px 14px; background: var(--surface); border: 0; border-radius: 10px; }
   .step h2 { margin: 0; display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 700; font-family: var(--font-title); }
   .num { flex: none; width: 26px; height: 26px; border-radius: 999px; background: var(--ocre); color: #1c140c; display: grid; place-items: center; font-family: var(--font-body, inherit); font-size: 14px; }
   .check { display: flex; flex-direction: column; gap: 8px; padding: 10px 12px; background: var(--surface-2); border-radius: 10px; }
   .check .md :global(p) { display: inline; }
   .q { color: var(--text) !important; }
-  .answer { color: var(--text); border-left: 3px solid var(--ocre); padding-left: 10px; }
+  .answer { color: var(--text); padding: 8px 10px; background: color-mix(in srgb, var(--ocre) 12%, var(--surface)); border-radius: 10px; }
   .reveal { align-self: flex-start; min-height: 40px; padding: 0 14px; }
-  .recap { padding: 12px 14px; border: 1px dashed var(--ocre); border-radius: 12px; }
+  .recap { padding: 12px 14px; border: 0; border-radius: 10px; }
 
   .scrim { position: fixed; inset: 0; background: rgba(0,0,0,.55); z-index: 20; }
   .sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 21; max-width: 560px; max-height: 85vh; overflow-y: auto; margin: 0 auto; background: var(--surface); border-top: 1px solid var(--line); border-radius: 18px 18px 0 0; padding: 10px 20px calc(24px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 12px; }
-  .sheet .ex { padding: 10px 12px; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; }
+  .sheet .ex { padding: 10px 12px; background: var(--bg); border: 0; border-radius: 10px; }
   .handle { width: 44px; height: 5px; border-radius: 999px; background: var(--line); align-self: center; }
   .wt { font-family: var(--font-title); font-size: 24px; font-weight: 700; }
   .court { margin: 0; font-weight: 600; line-height: 1.45; }

@@ -203,27 +203,27 @@
   .small12 { font-size: 12px; }
   .small13 { font-size: 13px; }
   .word { display: flex; align-items: center; gap: 14px; margin-top: 4px; }
-  .listen { flex: none; width: 52px; height: 52px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); display: grid; place-items: center; cursor: pointer; }
+  .listen { flex: none; width: 52px; height: 52px; border-radius: 999px; background: var(--surface-2); border: 0; display: grid; place-items: center; cursor: pointer; }
   .wt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
   .ro { font-family: var(--font-title); font-size: 26px; font-weight: 700; line-height: 1.15; }
   .fr { font-size: 16px; color: var(--ocre); font-weight: 600; }
   .meta { font-size: 12px; color: var(--text-2); }
-  .mdbox { border-color: var(--ocre); padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; }
+  .mdbox { background: var(--sel-bg); padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; }
   .mdhead { display: flex; gap: 8px; align-items: center; font-size: 13px; }
-  .md { font-size: 11px; font-weight: 700; color: var(--ocre); border: 1px solid var(--ocre); border-radius: 4px; padding: 0 4px; line-height: 16px; }
+  .md { font-size: 11px; font-weight: 700; color: var(--ocre); border: 0; border-radius: 4px; padding: 0 4px; line-height: 16px; }
   .note { font-size: 13px; line-height: 1.45; }
   .altbox { padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; }
   .ex { display: flex; flex-direction: column; gap: 4px; }
   .ex-ro { font-size: 15px; font-weight: 600; line-height: 1.4; }
   .hist { padding: 12px 14px; display: flex; flex-direction: column; gap: 2px; }
   .hist-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 4px; }
-  .kicker { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .kicker { font-size: 13px; font-weight: 700; color: var(--text-2); }
   .hrow { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; padding: 3px 0; }
-  .dir { font-size: 10px; font-weight: 700; color: var(--text-2); border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; margin-right: 6px; }
+  .dir { font-size: 10px; font-weight: 700; color: var(--text-2); border: 0; border-radius: 4px; padding: 0 4px; margin-right: 6px; }
   .more { background: none; border: 0; color: var(--text); font-size: 13px; font-weight: 600; padding: 8px 0 0; text-align: left; cursor: pointer; min-height: 36px; }
   .actions { display: flex; gap: 8px; }
-  .actions .btn { flex: 1; min-height: 44px; font-size: 14px; border-radius: 8px; }
-  .pill { flex: none; font-size: 11px; font-weight: 700; border: 1px solid var(--line); border-radius: 999px; padding: 2px 8px; white-space: nowrap; }
+  .actions .btn { flex: 1; min-height: 44px; font-size: 14px; border-radius: 10px; }
+  .pill { flex: none; font-size: 11px; font-weight: 700; border: 0; border-radius: 999px; padding: 2px 8px; white-space: nowrap; }
   .st-a-revoir, .st-point-faible { color: var(--accent); }
   /* Couleurs distinctes (2026-12-10) : en cours bleu lin, nouvelle turquoise, fond teinté. */
   .st-en-cours { color: var(--en-cours); border-color: color-mix(in srgb, var(--en-cours) 45%, transparent); background: color-mix(in srgb, var(--en-cours) 12%, transparent); }

@@ -212,7 +212,7 @@
 <style>
   .gate { position: fixed; inset: 0; z-index: 40; background: rgb(0 0 0 / .6); display: flex; flex-direction: column; justify-content: flex-end; }
   .gate > section { flex: 1; background: var(--bg); display: flex; flex-direction: column; gap: 12px; padding: calc(20px + env(safe-area-inset-top)) max(20px, calc(50% - 260px)) calc(20px + env(safe-area-inset-bottom)); overflow-y: auto; }
-  .sheet { background: var(--surface); border-radius: 20px 20px 0 0; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 12px; padding: 10px max(20px, calc(50% - 260px)) calc(20px + env(safe-area-inset-bottom)); animation: up .25s ease-out; }
+  .sheet { background: var(--surface); border-radius: 18px 20px 0 0; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 12px; padding: 10px max(20px, calc(50% - 260px)) calc(20px + env(safe-area-inset-bottom)); animation: up .25s ease-out; }
   :global(html.reduce-motion) .sheet { animation: none; }
   @keyframes up { from { transform: translateY(40px); opacity: 0; } }
   .handle { align-self: center; width: 40px; height: 4px; border-radius: 4px; background: var(--line); }
@@ -226,7 +226,7 @@
   .plume img { image-rendering: pixelated; }
   .center-t { text-align: center; }
   .later { min-height: 44px; background: none; border: 0; color: var(--text-2); font-size: 14px; cursor: pointer; }
-  .label { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .label { font-size: 13px; font-weight: 700; color: var(--text-2); }
   .ocre { color: var(--ocre); }
   .bad { color: var(--accent); }
   .bold { font-weight: 700; }

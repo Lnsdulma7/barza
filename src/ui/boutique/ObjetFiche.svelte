@@ -136,16 +136,16 @@
 {/if}
 
 <style>
-  .cadre-p { padding: 6px 14px 0; border-radius: 22px; border: 3px solid transparent; }
-  .bul { display: flex; flex-direction: column; gap: 3px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 14px; padding: 12px 16px; font-size: 15px; }
+  .cadre-p { padding: 6px 14px 0; border-radius: 18px; border: 3px solid transparent; }
+  .bul { display: flex; flex-direction: column; gap: 3px; background: var(--surface-2); border: 0; border-radius: 18px; padding: 12px 16px; font-size: 15px; }
   .px { image-rendering: pixelated; }
   .fiche { display: flex; flex-direction: column; gap: 14px; }
   .top { position: relative; }
-  .bal { position: absolute; right: 0; top: 6px; display: inline-flex; align-items: center; gap: 6px; background: var(--surface); border: 1px solid var(--ocre); border-radius: 999px; padding: 6px 12px; font-weight: 700; color: var(--ocre); font-size: 15px; }
+  .bal { position: absolute; right: 0; top: 6px; display: inline-flex; align-items: center; gap: 6px; background: var(--surface); border: 0; border-radius: 999px; padding: 6px 12px; font-weight: 700; color: var(--ocre); font-size: 15px; }
   .stage { background: var(--surface-2); border-radius: var(--radius); padding: 18px; display: flex; flex-direction: column; align-items: center; gap: 10px; min-height: 200px; justify-content: center; }
-  .mini { width: 220px; border-radius: 16px; background: var(--bg); color: var(--text); border: 1px solid var(--line); display: flex; flex-direction: column; gap: 10px; padding: 14px; }
+  .mini { width: 220px; border-radius: 18px; background: var(--bg); color: var(--text); border: 0; display: flex; flex-direction: column; gap: 10px; padding: 14px; }
   .mt { font-family: var(--font-title); font-size: 16px; }
-  .mcard { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px; display: flex; flex-direction: column; gap: 4px; font-size: 12px; }
+  .mcard { background: var(--surface); border: 0; border-radius: 10px; padding: 10px; display: flex; flex-direction: column; gap: 4px; font-size: 12px; }
   .mbar { height: 6px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
   .mbar span { display: block; width: 65%; height: 100%; background: var(--accent); }
   .mbtn { background: var(--accent-btn); color: #fff; border-radius: 10px; padding: 10px; font-family: var(--font-title); font-weight: 700; font-size: 14px; }

@@ -65,9 +65,9 @@
   .top { display: flex; justify-content: space-between; align-items: center; }
   .n { font-size: 13px; color: var(--text-2); font-weight: 600; }
   .x { width: 44px; height: 44px; background: none; border: 0; color: var(--text-2); font-size: 20px; cursor: pointer; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ocre); }
+  .label { font-size: 13px; font-weight: 700; color: var(--ocre); }
   .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-  .card3 { aspect-ratio: 1 / 1.05; border-radius: 12px; border: 2px solid var(--ocre); padding: 4px; display: grid; place-items: center; text-align: center; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer;
+  .card3 { aspect-ratio: 1 / 1.05; border-radius: 10px; border: 2px solid var(--ocre); padding: 4px; display: grid; place-items: center; text-align: center; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer;
     background: repeating-linear-gradient(45deg, #C4402F 0 6px, #A6352A 6px 12px); color: #1c140c; word-break: break-word; }
   .card3.up { background: #F6EEE4; border-color: #B48CE6; }
   .card3.done { background: color-mix(in srgb, var(--juste) 35%, var(--surface)); border-color: transparent; color: #fff; animation: pop .35s cubic-bezier(.3, 1.6, .5, 1); }

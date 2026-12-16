@@ -69,7 +69,7 @@
   .intro { display: flex; gap: 14px; align-items: center; }
   .ico { width: 84px; height: 84px; flex: none; display: grid; place-items: center; }
   .ico img { image-rendering: pixelated; }
-  .festive { background: var(--surface); border: 2px solid var(--ocre); border-radius: 12px; box-shadow: inset 0 0 0 3px var(--surface), inset 0 0 0 4px rgba(239, 106, 92, .55); }
+  .festive { background: var(--surface); border: 0; border-radius: 10px; box-shadow: inset 0 0 0 3px var(--surface), inset 0 0 0 4px rgba(239, 106, 92, .55); }
   .i-t { display: flex; flex-direction: column; gap: 4px; font-size: 15px; }
   .i-t b { font-weight: 600; }
   .s13 { font-size: 13px; }
@@ -77,14 +77,14 @@
   .body { font-size: 14px; line-height: 1.5; }
   .body :global(p) { margin: 0 0 8px; }
   .mdnote { display: flex; gap: 10px; align-items: flex-start; padding: 10px 14px; line-height: 1.45; }
-  .md-tag { font-size: 11px; font-weight: 700; color: #1C140C; background: var(--ocre); border-radius: 5px; padding: 1px 5px; flex: none; }
+  .md-tag { font-size: 11px; font-weight: 700; color: #1C140C; background: var(--ocre); border-radius: 10px; padding: 1px 5px; flex: none; }
   .say { padding: 2px 14px 4px; display: flex; flex-direction: column; }
-  .label { display: block; padding-top: 8px; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .label { display: block; padding-top: 8px; font-size: 13px; font-weight: 700; color: var(--text-2); }
   .row { display: flex; align-items: center; gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--line); }
   .row:last-child { border-bottom: 0; }
   .r-t { flex: 1; display: flex; flex-direction: column; gap: 2px; }
   .r-t b { font-size: 16px; }
-  .play { width: 40px; height: 40px; flex: none; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); color: var(--text); display: grid; place-items: center; cursor: pointer; }
+  .play { width: 40px; height: 40px; flex: none; border-radius: 999px; background: var(--surface-2); border: 0; color: var(--text); display: grid; place-items: center; cursor: pointer; }
   .spacer { flex: 1; }
   .big { min-height: 60px; font-family: var(--font-title); font-size: 19px; }
   .center { text-align: center; }

@@ -19,6 +19,6 @@
 <style>
   .ic { display: inline-flex; flex: none; }
   .ic :global(svg) { display: block; }
-  .sw { display: inline-flex; flex: none; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); }
+  .sw { display: inline-flex; flex: none; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); }
   .sw span { flex: 1; }
 </style>

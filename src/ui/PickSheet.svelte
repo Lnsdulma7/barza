@@ -65,8 +65,8 @@
   h2 { margin: 0; font-family: var(--font-title); font-size: 22px; font-weight: 700; }
   .close { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; margin-right: -10px; }
   .list { overflow-y: auto; display: flex; flex-direction: column; gap: 6px; padding: 4px 0; }
-  .opt { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 0 14px; text-align: left; background: var(--surface-2); color: var(--text); border: 1px solid var(--line); border-radius: var(--radius-s); font: inherit; font-size: 16px; font-weight: 500; cursor: pointer; }
-  .opt.on { border-color: var(--ocre); background: color-mix(in srgb, var(--ocre) 14%, var(--surface-2)); font-weight: 700; }
+  .opt { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 0 14px; text-align: left; background: var(--surface-2); color: var(--text); border: 0; border-radius: var(--radius-s); font: inherit; font-size: 16px; font-weight: 500; cursor: pointer; }
+  .opt.on { background: color-mix(in srgb, var(--ocre) 14%, var(--surface-2)); font-weight: 700; }
   .opt:focus-visible { outline: 3px solid var(--ocre); outline-offset: 2px; }
   .label { flex: 1; min-width: 0; }
   .count { font-size: 13px; font-weight: 600; color: var(--text-2); }

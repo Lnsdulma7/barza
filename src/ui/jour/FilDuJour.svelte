@@ -72,7 +72,7 @@
 <style>
   .fil { position: relative; display: flex; flex-direction: column; gap: 10px; }
   .fil-ligne { position: absolute; left: 12px; top: 34px; bottom: 16px; width: 3px; background-image: linear-gradient(180deg, var(--ocre) 55%, transparent 0); background-size: 3px 9px; opacity: .55; }
-  .label { padding-left: 40px; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .label { padding-left: 40px; font-size: 17px; font-weight: 700; color: var(--text); }
   ol { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
   li { position: relative; display: flex; align-items: center; gap: 14px; min-height: 36px; }
   .dot { width: 26px; height: 26px; flex: none; box-sizing: border-box; border-radius: 999px; display: grid; place-items: center; font-size: 12px; font-weight: 700;
@@ -84,7 +84,7 @@
   .r-t { color: var(--text); font-weight: 600; }
   .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .r-t.done-t { color: var(--text-2); font-weight: 500; text-decoration: line-through; text-decoration-color: var(--ocre); }
-  .cta { flex: 1; min-width: 0; display: flex; align-items: center; gap: 12px; text-align: left; background: var(--accent-btn); color: #fff; border: 0; border-radius: 16px;
+  .cta { flex: 1; min-width: 0; display: flex; align-items: center; gap: 12px; text-align: left; background: var(--accent-btn); color: #fff; border: 0; border-radius: 18px;
     padding: 16px 18px 16px 20px; box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 4px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); cursor: pointer; font: inherit; }
   .cta:active { transform: translateY(3px); box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 1px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); }
   .cta.soft:active, .cta.bonus:active { box-shadow: none; }
@@ -99,7 +99,7 @@
   .bonus-li { animation: eclot .6s cubic-bezier(.3, 1.5, .5, 1); }
   .cta.bonus { position: relative; overflow: hidden; background: linear-gradient(135deg, #5B3F80, #3A2752); border: 0; box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 4px 0 #2a1c3d, 0 0 24px rgba(180,140,230,.35); }
   .cta.bonus.fait { background: #271D33; box-shadow: none; }
-  .c-k { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #E3CCF7; }
+  .c-k { font-size: 13px; font-weight: 700; color: #E3CCF7; }
   .b-ally { image-rendering: pixelated; position: relative; }
   .shine { position: absolute; top: -20px; bottom: -20px; left: -40px; width: 34px; background: linear-gradient(90deg, transparent, rgba(255,255,255,.4), transparent); transform: skewX(-22deg); animation: sweep 4s 1s 3; pointer-events: none; }
   .fait .shine { display: none; }

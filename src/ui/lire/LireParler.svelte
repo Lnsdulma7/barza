@@ -50,18 +50,18 @@
   .head h1 { margin: 0; font-size: 26px; }
   .s13 { font-size: 13px; } .s12 { font-size: 12.5px; }
   .col { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
-  .resume { display: flex; gap: 12px; align-items: center; background: var(--surface-2); border-radius: 16px; padding: 14px; color: var(--text); text-decoration: none; }
+  .resume { display: flex; gap: 12px; align-items: center; background: var(--surface-2); border-radius: 18px; padding: 14px; color: var(--text); text-decoration: none; }
   .resume img { image-rendering: pixelated; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .label { font-size: 13px; font-weight: 700; color: var(--text-2); }
   .t { font-family: var(--font-title); font-size: 18px; font-weight: 700; }
   .bar { height: 6px; background: var(--surface); border-radius: 99px; overflow: hidden; }
   .bar span { display: block; height: 100%; background: var(--ocre); border-radius: 99px; }
   .tiles { display: flex; flex-direction: column; gap: 10px; }
-  .tile { display: flex; align-items: center; gap: 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px; color: var(--text); text-decoration: none; min-height: 76px; }
-  .tile.live { border-color: var(--ocre); }
+  .tile { display: flex; align-items: center; gap: 14px; background: var(--surface); border: 0; border-radius: 18px; padding: 14px; color: var(--text); text-decoration: none; min-height: 76px; }
+  .tile.live { background: var(--sel-bg); }
   .tile.off { opacity: .6; }
-  .ico { width: 48px; height: 48px; flex: none; display: grid; place-items: center; background: var(--surface-2); border-radius: 12px; }
+  .ico { width: 48px; height: 48px; flex: none; display: grid; place-items: center; background: var(--surface-2); border-radius: 10px; }
   .ico img { image-rendering: pixelated; }
   .tt { font-size: 16px; font-weight: 700; }
-  .soon { font-size: 11px; font-weight: 700; color: var(--text-2); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; margin-left: 4px; }
+  .soon { font-size: 11px; font-weight: 700; color: var(--text-2); border: 0; border-radius: 10px; padding: 1px 6px; margin-left: 4px; }
 </style>

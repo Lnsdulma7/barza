@@ -84,7 +84,7 @@
   .scroll { overflow-y: auto; display: flex; flex-direction: column; gap: 8px; padding-bottom: 6px; }
   .note { margin: 0 0 6px; font-size: 13px; color: var(--text-2); line-height: 1.4; }
   .grid { display: flex; flex-direction: column; gap: 4px; }
-  .row { display: flex; align-items: baseline; gap: 12px; width: 100%; min-height: 44px; padding: 8px 12px; text-align: left; background: var(--surface-2); color: var(--text); border: 1px solid var(--line); border-radius: var(--radius-s); font: inherit; font-size: 15px; cursor: pointer; flex-wrap: wrap; }
+  .row { display: flex; align-items: baseline; gap: 12px; width: 100%; min-height: 44px; padding: 8px 12px; text-align: left; background: var(--surface-2); color: var(--text); border: 0; border-radius: var(--radius-s); font: inherit; font-size: 15px; cursor: pointer; flex-wrap: wrap; }
   .row.pair { justify-content: space-between; }
   .n { font-family: var(--font-title); color: var(--ocre); min-width: 30px; }
   .ro { font-weight: 600; flex: 1; }

@@ -92,8 +92,8 @@
   .top { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; padding-top: 16px; }
   .duo { display: flex; align-items: flex-end; gap: 8px; }
   h1 { margin: 0; font-size: 28px; font-weight: 700; }
-  .kicker { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ocre); }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .kicker { font-size: 13px; font-weight: 700; color: var(--ocre); }
+  .label { font-size: 13px; font-weight: 700; color: var(--text-2); }
   .loot, .ret { display: flex; flex-direction: column; gap: 10px; padding: 12px 14px; font-size: 14px; }
   .ret { gap: 6px; }
   .li { display: flex; gap: 10px; align-items: center; }

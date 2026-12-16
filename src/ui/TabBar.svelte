@@ -54,7 +54,7 @@
   .ico { position: relative; display: grid; place-items: center; width: 48px; height: 34px; border-radius: 999px; }
   .glow { color: var(--ocre); }
   .glow .ico { background: color-mix(in srgb, var(--ocre) 14%, transparent); animation: halo 1.6s ease-in-out 3; }
-  .pt { position: absolute; top: -2px; right: 6px; width: 8px; height: 8px; border-radius: 999px; background: var(--ocre); border: 2px solid var(--surface); }
+  .pt { position: absolute; top: -2px; right: 6px; width: 8px; height: 8px; border-radius: 999px; background: var(--ocre); border: 0; }
   @keyframes halo { 0%, 100% { box-shadow: 0 0 0 0 transparent; } 50% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--ocre) 25%, transparent); } }
   :global(.reduce-motion) .glow .ico { animation: none; }
   @media (prefers-reduced-motion: reduce) { .glow .ico { animation: none; } }

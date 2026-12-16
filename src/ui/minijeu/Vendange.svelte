@@ -158,7 +158,7 @@
     position: absolute; left: 0; top: 0; display: flex; flex-direction: column; align-items: center; gap: 2px;
     background: none; border: 0; padding: 4px; color: var(--text); cursor: pointer; will-change: transform;
   }
-  .word { background: var(--surface); border: 1.5px solid var(--line); border-radius: 999px; padding: 3px 10px; font-size: 15px; font-weight: 700; white-space: nowrap; }
+  .word { background: var(--surface); border: 0; border-radius: 999px; padding: 3px 10px; font-size: 15px; font-weight: 700; white-space: nowrap; }
   .grape.ok .word { border-color: var(--ocre); }
   .grape.ko .word { border-color: var(--accent); }
   .tag { position: absolute; top: -14px; left: 50%; transform: translateX(-50%); font-weight: 700; font-size: 13px; color: var(--ocre); }

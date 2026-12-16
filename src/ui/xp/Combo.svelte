@@ -50,8 +50,8 @@
 <ComboFete {fire} />
 
 <style>
-  .chip { font-size: 13px; font-weight: 700; color: var(--ocre); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; white-space: nowrap; }
-  .chip.hot { color: #1c140c; background: var(--ocre); border-color: var(--ocre); }
+  .chip { font-size: 13px; font-weight: 700; color: var(--ocre); border: 0; border-radius: 999px; padding: 3px 10px; white-space: nowrap; }
+  .chip.hot { color: #1c140c; background: var(--ocre); }
   /* Chaque bonne réponse de la série : la pastille rebondit et un reflet la traverse ; au palier, elle flambe. */
   .chip { position: relative; overflow: hidden; display: inline-block; animation: bump .42s cubic-bezier(.2, 1.7, .4, 1); }
   .chip::after { content: ''; position: absolute; inset: 0; background: linear-gradient(105deg, transparent 30%, rgba(255,255,255,.55) 50%, transparent 70%); transform: translateX(-120%); animation: shine .7s .1s ease-out; }

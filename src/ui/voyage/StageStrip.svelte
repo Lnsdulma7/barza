@@ -30,13 +30,13 @@
 {/if}
 
 <style>
-  .strip { display: flex; align-items: center; gap: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 14px; color: var(--text); text-decoration: none; min-height: 48px; }
+  .strip { display: flex; align-items: center; gap: 12px; background: var(--surface); border: 0; border-radius: var(--radius); padding: 10px 14px; color: var(--text); text-decoration: none; min-height: 48px; }
   .txt { flex: 1; display: flex; flex-direction: column; gap: 5px; min-width: 0; }
   .s13 { font-size: 13px; }
   .bar { height: 6px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
-  .tile { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; padding: 12px 14px; min-height: 112px; box-sizing: border-box; border: 1.5px dashed var(--line); border-radius: 20px; color: var(--text); text-decoration: none; }
+  .tile { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; padding: 12px 14px; min-height: 112px; box-sizing: border-box; border: 0; border-radius: 18px; color: var(--text); text-decoration: none; }
   .t-top { display: flex; align-items: center; gap: 6px; }
-  .t-lab { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .t-lab { font-size: 13px; font-weight: 700; color: var(--text-2); }
   .t-name { font-family: var(--font-title); font-size: 19px; font-weight: 700; line-height: 1.15; overflow-wrap: anywhere; }
   .t-s { font-size: 12px; color: var(--text-2); }
   .tile .bar { height: 5px; margin-top: auto; }

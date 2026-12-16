@@ -36,12 +36,12 @@
   .sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 31; max-width: 560px; margin: 0 auto; background: var(--surface); border-top: 1px solid var(--line); border-radius: 18px 18px 0 0; padding: 10px 20px calc(24px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 12px; }
   .handle { width: 44px; height: 5px; border-radius: 999px; background: var(--line); align-self: center; }
   h1 { margin: 0; font-size: 24px; font-weight: 700; }
-  .note { background: var(--bg); border: 1px solid var(--line); border-left: 3px solid var(--ocre); border-radius: var(--radius-s); padding: 10px 14px; font-size: 14px; line-height: 1.45; }
+  .note { background: var(--bg); border: 0; border-radius: var(--radius-s); padding: 10px 14px; font-size: 14px; line-height: 1.45; }
   .opts { display: flex; flex-direction: column; gap: 10px; }
-  .opt { display: flex; align-items: center; gap: 12px; min-height: 60px; padding: 0 16px; background: var(--bg); border: 2px solid var(--line); border-radius: var(--radius); color: var(--text); cursor: pointer; text-align: left; }
-  .opt.on { background: var(--surface-2); border-color: var(--ocre); }
+  .opt { display: flex; align-items: center; gap: 12px; min-height: 60px; padding: 0 16px; background: var(--bg); border: 0; border-radius: var(--radius); color: var(--text); cursor: pointer; text-align: left; }
+  .opt.on { background: var(--sel-bg); }
   .xp { font-family: var(--font-title); font-size: 22px; font-weight: 700; min-width: 86px; }
   .eq { flex: 1; font-size: 14px; }
-  .reco { font-size: 11px; font-weight: 700; color: #1c140c; background: var(--ocre); border-radius: 6px; padding: 1px 6px; }
+  .reco { font-size: 11px; font-weight: 700; color: #1c140c; background: var(--ocre); border-radius: 10px; padding: 1px 6px; }
   .s13 { font-size: 13px; line-height: 1.45; margin: 0; }
 </style>

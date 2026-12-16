@@ -61,7 +61,7 @@
   .bio { margin: 0; font-size: 15px; line-height: 1.5; }
   .facts { display: flex; flex-direction: column; gap: 10px; padding: 12px 14px; font-size: 14px; }
   .facts div { display: flex; flex-direction: column; gap: 2px; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .label { font-size: 13px; font-weight: 700; color: var(--text-2); }
   .lines { display: flex; flex-direction: column; padding: 10px 14px 4px; }
   .line { display: flex; gap: 10px; align-items: flex-start; text-align: left; background: none; border: 0; border-top: 1px solid var(--line); padding: 10px 0; color: var(--text); font: inherit; cursor: pointer; min-height: 48px; }
   .label + .line { border-top: 0; }

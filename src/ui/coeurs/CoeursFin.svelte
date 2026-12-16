@@ -46,9 +46,9 @@
   .coeurs { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 14px; }
   .col { display: flex; flex-direction: column; gap: 6px; }
   .right { align-items: flex-end; font-size: 13px; text-align: right; }
-  .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .label { font-size: 13px; font-weight: 700; color: var(--text-2); }
   .rendu { color: var(--juste); font-weight: 700; }
-  .back { border-color: color-mix(in srgb, var(--juste) 55%, var(--line)); animation: pulse .7s cubic-bezier(.2, 1.6, .4, 1); }
+  .back { background: color-mix(in srgb, color-mix(in srgb, var(--juste) 55%, var(--line)) 16%, var(--surface-2)); animation: pulse .7s cubic-bezier(.2, 1.6, .4, 1); }
   @keyframes pulse { 0% { transform: scale(.96); } 60% { transform: scale(1.03); } 100% { transform: scale(1); } }
   @media (prefers-reduced-motion: reduce) { .back { animation: none; } }
 </style>

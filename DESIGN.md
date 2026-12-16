@@ -37,9 +37,9 @@ typography:
     lineHeight: 1.2
 rounded:
   s: "10px"
-  md: "12px"
   lg: "18px"
   xl: "28px"
+  pill: "999px"
 spacing:
   card: "16px"
   tabbar: "64px"
@@ -110,6 +110,13 @@ Palette « Broderie » : bruns chauds, rouge corail et ocre. Le thème de base e
 - **Texte** (400, 17px, 1.5) : contenu courant.
 - **Question d'exercice** (700, 30px, centrée ; 22px si longue) : seule et très grande sous la bulle de consigne.
 - **Titre de verdict** (800, 24px) : dans le bandeau de retour.
+- **Titre de section** (700, 17px, couleur du texte) : « Aujourd'hui », « Thèmes », « Mon carnet »… en casse normale.
+- **Petite étiquette** (700, 13px, lin éteint) : en casse normale, seulement si elle apporte une information.
+
+**Exception lecture longue.** Le texte des histoires (lecteur) est en **Literata** 400 : une police à empattements, plus reposante pour lire longtemps. C'est la seule exception à la police unique.
+
+### Named Rules
+**The No Caps Rule.** Pas d'étiquettes en capitales espacées. Seule exception : le nom de l'étape en cours d'un exercice (barre d'étapes de la session du jour).
 
 ## Layout
 Mobile d'abord, une colonne, usage à une main. Barre d'onglets en bas de 64 px (4 onglets). Cartes avec 16 px de marge intérieure. Le bandeau de retour tient compte de la zone sûre du bas d'écran.
@@ -118,10 +125,12 @@ Mobile d'abord, une colonne, usage à une main. Barre d'onglets en bas de 64 px 
 Relief doux et chaud, sans contours. Les cartes portent une ombre large et sombre (`0 1px 1px rgba(0,0,0,.2), 0 14px 28px -14px rgba(0,0,0,.7)`). Les boutons ont un relief net : une lèvre de 4 px de leur propre teinte, plus sombre, sans halo ni reflet. Le bandeau flotte avec une ombre plus profonde.
 
 ### Named Rules
-**The No Outline Rule.** Pas de contour coloré autour des cartes et encadrés : la profondeur vient de l'ombre et du fond.
+**The No Outline Rule.** Pas de contour autour des cartes, tuiles, encadrés et choix : la profondeur vient de l'ombre et du fond. Restent permis : les filets de séparation de 1 px dans une liste, l'anneau de focus, les champs de saisie, les petites cases à cocher et les cadres achetés à la boutique.
+
+**Sélection.** Un choix sélectionné se montre par un fond plus clair teinté d'ocre (`--sel-bg`) et, si utile, une coche ; jamais par un contour. Un encadré à mettre en avant prend un fond légèrement teinté, jamais une barre de couleur à gauche.
 
 ## Shapes
-Grands arrondis : 18 px pour boutons et cartes, 28 px pour le bandeau de retour, 10 à 12 px pour les petits éléments. La **frise brodée** (8 px de haut, damier rouge et ocre) sert de séparateur signature ; la boutique en propose des variantes (vigne, étoile, épis).
+Trois arrondis : **10 px** pour les petits éléments (icônes, champs, puces carrées), **18 px** pour les cartes et tuiles (16 px pour les boutons, choix de la v0.24), **pilule** pour les pastilles et interrupteurs ; 28 px réservé au bandeau de retour. La **frise brodée** (8 px de haut, damier rouge et ocre) sert de séparateur signature ; la boutique en propose des variantes (vigne, étoile, épis). Chaque thème garde deux couleurs de frise distinctes (`--frise-a`, `--frise-b`) : en Vară, l'ocre étant égal à l'accent, la frise prend un brun.
 
 ## Components
 ### Buttons
@@ -135,6 +144,21 @@ Grands arrondis : 18 px pour boutons et cartes, 28 px pour le bandeau de retour,
 
 ### Cards
 Fond étoffe (#221b17), 18 px d'arrondi, 16 px de marge, ombre douce, aucun contour.
+
+### Lists
+Les écrans de navigation (Profil « Mon carnet », Réviser) utilisent une liste simple : une carte, des lignes de 64 px séparées par un filet, une icône pixel dans un carré étoffe claire, un titre gras, une ligne d'aide, un chevron. Pas de grille de tuiles identiques.
+
+### Switches
+Les réglages oui/non sont des interrupteurs dessinés (`ui/kit/Switch.svelte`, 52 × 32 px, rouge bouton quand actif), jamais la case native du navigateur.
+
+### Icons
+Pixel art (`PixIco`, sprites) pour tout ce qui est un objet ou une idée : cœurs, cartes, points faibles, boss, badges. Le trait fin seulement pour les commandes neutres : fermer, retour, chevron, haut-parleur, info, réglages.
+
+### Badges
+Une pastille signale une exception (point faible, niveau autre que B1). Le niveau B1 n'est pas répété sur chaque élément ; les contenus « bientôt » sont regroupés en une ligne de texte.
+
+### Empty states
+Sans données, une phrase qui dit quoi faire (« Fais ton premier quiz pour voir ton taux ») plutôt qu'un 0 %, un tiret ou un graphique vide.
 
 ### Feedback banner
 Grande carte flottante de 28 px d'arrondi, qui monte en 0,28 s. Fond, titre et bouton prennent la couleur du verdict ; le bouton y reprend cette couleur.
@@ -153,5 +177,6 @@ Anneau ocre de 3 px, décalé de 2 px, sur tout élément focalisé au clavier.
 ### Don't:
 - **Don't** entourer une carte d'un contour coloré.
 - **Don't** utiliser du noir pur, du bleu froid ou du blanc pur en fond.
-- **Don't** mélanger une seconde police : tout est en Plus Jakarta Sans.
+- **Don't** mélanger une seconde police : tout est en Plus Jakarta Sans (sauf Literata pour le texte des histoires).
+- **Don't** écrire d'étiquette en capitales espacées, ni poser une pastille sur chaque élément.
 - **Don't** récompenser ou colorer le temps passé : la couleur sert le verdict, pas la durée.

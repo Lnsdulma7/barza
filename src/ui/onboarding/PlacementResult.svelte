@@ -73,7 +73,7 @@
   .ladder div.on { background: var(--ocre); }
   .ends { display: flex; justify-content: space-between; font-size: 12px; padding: 4px 2px 0; }
   .list { display: flex; flex-direction: column; gap: 8px; padding-top: 18px; }
-  .h { font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--text-2); }
+  .h { font-size: 13px; font-weight: 700; color: var(--text-2); }
   .it { display: flex; align-items: center; gap: 10px; font-size: 15px; }
   .dot { width: 10px; height: 10px; flex: none; border-radius: 999px; }
   .dot.good { background: var(--ocre); }

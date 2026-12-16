@@ -18,7 +18,7 @@
 <style>
   section { display: grid; gap: 16px; }
   .center { display: grid; justify-items: center; text-align: center; gap: 8px; }
-  .stage { display: grid; place-items: center; width: 128px; aspect-ratio: 1; border-radius: 16px; background: #3b2418; }
+  .stage { display: grid; place-items: center; width: 128px; aspect-ratio: 1; border-radius: 18px; background: #3b2418; }
   .center p { margin: 0; }
   ul { margin: 0; padding-left: 1.2em; color: var(--text-2); }
 </style>
