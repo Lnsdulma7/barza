@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.30.0 — 2026-12-16
+
+- **Thème clair « Ivoire »** (crème #f8f3e8, choix de Léo parmi 4 nuances) : gratuit, à choisir dans Profil > Vestiaire > Thème. Textes bruns, bandeaux de retour pastel, contrastes AA ; la barre du navigateur suit. La scène du feu de camp reste nocturne.
+
 ## 0.29.1 — 2026-12-16
 
 - **Icône de profil** (accueil, en haut à gauche) : la tête de Barza laisse place à une silhouette de profil en contour, vide, dans la même pastille que la flamme et le cœur (choix de Léo).

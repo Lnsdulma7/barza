@@ -90,7 +90,7 @@ export async function setWish(id: string | undefined, base: BarzaDB = db): Promi
 export function wearable(slot: Emplacement, shop: ShopContext): { value: string; nom: string; origine?: string }[] {
   const bought = CATALOGUE.filter((o) => o.slot === slot && shop.owned.has(o.id)).map((o) => ({ value: o.value, nom: o.nom }))
   if (slot === 'accessoire') return [...shop.earned.map((g) => ({ value: g.value, nom: g.nom, origine: g.origine })), ...bought]
-  if (slot === 'theme') return [{ value: 'broderie', nom: 'Broderie' }, ...bought]
+  if (slot === 'theme') return [{ value: 'broderie', nom: 'Broderie' }, { value: 'ivoire', nom: 'Ivoire (clair)' }, ...bought]
   if (slot === 'frise') return [{ value: 'damier', nom: 'Damier' }, ...bought]
   if (slot === 'timbre') return [{ value: 'bois', nom: 'Bois' }, ...bought]
   return bought
