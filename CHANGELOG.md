@@ -13,6 +13,20 @@ La quête de Barza (histoire A « Le nid vide » : Barza cherche son frère Coco
 - Une ville s'ouvre avec l'XP de l'étape et la victoire sur le super boss de la précédente (page du voyage ; les récompenses d'étape restent à l'XP).
 - Moteur `engine/quete.ts` : règle d'ouverture (XP de l'étape et super boss de la ville précédente), souvenirs, dialogues ; tests.
 
+## 0.18.0 — 2026-12-16
+
+Boutique : les 8 nouveaux rayons validés par Léo (lot 20). Tout est cosmétique, rien ne touche à l'apprentissage ni à l'XP, et tout se porte depuis le Vestiaire (avec « Aucun » possible).
+
+- Alliés : tenues de Lilia (ie de fête, 600 lei), de Nicu (căciulă, 600) et de bunica (tablier de fête, 600), visibles dans toutes les scènes.
+- Décors d'accueil (800) : vignes de Cricova, toits de Soroca, nuit d'hiver à Orhei, derrière Barza dans l'anneau de l'accueil.
+- Confettis (450) : pétales de pommier, grains de raisin, flocons, pour tous les confettis de l'app.
+- Cris de Barza (400) : grande rafale, petit fluier, trille joyeux, quand on touche Barza.
+- Cadres de profil (300) : brodé, doré, vigne, autour de la pastille de l'accueil et de Barza dans le Profil.
+- Bulles de Barza (250) : papier, brodée, bois peint, à l'accueil et dans les consignes d'exercice.
+- Accessoires de Barza (350) : fluier, batistă brodée, coroniță d'épis.
+- Thème Vară (1 600) : tournesol, blé mûr et ciel chaud, contrastes AA vérifiés par un test.
+- Chaque objet a son aperçu dans la boutique (écouter, voir les confettis, tenue sur l'allié…). Icônes pixel dans `src/assets/icones` (générées par `scripts/make-cosmetic-icons.ts` pour les décors, la batistă et la coroniță).
+
 ## 0.17.1 — 2026-12-16
 
 Grammaire et conjugaison pas à pas dans « Aujourd'hui › Apprendre » (lot 19, proposition A « Petits pas avec Barza », choisie par Léo ; erreurs = 1 cœur partout).
