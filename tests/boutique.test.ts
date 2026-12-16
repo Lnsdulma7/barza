@@ -94,7 +94,7 @@ describe('boutique en base', () => {
     const shop = await loadShop(now, base)
     expect(shop.look).toMatchObject({ theme: 'cricova', frise: 'damier', timbre: 'bois', titre: 'Călător' })
     expect(wearable('accessoire', shop).map((w) => w.value)).toEqual(['sac'])
-    expect(wearable('theme', shop).map((w) => w.value)).toEqual(['broderie', 'cricova'])
+    expect(wearable('theme', shop).map((w) => w.value)).toEqual(['broderie', 'ivoire', 'cricova'])
     await wear('accessoire', 'sac', base)
     expect((await base.profile.get('me'))!.accessory).toBe('sac')
   })

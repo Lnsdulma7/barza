@@ -96,6 +96,7 @@
     const root = document.documentElement
     if (l?.theme && l.theme !== 'broderie') root.dataset.theme = l.theme
     else delete root.dataset.theme
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', l?.theme === 'ivoire' ? '#f8f3e8' : '#17120F')
     if (l?.frise && l.frise !== 'damier') root.dataset.frise = l.frise
     else delete root.dataset.frise
     setTimbre(l?.timbre)
