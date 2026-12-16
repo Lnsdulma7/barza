@@ -13,7 +13,8 @@
   import Cigogne from '../Cigogne.svelte'
   import Leu from '../lei/Leu.svelte'
   import { go } from '../router.svelte'
-  import { feedback } from '../sfx'
+  import { answerFeedback, feedback } from '../sfx'
+  import { verdictTitle, type Title } from '../../engine/praise'
   import { canSpeak, speakRo, stopSpeech } from '../speech'
   import { allySprite } from '../voyage/assets'
   import { ALL_ITEMS } from './store'
@@ -126,6 +127,8 @@
   let qi = $state(0)
   let picked = $state<number | null>(null)
   let results = $state<boolean[]>([])
+  let qTitle = $state<Title | undefined>()
+  let qStreak = 0
   let since = new Date()
   let shownAt = Date.now()
 
@@ -146,7 +149,9 @@
     const q = qs[qi]
     const ok = i === q.answer
     results = [...results, ok]
-    feedback(ok ? 'juste' : 'faux')
+    qStreak = ok ? qStreak + 1 : 0
+    qTitle = verdictTitle(ok ? 'juste' : 'faux', qStreak)
+    answerFeedback(ok ? 'juste' : 'faux', qTitle.tone)
     await recordStoryAnswer(story, qi, { correct: ok, answer: q.options[i], expected: q.options[q.answer], ms: Date.now() - shownAt })
   }
   async function nextQuestion() {
@@ -354,7 +359,7 @@
     </div>
     {#if picked !== null}
       <div class="verdict" class:ko={picked !== q.answer} role="status">
-        <b>{picked === q.answer ? 'Juste !' : 'Pas tout à fait.'}</b>
+        <b lang={qTitle?.lang}>{qTitle?.text}</b>
         <span lang="ro">« {q.proof} »</span>
         <span class="muted s12">La phrase du texte qui donne la réponse.</span>
       </div>

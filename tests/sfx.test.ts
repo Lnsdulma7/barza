@@ -1,6 +1,6 @@
 import 'fake-indexeddb/auto'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import { BASE_DECAY, CRIS, clacks, MOTIFS, VIBRATIONS, masterGain, motifDuration, type SfxEvent, type Timbre } from '../src/engine/sfx-motifs'
+import { BASE_DECAY, CRIS, clacks, HAPTICS, MOTIFS, VIBRATIONS, masterGain, motifDuration, type SfxEvent, type Timbre } from '../src/engine/sfx-motifs'
 
 const EVENTS = Object.keys(MOTIFS) as SfxEvent[]
 const TIMBRES = Object.keys(BASE_DECAY) as Timbre[]
@@ -8,8 +8,8 @@ const ANSWERS: SfxEvent[] = ['juste', 'presque', 'faux']
 const total = (p: number | number[]) => (Array.isArray(p) ? p.reduce((a, b) => a + b, 0) : p)
 
 describe('motifs sonores', () => {
-  it('couvre les 13 événements, notes triées et vélocités raisonnables', () => {
-    expect(EVENTS.sort()).toEqual(['coffre', 'coffre-boucle', 'combo', 'echec', 'etape', 'faux', 'fin', 'gel', 'juste', 'objectif', 'ouverture', 'presque', 'victoire'])
+  it('couvre les 16 événements, notes triées et vélocités raisonnables', () => {
+    expect(EVENTS.sort()).toEqual(['coffre', 'coffre-boucle', 'combo', 'echec', 'etape', 'excellent', 'faux', 'fin', 'gel', 'juste', 'objectif', 'ouverture', 'paire', 'presque', 'victoire', 'vulpita'])
     for (const ev of EVENTS) {
       const notes = MOTIFS[ev].notes
       expect(notes.length).toBeGreaterThan(0)
@@ -44,11 +44,20 @@ describe('motifs sonores', () => {
     expect(last[0] % 12).toBe(0)
   })
 
-  it('vibrations : rien sur une bonne réponse, des motifs courts ailleurs', () => {
-    expect(VIBRATIONS.juste).toBe(0)
-    expect(total(VIBRATIONS.faux)).toBeGreaterThanOrEqual(200)
-    expect(total(VIBRATIONS.faux)).toBeLessThanOrEqual(300)
-    for (const ev of EVENTS) expect(total(VIBRATIONS[ev])).toBeLessThanOrEqual(300)
+  it('vibrations plus franches (v0.16.3) : petit tap sur bonne réponse, erreur nette, rien de plus de 0,6 s', () => {
+    expect(total(VIBRATIONS.juste)).toBeGreaterThanOrEqual(25)
+    expect(total(VIBRATIONS.juste)).toBeLessThanOrEqual(50)
+    expect(total(VIBRATIONS.excellent)).toBeGreaterThan(total(VIBRATIONS.juste))
+    expect(total(VIBRATIONS.faux)).toBeGreaterThanOrEqual(300)
+    expect(total(VIBRATIONS.combo)).toBeGreaterThanOrEqual(300)
+    for (const ev of EVENTS) expect(total(VIBRATIONS[ev])).toBeLessThanOrEqual(600)
+    // Cœur perdu : reprend l'erreur et finit plus lourd (il la remplace).
+    expect((HAPTICS.coeur as number[]).slice(0, 3)).toEqual(VIBRATIONS.faux)
+    expect(total(HAPTICS.coeur)).toBeGreaterThan(total(VIBRATIONS.faux))
+  })
+
+  it('« Excellent » dure un poil plus que la bonne réponse', () => {
+    for (const t of TIMBRES) expect(motifDuration('excellent', t)).toBeGreaterThan(motifDuration('juste', t) + 0.3)
   })
 
   it('cris de Barza : 5 rafales de claquements, courtes et croissantes dans le temps', () => {
@@ -102,14 +111,35 @@ describe('feedback selon les réglages', () => {
     return import('../src/ui/sfx')
   }
 
-  it('sons et vibrations actifs : joue et vibre (sauf bonne réponse)', async () => {
+  it('sons et vibrations actifs : joue et vibre, y compris un petit tap sur bonne réponse', async () => {
     const { feedback } = await withSettings(true, true)
     await feedback('faux')
     expect(created.length).toBe(1)
-    expect(vibrate).toHaveBeenCalledWith([70, 50, 110])
+    expect(vibrate).toHaveBeenCalledWith(VIBRATIONS.faux)
     vibrate.mockReset()
     await feedback('juste')
-    expect(vibrate).not.toHaveBeenCalled()
+    expect(vibrate).toHaveBeenCalledWith(VIBRATIONS.juste)
+  })
+
+  it('« Excellent » joue son propre motif ; vibration seule pour le cœur perdu', async () => {
+    const { answerFeedback, haptic } = await withSettings(true, true)
+    await answerFeedback('juste', 'excellent')
+    expect(vibrate).toHaveBeenCalledWith(VIBRATIONS.excellent)
+    vibrate.mockReset()
+    await haptic('coeur')
+    expect(vibrate).toHaveBeenCalledWith(HAPTICS.coeur)
+  })
+
+  it('la voix roumaine en cours est coupée avant un son de réponse (sinon Android baisse notre volume)', async () => {
+    const cancel = vi.fn()
+    const sp = { speaking: true, pending: false, cancel }
+    vi.stubGlobal('window', { ...(globalThis.window ?? {}), speechSynthesis: sp, AudioContext: (globalThis.window as { AudioContext?: unknown } | undefined)?.AudioContext })
+    const { feedback } = await withSettings(false, false)
+    await feedback('juste')
+    expect(cancel).toHaveBeenCalledTimes(1)
+    cancel.mockReset()
+    await feedback('paire')
+    expect(cancel).not.toHaveBeenCalled()
   })
 
   it('Sons coupé : aucun contexte audio créé ; Vibrations coupé : aucune vibration', async () => {

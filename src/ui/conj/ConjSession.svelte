@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Consigne from '../Consigne.svelte'
   import { bumpChemin } from '../../db/jour-data'
   import { endFlow, inFlow } from '../jour/apprendre'
   import { chrono } from '../../engine/chrono'
@@ -18,8 +19,8 @@
   import XpFin from '../xp/XpFin.svelte'
   import { go } from '../router.svelte'
   import { canSpeak, speakRo, stopSpeech } from '../speech'
-  import { verdictTitle, type Title } from '../../engine/praise'
-  import { answerFeedback, feedback } from '../sfx'
+  import { EXCELLENT_COMBO, verdictTitle, type Title } from '../../engine/praise'
+  import { answerFeedback, feedback, haptic } from '../sfx'
   import { conjSession, type ConjSessionConfig } from './state.svelte'
   import { loseHeart } from '../../db/hearts-data'
   import PlusDeCoeurs from '../coeurs/PlusDeCoeurs.svelte'
@@ -33,6 +34,7 @@
   import { objetIcon } from '../coeurs/store'
   import type { BossReward } from '../../engine/objets'
   import CoeursFin from '../coeurs/CoeursFin.svelte'
+  import { heartsRefund } from '../../engine/hearts'
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import { heartsLive } from '../coeurs/store'
   import './conj.css'
@@ -181,6 +183,8 @@
         clearInterval(timer)
         timer = setInterval(() => {
           left -= 1
+          // Pack de vibrations (v0.16.3) : un tic à chacune des 5 dernières secondes.
+          if (left > 0 && left <= 5) haptic('chrono')
           if (left <= 0) endSprint()
         }, 1000)
       }
@@ -217,7 +221,7 @@
     cells.forEach((c, i) => {
       if (cellVerdicts![i] === 'faux') misses = [...misses, { wrong: typedCells[i], right: c.expected, what: `${current!.inf} · ${TENSE_BY_ID[currentTense!].au} · ${c.person}` }]
     })
-    answerFeedback(cellVerdicts.some((v) => v === 'faux') ? 'faux' : cellVerdicts.some((v) => v === 'presque') ? 'presque' : 'juste')
+    answerFeedback(cellVerdicts.some((v) => v === 'faux') ? 'faux' : cellVerdicts.some((v) => v === 'presque') ? 'presque' : 'juste', title.tone)
     if (cellVerdicts.some((v) => v === 'faux')) await heartMiss()
     await recordTable(current.id, currentTense, $state.snapshot(cells) as Slot[], $state.snapshot(typedCells) as string[], $state.snapshot(cellVerdicts) as Verdict[])
   }
@@ -260,7 +264,7 @@
     if (v !== 'faux') correct += 1
     combo = v === 'juste' ? combo + 1 : v === 'presque' ? combo : 0
     bestCombo = Math.max(bestCombo, combo)
-    answerFeedback(v)
+    answerFeedback(v, v === 'juste' && combo >= EXCELLENT_COMBO ? 'excellent' : undefined)
     let saved = false
     if (v === 'faux') {
       misses = [...misses, { wrong: typed, right: prompt.expected, what }]
@@ -280,6 +284,7 @@
     if (mode === 'boss') {
       boss = answerBoss(boss, v, total, saved)
       if (v === 'faux') bossMood = 'encourage'
+      else haptic('touche')
     }
   }
 
@@ -333,7 +338,7 @@
     combo = v === 'juste' ? combo + 1 : 0
     bestCombo = Math.max(bestCombo, combo)
     title = verdictTitle(v, combo)
-    answerFeedback(v)
+    answerFeedback(v, title.tone)
     if (v === 'faux') {
       misses = [...misses, { wrong: q.options[picked], right: q.options[q.answerIndex], what: q.before + '…' }]
       heartMiss()
@@ -451,7 +456,7 @@
       </div>
     </div>
     <div class="frise" aria-hidden="true"></div>
-    {#if total > 0 || mode === 'sprint'}<XpFin {since} cap={obj.cap} /><CoeursFin lost={lostHearts} />{/if}
+    {#if total > 0 || mode === 'sprint'}<XpFin {since} cap={obj.cap} /><CoeursFin lost={lostHearts} refund={heartsRefund(correct, answered, lostHearts, mode === 'boss')} key="conj:{since.getTime()}" />{/if}
     {#if mode === 'boss' && boss.won && loot}
       {#if loot.chest}
         <a class="cj-card row-card loot" href="#/profil/coffre/{encodeURIComponent(loot.chestKey ?? '')}"><img src={objetIcon('coffre')} alt="" width="32" height="32" /><span class="grow-t"><b>Coffre de Chișinău</b><span class="muted small12">+{loot.lei} lei · Ouvrir le coffre</span></span></a>
@@ -491,7 +496,7 @@
     <div class="ghost-l"><FantomeChip kind="conjugaison" {since} tick={answered} /></div>
     <ObjetsBarre {obj} started={answered > 0} lanternOk={false} />
     <div class="ask">
-      <span class="muted small14">Conjugue au <b class="ocre">{TENSE_BY_ID[currentTense].au}</b></span>
+      <Consigne>Conjugue au <b class="ocre">{TENSE_BY_ID[currentTense].au}</b></Consigne>
       <div class="verb"><span lang="ro" class="inf">{current.inf}</span><span class="muted">{current.fr}</span></div>
     </div>
 
@@ -549,7 +554,7 @@
     <div class="ghost-l"><FantomeChip kind="conjugaison" {since} tick={answered} /></div>
     <ObjetsBarre {obj} started={answered > 0} lanternOk={false} />
     <div class="ask">
-      <span class="muted small14">Choisis la forme qui convient</span>
+      <Consigne text="Choisis la forme qui convient" />
       <p lang="ro" class="sentence">{q.before}<span class="hole" class:ok={!!verdict}>{verdict ? q.options[q.answerIndex] : picked !== undefined ? q.options[picked] : ' '}</span>{q.after}</p>
       {#if !verdict}<details class="tr"><summary>Voir la traduction</summary><span>{q.fr}</span></details>{/if}
     </div>
@@ -607,6 +612,7 @@
       {/if}
     {:else}
       <div class="ask">
+        <Consigne text="Écris la forme conjuguée" />
         <div class="cj-chips">
           <span class="cj-chip on static" lang="ro">{prompt.inf}</span>
           <span class="cj-chip static">{TENSE_BY_ID[prompt.tense].label}</span>
@@ -689,8 +695,11 @@
   .combo { font-size: 13px; font-weight: 700; color: var(--ocre); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; }
   .hearts { display: flex; gap: 4px; }
   .ask { display: flex; flex-direction: column; gap: 6px; padding-top: 8px; }
-  .verb { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
-  .inf { font-family: var(--font-title); font-size: 28px; font-weight: 700; }
+  /* Proposition B (Léo, 2026-12-12) : sous la bulle de consigne de Barza, la question seule, grande et centrée. */
+  .verb { display: flex; align-items: baseline; justify-content: center; gap: 10px; flex-wrap: wrap; }
+  .inf { font-family: var(--font-title); font-size: 32px; font-weight: 700; }
+  .ask :global(.cj-chips) { justify-content: center; }
+  .ask > .muted.small14 { text-align: center; }
   .rows { display: flex; flex-direction: column; gap: 8px; }
   .row { display: flex; align-items: center; gap: 10px; }
   .person { width: 92px; flex: none; white-space: nowrap; font-size: 15px; color: var(--text-2); }
@@ -721,7 +730,7 @@
   .dunno { align-self: center; background: none; border: 0; min-height: 44px; padding: 0 16px; font-size: 14px; font-weight: 600; color: var(--text-2); cursor: pointer; }
   .v-title { font-family: var(--font-title); font-size: 22px; font-weight: 700; color: var(--juste); }
   .expected { display: flex; align-items: center; gap: 12px; background: var(--surface-2); border-radius: 10px; padding: 10px 12px; }
-  .sentence { font-family: var(--font-title); font-size: 23px; font-weight: 700; line-height: 1.4; margin: 6px 0 0; }
+  .sentence { font-family: var(--font-title); font-size: 24px; font-weight: 700; line-height: 1.4; margin: 6px 0 0; text-align: center; }
   .hole { display: inline-block; min-width: 3.5em; border-bottom: 3px solid var(--ocre); color: var(--ocre); padding: 0 4px; text-align: center; }
   .hole.ok { border-bottom-color: var(--juste); color: var(--juste); }
   .tr summary { min-height: 44px; display: flex; align-items: center; color: var(--text-2); font-size: 13px; text-decoration: underline; cursor: pointer; list-style: none; }

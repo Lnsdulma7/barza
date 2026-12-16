@@ -2,6 +2,7 @@
   // H2 · Plus de cœurs, H3 · quiz de récupération, H4 · cœurs regagnés, H5 · pause (maquettes du lot 11).
   // Règles VALIDÉES par Léo : 5 questions, 1 faute permise, +3 cœurs, 2 essais par jour ; ensuite pause
   // jusqu'à la recharge (+1 toutes les 4 h), les révisions restant ouvertes. Cigogne triste ici (demande de Léo).
+  import Consigne from '../Consigne.svelte'
   import Cigogne from '../Cigogne.svelte'
   import CoeursLigne from './CoeursLigne.svelte'
   import { heartsLive, hhmm } from './store'
@@ -10,6 +11,7 @@
   import { grade, type Verdict } from '../../engine/quiz'
   import { RECOVERY_FAULTS, RECOVERY_GAIN, RECOVERY_QUESTIONS, RECOVERY_TRIES } from '../../engine/hearts'
   import { answerFeedback, feedback } from '../sfx'
+  import { verdictTitle, type Title } from '../../engine/praise'
   import { drink } from '../../db/objets-data'
   import { count, PLUME_GAIN } from '../../engine/objets'
   import { inventoryLive } from '../objets/session.svelte'
@@ -33,6 +35,8 @@
   let marks = $state<Verdict[]>([])
   let picked = $state<number | undefined>()
   let verdict = $state<Verdict | undefined>()
+  let title = $state<Title | undefined>()
+  let streak = 0
   let busy = $state(false)
 
   let h = $derived($heartsLive)
@@ -76,7 +80,9 @@
     if (!cur || verdict) return
     picked = i
     verdict = grade(cur.q, i)
-    answerFeedback(verdict)
+    streak = verdict === 'juste' ? streak + 1 : 0
+    title = verdictTitle(verdict, streak)
+    answerFeedback(verdict, title.tone)
     marks = [...marks, verdict]
     await recordRecoveryAnswer($state.snapshot(cur.q), verdict)
   }
@@ -142,8 +148,8 @@
         <span class="muted s12">{cur.misses ? `Tirée de ton journal d’erreurs (${cur.misses} fois ratée${cur.misses > 1 ? 's' : ''})` : 'Un mot que tu as déjà vu'}</span>
         {#if faults >= 1}<span class="bad s12">Faute permise utilisée</span>{/if}
       </div>
-      <span class="muted s14 instr">{cur.q.instruction}</span>
-      <h2 id="gate-title" lang={cur.q.promptLang === 'ro' ? 'ro' : undefined}>{cur.q.prompt}</h2>
+      <Consigne text={cur.q.instruction} />
+      <h2 id="gate-title" class="question" lang={cur.q.promptLang === 'ro' ? 'ro' : undefined}>{cur.q.prompt}</h2>
       <div class="choices">
         {#each cur.q.choices ?? [] as c, i}
           <button class="choice" class:sel={picked === i && verdict !== 'faux'} class:wrong={picked === i && verdict === 'faux'}
@@ -155,10 +161,10 @@
       {#if verdict}
         <div class="panel" class:bad-panel={verdict === 'faux'} role="status">
           {#if verdict === 'faux'}
-            <b>Pas tout à fait.</b> Réponse : <span lang={cur.q.kind === 'qcm-ro-fr' ? undefined : 'ro'}>{cur.q.answer}</span>.
+            <b lang={title?.lang}>{title?.text}</b> Réponse : <span lang={cur.q.kind === 'qcm-ro-fr' ? undefined : 'ro'}>{cur.q.answer}</span>.
             {faults > RECOVERY_FAULTS ? ' Deuxième faute : la récupération s’arrête là.' : ' C’était ta faute permise.'}
           {:else}
-            <b>Juste !</b> {left > 0 ? `Encore ${left} question${left > 1 ? 's' : ''}.` : 'C’était la dernière.'}
+            <b lang={title?.lang}>{title?.text}</b> {left > 0 ? `Encore ${left} question${left > 1 ? 's' : ''}.` : 'C’était la dernière.'}
           {/if}
         </div>
         <button class="btn block big" disabled={busy} onclick={next}>Continuer</button>
@@ -213,7 +219,7 @@
   .head { display: flex; gap: 14px; align-items: center; }
   .h-txt { display: flex; flex-direction: column; gap: 6px; }
   h1 { margin: 0; font-size: 26px; font-weight: 700; }
-  h2 { margin: 0; font-family: var(--font-title); font-size: 26px; font-weight: 700; }
+  h2 { margin: 0; font-family: var(--font-title); font-size: 30px; font-weight: 700; text-align: center; }
   .info { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; background: var(--surface-2); }
   .big { min-height: 56px; font-size: 17px; }
   .plume { display: flex; align-items: center; justify-content: center; gap: 10px; }
@@ -232,7 +238,6 @@
   .step.ok { background: var(--ocre); }
   .step.ko { background: var(--accent); }
   .r-sub { display: flex; justify-content: space-between; gap: 12px; }
-  .instr { margin-top: 8px; }
   .choices { display: flex; flex-direction: column; gap: 10px; margin-top: 8px; }
   .choice { min-height: 52px; text-align: left; padding: 0 16px; border-radius: var(--radius); background: var(--surface); border: 1.5px solid var(--line); color: var(--text); font-size: 16px; font-weight: 600; cursor: pointer; }
   .choice:disabled { cursor: default; }

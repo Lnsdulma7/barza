@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Consigne from '../Consigne.svelte'
   import { bumpChemin } from '../../db/jour-data'
   import { chrono } from '../../engine/chrono'
   // S1 · Session de quiz (QCM, traduction à taper, phrase à trous, mots dans l'ordre),
@@ -30,6 +31,7 @@
   import { ObjetsSession } from '../objets/session.svelte'
   import { lanternKeep, lanternStart, type Protection } from '../../engine/objets'
   import CoeursFin from '../coeurs/CoeursFin.svelte'
+  import { heartsRefund } from '../../engine/hearts'
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import { heartsLive } from '../coeurs/store'
   import { savePaused, takePaused } from '../coeurs/paused'
@@ -177,7 +179,7 @@
     gaveUp = giveUp
     verdict = giveUp ? 'faux' : grade(q, answer)
     title = verdictTitle(verdict, verdict === 'juste' ? quiz.combo + 1 : 0, { gaveUp })
-    answerFeedback(verdict)
+    answerFeedback(verdict, title.tone)
     if (verdict === 'faux') {
       prot = await obj.miss(q.key)
       if (!prot) {
@@ -274,7 +276,7 @@
     </div>
     <div class="frise" aria-hidden="true"></div>
     <XpFin {since} cap={obj.cap} />
-    <CoeursFin lost={lostHearts} />
+    <CoeursFin lost={lostHearts} refund={heartsRefund(quiz.firstTry, quiz.total, lostHearts)} key="quiz:{since.getTime()}" />
 
     {#if quiz.bestCombo >= 3}
       <div class="card row-card">
@@ -318,10 +320,10 @@
     <ObjetsBarre {obj} qKey={verdict ? undefined : q.key} started={done > 0 || !!verdict} onlantern={onLantern} />
 
     <div class="prompt">
-      <span class="muted small14">{q.instruction}</span>
+      <Consigne text={q.instruction} />
       {#if q.cloze}
         <p lang="ro" class="cloze">{q.cloze.before}<span class="hole">{typed || '…'}</span>{q.cloze.after}</p>
-        <span class="muted small14">« {q.cloze.translation} » · forme de base : <b lang="ro">{q.cloze.hint}</b></span>
+        <span class="muted small14 center-t">« {q.cloze.translation} » · forme de base : <b lang="ro">{q.cloze.hint}</b></span>
       {:else if q.promptLang === 'ro'}
         <div class="with-listen">
           {@render listen(q.speak)}
@@ -465,9 +467,12 @@
   .combo { font-size: 13px; font-weight: 700; color: var(--ocre); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; }
 
   .prompt { display: flex; flex-direction: column; gap: 12px; padding-top: 16px; }
-  .with-listen { display: flex; align-items: center; gap: 14px; }
-  .big-prompt { font-family: var(--font-title); font-size: 24px; font-weight: 700; line-height: 1.25; overflow-wrap: anywhere; }
-  .cloze { font-family: var(--font-title); font-size: 22px; font-weight: 600; line-height: 1.4; margin: 0; }
+  /* Proposition B (Léo, 2026-12-12) : sous la bulle de consigne de Barza, la question seule, grande et centrée. */
+  .with-listen { display: flex; align-items: center; justify-content: center; gap: 14px; }
+  .big-prompt { font-family: var(--font-title); font-size: 30px; font-weight: 700; line-height: 1.2; overflow-wrap: anywhere; text-align: center; }
+  .prompt > .big-prompt { align-self: center; }
+  .cloze { font-family: var(--font-title); font-size: 24px; font-weight: 700; line-height: 1.4; margin: 0; text-align: center; }
+  .center-t { text-align: center; }
   .hole { display: inline-block; min-width: 3em; border-bottom: 2px solid var(--ocre); color: var(--ocre); padding: 0 4px; text-align: center; }
   .listen { flex: none; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); display: grid; place-items: center; cursor: pointer; padding: 0; }
 
