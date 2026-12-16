@@ -251,7 +251,7 @@
   .big { font-family: var(--font-title); font-size: 32px; font-weight: 700; margin: 10px 0 0; text-align: center; }
   .listen-row { display: flex; align-items: center; justify-content: center; gap: 14px; padding-top: 8px; }
   .listen-row img, .who img { image-rendering: pixelated; }
-  .big-listen { width: 76px; height: 76px; border-radius: 999px; background: var(--accent-btn); border: 0; display: grid; place-items: center; box-shadow: 0 4px 0 rgba(0,0,0,.35); cursor: pointer; }
+  .big-listen { width: 76px; height: 76px; border-radius: 999px; background: var(--accent-btn); border: 0; display: grid; place-items: center; box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 4px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); cursor: pointer; }
   .slow { align-self: flex-end; width: 52px; height: 52px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); color: var(--text-2); font-size: 12px; font-weight: 700; cursor: pointer; }
   .said { margin: 0; font-size: 18px; font-weight: 700; color: var(--ocre); text-align: center; }
   .line { display: flex; gap: 8px; align-items: flex-start; }
@@ -288,5 +288,5 @@
   .tile{ min-height: 46px; padding: 0 14px; border-radius: 14px; background: var(--surface); color: var(--text); border: 0; font-size: 16px; font-weight: 600; cursor: pointer; box-shadow: 0 8px 18px -8px rgba(0,0,0,.6); }
   .tile:disabled { opacity: .25; cursor: default; }
   .tile.placed{ background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--accent-soft); }
-  .big-btn { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; box-shadow: 0 4px 0 rgba(0,0,0,.35); }
+  .big-btn { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; }
 </style>

@@ -518,8 +518,7 @@
   .nomargin { margin: 0; }
   .spacer { flex: 1; }
   .grow { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-  .big { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; box-shadow: 0 4px 0 rgba(0,0,0,.35); }
-  .big:disabled { background: var(--surface-2); color: var(--text-2); box-shadow: none; cursor: default; }
+  .big { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; }
 
   .session { display: flex; flex-direction: column; gap: 12px; min-height: calc(100dvh - 40px - env(safe-area-inset-top)); }
   .top { display: flex; align-items: center; gap: 14px; }

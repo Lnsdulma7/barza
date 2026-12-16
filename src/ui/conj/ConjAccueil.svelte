@@ -77,10 +77,15 @@
     <a class="cj-card lnk" href="#/apprendre/conjugaisons/temps/prezent">Temps et modes <span aria-hidden="true">›</span></a>
   </div>
 
-  <button class="btn block cj-big cta" disabled={!view.due.length} onclick={reviewDue}>
-    {view.due.length ? 'Réviser mes conjugaisons' : 'Rien à revoir aujourd’hui'}
-    <small>{view.due.length ? `${view.due.length} tableau${view.due.length > 1 ? 'x' : ''} à revoir` : 'Les tableaux reviendront au bon moment'}</small>
-  </button>
+  {#if view.due.length}
+    <button class="btn block cj-big cta" onclick={reviewDue}>
+      Réviser mes conjugaisons
+      <small>{view.due.length} tableau{view.due.length > 1 ? 'x' : ''} à revoir</small>
+    </button>
+  {:else}
+    <!-- Audit UX : un message n'est pas un bouton désactivé. -->
+    <p class="rien muted">Rien à revoir aujourd’hui. Les tableaux reviendront au bon moment.</p>
+  {/if}
 {/if}
 
 {#if sheet}
@@ -112,4 +117,5 @@
   .lnk { flex: 1; display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 12px; text-decoration: none; color: var(--text); font-size: 14px; font-weight: 600; }
   .lnk span { color: var(--text-2); font-size: 20px; }
   .cta { margin-top: 16px; }
+  .rien { text-align: center; font-size: 14px; margin: 8px 0 0; }
 </style>

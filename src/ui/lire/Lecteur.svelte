@@ -469,7 +469,7 @@
   .sh-w { flex: 1; font-family: var(--font-title); font-size: 26px; font-weight: 700; }
   .sh-fr { font-size: 17px; }
   .sh-base { background: var(--surface-2); border-radius: 12px; padding: 10px 12px; display: flex; flex-direction: column; gap: 3px; }
-  .big { min-height: 56px; font-family: var(--font-title); font-size: 18px; font-weight: 700; box-shadow: 0 4px 0 rgba(0, 0, 0, .35); }
+  .big { min-height: 56px; font-family: var(--font-title); font-size: 18px; font-weight: 700; }
   .c { text-align: center; }
   .in { margin: 0; font-size: 14px; font-weight: 600; color: var(--juste); text-align: center; }
 

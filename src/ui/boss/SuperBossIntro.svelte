@@ -69,7 +69,6 @@
   .note { font-size: 13px; margin: 0; line-height: 1.45; }
   .grow { flex: 1; }
   .big { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; }
-  .big:disabled { background: var(--surface-2); color: var(--text-2); }
   .later { min-height: 48px; background: none; border: 0; color: var(--text-2); font: inherit; font-size: 15px; cursor: pointer; }
   .px { image-rendering: pixelated; } .muted { color: var(--text-2); }
 </style>

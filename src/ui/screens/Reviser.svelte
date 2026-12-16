@@ -178,7 +178,7 @@
   .sep { height: 1px; background: var(--line); margin: 0 14px; }
   .actions { display: flex; gap: 10px; }
   .quiz { flex: 0 0 34%; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 2px; background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 8px; cursor: pointer; text-align: center; }
-  .go { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 2px; background: var(--accent-btn); color: #fff; border: 0; border-radius: var(--radius); padding: 14px 18px; min-height: 64px; box-shadow: 0 4px 0 rgba(0,0,0,.35); cursor: pointer; text-align: left; }
+  .go { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 2px; background: var(--accent-btn); color: #fff; border: 0; border-radius: 16px; padding: 14px 18px; min-height: 64px; box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 4px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); cursor: pointer; text-align: left; }
   .go:disabled { background: var(--surface-2); color: var(--text-2); box-shadow: none; cursor: default; }
   .go .small { font-size: 13px; font-weight: 600; opacity: .9; }
   .big { font-family: var(--font-title); font-size: 20px; font-weight: 700; }

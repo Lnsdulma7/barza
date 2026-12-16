@@ -159,5 +159,5 @@
   .grow { flex: 1; }
   .grow0 { flex: none; padding: 0 16px; }
   .row .btn { min-height: 52px; }
-  .big-btn { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; box-shadow: 0 4px 0 rgba(0,0,0,.35); }
+  .big-btn { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; }
 </style>

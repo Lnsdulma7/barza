@@ -34,8 +34,6 @@
         </span>
       {:else if state === 'cours'}
         <span class="enc">En cours</span>
-      {:else}
-        <span class="new">nouveau</span>
       {/if}
     </a>
     {#if state === 'lu'}
@@ -67,5 +65,4 @@
   .ok { display: flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 700; color: var(--juste); }
   .dot { width: 18px; height: 18px; border-radius: 99px; background: var(--juste); color: var(--bg); display: grid; place-items: center; font-size: 11px; }
   .enc { font-size: 12px; font-weight: 700; color: var(--ocre); }
-  .new { font-size: 11px; font-weight: 700; color: var(--ocre); border: 1px solid var(--ocre); border-radius: 6px; padding: 1px 6px; }
 </style>

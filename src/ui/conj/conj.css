@@ -15,9 +15,8 @@
 .cj-badge.ocre { color: var(--ocre); border-color: var(--ocre); }
 .cj-row { display: flex; align-items: center; gap: 10px; padding: 0 14px; min-height: 48px; text-decoration: none; color: var(--text); background: none; border: 0; width: 100%; text-align: left; font: inherit; cursor: pointer; }
 .cj-sep { height: 1px; background: var(--line); margin: 0 14px; }
-.cj-big { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; box-shadow: 0 4px 0 rgba(0,0,0,.35); flex-direction: column; gap: 2px; }
+.cj-big { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; flex-direction: column; gap: 2px; }
 .cj-big small { font-family: var(--font-text); font-size: 13px; font-weight: 600; opacity: .9; }
-.cj-big:disabled { background: var(--surface-2); color: var(--text-2); box-shadow: none; cursor: default; }
 mark.cj-alt { background: var(--ocre); color: #1c140c; border-radius: 3px; padding: 0 2px; }
 .cj-dots { display: flex; gap: 3px; }
 .cj-dots span { width: 7px; height: 7px; border-radius: 2px; background: var(--line); }

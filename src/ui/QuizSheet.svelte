@@ -123,6 +123,5 @@
   .seg button { flex: 1; min-height: 44px; border: 0; background: none; color: var(--text-2); font-size: 15px; font-weight: 600; border-radius: 8px; cursor: pointer; }
   .seg button.sel { background: var(--bg); color: var(--text); font-weight: 700; }
 
-  .big-btn { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; box-shadow: 0 4px 0 rgba(0,0,0,.35); margin-top: 4px; }
-  .big-btn:disabled { background: var(--surface-2); color: var(--text-2); box-shadow: none; }
+  .big-btn { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; margin-top: 4px; }
 </style>
