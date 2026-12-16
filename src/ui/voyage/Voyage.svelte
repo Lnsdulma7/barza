@@ -16,13 +16,13 @@
   const j = journeyLive()
   const ach = liveQuery(() => db.achievements.toArray())
   let p = $derived($j?.journey)
+  let beaten = $derived(new Set(QUETE.cities.filter((c) => ($ach ?? []).some((a) => a.id === superBossAchievement(c.superBoss.id))).map((c) => c.superBoss.id)))
   // La ville ouverte : l'XP de l'étape ET le super boss de la précédente (VALIDÉ le 2026-12-13).
   let cur = $derived(p ? openStageIndex(QUETE, p.index, beaten) : 0)
   let xpOk = $derived(!!p && (cur >= STAGES.length - 1 || p.index > cur))
   let stage = $derived(STAGES[cur])
   let next = $derived(STAGES[cur + 1])
   let city = $derived(cityOf(QUETE, stage?.id ?? ''))
-  let beaten = $derived(new Set(QUETE.cities.filter((c) => ($ach ?? []).some((a) => a.id === superBossAchievement(c.superBoss.id))).map((c) => c.superBoss.id)))
   let souv = $derived(new Set(souvenirsFound(QUETE, beaten)))
   let who = $derived(stage ? ALLIES.get(stage.greeting.ally) : undefined)
 </script>
