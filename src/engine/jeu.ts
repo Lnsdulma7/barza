@@ -5,6 +5,7 @@
 // (choisir parmi des propositions est plus facile que se rappeler). Logique pure, testée dans tests/jeu.test.ts.
 import type { AllyId } from './journey'
 import { clozeRound, shortFr, type Scene } from './jour'
+import { revealsAnswer } from './leak'
 import type { CardItem } from './packs'
 import { normalize, shuffle, type Rng } from './quiz'
 import type { StoredCard } from './srs'
@@ -64,7 +65,7 @@ function exampleRound(item: CardItem, pool: CardItem[], rng: Rng): TrousRound | 
     for (const m of ex.ro.matchAll(/[\p{L}'’-]+/gu)) {
       const token = m[0]
       const key = formKey(item, token)
-      if (!key) continue
+      if (!key || revealsAnswer(ex.fr, token)) continue
       const i = m.index ?? 0
       const before = ex.ro.slice(0, i)
       const after = ex.ro.slice(i + token.length)

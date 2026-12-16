@@ -4,6 +4,7 @@
 // réponse juste sauf les diacritiques = « presque juste » (acceptée, sans bonus de combo,
 // l'élément revient plus loin dans la session) ; une erreur ne retire jamais d'XP.
 import type { CardItem } from './packs'
+import { revealsAnswer } from './leak'
 import { isNew, type StoredCard } from './srs'
 
 export type QuizKind = 'qcm-ro-fr' | 'qcm-fr-ro' | 'taper' | 'trous' | 'ordre'
@@ -153,7 +154,8 @@ export function findCloze(item: CardItem): Question['cloze'] & { word: string } 
     const re = /[\p{L}'-]+/gu
     for (const m of ex.ro.matchAll(re)) {
       const tok = m[0]
-      if (cands.some((c) => normalize(c) === normalize(tok))) {
+      // Une traduction qui cite déjà le mot (« la plăcintă ») trahirait la réponse : on passe à l'exemple suivant.
+      if (cands.some((c) => normalize(c) === normalize(tok)) && !revealsAnswer(ex.fr, tok) && !revealsAnswer(ex.fr, item.ro)) {
         const i = m.index ?? 0
         return {
           word: tok,
