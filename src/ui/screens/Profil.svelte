@@ -16,7 +16,11 @@
   import { palierLabel } from '../../engine/rank'
   import { ALLIES, STAGES } from '../../db/journey-data'
   import { journeyLive } from '../voyage/store'
-  import { heartsLive, hhmm } from '../coeurs/store'
+  import { heartsLive, hhmm, objetIcon } from '../coeurs/store'
+  import BoutiqueVestiaire from '../boutique/BoutiqueVestiaire.svelte'
+  import Icone from '../boutique/Icone.svelte'
+  import PixIco from '../progress/PixIco.svelte'
+  import { allySprite } from '../voyage/assets'
   import Cigogne from '../Cigogne.svelte'
   import Leu from '../lei/Leu.svelte'
   import LeiBareme from '../lei/LeiBareme.svelte'
@@ -128,90 +132,61 @@
 {/snippet}
 
 <section>
-  <h1>Profil</h1>
-  <div class="frise" aria-hidden="true"></div>
+  <a class="back" href="#/accueil"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Accueil</a>
 
-  <div class="card rank">
-    <div class="rank-top">
-      <Cigogne humeur="contente" taille={86} touchable />
-      <div class="rank-txt">
-        <span class="label">Rang</span>
-        {#if $journey}
-          <span class="rank-name">{palierLabel($journey.palier)}</span>
-          {#if $journey.next}
-            {@const n = $journey.next}
-            <span class="muted small12">Prochain : {n.canDo ? `${n.canDo.needed} « je peux » ${n.canDo.level} et ` : ''}{n.xp.needed.toLocaleString('fr-FR')} XP</span>
-            <span class="bar" aria-hidden="true"><span style:width="{Math.round(n.ratio * 100)}%"></span></span>
-          {:else}
-            <span class="muted small12">Dernier palier atteint</span>
-          {/if}
-        {/if}
-      </div>
-    </div>
-    {#if $xp}
-      <div class="tiles">
-        <div><b>{$xp.total.toLocaleString('fr-FR')}</b><span>XP</span></div>
-        <a href="#/profil/calendrier" aria-label="Série de {$xp.streak.streak} jours, record {$xp.streak.record} : ouvrir le calendrier"><b>{$xp.streak.streak} j</b><span>série (record {$xp.streak.record})</span></a>
-        <div><b style:color={GIVRE}>{($xp.streak.freezes + $xp.streak.boughtLeft)}</b><span>gel{($xp.streak.freezes + $xp.streak.boughtLeft) > 1 ? 's' : ''}</span></div>
-      </div>
-    {/if}
-    <div class="lei">
-      <Leu size={28} />
-      <span class="lei-txt"><b>{($lei ?? 0).toLocaleString('fr-FR')} lei</b>{#if $profile?.look?.titre}<span class="muted small12" lang="ro">« {$profile.look.titre} »</span>{/if}</span>
-      <button class="lei-link" onclick={() => (leiOpen = true)}>Comment gagner des lei →</button>
-    </div>
-    <div class="shop-links">
-      <a class="btn secondary" href="#/profil/boutique">Boutique</a>
-      <a class="btn secondary" href="#/profil/vestiaire">Vestiaire</a>
-    </div>
-    {#if leiOpen}<LeiBareme onclose={() => (leiOpen = false)} />{/if}
-    {#if hub}
-      <div class="tiles">
-        {#if $journey}<a href="#/accueil/voyage"><b>{$journey.journey.stage.name}</b><span>étape {$journey.journey.index + 1} sur {STAGES.length}</span></a>{/if}
-        <a href="#/reviser/cartes" onclick={openSeenWords} aria-label="{hub.seen} mots vus : voir la liste"><b>{hub.seen}</b><span>mots vus</span></a>
-        <button onclick={() => (retentionOpen = true)} aria-haspopup="dialog"><b>{pct(hub.retention)}</b><span>rétention</span></button>
-      </div>
-    {/if}
-    {#if $profile?.placement}
-      <span class="muted small12 placed">Test de positionnement du {new Date($profile.placement.at).toLocaleDateString('fr-FR')} : {$profile.placement.label ?? $profile.placement.level}</span>
+  <!-- Profil repensé (maquette P du lot 20, VALIDÉE le 2026-12-12) : Barza et le titre en tête, grandes tuiles,
+       Boutique et Vestiaire illustrés, progression en grille, réglages en bas. -->
+  <div class="ph">
+    <Cigogne humeur="fiere" taille={120} touchable />
+    <h1>Léo</h1>
+    {#if $profile?.look?.titre}<span class="tit" lang="ro">« {$profile.look.titre} »</span>{/if}
+    {#if $journey}
+      <span class="label">Rang · {palierLabel($journey.palier)}</span>
+      {#if $journey.next}
+        {@const n = $journey.next}
+        <span class="bar" aria-hidden="true"><span style:width="{Math.round(n.ratio * 100)}%"></span></span>
+        <span class="muted small13">Prochain palier : {n.canDo ? `${n.canDo.needed} « je peux » ${n.canDo.level} et ` : ''}{n.xp.needed.toLocaleString('fr-FR')} XP</span>
+      {:else}
+        <span class="muted small13">Dernier palier atteint</span>
+      {/if}
     {/if}
   </div>
 
-  <nav class="card menu" aria-label="Progression">
-    <a href="#/profil/stats">
-      <span><b>Statistiques</b><span class="muted">Révisions, rétention, mots par état</span></span>
-      {@render chevron()}
-    </a>
-    <a href="#/profil/cecr">
-      <span><b>Objectifs CECR</b><span class="muted">{hub ? `${hub.cando.done} sur ${hub.cando.total} « je peux » validés en ${hub.level}` : 'Ce que je sais faire'}</span></span>
-      {@render chevron()}
-    </a>
-    <a href="#/profil/coeurs">
-      <span><b>Cœurs et objets</b><span class="muted">{$heartsLive ? `${$heartsLive.count} cœur${$heartsLive.count > 1 ? 's' : ''} sur 5${$heartsLive.nextAt ? ` · +1 à ${hhmm($heartsLive.nextAt)}` : ''}` : 'Cœurs, objets bonus'}</span></span>
-      {@render chevron()}
-    </a>
-    <a href="#/profil/carnet">
-      <span><b>Carnet de famille</b><span class="muted">{$journey ? `${$journey.met.length} allié${$journey.met.length > 1 ? 's' : ''} rencontré${$journey.met.length > 1 ? 's' : ''} sur ${ALLIES.size}` : 'Les gens rencontrés en route'}</span></span>
-      {@render chevron()}
-    </a>
-    <a href="#/profil/fetes">
-      <span><b>Calendrier des fêtes</b><span class="muted">Fêtes moldaves et anniversaires, souvenirs</span></span>
-      {@render chevron()}
-    </a>
-    <a href="#/profil/erreurs">
-      <span><b>Journal d'erreurs</b><span class="muted">{hub ? (hub.errorPoints ? `${hub.errorPoints} point${hub.errorPoints > 1 ? 's' : ''} à retravailler (30 jours)` : 'Rien à retravailler sur 30 jours') : 'Erreurs des quiz, par point'}</span></span>
-      {@render chevron()}
-    </a>
-    <a href="#/profil/succes">
-      <span><b>Succès</b><span class="muted">Badges brodés, bronze, argent, or</span></span>
-      {@render chevron()}
-    </a>
-    <a href="#/profil/records">
-      <span><b>Mes records</b><span class="muted">Ton fantôme, par type d’exercice</span></span>
-      {@render chevron()}
-    </a>
+  {#if $xp}
+    <div class="big3">
+      <div><b>{$xp.total.toLocaleString('fr-FR')}</b><span>XP</span></div>
+      <a href="#/profil/calendrier" aria-label="Série de {$xp.streak.streak} jours, record {$xp.streak.record} : ouvrir le calendrier"><b>{$xp.streak.streak} j</b><span>série · record {$xp.streak.record}</span></a>
+      <div><b style:color={GIVRE}>{($xp.streak.freezes + $xp.streak.boughtLeft)}</b><span>gel{($xp.streak.freezes + $xp.streak.boughtLeft) > 1 ? 's' : ''}</span></div>
+    </div>
+  {/if}
+  {#if hub}
+    <div class="big3 near">
+      {#if $journey}<a href="#/accueil/voyage"><b class="b-name">{$journey.journey.stage.name}</b><span>étape {$journey.journey.index + 1} sur {STAGES.length}</span></a>{/if}
+      <a href="#/reviser/cartes" onclick={openSeenWords} aria-label="{hub.seen} mots vus : voir la liste"><b>{hub.seen}</b><span>mots vus</span></a>
+      <button onclick={() => (retentionOpen = true)} aria-haspopup="dialog"><b>{pct(hub.retention)}</b><span>rétention</span></button>
+    </div>
+  {/if}
+
+  <div class="sec-h">
+    <span class="label">Tes lei</span>
+    <button class="lei" onclick={() => (leiOpen = true)} aria-label="{($lei ?? 0)} lei : comment en gagner"><Leu size={22} /><b>{($lei ?? 0).toLocaleString('fr-FR')} lei</b><span class="muted small13">?</span></button>
+  </div>
+  {#if leiOpen}<LeiBareme onclose={() => (leiOpen = false)} />{/if}
+  <BoutiqueVestiaire big />
+
+  <span class="label sec-l">Ta progression</span>
+  <nav class="grid2" aria-label="Progression">
+    <a href="#/profil/stats"><span class="gi"><PixIco name="stats" /></span><b>Statistiques</b><span>Révisions, rétention, mots par état</span></a>
+    <a href="#/profil/cecr"><span class="gi"><Icone objet={{ icone: 'titre' }} size={26} /></span><b>Objectifs CECR</b><span>{hub ? `${hub.cando.done} sur ${hub.cando.total} « je peux » en ${hub.level}` : 'Ce que je sais faire'}</span></a>
+    <a href="#/profil/erreurs"><span class="gi"><PixIco name="err" /></span><b>Journal d’erreurs</b><span>{hub ? (hub.errorPoints ? `${hub.errorPoints} point${hub.errorPoints > 1 ? 's' : ''} à retravailler` : 'Rien à retravailler sur 30 jours') : 'Erreurs, par point'}</span></a>
+    <a href="#/profil/succes"><span class="gi"><PixIco name="med" /></span><b>Succès</b><span>Badges brodés, bronze, argent, or</span></a>
+    <a href="#/profil/records"><span class="gi"><PixIco name="rec" /></span><b>Mes records</b><span>Ton fantôme, par exercice</span></a>
+    <a href="#/profil/carnet"><span class="gi"><img class="px" src={allySprite('bunica')} alt="" width="26" height="28" /></span><b>Carnet de famille</b><span>{$journey ? `${$journey.met.length} allié${$journey.met.length > 1 ? 's' : ''} sur ${ALLIES.size}` : 'Les gens rencontrés en route'}</span></a>
+    <a href="#/profil/fetes"><span class="gi"><Icone objet={{ icone: 'martisor' }} size={26} /></span><b>Fêtes</b><span>Calendrier et souvenirs</span></a>
+    <a href="#/profil/coeurs"><span class="gi"><img class="px" src={objetIcon('coeur')} alt="" width="24" height="24" /></span><b>Cœurs et objets</b><span>{$heartsLive ? `${$heartsLive.count} cœur${$heartsLive.count > 1 ? 's' : ''} sur 5${$heartsLive.nextAt ? ` · +1 à ${hhmm($heartsLive.nextAt)}` : ''}` : 'Ton sac'}</span></a>
   </nav>
 
+  <span class="label sec-l">Réglages et sauvegarde</span>
   <button class="btn secondary block" onclick={openPlacementTest}>
     {$profile?.placement ? 'Refaire le test de positionnement' : 'Faire le test de positionnement'}
   </button>
@@ -290,7 +265,30 @@
 {#if goalOpen}<GoalSheet current={goal} {converted} onclose={() => (goalOpen = false)} />{/if}
 
 <style>
-  section { display: grid; gap: 16px; }
+  section { display: grid; gap: 16px; padding-bottom: 12px; }
+  .back { display: inline-flex; align-items: center; gap: 6px; color: var(--text-2); font-size: 14px; text-decoration: none; min-height: 44px; justify-self: start; }
+  .ph { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; }
+  .ph h1 { margin: 0; font-size: 30px; }
+  .ph .bar { width: 100%; height: 8px; margin-top: 2px; }
+  .tit { font-family: var(--font-title); color: var(--ocre); font-size: 16px; }
+  .small13 { font-size: 13px; }
+  .big3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 18px; }
+  .big3.near { margin-top: -4px; }
+  .big3 > * { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 14px 6px; display: flex; flex-direction: column; align-items: center; gap: 2px; color: var(--text); text-decoration: none; font: inherit; cursor: pointer; text-align: center; }
+  .big3 > div { cursor: default; }
+  .big3 b { font-family: var(--font-title); font-size: 24px; }
+  .big3 .b-name { font-size: 19px; }
+  .big3 span { font-size: 12px; color: var(--text-2); }
+  .sec-h { display: flex; align-items: center; justify-content: space-between; margin-top: 22px; }
+  .sec-l { margin-top: 26px; }
+  .lei { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; background: none; border: 0; color: var(--ocre); font: inherit; cursor: pointer; }
+  .lei b { font-size: 17px; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .grid2 a { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 16px 14px; min-height: 124px; display: flex; flex-direction: column; gap: 6px; color: var(--text); text-decoration: none; }
+  .grid2 b { font-size: 16px; }
+  .grid2 a > span:last-child { font-size: 12.5px; color: var(--text-2); line-height: 1.35; }
+  .gi { width: 42px; height: 42px; border-radius: 12px; background: var(--surface-2); display: grid; place-items: center; }
+  .px { image-rendering: pixelated; }
   .stack { display: grid; gap: 8px; }
   .row { display: flex; gap: 8px; }
   .row .btn { flex: 1; }
@@ -301,34 +299,9 @@
   .toggle { display: flex; justify-content: space-between; align-items: center; min-height: 48px; border-bottom: 1px solid var(--line); }
   .toggle input { width: 24px; height: 24px; accent-color: var(--accent-btn); }
   .label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
-  .small12 { font-size: 12px; }
-  .rank { display: flex; flex-direction: column; gap: 2px; }
-  .rank-name { font-family: var(--font-title); font-size: 26px; font-weight: 700; color: var(--ocre); }
-  .tiles { display: flex; gap: 8px; margin-top: 12px; }
   .goal-btn { min-height: 44px; background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--radius-s); padding: 0 12px; color: var(--text); font-weight: 600; cursor: pointer; }
-  .tiles > button { border: none; font: inherit; cursor: pointer; }
-  .tiles > * { flex: 1; color: var(--text); text-decoration: none; display: flex; flex-direction: column; align-items: center; background: var(--surface-2); border-radius: 8px; padding: 8px 4px; }
-  .tiles b { font-family: var(--font-title); font-size: 20px; text-align: center; }
-  .shop-links { display: flex; gap: 10px; margin-top: 4px; }
-  .shop-links .btn { flex: 1; min-height: 48px; text-decoration: none; }
-  .lei { display: flex; align-items: center; gap: 10px; padding: 8px 0 2px; border-top: 1px solid var(--line); margin-top: 6px; }
-  .lei-txt { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-  .lei-txt b { color: var(--ocre); font-size: 16px; }
-  .lei-link { min-height: 44px; background: none; border: 0; padding: 0; color: var(--ocre); font-size: 13px; font-weight: 600; cursor: pointer; text-align: right; }
-  .rank-top { display: flex; gap: 14px; align-items: center; }
-  .rank-txt { flex: 1; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
   .bar { height: 6px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
   .bar span { display: block; height: 100%; background: var(--ocre); }
-  .placed { margin-top: 10px; }
-  .tiles span { font-size: 12px; color: var(--text-2); }
-  .menu { padding: 0; display: flex; flex-direction: column; }
-  .menu a {
-    display: flex; align-items: center; justify-content: space-between; gap: 8px;
-    min-height: 60px; padding: 10px 14px; color: var(--text); text-decoration: none; border-bottom: 1px solid var(--line);
-  }
-  .menu > :last-child { border-bottom: 0; }
-  .menu a > span { display: flex; flex-direction: column; }
-  .menu .muted { font-size: 13px; }
   .warn { margin: 12px 0 0; padding: 8px 10px; border-left: 3px solid var(--accent); background: var(--surface-2); border-radius: 8px; font-size: .875rem; }
   .ok { color: var(--ocre); }
   .wide { width: 100%; margin-top: 12px; }

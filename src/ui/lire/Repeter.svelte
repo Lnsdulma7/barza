@@ -1,13 +1,13 @@
 <script lang="ts">
   // L8-L11 · Mode « Répéter » (shadowing, lot 19, v0.16.2) : phrase par phrase, écouter le modèle (voix de l'allié),
   // s'enregistrer (micro local, arrêt auto 15 s), comparer. Pas de note ni d'XP ; seul le dernier essai par phrase
-  // est gardé, sur le téléphone, hors sauvegarde (choix de Léo, 2026-12-11). Étoiles : mon avis sur l'essai, à titre
-  // indicatif, jamais compté dans la progression (demande de Léo, 2026-12-11).
+  // est gardé, sur le téléphone, hors sauvegarde (choix de Léo, 2026-12-11).
+  // Étoiles d'auto-évaluation retirées en v0.16.3 (Léo : pas pertinentes sans évaluation réelle).
   import { onDestroy } from 'svelte'
-  import { deleteStoryRecordings, finishShadow, loadStoriesProgress, rateRecording, saveRecording, saveShadow, storyById, storyRecordings } from '../../db/histoires-data'
+  import { deleteStoryRecordings, finishShadow, loadStoriesProgress, saveRecording, saveShadow, storyById, storyRecordings } from '../../db/histoires-data'
   import type { Recording } from '../../db/db'
   import { ALLIES } from '../../db/journey-data'
-  import { frNb, modelBars, nbHyphen, peaks, shadowCount, shadowLines, STAR_LABELS, type ShadowLine, type Story } from '../../engine/histoires'
+  import { frNb, modelBars, nbHyphen, peaks, shadowCount, shadowLines, type ShadowLine, type Story } from '../../engine/histoires'
   import Cigogne from '../Cigogne.svelte'
   import { go } from '../router.svelte'
   import { canSpeak, speakRo, stopSpeech } from '../speech'
@@ -131,12 +131,6 @@
     saveShadow(story.id, i, line.ref)
   }
 
-  async function rate(n: number) {
-    if (!mine) return
-    const v = await rateRecording(line.ref, n)
-    recs = new Map(recs).set(line.ref, { ...mine, stars: v })
-  }
-
   // ————— Navigation —————
   async function goTo(k: number) {
     if (!story) return
@@ -231,7 +225,6 @@
         {@const r = recs.get(l.ref)}
         <div class="lrow">
           <span lang="ro" class="lro">{nbHyphen(l.ro)}</span>
-          {#if r?.stars}<span class="mstars" aria-label={`${r.stars} étoiles sur 5`}>★ {r.stars}</span>{/if}
           {#if r}
             <button class="mini" aria-label={`Réécouter ma voix : phrase ${k + 1}`} onclick={() => { halt(); const t = ++run; playing = 'me'; stopPlay = playBlob(r.audio, () => { if (t === run) playing = null }) }}>
               <svg width="14" height="14" viewBox="0 0 24 24" fill="var(--juste)" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>
@@ -331,17 +324,7 @@
           </button>
           <span class="muted s13">Écoute surtout le rythme, les voyelles ă/â/î et la fin des mots.</span>
         </div>
-        <div class="rate">
-          <span class="label">4 · Ton avis sur cet essai</span>
-          <div class="stars" role="radiogroup" aria-label="Ton avis, de 1 à 5 étoiles">
-            {#each [1, 2, 3, 4, 5] as n}
-              <button role="radio" aria-checked={mine.stars === n} aria-label={`${n} étoile${n > 1 ? 's' : ''} : ${STAR_LABELS[n]}`} class="star" class:on={(mine.stars ?? 0) >= n} onclick={() => rate(n)}>
-                <svg width="38" height="38" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z" stroke-width="1.6" stroke-linejoin="round" /></svg>
-              </button>
-            {/each}
-          </div>
-          <span class="s14 verdict" class:empty={!mine.stars}>{mine.stars ? STAR_LABELS[mine.stars] : 'Touche une étoile, à titre indicatif'}</span>
-        </div>
+        <span class="grow"></span>
         <div class="row2">
           <button class="btn secondary again" onclick={record}>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg>
@@ -421,14 +404,6 @@
   .tp.model { background: var(--ocre); }
   .tp.mine { background: var(--juste); }
   .both { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; background: none; border: 1px solid var(--line); border-radius: 12px; color: var(--text); font-size: 15px; font-weight: 600; cursor: pointer; }
-  .rate { flex: 1; min-height: 120px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; }
-  .stars { display: flex; gap: 4px; }
-  .star { width: 48px; height: 48px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; }
-  .star path { fill: none; stroke: var(--line); transition: fill .15s; }
-  .star.on path { fill: var(--ocre); stroke: var(--ocre); }
-  .verdict { font-weight: 600; color: var(--ocre); }
-  .verdict.empty { color: var(--text-2); font-weight: 400; }
-  .mstars { font-size: 12px; font-weight: 700; color: var(--ocre); flex: none; }
   .row2 { display: flex; gap: 10px; }
   .again { flex: 1; min-height: 60px; display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: 700; font-size: 16px; }
   .nextb { flex: 1.4; }

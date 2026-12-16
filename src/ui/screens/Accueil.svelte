@@ -22,6 +22,9 @@
   import FilDuJour from '../jour/FilDuJour.svelte'
   import EncoreMots from '../jour/EncoreMots.svelte'
   import { cheminLive } from '../jour/store'
+  import { doneScenes, SCENES } from '../../db/jour-data'
+  import { pickScene } from '../../engine/jour'
+  import { db } from '../../db/db'
   import { startApprendre } from '../jour/apprendre'
   import { JOUR_DUE_MAX, JOUR_NEW } from '../../engine/jour'
   import { onMount } from 'svelte'
@@ -29,6 +32,8 @@
   import { drink, syncChests } from '../../db/objets-data'
   import { syncSucces } from '../../db/succes-data'
   import { count, PLUME_GAIN } from '../../engine/objets'
+  import BoutiqueVestiaire from '../boutique/BoutiqueVestiaire.svelte'
+  import { reveal } from '../reveal'
 
   const ctx = liveQuery(() => loadReviewContext())
   const xp = xpLive()
@@ -87,7 +92,8 @@
 
   // Bulle de Barza : elle annonce l'étape suivante du chemin du jour (le bouton est dans le fil, juste dessous).
   let nudge = $derived<{ ro: string; fr: string } | null>(
-    step === 'apprendre' ? { ro: 'Bravo! Acum, puțină gramatică?', fr: 'Bravo ! Un peu de grammaire, maintenant ?' }
+    step === 'apprendre' && ($chemin?.state.apprendre ?? 0) >= 1 ? { ro: 'Bine! Acum, puțină conjugare?', fr: 'Bien ! Un peu de conjugaison, maintenant ?' }
+    : step === 'apprendre' ? { ro: 'Bravo! Acum, puțină gramatică?', fr: 'Bravo ! Un peu de grammaire, maintenant ?' }
     : step === 'quiz' ? { ro: 'Un quiz scurt, ca să fixăm tot?', fr: 'Un petit quiz pour tout fixer ?' }
     : null,
   )
@@ -100,6 +106,11 @@
     : today > 0 ? ['Hai, încă puțin!', 'Allez, encore un peu !']
     : ['Hai, începem!', 'Allez, on commence !'],
   )
+  // Allié de la prochaine scène, pour « Découvrir 5 nouveaux mots ? ».
+  const nextScene = liveQuery(async () => {
+    const [cards, done] = await Promise.all([db.cards.toArray(), doneScenes()])
+    return pickScene(SCENES, cards, done)?.scene.lines[0]?.who ?? null
+  })
   const encore = () => go('accueil', `jour/encore/${Date.now()}`)
   let jourCta = $derived({
     t: 'Session du jour',
@@ -113,12 +124,17 @@
   }
 </script>
 
+{#snippet ruban()}
+    <a class="ruban" use:reveal href={`#/profil/coffre/${encodeURIComponent(chest.key)}`}>
+      <img src={objetIcon('coffre')} alt="" width="30" height="30" class="px" />
+      <span class="r-txt"><b>{inv.coffres.length > 1 ? `${inv.coffres.length} coffres à ouvrir` : `${chest.label} à ouvrir`}</b> <span class="muted">· {chest.origin}</span></span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+    </a>
+{/snippet}
+
 <section class="home">
   <div class="head">
-    <div class="hello">
-      <span class="muted s13">{dateLabel}</span>
-      <h1 lang="ro">{greet}, Léo</h1>
-    </div>
+    <a class="avatar" href="#/profil" aria-label="Profil"><Cigogne humeur="contente" taille={48} /></a>
     {#if streak}
       <div class="pills">
         <a class="pill" href="#/accueil/calendrier" class:hi={streak.todayValidated} aria-label="Série de {streak.streak} jour{streak.streak > 1 ? 's' : ''} : ouvrir le calendrier">
@@ -131,6 +147,10 @@
         {/if}
       </div>
     {/if}
+  </div>
+  <div class="hello">
+    <span class="muted s13">{dateLabel}</span>
+    <h1 lang="ro">{greet}, Léo</h1>
   </div>
   <div class="frise" aria-hidden="true"></div>
 
@@ -150,13 +170,7 @@
 
   {#if fete}<FeteCard occ={fete} />{/if}
 
-  {#if chest}
-    <a class="ruban" href={`#/profil/coffre/${encodeURIComponent(chest.key)}`}>
-      <img src={objetIcon('coffre')} alt="" width="30" height="30" class="px" />
-      <span class="r-txt"><b>{inv.coffres.length > 1 ? `${inv.coffres.length} coffres à ouvrir` : `${chest.label} à ouvrir`}</b> <span class="muted">· {chest.origin}</span></span>
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
-    </a>
-  {/if}
+  {#if chest && pause}{@render ruban()}{/if}
 
   {#if pause && h}
     <div class="card pause">
@@ -198,7 +212,7 @@
       <div class="h-txt">
         <div class="bubble"><span lang="ro" class="b-ro">{bubble[0]}</span><span class="muted s13">{bubble[1]}</span></div>
         <span class="xp muted s13">
-          {#if reached}<b class="xp-n">Objectif atteint</b> · le reste compte quand même
+          {#if reached}<b class="xp-n atteint">Objectif du jour (XP) atteint.</b> Tes prochains succès comptent quand même dans ta progression.
           {:else}<b class="xp-n">{today} / {goal} XP</b> · {streak?.todayValidated ? 'série validée' : `série validée dès ${STREAK_MIN_XP}`}{/if}
         </span>
       </div>
@@ -209,7 +223,7 @@
         apprendre={startApprendre} quiz={() => go('reviser', 'quiz')}
         fini={{ t: 'Continuer quand même', s: 'Encore 5 mots · leçons · quiz', go: encore }} />
       {#if step === 'apprendre' || step === 'quiz'}
-        <EncoreMots day={$chemin.state.day} jour={$chemin.state.jour} onclick={encore} />
+        <EncoreMots day={$chemin.state.day} jour={$chemin.state.jour} who={$nextScene ?? undefined} onclick={encore} />
       {/if}
     {/if}
 
@@ -220,18 +234,28 @@
       </a>
     {/if}
 
-    <div class="grow"></div>
-    <div class="tiles">
-      <CarteJeu />
-      <StageStrip tile />
-    </div>
+    <span class="lab" use:reveal>Pour le plaisir</span>
+    <div class="sec" use:reveal><CarteJeu /></div>
+    <span class="lab" use:reveal>Ta route</span>
+    <div class="sec" use:reveal><StageStrip tile /></div>
+    {#if chest}{@render ruban()}{/if}
+    <span class="lab" use:reveal>Ta garde-robe</span>
+    <div class="sec" use:reveal><BoutiqueVestiaire /></div>
   {/if}
 </section>
 
 <style>
-  .home { display: flex; flex-direction: column; gap: 14px; min-height: calc(100dvh - var(--tabbar-h) - 48px - env(safe-area-inset-top)); }
-  .head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 4px; }
-  .hello { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  /* Accueil A « Respiration » (lot 20, VALIDÉ le 2026-12-12) : plus d'espace, un petit titre par bloc, ~2 écrans. */
+  .home { display: flex; flex-direction: column; gap: 14px; padding-bottom: 24px; min-height: calc(100dvh - var(--tabbar-h) - 48px - env(safe-area-inset-top)); }
+  .head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 2px; min-height: 44px; }
+  .avatar { width: 44px; height: 44px; flex: none; border-radius: 999px; background: var(--surface); border: 1.5px solid var(--ocre); display: grid; place-items: center; overflow: hidden; }
+  .avatar :global(svg), .avatar :global(img) { margin-top: 12px; }
+  .hello { display: flex; flex-direction: column; gap: 2px; min-width: 0; margin-top: 10px; }
+  .frise { margin-bottom: 20px; }
+  .lab { margin-top: 34px; margin-bottom: -4px; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  .sec { display: flex; flex-direction: column; }
+  .home > .ruban { margin-top: 2px; }
+  .home :global(.fil) { margin-top: 26px; }
   .hello h1 { margin: 0; font-size: 24px; font-weight: 700; }
   .pills { display: flex; gap: 8px; flex: none; }
   .pill { display: flex; align-items: center; gap: 4px; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 10px; font-weight: 700; font-size: 14px; }
@@ -269,6 +293,7 @@
   .bubble::before { content: ''; position: absolute; left: -7px; top: 20px; border-style: solid; border-width: 7px 8px 7px 0; border-color: transparent var(--surface-2) transparent transparent; }
   .b-ro { font-size: 16px; font-weight: 700; }
   .xp { padding-left: 4px; }
+  .atteint { display: block; margin-bottom: 2px; }
   .xp-n { color: var(--text); font-family: var(--font-title); font-size: 17px; }
   .today { display: flex; flex-direction: column; gap: 4px; text-align: left; background: var(--accent-btn); color: #fff; border: 0; border-radius: var(--radius); padding: 18px 20px; box-shadow: 0 4px 0 rgba(0,0,0,.35); cursor: pointer; }
   .t-t { font-family: var(--font-title); font-size: 22px; font-weight: 700; }
@@ -278,5 +303,4 @@
   .m-txt { flex: 1; display: flex; flex-direction: column; gap: 2px; }
   .m-t { font-size: 15px; font-weight: 600; }
   /* En bas, à portée de pouce : Jeu du jour (vert vigne) et étape du voyage. */
-  .tiles { display: flex; gap: 10px; }
 </style>

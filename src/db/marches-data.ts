@@ -24,6 +24,6 @@ export const isPassed = (firstTry: number) => firstTry >= MARCHE_PASS
 /** Prochaine marche du domaine, dans l'ordre du fichier (la dernière reste proposée quand tout est fait). */
 export async function nextMarcheOf(kind: 'gram' | 'conj', base: BarzaDB = db) {
   const passed = await passedMarches(base)
-  const list = kind === 'gram' ? GRAM_MARCHES : CONJ_MARCHES
+  const list: (GramMarche | ConjMarche)[] = kind === 'gram' ? GRAM_MARCHES : CONJ_MARCHES
   return nextMarche(list, passed) ?? list[passed.size % list.length]
 }

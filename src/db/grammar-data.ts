@@ -12,6 +12,7 @@ import { isSkillDue, newSkill, reviewSkill, skillId, type Skill } from '../engin
 import { makeScheduler, Rating } from '../engine/srs'
 import { startOfDay } from '../engine/queue'
 import { XP_BASE, XP_LESSON_BONUS_REASON } from '../engine/xp'
+import { boostField } from '../engine/piment'
 import { db, DEFAULT_PROFILE, DEFAULT_SETTINGS, type BarzaDB } from './db'
 
 const RECENT_DAYS = 30
@@ -59,7 +60,7 @@ export async function countDueLessons(now = new Date(), base: BarzaDB = db): Pro
 export async function recordGramAnswer(q: GramQuestion, verdict: Verdict, answer: string, now = new Date(), base: BarzaDB = db, ms = chrono.take()) {
   const exercise = GRAM_ATTEMPT + q.kind
   await base.transaction('rw', [base.attempts, base.errors], async () => {
-    await base.attempts.add({ itemId: q.exerciseId, exercise, correct: verdict !== 'faux', answer, verdict, expected: q.answer, at: now, ms })
+    await base.attempts.add({ itemId: q.exerciseId, exercise, correct: verdict !== 'faux', answer, verdict, expected: q.answer, at: now, ms, ...boostField(verdict) })
     if (verdict !== 'juste') {
       const id = `${q.exerciseId}|${exercise}${verdict === 'presque' ? '|diacritiques' : ''}`
       const prev = await base.errors.get(id)

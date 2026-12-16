@@ -7,21 +7,40 @@
 // - coffre = 1 objet bonus + parfois des lei (20 à 60) + 1 chance sur 4 d'accessoire + parfois un gel ;
 // - sources des coffres : 1re victoire contre chaque boss, chaque étape du voyage, tous les 7 jours de série ;
 // - boss : 1re victoire = coffre + 40 lei ; ensuite 1 chance sur 3 d'un objet, au plus 1 fois par jour et par boss.
+// v0.16.3 (VALIDÉ par Léo le 2026-12-12) : la potion violette devient « Super potion » (même id 'potion', réserve
+// gardée) ; nouveaux objets : potion verte (+1 cœur, s'il en reste au moins 1), épée (saute une question : ni XP, ni
+// cœur, ni effet sur la note ; partout sauf en boss), sablier et objets piment (voir engine/piment.ts).
 import type { Rng } from './quiz'
 import type { Grade } from './lei'
 
 export type ObjetId = 'potion' | 'plume' | 'bouclier' | 'lanterne' | 'fer'
-export const OBJET_IDS: ObjetId[] = ['potion', 'plume', 'bouclier', 'lanterne', 'fer']
+  | 'potion-verte' | 'epee' | 'sablier' | 'ardei' | 'clochette' | 'aiguille' | 'miroir'
+export const OBJET_IDS: ObjetId[] = ['potion-verte', 'potion', 'plume', 'bouclier', 'lanterne', 'fer', 'epee', 'sablier', 'ardei', 'clochette', 'aiguille', 'miroir']
 
 export const OBJETS: Record<ObjetId, { nom: string; effet: string }> = {
-  potion: { nom: 'Potion violette', effet: '+3 cœurs, si tu en as au moins 1.' },
+  'potion-verte': { nom: 'Potion', effet: '+1 cœur, si tu en as au moins 1.' },
+  potion: { nom: 'Super potion', effet: '+3 cœurs, si tu en as au moins 1.' },
   plume: { nom: 'Plume de résurrection', effet: 'Proposée quand tu n’as plus de cœurs : +5, à la place de la récupération.' },
   bouclier: { nom: 'Bouclier', effet: 'Se lève en début d’exercice : aucun cœur perdu jusqu’à la fin.' },
   lanterne: { nom: 'Lanterne', effet: 'Pendant une question : 2 propositions écartées (ou le début de la réponse). Pas de cœur perdu sur cette question ; note plafonnée à A.' },
   fer: { nom: 'Fer à cheval', effet: 'À armer pendant un exercice : annule ta prochaine erreur. Note plafonnée à S.' },
+  epee: { nom: 'Épée', effet: 'Saute une question : elle ne revient pas, ni XP, ni cœur. Pas en boss.' },
+  sablier: { nom: 'Sablier', effet: 'Un chrono par question (9 s en QCM, 22 s à taper). Temps écoulé = erreur. +50 % d’XP.' },
+  ardei: { nom: 'Ardei iute', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
+  clochette: { nom: 'Clochette', effet: 'Voix seule : le mot roumain n’est pas écrit. +30 % d’XP.' },
+  aiguille: { nom: 'Aiguille', effet: 'Diacritiques exigés : « presque juste » compte faux. +30 % d’XP.' },
+  miroir: { nom: 'Miroir', effet: 'Tout dans le sens français → roumain. +30 % d’XP.' },
 }
 
+/** Familles de la page Objets (maquette N7). */
+export const OBJET_FAMILLES: { titre: string; ids: ObjetId[] }[] = [
+  { titre: 'Pour les cœurs', ids: ['potion-verte', 'potion', 'plume'] },
+  { titre: 'Pour t’aider', ids: ['bouclier', 'lanterne', 'fer', 'epee'] },
+  { titre: 'Pour pimenter (+XP)', ids: ['sablier', 'ardei', 'clochette', 'aiguille', 'miroir'] },
+]
+
 export const POTION_GAIN = 3
+export const POTION_VERTE_GAIN = 1
 export const PLUME_GAIN = 5
 export const BOSS_LEI = 40
 export const REPLAY_LOOT_CHANCE = 1 / 3
@@ -30,7 +49,10 @@ export const CHEST_LEI_CHANCE = 0.6
 export const CHEST_GEL_CHANCE = 0.15
 
 /** Plus l'objet est fort, plus il est rare. */
-const WEIGHTS: Record<ObjetId, number> = { potion: 30, fer: 25, lanterne: 20, bouclier: 15, plume: 10 }
+const WEIGHTS: Record<ObjetId, number> = {
+  'potion-verte': 30, fer: 20, lanterne: 18, epee: 18, potion: 16, sablier: 14, bouclier: 12,
+  ardei: 9, clochette: 9, aiguille: 9, miroir: 9, plume: 8,
+}
 
 export function rollObjet(rng: Rng): ObjetId {
   const total = OBJET_IDS.reduce((n, k) => n + WEIGHTS[k], 0)

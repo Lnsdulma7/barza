@@ -26,6 +26,8 @@ export interface Attempt {
   at: Date
   /** Depuis la v0.12.7 : temps de réflexion (ms, audio exclu) pour la note de fin d'exercice. */
   ms?: number
+  /** Depuis la v0.16.3 : bonus « piment » en % (sablier, ardei iute…) d'une bonne réponse. */
+  boost?: number
 }
 export interface ErrorEntry { id: string; itemId: string; kind: string; count: number; lastAt: Date; note?: string }
 /**
@@ -79,8 +81,8 @@ export interface CanDo { id: string; at: Date; by?: 'app' | 'moi'; off?: boolean
 export interface JournalEntry { id: string; prompt?: string; text: string; correction?: string; createdAt: Date; updatedAt: Date }
 /**
  * Enregistrement de ma voix (shadowing, v0.16.2) : un seul par phrase (id = sentenceRef, le nouvel essai remplace l'ancien).
- * Hors sauvegarde exportée (choix de Léo). `peaks` : silhouette 0-1 pour l'affichage, `ms` : durée,
- * `stars` : mon avis sur l'essai (1-5), indicatif, jamais compté dans la progression.
+ * Hors sauvegarde exportée (choix de Léo). `peaks` : silhouette 0-1 pour l'affichage, `ms` : durée.
+ * `stars` : ancienne auto-évaluation (v0.16.2, retirée en v0.16.3), ignorée.
  */
 export interface Recording { id: string; sentenceRef: string; audio: Blob; at: Date; peaks?: number[]; ms?: number; tries?: number; stars?: number }
 export interface Settings {

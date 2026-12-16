@@ -10,8 +10,8 @@ import {
 } from '../src/engine/marches'
 
 const file = marches as MarchesFile
-const lessons = new Set((gram as { items: { type: string; id: string }[] }).items.filter((i) => i.type === 'lesson').map((i) => i.id))
-const verbs = new Map((conj as { items: VerbItem[] }).items.filter((i) => i.type === 'verb').map((v) => [v.id, v]))
+const lessons = new Set((gram as unknown as { items: { type: string; id: string }[] }).items.filter((i) => i.type === 'lesson').map((i) => i.id))
+const verbs = new Map((conj as unknown as { items: VerbItem[] }).items.filter((i) => i.type === 'verb').map((v) => [v.id, v]))
 const rng = () => seededRng(42)
 
 describe('contenu des marches', () => {
