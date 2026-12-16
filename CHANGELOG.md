@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.16.4 — 2026-12-13
+
+Nouveaux objets bonus, d'après les maquettes N1 à N7 et les choix de Léo (sablier serré, temps écoulé = erreur normale, +50 % d'XP, épée partout sauf en boss, 4 objets piment).
+
+- La potion violette s'appelle désormais « Super potion » (+3 cœurs). Même objet : la réserve est gardée.
+- Potion (verte) : +1 cœur, s'il en reste au moins 1. À boire depuis la page Objets.
+- Épée : saute la question affichée. Elle ne revient pas : ni XP, ni cœur perdu, ni effet sur la note. Quiz, grammaire, conjugaison (tableau, roulette, choix du temps) ; jamais en boss ni en sprint.
+- Bouton « Pimenter » dans la barre d'objets, avant la 1re réponse : on allume le sablier et les objets piment. Chaque objet allumé est retiré du sac, et chaque bonne réponse rapporte le bonus (cumul plafonné à +100 %, ligne « Bonus piment » en fin d'exercice). Jamais en boss.
+  - Sablier (+50 %) : un chrono par question, 9 s pour un QCM, 22 s à taper, 18 s en grammaire, 8 s par case de tableau, 10 s pour une autre forme ; la voix ne compte pas. Temps écoulé = erreur normale, -1 cœur (sauf bouclier ou fer à cheval).
+  - Ardei iute (+50 %, quiz) : tout à taper, aucun choix proposé.
+  - Clochette (+30 %, quiz) : voix seule, le mot roumain n'est pas écrit et se lit tout seul.
+  - Aiguille (+30 %, quiz, grammaire, conjugaison) : diacritiques exigés, « presque juste » compte faux.
+  - Miroir (+30 %, quiz) : tout dans le sens français → roumain.
+- Page Objets (N7) : objets rangés en 3 familles (pour les cœurs, pour t'aider, pour pimenter) ; le texte de fin sur la façon de gagner des objets est retiré.
+- Les nouveaux objets tombent des boss et des coffres comme les autres ; la potion verte est la plus fréquente. Icônes pixel 16×16.
+
 ## 0.16.3 — 2026-12-13
 
 Retours d'exercice plus vivants (demande de Léo du 2026-12-12 ; choix : cœurs rendus à 75 %, pack de vibrations complet, consigne en bulle de Barza).

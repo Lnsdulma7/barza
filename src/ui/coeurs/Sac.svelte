@@ -1,21 +1,14 @@
 <script lang="ts">
-  // H6 / O4 · Cœurs et objets : coffres pas encore ouverts, objets bonus avec leur nombre, potion à boire ici.
+  // H6 / O4 / N7 · Cœurs et objets : coffres pas encore ouverts, objets bonus rangés par famille (v0.16.3), potions à boire ici.
   import { onMount } from 'svelte'
   import SubHead from '../progress/SubHead.svelte'
   import CoeursLigne from './CoeursLigne.svelte'
   import { heartsLive, hhmm, objetIcon } from './store'
   import { inventoryLive } from '../objets/session.svelte'
   import { drink, syncChests } from '../../db/objets-data'
-  import { count, type ObjetId } from '../../engine/objets'
+  import { count, OBJET_FAMILLES, OBJETS } from '../../engine/objets'
   import { feedback } from '../sfx'
 
-  const OBJETS: { id: ObjetId; nom: string; effet: string }[] = [
-    { id: 'potion', nom: 'Potion violette', effet: '+3 cœurs, si tu en as encore au moins 1.' },
-    { id: 'plume', nom: 'Plume de résurrection', effet: 'Proposée quand tu n’as plus de cœurs.' },
-    { id: 'bouclier', nom: 'Bouclier', effet: 'Se lève en début d’exercice : aucun cœur perdu jusqu’à la fin.' },
-    { id: 'lanterne', nom: 'Lanterne', effet: 'Pendant une question : 2 propositions écartées (ou la 1re lettre). Note plafonnée à A.' },
-    { id: 'fer', nom: 'Fer à cheval', effet: 'À armer pendant un exercice : annule ta prochaine erreur.' },
-  ]
   let h = $derived($heartsLive)
   let inv = $derived($inventoryLive)
   let busy = $state(false)
@@ -23,14 +16,14 @@
 
   onMount(() => { void syncChests() })
 
-  async function boire() {
+  async function boire(k: 'potion' | 'potion-verte') {
     if (busy) return
     busy = true
-    const n = await drink('potion')
+    const n = await drink(k)
     busy = false
     if (n !== undefined) {
       feedback('objectif')
-      msg = `Potion bue : ${n} cœurs.`
+      msg = `${OBJETS[k].nom} bue : ${n} cœur${n > 1 ? 's' : ''}.`
     }
   }
 </script>
@@ -51,17 +44,19 @@
       <a class="btn primary act" href={`#/profil/coffre/${encodeURIComponent(c.key)}`}>Ouvrir</a>
     </div>
   {/each}
-  {#each OBJETS as o (o.id)}
-    {@const n = count(inv, o.id)}
-    <div class="card obj" class:off={n === 0}>
-      <span class="ico"><img src={objetIcon(o.id)} alt="" width="30" height="30" /></span>
-      <span class="txt"><b>{o.nom} <span class="ocre">×{n}</span></b><span class="s13">{o.effet}</span></span>
-      {#if o.id === 'potion' && n > 0 && h && h.count >= 1 && h.count < 10}
-        <button class="btn primary act" disabled={busy} onclick={boire}>Boire</button>
-      {/if}
-    </div>
+  {#each OBJET_FAMILLES as f (f.titre)}
+    <h2 class="fam">{f.titre}</h2>
+    {#each f.ids as id (id)}
+      {@const n = count(inv, id)}
+      <div class="card obj" class:off={n === 0}>
+        <span class="ico"><img src={objetIcon(id)} alt="" width="30" height="30" /></span>
+        <span class="txt"><b>{OBJETS[id].nom} <span class="ocre">×{n}</span></b><span class="s13">{OBJETS[id].effet}</span></span>
+        {#if (id === 'potion' || id === 'potion-verte') && n > 0 && h && h.count >= 1 && h.count < 10}
+          <button class="btn primary act" disabled={busy} onclick={() => boire(id as 'potion' | 'potion-verte')}>Boire</button>
+        {/if}
+      </div>
+    {/each}
   {/each}
-  <p class="muted s13 note">Les objets se gagnent contre les boss et dans les coffres (1re victoire contre un boss, chaque étape du voyage, tous les 7 jours de série). Au-delà de 5 cœurs : jeu du jour (+1) et objets, jusqu’à 10. Les révisions ne coûtent jamais de cœur.</p>
 </section>
 
 <style>
@@ -77,5 +72,5 @@
   .ocre { color: var(--ocre); }
   .ok { margin: 0; color: var(--ocre); }
   .s13 { font-size: 13px; line-height: 1.4; }
-  .note { margin: 4px 0 0; }
+  .fam { margin: 10px 0 0; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
 </style>

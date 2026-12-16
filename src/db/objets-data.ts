@@ -6,7 +6,7 @@ import { add, initial, regen } from '../engine/hearts'
 import { CATALOGUE } from '../engine/boutique'
 import { GRAM_BOSS_BY_ID, bossAchievement } from '../engine/boss'
 import {
-  addObjet, bossReward, chestKeyBoss, chestKeyEtape, chestKeySerie, count, EMPTY_INVENTORY, PLUME_GAIN, POTION_GAIN,
+  addObjet, bossReward, chestKeyBoss, chestKeyEtape, chestKeySerie, count, EMPTY_INVENTORY, PLUME_GAIN, POTION_GAIN, POTION_VERTE_GAIN,
   rollChest, takeObjet, type BossReward, type ChestContent, type ChestRef, type Inventory, type ObjetId,
 } from '../engine/objets'
 import { seededRng, type Rng } from '../engine/quiz'
@@ -120,16 +120,16 @@ export async function useObjet(k: ObjetId, base: BarzaDB = db): Promise<boolean>
   return ok
 }
 
-/** Potion : +3 cœurs, seulement s'il en reste au moins 1. Plume : +5 (à 0 cœur). Renvoie les cœurs après. */
-export async function drink(k: 'potion' | 'plume', now = Date.now(), base: BarzaDB = db): Promise<number | undefined> {
+/** Super potion (+3) et potion verte (+1) : seulement s'il reste au moins 1 cœur. Plume : +5 (à 0 cœur). Renvoie les cœurs après. */
+export async function drink(k: 'potion' | 'potion-verte' | 'plume', now = Date.now(), base: BarzaDB = db): Promise<number | undefined> {
   return base.transaction('rw', base.profile, async () => {
     const p = await base.profile.get('me')
     if (!p) return undefined
     const inv = { ...EMPTY_INVENTORY, ...p.objets }
     const h = regen(p.hearts ?? initial(now), now)
     if (count(inv, k) <= 0) return undefined
-    if (k === 'potion' && h.count < 1) return undefined
-    const next = add(h, k === 'potion' ? POTION_GAIN : PLUME_GAIN, now)
+    if (k !== 'plume' && h.count < 1) return undefined
+    const next = add(h, k === 'potion' ? POTION_GAIN : k === 'potion-verte' ? POTION_VERTE_GAIN : PLUME_GAIN, now)
     await base.profile.update('me', { hearts: next, objets: takeObjet(inv, k)! })
     return next.count
   })

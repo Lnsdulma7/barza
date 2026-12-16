@@ -4,6 +4,7 @@ import { chrono } from '../engine/chrono'
 import { attemptKind, choiceExercisesOf, conjSkillId, tableRating, verbsOf, type FormPrompt, type Slot, type TenseId } from '../engine/conj'
 import type { Verdict } from '../engine/quiz'
 import { dueNow, newSkill, reviewSkill, Rating, type Skill } from '../engine/skills'
+import { boostField } from '../engine/piment'
 import { db, DEFAULT_SETTINGS, type BarzaDB } from './db'
 
 export async function loadConjContext(base: BarzaDB = db) {
@@ -21,7 +22,7 @@ export async function loadConjContext(base: BarzaDB = db) {
 export type ConjContext = Awaited<ReturnType<typeof loadConjContext>>
 
 async function logAnswer(base: BarzaDB, verbId: string, kind: string, verdict: Verdict, answer: string, expected: string, now: Date, ms?: number) {
-  await base.attempts.add({ itemId: verbId, exercise: kind, correct: verdict !== 'faux', answer, verdict, expected, at: now, ms })
+  await base.attempts.add({ itemId: verbId, exercise: kind, correct: verdict !== 'faux', answer, verdict, expected, at: now, ms, ...boostField(verdict) })
   if (verdict !== 'juste') {
     const id = `${verbId}|${kind}${verdict === 'presque' ? '|diacritiques' : ''}`
     const prev = await base.errors.get(id)
