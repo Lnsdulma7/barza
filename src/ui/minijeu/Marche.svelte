@@ -126,20 +126,20 @@
 
   {#if verdict === 'faux'}
     <div class="grow"></div>
-    <div class="corr bad" role="status">
-      <b lang={title?.lang}>{title?.text} · il fallait rendre {unit(change(c))}</b>
+    <div class="feedback faux" role="status">
+      <span class="v-title" lang={title?.lang}>{title?.text} · il fallait rendre {unit(change(c))}</span>
       <span lang="ro" class="s14">{c.paid} − {c.price} = <b>{leiRo(change(c))}</b></span>
       {#if marcheHint(c)}<span class="muted s13">{marcheHint(c)}</span>{/if}
       <button class="tab-link" onclick={() => (tableau = true)}>Revoir les nombres (tableau)</button>
+      <button class="btn block" onclick={next}>{i + 1 >= MARCHE_CLIENTS ? 'Voir le résultat' : 'Client suivant'}</button>
     </div>
-    <button class="btn block" onclick={next}>{i + 1 >= MARCHE_CLIENTS ? 'Voir le résultat' : 'Client suivant'}</button>
   {:else if verdict === 'juste'}
     <div class="grow"></div>
-    <div class="corr good" class:exc={title?.tone === 'excellent'} role="status">
-      <b><span lang={title?.lang}>{title?.text}</span> {unit(change(c))}</b>
+    <div class="feedback" class:excellent={title?.tone === 'excellent'} role="status">
+      <span class="v-title"><span lang={title?.lang}>{title?.text}</span> {unit(change(c))}</span>
       <span lang="ro" class="s14">{leiRo(change(c))}</span>
+      <button class="btn block" onclick={next}>{i + 1 >= MARCHE_CLIENTS ? 'Voir le résultat' : 'Client suivant'}</button>
     </div>
-    <button class="btn block" onclick={next}>{i + 1 >= MARCHE_CLIENTS ? 'Voir le résultat' : 'Client suivant'}</button>
   {:else}
     <span class="muted s12">Le prix n’est jamais écrit en chiffres : écoute ou lis, puis rends la monnaie. <button class="tab-link inline" onclick={() => (tableau = true)}>Tableau des nombres</button></span>
     <div class="coins">
@@ -189,15 +189,10 @@
   .clear { flex: 0 0 120px; min-height: 60px; }
   .go { flex: 1; min-height: 60px; }
   .btn:disabled { opacity: .5; }
-  .corr { background: var(--surface); border-left: 3px solid var(--accent); border-radius: 8px; padding: 10px 14px; display: flex; flex-direction: column; gap: 4px; }
-  .corr.good { border-left-color: var(--juste); }
-  .corr.good b { color: var(--juste); }
-  .corr.exc { border-left-color: var(--excellent); }
-  .corr.exc b { color: var(--excellent); }
   .tab-link { align-self: flex-start; background: none; border: 0; padding: 6px 0 0; min-height: 36px; color: var(--ocre); font: inherit; font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
   .tab-link.inline { padding: 0; min-height: 0; font-size: 12px; }
-  .react { align-self: flex-start; margin-left: 84px; margin-top: -6px; background: color-mix(in srgb, var(--juste) 18%, var(--surface-2)); border: 1px solid color-mix(in srgb, var(--juste) 50%, var(--line)); border-radius: 4px 12px 12px 12px; padding: 6px 12px; animation: say .3s cubic-bezier(.2, 1.6, .4, 1); }
-  .react.bad { background: color-mix(in srgb, var(--accent) 14%, var(--surface-2)); border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
+  .react { align-self: flex-start; margin-left: 84px; margin-top: -6px; background: color-mix(in srgb, var(--juste) 18%, var(--surface-2)); border-radius: 4px 12px 12px 12px; padding: 6px 12px; animation: say .3s cubic-bezier(.2, 1.6, .4, 1); }
+  .react.bad { background: color-mix(in srgb, var(--accent) 14%, var(--surface-2)); }
   .react .b { font-weight: 700; font-size: 15px; }
   .fox.hop { animation: hop .6s cubic-bezier(.3, 1.6, .5, 1); }
   .fox.sad { animation: shake .45s; }

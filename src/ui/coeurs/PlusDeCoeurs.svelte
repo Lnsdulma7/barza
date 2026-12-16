@@ -159,15 +159,15 @@
       </div>
       <div class="grow"></div>
       {#if verdict}
-        <div class="panel" class:bad-panel={verdict === 'faux'} role="status">
+        <div class="feedback" class:faux={verdict === 'faux'} role="status">
           {#if verdict === 'faux'}
             <b lang={title?.lang}>{title?.text}</b> Réponse : <span lang={cur.q.kind === 'qcm-ro-fr' ? undefined : 'ro'}>{cur.q.answer}</span>.
             {faults > RECOVERY_FAULTS ? ' Deuxième faute : la récupération s’arrête là.' : ' C’était ta faute permise.'}
           {:else}
             <b lang={title?.lang}>{title?.text}</b> {left > 0 ? `Encore ${left} question${left > 1 ? 's' : ''}.` : 'C’était la dernière.'}
           {/if}
+          <button class="btn block big" disabled={busy} onclick={next}>Continuer</button>
         </div>
-        <button class="btn block big" disabled={busy} onclick={next}>Continuer</button>
       {/if}
     </section>
   {:else if phase === 'gagne'}
@@ -239,12 +239,11 @@
   .step.ko { background: var(--accent); }
   .r-sub { display: flex; justify-content: space-between; gap: 12px; }
   .choices { display: flex; flex-direction: column; gap: 10px; margin-top: 8px; }
-  .choice { min-height: 52px; text-align: left; padding: 0 16px; border-radius: var(--radius); background: var(--surface); border: 1.5px solid var(--line); color: var(--text); font-size: 16px; font-weight: 600; cursor: pointer; }
+  .choice { min-height: 54px; text-align: left; padding: 0 16px; border-radius: 18px; background: var(--surface); border: 0; color: var(--text); font-size: 16px; font-weight: 600; cursor: pointer; box-shadow: 0 10px 24px -10px rgba(0,0,0,.65); }
   .choice:disabled { cursor: default; }
-  .choice.sel, .choice.right { border-color: var(--ocre); }
-  .choice.wrong { border-color: var(--accent); }
-  .panel { padding: 10px 14px; border-left: 3px solid var(--ocre); background: var(--surface); border-radius: 8px; font-size: 14px; }
-  .panel.bad-panel { border-left-color: var(--accent); }
+  .choice.sel { background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--accent-soft); }
+  .choice.right { background: color-mix(in srgb, var(--juste) 24%, var(--surface)); color: var(--juste); }
+  .choice.wrong { background: color-mix(in srgb, var(--accent) 22%, var(--surface)); color: var(--accent-soft); }
   .grow { flex: 1; }
   .center-col { align-items: center; text-align: center; }
   .center-col .btn, .center-col .later { align-self: stretch; }
