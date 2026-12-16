@@ -60,8 +60,10 @@
   import Onboarding from './ui/onboarding/Onboarding.svelte'
   import Ouverture from './ui/splash/Ouverture.svelte'
   import { checkOnboarding, onboarding } from './ui/onboarding/state.svelte'
+  import { refundRetired } from './db/lei-data'
 
   checkOnboarding()
+  void refundRetired()
   startLook()
 
   // Pendant une session de révision, pas de barre d'onglets (maquette R1).

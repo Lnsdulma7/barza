@@ -82,8 +82,24 @@ const LABEL: Record<string, string> = {
   'lei:coffre': 'Trouvé dans un coffre',
   'lei:succes': 'Succès débloqué',
   'lei:histoire': 'Histoire lue',
+  'lei:remboursement': 'Objet retiré de la boutique : remboursé',
 }
 const toGain = (e: XpEntry): LeiGain => ({ reason: e.reason, amount: e.amount, label: LABEL[e.reason] ?? e.reason })
+
+/** Objets retirés de la boutique (décors d'accueil, 2026-12-16) : chaque achat déjà fait est remboursé une seule fois. */
+const RETIRED_PREFIXES = ['decor:']
+
+/** Rembourse les objets retirés (ligne `lei:remboursement` positive, clé unique par objet). Renvoie le total remboursé. */
+export async function refundRetired(base: BarzaDB = db): Promise<number> {
+  const log = (await base.xpLog.toArray()).filter(isLei)
+  const keys = new Set(log.map((e) => e.key))
+  const rows: XpEntry[] = log
+    .filter((e) => e.reason === 'lei:achat' && e.itemId && RETIRED_PREFIXES.some((p) => e.itemId!.startsWith(p)) && !keys.has(`remboursement:${e.itemId}`))
+    .map((e) => ({ at: new Date(), amount: -e.amount, reason: 'lei:remboursement', itemId: e.itemId, key: `remboursement:${e.itemId}` }))
+  if (!rows.length) return 0
+  const added = await addOnce(rows, base)
+  return added.reduce((n, r) => n + r.amount, 0)
+}
 
 /** Bonus hors exercices : objectif du jour, série (tous les 7 jours), étapes et paliers déjà fêtés. */
 export async function syncLeiBonuses(now = new Date(), base: BarzaDB = db): Promise<LeiGain[]> {

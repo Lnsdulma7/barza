@@ -3,18 +3,18 @@
 // titre 150, accessoire 350, frise 500, timbre 700, thème 1 600, gel 300 (un seul acheté en réserve).
 // Jamais de contenu d'apprentissage ni d'objet bonus de boss en vente (cartes validées).
 
-import { BULLES, CADRES, CONFETTIS, CRIS_BOUTIQUE, DECORS, TENUES, THEME_VARA } from '../ui/cosmetiques'
+import { BULLES, CADRES, CONFETTIS, CRIS_BOUTIQUE, TENUES, THEME_VARA } from '../ui/cosmetiques'
 
 export const CADRE_COULEURS = { brode: ['#EF6A5C', '#E9B872', '#17120F'], dore: ['#E9B872', '#f6d38a', '#17120F'], vigne: ['#3A6446', '#A9DDB0', '#17120F'] }
 export const BULLE_COULEURS = { papier: ['#f6eee4', '#d9ccb8', '#24160f'], brodee: ['#2D2420', '#EF6A5C', '#F6EEE4'], bois: ['#6e452c', '#E9B872', '#F6EEE4'] }
 
-export type Rayon = 'cigogne' | 'theme' | 'frise' | 'sons' | 'titre' | 'utile' | 'decor' | 'confettis' | 'allies' | 'cri' | 'cadre' | 'bulle'
+export type Rayon = 'cigogne' | 'theme' | 'frise' | 'sons' | 'titre' | 'utile' | 'confettis' | 'allies' | 'cri' | 'cadre' | 'bulle'
 export type Emplacement =
   | 'accessoire' | 'theme' | 'frise' | 'timbre' | 'titre'
-  // Lot 20 (8 rayons, VALIDÉS le 2026-12-12) : décor d'accueil, confettis, cris, cadre, bulle, tenues des alliés.
-  | 'decor' | 'confettis' | 'cri' | 'cadre' | 'bulle' | 'tenue_lilia' | 'tenue_nicu' | 'tenue_bunica'
+  // Lot 20 (VALIDÉ le 2026-12-12) : confettis, cris, cadre, bulle, tenues des alliés. Les décors d'accueil ont été retirés (2026-12-16).
+  | 'confettis' | 'cri' | 'cadre' | 'bulle' | 'tenue_lilia' | 'tenue_nicu' | 'tenue_bunica'
 /** Emplacements qui se portent ou se retirent (« Aucun » possible) ; les autres ont toujours un réglage de départ. */
-export const OPTIONNELS: Emplacement[] = ['accessoire', 'titre', 'decor', 'confettis', 'cri', 'cadre', 'bulle', 'tenue_lilia', 'tenue_nicu', 'tenue_bunica']
+export const OPTIONNELS: Emplacement[] = ['accessoire', 'titre', 'confettis', 'cri', 'cadre', 'bulle', 'tenue_lilia', 'tenue_nicu', 'tenue_bunica']
 
 export interface Objet {
   id: string
@@ -54,7 +54,6 @@ export const CATALOGUE: Objet[] = [
   { id: 'acc:batista', rayon: 'cigogne', slot: 'accessoire', value: 'batista', nom: 'Batistă brodée', desc: 'Un mouchoir brodé au point de croix, glissé sous l’aile.', prix: 350, icone: 'batista' },
   { id: 'acc:spice', rayon: 'cigogne', slot: 'accessoire', value: 'spice', nom: 'Coroniță d’épis', desc: 'Une couronne d’épis de blé, comme à la moisson.', prix: 350, icone: 'spice' },
   { id: 'theme:vara', rayon: 'theme', slot: 'theme', value: 'vara', nom: THEME_VARA.nom, desc: THEME_VARA.desc, prix: 1600, nuancier: THEME_VARA.nuancier },
-  ...(['cricova', 'soroca', 'orhei'] as const).map((d): Objet => ({ id: `decor:${d}`, rayon: 'decor', slot: 'decor', value: d, nom: DECORS[d].nom, desc: `${DECORS[d].desc} Derrière Barza, sur l’accueil.`, prix: 800, icone: `decor-${d}` })),
   ...(['pommier', 'raisin', 'flocons'] as const).map((c): Objet => ({ id: `confettis:${c}`, rayon: 'confettis', slot: 'confettis', value: c, nom: CONFETTIS[c].nom, desc: CONFETTIS[c].desc, prix: 450, nuancier: CONFETTIS[c].couleurs.slice(0, 3) })),
   ...(['lilia', 'nicu', 'bunica'] as const).map((a): Objet => ({ id: `tenue:${a}`, rayon: 'allies', slot: `tenue_${a}` as Emplacement, value: a, nom: TENUES[a].nom, desc: `${TENUES[a].desc} Visible dans toutes les scènes.`, prix: 600, icone: a === 'lilia' ? 'ie' : a === 'nicu' ? 'caciula' : 'tenue' })),
   ...(['rafale', 'fluier', 'trille'] as const).map((c): Objet => ({ id: `cri:${c}`, rayon: 'cri', slot: 'cri', value: c, nom: CRIS_BOUTIQUE[c].nom, desc: `${CRIS_BOUTIQUE[c].desc} Quand tu touches Barza.`, prix: 400, icone: c === 'rafale' ? 'notes' : 'fluier' })),
