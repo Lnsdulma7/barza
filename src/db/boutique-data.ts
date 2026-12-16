@@ -23,7 +23,7 @@ export interface ShopContext {
   /** Lei gagnés par jour, en moyenne sur 7 jours (estimation « encore X jours »). */
   perDay: number
   accessory?: string
-  look: { theme: string; frise: string; timbre: string; titre?: string }
+  look: { theme: string; frise: string; timbre: string; titre?: string; decor?: string; confettis?: string; cri?: string; cadre?: string; bulle?: string; tenue_lilia?: string; tenue_nicu?: string; tenue_bunica?: string }
 }
 
 export async function loadShop(now = new Date(), base: BarzaDB = db): Promise<ShopContext> {

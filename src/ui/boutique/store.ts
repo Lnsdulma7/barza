@@ -7,6 +7,12 @@ export const shopLive = () => liveQuery(() => loadShop())
 export const RAYONS = [
   { id: 'tout', label: 'Tout' },
   { id: 'cigogne', label: 'Cigogne' },
+  { id: 'allies', label: 'Alliés' },
+  { id: 'decor', label: 'Décors' },
+  { id: 'confettis', label: 'Confettis' },
+  { id: 'cri', label: 'Cris' },
+  { id: 'cadre', label: 'Cadres' },
+  { id: 'bulle', label: 'Bulles' },
   { id: 'theme', label: 'Thèmes' },
   { id: 'frise', label: 'Frises' },
   { id: 'sons', label: 'Sons' },

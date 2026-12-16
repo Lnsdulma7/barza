@@ -1,5 +1,7 @@
 // Confettis en salve, lancés d'un point de l'écran (v0.16.3) : « Excellent » au clic sur Valider, combos.
 // Canvas posé par-dessus la page le temps de la salve, puis retiré. Rien si l'animation est réduite.
+import { CONFETTIS, type ConfettisId } from '../cosmetiques'
+import { lookNow } from '../look'
 const COLS = ['#b48ce6', '#e9b872', '#f6eee4', '#ef6a5c', '#8fc489', '#8fcbea']
 
 export function reducedMotion(): boolean {
@@ -16,8 +18,15 @@ export function originOf(el?: Element | null): { x: number; y: number } {
   return { x: innerWidth / 2, y: innerHeight - 110 }
 }
 
-export function confetti(at: { x: number; y: number } = originOf(), n = 70, colors = COLS): void {
+/** Couleurs et forme des confettis : ceux du vestiaire s'ils sont portés, sinon les habituels. */
+export function confettiStyle(base = COLS, forced?: string): { colors: string[]; round: boolean } {
+  const c = CONFETTIS[(forced ?? lookNow().confettis) as ConfettisId]
+  return c ? { colors: c.couleurs, round: c.rond } : { colors: base, round: false }
+}
+
+export function confetti(at: { x: number; y: number } = originOf(), n = 70, base = COLS, forced?: string): void {
   if (reducedMotion()) return
+  const { colors, round } = confettiStyle(base, forced)
   const c = document.createElement('canvas')
   c.setAttribute('aria-hidden', 'true')
   c.style.cssText = 'position:fixed;inset:0;width:100vw;height:100dvh;pointer-events:none;z-index:50'
@@ -48,7 +57,7 @@ export function confetti(at: { x: number; y: number } = originOf(), n = 70, colo
     for (const p of parts) {
       p.vy += 0.32; p.vx *= 0.985; p.x += p.vx; p.y += p.vy; p.r += p.vr
       ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.r); ctx.fillStyle = p.col
-      ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h * Math.abs(Math.cos(p.r * 2)) + 1); ctx.restore()
+      if (round) { ctx.beginPath(); ctx.arc(0, 0, p.w * 0.55, 0, Math.PI * 2); ctx.fill() } else ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h * Math.abs(Math.cos(p.r * 2)) + 1); ctx.restore()
     }
     if (age < 1.7) requestAnimationFrame(step)
     else c.remove()

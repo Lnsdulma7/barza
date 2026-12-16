@@ -68,8 +68,8 @@ export const TENUES: Record<TenueId, { nom: string; desc: string; regles: Recolo
     { from: '#e2512f', to: '#a8202b', alt: '#E9B872', motif: (x, y) => (y === 21 || y === 24) && (x + y) % 2 === 0 },
   ] },
   nicu: { nom: 'Căciulă de Nicu', desc: 'Bonnet d’agneau noir à la place de sa casquette grise.', regles: [
-    { from: '#6e6668', to: '#3a3433', alt: '#55494a', rows: [0, 8], motif: (x, y) => (x + y) % 2 === 0 },
-    { from: '#5e5552', to: '#55494a', rows: [0, 8] },
+    { from: '#6e6668', to: '#241d1f', alt: '#3a3033', rows: [0, 8], motif: (x, y) => (x + y) % 2 === 0 },
+    { from: '#5e5552', to: '#3a3033', rows: [0, 8] },
     { from: '#4a4446', to: '#2a2223', rows: [0, 9] },
   ] },
   bunica: { nom: 'Tablier de fête de bunica', desc: 'Tablier rouge brodé, celui du dimanche.', regles: [
