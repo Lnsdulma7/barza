@@ -3,8 +3,14 @@
   // bulle de dialogue sobre dessous, puis jauge d'XP « fine et lumineuse » (corail, ocre doré à l'objectif).
   // La scène suit l'heure du téléphone (jour, crépuscule du matin, crépuscule du soir, nuit) ; une seule est chargée.
   import { onMount } from 'svelte'
+  import { liveQuery } from 'dexie'
+  import { db } from '../../db/db'
   import { momentAt, type Moment } from '../../engine/moment'
+  import { isMartie } from '../../engine/succes'
+  import { ACCESSOIRES } from '../accessoires'
+  import { cri } from '../sfx'
   import { lookLive } from '../look'
+  import { dressScene } from './accessory'
   import './feu.css'
 
   let { today, goal, reached, bubble, streakText }: { today: number; goal: number; reached: boolean; bubble: string[]; streakText: string } = $props()
@@ -36,15 +42,52 @@
     return () => clearInterval(t)
   })
 
+  // Accessoire porté (Profil / Vestiaire) : posé sur la cigogne de la scène. Le mărțișor ne se porte qu'en mars.
+  const profile = liveQuery(() => db.profile.get('me'))
+  let worn = $derived($profile?.accessory)
+  let acc = $derived(worn === 'martisor' && !isMartie(new Date()) ? undefined : worn)
+  let calque = $derived(acc && acc in ACCESSOIRES ? ACCESSOIRES[acc as keyof typeof ACCESSOIRES].calque : undefined)
+  let html = $derived(dressScene(svg, calque))
+
+  // Toucher Barza : elle saute, claque du bec (cri) et répond dans la bulle quelques secondes.
+  const REACTIONS: string[][] = [
+    ['Mă gâdili!', 'Tu me chatouilles !'],
+    ['Au!', 'Aïe, pas si fort !'],
+    ['Mi-e bine lângă foc.', 'On est bien près du feu.'],
+    ['Încă o frază?', 'Encore une phrase ?'],
+  ]
+  let poke = $state(false)
+  let reaction = $state<string[] | null>(null)
+  let last = -1
+  let timer: ReturnType<typeof setTimeout> | undefined
+  let pokeTimer: ReturnType<typeof setTimeout> | undefined
+  function touch() {
+    cri()
+    poke = false
+    requestAnimationFrame(() => (poke = true))
+    clearTimeout(pokeTimer)
+    pokeTimer = setTimeout(() => (poke = false), 600)
+    let i = Math.floor(Math.random() * REACTIONS.length)
+    if (i === last) i = (i + 1) % REACTIONS.length
+    last = i
+    reaction = REACTIONS[i]
+    clearTimeout(timer)
+    timer = setTimeout(() => (reaction = null), 4000)
+  }
+  let said = $derived(reaction ?? bubble)
+
   let pct = $derived(Math.max(0, Math.min(100, goal > 0 ? (today / goal) * 100 : 0)))
   let done = $derived(reached || (goal > 0 && today >= goal))
 </script>
 
 <div class="feu" role="group" aria-label="Barza assise près du feu, {LABELS[moment]}">
-  <div class="scn" aria-hidden="true">{@html svg}</div>
+  <div class="scn" class:poke>
+    <div class="art" aria-hidden="true">{@html html}</div>
+    <button class="hit" aria-label="Barza. Touche-la pour qu’elle réagisse." onclick={touch}></button>
+  </div>
   <div class="rpg" class:bulle-papier={$lookLive.bulle === 'papier'} class:bulle-brodee={$lookLive.bulle === 'brodee'} class:bulle-bois={$lookLive.bulle === 'bois'}>
     <span class="nom">Barza</span>
-    <p><b lang="ro">{bubble[0]}</b> {bubble[1]}</p>
+    <p aria-live="polite"><b lang="ro">{said[0]}</b> {said[1]}</p>
   </div>
   <div class="xpbox" class:done style="--p:{pct}%">
     <div class="top">
@@ -59,7 +102,15 @@
 <style>
   .feu { display: flex; flex-direction: column; padding: 2px 0 4px; }
   /* Réserve la hauteur pendant le chargement de la scène (pas de saut de page). */
-  .scn { line-height: 0; border-radius: 10px; overflow: hidden; aspect-ratio: 120 / 84; background: var(--surface); }
+  .scn { position: relative; line-height: 0; border-radius: 10px; overflow: hidden; aspect-ratio: 120 / 84; background: var(--surface); }
+  /* Zone tactile sur Barza (35 % à 62 % de large, 39 % à 79 % de haut dans la scène de 120 × 84). */
+  .hit { position: absolute; left: 33%; top: 37%; width: 31%; height: 44%; background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .hit:focus-visible { outline: 2px solid var(--ocre); outline-offset: -2px; border-radius: 8px; }
+  /* Saut « par à-coups », comme le reste de la scène. */
+  .poke :global(.stork) { animation: feu-poke .5s steps(1) 1 !important; }
+  :global(:root.reduce-motion) .poke :global(.stork) { animation: none !important; }
+  @media (prefers-reduced-motion: reduce) { .poke :global(.stork) { animation: none !important; } }
+  @keyframes feu-poke { 0% { transform: translateY(0); } 15% { transform: translateY(-4px); } 35% { transform: translateY(0); } 50% { transform: translateY(-2px); } 70%, 100% { transform: translateY(0); } }
   .scn :global(svg.sc) { width: 100%; height: auto; display: block; image-rendering: pixelated; }
   .rpg { position: relative; margin: 18px 8px 0; padding: 11px 14px; background: var(--surface); color: var(--text); font: 400 13px/1.45 var(--font-title);
     box-shadow: 0 -2px 0 var(--line), 0 2px 0 var(--line), -2px 0 0 var(--line), 2px 0 0 var(--line); }
