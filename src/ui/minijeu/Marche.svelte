@@ -6,7 +6,11 @@
   import { buildMarche, change, COINS, confusable, leiRo, MARCHE_CLIENTS, MARCHE_GOAL, marcheHint, marcheWon, numberRo, type Client } from '../../engine/minijeu'
   import { answerFeedback } from '../sfx'
   import { canSpeak, speakRo, stopSpeech } from '../speech'
-  import { jeuIcon, vulpita, type Retenir } from './assets'
+  import { verdictTitle, type Title } from '../../engine/praise'
+  import { jeuIcon, vulpita, type Humeur, type Retenir } from './assets'
+  import TableauNombres from './TableauNombres.svelte'
+  import ComboFete from '../xp/ComboFete.svelte'
+  import { isComboMilestone } from '../../engine/praise'
 
   let { onend, onquit }: {
     onend: (r: { won: boolean; sub: string; retenir: Retenir[] }) => void
@@ -19,6 +23,17 @@
   let sel = $state<Record<number, number>>({})
   let verdict = $state<'juste' | 'faux' | undefined>()
   const misses: Client[] = []
+  // v0.16.3 : corrections variées (praise.ts, plus de « Juste » figé), Vulpița réagit à chaque réponse,
+  // tableau des nombres ouvrable sans quitter le client.
+  let title = $state<Title | undefined>()
+  let combo = 0
+  let fire = $state<{ n: number; id: number } | null>(null)
+  let tableau = $state(false)
+  let mood = $state<Humeur>('contente')
+  let reaction = $state<{ ro: string; fr: string; id: number } | undefined>()
+  const BRAVO: [string, string][] = [['Exact, mulțumesc!', 'Exact, merci !'], ['Bravo!', 'Bravo !'], ['Perfect, așa e!', 'Parfait, c’est ça !'], ['Ai socotit bine!', 'Tu as bien compté !']]
+  const OUPS: [string, string][] = [['Hm, nu chiar…', 'Hum, pas tout à fait…'], ['Mai socotește o dată!', 'Recompte encore une fois !'], ['Hai că poți!', 'Allez, tu peux le faire !']]
+  const pickLine = (l: [string, string][]) => l[Math.floor(Math.random() * l.length)]
 
   let c = $derived(clients[i])
   let total = $derived(COINS.reduce((s, v) => s + v * (sel[v] ?? 0), 0))
@@ -42,7 +57,13 @@
       misses.push(c)
       verdict = 'faux'
     }
-    answerFeedback(verdict)
+    combo = verdict === 'juste' ? combo + 1 : 0
+    title = verdictTitle(verdict, combo)
+    const [ro, fr] = pickLine(verdict === 'juste' ? BRAVO : OUPS)
+    reaction = { ro, fr, id: i }
+    mood = verdict === 'juste' ? (combo >= 3 ? 'fiere' : 'contente') : 'decue'
+    if (isComboMilestone(combo)) fire = { n: combo, id: i }
+    answerFeedback(verdict, title.tone)
   }
 
   function next() {
@@ -50,6 +71,8 @@
     i += 1
     sel = {}
     verdict = undefined
+    reaction = undefined
+    mood = 'contente'
     listen()
   }
 
@@ -80,13 +103,21 @@
   <div class="meta muted s13"><span>Jeu du jour · Marché</span><span>Justes <b class="oc">{right}</b> · il en faut {MARCHE_GOAL}</span></div>
 
   <div class="stand">
-    <img class="px" src={vulpita(verdict === 'faux' ? 'surprise' : 'contente')} alt="Vulpița, au stand" width="78" height="84" />
+    {#key reaction?.id ?? -1}
+      <img class="px fox" class:hop={verdict === 'juste'} class:sad={verdict === 'faux'} src={vulpita(mood)} alt="Vulpița, au stand" width="78" height="84" />
+    {/key}
     <div class="bubble">
       <span class="who">Vulpița, au stand</span>
       <span lang="ro" class="line">{c.line}</span>
       {#if canSpeak()}<button class="listen" onclick={listen}>▶ Écouter</button>{/if}
     </div>
   </div>
+
+  {#if reaction}
+    {#key reaction.id}
+      <div class="react" class:bad={verdict === 'faux'} role="status"><span lang="ro" class="b">{reaction.ro}</span> <span class="muted s13">{reaction.fr}</span></div>
+    {/key}
+  {/if}
 
   <div class="card rend">
     <span class="r-l"><span class="label">Tu rends</span><b class="sum">{unit(total)}</b></span>
@@ -96,20 +127,21 @@
   {#if verdict === 'faux'}
     <div class="grow"></div>
     <div class="corr bad" role="status">
-      <b>Pas tout à fait : il fallait rendre {unit(change(c))}</b>
+      <b lang={title?.lang}>{title?.text} · il fallait rendre {unit(change(c))}</b>
       <span lang="ro" class="s14">{c.paid} − {c.price} = <b>{leiRo(change(c))}</b></span>
       {#if marcheHint(c)}<span class="muted s13">{marcheHint(c)}</span>{/if}
+      <button class="tab-link" onclick={() => (tableau = true)}>Revoir les nombres (tableau)</button>
     </div>
     <button class="btn block" onclick={next}>{i + 1 >= MARCHE_CLIENTS ? 'Voir le résultat' : 'Client suivant'}</button>
   {:else if verdict === 'juste'}
     <div class="grow"></div>
-    <div class="corr good" role="status">
-      <b>Juste : {unit(change(c))}</b>
+    <div class="corr good" class:exc={title?.tone === 'excellent'} role="status">
+      <b><span lang={title?.lang}>{title?.text}</span> {unit(change(c))}</b>
       <span lang="ro" class="s14">{leiRo(change(c))}</span>
     </div>
     <button class="btn block" onclick={next}>{i + 1 >= MARCHE_CLIENTS ? 'Voir le résultat' : 'Client suivant'}</button>
   {:else}
-    <span class="muted s12">Le prix n’est jamais écrit en chiffres : écoute ou lis, puis rends la monnaie.</span>
+    <span class="muted s12">Le prix n’est jamais écrit en chiffres : écoute ou lis, puis rends la monnaie. <button class="tab-link inline" onclick={() => (tableau = true)}>Tableau des nombres</button></span>
     <div class="coins">
       {#each COINS as v (v)}
         <button class="coin" class:on={sel[v]} onclick={() => add(v)} aria-label="Ajouter {unit(v)}">
@@ -125,6 +157,9 @@
     </div>
   {/if}
 </section>
+
+<ComboFete {fire} />
+{#if tableau}<TableauNombres onclose={() => (tableau = false)} />{/if}
 
 <style>
   .marche { display: flex; flex-direction: column; gap: 10px; min-height: calc(100dvh - 32px - env(safe-area-inset-top)); }
@@ -156,6 +191,21 @@
   .btn:disabled { opacity: .5; }
   .corr { background: var(--surface); border-left: 3px solid var(--accent); border-radius: 8px; padding: 10px 14px; display: flex; flex-direction: column; gap: 4px; }
   .corr.good { border-left-color: var(--juste); }
+  .corr.good b { color: var(--juste); }
+  .corr.exc { border-left-color: var(--excellent); }
+  .corr.exc b { color: var(--excellent); }
+  .tab-link { align-self: flex-start; background: none; border: 0; padding: 6px 0 0; min-height: 36px; color: var(--ocre); font: inherit; font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+  .tab-link.inline { padding: 0; min-height: 0; font-size: 12px; }
+  .react { align-self: flex-start; margin-left: 84px; margin-top: -6px; background: color-mix(in srgb, var(--juste) 18%, var(--surface-2)); border: 1px solid color-mix(in srgb, var(--juste) 50%, var(--line)); border-radius: 4px 12px 12px 12px; padding: 6px 12px; animation: say .3s cubic-bezier(.2, 1.6, .4, 1); }
+  .react.bad { background: color-mix(in srgb, var(--accent) 14%, var(--surface-2)); border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
+  .react .b { font-weight: 700; font-size: 15px; }
+  .fox.hop { animation: hop .6s cubic-bezier(.3, 1.6, .5, 1); }
+  .fox.sad { animation: shake .45s; }
+  @keyframes hop { 0% { transform: translateY(0); } 35% { transform: translateY(-22px) rotate(-6deg); } 60% { transform: translateY(0) scaleY(.92); } 80% { transform: translateY(-6px); } 100% { transform: none; } }
+  @keyframes shake { 0%, 100% { transform: translateX(0); } 20% { transform: translateX(-5px) rotate(-3deg); } 60% { transform: translateX(5px) rotate(3deg); } }
+  @keyframes say { from { transform: scale(.6); opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .fox.hop, .fox.sad, .react { animation: none; } }
+  :global(.reduce-motion) .fox, :global(.reduce-motion) .react { animation: none !important; }
   .px { image-rendering: pixelated; }
   .muted { color: var(--text-2); } .s14 { font-size: 14px; } .s13 { font-size: 13px; } .s12 { font-size: 12px; }
 </style>

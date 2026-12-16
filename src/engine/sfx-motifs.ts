@@ -12,6 +12,8 @@ export type SfxEvent =
   | 'fin'
   // v0.12.5 : musique d'ouverture, calée sur l'animation « Point de croix ».
   | 'ouverture'
+  // v0.16.3 (retours vivants) : bonne réponse en série « Excellent » (plus long), paire trouvée, cri de Vulpița.
+  | 'excellent' | 'paire' | 'vulpita'
 
 export type Timbre = 'bois' | 'tambal' | 'cloche'
 
@@ -41,6 +43,12 @@ export const MOTIFS: Record<SfxEvent, Motif> = {
   etape: { notes: [[74, 0, 0.55], [76, 0.12, 0.55], [77, 0.24, 0.6], [81, 0.36, 0.75], [79, 0.58, 0.6], [81, 0.7, 0.9, 2]] },
   victoire: { notes: [[67, 0, 0.6], [72, 0.1, 0.65], [76, 0.2, 0.7], [79, 0.3, 0.75], [84, 0.46, 1, 2.2], [76, 0.46, 0.5, 2.2], [79, 0.46, 0.55, 2.2]] },
   echec: { notes: [[76, 0, 0.45], [74, 0.18, 0.45], [72, 0.36, 0.5], [67, 0.6, 0.35, 1.8], [72, 0.6, 0.45, 1.8]] },
+  // v0.16.3 : « Excellent » = la bonne réponse qui s'envole (quatre notes et une clochette tenue), un poil plus long.
+  excellent: { notes: [[76, 0, 0.45], [81, 0.08, 0.52], [85, 0.16, 0.6], [88, 0.26, 0.72, 1.8]], bells: [[100, 0.26, 0.4, 1.6]] },
+  // Paire trouvée : un seul petit pincement, discret, avant la voix roumaine.
+  paire: { notes: [[84, 0, 0.32, 0.6]] },
+  // Vulpița : petit glapissement joueur (clochettes qui sautillent), joué quand elle bondit.
+  vulpita: { notes: [[69, 0, 0.35], [76, 0.27, 0.4]], bells: [[88, 0, 0.5, 0.5], [93, 0.09, 0.55, 0.5], [91, 0.18, 0.5, 0.5], [96, 0.27, 0.6, 1.2]] },
   // « Clochettes » (V2, choisi par Léo le 2026-12-10) : trois clochettes qui montent, puis un accord Bois avec un voile cristallin.
   fin: { bells: [[79, 0, 0.6], [84, 0.12, 0.65], [88, 0.24, 0.7], [96, 0.44, 0.5, 1.8]], notes: [[72, 0.42, 0.6, 2.2], [79, 0.42, 0.55, 2.2], [84, 0.42, 0.7, 2.4]] },
   // « Point par point » (A, choisi par Léo le 2026-12-10) : une note par rang du losange qui se brode
@@ -52,23 +60,36 @@ export const MOTIFS: Record<SfxEvent, Motif> = {
   coffre: { notes: [[48, 0, 0.8, 0.8], [60, 0, 0.5, 0.8], [72, 0.2, 0.5], [76, 0.32, 0.55], [79, 0.44, 0.6], [76, 0.6, 0.5, 2.6], [79, 0.6, 0.5, 2.6], [84, 0.6, 0.75, 2.6]], bells: [[96, 0.6, 0.6, 1.4], [103, 0.82, 0.5, 1.6]] },
 }
 
-/** Vibrations (API Vibration), en ms. 0 = aucune. */
+/** Vibrations (API Vibration), en ms. 0 = aucune.
+ *  v0.16.3 (Léo : « trop discret ») : l'API ne règle pas l'intensité, seulement la durée ; les impulsions sont
+ *  donc plus longues et plus franches (environ le double), et la bonne réponse a enfin un petit tap. */
 export const VIBRATIONS: Record<SfxEvent, number | number[]> = {
-  juste: 0,
-  // v0.12.1 : l'erreur doit se sentir (40 ms passait inaperçu).
-  faux: [70, 50, 110],
-  presque: [15, 60, 15],
-  combo: [20, 40, 20],
-  objectif: [30, 60, 30, 60, 60],
-  gel: [10, 40, 10, 40, 10],
-  etape: [30, 60, 30],
-  victoire: [30, 60, 30, 60, 80],
-  echec: 30,
-  // Demande de Léo (2026-12-11) : un coup franc sur le « toc » du couvercle, puis un frisson plus long (200 ms de vibration en tout, contre 70 avant).
-  coffre: [70, 50, 40, 50, 90],
+  juste: 35,
+  excellent: [45, 45, 110],
+  faux: [110, 60, 170],
+  presque: [40, 60, 40],
+  combo: [60, 40, 60, 40, 150],
+  objectif: [60, 60, 60, 60, 170],
+  gel: [30, 40, 30, 40, 30],
+  etape: [70, 60, 70, 60, 190],
+  victoire: [60, 60, 60, 60, 210],
+  echec: [90, 60, 140],
+  coffre: [90, 50, 60, 50, 150],
   'coffre-boucle': 0,
-  fin: [30, 60, 30, 60, 80],
+  fin: [50, 60, 50, 60, 130],
   ouverture: 0,
+  paire: 30,
+  vulpita: [25, 40, 25, 40, 70],
+}
+
+/** Vibrations sans son (v0.16.3) : cœur perdu (remplace celle de l'erreur, en plus lourd), boss touché,
+ *  dernières secondes d'un chrono, petit tic au toucher (option). */
+export type Haptic = 'coeur' | 'touche' | 'chrono' | 'tic'
+export const HAPTICS: Record<Haptic, number | number[]> = {
+  coeur: [110, 60, 170, 80, 230],
+  touche: [50, 30, 100],
+  chrono: 30,
+  tic: 10,
 }
 
 /** Durée de chaque timbre pour une note de longueur relative 1, en s. */
@@ -80,6 +101,7 @@ export const midiToHz = (n: number) => 440 * 2 ** ((n - 69) / 12)
 export function motifDuration(ev: SfxEvent, timbre: Timbre): number {
   const m = MOTIFS[ev]
   return Math.max(
+    0,
     ...m.notes.map(([, at, , len = 1]) => at + BASE_DECAY[timbre] * len),
     ...(m.bells ?? []).map(([, at, , len = 1]) => at + BASE_DECAY.cloche * len),
   )
@@ -118,4 +140,4 @@ export function clacks(cri: Rafale[]): [at: number, f: number, vel: number][] {
 }
 
 /** Vibration d'un cri : petits tapotements, comme le bec. */
-export const VIBRATION_CRI = [12, 25, 12, 25, 12]
+export const VIBRATION_CRI = [22, 30, 22, 30, 22]

@@ -9,9 +9,12 @@
   import { recordJourAnswer } from '../../db/jour-data'
   import { allySprite, speakAlly } from '../voyage/assets'
   import { canSpeak, speakRo, stopSpeech } from '../speech'
-  import { answerFeedback } from '../sfx'
+  import { answerFeedback, feedback } from '../sfx'
+  import ComboFete from '../xp/ComboFete.svelte'
+  import { isComboMilestone } from '../../engine/praise'
   import { verdictTitle, type Title } from '../../engine/praise'
   import Stepper from './Stepper.svelte'
+  import Consigne from '../Consigne.svelte'
 
   let { exercises, items, onend, onquit }: {
     exercises: JourEx[]
@@ -30,13 +33,21 @@
   // Corrections variées (praise.ts, comme les quiz) : « Excellent » en violet à partir de 5 d'affilée.
   let combo = 0
   let title = $state<Title | undefined>(undefined)
+  let fire = $state<{ n: number; id: number } | null>(null)
   function setTitle(v: 'juste' | 'faux') {
     combo = v === 'juste' ? combo + 1 : 0
     title = verdictTitle(v, combo)
+    // v0.16.3 : la session du jour fête aussi les séries (Barza au centre, vibration du combo).
+    if (isComboMilestone(combo)) {
+      fire = { n: combo, id: i }
+      feedback('combo')
+    }
   }
   // Paires : gauche choisie, paires trouvées (indices), erreur affichée brièvement.
   let left = $state<number | undefined>(undefined)
   let found = $state<number[]>([])
+  /** Paire qui vient d'être trouvée : rebond et couleur vive avant de passer en grisé (v0.16.3). */
+  let justFound = $state<number | undefined>(undefined)
   let wrongPair = $state<[number, number] | null>(null)
   let pairMiss = false
 
@@ -83,7 +94,7 @@
     const ok = ex.kind === 'ordre' ? normalize(answer) === normalize(ex.words.join(' ')) : picked === ex.answerIndex
     verdict = ok ? 'juste' : 'faux'
     setTitle(verdict)
-    answerFeedback(verdict)
+    answerFeedback(verdict, title?.tone)
     if (ok) right++
     else missed.add(ex.itemId)
     await recordJourAnswer({ itemId: ex.itemId, exercise: EXERCISE[ex.kind], correct: ok, answer, expected: expected(ex), ms: chrono.take() })
@@ -97,15 +108,19 @@
     if (target === l) {
       found = [...found, l]
       left = undefined
-      speakRo(pair.ro)
-      await recordJourAnswer({ itemId: pair.itemId, exercise: 'qcm-ro-fr', correct: true, answer: pair.fr, expected: pair.fr })
+      justFound = l
+      setTimeout(() => { if (justFound === l) justFound = undefined }, 900)
+      // La voix dit le mot roumain une seule fois, au match (plus au toucher de la tuile).
+      // Dernière paire : le son de fin d'exercice passe d'abord, la voix le suit sans être coupée.
       if (found.length === ex.pairs.length) {
         verdict = pairMiss ? 'faux' : 'juste'
         setTitle(verdict)
         if (!pairMiss) right++
-        answerFeedback(verdict)
+        await answerFeedback(verdict, title?.tone)
         chrono.take()
-      }
+      } else feedback('paire')
+      speakRo(pair.ro)
+      await recordJourAnswer({ itemId: pair.itemId, exercise: 'qcm-ro-fr', correct: true, answer: pair.fr, expected: pair.fr })
     } else {
       wrongPair = [l, r]
       pairMiss = true
@@ -137,10 +152,12 @@
 
 <svelte:window onkeydown={onKey} />
 
+<ComboFete {fire} />
+
 {#if ex}
   <section class="ex">
     <Stepper phase={2} n={i + (verdict ? 1 : 0)} total={exercises.length} onquit={onquit} />
-    <h1>{ex.kind === 'ecoute' && ex.who ? `Écoute ${SHORT[ex.who]} et choisis` : TITLES[ex.kind]}</h1>
+    <Consigne text={ex.kind === 'ecoute' && ex.who ? `Écoute ${SHORT[ex.who]} et choisis` : TITLES[ex.kind]} />
 
     {#if ex.kind === 'ecoute'}
       <div class="listen-row">
@@ -179,13 +196,12 @@
       <div class="pairs">
         {#each ex.pairs as p, k}
           {@const r = ex.right[k]}
-          <button class="pair" lang="ro" class:ok={found.includes(k)} class:sel={left === k} class:ko={wrongPair?.[0] === k}
-            disabled={found.includes(k) || !!verdict} onclick={() => { left = k; speakRo(p.ro) }}>{p.ro}</button>
-          <button class="pair" class:ok={found.includes(r)} class:ko={wrongPair?.[1] === k}
+          <button class="pair" lang="ro" class:ok={found.includes(k)} class:hit={justFound === k} class:sel={left === k} class:ko={wrongPair?.[0] === k}
+            disabled={found.includes(k) || !!verdict} onclick={() => (left = k)}>{p.ro}</button>
+          <button class="pair" class:ok={found.includes(r)} class:hit={justFound === r} class:ko={wrongPair?.[1] === k}
             disabled={found.includes(r) || !!verdict} onclick={() => tapRight(k)}>{ex.pairs[r].fr}</button>
         {/each}
       </div>
-      <p class="muted small13 center">{found.length} paire{found.length > 1 ? 's' : ''} sur {ex.pairs.length}</p>
     {:else if ex.kind === 'ordre'}
       <div class="answer-line">
         {#each placed as k, pos}
@@ -228,16 +244,16 @@
 
 <style>
   .ex { display: flex; flex-direction: column; gap: 12px; min-height: calc(100dvh - 40px - env(safe-area-inset-top)); padding-bottom: env(safe-area-inset-bottom); }
-  h1 { margin: 4px 0 0; font-family: var(--font-title); font-size: 22px; font-weight: 700; }
   .small13 { font-size: 13px; }
   .center { text-align: center; }
   .spacer { flex: 1; }
-  .big { font-family: var(--font-title); font-size: 26px; font-weight: 700; margin: 8px 0 0; }
-  .listen-row { display: flex; align-items: center; gap: 14px; padding-top: 8px; }
+  /* Proposition B (2026-12-12) : la question seule, grande et centrée sous la bulle de Barza. */
+  .big { font-family: var(--font-title); font-size: 32px; font-weight: 700; margin: 10px 0 0; text-align: center; }
+  .listen-row { display: flex; align-items: center; justify-content: center; gap: 14px; padding-top: 8px; }
   .listen-row img, .who img { image-rendering: pixelated; }
   .big-listen { width: 76px; height: 76px; border-radius: 999px; background: var(--accent-btn); border: 0; display: grid; place-items: center; box-shadow: 0 4px 0 rgba(0,0,0,.35); cursor: pointer; }
   .slow { align-self: flex-end; width: 52px; height: 52px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); color: var(--text-2); font-size: 12px; font-weight: 700; cursor: pointer; }
-  .said { margin: 0; font-size: 18px; font-weight: 700; color: var(--ocre); }
+  .said { margin: 0; font-size: 18px; font-weight: 700; color: var(--ocre); text-align: center; }
   .line { display: flex; gap: 8px; align-items: flex-start; }
   .who { flex: none; width: 52px; display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 10.5px; color: var(--text-2); }
   .bubble { flex: 1; margin: 0; background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; font-size: 17px; line-height: 1.5; }
@@ -254,7 +270,19 @@
   .pair { min-height: 58px; padding: 6px 8px; background: var(--surface); color: var(--text); border: 2px solid var(--line); border-radius: 10px; font-size: 15px; font-weight: 600; cursor: pointer; }
   .pair.sel { border-color: var(--ocre); background: var(--surface-2); }
   .pair.ok { opacity: .45; border-color: color-mix(in srgb, var(--juste) 45%, var(--line)); }
-  .pair.ko { border-color: var(--accent); }
+  .pair.ko { border-color: var(--accent); animation: shake .35s; }
+  /* Match réussi : la tuile saute, passe au vert vif, puis s'efface en grisé. */
+  .pair.hit { opacity: 1; animation: hit .9s ease-out; }
+  @keyframes hit {
+    0% { transform: scale(1); background: var(--surface); }
+    25% { transform: scale(1.12) translateY(-4px); background: var(--juste); border-color: var(--juste); color: #12200f; box-shadow: 0 0 18px color-mix(in srgb, var(--juste) 60%, transparent); }
+    45% { transform: scale(.96); background: var(--juste); color: #12200f; }
+    65% { transform: scale(1.03); background: color-mix(in srgb, var(--juste) 70%, var(--surface)); border-color: var(--juste); color: #12200f; }
+    100% { transform: scale(1); opacity: .45; }
+  }
+  @keyframes shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+  @media (prefers-reduced-motion: reduce) { .pair.hit, .pair.ko { animation: none; } }
+  :global(.reduce-motion) .pair.hit, :global(.reduce-motion) .pair.ko { animation: none; }
   .answer-line { min-height: 100px; border-bottom: 2px solid var(--line); display: flex; flex-wrap: wrap; gap: 8px; align-content: flex-start; padding-bottom: 8px; }
   .tiles { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
   .tile { min-height: 44px; padding: 0 14px; border-radius: 10px; background: var(--surface); color: var(--text); border: 1px solid var(--line); border-bottom-width: 3px; font-size: 16px; font-weight: 600; cursor: pointer; }
