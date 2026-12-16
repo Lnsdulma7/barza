@@ -8,7 +8,7 @@
   import Leu from '../lei/Leu.svelte'
   import { cri, feedback, playMotif } from '../sfx'
   import { confetti } from '../fx/confetti'
-  import { decorSvg, dressAlly, type DecorId, type TenueId } from '../cosmetiques'
+  import { dressAlly, type TenueId } from '../cosmetiques'
   import { allySprite } from '../voyage/assets'
   import Icone from './Icone.svelte'
   import { shopLive } from './store'
@@ -77,9 +77,6 @@
         <button class="btn secondary" onclick={listen}>Écouter</button>
       {:else if o.slot === 'titre'}
         <span class="ttl"><b>Léo</b><span lang="ro">« {o.value} »</span></span>
-      {:else if o.slot === 'decor'}
-        <span class="dec" aria-hidden="true">{@html decorSvg(o.value as DecorId)}<span class="dec-b"><Cigogne humeur="contente" taille={90} accessoire={null} /></span></span>
-        <span class="muted s12">Derrière Barza, sur l’accueil</span>
       {:else if o.slot === 'confettis'}
         <Icone objet={o} size={64} />
         <button class="btn secondary" onclick={() => confetti({ x: innerWidth / 2, y: innerHeight * 0.4 }, 60, undefined, o!.value)}>Voir les confettis</button>
@@ -139,9 +136,6 @@
 {/if}
 
 <style>
-  .dec { position: relative; width: 150px; height: 150px; border-radius: 50%; overflow: hidden; border: 3px solid var(--line); display: block; }
-  .dec :global(svg) { width: 100%; height: 100%; display: block; image-rendering: pixelated; }
-  .dec-b { position: absolute; inset: 0; display: grid; place-items: end center; }
   .cadre-p { padding: 6px 14px 0; border-radius: 22px; border: 3px solid transparent; }
   .bul { display: flex; flex-direction: column; gap: 3px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 14px; padding: 12px 16px; font-size: 15px; }
   .px { image-rendering: pixelated; }

@@ -22,7 +22,6 @@
     { slot: 'frise', label: 'Frise', icone: 'frise', vide: 'Damier' },
     { slot: 'timbre', label: 'Sons', icone: 'notes', vide: 'Bois' },
     { slot: 'titre', label: 'Titre', icone: 'titre', vide: 'Aucun' },
-    { slot: 'decor', label: 'Décor d’accueil', icone: 'nid', vide: 'Aucun' },
     { slot: 'confettis', label: 'Confettis', icone: 'confettis', vide: 'Habituels' },
     { slot: 'cri', label: 'Cri de Barza', icone: 'fluier', vide: 'Claquement' },
     { slot: 'cadre', label: 'Cadre de profil', icone: 'frise', vide: 'Aucun' },

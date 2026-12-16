@@ -4,15 +4,16 @@ import { readFileSync } from 'node:fs'
 import { BY_ID, CATALOGUE, OPTIONNELS } from '../src/engine/boutique'
 import { BarzaDB } from '../src/db/db'
 import { buy, loadShop, wear, wearable } from '../src/db/boutique-data'
+import { leiBalance, refundRetired } from '../src/db/lei-data'
 import { dressAlly, TENUES, type TenueId } from '../src/ui/cosmetiques'
 import { ACCESSOIRES } from '../src/ui/accessoires'
 
-const rayons = ['cigogne', 'allies', 'decor', 'confettis', 'cri', 'cadre', 'bulle', 'theme']
+const rayons = ['cigogne', 'allies', 'confettis', 'cri', 'cadre', 'bulle', 'theme']
 
 describe('nouveaux rayons de la boutique (lot 20)', () => {
-  it('les 8 rayons sont là, avec leurs prix validés', () => {
+  it('les 7 rayons sont là (décors retirés), avec leurs prix validés', () => {
     for (const r of rayons) expect(CATALOGUE.some((o) => o.rayon === r)).toBe(true)
-    expect(BY_ID.get('decor:cricova')!.prix).toBe(800)
+    expect(BY_ID.has('decor:cricova')).toBe(false)
     expect(BY_ID.get('confettis:raisin')!.prix).toBe(450)
     expect(BY_ID.get('tenue:lilia')!.prix).toBe(600)
     expect(BY_ID.get('cri:fluier')!.prix).toBe(400)
@@ -48,19 +49,17 @@ describe('nouveaux rayons de la boutique (lot 20)', () => {
       expect(habille.match(/<rect/g)!.length).toBe(svg.match(/<rect/g)!.length)
     }
   })
-  it('acheter puis porter un décor et une tenue', async () => {
+  it('acheter puis porter une tenue', async () => {
     const base = new BarzaDB('cosm-' + Math.random())
     const now = new Date('2026-12-16T10:00:00Z')
     await base.xpLog.add({ at: now, amount: 2000, reason: 'lei:test', key: 'lei:test' })
-    await buy('decor:soroca', now, base)
     await buy('tenue:nicu', now, base)
-    await wear('decor', 'soroca', base)
     await wear('tenue_nicu', 'nicu', base)
     const shop = await loadShop(now, base)
-    expect(shop.look).toMatchObject({ decor: 'soroca', tenue_nicu: 'nicu' })
-    expect(wearable('decor', shop).map((w) => w.value)).toEqual(['soroca'])
-    await wear('decor', undefined, base)
-    expect((await loadShop(now, base)).look.decor).toBeUndefined()
+    expect(shop.look).toMatchObject({ tenue_nicu: 'nicu' })
+    expect(wearable('tenue_nicu', shop).map((w) => w.value)).toEqual(['nicu'])
+    await wear('tenue_nicu', undefined, base)
+    expect((await loadShop(now, base)).look.tenue_nicu).toBeUndefined()
   })
   it('le thème Vară garde des contrastes AA (texte et boutons)', () => {
     const lum = (h: string) => {
@@ -74,5 +73,19 @@ describe('nouveaux rayons de la boutique (lot 20)', () => {
     expect(ratio(v('text-2'), v('surface'))).toBeGreaterThan(4.5)
     expect(ratio('#ffffff', v('accent-btn'))).toBeGreaterThan(4.5)
     expect(ratio(v('ocre'), v('bg'))).toBeGreaterThan(4.5)
+  })
+  it('les décors déjà achetés sont remboursés une seule fois', async () => {
+    const base = new BarzaDB('rembours-' + Math.random())
+    const now = new Date('2026-12-16T10:00:00Z')
+    await base.xpLog.add({ at: now, amount: 2000, reason: 'lei:test', key: 'lei:test' })
+    await base.xpLog.add({ at: now, amount: -800, reason: 'lei:achat', itemId: 'decor:orhei', key: 'achat:decor:orhei' })
+    await buy('tenue:nicu', now, base) // un achat qui, lui, reste
+    const apres = (await leiBalance(base))
+    expect(apres).toBe(2000 - 800 - 600)
+    expect(await refundRetired(base)).toBe(800)
+    expect(await leiBalance(base)).toBe(apres + 800)
+    expect(await refundRetired(base)).toBe(0)
+    expect(await leiBalance(base)).toBe(apres + 800)
+    expect((await loadShop(now, base)).owned.has('tenue:nicu')).toBe(true)
   })
 })

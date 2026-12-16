@@ -10,7 +10,7 @@ Accueil : Barza au coin du feu. La scène pixel art remplace l'anneau d'XP (maqu
 - **Accessoire** : celui que Barza porte (Profil / Vestiaire) est posé sur la cigogne de la scène, de jour comme de nuit ; le mărțișor reste limité à mars.
 - **Jauge d'XP** : fine et lumineuse, corail puis ocre doré une fois l'objectif atteint ; plus d'espace entre la bulle et les XP.
 - Une seule scène est chargée à la demande (~16 Ko compressés) ; le générateur est dans `scripts/feu-scene/` (`python3 -I scripts/feu-scene/make-scenes.py`).
-- Retiré de l'accueil : l'anneau d'XP. Les « décors d'accueil » de la boutique n'ont plus d'emplacement visible (à décider).
+- Retiré de l'accueil : l'anneau d'XP. **Décors d'accueil retirés de la boutique et du vestiaire** (choix de Léo) ; les achats déjà faits sont remboursés en lei, une seule fois, au lancement (`lei:remboursement`).
 
 ## 0.21.0 — 2026-12-16
 

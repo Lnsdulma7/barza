@@ -91,37 +91,6 @@ export function dressAlly(svg: string, tenue: TenueId): string {
   })
 }
 
-// ————— Décors d'accueil (derrière Barza, dans l'anneau) —————
-export type DecorId = 'cricova' | 'soroca' | 'orhei'
-export const DECORS: Record<DecorId, { nom: string; desc: string }> = {
-  cricova: { nom: 'Vignes de Cricova', desc: 'Rangs de vigne et grappes au soleil couchant.' },
-  soroca: { nom: 'Toits de Soroca', desc: 'La forteresse ronde et les toits rouges au bord du Nistru.' },
-  orhei: { nom: 'Nuit d’hiver à Orhei', desc: 'Neige, étoiles et la lune sur le vieil Orhei.' },
-}
-
-/** Scène pixel 24 × 24, posée en fond rond derrière Barza. */
-export function decorSvg(id: DecorId): string {
-  const r: string[] = []
-  const px = (x: number, y: number, w: number, h: number, c: string) => r.push(`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}"/>`)
-  if (id === 'cricova') {
-    px(0, 0, 24, 9, '#e98f5a'); px(0, 5, 24, 4, '#f2b36b'); px(15, 3, 4, 4, '#f6d38a')
-    px(0, 9, 24, 15, '#3d5a2f')
-    for (let row = 0; row < 4; row++) for (let x = (row % 2) * 2; x < 24; x += 4) { px(x, 10 + row * 3, 3, 2, '#5f8a45'); if ((x + row) % 3 === 0) px(x + 1, 12 + row * 3, 1, 1, '#6b2d7a') }
-  } else if (id === 'soroca') {
-    px(0, 0, 24, 14, '#9fc6de'); px(0, 14, 24, 10, '#5a7a3a'); px(0, 20, 24, 4, '#4f7fa0')
-    px(3, 6, 8, 9, '#b8a58a'); px(3, 6, 8, 1, K); for (let x = 3; x < 11; x += 2) px(x, 5, 1, 1, '#b8a58a')
-    px(6, 10, 2, 5, '#5a4632')
-    for (const [x, y] of [[13, 10], [17, 11], [20, 9]]) { px(x, y + 2, 4, 3, '#efe6d6'); px(x - 1, y, 6, 2, '#c4402f'); px(x, y - 1, 4, 1, '#c4402f') }
-  } else {
-    px(0, 0, 24, 24, '#16233a'); px(0, 17, 24, 7, '#e8eef4')
-    px(17, 3, 3, 3, '#f6eee4'); px(18, 3, 2, 1, '#16233a')
-    for (const [x, y] of [[3, 2], [8, 5], [12, 1], [22, 8], [5, 10], [14, 7]]) px(x, y, 1, 1, '#f6eee4')
-    px(4, 12, 6, 6, '#2c3a55'); px(3, 11, 8, 1, '#e8eef4'); px(6, 15, 2, 3, '#e9b872')
-    px(14, 13, 5, 5, '#2c3a55'); px(13, 12, 7, 1, '#e8eef4'); px(16, 15, 1, 1, '#e9b872')
-  }
-  return `<svg viewBox="0 0 24 24" shape-rendering="crispEdges" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${r.join('')}</svg>`
-}
-
 // ————— Cadres (pastille de l'accueil, Barza du Profil) et bulles de Barza : classes CSS dans app.css —————
 export type CadreId = 'brode' | 'dore' | 'vigne'
 export const CADRES: Record<CadreId, { nom: string; desc: string }> = {
