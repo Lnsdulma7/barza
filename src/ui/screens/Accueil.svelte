@@ -16,9 +16,10 @@
   import { bonusApparition, duelApparition, MINI_BOSS_BY_ID, type BonusApparition, type DuelApparition, type DuelState } from '../../engine/duel'
   import Cigogne from '../Cigogne.svelte'
   import FeuDeCamp from '../home/FeuDeCamp.svelte'
+  import HomeFrost from '../gel/HomeFrost.svelte'
   import ProchaineFete from '../home/ProchaineFete.svelte'
   import { go } from '../router.svelte'
-  import { GIVRE, xpLive } from '../xp/store'
+  import { xpLive } from '../xp/store'
   import StageStrip from '../voyage/StageStrip.svelte'
   import { feedback } from '../sfx'
   import FeteCard from '../fetes/FeteCard.svelte'
@@ -134,16 +135,17 @@
     if ((await drink('plume')) !== undefined) { void absorb('plume', from, '.pills a[href="#/profil/coeurs"]', src); feedback('objectif') }
   }
 
-  // Bandeau « gel utilisé » / « nouvelle série » : une fois par jour, refermable.
+  // Bandeau « nouvelle série » : une fois par jour, refermable. Le gel, lui, a sa page d'arrivée (v0.41) et le givre de l'accueil.
   const noticeKey = `barza.bandeau.${dayKey(new Date())}`
   let noticeClosed = $state(localStorage.getItem(noticeKey) === '1')
-  let notice = $derived(!noticeClosed && streak && (streak.yesterday === 'gel' || streak.yesterday === 'perdue') ? streak.yesterday : null)
+  let notice = $derived(!noticeClosed && streak && streak.yesterday === 'perdue' ? 'perdue' : null)
   function closeNotice() {
-    // Son de givre au geste de l'utilisateur (le navigateur bloque le son à l'ouverture de l'app).
-    if (notice === 'gel') feedback('gel')
     localStorage.setItem(noticeKey, '1')
     noticeClosed = true
   }
+
+  // Entre le gel et le dégel : la flamme dort sous la glace jusqu'aux 100 XP du jour.
+  let frost = $derived(!!streak && streak.yesterday === 'gel' && !streak.todayValidated)
 
   const now = new Date()
   const greet = now.getHours() < 12 ? 'Bună dimineața' : now.getHours() < 18 ? 'Bună ziua' : 'Bună seara'
@@ -161,6 +163,7 @@
     : nudge ? [nudge.ro, nudge.fr]
     : reached ? ['Gata pe azi!', 'C’est bon pour aujourd’hui !']
     : menu ? [`${menu.fete.salut.ro}`, menu.fete.salut.fr]
+    : frost && today === 0 ? ['Flacăra doarme.', '100 XP et elle repart.']
     : notice === 'perdue' ? ['Bine ai revenit!', 'Content de te revoir !']
     : today > 0 ? ['Hai, încă puțin!', 'Allez, encore un peu !']
     : ['Hai, începem!', 'Allez, on commence !'],
@@ -224,8 +227,8 @@
     <a class="avatar" class:cadre-brode={$lookLive.cadre === 'brode'} class:cadre-dore={$lookLive.cadre === 'dore'} class:cadre-vigne={$lookLive.cadre === 'vigne'} href="#/profil" aria-label="Profil"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.2 3.6-7 8-7s8 2.8 8 7"/></svg></a>
     {#if streak}
       <div class="pills">
-        <a class="pill" href="#/accueil/calendrier" class:hi={streak.todayValidated} aria-label="Série de {streak.streak} jour{streak.streak > 1 ? 's' : ''} : ouvrir le calendrier">
-          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="var(--flamme)" d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4-1-6 1-9z"/><path fill="var(--flamme-coeur)" d="M12 11c.6 2 3 3 3 6a3 3 0 0 1-6 0c0-1.5 1-2.5 1.5-3 .2 1 .8 1.5 1.5 1.5 0-2-.6-3 0-4.5z"/></svg>{streak.streak}
+        <a class="pill" href="#/accueil/calendrier" class:hi={streak.todayValidated} aria-label="Série de {streak.streak} jour{streak.streak > 1 ? 's' : ''}{frost ? ', gelée, protégée par un gel' : ''} : ouvrir le calendrier">
+          <svg class:gele={frost} width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="var(--flamme)" d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4-1-6 1-9z"/><path fill="var(--flamme-coeur)" d="M12 11c.6 2 3 3 3 6a3 3 0 0 1-6 0c0-1.5 1-2.5 1.5-3 .2 1 .8 1.5 1.5 1.5 0-2-.6-3 0-4.5z"/></svg>{streak.streak}
         </a>
         {#if h}
           <a class="pill" href="#/profil/coeurs" aria-label="{h.count} cœur{h.count > 1 ? 's' : ''}{h.nextAt ? `, +1 à ${hhmm(h.nextAt)}` : ''} : ouvrir le sac">
@@ -242,18 +245,16 @@
   <div class="frise" aria-hidden="true"></div>
 
   {#if notice && streak}
-    <div class="notice" class:gel={notice === 'gel'} role="status">
-      {#if notice === 'gel'}
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke={GIVRE} stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M3 7l18 10M21 7L3 17"/></svg>
-        <span class="n-txt"><span class="n-t" data-gel role="button" tabindex="0">Un gel a protégé ta série</span>
-          <span class="muted s13">Tu n’as pas pratiqué hier : un gel s’est utilisé tout seul. Ta série de {streak.streak} jour{streak.streak > 1 ? 's' : ''} continue. Il t’en reste {streak.freezes + streak.boughtLeft}.</span></span>
-      {:else}
+    <div class="notice" role="status">
+      {#if notice === 'perdue'}
         <span class="n-txt"><span class="n-t">Nouvelle série, c’est reparti</span>
           <span class="muted s13">Ton record reste à {streak.record} jour{streak.record > 1 ? 's' : ''}. La série se valide dès {STREAK_MIN_XP} XP, et un gel se gagne au 7e jour.</span></span>
       {/if}
       <button class="n-close" aria-label="Fermer" onclick={closeNotice}>×</button>
     </div>
   {/if}
+
+  {#if frost}<HomeFrost />{/if}
 
   {#if fete && !menu}<FeteCard occ={fete} />{/if}
 
@@ -328,13 +329,12 @@
   .home :global(.fil) { margin-top: 18px; }
   .hello h1 { margin: 0; font-size: 24px; font-weight: 700; }
   .pills { display: flex; gap: 8px; flex: none; }
+  .pill svg.gele { filter: hue-rotate(170deg) saturate(.5) brightness(1.2); }
   .pill { display: flex; align-items: center; gap: 4px; background: transparent; border: 0; border-radius: 999px; padding: 6px 4px; font-weight: 700; font-size: 14px; }
     a.pill { color: var(--text); text-decoration: none; min-height: 36px; box-sizing: border-box; }
   .s13 { font-size: 13px; line-height: 1.4; }
   .s14 { font-size: 14px; line-height: 1.45; }
   .notice { display: flex; gap: 12px; align-items: flex-start; background: color-mix(in srgb, var(--ocre) 10%, var(--surface)); border: 0; border-radius: var(--radius-s); padding: 12px 14px; }
-  .notice.gel { background: #1d2328; }
-  .notice svg { flex: none; margin-top: 2px; }
   .n-txt { display: flex; flex-direction: column; gap: 4px; }
   .n-t { font-size: 15px; font-weight: 700; }
   .n-close { margin-left: auto; width: 36px; height: 36px; flex: none; background: none; border: 0; color: var(--text-2); font-size: 20px; cursor: pointer; }

@@ -1,6 +1,6 @@
 <script lang="ts">
   // Pages d'arrivée (v0.40, VALIDÉES par Léo le 2026-12-17) : à l'ouverture, après l'écran d'ouverture et la page de fête,
-  // jusqu'à 3 pages plein écran qui s'enchaînent : Retour, Cap, Revanche, Série (jamais de bandeau d'accueil).
+  // jusqu'à 3 pages plein écran qui s'enchaînent : Retour ou Gel, Cap, Revanche, Série (jamais de bandeau d'accueil).
   // « Plus tard » passe à la suivante, « Tout passer » (dès la 2e page) et le retour Android ferment tout.
   // Jamais de récompense du temps passé ni de reproche. Animations réduites : pages fixes, sans canvas.
   import { onDestroy, tick } from 'svelte'
@@ -13,6 +13,7 @@
   import './arrivee.css'
   import { ArriveeAudio } from './audio'
   import CapPage from './CapPage.svelte'
+  import GelPage from './GelPage.svelte'
   import RetourPage from './RetourPage.svelte'
   import RevanchePage from './RevanchePage.svelte'
   import SeriePage from './SeriePage.svelte'
@@ -92,7 +93,8 @@
     dest()
   }
   function destination(p: ArriveePage, faciles: string[]) {
-    if (p.kind === 'retour') return () => (p.ton === 'g' ? go('accueil', 'jour') : faciles.length ? go('reviser', 'douce') : go('reviser'))
+    if (p.kind === 'retour') return () => (faciles.length ? go('reviser', 'douce') : go('reviser'))
+    if (p.kind === 'gel') return () => go('accueil', 'jour')
     if (p.kind === 'cap') return () => go('reviser', 'cartes')
     if (p.kind === 'revanche') return () => go('apprendre', `conjugaisons/verbe/${encodeURIComponent(p.verbId)}`)
     return () => go('accueil', 'jour')
@@ -111,6 +113,8 @@
       <div class="pgwrap" in:fade={{ duration: rm ? 0 : 240 }} out:fade={{ duration: rm ? 0 : 160 }}>
         {#if cur.page.kind === 'retour'}
           <RetourPage ton={cur.page.ton} faciles={cur.faciles.length} {rm} audio={cur.audio} {titleId} onaction={() => action(destination(cur!.page, cur!.faciles))} onlater={plusTard} />
+        {:else if cur.page.kind === 'gel'}
+          <GelPage page={cur.page} {rm} audio={cur.audio} {titleId} onaction={() => action(destination(cur!.page, cur!.faciles))} onlater={plusTard} />
         {:else if cur.page.kind === 'serie'}
           <SeriePage page={cur.page} {rm} audio={cur.audio} {titleId} onaction={() => action(destination(cur!.page, cur!.faciles))} onlater={plusTard} />
         {:else if cur.page.kind === 'cap'}

@@ -19,7 +19,6 @@
     a: { ov: 'De retour au nid', ro: 'Bine ai revenit !', fr: 'Bon retour !', sb: 'On reprend en douceur, avec des mots que tu connais déjà.' },
     b: { ov: 'Ça faisait un moment', ro: 'Mi-a fost dor de tine !', fr: 'Tu m’as manqué !', sb: 'Tes mots t’ont attendu : aucun ne s’est perdu.' },
     c: { ov: 'Le nid t’attendait', ro: 'Totul e la locul lui.', fr: 'Tout est à sa place.', sb: 'On repart tranquillement : quelques cartes, et c’est tout.' },
-    g: { ov: 'Le gel t’a protégé', ro: 'Nu s-a pierdut nimic !', fr: 'Rien n’est perdu !', sb: 'Ta série a tenu grâce à un gel. On garde la flamme ?' },
   }
   const t = $derived(TXT[ton])
   const slots = $derived(Math.max(0, Math.min(5, faciles)))
@@ -77,7 +76,7 @@
       <p class="how ar-in" class:on={shown >= 9}>{slots} {slots > 1 ? 'cartes que tu connais déjà' : 'carte que tu connais déjà'}</p>
     {/if}
     <div class="ar-actions ar-in" class:on={shown >= 9}>
-      <button class="btn block" onclick={onaction}>{ton === 'g' ? 'On continue' : slots > 0 ? 'Reprendre en douceur' : 'Voir mes révisions'}</button>
+      <button class="btn block" onclick={onaction}>{slots > 0 ? 'Reprendre en douceur' : 'Voir mes révisions'}</button>
       <button class="ar-later" onclick={onlater}>Plus tard</button>
     </div>
   </div>
