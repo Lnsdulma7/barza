@@ -20,6 +20,8 @@ export type SfxEvent =
   // serie = « Hora de la flamme » (țambal), butin = « Butin du jour » (cuivres), dragon = « Trésor du dragon » (coffre de boss),
   // plein = « Plein ! » (objectif d'XP atteint).
   | 'serie' | 'butin' | 'dragon' | 'plein'
+  // v0.38 : ouverture d'un objet rare (« Montée de cuivres », choisie par Léo le 2026-12-17) : 2 s de montée, l'explosion tombe à 2,0 s.
+  | 'rare'
 
 export type Timbre = 'bois' | 'tambal' | 'cloche'
 
@@ -94,6 +96,16 @@ export const MOTIFS: Record<SfxEvent, Motif> = {
     notes: [[50, 2.1, 0.5, 2.4]],
     bells: [[98, 2.1, 0.3, 2], [105, 2.35, 0.25, 1.8]],
   },
+  // « Montée de cuivres » : tambour qui accélère, cuivres qui montent par degrés pendant 2 s, puis fanfare en ré majeur et pluie de clochettes.
+  rare: {
+    drums: [[38, 0, 0.5, 0.3], [38, 0.55, 0.6, 0.3], [38, 1, 0.7, 0.3], [38, 1.35, 0.8, 0.3], [38, 1.62, 0.9, 0.3], [38, 1.82, 1, 0.3], [26, 2, 1, 0.9]],
+    brass: [
+      [50, 0, 0.3, 1.5], [52, 0.2, 0.3, 1.5], [54, 0.4, 0.32, 1.5], [55, 0.6, 0.34, 1.5], [57, 0.8, 0.36, 1.5], [59, 1, 0.38, 1.5], [61, 1.2, 0.4, 1.5], [62, 1.4, 0.42, 1.5], [64, 1.55, 0.45, 1.5], [66, 1.7, 0.48, 1.5], [69, 1.85, 0.5, 1.5],
+      [62, 2, 0.6, 7], [66, 2.02, 0.6, 7], [69, 2.04, 0.6, 7], [74, 2.06, 0.65, 7], [50, 2, 0.5, 8],
+    ],
+    notes: [[50, 2, 0.5, 2.6]],
+    bells: [[86, 2.05, 0.4, 1.4], [90, 2.18, 0.4, 1.4], [93, 2.31, 0.4, 1.4], [98, 2.44, 0.4, 1.4], [93, 2.57, 0.4, 1.4], [98, 2.7, 0.4, 1.4], [102, 2.83, 0.45, 1.8]],
+  },
   // « Plein ! » : un accord de bois qui monte, puis une pluie de clochettes. Page d'objectif d'XP.
   plein: {
     notes: [[72, 0, 0.5, 0.9], [76, 0, 0.45, 0.9], [79, 0.12, 0.5, 0.9], [83, 0.24, 0.6, 3], [76, 0.24, 0.45, 3], [72, 0.24, 0.45, 3]],
@@ -135,6 +147,7 @@ export const VIBRATIONS: Record<SfxEvent, number | number[]> = {
   butin: [30, 40, 30, 40, 120],
   dragon: [100, 60, 100, 60, 230],
   plein: [60, 60, 60, 60, 200],
+  rare: [30, 60, 40, 60, 50, 50, 60, 40, 200],
   ouverture: 0,
   paire: 30,
   vulpita: [25, 40, 25, 40, 70],

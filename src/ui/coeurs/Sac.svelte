@@ -7,7 +7,7 @@
   import { inventoryLive } from '../objets/session.svelte'
   import { drink, syncChests } from '../../db/objets-data'
   import { absorb } from '../objets/absorb'
-  import { count, OBJET_FAMILLES, OBJETS } from '../../engine/objets'
+  import { count, OBJET_FAMILLES, OBJETS, RARES } from '../../engine/objets'
   import { feedback } from '../sfx'
   import { applySkinNow, SKIN_BY_ID } from '../../db/objets-data'
   import { usesLeft, SKIN_USES } from '../../engine/skins'
@@ -74,7 +74,7 @@
       {@const w = inv.skins?.worn?.[id]}
       <div class="card obj" class:off={n === 0}>
         <span class="ico"><img src={lookOf(inv, id)} alt="" width="30" height="30" /></span>
-        <span class="txt"><b>{OBJETS[id].nom} <span class="ocre">×{n}</span></b>
+        <span class="txt"><b>{OBJETS[id].nom} <span class="ocre">×{n}</span>{#if RARES.includes(id)}<span class="pill">Rare</span>{/if}</b>
           {#if w}
             <span class="sk"><span lang="ro">{SKIN_BY_ID.get(w.id)?.ro}</span> · skin de fête</span>
             <span class="pips" role="img" aria-label="{usesLeft(w)} utilisation{usesLeft(w) > 1 ? 's' : ''} sur {SKIN_USES} avant que le skin rejoigne l’album">{#each Array(SKIN_USES) as _, i}<i class:f={i < usesLeft(w)}></i>{/each}</span>
@@ -102,6 +102,8 @@
   .txt b { font-size: 15px; }
   .act { flex: none; padding: 8px 14px; min-height: 0; width: auto; text-decoration: none; }
   .ocre { color: var(--ocre); }
+  /* Étiquette « Rare » (v0.38) : la même pastille que dans la liste des gains, visible aussi à ×0. */
+  .pill { font-size: 12px; font-weight: 800; margin-left: 8px; padding: 2px 8px; border-radius: 99px; background: var(--ocre); color: #2a1a08; vertical-align: 1px; }
   .ok { margin: 0; color: var(--ocre); }
   .s13 { font-size: 13px; line-height: 1.4; }
   .sk { font-size: 12px; font-weight: 700; color: var(--ocre); }

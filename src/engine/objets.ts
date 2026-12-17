@@ -58,6 +58,21 @@ const WEIGHTS: Record<ObjetId, number> = {
 /** Les trois objets rares (pages de célébration, 2026-12-16) : sortent rarement des coffres du jour, à coup sûr au coffre 5. */
 export const RARES: ObjetId[] = ['plume', 'potion', 'bouclier']
 
+/** Du moins fort au plus fort : l'ordre de révélation des rares dans la liste des gains. */
+const RARE_RANK: ObjetId[] = ['plume', 'bouclier', 'potion']
+
+/** Un coffre fait-il sortir un objet rare ? Le coffre de fête (skins) n'a jamais de mise en scène spéciale. */
+export function isRareLoot(c: ChestContent | undefined): boolean {
+  return !!c && !c.skins?.length && [c.objet, c.extra].some((k) => k !== undefined && RARES.includes(k))
+}
+
+/** Objets d'un coffre dans l'ordre de révélation : les ordinaires d'abord, les rares en dernier (le moins fort d'abord). */
+export function lootOrder(c: ChestContent): ObjetId[] {
+  const all = [c.objet, ...(c.extra ? [c.extra] : [])]
+  const rares = all.filter((k) => RARES.includes(k)).sort((a, b) => RARE_RANK.indexOf(a) - RARE_RANK.indexOf(b))
+  return [...all.filter((k) => !RARES.includes(k)), ...rares]
+}
+
 /** Tirage pondéré parmi `ids` (même poids que partout : plus l'objet est fort, plus il est rare). */
 export function rollObjetIn(rng: Rng, ids: ObjetId[]): ObjetId {
   const total = ids.reduce((n, k) => n + WEIGHTS[k], 0)

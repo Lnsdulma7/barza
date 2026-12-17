@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.38.0 — 2026-12-17
+
+Objets rares : une ouverture de coffre qui fait « boum » (demande de Léo, choix validés sur la planche jouable).
+
+- **Ouverture spéciale** : quand un coffre donne un objet rare (Super potion, Plume de résurrection, Bouclier), le coffre gonfle, rougeoie et tremble de plus en plus fort pendant 2 s (« Ça gonfle et ça éclate »), puis flash, couvercle projeté, onde de choc et confettis dorés. Musique « Montée de cuivres » (tambour qui accélère, cuivres qui montent, fanfare en ré majeur, pluie de clochettes), avec une vibration montante. Une seule mise en scène même si deux rares tombent. Pas de mise en scène pour le coffre de fête.
+- **Carte dorée** : dans la liste des gains, les cartes apparaissent une à une ; l'objet rare vient en dernier sur une carte d'or brossé avec étincelles pixel et un reflet qui passe. Si deux rares, le moins fort d'abord. L'accessoire garde son cercle ocre, sans pastille « Rare ».
+- **Étiquette « Rare »** : pastille à côté du nom dans « Cœurs et objets », y compris à ×0.
+- Animations réduites : pas de gonflement, de secousse ni de flash ; la carte reste dorée, fixe.
+
 ## 0.37.0 — 2026-12-17
 
 Skins de fête pour les objets (demande de Léo, choix validés sur la planche jouable).
