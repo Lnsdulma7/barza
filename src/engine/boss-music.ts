@@ -21,8 +21,8 @@ export const MUSICS: Record<MusicId, Music> = {
   super: { bpm: 100, steps: 64, melody: pattern('0... ..1. 0... .... 4... ..5. 4.3. 1... 0... ..1. 0... 4... 5.4. 3.1. 0... ....') },
 }
 
-/** Durée d'une double croche (s). `rage` : boss presque vaincu, le tempo monte de 12 % (super boss seulement). */
-export const stepLength = (id: MusicId, rage = false) => 60 / (MUSICS[id].bpm * (rage && id === 'super' ? 1.12 : 1)) / 4
+/** Durée d'une double croche (s). `rage` : boss presque vaincu (super boss) ou dernière question du mini duel (v0.35) : tempo +12 %. */
+export const stepLength = (id: MusicId, rage = false) => 60 / (MUSICS[id].bpm * (rage ? 1.12 : 1)) / 4
 
 /** Le boss est « presque vaincu » au dernier quart de sa vie. */
 export const isRage = (life: number, total: number) => total > 0 && life > 0 && life / total <= 0.25

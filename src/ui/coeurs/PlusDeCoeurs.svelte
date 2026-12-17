@@ -13,6 +13,7 @@
   import { answerFeedback, feedback } from '../sfx'
   import { verdictTitle, type Title } from '../../engine/praise'
   import { drink } from '../../db/objets-data'
+  import { absorb } from '../objets/absorb'
   import { count, PLUME_GAIN } from '../../engine/objets'
   import { inventoryLive } from '../objets/session.svelte'
   import { objetIcon } from './store'
@@ -42,12 +43,14 @@
   let h = $derived($heartsLive)
   // Plume de résurrection (v0.14, maquette O3) : +5 à la place de la récupération.
   let plumes = $derived(count($inventoryLive, 'plume'))
-  async function plume() {
+  async function plume(e?: Event) {
     if (busy) return
     busy = true
+    const from = e?.currentTarget as Element | undefined
     const n = await drink('plume')
     busy = false
     if (n !== undefined) {
+      void absorb('plume', from, '.ligne')
       feedback('fin')
       onresume()
     }

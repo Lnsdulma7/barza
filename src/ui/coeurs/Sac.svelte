@@ -6,6 +6,7 @@
   import { heartsLive, hhmm, objetIcon } from './store'
   import { inventoryLive } from '../objets/session.svelte'
   import { drink, syncChests } from '../../db/objets-data'
+  import { absorb } from '../objets/absorb'
   import { count, OBJET_FAMILLES, OBJETS } from '../../engine/objets'
   import { feedback } from '../sfx'
 
@@ -16,12 +17,14 @@
 
   onMount(() => { void syncChests() })
 
-  async function boire(k: 'potion' | 'potion-verte') {
+  async function boire(k: 'potion' | 'potion-verte', e?: Event) {
     if (busy) return
     busy = true
+    const from = e?.currentTarget as Element | undefined
     const n = await drink(k)
     busy = false
     if (n !== undefined) {
+      void absorb(k, from, '.sac .ligne')
       feedback('objectif')
       msg = `${OBJETS[k].nom} bue : ${n} cœur${n > 1 ? 's' : ''}.`
     }
@@ -52,7 +55,7 @@
         <span class="ico"><img src={objetIcon(id)} alt="" width="30" height="30" /></span>
         <span class="txt"><b>{OBJETS[id].nom} <span class="ocre">×{n}</span></b><span class="s13">{OBJETS[id].effet}</span></span>
         {#if (id === 'potion' || id === 'potion-verte') && n > 0 && h && h.count >= 1 && h.count < 10}
-          <button class="btn primary act" disabled={busy} onclick={() => boire(id as 'potion' | 'potion-verte')}>Boire</button>
+          <button class="btn primary act" disabled={busy} onclick={(e) => boire(id as 'potion' | 'potion-verte', e)}>Boire</button>
         {/if}
       </div>
     {/each}

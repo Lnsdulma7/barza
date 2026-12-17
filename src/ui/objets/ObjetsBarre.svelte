@@ -7,6 +7,7 @@
   import { PIMENT_IDS, PIMENT_PLACES, type PimentId, type PimentPlace } from '../../engine/piment'
   import { inventoryLive, type ObjetsSession } from './session.svelte'
   import Pimenter from './Pimenter.svelte'
+  import { absorb } from './absorb'
 
   let { obj, qKey, started, lanternOk = true, onlantern, onsword, place, onspice }: {
     obj: ObjetsSession
@@ -35,16 +36,35 @@
   let sheet = $state(false)
   let cutting = false
 
-  async function lantern() {
+  // Consommation d'un objet (v0.35) : animation « Absorption » vers ce qu'il change.
+  const HEARTS = '.ligne'
+  const QUESTION = '[role=radiogroup], .choices, .question, .prompt'
+  let pimBtn = $state<HTMLElement>()
+
+  async function lantern(e: Event) {
     if (!qKey || lit || !lanternOk) return
-    if (await obj.light(qKey)) onlantern?.()
+    const from = e.currentTarget as Element
+    if (await obj.light(qKey)) { void absorb('lanterne', from, QUESTION); onlantern?.() }
   }
 
-  async function sword() {
+  async function sword(e: Event) {
     if (!qKey || cutting || !onsword) return
     cutting = true
-    if (await obj.sword()) onsword()
+    const from = e.currentTarget as Element
+    if (await obj.sword()) { void absorb('epee', from, QUESTION); onsword() }
     cutting = false
+  }
+
+  async function shield(e: Event) {
+    const from = e.currentTarget as Element
+    if (await obj.raiseShield()) void absorb('bouclier', from, HEARTS)
+  }
+
+  async function fer(e: Event) {
+    const from = e.currentTarget as Element
+    const arming = !obj.s.ferArmed
+    await obj.toggleFer()
+    if (arming && obj.s.ferArmed) void absorb('fer', from, HEARTS)
   }
 </script>
 
@@ -55,10 +75,10 @@
         <img src={objetIcon('lanterne')} alt="" width="26" height="26" /><span class="n">{nL}</span>
       </button>
     {/if}
-    <button class="it" class:on={obj.s.shield} disabled={obj.s.shield || started || nB === 0} onclick={() => obj.raiseShield()} aria-label={obj.s.shield ? 'Bouclier levé' : `Lever le bouclier (${nB})`}>
+    <button class="it" class:on={obj.s.shield} disabled={obj.s.shield || started || nB === 0} onclick={shield} aria-label={obj.s.shield ? 'Bouclier levé' : `Lever le bouclier (${nB})`}>
       <img src={objetIcon('bouclier')} alt="" width="26" height="26" /><span class="n">{nB}</span>
     </button>
-    <button class="it" class:on={obj.s.ferArmed} disabled={nF === 0 && !obj.s.ferArmed} onclick={() => obj.toggleFer()} aria-pressed={obj.s.ferArmed} aria-label="Fer à cheval ({nF}) : {obj.s.ferArmed ? 'armé' : 'armer'}">
+    <button class="it" class:on={obj.s.ferArmed} disabled={nF === 0 && !obj.s.ferArmed} onclick={fer} aria-pressed={obj.s.ferArmed} aria-label="Fer à cheval ({nF}) : {obj.s.ferArmed ? 'armé' : 'armer'}">
       <img src={objetIcon('fer')} alt="" width="26" height="26" /><span class="n">{nF}</span>
     </button>
     {#if onsword}
@@ -68,7 +88,7 @@
     {/if}
     {#if place}
       <span class="grow"></span>
-      <button class="pim" class:on={spiced} disabled={spiced || started || nP === 0} onclick={() => (sheet = true)} aria-label={spiced ? `Exercice pimenté : +${obj.boost} % d’XP` : 'Pimenter l’exercice'}>
+      <button bind:this={pimBtn} class="pim" class:on={spiced} disabled={spiced || started || nP === 0} onclick={() => (sheet = true)} aria-label={spiced ? `Exercice pimenté : +${obj.boost} % d’XP` : 'Pimenter l’exercice'}>
         <img src={objetIcon('ardei')} alt="" width="22" height="22" />{spiced ? `+${obj.boost} %` : 'Pimenter'}
       </button>
     {:else}
@@ -79,7 +99,7 @@
   </div>
 {/if}
 {#if sheet && place}
-  <Pimenter {obj} {place} onclose={(l) => { sheet = false; if (l.length) onspice?.(l) }} />
+  <Pimenter {obj} {place} onclose={(l) => { sheet = false; if (l.length) { void absorb(l[0], pimBtn, pimBtn); onspice?.(l) } }} />
 {/if}
 
 <style>

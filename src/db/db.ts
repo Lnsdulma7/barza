@@ -28,6 +28,8 @@ export interface Attempt {
   ms?: number
   /** Depuis la v0.16.3 : bonus « piment » en % (sablier, ardei iute…) d'une bonne réponse. */
   boost?: number
+  /** Depuis la v0.35 : XP fixée d'une réponse du mini duel (exercice `duel:…`). */
+  fixedXp?: number
 }
 export interface ErrorEntry { id: string; itemId: string; kind: string; count: number; lastAt: Date; note?: string }
 /**
@@ -74,6 +76,8 @@ export interface Profile {
   objets?: import('../engine/objets').Inventory
   /** Histoires graduées (v0.16) : reprise, mots touchés, meilleur score. Absent = rien lu. */
   histoires?: Record<string, import('../engine/histoires').StoryProgress>
+  /** Mini duel du jour (v0.35) : boss du jour, essais, victoire, cycle des 16 mini boss. */
+  duel?: import('../engine/duel').DuelState
 }
 export interface Achievement { id: string; at: Date }
 /** Objectif « je peux… » (M2). `by` : qui l'a coché ; `off` : décoché par moi (l'app ne le recoche plus). */
