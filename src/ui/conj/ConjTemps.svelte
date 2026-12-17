@@ -76,7 +76,7 @@
         <span class="grow"><span lang="ro" class="ro">{ex.ro}</span><span class="muted fr">{ex.fr}</span></span>
         {#if canSpeak()}
           <button class="cj-listen" aria-label="Écouter" onclick={() => speakRo(ex.ro)}>
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--ocre)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--ocre)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
           </button>
         {/if}
       </div>

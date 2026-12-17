@@ -1,4 +1,5 @@
 <script lang="ts">
+  import SonIcone from '../SonIcone.svelte'
   // L8-L11 · Mode « Répéter » (shadowing, lot 19, v0.16.2) : phrase par phrase, écouter le modèle (voix de l'allié),
   // s'enregistrer (micro local, arrêt auto 15 s), comparer. Pas de note ni d'XP ; seul le dernier essai par phrase
   // est gardé, sur le téléphone, hors sauvegarde (choix de Léo, 2026-12-11).
@@ -274,7 +275,7 @@
               {#if playing}
                 <svg width="28" height="28" viewBox="0 0 24 24" fill="var(--ocre)" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
               {:else}
-                <svg width="30" height="30" viewBox="0 0 24 24" fill="var(--ocre)" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>
+                <span style="color:var(--ocre);display:inline-flex"><SonIcone size={30} /></span>
               {/if}
             </button>
             <span class="muted s13">{listens ? `Écoutée ${listens} fois` : 'Écoute-la une ou deux fois'}</span>
@@ -308,7 +309,7 @@
           <span class="label">3 · Compare</span>
           <div class="track" class:on={playing === 'model'}>
             <button class="tp model" aria-label="Écouter le modèle" onclick={listen}>
-              {#if playing === 'model'}<svg width="18" height="18" viewBox="0 0 24 24" fill="#17120F" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>{:else}<svg width="18" height="18" viewBox="0 0 24 24" fill="#17120F" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>{/if}
+              {#if playing === 'model'}<svg width="18" height="18" viewBox="0 0 24 24" fill="#17120F" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>{:else}<span style="color:#17120F;display:inline-flex"><SonIcone size={20} /></span>{/if}
             </button>
             <span class="col"><span class="s14"><b>Modèle</b> <span class="muted">· {speaker(line).split(' ').pop()}, {slow ? '0,8×' : '1×'}</span></span>{@render wave(modelBars(line.ro, BARS), 'ocre')}</span>
           </div>

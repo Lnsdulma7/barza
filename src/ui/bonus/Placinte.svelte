@@ -1,4 +1,5 @@
 <script lang="ts">
+  import SonIcone from '../SonIcone.svelte'
   // Plăcintele Bunicii : Bunica dicte une recette, on touche les ingrédients pour remplir le bol, puis « Au four ! ».
   import { buildRecette, INGREDIENTS, PLACINTE_ROUNDS, placinteWon, recetteOk, type Recette } from '../../engine/bonus'
   import { seededRng } from '../../engine/quiz'
@@ -45,7 +46,7 @@
   <div class="top"><span class="n">{i + 1}/{PLACINTE_ROUNDS}</span><button class="x" aria-label="Quitter" onclick={onquit}>✕</button></div>
   <span class="label">Mets dans le bol ce que dit Bunica</span>
   <div class="card say" lang="ro"><b>{r.ro}</b>
-    <span class="row"><button class="mini" onclick={() => speakAlly('bunica', r.ro)}>🔊 Réécouter</button><button class="mini" onclick={() => (showFr = !showFr)}>{showFr ? 'Cacher' : 'Voir'} le français</button></span>
+    <span class="row"><button class="mini" onclick={() => speakAlly('bunica', r.ro)}><SonIcone size={16} /> Réécouter</button><button class="mini" onclick={() => (showFr = !showFr)}>{showFr ? 'Cacher' : 'Voir'} le français</button></span>
     {#if showFr}<span class="muted fr">{r.fr}</span>{/if}
   </div>
   <div class="bowl" aria-label="Le bol">{bowl || '·'}</div>

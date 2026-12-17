@@ -1,4 +1,5 @@
 <script lang="ts">
+  import SonIcone from '../SonIcone.svelte'
   // O4 : test de positionnement en 4 blocs. Pas de correction affichée pendant le test :
   // le bilan arrive en O5. « Je ne sais pas » compte comme une erreur, sans pénalité de plus.
   import './onboarding.css'
@@ -92,7 +93,7 @@
       {#if block.audio}
         <div class="listen">
           <button class="spk" aria-label="Réécouter la phrase" onclick={() => speakRo(question.ro)}>
-            <svg viewBox="0 0 24 24" width="36" height="36" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>
+            <SonIcone size={36} />
           </button>
           <button class="ob-link" onclick={() => speakRo(question.ro, { slower: true })}>Plus lentement</button>
         </div>

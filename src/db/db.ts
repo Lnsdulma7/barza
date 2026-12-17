@@ -94,6 +94,10 @@ export interface Settings {
   /** Volume de la musique des mini-jeux, 0,05 à 1 (0,35 par défaut). */
   musicVolume?: number
   theme: 'sombre' | 'clair' | 'système'
+  /** Thème automatique (v0.34) : Ivoire de l'aube au crépuscule, Broderie la nuit. Désactivé par défaut. */
+  themeAuto?: boolean
+  /** Ville servant au calcul du lever et du coucher du soleil (id de engine/theme-auto). */
+  themeCity?: string
   voiceURI?: string
   speechRate: number
   retention: number

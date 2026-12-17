@@ -1,4 +1,5 @@
 <script lang="ts">
+  import SonIcone from '../SonIcone.svelte'
   // A2 · Étape du voyage (maquette A2-etape, lot 9) : l'allié qui t'accueille, le lieu, ce qui est débloqué.
   import SubHead from '../progress/SubHead.svelte'
   import { ALLIES, STAGES } from '../../db/journey-data'
@@ -26,7 +27,7 @@
           <span lang="ro" class="ro">{s.greeting.ro}</span>
           <span class="muted s13">{s.greeting.fr}</span>
           <button class="listen" onclick={() => speakAlly(who.id, s.greeting.ro)}>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>Écouter
+            <SonIcone size={16} /> Écouter
           </button>
         </div>
       </div>

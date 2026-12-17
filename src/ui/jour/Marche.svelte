@@ -1,4 +1,5 @@
 <script lang="ts">
+  import SonIcone from '../SonIcone.svelte'
   // Une « marche » d'Aujourd'hui › Apprendre (lot 19, maquettes PA-A1 à PA-A3 validées) : la notion en une phrase (Regarder),
   // puis 6 exercices qui montent doucement (Avec aide, Tout seul), puis Bravo. Chaque erreur coûte un cœur (choix de Léo).
   import { onMount } from 'svelte'
@@ -237,7 +238,7 @@
       <div class="ally">
         <img src={allySprite(m.ex.who, 'parle')} alt="" width="40" height="43" />
         <span class="grow"><b lang="ro">{m.ex.ro}</b><br /><span class="muted small">{m.ex.fr}</span></span>
-        {#if canSpeak()}<button class="listen" aria-label="Écouter" onclick={listenIntro}>🔊</button>{/if}
+        {#if canSpeak()}<button class="listen" aria-label="Écouter" onclick={listenIntro}><SonIcone size={22} /></button>{/if}
       </div>
     </div>
     <p class="muted small tipline">{m.tip}</p>
@@ -261,7 +262,7 @@
         {#if reste !== undefined}<PerteCoeur {reste} />{/if}
         {#if verdict === 'faux' && given}<div class="pair"><span class="muted small">Ta réponse</span><span lang="ro" class="strike">{given}</span></div>{/if}
         <div class="pair"><span class="grow"><span class="muted small">{verdict === 'juste' ? 'Réponse' : 'Réponse attendue'}</span><span lang="ro" class="bold">{fill(q.ro, q.answer)}</span></span>
-          {#if canSpeak()}<button class="listen" aria-label="Écouter" onclick={() => speakRo(q!.speak)}>🔊</button>{/if}
+          {#if canSpeak()}<button class="listen" aria-label="Écouter" onclick={() => speakRo(q!.speak)}><SonIcone size={22} /></button>{/if}
         </div>
         {#if verdict === 'presque'}<p class="small">Juste, mais attention aux diacritiques (ă, â, î, ș, ț).</p>{/if}
         {#if verdict === 'faux'}<p class="small tip"><b>Coup de pouce</b> · {q.why ?? m.tip}</p>{/if}

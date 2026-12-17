@@ -9,6 +9,9 @@ Corrections de la session du jour, de l'accueil et de la barre de navigation (de
 - **Pluie de lei** (tas de pièces) dans la page « Objectif atteint ».
 - **Musique et sons coupés quand l'app passe en arrière-plan**, reprise au retour (musiques de mini-jeux et de boss comprises).
 - **Pastille violette du jeu bonus** : la croix droite « + » remplace l'étoile, centrée.
+- **Jeu fermé une fois fait** (choix A de Léo) : le Jeu du jour et le jeu bonus passent en tuile grise « ✓ Cœur gagné · prochain jeu demain », Vulpița en gris, plus cliquables. Style partagé (classe `.ferme`) pour le mini duel de boss.
+- **Une seule icône de son** (haut-parleur à ondes, trait fin) dans toute l'app : composant `SonIcone`, qui remplace les 🔊, ▶ et anciens haut-parleurs.
+- **Thème automatique** (Réglages, désactivé par défaut) : Ivoire de l'aube au crépuscule du soir, Broderie la nuit, calculé sur le téléphone avec le soleil de la ville choisie (sans réseau ni GPS).
 - **Barre de navigation** : icônes sobres au trait fin à la place du pixel art.
 
 ## 0.33.1 — 2026-12-17

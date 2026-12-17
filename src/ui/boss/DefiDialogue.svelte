@@ -1,4 +1,5 @@
 <script lang="ts">
+  import SonIcone from '../SonIcone.svelte'
   // D1 · D2 · Dialogue de défi (v0.17) : 3 bulles très courtes entre le boss et Barza, avant chaque combat.
   // Plein écran, « Passer » à tout moment ; le super boss a un fond doré, les boss d'Apprendre un fond rouge brun.
   import type { DefiBubble } from '../../engine/quete'
@@ -26,7 +27,7 @@
         <span lang="ro" class="ro">{b.ro}</span>
         <span class="fr">{b.fr}</span>
         <button class="ear" aria-label="Écouter" onclick={() => speakRo(b.ro)}>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9zM16 8a5 5 0 0 1 0 8"/></svg>
+          <SonIcone size={16} />
         </button>
       </div>
     {/each}

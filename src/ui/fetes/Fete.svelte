@@ -1,4 +1,5 @@
 <script lang="ts">
+  import SonIcone from '../SonIcone.svelte'
   // E1 · Fiche de la fête (maquette E1-fiche, lot 10) : courte explication, note MD, phrases du jour,
   // puis la session de fête (12 exercices sur ses mots). Aussi rejouable depuis le calendrier (E4).
   import SubHead from '../progress/SubHead.svelte'
@@ -28,7 +29,7 @@
 {#snippet listen(text: string)}
   {#if canSpeak()}
     <button class="play" aria-label="Écouter {text}" onclick={() => speakRo(text)}>
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>
+      <SonIcone size={16} />
     </button>
   {/if}
 {/snippet}

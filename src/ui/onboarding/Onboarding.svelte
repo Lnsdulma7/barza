@@ -1,4 +1,5 @@
 <script lang="ts">
+  import SonIcone from '../SonIcone.svelte'
   // Premier lancement : O1 bienvenue, O2 voix, O3 objectif, O4 test, O5 résultat, O6 sauvegarde.
   // Toutes les étapes après O1 se passent. Rien ici ne touche aux cartes ni à l'historique.
   import './onboarding.css'
@@ -151,7 +152,7 @@
       </div>
       <div class="speaker">
         <button class="spk" aria-label="Écouter la phrase" onclick={() => speakRo(PHRASE)} disabled={!canSpeak()}>
-          <svg viewBox="0 0 24 24" width="44" height="44" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>
+          <SonIcone size={44} />
         </button>
         <span lang="ro" class="phrase">{PHRASE}</span>
         <span class="muted">Bienvenue en Moldavie !</span>

@@ -12,6 +12,7 @@
   import { parseBackup, type ParsedBackup } from '../../db/backup'
   import { disableReminders, enableReminders, reminderSupport, showExampleReminder, type ReminderSupport } from '../reminders'
   import Switch from '../kit/Switch.svelte'
+  import { CITIES, cityOf } from '../../engine/theme-auto'
   import SubHead from '../progress/SubHead.svelte'
 
   const settings = liveQuery(() => db.settings.get('me'))
@@ -100,9 +101,17 @@
         <input type="range" min="5" max="100" step="5" value={Math.round((s.musicVolume ?? 0.35) * 100)} aria-label="Volume de la musique"
           onchange={(e) => save({ musicVolume: Number(e.currentTarget.value) / 100 })} /></label>
     {/if}
+    <Switch label="Thème automatique" checked={s.themeAuto === true} onchange={(e) => save({ themeAuto: e.currentTarget.checked })} />
+    {#if s.themeAuto}
+      <label class="row vol"><span>Ville du soleil</span>
+        <select value={cityOf(s.themeCity).id} aria-label="Ville pour le lever et le coucher du soleil" onchange={(e) => save({ themeCity: e.currentTarget.value })}>
+          {#each CITIES as c}<option value={c.id}>{c.name}</option>{/each}
+        </select></label>
+    {/if}
     <Switch label="Vibrations" checked={s.vibrations} onchange={(e) => { const on = e.currentTarget.checked; save({ vibrations: on }); if (on) navigator.vibrate?.(VIBRATIONS.faux) }} />
     <Switch label="Réduire les animations" checked={s.reduceMotion} onchange={(e) => save({ reduceMotion: e.currentTarget.checked })} />
   </div>
+  {#if s.themeAuto}<p class="muted note">Ivoire de l'aube au crépuscule du soir, Broderie la nuit, calculés sur ton téléphone (sans réseau). Il remplace le thème porté tant qu'il est activé.</p>{/if}
   <p class="muted note">Prononciation : voix roumaine de ton téléphone. Elle a l'accent du roumain standard, pas l'accent moldave.</p>
 
   <h2>Rappels</h2>
@@ -171,6 +180,7 @@
   h2 { margin: 20px 0 0; font-size: 1.15rem; font-weight: 700; }
   .group { padding: 4px 16px; display: grid; }
   .group > :global(* + *) { box-shadow: 0 -1px 0 var(--line); }
+  .vol select { min-height: 44px; max-width: 50%; background: var(--surface-2); color: var(--text); border: 0; border-radius: 12px; padding: 0 12px; font: inherit; }
   .vol input { width: 45%; min-height: 44px; accent-color: var(--accent, #D9A441); }
   .row { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; background: none; border: 0; padding: 0; color: var(--text); text-align: left; cursor: pointer; }
   .val { display: inline-flex; align-items: center; gap: 4px; color: var(--text-2); font-weight: 600; }

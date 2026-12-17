@@ -19,10 +19,10 @@
     <img class="px" src={vulpita('contente')} alt="" width="26" height="28" />Jeu du jour · +1 cœur
   </a>
 {:else}
-  <a class="jeu" href="#/accueil/jeu">
-    <span class="label">Jeu du jour · {game === 'vendange' ? 'Vendange' : 'Marché'}</span>
+  <a class="jeu" class:ferme={!open} href={open ? '#/accueil/jeu' : undefined} aria-disabled={!open}>
+    <span class="label">Jeu du jour · {game === 'vendange' ? 'Vendange' : 'Marché'}{open ? '' : ' · fait'}</span>
     <span class="t">{title}</span>
-    <span class="s">{open ? 'Un cœur à gagner par jour.' : 'Cœur gagné !'}</span>
+    <span class="s">{#if open}Un cœur à gagner par jour.{:else}<span class="ok">✓ Cœur gagné</span> · prochain jeu demain{/if}</span>
     <img class="px fox" src={vulpita(open ? 'contente' : 'fiere')} alt="Vulpița, mascotte du jeu du jour" width="44" height="47" />
   </a>
 {/if}
