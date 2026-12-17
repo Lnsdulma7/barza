@@ -10,7 +10,9 @@
   import { dayKey, STREAK_MIN_XP } from '../../engine/xp'
   import { BONUS, bonusOfDay } from '../../engine/bonus'
   import { bonusDone } from '../../db/hearts-data'
-  import { allySprite } from '../voyage/assets'
+  import { allySprite, bossSprite } from '../voyage/assets'
+  import { readDuel } from '../../db/duel-data'
+  import { bonusApparition, duelApparition, MINI_BOSS_BY_ID, type BonusApparition, type DuelApparition, type DuelState } from '../../engine/duel'
   import Cigogne from '../Cigogne.svelte'
   import FeuDeCamp from '../home/FeuDeCamp.svelte'
   import ProchaineFete from '../home/ProchaineFete.svelte'
@@ -35,6 +37,7 @@
   import { onMount } from 'svelte'
   import { inventoryLive } from '../objets/session.svelte'
   import { drink, syncChests } from '../../db/objets-data'
+  import { absorb } from '../objets/absorb'
   import { syncSucces } from '../../db/succes-data'
   import { count, PLUME_GAIN } from '../../engine/objets'
   import BoutiqueVestiaire from '../boutique/BoutiqueVestiaire.svelte'
@@ -58,8 +61,45 @@
   // Jeu bonus du jour (lot 19) : un par jour, proposé quand les 3 étapes sont finies.
   const bonusInfo = BONUS[bonusOfDay(dayKey(new Date()))]
   let bonusFait = $state(false)
-  $effect(() => { void $chemin; void bonusDone().then((d) => (bonusFait = d)) })
+  let bonusLoaded = $state(false)
+  $effect(() => { void $chemin; void bonusDone().then((d) => { bonusFait = d; bonusLoaded = true }) })
   let step = $derived($chemin?.step ?? 'jour')
+  // Mini duel du jour (v0.35) : 5e marche du fil, dès que le jeu bonus a été joué jusqu'au bout (gagné ou non).
+  // Grande apparition une fois par jour (Irruption, Face-à-face, Sortie de l'ombre à tour de rôle), ensuite une secousse.
+  // Le jeu bonus surgit aussi (Étoile filante ou Paquet-cadeau) la première fois qu'il se débloque dans la journée.
+  const day = dayKey(new Date())
+  const lsGet = (k: string) => { try { return localStorage.getItem(k) } catch { return null } }
+  const lsSet = (k: string) => { try { localStorage.setItem(k, '1') } catch { /* stockage indisponible */ } }
+  const bonusJoue = lsGet(`barza.bonus.joue.${day}`) === '1'
+  let duelS = $state<DuelState>()
+  $effect(() => { if (step === 'fini') void readDuel().then((s) => (duelS = s)) })
+  let bonusAppear = $state<BonusApparition>()
+  let duelAppear = $state<DuelApparition | 'secousse'>()
+  let decided = false
+  $effect(() => {
+    if (decided || step !== 'fini' || !bonusLoaded) return
+    if (!bonusFait && !bonusJoue) {
+      decided = true
+      if (!lsGet(`barza.bonus.vu.${day}`)) { lsSet(`barza.bonus.vu.${day}`); bonusAppear = bonusApparition(day) }
+      return
+    }
+    if (!duelS) return
+    decided = true
+    if (duelS.won) return
+    if (!lsGet(`barza.duel.vu.${day}`)) { lsSet(`barza.duel.vu.${day}`); duelAppear = duelApparition(day) }
+    else duelAppear = 'secousse'
+  })
+  let duel = $derived.by(() => {
+    if (step !== 'fini' || !bonusLoaded || !(bonusFait || bonusJoue) || !duelS) return undefined
+    const b = MINI_BOSS_BY_ID.get(duelS.boss)
+    if (!b) return undefined
+    const state: 'dispo' | 'perdu' | 'gagne' = duelS.won ? 'gagne' : duelS.tries > 0 ? 'perdu' : 'dispo'
+    return {
+      name: b.name, state, defi: bossSprite(b.id),
+      sprite: bossSprite(b.id, state === 'gagne' ? 'vaincu' : state === 'perdu' ? 'moqueur' : 'defi'),
+      go: () => go('accueil', 'duel'), appear: duelAppear,
+    }
+  })
   let jourSub = $derived([counts.due ? `${Math.min(counts.due, JOUR_DUE_MAX)} à revoir` : '', `${JOUR_NEW} mots`].filter(Boolean).join(' · '))
   let today = $derived($xp?.today ?? 0)
   let goal = $derived($xp?.goal ?? 400)
@@ -76,8 +116,9 @@
   let plumes = $derived(count(inv, 'plume'))
   // v0.15 : badges déjà mérités donnés en silence à l'ouverture (la fin d'exercice ne montre que les nouveaux).
   onMount(() => { void syncChests().then(() => syncSucces()) })
-  async function plume() {
-    if ((await drink('plume')) !== undefined) feedback('objectif')
+  async function plume(e?: Event) {
+    const from = e?.currentTarget as Element | undefined
+    if ((await drink('plume')) !== undefined) { void absorb('plume', from, '.pills a[href="#/profil/coeurs"]'); feedback('objectif') }
   }
 
   // Bandeau « gel utilisé » / « nouvelle série » : une fois par jour, refermable.
@@ -207,7 +248,8 @@
     {#if $chemin}
       <FilDuJour state={$chemin.state} {step} sub={jourSub} jour={jourCta}
         apprendre={startApprendre} quiz={() => go('reviser', 'quiz')}
-        bonus={{ t: bonusInfo.title, s: `${bonusInfo.sub} · +1 cœur`, go: () => go('accueil', 'bonus'), done: bonusFait, ally: allySprite(bonusInfo.host, 'content') }} />
+        bonus={{ t: bonusInfo.title, s: `${bonusInfo.sub} · +1 cœur`, go: () => go('accueil', 'bonus'), done: bonusFait, ally: allySprite(bonusInfo.host, 'content'), appear: bonusAppear }}
+        {duel} />
       {#if step === 'apprendre' || step === 'quiz'}
         <EncoreMots day={$chemin.state.day} jour={$chemin.state.jour} who={$nextScene ?? undefined} onclick={encore} />
       {/if}

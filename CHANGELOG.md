@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.35.0 — 2026-12-17
+
+Mini duel du jour, apparitions animées et animation des objets (demande de Léo, choix validés sur la planche jouable).
+
+- **Mini duel du jour** : 5e marche du fil « Aujourd'hui », juste sous le jeu bonus, dès que celui-ci a été joué jusqu'au bout. Un des 16 mini boss (les 8 du voyage et les 8 d'Apprendre) défie Léo, sans dialogue, sur la musique « Hora espiègle » (tempo +12 % au dernier coup). 5 questions relevées sur les mots du jour, sans QCM : traduction à taper, phrase à trous à taper, mots dans l'ordre avec 2 mots en trop, dictée, expression à traduire. 1 faute permise, la 2e fait perdre. Aucun cœur en jeu.
+- **Gains** : 3 XP par bonne réponse, +1 par réponse en combo dès la 3e (21 au plus), pleine XP au 1er essai, moitié à la 1re revanche, rien ensuite ; 15 lei à la victoire, une fois par jour. Revanche illimitée avec 5 nouvelles questions. Page de victoire (Barza « hourra », boss vaincu, tampon VAINCU, confettis, boss de demain en ombre), sans note. Défaite : le boss se moque, Barza encourage.
+- **Rotation** : les 16 mini boss dans un ordre mélangé, sans répétition avant d'avoir fait le tour, jamais deux jours de suite le même. Une fois gagné, la carte passe en tuile grise « fait » (même style que le Jeu du jour).
+- **Apparition du duel sur l'accueil**, une par jour à tour de rôle : Irruption (le boss tombe, l'accueil tremble), Face-à-face (écran VS Barza contre le boss), Sortie de l'ombre (silhouette aux yeux rouges, puis éclair). Grande apparition une fois par jour, ensuite une petite secousse de la carte à chaque retour.
+- **Apparition du jeu bonus** quand il se débloque, un jour sur deux : Étoile filante (une étoile descend le fil et ouvre la carte) ou Paquet-cadeau (un paquet tombe, gigote, s'ouvre).
+- **Animation « Absorption »** pour tout objet consommé (potions, plume, bouclier, fer à cheval, lanterne, épée, piments) : l'objet grossit au centre dans un halo puis file en pixels vers ce qu'il change.
+- Les apparitions attendent la fin de l'animation d'ouverture. « Réduire les animations » : simple fondu, rien ne bouge.
+- Sprites des humeurs (moqueur, touché, vaincu) ajoutés pour Baciul, Cocoșul, Baba Dochia, Sânziana, Spiridușul et Tândală.
+
 ## 0.34.0 — 2026-12-17
 
 Corrections de la session du jour, de l'accueil et de la barre de navigation (demande de Léo).

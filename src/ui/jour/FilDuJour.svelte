@@ -2,19 +2,44 @@
   // Fil du jour (accueil repensé, maquettes A0v2-A1 et A2 du lot 17) : le chemin du jour se lit de haut en bas,
   // l'étape en cours devient le bouton principal. Remplace le Chemin horizontal + le bouton « Vocabulaire ».
   import { CHEMIN_APPRENDRE, type CheminState, type CheminStep } from '../../engine/jour'
+  import type { BonusApparition, DuelApparition } from '../../engine/duel'
+  import { apparitionSound, playBonus, playDuel, shakeCard } from '../duel/apparition'
+  import barzaFiere from '../../assets/cigogne/fiere.svg?url'
+  import Leu from '../lei/Leu.svelte'
 
   type Cta = { t: string; s: string; go: () => void }
-  let { state, step, sub, jour, apprendre, quiz, bonus }: {
+  let { state: cs, step, sub, jour, apprendre, quiz, bonus, duel }: {
     state: CheminState; step: CheminStep; sub: string
     jour: Cta; apprendre: () => void; quiz: () => void
     /** Jeu bonus du jour (lot 19) : apparaît quand les 3 étapes sont finies. `done` : cœur bonus déjà gagné. */
-    bonus?: Cta & { done: boolean; ally: string }
+    bonus?: Cta & { done: boolean; ally: string; appear?: BonusApparition }
+    /** Mini duel du jour (v0.35) : 5e marche, après le jeu bonus. `appear` : grande apparition du jour, ou petite secousse. */
+    duel?: { name: string; sprite: string; defi: string; state: 'dispo' | 'perdu' | 'gagne'; tomorrow?: string; go: () => void; appear?: DuelApparition | 'secousse' }
   } = $props()
+  let duelCard = $state<HTMLElement>()
+  let duelDot = $state<HTMLElement>()
+  let duelBoss = $state<HTMLElement>()
+  let duelTitle = $state<HTMLElement>()
+  let bonusCard = $state<HTMLElement>()
+  let bonusDot = $state<HTMLElement>()
+  let bonusAlly = $state<HTMLElement>()
+  let played = false
+  $effect(() => {
+    if (played) return
+    if (bonus?.appear && bonusCard && bonusDot) {
+      played = true
+      void playBonus(bonus.appear, { card: bonusCard, dot: bonusDot, from: bonusDot.closest('ol')?.children[2]?.querySelector('.dot') as HTMLElement | null, ally: bonusAlly }, (k) => void apparitionSound(k))
+    } else if (duel?.appear && duelCard && duelDot && duelBoss && duelTitle) {
+      played = true
+      if (duel.appear === 'secousse') void shakeCard(duelCard)
+      else void playDuel(duel.appear, { card: duelCard, dot: duelDot, boss: duelBoss, title: duelTitle }, { boss: duel.defi, barza: barzaFiere, name: duel.name }, (k) => void apparitionSound(k))
+    }
+  })
   const ORDER: CheminStep[] = ['jour', 'apprendre', 'quiz']
   let cur = $derived(step === 'fini' ? 3 : ORDER.indexOf(step))
   let steps = $derived([
     { t: jour.t, s: jour.s, go: jour.go },
-    { t: 'Apprendre', s: state.apprendre >= 1 ? `Conjugaison · ${Math.min(state.apprendre, CHEMIN_APPRENDRE)}/${CHEMIN_APPRENDRE}` : `Grammaire puis conjugaison · 0/${CHEMIN_APPRENDRE}`, go: apprendre },
+    { t: 'Apprendre', s: cs.apprendre >= 1 ? `Conjugaison · ${Math.min(cs.apprendre, CHEMIN_APPRENDRE)}/${CHEMIN_APPRENDRE}` : `Grammaire puis conjugaison · 0/${CHEMIN_APPRENDRE}`, go: apprendre },
     { t: 'Quiz mélangé', s: '10 questions', go: quiz },
   ])
   // Hors étape en cours : texte court.
@@ -48,13 +73,35 @@
     {/each}
     {#if cur >= 3 && bonus}
       <li class="cur bonus-li">
-        <span class="dot star" aria-hidden="true">
+        <span class="dot star" aria-hidden="true" bind:this={bonusDot}>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1c140c" stroke-width="3.6" stroke-linecap="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg>
         </span>
-        <button class="cta bonus" class:fait={bonus.done} class:ferme={bonus.done} disabled={bonus.done} onclick={bonus.go}>
+        <button bind:this={bonusCard} class="cta bonus" class:fait={bonus.done} class:ferme={bonus.done} disabled={bonus.done} onclick={bonus.go}>
           <span class="c-txt"><span class="c-k">{bonus.done ? 'Bonus du jour · fait' : 'Bonus du jour · nouveau'}</span><span class="c-t">{bonus.t}</span><span class="c-s">{#if bonus.done}<span class="ok">✓ Cœur gagné</span> · prochain jeu demain{:else}{bonus.s}{/if}</span></span>
-          <img class="b-ally" src={bonus.ally} alt="" width="46" height="49" />
+          <img bind:this={bonusAlly} class="b-ally" src={bonus.ally} alt="" width="46" height="49" />
           <span class="shine" aria-hidden="true"></span>
+        </button>
+      </li>
+    {/if}
+    {#if cur >= 3 && duel}
+      <li class="cur duel-li">
+        <span class="dot duel" aria-hidden="true" bind:this={duelDot}>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#ff9db0" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M5 5l9 9M19 5l-9 9M7 17l-3 3M17 17l3 3"/></svg>
+        </span>
+        <button bind:this={duelCard} class="cta duel" class:ferme={duel.state === 'gagne'} disabled={duel.state === 'gagne'} onclick={duel.go}>
+          <span class="c-txt">
+            {#if duel.state === 'gagne'}
+              <span class="c-k">Mini duel · fait</span>
+              <span class="c-t" bind:this={duelTitle}>{duel.name} est vaincu</span>
+              <span class="c-s"><span class="ok">✓ Duel gagné</span> · prochain duel demain</span>
+            {:else}
+              <span class="c-k">{duel.state === 'perdu' ? 'Mini duel · revanche possible' : 'Mini duel · nouveau'}</span>
+              <span class="c-t" bind:this={duelTitle}>{duel.state === 'perdu' ? `${duel.name} t’a eu` : `${duel.name} te défie`}</span>
+              <span class="c-s">{duel.state === 'perdu' ? '5 nouvelles questions' : '5 questions · 1 faute permise'}</span>
+              <span class="chips"><span class="chip">+XP en jouant</span><span class="chip"><Leu size={14} />15 lei</span></span>
+            {/if}
+          </span>
+          <img bind:this={duelBoss} class="d-boss" class:idle={duel.state !== 'gagne'} src={duel.sprite} alt="" width="84" height="90" />
         </button>
       </li>
     {/if}
@@ -103,6 +150,20 @@
   .fait .shine { display: none; }
   @keyframes sweep { 0%, 70% { left: -40px; } 100% { left: 110%; } }
   @keyframes eclot { 0% { opacity: 0; transform: translateY(14px) scale(.96); } 100% { opacity: 1; transform: none; } }
-  @media (prefers-reduced-motion: reduce) { .shine, .bonus-li { animation: none; } }
+  /* Mini duel (v0.35) : « Fer du Zmeu », noir et rubis (VALIDÉ le 2026-12-17), boss en grand qui dépasse de la carte. */
+  .dot.duel { background: #1d0b10; border: 2px solid #d63456; box-shadow: 0 0 0 6px rgba(214,52,86,.22), 0 0 16px rgba(214,52,86,.4); }
+  .cta.duel { overflow: visible; min-height: 108px; padding-right: 96px; background: linear-gradient(135deg, #3a1420, #1d0b10); border: 1px solid rgba(214,52,86,.45);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.14), 0 4px 0 #120509, 0 0 26px rgba(214,52,86,.4); }
+  .cta.duel:active { box-shadow: 0 1px 0 #120509; }
+  .cta.duel .c-k { color: #ff9db0; }
+  .d-boss { position: absolute; right: 6px; bottom: 6px; image-rendering: pixelated; filter: drop-shadow(0 4px 0 rgba(0,0,0,.35)); }
+  .d-boss.idle { animation: bob 2.4s ease-in-out infinite; }
+  @keyframes bob { 50% { transform: translateY(-4px); } }
+  .chips { display: flex; gap: 6px; margin-top: 6px; flex-wrap: wrap; }
+  .chip { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 700; background: rgba(0,0,0,.3); border-radius: 999px; padding: 3px 9px; }
+  .cta.duel.ferme { min-height: 0; }
+  .cta.duel.ferme .d-boss { width: 62px; height: auto; }
+  @media (prefers-reduced-motion: reduce) { .shine, .bonus-li, .d-boss.idle { animation: none; } }
+  :global(.reduce-motion) .d-boss.idle { animation: none; }
   :global(.reduce-motion) .shine, :global(.reduce-motion) .bonus-li { animation: none; }
 </style>

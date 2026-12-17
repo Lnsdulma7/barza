@@ -79,6 +79,7 @@ const LABEL: Record<string, string> = {
   'lei:palier': 'Nouveau palier de rang',
   'lei:record': 'Record battu (fantôme)',
   'lei:boss': 'Boss vaincu',
+  'lei:duel': 'Mini duel gagné',
   'lei:coffre': 'Trouvé dans un coffre',
   'lei:succes': 'Succès débloqué',
   'lei:histoire': 'Histoire lue',

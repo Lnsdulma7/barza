@@ -5,6 +5,7 @@
   import contente from '../../assets/cigogne/contente.svg?raw'
   import { dureeOuverture, losange, salut } from '../../engine/salut'
   import { feedback, unlockAudio } from '../sfx'
+  import { finOuverture } from './fin'
 
   let visible = $state(true)
   let sortie = $state(false)
@@ -34,7 +35,7 @@
   function fermer() {
     if (sortie) return
     sortie = true
-    setTimeout(() => (visible = false), reduire ? 0 : 250)
+    setTimeout(() => { visible = false; finOuverture() }, reduire ? 0 : 250)
   }
   setTimeout(fermer, dureeOuverture(reduire) + (reduire ? 0 : 250))
 </script>

@@ -76,6 +76,8 @@ export interface XpEvent {
   ms?: number
   /** Bonus « piment » en % (sablier, ardei iute…), depuis la v0.16.3. Sur les bonnes réponses seulement. */
   boost?: number
+  /** Mini duel (v0.35) : XP déjà calculée par son propre barème (engine/duel.ts), hors combo et hors gains dégressifs. */
+  fixed?: number
 }
 
 export interface XpAward {
@@ -126,6 +128,8 @@ export interface AttemptLike {
   at: Date
   ms?: number
   boost?: number
+  /** Mini duel (v0.35) : XP fixée au moment de la réponse. */
+  fixedXp?: number
 }
 
 /** Catégorie et base d'une tentative, d'après son type d'exercice. `undefined` : ne rapporte pas d'XP. */
@@ -140,6 +144,11 @@ export function attemptBase(exercise: string): { category: XpCategory; base: num
 }
 
 export function attemptEvent(a: AttemptLike, level?: string, mastered = false): XpEvent | undefined {
+  // Mini duel : son XP est fixée par son barème (3 + combo, ½ à la 1re revanche, 0 ensuite).
+  if (a.exercise.startsWith('duel:')) {
+    const outcome: Outcome = a.verdict ?? (a.correct ? 'juste' : 'faux')
+    return { at: a.at, key: `${a.exercise}|${a.itemId}|${a.at.getTime()}`, category: 'quiz', base: 0, outcome, item: a.itemId, exercise: a.exercise, fixed: a.fixedXp ?? 0 }
+  }
   const b = attemptBase(a.exercise)
   if (!b) return undefined
   const outcome: Outcome = a.verdict ?? (a.correct ? 'juste' : 'faux')
@@ -171,6 +180,10 @@ export function scoreDay(events: XpEvent[]): XpAward[] {
   let lastAt = -Infinity
   const out: XpAward[] = []
   for (const e of sorted) {
+    if (e.fixed !== undefined) {
+      out.push({ event: e, xp: e.outcome === 'faux' ? 0 : e.fixed, combo: 0, comboPct: 0, comboXp: 0, repeat: 1 })
+      continue
+    }
     const t = e.at.getTime()
     if (t - lastAt > COMBO_GAP_MS) combo = 0
     lastAt = t

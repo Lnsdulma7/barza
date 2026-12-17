@@ -43,6 +43,8 @@
   async function end(r: { won: boolean; sub: string; retenir: Retenir[] }) {
     let gained = false
     if (r.won) gained = (await winBonus()).gained
+    // Mini duel (v0.35) : il surgit dès que le jeu bonus a été joué jusqu'au bout aujourd'hui (gagné ou non).
+    try { localStorage.setItem(`barza.bonus.joue.${dayKey(new Date())}`, '1') } catch { /* stockage indisponible */ }
     feedback(r.won ? 'victoire' : 'fin')
     result = { ...r, gained }
     phase = 'fin'
