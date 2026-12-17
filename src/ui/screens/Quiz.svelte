@@ -144,6 +144,14 @@
       hits = 0; errors = 0; asked = 0; sbMood = 'defi'; sbRetenir = []
       const chosen = selectItems(pool, ctx.cards, [], rng)
       quiz = startQuiz(buildQuiz(chosen, pool, { ...DEFAULT_QUIZ_CONFIG, auto: true, length: BOSS_QUESTIONS }, rng))
+    } else if (p?.pool && p.chemin) {
+      // Quiz de fête du menu de fête (v0.36) : 10 questions, moitié mots de la fête, moitié révisions.
+      for (const it of p.pool) items.set(it.id, it)
+      const all = [...items.values()]
+      const fete = shuffle(p.pool, rng).slice(0, 5)
+      const ids = new Set(fete.map((i) => i.id))
+      const rev = selectItems(pool, ctx.cards, [], rng).filter((i) => !ids.has(i.id)).slice(0, 5)
+      quiz = startQuiz(buildQuiz(shuffle([...fete, ...rev], rng), all, { ...DEFAULT_QUIZ_CONFIG, auto: true, length: 10 }, rng))
     } else if (p?.pool) {
       // Session de fête (v0.13) : 12 questions sur les mots de la fête, tous types mélangés.
       for (const it of p.pool) items.set(it.id, it)
@@ -181,7 +189,7 @@
     if (finished && quiz.total > 0 && !cheered && !sb) {
       cheered = true
       feedback('fin')
-      if (!practice.current) bumpChemin('quiz')
+      if (!practice.current || practice.current.chemin) bumpChemin('quiz')
     }
   })
   let done = $derived(sb ? asked : quiz.answered.length)
@@ -297,7 +305,7 @@
   }
 
   function quit() {
-    if (practice.current?.fete) go('accueil')
+    if (practice.current?.fete || practice.current?.chemin) go('accueil')
     else if (practice.current) go('profil', 'erreurs')
     else go('reviser')
   }

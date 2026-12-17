@@ -22,7 +22,10 @@
   import StageStrip from '../voyage/StageStrip.svelte'
   import { feedback } from '../sfx'
   import FeteCard from '../fetes/FeteCard.svelte'
-  import { fetesLive } from '../fetes/store'
+  import { fetesLive, feteIcon } from '../fetes/store'
+  import { couleursOf, FETE_COURT, FETE_GRAM } from '../../engine/fete-jour'
+  import { feteItems } from '../../db/fetes-data'
+  import { practice } from '../practice.svelte'
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import { heartsLive, hhmm, objetIcon } from '../coeurs/store'
   import { readPaused } from '../coeurs/paused'
@@ -49,6 +52,8 @@
   const xp = xpLive()
   const fetes = fetesLive()
   let fete = $derived($fetes?.pending)
+  // Menu de fête (v0.36) : la fête en attente, ou celle faite aujourd'hui, habille les 3 étapes du fil.
+  let menu = $derived($fetes?.menu)
 
   let counts = $derived.by(() => {
     const c = $ctx
@@ -149,7 +154,7 @@
     step === 'fini' ? ['Gata pe azi! Ne vedem mâine.', 'C’est bon pour aujourd’hui ! À demain.']
     : nudge ? [nudge.ro, nudge.fr]
     : reached ? ['Gata pe azi!', 'C’est bon pour aujourd’hui !']
-    : fete ? [`${fete.fete.salut.ro}`, fete.fete.salut.fr]
+    : menu ? [`${menu.fete.salut.ro}`, menu.fete.salut.fr]
     : notice === 'perdue' ? ['Bine ai revenit!', 'Content de te revoir !']
     : today > 0 ? ['Hai, încă puțin!', 'Allez, encore un peu !']
     : ['Hai, începem!', 'Allez, on commence !'],
@@ -162,12 +167,40 @@
   const encore = () => go('accueil', `jour/encore/${Date.now()}`)
   let jourCta = $derived({
     t: 'Vocabulaire',
-    s: fete ? `Commence par ${fete.fete.ro} · puis ${jourSub}` : `${jourSub} · ≈ 9 min`,
+    s: `${jourSub} · ≈ 9 min`,
     go: startSession,
   })
+  const dark = (h: string, k: number) => { const n = parseInt(h.slice(1), 16); const f = (c: number) => Math.round(c * (1 - k)).toString(16).padStart(2, '0'); return `#${f(n >> 16)}${f((n >> 8) & 255)}${f(n & 255)}` }
+  let menuFil = $derived.by(() => {
+    if (!menu) return undefined
+    const f = menu.fete
+    const cols = couleursOf(f.id)
+    const nom = FETE_COURT[f.id] ?? f.fr
+    const gram = FETE_GRAM[f.id]
+    const gramDone = ($chemin?.state.apprendre ?? 0) >= 1
+    return {
+      icone: feteIcon(f.icone),
+      vars: `--fc1:${cols[0]};--fc1d:${dark(cols[0], 0.3)};--fc2:${cols[1]};--fc3:${cols[2]}`,
+      k: ['Les mots de la fête', gramDone || !gram ? 'Apprendre' : 'Grammaire de fête', 'Quiz de fête'],
+      t: [nom, !gramDone && gram ? gram.titre : undefined, `Quiz de ${nom}`],
+      s: ['Fiche culture + 12 exercices', !gramDone && gram ? `« ${gram.ro} »` : undefined, '10 questions · moitié fête, moitié révisions'],
+      short: [`mots de ${nom}`, undefined, 'quiz de fête'],
+    }
+  })
+  function startApprendreOuFete() {
+    if (menu && FETE_GRAM[menu.fete.id] && ($chemin?.state.apprendre ?? 0) < 1) go('accueil', `fetegram/${menu.fete.id}`)
+    else void startApprendre()
+  }
+  function startQuiz() {
+    if (menu) {
+      const pool = feteItems(menu.fete)
+      practice.current = { title: `Quiz de ${menu.fete.ro}`, itemIds: [], kinds: [], pool, chemin: true }
+    }
+    go('reviser', 'quiz')
+  }
   function startSession() {
     // Fête en attente (v0.13) : la session du jour commence par elle.
-    if (fete) go('accueil', `fete/${fete.key}`)
+    if (menu) go('accueil', `fete/${menu.key}`)
     else go('accueil', 'jour')
   }
 </script>
@@ -216,7 +249,7 @@
     </div>
   {/if}
 
-  {#if fete}<FeteCard occ={fete} />{/if}
+  {#if fete && !menu}<FeteCard occ={fete} />{/if}
 
   {#if chest && pause}{@render ruban()}{/if}
 
@@ -245,11 +278,11 @@
     </button>
     <CarteJeu compact />
   {:else}
-    <FeuDeCamp {today} {goal} {reached} {bubble} streakText={streak?.todayValidated ? 'Série validée aujourd’hui' : `Série validée dès ${STREAK_MIN_XP} XP`} />
+    <FeuDeCamp {today} {goal} {reached} {bubble} festive={!!menu} streakText={streak?.todayValidated ? 'Série validée aujourd’hui' : `Série validée dès ${STREAK_MIN_XP} XP`} />
 
     {#if $chemin}
-      <FilDuJour state={$chemin.state} {step} sub={jourSub} jour={jourCta}
-        apprendre={startApprendre} quiz={() => go('reviser', 'quiz')}
+      <FilDuJour state={$chemin.state} {step} sub={jourSub} jour={jourCta} fete={menuFil}
+        apprendre={startApprendreOuFete} quiz={startQuiz}
         bonus={{ t: bonusInfo.title, s: `${bonusInfo.sub} · +1 cœur`, go: () => go('accueil', 'bonus'), done: bonusFait, ally: allySprite(bonusInfo.host, 'content'), appear: bonusAppear }}
         {duel} />
       {#if step === 'apprendre' || step === 'quiz'}

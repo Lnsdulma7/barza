@@ -116,6 +116,16 @@ export function pendingFete(fetes: Fete[], done: Set<string>, today: Date, since
   return past.filter((o) => o.date.getTime() === lastDay).find((o) => !done.has(o.key))
 }
 
+/** Occurrences du jour de la fête la plus récente (passée ou du jour), faites ou non ; rien avant `since`. */
+export function latestFeteDay(fetes: Fete[], today: Date, since: Date, birthday?: string): Occurrence[] {
+  const from = new Date(today.getFullYear() - 1, today.getMonth(), today.getDate())
+  const past = occurrencesBetween(fetes, from, today, birthday)
+  if (!past.length) return []
+  const lastDay = past[past.length - 1].date.getTime()
+  if (lastDay < dayStart(since).getTime()) return []
+  return past.filter((o) => o.date.getTime() === lastDay)
+}
+
 /**
  * Coffre de fête encore gagnable pour l'occurrence `occ` (v0.37, VALIDÉ : on peut retenter jusqu'à la fête suivante) :
  * la fête est passée ou du jour, et aucune autre fête n'a eu lieu depuis.

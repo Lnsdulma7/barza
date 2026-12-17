@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.37.0 — 2026-12-17
+
+Skins de fête pour les objets (demande de Léo, choix validés sur la planche jouable).
+
+- **Coffre de fête** : une fête réussie (au moins 70 % de bonnes réponses du premier coup) donne un coffre de fête, une seule fois par fête et par an. Sinon, la fête est quand même faite et un bouton « Retenter » reste jusqu'à la fête suivante. Le coffre est le coffre brodé (crème, point de croix rouge et noir, fermoir doré), sans médaillon. Pas de confettis à l'ouverture pour Ziua Victoriei et Paștele Blajinilor.
+- **Dedans** : les 3 skins de la fête et 1 objet habillé, pour essayer tout de suite. 45 skins en pixel art pour les 15 fêtes (bouteille de vin, globuleț, fer porte-bonheur, gâteau d'anniversaire…), au moins un pour chacun des 12 objets.
+- **Appliquer tout de suite ou plus tard** : les 3 skins sont appliqués d'office ; un toucher sur « Plus tard » les garde dans le sac, rangée « Skins de fête », sans limite de temps. Un skin habille toutes les potions d'un même type ; un seul skin porté par objet (en appliquer un autre remet le premier en attente avec ses points).
+- **5 utilisations** : 5 points sous l'objet habillé dans le sac. Chaque vraie utilisation en retire un. Après la 5e, le skin rejoint l'**Album des fêtes** (Profil et sac), un petit bandeau l'annonce, et l'objet reprend son allure. L'année suivante, la même fête redonne les mêmes skins, rechargés à 5.
+- Le skin ne change que l'apparence : même nom, même effet, ni XP ni lei. Il apparaît dans le sac, la barre d'objets des exercices, la feuille « Pimenter », le sablier, la plume de l'accueil et l'animation « Absorption ».
+
+## 0.36.0 — 2026-12-17
+
+Jour de fête, menu de fête et saisons du feu (demande de Léo, choix validés sur la planche jouable, revue du designer senior).
+
+- **Page « jour de fête »** à l'ouverture : une enveloppe scellée, on la touche, la carte de vœux sort avec confettis et musique. Carte « la troupe » pour Crăciun, carte postale pour les anniversaires (le tien et Ziua Barzei), carte brodée pour toutes les autres fêtes. Une seule fois par fête, rattrapable jusqu'à la fête suivante (seule la plus récente ; deux fêtes le même jour = deux cartes). Musiques : Fanfare, et Colindă aux clochettes pour les fêtes d'hiver. « Plus tard » toujours visible, retour Android = Plus tard, musique coupée en arrière-plan, animations réduites respectées. Police Caveat embarquée (aucun appel réseau).
+- **Menu de fête** : le jour d'une fête, les 3 boutons de la session du jour prennent ses couleurs : les mots de la fête (fiche + 12 exercices), un point de grammaire tiré d'une phrase de fête (explication + petite question, puis l'exercice habituel), un quiz de fête (5 mots de la fête, 5 révisions).
+- **Saisons du feu** : la scène de l'accueil change à chaque saison météo (noyer en fleurs, tournesols, feuilles qui tombent, colinde au village jusqu'au 19 janvier, puis neige douce). Bulle de Barza le premier jour de la saison. Pétales, feuilles, flocons et lucioles animés, fixes en animations réduites.
+- Le paquet principal dépasse 2 Mio : limite du cache hors-ligne portée à 4 Mio.
+
 ## 0.35.1 — 2026-12-17
 
 En-tête sans pastille (choix de Léo : « Nus partout »).

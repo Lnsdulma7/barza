@@ -57,6 +57,7 @@
   import Martisor from './ui/succes/Martisor.svelte'
   import { journeyLive } from './ui/voyage/store'
   import Fete from './ui/fetes/Fete.svelte'
+  import FeteGram from './ui/fetes/FeteGram.svelte'
   import SuperBossIntro from './ui/boss/SuperBossIntro.svelte'
   import Calendrier from './ui/fetes/Calendrier.svelte'
   import Album from './ui/skins/Album.svelte'
@@ -66,6 +67,7 @@
   import { startLook } from './ui/look'
   import Onboarding from './ui/onboarding/Onboarding.svelte'
   import Ouverture from './ui/splash/Ouverture.svelte'
+  import FeteJour from './ui/fetes/FeteJour.svelte'
   import { checkOnboarding, onboarding } from './ui/onboarding/state.svelte'
   import { refundRetired } from './db/lei-data'
 
@@ -137,6 +139,7 @@
 
 <Ouverture />
 <SkinFini />
+{#if !onboarding.open}<FeteJour />{/if}
 
 {#if onboarding.open}
   <Onboarding />
@@ -159,6 +162,8 @@
       <Serie back="#/accueil" />
     {:else if route.sub.startsWith('fete/')}
       {#key route.sub}<Fete occKey={decodeURIComponent(route.sub.slice(5))} />{/key}
+    {:else if route.sub.startsWith('fetegram/')}
+      {#key route.sub}<FeteGram feteId={route.sub.slice(9)} />{/key}
     {:else if route.sub.startsWith('superboss/')}
       {#key route.sub}<SuperBossIntro bossId={route.sub.slice(10)} />{/key}
     {:else if route.sub.startsWith('etape/')}

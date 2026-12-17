@@ -1,11 +1,12 @@
 <script lang="ts">
   // Accueil : Barza au coin du feu (scène pixel art, VALIDÉE : noyer et vignes, rendu « profondeur »),
   // bulle de dialogue sobre dessous, puis jauge d'XP « fine et lumineuse » (corail, ocre doré à l'objectif).
-  // La scène suit l'heure du téléphone (jour, crépuscule du matin, crépuscule du soir, nuit) ; une seule est chargée.
+  // La scène suit l'heure du téléphone (jour, crépuscule du matin, crépuscule du soir, nuit) et la saison (v0.36) ; une seule est chargée.
   import { onMount } from 'svelte'
   import { liveQuery } from 'dexie'
   import { db } from '../../db/db'
   import { momentAt, type Moment } from '../../engine/moment'
+  import { HABILLAGE_LABEL, SAISON_BULLE, habillageAt, saisonAt, saisonKey, type Habillage } from '../../engine/saison'
   import { isMartie } from '../../engine/succes'
   import { ACCESSOIRES } from '../accessoires'
   import { cri } from '../sfx'
@@ -13,7 +14,7 @@
   import { dressScene } from './accessory'
   import './feu.css'
 
-  let { today, goal, reached, bubble, streakText }: { today: number; goal: number; reached: boolean; bubble: string[]; streakText: string } = $props()
+  let { today, goal, reached, bubble, streakText, festive = false }: { today: number; goal: number; reached: boolean; bubble: string[]; streakText: string; festive?: boolean } = $props()
 
   const loaders = import.meta.glob<string>('./scenes/*.svg', { query: '?raw', import: 'default' })
   const LABELS: Record<Moment, string> = { jour: 'en plein jour', aube: 'au crépuscule du matin', soir: 'au crépuscule du soir', nuit: 'de nuit' }
@@ -27,19 +28,45 @@
     return momentAt()
   }
 
+  function currentHab(): Habillage {
+    // Aperçu en développement : ?s=printemps|ete|automne|hiver|hiver-colinde
+    if (import.meta.env.DEV) {
+      const h = new URLSearchParams(location.search).get('s')
+      if (h && h in HABILLAGE_LABEL) return h as Habillage
+    }
+    return habillageAt()
+  }
+
   let moment = $state<Moment>(current())
+  let hab = $state<Habillage>(currentHab())
   let svg = $state('')
   let seq = 0
 
-  async function load(m: Moment) {
+  async function load(h: Habillage, m: Moment) {
     const n = ++seq
-    const s = await loaders[`./scenes/${m}.svg`]?.()
+    const s = await loaders[`./scenes/${h}-${m}.svg`]?.()
     if (n === seq && s) svg = s
   }
-  $effect(() => { void load(moment) })
+  $effect(() => { void load(hab, moment) })
   onMount(() => {
-    const t = setInterval(() => { moment = current() }, 60_000)
+    const t = setInterval(() => { moment = current(); hab = currentHab() }, 60_000)
     return () => clearInterval(t)
+  })
+
+  // Nouvelle saison : Barza l'annonce à la première ouverture de la saison (une fête du jour passe avant).
+  const SAISON_VUE = 'barza.saisonVue'
+  let saisonNeuve = $state(false)
+  $effect(() => {
+    if (festive) return
+    try {
+      const k = saisonKey()
+      const vue = localStorage.getItem(SAISON_VUE)
+      if (vue !== k) {
+        // Première installation : on retient la saison sans l'annoncer.
+        if (vue !== null) saisonNeuve = true
+        localStorage.setItem(SAISON_VUE, k)
+      }
+    } catch { /* stockage indisponible : pas d'annonce */ }
   })
 
   // Accessoire porté (Profil / Vestiaire) : posé sur la cigogne de la scène. Le mărțișor ne se porte qu'en mars.
@@ -74,13 +101,13 @@
     clearTimeout(timer)
     timer = setTimeout(() => (reaction = null), 4000)
   }
-  let said = $derived(reaction ?? bubble)
+  let said = $derived(reaction ?? (saisonNeuve && !festive ? SAISON_BULLE[saisonAt()] : bubble))
 
   let pct = $derived(Math.max(0, Math.min(100, goal > 0 ? (today / goal) * 100 : 0)))
   let done = $derived(reached || (goal > 0 && today >= goal))
 </script>
 
-<div class="feu" role="group" aria-label="Barza assise près du feu, {LABELS[moment]}">
+<div class="feu" role="group" aria-label="Barza assise près du feu, {LABELS[moment]}, {HABILLAGE_LABEL[hab]}">
   <div class="scn" class:poke>
     <div class="art" aria-hidden="true">{@html html}</div>
     <button class="hit" aria-label="Barza. Touche-la pour qu’elle réagisse." onclick={touch}></button>

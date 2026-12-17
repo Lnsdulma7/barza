@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest'
 import { dressScene, STORK_AT } from '../src/ui/home/accessory'
 import { ACCESSOIRES } from '../src/ui/accessoires'
-import jour from '../src/ui/home/scenes/jour.svg?raw'
-import nuit from '../src/ui/home/scenes/nuit.svg?raw'
+import jour from '../src/ui/home/scenes/printemps-jour.svg?raw'
+import nuit from '../src/ui/home/scenes/hiver-colinde-nuit.svg?raw'
 
 describe('accessoire dans la scène de l’accueil', () => {
   it('sans accessoire, la scène ne change pas', () => {
