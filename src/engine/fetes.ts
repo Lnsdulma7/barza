@@ -116,6 +116,16 @@ export function pendingFete(fetes: Fete[], done: Set<string>, today: Date, since
   return past.filter((o) => o.date.getTime() === lastDay).find((o) => !done.has(o.key))
 }
 
+/** Occurrences du jour de la fête la plus récente (passée ou du jour), faites ou non ; rien avant `since`. */
+export function latestFeteDay(fetes: Fete[], today: Date, since: Date, birthday?: string): Occurrence[] {
+  const from = new Date(today.getFullYear() - 1, today.getMonth(), today.getDate())
+  const past = occurrencesBetween(fetes, from, today, birthday)
+  if (!past.length) return []
+  const lastDay = past[past.length - 1].date.getTime()
+  if (lastDay < dayStart(since).getTime()) return []
+  return past.filter((o) => o.date.getTime() === lastDay)
+}
+
 /** Clé de l'achievement « fête faite ». */
 export function feteAchievement(o: Pick<Occurrence, 'key'>): string {
   return `fete:${o.key}`

@@ -5,7 +5,7 @@
 // j'ajoute leurs mots à mes révisions, ce qui crée alors les cartes, en tête des nouveaux mots.
 import calendrierFile from '../../content/fetes/calendrier.json'
 import type { Pack } from '../engine/content-types'
-import { feteAchievement, occurrencesBetween, pendingFete, type CalendrierFile, type Fete, type Occurrence } from '../engine/fetes'
+import { feteAchievement, latestFeteDay, occurrencesBetween, pendingFete, type CalendrierFile, type Fete, type Occurrence } from '../engine/fetes'
 import { cardsToCreate, compareSemver, isCardItem, type CardItem } from '../engine/packs'
 import { db, type BarzaDB } from './db'
 
@@ -54,6 +54,12 @@ export interface FetesContext {
   since: Date
   /** Fêtes dont les mots sont déjà dans mes révisions. */
   added: Set<string>
+  /** Occurrences du jour de la fête la plus récente (v0.36 : page plein écran, menu de fête). */
+  jour: Occurrence[]
+  /** Pages de fête déjà montrées (« craciun:2026 »). */
+  vues: Set<string>
+  /** Fête du menu de la session du jour (C2) : la fête en attente, ou celle faite aujourd'hui. */
+  menu?: Occurrence
 }
 
 export async function loadFetesContext(now = new Date(), base: BarzaDB = db): Promise<FetesContext> {
@@ -65,8 +71,13 @@ export async function loadFetesContext(now = new Date(), base: BarzaDB = db): Pr
   const start = achievements.find((a) => a.id === START_KEY)
   const since = start?.at ?? now
   const done = new Set(achievements.filter((a) => a.id.startsWith('fete:')).map((a) => a.id.slice(5)))
+  const vues = new Set(achievements.filter((a) => a.id.startsWith('fetevue:')).map((a) => a.id.slice(8)))
   const birthday = profile?.birthday ?? DEFAULT_BIRTHDAY
-  return { pending: pendingFete(FETES, done, now, since, birthday), done, birthday, since, added: new Set(packs as string[]) }
+  const pending = pendingFete(FETES, done, now, since, birthday)
+  const jour = latestFeteDay(FETES, now, since, birthday)
+  const today = now.toDateString()
+  const doneToday = jour.find((o) => achievements.some((a) => a.id === feteAchievement(o) && new Date(a.at).toDateString() === today))
+  return { pending, done, birthday, since, added: new Set(packs as string[]), jour, vues, menu: pending ?? doneToday }
 }
 
 /** Première ouverture de la v0.13 : note la date de mise en service (idempotent). */
@@ -112,4 +123,12 @@ export async function syncFetePacks(base: BarzaDB = db, now = new Date()) {
       if (needed) await base.packs.put({ id: pack.pack.id, version: pack.pack.version, source: 'embarqué', installedAt: now, data: pack })
     }
   })
+}
+
+/** Page de fête montrée (v0.36) : elle ne revient plus (incluse dans la sauvegarde, table achievements). */
+export async function markFeteVue(keys: string[], now = new Date(), base: BarzaDB = db) {
+  for (const k of keys) {
+    const id = `fetevue:${k}`
+    if (!(await base.achievements.get(id))) await base.achievements.put({ id, at: now })
+  }
 }

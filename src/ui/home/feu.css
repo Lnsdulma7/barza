@@ -49,7 +49,20 @@
 .feu .mist{animation:feu-ms 40s steps(30) infinite alternate}
 @keyframes feu-ms{to{transform:translateX(-10px)}}
 .feu .fgl{animation:gust 9s steps(1) infinite -3s}
+/* Saisons (v0.36) : pétales, feuilles, flocons qui tombent ; lumières du noyer ; vol de cigognes. Cachés si animations réduites. */
+.feu .petal,.feu .feuille,.feu .flocon,.feu .fumee{opacity:0;transform-box:fill-box;animation:feu-fall var(--t) linear infinite var(--d)}
+@keyframes feu-fall{0%{transform:translate(0,0);opacity:0}8%{opacity:1}85%{opacity:1}100%{transform:translate(var(--dx),var(--dy));opacity:0}}
+.feu .feuille{animation-timing-function:steps(18)}
+.feu .fumee{animation-timing-function:steps(10)}
+.feu .lum{animation:feu-lum 1s steps(1) infinite}
+.feu .lum.l1{animation-delay:-.5s}
+@keyframes feu-lum{50%{opacity:.35}}
+.feu .migr{animation:feu-mig 22s linear infinite}
+@keyframes feu-mig{0%{transform:translate(-60px,0)}100%{transform:translate(110px,-4px)}}
+.feu .papi{animation:feu-papi 5s steps(10) infinite var(--d)}
+@keyframes feu-papi{0%,100%{transform:translate(0,0)}25%{transform:translate(3px,-2px)}50%{transform:translate(6px,1px)}75%{transform:translate(2px,3px)}}
 @media (prefers-reduced-motion:reduce){.feu *{animation:none!important}
+.feu .petal,.feu .feuille,.feu .flocon,.feu .fumee,.feu .migr{opacity:0}
 .feu .fl{opacity:0}
 .feu .fl.f1{opacity:1}
 .feu .sp,.feu .vent,.feu .drift,.feu .shoot,.feu .lu,.feu .o2,.feu .bird{opacity:0}
@@ -59,3 +72,5 @@
 :root.reduce-motion .feu .fl.f1{opacity:1}
 :root.reduce-motion .feu .sp,:root.reduce-motion .feu .vent,:root.reduce-motion .feu .drift,:root.reduce-motion .feu .shoot,:root.reduce-motion .feu .lu,:root.reduce-motion .feu .o2,:root.reduce-motion .feu .bird{opacity:0}
 :root.reduce-motion .feu .o1{opacity:1}
+:root.reduce-motion .feu *{animation:none!important}
+:root.reduce-motion .feu .petal,:root.reduce-motion .feu .feuille,:root.reduce-motion .feu .flocon,:root.reduce-motion .feu .fumee,:root.reduce-motion .feu .migr{opacity:0}

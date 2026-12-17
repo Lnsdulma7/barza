@@ -8,8 +8,10 @@
   import Leu from '../lei/Leu.svelte'
 
   type Cta = { t: string; s: string; go: () => void }
-  let { state: cs, step, sub, jour, apprendre, quiz, bonus, duel }: {
+  let { state: cs, step, sub, jour, apprendre, quiz, bonus, duel, fete }: {
     state: CheminState; step: CheminStep; sub: string
+    /** Menu de fête (v0.36, C2) : les 3 étapes prennent les couleurs et les mots de la fête. `t`/`s`/`short` : textes des 3 étapes. */
+    fete?: { icone: string; vars: string; k: string[]; t: (string | undefined)[]; s: (string | undefined)[]; short: (string | undefined)[] }
     jour: Cta; apprendre: () => void; quiz: () => void
     /** Jeu bonus du jour (lot 19) : apparaît quand les 3 étapes sont finies. `done` : cœur bonus déjà gagné. */
     bonus?: Cta & { done: boolean; ally: string; appear?: BonusApparition }
@@ -38,15 +40,15 @@
   const ORDER: CheminStep[] = ['jour', 'apprendre', 'quiz']
   let cur = $derived(step === 'fini' ? 3 : ORDER.indexOf(step))
   let steps = $derived([
-    { t: jour.t, s: jour.s, go: jour.go },
-    { t: 'Apprendre', s: cs.apprendre >= 1 ? `Conjugaison · ${Math.min(cs.apprendre, CHEMIN_APPRENDRE)}/${CHEMIN_APPRENDRE}` : `Grammaire puis conjugaison · 0/${CHEMIN_APPRENDRE}`, go: apprendre },
-    { t: 'Quiz mélangé', s: '10 questions', go: quiz },
+    { t: fete?.t[0] ?? jour.t, s: fete?.s[0] ?? jour.s, go: jour.go },
+    { t: fete?.t[1] ?? 'Apprendre', s: fete?.s[1] ?? (cs.apprendre >= 1 ? `Conjugaison · ${Math.min(cs.apprendre, CHEMIN_APPRENDRE)}/${CHEMIN_APPRENDRE}` : `Grammaire puis conjugaison · 0/${CHEMIN_APPRENDRE}`), go: apprendre },
+    { t: fete?.t[2] ?? 'Quiz mélangé', s: fete?.s[2] ?? '10 questions', go: quiz },
   ])
   // Hors étape en cours : texte court.
-  const short = (i: number) => (i === 0 ? sub : i === 1 ? 'grammaire + conjugaison' : '10 questions')
+  const short = (i: number) => fete?.short[i] ?? (i === 0 ? sub : i === 1 ? 'grammaire + conjugaison' : '10 questions')
 </script>
 
-<section class="fil" aria-label="Session du jour">
+<section class="fil" aria-label="Session du jour" style={fete?.vars}>
   <span class="fil-ligne" aria-hidden="true"></span>
   <span class="label">{cur >= 3 ? 'Session du jour · terminée' : 'Session du jour'}</span>
   <ol>
@@ -58,8 +60,9 @@
           {:else}{i + 1}{/if}
         </span>
         {#if i === cur}
-          <button class="cta" onclick={st.go}>
-            <span class="c-txt"><span class="c-t">{st.t}</span><span class="c-s">{st.s}</span></span>
+          <button class="cta" class:fete={!!fete} onclick={st.go}>
+            <span class="c-txt">{#if fete}<span class="c-k fk">{fete.k[i]}</span>{/if}<span class="c-t">{st.t}</span><span class="c-s">{st.s}</span></span>
+            {#if fete}<img class="f-ic" src={fete.icone} alt="" width="40" height="40" />{/if}
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             <span class="reflet" aria-hidden="true"></span>
           </button>
@@ -125,6 +128,12 @@
   .r-t.done-t { color: var(--text-2); font-weight: 500; text-decoration: line-through; text-decoration-color: var(--ocre); }
   .cta { position: relative; flex: 1; min-width: 0; display: flex; align-items: center; gap: 12px; text-align: left; background: var(--accent-btn); color: #fff; border: 0; border-radius: 18px;
     padding: 16px 18px 16px 20px; box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 4px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); cursor: pointer; font: inherit; }
+  /* Menu de fête (v0.36) : couleurs de la fête, frise brodée en bas, icône pixel. */
+  .cta.fete { background: var(--fc1, var(--accent-btn)); box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 4px 0 var(--fc1d, #7a2418); overflow: hidden; padding-bottom: 22px; }
+  .cta.fete::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; pointer-events: none;
+    background: conic-gradient(var(--fc2) 25%, var(--fc3) 0 50%, var(--fc2) 0 75%, var(--fc3) 0) 0 0 / 6px 6px; }
+  .c-k.fk { color: var(--fc3, #ffe7a8); font-size: 12px; font-weight: 700; letter-spacing: .02em; }
+  .f-ic { image-rendering: pixelated; flex: none; filter: drop-shadow(0 2px 0 rgba(0,0,0,.35)); }
   .cta:active { transform: translateY(3px); box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 1px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); }
   /* Reflet d'appel à l'action : 3 passages à chaque arrivée sur l'accueil (le composant est recréé à chaque retour). */
   .reflet { position: absolute; inset: 0; border-radius: 18px; overflow: hidden; pointer-events: none; }
