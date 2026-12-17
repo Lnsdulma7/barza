@@ -231,7 +231,7 @@ export function playMotif(ev: SfxEvent, timbre: Timbre = current): boolean {
  * roumaine parle, le système baisse (« duck ») le son des autres lectures, dont le nôtre. Avant un son de réponse
  * ou de fin, on coupe la voix encore en cours et on laisse au système le temps de rendre le volume.
  */
-const LOUD: ReadonlySet<SfxEvent> = new Set(['juste', 'excellent', 'faux', 'presque', 'combo', 'objectif', 'fin', 'victoire', 'echec', 'etape', 'coffre', 'encouragement', 'serie', 'butin', 'dragon', 'plein'])
+const LOUD: ReadonlySet<SfxEvent> = new Set(['juste', 'excellent', 'faux', 'presque', 'combo', 'objectif', 'fin', 'victoire', 'echec', 'etape', 'coffre', 'encouragement', 'serie', 'butin', 'dragon', 'plein', 'rare'])
 export const DUCK_RELEASE_MS = 160
 async function releaseSpeech(ev: SfxEvent): Promise<void> {
   if (!LOUD.has(ev) || typeof window === 'undefined' || !('speechSynthesis' in window)) return

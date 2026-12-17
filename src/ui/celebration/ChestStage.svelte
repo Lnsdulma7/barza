@@ -4,7 +4,7 @@
   // Sons : « Trésor » à l'ouverture (coffre en bois) ou « Trésor du dragon » (coffre de boss), puis « Butin du jour ».
   // Vibrations et sons suivent les réglages du Profil (feedback). Animation réduite : le coffre s'ouvre sans mouvement.
   import { onDestroy } from 'svelte'
-  import { type ChestContent, type ChestLook } from '../../engine/objets'
+  import { isRareLoot, type ChestContent, type ChestLook } from '../../engine/objets'
   import { objetIcon } from '../coeurs/store'
   import { confetti, originOf, reducedMotion } from '../fx/confetti'
   import leuUrl from '../../assets/icones/leu.svg?url'
@@ -13,7 +13,10 @@
   import { skinIcon } from '../skins/store'
 
   let { look, ouvrir, onopened, sobre = false }: { look: ChestLook; ouvrir: () => Promise<ChestContent | undefined>; onopened: (c: ChestContent | undefined) => void; sobre?: boolean } = $props()
-  let phase = $state<'ferme' | 'secoue' | 'ouvert'>('ferme')
+  let phase = $state<'ferme' | 'secoue' | 'tension' | 'ouvert'>('ferme')
+  // Objet rare (v0.38, « Ça gonfle et ça éclate » + « Montée de cuivres », choisis par Léo le 2026-12-17) : 2 s de tension, puis l'explosion.
+  let lvl = $state(0)
+  let rare = $state(false)
   let content = $state<ChestContent | undefined>()
   let root = $state<HTMLElement>()
   const layers = $derived(chestLayers(look))
@@ -34,25 +37,46 @@
   const later = (ms: number, fn: () => void) => { timers.push(setTimeout(fn, reducedMotion() ? Math.min(ms, 60) : ms)) }
   onDestroy(() => { stop(); timers.forEach(clearTimeout) })
 
+  function reveal(c: ChestContent | undefined) {
+    content = c
+    phase = 'ouvert'
+    lvl = 0
+    if (rare) {
+      // La musique « rare » a déjà joué : l'explosion tombe à 2,0 s.
+      if (!sobre) confetti(originOf(root), 160, ['#ffd966', '#f2c230', '#fff6c8', '#ef6a5c', '#fff'])
+      later(1700, () => onopened(c))
+      return
+    }
+    void feedback(look === 'boss' ? 'dragon' : 'coffre')
+    if (!sobre) confetti(originOf(root), look === 'boss' ? 120 : 80)
+    if (look !== 'boss') later(1100, () => void feedback('butin'))
+    later(look === 'boss' ? 1700 : 1500, () => onopened(c))
+  }
+
   async function open() {
     if (phase !== 'ferme') return
     phase = 'secoue'
     stop()
-    const got = ouvrir()
-    later(900, async () => {
-      content = await got
-      phase = 'ouvert'
-      void feedback(look === 'boss' ? 'dragon' : 'coffre')
-      if (!sobre) confetti(originOf(root), look === 'boss' ? 120 : 80)
-      if (look !== 'boss') later(1100, () => void feedback('butin'))
-      later(look === 'boss' ? 1700 : 1500, () => onopened(content))
-    })
+    const c = await ouvrir()
+    rare = isRareLoot(c)
+    if (!rare) {
+      later(900, () => reveal(c))
+      return
+    }
+    // Montée : le coffre gonfle, rougeoie et tremble de plus en plus fort, puis éclate.
+    phase = 'tension'
+    lvl = 1
+    void feedback('rare')
+    later(800, () => (lvl = 2))
+    later(1400, () => (lvl = 3))
+    later(2000, () => reveal(c))
   }
 </script>
 
-<div class="stage" bind:this={root} class:boss={look === 'boss'} style:--glow={halo.glow} style:--ray={halo.ray}>
+<div class="stage" bind:this={root} class:boss={look === 'boss'} class:tension={phase === 'tension'} class:boom={phase === 'ouvert' && rare} style:--glow={halo.glow} style:--ray={halo.ray}>
+  <div class="flash"></div><div class="ring"></div>
   <div class="rays" class:on={phase === 'ouvert'}></div>
-  <button class="chest" class:idle={phase === 'ferme'} class:shake={phase === 'secoue'} class:open={phase === 'ouvert'} onclick={open} aria-label="Ouvrir le coffre" disabled={phase !== 'ferme'}>
+  <button class="chest" class:idle={phase === 'ferme'} class:shake={phase === 'secoue'} class:l1={lvl === 1} class:l2={lvl === 2} class:l3={lvl === 3} class:open={phase === 'ouvert'} onclick={open} aria-label="Ouvrir le coffre" disabled={phase !== 'ferme'}>
     <span class="glow"></span>
     <span class="inner"></span>
     {@html layers.lid}{@html layers.body}
@@ -87,6 +111,25 @@
   .spark { position: absolute; width: 18px; height: 18px; opacity: 0; animation: twk 1.8s ease-in-out infinite; image-rendering: pixelated; }
   .loot { position: absolute; left: 50%; top: 44%; width: 64px; height: 64px; margin: -32px; opacity: 0; pointer-events: none; z-index: 6; image-rendering: pixelated; }
   .loot.on { animation: loot .9s cubic-bezier(.2, 1.3, .4, 1) forwards; animation-delay: var(--d); }
+  /* Objet rare : le coffre gonfle et rougeoie (2 s), tremble de plus en plus fort, puis flash, couvercle projeté et onde de choc. */
+  .flash { position: fixed; inset: 0; background: #fff; opacity: 0; pointer-events: none; z-index: 9; }
+  .ring { position: absolute; left: 50%; top: 50%; width: 40px; height: 40px; margin: -20px; border-radius: 50%; border: 4px solid #ffe28a; opacity: 0; pointer-events: none; z-index: 8; }
+  .chest { transition: transform 2s cubic-bezier(.5, 0, .9, .6), filter 2s ease-in; }
+  .tension .chest { transform: scale(1.3); filter: brightness(1.9) saturate(1.3); }
+  .tension .glow { background: radial-gradient(closest-side, rgba(255, 120, 60, .8), transparent); transform: scale(1.5); transition: all 2s ease-in; }
+  .tension .chest.l1 { animation: shk1 .12s linear infinite; }
+  .tension .chest.l2 { animation: shk2 .1s linear infinite; }
+  .tension .chest.l3 { animation: shk3 .07s linear infinite; }
+  .boom .chest { transition: none; }
+  .boom .flash { animation: flash .55s ease-out forwards; }
+  .boom .ring { animation: ringx .8s ease-out forwards; }
+  .boom .open :global(.lid) { animation: lidfly .8s ease-in forwards; }
+  @keyframes shk1 { 0%, 100% { translate: 0 0; } 25% { translate: -2px 0; rotate: -1deg; } 75% { translate: 2px -1px; rotate: 1deg; } }
+  @keyframes shk2 { 0%, 100% { translate: 0 0; } 25% { translate: -5px 0; rotate: -3deg; } 75% { translate: 5px -2px; rotate: 3deg; } }
+  @keyframes shk3 { 0%, 100% { translate: 0 0; } 25% { translate: -9px 0; rotate: -5deg; } 75% { translate: 9px -3px; rotate: 5deg; } }
+  @keyframes lidfly { 0% { transform: none; opacity: 1; } 100% { transform: translate(70px, -240px) rotate(60deg); opacity: 0; } }
+  @keyframes flash { from { opacity: 1; } to { opacity: 0; } }
+  @keyframes ringx { 0% { opacity: .95; transform: scale(1); } 100% { opacity: 0; transform: scale(9); } }
   @keyframes breathe { 50% { transform: scale(1.12); opacity: .7; } }
   @keyframes bob { 50% { transform: translateY(-8px); } }
   @keyframes shake { 0%, 100% { transform: none; } 20% { transform: translate(-4px, 0) rotate(-3deg); } 40% { transform: translate(4px, -2px) rotate(3deg); } 60% { transform: translate(-3px, 0) rotate(-2deg); } 80% { transform: translate(3px, -2px) rotate(2deg); } }
@@ -95,8 +138,11 @@
   @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
   @keyframes twk { 0%, 100% { opacity: 0; transform: scale(.4); } 50% { opacity: 1; transform: scale(1); } }
   @keyframes loot { 0% { opacity: 0; transform: translate(0, 30px) scale(.2); } 25% { opacity: 1; } 60% { transform: translate(var(--lx), -104px) scale(1.25); } 100% { opacity: 1; transform: translate(var(--lx), -84px) scale(1); } }
-  @media (prefers-reduced-motion: reduce) { .stage * { animation: none !important; } .open :global(.lid) { transform: translateY(-34px) rotate(-9deg); } .loot.on { opacity: 1; transform: translate(var(--lx), -84px); } .rays.on { animation: none; } }
-  :global(.reduce-motion) .stage * { animation: none !important; }
+  @media (prefers-reduced-motion: reduce) { .stage * { animation: none !important; transition: none !important; } .tension .chest { transform: none; filter: none; } .flash, .ring { display: none; } .boom .open :global(.lid) { opacity: 1; } .open :global(.lid) { transform: translateY(-34px) rotate(-9deg); } .loot.on { opacity: 1; transform: translate(var(--lx), -84px); } .rays.on { animation: none; } }
+  :global(.reduce-motion) .stage * { animation: none !important; transition: none !important; }
+  :global(.reduce-motion) .tension .chest { transform: none; filter: none; }
+  :global(.reduce-motion) .flash, :global(.reduce-motion) .ring { display: none; }
+  :global(.reduce-motion) .boom .open :global(.lid) { opacity: 1; }
   :global(.reduce-motion) .open :global(.lid) { transform: translateY(-34px) rotate(-9deg); }
   :global(.reduce-motion) .loot.on { opacity: 1; transform: translate(var(--lx), -84px); }
 </style>

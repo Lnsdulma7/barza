@@ -4,7 +4,7 @@ import { BarzaDB } from '../src/db/db'
 import { grantChest, openChest, readInventory, syncChests } from '../src/db/objets-data'
 import { celebrationsFor, semaineRecente, serieMessage } from '../src/engine/celebration'
 import {
-  addObjet, chestKeyJour, chestLook, coffreDuJour, EMPTY_INVENTORY, JOUR_LEI, JOUR_RARE_CHANCE, OBJET_IDS, RARES, rollBossChest, rollChestFor,
+  addObjet, chestKeyJour, chestLook, coffreDuJour, EMPTY_INVENTORY, isRareLoot, JOUR_LEI, JOUR_RARE_CHANCE, lootOrder, OBJET_IDS, RARES, rollBossChest, rollChestFor,
   rollDailyChest, semainePos,
 } from '../src/engine/objets'
 import { seededRng } from '../src/engine/quiz'
@@ -154,5 +154,25 @@ describe('coffre du jour côté base', () => {
     expect(total).toBe(2)
     expect(RARES).toContain(c!.objet)
     expect(addObjet(EMPTY_INVENTORY, 'plume').stock.plume).toBe(1)
+  })
+})
+
+describe('objet rare : mise en scène, ordre, musique (v0.38)', () => {
+  it('isRareLoot : rare garanti du coffre de boss, jamais le coffre de fête', () => {
+    expect(isRareLoot({ objet: 'plume', lei: 0 })).toBe(true)
+    expect(isRareLoot({ objet: 'sablier', lei: 0, extra: 'bouclier' })).toBe(true)
+    expect(isRareLoot({ objet: 'sablier', lei: 20 })).toBe(false)
+    expect(isRareLoot({ objet: 'potion', lei: 0, skins: ['a:potion'] })).toBe(false)
+    expect(isRareLoot(undefined)).toBe(false)
+  })
+  it('lootOrder : ordinaires d\u2019abord, rares en dernier, le moins fort avant le plus fort', () => {
+    expect(lootOrder({ objet: 'potion', lei: 0, extra: 'sablier' })).toEqual(['sablier', 'potion'])
+    expect(lootOrder({ objet: 'potion', lei: 0, extra: 'plume' })).toEqual(['plume', 'potion'])
+    expect(lootOrder({ objet: 'bouclier', lei: 0, extra: 'plume' })).toEqual(['plume', 'bouclier'])
+  })
+  it('la musique « rare » : explosion à 2,0 s, vibration montante, motif unique', () => {
+    expect(MOTIFS.rare.drums!.some(([, at]) => at === 2)).toBe(true)
+    expect(VIBRATIONS.rare).toBeDefined()
+    for (const k of Object.keys(MOTIFS) as (keyof typeof MOTIFS)[]) if (k !== 'rare') expect(JSON.stringify(MOTIFS[k])).not.toBe(JSON.stringify(MOTIFS.rare))
   })
 })
