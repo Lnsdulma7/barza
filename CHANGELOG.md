@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.41.0 — 2026-12-17
+
+Gel et dégel de la série (demande de Léo : G1 « le givre de fenêtre », D1 et D2 en alternance, dégel à 100 XP).
+
+- **Page Gel** (G1) : à la réouverture après un gel, l'écran gèle sur la scène du feu (fougères de givre en pixels, reflet, cristal, sons Web Audio). ≈ 1,9 s avant le texte. Elle remplace la page « reprise après un gel » et le bandeau gel de l'accueil. Deux jours gelés d'affilée : une seule page, deux cristaux.
+- **Accueil givré** : entre le gel et les 100 XP, liseré de givre fixe sur les bords (jamais sur la barre du bas), flamme du compteur gelée, bulle « Flacăra doarme ».
+- **Dégel** : quand la série est validée après un gel, la glace se brise juste avant « La flamme ». D1 (la flamme brise la glace) et D2 (le coup de bec de Barza) alternent, un dégel sur deux (nombre de lignes `degel:<jour>` dans la sauvegarde). « Continuer » reste désactivé pendant l'animation (≈ 2 s).
+- Animations réduites : la glace apparaît ou s'efface en fondu (0,25 s), sans fougères, éclats ni secousse. Sons et vibrations suivent les réglages.
+
 ## 0.40.0 — 2026-12-17
 
 Pages d'arrivée plein écran à l'ouverture (demande de Léo, pages R1, S1, C1 et V2 choisies sur la planche).

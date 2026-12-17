@@ -17,14 +17,16 @@ export const THEME_MIN_MOTS = 10
 export const THEME_RATIO = 0.8
 export const FACILES = 5
 
-/** Ton du Retour : doux (5-13 j), « dor » (14-29 j), « tout est à sa place » (30 j et plus), reprise après un gel. */
-export type RetourTon = 'a' | 'b' | 'c' | 'g'
+/** Ton du Retour : doux (5-13 j), « dor » (14-29 j), « tout est à sa place » (30 j et plus). */
+export type RetourTon = 'a' | 'b' | 'c'
 
 export interface ArriveeRevanche { verbId: string; tense: string; day: string; /** Les 5 derniers essais, du plus ancien au plus récent (true = réussi). */ essais: boolean[] }
 export interface ArriveeTheme { id: string; label: string; pct: number }
 
 export type ArriveePage =
   | { kind: 'retour'; key: string; marks: string[]; ton: RetourTon }
+  /** Gel (v0.41) : la série a tenu grâce à `jours` gel(s) ; l'écran gèle, il casse quand les 100 XP du jour sont atteints. */
+  | { kind: 'gel'; key: string; marks: string[]; jours: number; streak: number }
   | { kind: 'cap'; key: string; marks: string[]; cap: number; maitrises: number; theme?: ArriveeTheme }
   | { kind: 'revanche'; key: string; marks: string[]; verbId: string; tense: string; day: string; essais: boolean[] }
   | { kind: 'serie'; key: string; marks: string[]; palier: number; streak: number; total: number; semaine: number; record: number; week: WeekDay[] }
@@ -48,6 +50,14 @@ export interface ArriveeInput {
   seen: Set<string>
   /** Date de la dernière Revanche montrée. */
   lastRevancheAt?: Date
+}
+
+/** Jours gelés d'affilée jusqu'à hier compris (0 si hier n'a pas été sauvé par un gel). */
+export function joursGeles(frozenDays: string[], yesterday: string): number {
+  const f = new Set(frozenDays)
+  let n = 0
+  for (let k = yesterday; f.has(k); k = dayKey(addDays(new Date(`${k}T12:00:00`), -1))) n++
+  return n
 }
 
 export function daysBetween(a: string, b: string): number {
@@ -86,15 +96,14 @@ export function arrivees(i: ArriveeInput): ArriveePage[] {
   const first = i.learned === 0 && i.streak.streak === 0 && !i.lastActiveDay
   if (first) return out
 
-  // Retour : avant la première séance du jour. Sinon, reprise après un gel (hier sauvé par un gel).
-  if (i.todayXp === 0) {
-    const ton = retourTon(joursAbsence(i.lastActiveDay, today))
-    const key = `retour:${i.lastActiveDay}`
-    if (ton && !i.seen.has(key)) out.push({ kind: 'retour', key, marks: [key], ton })
-    else if (!ton && i.streak.yesterday === 'gel') {
-      const k = `retour:gel:${dayKey(addDays(i.now, -1))}`
-      if (!i.seen.has(k)) out.push({ kind: 'retour', key: k, marks: [k], ton: 'g' })
-    }
+  // Retour : avant la première séance du jour. Sinon, page Gel : hier sauvé par un gel et la journée pas encore validée.
+  const ton = i.todayXp === 0 ? retourTon(joursAbsence(i.lastActiveDay, today)) : undefined
+  const key = `retour:${i.lastActiveDay}`
+  if (ton && !i.seen.has(key)) out.push({ kind: 'retour', key, marks: [key], ton })
+  else if (!ton && i.streak.yesterday === 'gel' && !i.streak.todayValidated) {
+    const hier = dayKey(addDays(i.now, -1))
+    const k = `gel:${hier}`
+    if (!i.seen.has(k)) out.push({ kind: 'gel', key: k, marks: [k], jours: Math.max(1, joursGeles(i.streak.frozenDays, hier)), streak: i.streak.streak })
   }
 
   // Cap : le plus haut cap non vu ; les plus bas sont marqués vus avec lui (première ouverture avec des données).

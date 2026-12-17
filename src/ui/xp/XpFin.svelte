@@ -3,7 +3,10 @@
   // Commune aux révisions, quiz, leçons et conjugaisons. `since` : début de la session.
   import { celebrationsFor } from '../../engine/celebration'
   import { dayKey, summarizeSession } from '../../engine/xp'
+  import { degelAJouer, type DegelVariante } from '../../engine/degel'
+  import { loadDegel, markDegel } from '../../db/degel-data'
   import Celebration from '../celebration/Celebration.svelte'
+  import Degel from '../gel/Degel.svelte'
   import Bareme from './Bareme.svelte'
   import NoteFin from '../lei/NoteFin.svelte'
   import { CATEGORY_LABEL, xpLive } from './store'
@@ -17,6 +20,7 @@
 
   // Pages de célébration (v0.28) : une fois par jour et par page, à la séance qui franchit les 100 XP (série) ou l'objectif.
   let celeb = $state<{ serie: boolean; objectif: boolean; before: number } | undefined>()
+  let degel = $state<{ variante: DegelVariante; jours: number; streak: number } | undefined>()
   let decided = false
   $effect(() => {
     if (decided || !$xp || !sum) return
@@ -30,11 +34,23 @@
     const objectif = c.objectif && !seen('objectif')
     if (serie) mark('serie')
     if (objectif) mark('objectif')
-    if (serie || objectif) celeb = { serie, objectif, before }
+    if (!(serie || objectif)) return
+    const streak = $xp.streak
+    void (async () => {
+      // Dégel (v0.41) : la série vient d'être validée après un gel, la glace se brise juste avant « La flamme ».
+      if (serie && streak.yesterday === 'gel') {
+        try {
+          const d = await loadDegel(day)
+          const jours = degelAJouer(streak, true, d.dejaJoue)
+          if (jours) { degel = { variante: d.variante, jours, streak: streak.streak }; await markDegel(day) }
+        } catch (err) { console.error('Dégel : lecture impossible', err) }
+      }
+      celeb = { serie, objectif, before }
+    })()
   })
 </script>
 
-{#if celeb}<Celebration serie={celeb.serie} objectif={celeb.objectif} before={celeb.before} onclose={() => (celeb = undefined)} />{/if}
+{#if degel}<Degel variante={degel.variante} jours={degel.jours} streak={degel.streak} onclose={() => (degel = undefined)} />{:else if celeb}<Celebration serie={celeb.serie} objectif={celeb.objectif} before={celeb.before} onclose={() => (celeb = undefined)} />{/if}
 
 <NoteFin {since} {cap} />
 

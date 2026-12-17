@@ -150,4 +150,18 @@ export class ArriveeAudio {
   whoosh(t: number, d: number, v = 0.2, a = 300, b = 2400) { this.noise(t, d, v, 'bandpass', a, 1.2, b) }
   clank(t: number, v = 0.12) { this.bell(88, t, v, 2.76, 0.35); this.bell(95, t + 0.01, v * 0.6, 3.9, 0.25); this.noise(t, 0.06, v, 'highpass', 4000) }
   crackle(t: number, d: number, dens = 18, v = 0.06) { for (let i = 0; i < d * dens; i++) this.noise(t + Math.random() * d, 0.012 + Math.random() * 0.02, v * (0.4 + Math.random()), 'highpass', 2500 + Math.random() * 3000) }
+
+  // --- Gel et dégel (v0.41) : froid, craquements, verre, souffle de flamme.
+  frostCrackle(t: number, d: number, dens = 40, v = 0.05) {
+    for (let i = 0; i < d * dens; i++) { const u = Math.random(); this.noise(t + u * d, 0.008 + Math.random() * 0.018, v * (0.3 + u) * (0.5 + Math.random()), 'highpass', 3500 + u * 5000) }
+  }
+  iceTing(t: number, m: number, v = 0.06) { this.bell(m, t, v, 2.76, 1.2); this.bell(m + 19, t + 0.003, v * 0.35, 5.4, 0.5) }
+  wind(t: number, d: number, v = 0.18) { this.noise(t, d, v, 'bandpass', 300, 1.4, 1400); this.noise(t + d * 0.3, d * 0.7, v * 0.6, 'bandpass', 900, 2, 350) }
+  crack(t: number, v = 0.35) {
+    this.noise(t, 0.05, v, 'highpass', 1800, 0.7); this.noise(t, 0.18, v * 0.5, 'bandpass', 2400, 3, 700)
+    this.kick(t, v * 0.5, 140); this.bell(91 + ((Math.random() * 4) | 0), t + 0.01, 0.03, 4.1, 0.25)
+  }
+  tinkles(t: number, n = 24, d = 0.9, v = 0.045) { for (let i = 0; i < n; i++) { const u = Math.random(); this.iceTing(t + u * d, 88 + ((Math.random() * 20) | 0), v * (1 - u * 0.6)) } }
+  peck(t: number, v = 0.4) { this.kick(t, v, 420); this.noise(t, 0.03, v * 0.6, 'bandpass', 2600, 2) }
+  flameWhoosh(t: number, v = 0.22) { this.noise(t, 0.7, v, 'bandpass', 220, 1, 2600); this.noise(t + 0.05, 0.5, v * 0.6, 'lowpass', 500, 0.7) }
 }

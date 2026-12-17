@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { arrivees, capMots, cartesFaciles, detecterRevanches, joursAbsence, motsAppris, palierSerie, retourTon, type ArriveeInput } from '../src/engine/arrivee'
+import { arrivees, capMots, cartesFaciles, detecterRevanches, joursAbsence, joursGeles, motsAppris, palierSerie, retourTon, type ArriveeInput } from '../src/engine/arrivee'
 import { semaineRecente } from '../src/engine/celebration'
 import { computeStreak, dayKey } from '../src/engine/xp'
 import { State } from 'ts-fsrs'
@@ -33,13 +33,33 @@ describe('Retour', () => {
     expect(arrivees(base({ lastActiveDay, seen: new Set([`retour:${lastActiveDay}`]) }))).toEqual([])
     expect(arrivees(base({ lastActiveDay, todayXp: 30 }))).toEqual([])
   })
-  it('reprise après un gel : hier sauvé par un gel', () => {
+  it("page Gel : hier sauvé par un gel, jusqu'à la validation de la journée (remplace l'ancienne reprise après un gel)", () => {
     const days = new Map<string, number>()
     for (let i = 8; i >= 2; i--) days.set(key(i), 120)
     const streak = computeStreak(days, now)
     expect(streak.yesterday).toBe('gel')
     const p = arrivees(base({ streak, lastActiveDay: key(2) }))
-    expect(p[0]).toMatchObject({ kind: 'retour', ton: 'g' })
+    expect(p[0]).toMatchObject({ kind: 'gel', jours: 1, streak: streak.streak })
+    expect(p[0].marks).toEqual([`gel:${key(1)}`])
+    // déjà vue, ou journée déjà validée : rien
+    const gels = (i: ReturnType<typeof base>) => arrivees(i).filter((p) => p.kind === 'gel')
+    expect(gels(base({ streak, lastActiveDay: key(2), seen: new Set([`gel:${key(1)}`]) }))).toEqual([])
+    expect(gels(base({ streak: { ...streak, todayValidated: true }, lastActiveDay: key(2) }))).toEqual([])
+    // même après quelques XP aujourd'hui : le gel reste à montrer tant que la série n'est pas validée
+    expect(arrivees(base({ streak, lastActiveDay: key(2), todayXp: 30 }))[0]).toMatchObject({ kind: 'gel' })
+  })
+  it("deux jours gelés d'affilée : une seule page Gel", () => {
+    const days = new Map<string, number>()
+    for (let i = 16; i >= 3; i--) days.set(key(i), 120) // 14 jours : 2 gels gagnés
+    const streak = computeStreak(days, now)
+    expect(streak.frozenDays).toEqual([key(2), key(1)])
+    expect(joursGeles(streak.frozenDays, key(1))).toBe(2)
+    expect(arrivees(base({ streak, lastActiveDay: key(3) }))[0]).toMatchObject({ kind: 'gel', jours: 2 })
+  })
+  it('joursGeles : 0 sans gel hier, 1 pour un jour isolé', () => {
+    expect(joursGeles([], key(1))).toBe(0)
+    expect(joursGeles([key(3)], key(1))).toBe(0)
+    expect(joursGeles([key(3), key(1)], key(1))).toBe(1)
   })
 })
 
