@@ -17,6 +17,7 @@
   import ChestStage from './ChestStage.svelte'
   import LootList from './LootList.svelte'
   import Trail from './Trail.svelte'
+  import TasDePieces from '../lei/TasDePieces.svelte'
   import { FLAMME } from './flamme'
 
   /** `serie` : page de série ; `objectif` : l'objectif tombe dans la même séance (ligne) ou seul (page). `before` : XP du jour avant la séance. */
@@ -128,6 +129,7 @@
         {#each Array(20) as _, i}<i class:f={i < filled}></i>{/each}
       </div>
       <p class="lei" class:in={goalHit}>+{LEI_BONUS.objectif} lei</p>
+      {#if goalHit}<TasDePieces lei={LEI_BONUS.objectif} reduce={reduced} delay={400} />{/if}
       <div class="grow"></div>
       <button class="btn block big" onclick={onclose}>Continuer</button>
     </section>

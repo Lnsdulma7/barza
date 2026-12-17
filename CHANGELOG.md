@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.34.0 — 2026-12-17
+
+Corrections de la session du jour, de l'accueil et de la barre de navigation (demande de Léo).
+
+- **XP visible pendant la session du jour** : une pastille « +N XP » sous la barre des étapes (jeu, scène, exercices, cartes, bilan), qui rebondit à chaque gain. Elle sert aussi à « Encore 5 mots » (scène des alliés comprise).
+- **Reflet sur le gros bouton rouge** de l'accueil : 3 passages à chaque arrivée sur l'accueil, quel que soit le chemin (coupé avec « Réduire les animations »).
+- **Pluie de lei** (tas de pièces) dans la page « Objectif atteint ».
+- **Musique et sons coupés quand l'app passe en arrière-plan**, reprise au retour (musiques de mini-jeux et de boss comprises).
+- **Pastille violette du jeu bonus** : la croix droite « + » remplace l'étoile, centrée.
+- **Barre de navigation** : icônes sobres au trait fin à la place du pixel art.
+
 ## 0.33.0 — 2026-12-16
 
 Musique des mini-jeux (demande de Léo, pistes écoutées et choisies).

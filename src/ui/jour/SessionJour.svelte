@@ -26,6 +26,7 @@
   import JeuVendange from './JeuVendange.svelte'
   import Stepper from './Stepper.svelte'
   import { startApprendre } from './apprendre'
+  import { startJour } from './jourSince'
 
   let { encore = false }: { encore?: boolean } = $props()
 
@@ -36,6 +37,7 @@
   let exercises = $state<JourEx[]>([])
   let retention = 0.9
   const since = new Date()
+  startJour(since)
   const t0 = Date.now()
   /** Jeu du début : mots joués, réussis du premier coup, et mots ratés (2 erreurs ou plus, repris dans les cartes). */
   let jeu = $state<{ failed: string[]; total: number; firstTry: number }>({ failed: [], total: 0, firstTry: 0 })
