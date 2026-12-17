@@ -1,0 +1,32 @@
+/* Pages d'arrivée (v0.40) : cadre commun. Panneau du bas = feuille arrondie à frise brodée ; titres 800 (rôle « titre d'arrivée »). */
+.ar-pg { position: absolute; inset: 0; display: flex; flex-direction: column; overflow: hidden; }
+.ar-stage { position: relative; flex: 1 1 auto; min-height: 0; overflow: hidden; }
+.ar-cv { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 6; image-rendering: pixelated; }
+.ar-px { image-rendering: pixelated; image-rendering: crisp-edges; display: block; }
+.ar-sheet {
+  position: relative; z-index: 5; flex: none; background: var(--bg); border-radius: 30px 30px 0 0;
+  padding: 24px 22px calc(18px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; align-items: center; text-align: center;
+  box-shadow: 0 -20px 40px -10px rgba(0, 0, 0, .55);
+}
+.ar-sheet::before {
+  content: ""; position: absolute; left: 22px; right: 22px; top: -4px; height: 8px; border-radius: 4px;
+  background: conic-gradient(var(--accent) 25%, var(--ocre) 0 50%, var(--accent) 0 75%, var(--ocre) 0) 0 0 / 8px 8px;
+}
+.ar-ov { font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--ocre); margin: 0; }
+.ar-tt { font-size: 30px; font-weight: 800; line-height: 1.1; margin: 6px 0 2px; letter-spacing: -.01em; color: var(--text); }
+.ar-tt:focus { outline: none; }
+.ar-ro { font-style: italic; font-weight: 600; color: var(--ocre); font-size: 15px; margin: 0; }
+.ar-sb { color: var(--text-2); font-size: 15px; line-height: 1.45; margin: 6px 0 0; max-width: 320px; }
+.ar-actions { width: 100%; display: flex; flex-direction: column; gap: 2px; padding-top: 16px; }
+.ar-later { background: none; border: 0; color: var(--text-2); font: inherit; font-weight: 700; font-size: 14px; min-height: 48px; cursor: pointer; }
+.ar-in { opacity: 0; transform: translateY(14px); }
+.ar-in.on { opacity: 1; transform: none; transition: opacity .45s ease, transform .55s cubic-bezier(.2, 1.2, .4, 1); }
+.ar-stat { background: var(--surface); border-radius: 14px; padding: 8px 12px; text-align: center; min-width: 92px; box-shadow: 0 1px 1px rgba(0,0,0,.2), 0 10px 20px -12px rgba(0,0,0,.8); }
+.ar-stat b { display: block; font-size: 17px; font-weight: 800; color: var(--text); }
+.ar-stat span { font-size: 12px; color: var(--text-2); font-weight: 600; }
+.ar-stork { position: relative; }
+.ar-stork img { position: absolute; image-rendering: pixelated; display: none; }
+.ar-stork img.on { display: block; }
+.ar-loop { animation-iteration-count: 3 !important; }
+@media (prefers-reduced-motion: reduce) { .ar-in { opacity: 1; transform: none; } }
+.reduce-motion .ar-in { opacity: 1; transform: none; }

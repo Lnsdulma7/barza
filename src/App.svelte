@@ -68,6 +68,7 @@
   import Onboarding from './ui/onboarding/Onboarding.svelte'
   import Ouverture from './ui/splash/Ouverture.svelte'
   import FeteJour from './ui/fetes/FeteJour.svelte'
+  import Arrivee from './ui/arrivee/Arrivee.svelte'
   import { checkOnboarding, onboarding } from './ui/onboarding/state.svelte'
   import { refundRetired } from './db/lei-data'
 
@@ -78,7 +79,7 @@
   // Pendant une session de révision, pas de barre d'onglets (maquette R1).
   let inSession = $derived(
     onboarding.open ||
-      (route.tab === 'reviser' && (route.sub === 'session' || route.sub === 'quiz')) ||
+      (route.tab === 'reviser' && (route.sub === 'session' || route.sub === 'douce' || route.sub === 'quiz')) ||
       (route.tab === 'accueil' && /^(jeu|jour|marche|bonus|duel)(\/|$)/.test(route.sub)) ||
       (route.tab === 'profil' && route.sub.startsWith('coffre/')) ||
       (route.tab === 'lire' && /^(histoire|repeter)\//.test(route.sub)) ||
@@ -139,7 +140,7 @@
 
 <Ouverture />
 <SkinFini />
-{#if !onboarding.open}<FeteJour />{/if}
+{#if !onboarding.open}<FeteJour /><Arrivee />{/if}
 
 {#if onboarding.open}
   <Onboarding />
@@ -174,6 +175,8 @@
   {:else if route.tab === 'reviser'}
     {#if route.sub === 'session'}
       <Session />
+    {:else if route.sub === 'douce'}
+      {#key route.sub}<Session douce />{/key}
     {:else if route.sub === 'quiz'}
       <Quiz />
     {:else if route.sub === 'points-faibles'}
