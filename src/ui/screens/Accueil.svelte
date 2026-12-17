@@ -118,7 +118,7 @@
   })
   const encore = () => go('accueil', `jour/encore/${Date.now()}`)
   let jourCta = $derived({
-    t: 'Session du jour',
+    t: 'Vocabulaire',
     s: fete ? `Commence par ${fete.fete.ro} · puis ${jourSub}` : `${jourSub} · ≈ 9 min`,
     go: startSession,
   })
@@ -207,7 +207,6 @@
     {#if $chemin}
       <FilDuJour state={$chemin.state} {step} sub={jourSub} jour={jourCta}
         apprendre={startApprendre} quiz={() => go('reviser', 'quiz')}
-        fini={{ t: 'Continuer quand même', s: 'Encore 5 mots · leçons · quiz', go: encore }}
         bonus={{ t: bonusInfo.title, s: `${bonusInfo.sub} · +1 cœur`, go: () => go('accueil', 'bonus'), done: bonusFait, ally: allySprite(bonusInfo.host, 'content') }} />
       {#if step === 'apprendre' || step === 'quiz'}
         <EncoreMots day={$chemin.state.day} jour={$chemin.state.jour} who={$nextScene ?? undefined} onclick={encore} />

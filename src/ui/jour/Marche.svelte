@@ -174,7 +174,7 @@
     </button>
   </div>
   <div class="ctx">
-    <span>Aujourd’hui · {isConj ? 'conjugaison' : 'grammaire'} · {m?.title}</span>
+    <span>Session du jour · {isConj ? 'conjugaison' : 'grammaire'} · {m?.title}</span>
     {#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}
   </div>
 {/snippet}
@@ -309,7 +309,7 @@
 {/if}
 
 <style>
-  .session, .end { display: flex; flex-direction: column; gap: 12px; min-height: 100%; padding: 0 20px 20px; box-sizing: border-box; }
+  .session, .end { display: flex; flex-direction: column; gap: 12px; min-height: calc(100dvh - 40px - env(safe-area-inset-top)); padding: 0 20px 20px; box-sizing: border-box; }
   .top { display: flex; align-items: center; gap: 12px; padding-top: 16px; }
   .progress { flex: 1; height: 10px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
   .progress div { height: 100%; background: var(--ocre); transition: width .3s; }

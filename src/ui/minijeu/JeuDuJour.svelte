@@ -17,6 +17,7 @@
   import TableauNombres from './TableauNombres.svelte'
   import { onMount, untrack } from 'svelte'
   import { useMiniMusic } from '../miniMusic'
+  import { speakRo } from '../speech'
 
   let { force }: { force?: string } = $props()
   useMiniMusic('hora')
@@ -51,9 +52,12 @@
 
   // v0.16.3 : Vulpița accueille avec son petit cri et un bond de joie (on arrive ici d'un toucher, le son peut jouer).
   let hop = $state(false)
+  // Vulpița récite sa phrase d'accroche à l'oral, comme l'allié du jeu bonus (500 ms après l'arrivée).
+  const accroche = game === 'vendange' ? rule.ro : 'Bună ziua! Ajută-mă la tarabă.'
   onMount(() => {
     hop = true
     void feedback('vulpita')
+    setTimeout(() => speakRo(accroche), 500)
   })
   let tableau = $state(false)
 </script>

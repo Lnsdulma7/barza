@@ -149,7 +149,7 @@
       <Cigogne humeur={good >= 0.7 ? 'fiere' : 'encourage'} taille={96} />
       <div class="end-title">
         <span lang="ro" class="ocre bold s14">{good >= 0.7 ? 'Bravo, Léo!' : 'Bine, Léo!'}</span>
-        <h1>{encore ? '5 mots de plus' : 'Session du jour terminée'}</h1>
+        <h1>{encore ? '5 mots de plus' : 'Vocabulaire terminé'}</h1>
         <span class="muted s13">{minutes} min · {firstTries} réussite{firstTries > 1 ? 's' : ''} sur {tot} du premier coup</span>
       </div>
     </div>
