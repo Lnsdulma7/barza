@@ -3,6 +3,7 @@
 import { add, bonusAvailable, bonusWin, initial, lose, minigameAvailable, minigameWin, recoveryAttempt, regen, type HeartsState } from '../engine/hearts'
 import { buildQuiz, DEFAULT_QUIZ_CONFIG, shuffle, seededRng, addToReviews, type Question, type Verdict } from '../engine/quiz'
 import { dayKey } from '../engine/xp'
+import { markInvite } from '../engine/invite'
 import type { CardItem } from '../engine/packs'
 import { cardId } from '../engine/srs'
 import { db, type BarzaDB } from './db'
@@ -23,7 +24,9 @@ async function update(fn: (s: HeartsState) => HeartsState, now: number, base: Ba
 
 /** Une erreur en exercice : -1 cœur. Renvoie les cœurs restants. */
 export async function loseHeart(now = Date.now(), base: BarzaDB = db): Promise<number> {
-  return (await update((s) => lose(s, now), now, base)).count
+  const { count } = await update((s) => lose(s, now), now, base)
+  markInvite(count, dayKey(new Date(now)))
+  return count
 }
 
 export async function addHearts(n: number, now = Date.now(), base: BarzaDB = db): Promise<number> {

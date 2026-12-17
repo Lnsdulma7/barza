@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.39.0 — 2026-12-17
+
+Invitation à jouer quand les cœurs sont bas (demande de Léo, piste A « Clin d'œil de Vulpița » choisie sur la planche).
+
+- **Déclencheur** : si une erreur en exercice (quiz, grammaire, conjugaison, boss) fait tomber les cœurs à 2 ou moins, l'accueil s'anime **une seule fois** au retour. Si la fin d'exercice rend des cœurs (75 %) et qu'on repasse au-dessus de 2, rien.
+- **Animation** : halo doux (vert pour le Jeu du jour, violet pour le jeu bonus), pastille « +1 cœur » et deux petits bonds de Vulpița. Jamais de message alarmiste.
+- **Deux jeux ouverts** : les deux s'animent, le jeu bonus d'abord, le Jeu du jour 0,6 s après. Jeu fait ou fermé : rien. Duel : rien.
+- **Pages d'ouverture** (ouverture, jour de fête…) : l'animation attend leur fin, et le Jeu du jour s'anime quand il entre à l'écran.
+- **Animations réduites** : pas de mouvement, la pastille « +1 cœur » reste fixe.
+
 ## 0.38.0 — 2026-12-17
 
 Objets rares : une ouverture de coffre qui fait « boum » (demande de Léo, choix validés sur la planche jouable).

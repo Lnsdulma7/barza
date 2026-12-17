@@ -46,6 +46,7 @@
   import { count, PLUME_GAIN } from '../../engine/objets'
   import BoutiqueVestiaire from '../boutique/BoutiqueVestiaire.svelte'
   import { reveal } from '../reveal'
+  import { takeInvite } from '../../engine/invite'
   import { lookLive } from '../look'
 
   const ctx = liveQuery(() => loadReviewContext())
@@ -113,6 +114,11 @@
   let streak = $derived($xp?.streak)
   // Cœurs (v0.13, maquettes H0 et H5) : pause des exercices quand il n'y a plus de cœur ni d'essai de récupération.
   let h = $derived($heartsLive)
+  // Invitation à jouer (v0.39) : cœurs tombés à 2 ou moins en exercice → les cartes de jeu ouvertes s'animent une fois.
+  let invite = $state(false)
+  let inviteDecided = false
+  $effect(() => { if (inviteDecided || !h) return; inviteDecided = true; invite = takeInvite(day, h.count) })
+  let bonusInvite = $derived(invite && step === 'fini' && bonusLoaded && !bonusFait)
   let pause = $derived(!!h && h.count <= 0 && h.tries <= 0)
   const paused = readPaused()
   const pausedFem = paused?.label === 'leçon'
@@ -276,14 +282,14 @@
       <span class="t-t">Faire mes révisions</span>
       <span class="t-s">{counts.due ? `${counts.due} à revoir · sans cœurs` : 'Les révisions ne coûtent jamais de cœur'}</span>
     </button>
-    <CarteJeu compact />
+    <CarteJeu compact {invite} />
   {:else}
     <FeuDeCamp {today} {goal} {reached} {bubble} festive={!!menu} streakText={streak?.todayValidated ? 'Série validée aujourd’hui' : `Série validée dès ${STREAK_MIN_XP} XP`} />
 
     {#if $chemin}
       <FilDuJour state={$chemin.state} {step} sub={jourSub} jour={jourCta} fete={menuFil}
         apprendre={startApprendreOuFete} quiz={startQuiz}
-        bonus={{ t: bonusInfo.title, s: `${bonusInfo.sub} · +1 cœur`, go: () => go('accueil', 'bonus'), done: bonusFait, ally: allySprite(bonusInfo.host, 'content'), appear: bonusAppear }}
+        bonus={{ t: bonusInfo.title, s: `${bonusInfo.sub} · +1 cœur`, go: () => go('accueil', 'bonus'), done: bonusFait, invite: bonusInvite, ally: allySprite(bonusInfo.host, 'content'), appear: bonusAppear }}
         {duel} />
       {#if step === 'apprendre' || step === 'quiz'}
         <EncoreMots day={$chemin.state.day} jour={$chemin.state.jour} who={$nextScene ?? undefined} onclick={encore} />
@@ -298,7 +304,7 @@
     {/if}
 
     <span class="lab" use:reveal>Pour le plaisir</span>
-    <div class="sec" use:reveal><CarteJeu /></div>
+    <div class="sec" use:reveal><CarteJeu {invite} delay={bonusInvite && !bonusAppear ? 0.6 : 0} /></div>
     <span class="lab" use:reveal>Ta route</span>
     <div class="sec" use:reveal><StageStrip tile /></div>
     {#if chest}{@render ruban()}{/if}
