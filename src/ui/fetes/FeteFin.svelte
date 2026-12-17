@@ -4,7 +4,8 @@
   import { onMount } from 'svelte'
   import Cigogne from '../Cigogne.svelte'
   import XpFin from '../xp/XpFin.svelte'
-  import { addFeteWords, completeFete, feteItems, parseOccurrence } from '../../db/fetes-data'
+  import { bumpChemin } from '../../db/jour-data'
+  import { addFeteWords, completeFete, feteItems, loadFetesContext, parseOccurrence } from '../../db/fetes-data'
   import { go } from '../router.svelte'
   import { feteIcon, fetesLive } from './store'
 
@@ -18,7 +19,12 @@
 
   onMount(() => {
     const o = parseOccurrence(occKey)
-    if (o) completeFete(o)
+    if (!o) return
+    // Menu de fête (v0.36) : les mots de la fête sont l'étape 1 du chemin du jour, si c'est bien la fête du menu.
+    void loadFetesContext().then(async (c) => {
+      if (c.menu?.key === o.key) await bumpChemin('jour')
+      await completeFete(o)
+    })
   })
 
   async function add() {

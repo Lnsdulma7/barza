@@ -13,6 +13,8 @@ export interface Practice {
   fete?: { key: string; icone: string }
   /** Combat contre un super boss de ville (v0.19) : identifiant du boss (« statu », « muma »…). */
   superBoss?: string
+  /** Quiz de fête du menu de fête (v0.36) : mélange 5 mots de la fête (`pool`) et 5 révisions ; compte pour le chemin du jour. */
+  chemin?: boolean
 }
 
 export const practice = $state<{ current: Practice | null }>({ current: null })

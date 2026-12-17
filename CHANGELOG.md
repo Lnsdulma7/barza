@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.36.0 — 2026-12-17
+
+Jour de fête, menu de fête et saisons du feu (demande de Léo, choix validés sur la planche jouable, revue du designer senior).
+
+- **Page « jour de fête »** à l'ouverture : une enveloppe scellée, on la touche, la carte de vœux sort avec confettis et musique. Carte « la troupe » pour Crăciun, carte postale pour les anniversaires (le tien et Ziua Barzei), carte brodée pour toutes les autres fêtes. Une seule fois par fête, rattrapable jusqu'à la fête suivante (seule la plus récente ; deux fêtes le même jour = deux cartes). Musiques : Fanfare, et Colindă aux clochettes pour les fêtes d'hiver. « Plus tard » toujours visible, retour Android = Plus tard, musique coupée en arrière-plan, animations réduites respectées. Police Caveat embarquée (aucun appel réseau).
+- **Menu de fête** : le jour d'une fête, les 3 boutons de la session du jour prennent ses couleurs : les mots de la fête (fiche + 12 exercices), un point de grammaire tiré d'une phrase de fête (explication + petite question, puis l'exercice habituel), un quiz de fête (5 mots de la fête, 5 révisions).
+- **Saisons du feu** : la scène de l'accueil change à chaque saison météo (noyer en fleurs, tournesols, feuilles qui tombent, colinde au village jusqu'au 19 janvier, puis neige douce). Bulle de Barza le premier jour de la saison. Pétales, feuilles, flocons et lucioles animés, fixes en animations réduites.
+- Le paquet principal dépasse 2 Mio : limite du cache hors-ligne portée à 4 Mio.
+
 ## 0.35.1 — 2026-12-17
 
 En-tête sans pastille (choix de Léo : « Nus partout »).
