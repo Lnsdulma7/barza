@@ -316,7 +316,7 @@
       <h1 id="exit-title">Quitter la session ?</h1>
       <p class="muted">
         {#if done}Tes {done} réponse{done > 1 ? 's sont gardées' : ' est gardée'}.{:else}Rien n'est perdu.{/if}
-        {jour ? 'Tu pourras reprendre la session du jour depuis l’accueil.' : 'Tu pourras reprendre depuis l\'onglet Réviser.'}
+        {jour ? 'Tu pourras reprendre le vocabulaire depuis l’accueil.' : 'Tu pourras reprendre depuis l\'onglet Réviser.'}
       </p>
       <!-- svelte-ignore a11y_autofocus -->
       <button class="btn block big-btn" autofocus onclick={() => (confirmExit = false)}>Continuer la session</button>

@@ -67,7 +67,7 @@
           <b class="mt">Bună seara, Léo</b>
           <div class="frise" aria-hidden="true"></div>
           <div class="mcard"><span class="muted">Objectif du jour</span><b>260 / 400 XP</b><span class="mbar"><span></span></span></div>
-          <div class="mbtn">Session du jour</div>
+          <div class="mbtn">Vocabulaire</div>
         </div>
       {:else if o.slot === 'frise'}
         <div class="frise big f-{o.value}" aria-hidden="true"></div>

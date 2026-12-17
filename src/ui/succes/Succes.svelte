@@ -84,7 +84,7 @@
 {/if}
 
 <style>
-  .succes { display: flex; flex-direction: column; gap: 8px; }
+  .succes { display: flex; flex-direction: column; gap: 8px; min-height: calc(100dvh - 32px - env(safe-area-inset-top)); padding-bottom: env(safe-area-inset-bottom); }
   .top { display: flex; align-items: center; gap: 12px; padding: 12px 14px; }
   .label { font-size: 13px; font-weight: 700; color: var(--text-2); padding-top: 8px; }
   .label.sec { font-size: 17px; color: var(--text); padding-top: 14px; }

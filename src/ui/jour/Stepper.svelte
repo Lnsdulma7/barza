@@ -17,12 +17,12 @@
 </script>
 
 <div class="top">
-  <div class="segs" role="progressbar" aria-label="Session du jour : {NAMES[phase]}" aria-valuemin="0" aria-valuemax="5" aria-valuenow={phase + 1}>
+  <div class="segs" role="progressbar" aria-label="Vocabulaire : {NAMES[phase]}" aria-valuemin="0" aria-valuemax="5" aria-valuenow={phase + 1}>
     {#each NAMES as _, i}
       <div class="seg" style:flex={FLEX[i]}><div style:width="{fill(i)}%"></div></div>
     {/each}
   </div>
-  <button class="icon" aria-label="Quitter la session du jour" onclick={onquit}>
+  <button class="icon" aria-label="Quitter le vocabulaire" onclick={onquit}>
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
   </button>
 </div>

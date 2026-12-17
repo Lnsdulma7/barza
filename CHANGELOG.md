@@ -11,6 +11,16 @@ Corrections de la session du jour, de l'accueil et de la barre de navigation (de
 - **Pastille violette du jeu bonus** : la croix droite « + » remplace l'étoile, centrée.
 - **Barre de navigation** : icônes sobres au trait fin à la place du pixel art.
 
+## 0.33.1 — 2026-12-17
+
+Corrections demandées par Léo (accueil, succès, Vulpița, bandeau).
+
+- **Accueil** : la section « Continuer quand même » est supprimée.
+- **Noms** : « Session du jour » devient « Vocabulaire » (carte du fil, titres, retours) ; « Aujourd’hui » devient « Session du jour » (titre du fil, fil d’ariane des leçons et exercices).
+- **Succès** : l’écran occupe toute la hauteur de l’écran.
+- **Jeu du jour** : Vulpița récite sa phrase d’accroche à l’oral (voix roumaine du système), comme l’allié du jeu bonus.
+- **Bandeau de retour** : collé au bas de l’écran dans les exercices, le Marché, les jeux et les sessions, y compris quand la page est courte.
+
 ## 0.33.0 — 2026-12-16
 
 Musique des mini-jeux (demande de Léo, pistes écoutées et choisies).
