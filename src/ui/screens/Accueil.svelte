@@ -277,7 +277,7 @@
   /* Accueil A « Respiration » (lot 20, VALIDÉ le 2026-12-12) : plus d'espace, un petit titre par bloc, ~2 écrans. */
   .home { display: flex; flex-direction: column; gap: 14px; padding-bottom: 24px; min-height: calc(100dvh - var(--tabbar-h) - 48px - env(safe-area-inset-top)); }
   .head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 2px; min-height: 44px; }
-  .avatar { width: 44px; height: 44px; flex: none; border-radius: 999px; background: var(--surface-2); border: 0; display: grid; place-items: center; transition: transform .08s, opacity .08s; }
+  .avatar { width: 44px; height: 44px; flex: none; border-radius: 999px; background: transparent; border: 0; display: grid; place-items: center; transition: transform .08s, opacity .08s; }
   .avatar:active { transform: scale(.9); opacity: .7; }
   .hello { display: flex; flex-direction: column; gap: 2px; min-width: 0; margin-top: 10px; }
   .frise { margin-bottom: 12px; }
@@ -287,9 +287,8 @@
   .home :global(.fil) { margin-top: 18px; }
   .hello h1 { margin: 0; font-size: 24px; font-weight: 700; }
   .pills { display: flex; gap: 8px; flex: none; }
-  .pill { display: flex; align-items: center; gap: 4px; background: var(--surface); border: 0; border-radius: 999px; padding: 6px 10px; font-weight: 700; font-size: 14px; }
-  .pill.hi { background: var(--sel-bg); }
-  a.pill { color: var(--text); text-decoration: none; min-height: 36px; box-sizing: border-box; }
+  .pill { display: flex; align-items: center; gap: 4px; background: transparent; border: 0; border-radius: 999px; padding: 6px 4px; font-weight: 700; font-size: 14px; }
+    a.pill { color: var(--text); text-decoration: none; min-height: 36px; box-sizing: border-box; }
   .s13 { font-size: 13px; line-height: 1.4; }
   .s14 { font-size: 14px; line-height: 1.45; }
   .notice { display: flex; gap: 12px; align-items: flex-start; background: color-mix(in srgb, var(--ocre) 10%, var(--surface)); border: 0; border-radius: var(--radius-s); padding: 12px 14px; }

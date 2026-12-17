@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.35.1 — 2026-12-17
+
+En-tête sans pastille (choix de Léo : « Nus partout »).
+
+- **Profil, flamme et cœur** : plus de pastille de fond. Les icônes et les chiffres sont posés directement sur le fond. La zone de toucher reste de 44 px.
+
 ## 0.35.0 — 2026-12-17
 
 Mini duel du jour, apparitions animées et animation des objets (demande de Léo, choix validés sur la planche jouable).
