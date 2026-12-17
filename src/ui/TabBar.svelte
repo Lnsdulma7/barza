@@ -7,17 +7,14 @@
   const chemin = cheminLive()
   let lit = $derived<TabId | null>($chemin?.step === 'apprendre' ? 'apprendre' : $chemin?.step === 'quiz' ? 'reviser' : null)
 
-  // Barre N1 « Brodé pixel » (lot 20, VALIDÉE le 2026-12-12) : 4 onglets, Profil passe en pastille en haut à gauche de
-  // l'accueil. Icônes pixel 14×14 dans le style de Barza : maison moldave au toit brodé, cartes, livre et plume, bulle.
-  const MAPS: Record<Exclude<TabId, 'profil'>, string> = {
-    accueil: '......kk......|.....krrk.....|....krrrrk....|...krroorrk...|..krrrrrrrrk..|.kkkkkkkkkkkk.|..kwwwwwwwwk..|..kwoowkbbwk..|..kwoowkbbwk..|..kwwwwkbbwk..|..kwrwrkbbwk..|..kkkkkkkkkk..',
-    reviser: '..............|....kkkkkkkk..|....kwwwwwwk..|..kkkkkkkkwk..|..kwwwwwwkwk..|..kwrrrrwkwk..|..kwwwwwwkwk..|..kwoooowkwk..|..kwwwwwwkkk..|..kwrwrwwk....|..kwwwwwwk....|..kkkkkkkk....',
-    apprendre: '..............|..........kk..|.........kok..|........kok...|.kkkkkkkokkkk.|.kwwwwwkkwwwk.|.kwrrwwkwwwwk.|.kwwwwwkwoowk.|.kwrrwwkwwwwk.|.kwwwwwkwoowk.|.kwwwwwkwwwwk.|.kkkkkkkkkkkk.|......kk......',
-    lire: '..............|.kkkkkkkkkkk..|.kwwwwwwwwwk..|.kwrwrwrwrwk..|.kwwwwwwwwwk..|.kwoooooowwk..|.kwwwwwwwwwk..|.kkkwwkkkkkk..|...kwk........|...kk...kkk...|.......kooko..|.......kkkk...',
+  // Barre à 4 onglets (Profil en pastille en haut à gauche de l'accueil). Icônes sobres au trait fin (v0.34, demande de Léo
+  // du 2026-12-17 : plus de pixel art ici) : maison, cartes, livre ouvert, bulle de dialogue.
+  const ICONS: Record<Exclude<TabId, 'profil'>, string> = {
+    accueil: 'M4 11 12 4l8 7M6 9.5V20h12V9.5M10 20v-6h4v6',
+    reviser: 'M8 4h10a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zM5 8v11a1 1 0 0 0 1 1h10',
+    apprendre: 'M12 6.5C10.5 5 8 4.5 4.5 5v12c3.5-.5 6 0 7.5 1.5 1.5-1.5 4-2 7.5-1.5V5C16 4.5 13.5 5 12 6.5zM12 6.5v12',
+    lire: 'M5 6a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-7l-4 3.5V16H6a1 1 0 0 1-1-1V6zM9 9.5h6M9 12.5h4',
   }
-  const PAL: Record<string, string> = { k: '#24160f', r: '#EF6A5C', o: '#E9B872', w: '#F6EEE4', b: '#8a5a3a' }
-  const rects = (map: string) => map.split('|').flatMap((row, y) => [...row].map((c, x) => (PAL[c] ? { x, y, c: PAL[c] } : null)).filter((r) => r !== null))
-  const ICONS = Object.fromEntries(Object.entries(MAPS).map(([k, m]) => [k, rects(m)])) as Record<string, { x: number; y: number; c: string }[]>
   const BAR = TABS.filter((t) => t.id !== 'profil')
 </script>
 
@@ -26,7 +23,7 @@
     {@const glow = lit === tab.id && route.tab !== tab.id}
     <a href="#/{tab.id}" aria-current={route.tab === tab.id ? 'page' : undefined} class:glow
       aria-label={glow ? `${tab.label} : étape suivante d’aujourd’hui` : undefined}>
-      <span class="ico"><svg viewBox="0 0 14 14" shape-rendering="crispEdges" aria-hidden="true">{#each ICONS[tab.id] as r}<rect x={r.x} y={r.y} width="1.04" height="1.04" fill={r.c} />{/each}</svg>{#if glow}<span class="pt" aria-hidden="true"></span>{/if}</span>
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={ICONS[tab.id as Exclude<TabId, 'profil'>]} /></svg>{#if glow}<span class="pt" aria-hidden="true"></span>{/if}</span>
       <span>{tab.label}</span>
     </a>
   {/each}
@@ -46,11 +43,10 @@
   }
   a { position: relative; }
   a[aria-current='page'] { color: var(--ocre); }
-  a .ico svg { filter: grayscale(.55); opacity: .85; transition: transform .25s cubic-bezier(.3, 1.5, .5, 1), filter .25s, opacity .25s; }
-  a[aria-current='page'] .ico svg { filter: none; opacity: 1; transform: translateY(-2px) scale(1.12); }
-  /* Point de croix sous l'onglet actif. */
-  a[aria-current='page']::after { content: ''; position: absolute; bottom: 4px; width: 30px; height: 4px;
-    background-image: linear-gradient(45deg, var(--accent) 25%, transparent 25%), linear-gradient(-45deg, var(--accent) 25%, transparent 25%); background-size: 4px 4px; }
+  a .ico svg { transition: transform .25s cubic-bezier(.3, 1.5, .5, 1); }
+  a[aria-current='page'] .ico svg { transform: translateY(-1px); stroke-width: 2; }
+  /* Petit trait sous l'onglet actif. */
+  a[aria-current='page']::after { content: ''; position: absolute; bottom: 5px; width: 22px; height: 3px; border-radius: 3px; background: var(--accent); }
   .ico { position: relative; display: grid; place-items: center; width: 48px; height: 34px; border-radius: 999px; }
   .glow { color: var(--ocre); }
   .glow .ico { background: color-mix(in srgb, var(--ocre) 14%, transparent); animation: halo 1.6s ease-in-out 3; }
@@ -58,6 +54,6 @@
   @keyframes halo { 0%, 100% { box-shadow: 0 0 0 0 transparent; } 50% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--ocre) 25%, transparent); } }
   :global(.reduce-motion) .glow .ico { animation: none; }
   @media (prefers-reduced-motion: reduce) { .glow .ico { animation: none; } }
-  svg { width: 32px; height: 32px; display: block; }
+  svg { width: 26px; height: 26px; display: block; }
   :global(.reduce-motion) a .ico svg { transition: none; }
 </style>

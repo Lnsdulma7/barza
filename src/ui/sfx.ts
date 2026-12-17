@@ -24,6 +24,20 @@ const VOLUME = 0.55
 export const audioContext = () => audio()
 
 let ctx: AudioContext | undefined
+
+/** App en arrière-plan : le son (musiques de mini-jeux et de boss comprises) est suspendu, puis repris au retour. */
+let suspendedByUs = false
+if (typeof document !== 'undefined') {
+  document.addEventListener('visibilitychange', () => {
+    if (!ctx) return
+    if (document.visibilityState === 'hidden') {
+      if (ctx.state === 'running') { suspendedByUs = true; void ctx.suspend() }
+    } else if (suspendedByUs) {
+      suspendedByUs = false
+      void ctx.resume()
+    }
+  })
+}
 let master: GainNode | undefined
 /** Fin du dernier son joué (horloge `performance.now()`), pour ne pas couvrir la voix roumaine. */
 let busyUntil = 0

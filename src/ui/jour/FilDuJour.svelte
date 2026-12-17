@@ -36,6 +36,7 @@
           <button class="cta" onclick={st.go}>
             <span class="c-txt"><span class="c-t">{st.t}</span><span class="c-s">{st.s}</span></span>
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            <span class="reflet" aria-hidden="true"></span>
           </button>
         {:else}
           <button class="row" onclick={st.go}>
@@ -47,9 +48,11 @@
     {/each}
     {#if cur >= 3 && bonus}
       <li class="cur bonus-li">
-        <span class="dot star" aria-hidden="true">★</span>
-        <button class="cta bonus" class:fait={bonus.done} onclick={bonus.go}>
-          <span class="c-txt"><span class="c-k">{bonus.done ? 'Bonus du jour · fait' : 'Bonus du jour · nouveau'}</span><span class="c-t">{bonus.t}</span><span class="c-s">{bonus.s}</span></span>
+        <span class="dot star" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1c140c" stroke-width="3.6" stroke-linecap="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg>
+        </span>
+        <button class="cta bonus" class:fait={bonus.done} class:ferme={bonus.done} disabled={bonus.done} onclick={bonus.go}>
+          <span class="c-txt"><span class="c-k">{bonus.done ? 'Bonus du jour · fait' : 'Bonus du jour · nouveau'}</span><span class="c-t">{bonus.t}</span><span class="c-s">{#if bonus.done}<span class="ok">✓ Cœur gagné</span> · prochain jeu demain{:else}{bonus.s}{/if}</span></span>
           <img class="b-ally" src={bonus.ally} alt="" width="46" height="49" />
           <span class="shine" aria-hidden="true"></span>
         </button>
@@ -73,9 +76,15 @@
   .r-t { color: var(--text); font-weight: 600; }
   .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .r-t.done-t { color: var(--text-2); font-weight: 500; text-decoration: line-through; text-decoration-color: var(--ocre); }
-  .cta { flex: 1; min-width: 0; display: flex; align-items: center; gap: 12px; text-align: left; background: var(--accent-btn); color: #fff; border: 0; border-radius: 18px;
+  .cta { position: relative; flex: 1; min-width: 0; display: flex; align-items: center; gap: 12px; text-align: left; background: var(--accent-btn); color: #fff; border: 0; border-radius: 18px;
     padding: 16px 18px 16px 20px; box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 4px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); cursor: pointer; font: inherit; }
   .cta:active { transform: translateY(3px); box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 1px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); }
+  /* Reflet d'appel à l'action : 3 passages à chaque arrivée sur l'accueil (le composant est recréé à chaque retour). */
+  .reflet { position: absolute; inset: 0; border-radius: 18px; overflow: hidden; pointer-events: none; }
+  .reflet::after { content: ''; position: absolute; top: 0; bottom: 0; width: 70px; left: -90px; background: linear-gradient(100deg, transparent, rgba(255,255,255,.45), transparent); animation: cta-reflet 1.6s ease-in-out .5s 3; }
+  @keyframes cta-reflet { 0% { left: -90px; } 60%, 100% { left: 110%; } }
+  :global(.reduce-motion) .reflet { display: none; }
+  @media (prefers-reduced-motion: reduce) { .reflet { display: none; } }
   .cta.soft:active, .cta.bonus:active { box-shadow: none; }
   .cta.soft { background: var(--surface); color: var(--text); border: 0; box-shadow: none; padding: 12px 14px 12px 16px; }
   .c-txt { flex: 1; display: flex; flex-direction: column; gap: 3px; min-width: 0; }

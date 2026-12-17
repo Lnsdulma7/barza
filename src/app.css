@@ -247,3 +247,10 @@ button { font: inherit; color: inherit; }
   box-shadow: inset 0 1px 0 rgba(255,255,255,.25), 0 4px 0 var(--lip);
 }
 @keyframes bandeau-in { from { transform: translateY(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+
+/* État « fermé » d'un jeu déjà fait (Jeu du jour, jeu bonus, mini duel de boss ; choix A de Léo, 2026-12-17) :
+   tuile grise sobre, mascotte en gris, coche verte « Cœur gagné », plus cliquable. À poser sur la tuile : class="ferme". */
+.ferme { background: var(--surface) !important; box-shadow: none !important; pointer-events: none; cursor: default; opacity: .92; }
+.ferme, .ferme * { color: var(--text-2) !important; }
+.ferme img { filter: grayscale(1) brightness(.8); }
+.ferme .ok { color: #7fbf5a !important; font-weight: 700; }

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import SonIcone from '../SonIcone.svelte'
   // M7 · Fiche d'un allié : présentation, façon de parler, répliques avec l'audio (planche des fiches validée).
   import SubHead from '../progress/SubHead.svelte'
   import { allyStage, type AllyId } from '../../engine/journey'
@@ -38,7 +39,7 @@
       <span class="label">Répliques</span>
       {#each a.lines as l (l.ro)}
         <button class="line" onclick={() => say(l.ro)}>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--ocre)" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>
+          <span style="color:var(--ocre);display:inline-flex"><SonIcone size={18} /></span>
           <span class="l-t"><span lang="ro" class="ro">{l.ro}</span><span class="muted s13">{l.fr}</span>
             {#if l.md}<span class="md"><b>MD</b> {l.md}</span>{/if}</span>
         </button>

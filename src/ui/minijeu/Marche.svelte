@@ -1,4 +1,5 @@
 <script lang="ts">
+  import SonIcone from '../SonIcone.svelte'
   // J4 · Marché et J5 · correction (lot 14) : Vulpița tient le stand, 8 clients ; le prix est dit et écrit
   // en toutes lettres, jamais en chiffres ; on rend la monnaie en 1, 2, 5, 10, 20, 50 lei. 6 justes pour gagner.
   import { onMount } from 'svelte'
@@ -109,7 +110,7 @@
     <div class="bubble">
       <span class="who">Vulpița, au stand</span>
       <span lang="ro" class="line">{c.line}</span>
-      {#if canSpeak()}<button class="listen" onclick={listen}>▶ Écouter</button>{/if}
+      {#if canSpeak()}<button class="listen" onclick={listen}><SonIcone size={18} /> Écouter</button>{/if}
     </div>
   </div>
 

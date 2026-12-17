@@ -1,5 +1,15 @@
 <script lang="ts">
   // Barre des 5 temps de la session du jour (jeu, scène, exercices, cartes, bilan) : le segment en cours se remplit.
+  import { summarizeSession } from '../../engine/xp'
+  import { xpLive } from '../xp/store'
+  import { jourSince } from './jourSince'
+  const xp = xpLive()
+  const since = jourSince()
+  // XP gagnée depuis le début de la session (bonus de rappel inclus), mise à jour à chaque réponse.
+  let gain = $derived($xp ? summarizeSession($xp.todayAwards, since).total + ($xp.todayBonuses ?? []).filter((b) => b.at.getTime() >= since.getTime()).reduce((n, b) => n + b.amount, 0) : 0)
+  let pop = $state(false)
+  let last = 0
+  $effect(() => { if (gain > last) { pop = false; requestAnimationFrame(() => (pop = true)) } last = gain })
   let { phase, n = 0, total = 0, onquit }: { phase: 0 | 1 | 2 | 3 | 4; n?: number; total?: number; onquit: () => void } = $props()
   const NAMES = ['Jeu', 'Scène', 'Exercices', 'Cartes', 'Bilan']
   const FLEX = [3, 2, 3, 2, 2]
@@ -18,7 +28,7 @@
 </div>
 <div class="sub">
   <span class="name">{NAMES[phase]}</span>
-  {#if total}<span>{Math.min(n, total)}/{total}</span>{/if}
+  <span class="xp" class:pop aria-live="polite" onanimationend={() => (pop = false)}>+{gain} XP{#if total} · {Math.min(n, total)}/{total}{/if}</span>
 </div>
 
 <style>
@@ -28,5 +38,9 @@
   .seg div { height: 100%; background: var(--ocre); transition: width .3s ease; }
   .icon { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; }
   .sub { display: flex; justify-content: space-between; font-size: 12px; color: var(--text-2); margin-top: -4px; }
+  .xp { font-weight: 700; color: var(--text); }
+  .xp.pop { animation: xpPop .5s cubic-bezier(.3, 1.6, .5, 1); color: var(--ocre); }
+  @keyframes xpPop { 0% { transform: scale(1); } 40% { transform: scale(1.3); } 100% { transform: scale(1); } }
+  :global(html.reduce-motion) .xp.pop { animation: none; }
   .name { font-weight: 700; color: var(--ocre); letter-spacing: .05em; text-transform: uppercase; }
 </style>

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { autoTheme } from './engine/theme-auto'
   import { liveQuery } from 'dexie'
   import { setTimbre } from './ui/sfx'
   import { db } from './db/db'
@@ -90,13 +91,22 @@
 
   const settings = liveQuery(() => db.settings.get('me'))
   // Vestiaire (v0.12.5) : thème, frise et timbre portés.
+  let autoTick = $state(Date.now())
+  $effect(() => {
+    const t = setInterval(() => (autoTick = Date.now()), 60_000)
+    const vis = () => { if (document.visibilityState === 'visible') autoTick = Date.now() }
+    document.addEventListener('visibilitychange', vis)
+    return () => { clearInterval(t); document.removeEventListener('visibilitychange', vis) }
+  })
   const look = liveQuery(async () => (await db.profile.get('me'))?.look)
   $effect(() => {
     const l = $look
     const root = document.documentElement
-    if (l?.theme && l.theme !== 'broderie') root.dataset.theme = l.theme
+    // Thème automatique : remplace le thème porté (Ivoire de jour, Broderie la nuit), recalculé chaque minute.
+    const theme = $settings?.themeAuto ? autoTheme(new Date(autoTick), $settings.themeCity) : l?.theme
+    if (theme && theme !== 'broderie') root.dataset.theme = theme
     else delete root.dataset.theme
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', l?.theme === 'ivoire' ? '#f8f3e8' : '#17120F')
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'ivoire' ? '#f8f3e8' : '#17120F')
     if (l?.frise && l.frise !== 'damier') root.dataset.frise = l.frise
     else delete root.dataset.frise
     setTimbre(l?.timbre)
