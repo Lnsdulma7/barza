@@ -1,12 +1,12 @@
 <script lang="ts">
   // Fil du jour (accueil repensé, maquettes A0v2-A1 et A2 du lot 17) : le chemin du jour se lit de haut en bas,
-  // l'étape en cours devient le bouton principal. Remplace le Chemin horizontal + le bouton « Session du jour ».
+  // l'étape en cours devient le bouton principal. Remplace le Chemin horizontal + le bouton « Vocabulaire ».
   import { CHEMIN_APPRENDRE, type CheminState, type CheminStep } from '../../engine/jour'
 
   type Cta = { t: string; s: string; go: () => void }
-  let { state, step, sub, jour, apprendre, quiz, fini, bonus }: {
+  let { state, step, sub, jour, apprendre, quiz, bonus }: {
     state: CheminState; step: CheminStep; sub: string
-    jour: Cta; apprendre: () => void; quiz: () => void; fini: Cta
+    jour: Cta; apprendre: () => void; quiz: () => void
     /** Jeu bonus du jour (lot 19) : apparaît quand les 3 étapes sont finies. `done` : cœur bonus déjà gagné. */
     bonus?: Cta & { done: boolean; ally: string }
   } = $props()
@@ -21,9 +21,9 @@
   const short = (i: number) => (i === 0 ? sub : i === 1 ? 'grammaire + conjugaison' : '10 questions')
 </script>
 
-<section class="fil" aria-label="Aujourd’hui">
+<section class="fil" aria-label="Session du jour">
   <span class="fil-ligne" aria-hidden="true"></span>
-  <span class="label">{cur >= 3 ? 'Aujourd’hui · terminé' : 'Aujourd’hui'}</span>
+  <span class="label">{cur >= 3 ? 'Session du jour · terminée' : 'Session du jour'}</span>
   <ol>
     {#each steps as st, i}
       <li class:done={i < cur} class:cur={i === cur} aria-current={i === cur ? 'step' : undefined}>
@@ -52,17 +52,6 @@
           <span class="c-txt"><span class="c-k">{bonus.done ? 'Bonus du jour · fait' : 'Bonus du jour · nouveau'}</span><span class="c-t">{bonus.t}</span><span class="c-s">{bonus.s}</span></span>
           <img class="b-ally" src={bonus.ally} alt="" width="46" height="49" />
           <span class="shine" aria-hidden="true"></span>
-        </button>
-      </li>
-    {/if}
-    {#if cur >= 3}
-      <li class="cur">
-        <span class="dot fin" aria-hidden="true">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--ocre)" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-        </span>
-        <button class="cta soft" onclick={fini.go}>
-          <span class="c-txt"><span class="c-t">{fini.t}</span><span class="c-s">{fini.s}</span></span>
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
         </button>
       </li>
     {/if}

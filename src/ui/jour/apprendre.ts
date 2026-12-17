@@ -53,14 +53,14 @@ export async function startConjTableaux() {
   const c = await loadConjContext()
   const due = duePairs([...c.skills.values()], new Date())
   if (due.length) {
-    conjSession.current = { mode: 'tableau', title: 'Aujourd’hui · à revoir', verbIds: [], tenses: [], length: Math.min(CONJ_TABLES, due.length), pairs: due.slice(0, CONJ_TABLES) }
+    conjSession.current = { mode: 'tableau', title: 'Session du jour · à revoir', verbIds: [], tenses: [], length: Math.min(CONJ_TABLES, due.length), pairs: due.slice(0, CONJ_TABLES) }
   } else {
     const verbs = filterVerbs(c.verbs, 'frequents')
     if (!verbs.length) {
       endFlow()
       return go('apprendre', 'conjugaisons')
     }
-    conjSession.current = { mode: 'tableau', title: 'Aujourd’hui · conjugaison', verbIds: verbs.map((v) => v.id), tenses: CONJ_TENSES, length: CONJ_TABLES }
+    conjSession.current = { mode: 'tableau', title: 'Session du jour · conjugaison', verbIds: verbs.map((v) => v.id), tenses: CONJ_TENSES, length: CONJ_TABLES }
   }
   go('apprendre', 'conjugaisons/session')
 }
