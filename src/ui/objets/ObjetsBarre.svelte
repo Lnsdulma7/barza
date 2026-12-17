@@ -3,6 +3,7 @@
   // objets. v0.16.3 : épée (saute la question, jamais en boss) et bouton « Pimenter » (sablier et objets piment,
   // avant la 1re réponse).
   import { objetIcon } from '../coeurs/store'
+  import { look } from '../skins/store'
   import { count } from '../../engine/objets'
   import { PIMENT_IDS, PIMENT_PLACES, type PimentId, type PimentPlace } from '../../engine/piment'
   import { inventoryLive, type ObjetsSession } from './session.svelte'
@@ -44,27 +45,31 @@
   async function lantern(e: Event) {
     if (!qKey || lit || !lanternOk) return
     const from = e.currentTarget as Element
-    if (await obj.light(qKey)) { void absorb('lanterne', from, QUESTION); onlantern?.() }
+    const src = $look('lanterne')
+    if (await obj.light(qKey)) { void absorb('lanterne', from, QUESTION, src); onlantern?.() }
   }
 
   async function sword(e: Event) {
     if (!qKey || cutting || !onsword) return
     cutting = true
     const from = e.currentTarget as Element
-    if (await obj.sword()) { void absorb('epee', from, QUESTION); onsword() }
+    const src = $look('epee')
+    if (await obj.sword()) { void absorb('epee', from, QUESTION, src); onsword() }
     cutting = false
   }
 
   async function shield(e: Event) {
     const from = e.currentTarget as Element
-    if (await obj.raiseShield()) void absorb('bouclier', from, HEARTS)
+    const src = $look('bouclier')
+    if (await obj.raiseShield()) void absorb('bouclier', from, HEARTS, src)
   }
 
   async function fer(e: Event) {
     const from = e.currentTarget as Element
     const arming = !obj.s.ferArmed
     await obj.toggleFer()
-    if (arming && obj.s.ferArmed) void absorb('fer', from, HEARTS)
+    const src = $look('fer')
+    if (arming && obj.s.ferArmed) void absorb('fer', from, HEARTS, src)
   }
 </script>
 
@@ -72,18 +77,18 @@
   <div class="bar" role="toolbar" aria-label="Objets">
     {#if lanternOk}
       <button class="it" class:on={lit} disabled={!qKey || lit || nL === 0} onclick={lantern} aria-label="Lanterne ({nL}) : un indice">
-        <img src={objetIcon('lanterne')} alt="" width="26" height="26" /><span class="n">{nL}</span>
+        <img src={$look('lanterne')} alt="" width="26" height="26" /><span class="n">{nL}</span>
       </button>
     {/if}
     <button class="it" class:on={obj.s.shield} disabled={obj.s.shield || started || nB === 0} onclick={shield} aria-label={obj.s.shield ? 'Bouclier levé' : `Lever le bouclier (${nB})`}>
-      <img src={objetIcon('bouclier')} alt="" width="26" height="26" /><span class="n">{nB}</span>
+      <img src={$look('bouclier')} alt="" width="26" height="26" /><span class="n">{nB}</span>
     </button>
     <button class="it" class:on={obj.s.ferArmed} disabled={nF === 0 && !obj.s.ferArmed} onclick={fer} aria-pressed={obj.s.ferArmed} aria-label="Fer à cheval ({nF}) : {obj.s.ferArmed ? 'armé' : 'armer'}">
-      <img src={objetIcon('fer')} alt="" width="26" height="26" /><span class="n">{nF}</span>
+      <img src={$look('fer')} alt="" width="26" height="26" /><span class="n">{nF}</span>
     </button>
     {#if onsword}
       <button class="it" disabled={!qKey || nE === 0} onclick={sword} aria-label="Épée ({nE}) : sauter cette question">
-        <img src={objetIcon('epee')} alt="" width="26" height="26" /><span class="n">{nE}</span>
+        <img src={$look('epee')} alt="" width="26" height="26" /><span class="n">{nE}</span>
       </button>
     {/if}
     {#if place}
@@ -99,7 +104,7 @@
   </div>
 {/if}
 {#if sheet && place}
-  <Pimenter {obj} {place} onclose={(l) => { sheet = false; if (l.length) { void absorb(l[0], pimBtn, pimBtn); onspice?.(l) } }} />
+  <Pimenter {obj} {place} onclose={(l) => { sheet = false; if (l.length) { void absorb(l[0], pimBtn, pimBtn, $look(l[0])); onspice?.(l) } }} />
 {/if}
 
 <style>

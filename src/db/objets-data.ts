@@ -16,6 +16,14 @@ import { CONJ_BOSS_TEMPS } from '../engine/conj-boss'
 import { STAGES } from './journey-data'
 import queteFile from '../../content/quete/quete.json'
 import { loadXpContext } from './xp-data'
+import skinsFile from '../../content/fetes/skins.json'
+import { applySkin, chestKeyFete, feteReussie, grantSkins, parseFeteChest, rollFeteChest, skinsOf, skinsOfFete, storeSkin, type SkinDef } from '../engine/skins'
+import { feteChestOpen } from '../engine/fetes'
+import { DEFAULT_BIRTHDAY, FETES, parseOccurrence } from './fetes-data'
+
+/** Les 45 skins de fête (content/fetes/skins.json). */
+export const SKIN_DEFS = skinsFile.skins as SkinDef[]
+export const SKIN_BY_ID = new Map(SKIN_DEFS.map((d) => [d.id, d]))
 
 const SUPER = queteFile.cities.map((c) => c.superBoss)
 export const BOSS_NAMES: Record<string, string> = { spiridus: 'Spiridușul', ...Object.fromEntries(SUPER.map((b) => [b.id, b.name])), ...Object.fromEntries([...GRAM_BOSS_BY_ID].map(([k, b]) => [k, b.name])), ...Object.fromEntries(CONJ_BOSS_TEMPS.map((b) => [b.id, b.name])) }
@@ -88,10 +96,68 @@ async function addLei(key: string, reason: string, amount: number, now: Date, ba
   })
 }
 
+export type FeteChestStatus =
+  /** Coffre de fête dans le sac (gagné à l'instant, ou gagné tout à l'heure et pas encore ouvert). */
+  | { kind: 'gagne'; key: string }
+  /** Déjà gagné et ouvert pour cette fête cette année. */
+  | { kind: 'deja' }
+  /** Pas assez de bonnes réponses du premier coup : on peut retenter jusqu'à la fête suivante. */
+  | { kind: 'rate'; pct: number }
+  /** La fête suivante est passée : plus de coffre pour celle-ci. */
+  | { kind: 'ferme' }
+
+/**
+ * Fin d'une session de fête (v0.37) : si elle est réussie (70 % du premier coup) et que la fête suivante n'est pas
+ * encore passée, donne le coffre de fête, une seule fois par fête et par an.
+ */
+export async function grantFeteChest(occKey: string, firstTry: number, total: number, now = new Date(), base: BarzaDB = db): Promise<FeteChestStatus> {
+  const birthday = (await base.profile.get('me'))?.birthday ?? DEFAULT_BIRTHDAY
+  const occ = parseOccurrence(occKey, birthday)
+  const key = chestKeyFete(occKey)
+  if (!occ || !skinsOfFete(SKIN_DEFS, occ.fete.id).length) return { kind: 'ferme' }
+  if (await base.achievements.get(`coffre:${key}`)) {
+    return (await readInventory(base)).coffres.some((c) => c.key === key) ? { kind: 'gagne', key } : { kind: 'deja' }
+  }
+  if (!feteChestOpen(FETES, occ, now, birthday)) return { kind: 'ferme' }
+  if (!feteReussie(firstTry, total)) return { kind: 'rate', pct: total ? Math.round((100 * firstTry) / total) : 0 }
+  await grantChest({ key, label: 'Coffre de fête', origin: `${occ.fete.ro} réussie` }, now, base)
+  return { kind: 'gagne', key }
+}
+
+/** Ouvre un coffre de fête : 1 objet habillé et les 3 skins, appliqués d'office (« Plus tard » les remet en attente). */
+async function openFeteChest(key: string, now: Date, base: BarzaDB, rng: Rng): Promise<ChestContent | undefined> {
+  const p = parseFeteChest(key)
+  const defs = p ? skinsOfFete(SKIN_DEFS, p.fete) : []
+  if (!p || !defs.length) return undefined
+  const c = rollFeteChest(rng, defs)
+  await updateInv((i) => {
+    let s = grantSkins(skinsOf(i.skins), c.skins, p.year)
+    for (const id of c.skins) s = applySkin(s, id, SKIN_DEFS)
+    return { ...addObjet(i, c.objet), coffres: i.coffres.filter((x) => x.key !== key), skins: s }
+  }, base)
+  return { objet: c.objet, lei: 0, skins: c.skins }
+}
+
+/** Applique un skin en attente (sac, coffre de fête). */
+export async function applySkinNow(id: string, base: BarzaDB = db): Promise<void> {
+  await updateInv((i) => ({ ...i, skins: applySkin(skinsOf(i.skins), id, SKIN_DEFS) }), base)
+}
+
+/** « Plus tard » : retire le skin porté par cet objet et le remet en attente. */
+export async function storeSkinNow(k: ObjetId, base: BarzaDB = db): Promise<void> {
+  await updateInv((i) => ({ ...i, skins: storeSkin(skinsOf(i.skins), k) }), base)
+}
+
+/** Skins finis déjà annoncés à l'écran. */
+export async function ackSkinsFinis(base: BarzaDB = db): Promise<void> {
+  await updateInv((i) => (i.skins?.fini?.length ? { ...i, skins: { ...skinsOf(i.skins), fini: [] } } : i), base)
+}
+
 /** Ouvre un coffre : tire son contenu, le range (objet, lei, accessoire ou gel) et le retire du sac. */
 export async function openChest(key: string, now = new Date(), base: BarzaDB = db, rng: Rng = seededRng(now.getTime())): Promise<ChestContent | undefined> {
   const inv = await readInventory(base)
   if (!inv.coffres.some((c) => c.key === key)) return undefined
+  if (parseFeteChest(key)) return openFeteChest(key, now, base, rng)
   const log = await base.xpLog.toArray()
   const owned = new Set(log.filter((e) => e.reason === 'lei:achat' && e.itemId).map((e) => e.itemId!))
   const accs = CATALOGUE.filter((o) => o.slot === 'accessoire' && !owned.has(o.id)).map((o) => o.id)
@@ -144,7 +210,7 @@ export async function drink(k: 'potion' | 'potion-verte' | 'plume', now = Date.n
     if (count(inv, k) <= 0) return undefined
     if (k !== 'plume' && h.count < 1) return undefined
     const next = add(h, k === 'potion' ? POTION_GAIN : k === 'potion-verte' ? POTION_VERTE_GAIN : PLUME_GAIN, now)
-    await base.profile.update('me', { hearts: next, objets: takeObjet(inv, k)! })
+    await base.profile.update('me', { hearts: next, objets: takeObjet(inv, k, now)! })
     return next.count
   })
 }

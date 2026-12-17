@@ -10,14 +10,16 @@
   import leuUrl from '../../assets/icones/leu.svg?url'
   import { feedback } from '../sfx'
   import { CHEST_GLOW, chestLayers } from './pixel'
+  import { skinIcon } from '../skins/store'
 
-  let { look, ouvrir, onopened }: { look: ChestLook; ouvrir: () => Promise<ChestContent | undefined>; onopened: (c: ChestContent | undefined) => void } = $props()
+  let { look, ouvrir, onopened, sobre = false }: { look: ChestLook; ouvrir: () => Promise<ChestContent | undefined>; onopened: (c: ChestContent | undefined) => void; sobre?: boolean } = $props()
   let phase = $state<'ferme' | 'secoue' | 'ouvert'>('ferme')
   let content = $state<ChestContent | undefined>()
   let root = $state<HTMLElement>()
   const layers = $derived(chestLayers(look))
   const halo = $derived(CHEST_GLOW[look])
-  const lootIcons = $derived(content ? [content.objet, ...(content.extra ? [content.extra] : []), ...(content.lei ? ['leu'] : [])] : [])
+  // Coffre de fête (v0.37) : les 3 skins jaillissent ; sinon les objets, puis les lei.
+  const lootIcons = $derived<string[]>(content ? (content.skins?.length ? content.skins.map(skinIcon) : [...[content.objet, ...(content.extra ? [content.extra] : [])].map(objetIcon), ...(content.lei ? [leuUrl] : [])]) : [])
 
   // Scintillement sonore tant que le coffre est fermé.
   let loop: ReturnType<typeof setInterval> | undefined
@@ -41,7 +43,7 @@
       content = await got
       phase = 'ouvert'
       void feedback(look === 'boss' ? 'dragon' : 'coffre')
-      confetti(originOf(root), look === 'boss' ? 120 : 80)
+      if (!sobre) confetti(originOf(root), look === 'boss' ? 120 : 80)
       if (look !== 'boss') later(1100, () => void feedback('butin'))
       later(look === 'boss' ? 1700 : 1500, () => onopened(content))
     })
@@ -61,7 +63,7 @@
     {/each}
   {/if}
   {#each lootIcons as icon, i}
-    <img class="loot px" class:on={phase === 'ouvert'} src={icon === 'leu' ? leuUrl : objetIcon(icon)} alt="" style:--lx="{(i - (lootIcons.length - 1) / 2) * 76}px" style:--d="{i * 0.12}s" />
+    <img class="loot px" class:on={phase === 'ouvert'} src={icon} alt="" style:--lx="{(i - (lootIcons.length - 1) / 2) * 76}px" style:--d="{i * 0.12}s" />
   {/each}
 </div>
 

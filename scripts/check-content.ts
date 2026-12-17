@@ -65,6 +65,18 @@ if (calErrs.length) {
 }
 console.log(`✓ calendrier des fêtes valide : ${calendrier.fetes.length} fête(s).`)
 
+// Skins de fête des objets (v0.37) : 3 par fête, objets connus et distincts, une icône chacun.
+import { validateSkins, type SkinDef } from '../src/engine/skins.ts'
+import { OBJET_IDS } from '../src/engine/objets.ts'
+const skinDefs: SkinDef[] = JSON.parse(readFileSync(join(FETES, 'skins.json'), 'utf8')).skins
+const skinErrs = validateSkins(skinDefs, calendrier.fetes.map((f) => f.id), OBJET_IDS)
+for (const d of skinDefs) if (!existsSync(`src/assets/skins/${d.fete}--${d.objet}.svg`)) skinErrs.push(`icône manquante : ${d.id}`)
+if (skinErrs.length) {
+  for (const e of skinErrs) console.error(`✗ [skins] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ skins de fête valides : ${skinDefs.length} skin(s).`)
+
 // Glossaire (v0.13) : chaque [[terme]] d'une leçon ou d'une fiche de temps existe.
 import { checkGlossary, GLOSSARY } from '../src/engine/glossary.ts'
 const fiches = JSON.parse(readFileSync('content/conjugaisons/fiches-temps.json', 'utf8'))

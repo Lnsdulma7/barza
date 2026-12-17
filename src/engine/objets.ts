@@ -12,6 +12,7 @@
 // cœur, ni effet sur la note ; partout sauf en boss), sablier et objets piment (voir engine/piment.ts).
 import type { Rng } from './quiz'
 import type { Grade } from './lei'
+import { FETE_CHEST_PREFIX, useSkin, type SkinsState } from './skins'
 
 export type ObjetId = 'potion' | 'plume' | 'bouclier' | 'lanterne' | 'fer'
   | 'potion-verte' | 'epee' | 'sablier' | 'ardei' | 'clochette' | 'aiguille' | 'miroir'
@@ -80,6 +81,8 @@ export interface ChestContent {
   gel?: boolean
   /** Coffre de boss : un 2e objet en plus du rare garanti. */
   extra?: ObjetId
+  /** Coffre de fête (v0.37) : les 3 skins gagnés (ids « fête:objet »). */
+  skins?: string[]
 }
 
 /**
@@ -144,6 +147,8 @@ export interface Inventory {
   coffres: ChestRef[]
   /** Dernier jour où un boss déjà vaincu a lâché un objet, par boss. */
   loot?: Record<string, string>
+  /** Skins de fête (v0.37) : portés, en attente, album. */
+  skins?: SkinsState
 }
 
 export const EMPTY_INVENTORY: Inventory = { stock: {}, coffres: [] }
@@ -156,8 +161,11 @@ export function addObjet(inv: Inventory, k: ObjetId, n = 1): Inventory {
   return { ...inv, stock: { ...inv.stock, [k]: Math.max(0, count(inv, k) + n) } }
 }
 
-export function takeObjet(inv: Inventory, k: ObjetId): Inventory | undefined {
-  return count(inv, k) > 0 ? addObjet(inv, k, -1) : undefined
+/** Retire un objet utilisé ; s'il porte un skin de fête, le skin perd une utilisation (v0.37). */
+export function takeObjet(inv: Inventory, k: ObjetId, now = Date.now()): Inventory | undefined {
+  if (count(inv, k) <= 0) return undefined
+  const next = addObjet(inv, k, -1)
+  return inv.skins?.worn?.[k] ? { ...next, skins: useSkin(inv.skins, k, now) } : next
 }
 
 // ————— Objets pendant un exercice —————
@@ -214,10 +222,10 @@ export function chestKeySerie(day: string): string { return `serie:${day}` }
 export const JOUR_PREFIX = 'jour:'
 export function chestKeyJour(day: string): string { return `${JOUR_PREFIX}${day}` }
 
-/** Aspect d'un coffre d'après sa clé : « fer du Zmeu » pour les boss, bois pour le reste. */
-export type ChestLook = 'boss' | 'jour' | 'serie' | 'etape'
+/** Aspect d'un coffre d'après sa clé : « fer du Zmeu » pour les boss, brodé pour les fêtes (v0.37), bois pour le reste. */
+export type ChestLook = 'boss' | 'jour' | 'serie' | 'etape' | 'fete'
 export function chestLook(key: string): ChestLook {
-  return key.startsWith('boss:') ? 'boss' : key.startsWith(JOUR_PREFIX) ? 'jour' : key.startsWith('serie:') ? 'serie' : 'etape'
+  return key.startsWith('boss:') ? 'boss' : key.startsWith(FETE_CHEST_PREFIX) ? 'fete' : key.startsWith(JOUR_PREFIX) ? 'jour' : key.startsWith('serie:') ? 'serie' : 'etape'
 }
 
 // ————— Coffre du jour (pages de célébration, VALIDÉ par Léo le 2026-12-16) —————

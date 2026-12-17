@@ -16,7 +16,7 @@
   import { absorb } from '../objets/absorb'
   import { count, PLUME_GAIN } from '../../engine/objets'
   import { inventoryLive } from '../objets/session.svelte'
-  import { objetIcon } from './store'
+  import { look } from '../skins/store'
 
   let { question, nom = 'quiz', keep = true, onresume, onquit }: {
     /** Numéro de la question où l'on s'est arrêté. */
@@ -47,10 +47,11 @@
     if (busy) return
     busy = true
     const from = e?.currentTarget as Element | undefined
+    const src = $look('plume')
     const n = await drink('plume')
     busy = false
     if (n !== undefined) {
-      void absorb('plume', from, '.ligne')
+      void absorb('plume', from, '.ligne', src)
       feedback('fin')
       onresume()
     }
@@ -133,7 +134,7 @@
         <span class="muted s13">{RECOVERY_QUESTIONS} questions tirées de tes erreurs fréquentes, {RECOVERY_FAULTS} faute permise. Réussi : +{RECOVERY_GAIN} cœurs.</span>
         <span class="ocre s12">Essai {essai} sur {RECOVERY_TRIES} aujourd’hui</span>
       </div>
-{#if plumes > 0}<button class="btn block big plume" disabled={busy} onclick={plume}><img src={objetIcon('plume')} alt="" width="26" height="26" />Utiliser une plume · +{PLUME_GAIN}</button>{/if}
+{#if plumes > 0}<button class="btn block big plume" disabled={busy} onclick={plume}><img src={$look('plume')} alt="" width="26" height="26" />Utiliser une plume · +{PLUME_GAIN}</button>{/if}
       <button class="btn block big" class:secondary={plumes > 0} disabled={busy} onclick={start}>Lancer la récupération</button>
       {#if plumes > 0}<span class="muted s12 center-t">Tu as {plumes} plume{plumes > 1 ? 's' : ''} de résurrection. Elle remplace le quiz de récupération.</span>{/if}
       <button class="later" onclick={() => onquit(keep)}>{keep ? 'Quitter et garder ma place' : 'Quitter'}</button>
@@ -192,7 +193,7 @@
       <h1 id="gate-title">Pas cette fois</h1>
       <span class="muted s14 txt">Deux fautes : la récupération n’est pas validée. Il te reste un essai aujourd’hui, avec d’autres questions.</span>
       <div class="grow"></div>
-{#if plumes > 0}<button class="btn block big plume" disabled={busy} onclick={plume}><img src={objetIcon('plume')} alt="" width="26" height="26" />Utiliser une plume · +{PLUME_GAIN}</button>{/if}
+{#if plumes > 0}<button class="btn block big plume" disabled={busy} onclick={plume}><img src={$look('plume')} alt="" width="26" height="26" />Utiliser une plume · +{PLUME_GAIN}</button>{/if}
       <button class="btn block big" class:secondary={plumes > 0} disabled={busy} onclick={start}>Réessayer · essai {RECOVERY_TRIES} sur {RECOVERY_TRIES}</button>
       <button class="later" onclick={() => onquit(keep)}>{keep ? 'Quitter et garder ma place' : 'Quitter'}</button>
     </section>
@@ -206,7 +207,7 @@
       <span class="muted s14 txt">Les {RECOVERY_TRIES} essais de récupération sont utilisés pour aujourd’hui.{keep ? ` ${gardé}` : ''} Tes révisions « À revoir », la lecture des leçons et Mes cartes restent ouvertes.</span>
       <CoeursLigne count={0} size={18} />
       <div class="grow"></div>
-      {#if plumes > 0}<button class="btn block big plume" disabled={busy} onclick={plume}><img src={objetIcon('plume')} alt="" width="26" height="26" />Utiliser une plume · +{PLUME_GAIN}</button>{/if}
+      {#if plumes > 0}<button class="btn block big plume" disabled={busy} onclick={plume}><img src={$look('plume')} alt="" width="26" height="26" />Utiliser une plume · +{PLUME_GAIN}</button>{/if}
       <button class="btn block big" class:secondary={plumes > 0} onclick={() => onquit(keep)}>{keep ? 'Quitter et garder ma place' : 'Quitter'}</button>
     </section>
   {/if}
