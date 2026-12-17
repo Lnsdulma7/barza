@@ -8,6 +8,7 @@
     advanceSession, currentCardId, newStartedToday, startSession, todayQueue, type SessionState,
   } from '../../engine/queue'
   import { formatInterval, isNew, makeScheduler, previewDue, type Grade, type StoredCard } from '../../engine/srs'
+  import { cartesFaciles } from '../../engine/arrivee'
   import { loadReviewContext } from '../../db/review-data'
   import { recordReview } from '../../db/reviews'
   import Cigogne from '../Cigogne.svelte'
@@ -20,7 +21,7 @@
 
   // Session du jour : cartes retournées sur des cartes données (v0.26 : après les exercices), une seule reprise par carte ratée,
   // pas d'écran de fin (la session du jour enchaîne sur la scène).
-  let { jour }: { jour?: { ids: string[]; onend: (r: { failed: string[]; total: number; firstTry: number }) => void; onquit: () => void } } = $props()
+  let { jour, douce = false }: { jour?: { ids: string[]; onend: (r: { failed: string[]; total: number; firstTry: number }) => void; onquit: () => void }; douce?: boolean } = $props()
 
   let loading = $state(true)
   let cards = $state<Record<string, StoredCard>>({})
@@ -41,6 +42,9 @@
     if (jour) {
       const byId = new Map(ctx.cards.map((c) => [c.id, c]))
       list = jour.ids.map((id) => byId.get(id)).filter((c): c is StoredCard => !!c)
+    } else if (douce) {
+      // Retour doux (v0.40) : les 5 cartes les mieux connues parmi celles à revoir.
+      list = cartesFaciles(ctx.cards, now, ctx.liveItems)
     } else {
       const { due, fresh } = todayQueue(ctx.cards, now, {
         newPerDay: ctx.settings.newPerDay,

@@ -15,4 +15,14 @@ export const holdFete = () => { held = true }
 /** Page de fête fermée (ou rien à montrer). */
 export const finPageFete = () => feteDone()
 
-export const ouvertureFinie = () => fin.then(() => fete)
+/** Écran d'ouverture et page de fête terminés (les pages d'arrivée démarrent ici). */
+export const fetesFinies = () => fin.then(() => fete)
+
+// v0.40 : les pages d'arrivée passent après la fête. Libérées par finArrivee() ; au plus 10 s après la fête si rien ne les annonce.
+let arrDone!: () => void
+const arr = new Promise<void>((r) => { arrDone = r })
+void fetesFinies().then(() => setTimeout(arrDone, 10_000))
+/** Pages d'arrivée terminées (ou rien à montrer). */
+export const finArrivee = () => arrDone()
+
+export const ouvertureFinie = () => fetesFinies().then(() => arr)

@@ -303,6 +303,8 @@ export interface StreakState {
   lostStreak: number
   /** Gels achetés en boutique (v0.12.7) pas encore utilisés. */
   boughtLeft: number
+  /** Premier jour validé de la série en cours (v0.40, pages d'arrivée : un palier se reconnaît par ce jour). */
+  runStart?: string
 }
 
 function addDays(d: Date, n: number): Date {
@@ -333,6 +335,7 @@ export function computeStreak(dayXp: Map<string, number>, now: Date, minXp = STR
     const k = dayKey(cur)
     while (nextBuy < buys.length && buys[nextBuy] < k) { spare++; nextBuy++ }
     if (ok.has(k)) {
+      if (st.streak === 0) st.runStart = k
       st.streak++
       if (st.streak % FREEZE_EVERY === 0 && st.freezes < FREEZE_MAX) st.freezes++
       st.record = Math.max(st.record, st.streak)
@@ -348,6 +351,7 @@ export function computeStreak(dayXp: Map<string, number>, now: Date, minXp = STR
     } else {
       if (k === yesterdayKey && st.streak > 0) { st.yesterday = 'perdue'; st.lostStreak = st.streak }
       st.streak = 0
+      st.runStart = undefined
     }
   }
   st.boughtLeft = spare + (buys.length - nextBuy)

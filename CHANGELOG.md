@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.40.0 — 2026-12-17
+
+Pages d'arrivée plein écran à l'ouverture (demande de Léo, pages R1, S1, C1 et V2 choisies sur la planche).
+
+- **Retour** (« L'aube au nid ») : dès 5 jours sans activité, trois tons (5-13 j, 14-29 j, 30 j et plus), plus un ton « reprise après un gel ». Jamais le nombre de jours manqués. Le bouton lance une reprise douce : les 5 cartes les mieux connues.
+- **Série** (« La flamme vive ») : paliers 7, 14, 30, 60 et 100 jours, avec la semaine « x sur 7 » et le total de jours actifs. Pas le jour où la série est validée (La flamme s'en charge).
+- **Cap** (« L'altitude ») : mots appris (réussis au moins 2 fois), caps 25, 50, 100, 250, 500, 1000, et variante « thème maîtrisé ». Un cap n'est jamais repris.
+- **Revanche** (« Le duel du soir ») : un verbe raté 3 fois ou plus en 30 jours, puis réussi 2 fois sur 2 jours. Une par jour au plus.
+- **Enchaînement** : fête, Retour, Cap, Revanche, Série ; 3 pages au plus par ouverture, « Tout passer » dès la 2e. Pas de bandeau sur l'accueil.
+- Animations réduites : pages fixes ; sons et vibrations suivent les réglages. Retour Android = « Tout passer ». Pages vues dans la sauvegarde (`arrivee:…`).
+
 ## 0.39.0 — 2026-12-17
 
 Invitation à jouer quand les cœurs sont bas (demande de Léo, piste A « Clin d'œil de Vulpița » choisie sur la planche).
