@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { lookOf } from '../skins/store'
   // A0 · Accueil (maquettes validées A0-xp, A0-atteint, A0-gel du lot 8) : objectif du jour en XP,
   // série et gels (bleu givre), cigogne, « Session du jour ». v0.12 : étape du voyage (A0-voyage, lot 9).
   // v0.15.1 : accueil repensé, plus aéré (lot 17, proposition A « Le fil du jour » VALIDÉE) : Barza dans l'anneau,
@@ -123,7 +124,8 @@
   onMount(() => { void syncChests().then(() => syncSucces()) })
   async function plume(e?: Event) {
     const from = e?.currentTarget as Element | undefined
-    if ((await drink('plume')) !== undefined) { void absorb('plume', from, '.pills a[href="#/profil/coeurs"]'); feedback('objectif') }
+    const src = lookOf(inv, 'plume')
+    if ((await drink('plume')) !== undefined) { void absorb('plume', from, '.pills a[href="#/profil/coeurs"]', src); feedback('objectif') }
   }
 
   // Bandeau « gel utilisé » / « nouvelle série » : une fois par jour, refermable.
@@ -263,7 +265,7 @@
       </div>
       <span class="muted s14">Les 2 essais de récupération sont utilisés pour aujourd’hui.{paused ? ` ${pausedFem ? 'Ta' : 'Ton'} ${paused.label} reste ${pausedFem ? 'gardée' : 'gardé'} à la question ${paused.question}.` : ''}</span>
       <CoeursLigne count={0} size={16} />
-      {#if plumes > 0}<button class="btn block plume" onclick={plume}><img src={objetIcon('plume')} alt="" width="22" height="22" />Utiliser une plume · +{PLUME_GAIN} cœurs</button>{/if}
+      {#if plumes > 0}<button class="btn block plume" onclick={plume}><img src={lookOf(inv, 'plume')} alt="" width="22" height="22" />Utiliser une plume · +{PLUME_GAIN} cœurs</button>{/if}
     </div>
     <div class="card open">
       <span class="label">Toujours ouvert</span>

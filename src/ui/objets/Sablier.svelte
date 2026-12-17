@@ -3,7 +3,7 @@
   // à zéro, appelle `onexpire` une seule fois par question.
   import { onDestroy } from 'svelte'
   import { chrono } from '../../engine/chrono'
-  import { objetIcon } from '../coeurs/store'
+  import { look } from '../skins/store'
 
   let { limitMs, qKey, running, onexpire }: {
     limitMs: number
@@ -35,7 +35,7 @@
 </script>
 
 <div class="sab" class:low>
-  <img src={objetIcon('sablier')} alt="" width="22" height="22" />
+  <img src={$look('sablier')} alt="" width="22" height="22" />
   <div class="track" role="timer" aria-label="{secs} secondes restantes"><div class="fill" style:width="{pct}%"></div></div>
   <b>{secs} s</b>
 </div>

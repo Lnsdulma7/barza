@@ -7,6 +7,8 @@
   import ChestStage from '../celebration/ChestStage.svelte'
   import LootList from '../celebration/LootList.svelte'
   import Trail from '../celebration/Trail.svelte'
+  import SkinsLoot from '../skins/SkinsLoot.svelte'
+  import { parseFeteChest } from '../../engine/skins'
   import { go } from '../router.svelte'
   import { inventoryLive } from './session.svelte'
 
@@ -19,6 +21,8 @@
   let started = $state(false)
   let label = $state('Coffre')
   const look = $derived(chestLook(chestKey))
+  // Jours de mémoire : coffre sans confettis (v0.37).
+  const sobre = $derived(['ziua-victoriei', 'blajini'].includes(parseFeteChest(chestKey)?.fete ?? ''))
   const pos = $derived(look === 'jour' ? (ref?.daily ?? 1) + 1 : look === 'serie' ? 7 : 0)
 
   function ouvrir() {
@@ -35,12 +39,15 @@
     {/if}
     <div class="head">
       <span class="kicker">{ref?.label ?? label}</span>
-      <h1>{done ? 'Dans le coffre' : look === 'boss' ? 'Le coffre du dragon' : 'Un coffre pour toi'}</h1>
+      <h1>{done ? 'Dans le coffre' : look === 'boss' ? 'Le coffre du dragon' : look === 'fete' ? 'Le coffre de fête' : 'Un coffre pour toi'}</h1>
       <span class="muted s14">{ref?.origin ?? ''}</span>
     </div>
-    <ChestStage {look} {ouvrir} onopened={() => (done = true)} />
+    <ChestStage {look} {ouvrir} {sobre} onopened={() => (done = true)} />
     {#if !done}
-      <p class="muted s13 center">{look === 'boss' ? 'Dedans : un objet rare garanti, un 2e objet, parfois des lei, un accessoire ou un gel.' : look === 'jour' ? 'Dedans : 1 objet bonus et quelques lei.' : 'Dedans : 1 objet bonus, parfois des lei, un accessoire ou un gel.'}</p>
+      <p class="muted s13 center">{look === 'fete' ? 'Dedans : 3 skins de fête pour tes objets, et 1 objet habillé pour les essayer.' : look === 'boss' ? 'Dedans : un objet rare garanti, un 2e objet, parfois des lei, un accessoire ou un gel.' : look === 'jour' ? 'Dedans : 1 objet bonus et quelques lei.' : 'Dedans : 1 objet bonus, parfois des lei, un accessoire ou un gel.'}</p>
+    {:else if content?.skins?.length}
+      <SkinsLoot ids={content.skins} />
+      <LootList {content} />
     {:else if content}
       <LootList {content} />
       {#if pos >= 2}<Trail {pos} ouvert />{/if}

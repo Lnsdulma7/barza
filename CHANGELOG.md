@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.37.0 — 2026-12-17
+
+Skins de fête pour les objets (demande de Léo, choix validés sur la planche jouable).
+
+- **Coffre de fête** : une fête réussie (au moins 70 % de bonnes réponses du premier coup) donne un coffre de fête, une seule fois par fête et par an. Sinon, la fête est quand même faite et un bouton « Retenter » reste jusqu'à la fête suivante. Le coffre est le coffre brodé (crème, point de croix rouge et noir, fermoir doré), sans médaillon. Pas de confettis à l'ouverture pour Ziua Victoriei et Paștele Blajinilor.
+- **Dedans** : les 3 skins de la fête et 1 objet habillé, pour essayer tout de suite. 45 skins en pixel art pour les 15 fêtes (bouteille de vin, globuleț, fer porte-bonheur, gâteau d'anniversaire…), au moins un pour chacun des 12 objets.
+- **Appliquer tout de suite ou plus tard** : les 3 skins sont appliqués d'office ; un toucher sur « Plus tard » les garde dans le sac, rangée « Skins de fête », sans limite de temps. Un skin habille toutes les potions d'un même type ; un seul skin porté par objet (en appliquer un autre remet le premier en attente avec ses points).
+- **5 utilisations** : 5 points sous l'objet habillé dans le sac. Chaque vraie utilisation en retire un. Après la 5e, le skin rejoint l'**Album des fêtes** (Profil et sac), un petit bandeau l'annonce, et l'objet reprend son allure. L'année suivante, la même fête redonne les mêmes skins, rechargés à 5.
+- Le skin ne change que l'apparence : même nom, même effet, ni XP ni lei. Il apparaît dans le sac, la barre d'objets des exercices, la feuille « Pimenter », le sablier, la plume de l'accueil et l'animation « Absorption ».
+
 ## 0.36.0 — 2026-12-17
 
 Jour de fête, menu de fête et saisons du feu (demande de Léo, choix validés sur la planche jouable, revue du designer senior).

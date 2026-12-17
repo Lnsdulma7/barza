@@ -2,6 +2,7 @@
   // N2 · Pimenter l'exercice (v0.16.3) : sablier et objets piment, à choisir avant la 1re réponse.
   // Chaque objet allumé est retiré du sac ; les bonus s'additionnent (plafond +100 %).
   import { objetIcon } from '../coeurs/store'
+  import { look } from '../skins/store'
   import { count, OBJETS } from '../../engine/objets'
   import { boostPct, clashes, PIMENT_IDS, PIMENT_PCT, PIMENT_PLACES, type PimentId, type PimentPlace } from '../../engine/piment'
   import { canSpeak } from '../speech'
@@ -36,7 +37,7 @@
   {#each list as p (p)}
     {@const n = count(inv, p)}
     <div class="row" class:off={n === 0}>
-      <span class="ico"><img src={objetIcon(p)} alt="" width="28" height="28" /></span>
+      <span class="ico"><img src={$look(p)} alt="" width="28" height="28" /></span>
       <span class="txt"><b>{OBJETS[p].nom} <span class="ocre">×{n}</span> <span class="pct">+{PIMENT_PCT[p]} %</span></b><span class="muted s13">{OBJETS[p].effet.replace(/ \+\d+ % d’XP\.$/, '')}</span></span>
       {#if n > 0}
         <button class="sw" class:on={on.includes(p)} role="switch" aria-checked={on.includes(p)} aria-label={OBJETS[p].nom} onclick={() => toggle(p)}><span></span></button>

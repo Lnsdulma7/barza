@@ -60,6 +60,8 @@
   import FeteGram from './ui/fetes/FeteGram.svelte'
   import SuperBossIntro from './ui/boss/SuperBossIntro.svelte'
   import Calendrier from './ui/fetes/Calendrier.svelte'
+  import Album from './ui/skins/Album.svelte'
+  import SkinFini from './ui/skins/SkinFini.svelte'
   import Serie from './ui/calendrier/Serie.svelte'
   import './db/startup'
   import { startLook } from './ui/look'
@@ -136,6 +138,7 @@
 </script>
 
 <Ouverture />
+<SkinFini />
 {#if !onboarding.open}<FeteJour />{/if}
 
 {#if onboarding.open}
@@ -244,6 +247,8 @@
     {#key route.sub}<Coffre chestKey={decodeURIComponent(route.sub.slice(7))} />{/key}
   {:else if route.sub === 'fetes'}
     <Calendrier />
+  {:else if route.sub === 'album'}
+    <Album />
   {:else if route.sub.startsWith('fete/')}
     {#key route.sub}<Fete occKey={decodeURIComponent(route.sub.slice(5))} from="calendrier" />{/key}
   {:else if route.sub === 'carnet'}

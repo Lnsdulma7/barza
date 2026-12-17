@@ -126,6 +126,18 @@ export function latestFeteDay(fetes: Fete[], today: Date, since: Date, birthday?
   return past.filter((o) => o.date.getTime() === lastDay)
 }
 
+/**
+ * Coffre de fête encore gagnable pour l'occurrence `occ` (v0.37, VALIDÉ : on peut retenter jusqu'à la fête suivante) :
+ * la fête est passée ou du jour, et aucune autre fête n'a eu lieu depuis.
+ */
+export function feteChestOpen(fetes: Fete[], occ: Pick<Occurrence, 'date'>, today: Date, birthday?: string): boolean {
+  const day = dayStart(occ.date)
+  const t = dayStart(today).getTime()
+  if (day.getTime() > t) return false
+  const after = new Date(day.getFullYear(), day.getMonth(), day.getDate() + 1)
+  return after.getTime() > t || occurrencesBetween(fetes, after, today, birthday).length === 0
+}
+
 /** Clé de l'achievement « fête faite ». */
 export function feteAchievement(o: Pick<Occurrence, 'key'>): string {
   return `fete:${o.key}`

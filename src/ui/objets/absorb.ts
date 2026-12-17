@@ -25,9 +25,9 @@ async function gulp() {
 
 /**
  * Joue l'absorption de l'objet `k`, de l'élément `from` (son bouton) vers la cible `to` (élément ou sélecteur CSS ;
- * absente ou introuvable = retour au bouton). Ne lève jamais d'erreur : l'effet de l'objet ne dépend pas de l'animation.
+ * absente ou introuvable = retour au bouton). `src` : icône à faire voler (skin de fête porté, v0.37). Ne lève jamais d'erreur : l'effet de l'objet ne dépend pas de l'animation.
  */
-export async function absorb(k: ObjetId, from: Element | null | undefined, to?: Element | string | null): Promise<void> {
+export async function absorb(k: ObjetId, from: Element | null | undefined, to?: Element | string | null, src?: string): Promise<void> {
   try {
     void gulp()
     if (still() || !from) return
@@ -42,7 +42,7 @@ export async function absorb(k: ObjetId, from: Element | null | undefined, to?: 
     const halo = document.createElement('div')
     halo.style.cssText = `position:absolute;left:${cx - 80}px;top:${cy - 80}px;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle,rgba(255,226,150,.55),rgba(233,184,114,.15) 55%,transparent 70%)`
     const ic = document.createElement('img')
-    ic.src = objetIcon(k)
+    ic.src = src ?? objetIcon(k)
     ic.style.cssText = `position:absolute;left:${fr.left + fr.width / 2 - S / 2}px;top:${fr.top + fr.height / 2 - S / 2}px;width:${S}px;height:${S}px;image-rendering:pixelated`
     ov.append(halo, ic)
     const dx = cx - (fr.left + fr.width / 2), dy = cy - (fr.top + fr.height / 2)

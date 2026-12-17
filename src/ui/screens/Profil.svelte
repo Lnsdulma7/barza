@@ -9,6 +9,7 @@
   import { ALLIES } from '../../db/journey-data'
   import { journeyLive } from '../voyage/store'
   import { heartsLive, hhmm, objetIcon } from '../coeurs/store'
+  import { skinIcon } from '../skins/store'
   import Icone from '../boutique/Icone.svelte'
   import PixIco from '../progress/PixIco.svelte'
   import { lookLive as look } from '../look'
@@ -99,6 +100,7 @@
     <a href="#/profil/records"><span class="gi"><PixIco name="rec" size={24} /></span><span class="grow"><b>Mes records</b><span>Ton fantôme, par exercice</span></span>{@render chevron()}</a>
     <a href="#/profil/carnet"><span class="gi"><img class="px" src={allySprite('bunica')} alt="" width="24" height="26" /></span><span class="grow"><b>Carnet de famille</b><span>{$journey ? `${$journey.met.length} allié${s($journey.met.length)} sur ${ALLIES.size}` : 'Les gens rencontrés en route'}</span></span>{@render chevron()}</a>
     <a href="#/profil/fetes"><span class="gi"><Icone objet={{ icone: 'martisor' }} size={24} /></span><span class="grow"><b>Fêtes</b><span>Calendrier et souvenirs</span></span>{@render chevron()}</a>
+    <a href="#/profil/album"><span class="gi"><img class="px" src={skinIcon('craciun:potion')} alt="" width="24" height="24" /></span><span class="grow"><b>Album des fêtes</b><span>Skins de fête portés et à gagner</span></span>{@render chevron()}</a>
     <a href="#/profil/coeurs"><span class="gi"><img class="px" src={objetIcon('coeur')} alt="" width="22" height="22" /></span><span class="grow"><b>Cœurs et objets</b><span>{$heartsLive ? `${$heartsLive.count} cœur${s($heartsLive.count)} sur 5${$heartsLive.nextAt ? ` · +1 à ${hhmm($heartsLive.nextAt)}` : ''}` : 'Ton sac'}</span></span>{@render chevron()}</a>
     <button onclick={() => (leiOpen = true)} aria-haspopup="dialog"><span class="gi"><Leu size={22} /></span><span class="grow"><b>Mes lei</b><span>{($lei ?? 0).toLocaleString('fr-FR')} lei · comment en gagner</span></span>{@render chevron()}</button>
   </nav>
