@@ -196,7 +196,7 @@
     </button>
   </div>
   <div class="ctx">
-    <span>Session du jour · {isConj ? 'conjugaison' : 'grammaire'} · {m?.title}</span>
+    <span>Session du jour · {isConj ? 'conjugaison' : 'grammaire'}{m?.level ? ` · ${m.level}` : ''} · {m?.title}</span>
     {#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}
   </div>
 {/snippet}
