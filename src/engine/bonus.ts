@@ -6,6 +6,7 @@ import type { AllyId } from './journey'
 import type { CardItem } from './packs'
 import { dayIndex } from './minijeu'
 import { shuffle, type Rng } from './quiz'
+import type { Palier } from './palier'
 
 
 export type BonusGame = 'drum' | 'placinte' | 'cosuri' | 'hora'
@@ -99,7 +100,7 @@ export function walk(start: [number, number], legs: Leg[]): [number, number] | u
 
 /** Tire un itinéraire de 1 à 3 tronçons qui reste dans la grille (jamais de demi-tour). */
 export function buildRoute(rng: Rng, legsCount: number): Route {
-  for (let tries = 0; tries < 500; tries++) {
+  for (let tries = 0; tries < 800; tries++) {
     const start: [number, number] = [0, GRID - 1]
     const legs: Leg[] = []
     let facing: Dir = 'N'
@@ -114,12 +115,15 @@ export function buildRoute(rng: Rng, legsCount: number): Route {
     const place = PLACES[Math.floor(rng() * PLACES.length)]
     return { start, legs, end, place: place[0], ...routeText(legs, place) }
   }
+  if (legsCount > 1) return buildRoute(rng, legsCount - 1)
   throw new Error('itinéraire introuvable')
 }
 
-/** 5 itinéraires de plus en plus longs : 1, 1, 2, 2, 3 tronçons. */
-export function buildDrum(rng: Rng): Route[] {
-  return [1, 1, 2, 2, 3].map((n) => buildRoute(rng, n))
+/** Tronçons par itinéraire selon le palier (2 = barème d'origine). */
+export const DRUM_LEGS: Record<Palier, number[]> = { 1: [1, 1, 1, 2, 2], 2: [1, 1, 2, 2, 3], 3: [2, 2, 3, 3, 4], 4: [3, 3, 4, 4, 4] }
+/** 5 itinéraires de plus en plus longs, selon le palier. */
+export function buildDrum(rng: Rng, palier: Palier = 2): Route[] {
+  return DRUM_LEGS[palier].map((n) => buildRoute(rng, n))
 }
 export const drumWon = (right: number) => right >= DRUM_GOAL
 
@@ -157,10 +161,11 @@ export const INGREDIENTS_FR: Record<string, [string, string]> = {
 export interface Recette { wants: { ing: Ingredient; n: number }[]; ro: string; fr: string }
 
 /** Recette du tour : 1 ingrédient au début, 2 ensuite ; quantités de 1 à 5. */
-export function buildRecette(rng: Rng, round: number): Recette {
-  const count = round < 2 ? 1 : 2
+export function buildRecette(rng: Rng, round: number, palier: Palier = 2): Recette {
+  const count = palier === 1 ? 1 : palier === 2 ? (round < 2 ? 1 : 2) : palier === 3 ? (round < 2 ? 2 : 3) : 3
+  const max = palier === 1 ? 3 : 5
   const picks = shuffle(INGREDIENTS, rng).slice(0, count)
-  const wants = picks.map((ing) => ({ ing, n: 1 + Math.floor(rng() * 5) }))
+  const wants = picks.map((ing) => ({ ing, n: 1 + Math.floor(rng() * max) }))
   const verb = round % 2 === 0 ? 'Pune' : 'Adaugă'
   const ro = `${verb} ${wants.map((w) => quantityRo(w.n, w.ing)).join(' și ')}.`
   const fr = `${verb === 'Pune' ? 'Mets' : 'Ajoute'} ${wants.map((w) => quantityFr(w.n, w.ing, INGREDIENTS_FR)).join(' et ')}.`
@@ -196,31 +201,38 @@ export const PLURALS: PluralWord[] = [
 ]
 export const COSURI_CARDS = 10
 export const COSURI_GOAL = 7
-export function buildCosuri(rng: Rng): PluralWord[] {
-  const e = shuffle(PLURALS.filter((p) => p.end === 'e'), rng).slice(0, 5)
-  const u = shuffle(PLURALS.filter((p) => p.end === 'uri'), rng).slice(0, 5)
+/** Nombre de mots à ranger selon le palier. */
+export const COSURI_BY_PALIER = [8, 10, 12, 14]
+export function buildCosuri(rng: Rng, palier: Palier = 2): PluralWord[] {
+  const half = COSURI_BY_PALIER[palier - 1] / 2
+  const e = shuffle(PLURALS.filter((p) => p.end === 'e'), rng).slice(0, half)
+  const u = shuffle(PLURALS.filter((p) => p.end === 'uri'), rng).slice(0, half)
   return shuffle([...e, ...u], rng)
 }
-export const cosuriWon = (right: number) => right >= COSURI_GOAL
+/** Victoire : 70 % de mots bien rangés (7 sur 10 au palier d'origine). */
+export const cosuriWon = (right: number, total = COSURI_CARDS) => right >= Math.ceil(total * 0.7)
 
 // ————— Hora perechilor —————
 
 export const HORA_PAIRS = 6
+/** Paires selon le palier ; essais ratés permis = paires + 4 (palier 4 : paires + 2). */
+export const HORA_PAIRS_BY_PALIER = [4, 6, 8, 10]
+export const horaMaxMisses = (palier: Palier) => HORA_PAIRS_BY_PALIER[palier - 1] + (palier === 4 ? 2 : 4)
 /** Essais ratés autorisés (un essai = deux cartes retournées). */
 export const HORA_MAX_MISSES = 10
 export interface HoraCard { id: number; itemId: string; side: 'ro' | 'fr'; text: string }
 
 /** 6 paires tirées des mots vus (ou, à défaut, du pack), mots courts et sans ambiguïté. */
-export function buildHora(pool: CardItem[], seen: Set<string>, rng: Rng): HoraCard[] {
+export function buildHora(pool: CardItem[], seen: Set<string>, rng: Rng, palier: Palier = 2): HoraCard[] {
   const ok = pool.filter((i): i is Extract<CardItem, { type: 'vocab' }> => i.type === 'vocab' && !i.deprecated && i.ro.length <= 12 && i.fr.length <= 22 && !i.fr.includes('/'))
   const frCount = new Map<string, number>()
   for (const i of ok) frCount.set(i.fr, (frCount.get(i.fr) ?? 0) + 1)
   const unique = ok.filter((i) => frCount.get(i.fr) === 1)
-  const picks = [...shuffle(unique.filter((i) => seen.has(i.id)), rng), ...shuffle(unique.filter((i) => !seen.has(i.id)), rng)].slice(0, HORA_PAIRS)
+  const picks = [...shuffle(unique.filter((i) => seen.has(i.id)), rng), ...shuffle(unique.filter((i) => !seen.has(i.id)), rng)].slice(0, HORA_PAIRS_BY_PALIER[palier - 1])
   const cards = picks.flatMap((i): Omit<HoraCard, 'id'>[] => [
     { itemId: i.id, side: 'ro', text: i.ro },
     { itemId: i.id, side: 'fr', text: i.fr },
   ])
   return shuffle(cards, rng).map((c, id) => ({ ...c, id }))
 }
-export const horaWon = (misses: number) => misses <= HORA_MAX_MISSES
+export const horaWon = (misses: number, max = HORA_MAX_MISSES) => misses <= max

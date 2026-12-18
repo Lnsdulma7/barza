@@ -9,15 +9,19 @@
   import type { Retenir } from '../minijeu/assets'
   import { allySprite } from '../voyage/assets'
   import { LEGUMES } from './legumes'
+  import type { Palier } from '../../engine/palier'
 
-  let { onend, onquit }: { onend: (r: { won: boolean; sub: string; retenir: Retenir[] }) => void; onquit: () => void } = $props()
+  let { palier = 2, onend, onquit }: { palier?: Palier; onend: (r: { won: boolean; sub: string; retenir: Retenir[] }) => void; onquit: () => void } = $props()
   const rng = seededRng(Date.now())
-  const recettes: Recette[] = Array.from({ length: PLACINTE_ROUNDS }, (_, k) => buildRecette(rng, k))
+  const recettes: Recette[] = Array.from({ length: PLACINTE_ROUNDS }, (_, k) => buildRecette(rng, k, palier))
   let i = $state(0)
   let right = $state(0)
   let got = $state<Record<string, number>>({})
   let done = $state<boolean | undefined>(undefined)
   let showFr = $state(false)
+  // Palier 4 : le texte de la recette est masqué (écoute seule), on peut le révéler.
+  let showRo = $state(false)
+  const roHidden = palier >= 4
   let r = $derived(recettes[i])
   const missed: Retenir[] = []
   let combo = 0
@@ -27,7 +31,7 @@
     title = verdictTitle(good ? 'juste' : 'faux', combo)
     feedback(good ? 'juste' : 'faux')
   }
-  $effect(() => { void i; got = {}; done = undefined; showFr = false; setTimeout(() => speakAlly('bunica', recettes[i].ro), 300) })
+  $effect(() => { void i; got = {}; done = undefined; showFr = false; showRo = false; setTimeout(() => speakAlly('bunica', recettes[i].ro), 300) })
 
   const add = (id: string, d: number) => { if (done === undefined) got = { ...got, [id]: Math.max(0, Math.min(9, (got[id] ?? 0) + d)) } }
   function bake() {
@@ -53,8 +57,8 @@
   </div>
   <div class="dit">
     <img class="px bun" src={allySprite('bunica', done === undefined ? 'parle' : done ? 'content' : 'pensif')} alt="Bunica" width="84" height="90" />
-    <div class="bulle" lang="ro"><b>{r.ro}</b>
-      <span class="row"><button class="mini" onclick={() => speakAlly('bunica', r.ro)}><SonIcone size={16} /> Réécouter</button><button class="mini" onclick={() => (showFr = !showFr)}>{showFr ? 'Cacher' : 'Voir'} le français</button></span>
+    <div class="bulle" lang="ro">{#if !roHidden || showRo || done !== undefined}<b>{r.ro}</b>{:else}<b class="muted">Écoute bien…</b>{/if}
+      <span class="row"><button class="mini" onclick={() => speakAlly('bunica', r.ro)}><SonIcone size={16} /> Réécouter</button>{#if roHidden && !showRo && done === undefined}<button class="mini" onclick={() => (showRo = true)}>Voir le texte</button>{/if}<button class="mini" onclick={() => (showFr = !showFr)}>{showFr ? 'Cacher' : 'Voir'} le français</button></span>
       {#if showFr}<span class="muted fr">{r.fr}</span>{/if}
     </div>
   </div>

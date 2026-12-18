@@ -8,6 +8,7 @@
 //   le jeu ne coûte jamais de cœur, ne rapporte ni XP ni lei.
 import type { CardItem } from './packs'
 import type { Rng } from './quiz'
+import type { Palier } from './palier'
 import { shuffle } from './quiz'
 
 export type MiniGame = 'vendange' | 'marche'
@@ -70,15 +71,17 @@ export interface Grape {
 }
 
 /** Intervalle entre deux grappes : 1,8 s au début, 1 s à la fin (« un peu plus vite au fil du jeu »). */
-export function spawnGap(t: number): number {
+/** Facteur de durée selon le palier : 1 = barème d'origine (palier 2) ; plus petit = plus rapide. */
+export const VENDANGE_TEMPO: Record<Palier, number> = { 1: 1.25, 2: 1, 3: 0.85, 4: 0.72 }
+export function spawnGap(t: number, tempo = 1): number {
   const k = Math.min(1, Math.max(0, t / VENDANGE_MS))
-  return Math.round(1800 - 800 * k)
+  return Math.round((1800 - 800 * k) * tempo)
 }
 
 /** Durée de chute : 5,2 s au début, 3,6 s à la fin. */
-export function fallTime(t: number): number {
+export function fallTime(t: number, tempo = 1): number {
   const k = Math.min(1, Math.max(0, t / VENDANGE_MS))
-  return Math.round(5200 - 1600 * k)
+  return Math.round((5200 - 1600 * k) * tempo)
 }
 
 type Noun = CardItem & { ro: string; gender: Gender }
@@ -93,7 +96,8 @@ export function nounsOf(pool: Iterable<CardItem>): Noun[] {
 }
 
 /** Suite des grappes d'une partie (environ 45 % à toucher), du début à la fin des 60 s. */
-export function buildVendange(pool: Iterable<CardItem>, rule: VendangeRule, rng: Rng): Grape[] {
+export function buildVendange(pool: Iterable<CardItem>, rule: VendangeRule, rng: Rng, palier: Palier = 2): Grape[] {
+  const tempo = VENDANGE_TEMPO[palier]
   const nouns = nounsOf(pool)
   const yes = nouns.filter((n) => n.gender === rule.gender)
   const no = nouns.filter((n) => n.gender !== rule.gender)
@@ -109,7 +113,7 @@ export function buildVendange(pool: Iterable<CardItem>, rule: VendangeRule, rng:
     return bagNo.pop()!
   }
   const times: number[] = []
-  for (let t = 400; t < VENDANGE_MS - 1500; t += spawnGap(t)) times.push(t)
+  for (let t = 400; t < VENDANGE_MS - 1500; t += spawnGap(t, tempo)) times.push(t)
   // Proportion fixe (45 %, au moins 16) pour que chaque partie soit gagnable, puis mélangée.
   const nOk = Math.max(16, Math.round(times.length * 0.45))
   const flags = shuffle(times.map((_, i) => i < nOk), rng)
@@ -122,7 +126,7 @@ export function buildVendange(pool: Iterable<CardItem>, rule: VendangeRule, rng:
     let x = rng()
     if (Math.abs(x - lastX) < 0.3) x = (x + 0.5) % 1
     lastX = x
-    out.push({ id, itemId: n.id, word: n.ro, gender: n.gender, ok, at: t, fall: fallTime(t), x: x * 0.8 })
+    out.push({ id, itemId: n.id, word: n.ro, gender: n.gender, ok, at: t, fall: fallTime(t, tempo), x: x * 0.8 })
   })
   return out
 }
@@ -198,17 +202,20 @@ export interface Client {
 const WHO = ['Doamna', 'Domnul', 'Bunica', 'Bunelul', 'Fata', 'Băiatul', 'Vecina', 'Șoferul']
 
 /** Prix et billet tendu : la monnaie va de 1 à 49 lei ; on glisse des prix « pièges » (13/30, 14/40…). */
-export function buildMarche(rng: Rng, count = MARCHE_CLIENTS): Client[] {
+/** `palier` : 1 prix ≤ 30 et peu de pièges, 2 barème d'origine, 3 et 4 plus de pièges (-sprezece / -zeci). */
+export function buildMarche(rng: Rng, count = MARCHE_CLIENTS, palier: Palier = 2): Client[] {
+  const trapRate = [0.2, 0.4, 0.6, 0.8][palier - 1]
   const who = shuffle(WHO, rng)
   const out: Client[] = []
   for (let i = 0; i < count; i++) {
-    const trap = rng() < 0.4
+    const trap = rng() < trapRate
     let price: number
     if (trap) {
       const d = 3 + Math.floor(rng() * 6) // 3..8
       price = rng() < 0.5 ? 10 + d : d * 10 // 13..18 ou 30..80
+      if (palier === 1 && price > 30) price = 10 + d
     } else {
-      price = 3 + Math.floor(rng() * 93) // 3..95
+      price = palier === 1 ? 3 + Math.floor(rng() * 28) : 3 + Math.floor(rng() * 93) // 3..95 (palier 1 : 3..30)
     }
     const paid = NOTES_PAID.find((p) => p > price && p - price < 50) ?? 100
     const w = who[i % who.length]

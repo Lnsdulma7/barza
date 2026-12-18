@@ -8,13 +8,18 @@
   import { verdictTitle, type Title } from '../../engine/praise'
   import Cigogne from '../Cigogne.svelte'
   import type { Retenir } from '../minijeu/assets'
+  import type { Palier } from '../../engine/palier'
 
-  let { onend, onquit }: { onend: (r: { won: boolean; sub: string; retenir: Retenir[] }) => void; onquit: () => void } = $props()
-  const routes: Route[] = buildDrum(seededRng(Date.now()))
+  let { palier = 2, onend, onquit }: { palier?: Palier; onend: (r: { won: boolean; sub: string; retenir: Retenir[] }) => void; onquit: () => void } = $props()
+  const routes: Route[] = buildDrum(seededRng(Date.now()), palier)
   let i = $state(0)
   let right = $state(0)
   let tapped = $state<[number, number] | undefined>(undefined)
   let showFr = $state(false)
+  // Palier 3 : pas de traduction française ; palier 4 : le texte roumain est masqué aussi (écoute seule).
+  let showRo = $state(false)
+  const frOk = palier < 3
+  const roHidden = palier >= 4
   let r = $derived(routes[i])
   const missed: Retenir[] = []
   let combo = 0
@@ -34,7 +39,7 @@
     const libres = lieuxLibres(rt)
     return libres[(x * 3 + y) % libres.length]
   }
-  $effect(() => { void i; showFr = false; tapped = undefined; setTimeout(() => speakAlly('nicu', routes[i].ro), 300) })
+  $effect(() => { void i; showFr = false; showRo = false; tapped = undefined; setTimeout(() => speakAlly('nicu', routes[i].ro), 300) })
   const ok = $derived(!!tapped && tapped[0] === r.end[0] && tapped[1] === r.end[1])
 
   function tap(x: number, y: number) {
@@ -54,8 +59,8 @@
 <section class="g">
   <div class="top"><span class="n">{i + 1}/{DRUM_ROUNDS}</span><button class="x" aria-label="Quitter" onclick={onquit}>✕</button></div>
   <span class="label">Écoute et suis le chemin, puis touche l’arrivée</span>
-  <div class="card say" lang="ro"><b>{r.ro}</b>
-    <span class="row"><button class="mini" onclick={() => speakAlly('nicu', r.ro)}><SonIcone size={16} /> Réécouter</button><button class="mini" onclick={() => (showFr = !showFr)}>{showFr ? 'Cacher' : 'Voir'} le français</button></span>
+  <div class="card say" lang="ro">{#if !roHidden || showRo || tapped}<b>{r.ro}</b>{:else}<b class="muted">Écoute bien…</b>{/if}
+    <span class="row"><button class="mini" onclick={() => speakAlly('nicu', r.ro)}><SonIcone size={16} /> Réécouter</button>{#if roHidden && !showRo}<button class="mini" onclick={() => (showRo = true)}>Voir le texte</button>{/if}{#if frOk || tapped}<button class="mini" onclick={() => (showFr = !showFr)}>{showFr ? 'Cacher' : 'Voir'} le français</button>{/if}</span>
     {#if showFr}<span class="muted fr">{r.fr}</span>{/if}
   </div>
   <div class="grid" style:--n={GRID}>
