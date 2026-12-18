@@ -183,7 +183,7 @@
                     {:else if n.state === 'open' && n.route}
                       <a class="btn braise" href="#/{n.route}" data-fx={n.kind === 'coffre' ? 'recompense' : undefined}>{n.kind === 'coffre' ? 'Ouvrir le coffre' : n.kind === 'super' ? 'Défier' : 'Combattre'}</a>
                     {:else if n.state === 'done' && n.route && n.bossId}
-                      <a class="btn secondary" href="#/{n.route}">Rejouer</a>
+                      <a class="btn secondary" href="#/{n.route}">{n.kind === 'super' ? 'Revanche d’honneur' : 'Rejouer'}</a>
                     {:else if n.state === 'done' && n.kind === 'coffre'}
                       <button class="btn" disabled>Déjà ouvert</button>
                     {:else if n.state === 'soon'}

@@ -4,6 +4,7 @@
   // Rejouable sans limite ; jamais de cœur perdu ; ni XP ni lei.
   import { loadReviewContext } from '../../db/review-data'
   import { winMinigame } from '../../db/hearts-data'
+  import { winTrophee, type TropheeUp } from '../../db/trophees-data'
   import { gameOfDay, MARCHE_CLIENTS, MARCHE_GOAL, ruleOfDay, VENDANGE_GOAL, VENDANGE_MAX_ERRORS, type MiniGame } from '../../engine/minijeu'
   import { dayKey } from '../../engine/xp'
   import type { CardItem } from '../../engine/packs'
@@ -52,11 +53,14 @@
     phase = 'jeu'
   }
 
-  async function end(r: { won: boolean; sub: string; retenir: Retenir[] }) {
+  let ups = $state<TropheeUp[]>([])
+  async function end(r: { won: boolean; parfait?: boolean; sub: string; retenir: Retenir[] }) {
     let gained = false
+    ups = []
     let sub = r.sub
     if (r.won) {
       gained = (await winMinigame()).gained
+      ups = await winTrophee(game, !!r.parfait)
       const p = await winPalier(game)
       if (p.after > p.before) sub += ` · ★ ${palierLabel(p.after)} débloqué !`
     }
@@ -90,7 +94,7 @@
     {/if}
   {/key}
 {:else if phase === 'fin' && result}
-  <Fin won={result.won} gained={result.gained} label={game === 'vendange' ? 'Vendange' : 'Marché'} sub={result.sub} retenir={result.retenir} demain={other} onagain={start} onclose={quit} />
+  <Fin {ups} won={result.won} gained={result.gained} label={game === 'vendange' ? 'Vendange' : 'Marché'} sub={result.sub} retenir={result.retenir} demain={other} onagain={start} onclose={quit} />
 {:else}
   <section class="cons">
     <div class="top-bar">

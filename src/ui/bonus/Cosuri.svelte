@@ -8,7 +8,7 @@
   import type { Retenir } from '../minijeu/assets'
   import type { Palier } from '../../engine/palier'
 
-  let { palier = 2, onend, onquit }: { palier?: Palier; onend: (r: { won: boolean; sub: string; retenir: Retenir[] }) => void; onquit: () => void } = $props()
+  let { palier = 2, onend, onquit }: { palier?: Palier; onend: (r: { won: boolean; parfait?: boolean; sub: string; retenir: Retenir[] }) => void; onquit: () => void } = $props()
   const words = buildCosuri(seededRng(Date.now()), palier)
   const TOTAL = words.length
   let i = $state(0)
@@ -31,7 +31,7 @@
     speakRo(w.pl)
   }
   function next() {
-    if (i + 1 >= TOTAL) onend({ won: cosuriWon(right, TOTAL), sub: `${right} bien rangés sur ${TOTAL}`, retenir: missed.length ? missed : [{ ro: 'scaune · trenuri', note: 'pluriels en -e et en -uri' }] })
+    if (i + 1 >= TOTAL) onend({ won: cosuriWon(right, TOTAL), parfait: right === TOTAL, sub: `${right} bien rangés sur ${TOTAL}`, retenir: missed.length ? missed : [{ ro: 'scaune · trenuri', note: 'pluriels en -e et en -uri' }] })
     else { said = undefined; i++ }
   }
 </script>

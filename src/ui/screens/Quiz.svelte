@@ -346,7 +346,7 @@
 {:else if finished && sb && sbCity}
   <!-- B2 · Super boss vaincu / B3 · super boss raté -->
   <BossFin boss={{ id: sbCity.superBoss.id, name: sbCity.superBoss.name, stageName: STAGES.find((st) => st.id === sbCity.stage)?.name ?? '', win: sbCity.superBoss.lines.vaincu }}
-    won={sbOver === 'gagne'} sub="{hits} coup{hits > 1 ? 's' : ''} sur {BOSS_LIFE} · {errors} erreur{errors > 1 ? 's' : ''}" retenir={sbRetenir}
+    won={sbOver === 'gagne'} sub="{hits} coup{hits > 1 ? 's' : ''} sur {BOSS_LIFE} · {errors} erreur{errors > 1 ? 's' : ''}" retenir={sbRetenir} faults={errors}
     onretry={() => { hits = 0; errors = 0; asked = 0; void setup() }} onlesson={() => go('reviser')} onclose={() => go('accueil', 'voyage')} />
 {:else if finished && practice.current?.fete}
   <!-- E3 · Fête accomplie -->
