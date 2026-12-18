@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.45.0 — 2026-12-18
+
+Marches d'Apprendre plus longues et plus variées (choix de Léo, option A).
+
+- **10 exercices par marche** : les 6 à trou, puis 4 « Autrement » (nouvelle étape « Autrement » dans l'échelle). Grammaire : remettre la phrase en ordre, trouver la phrase fausse (100 exercices écrits, relus). Conjugaison : choisir le temps d'une forme, compléter le tableau (construits depuis les formes du pack ; impératif : tableaux seulement).
+- Marche franchie à 7 réussites du premier coup sur 10 (les deux tiers). Encouragement de Barza aux 3/4 (après la 8e réponse).
+- Titre corrigé : « Le pluriel : -e, -i ou -uri ». Suite prévue : niveaux B1+ / B2 et nouvelles notions.
+
 ## 0.44.1 — 2026-12-18
 
 Corrections de Léo (navigation, jeux bonus, cœurs).

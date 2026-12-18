@@ -122,6 +122,7 @@ describe('marches (grammaire et conjugaison pas à pas)', () => {
     const all = [...file.grammaire.flatMap((m) => gramQuestions(m, rng)), ...file.conjugaison.flatMap((m) => conjQuestions(m, vmap, rng))]
     for (const q of all) {
       const shown = `${q.fr} ${q.label ?? ''}`
+      if (q.phase === 'autre') continue // formats « Autrement » : pas de trou
       if (!q.ro.includes('___')) bad.push(`${q.key} : pas de trou dans « ${q.ro} »`)
       if (q.itemId.startsWith('marche:') && RO_ONLY.test(q.fr)) bad.push(`${q.key} : sens « ${q.fr} » contient du roumain`)
       for (const a of q.accepted) if (a.length >= 4 && reveals(q.itemId.startsWith('marche:') ? shown : q.label ?? '', a)) bad.push(`${q.key} : « ${shown} » révèle « ${a} »`)

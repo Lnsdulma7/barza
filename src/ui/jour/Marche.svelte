@@ -7,7 +7,7 @@
   import { chrono } from '../../engine/chrono'
   import { verdictTitle, type Title } from '../../engine/praise'
   import {
-    answerRun, conjPattern, conjQuestions, fill, gradeMarche, gramQuestions, ladderStep, MARCHE_PASS, startRun,
+    answerRun, conjPattern, conjQuestions, fill, gradeMarche, gramQuestions, ladderStep, passFor, startRun,
     type ConjMarche, type GramMarche, type MarcheQ, type MarcheRun,
   } from '../../engine/marches'
   import { seededRng, type Verdict } from '../../engine/quiz'
@@ -55,12 +55,22 @@
   let ended = $state(false)
   let passed = $state(false)
   let tries = 0
+  // Format « Autrement » : tuiles posées (remets en ordre) et cases du tableau.
+  let placed = $state<number[]>([])
+  let cellTyped = $state<string[]>([])
+  let focusCell = $state(0)
   let shown = $state(0)
 
   let q = $derived<MarcheQ | undefined>(run.queue[0])
-  let ready = $derived(!!q && (q.choices ? picked !== undefined : typed.trim().length > 0))
+  let blanks = $derived((q?.cells ?? []).map((c, i) => ({ c, i })).filter((x) => x.c.blank))
+  let ready = $derived(
+    !!q && (q.kind === 'order' ? placed.length > 0
+      : q.kind === 'table' ? blanks.every((_, k) => (cellTyped[k] ?? '').trim().length > 0)
+      : q.choices ? picked !== undefined : typed.trim().length > 0),
+  )
   let step = $derived(ladderStep(q, intro))
-  const LADDER = ['Regarder', 'Avec aide', 'Tout seul', 'Bravo']
+  const LADDER = ['Regarder', 'Avec aide', 'Tout seul', 'Autrement', 'Bravo']
+  const KIND_LABEL: Record<string, string> = { order: 'Remets en ordre', error: 'Trouve l’erreur', tense: 'Quel temps ?', table: 'Complète le tableau' }
   const flow = inFlow()
   useMiniMusic('hop')
 
@@ -82,6 +92,9 @@
   function reset() {
     picked = undefined
     typed = ''
+    placed = []
+    cellTyped = []
+    focusCell = 0
     verdict = undefined
     title = undefined
     given = ''
@@ -93,7 +106,7 @@
 
   async function validate(giveUp = false) {
     if (!q || verdict || (!ready && !giveUp)) return
-    const answer = giveUp ? '' : q.choices ? picked! : typed
+    const answer = giveUp ? '' : q.kind === 'order' ? placed.map((i) => q!.tiles![i]).join(' ') : q.kind === 'table' ? blanks.map((_, k) => (cellTyped[k] ?? '').trim()).join('|') : q.choices ? picked! : typed
     verdict = giveUp ? 'faux' : gradeMarche(q, answer)
     given = answer
     title = verdictTitle(verdict, verdict === 'juste' ? run.combo + 1 : 0, { gaveUp: giveUp })
@@ -122,14 +135,20 @@
     if (!run.queue.length) {
       ended = true
       feedback('fin')
-      passed = run.firstTry >= MARCHE_PASS
+      passed = run.firstTry >= passFor(run.total)
       if (passed && m) await markMarchePassed(m.id)
       // Une marche terminée avance le chemin du jour (comme une leçon ou une conjugaison).
       await bumpChemin('apprendre')
     }
   }
 
-  function insertLetter(l: string) { typed += l }
+  function insertLetter(l: string) {
+    if (q?.kind === 'table') cellTyped[focusCell] = (cellTyped[focusCell] ?? '') + l
+    else typed += l
+  }
+  function toggleTile(i: number) {
+    placed = placed.includes(i) ? placed.filter((x) => x !== i) : [...placed, i]
+  }
 
   function onKey(e: KeyboardEvent) {
     if (confirmExit || loading || ended) return
@@ -202,7 +221,7 @@
     <CoeursFin {lost} />
     <div class="card"><p class="nomargin">
       {#if passed}La notion est posée. Demain, on passe à la marche suivante.
-      {:else}Il faut {MARCHE_PASS} réussites sur {run.total} du premier coup. Relis « En une phrase », puis refais la marche : elle reste proposée tant qu’elle n’est pas franchie.{/if}
+      {:else}Il faut {passFor(run.total)} réussites sur {run.total} du premier coup. Relis « En une phrase », puis refais la marche : elle reste proposée tant qu’elle n’est pas franchie.{/if}
     </p></div>
     <div class="spacer"></div>
     {#if !passed}<button class="btn secondary block" onclick={build}>Refaire cette marche</button>{/if}
@@ -252,9 +271,29 @@
     {@render top()}
     {@render ladder()}
     <div class="prompt">
-      <span class="label">{q.choices ? (q.phase === 'aide' ? 'Choisis le bon mot' : 'Choisis') : 'Écris le mot'}{q.label ? ` · ${q.label}` : ''}</span>
-      <span class="muted">{q.fr}</span>
-      <p lang="ro" class="sentence">{q.ro.split('___')[0]}<span class="hole">{(q.choices ? picked : typed) || '?'}</span>{q.ro.split('___')[1]}</p>
+      <span class="label">{q.kind ? `Autrement · ${KIND_LABEL[q.kind]}` : q.choices ? (q.phase === 'aide' ? 'Choisis le bon mot' : 'Choisis') : 'Écris le mot'}{q.label ? ` · ${q.label}` : ''}</span>
+      {#if q.kind !== 'error'}<span class="muted">{q.fr}</span>{/if}
+      {#if q.kind === 'order'}
+        <div class="tray" lang="ro" aria-label="Ta phrase">
+          {#each placed as i}<button class="tile" onclick={() => !verdict && toggleTile(i)}>{q.tiles![i]}</button>{/each}
+        </div>
+      {:else if q.kind === 'error'}
+        <p class="sentence small-s">{q.fr}</p>
+      {:else if q.kind === 'tense'}
+        <p lang="ro" class="sentence">{q.ro}</p>
+      {:else if q.kind === 'table'}
+        <div class="table" lang="ro">
+          {#each q.cells! as c, i}
+            {@const k = blanks.findIndex((b) => b.i === i)}
+            <span class="muted">{c.person}</span>
+            {#if c.blank}
+              <input class="cell" class:cur={focusCell === k} bind:value={cellTyped[k]} readonly={!!verdict} onfocus={() => (focusCell = k)} autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Forme pour {c.person}" />
+            {:else}<span class="form">{c.form}</span>{/if}
+          {/each}
+        </div>
+      {:else}
+        <p lang="ro" class="sentence">{q.ro.split('___')[0]}<span class="hole">{(q.choices ? picked : typed) || '?'}</span>{q.ro.split('___')[1]}</p>
+      {/if}
       {#if q.retry}<span class="muted small">Deuxième essai</span>{/if}
     </div>
     <div class="spacer"></div>
@@ -262,8 +301,8 @@
       <div class="feedback {title?.tone ?? verdict}" role="status">
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
         {#if reste !== undefined}<PerteCoeur {reste} />{/if}
-        {#if verdict === 'faux' && given}<div class="pair"><span class="muted small">Ta réponse</span><span lang="ro" class="strike">{given}</span></div>{/if}
-        <div class="pair"><span class="grow"><span class="muted small">{verdict === 'juste' ? 'Réponse' : 'Réponse attendue'}</span><span lang="ro" class="bold">{fill(q.ro, q.answer)}</span></span>
+        {#if verdict === 'faux' && given}<div class="pair"><span class="muted small">Ta réponse</span><span lang="ro" class="strike">{given.split('|').join(' · ')}</span></div>{/if}
+        <div class="pair"><span class="grow"><span class="muted small">{verdict === 'juste' ? 'Réponse' : 'Réponse attendue'}</span><span lang="ro" class="bold">{q.solution ?? fill(q.ro, q.answer)}</span></span>
           {#if canSpeak()}<button class="listen" aria-label="Écouter" onclick={() => speakRo(q!.speak)}><SonIcone size={22} /></button>{/if}
         </div>
         {#if verdict === 'presque'}<p class="small">Juste, mais attention aux diacritiques (ă, â, î, ș, ț).</p>{/if}
@@ -271,8 +310,16 @@
         <button class="btn block big" onclick={next}>Continuer</button>
       </div>
     {:else}
-      {#if q.choices}
-        <div class="choices" role="radiogroup" aria-label="Propositions">
+      {#if q.kind === 'order'}
+        <div class="bank" lang="ro" aria-label="Mots">
+          {#each q.tiles! as t, i}<button class="tile" class:used={placed.includes(i)} disabled={placed.includes(i)} onclick={() => toggleTile(i)}>{t}</button>{/each}
+        </div>
+      {:else if q.kind === 'table'}
+        <div class="letters" aria-label="Lettres roumaines">
+          {#each LETTERS as l}<button class="letter" onpointerdown={(e) => e.preventDefault()} onclick={() => insertLetter(l)}>{l}</button>{/each}
+        </div>
+      {:else if q.choices}
+        <div class="choices" class:long={q.kind === 'error'} role="radiogroup" aria-label="Propositions">
           {#each q.choices as c}
             <button role="radio" aria-checked={picked === c} lang="ro" class="choice" class:sel={picked === c} onclick={() => (picked = c)}>{c}</button>
           {/each}
@@ -287,7 +334,7 @@
       {/if}
       <div class="actions">
         <button class="btn big block" disabled={!ready} onclick={() => validate()}>Valider</button>
-        {#if !q.choices}<button class="dunno" onclick={() => validate(true)}>Je ne sais pas</button>{/if}
+        {#if !q.choices && q.kind !== 'order'}<button class="dunno" onclick={() => validate(true)}>Je ne sais pas</button>{/if}
         <div class="combo"><Combo {since} /></div>
       </div>
     {/if}
@@ -320,7 +367,7 @@
   .icon { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; }
   .ctx { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 12px; color: var(--text-2); }
   .ladder { display: flex; gap: 6px; }
-  .rung { flex: 1; text-align: center; font-size: 12px; font-weight: 700; padding: 5px 0; border-radius: 999px; box-sizing: border-box; border: 1px dashed var(--line); color: var(--text-2); }
+  .rung { flex: 1; text-align: center; font-size: 11px; font-weight: 700; padding: 5px 0; border-radius: 999px; box-sizing: border-box; border: 1px dashed var(--line); color: var(--text-2); }
   .rung.done { background: var(--ocre); color: #1c140c; border-color: var(--ocre); }
   .rung.cur { background: var(--surface-2); color: var(--text); border: 2px solid var(--ocre); }
   .row-b { display: flex; gap: 12px; align-items: flex-start; margin-top: 8px; }
@@ -341,6 +388,16 @@
   .choices { display: flex; gap: 10px; flex-wrap: wrap; }
   .choice{ flex: 1; min-width: 90px; min-height: 60px; border-radius: 20px; background: transparent; border: 1px solid var(--chip-line); color: var(--text); font-size: 17px; font-weight: 600; cursor: pointer; box-shadow: none; }
   .choice.sel{ background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 55%, transparent); }
+  .choices.long { flex-direction: column; }
+  .choices.long .choice { text-align: left; padding: 12px 16px; font-size: 16px; }
+  .small-s { font-size: 20px; }
+  .tray { display: flex; flex-wrap: wrap; gap: 8px; min-height: 64px; padding: 8px 0; border-bottom: 2px solid var(--line); align-content: flex-start; }
+  .bank { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tile { min-height: 48px; padding: 0 14px; border-radius: 14px; background: var(--surface-2); border: 1px solid var(--chip-line); color: var(--text); font-size: 17px; font-weight: 600; cursor: pointer; }
+  .tile.used { visibility: hidden; }
+  .table { display: grid; grid-template-columns: 90px 1fr; row-gap: 8px; align-items: center; font-size: 18px; }
+  .cell { min-height: 44px; font-size: 18px; padding: 0 12px; border-radius: 10px; border: 2px solid var(--line); background: var(--surface); color: var(--text); }
+  .cell.cur { border-color: var(--ocre); }
   .field { display: flex; flex-direction: column; gap: 4px; }
   .field input { min-height: 52px; font-size: 20px; padding: 0 14px; border-radius: 10px; border: 2px solid var(--line); background: var(--surface); color: var(--text); }
   .letters { display: flex; gap: 8px; }
