@@ -1,14 +1,19 @@
 <script lang="ts">
   // En-tête des sous-écrans du Profil : retour, titre, sous-titre, frise brodée.
-  let { title, subtitle = '', over = '', back = '#/profil' }: { title: string; subtitle?: string; over?: string; back?: string } = $props()
+  import { backOrigin } from '../router.svelte'
+  let { title, subtitle = '', over = '', back = '' }: { title: string; subtitle?: string; over?: string; back?: string } = $props()
+  // Venu de l'accueil (cœur, boutique, vestiaire, fêtes) : le retour ramène là, pas au Profil.
+  let origin = $derived(backOrigin())
+  let href = $derived(back || origin || '#/profil')
+  let label = $derived(over === 'Profil' && !back && origin ? (origin === '#/accueil' ? 'Accueil' : 'Retour') : over)
 </script>
 
 <div class="head">
-  <a href={back} aria-label="Retour" class="back">
+  <a href={href} aria-label="Retour" class="back">
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
   </a>
   <div class="titles">
-    {#if over}<span class="muted sub">{over}</span>{/if}
+    {#if label}<span class="muted sub">{label}</span>{/if}
     <h1>{title}</h1>
     {#if subtitle}<span class="muted sub">{subtitle}</span>{/if}
   </div>

@@ -22,6 +22,7 @@
   import { EXCELLENT_COMBO, verdictTitle, type Title } from '../../engine/praise'
   import { answerFeedback, feedback, haptic } from '../sfx'
   import { startBossMusic, stopBossMusic } from '../bossMusic'
+  import { startMiniMusic, stopMiniMusic } from '../miniMusic'
   import { conjSession, type ConjSessionConfig } from './state.svelte'
   import { loseHeart } from '../../db/hearts-data'
   import PlusDeCoeurs from '../coeurs/PlusDeCoeurs.svelte'
@@ -56,6 +57,9 @@
   // Musique de combat du boss des irréguliers (v0.17) : de la 1re question à la fin.
   onDestroy(() => stopBossMusic())
   $effect(() => { if (cfg?.mode === 'boss' && !loading && !finished) void startBossMusic('apprendre'); else stopBossMusic() })
+  // Musique de fond (chill hop) pendant les exercices hors boss ; le sprint chronométré reste sans musique.
+  onDestroy(() => stopMiniMusic())
+  $effect(() => { if (cfg && cfg.mode !== 'boss' && cfg.mode !== 'sprint' && !loading && !finished) void startMiniMusic('hop'); else stopMiniMusic() })
   // Son de victoire en fin d'exercice (v0.12.1), sauf boss raté. Remis à zéro avec `finished`.
   let cheered = false
   $effect(() => {

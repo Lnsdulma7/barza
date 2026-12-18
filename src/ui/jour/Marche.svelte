@@ -3,6 +3,7 @@
   // Une « marche » d'Aujourd'hui › Apprendre (lot 19, maquettes PA-A1 à PA-A3 validées) : la notion en une phrase (Regarder),
   // puis 6 exercices qui montent doucement (Avec aide, Tout seul), puis Bravo. Chaque erreur coûte un cœur (choix de Léo).
   import { onMount } from 'svelte'
+  import { useMiniMusic } from '../miniMusic'
   import { chrono } from '../../engine/chrono'
   import { verdictTitle, type Title } from '../../engine/praise'
   import {
@@ -61,6 +62,7 @@
   let step = $derived(ladderStep(q, intro))
   const LADDER = ['Regarder', 'Avec aide', 'Tout seul', 'Bravo']
   const flow = inFlow()
+  useMiniMusic('hop')
 
   onMount(async () => {
     since = new Date()

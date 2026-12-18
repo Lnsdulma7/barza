@@ -236,7 +236,7 @@
   {:else if phase === 'perdu' && boss}
     <div class="end">
       <div class="duo">
-        <span class="cg"><Cigogne humeur="encourage" taille={140} /></span>
+        <span class="cg"><Cigogne humeur="triste" taille={140} /></span>
         <img class="bs px" src={bossSprite(boss.id, 'moqueur')} alt={boss.name} width="130" height="139" />
       </div>
       <h1>{boss.name} l’emporte… cette fois</h1>

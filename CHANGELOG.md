@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.42.1 — 2026-12-18
+
+Corrections de Léo (navigation, jeux bonus, cœurs).
+
+- **Navigation** : le gel apparaît à droite du cœur en haut de l'accueil (il ouvre son explication). Depuis l'accueil, le retour du sac de cœurs, de la boutique, du vestiaire, du calendrier des fêtes ramène à l'accueil, pas au Profil.
+- **Bilan de grammaire** : bouton « Retour à l'accueil ». **Musique** (chill hop du début de la session du jour) pendant les exercices de grammaire, de conjugaison (hors sprint et boss) et les petits pas.
+- **Plăcintele bunicii** refaites : légumes origami sans nom, planche de bois, bol brodé, Bunica qui dicte. **La drum** : la case d'arrivée ne se distingue plus des autres (ni couleur, ni texte) avant le choix.
+- **Cœurs** : au plus 1 cœur rendu en fin d'exercice à 75 % de réussite. Texte du jeu bonus : « +1 cœur à la première victoire du jour. Rejouable ; rien n'est jamais perdu ici ».
+- **Série validée** : le bouton « Ouvrir mon coffre » vibre par à-coups. **Coffre** : explication du bas retirée. **Mini duel** perdu : Barza triste.
+- **« Encore 5 mots »** et la scène des alliés supprimés (accueil et bilan du vocabulaire).
+- **Bandeau de verdict** : toute la hauteur dynamique (dvh), plus aucun espace en dessous, testé de 320×568 à 430×932.
+
 ## 0.42.0 — 2026-12-18
 
 Passage de toute l'illustration en origami à facettes (charte origami choisie par Léo le 2026-12-18), à la place du pixel art.

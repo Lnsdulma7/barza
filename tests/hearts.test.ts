@@ -59,7 +59,8 @@ describe('cœurs', () => {
 import { heartsRefund } from '../src/engine/hearts'
 describe('cœurs rendus à 75 % (v0.16.3, VALIDÉ le 2026-12-12)', () => {
   it('5 sur 6 : le cœur perdu revient', () => expect(heartsRefund(5, 6, 1)).toBe(1))
-  it('pile 75 % : tout revient', () => expect(heartsRefund(3, 4, 1)).toBe(1))
+  it('pile 75 % : le cœur revient', () => expect(heartsRefund(3, 4, 1)).toBe(1))
+  it('plusieurs cœurs perdus : 1 seul revient au plus', () => expect(heartsRefund(9, 10, 3)).toBe(1))
   it('sous 75 % : rien ne revient', () => expect(heartsRefund(7, 10, 3)).toBe(0))
   it('boss, aucun cœur perdu ou exercice vide : rien', () => {
     expect(heartsRefund(9, 10, 1, true)).toBe(0)

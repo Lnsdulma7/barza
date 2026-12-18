@@ -1,6 +1,6 @@
 <script lang="ts">
   // Jeu bonus du jour (lot 19, VALIDÉ le 2026-12-12) : consigne, partie, fin. Un jeu par jour en rotation, animé par un allié.
-  // Victoire = +1 cœur (une fois par jour, en plus de celui du Jeu du jour) ; rejouable ; jamais de cœur perdu ; ni XP ni lei.
+  // Victoire = +1 cœur (une fois par jour, séparé de celui du Jeu du jour) ; rejouable ; jamais de cœur perdu ; ni XP ni lei.
   import { onMount, untrack } from 'svelte'
   import { loadReviewContext } from '../../db/review-data'
   import { winBonus } from '../../db/hearts-data'
@@ -95,7 +95,7 @@
     </div>
     <div class="card rules">
       <div class="r"><span>Un jeu en plus, pour avoir fini ta journée. Il travaille <b>{info.learns}</b>.</span></div>
-      <div class="r last"><span class="ic"><img class="px" src={objetIcon('coeur')} alt="" width="24" height="24" /></span><span><b>+1 cœur</b> à la première victoire du jour, en plus du Jeu du jour. Rejouable ; rien n’est jamais perdu ici.</span></div>
+      <div class="r last"><span class="ic"><img class="px" src={objetIcon('coeur')} alt="" width="24" height="24" /></span><span><b>+1 cœur</b> à la première victoire du jour. Rejouable ; rien n’est jamais perdu ici.</span></div>
     </div>
     <div class="grow"></div>
     <button class="btn block shine" onclick={start} disabled={game === 'hora' && !items.length}>Commencer</button>

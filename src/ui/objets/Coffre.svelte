@@ -43,9 +43,7 @@
       <span class="muted s14">{ref?.origin ?? ''}</span>
     </div>
     <ChestStage {look} {ouvrir} {sobre} onopened={() => (done = true)} />
-    {#if !done}
-      <p class="muted s13 center">{look === 'fete' ? 'Dedans : 3 skins de fête pour tes objets, et 1 objet habillé pour les essayer.' : look === 'boss' ? 'Dedans : un objet rare garanti, un 2e objet, parfois des lei, un accessoire ou un gel.' : look === 'jour' ? 'Dedans : 1 objet bonus et quelques lei.' : 'Dedans : 1 objet bonus, parfois des lei, un accessoire ou un gel.'}</p>
-    {:else if content?.skins?.length}
+    {#if done && content?.skins?.length}
       <SkinsLoot ids={content.skins} />
       <LootList {content} />
     {:else if content}

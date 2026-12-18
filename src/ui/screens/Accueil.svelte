@@ -19,7 +19,7 @@
   import HomeFrost from '../gel/HomeFrost.svelte'
   import ProchaineFete from '../home/ProchaineFete.svelte'
   import { go } from '../router.svelte'
-  import { xpLive } from '../xp/store'
+  import { GIVRE, xpLive } from '../xp/store'
   import StageStrip from '../voyage/StageStrip.svelte'
   import { feedback } from '../sfx'
   import FeteCard from '../fetes/FeteCard.svelte'
@@ -32,10 +32,7 @@
   import { readPaused } from '../coeurs/paused'
   import CarteJeu from '../minijeu/CarteJeu.svelte'
   import FilDuJour from '../jour/FilDuJour.svelte'
-  import EncoreMots from '../jour/EncoreMots.svelte'
   import { cheminLive } from '../jour/store'
-  import { doneScenes, SCENES } from '../../db/jour-data'
-  import { pickScene } from '../../engine/jour'
   import { db } from '../../db/db'
   import { startApprendre } from '../jour/apprendre'
   import { JOUR_DUE_MAX, JOUR_NEW } from '../../engine/jour'
@@ -113,6 +110,7 @@
   let goal = $derived($xp?.goal ?? 400)
   let reached = $derived(today >= goal)
   let streak = $derived($xp?.streak)
+  let gels = $derived(streak ? streak.freezes + streak.boughtLeft : 0)
   // Cœurs (v0.13, maquettes H0 et H5) : pause des exercices quand il n'y a plus de cœur ni d'essai de récupération.
   let h = $derived($heartsLive)
   // Invitation à jouer (v0.39) : cœurs tombés à 2 ou moins en exercice → les cartes de jeu ouvertes s'animent une fois.
@@ -168,11 +166,6 @@
     : ['Hai, începem!', 'Allez, on commence !'],
   )
   // Allié de la prochaine scène, pour « Découvrir 5 nouveaux mots ? ».
-  const nextScene = liveQuery(async () => {
-    const [cards, done] = await Promise.all([db.cards.toArray(), doneScenes()])
-    return pickScene(SCENES, cards, done)?.scene.lines[0]?.who ?? null
-  })
-  const encore = () => go('accueil', `jour/encore/${Date.now()}`)
   let jourCta = $derived({
     t: 'Vocabulaire',
     s: `${jourSub} · ≈ 9 min`,
@@ -234,6 +227,9 @@
             <img src={objetIcon(h.count > 0 ? 'coeur' : 'coeur-vide')} alt="" width="16" height="16" class="px" />{h.count}
           </a>
         {/if}
+        <button class="pill gelp" class:vide={gels === 0} data-gel type="button" aria-label="{gels} gel{gels > 1 ? 's' : ''} de série : voir à quoi ça sert">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke={GIVRE} stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M3 7l18 10M21 7L3 17"/></svg>{gels}
+        </button>
       </div>
     {/if}
   </div>
@@ -289,9 +285,6 @@
         apprendre={startApprendreOuFete} quiz={startQuiz}
         bonus={{ t: bonusInfo.title, s: `${bonusInfo.sub} · +1 cœur`, go: () => go('accueil', 'bonus'), done: bonusFait, invite: bonusInvite, ally: allySprite(bonusInfo.host, 'content'), appear: bonusAppear }}
         {duel} />
-      {#if step === 'apprendre' || step === 'quiz'}
-        <EncoreMots day={$chemin.state.day} jour={$chemin.state.jour} who={$nextScene ?? undefined} onclick={encore} />
-      {/if}
     {/if}
 
     {#if paused}
@@ -325,6 +318,8 @@
   .home :global(.fil) { margin-top: 10px; }
   .hello h1 { margin: 0; font-size: 34px; line-height: 1.08; font-weight: 700; letter-spacing: -.01em; }
   .pills { display: flex; gap: 8px; flex: none; }
+  .gelp { color: var(--text); font-family: inherit; cursor: pointer; }
+  .gelp.vide { opacity: .5; }
   .pill svg.gele { filter: hue-rotate(170deg) saturate(.5) brightness(1.2); }
   .pill { display: flex; align-items: center; gap: 4px; background: transparent; border: 0; border-radius: 999px; padding: 6px 4px; font-weight: 700; font-size: 14px; }
     a.pill { color: var(--text); text-decoration: none; min-height: 36px; box-sizing: border-box; }

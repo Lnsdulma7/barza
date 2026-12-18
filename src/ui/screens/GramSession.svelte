@@ -46,6 +46,7 @@
   import { bossSprite } from '../voyage/assets'
   import type { Retenir } from '../minijeu/assets'
   import { untrack } from 'svelte'
+  import { startMiniMusic, stopMiniMusic } from '../miniMusic'
 
   /** `rappel` : 3 exercices tirés au hasard, pour la carte de révision de la leçon (« À revoir »). */
   /** `boss` (v0.14) : combat contre un boss de grammaire (`bossId`), sans deuxième essai. */
@@ -55,6 +56,9 @@
   // Musique de combat (v0.17) : tout au long de l'épreuve, coupée en fondu à la fin.
   if (boss) { onMount(() => void startBossMusic('apprendre')); onDestroy(() => stopBossMusic()) }
   $effect(() => { if (boss && bossOver) stopBossMusic() })
+  // Musique de fond (chill hop, comme au début de la session du jour) pendant les exercices hors boss ; coupée au bilan.
+  onDestroy(() => stopMiniMusic())
+  $effect(() => { if (!boss && !loading && !finished) void startMiniMusic('hop'); else if (!boss) stopMiniMusic() })
   // Combat : coups au but, erreurs comptées (3 au plus), fin du combat.
   let hits = $state(0)
   let errors = $state(0)
@@ -343,6 +347,7 @@
       {#if flow}<button class="btn block big" onclick={startConj}>Continuer : conjugaison</button>
       {:else}<button class="btn block big" onclick={() => go('apprendre', lesson ? `grammaire/theme/${themeOfLesson(lesson.id)}` : '')}>Continuer</button>{/if}
     {/if}
+    <button class="btn secondary block" onclick={() => { if (flow) endFlow(); go('accueil') }}>Retour à l’accueil</button>
   </section>
 {:else if q}
   <section class="session">
