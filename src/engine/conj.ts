@@ -6,6 +6,7 @@ import { isMastered, isSkillDue, skillId, Rating, type Skill } from './skills'
 import type { Grade } from 'ts-fsrs'
 
 export type TenseId = 'prezent' | 'perfectCompus' | 'imperfect' | 'viitor' | 'conjunctiv' | 'imperativ' | 'conditional'
+  | 'plusCaPerfect' | 'conditionalPerfect' | 'conjunctivPerfect' | 'viitorAnterior' | 'prezumtiv'
 
 export interface Tense {
   id: TenseId
@@ -26,6 +27,12 @@ export const TENSES: Tense[] = [
   { id: 'conjunctiv', label: 'Subjonctif', short: 'Subj.', au: 'subjonctif', tag: 'gram:temps-subjonctif' },
   { id: 'imperativ', label: 'Impératif', short: 'Impér.', au: 'impératif', tag: 'gram:temps-imperatif' },
   { id: 'conditional', label: 'Conditionnel', short: 'Cond.', au: 'conditionnel', tag: 'gram:temps-conditionnel' },
+  // Temps avancés (B2 / C1), seulement pour les verbes très fréquents du pack : les autres n'ont pas ces formes (hasTense).
+  { id: 'plusCaPerfect', label: 'Plus-que-parfait', short: 'Plus-q.-parf.', au: 'plus-que-parfait', tag: 'gram:temps-plus-que-parfait' },
+  { id: 'conditionalPerfect', label: 'Conditionnel passé', short: 'Cond. passé', au: 'conditionnel passé', tag: 'gram:temps-conditionnel-passe' },
+  { id: 'conjunctivPerfect', label: 'Subjonctif passé', short: 'Subj. passé', au: 'subjonctif passé', tag: 'gram:temps-subjonctif-passe' },
+  { id: 'viitorAnterior', label: 'Futur antérieur', short: 'Fut. ant.', au: 'futur antérieur', tag: 'gram:temps-futur-anterieur' },
+  { id: 'prezumtiv', label: 'Présomptif', short: 'Présomptif', au: 'présomptif', tag: 'gram:temps-presomptif' },
 ]
 export const TENSE_BY_ID = Object.fromEntries(TENSES.map((t) => [t.id, t])) as Record<TenseId, Tense>
 

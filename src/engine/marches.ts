@@ -45,11 +45,11 @@ export type GramAutre =
   | { k: 'order'; fr: string; /** Mots dans le bon ordre. */ w: string[]; /** Mots en trop. */ x?: string[]; /** Autres ordres acceptés. */ alt?: string[][]; why?: string }
   | { k: 'error'; fr: string; /** Trois phrases, une seule fausse. */ s: [string, string, string]; /** Indice de la phrase fausse. */ bad: 0 | 1 | 2; /** La phrase corrigée. */ fix: string; why?: string }
 
-export type MarcheLevel = 'B1' | 'B1+' | 'B2'
+export type MarcheLevel = 'B1' | 'B1+' | 'B2' | 'C1'
 
 export interface GramMarche {
   id: string
-  /** Niveau de la marche (absent = B1). Les marches se suivent dans l'ordre du fichier : B1, puis B1+, puis B2. */
+  /** Niveau de la marche (absent = B1). Les marches se suivent dans l'ordre du fichier : B1, puis B1+, B2 et C1. */
   level?: MarcheLevel
   /** Leçon de grammaire concernée (pour « Revoir la leçon »). */
   lesson: string
@@ -361,7 +361,7 @@ export function checkMarches(file: MarchesFile, opts: { lessons: Set<string>; ve
     ids.add(m.id)
     if (CEDILLA.test(texts(m))) errs.push(`${m.id} : cédille (ş/ţ) au lieu de la virgule (ș/ț)`)
     if (!allies.includes(m.ex.who)) errs.push(`${m.id} : allié inconnu ${m.ex.who}`)
-    if (m.level && !['B1', 'B1+', 'B2'].includes(m.level)) errs.push(`${m.id} : niveau inconnu ${m.level}`)
+    if (m.level && !['B1', 'B1+', 'B2', 'C1'].includes(m.level)) errs.push(`${m.id} : niveau inconnu ${m.level}`)
     if (!m.barza.trim() || !m.tip.trim()) errs.push(`${m.id} : bulle ou coup de pouce vide`)
   }
   for (const m of file.grammaire) {
