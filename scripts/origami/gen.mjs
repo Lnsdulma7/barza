@@ -10,7 +10,7 @@ import { createHash } from 'node:crypto'
 
 const HERE = dirname(fileURLToPath(import.meta.url))
 const ROOT = join(HERE, '..', '..')
-const FILES = ['lib', 'scene', 'scene2', 'persos', 'persos2', 'troupe', 'troupe2', 'calques']
+const FILES = ['lib', 'scene', 'scene2', 'persos', 'persos2', 'troupe', 'troupe2', 'calques', 'vulp', 'art']
 const ctx = vm.createContext({ console, Math })
 for (const f of FILES) vm.runInContext(readFileSync(join(HERE, 'src', f + '.js'), 'utf8'), ctx, { filename: f + '.js' })
 const O = (expr) => vm.runInContext(expr, ctx)
@@ -100,6 +100,14 @@ const LOTS = {
     })
     const js = `// @ts-nocheck\n// Généré par scripts/origami/gen.mjs depuis scripts/origami/src/lib.js (ne pas modifier à la main).\n// Primitives origami : facettes éclairées en haut à gauche (tri, blob), feuille pliée (oLeaf), bande pliée (oStrip).\n${body.join('\n')}\nexport { ${NAMES.join(', ')} }\n`
     writeFileSync(join(ROOT, 'src/ui/origami/prims.js'), js)
+  },
+  // Scène de Vulpița (Jeu du jour, pages cœur), illustrations des pages « regagner un cœur » et emblèmes des suggestions (v0.45).
+  vulpita() {
+    for (const m of ['jour', 'soir', 'nuit']) out(`src/ui/minijeu/scenes/${m}.svg`, O(`vulpScene(${JSON.stringify(m)})`), 'vulpita')
+    // Jeu du jour fait : rentrée au terrier (choix F2 de Léo), au soir.
+    out('src/ui/minijeu/scenes/ferme.svg', O("vulpScene('soir', 'ferme')"), 'vulpita')
+    for (const g of ['vendange', 'marche', 'drum', 'placinte', 'cosuri', 'hora']) out(`src/ui/coeurs/pages/${g}.svg`, O(`GAME_ART[${JSON.stringify(g)}]()`), 'vulpita')
+    for (const c of ['gram', 'conj', 'quiz', 'oral']) out(`src/ui/suggestions/emblemes/${c}.svg`, O(`CAT[${JSON.stringify(c)}].emblem()`), 'vulpita')
   },
   boss() {
     for (const id of O('Object.keys(BOSS_ALL)')) for (const m of ['defi', 'moqueur', 'touche', 'vaincu']) {

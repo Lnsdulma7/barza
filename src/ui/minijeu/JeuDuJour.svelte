@@ -11,6 +11,9 @@
   import { feedback } from '../sfx'
   import { objetIcon } from '../coeurs/store'
   import { jeuIcon, vulpita, type Retenir } from './assets'
+  import VulpScene from './VulpScene.svelte'
+  import { heartsLive } from '../coeurs/store'
+  import { minigameAvailable } from '../../engine/hearts'
   import Vendange from './Vendange.svelte'
   import Marche from './Marche.svelte'
   import Fin from './Fin.svelte'
@@ -67,6 +70,9 @@
 
   // v0.16.3 : Vulpița accueille avec son petit cri et un bond de joie (on arrive ici d'un toucher, le son peut jouer).
   let hop = $state(false)
+  // Jeu du jour déjà gagné : Vulpița est rentrée au terrier (choix F2 de Léo), la page est fermée jusqu'à demain.
+  const hearts = heartsLive
+  let fait = $derived(!!$hearts && !minigameAvailable($hearts.state, today))
   // Vulpița récite sa phrase d'accroche à l'oral, comme l'allié du jeu bonus (500 ms après l'arrivée).
   const accroche = game === 'vendange' ? rule.ro : 'Bună ziua! Ajută-mă la tarabă.'
   onMount(() => {
@@ -94,17 +100,18 @@
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
     </div>
+    <div class="scene"><VulpScene ferme={fait} /></div>
     <div class="head">
-      <img class="px fox" class:hop src={vulpita(hop ? 'fiere' : 'contente')} alt="Vulpița, contente" width="120" height="129" onanimationend={() => (hop = false)} />
       {#if game === 'vendange'}
-        <span class="label">Jeu du jour · Vendange</span>
+        <span class="label">Jeu du jour · Vendange{fait ? ' · fait' : ''}</span>
         <h1>{rule.title}</h1>
-        <span lang="ro" class="muted s15">„{rule.ro}”</span>
+        <span lang="ro" class="muted s15">„{fait ? 'Gata pe azi! Ne vedem mâine la piață.' : rule.ro}”</span>
       {:else}
-        <span class="label">Jeu du jour · Marché</span>
+        <span class="label">Jeu du jour · Marché{fait ? ' · fait' : ''}</span>
         <h1>Rends la monnaie</h1>
-        <span lang="ro" class="muted s15">„Bună ziua! Ajută-mă la tarabă.”</span>
+        <span lang="ro" class="muted s15">„{fait ? 'Gata pe azi! Ne vedem mâine la piață.' : 'Bună ziua! Ajută-mă la tarabă.'}”</span>
       {/if}
+      {#if fait}<span class="muted s13">C’est fini pour aujourd’hui ! On se voit demain au marché.</span>{/if}
     </div>
     <div class="card rules">
       <div class="r"><span class="ic stars" aria-hidden="true">{#each Array(PALIER_MAX) as _, k}<i class:on={k < palier}>★</i>{/each}</span><span><b>{palierLabel(palier)}</b>{#if nextWins > 0} · encore {nextWins} victoire{nextWins > 1 ? 's' : ''} pour monter{:else} · le plus haut !{/if}</span></div>
@@ -123,8 +130,13 @@
       <button class="tab-link" onclick={() => (tableau = true)}>Réviser les nombres avant de commencer (tableau)</button>
     {/if}
     <div class="grow"></div>
-    <button class="btn block braise" onclick={start} disabled={!palierReady || (game === 'vendange' && !items)}>Commencer</button>
-    <button class="link" onclick={quit}>Plus tard</button>
+    {#if fait}
+      <button class="btn block" disabled>✓ Fait · +1 cœur gagné</button>
+      <p class="muted s13 demain">{other}</p>
+    {:else}
+      <button class="btn block braise" onclick={start} disabled={!palierReady || (game === 'vendange' && !items)}>Commencer</button>
+    {/if}
+    <button class="link" onclick={quit}>{fait ? 'Retour' : 'Plus tard'}</button>
   </section>
 {/if}
 
@@ -137,6 +149,9 @@
   .cons { display: flex; flex-direction: column; gap: 12px; min-height: calc(100dvh - 32px - env(safe-area-inset-top)); }
   .top-bar { display: flex; justify-content: flex-end; }
   .close { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; }
+  .scene { margin: -4px -2px 0; }
+  .demain { text-align: center; margin: 0; }
+  .s13 { font-size: 13px; }
   .head { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; }
   h1 { margin: 0; font-size: 28px; font-weight: 700; }
   .label { font-size: 13px; font-weight: 700; color: var(--ocre); }
