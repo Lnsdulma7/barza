@@ -1,5 +1,5 @@
 {
- "version": "1.0.0",
+ "version": "1.1.0",
  "grammaire": [
   {
    "id": "g.nb.1",
@@ -91,6 +91,60 @@
      ],
      "why": "Măr est neutre : un măr, mais două mere au pluriel."
     }
+   ],
+   "autrement": [
+    {
+     "k": "order",
+     "fr": "J’ai deux sœurs et un frère.",
+     "w": [
+      "Am",
+      "două",
+      "surori",
+      "și",
+      "un",
+      "frate"
+     ],
+     "x": [
+      "doi"
+     ]
+    },
+    {
+     "k": "order",
+     "fr": "Il y a deux enfants à la maison.",
+     "w": [
+      "Sunt",
+      "doi",
+      "copii",
+      "acasă"
+     ],
+     "x": [
+      "două"
+     ]
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Am doi frați.",
+      "Am două surori.",
+      "Avem doi surori."
+     ],
+     "bad": 2,
+     "fix": "Avem două surori.",
+     "why": "Soră est féminin : două surori."
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Un măr, două mere.",
+      "Un frate, doi frați.",
+      "Un copil, două copii."
+     ],
+     "bad": 2,
+     "fix": "Un copil, doi copii.",
+     "why": "Copil est masculin : doi copii."
+    }
    ]
   },
   {
@@ -173,6 +227,58 @@
       "băieții"
      ]
     }
+   ],
+   "autrement": [
+    {
+     "k": "order",
+     "fr": "Le chien du voisin est grand.",
+     "w": [
+      "Câinele",
+      "vecinului",
+      "este",
+      "mare"
+     ],
+     "x": [
+      "vecinul"
+     ]
+    },
+    {
+     "k": "order",
+     "fr": "Le nom du frère est Andrei.",
+     "w": [
+      "Numele",
+      "fratelui",
+      "este",
+      "Andrei"
+     ],
+     "x": [
+      "fratele"
+     ]
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Casa vecinului e mare.",
+      "Mașina profesorul e nouă.",
+      "Câinele fratelui e acasă."
+     ],
+     "bad": 1,
+     "fix": "Mașina profesorului e nouă.",
+     "why": "Masculin en -ul : on ajoute -ui (profesorului)."
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Soția nașului e aici.",
+      "Grădina băiatul e mare.",
+      "Numele vecinului e Ion."
+     ],
+     "bad": 1,
+     "fix": "Grădina băiatului e mare.",
+     "why": "Après un nom (grădina), « du garçon » = băiatului."
+    }
    ]
   },
   {
@@ -253,6 +359,58 @@
       "O",
       "Îi"
      ]
+    }
+   ],
+   "autrement": [
+    {
+     "k": "order",
+     "fr": "La soupe ? Je la mange maintenant.",
+     "w": [
+      "Ciorba?",
+      "O",
+      "mănânc",
+      "acum"
+     ],
+     "x": [
+      "îl"
+     ]
+    },
+    {
+     "k": "order",
+     "fr": "Le vin ? Je le bois à la maison.",
+     "w": [
+      "Vinul?",
+      "Îl",
+      "beau",
+      "acasă"
+     ],
+     "x": [
+      "o"
+     ]
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Ciorba? O mănânc.",
+      "Vinul? O beau.",
+      "Trenul? Îl aștept."
+     ],
+     "bad": 1,
+     "fix": "Vinul? Îl beau.",
+     "why": "Vin est masculin : îl."
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Maria? O văd.",
+      "Pâinea? Îl cumpăr.",
+      "Andrei? Îl cunosc."
+     ],
+     "bad": 1,
+     "fix": "Pâinea? O cumpăr.",
+     "why": "Pâine est féminin : o."
     }
    ]
   },
@@ -338,6 +496,57 @@
       "Îl",
       "Îmi"
      ]
+    }
+   ],
+   "autrement": [
+    {
+     "k": "order",
+     "fr": "Je te donne un livre.",
+     "w": [
+      "Îți",
+      "dau",
+      "o",
+      "carte"
+     ],
+     "x": [
+      "Îmi"
+     ]
+    },
+    {
+     "k": "order",
+     "fr": "Tu me dis la vérité.",
+     "w": [
+      "Îmi",
+      "spui",
+      "adevărul"
+     ],
+     "x": [
+      "Îți"
+     ]
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Îți arăt orașul.",
+      "Lui Ion îți scriu.",
+      "Mamei îi trimit un mesaj."
+     ],
+     "bad": 1,
+     "fix": "Lui Ion îi scriu.",
+     "why": "À lui = îi (îți = à toi)."
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Îmi dai sarea?",
+      "Mamei îmi spun adevărul.",
+      "Îți arăt poza."
+     ],
+     "bad": 1,
+     "fix": "Mamei îi spun adevărul.",
+     "why": "À elle = îi (îmi = à moi)."
     }
    ]
   },
@@ -437,6 +646,54 @@
       "40 de lei"
      ]
     }
+   ],
+   "autrement": [
+    {
+     "k": "order",
+     "fr": "Ça coûte trente lei.",
+     "w": [
+      "Costă",
+      "treizeci",
+      "de",
+      "lei"
+     ]
+    },
+    {
+     "k": "order",
+     "fr": "J’ai dix-huit ans.",
+     "w": [
+      "Am",
+      "optsprezece",
+      "ani"
+     ],
+     "x": [
+      "de"
+     ]
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Costă zece lei.",
+      "Costă treizeci lei.",
+      "Costă cincizeci de lei."
+     ],
+     "bad": 1,
+     "fix": "Costă treizeci de lei.",
+     "why": "À partir de 20 : « de » (treizeci de lei)."
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Am douăzeci de ani.",
+      "Am cincisprezece de ani.",
+      "Am treizeci și doi de ani."
+     ],
+     "bad": 1,
+     "fix": "Am cincisprezece ani.",
+     "why": "15 est moins que 20 : pas de « de »."
+    }
    ]
   },
   {
@@ -525,6 +782,58 @@
       "școalei"
      ]
     }
+   ],
+   "autrement": [
+    {
+     "k": "order",
+     "fr": "La porte de la sœur est ouverte.",
+     "w": [
+      "Ușa",
+      "surorii",
+      "e",
+      "deschisă"
+     ],
+     "x": [
+      "sora"
+     ]
+    },
+    {
+     "k": "order",
+     "fr": "Le sac de maman est ici.",
+     "w": [
+      "Geanta",
+      "mamei",
+      "e",
+      "aici"
+     ],
+     "x": [
+      "mama"
+     ]
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Casa bunicii e mare.",
+      "Camera fetei e curată.",
+      "Geanta mama e nouă."
+     ],
+     "bad": 2,
+     "fix": "Geanta mamei e nouă.",
+     "why": "Féminin : mama → mamei."
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Ușa casei e deschisă.",
+      "Soțul surorile e aici.",
+      "Grădina bunicii e frumoasă."
+     ],
+     "bad": 1,
+     "fix": "Soțul surorii e aici.",
+     "why": "Soră → surorii (au singulier)."
+    }
    ]
   },
   {
@@ -605,6 +914,58 @@
       "Le",
       "Îl"
      ]
+    }
+   ],
+   "autrement": [
+    {
+     "k": "order",
+     "fr": "Les enfants ? Je les vois à la maison.",
+     "w": [
+      "Copiii?",
+      "Îi",
+      "văd",
+      "acasă"
+     ],
+     "x": [
+      "Le"
+     ]
+    },
+    {
+     "k": "order",
+     "fr": "Les pommes ? Je les mange maintenant.",
+     "w": [
+      "Merele?",
+      "Le",
+      "mănânc",
+      "acum"
+     ],
+     "x": [
+      "Îi"
+     ]
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Fetele? Le cunosc.",
+      "Frații? Le aștept.",
+      "Copiii? Îi văd."
+     ],
+     "bad": 1,
+     "fix": "Frații? Îi aștept.",
+     "why": "Pluriel masculin : îi."
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Vecinii? Îi invit.",
+      "Cheile? Îi caut.",
+      "Merele? Le cumpăr."
+     ],
+     "bad": 1,
+     "fix": "Cheile? Le caut.",
+     "why": "Chei est féminin pluriel : le."
     }
    ]
   },
@@ -690,6 +1051,56 @@
       "Ne",
       "Îi"
      ]
+    }
+   ],
+   "autrement": [
+    {
+     "k": "order",
+     "fr": "Il nous dit la vérité.",
+     "w": [
+      "Ne",
+      "spune",
+      "adevărul"
+     ],
+     "x": [
+      "Vă"
+     ]
+    },
+    {
+     "k": "order",
+     "fr": "Je vous apporte du café.",
+     "w": [
+      "Vă",
+      "aduc",
+      "cafea"
+     ],
+     "x": [
+      "Ne"
+     ]
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Ne dai cheile?",
+      "Vă mulțumesc mult.",
+      "Copiilor ne spun o poveste."
+     ],
+     "bad": 2,
+     "fix": "Copiilor le spun o poveste.",
+     "why": "À eux = le (ne = à nous)."
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Părinților le scriu.",
+      "Nouă ne spune adevărul.",
+      "Vouă ne aduc cafea."
+     ],
+     "bad": 2,
+     "fix": "Vouă vă aduc cafea.",
+     "why": "À vous = vă (ne = à nous)."
     }
    ]
   },
@@ -777,6 +1188,57 @@
       "Mă"
      ],
      "why": "« J’ai froid » = « il me fait froid » : mi-e frig (pas « am frig », calque du français)."
+    }
+   ],
+   "autrement": [
+    {
+     "k": "order",
+     "fr": "J’aime la musique.",
+     "w": [
+      "Îmi",
+      "place",
+      "muzica"
+     ],
+     "x": [
+      "plac"
+     ]
+    },
+    {
+     "k": "order",
+     "fr": "Elle aime les fleurs.",
+     "w": [
+      "Ei",
+      "îi",
+      "plac",
+      "florile"
+     ],
+     "x": [
+      "place"
+     ]
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Îmi place cafeaua.",
+      "Îmi plac merele.",
+      "Îți place merele."
+     ],
+     "bad": 2,
+     "fix": "Îți plac merele.",
+     "why": "Ce qui plaît est le sujet : merele (pluriel) → plac."
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Ți-e frig?",
+      "Mi-e foame.",
+      "Am frig."
+     ],
+     "bad": 2,
+     "fix": "Mi-e frig.",
+     "why": "« J’ai froid » = mi-e frig, pas « am frig »."
     }
    ]
   },
@@ -871,7 +1333,58 @@
    "review": {
     "status": "doute",
     "note": "« ora unu » (et non « ora una ») : vérifier le naturel à l’oral en Moldavie."
-   }
+   },
+   "autrement": [
+    {
+     "k": "order",
+     "fr": "Il est trois heures.",
+     "w": [
+      "E",
+      "ora",
+      "trei"
+     ],
+     "x": [
+      "treia"
+     ]
+    },
+    {
+     "k": "order",
+     "fr": "On part à deux heures.",
+     "w": [
+      "Plecăm",
+      "la",
+      "ora",
+      "două"
+     ],
+     "x": [
+      "doi"
+     ]
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "E ora două.",
+      "E ora una.",
+      "E ora trei."
+     ],
+     "bad": 1,
+     "fix": "E ora unu.",
+     "why": "Exception : ora unu."
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Plecăm la ora patru.",
+      "Ora doi e târziu.",
+      "La ora zece mâncăm."
+     ],
+     "bad": 1,
+     "fix": "Ora două e târziu.",
+     "why": "Ora est féminin : ora două."
+    }
+   ]
   },
   {
    "id": "g.gd.3",
@@ -953,6 +1466,58 @@
       "femeii"
      ]
     }
+   ],
+   "autrement": [
+    {
+     "k": "order",
+     "fr": "Les jouets des enfants sont ici.",
+     "w": [
+      "Jucăriile",
+      "copiilor",
+      "sunt",
+      "aici"
+     ],
+     "x": [
+      "copiii"
+     ]
+    },
+    {
+     "k": "order",
+     "fr": "La maison des voisins est vieille.",
+     "w": [
+      "Casa",
+      "vecinilor",
+      "e",
+      "veche"
+     ],
+     "x": [
+      "vecinii"
+     ]
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Camera fetelor e mare.",
+      "Casa părinții e veche.",
+      "Mașina vecinilor e nouă."
+     ],
+     "bad": 1,
+     "fix": "Casa părinților e veche.",
+     "why": "Pluriel : părinții → părinților."
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Jucăriile copiilor sunt aici.",
+      "Gențile femeile sunt noi.",
+      "Poza surorilor e pe masă."
+     ],
+     "bad": 1,
+     "fix": "Gențile femeilor sunt noi.",
+     "why": "Pluriel : femeile → femeilor."
+    }
    ]
   },
   {
@@ -1032,6 +1597,58 @@
       "Îl",
       "Îi"
      ]
+    }
+   ],
+   "autrement": [
+    {
+     "k": "order",
+     "fr": "Je vois Maria.",
+     "w": [
+      "O",
+      "văd",
+      "pe",
+      "Maria"
+     ],
+     "x": [
+      "Îl"
+     ]
+    },
+    {
+     "k": "order",
+     "fr": "Tu connais Ion ?",
+     "w": [
+      "Îl",
+      "cunoști",
+      "pe",
+      "Ion"
+     ],
+     "x": [
+      "O"
+     ]
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Îl cunosc pe Andrei.",
+      "Văd pe Ion.",
+      "O aștept pe Maria."
+     ],
+     "bad": 1,
+     "fix": "Îl văd pe Ion.",
+     "why": "Devant une personne avec pe, on ajoute îl / o."
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Îi cunosc pe părinții tăi.",
+      "O sun pe bunica.",
+      "Îl iubesc Irina."
+     ],
+     "bad": 2,
+     "fix": "O iubesc pe Irina.",
+     "why": "Il faut o et pe : o iubesc pe Irina."
     }
    ]
   },
@@ -1114,6 +1731,52 @@
       "scris-l"
      ]
     }
+   ],
+   "autrement": [
+    {
+     "k": "order",
+     "fr": "Je l’ai vu (Ion).",
+     "w": [
+      "L-am",
+      "văzut",
+      "pe",
+      "Ion"
+     ]
+    },
+    {
+     "k": "order",
+     "fr": "Je l’ai vue (Maria).",
+     "w": [
+      "Am",
+      "văzut-o",
+      "pe",
+      "Maria"
+     ]
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Vinul? L-a băut.",
+      "Am văzut-l pe Ion.",
+      "Pâinea? Am cumpărat-o."
+     ],
+     "bad": 1,
+     "fix": "L-am văzut pe Ion.",
+     "why": "Masculin : l- devant (l-am)."
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Poza? Am văzut-o.",
+      "Cheia? L-am pierdut.",
+      "Trenul? L-am pierdut."
+     ],
+     "bad": 1,
+     "fix": "Cheia? Am pierdut-o.",
+     "why": "Cheie est féminin : -o derrière le participe."
+    }
    ]
   },
   {
@@ -1195,6 +1858,57 @@
       "Îi am"
      ]
     }
+   ],
+   "autrement": [
+    {
+     "k": "order",
+     "fr": "Il m’a envoyé un message.",
+     "w": [
+      "Mi-a",
+      "trimis",
+      "un",
+      "mesaj"
+     ],
+     "x": [
+      "Ți-a"
+     ]
+    },
+    {
+     "k": "order",
+     "fr": "Je t’ai donné les clés.",
+     "w": [
+      "Ți-am",
+      "dat",
+      "cheile"
+     ],
+     "x": [
+      "Mi-am"
+     ]
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Mi-a dat un cadou.",
+      "Ți-am spus adevărul.",
+      "Mi-am scris lui Ion."
+     ],
+     "bad": 2,
+     "fix": "I-am scris lui Ion.",
+     "why": "À lui = i-am."
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "I-am dat cheile.",
+      "Ți-a adus vin, Ion.",
+      "Lui Ion mi-am trimis o poză."
+     ],
+     "bad": 2,
+     "fix": "Lui Ion i-am trimis o poză.",
+     "why": "À Ion = i-am."
+    }
    ]
   },
   {
@@ -1275,6 +1989,58 @@
       "copiii",
       "copilului"
      ]
+    }
+   ],
+   "autrement": [
+    {
+     "k": "order",
+     "fr": "Je donne un cadeau à maman.",
+     "w": [
+      "Îi",
+      "dau",
+      "mamei",
+      "un",
+      "cadou"
+     ],
+     "x": [
+      "mama"
+     ]
+    },
+    {
+     "k": "order",
+     "fr": "J’écris au voisin.",
+     "w": [
+      "Îi",
+      "scriu",
+      "vecinului"
+     ],
+     "x": [
+      "vecinul"
+     ]
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Îi dau mamei cartea.",
+      "Le spun bună ziua copiilor.",
+      "Îi scriu vecinul."
+     ],
+     "bad": 2,
+     "fix": "Îi scriu vecinului.",
+     "why": "Le « à qui » prend la fin -ului : vecinului."
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Îi arăt orașul surorii mele.",
+      "Îi trimit o poză lui Ion.",
+      "Îi dau apă copiilor."
+     ],
+     "bad": 2,
+     "fix": "Le dau apă copiilor.",
+     "why": "Pluriel (aux enfants) : le, pas îi."
     }
    ]
   },
@@ -1362,6 +2128,59 @@
      ],
      "why": "« lui Maria » s’entend à l’oral, mais la forme standard est Mariei."
     }
+   ],
+   "autrement": [
+    {
+     "k": "order",
+     "fr": "Le frère de Maria est à la maison.",
+     "w": [
+      "Fratele",
+      "Mariei",
+      "e",
+      "acasă"
+     ],
+     "x": [
+      "lui"
+     ]
+    },
+    {
+     "k": "order",
+     "fr": "La sœur de Ion est ici.",
+     "w": [
+      "Sora",
+      "lui",
+      "Ion",
+      "e",
+      "aici"
+     ],
+     "x": [
+      "Mariei"
+     ]
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Casa lui Ion e mare.",
+      "Geanta lui Irina e nouă.",
+      "Sora lui Mihai e aici."
+     ],
+     "bad": 1,
+     "fix": "Geanta Irinei e nouă.",
+     "why": "Prénom féminin : Irinei (lui + prénom = masculin)."
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Telefonul lui Andrei e aici.",
+      "Fratele lui Maria e acasă.",
+      "Magazinul Liliei e închis."
+     ],
+     "bad": 1,
+     "fix": "Fratele Mariei e acasă.",
+     "why": "Prénom féminin : Mariei."
+    }
    ]
   },
   {
@@ -1443,6 +2262,63 @@
       "ale"
      ]
     }
+   ],
+   "autrement": [
+    {
+     "k": "order",
+     "fr": "Un ami de Ion est ici.",
+     "w": [
+      "Un",
+      "prieten",
+      "al",
+      "lui",
+      "Ion",
+      "e",
+      "aici"
+     ],
+     "x": [
+      "a"
+     ]
+    },
+    {
+     "k": "order",
+     "fr": "Une amie de Maria est ici.",
+     "w": [
+      "O",
+      "prietenă",
+      "a",
+      "Mariei",
+      "e",
+      "aici"
+     ],
+     "x": [
+      "al"
+     ]
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Cartea e a lui Ion.",
+      "Paltonul e a lui Ion.",
+      "Telefonul e al Mariei."
+     ],
+     "bad": 1,
+     "fix": "Paltonul e al lui Ion.",
+     "why": "Palton est masculin : al."
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Un vecin al bunicii.",
+      "O fiică al vecinului.",
+      "Un frate al lui Andrei."
+     ],
+     "bad": 1,
+     "fix": "O fiică a vecinului.",
+     "why": "Fiică est féminin : a."
+    }
    ]
   },
   {
@@ -1522,6 +2398,57 @@
       "îl",
       "pe"
      ]
+    }
+   ],
+   "autrement": [
+    {
+     "k": "order",
+     "fr": "Le gâteau, je l’ai mangé.",
+     "w": [
+      "Tortul",
+      "l-am",
+      "mâncat"
+     ],
+     "x": [
+      "o"
+     ]
+    },
+    {
+     "k": "order",
+     "fr": "La soupe, c’est moi qui la fais.",
+     "w": [
+      "Ciorba",
+      "o",
+      "fac",
+      "eu"
+     ],
+     "x": [
+      "îl"
+     ]
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Cartea am citit-o.",
+      "Vinul îl beau rece.",
+      "Mașina l-am vândut."
+     ],
+     "bad": 2,
+     "fix": "Mașina am vândut-o.",
+     "why": "Mașină est féminin : -o derrière."
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Ciorba o fac eu.",
+      "Tortul o mănânc.",
+      "Pâinea o cumpăr."
+     ],
+     "bad": 1,
+     "fix": "Tortul îl mănânc.",
+     "why": "Tort est masculin : îl."
     }
    ]
   },
@@ -1603,6 +2530,61 @@
       "al"
      ]
     }
+   ],
+   "autrement": [
+    {
+     "k": "order",
+     "fr": "Deux amis de Ion sont ici.",
+     "w": [
+      "Doi",
+      "prieteni",
+      "ai",
+      "lui",
+      "Ion",
+      "sunt",
+      "aici"
+     ],
+     "x": [
+      "ale"
+     ]
+    },
+    {
+     "k": "order",
+     "fr": "Les clés sont à Maria.",
+     "w": [
+      "Cheile",
+      "sunt",
+      "ale",
+      "Mariei"
+     ],
+     "x": [
+      "ai"
+     ]
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Pantofii sunt ai lui Ion.",
+      "Cheile sunt ai Mariei.",
+      "Cărțile sunt ale Liliei."
+     ],
+     "bad": 1,
+     "fix": "Cheile sunt ale Mariei.",
+     "why": "Chei est féminin pluriel : ale."
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Doi veri ai Taniei.",
+      "Două prietene ai Mariei.",
+      "Niște cărți ale lui Ion."
+     ],
+     "bad": 1,
+     "fix": "Două prietene ale Mariei.",
+     "why": "Prietene est féminin pluriel : ale."
+    }
    ]
   },
   {
@@ -1683,6 +2665,56 @@
       "Ți-l",
       "O-ți"
      ]
+    }
+   ],
+   "autrement": [
+    {
+     "k": "order",
+     "fr": "Le stylo ? Je te le donne.",
+     "w": [
+      "Pixul?",
+      "Ți-l",
+      "dau"
+     ],
+     "x": [
+      "Ți-o"
+     ]
+    },
+    {
+     "k": "order",
+     "fr": "La clé ? Tu me la donnes ?",
+     "w": [
+      "Cheia?",
+      "Mi-o",
+      "dai"
+     ],
+     "x": [
+      "Mi-l"
+     ]
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Pixul? Ți-l dau.",
+      "Cheia? Mi-l dai.",
+      "Poza? Ți-o arăt."
+     ],
+     "bad": 1,
+     "fix": "Cheia? Mi-o dai.",
+     "why": "Cheie est féminin : o."
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Vinul? Ți-l aduc.",
+      "Cartea? I-l dau.",
+      "Telefonul? Mi-l dai?"
+     ],
+     "bad": 1,
+     "fix": "Cartea? I-o dau.",
+     "why": "Carte est féminin : o."
     }
    ]
   },
@@ -1768,7 +2800,53 @@
    "review": {
     "status": "doute",
     "note": "Niveau B2 : vérifier le naturel de « mi l-a dat » / « i l-am dat » à l’oral."
-   }
+   },
+   "autrement": [
+    {
+     "k": "order",
+     "fr": "Le stylo ? Il me l’a donné.",
+     "w": [
+      "Pixul?",
+      "Mi",
+      "l-a",
+      "dat"
+     ]
+    },
+    {
+     "k": "order",
+     "fr": "La recette ? Grand-mère me l’a donnée.",
+     "w": [
+      "Rețeta?",
+      "Mi-a",
+      "dat-o",
+      "bunica"
+     ]
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Cadoul? I l-am dat.",
+      "Poza? Mi-a trimis-o.",
+      "Cheia? Ți-am dat-l."
+     ],
+     "bad": 2,
+     "fix": "Cheia? Ți-am dat-o.",
+     "why": "Cheie est féminin : -o derrière."
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Vinul? Ți l-am adus.",
+      "Rețeta? I-am dat-o.",
+      "Pixul? Mi-a dat-l."
+     ],
+     "bad": 2,
+     "fix": "Pixul? Mi l-a dat.",
+     "why": "Masculin : l- devant (mi l-a)."
+    }
+   ]
   },
   {
    "id": "g.gp.1",
@@ -1860,12 +2938,61 @@
      ],
      "why": "caiet est neutre : trei caiete."
     }
+   ],
+   "autrement": [
+    {
+     "k": "order",
+     "fr": "J’ai deux téléphones.",
+     "w": [
+      "Am",
+      "două",
+      "telefoane"
+     ],
+     "x": [
+      "doi"
+     ]
+    },
+    {
+     "k": "order",
+     "fr": "Il y a trois chaises dans la chambre.",
+     "w": [
+      "Sunt",
+      "trei",
+      "scaune",
+      "în",
+      "cameră"
+     ]
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Un pahar, două pahare.",
+      "Un telefon, două telefoni.",
+      "Un scaun, două scaune."
+     ],
+     "bad": 1,
+     "fix": "Un telefon, două telefoane.",
+     "why": "Neutre : pluriel en -e."
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Un caiet, două caiete.",
+      "Un loc, două locuri.",
+      "Un hotel, două hoteli."
+     ],
+     "bad": 2,
+     "fix": "Un hotel, două hoteluri.",
+     "why": "Hotel → hoteluri."
+    }
    ]
   },
   {
    "id": "g.gp.2",
    "lesson": "gram.noms.genres-pluriels",
-   "title": "Le pluriel : -i, -e ou -i, -e ou -uri",
+   "title": "Le pluriel : -e, -i ou -uri",
    "barza": "Une seule idée : masculin -i, féminin -e ou -i, neutre -e ou -uri. Un vecin, deux voisins : doi vecini.",
    "show": [
     {
@@ -1951,6 +3078,58 @@
       "hoteli"
      ],
      "why": "hotel → hoteluri."
+    }
+   ],
+   "autrement": [
+    {
+     "k": "order",
+     "fr": "Il y a deux maisons dans la rue.",
+     "w": [
+      "Sunt",
+      "două",
+      "case",
+      "pe",
+      "stradă"
+     ],
+     "x": [
+      "doi"
+     ]
+    },
+    {
+     "k": "order",
+     "fr": "J’achète deux livres.",
+     "w": [
+      "Cumpăr",
+      "două",
+      "cărți"
+     ],
+     "x": [
+      "doi"
+     ]
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Două case, trei locuri.",
+      "Doi vecini, două surori.",
+      "Două carte, doi frați."
+     ],
+     "bad": 2,
+     "fix": "Două cărți, doi frați.",
+     "why": "Carte → cărți."
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Trei locuri libere.",
+      "Două soră.",
+      "Doi vecini noi."
+     ],
+     "bad": 1,
+     "fix": "Două surori.",
+     "why": "Soră → surori."
     }
    ]
   },
@@ -2044,6 +3223,63 @@
      ],
      "why": "pâine est féminin : o."
     }
+   ],
+   "autrement": [
+    {
+     "k": "order",
+     "fr": "L’homme qui parle est mon frère.",
+     "w": [
+      "Omul",
+      "care",
+      "vorbește",
+      "e",
+      "fratele",
+      "meu"
+     ],
+     "x": [
+      "pe"
+     ]
+    },
+    {
+     "k": "order",
+     "fr": "La soupe que je fais est bonne.",
+     "w": [
+      "Ciorba",
+      "pe",
+      "care",
+      "o",
+      "fac",
+      "e",
+      "bună"
+     ],
+     "x": [
+      "îl"
+     ]
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Fata care cântă e verișoara mea.",
+      "Omul care îl văd e vecinul.",
+      "Cartea pe care o citesc e bună."
+     ],
+     "bad": 1,
+     "fix": "Omul pe care îl văd e vecinul.",
+     "why": "« Que » = pe care + îl / o."
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Fratele pe care îl aștept vine.",
+      "Mașina pe care o văd e nouă.",
+      "Femeia care o cunosc e profesoară."
+     ],
+     "bad": 2,
+     "fix": "Femeia pe care o cunosc e profesoară.",
+     "why": "« Que » = pe care + o."
+    }
    ]
   },
   {
@@ -2135,6 +3371,63 @@
       "cui",
       "ce"
      ]
+    }
+   ],
+   "autrement": [
+    {
+     "k": "order",
+     "fr": "La ville où j’habite est belle.",
+     "w": [
+      "Orașul",
+      "în",
+      "care",
+      "locuiesc",
+      "e",
+      "frumos"
+     ],
+     "x": [
+      "cu"
+     ]
+    },
+    {
+     "k": "order",
+     "fr": "La femme avec qui je parle est ma voisine.",
+     "w": [
+      "Femeia",
+      "cu",
+      "care",
+      "vorbesc",
+      "e",
+      "vecina",
+      "mea"
+     ],
+     "x": [
+      "în"
+     ]
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Casa în care locuiesc e veche.",
+      "Omul în care vorbesc e vecin.",
+      "Filmul despre care vorbim e nou."
+     ],
+     "bad": 1,
+     "fix": "Omul cu care vorbesc e vecin.",
+     "why": "« Avec qui » = cu care."
+    },
+    {
+     "k": "error",
+     "fr": "Une de ces phrases est fausse. Touche-la.",
+     "s": [
+      "Copilul căruia îi dau cartea.",
+      "Fata căruia îi scriu.",
+      "Băiatul căruia îi spun adevărul."
+     ],
+     "bad": 1,
+     "fix": "Fata căreia îi scriu.",
+     "why": "Féminin : căreia."
     }
    ]
   }

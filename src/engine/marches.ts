@@ -7,15 +7,19 @@
 // Logique pure, testée dans tests/marches.test.ts.
 import type { AllyId } from './journey'
 import type { VerbItem } from './content-types'
-import { slots, PERSONS, TENSE_BY_ID, type TenseId } from './conj'
+import { slots, PERSONS, TENSES, TENSE_BY_ID, type TenseId } from './conj'
 import { gradeText, shuffle, type Rng, type Verdict } from './quiz'
 
-export type Phase = 'aide' | 'choix' | 'taper'
+export type Phase = 'aide' | 'choix' | 'taper' | 'autre'
 /** Phase de chaque exercice d'une marche, dans l'ordre. */
 export const PHASES: Phase[] = ['aide', 'aide', 'choix', 'choix', 'taper', 'taper']
 export const MARCHE_SIZE = PHASES.length
 /** Marche réussie (elle ne revient plus) à partir de ce nombre de réponses justes du premier coup. */
 export const MARCHE_PASS = 4
+/** Exercices « Autrement » (formats variés) ajoutés après les 6 exercices à trou (choix de Léo, 2026-12-18, option A). */
+export const AUTRE_SIZE = 4
+/** Réussites du premier coup nécessaires : les deux tiers des exercices (4 sur 6, 7 sur 10). */
+export const passFor = (total: number) => Math.ceil((total * 2) / 3)
 
 /** Une ligne de la carte « En une phrase » : `hi` est mis en valeur ; `from` affiche « from → ro ». */
 export interface ShowRow { ro: string; fr: string; hi?: string; from?: string }
@@ -36,6 +40,11 @@ export interface GramEx {
   why?: string
 }
 
+/** Exercice « Autrement » de grammaire : remettre en ordre, ou trouver la phrase fausse. */
+export type GramAutre =
+  | { k: 'order'; fr: string; /** Mots dans le bon ordre. */ w: string[]; /** Mots en trop. */ x?: string[]; /** Autres ordres acceptés. */ alt?: string[][]; why?: string }
+  | { k: 'error'; fr: string; /** Trois phrases, une seule fausse. */ s: [string, string, string]; /** Indice de la phrase fausse. */ bad: 0 | 1 | 2; /** La phrase corrigée. */ fix: string; why?: string }
+
 export interface GramMarche {
   id: string
   /** Leçon de grammaire concernée (pour « Revoir la leçon »). */
@@ -48,6 +57,8 @@ export interface GramMarche {
   /** Coup de pouce, montré à chaque erreur. */
   tip: string
   exercises: GramEx[]
+  /** 4 exercices « Autrement » après les 6 à trou. */
+  autrement?: GramAutre[]
   review?: { status: 'ok' | 'doute' | 'natif-requis'; note?: string }
 }
 
@@ -89,6 +100,14 @@ export interface MarcheQ {
   exercise: string
   /** Question déjà ratée une fois (remise en fin de marche). */
   retry?: boolean
+  /** Format « Autrement » (absent = trou à remplir). */
+  kind?: 'order' | 'error' | 'tense' | 'table'
+  /** Remets en ordre : tuiles mélangées (mots en trop compris). */
+  tiles?: string[]
+  /** Tableau : toutes les cases ; les cases à remplir ont `blank`. */
+  cells?: { person: string; form: string; accepted: string[]; blank: boolean }[]
+  /** Texte montré comme bonne réponse (absent = la phrase à trou remplie). */
+  solution?: string
 }
 
 export const fill = (ro: string, a: string) => ro.replace('___', a)
@@ -96,6 +115,21 @@ export const fill = (ro: string, a: string) => ro.replace('___', a)
 // ————— Grammaire —————
 
 export function gramQuestions(m: GramMarche, rng: Rng): MarcheQ[] {
+  const base = gramGaps(m, rng)
+  const autre = (m.autrement ?? []).slice(0, AUTRE_SIZE).map((e, i): MarcheQ => {
+    const key = `${m.id}#a${i}`
+    const common = { key, phase: 'autre' as Phase, itemId: `marche:${m.id}#a${i}`, exercise: 'gram:marche', why: e.why }
+    if (e.k === 'order') {
+      const answer = e.w.join(' ')
+      return { ...common, kind: 'order', fr: e.fr, ro: '', answer, accepted: [answer, ...(e.alt ?? []).map((a) => a.join(' '))], tiles: shuffle([...e.w, ...(e.x ?? [])], rng), speak: answer, solution: answer }
+    }
+    const bad = e.s[e.bad]
+    return { ...common, kind: 'error', fr: e.fr, ro: '', answer: bad, accepted: [bad], choices: shuffle([...e.s], rng), speak: e.fix, solution: e.fix }
+  })
+  return [...base, ...autre]
+}
+
+function gramGaps(m: GramMarche, rng: Rng): MarcheQ[] {
   return m.exercises.slice(0, MARCHE_SIZE).map((e, i) => {
     const phase = PHASES[i]
     const wrong = phase === 'aide' ? e.w.slice(0, 1) : phase === 'choix' ? e.w.slice(0, 2) : []
@@ -178,7 +212,7 @@ export function conjQuestions(m: ConjMarche, verbs: Map<string, VerbItem>, rng: 
   // Toutes les paires verbe × personne, mélangées, puis reprises en boucle jusqu'à 6 questions.
   const pairs = shuffle(vs.flatMap((v) => m.persons.map((p) => ({ v, p }))), rng)
   const tense = TENSE_BY_ID[m.tense]
-  return PHASES.map((phase, i) => {
+  const gaps = PHASES.map((phase, i) => {
     const { v, p } = pairs[i % pairs.length]
     const forms = conjForms(v, m)
     const cur = forms[p]
@@ -200,6 +234,61 @@ export function conjQuestions(m: ConjMarche, verbs: Map<string, VerbItem>, rng: 
       exercise: `conj-marche:${m.tense}`,
     }
   })
+  return [...gaps, ...conjAutre(m, vs, rng)]
+}
+
+/** Les 4 exercices « Autrement » de conjugaison, construits à partir des formes du pack : temps en contexte, tableau à compléter. */
+function conjAutre(m: ConjMarche, vs: VerbItem[], rng: Rng): MarcheQ[] {
+  const out: MarcheQ[] = []
+  for (let i = 0; i < AUTRE_SIZE; i++) {
+    const v = vs[i % vs.length]
+    const wantTense = i % 2 === 0
+    const q = (wantTense && conjTenseQ(m, v, i, rng)) || conjTableQ(m, v, i, rng)
+    out.push(q)
+  }
+  return out
+}
+
+/** Phrase conjuguée à reconnaître : quel temps ? Seulement si la forme ne se confond avec aucun autre temps proposé. */
+function conjTenseQ(m: ConjMarche, v: VerbItem, i: number, rng: Rng): MarcheQ | undefined {
+  if (m.tense === 'imperativ') return undefined
+  const forms = conjForms(v, m)
+  const p = m.persons[(i + 1) % m.persons.length]
+  const cur = forms[p]
+  if (!cur) return undefined
+  const subject = `${PRONOUN[cur.person] ?? cur.person} `
+  const sentence = `${subject}${cur.form}`
+  const norm = (x: string) => x.toLowerCase()
+  const others = TENSES.filter((t) => t.id !== m.tense && t.id !== 'imperativ')
+    .filter((t) => {
+      const sl = slots(v, t.id)
+      return sl.length > 0 && !sl.some((s) => s.accepted.some((a) => norm(a) === norm(cur.form)))
+    })
+  if (others.length < 2) return undefined
+  const label = TENSE_BY_ID[m.tense].label
+  const wrong = shuffle(others, rng).slice(0, 2).map((t) => t.label)
+  return {
+    key: `${m.id}#a${i}`, phase: 'autre', kind: 'tense',
+    fr: `${v.inf} (${v.fr})`, ro: sentence, answer: label, accepted: [label],
+    choices: shuffle([label, ...wrong], rng), speak: sentence, solution: label,
+    why: `« ${sentence} » est au ${TENSE_BY_ID[m.tense].au}.`,
+    itemId: v.id, exercise: `conj-marche:${m.tense}`,
+  }
+}
+
+/** Tableau du temps avec 2 cases vides (parmi les personnes de la marche). */
+function conjTableQ(m: ConjMarche, v: VerbItem, i: number, rng: Rng): MarcheQ {
+  const all = conjForms(v, m)
+  const pool = [...new Set(m.persons.filter((p) => all[p]))]
+  const blanks = new Set(shuffle(pool, rng).slice(0, 2))
+  const cells = all.map((c, k) => ({ person: c.person, form: c.form, accepted: [...new Set(c.accepted)], blank: blanks.has(k) }))
+  const solution = cells.filter((c) => c.blank).map((c) => c.form).join(' · ')
+  return {
+    key: `${m.id}#a${i}`, phase: 'autre', kind: 'table',
+    fr: `${v.inf} (${v.fr})`, ro: '', label: m.key === 'viitorO' ? 'futur avec « o să »' : TENSE_BY_ID[m.tense].au,
+    answer: cells.filter((c) => c.blank).map((c) => c.form).join('|'), accepted: [], cells, speak: solution.replace(' · ', ', '), solution,
+    itemId: v.id, exercise: `conj-marche:${m.tense}`,
+  }
 }
 
 // ————— Déroulé —————
@@ -212,6 +301,12 @@ export function startRun(qs: MarcheQ[]): MarcheRun {
 
 /** Corrige une réponse (choix ou saisie ; « presque » = diacritiques oubliés, accepté). */
 export function gradeMarche(q: MarcheQ, answer: string): Verdict {
+  if (q.kind === 'table') {
+    const blanks = (q.cells ?? []).filter((c) => c.blank)
+    const given = answer.split('|')
+    const vs = blanks.map((c, i) => gradeText(given[i] ?? '', c.accepted))
+    return vs.includes('faux') ? 'faux' : vs.includes('presque') ? 'presque' : 'juste'
+  }
   if (q.choices) return answer === q.answer ? 'juste' : 'faux'
   return gradeText(answer, q.accepted)
 }
@@ -232,11 +327,11 @@ export function answerRun(r: MarcheRun, v: Verdict): MarcheRun {
   }
 }
 
-/** Étape de l'échelle (Regarder, Avec aide, Tout seul, Bravo) pour l'en-tête. */
-export function ladderStep(q: MarcheQ | undefined, intro: boolean): 0 | 1 | 2 | 3 {
+/** Étape de l'échelle (Regarder, Avec aide, Tout seul, Autrement, Bravo) pour l'en-tête. */
+export function ladderStep(q: MarcheQ | undefined, intro: boolean): 0 | 1 | 2 | 3 | 4 {
   if (intro) return 0
-  if (!q) return 3
-  return q.phase === 'aide' ? 1 : 2
+  if (!q) return 4
+  return q.phase === 'aide' ? 1 : q.phase === 'autre' ? 3 : 2
 }
 
 /** Prochaine marche à faire : la première pas encore réussie, dans l'ordre du fichier. */
@@ -264,6 +359,20 @@ export function checkMarches(file: MarchesFile, opts: { lessons: Set<string>; ve
     if (!opts.lessons.has(m.lesson)) errs.push(`${m.id} : leçon inconnue ${m.lesson}`)
     if (m.exercises.length !== MARCHE_SIZE) errs.push(`${m.id} : ${m.exercises.length} exercices au lieu de ${MARCHE_SIZE}`)
     for (const r of m.show) if (r.hi && !r.ro.includes(r.hi)) errs.push(`${m.id} : « ${r.hi} » absent de « ${r.ro} »`)
+    const au = m.autrement ?? []
+    if (au.length !== AUTRE_SIZE) errs.push(`${m.id} : ${au.length} exercices « Autrement » au lieu de ${AUTRE_SIZE}`)
+    au.forEach((e, i) => {
+      const id = `${m.id}#a${i}`
+      if (e.k === 'order') {
+        if (e.w.length < 3) errs.push(`${id} : moins de 3 mots`)
+        if ((e.x ?? []).some((x) => e.w.includes(x))) errs.push(`${id} : mot en trop déjà dans la phrase`)
+        for (const a of e.alt ?? []) if ([...a].sort().join() !== [...e.w].sort().join()) errs.push(`${id} : un autre ordre n'a pas les mêmes mots`)
+      } else {
+        if (new Set(e.s).size !== 3) errs.push(`${id} : phrases en double`)
+        if (e.s[e.bad] === e.fix) errs.push(`${id} : la phrase corrigée est identique à la fausse`)
+        if (e.s.some((x, k) => k !== e.bad && x === e.fix)) errs.push(`${id} : la correction est déjà dans les phrases justes`)
+      }
+    })
     m.exercises.forEach((e, i) => {
       if (e.ro.split('___').length !== 2) errs.push(`${m.id}#${i} : il faut un seul trou ___`)
       const w = e.w.map((x) => x.toLowerCase())
