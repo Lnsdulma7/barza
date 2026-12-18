@@ -58,7 +58,7 @@
       {/each}
     </div>
     <div class="spacer"></div>
-    <button class="btn block big" onclick={start}>Commencer · 12 exercices</button>
+    <button class="btn block big braise" onclick={start}>Commencer · 12 exercices</button>
     <span class="muted s13 center">Ça compte dans ton objectif du jour, comme une session.</span>
   {:else}
     <SubHead title="Fête inconnue" back="#/accueil" />

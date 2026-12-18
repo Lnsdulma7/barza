@@ -83,7 +83,7 @@
     </div>
   </fieldset>
 
-  <button class="btn block big-btn" disabled={!canStart} onclick={start}>Lancer le quiz</button>
+  <button class="btn block big-btn braise" disabled={!canStart} onclick={start}>Lancer le quiz</button>
 </div>
 
 <style>

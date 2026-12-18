@@ -53,6 +53,9 @@
     later(look === 'boss' ? 1700 : 1500, () => onopened(c))
   }
 
+  /** Ouvrir depuis un bouton de la page (« Ouvrir le coffre »), comme si on touchait le coffre. */
+  export function ouvrirCoffre() { void open() }
+
   async function open() {
     if (phase !== 'ferme') return
     phase = 'secoue'

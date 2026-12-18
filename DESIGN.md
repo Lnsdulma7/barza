@@ -47,12 +47,12 @@ components:
   button-primary:
     backgroundColor: "{colors.accent-btn}"
     textColor: "#ffffff"
-    rounded: "{rounded.lg}"
+    rounded: "{rounded.pill}"
     height: "56px"
   button-secondary:
-    backgroundColor: "{colors.surface-2}"
+    backgroundColor: "transparent"
     textColor: "{colors.text}"
-    rounded: "{rounded.lg}"
+    rounded: "{rounded.pill}"
     height: "56px"
   card:
     backgroundColor: "{colors.surface}"
@@ -122,28 +122,32 @@ Palette « Broderie » : bruns chauds, rouge corail et ocre. Le thème de base e
 Mobile d'abord, une colonne, usage à une main. Barre d'onglets en bas de 64 px (4 onglets). Cartes avec 16 px de marge intérieure. Le bandeau de retour tient compte de la zone sûre du bas d'écran.
 
 ## Elevation & Depth
-Relief doux et chaud, sans contours. Les cartes portent une ombre large et sombre (`0 1px 1px rgba(0,0,0,.2), 0 14px 28px -14px rgba(0,0,0,.7)`). Les boutons ont un relief net : une lèvre de 4 px de leur propre teinte, plus sombre, sans halo ni reflet. Le bandeau flotte avec une ombre plus profonde.
+Plat et net (Plat moderne, 2026-12-18) : boutons sans ombre, cartes avec un filet fin de 1 px et sans ombre. Seul le bandeau de retour garde une ombre, pour flotter au-dessus du contenu.
 
 ### Named Rules
-**The No Outline Rule.** Pas de contour autour des cartes, tuiles, encadrés et choix : la profondeur vient de l'ombre et du fond. Restent permis : les filets de séparation de 1 px dans une liste, l'anneau de focus, les champs de saisie, les petites cases à cocher et les cadres achetés à la boutique.
+**The Thin Line Rule** (Plat moderne, 2026-12-18). Cartes, choix et lettres portent un filet fin (1 px) au lieu d'une ombre. Jamais de contour coloré : la couleur d'un verdict reste dans le fond. Restent permis : les filets de séparation de 1 px dans une liste, l'anneau de focus, les champs de saisie, les petites cases à cocher et les cadres achetés à la boutique.
 
 **Sélection.** Un choix sélectionné se montre par un fond plus clair teinté d'ocre (`--sel-bg`) et, si utile, une coche ; jamais par un contour. Un encadré à mettre en avant prend un fond légèrement teinté, jamais une barre de couleur à gauche.
 
 ## Shapes
-Trois arrondis : **10 px** pour les petits éléments (icônes, champs, puces carrées), **18 px** pour les cartes et tuiles (16 px pour les boutons, choix de la v0.24), **pilule** pour les pastilles et interrupteurs ; 28 px réservé au bandeau de retour. La **frise brodée** (8 px de haut, damier rouge et ocre) sert de séparateur signature ; la boutique en propose des variantes (vigne, étoile, épis). Chaque thème garde deux couleurs de frise distinctes (`--frise-a`, `--frise-b`) : en Vară, l'ocre étant égal à l'accent, la frise prend un brun.
+Trois arrondis : **10 px** pour les petits éléments (icônes, champs, puces carrées), **18 px** pour les cartes et tuiles, **20 px** pour les choix de réponse, **pilule** pour les boutons, lettres, mots à remettre, pastilles et interrupteurs ; 28 px pour le bandeau de retour et les grands boutons de la Session du jour. La **frise brodée** (8 px de haut, damier rouge et ocre) sert de séparateur signature ; la boutique en propose des variantes (vigne, étoile, épis). Chaque thème garde deux couleurs de frise distinctes (`--frise-a`, `--frise-b`) : en Vară, l'ocre étant égal à l'accent, la frise prend un brun.
 
 ## Components
 ### Buttons
-**Relief net** (choisi par Léo le 2026-12-16). Principal : couleur pleine rouge bouton, texte blanc gras, 56 px de haut minimum, 16 px d'arrondi, lèvre de 4 px de la même teinte en plus sombre. Au toucher, il s'enfonce de 3 px et la lèvre se réduit. Pas de halo, pas de reflet, pas de dégradé. Secondaire : étoffe claire un peu éclaircie, texte lin, même lèvre en brun sombre. Désactivé : un seul aspect (fond étoffe claire, texte éteint, sans relief). Un message ne s'affiche jamais dans un bouton désactivé.
+**Plat moderne** (choisi par Léo le 2026-12-18, remplace le Relief net). Principal : pilule pleine rouge bouton (999 px d'arrondi), texte blanc gras, 56 px de haut minimum, aucune ombre, aucun reflet, aucun dégradé. Secondaire : fond transparent, contour de 1,5 px couleur du texte. Désactivé : un seul aspect (fond étoffe claire, texte éteint). Un message ne s'affiche jamais dans un bouton désactivé.
 
 **The One Button Rule.** Un seul composant `.btn` : les écrans ne lui ajoutent ni ombre ni état désactivé à eux.
 
-**Reflet.** Seulement sur une action qui rapporte (coffre, défi de boss, jeu bonus), un par écran, 3 passages puis plus rien, coupé par la réduction des animations.
+**Réaction au toucher** (`ui/fx/press.ts`, règles dans `engine/press-fx.ts`) :
+- **Braise** : classe `braise` sur un bouton qui fait entrer dans une activité ou ouvre une récompense, au plus un par écran. Lueur rougeoyante sous le doigt, puis éclat, halo et braises au relâché. Son « Verre chantant » (`data-fx="recompense"` ajoute une quinte) et vibration de 18 ms. « Continuer » du bandeau n'en porte jamais (trop fréquent).
+- **Pli de papier** : tous les autres `.btn`. Le bouton s'incline vers le doigt puis se déplie, arête de lumière et facettes qui s'envolent. Sans son.
+- **Lueur** : lettres, choix et mots à remettre. Petite lueur sous le doigt, sans son.
+- `data-fx="aucun"` coupe l'effet. Animations réduites : léger assombrissement seulement, le son reste.
 
-**Son et vibration.** Aucun son ni vibration au simple toucher d'un bouton. Ils sont réservés aux verdicts et aux moments forts (bonne réponse, paire, cœur perdu, combo, boss, étape, coffre).
+**Son et vibration.** Aucun son ni vibration au toucher, sauf sur les boutons Braise. Le reste est réservé aux verdicts et aux moments forts.
 
 ### Cards
-Fond étoffe (#221b17), 18 px d'arrondi, 16 px de marge, ombre douce, aucun contour.
+Fond étoffe (#221b17), 18 px d'arrondi, 16 px de marge, filet fin de 1 px (`--card-line`), sans ombre.
 
 ### Lists
 Les écrans de navigation (Profil « Mon carnet », Réviser) utilisent une liste simple : une carte, des lignes de 64 px séparées par un filet, une icône pixel dans un carré étoffe claire, un titre gras, une ligne d'aide, un chevron. Pas de grille de tuiles identiques.

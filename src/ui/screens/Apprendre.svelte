@@ -72,9 +72,9 @@
         {#if r.lesson.teaser}<span lang="ro" class="teaser">{r.lesson.teaser}</span>{/if}
         <span class="why muted">{r.reason}</span>
         {#if $ctx?.progress.get(r.lesson.id)?.state === 'arevoir'}
-          <button class="btn block go" onclick={() => go('apprendre', `grammaire/rappel/${encodeURIComponent(r.lesson.id)}`)}>Réviser · 3 exercices</button>
+          <button class="btn block go braise" onclick={() => go('apprendre', `grammaire/rappel/${encodeURIComponent(r.lesson.id)}`)}>Réviser · 3 exercices</button>
         {:else}
-          <button class="btn block go" onclick={() => go('apprendre', `grammaire/lecon/${encodeURIComponent(r.lesson.id)}`)}>
+          <button class="btn block go braise" onclick={() => go('apprendre', `grammaire/lecon/${encodeURIComponent(r.lesson.id)}`)}>
             Commencer · {lessonMinutes(r.lesson)} min
           </button>
         {/if}

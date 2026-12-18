@@ -67,7 +67,7 @@
 
   <div class="grow"></div>
   {#if unlocked}
-    <button class="btn block cj-big" onclick={fight}>Affronter le boss</button>
+    <button class="btn block cj-big braise" onclick={fight}>Affronter le boss</button>
   {:else}
     <button class="btn block cj-big" onclick={trainFirst}>S'entraîner sur les irréguliers</button>
   {/if}

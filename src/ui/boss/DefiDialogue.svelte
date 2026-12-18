@@ -35,7 +35,7 @@
   <div class="grow"></div>
   <div class="foot">
     <div class="barza"><Cigogne humeur={sup ? 'fiere' : 'surprise'} taille={92} /></div>
-    <button class="btn block go" onclick={onstart}>Au combat !</button>
+    <button class="btn block go braise" onclick={onstart}>Au combat !</button>
   </div>
 </div>
 
