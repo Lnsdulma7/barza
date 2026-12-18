@@ -1,176 +1,277 @@
 <script lang="ts">
-  // A1 · Le voyage, version « tableau en tuiles » (maquette M3, lot 21, VALIDÉE le 2026-12-13) :
-  // la ville en cours en grand, puis le super boss, les souvenirs du frère, l'itinéraire, la ville suivante,
-  // les boss d'Apprendre et l'allié de l'étape. Histoire A « Le nid vide ».
+  // A1 · Ta route, version « Sentier plié » (choisie par Léo le 2026-12-18, planche « Ta route en cheminement ») :
+  // un chemin en S qui part de Chișinău en haut et descend ville après ville jusqu'à Ungheni, comme un chemin de
+  // leçons. Chaque ville a sa bande de couleur collée en haut ; ses étapes sont en papier plié ; Barza se tient à
+  // côté de l'étape « À toi ! ». La page s'ouvre sur ta position, un bouton y ramène. Règles : engine/route-chemin.ts.
   import { liveQuery } from 'dexie'
+  import { onMount, tick } from 'svelte'
   import { db } from '../../db/db'
   import { ALLIES, STAGES } from '../../db/journey-data'
   import { QUETE } from '../../db/quete-data'
+  import { readInventory } from '../../db/objets-data'
   import { GRAM_BOSS_BY_ID } from '../../engine/boss'
   import { CONJ_BOSS_TEMPS_BY_ID } from '../../engine/conj-boss'
-  import { cityOf, openStageIndex, souvenirsFound, superBossAchievement } from '../../engine/quete'
+  import { buildPath, xpMissing, type PathCity, type PathNode } from '../../engine/route-chemin'
   import Cigogne from '../Cigogne.svelte'
   import SubHead from '../progress/SubHead.svelte'
-  import { allySprite, bossSprite } from './assets'
-  import Decor from './Decor.svelte'
+  import SonIcone from '../SonIcone.svelte'
+  import { allySprite, bossSprite, speakAlly } from './assets'
+  import { CITY_COL, glyph, paperNode } from './papier'
   import { fmt, journeyLive } from './store'
 
   const j = journeyLive()
   const ach = liveQuery(() => db.achievements.toArray())
-  let p = $derived($j?.journey)
-  let beaten = $derived(new Set(QUETE.cities.filter((c) => ($ach ?? []).some((a) => a.id === superBossAchievement(c.superBoss.id))).map((c) => c.superBoss.id)))
-  // La ville ouverte : l'XP de l'étape ET le super boss de la précédente (VALIDÉ le 2026-12-13).
-  let cur = $derived(p ? openStageIndex(QUETE, p.index, beaten) : 0)
-  let xpOk = $derived(!!p && (cur >= STAGES.length - 1 || p.index > cur))
-  let stage = $derived(STAGES[cur])
-  let next = $derived(STAGES[cur + 1])
-  let city = $derived(cityOf(QUETE, stage?.id ?? ''))
-  let souv = $derived(new Set(souvenirsFound(QUETE, beaten)))
-  let retrouve = $derived(beaten.has(QUETE.cities[QUETE.cities.length - 1].superBoss.id))
-  let apprendreRoute = $derived(!city ? undefined : CONJ_BOSS_TEMPS_BY_ID.has(city.apprendreBoss.id) ? `apprendre/conjugaisons/boss-temps/${city.apprendreBoss.id}` : GRAM_BOSS_BY_ID.has(city.apprendreBoss.id) ? `apprendre/grammaire/boss/${city.apprendreBoss.id}` : undefined)
-  let who = $derived(stage ? ALLIES.get(stage.greeting.ally) : undefined)
+  const inv = liveQuery(() => readInventory())
+
+  const bossRoute = (id: string) =>
+    STAGES.find((s) => s.boss.id === id)?.boss.route ??
+    (GRAM_BOSS_BY_ID.has(id) ? `apprendre/grammaire/boss/${id}` : CONJ_BOSS_TEMPS_BY_ID.has(id) ? `apprendre/conjugaisons/boss-temps/${id}` : undefined)
+
+  let xp = $derived($j?.xp ?? 0)
+  let model = $derived($j && $ach && $inv ? buildPath({
+    stages: STAGES, quete: QUETE, xp,
+    achievements: new Set($ach.map((a) => a.id)),
+    chests: new Set($inv.coffres.map((c) => c.key)),
+    bossRoute,
+  }) : undefined)
+
+  // Le chemin ondule : décalage horizontal de chaque étape (en unités de 92 px), continu d'une ville à l'autre.
+  const OFF = [0, 0.55, 0.95, 0.55, 0, -0.55, -0.95, -0.55]
+  const DX = 92
+  const PALE = '#cfc4b0'
+  const radius = (n: PathNode) => (n.kind === 'super' ? 42 : n.bossId ? 34 : 30)
+  const step = (n: PathNode) => (n.kind === 'super' ? 124 : 116)
+
+  interface Placed { n: PathNode; x: number; y: number; r: number }
+  function place(c: PathCity, start: number): { items: Placed[]; h: number } {
+    let y = 64
+    const items = c.nodes.map((n, k) => {
+      if (n.kind === 'super') y += 22
+      const p = { n, x: OFF[(start + k) % 8], y, r: radius(n) }
+      y += step(n)
+      return p
+    })
+    return { items, h: y - 40 }
+  }
+  let layout = $derived.by(() => {
+    if (!model) return []
+    let g = 0
+    return model.cities.map((c) => { const l = place(c, g); g += c.nodes.length; return { c, ...l } })
+  })
+
+  function colorOf(c: PathCity, n: PathNode): string {
+    if (n.state === 'locked' || n.state === 'soon') return PALE
+    if (n.kind === 'super') return '#b23827'
+    if (n.kind === 'finale') return '#c9962e'
+    if (n.kind === 'coffre') return '#d08a2a'
+    return CITY_COL[c.stage.id] ?? '#c4402f'
+  }
+  const glyphOf = (n: PathNode) => (n.state === 'locked' ? 'cadenas' : n.kind === 'arrivee' ? 'parle' : n.kind === 'culture' ? 'livre' : n.kind === 'coffre' ? 'coffre' : 'nid')
+  // Le fil est cousu jusqu'à l'étape « À toi ! » : les étapes faites et celles « bientôt » ne l'arrêtent pas.
+  const passed = (n: PathNode) => n.state === 'done' || (n.state === 'soon' && n.key !== model?.current)
+  const sides = (n: number) => (n === 0 ? 1 : n > 0 ? -1 : 1)
+  const curve = (a: Placed, b: Placed) => `M${a.x * DX} ${a.y} C${a.x * DX} ${a.y + 52} ${b.x * DX} ${b.y - 52} ${b.x * DX} ${b.y}`
+
+  // Fiche d'étape ouverte au toucher (une seule à la fois).
+  let openKey = $state<string | null>(null)
+  function toggle(key: string, e: Event) { e.stopPropagation(); openKey = openKey === key ? null : key }
+
+  // Ouverture sur ta position ; bouton pour y revenir quand elle sort de l'écran.
+  let fab = $state<'' | 'up' | 'down'>('')
+  const curEl = () => document.querySelector<HTMLElement>('.route .nd.cur')
+  function toCur(smooth: boolean) {
+    const el = curEl()
+    if (!el) return
+    const r = el.getBoundingClientRect()
+    const reduce = document.documentElement.classList.contains('reduce-motion') || matchMedia('(prefers-reduced-motion: reduce)').matches
+    scrollTo({ top: scrollY + r.top - innerHeight * 0.42, behavior: smooth && !reduce ? 'smooth' : 'auto' })
+  }
+  function onScroll() {
+    const el = curEl()
+    if (!el) { fab = ''; return }
+    const r = el.getBoundingClientRect()
+    fab = r.bottom < 70 ? 'up' : r.top > innerHeight - 90 ? 'down' : ''
+  }
+  let placed = false
+  $effect(() => {
+    if (model && !placed) { placed = true; tick().then(() => { toCur(false); onScroll() }) }
+  })
+  onMount(() => {
+    const close = () => (openKey = null)
+    addEventListener('scroll', onScroll, { passive: true })
+    addEventListener('click', close)
+    return () => { removeEventListener('scroll', onScroll); removeEventListener('click', close) }
+  })
 </script>
 
-<section class="voyage">
-  <SubHead over="Accueil" title="Sur la piste de {QUETE.story.brother}" back="#/accueil" />
+<section class="route">
+  <SubHead over="Accueil" title="Ta route" subtitle="Sur la piste de {QUETE.story.brother}" back="#/accueil" />
+  {#if model && $j}
+    <div class="chips">
+      <span class="chip">{fmt(xp)} XP</span>
+      <span class="chip sv" aria-label="Souvenirs du frère : {model.souvenirs} sur 8">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M20 4C11 4 6 10 5 19"/><path d="M20 4c0 8-6 12-12 12"/></svg>
+        {model.souvenirs}/8 souvenirs
+      </span>
+    </div>
 
-  {#if p && $j && stage && city}
-    <div class="grid">
-      <!-- Ville en cours -->
-      <a class="tile hero" href="#/accueil/etape/{stage.id}" aria-label="{stage.name}, étape {cur + 1} sur {STAGES.length} : continuer">
-        <div class="scene"><Decor ville={stage.id} /></div>
-        <div class="stork"><Cigogne humeur="contente" taille={74} /></div>
-        <span class="chip">Étape {cur + 1} sur {STAGES.length}</span>
-        <div class="heroTxt">
-          <span class="city">{stage.name}</span>
-          <span class="sm">{p.next ? `${fmt($j.xp)} / ${fmt(p.next.xp)} XP` : `${fmt($j.xp)} XP`}</span>
-          <span class="go">Continuer</span>
-        </div>
-      </a>
-
-      {#if retrouve}
-        <div class="tile finale" role="status">
-          <span class="kick red">Retrouvailles</span>
-          <div class="fr"><Cigogne humeur="fiere" taille={56} /><p><b>{QUETE.story.brother}</b> : « {QUETE.story.finale.ro} »<br /><i>{QUETE.story.finale.fr}</i></p></div>
-        </div>
-      {/if}
-
-      <!-- Super boss -->
-      <div class="tile sup">
-        <span class="kick red">Super boss</span>
-        <img class="px" src={bossSprite(city.superBoss.id)} alt={city.superBoss.name} width="64" height="69" />
-        <span><b class="nm">{city.superBoss.name}</b><span class="sm muted">garde : {city.superBoss.place}</span></span>
-        {#if beaten.has(city.superBoss.id)}<a class="tag ok" href="#/accueil/superboss/{city.superBoss.id}" aria-label="Vaincu. Revanche d’honneur contre {city.superBoss.name}">vaincu · revanche</a>
-        {:else if xpOk}<a class="fight btn braise" href="#/accueil/superboss/{city.superBoss.id}" aria-label="Défier {city.superBoss.name}">Défier</a>
-        {:else}<span class="tag">dès {fmt(next?.xp ?? 0)} XP</span>{/if}
-      </div>
-
-      <!-- Souvenirs du frère -->
-      <div class="tile souv">
-        <span class="kick ocre">Souvenirs du frère</span>
-        <div class="slots" aria-hidden="true">
-          {#each QUETE.cities as c (c.stage)}<span class="slot" class:on={souv.has(c.souvenir.id)}>{#if souv.has(c.souvenir.id)}<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--ocre)" stroke-width="2" stroke-linecap="round"><path d="M20 4C11 4 6 10 5 19"/><path d="M20 4c0 8-6 12-12 12"/><path d="M5 19l-2 2"/></svg>{/if}</span>{/each}
-        </div>
-        <span><b class="nm">{souv.size} sur {QUETE.cities.length}</b> <span class="sm muted">{souv.size ? 'trouvés sur la route' : 'un par super boss vaincu'}</span></span>
-      </div>
-
-      <!-- Itinéraire -->
-      <div class="tile wide route">
-        <div class="rt"><span class="kick muted">Itinéraire</span><span class="sm muted">{STAGES[0].name} → {STAGES[STAGES.length - 1].name}</span></div>
-        <div class="steps" role="img" aria-label="Ville {cur + 1} sur {STAGES.length}">
-          {#each STAGES as s, k (s.id)}
-            <span class="dot" class:done={k < cur} class:now={k === cur}></span>
-            {#if k < STAGES.length - 1}<span class="seg" class:done={k < cur}></span><span class="lozenge" class:done={beaten.has(QUETE.cities[k].superBoss.id)}></span><span class="seg" class:done={k < cur - 1}></span>{/if}
-          {/each}
-        </div>
-        <div class="names">{#each [...new Set([0, cur, Math.min(cur + 1, STAGES.length - 1), STAGES.length - 1])] as k (k)}<span class:now={k === cur}>{STAGES[k].name}</span>{/each}</div>
-      </div>
-
-      <!-- Ville suivante -->
-      {#if next}
-        <div class="tile nxt">
-          <div class="scene"><Decor ville={next.id} gris /></div>
-          <span class="lab"><span class="kick muted">Ensuite</span><b class="city sm2">{next.name}</b>
-            <span class="sm muted">{fmt(next.xp)} XP + le super boss de {stage.name}</span></span>
-        </div>
-      {:else}
-        <div class="tile nxt end"><span class="kick ocre">Terminus</span><b class="nm">Tu as traversé la Moldavie</b></div>
-      {/if}
-
-      <!-- Boss d'Apprendre -->
-      <div class="tile bap">
-        <span class="kick muted">Boss d’Apprendre</span>
-        <div class="two">
-          <a href={stage.boss.route ? `#/${stage.boss.route}` : undefined} aria-label={stage.boss.name}><img class="px" src={bossSprite(stage.boss.id)} alt={stage.boss.name} width="44" height="47" /></a>
-          {#if apprendreRoute}
-            <a href="#/{apprendreRoute}" aria-label={city.apprendreBoss.name}><img class="px" src={bossSprite(city.apprendreBoss.id)} alt={city.apprendreBoss.name} width="44" height="47" /></a>
+    {#each layout as L (L.c.stage.id)}
+      {@const c = L.c}
+      {@const col = CITY_COL[c.stage.id]}
+      {@const prev = model.cities[c.index - 1]}
+      <div class="city" class:lk={!c.open} style="--c:{col}">
+        <div class="band">
+          <span class="bt"><span class="et">Étape {c.index + 1} sur {STAGES.length} · {c.stage.tagline}</span><b>{c.stage.name}</b></span>
+          {#if c.open}
+            <a class="btn secondary pill" href="#/accueil/etape/{c.stage.id}">Voir</a>
           {:else}
-            <span class="dim"><img class="px" src={bossSprite(city.apprendreBoss.id)} alt={city.apprendreBoss.name} width="44" height="47" /></span>
+            <span class="bl">{@html glyph('cadenas', 18, 'currentColor')}<span>Dès {fmt(c.stage.xp)} XP<br />et {prev?.city.superBoss.name} vaincu</span></span>
           {/if}
         </div>
-        <span class="nm">{apprendreRoute ? `${stage.boss.name} · ${city.apprendreBoss.name}` : stage.boss.route ? stage.boss.name : 'Bientôt'}</span>
-      </div>
 
-      <!-- Allié -->
-      {#if who}
-        <div class="tile wide ally">
-          <img class="px" src={allySprite(who.id, 'parle')} alt={who.name} width="54" height="58" />
-          <span class="say"><span class="kick muted">{who.name}</span><span lang="ro" class="ro">{stage.greeting.ro}</span><span class="sm muted">{stage.greeting.fr}</span></span>
+        <div class="path" style="height:{L.h + (openKey?.startsWith(c.stage.id + ':') ? 170 : 0)}px">
+          <svg class="thread" viewBox="-195 0 390 {L.h}" style="height:{L.h}px" aria-hidden="true">
+            {#each L.items.slice(1) as b, k (b.n.key)}
+              {@const a = L.items[k]}
+              <path d={curve(a, b)} class:on={passed(a.n) && (passed(b.n) || b.n.key === model.current)} />
+            {/each}
+          </svg>
+
+          {#each L.items as p (p.n.key)}
+            {@const n = p.n}
+            {@const cur = n.key === model.current}
+            <button class="nd {n.state}" class:cur class:sup={n.kind === 'super'} style="left:calc(50% + {p.x * DX}px);top:{p.y}px;--r:{p.r}px"
+              aria-label="{n.title}, {n.state === 'done' ? 'fait' : n.state === 'soon' ? 'bientôt' : n.state === 'locked' ? 'fermé' : 'ouvert'}" aria-expanded={openKey === n.key}
+              onclick={(e) => toggle(n.key, e)}>
+              {@html paperNode(p.r, colorOf(c, n), n.kind === 'super' ? 10 : n.bossId ? 6 : 8, n.bossId && n.kind !== 'super' ? Math.PI / 6 : 0)}
+              <span class="in">
+                {#if n.bossId}
+                  <img class="sp" class:dim={n.state === 'locked' || n.state === 'soon'} src={bossSprite(n.bossId, n.state === 'done' ? 'vaincu' : 'defi')} alt="" width={n.kind === 'super' ? 108 : 78} height={n.kind === 'super' ? 121 : 88} />
+                {:else}
+                  {@html glyph(glyphOf(n), n.kind === 'finale' ? 34 : 30, n.state === 'locked' || n.state === 'soon' ? '#8a7c68' : '#fffdf8')}
+                {/if}
+              </span>
+              {#if n.state === 'done' && !n.bossId}<span class="ok">{@html glyph('coche', 14)}</span>{/if}
+              {#if cur}<span class="go">{n.state === 'locked' ? 'Gagne de l’XP' : 'À toi !'}</span>{/if}
+            </button>
+
+            {#if n.kind === 'arrivee' && c.open}
+              <img class="deco" src={allySprite(c.stage.greeting.ally, 'parle')} alt="" width="56" height="63" style="left:calc(50% + {p.x * DX + sides(p.x) * 96}px);top:{p.y - 8}px" />
+            {/if}
+            {#if cur}
+              <span class="barza" style="left:calc(50% + {p.x * DX + sides(p.x) * 100}px);top:{p.y - 6}px"><Cigogne humeur={n.state === 'locked' ? 'encourage' : 'contente'} taille={70} /></span>
+            {/if}
+
+            {#if openKey === n.key}
+              {@const who = ALLIES.get(c.stage.greeting.ally)}
+              <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
+              <div class="popw" style="top:{p.y + p.r + 18}px;--ax:calc(50% + {p.x * DX}px)" onclick={(e) => e.stopPropagation()}>
+                <div class="pop">
+                  <b class="pt">{n.title}</b><span class="ps">{n.sub}</span>
+                  {#if n.kind === 'arrivee' && who}
+                    <span class="say"><img src={allySprite(who.id, 'parle')} alt="" width="40" height="45" /><span><span lang="ro" class="ro">« {c.stage.greeting.ro} »</span><span class="fr">{c.stage.greeting.fr}</span></span></span>
+                  {:else if n.kind === 'super' && n.state !== 'locked'}
+                    <span class="say"><img src={bossSprite(c.city.superBoss.id)} alt="" width="40" height="45" /><span><span lang="ro" class="ro">« {c.city.superBoss.lines.defi.ro} »</span><span class="fr">{c.city.superBoss.lines.defi.fr}</span></span></span>
+                  {:else if n.kind === 'finale' && n.state === 'open'}
+                    <span class="say"><Cigogne humeur="fiere" taille={40} /><span><span lang="ro" class="ro">« {QUETE.story.finale.ro} »</span><span class="fr">{QUETE.story.finale.fr}</span></span></span>
+                  {/if}
+                  {#if n.kind === 'super'}<span class="ps">À gagner : {c.city.souvenir.title.toLowerCase()}{model.cities[c.index + 1] ? ` et la route de ${model.cities[c.index + 1].stage.name}` : ''}</span>{/if}
+                  <span class="acts">
+                    {#if n.kind === 'arrivee' && who}
+                      <button class="btn secondary" onclick={() => speakAlly(who.id, c.stage.greeting.ro)}><SonIcone size={16} /> Écouter</button>
+                      <a class="btn secondary" href="#/{n.route}">L’étape</a>
+                    {:else if n.state === 'open' && n.route}
+                      <a class="btn braise" href="#/{n.route}" data-fx={n.kind === 'coffre' ? 'recompense' : undefined}>{n.kind === 'coffre' ? 'Ouvrir le coffre' : n.kind === 'super' ? 'Défier' : 'Combattre'}</a>
+                    {:else if n.state === 'done' && n.route && n.bossId}
+                      <a class="btn secondary" href="#/{n.route}">{n.kind === 'super' ? 'Revanche d’honneur' : 'Rejouer'}</a>
+                    {:else if n.state === 'done' && n.kind === 'coffre'}
+                      <button class="btn" disabled>Déjà ouvert</button>
+                    {:else if n.state === 'soon'}
+                      <button class="btn" disabled>Bientôt</button>
+                    {:else if n.state === 'locked' && cur && n.thr}
+                      <span class="need">Encore {fmt(xpMissing(n, xp))} XP</span>
+                      <a class="btn braise" href="#/accueil/jour">Session du jour</a>
+                    {:else if n.state === 'locked'}
+                      <button class="btn" disabled>{!c.open ? 'Ville fermée' : n.kind === 'finale' ? `Après ${c.city.superBoss.name}` : n.thr ? `Dès ${fmt(n.thr)} XP` : 'À l’arrivée'}</button>
+                    {/if}
+                  </span>
+                </div>
+              </div>
+            {/if}
+          {/each}
         </div>
-      {/if}
-    </div>
+
+        {#if model.cities[c.index + 1]}
+          {@const won = model.cities[c.index + 1].open}
+          <div class="gate" class:won><span class="ln"></span><span>{won ? `Souvenir trouvé : ${c.city.souvenir.title.toLowerCase()}` : `Ensuite : ${model.cities[c.index + 1].stage.name}`}</span><span class="ln"></span></div>
+        {/if}
+      </div>
+    {/each}
+
+    <button class="fab" class:show={!!fab} class:up={fab === 'up'} aria-label="Revenir à ma position" tabindex={fab ? 0 : -1} onclick={() => toCur(true)}>
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+    </button>
   {/if}
 </section>
 
 <style>
-  .voyage { display: flex; flex-direction: column; gap: 12px; }
-  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-  .finale { grid-column: 1 / -1; padding: 14px; background: color-mix(in srgb, var(--or, #c9a24a) 16%, var(--surface-2)); }
-  .finale .fr { display: flex; gap: 12px; align-items: center; }
-  .finale p { margin: 0; line-height: 1.4; }
-  .tile { position: relative; border-radius: 18px; background: var(--surface); border: 0; overflow: hidden; min-width: 0; text-decoration: none; color: var(--text); }
-  .wide, .hero { grid-column: span 2; }
-  .muted { color: var(--text-2); }
-  .kick { display: block; font-size: 13px; font-weight: 700; }
-  .red { color: #EF6A5C; } .ocre { color: var(--ocre); }
-  .sm { font-size: 12px; display: block; } .nm { font-size: 15px; font-weight: 700; display: block; }
-  .px { image-rendering: pixelated; }
-  .scene { position: absolute; inset: 0; }
-  .hero { height: 230px; }
-  .hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #17120F00 30%, #17120Fd9 100%); }
-  .stork { position: absolute; left: 22px; bottom: 36px; z-index: 1; }
-  .chip { position: absolute; right: 16px; top: 16px; z-index: 2; font-size: 12px; font-weight: 700; padding: 5px 10px; border-radius: 999px; background: #221B17b8; backdrop-filter: blur(10px); }
-  .heroTxt { position: absolute; right: 16px; bottom: 16px; z-index: 2; display: flex; flex-direction: column; align-items: flex-end; gap: 4px; text-align: right; color: #F6EEE4; }
-  .city { font-family: var(--font-title); font-size: 40px; font-weight: 700; line-height: 1; }
-  .go { margin-top: 6px; background: var(--accent-btn); color: #fff; border-radius: 18px; padding: 10px 16px; font-size: 15px; font-weight: 700; }
-  .sup { min-height: 170px; padding: 12px 12px 40px; display: flex; flex-direction: column; justify-content: space-between; background: linear-gradient(160deg, #4a1f18, var(--surface)); }
-  .sup .px { align-self: center; }
-  /* Seuil d'XP et « vaincu » sous le nom du boss, plus sur l'étiquette SUPER BOSS (audit UX, option A). */
-  .sup .tag { top: auto; right: auto; bottom: 12px; left: 12px; }
-  .tag.ok { color: #1c140c; background: #8FC489; }
-  a.tag.ok { text-decoration: none; padding: 6px 10px; }
-  /* Défier : action qui rapporte, réagit au toucher (Braise). */
-  .fight { position: absolute; right: 10px; top: 10px; border-radius: 10px; padding: 0 14px; font-size: 14px; text-decoration: none; min-height: 40px; }
-  .tag { position: absolute; right: 10px; top: 10px; font-size: 11px; font-weight: 700; color: var(--text-2); border: 0; border-radius: 10px; padding: 1px 6px; }
-  .souv { height: 170px; padding: 12px; display: flex; flex-direction: column; justify-content: space-between; }
-  .slots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
-  .slot { height: 26px; border-radius: 10px; background: var(--surface-2); display: grid; place-items: center; }
-  .slot.on { background: #3a2e1a; }
-  .route { padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; }
-  .rt { display: flex; justify-content: space-between; }
-  .steps { display: flex; align-items: center; }
-  .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--line); flex: none; }
-  .dot.done { background: #8FC489; } .dot.now { width: 14px; height: 14px; background: var(--ocre); box-shadow: 0 0 0 4px #E9B87244; }
-  .seg { flex: 1; height: 2px; background: var(--line); } .seg.done { background: #8FC489; }
-  .lozenge { width: 8px; height: 8px; transform: rotate(45deg); background: #EF6A5C; flex: none; } .lozenge.done { background: #8FC489; }
-  .names { display: flex; justify-content: space-between; font-size: 11px; color: var(--text-2); }
-  .names .now { color: var(--ocre); font-weight: 700; }
-  .nxt { height: 150px; }
-  .nxt .lab { position: absolute; left: 12px; bottom: 10px; right: 8px; z-index: 1; display: flex; flex-direction: column; gap: 1px; text-shadow: 0 1px 6px #000a; }
-  .sm2 { font-family: var(--font-title); font-size: 20px; }
-  .nxt.end { padding: 14px; display: flex; flex-direction: column; justify-content: center; gap: 4px; }
-  .bap { height: 150px; padding: 12px; display: flex; flex-direction: column; justify-content: space-between; }
-  .two { display: flex; gap: 6px; } .dim { opacity: .45; }
-  .ally { height: 96px; padding: 12px; display: flex; gap: 10px; align-items: center; }
-  .say { display: flex; flex-direction: column; gap: 1px; min-width: 0; } .ro { font-size: 15px; font-weight: 700; }
+  .route { display: flex; flex-direction: column; gap: 10px; }
+  .chips { display: flex; gap: 8px; flex-wrap: wrap; }
+  .chip { display: inline-flex; align-items: center; gap: 5px; font-size: 13px; font-weight: 700; padding: 6px 12px; border-radius: 999px; background: var(--surface-2); }
+  .chip.sv { color: var(--ocre); }
+  .city { padding-top: 6px; }
+  .band { position: sticky; top: calc(env(safe-area-inset-top) + 8px); z-index: 10; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    background: var(--c); color: #fff; border-radius: 18px; padding: 12px 14px 12px 16px; overflow: hidden; }
+  .band::after { content: ''; position: absolute; right: 0; top: 0; border-style: solid; border-color: transparent; border-width: 0 18px 18px 0; border-right-color: var(--bg); }
+  .bt { display: flex; flex-direction: column; line-height: 1.15; min-width: 0; }
+  .et { font-size: 12.5px; font-weight: 600; opacity: .92; }
+  .bt b { font-family: var(--font-title); font-size: 26px; font-weight: 700; }
+  .pill { min-height: 40px; padding: 0 16px; font-size: 14px; flex: none; color: #fff; box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.7); text-decoration: none; }
+  .bl { display: flex; gap: 6px; align-items: center; font-size: 12px; font-weight: 600; line-height: 1.25; text-align: right; }
+  .lk .band { background: var(--surface-2); color: var(--text-2); }
+  .path { position: relative; }
+  .thread { position: absolute; left: 50%; width: 390px; margin-left: -195px; top: 0; overflow: visible; pointer-events: none; }
+  .thread path { fill: none; stroke: var(--line); stroke-width: 5; stroke-dasharray: 2 10; stroke-linecap: round; }
+  .thread path.on { stroke: var(--c); stroke-dasharray: 10 7; stroke-width: 4; }
+  .nd { position: absolute; transform: translate(-50%, -50%); width: calc(var(--r) * 2 + 16px); height: calc(var(--r) * 2 + 16px); border: 0; padding: 0; background: none; z-index: 3; cursor: pointer; -webkit-tap-highlight-color: transparent; transition: scale .12s; }
+  .nd:active { scale: .92; }
+  .nd :global(svg) { display: block; }
+  .nd > :global(svg) { position: absolute; inset: 0; }
+  .in { position: absolute; inset: 0; display: grid; place-items: center; padding-bottom: 6px; }
+  .sp { position: absolute; left: 50%; bottom: 20%; transform: translateX(-50%); pointer-events: none; }
+  .dim { filter: grayscale(1); opacity: .5; }
+  .ok { position: absolute; right: 6px; bottom: 8px; width: 24px; height: 24px; border-radius: 50%; background: #58b83f; display: grid; place-items: center; border: 2px solid var(--bg); }
+  .nd.cur::before { content: ''; position: absolute; inset: -4px; border-radius: 50%; border: 3px dashed var(--c); animation: spin 12s linear infinite; }
+  .nd.sup.cur::before { border-color: #b23827; }
+  .go { position: absolute; left: 50%; bottom: calc(100% + 4px); transform: translateX(-50%); white-space: nowrap; background: var(--surface); color: var(--accent); border: 2px solid var(--line);
+    font-weight: 700; font-size: 14px; padding: 6px 12px; border-radius: 12px; animation: bob 1.6s ease-in-out infinite; z-index: 4; }
+  .go::after { content: ''; position: absolute; left: 50%; top: 100%; margin-left: -6px; border: 6px solid transparent; border-top-color: var(--line); }
+  .nd:has(.sp) .go { bottom: calc(100% + 26px); }
+  .nd.sup .go { bottom: calc(100% + 40px); }
+  .deco, .barza { position: absolute; transform: translate(-50%, -50%); z-index: 2; pointer-events: none; }
+  .barza :global(svg), .barza :global(img) { animation: hop 2.4s ease-in-out infinite; transform-origin: 50% 100%; }
+  .popw { position: absolute; left: 0; right: 0; z-index: 8; }
+  .popw::before { content: ''; position: absolute; top: -9px; left: calc(var(--ax) - 9px); border: 9px solid transparent; border-top: 0; border-bottom-color: var(--surface); }
+  .pop { background: var(--surface); border: 1.5px solid var(--card-line, var(--line)); border-radius: 18px; padding: 14px; display: flex; flex-direction: column; gap: 6px; box-shadow: 0 12px 30px rgba(60, 30, 10, .16); text-align: left; animation: fadeup .25s ease-out; }
+  .pt { font-size: 17px; font-weight: 700; line-height: 1.2; }
+  .ps { font-size: 13px; color: var(--text-2); }
+  .say { display: flex; gap: 10px; align-items: center; background: var(--surface-2); border-radius: 12px; padding: 8px 10px; }
+  .say > span { display: flex; flex-direction: column; min-width: 0; }
+  .ro { font-size: 14px; font-weight: 700; } .fr { font-size: 12.5px; color: var(--text-2); }
+  .acts { display: flex; gap: 8px; margin-top: 6px; align-items: center; flex-wrap: wrap; }
+  .acts .btn { flex: 1; min-height: 48px; font-size: 16px; text-decoration: none; }
+  .need { width: 100%; font-size: 13px; font-weight: 700; color: var(--accent); }
+  .gate { display: flex; align-items: center; gap: 10px; margin: 0 8px 6px; color: var(--text-2); font-size: 13px; font-weight: 600; text-align: center; }
+  .gate.won { color: var(--ocre); }
+  .gate .ln { flex: 1; border-top: 2px dashed var(--line); }
+  .fab { position: fixed; right: 16px; bottom: calc(var(--tabbar-h) + 18px + env(safe-area-inset-bottom)); z-index: 30; width: 56px; height: 56px; border-radius: 50%; background: var(--surface);
+    border: 2px solid var(--line); color: var(--accent-btn); display: grid; place-items: center; box-shadow: 0 8px 20px rgba(60, 30, 10, .2); opacity: 0; transform: scale(.6); pointer-events: none; transition: opacity .2s, transform .2s; cursor: pointer; }
+  .fab.show { opacity: 1; transform: none; pointer-events: auto; }
+  .fab.up svg { transform: rotate(180deg); }
+  @keyframes spin { to { transform: rotate(1turn); } }
+  @keyframes bob { 50% { transform: translate(-50%, -5px); } }
+  @keyframes hop { 0%, 70%, 100% { transform: none; } 78% { transform: translateY(-8px) rotate(-3deg); } 86% { transform: none; } }
+  @keyframes fadeup { from { opacity: 0; transform: translateY(6px); } }
+  :global(.reduce-motion) .route *, :global(.reduce-motion) .route *::before { animation: none !important; }
+  @media (prefers-reduced-motion: reduce) { .route *, .route *::before { animation: none !important; } }
 </style>

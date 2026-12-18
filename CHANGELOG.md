@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.47.0 — 2026-12-19
+## 0.48.0 — 2026-12-19
 
 Salle des trophées (planche validée par Léo le 2026-12-19 : médaille frappée T3, étagère S1, barème A, 6 trophées spéciaux).
 
@@ -11,6 +11,14 @@ Salle des trophées (planche validée par Léo le 2026-12-19 : médaille frappé
 - **Montée de palier** sur l'écran de victoire (boss, super boss, conjugaison, duel, jeux, fêtes) : la médaille se replie et revient dans le nouveau métal, éclats de papier, Verre chantant (une note par palier).
 - **Super boss rejouables** une fois vaincus (« Revanche d'honneur ») pour viser l'argent et l'or.
 - **Reprise** : les boss déjà vaincus reçoivent leur bronze ; les jours de jeu du jour et de jeu bonus déjà gagnés comptent pour leur jeu.
+
+## 0.47.0 — 2026-12-19
+
+« Ta route » en chemin (planche « Ta route en cheminement », proposition A « Sentier plié » choisie par Léo).
+
+- La page Voyage devient un chemin en S qui descend de Chișinău à Ungheni. Chaque ville a sa bande de couleur collée en haut, et ses étapes sont en papier plié : arrivée, coffre de la ville, fiche culture (bientôt), les 2 boss d'Apprendre, puis le super boss. À Ungheni, les retrouvailles avec Cocostârc.
+- Barza se tient à côté de l'étape « À toi ! ». Toucher une étape ouvre sa fiche avec son bouton : Combattre, Défier, Ouvrir le coffre, Rejouer, ou « Session du jour » quand il manque de l'XP pour le super boss.
+- La page s'ouvre sur ta position, et un bouton rond t'y ramène. Les règles d'ouverture ne changent pas (XP + super boss).
 
 ## 0.46.0 — 2026-12-18
 
