@@ -43,9 +43,9 @@ describe('animation', () => {
 
 describe('Hora de noce', () => {
   const { events, ms } = horaNoce()
-  it('dure environ 6,6 s (celle entendue sur la planche)', () => {
-    expect(ms).toBeGreaterThan(6000)
-    expect(ms).toBeLessThan(7200)
+  it('dure environ 3 s (version courte)', () => {
+    expect(ms).toBeGreaterThan(2700)
+    expect(ms).toBeLessThan(3400)
   })
   it('notes valides et dans le temps', () => {
     for (const e of events) {
@@ -54,6 +54,6 @@ describe('Hora de noce', () => {
       if ('m' in e) expect(e.m).toBeGreaterThan(30)
       expect(e.v).toBeGreaterThan(0)
     }
-    expect(events.filter((e) => e.k === 'tambal').length).toBeGreaterThan(25)
+    expect(events.filter((e) => e.k === 'tambal').length).toBeGreaterThan(8)
   })
 })
