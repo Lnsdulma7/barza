@@ -45,9 +45,9 @@
     <div><span class="muted">Droit à l’erreur</span><span class="b">{BOSS_MAX_ERRORS} erreurs au plus</span></div>
     <div class="last"><span class="muted">Tes cœurs</span><span class="b row">{#if h}<CoeursLigne count={h.count} size={16} />{/if}<span class="muted thin">une erreur = un cœur</span></span></div>
   </div>
-  <p class="muted note">{$won ? 'Déjà vaincu. Chaque nouvelle victoire peut lâcher un objet bonus (1 chance sur 3, une fois par jour).' : 'Le vaincre ouvre la ville suivante et te fait trouver un souvenir de ton frère.'}</p>
+  <p class="muted note">{$won ? 'Revanche d’honneur : déjà vaincu, chaque victoire compte pour sa médaille (une par jour) et peut lâcher un objet bonus (1 chance sur 3).' : 'Le vaincre ouvre la ville suivante et te fait trouver un souvenir de ton frère.'}</p>
   <div class="grow"></div>
-  <button class="btn block big braise" disabled={!!h && h.count <= 0} onclick={() => (defi = true)}>{h && h.count <= 0 ? 'Il te faut au moins 1 cœur' : `Affronter ${city.superBoss.name}`}</button>
+  <button class="btn block big braise" disabled={!!h && h.count <= 0} onclick={() => (defi = true)}>{h && h.count <= 0 ? 'Il te faut au moins 1 cœur' : ($won ? 'Revanche d’honneur' : `Affronter ${city.superBoss.name}`)}</button>
   <button class="later" onclick={() => go('reviser')}>Réviser d’abord</button>
 </section>
 {#if defi}

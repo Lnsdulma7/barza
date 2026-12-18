@@ -5,6 +5,8 @@
   import { onDestroy, onMount } from 'svelte'
   import { loadReviewContext } from '../../db/review-data'
   import { beginDuel, loadDuelQuestions, readDuel, recordDuelAnswer, winDuel } from '../../db/duel-data'
+  import { lossTrophee, winDuelTrophee, type TropheeUp } from '../../db/trophees-data'
+  import TropheeGagne from '../trophees/TropheeGagne.svelte'
   import { DUEL_FAULTS, DUEL_QUESTIONS, duelXp, MINI_BOSS_BY_ID, type DuelQuestion } from '../../engine/duel'
   import { grade, normalize } from '../../engine/quiz'
   import { go } from '../router.svelte'
@@ -24,6 +26,7 @@
   let i = $state(0)
   let tryIndex = 0
   let faults = $state(0)
+  let tropheeUps = $state<TropheeUp[]>()
   let streak = $state(0)
   let xp = $state(0)
   let lei = $state(0)
@@ -117,6 +120,7 @@
     stopBossMusic(0.3)
     mood = 'vaincu'
     lei = await winDuel()
+    if (boss) tropheeUps = await winDuelTrophee(boss.id, faults)
     phase = 'gagne'
     feedback('victoire')
     leiShown = 0
@@ -125,6 +129,7 @@
     setTimeout(() => { if (!reducedMotion() && stamp) confetti(undefined, 90, ['#d63456', '#e9b872', '#f6eee4', '#8fc489']) }, 350)
   }
   function lose() {
+    if (boss) void lossTrophee(boss.id)
     stopBossMusic(0.3)
     mood = 'moqueur'
     phase = 'perdu'
@@ -227,6 +232,7 @@
       {:else}
         <span class="muted">Le duel du jour est déjà gagné.</span>
       {/if}
+      {#if tropheeUps?.length}<div class="tg-w"><TropheeGagne ups={tropheeUps} /></div>{/if}
       {#if tomorrow}
         <span class="tmrw muted s13"><img class="px sil" src={bossSprite(tomorrow)} alt="" width="30" height="32" />Demain, un autre mini boss t’attend.</span>
       {/if}

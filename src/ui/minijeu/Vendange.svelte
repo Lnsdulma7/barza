@@ -18,7 +18,7 @@
     rule: VendangeRule
     palier?: Palier
     items: Map<string, CardItem>
-    onend: (r: { won: boolean; sub: string; retenir: Retenir[] }) => void
+    onend: (r: { won: boolean; parfait?: boolean; sub: string; retenir: Retenir[] }) => void
     onquit: () => void
   } = $props()
 
@@ -97,7 +97,7 @@
     }
     const secs = Math.round(Math.min(elapsed, VENDANGE_MS) / 1000)
     const sub = `${caught} grappe${caught > 1 ? 's' : ''} · ${errors} erreur${errors > 1 ? 's' : ''} · ${secs} s`
-    onend({ won, sub: won ? sub : `${sub} · il en fallait ${VENDANGE_GOAL}${errors > VENDANGE_MAX_ERRORS ? ', 3 erreurs au plus' : ''}`, retenir })
+    onend({ won, parfait: won && errors === 0, sub: won ? sub : `${sub} · il en fallait ${VENDANGE_GOAL}${errors > VENDANGE_MAX_ERRORS ? ', 3 erreurs au plus' : ''}`, retenir })
   }
 
   let left = $derived(Math.max(0, Math.ceil((VENDANGE_MS - elapsed) / 1000)))

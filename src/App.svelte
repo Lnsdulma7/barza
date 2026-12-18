@@ -63,6 +63,7 @@
   import Album from './ui/skins/Album.svelte'
   import SkinFini from './ui/skins/SkinFini.svelte'
   import Serie from './ui/calendrier/Serie.svelte'
+  import Vitrine from './ui/trophees/Vitrine.svelte'
   import './db/startup'
   import { startLook } from './ui/look'
   import Onboarding from './ui/onboarding/Onboarding.svelte'
@@ -166,6 +167,8 @@
       {#key route.sub}<Marche marcheId={route.sub.slice(7)} />{/key}
     {:else if route.sub === 'calendrier'}
       <Serie back="#/accueil" />
+    {:else if route.sub === 'trophees'}
+      <Vitrine />
     {:else if route.sub.startsWith('fete/')}
       {#key route.sub}<Fete occKey={decodeURIComponent(route.sub.slice(5))} />{/key}
     {:else if route.sub.startsWith('fetegram/')}

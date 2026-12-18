@@ -43,6 +43,7 @@
   import { syncSucces } from '../../db/succes-data'
   import { count, PLUME_GAIN } from '../../engine/objets'
   import BoutiqueVestiaire from '../boutique/BoutiqueVestiaire.svelte'
+  import Etagere from '../trophees/Etagere.svelte'
   import { reveal } from '../reveal'
   import { lookLive } from '../look'
   import Lettres from '../accueil/Lettres.svelte'
@@ -326,6 +327,7 @@
     {#if chest}{@render ruban()}{/if}
     <span class="lab" use:reveal>Ta garde-robe</span>
     <div class="sec" use:reveal><BoutiqueVestiaire /></div>
+    <Etagere />
     <ProchaineFete />
   {/if}
 </section>

@@ -46,6 +46,8 @@
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import { heartsLive } from '../coeurs/store'
   import './conj.css'
+  import { lossTrophee, winTrophee, type TropheeUp } from '../../db/trophees-data'
+  import TropheeGagne from '../trophees/TropheeGagne.svelte'
 
   const LETTERS = ['ă', 'â', 'î', 'ș', 'ț']
 
@@ -148,6 +150,7 @@
   const obj = new ObjetsSession()
   let prot = $state<Protection | undefined>(undefined)
   let loot = $state<(BossReward & { chestKey?: string }) | undefined>(undefined)
+  let tropheeUps = $state<TropheeUp[]>()
   /** Une erreur : -1 cœur, sauf si un objet la protège. Renvoie true si elle est protégée. */
   async function heartMiss(key = `q${answered}`): Promise<boolean> {
     prot = await obj.miss(key)
@@ -210,7 +213,7 @@
   function start() {
     if (!cfg || !ctx) return
     rng = seededRng(Date.now())
-    index = 0; correct = 0; answered = 0; combo = 0; bestCombo = 0; misses = []; history = []; lostHearts = 0; reste = undefined; prot = undefined; loot = undefined; obj.reset()
+    index = 0; correct = 0; answered = 0; combo = 0; bestCombo = 0; misses = []; history = []; lostHearts = 0; reste = undefined; prot = undefined; loot = undefined; tropheeUps = undefined; obj.reset()
     since = new Date()
     finished = false; newRecord = false; confirmExit = false; cheerShown = false; cheer = false
     if (mode === 'tableau') {
@@ -382,9 +385,11 @@
       bossMood = 'fiere'
       loot = await winBoss(cfg?.bossId ?? 'spiridus')
       if (!cfg?.bossId) await recordBossWin()
+      tropheeUps = await winTrophee(cfg?.bossId ?? 'spiridus', boss.hearts === BOSS_HEARTS && boss.correct === boss.index)
     } else {
       // Cigogne triste brièvement après un boss raté, puis elle encourage (décision du 2026-12-09).
       bossMood = 'triste'
+      void lossTrophee(cfg?.bossId ?? 'spiridus')
       setTimeout(() => (bossMood = 'encourage'), 1800)
     }
   }
@@ -537,6 +542,7 @@
       {:else if loot.objet}
         <div class="cj-card row-card loot"><img src={objetIcon(loot.objet)} alt="" width="32" height="32" /><span class="grow-t"><b>Spiridușul lâche un objet</b><span class="muted small12">Rangé dans ton sac</span></span></div>
       {/if}
+      {#if tropheeUps?.length}<TropheeGagne ups={tropheeUps} />{/if}
     {:else if mode === 'boss'}
       <p class="muted small14">Les formes ratées reviennent dans « À revoir ». Retente quand tu veux, rien n'est perdu.</p>
     {/if}

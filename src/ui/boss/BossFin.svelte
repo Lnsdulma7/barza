@@ -10,12 +10,16 @@
   import { feedback } from '../sfx'
   import Leu from '../lei/Leu.svelte'
   import type { Retenir as Retenu } from '../minijeu/assets'
+  import { lossTrophee, winTrophee, type TropheeUp } from '../../db/trophees-data'
+  import TropheeGagne from '../trophees/TropheeGagne.svelte'
 
-  let { boss, won, sub, retenir, onretry, onlesson, onclose, children }: {
+  let { boss, won, sub, retenir, faults = 1, onretry, onlesson, onclose, children }: {
     boss: Pick<GramBoss, 'id' | 'name' | 'stageName' | 'win'>
     won: boolean
     sub: string
     retenir: Retenu[]
+    /** Erreurs du combat (0 = victoire sans faute, pour l'or des trophées). */
+    faults?: number
     onretry: () => void
     onlesson: () => void
     onclose: () => void
@@ -23,11 +27,16 @@
   } = $props()
 
   let loot = $state<(BossReward & { chestKey?: string }) | undefined>()
+  let ups = $state<Promise<TropheeUp[]>>()
   onMount(async () => {
     if (won) {
       loot = await winBoss(boss.id)
+      ups = winTrophee(boss.id, faults === 0)
       feedback('victoire')
-    } else feedback('echec')
+    } else {
+      void lossTrophee(boss.id)
+      feedback('echec')
+    }
   })
 </script>
 
@@ -64,6 +73,7 @@
         <span class="muted s13">Pas d’objet cette fois (1 chance sur 3, une fois par jour). La victoire compte quand même pour ta note et ton XP.</span>
       {/if}
     </div>
+    {#if ups}{#await ups then list}<TropheeGagne ups={list} />{/await}{/if}
   {:else}
     <div class="card ret">
       <span class="label">À retenir</span>

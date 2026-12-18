@@ -302,7 +302,7 @@
   </section>
 {:else if finished && boss}
   <!-- B2 · Boss vaincu / B3 · boss raté -->
-  <BossFin {boss} won={bossOver === 'gagne'} sub="{hits} coup{hits > 1 ? 's' : ''} sur {BOSS_LIFE} · {errors} erreur{errors > 1 ? 's' : ''}" retenir={bossRetenir}
+  <BossFin {boss} won={bossOver === 'gagne'} sub="{hits} coup{hits > 1 ? 's' : ''} sur {BOSS_LIFE} · {errors} erreur{errors > 1 ? 's' : ''}" retenir={bossRetenir} faults={errors}
     onretry={setup} onlesson={() => go('apprendre', `grammaire/lecon/${encodeURIComponent(boss.lessons[0])}`)} onclose={() => go('apprendre', 'grammaire')}>
     <XpFin {since} cap={obj.cap} />
     <CoeursFin lost={lostHearts} />
