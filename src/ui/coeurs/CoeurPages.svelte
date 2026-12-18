@@ -16,6 +16,7 @@
   import { reducedMotion } from '../fx/confetti'
   import CoeursLigne from './CoeursLigne.svelte'
   import { objetIcon } from './store'
+  import { COEUR_FERMEE, incitation } from '../incitations.svelte'
   import './pages/art.css'
 
   const KEY = 'barza.coeurpages'
@@ -63,16 +64,22 @@
     await apresPages()
     const svg = (await arts[`./pages/${r.game}.svg`]?.())?.replace('class="art ', 'class="art go ') ?? ''
     page = { game: r.game, count: h.count, svg }
+    incitation.coeur = true
   }
 
+  function fin(plusTard: boolean) {
+    page = undefined
+    incitation.coeur = false
+    if (plusTard) window.dispatchEvent(new CustomEvent(COEUR_FERMEE))
+  }
   function close() {
     const el = box
-    if (!el || reducedMotion()) { page = undefined; return }
-    el.animate([{ transform: 'none' }, { transform: 'translateY(105%)' }], { duration: 320, easing: 'ease-in' }).finished.then(() => (page = undefined), () => (page = undefined))
+    if (!el || reducedMotion()) { fin(true); return }
+    el.animate([{ transform: 'none' }, { transform: 'translateY(105%)' }], { duration: 320, easing: 'ease-in' }).finished.then(() => fin(true), () => fin(true))
   }
   function jouerMaintenant() {
     const g = page?.game
-    page = undefined
+    fin(false)
     if (g) go('accueil', routeOf(g))
   }
 

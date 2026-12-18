@@ -67,6 +67,7 @@
   import { startLook } from './ui/look'
   import Onboarding from './ui/onboarding/Onboarding.svelte'
   import CoeurPages from './ui/coeurs/CoeurPages.svelte'
+  import SuggestionPages from './ui/suggestions/SuggestionPages.svelte'
   import Ouverture from './ui/splash/Ouverture.svelte'
   import FeteJour from './ui/fetes/FeteJour.svelte'
   import Arrivee from './ui/arrivee/Arrivee.svelte'
@@ -144,7 +145,7 @@
 
 <Ouverture />
 <SkinFini />
-{#if !onboarding.open}<FeteJour /><Arrivee /><CoeurPages />{/if}
+{#if !onboarding.open}<FeteJour /><Arrivee /><CoeurPages /><SuggestionPages />{/if}
 
 {#if onboarding.open}
   <Onboarding />
