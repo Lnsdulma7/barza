@@ -9,6 +9,12 @@ Marches d'Apprendre : niveaux B1+ et B2 (choix de Léo, option A, 2e partie).
 - **Conjugaison** (11) : B1+ irréguliers du présent, participes irréguliers, imparfait, futur « am să », subjonctif après « vreau să », conditionnel ; B2 présent à alternance, passé composé varié, futur « voi », subjonctif 3es personnes, impératif négatif.
 - Les temps absents du pack (plus-que-parfait, conditionnel passé, subjonctif passé, présomptif, futur antérieur) demandent d'ajouter leurs formes aux verbes : prochain lot.
 
+« Ta route » en chemin (planche « Ta route en cheminement », proposition A « Sentier plié » choisie par Léo).
+
+- La page Voyage devient un chemin en S qui descend de Chișinău à Ungheni. Chaque ville a sa bande de couleur collée en haut, et ses étapes sont en papier plié : arrivée, coffre de la ville, fiche culture (bientôt), les 2 boss d'Apprendre, puis le super boss. À Ungheni, les retrouvailles avec Cocostârc.
+- Barza se tient à côté de l'étape « À toi ! ». Toucher une étape ouvre sa fiche avec son bouton : Combattre, Défier, Ouvrir le coffre, Rejouer, ou « Session du jour » quand il manque de l'XP pour le super boss.
+- La page s'ouvre sur ta position, et un bouton rond t'y ramène. Les règles d'ouverture ne changent pas (XP + super boss).
+
 ## 0.46.0 — 2026-12-18
 
 Marches d'Apprendre plus longues et plus variées (choix de Léo, option A).
