@@ -8,17 +8,12 @@
   import Leu from '../lei/Leu.svelte'
   import { cri, feedback, playMotif } from '../sfx'
   import { confetti } from '../fx/confetti'
-  import { dressAlly, type TenueId } from '../cosmetiques'
-  import { allySprite } from '../voyage/assets'
+  import type { TenueId } from '../cosmetiques'
+  import { tenueSprite } from '../voyage/assets'
   import Icone from './Icone.svelte'
   import { shopLive } from './store'
 
   let { id }: { id: string } = $props()
-  // Aperçu d'une tenue : le sprite de l'allié recolorié, même si on ne la porte pas encore.
-  async function apercuTenue(a: TenueId): Promise<string> {
-    const svg = dressAlly(await (await fetch(allySprite(a, 'content'))).text(), a)
-    return `data:image/svg+xml;base64,${btoa(unescape(encodeURIComponent(svg)))}`
-  }
   const shop = shopLive()
   let o = $derived(BY_ID.get(id))
   let error = $state('')
@@ -89,7 +84,7 @@
       {:else if o.slot === 'bulle'}
         <div class="bul bulle-{o.value}"><b lang="ro">Bună ziua, Léo!</b><span>Bonjour, Léo !</span></div>
       {:else if o.slot?.startsWith('tenue_')}
-        {#await apercuTenue(o.value as TenueId) then src}<img class="px" {src} alt="" width="112" height="120" />{/await}
+        <img class="px" src={tenueSprite(o.value as TenueId)} alt="" width="112" height="120" />
         <span class="muted s12">Dans toutes les scènes</span>
       {:else}
         <Icone objet={o} size={72} />

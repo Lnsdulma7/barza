@@ -10,7 +10,7 @@ import { createHash } from 'node:crypto'
 
 const HERE = dirname(fileURLToPath(import.meta.url))
 const ROOT = join(HERE, '..', '..')
-const FILES = ['lib', 'scene', 'scene2', 'persos', 'persos2', 'troupe', 'troupe2']
+const FILES = ['lib', 'scene', 'scene2', 'persos', 'persos2', 'troupe', 'troupe2', 'calques']
 const ctx = vm.createContext({ console, Math })
 for (const f of FILES) vm.runInContext(readFileSync(join(HERE, 'src', f + '.js'), 'utf8'), ctx, { filename: f + '.js' })
 const O = (expr) => vm.runInContext(expr, ctx)
@@ -63,6 +63,48 @@ const LOTS = {
     ts += '}\n'
     writeFileSync(join(ROOT, 'src/ui/accessoires-origami.ts'), ts)
     console.log(`accessoires : ${ids.length}, ${(ts.length / 1024).toFixed(0)} Ko`)
+  },
+  allies() {
+    const MOODS = ['content', 'parle', 'surpris', 'pensif']
+    for (const id of O('Object.keys(ALLY_ALL)')) for (const m of MOODS) {
+      out(`src/assets/allies/${id}-${m}.svg`, O(`allyM(${JSON.stringify(id)}, ${JSON.stringify(m)})`), 'allies')
+    }
+    // Tenues de la boutique : dessins à part (plus de recoloriage).
+    for (const id of ['bunica', 'nicu', 'lilia']) for (const m of MOODS) {
+      out(`src/assets/allies/tenues/${id}-${m}.svg`, O(`tenue(${JSON.stringify(id)}, ${JSON.stringify(m)})`), 'allies')
+    }
+    // Vulpița (jeu du jour) : queue en boule, presque une flamme.
+    for (const m of ['contente', 'decue', 'fiere', 'surprise']) out(`src/assets/minijeu/vulpita-${m}.svg`, O(`vulpitaFlamme(${JSON.stringify(m)})`), 'allies')
+  },
+  objets() {
+    for (const id of O('Object.keys(OBJ)')) out(`src/assets/objets/${id}.svg`, O(`OBJ[${JSON.stringify(id)}]()`), 'objets')
+    // Coffre en calques superposables (animations d'ouverture) : même dessin que coffre.svg / coffre-ouvert.svg.
+    for (const k of O('Object.keys(COFFRE_CALQUES)')) out(`src/assets/objets/coffre/${k}.svg`, O(`COFFRE_CALQUES[${JSON.stringify(k)}]()`), 'objets')
+    // Skins de fête : <fête>--<objet>.svg
+    for (const k of O('Object.keys(SKIN)')) out(`src/assets/skins/${k.replace(':', '--')}.svg`, O(`SKIN[${JSON.stringify(k)}]()`), 'skins')
+  },
+  icones() {
+    for (const id of O('Object.keys(FETE_ICON)')) out(`src/assets/fetes/${id}.svg`, O(`FETE_ICON[${JSON.stringify(id)}]()`), 'icones')
+    for (const fam of O('Object.keys(EMBLEM)')) for (const t of O('Object.keys(TIER)')) out(`src/assets/succes/badge-${fam}-${t}.svg`, O(`badge(${JSON.stringify(fam)}, ${JSON.stringify(t)})`), 'icones')
+    for (const id of O('Object.keys(SHOP)')) out(`src/assets/icones/${id}.svg`, O(`noGrain(wrapO(SHOP[${JSON.stringify(id)}](), '0 0 40 40'))`), 'icones')
+    for (const id of O('Object.keys(JEU)')) out(`src/assets/minijeu/${id}.svg`, O(`noGrain(wrapO(JEU[${JSON.stringify(id)}](), '0 0 40 40'))`), 'icones')
+  },
+  prims() {
+    // Primitives de dessin pour les animations faites dans l'app (gel, dégel, série, coffres) : même code que les dessins.
+    const NAMES = ['f1', 'hx', 'toh', 'mix', 'P', 'rng', 'ell', 'leafPts', 'LT', 'lam', 'shade', 'tri', 'blob', 'oLeaf', 'oStrip']
+    const src = readFileSync(join(HERE, 'src', 'lib.js'), 'utf8').split('\n')
+    const body = NAMES.map((n) => {
+      const l = src.find((x) => x.startsWith(`const ${n}=`) || x.startsWith(`function ${n}(`))
+      if (!l) throw new Error('primitive introuvable : ' + n)
+      return l
+    })
+    const js = `// @ts-nocheck\n// Généré par scripts/origami/gen.mjs depuis scripts/origami/src/lib.js (ne pas modifier à la main).\n// Primitives origami : facettes éclairées en haut à gauche (tri, blob), feuille pliée (oLeaf), bande pliée (oStrip).\n${body.join('\n')}\nexport { ${NAMES.join(', ')} }\n`
+    writeFileSync(join(ROOT, 'src/ui/origami/prims.js'), js)
+  },
+  boss() {
+    for (const id of O('Object.keys(BOSS_ALL)')) for (const m of ['defi', 'moqueur', 'touche', 'vaincu']) {
+      out(`src/assets/boss/${id}-${m}.svg`, O(`BOSS_ALL[${JSON.stringify(id)}](${JSON.stringify(m)})`), 'boss')
+    }
   },
 }
 

@@ -1,19 +1,6 @@
 // Nouvelles récompenses de la boutique (lot 20, 8 rayons VALIDÉS par Léo le 2026-12-12) : dessins et réglages.
 // Tout est cosmétique : jamais de contenu d'apprentissage. Les accessoires de Barza sont dans accessoires.ts.
 
-const K = '#24160f'
-
-/** Calque pixel à partir d'une carte de caractères (une ligne par rangée, `.` = vide) posée en (x0, y0). */
-export function calque(map: string, pal: Record<string, string>, x0: number, y0: number): string {
-  let s = '<g class="acc">'
-  map.trim().split('\n').forEach((row, y) => {
-    ;[...row.trim()].forEach((c, x) => {
-      if (pal[c]) s += `<rect x="${x0 + x}" y="${y0 + y}" width="1.04" height="1.04" fill="${pal[c]}"/>`
-    })
-  })
-  return s + '</g>'
-}
-
 // ————— Accessoires de Barza (dessins origami : accessoires-origami.ts) —————
 export const NOUVEAUX_ACCESSOIRES = {
   fluier: {
@@ -33,35 +20,12 @@ export const NOUVEAUX_ACCESSOIRES = {
   },
 } as const
 
-// ————— Tenues des alliés : recoloriage du sprite —————
+// ————— Tenues des alliés : dessins habillés (assets/allies/tenues, scripts/origami/gen.mjs) —————
 export type TenueId = 'lilia' | 'nicu' | 'bunica'
-interface Recolor { from: string; to: string; alt?: string; rows?: [number, number]; motif?: (x: number, y: number) => boolean }
-export const TENUES: Record<TenueId, { nom: string; desc: string; regles: Recolor[] }> = {
-  lilia: { nom: 'Ie de fête de Lilia', desc: 'Jupe rouge brodée d’ocre pour les jours de fête.', regles: [
-    { from: '#e2512f', to: '#a8202b', alt: '#E9B872', motif: (x, y) => (y === 21 || y === 24) && (x + y) % 2 === 0 },
-  ] },
-  nicu: { nom: 'Căciulă de Nicu', desc: 'Bonnet d’agneau noir à la place de sa casquette grise.', regles: [
-    { from: '#6e6668', to: '#241d1f', alt: '#3a3033', rows: [0, 8], motif: (x, y) => (x + y) % 2 === 0 },
-    { from: '#5e5552', to: '#3a3033', rows: [0, 8] },
-    { from: '#4a4446', to: '#2a2223', rows: [0, 9] },
-  ] },
-  bunica: { nom: 'Tablier de fête de bunica', desc: 'Tablier rouge brodé, celui du dimanche.', regles: [
-    { from: '#f7f0e2', to: '#c8202e', alt: '#E9B872', rows: [18, 25], motif: (x, y) => (y === 20 || y === 22) && x % 2 === 1 },
-  ] },
-}
-
-/** Applique une tenue au SVG brut d'un allié (mêmes couleurs dans les 4 humeurs). */
-export function dressAlly(svg: string, tenue: TenueId): string {
-  const regles = TENUES[tenue].regles
-  return svg.replace(/<rect x="(-?[\d.]+)" y="(-?[\d.]+)"([^>]*?)fill="(#\w+)"/g, (m, xs, ys, mid, fill) => {
-    const x = Math.round(+xs), y = Math.round(+ys)
-    for (const r of regles) {
-      if (fill.toLowerCase() !== r.from || (r.rows && (y < r.rows[0] || y > r.rows[1]))) continue
-      const c = r.alt && r.motif?.(x, y) ? r.alt : r.to
-      return `<rect x="${xs}" y="${ys}"${mid}fill="${c}"`
-    }
-    return m
-  })
+export const TENUES: Record<TenueId, { nom: string; desc: string }> = {
+  lilia: { nom: 'Ie de fête de Lilia', desc: 'Manches sombres brodées de rouge et d’ocre, pour les jours de fête.' },
+  nicu: { nom: 'Căciulă de Nicu', desc: 'Bonnet d’agneau noir à la place de sa casquette grise.' },
+  bunica: { nom: 'Tablier de fête de bunica', desc: 'Tablier rouge brodé, celui du dimanche.' },
 }
 
 // ————— Cadres (pastille de l'accueil, Barza du Profil) et bulles de Barza : classes CSS dans app.css —————

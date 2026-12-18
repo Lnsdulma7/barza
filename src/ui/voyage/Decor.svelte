@@ -18,14 +18,14 @@
     <path d="M174 150V108a18 18 0 0 1 36 0V150Z" fill="#9C4A3A" />
     {#each [156, 166, 218, 228] as x}<rect {x} y="76" width="4" height="74" fill="#D9C4A6" />{/each}
     <rect x="60" y="70" width="34" height="80" fill="#F3E6D2" /><rect x="66" y="50" width="22" height="22" fill="#F3E6D2" /><path d="M64 52Q77 26 90 52Z" fill="#7FB27A" />
-    <rect x="76" y="20" width="2" height="12" fill="#E9B872" /><rect x="72" y="24" width="10" height="2" fill="#E9B872" /><rect x="72" y="84" width="10" height="16" rx="5" fill="#9C4A3A" />
+    <rect x="72" y="84" width="10" height="16" rx="5" fill="#9C4A3A" />
     {#each [[20, 18], [122, 14], [270, 20], [318, 16]] as [x, r]}<circle cx={x} cy={142 - r} r={r} fill="#5E7F4E" /><rect x={x - 2} y="138" width="4" height="12" fill="#4A2F23" />{/each}
   {:else if ville === 'orhei'}
     <path d="M0 100L60 84L120 96L190 70L260 88L360 76V190H0Z" fill="#D8BE8E" /><path d="M0 120L80 110L150 124L230 104L360 118V190H0Z" fill="#C4A574" />
     {#each [[70, 130], [96, 138], [250, 126], [284, 134]] as [x, y]}<rect {x} {y} width="10" height="13" rx="5" fill="#6B4A2E" />{/each}
     <path d="M0 168Q100 150 180 170T360 160V190H0Z" fill="#5E9BB3" /><path d="M0 178Q120 166 200 180T360 176" stroke="#A9D2DE" stroke-width="2" fill="none" />
     <rect x="196" y="48" width="36" height="24" fill="#F3E6D2" /><path d="M192 50L214 34L236 50Z" fill="#9C4A3A" /><rect x="206" y="26" width="16" height="14" fill="#F3E6D2" /><path d="M204 28Q214 12 224 28Z" fill="#7FB27A" />
-    <rect x="213" y="4" width="2" height="12" fill="#E9B872" /><rect x="209" y="8" width="10" height="2" fill="#E9B872" /><rect x="210" y="58" width="8" height="14" rx="4" fill="#9C4A3A" />
+    <rect x="210" y="58" width="8" height="14" rx="4" fill="#9C4A3A" />
   {:else if ville === 'soroca'}
     <path d="M0 132Q120 116 220 130T360 124V190H0Z" fill="#6E8F5A" /><path d="M0 160Q90 150 190 164T360 156V190H0Z" fill="#3F7C93" />
     <ellipse cx="190" cy="132" rx="80" ry="12" fill="#5A4636" /><rect x="122" y="76" width="136" height="56" fill="#C9B79C" />
