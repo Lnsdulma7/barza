@@ -78,6 +78,8 @@ export interface Profile {
   histoires?: Record<string, import('../engine/histoires').StoryProgress>
   /** Mini duel du jour (v0.35) : boss du jour, essais, victoire, cycle des 16 mini boss. */
   duel?: import('../engine/duel').DuelState
+  /** Salle des trophées (v0.47) : victoires comptées par trophée, revanches, duels parfaits, fêtes par année. */
+  trophees?: import('../engine/trophees').TropheesState
 }
 export interface Achievement { id: string; at: Date }
 /** Objectif « je peux… » (M2). `by` : qui l'a coché ; `off` : décoché par moi (l'app ne le recoche plus). */

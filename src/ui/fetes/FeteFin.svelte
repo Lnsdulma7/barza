@@ -1,6 +1,9 @@
 <script lang="ts">
   // E3 · Fête accomplie (maquette E3-fin, lot 10) : la fête est marquée faite dès cet écran, souvenir
   // rangé dans le calendrier, XP de la session, et proposition d'ajouter ses mots aux révisions.
+  import { feteTrophee, type TropheeUp } from '../../db/trophees-data'
+  import TropheeGagne from '../trophees/TropheeGagne.svelte'
+  import { feteReussie } from '../../engine/skins'
   import { onMount } from 'svelte'
   import Cigogne from '../Cigogne.svelte'
   import XpFin from '../xp/XpFin.svelte'
@@ -22,6 +25,7 @@
 
   // Coffre de fête (v0.37) : gagné si la fête est réussie (70 % du premier coup), sinon on peut retenter.
   let chest = $state<FeteChestStatus | undefined>()
+  let tropheeUps = $state<TropheeUp[]>([])
   const layers = chestImages('fete')
 
   onMount(() => {
@@ -32,6 +36,8 @@
       if (c.menu?.key === o.key) await bumpChemin('jour')
       await completeFete(o)
       chest = await grantFeteChest(occKey, firstTry, total)
+      // Trophée « Le calendrier complet » (v0.47) : fête réussie, comptée une fois par année.
+      if (feteReussie(firstTry, total)) tropheeUps = await feteTrophee(o.fete.id, String(o.date.getFullYear()))
     })
   })
 
@@ -47,6 +53,7 @@
       <h1 lang="ro">{fete.salut.ro}</h1>
       <span class="muted s14">{firstTry} bonne{firstTry > 1 ? 's' : ''} réponse{firstTry > 1 ? 's' : ''} sur {total} du premier coup</span>
     </div>
+    {#if tropheeUps.length}<TropheeGagne ups={tropheeUps} />{/if}
     <div class="stage">
       <Cigogne humeur="fiere" taille={130} />
       <span class="souvenir"><img src={feteIcon(fete.icone)} alt="Souvenir : {fete.fr}" width="56" height="56" /></span>

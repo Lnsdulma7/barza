@@ -9,7 +9,7 @@
   import { feedback } from '../sfx'
   import type { Retenir } from '../minijeu/assets'
 
-  let { items, seen, palier = 2, onend, onquit }: { items: CardItem[]; seen: Set<string>; palier?: Palier; onend: (r: { won: boolean; sub: string; retenir: Retenir[] }) => void; onquit: () => void } = $props()
+  let { items, seen, palier = 2, onend, onquit }: { items: CardItem[]; seen: Set<string>; palier?: Palier; onend: (r: { won: boolean; parfait?: boolean; sub: string; retenir: Retenir[] }) => void; onquit: () => void } = $props()
   const cards: HoraCard[] = buildHora(items, seen, seededRng(Date.now()), palier)
   const MAX_MISSES = horaMaxMisses(palier)
   let open = $state<number[]>([])
@@ -43,7 +43,7 @@
   }
   function finish() {
     const retenir = wrong.length ? wrong : [{ ro: cards.find((c) => c.side === 'ro')!.text, note: cards.find((c) => c.side === 'fr')!.text }]
-    setTimeout(() => onend({ won: horaWon(misses, MAX_MISSES), sub: `${cards.length / 2} paires · ${misses} essai${misses > 1 ? 's' : ''} raté${misses > 1 ? 's' : ''}`, retenir }), 600)
+    setTimeout(() => onend({ won: horaWon(misses, MAX_MISSES), parfait: misses === 0, sub: `${cards.length / 2} paires · ${misses} essai${misses > 1 ? 's' : ''} raté${misses > 1 ? 's' : ''}`, retenir }), 600)
   }
   $effect(() => { if (misses > MAX_MISSES && !busy) finish() })
 </script>

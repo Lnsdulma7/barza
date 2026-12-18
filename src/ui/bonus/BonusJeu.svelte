@@ -4,6 +4,8 @@
   import { onMount, untrack } from 'svelte'
   import { loadReviewContext } from '../../db/review-data'
   import { winBonus } from '../../db/hearts-data'
+  import { winTrophee, type TropheeUp } from '../../db/trophees-data'
+  import TropheeGagne from '../trophees/TropheeGagne.svelte'
   import { BONUS, bonusOfDay, type BonusGame } from '../../engine/bonus'
   import { dayKey } from '../../engine/xp'
   import type { CardItem } from '../../engine/packs'
@@ -49,11 +51,14 @@
   })
   const start = () => { round++; phase = 'jeu' }
   const quit = () => go('accueil')
-  async function end(r: { won: boolean; sub: string; retenir: Retenir[] }) {
+  let ups = $state<TropheeUp[]>([])
+  async function end(r: { won: boolean; parfait?: boolean; sub: string; retenir: Retenir[] }) {
     let gained = false
     monte = undefined
+    ups = []
     if (r.won) {
       gained = (await winBonus()).gained
+      ups = await winTrophee(game, !!r.parfait)
       const p = await winPalier(game)
       if (p.after > p.before) monte = p.after
     }
@@ -87,6 +92,7 @@
         {#if !result.gained}<span class="muted s13">Ton cœur bonus du jour est déjà gagné : cette partie était pour le plaisir.</span>{/if}
       {/if}
     </div>
+    {#if result.won && ups.length}<TropheeGagne {ups} />{/if}
     <div class="card ret">
       <span class="label">À retenir</span>
       {#each result.retenir as r, k (k)}<span><b lang="ro">{r.ro}</b> <span class="muted">· {r.note}</span></span>{/each}

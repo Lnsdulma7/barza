@@ -1,0 +1,108 @@
+// Médaille frappée (forme T3, CHOISIE par Léo le 2026-12-19) : médaille ronde à facettes de métal pliées, cordon
+// rouge et blanc (mărțișor), effigie entièrement en métal et en relief, losanges gravés en bordure. Le nombre de
+// losanges sous l'effigie dit le palier (1, 2, 3) sans compter sur la couleur. L'or porte un reflet qui passe.
+// Dessin calculé (aucune image en plus) ; les filtres et dégradés sont partagés dans un <svg> caché du document.
+import type { Palier, TropheeDef } from '../../engine/trophees'
+import { bossSprite, allySprite } from '../voyage/assets'
+import { vulpita, jeuIcon } from '../minijeu/assets'
+import { objetIcon } from '../coeurs/store'
+
+const named = (m: Record<string, string>) => Object.fromEntries(Object.entries(m).map(([k, v]) => [k.replace(/^.*\/|\.svg$/g, ''), v]))
+const CIGOGNE = named(import.meta.glob('../../assets/cigogne/*.svg', { eager: true, query: '?url', import: 'default' }) as Record<string, string>)
+const ICONES = named(import.meta.glob('../../assets/icones/*.svg', { eager: true, query: '?url', import: 'default' }) as Record<string, string>)
+
+type Metal = 'lk' | 'br' | 'ar' | 'or'
+const TK: Metal[] = ['lk', 'br', 'ar', 'or']
+const MET: Record<Metal, [string, string, string]> = {
+  lk: ['#9a9184', '#cfc6b8', '#ece6db'],
+  br: ['#6e3f1c', '#b0703a', '#f2b884'],
+  ar: ['#5f6672', '#aab2bc', '#f6f9fc'],
+  or: ['#8a5d0e', '#d9a527', '#fff0a6'],
+}
+
+/** Effigie (dessin principal) et petit objet en médaillon, selon le trophée. */
+export function effigie(def: TropheeDef): { img: string; ic?: string } {
+  switch (def.cat) {
+    case 'super':
+    case 'boss': return { img: bossSprite(def.id, 'defi') }
+    case 'jeu': return { img: vulpita('fiere'), ic: jeuIcon(def.id === 'vendange' ? 'grappe' : 'billet') }
+    case 'bonus': {
+      const host = ({ drum: 'nicu', placinte: 'bunica', cosuri: 'cumatra', hora: 'andrei' } as const)[def.id as 'drum'] ?? 'nicu'
+      return { img: allySprite(host, 'content'), ic: def.id === 'cosuri' ? jeuIcon('panier') : undefined }
+    }
+  }
+  const ic: Record<string, string | undefined> = {
+    revanche: objetIcon('epee'), duelp: objetIcon('etincelle'), chasse: objetIcon('bouclier'),
+    cle: ICONES.cadenas, nid: ICONES.nid, fetes: ICONES.martisor,
+  }
+  return { img: CIGOGNE[def.id === 'revanche' ? 'encourage' : 'fiere'], ic: ic[def.id] }
+}
+
+const hx = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16))
+const mix = (a: string, b: string, t: number) => { const x = hx(a), y = hx(b); return '#' + x.map((v, i) => Math.round(v + (y[i] - v) * t).toString(16).padStart(2, '0')).join('') }
+const shade = (k: Metal, t: number) => { const [d, m, l] = MET[k]; t = Math.max(0, Math.min(1, t)); return t < 0.5 ? mix(d, m, t * 2) : mix(m, l, (t - 0.5) * 2) }
+type Pt = [number, number]
+const P = (pts: Pt[]) => pts.map((p) => p.map((v) => +v.toFixed(2)).join(',')).join(' ')
+const circ = (cx: number, cy: number, r: number, n: number, rot = 0): Pt[] => Array.from({ length: n }, (_, i) => { const a = rot + (i * 2 * Math.PI) / n; return [cx + r * Math.cos(a), cy + r * Math.sin(a)] })
+const C: Pt = [50, 66]
+const OUT = circ(50, 66, 44, 20, -Math.PI / 2)
+const INN = circ(50, 66, 35, 20, -Math.PI / 2)
+const L: Pt = [-0.55, -0.83]
+
+/** Anneau de facettes : chaque pan est éclairé selon son orientation (lumière en haut à gauche, charte origami). */
+function ring(k: Metal): string {
+  let s = ''
+  for (let i = 0; i < OUT.length; i++) {
+    const j = (i + 1) % OUT.length, o1 = OUT[i], o2 = OUT[j], i1 = INN[i], i2 = INN[j]
+    let n: Pt = [o2[1] - o1[1], o1[0] - o2[0]]
+    const ln = Math.hypot(n[0], n[1]); n = [n[0] / ln, n[1] / ln]
+    if (n[0] * ((o1[0] + o2[0]) / 2 - C[0]) + n[1] * ((o1[1] + o2[1]) / 2 - C[1]) < 0) n = [-n[0], -n[1]]
+    const t = 0.5 + 0.5 * (n[0] * L[0] + n[1] * L[1])
+    s += `<polygon points="${P([o1, o2, i2])}" fill="${shade(k, t + 0.06)}"/><polygon points="${P([o1, i2, i1])}" fill="${shade(k, t - 0.1)}"/>`
+  }
+  return s + `<polygon points="${P(OUT)}" fill="none" stroke="${MET[k][0]}" stroke-width=".7" stroke-linejoin="round"/><polygon points="${P(INN)}" fill="none" stroke="${MET[k][2]}" stroke-opacity=".7" stroke-width=".6"/>`
+}
+const loz = (x: number, y: number, r: number, fill: string) => `<polygon points="${P([[x, y - r], [x + r * 0.8, y], [x, y + r], [x - r * 0.8, y]])}" fill="${fill}"/>`
+
+let defsDone = false
+/** Filtres (effigie en métal, silhouette), dégradés et découpes, une fois par document. */
+export function ensureDefs(): void {
+  if (defsDone || typeof document === 'undefined') return
+  defsDone = true
+  const rgb = (h: string) => hx(h).map((v) => (v / 255).toFixed(3))
+  let d = ''
+  for (const k of TK) {
+    const [a, b, c] = MET[k], [A, B, Cc] = [a, b, c].map(rgb)
+    d += `<filter id="trm-${k}" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values=".33 .5 .17 0 0 .33 .5 .17 0 0 .33 .5 .17 0 0 0 0 0 1 0" result="g"/><feComponentTransfer in="g" result="m"><feFuncR type="table" tableValues="${A[0]} ${B[0]} ${Cc[0]}"/><feFuncG type="table" tableValues="${A[1]} ${B[1]} ${Cc[1]}"/><feFuncB type="table" tableValues="${A[2]} ${B[2]} ${Cc[2]}"/></feComponentTransfer><feOffset in="SourceAlpha" dx=".8" dy="1" result="o"/><feFlood flood-color="${a}" flood-opacity=".9"/><feComposite in2="o" operator="in" result="sh"/><feOffset in="SourceAlpha" dx="-.6" dy="-.6" result="o2"/><feFlood flood-color="${c}"/><feComposite in2="o2" operator="in" result="hi"/><feMerge><feMergeNode in="sh"/><feMergeNode in="hi"/><feMergeNode in="m"/></feMerge></filter>`
+    d += `<radialGradient id="trg-${k}" cx="38%" cy="30%" r="80%"><stop offset="0" stop-color="${c}"/><stop offset=".45" stop-color="${b}"/><stop offset="1" stop-color="${a}"/></radialGradient>`
+  }
+  d += `<filter id="trsil" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 .42 0 0 0 0 .38 0 0 0 0 .34 0 0 0 .55 0"/></filter>`
+  d += `<linearGradient id="trsheen" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>`
+  d += `<clipPath id="trci"><polygon points="${P(INN)}"/></clipPath><clipPath id="trco"><polygon points="${P(OUT)}"/></clipPath>`
+  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg')
+  svg.setAttribute('width', '0'); svg.setAttribute('height', '0'); svg.setAttribute('aria-hidden', 'true')
+  svg.style.position = 'absolute'
+  svg.innerHTML = `<defs>${d}</defs>`
+  document.body.appendChild(svg)
+}
+
+/** La médaille en SVG (chaîne), à la largeur demandée. */
+export function medaille(def: TropheeDef, p: Palier, w = 86): string {
+  ensureDefs()
+  const k = TK[p], on = p > 0
+  const rd = on ? '#c8433d' : '#c9c0b3', wt = on ? '#f6eee2' : '#e4ddd2'
+  const f = on ? `url(#trm-${k})` : 'url(#trsil)'
+  const { img, ic } = effigie(def)
+  let s = `<polygon points="${P([[28, -4], [45, -4], [57, 32], [40, 32]])}" fill="${rd}"/><polygon points="${P([[72, -4], [55, -4], [43, 32], [60, 32]])}" fill="${wt}"/><polygon points="${P([[55, -4], [60, -4], [49, 28], [46, 24]])}" fill="${rd}" opacity=".55"/>`
+  s += `<polygon points="${P([[40, 18], [60, 18], [62, 25], [38, 25]])}" fill="${shade(k, 0.65)}" stroke="${MET[k][0]}" stroke-width=".5"/>`
+  s += `<polygon points="${P(OUT)}" fill="${MET[k][0]}" transform="translate(1.2 2)" opacity=".35"/>`
+  s += ring(k)
+  s += `<polygon points="${P(INN)}" fill="url(#trg-${k})"/>`
+  s += circ(50, 66, 39.6, 20, -Math.PI / 2 + Math.PI / 20).map(([x, y]) => `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r=".9" fill="${MET[k][0]}" opacity=".55"/>`).join('')
+  const ew = 66, eh = (ew * 90) / 80
+  s += `<g clip-path="url(#trci)"><image href="${img}" x="17" y="34" width="${ew}" height="${eh}" filter="${f}"/>${ic ? `<image href="${ic}" x="${17 + ew * 0.58}" y="${34 + eh * 0.5}" width="${ew * 0.38}" height="${ew * 0.38}" filter="${f}"/>` : ''}</g>`
+  for (let i = 0; i < p; i++) { const x = 50 + (i - (p - 1) / 2) * 9; s += loz(x, 96, 3.6, MET[k][0]) + loz(x, 96, 2.6, MET[k][2]) }
+  if (p === 3) s += `<g clip-path="url(#trco)" style="mix-blend-mode:screen"><rect class="tr-sheen" x="-40" y="-20" width="34" height="160" fill="url(#trsheen)" transform="rotate(18 50 60)"/></g>`
+  const label = `${def.nom}, ${['verrouillé', 'bronze', 'argent', 'or'][p]}`.replace(/"/g, '&quot;')
+  return `<svg viewBox="-4 -6 108 128" width="${w}" height="${Math.round((w * 128) / 108)}" role="img" aria-label="${label}">${s}</svg>`
+}
