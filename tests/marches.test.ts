@@ -38,6 +38,18 @@ describe('contenu des marches', () => {
   })
 })
 
+describe('niveaux des marches', () => {
+  it('B1, puis B1+, puis B2 dans l’ordre du fichier', () => {
+    const rank = (l?: string) => (l === 'B2' ? 2 : l === 'B1+' ? 1 : 0)
+    for (const list of [file.grammaire, file.conjugaison]) {
+      const r = list.map((m) => rank(m.level))
+      expect(r).toEqual([...r].sort())
+      expect(r).toContain(1)
+      expect(r).toContain(2)
+    }
+  })
+})
+
 describe('questions de grammaire', () => {
   const m = file.grammaire[0]
   const qs = gramQuestions(m, rng())

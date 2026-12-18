@@ -45,8 +45,12 @@ export type GramAutre =
   | { k: 'order'; fr: string; /** Mots dans le bon ordre. */ w: string[]; /** Mots en trop. */ x?: string[]; /** Autres ordres acceptés. */ alt?: string[][]; why?: string }
   | { k: 'error'; fr: string; /** Trois phrases, une seule fausse. */ s: [string, string, string]; /** Indice de la phrase fausse. */ bad: 0 | 1 | 2; /** La phrase corrigée. */ fix: string; why?: string }
 
+export type MarcheLevel = 'B1' | 'B1+' | 'B2'
+
 export interface GramMarche {
   id: string
+  /** Niveau de la marche (absent = B1). Les marches se suivent dans l'ordre du fichier : B1, puis B1+, puis B2. */
+  level?: MarcheLevel
   /** Leçon de grammaire concernée (pour « Revoir la leçon »). */
   lesson: string
   title: string
@@ -64,6 +68,7 @@ export interface GramMarche {
 
 export interface ConjMarche {
   id: string
+  level?: MarcheLevel
   tense: TenseId
   /** Clé des formes dans le verbe, si ce n'est pas le temps (ex. `viitorO` pour « o să »). */
   key?: string
@@ -151,6 +156,9 @@ function gramGaps(m: GramMarche, rng: Rng): MarcheQ[] {
 
 // ————— Conjugaison —————
 
+const marcheLabel = (m: Pick<ConjMarche, 'tense' | 'key'>) =>
+  m.key === 'viitorO' ? 'futur avec « o să »' : m.key === 'viitorAm' ? 'futur avec « am să »' : TENSE_BY_ID[m.tense].au
+
 const PRONOUN: Record<string, string> = { eu: 'Eu', tu: 'Tu', 'el / ea': 'El / Ea', noi: 'Noi', voi: 'Voi', 'ei / ele': 'Ei / Ele' }
 
 /** Formes d'un verbe pour une marche (clé du pack), avec les réponses acceptées de chaque personne. */
@@ -225,7 +233,7 @@ export function conjQuestions(m: ConjMarche, verbs: Map<string, VerbItem>, rng: 
       phase,
       fr: `${v.inf} (${v.fr})${m.tense === 'imperativ' ? ` · ${cur.person}` : ''}`,
       ro: `${subject}___`,
-      label: m.key === 'viitorO' ? 'futur avec « o să »' : tense.au,
+      label: marcheLabel(m),
       answer: cur.form,
       accepted: [...new Set(cur.accepted)],
       choices: phase === 'taper' ? undefined : shuffle([cur.form, ...wrong], rng),
@@ -285,7 +293,7 @@ function conjTableQ(m: ConjMarche, v: VerbItem, i: number, rng: Rng): MarcheQ {
   const solution = cells.filter((c) => c.blank).map((c) => c.form).join(' · ')
   return {
     key: `${m.id}#a${i}`, phase: 'autre', kind: 'table',
-    fr: `${v.inf} (${v.fr})`, ro: '', label: m.key === 'viitorO' ? 'futur avec « o să »' : TENSE_BY_ID[m.tense].au,
+    fr: `${v.inf} (${v.fr})`, ro: '', label: marcheLabel(m),
     answer: cells.filter((c) => c.blank).map((c) => c.form).join('|'), accepted: [], cells, speak: solution.replace(' · ', ', '), solution,
     itemId: v.id, exercise: `conj-marche:${m.tense}`,
   }
@@ -353,6 +361,7 @@ export function checkMarches(file: MarchesFile, opts: { lessons: Set<string>; ve
     ids.add(m.id)
     if (CEDILLA.test(texts(m))) errs.push(`${m.id} : cédille (ş/ţ) au lieu de la virgule (ș/ț)`)
     if (!allies.includes(m.ex.who)) errs.push(`${m.id} : allié inconnu ${m.ex.who}`)
+    if (m.level && !['B1', 'B1+', 'B2'].includes(m.level)) errs.push(`${m.id} : niveau inconnu ${m.level}`)
     if (!m.barza.trim() || !m.tip.trim()) errs.push(`${m.id} : bulle ou coup de pouce vide`)
   }
   for (const m of file.grammaire) {

@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.47.0 — 2026-12-19
+
+Marches d'Apprendre : niveaux B1+ et B2 (choix de Léo, option A, 2e partie).
+
+- **19 nouvelles marches**, à la suite des B1 (on passe de l'une à l'autre dans l'ordre) : le niveau s'affiche dans l'en-tête de la marche.
+- **Grammaire** (8) : B1+ unui / unei / unor, « ți le dau », al / a avec un adjectif, cărora ; B2 îmi pare rău / mi-e dor, i-am / le-am, pluriels à apprendre (orașe, ouă, picioare), reprise « lui Ion îi dau ». 80 exercices, relus.
+- **Conjugaison** (11) : B1+ irréguliers du présent, participes irréguliers, imparfait, futur « am să », subjonctif après « vreau să », conditionnel ; B2 présent à alternance, passé composé varié, futur « voi », subjonctif 3es personnes, impératif négatif.
+- Les temps absents du pack (plus-que-parfait, conditionnel passé, subjonctif passé, présomptif, futur antérieur) demandent d'ajouter leurs formes aux verbes : prochain lot.
+
 ## 0.46.0 — 2026-12-18
 
 Marches d'Apprendre plus longues et plus variées (choix de Léo, option A).
