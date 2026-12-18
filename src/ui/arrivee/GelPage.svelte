@@ -116,7 +116,7 @@
   .mult.on { opacity: 1; animation: pose .5s cubic-bezier(.2, 1.3, .4, 1); }
   @keyframes tourne { to { transform: rotate(360deg); } }
   @keyframes pose { 0% { transform: translateY(-70px) scale(.4) rotate(-60deg); opacity: 0; } 70% { transform: translateY(6px) scale(1.12) rotate(8deg); opacity: 1; } 100% { transform: none; } }
-  .gel::before { background: conic-gradient(#8fcbea 25%, #e6f6ff 0 50%, #8fcbea 0 75%, #e6f6ff 0) 0 0 / 8px 8px !important; }
+  .gel::before { display: none; background: conic-gradient(#8fcbea 25%, #e6f6ff 0 50%, #8fcbea 0 75%, #e6f6ff 0) 0 0 / 8px 8px !important; }
   /* Texte du dessus : bleu assez foncé pour tenir 4,5:1 sur le fond Ivoire comme sur le fond sombre. */
   .gel .ar-ov { color: #8fcbea; }
   :global(:root[data-theme='ivoire']) .gel .ar-ov { color: #2f6a8a; }
