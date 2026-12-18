@@ -5,7 +5,7 @@ import marches from '../content/marches/marches-1.json'
 import type { VerbItem } from '../src/engine/content-types'
 import { seededRng } from '../src/engine/quiz'
 import {
-  answerRun, checkMarches, conjPattern, conjQuestions, formParts, gradeMarche, gramQuestions, ladderStep, MARCHE_SIZE, nextMarche, PHASES,
+  answerRun, checkMarches, conjPattern, AUTRE_SIZE, conjQuestions, formParts, gradeMarche, gramQuestions, ladderStep, MARCHE_SIZE, passFor, nextMarche, PHASES,
   startRun, stemOf, type MarchesFile,
 } from '../src/engine/marches'
 
@@ -42,8 +42,8 @@ describe('questions de grammaire', () => {
   const m = file.grammaire[0]
   const qs = gramQuestions(m, rng())
   it('suivent l’échelle : 2 avec aide (2 choix), 2 tout seul (3 choix), 2 à taper', () => {
-    expect(qs.map((q) => q.phase)).toEqual(PHASES)
-    expect(qs.map((q) => q.choices?.length ?? 0)).toEqual([2, 2, 3, 3, 0, 0])
+    expect(qs.slice(0, 6).map((q) => q.phase)).toEqual(PHASES)
+    expect(qs.slice(0, 6).map((q) => q.choices?.length ?? 0)).toEqual([2, 2, 3, 3, 0, 0])
     for (const q of qs) if (q.choices) expect(q.choices).toContain(q.answer)
   })
   it('lisent la phrase complète et notent une tentative de grammaire', () => {
@@ -62,9 +62,9 @@ describe('questions de conjugaison', () => {
   it('sont construites à partir des formes du pack', () => {
     const m = file.conjugaison.find((x) => x.id === 'c.pr.5')!
     const qs = conjQuestions(m, verbs, rng())
-    expect(qs).toHaveLength(MARCHE_SIZE)
+    expect(qs).toHaveLength(MARCHE_SIZE + AUTRE_SIZE)
     const lucra = verbs.get('verb.conj.lucra')!.forms.prezent as string[]
-    for (const q of qs) {
+    for (const q of qs.slice(0, MARCHE_SIZE)) {
       expect(lucra.slice(0, 3)).toContain(q.answer)
       if (q.choices) expect(new Set(q.choices).size).toBe(q.choices.length)
       expect(q.exercise).toBe('conj-marche:prezent')
@@ -80,6 +80,43 @@ describe('questions de conjugaison', () => {
     const m = file.conjugaison.find((x) => x.id === 'c.pr.1')!
     const qs = conjQuestions({ ...m, persons: [2] }, verbs, rng())
     expect(gradeMarche({ ...qs[4] }, 'e')).toBe('juste')
+  })
+})
+
+describe('exercices « Autrement »', () => {
+  it('grammaire : 4 exercices (ordre, erreur) bien corrigés', () => {
+    const m = file.grammaire[0]
+    const qs = gramQuestions(m, rng()).slice(6)
+    expect(qs.map((q) => q.kind)).toEqual(['order', 'order', 'error', 'error'])
+    expect(qs.every((q) => q.phase === 'autre')).toBe(true)
+    const order = qs[0]
+    expect(order.tiles).toContain('doi')
+    expect(gradeMarche(order, order.answer)).toBe('juste')
+    expect(gradeMarche(order, 'Am două surori și frate un')).toBe('faux')
+    const err = qs[2]
+    expect(err.choices).toHaveLength(3)
+    expect(gradeMarche(err, err.answer)).toBe('juste')
+    expect(gradeMarche(err, err.choices!.find((c) => c !== err.answer)!)).toBe('faux')
+  })
+  it('conjugaison : temps en contexte et tableau, corrigés cases par cases', () => {
+    const m = file.conjugaison.find((x) => x.id === 'c.pc.1')!
+    const qs = conjQuestions(m, verbs, rng()).slice(6)
+    expect(qs.map((q) => q.kind)).toEqual(['tense', 'table', 'tense', 'table'])
+    const t = qs[0]
+    expect(t.choices).toContain('Passé composé')
+    expect(gradeMarche(t, 'Passé composé')).toBe('juste')
+    const tab = qs[1]
+    const blanks = tab.cells!.filter((c) => c.blank)
+    expect(blanks).toHaveLength(2)
+    expect(gradeMarche(tab, blanks.map((c) => c.form).join('|'))).toBe('juste')
+    expect(gradeMarche(tab, 'x|y')).toBe('faux')
+  })
+  it('l’impératif n’a pas de question de temps (seulement des tableaux)', () => {
+    const m = file.conjugaison.find((x) => x.id === 'c.ip.1')!
+    expect(conjQuestions(m, verbs, rng()).slice(6).every((q) => q.kind === 'table')).toBe(true)
+  })
+  it('le seuil de réussite est aux deux tiers', () => {
+    expect([passFor(6), passFor(10)]).toEqual([4, 7])
   })
 })
 
@@ -102,13 +139,13 @@ describe('déroulé', () => {
   it('une erreur revient une seule fois, en fin de marche', () => {
     let r = startRun(qs)
     r = answerRun(r, 'faux')
-    expect(r.queue).toHaveLength(6)
+    expect(r.queue).toHaveLength(10)
     expect(r.queue.at(-1)?.retry).toBe(true)
-    for (let i = 0; i < 5; i++) r = answerRun(r, 'juste')
-    expect(r.answered).toBe(6)
+    for (let i = 0; i < 9; i++) r = answerRun(r, 'juste')
+    expect(r.answered).toBe(10)
     r = answerRun(r, 'faux')
     expect(r.queue).toHaveLength(0)
-    expect(r.firstTry).toBe(5)
+    expect(r.firstTry).toBe(9)
   })
   it('compte le combo et l’échelle', () => {
     let r = startRun(qs)
@@ -117,7 +154,8 @@ describe('déroulé', () => {
     expect(ladderStep(r.queue[0], true)).toBe(0)
     expect(ladderStep(qs[0], false)).toBe(1)
     expect(ladderStep(qs[4], false)).toBe(2)
-    expect(ladderStep(undefined, false)).toBe(3)
+    expect(ladderStep(qs[6], false)).toBe(3)
+    expect(ladderStep(undefined, false)).toBe(4)
   })
   it('propose la première marche pas encore réussie', () => {
     expect(nextMarche(file.grammaire, new Set())?.id).toBe('g.nb.1')
