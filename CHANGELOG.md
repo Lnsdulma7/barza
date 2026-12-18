@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.48.0 — 2026-12-19
+## 0.49.0 — 2026-12-19
 
 Marches d'Apprendre : niveaux B1+ et B2 (choix de Léo, option A, 2e partie).
 
@@ -8,6 +8,18 @@ Marches d'Apprendre : niveaux B1+ et B2 (choix de Léo, option A, 2e partie).
 - **Grammaire** (8) : B1+ unui / unei / unor, « ți le dau », al / a avec un adjectif, cărora ; B2 îmi pare rău / mi-e dor, i-am / le-am, pluriels à apprendre (orașe, ouă, picioare), reprise « lui Ion îi dau ». 80 exercices, relus.
 - **Conjugaison** (11) : B1+ irréguliers du présent, participes irréguliers, imparfait, futur « am să », subjonctif après « vreau să », conditionnel ; B2 présent à alternance, passé composé varié, futur « voi », subjonctif 3es personnes, impératif négatif.
 - Les temps absents du pack (plus-que-parfait, conditionnel passé, subjonctif passé, présomptif, futur antérieur) demandent d'ajouter leurs formes aux verbes : prochain lot.
+
+## 0.48.0 — 2026-12-19
+
+Salle des trophées (planche validée par Léo le 2026-12-19 : médaille frappée T3, étagère S1, barème A, 6 trophées spéciaux).
+
+- **30 médailles frappées** en origami et métal (cordon mărțișor, effigie en relief, losanges du palier) : 8 super boss, 16 boss et mini boss (Apprendre et mini duel cumulés), 2 jeux du jour, 4 jeux bonus. Bronze, argent, or ; l'or a un reflet qui passe.
+- **Barème** : boss 1 · 3 · 5 victoires dont 1 sans faute pour l'or ; jeux du jour 1 · 10 · 25 et jeux bonus 1 · 7 · 20, dont 1 partie parfaite pour l'or. Une victoire comptée par jour et par trophée, jamais de palier perdu, ni XP ni lei pour un palier.
+- **6 trophées spéciaux** : La revanche, Duel parfait, Tableau de chasse, Les clés des villes, Le nid retrouvé (pièce unique en or), Le calendrier complet.
+- **Accueil** : étagère entre « Ta garde-robe » et « Prochaine fête » (5 dernières médailles, compte par métal, prochain palier avec sa jauge). **Vitrine** (#/accueil/trophees) par famille, fiche avec médaille qu'on incline du doigt et paliers.
+- **Montée de palier** sur l'écran de victoire (boss, super boss, conjugaison, duel, jeux, fêtes) : la médaille se replie et revient dans le nouveau métal, éclats de papier, Verre chantant (une note par palier).
+- **Super boss rejouables** une fois vaincus (« Revanche d'honneur ») pour viser l'argent et l'or.
+- **Reprise** : les boss déjà vaincus reçoivent leur bronze ; les jours de jeu du jour et de jeu bonus déjà gagnés comptent pour leur jeu.
 
 ## 0.47.0 — 2026-12-19
 

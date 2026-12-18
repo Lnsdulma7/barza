@@ -11,7 +11,7 @@
   import { LEGUMES } from './legumes'
   import type { Palier } from '../../engine/palier'
 
-  let { palier = 2, onend, onquit }: { palier?: Palier; onend: (r: { won: boolean; sub: string; retenir: Retenir[] }) => void; onquit: () => void } = $props()
+  let { palier = 2, onend, onquit }: { palier?: Palier; onend: (r: { won: boolean; parfait?: boolean; sub: string; retenir: Retenir[] }) => void; onquit: () => void } = $props()
   const rng = seededRng(Date.now())
   const recettes: Recette[] = Array.from({ length: PLACINTE_ROUNDS }, (_, k) => buildRecette(rng, k, palier))
   let i = $state(0)
@@ -42,7 +42,7 @@
     else if (missed.length < 3) missed.push({ ro: r.ro, note: r.fr })
   }
   function next() {
-    if (i + 1 >= PLACINTE_ROUNDS) onend({ won: placinteWon(right), sub: `${right} recette${right > 1 ? 's' : ''} sur ${PLACINTE_ROUNDS}`, retenir: missed.length ? missed : [{ ro: 'doi / două', note: 'masculin / féminin et neutre pluriel' }] })
+    if (i + 1 >= PLACINTE_ROUNDS) onend({ won: placinteWon(right), parfait: right === PLACINTE_ROUNDS, sub: `${right} recette${right > 1 ? 's' : ''} sur ${PLACINTE_ROUNDS}`, retenir: missed.length ? missed : [{ ro: 'doi / două', note: 'masculin / féminin et neutre pluriel' }] })
     else i++
   }
   // Contenu du bol : une pile de petits légumes qui se chevauchent (au plus 12 visibles), position fixe par rang.
