@@ -1,6 +1,6 @@
 // Marches de grammaire et de conjugaison (lot 19) : marche réussie = ligne `achievements` « marche:<id> ».
 import marchesFile from '../../content/marches/marches-1.json'
-import { MARCHE_PASS, nextMarche, type ConjMarche, type GramMarche, type MarchesFile } from '../engine/marches'
+import { nextMarche, passFor, type ConjMarche, type GramMarche, type MarchesFile } from '../engine/marches'
 import { db, type BarzaDB } from './db'
 
 const FILE = marchesFile as MarchesFile
@@ -18,8 +18,8 @@ export async function markMarchePassed(id: string, now = new Date(), base: Barza
   if (!(await base.achievements.get(key))) await base.achievements.put({ id: key, at: now })
 }
 
-/** Réussie du premier coup au moins MARCHE_PASS fois sur 6 : elle ne revient plus. */
-export const isPassed = (firstTry: number) => firstTry >= MARCHE_PASS
+/** Réussie du premier coup aux deux tiers des exercices (4 sur 6, 7 sur 10) : elle ne revient plus. */
+export const isPassed = (firstTry: number, total = 10) => firstTry >= passFor(total)
 
 /** Prochaine marche du domaine, dans l'ordre du fichier (la dernière reste proposée quand tout est fait). */
 export async function nextMarcheOf(kind: 'gram' | 'conj', base: BarzaDB = db) {
