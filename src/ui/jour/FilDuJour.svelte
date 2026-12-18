@@ -144,10 +144,8 @@
   .r-t.done-t { color: var(--text-2); font-weight: 500; text-decoration: line-through; text-decoration-color: var(--ocre); }
   .cta { position: relative; flex: 1; min-width: 0; display: flex; align-items: center; gap: 12px; text-align: left; background: var(--accent-btn); color: #fff; border: 0; border-radius: 28px;
     padding: 16px 22px 16px 22px; box-shadow: none; cursor: pointer; font: inherit; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
-  /* Menu de fête (v0.36) : couleurs de la fête, frise brodée en bas, icône pixel. */
+  /* Menu de fête (v0.36) : couleurs de la fête, icône pixel. */
   .cta.fete { background: var(--fc1, var(--accent-btn)); box-shadow: none; overflow: hidden; padding-bottom: 22px; }
-  .cta.fete::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; pointer-events: none;
-    background: conic-gradient(var(--fc2) 25%, var(--fc3) 0 50%, var(--fc2) 0 75%, var(--fc3) 0) 0 0 / 6px 6px; }
   .c-k.fk { color: var(--fc3, #ffe7a8); font-size: 12px; font-weight: 700; letter-spacing: .02em; }
   .f-ic { image-rendering: pixelated; flex: none; filter: drop-shadow(0 2px 0 rgba(0,0,0,.35)); }
   .cta.soft:active, .cta.bonus:active { box-shadow: none; }

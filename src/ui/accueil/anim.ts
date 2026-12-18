@@ -4,7 +4,7 @@
 // - le bouton du jour (Vocabulaire, puis Apprendre et Quiz la première fois de la journée où chacun devient le bouton du jour) :
 //   grosse animation, avec le son « Émerveillement » ;
 // - session finie : les lettres de « Session du jour » se soulèvent, « terminée » devient doré et scintille, Barza claque du bec.
-// Une fois par jour et par moment (mémoire dans localStorage). Rien de tout cela si « Réduire les animations » est actif.
+// Rejouées à chaque lancement de l'app (une fois par lancement, pas une fois par jour). Rien de tout cela si « Réduire les animations » est actif.
 import { reducedMotion } from '../fx/confetti'
 import { jouer } from './sons'
 import { cri } from '../sfx'
@@ -12,17 +12,15 @@ import { cri } from '../sfx'
 const wait = (ms: number) => new Promise<void>((r) => setTimeout(r, ms))
 const reduced = () => reducedMotion()
 
-/** Une seule fois par jour pour une clé donnée. Renvoie vrai si c'est la première fois (et le note). */
+// Mémoire du lancement en cours (variable de module : remise à zéro à chaque lancement de l'app, pas une fois par jour).
+const vus = new Set<string>()
+/** Une seule fois par lancement de l'app pour une clé donnée. Renvoie vrai si c'est la première fois (et le note). */
 export function premiereFois(key: string): boolean {
-  try {
-    if (localStorage.getItem(key) === '1') return false
-    localStorage.setItem(key, '1')
-  } catch { /* stockage indisponible : on joue quand même */ }
+  if (vus.has(key)) return false
+  vus.add(key)
   return true
 }
-export function dejaVu(key: string): boolean {
-  try { return localStorage.getItem(key) === '1' } catch { return false }
-}
+export function dejaVu(key: string): boolean { return vus.has(key) }
 
 const overlay = () => !!document.querySelector('[aria-modal="true"], .ouv, .arrivee')
 
