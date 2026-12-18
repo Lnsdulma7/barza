@@ -16,7 +16,7 @@
 
   let { palier = 2, onend, onquit }: {
     palier?: Palier
-    onend: (r: { won: boolean; sub: string; retenir: Retenir[] }) => void
+    onend: (r: { won: boolean; parfait?: boolean; sub: string; retenir: Retenir[] }) => void
     onquit: () => void
   } = $props()
 
@@ -88,7 +88,7 @@
     })
     const de = clients.find((x) => x.price >= 20 && x.price % 10 !== 0)
     if (de && retenir.length < 3) retenir.push({ ro: leiRo(de.price), note: '« de » à partir de 20' })
-    onend({ won, sub: `${right} juste${right > 1 ? 's' : ''} sur ${MARCHE_CLIENTS}${won ? '' : ` · il en fallait ${MARCHE_GOAL}`}`, retenir })
+    onend({ won, parfait: won && right === MARCHE_CLIENTS, sub: `${right} juste${right > 1 ? 's' : ''} sur ${MARCHE_CLIENTS}${won ? '' : ` · il en fallait ${MARCHE_GOAL}`}`, retenir })
   }
 
   const kind = (v: number) => (v < 10 ? 'piece' : 'billet') as 'piece' | 'billet'

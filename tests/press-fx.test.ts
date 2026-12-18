@@ -37,3 +37,12 @@ describe('animations au toucher', () => {
     expect(BRAISE_VIBRATION.reduce((a, b) => a + b, 0)).toBeLessThanOrEqual(30)
   })
 })
+
+describe('verre des trophées (v0.47)', () => {
+  it('une note de plus par palier, la quinte basse en plus pour l’or', async () => {
+    const { verreTrophee } = await import('../src/engine/press-fx')
+    expect(verreTrophee(1).map((v) => v.midi)).toEqual([72])
+    expect(verreTrophee(2).map((v) => v.midi)).toEqual([72, 76])
+    expect(verreTrophee(3).map((v) => v.midi)).toEqual([72, 76, 79, 67])
+  })
+})

@@ -45,6 +45,13 @@ export function verreChantant(kind: BraiseSound): GlassVoice[] {
   return kind === 'recompense' ? [...base, { midi: 79, at: 0.25, dur: 1.8, v: 0.62, attack: 0.2 }] : base
 }
 
+/** Montée de palier d'un trophée : do5, mi5, sol5 égrenés (une note par palier), l'or ajoute la quinte basse tenue. */
+export function verreTrophee(palier: 1 | 2 | 3): GlassVoice[] {
+  const notes = [72, 76, 79].slice(0, palier)
+  const v: GlassVoice[] = notes.map((midi, i) => ({ midi, at: i * 0.14, dur: 1.5, v: 1 - i * 0.12, attack: 0.05 }))
+  return palier === 3 ? [...v, { midi: 67, at: 0.4, dur: 2.2, v: 0.45, attack: 0.3 }] : v
+}
+
 /** Partiels du verre : fondamentale, octave légèrement haute, douzième très discrète. */
 export const GLASS_PARTIALS: readonly (readonly [number, number])[] = [[1, 1], [2.01, 0.25], [3.02, 0.06]]
 

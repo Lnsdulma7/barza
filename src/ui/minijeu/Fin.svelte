@@ -3,8 +3,12 @@
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import { heartsLive } from '../coeurs/store'
   import { vulpita, type Retenir } from './assets'
+  import type { TropheeUp } from '../../db/trophees-data'
+  import TropheeGagne from '../trophees/TropheeGagne.svelte'
 
-  let { won, gained, label, sub, retenir, demain, onagain, onclose }: {
+  let { ups = [], won, gained, label, sub, retenir, demain, onagain, onclose }: {
+    /** Montées de palier des trophées (v0.47). */
+    ups?: TropheeUp[]
     won: boolean
     /** +1 cœur gagné (première victoire du jour). */
     gained: boolean
@@ -33,6 +37,7 @@
       {#if !gained}<span class="muted s13">Ton cœur du jour est déjà gagné : cette partie était pour le plaisir.</span>{/if}
     {/if}
   </div>
+  {#if won && ups.length}<TropheeGagne {ups} />{/if}
   <div class="card ret">
     <span class="label">À retenir</span>
     {#each retenir as r, k (k)}

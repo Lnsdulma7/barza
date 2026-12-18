@@ -10,7 +10,7 @@
   import type { Retenir } from '../minijeu/assets'
   import type { Palier } from '../../engine/palier'
 
-  let { palier = 2, onend, onquit }: { palier?: Palier; onend: (r: { won: boolean; sub: string; retenir: Retenir[] }) => void; onquit: () => void } = $props()
+  let { palier = 2, onend, onquit }: { palier?: Palier; onend: (r: { won: boolean; parfait?: boolean; sub: string; retenir: Retenir[] }) => void; onquit: () => void } = $props()
   const routes: Route[] = buildDrum(seededRng(Date.now()), palier)
   let i = $state(0)
   let right = $state(0)
@@ -51,7 +51,7 @@
     else if (missed.length < 3) missed.push({ ro: r.ro, note: r.fr })
   }
   function next() {
-    if (i + 1 >= DRUM_ROUNDS) onend({ won: drumWon(right), sub: `${right} itinéraire${right > 1 ? 's' : ''} sur ${DRUM_ROUNDS}`, retenir: missed.length ? missed : [{ ro: 'drept înainte · la dreapta · la stânga', note: 'tout droit · à droite · à gauche' }] })
+    if (i + 1 >= DRUM_ROUNDS) onend({ won: drumWon(right), parfait: right === DRUM_ROUNDS, sub: `${right} itinéraire${right > 1 ? 's' : ''} sur ${DRUM_ROUNDS}`, retenir: missed.length ? missed : [{ ro: 'drept înainte · la dreapta · la stânga', note: 'tout droit · à droite · à gauche' }] })
     else { title = undefined; i++ }
   }
 </script>

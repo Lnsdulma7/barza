@@ -5,7 +5,7 @@ import { db, DEFAULT_SETTINGS } from '../db/db'
 import { confetti, originOf } from './fx/confetti'
 import { CRIS_NOTES } from './cosmetiques'
 import { lookNow } from './look'
-import { BRAISE_VIBRATION, GLASS_PARTIALS, verreChantant, type BraiseSound } from '../engine/press-fx'
+import { BRAISE_VIBRATION, GLASS_PARTIALS, verreChantant, verreTrophee, type BraiseSound, type GlassVoice } from '../engine/press-fx'
 import { BASE_DECAY, BRASS_UNIT, CRIS, HAPTICS, MOTIFS, VIBRATIONS, VIBRATION_CRI, clacks, masterGain, midiToHz, motifDuration, type SfxEvent, type Timbre } from '../engine/sfx-motifs'
 
 export type { SfxEvent }
@@ -391,42 +391,53 @@ function verb(c: AudioContext): ConvolverNode {
   return glassVerb
 }
 
+/** Joue des voix de verre (partiels + petite réverbération), si l'audio est disponible. */
+function playGlass(voices: GlassVoice[], vol = 0.3): void {
+  try {
+    const c = audio()
+    if (!c || !master) return
+    const rv = verb(c)
+    const now = c.currentTime + 0.01
+    for (const v of voices) {
+      const t = now + v.at
+      const g = c.createGain()
+      g.gain.setValueAtTime(0.0001, t)
+      g.gain.exponentialRampToValueAtTime(vol * v.v, t + v.attack)
+      g.gain.exponentialRampToValueAtTime(0.0001, t + v.attack + v.dur)
+      g.connect(master)
+      g.connect(rv)
+      for (const [ratio, amp] of GLASS_PARTIALS) {
+        const o = c.createOscillator()
+        const og = c.createGain()
+        o.frequency.value = midiToHz(v.midi) * ratio
+        if (v.detune) o.detune.value = v.detune
+        og.gain.value = amp
+        o.connect(og)
+        og.connect(g)
+        o.start(t)
+        o.stop(t + v.attack + v.dur + 0.1)
+      }
+    }
+  } catch {
+    // Audio indisponible : on reste silencieux.
+  }
+}
+
 /** Toucher d'un bouton Braise : Verre chantant (leçon ou récompense) et vibration courte, selon les interrupteurs. */
 export async function braiseFeedback(kind: BraiseSound): Promise<void> {
   const s = { ...DEFAULT_SETTINGS, ...(await db.settings.get('me')) }
-  if (s.sounds) {
-    try {
-      const c = audio()
-      if (c && master) {
-        const rv = verb(c)
-        const now = c.currentTime + 0.01
-        for (const v of verreChantant(kind)) {
-          const t = now + v.at
-          const g = c.createGain()
-          g.gain.setValueAtTime(0.0001, t)
-          g.gain.exponentialRampToValueAtTime(0.3 * v.v, t + v.attack)
-          g.gain.exponentialRampToValueAtTime(0.0001, t + v.attack + v.dur)
-          g.connect(master)
-          g.connect(rv)
-          for (const [ratio, amp] of GLASS_PARTIALS) {
-            const o = c.createOscillator()
-            const og = c.createGain()
-            o.frequency.value = midiToHz(v.midi) * ratio
-            if (v.detune) o.detune.value = v.detune
-            og.gain.value = amp
-            o.connect(og)
-            og.connect(g)
-            o.start(t)
-            o.stop(t + v.attack + v.dur + 0.1)
-          }
-        }
-      }
-    } catch {
-      // Audio indisponible : on reste silencieux.
-    }
-  }
+  if (s.sounds) playGlass(verreChantant(kind))
   if (s.vibrations && typeof navigator !== 'undefined' && navigator.vibrate) {
     try { navigator.vibrate(BRAISE_VIBRATION) } catch { /* vibration refusée */ }
+  }
+}
+
+/** Montée de palier d'un trophée (v0.47) : Verre chantant, une note de plus par palier ; vibration courte. */
+export async function tropheeFeedback(palier: 1 | 2 | 3): Promise<void> {
+  const s = { ...DEFAULT_SETTINGS, ...(await db.settings.get('me')) }
+  if (s.sounds) playGlass(verreTrophee(palier), 0.26)
+  if (s.vibrations && typeof navigator !== 'undefined' && navigator.vibrate) {
+    try { navigator.vibrate(palier === 3 ? [30, 40, 60] : [30]) } catch { /* vibration refusée */ }
   }
 }
 
