@@ -36,7 +36,7 @@
   import { db } from '../../db/db'
   import { startApprendre } from '../jour/apprendre'
   import { JOUR_DUE_MAX, JOUR_NEW } from '../../engine/jour'
-  import { onMount } from 'svelte'
+  import { onDestroy, onMount } from 'svelte'
   import { inventoryLive } from '../objets/session.svelte'
   import { drink, syncChests } from '../../db/objets-data'
   import { absorb } from '../objets/absorb'
@@ -45,6 +45,8 @@
   import BoutiqueVestiaire from '../boutique/BoutiqueVestiaire.svelte'
   import { reveal } from '../reveal'
   import { lookLive } from '../look'
+  import Lettres from '../accueil/Lettres.svelte'
+  import { apresPages, dejaVu, grosCta, premiereFois, quandVisible, salut, termine } from '../accueil/anim'
 
   const ctx = liveQuery(() => loadReviewContext())
   const xp = xpLive()
@@ -112,7 +114,6 @@
   let gels = $derived(streak ? streak.freezes + streak.boughtLeft : 0)
   // Cœurs (v0.13, maquettes H0 et H5) : pause des exercices quand il n'y a plus de cœur ni d'essai de récupération.
   let h = $derived($heartsLive)
-  // Invitation à jouer (v0.39) : cœurs tombés à 2 ou moins en exercice → les cartes de jeu ouvertes s'animent une fois.
   let pause = $derived(!!h && h.count <= 0 && h.tries <= 0)
   const paused = readPaused()
   const pausedFem = paused?.label === 'leçon'
@@ -127,6 +128,35 @@
     const src = lookOf(inv, 'plume')
     if ((await drink('plume')) !== undefined) { void absorb('plume', from, '.pills a[href="#/profil/coeurs"]', src); feedback('objectif') }
   }
+
+  // Accueil animé (v0.45) : à la 1re ouverture du jour (après les pages d'arrivée) le titre s'anime, puis le bouton du jour ;
+  // Apprendre et Quiz reçoivent la même grosse animation la 1re fois de la journée où ils deviennent le bouton du jour ;
+  // session finie : « terminée » se dore et Barza claque du bec, une fois.
+  let homeEl = $state<HTMLElement>()
+  let greetEl = $state<HTMLElement>()
+  let animated = false
+  $effect(() => {
+    if (animated || !homeEl || !greetEl || !$chemin || pause) return
+    animated = true
+    const root = homeEl
+    const st = step
+    void (async () => {
+      await apresPages()
+      if (off) return
+      let salue = false
+      if (greetEl && premiereFois(`barza.accueil.salut.${day}`)) { salue = true; await salut(greetEl) }
+      if (off) return
+      if (st === 'fini') {
+        const label = root.querySelector<HTMLElement>('.fil .label')
+        if (label && !dejaVu(`barza.accueil.fini.${day}`)) { await quandVisible(label); if (!off && premiereFois(`barza.accueil.fini.${day}`)) void termine(label) }
+      } else if (premiereFois(`barza.accueil.cta.${day}.${st}`)) {
+        const cta = root.querySelector<HTMLElement>('.fil li.cur .cta:not(.bonus):not(.duel)')
+        if (cta) { if (!salue) await quandVisible(cta); if (!off) void grosCta(cta) }
+      }
+    })()
+  })
+  let off = false
+  onDestroy(() => { off = true })
 
   // Bandeau « nouvelle série » : une fois par jour, refermable. Le gel, lui, a sa page d'arrivée (v0.41) et le givre de l'accueil.
   const noticeKey = `barza.bandeau.${dayKey(new Date())}`
@@ -209,7 +239,7 @@
     </a>
 {/snippet}
 
-<section class="home">
+<section class="home" bind:this={homeEl}>
   <div class="head">
     <a class="avatar" class:cadre-brode={$lookLive.cadre === 'brode'} class:cadre-dore={$lookLive.cadre === 'dore'} class:cadre-vigne={$lookLive.cadre === 'vigne'} href="#/profil" aria-label="Profil"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.2 3.6-7 8-7s8 2.8 8 7"/></svg></a>
     {#if streak}
@@ -229,7 +259,7 @@
     {/if}
   </div>
   <div class="hello">
-    <h1 lang="ro">{greet}, Léo</h1>
+    <h1 lang="ro" bind:this={greetEl}><span class="w1"><Lettres t="{greet}," /></span> <span class="name"><Lettres t="Léo" /></span></h1>
   </div>
 
   {#if notice && streak}
@@ -311,6 +341,8 @@
   .sec { display: flex; flex-direction: column; }
   .home > .ruban { margin-top: 2px; }
   .home :global(.fil) { margin-top: 10px; }
+  .hello h1 :global(.name) { display: inline-block; position: relative; transition: color .25s; }
+  .hello h1 :global(.name.red) { color: #ef6a5c; }
   .hello h1 { margin: 0; font-size: 34px; line-height: 1.08; font-weight: 700; letter-spacing: -.01em; }
   .pills { display: flex; gap: 8px; flex: none; }
   .gelp { color: var(--text); font-family: inherit; cursor: pointer; }
