@@ -563,14 +563,14 @@
   .chip { min-width: 72px; min-height: 52px; padding: 0 16px; background: var(--surface); color: var(--text); border: 0; border-radius: 10px; font-size: 18px; font-weight: 700; cursor: pointer; }
   .chip.sel { background: var(--sel-bg); }
   .choices { display: flex; flex-direction: column; gap: 10px; }
-  .choice{ width: 100%; min-height: 56px; text-align: left; padding: 12px 16px; background: var(--surface); color: var(--text); border: 0; border-radius: 18px; font-size: 16px; font-weight: 600; cursor: pointer; box-shadow: 0 10px 24px -10px rgba(0,0,0,.65); }
-  .choice.sel{ background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--accent-soft); box-shadow: 0 12px 26px -10px color-mix(in srgb, var(--accent) 55%, transparent); }
+  .choice{ width: 100%; min-height: 56px; text-align: left; padding: 12px 16px; background: transparent; color: var(--text); border: 1px solid var(--chip-line); border-radius: 20px; font-size: 16px; font-weight: 600; cursor: pointer; box-shadow: none; }
+  .choice.sel{ background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 55%, transparent); }
 
   .line-answer { min-height: 64px; display: flex; flex-wrap: wrap; gap: 8px; align-content: flex-start; padding: 10px 0; border-bottom: 2px solid var(--line); }
   .tiles { display: flex; flex-wrap: wrap; gap: 8px; }
-  .tile{ min-height: 46px; padding: 0 14px; border-radius: 18px; background: var(--surface); color: var(--text); border: 0; font-size: 16px; font-weight: 600; cursor: pointer; box-shadow: 0 8px 18px -8px rgba(0,0,0,.6); }
+  .tile{ min-height: 46px; padding: 0 14px; border-radius: 999px; background: transparent; color: var(--text); border: 1px solid var(--chip-line); font-size: 16px; font-weight: 600; cursor: pointer; box-shadow: none; }
   .tile:disabled { opacity: .25; cursor: default; }
-  .tile.placed{ background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--accent-soft); }
+  .tile.placed{ background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 55%, transparent); }
 
   .field { display: flex; flex-direction: column; gap: 6px; }
   .field input { min-height: 56px; padding: 0 14px; background: var(--surface); color: var(--text); border: 2px solid var(--line); border-radius: 10px; font-size: 18px; }
@@ -578,7 +578,7 @@
 
   .bottom { display: flex; flex-direction: column; gap: 10px; padding: 8px 0 calc(8px + env(safe-area-inset-bottom)); }
   .letters { display: flex; gap: 8px; }
-  .letter{ flex: 1; min-height: 48px; background: var(--surface-2); color: var(--text); border: 0; border-radius: 18px; font-size: 20px; font-weight: 600; cursor: pointer; box-shadow: 0 6px 14px -6px rgba(0,0,0,.6); }
+  .letter{ flex: 1; min-height: 48px; background: transparent; color: var(--text); border: 1px solid var(--chip-line); border-radius: 999px; font-size: 20px; font-weight: 600; cursor: pointer; box-shadow: none; }
 
   .note-obj { display: flex; gap: 10px; align-items: center; padding: 10px 12px; background: #2a2416; border-radius: 10px; font-size: 14px; line-height: 1.4; margin-bottom: 12px; }
   .note-obj img { image-rendering: pixelated; flex: none; }

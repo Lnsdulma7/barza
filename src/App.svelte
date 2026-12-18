@@ -71,6 +71,7 @@
   import Arrivee from './ui/arrivee/Arrivee.svelte'
   import { checkOnboarding, onboarding } from './ui/onboarding/state.svelte'
   import { refundRetired } from './db/lei-data'
+  import { installPress } from './ui/fx/press'
 
   checkOnboarding()
   void refundRetired()
@@ -117,6 +118,8 @@
     else delete root.dataset.frise
     setTimbre(l?.timbre)
   })
+  // Animations au toucher (v0.43) : Braise, Pli de papier, Lueur des lettres.
+  $effect(() => installPress())
   // Toucher un gel (élément marqué data-gel) n'importe où ouvre son explication.
   $effect(() => {
     const hit = (e: Event) => {

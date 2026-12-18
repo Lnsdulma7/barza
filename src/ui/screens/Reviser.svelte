@@ -67,7 +67,7 @@
     <!-- Audit UX/UI 2026-12-16 : l'action d'abord. Un grand bouton principal, les chiffres en une ligne dessous. -->
     {#if todo > 0}
       <div class="hero">
-        <button class="btn block go" onclick={() => go('reviser', 'session')}>Réviser · {plural(todo, 'carte')}</button>
+        <button class="btn block go braise" onclick={() => go('reviser', 'session')}>Réviser · {plural(todo, 'carte')}</button>
         <p class="summary muted">
           {view.stats.due} à revoir, {plural(view.stats.newToday, 'nouvelle')}{#if view.stats.newTodayProduction} (dont {view.stats.newTodayProduction} FR → RO){/if},
           {view.stats.leeches} point{view.stats.leeches > 1 ? 's' : ''} faible{view.stats.leeches > 1 ? 's' : ''}

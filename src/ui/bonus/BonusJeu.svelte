@@ -98,7 +98,7 @@
       <div class="r last"><span class="ic"><img class="px" src={objetIcon('coeur')} alt="" width="24" height="24" /></span><span><b>+1 cœur</b> à la première victoire du jour, en plus du Jeu du jour. Rejouable ; rien n’est jamais perdu ici.</span></div>
     </div>
     <div class="grow"></div>
-    <button class="btn block shine" onclick={start} disabled={game === 'hora' && !items.length}>Commencer</button>
+    <button class="btn block braise bonus-go" onclick={start} disabled={game === 'hora' && !items.length}>Commencer</button>
     <button class="link" onclick={quit}>Plus tard</button>
   </section>
 {/if}
@@ -121,10 +121,7 @@
   .host.hop { animation: joy 1s cubic-bezier(.3, 1.5, .5, 1); }
   @keyframes joy { 0% { transform: none; } 45% { transform: translateY(-30px) rotate(-6deg); } 65% { transform: translateY(0) scale(1.04, .94); } 100% { transform: none; } }
   :global(.reduce-motion) .host.hop { animation: none; }
-  .shine { position: relative; overflow: hidden; --lip: #3a2752; background: #6A4A92; }
-  .shine::after { content: ''; position: absolute; top: -20px; bottom: -20px; left: -40px; width: 34px; background: linear-gradient(90deg, transparent, rgba(255,255,255,.4), transparent); transform: skewX(-22deg); animation: sweep 4s 1s 3; }
-  @keyframes sweep { 0%, 70% { left: -40px; } 100% { left: 110%; } }
-  :global(.reduce-motion) .shine::after { animation: none; display: none; }
+  .bonus-go { background: #6A4A92; }
   .link { min-height: 52px; background: none; border: 0; color: var(--text-2); font: inherit; font-size: 15px; cursor: pointer; }
   .muted { color: var(--text-2); } .s12 { font-size: 12px; } .s13 { font-size: 13px; } .s14 { font-size: 14px; } .s15 { font-size: 15px; }
 </style>

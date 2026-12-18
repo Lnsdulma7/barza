@@ -314,8 +314,8 @@
 
   /* boutons */
   .btns { display: flex; flex-direction: column; gap: 6px; padding: 8px 16px calc(12px + env(safe-area-inset-bottom)); z-index: 6; max-width: 412px; width: 100%; margin: 0 auto; }
-  .bp, .bn { min-height: 52px; border: 0; border-radius: 16px; background: var(--accent-btn); color: #fff; font-weight: 800; font-size: 17px; box-shadow: inset 0 1px 0 #ffffff2e, 0 4px 0 #7a2418; cursor: pointer; }
-  .bn { background: var(--surface-2); color: var(--text); box-shadow: 0 4px 0 #0006; }
+  .bp, .bn { min-height: 52px; border: 0; border-radius: 999px; background: var(--accent-btn); color: #fff; font-weight: 800; font-size: 17px; box-shadow: none; cursor: pointer; }
+  .bn { background: transparent; color: var(--text); box-shadow: inset 0 0 0 1.5px var(--text); }
   .bs { min-height: 48px; border: 0; background: none; color: var(--text-2); font-weight: 700; font-size: 15px; cursor: pointer; }
 
   /* cartes */

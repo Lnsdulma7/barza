@@ -374,10 +374,10 @@
 
   .bottom { display: flex; flex-direction: column; gap: 8px; padding: 8px 0 calc(8px + env(safe-area-inset-bottom)); }
   .grades { display: flex; gap: 8px; }
-  /* Notation (audit UX) : fonds teintés pleins, sans contour, même relief que les boutons. */
+  /* Notation (audit UX) : fonds teintés pleins, sans contour, plats comme les boutons (Plat moderne). */
   .grade { flex: 1; min-width: 0; min-height: 64px; background: var(--surface-2); color: var(--text); border: 0; border-radius: 18px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; cursor: pointer;
-    --lip: color-mix(in srgb, var(--bg) 70%, #000); box-shadow: 0 3px 0 var(--lip); transition: transform .08s ease, box-shadow .08s ease; }
-  .grade:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--lip); }
+    box-shadow: none; transition: transform .08s ease; }
+  .grade:active { transform: scale(.96); }
   .grade.again { color: var(--faux-tx); background: var(--faux-bg); }
   .grade.hard { color: #ffbf80; background: #46301a; }
   .grade.good { color: var(--juste-tx); background: var(--juste-bg); }

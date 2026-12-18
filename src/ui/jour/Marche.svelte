@@ -337,12 +337,12 @@
   .sentence { font-family: var(--font-title); font-size: 28px; font-weight: 700; line-height: 1.3; margin: 4px 0; }
   .hole { display: inline-block; min-width: 80px; text-align: center; border-bottom: 3px solid var(--ocre); color: var(--ocre); }
   .choices { display: flex; gap: 10px; flex-wrap: wrap; }
-  .choice{ flex: 1; min-width: 90px; min-height: 60px; border-radius: 18px; background: var(--surface); border: 0; color: var(--text); font-size: 17px; font-weight: 600; cursor: pointer; box-shadow: 0 10px 24px -10px rgba(0,0,0,.65); }
-  .choice.sel{ background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--accent-soft); box-shadow: 0 12px 26px -10px color-mix(in srgb, var(--accent) 55%, transparent); }
+  .choice{ flex: 1; min-width: 90px; min-height: 60px; border-radius: 20px; background: transparent; border: 1px solid var(--chip-line); color: var(--text); font-size: 17px; font-weight: 600; cursor: pointer; box-shadow: none; }
+  .choice.sel{ background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 55%, transparent); }
   .field { display: flex; flex-direction: column; gap: 4px; }
   .field input { min-height: 52px; font-size: 20px; padding: 0 14px; border-radius: 10px; border: 2px solid var(--line); background: var(--surface); color: var(--text); }
   .letters { display: flex; gap: 8px; }
-  .letter{ flex: 1; min-height: 48px; background: var(--surface-2); color: var(--text); border: 0; border-radius: 18px; font-size: 20px; font-weight: 600; cursor: pointer; box-shadow: 0 6px 14px -6px rgba(0,0,0,.6); }
+  .letter{ flex: 1; min-height: 48px; background: transparent; color: var(--text); border: 1px solid var(--chip-line); border-radius: 999px; font-size: 20px; font-weight: 600; cursor: pointer; box-shadow: none; }
   .actions { display: flex; flex-direction: column; gap: 6px; }
   .combo:empty { display: none; }
   .dunno { background: none; border: 0; color: var(--text-2); font-size: 14px; min-height: 40px; cursor: pointer; text-decoration: underline; }

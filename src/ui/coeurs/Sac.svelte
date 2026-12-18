@@ -49,7 +49,7 @@
     <div class="card obj">
       <span class="ico"><img src={objetIcon('coffre')} alt="" width="30" height="30" /></span>
       <span class="txt"><b>{c.label}</b><span class="s13">{c.origin}. Pas encore ouvert.</span></span>
-      <a class="btn primary act" href={`#/profil/coffre/${encodeURIComponent(c.key)}`}>Ouvrir</a>
+      <a class="btn primary act braise" data-fx="recompense" href={`#/profil/coffre/${encodeURIComponent(c.key)}`}>Ouvrir</a>
     </div>
   {/each}
   {#if garde.length}
