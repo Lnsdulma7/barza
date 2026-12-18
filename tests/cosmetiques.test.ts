@@ -5,7 +5,7 @@ import { BY_ID, CATALOGUE, OPTIONNELS } from '../src/engine/boutique'
 import { BarzaDB } from '../src/db/db'
 import { buy, loadShop, wear, wearable } from '../src/db/boutique-data'
 import { leiBalance, refundRetired } from '../src/db/lei-data'
-import { dressAlly, TENUES, type TenueId } from '../src/ui/cosmetiques'
+import { TENUES, type TenueId } from '../src/ui/cosmetiques'
 import { ACCESSOIRES } from '../src/ui/accessoires'
 
 const rayons = ['cigogne', 'allies', 'confettis', 'cri', 'cadre', 'bulle', 'theme']
@@ -40,13 +40,12 @@ describe('nouveaux rayons de la boutique (lot 20)', () => {
       expect(() => readFileSync(`src/assets/icones/${o.icone}.svg`), o.id).not.toThrow()
     }
   })
-  it('les tenues recolorent chaque allié sans toucher aux autres couleurs', () => {
-    for (const a of Object.keys(TENUES) as TenueId[]) {
-      const svg = readFileSync(`src/assets/allies/${a}-content.svg`, 'utf8')
-      const habille = dressAlly(svg, a)
+  it('chaque tenue a son dessin habillé dans les 4 humeurs', () => {
+    for (const a of Object.keys(TENUES) as TenueId[]) for (const m of ['content', 'parle', 'surpris', 'pensif']) {
+      const svg = readFileSync(`src/assets/allies/${a}-${m}.svg`, 'utf8')
+      const habille = readFileSync(`src/assets/allies/tenues/${a}-${m}.svg`, 'utf8')
       expect(habille).not.toBe(svg)
-      expect(habille.length).toBeGreaterThan(svg.length * 0.9)
-      expect(habille.match(/<rect/g)!.length).toBe(svg.match(/<rect/g)!.length)
+      expect(habille.length).toBeGreaterThan(svg.length)
     }
   })
   it('acheter puis porter une tenue', async () => {

@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.42.0 — 2026-12-18
+
+Passage de toute l'illustration en origami à facettes (charte origami choisie par Léo le 2026-12-18), à la place du pixel art.
+
+- **Scène du feu de camp** : 4 saisons × 4 moments, soleil et lune géants (sans visage), hiver sans sapins avec tas de bois enneigé, tournesols éloignés du feu, tapis de feuilles en automne. Colinde = scène d'hiver pour l'instant. Encadré d'origine.
+- **Barza** : 7 humeurs et 13 accessoires redessinés (aussi posés sur la Barza de la scène).
+- **Alliés** (6 × 4 humeurs), tenues de la boutique (dessins habillés, plus de recoloriage), **Vulpița** (queue en boule de flamme), **24 boss** × 4 humeurs (Zmeul ailes déployées, Ursul debout), têtes collées au buste.
+- **Objets** (17), **skins de fête** (45), **icônes** des fêtes (15), badges (24), boutique (28) et jeu du jour. Coffre aussi en calques séparés (`assets/objets/coffre/`) et primitives de dessin (`ui/origami/prims.js`) pour les animations.
+- Accueil : date et frise retirées, « Bună … Léo » et « Session du jour » agrandis.
+- Aucun signe religieux : croix retirées des églises du voyage (Chișinău, Orhei).
+- Tout est généré par `node scripts/origami/gen.mjs` (sources de la planche validée).
+
 ## 0.41.0 — 2026-12-17
 
 Gel et dégel de la série (demande de Léo : G1 « le givre de fenêtre », D1 et D2 en alternance, dégel à 100 XP).
