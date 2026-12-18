@@ -98,7 +98,7 @@
     <img class="ar-px bg" src={arene} alt="" />
     <canvas class="lan ar-px" bind:this={flameCv} width="120" height="128"></canvas>
     <div class="bird" class:lunge class:jump>
-      <img class="ar-px" src={won ? hourra : encourage} width={won ? 123 : 96} alt="" />
+      <img class="ar-px" src={won ? hourra : encourage} width={96} alt="" />
       <img class="ar-px sw" src={epee} width="56" alt="" />
     </div>
     <div class="foe" class:shake>

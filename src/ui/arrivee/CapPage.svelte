@@ -79,7 +79,7 @@
     <img class="ar-px w" src={world} alt="" style="width:100%;height:{worldH}px;transform:translateY({wy}px)" />
     <img class="ar-px f" src={front} alt="" style="width:100%;height:{frontH}px;transform:translateY({fy}px)" />
     <div class="bird" style="transform:translate({sway}px,{rm ? 0 : Math.round(Math.sin(e * 13) * 6)}px)" aria-hidden="true">
-      <img class="ar-px" src={flap || rm ? hourra : contente} width={flap || rm ? 164 : 128} alt="" />
+      <img class="ar-px" src={flap || rm ? hourra : contente} width={128} alt="" />
     </div>
     <div class="ring" class:go={ring} aria-hidden="true"></div>
     <div class="count">

@@ -1,20 +1,14 @@
 <script lang="ts">
-  // Cigogne F2b (sprites pixel validés le 2026-12-09), six humeurs.
-  import contente from '../assets/cigogne/contente.svg?raw'
-  import encourage from '../assets/cigogne/encourage.svg?raw'
-  import surprise from '../assets/cigogne/surprise.svg?raw'
-  import fiere from '../assets/cigogne/fiere.svg?raw'
-  import endormie from '../assets/cigogne/endormie.svg?raw'
-  import triste from '../assets/cigogne/triste.svg?raw'
-  import hourra from '../assets/cigogne/hourra.svg?raw'
+  // Cigogne en pixel art « Doux » 64 px (validé par Léo le 2026-12-18) : feuilles d'images animées,
+  // dessinées sur une toile à l'échelle entière (pixels nets). Accessoire = calque par humeur et par image.
   import { liveQuery } from 'dexie'
   import { db } from '../db/db'
-  import { ACCESSOIRES, withAccessory } from './accessoires'
+  import { ACCESSOIRES } from './accessoires'
   import { cri } from './sfx'
   import { isMartie } from '../engine/succes'
+  import { SPRITE_CIGOGNE, framesCigogne, calqueAccessoire, type Humeur } from './cigogne-sprites'
+  export type { Humeur } from './cigogne-sprites'
 
-  export type Humeur = 'contente' | 'encourage' | 'surprise' | 'fiere' | 'endormie' | 'triste' | 'hourra'
-  const SPRITES: Record<Humeur, string> = { contente, encourage, surprise, fiere, endormie, triste, hourra }
   const LABELS: Record<Humeur, string> = {
     contente: 'La cigogne est contente',
     encourage: 'La cigogne t’encourage',
@@ -38,47 +32,70 @@
   let worn = $derived(accessoire === undefined ? $profile?.accessory : accessoire ?? undefined)
   // Le mărțișor se porte en mars seulement (VALIDÉ : « porté tout le mois »).
   let acc = $derived(worn === 'martisor' && accessoire === undefined && !isMartie(new Date()) ? undefined : worn)
-  // « Hourra » a les ailes levées : sa toile est plus large (41×36 au lieu de 32×33), calée sur la même grille.
-  let ratio = $derived(humeur === 'hourra' ? '41 / 36' : '32 / 33')
   let label = $derived(LABELS[humeur] + (acc && acc in ACCESSOIRES ? `, avec ${ACCESSOIRES[acc as keyof typeof ACCESSOIRES].avec ?? 'son ' + ACCESSOIRES[acc as keyof typeof ACCESSOIRES].nom.toLowerCase()}` : ''))
+
+  // Taille : la toile (88 px, marges comprises) est agrandie d'un facteur entier de pixels de l'écran,
+  // pour que la cigogne garde la même place qu'avant (boîte taille × 33/32) et des pixels nets.
+  const C = 88
+  let dpr = $state(typeof window === 'undefined' ? 1 : window.devicePixelRatio || 1)
+  let cssW = $derived(Math.max(1, Math.round((taille * 1.16 * dpr) / C)) * C / dpr)
+
+  let canvas = $state<HTMLCanvasElement>()
+  $effect(() => {
+    const cv = canvas
+    if (!cv) return
+    const g = cv.getContext('2d')
+    if (!g) return
+    const info = framesCigogne(humeur)
+    const base = new Image(); base.src = SPRITE_CIGOGNE[humeur]
+    const lay = acc ? calqueAccessoire(acc, humeur) : undefined
+    const over = lay ? Object.assign(new Image(), { src: lay }) : undefined
+    const still = () => document.documentElement.classList.contains('reduce-motion') || matchMedia('(prefers-reduced-motion: reduce)').matches
+    let f = 0, tick = 0, timer: ReturnType<typeof setInterval> | undefined
+    const draw = (i: number, blink = false) => {
+      g.clearRect(0, 0, C, C)
+      g.imageSmoothingEnabled = false
+      if (base.complete && base.naturalWidth) g.drawImage(base, (blink ? info.frames : i) * C, 0, C, C, 0, 0, C, C)
+      if (over?.complete && over.naturalWidth) g.drawImage(over, i * C, 0, C, C, 0, 0, C, C)
+    }
+    const start = () => {
+      draw(0)
+      if (still()) return
+      timer = setInterval(() => {
+        if (document.hidden) return
+        tick++
+        if (info.blink && tick % 17 === 0) return draw(0, true)
+        f = (f + 1) % info.frames
+        draw(f)
+      }, info.ms)
+    }
+    let pending = 1 + (over ? 1 : 0)
+    const ready = () => { if (--pending === 0) start() }
+    for (const im of over ? [base, over] : [base]) {
+      if (im.complete && im.naturalWidth) ready()
+      else { im.onload = ready; im.onerror = ready }
+    }
+    return () => { if (timer) clearInterval(timer) }
+  })
 </script>
 
+<svelte:window onresize={() => (dpr = window.devicePixelRatio || 1)} />
+
 {#if touchable}
-  <button class="cigogne touch" class:poke aria-label="{label}. Touche-la pour qu’elle claque du bec." style:width="{taille}px" style:aspect-ratio={ratio} onclick={touch} onanimationend={() => (poke = false)}>
-    {@html withAccessory(SPRITES[humeur], acc)}
+  <button class="cigogne touch" class:poke aria-label="{label}. Touche-la pour qu’elle claque du bec." style:width="{taille}px" onclick={touch} onanimationend={() => (poke = false)}>
+    <canvas bind:this={canvas} width={C} height={C} style:width="{cssW}px" style:height="{cssW}px" style:bottom="{-cssW * 13.6 / C}px" style:margin-left="{-cssW / 2}px"></canvas>
   </button>
 {:else}
-  <div class="cigogne" role="img" aria-label={label} style:width="{taille}px" style:aspect-ratio={ratio}>
-    {@html withAccessory(SPRITES[humeur], acc)}
+  <div class="cigogne" role="img" aria-label={label} style:width="{taille}px">
+    <canvas bind:this={canvas} width={C} height={C} style:width="{cssW}px" style:height="{cssW}px" style:bottom="{-cssW * 13.6 / C}px" style:margin-left="{-cssW / 2}px"></canvas>
   </div>
 {/if}
 
 <style>
-  .cigogne { aspect-ratio: 32 / 33; }
+  .cigogne { aspect-ratio: 32 / 33; position: relative; }
+  .cigogne canvas { position: absolute; left: 50%; image-rendering: pixelated; image-rendering: crisp-edges; pointer-events: none; }
   .touch { display: block; flex: none; background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; transform-origin: 50% 100%; }
   .touch.poke { animation: poke .45s ease-out; }
   @keyframes poke { 0% { transform: none; } 25% { transform: translateY(-10px) rotate(-6deg) scale(1.04, .97); } 55% { transform: rotate(4deg); } 80% { transform: rotate(-2deg); } 100% { transform: none; } }
-  .cigogne :global(svg) { width: 100%; height: auto; overflow: visible; image-rendering: pixelated; }
-  .cigogne :global(.x-happy) { animation: hop 1.4s ease-in-out infinite; transform-origin: 50% 100%; }
-  .cigogne :global(.x-hourra) { animation: hop .8s ease-in-out infinite; transform-origin: 50% 100%; }
-  .cigogne :global(.x-hourra .wl) { transform-box: fill-box; transform-origin: 100% 100%; animation: flapl .4s ease-in-out infinite alternate; }
-  .cigogne :global(.x-hourra .wr) { transform-box: fill-box; transform-origin: 0 100%; animation: flapr .4s ease-in-out infinite alternate; }
-  @keyframes flapl { to { transform: rotate(14deg); } }
-  @keyframes flapr { to { transform: rotate(-14deg); } }
-  .cigogne :global(.x-enc) { animation: hop 2.4s ease-in-out infinite; transform-origin: 50% 100%; }
-  .cigogne :global(.x-wow) { animation: jump 2.4s ease-out infinite; transform-origin: 50% 100%; }
-  .cigogne :global(.x-proud) { animation: puff 3s ease-in-out infinite; transform-origin: 50% 100%; }
-  .cigogne :global(.x-sleep) { animation: breathe 4s ease-in-out infinite; transform-origin: 50% 100%; }
-  .cigogne :global(.x-sad) { animation: sink 4s ease-in-out infinite; transform-origin: 50% 100%; }
-  .cigogne :global(.zz) { animation: fz 3s ease-in-out infinite; }
-  .cigogne :global(.sp) { animation: tw 1.8s ease-in-out infinite; transform-origin: center; }
-  .cigogne :global(.tear) { animation: tear 3s ease-in infinite; }
-  @keyframes hop { 0%, 100% { transform: translateY(0); } 40% { transform: translateY(-8px); } }
-  @keyframes jump { 0%, 60%, 100% { transform: translateY(0); } 15% { transform: translateY(-12px); } }
-  @keyframes puff { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.03); } }
-  @keyframes breathe { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(1.025); } }
-  @keyframes sink { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(2px); } }
-  @keyframes fz { 0% { transform: translateY(1px); opacity: 0; } 30% { opacity: 1; } 100% { transform: translateY(-2px); opacity: 0; } }
-  @keyframes tw { 0%, 100% { opacity: .4; } 50% { opacity: 1; } }
-  @keyframes tear { 0%, 20% { transform: translateY(0); opacity: 1; } 80% { transform: translateY(3px); opacity: 0; } 100% { opacity: 0; } }
+  :global(.reduce-motion) .touch.poke { animation: none; }
 </style>

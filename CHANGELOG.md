@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.42.0 — 2026-12-18
+
+Refonte pixel art, lot 1 : Barza en rendu « Doux » 64 px (style validé par Léo, inspiré d'Onionlabs).
+
+- **Barza** : 7 humeurs redessinées sur une grille de 64 px (couleurs passées, 3 aplats d'ombre, trait brun discret, lumière douce), avec de vraies animations image par image (respiration, écharpe qui bouge, saut, ailes qui battent, larme, zZ, clignement). Dessinées sur une toile à l'échelle entière de l'écran : pixels nets, même place qu'avant dans les pages.
+- **13 accessoires** redessinés dans le même style ; chacun suit la tête, le bec ou le corps à chaque image de chaque humeur.
+- Les pages qui affichent Barza en image fixe (ouverture, arrivée, fête, dégel, fil du jour) utilisent la 1re image du nouveau dessin.
+- Poids : 54 Ko pour les 7 humeurs et les 91 calques d'accessoires (PNG à palette, sans perte). Animations réduites : image fixe.
+- Pas encore refaits (lots suivants) : alliés, boss, objets, icônes, badges, scènes (Barza reste à l'ancien dessin dans la scène du feu de camp jusqu'au lot 6).
+
 ## 0.41.0 — 2026-12-17
 
 Gel et dégel de la série (demande de Léo : G1 « le givre de fenêtre », D1 et D2 en alternance, dégel à 100 XP).
