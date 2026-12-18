@@ -100,7 +100,7 @@
         <p class="line"><b>Objectif du jour atteint aussi</b> : {xpToday} XP, +{LEI_BONUS.objectif} lei</p>
       {/if}
       <div class="grow"></div>
-      <button class="btn block big" onclick={next} disabled={!ready && !!chestKey}>
+      <button class="btn block big" class:tremble={!!chestKey && ready} onclick={next} disabled={!ready && !!chestKey}>
         {#if chestKey}<img class="px" src={objetIcon('coffre')} alt="" width="28" height="28" />{/if}{label}
       </button>
     </section>
@@ -205,6 +205,15 @@
     .xpg h1, .lei { opacity: 1; }
     .flame :global(.lay) { opacity: 1; }
   }
+  /* Le bouton « Ouvrir mon coffre » vibre par à-coups (un petit tremblement, puis une pause) pour inviter à toucher. */
+  .tremble { animation: tremble 2.6s ease-in-out 1s infinite; }
+  @keyframes tremble {
+    0%, 22%, 100% { transform: none; }
+    3% { transform: translateX(-4px) rotate(-1.2deg); } 6% { transform: translateX(4px) rotate(1.2deg); }
+    9% { transform: translateX(-4px) rotate(-1deg); } 12% { transform: translateX(4px) rotate(1deg); }
+    15% { transform: translateX(-2px); } 18% { transform: translateX(2px); } 20% { transform: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { .tremble { animation: none; } }
   :global(.reduce-motion) .ov *, :global(.reduce-motion) .ov *::before { animation: none !important; transition: none !important; }
   :global(.reduce-motion) .xpg h1, :global(.reduce-motion) .lei { opacity: 1; }
   :global(.reduce-motion) .flame :global(.lay) { opacity: 1; }

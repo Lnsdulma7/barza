@@ -12,16 +12,18 @@
   import { answerFeedback } from '../sfx'
   import { jeuIcon, vulpita } from './assets'
   import type { Retenir } from './assets'
+  import type { Palier } from '../../engine/palier'
 
-  let { rule, items, onend, onquit }: {
+  let { rule, items, palier = 2, onend, onquit }: {
     rule: VendangeRule
+    palier?: Palier
     items: Map<string, CardItem>
     onend: (r: { won: boolean; sub: string; retenir: Retenir[] }) => void
     onquit: () => void
   } = $props()
 
   // Partie figée à l'ouverture (le composant est recréé à chaque partie).
-  const grapes: Grape[] = untrack(() => buildVendange(items.values(), rule, seededRng(Date.now())))
+  const grapes: Grape[] = untrack(() => buildVendange(items.values(), rule, seededRng(Date.now()), palier))
   /** Grappes touchées : état et position figée, montrées encore 450 ms. */
   let hit = $state<Record<number, { ok: boolean; y: number; t: number }>>({})
   let caught = $state(0)

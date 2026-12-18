@@ -93,9 +93,11 @@ export function bonusWin(s: HeartsState, day: string, now: number): HeartsState 
 }
 
 /** Cœurs rendus en fin d'exercice (v0.16.3, VALIDÉ par Léo le 2026-12-12) : à partir de 75 % de bonnes réponses,
- *  tous les cœurs perdus pendant l'exercice reviennent. Les boss n'y ont pas droit (appel avec boss = true). */
+ *  des cœurs perdus pendant l'exercice reviennent. Plafonné à 1 cœur par exercice (retour de Léo du 2026-12-18 : 3 d'un coup,
+ *  c'était trop facile). Les boss n'y ont pas droit (appel avec boss = true). */
 export const REFUND_RATIO = 0.75
+export const REFUND_MAX = 1
 export function heartsRefund(correct: number, total: number, lost: number, boss = false): number {
   if (boss || lost <= 0 || total <= 0) return 0
-  return correct / total >= REFUND_RATIO - 1e-9 ? lost : 0
+  return correct / total >= REFUND_RATIO - 1e-9 ? Math.min(lost, REFUND_MAX) : 0
 }

@@ -9,16 +9,18 @@
   import { canSpeak, speakRo, stopSpeech } from '../speech'
   import { verdictTitle, type Title } from '../../engine/praise'
   import { jeuIcon, vulpita, type Humeur, type Retenir } from './assets'
+  import type { Palier } from '../../engine/palier'
   import TableauNombres from './TableauNombres.svelte'
   import ComboFete from '../xp/ComboFete.svelte'
   import { isComboMilestone } from '../../engine/praise'
 
-  let { onend, onquit }: {
+  let { palier = 2, onend, onquit }: {
+    palier?: Palier
     onend: (r: { won: boolean; sub: string; retenir: Retenir[] }) => void
     onquit: () => void
   } = $props()
 
-  const clients: Client[] = buildMarche(seededRng(Date.now()))
+  const clients: Client[] = buildMarche(seededRng(Date.now()), MARCHE_CLIENTS, palier)
   let i = $state(0)
   let right = $state(0)
   let sel = $state<Record<number, number>>({})

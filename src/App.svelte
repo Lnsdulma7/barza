@@ -155,7 +155,7 @@
     {:else if route.sub === 'jeu' || route.sub.startsWith('jeu/')}
       {#key route.sub}<JeuDuJour force={route.sub.slice(4)} />{/key}
     {:else if route.sub === 'jour' || route.sub.startsWith('jour/')}
-      {#key route.sub}<SessionJour encore={route.sub.startsWith('jour/encore')} />{/key}
+      {#key route.sub}<SessionJour />{/key}
     {:else if route.sub === 'bonus' || route.sub.startsWith('bonus/')}
       {#key route.sub}<BonusJeu force={route.sub.slice(6)} />{/key}
     {:else if route.sub === 'duel'}
@@ -287,7 +287,11 @@
 <GelInfo />
 
 <style>
-  main.focus { padding-bottom: 16px; }
+  /* Écrans plein écran (sessions, jeux, bilans) : la colonne remplit toute la hauteur dynamique (dvh), sans espace sous le
+     bandeau de verdict, quelle que soit la taille d'écran (v0.42.1). Seule la zone sûre du bas reste en marge, et le bandeau la recouvre. */
+  main.focus { padding-bottom: env(safe-area-inset-bottom); min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
+  main.focus > :global(*) { flex: 1 0 auto; }
+  main.focus :global(.feedback), main.focus :global(.panel) { margin-bottom: calc(-1 * env(safe-area-inset-bottom)); }
   main {
     max-width: 560px; margin: 0 auto;
     padding: calc(16px + env(safe-area-inset-top)) 16px calc(var(--tabbar-h) + 24px + env(safe-area-inset-bottom));

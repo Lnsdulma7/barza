@@ -18,6 +18,8 @@
   import { onMount, untrack } from 'svelte'
   import { useMiniMusic } from '../miniMusic'
   import { speakRo } from '../speech'
+  import { getPalier, winPalier } from '../../db/palier-data'
+  import { palierLabel, PALIER_MAX, type Palier } from '../../engine/palier'
 
   let { force }: { force?: string } = $props()
   useMiniMusic('hora')
@@ -33,6 +35,13 @@
   let items = $state<Map<string, CardItem>>()
   let result = $state<{ won: boolean; gained: boolean; sub: string; retenir: Retenir[] }>()
 
+  // Palier de difficulté (choix de Léo, 2026-12-18) : 4 paliers, on monte après 2 victoires, jamais de descente.
+  let palier = $state<Palier>(2)
+  let nextWins = $state(2)
+  let palierReady = $state(false)
+  const loadPalier = () => getPalier(game).then((r) => { palier = r.palier; nextWins = r.next; palierReady = true })
+  void loadPalier()
+
   loadReviewContext().then((c) => (items = c.items))
 
   function start() {
@@ -42,9 +51,15 @@
 
   async function end(r: { won: boolean; sub: string; retenir: Retenir[] }) {
     let gained = false
-    if (r.won) gained = (await winMinigame()).gained
+    let sub = r.sub
+    if (r.won) {
+      gained = (await winMinigame()).gained
+      const p = await winPalier(game)
+      if (p.after > p.before) sub += ` · ★ ${palierLabel(p.after)} débloqué !`
+    }
+    await loadPalier()
     feedback(r.won ? 'victoire' : 'fin')
-    result = { ...r, gained }
+    result = { ...r, gained, sub }
     phase = 'fin'
   }
 
@@ -65,9 +80,9 @@
 {#if phase === 'jeu'}
   {#key round}
     {#if game === 'vendange' && items}
-      <Vendange {rule} {items} onend={end} onquit={quit} />
+      <Vendange {rule} {items} {palier} onend={end} onquit={quit} />
     {:else if game === 'marche'}
-      <Marche onend={end} onquit={quit} />
+      <Marche {palier} onend={end} onquit={quit} />
     {/if}
   {/key}
 {:else if phase === 'fin' && result}
@@ -92,6 +107,7 @@
       {/if}
     </div>
     <div class="card rules">
+      <div class="r"><span class="ic stars" aria-hidden="true">{#each Array(PALIER_MAX) as _, k}<i class:on={k < palier}>★</i>{/each}</span><span><b>{palierLabel(palier)}</b>{#if nextWins > 0} · encore {nextWins} victoire{nextWins > 1 ? 's' : ''} pour monter{:else} · le plus haut !{/if}</span></div>
       {#if game === 'vendange'}
         <div class="r"><span class="ic"><img class="px" src={jeuIcon('grappe')} alt="" width="24" height="24" /></span><span>Des grappes tombent, chacune avec un mot. <b>Touche celles dont le mot est {rule.short.replace(/s$/, '')}</b> (<span lang="ro">{rule.sample}</span>), laisse tomber les autres.</span></div>
         <div class="r"><span class="ic"><b class="big">60</b></span><span>60 secondes. Les grappes tombent un peu plus vite au fil du jeu.</span></div>
@@ -107,7 +123,7 @@
       <button class="tab-link" onclick={() => (tableau = true)}>Réviser les nombres avant de commencer (tableau)</button>
     {/if}
     <div class="grow"></div>
-    <button class="btn block braise" onclick={start} disabled={game === 'vendange' && !items}>Commencer</button>
+    <button class="btn block braise" onclick={start} disabled={!palierReady || (game === 'vendange' && !items)}>Commencer</button>
     <button class="link" onclick={quit}>Plus tard</button>
   </section>
 {/if}
@@ -115,6 +131,9 @@
 {#if tableau}<TableauNombres onclose={() => (tableau = false)} />{/if}
 
 <style>
+  .stars { width: 48px; flex-wrap: wrap; align-content: center; font-size: 11px; line-height: 1; }
+  .stars i { font-style: normal; color: var(--surface); }
+  .stars i.on { color: var(--ocre); }
   .cons { display: flex; flex-direction: column; gap: 12px; min-height: calc(100dvh - 32px - env(safe-area-inset-top)); }
   .top-bar { display: flex; justify-content: flex-end; }
   .close { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; }

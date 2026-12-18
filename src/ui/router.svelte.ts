@@ -18,12 +18,24 @@ function parse(): { tab: TabId; sub: string } {
 }
 
 /** Onglet courant et sous-écran éventuel (#/reviser/session → tab « reviser », sub « session »). */
-export const route = $state(parse())
+export const route = $state({ ...parse(), origin: '' })
 
-window.addEventListener('hashchange', () => {
+/** Écran d'où l'on est venu vers un sous-écran du Profil depuis l'accueil (cœurs, boutique, vestiaire, fêtes) :
+ *  le bouton retour y ramène (« #/accueil »), au lieu du Profil. Vide si l'on vient du Profil. */
+export function backOrigin(): string {
+  return route.tab === 'profil' ? route.origin : ''
+}
+
+window.addEventListener('hashchange', (e) => {
   // Changer d'écran coupe la voix (2026-12-10).
   stopSpeech()
-  Object.assign(route, parse())
+  const prev = new URL(e.oldURL).hash.replace(/^#\/?/, '').split('/')
+  const next = parse()
+  if (next.tab === 'profil' && next.sub) {
+    if (prev[0] === 'accueil' || prev[0] === '') route.origin = '#/' + (prev.filter(Boolean).join('/') || 'accueil')
+    else if (!(prev[0] === 'profil' && prev[1])) route.origin = ''
+  } else route.origin = ''
+  Object.assign(route, next)
   window.scrollTo(0, 0)
 })
 

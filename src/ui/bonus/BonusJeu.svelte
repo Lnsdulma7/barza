@@ -1,6 +1,6 @@
 <script lang="ts">
   // Jeu bonus du jour (lot 19, VALIDÉ le 2026-12-12) : consigne, partie, fin. Un jeu par jour en rotation, animé par un allié.
-  // Victoire = +1 cœur (une fois par jour, en plus de celui du Jeu du jour) ; rejouable ; jamais de cœur perdu ; ni XP ni lei.
+  // Victoire = +1 cœur (une fois par jour, séparé de celui du Jeu du jour) ; rejouable ; jamais de cœur perdu ; ni XP ni lei.
   import { onMount, untrack } from 'svelte'
   import { loadReviewContext } from '../../db/review-data'
   import { winBonus } from '../../db/hearts-data'
@@ -18,6 +18,8 @@
   import Cosuri from './Cosuri.svelte'
   import Hora from './Hora.svelte'
   import { useMiniMusic } from '../miniMusic'
+  import { getPalier, winPalier } from '../../db/palier-data'
+  import { palierLabel, PALIER_MAX, type Palier } from '../../engine/palier'
 
   let { force }: { force?: string } = $props()
   useMiniMusic('hora')
@@ -30,10 +32,17 @@
   let seen = $state(new Set<string>())
   let result = $state<{ won: boolean; gained: boolean; sub: string; retenir: Retenir[] }>()
   let hop = $state(false)
+  /** Palier de difficulté du jeu (choix de Léo, 2026-12-18) : 4 paliers, on monte après 2 victoires, jamais de descente. */
+  let palier = $state<Palier>(2)
+  let next = $state(2)
+  let palierReady = $state(false)
+  let monte = $state<Palier | undefined>(undefined)
+  const loadPalier = () => getPalier(game).then((r) => { palier = r.palier; next = r.next; palierReady = true })
   let h = $derived($heartsLive)
 
   onMount(() => {
     hop = true
+    void loadPalier()
     void feedback('vulpita')
     loadReviewContext().then((c) => { items = [...c.items.values()]; seen = new Set(c.cards.map((x) => x.itemId)) })
     setTimeout(() => speakAlly(info.host, info.ro), 500)
@@ -42,7 +51,13 @@
   const quit = () => go('accueil')
   async function end(r: { won: boolean; sub: string; retenir: Retenir[] }) {
     let gained = false
-    if (r.won) gained = (await winBonus()).gained
+    monte = undefined
+    if (r.won) {
+      gained = (await winBonus()).gained
+      const p = await winPalier(game)
+      if (p.after > p.before) monte = p.after
+    }
+    await loadPalier()
     // Mini duel (v0.35) : il surgit dès que le jeu bonus a été joué jusqu'au bout aujourd'hui (gagné ou non).
     try { localStorage.setItem(`barza.bonus.joue.${dayKey(new Date())}`, '1') } catch { /* stockage indisponible */ }
     feedback(r.won ? 'victoire' : 'fin')
@@ -53,10 +68,10 @@
 
 {#if phase === 'jeu'}
   {#key round}
-    {#if game === 'drum'}<Drum onend={end} onquit={quit} />
-    {:else if game === 'placinte'}<Placinte onend={end} onquit={quit} />
-    {:else if game === 'cosuri'}<Cosuri onend={end} onquit={quit} />
-    {:else if items.length}<Hora {items} {seen} onend={end} onquit={quit} />{/if}
+    {#if game === 'drum'}<Drum {palier} onend={end} onquit={quit} />
+    {:else if game === 'placinte'}<Placinte {palier} onend={end} onquit={quit} />
+    {:else if game === 'cosuri'}<Cosuri {palier} onend={end} onquit={quit} />
+    {:else if items.length}<Hora {items} {seen} {palier} onend={end} onquit={quit} />{/if}
   {/key}
 {:else if phase === 'fin' && result}
   <section class="fin">
@@ -66,6 +81,7 @@
       <span class="label">Bonus du jour · {info.title}</span>
       <h1>{result.won ? 'Bravo, Léo!' : 'Pas cette fois'}</h1>
       <span class="muted s14">{result.sub}</span>
+      {#if monte}<span class="monte" role="status">★ {palierLabel(monte)} débloqué !</span>{/if}
       {#if result.won && h}
         <span class="gain"><CoeursLigne count={h.count} size={22} />{#if result.gained}<b>+1</b>{/if}</span>
         {#if !result.gained}<span class="muted s13">Ton cœur bonus du jour est déjà gagné : cette partie était pour le plaisir.</span>{/if}
@@ -94,11 +110,12 @@
       <span class="muted s13">{info.fr}</span>
     </div>
     <div class="card rules">
+      <div class="r"><span class="stars" aria-hidden="true">{#each Array(PALIER_MAX) as _, k}<i class:on={k < palier}>★</i>{/each}</span><span><b>{palierLabel(palier)}</b>{#if next > 0} · encore {next} victoire{next > 1 ? 's' : ''} pour monter{:else} · le plus haut !{/if}</span></div>
       <div class="r"><span>Un jeu en plus, pour avoir fini ta journée. Il travaille <b>{info.learns}</b>.</span></div>
-      <div class="r last"><span class="ic"><img class="px" src={objetIcon('coeur')} alt="" width="24" height="24" /></span><span><b>+1 cœur</b> à la première victoire du jour, en plus du Jeu du jour. Rejouable ; rien n’est jamais perdu ici.</span></div>
+      <div class="r last"><span class="ic"><img class="px" src={objetIcon('coeur')} alt="" width="24" height="24" /></span><span><b>+1 cœur</b> à la première victoire du jour. Rejouable ; rien n’est jamais perdu ici.</span></div>
     </div>
     <div class="grow"></div>
-    <button class="btn block braise bonus-go" onclick={start} disabled={game === 'hora' && !items.length}>Commencer</button>
+    <button class="btn block braise bonus-go" onclick={start} disabled={!palierReady || (game === 'hora' && !items.length)}>Commencer</button>
     <button class="link" onclick={quit}>Plus tard</button>
   </section>
 {/if}
@@ -115,6 +132,10 @@
   .r { display: flex; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 14px; line-height: 1.4; }
   .r.last { border-bottom: 0; }
   .ic { width: 36px; height: 36px; flex: none; display: grid; place-items: center; background: var(--surface-2); border-radius: 10px; }
+  .stars { width: 80px; flex: none; display: flex; justify-content: center; letter-spacing: 1px; }
+  .stars i { font-style: normal; color: var(--surface-2); font-size: 15px; }
+  .stars i.on { color: #B48CE6; }
+  .monte { font-weight: 800; color: #B48CE6; }
   .gain { display: flex; align-items: center; gap: 8px; }
   .grow { flex: 1; }
   .px { image-rendering: pixelated; }

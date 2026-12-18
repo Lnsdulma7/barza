@@ -8,13 +8,18 @@
   import { verdictTitle, type Title } from '../../engine/praise'
   import Cigogne from '../Cigogne.svelte'
   import type { Retenir } from '../minijeu/assets'
+  import type { Palier } from '../../engine/palier'
 
-  let { onend, onquit }: { onend: (r: { won: boolean; sub: string; retenir: Retenir[] }) => void; onquit: () => void } = $props()
-  const routes: Route[] = buildDrum(seededRng(Date.now()))
+  let { palier = 2, onend, onquit }: { palier?: Palier; onend: (r: { won: boolean; sub: string; retenir: Retenir[] }) => void; onquit: () => void } = $props()
+  const routes: Route[] = buildDrum(seededRng(Date.now()), palier)
   let i = $state(0)
   let right = $state(0)
   let tapped = $state<[number, number] | undefined>(undefined)
   let showFr = $state(false)
+  // Palier 3 : pas de traduction française ; palier 4 : le texte roumain est masqué aussi (écoute seule).
+  let showRo = $state(false)
+  const frOk = palier < 3
+  const roHidden = palier >= 4
   let r = $derived(routes[i])
   const missed: Retenir[] = []
   let combo = 0
@@ -24,9 +29,17 @@
     title = verdictTitle(good ? 'juste' : 'faux', combo)
     feedback(good ? 'juste' : 'faux')
   }
-  // Bâtiments décoratifs : un nom par case « lieu », la case d'arrivée porte le lieu cherché.
-  const deco = (x: number, y: number, rt: Route) => (x === rt.end[0] && y === rt.end[1] ? rt.place[0].toUpperCase() + rt.place.slice(1) : (x + y) % 3 === 1 && (x + 2 * y) % 2 === 0 ? PLACE_NAMES[(x * 3 + y) % PLACE_NAMES.length] : '')
-  $effect(() => { void i; showFr = false; tapped = undefined; setTimeout(() => speakAlly('nicu', routes[i].ro), 300) })
+  // Bâtiments décoratifs : la case d'arrivée ne se distingue JAMAIS des autres avant le choix (ni couleur, ni texte) ;
+  // elle ne révèle le lieu qu'après le toucher. Aucune autre case ne porte le nom du lieu cherché.
+  const lieuxLibres = (rt: Route) => PLACE_NAMES.filter((n) => n.toLowerCase() !== rt.place.toLowerCase())
+  const isDeco = (x: number, y: number) => (x + y) % 3 === 1 && (x + 2 * y) % 2 === 0
+  const deco = (x: number, y: number, rt: Route, revealed: boolean) => {
+    if (revealed && x === rt.end[0] && y === rt.end[1]) return rt.place[0].toUpperCase() + rt.place.slice(1)
+    if (!isDeco(x, y)) return ''
+    const libres = lieuxLibres(rt)
+    return libres[(x * 3 + y) % libres.length]
+  }
+  $effect(() => { void i; showFr = false; showRo = false; tapped = undefined; setTimeout(() => speakAlly('nicu', routes[i].ro), 300) })
   const ok = $derived(!!tapped && tapped[0] === r.end[0] && tapped[1] === r.end[1])
 
   function tap(x: number, y: number) {
@@ -46,17 +59,17 @@
 <section class="g">
   <div class="top"><span class="n">{i + 1}/{DRUM_ROUNDS}</span><button class="x" aria-label="Quitter" onclick={onquit}>✕</button></div>
   <span class="label">Écoute et suis le chemin, puis touche l’arrivée</span>
-  <div class="card say" lang="ro"><b>{r.ro}</b>
-    <span class="row"><button class="mini" onclick={() => speakAlly('nicu', r.ro)}><SonIcone size={16} /> Réécouter</button><button class="mini" onclick={() => (showFr = !showFr)}>{showFr ? 'Cacher' : 'Voir'} le français</button></span>
+  <div class="card say" lang="ro">{#if !roHidden || showRo || tapped}<b>{r.ro}</b>{:else}<b class="muted">Écoute bien…</b>{/if}
+    <span class="row"><button class="mini" onclick={() => speakAlly('nicu', r.ro)}><SonIcone size={16} /> Réécouter</button>{#if roHidden && !showRo}<button class="mini" onclick={() => (showRo = true)}>Voir le texte</button>{/if}{#if frOk || tapped}<button class="mini" onclick={() => (showFr = !showFr)}>{showFr ? 'Cacher' : 'Voir'} le français</button>{/if}</span>
     {#if showFr}<span class="muted fr">{r.fr}</span>{/if}
   </div>
   <div class="grid" style:--n={GRID}>
     {#each Array(GRID) as _, y}{#each Array(GRID) as __, x}
-      {@const d = deco(x, y, r)}
+      {@const d = deco(x, y, r, !!tapped)}
       {@const isStart = x === r.start[0] && y === r.start[1]}
       {@const isEnd = x === r.end[0] && y === r.end[1]}
       <button class="cell" class:lieu={!!d} class:start={isStart} class:good={tapped && isEnd} class:bad={tapped && !ok && tapped[0] === x && tapped[1] === y} disabled={!!tapped} aria-label={isStart ? 'Départ' : `Case ${x + 1}, ${y + 1}`} onclick={() => tap(x, y)}>
-        {#if isStart}<Cigogne humeur="contente" taille={34} />{:else if d && (!isEnd || tapped)}<span lang="ro">{d}</span>{/if}
+        {#if isStart}<Cigogne humeur="contente" taille={34} />{:else if d}<span lang="ro">{d}</span>{/if}
       </button>
     {/each}{/each}
   </div>

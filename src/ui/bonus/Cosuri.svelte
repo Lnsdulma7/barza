@@ -1,14 +1,16 @@
 <script lang="ts">
   // Coșurile Tanei : un mot arrive, on le range dans le panier de son pluriel (-e ou -uri). 10 mots, pas de chrono.
-  import { buildCosuri, COSURI_CARDS, cosuriWon } from '../../engine/bonus'
+  import { buildCosuri, cosuriWon } from '../../engine/bonus'
   import { seededRng } from '../../engine/quiz'
   import { speakRo } from '../speech'
   import { feedback } from '../sfx'
   import { verdictTitle, type Title } from '../../engine/praise'
   import type { Retenir } from '../minijeu/assets'
+  import type { Palier } from '../../engine/palier'
 
-  let { onend, onquit }: { onend: (r: { won: boolean; sub: string; retenir: Retenir[] }) => void; onquit: () => void } = $props()
-  const words = buildCosuri(seededRng(Date.now()))
+  let { palier = 2, onend, onquit }: { palier?: Palier; onend: (r: { won: boolean; sub: string; retenir: Retenir[] }) => void; onquit: () => void } = $props()
+  const words = buildCosuri(seededRng(Date.now()), palier)
+  const TOTAL = words.length
   let i = $state(0)
   let right = $state(0)
   let streak = $state(0)
@@ -29,13 +31,13 @@
     speakRo(w.pl)
   }
   function next() {
-    if (i + 1 >= COSURI_CARDS) onend({ won: cosuriWon(right), sub: `${right} bien rangés sur ${COSURI_CARDS}`, retenir: missed.length ? missed : [{ ro: 'scaune · trenuri', note: 'pluriels en -e et en -uri' }] })
+    if (i + 1 >= TOTAL) onend({ won: cosuriWon(right, TOTAL), sub: `${right} bien rangés sur ${TOTAL}`, retenir: missed.length ? missed : [{ ro: 'scaune · trenuri', note: 'pluriels en -e et en -uri' }] })
     else { said = undefined; i++ }
   }
 </script>
 
 <section class="g">
-  <div class="top"><span class="n">{i + 1}/{COSURI_CARDS}</span><span class="n">✓ {right}{streak >= 3 ? ` · série ×${streak}` : ''}</span><button class="x" aria-label="Quitter" onclick={onquit}>✕</button></div>
+  <div class="top"><span class="n">{i + 1}/{TOTAL}</span><span class="n">✓ {right}{streak >= 3 ? ` · série ×${streak}` : ''}</span><button class="x" aria-label="Quitter" onclick={onquit}>✕</button></div>
   <span class="label">Range le mot dans le bon panier : quel pluriel ?</span>
   <div class="word" class:ok={said && said === w.end} class:ko={said && said !== w.end}>
     <span class="muted">un…</span>
@@ -52,7 +54,7 @@
     <div class="feedback" class:faux={said !== w.end} class:excellent={said === w.end && title?.tone === 'excellent'} role="status">
       <span class="v-title" lang={title?.lang}>{title?.text}</span>
       <span><span lang="ro">{w.sg} → {w.pl}</span> <span class="muted">— pluriel en -{w.end}</span></span>
-      <button class="btn block" onclick={next}>{i + 1 >= COSURI_CARDS ? 'Terminer' : 'Continuer'}</button>
+      <button class="btn block" onclick={next}>{i + 1 >= TOTAL ? 'Terminer' : 'Continuer'}</button>
     </div>
   {/if}
 </section>

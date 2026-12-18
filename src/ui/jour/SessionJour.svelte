@@ -2,7 +2,6 @@
   // Session du jour en 5 temps (v0.26, demande de Léo du 2026-12-16) : jeu de révision sur les mots dus
   // (« Rejouer la scène » ou « La vendange », en alternance ; remplace l'échauffement) → scène des alliés →
   // 9 exercices variés sur les 5 mots du jour → cartes retournées (mots du jour + mots ratés au jeu) → bilan.
-  // « Encore 5 mots » saute le jeu.
   import { onMount } from 'svelte'
   import type { CardItem } from '../../engine/packs'
   import { buildJourExercises, pickScene, type JourEx, type JourPlan } from '../../engine/jour'
@@ -28,8 +27,6 @@
   import { startApprendre } from './apprendre'
   import { startJour } from './jourSince'
 
-  let { encore = false }: { encore?: boolean } = $props()
-
   type Phase = 'chargement' | 'jeu' | 'scene' | 'exercices' | 'cartes' | 'bilan'
   let phase = $state<Phase>('chargement')
   let plan = $state<JourPlan | null>(null)
@@ -48,12 +45,10 @@
   let vendangeRounds = $state<VendangeRound[]>([])
   let cartesIds = $state<string[]>([])
   let ex = $state<{ missed: Set<string>; right: number; total: number }>({ missed: new Set(), right: 0, total: 0 })
-  let nextScene = $state<{ title: string; who: string[] } | null>(null)
-  let moreWords = $state(false)
   let cheer = $state(false)
 
   onMount(async () => {
-    const { ctx, plan: p } = await loadJour(!encore)
+    const { ctx, plan: p } = await loadJour(true)
     plan = p
     items = ctx.items
     retention = ctx.settings.retention
@@ -112,11 +107,6 @@
 
   async function toBilan() {
     await bumpChemin('jour')
-    // Prochaine scène et mots encore neufs, pour « Encore 5 mots » et l'aperçu.
-    const [cards, done] = await Promise.all([db.cards.toArray(), doneScenes()])
-    const next = pickScene(SCENES, cards, done)
-    nextScene = next ? { title: next.scene.title, who: [...new Set(next.scene.lines.map((l) => l.who))].slice(0, 2) } : null
-    moreWords = !!next || cards.some((c) => c.direction === 'ro-fr' && c.reps === 0 && !c.suspended)
     phase = 'bilan'
     feedback('fin')
   }
@@ -151,14 +141,14 @@
       <Cigogne humeur={good >= 0.7 ? 'fiere' : 'encourage'} taille={96} />
       <div class="end-title">
         <span lang="ro" class="ocre bold s14">{good >= 0.7 ? 'Bravo, Léo!' : 'Bine, Léo!'}</span>
-        <h1>{encore ? '5 mots de plus' : 'Vocabulaire terminé'}</h1>
+        <h1>Vocabulaire terminé</h1>
         <span class="muted s13">{minutes} min · {firstTries} réussite{firstTries > 1 ? 's' : ''} sur {tot} du premier coup</span>
       </div>
     </div>
     <div class="frise" aria-hidden="true"></div>
 
     <div class="stats">
-      {#if !encore}<div class="card stat"><span class="n">{jeu.total + warm.total}</span><span class="muted s12">mots revus</span></div>{/if}
+      <div class="card stat"><span class="n">{jeu.total + warm.total}</span><span class="muted s12">mots revus</span></div>
       <div class="card stat"><span class="n ocre">{plan?.fresh.length ?? 0}</span><span class="muted s12">nouveaux mots</span></div>
       <div class="card stat"><span class="n">{ex.right}/{ex.total}</span><span class="muted s12">exercices</span></div>
     </div>
@@ -176,18 +166,8 @@
       <div class="card col"><span class="muted s13">Tu as découvert tous les mots disponibles. De nouveaux packs arriveront bientôt.</span></div>
     {/if}
 
-    {#if nextScene}
-      <div class="card next">
-        {#each nextScene.who as w}<img src={allySprite(w as never, 'content')} alt="" width="40" height="43" />{/each}
-        <span class="muted s13">Prochaine scène : <b lang="ro" class="txt">{nextScene.title}</b></span>
-      </div>
-    {/if}
-
     <div class="spacer"></div>
     <button class="btn block big-btn" onclick={startApprendre}>Continuer : grammaire</button>
-    {#if moreWords}
-      <button class="btn secondary block" onclick={() => go('accueil', `jour/encore/${Date.now()}`)}>Encore 5 mots</button>
-    {/if}
     <button class="btn secondary block" onclick={quit}>Retour à l’accueil</button>
   </section>
 {/if}
