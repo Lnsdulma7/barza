@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.45.0 — 2026-12-19
+
+Accueil animé et pages d'incitation (planche validée par Léo le 2026-12-18).
+
+- **Accueil** : à la 1re ouverture du jour (après les pages d'arrivée), « Bună ziua » se soulève lettre par lettre (sans vague dessous), « Léo » saute et passe au rouge clair avec des pastilles rouges et orangées, puis le bouton du jour reçoit une grosse animation (rebond, lueur, balayage, anneau, éclats, flèche). Apprendre et Quiz reçoivent la même animation la 1re fois de la journée où ils deviennent le bouton du jour. Son « Émerveillement » (harpe et clochettes) à chaque appui sur Vocabulaire, Apprendre, Quiz.
+- **Session terminée** : les lettres de « Session du jour » se soulèvent, « terminée » devient doré et scintille en continu, cloches et Barza claque du bec (une fois par jour).
+- **Scène de Vulpița** en origami (clairière verte, vigne, étal, ruisseau, lanternes, lucioles ; jour, soir, nuit) en tête de la page du Jeu du jour. Jeu fait : Vulpița est rentrée au terrier (vigne vendangée, lanternes éteintes, étal bâché), bouton « ✓ Fait · +1 cœur gagné ».
+- **Pages « regagner un cœur »** : à la sortie d'un exercice avec 3 cœurs ou moins, une page propose le jeu bonus (d'abord) ou le Jeu du jour, avec illustration animée et son propre à chaque jeu. Jamais deux sorties d'affilée, une page par jeu et par jour, jamais à la sortie d'un jeu, plus de page de Vulpița une fois le bonus fait. « Jouer » mène à la page de présentation du jeu.
+- **Pages de suggestion** « Défi d'allié » après la session du jour (Bunica : grammaire, Nea Nicu : conjugaison, Tania : quiz, Lilia : oral), d'après les 7 derniers jours (leçon à 3 erreurs ou plus, temps à 3 ratés, thème à 5 mots ratés ou en retard, 4 jours sans répéter à voix haute). 3 par jour au plus, une par catégorie, enchaînées après chaque exercice proposé ; « Plus tard » arrête la journée.
+- **Retirés** : l'invitation à jouer quand les cœurs tombent à 2 ou moins (v0.39) et le halo du Chemin du jour sur la barre d'onglets.
+- Écart au tableau : l'oral propose « Répéter à voix haute » (la dictée audio n'existe pas encore) ; Barza ne saute pas sur la scène de l'accueil à la fin de session (elle claque du bec).
+
 ## 0.44.1 — 2026-12-18
 
 Corrections de Léo (navigation, jeux bonus, cœurs).
