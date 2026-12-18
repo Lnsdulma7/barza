@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.47.0 — 2026-12-19
+## 0.48.0 — 2026-12-19
 
 Achat en boutique : une animation à chaque achat, une fête pour les objets chers (choix de Léo : tampon, Hora de noce, seuil 600).
 
@@ -8,6 +8,14 @@ Achat en boutique : une animation à chaque achat, une fête pour les objets che
 - **Fête** (objet à 600 lei ou plus au prix catalogue, ou objet de la liste de souhaits ; jamais le gel) : guirlande de fanions, rayons dorés, bandeau « Felicitări! », Barza qui saute, canons de confettis et « Hora de noce » (~3 s, țambal, accordéon, grosse caisse).
 - Animations réduites : fondu et sons, sans secousse ni vibration. Lecteurs d'écran : « Chapeau de paille acheté. Solde : 1 800 lei. »
 - Code : engine/achat.ts, engine/achat-music.ts, ui/boutique/AchatScene.svelte, achat-sons.ts ; tests/achat.test.ts.
+
+## 0.47.0 — 2026-12-19
+
+« Ta route » en chemin (planche « Ta route en cheminement », proposition A « Sentier plié » choisie par Léo).
+
+- La page Voyage devient un chemin en S qui descend de Chișinău à Ungheni. Chaque ville a sa bande de couleur collée en haut, et ses étapes sont en papier plié : arrivée, coffre de la ville, fiche culture (bientôt), les 2 boss d'Apprendre, puis le super boss. À Ungheni, les retrouvailles avec Cocostârc.
+- Barza se tient à côté de l'étape « À toi ! ». Toucher une étape ouvre sa fiche avec son bouton : Combattre, Défier, Ouvrir le coffre, Rejouer, ou « Session du jour » quand il manque de l'XP pour le super boss.
+- La page s'ouvre sur ta position, et un bouton rond t'y ramène. Les règles d'ouverture ne changent pas (XP + super boss).
 
 ## 0.46.0 — 2026-12-18
 
