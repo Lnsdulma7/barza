@@ -129,28 +129,28 @@
   .feu { display: flex; flex-direction: column; padding: 2px 0 4px; }
   /* Réserve la hauteur pendant le chargement de la scène (pas de saut de page). */
   .scn { position: relative; line-height: 0; border-radius: 18px; overflow: hidden; aspect-ratio: 2.1 / 1; background: var(--surface); }
-  /* Zone tactile sur Barza : la scène 120 × 84 est rognée en bandeau (audit UX, option A) :
-     on voit 57 lignes à partir de la 18e, Barza y occupe environ 26 % à 85 % de la hauteur. */
-  .hit { position: absolute; left: 33%; top: 24%; width: 31%; height: 62%; background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  /* Zone tactile sur Barza : la scène origami 260 × 182 est rognée en bandeau (audit UX, option A) :
+     on voit 124 unités à partir de la 39e, Barza y occupe environ 31 % à 92 % de la hauteur, 18 % à 47 % de la largeur. */
+  .hit { position: absolute; left: 18%; top: 30%; width: 30%; height: 62%; background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
   .hit:focus-visible { outline: 2px solid var(--ocre); outline-offset: -2px; border-radius: 10px; }
-  /* Saut « par à-coups », comme le reste de la scène. */
-  .poke :global(.stork) { animation: feu-poke .5s steps(1) 1 !important; }
+  /* Saut de Barza quand on la touche. */
+  .poke :global(.stork) { animation: feu-poke .5s ease-out 1 !important; }
   :global(:root.reduce-motion) .poke :global(.stork) { animation: none !important; }
   @media (prefers-reduced-motion: reduce) { .poke :global(.stork) { animation: none !important; } }
-  @keyframes feu-poke { 0% { transform: translateY(0); } 15% { transform: translateY(-4px); } 35% { transform: translateY(0); } 50% { transform: translateY(-2px); } 70%, 100% { transform: translateY(0); } }
-  /* Bandeau : on rogne 18 lignes de ciel en haut (15 % de la largeur), Barza, le feu et le noyer restent entiers. */
-  .scn :global(svg.sc) { width: 100%; height: auto; display: block; margin-top: -15%; image-rendering: pixelated; }
+  @keyframes feu-poke { 0% { transform: translateY(0); } 25% { transform: translateY(-8px); } 50% { transform: translateY(0); } 70% { transform: translateY(-3px); } 100% { transform: translateY(0); } }
+  /* Bandeau : on rogne le haut du ciel (15 % de la largeur), Barza, le feu et l'arbre restent entiers. */
+  .scn :global(svg.sc) { width: 100%; height: auto; display: block; margin-top: -15%; }
   /* Phrase de Barza : une simple ligne sous la scène (audit UX, option A). Les bulles de la boutique gardent une forme de bulle. */
   .rpg { margin: 10px 2px 0; color: var(--text-2); font: 400 15px/1.45 var(--font-text); }
   .rpg:is(.bulle-papier, .bulle-brodee, .bulle-bois) { padding: 9px 13px; border-radius: 10px; background: var(--surface); }
   .rpg p { margin: 0; }
   .rpg b { font-weight: 800; color: var(--text); }
-  .xpbox { margin: 12px 2px 0; }
+  .xpbox { margin: 24px 2px 0; }
   .top { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 6px; min-height: 24px; }
   .num b { font: 700 20px/1 var(--font-title); letter-spacing: -.02em; color: var(--text); }
   .num span { font: 600 12px var(--font-text); color: var(--text-2); margin-left: 6px; }
   .chip { font: 700 11px var(--font-text); color: #ffe2b0; background: #e9b87222; border: 0; border-radius: 999px; padding: 4px 9px; }
-  .trk { position: relative; height: 8px; border-radius: 999px; background: #ffffff0d; box-shadow: inset 0 0 0 1px #ffffff12; }
+  .trk { position: relative; height: 8px; border-radius: 999px; background: color-mix(in srgb, var(--text) 9%, transparent); }
   .gf { position: absolute; left: 0; top: 0; bottom: 0; width: var(--p); border-radius: 999px; overflow: hidden; background: linear-gradient(90deg, #c4402f, #ef6a5c 65%, #ff9d7e); box-shadow: 0 0 16px #ef6a5c77; transition: width .9s cubic-bezier(.2, .8, .2, 1); }
   .gf::before { content: ''; position: absolute; left: 6px; right: 6px; top: 1px; height: 2px; border-radius: 2px; background: #ffffff55; }
   .gf::after { content: ''; position: absolute; top: 0; bottom: 0; width: 40px; left: -50px; background: linear-gradient(100deg, transparent, #ffffff55, transparent); animation: gsheen 3.2s ease-in-out infinite 1s; }

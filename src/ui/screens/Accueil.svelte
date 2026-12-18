@@ -149,7 +149,6 @@
 
   const now = new Date()
   const greet = now.getHours() < 12 ? 'Bună dimineața' : now.getHours() < 18 ? 'Bună ziua' : 'Bună seara'
-  const dateLabel = now.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }).replace(/^./, (c) => c.toUpperCase())
 
   // Bulle de Barza : elle annonce l'étape suivante du chemin du jour (le bouton est dans le fil, juste dessous).
   let nudge = $derived<{ ro: string; fr: string } | null>(
@@ -239,10 +238,8 @@
     {/if}
   </div>
   <div class="hello">
-    <span class="muted s13">{dateLabel}</span>
     <h1 lang="ro">{greet}, Léo</h1>
   </div>
-  <div class="frise" aria-hidden="true"></div>
 
   {#if notice && streak}
     <div class="notice" role="status">
@@ -321,13 +318,12 @@
   .head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 2px; min-height: 44px; }
   .avatar { width: 44px; height: 44px; flex: none; border-radius: 999px; background: transparent; border: 0; display: grid; place-items: center; transition: transform .08s, opacity .08s; }
   .avatar:active { transform: scale(.9); opacity: .7; }
-  .hello { display: flex; flex-direction: column; gap: 2px; min-width: 0; margin-top: 10px; }
-  .frise { margin-bottom: 12px; }
+  .hello { display: flex; flex-direction: column; gap: 2px; min-width: 0; margin: 14px 0 6px; }
   .lab { margin-top: 34px; margin-bottom: -4px; font-size: 17px; font-weight: 700; color: var(--text); }
   .sec { display: flex; flex-direction: column; }
   .home > .ruban { margin-top: 2px; }
-  .home :global(.fil) { margin-top: 18px; }
-  .hello h1 { margin: 0; font-size: 24px; font-weight: 700; }
+  .home :global(.fil) { margin-top: 10px; }
+  .hello h1 { margin: 0; font-size: 34px; line-height: 1.08; font-weight: 700; letter-spacing: -.01em; }
   .pills { display: flex; gap: 8px; flex: none; }
   .pill svg.gele { filter: hue-rotate(170deg) saturate(.5) brightness(1.2); }
   .pill { display: flex; align-items: center; gap: 4px; background: transparent; border: 0; border-radius: 999px; padding: 6px 4px; font-weight: 700; font-size: 14px; }

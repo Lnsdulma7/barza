@@ -117,7 +117,7 @@
 <style>
   .fil { position: relative; display: flex; flex-direction: column; gap: 10px; }
   .fil-ligne { position: absolute; left: 12px; top: 34px; bottom: 16px; width: 3px; background-image: linear-gradient(180deg, var(--ocre) 55%, transparent 0); background-size: 3px 9px; opacity: .55; }
-  .label { padding-left: 40px; font-size: 17px; font-weight: 700; color: var(--text); }
+  .label { padding-left: 40px; font-size: 22px; line-height: 1.15; font-weight: 700; color: var(--text); font-family: var(--font-title); }
   ol { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
   li { position: relative; display: flex; align-items: center; gap: 14px; min-height: 36px; }
   .dot { width: 26px; height: 26px; flex: none; box-sizing: border-box; border-radius: 999px; display: grid; place-items: center; font-size: 12px; font-weight: 700;

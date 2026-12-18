@@ -1,5 +1,5 @@
 <script lang="ts">
-  // Cigogne F2b (sprites pixel validés le 2026-12-09), six humeurs.
+  // Barza en origami à facettes (charte du 2026-12-18), sept humeurs : scripts/origami/gen.mjs.
   import contente from '../assets/cigogne/contente.svg?raw'
   import encourage from '../assets/cigogne/encourage.svg?raw'
   import surprise from '../assets/cigogne/surprise.svg?raw'
@@ -38,8 +38,8 @@
   let worn = $derived(accessoire === undefined ? $profile?.accessory : accessoire ?? undefined)
   // Le mărțișor se porte en mars seulement (VALIDÉ : « porté tout le mois »).
   let acc = $derived(worn === 'martisor' && accessoire === undefined && !isMartie(new Date()) ? undefined : worn)
-  // « Hourra » a les ailes levées : sa toile est plus large (41×36 au lieu de 32×33), calée sur la même grille.
-  let ratio = $derived(humeur === 'hourra' ? '41 / 36' : '32 / 33')
+  // Toutes les humeurs ont la même toile carrée (viewBox -2 8 80 80).
+  const ratio = '1 / 1'
   let label = $derived(LABELS[humeur] + (acc && acc in ACCESSOIRES ? `, avec ${ACCESSOIRES[acc as keyof typeof ACCESSOIRES].avec ?? 'son ' + ACCESSOIRES[acc as keyof typeof ACCESSOIRES].nom.toLowerCase()}` : ''))
 </script>
 
@@ -54,11 +54,11 @@
 {/if}
 
 <style>
-  .cigogne { aspect-ratio: 32 / 33; }
+  .cigogne { aspect-ratio: 1 / 1; }
   .touch { display: block; flex: none; background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; transform-origin: 50% 100%; }
   .touch.poke { animation: poke .45s ease-out; }
   @keyframes poke { 0% { transform: none; } 25% { transform: translateY(-10px) rotate(-6deg) scale(1.04, .97); } 55% { transform: rotate(4deg); } 80% { transform: rotate(-2deg); } 100% { transform: none; } }
-  .cigogne :global(svg) { width: 100%; height: auto; overflow: visible; image-rendering: pixelated; }
+  .cigogne :global(svg) { width: 100%; height: auto; overflow: visible; }
   .cigogne :global(.x-happy) { animation: hop 1.4s ease-in-out infinite; transform-origin: 50% 100%; }
   .cigogne :global(.x-hourra) { animation: hop .8s ease-in-out infinite; transform-origin: 50% 100%; }
   .cigogne :global(.x-hourra .wl) { transform-box: fill-box; transform-origin: 100% 100%; animation: flapl .4s ease-in-out infinite alternate; }

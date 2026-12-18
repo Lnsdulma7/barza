@@ -14,49 +14,22 @@ export function calque(map: string, pal: Record<string, string>, x0: number, y0:
   return s + '</g>'
 }
 
-// ————— Accessoires de Barza (grille 32 × 33) —————
+// ————— Accessoires de Barza (dessins origami : accessoires-origami.ts) —————
 export const NOUVEAUX_ACCESSOIRES = {
   fluier: {
     nom: 'Fluier',
     avec: 'son fluier',
     // Flûte de berger tenue en travers devant le corps, trous ocre.
-    calque: calque(`
-k.........
-bk........
-kbk.......
-.kbk......
-..kok.....
-...kbk....
-....kok...
-.....kbk..
-......kok.
-.......kbk
-........kk`, { k: K, b: '#9a6338', o: '#E9B872' }, 21, 15),
   },
   batista: {
     nom: 'Batistă brodée',
     avec: 'sa batistă brodée',
     // Mouchoir brodé glissé sous l'aile, croix rouge au point de croix.
-    calque: calque(`
-kkkkkk
-kwwwwk
-kwrwrk
-kwwrwk
-kwrwrk
-kwwwwk
-.kwwk.
-..kk..`, { k: K, w: '#F6EEE4', r: '#C4402F' }, 3, 20),
   },
   spice: {
     nom: 'Coroniță d’épis',
     avec: 'sa coroniță d’épis',
     // Couronne d'épis de blé, à la moisson.
-    calque: calque(`
-..k..k...k..
-.kok.kok.kok
-kooookooookk
-kcocococococ
-.kkkkkkkkkkk`, { k: K, o: '#E9B872', c: '#b8863a' }, 9, 0),
   },
 } as const
 
