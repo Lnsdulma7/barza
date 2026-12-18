@@ -3,7 +3,7 @@
   // les jours, la semaine s'allume (gel compris), puis les jours au total et le record. Jamais de reproche.
   import { onMount, onDestroy } from 'svelte'
   import { serieMessage } from '../../engine/celebration'
-  import { FLAMME } from '../celebration/flamme'
+  import { FLAMME, FLAMME_MINI } from '../celebration/flamme'
   import gelIcon from '../../assets/icones/gel.svg?url'
   import buches from '../../assets/arrivee/buches.png'
   import type { ArriveePage } from '../../engine/arrivee'
@@ -146,7 +146,7 @@
       {#each page.week as d, i (d.key)}
         <div class="d" role="listitem">
           <span class="c" class:fait={lit > i && d.statut === 'fait'} class:gel={lit > i && d.statut === 'gel'} class:auj={d.aujourdhui}>
-            {#if lit > i && d.statut === 'fait'}<i class="fl">{@html FLAMME}</i>{:else if lit > i && d.statut === 'gel'}<img class="ar-px" src={gelIcon} width="22" alt="gel" />{/if}
+            {#if lit > i && d.statut === 'fait'}<i class="fl">{@html FLAMME_MINI}</i>{:else if lit > i && d.statut === 'gel'}<img class="ar-px" src={gelIcon} width="22" alt="gel" />{/if}
           </span>
           <b>{d.aujourdhui ? 'Auj.' : d.lettre}</b>
         </div>

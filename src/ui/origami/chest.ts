@@ -1,0 +1,44 @@
+// Coffres en origami, en calques empilés (animations d'ouverture, v0.43). Le couvercle est un calque à part : il se soulève,
+// tremble ou s'envole. Coffre en bois (jour, série, étape), « Fer du Zmeu » (boss), brodé (fête). Halo et rayons propres à chacun.
+import type { ChestLook } from '../../engine/objets'
+import corps from '../../assets/objets/coffre/corps.svg?url'
+import couvercle from '../../assets/objets/coffre/couvercle.svg?url'
+import pieces from '../../assets/objets/coffre/pieces.svg?url'
+import lueur from '../../assets/objets/coffre/lueur.svg?url'
+import bossCorps from '../../assets/objets/coffre/boss-corps.svg?url'
+import bossCouvercle from '../../assets/objets/coffre/boss-couvercle.svg?url'
+import feteCorps from '../../assets/objets/coffre/fete-corps.svg?url'
+import feteCouvercle from '../../assets/objets/coffre/fete-couvercle.svg?url'
+
+export interface ChestImages { corps: string; couvercle: string; pieces: string; lueur: string }
+
+/** Les calques d'un coffre, du plus bas au plus haut : lueur, corps, pièces (visibles à l'ouverture), couvercle. */
+export function chestImages(look: ChestLook): ChestImages {
+  if (look === 'boss') return { corps: bossCorps, couvercle: bossCouvercle, pieces, lueur }
+  if (look === 'fete') return { corps: feteCorps, couvercle: feteCouvercle, pieces, lueur }
+  return { corps, couvercle, pieces, lueur }
+}
+
+/** Halo et rayons de chaque coffre : or chaud pour le bois, or sur fond noir pour le fer du boss, rouge brodé pour la fête. */
+export const CHEST_GLOW: Record<ChestLook, { glow: string; ray: string; ray2: string }> = {
+  jour: { glow: 'rgba(233,184,114,.32)', ray: '#ffd27a', ray2: '#e9b872' },
+  serie: { glow: 'rgba(233,184,114,.32)', ray: '#ffd27a', ray2: '#e9b872' },
+  etape: { glow: 'rgba(233,184,114,.32)', ray: '#ffd27a', ray2: '#e9b872' },
+  boss: { glow: 'rgba(242,194,48,.38)', ray: '#ffd27a', ray2: '#f2c230' },
+  fete: { glow: 'rgba(239,106,92,.3)', ray: '#fff0dc', ray2: '#ef6a5c' },
+}
+
+/** Rayons de lumière en triangles de papier (18 rais, deux teintes), en SVG centré sur (0, 0). */
+export function raysSvg(c1: string, c2: string, n = 18): string {
+  let s = ''
+  for (let i = 0; i < n; i++) {
+    const k0 = (i / n) * Math.PI * 2, k1 = k0 + (Math.PI / n) * 0.9, km = (k0 + k1) / 2
+    const p = (k: number) => `${(Math.cos(k) * 50).toFixed(1)},${(Math.sin(k) * 50).toFixed(1)}`
+    s += `<polygon points="0,0 ${p(k0)} ${p(km)}" fill="${c1}" opacity=".5"/><polygon points="0,0 ${p(km)} ${p(k1)}" fill="${c2}" opacity=".42"/>`
+  }
+  return `<svg viewBox="-50 -50 100 100" aria-hidden="true">${s}</svg>`
+}
+
+/** Plis lumineux qui s'allument sur le coffre qui va éclater (objet rare) : arêtes du couvercle et du corps. */
+export const PLIS_COUVERCLE = '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8,13 L20,13 L32,13 M14,10 L20,13 L26,10 M8,13 L6,20 M32,13 L34,20" fill="none" stroke="#fff6c8" stroke-width=".55" stroke-linecap="round"/></svg>'
+export const PLIS_CORPS = '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M7,20 L18,25 L33,20 M7,34 L18,25 L33,34 M18,25 L20,34" fill="none" stroke="#fff6c8" stroke-width=".55" stroke-linecap="round"/></svg>'

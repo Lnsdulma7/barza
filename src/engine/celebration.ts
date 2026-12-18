@@ -41,6 +41,14 @@ export function semaineRecente(now: Date, dayXp: Map<string, number>, frozenDays
   return out
 }
 
+const NOMS_JOURS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi']
+/** Libellé lu par les lecteurs d'écran pour une case du fil des jours : « jeudi, sauvé par un gel ». */
+export function libelleJour(d: WeekDay, allume = true): string {
+  const nom = d.aujourdhui ? 'aujourd’hui' : NOMS_JOURS[new Date(`${d.key}T12:00:00`).getDay()]
+  const etat = d.aujourdhui && !allume ? 'à valider' : d.statut === 'fait' ? 'série validée' : d.statut === 'gel' ? 'sauvé par un gel' : 'pas de série'
+  return `${nom}, ${etat}`
+}
+
 /** Bulle de Barza sur la page de série : roumain et traduction. « Șapte zile la rând ! », « două zile », « douăzeci de zile »… */
 export function serieMessage(streak: number): { ro: string; fr: string } {
   if (streak <= 1) return { ro: 'Seria începe azi!', fr: 'Ta série commence aujourd’hui. Demain, on vise le 2e jour.' }

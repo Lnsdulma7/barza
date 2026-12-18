@@ -1,14 +1,15 @@
 <script lang="ts">
-  // G1 « Le givre de fenêtre » (VALIDÉE par Léo le 2026-12-17) : à la réouverture après un gel, le froid entre par les bords, des
-  // fougères de givre poussent en pixels, la scène du feu bleuit, un reflet traverse la vitre, puis le cristal du gel se pose.
+  // G1 « Le givre de fenêtre » (VALIDÉE par Léo le 2026-12-17, redessinée en origami le 2026-12-18) : à la réouverture après un gel,
+  // le froid entre par les bords, des facettes de glace pliées et des fougères de papier gagnent la vitre, la scène du feu bleuit,
+  // un reflet traverse la vitre, puis le cristal du gel (un flocon origami) se pose.
   // Le gel protège la série : jamais de reproche. La glace se brise quand les 100 XP du jour sont atteints (dégel, ui/gel/Degel).
   // Animation réduite : la glace apparaît en fondu (0,25 s), sans fougères, reflet ni étincelles.
   import { onMount, onDestroy } from 'svelte'
   import '../home/feu.css'
+  import '../gel/glace.css'
   import { habillageAt } from '../../engine/saison'
   import type { ArriveePage } from '../../engine/arrivee'
-  import gelIcon from '../../assets/icones/gel.svg?url'
-  import { buildPane, paintFrost } from '../gel/ice'
+  import { cristalSvg, facettesGivre, fougeresSvg, givreSvg } from '../gel/glace'
   import { Confetti, Timeline } from './anim'
   import type { ArriveeAudio } from './audio'
   import { sceneRaw } from './scenes'
@@ -19,13 +20,16 @@
 
   const deux = page.jours > 1
   const next = page.streak + 1
+  /** Au plus 2 cristaux à l'écran ; au-delà, un « ×N ». */
+  const cristaux = Math.min(page.jours, 2)
   let nuit = $state('')
+  let givre = $state('')
+  let run = $state(false)
   let frozen = $state(false)
   let glint = $state(false)
-  let crys = $state(rm ? page.jours : 0)
+  let crys = $state(rm ? cristaux : 0)
   let show = $state(rm ? 9 : 0)
   let fade = $state(false)
-  let iceCv = $state<HTMLCanvasElement>()
   let fxCv = $state<HTMLCanvasElement>()
   let stage = $state<HTMLElement>()
   const tl = new Timeline()
@@ -33,16 +37,13 @@
 
   onMount(async () => {
     nuit = await sceneRaw(`${habillageAt()}-nuit`, 'gn_')
-    if (!iceCv || !stage) return
+    if (!stage) return
+    // Taille réelle de la scène : la glace est dessinée à cette taille, sans déformation.
     const r = stage.getBoundingClientRect()
-    const w = Math.max(1, Math.ceil(r.width / 2)), h = Math.max(1, Math.ceil(r.height / 2))
-    iceCv.width = w; iceCv.height = h
-    const ctx = iceCv.getContext('2d')
-    if (!ctx) return
-    const pane = buildPane(w, h, 11, deux ? 0.06 : 0)
-    const img = ctx.createImageData(w, h)
+    const W = Math.max(1, Math.round(r.width)), H = Math.max(1, Math.round(r.height))
+    const f = facettesGivre(W, H, 11, deux ? 0.06 : 0)
+    givre = `<svg viewBox="0 0 ${W} ${H}" aria-hidden="true" focusable="false">${givreSvg(W, H, f)}${rm ? '' : fougeresSvg(W, H, 5)}</svg>`
     if (rm) {
-      paintFrost(ctx, img, pane, 9)
       frozen = true
       requestAnimationFrame(() => (fade = true))
       audio.iceTing(0, 96, 0.07); audio.iceTing(0.05, 103, 0.05)
@@ -57,11 +58,9 @@
     ;[96, 100, 103, 108].forEach((m, i) => A.iceTing(1.32 + i * 0.06, m, 0.06))
     A.kick(1.5, 0.32, 70); A.iceTing(1.55, 84, 0.08)
     if (deux) A.iceTing(1.75, 88, 0.08)
-    tl.at(60, () => (frozen = true))
-    tl.loop((_, t) => { paintFrost(ctx, img, pane, t); return t < 1.45 }, 2)
-    tl.at(1500, () => paintFrost(ctx, img, pane, 9))
+    tl.at(60, () => { frozen = true; run = true })
     tl.at(1250, () => { glint = true; for (let i = 0; i < 6; i++) fx?.burst(40 + Math.random() * (r.width - 80), 40 + Math.random() * (r.height - 80), 4, ['#ffffff', '#bfe6fa'], 's', 0.3, 0) })
-    for (let i = 0; i < page.jours; i++) tl.at(1480 + i * 180, () => { crys = i + 1; fx?.burst(r.width / 2 + (i - (page.jours - 1) / 2) * 90, r.height * 0.42, 16, ['#ffffff', '#bfe6fa', '#8fcbea'], 's', 1.8, 0.02) })
+    for (let i = 0; i < cristaux; i++) tl.at(1480 + i * 180, () => { crys = i + 1; fx?.burst(r.width / 2 + (i - (cristaux - 1) / 2) * 90, r.height * 0.42, 16, ['#ffffff', '#bfe6fa', '#8fcbea'], 'p', 1.8, 0.02) })
     tl.at(1900, () => (show = 1))
     tl.at(2300, () => (show = 9))
   })
@@ -72,18 +71,19 @@
   <div class="ar-stage feu" bind:this={stage} aria-hidden="true">
     <div class="sc" class:frozen>{@html nuit}</div>
     <div class="tint" class:frozen></div>
-    <canvas class="ice" class:fade={rm} class:on={fade} bind:this={iceCv}></canvas>
+    <div class="glace ice" class:run class:set={rm} class:fade={rm} class:on={fade}>{@html givre}</div>
     <div class="glint" class:go={glint}></div>
     <div class="crow">
-      {#each Array(page.jours) as _, i (i)}<img class="ar-px crys" class:on={crys > i} src={gelIcon} width="72" alt="" />{/each}
+      {#each Array(cristaux) as _, i (i)}<span class="crys" class:on={crys > i}>{@html cristalSvg()}</span>{/each}
+      {#if page.jours > 2}<b class="mult" class:on={crys >= cristaux}>×{page.jours}</b>{/if}
     </div>
     <canvas class="ar-cv" bind:this={fxCv}></canvas>
   </div>
   <div class="ar-sheet gel">
-    <p class="ar-ov ar-in" class:on={show >= 1}>{deux ? 'Deux gels utilisés' : 'Gel utilisé'}</p>
+    <p class="ar-ov ar-in" class:on={show >= 1}>{page.jours > 1 ? `${page.jours === 2 ? 'Deux' : page.jours} gels utilisés` : 'Gel utilisé'}</p>
     <h2 class="ar-tt ar-in" class:on={show >= 1} id={titleId} tabindex="-1" lang="ro">Seria ta e la adăpost</h2>
     <p class="ar-ro ar-in" class:on={show >= 1}>Ta série est à l’abri</p>
-    <p class="ar-sb ar-in" class:on={show >= 1}>{deux ? 'Deux gels ont veillé sur ta série.' : 'Ton gel a veillé sur ta série.'} Fais tes 100 XP aujourd’hui et la glace cassera : ta flamme repartira à {next}.</p>
+    <p class="ar-sb ar-in" class:on={show >= 1}>{deux ? 'Des gels ont veillé sur ta série.' : 'Ton gel a veillé sur ta série.'} Fais tes 100 XP aujourd’hui et la glace cassera : ta flamme repartira à {next}.</p>
     <p class="sr">Ta série de {page.streak} jour{page.streak > 1 ? 's' : ''} est gelée, donc protégée.</p>
     <div class="ar-actions ar-in" class:on={show >= 9}>
       <button class="btn block" onclick={onaction}>On continue</button>
@@ -93,25 +93,34 @@
 </section>
 
 <style>
-  .sc { position: absolute; inset: 0; transition: filter 1.3s; }
+  .sc { position: absolute; inset: 0; }
   .sc :global(svg) { position: absolute; inset: 0; width: 100%; height: 100%; }
-  .sc.frozen { filter: saturate(.25) brightness(.92) blur(1.2px); }
+  /* Le flou et la désaturation sont posés d'un coup sous la glace qui arrive (pas de transition : filtre coûteux sur Android). */
+  .sc.frozen { filter: saturate(.25) brightness(.92) blur(1.1px); }
   .sc.frozen :global(*) { animation-play-state: paused !important; }
-  .tint { position: absolute; inset: 0; background: #7fc4ec; mix-blend-mode: color; opacity: 0; transition: opacity 1.3s; pointer-events: none; }
-  .tint.frozen { opacity: .6; }
-  .ice { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; pointer-events: none; z-index: 3; }
+  .tint { position: absolute; inset: 0; background: rgba(127, 196, 236, .38); opacity: 0; transition: opacity 1.3s; pointer-events: none; }
+  .tint.frozen { opacity: 1; }
+  .ice { position: absolute; inset: 0; pointer-events: none; z-index: 3; }
   .ice.fade { opacity: 0; transition: opacity .25s; }
   .ice.fade.on { opacity: 1; }
-  .glint { position: absolute; inset: -40px; z-index: 4; pointer-events: none; opacity: 0; mix-blend-mode: screen;
+  .glint { position: absolute; inset: -40px; z-index: 4; pointer-events: none; opacity: 0;
     background: linear-gradient(115deg, #0000 0 44%, #ffffff70 44% 49%, #0000 49% 51%, #ffffff40 51% 52.5%, #0000 52.5%); background-size: 260% 100%; background-position: 120% 0; }
-  .glint.go { animation: glint .7s steps(14) forwards; }
+  .glint.go { animation: glint .75s ease-in-out forwards; }
   @keyframes glint { 0% { opacity: 1; background-position: 120% 0; } 100% { opacity: 1; background-position: -30% 0; } }
-  .crow { position: absolute; left: 0; right: 0; top: 12%; display: flex; justify-content: center; gap: 18px; z-index: 5; pointer-events: none; }
-  .crys { opacity: 0; filter: drop-shadow(0 0 18px #8fcbeacc); }
-  .crys.on { opacity: 1; animation: pose .42s cubic-bezier(.2, 1.3, .4, 1); }
-  @keyframes pose { 0% { transform: translateY(-60px) scale(.4) rotate(-40deg); opacity: 0; } 70% { transform: translateY(6px) scale(1.12) rotate(6deg); opacity: 1; } 100% { transform: none; } }
+  .crow { position: absolute; left: 0; right: 0; top: 12%; display: flex; justify-content: center; align-items: center; gap: 14px; z-index: 5; pointer-events: none; }
+  .crys { width: 92px; height: 92px; opacity: 0; filter: drop-shadow(0 0 14px #8fcbeacc); }
+  .crys :global(svg) { width: 100%; height: 100%; display: block; }
+  .crys.on { opacity: 1; animation: pose .5s cubic-bezier(.2, 1.3, .4, 1); }
+  .crys.on :global(svg) { animation: tourne 14s linear infinite; }
+  .mult { font-size: 28px; font-weight: 800; color: #e6f6ff; opacity: 0; text-shadow: 0 2px 0 #2f6a8a; }
+  .mult.on { opacity: 1; animation: pose .5s cubic-bezier(.2, 1.3, .4, 1); }
+  @keyframes tourne { to { transform: rotate(360deg); } }
+  @keyframes pose { 0% { transform: translateY(-70px) scale(.4) rotate(-60deg); opacity: 0; } 70% { transform: translateY(6px) scale(1.12) rotate(8deg); opacity: 1; } 100% { transform: none; } }
   .gel::before { background: conic-gradient(#8fcbea 25%, #e6f6ff 0 50%, #8fcbea 0 75%, #e6f6ff 0) 0 0 / 8px 8px !important; }
+  /* Texte du dessus : bleu assez foncé pour tenir 4,5:1 sur le fond Ivoire comme sur le fond sombre. */
   .gel .ar-ov { color: #8fcbea; }
+  :global(:root[data-theme='ivoire']) .gel .ar-ov { color: #2f6a8a; }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  @media (prefers-reduced-motion: reduce) { .sc, .tint { transition: none; } .glint.go { animation: none; } .crys.on { animation: none; } }
+  @media (prefers-reduced-motion: reduce) { .tint { transition: none; } .glint.go { animation: none; } .crys.on, .crys.on :global(svg), .mult.on { animation: none; } }
+  :global(.reduce-motion) .crys.on, :global(.reduce-motion) .crys.on :global(svg), :global(.reduce-motion) .mult.on, :global(.reduce-motion) .glint.go { animation: none; }
 </style>
