@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.47.0 — 2026-12-19
+
+Achat en boutique : une animation à chaque achat, une fête pour les objets chers (choix de Léo : tampon, Hora de noce, seuil 600).
+
+- **« Cumpărat! »** (~1,6 s) : le bon d'achat en papier monte du bouton, un tampon s'abat (secousse de la scène, vibration, pièces qui partent du solde, solde qui décompte), le talon se déchire, l'objet réapparaît avec des confettis papier. « Porter » s'ouvre et reçoit le focus à la révélation (halo). Toucher la scène passe directement à la fin.
+- **Fête** (objet à 600 lei ou plus au prix catalogue, ou objet de la liste de souhaits ; jamais le gel) : guirlande de fanions, rayons dorés, bandeau « Felicitări! », Barza qui saute, canons de confettis et « Hora de noce » (~6,6 s, țambal, accordéon, grosse caisse).
+- Animations réduites : fondu et sons, sans secousse ni vibration. Lecteurs d'écran : « Chapeau de paille acheté. Solde : 1 800 lei. »
+- Code : engine/achat.ts, engine/achat-music.ts, ui/boutique/AchatScene.svelte, achat-sons.ts ; tests/achat.test.ts.
+
 ## 0.46.0 — 2026-12-18
 
 Marches d'Apprendre plus longues et plus variées (choix de Léo, option A).
