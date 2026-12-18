@@ -10,7 +10,7 @@
   import { go } from '../router.svelte'
   import { feedback } from '../sfx'
   import { objetIcon } from '../coeurs/store'
-  import { jeuIcon, vulpita, type Retenir } from './assets'
+  import { jeuIcon, type Retenir } from './assets'
   import VulpScene from './VulpScene.svelte'
   import { heartsLive } from '../coeurs/store'
   import { minigameAvailable } from '../../engine/hearts'
@@ -69,14 +69,12 @@
   const quit = () => go('accueil')
 
   // v0.16.3 : Vulpița accueille avec son petit cri et un bond de joie (on arrive ici d'un toucher, le son peut jouer).
-  let hop = $state(false)
   // Jeu du jour déjà gagné : Vulpița est rentrée au terrier (choix F2 de Léo), la page est fermée jusqu'à demain.
   const hearts = heartsLive
   let fait = $derived(!!$hearts && !minigameAvailable($hearts.state, today))
   // Vulpița récite sa phrase d'accroche à l'oral, comme l'allié du jeu bonus (500 ms après l'arrivée).
   const accroche = game === 'vendange' ? rule.ro : 'Bună ziua! Ajută-mă la tarabă.'
   onMount(() => {
-    hop = true
     void feedback('vulpita')
     setTimeout(() => speakRo(accroche), 500)
   })
@@ -162,10 +160,6 @@
   .big { font-family: var(--font-title); font-size: 15px; }
   .grow { flex: 1; }
   .px { image-rendering: pixelated; }
-  .fox.hop { animation: joy 1s cubic-bezier(.3, 1.5, .5, 1); }
-  @keyframes joy { 0% { transform: translateY(0) scale(1); } 20% { transform: translateY(4px) scale(1.06, .9); } 45% { transform: translateY(-34px) rotate(-8deg); } 65% { transform: translateY(0) scale(1.04, .94); } 80% { transform: translateY(-10px) rotate(4deg); } 100% { transform: none; } }
-  @media (prefers-reduced-motion: reduce) { .fox.hop { animation: none; } }
-  :global(.reduce-motion) .fox.hop { animation: none; }
   .tab-link { align-self: center; background: none; border: 0; min-height: 44px; color: var(--text); font: inherit; font-size: 15px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
   .link { min-height: 52px; background: none; border: 0; color: var(--text-2); font: inherit; font-size: 15px; cursor: pointer; }
   .muted { color: var(--text-2); } .s15 { font-size: 15px; }
