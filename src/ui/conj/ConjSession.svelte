@@ -793,7 +793,7 @@
   .field input { min-height: 56px; font-size: 22px; }
   .bottom { display: flex; flex-direction: column; gap: 10px; padding: 8px 0 calc(8px + env(safe-area-inset-bottom)); }
   .letters { display: flex; gap: 6px; }
-  .letter{ flex: 1; min-height: 48px; background: var(--surface-2); color: var(--text); border: 0; border-radius: 18px; font-size: 20px; font-weight: 600; cursor: pointer; box-shadow: 0 6px 14px -6px rgba(0,0,0,.6); }
+  .letter{ flex: 1; min-height: 48px; background: transparent; color: var(--text); border: 1px solid var(--chip-line); border-radius: 999px; font-size: 20px; font-weight: 600; cursor: pointer; box-shadow: none; }
   .panel p { margin: 0; }
   .panel-top { display: flex; align-items: center; justify-content: space-between; }
   .score { font-family: var(--font-title); font-size: 22px; font-weight: 700; color: var(--v-tx); }
@@ -811,8 +811,8 @@
   .loot img { image-rendering: pixelated; }
   .grow-t { flex: 1; display: flex; flex-direction: column; gap: 2px; }
   .accent-t { color: var(--accent); }
-  .choice{ width: 100%; min-height: 56px; text-align: left; padding: 12px 16px; background: var(--surface); color: var(--text); border: 0; border-radius: 18px; font-size: 16px; font-weight: 600; cursor: pointer; box-shadow: 0 10px 24px -10px rgba(0,0,0,.65); }
-  .choice.sel{ background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--accent-soft); box-shadow: 0 12px 26px -10px color-mix(in srgb, var(--accent) 55%, transparent); }
+  .choice{ width: 100%; min-height: 56px; text-align: left; padding: 12px 16px; background: transparent; color: var(--text); border: 1px solid var(--chip-line); border-radius: 20px; font-size: 16px; font-weight: 600; cursor: pointer; box-shadow: none; }
+  .choice.sel{ background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 55%, transparent); }
   .static { cursor: default; }
   .sprint-head { display: flex; align-items: center; gap: 18px; }
   .ring { width: 96px; height: 96px; border-radius: 999px; background: conic-gradient(var(--ocre) 0 var(--p), var(--surface-2) var(--p) 100%); display: grid; place-items: center; flex: none; }

@@ -20,6 +20,7 @@
   // Une fois ouvert, le coffre quitte le sac : on garde la page (et son animation) jusqu'au bout.
   let started = $state(false)
   let label = $state('Coffre')
+  let stage = $state<{ ouvrirCoffre: () => void } | undefined>()
   const look = $derived(chestLook(chestKey))
   // Jours de mémoire : coffre sans confettis (v0.37).
   const sobre = $derived(['ziua-victoriei', 'blajini'].includes(parseFeteChest(chestKey)?.fete ?? ''))
@@ -42,7 +43,7 @@
       <h1>{done ? 'Dans le coffre' : look === 'boss' ? 'Le coffre du dragon' : look === 'fete' ? 'Le coffre de fête' : 'Un coffre pour toi'}</h1>
       <span class="muted s14">{ref?.origin ?? ''}</span>
     </div>
-    <ChestStage {look} {ouvrir} {sobre} onopened={() => (done = true)} />
+    <ChestStage bind:this={stage} {look} {ouvrir} {sobre} onopened={() => (done = true)} />
     {#if !done}
       <p class="muted s13 center">{look === 'fete' ? 'Dedans : 3 skins de fête pour tes objets, et 1 objet habillé pour les essayer.' : look === 'boss' ? 'Dedans : un objet rare garanti, un 2e objet, parfois des lei, un accessoire ou un gel.' : look === 'jour' ? 'Dedans : 1 objet bonus et quelques lei.' : 'Dedans : 1 objet bonus, parfois des lei, un accessoire ou un gel.'}</p>
     {:else if content?.skins?.length}
@@ -54,8 +55,9 @@
     {/if}
     <div class="grow"></div>
     {#if done}
-      <button class="btn block big" onclick={() => go('profil', 'coeurs')}>Super !</button>
+      <button class="btn block big braise" data-fx="recompense" onclick={() => go('profil', 'coeurs')}>Super !</button>
     {:else}
+      {#if !started}<button class="btn block big braise ouvrir" data-fx="recompense" onclick={() => stage?.ouvrirCoffre()}>Ouvrir le coffre</button>{/if}
       <button class="later" onclick={() => go('profil', 'coeurs')}>Le garder pour plus tard</button>
     {/if}
   </section>
@@ -77,6 +79,8 @@
   .grow { flex: 1; }
   .center { text-align: center; margin: 0; }
   .big { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; }
+  /* Ouvrir le coffre : ocre, couleur des récompenses ; texte brun (5,8:1). */
+  .ouvrir { background: #e09a35; color: #2b1d12; }
   .later { min-height: 48px; background: none; border: 0; color: var(--text-2); font: inherit; font-size: 15px; cursor: pointer; }
   .muted { color: var(--text-2); } .s14 { font-size: 14px; } .s13 { font-size: 13px; }
 </style>

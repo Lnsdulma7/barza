@@ -42,7 +42,7 @@
   </div>
   <p class="muted note">{$won ? 'Déjà vaincu : chaque nouvelle victoire a 1 chance sur 3 de lâcher un objet bonus (une fois par jour).' : 'Ensuite, chaque victoire a 1 chance sur 3 de lâcher un objet bonus (une fois par jour et par boss).'}</p>
   <div class="grow"></div>
-  <button class="btn block big" disabled={!!h && h.count <= 0} onclick={() => (defi = true)}>{h && h.count <= 0 ? 'Il te faut au moins 1 cœur' : `Affronter ${boss.name}`}</button>
+  <button class="btn block big braise" disabled={!!h && h.count <= 0} onclick={() => (defi = true)}>{h && h.count <= 0 ? 'Il te faut au moins 1 cœur' : `Affronter ${boss.name}`}</button>
   <button class="later" onclick={() => go('apprendre', `grammaire/lecon/${encodeURIComponent(boss!.lessons[0])}`)}>Revoir les leçons d’abord</button>
 </section>
 {#if defi}

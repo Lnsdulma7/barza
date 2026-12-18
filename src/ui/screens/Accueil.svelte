@@ -214,7 +214,7 @@
 </script>
 
 {#snippet ruban()}
-    <a class="ruban" use:reveal href={`#/profil/coffre/${encodeURIComponent(chest.key)}`}>
+    <a class="ruban braise" data-fx="recompense" use:reveal href={`#/profil/coffre/${encodeURIComponent(chest.key)}`}>
       <img src={objetIcon('coffre')} alt="" width="30" height="30" class="px" />
       <span class="r-txt"><b>{inv.coffres.length > 1 ? `${inv.coffres.length} coffres à ouvrir` : `${chest.label} à ouvrir`}</b> <span class="muted">· {chest.origin}</span></span>
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
@@ -339,8 +339,6 @@
   /* Coffre à ouvrir : ruban doré plutôt qu'une carte de plus. */
   .ruban { display: flex; align-items: center; gap: 10px; padding: 8px 12px 8px 8px; min-height: 46px; box-sizing: border-box; border-radius: 999px; color: var(--text); text-decoration: none;
     background: linear-gradient(90deg, color-mix(in srgb, var(--ocre) 22%, transparent), color-mix(in srgb, var(--ocre) 4%, transparent)); border: 0; position: relative; overflow: hidden; }
-  /* Coffre à ouvrir : action qui rapporte, reflet (3 passages, coupé avec la réduction des animations). */
-  .ruban::after { content: ""; position: absolute; top: 0; bottom: 0; width: 60px; left: -80px; pointer-events: none; background: linear-gradient(100deg, transparent, rgba(255,255,255,.35), transparent); animation: btn-shine 6s ease-in-out 1s 3; }
   .r-txt { flex: 1; min-width: 0; font-size: 14px; }
   .plume img { image-rendering: pixelated; }
   .plume { display: flex; align-items: center; justify-content: center; gap: 8px; }
@@ -351,8 +349,8 @@
   .open { display: flex; flex-direction: column; gap: 6px; padding: 12px 14px; }
   .label { font-size: 13px; font-weight: 700; color: var(--text-2); }
   /* Barza dans l'anneau de l'objectif, la bulle à côté : pas de cadre. */
-  .today { display: flex; flex-direction: column; gap: 4px; text-align: left; background: var(--accent-btn); color: #fff; border: 0; border-radius: 18px; padding: 18px 20px; box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 4px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); cursor: pointer; }
-  .today:active { transform: translateY(3px); box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 1px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); }
+  .today { display: flex; flex-direction: column; gap: 4px; text-align: left; background: var(--accent-btn); color: #fff; border: 0; border-radius: 28px; padding: 18px 22px; box-shadow: none; cursor: pointer; }
+  .today:active { filter: brightness(.92); }
   .t-t { font-family: var(--font-title); font-size: 22px; font-weight: 700; }
   .t-s { font-size: 14px; font-weight: 600; opacity: .85; }
   a.more { text-decoration: none; }

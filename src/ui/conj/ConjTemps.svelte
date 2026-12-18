@@ -83,7 +83,7 @@
     {/each}
   </div>
 
-  <button class="btn block cj-big" onclick={train}>S'exercer : {TENSE_BY_ID[t].label.toLowerCase()}</button>
+  <button class="btn block cj-big braise" onclick={train}>S'exercer : {TENSE_BY_ID[t].label.toLowerCase()}</button>
 </section>
 
 <style>
