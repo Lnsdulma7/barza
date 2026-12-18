@@ -8,10 +8,6 @@
   padding: 24px 22px calc(18px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; align-items: center; text-align: center;
   box-shadow: 0 -20px 40px -10px rgba(0, 0, 0, .55);
 }
-.ar-sheet::before {
-  content: ""; position: absolute; left: 22px; right: 22px; top: -4px; height: 8px; border-radius: 4px;
-  background: conic-gradient(var(--accent) 25%, var(--ocre) 0 50%, var(--accent) 0 75%, var(--ocre) 0) 0 0 / 8px 8px;
-}
 .ar-ov { font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--ocre); margin: 0; }
 .ar-tt { font-size: 30px; font-weight: 800; line-height: 1.1; margin: 6px 0 2px; letter-spacing: -.01em; color: var(--text); }
 .ar-tt:focus { outline: none; }

@@ -45,7 +45,7 @@
   async function load(h: Habillage, m: Moment) {
     const n = ++seq
     const s = await loaders[`./scenes/${h}-${m}.svg`]?.()
-    if (n === seq && s) svg = s
+    if (n === seq && s) svg = s.replace('<svg ', '<svg preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%" ')
   }
   $effect(() => { void load(hab, moment) })
   onMount(() => {
@@ -128,18 +128,16 @@
 <style>
   .feu { display: flex; flex-direction: column; padding: 2px 0 4px; }
   /* Réserve la hauteur pendant le chargement de la scène (pas de saut de page). */
-  .scn { position: relative; line-height: 0; border-radius: 18px; overflow: hidden; aspect-ratio: 2.1 / 1; background: var(--surface); }
-  /* Zone tactile sur Barza : la scène origami 260 × 182 est rognée en bandeau (audit UX, option A) :
-     on voit 124 unités à partir de la 39e, Barza y occupe environ 31 % à 92 % de la hauteur, 18 % à 47 % de la largeur. */
-  .hit { position: absolute; left: 18%; top: 30%; width: 30%; height: 62%; background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .scn { position: relative; line-height: 0; border-radius: 18px; overflow: hidden; aspect-ratio: 1.3 / 1; background: var(--surface); }
+  /* Scène entière (même format que la scène de Vulpița, 1,3 / 1) : Barza occupe environ 14 % à 47 % de la largeur et 43 % à 85 % de la hauteur. */
+  .art { width: 100%; height: 100%; }
+  .hit { position: absolute; left: 14%; top: 40%; width: 34%; height: 48%; background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
   .hit:focus-visible { outline: 2px solid var(--ocre); outline-offset: -2px; border-radius: 10px; }
   /* Saut de Barza quand on la touche. */
   .poke :global(.stork) { animation: feu-poke .5s ease-out 1 !important; }
   :global(:root.reduce-motion) .poke :global(.stork) { animation: none !important; }
   @media (prefers-reduced-motion: reduce) { .poke :global(.stork) { animation: none !important; } }
   @keyframes feu-poke { 0% { transform: translateY(0); } 25% { transform: translateY(-8px); } 50% { transform: translateY(0); } 70% { transform: translateY(-3px); } 100% { transform: translateY(0); } }
-  /* Bandeau : on rogne le haut du ciel (15 % de la largeur), Barza, le feu et l'arbre restent entiers. */
-  .scn :global(svg.sc) { width: 100%; height: auto; display: block; margin-top: -15%; }
   /* Phrase de Barza : une simple ligne sous la scène (audit UX, option A). Les bulles de la boutique gardent une forme de bulle. */
   .rpg { margin: 10px 2px 0; color: var(--text-2); font: 400 15px/1.45 var(--font-text); }
   .rpg:is(.bulle-papier, .bulle-brodee, .bulle-bois) { padding: 9px 13px; border-radius: 10px; background: var(--surface); }

@@ -130,7 +130,7 @@
     if ((await drink('plume')) !== undefined) { void absorb('plume', from, '.pills a[href="#/profil/coeurs"]', src); feedback('objectif') }
   }
 
-  // Accueil animé (v0.45) : à la 1re ouverture du jour (après les pages d'arrivée) le titre s'anime, puis le bouton du jour ;
+  // Accueil animé (v0.45) : à chaque lancement de l'app (après les pages d'arrivée) le titre s'anime, puis le bouton du jour ;
   // Apprendre et Quiz reçoivent la même grosse animation la 1re fois de la journée où ils deviennent le bouton du jour ;
   // session finie : « terminée » se dore et Barza claque du bec, une fois.
   let homeEl = $state<HTMLElement>()

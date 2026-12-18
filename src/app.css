@@ -89,7 +89,8 @@ button { font: inherit; color: inherit; }
 }
 .muted { color: var(--text-2); }
 
-/* Frise brodée en damier, rouge et ocre. */
+/* Frise brodée : retirée de toutes les pages (demande de Léo, 2026-12-19). Seul l'aperçu de la fiche boutique reste. */
+.frise:not(.big) { display: none !important; }
 .frise {
   height: 8px;
   background:

@@ -306,7 +306,7 @@
   .env .fl::before { content: ''; position: absolute; inset: 0; background: var(--c1l); clip-path: polygon(0 0, 100% 0, 50% 100%); }
   .env .seal { left: 50%; top: 58%; width: 52px; height: 52px; margin: -26px 0 0 -26px; border-radius: 50%; background: var(--c3); z-index: 5; display: grid; place-items: center; box-shadow: 0 0 0 3px #0003; transition: opacity .3s; }
   .env .seal img { image-rendering: pixelated; }
-  .env .bord { left: 8px; right: 8px; top: 8px; height: 6px; z-index: 1; background: conic-gradient(var(--c2) 25%, var(--c3) 0 50%, var(--c2) 0 75%, var(--c3) 0) 0 0 / 6px 6px; }
+  .env .bord { display: none; left: 8px; right: 8px; top: 8px; height: 6px; z-index: 1; background: conic-gradient(var(--c2) 25%, var(--c3) 0 50%, var(--c2) 0 75%, var(--c3) 0) 0 0 / 6px 6px; }
   .env.op .fl { transform: rotateX(180deg); z-index: 1; }
   .env.op .seal { opacity: 0; }
   .tapme { margin-top: 20px; font-weight: 800; color: var(--ocre); animation: fj-pulse 1.4s ease-in-out infinite; }

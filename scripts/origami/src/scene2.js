@@ -9,7 +9,7 @@ const SEA = {
 const SKY = {
   aube: ['#f2c2b4', '#f8e6c6'], jour: ['#bfdbe6', '#eaf1e4'], soir: ['#e7a27e', '#f4d2a6'], nuit: ['#262b55', '#454a78']
 };
-const GRADE = { aube: ['#f0a8a0', .16], jour: null, soir: ['#e48a48', .2], nuit: ['#1d2150', .52] };
+const GRADE = { aube: ['#f0a8a0', .16], jour: null, soir: ['#e48a48', .2], nuit: ['#252c68', .4] };
 
 function poplar(x, y, h, c, seed) { return blob(c, ell(x, y - h / 2, h * .16, h / 2, 0, 8, .4), [x - .6, y - h * .55], 3, seed, .45) + oStrip('#7a5a3e', [[x, y + 1], [x, y - 1.5]], .6); }
 function well(x, y, wood, roof) {
@@ -261,7 +261,7 @@ function scene2(sn = 'printemps', moment = 'jour', flag = 'md', astre = 'std') {
   const W = night ? '#ffd27a' : '#7c9bb8';
   const roof = C.snow ? '#f4f6f6' : '#d08a4a';
   s += `<g ${FILT}>${house(176, 106, 15, 10, '#f4efe4', roof, W)}${house(196, 102, 12, 9, '#e6eef2', C.snow ? '#ffffff' : '#c9773f', W)}${house(214, 107, 14, 9, '#f4efe4', C.snow ? '#f0f4f6' : '#b8693a', W)}${well(236, 108, '#7a5a3e', C.snow ? '#ffffff' : '#b8693a')}</g>`;
-  if (night || moment !== 'jour') s += [[181, 99], [200, 96], [219, 101]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="5" fill="#ffd27a" opacity="${night ? .25 : .12}" style="mix-blend-mode:screen"/>`).join('');
+  if (night || moment !== 'jour') s += [[181, 99], [200, 96], [219, 101]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="${night ? 8 : 5}" fill="#ffd27a" opacity="${night ? .5 : .12}" style="mix-blend-mode:screen"/>`).join('');
   // colline médiane + vigne
   s += `<g ${FILT}>${hill(C.mid, [[-4, 120], [24, 110], [70, 118], [120, 106], [168, 114], [214, 104], [264, 112]], 170, 5, 7)}</g>`;
   s += `<g ${FILT}>${vines(150, 240, 115, 3, C.vine, sn)}</g>`;
@@ -306,7 +306,7 @@ function scene2(sn = 'printemps', moment = 'jour', flag = 'md', astre = 'std') {
   if (G2) over += `<rect width="260" height="182" fill="${G2[0]}" opacity="${G2[1]}" style="mix-blend-mode:multiply"/>`;
   // feu
   const glo = night ? 1 : moment === 'jour' ? .4 : .7;
-  let fire = `<ellipse class="ogl" cx="132" cy="140" rx="${night ? 66 : 44}" ry="${night ? 44 : 28}" fill="url(#${u}gl)" opacity="${glo}" style="mix-blend-mode:screen"/>`;
+  let fire = `<ellipse class="ogl" cx="132" cy="140" rx="${night ? 96 : 44}" ry="${night ? 62 : 28}" fill="url(#${u}gl)" opacity="${glo}" style="mix-blend-mode:screen"/>`;
   fire += [0, 1, 2].map(i => `<g transform="translate(${129 + i * 2} ${112 - i * 2})"><g class="osm" style="animation-delay:${-i * 1.5}s">${blob(night ? '#9a9ab4' : '#ece6dc', ell(0, 0, 5, 3.6, 0, 7, .2), [0, -.5], 2, 70 + i, .5)}</g></g>`).join('');
   fire += `<g ${FILT}>${[[116, 158], [118, 162], [148, 158], [146, 162]].map(([x, y]) => blob('#9a948a', ell(x, y - 4, 3, 2, 0, 6, .2), [x, y - 5], 1.5, x, .5)).join('')}`;
   fire += `${oStrip('#7a4a32', [[116, 155], [148, 147]], 2.6)}${oStrip('#8f5a3c', [[118, 146], [148, 155]], 2.6)}</g>`;
@@ -314,6 +314,12 @@ function scene2(sn = 'printemps', moment = 'jour', flag = 'md', astre = 'std') {
   fire += `<g class="ofl ofl2">${oLeaf('#f08a3c', [132, 151], [131, 120], 5.5)}${oLeaf('#f08a3c', [127, 151], [122, 132], 3.5)}${oLeaf('#f08a3c', [137, 151], [142, 131], 3.5)}</g>`;
   fire += `<g class="ofl">${oLeaf('#f6c94e', [132, 151], [132, 130], 3.2)}</g></g>`;
   fire += [[128, 110], [137, 108], [133, 112]].map(([x, y], i) => `<polygon class="ospk" style="animation-delay:${-i * .8}s" points="${P([[x, y - 1.4], [x + 1, y], [x, y + 1.4], [x - 1, y]])}" fill="#f6c94e"/>`).join('');
-  const nightGlow = night ? `<ellipse class="ogl" cx="120" cy="134" rx="48" ry="32" fill="url(#${u}gl)" opacity=".5" style="mix-blend-mode:screen"/>` : moment !== 'jour' ? `<ellipse class="ogl" cx="120" cy="134" rx="40" ry="26" fill="url(#${u}gl)" opacity=".25" style="mix-blend-mode:screen"/>` : '';
+  // Nuit (v0.47) : éclairage renforcé. Lueur chaude du feu sur Barza et l'arbre, clair de lune froid sur le décor, halo de la lune.
+  const nightGlow = night
+    ? `<defs><radialGradient id="${u}ml" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#cfdcff" stop-opacity=".55"/><stop offset=".6" stop-color="#8fa6e8" stop-opacity=".2"/><stop offset="1" stop-color="#8fa6e8" stop-opacity="0"/></radialGradient></defs>`
+      + `<ellipse cx="212" cy="56" rx="170" ry="130" fill="url(#${u}ml)" style="mix-blend-mode:screen"/>`
+      + `<ellipse class="ogl" cx="112" cy="128" rx="70" ry="50" fill="url(#${u}gl)" opacity=".7" style="mix-blend-mode:screen"/>`
+      + `<ellipse class="ogl" cx="84" cy="118" rx="44" ry="36" fill="url(#${u}gl)" opacity=".45" style="mix-blend-mode:screen"/>`
+    : moment !== 'jour' ? `<ellipse class="ogl" cx="120" cy="134" rx="40" ry="26" fill="url(#${u}gl)" opacity=".25" style="mix-blend-mode:screen"/>` : '';
   return `<svg class="sc ${u}" viewBox="0 0 260 182" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">${defs}${css}<g filter="url(#${u}pp)">${s}${bz}${over}${moonL}${fire}${nightGlow}${particles(sn, moment, u)}</g></svg>`;
 }
