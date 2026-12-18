@@ -123,7 +123,7 @@
       <button class="tab-link" onclick={() => (tableau = true)}>Réviser les nombres avant de commencer (tableau)</button>
     {/if}
     <div class="grow"></div>
-    <button class="btn block" onclick={start} disabled={!palierReady || (game === 'vendange' && !items)}>Commencer</button>
+    <button class="btn block braise" onclick={start} disabled={!palierReady || (game === 'vendange' && !items)}>Commencer</button>
     <button class="link" onclick={quit}>Plus tard</button>
   </section>
 {/if}

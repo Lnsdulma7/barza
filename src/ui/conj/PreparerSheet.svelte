@@ -103,7 +103,7 @@
     </div>
   {/if}
 
-  <button class="btn block cj-big" disabled={!ready} onclick={start}>Commencer</button>
+  <button class="btn block cj-big braise" disabled={!ready} onclick={start}>Commencer</button>
 </div>
 
 <style>

@@ -158,9 +158,9 @@
   .pan img { image-rendering: pixelated; display: block; }
   .pcnt { position: absolute; left: 0; right: 0; top: -16px; text-align: center; font-weight: 800; font-size: 14px; color: var(--ocre); }
   .flyer { position: absolute; left: 0; top: 0; transition: transform .55s cubic-bezier(.4, .1, .3, 1); z-index: 4; }
-  .speak { position: absolute; left: 50%; top: 10px; margin-left: -39px; width: 78px; height: 78px; border-radius: 50%; border: 0; background: var(--accent-btn); box-shadow: 0 5px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); display: grid; place-items: center; cursor: pointer; color: #fff; }
-  .speak:active { transform: translateY(3px); box-shadow: 0 2px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); }
-  .speak:disabled { opacity: .4; cursor: default; box-shadow: none; transform: translateY(3px); }
+  .speak { position: absolute; left: 50%; top: 10px; margin-left: -39px; width: 78px; height: 78px; border-radius: 50%; border: 0; background: var(--accent-btn); box-shadow: none; display: grid; place-items: center; cursor: pointer; color: #fff; }
+  .speak:active { transform: scale(.95); }
+  .speak:disabled { opacity: .4; cursor: default; box-shadow: none; }
   .speak::after { content: ''; position: absolute; inset: -6px; border-radius: 50%; border: 3px solid var(--accent); opacity: 0; animation: ring 1.6s infinite; }
   .speak:disabled::after { display: none; }
   .nospeak { position: absolute; left: 50%; top: 24px; transform: translateX(-50%); font-family: var(--font-title); font-size: 28px; font-weight: 700; }

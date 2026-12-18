@@ -243,7 +243,7 @@
       <span class="muted">{xp ? `Tu gardes les ${xp} XP gagnés. ` : ''}La revanche donne 5 nouvelles questions.</span>
       <span class="muted s13"><img class="px" src={objetIcon('coeur')} alt="" width="16" height="16" /> Aucun cœur perdu.</span>
       <div class="grow"></div>
-      <button class="btn block big" onclick={start}>Revanche</button>
+      <button class="btn block big braise" onclick={start}>Revanche</button>
       <button class="link" onclick={quit}>Plus tard</button>
     </div>
   {:else if phase === 'vide'}
@@ -293,11 +293,11 @@
   .inp { width: 100%; box-sizing: border-box; background: var(--bg); border: 2px solid var(--line); color: var(--text); border-radius: 14px; padding: 14px; font: inherit; font-size: 17px; font-weight: 600; }
   .inp:focus { outline: none; border-color: var(--dk); }
   .listen { display: flex; gap: 12px; align-items: center; justify-content: center; }
-  .big-listen { width: 72px; height: 72px; border-radius: 999px; background: var(--accent-btn); border: 0; display: grid; place-items: center; cursor: pointer; box-shadow: 0 4px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); }
+  .big-listen { width: 72px; height: 72px; border-radius: 999px; background: var(--accent-btn); border: 0; display: grid; place-items: center; cursor: pointer; }
   .slow { width: 52px; height: 52px; border-radius: 999px; background: var(--surface-2); border: 0; color: var(--text-2); font-size: 12px; font-weight: 700; cursor: pointer; }
   .line { min-height: 54px; border-bottom: 2px dashed var(--line); display: flex; flex-wrap: wrap; gap: 6px; align-content: flex-start; padding-bottom: 8px; }
   .tiles { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
-  .tile { min-height: 44px; padding: 0 13px; border-radius: 14px; background: var(--surface-2); color: var(--text); border: 0; font: inherit; font-size: 16px; font-weight: 600; cursor: pointer; }
+  .tile { min-height: 44px; padding: 0 13px; border-radius: 999px; background: transparent; color: var(--text); border: 1px solid var(--chip-line); font: inherit; font-size: 16px; font-weight: 600; cursor: pointer; }
   .tile.on { background: color-mix(in srgb, var(--dbar) 22%, var(--surface-2)); }
   .tile:disabled:not(.on) { opacity: .25; }
   .grow { flex: 1; }

@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.42.1 — 2026-12-18
+## 0.44.1 — 2026-12-18
 
 Corrections de Léo (navigation, jeux bonus, cœurs).
 
@@ -12,6 +12,28 @@ Corrections de Léo (navigation, jeux bonus, cœurs).
 - **« Encore 5 mots »** et la scène des alliés supprimés (accueil et bilan du vocabulaire).
 - **Montée en difficulté** (choix de Léo) : 4 paliers (Doux, Actuel, Costaud, Expert) pour la drum, Plăcintele, Coșurile, Hora, Marché et Vendange. On monte après 2 victoires, jamais de descente ; étoiles à l'ouverture du jeu. Sauvegardé dans les succès (`palier:<jeu>:<date>`). Écart au tableau montré : drum reste en grille 5×5, pas de chrono au palier 4 des Coșuri, pas de « sans traduction » à la Hora (10 paires et moins d'essais à la place).
 - **Bandeau de verdict** : toute la hauteur dynamique (dvh), plus aucun espace en dessous, testé de 320×568 à 430×932.
+
+## 0.44.0 — 2026-12-18
+
+Animations en origami : gel, dégel, « La flamme », coffres. Mêmes durées, sons, vibrations et textes qu'avant, seul le style change.
+
+- **Gel** (givre en facettes + fougères + cristal, 2 cristaux max puis « ×N ») et **givre de l'accueil** fixe en origami.
+- **Dégel** D1 et D2 : grandes plaques de glace (~95 px), **fil des 7 jours** avec flammes et gels (la case du jour s'allume), vraies données de la série.
+- **La flamme** et page série : flamme, braises et pastilles en origami.
+- **Coffres** du jour, rare, de boss et de fête en origami (calques, plis, lueur), confettis en papier.
+- Accessibilité : libellés par jour, annonce 12 → 13, réduction des animations respectée, contraste Ivoire.
+- À faire : le feu de la page de palier (SeriePage) reste en pixel ; sons et vibrations non vérifiés sur téléphone.
+
+## 0.43.0 — 2026-12-18
+
+Boutons « Plat moderne » et réaction au toucher (choix de Léo le 2026-12-18, planches comparées sur la vraie app).
+
+- **Boutons en pilule, sans relief** : plus de lèvre, de liseré brillant ni de reflet animé. Secondaire en contour fin, désactivé inchangé. Cartes avec un filet fin, sans ombre. Lettres ă â î ș ț, mots à remettre et choix de réponse en pilules à contour.
+- **Braise** sur les boutons qui font entrer dans une activité ou ouvrent une récompense (bouton actif de la Session du jour, jeu bonus, mini duel, S'exercer, Commencer, Réviser, Lancer le quiz, Jeu du jour, boss, Revanche, Défier, coffres, Super !) : lueur rougeoyante sous le doigt, puis éclat, halo et braises au relâché. Son **Verre chantant** (une quinte en plus pour une récompense) et vibration courte, selon les réglages.
+- **Pli de papier** sur tous les autres boutons : le bouton s'incline vers le doigt, se déplie avec une arête de lumière et des facettes qui s'envolent. Sans son.
+- **Lettres et choix** : petite lueur sous le doigt, sans halo ni son.
+- Coffre : vrai bouton « Ouvrir le coffre » (ocre), en plus du coffre à toucher.
+- Animations réduites : seul un léger assombrissement au toucher ; le son reste.
 
 ## 0.42.0 — 2026-12-18
 

@@ -62,11 +62,10 @@
           {:else}{i + 1}{/if}
         </span>
         {#if i === cur}
-          <button class="cta" class:fete={!!fete} onclick={st.go}>
+          <button class="cta braise" class:fete={!!fete} onclick={st.go}>
             <span class="c-txt">{#if fete}<span class="c-k fk">{fete.k[i]}</span>{/if}<span class="c-t">{st.t}</span><span class="c-s">{st.s}</span></span>
             {#if fete}<img class="f-ic" src={fete.icone} alt="" width="40" height="40" />{/if}
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            <span class="reflet" aria-hidden="true"></span>
           </button>
         {:else}
           <button class="row" onclick={st.go}>
@@ -81,11 +80,10 @@
         <span class="dot star" aria-hidden="true" bind:this={bonusDot}>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1c140c" stroke-width="3.6" stroke-linecap="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg>
         </span>
-        <button bind:this={bonusCard} class="cta bonus" class:fait={bonus.done} class:ferme={bonus.done} disabled={bonus.done} onclick={bonus.go} use:inviteAct={{ on: !!bonus.invite && !bonus.done && !bonus.appear }}>
+        <button bind:this={bonusCard} class="cta bonus braise" class:fait={bonus.done} class:ferme={bonus.done} disabled={bonus.done} onclick={bonus.go} use:inviteAct={{ on: !!bonus.invite && !bonus.done && !bonus.appear }}>
           <span class="inv-chip" aria-hidden="true"><img src={objetIcon('coeur')} alt="" width="16" height="16" />+1</span>
           <span class="c-txt"><span class="c-k">{bonus.done ? 'Bonus du jour · fait' : 'Bonus du jour · nouveau'}</span><span class="c-t">{bonus.t}</span><span class="c-s">{#if bonus.done}<span class="ok">✓ Cœur gagné</span> · prochain jeu demain{:else}{bonus.s}{/if}</span></span>
           <img bind:this={bonusAlly} class="b-ally" src={bonus.ally} alt="" width="46" height="49" />
-          <span class="shine" aria-hidden="true"></span>
         </button>
       </li>
     {/if}
@@ -94,7 +92,7 @@
         <span class="dot duel" aria-hidden="true" bind:this={duelDot}>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#ff9db0" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M5 5l9 9M19 5l-9 9M7 17l-3 3M17 17l3 3"/></svg>
         </span>
-        <button bind:this={duelCard} class="cta duel" class:ferme={duel.state === 'gagne'} disabled={duel.state === 'gagne'} onclick={duel.go}>
+        <button bind:this={duelCard} class="cta duel braise" class:ferme={duel.state === 'gagne'} disabled={duel.state === 'gagne'} onclick={duel.go}>
           <span class="c-txt">
             {#if duel.state === 'gagne'}
               <span class="c-k">Mini duel · fait</span>
@@ -129,21 +127,14 @@
   .r-t { color: var(--text); font-weight: 600; }
   .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .r-t.done-t { color: var(--text-2); font-weight: 500; text-decoration: line-through; text-decoration-color: var(--ocre); }
-  .cta { position: relative; flex: 1; min-width: 0; display: flex; align-items: center; gap: 12px; text-align: left; background: var(--accent-btn); color: #fff; border: 0; border-radius: 18px;
-    padding: 16px 18px 16px 20px; box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 4px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); cursor: pointer; font: inherit; }
+  .cta { position: relative; flex: 1; min-width: 0; display: flex; align-items: center; gap: 12px; text-align: left; background: var(--accent-btn); color: #fff; border: 0; border-radius: 28px;
+    padding: 16px 22px 16px 22px; box-shadow: none; cursor: pointer; font: inherit; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
   /* Menu de fête (v0.36) : couleurs de la fête, frise brodée en bas, icône pixel. */
-  .cta.fete { background: var(--fc1, var(--accent-btn)); box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 4px 0 var(--fc1d, #7a2418); overflow: hidden; padding-bottom: 22px; }
+  .cta.fete { background: var(--fc1, var(--accent-btn)); box-shadow: none; overflow: hidden; padding-bottom: 22px; }
   .cta.fete::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; pointer-events: none;
     background: conic-gradient(var(--fc2) 25%, var(--fc3) 0 50%, var(--fc2) 0 75%, var(--fc3) 0) 0 0 / 6px 6px; }
   .c-k.fk { color: var(--fc3, #ffe7a8); font-size: 12px; font-weight: 700; letter-spacing: .02em; }
   .f-ic { image-rendering: pixelated; flex: none; filter: drop-shadow(0 2px 0 rgba(0,0,0,.35)); }
-  .cta:active { transform: translateY(3px); box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 1px 0 color-mix(in srgb, var(--accent-btn) 62%, #000); }
-  /* Reflet d'appel à l'action : 3 passages à chaque arrivée sur l'accueil (le composant est recréé à chaque retour). */
-  .reflet { position: absolute; inset: 0; border-radius: 18px; overflow: hidden; pointer-events: none; }
-  .reflet::after { content: ''; position: absolute; top: 0; bottom: 0; width: 70px; left: -90px; background: linear-gradient(100deg, transparent, rgba(255,255,255,.45), transparent); animation: cta-reflet 1.6s ease-in-out .5s 3; }
-  @keyframes cta-reflet { 0% { left: -90px; } 60%, 100% { left: 110%; } }
-  :global(.reduce-motion) .reflet { display: none; }
-  @media (prefers-reduced-motion: reduce) { .reflet { display: none; } }
   .cta.soft:active, .cta.bonus:active { box-shadow: none; }
   .cta.soft { background: var(--surface); color: var(--text); border: 0; box-shadow: none; padding: 12px 14px 12px 16px; }
   .c-txt { flex: 1; display: flex; flex-direction: column; gap: 3px; min-width: 0; }
@@ -151,22 +142,19 @@
   .soft .c-t { font-family: var(--font-text); font-size: 15px; font-weight: 600; }
   .c-s { font-size: 14px; font-weight: 600; opacity: .88; }
   .soft .c-s { font-size: 13px; font-weight: 400; color: var(--text-2); opacity: 1; }
-  /* Jeu bonus (lot 19) : violet, distinct du rouge du fil et du vert vigne du Jeu du jour ; reflet qui balaie le bouton. */
+  /* Jeu bonus (lot 19) : violet, distinct du rouge du fil et du vert vigne du Jeu du jour ; réagit au toucher (Braise). */
   .dot.star { background: #B48CE6; border-color: #B48CE6; color: #1c140c; box-shadow: 0 0 0 6px rgba(180,140,230,.22), 0 0 18px rgba(180,140,230,.55); font-size: 13px; }
   .bonus-li { animation: eclot .6s cubic-bezier(.3, 1.5, .5, 1); }
-  .cta.bonus { position: relative; overflow: hidden; background: linear-gradient(135deg, #5B3F80, #3A2752); border: 0; box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 4px 0 #2a1c3d, 0 0 24px rgba(180,140,230,.35); }
+  .cta.bonus { position: relative; overflow: hidden; background: linear-gradient(135deg, #5B3F80, #3A2752); border: 0; box-shadow: none; }
   .cta.bonus.fait { background: #271D33; box-shadow: none; }
   .c-k { font-size: 13px; font-weight: 700; color: #E3CCF7; }
   .b-ally { image-rendering: pixelated; position: relative; }
-  .shine { position: absolute; top: -20px; bottom: -20px; left: -40px; width: 34px; background: linear-gradient(90deg, transparent, rgba(255,255,255,.4), transparent); transform: skewX(-22deg); animation: sweep 4s 1s 3; pointer-events: none; }
-  .fait .shine { display: none; }
   @keyframes sweep { 0%, 70% { left: -40px; } 100% { left: 110%; } }
   @keyframes eclot { 0% { opacity: 0; transform: translateY(14px) scale(.96); } 100% { opacity: 1; transform: none; } }
   /* Mini duel (v0.35) : « Fer du Zmeu », noir et rubis (VALIDÉ le 2026-12-17), boss en grand qui dépasse de la carte. */
   .dot.duel { background: #1d0b10; border: 2px solid #d63456; box-shadow: 0 0 0 6px rgba(214,52,86,.22), 0 0 16px rgba(214,52,86,.4); }
   .cta.duel { overflow: visible; min-height: 108px; padding-right: 96px; background: linear-gradient(135deg, #3a1420, #1d0b10); border: 1px solid rgba(214,52,86,.45);
-    box-shadow: inset 0 1px 0 rgba(255,255,255,.14), 0 4px 0 #120509, 0 0 26px rgba(214,52,86,.4); }
-  .cta.duel:active { box-shadow: 0 1px 0 #120509; }
+    box-shadow: none; }
   .cta.duel .c-k { color: #ff9db0; }
   .d-boss { position: absolute; right: 6px; bottom: 6px; image-rendering: pixelated; filter: drop-shadow(0 4px 0 rgba(0,0,0,.35)); }
   .d-boss.idle { animation: bob 2.4s ease-in-out infinite; }
@@ -175,7 +163,7 @@
   .chip { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 700; background: rgba(0,0,0,.3); border-radius: 999px; padding: 3px 9px; }
   .cta.duel.ferme { min-height: 0; }
   .cta.duel.ferme .d-boss { width: 62px; height: auto; }
-  @media (prefers-reduced-motion: reduce) { .shine, .bonus-li, .d-boss.idle { animation: none; } }
+  @media (prefers-reduced-motion: reduce) { .bonus-li, .d-boss.idle { animation: none; } }
   :global(.reduce-motion) .d-boss.idle { animation: none; }
-  :global(.reduce-motion) .shine, :global(.reduce-motion) .bonus-li { animation: none; }
+  :global(.reduce-motion) .bonus-li { animation: none; }
 </style>

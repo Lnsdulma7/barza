@@ -76,7 +76,7 @@
 
   <div class="grow"></div>
   {#if won && loot?.chest}
-    <a class="btn block big" href="#/profil/coffre/{encodeURIComponent(loot.chestKey ?? '')}">Ouvrir le coffre</a>
+    <a class="btn block big braise" data-fx="recompense" href="#/profil/coffre/{encodeURIComponent(loot.chestKey ?? '')}">Ouvrir le coffre</a>
     <button class="later" onclick={onclose}>Plus tard (il t’attend dans le sac)</button>
   {:else if won}
     <button class="btn block big" onclick={onclose}>Continuer</button>

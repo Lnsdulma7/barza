@@ -5,6 +5,7 @@ import { db, DEFAULT_SETTINGS } from '../db/db'
 import { confetti, originOf } from './fx/confetti'
 import { CRIS_NOTES } from './cosmetiques'
 import { lookNow } from './look'
+import { BRAISE_VIBRATION, GLASS_PARTIALS, verreChantant, type BraiseSound } from '../engine/press-fx'
 import { BASE_DECAY, BRASS_UNIT, CRIS, HAPTICS, MOTIFS, VIBRATIONS, VIBRATION_CRI, clacks, masterGain, midiToHz, motifDuration, type SfxEvent, type Timbre } from '../engine/sfx-motifs'
 
 export type { SfxEvent }
@@ -369,3 +370,62 @@ export function afterSfx(): Promise<void> {
   return wait > 0 ? new Promise((r) => setTimeout(r, Math.min(wait, 1200))) : Promise.resolve()
 }
 
+
+// ————— Son des boutons Braise : « Verre chantant » (choix de Léo, 2026-12-18) —————
+let glassVerb: ConvolverNode | undefined
+/** Petite réverbération de pièce, générée une fois (aucun fichier). */
+function verb(c: AudioContext): ConvolverNode {
+  if (glassVerb) return glassVerb
+  const n = Math.floor(c.sampleRate * 1.6)
+  const b = c.createBuffer(2, n, c.sampleRate)
+  for (let ch = 0; ch < 2; ch++) {
+    const d = b.getChannelData(ch)
+    for (let i = 0; i < n; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / n, 3.2)
+  }
+  glassVerb = c.createConvolver()
+  glassVerb.buffer = b
+  const g = c.createGain()
+  g.gain.value = 0.28
+  glassVerb.connect(g)
+  g.connect(master!)
+  return glassVerb
+}
+
+/** Toucher d'un bouton Braise : Verre chantant (leçon ou récompense) et vibration courte, selon les interrupteurs. */
+export async function braiseFeedback(kind: BraiseSound): Promise<void> {
+  const s = { ...DEFAULT_SETTINGS, ...(await db.settings.get('me')) }
+  if (s.sounds) {
+    try {
+      const c = audio()
+      if (c && master) {
+        const rv = verb(c)
+        const now = c.currentTime + 0.01
+        for (const v of verreChantant(kind)) {
+          const t = now + v.at
+          const g = c.createGain()
+          g.gain.setValueAtTime(0.0001, t)
+          g.gain.exponentialRampToValueAtTime(0.3 * v.v, t + v.attack)
+          g.gain.exponentialRampToValueAtTime(0.0001, t + v.attack + v.dur)
+          g.connect(master)
+          g.connect(rv)
+          for (const [ratio, amp] of GLASS_PARTIALS) {
+            const o = c.createOscillator()
+            const og = c.createGain()
+            o.frequency.value = midiToHz(v.midi) * ratio
+            if (v.detune) o.detune.value = v.detune
+            og.gain.value = amp
+            o.connect(og)
+            og.connect(g)
+            o.start(t)
+            o.stop(t + v.attack + v.dur + 0.1)
+          }
+        }
+      }
+    } catch {
+      // Audio indisponible : on reste silencieux.
+    }
+  }
+  if (s.vibrations && typeof navigator !== 'undefined' && navigator.vibrate) {
+    try { navigator.vibrate(BRAISE_VIBRATION) } catch { /* vibration refusée */ }
+  }
+}

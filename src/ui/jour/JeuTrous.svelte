@@ -136,7 +136,7 @@
   .hole.filled { border-bottom: 0; color: var(--juste); border-radius: 8px; background: var(--juste-bg); padding: 0 8px; animation: pop .35s; }
   .qcm { font-style: normal; }
   .choices { display: flex; flex-direction: column; gap: 10px; }
-  .choice { width: 100%; min-height: 56px; text-align: left; padding: 12px 16px; background: var(--surface); color: var(--text); border: 0; border-radius: 16px; font-size: 17px; font-weight: 600; cursor: pointer; box-shadow: 0 10px 24px -10px rgba(0,0,0,.65); }
+  .choice { width: 100%; min-height: 56px; text-align: left; padding: 12px 16px; background: transparent; color: var(--text); border: 1px solid var(--chip-line); border-radius: 20px; font-size: 17px; font-weight: 600; cursor: pointer; box-shadow: none; }
   .choice:active:not(:disabled) { background: var(--sel-bg); }
   .choice.ko { background: color-mix(in srgb, var(--accent) 16%, var(--surface)); color: var(--accent-soft); opacity: .6; animation: shake .35s; }
   .hint { margin: 0; text-align: center; }

@@ -47,7 +47,7 @@
   </div>
   <p class="muted note">{$won ? 'Déjà vaincu. Chaque nouvelle victoire peut lâcher un objet bonus (1 chance sur 3, une fois par jour).' : 'Le vaincre ouvre la ville suivante et te fait trouver un souvenir de ton frère.'}</p>
   <div class="grow"></div>
-  <button class="btn block big" disabled={!!h && h.count <= 0} onclick={() => (defi = true)}>{h && h.count <= 0 ? 'Il te faut au moins 1 cœur' : `Affronter ${city.superBoss.name}`}</button>
+  <button class="btn block big braise" disabled={!!h && h.count <= 0} onclick={() => (defi = true)}>{h && h.count <= 0 ? 'Il te faut au moins 1 cœur' : `Affronter ${city.superBoss.name}`}</button>
   <button class="later" onclick={() => go('reviser')}>Réviser d’abord</button>
 </section>
 {#if defi}

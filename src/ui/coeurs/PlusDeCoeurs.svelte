@@ -135,7 +135,7 @@
         <span class="ocre s12">Essai {essai} sur {RECOVERY_TRIES} aujourd’hui</span>
       </div>
 {#if plumes > 0}<button class="btn block big plume" disabled={busy} onclick={plume}><img src={$look('plume')} alt="" width="26" height="26" />Utiliser une plume · +{PLUME_GAIN}</button>{/if}
-      <button class="btn block big" class:secondary={plumes > 0} disabled={busy} onclick={start}>Lancer la récupération</button>
+      <button class="btn block big" class:braise={plumes === 0} class:secondary={plumes > 0} disabled={busy} onclick={start}>Lancer la récupération</button>
       {#if plumes > 0}<span class="muted s12 center-t">Tu as {plumes} plume{plumes > 1 ? 's' : ''} de résurrection. Elle remplace le quiz de récupération.</span>{/if}
       <button class="later" onclick={() => onquit(keep)}>{keep ? 'Quitter et garder ma place' : 'Quitter'}</button>
     </div>
@@ -243,7 +243,7 @@
   .step.ko { background: var(--accent); }
   .r-sub { display: flex; justify-content: space-between; gap: 12px; }
   .choices { display: flex; flex-direction: column; gap: 10px; margin-top: 8px; }
-  .choice { min-height: 54px; text-align: left; padding: 0 16px; border-radius: 18px; background: var(--surface); border: 0; color: var(--text); font-size: 16px; font-weight: 600; cursor: pointer; box-shadow: 0 10px 24px -10px rgba(0,0,0,.65); }
+  .choice { min-height: 54px; text-align: left; padding: 0 16px; border-radius: 20px; background: transparent; border: 1px solid var(--chip-line); color: var(--text); font-size: 16px; font-weight: 600; cursor: pointer; box-shadow: none; }
   .choice:disabled { cursor: default; }
   .choice.sel { background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--accent-soft); }
   .choice.right { background: color-mix(in srgb, var(--juste) 24%, var(--surface)); color: var(--juste); }
