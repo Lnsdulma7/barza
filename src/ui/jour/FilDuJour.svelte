@@ -6,7 +6,6 @@
   import { apparitionSound, playBonus, playDuel, shakeCard } from '../duel/apparition'
   import barzaFiere from '../../assets/cigogne/fiere.svg?url'
   import Leu from '../lei/Leu.svelte'
-  import { invite as inviteAct } from '../invite'
   import { objetIcon } from '../coeurs/store'
 
   type Cta = { t: string; s: string; go: () => void }
@@ -16,7 +15,7 @@
     fete?: { icone: string; vars: string; k: string[]; t: (string | undefined)[]; s: (string | undefined)[]; short: (string | undefined)[] }
     jour: Cta; apprendre: () => void; quiz: () => void
     /** Jeu bonus du jour (lot 19) : apparaît quand les 3 étapes sont finies. `done` : cœur bonus déjà gagné. */
-    bonus?: Cta & { done: boolean; ally: string; appear?: BonusApparition; invite?: boolean }
+    bonus?: Cta & { done: boolean; ally: string; appear?: BonusApparition}
     /** Mini duel du jour (v0.35) : 5e marche, après le jeu bonus. `appear` : grande apparition du jour, ou petite secousse. */
     duel?: { name: string; sprite: string; defi: string; state: 'dispo' | 'perdu' | 'gagne'; tomorrow?: string; go: () => void; appear?: DuelApparition | 'secousse' }
   } = $props()
@@ -80,8 +79,7 @@
         <span class="dot star" aria-hidden="true" bind:this={bonusDot}>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1c140c" stroke-width="3.6" stroke-linecap="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg>
         </span>
-        <button bind:this={bonusCard} class="cta bonus braise" class:fait={bonus.done} class:ferme={bonus.done} disabled={bonus.done} onclick={bonus.go} use:inviteAct={{ on: !!bonus.invite && !bonus.done && !bonus.appear }}>
-          <span class="inv-chip" aria-hidden="true"><img src={objetIcon('coeur')} alt="" width="16" height="16" />+1</span>
+        <button bind:this={bonusCard} class="cta bonus braise" class:fait={bonus.done} class:ferme={bonus.done} disabled={bonus.done} onclick={bonus.go}>
           <span class="c-txt"><span class="c-k">{bonus.done ? 'Bonus du jour · fait' : 'Bonus du jour · nouveau'}</span><span class="c-t">{bonus.t}</span><span class="c-s">{#if bonus.done}<span class="ok">✓ Cœur gagné</span> · prochain jeu demain{:else}{bonus.s}{/if}</span></span>
           <img bind:this={bonusAlly} class="b-ally" src={bonus.ally} alt="" width="46" height="49" />
         </button>
