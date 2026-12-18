@@ -11,6 +11,7 @@ Salle des trophées (planche validée par Léo le 2026-12-19 : médaille frappé
 - **Montée de palier** sur l'écran de victoire (boss, super boss, conjugaison, duel, jeux, fêtes) : la médaille se replie et revient dans le nouveau métal, éclats de papier, Verre chantant (une note par palier).
 - **Super boss rejouables** une fois vaincus (« Revanche d'honneur ») pour viser l'argent et l'or.
 - **Reprise** : les boss déjà vaincus reçoivent leur bronze ; les jours de jeu du jour et de jeu bonus déjà gagnés comptent pour leur jeu.
+
 ## 0.46.0 — 2026-12-18
 
 Marches d'Apprendre plus longues et plus variées (choix de Léo, option A).
