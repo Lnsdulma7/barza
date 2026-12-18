@@ -4,6 +4,7 @@
 // Le bouton ne reçoit sinon que des animations Web Animations éphémères (transformation, halo), annulées au relâché.
 import { braiseSound, pressKind, type PressKind } from '../../engine/press-fx'
 import { braiseFeedback } from '../sfx'
+import { emerveilFeedback } from '../accueil/sons'
 
 const SEL = 'button, a.btn, a.braise, [role="button"]'
 let layer: HTMLDivElement | undefined
@@ -163,7 +164,7 @@ export function installPress(): () => void {
     cur = undefined
     const r = p.el.getBoundingClientRect()
     const inside = e.type === 'pointerup' && e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom
-    if (inside && p.kind === 'braise') void braiseFeedback(p.sound)
+    if (inside && p.kind === 'braise') void (p.el.dataset.snd === 'emerveil' ? emerveilFeedback() : braiseFeedback(p.sound))
     if (reduced()) { p.anims.forEach((a) => a.cancel()); if (p.clip) dropClip(p.el, p.clip); return }
     up(p, inside)
   }
@@ -171,7 +172,7 @@ export function installPress(): () => void {
   const onKey = (e: KeyboardEvent) => {
     if (e.key !== 'Enter' && e.key !== ' ') return
     const t = targetOf(e)
-    if (t?.kind === 'braise') void braiseFeedback(t.sound)
+    if (t?.kind === 'braise') void (t.el.dataset.snd === 'emerveil' ? emerveilFeedback() : braiseFeedback(t.sound))
   }
   addEventListener('pointerdown', onDown, true)
   addEventListener('pointerup', onUp, true)

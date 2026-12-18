@@ -1,0 +1,173 @@
+// Animations de l'accueil (v0.45, planche « Accueil animé » validée par Léo le 2026-12-18) :
+// - « Bună ziua, Léo » : les lettres se soulèvent une à une de gauche à droite (sans vague dessous), puis « Léo » saute et passe au rouge clair
+//   avec des pastilles de lumière rouges et orangées ;
+// - le bouton du jour (Vocabulaire, puis Apprendre et Quiz la première fois de la journée où chacun devient le bouton du jour) :
+//   grosse animation, avec le son « Émerveillement » ;
+// - session finie : les lettres de « Session du jour » se soulèvent, « terminée » devient doré et scintille, Barza claque du bec.
+// Une fois par jour et par moment (mémoire dans localStorage). Rien de tout cela si « Réduire les animations » est actif.
+import { reducedMotion } from '../fx/confetti'
+import { jouer } from './sons'
+import { cri } from '../sfx'
+
+const wait = (ms: number) => new Promise<void>((r) => setTimeout(r, ms))
+const reduced = () => reducedMotion()
+
+/** Une seule fois par jour pour une clé donnée. Renvoie vrai si c'est la première fois (et le note). */
+export function premiereFois(key: string): boolean {
+  try {
+    if (localStorage.getItem(key) === '1') return false
+    localStorage.setItem(key, '1')
+  } catch { /* stockage indisponible : on joue quand même */ }
+  return true
+}
+export function dejaVu(key: string): boolean {
+  try { return localStorage.getItem(key) === '1' } catch { return false }
+}
+
+const overlay = () => !!document.querySelector('[aria-modal="true"], .ouv, .arrivee')
+
+/** Attend que les pages plein écran (arrivée, fête, célébration, coffre…) soient fermées. */
+export async function apresPages(): Promise<void> {
+  for (let i = 0; i < 60 && overlay(); i++) await wait(400)
+  await wait(300)
+}
+
+/** Attend que l'élément soit bien à l'écran (au moins 60 %). */
+export function quandVisible(el: Element): Promise<void> {
+  return new Promise((resolve) => {
+    if (typeof IntersectionObserver === 'undefined') return resolve()
+    const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { io.disconnect(); resolve() } }, { threshold: 0.6 })
+    io.observe(el)
+  })
+}
+
+const lettres = (host: Element) => [...host.querySelectorAll<HTMLElement>('.lt')]
+
+/** Les lettres se soulèvent une à une, de gauche à droite. */
+export async function souleve(host: Element, step = 62, lift = 16): Promise<void> {
+  const ls = lettres(host)
+  if (reduced() || !ls.length) return
+  ls.forEach((l, i) => l.animate([
+    { transform: 'translateY(0) scale(1)' },
+    { transform: `translateY(${-lift}px) scale(1.1,1.2) rotate(-4deg)`, offset: 0.35 },
+    { transform: 'translateY(3px) scale(1.06,.9)', offset: 0.68 },
+    { transform: 'translateY(0) scale(1)' },
+  ], { duration: 560, delay: 80 + i * step, easing: 'cubic-bezier(.3,.7,.4,1)' }))
+  await wait(ls.length * step + 300)
+}
+
+// Calque fixe des effets (pastilles, éclats, balayage), retiré dès qu'il est vide.
+let layer: HTMLDivElement | undefined
+function calque(): HTMLDivElement {
+  if (layer?.isConnected) return layer
+  layer = document.createElement('div')
+  layer.setAttribute('aria-hidden', 'true')
+  Object.assign(layer.style, { position: 'fixed', inset: '0', pointerEvents: 'none', zIndex: '9998', overflow: 'hidden' })
+  document.body.appendChild(layer)
+  return layer
+}
+function puce(css: Partial<CSSStyleDeclaration>, k: Keyframe[], o: KeyframeAnimationOptions, parent: HTMLElement = calque()) {
+  const e = document.createElement('span')
+  Object.assign(e.style, { position: 'absolute', pointerEvents: 'none', ...css })
+  parent.appendChild(e)
+  const a = e.animate(k, o)
+  const off = () => { e.remove(); if (layer && !layer.childElementCount) { layer.remove(); layer = undefined } }
+  a.finished.then(off, off)
+}
+
+function pastilles(cx: number, cy: number, n = 18) {
+  const C = ['#ff4b3a', '#ff7a3c', '#ffa64d', '#ff5f6d', '#ffc06a']
+  for (let i = 0; i < n; i++) {
+    const a = i / n * Math.PI * 2 + Math.random() * 0.3, r = 26 + Math.random() * 46, sz = 5 + Math.random() * 6, c = C[i % C.length]
+    puce({ left: cx - sz / 2 + 'px', top: cy - sz / 2 + 'px', width: sz + 'px', height: sz + 'px', borderRadius: '50%', background: c, boxShadow: `0 0 10px 2px ${c}` }, [
+      { transform: 'translate(0,0) scale(.2)', opacity: 0 },
+      { transform: `translate(${Math.cos(a) * r * 0.7}px,${Math.sin(a) * r * 0.7}px) scale(1.2)`, opacity: 1, offset: 0.35 },
+      { transform: `translate(${Math.cos(a) * r}px,${Math.sin(a) * r}px) scale(.4)`, opacity: 0 },
+    ], { duration: 900 + Math.random() * 400, easing: 'cubic-bezier(.2,.7,.3,1)' })
+  }
+}
+
+/** « Bună ziua, Léo » : lettres soulevées, puis « Léo » saute et passe au rouge clair avec des pastilles de lumière. */
+export async function salut(h1: HTMLElement): Promise<void> {
+  const w1 = h1.querySelector('.w1'), nm = h1.querySelector<HTMLElement>('.name')
+  if (!w1 || !nm) return
+  void jouer('titre')
+  await souleve(w1)
+  nm.classList.add('red')
+  void jouer('nom', [10])
+  if (reduced()) return
+  lettres(nm).forEach((l, i) => l.animate([
+    { transform: 'translateY(0) scale(1)' },
+    { transform: 'translateY(-12px) scale(1.45)', offset: 0.4 },
+    { transform: 'translateY(2px) scale(.92)', offset: 0.7 },
+    { transform: 'scale(1)' },
+  ], { duration: 620, delay: i * 80, easing: 'cubic-bezier(.3,.8,.3,1)' }))
+  const r = nm.getBoundingClientRect()
+  setTimeout(() => pastilles(r.left + r.width / 2, r.top + r.height / 2), 180)
+  await wait(900)
+}
+
+function eclats(r: DOMRect, n: number, colors: string[], spread: number) {
+  for (let i = 0; i < n; i++) {
+    const c = colors[i % colors.length]
+    const dx = (Math.random() - 0.5) * spread, dy = -(30 + Math.random() * 70) * (Math.random() < 0.3 ? -1 : 1)
+    puce({ left: r.left + r.width * (0.08 + Math.random() * 0.84) + 'px', top: r.top + r.height * (0.25 + Math.random() * 0.5) + 'px', width: '7px', height: '7px', borderRadius: '50%', background: c, boxShadow: '0 0 8px ' + c }, [
+      { transform: 'translate(0,0) scale(1)', opacity: 1 },
+      { transform: `translate(${dx}px,${dy}px) scale(.2)`, opacity: 0 },
+    ], { duration: 500 + Math.random() * 400, easing: 'cubic-bezier(.2,.7,.3,1)' })
+  }
+}
+
+/** Grosse animation du bouton du jour : rebond, lueur rougeoyante, balayage de lumière, anneau, éclats, flèche qui pousse, deux respirations. */
+export async function grosCta(cta: HTMLElement): Promise<void> {
+  void jouer('ctaIn', [12, 40, 12])
+  if (reduced()) return
+  const arr = cta.querySelector('svg:last-child')
+  const r = cta.getBoundingClientRect(), rad = getComputedStyle(cta).borderRadius
+  cta.animate([
+    { transform: 'scale(.86) translateY(10px)', opacity: 0.4 },
+    { transform: 'scale(1.08) translateY(-3px)', opacity: 1, offset: 0.32 },
+    { transform: 'scale(.97)', offset: 0.55 },
+    { transform: 'scale(1.02)', offset: 0.78 },
+    { transform: 'scale(1)' },
+  ], { duration: 950, easing: 'cubic-bezier(.3,.8,.3,1)' })
+  cta.animate([
+    { boxShadow: '0 0 0 0 rgba(255,100,40,0)' },
+    { boxShadow: '0 0 26px 8px rgba(255,110,50,.75), 0 0 60px 16px rgba(255,60,20,.3)', offset: 0.3 },
+    { boxShadow: '0 0 6px 2px rgba(255,110,50,.2)', offset: 0.6 },
+    { boxShadow: '0 0 22px 6px rgba(255,110,50,.6)', offset: 0.8 },
+    { boxShadow: '0 0 0 0 rgba(255,100,40,0)' },
+  ], { duration: 1600, delay: 150 })
+  // balayage de lumière, découpé aux coins du bouton
+  const box = document.createElement('div')
+  Object.assign(box.style, { position: 'absolute', left: r.left + 'px', top: r.top + 'px', width: r.width + 'px', height: r.height + 'px', borderRadius: rad, overflow: 'hidden' })
+  calque().appendChild(box)
+  puce({ top: '-20%', bottom: '-20%', width: '38%', left: '0', background: 'linear-gradient(100deg,transparent,rgba(255,240,200,.55),transparent)' }, [
+    { transform: 'translateX(-140%) skewX(-18deg)' }, { transform: 'translateX(340%) skewX(-18deg)' },
+  ], { duration: 900, delay: 380, easing: 'cubic-bezier(.5,0,.3,1)' }, box)
+  setTimeout(() => box.remove(), 1500)
+  puce({ left: r.left + 'px', top: r.top + 'px', width: r.width + 'px', height: r.height + 'px', borderRadius: rad, boxShadow: '0 0 0 3px #ff7a3c, 0 0 22px 6px rgba(255,90,40,.7)' }, [
+    { transform: 'scale(1)', opacity: 1 }, { transform: 'scale(1.1,1.5)', opacity: 0 },
+  ], { duration: 700, delay: 300, fill: 'backwards' })
+  setTimeout(() => eclats(cta.getBoundingClientRect(), 16, ['#ffd27a', '#ff8a3c', '#ff4d2a', '#fff1c4'], 160), 320)
+  arr?.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(8px)' }, { transform: 'translateX(0)' }], { duration: 420, delay: 900, iterations: 3, easing: 'ease-in-out' })
+  for (const t of [2600, 4600]) cta.animate([
+    { boxShadow: '0 0 0 0 rgba(255,100,40,0)', transform: 'scale(1)' },
+    { boxShadow: '0 0 18px 5px rgba(255,110,50,.5)', transform: 'scale(1.025)', offset: 0.45 },
+    { boxShadow: '0 0 0 0 rgba(255,100,40,0)', transform: 'scale(1)' },
+  ], { duration: 1300, delay: t, easing: 'ease-in-out' })
+}
+
+/** Session finie : cloches et cri de Barza, lettres soulevées, « terminée » en or qui jaillit lettre par lettre. */
+export async function termine(label: HTMLElement): Promise<void> {
+  const l1 = label.querySelector('.fl1'), term = label.querySelector<HTMLElement>('.term')
+  void jouer('termine', [20, 60, 20, 60, 40])
+  setTimeout(() => void cri(), 650)
+  if (l1) await souleve(l1, 55, 13)
+  if (!term || reduced()) return
+  lettres(term).forEach((l, i) => l.animate([
+    { transform: 'translateY(8px) scale(.6)', opacity: 0 },
+    { transform: 'translateY(-6px) scale(1.2)', opacity: 1, offset: 0.55 },
+    { transform: 'none', opacity: 1 },
+  ], { duration: 480, delay: i * 55, easing: 'cubic-bezier(.3,.8,.3,1)', fill: 'backwards' }))
+}

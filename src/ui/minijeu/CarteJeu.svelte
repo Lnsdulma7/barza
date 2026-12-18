@@ -5,10 +5,8 @@
   import { dayKey } from '../../engine/xp'
   import { heartsLive } from '../coeurs/store'
   import { vulpita } from './assets'
-  import { invite as inviteAct } from '../invite'
-  import { objetIcon } from '../coeurs/store'
 
-  let { compact = false, invite = false, delay = 0 }: { compact?: boolean; invite?: boolean; delay?: number } = $props()
+  let { compact = false }: { compact?: boolean } = $props()
   const today = dayKey(new Date())
   const game = gameOfDay(today)
   const title = game === 'vendange' ? ruleOfDay(today).title : 'Rends la monnaie en lei'
@@ -17,13 +15,11 @@
 </script>
 
 {#if compact}
-  <a class="btn secondary block cmp" href="#/accueil/jeu" use:inviteAct={{ on: invite && open, delay }}>
-    <span class="inv-chip" aria-hidden="true"><img src={objetIcon('coeur')} alt="" width="16" height="16" />+1</span>
+  <a class="btn secondary block cmp" href="#/accueil/jeu">
     <img class="px" src={vulpita('contente')} alt="" width="26" height="28" />Jeu du jour · +1 cœur
   </a>
 {:else}
-  <a class="jeu" class:ferme={!open} href={open ? '#/accueil/jeu' : undefined} aria-disabled={!open} use:inviteAct={{ on: invite && open, delay }}>
-    <span class="inv-chip" aria-hidden="true"><img src={objetIcon('coeur')} alt="" width="16" height="16" />+1</span>
+  <a class="jeu" class:ferme={!open} href={open ? '#/accueil/jeu' : undefined} aria-disabled={!open}>
     <span class="label">Jeu du jour · {game === 'vendange' ? 'Vendange' : 'Marché'}{open ? '' : ' · fait'}</span>
     <span class="t">{title}</span>
     <span class="s">{#if open}Un cœur à gagner par jour.{:else}<span class="ok">✓ Cœur gagné</span> · prochain jeu demain{/if}</span>
