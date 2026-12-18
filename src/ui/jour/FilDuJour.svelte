@@ -6,7 +6,7 @@
   import { apparitionSound, playBonus, playDuel, shakeCard } from '../duel/apparition'
   import barzaFiere from '../../assets/cigogne/fiere.svg?url'
   import Leu from '../lei/Leu.svelte'
-  import { invite as inviteAct } from '../invite'
+  import Lettres from '../accueil/Lettres.svelte'
   import { objetIcon } from '../coeurs/store'
 
   type Cta = { t: string; s: string; go: () => void }
@@ -16,7 +16,7 @@
     fete?: { icone: string; vars: string; k: string[]; t: (string | undefined)[]; s: (string | undefined)[]; short: (string | undefined)[] }
     jour: Cta; apprendre: () => void; quiz: () => void
     /** Jeu bonus du jour (lot 19) : apparaît quand les 3 étapes sont finies. `done` : cœur bonus déjà gagné. */
-    bonus?: Cta & { done: boolean; ally: string; appear?: BonusApparition; invite?: boolean }
+    bonus?: Cta & { done: boolean; ally: string; appear?: BonusApparition}
     /** Mini duel du jour (v0.35) : 5e marche, après le jeu bonus. `appear` : grande apparition du jour, ou petite secousse. */
     duel?: { name: string; sprite: string; defi: string; state: 'dispo' | 'perdu' | 'gagne'; tomorrow?: string; go: () => void; appear?: DuelApparition | 'secousse' }
   } = $props()
@@ -39,6 +39,7 @@
       else void playDuel(duel.appear, { card: duelCard, dot: duelDot, boss: duelBoss, title: duelTitle }, { boss: duel.defi, barza: barzaFiere, name: duel.name }, (k) => void apparitionSound(k))
     }
   })
+  const GLINTS = [[18, -2], [62, 4], [100, -6], [40, 22], [86, 24]]
   const ORDER: CheminStep[] = ['jour', 'apprendre', 'quiz']
   let cur = $derived(step === 'fini' ? 3 : ORDER.indexOf(step))
   let steps = $derived([
@@ -52,7 +53,7 @@
 
 <section class="fil" aria-label="Session du jour" style={fete?.vars}>
   <span class="fil-ligne" aria-hidden="true"></span>
-  <span class="label">{cur >= 3 ? 'Session du jour · terminée' : 'Session du jour'}</span>
+  <span class="label"><span class="fl1"><Lettres t="Session du jour" /></span>{#if cur >= 3}<span class="term gold"><Lettres t=" · terminée" />{#each GLINTS as g, i}<i class="glint" style="left:{g[0]}%;top:{g[1]}px;animation-delay:{i * 0.38}s" aria-hidden="true"></i>{/each}</span>{/if}</span>
   <ol>
     {#each steps as st, i}
       <li class:done={i < cur} class:cur={i === cur} aria-current={i === cur ? 'step' : undefined}>
@@ -62,7 +63,7 @@
           {:else}{i + 1}{/if}
         </span>
         {#if i === cur}
-          <button class="cta braise" class:fete={!!fete} onclick={st.go}>
+          <button class="cta braise" data-snd="emerveil" class:fete={!!fete} onclick={st.go}>
             <span class="c-txt">{#if fete}<span class="c-k fk">{fete.k[i]}</span>{/if}<span class="c-t">{st.t}</span><span class="c-s">{st.s}</span></span>
             {#if fete}<img class="f-ic" src={fete.icone} alt="" width="40" height="40" />{/if}
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -80,8 +81,7 @@
         <span class="dot star" aria-hidden="true" bind:this={bonusDot}>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1c140c" stroke-width="3.6" stroke-linecap="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg>
         </span>
-        <button bind:this={bonusCard} class="cta bonus braise" class:fait={bonus.done} class:ferme={bonus.done} disabled={bonus.done} onclick={bonus.go} use:inviteAct={{ on: !!bonus.invite && !bonus.done && !bonus.appear }}>
-          <span class="inv-chip" aria-hidden="true"><img src={objetIcon('coeur')} alt="" width="16" height="16" />+1</span>
+        <button bind:this={bonusCard} class="cta bonus braise" class:fait={bonus.done} class:ferme={bonus.done} disabled={bonus.done} onclick={bonus.go}>
           <span class="c-txt"><span class="c-k">{bonus.done ? 'Bonus du jour · fait' : 'Bonus du jour · nouveau'}</span><span class="c-t">{bonus.t}</span><span class="c-s">{#if bonus.done}<span class="ok">✓ Cœur gagné</span> · prochain jeu demain{:else}{bonus.s}{/if}</span></span>
           <img bind:this={bonusAlly} class="b-ally" src={bonus.ally} alt="" width="46" height="49" />
         </button>
@@ -115,6 +115,21 @@
 <style>
   .fil { position: relative; display: flex; flex-direction: column; gap: 10px; }
   .fil-ligne { position: absolute; left: 12px; top: 34px; bottom: 16px; width: 3px; background-image: linear-gradient(180deg, var(--ocre) 55%, transparent 0); background-size: 3px 9px; opacity: .55; }
+  .label :global(.term) { display: inline-block; position: relative; }
+  /* « terminée » en or qui scintille en continu (choix de Léo) ; les lettres héritent du dégradé. */
+  .label :global(.term.gold) { background: linear-gradient(100deg, #8a5a0a 0%, #c08a14 28%, #f0c64a 44%, #fff0b0 50%, #f0c64a 56%, #c08a14 72%, #8a5a0a 100%); background-size: 250% 100%;
+    -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 1px 0 rgba(110, 70, 10, .25)); animation: shimmer 2.6s linear infinite; }
+  .glint { position: absolute; width: 10px; height: 10px; pointer-events: none; animation: glint 1.9s ease-in-out infinite; }
+  .glint::before, .glint::after { content: ''; position: absolute; left: 50%; top: 50%; background: #fff6c8; border-radius: 2px; box-shadow: 0 0 6px #ffd96a; }
+  .glint::before { width: 2px; height: 10px; margin: -5px 0 0 -1px; }
+  .glint::after { width: 10px; height: 2px; margin: -1px 0 0 -5px; }
+  @keyframes glint { 0%, 100% { transform: scale(0) rotate(0); opacity: 0; } 45% { transform: scale(1) rotate(45deg); opacity: 1; } 70% { transform: scale(.4) rotate(90deg); opacity: .4; } }
+  :global(.reduce-motion) .glint { animation: none; opacity: 0; }
+  @media (prefers-reduced-motion: reduce) { .glint { animation: none; opacity: 0; } }
+  .label :global(.term.gold .lt) { background: inherit; -webkit-background-clip: text; background-clip: text; }
+  :global(.reduce-motion) .label :global(.term.gold) { animation: none; background-position: 50% 0; }
+  @keyframes shimmer { from { background-position: 120% 0; } to { background-position: -130% 0; } }
+  @media (prefers-reduced-motion: reduce) { .label :global(.term.gold) { animation: none; background-position: 50% 0; } }
   .label { padding-left: 40px; font-size: 22px; line-height: 1.15; font-weight: 700; color: var(--text); font-family: var(--font-title); }
   ol { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
   li { position: relative; display: flex; align-items: center; gap: 14px; min-height: 36px; }

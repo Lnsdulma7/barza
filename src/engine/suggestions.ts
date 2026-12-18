@@ -1,0 +1,90 @@
+// Suggestions après la session du jour (v0.45, choix de Léo le 2026-12-18) : une page « défi d'allié » par catégorie
+// (grammaire, conjugaison, quiz, oral), d'après les faiblesses des 7 derniers jours. 3 pages par jour au plus, une par catégorie,
+// « Plus tard » arrête les suggestions pour la journée. Logique pure, testée dans tests/suggestions.test.ts.
+export type SugCat = 'gram' | 'conj' | 'quiz' | 'oral'
+export const SUG_MAX = 3
+export const WINDOW_DAYS = 7
+/** Seuils de déclenchement (choisis par Léo) : erreurs d'une même leçon, ratés d'un même temps, mots d'un même thème, fautes à l'oral, jours de silence. */
+export const SEUIL = { gram: 3, conj: 3, quiz: 5, oral: 3, silence: 4 } as const
+
+export interface AttemptLite { itemId: string; exercise: string; correct: boolean; at: Date }
+const DAY = 86_400_000
+const since = (now: Date) => new Date(now.getTime() - WINDOW_DAYS * DAY)
+
+export interface Signal { cat: SugCat; why: string; /** Plus grand = plus urgent. */ score: number; arg?: string; ids?: string[]; label?: string }
+
+/** Leçon de grammaire où l'on a le plus raté cette semaine (3 erreurs au moins). `misses` : ratés par leçon (grammar.recentMisses). */
+export function gramSignal(misses: Map<string, number>, titleOf: (id: string) => string | undefined): Signal | undefined {
+  let best: [string, number] | undefined
+  for (const [id, n] of misses) if (n >= SEUIL.gram && (!best || n > best[1])) best = [id, n]
+  if (!best) return undefined
+  const t = titleOf(best[0]) ?? 'la grammaire'
+  return { cat: 'gram', arg: best[0], label: t, score: best[1], why: `${best[1]} erreurs sur « ${t} » cette semaine.` }
+}
+
+/** Temps de conjugaison le plus raté cette semaine (3 ratés au moins). Les tentatives s'appellent `conj-<mode>:<temps>`. */
+export function conjSignal(attempts: AttemptLite[], now: Date, labelOf: (tense: string) => string | undefined): Signal | undefined {
+  const from = since(now)
+  const by = new Map<string, { miss: number; total: number }>()
+  for (const a of attempts) {
+    if (a.at < from || !a.exercise.startsWith('conj-')) continue
+    const t = a.exercise.slice(a.exercise.indexOf(':') + 1)
+    if (!t) continue
+    const e = by.get(t) ?? { miss: 0, total: 0 }
+    e.total++
+    if (!a.correct) e.miss++
+    by.set(t, e)
+  }
+  let best: [string, { miss: number; total: number }] | undefined
+  for (const e of by) if (e[1].miss >= SEUIL.conj && (!best || e[1].miss > best[1].miss)) best = e
+  if (!best) return undefined
+  const l = labelOf(best[0]) ?? best[0]
+  return { cat: 'conj', arg: best[0], label: l, score: best[1].miss, why: `${best[1].miss} ratés sur ${best[1].total} au ${l.toLowerCase()} cette semaine.` }
+}
+
+export interface VocabLite { id: string; themes: string[] }
+/** Thème dont 5 mots au moins sont ratés (cette semaine) ou en retard de révision. */
+export function quizSignal(vocab: VocabLite[], attempts: AttemptLite[], dueIds: Set<string>, now: Date, labelOf: (theme: string) => string): Signal | undefined {
+  const from = since(now)
+  const weak = new Set<string>(dueIds)
+  for (const a of attempts) if (!a.correct && a.at >= from && a.itemId.startsWith('voc.')) weak.add(a.itemId)
+  const by = new Map<string, string[]>()
+  for (const v of vocab) if (weak.has(v.id)) for (const t of v.themes) by.set(t, [...(by.get(t) ?? []), v.id])
+  let best: [string, string[]] | undefined
+  for (const e of by) if (e[1].length >= SEUIL.quiz && (!best || e[1].length > best[1].length)) best = e
+  if (!best) return undefined
+  const l = labelOf(best[0])
+  return { cat: 'quiz', arg: best[0], label: l, ids: best[1], score: best[1].length, why: `${best[1].length} mots de « ${l} » ratés ou en retard.` }
+}
+
+export interface RecLite { at: Date; ms?: number }
+/** Oral : pas de répétition à voix haute depuis 4 jours (alors qu'on en a déjà fait). */
+export function oralSignal(recordings: RecLite[], now: Date): Signal | undefined {
+  if (!recordings.length) return undefined
+  const last = Math.max(...recordings.map((r) => r.at.getTime()))
+  const jours = Math.floor((now.getTime() - last) / DAY)
+  if (jours < SEUIL.silence) return undefined
+  return { cat: 'oral', score: jours, why: `Pas de répétition à voix haute depuis ${jours} jours.` }
+}
+
+// ———— Mémoire du jour : 3 pages au plus, pas deux fois la même catégorie, « Plus tard » arrête la journée ————
+export interface SugMemory { day: string; shown: SugCat[]; stopped: boolean }
+export const freshSug = (day: string): SugMemory => ({ day, shown: [], stopped: false })
+
+/** Prochaine suggestion à montrer, ou rien. Priorité aux signaux les plus forts, dans l'ordre de leur score. */
+export function nextSuggestion(signals: Signal[], memory: SugMemory | undefined, day: string): { signal?: Signal; memory: SugMemory; /** Pages encore possibles aujourd'hui (celle-ci comprise). */ left: number } {
+  const m = memory && memory.day === day ? memory : freshSug(day)
+  if (m.stopped || m.shown.length >= SUG_MAX) return { memory: m, left: 0 }
+  const rest = signals.filter((s) => !m.shown.includes(s.cat)).sort((a, b) => b.score - a.score)
+  if (!rest.length) return { memory: m, left: 0 }
+  const signal = rest[0]
+  return { signal, memory: { ...m, shown: [...m.shown, signal.cat] }, left: Math.min(rest.length, SUG_MAX - m.shown.length) }
+}
+
+/** Les défis des 4 alliés (choisis par Léo : P3 « Défi d'allié »). */
+export const DEFI: Record<SugCat, { ally: 'bunica' | 'nicu' | 'cumatra' | 'lilia'; name: string; cat: string; ro: string; fr: string; cta: string; couleur: [string, string] }> = {
+  gram: { ally: 'bunica', name: 'Bunica', cat: 'Grammaire', ro: 'Puiule, al cui e cojocul ăsta?', fr: 'Mon petit, à qui est ce manteau ?', cta: 'Revoir la leçon', couleur: ['#3f5fa8', '#5d7cc4'] },
+  conj: { ally: 'nicu', name: 'Nea Nicu', cat: 'Conjugaison', ro: 'Ce făceai ieri la ora asta?', fr: 'Que faisais-tu hier à cette heure-ci ?', cta: 'Sprint de conjugaison', couleur: ['#c8433d', '#dc6a5c'] },
+  quiz: { ally: 'cumatra', name: 'Tania', cat: 'Quiz', ro: 'Hai, zece întrebări, repede!', fr: 'Allez, dix questions, vite !', cta: 'Quiz ciblé', couleur: ['#b8701a', '#d9892c'] },
+  oral: { ally: 'lilia', name: 'Lilia', cat: 'Oral', ro: 'Ascultă bine și repetă cu voce tare!', fr: 'Écoute bien et répète à voix haute !', cta: 'Répéter à voix haute', couleur: ['#4f7f8a', '#6a9aa4'] },
+}

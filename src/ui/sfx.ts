@@ -429,3 +429,24 @@ export async function braiseFeedback(kind: BraiseSound): Promise<void> {
     try { navigator.vibrate(BRAISE_VIBRATION) } catch { /* vibration refusée */ }
   }
 }
+
+// ————— Sons de synthèse de l'accueil, des pages cœur et des suggestions (v0.45) —————
+/** Sorties audio (direct + réverbération) pour les sons de ui/accueil/sons.ts ; rien si l'interrupteur « Sons » est coupé. */
+export async function synthOut(): Promise<{ c: AudioContext; out: AudioNode; rv: AudioNode } | undefined> {
+  const s = { ...DEFAULT_SETTINGS, ...(await db.settings.get('me')) }
+  if (!s.sounds) return undefined
+  try {
+    const c = audio()
+    if (!c || !master) return undefined
+    return { c, out: master, rv: verb(c) }
+  } catch {
+    return undefined
+  }
+}
+
+/** Vibration d'un motif libre, selon l'interrupteur « Vibrations ». */
+export async function buzz(pattern: number[]): Promise<void> {
+  const s = { ...DEFAULT_SETTINGS, ...(await db.settings.get('me')) }
+  if (!s.vibrations || typeof navigator === 'undefined' || !navigator.vibrate) return
+  try { navigator.vibrate(pattern) } catch { /* vibration refusée */ }
+}
