@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.44.0 — 2026-12-18
+
+Animations en origami : gel, dégel, « La flamme », coffres. Mêmes durées, sons, vibrations et textes qu'avant, seul le style change.
+
+- **Gel** (givre en facettes + fougères + cristal, 2 cristaux max puis « ×N ») et **givre de l'accueil** fixe en origami.
+- **Dégel** D1 et D2 : grandes plaques de glace (~95 px), **fil des 7 jours** avec flammes et gels (la case du jour s'allume), vraies données de la série.
+- **La flamme** et page série : flamme, braises et pastilles en origami.
+- **Coffres** du jour, rare, de boss et de fête en origami (calques, plis, lueur), confettis en papier.
+- Accessibilité : libellés par jour, annonce 12 → 13, réduction des animations respectée, contraste Ivoire.
+- À faire : le feu de la page de palier (SeriePage) reste en pixel ; sons et vibrations non vérifiés sur téléphone.
+
 ## 0.43.0 — 2026-12-18
 
 Boutons « Plat moderne » et réaction au toucher (choix de Léo le 2026-12-18, planches comparées sur la vraie app).

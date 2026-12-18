@@ -1,0 +1,13 @@
+/* Animations de la glace en origami (gel, dégel, givre d'accueil). Classes posées par glace.ts. */
+.glace svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; overflow: visible; }
+.glace .vague, .glace .fougere { opacity: 0; }
+.glace.run .vague { animation: vague .42s var(--t) ease-out both; }
+.glace.run .fougere { animation: vague .5s var(--t) ease-out both; }
+.glace.set .vague, .glace.set .fougere, .glace .fougere.fixe { opacity: 1; }
+@keyframes vague { from { opacity: 0; } to { opacity: 1; } }
+/* Plaques du dégel : l'arête se marque quand la plaque est fissurée. */
+.glace .pl .arete { transition: stroke .08s, stroke-width .08s; }
+.glace .pl.crk .arete { stroke: #14405c; stroke-opacity: 1; stroke-width: 2.4; }
+.glace .impacts { opacity: .95; }
+@media (prefers-reduced-motion: reduce) { .glace.run .vague, .glace.run .fougere { animation: none; opacity: 1; } }
+:global(.reduce-motion) .glace.run .vague, :global(.reduce-motion) .glace.run .fougere { animation: none; opacity: 1; }

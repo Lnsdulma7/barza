@@ -1,23 +1,22 @@
 <script lang="ts">
-  // Givre de bord de l'accueil (v0.41) : entre le gel (page d'arrivée) et le dégel (100 XP), l'accueil garde un liseré de givre
-  // fixe sur les bords. Aucune animation, jamais sur les textes ni sur la barre du bas (le canvas s'arrête au-dessus d'elle).
+  // Givre de bord de l'accueil (v0.41, redessiné en origami en v0.43) : entre le gel (page d'arrivée) et le dégel (100 XP), l'accueil
+  // garde un liseré de givre fixe sur les bords, fait des mêmes facettes de papier et des mêmes fougères que la page Gel.
+  // Aucune animation, jamais sur les textes ni sur la barre du bas (le calque s'arrête au-dessus d'elle).
   import { onMount } from 'svelte'
-  import { buildPane, paintEdgeFrost } from './ice'
+  import { bordSvg } from './glace'
+  import './glace.css'
 
-  let cv = $state<HTMLCanvasElement>()
+  let el = $state<HTMLElement>()
+  let svg = $state('')
   onMount(() => {
-    if (!cv) return
-    const r = cv.getBoundingClientRect()
-    const w = Math.max(1, Math.ceil(r.width / 2)), h = Math.max(1, Math.ceil(r.height / 2))
-    cv.width = w; cv.height = h
-    const ctx = cv.getContext('2d')
-    if (!ctx) return
-    paintEdgeFrost(ctx, ctx.createImageData(w, h), buildPane(w, h, 11))
+    if (!el) return
+    const r = el.getBoundingClientRect()
+    svg = bordSvg(Math.max(1, Math.round(r.width)), Math.max(1, Math.round(r.height)))
   })
 </script>
 
-<canvas bind:this={cv} aria-hidden="true"></canvas>
+<div class="glace set bord" bind:this={el} aria-hidden="true">{@html svg}</div>
 
 <style>
-  canvas { position: fixed; left: 0; right: 0; top: 0; bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom)); width: 100%; z-index: 5; pointer-events: none; image-rendering: pixelated; height: calc(100% - var(--tabbar-h) - env(safe-area-inset-bottom)); }
+  .bord { position: fixed; left: 0; right: 0; top: 0; bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom)); z-index: 5; pointer-events: none; }
 </style>

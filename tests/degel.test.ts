@@ -4,7 +4,6 @@ import { degelAJouer, degelVariante } from '../src/engine/degel'
 import { computeStreak, dayKey } from '../src/engine/xp'
 import { loadDegel, markDegel } from '../src/db/degel-data'
 import { db } from '../src/db/db'
-import { buildCracks, buildPane, paintEdgeFrost } from '../src/ui/gel/ice'
 
 const now = new Date(2026, 11, 17, 18, 0)
 const key = (n: number) => dayKey(new Date(2026, 11, 17 - n))
@@ -53,33 +52,5 @@ describe('base : dégels joués', () => {
     expect(await loadDegel('2026-12-24')).toEqual({ dejaJoue: false, variante: 'D2' })
     await markDegel('2026-12-24')
     expect((await loadDegel('2026-12-31')).variante).toBe('D1')
-  })
-})
-
-describe('glace', () => {
-  it('même graine, même vitre ; le givre pousse des bords vers le centre', () => {
-    const a = buildPane(60, 120, 11), b = buildPane(60, 120, 11)
-    expect(a.t).toEqual(b.t)
-    const bord = a.t[60 * 60 + 1], centre = a.t[60 * 60 + 30]
-    expect(bord).toBeLessThan(centre)
-  })
-  it('le réseau de fissures découpe la vitre en cellules, des fissures partent du centre', () => {
-    const p = buildPane(60, 120, 31)
-    const c = buildCracks(p, 5, 30, 40, 'radial')
-    expect(c.n).toBeGreaterThan(50)
-    expect(c.crk.some((v) => v >= 0)).toBe(true)
-  })
-  it('le givre de bord reste à moins de ~24 px (12 pixels) des bords', () => {
-    const w = 90, h = 160
-    const p = buildPane(w, h, 11)
-    let bad = 0
-    const data = new Uint8ClampedArray(w * h * 4)
-    const ctx = { putImageData: (im: { data: Uint8ClampedArray }) => data.set(im.data) } as unknown as CanvasRenderingContext2D
-    paintEdgeFrost(ctx, { data: new Uint8ClampedArray(w * h * 4), width: w, height: h } as ImageData, p)
-    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
-      const dist = Math.min(x, y, w - 1 - x, h - 1 - y)
-      if (data[(y * w + x) * 4 + 3] > 0 && dist > 22) bad++
-    }
-    expect(bad).toBeLessThan(w * h * 0.01)
   })
 })

@@ -6,7 +6,7 @@
   import { onDestroy, onMount } from 'svelte'
   import { openChest, syncChests } from '../../db/objets-data'
   import { LEI_BONUS } from '../../engine/lei'
-  import { semaineRecente, serieMessage } from '../../engine/celebration'
+  import { libelleJour, semaineRecente, serieMessage } from '../../engine/celebration'
   import { chestKeyJour, chestKeySerie, chestLook, coffreDuJour, semainePos, type ChestContent } from '../../engine/objets'
   import { dayKey } from '../../engine/xp'
   import Cigogne from '../Cigogne.svelte'
@@ -18,7 +18,7 @@
   import LootList from './LootList.svelte'
   import Trail from './Trail.svelte'
   import TasDePieces from '../lei/TasDePieces.svelte'
-  import { FLAMME } from './flamme'
+  import { BRAISES, FLAMME, PASTILLE_FAIT, PASTILLE_GEL } from './flamme'
 
   /** `serie` : page de série ; `objectif` : l'objectif tombe dans la même séance (ligne) ou seul (page). `before` : XP du jour avant la séance. */
   let { serie, objectif, before, onclose }: { serie: boolean; objectif: boolean; before: number; onclose: () => void } = $props()
@@ -82,22 +82,17 @@
         <div class="shadow"></div>
         <div class="flame">{@html FLAMME}</div>
         <div class="cig"><Cigogne humeur="fiere" taille={96} /></div>
-        {#each [[70, 1.2, -10], [110, 1.6, 14], [94, 2.1, -4]] as [l, d, x]}<i class="ember" style:left="{l}px" style:--d="{d}s" style:--x="{x}px"></i>{/each}
+        {#each [[70, 1.2, -10], [110, 1.6, 14], [94, 2.1, -4], [82, 0.5, 8]] as [l, d, x], i}<i class="ember" aria-hidden="true" style:left="{l}px" style:--d="{d}s" style:--x="{x}px">{@html BRAISES[i % 2]}</i>{/each}
       </div>
-      <div class="nombre" aria-label="{streak} jours de série"><span class="roll"><span class:go={rolled}>{Math.max(0, streak - 1)}<br />{streak}</span></span></div>
+      <div class="nombre"><span class="sr" aria-live="polite">{streak} jour{streak > 1 ? 's' : ''} de série</span><span class="roll" aria-hidden="true"><span class:go={rolled}>{Math.max(0, streak - 1)}<br />{streak}</span></span></div>
       <div class="sub">jour{streak > 1 ? 's' : ''} de série</div>
       <div class="week" role="list">
         {#each week as d, i}
-          <div class="d" class:today={d.aujourdhui} role="listitem">
+          <div class="d" class:today={d.aujourdhui} role="listitem" aria-label={libelleJour(d)}>
             <div class="dot" class:done={i < shown && d.statut === 'fait'} class:gel={i < shown && d.statut === 'gel'} class:ring={i < shown && d.aujourdhui}>
-              {#if i < shown && d.statut === 'fait'}
-                <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#2a1405" stroke-width="3.2" stroke-linecap="square" /></svg>
-              {:else if i < shown && d.statut === 'gel'}
-                <img class="px" src={objetIcon('etincelle')} alt="" width="20" height="20" />
-              {/if}
+              {#if i < shown && d.statut === 'fait'}{@html PASTILLE_FAIT}{:else if i < shown && d.statut === 'gel'}{@html PASTILLE_GEL}{/if}
             </div>
-            <span>{d.lettre}</span>
-            {#if d.statut === 'gel'}<span class="sr">gel utilisé</span>{/if}
+            <span aria-hidden="true">{d.lettre}</span>
           </div>
         {/each}
       </div>
@@ -151,11 +146,17 @@
   .bubble b { color: var(--ocre); }
   .bubble::after { content: ''; position: absolute; left: 50%; bottom: -8px; margin-left: -8px; border: 8px solid transparent; border-bottom: 0; border-top-color: var(--surface-2); }
   .scene { position: relative; width: 220px; height: 210px; margin-top: 6px; }
-  .flame { position: absolute; left: 50%; bottom: 16px; width: 150px; margin-left: -92px; transform-origin: 50% 100%; animation: flameIn .9s .1s cubic-bezier(.3, 1.6, .5, 1) both, flick 1.1s 1.1s steps(2) infinite; }
-  .flame :global(svg) { display: block; width: 100%; height: auto; image-rendering: pixelated; }
+  .flame { position: absolute; left: 50%; bottom: 10px; width: 150px; margin-left: -92px; transform-origin: 50% 100%; animation: flameIn .9s .1s cubic-bezier(.3, 1.6, .5, 1) both; }
+  .flame :global(svg) { display: block; width: 100%; height: auto; overflow: visible; }
+  /* Les trois couches se dépliaient une à une (rouge, orange, jaune), puis se balancent chacune à son rythme. */
+  .flame :global(.lay) { transform-box: view-box; transform-origin: 50% 92%; opacity: 0; animation: layin .5s cubic-bezier(.2, 1.6, .4, 1) both, sway 1.3s ease-in-out infinite; }
+  .flame :global(.lay.a) { animation-delay: .25s, .8s; animation-duration: .5s, 1.6s; }
+  .flame :global(.lay.b) { animation-delay: .4s, .95s; animation-direction: normal, reverse; }
+  .flame :global(.lay.c) { animation-delay: .55s, 1.1s; animation-duration: .5s, 1s; }
   .cig { position: absolute; right: -34px; bottom: 0; width: 92px; animation: hop .6s .55s cubic-bezier(.3, 1.7, .5, 1) both; }
   .shadow { position: absolute; left: 50%; bottom: 6px; width: 150px; height: 18px; margin-left: -75px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255, 140, 26, .45), transparent); }
-  .ember { position: absolute; bottom: 60px; width: 6px; height: 6px; background: var(--flamme-coeur); opacity: 0; animation: ember 1.6s linear infinite; animation-delay: var(--d); }
+  .ember { position: absolute; bottom: 60px; width: 10px; height: 10px; opacity: 0; animation: ember 1.7s linear infinite; animation-delay: var(--d); }
+  .ember :global(svg) { display: block; width: 100%; height: 100%; }
   .nombre { font-size: 96px; line-height: 1; font-weight: 800; letter-spacing: -.03em; color: var(--flamme); font-variant-numeric: tabular-nums; }
   .roll { display: inline-block; height: 96px; overflow: hidden; vertical-align: top; }
   .roll > span { display: block; transition: transform .6s cubic-bezier(.3, 1.5, .5, 1); }
@@ -164,9 +165,9 @@
   .week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; width: 100%; margin-top: 18px; }
   .d { display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; color: var(--text-2); }
   .d.today { color: var(--flamme); }
-  .dot { width: 34px; height: 34px; border-radius: 50%; background: var(--surface-2); display: grid; place-items: center; position: relative; transition: background .2s; }
-  .dot.done { background: var(--flamme); animation: dotpop .45s cubic-bezier(.2, 1.8, .4, 1) both; }
-  .dot.gel { background: #8fcbea; animation: dotpop .45s cubic-bezier(.2, 1.8, .4, 1) both; }
+  .dot { width: 36px; height: 36px; border-radius: 50%; background: var(--surface-2); display: grid; place-items: center; position: relative; }
+  .dot :global(svg) { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .dot.done, .dot.gel { background: none; animation: dotpop .45s cubic-bezier(.2, 1.8, .4, 1) both; }
   .dot.ring::before { content: ''; position: absolute; inset: -6px; border-radius: 50%; border: 3px solid var(--flamme-coeur); animation: ring .7s ease-out both; }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .line { margin: 14px 0 0; font-size: 14px; color: var(--text-2); animation: up .5s 2.4s both; }
@@ -190,9 +191,10 @@
   @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
   @keyframes up { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
   @keyframes flameIn { 0% { transform: scale(.1); } 40% { transform: scale(1.15, .8); } 65% { transform: scale(.9, 1.18); } 100% { transform: scale(1); } }
-  @keyframes flick { 0% { transform: scale(1); } 50% { transform: scale(1.04, .96); } }
+  @keyframes layin { 0% { opacity: 0; transform: scaleY(0) rotate(-12deg); } 100% { opacity: 1; transform: none; } }
+  @keyframes sway { 0%, 100% { transform: none; } 50% { transform: skewX(3deg) scaleY(1.04); } }
   @keyframes hop { from { transform: translateY(60px); opacity: 0; } to { transform: none; opacity: 1; } }
-  @keyframes ember { 0% { transform: translate(0, 0); opacity: 0; } 15% { opacity: 1; } 100% { transform: translate(var(--x), -150px); opacity: 0; } }
+  @keyframes ember { 0% { transform: translate(0, 0) rotate(0); opacity: 0; } 15% { opacity: 1; } 100% { transform: translate(var(--x), -150px) rotate(220deg); opacity: 0; } }
   @keyframes dotpop { 0% { transform: scale(.4); } 60% { transform: scale(1.25); } 100% { transform: scale(1); } }
   @keyframes ring { 0% { transform: scale(.6); opacity: 1; } 100% { transform: scale(1.6); opacity: 0; } }
   @keyframes stamp { 0% { transform: scale(2.2); opacity: 0; } 100% { transform: none; opacity: 1; } }
@@ -201,7 +203,9 @@
   @media (prefers-reduced-motion: reduce) {
     .ov *, .ov *::before { animation: none !important; transition: none !important; }
     .xpg h1, .lei { opacity: 1; }
+    .flame :global(.lay) { opacity: 1; }
   }
   :global(.reduce-motion) .ov *, :global(.reduce-motion) .ov *::before { animation: none !important; transition: none !important; }
   :global(.reduce-motion) .xpg h1, :global(.reduce-motion) .lei { opacity: 1; }
+  :global(.reduce-motion) .flame :global(.lay) { opacity: 1; }
 </style>
