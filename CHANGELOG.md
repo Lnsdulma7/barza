@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.52.0 — 2026-12-19
+
+Réviser et Apprendre en « escalier » (planche « Réviser et Apprendre », option A choisie par Léo le 2026-12-19).
+
+- **Trois marches numérotées** en losange plié sur chaque page : seule la marche du moment est dépliée, avec son bouton Braise ; toucher une autre marche l'ouvre. Anneau « x/3 » dans l'en-tête, Barza fière quand tout est fait.
+- **Réviser** : tes cartes du jour, une leçon à revoir, quiz mélangé. Les outils (Points faibles, Mes cartes, Calendrier) passent en 3 tuiles dessous ; la prévision des 7 jours reste dans Calendrier.
+- **Grammaire** : la leçon du jour (gardée toute la journée) en comprendre, s'exercer (ou revoir) et défi du boss de son thème ; « Leçon suivante » une fois tout fait. Toutes les leçons repliées dessous, avec l'avancement en points, et le mémo.
+- **Conjugaisons** : le verbe du jour en l'écouter, compléter son tableau du présent, sprint de 60 secondes. Tableaux à revoir, autres entraînements en pastilles, boss des irréguliers dessous.
+- Le quiz lancé, le verbe écouté, le tableau et le sprint se cochent dans le navigateur pour la journée.
+
 ## 0.51.0 — 2026-12-19
 
 Achat en boutique : une animation à chaque achat, une fête pour les objets chers (choix de Léo : tampon, Hora de noce, seuil 600).
