@@ -246,3 +246,6 @@ button { font: inherit; color: inherit; }
 .ferme img { filter: grayscale(1) brightness(.8); }
 .ferme .ok { color: #7fbf5a !important; font-weight: 700; }
 
+
+/* Performance (v0.52) : bloc animé sorti de l'écran (ui/fx/endormir.ts) : toutes ses animations en pause. */
+.endormi, .endormi * { animation-play-state: paused !important; }

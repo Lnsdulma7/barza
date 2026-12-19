@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.51.1 — 2026-12-19
+
+Défilement plus fluide sur l'accueil (retour de Léo : « ça lag quand on scrolle »).
+
+- **Cause mesurée** : la scène du feu (≈ 80 animations en continu dans un grand SVG à ombres et texture papier) redessinait toute l'image à chaque image, même hors écran et pendant le défilement : ≈ 280 ms de calcul par seconde sur un PC, plusieurs fois plus sur un téléphone. Les autres pages (trophées, Ta route, boutique, Réviser, Apprendre) sont statiques et légères au défilement.
+- **Pause hors écran** : la scène s'endort quand elle sort de l'écran et repart quand elle revient (rendu identique). Travail de rendu hors écran : 280 → 20 ms/s (−92 %).
+- **Pause pendant le défilement** : la scène se fige le temps du geste et repart 250 ms après. Travail pendant le défilement : 280 → 35 ms/s (−88 %).
+- Code : ui/fx/endormir.ts (action `use:endormir`), classe `endormi` dans app.css.
+
 ## 0.51.0 — 2026-12-19
 
 Achat en boutique : une animation à chaque achat, une fête pour les objets chers (choix de Léo : tampon, Hora de noce, seuil 600).
