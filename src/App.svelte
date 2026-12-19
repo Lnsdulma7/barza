@@ -294,9 +294,14 @@
 <style>
   /* Écrans plein écran (sessions, jeux, bilans) : la colonne remplit toute la hauteur dynamique (dvh), sans espace sous le
      bandeau de verdict, quelle que soit la taille d'écran (v0.42.1). Seule la zone sûre du bas reste en marge, et le bandeau la recouvre. */
-  main.focus { padding-bottom: env(safe-area-inset-bottom); min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
-  main.focus > :global(*) { flex: 1 0 auto; }
-  main.focus :global(.feedback), main.focus :global(.panel) { margin-bottom: calc(-1 * env(safe-area-inset-bottom)); }
+  main.focus {
+    --focus-pb: max(24px, calc(14px + env(safe-area-inset-bottom)));
+    padding-bottom: var(--focus-pb); min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column;
+  }
+  /* La colonne de chaque écran remplit la hauteur (flex) : ses anciens min-height en dvh sont neutralisés, sinon la marge du bas
+     (v0.52.0, réponses et boutons jamais collés au bord) ferait défiler l'écran de quelques pixels. */
+  main.focus > :global(*) { flex: 1 0 auto; min-height: 0 !important; }
+  main.focus :global(.feedback), main.focus :global(.panel) { margin-bottom: calc(-1 * var(--focus-pb)); padding-bottom: calc(18px + var(--focus-pb)); }
   main {
     max-width: 560px; margin: 0 auto;
     padding: calc(16px + env(safe-area-inset-top)) 16px calc(var(--tabbar-h) + 24px + env(safe-area-inset-bottom));

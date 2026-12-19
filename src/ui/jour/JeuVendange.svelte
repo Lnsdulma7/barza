@@ -12,7 +12,10 @@
   import Stepper from './Stepper.svelte'
   import nid from '../../assets/icones/nid.svg'
   import panier from '../../assets/minijeu/panier.svg'
-  import { cluster, GRAPPES, sceneArt } from './vendange-art'
+  import { GRAPPES } from './vendange-art'
+  import VulpScene from '../minijeu/VulpScene.svelte'
+  import { jeuIcon } from '../minijeu/assets'
+  const TEINTE = { p: 'none', r: 'hue-rotate(38deg) saturate(1.15)', g: 'hue-rotate(125deg) saturate(1.1)' } as const
   import { useMiniMusic } from '../miniMusic'
 
   let { rounds, onend, onquit }: {
@@ -22,8 +25,7 @@
   } = $props()
   useMiniMusic('hop')
 
-  const art = sceneArt()
-  const grapes = rounds.map((x, k) => ({ ...x, pos: GRAPPES[k], svg: cluster(GRAPPES[k][2], k) }))
+  const grapes = rounds.map((x, k) => ({ ...x, pos: GRAPPES[k], svg: `<img class="cl" src="${jeuIcon('grappe')}" alt="" width="92" height="92" style="filter:${TEINTE[GRAPPES[k][2]]}" />` }))
   let queue = $state<number[]>(rounds.map((_, k) => k))
   let gone = $state<number[]>([])
   let bad = $state<number | undefined>(undefined)
@@ -98,7 +100,7 @@
   <Stepper phase={0} n={filled} total={rounds.length} {onquit} />
 
   <div class="stage" bind:this={stage}>
-    {@html art}
+    <div class="bg"><VulpScene moment="nuit" /></div>
     {#each grapes as g, k}
       <button class="grape" data-k={k} class:gone={gone.includes(k)} class:bad={bad === k} class:ret={back.includes(k) && !gone.includes(k)}
         style="left:{g.pos[0]}%;top:{g.pos[1]}px;--rot:{g.pos[3]}deg" aria-label={g.fr} onclick={() => pick(k)}>
@@ -135,11 +137,12 @@
   .jeu { display: flex; flex-direction: column; gap: 10px; min-height: calc(100dvh - 40px - env(safe-area-inset-top)); padding-bottom: env(safe-area-inset-bottom); }
   .small13 { font-size: 13px; }
   .stage { position: relative; height: 336px; border-radius: 18px; overflow: hidden; background: #1b1210; flex: none; }
-  .stage :global(.scene) { position: absolute; left: 0; top: 0; width: 100%; height: 336px; image-rendering: pixelated; }
+  .stage .bg { position: absolute; inset: 0; }
+  .stage .bg :global(.vscene) { aspect-ratio: auto !important; height: 100%; border-radius: 0; }
   .grape { position: absolute; width: 104px; margin-left: -52px; border: 0; background: none; padding: 0; cursor: pointer; color: inherit; font-family: inherit; transform-origin: 50% 0; animation: sway 3.6s ease-in-out infinite; display: flex; flex-direction: column; align-items: center; }
   .grape:nth-of-type(2n) { animation-delay: -1.3s; }
   .grape:nth-of-type(3n) { animation-delay: -2.4s; }
-  .grape :global(.cl) { display: block; image-rendering: pixelated; transition: transform .15s; }
+  .grape :global(.cl) { display: block; margin: 0 auto; transition: transform .15s; }
   .grape:active :global(.cl), .grape:active .tag2 { transform: scale(.95); }
   .grape .th { width: 2px; height: 8px; background: #c9b48a; margin-top: -1px; }
   .grape .tag2 { background: #e8d9b8; color: #2a1d14; font-weight: 800; font-size: 14px; line-height: 1.15; border-radius: 4px; padding: 8px 10px 11px; min-width: 92px; min-height: 48px; display: grid; place-items: center; box-shadow: 0 4px 0 #9c8458; position: relative; transform: rotate(var(--rot, 0deg)); transform-origin: 50% 0; }
@@ -153,7 +156,7 @@
   .grape.ret .tag2 { background: #f2cf86; box-shadow: 0 4px 0 #a9822f; }
   .stage :global(.ff) { animation: ffl 7s ease-in-out infinite; }
   .field { position: relative; height: 100px; flex: none; }
-  .nid { position: absolute; left: 10px; bottom: 0; image-rendering: pixelated; }
+  .nid { position: absolute; left: 10px; bottom: 0; }
   .pan { position: absolute; right: 10px; bottom: 0; }
   .pan img { image-rendering: pixelated; display: block; }
   .pcnt { position: absolute; left: 0; right: 0; top: -16px; text-align: center; font-weight: 800; font-size: 14px; color: var(--ocre); }

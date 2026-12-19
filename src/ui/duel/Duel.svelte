@@ -267,7 +267,7 @@
   .duel { --bg: #17120f; --surface: #221b17; --surface-2: #2d2420; --line: #3b302a; --text: #f6eee4; --text-2: #bbaa98;
     --d1: #3a1420; --d2: #1d0b10; --dk: #ff9db0; --dbar: #d63456;
     position: relative; display: flex; flex-direction: column; gap: 12px; color: var(--text);
-    margin: -16px; padding: 16px; min-height: 100dvh;
+    margin: -16px -16px calc(-1 * var(--focus-pb, 16px)); padding: 16px 16px calc(16px + var(--focus-pb, 0px)); min-height: 100dvh;
     background: radial-gradient(120% 60% at 50% 0%, var(--d1), var(--bg) 70%) var(--bg); }
   .top { display: flex; align-items: center; gap: 12px; }
   .close { width: 44px; height: 44px; border-radius: 999px; background: var(--surface); border: 0; color: var(--text-2); font-size: 18px; cursor: pointer; }
