@@ -367,7 +367,7 @@
   .icon { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; }
   .ctx { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 12px; color: var(--text-2); }
   .ladder { display: flex; gap: 6px; }
-  .rung { flex: 1; text-align: center; font-size: 11px; font-weight: 700; padding: 5px 0; border-radius: 999px; box-sizing: border-box; border: 1px dashed var(--line); color: var(--text-2); }
+  .rung { flex: 1; text-align: center; font-size: 12.5px; font-weight: 700; padding: 5px 0; border-radius: 999px; box-sizing: border-box; border: 1px dashed var(--line); color: var(--text-2); }
   .rung.done { background: var(--ocre); color: #1c140c; border-color: var(--ocre); }
   .rung.cur { background: var(--surface-2); color: var(--text); border: 2px solid var(--ocre); }
   .row-b { display: flex; gap: 12px; align-items: flex-start; margin-top: 8px; }

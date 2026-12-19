@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.54.0 — 2026-12-19
+
+Seconde passe UX/UI (suite de la 0.53.0).
+
+- **Quiz** : « Valider » et « Je ne sais pas » restent collés en bas de l'écran, même sur 320 × 568
+- **Accueil** : le titre « Bună dimineața » s'adapte à la largeur (plus de passage sur 2 lignes sur les petits écrans)
+- **Cibles et textes** : puces de la boutique à 44 px, légendes des personnages (scènes, exercices) et paliers de marche à 12 px minimum, détails des trophées à 12,5 px
+
+
 ## 0.53.0 — 2026-12-19
 
 Passe UX/UI (demande de Léo) : exercices plus accessibles, Jeu du jour sans défilement, pictogrammes en origami.
