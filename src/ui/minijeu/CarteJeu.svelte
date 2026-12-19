@@ -12,6 +12,7 @@
   const title = game === 'vendange' ? ruleOfDay(today).title : 'Rends la monnaie en lei'
   let h = $derived($heartsLive)
   let open = $derived(!h || minigameAvailable(h.state, today))
+  const nom = game === 'vendange' ? 'Vendange' : 'Marché'
 </script>
 
 {#if compact}
@@ -19,21 +20,60 @@
     <img class="px" src={vulpita('contente')} alt="" width="26" height="28" />Jeu du jour · +1 cœur
   </a>
 {:else}
-  <a class="jeu" class:ferme={!open} href={open ? '#/accueil/jeu' : undefined} aria-disabled={!open}>
-    <span class="label">Jeu du jour · {game === 'vendange' ? 'Vendange' : 'Marché'}{open ? '' : ' · fait'}</span>
-    <span class="t">{title}</span>
-    <span class="s">{#if open}Un cœur à gagner par jour.{:else}<span class="ok">✓ Cœur gagné</span> · prochain jeu demain{/if}</span>
-    <img class="px fox" src={vulpita(open ? 'contente' : 'fiere')} alt="Vulpița, mascotte du jeu du jour" width="44" height="47" />
-  </a>
+  <!-- Variante A (choisie par Léo le 2026-12-19) : Vulpița en très grand, son corps chevauche le bord droit du bloc vert. -->
+  <div class="zone">
+    <div class="jdj" class:fait={!open}>
+      {#if open}
+        <a class="carre braise" href="#/accueil/jeu" aria-label={`Jeu du jour, ${nom} : ${title}. Un cœur à gagner. Entrer.`}>
+          <span class="lb">Jeu du jour · {nom}</span>
+          <span class="t">{title}</span>
+          <span class="s">Un cœur à gagner par jour.</span>
+          <span class="act"><span class="entrer">Entrer
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" /></svg></span></span>
+        </a>
+        <a class="fox" href="#/accueil/jeu" tabindex="-1" aria-hidden="true"><img src={vulpita('contente')} alt="" /></a>
+      {:else}
+        <div class="carre" role="group" aria-label="Jeu du jour fait : cœur gagné, prochain jeu demain.">
+          <span class="lb">Jeu du jour · {nom}</span>
+          <span class="t">{title}</span>
+          <span class="s">Prochain jeu demain</span>
+          <span class="act"><span class="gagne">✓ Cœur gagné</span></span>
+        </div>
+        <span class="fox" aria-hidden="true"><img src={vulpita('fiere')} alt="" /></span>
+      {/if}
+    </div>
+  </div>
 {/if}
 
 <style>
-  .jeu { position: relative; flex: 1.25; min-width: 0; display: flex; flex-direction: column; gap: 6px; padding: 12px 12px 12px 14px; min-height: 112px; box-sizing: border-box;
-    background: var(--vigne-bg); border: 0; border-radius: 18px; color: var(--text); text-decoration: none; overflow: hidden; }
-  .label { font-size: 13px; font-weight: 700; color: var(--vigne-label); }
-  .t { font-size: 15px; font-weight: 700; line-height: 1.25; }
-  .s { margin-top: auto; font-size: 12px; color: var(--vigne-text); padding-right: 46px; }
-  .fox { position: absolute; right: 6px; bottom: 4px; }
+  /* Hauteur de Vulpița : 290 px sur un écran de 390, proportionnelle en dessous (81 % de la largeur de colonne). */
+  .zone { container-type: inline-size; width: 100%; }
+  .jdj { --H: min(290px, 81cqw); position: relative; width: 100%;
+    padding-top: calc(var(--H) * .1667 + 6px); padding-bottom: calc(var(--H) * .0444 + 4px); }
+  .carre { position: relative; box-sizing: border-box; display: flex; flex-direction: column; justify-content: flex-end;
+    width: calc(100cqw - var(--H) * .3778); min-height: calc(var(--H) * .6); padding: 16px calc(var(--H) * .1889 + 10px) 16px 16px;
+    background: var(--vigne-bg); border-radius: 18px; color: var(--text); text-decoration: none; }
+  :global(:root[data-theme="ivoire"]) .carre { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--vigne-line) 55%, transparent); }
+  .lb { font-size: 13px; font-weight: 700; color: var(--vigne-label); }
+  /* Ivoire : #3f7a45 sur #e1efd9 ne fait que 4,3:1 (sous AA), on prend le vert foncé. */
+  :global(:root[data-theme="ivoire"]) .lb { color: var(--vigne-text); }
+  .t { margin-top: 6px; font-size: 19px; font-weight: 800; line-height: 1.2; display: -webkit-box; -webkit-line-clamp: 3; line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .s { margin-top: 4px; font-size: 13px; color: var(--vigne-text); }
+  .act { margin-top: 12px; height: 44px; display: flex; align-items: center; }
+  .entrer { display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 44px; padding: 0 22px; border-radius: 999px;
+    font-size: 15px; font-weight: 700; background: var(--vigne-text); color: var(--vigne-bg); }
+  .entrer svg { width: 16px; height: 16px; }
+  .gagne { font-size: 15px; font-weight: 700; color: var(--vigne-text); }
+  .fox { position: absolute; bottom: 4px; width: calc(var(--H) * .9333); height: var(--H);
+    transform-origin: 50% 100%; animation: resp 3.2s ease-in-out infinite; display: block; z-index: 2; }
+  .fox img { display: block; width: 100%; height: 100%; }
+  /* La queue (bord droit de la silhouette) tombe au ras de la colonne : 74/84 de la largeur de l'image. */
+  .fox { left: calc(100cqw - var(--H) * .8222); }
+  .fait .fox { pointer-events: none; }
+  @keyframes resp { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(1.015); } }
+  @media (prefers-reduced-motion: reduce) { .fox { animation: none; } }
+  :global(.reduce-motion) .fox { animation: none; }
+  @container (max-width: 300px) { .t { font-size: 17px; } }
   .cmp { position: relative; display: flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; }
   .px { image-rendering: pixelated; flex: none; }
 </style>
