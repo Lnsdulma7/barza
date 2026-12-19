@@ -103,7 +103,7 @@
   .lb { display: block; font-size: 13px; color: #e6d6c0; margin-top: 4px; }
   .tiers { margin-left: auto; display: flex; gap: 12px; }
   .tiers span { display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 15px; }
-  .tiers small { font-size: 11px; color: #e6d6c0; }
+  .tiers small { font-size: 12.5px; color: #e6d6c0; }
   .dot { width: 20px; height: 20px; border-radius: 50%; display: inline-block; flex: none; }
   .dot.p1 { background: radial-gradient(circle at 35% 30%, #f2c08c, #a8652f 60%, #6e3f1c); }
   .dot.p2 { background: radial-gradient(circle at 35% 30%, #fff, #b9c0c8 60%, #6d7480); }
