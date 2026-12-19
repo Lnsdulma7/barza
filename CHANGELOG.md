@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.56.0 — 2026-12-19
+
+Scène du feu épurée sur l'accueil (choix de Léo).
+
+- **Accueil** : la scène perd son décor et son cadre. Barza (agrandie, à gauche), le feu (au centre) et l'astre (agrandi, à droite) sont posés directement sur le fond de l'accueil, en thème Ivoire comme en sombre
+- **Astres** : soleil entier le jour ; à l'aube et au soir, demi-soleil couché derrière une colline à 3 pics ; la nuit, lune en origami blanc bleuté, croissant presque refermé ; soleil jaune d'hiver en hiver
+- **Saisons** : fleurs et pétales de cerisier au printemps, 4 tournesols en été, citrouilles et feuilles qui tombent en automne, tas de bûches enneigé et flocons en hiver
+- **Fluidité** : plus de filtre « papier » ni de fusion de couleurs sur toute la scène, scènes deux fois plus légères
+- Les pages plein écran (fête du jour, arrivée) gardent la scène complète
+
 ## 0.55.0 — 2026-12-19
 
 Troisième passe UX/UI.

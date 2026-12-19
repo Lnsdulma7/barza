@@ -1,5 +1,6 @@
 <script lang="ts">
-  // Accueil : Barza au coin du feu (scène pixel art, VALIDÉE : noyer et vignes, rendu « profondeur »),
+  // Accueil : Barza au coin du feu. Depuis la v0.56 : scène épurée (choix de Léo du 2026-12-19) : Barza, le feu et l'astre,
+  // sans décor, posés sur le fond de l'accueil, avec quelques touches de saison (scripts/origami/src/scene3.js).
   // bulle de dialogue sobre dessous, puis jauge d'XP « fine et lumineuse » (corail, ocre doré à l'objectif).
   // La scène suit l'heure du téléphone (jour, crépuscule du matin, crépuscule du soir, nuit) et la saison (v0.36) ; une seule est chargée.
   import { onMount } from 'svelte'
@@ -17,7 +18,7 @@
 
   let { today, goal, reached, bubble, streakText, festive = false }: { today: number; goal: number; reached: boolean; bubble: string[]; streakText: string; festive?: boolean } = $props()
 
-  const loaders = import.meta.glob<string>('./scenes/*.svg', { query: '?raw', import: 'default' })
+  const loaders = import.meta.glob<string>('./scenes-min/*.svg', { query: '?raw', import: 'default' })
   const LABELS: Record<Moment, string> = { jour: 'en plein jour', aube: 'au crépuscule du matin', soir: 'au crépuscule du soir', nuit: 'de nuit' }
 
   function current(): Moment {
@@ -45,7 +46,7 @@
 
   async function load(h: Habillage, m: Moment) {
     const n = ++seq
-    const s = await loaders[`./scenes/${h}-${m}.svg`]?.()
+    const s = await loaders[`./scenes-min/${h}-${m}.svg`]?.()
     if (n === seq && s) svg = s.replace('<svg ', '<svg preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%" ')
   }
   $effect(() => { void load(hab, moment) })
@@ -129,10 +130,11 @@
 <style>
   .feu { display: flex; flex-direction: column; padding: 2px 0 4px; }
   /* Réserve la hauteur pendant le chargement de la scène (pas de saut de page). */
-  .scn { position: relative; line-height: 0; border-radius: 18px; overflow: hidden; aspect-ratio: 1.3 / 1; background: var(--surface); }
-  /* Scène entière (même format que la scène de Vulpița, 1,3 / 1) : Barza occupe environ 14 % à 47 % de la largeur et 43 % à 85 % de la hauteur. */
+  /* Scène épurée (v0.56) : plus de cadre ni de fond, elle est posée sur le fond de l'accueil. Format 1,3 / 1 réservé pendant le chargement. */
+  .scn { position: relative; line-height: 0; overflow: hidden; aspect-ratio: 1.3 / 1; }
+  /* Barza occupe environ 1 % à 45 % de la largeur et 26 % à 96 % de la hauteur. */
   .art { width: 100%; height: 100%; }
-  .hit { position: absolute; left: 14%; top: 40%; width: 34%; height: 48%; background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .hit { position: absolute; left: 1%; top: 26%; width: 44%; height: 70%; background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
   .hit:focus-visible { outline: 2px solid var(--ocre); outline-offset: -2px; border-radius: 10px; }
   /* Saut de Barza quand on la touche. */
   .poke :global(.stork) { animation: feu-poke .5s ease-out 1 !important; }

@@ -10,7 +10,7 @@ import { createHash } from 'node:crypto'
 
 const HERE = dirname(fileURLToPath(import.meta.url))
 const ROOT = join(HERE, '..', '..')
-const FILES = ['lib', 'scene', 'scene2', 'persos', 'persos2', 'troupe', 'troupe2', 'calques', 'vulp', 'art']
+const FILES = ['lib', 'scene', 'scene2', 'scene3', 'persos', 'persos2', 'troupe', 'troupe2', 'calques', 'vulp', 'art']
 const ctx = vm.createContext({ console, Math })
 for (const f of FILES) vm.runInContext(readFileSync(join(HERE, 'src', f + '.js'), 'utf8'), ctx, { filename: f + '.js' })
 const O = (expr) => vm.runInContext(expr, ctx)
@@ -43,6 +43,15 @@ const LOTS = {
       out(`src/ui/home/scenes/${sn}-${m}.svg`, svg, 'scenes')
       // Colinde : même scène d'hiver pour l'instant (décision du 2026-12-18).
       if (sn === 'hiver') out(`src/ui/home/scenes/hiver-colinde-${m}.svg`, O(`scene2('hiver', ${JSON.stringify(m)}, 'md', 'geant')`), 'scenes')
+    }
+  },
+  // Scène épurée de l'accueil (v0.56, choix de Léo du 2026-12-19) : Barza, feu, astre et touches de saison, sans décor,
+  // posés sur le fond de l'accueil. Couleurs liées au thème par variables CSS --scn-* (ui/home/feu.css).
+  scenesMin() {
+    for (const sn of ['printemps', 'ete', 'automne', 'hiver']) for (const m of ['aube', 'jour', 'soir', 'nuit']) {
+      const svg = O(`sceneMin2(${JSON.stringify(sn)}, ${JSON.stringify(m)}, 'auto', 'entier')`)
+      out(`src/ui/home/scenes-min/${sn}-${m}.svg`, svg, 'scenesMin')
+      if (sn === 'hiver') out(`src/ui/home/scenes-min/hiver-colinde-${m}.svg`, svg, 'scenesMin')
     }
   },
   barza() {
