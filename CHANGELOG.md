@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.50.0 — 2026-12-19
+## 0.51.0 — 2026-12-19
 
 Achat en boutique : une animation à chaque achat, une fête pour les objets chers (choix de Léo : tampon, Hora de noce, seuil 600).
 
@@ -8,6 +8,15 @@ Achat en boutique : une animation à chaque achat, une fête pour les objets che
 - **Fête** (objet à 600 lei ou plus au prix catalogue, ou objet de la liste de souhaits ; jamais le gel) : guirlande de fanions, rayons dorés, bandeau « Felicitări! », Barza qui saute, canons de confettis et « Hora de noce » (~3 s, țambal, accordéon, grosse caisse).
 - Animations réduites : fondu et sons, sans secousse ni vibration. Lecteurs d'écran : « Chapeau de paille acheté. Solde : 1 800 lei. »
 - Code : engine/achat.ts, engine/achat-music.ts, ui/boutique/AchatScene.svelte, achat-sons.ts ; tests/achat.test.ts.
+
+## 0.50.0 — 2026-12-19
+
+Temps avancés de la conjugaison (choix de Léo : lot « temps manquants »).
+
+- **5 nouveaux temps** dans Conjugaisons › Temps et modes : plus-que-parfait, conditionnel passé, subjonctif passé, futur antérieur, présomptif. Fiches pas à pas (idée, tableau, quand l'utiliser). Pack des conjugaisons 1.1.0 : formes pour 22 verbes très fréquents (les autres verbes n'ont pas ces temps pour l'instant).
+- **4 marches** d'Apprendre : plus-que-parfait et conditionnel passé (B2), futur antérieur et présomptif (C1) ; niveau C1 ajouté. Le subjonctif passé est invariable (« să fi + participe ») : fiche seulement, pas de marche.
+- Contenu relu par un relecteur indépendant : oral (« o fi », passé composé à la place du plus-que-parfait) nuancé, exemples du présomptif naturalisés. Doute natif restant : registre des exemples du subjonctif passé et du futur antérieur (écrits).
+
 ## 0.49.0 — 2026-12-19
 
 Marches d'Apprendre : niveaux B1+ et B2 (choix de Léo, option A, 2e partie).
