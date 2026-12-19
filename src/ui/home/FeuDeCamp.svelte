@@ -12,6 +12,7 @@
   import { cri } from '../sfx'
   import { lookLive } from '../look'
   import { dressScene } from './accessory'
+  import { endormir } from '../fx/endormir'
   import './feu.css'
 
   let { today, goal, reached, bubble, streakText, festive = false }: { today: number; goal: number; reached: boolean; bubble: string[]; streakText: string; festive?: boolean } = $props()
@@ -108,7 +109,7 @@
 </script>
 
 <div class="feu" role="group" aria-label="Barza assise près du feu, {LABELS[moment]}, {HABILLAGE_LABEL[hab]}">
-  <div class="scn" class:poke>
+  <div class="scn" class:poke use:endormir={{ defilement: true }}>
     <div class="art" aria-hidden="true">{@html html}</div>
     <button class="hit" aria-label="Barza. Touche-la pour qu’elle réagisse." onclick={touch}></button>
   </div>
