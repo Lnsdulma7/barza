@@ -170,6 +170,8 @@
   .b { font-weight: 700; color: var(--text); }
   .vdj { display: grid; gap: 8px; text-decoration: none; color: var(--text); }
   .forms { display: grid; grid-template-columns: auto 1fr auto 1fr; gap: 4px 12px; font-size: 15px; }
+  .forms .p { white-space: nowrap; }
+  @media (max-width: 359px) { .forms { grid-template-columns: auto 1fr; } }
   .forms .p { color: var(--text-2); font-weight: 600; }
   .forms .f { color: var(--ocre); font-weight: 700; }
   .bravo { font-size: 19px; }
