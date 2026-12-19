@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.50.0 — 2026-12-19
+## 0.51.0 — 2026-12-19
 
 Réviser et Apprendre en « escalier » (planche « Réviser et Apprendre », option A choisie par Léo le 2026-12-19).
 
@@ -9,6 +9,14 @@ Réviser et Apprendre en « escalier » (planche « Réviser et Apprendre », op
 - **Grammaire** : la leçon du jour (gardée toute la journée) en comprendre, s'exercer (ou revoir) et défi du boss de son thème ; « Leçon suivante » une fois tout fait. Toutes les leçons repliées dessous, avec l'avancement en points, et le mémo.
 - **Conjugaisons** : le verbe du jour en l'écouter, compléter son tableau du présent, sprint de 60 secondes. Tableaux à revoir, autres entraînements en pastilles, boss des irréguliers dessous.
 - Le quiz lancé, le verbe écouté, le tableau et le sprint se cochent dans le navigateur pour la journée.
+
+## 0.50.0 — 2026-12-19
+
+Temps avancés de la conjugaison (choix de Léo : lot « temps manquants »).
+
+- **5 nouveaux temps** dans Conjugaisons › Temps et modes : plus-que-parfait, conditionnel passé, subjonctif passé, futur antérieur, présomptif. Fiches pas à pas (idée, tableau, quand l'utiliser). Pack des conjugaisons 1.1.0 : formes pour 22 verbes très fréquents (les autres verbes n'ont pas ces temps pour l'instant).
+- **4 marches** d'Apprendre : plus-que-parfait et conditionnel passé (B2), futur antérieur et présomptif (C1) ; niveau C1 ajouté. Le subjonctif passé est invariable (« să fi + participe ») : fiche seulement, pas de marche.
+- Contenu relu par un relecteur indépendant : oral (« o fi », passé composé à la place du plus-que-parfait) nuancé, exemples du présomptif naturalisés. Doute natif restant : registre des exemples du subjonctif passé et du futur antérieur (écrits).
 
 ## 0.49.0 — 2026-12-19
 
