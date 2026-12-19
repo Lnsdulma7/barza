@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.53.0 — 2026-12-19
+
+Passe UX/UI (demande de Léo) : exercices plus accessibles, Jeu du jour sans défilement, pictogrammes en origami.
+
+- **Exercices et jeux plein écran** : une marge basse commune (zone sûre du système + 24 px minimum) sous les réponses et le bouton Valider, sur toutes les tailles d'écran ; les anciens calculs de hauteur (dvh) ne font plus défiler l'écran de quelques pixels
+- **Jeu du jour** : la ligne « Palier » est retirée des règles, les règles sont raccourcies, la scène de Vulpița est plus basse et « Commencer » est collé en bas : cliquable sans défiler, même sur 320 × 568
+- **Scène de la session du jour** : « Tout écouter » et « On s'entraîne » collés en bas
+- **Origami** : 9 pictogrammes (statistiques, erreurs, médaille, coupe des records, livre, points faibles, cartes, calendrier, étoile) remplacent les icônes pixel 8×8 ; la vendange de la session du jour utilise le décor de Vulpița et les grappes origami
+- Code : scripts/origami/src/troupe2.js (SHOP ui*), ui/progress/PixIco.svelte (même nom, rendu origami)
+
 ## 0.52.0 — 2026-12-19
 
 Réviser et Apprendre en « escalier » (planche « Réviser et Apprendre », option A choisie par Léo le 2026-12-19).

@@ -120,6 +120,7 @@
       {/each}
     </div>
   </div>
+  <div class="foot">
   <div class="row">
     {#if canSpeak()}
       <button class="btn secondary grow0" onclick={playAll}>{playingAll ? 'Arrêter' : 'Tout écouter'}</button>
@@ -127,6 +128,7 @@
     <button class="btn secondary grow" aria-pressed={showFr} onclick={() => (showFr = !showFr)}>{showFr ? 'Cacher le français' : 'Voir en français'}</button>
   </div>
   <button class="btn block big-btn" onclick={next}>On s’entraîne</button>
+  </div>
 </section>
 
 <style>
@@ -158,6 +160,8 @@
   .row { display: flex; gap: 8px; }
   .grow { flex: 1; }
   .grow0 { flex: none; padding: 0 16px; }
+  /* Pied collant : « On s’entraîne » reste à l'écran, même sur les petits écrans. */
+  .foot { position: sticky; bottom: 0; margin: auto -16px calc(-1 * var(--focus-pb, 16px)); padding: 10px 16px var(--focus-pb, 16px); display: flex; flex-direction: column; gap: 10px; background: linear-gradient(to bottom, transparent, var(--bg) 14px); z-index: 4; }
   .row .btn { min-height: 52px; }
   .big-btn { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; }
 </style>
