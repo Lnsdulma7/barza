@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.57.0 — 2026-12-19
+
+Nouvelle carte du Jeu du jour (choix de Léo, variante A).
+
+- **Accueil** : Vulpița en très grand à droite, son corps chevauche le bord droit d'un grand bloc vert (oreilles et queue dépassent en haut, pieds au bas du bloc), avec un bouton « Entrer »
+- **Jeu fait** : même vert, Vulpița fière, « ✓ Cœur gagné » et « Prochain jeu demain »
+- Libellé en vert foncé en Ivoire (contraste AA), respiration douce de Vulpița (coupée si animations réduites), taille proportionnelle sur petit écran
+
 ## 0.56.0 — 2026-12-19
 
 Scène du feu épurée sur l'accueil (choix de Léo).

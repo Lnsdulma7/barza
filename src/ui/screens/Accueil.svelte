@@ -321,7 +321,7 @@
     {/if}
 
     <span class="lab" use:reveal>Pour le plaisir</span>
-    <div class="sec" use:reveal><CarteJeu /></div>
+    <div class="sec jeuSec" use:reveal><CarteJeu /></div>
     <span class="lab" use:reveal>Ta route</span>
     <div class="sec" use:reveal><StageStrip tile /></div>
     {#if chest}{@render ruban()}{/if}
@@ -341,6 +341,7 @@
   .hello { display: flex; flex-direction: column; gap: 2px; min-width: 0; margin: 14px 0 6px; }
   .lab { margin-top: 34px; margin-bottom: -4px; font-size: 17px; font-weight: 700; color: var(--text); }
   .sec { display: flex; flex-direction: column; }
+  .jeuSec { overflow-x: clip; }
   .home > .ruban { margin-top: 2px; }
   .home :global(.fil) { margin-top: 10px; }
   .hello h1 :global(.name) { display: inline-block; position: relative; transition: color .25s; }
