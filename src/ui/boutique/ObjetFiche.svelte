@@ -6,11 +6,14 @@
   import Cigogne from '../Cigogne.svelte'
   import SubHead from '../progress/SubHead.svelte'
   import Leu from '../lei/Leu.svelte'
-  import { cri, feedback, playMotif } from '../sfx'
+  import { cri, playMotif } from '../sfx'
   import { confetti } from '../fx/confetti'
   import type { TenueId } from '../cosmetiques'
   import { tenueSprite } from '../voyage/assets'
   import Icone from './Icone.svelte'
+  import AchatScene from './AchatScene.svelte'
+  import { annonceAchat, isFestive } from '../../engine/achat'
+  import { tick } from 'svelte'
   import { shopLive } from './store'
 
   let { id }: { id: string } = $props()
@@ -18,6 +21,15 @@
   let o = $derived(BY_ID.get(id))
   let error = $state('')
   let busy = $state(false)
+  // Animation d'achat (v0.48) : le solde du bandeau décompte pendant l'animation, « Porter » s'ouvre à la révélation.
+  let scene = $state<{ nom: string; prix: number; from: number; festive: boolean; btn: DOMRect } | null>(null)
+  let balShown = $state<number | null>(null)
+  let announce = $state('')
+  let halo = $state(false)
+  let stageEl = $state<HTMLElement>()
+  let balEl = $state<HTMLElement>()
+  let buyBtn = $state<HTMLButtonElement>()
+  let porterBtn = $state<HTMLButtonElement>()
   let check = $derived(o && $shop ? canBuy(o, $shop.balance, $shop.owned, $shop.gelReserve, $shop.sale) : undefined)
   let owned = $derived(!!o && o.id !== 'gel' && !!$shop?.owned.has(o.id))
   let worn = $derived.by(() => {
@@ -27,17 +39,33 @@
   })
 
   async function purchase() {
-    if (!o || busy) return
+    if (!o || busy || !$shop || !check?.ok) return
     busy = true
     error = ''
+    const festive = isFestive(o, $shop.wish?.id)
+    const from = $shop.balance
+    const prix = check.price
+    const rect = buyBtn?.getBoundingClientRect()
     try {
       await buy(o.id)
-      feedback('objectif')
     } catch (e) {
       error = (e as Error).message
-    } finally {
       busy = false
+      return
     }
+    announce = annonceAchat(o.nom, from - prix)
+    if (stageEl && balEl && rect) {
+      balShown = from
+      scene = { nom: o.nom, prix, from, festive, btn: rect }
+    } else busy = false
+  }
+  /** Révélation : « Porter » devient utilisable et reçoit le focus (le bouton Acheter a disparu). */
+  async function revealed() {
+    busy = false
+    halo = true
+    await tick()
+    porterBtn?.focus({ preventScroll: true })
+    setTimeout(() => { halo = false }, 1900)
   }
   const listen = () => {
     if (!o) return
@@ -50,10 +78,10 @@
   <section class="fiche">
     <div class="top">
       <SubHead over="Boutique" title={o.nom} back="#/profil/boutique" />
-      <span class="bal" aria-label="Solde : {$shop.balance} lei"><Leu size={18} />{$shop.balance.toLocaleString('fr-FR')}</span>
+      <span class="bal" bind:this={balEl} aria-label="Solde : {balShown ?? $shop.balance} lei"><Leu size={18} />{(balShown ?? $shop.balance).toLocaleString('fr-FR')}</span>
     </div>
 
-    <div class="stage">
+    <div class="stage" bind:this={stageEl}>
       {#if o.slot === 'accessoire'}
         <Cigogne humeur="contente" taille={170} accessoire={o.value} />
         <span class="muted s12">Aperçu sur Barza</span>
@@ -111,10 +139,10 @@
 
     <div class="actions">
       {#if owned && o.slot}
-        <button class="btn block" disabled={worn} onclick={() => wear(o!.slot!, o!.value)}>{worn ? 'Porté' : 'Porter'}</button>
+        <button class="btn block" class:halo bind:this={porterBtn} disabled={worn || busy} onclick={() => wear(o!.slot!, o!.value)}>{worn ? 'Porté' : 'Porter'}</button>
         {#if worn && (OPTIONNELS.includes(o.slot))}<button class="btn secondary block" onclick={() => wear(o!.slot!, undefined)}>Retirer</button>{/if}
       {:else if check.ok}
-        <button class="btn block" disabled={busy} onclick={purchase}>Acheter pour {check.price.toLocaleString('fr-FR')} lei</button>
+        <button class="btn block" bind:this={buyBtn} disabled={busy} onclick={purchase}>Acheter pour {check.price.toLocaleString('fr-FR')} lei</button>
       {:else}
         <button class="btn block" disabled>{check.why === 'reserve' ? 'Un gel déjà en réserve' : 'Pas encore assez de lei'}</button>
       {/if}
@@ -129,6 +157,11 @@
     </div>
   </section>
 {/if}
+{#if scene && o}
+  <AchatScene nom={scene.nom} prix={scene.prix} from={scene.from} festive={scene.festive} btn={scene.btn} stage={stageEl!} bal={balEl!}
+    onbal={(n) => (balShown = n)} onreveal={revealed} ondone={() => { scene = null; balShown = null; busy = false }} />
+{/if}
+<p class="sr" role="status" aria-live="polite">{announce}</p>
 
 <style>
   .cadre-p { padding: 6px 14px 0; border-radius: 18px; border: 3px solid transparent; }
@@ -162,4 +195,10 @@
   .actions { display: flex; flex-direction: column; gap: 10px; align-items: stretch; }
   .link { min-height: 44px; background: none; border: 0; color: var(--text); font-weight: 600; font-size: 14px; cursor: pointer; text-align: center; display: flex; align-items: center; justify-content: center; text-decoration: none; }
   .s12 { font-size: 12px; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; margin: 0; }
+  /* Halo de « Porter » à la révélation : pseudo-élément animé en transform/opacité seulement. */
+  .btn { position: relative; }
+  .halo::after { content: ''; position: absolute; inset: 0; border-radius: inherit; border: 3px solid #ffd27a; pointer-events: none; animation: halo .9s ease-out 2; }
+  @keyframes halo { from { transform: scale(1); opacity: .9; } to { transform: scale(1.08, 1.4); opacity: 0; } }
+  :global(.reduce-motion) .halo::after { animation: none; opacity: 0; }
 </style>

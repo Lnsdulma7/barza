@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.51.0 — 2026-12-19
+## 0.52.0 — 2026-12-19
 
 Réviser et Apprendre en « escalier » (planche « Réviser et Apprendre », option A choisie par Léo le 2026-12-19).
 
@@ -9,6 +9,15 @@ Réviser et Apprendre en « escalier » (planche « Réviser et Apprendre », op
 - **Grammaire** : la leçon du jour (gardée toute la journée) en comprendre, s'exercer (ou revoir) et défi du boss de son thème ; « Leçon suivante » une fois tout fait. Toutes les leçons repliées dessous, avec l'avancement en points, et le mémo.
 - **Conjugaisons** : le verbe du jour en l'écouter, compléter son tableau du présent, sprint de 60 secondes. Tableaux à revoir, autres entraînements en pastilles, boss des irréguliers dessous.
 - Le quiz lancé, le verbe écouté, le tableau et le sprint se cochent dans le navigateur pour la journée.
+
+## 0.51.0 — 2026-12-19
+
+Achat en boutique : une animation à chaque achat, une fête pour les objets chers (choix de Léo : tampon, Hora de noce, seuil 600).
+
+- **« Cumpărat! »** (~1,6 s) : le bon d'achat en papier monte du bouton, un tampon s'abat (secousse de la scène, vibration, pièces qui partent du solde, solde qui décompte), le talon se déchire, l'objet réapparaît avec des confettis papier. « Porter » s'ouvre et reçoit le focus à la révélation (halo). Toucher la scène passe directement à la fin.
+- **Fête** (objet à 600 lei ou plus au prix catalogue, ou objet de la liste de souhaits ; jamais le gel) : guirlande de fanions, rayons dorés, bandeau « Felicitări! », Barza qui saute, canons de confettis et « Hora de noce » (~3 s, țambal, accordéon, grosse caisse).
+- Animations réduites : fondu et sons, sans secousse ni vibration. Lecteurs d'écran : « Chapeau de paille acheté. Solde : 1 800 lei. »
+- Code : engine/achat.ts, engine/achat-music.ts, ui/boutique/AchatScene.svelte, achat-sons.ts ; tests/achat.test.ts.
 
 ## 0.50.0 — 2026-12-19
 
