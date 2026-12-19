@@ -5,7 +5,7 @@
   import { serieMessage } from '../../engine/celebration'
   import { FLAMME, FLAMME_MINI } from '../celebration/flamme'
   import gelIcon from '../../assets/icones/gel.svg?url'
-  import buches from '../../assets/arrivee/buches.png'
+  import buches from '../../assets/arrivee/buches.svg'
   import type { ArriveePage } from '../../engine/arrivee'
   import { Confetti, Timeline } from './anim'
   import type { ArriveeAudio } from './audio'
@@ -133,7 +133,7 @@
     <div class="fire">
       {#if rm}<div class="still" aria-hidden="true">{@html FLAMME}</div>
       {:else}<canvas bind:this={fireCv} width="72" height="80" aria-hidden="true"></canvas>{/if}
-      <img class="ar-px logs" src={buches} alt="" />
+      <img class="logs" src={buches} alt="" />
     </div>
     <canvas class="ar-cv" bind:this={fxCv} aria-hidden="true"></canvas>
     <canvas class="ar-cv" bind:this={cfCv} aria-hidden="true"></canvas>
@@ -167,7 +167,7 @@
   .fire { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); width: min(78vw, 300px); }
   .fire canvas, .still { display: block; width: 100%; aspect-ratio: 72 / 80; image-rendering: pixelated; }
   .still :global(svg) { width: 60%; margin: 8% auto 0; display: block; }
-  .logs { width: 100%; margin-top: -9%; position: relative; }
+  .logs { display: block; width: 100%; margin-top: -9%; position: relative; }
   .low { flex: none; padding: 6px 18px calc(16px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; align-items: center; text-align: center; position: relative; z-index: 4; }
   .num { font-size: 84px; font-weight: 800; line-height: .95; color: var(--flamme-coeur); text-shadow: 0 5px 0 #7a2c08, 0 0 30px rgba(255, 140, 26, .55); letter-spacing: -.02em; }
   .num.pop { animation: pop .5s cubic-bezier(.2, 1.4, .4, 1); }

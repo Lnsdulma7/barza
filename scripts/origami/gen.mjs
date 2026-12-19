@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Barza · génère les images origami de l'app (charte origami à facettes, figée le 2026-12-18).
 // Les dessins sont dans scripts/origami/src/*.js (mêmes fichiers que la planche validée).
-// Usage : node scripts/origami/gen.mjs [lot…]   lots : scenes barza allies boss objets icones (par défaut : tous)
+// Usage : node scripts/origami/gen.mjs [lot…]   lots : scenes barza allies boss objets icones arrivee (par défaut : tous)
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -10,7 +10,7 @@ import { createHash } from 'node:crypto'
 
 const HERE = dirname(fileURLToPath(import.meta.url))
 const ROOT = join(HERE, '..', '..')
-const FILES = ['lib', 'scene', 'scene2', 'persos', 'persos2', 'troupe', 'troupe2', 'calques', 'vulp', 'art']
+const FILES = ['lib', 'scene', 'scene2', 'persos', 'persos2', 'troupe', 'troupe2', 'calques', 'vulp', 'art', 'arrivee']
 const ctx = vm.createContext({ console, Math })
 for (const f of FILES) vm.runInContext(readFileSync(join(HERE, 'src', f + '.js'), 'utf8'), ctx, { filename: f + '.js' })
 const O = (expr) => vm.runInContext(expr, ctx)
@@ -108,6 +108,13 @@ const LOTS = {
     out('src/ui/minijeu/scenes/ferme.svg', O("vulpScene('soir', 'ferme')"), 'vulpita')
     for (const g of ['vendange', 'marche', 'drum', 'placinte', 'cosuri', 'hora']) out(`src/ui/coeurs/pages/${g}.svg`, O(`GAME_ART[${JSON.stringify(g)}]()`), 'vulpita')
     for (const c of ['gram', 'conj', 'quiz', 'oral']) out(`src/ui/suggestions/emblemes/${c}.svg`, O(`CAT[${JSON.stringify(c)}].emblem()`), 'vulpita')
+  },
+  // Décors des pages d'arrivée (Cap, Revanche, Série) : remplacent les anciens PNG pixel art.
+  arrivee() {
+    out('src/assets/arrivee/altitude.svg', O('artAltitude()'), 'arrivee')
+    out('src/assets/arrivee/nuages-avant.svg', O('artNuagesAvant()'), 'arrivee')
+    out('src/assets/arrivee/arene.svg', O('artArene()'), 'arrivee')
+    out('src/assets/arrivee/buches.svg', O('artBuches()'), 'arrivee')
   },
   boss() {
     for (const id of O('Object.keys(BOSS_ALL)')) for (const m of ['defi', 'moqueur', 'touche', 'vaincu']) {

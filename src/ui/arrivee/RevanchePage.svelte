@@ -8,7 +8,7 @@
   import hourra from '../../assets/cigogne/hourra.svg?url'
   import epee from '../../assets/objets/epee.svg?url'
   import bouclier from '../../assets/objets/bouclier.svg?url'
-  import arene from '../../assets/arrivee/arene.png'
+  import arene from '../../assets/arrivee/arene.svg'
   import { Confetti, Timeline } from './anim'
   import type { ArriveeAudio } from './audio'
 
@@ -95,7 +95,7 @@
 
 <section class="ar-pg v2">
   <div class="ar-stage" aria-hidden="true">
-    <img class="ar-px bg" src={arene} alt="" />
+    <img class="bg" src={arene} alt="" />
     <canvas class="lan ar-px" bind:this={flameCv} width="120" height="128"></canvas>
     <div class="bird" class:lunge class:jump>
       <img class="ar-px" src={won ? hourra : encourage} width={won ? 123 : 96} alt="" />

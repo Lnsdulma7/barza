@@ -6,8 +6,8 @@
   import { CAPS_MOTS, type ArriveePage } from '../../engine/arrivee'
   import hourra from '../../assets/cigogne/hourra.svg?url'
   import contente from '../../assets/cigogne/contente.svg?url'
-  import world from '../../assets/arrivee/altitude.png'
-  import front from '../../assets/arrivee/nuages-avant.png'
+  import world from '../../assets/arrivee/altitude.svg'
+  import front from '../../assets/arrivee/nuages-avant.svg'
   import { Confetti, Timeline } from './anim'
   import type { ArriveeAudio } from './audio'
 
@@ -76,8 +76,8 @@
 
 <section class="ar-pg c1">
   <div class="ar-stage" bind:clientWidth={stageW} bind:clientHeight={stageH}>
-    <img class="ar-px w" src={world} alt="" style="width:100%;height:{worldH}px;transform:translateY({wy}px)" />
-    <img class="ar-px f" src={front} alt="" style="width:100%;height:{frontH}px;transform:translateY({fy}px)" />
+    <img class="w" src={world} alt="" style="width:100%;height:{worldH}px;transform:translateY({wy}px)" />
+    <img class="f" src={front} alt="" style="width:100%;height:{frontH}px;transform:translateY({fy}px)" />
     <div class="bird" style="transform:translate({sway}px,{rm ? 0 : Math.round(Math.sin(e * 13) * 6)}px)" aria-hidden="true">
       <img class="ar-px" src={flap || rm ? hourra : contente} width={flap || rm ? 164 : 128} alt="" />
     </div>

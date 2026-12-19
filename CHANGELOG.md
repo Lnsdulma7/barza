@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.52.2 — 2026-12-19
+
+Pages d'arrivée : les 4 images pixel art passent en origami à facettes (charte figée du 2026-12-18). Seules les images changent, pas la mécanique.
+
+- **Cap** : ciel d'altitude (nuit étoilée, mer de nuages dorés, cumulus de papier, Chișinău au sol) et nuages d'avant-plan.
+- **Revanche** : arène du soir (montagnes, lune, mur de pierre, poteaux de torche aux mêmes endroits pour les flammes animées).
+- **Série** : bûches du feu.
+- Images en SVG (altitude.svg, nuages-avant.svg, arene.svg, buches.svg), générées par `node scripts/origami/gen.mjs arrivee` ; les anciens PNG sont supprimés. Le feu de la page Série reste en pixel (hors périmètre).
+
 ## 0.52.1 — 2026-12-19
 
 Défilement plus fluide sur l'accueil (retour de Léo : « ça lag quand on scrolle »).
