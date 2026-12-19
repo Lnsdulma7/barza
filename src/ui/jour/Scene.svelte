@@ -139,7 +139,7 @@
   .lines { display: flex; flex-direction: column; gap: 10px; }
   .line { display: flex; gap: 8px; align-items: flex-start; }
   .line.right { flex-direction: row-reverse; }
-  .who { flex: none; width: 52px; display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 10.5px; color: var(--text-2); text-align: center; }
+  .who { flex: none; width: 52px; display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 12px; color: var(--text-2); text-align: center; }
   .who img { image-rendering: pixelated; }
   .bubble { position: relative; flex: 1; min-width: 0; background: var(--surface-2); border: 0; border-radius: 10px; padding: 9px 40px 9px 11px; display: flex; flex-direction: column; gap: 4px; }
   .line.right .bubble { background: var(--surface); }
@@ -151,7 +151,7 @@
   .w:not(.new) { color: var(--text); border-bottom-color: var(--text-2); font-weight: 600; }
   .tip { display: flex; flex-direction: column; gap: 2px; margin: 6px 0 2px; background: var(--text); color: var(--bg); border-radius: 10px; padding: 9px 11px; font-size: 14px; line-height: 1.35; }
   .tip b { font-size: 15px; }
-  .tip-n { font-size: 11.5px; opacity: .7; }
+  .tip-n { font-size: 12.5px; opacity: .7; }
   .spacer { flex: 1; }
   .label { font-size: 13px; font-weight: 700; color: var(--text-2); }
   .words { display: flex; flex-direction: column; gap: 6px; }

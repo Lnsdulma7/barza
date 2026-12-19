@@ -74,7 +74,7 @@
   .top { position: relative; }
   .bal { position: absolute; right: 0; top: 6px; display: inline-flex; align-items: center; gap: 6px; background: var(--surface); border: 0; border-radius: 999px; padding: 6px 12px; font-weight: 700; color: var(--ocre); font-size: 15px; }
   .chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
-  .chip { flex: none; min-height: 40px; border: 0; border-radius: 999px; padding: 0 14px; background: var(--surface); font-size: 14px; font-weight: 600; cursor: pointer; }
+  .chip { flex: none; min-height: 44px; border: 0; border-radius: 999px; padding: 0 14px; background: var(--surface); font-size: 14px; font-weight: 600; cursor: pointer; }
   .chip.on { background: var(--accent); color: var(--bg); }
   .sale { display: flex; align-items: center; gap: 12px; background: var(--surface-2); border: 0; border-radius: var(--radius-s); padding: 12px 14px; color: var(--text); text-decoration: none; }
   .stxt { flex: 1; display: flex; flex-direction: column; gap: 2px; }

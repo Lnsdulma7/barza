@@ -256,7 +256,7 @@
   .slow { align-self: flex-end; width: 52px; height: 52px; border-radius: 999px; background: var(--surface-2); border: 0; color: var(--text-2); font-size: 12px; font-weight: 700; cursor: pointer; }
   .said { margin: 0; font-size: 18px; font-weight: 700; color: var(--ocre); text-align: center; }
   .line { display: flex; gap: 8px; align-items: flex-start; }
-  .who { flex: none; width: 52px; display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 10.5px; color: var(--text-2); }
+  .who { flex: none; width: 52px; display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 12px; color: var(--text-2); }
   .bubble { flex: 1; margin: 0; background: var(--surface-2); border: 0; border-radius: 10px; padding: 10px 12px; font-size: 17px; line-height: 1.5; }
   .hole { display: inline-block; min-width: 72px; border-bottom: 2px solid var(--ocre); color: var(--ocre); font-weight: 700; text-align: center; }
   .tr { margin: 0 0 0 60px; }

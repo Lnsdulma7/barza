@@ -610,7 +610,7 @@
   .field input { min-height: 56px; padding: 0 14px; background: var(--surface); color: var(--text); border: 2px solid var(--line); border-radius: 10px; font-size: 18px; }
   .field input:focus { border-color: var(--ocre); outline: none; }
 
-  .bottom { display: flex; flex-direction: column; gap: 10px; padding: 8px 0 calc(8px + env(safe-area-inset-bottom)); }
+  .bottom { display: flex; flex-direction: column; gap: 10px; padding: 8px 0; position: sticky; bottom: 0; margin-top: auto; background: linear-gradient(to bottom, transparent, var(--bg) 10px); z-index: 4; }
   .letters { display: flex; gap: 8px; }
   .letter{ flex: 1; min-height: 48px; background: transparent; color: var(--text); border: 1px solid var(--chip-line); border-radius: 999px; font-size: 20px; font-weight: 600; cursor: pointer; box-shadow: none; }
 
