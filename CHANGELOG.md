@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.55.0 — 2026-12-19
+
+Troisième passe UX/UI.
+
+- **Conjugaisons** : le tableau du verbe du jour passe sur une seule colonne sous 360 px, « el / ea » et « ei / ele » ne se coupent plus
+
 ## 0.54.0 — 2026-12-19
 
 Seconde passe UX/UI (suite de la 0.53.0).
