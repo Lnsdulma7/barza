@@ -74,3 +74,6 @@
 :root.reduce-motion .feu .o1{opacity:1}
 :root.reduce-motion .feu *{animation:none!important}
 :root.reduce-motion .feu .petal,:root.reduce-motion .feu .feuille,:root.reduce-motion .feu .flocon,:root.reduce-motion .feu .fumee,:root.reduce-motion .feu .migr{opacity:0}
+
+/* Scène épurée (v0.56) : couleurs qui dépendent du thème. Les thèmes sombres gardent les valeurs de repli des dessins. */
+:root[data-theme='ivoire'] .feu { --scn-line: #b9ab95; --scn-mglow: #9fb3e0; --scn-mglowo: .4; --scn-mst: #8fa2cf; --scn-flake: #9fb5d4; --scn-shc: #3a2418; --scn-sho: .2; --scn-glow: .6; --scn-dark: 0; }
