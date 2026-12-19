@@ -4,6 +4,7 @@
   import { QUIZ_KINDS, QUIZ_LENGTHS, themeLabel, WEAK_THEME, DEFAULT_QUIZ_CONFIG, type QuizConfig, type QuizKind } from '../engine/quiz'
   import { loadQuizConfig, saveQuizConfig } from '../db/quiz-data'
   import { go } from './router.svelte'
+  import { mark } from './escalier/jour.svelte'
 
   let { themes, hasWeak, onclose }: { themes: string[]; hasWeak: boolean; onclose: () => void } = $props()
 
@@ -27,6 +28,7 @@
   async function start() {
     if (!canStart) return
     await saveQuizConfig($state.snapshot(config) as QuizConfig)
+    mark('quiz')
     go('reviser', 'quiz')
   }
 </script>

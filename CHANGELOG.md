@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.51.1 — 2026-12-19
+## 0.52.1 — 2026-12-19
 
 Défilement plus fluide sur l'accueil (retour de Léo : « ça lag quand on scrolle »).
 
@@ -8,6 +8,16 @@ Défilement plus fluide sur l'accueil (retour de Léo : « ça lag quand on scro
 - **Pause hors écran** : la scène s'endort quand elle sort de l'écran et repart quand elle revient (rendu identique). Travail de rendu hors écran : 280 → 20 ms/s (−92 %).
 - **Pause pendant le défilement** : la scène se fige le temps du geste et repart 250 ms après. Travail pendant le défilement : 280 → 35 ms/s (−88 %).
 - Code : ui/fx/endormir.ts (action `use:endormir`), classe `endormi` dans app.css.
+
+## 0.52.0 — 2026-12-19
+
+Réviser et Apprendre en « escalier » (planche « Réviser et Apprendre », option A choisie par Léo le 2026-12-19).
+
+- **Trois marches numérotées** en losange plié sur chaque page : seule la marche du moment est dépliée, avec son bouton Braise ; toucher une autre marche l'ouvre. Anneau « x/3 » dans l'en-tête, Barza fière quand tout est fait.
+- **Réviser** : tes cartes du jour, une leçon à revoir, quiz mélangé. Les outils (Points faibles, Mes cartes, Calendrier) passent en 3 tuiles dessous ; la prévision des 7 jours reste dans Calendrier.
+- **Grammaire** : la leçon du jour (gardée toute la journée) en comprendre, s'exercer (ou revoir) et défi du boss de son thème ; « Leçon suivante » une fois tout fait. Toutes les leçons repliées dessous, avec l'avancement en points, et le mémo.
+- **Conjugaisons** : le verbe du jour en l'écouter, compléter son tableau du présent, sprint de 60 secondes. Tableaux à revoir, autres entraînements en pastilles, boss des irréguliers dessous.
+- Le quiz lancé, le verbe écouté, le tableau et le sprint se cochent dans le navigateur pour la journée.
 
 ## 0.51.0 — 2026-12-19
 
