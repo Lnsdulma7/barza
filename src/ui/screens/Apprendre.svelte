@@ -1,28 +1,56 @@
 <script lang="ts">
   import { endFlow } from '../jour/apprendre'
-  // L0 · Apprendre (maquette validée le 2026-12-09) : sélecteur Grammaire / Conjugaisons commun aux deux fils,
-  // puis, côté Grammaire, la leçon conseillée et les thèmes avec leur avancement.
+  // L0 · Apprendre en « escalier » (choisi par Léo le 2026-12-19, planche « Réviser et Apprendre ») :
+  // sélecteur Grammaire / Conjugaisons, puis la leçon du jour en 3 marches (comprendre, s'exercer, défi du thème).
+  // Toutes les leçons restent à portée, repliées dessous.
   import { liveQuery } from 'dexie'
   import type { Snippet } from 'svelte'
+  import { db } from '../../db/db'
   import { loadGrammarContext } from '../../db/grammar-data'
-  import { lessonMinutes, recommendLesson, themesWithLessons } from '../../engine/grammar'
+  import { recommendLesson, themeOfLesson, themesWithLessons } from '../../engine/grammar'
+  import { bossAchievement, BOSS_QUESTIONS, GRAM_BOSSES } from '../../engine/boss'
+  import { lessonOfDay, stepsDone } from '../../engine/escalier'
   import { go } from '../router.svelte'
+  import { bossSprite } from '../voyage/assets'
+  import Cigogne from '../Cigogne.svelte'
+  import Escalier, { type Marche } from '../escalier/Escalier.svelte'
+  import Anneau from '../escalier/Anneau.svelte'
+  import PliIco from '../escalier/PliIco.svelte'
+  import { anneau, escalier, isMarked, lockLesson, mark, today } from '../escalier/jour.svelte'
   import Bientot from './Bientot.svelte'
 
   let { side = 'grammaire', conjugaisons }: { side?: 'grammaire' | 'conjugaisons'; conjugaisons?: Snippet } = $props()
 
   const ctx = liveQuery(() => loadGrammarContext())
+  const bossWins = liveQuery(async () => {
+    const got = await db.achievements.bulkGet(GRAM_BOSSES.map((b) => bossAchievement(b.id)))
+    return new Set(GRAM_BOSSES.filter((_, i) => !!got[i]).map((b) => b.id))
+  })
+  let allOpen = $state(false)
 
   let view = $derived.by(() => {
     const c = $ctx
     if (!c) return null
     const themes = themesWithLessons(c.idx).map((t) => ({
       ...t,
-      acquired: t.lessons.filter((l) => c.progress.get(l.id)?.state === 'acquise' || c.progress.get(l.id)?.state === 'arevoir').length,
+      states: t.lessons.map((l) => c.progress.get(l.id)?.state ?? 'nouvelle'),
       levels: levelRange(t.lessons.map((l) => l.level)),
     }))
-    const acquired = themes.reduce((n, t) => n + t.acquired, 0)
-    return { themes, acquired, total: c.idx.lessons.length, reco: recommendLesson(c.idx, c.progress, c.misses, c.profile.placement?.level) }
+    const acquired = themes.reduce((n, t) => n + t.states.filter((s) => s === 'acquise' || s === 'arevoir').length, 0)
+    const reco = recommendLesson(c.idx, c.progress, c.misses, c.profile.placement?.level)
+    const id = lessonOfDay(escalier.lesson, today(), reco?.lesson.id, (x) => c.idx.lessonById.has(x))
+    const lesson = id ? c.idx.lessonById.get(id) : undefined
+    return {
+      themes, acquired, total: c.idx.lessons.length, lesson,
+      reason: lesson && reco?.lesson.id === lesson.id ? reco.reason : 'Ta leçon du jour',
+      progress: lesson ? c.progress.get(lesson.id) : undefined,
+    }
+  })
+
+  // La leçon du jour reste en place toute la journée, pour que ses marches puissent toutes se cocher.
+  $effect(() => {
+    const id = view?.lesson?.id
+    if (id && escalier.lesson?.id !== id) lockLesson(id)
   })
 
   function levelRange(levels: string[]): string {
@@ -33,6 +61,58 @@
     return lo === hi ? (lo ?? '') : `${lo} → ${hi}`
   }
 
+  let boss = $derived(view?.lesson ? GRAM_BOSSES.find((b) => themeOfLesson(b.lessons[0]) === themeOfLesson(view!.lesson!.id)) : undefined)
+
+  let steps = $derived.by((): Marche[] => {
+    const l = view?.lesson
+    const p = view?.progress
+    if (!l || !p) return []
+    const n = l.exercises.length
+    const id = encodeURIComponent(l.id)
+    const out: Marche[] = [
+      {
+        title: 'Comprendre',
+        sub: 'Lire la leçon',
+        doneSub: 'Leçon lue',
+        done: p.state !== 'nouvelle' || isMarked(`lu:${l.id}`),
+        body: lessonBody,
+        cta: 'Lire la leçon',
+        minutes: '≈ 2 min',
+        onGo: () => { mark(`lu:${l.id}`); go('apprendre', `grammaire/lecon/${id}`) },
+      },
+      p.state === 'arevoir'
+        ? {
+            title: 'Revoir', sub: '3 exercices pour ne pas oublier', done: false, body: practiceBody,
+            cta: 'Réviser · 3 exercices', minutes: '≈ 2 min',
+            onGo: () => go('apprendre', `grammaire/rappel/${id}`),
+          }
+        : {
+            title: 'S’exercer',
+            sub: p.done ? `${p.done} sur ${n} exercices faits` : `${n} exercices`,
+            doneSub: 'Leçon acquise',
+            done: p.state === 'acquise',
+            body: practiceBody,
+            cta: `S’exercer · ${n} exercices`,
+            minutes: `≈ ${Math.max(2, Math.round((n * 40) / 60))} min`,
+            onGo: () => go('apprendre', `grammaire/exercices/${id}`),
+          },
+    ]
+    if (boss) {
+      out.push({
+        title: `Défi : ${boss.name}`,
+        sub: `${BOSS_QUESTIONS} questions mélangées du thème`,
+        doneSub: `${boss.name} vaincu`,
+        done: !!$bossWins?.has(boss.id),
+        body: bossBody,
+        cta: `Affronter ${boss.name}`,
+        minutes: '≈ 4 min',
+        onGo: () => go('apprendre', `grammaire/boss/${boss!.id}`),
+      })
+    }
+    return out
+  })
+  let k = $derived(stepsDone(steps.map((s) => s.done)))
+
   function pick(s: 'grammaire' | 'conjugaisons') {
     go('apprendre', s === 'grammaire' ? '' : 'conjugaisons')
   }
@@ -41,18 +121,26 @@
 </script>
 
 <section>
-  <header>
-    {#if side === 'grammaire' && view}
-      <span class="muted small">{view.acquired} leçon{view.acquired > 1 ? 's' : ''} acquise{view.acquired > 1 ? 's' : ''} sur {view.total}</span>
+  <header class="top">
+    <div>
+      <h1>Apprendre</h1>
+      {#if side === 'grammaire'}
+        <p class="sub muted">{steps.length && k >= steps.length ? 'Leçon du jour terminée' : `Ta leçon du jour en ${steps.length || 3} étapes`}</p>
+      {:else if anneau.n}
+        <p class="sub muted">{anneau.sub}</p>
+      {/if}
+    </div>
+    {#if side === 'grammaire' && steps.length}
+      <Anneau {k} n={steps.length} />
+    {:else if side === 'conjugaisons' && anneau.n}
+      <Anneau k={anneau.k} n={anneau.n} />
     {/if}
-    <h1>Apprendre</h1>
   </header>
 
   <div class="seg" role="tablist" aria-label="Grammaire ou conjugaisons">
     <button role="tab" aria-selected={side === 'grammaire'} class:on={side === 'grammaire'} onclick={() => pick('grammaire')}>Grammaire</button>
     <button role="tab" aria-selected={side === 'conjugaisons'} class:on={side === 'conjugaisons'} onclick={() => pick('conjugaisons')}>Conjugaisons</button>
   </div>
-  <div class="frise" aria-hidden="true"></div>
 
   {#if side === 'conjugaisons'}
     {#if conjugaisons}
@@ -61,81 +149,109 @@
       <Bientot titre="Conjugaisons" phase="phase 3" contenu={['Verbe du jour et 7 modes d’entraînement', 'Dictionnaire de verbes', 'Boss des irréguliers']} />
     {/if}
   {:else if view}
-    {#if view.reco}
-      {@const r = view.reco}
-      <div class="card reco">
-        <span class="label">Leçon conseillée</span>
-        <div class="reco-title">
-          <span class="t">{r.lesson.title}</span>
-          {#if r.lesson.level !== 'B1'}<span class="badge">{r.lesson.level}</span>{/if}
-        </div>
-        {#if r.lesson.teaser}<span lang="ro" class="teaser">{r.lesson.teaser}</span>{/if}
-        <span class="why muted">{r.reason}</span>
-        {#if $ctx?.progress.get(r.lesson.id)?.state === 'arevoir'}
-          <button class="btn block go braise" onclick={() => go('apprendre', `grammaire/rappel/${encodeURIComponent(r.lesson.id)}`)}>Réviser · 3 exercices</button>
-        {:else}
-          <button class="btn block go braise" onclick={() => go('apprendre', `grammaire/lecon/${encodeURIComponent(r.lesson.id)}`)}>
-            Commencer · {lessonMinutes(r.lesson)} min
-          </button>
-        {/if}
-      </div>
+    {#if view.lesson}
+      {#key view.lesson.id}<Escalier {steps} {fini} />{/key}
     {:else if view.total}
-      <div class="card reco">
-        <span class="label">Bravo</span>
-        <span>Toutes les leçons disponibles sont acquises. Les prochaines arrivent avec les mises à jour.</span>
+      <div class="card done-all">
+        <Cigogne humeur="fiere" taille={88} />
+        <b>Bravo</b>
+        <span class="muted">Toutes les leçons disponibles sont acquises. Les prochaines arrivent avec les mises à jour.</span>
       </div>
-    {/if}
-
-    <div class="list-head">
-      <span class="label sec">Thèmes</span>
-      <a href="#/apprendre/grammaire/memo">Mémo des tableaux <span aria-hidden="true">›</span></a>
-    </div>
-    {#if view.themes.length}
-      <div class="card list">
-        {#each view.themes as t, i (t.id)}
-          {#if i}<div class="sep"></div>{/if}
-          <a class="row" href="#/apprendre/grammaire/theme/{t.id}">
-            <span class="grow">
-              <span class="name"><span>{t.title}</span>{#if t.levels !== 'B1'}<span class="badge">{t.levels}</span>{/if}</span>
-              <span class="bar" aria-hidden="true"><span style:width="{(t.acquired / t.lessons.length) * 100}%"></span></span>
-            </span>
-            <span class="num muted">{t.acquired}/{t.lessons.length}</span>
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
-          </a>
-        {/each}
-      </div>
-      <p class="muted small">Prochains thèmes : noms et articles, adjectifs, syntaxe et négation.</p>
     {:else}
       <p class="muted">Aucune leçon installée pour l’instant.</p>
+    {/if}
+
+    {#if view.themes.length}
+      <h2 class="sec">Plus de leçons</h2>
+      <button class="all" aria-expanded={allOpen} onclick={() => (allOpen = !allOpen)}>
+        <span class="ico"><PliIco name="livre" size={26} /></span>
+        <span class="grow"><span class="t">Toutes les leçons</span>
+          <span class="s muted">{view.acquired} acquise{view.acquired > 1 ? 's' : ''} sur {view.total} · {view.themes.length} thèmes</span></span>
+        <svg class="chev" class:on={allOpen} width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+      </button>
+      {#if allOpen}
+        <div class="card list">
+          {#each view.themes as t, i (t.id)}
+            {#if i}<div class="sep"></div>{/if}
+            <a class="row" href="#/apprendre/grammaire/theme/{t.id}">
+              <span class="grow"><span class="t">{t.title}</span>{#if t.levels !== 'B1'}<span class="s muted">{t.levels}</span>{/if}</span>
+              <span class="dots" aria-label="{t.states.filter((s) => s === 'acquise' || s === 'arevoir').length} sur {t.lessons.length}">
+                {#each t.states as s}<i class:on={s === 'acquise' || s === 'arevoir'} class:half={s === 'encours'}></i>{/each}
+              </span>
+              <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+            </a>
+          {/each}
+        </div>
+      {/if}
+      <div class="chips"><a class="chip" href="#/apprendre/grammaire/memo">Mémo des tableaux</a></div>
     {/if}
   {/if}
 </section>
 
+{#snippet lessonBody()}
+  {#if view?.lesson}
+    <p class="lt">{view.lesson.title}{#if view.lesson.level !== 'B1'} <span class="badge">{view.lesson.level}</span>{/if}</p>
+    {#if view.lesson.teaser}<p lang="ro" class="ro">{view.lesson.teaser}</p>{/if}
+    <p class="note muted">{view.reason}</p>
+  {/if}
+{/snippet}
+
+{#snippet practiceBody()}
+  {#if view?.lesson}
+    <p class="lt">{view.progress?.state === 'arevoir' ? 'Un petit rappel' : 'À toi de jouer'}</p>
+    <p class="note muted">{view.progress?.state === 'arevoir' ? 'Trois exercices au hasard pour que la leçon ne s’efface pas.' : 'D’abord avec des choix, puis tout seul. 80 % de réussite et la leçon est acquise.'}</p>
+  {/if}
+{/snippet}
+
+{#snippet bossBody()}
+  {#if boss}
+    <div class="boss">
+      <img src={bossSprite(boss.id, $bossWins?.has(boss.id) ? 'vaincu' : 'defi')} alt="" width="64" height="68" />
+      <span><b>{boss.title}</b><span lang="ro" class="ro">„{boss.intro.ro}”</span></span>
+    </div>
+  {/if}
+{/snippet}
+
+{#snippet fini()}
+  <Cigogne humeur="fiere" taille={96} />
+  <b class="bravo">Leçon apprise !</b>
+  <p class="note muted">Elle reviendra en révision au bon moment.</p>
+  <button class="btn secondary again" onclick={() => lockLesson(undefined)}>Leçon suivante</button>
+{/snippet}
+
 <style>
-  section { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
-  header { display: flex; flex-direction: column; gap: 2px; }
-  header h1 { margin: 0; font-size: 28px; font-weight: 700; }
-  .small { font-size: 13px; }
-  .seg { display: flex; background: var(--surface); border: 0; border-radius: 10px; padding: 4px; }
-  .seg button { flex: 1; min-height: 44px; border: 0; border-radius: 10px; background: transparent; color: var(--text-2); font-size: 15px; font-weight: 600; cursor: pointer; }
-  .seg button.on { background: var(--accent-btn); color: #fff; font-weight: 700; }
-  .label { font-size: 13px; font-weight: 700; color: var(--text-2); }
-  .label.sec { font-size: 17px; color: var(--text); }
-  .reco { display: flex; flex-direction: column; gap: 8px; padding: 14px; }
-  .reco-title { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-  .reco-title .t { font-family: var(--font-title); font-size: 20px; font-weight: 700; line-height: 1.25; }
-  .teaser { font-size: 14px; font-weight: 600; color: var(--ocre); }
-  .why { font-size: 13px; }
-  .go { min-height: 52px; font-family: var(--font-title); font-size: 18px; font-weight: 700; }
-  .badge { font-size: 11px; font-weight: 700; color: var(--text-2); border: 0; border-radius: 10px; padding: 1px 6px; white-space: nowrap; }
-  .list-head { display: flex; justify-content: space-between; align-items: baseline; margin-top: 4px; }
-  .list-head a { font-size: 13px; font-weight: 600; text-decoration: none; min-height: 44px; display: flex; align-items: center; gap: 4px; }
-  .list { padding: 0; }
+  section { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .top { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
+  .top h1 { margin: 0; font-size: 28px; font-weight: 800; }
+  .sub { margin: 2px 0 0; font-size: 14px; }
+  .seg { display: flex; background: var(--surface); border-radius: 999px; padding: 4px; margin-top: 16px; }
+  .seg button { flex: 1; min-height: 44px; border: 0; border-radius: 999px; background: transparent; color: var(--text-2); font-size: 15px; font-weight: 700; cursor: pointer; }
+  .seg button.on { background: var(--text); color: var(--bg); }
+  .lt { margin: 0; font-size: 19px; font-weight: 800; line-height: 1.25; }
+  .ro { display: block; margin: 0; font-size: 14px; font-weight: 700; color: var(--ocre); }
+  .note { margin: 0; font-size: 14px; }
+  .badge { font-size: 12px; font-weight: 700; color: var(--text-2); vertical-align: middle; }
+  .boss { display: flex; align-items: center; gap: 12px; }
+  .boss b { display: block; font-size: 16px; }
+  .boss img { flex: none; }
+  .bravo { font-size: 19px; }
+  .again { min-height: 44px; margin-top: 6px; }
+  .done-all { margin-top: 18px; display: grid; justify-items: center; text-align: center; gap: 6px; }
+  .sec { font-size: 13px; font-weight: 800; color: var(--text-2); margin: 26px 2px 8px; }
+  .all { display: flex; align-items: center; gap: 12px; width: 100%; background: var(--surface); border: 1px solid var(--card-line, var(--line)); border-radius: 18px; padding: 10px 14px; min-height: 60px; text-align: left; color: var(--text); cursor: pointer; }
+  .ico { width: 40px; height: 40px; flex: none; border-radius: 12px; background: var(--surface-2); display: grid; place-items: center; }
+  .grow { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+  .t { font-size: 15.5px; font-weight: 700; }
+  .s { font-size: 13px; }
+  .chev { flex: none; color: var(--text-2); transition: transform .2s; }
+  .chev.on { transform: rotate(90deg); }
+  .list { padding: 0; margin-top: 8px; }
   .sep { height: 1px; background: var(--line); margin: 0 14px; }
-  .row { display: flex; align-items: center; gap: 12px; padding: 12px 14px; text-decoration: none; color: var(--text); min-height: 56px; }
-  .grow { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
-  .name { display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600; }
-  .bar { height: 6px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
-  .bar span { display: block; height: 100%; background: var(--ocre); }
-  .num { font-size: 13px; font-weight: 600; }
+  .row { display: flex; align-items: center; gap: 12px; padding: 10px 14px; text-decoration: none; color: var(--text); min-height: 56px; }
+  .dots { display: flex; gap: 4px; flex: none; }
+  .dots i { width: 9px; height: 9px; border-radius: 50%; background: var(--surface-2); display: block; }
+  .dots i.half { background: color-mix(in srgb, var(--ocre) 45%, var(--surface-2)); }
+  .dots i.on { background: var(--ocre); }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .chip { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; box-shadow: inset 0 0 0 1.5px var(--chip-line); text-decoration: none; color: var(--text); font-weight: 700; font-size: 14px; }
 </style>
