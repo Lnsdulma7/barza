@@ -26,7 +26,7 @@ export function confettiStyle(base = COLS, forced?: string): { colors: string[];
   return c ? { colors: c.couleurs, round: c.rond } : { colors: base, round: false }
 }
 
-export function confetti(at: { x: number; y: number } = originOf(), n = 70, base = COLS, forced?: string): void {
+export function confetti(at: { x: number; y: number } = originOf(), n = 70, base = COLS, forced?: string, shot?: { angle?: number; spread?: number; speed?: number }): void {
   if (reducedMotion()) return
   const { colors, round } = confettiStyle(base, forced)
   const c = document.createElement('canvas')
@@ -35,5 +35,5 @@ export function confetti(at: { x: number; y: number } = originOf(), n = 70, base
   document.body.appendChild(c)
   const stage = new PaperStage(c)
   stage.onDone = () => { stage.dispose(); c.remove() }
-  stage.burst(at.x, at.y, { n, colors, round, speed: 11, up: 0, gravity: 0.3, angle: -Math.PI / 2, spread: 1.9 })
+  stage.burst(at.x, at.y, { n, colors, round, speed: shot?.speed ?? 11, up: 0, gravity: 0.3, angle: shot?.angle ?? -Math.PI / 2, spread: shot?.spread ?? 1.9 })
 }
