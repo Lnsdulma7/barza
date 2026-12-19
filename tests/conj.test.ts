@@ -205,9 +205,9 @@ describe('enregistrement en base', () => {
   })
 })
 
-it('PERSONS et TENSES couvrent les 7 temps validés', () => {
+it('PERSONS et TENSES couvrent les 7 temps validés et les 5 temps avancés', () => {
   expect(PERSONS).toHaveLength(6)
-  expect(TENSES.map((t) => t.id)).toEqual(['prezent', 'perfectCompus', 'imperfect', 'viitor', 'conjunctiv', 'imperativ', 'conditional'])
+  expect(TENSES.map((t) => t.id)).toEqual(['prezent', 'perfectCompus', 'imperfect', 'viitor', 'conjunctiv', 'imperativ', 'conditional', 'plusCaPerfect', 'conditionalPerfect', 'conjunctivPerfect', 'viitorAnterior', 'prezumtiv'])
   expect((V('fi') as VerbItem).boss).toBe(true)
 })
 
@@ -229,7 +229,7 @@ describe('surlignage des alternances', () => {
 })
 
 describe('fiches de temps (C3)', () => {
-  it('couvre les 7 temps du lot, sans cédille, avec 3 exemples traduits', async () => {
+  it('couvre les 12 temps, sans cédille, avec 3 exemples traduits', async () => {
     const { default: file } = await import('../content/conjugaisons/fiches-temps.json')
     const fiches = (file as { fiches: Record<string, { formation: string; emplois: string; exemples: { ro: string; fr: string }[] }> }).fiches
     const { TENSES } = await import('../src/engine/conj')

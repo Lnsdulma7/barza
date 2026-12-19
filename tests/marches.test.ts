@@ -39,13 +39,36 @@ describe('contenu des marches', () => {
 })
 
 describe('niveaux des marches', () => {
-  it('B1, puis B1+, puis B2 dans l’ordre du fichier', () => {
-    const rank = (l?: string) => (l === 'B2' ? 2 : l === 'B1+' ? 1 : 0)
+  it('B1, B1+, B2 puis C1 dans l’ordre du fichier', () => {
+    const rank = (l?: string) => (l === 'C1' ? 3 : l === 'B2' ? 2 : l === 'B1+' ? 1 : 0)
     for (const list of [file.grammaire, file.conjugaison]) {
       const r = list.map((m) => rank(m.level))
       expect(r).toEqual([...r].sort())
       expect(r).toContain(1)
       expect(r).toContain(2)
+    }
+  })
+})
+
+describe('temps avancés', () => {
+  const adv = ['plusCaPerfect', 'conditionalPerfect', 'conjunctivPerfect', 'viitorAnterior', 'prezumtiv']
+  it('22 verbes ont les formes composées dérivées de leur participe et gérondif', () => {
+    const have = [...verbs.values()].filter((v) => v.forms.plusCaPerfect)
+    expect(have).toHaveLength(22)
+    for (const v of have) {
+      const part = v.forms.participiu as string
+      const ger = v.forms.gerunziu as string
+      expect((v.forms.conditionalPerfect as string[])[0]).toBe(`aș fi ${part}`)
+      expect((v.forms.conjunctivPerfect as string[])[5]).toBe(`să fi ${part}`)
+      expect((v.forms.viitorAnterior as string[])[2]).toBe(`va fi ${part}`)
+      if (v.forms.prezumtiv) expect((v.forms.prezumtiv as string[])[2]).toBe(`va fi ${ger}`)
+      for (const k of adv.filter((k) => k !== 'prezumtiv')) expect((v.forms[k] as string[]).length, `${v.id} ${k}`).toBe(6)
+    }
+  })
+  it('les marches avancées passent les contrôles et produisent 10 questions', () => {
+    for (const id of ['c.pp.1', 'c.cp.1', 'c.fa.1', 'c.pz.1']) {
+      const m = file.conjugaison.find((x) => x.id === id)!
+      expect(conjQuestions(m, verbs, rng())).toHaveLength(10)
     }
   })
 })
