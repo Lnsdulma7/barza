@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.63.0 — 2026-12-20
+
+Correctifs de l'accueil (retours de Léo).
+
+- **Carte du duel** nettoyée : ~156 px au lieu de ~190, toute la carte est le bouton, texte sur 3 lignes courtes
+- **Boutique, vestiaire et salle des trophées** quittent l'accueil et passent dans le Profil (sous la liste du carnet)
+- **Prochaine fête** : seulement la veille (le calendrier complet reste dans Profil > Fêtes)
+
 ## 0.62.0 — 2026-12-20
 
 Accueil version « designer » et fête de fin de session (validés par Léo).
