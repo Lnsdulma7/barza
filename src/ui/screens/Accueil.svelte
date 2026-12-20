@@ -87,7 +87,7 @@
   // La fête n'a lieu que si on vient de finir la session (étape qui passe à « fini » pendant que l'accueil est ouvert, ou retour de la
   // dernière étape) et que le duel du jour est encore à jouer.
   let feteFin = $state(false)
-  let feteVue = lsGet(`barza.fete.fin.${day}`) === '1'
+  let feteVue = $state(lsGet(`barza.fete.fin.${day}`) === '1')
   let filRef = $state<{ playH2: () => Promise<void> }>()
   let h2 = $state(false)
   $effect(() => {

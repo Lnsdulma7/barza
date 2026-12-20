@@ -26,8 +26,6 @@
   let phase = $state<'sess' | 'duel'>(hold ? 'sess' : 'duel')
   let moving = $state(false)
   $effect(() => { if (!hold && !moving) phase = 'duel' })
-  let showDuel = $derived(!!duel && cur >= 3 && (phase === 'duel' || moving))
-  let showSess = $derived(!showDuel || moving)
   const wait = (ms: number) => new Promise<void>((r) => setTimeout(r, ms))
   const OUT = 'cubic-bezier(.2,.8,.2,1)'
   const rel = (el: Element) => { const r = el.getBoundingClientRect(), b = filEl!.getBoundingClientRect(); return { x: r.left - b.left, y: r.top - b.top, w: r.width, h: r.height, cx: r.left - b.left + r.width / 2, cy: r.top - b.top + r.height / 2 } }
@@ -105,6 +103,8 @@
   // Jauge en 3 traits lumineux : un trait par étape ; l'étape en cours se remplit avec les leçons faites (au moins un éclat).
   let fill = $derived([0, 1, 2].map((i) => (i < cur ? 100 : i === cur ? (i === 1 ? Math.max(14, Math.round((100 * Math.min(cs.apprendre, CHEMIN_APPRENDRE)) / CHEMIN_APPRENDRE)) : 14) : 0)))
   let fini = $derived(cur >= 3)
+  let showDuel = $derived(!!duel && cur >= 3 && (phase === 'duel' || moving))
+  let showSess = $derived(!showDuel || moving)
 </script>
 
 <section class="fil" bind:this={filEl} aria-label="Session du jour" style={fete?.vars}>
