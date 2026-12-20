@@ -116,9 +116,9 @@
   .fil { position: relative; display: flex; flex-direction: column; gap: 10px; }
   .fil-ligne { position: absolute; left: 12px; top: 34px; bottom: 16px; width: 3px; background-image: linear-gradient(180deg, var(--ocre) 55%, transparent 0); background-size: 3px 9px; opacity: .55; }
   .label :global(.term) { display: inline-block; position: relative; }
-  /* « terminée » en or qui scintille en continu (choix de Léo) ; les lettres héritent du dégradé. */
-  .label :global(.term.gold) { background: linear-gradient(100deg, #8a5a0a 0%, #c08a14 28%, #f0c64a 44%, #fff0b0 50%, #f0c64a 56%, #c08a14 72%, #8a5a0a 100%); background-size: 250% 100%;
-    -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 1px 0 rgba(110, 70, 10, .25)); animation: shimmer 2.6s linear infinite; }
+  /* « terminée » en or qui scintille en continu (choix de Léo). Couleur pleine : le dégradé en background-clip:text sur des lettres
+     inline-block rendait le mot invisible sur Android (v0.57). Le scintillement passe par la luminosité et une lueur. */
+  .label :global(.term.gold) { color: #c98a0e; text-shadow: 0 1px 0 rgba(110, 70, 10, .35), 0 0 10px rgba(240, 198, 74, .45); animation: shimmer 2.2s ease-in-out infinite; }
   .glint { position: absolute; width: 10px; height: 10px; pointer-events: none; animation: glint 1.9s ease-in-out infinite; }
   .glint::before, .glint::after { content: ''; position: absolute; left: 50%; top: 50%; background: #fff6c8; border-radius: 2px; box-shadow: 0 0 6px #ffd96a; }
   .glint::before { width: 2px; height: 10px; margin: -5px 0 0 -1px; }
@@ -126,10 +126,9 @@
   @keyframes glint { 0%, 100% { transform: scale(0) rotate(0); opacity: 0; } 45% { transform: scale(1) rotate(45deg); opacity: 1; } 70% { transform: scale(.4) rotate(90deg); opacity: .4; } }
   :global(.reduce-motion) .glint { animation: none; opacity: 0; }
   @media (prefers-reduced-motion: reduce) { .glint { animation: none; opacity: 0; } }
-  .label :global(.term.gold .lt) { background: inherit; -webkit-background-clip: text; background-clip: text; }
-  :global(.reduce-motion) .label :global(.term.gold) { animation: none; background-position: 50% 0; }
-  @keyframes shimmer { from { background-position: 120% 0; } to { background-position: -130% 0; } }
-  @media (prefers-reduced-motion: reduce) { .label :global(.term.gold) { animation: none; background-position: 50% 0; } }
+  :global(.reduce-motion) .label :global(.term.gold) { animation: none; }
+  @keyframes shimmer { 0%, 100% { filter: brightness(1); } 50% { filter: brightness(1.28) saturate(1.1); } }
+  @media (prefers-reduced-motion: reduce) { .label :global(.term.gold) { animation: none; } }
   .label { padding-left: 40px; font-size: 22px; line-height: 1.15; font-weight: 700; color: var(--text); font-family: var(--font-title); }
   ol { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
   li { position: relative; display: flex; align-items: center; gap: 14px; min-height: 36px; }

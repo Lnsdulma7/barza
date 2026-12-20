@@ -28,7 +28,7 @@
   const tl = new Timeline()
   const deux = jours > 1
   const xp = xpLive()
-  const week = $derived(semaineRecente(new Date(), $xp?.days ?? new Map(), $xp?.streak.frozenDays ?? []))
+  const week = $derived(semaineRecente(new Date(), $xp?.days ?? new Map(), $xp?.streak.frozenDays ?? [], $xp?.goal))
   let num = $state(streak - 1)
   let warm = $state(false)
   let live = $state(false) // flamme qui vit à nouveau (après l'éclat)

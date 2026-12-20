@@ -8,7 +8,7 @@
   import { liveQuery } from 'dexie'
   import { newStartedToday, queueStats } from '../../engine/queue'
   import { loadReviewContext } from '../../db/review-data'
-  import { dayKey, STREAK_MIN_XP } from '../../engine/xp'
+  import { dayKey } from '../../engine/xp'
   import { BONUS, bonusOfDay } from '../../engine/bonus'
   import { bonusDone } from '../../db/hearts-data'
   import { allySprite, bossSprite } from '../voyage/assets'
@@ -110,6 +110,7 @@
   let jourSub = $derived([counts.due ? `${Math.min(counts.due, JOUR_DUE_MAX)} à revoir` : '', `${JOUR_NEW} mots`].filter(Boolean).join(' · '))
   let today = $derived($xp?.today ?? 0)
   let goal = $derived($xp?.goal ?? 400)
+  let streakMin = $derived($xp?.streakMin ?? 200)
   let reached = $derived(today >= goal)
   let streak = $derived($xp?.streak)
   let gels = $derived(streak ? streak.freezes + streak.boughtLeft : 0)
@@ -135,26 +136,29 @@
   // session finie : « terminée » se dore et Barza claque du bec, une fois.
   let homeEl = $state<HTMLElement>()
   let greetEl = $state<HTMLElement>()
-  let animated = false
+  let cheminReady = $derived(!!$chemin)
+  // Le chemin peut d'abord répondre avec l'ancienne valeur (retour d'une session : la base vient d'être mise à jour, l'écran
+  // affiche un instant l'étape d'avant). On rejoue donc le déclenchement à chaque changement d'étape, en annulant l'essai précédent.
   $effect(() => {
-    if (animated || !homeEl || !greetEl || !$chemin || pause) return
-    animated = true
+    if (!homeEl || !greetEl || !cheminReady || pause) return
     const root = homeEl
     const st = step
+    let cancelled = false
     void (async () => {
       await apresPages()
-      if (off) return
+      if (off || cancelled) return
       let salue = false
       if (greetEl && premiereFois(`barza.accueil.salut.${day}`)) { salue = true; await salut(greetEl) }
-      if (off) return
+      if (off || cancelled) return
       if (st === 'fini') {
         const label = root.querySelector<HTMLElement>('.fil .label')
-        if (label && !dejaVu(`barza.accueil.fini.${day}`)) { await quandVisible(label); if (!off && premiereFois(`barza.accueil.fini.${day}`)) void termine(label) }
+        if (label && !dejaVu(`barza.accueil.fini.${day}`)) { await quandVisible(label); if (!off && !cancelled && premiereFois(`barza.accueil.fini.${day}`)) void termine(label) }
       } else if (premiereFois(`barza.accueil.cta.${day}.${st}`)) {
         const cta = root.querySelector<HTMLElement>('.fil li.cur .cta:not(.bonus):not(.duel)')
-        if (cta) { if (!salue) await quandVisible(cta); if (!off) void grosCta(cta) }
+        if (cta) { if (!salue) await quandVisible(cta); if (!off && !cancelled) void grosCta(cta) }
       }
     })()
+    return () => { cancelled = true }
   })
   let off = false
   onDestroy(() => { off = true })
@@ -186,7 +190,7 @@
     : nudge ? [nudge.ro, nudge.fr]
     : reached ? ['Gata pe azi!', 'C’est bon pour aujourd’hui !']
     : menu ? [`${menu.fete.salut.ro}`, menu.fete.salut.fr]
-    : frost && today === 0 ? ['Flacăra doarme.', '100 XP et elle repart.']
+    : frost && today === 0 ? ['Flacăra doarme.', `${streakMin} XP et elle repart.`]
     : notice === 'perdue' ? ['Bine ai revenit!', 'Content de te revoir !']
     : today > 0 ? ['Hai, încă puțin!', 'Allez, encore un peu !']
     : ['Hai, începem!', 'Allez, on commence !'],
@@ -267,7 +271,7 @@
     <div class="notice" role="status">
       {#if notice === 'perdue'}
         <span class="n-txt"><span class="n-t">Nouvelle série, c’est reparti</span>
-          <span class="muted s13">Ton record reste à {streak.record} jour{streak.record > 1 ? 's' : ''}. La série se valide dès {STREAK_MIN_XP} XP, et un gel se gagne au 7e jour.</span></span>
+          <span class="muted s13">Ton record reste à {streak.record} jour{streak.record > 1 ? 's' : ''}. La série se valide dès {streakMin} XP, et un gel se gagne au 7e jour.</span></span>
       {/if}
       <button class="n-close" aria-label="Fermer" onclick={closeNotice}>×</button>
     </div>
@@ -304,7 +308,7 @@
     </button>
     <CarteJeu compact />
   {:else}
-    <FeuDeCamp {today} {goal} {reached} {bubble} festive={!!menu} streakText={streak?.todayValidated ? 'Série validée aujourd’hui' : `Série validée dès ${STREAK_MIN_XP} XP`} />
+    <FeuDeCamp {today} {goal} {reached} {bubble} festive={!!menu} streakText={streak?.todayValidated ? 'Série validée aujourd’hui' : `Série validée dès ${streakMin} XP`} />
 
     {#if $chemin}
       <FilDuJour state={$chemin.state} {step} sub={jourSub} jour={jourCta} fete={menuFil}

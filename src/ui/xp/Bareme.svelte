@@ -42,7 +42,7 @@
         {/each}
       </div>
     {/each}
-    <p class="muted intro">Objectif du jour : la somme de l’XP de la journée. La série se valide dès 100 XP ; un gel se gagne tous les 7 jours de série (2 au plus) et protège tout seul un jour manqué.</p>
+    <p class="muted intro">Objectif du jour : la somme de l’XP de la journée. La série se valide à la moitié de l’objectif du jour ; un gel se gagne tous les 7 jours de série (2 au plus) et protège tout seul un jour manqué.</p>
   </div>
 </div>
 

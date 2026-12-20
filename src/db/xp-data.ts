@@ -5,7 +5,7 @@ import { startOfDay } from '../engine/queue'
 import { isMastered, skillId } from '../engine/skills'
 import { SKILL_MASTERED_DAYS } from '../engine/skills'
 import {
-  attemptEvent, computeStreak, conjTenseOf, dayKey, goalXp, groupByDay, reviewEvent, scoreDay, totalXp,
+  attemptEvent, computeStreak, conjTenseOf, dayKey, goalXp, groupByDay, streakMinXp, reviewEvent, scoreDay, totalXp,
   XP_RULES_VERSION, type StreakState, type XpAward, type XpEvent,
 } from '../engine/xp'
 import { State } from '../engine/srs'
@@ -97,6 +97,8 @@ export interface XpContext {
   total: number
   today: number
   goal: number
+  /** XP du jour qui valident la série (moitié de l'objectif). */
+  streakMin: number
   todayAwards: XpAward[]
   /** Bonus du jour (rappels de leçon), hors réponses. */
   todayBonuses: XpEntry[]
@@ -127,5 +129,6 @@ export async function loadXpContext(now = new Date(), base: BarzaDB = db): Promi
   days.set(dayKey(now), today)
   // Gels achetés en boutique (lignes `lei:achat` de l'objet « gel »), par jour d'achat.
   const bought = entries.filter((e) => e.reason === 'lei:achat' && e.itemId === 'gel').map((e) => dayKey(e.at))
-  return { total, today, goal: goalXp({ ...DEFAULT_PROFILE, ...profile }), todayAwards, todayBonuses, streak: computeStreak(days, now, undefined, bought), days }
+  const goal = goalXp({ ...DEFAULT_PROFILE, ...profile })
+  return { total, today, goal, streakMin: streakMinXp(goal), todayAwards, todayBonuses, streak: computeStreak(days, now, (k) => streakMinXp(goal, k), bought), days }
 }

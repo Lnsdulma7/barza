@@ -1,6 +1,5 @@
 <script lang="ts">
   // Fil d'Ariane de la semaine de série : coffres des jours 2 à 6, puis le grand coffre du jour 7. Le jour d'aujourd'hui est cerclé.
-  // Un jour raté remet le fil au début ; un gel le protège (dit sans reproche).
   import { objetIcon } from '../coeurs/store'
 
   /** `pos` : place d'aujourd'hui dans la semaine (2 à 7). `ouvert` : le coffre d'aujourd'hui est ouvert. */
@@ -21,7 +20,6 @@
     </div>
   {/each}
 </div>
-<p class="note">Un jour raté : le fil reprend au coffre 1. Un gel le protège.</p>
 
 <style>
   .trail { position: relative; width: 100%; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); align-items: start; padding-top: 6px; }

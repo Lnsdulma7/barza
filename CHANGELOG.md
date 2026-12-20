@@ -1,12 +1,12 @@
 # Changelog
 
-## 0.58.1 — 2026-12-20
+## 0.60.0 — 2026-12-20
 
 Moins de saccades sur l'accueil et le Jeu du jour.
 
 - Les petits ruisseaux et traits de vent des scènes (Vulpița et accueil) étaient animés par un tracé qui obligeait à redessiner toute la scène à chaque image ; ils glissent maintenant en transparence/déplacement, sans changer l'aspect
 
-## 0.58.0 — 2026-12-20
+## 0.60.0 (suite) — 2026-12-20
 
 Cartes vives, explosions de papier et Braise teintée (choix de Léo : Supernova, Collision, V2 blanc et or, dos D1, flamme F1, note de verre S1).
 
@@ -15,6 +15,25 @@ Cartes vives, explosions de papier et Braise teintée (choix de Léo : Supernova
 - **Son d'une paire** : une seule note de verre douce, plus haute à chaque paire (le final et le « Bravo » gardent leur musique)
 - **Braise des boutons** : la flamme prend la teinte du bouton (vert clair lumineux pour « Entrer » du Jeu du jour, lilas pour le bonus, or pour le coffre, etc.) ; les boutons rouges gardent la Braise orange
 - Animations réduites : plus aucune explosion ni mouvement, seulement les couleurs et le son
+
+## 0.59.0 — 2026-12-20
+
+- **Page d'encouragement « Le cri »** (animation n° 13 de la planche origami, choisie par Léo) : fond orange-rouge à rayons qui tournent, Barza origami fonce vers l'écran, « HAI ! » éclate avec éclair, onde de choc et secousse, piste d'arrivée qui se remplit. Même son, mêmes règles (une fois par session, aucun gain). Animations réduites : page fixe
+
+## 0.58.0 — 2026-12-20
+
+Corrections de la session du jour, des séries et des gels.
+
+- **Série validée à la moitié de l'objectif** : 200 → 100, 400 → 200, 600 → 300, 900 → 450 (les jours passés gardent l'ancien seuil de 100 XP, aucune série existante n'est cassée). La page « La flamme » s'ouvre dès que le seuil est atteint, même si tu quittes l'exercice avant la fin
+- **Gel** : explication réduite à l'essentiel, bouton « Geler ma série · 300 lei » pour acheter un gel directement
+- **Page coffre ouvert** : plus d'explication sur le fonctionnement des séries
+- **« terminée » doré** de la session du jour de nouveau lisible sur Android ; pastille « Objectif atteint » plus contrastée
+- **Quiz** : « Rattrapage 1/2 » au lieu d'un compteur bloqué à 10/10 pendant les deuxièmes essais ; après le bilan du quiz du jour, retour à l'accueil
+- **Accueil** : l'animation du bouton Apprendre puis Quiz se joue aussi au retour d'une session (l'écran lisait d'abord l'ancienne étape) ; lien « Calendrier des fêtes » dans le calendrier de série et sous la prochaine fête
+- **Objets pendant un exercice** : un toucher ouvre une courte fiche (effet, « Utiliser », croix)
+- **Défis d'alliés** : seulement après le mini duel du jour
+- **Badge débloqué** : animation (médaille, lueur, confettis, fanfare) quand il est à l'écran
+- **Mini duel** : la musique « Hora espiègle » accompagne l'apparition
 
 ## 0.57.0 — 2026-12-19
 

@@ -23,6 +23,7 @@
     </span>
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
   </a>
+  <a class="cal" use:reveal href="#/profil/fetes">Voir le calendrier des fêtes</a>
 {/if}
 
 <style>
@@ -32,5 +33,6 @@
   .t { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
   .t b { font-family: var(--font-title); font-size: 20px; }
   .t i { font-style: normal; font-size: 14px; color: var(--ocre); }
+  .cal { align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 600; color: var(--text); }
   .s { font-size: 13.5px; color: var(--text-2); }
 </style>

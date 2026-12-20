@@ -6,6 +6,7 @@ import type { BonusApparition, DuelApparition } from '../../engine/duel'
 import { audioContext, haptic } from '../sfx'
 import { db, DEFAULT_SETTINGS } from '../../db/db'
 import { ouvertureFinie } from '../splash/fin'
+import { startBossMusic, stopBossMusic } from '../bossMusic'
 
 const still = () => document.documentElement.classList.contains('reduce-motion') || matchMedia('(prefers-reduced-motion: reduce)').matches
 const wait = (ms: number) => new Promise((r) => setTimeout(r, ms))
@@ -88,6 +89,8 @@ export async function playDuel(kind: DuelApparition, els: { card: HTMLElement; d
     return
   }
   const ov = layer()
+  // Musique du mini boss (« Hora espiègle », validée) dès l'apparition ; elle s'efface à la fin de l'animation.
+  void startBossMusic('apprendre')
   try {
     if (kind === 'irruption') {
       const br = boss.getBoundingClientRect()
@@ -172,6 +175,7 @@ export async function playDuel(kind: DuelApparition, els: { card: HTMLElement; d
     }
     await wait(450)
   } finally {
+    stopBossMusic(0.9)
     ov.remove()
     show(card, dot)
   }

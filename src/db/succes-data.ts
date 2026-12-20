@@ -6,7 +6,7 @@ import { bossAchievement } from '../engine/boss'
 import { isMastered } from '../engine/skills'
 import { State } from '../engine/srs'
 import { achievementId, countCatchUps, isMartie, mesure, LEI_NIVEAU, longestRun, newBadges, SUCCES, type Badge, type SuccesStats } from '../engine/succes'
-import { dayKey, groupByDay, scoreDay, STREAK_MIN_XP } from '../engine/xp'
+import { dayKey, groupByDay, scoreDay, streakMinXp } from '../engine/xp'
 import { loadConjSettings } from './conj-data'
 import { db, type BarzaDB } from './db'
 import { loadGrammarContext } from './grammar-data'
@@ -28,7 +28,7 @@ export async function computeStats(now = new Date(), base: BarzaDB = db): Promis
     loadConjSettings('sprintRecord', { best: 0 }, base),
   ])
   const ids = new Set(achievements.map((a) => a.id))
-  const validated = [...xp.days].filter(([, v]) => v >= STREAK_MIN_XP).map(([d]) => d)
+  const validated = [...xp.days].filter(([d, v]) => v >= streakMinXp(xp.goal, d)).map(([d]) => d)
   const byItem = new Map<string, typeof cards>()
   for (const c of cards) byItem.set(c.itemId, [...(byItem.get(c.itemId) ?? []), c])
   const sessions = log.filter((e) => e.reason === 'lei:session')

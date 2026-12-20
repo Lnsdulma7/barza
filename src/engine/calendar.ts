@@ -79,6 +79,7 @@ export function monthDays(
   activity: Map<string, DayActivity>,
   frozen: Set<string>,
   planned: Map<string, number>,
+  minOf: (key: string) => number = () => STREAK_MIN_XP,
 ): CalendarDay[] {
   const today = dayKey(now)
   const out: CalendarDay[] = []
@@ -89,7 +90,7 @@ export function monthDays(
     out.push({
       date: d,
       key,
-      state: future ? 'vide' : dayState(key, act?.xp, frozen),
+      state: future ? 'vide' : dayState(key, act?.xp, frozen, minOf(key)),
       today: key === today,
       future,
       planned: key >= today ? planned.get(key) ?? 0 : 0,

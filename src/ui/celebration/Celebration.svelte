@@ -29,7 +29,7 @@
   let streak = $derived($xp?.streak.streak ?? 1)
   let goal = $derived($xp?.goal ?? 0)
   let xpToday = $derived($xp?.today ?? 0)
-  let week = $derived(semaineRecente(now, $xp?.days ?? new Map(), $xp?.streak.frozenDays ?? []))
+  let week = $derived(semaineRecente(now, $xp?.days ?? new Map(), $xp?.streak.frozenDays ?? [], $xp?.goal))
   let msg = $derived(serieMessage(streak))
   let coffre = $derived(coffreDuJour(streak))
   let chestKey = $derived(coffre.kind === 'petit' ? chestKeyJour(today) : coffre.kind === 'grand' ? chestKeySerie(today) : undefined)
