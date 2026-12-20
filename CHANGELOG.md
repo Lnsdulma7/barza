@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.61.0 — 2026-12-20
+
+Nouvel accueil « bento » (maquette validée par Léo) : la session du jour passe en tête, la scène de Barza juste dessous.
+
+- **Carte « Session du jour »** : un seul bloc rouge avec la durée de toute la session (≈ 9 min) à côté du titre, une jauge de 3 traits lumineux (un par étape), le nom de l'étape (Vocabulaire, Grammaire et conjugaison, Synthèse), le détail (« 3 mots à revoir + 5 nouveaux ») et trois puces d'étapes. Une fois la session faite, le bloc devient vert « Session accomplie »
+- Les étapes ne sont plus cliquables une par une : le bloc lance l'étape en cours (Apprendre et Réviser restent dans la barre du bas)
+- La scène de Barza passe sous la carte, son ciel vide est rogné
+- **Jeu du jour** : « Gagne ❤ chaque jour » avec le vrai cœur à la place du mot (carte, bouton compact et état « gagné »)
+- Pas encore là (versions multilingues) : sélecteur de langue, carte Parler avec l'IA, niveau par compétence
+
 ## 0.60.0 — 2026-12-20
 
 Moins de saccades sur l'accueil et le Jeu du jour.

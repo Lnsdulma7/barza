@@ -10,8 +10,8 @@
   import { objetIcon } from '../coeurs/store'
 
   type Cta = { t: string; s: string; go: () => void }
-  let { state: cs, step, sub, jour, apprendre, quiz, bonus, duel, fete }: {
-    state: CheminState; step: CheminStep; sub: string
+  let { state: cs, step, jour, apprendre, quiz, bonus, duel, fete }: {
+    state: CheminState; step: CheminStep
     /** Menu de fête (v0.36, C2) : les 3 étapes prennent les couleurs et les mots de la fête. `t`/`s`/`short` : textes des 3 étapes. */
     fete?: { icone: string; vars: string; k: string[]; t: (string | undefined)[]; s: (string | undefined)[]; short: (string | undefined)[] }
     jour: Cta; apprendre: () => void; quiz: () => void
@@ -32,7 +32,7 @@
     if (played) return
     if (bonus?.appear && bonusCard && bonusDot) {
       played = true
-      void playBonus(bonus.appear, { card: bonusCard, dot: bonusDot, from: bonusDot.closest('ol')?.children[2]?.querySelector('.dot') as HTMLElement | null, ally: bonusAlly }, (k) => void apparitionSound(k))
+      void playBonus(bonus.appear, { card: bonusCard, dot: bonusDot, from: null, ally: bonusAlly }, (k) => void apparitionSound(k))
     } else if (duel?.appear && duelCard && duelDot && duelBoss && duelTitle) {
       played = true
       if (duel.appear === 'secousse') void shakeCard(duelCard)
@@ -42,40 +42,46 @@
   const GLINTS = [[18, -2], [62, 4], [100, -6], [40, 22], [86, 24]]
   const ORDER: CheminStep[] = ['jour', 'apprendre', 'quiz']
   let cur = $derived(step === 'fini' ? 3 : ORDER.indexOf(step))
+  // Wording validé le 2026-12-20 (W1) : des noms de matière, universels ; le temps est celui de TOUTE la session.
+  const TITRES = ['Vocabulaire', 'Grammaire et conjugaison', 'Synthèse']
   let steps = $derived([
-    { t: fete?.t[0] ?? jour.t, s: fete?.s[0] ?? jour.s, go: jour.go },
-    { t: fete?.t[1] ?? 'Apprendre', s: fete?.s[1] ?? (cs.apprendre >= 1 ? `Conjugaison · ${Math.min(cs.apprendre, CHEMIN_APPRENDRE)}/${CHEMIN_APPRENDRE}` : `Grammaire puis conjugaison · 0/${CHEMIN_APPRENDRE}`), go: apprendre },
-    { t: fete?.t[2] ?? 'Quiz mélangé', s: fete?.s[2] ?? '10 questions', go: quiz },
+    { t: fete?.t[0] ?? TITRES[0], s: fete?.s[0] ?? jour.s, go: jour.go },
+    { t: fete?.t[1] ?? TITRES[1], s: fete?.s[1] ?? `${Math.min(cs.apprendre, CHEMIN_APPRENDRE)} sur ${CHEMIN_APPRENDRE} leçons faites`, go: apprendre },
+    { t: fete?.t[2] ?? TITRES[2], s: fete?.s[2] ?? '10 questions sur les notions du jour', go: quiz },
   ])
-  // Hors étape en cours : texte court.
-  const short = (i: number) => fete?.short[i] ?? (i === 0 ? sub : i === 1 ? 'grammaire + conjugaison' : '10 questions')
+  // Jauge en 3 traits lumineux : un trait par étape ; l'étape en cours se remplit avec les leçons faites (au moins un éclat).
+  let fill = $derived([0, 1, 2].map((i) => (i < cur ? 100 : i === cur ? (i === 1 ? Math.max(14, Math.round((100 * Math.min(cs.apprendre, CHEMIN_APPRENDRE)) / CHEMIN_APPRENDRE)) : 14) : 0)))
+  let fini = $derived(cur >= 3)
 </script>
 
 <section class="fil" aria-label="Session du jour" style={fete?.vars}>
-  <span class="fil-ligne" aria-hidden="true"></span>
-  <span class="label"><span class="fl1"><Lettres t="Session du jour" /></span>{#if cur >= 3}<span class="term gold"><Lettres t=" · terminée" />{#each GLINTS as g, i}<i class="glint" style="left:{g[0]}%;top:{g[1]}px;animation-delay:{i * 0.38}s" aria-hidden="true"></i>{/each}</span>{/if}</span>
   <ol>
-    {#each steps as st, i}
-      <li class:done={i < cur} class:cur={i === cur} aria-current={i === cur ? 'step' : undefined}>
-        <span class="dot" aria-hidden="true">
-          {#if i < cur}
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1c140c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>
-          {:else}{i + 1}{/if}
-        </span>
-        {#if i === cur}
-          <button class="cta braise" data-snd="emerveil" class:fete={!!fete} onclick={st.go}>
-            <span class="c-txt">{#if fete}<span class="c-k fk">{fete.k[i]}</span>{/if}<span class="c-t">{st.t}</span><span class="c-s">{st.s}</span></span>
-            {#if fete}<img class="f-ic" src={fete.icone} alt="" width="40" height="40" />{/if}
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </button>
+    <li class="cur sess-li">
+      <div class="sess" class:fini class:fete={!!fete}>
+        {#snippet corps()}
+          <span class="label"><span class="fl1"><Lettres t="Session du jour" /></span>{#if fini}<span class="term gold"><Lettres t=" · terminée" />{#each GLINTS as g, i}<i class="glint" style="left:{g[0]}%;top:{g[1]}px;animation-delay:{i * 0.38}s" aria-hidden="true"></i>{/each}</span>{:else}<span class="tm"> · ≈ 9 min</span>{/if}</span>
+          <span class="gauge" aria-hidden="true">{#each fill as f}<span><i class:cur={f > 0 && f < 100} style="width:{f}%"></i></span>{/each}</span>
+          {#if fini}
+            <span class="c-t">Session accomplie</span>
+            <span class="c-s">{bonus && !bonus.done ? 'Un jeu bonus t’attend juste en dessous.' : 'À demain pour la suite.'}</span>
+          {:else}
+            {#if fete}<span class="c-k fk">{fete.k[cur]}</span>{/if}
+            <span class="c-t">{steps[cur].t}</span>
+            <span class="c-s">{steps[cur].s}</span>
+          {/if}
+          <span class="chips3" aria-hidden="true">{#each TITRES as t, i}<span class:on={i === cur} class:ok={i < cur || fini}>{i < cur || fini ? '✓ ' : ''}{t === 'Grammaire et conjugaison' ? 'Grammaire' : t}</span>{/each}</span>
+        {/snippet}
+        {#if fini}
+          <div class="cta fin">{@render corps()}</div>
         {:else}
-          <button class="row" onclick={st.go}>
-            {#if i < cur}<span class="r-t done-t">{st.t}</span><span class="vh"> (fait)</span>
-            {:else}<span class="r-t">{st.t}</span><span class="r-s">{` · ${short(i)}`}</span>{/if}
+          <button class="cta braise" data-snd="emerveil" onclick={steps[cur].go} aria-label="{steps[cur].t} : {steps[cur].s}. Étape {cur + 1} sur 3.">
+            {@render corps()}
+            {#if fete}<img class="f-ic" src={fete.icone} alt="" width="40" height="40" />{/if}
+            <span class="go" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </button>
         {/if}
-      </li>
-    {/each}
+      </div>
+    </li>
     {#if cur >= 3 && bonus}
       <li class="cur bonus-li">
         <span class="dot star" aria-hidden="true" bind:this={bonusDot}>
@@ -114,7 +120,6 @@
 
 <style>
   .fil { position: relative; display: flex; flex-direction: column; gap: 10px; }
-  .fil-ligne { position: absolute; left: 12px; top: 34px; bottom: 16px; width: 3px; background-image: linear-gradient(180deg, var(--ocre) 55%, transparent 0); background-size: 3px 9px; opacity: .55; }
   .label :global(.term) { display: inline-block; position: relative; }
   /* « terminée » en or qui scintille en continu (choix de Léo). Couleur pleine : le dégradé en background-clip:text sur des lettres
      inline-block rendait le mot invisible sur Android (v0.57). Le scintillement passe par la luminosité et une lueur. */
@@ -129,7 +134,33 @@
   :global(.reduce-motion) .label :global(.term.gold) { animation: none; }
   @keyframes shimmer { 0%, 100% { filter: brightness(1); } 50% { filter: brightness(1.28) saturate(1.1); } }
   @media (prefers-reduced-motion: reduce) { .label :global(.term.gold) { animation: none; } }
-  .label { padding-left: 40px; font-size: 22px; line-height: 1.15; font-weight: 700; color: var(--text); font-family: var(--font-title); }
+  .label { font-size: 13px; line-height: 1.2; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #ffd9d3; }
+  .label .tm { font-weight: 700; opacity: .9; }
+  /* Carte « Session du jour » (accueil Storklang, VALIDÉE le 2026-12-20) : un seul bloc, jauge à 3 traits lumineux, étapes en puces. */
+  .sess-li { display: block; min-height: 0; }
+  .sess .cta { display: flex; flex-direction: column; align-items: stretch; gap: 4px; width: 100%; padding: 16px 18px 16px; border-radius: 22px; background: var(--accent-btn); color: #fff; box-shadow: 0 4px 0 color-mix(in srgb, var(--accent-btn) 70%, #000); text-align: left; position: relative; }
+  .sess .cta:active { box-shadow: none; transform: translateY(3px); }
+  .sess.fete .cta { background: var(--fc1, var(--accent-btn)); box-shadow: 0 4px 0 var(--fc1d, rgba(0,0,0,.3)); }
+  .sess.fini .cta { background: #3f7a45; box-shadow: 0 4px 0 #2c5b30; transform: none; }
+  .sess.fini .label { color: #d6f0d0; }
+  .sess .c-t { font-size: 23px; padding-right: 56px; margin-top: 4px; }
+  .sess .c-s { padding-right: 56px; }
+  .sess .go { position: absolute; right: 16px; top: 16px; width: 44px; height: 44px; border-radius: 999px; background: #fff; color: var(--accent-btn); display: grid; place-items: center; }
+  .sess.fete .go { color: var(--fc1, var(--accent-btn)); }
+  .sess .f-ic { position: absolute; right: 18px; bottom: 56px; }
+  .gauge { display: flex; gap: 6px; margin: 8px 0 2px; padding-right: 56px; }
+  .gauge > span { flex: 1; height: 9px; border-radius: 999px; background: rgba(255,255,255,.22); overflow: hidden; position: relative; }
+  .gauge i { position: absolute; inset: 0 auto 0 0; border-radius: 999px; background: linear-gradient(90deg, #ffb347, #ffd66b 60%, #fff4c2); box-shadow: 0 0 10px #ffcf5c, 0 0 18px rgba(255,155,61,.6); }
+  .gauge i.cur { background: linear-gradient(90deg, #ff8a3a, #ffc24d, #fff1b0); animation: lueur 1.8s ease-in-out infinite; }
+  @keyframes lueur { 50% { filter: brightness(1.25); } }
+  :global(.reduce-motion) .gauge i.cur { animation: none; }
+  @media (prefers-reduced-motion: reduce) { .gauge i.cur { animation: none; } }
+  .chips3 { display: flex; gap: 6px; margin-top: 12px; }
+  .chips3 > span { flex: 1; text-align: center; white-space: nowrap; font-size: 12px; font-weight: 700; background: rgba(255,255,255,.18); border-radius: 10px; padding: 7px 4px; }
+  .chips3 > span.on { background: #fff; color: var(--accent-btn); }
+  .sess.fete .chips3 > span.on { color: var(--fc1, var(--accent-btn)); }
+  .chips3 > span.ok { opacity: .85; }
+  .sess.fini .chips3 > span.on { background: rgba(255,255,255,.18); color: inherit; }
   ol { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
   li { position: relative; display: flex; align-items: center; gap: 14px; min-height: 36px; }
   .dot { width: 26px; height: 26px; flex: none; box-sizing: border-box; border-radius: 999px; display: grid; place-items: center; font-size: 12px; font-weight: 700;

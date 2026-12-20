@@ -3,7 +3,7 @@
   import { minigameAvailable } from '../../engine/hearts'
   import { gameOfDay, ruleOfDay } from '../../engine/minijeu'
   import { dayKey } from '../../engine/xp'
-  import { heartsLive } from '../coeurs/store'
+  import { heartsLive, objetIcon } from '../coeurs/store'
   import { vulpita } from './assets'
 
   let { compact = false }: { compact?: boolean } = $props()
@@ -17,7 +17,7 @@
 
 {#if compact}
   <a class="btn secondary block cmp" href="#/accueil/jeu">
-    <img class="px" src={vulpita('contente')} alt="" width="26" height="28" />Jeu du jour · +1 cœur
+    <img class="px" src={vulpita('contente')} alt="" width="26" height="28" />Jeu du jour · +1 <img class="px" src={objetIcon('coeur')} alt="cœur" width="18" height="18" />
   </a>
 {:else}
   <!-- Variante A (choisie par Léo le 2026-12-19) : Vulpița en très grand, son corps chevauche le bord droit du bloc vert. -->
@@ -27,7 +27,7 @@
         <a class="carre braise" style="--braise: var(--vigne-text)" href="#/accueil/jeu" aria-label={`Jeu du jour, ${nom} : ${title}. Un cœur à gagner. Entrer.`}>
           <span class="lb">Jeu du jour · {nom}</span>
           <span class="t">{title}</span>
-          <span class="s">Un cœur à gagner par jour.</span>
+          <span class="s">Gagne <img class="px hrt" src={objetIcon('coeur')} alt="un cœur" width="16" height="16" /> chaque jour.</span>
           <span class="act"><span class="entrer">Entrer
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" /></svg></span></span>
         </a>
@@ -37,7 +37,7 @@
           <span class="lb">Jeu du jour · {nom}</span>
           <span class="t">{title}</span>
           <span class="s">Prochain jeu demain</span>
-          <span class="act"><span class="gagne">✓ Cœur gagné</span></span>
+          <span class="act"><span class="gagne">✓ <img class="px hrt" src={objetIcon('coeur')} alt="Cœur" width="16" height="16" /> gagné</span></span>
         </div>
         <span class="fox" aria-hidden="true"><img src={vulpita('fiere')} alt="" /></span>
       {/if}
@@ -76,4 +76,5 @@
   @container (max-width: 300px) { .t { font-size: 17px; } }
   .cmp { position: relative; display: flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; }
   .px { image-rendering: pixelated; flex: none; }
+  .hrt { vertical-align: -3px; margin: 0 1px; image-rendering: pixelated; }
 </style>
