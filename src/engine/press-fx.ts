@@ -57,3 +57,11 @@ export const GLASS_PARTIALS: readonly (readonly [number, number])[] = [[1, 1], [
 
 /** Vibration des boutons Braise (suit l'interrupteur « Vibrations »). Aucune vibration ailleurs. */
 export const BRAISE_VIBRATION = [18]
+
+/** Gamme pentatonique des paires trouvées (v0.58) : une note de verre de plus en plus haute à chaque paire, rien d'autre. */
+export const PAIRE_NOTES: readonly number[] = [72, 74, 76, 79, 81, 84]
+
+/** La voix de verre de la k-ième paire trouvée (0 = la première) : une seule note, douce et courte. */
+export function pairVoice(k: number): GlassVoice[] {
+  return [{ midi: PAIRE_NOTES[Math.max(0, k) % PAIRE_NOTES.length], at: 0, dur: 0.9, v: 1, attack: 0.06 }]
+}
