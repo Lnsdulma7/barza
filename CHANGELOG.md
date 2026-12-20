@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.60.0 — 2026-12-20
+
+Moins de saccades sur l'accueil et le Jeu du jour.
+
+- Les petits ruisseaux et traits de vent des scènes (Vulpița et accueil) étaient animés par un tracé qui obligeait à redessiner toute la scène à chaque image ; ils glissent maintenant en transparence/déplacement, sans changer l'aspect
+
+## 0.60.0 (suite) — 2026-12-20
+
+Cartes vives, explosions de papier et Braise teintée (choix de Léo : Supernova, Collision, V2 blanc et or, dos D1, flamme F1, note de verre S1).
+
+- **Associe les paires** : cartes blanches qui s'allument en or lumineux au toucher puis passent au vert ; à chaque paire, une « supernova » de papier plié (éclair, onde, rayons, gerbe d'éclats) ; à la dernière, une supernova géante et « Parfait ! » si aucune erreur
+- **Hora perechilor** : dos de carte épuré (corail, un seul pli, petit losange), carte retournée en or lumineux ; les deux cartes d'une paire foncent au centre et se percutent, puis reviennent en vert ; à la fin les cartes foncent toutes ensemble au centre. Correctif : les deux cartes d'une vraie paire ne passent plus brièvement en rouge
+- **Son d'une paire** : une seule note de verre douce, plus haute à chaque paire (le final et le « Bravo » gardent leur musique)
+- **Braise des boutons** : la flamme prend la teinte du bouton (vert clair lumineux pour « Entrer » du Jeu du jour, lilas pour le bonus, or pour le coffre, etc.) ; les boutons rouges gardent la Braise orange
+- Animations réduites : plus aucune explosion ni mouvement, seulement les couleurs et le son
+
 ## 0.59.0 — 2026-12-20
 
 - **Page d'encouragement « Le cri »** (animation n° 13 de la planche origami, choisie par Léo) : fond orange-rouge à rayons qui tournent, Barza origami fonce vers l'écran, « HAI ! » éclate avec éclair, onde de choc et secousse, piste d'arrivée qui se remplit. Même son, mêmes règles (une fois par session, aucun gain). Animations réduites : page fixe

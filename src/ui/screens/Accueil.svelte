@@ -237,7 +237,7 @@
 </script>
 
 {#snippet ruban()}
-    <a class="ruban braise" data-fx="recompense" use:reveal href={`#/profil/coffre/${encodeURIComponent(chest.key)}`}>
+    <a class="ruban braise" style="--braise: var(--ocre)" data-fx="recompense" use:reveal href={`#/profil/coffre/${encodeURIComponent(chest.key)}`}>
       <img src={objetIcon('coffre')} alt="" width="30" height="30" class="px" />
       <span class="r-txt"><b>{inv.coffres.length > 1 ? `${inv.coffres.length} coffres à ouvrir` : `${chest.label} à ouvrir`}</b> <span class="muted">· {chest.origin}</span></span>
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>

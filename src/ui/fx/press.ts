@@ -3,6 +3,7 @@
 // pour que le texte reste lisible ; halo, anneau, braises et facettes vont dans un calque fixe au-dessus de l'app.
 // Le bouton ne reçoit sinon que des animations Web Animations éphémères (transformation, halo), annulées au relâché.
 import { braiseSound, pressKind, type PressKind } from '../../engine/press-fx'
+import { BRAISE_ORIGINE, braisePalette, hasHue, parseRgb, type BraisePalette, type Rgb } from '../../engine/braise-color'
 import { braiseFeedback } from '../sfx'
 import { emerveilFeedback } from '../accueil/sons'
 
@@ -59,7 +60,42 @@ function isFilled(el: HTMLElement): boolean {
   return !(bg === 'transparent' || /rgba\([^)]*,\s*0\)$/.test(bg))
 }
 
-interface Press { el: HTMLElement; kind: PressKind; x: number; y: number; clip?: HTMLSpanElement; anims: Animation[]; sound: 'lecon' | 'recompense' }
+let pctx: CanvasRenderingContext2D | null | undefined
+/** Lit n'importe quelle couleur CSS (color-mix, hsl…) via un canvas d'un pixel. */
+function colorToRgb(str: string): { rgb: Rgb; a: number } | null {
+  const p = parseRgb(str)
+  if (p) return p
+  if (pctx === undefined) pctx = document.createElement('canvas').getContext('2d', { willReadFrequently: true })
+  if (!pctx) return null
+  pctx.clearRect(0, 0, 1, 1)
+  pctx.fillStyle = '#000'
+  pctx.fillStyle = str
+  pctx.fillRect(0, 0, 1, 1)
+  const d = pctx.getImageData(0, 0, 1, 1).data
+  return { rgb: [d[0], d[1], d[2]], a: d[3] / 255 }
+}
+
+/** Couleur qui donne sa teinte à la flamme : --braise si le bouton la fixe, sinon son fond, le début de son dégradé, son texte. */
+function braiseOf(el: HTMLElement): BraisePalette {
+  try {
+    const cs = getComputedStyle(el)
+    const forced = cs.getPropertyValue('--braise').trim()
+    const cands: string[] = []
+    if (forced) cands.push(forced)
+    cands.push(cs.backgroundColor)
+    const grad = cs.backgroundImage.match(/rgba?\([^)]*\)|#[0-9a-f]{3,8}/i)
+    if (grad) cands.push(grad[0])
+    cands.push(cs.color)
+    for (const c of cands) {
+      const k = colorToRgb(c)
+      if (k && k.a > 0.1 && hasHue(k.rgb)) return braisePalette(k.rgb)
+      if (c === forced && k && k.a > 0.1) return braisePalette(k.rgb)
+    }
+  } catch { /* couleur illisible : Braise d'origine */ }
+  return BRAISE_ORIGINE
+}
+
+interface Press { el: HTMLElement; kind: PressKind; x: number; y: number; clip?: HTMLSpanElement; anims: Animation[]; sound: 'lecon' | 'recompense'; pal: BraisePalette }
 let cur: Press | undefined
 
 function down(p: Press) {
@@ -67,14 +103,15 @@ function down(p: Press) {
   const r = el.getBoundingClientRect()
   if (kind === 'braise' || kind === 'lueur') {
     const strong = kind === 'braise'
+    const P = p.pal
     p.clip = clipBox(el)
     const gl = span(p.clip, {
       left: x - 5 + 'px', top: y - 5 + 'px', width: '10px', height: '10px', borderRadius: '50%',
-      background: strong ? 'radial-gradient(circle,#ffe0b0 0,#ff9a4a 22%,#ff5a2a 48%,transparent 70%)' : 'radial-gradient(circle,rgba(255,150,80,.55),rgba(255,90,40,.25) 45%,transparent 70%)',
+      background: strong ? `radial-gradient(circle,${P.core} 0,${P.mid} 22%,${P.edge} 48%,transparent 70%)` : `radial-gradient(circle,${P.soft[0]},${P.soft[1]} 45%,transparent 70%)`,
     })
     gl.animate([{ transform: 'scale(1)' }, { transform: `scale(${strong ? Math.max(34, r.width / 8) : 8})`, opacity: strong ? 0.85 : 1 }], { duration: strong ? 520 : 220, fill: 'forwards', easing: 'cubic-bezier(.2,.8,.2,1)' })
     p.anims.push(el.animate([{ transform: 'scale(1)' }, { transform: strong ? 'scale(.95)' : 'scale(.96)' }], { duration: 120, fill: 'forwards', easing: 'ease-out' }))
-    if (strong) p.anims.push(el.animate([{ boxShadow: '0 0 0 0 rgba(255,90,40,0)' }, { boxShadow: '0 0 18px 4px rgba(255,110,50,.75), 0 0 46px 10px rgba(255,60,20,.35)' }], { duration: 420, fill: 'forwards' }))
+    if (strong) p.anims.push(el.animate([{ boxShadow: '0 0 0 0 rgba(255,90,40,0)' }, { boxShadow: `0 0 18px 4px ${P.g1}, 0 0 46px 10px ${P.g2}` }], { duration: 420, fill: 'forwards' }))
   } else {
     const rx = ((y / r.height) - 0.5) * -22, ry = ((x / r.width) - 0.5) * 14
     p.anims.push(el.animate([{ transform: 'none' }, { transform: `perspective(500px) rotateX(${rx}deg) rotateY(${ry}deg) scale(.96)` }], { duration: 110, fill: 'forwards', easing: 'ease-out' }))
@@ -83,9 +120,8 @@ function down(p: Press) {
   }
 }
 
-function sparks(r: DOMRect) {
+function sparks(r: DOMRect, cols: readonly string[]) {
   const L = ensureLayer()
-  const cols = ['#ffd27a', '#ff8a3c', '#ff4d2a']
   for (let i = 0; i < 12; i++) {
     const c = cols[i % 3]
     const s = span(L, { left: r.left + r.width * (0.1 + Math.random() * 0.8) + 'px', top: r.top + r.height * (0.3 + Math.random() * 0.4) + 'px', width: '7px', height: '7px', borderRadius: '50%', background: c, boxShadow: '0 0 8px ' + c })
@@ -107,6 +143,7 @@ function facets(el: HTMLElement, r: DOMRect) {
 
 function up(p: Press, inside: boolean) {
   const { el, kind } = p
+  const P = p.pal
   const r = el.getBoundingClientRect()
   p.anims.forEach((a) => a.cancel())
   const clip = p.clip
@@ -118,13 +155,13 @@ function up(p: Press, inside: boolean) {
   if (!inside || kind === 'lueur') return
   if (kind === 'braise') {
     el.animate([
-      { transform: 'scale(.95)', filter: 'brightness(1.5) saturate(1.3)', boxShadow: '0 0 26px 8px rgba(255,120,50,.9)' },
-      { transform: 'scale(1.05)', filter: 'brightness(1.2)', boxShadow: '0 0 40px 14px rgba(255,80,30,.45)', offset: 0.35 },
-      { transform: 'scale(1)', filter: 'none', boxShadow: '0 0 0 0 rgba(255,80,30,0)' },
+      { transform: 'scale(.95)', filter: 'brightness(1.5) saturate(1.3)', boxShadow: `0 0 26px 8px ${P.g3}` },
+      { transform: 'scale(1.05)', filter: 'brightness(1.2)', boxShadow: `0 0 40px 14px ${P.g4}`, offset: 0.35 },
+      { transform: 'scale(1)', filter: 'none', boxShadow: '0 0 0 0 transparent' },
     ], { duration: 560, easing: 'ease-out' })
-    const ring = span(ensureLayer(), { left: r.left + 'px', top: r.top + 'px', width: r.width + 'px', height: r.height + 'px', borderRadius: getComputedStyle(el).borderRadius, boxShadow: '0 0 0 3px #ff7a3c, 0 0 22px 6px rgba(255,90,40,.7)' })
+    const ring = span(ensureLayer(), { left: r.left + 'px', top: r.top + 'px', width: r.width + 'px', height: r.height + 'px', borderRadius: getComputedStyle(el).borderRadius, boxShadow: `0 0 0 3px ${P.ring}, 0 0 22px 6px ${P.g1}` })
     removeAfter(ring.animate([{ transform: 'scale(1)', opacity: 1 }, { transform: 'scale(1.25,1.6)', opacity: 0 }], { duration: 520, easing: 'ease-out' }), ring)
-    sparks(r)
+    sparks(r, P.sparks)
   } else {
     el.animate([
       { transform: 'perspective(500px) rotateX(10deg) scale(.96)' },
@@ -155,7 +192,7 @@ export function installPress(): () => void {
     if (!t) return
     if (cur) up(cur, false)
     const r = t.el.getBoundingClientRect()
-    cur = { ...t, x: e.clientX - r.left, y: e.clientY - r.top, anims: [] }
+    cur = { ...t, x: e.clientX - r.left, y: e.clientY - r.top, anims: [], pal: t.kind === 'braise' ? braiseOf(t.el) : BRAISE_ORIGINE }
     if (!reduced()) down(cur)
   }
   const onUp = (e: PointerEvent) => {

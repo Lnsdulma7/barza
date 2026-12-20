@@ -24,7 +24,7 @@
   <div class="zone">
     <div class="jdj" class:fait={!open}>
       {#if open}
-        <a class="carre braise" href="#/accueil/jeu" aria-label={`Jeu du jour, ${nom} : ${title}. Un cœur à gagner. Entrer.`}>
+        <a class="carre braise" style="--braise: var(--vigne-text)" href="#/accueil/jeu" aria-label={`Jeu du jour, ${nom} : ${title}. Un cœur à gagner. Entrer.`}>
           <span class="lb">Jeu du jour · {nom}</span>
           <span class="t">{title}</span>
           <span class="s">Un cœur à gagner par jour.</span>

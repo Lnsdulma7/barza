@@ -5,7 +5,7 @@ import { db, DEFAULT_SETTINGS } from '../db/db'
 import { confetti, originOf } from './fx/confetti'
 import { CRIS_NOTES } from './cosmetiques'
 import { lookNow } from './look'
-import { BRAISE_VIBRATION, GLASS_PARTIALS, verreChantant, verreTrophee, type BraiseSound, type GlassVoice } from '../engine/press-fx'
+import { BRAISE_VIBRATION, GLASS_PARTIALS, pairVoice, verreChantant, verreTrophee, type BraiseSound, type GlassVoice } from '../engine/press-fx'
 import { BASE_DECAY, BRASS_UNIT, CRIS, HAPTICS, MOTIFS, VIBRATIONS, VIBRATION_CRI, clacks, masterGain, midiToHz, motifDuration, type SfxEvent, type Timbre } from '../engine/sfx-motifs'
 
 export type { SfxEvent }
@@ -429,6 +429,17 @@ export async function braiseFeedback(kind: BraiseSound): Promise<void> {
   if (s.sounds) playGlass(verreChantant(kind))
   if (s.vibrations && typeof navigator !== 'undefined' && navigator.vibrate) {
     try { navigator.vibrate(BRAISE_VIBRATION) } catch { /* vibration refusée */ }
+  }
+}
+
+/** Paire trouvée (Associe les paires, Hora) : une note de verre discrète, plus haute à chaque paire, et le petit tic de vibration. */
+export async function pairFeedback(k: number): Promise<void> {
+  const s = { ...DEFAULT_SETTINGS, ...(await db.settings.get('me')) }
+  await releaseSpeech('paire')
+  if (s.sounds) playGlass(pairVoice(k), 0.16)
+  const pattern = VIBRATIONS.paire
+  if (s.vibrations && pattern && typeof navigator !== 'undefined' && navigator.vibrate) {
+    try { navigator.vibrate(pattern) } catch { /* vibration refusée */ }
   }
 }
 

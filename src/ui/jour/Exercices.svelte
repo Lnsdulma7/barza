@@ -9,7 +9,8 @@
   import { recordJourAnswer } from '../../db/jour-data'
   import { allySprite, speakAlly } from '../voyage/assets'
   import { canSpeak, speakRo, stopSpeech } from '../speech'
-  import { answerFeedback, feedback } from '../sfx'
+  import { answerFeedback, feedback, pairFeedback } from '../sfx'
+  import { centerOf, superFinal, supernova } from '../fx/boom'
   import ComboFete from '../xp/ComboFete.svelte'
   import { isComboMilestone } from '../../engine/praise'
   import { verdictTitle, type Title } from '../../engine/praise'
@@ -50,6 +51,7 @@
   let justFound = $state<number | undefined>(undefined)
   let wrongPair = $state<[number, number] | null>(null)
   let pairMiss = false
+  let pairsEl = $state<HTMLElement | undefined>(undefined)
 
   const SHORT: Record<string, string> = { andrei: 'Andrei', bunica: 'Bunica', cumatra: 'Tania', nicu: 'Nea Nicu', lilia: 'Lilia', nanas: 'Nașul' }
 
@@ -109,6 +111,17 @@
       found = [...found, l]
       left = undefined
       justFound = l
+      // Supernova entre les deux tuiles (v0.58) ; la dernière paire déclenche en plus la supernova géante.
+      const btns = pairsEl?.querySelectorAll<HTMLElement>('.pair')
+      const ta = btns?.[2 * l], tb = btns?.[2 * r + 1]
+      if (ta && tb && pairsEl) {
+        const A = centerOf(ta), B = centerOf(tb)
+        supernova({ x: (A.x + B.x) / 2, y: (A.y + B.y) / 2 }, found.length - 1, pairsEl)
+        if (found.length === ex.pairs.length) {
+          const c = centerOf(pairsEl), perfect = !pairMiss, grid = pairsEl
+          setTimeout(() => superFinal(c, perfect, grid), 650)
+        }
+      }
       setTimeout(() => { if (justFound === l) justFound = undefined }, 900)
       // La voix dit le mot roumain une seule fois, au match (plus au toucher de la tuile).
       // Dernière paire : le son de fin d'exercice passe d'abord, la voix le suit sans être coupée.
@@ -118,7 +131,7 @@
         if (!pairMiss) right++
         await answerFeedback(verdict, title?.tone)
         chrono.take()
-      } else feedback('paire')
+      } else void pairFeedback(found.length - 1)
       speakRo(pair.ro)
       await recordJourAnswer({ itemId: pair.itemId, exercise: 'qcm-ro-fr', correct: true, answer: pair.fr, expected: pair.fr })
     } else {
@@ -193,7 +206,7 @@
 
     {#if ex.kind === 'paires'}
       <p class="muted small13">Touche un mot roumain, puis sa traduction.</p>
-      <div class="pairs">
+      <div class="pairs" bind:this={pairsEl}>
         {#each ex.pairs as p, k}
           {@const r = ex.right[k]}
           <button class="pair" lang="ro" class:ok={found.includes(k)} class:hit={justFound === k} class:sel={left === k} class:ko={wrongPair?.[0] === k}
@@ -268,22 +281,26 @@
   .choice.ko{ background: color-mix(in srgb, var(--accent) 22%, var(--surface)); color: var(--accent-soft); }
   .choice:disabled { cursor: default; }
   .pairs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-  .pair { min-height: 58px; padding: 6px 8px; background: var(--surface); color: var(--text); border: 0; border-radius: 10px; font-size: 15px; font-weight: 600; cursor: pointer; }
-  .pair.sel { background: var(--sel-bg); }
-  .pair.ok { opacity: .45; background: var(--juste-bg); }
-  .pair.ko { background: color-mix(in srgb, var(--accent) 16%, var(--surface-2)); animation: shake .35s; }
-  /* Match réussi : la tuile saute, passe au vert vif, puis s'efface en grisé. */
-  .pair.hit { opacity: 1; animation: hit .9s ease-out; }
+  /* Cartes vives (v0.58, choix de Léo) : blanches au repos, elles s'allument en or au toucher, puis passent au vert à la paire trouvée. */
+  .pair { min-height: 58px; padding: 6px 8px; background: #fffdf8; color: #2a1d16; border: 0; border-radius: 12px; font-size: 15px; font-weight: 700; cursor: pointer; }
+  :global(:root[data-theme="ivoire"]) .pair { box-shadow: inset 0 0 0 1.5px #e3d8c4; }
+  .pair.sel { background: #ffc83d; color: #2a1d16; box-shadow: 0 0 0 3px #ffd96b, 0 0 24px 5px #ffd96b; animation: allume .4s cubic-bezier(.3, 1.6, .5, 1); }
+  .pair.ok { background: #2f5e2c; color: #c6f0b8; box-shadow: none; }
+  :global(:root[data-theme="ivoire"]) .pair.ok { background: #d9f3cb; color: #245c18; box-shadow: none; }
+  .pair.ko { background: #e8574a; color: #fff; box-shadow: none; animation: shake .35s; }
+  /* Match réussi : flash blanc, or lumineux, vert vif, puis le vert posé. */
+  .pair.hit { animation: hit .8s ease-out; }
+  @keyframes allume { 0% { transform: scale(1); filter: brightness(1.8); } 45% { transform: scale(1.08); filter: brightness(1.25); } 100% { transform: scale(1); filter: none; } }
   @keyframes hit {
-    0% { transform: scale(1); background: var(--surface); }
-    25% { transform: scale(1.12) translateY(-4px); background: var(--juste); color: #12200f; box-shadow: 0 0 18px color-mix(in srgb, var(--juste) 60%, transparent); }
-    45% { transform: scale(.96); background: var(--juste); color: #12200f; }
-    65% { transform: scale(1.03); background: color-mix(in srgb, var(--juste) 70%, var(--surface)); color: #12200f; }
-    100% { transform: scale(1); opacity: .45; }
+    0% { transform: scale(1); }
+    18% { transform: scale(1.16); background: #fff; color: #2a1d16; box-shadow: 0 0 0 3px #ffd96b, 0 0 34px 10px #ffd96b; }
+    45% { transform: scale(.95); background: #58b83f; color: #fff; box-shadow: 0 0 22px 6px #58b83f; }
+    80% { background: #58b83f; color: #fff; box-shadow: none; }
+    100% { transform: scale(1); }
   }
   @keyframes shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
-  @media (prefers-reduced-motion: reduce) { .pair.hit, .pair.ko { animation: none; } }
-  :global(.reduce-motion) .pair.hit, :global(.reduce-motion) .pair.ko { animation: none; }
+  @media (prefers-reduced-motion: reduce) { .pair.hit, .pair.ko, .pair.sel { animation: none; } }
+  :global(.reduce-motion) .pair.hit, :global(.reduce-motion) .pair.ko, :global(.reduce-motion) .pair.sel { animation: none; }
   .answer-line { min-height: 100px; border-bottom: 2px solid var(--line); display: flex; flex-wrap: wrap; gap: 8px; align-content: flex-start; padding-bottom: 8px; }
   .tiles { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
   .tile{ min-height: 46px; padding: 0 14px; border-radius: 999px; background: transparent; color: var(--text); border: 1px solid var(--chip-line); font-size: 16px; font-weight: 600; cursor: pointer; box-shadow: none; }
