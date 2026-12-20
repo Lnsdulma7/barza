@@ -4,7 +4,7 @@
   // avant la 1re réponse).
   import { objetIcon } from '../coeurs/store'
   import { look } from '../skins/store'
-  import { count } from '../../engine/objets'
+  import { count, OBJETS, type ObjetId } from '../../engine/objets'
   import { PIMENT_IDS, PIMENT_PLACES, type PimentId, type PimentPlace } from '../../engine/piment'
   import { inventoryLive, type ObjetsSession } from './session.svelte'
   import Pimenter from './Pimenter.svelte'
@@ -42,52 +42,70 @@
   const QUESTION = '[role=radiogroup], .choices, .question, .prompt'
   let pimBtn = $state<HTMLElement>()
 
-  async function lantern(e: Event) {
+  // Toucher un objet ouvre d'abord une courte fiche (ce qu'il fait, « Utiliser », croix pour fermer) : pas d'usage par mégarde.
+  type Usable = 'lanterne' | 'bouclier' | 'fer' | 'epee'
+  let info = $state<{ id: Usable; from: Element } | null>(null)
+  const ask = (id: Usable) => (e: Event) => { info = { id, from: e.currentTarget as Element } }
+  let infoBtn = $state<HTMLButtonElement>()
+  $effect(() => { if (info) infoBtn?.focus({ preventScroll: true }) })
+  const closeInfo = () => (info = null)
+  function useIt() {
+    const i = info
+    info = null
+    if (!i) return
+    if (i.id === 'lanterne') void lantern(i.from)
+    else if (i.id === 'bouclier') void shield(i.from)
+    else if (i.id === 'fer') void fer(i.from)
+    else void sword(i.from)
+  }
+
+  async function lantern(from: Element) {
     if (!qKey || lit || !lanternOk) return
-    const from = e.currentTarget as Element
     const src = $look('lanterne')
     if (await obj.light(qKey)) { void absorb('lanterne', from, QUESTION, src); onlantern?.() }
   }
 
-  async function sword(e: Event) {
+  async function sword(from: Element) {
     if (!qKey || cutting || !onsword) return
     cutting = true
-    const from = e.currentTarget as Element
     const src = $look('epee')
     if (await obj.sword()) { void absorb('epee', from, QUESTION, src); onsword() }
     cutting = false
   }
 
-  async function shield(e: Event) {
-    const from = e.currentTarget as Element
+  async function shield(from: Element) {
     const src = $look('bouclier')
     if (await obj.raiseShield()) void absorb('bouclier', from, HEARTS, src)
   }
 
-  async function fer(e: Event) {
-    const from = e.currentTarget as Element
+  // Le fer s'arme après la fiche ; un fer déjà armé se désarme d'un toucher, sans fiche.
+  async function fer(from: Element) {
     const arming = !obj.s.ferArmed
     await obj.toggleFer()
     const src = $look('fer')
     if (arming && obj.s.ferArmed) void absorb('fer', from, HEARTS, src)
+  }
+  function ferTap(e: Event) {
+    if (obj.s.ferArmed) void fer(e.currentTarget as Element)
+    else info = { id: 'fer', from: e.currentTarget as Element }
   }
 </script>
 
 {#if show}
   <div class="bar" role="toolbar" aria-label="Objets">
     {#if lanternOk}
-      <button class="it" class:on={lit} disabled={!qKey || lit || nL === 0} onclick={lantern} aria-label="Lanterne ({nL}) : un indice">
+      <button class="it" class:on={lit} disabled={!qKey || lit || nL === 0} onclick={ask('lanterne')} aria-label="Lanterne ({nL}) : un indice">
         <img src={$look('lanterne')} alt="" width="26" height="26" /><span class="n">{nL}</span>
       </button>
     {/if}
-    <button class="it" class:on={obj.s.shield} disabled={obj.s.shield || started || nB === 0} onclick={shield} aria-label={obj.s.shield ? 'Bouclier levé' : `Lever le bouclier (${nB})`}>
+    <button class="it" class:on={obj.s.shield} disabled={obj.s.shield || started || nB === 0} onclick={ask('bouclier')} aria-label={obj.s.shield ? 'Bouclier levé' : `Lever le bouclier (${nB})`}>
       <img src={$look('bouclier')} alt="" width="26" height="26" /><span class="n">{nB}</span>
     </button>
-    <button class="it" class:on={obj.s.ferArmed} disabled={nF === 0 && !obj.s.ferArmed} onclick={fer} aria-pressed={obj.s.ferArmed} aria-label="Fer à cheval ({nF}) : {obj.s.ferArmed ? 'armé' : 'armer'}">
+    <button class="it" class:on={obj.s.ferArmed} disabled={nF === 0 && !obj.s.ferArmed} onclick={ferTap} aria-pressed={obj.s.ferArmed} aria-label="Fer à cheval ({nF}) : {obj.s.ferArmed ? 'armé' : 'armer'}">
       <img src={$look('fer')} alt="" width="26" height="26" /><span class="n">{nF}</span>
     </button>
     {#if onsword}
-      <button class="it" disabled={!qKey || nE === 0} onclick={sword} aria-label="Épée ({nE}) : sauter cette question">
+      <button class="it" disabled={!qKey || nE === 0} onclick={ask('epee')} aria-label="Épée ({nE}) : sauter cette question">
         <img src={$look('epee')} alt="" width="26" height="26" /><span class="n">{nE}</span>
       </button>
     {/if}
@@ -103,11 +121,29 @@
     {/if}
   </div>
 {/if}
+{#if info}
+  <div class="scrim" role="presentation" onclick={closeInfo}></div>
+  <div class="info" role="dialog" aria-modal="true" aria-labelledby="objet-info-t" onkeydown={(e) => { if (e.key === 'Escape') closeInfo() }}>
+    <button class="x" aria-label="Fermer" onclick={closeInfo}>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <img src={$look(info.id)} alt="" width="48" height="48" />
+    <b id="objet-info-t">{OBJETS[info.id as ObjetId].nom}</b>
+    <p>{OBJETS[info.id as ObjetId].effet}</p>
+    <button class="btn block" bind:this={infoBtn} onclick={useIt}>Utiliser</button>
+  </div>
+{/if}
 {#if sheet && place}
   <Pimenter {obj} {place} onclose={(l) => { sheet = false; if (l.length) { void absorb(l[0], pimBtn, pimBtn, $look(l[0])); onspice?.(l) } }} />
 {/if}
 
 <style>
+  .scrim { position: fixed; inset: 0; background: rgba(0,0,0,.5); z-index: 40; }
+  .info { position: fixed; left: 16px; right: 16px; bottom: calc(24px + env(safe-area-inset-bottom)); z-index: 41; max-width: 420px; margin: 0 auto; background: var(--surface); border-radius: 18px; padding: 18px 18px 16px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; }
+  .info img { image-rendering: pixelated; }
+  .info b { font: 700 18px var(--font-title); }
+  .info p { margin: 0 0 6px; font-size: 14px; line-height: 1.45; color: var(--text-2); }
+  .info .x { position: absolute; top: 6px; right: 6px; width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; color: var(--text); cursor: pointer; }
   .bar { display: flex; gap: 8px; align-items: center; }
   .it { position: relative; width: 48px; height: 48px; flex: none; display: grid; place-items: center; background: var(--surface); border: 0; border-radius: var(--radius-s); cursor: pointer; padding: 0; }
   .it:disabled { opacity: .4; cursor: default; }

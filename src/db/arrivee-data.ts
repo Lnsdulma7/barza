@@ -3,7 +3,7 @@
 import { arrivees, cartesFaciles, detecterRevanches, motsAppris, THEME_MIN_MOTS, type ArriveeInput, type ArriveePage, type ArriveeTheme } from '../engine/arrivee'
 import { itemStatus } from '../engine/cards-list'
 import { semaineRecente } from '../engine/celebration'
-import { conjTenseOf, dayKey, STREAK_MIN_XP } from '../engine/xp'
+import { conjTenseOf, dayKey, streakMinXp } from '../engine/xp'
 import { themeLabel } from '../engine/quiz'
 import { themeMastery } from '../engine/progress'
 import { slots, type TenseId } from '../engine/conj'
@@ -52,8 +52,8 @@ export async function loadArriveeInput(now = new Date(), base: BarzaDB = db): Pr
     lastActiveDay: days[days.length - 1],
     todayXp: xp.today,
     streak: xp.streak,
-    doneDays: [...xp.days].filter(([, v]) => v >= STREAK_MIN_XP).map(([k]) => k),
-    week: semaineRecente(now, xp.days, xp.streak.frozenDays),
+    doneDays: [...xp.days].filter(([k, v]) => v >= streakMinXp(xp.goal, k)).map(([k]) => k),
+    week: semaineRecente(now, xp.days, xp.streak.frozenDays, xp.goal),
     learned: learned.size,
     maitrises,
     themes,

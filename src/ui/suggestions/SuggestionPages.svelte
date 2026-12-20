@@ -7,6 +7,7 @@
   import { onboarding } from '../onboarding/state.svelte'
   import { readHearts } from '../../db/hearts-data'
   import { loadChemin } from '../../db/jour-data'
+  import { readDuel } from '../../db/duel-data'
   import { loadSignals } from '../../db/suggestions-data'
   import { cheminStep } from '../../engine/jour'
   import { sessionKind } from '../../engine/coeur-pages'
@@ -34,7 +35,7 @@
     const k = onboarding.open ? null : sessionKind(route.tab, route.sub)
     const was = untrack(() => prev)
     prev = k
-    if (was === 'exercice' && k === null) untrack(() => void apresSortie())
+    if ((was === 'exercice' || was === 'jeu') && k === null) untrack(() => void apresSortie())
   })
   $effect(() => {
     const on = () => void essayer()
@@ -55,6 +56,9 @@
       const day = dayKey(new Date())
       const [h, chemin] = await Promise.all([readHearts(), loadChemin()])
       if (cheminStep(chemin) !== 'fini' || h.count <= 0) return
+      // Les défis d'alliés ne viennent qu'après le mini duel du jour (gagné ou joué), jamais avant.
+      const duel = await readDuel()
+      if (!(duel.won || duel.tries > 0)) return
       const memory = read()
       const signals = await loadSignals()
       const r = nextSuggestion(signals, memory, day)

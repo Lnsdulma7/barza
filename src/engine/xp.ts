@@ -50,8 +50,17 @@ export const PRESQUE_MULT = 0.5
 /** Objectif du jour en XP (VALIDÉ : 1 carte de l'ancien objectif = 10 XP). */
 export const GOAL_CHOICES = [200, 400, 600, 900] as const
 export const DEFAULT_GOAL_XP = 400
-/** Un jour compte pour la série dès ce seuil (proposé : ¼ de l'objectif conseillé). */
+/** Ancien seuil fixe de la série (jusqu'au 2026-12-19) : encore utilisé pour les jours passés, afin de ne jamais casser une série existante. */
 export const STREAK_MIN_XP = 100
+/** À partir de ce jour (inclus), la série se valide à la moitié de l'objectif du jour (demande de Léo, 2026-12-20). */
+export const STREAK_CUTOVER = '2026-12-20'
+/** Seuil de série par objectif : 200 → 100, 400 → 200, 600 → 300, 900 → 450. */
+export const STREAK_SEUILS: Record<number, number> = { 200: 100, 400: 200, 600: 300, 900: 450 }
+/** XP à atteindre pour valider la série du jour `key` avec l'objectif `goal`. Sans `key` : aujourd'hui. */
+export function streakMinXp(goal: number, key?: string): number {
+  if (key && key < STREAK_CUTOVER) return STREAK_MIN_XP
+  return STREAK_SEUILS[goal] ?? Math.max(1, Math.round(goal / 2))
+}
 /** Un gel gagné tous les 7 jours de série, 2 en réserve au plus, utilisé automatiquement. */
 export const FREEZE_EVERY = 7
 export const FREEZE_MAX = 2
@@ -318,8 +327,9 @@ function addDays(d: Date, n: number): Date {
  * automatiquement un gel s'il en reste (la série continue sans augmenter), sinon la série repart à zéro.
  * Aujourd'hui, pas encore validé, ne casse jamais la série.
  */
-export function computeStreak(dayXp: Map<string, number>, now: Date, minXp = STREAK_MIN_XP, bought: string[] = []): StreakState {
-  const days = [...dayXp.entries()].filter(([, xp]) => xp >= minXp).map(([k]) => k).sort()
+export function computeStreak(dayXp: Map<string, number>, now: Date, minXp: number | ((key: string) => number) = STREAK_MIN_XP, bought: string[] = []): StreakState {
+  const minOf = typeof minXp === 'function' ? minXp : () => minXp
+  const days = [...dayXp.entries()].filter(([k, xp]) => xp >= minOf(k)).map(([k]) => k).sort()
   const today = dayKey(now)
   // Gels achetés (jour d'achat) : disponibles à partir du lendemain, utilisés après les gels gagnés.
   const buys = [...bought].sort()

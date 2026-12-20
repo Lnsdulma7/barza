@@ -2,7 +2,7 @@
 // VALIDÉ par Léo le 2026-12-16 : page de série « La flamme » en 2 temps (série, puis coffre du jour), l'objectif d'XP tient
 // en une ligne sur la page de série s'il tombe dans la même séance et n'a sa propre page que sinon.
 import { numberRo } from './minijeu'
-import { STREAK_MIN_XP, dayKey } from './xp'
+import { dayKey, streakMinXp } from './xp'
 
 export interface Celebrations {
   /** La journée vient d'être validée (100 XP) pendant cette séance. */
@@ -13,8 +13,9 @@ export interface Celebrations {
 
 /** Quelles pages montrer après une séance qui a fait passer l'XP du jour de `before` à `today`. */
 export function celebrationsFor(before: number, today: number, goal: number): Celebrations {
+  const min = streakMinXp(goal)
   return {
-    serie: before < STREAK_MIN_XP && today >= STREAK_MIN_XP,
+    serie: before < min && today >= min,
     objectif: goal > 0 && before < goal && today >= goal,
   }
 }
@@ -30,12 +31,12 @@ export interface WeekDay {
 const LETTRES = ['D', 'L', 'M', 'M', 'J', 'V', 'S']
 
 /** Les 7 derniers jours, aujourd'hui en dernier : validé (100 XP), sauvé par un gel, ou vide. */
-export function semaineRecente(now: Date, dayXp: Map<string, number>, frozenDays: string[]): WeekDay[] {
+export function semaineRecente(now: Date, dayXp: Map<string, number>, frozenDays: string[], goal = 200): WeekDay[] {
   const out: WeekDay[] = []
   for (let i = 6; i >= 0; i--) {
     const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() - i)
     const key = dayKey(d)
-    const statut: WeekDay['statut'] = (dayXp.get(key) ?? 0) >= STREAK_MIN_XP ? 'fait' : frozenDays.includes(key) ? 'gel' : 'vide'
+    const statut: WeekDay['statut'] = (dayXp.get(key) ?? 0) >= streakMinXp(goal, key) ? 'fait' : frozenDays.includes(key) ? 'gel' : 'vide'
     out.push({ key, lettre: LETTRES[d.getDay()], statut, aujourdhui: i === 0 })
   }
   return out

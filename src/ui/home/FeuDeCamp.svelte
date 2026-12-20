@@ -150,7 +150,7 @@
   .top { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 6px; min-height: 24px; }
   .num b { font: 700 20px/1 var(--font-title); letter-spacing: -.02em; color: var(--text); }
   .num span { font: 600 12px var(--font-text); color: var(--text-2); margin-left: 6px; }
-  .chip { font: 700 11px var(--font-text); color: #ffe2b0; background: #e9b87222; border: 0; border-radius: 999px; padding: 4px 9px; }
+  .chip { font: 800 12px var(--font-text); color: var(--ocre); background: color-mix(in srgb, var(--ocre) 20%, var(--bg)); border: 1px solid color-mix(in srgb, var(--ocre) 55%, transparent); border-radius: 999px; padding: 4px 10px; }
   .trk { position: relative; height: 8px; border-radius: 999px; background: color-mix(in srgb, var(--text) 9%, transparent); }
   .gf { position: absolute; left: 0; top: 0; bottom: 0; width: var(--p); border-radius: 999px; overflow: hidden; background: linear-gradient(90deg, #c4402f, #ef6a5c 65%, #ff9d7e); box-shadow: 0 0 16px #ef6a5c77; transition: width .9s cubic-bezier(.2, .8, .2, 1); }
   .gf::before { content: ''; position: absolute; left: 6px; right: 6px; top: 1px; height: 2px; border-radius: 2px; background: #ffffff55; }
