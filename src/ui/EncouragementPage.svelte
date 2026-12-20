@@ -1,26 +1,34 @@
 <script lang="ts">
-  // Barza surgit en plein écran aux trois quarts d'une session (v0.27, maquette validée par Léo le 2026-12-16) :
-  // expression « Hourra », son « Claque et élan », message roumain. Jamais de gain, jamais de reproche.
-  // Elle reste jusqu'à ce qu'on touche l'écran ou « On continue ! ».
+  // Barza encourage en plein écran aux trois quarts d'une session. v0.59 : version origami « Le cri » (animation n° 13 de la planche
+  // « toutes les animations en origami », choisie par Léo le 2026-12-18) : Barza fonce vers l'écran, « HAI ! » éclate avec un éclair,
+  // une onde et une secousse, des rayons tournent derrière, la piste d'arrivée se remplit. Son « Claque et élan » (v0.27).
+  // Jamais de gain, jamais de reproche. Elle reste jusqu'à ce qu'on touche l'écran ou « On continue ! ».
   import { onMount } from 'svelte'
   import Cigogne from './Cigogne.svelte'
   import { feedback } from './sfx'
+  import { reducedMotion } from './fx/confetti'
   import { encouragementTag, pickEncouragement } from '../engine/encouragement'
 
   /** `reste` : questions restantes (étiquette) ; absent = « Presque au bout ». */
   let { reste, onclose }: { reste?: number; onclose: () => void } = $props()
   const msg = pickEncouragement()
-  // Petites étincelles ocre qui partent derrière Barza (coupées si on réduit les animations).
-  const sparks = Array.from({ length: 10 }, (_, i) => {
-    const a = (i / 10) * Math.PI * 2
-    const r = 90 + ((i * 37) % 40)
-    return { dx: Math.round(Math.cos(a) * r), dy: Math.round(Math.sin(a) * r * 0.8) }
-  })
+  const still = reducedMotion()
+  // 18 traits qui jaillissent derrière Barza (couleurs alternées), coupés si on réduit les animations.
+  const lines = Array.from({ length: 18 }, (_, i) => ({ r: i * 20, d: (0.1 + (i % 4) * 0.07).toFixed(2), c: i % 2 ? '#fff0b8' : '#f2c94e' }))
+  let slam = $state(still)
+  let flash = $state(false)
+  let shake = $state(false)
 
   onMount(() => {
     // Le son part avec l'apparition ; les réglages « Sons » et « Vibrations » du Profil sont respectés par feedback().
     const t = setTimeout(() => void feedback('encouragement'), 120)
-    return () => clearTimeout(t)
+    // Le « HAI ! » éclate quand Barza arrive : éclair blanc, onde de choc, secousse.
+    const t2 = still ? undefined : setTimeout(() => {
+      slam = true; flash = true; shake = true
+      setTimeout(() => (flash = false), 320)
+      setTimeout(() => (shake = false), 420)
+    }, 450)
+    return () => { clearTimeout(t); clearTimeout(t2) }
   })
   function onKey(e: KeyboardEvent) {
     if (e.key === 'Escape' || e.key === 'Enter') { e.preventDefault(); onclose() }
@@ -30,53 +38,65 @@
 <svelte:window onkeydown={onKey} />
 
 <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
-<div class="ov" role="dialog" aria-modal="true" aria-labelledby="enc-ro" tabindex="-1" onclick={onclose}>
-  <div class="frise top"></div>
+<div class="ov" class:still class:shake role="dialog" aria-modal="true" aria-labelledby="enc-ro" tabindex="-1" onclick={onclose}>
+  <div class="rays" aria-hidden="true"></div>
+  <div class="lines" aria-hidden="true">{#each lines as l}<i style:--r="{l.r}deg" style:--d="{l.d}s" style:--c={l.c}></i>{/each}</div>
+  <div class="flash" class:on={flash} aria-hidden="true"></div>
+  {#if slam && !still}<div class="shock" aria-hidden="true"></div>{/if}
   <span class="tag">{encouragementTag(reste)}</span>
-  <div class="bz">
-    <div class="halo"></div>
-    <div class="sparks" aria-hidden="true">{#each sparks as s}<i style:--dx="{s.dx}px" style:--dy="{s.dy}px"></i>{/each}</div>
-    <Cigogne humeur="hourra" taille={280} />
-  </div>
+  <div class="bz"><Cigogne humeur="hourra" taille={230} /></div>
+  <div class="hai" class:on={slam} lang="ro" aria-hidden="true">HAI!</div>
   <div class="say">
     <div class="ro" id="enc-ro" lang="ro">{msg.ro}</div>
     <div class="fr">{msg.fr}</div>
-    <div class="road" aria-hidden="true"><b></b><s class="f"></s><b></b><s class="f"></s><b></b><s></s><b class="last"></b></div>
+    <div class="track" aria-hidden="true"><i class="tf"></i><b class="fin"></b></div>
   </div>
   <button class="btn go" onclick={(e) => { e.stopPropagation(); onclose() }}>On continue !</button>
-  <div class="frise bot"></div>
 </div>
 
 <style>
   .ov {
-    position: fixed; inset: 0; z-index: 45; display: flex; flex-direction: column; align-items: center; justify-content: space-between; text-align: center;
-    padding: 0 0 calc(22px + env(safe-area-inset-bottom));
-    background: radial-gradient(circle at 50% 42%, #5a3a1c 0, #2a1b12 46%, #17120f 80%);
-    animation: fade .25s ease-out both; cursor: pointer;
+    position: fixed; inset: 0; z-index: 45; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-align: center; overflow: hidden;
+    padding: env(safe-area-inset-top) 18px calc(96px + env(safe-area-inset-bottom));
+    background: radial-gradient(70% 45% at 50% 40%, #ff8a3a, #c8433d 45%, #5a1a14);
+    animation: fade .25s ease-out both; cursor: pointer; color: #fff;
   }
-  .frise { width: 100%; }
-  .top { animation: slide .4s ease-out both; margin-top: env(safe-area-inset-top); }
-  .tag { margin-top: 18px; font-size: 13px; font-weight: 700; color: var(--ocre); background: rgb(233 184 114 / .12); border-radius: 99px; padding: 5px 12px; animation: up .3s .15s both; }
-  .bz { position: relative; width: min(74vw, 300px); margin-top: 4px; display: grid; place-items: center; animation: rise .75s cubic-bezier(.2, 1.5, .45, 1) .12s both; }
-  .halo { position: absolute; inset: 8% 4%; border-radius: 50%; background: radial-gradient(circle, rgb(233 184 114 / .27), transparent 65%); animation: halo 2.4s ease-in-out infinite; }
-  .bz :global(.cigogne) { position: relative; }
-  .sparks i { position: absolute; left: 50%; top: 48%; width: 7px; height: 7px; background: var(--ocre); opacity: 0; animation: spark .7s ease-out .5s both; }
-  .say { padding: 0 18px; animation: pop .4s cubic-bezier(.2, 1.6, .5, 1) .55s both; }
-  .ro { font-family: var(--font-title); font-size: 30px; font-weight: 800; line-height: 1.1; color: var(--text); }
-  .fr { color: var(--text-2); margin-top: 6px; font-size: 15px; }
-  .road { display: flex; justify-content: center; align-items: center; gap: 6px; margin: 14px 0 0; animation: up .35s .85s both; }
-  .road b { width: 22px; height: 22px; transform: rotate(45deg); border-radius: 4px; background: var(--accent); }
-  .road b.last { background: transparent; box-shadow: inset 0 0 0 3px var(--ocre); animation: pulse 1.1s ease-in-out 1.2s infinite; }
-  .road s { width: 22px; height: 4px; background: var(--line); border-radius: 2px; }
-  .road s.f { background: var(--accent); }
-  .go { width: calc(100% - 32px); max-width: 420px; animation: up .3s 1.1s both; }
-  .bot { opacity: .9; }
+  .rays { position: absolute; left: 50%; top: 38%; width: 720px; height: 720px; margin: -360px; opacity: .55; pointer-events: none;
+    background: repeating-conic-gradient(from 0deg, #ffd23f33 0 9deg, #0000 9deg 24deg);
+    -webkit-mask: radial-gradient(closest-side, #000 20%, transparent); mask: radial-gradient(closest-side, #000 20%, transparent);
+    animation: spin 5s linear infinite; }
+  .lines { position: absolute; left: 50%; top: 38%; width: 0; height: 0; pointer-events: none; }
+  .lines i { position: absolute; width: 5px; height: 46px; margin-left: -2.5px; top: -160px; transform-origin: 50% 160px; border-radius: 3px; background: var(--c); opacity: 0; animation: lns .6s ease-out both; animation-delay: var(--d); }
+  .flash { position: absolute; inset: 0; background: #fff; opacity: 0; pointer-events: none; }
+  .flash.on { animation: flash .3s ease-out; }
+  .shock { position: absolute; left: 50%; top: 52%; width: 40px; height: 40px; margin: -20px; border-radius: 50%; border: 4px solid #fff0b8; box-shadow: 0 0 18px #fff0b8; animation: shock .6s ease-out both; pointer-events: none; }
+  .tag { position: relative; font-size: 13px; font-weight: 700; color: #fff; background: rgb(0 0 0 / .25); border-radius: 99px; padding: 5px 12px; animation: up .3s .15s both; }
+  .bz { position: relative; margin-top: 6px; animation: zoom .5s cubic-bezier(.2, 1.4, .4, 1) both; }
+  .hai { position: relative; margin-top: -6px; font-family: var(--font-title); font-size: 58px; font-weight: 800; line-height: 1; letter-spacing: .02em; color: #fff; text-shadow: 0 3px 0 #8e2a1e, 0 0 24px #ffd23f; opacity: 0; }
+  .hai.on { animation: slam .5s cubic-bezier(.2, 1.6, .4, 1) both; }
+  .say { position: relative; padding: 0 8px; width: 100%; }
+  .ro { font-family: var(--font-title); font-size: 30px; font-weight: 800; line-height: 1.1; animation: up .4s .9s both; }
+  .fr { margin-top: 6px; font-size: 16px; font-weight: 700; animation: up .4s 1s both; }
+  .track { position: relative; width: 220px; height: 14px; margin: 16px auto 0; border-radius: 8px; background: rgb(0 0 0 / .3); animation: up .3s 1.2s both; }
+  .tf { position: absolute; left: 0; top: 0; bottom: 0; width: 0; border-radius: 8px; background: #ffd23f; animation: fill .9s 1.3s ease-out forwards; }
+  .fin { position: absolute; right: -6px; top: -7px; width: 28px; height: 28px; border-radius: 6px; border: 2px solid #fff;
+    background: conic-gradient(#fff 25%, #1c140c 0 50%, #fff 0 75%, #1c140c 0) 0 0 / 14px 14px; }
+  .go { position: absolute; left: 16px; right: 16px; bottom: calc(24px + env(safe-area-inset-bottom)); width: auto; max-width: 420px; margin: 0 auto; animation: up .3s 1.4s both; }
+  .shake { animation: shk .4s linear 1, fade .25s ease-out both; }
+  .still *, .still { animation: none !important; }
+  .still .hai { opacity: 1; }
+  .still .lines, .still .rays { display: none; }
+  :global(:root.reduce-motion) .ov * { animation: none !important; }
+  :global(:root.reduce-motion) .ov .hai { opacity: 1; }
+  :global(:root.reduce-motion) .ov .lines, :global(:root.reduce-motion) .ov .rays { display: none; }
   @keyframes fade { from { opacity: 0; } }
-  @keyframes slide { from { transform: scaleX(0); } }
   @keyframes up { from { opacity: 0; transform: translateY(14px); } }
-  @keyframes rise { 0% { opacity: 0; transform: translateY(70%) scale(.8, 1.1); } 60% { opacity: 1; transform: translateY(-6%) scale(1.05, .95); } 100% { transform: none; } }
-  @keyframes pop { 0% { opacity: 0; transform: scale(.6); } 100% { opacity: 1; transform: none; } }
-  @keyframes halo { 0%, 100% { transform: scale(1); opacity: .8; } 50% { transform: scale(1.1); opacity: 1; } }
-  @keyframes spark { 0% { opacity: 1; transform: translate(-50%, -50%); } 100% { opacity: 0; transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) rotate(90deg); } }
-  @keyframes pulse { 50% { box-shadow: inset 0 0 0 3px var(--ocre), 0 0 0 6px rgb(233 184 114 / .2); } }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes zoom { 0% { opacity: 0; transform: scale(.2) translateY(60px); } 100% { opacity: 1; transform: none; } }
+  @keyframes slam { 0% { opacity: 0; transform: scale(3.2); } 60% { opacity: 1; transform: scale(.9); } 100% { opacity: 1; transform: none; } }
+  @keyframes lns { 0% { opacity: 0; transform: rotate(var(--r)) translateY(30px) scaleY(.2); } 40% { opacity: 1; } 100% { opacity: 0; transform: rotate(var(--r)) translateY(-40px) scaleY(1); } }
+  @keyframes flash { from { opacity: .7; } to { opacity: 0; } }
+  @keyframes shock { 0% { opacity: .95; transform: scale(1); } 100% { opacity: 0; transform: scale(14); } }
+  @keyframes fill { to { width: 75%; } }
+  @keyframes shk { 0%, 100% { transform: none; } 25% { transform: translate(5px, 2px); } 50% { transform: translate(-5px, -2px); } 75% { transform: translate(3px, 0); } }
 </style>

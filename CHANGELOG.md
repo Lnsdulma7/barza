@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.59.0 — 2026-12-20
+
+- **Page d'encouragement « Le cri »** (animation n° 13 de la planche origami, choisie par Léo) : fond orange-rouge à rayons qui tournent, Barza origami fonce vers l'écran, « HAI ! » éclate avec éclair, onde de choc et secousse, piste d'arrivée qui se remplit. Même son, mêmes règles (une fois par session, aucun gain). Animations réduites : page fixe
+
 ## 0.58.0 — 2026-12-20
 
 Corrections de la session du jour, des séries et des gels.
