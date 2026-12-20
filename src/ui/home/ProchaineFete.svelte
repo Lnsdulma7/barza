@@ -1,6 +1,6 @@
 <script lang="ts">
   // Accueil, tout en bas : aperçu de la prochaine fête (VALIDÉ par Léo le 2026-12-16). Compte à rebours doux,
-  // pas d'XP. La fête du jour ou en attente garde sa carte en haut ; ici, seulement la suivante.
+  // pas d'XP. Depuis v0.63 : seulement la veille (bandeau) ; le calendrier complet est dans le Profil.
   import { FETES, feteItems } from '../../db/fetes-data'
   import { dansLabel, daysUntil, nextFete } from '../../engine/fetes'
   import { dayMonth, feteIcon, fetesLive } from '../fetes/store'
@@ -12,7 +12,7 @@
   let n = $derived(next ? feteItems(next.fete).length : 0)
 </script>
 
-{#if next}
+{#if next && daysUntil(next.date, now) <= 1}
   <span class="lab" use:reveal>Prochaine fête</span>
   <a class="card" use:reveal href="#/accueil/fete/{next.key}">
     <img src={feteIcon(next.fete.icone)} alt="" width="64" height="64" />

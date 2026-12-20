@@ -138,7 +138,7 @@
       </div>
       {/if}
       {#if showDuel && duel}
-        <div class="dc" bind:this={dcEl} class:win={duel.state === 'gagne'} class:lose={duel.state === 'perdu'}>
+        <svelte:element this={duel.state === 'gagne' ? 'div' : 'button'} class="dc" bind:this={dcEl} class:win={duel.state === 'gagne'} class:lose={duel.state === 'perdu'} onclick={duel.state === 'gagne' ? undefined : duel.go}>
           <svg class="ringd" viewBox="0 0 92 92" aria-hidden="true">
             <defs><linearGradient id="dcg" x1="0" x2="1"><stop offset="0" stop-color="#ffb347" /><stop offset="1" stop-color="#fff4c2" /></linearGradient></defs>
             {#each [0, 1, 2] as i}<circle cx="46" cy="46" r="38" fill="none" stroke="url(#dcg)" stroke-width="9" stroke-linecap="round" stroke-dasharray="71.59 167.17" transform="rotate({-86 + i * 120} 46 46)" style="filter:drop-shadow(0 0 5px #ffcf5c)" />{/each}
@@ -147,11 +147,11 @@
           <div class="dtx">
             <div class="kr"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" /></svg>Session accomplie</div>
             <h2>{duel.state === 'gagne' ? `${duel.name} est vaincu` : duel.state === 'perdu' ? `${duel.name} a gagné cette manche` : `${duel.name} te défie`}</h2>
-            <div class="sb">{#if duel.state === 'gagne'}+15 lei gagnés. Nouveau défi demain.{:else if duel.state === 'perdu'}Rien de perdu : tu peux retenter, ou il revient demain.{:else}5 questions sur tes mots du jour<br />Facultatif · <Leu size={13} /> 15 lei à gagner{/if}</div>
-            {#if duel.state !== 'gagne'}<button class="gob braise" onclick={duel.go}>{duel.state === 'perdu' ? 'Revanche' : 'Relever le défi'}</button>{/if}
+            <div class="sb">{#if duel.state === 'gagne'}+15 lei gagnés. Nouveau défi demain.{:else if duel.state === 'perdu'}Rien de perdu : retente ou à demain.{:else}5 questions · facultatif · <Leu size={13} /> 15 lei{/if}</div>
+            {#if duel.state !== 'gagne'}<span class="gob">{duel.state === 'perdu' ? 'Revanche' : 'Relever le défi'}</span>{/if}
           </div>
-          <img class="zm" src={duel.sprite} alt="" width="68" />
-        </div>
+          <img class="zm" src={duel.sprite} alt="" width="56" />
+        </svelte:element>
       {/if}
       </div>
     </li>
@@ -229,17 +229,18 @@
   .swap { display: grid; }
   .swap > * { grid-area: 1 / 1; }
   /* Carte du duel (VERSION DU DESIGNER, 2026-12-20) : cercle à 3 crans, texte court, bouton blanc de 48 px, boss à droite. */
-  .dc { position: relative; border-radius: 22px; padding: 16px 18px 18px; color: #fff; background: #2a1018; border: 1px solid rgba(214,52,86,.5); box-shadow: 0 5px 0 #0f0508; display: flex; gap: 14px; min-height: 150px; }
+  .dc { position: relative; border-radius: 20px; padding: 12px 14px 14px; color: #fff; background: #2a1018; border: 1px solid rgba(214,52,86,.5); box-shadow: 0 4px 0 #0f0508; display: flex; gap: 12px; text-align: left; font: inherit; width: 100%; cursor: pointer; align-items: flex-start; }
+  button.dc:active { transform: translateY(3px); box-shadow: none; }
   .dc.win { background: #3f7a45; border-color: #2c5b30; box-shadow: 0 5px 0 #2c5b30; }
   .dc.lose { background: #4a3426; border-color: #34241a; box-shadow: 0 5px 0 #34241a; }
-  .dc .ringd { width: 64px; height: 64px; flex: none; margin-top: 2px; }
+  .dc .ringd { width: 52px; height: 52px; flex: none; margin-top: 2px; }
   .dtx { flex: 1; min-width: 0; }
-  .dc .kr { display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: #ffc2cf; padding-right: 76px; }
+  .dc .kr { display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: #ffc2cf; padding-right: 62px; }
   .dc.win .kr, .dc.lose .kr { color: #fff; }
-  .dc h2 { font-family: var(--font-title); font-size: 23px; line-height: 1.1; margin: 4px 0 4px; font-weight: 700; padding-right: 76px; }
-  .dc .sb { font-size: 14px; opacity: .95; display: block; }
+  .dc h2 { font-family: var(--font-title); font-size: 19px; line-height: 1.15; margin: 3px 0 2px; font-weight: 700; padding-right: 62px; }
+  .dc .sb { font-size: 13px; opacity: .95; display: block; }
   .dc .sb :global(.leu) { vertical-align: -2px; }
-  .dc .gob { display: inline-flex; align-items: center; margin-top: 12px; background: #fff; color: #8f1f3b; border: 0; border-radius: 99px; min-height: 48px; padding: 0 20px; font: inherit; font-weight: 800; font-size: 15px; cursor: pointer; }
-  .dc .zm { position: absolute; right: 10px; top: 8px; filter: drop-shadow(0 4px 0 rgba(0,0,0,.35)); }
+  .dc .gob { display: inline-flex; align-items: center; margin-top: 8px; background: #fff; color: #8f1f3b; border-radius: 99px; min-height: 36px; padding: 0 16px; font-weight: 800; font-size: 14px; }
+  .dc .zm { position: absolute; right: 10px; top: 10px; filter: drop-shadow(0 4px 0 rgba(0,0,0,.35)); }
   .dc.win .zm, .dc.lose .zm { top: 14px; }
 </style>
