@@ -188,7 +188,7 @@
   .f-t { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
   .f-ro { font-family: var(--font-title); font-size: 18px; }
   .go { padding: 8px 12px; border: 0; border-radius: 10px; font-weight: 600; font-size: 14px; text-decoration: none; }
-  .fetes-lien { display: block; text-align: center; text-decoration: none; box-sizing: border-box; }
+  .fetes-lien { text-decoration: none; box-sizing: border-box; }
   .s12 { font-size: 12px; }
   .s13 { font-size: 13px; }
 </style>

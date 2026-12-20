@@ -51,10 +51,11 @@
     {:else if check?.ok}
       <button class="btn block" bind:this={btn} onclick={freeze} disabled={busy}>{have > 0 ? 'Ajouter un gel' : 'Geler ma série'} · {check.price} lei</button>
     {:else if check?.why === 'solde'}
-      <button class="btn block" disabled>Geler ma série · {check.price} lei</button>
+      <button class="btn block cta-off" disabled>Geler ma série · {check.price} lei</button>
       <p class="muted s13 center">Il te manque {check.price - ($shop?.balance ?? 0)} lei.</p>
     {:else if check?.why === 'reserve'}
-      <p class="muted s13 center">Tu as déjà un gel acheté en réserve.</p>
+      <button class="btn block cta-off" disabled>Gel déjà en réserve</button>
+      <p class="muted s13 center">Tu en as déjà un d'acheté : il t'attend.</p>
     {/if}
     {#if error}<p class="err" role="alert">{error}</p>{/if}
     <button class="btn secondary block" onclick={closeGel}>Fermer</button>
@@ -72,5 +73,7 @@
   .center { text-align: center; }
   .ok { color: var(--ocre); font-weight: 700; text-align: center; }
   .err { color: var(--accent); font-size: 13px; text-align: center; }
-  .btn.block { display: block; text-align: center; text-decoration: none; padding: 14px 16px; box-sizing: border-box; }
+  .btn.block { text-align: center; text-decoration: none; box-sizing: border-box; flex: none; }
+  /* Bouton inactif mais lisible : il reste le CTA de la feuille. */
+  .btn.cta-off { background: color-mix(in srgb, var(--accent-btn) 30%, var(--surface)); color: var(--text); }
 </style>
