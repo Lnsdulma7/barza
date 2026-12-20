@@ -7,15 +7,30 @@ import {
   addObjet, chestKeyJour, chestLook, coffreDuJour, EMPTY_INVENTORY, isRareLoot, JOUR_LEI, JOUR_RARE_CHANCE, lootOrder, OBJET_IDS, RARES, rollBossChest, rollChestFor,
   rollDailyChest, semainePos,
 } from '../src/engine/objets'
+import { computeStreak, streakMinXp } from '../src/engine/xp'
 import { seededRng } from '../src/engine/quiz'
 import { MOTIFS, VIBRATIONS } from '../src/engine/sfx-motifs'
 import { loadXpContext } from '../src/db/xp-data'
 
 describe('quand célébrer', () => {
-  it('série : seulement à la séance qui franchit 100 XP', () => {
-    expect(celebrationsFor(60, 130, 400)).toEqual({ serie: true, objectif: false })
-    expect(celebrationsFor(100, 180, 400).serie).toBe(false)
-    expect(celebrationsFor(0, 90, 400).serie).toBe(false)
+  it('série : seulement à la séance qui franchit la moitié de l’objectif', () => {
+    expect(celebrationsFor(150, 230, 400)).toEqual({ serie: true, objectif: false })
+    expect(celebrationsFor(200, 280, 400).serie).toBe(false)
+    expect(celebrationsFor(0, 190, 400).serie).toBe(false)
+    expect(celebrationsFor(0, 100, 200).serie).toBe(true)
+  })
+  it('seuil de série : 100 / 200 / 300 / 450, et l’ancien seuil de 100 pour les jours passés', () => {
+    expect([200, 400, 600, 900].map((g) => streakMinXp(g))).toEqual([100, 200, 300, 450])
+    expect(streakMinXp(400, '2026-12-19')).toBe(100)
+    expect(streakMinXp(400, '2026-12-20')).toBe(200)
+    expect(streakMinXp(500)).toBe(250)
+  })
+  it('une série existante n’est pas cassée par le nouveau seuil (jours passés à 100 XP)', () => {
+    const now = new Date(2026, 11, 21, 12)
+    const days = new Map([['2026-12-18', 120], ['2026-12-19', 110], ['2026-12-20', 250]])
+    const st = computeStreak(days, now, (k) => streakMinXp(400, k))
+    expect(st.streak).toBe(3)
+    expect(computeStreak(new Map([['2026-12-20', 150]]), now, (k) => streakMinXp(400, k)).streak).toBe(0)
   })
   it("objectif : seulement à la séance qui le franchit, avec la série dans la même séance si besoin", () => {
     expect(celebrationsFor(150, 230, 200)).toEqual({ serie: false, objectif: true })

@@ -13,10 +13,13 @@
   import { Confetti, Timeline } from './anim'
   import type { ArriveeAudio } from './audio'
   import { sceneRaw } from './scenes'
+  import { xpLive } from '../xp/store'
 
   let { page, rm, audio, titleId, onaction, onlater }: {
     page: Extract<ArriveePage, { kind: 'gel' }>; rm: boolean; audio: ArriveeAudio; titleId: string; onaction: () => void; onlater: () => void
   } = $props()
+  const xpCtx = xpLive()
+  let seuil = $derived($xpCtx?.streakMin ?? 200)
 
   const deux = page.jours > 1
   const next = page.streak + 1
@@ -83,7 +86,7 @@
     <p class="ar-ov ar-in" class:on={show >= 1}>{page.jours > 1 ? `${page.jours === 2 ? 'Deux' : page.jours} gels utilisés` : 'Gel utilisé'}</p>
     <h2 class="ar-tt ar-in" class:on={show >= 1} id={titleId} tabindex="-1" lang="ro">Seria ta e la adăpost</h2>
     <p class="ar-ro ar-in" class:on={show >= 1}>Ta série est à l’abri</p>
-    <p class="ar-sb ar-in" class:on={show >= 1}>{deux ? 'Des gels ont veillé sur ta série.' : 'Ton gel a veillé sur ta série.'} Fais tes 100 XP aujourd’hui et la glace cassera : ta flamme repartira à {next}.</p>
+    <p class="ar-sb ar-in" class:on={show >= 1}>{deux ? 'Des gels ont veillé sur ta série.' : 'Ton gel a veillé sur ta série.'} Fais tes {seuil} XP aujourd’hui et la glace cassera : ta flamme repartira à {next}.</p>
     <p class="sr">Ta série de {page.streak} jour{page.streak > 1 ? 's' : ''} est gelée, donc protégée.</p>
     <div class="ar-actions ar-in" class:on={show >= 9}>
       <button class="btn block" onclick={onaction}>On continue</button>

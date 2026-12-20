@@ -2,7 +2,7 @@
   // M6 · Objectif du jour en XP (maquette validée, lot 8). Feuille ouverte depuis Profil > Réglages.
   import { saveDailyGoal } from '../../db/onboarding'
   import { GOAL_CHOICES, RECOMMENDED_GOAL } from '../../engine/placement'
-  import { STREAK_MIN_XP } from '../../engine/xp'
+  import { streakMinXp } from '../../engine/xp'
 
   let { current, converted, onclose }: { current: number; converted?: number; onclose: () => void } = $props()
 
@@ -28,7 +28,7 @@
       </button>
     {/each}
   </div>
-  <p class="muted s13">Exprimé en XP, jamais en minutes. La série se valide dès {STREAK_MIN_XP} XP, même les jours chargés.</p>
+  <p class="muted s13">Exprimé en XP, jamais en minutes. La série se valide à la moitié de l’objectif : {streakMinXp(current)} XP pour {current}.</p>
 </div>
 
 <style>

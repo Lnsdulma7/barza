@@ -1,14 +1,14 @@
 <script lang="ts">
   // K1 · Calendrier de série (maquettes K1-calendrier et K1-fete, lot 13). S'ouvre depuis la flamme de
   // l'accueil, la carte « 7 prochains jours » de Réviser et la case Série du Profil.
-  // Jours passés : série validée (≥ 100 XP), révisé sous le seuil, gel. Jours à venir : cartes prévues.
+  // Jours passés : série validée (moitié de l’objectif), révisé sous le seuil, gel. Jours à venir : cartes prévues.
   import { liveQuery } from 'dexie'
   import SubHead from '../progress/SubHead.svelte'
   import { loadProgressContext } from '../../db/progress-data'
   import { activeDays, activityByDay, leadingBlanks, monthDays, monthStart, plannedByDay, type CalendarDay } from '../../engine/calendar'
   import { occurrencesBetween, type Occurrence } from '../../engine/fetes'
   import { FETES } from '../../db/fetes-data'
-  import { dayKey, STREAK_MIN_XP } from '../../engine/xp'
+  import { dayKey, streakMinXp } from '../../engine/xp'
   import { GIVRE, xpLive } from '../xp/store'
   import { feteIcon, fetesLive } from '../fetes/store'
 
@@ -40,7 +40,7 @@
   })
 
   let first = $derived(monthStart(now, offset))
-  let days = $derived(data ? monthDays(first, now, data.activity, data.frozen, data.planned) : [])
+  let days = $derived(data ? monthDays(first, now, data.activity, data.frozen, data.planned, (k) => streakMinXp($xp?.goal ?? 400, k)) : [])
   let events = $derived.by(() => {
     const m = new Map<string, Occurrence[]>()
     if (!$fetes) return m
@@ -62,7 +62,8 @@
   }
 
   const plural = (n: number, w: string) => `${n} ${w}${n > 1 ? 's' : ''}`
-  const STATE_LABEL = { valide: 'série validée', actif: `révisé, moins de ${STREAK_MIN_XP} XP`, gel: 'sauvé par un gel', vide: '' }
+  let seuil = $derived($xp?.streakMin ?? 200)
+  let STATE_LABEL = $derived({ valide: 'série validée', actif: `révisé, moins de ${seuil} XP`, gel: 'sauvé par un gel', vide: '' })
   function cellLabel(d: CalendarDay): string {
     const parts = [d.date.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' })]
     if (d.today) parts.push("aujourd'hui")
@@ -116,11 +117,13 @@
 
   <div class="legend">
     <span><i class="sw st-valide"></i>Série validée</span>
-    <span><i class="sw st-actif"></i>Révisé, moins de {STREAK_MIN_XP} XP</span>
+    <span><i class="sw st-actif"></i>Révisé, moins de {seuil} XP</span>
     <span data-gel role="button" tabindex="0"><i class="sw st-gel"></i>Gel</span>
     <span><span class="planned w14">14</span>Cartes prévues</span>
     <span><img src={feteIcon('craciun')} alt="" width="14" height="14" />Fête</span>
   </div>
+
+  <a class="btn secondary block fetes-lien" href="#/profil/fetes">Calendrier des fêtes</a>
 
   {#if selected}
     {@const ev = events.get(selected.key) ?? []}
@@ -146,7 +149,6 @@
       {#if selected.future || selected.today}
         <div class="kv"><span class="muted">Cartes prévues</span><b>{selected.planned ? `≈ ${selected.planned} à revoir` : 'aucune pour l’instant'}</b></div>
       {/if}
-      {#if ev.length}<div class="kv"><span class="muted">Calendrier des fêtes</span><a href="#/profil/fetes">Voir tout ›</a></div>{/if}
     </div>
   {/if}
 </section>
@@ -186,6 +188,7 @@
   .f-t { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
   .f-ro { font-family: var(--font-title); font-size: 18px; }
   .go { padding: 8px 12px; border: 0; border-radius: 10px; font-weight: 600; font-size: 14px; text-decoration: none; }
+  .fetes-lien { display: block; text-align: center; text-decoration: none; box-sizing: border-box; }
   .s12 { font-size: 12px; }
   .s13 { font-size: 13px; }
 </style>

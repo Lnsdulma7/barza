@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.58.0 — 2026-12-20
+
+Corrections de la session du jour, des séries et des gels.
+
+- **Série validée à la moitié de l'objectif** : 200 → 100, 400 → 200, 600 → 300, 900 → 450 (les jours passés gardent l'ancien seuil de 100 XP, aucune série existante n'est cassée). La page « La flamme » s'ouvre dès que le seuil est atteint, même si tu quittes l'exercice avant la fin
+- **Gel** : explication réduite à l'essentiel, bouton « Geler ma série · 300 lei » pour acheter un gel directement
+- **Page coffre ouvert** : plus d'explication sur le fonctionnement des séries
+- **« terminée » doré** de la session du jour de nouveau lisible sur Android ; pastille « Objectif atteint » plus contrastée
+- **Quiz** : « Rattrapage 1/2 » au lieu d'un compteur bloqué à 10/10 pendant les deuxièmes essais ; après le bilan du quiz du jour, retour à l'accueil
+- **Accueil** : l'animation du bouton Apprendre puis Quiz se joue aussi au retour d'une session (l'écran lisait d'abord l'ancienne étape) ; lien « Calendrier des fêtes » dans le calendrier de série et sous la prochaine fête
+- **Objets pendant un exercice** : un toucher ouvre une courte fiche (effet, « Utiliser », croix)
+- **Défis d'alliés** : seulement après le mini duel du jour
+- **Badge débloqué** : animation (médaille, lueur, confettis, fanfare) quand il est à l'écran
+- **Mini duel** : la musique « Hora espiègle » accompagne l'apparition
+
 ## 0.57.0 — 2026-12-19
 
 Nouvelle carte du Jeu du jour (choix de Léo, variante A).

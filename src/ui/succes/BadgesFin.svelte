@@ -6,11 +6,37 @@
   import Cigogne from '../Cigogne.svelte'
   import Leu from '../lei/Leu.svelte'
   import { badgeUrl } from './assets'
+  import { confetti, reducedMotion } from '../fx/confetti'
+  import { feedback, haptic } from '../sfx'
+  import { onMount } from 'svelte'
 
   let { badges }: { badges: Badge[] } = $props()
   let worn = $state('')
+  let host = $state<HTMLElement>()
+
+  // Animation de déblocage : elle se joue quand le badge est vraiment à l'écran (la fin d'exercice est longue, il peut être plus bas),
+  // une fois par badge. Carte qui jaillit, médaille qui pivote, lueur, confettis, fanfare « butin ». Sans mouvement si « Réduire les animations ».
+  onMount(() => {
+    const cards = [...(host?.querySelectorAll<HTMLElement>('.badge') ?? [])]
+    const io = typeof IntersectionObserver === 'undefined' ? undefined : new IntersectionObserver((es) => {
+      for (const e of es) if (e.isIntersecting) { io?.unobserve(e.target); play(e.target as HTMLElement) }
+    }, { threshold: 0.6 })
+    for (const c of cards) io ? io.observe(c) : play(c)
+    return () => io?.disconnect()
+  })
+  function play(card: HTMLElement) {
+    void feedback('butin')
+    void haptic('tic')
+    if (reducedMotion()) return
+    const img = card.querySelector<HTMLElement>('.px')
+    card.animate([{ transform: 'scale(.9)', boxShadow: '0 0 0 0 rgba(233,184,114,0)' }, { transform: 'scale(1.04)', boxShadow: '0 0 28px 6px rgba(233,184,114,.7)', offset: 0.4 }, { transform: 'scale(1)', boxShadow: '0 0 0 0 rgba(233,184,114,0)' }], { duration: 1100, easing: 'cubic-bezier(.3,.8,.3,1)' })
+    img?.animate([{ transform: 'rotateY(180deg) scale(.4)', opacity: 0 }, { transform: 'rotateY(0) scale(1.35)', opacity: 1, offset: 0.55 }, { transform: 'scale(1)' }], { duration: 900, delay: 150, easing: 'cubic-bezier(.3,.8,.3,1)', fill: 'backwards' })
+    const r = (img ?? card).getBoundingClientRect()
+    setTimeout(() => confetti({ x: r.left + r.width / 2, y: r.top + r.height / 2 }, 60), 450)
+  }
 </script>
 
+<div bind:this={host} class="badges">
 {#each badges as b (b.succes.id + b.niveau)}
   {@const acc = b.succes.accessoire?.niveau === b.niveau ? b.succes.accessoire.value : undefined}
   <div class="card badge">
@@ -32,8 +58,10 @@
     {/if}
   </div>
 {/each}
+</div>
 
 <style>
+  .badges { display: contents; }
   .badge { padding: 12px 14px; display: flex; flex-direction: column; gap: 10px; border: 0; }
   .label { font-size: 13px; font-weight: 700; color: var(--ocre); }
   .row, .acc { display: flex; gap: 14px; align-items: center; }

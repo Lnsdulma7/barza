@@ -1,7 +1,8 @@
 <script lang="ts">
   import { frNb } from '../../engine/histoires'
   import Consigne from '../Consigne.svelte'
-  import { bumpChemin } from '../../db/jour-data'
+  import { bumpChemin, loadChemin } from '../../db/jour-data'
+  import { cheminStep } from '../../engine/jour'
   import { chrono } from '../../engine/chrono'
   // S1 · Session de quiz (QCM, traduction à taper, phrase à trous, mots dans l'ordre),
   // S2 · correction, S6 · confirmation de sortie, S3 · fin de session. Maquettes validées le 2026-12-09.
@@ -268,10 +269,17 @@
     queued = await recordQuizAnswer($state.snapshot(q) as Question, verdict, given)
   }
 
+  // Rattrapage : une fois les questions de départ toutes posées, il ne reste que les « deuxièmes essais » des erreurs.
+  // Le compteur le dit (« Rattrapage 1/2 ») au lieu de rester bloqué à 10/10.
+  let retryDone = $state(0)
+  let retryTotal = $derived(retryDone + quiz.queue.filter(isRetry).length)
+  let rattrapage = $derived(!sb && !loading && done >= quiz.total && !!q && isRetry(q))
+
   async function next() {
     if (!q || (!verdict && !cut)) return
     stopSpeech()
     // Pas de deuxième essai pendant un boss : l'erreur et le « presque » passent leur chemin.
+    if (isRetry(q) && !sb) retryDone++
     quiz = cut || (sb && verdict !== 'juste') ? skipQuiz(quiz) : answerQuiz(quiz, verdict!, isRetry(q))
     if (sb) sbMood = 'defi'
     resetAnswer()
@@ -307,8 +315,11 @@
   function quit() {
     if (practice.current?.fete || practice.current?.chemin) go('accueil')
     else if (practice.current) go('profil', 'erreurs')
-    else go('reviser')
+    else go(cheminAvant === 'quiz' ? 'accueil' : 'reviser')
   }
+  // Quiz mélangé du chemin du jour : après le bilan, retour à l'accueil, où le bouton du jeu bonus s'anime.
+  let cheminAvant: string | undefined
+  onMount(() => { void loadChemin().then((c) => { cheminAvant = cheminStep(c) }) })
   onDestroy(() => {
     practice.current = null
     obj.reset()
@@ -390,13 +401,20 @@
   <section class="session">
     <div class="top">
       <div class="progress" role="progressbar" aria-label="Progression" aria-valuemin="0" aria-valuemax={totalQ} aria-valuenow={Math.min(done, totalQ)}>
-        <div style:width="{(Math.min(done, totalQ) / Math.max(1, totalQ)) * 100}%"></div>
+        <div style:width="{(Math.min(done, totalQ) / Math.max(1, totalQ)) * 100}%" class:full={rattrapage}></div>
       </div>
+      {#if rattrapage}
+        <span class="count ratt" aria-live="polite">Rattrapage {Math.min(retryDone + 1, retryTotal)}/{retryTotal}</span>
+      {:else}
       <span class="count">{#if practice.current?.fete}<img class="fete-ico" src={feteIcon(practice.current.fete.icone)} alt="" width="20" height="20" />{/if}{Math.min(done, totalQ)}/{totalQ}</span>
+      {/if}
       <button class="icon" aria-label="Quitter le quiz" onclick={() => (confirmExit = true)}>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
     </div>
+    {#if rattrapage && retryDone === 0}
+      <div class="ratt-ban" role="status"><b>{quiz.total}/{quiz.total} !</b> Il te reste {retryTotal} erreur{retryTotal > 1 ? 's' : ''} à refaire. Dernière ligne droite.</div>
+    {/if}
     {#if sb && sbCity}
       <div class="card bosscard">
         <img class="px" src={bossSprite(sbCity.superBoss.id, sbMood)} alt={sbCity.superBoss.name} width="60" height="64" />
@@ -574,6 +592,9 @@
   .top { display: flex; align-items: center; gap: 14px; }
   .progress { flex: 1; height: 10px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
   .progress div { height: 100%; background: var(--ocre); transition: width .3s ease; }
+  .progress div.full { background: var(--accent); }
+  .ratt { color: var(--ocre); font-weight: 800; }
+  .ratt-ban { background: color-mix(in srgb, var(--ocre) 16%, var(--surface)); border-radius: var(--radius-s); padding: 8px 12px; font-size: 13px; line-height: 1.4; }
   .count { font-size: 13px; font-weight: 600; color: var(--text-2); }
   .count { display: inline-flex; align-items: center; gap: 6px; }
   .fete-ico { image-rendering: pixelated; }
