@@ -36,7 +36,7 @@
 @keyframes opriaubegep{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(var(--dx),200px) rotate(var(--r))}}
 @keyframes opriaubegebf{0%{transform:translate(0,0)}33%{transform:translate(10px,-8px)}66%{transform:translate(-6px,-12px)}100%{transform:translate(14px,-2px)}}
 @keyframes opriaubegeff{0%{opacity:.1}100%{opacity:1}}
-@keyframes opriaubegewd{0%{stroke-dashoffset:60;opacity:0}20%{opacity:.8}60%{stroke-dashoffset:-200;opacity:0}100%{stroke-dashoffset:-200;opacity:0}}
+@keyframes opriaubegewd{0%{transform:translateX(-14px);opacity:0}20%{opacity:.8}60%{transform:translateX(26px);opacity:0}100%{transform:translateX(26px);opacity:0}}
 @keyframes opriaubeget{0%{transform:rotate(-1.5deg)}100%{transform:rotate(1.5deg)}}
 @keyframes opriaubegebr{0%,100%{transform:translateY(0)}50%{transform:translateY(.6px)}}
 @keyframes opriaubegelg{0%,100%{transform:rotate(0)}50%{transform:rotate(-5deg)}}

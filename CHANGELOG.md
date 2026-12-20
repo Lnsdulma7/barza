@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.58.1 — 2026-12-20
+
+Moins de saccades sur l'accueil et le Jeu du jour.
+
+- Les petits ruisseaux et traits de vent des scènes (Vulpița et accueil) étaient animés par un tracé qui obligeait à redessiner toute la scène à chaque image ; ils glissent maintenant en transparence/déplacement, sans changer l'aspect
+
 ## 0.58.0 — 2026-12-20
 
 Cartes vives, explosions de papier et Braise teintée (choix de Léo : Supernova, Collision, V2 blanc et or, dos D1, flamme F1, note de verre S1).
