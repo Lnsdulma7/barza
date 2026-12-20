@@ -107,7 +107,7 @@
       go: () => go('accueil', 'duel'), appear: duelAppear,
     }
   })
-  let jourSub = $derived([counts.due ? `${Math.min(counts.due, JOUR_DUE_MAX)} à revoir` : '', `${JOUR_NEW} mots`].filter(Boolean).join(' · '))
+  let jourSub = $derived(counts.due ? `${Math.min(counts.due, JOUR_DUE_MAX)} mot${Math.min(counts.due, JOUR_DUE_MAX) > 1 ? 's' : ''} à revoir + ${JOUR_NEW} nouveaux` : `${JOUR_NEW} nouveaux mots`)
   let today = $derived($xp?.today ?? 0)
   let goal = $derived($xp?.goal ?? 400)
   let streakMin = $derived($xp?.streakMin ?? 200)
@@ -198,7 +198,7 @@
   // Allié de la prochaine scène, pour « Découvrir 5 nouveaux mots ? ».
   let jourCta = $derived({
     t: 'Vocabulaire',
-    s: `${jourSub} · ≈ 9 min`,
+    s: jourSub,
     go: startSession,
   })
   const dark = (h: string, k: number) => { const n = parseInt(h.slice(1), 16); const f = (c: number) => Math.round(c * (1 - k)).toString(16).padStart(2, '0'); return `#${f(n >> 16)}${f((n >> 8) & 255)}${f(n & 255)}` }
@@ -308,14 +308,15 @@
     </button>
     <CarteJeu compact />
   {:else}
-    <FeuDeCamp {today} {goal} {reached} {bubble} festive={!!menu} streakText={streak?.todayValidated ? 'Série validée aujourd’hui' : `Série validée dès ${streakMin} XP`} />
-
+    <!-- Accueil « bento » (VALIDÉ le 2026-12-20) : la session du jour d'abord, puis la scène (ciel vide rogné), puis le reste. -->
     {#if $chemin}
-      <FilDuJour state={$chemin.state} {step} sub={jourSub} jour={jourCta} fete={menuFil}
+      <FilDuJour state={$chemin.state} {step} jour={jourCta} fete={menuFil}
         apprendre={startApprendreOuFete} quiz={startQuiz}
         bonus={{ t: bonusInfo.title, s: `${bonusInfo.sub} · +1 cœur`, go: () => go('accueil', 'bonus'), done: bonusFait, ally: allySprite(bonusInfo.host, 'content'), appear: bonusAppear }}
         {duel} />
     {/if}
+
+    <div class="feuWrap"><FeuDeCamp {today} {goal} {reached} {bubble} festive={!!menu} streakText={streak?.todayValidated ? 'Série validée aujourd’hui' : `Série validée dès ${streakMin} XP`} /></div>
 
     {#if paused}
       <a class="more" href={paused.route}>
@@ -348,6 +349,9 @@
   .jeuSec { overflow-x: clip; }
   .home > .ruban { margin-top: 2px; }
   .home :global(.fil) { margin-top: 10px; }
+  /* Le ciel vide au-dessus de Barza est rogné (la carte de session est juste au-dessus). */
+  .feuWrap { overflow: clip; }
+  .feuWrap > :global(.feu) { margin-top: calc(-16.4vw); }
   .hello h1 :global(.name) { display: inline-block; position: relative; transition: color .25s; }
   .hello h1 :global(.name.red) { color: #ef6a5c; }
   .hello h1 { margin: 0; font-size: clamp(26px, 8.4vw, 34px); line-height: 1.08; font-weight: 700; letter-spacing: -.01em; }
