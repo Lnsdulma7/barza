@@ -9,11 +9,9 @@
   import { newStartedToday, queueStats } from '../../engine/queue'
   import { loadReviewContext } from '../../db/review-data'
   import { dayKey } from '../../engine/xp'
-  import { BONUS, bonusOfDay } from '../../engine/bonus'
-  import { bonusDone } from '../../db/hearts-data'
-  import { allySprite, bossSprite } from '../voyage/assets'
+  import { bossSprite } from '../voyage/assets'
   import { readDuel } from '../../db/duel-data'
-  import { bonusApparition, duelApparition, MINI_BOSS_BY_ID, type BonusApparition, type DuelApparition, type DuelState } from '../../engine/duel'
+  import { MINI_BOSS_BY_ID, type DuelState } from '../../engine/duel'
   import Cigogne from '../Cigogne.svelte'
   import FeuDeCamp from '../home/FeuDeCamp.svelte'
   import HomeFrost from '../gel/HomeFrost.svelte'
@@ -32,11 +30,12 @@
   import { readPaused } from '../coeurs/paused'
   import CarteJeu from '../minijeu/CarteJeu.svelte'
   import FilDuJour from '../jour/FilDuJour.svelte'
+  import FeteFin from '../jour/FeteFin.svelte'
   import { cheminLive } from '../jour/store'
   import { db } from '../../db/db'
   import { startApprendre } from '../jour/apprendre'
   import { JOUR_DUE_MAX, JOUR_NEW } from '../../engine/jour'
-  import { onDestroy, onMount } from 'svelte'
+  import { onDestroy, onMount, tick } from 'svelte'
   import { inventoryLive } from '../objets/session.svelte'
   import { drink, syncChests } from '../../db/objets-data'
   import { absorb } from '../objets/absorb'
@@ -65,48 +64,46 @@
   })
   // Chemin du jour (maquettes G1-G4) : session du jour → 2 leçons → quiz mélangé.
   const chemin = cheminLive()
-  // Jeu bonus du jour (lot 19) : un par jour, proposé quand les 3 étapes sont finies.
-  const bonusInfo = BONUS[bonusOfDay(dayKey(new Date()))]
-  let bonusFait = $state(false)
-  let bonusLoaded = $state(false)
-  $effect(() => { void $chemin; void bonusDone().then((d) => { bonusFait = d; bonusLoaded = true }) })
   let step = $derived($chemin?.step ?? 'jour')
-  // Mini duel du jour (v0.35) : 5e marche du fil, dès que le jeu bonus a été joué jusqu'au bout (gagné ou non).
-  // Grande apparition une fois par jour (Irruption, Face-à-face, Sortie de l'ombre à tour de rôle), ensuite une secousse.
-  // Le jeu bonus surgit aussi (Étoile filante ou Paquet-cadeau) la première fois qu'il se débloque dans la journée.
+  // Mini duel du jour : à la fin des 3 étapes il REMPLACE la carte de session (VALIDÉ le 2026-12-20). Le jeu bonus n'est plus proposé sur l'accueil.
+  // Fête de fin (F1+) une fois par jour, au moment où les 3 étapes viennent d'être faites ; « Plus tard » ramène sur l'accueil avec la
+  // transition « La jauge s'enroule » (H2).
   const day = dayKey(new Date())
   const lsGet = (k: string) => { try { return localStorage.getItem(k) } catch { return null } }
   const lsSet = (k: string) => { try { localStorage.setItem(k, '1') } catch { /* stockage indisponible */ } }
-  const bonusJoue = lsGet(`barza.bonus.joue.${day}`) === '1'
   let duelS = $state<DuelState>()
   $effect(() => { if (step === 'fini') void readDuel().then((s) => (duelS = s)) })
-  let bonusAppear = $state<BonusApparition>()
-  let duelAppear = $state<DuelApparition | 'secousse'>()
-  let decided = false
-  $effect(() => {
-    if (decided || step !== 'fini' || !bonusLoaded) return
-    if (!bonusFait && !bonusJoue) {
-      decided = true
-      if (!lsGet(`barza.bonus.vu.${day}`)) { lsSet(`barza.bonus.vu.${day}`); bonusAppear = bonusApparition(day) }
-      return
-    }
-    if (!duelS) return
-    decided = true
-    if (duelS.won) return
-    if (!lsGet(`barza.duel.vu.${day}`)) { lsSet(`barza.duel.vu.${day}`); duelAppear = duelApparition(day) }
-    else duelAppear = 'secousse'
-  })
   let duel = $derived.by(() => {
-    if (step !== 'fini' || !bonusLoaded || !(bonusFait || bonusJoue) || !duelS) return undefined
+    if (step !== 'fini' || !duelS) return undefined
     const b = MINI_BOSS_BY_ID.get(duelS.boss)
     if (!b) return undefined
     const state: 'dispo' | 'perdu' | 'gagne' = duelS.won ? 'gagne' : duelS.tries > 0 ? 'perdu' : 'dispo'
     return {
-      name: b.name, state, defi: bossSprite(b.id),
+      name: b.name, state,
       sprite: bossSprite(b.id, state === 'gagne' ? 'vaincu' : state === 'perdu' ? 'moqueur' : 'defi'),
-      go: () => go('accueil', 'duel'), appear: duelAppear,
+      go: () => go('accueil', 'duel'),
     }
   })
+  // La fête n'a lieu que si on vient de finir la session (étape qui passe à « fini » pendant que l'accueil est ouvert, ou retour de la
+  // dernière étape) et que le duel du jour est encore à jouer.
+  let feteFin = $state(false)
+  let feteVue = $state(lsGet(`barza.fete.fin.${day}`) === '1')
+  let filRef = $state<{ playH2: () => Promise<void> }>()
+  let h2 = $state(false)
+  $effect(() => {
+    if (feteVue || feteFin || step !== 'fini' || !duel) return
+    feteVue = true
+    lsSet(`barza.fete.fin.${day}`)
+    if (duel.state === 'dispo') feteFin = true
+  })
+  async function feteLater() {
+    h2 = true
+    feteFin = false
+    await tick()
+    await filRef?.playH2()
+    h2 = false
+  }
+  function feteDuel() { feteFin = false; go('accueil', 'duel') }
   let jourSub = $derived(counts.due ? `${Math.min(counts.due, JOUR_DUE_MAX)} mot${Math.min(counts.due, JOUR_DUE_MAX) > 1 ? 's' : ''} à revoir + ${JOUR_NEW} nouveaux` : `${JOUR_NEW} nouveaux mots`)
   let today = $derived($xp?.today ?? 0)
   let goal = $derived($xp?.goal ?? 400)
@@ -246,6 +243,10 @@
 
 <section class="home" bind:this={homeEl}>
   <div class="head">
+    <span class="langue" aria-label="Langue apprise : roumain, niveau B1">
+      <svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true"><rect width="7.34" height="16" fill="#0b3d91"/><rect x="7.34" width="7.34" height="16" fill="#f4c20d"/><rect x="14.68" width="7.34" height="16" fill="#cc1126"/></svg>
+      <b>Roumain</b><span class="niv">B1</span>
+    </span>
     <a class="avatar" class:cadre-brode={$lookLive.cadre === 'brode'} class:cadre-dore={$lookLive.cadre === 'dore'} class:cadre-vigne={$lookLive.cadre === 'vigne'} href="#/profil" aria-label="Profil"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.2 3.6-7 8-7s8 2.8 8 7"/></svg></a>
     {#if streak}
       <div class="pills">
@@ -309,11 +310,11 @@
     <CarteJeu compact />
   {:else}
     <!-- Accueil « bento » (VALIDÉ le 2026-12-20) : la session du jour d'abord, puis la scène (ciel vide rogné), puis le reste. -->
+    {#if feteFin && duel}<FeteFin {duel} onduel={feteDuel} onlater={() => void feteLater()} />{/if}
     {#if $chemin}
       <FilDuJour state={$chemin.state} {step} jour={jourCta} fete={menuFil}
         apprendre={startApprendreOuFete} quiz={startQuiz}
-        bonus={{ t: bonusInfo.title, s: `${bonusInfo.sub} · +1 cœur`, go: () => go('accueil', 'bonus'), done: bonusFait, ally: allySprite(bonusInfo.host, 'content'), appear: bonusAppear }}
-        {duel} />
+        {duel} hold={feteFin || h2 || (!feteVue && step === 'fini')} bind:this={filRef} />
     {/if}
 
     <div class="feuWrap"><FeuDeCamp {today} {goal} {reached} {bubble} festive={!!menu} streakText={streak?.todayValidated ? 'Série validée aujourd’hui' : `Série validée dès ${streakMin} XP`} /></div>
@@ -325,10 +326,24 @@
       </a>
     {/if}
 
+    <div class="tiles" use:reveal>
+      <button class="tile rev" onclick={() => go('reviser', counts.due + counts.fresh > 0 ? 'session' : '')}>
+        <span class="t-lab">À revoir</span>
+        <span class="t-big"><span class="t-ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M4 16V6a2 2 0 0 1 2-2h10"/></svg></span>{counts.due} mot{counts.due > 1 ? 's' : ''}</span>
+        <span class="t-go">Réviser · {Math.max(1, Math.round(counts.due / 4))} min →</span>
+      </button>
+      <StageStrip tile />
+    </div>
     <span class="lab" use:reveal>Pour le plaisir</span>
     <div class="sec jeuSec" use:reveal><CarteJeu /></div>
-    <span class="lab" use:reveal>Ta route</span>
-    <div class="sec" use:reveal><StageStrip tile /></div>
+    <!-- Bientôt (grisé, pas cliquable) : de quoi comprendre où va l'app, sans faux niveaux. -->
+    <div class="soon" aria-label="Bientôt disponible">
+      <div class="soon-hd"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Bientôt</div>
+      <div class="soon-box">
+        <div class="soon-r"><span class="soon-ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.5A8 8 0 1 1 21 12z"/></svg></span><div><b>Parler avec Lilia</b><small>Une vraie conversation, à voix haute</small></div></div>
+        <div class="soon-r"><span class="soon-ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></span><div><b>Niveau par compétence</b><small>Écouter, lire, écrire, parler</small></div></div>
+      </div>
+    </div>
     {#if chest}{@render ruban()}{/if}
     <span class="lab" use:reveal>Ta garde-robe</span>
     <div class="sec" use:reveal><BoutiqueVestiaire /></div>
@@ -341,12 +356,31 @@
   /* Accueil A « Respiration » (lot 20, VALIDÉ le 2026-12-12) : plus d'espace, un petit titre par bloc, ~2 écrans. */
   .home { display: flex; flex-direction: column; gap: 14px; padding-bottom: 24px; min-height: calc(100dvh - var(--tabbar-h) - 48px - env(safe-area-inset-top)); }
   .head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 2px; min-height: 44px; }
+  .head .avatar { order: 3; }
   .avatar { width: 44px; height: 44px; flex: none; border-radius: 999px; background: transparent; border: 0; display: grid; place-items: center; transition: transform .08s, opacity .08s; }
   .avatar:active { transform: scale(.9); opacity: .7; }
   .hello { display: flex; flex-direction: column; gap: 2px; min-width: 0; margin: 14px 0 6px; }
   .lab { margin-top: 34px; margin-bottom: -4px; font-size: 17px; font-weight: 700; color: var(--text); }
   .sec { display: flex; flex-direction: column; }
   .jeuSec { overflow-x: clip; }
+  .langue { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 12px; border-radius: 999px; background: var(--surface); color: var(--text); font-size: 15px; }
+  .langue .niv { font-size: 12px; font-weight: 800; background: color-mix(in srgb, var(--juste) 18%, transparent); color: var(--juste); border-radius: 6px; padding: 2px 6px; }
+  .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 6px; }
+  .tiles .tile { min-height: 108px; padding: 14px; display: flex; flex-direction: column; gap: 6px; box-sizing: border-box; border-radius: 18px; background: var(--surface); color: var(--text); text-align: left; border: 0; font: inherit; cursor: pointer; text-decoration: none; }
+  .tiles :global(a.tile) { background: var(--surface); }
+  .tile .t-lab { font-size: 12px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: var(--text-2); }
+  .tile .t-big { display: flex; align-items: center; gap: 8px; font-size: 24px; font-weight: 800; }
+  .tile .t-ic { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; background: color-mix(in srgb, var(--accent-btn) 14%, transparent); color: var(--accent-btn); }
+  .tile .t-go { margin-top: auto; font-size: 14px; font-weight: 800; }
+  .soon { display: flex; flex-direction: column; gap: 8px; margin-top: 18px; }
+  .soon-hd { display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: var(--text-2); }
+  .soon-hd::after { content: ''; flex: 1; height: 1px; background: var(--line); }
+  .soon-box { border: 1.5px dashed var(--line); border-radius: 18px; overflow: hidden; }
+  .soon-r { display: flex; align-items: center; gap: 12px; padding: 12px 14px; color: var(--text-2); }
+  .soon-r + .soon-r { border-top: 1.5px dashed var(--line); }
+  .soon-r b { display: block; font-size: 15px; }
+  .soon-r small { font-size: 13px; }
+  .soon-ic { width: 40px; height: 40px; display: grid; place-items: center; color: var(--text-2); opacity: .7; }
   .home > .ruban { margin-top: 2px; }
   .home :global(.fil) { margin-top: 10px; }
   /* Le ciel vide au-dessus de Barza est rogné (la carte de session est juste au-dessus). */

@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.62.0 — 2026-12-20
+
+Accueil version « designer » et fête de fin de session (validés par Léo).
+
+- **Fête de fin (F1+)** : une fois par jour, quand les 3 étapes sont faites, page plein écran : les 3 crans s'allument avec onde et éclats, flash, rayons, confettis, Barza bondit. Le duel arrive avec son intérêt en une ligne (« 5 questions sur tes mots du jour… »), « Relever le défi » ou « Plus tard »
+- **Le duel remplace la carte de session** (cercle à 3 crans, boss à droite ; état gagné vert, perdu neutre « Rien de perdu »). Retour par « Plus tard » : transition « La jauge s'enroule »
+- **Jeu bonus** retiré de l'accueil (le code des 4 jeux reste pour l'instant)
+- Tuiles À revoir et Ta route côte à côte, bloc « Bientôt » grisé (Parler avec Lilia, Niveau par compétence), pastille de langue Roumain B1 (non cliquable)
+
 ## 0.61.0 — 2026-12-20
 
 Nouvel accueil « bento » (maquette validée par Léo) : la session du jour passe en tête, la scène de Barza juste dessous.

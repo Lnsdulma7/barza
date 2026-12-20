@@ -2,43 +2,94 @@
   // Fil du jour (accueil repensé, maquettes A0v2-A1 et A2 du lot 17) : le chemin du jour se lit de haut en bas,
   // l'étape en cours devient le bouton principal. Remplace le Chemin horizontal + le bouton « Vocabulaire ».
   import { CHEMIN_APPRENDRE, type CheminState, type CheminStep } from '../../engine/jour'
-  import type { BonusApparition, DuelApparition } from '../../engine/duel'
-  import { apparitionSound, playBonus, playDuel, shakeCard } from '../duel/apparition'
-  import barzaFiere from '../../assets/cigogne/fiere.svg?url'
+    import { tick } from 'svelte'
+  import { feedback } from '../sfx'
+  import { reducedMotion } from '../fx/confetti'
   import Leu from '../lei/Leu.svelte'
   import Lettres from '../accueil/Lettres.svelte'
-  import { objetIcon } from '../coeurs/store'
-
+  
   type Cta = { t: string; s: string; go: () => void }
-  let { state: cs, step, jour, apprendre, quiz, bonus, duel, fete }: {
+  let { state: cs, step, jour, apprendre, quiz, duel, fete, hold = false }: {
     state: CheminState; step: CheminStep
     /** Menu de fête (v0.36, C2) : les 3 étapes prennent les couleurs et les mots de la fête. `t`/`s`/`short` : textes des 3 étapes. */
     fete?: { icone: string; vars: string; k: string[]; t: (string | undefined)[]; s: (string | undefined)[]; short: (string | undefined)[] }
     jour: Cta; apprendre: () => void; quiz: () => void
-    /** Jeu bonus du jour (lot 19) : apparaît quand les 3 étapes sont finies. `done` : cœur bonus déjà gagné. */
-    bonus?: Cta & { done: boolean; ally: string; appear?: BonusApparition}
-    /** Mini duel du jour (v0.35) : 5e marche, après le jeu bonus. `appear` : grande apparition du jour, ou petite secousse. */
-    duel?: { name: string; sprite: string; defi: string; state: 'dispo' | 'perdu' | 'gagne'; tomorrow?: string; go: () => void; appear?: DuelApparition | 'secousse' }
+    /** Vrai tant que la fête de fin est à l'écran : la carte de session reste, le duel attend. */
+    hold?: boolean
+    /** Mini duel du jour : remplace la carte de session quand les 3 étapes sont faites (VALIDÉ le 2026-12-20). */
+    duel?: { name: string; sprite: string; state: 'dispo' | 'perdu' | 'gagne'; go: () => void }
   } = $props()
-  let duelCard = $state<HTMLElement>()
-  let duelDot = $state<HTMLElement>()
-  let duelBoss = $state<HTMLElement>()
-  let duelTitle = $state<HTMLElement>()
-  let bonusCard = $state<HTMLElement>()
-  let bonusDot = $state<HTMLElement>()
-  let bonusAlly = $state<HTMLElement>()
-  let played = false
-  $effect(() => {
-    if (played) return
-    if (bonus?.appear && bonusCard && bonusDot) {
-      played = true
-      void playBonus(bonus.appear, { card: bonusCard, dot: bonusDot, from: null, ally: bonusAlly }, (k) => void apparitionSound(k))
-    } else if (duel?.appear && duelCard && duelDot && duelBoss && duelTitle) {
-      played = true
-      if (duel.appear === 'secousse') void shakeCard(duelCard)
-      else void playDuel(duel.appear, { card: duelCard, dot: duelDot, boss: duelBoss, title: duelTitle }, { boss: duel.defi, barza: barzaFiere, name: duel.name }, (k) => void apparitionSound(k))
+  let filEl = $state<HTMLElement>()
+  let swap = $state<HTMLElement>()
+  let sessEl = $state<HTMLElement>()
+  let dcEl = $state<HTMLElement>()
+  let phase = $state<'sess' | 'duel'>(hold ? 'sess' : 'duel')
+  let moving = $state(false)
+  $effect(() => { if (!hold && !moving) phase = 'duel' })
+  const wait = (ms: number) => new Promise<void>((r) => setTimeout(r, ms))
+  const OUT = 'cubic-bezier(.2,.8,.2,1)'
+  const rel = (el: Element) => { const r = el.getBoundingClientRect(), b = filEl!.getBoundingClientRect(); return { x: r.left - b.left, y: r.top - b.top, w: r.width, h: r.height, cx: r.left - b.left + r.width / 2, cy: r.top - b.top + r.height / 2 } }
+  /** Transition H2 (« La jauge s'enroule », VALIDÉE le 2026-12-20, un peu accélérée) : les 3 traits de la jauge s'enroulent en cercle, filent dans le
+   *  petit cercle à 3 crans de la carte du boss, qui s'ouvre autour. Appelée quand on quitte la fête avec « Plus tard ». */
+  export async function playH2() {
+    if (reducedMotion() || !filEl || !swap || !sessEl || !duel) { phase = 'duel'; return }
+    moving = true
+    await tick()
+    const dc = dcEl
+    const spans = [...sessEl.querySelectorAll<HTMLElement>('.gauge > span')]
+    if (!dc || spans.length < 3) { moving = false; phase = 'duel'; return }
+    dc.style.opacity = '0'
+    const h0 = sessEl.offsetHeight
+    swap.style.height = h0 + 'px'
+    const NS = 'http://www.w3.org/2000/svg'
+    const ov = document.createElementNS(NS, 'svg')
+    Object.assign(ov.style, { position: 'absolute', inset: '0', width: '100%', height: '100%', overflow: 'visible', zIndex: '7', pointerEvents: 'none' })
+    ov.innerHTML = '<defs><linearGradient id="h2g" x1="0" x2="1"><stop offset="0" stop-color="#ffb347"/><stop offset=".6" stop-color="#ffd66b"/><stop offset="1" stop-color="#fff4c2"/></linearGradient></defs>' + [0, 1, 2].map(() => '<path fill="none" stroke="url(#h2g)" stroke-linecap="round" style="filter:drop-shadow(0 0 5px #ffcf5c)"/>').join('')
+    filEl.append(ov)
+    const P = [...ov.querySelectorAll('path')]
+    const rs = spans.map(rel)
+    const N = 28, SPAN = 108 * Math.PI / 180
+    const lineP = (k: number) => [...Array(N)].map((_, j) => [rs[k].x + 4.5 + (rs[k].w - 9) * j / (N - 1), rs[k].cy])
+    const arcP = (k: number, cx: number, cy: number, R: number, rot: number) => [...Array(N)].map((_, j) => { const a = (-90 + k * 120 + 4 + rot) * Math.PI / 180 + SPAN * j / (N - 1); return [cx + Math.cos(a) * R, cy + Math.sin(a) * R] })
+    const mix = (a: number[][], b: number[][], t: number) => a.map((p, j) => [p[0] + (b[j][0] - p[0]) * t, p[1] + (b[j][1] - p[1]) * t])
+    const draw = (pts: number[][], k: number, sw: number) => { P[k].setAttribute('d', 'M' + pts.map((p) => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join('L')); P[k].setAttribute('stroke-width', String(sw)) }
+    const ease = (t: number) => (t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2)
+    const tween = (dur: number, fn: (e: number) => void) => new Promise<void>((res) => { const t0 = performance.now(); const f = (t: number) => { const u = Math.min(1, (t - t0) / dur); fn(ease(u)); if (u < 1) requestAnimationFrame(f); else res() }; requestAnimationFrame(f) })
+    for (let k = 0; k < 3; k++) draw(lineP(k), k, 9)
+    spans.forEach((s) => (s.style.visibility = 'hidden'))
+    void sessEl.animate([{ opacity: 1, transform: 'none', filter: 'blur(0)' }, { opacity: 0, transform: 'scale(.94)', filter: 'blur(4px)' }], { duration: 400, easing: OUT, fill: 'forwards' })
+    const C1 = { x: filEl.clientWidth / 2, y: rs[0].cy + 58 }, R1 = 74
+    await tween(120, (e) => [0, 1, 2].forEach((k) => draw(lineP(k).map((p) => [p[0], p[1] - 10 * e]), k, 9 + 3 * e)))
+    void feedback('etape')
+    await tween(540, (e) => [0, 1, 2].forEach((k) => draw(mix(lineP(k).map((p) => [p[0], p[1] - 10]), arcP(k, C1.x, C1.y, R1, -40), e), k, 12)))
+    await tween(480, (e) => [0, 1, 2].forEach((k) => draw(arcP(k, C1.x, C1.y, R1 + 6 * Math.sin(e * Math.PI), -40 + 400 * e), k, 12)))
+    void feedback('etape')
+    const ring = dc.querySelector<SVGElement>('.ringd')!
+    const rr = rel(ring), R2 = 38 * 64 / 92
+    await tween(390, (e) => [0, 1, 2].forEach((k) => draw(arcP(k, C1.x + (rr.cx - C1.x) * e, C1.y + (rr.cy - C1.y) * e, R1 + (R2 - R1) * e, 320 * (1 - e) + 360 * e), k, 12 + (9 * 64 / 92 - 12) * e)))
+    // La carte du boss s'ouvre autour du cercle.
+    const d = rel(dc)
+    const ox = rr.cx - d.x, oy = rr.cy - d.y
+    dc.style.opacity = '1'
+    const txt = [...dc.querySelectorAll<HTMLElement>('.kr, h2, .sb, .gob')]
+    txt.forEach((e) => (e.style.opacity = '0'))
+    const zmEl = dc.querySelector<HTMLElement>('.zm')
+    if (zmEl) zmEl.style.opacity = '0'
+    void swap.animate([{ height: h0 + 'px' }, { height: dc.offsetHeight + 'px' }], { duration: 400, easing: OUT, fill: 'forwards' })
+    await dc.animate([{ clipPath: `circle(30px at ${ox}px ${oy}px)` }, { clipPath: `circle(460px at ${ox}px ${oy}px)` }], { duration: 400, easing: 'cubic-bezier(.5,0,.2,1)' }).finished.catch(() => {})
+    ov.remove()
+    txt.forEach((e, i) => void e.animate([{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }], { duration: 260, delay: i * 60, easing: OUT, fill: 'forwards' }))
+    await wait(220)
+    if (zmEl) {
+      zmEl.style.opacity = '1'
+      void feedback('dragon')
+      await zmEl.animate([{ transform: 'translateY(70px) scale(.6)', opacity: 0 }, { transform: 'translateY(-14px) scale(1.15)', opacity: 1, offset: .6 }, { transform: 'none', opacity: 1 }], { duration: 460, easing: OUT }).finished.catch(() => {})
     }
-  })
+    moving = false
+    phase = 'duel'
+    swap.getAnimations().forEach((a) => a.cancel())
+    swap.style.height = ''
+  }
   const GLINTS = [[18, -2], [62, 4], [100, -6], [40, 22], [86, 24]]
   const ORDER: CheminStep[] = ['jour', 'apprendre', 'quiz']
   let cur = $derived(step === 'fini' ? 3 : ORDER.indexOf(step))
@@ -52,18 +103,22 @@
   // Jauge en 3 traits lumineux : un trait par étape ; l'étape en cours se remplit avec les leçons faites (au moins un éclat).
   let fill = $derived([0, 1, 2].map((i) => (i < cur ? 100 : i === cur ? (i === 1 ? Math.max(14, Math.round((100 * Math.min(cs.apprendre, CHEMIN_APPRENDRE)) / CHEMIN_APPRENDRE)) : 14) : 0)))
   let fini = $derived(cur >= 3)
+  let showDuel = $derived(!!duel && cur >= 3 && (phase === 'duel' || moving))
+  let showSess = $derived(!showDuel || moving)
 </script>
 
-<section class="fil" aria-label="Session du jour" style={fete?.vars}>
+<section class="fil" bind:this={filEl} aria-label="Session du jour" style={fete?.vars}>
   <ol>
     <li class="cur sess-li">
-      <div class="sess" class:fini class:fete={!!fete}>
+      <div class="swap" bind:this={swap}>
+      {#if showSess}
+      <div class="sess" bind:this={sessEl} class:fini class:fete={!!fete}>
         {#snippet corps()}
           <span class="label"><span class="fl1"><Lettres t="Session du jour" /></span>{#if fini}<span class="term gold"><Lettres t=" · terminée" />{#each GLINTS as g, i}<i class="glint" style="left:{g[0]}%;top:{g[1]}px;animation-delay:{i * 0.38}s" aria-hidden="true"></i>{/each}</span>{:else}<span class="tm"> · ≈ 9 min</span>{/if}</span>
           <span class="gauge" aria-hidden="true">{#each fill as f}<span><i class:cur={f > 0 && f < 100} style="width:{f}%"></i></span>{/each}</span>
           {#if fini}
             <span class="c-t">Session accomplie</span>
-            <span class="c-s">{bonus && !bonus.done ? 'Un jeu bonus t’attend juste en dessous.' : 'À demain pour la suite.'}</span>
+            <span class="c-s">À demain pour la suite.</span>
           {:else}
             {#if fete}<span class="c-k fk">{fete.k[cur]}</span>{/if}
             <span class="c-t">{steps[cur].t}</span>
@@ -81,40 +136,25 @@
           </button>
         {/if}
       </div>
+      {/if}
+      {#if showDuel && duel}
+        <div class="dc" bind:this={dcEl} class:win={duel.state === 'gagne'} class:lose={duel.state === 'perdu'}>
+          <svg class="ringd" viewBox="0 0 92 92" aria-hidden="true">
+            <defs><linearGradient id="dcg" x1="0" x2="1"><stop offset="0" stop-color="#ffb347" /><stop offset="1" stop-color="#fff4c2" /></linearGradient></defs>
+            {#each [0, 1, 2] as i}<circle cx="46" cy="46" r="38" fill="none" stroke="url(#dcg)" stroke-width="9" stroke-linecap="round" stroke-dasharray="71.59 167.17" transform="rotate({-86 + i * 120} 46 46)" style="filter:drop-shadow(0 0 5px #ffcf5c)" />{/each}
+            <path d="M32 47l10 10 18-21" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <div class="dtx">
+            <div class="kr"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" /></svg>Session accomplie</div>
+            <h2>{duel.state === 'gagne' ? `${duel.name} est vaincu` : duel.state === 'perdu' ? `${duel.name} a gagné cette manche` : `${duel.name} te défie`}</h2>
+            <div class="sb">{#if duel.state === 'gagne'}+15 lei gagnés. Nouveau défi demain.{:else if duel.state === 'perdu'}Rien de perdu : tu peux retenter, ou il revient demain.{:else}5 questions sur tes mots du jour<br />Facultatif · <Leu size={13} /> 15 lei à gagner{/if}</div>
+            {#if duel.state !== 'gagne'}<button class="gob braise" onclick={duel.go}>{duel.state === 'perdu' ? 'Revanche' : 'Relever le défi'}</button>{/if}
+          </div>
+          <img class="zm" src={duel.sprite} alt="" width="68" />
+        </div>
+      {/if}
+      </div>
     </li>
-    {#if cur >= 3 && bonus}
-      <li class="cur bonus-li">
-        <span class="dot star" aria-hidden="true" bind:this={bonusDot}>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1c140c" stroke-width="3.6" stroke-linecap="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg>
-        </span>
-        <button bind:this={bonusCard} class="cta bonus braise" class:fait={bonus.done} class:ferme={bonus.done} disabled={bonus.done} onclick={bonus.go}>
-          <span class="c-txt"><span class="c-k">{bonus.done ? 'Bonus du jour · fait' : 'Bonus du jour · nouveau'}</span><span class="c-t">{bonus.t}</span><span class="c-s">{#if bonus.done}<span class="ok">✓ Cœur gagné</span> · prochain jeu demain{:else}{bonus.s}{/if}</span></span>
-          <img bind:this={bonusAlly} class="b-ally" src={bonus.ally} alt="" width="46" height="49" />
-        </button>
-      </li>
-    {/if}
-    {#if cur >= 3 && duel}
-      <li class="cur duel-li">
-        <span class="dot duel" aria-hidden="true" bind:this={duelDot}>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#ff9db0" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M5 5l9 9M19 5l-9 9M7 17l-3 3M17 17l3 3"/></svg>
-        </span>
-        <button bind:this={duelCard} class="cta duel braise" class:ferme={duel.state === 'gagne'} disabled={duel.state === 'gagne'} onclick={duel.go}>
-          <span class="c-txt">
-            {#if duel.state === 'gagne'}
-              <span class="c-k">Mini duel · fait</span>
-              <span class="c-t" bind:this={duelTitle}>{duel.name} est vaincu</span>
-              <span class="c-s"><span class="ok">✓ Duel gagné</span> · prochain duel demain</span>
-            {:else}
-              <span class="c-k">{duel.state === 'perdu' ? 'Mini duel · revanche possible' : 'Mini duel · nouveau'}</span>
-              <span class="c-t" bind:this={duelTitle}>{duel.state === 'perdu' ? `${duel.name} t’a eu` : `${duel.name} te défie`}</span>
-              <span class="c-s">{duel.state === 'perdu' ? '5 nouvelles questions' : '5 questions · 1 faute permise'}</span>
-              <span class="chips"><span class="chip">+XP en jouant</span><span class="chip"><Leu size={14} />15 lei</span></span>
-            {/if}
-          </span>
-          <img bind:this={duelBoss} class="d-boss" class:idle={duel.state !== 'gagne'} src={duel.sprite} alt="" width="84" height="90" />
-        </button>
-      </li>
-    {/if}
   </ol>
 </section>
 
@@ -186,27 +226,20 @@
   .c-s { font-size: 14px; font-weight: 600; opacity: .88; }
   .soft .c-s { font-size: 13px; font-weight: 400; color: var(--text-2); opacity: 1; }
   /* Jeu bonus (lot 19) : violet, distinct du rouge du fil et du vert vigne du Jeu du jour ; réagit au toucher (Braise). */
-  .dot.star { background: #B48CE6; border-color: #B48CE6; color: #1c140c; box-shadow: 0 0 0 6px rgba(180,140,230,.22), 0 0 18px rgba(180,140,230,.55); font-size: 13px; }
-  .bonus-li { animation: eclot .6s cubic-bezier(.3, 1.5, .5, 1); }
-  .cta.bonus { position: relative; overflow: hidden; background: linear-gradient(135deg, #5B3F80, #3A2752); border: 0; box-shadow: none; }
-  .cta.bonus.fait { background: #271D33; box-shadow: none; }
-  .c-k { font-size: 13px; font-weight: 700; color: #E3CCF7; }
-  .b-ally { image-rendering: pixelated; position: relative; }
-  @keyframes sweep { 0%, 70% { left: -40px; } 100% { left: 110%; } }
-  @keyframes eclot { 0% { opacity: 0; transform: translateY(14px) scale(.96); } 100% { opacity: 1; transform: none; } }
-  /* Mini duel (v0.35) : « Fer du Zmeu », noir et rubis (VALIDÉ le 2026-12-17), boss en grand qui dépasse de la carte. */
-  .dot.duel { background: #1d0b10; border: 2px solid #d63456; box-shadow: 0 0 0 6px rgba(214,52,86,.22), 0 0 16px rgba(214,52,86,.4); }
-  .cta.duel { overflow: visible; min-height: 108px; padding-right: 96px; background: linear-gradient(135deg, #3a1420, #1d0b10); border: 1px solid rgba(214,52,86,.45);
-    box-shadow: none; }
-  .cta.duel .c-k { color: #ff9db0; }
-  .d-boss { position: absolute; right: 6px; bottom: 6px; image-rendering: pixelated; filter: drop-shadow(0 4px 0 rgba(0,0,0,.35)); }
-  .d-boss.idle { animation: bob 2.4s ease-in-out infinite; }
-  @keyframes bob { 50% { transform: translateY(-4px); } }
-  .chips { display: flex; gap: 6px; margin-top: 6px; flex-wrap: wrap; }
-  .chip { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 700; background: rgba(0,0,0,.3); border-radius: 999px; padding: 3px 9px; }
-  .cta.duel.ferme { min-height: 0; }
-  .cta.duel.ferme .d-boss { width: 62px; height: auto; }
-  @media (prefers-reduced-motion: reduce) { .bonus-li, .d-boss.idle { animation: none; } }
-  :global(.reduce-motion) .d-boss.idle { animation: none; }
-  :global(.reduce-motion) .bonus-li { animation: none; }
+  .swap { display: grid; }
+  .swap > * { grid-area: 1 / 1; }
+  /* Carte du duel (VERSION DU DESIGNER, 2026-12-20) : cercle à 3 crans, texte court, bouton blanc de 48 px, boss à droite. */
+  .dc { position: relative; border-radius: 22px; padding: 16px 18px 18px; color: #fff; background: #2a1018; border: 1px solid rgba(214,52,86,.5); box-shadow: 0 5px 0 #0f0508; display: flex; gap: 14px; min-height: 150px; }
+  .dc.win { background: #3f7a45; border-color: #2c5b30; box-shadow: 0 5px 0 #2c5b30; }
+  .dc.lose { background: #4a3426; border-color: #34241a; box-shadow: 0 5px 0 #34241a; }
+  .dc .ringd { width: 64px; height: 64px; flex: none; margin-top: 2px; }
+  .dtx { flex: 1; min-width: 0; }
+  .dc .kr { display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: #ffc2cf; padding-right: 76px; }
+  .dc.win .kr, .dc.lose .kr { color: #fff; }
+  .dc h2 { font-family: var(--font-title); font-size: 23px; line-height: 1.1; margin: 4px 0 4px; font-weight: 700; padding-right: 76px; }
+  .dc .sb { font-size: 14px; opacity: .95; display: block; }
+  .dc .sb :global(.leu) { vertical-align: -2px; }
+  .dc .gob { display: inline-flex; align-items: center; margin-top: 12px; background: #fff; color: #8f1f3b; border: 0; border-radius: 99px; min-height: 48px; padding: 0 20px; font: inherit; font-weight: 800; font-size: 15px; cursor: pointer; }
+  .dc .zm { position: absolute; right: 10px; top: 8px; filter: drop-shadow(0 4px 0 rgba(0,0,0,.35)); }
+  .dc.win .zm, .dc.lose .zm { top: 14px; }
 </style>
