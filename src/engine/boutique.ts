@@ -4,6 +4,7 @@
 // Jamais de contenu d'apprentissage ni d'objet bonus de boss en vente (cartes validées).
 
 import { BULLES, CADRES, CONFETTIS, CRIS_BOUTIQUE, TENUES, THEME_VARA } from '../ui/cosmetiques'
+import { lazyFields, msg } from '../i18n/lazy'
 
 export const CADRE_COULEURS = { brode: ['#EF6A5C', '#E9B872', '#17120F'], dore: ['#E9B872', '#f6d38a', '#17120F'], vigne: ['#3A6446', '#A9DDB0', '#17120F'] }
 export const BULLE_COULEURS = { papier: ['#f6eee4', '#d9ccb8', '#24160f'], brodee: ['#2D2420', '#EF6A5C', '#F6EEE4'], bois: ['#6e452c', '#E9B872', '#F6EEE4'] }
@@ -32,34 +33,39 @@ export interface Objet {
   lang?: 'ro'
 }
 
+/** Objet de la boutique dont le nom et la description sont lus dans le catalogue (`catalogue.<clé>.nom`). */
+const std = (base: Omit<Objet, 'nom' | 'desc'>, cle: string): Objet => lazyFields(base, { nom: () => msg(`catalogue.${cle}.nom`), desc: () => msg(`catalogue.${cle}.desc`) }) as Objet
+/** Objet dont le nom et la description viennent d'une autre table lazy (cosmétiques). */
+const from = (base: Omit<Objet, 'nom' | 'desc'>, nom: () => string, desc: () => string): Objet => lazyFields(base, { nom, desc }) as Objet
+
 export const CATALOGUE: Objet[] = [
-  { id: 'acc:chapeau', rayon: 'cigogne', slot: 'accessoire', value: 'chapeau', nom: 'Chapeau de paille', desc: 'Pour les étés à la campagne, chez bunica.', prix: 350, icone: 'chapeau' },
-  { id: 'acc:lunettes', rayon: 'cigogne', slot: 'accessoire', value: 'lunettes', nom: 'Lunettes de soleil', desc: 'Pour la route du sud, vers Cahul.', prix: 350, icone: 'lunettes' },
-  { id: 'acc:ghiocel', rayon: 'cigogne', slot: 'accessoire', value: 'ghiocel', nom: 'Perce-neige', desc: 'Ghiocel : première fleur du printemps, souvent offerte avec le mărțișor. Accroché au foulard.', prix: 350, icone: 'ghiocel' },
-  { id: 'acc:cozonac', rayon: 'cigogne', slot: 'accessoire', value: 'cozonac', nom: 'Cozonac', desc: 'Une part de brioche marbrée, celle des fêtes.', prix: 350, icone: 'cozonac' },
-  { id: 'theme:cricova', rayon: 'theme', slot: 'theme', value: 'cricova', nom: 'Nuit de Cricova', desc: 'Bordeaux des caves de Cricova et or du vin. Toute l’interface change de couleurs.', prix: 1600, nuancier: ['#1a0f14', '#5a1f33', '#d9b26a'] },
-  { id: 'theme:iarna', rayon: 'theme', slot: 'theme', value: 'iarna', nom: 'Iarnă', desc: 'L’hiver moldave : bleu givre et neige. Toute l’interface change de couleurs.', prix: 1600, nuancier: ['#0f151b', '#25323d', '#8fcbea'] },
-  { id: 'frise:vigne', rayon: 'frise', slot: 'frise', value: 'vigne', nom: 'Frise vigne', desc: 'Feuilles et grappes en point de croix.', prix: 500, icone: 'frise' },
-  { id: 'frise:etoile', rayon: 'frise', slot: 'frise', value: 'etoile', nom: 'Frise étoile', desc: 'L’étoile à huit branches des tapis moldaves.', prix: 500, icone: 'frise' },
-  { id: 'frise:epis', rayon: 'frise', slot: 'frise', value: 'epis', nom: 'Frise épis', desc: 'Épis de blé en chevrons.', prix: 500, icone: 'frise' },
-  { id: 'timbre:tambal', rayon: 'sons', slot: 'timbre', value: 'tambal', nom: 'Sons Țambal', desc: 'Toutes les réponses jouées au țambal, le cymbalum des orchestres de mariage.', prix: 700, icone: 'notes' },
-  { id: 'timbre:cloche', rayon: 'sons', slot: 'timbre', value: 'cloche', nom: 'Sons Clochette', desc: 'Toutes les réponses jouées sur des clochettes claires.', prix: 700, icone: 'notes' },
-  { id: 'titre:ucenic', rayon: 'titre', slot: 'titre', value: 'Ucenic', nom: '« Ucenic »', desc: 'Apprenti : sous ton nom dans le profil.', prix: 150, icone: 'titre', lang: 'ro' },
-  { id: 'titre:calator', rayon: 'titre', slot: 'titre', value: 'Călător', nom: '« Călător »', desc: 'Voyageur : sous ton nom dans le profil.', prix: 150, icone: 'titre', lang: 'ro' },
-  { id: 'titre:vorbaret', rayon: 'titre', slot: 'titre', value: 'Vorbăreț', nom: '« Vorbăreț »', desc: 'Bavard : sous ton nom dans le profil.', prix: 150, icone: 'titre', lang: 'ro' },
-  { id: 'titre:povestitor', rayon: 'titre', slot: 'titre', value: 'Povestitor', nom: '« Povestitor »', desc: 'Conteur : sous ton nom dans le profil.', prix: 150, icone: 'titre', lang: 'ro' },
-  { id: 'titre:gospodar', rayon: 'titre', slot: 'titre', value: 'Gospodar', nom: '« Gospodar »', desc: 'Bon maître de maison : sous ton nom dans le profil.', prix: 150, icone: 'titre', lang: 'ro' },
+  std({ id: 'acc:chapeau', rayon: 'cigogne', slot: 'accessoire', value: 'chapeau', prix: 350, icone: 'chapeau' }, 'accChapeau'),
+  std({ id: 'acc:lunettes', rayon: 'cigogne', slot: 'accessoire', value: 'lunettes', prix: 350, icone: 'lunettes' }, 'accLunettes'),
+  std({ id: 'acc:ghiocel', rayon: 'cigogne', slot: 'accessoire', value: 'ghiocel', prix: 350, icone: 'ghiocel' }, 'accGhiocel'),
+  std({ id: 'acc:cozonac', rayon: 'cigogne', slot: 'accessoire', value: 'cozonac', prix: 350, icone: 'cozonac' }, 'accCozonac'),
+  std({ id: 'theme:cricova', rayon: 'theme', slot: 'theme', value: 'cricova', prix: 1600, nuancier: ['#1a0f14', '#5a1f33', '#d9b26a'] }, 'themeCricova'),
+  std({ id: 'theme:iarna', rayon: 'theme', slot: 'theme', value: 'iarna', prix: 1600, nuancier: ['#0f151b', '#25323d', '#8fcbea'] }, 'themeIarna'),
+  std({ id: 'frise:vigne', rayon: 'frise', slot: 'frise', value: 'vigne', prix: 500, icone: 'frise' }, 'friseVigne'),
+  std({ id: 'frise:etoile', rayon: 'frise', slot: 'frise', value: 'etoile', prix: 500, icone: 'frise' }, 'friseEtoile'),
+  std({ id: 'frise:epis', rayon: 'frise', slot: 'frise', value: 'epis', prix: 500, icone: 'frise' }, 'friseEpis'),
+  std({ id: 'timbre:tambal', rayon: 'sons', slot: 'timbre', value: 'tambal', prix: 700, icone: 'notes' }, 'timbreTambal'),
+  std({ id: 'timbre:cloche', rayon: 'sons', slot: 'timbre', value: 'cloche', prix: 700, icone: 'notes' }, 'timbreCloche'),
+  std({ id: 'titre:ucenic', rayon: 'titre', slot: 'titre', value: 'Ucenic', prix: 150, icone: 'titre', lang: 'ro' }, 'titreUcenic'),
+  std({ id: 'titre:calator', rayon: 'titre', slot: 'titre', value: 'Călător', prix: 150, icone: 'titre', lang: 'ro' }, 'titreCalator'),
+  std({ id: 'titre:vorbaret', rayon: 'titre', slot: 'titre', value: 'Vorbăreț', prix: 150, icone: 'titre', lang: 'ro' }, 'titreVorbaret'),
+  std({ id: 'titre:povestitor', rayon: 'titre', slot: 'titre', value: 'Povestitor', prix: 150, icone: 'titre', lang: 'ro' }, 'titrePovestitor'),
+  std({ id: 'titre:gospodar', rayon: 'titre', slot: 'titre', value: 'Gospodar', prix: 150, icone: 'titre', lang: 'ro' }, 'titreGospodar'),
   // Lot 20 : accessoires de Barza en plus (350).
-  { id: 'acc:fluier', rayon: 'cigogne', slot: 'accessoire', value: 'fluier', nom: 'Fluier', desc: 'La flûte de berger des collines, tenue devant le corps.', prix: 350, icone: 'fluier' },
-  { id: 'acc:batista', rayon: 'cigogne', slot: 'accessoire', value: 'batista', nom: 'Batistă brodée', desc: 'Un mouchoir brodé au point de croix, glissé sous l’aile.', prix: 350, icone: 'batista' },
-  { id: 'acc:spice', rayon: 'cigogne', slot: 'accessoire', value: 'spice', nom: 'Coroniță d’épis', desc: 'Une couronne d’épis de blé, comme à la moisson.', prix: 350, icone: 'spice' },
-  { id: 'theme:vara', rayon: 'theme', slot: 'theme', value: 'vara', nom: THEME_VARA.nom, desc: THEME_VARA.desc, prix: 1600, nuancier: THEME_VARA.nuancier },
-  ...(['pommier', 'raisin', 'flocons'] as const).map((c): Objet => ({ id: `confettis:${c}`, rayon: 'confettis', slot: 'confettis', value: c, nom: CONFETTIS[c].nom, desc: CONFETTIS[c].desc, prix: 450, nuancier: CONFETTIS[c].couleurs.slice(0, 3) })),
-  ...(['lilia', 'nicu', 'bunica'] as const).map((a): Objet => ({ id: `tenue:${a}`, rayon: 'allies', slot: `tenue_${a}` as Emplacement, value: a, nom: TENUES[a].nom, desc: `${TENUES[a].desc} Visible dans toutes les scènes.`, prix: 600, icone: a === 'lilia' ? 'ie' : a === 'nicu' ? 'caciula' : 'tenue' })),
-  ...(['rafale', 'fluier', 'trille'] as const).map((c): Objet => ({ id: `cri:${c}`, rayon: 'cri', slot: 'cri', value: c, nom: CRIS_BOUTIQUE[c].nom, desc: `${CRIS_BOUTIQUE[c].desc} Quand tu touches Barza.`, prix: 400, icone: c === 'rafale' ? 'notes' : 'fluier' })),
-  ...(['brode', 'dore', 'vigne'] as const).map((c): Objet => ({ id: `cadre:${c}`, rayon: 'cadre', slot: 'cadre', value: c, nom: CADRES[c].nom, desc: CADRES[c].desc, prix: 300, nuancier: CADRE_COULEURS[c] })),
-  ...(['papier', 'brodee', 'bois'] as const).map((b): Objet => ({ id: `bulle:${b}`, rayon: 'bulle', slot: 'bulle', value: b, nom: BULLES[b].nom, desc: `${BULLES[b].desc} Pour les messages de Barza.`, prix: 250, nuancier: BULLE_COULEURS[b] })),
-  { id: 'gel', rayon: 'utile', value: 'gel', nom: 'Gel de série', desc: 'Protège ta série un jour où tu ne peux pas jouer, après les gels gagnés. Un seul acheté en réserve.', prix: 300, icone: 'gel' },
+  std({ id: 'acc:fluier', rayon: 'cigogne', slot: 'accessoire', value: 'fluier', prix: 350, icone: 'fluier' }, 'accFluier'),
+  std({ id: 'acc:batista', rayon: 'cigogne', slot: 'accessoire', value: 'batista', prix: 350, icone: 'batista' }, 'accBatista'),
+  std({ id: 'acc:spice', rayon: 'cigogne', slot: 'accessoire', value: 'spice', prix: 350, icone: 'spice' }, 'accSpice'),
+  from({ id: 'theme:vara', rayon: 'theme', slot: 'theme', value: 'vara', prix: 1600, nuancier: THEME_VARA.nuancier }, () => THEME_VARA.nom, () => THEME_VARA.desc),
+  ...(['pommier', 'raisin', 'flocons'] as const).map((c): Objet => from({ id: `confettis:${c}`, rayon: 'confettis', slot: 'confettis', value: c, prix: 450, nuancier: CONFETTIS[c].couleurs.slice(0, 3) }, () => CONFETTIS[c].nom, () => CONFETTIS[c].desc)),
+  ...(['lilia', 'nicu', 'bunica'] as const).map((a): Objet => from({ id: `tenue:${a}`, rayon: 'allies', slot: `tenue_${a}` as Emplacement, value: a, prix: 600, icone: a === 'lilia' ? 'ie' : a === 'nicu' ? 'caciula' : 'tenue' }, () => TENUES[a].nom, () => `${TENUES[a].desc} ${msg('catalogue.suffixeTenue')}`)),
+  ...(['rafale', 'fluier', 'trille'] as const).map((c): Objet => from({ id: `cri:${c}`, rayon: 'cri', slot: 'cri', value: c, prix: 400, icone: c === 'rafale' ? 'notes' : 'fluier' }, () => CRIS_BOUTIQUE[c].nom, () => `${CRIS_BOUTIQUE[c].desc} ${msg('catalogue.suffixeCri')}`)),
+  ...(['brode', 'dore', 'vigne'] as const).map((c): Objet => from({ id: `cadre:${c}`, rayon: 'cadre', slot: 'cadre', value: c, prix: 300, nuancier: CADRE_COULEURS[c] }, () => CADRES[c].nom, () => CADRES[c].desc)),
+  ...(['papier', 'brodee', 'bois'] as const).map((b): Objet => from({ id: `bulle:${b}`, rayon: 'bulle', slot: 'bulle', value: b, prix: 250, nuancier: BULLE_COULEURS[b] }, () => BULLES[b].nom, () => `${BULLES[b].desc} ${msg('catalogue.suffixeBulle')}`)),
+  std({ id: 'gel', rayon: 'utile', value: 'gel', prix: 300, icone: 'gel' }, 'gel'),
 ]
 
 export const BY_ID = new Map(CATALOGUE.map((o) => [o.id, o]))

@@ -2,6 +2,10 @@
 import { describe, expect, it } from 'vitest'
 import { catalogs, fill, findMessage, keysOf, registerCatalog, t, varsOf } from '../src/i18n'
 import { fr } from '../src/i18n/fr'
+import { OBJETS, OBJET_FAMILLES, OBJET_IDS } from '../src/engine/objets'
+import { CATALOGUE } from '../src/engine/boutique'
+import { ACCESSOIRES } from '../src/ui/accessoires'
+import { BULLES, CADRES, CONFETTIS, CRIS_BOUTIQUE, TENUES, THEME_VARA } from '../src/ui/cosmetiques'
 
 describe('t()', () => {
   it('lit un texte simple et remplace les variables', () => {
@@ -87,5 +91,27 @@ describe('catalogue français', () => {
 describe('listes dans un message', () => {
   it('les initiales des jours sont sept, de dimanche à samedi', () => {
     expect(t('initialesJours.semaine').split(' ')).toHaveLength(7)
+  })
+})
+
+describe('catalogues à lecture paresseuse (objets, boutique, accessoires, cosmétiques)', () => {
+  // Une clé de catalogue absente ferait afficher la clé elle-même (`objets.plume.nom`).
+  const cle = /^[a-zA-Z]+\.[\w.]+$/
+  const textes: [string, string | undefined][] = []
+  for (const id of OBJET_IDS) textes.push([`objet ${id} nom`, OBJETS[id].nom], [`objet ${id} effet`, OBJETS[id].effet])
+  for (const f of OBJET_FAMILLES) textes.push([`famille ${f.ids[0]}`, f.titre])
+  for (const o of CATALOGUE) textes.push([`boutique ${o.id} nom`, o.nom], [`boutique ${o.id} desc`, o.desc])
+  for (const [k, a] of Object.entries(ACCESSOIRES)) textes.push([`accessoire ${k} nom`, a.nom])
+  for (const [k, a] of Object.entries(ACCESSOIRES)) if (k !== 'sac') textes.push([`accessoire ${k} avec`, a.avec])
+  for (const [n, rec] of Object.entries({ TENUES, CADRES, BULLES, CONFETTIS, CRIS_BOUTIQUE })) for (const [k, v] of Object.entries(rec)) textes.push([`${n} ${k} nom`, v.nom], [`${n} ${k} desc`, v.desc])
+  textes.push(['thème Vară nom', THEME_VARA.nom], ['thème Vară desc', THEME_VARA.desc])
+
+  it.each(textes)('%s a un texte', (_nom, texte) => {
+    expect(texte).toBeTruthy()
+    expect(texte).not.toMatch(cle)
+  })
+  it('les noms des objets sont ceux d’avant', () => {
+    expect(OBJETS['potion-verte'].nom).toBe('Potion')
+    expect(OBJETS.fer.nom).toBe('Fer à cheval')
   })
 })
