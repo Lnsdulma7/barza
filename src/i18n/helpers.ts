@@ -45,3 +45,9 @@ export function periodOptions(): { id: Period; label: string }[] {
 export function allyShort(id: string): string {
   return id in fr.alliesCourt ? t(`alliesCourt.${id}` as MessageKey) : id
 }
+
+/** Nom complet d'un personnage (répétition à voix haute) ; « leo » devient le nom du joueur. */
+export function allyFull(id: string): string {
+  if (id === 'leo') return t('profil.nom')
+  return id in fr.alliesNom ? t(`alliesNom.${id}` as MessageKey) : id
+}

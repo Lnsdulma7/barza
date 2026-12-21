@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { t } from '../../i18n'
+  import { allyFull } from '../../i18n/helpers'
   import SonIcone from '../SonIcone.svelte'
   // L8-L11 · Mode « Répéter » (shadowing, lot 19, v0.16.2) : phrase par phrase, écouter le modèle (voix de l'allié),
   // s'enregistrer (micro local, arrêt auto 15 s), comparer. Pas de note ni d'XP ; seul le dernier essai par phrase
@@ -48,8 +50,7 @@
     if (recs.get(lines[i]?.ref)) phase = 'compare'
   })
 
-  const SHORT: Record<string, string> = { andrei: 'Vărul Andrei', bunica: 'Bunica Ileana', cumatra: 'Cumătra Tania', nicu: 'Nea Nicu', lilia: 'Doamna Lilia', nanas: 'Nașul Vasile', leo: 'Léo' }
-  const speaker = (l: ShadowLine) => (!l.who ? 'Narrateur' : l.name ?? SHORT[l.who] ?? l.who)
+  const speaker = (l: ShadowLine) => (!l.who ? t('repeter.narrateur') : l.name ?? allyFull(l.who))
   const isAlly = (l: ShadowLine) => !!l.who && l.who !== 'leo' && ALLIES.has(l.who as never)
   function voiceOf(l: ShadowLine) {
     const a = isAlly(l) ? ALLIES.get(l.who as never) : undefined
@@ -179,12 +180,12 @@
 
 {#snippet top()}
   <header class="top">
-    <a href="#/lire/histoires" class="round" aria-label="Retour aux histoires">
+    <a href="#/lire/histoires" class="round" aria-label={t('lecteur.retourHistoires')}>
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
     </a>
     <div class="titles">
       <h1 lang="ro">{story?.title}</h1>
-      <span class="muted s12">Répéter à voix haute · phrase {i + 1} sur {lines.length}</span>
+      <span class="muted s12">{t('repeter.sousTitre', { n: i + 1, total: lines.length })}</span>
     </div>
   </header>
   <div class="progress" aria-hidden="true"><span style={`width: ${Math.round((100 * (i + 1)) / lines.length)}%`}></span></div>
@@ -198,49 +199,49 @@
       {:else}
         <span class="init" class:leo={line.who === 'leo'} aria-hidden="true">{speaker(line).slice(0, 1)}</span>
       {/if}
-      <span class="col"><b class="s14">{speaker(line)}</b><span class="muted s12">{isAlly(line) ? `Voix de ${speaker(line).split(' ').pop()}` : 'Voix de synthèse'} · roumain standard</span></span>
+      <span class="col"><b class="s14">{speaker(line)}</b><span class="muted s12">{isAlly(line) ? t('repeter.voixDe', { nom: speaker(line).split(' ').pop() ?? '' }) : t('repeter.voixSynthese')}</span></span>
     </div>
     <p lang="ro" class="ro">{nbHyphen(line.ro)}</p>
     {#if showFr}
-      <span class="fr">{#if line.fr}{frNb(line.fr)}{:else}<b class="frp">Tout le paragraphe :</b> {frNb(story?.blocks[line.block].fr ?? '')}{/if}</span>
+      <span class="fr">{#if line.fr}{frNb(line.fr)}{:else}<b class="frp">{t('repeter.toutParagraphe')}</b> {frNb(story?.blocks[line.block].fr ?? '')}{/if}</span>
     {/if}
   </div>
 {/snippet}
 
 {#if !story}
-  <section class="card"><p>Cette histoire n’existe pas.</p><a href="#/lire/histoires">Retour aux histoires</a></section>
+  <section class="card"><p>{t('lecteur.inexistante')}</p><a href="#/lire/histoires">{t('lecteur.retourHistoires')}</a></section>
 {:else if phase === 'fin'}
   <section class="fin">
     <div class="b-head">
       <Cigogne humeur="contente" taille={72} />
       <div class="col">
-        <span class="label">Histoire répétée</span>
+        <span class="label">{t('repeter.terminee')}</span>
         <span class="b-t" lang="ro">{story.title}</span>
-        <span class="muted s14">{count.said} phrase{count.said > 1 ? 's' : ''} répétée{count.said > 1 ? 's' : ''} sur {count.total}</span>
+        <span class="muted s14">{t('repeter.repetees', { n: count.said, total: count.total })}</span>
       </div>
     </div>
     <div class="frise" aria-hidden="true"></div>
     <div class="list">
-      <span class="label">Tes derniers essais</span>
+      <span class="label">{t('repeter.derniersEssais')}</span>
       {#each lines as l, k (l.ref)}
         {@const r = recs.get(l.ref)}
         <div class="lrow">
           <span lang="ro" class="lro">{nbHyphen(l.ro)}</span>
           {#if r}
-            <button class="mini" aria-label={`Réécouter ma voix : phrase ${k + 1}`} onclick={() => { halt(); const t = ++run; playing = 'me'; stopPlay = playBlob(r.audio, () => { if (t === run) playing = null }) }}>
+            <button class="mini" aria-label={t('repeter.reecouterVoixAria', { n: k + 1 })} onclick={() => { halt(); const t = ++run; playing = 'me'; stopPlay = playBlob(r.audio, () => { if (t === run) playing = null }) }}>
               <svg width="14" height="14" viewBox="0 0 24 24" fill="var(--juste)" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>
             </button>
           {:else}
-            <span class="muted s11 w40">{said.includes(l.ref) ? 'dite' : 'passée'}</span>
+            <span class="muted s11 w40">{said.includes(l.ref) ? t('repeter.dite') : t('repeter.passee')}</span>
           {/if}
         </div>
       {/each}
-      <span class="muted s12 note">Seul ton dernier essai par phrase est gardé, sur ce téléphone. Il n’est pas dans la sauvegarde exportée.</span>
-      {#if recs.size}<button class="link left" onclick={wipe}>Effacer mes enregistrements de cette histoire</button>{/if}
+      <span class="muted s12 note">{t('repeter.noteGarde')}</span>
+      {#if recs.size}<button class="link left" onclick={wipe}>{t('repeter.effacer')}</button>{/if}
     </div>
     <span class="grow"></span>
-    <button class="btn block big" onclick={() => go('lire', 'histoires')}>Retour aux histoires</button>
-    <button class="link" onclick={restart}>Recommencer depuis le début</button>
+    <button class="btn block big" onclick={() => go('lire', 'histoires')}>{t('lecteur.retourHistoires')}</button>
+    <button class="link" onclick={restart}>{t('repeter.recommencer')}</button>
   </section>
 {:else}
   <section class="rep">
@@ -249,91 +250,91 @@
 
     {#if phase === 'rec'}
       <div class="recz">
-        <span class="live" role="status"><span class="dot" aria-hidden="true"></span>Enregistrement · {mmss(elapsed)}</span>
+        <span class="live" role="status"><span class="dot" aria-hidden="true"></span>{t('repeter.enregistrement', { duree: mmss(elapsed) })}</span>
         {@render wave([...Array(Math.max(0, 40 - live.length)).fill(0.04), ...live], 'red big')}
         <div class="pulse">
           <span class="ring r1" aria-hidden="true"></span><span class="ring r2" aria-hidden="true"></span>
-          <button class="stop" aria-label="Arrêter l’enregistrement" onclick={stopRecording}>
+          <button class="stop" aria-label={t('repeter.arreterAria')} onclick={stopRecording}>
             <svg width="24" height="24" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>
           </button>
         </div>
-        <span class="muted s13 c">Dis la phrase à voix haute, puis touche le carré.<br />Arrêt automatique après 15 secondes.</span>
+        <span class="muted s13 c">{t('repeter.diteCarre')}<br />{t('repeter.arretAuto')}</span>
       </div>
     {:else}
       <div class="chips">
         <button class="chip" aria-pressed={!slow} onclick={() => (slow = false)}>1×</button>
         <button class="chip" aria-pressed={slow} onclick={() => (slow = true)}>0,8×</button>
         <span class="grow"></span>
-        <button class="chip" aria-pressed={showFr} onclick={() => (showFr = !showFr)} aria-label="Afficher le français">FR</button>
+        <button class="chip" aria-pressed={showFr} onclick={() => (showFr = !showFr)} aria-label={t('repeter.afficherFr')}>FR</button>
       </div>
 
       {#if phase === 'ecoute'}
         <div class="step">
-          <span class="label">1 · Écoute</span>
+          <span class="label">{t('repeter.etape1')}</span>
           {#if canSpeak()}
-            <button class="listen" aria-label={playing ? 'Arrêter' : 'Écouter la phrase'} onclick={listen}>
+            <button class="listen" aria-label={playing ? t('repeter.arreter') : t('repeter.ecouterPhrase')} onclick={listen}>
               {#if playing}
                 <svg width="28" height="28" viewBox="0 0 24 24" fill="var(--ocre)" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
               {:else}
                 <span style="color:var(--ocre);display:inline-flex"><SonIcone size={30} /></span>
               {/if}
             </button>
-            <span class="muted s13">{listens ? `Écoutée ${listens} fois` : 'Écoute-la une ou deux fois'}</span>
+            <span class="muted s13">{listens ? t('repeter.ecoutee', { n: listens }) : t('repeter.ecouteUneFois')}</span>
           {:else}
-            <span class="muted s13">Pas de synthèse vocale sur cet appareil.</span>
+            <span class="muted s13">{t('repeter.pasSynthese')}</span>
           {/if}
         </div>
         <span class="grow"></span>
         <div class="foot">
-          <span class="label c">2 · Répète</span>
+          <span class="label c">{t('repeter.etape2')}</span>
           {#if mic}
             <p class="warn s13" role="status">
-              {mic === 'refuse' ? 'Micro refusé : tu peux l’autoriser dans les réglages du site (cadenas de Chrome).' : mic === 'absent' ? 'Pas de micro disponible ici.' : 'Le micro n’a pas démarré.'}
-              Tu peux répéter à voix haute sans t’enregistrer.
+              {mic === 'refuse' ? t('repeter.micRefuse') : mic === 'absent' ? t('repeter.micAbsent') : t('repeter.micPasDemarre')}
+              {t('repeter.sansEnregistrer')}
             </p>
-            <button class="btn block big" onclick={saidWithoutMic}>Je l’ai dite · phrase suivante</button>
-            {#if mic !== 'absent'}<button class="link" onclick={() => { mic = null; record() }}>Réessayer le micro</button>{/if}
+            <button class="btn block big" onclick={saidWithoutMic}>{t('repeter.jeLAiDite')}</button>
+            {#if mic !== 'absent'}<button class="link" onclick={() => { mic = null; record() }}>{t('repeter.reessayerMicro')}</button>{/if}
           {:else}
             <button class="btn block big mic" onclick={record}>
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg>
-              Enregistrer ma voix
+              {t('repeter.enregistrer')}
             </button>
           {/if}
           <div class="nav">
-            <button class="link" disabled={i === 0} onclick={() => goTo(i - 1)}>‹ Précédente</button>
-            <button class="link" onclick={() => goTo(i + 1)}>{i < lines.length - 1 ? 'Passer ›' : 'Terminer ›'}</button>
+            <button class="link" disabled={i === 0} onclick={() => goTo(i - 1)}>{t('repeter.precedente')}</button>
+            <button class="link" onclick={() => goTo(i + 1)}>{i < lines.length - 1 ? t('repeter.passer') : t('repeter.terminer')}</button>
           </div>
         </div>
       {:else if mine}
         <div class="cmp">
-          <span class="label">3 · Compare</span>
+          <span class="label">{t('repeter.etape3')}</span>
           <div class="track" class:on={playing === 'model'}>
-            <button class="tp model" aria-label="Écouter le modèle" onclick={listen}>
+            <button class="tp model" aria-label={t('repeter.ecouterModeleAria')} onclick={listen}>
               {#if playing === 'model'}<svg width="18" height="18" viewBox="0 0 24 24" fill="#17120F" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>{:else}<span style="color:#17120F;display:inline-flex"><SonIcone size={20} /></span>{/if}
             </button>
-            <span class="col"><span class="s14"><b>Modèle</b> <span class="muted">· {speaker(line).split(' ').pop()}, {slow ? '0,8×' : '1×'}</span></span>{@render wave(modelBars(line.ro, BARS), 'ocre')}</span>
+            <span class="col"><span class="s14"><b>{t('repeter.modele')}</b> <span class="muted">{t('repeter.modeleDetail', { nom: speaker(line).split(' ').pop() ?? '', vitesse: slow ? '0,8×' : '1×' })}</span></span>{@render wave(modelBars(line.ro, BARS), 'ocre')}</span>
           </div>
           <div class="track me" class:on={playing === 'me'}>
-            <button class="tp mine" aria-label="Écouter ma voix" onclick={playMine}>
+            <button class="tp mine" aria-label={t('repeter.ecouterVoixAria')} onclick={playMine}>
               {#if playing === 'me'}<svg width="18" height="18" viewBox="0 0 24 24" fill="#17120F" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>{:else}<svg width="18" height="18" viewBox="0 0 24 24" fill="#17120F" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>{/if}
             </button>
-            <span class="col"><span class="s14"><b>Toi</b> <span class="muted">· essai {mine.tries ?? 1} · {mmss(Math.round((mine.ms ?? 0) / 1000))}</span></span>{@render wave(mine.peaks ?? Array(BARS).fill(0.3), 'vert')}</span>
+            <span class="col"><span class="s14"><b>{t('repeter.toi')}</b> <span class="muted">{t('repeter.toiDetail', { n: mine.tries ?? 1, duree: mmss(Math.round((mine.ms ?? 0) / 1000)) })}</span></span>{@render wave(mine.peaks ?? Array(BARS).fill(0.3), 'vert')}</span>
           </div>
           <button class="both" onclick={playBoth}>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="var(--text)" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>
-            {playing === 'both' ? 'Arrêter' : 'Modèle puis toi, à la suite'}
+            {playing === 'both' ? t('repeter.arreter') : t('repeter.modelePuisToi')}
           </button>
-          <span class="muted s13">Écoute surtout le rythme, les voyelles ă/â/î et la fin des mots.</span>
+          <span class="muted s13">{t('repeter.conseil')}</span>
         </div>
         <span class="grow"></span>
         <div class="row2">
           <button class="btn secondary again" onclick={record}>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg>
-            Réessayer
+            {t('repeter.reessayer')}
           </button>
-          <button class="btn big nextb" onclick={() => goTo(i + 1)}>{i < lines.length - 1 ? 'Phrase suivante' : 'Terminer'}</button>
+          <button class="btn big nextb" onclick={() => goTo(i + 1)}>{i < lines.length - 1 ? t('repeter.phraseSuivante') : t('repeter.terminerCourt')}</button>
         </div>
-        <button class="link" disabled={i === 0} onclick={() => goTo(i - 1)}>‹ Phrase précédente</button>
+        <button class="link" disabled={i === 0} onclick={() => goTo(i - 1)}>{t('repeter.phrasePrecedente')}</button>
       {/if}
     {/if}
   </section>

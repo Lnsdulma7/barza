@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.88.0 — 2026-12-21
+## 0.90.0 — 2026-12-21
 
 Nouvelle scène d'accueil : la chasse des cigognes. Barza au milieu d'une troupe de cigognes adultes qui pêchent dans un étang rose, au coucher du soleil (grand demi-soleil et son reflet, poisson qui saute, une cigogne remonte avec sa prise).
 
@@ -8,6 +8,22 @@ Nouvelle scène d'accueil : la chasse des cigognes. Barza au milieu d'une troupe
 - Calques WebP + CSS de 12 s comme le feu et les lavandes : `src/ui/home/feu3q/chasse.html` et `feu3q/chasse/` (~340 Ko, chargés seulement quand la scène est montrée), préfixe `chs-`
 - Réplique de Barza : « Ce frumos apune soarele! » ; zone tactile et saut au toucher ; réglage « réduire les animations » respecté
 - Les ronds dans l'eau passent sous Barza (ils se voyaient à travers sa tête)
+
+## 0.89.0 — 2026-12-21
+
+Storklang v2, étape 14 : le premier lancement (accueil de Barza, vérification de la voix, objectif du jour, sauvegarde) et le test de positionnement lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/onboarding.ts` ; `goal-unit.ts` supprimé (ses deux textes sont dans le catalogue)
+- Seul écart visible : apostrophes droites passées en typographiques (’)
+- Restent dans le moteur : points forts et points à travailler du résultat, libellés de palier de l'échelle
+
+## 0.88.0 — 2026-12-21
+
+Storklang v2, étape 13 : Lire & parler (accueil de l'onglet, liste des histoires, lecteur, répétition à voix haute) lit ses textes dans le catalogue.
+
+- `src/i18n/fr/lire.ts` ; `allyFull()` pour les noms complets des personnages
+- Seul écart visible : néant
+- Restent dans le moteur : titres de section des histoires (`sectionTitles`), messages de questions
 
 ## 0.87.0 — 2026-12-21
 

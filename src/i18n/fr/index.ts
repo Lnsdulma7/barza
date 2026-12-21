@@ -6,9 +6,11 @@ import { commun, erreurs, fiche, formes, genre, memo, mesCartes, pointsFaibles, 
 import { conjSession } from './conjSession'
 import { conj } from './conj'
 import { alliesCourt, exercices, feteFin, filDuJour, jeuTrous, jeuVendange, marche, scene, sessionJour, stepper } from './jour'
+import { alliesNom, histoires, lecteur, lireParler, repeter } from './lire'
+import { onboarding, placementResult, placementTest } from './onboarding'
 import { gramSession } from './gramSession'
 import { competences, cecr, infoSheet, periodes, profil, reglages, stats } from './profil'
 import { quiz } from './quiz'
 import { reviser } from './reviser'
 
-export const fr = { nav, langues, accueil, reviser, quiz, commun, genre, formes, session, mesCartes, pointsFaibles, fiche, erreurs, memo, apprendre, lecon, gramTheme, gramSession, conj, conjSession, periodes, competences, profil, stats, infoSheet, cecr, reglages, stepper, sessionJour, filDuJour, alliesCourt, scene, exercices, jeuTrous, jeuVendange, feteFin, marche } as const
+export const fr = { nav, langues, accueil, reviser, quiz, commun, genre, formes, session, mesCartes, pointsFaibles, fiche, erreurs, memo, apprendre, lecon, gramTheme, gramSession, conj, conjSession, periodes, competences, profil, stats, infoSheet, cecr, reglages, stepper, sessionJour, filDuJour, alliesCourt, scene, exercices, jeuTrous, jeuVendange, feteFin, marche, alliesNom, lireParler, histoires, lecteur, repeter, onboarding, placementTest, placementResult } as const
