@@ -6,6 +6,7 @@ import { dayKey, scoreDay, type XpAward, type XpCategory } from '../engine/xp'
 import { db, type BarzaDB, type XpEntry } from './db'
 import { collectEvents, loadXpContext } from './xp-data'
 import { loadGhost, mineSince } from './fantome-data'
+import { msg } from '../i18n/lazy'
 
 export const LEI_PREFIX = 'lei:'
 export type SessionKind = 'revision' | 'quiz' | 'grammaire' | 'conjugaison'
@@ -72,20 +73,13 @@ async function addOnce(rows: XpEntry[], base: BarzaDB): Promise<XpEntry[]> {
   })
 }
 
-const LABEL: Record<string, string> = {
-  'lei:objectif': 'Objectif du jour atteint',
-  'lei:serie': 'Série de 7 jours',
-  'lei:etape': 'Nouvelle étape du voyage',
-  'lei:palier': 'Nouveau palier de rang',
-  'lei:record': 'Record battu (fantôme)',
-  'lei:boss': 'Boss vaincu',
-  'lei:duel': 'Mini duel gagné',
-  'lei:coffre': 'Trouvé dans un coffre',
-  'lei:succes': 'Succès débloqué',
-  'lei:histoire': 'Histoire lue',
-  'lei:remboursement': 'Objet retiré de la boutique : remboursé',
+/** Raisons d'un gain de lei connues du catalogue (`divMoteur.lei.<clé>`) ; une raison inconnue s'affiche telle quelle. */
+const LEI_KEYS: Record<string, string> = {
+  'lei:objectif': 'objectif', 'lei:serie': 'serie', 'lei:etape': 'etape', 'lei:palier': 'palier', 'lei:record': 'record', 'lei:boss': 'boss',
+  'lei:duel': 'duel', 'lei:coffre': 'coffre', 'lei:succes': 'succes', 'lei:histoire': 'histoire', 'lei:remboursement': 'remboursement',
 }
-const toGain = (e: XpEntry): LeiGain => ({ reason: e.reason, amount: e.amount, label: LABEL[e.reason] ?? e.reason })
+const leiLabel = (reason: string): string => (LEI_KEYS[reason] ? msg(`divMoteur.lei.${LEI_KEYS[reason]}`) : reason)
+const toGain = (e: XpEntry): LeiGain => ({ reason: e.reason, amount: e.amount, label: leiLabel(e.reason) })
 
 /** Objets retirés de la boutique (décors d'accueil, 2026-12-16) : chaque achat déjà fait est remboursé une seule fois. */
 const RETIRED_PREFIXES = ['decor:']

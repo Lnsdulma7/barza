@@ -2,8 +2,9 @@
 // Logique pure, testée dans tests/histoires.test.ts. Maquettes L1-L6 (lot 18).
 import type { AllyId } from './journey'
 import type { CefrLevel } from './content-types'
-import { tx, type Localized } from './langs'
+import { getUiLang, tx, type Localized } from './langs'
 import { shuffle } from './quiz'
+import { msg } from '../i18n/lazy'
 
 export type StoryMood = 'content' | 'parle' | 'surpris' | 'pensif'
 
@@ -123,7 +124,7 @@ export function sectionTitles(blocks: StoryBlock[], nameOf: (b: StoryBlock) => s
       if (talk && !names.includes(n)) names.push(n)
       j++
     }
-    out.set(i, talk ? `Dialogue · ${names.length > 1 ? `${names.slice(0, -1).join(', ')} et ${names[names.length - 1]}` : names[0]}` : tx(blocks[i].title) || 'Récit')
+    out.set(i, talk ? msg('divMoteur.dialogue', { noms: new Intl.ListFormat(getUiLang(), { type: 'conjunction' }).format(names) }) : tx(blocks[i].title) || msg('divMoteur.recit'))
     // Plusieurs paragraphes de suite : chacun garde son titre.
     if (!talk) for (let k = i + 1; k < j; k++) if (blocks[k].title) out.set(k, tx(blocks[k].title))
     i = j
