@@ -1,6 +1,7 @@
 <script lang="ts">
   // Grammaire de fête (v0.36, menu de fête C2) : un point de grammaire tiré d'une phrase de la fête, une petite question,
   // puis on enchaîne sur l'exercice de grammaire habituel (étape « Apprendre » du chemin du jour).
+  import { t } from '../../i18n'
   import SonIcone from '../SonIcone.svelte'
   import SubHead from '../progress/SubHead.svelte'
   import { FETE_GRAM, FETE_COURT, couleursOf } from '../../engine/fete-jour'
@@ -22,33 +23,33 @@
 
 <section class="fg" style="--c1:{cols[0]};--c3:{cols[2]}">
   {#if g && fete}
-    <SubHead over="Grammaire de fête" title={g.titre} back="#/accueil" />
+    <SubHead over={t('feteGram.titre')} title={g.titre} back="#/accueil" />
     <div class="intro">
       <span class="ico"><img src={feteIcon(fete.icone)} alt="" width="48" height="48" /></span>
       <span class="muted s13">{FETE_COURT[feteId] ?? fete.fr}</span>
     </div>
     <div class="card phrase">
       <span class="row"><b lang="ro">{g.ro}</b>
-        {#if canSpeak()}<button class="play" aria-label="Écouter la phrase" onclick={() => speakRo(g.ro)}><SonIcone size={16} /></button>{/if}
+        {#if canSpeak()}<button class="play" aria-label={t('feteGram.ecouterPhrase')} onclick={() => speakRo(g.ro)}><SonIcone size={16} /></button>{/if}
       </span>
       <span class="muted">{g.fr}</span>
     </div>
     <p class="expl">{g.explication}</p>
     <div class="card quest">
-      <span class="label">À toi</span>
+      <span class="label">{t('feteGram.atoi')}</span>
       <p class="q" lang="ro">{avant}<span class="blank" class:good={ok} class:bad={picked !== undefined && !ok}>{picked ?? '___'}</span>{apres}</p>
       <p class="muted s13">{g.q.fr}</p>
-      <div class="choices" role="group" aria-label="Réponses">
+      <div class="choices" role="group" aria-label={t('feteGram.reponses')}>
         {#each choix as c (c)}
           <button class="ch" class:good={picked !== undefined && c === g.q.choix[0]} class:bad={picked === c && !ok} disabled={ok} lang="ro" onclick={() => (picked = c)}>{c}</button>
         {/each}
       </div>
-      <p class="fb" role="status">{#if ok}Exact ! Bien joué.{:else if picked !== undefined}Pas tout à fait : essaie encore.{/if}</p>
+      <p class="fb" role="status">{#if ok}{t('feteGram.exact')}{:else if picked !== undefined}{t('feteGram.pasTout')}{/if}</p>
     </div>
     <div class="spacer"></div>
-    <button class="btn block big" onclick={() => void startApprendre()}>{ok ? 'Continuer vers l’exercice' : 'Passer à l’exercice'}</button>
+    <button class="btn block big" onclick={() => void startApprendre()}>{ok ? t('feteGram.continuerExo') : t('feteGram.passerExo')}</button>
   {:else}
-    <SubHead title="Grammaire de fête" back="#/accueil" />
+    <SubHead title={t('feteGram.titre')} back="#/accueil" />
   {/if}
 </section>
 

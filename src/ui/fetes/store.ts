@@ -1,6 +1,8 @@
 // Fêtes (v0.13) : fête en attente et calendrier, recalculés à chaque changement (fête faite, mots ajoutés).
 import { liveQuery } from 'dexie'
 import { loadFetesContext } from '../../db/fetes-data'
+import { getUiLang } from '../../engine/langs'
+import { localeOf } from '../../i18n/helpers'
 
 export const fetesLive = () => liveQuery(() => loadFetesContext())
 
@@ -11,5 +13,7 @@ const ICONES = Object.fromEntries(
 /** Icône pixel d'une fête (règle : jamais d'émoji). */
 export const feteIcon = (id: string) => ICONES[id]
 
-export const dayMonth = (d: Date) => d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' }).replace(/^1 /, '1er ')
-export const dayMonthShort = (d: Date) => d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' }).replace(/^1 /, '1er ').replace('.', '')
+/** « 1er » : usage français seulement ; les autres langues gardent le chiffre. */
+const premier = (s: string) => (getUiLang() === 'fr' ? s.replace(/^1 /, '1er ') : s)
+export const dayMonth = (d: Date) => premier(d.toLocaleDateString(localeOf(), { day: 'numeric', month: 'long' }))
+export const dayMonthShort = (d: Date) => premier(d.toLocaleDateString(localeOf(), { day: 'numeric', month: 'short' })).replace('.', '')
