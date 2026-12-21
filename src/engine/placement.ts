@@ -4,6 +4,7 @@
 
 import { shuffle } from './quiz'
 import { tx, type Localized } from './langs'
+import { t } from '../i18n'
 
 export type Level = 'B1' | 'B2' | 'C1'
 
@@ -119,7 +120,7 @@ export function scorePlacement(
     testVersion: test.version,
     level,
     tier,
-    label: tier ? `${level} · palier ${tier}` : level,
+    label: tier ? t('voyageMoteur.palierRang', { niveau: level, n: tier }) : level,
     correct: answered.filter(ok).length,
     total: answered.length,
     strengths,

@@ -9,8 +9,12 @@
     $props()
 
   // Position sur l'échelle B1 palier 1 → C1 (7 crans).
-  const LADDER = ['B1 · palier 1', 'B1 · palier 2', 'B1 · palier 3', 'B2 · palier 1', 'B2 · palier 2', 'B2 · palier 3', 'C1']
-  let pos = $derived(Math.max(0, LADDER.indexOf(result.label)))
+  const LADDER: { level: string; tier?: number }[] = [
+    { level: 'B1', tier: 1 }, { level: 'B1', tier: 2 }, { level: 'B1', tier: 3 },
+    { level: 'B2', tier: 1 }, { level: 'B2', tier: 2 }, { level: 'B2', tier: 3 }, { level: 'C1' },
+  ]
+  const rungLabel = (r: { level: string; tier?: number }) => (r.tier ? t('voyageMoteur.palierRang', { niveau: r.level, n: r.tier }) : r.level)
+  let pos = $derived(Math.max(0, LADDER.findIndex((r) => r.level === result.level && r.tier === result.tier)))
 </script>
 
 <div class="ob">
@@ -35,7 +39,7 @@
   </div>
 
   <div class="ladder" role="img" aria-label={t('placementResult.echelleAria', { label: result.label })}>
-    {#each LADDER as l, i}<div class:on={i <= pos} title={l}></div>{/each}
+    {#each LADDER as r, i}<div class:on={i <= pos} title={rungLabel(r)}></div>{/each}
   </div>
   <div class="ends muted"><span>B1</span><span>B2</span><span>C1</span></div>
 
