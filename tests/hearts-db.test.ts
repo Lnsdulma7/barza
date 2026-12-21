@@ -45,7 +45,7 @@ describe('cœurs en base', () => {
     s = await finishRecovery(true, T0 + 20, base)
     expect(s.count).toBe(0)
     expect(s.recoveryTries).toBe(1)
-    expect(s.recoveryDay).toBeDefined()
+    expect(s.recoveryDay).toBe('2026-12-11')
   })
 
   it('5 QCM tirés d’abord des erreurs les plus fréquentes', async () => {

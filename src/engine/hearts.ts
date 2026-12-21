@@ -60,7 +60,7 @@ export function add(s: HeartsState, n: number, now: number): HeartsState {
 }
 
 export function triesLeft(s: HeartsState, day: string): number {
-  return RECOVERY_TRIES - (s.recoveryDay === day ? s.recoveryTries ?? 0 : 0)
+  return Math.max(0, RECOVERY_TRIES - (s.recoveryDay === day ? s.recoveryTries ?? 0 : 0))
 }
 
 /** Enregistre un essai de récupération (réussi ou non). */

@@ -1,6 +1,6 @@
 <script lang="ts">
   // Pages « regagner un cœur » (v0.45) : à la sortie d'un exercice, avec moins de 3 cœurs, une page plein écran propose le Jeu du jour de Vulpița (+2 cœurs)
-  //. Règles dans engine/coeur-pages.ts. « Jouer » mène à la page de présentation du jeu.
+  // Règles dans engine/coeur-pages.ts. « Jouer » mène à la page de présentation du jeu.
   import { t } from '../../i18n'
   import { untrack } from 'svelte'
   import { route, go } from '../router.svelte'

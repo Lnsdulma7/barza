@@ -1,4 +1,4 @@
-// Pages « regagner un cœur » (v0.45, règles choisies par Léo le 2026-12-18). À la sortie d'un exercice, si l'on a 3 cœurs ou moins,
+// Pages « regagner un cœur » (v0.45, règles choisies par Léo le 2026-12-18). À la sortie d'un exercice, si l'on a moins de 3 cœurs,
 // une page plein écran propose le Jeu du jour de Vulpița (+2 cœurs). Storklang v3 : plus de jeu bonus ; la page s'ouvre à MOINS de 3 cœurs.
 // - une seule page par sortie d'exercice, et jamais deux sorties d'affilée ;
 // - chaque jeu ne reçoit sa page qu'une fois par jour ;

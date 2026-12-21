@@ -1,6 +1,6 @@
 <script lang="ts">
   // H2 · Plus de cœurs, H3 · quiz de récupération, H4 · cœurs regagnés, H5 · pause (maquettes du lot 11).
-  // Règles VALIDÉES par Léo : 5 questions, 1 faute permise, +3 cœurs, 2 essais par jour ; ensuite pause
+  // Règles VALIDÉES par Léo : 5 questions, 1 faute permise, +2 cœurs, un seul essai par jour (v3) ; ensuite pause
   // jusqu'à la recharge (+1 toutes les 4 h), les révisions restant ouvertes. Cigogne triste ici (demande de Léo).
   import { t } from '../../i18n'
   import Consigne from '../Consigne.svelte'
@@ -30,7 +30,7 @@
     onquit: (keepPlace: boolean) => void
   } = $props()
 
-  type Phase = 'vide' | 'recup' | 'gagne' | 'rate' | 'pause'
+  type Phase = 'vide' | 'recup' | 'gagne' | 'pause'
   let phase = $state<Phase>('vide')
   let qs = $state<RecoveryQuestion[]>([])
   let k = $state(0)
@@ -57,7 +57,6 @@
       onresume()
     }
   }
-  let tries = $derived(h?.tries ?? RECOVERY_TRIES)
   let faults = $derived(marks.filter((m) => m === 'faux').length)
   let fem = $derived(['leçon', 'session', 'série', 'séance'].includes(nom))
   let gardé = $derived(t(fem ? 'plusDeCoeurs.gardeeF' : 'plusDeCoeurs.gardeeM', { nom, n: question }))
@@ -102,13 +101,12 @@
 
   async function end(success: boolean) {
     busy = true
-    const s = await finishRecovery(success)
+    await finishRecovery(success)
     busy = false
     if (success) {
       feedback('fin')
       phase = 'gagne'
     } else {
-      void s
       phase = 'pause' // un seul essai par jour (Storklang v3)
     }
   }
