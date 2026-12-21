@@ -4,7 +4,7 @@
   // comprendre (3 questions sur la scène) → 9 exercices variés sur les 5 mots du jour → cartes retournées (mots du jour + mots ratés au jeu) → bilan.
   import { onMount } from 'svelte'
   import type { CardItem } from '../../engine/packs'
-  import { buildComprehension, buildJourExercises, pickScene, type JourEx, type JourPlan } from '../../engine/jour'
+  import { buildComprehension, buildJourExercises, pickScene, pickSpeakLines, type JourEx, type JourPlan, type SceneLine } from '../../engine/jour'
   import { buildTrous, buildVendange, JEU_MIN, pickJeu, selectJeuItems, type JeuKind, type TrousRound, type VendangeRound } from '../../engine/jeu'
   import { cardId } from '../../engine/srs'
   import { seededRng } from '../../engine/quiz'
@@ -21,6 +21,7 @@
   import { feedback } from '../sfx'
   import Scene from './Scene.svelte'
   import Ecouter from './Ecouter.svelte'
+  import Parler from './Parler.svelte'
   import Exercices from './Exercices.svelte'
   import JeuTrous from './JeuTrous.svelte'
   import JeuVendange from './JeuVendange.svelte'
@@ -29,17 +30,23 @@
   import { startJour } from './jourSince'
   import { t } from '../../i18n'
 
-  type Phase = 'chargement' | 'jeu' | 'ecoute' | 'scene' | 'comprendre' | 'exercices' | 'cartes' | 'bilan'
+  type Phase = 'chargement' | 'jeu' | 'ecoute' | 'scene' | 'comprendre' | 'exercices' | 'parler' | 'cartes' | 'bilan'
   let phase = $state<Phase>('chargement')
   let plan = $state<JourPlan | null>(null)
   let items = $state<Map<string, CardItem>>(new Map())
   let exercises = $state<JourEx[]>([])
   let comprehension = $state<JourEx[]>([])
+  let speakLines = $state<SceneLine[]>([])
+  /** Oral : répliques dites (auto-évaluation), pour le bilan. */
+  let spoken = $state(0)
   /** Résultat du temps « comprendre », ajouté à celui des exercices. */
   let compr = $state({ missed: new Set<string>(), right: 0, total: 0 })
   let retention = 0.9
   /** Mode silencieux (réglage) ou « Je ne peux pas écouter » dit pendant la session : l'écoute est écartée jusqu'au bilan. */
   let noListen = $state(false)
+  /** « Je ne peux pas parler » : le temps « Parler » est passé. Le mode silencieux (réglage) l'écarte d'office. */
+  let noSpeak = $state(false)
+  let silentMode = $state(false)
   /** Mots dont l'exercice d'écoute a été passé : ils n'avancent pas dans la mémorisation (la carte revient plus tard). */
   let skippedWords = $state<string[]>([])
   const since = new Date()
@@ -62,8 +69,10 @@
     items = ctx.items
     retention = ctx.settings.retention
     noListen = ctx.settings.silent === true
+    silentMode = noListen
     const fresh = p.fresh.map((id) => ctx.items.get(id)).filter((x): x is CardItem => !!x)
     exercises = buildJourExercises(fresh, [...ctx.items.values()], seededRng(Date.now()), p.scene)
+    speakLines = p.scene ? pickSpeakLines(p.scene, p.fresh) : []
     comprehension = p.scene ? buildComprehension(p.scene, p.fresh, seededRng(Date.now() + 2)) : []
     const ids = selectJeuItems(p.due, ctx.items)
     if (ids.length >= JEU_MIN) {
@@ -104,6 +113,13 @@
     go('accueil')
   }
 
+  /** Fin (ou saut) du temps « Parler » : on enchaîne sur les cartes retournées puis le bilan. */
+  async function endParler(said: number) {
+    spoken = said
+    phase = afterExercises()
+    if (phase === 'bilan') await toBilan()
+  }
+
   /** Fin du temps « comprendre » : on garde le résultat et on passe aux exercices. */
   function endCompr(r: { missed: Set<string>; right: number; total: number }) {
     compr = r
@@ -120,7 +136,7 @@
       await gradeFresh(plan.fresh.filter((id) => r.missed.has(id)), r.missed, retention)
       if (plan.scene) await markSceneDone(plan.scene.id)
     }
-    phase = afterExercises()
+    phase = speakLines.length && !noSpeak && !silentMode ? 'parler' : afterExercises()
     if (phase === 'bilan') await toBilan()
     // Les exercices finis, il reste les cartes et le bilan : Barza encourage une fois (≈ les trois quarts du chemin),
     // dans la pause entre deux temps, jamais au milieu d'une question. Sauté si la série d'exercices est très courte.
@@ -157,12 +173,14 @@
   <Exercices exercises={comprehension} {items} temps={2} scene={plan?.scene} onend={endCompr} onquit={quit} />
 {:else if phase === 'exercices'}
   <Exercices {exercises} {items} silent={noListen} onend={finish} onquit={quit} />
+{:else if phase === 'parler'}
+  <Parler lines={speakLines} onend={(r) => endParler(r.said)} onskip={(r) => { noSpeak = true; endParler(r.said) }} onquit={quit} />
 {:else if phase === 'cartes'}
   <Session jour={{ ids: cartesIds, onend: (r) => { warm = r; toBilan() }, onquit: quit }} />
 {:else if phase === 'bilan'}
   <!-- S6 · Bilan -->
   <section class="end">
-    <Stepper phase={4} onquit={quit} />
+    <Stepper phase={5} onquit={quit} />
     <div class="end-head">
       <Cigogne humeur={good >= 0.7 ? 'fiere' : 'encourage'} taille={96} />
       <div class="end-title">
@@ -177,6 +195,7 @@
       <div class="card stat"><span class="n">{jeu.total + warm.total}</span><span class="muted s12">{t('sessionJour.motsRevus')}</span></div>
       <div class="card stat"><span class="n ocre">{plan?.fresh.length ?? 0}</span><span class="muted s12">{t('sessionJour.nouveauxMots')}</span></div>
       <div class="card stat"><span class="n">{ex.right}/{ex.total}</span><span class="muted s12">{t('sessionJour.exercices')}</span></div>
+      {#if spoken}<div class="card stat"><span class="n">{spoken}</span><span class="muted s12">{t('sessionJour.repliquesDites')}</span></div>{/if}
     </div>
 
     {#if tot > 0}<XpFin {since} />{/if}

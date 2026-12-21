@@ -1,5 +1,5 @@
 <script lang="ts">
-  // Barre des temps de la session du jour (jeu, scène, comprendre, construire, bilan ; Storklang v3) : le segment en cours se remplit.
+  // Barre des temps de la session du jour (jeu, scène, comprendre, construire, parler, bilan ; Storklang v3) : le segment en cours se remplit.
   import { summarizeSession } from '../../engine/xp'
   import { xpLive } from '../xp/store'
   import { jourSince } from './jourSince'
@@ -11,14 +11,14 @@
   let pop = $state(false)
   let last = 0
   $effect(() => { if (gain > last) { pop = false; requestAnimationFrame(() => (pop = true)) } last = gain })
-  let { phase, n = 0, total = 0, name, onquit }: { phase: 0 | 1 | 2 | 3 | 4; n?: number; total?: number; /** Libellé affiché à la place de celui du segment (cartes retournées, qui partagent le segment « Bilan »). */ name?: string; onquit: () => void } = $props()
-  let names = $derived([t('stepper.jeu'), t('stepper.scene'), t('stepper.comprendre'), t('stepper.construire'), t('stepper.bilan')])
-  const FLEX = [3, 2, 2, 3, 2]
-  const fill = (i: number) => (i < phase ? 100 : i === phase ? (total ? Math.min(100, (n / total) * 100) : phase === 4 ? 100 : 0) : 0)
+  let { phase, n = 0, total = 0, name, onquit }: { phase: 0 | 1 | 2 | 3 | 4 | 5; n?: number; total?: number; /** Libellé affiché à la place de celui du segment (cartes retournées, qui partagent le segment « Bilan »). */ name?: string; onquit: () => void } = $props()
+  let names = $derived([t('stepper.jeu'), t('stepper.scene'), t('stepper.comprendre'), t('stepper.construire'), t('stepper.parler'), t('stepper.bilan')])
+  const FLEX = [3, 2, 2, 3, 2, 2]
+  const fill = (i: number) => (i < phase ? 100 : i === phase ? (total ? Math.min(100, (n / total) * 100) : phase === 5 ? 100 : 0) : 0)
 </script>
 
 <div class="top">
-  <div class="segs" role="progressbar" aria-label={t('stepper.progressAria', { etape: name ?? names[phase] })} aria-valuemin="0" aria-valuemax="5" aria-valuenow={phase + 1}>
+  <div class="segs" role="progressbar" aria-label={t('stepper.progressAria', { etape: name ?? names[phase] })} aria-valuemin="0" aria-valuemax="6" aria-valuenow={phase + 1}>
     {#each names as _, i}
       <div class="seg" style:flex={FLEX[i]}><div style:width="{fill(i)}%"></div></div>
     {/each}

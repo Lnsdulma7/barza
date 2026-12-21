@@ -10,7 +10,7 @@ import { advanceSession, startSession } from '../src/engine/queue'
 import { normalize, seededRng } from '../src/engine/quiz'
 import type { CardItem } from '../src/engine/packs'
 import {
-  buildComprehension, buildJourExercises, checkScenes, COMPR_MAX, LISTENING_KINDS, cheminBump, cheminStep, cheminToday, exItems, JOUR_DUE_MAX, JOUR_EXERCISES,
+  buildComprehension, buildJourExercises, pickSpeakLines, PARLER_LINES, checkScenes, COMPR_MAX, LISTENING_KINDS, cheminBump, cheminStep, cheminToday, exItems, JOUR_DUE_MAX, JOUR_EXERCISES,
   lineSegments, pickScene, plainLine, planJour, shortFr, type ScenesFile,
 } from '../src/engine/jour'
 
@@ -226,5 +226,21 @@ describe('Construire : taper et dictée', () => {
   it('sans écoute, il reste au moins 5 exercices jouables', () => {
     const ex = buildJourExercises(fresh, items, seededRng(4), scene)
     expect(ex.filter((e) => !LISTENING_KINDS.includes(e.kind)).length).toBeGreaterThanOrEqual(5)
+  })
+})
+
+describe('Parler : répliques à répéter (temps 5)', () => {
+  it('2 répliques au plus, dans l’ordre de la scène, de préférence avec un mot du jour', () => {
+    for (const scene of file.scenes) {
+      const picked = pickSpeakLines(scene, scene.words)
+      expect(picked.length).toBeGreaterThanOrEqual(1)
+      expect(picked.length).toBeLessThanOrEqual(PARLER_LINES)
+      const idx = picked.map((l) => scene.lines.indexOf(l))
+      expect(idx).toEqual([...idx].sort((a, b) => a - b))
+      for (const l of picked) expect(l.refs.some((r) => scene.words.includes(r))).toBe(true)
+    }
+  })
+  it('sans mot du jour, des répliques quelconques', () => {
+    expect(pickSpeakLines(file.scenes[0], []).length).toBe(PARLER_LINES)
   })
 })

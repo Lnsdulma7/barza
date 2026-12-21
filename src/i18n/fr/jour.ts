@@ -5,6 +5,7 @@ export const stepper = {
   scene: 'Scène',
   comprendre: 'Comprendre',
   construire: 'Construire',
+  parler: 'Parler',
   cartes: 'Cartes',
   bilan: 'Bilan',
   progressAria: 'Vocabulaire : {etape}',
@@ -26,6 +27,7 @@ export const sessionJour = {
   motsRevus: 'mots revus',
   nouveauxMots: 'nouveaux mots',
   exercices: 'exercices',
+  repliquesDites: 'répliques dites',
   aRetravailler: { one: '{n} mot à retravailler', other: '{n} mots à retravailler' },
   reviennent: 'Ils reviennent bientôt dans tes révisions.',
   tousDecouverts: 'Tu as découvert tous les mots disponibles. De nouveaux packs arriveront bientôt.',
@@ -81,6 +83,32 @@ export const ecouterScene = {
   reecouter: 'Réécouter',
   afficher: 'Afficher le texte',
   nePeuxPas: 'Je ne peux pas écouter',
+} as const
+
+export const parler = {
+  consigne: 'Répète avec {nom}',
+  phrase: 'Phrase {n} sur {total}',
+  ecouterModele: 'Écouter le modèle',
+  arreterModele: 'Arrêter',
+  dire: 'Écoute, puis dis la phrase à voix haute.',
+  enregistrer: 'Enregistrer ma voix',
+  arreterRec: 'Arrêter l’enregistrement',
+  enCours: 'Enregistrement · {n} s',
+  reecouterMoi: 'Écouter ma voix',
+  arreterMoi: 'Arrêter',
+  reessayerMicro: 'Réessayer le micro',
+  sansMicro: 'Dis la phrase à voix haute, puis évalue-toi.',
+  evalTitre: 'Comment c’était ?',
+  aRefaire: 'À refaire',
+  presque: 'Presque',
+  bienDit: 'Bien dit',
+  suivante: 'Phrase suivante',
+  terminer: 'Terminer',
+  nePeuxPas: 'Je ne peux pas parler',
+  note: 'Ta voix reste sur ce téléphone et n’est pas gardée. L’évaluation est la tienne : aucune note automatique.',
+  micRefuse: 'Micro refusé : autorise-le dans les réglages du site (cadenas de Chrome), ou dis la phrase sans t’enregistrer.',
+  micAbsent: 'Pas de micro disponible ici : dis la phrase à voix haute, sans t’enregistrer.',
+  micPasDemarre: 'Le micro n’a pas démarré : dis la phrase à voix haute, sans t’enregistrer.',
 } as const
 
 export const exercices = {
