@@ -10,6 +10,7 @@ import { stageIndex, type Stage } from './journey'
 import { tx } from './langs'
 import { bossAchievement } from './boss'
 import { openStageIndex, superBossAchievement, type QueteCity, type QueteFile } from './quete'
+import { t } from '../i18n'
 
 export type PathKind = 'arrivee' | 'coffre' | 'culture' | 'bossA' | 'bossB' | 'super' | 'finale'
 export type PathState = 'done' | 'open' | 'locked' | 'soon'
@@ -74,23 +75,23 @@ export function buildPath(i: PathInput): PathModel {
     const boss = (kind: 'bossA' | 'bossB', id: string, name: string, topic: string): PathNode => {
       const route = i.bossRoute(id)
       const state: PathState = ach.has(bossAchievement(id)) ? 'done' : route ? 'open' : 'soon'
-      return { kind, key: `${stage.id}:${kind}`, title: name, sub: `Boss d’Apprendre · ${topic}`, state: lock(state), bossId: id, route }
+      return { kind, key: `${stage.id}:${kind}`, title: name, sub: t('voyageMoteur.bossApprendre', { sujet: topic }), state: lock(state), bossId: id, route }
     }
     const nodes: PathNode[] = [
-      { kind: 'arrivee', key: `${stage.id}:arrivee`, title: `Arrivée à ${stage.name}`, sub: tx(stage.tagline), state: lock('done'), route: `accueil/etape/${stage.id}` },
+      { kind: 'arrivee', key: `${stage.id}:arrivee`, title: t('voyageMoteur.arrivee', { ville: stage.name }), sub: tx(stage.tagline), state: lock('done'), route: `accueil/etape/${stage.id}` },
     ]
     if (k > 0) {
       const chestKey = `etape:${stage.id}`
       const state: PathState = chests.has(chestKey) ? 'open' : ach.has(`etape:${stage.id}`) ? 'done' : 'locked'
-      nodes.push({ kind: 'coffre', key: `${stage.id}:coffre`, title: `Coffre de ${stage.name}`, sub: 'Cadeau d’arrivée dans la ville', state: lock(state), chestKey, route: `profil/coffre/${encodeURIComponent(chestKey)}` })
+      nodes.push({ kind: 'coffre', key: `${stage.id}:coffre`, title: t('voyageMoteur.coffre', { ville: stage.name }), sub: t('voyageMoteur.coffreSub'), state: lock(state), chestKey, route: `profil/coffre/${encodeURIComponent(chestKey)}` })
     }
-    nodes.push({ kind: 'culture', key: `${stage.id}:culture`, title: tx(stage.culture.title), sub: `Fiche culture · ${tx(stage.culture.sub)}`, state: lock('soon') })
+    nodes.push({ kind: 'culture', key: `${stage.id}:culture`, title: tx(stage.culture.title), sub: t('voyageMoteur.ficheCulture', { sujet: tx(stage.culture.sub) }), state: lock('soon') })
     nodes.push(boss('bossA', stage.boss.id, stage.boss.name, tx(stage.boss.topic)))
     nodes.push(boss('bossB', city.apprendreBoss.id, city.apprendreBoss.name, tx(city.apprendreBoss.topic).replace(/^[^·]*·\s*/, '')))
     const sb = city.superBoss
     const sbState: PathState = beaten.has(sb.id) ? 'done' : k === last || reached > k ? 'open' : 'locked'
-    nodes.push({ kind: 'super', key: `${stage.id}:super`, title: sb.name, sub: `Super boss · ${tx(sb.place)}`, state: lock(sbState), bossId: sb.id, route: `accueil/superboss/${sb.id}`, thr: next?.xp })
-    if (k === last) nodes.push({ kind: 'finale', key: `${stage.id}:finale`, title: 'Retrouvailles', sub: `${quete.story.brother} t’attend au bout du pont`, state: beaten.has(sb.id) ? 'open' : 'locked' })
+    nodes.push({ kind: 'super', key: `${stage.id}:super`, title: sb.name, sub: t('voyageMoteur.superBoss', { lieu: tx(sb.place) }), state: lock(sbState), bossId: sb.id, route: `accueil/superboss/${sb.id}`, thr: next?.xp })
+    if (k === last) nodes.push({ kind: 'finale', key: `${stage.id}:finale`, title: t('voyageMoteur.retrouvailles'), sub: t('voyageMoteur.freretAttend', { frere: quete.story.brother }), state: beaten.has(sb.id) ? 'open' : 'locked' })
     return { index: k, stage, city, open, nodes }
   })
 
