@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.84.1 — 2026-12-21
+
+Scène des lavandes : nuages redessinés avec moins de facettes (grands pans pliés en demi-dômes, sommet éclairé côté soleil, ventre plat), petit nuage écarté des rayons du soleil.
+
 ## 0.84.0 — 2026-12-21
 
 Storklang v2, étape 9 : le Profil et ses sous-écrans (Profil, Statistiques, Objectifs CECR, Réglages, fenêtres d'explication) lisent leurs textes dans le catalogue.
