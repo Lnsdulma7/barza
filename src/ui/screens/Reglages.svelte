@@ -66,7 +66,7 @@
   }
 
   async function onExport() {
-    downloadBackup(await exportAll(__APP_VERSION__))
+    await downloadBackup(await exportAll(__APP_VERSION__))
     message = t('reglages.exportee')
   }
 
@@ -85,7 +85,7 @@
   async function confirmImport() {
     if (!pending) return
     // Filet de sécurité : on exporte l'état actuel avant de le remplacer.
-    downloadBackup(await exportAll(__APP_VERSION__, 'pre-update'))
+    await downloadBackup(await exportAll(__APP_VERSION__, 'pre-update'))
     const sum = await importAll(pending.text)
     pending = null
     message = t('reglages.importee', { cartes: sum.cards, revisions: sum.reviews })

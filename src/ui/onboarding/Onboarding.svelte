@@ -94,7 +94,7 @@
   }
 
   async function onExport() {
-    downloadBackup(await exportAll(__APP_VERSION__))
+    await downloadBackup(await exportAll(__APP_VERSION__))
     exported = true
   }
   async function onInstall() {

@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.122.0 — 2026-12-22
+
+Storklang v6 : l'app s'emballe pour Android avec Capacitor (même code, la PWA continue de marcher).
+
+- Projet `android/` (paquet `app.storklang.android`), icônes et écran de démarrage aux couleurs de l'app, portrait, micro déclaré (shadowing), aucune autre permission
+- `npm run build:android` : version sans service worker, base `/`, dossier `dist-native/` ; CI « Construire l'app Android (debug) » qui publie l'APK de test
+- Sauvegarde exportée : dans l'app Android, le fichier passe par le partage d'Android (la WebView ne sait pas télécharger)
+- Signature de publication lue dans l'environnement, jamais dans le dépôt ; guide dans `docs/android.md` (à vérifier sur téléphone, démarches de Léo)
+
 ## 0.121.0 — 2026-12-22
 
 Storklang v5 : l'interface existe en anglais, avec un sélecteur dans Réglages.

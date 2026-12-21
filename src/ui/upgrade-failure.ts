@@ -21,7 +21,7 @@ export function showUpgradeFailure(target: HTMLElement, err: unknown) {
   save.addEventListener('click', async () => {
     save.disabled = true
     try {
-      downloadBackup(await exportStoredBackup(__APP_VERSION__))
+      await downloadBackup(await exportStoredBackup(__APP_VERSION__))
       status.textContent = 'Sauvegarde enregistrée dans tes Téléchargements.'
     } catch (e) {
       console.error('Export de secours impossible', e)
