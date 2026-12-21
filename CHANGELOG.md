@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.64.0 — 2026-12-21
+
+Nouvelle scène de l'accueil : Barza à l'étang (storyboard et scène validés par Léo).
+
+- **Scène de l'étang** à la place de la scène du feu : vue en plongée trois-quarts, Barza debout sur sa berge, yeux fermés en sourire, joues roses, écharpe rouge ; grand étang en facettes de papier, nénufars plissés et fleurs, pluie qui fait des cercles, petit cygne en papier qui fait le tour de l'étang
+- Boucle de 12 s : grosse goutte sur le reflet de Barza et petit sursaut (3 s), Barza s'ébroue avec des gouttelettes (7 s), tête qui suit le cygne
+- Un seul SVG (~190 Ko, ~50 Ko compressé), sans filtre, chargé à part ; s'arrête avec les animations réduites et pendant le défilement
+- Pastille de langue en haut à gauche : le mot « Roumain » disparaît, on garde le drapeau et B1 (le nom reste dans le libellé d'accessibilité)
+- La scène ne change plus selon l'heure ni la saison (l'annonce de nouvelle saison dans la phrase de Barza reste) ; les accessoires du Vestiaire ne s'affichent pas encore sur cette Barza
+
 ## 0.63.0 — 2026-12-20
 
 Correctifs de l'accueil (retours de Léo).
