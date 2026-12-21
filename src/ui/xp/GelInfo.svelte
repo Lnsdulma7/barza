@@ -1,5 +1,6 @@
 <script lang="ts">
   // Explication du gel de série, ouverte en touchant un gel (data-gel) n'importe où dans l'app.
+  import { t } from '../../i18n'
   import { onMount } from 'svelte'
   import { liveQuery } from 'dexie'
   import { loadXpContext } from '../../db/xp-data'
@@ -42,23 +43,23 @@
   <div class="scrim" role="presentation" onclick={closeGel}></div>
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="gel-title">
     <div class="handle" aria-hidden="true"></div>
-    <h1 id="gel-title"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke={GIVRE} stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M3 7l18 10M21 7L3 17"/></svg>Le gel de série</h1>
-    <p>Un gel protège ta série quand tu rates un jour. Il se déclenche <b>tout seul</b>.</p>
-    {#if $xp}<p class="stock">En réserve : <b style:color={GIVRE}>{have}</b> gel{have > 1 ? 's' : ''}</p>{/if}
-    <p class="muted s13">Un gel est offert tous les {FREEZE_EVERY} jours de série, ou trouvé dans un coffre. Tu peux en garder {FREEZE_MAX} au plus.</p>
+    <h1 id="gel-title"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke={GIVRE} stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M3 7l18 10M21 7L3 17"/></svg>{t('gelInfo.titre')}</h1>
+    <p>{t('gelInfo.protege')} <b>{t('gelInfo.toutSeul')}</b>.</p>
+    {#if $xp}<p class="stock">{t('gelInfo.reserve')} <b style:color={GIVRE}>{have}</b> {t('gelInfo.gels', { n: have })}</p>{/if}
+    <p class="muted s13">{t('gelInfo.offert', { every: FREEZE_EVERY, max: FREEZE_MAX })}</p>
     {#if done}
-      <p class="ok" role="status">Gel ajouté. Ta série est protégée ❄</p>
+      <p class="ok" role="status">{t('gelInfo.ajoute')}</p>
     {:else if check?.ok}
-      <button class="btn block" bind:this={btn} onclick={freeze} disabled={busy}>{have > 0 ? 'Ajouter un gel' : 'Geler ma série'} · {check.price} lei</button>
+      <button class="btn block" bind:this={btn} onclick={freeze} disabled={busy}>{t('gelInfo.prix', { label: have > 0 ? t('gelInfo.ajouter') : t('gelInfo.geler'), price: check.price })}</button>
     {:else if check?.why === 'solde'}
-      <button class="btn block cta-off" disabled>Geler ma série · {check.price} lei</button>
-      <p class="muted s13 center">Il te manque {check.price - ($shop?.balance ?? 0)} lei.</p>
+      <button class="btn block cta-off" disabled>{t('gelInfo.prix', { label: t('gelInfo.geler'), price: check.price })}</button>
+      <p class="muted s13 center">{t('gelInfo.ilManque', { n: check.price - ($shop?.balance ?? 0) })}</p>
     {:else if check?.why === 'reserve'}
-      <button class="btn block cta-off" disabled>Gel déjà en réserve</button>
-      <p class="muted s13 center">Tu en as déjà un d'acheté : il t'attend.</p>
+      <button class="btn block cta-off" disabled>{t('gelInfo.dejaReserve')}</button>
+      <p class="muted s13 center">{t('gelInfo.dejaAchete')}</p>
     {/if}
     {#if error}<p class="err" role="alert">{error}</p>{/if}
-    <button class="btn secondary block" onclick={closeGel}>Fermer</button>
+    <button class="btn secondary block" onclick={closeGel}>{t('gelInfo.fermer')}</button>
   </div>
 {/if}
 

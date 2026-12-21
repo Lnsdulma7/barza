@@ -2,13 +2,14 @@
   // Combo fêté, version « Explosion » (VALIDÉE par Léo le 2026-12-16) : flash doré, rayons géants, Barza
   // 180 px qui rebondit, gros texte qui « claque », léger tremblement et grosse salve de confettis. 2,6 s,
   // ne bloque rien (pointer-events: none). Animations réduites : tout apparaît sans mouvement ni confettis.
+  import { t } from '../../i18n'
   import Cigogne from '../Cigogne.svelte'
   import { comboRo } from '../../engine/praise'
   import { confetti } from '../fx/confetti'
 
   let { fire }: { fire: { n: number; id: number } | null } = $props()
   let show = $state<{ n: number; id: number } | null>(null)
-  let t: ReturnType<typeof setTimeout> | undefined
+  let timer: ReturnType<typeof setTimeout> | undefined
   let last = -1
   $effect(() => {
     if (!fire || fire.id === last) return
@@ -17,19 +18,19 @@
     const at = { x: innerWidth / 2, y: innerHeight * 0.42 }
     confetti(at, 170)
     setTimeout(() => confetti(at, 60), 220)
-    clearTimeout(t)
-    t = setTimeout(() => (show = null), 2600)
+    clearTimeout(timer)
+    timer = setTimeout(() => (show = null), 2600)
   })
 </script>
 
 {#if show}
   {#key show.id}
-    <div class="fete" role="status" aria-label="{show.n} bonnes réponses d’affilée">
+    <div class="fete" role="status" aria-label={t('combo.fete', { n: show.n })}>
       <div class="shake">
         <div class="flash" aria-hidden="true"></div>
         <div class="rays" aria-hidden="true"></div>
         <div class="bird"><Cigogne humeur="fiere" taille={180} accessoire={null} /></div>
-        <div class="big"><span lang="ro">{comboRo(show.n).toUpperCase().replace('!', ' !')}</span><small>{show.n} bonnes réponses d’affilée</small></div>
+        <div class="big"><span lang="ro">{comboRo(show.n).toUpperCase().replace('!', ' !')}</span><small>{t('combo.fete', { n: show.n })}</small></div>
         <div class="n" aria-hidden="true">🔥 {show.n}</div>
       </div>
     </div>

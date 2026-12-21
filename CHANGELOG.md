@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.99.0 — 2026-12-21
+
+Storklang v2, étape 22 : le barème d'XP, le combo, le gel et la fenêtre d'objectif lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/xp.ts`
+- Même texte qu'avant (seule différence attendue : apostrophes courbes ’)
+- Les libellés de catégories d'XP passent du magasin au catalogue
+
 ## 0.98.0 — 2026-12-21
 
 Storklang v2, étape 21 : les pages plein écran de l'ouverture (retour, gel utilisé, série, cap de mots, revanche d'un verbe) lisent leurs textes dans le catalogue.

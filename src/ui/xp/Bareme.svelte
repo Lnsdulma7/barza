@@ -1,24 +1,25 @@
 <script lang="ts">
   // X1 · Comment gagner de l'XP (maquette validée, lot 8). Feuille modale.
+  import { t } from '../../i18n'
   let { onclose }: { onclose: () => void } = $props()
   type Row = [string, string, string?]
   const blocks: [string, Row[]][] = [
-    ['Par bonne réponse', [
-      ['Révision à l’échéance', '10'],
-      ['Mot presque oublié retrouvé', '15', 'carte en retard, que tu avais de bonnes chances d’oublier'],
-      ['Nouveau mot appris', '5'],
-      ['Quiz', '4 à 6', 'QCM 4 · à taper, à trous, dans l’ordre 6'],
-      ['Exercice de grammaire', '8', 'rappel de leçon réussi : +15'],
-      ['Conjugaison', '2 à 5', 'case de tableau 2 · sprint, roulette, choix du temps 5'],
+    [t('bareme.parBonne'), [
+      [t('bareme.echeance'), '10'],
+      [t('bareme.oublie'), '15', t('bareme.oublieSub')],
+      [t('bareme.nouveau'), '5'],
+      [t('bareme.quiz'), t('bareme.quizVal'), t('bareme.quizSub')],
+      [t('bareme.grammaire'), '8', t('bareme.grammaireSub')],
+      [t('bareme.conjugaison'), t('bareme.conjugaisonVal'), t('bareme.conjugaisonSub')],
     ]],
-    ['Multiplicateurs', [
-      ['Niveau du contenu', '×1 · ×1,2 · ×1,4', 'B1 · B2 · C1'],
-      ['Combo de 5 · 10 · 20', '+10 · +20 · +30 %', '« presque juste » ne fait pas monter le combo'],
-      ['Presque juste (diacritiques)', '× ½'],
+    [t('bareme.multiplicateurs'), [
+      [t('bareme.niveau'), '×1 · ×1,2 · ×1,4', 'B1 · B2 · C1'],
+      [t('bareme.combo'), '+10 · +20 · +30 %', t('bareme.comboSub')],
+      [t('bareme.presque'), '× ½'],
     ]],
-    ['Anti-farming', [
-      ['Même élément, même jour', '× ½ puis × ¼, puis 0'],
-      ['Mot maîtrisé revu sans être dû', '× ½', 'quiz sur des mots déjà stables à 21 jours'],
+    [t('bareme.antiFarming'), [
+      [t('bareme.memeElement'), t('bareme.memeElementVal')],
+      [t('bareme.maitrise'), '× ½', t('bareme.maitriseSub')],
     ]],
   ]
 </script>
@@ -26,14 +27,14 @@
 <div class="scrim" role="presentation" onclick={onclose}></div>
 <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="bareme-title">
   <div class="head">
-    <button class="close" aria-label="Fermer" onclick={onclose}>
+    <button class="close" aria-label={t('bareme.fermer')} onclick={onclose}>
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
-    <h1 id="bareme-title">Comment gagner de l’XP</h1>
+    <h1 id="bareme-title">{t('bareme.titre')}</h1>
   </div>
   <div class="frise" aria-hidden="true"></div>
   <div class="body">
-    <p class="muted intro">L’XP récompense ce que tu retiens, pas le temps passé. Une erreur ne coûte rien.</p>
+    <p class="muted intro">{t('bareme.intro')}</p>
     {#each blocks as [title, rows]}
       <div class="card blk">
         <span class="label">{title}</span>
@@ -42,7 +43,7 @@
         {/each}
       </div>
     {/each}
-    <p class="muted intro">Objectif du jour : la somme de l’XP de la journée. La série se valide à la moitié de l’objectif du jour ; un gel se gagne tous les 7 jours de série (2 au plus) et protège tout seul un jour manqué.</p>
+    <p class="muted intro">{t('bareme.objectif')}</p>
   </div>
 </div>
 

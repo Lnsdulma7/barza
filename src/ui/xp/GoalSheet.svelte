@@ -1,5 +1,6 @@
 <script lang="ts">
   // M6 · Objectif du jour en XP (maquette validée, lot 8). Feuille ouverte depuis Profil > Réglages.
+  import { t } from '../../i18n'
   import { saveDailyGoal } from '../../db/onboarding'
   import { GOAL_CHOICES, RECOMMENDED_GOAL } from '../../engine/placement'
   import { streakMinXp } from '../../engine/xp'
@@ -15,20 +16,20 @@
 <div class="scrim" role="presentation" onclick={onclose}></div>
 <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="goal-title">
   <div class="handle" aria-hidden="true"></div>
-  <h1 id="goal-title">Objectif du jour</h1>
+  <h1 id="goal-title">{t('goalSheet.titre')}</h1>
   {#if converted}
-    <div class="note">Ton objectif de <b>{converted} cartes</b> est devenu <b>{converted * 10} XP</b>. Révisions, quiz, grammaire et conjugaisons comptent tous.</div>
+    <div class="note">{t('goalSheet.converti.avant')} <b>{t('goalSheet.converti.cartes', { n: converted })}</b> {t('goalSheet.converti.devenu')} <b>{t('goalSheet.converti.xp', { n: converted * 10 })}</b>. {t('goalSheet.converti.apres')}</div>
   {/if}
-  <div class="opts" role="radiogroup" aria-label="Objectif du jour">
+  <div class="opts" role="radiogroup" aria-label={t('goalSheet.titre')}>
     {#each [...new Set([...GOAL_CHOICES, current])].sort((a, b) => a - b) as g}
       <button role="radio" aria-checked={g === current} class="opt" class:on={g === current} onclick={() => pick(g)}>
-        <span class="xp">{g} XP</span>
-        <span class="muted eq">≈ {Math.round(g / 10)} révisions</span>
-        {#if g === RECOMMENDED_GOAL}<span class="reco">conseillé</span>{/if}
+        <span class="xp">{t('goalSheet.xp', { n: g })}</span>
+        <span class="muted eq">{t('goalSheet.equiv', { n: Math.round(g / 10) })}</span>
+        {#if g === RECOMMENDED_GOAL}<span class="reco">{t('goalSheet.conseille')}</span>{/if}
       </button>
     {/each}
   </div>
-  <p class="muted s13">Exprimé en XP, jamais en minutes. La série se valide à la moitié de l’objectif : {streakMinXp(current)} XP pour {current}.</p>
+  <p class="muted s13">{t('goalSheet.note', { min: streakMinXp(current), current })}</p>
 </div>
 
 <style>

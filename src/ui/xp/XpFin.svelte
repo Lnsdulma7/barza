@@ -1,11 +1,13 @@
 <script lang="ts">
   // S3 · Fin de session, partie XP (maquette validée, lot 8) : XP détaillée, objectif du jour, série.
   // Commune aux révisions, quiz, leçons et conjugaisons. `since` : début de la session.
+  import { t } from '../../i18n'
+  import type { MessageKey } from '../../i18n'
   import { summarizeSession } from '../../engine/xp'
   import { declencher } from '../celebration/host.svelte'
   import Bareme from './Bareme.svelte'
   import NoteFin from '../lei/NoteFin.svelte'
-  import { CATEGORY_LABEL, xpLive } from './store'
+  import { xpLive } from './store'
 
   let { since, cap }: { since: Date; cap?: import('../../engine/lei').Grade } = $props()
   const xp = xpLive()
@@ -28,39 +30,39 @@
 
 {#if $xp && sum}
   <div class="card xp">
-    <span class="label">XP gagnée</span>
+    <span class="label">{t('xpFin.gagnee')}</span>
     {#each sum.lines as l}
-      <div class="line"><span class="muted">{CATEGORY_LABEL[l.category]} ({l.count})</span><span class="v">+{l.xp}</span></div>
+      <div class="line"><span class="muted">{t('xpFin.categorie', { label: t(`xpCategorie.${l.category}` as MessageKey), n: l.count })}</span><span class="v">+{l.xp}</span></div>
     {/each}
-    {#if bonus}<div class="line"><span class="muted">Rappel de leçon réussi</span><span class="v">+{bonus}</span></div>{/if}
-    {#if sum.comboXp}<div class="line"><span class="muted">Bonus de combo</span><span class="v">+{sum.comboXp}</span></div>{/if}
-    {#if sum.boostXp}<div class="line"><span class="muted">Bonus piment</span><span class="v">+{sum.boostXp}</span></div>{/if}
+    {#if bonus}<div class="line"><span class="muted">{t('xpFin.rappel')}</span><span class="v">+{bonus}</span></div>{/if}
+    {#if sum.comboXp}<div class="line"><span class="muted">{t('xpFin.combo')}</span><span class="v">+{sum.comboXp}</span></div>{/if}
+    {#if sum.boostXp}<div class="line"><span class="muted">{t('xpFin.piment')}</span><span class="v">+{sum.boostXp}</span></div>{/if}
     {#if sum.reduced.count}
-      <div class="line"><span class="muted">XP réduite : déjà vus aujourd’hui ou maîtrisés ({sum.reduced.count})</span><span class="v dim">+{sum.reduced.xp}</span></div>
+      <div class="line"><span class="muted">{t('xpFin.reduite', { n: sum.reduced.count })}</span><span class="v dim">+{sum.reduced.xp}</span></div>
     {/if}
     {#if sum.errors}
-      <div class="line"><span class="muted">Erreurs ({sum.errors})</span><span class="v dim">0</span></div>
+      <div class="line"><span class="muted">{t('xpFin.erreurs', { n: sum.errors })}</span><span class="v dim">0</span></div>
     {/if}
     <div class="sep"></div>
-    <div class="total"><span class="bold">Total</span><span class="big">+{sum.total + bonus} XP</span></div>
+    <div class="total"><span class="bold">{t('xpFin.total')}</span><span class="big">{t('xpFin.totalXp', { n: sum.total + bonus })}</span></div>
   </div>
 
   <div class="tiles">
     <div class="card tile">
-      <span class="muted s12">Objectif du jour</span>
-      <span class="bold">{$xp.today} / {$xp.goal} XP</span>
-      <div class="meter" role="progressbar" aria-label="Objectif du jour" aria-valuemin="0" aria-valuemax={$xp.goal} aria-valuenow={Math.min($xp.today, $xp.goal)}><div style:width="{pct * 100}%"></div></div>
+      <span class="muted s12">{t('xpFin.objectif')}</span>
+      <span class="bold">{t('xpFin.surGoal', { today: $xp.today, goal: $xp.goal })}</span>
+      <div class="meter" role="progressbar" aria-label={t('xpFin.objectif')} aria-valuemin="0" aria-valuemax={$xp.goal} aria-valuenow={Math.min($xp.today, $xp.goal)}><div style:width="{pct * 100}%"></div></div>
     </div>
     <div class="card tile">
-      <span class="muted s12">Série</span>
+      <span class="muted s12">{t('xpFin.serie')}</span>
       <span class="bold streak">
         <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="var(--flamme)" d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4-1-6 1-9z"/><path fill="var(--flamme-coeur)" d="M12 11c.6 2 3 3 3 6a3 3 0 0 1-6 0c0-1.5 1-2.5 1.5-3 .2 1 .8 1.5 1.5 1.5 0-2-.6-3 0-4.5z"/></svg>
-        {$xp.streak.streak} jour{$xp.streak.streak > 1 ? 's' : ''}
+        {t('xpFin.jours', { n: $xp.streak.streak })}
       </span>
-      <span class="muted s12">{$xp.streak.todayValidated ? 'validée aujourd’hui' : `encore ${Math.max(0, $xp.streakMin - $xp.today)} XP pour la valider`}</span>
+      <span class="muted s12">{$xp.streak.todayValidated ? t('xpFin.validee') : t('xpFin.encore', { n: Math.max(0, $xp.streakMin - $xp.today) })}</span>
     </div>
   </div>
-  <button class="link" onclick={() => (showBareme = true)}>Comment l’XP est calculée →</button>
+  <button class="link" onclick={() => (showBareme = true)}>{t('xpFin.comment')}</button>
   {#if showBareme}<Bareme onclose={() => (showBareme = false)} />{/if}
 {/if}
 
