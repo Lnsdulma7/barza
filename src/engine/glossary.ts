@@ -3,12 +3,12 @@
 import file from '../../content/glossaire/glossaire.json'
 import type { ContentItem } from './content-types'
 import { termKeys } from './markdown'
-import { allTexts } from './langs'
+import { allTexts, type Localized } from './langs'
 
 export interface GlossaryTerm {
-  titre: string
-  court: string
-  explication: string
+  titre: Localized
+  court: Localized
+  explication: Localized
   exemple?: { ro: string; fr: string }
 }
 
@@ -39,7 +39,7 @@ export function checkGlossary(items: ContentItem[], terms: Record<string, Glossa
   for (const it of items)
     for (const t of lessonTexts(it)) for (const k of termKeys(t)) if (!known.has(k)) out.push(`${it.id} : terme « ${k} » absent du glossaire`)
   for (const [key, t] of Object.entries(terms))
-    for (const k of termKeys(t.explication)) if (!known.has(k)) out.push(`glossaire ${key} : terme « ${k} » absent du glossaire`)
+    for (const text of allTexts(t.explication)) for (const k of termKeys(text)) if (!known.has(k)) out.push(`glossaire ${key} : terme « ${k} » absent du glossaire`)
   for (const t of extra) for (const k of termKeys(t)) if (!known.has(k)) out.push(`terme « ${k} » absent du glossaire`)
   return out
 }

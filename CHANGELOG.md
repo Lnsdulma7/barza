@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.69.0 — 2026-12-21
+
+Storklang v1, étape 3 : les fichiers de référence passent au format 2 (rien ne change à l'écran).
+
+- Objectifs CECR (78 « je peux… »), glossaire (30 termes) et fiches de temps (12) rangent leurs textes par langue : `{ "fr": "…" }`, sans en modifier un seul
+- Les exemples roumain/français restent des paires ; le code lit les textes par langue avec secours
+- Convertisseur `scripts/convert-ref-v2.ts` (idempotent) et test qui vérifie que les fichiers du dépôt sont déjà convertis
+
 ## 0.68.0 — 2026-12-21
 
 Storklang v1, étape 2 : le contenu des packs passe au format 2, prêt pour 7 langues (rien ne change à l'écran).

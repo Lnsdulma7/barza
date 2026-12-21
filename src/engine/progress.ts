@@ -1,7 +1,7 @@
 // Progression (M0 à M3) : statistiques, journal d'erreurs regroupé, objectifs CECR « je peux… ».
 // Logique pure, testée dans tests/progress.test.ts.
 import type { CefrLevel } from './content-types'
-import { tx } from './langs'
+import { tx, type Localized } from './langs'
 import { itemStatus } from './cards-list'
 import type { GrammarIndex } from './grammar'
 import type { CardItem } from './packs'
@@ -343,7 +343,7 @@ export interface CanDoGoal {
   id: string
   level: Extract<CefrLevel, 'B1' | 'B2' | 'C1'>
   skill: CanDoSkill
-  text: string
+  text: Localized
   auto?: CanDoCriterion
 }
 
@@ -399,7 +399,7 @@ export function validateCanDo(goals: CanDoGoal[], themes: Set<string>): string[]
     if (!/^cando\.(b1|b2|c1)\.[a-z0-9-]+$/.test(g.id) || !g.id.startsWith(`cando.${g.level.toLowerCase()}.`)) errs.push(`ID mal formé : ${g.id}`)
     if (!['B1', 'B2', 'C1'].includes(g.level)) errs.push(`Niveau inconnu : ${g.id}`)
     if (!SKILL_ORDER.includes(g.skill)) errs.push(`Compétence inconnue : ${g.id}`)
-    if (!g.text.startsWith('Je peux ')) errs.push(`Formulation « Je peux… » attendue : ${g.id}`)
+    if (!tx(g.text).startsWith('Je peux ')) errs.push(`Formulation « Je peux… » attendue : ${g.id}`)
     if (g.auto && !themes.has(g.auto.theme)) errs.push(`Thème inconnu dans le critère : ${g.id}`)
     if (g.auto && !(g.auto.ratio > 0 && g.auto.ratio <= 1)) errs.push(`Seuil invalide : ${g.id}`)
   }
