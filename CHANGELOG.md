@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.90.0 — 2026-12-21
+
+Nouvelle scène d'accueil : la chasse des cigognes. Barza au milieu d'une troupe de cigognes adultes qui pêchent dans un étang rose, au coucher du soleil (grand demi-soleil et son reflet, poisson qui saute, une cigogne remonte avec sa prise).
+
+- Rotation : crépuscule (moment « soir ») du printemps et de l'été (`src/engine/scene-rotation.ts`)
+- Calques WebP + CSS de 12 s comme le feu et les lavandes : `src/ui/home/feu3q/chasse.html` et `feu3q/chasse/` (~340 Ko, chargés seulement quand la scène est montrée), préfixe `chs-`
+- Réplique de Barza : « Ce frumos apune soarele! » ; zone tactile et saut au toucher ; réglage « réduire les animations » respecté
+- Les ronds dans l'eau passent sous Barza (ils se voyaient à travers sa tête)
+
 ## 0.89.0 — 2026-12-21
 
 Storklang v2, étape 14 : le premier lancement (accueil de Barza, vérification de la voix, objectif du jour, sauvegarde) et le test de positionnement lisent leurs textes dans le catalogue.
