@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.80.0 — 2026-12-21
+
+Storklang v2, étape 6 : la session d'exercices de grammaire (leçon, rappel, boss) lit ses textes dans le catalogue (rien ne change à l'écran).
+
+- `src/i18n/fr/gramSession.ts` ; les textes déjà présents côté Quiz sont réutilisés
+- Les dates (« le lundi 4 janvier ») suivent la langue d'interface
+- Restent : étiquettes de pause enregistrées (« leçon », « rappel ») qui servent de données, et les consignes du moteur
+
 ## 0.79.0 — 2026-12-21
 
 Storklang v2, étape 5 : l'onglet Apprendre (accueil, leçon, thème de grammaire) lit ses textes dans le catalogue (rien ne change à l'écran).
