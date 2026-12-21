@@ -67,6 +67,7 @@ export const sac = {
 } as const
 
 export const plusDeCoeurs = {
+  jeuVulpita: 'Jouer avec Vulpița · +{n} cœurs',
   gardee: {
     quiz: 'Ton quiz est gardé à la question {n}. Regagne des cœurs pour le finir.',
     rappel: 'Ton rappel est gardé à la question {n}. Regagne des cœurs pour le finir.',

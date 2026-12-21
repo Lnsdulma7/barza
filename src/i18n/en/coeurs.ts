@@ -66,6 +66,7 @@ export const sac = {
 }
 
 export const plusDeCoeurs = {
+  jeuVulpita: 'Play with Vulpița · +{n} hearts',
   gardee: {
     quiz: 'Your quiz is saved at question {n}. Win back hearts to finish it.',
     rappel: 'Your refresher is saved at question {n}. Win back hearts to finish it.',

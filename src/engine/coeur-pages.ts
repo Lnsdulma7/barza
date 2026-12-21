@@ -5,7 +5,7 @@
 // - jamais à la sortie d'un jeu (seuls les exercices comptent) ;
 // - la page passe avant la suggestion de fin de session.
 // Logique pure, testée dans tests/coeur-pages.test.ts.
-import { gameOfDay, type MiniGame } from './minijeu'
+import { gameFor, type MiniGame } from './minijeu'
 
 export const PAGE_MAX_COEURS = 2
 export type PageGame = MiniGame
@@ -23,6 +23,8 @@ export interface PageCtx {
   /** Cœurs au moment de la sortie (après les cœurs éventuellement rendus). */
   count: number
   jeuAvailable: boolean
+  /** Mode « sans écoute ni oral » : le Marché remplace la vendange. */
+  silent?: boolean
 }
 
 export const freshMemory = (day: string): PageMemory => ({ day, shown: [], last: false })
@@ -33,7 +35,7 @@ export function choisirPage(ctx: PageCtx, memory: PageMemory | undefined): { gam
   const none = { game: null, memory: { ...m, last: false } }
   if (ctx.count > PAGE_MAX_COEURS) return none
   if (m.last) return none
-  const jeu = gameOfDay(ctx.day)
+  const jeu = gameFor(ctx.day, ctx.silent === true)
   let game: PageGame | null = null
   if (ctx.jeuAvailable && !m.shown.includes(jeu)) game = jeu
   if (!game) return none
