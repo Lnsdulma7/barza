@@ -12,32 +12,26 @@
 // cœur, ni effet sur la note ; partout sauf en boss), sablier et objets piment (voir engine/piment.ts).
 import type { Rng } from './quiz'
 import type { Grade } from './lei'
+import { lazyFields, msg } from '../i18n/lazy'
 import { FETE_CHEST_PREFIX, useSkin, type SkinsState } from './skins'
 
 export type ObjetId = 'potion' | 'plume' | 'bouclier' | 'lanterne' | 'fer'
   | 'potion-verte' | 'epee' | 'sablier' | 'ardei' | 'clochette' | 'aiguille' | 'miroir'
 export const OBJET_IDS: ObjetId[] = ['potion-verte', 'potion', 'plume', 'bouclier', 'lanterne', 'fer', 'epee', 'sablier', 'ardei', 'clochette', 'aiguille', 'miroir']
 
-export const OBJETS: Record<ObjetId, { nom: string; effet: string }> = {
-  'potion-verte': { nom: 'Potion', effet: '+1 cœur, si tu en as au moins 1.' },
-  potion: { nom: 'Super potion', effet: '+3 cœurs, si tu en as au moins 1.' },
-  plume: { nom: 'Plume de résurrection', effet: 'Proposée quand tu n’as plus de cœurs : +5, à la place de la récupération.' },
-  bouclier: { nom: 'Bouclier', effet: 'Se lève en début d’exercice : aucun cœur perdu jusqu’à la fin.' },
-  lanterne: { nom: 'Lanterne', effet: 'Pendant une question : 2 propositions écartées (ou le début de la réponse). Pas de cœur perdu sur cette question ; note plafonnée à A.' },
-  fer: { nom: 'Fer à cheval', effet: 'À armer pendant un exercice : annule ta prochaine erreur. Note plafonnée à S.' },
-  epee: { nom: 'Épée', effet: 'Saute une question : elle ne revient pas, ni XP, ni cœur. Pas en boss.' },
-  sablier: { nom: 'Sablier', effet: 'Un chrono par question (9 s en QCM, 22 s à taper). Temps écoulé = erreur. +50 % d’XP.' },
-  ardei: { nom: 'Ardei iute', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
-  clochette: { nom: 'Clochette', effet: 'Voix seule : le mot roumain n’est pas écrit. +30 % d’XP.' },
-  aiguille: { nom: 'Aiguille', effet: 'Diacritiques exigés : « presque juste » compte faux. +30 % d’XP.' },
-  miroir: { nom: 'Miroir', effet: 'Tout dans le sens français → roumain. +30 % d’XP.' },
-}
+/** Clé du catalogue d'un objet : `potion-verte` → `potionVerte`. */
+const objetKey = (id: string) => id.replace(/-(\w)/g, (_, c: string) => c.toUpperCase())
+
+/** Nom et effet de chaque objet, lus dans la langue d'interface à chaque accès. */
+export const OBJETS = Object.fromEntries(
+  OBJET_IDS.map((id) => [id, lazyFields({}, { nom: () => msg(`objets.${objetKey(id)}.nom`), effet: () => msg(`objets.${objetKey(id)}.effet`) })]),
+) as Record<ObjetId, { nom: string; effet: string }>
 
 /** Familles de la page Objets (maquette N7). */
 export const OBJET_FAMILLES: { titre: string; ids: ObjetId[] }[] = [
-  { titre: 'Pour les cœurs', ids: ['potion-verte', 'potion', 'plume'] },
-  { titre: 'Pour t’aider', ids: ['bouclier', 'lanterne', 'fer', 'epee'] },
-  { titre: 'Pour pimenter (+XP)', ids: ['sablier', 'ardei', 'clochette', 'aiguille', 'miroir'] },
+  lazyFields({ ids: ['potion-verte', 'potion', 'plume'] as ObjetId[] }, { titre: () => msg('objets.familleCoeurs') }),
+  lazyFields({ ids: ['bouclier', 'lanterne', 'fer', 'epee'] as ObjetId[] }, { titre: () => msg('objets.familleAider') }),
+  lazyFields({ ids: ['sablier', 'ardei', 'clochette', 'aiguille', 'miroir'] as ObjetId[] }, { titre: () => msg('objets.famillePimenter') }),
 ]
 
 export const POTION_GAIN = 3

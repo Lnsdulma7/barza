@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.108.0 — 2026-12-21
+
+Storklang v2, étape 31 (messages du moteur, 3/n) : les noms et effets des objets, les familles de la page Objets, le catalogue de la boutique, les accessoires, les tenues, cadres, bulles, confettis, cris et le thème Vară lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/catalogue.ts` ; nouveau `src/i18n/lazy.ts` (`lazyFields`, `msg`) : les tables gardent leur forme (`OBJETS[id].nom`, `CATALOGUE[i].desc`…) mais le texte est lu à chaque accès, dans la langue d'interface
+- Nouveau test : chaque nom et description de ces tables a bien un texte dans le catalogue
+- Boutique, vestiaire, accueil et 14 fiches d'objets comparés dans le navigateur : textes identiques à l'ancien
+- Reste à revoir avant une 2e langue : le Pimenter retire la fin de l'effet par une expression régulière écrite pour le français
+
 ## 0.107.0 — 2026-12-21
 
 Storklang v2, étape 30 (messages du moteur, 2/n) : le journal d'erreurs (points de grammaire, formes, temps), les états des cartes, l'historique d'un mot, les intervalles de révision (« 5 j », « 2 mois »…) et les initiales des jours lisent leurs textes dans le catalogue.

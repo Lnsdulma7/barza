@@ -1,27 +1,28 @@
 import { NOUVEAUX_ACCESSOIRES } from './cosmetiques'
 import { CALQUES } from './accessoires-origami'
+import { lazyFields, msg } from '../i18n/lazy'
 
 // Accessoires de la cigogne. Un seul porté à la fois.
 // Dessins origami (charte du 2026-12-18) générés par scripts/origami/gen.mjs, posés dans le repère de Barza (viewBox -2 8 80 80).
 export type Accessoire = 'fluier' | 'batista' | 'spice' | 'sac' | 'chapeau' | 'lunettes' | 'ghiocel' | 'cozonac' | 'martisor' | 'caciula' | 'couronne' | 'raisin' | 'toque'
 
 const BASE: Record<Exclude<Accessoire, 'fluier' | 'batista' | 'spice'>, { nom: string; avec?: string }> = {
-  sac: { nom: 'Sac de voyage' },
-  chapeau: { nom: 'Chapeau de paille', avec: 'son chapeau de paille' },
-  lunettes: { nom: 'Lunettes de soleil', avec: 'ses lunettes de soleil' },
-  ghiocel: { nom: 'Perce-neige', avec: 'son perce-neige' },
-  cozonac: { nom: 'Cozonac', avec: 'sa part de cozonac' },
-  martisor: { nom: 'Mărțișor', avec: 'son mărțișor' },
-  caciula: { nom: 'Căciulă', avec: 'sa căciulă' },
-  couronne: { nom: 'Couronne de fleurs', avec: 'sa couronne de fleurs' },
-  raisin: { nom: 'Grappe de raisin', avec: 'sa grappe de raisin' },
-  toque: { nom: 'Toque de diplômée', avec: 'sa toque de diplômée' },
+  sac: lazyFields({}, { nom: () => msg('accessoires.sac.nom'), avec: () => undefined }),
+  chapeau: lazyFields({}, { nom: () => msg('accessoires.chapeau.nom'), avec: () => msg('accessoires.chapeau.avec') }),
+  lunettes: lazyFields({}, { nom: () => msg('accessoires.lunettes.nom'), avec: () => msg('accessoires.lunettes.avec') }),
+  ghiocel: lazyFields({}, { nom: () => msg('accessoires.ghiocel.nom'), avec: () => msg('accessoires.ghiocel.avec') }),
+  cozonac: lazyFields({}, { nom: () => msg('accessoires.cozonac.nom'), avec: () => msg('accessoires.cozonac.avec') }),
+  martisor: lazyFields({}, { nom: () => msg('accessoires.martisor.nom'), avec: () => msg('accessoires.martisor.avec') }),
+  caciula: lazyFields({}, { nom: () => msg('accessoires.caciula.nom'), avec: () => msg('accessoires.caciula.avec') }),
+  couronne: lazyFields({}, { nom: () => msg('accessoires.couronne.nom'), avec: () => msg('accessoires.couronne.avec') }),
+  raisin: lazyFields({}, { nom: () => msg('accessoires.raisin.nom'), avec: () => msg('accessoires.raisin.avec') }),
+  toque: lazyFields({}, { nom: () => msg('accessoires.toque.nom'), avec: () => msg('accessoires.toque.avec') }),
 }
 
 /** Accessoires de la boutique du lot 20 (fluier, batistă, coroniță d'épis) en plus de ceux du départ. */
 const NOMS: Record<Accessoire, { nom: string; avec?: string }> = { ...BASE, ...NOUVEAUX_ACCESSOIRES }
 export const ACCESSOIRES = Object.fromEntries(
-  (Object.keys(NOMS) as Accessoire[]).map((k) => [k, { ...NOMS[k], calque: CALQUES[k] }]),
+  (Object.keys(NOMS) as Accessoire[]).map((k) => [k, lazyFields({ calque: CALQUES[k] }, { nom: () => NOMS[k].nom, avec: () => NOMS[k].avec })]),
 ) as Record<Accessoire, { nom: string; avec?: string; calque: string }>
 
 /** Ajoute le calque de l'accessoire à la fin d'un dessin de la cigogne. */

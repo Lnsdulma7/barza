@@ -1,0 +1,13 @@
+// Objets de données dont certains champs de texte sont lus dans la langue d'interface à chaque accès
+// (catalogues d'objets, de boutique, d'accessoires…) : même forme qu'avant, mais traduisible.
+import { t, type MessageKey } from './index'
+
+/** Lit un message dont la clé est construite (`prefix.cle.champ`), vérifiée par le test de catalogue. */
+export const msg = (key: string, vars?: Record<string, string | number>): string => t(key as MessageKey, vars)
+
+/** Copie `base` en ajoutant des champs lus à chaque accès (propriétés énumérables, donc `{ ...x }` les fige). */
+export function lazyFields<T extends object, F extends Record<string, () => string | undefined>>(base: T, fields: F): T & { [K in keyof F]: ReturnType<F[K]> } {
+  const out = { ...base }
+  for (const [k, get] of Object.entries(fields)) Object.defineProperty(out, k, { get, enumerable: true, configurable: true })
+  return out as T & { [K in keyof F]: ReturnType<F[K]> }
+}
