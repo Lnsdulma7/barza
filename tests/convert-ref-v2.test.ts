@@ -1,7 +1,7 @@
 // Fichiers de référence au format 2 : conversion sans perte de texte, idempotente, et fichiers du dépôt à jour.
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { convertCalendrier, convertCecr, convertFiches, convertGlossary, convertHistoires, convertPlacement, convertQuete, convertScenes, convertVoyage } from '../src/engine/content-convert-ref'
+import { convertCalendrier, convertCecr, convertFiches, convertGlossary, convertHistoires, convertMarches, convertPlacement, convertQuete, convertScenes, convertVoyage } from '../src/engine/content-convert-ref'
 import { REF_FILES } from '../scripts/convert-ref-v2'
 import { allTexts, tx } from '../src/engine/langs'
 
@@ -60,6 +60,19 @@ describe('fichiers de référence au format 2', () => {
     const c = convertCalendrier({ fetes: [{ id: 'paste', ro: 'Paștele', fr: 'Pâques', quand: 'dimanche' }] })
     expect(c.fetes[0]).toMatchObject({ ro: 'Paștele', fr: 'Pâques', quand: { fr: 'dimanche' } })
     expect(convertHistoires(h)).toBe(h)
+  })
+
+  it('marches : titre, bulle, coup de pouce et explications localisés ; phrases ro/fr et réponses inchangées', () => {
+    const m = convertMarches({
+      grammaire: [{ id: 'g', title: 'T', barza: 'B', tip: 'P', exercises: [{ fr: 'deux frères', ro: '___ frați', a: 'doi', w: ['două', 'un'], why: 'Parce que' }], autrement: [{ k: 'error', fr: 'Touche', s: ['a', 'b', 'c'], bad: 2, fix: 'c', why: 'Soră' }] }],
+      conjugaison: [{ id: 'c', title: 'T2', barza: 'B2', tip: 'P2', verbs: ['verb.x'] }],
+    })
+    const g = m.grammaire[0]
+    expect([g.title, g.barza, g.tip]).toEqual([{ fr: 'T' }, { fr: 'B' }, { fr: 'P' }])
+    expect(g.exercises[0]).toEqual({ fr: 'deux frères', ro: '___ frați', a: 'doi', w: ['două', 'un'], why: { fr: 'Parce que' } })
+    expect(g.autrement[0]).toMatchObject({ fr: 'Touche', fix: 'c', why: { fr: 'Soră' } })
+    expect(m.conjugaison[0].tip).toEqual({ fr: 'P2' })
+    expect(convertMarches(m)).toBe(m)
   })
 
   it('les fichiers du dépôt sont exactement la sortie du convertisseur, et aucun texte n’est un simple string', () => {

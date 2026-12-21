@@ -7,6 +7,7 @@
 // Logique pure, testée dans tests/marches.test.ts.
 import type { AllyId } from './journey'
 import type { VerbItem } from './content-types'
+import { tx, type Localized } from './langs'
 import { slots, PERSONS, TENSES, TENSE_BY_ID, type TenseId } from './conj'
 import { gradeText, shuffle, type Rng, type Verdict } from './quiz'
 
@@ -37,13 +38,13 @@ export interface GramEx {
   /** Mauvaises propositions (la 1re sert en « avec aide »). */
   w: [string, string, ...string[]]
   /** Explication propre à cet exercice (sinon : le coup de pouce de la marche). */
-  why?: string
+  why?: Localized
 }
 
 /** Exercice « Autrement » de grammaire : remettre en ordre, ou trouver la phrase fausse. */
 export type GramAutre =
-  | { k: 'order'; fr: string; /** Mots dans le bon ordre. */ w: string[]; /** Mots en trop. */ x?: string[]; /** Autres ordres acceptés. */ alt?: string[][]; why?: string }
-  | { k: 'error'; fr: string; /** Trois phrases, une seule fausse. */ s: [string, string, string]; /** Indice de la phrase fausse. */ bad: 0 | 1 | 2; /** La phrase corrigée. */ fix: string; why?: string }
+  | { k: 'order'; fr: string; /** Mots dans le bon ordre. */ w: string[]; /** Mots en trop. */ x?: string[]; /** Autres ordres acceptés. */ alt?: string[][]; why?: Localized }
+  | { k: 'error'; fr: string; /** Trois phrases, une seule fausse. */ s: [string, string, string]; /** Indice de la phrase fausse. */ bad: 0 | 1 | 2; /** La phrase corrigée. */ fix: string; why?: Localized }
 
 export type MarcheLevel = 'B1' | 'B1+' | 'B2' | 'C1'
 
@@ -53,13 +54,13 @@ export interface GramMarche {
   level?: MarcheLevel
   /** Leçon de grammaire concernée (pour « Revoir la leçon »). */
   lesson: string
-  title: string
+  title: Localized
   /** Bulle de Barza : une seule idée, en une ou deux phrases. */
-  barza: string
+  barza: Localized
   show: ShowRow[]
   ex: AllyLine
   /** Coup de pouce, montré à chaque erreur. */
-  tip: string
+  tip: Localized
   exercises: GramEx[]
   /** 4 exercices « Autrement » après les 6 à trou. */
   autrement?: GramAutre[]
@@ -72,10 +73,10 @@ export interface ConjMarche {
   tense: TenseId
   /** Clé des formes dans le verbe, si ce n'est pas le temps (ex. `viitorO` pour « o să »). */
   key?: string
-  title: string
-  barza: string
+  title: Localized
+  barza: Localized
   ex: AllyLine
-  tip: string
+  tip: Localized
   /** Verbes du pack, dans l'ordre (le 1er sert au tableau de la carte « Le motif »). */
   verbs: string[]
   /** Personnes travaillées (indices dans les cases du temps : 0 = eu… 5 = ei / ele ; impératif : 0 = tu…). */
@@ -123,7 +124,7 @@ export function gramQuestions(m: GramMarche, rng: Rng): MarcheQ[] {
   const base = gramGaps(m, rng)
   const autre = (m.autrement ?? []).slice(0, AUTRE_SIZE).map((e, i): MarcheQ => {
     const key = `${m.id}#a${i}`
-    const common = { key, phase: 'autre' as Phase, itemId: `marche:${m.id}#a${i}`, exercise: 'gram:marche', why: e.why }
+    const common = { key, phase: 'autre' as Phase, itemId: `marche:${m.id}#a${i}`, exercise: 'gram:marche', why: e.why ? tx(e.why) : undefined }
     if (e.k === 'order') {
       const answer = e.w.join(' ')
       return { ...common, kind: 'order', fr: e.fr, ro: '', answer, accepted: [answer, ...(e.alt ?? []).map((a) => a.join(' '))], tiles: shuffle([...e.w, ...(e.x ?? [])], rng), speak: answer, solution: answer }
@@ -147,7 +148,7 @@ function gramGaps(m: GramMarche, rng: Rng): MarcheQ[] {
       accepted: [e.a, ...(e.alt ?? [])],
       choices: phase === 'taper' ? undefined : shuffle([e.a, ...wrong], rng),
       speak: fill(e.ro, e.a),
-      why: e.why,
+      why: e.why ? tx(e.why) : undefined,
       itemId: `marche:${m.id}#${i}`,
       exercise: 'gram:marche',
     }
@@ -362,7 +363,7 @@ export function checkMarches(file: MarchesFile, opts: { lessons: Set<string>; ve
     if (CEDILLA.test(texts(m))) errs.push(`${m.id} : cédille (ş/ţ) au lieu de la virgule (ș/ț)`)
     if (!allies.includes(m.ex.who)) errs.push(`${m.id} : allié inconnu ${m.ex.who}`)
     if (m.level && !['B1', 'B1+', 'B2', 'C1'].includes(m.level)) errs.push(`${m.id} : niveau inconnu ${m.level}`)
-    if (!m.barza.trim() || !m.tip.trim()) errs.push(`${m.id} : bulle ou coup de pouce vide`)
+    if (!tx(m.barza).trim() || !tx(m.tip).trim()) errs.push(`${m.id} : bulle ou coup de pouce vide`)
   }
   for (const m of file.grammaire) {
     if (!opts.lessons.has(m.lesson)) errs.push(`${m.id} : leçon inconnue ${m.lesson}`)

@@ -9,7 +9,7 @@ import {
   startRun, stemOf, type MarchesFile,
 } from '../src/engine/marches'
 
-const file = marches as MarchesFile
+const file = marches as unknown as MarchesFile
 const lessons = new Set((gram as unknown as { items: { type: string; id: string }[] }).items.filter((i) => i.type === 'lesson').map((i) => i.id))
 const verbs = new Map((conj as unknown as { items: VerbItem[] }).items.filter((i) => i.type === 'verb').map((v) => [v.id, v]))
 const rng = () => seededRng(42)
@@ -25,7 +25,7 @@ describe('contenu des marches', () => {
     const bad: MarchesFile = {
       version: 'x',
       grammaire: [{ ...file.grammaire[0], lesson: 'gram.inconnue', exercises: [{ fr: 'x', ro: 'sans trou', a: 'doi', w: ['doi', 'trei'] }] }],
-      conjugaison: [{ ...file.conjugaison[0], id: file.grammaire[0].id, verbs: ['verb.conj.inconnu'], barza: 'Ţ' }],
+      conjugaison: [{ ...file.conjugaison[0], id: file.grammaire[0].id, verbs: ['verb.conj.inconnu'], barza: { fr: 'Ţ' } }],
     }
     const errs = checkMarches(bad, { lessons, verbs }).join('\n')
     expect(errs).toMatch(/id en double/)

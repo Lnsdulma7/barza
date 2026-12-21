@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { tx } from '../../engine/langs'
   import SonIcone from '../SonIcone.svelte'
   // Une « marche » d'Aujourd'hui › Apprendre (lot 19, maquettes PA-A1 à PA-A3 validées) : la notion en une phrase (Regarder),
   // puis 6 exercices qui montent doucement (Avec aide, Tout seul), puis Bravo. Chaque erreur coûte un cœur (choix de Léo).
@@ -202,7 +203,7 @@
       <span class="ctx-kind">Session du jour · {isConj ? 'conjugaison' : 'grammaire'}{m?.level ? ` · ${m.level}` : ''}</span>
       {#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={14} />{/if}
     </div>
-    <h2 class="ctx-title">{m?.title}</h2>
+    <h2 class="ctx-title">{tx(m?.title)}</h2>
   </div>
 {/snippet}
 
@@ -239,7 +240,7 @@
     {@render ladder()}
     <div class="row-b">
       <Cigogne humeur="encourage" taille={78} />
-      <div class="bubble"><span>{m.barza}</span></div>
+      <div class="bubble"><span>{tx(m.barza)}</span></div>
     </div>
     <div class="card show">
       <span class="label">{isConj ? 'Le motif, une personne à la fois' : 'En une phrase'}</span>
@@ -267,7 +268,7 @@
         {#if canSpeak()}<button class="listen" aria-label="Écouter" onclick={listenIntro}><SonIcone size={22} /></button>{/if}
       </div>
     </div>
-    <p class="muted small tipline">{m.tip}</p>
+    <p class="muted small tipline">{tx(m.tip)}</p>
     <div class="spacer"></div>
     <button class="btn block big" onclick={() => (intro = false)}>J’ai compris, on essaie</button>
   </section>
@@ -311,7 +312,7 @@
           {#if canSpeak()}<button class="listen" aria-label="Écouter" onclick={() => speakRo(q!.speak)}><SonIcone size={22} /></button>{/if}
         </div>
         {#if verdict === 'presque'}<p class="small">Juste, mais attention aux diacritiques (ă, â, î, ș, ț).</p>{/if}
-        {#if verdict === 'faux'}<p class="small tip"><b>Coup de pouce</b> · {q.why ?? m.tip}</p>{/if}
+        {#if verdict === 'faux'}<p class="small tip"><b>Coup de pouce</b> · {q.why ?? tx(m.tip)}</p>{/if}
         <button class="btn block big" onclick={next}>Continuer</button>
       </div>
     {:else}
