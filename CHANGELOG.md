@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.65.0 — 2026-12-21
+
+Accueil : la scène du feu refaite en trois-quarts remplace l'étang (choix de Léo).
+
+- Barza sur une patte, adossé au noyer, le feu devant lui ; paysage, soleil ou lune de la saison (printemps aube, été jour, automne soir, hiver nuit)
+- Boucle de 12 s : escarbille suivie du bec, feuille sur la tête, ébrouement, Barza s'adosse, bûche qui craque ; il cligne des yeux
+- Calques WebP rendus depuis la maquette 3D (environ 110 Ko par saison, une seule chargée) ; images WebP ajoutées au cache hors ligne
+- La scène de l'étang reste dans le code mais n'est plus affichée
+
 ## 0.64.1 — 2026-12-21
 
 Accueil : la jauge d'XP remonte (retours de Léo).

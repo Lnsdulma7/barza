@@ -1,23 +1,37 @@
 <script lang="ts">
-  // Accueil : Barza au bord de l'étang (v0.64, choix de Léo du 2026-12-21) : vue en plongée trois-quarts, pluie, nénufars,
-  // cygne en papier, Barza aux yeux fermés et écharpe rouge. Une seule scène animée (etang.svg, boucle CSS de 12 s),
-  // dessinée depuis une maquette 3D convertie en facettes plates. L'ancienne scène du feu (scenes-min/) n'est plus chargée.
+  // Accueil : scène du feu en trois-quarts (v0.65, choix de Léo du 2026-12-21) : Barza sur une patte, adossé au noyer,
+  // le feu devant lui, paysage et astre de la saison (4 variantes : printemps aube, été jour, automne soir, hiver nuit).
+  // Calques WebP rendus depuis la maquette 3D + soleil ou lune vectoriels déjà validés, boucle CSS de 12 s
+  // (feuille, ébrouement, s'adosse, bûche qui craque, clignements). Une seule saison chargée.
+  // L'ancienne scène de l'étang (etang.svg, v0.64) reste dans le dossier mais n'est plus chargée.
   // bulle de dialogue sobre dessous, puis jauge d'XP « fine et lumineuse » (corail, ocre doré à l'objectif).
-  // La scène suit l'heure du téléphone (jour, crépuscule du matin, crépuscule du soir, nuit) et la saison (v0.36) ; une seule est chargée.
   import { onMount } from 'svelte'
-  import { SAISON_BULLE, saisonAt, saisonKey } from '../../engine/saison'
+  import { SAISON_BULLE, saisonAt, saisonKey, type Saison } from '../../engine/saison'
   import { cri } from '../sfx'
   import { lookLive } from '../look'
   import { endormir } from '../fx/endormir'
-  import './feu.css'
+  import './feu3q/feu3q.css'
 
   let { today, goal, reached, bubble, streakText, festive = false }: { today: number; goal: number; reached: boolean; bubble: string[]; streakText: string; festive?: boolean } = $props()
 
+  const VARIANTE: Record<Saison, string> = { printemps: 'printemps-aube', ete: 'ete-jour', automne: 'automne-soir', hiver: 'hiver-nuit' }
+  const LABEL: Record<Saison, string> = {
+    printemps: 'au printemps, à l’aube',
+    ete: 'en été, en plein jour',
+    automne: 'en automne, le soir, sous les feuilles qui tombent',
+    hiver: 'en hiver, la nuit, sous la neige',
+  }
+  const saison = saisonAt()
+  // Adresses des images (seules celles de la saison affichée sont téléchargées par le navigateur).
+  const IMAGES = import.meta.glob('./feu3q/*/*.webp', { query: '?url&no-inline', import: 'default', eager: true }) as Record<string, string>
+  const FRAGMENTS = import.meta.glob('./feu3q/*.html', { query: '?raw', import: 'default' }) as Record<string, () => Promise<string>>
+
   let svg = $state('')
   onMount(() => {
-    // Chargée à part (environ 50 Ko compressés) pour ne pas alourdir le démarrage.
-    void import('./etang.svg?raw').then((m) => {
-      svg = m.default.replace('<svg ', '<svg preserveAspectRatio="xMidYMin slice" style="width:100%;height:100%" ')
+    const v = VARIANTE[saison]
+    // Chargé à part pour ne pas alourdir le démarrage.
+    void FRAGMENTS[`./feu3q/${v}.html`]().then((h) => {
+      svg = h.replace(/src="([\w-]+\/[\w]+\.webp)"/g, (_, f: string) => `src="${IMAGES[`./feu3q/${f}`] ?? ''}" decoding="async"`)
     })
   })
 
@@ -37,14 +51,14 @@
     } catch { /* stockage indisponible : pas d'annonce */ }
   })
 
-  // Accessoires du Vestiaire : pas encore dessinés pour la Barza vue en plongée de l'étang (la scène n'a pas de repère <!--ACC-->).
+  // Accessoires du Vestiaire : pas encore dessinés pour cette Barza en trois-quarts (calques images, pas de repère <!--ACC-->).
   let html = $derived(svg)
 
   // Toucher Barza : elle saute, claque du bec (cri) et répond dans la bulle quelques secondes.
   const REACTIONS: string[][] = [
     ['Mă gâdili!', 'Tu me chatouilles !'],
     ['Au!', 'Aïe, pas si fort !'],
-    ['Ce frumos plouă!', 'Qu’il pleut joliment !'],
+    ['Ce bine e lângă foc!', 'Qu’on est bien près du feu !'],
     ['Încă o frază?', 'Encore une phrase ?'],
   ]
   let poke = $state(false)
@@ -71,7 +85,7 @@
   let done = $derived(reached || (goal > 0 && today >= goal))
 </script>
 
-<div class="feu" role="group" aria-label="Barza au bord de l’étang, sous la pluie">
+<div class="feu" role="group" aria-label="Barza près du feu, {LABEL[saison]}">
   <div class="scn" class:poke use:endormir={{ defilement: true }}>
     <div class="art" aria-hidden="true">{@html html}</div>
     <button class="hit" aria-label="Barza. Touche-la pour qu’elle réagisse." onclick={touch}></button>
@@ -93,16 +107,16 @@
   .feu { display: flex; flex-direction: column; padding: 2px 0 4px; }
   /* Réserve la hauteur pendant le chargement de la scène (pas de saut de page). */
   /* Scène épurée (v0.56) : plus de cadre ni de fond, elle est posée sur le fond de l'accueil. Format 1,3 / 1 réservé pendant le chargement. */
-  .scn { position: relative; line-height: 0; overflow: hidden; aspect-ratio: 1.38 / 1; border-radius: var(--radius); }
-  /* Barza (étang) occupe environ 14 % à 38 % de la largeur et 0 % à 38 % de la hauteur ; le bas de la scène est rogné (v0.64.1). */
+  .scn { position: relative; line-height: 0; overflow: hidden; aspect-ratio: 260 / 182; border-radius: var(--radius); }
+  /* Barza (feu) occupe environ 21 % à 43 % de la largeur et 47 % à 88 % de la hauteur. */
   .art { width: 100%; height: 100%; }
-  .hit { position: absolute; left: 12%; top: 0; width: 28%; height: 40%; background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .hit { position: absolute; left: 19%; top: 44%; width: 26%; height: 46%; background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
   .hit:focus-visible { outline: 2px solid var(--ocre); outline-offset: -2px; border-radius: 10px; }
   /* Saut de Barza quand on la touche. */
-  .poke :global(.stork) { animation: feu-poke .5s ease-out 1 !important; }
-  :global(:root.reduce-motion) .poke :global(.stork) { animation: none !important; }
-  @media (prefers-reduced-motion: reduce) { .poke :global(.stork) { animation: none !important; } }
-  @keyframes feu-poke { 0% { transform: translateY(0); } 25% { transform: translateY(-8px); } 50% { transform: translateY(0); } 70% { transform: translateY(-3px); } 100% { transform: translateY(0); } }
+  .poke :global(.q-pk) { animation: feu-poke .5s ease-out 1 !important; }
+  :global(:root.reduce-motion) .poke :global(.q-pk) { animation: none !important; }
+  @media (prefers-reduced-motion: reduce) { .poke :global(.q-pk) { animation: none !important; } }
+  @keyframes feu-poke { 0% { transform: translateY(0); } 25% { transform: translateY(-4%); } 50% { transform: translateY(0); } 70% { transform: translateY(-1.5%); } 100% { transform: translateY(0); } }
   /* Phrase de Barza : une simple ligne sous la scène (audit UX, option A). Les bulles de la boutique gardent une forme de bulle. */
   .rpg { margin: 10px 2px 0; color: var(--text-2); font: 400 15px/1.45 var(--font-text); }
   .rpg:is(.bulle-papier, .bulle-brodee, .bulle-bois) { padding: 9px 13px; border-radius: 10px; background: var(--surface); }
