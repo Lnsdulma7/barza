@@ -5,6 +5,7 @@
 <script lang="ts">
   // Feuille de choix dans la DA « Broderie » (2026-12-10) : remplace les listes déroulantes natives
   // d'Android (filtres de Mes cartes). Un seul choix ; toucher une ligne choisit et ferme.
+  import { t } from '../i18n'
   import { onMount } from 'svelte'
 
   let { title, options, value, onpick, onclose }: {
@@ -37,7 +38,7 @@
   <div class="handle" aria-hidden="true"></div>
   <div class="head">
     <h2>{title}</h2>
-    <button class="close" aria-label="Fermer" onclick={onclose}>
+    <button class="close" aria-label={t('pickSheet.fermer')} onclick={onclose}>
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
   </div>

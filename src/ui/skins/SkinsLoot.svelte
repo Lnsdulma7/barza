@@ -1,5 +1,6 @@
 <script lang="ts">
   // Skins sortis d'un coffre de fête (v0.37) : appliqués d'office ; un toucher les garde « pour plus tard », dans le sac.
+  import { t } from '../../i18n'
   import { OBJETS } from '../../engine/objets'
   import { SKIN_USES } from '../../engine/skins'
   import { applySkinNow, SKIN_BY_ID, storeSkinNow } from '../../db/objets-data'
@@ -24,11 +25,11 @@
     {@const on = inv.skins?.worn?.[d.objet]?.id === d.id}
     <div class="it" class:on>
       <span class="ico"><img class="px" src={skinIcon(d.id)} alt="" width="34" height="34" /><img class="mini px" src={objetIcon(d.objet)} alt="" width="16" height="16" /></span>
-      <span class="t"><b lang="ro">{d.ro}</b><span class="muted">{d.fr} · pour {OBJETS[d.objet].nom} · {SKIN_USES} utilisations</span></span>
-      <button class="tog" class:on aria-pressed={on} onclick={() => toggle(d.id)}>{on ? 'Appliqué' : 'Plus tard'}</button>
+      <span class="t"><b lang="ro">{d.ro}</b><span class="muted">{t('skinsLoot.ligne', { fr: d.fr, nom: OBJETS[d.objet].nom, n: SKIN_USES })}</span></span>
+      <button class="tog" class:on aria-pressed={on} onclick={() => toggle(d.id)}>{on ? t('skinsLoot.applique') : t('skinsLoot.plusTard')}</button>
     </div>
   {/each}
-  <p class="muted note">Un toucher garde un skin pour plus tard : il t’attend dans ton sac, sans limite de temps. Le skin ne change que l’apparence de l’objet.</p>
+  <p class="muted note">{t('skinsLoot.note')}</p>
 </div>
 
 <style>

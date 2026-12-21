@@ -1,10 +1,11 @@
 <script lang="ts">
   // Anneau « x/n » de l'en-tête : marches faites sur le total.
+  import { t } from '../../i18n'
   let { k, n }: { k: number; n: number } = $props()
   const C = 2 * Math.PI * 21
 </script>
 
-<div class="ring" role="img" aria-label="{k} étape{k > 1 ? 's' : ''} faite{k > 1 ? 's' : ''} sur {n}">
+<div class="ring" role="img" aria-label={t('anneau.aria', { n: k, total: n })}>
   <svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true">
     <circle cx="26" cy="26" r="21" fill="none" stroke="var(--surface-2)" stroke-width="6" />
     {#if k > 0}

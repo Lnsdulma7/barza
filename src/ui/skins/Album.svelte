@@ -1,6 +1,7 @@
 <script lang="ts">
   // Album des fêtes (v0.37, VALIDÉ par Léo le 2026-12-17) : les skins portés jusqu'au bout restent en souvenir. Les skins
   // pas encore gagnés sont des silhouettes « à gagner », sans grisé triste. Chaque fête redonne ses skins l'année suivante.
+  import { t } from '../../i18n'
   import SubHead from '../progress/SubHead.svelte'
   import { FETES } from '../../db/fetes-data'
   import { SKIN_DEFS } from '../../db/objets-data'
@@ -20,8 +21,8 @@
 </script>
 
 <section class="album">
-  <SubHead over="Profil" title="Album des fêtes" back="#/profil/coeurs" />
-  <p class="muted s14 intro">Les skins que tu as portés jusqu’au bout : {portes} sur {SKIN_DEFS.length}. Chaque fête réussie donne 3 skins, et la même fête les redonne l’année suivante.</p>
+  <SubHead over={t('album.over')} title={t('album.titre')} back="#/profil/coeurs" />
+  <p class="muted s14 intro">{t('album.intro', { portes, total: SKIN_DEFS.length })}</p>
   {#each fetes as f (f.id)}
     {@const d = next.get(f.id)}
     <div class="fh"><img class="px" src={feteIcon(f.icone)} alt="" width="24" height="24" /><b lang="ro">{f.ro}</b><span class="muted s13">· {f.fr}</span></div>
@@ -29,13 +30,13 @@
       {#each skinsOfFete(SKIN_DEFS, f.id) as s (s.id)}
         {@const a = albumState(st, s)}
         <div class="cell" class:sil={a.kind === 'a-gagner'}>
-          <img class="px" src={skinIcon(s.id)} alt={a.kind === 'a-gagner' ? `Skin à gagner pour ${OBJETS[s.objet].nom}` : s.fr} width="40" height="40" />
+          <img class="px" src={skinIcon(s.id)} alt={a.kind === 'a-gagner' ? t('album.aGagnerAlt', { nom: OBJETS[s.objet].nom }) : s.fr} width="40" height="40" />
           <b lang="ro">{a.kind === 'a-gagner' ? OBJETS[s.objet].nom : s.ro}</b>
           <span class="muted">
-            {#if a.kind === 'fini'}porté {SKIN_USES} fois · {a.years.join(', ')}
-            {:else if a.kind === 'porte'}porté en ce moment · {a.left} sur {SKIN_USES}
-            {:else if a.kind === 'attente'}dans ton sac
-            {:else}à gagner{d ? ` le ${f.id === 'anniversaire' ? 'jour de ton anniversaire' : dayMonth(d)}` : ''}{/if}
+            {#if a.kind === 'fini'}{t('album.fini', { n: SKIN_USES, annees: a.years.join(', ') })}
+            {:else if a.kind === 'porte'}{t('album.porte', { left: a.left, n: SKIN_USES })}
+            {:else if a.kind === 'attente'}{t('album.attente')}
+            {:else}{d ? t('album.aGagnerLe', { quand: f.id === 'anniversaire' ? t('album.anniversaire') : dayMonth(d) }) : t('album.aGagner')}{/if}
           </span>
         </div>
       {/each}

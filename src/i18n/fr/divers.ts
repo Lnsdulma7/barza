@@ -1,0 +1,70 @@
+// Petits composants partagés : cigogne, feuille de choix, mise à jour, album de skins, escalier, aperçu de fête, ouverture.
+// (Cigogne.svelte, PickSheet.svelte, UpdatePrompt.svelte, skins/*, escalier/*, home/ProchaineFete.svelte, splash/Ouverture.svelte)
+// Noms d'objets, d'accessoires et libellés d'« avec » : au moteur / aux accessoires (PR « messages du moteur »).
+export const cigogne = {
+  contente: 'La cigogne est contente',
+  encourage: 'La cigogne t’encourage',
+  surprise: 'La cigogne est surprise',
+  fiere: 'La cigogne est fière',
+  endormie: 'La cigogne dort',
+  triste: 'La cigogne est triste',
+  hourra: 'La cigogne lève les ailes pour t’encourager',
+  avec: ', avec {x}',
+  son: 'son {nom}',
+  touche: '{label}. Touche-la pour qu’elle claque du bec.',
+} as const
+
+export const pickSheet = {
+  fermer: 'Fermer',
+} as const
+
+export const updatePrompt = {
+  nouvelle: 'Nouvelle version disponible.',
+  maj: 'Mettre à jour',
+  plusTard: 'Plus tard',
+  horsLigne: 'Barza fonctionne maintenant hors-ligne.',
+} as const
+
+export const album = {
+  over: 'Profil',
+  titre: 'Album des fêtes',
+  intro: 'Les skins que tu as portés jusqu’au bout : {portes} sur {total}. Chaque fête réussie donne 3 skins, et la même fête les redonne l’année suivante.',
+  aGagnerAlt: 'Skin à gagner pour {nom}',
+  fini: 'porté {n} fois · {annees}',
+  porte: 'porté en ce moment · {left} sur {n}',
+  attente: 'dans ton sac',
+  aGagner: 'à gagner',
+  aGagnerLe: 'à gagner le {quand}',
+  anniversaire: 'jour de ton anniversaire',
+} as const
+
+export const skinFini = {
+  texte: 'a fini sa fête : il rejoint ton album. {nom} reprend son allure habituelle.',
+} as const
+
+export const skinsLoot = {
+  ligne: '{fr} · pour {nom} · {n} utilisations',
+  applique: 'Appliqué',
+  plusTard: 'Plus tard',
+  note: 'Un toucher garde un skin pour plus tard : il t’attend dans ton sac, sans limite de temps. Le skin ne change que l’apparence de l’objet.',
+} as const
+
+export const anneau = {
+  aria: { one: '{n} étape faite sur {total}', other: '{n} étapes faites sur {total}' },
+} as const
+
+export const escalier = {
+  fait: 'Fait',
+  refaire: 'Refaire',
+  etape: 'Étape {n} sur {total}',
+} as const
+
+export const prochaineFete = {
+  titre: 'Prochaine fête',
+  mots: { one: '{n} mot à découvrir', other: '{n} mots à découvrir' },
+  calendrier: 'Voir le calendrier des fêtes',
+} as const
+
+export const ouverture = {
+  titre: 'Barza',
+} as const

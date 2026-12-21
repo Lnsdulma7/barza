@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../i18n'
   import { registerSW } from 'virtual:pwa-register'
 
   let needRefresh = $state(false)
@@ -15,14 +16,14 @@
 
 {#if needRefresh}
   <div class="toast card" role="status">
-    <p><strong>Nouvelle version disponible.</strong></p>
+    <p><strong>{t('updatePrompt.nouvelle')}</strong></p>
     <div class="row">
-      <button class="btn" onclick={() => updateSW(true)}>Mettre à jour</button>
-      <button class="btn secondary" onclick={() => (needRefresh = false)}>Plus tard</button>
+      <button class="btn" onclick={() => updateSW(true)}>{t('updatePrompt.maj')}</button>
+      <button class="btn secondary" onclick={() => (needRefresh = false)}>{t('updatePrompt.plusTard')}</button>
     </div>
   </div>
 {:else if offlineReady}
-  <div class="toast mini card" role="status"><p>Barza fonctionne maintenant hors-ligne.</p></div>
+  <div class="toast mini card" role="status"><p>{t('updatePrompt.horsLigne')}</p></div>
 {/if}
 
 <style>

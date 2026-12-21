@@ -1,5 +1,6 @@
 <script lang="ts">
   // Barza en origami à facettes (charte du 2026-12-18), sept humeurs : scripts/origami/gen.mjs.
+  import { t } from '../i18n'
   import contente from '../assets/cigogne/contente.svg?raw'
   import encourage from '../assets/cigogne/encourage.svg?raw'
   import surprise from '../assets/cigogne/surprise.svg?raw'
@@ -12,17 +13,18 @@
   import { ACCESSOIRES, withAccessory } from './accessoires'
   import { cri } from './sfx'
   import { isMartie } from '../engine/succes'
+  import type { MessageKey } from '../i18n'
 
   export type Humeur = 'contente' | 'encourage' | 'surprise' | 'fiere' | 'endormie' | 'triste' | 'hourra'
   const SPRITES: Record<Humeur, string> = { contente, encourage, surprise, fiere, endormie, triste, hourra }
-  const LABELS: Record<Humeur, string> = {
-    contente: 'La cigogne est contente',
-    encourage: 'La cigogne t’encourage',
-    surprise: 'La cigogne est surprise',
-    fiere: 'La cigogne est fière',
-    endormie: 'La cigogne dort',
-    triste: 'La cigogne est triste',
-    hourra: 'La cigogne lève les ailes pour t’encourager',
+  const LABELS: Record<Humeur, MessageKey> = {
+    contente: 'cigogne.contente',
+    encourage: 'cigogne.encourage',
+    surprise: 'cigogne.surprise',
+    fiere: 'cigogne.fiere',
+    endormie: 'cigogne.endormie',
+    triste: 'cigogne.triste',
+    hourra: 'cigogne.hourra',
   }
 
   // `accessoire` : absent = celui que porte la cigogne (profil), `null` = aucun.
@@ -40,11 +42,11 @@
   let acc = $derived(worn === 'martisor' && accessoire === undefined && !isMartie(new Date()) ? undefined : worn)
   // Toutes les humeurs ont la même toile carrée (viewBox -2 8 80 80).
   const ratio = '1 / 1'
-  let label = $derived(LABELS[humeur] + (acc && acc in ACCESSOIRES ? `, avec ${ACCESSOIRES[acc as keyof typeof ACCESSOIRES].avec ?? 'son ' + ACCESSOIRES[acc as keyof typeof ACCESSOIRES].nom.toLowerCase()}` : ''))
+  let label = $derived(t(LABELS[humeur]) + (acc && acc in ACCESSOIRES ? t('cigogne.avec', { x: ACCESSOIRES[acc as keyof typeof ACCESSOIRES].avec ?? t('cigogne.son', { nom: ACCESSOIRES[acc as keyof typeof ACCESSOIRES].nom.toLowerCase() }) }) : ''))
 </script>
 
 {#if touchable}
-  <button class="cigogne touch" class:poke aria-label="{label}. Touche-la pour qu’elle claque du bec." style:width="{taille}px" style:aspect-ratio={ratio} onclick={touch} onanimationend={() => (poke = false)}>
+  <button class="cigogne touch" class:poke aria-label={t('cigogne.touche', { label })} style:width="{taille}px" style:aspect-ratio={ratio} onclick={touch} onanimationend={() => (poke = false)}>
     {@html withAccessory(SPRITES[humeur], acc)}
   </button>
 {:else}

@@ -19,6 +19,7 @@
 <script lang="ts">
   // « L'escalier » (choisi par Léo le 2026-12-19) : marches numérotées en losange plié,
   // seule la marche du moment est dépliée avec son bouton Braise. Toucher une autre marche l'ouvre.
+  import { t } from '../../i18n'
   import { currentStep } from '../../engine/escalier'
 
   let { steps, fini }: { steps: Marche[]; fini?: Snippet } = $props()
@@ -52,14 +53,14 @@
         </span>
         <span class="txt">
           <span class="t">{s.title}</span>
-          <span class="s">{s.done ? (s.doneSub ?? 'Fait') : s.sub}</span>
+          <span class="s">{s.done ? (s.doneSub ?? t('escalier.fait')) : s.sub}</span>
         </span>
       </button>
       {#if open === i}
         <div class="card marche">
           {#if s.body}{@render s.body()}{/if}
-          <button class="btn block cta" class:braise={!s.done} class:secondary={s.done} onclick={s.onGo}>{s.done ? 'Refaire' : s.cta}</button>
-          <div class="meta"><span>{s.minutes ?? ''}</span><span>Étape {i + 1} sur {steps.length}</span></div>
+          <button class="btn block cta" class:braise={!s.done} class:secondary={s.done} onclick={s.onGo}>{s.done ? t('escalier.refaire') : s.cta}</button>
+          <div class="meta"><span>{s.minutes ?? ''}</span><span>{t('escalier.etape', { n: i + 1, total: steps.length })}</span></div>
         </div>
       {/if}
     </li>

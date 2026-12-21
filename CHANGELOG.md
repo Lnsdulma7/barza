@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.104.0 — 2026-12-21
+
+Storklang v2, étape 27 : la cigogne (libellés d'accessibilité), la feuille de choix, l'invite de mise à jour, l'album et les annonces de skins, l'escalier, l'aperçu de la prochaine fête et l'écran d'ouverture lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/divers.ts`
+- Accueil, album, Réviser, Apprendre et Profil comparés dans le navigateur : textes identiques à l'ancien
+- Un seul écart prévu : « 1 mot à découvrir » au singulier dans l'aperçu de la prochaine fête (l'ancien code écrivait « 1 mots »)
+
 ## 0.103.0 — 2026-12-21
 
 Storklang v2, étape 26 : la salle des trophées (étagère de l'accueil, vitrine, fiche d'un trophée, montée de palier) et les pages de défi d'allié lisent leurs textes dans le catalogue.
