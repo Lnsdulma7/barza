@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.74.0 — 2026-12-21
+
+Storklang v1, étape 7 (dernière) : la documentation rejoint le dépôt (rien ne change dans l'application).
+
+- `docs/format-contenu-2.md` : les 12 règles du format de contenu 2, lecture des textes par `tx()`, convertisseurs, sauvegarde schéma 3 et points restant à décider
+- `PRODUCT.md` aligné sur Storklang (cible grand public, 7 langues, niveaux A1-C2, offre, stores) ; `README.md` pointe vers le nouveau document et le schéma `pack-2`
+
 ## 0.73.0 — 2026-12-21
 
 Storklang v1, étape 6 : les marches (exercices pas à pas de grammaire et de conjugaison) passent au format 2 (rien ne change à l'écran).
