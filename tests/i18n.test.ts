@@ -16,6 +16,10 @@ import { GRAM_THEMES } from '../src/engine/grammar'
 import { GRAM_BOSSES } from '../src/engine/boss'
 import { TENSES, IMPERATIVE_PERSONS, VERB_SELECTIONS } from '../src/engine/conj'
 import { CONJ_BOSS_TEMPS } from '../src/engine/conj-boss'
+import { DEFI } from '../src/engine/suggestions'
+import { DUEL_TEXT } from '../src/engine/fantome'
+import { ENCOURAGEMENT_MESSAGES, encouragementTag } from '../src/engine/encouragement'
+import { reminderContent } from '../src/engine/reminders'
 import { BULLES, CADRES, CONFETTIS, CRIS_BOUTIQUE, TENUES, THEME_VARA } from '../src/ui/cosmetiques'
 
 describe('t()', () => {
@@ -132,6 +136,9 @@ describe('catalogues à lecture paresseuse (objets, boutique, accessoires, cosm�
   for (const [i, x] of [...IMPERATIVE_PERSONS].entries()) textes.push([`personne impératif ${i}`, x])
   for (const x of VERB_SELECTIONS) textes.push([`sélection ${x.id}`, x.label])
   for (const b of CONJ_BOSS_TEMPS) textes.push([`boss temps ${b.id} titre`, b.title], [`boss temps ${b.id} sujet`, b.topic], [`boss temps ${b.id} intro ro`, b.intro.ro], [`boss temps ${b.id} intro fr`, b.intro.fr])
+  for (const [k, d] of Object.entries(DEFI)) textes.push([`défi ${k} cat`, d.cat], [`défi ${k} ro`, d.ro], [`défi ${k} fr`, d.fr], [`défi ${k} cta`, d.cta])
+  for (const [k, v] of Object.entries(DUEL_TEXT)) textes.push([`duel ${k}`, v])
+  for (const [i, m] of ENCOURAGEMENT_MESSAGES.entries()) textes.push([`encouragement ${i} ro`, m.ro], [`encouragement ${i} fr`, m.fr])
   textes.push(['thème Vară nom', THEME_VARA.nom], ['thème Vară desc', THEME_VARA.desc])
 
   it.each(textes)('%s a un texte', (_nom, texte) => {
@@ -146,6 +153,13 @@ describe('catalogues à lecture paresseuse (objets, boutique, accessoires, cosm�
   it('la raison « erreurs récentes » s’accorde', () => {
     expect(t('grammaireMoteur.reasons.erreurs', { n: 1 })).toBe('1 erreur récente sur ce point')
     expect(t('grammaireMoteur.reasons.erreurs', { n: 3 })).toBe('3 erreurs récentes sur ce point')
+  })
+  it('rappel et étiquette s’accordent', () => {
+    expect(reminderContent(1).title).toBe('1 carte à revoir')
+    expect(reminderContent(5).title).toBe('5 cartes à revoir')
+    expect(encouragementTag(1)).toBe('Plus qu’une question')
+    expect(encouragementTag(4)).toBe('Plus que 4 questions')
+    expect(encouragementTag()).toBe('Presque au bout')
   })
   it('les noms des objets sont ceux d’avant', () => {
     expect(OBJETS['potion-verte'].nom).toBe('Potion')

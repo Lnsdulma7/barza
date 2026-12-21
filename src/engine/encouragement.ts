@@ -4,6 +4,7 @@
 // Garde-fous : une seule fois par session, jamais au milieu d'une question (on le propose après une réponse),
 // sauté si la session est très courte, aucun gain (ni XP ni lei : on ne récompense pas le temps passé),
 // et un message qui ne parle ni d'erreurs ni de temps.
+import { lazyObject, msg } from '../i18n/lazy'
 
 /** Sous ce nombre de questions, la session est trop courte pour qu'on l'interrompe. */
 export const ENCOURAGEMENT_MIN = 6
@@ -25,11 +26,7 @@ export function shouldEncourage(answered: number, total: number, shown: boolean)
 export interface EncouragementMessage { ro: string; fr: string }
 
 /** Messages en roumain standard, courants et bienveillants : rien sur les erreurs, rien sur le temps passé. */
-export const ENCOURAGEMENT_MESSAGES: readonly EncouragementMessage[] = [
-  { ro: 'Hai, încă puțin!', fr: 'Allez, encore un petit effort !' },
-  { ro: 'Ești aproape!', fr: 'Tu y es presque !' },
-  { ro: 'Ține-o tot așa!', fr: 'Continue comme ça !' },
-]
+export const ENCOURAGEMENT_MESSAGES: readonly EncouragementMessage[] = ['effort', 'presque', 'toutAinsi'].map((k) => lazyObject<EncouragementMessage>({ ro: () => msg(`rappelsMoteur.encouragement.${k}.ro`), fr: () => msg(`rappelsMoteur.encouragement.${k}.fr`) }))
 
 /** Un message tiré au hasard (`r` dans [0, 1[, pour les tests). */
 export function pickEncouragement(r = Math.random()): EncouragementMessage {
@@ -38,6 +35,6 @@ export function pickEncouragement(r = Math.random()): EncouragementMessage {
 
 /** Petite étiquette au-dessus de Barza : ce qu'il reste à faire, sans pression. */
 export function encouragementTag(reste?: number): string {
-  if (reste === undefined) return 'Presque au bout'
-  return reste <= 1 ? 'Plus qu’une question' : `Plus que ${reste} questions`
+  if (reste === undefined) return msg('rappelsMoteur.tagFin')
+  return msg('rappelsMoteur.tagReste', { n: reste })
 }

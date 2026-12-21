@@ -5,6 +5,7 @@
 // ton « A » : titre = nombre de cartes, texte doux, jamais culpabilisant.
 import { isActive } from './queue'
 import { isNew, type StoredCard } from './srs'
+import { msg } from '../i18n/lazy'
 
 export const REMINDER_TAG = 'barza-rappel'
 /** Intervalle minimal demandé à Chrome (Chrome impose de toute façon au moins 12 h). */
@@ -46,8 +47,8 @@ export function countDue(cards: StoredCard[], now: Date, liveItems?: Set<string>
 
 export function reminderContent(due: number): ReminderContent {
   return {
-    title: due === 1 ? '1 carte à revoir' : `${due} cartes à revoir`,
-    body: 'Quand tu veux, ça prend 5 minutes.',
+    title: msg('rappelsMoteur.carteARevoir', { n: due }),
+    body: msg('rappelsMoteur.corps'),
   }
 }
 
