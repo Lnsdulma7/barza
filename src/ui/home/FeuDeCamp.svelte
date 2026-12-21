@@ -63,7 +63,7 @@
     plage: [12, 0, 28, 38],
     'etang-automne': [12, 0, 28, 38],
     lavandes: [41, 42, 19, 31],
-    chasse: [39, 58, 18, 26],
+    chasse: [40, 54, 14, 42],
   }
 
   let choix = $state(choisir())
