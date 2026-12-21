@@ -8,6 +8,10 @@ Storklang v2, étape 18 : les fêtes (calendrier, fiche, carte de l'accueil, fin
 - Aucun écart visible (comparaison avant/après : calendrier, trois fiches, grammaire de fête)
 - Restent dans le moteur : `retardTexte`, cartes postales (`postale`), titres de grammaire de fête et textes des fêtes (données)
 
+## 0.94.1 — 2026-12-21
+
+Accueil : la scène d'hiver du renard et de Barza sur son nid est retirée de la rotation (demande de Léo) ; en hiver, il reste le feu et l'étang gelé. Fichier `renard.svg` supprimé.
+
 ## 0.94.0 — 2026-12-21
 
 Storklang v2, étape 17 : les boss d'Apprendre, les super boss et les cœurs (page « +1 cœur », sac, « Plus de cœurs », quiz de récupération, fin d'exercice) lisent leurs textes dans le catalogue.
