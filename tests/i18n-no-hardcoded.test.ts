@@ -26,15 +26,17 @@ function stripExpressions(src: string): string {
   return out
 }
 
-/** Textes écrits en dur : nœuds de texte avec au moins 2 lettres de suite, et attributs d'accessibilité littéraux. */
+/** Textes écrits en dur : nœuds de texte (même après une expression `{…}`) et attributs d'accessibilité littéraux, même mêlés à une expression. */
 export function hardcodedTexts(src: string): string[] {
   const tpl = stripExpressions(template(src))
   const found: string[] = []
-  for (const m of tpl.matchAll(/>([^<>{}]*)(?=<|\{)/g)) {
-    if (/\p{L}{2,}/u.test(m[1])) found.push(m[1].trim())
+  const letters = (x: string) => /\p{L}{2,}/u.test(x.replace(/\{\}/g, ' '))
+  for (const m of tpl.matchAll(/(?:^|>)([^<>]+)(?=<|$)/g)) {
+    if (letters(m[1])) found.push(m[1].trim())
   }
-  for (const m of tpl.matchAll(/\b(?:aria-label|title|alt|placeholder)="([^"{}]*)"/g)) {
-    if (/\p{L}{2,}/u.test(m[1])) found.push(m[1])
+  for (const m of tpl.matchAll(/\b(?:aria-label|aria-description|aria-roledescription|aria-placeholder|title|alt|placeholder)\s*=\s*(?:"([^"]*)"|'([^']*)')/g)) {
+    const v = m[1] ?? m[2]
+    if (letters(v)) found.push(v)
   }
   return found
 }
@@ -44,6 +46,9 @@ describe('français en dur', () => {
     expect(hardcodedTexts('<span>Bonjour</span>')).toEqual(['Bonjour'])
     expect(hardcodedTexts('<button aria-label="Fermer">×</button>')).toEqual(['Fermer'])
     expect(hardcodedTexts('<span>{t("nav.accueil")}</span><b>{n}</b>')).toEqual([])
+    expect(hardcodedTexts('<b>{n} mots</b>')).toEqual(['{} mots'])
+    expect(hardcodedTexts('{#if a}Texte{/if}')).toEqual(['{}Texte{}'])
+    expect(hardcodedTexts('<a aria-label="Série de {n} jours">x</a>')).toEqual(['Série de {} jours'])
   })
 
   for (const file of EXTRACTED) {
