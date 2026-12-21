@@ -14,7 +14,7 @@ function localize(o: Json | undefined, keys: string[]) {
 /** Ajoute formatVersion / sources en tête du fichier, puis applique `edit` à la copie. */
 function convertFile(file: Json, edit: (out: Json) => void): Json {
   if (file.formatVersion === 2) return file
-  const out: Json = { formatVersion: 2, sources: ['fr'], ...structuredClone(file) }
+  const out: Json = { ...structuredClone(file), formatVersion: 2, sources: ['fr'] }
   edit(out)
   return out
 }
