@@ -1,0 +1,42 @@
+# Format de contenu 2 (Storklang v1)
+
+Référence du format des fichiers de `content/`. Il rend le contenu capable d'accueillir 7 langues (roumain, anglais, français, espagnol, allemand, italien, russe), apprises et d'interface, sans toucher à la progression. Cadrage et décisions : doc « Storklang v1 : schéma de contenu neutre » du projet.
+
+## Règles
+
+1. **En-tête** : chaque pack porte `formatVersion: 2`, `lang` (langue apprise, `"ro"` aujourd'hui) et `sources` (langues de traduction fournies, `["fr"]` aujourd'hui). Les autres fichiers (CECR, glossaire, fiches de temps, voyage, quête, scènes, histoires, test de niveau, calendrier, marches) portent `formatVersion: 2` et `sources`.
+2. **Clés de langue** : `ro`, `en`, `fr`, `es`, `de`, `it`, `ru`. Un objet qui porte un texte en plusieurs langues les utilise comme clés, à côté de ses autres champs (`{ "who": "andrei", "ro": "…", "fr": "…" }`). Aucun autre champ ne porte ce nom.
+3. **Chaîne simple** = texte dans la langue apprise (`prompt`, `options`, `accept`, `forms`, `inf`, titres roumains de scènes ou d'histoires) ou note interne (`review.note`, changelog).
+4. **Explications** (titres, consignes, leçons, pas à pas, pièges, notes de scène, remarques, `literal`, notes de variante, bulles et coups de pouce des marches, présentations du voyage) : un objet par langue, `{ "fr": "…" }`, une clé par langue de `sources`. Type `Localized` dans `src/engine/langs.ts`.
+5. **Paires de traduction** (`ro`/`fr` d'une réplique, d'un exemple, d'un exercice) : champs frères, inchangés.
+6. **Niveaux** : A1, A2, B1, B1+, B2, B2+, C1, C2.
+7. **Variante régionale** : `region: { code: "md", note: { "fr": "…" } }` (l'ancien `md`).
+8. **Codes de grammaire** (`pos`, `gender`, `group`, temps de `forms`) : restent des codes, jamais affichés tels quels.
+9. **Russe** : accent tonique par l'accent aigu combinant (U+0301), retiré pour comparer une réponse tapée ; `translit` facultatif ; `aspect` (`perf`/`imperf`) et `pair` pour les verbes ; cas en balises `gram:`.
+10. **IDs** : inchangés pour le roumain ; pour une autre langue apprise, préfixe de langue (`es.voc.familia.suegro`), contrôlé automatiquement.
+11. **Contrôles par langue** (`npm run check:content`) : chaque texte a sa version dans `lang` et dans chaque langue de `sources` ; règles propres (roumain : ș/ț à virgule ; russe : lettres cyrilliques ; espagnol : ¿ ¡ ; allemand : ß, trémas…).
+12. **Conversion** : les scripts sont idempotents, un test vérifie que chaque texte d'origine se retrouve à l'identique à sa nouvelle place, et un pack importé au format 1 est converti à la lecture.
+
+## Lire un texte dans le code
+
+Toujours passer par `tx(texte)` (`src/engine/langs.ts`) : langue d'interface (`getUiLang`), puis anglais, puis français, puis la première version trouvée. `allTexts(texte)` donne toutes les versions (contrôles de contenu).
+
+**Piège** : TypeScript ne vérifie pas les interpolations Svelte (`{x.title}`) ni les template strings (`` `${x.title}` ``) : un `Localized` y afficherait « [object Object] ». Après un changement de champ, faire un `grep` sur `src/` et parcourir les écrans concernés.
+
+## Convertisseurs
+
+| Fichiers | Code | Script |
+| --- | --- | --- |
+| Packs, fêtes, jeu d'exemple | `src/engine/content-convert.ts` | `scripts/convert-content-v2.ts` |
+| CECR, glossaire, fiches de temps, voyage, quête, scènes, histoires, test de niveau, calendrier, marches | `src/engine/content-convert-ref.ts` | `scripts/convert-ref-v2.ts` |
+
+Schéma des packs : `content/schema/pack-2.schema.json` (le format 1 reste dans `pack-1.schema.json`). Les packs déjà installés sur l'appareil sont remplacés quand `formatVersion` diffère (`src/db/reviews.ts`, `src/db/fetes-data.ts`).
+
+## Reste à décider
+
+- **Réponses et options** du test de niveau et des questions d'histoires : elles restent des chaînes tant qu'une seule langue de départ existe ; leur langue (apprise ou de départ) dépendra de la 2e langue apprise.
+- **Profil par langue** (niveau, voyage, histoires) : reporté à la version qui ajoute une 2e langue apprise.
+
+## Sauvegarde (schéma 3)
+
+Sens de cartes neutres `#rec` (comprendre) et `#prod` (produire) à la place de `#ro-fr` / `#fr-ro`, langues apprise et d'interface dans les réglages, voix rangée par langue. Migration 2 → 3 « tout ou rien », avec copie de sécurité (table `copies`) et rattrapage pendant 30 jours des anciens noms écrits par un onglet périmé (`src/db/repair-v3.ts`). Tests sur des sauvegardes figées : `tests/fixtures/backup-v2-realiste*.json`.

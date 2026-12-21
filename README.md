@@ -3,7 +3,8 @@
 PWA personnelle pour apprendre le roumain parlé en Moldavie (niveau B1 → C1). Hors-ligne, sans compte, sans serveur : toutes les données restent sur le téléphone.
 
 - **Stack** : Vite, Svelte 5 + TypeScript, Dexie (IndexedDB), ts-fsrs, vite-plugin-pwa, Vitest. Déployée sur GitHub Pages.
-- **Contenu** : packs JSON dans `content/packs/`, validés par `content/schema/pack-1.schema.json` et `npm run check:content`.
+- **Contenu** : packs JSON dans `content/packs/`, validés par `content/schema/pack-2.schema.json` et `npm run check:content`.
+- **Format du contenu** : `docs/format-contenu-2.md` (7 langues, `Localized`, `tx()`).
 - **Documents de référence** : stack et journal des décisions, schéma du contenu et de la sauvegarde (Claude Docs du projet).
 
 ## Commandes
