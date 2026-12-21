@@ -56,6 +56,15 @@ describe('rotation des scènes de l’accueil', () => {
     expect(fichierScene('lavandes', 'ete', 'jour')).toBe('lavandes')
   })
 
+  it('la chasse des cigognes : crépuscule du printemps et de l’été seulement', () => {
+    expect(scenesValables('printemps', 'soir')).toEqual(['feu', 'etang-pluie', 'chasse'])
+    expect(scenesValables('ete', 'soir')).toEqual(['feu', 'plage', 'chasse'])
+    for (const m of ['aube', 'jour', 'nuit'] as Moment[]) for (const s of ['printemps', 'ete'] as Saison[]) expect(scenesValables(s, m)).not.toContain('chasse')
+    for (const s of ['automne', 'hiver'] as Saison[]) for (const m of MOMENTS) expect(scenesValables(s, m)).not.toContain('chasse')
+    expect(sceneSuivante('ete', 'soir', 'plage')).toBe('chasse')
+    expect(fichierScene('chasse', 'ete', 'soir')).toBe('chasse')
+  })
+
   it('les fichiers des variantes suivent le moment', () => {
     expect(fichierScene('feu', 'hiver', 'soir')).toBe('hiver-soir')
     expect(fichierScene('feu', 'ete', 'nuit')).toBe('ete-jour')

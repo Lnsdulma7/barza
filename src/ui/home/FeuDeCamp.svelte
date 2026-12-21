@@ -1,6 +1,6 @@
 <script lang="ts">
   // Accueil : scènes de Barza en rotation (v0.66, demande de Léo du 2026-12-21) : feu en trois-quarts (calques WebP rendus
-  // depuis la maquette 3D + astre SVG, boucle CSS de 12 s), champ de lavandes l'été (même technique), renard et nid, étang gelé, étang sous la pluie, plage,
+  // depuis la maquette 3D + astre SVG, boucle CSS de 12 s), champ de lavandes l'été et chasse des cigognes au crépuscule (même technique), renard et nid, étang gelé, étang sous la pluie, plage,
   // étang d’automne (SVG à facettes).
   // bulle de dialogue sobre dessous, puis jauge d'XP « fine et lumineuse » (corail, ocre doré à l'objectif).
   import { onMount } from 'svelte'
@@ -17,7 +17,7 @@
 
   // Rotation des scènes (demande de Léo du 2026-12-21) : une nouvelle scène à chaque ouverture de l'app, parmi celles
   // valables pour la saison et le moment de la journée (table dans engine/scene-rotation.ts). Une seule scène est chargée.
-  /** Aperçu en développement : ?s=printemps|ete|automne|hiver, ?m=aube|jour|soir|nuit, ?scene=feu|renard|etang-gele|etang-pluie|plage|etang-automne|lavandes */
+  /** Aperçu en développement : ?s=printemps|ete|automne|hiver, ?m=aube|jour|soir|nuit, ?scene=feu|renard|etang-gele|etang-pluie|plage|etang-automne|lavandes|chasse */
   function apercu(cle: string): string | null {
     return import.meta.env.DEV ? new URLSearchParams(location.search).get(cle) : null
   }
@@ -52,6 +52,7 @@
     plage: 'Barza sur la plage, avec un crabe et des coquillages',
     'etang-automne': 'Barza au bord de l’étang en automne, avec des feuilles sur l’eau et un canard',
     lavandes: 'Barza dans un champ de lavandes, avec un papillon',
+    chasse: 'Barza au milieu des cigognes qui pêchent dans un étang rose, au coucher du soleil',
   }
   /** Zone tactile de Barza (en % de la scène) : gauche, haut, largeur, hauteur. */
   const ZONE: Record<SceneId, [number, number, number, number]> = {
@@ -62,6 +63,7 @@
     plage: [12, 0, 28, 38],
     'etang-automne': [12, 0, 28, 38],
     lavandes: [41, 42, 19, 31],
+    chasse: [40, 54, 14, 42],
   }
 
   let choix = $state(choisir())
@@ -78,7 +80,7 @@
     const n = ++seq
     const f = fichierScene(c.id, c.s, c.m)
     let h: string | undefined
-    if (c.id === 'feu' || c.id === 'lavandes') {
+    if (c.id === 'feu' || c.id === 'lavandes' || c.id === 'chasse') {
       const brut = await FEUX[`./feu3q/${f}.html`]?.()
       h = brut
         ?.replace(/src="([\w-]+\/[\w]+\.webp)"/g, (_, x: string) => `src="${IMAGES[`./feu3q/${x}`] ?? ''}" decoding="async"`)
@@ -141,6 +143,7 @@
     plage: ['Ce cald e nisipul!', 'Que le sable est chaud !'],
     'etang-automne': ['Câte frunze!', 'Que de feuilles !'],
     lavandes: ['Ce bine miroase levănțica!', 'Que la lavande sent bon !'],
+    chasse: ['Ce frumos apune soarele!', 'Que le coucher de soleil est beau !'],
   }
   let REACTIONS = $derived([...COMMUNES, PROPRE[choix.id]])
   let poke = $state(false)
@@ -195,12 +198,16 @@
   .hit { position: absolute; background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
   .hit:focus-visible { outline: 2px solid var(--ocre); outline-offset: -2px; border-radius: 10px; }
   /* Saut de Barza quand on la touche. */
-  .poke :global(.q-pk), .poke :global(.bz), .poke :global(.lvd-pk) { animation: feu-poke .5s ease-out 1 !important; }
-  :global(:root.reduce-motion) .poke :global(.q-pk), :global(:root.reduce-motion) .poke :global(.bz), :global(:root.reduce-motion) .poke :global(.lvd-pk) { animation: none !important; }
+  .poke :global(.q-pk), .poke :global(.bz), .poke :global(.lvd-pk), .poke :global(.chs-pk) { animation: feu-poke .5s ease-out 1 !important; }
+  :global(:root.reduce-motion) .poke :global(.q-pk), :global(:root.reduce-motion) .poke :global(.bz), :global(:root.reduce-motion) .poke :global(.lvd-pk), :global(:root.reduce-motion) .poke :global(.chs-pk) { animation: none !important; }
   /* Lavandes : réglage « réduire les animations » de l'app (le fragment gère déjà celui du système). */
   :global(:root.reduce-motion .lvd *) { animation: none !important; }
   :global(:root.reduce-motion .lvd .lvd-ho), :global(:root.reduce-motion .lvd .lvd-b1), :global(:root.reduce-motion .lvd .lvd-pl) { opacity: 0; }
-  @media (prefers-reduced-motion: reduce) { .poke :global(.q-pk), .poke :global(.bz), .poke :global(.lvd-pk) { animation: none !important; } }
+  /* Chasse : même chose (pose de départ de chaque cigogne et de Barza, pas de ronds ni de gouttes). */
+  :global(:root.reduce-motion .chs *) { animation: none !important; }
+  :global(:root.reduce-motion .chs [class*="p0"]), :global(:root.reduce-motion .chs .chsbI) { opacity: 1 !important; }
+  :global(:root.reduce-motion .chs .chs-rg i), :global(:root.reduce-motion .chs .chs-dr i) { opacity: 0 !important; }
+  @media (prefers-reduced-motion: reduce) { .poke :global(.q-pk), .poke :global(.bz), .poke :global(.lvd-pk), .poke :global(.chs-pk) { animation: none !important; } }
   @keyframes feu-poke { 0% { transform: translateY(0); } 25% { transform: translateY(-4%); } 50% { transform: translateY(0); } 70% { transform: translateY(-1.5%); } 100% { transform: translateY(0); } }
   /* Phrase de Barza : une simple ligne sous la scène (audit UX, option A). Les bulles de la boutique gardent une forme de bulle. */
   .rpg { margin: 10px 2px 0; color: var(--text-2); font: 400 15px/1.45 var(--font-text); }
