@@ -8,6 +8,7 @@ Storklang v3, version 2 (session du jour en temps) : la scène s'écoute d'abord
 - Nouveau temps « Comprendre » : jusqu'à 3 répliques de la scène à traduire (QCM existant, aucun nouveau type d'épreuve) ; une erreur compte pour le mot du jour de la réplique, comme dans les exercices
 - La barre de progression a 5 segments : Jeu, Scène, Comprendre, Construire, Bilan (« Parler » arrive à la version suivante)
 - Sans voix sur l'appareil, l'écoute est sautée automatiquement
+- « Voir la scène » dans Comprendre ; les cartes retournées gardent leur libellé « Cartes » dans la barre
 
 ## 0.116.0 — 2026-12-21
 

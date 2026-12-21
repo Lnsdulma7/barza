@@ -270,7 +270,8 @@ export function buildComprehension(scene: Scene, fresh: string[], rng: Rng): Jou
   const usable = scene.lines.filter((l) => l.refs.length > 0)
   const withFresh = usable.filter((l) => l.refs.some((r) => fresh.includes(r)))
   const out: JourEx[] = []
-  for (const line of shuffle([...withFresh, ...usable.filter((l) => !withFresh.includes(l))], rng)) {
+  // Seules les répliques avec un mot du jour comptent (l'erreur est portée par ce mot) ; sans mot du jour, n'importe quelle réplique.
+  for (const line of shuffle(withFresh.length ? withFresh : usable, rng)) {
     if (out.length === COMPR_MAX) break
     const seen = new Set([normalize(line.fr)])
     const others: string[] = []

@@ -192,4 +192,15 @@ describe('compréhension de la scène (temps 3)', () => {
       }
     }
   })
+  it('mots du jour partiels : seules les répliques avec un mot du jour, sur ces mots', () => {
+    const scene = file.scenes[0]
+    const fresh = scene.words.slice(0, 2)
+    for (let seed = 1; seed <= 10; seed++) {
+      for (const q of buildComprehension(scene, fresh, seededRng(seed))) expect(fresh).toContain(q.kind === 'compr' ? q.itemId : '')
+    }
+  })
+  it('scène trop courte : aucune question plutôt qu’un QCM à 2 choix', () => {
+    const scene = { ...file.scenes[0], lines: file.scenes[0].lines.slice(0, 2) }
+    expect(buildComprehension(scene, scene.words, seededRng(1))).toEqual([])
+  })
 })

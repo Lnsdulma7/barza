@@ -5,6 +5,7 @@ export const stepper = {
   scene: 'Scène',
   comprendre: 'Comprendre',
   construire: 'Construire',
+  cartes: 'Cartes',
   bilan: 'Bilan',
   progressAria: 'Vocabulaire : {etape}',
   quitter: 'Quitter le vocabulaire',
@@ -75,7 +76,7 @@ export const scene = {
 
 export const ecouterScene = {
   consigne: 'Écoute la scène sans le texte',
-  indice: '{lieu}. Pas de texte pour l’instant : écoute, puis tu liras.',
+  indice: '{lieu}',
   enCours: 'Les alliés parlent…',
   reecouter: 'Réécouter',
   afficher: 'Afficher le texte',
@@ -84,6 +85,8 @@ export const ecouterScene = {
 
 export const exercices = {
   comprends: 'Que veut dire cette réplique ?',
+  voirScene: 'Voir la scène',
+  cacherScene: 'Cacher la scène',
   ecouteEt: 'Écoute {nom} et choisis',
   ecouteChoisis: 'Écoute et choisis',
   commentDit: 'Comment dit-on en roumain ?',

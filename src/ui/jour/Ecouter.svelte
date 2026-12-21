@@ -53,14 +53,14 @@
     <span class="muted s13">{t('ecouterScene.indice', { lieu: tx(scene.where) })}</span>
   </div>
 
-  <div class="stage" aria-live="polite">
+  <div class="stage">
     <div class="cast">
       {#each [...new Set(scene.lines.map((l) => l.who))] as who}
-        <img class:on={current !== null && scene.lines[current].who === who} src={allySprite(who, current !== null && scene.lines[current].who === who ? 'parle' : 'content')} alt="" width="64" height="69" />
+        <img class:on={current !== null && scene.lines[current].who === who} src={allySprite(who, current !== null && scene.lines[current].who === who ? 'parle' : 'content')} alt="" width="80" height="86" />
       {/each}
     </div>
-    <p class="muted s14">{playing ? t('ecouterScene.enCours') : t('ecouterScene.consigne')}</p>
-    <button class="btn secondary" disabled={playing} onclick={play}>{t('ecouterScene.reecouter')}</button>
+    <p class="muted s14" aria-live="polite">{playing ? t('ecouterScene.enCours') : t('ecouterScene.consigne')}</p>
+    {#if !playing}<button class="btn secondary" onclick={play}>{t('ecouterScene.reecouter')}</button>{/if}
   </div>
 
   <div class="foot">
@@ -77,7 +77,7 @@
   .s14 { font-size: 14px; margin: 0; }
   .stage { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; background: var(--surface-2); border-radius: 20px; padding: 24px 16px; }
   .cast { display: flex; gap: 14px; justify-content: center; }
-  .cast img { image-rendering: pixelated; opacity: .6; transition: transform .2s, opacity .2s; }
+  .cast img { image-rendering: pixelated; opacity: .75; transition: transform .2s, opacity .2s; }
   .cast img.on { opacity: 1; transform: translateY(-6px) scale(1.06); }
   :global(html.reduce-motion) .cast img { transition: none; }
   .foot { display: flex; flex-direction: column; gap: 10px; }

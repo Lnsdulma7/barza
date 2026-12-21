@@ -145,7 +145,7 @@
 {:else if phase === 'ecoute' && plan?.scene}
   <Ecouter scene={plan.scene} onnext={() => (phase = 'scene')} onskip={() => (phase = 'scene')} onquit={quit} />
 {:else if phase === 'comprendre'}
-  <Exercices exercises={comprehension} {items} temps={2} onend={endCompr} onquit={quit} />
+  <Exercices exercises={comprehension} {items} temps={2} scene={plan?.scene} onend={endCompr} onquit={quit} />
 {:else if phase === 'exercices'}
   <Exercices {exercises} {items} onend={finish} onquit={quit} />
 {:else if phase === 'cartes'}

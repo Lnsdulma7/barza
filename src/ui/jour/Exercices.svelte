@@ -7,7 +7,7 @@
   import { chrono } from '../../engine/chrono'
   import { normalize } from '../../engine/quiz'
   import type { CardItem } from '../../engine/packs'
-  import type { JourEx } from '../../engine/jour'
+  import { plainLine, type JourEx, type Scene } from '../../engine/jour'
   import { recordJourAnswer } from '../../db/jour-data'
   import { allySprite, speakAlly } from '../voyage/assets'
   import { canSpeak, speakRo, stopSpeech } from '../speech'
@@ -19,10 +19,12 @@
   import Stepper from './Stepper.svelte'
   import Consigne from '../Consigne.svelte'
 
-  let { exercises, items, temps = 3, onend, onquit }: {
+  let { exercises, items, temps = 3, scene, onend, onquit }: {
     exercises: JourEx[]
     /** Temps de la barre : 2 = comprendre, 3 = construire. */
     temps?: 2 | 3
+    /** Scène à revoir au besoin (temps « comprendre »). */
+    scene?: Scene
     items: Map<string, CardItem>
     onend: (r: { missed: Set<string>; right: number; total: number }) => void
     onquit: () => void
@@ -31,6 +33,7 @@
   let i = $state(0)
   let ex = $derived<JourEx | undefined>(exercises[i])
   let picked = $state<number | undefined>(undefined)
+  let showScene = $state(false)
   let placed = $state<number[]>([])
   let verdict = $state<'juste' | 'faux' | undefined>(undefined)
   const missed = new Set<string>()
@@ -69,6 +72,7 @@
     const e = exercises[i]
     if (!e) return
     picked = undefined
+    showScene = false
     placed = []
     verdict = undefined
     left = undefined
@@ -193,6 +197,14 @@
         <div class="who"><img src={allySprite(ex.who, 'parle')} alt="" width="40" height="43" /><span>{allyShort(ex.who)}</span></div>
         <p class="bubble" lang="ro">{ex.ro}</p>
       </div>
+      {#if scene}
+        <button class="link-scene" aria-expanded={showScene} onclick={() => (showScene = !showScene)}>{showScene ? t('exercices.cacherScene') : t('exercices.voirScene')}</button>
+        {#if showScene}
+          <ul class="scene-ref" lang="ro">
+            {#each scene.lines as l}<li><b>{allyShort(l.who)}</b> {plainLine(l.ro)}</li>{/each}
+          </ul>
+        {/if}
+      {/if}
     {:else if ex.kind === 'qcm-prod'}
       <p class="big">{ex.prompt}</p>
     {:else if ex.kind === 'trous'}
@@ -281,6 +293,9 @@
   .bubble { flex: 1; margin: 0; background: var(--surface-2); border: 0; border-radius: 10px; padding: 10px 12px; font-size: 17px; line-height: 1.5; }
   .hole { display: inline-block; min-width: 72px; border-bottom: 2px solid var(--ocre); color: var(--ocre); font-weight: 700; text-align: center; }
   .tr { margin: 0 0 0 60px; }
+  .link-scene { align-self: flex-start; min-height: 44px; background: none; border: 0; padding: 0 4px; color: var(--ocre); font: inherit; font-size: 14px; font-weight: 700; text-decoration: underline; cursor: pointer; }
+  .scene-ref { margin: 0; padding: 10px 12px; list-style: none; display: flex; flex-direction: column; gap: 6px; background: var(--surface); border-radius: 12px; font-size: 14px; line-height: 1.4; }
+  .scene-ref b { color: var(--text-2); font-weight: 600; }
   .prompt-fr { flex: 1; margin: 0; font-size: 17px; font-weight: 600; padding-top: 10px; }
   .choices { display: flex; flex-direction: column; gap: 10px; }
   .choice{ width: 100%; min-height: 56px; text-align: left; padding: 12px 16px; background: transparent; color: var(--text); border: 1px solid var(--chip-line); border-radius: 20px; font-size: 16px; font-weight: 600; cursor: pointer; box-shadow: none; }
