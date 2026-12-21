@@ -300,6 +300,15 @@ export function buildComprehension(scene: Scene, fresh: string[], rng: Rng): Jou
   return out
 }
 
+/** Temps 5 « Parler » : 2 répliques de la scène à répéter, de préférence avec un mot du jour, dans l'ordre de la scène. */
+export const PARLER_LINES = 2
+export function pickSpeakLines(scene: Scene, fresh: string[]): SceneLine[] {
+  const usable = scene.lines.filter((l) => plainLine(l.ro).trim().length > 0)
+  const withFresh = usable.filter((l) => l.refs.some((r) => fresh.includes(r)))
+  const picked = new Set([...withFresh, ...usable].slice(0, PARLER_LINES))
+  return usable.filter((l) => picked.has(l))
+}
+
 /** Élément(s) concernés par un exercice (les paires en couvrent plusieurs). */
 export function exItems(ex: JourEx): string[] {
   return ex.kind === 'paires' ? ex.pairs.map((p) => p.itemId) : [ex.itemId]

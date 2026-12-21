@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.119.0 — 2026-12-21
+
+Storklang v3, version 4 : temps « Parler » ; la session du jour a maintenant ses 6 temps (échauffement, scène, comprendre, construire, parler, bilan).
+
+- Après les exercices : 2 répliques de la scène à répéter — écouter le modèle, s'enregistrer (micro local), réécouter sa voix, s'évaluer (« À refaire », « Presque », « Bien dit »)
+- Aucune note automatique, ni XP ni mémorisation ; la voix n'est pas gardée (mémoire vive, le temps de la phrase)
+- **« Je ne peux pas parler »** passe tout le temps sans perte ; le réglage « Sans écoute ni oral » l'écarte d'office
+- Micro refusé ou absent : on peut dire la phrase à voix haute et s'évaluer sans s'enregistrer
+- Le bilan indique le nombre de répliques dites ; la barre de progression passe à 6 segments
+
 ## 0.118.0 — 2026-12-21
 
 Storklang v3, version 3 : temps « Construire » (taper et dictée), boutons « Je ne peux pas écouter » et mode silencieux.
