@@ -149,7 +149,7 @@
 {#if plumes > 0}<button class="btn block big plume" disabled={busy} onclick={plume}><img src={$look('plume')} alt="" width="26" height="26" />{t('plusDeCoeurs.plume', { n: PLUME_GAIN })}</button>{/if}
       <button class="btn block big" class:braise={plumes === 0} class:secondary={plumes > 0} disabled={busy} onclick={start}>{t('plusDeCoeurs.lancer')}</button>
       {#if plumes > 0}<span class="muted s12 center-t">{t('plusDeCoeurs.plumes', { n: plumes })}</span>{/if}
-      {#if jeuOffert}<button class="btn secondary block" onclick={jouerJeu}>{t('plusDeCoeurs.jeuVulpita', { n: MINIGAME_GAIN })}</button>{/if}
+      {#if jeuOffert}<button class="btn secondary block" disabled={busy} onclick={jouerJeu}>{t('plusDeCoeurs.jeuVulpita', { n: MINIGAME_GAIN })}</button>{/if}
       <button class="later" onclick={() => onquit(keep)}>{keep ? t('plusDeCoeurs.quitterGarder') : t('plusDeCoeurs.quitter')}</button>
     </div>
   {:else if phase === 'recup' && cur}
@@ -210,7 +210,7 @@
       <CoeursLigne count={0} size={18} />
       <div class="grow"></div>
       {#if plumes > 0}<button class="btn block big plume" disabled={busy} onclick={plume}><img src={$look('plume')} alt="" width="26" height="26" />{t('plusDeCoeurs.plume', { n: PLUME_GAIN })}</button>{/if}
-      {#if jeuOffert}<button class="btn block big" class:braise={plumes === 0} class:secondary={plumes > 0} onclick={jouerJeu}>{t('plusDeCoeurs.jeuVulpita', { n: MINIGAME_GAIN })}</button>{/if}
+      {#if jeuOffert}<button class="btn block big" class:braise={plumes === 0} class:secondary={plumes > 0} disabled={busy} onclick={jouerJeu}>{t('plusDeCoeurs.jeuVulpita', { n: MINIGAME_GAIN })}</button>{/if}
       <button class="btn block big" class:secondary={plumes > 0 || jeuOffert} onclick={() => onquit(keep)}>{keep ? t('plusDeCoeurs.quitterGarder') : t('plusDeCoeurs.quitter')}</button>
     </section>
   {/if}

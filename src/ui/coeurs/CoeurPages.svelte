@@ -49,6 +49,8 @@
 
   async function sortie() {
     await new Promise((r) => setTimeout(r, 700)) // laisse les cœurs rendus se poser
+    // Entre-temps on est peut-être déjà dans un jeu ou un exercice (bouton « Jouer avec Vulpița » de l'écran « Plus de cœurs ») : pas de page par-dessus.
+    if (sessionKind(route.tab, route.sub) !== null) return
     const day = dayKey(new Date())
     const [h, settings] = await Promise.all([readHearts(), db.settings.get('me')])
     const r = choisirPage({ day, count: h.count, silent: settings?.silent === true, jeuAvailable: minigameAvailable(h, day) }, read())
