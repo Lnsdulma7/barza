@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.92.1 — 2026-12-21
+
+Hors connexion, les scènes d'accueil en calques (feu, lavandes, chasse des cigognes) s'affichent maintenant en entier : leurs images WebP manquaient dans le cache hors-ligne (`vite.config.ts`, environ 1 Mo de plus à la mise à jour).
+
 ## 0.92.0 — 2026-12-21
 
 Storklang v2, étape 16 : la boutique, le vestiaire, la fiche d'objet, l'animation d'achat et les lei (note de fin d'exercice, barème, tas de pièces) lisent leurs textes dans le catalogue.
