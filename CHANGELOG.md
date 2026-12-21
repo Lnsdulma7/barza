@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.95.0 — 2026-12-21
+
+Storklang v2, étape 18 : les fêtes (calendrier, fiche, carte de l'accueil, fin de fête, grammaire de fête, page « jour de fête ») lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/fetes.ts` ; `dayMonth` et `dayMonthShort` suivent la langue d'interface (« 1er » seulement en français)
+- Aucun écart visible (comparaison avant/après : calendrier, trois fiches, grammaire de fête)
+- Restent dans le moteur : `retardTexte`, cartes postales (`postale`), titres de grammaire de fête et textes des fêtes (données)
+
 ## 0.94.1 — 2026-12-21
 
 Accueil : la scène d'hiver du renard et de Barza sur son nid est retirée de la rotation (demande de Léo) ; en hiver, il reste le feu et l'étang gelé. Fichier `renard.svg` supprimé.

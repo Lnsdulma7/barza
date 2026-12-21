@@ -1,6 +1,9 @@
 <script lang="ts">
   // E4 · Calendrier des fêtes (maquette E4-calendrier, lot 10) : les douze derniers mois (faites ou
   // rejouables) et les douze prochains (à venir), par mois. Une fête passée se rejoue depuis ici.
+  import { t } from '../../i18n'
+  import { localeOf } from '../../i18n/helpers'
+  import type { MessageKey } from '../../i18n'
   import SubHead from '../progress/SubHead.svelte'
   import { FETES } from '../../db/fetes-data'
   import { occurrencesBetween, type Occurrence } from '../../engine/fetes'
@@ -15,7 +18,7 @@
     const occ = occurrencesBetween(FETES, new Date(now.getFullYear() - 1, now.getMonth(), now.getDate() + 1), new Date(now.getFullYear() + 1, now.getMonth(), now.getDate()), $ctx.birthday)
     const groups: { month: string; rows: Occurrence[] }[] = []
     for (const o of occ) {
-      const month = o.date.toLocaleDateString('fr-FR', { month: 'long', year: 'numeric' }).replace(/^./, (c) => c.toUpperCase())
+      const month = o.date.toLocaleDateString(localeOf(), { month: 'long', year: 'numeric' }).replace(/^./, (c) => c.toUpperCase())
       if (groups.at(-1)?.month !== month) groups.push({ month, rows: [] })
       groups.at(-1)!.rows.push(o)
     }
@@ -27,11 +30,11 @@
 </script>
 
 <section class="cal">
-  <SubHead title="Calendrier des fêtes" subtitle="Fêtes moldaves et anniversaires" />
+  <SubHead title={t('calendrierFetes.titre')} subtitle={t('calendrierFetes.sous')} />
   <div class="tiles">
-    <div class="tile"><b class="ocre">{souvenirs}</b><span class="muted">souvenir{souvenirs > 1 ? 's' : ''}</span></div>
-    <div class="tile"><b>{FETES.length}</b><span class="muted">fêtes par an</span></div>
-    <div class="tile"><b>{next ? dayMonthShort(next.date) : '–'}</b><span class="muted">prochaine</span></div>
+    <div class="tile"><b class="ocre">{souvenirs}</b><span class="muted">{t('calendrierFetes.souvenirs', { n: souvenirs })}</span></div>
+    <div class="tile"><b>{FETES.length}</b><span class="muted">{t('calendrierFetes.parAn')}</span></div>
+    <div class="tile"><b>{next ? dayMonthShort(next.date) : '–'}</b><span class="muted">{t('calendrierFetes.prochaine')}</span></div>
   </div>
   <div class="card list">
     {#each list as g (g.month)}
@@ -48,13 +51,13 @@
           <a class="row" href="#/profil/fete/{o.key}">
             <span class="ico"><img src={feteIcon(o.fete.icone)} alt="" width="30" height="30" /></span>
             <span class="r-t"><b lang="ro">{o.fete.ro}</b><span class="muted s12">{o.fete.fr} · {dayMonthShort(o.date)}</span></span>
-            <span class="tag {st}">{st === 'faite' ? 'faite' : st === 'afaire' ? 'à faire' : 'rejouable'}</span>
+            <span class="tag {st}">{t(`calendrierFetes.${st}` as MessageKey)}</span>
           </a>
         {/if}
       {/each}
     {/each}
   </div>
-  <p class="muted s12">Noël se fête deux fois, le 25 décembre et le 7 janvier ; les autres fêtes religieuses suivent l’ancien calendrier, comme la majorité des familles en Moldavie. Pâques change de date chaque année.</p>
+  <p class="muted s12">{t('calendrierFetes.note')}</p>
 </section>
 
 <style>

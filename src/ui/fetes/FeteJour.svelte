@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../../i18n'
   import { tx } from '../../engine/langs'
   // Page « jour de fête » (v0.36, VALIDÉE par Léo le 2026-12-17) : à l'ouverture de l'app, une enveloppe scellée ;
   // on la touche, la carte de vœux sort (K1 brodée, K2 carte postale pour les anniversaires, K3 la troupe pour
@@ -66,15 +67,15 @@
   let cols = $derived(fete ? couleursOf(fete.id) : couleursOf(''))
   let today = new Date(new Date().toDateString())
   let late = $derived(occ ? -daysUntil(occ.date, today) : 0)
-  let retard = $derived(fete ? retardTexte(late, fete.id === 'anniversaire' ? 'ton anniversaire' : fete.fr) : undefined)
-  let quand = $derived(occ ? (fete?.id === 'anniversaire' ? 'Ton jour' : `${late > 0 ? '' : 'Aujourd’hui · '}${dayMonth(occ.date)}`) : '')
+  let retard = $derived(fete ? retardTexte(late, fete.id === 'anniversaire' ? t('feteJour.tonAnniversaire') : fete.fr) : undefined)
+  let quand = $derived(occ ? (fete?.id === 'anniversaire' ? t('feteJour.tonJour') : late > 0 ? dayMonth(occ.date) : t('feteJour.aujourdhui', { date: dayMonth(occ.date) })) : '')
   let mots = $derived(fete ? feteItems(fete).filter((i) => i.type === 'vocab' && i.ro !== fete.ro).slice(0, 3) : [])
   let cult = $derived.by(() => {
     const b = fete ? tx(feteCulture(fete)?.body) : ''
     const s = b.replace(/\*\*/g, '').replace(/\[\[([^\]|]*)(\|[^\]]*)?\]\]/g, '$1').split(/(?<=[.!?])\s/)[0] ?? ''
     return s.length > 170 ? '' : s
   })
-  let pc = $derived(fete ? postale(fete.id, 'Léo') : undefined)
+  let pc = $derived(fete ? postale(fete.id, t('profil.nom')) : undefined)
 
   function shade(h: string, k: number) {
     const n = parseInt(h.slice(1), 16)
@@ -192,16 +193,16 @@
       {#if !opened}
         <div class="envz">
           <p class="when" id="fj-t" tabindex="-1">
-            {#if pages.length > 1 && idx === 0}Dublă sărbătoare!{:else if late > 0}Une carte t’attend{:else}Ai primit o felicitare!{/if}
+            {#if pages.length > 1 && idx === 0}{t('feteJour.doubleRo')}{:else if late > 0}{t('feteJour.carteAttend')}{:else}{t('feteJour.attendRo')}{/if}
           </p>
           <p class="ffr">
-            {#if pages.length > 1 && idx === 0}Deux fêtes le même jour : deux cartes t’attendent.{:else if late > 0}Barza l’a gardée pour toi.{:else}Tu as reçu une carte de vœux.{/if}
+            {#if pages.length > 1 && idx === 0}{t('feteJour.doubleFr')}{:else if late > 0}{t('feteJour.gardee')}{:else}{t('feteJour.recue')}{/if}
           </p>
-          <button class="env" class:op={opening} bind:this={envEl} onclick={open} aria-label="Ouvrir la carte de {fete.ro}">
+          <button class="env" class:op={opening} bind:this={envEl} onclick={open} aria-label={t('feteJour.ouvrirAria', { nom: fete.ro })}>
             <span class="bk"></span><span class="bord"></span><span class="fl"></span><span class="fr"></span>
             <span class="seal"><img src={feteIcon(fete.icone)} alt="" width="34" height="34" /></span>
           </button>
-          <p class="tapme" class:hide={opening}>Touche pour l’ouvrir</p>
+          <p class="tapme" class:hide={opening}>{t('feteJour.toucher')}</p>
         </div>
       {:else if carte === 'brodee'}
         <div class="kcard k1">
@@ -222,22 +223,22 @@
       {:else if carte === 'postale' && pc}
         <div class="kcard k2">
           <div class="pc" class:flip class:flat={rm}>
-            <button class="rec feu" onclick={() => (flip = !flip)} aria-label="Retourner la carte" tabindex={flip ? -1 : 0} aria-hidden={flip}>
+            <button class="rec feu" onclick={() => (flip = !flip)} aria-label={t('feteJour.retourner')} tabindex={flip ? -1 : 0} aria-hidden={flip}>
               <span class="rsc">{@html recto}</span>
               <span class="garl" aria-hidden="true">{#each Array(10) as _, i (i)}<i style="left:{3 + i * 10}%;top:{6 + Math.sin((i / 9) * Math.PI) * 16}px;background:{cols[i % 4]};animation-delay:{-(i % 3) * 0.4}s"></i>{/each}</span>
               <img class="big" src={feteIcon(fete.icone)} alt="" />
-              <span class="hello" lang="ro">Salutări din Moldova!</span>
+              <span class="hello" lang="ro">{t('feteJour.salutari')}</span>
             </button>
-            <button class="ver" onclick={() => (flip = !flip)} aria-label="Retourner la carte" tabindex={flip ? 0 : -1} aria-hidden={!flip}>
+            <button class="ver" onclick={() => (flip = !flip)} aria-label={t('feteJour.retourner')} tabindex={flip ? 0 : -1} aria-hidden={!flip}>
               <span class="msg"><span lang="ro">{pc.ro}</span><span class="sig">{pc.signe}</span><i>{pc.fr}</i></span>
               <span class="rt" aria-hidden="true">
                 <span class="stamp"><span><img src={feteIcon(fete.icone)} alt="" /></span></span>
-                <span class="pm">CHIȘINĂU<br />{dayMonth(occ.date).toUpperCase()}<br />{occ.date.getFullYear()}</span>
-                <span class="addr"><span>Către: Léo</span><span>Acasă</span></span>
+                <span class="pm">{t('feteJour.poste')}<br />{dayMonth(occ.date).toUpperCase()}<br />{occ.date.getFullYear()}</span>
+                <span class="addr"><span>{t('feteJour.catre', { nom: t('profil.nom') })}</span><span>{t('feteJour.acasa')}</span></span>
               </span>
             </button>
           </div>
-          {#if rm}<button class="voir" onclick={() => (flip = !flip)}>{flip ? 'Voir le recto' : 'Voir le verso'}</button>{/if}
+          {#if rm}<button class="voir" onclick={() => (flip = !flip)}>{flip ? t('feteJour.voirRecto') : t('feteJour.voirVerso')}</button>{/if}
           <div class="under">
             <p class="when">{quand}</p>
             <h2 class="fro" lang="ro" id="fj-t" tabindex="-1">{fete.salut.ro}</h2>
@@ -255,11 +256,11 @@
           <p class="ffr">{fete.salut.fr}</p>
           {#if retard}<p class="late">{retard}</p>{/if}
           <div class="tags">{#each mots as m (m.id)}<span><b lang="ro">{m.ro}</b> · {m.fr}</span>{/each}</div>
-          <p class="pr" lang="ro">Prietenii tăi îți urează:</p>
+          <p class="pr" lang="ro">{t('feteJour.prietenii')}</p>
           <div class="troupe">
-            {#each TROUPE as [a, t], i (a)}
+            {#each TROUPE as [a, txt], i (a)}
               <div class="al {i === 0 ? 'l' : i === 2 ? 'r' : 'm'}" class:in={allies > i}>
-                <span class="bb" lang="ro">{t}</span>
+                <span class="bb" lang="ro">{txt}</span>
                 <img src={allySprite(a as AllyId, 'content')} alt="" width="56" height="62" />
               </div>
             {/each}
@@ -270,10 +271,10 @@
     </div>
     <div class="btns">
       {#if opened && idx < pages.length - 1}
-        <button class="bn" onclick={suivante}>Carte suivante ({idx + 2}/{pages.length})</button>
+        <button class="bn" onclick={suivante}>{t('feteJour.suivante', { n: idx + 2, total: pages.length })}</button>
       {/if}
-      <button class="bp" class:hide={!opened} inert={!opened} onclick={feter}>Fêter avec Barza</button>
-      <button class="bs" onclick={plusTard}>Plus tard</button>
+      <button class="bp" class:hide={!opened} inert={!opened} onclick={feter}>{t('feteJour.feter')}</button>
+      <button class="bs" onclick={plusTard}>{t('feteJour.plusTard')}</button>
     </div>
   </div>
 {/if}

@@ -1,6 +1,7 @@
 <script lang="ts">
   // E3 · Fête accomplie (maquette E3-fin, lot 10) : la fête est marquée faite dès cet écran, souvenir
   // rangé dans le calendrier, XP de la session, et proposition d'ajouter ses mots aux révisions.
+  import { t } from '../../i18n'
   import { feteTrophee, type TropheeUp } from '../../db/trophees-data'
   import TropheeGagne from '../trophees/TropheeGagne.svelte'
   import { feteReussie } from '../../engine/skins'
@@ -49,41 +50,41 @@
 {#if fete}
   <section class="fin">
     <div class="head">
-      <span class="label ocre">Fête accomplie</span>
+      <span class="label ocre">{t('feteFinFetes.accomplie')}</span>
       <h1 lang="ro">{fete.salut.ro}</h1>
-      <span class="muted s14">{firstTry} bonne{firstTry > 1 ? 's' : ''} réponse{firstTry > 1 ? 's' : ''} sur {total} du premier coup</span>
+      <span class="muted s14">{t('feteFinFetes.bonnes', { n: firstTry, total })}</span>
     </div>
     {#if tropheeUps.length}<TropheeGagne ups={tropheeUps} />{/if}
     <div class="stage">
       <Cigogne humeur="fiere" taille={130} />
-      <span class="souvenir"><img src={feteIcon(fete.icone)} alt="Souvenir : {fete.fr}" width="56" height="56" /></span>
+      <span class="souvenir"><img src={feteIcon(fete.icone)} alt={t('feteFinFetes.souvenirAlt', { fr: fete.fr })} width="56" height="56" /></span>
     </div>
-    <div class="card row"><img class="px" src={feteIcon(fete.icone)} alt="" width="20" height="20" /><span><b>Souvenir : {fete.fr.toLowerCase().startsWith('ton') ? fete.fr.toLowerCase() : fete.fr}</b> <span class="muted">· rangé dans ton calendrier</span></span></div>
+    <div class="card row"><img class="px" src={feteIcon(fete.icone)} alt="" width="20" height="20" /><span><b>{t('feteFinFetes.souvenir', { fr: fete.fr.toLowerCase().startsWith('ton') ? fete.fr.toLowerCase() : fete.fr })}</b> <span class="muted">{t('feteFinFetes.range')}</span></span></div>
     {#if chest?.kind === 'gagne'}
       <a class="card chest won" href={`#/profil/coffre/${encodeURIComponent(chest.key)}`}>
         <span class="mini" aria-hidden="true"><img src={layers.corps} alt="" /><img src={layers.couvercle} alt="" /></span>
-        <span class="c-t"><b>Coffre de fête gagné</b><span class="muted s13">3 skins de fête pour tes objets, et 1 objet habillé.</span></span>
-        <span class="btn act">Ouvrir</span>
+        <span class="c-t"><b>{t('feteFinFetes.coffreGagne')}</b><span class="muted s13">{t('feteFinFetes.coffreGagneSous')}</span></span>
+        <span class="btn act">{t('feteFinFetes.ouvrir')}</span>
       </a>
     {:else if chest?.kind === 'rate'}
       <div class="card chest">
         <span class="mini off" aria-hidden="true"><img src={layers.corps} alt="" /><img src={layers.couvercle} alt="" /></span>
-        <span class="c-t"><b>Coffre de fête</b><span class="muted s13">Il s’ouvre à {Math.round(FETE_REUSSIE * 100)} % de bonnes réponses du premier coup (là : {chest.pct} %). Tu peux retenter jusqu’à la fête suivante.</span></span>
-        <a class="btn act ghost" href={`#/accueil/fete/${encodeURIComponent(occKey)}`}>Retenter</a>
+        <span class="c-t"><b>{t('feteFinFetes.coffre')}</b><span class="muted s13">{t('feteFinFetes.coffreRate', { seuil: Math.round(FETE_REUSSIE * 100), pct: chest.pct })}</span></span>
+        <a class="btn act ghost" href={`#/accueil/fete/${encodeURIComponent(occKey)}`}>{t('feteFinFetes.retenter')}</a>
       </div>
     {/if}
     <XpFin {since} />
     {#if already || added !== undefined}
-      <div class="card words"><b>{words.length} mots de la fête</b><span class="muted s13">{added ? `${added} mots ajoutés : ils passent en tête de tes nouveaux mots du jour.` : 'Ils sont déjà dans tes révisions.'}</span></div>
+      <div class="card words"><b>{t('feteFinFetes.motsFete', { n: words.length })}</b><span class="muted s13">{added ? t('feteFinFetes.ajoutes', { n: added }) : t('feteFinFetes.dejaDans')}</span></div>
       <div class="spacer"></div>
-      <button class="btn block big" onclick={() => go('accueil')}>Continuer</button>
+      <button class="btn block big" onclick={() => go('accueil')}>{t('feteFinFetes.continuer')}</button>
     {:else}
-      <div class="card words"><b>{words.length} mots de la fête</b>
+      <div class="card words"><b>{t('feteFinFetes.motsFete', { n: words.length })}</b>
         <span class="muted s13" lang="ro">{words.slice(0, 5).map((w) => w.ro).join(', ')}…</span>
-        <span class="muted s13">Les ajouter à tes révisions ? Ils passent en tête de tes nouveaux mots, au rythme habituel de 10 par jour.</span></div>
+        <span class="muted s13">{t('feteFinFetes.ajouterQ')}</span></div>
       <div class="spacer"></div>
-      <button class="btn block big" onclick={add}>Ajouter à mes révisions</button>
-      <button class="link" onclick={() => go('accueil')}>Non merci, continuer</button>
+      <button class="btn block big" onclick={add}>{t('feteFinFetes.ajouter')}</button>
+      <button class="link" onclick={() => go('accueil')}>{t('feteFinFetes.nonMerci')}</button>
     {/if}
   </section>
 {/if}

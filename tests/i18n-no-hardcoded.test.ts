@@ -21,7 +21,8 @@ const EXTRACTED = ['src/ui/TabBar.svelte', 'src/ui/screens/Accueil.svelte', 'src
   'src/ui/boutique/Boutique.svelte', 'src/ui/boutique/BoutiqueVestiaire.svelte', 'src/ui/boutique/Vestiaire.svelte', 'src/ui/boutique/ObjetFiche.svelte', 'src/ui/boutique/AchatScene.svelte',
   'src/ui/lei/NoteFin.svelte', 'src/ui/lei/LeiBareme.svelte', 'src/ui/lei/TasDePieces.svelte',
   'src/ui/boss/BossFin.svelte', 'src/ui/boss/BossIntro.svelte', 'src/ui/boss/DefiDialogue.svelte', 'src/ui/boss/SuperBossIntro.svelte',
-  'src/ui/coeurs/CoeurPages.svelte', 'src/ui/coeurs/CoeursFin.svelte', 'src/ui/coeurs/CoeursLigne.svelte', 'src/ui/coeurs/PerteCoeur.svelte', 'src/ui/coeurs/Sac.svelte', 'src/ui/coeurs/PlusDeCoeurs.svelte']
+  'src/ui/coeurs/CoeurPages.svelte', 'src/ui/coeurs/CoeursFin.svelte', 'src/ui/coeurs/CoeursLigne.svelte', 'src/ui/coeurs/PerteCoeur.svelte', 'src/ui/coeurs/Sac.svelte', 'src/ui/coeurs/PlusDeCoeurs.svelte',
+  'src/ui/fetes/Calendrier.svelte', 'src/ui/fetes/Fete.svelte', 'src/ui/fetes/FeteCard.svelte', 'src/ui/fetes/FeteFin.svelte', 'src/ui/fetes/FeteGram.svelte', 'src/ui/fetes/FeteJour.svelte']
 
 /** Gabarit d'un fichier Svelte : tout sauf <script> et <style>, commentaires HTML et SVG retirés. */
 function template(src: string): string {

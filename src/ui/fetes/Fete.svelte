@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../../i18n'
   import { tx } from '../../engine/langs'
   import SonIcone from '../SonIcone.svelte'
   // E1 · Fiche de la fête (maquette E1-fiche, lot 10) : courte explication, note MD, phrases du jour,
@@ -29,7 +30,7 @@
 
 {#snippet listen(text: string)}
   {#if canSpeak()}
-    <button class="play" aria-label="Écouter {text}" onclick={() => speakRo(text)}>
+    <button class="play" aria-label={t('fete.ecouterAria', { texte: text })} onclick={() => speakRo(text)}>
       <SonIcone size={16} />
     </button>
   {/if}
@@ -37,13 +38,13 @@
 
 <section class="fete">
   {#if fete && occ}
-    <SubHead over={from === 'calendrier' ? 'Calendrier des fêtes' : occ.date > new Date() && occ.date.toDateString() !== new Date().toDateString() ? 'Prochaine fête' : 'Fête du jour'} title={fete.ro} back={from === 'calendrier' ? '#/profil/fetes' : '#/accueil'} />
+    <SubHead over={from === 'calendrier' ? t('fete.calendrier') : occ.date > new Date() && occ.date.toDateString() !== new Date().toDateString() ? t('fete.prochaine') : t('fete.duJour')} title={fete.ro} back={from === 'calendrier' ? '#/profil/fetes' : '#/accueil'} />
     <div class="intro">
       <span class="ico festive"><img src={feteIcon(fete.icone)} alt="" width="64" height="64" /></span>
       <span class="i-t">
-        <b>{fete.fr} · {fete.id === 'anniversaire' ? 'ton jour' : dayMonth(occ.date)}</b>
-        <span class="muted s13">{fete.ferie ? 'Jour férié' : 'Fête populaire'} · B1 · {items.length} mots</span>
-        {#if done}<span class="ocre s13">Déjà faite cette année : tu peux la rejouer.</span>{/if}
+        <b>{fete.fr} · {fete.id === 'anniversaire' ? t('fete.tonJour') : dayMonth(occ.date)}</b>
+        <span class="muted s13">{t('fete.niveauMots', { type: fete.ferie ? t('fete.ferie') : t('fete.populaire'), n: items.length })}</span>
+        {#if done}<span class="ocre s13">{t('fete.dejaFaite')}</span>{/if}
       </span>
     </div>
     {#if culture}
@@ -53,16 +54,16 @@
       {/if}
     {/if}
     <div class="card say">
-      <span class="label">À dire aujourd’hui</span>
+      <span class="label">{t('fete.adire')}</span>
       {#each [{ ro: fete.salut.ro, fr: fete.salut.fr }, ...phrases] as p (p.ro)}
         <div class="row"><span class="r-t"><b lang="ro">{p.ro}</b><span class="muted s13">{p.fr}</span></span>{@render listen(p.ro)}</div>
       {/each}
     </div>
     <div class="spacer"></div>
-    <button class="btn block big braise" onclick={start}>Commencer · 12 exercices</button>
-    <span class="muted s13 center">Ça compte dans ton objectif du jour, comme une session.</span>
+    <button class="btn block big braise" onclick={start}>{t('fete.commencer')}</button>
+    <span class="muted s13 center">{t('fete.compte')}</span>
   {:else}
-    <SubHead title="Fête inconnue" back="#/accueil" />
+    <SubHead title={t('fete.inconnue')} back="#/accueil" />
   {/if}
 </section>
 

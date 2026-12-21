@@ -1,5 +1,6 @@
 <script lang="ts">
   // Carte « Fête du jour » de l'accueil (maquette A0-fete, lot 10). Elle reste tant que la fête n'est pas faite.
+  import { t } from '../../i18n'
   import type { Occurrence } from '../../engine/fetes'
   import { feteItems } from '../../db/fetes-data'
   import { dayMonth, feteIcon } from './store'
@@ -13,10 +14,10 @@
 <a class="fete" href="#/accueil/fete/{occ.key}">
   <span class="ico"><img src={feteIcon(occ.fete.icone)} alt="" width="48" height="48" /></span>
   <span class="txt">
-    <span class="label">{isToday ? 'Fête du jour' : `Fête du ${dayMonth(occ.date)}`}</span>
+    <span class="label">{isToday ? t('feteCard.duJour') : t('feteCard.duDate', { date: dayMonth(occ.date) })}</span>
     <span lang="ro" class="ro">{occ.fete.salut.ro}</span>
-    <span class="muted s13">{occ.fete.fr} · une fiche et 12 exercices sur {n} mots</span>
-    <span class="ocre s12">Elle reste ici tant que tu ne l’as pas faite</span>
+    <span class="muted s13">{t('feteCard.fiche', { fr: occ.fete.fr, n })}</span>
+    <span class="ocre s12">{t('feteCard.reste')}</span>
   </span>
   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
 </a>
