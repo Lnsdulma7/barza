@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { t } from '../../i18n'
+  import { allyShort } from '../../i18n/helpers'
   // Jeu du début de session, version « La vendange de Barza » (maquette C de la planche, validée par Léo) :
   // il entend un mot roumain et touche la grappe de sa traduction ; Barza la cueille et la dépose dans le panier.
   // Une grappe ratée revient en fin de partie. Mots déjà vus seulement ; pas de chrono, pas de cœur.
@@ -76,12 +78,12 @@
       } else if (alive) setTimeout(() => { if (alive) hear() }, 300)
       busy = false
     } else {
-      const t = target
-      misses[t.itemId] = (misses[t.itemId] ?? 0) + 1
+      const tg = target
+      misses[tg.itemId] = (misses[tg.itemId] ?? 0) + 1
       bad = k
-      hint = 'Pas mûr : réécoute le mot, cette grappe reviendra.'
+      hint = t('jeuVendange.pasMur')
       setTimeout(() => { if (bad === k) bad = undefined }, 450)
-      await recordJourAnswer({ itemId: t.itemId, exercise: 'qcm-rec', correct: false, answer: grapes[k].fr, expected: t.fr })
+      await recordJourAnswer({ itemId: tg.itemId, exercise: 'qcm-rec', correct: false, answer: grapes[k].fr, expected: tg.fr })
       answerFeedback('presque')
       const q = queue[0]
       if (!back.includes(q)) back = [...back, q]
@@ -112,7 +114,7 @@
   <div class="field" bind:this={field}>
     <img class="nid" src={nid} alt="" width="64" height="64" />
     {#if canSpeak()}
-      <button class="speak" aria-label="Écouter le mot" disabled={done} onclick={hear}>
+      <button class="speak" aria-label={t('jeuVendange.ecouterMot')} disabled={done} onclick={hear}>
         <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
       </button>
     {:else}
@@ -125,11 +127,11 @@
   {#if done}
     <div class="feedback {title?.tone ?? 'juste'}" role="status">
       <span class="v-title" lang={title?.lang}>{title?.text}</span>
-      <span class="small13 muted">Panier plein : {rounds.length} grappes.</span>
-      <button class="btn block big-btn" onclick={finish}>Continuer</button>
+      <span class="small13 muted">{t('jeuVendange.panierPlein', { n: rounds.length })}</span>
+      <button class="btn block big-btn" onclick={finish}>{t('jeuVendange.continuer')}</button>
     </div>
   {:else}
-    <p class="hint small13 muted" role="status">{hint || (canSpeak() ? 'Écoute le mot, puis touche la grappe de sa traduction.' : 'Lis le mot, puis touche la grappe de sa traduction.')}</p>
+    <p class="hint small13 muted" role="status">{hint || (canSpeak() ? t('jeuVendange.indiceEcoute') : t('jeuVendange.indiceLis'))}</p>
   {/if}
 </section>
 

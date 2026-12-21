@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.86.0 — 2026-12-21
+
+Storklang v2, étape 11 : le déroulé de la session du jour (scène, exercices, jeu des trous, jeu de la vendange, page de fête de fin) lit ses textes dans le catalogue.
+
+- Ajouts à `src/i18n/fr/jour.ts` ; `allyShort()` remplace trois copies du tableau des prénoms d'alliés
+- Seul écart visible : néant (apostrophes de ces écrans déjà typographiques, sauf « Touche les mots dans l’ordre » passée en ’)
+- Reste dans `ui/jour` : Marche (grammaire pas à pas)
+
 ## 0.85.0 — 2026-12-21
 
 Storklang v2, étape 10 : la session du jour (barre d'étapes, bilan, fil du jour de l'accueil) lit ses textes dans le catalogue.

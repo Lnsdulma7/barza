@@ -56,3 +56,67 @@ export const filDuJour = {
   revanche: 'Revanche',
   relever: 'Relever le défi',
 } as const
+
+/** Prénoms courts des alliés, tels qu'affichés dans les répliques. */
+export const alliesCourt = { andrei: 'Andrei', bunica: 'Bunica', cumatra: 'Tania', nicu: 'Nea Nicu', lilia: 'Lilia', nanas: 'Nașul' } as const
+
+export const scene = {
+  indice: '{lieu}. Touche un mot surligné pour sa traduction.',
+  motDuJour: 'Mot du jour · il entre dans tes révisions',
+  dejaVu: 'Déjà vu',
+  ecouterReplique: 'Écouter la réplique',
+  motsDuJour: 'Les {n} mots du jour',
+  arreter: 'Arrêter',
+  toutEcouter: 'Tout écouter',
+  cacherFr: 'Cacher le français',
+  voirFr: 'Voir en français',
+  sEntrainer: 'On s’entraîne',
+} as const
+
+export const exercices = {
+  ecouteEt: 'Écoute {nom} et choisis',
+  ecouteChoisis: 'Écoute et choisis',
+  commentDit: 'Comment dit-on en roumain ?',
+  associe: 'Associe les paires',
+  complete: 'Complète la réplique',
+  remets: 'Remets dans l’ordre',
+  ecouter: 'Écouter',
+  lent: 'lent',
+  lentAria: 'Écouter lentement',
+  touchePaires: 'Touche un mot roumain, puis sa traduction.',
+  toucheOrdre: 'Touche les mots dans l’ordre.',
+  propositions: 'Propositions',
+  toutesTrouvees: 'Toutes trouvées',
+  reponse: 'Réponse :',
+  ratesReviennent: 'Les mots ratés reviendront bientôt dans tes révisions.',
+  continuer: 'Continuer',
+  valider: 'Valider',
+} as const
+
+export const jeuTrous = {
+  barza: 'Barza',
+  propositions: 'Propositions',
+  presque: 'Presque : relis la phrase.',
+  commentDit: 'Comment dit-on « {mot} » ?',
+  continuer: 'Continuer',
+} as const
+
+export const jeuVendange = {
+  pasMur: 'Pas mûr : réécoute le mot, cette grappe reviendra.',
+  ecouterMot: 'Écouter le mot',
+  panierPlein: 'Panier plein : {n} grappes.',
+  continuer: 'Continuer',
+  indiceEcoute: 'Écoute le mot, puis touche la grappe de sa traduction.',
+  indiceLis: 'Lis le mot, puis touche la grappe de sa traduction.',
+} as const
+
+export const feteFin = {
+  etape: 'Étape {n}',
+  bravo: 'Bravo {prenom}, c’est dans la poche pour aujourd’hui.',
+  facultatif: 'Facultatif ·',
+  leiAGagner: '{n} lei à gagner',
+  pourquoiTitre: '5 questions sur tes mots du jour.',
+  pourquoi: 'Les retrouver une fois de plus aujourd’hui t’aide à les garder.',
+  plusTard: 'Plus tard',
+  attendra: 'Il t’attendra sur l’accueil',
+} as const

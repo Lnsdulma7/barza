@@ -40,3 +40,8 @@ export function tSplit(key: MessageKey, name: string, vars: Record<string, strin
 export function periodOptions(): { id: Period; label: string }[] {
   return PERIOD_IDS.map((id) => ({ id, label: t(`periodes.${id}` as MessageKey) }))
 }
+
+/** Prénom court d'un allié (ou son identifiant s'il n'est pas dans le catalogue). */
+export function allyShort(id: string): string {
+  return id in fr.alliesCourt ? t(`alliesCourt.${id}` as MessageKey) : id
+}

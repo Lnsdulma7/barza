@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { t } from '../../i18n'
+  import { allyShort } from '../../i18n/helpers'
   // Jeu du début de session, version « Rejouer la scène » (maquette B de la planche, validée par Léo) :
   // la conversation d'une scène d'un autre jour revient, il choisit le mot qui manque. Les alliés réagissent.
   // Mots déjà vus seulement ; pas de cœur, pas de chrono. Erreurs comptées par mot (jeuNote).
@@ -20,7 +22,6 @@
   } = $props()
   useMiniMusic('hop')
 
-  const SHORT: Record<string, string> = { andrei: 'Andrei', bunica: 'Bunica', cumatra: 'Tania', nicu: 'Nea Nicu', lilia: 'Lilia', nanas: 'Nașul' }
 
   let i = $state(0)
   let wrong = $state<number[]>([])
@@ -89,14 +90,14 @@
       <div class="feedback {title?.tone ?? 'juste'}" role="status">
         <span class="v-title" lang={title?.lang}>{title?.text}</span>
         <span class="small13 muted">{r.fr}</span>
-        <button class="btn block big-btn" onclick={next}>Continuer</button>
+        <button class="btn block big-btn" onclick={next}>{t('jeuTrous.continuer')}</button>
       </div>
     {:else}
-      <div class="choices" role="group" aria-label="Propositions">
+      <div class="choices" role="group" aria-label={t('jeuTrous.propositions')}>
         {#each r.choices as c, k}
           <button class="choice" lang="ro" class:ko={wrong.includes(k)} disabled={wrong.includes(k)} onclick={() => pick(k)}>{c}</button>
         {/each}
-        {#if wrong.length}<p class="hint small13 muted" role="status">Presque : relis la phrase.</p>{/if}
+        {#if wrong.length}<p class="hint small13 muted" role="status">{t('jeuTrous.presque')}</p>{/if}
       </div>
     {/if}
   </section>
@@ -107,17 +108,17 @@
     <div class="who">
       {#if x.who}
         <img src={allySprite(x.who, done || (x === r && solved) ? 'content' : wrong.length && x === r ? 'pensif' : 'parle')} alt="" width="40" height="43" />
-        <span>{SHORT[x.who]}</span>
+        <span>{allyShort(x.who)}</span>
       {:else}
         <Cigogne humeur={done || (x === r && solved) ? 'contente' : 'encourage'} taille={40} />
-        <span>Barza</span>
+        <span>{t('jeuTrous.barza')}</span>
       {/if}
     </div>
     <div class="bubble" lang="ro">
       {#if x.mode === 'phrase'}
         {x.before}<span class="hole" class:filled={done || (x === r && solved)}>{done || (x === r && solved) ? x.answer : ' '}</span>{x.after}
       {:else}
-        <span lang="fr" class="qcm">Comment dit-on « {x.fr} » ?</span>
+        <span lang="fr" class="qcm">{t('jeuTrous.commentDit', { mot: x.fr })}</span>
         {#if done || (x === r && solved)}<b class="hole filled">{x.answer}</b>{/if}
       {/if}
     </div>
