@@ -1,10 +1,10 @@
 <script lang="ts">
-  // Session du jour en 5 temps (v0.26, demande de Léo du 2026-12-16) : jeu de révision sur les mots dus
-  // (« Rejouer la scène » ou « La vendange », en alternance ; remplace l'échauffement) → scène des alliés →
-  // 9 exercices variés sur les 5 mots du jour → cartes retournées (mots du jour + mots ratés au jeu) → bilan.
+  // Session du jour (v0.26, demande de Léo du 2026-12-16 ; Storklang v3 : 6 temps une fois « Parler » ajouté) : jeu de révision sur les mots dus
+  // (« Rejouer la scène » ou « La vendange », en alternance ; remplace l'échauffement) → scène écoutée sans texte puis lue →
+  // comprendre (3 questions sur la scène) → 9 exercices variés sur les 5 mots du jour → cartes retournées (mots du jour + mots ratés au jeu) → bilan.
   import { onMount } from 'svelte'
   import type { CardItem } from '../../engine/packs'
-  import { buildJourExercises, pickScene, type JourEx, type JourPlan } from '../../engine/jour'
+  import { buildComprehension, buildJourExercises, pickScene, type JourEx, type JourPlan } from '../../engine/jour'
   import { buildTrous, buildVendange, JEU_MIN, pickJeu, selectJeuItems, type JeuKind, type TrousRound, type VendangeRound } from '../../engine/jeu'
   import { cardId } from '../../engine/srs'
   import { seededRng } from '../../engine/quiz'
@@ -20,6 +20,7 @@
   import { go } from '../router.svelte'
   import { feedback } from '../sfx'
   import Scene from './Scene.svelte'
+  import Ecouter from './Ecouter.svelte'
   import Exercices from './Exercices.svelte'
   import JeuTrous from './JeuTrous.svelte'
   import JeuVendange from './JeuVendange.svelte'
@@ -28,11 +29,14 @@
   import { startJour } from './jourSince'
   import { t } from '../../i18n'
 
-  type Phase = 'chargement' | 'jeu' | 'scene' | 'exercices' | 'cartes' | 'bilan'
+  type Phase = 'chargement' | 'jeu' | 'ecoute' | 'scene' | 'comprendre' | 'exercices' | 'cartes' | 'bilan'
   let phase = $state<Phase>('chargement')
   let plan = $state<JourPlan | null>(null)
   let items = $state<Map<string, CardItem>>(new Map())
   let exercises = $state<JourEx[]>([])
+  let comprehension = $state<JourEx[]>([])
+  /** Résultat du temps « comprendre », ajouté à celui des exercices. */
+  let compr = $state({ missed: new Set<string>(), right: 0, total: 0 })
   let retention = 0.9
   const since = new Date()
   startJour(since)
@@ -55,6 +59,7 @@
     retention = ctx.settings.retention
     const fresh = p.fresh.map((id) => ctx.items.get(id)).filter((x): x is CardItem => !!x)
     exercises = buildJourExercises(fresh, [...ctx.items.values()], seededRng(Date.now()), p.scene)
+    comprehension = p.scene ? buildComprehension(p.scene, p.fresh, seededRng(Date.now() + 2)) : []
     const ids = selectJeuItems(p.due, ctx.items)
     if (ids.length >= JEU_MIN) {
       const rng = seededRng(Date.now() + 1)
@@ -78,7 +83,7 @@
 
   function afterWarmup(): Phase {
     if (!plan?.fresh.length) return afterExercises() === 'cartes' ? 'cartes' : 'bilan'
-    return plan.scene ? 'scene' : 'exercices'
+    return plan.scene ? 'ecoute' : 'exercices'
   }
 
   /** Cartes de la fin : les mots du jour et les mots ratés au jeu du début. */
@@ -92,7 +97,14 @@
     go('accueil')
   }
 
-  async function finish(r: { missed: Set<string>; right: number; total: number }) {
+  /** Fin du temps « comprendre » : on garde le résultat et on passe aux exercices. */
+  function endCompr(r: { missed: Set<string>; right: number; total: number }) {
+    compr = r
+    phase = 'exercices'
+  }
+
+  async function finish(r0: { missed: Set<string>; right: number; total: number }) {
+    const r = { missed: new Set([...compr.missed, ...r0.missed]), right: compr.right + r0.right, total: compr.total + r0.total }
     ex = r
     if (plan) {
       // Les mots ratés entrent tout de suite en « Encore » ; les autres sont notés par les cartes de la fin.
@@ -129,7 +141,11 @@
 {:else if phase === 'jeu'}
   <JeuTrous rounds={trousRounds} onend={endJeu} onquit={quit} />
 {:else if phase === 'scene' && plan?.scene}
-  <Scene scene={plan.scene} fresh={plan.fresh} {items} onnext={() => (phase = 'exercices')} onquit={quit} />
+  <Scene scene={plan.scene} fresh={plan.fresh} {items} onnext={() => (phase = comprehension.length ? 'comprendre' : 'exercices')} onquit={quit} />
+{:else if phase === 'ecoute' && plan?.scene}
+  <Ecouter scene={plan.scene} onnext={() => (phase = 'scene')} onskip={() => (phase = 'scene')} onquit={quit} />
+{:else if phase === 'comprendre'}
+  <Exercices exercises={comprehension} {items} temps={2} scene={plan?.scene} onend={endCompr} onquit={quit} />
 {:else if phase === 'exercices'}
   <Exercices {exercises} {items} onend={finish} onquit={quit} />
 {:else if phase === 'cartes'}
