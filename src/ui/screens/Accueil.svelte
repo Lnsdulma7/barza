@@ -243,7 +243,7 @@
   <div class="head">
     <span class="langue" aria-label="Langue apprise : roumain, niveau B1">
       <svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true"><rect width="7.34" height="16" fill="#0b3d91"/><rect x="7.34" width="7.34" height="16" fill="#f4c20d"/><rect x="14.68" width="7.34" height="16" fill="#cc1126"/></svg>
-      <b>Roumain</b><span class="niv">B1</span>
+      <span class="niv">B1</span>
     </span>
     <a class="avatar" class:cadre-brode={$lookLive.cadre === 'brode'} class:cadre-dore={$lookLive.cadre === 'dore'} class:cadre-vigne={$lookLive.cadre === 'vigne'} href="#/profil" aria-label="Profil"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.2 3.6-7 8-7s8 2.8 8 7"/></svg></a>
     {#if streak}
