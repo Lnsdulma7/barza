@@ -2,6 +2,8 @@
   // Mini duel du jour (v0.35, VALIDÉ par Léo le 2026-12-17) : 5 questions relevées sur les mots du jour contre le mini boss
   // du jour, sans dialogue d'intro, musique « Hora espiègle » (tempo +12 % à la dernière question). 1 faute permise,
   // la 2e = perdu. Aucun cœur en jeu. XP pendant le duel, 15 lei à la victoire. Revanche illimitée, 5 nouvelles questions.
+  import { t } from '../../i18n'
+  import type { MessageKey } from '../../i18n'
   import { onDestroy, onMount } from 'svelte'
   import { loadReviewContext } from '../../db/review-data'
   import { beginDuel, loadDuelQuestions, readDuel, recordDuelAnswer, winDuel } from '../../db/duel-data'
@@ -143,7 +145,7 @@
     if (verdict) next()
     else validate()
   }
-  const KIND: Record<DuelQuestion['duel'], string> = { taper: 'À traduire', trous: 'À compléter', ordre: 'Remets dans l’ordre', dictee: 'Dictée' }
+  const kindLabel = (k: DuelQuestion['duel']) => t(`duel.kind.${k}` as MessageKey)
 </script>
 
 <svelte:window onkeydown={onKey} />
@@ -151,37 +153,37 @@
 <section class="duel">
   {#if phase === 'jeu' && q && boss}
     <div class="top">
-      <button class="close" aria-label="Quitter le duel" onclick={quit}>✕</button>
-      <div class="pips" role="progressbar" aria-label="Question {i + 1} sur {DUEL_QUESTIONS}" aria-valuemin="0" aria-valuemax={DUEL_QUESTIONS} aria-valuenow={i + 1}>
+      <button class="close" aria-label={t('duel.quitter')} onclick={quit}>✕</button>
+      <div class="pips" role="progressbar" aria-label={t('duel.questionAria', { n: i + 1, total: DUEL_QUESTIONS })} aria-valuemin="0" aria-valuemax={DUEL_QUESTIONS} aria-valuenow={i + 1}>
         {#each Array(DUEL_QUESTIONS) as _, k}<i class={marks[k] ?? ''} class:cur={k === i && !marks[k]}></i>{/each}
       </div>
-      <div class="chances" aria-label="{DUEL_FAULTS + 1 - faults} chance{DUEL_FAULTS + 1 - faults > 1 ? 's' : ''}">
+      <div class="chances" aria-label={t('duel.chances', { n: DUEL_FAULTS + 1 - faults })}>
         {#each Array(DUEL_FAULTS + 1) as _, k}<b class:lost={k >= DUEL_FAULTS + 1 - faults}></b>{/each}
       </div>
     </div>
 
     <div class="arena">
-      {#if streak >= 3}<span class="combo">Combo ×{streak}</span>{/if}
+      {#if streak >= 3}<span class="combo">{t('duel.combo', { n: streak })}</span>{/if}
       {#key hit}<img class="boss px" class:hit={hit > 0 && mood === 'touche'} src={bossSprite(boss.id, mood)} alt={boss.name} width="132" height="141" />{/key}
-      {#if float}{#key float.id}<span class="float" aria-live="polite">+{float.n} XP</span>{/key}{/if}
+      {#if float}{#key float.id}<span class="float" aria-live="polite">{t('duel.xp', { n: float.n })}</span>{/key}{/if}
       <div class="hp" aria-hidden="true"><i style="width:{hp}%"></i></div>
-      <span class="bname">{boss.name} · mini duel</span>
+      <span class="bname">{t('duel.nomDuel', { nom: boss.name })}</span>
     </div>
     {#key flash}<span class="edge" class:on={flash > 0}></span>{/key}
 
     {#key i}
       <div class="qcard">
-        <span class="qk">{KIND[q.duel]} · {i + 1}/{DUEL_QUESTIONS}{#if i === DUEL_QUESTIONS - 1} · dernier coup{/if}</span>
+        <span class="qk">{t(i === DUEL_QUESTIONS - 1 ? 'duel.questionDernier' : 'duel.question', { kind: kindLabel(q.duel), n: i + 1, total: DUEL_QUESTIONS })}</span>
         {#if q.duel === 'trous' && q.cloze}
           <p class="qp" lang="ro">{q.cloze.before}<span class="hole">{typed || ' '}</span>{q.cloze.after}</p>
           <span class="muted s13">{q.cloze.translation}</span>
         {:else if q.duel === 'dictee'}
           <div class="listen">
             {#if canSpeak()}
-              <button class="big-listen" aria-label="Écouter" onclick={() => listen()}>
+              <button class="big-listen" aria-label={t('duel.ecouter')} onclick={() => listen()}>
                 <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
               </button>
-              <button class="slow" onclick={() => listen(true)}>lent</button>
+              <button class="slow" onclick={() => listen(true)}>{t('duel.lent')}</button>
             {:else}<p class="qp" lang="ro">{q.speak}</p>{/if}
           </div>
           {#if verdict}<span class="muted s13">{q.prompt}</span>{/if}
@@ -193,14 +195,14 @@
           <div class="line">
             {#each placed as k, pos}
               <button class="tile on" lang="ro" disabled={!!verdict} onclick={() => (placed = placed.filter((_, x) => x !== pos))}>{q.tiles![k]}</button>
-            {:else}<span class="muted s13">Touche les mots dans l’ordre. Attention : 2 mots sont en trop.</span>{/each}
+            {:else}<span class="muted s13">{t('duel.touchezMots')}</span>{/each}
           </div>
           <div class="tiles">
-            {#each q.tiles! as t, k}<button class="tile" lang="ro" disabled={placed.includes(k) || !!verdict} onclick={() => (placed = [...placed, k])}>{t}</button>{/each}
+            {#each q.tiles! as tile, k}<button class="tile" lang="ro" disabled={placed.includes(k) || !!verdict} onclick={() => (placed = [...placed, k])}>{tile}</button>{/each}
           </div>
         {:else}
           <input bind:this={input} class="inp" lang="ro" bind:value={typed} disabled={!!verdict} autocomplete="off" autocapitalize="off" spellcheck="false"
-            placeholder={q.duel === 'dictee' ? 'Écris ce que tu entends' : 'Écris en roumain'} aria-label="Ta réponse" />
+            placeholder={q.duel === 'dictee' ? t('duel.placeholderDictee') : t('duel.placeholderRo')} aria-label={t('duel.reponseAria')} />
         {/if}
       </div>
     {/key}
@@ -208,36 +210,36 @@
     <div class="grow"></div>
     {#if verdict}
       <div class="feedback {verdict}" role="status">
-        <span class="v-title">{verdict === 'juste' ? 'Touché !' : verdict === 'presque' ? 'Touché, presque juste' : faults > DUEL_FAULTS ? '2e faute…' : 'Faute ! Plus droit à l’erreur'}</span>
-        {#if verdict !== 'juste'}<span class="s14">Réponse : <b lang="ro">{q.answer}</b></span>{/if}
-        <button class="btn block big" onclick={next}>{faults > DUEL_FAULTS || i + 1 >= qs.length ? 'Voir la fin' : 'Continuer'}</button>
+        <span class="v-title">{verdict === 'juste' ? t('duel.touche') : verdict === 'presque' ? t('duel.touchePresque') : faults > DUEL_FAULTS ? t('duel.deuxiemeFaute') : t('duel.faute')}</span>
+        {#if verdict !== 'juste'}<span class="s14">{t('duel.reponse')} <b lang="ro">{q.answer}</b></span>{/if}
+        <button class="btn block big" onclick={next}>{faults > DUEL_FAULTS || i + 1 >= qs.length ? t('duel.voirFin') : t('duel.continuer')}</button>
       </div>
     {:else}
-      <button class="btn block big" disabled={!ready} onclick={validate}>Valider</button>
+      <button class="btn block big" disabled={!ready} onclick={validate}>{t('duel.valider')}</button>
     {/if}
   {:else if phase === 'gagne' && boss}
     <div class="end">
       <div class="duo">
         <span class="cg"><Cigogne humeur="hourra" taille={140} /></span>
         <img class="bs px" src={bossSprite(boss.id, 'vaincu')} alt={boss.name} width="130" height="139" />
-        <span class="stamp" bind:this={stamp}>VAINCU</span>
+        <span class="stamp" bind:this={stamp}>{t('duel.vaincu')}</span>
       </div>
-      <h1>{boss.name} est vaincu !</h1>
+      <h1>{t('duel.estVaincu', { nom: boss.name })}</h1>
       {#if xp || lei}
-        <span class="muted">Duel du jour gagné{faults ? ' avec 1 faute' : ' sans faute'}.</span>
+        <span class="muted">{faults ? t('duel.gagneAvec') : t('duel.gagneSans')}</span>
         <div class="rew">
-          {#if xp}<span class="rw">+{xp} XP <small>gagnés en jouant</small></span>{/if}
-          {#if lei}<span class="rw"><Leu size={24} />{leiShown} lei</span>{/if}
+          {#if xp}<span class="rw">{t('duel.xp', { n: xp })} <small>{t('duel.gagnesEnJouant')}</small></span>{/if}
+          {#if lei}<span class="rw"><Leu size={24} />{t('duel.leiGagnes', { n: leiShown })}</span>{/if}
         </div>
       {:else}
-        <span class="muted">Le duel du jour est déjà gagné.</span>
+        <span class="muted">{t('duel.dejaGagne')}</span>
       {/if}
       {#if tropheeUps?.length}<div class="tg-w"><TropheeGagne ups={tropheeUps} /></div>{/if}
       {#if tomorrow}
-        <span class="tmrw muted s13"><img class="px sil" src={bossSprite(tomorrow)} alt="" width="30" height="32" />Demain, un autre mini boss t’attend.</span>
+        <span class="tmrw muted s13"><img class="px sil" src={bossSprite(tomorrow)} alt="" width="30" height="32" />{t('duel.demain')}</span>
       {/if}
       <div class="grow"></div>
-      <button class="btn block big" onclick={quit}>Continuer</button>
+      <button class="btn block big" onclick={quit}>{t('duel.continuer')}</button>
     </div>
   {:else if phase === 'perdu' && boss}
     <div class="end">
@@ -245,19 +247,19 @@
         <span class="cg"><Cigogne humeur="triste" taille={140} /></span>
         <img class="bs px" src={bossSprite(boss.id, 'moqueur')} alt={boss.name} width="130" height="139" />
       </div>
-      <h1>{boss.name} l’emporte… cette fois</h1>
-      <span class="muted">{xp ? `Tu gardes les ${xp} XP gagnés. ` : ''}La revanche donne 5 nouvelles questions.</span>
-      <span class="muted s13"><img class="px" src={objetIcon('coeur')} alt="" width="16" height="16" /> Aucun cœur perdu.</span>
+      <h1>{t('duel.emporte', { nom: boss.name })}</h1>
+      <span class="muted">{xp ? `${t('duel.gardes', { n: xp })} ` : ''}{t('duel.revancheDonne')}</span>
+      <span class="muted s13"><img class="px" src={objetIcon('coeur')} alt="" width="16" height="16" /> {t('duel.aucunCoeur')}</span>
       <div class="grow"></div>
-      <button class="btn block big braise" onclick={start}>Revanche</button>
-      <button class="link" onclick={quit}>Plus tard</button>
+      <button class="btn block big braise" onclick={start}>{t('duel.revanche')}</button>
+      <button class="link" onclick={quit}>{t('duel.plusTard')}</button>
     </div>
   {:else if phase === 'vide'}
     <div class="end">
-      <h1>Pas encore assez de mots</h1>
-      <span class="muted">Fais d’abord la session du jour : le duel porte sur les mots que tu viens de travailler.</span>
+      <h1>{t('duel.videTitre')}</h1>
+      <span class="muted">{t('duel.videTexte')}</span>
       <div class="grow"></div>
-      <button class="btn block big" onclick={quit}>Retour</button>
+      <button class="btn block big" onclick={quit}>{t('duel.retour')}</button>
     </div>
   {/if}
 </section>

@@ -1,6 +1,7 @@
 <script lang="ts">
   // F1 · Le fantôme pendant l'exercice (lot 16, VALIDÉ) : il rejoue ton record de ce type, question par question.
   // Rien ne s'affiche tant qu'il n'y a pas de record (8 questions ou plus). Ton neutre quand il mène.
+  import { t } from '../../i18n'
   import { loadGhost, mineSince, type Ghost } from '../../db/fantome-data'
   import type { SessionKind } from '../../db/lei-data'
   import { duel, DUEL_TEXT, ghostAt } from '../../engine/fantome'
@@ -24,9 +25,9 @@
 </script>
 
 {#if ghost}
-  <span class="chip" role="status" aria-label="Défi fantôme : toi {me}, fantôme {gh}, {DUEL_TEXT[duel(me, gh)]}">
+  <span class="chip" role="status" aria-label={t('fantomeChip.aria', { me, gh, etat: DUEL_TEXT[duel(me, gh)] })}>
     <Fantome taille={16} />
-    {#if n}Toi {me} · fantôme {gh} · {DUEL_TEXT[duel(me, gh)]}{:else}Fantôme : ton record {ghost.score}{/if}
+    {#if n}{t('fantomeChip.duel', { me, gh, etat: DUEL_TEXT[duel(me, gh)] })}{:else}{t('fantomeChip.record', { score: ghost.score })}{/if}
   </span>
 {/if}
 

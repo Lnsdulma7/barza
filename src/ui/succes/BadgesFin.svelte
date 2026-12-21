@@ -1,5 +1,6 @@
 <script lang="ts">
   // U3 · Nouveau badge en fin d'exercice (lot 16, VALIDÉ), avec l'accessoire d'exploit éventuel.
+  import { t } from '../../i18n'
   import { wear } from '../../db/boutique-data'
   import { ACCESSOIRES_EXPLOIT } from '../../db/succes-data'
   import { LEI_NIVEAU, mesure, NIVEAU_FR, type Badge } from '../../engine/succes'
@@ -40,21 +41,21 @@
 {#each badges as b (b.succes.id + b.niveau)}
   {@const acc = b.succes.accessoire?.niveau === b.niveau ? b.succes.accessoire.value : undefined}
   <div class="card badge">
-    <span class="label">Nouveau badge</span>
+    <span class="label">{t('badgesFin.nouveau')}</span>
     <div class="row">
-      <img class="px" src={badgeUrl(b.succes.famille, b.niveau)} alt="Badge {b.succes.nom}, {NIVEAU_FR[b.niveau]}" width="64" height="64" />
+      <img class="px" src={badgeUrl(b.succes.famille, b.niveau)} alt={t('badgesFin.alt', { nom: b.succes.nom, niveau: NIVEAU_FR[b.niveau] })} width="64" height="64" />
       <span class="txt">
-        <b class="t">{b.succes.nom} · {NIVEAU_FR[b.niveau]}</b>
-        <span class="muted s13">{b.succes.seuils[b.niveau]} {mesure(b.succes, b.succes.seuils[b.niveau])}</span>
-        <span class="lei"><Leu size={18} /> <b>+{LEI_NIVEAU[b.niveau]} lei</b></span>
+        <b class="t">{t('badgesFin.titre', { nom: b.succes.nom, niveau: NIVEAU_FR[b.niveau] })}</b>
+        <span class="muted s13">{t('badgesFin.seuil', { n: b.succes.seuils[b.niveau], mesure: mesure(b.succes, b.succes.seuils[b.niveau]) })}</span>
+        <span class="lei"><Leu size={18} /> <b>{t('succes.lei', { n: LEI_NIVEAU[b.niveau] })}</b></span>
       </span>
     </div>
     {#if acc}
       <div class="acc">
         <Cigogne humeur="fiere" taille={60} accessoire={acc} />
-        <span class="txt"><b>{ACCESSOIRES_EXPLOIT[acc].nom}</b><span class="muted s13">Nouvel accessoire, rangé dans le vestiaire.</span></span>
+        <span class="txt"><b>{ACCESSOIRES_EXPLOIT[acc].nom}</b><span class="muted s13">{t('badgesFin.nouvelAccessoire')}</span></span>
       </div>
-      <button class="btn secondary block" disabled={worn === acc} onclick={async () => { await wear('accessoire', acc); worn = acc }}>{worn === acc ? 'Portée par Barza' : 'La porter maintenant'}</button>
+      <button class="btn secondary block" disabled={worn === acc} onclick={async () => { await wear('accessoire', acc); worn = acc }}>{worn === acc ? t('badgesFin.portee') : t('badgesFin.porter')}</button>
     {/if}
   </div>
 {/each}

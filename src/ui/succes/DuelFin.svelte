@@ -1,5 +1,7 @@
 <script lang="ts">
   // F2 · Fantôme battu / F3 · Le record tient encore (lot 16, VALIDÉ). Ton neutre quand le record tient.
+  import { t } from '../../i18n'
+  import { localeOf } from '../../i18n/helpers'
   import type { GhostDuel } from '../../db/lei-data'
   import { aheadUntil, strip } from '../../engine/fantome'
   import Cigogne from '../Cigogne.svelte'
@@ -9,27 +11,27 @@
   let won = $derived(record || score > duel.best)
   let cells = $derived(strip(duel.mine, duel.theirs))
   let until = $derived(aheadUntil(duel.mine, duel.theirs))
-  const fmt = (d: Date) => d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' })
+  const fmt = (d: Date) => d.toLocaleDateString(localeOf(), { day: 'numeric', month: 'short' })
 </script>
 
 <div class="card duel" class:won>
-  <span class="label" class:ocre={won}>{won ? 'Fantôme battu !' : 'Le record tient encore'}</span>
+  <span class="label" class:ocre={won}>{won ? t('duelFin.battu') : t('duelFin.tient')}</span>
   <span class="muted s13">{won
-    ? 'Nouveau record : le fantôme rejouera celui-ci la prochaine fois.'
+    ? t('duelFin.nouveauRecord')
     : until > 0 && until < duel.mine.length
-      ? `Tu étais devant jusqu’à la question ${until}. Il reste ${duel.best - score} point${duel.best - score > 1 ? 's' : ''} pour le battre.`
-      : `Il reste ${Math.max(1, duel.best - score)} point${duel.best - score > 1 ? 's' : ''} pour battre ton record du ${fmt(duel.bestAt)}.`}</span>
+      ? t('duelFin.devant', { until, n: duel.best - score })
+      : t('duelFin.reste', { n: duel.best - score > 1 ? duel.best - score : 1, date: fmt(duel.bestAt) })}</span>
   <div class="vs">
-    <span class="side"><Cigogne humeur={won ? 'fiere' : 'encourage'} taille={52} /><span class="muted s12">Aujourd’hui</span><b class:ocre={won}>{score}</b></span>
-    <span class="muted s14 contre">contre</span>
-    <span class="side"><Fantome taille={52} /><span class="muted s12">Fantôme (record)</span><b class="blue">{duel.best}</b></span>
+    <span class="side"><Cigogne humeur={won ? 'fiere' : 'encourage'} taille={52} /><span class="muted s12">{t('duelFin.aujourdhui')}</span><b class:ocre={won}>{score}</b></span>
+    <span class="muted s14 contre">{t('duelFin.contre')}</span>
+    <span class="side"><Fantome taille={52} /><span class="muted s12">{t('duelFin.fantome')}</span><b class="blue">{duel.best}</b></span>
   </div>
   {#if cells.length}
-    <span class="label">Question par question</span>
-    <div class="strip" role="img" aria-label="{cells.filter(Boolean).length} questions sur {cells.length} devant ou à égalité">
+    <span class="label">{t('duelFin.parQuestion')}</span>
+    <div class="strip" role="img" aria-label={t('duelFin.stripAria', { n: cells.filter(Boolean).length, total: cells.length })}>
       {#each cells as ok}<span class:ok></span>{/each}
     </div>
-    <span class="muted s12">Ocre : tu étais devant ou à égalité · bleu-gris : le fantôme menait.</span>
+    <span class="muted s12">{t('duelFin.legende')}</span>
   {/if}
 </div>
 
