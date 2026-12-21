@@ -21,8 +21,8 @@ describe('musiques des mini-jeux', () => {
       expect(MINI_TRACKS[id].events(LOOP_STEPS)).toEqual(MINI_TRACKS[id].events(0))
     }
   })
-  it('choix de Léo : chill hop en session, hora pour le jeu du jour et les bonus', () => {
-    expect(MINI_MUSIC_FOR).toEqual({ session: 'hop', jeuDuJour: 'hora', bonus: 'hora' })
+  it('choix de Léo : chill hop en session, hora pour le jeu du jour', () => {
+    expect(MINI_MUSIC_FOR).toEqual({ session: 'hop', jeuDuJour: 'hora' })
   })
   it('tempos et volume', () => {
     expect(miniStep('hora')).toBeCloseTo(0.15, 3)

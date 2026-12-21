@@ -20,7 +20,6 @@ Les noms propres (boss, villes, personnages) restent dans le moteur. Les répliq
 ## Laissé volontairement hors catalogue
 - messages de contrôle du contenu (`errs.push(...)`, scripts) : destinés aux développeurs ;
 - l'écran de secours de mise à jour (`src/ui/upgrade-failure.ts`) : affiché avant le démarrage de l'appli ;
-- `ui/bonus/*` : les jeux bonus sont à supprimer.
 
 ## À faire avant la 2e langue d'interface
 - Réactivité : `getUiLang()` n'est pas réactif ; passer la langue en état Svelte (ou recharger) et l'initialiser avant le premier rendu.

@@ -1,13 +1,14 @@
 // Cœurs (v0.13), règles VALIDÉES par Léo le 2026-12-10 :
 // - 5 cœurs ; une erreur en exercice (quiz, grammaire, conjugaisons, boss) en coûte un, jamais en révision ;
 // - recharge seule : +1 toutes les 4 h, jusqu'à 5 ;
-// - à 0 : quiz de récupération (5 questions, 1 faute permise, 2 essais par jour) = +3 cœurs ;
-// - au-delà de 5 seulement par le jeu du jour (+1, une fois par jour) et les objets (v0.14), jusqu'à 10.
+// - à 0 : UN quiz de récupération par jour (5 questions, 1 faute permise) = +2 cœurs (Storklang v3, choix de Léo du 2026-12-20) ;
+// - au-delà de 5 seulement par le Jeu du jour (+2, une fois par jour) et les objets (v0.14), jusqu'à 10.
+// Les jeux bonus n'existent plus : `bonusDay` n'est conservé que pour lire les anciennes sauvegardes.
 export const BASE = 5
 export const MAX = 10
 export const REGEN_MS = 4 * 60 * 60 * 1000
-export const RECOVERY_GAIN = 3
-export const RECOVERY_TRIES = 2
+export const RECOVERY_GAIN = 2
+export const RECOVERY_TRIES = 1
 export const RECOVERY_QUESTIONS = 5
 export const RECOVERY_FAULTS = 1
 
@@ -20,7 +21,7 @@ export interface HeartsState {
   recoveryTries?: number
   /** Jour local du dernier jeu du jour gagné. */
   minigameDay?: string
-  /** Jour local du dernier jeu bonus gagné (v0.18, VALIDÉ le 2026-12-12 : cœur séparé de celui du Jeu du jour). */
+  /** Ancien jeu bonus (supprimé en v3) : champ ignoré, gardé pour les anciennes sauvegardes. */
   bonusDay?: string
 }
 
@@ -79,17 +80,10 @@ export function minigameAvailable(s: HeartsState, day: string): boolean {
   return s.minigameDay !== day
 }
 
+export const MINIGAME_GAIN = 2
 export function minigameWin(s: HeartsState, day: string, now: number): HeartsState {
   if (!minigameAvailable(s, day)) return s
-  return add({ ...s, minigameDay: day }, 1, now)
-}
-
-export const bonusAvailable = (s: HeartsState, day: string) => s.bonusDay !== day
-
-/** Jeu bonus gagné : +1 cœur la première fois du jour, en plus de celui du Jeu du jour. */
-export function bonusWin(s: HeartsState, day: string, now: number): HeartsState {
-  if (!bonusAvailable(s, day)) return s
-  return add({ ...s, bonusDay: day }, 1, now)
+  return add({ ...s, minigameDay: day }, MINIGAME_GAIN, now)
 }
 
 /** Cœurs rendus en fin d'exercice (v0.16.3, VALIDÉ par Léo le 2026-12-12) : à partir de 75 % de bonnes réponses,

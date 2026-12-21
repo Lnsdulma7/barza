@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.116.0 — 2026-12-21
+
+Storklang v3, version 1 (session du jour en 6 temps) : suppression des 4 jeux bonus (La drum, Plăcintele Bunicii, Coșurile Tanei, Hora perechilor) et nouveaux cœurs, décidés par Léo les 2026-12-20.
+
+- Le Jeu du jour de Vulpița rend **+2 cœurs** (une fois par jour) ; sa page s'ouvre à **moins de 3 cœurs** après un exercice
+- **Un seul quiz de récupération par jour**, +2 cœurs (avant : 2 essais à +3) ; un échec envoie directement à l'écran de pause
+- Succès et trophées déjà gagnés conservés (`bonus:<jour>`, catégorie « Jeu bonus » de la vitrine), aucune donnée modifiée ; l'ancien champ `bonusDay` des cœurs est ignoré
+- Les anciens liens `#/accueil/bonus/…` retombent sur l'accueil
+
 ## 0.115.0 — 2026-12-21
 
 Storklang v2, étape 38 (fin des messages du moteur) : le libellé du résultat du test de positionnement (« B1 · palier 2 ») passe par le catalogue, et l'échelle de l'écran de résultat se place d'après le niveau et le palier au lieu de comparer des textes. Documentation mise à jour (`docs/interface-i18n.md` : règles du moteur, ce qui reste hors catalogue, liste à faire avant la 2e langue).

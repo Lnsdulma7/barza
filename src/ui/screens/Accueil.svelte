@@ -64,7 +64,7 @@
   // Chemin du jour (maquettes G1-G4) : session du jour → 2 leçons → quiz mélangé.
   const chemin = cheminLive()
   let step = $derived($chemin?.step ?? 'jour')
-  // Mini duel du jour : à la fin des 3 étapes il REMPLACE la carte de session (VALIDÉ le 2026-12-20). Le jeu bonus n'est plus proposé sur l'accueil.
+  // Mini duel du jour : à la fin des 3 étapes il REMPLACE la carte de session (VALIDÉ le 2026-12-20).
   // Fête de fin (F1+) une fois par jour, au moment où les 3 étapes viennent d'être faites ; « Plus tard » ramène sur l'accueil avec la
   // transition « La jauge s'enroule » (H2).
   const day = dayKey(new Date())
@@ -150,7 +150,7 @@
         const label = root.querySelector<HTMLElement>('.fil .label')
         if (label && !dejaVu(`barza.accueil.fini.${day}`)) { await quandVisible(label); if (!off && !cancelled && premiereFois(`barza.accueil.fini.${day}`)) void termine(label) }
       } else if (premiereFois(`barza.accueil.cta.${day}.${st}`)) {
-        const cta = root.querySelector<HTMLElement>('.fil li.cur .cta:not(.bonus):not(.duel)')
+        const cta = root.querySelector<HTMLElement>('.fil li.cur .cta:not(.duel)')
         if (cta) { if (!salue) await quandVisible(cta); if (!off && !cancelled) void grosCta(cta) }
       }
     })()

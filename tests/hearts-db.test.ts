@@ -22,7 +22,7 @@ describe('cœurs en base', () => {
     const r = []
     for (let i = 0; i < 8; i++) r.push(await winMinigame(T0 + i * 1000, base))
     expect(r.filter((x) => x.gained)).toHaveLength(1)
-    expect((await readHearts(T0 + 9000, base)).count).toBe(6)
+    expect((await readHearts(T0 + 9000, base)).count).toBe(7)
     // le lendemain, un nouveau cœur est de nouveau possible
     expect((await winMinigame(T0 + 24 * 3600 * 1000, base)).gained).toBe(true)
   })
@@ -35,15 +35,17 @@ describe('cœurs en base', () => {
     expect((await readHearts(T0 + REGEN_MS, base)).count).toBe(4)
   })
 
-  it('récupération : +3 si réussie, 2 essais par jour', async () => {
+  it('récupération : +2 si réussie, un essai par jour', async () => {
     const base = await fresh()
     for (let i = 0; i < 5; i++) await loseHeart(T0, base)
     expect((await readHearts(T0, base)).count).toBe(0)
     let s = await finishRecovery(false, T0 + 10, base)
     expect(s.count).toBe(0)
+    // l'essai du jour est utilisé : une réussite tardive ne rend rien
     s = await finishRecovery(true, T0 + 20, base)
-    expect(s.count).toBe(3)
-    expect(s.recoveryTries).toBe(2)
+    expect(s.count).toBe(0)
+    expect(s.recoveryTries).toBe(1)
+    expect(s.recoveryDay).toBeDefined()
   })
 
   it('5 QCM tirés d’abord des erreurs les plus fréquentes', async () => {

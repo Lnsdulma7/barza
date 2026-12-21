@@ -1,8 +1,8 @@
-// Apparitions animées de l'accueil (v0.35, VALIDÉES par Léo le 2026-12-17, planche « Mini duel, jeu bonus et objets »).
+// Apparitions animées de l'accueil (v0.35, VALIDÉES par Léo le 2026-12-17, planche « Mini duel, jeu bonus et objets » (le jeu bonus a été supprimé en v3)).
 // Mini duel : Irruption, Face-à-face, Sortie de l'ombre, une par jour à tour de rôle ; la grande apparition ne passe
-// qu'une fois par jour, ensuite la carte se secoue brièvement. Jeu bonus : Étoile filante ou Paquet-cadeau, un jour sur deux.
+// qu'une fois par jour, ensuite la carte se secoue brièvement.
 // Web Animations + éléments posés en position fixe au-dessus de l'accueil. « Réduire les animations » : simple fondu.
-import type { BonusApparition, DuelApparition } from '../../engine/duel'
+import type { DuelApparition } from '../../engine/duel'
 import { audioContext, haptic } from '../sfx'
 import { db, DEFAULT_SETTINGS } from '../../db/db'
 import { ouvertureFinie } from '../splash/fin'
@@ -181,73 +181,3 @@ export async function playDuel(kind: DuelApparition, els: { card: HTMLElement; d
   }
 }
 
-/** Le jeu bonus se débloque : Étoile filante (depuis la 3e étape) ou Paquet-cadeau. */
-export async function playBonus(kind: BonusApparition, els: { card: HTMLElement; dot: HTMLElement; from?: HTMLElement | null; ally?: HTMLElement | null }, sound: (s: 'sparkle' | 'boom') => void) {
-  const { card, dot, ally } = els
-  hide(card, dot)
-  await bringIntoView(card)
-  if (still()) {
-    show(dot)
-    await anim(card, [{ opacity: 0 }, { opacity: 1 }], { duration: 300 })
-    show(card)
-    return
-  }
-  const ov = layer()
-  const cr = card.getBoundingClientRect()
-  const dr = dot.getBoundingClientRect()
-  try {
-    if (kind === 'etoile') {
-      const fr = (els.from ?? dot).getBoundingClientRect()
-      const s = document.createElement('div')
-      s.textContent = '★'
-      s.style.cssText = `position:absolute;left:${fr.left + 4}px;top:${fr.top}px;font-size:22px;color:#E3CCF7;text-shadow:0 0 12px #B48CE6`
-      ov.appendChild(s)
-      const trail = setInterval(() => {
-        const r = s.getBoundingClientRect()
-        const t = document.createElement('i')
-        t.style.cssText = `position:absolute;left:${r.left + 8}px;top:${r.top + 10}px;width:7px;height:7px;background:#B48CE6`
-        ov.appendChild(t)
-        void anim(t, [{ opacity: 0.9 }, { opacity: 0, transform: 'scale(.2)' }], { duration: 400 })
-      }, 55)
-      sound('sparkle')
-      await anim(s, [{ transform: 'none' }, { transform: `translateY(${dr.top - fr.top}px) rotate(360deg)` }], { duration: 520, easing: 'cubic-bezier(.5,0,.6,1)' })
-      clearInterval(trail)
-      s.remove()
-      burst(ov, dr.left + dr.width / 2, dr.top + dr.height / 2, 12, ['#B48CE6', '#E3CCF7', '#fff'], 55, 7, 500)
-      show(dot)
-      void anim(dot, [{ transform: 'scale(0)' }, { transform: 'scale(1.5)' }, { transform: 'none' }], { duration: 380, fill: 'none' })
-      card.style.opacity = '1'
-      await anim(card, [{ transform: 'scaleX(0)', transformOrigin: 'left center', opacity: 0.5 }, { transform: 'scaleX(1.04)', opacity: 1, offset: 0.7 }, { transform: 'none', opacity: 1 }], { duration: 420, fill: 'none' })
-      if (ally) void anim(ally, [{ transform: 'none' }, { transform: 'translateY(-12px)' }, { transform: 'none' }], { duration: 300, fill: 'none' })
-    } else {
-      const g = document.createElement('div')
-      g.style.cssText = `position:absolute;left:${cr.left + cr.width / 2 - 34}px;top:${cr.top + cr.height / 2 - 34}px;width:68px;height:68px`
-      g.innerHTML = '<div class="lid" style="position:absolute;left:-4px;top:0;width:76px;height:18px;background:#7A58A0;border:3px solid #24160f;box-sizing:border-box"></div>'
-        + '<div style="position:absolute;left:0;top:16px;width:68px;height:52px;background:#5B3F80;border:3px solid #24160f;border-top:0;box-sizing:border-box"></div>'
-        + '<div style="position:absolute;left:28px;top:0;width:12px;height:68px;background:#e9b872"></div>'
-        + '<div class="bow" style="position:absolute;left:18px;top:-14px;width:32px;height:16px;background:radial-gradient(circle at 25% 50%,#e9b872 40%,transparent 42%),radial-gradient(circle at 75% 50%,#e9b872 40%,transparent 42%)"></div>'
-      ov.appendChild(g)
-      await anim(g, [{ transform: 'translateY(-110vh)' }, { transform: 'scaleY(.8) scaleX(1.15)', offset: 0.85 }, { transform: 'none' }], { duration: 520, easing: 'cubic-bezier(.55,0,.9,.5)' })
-      sound('boom')
-      for (let k = 0; k < 2; k++) {
-        await anim(g, [{ transform: 'none' }, { transform: 'rotate(-12deg)' }, { transform: 'rotate(10deg)' }, { transform: 'none' }], { duration: 280, fill: 'none' })
-        await wait(110)
-      }
-      const lid = g.querySelector('.lid')!
-      const bow = g.querySelector('.bow')!
-      void anim(lid, [{ transform: 'none' }, { transform: 'translate(30px,-120px) rotate(40deg)', opacity: 0 }], { duration: 500 })
-      void anim(bow, [{ transform: 'none' }, { transform: 'translate(-30px,-130px) rotate(-60deg)', opacity: 0 }], { duration: 500 })
-      burst(ov, cr.left + cr.width / 2, cr.top + cr.height / 2, 16, ['#B48CE6', '#E3CCF7', '#e9b872', '#fff'], 90, 8, 650)
-      sound('sparkle')
-      await anim(g, [{ opacity: 1 }, { opacity: 0, transform: 'scale(.4)' }], { duration: 220 })
-      show(dot)
-      card.style.opacity = '1'
-      await anim(card, [{ transform: 'scale(.3)' }, { transform: 'scale(1.07)', offset: 0.7 }, { transform: 'none' }], { duration: 380, easing: 'cubic-bezier(.3,1.5,.5,1)', fill: 'none' })
-      if (ally) for (let k = 0; k < 2; k++) await anim(ally, [{ transform: 'none' }, { transform: 'translateY(-16px)' }, { transform: 'none' }], { duration: 260, fill: 'none' })
-    }
-    await wait(300)
-  } finally {
-    ov.remove()
-    show(card, dot)
-  }
-}

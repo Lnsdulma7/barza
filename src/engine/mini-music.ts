@@ -1,5 +1,5 @@
 // Musiques des mini-jeux (v0.33, VALIDÉES par Léo le 2026-12-16) : « Chill hop de la veillée » au début de la session,
-// « Hora du marché » pour le Jeu du jour et les jeux bonus. Générées en Web Audio (aucun fichier audio).
+// « Hora du marché » pour le Jeu du jour. Générées en Web Audio (aucun fichier audio).
 // Pur : chaque pas de la boucle (8 mesures de 16 doubles croches) donne la liste des sons à jouer ; ui/miniMusic.ts les joue.
 
 export type MiniMusicId = 'hop' | 'hora'
@@ -77,8 +77,8 @@ export const MINI_TRACKS: Record<MiniMusicId, MiniTrack> = {
 /** Durée d'une double croche (s). */
 export const miniStep = (id: MiniMusicId) => 60 / MINI_TRACKS[id].bpm / 4
 
-/** Quelle musique pour quel mini-jeu (choix de Léo) : session = chill hop, jeu du jour et jeux bonus = hora. */
-export const MINI_MUSIC_FOR = { session: 'hop', jeuDuJour: 'hora', bonus: 'hora' } as const
+/** Quelle musique pour quel mini-jeu (choix de Léo) : session = chill hop, jeu du jour = hora. */
+export const MINI_MUSIC_FOR = { session: 'hop', jeuDuJour: 'hora' } as const
 
 /** Volume réglé dans Profil (0,05 à 1), 0,35 par défaut. */
 export const clampMusicVolume = (v: number | undefined) => Math.min(1, Math.max(0.05, Number.isFinite(v) ? (v as number) : 0.35))

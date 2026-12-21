@@ -59,7 +59,6 @@
   }
   let tries = $derived(h?.tries ?? RECOVERY_TRIES)
   let faults = $derived(marks.filter((m) => m === 'faux').length)
-  let essai = $derived(RECOVERY_TRIES - tries + 1)
   let fem = $derived(['leçon', 'session', 'série', 'séance'].includes(nom))
   let gardé = $derived(t(fem ? 'plusDeCoeurs.gardeeF' : 'plusDeCoeurs.gardeeM', { nom, n: question }))
 
@@ -109,7 +108,8 @@
       feedback('fin')
       phase = 'gagne'
     } else {
-      phase = s.recoveryTries !== undefined && s.recoveryTries >= RECOVERY_TRIES ? 'pause' : 'rate'
+      void s
+      phase = 'pause' // un seul essai par jour (Storklang v3)
     }
   }
 
@@ -133,7 +133,7 @@
       <div class="card info">
         <b>{t('plusDeCoeurs.quiz')}</b>
         <span class="muted s13">{t('plusDeCoeurs.regles', { questions: RECOVERY_QUESTIONS, fautes: RECOVERY_FAULTS, gain: RECOVERY_GAIN })}</span>
-        <span class="ocre s12">{t('plusDeCoeurs.essai', { n: essai, total: RECOVERY_TRIES })}</span>
+        <span class="ocre s12">{t('plusDeCoeurs.essai')}</span>
       </div>
 {#if plumes > 0}<button class="btn block big plume" disabled={busy} onclick={plume}><img src={$look('plume')} alt="" width="26" height="26" />{t('plusDeCoeurs.plume', { n: PLUME_GAIN })}</button>{/if}
       <button class="btn block big" class:braise={plumes === 0} class:secondary={plumes > 0} disabled={busy} onclick={start}>{t('plusDeCoeurs.lancer')}</button>
@@ -187,17 +187,6 @@
       <div class="frise full" aria-hidden="true"></div>
       <button class="btn block big" onclick={onresume}>{keep ? t('plusDeCoeurs.reprendreQ', { n: question }) : t('plusDeCoeurs.reprendre')}</button>
     </section>
-  {:else if phase === 'rate'}
-    <section class="center-col">
-      <div class="grow"></div>
-      <Cigogne humeur="encourage" taille={130} />
-      <h1 id="gate-title">{t('plusDeCoeurs.pasCetteFois')}</h1>
-      <span class="muted s14 txt">{t('plusDeCoeurs.deuxFautes')}</span>
-      <div class="grow"></div>
-{#if plumes > 0}<button class="btn block big plume" disabled={busy} onclick={plume}><img src={$look('plume')} alt="" width="26" height="26" />{t('plusDeCoeurs.plume', { n: PLUME_GAIN })}</button>{/if}
-      <button class="btn block big" class:secondary={plumes > 0} disabled={busy} onclick={start}>{t('plusDeCoeurs.reessayer', { n: RECOVERY_TRIES, total: RECOVERY_TRIES })}</button>
-      <button class="later" onclick={() => onquit(keep)}>{keep ? t('plusDeCoeurs.quitterGarder') : t('plusDeCoeurs.quitter')}</button>
-    </section>
   {:else}
     <section class="center-col">
       <div class="grow"></div>
@@ -205,7 +194,7 @@
       <span class="label">{t('plusDeCoeurs.pause')}</span>
       <h1 id="gate-title">{h?.nextAt ? t('plusDeCoeurs.repriseA', { heure: hhmm(h.nextAt) }) : t('plusDeCoeurs.repriseBientot')}</h1>
       <span class="muted s13">{t('plusDeCoeurs.rechargeAuto')}</span>
-      <span class="muted s14 txt">{t('plusDeCoeurs.pause1', { n: RECOVERY_TRIES })}{keep ? ` ${gardé}` : ''} {t('plusDeCoeurs.pause2')}</span>
+      <span class="muted s14 txt">{t('plusDeCoeurs.pause1')}{keep ? ` ${gardé}` : ''} {t('plusDeCoeurs.pause2')}</span>
       <CoeursLigne count={0} size={18} />
       <div class="grow"></div>
       {#if plumes > 0}<button class="btn block big plume" disabled={busy} onclick={plume}><img src={$look('plume')} alt="" width="26" height="26" />{t('plusDeCoeurs.plume', { n: PLUME_GAIN })}</button>{/if}

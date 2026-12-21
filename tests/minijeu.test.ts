@@ -123,15 +123,15 @@ describe('Marché', () => {
 })
 
 describe('jeu du jour et cœurs', () => {
-  it('+1 cœur une fois par jour, même au-delà de 5, jamais de perte', async () => {
+  it('+2 cœurs une fois par jour, même au-delà de 5, jamais de perte', async () => {
     const base = new BarzaDB('minijeu-test')
     await base.profile.put({ id: 'me', rank: 'B1', journeyStage: 'chisinau', streakDays: 0, freezes: 0, dailyGoal: 40 })
     const T0 = new Date(2026, 11, 11, 9).getTime()
-    expect(await winMinigame(T0, base)).toEqual({ gained: true, count: 6 })
-    expect(await winMinigame(T0 + 1000, base)).toEqual({ gained: false, count: 6 })
-    expect(await winMinigame(T0 + 24 * 3600_000, base)).toEqual({ gained: true, count: 7 })
+    expect(await winMinigame(T0, base)).toEqual({ gained: true, count: 7 })
+    expect(await winMinigame(T0 + 1000, base)).toEqual({ gained: false, count: 7 })
+    expect(await winMinigame(T0 + 24 * 3600_000, base)).toEqual({ gained: true, count: 9 })
     // À 0 cœur, le jeu reste jouable et rend un cœur.
-    for (let i = 0; i < 7; i++) await loseHeart(T0 + 25 * 3600_000, base)
+    for (let i = 0; i < 9; i++) await loseHeart(T0 + 25 * 3600_000, base)
     expect((await readHearts(T0 + 25 * 3600_000, base)).count).toBe(0)
     expect((await winMinigame(T0 + 48 * 3600_000 + 60_000, base)).gained).toBe(true)
   })

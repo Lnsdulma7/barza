@@ -1,4 +1,4 @@
-// Fin de l'animation d'ouverture (v0.35) : les apparitions de l'accueil (mini duel, jeu bonus) l'attendent pour ne pas
+// Fin de l'animation d'ouverture (v0.35) : les apparitions de l'accueil (mini duel) l'attendent pour ne pas
 // se jouer derrière elle. Résolue au plus tard après 4 s, au cas où l'ouverture ne serait pas montée.
 // v0.36 : elles attendent aussi la page « jour de fête » quand elle s'ouvre (holdFete / finPageFete) ; sans page de fête
 // annoncée dans les 1,5 s qui suivent l'ouverture, on n'attend pas plus.

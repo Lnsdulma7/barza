@@ -90,11 +90,6 @@ export type DuelApparition = 'irruption' | 'face' | 'ombre'
 export function duelApparition(day: string): DuelApparition {
   return (['irruption', 'face', 'ombre'] as const)[((dayIndex(day) % 3) + 3) % 3]
 }
-export type BonusApparition = 'etoile' | 'cadeau'
-/** Le jeu bonus apparaît un jour en Étoile filante, le lendemain en Paquet-cadeau. */
-export function bonusApparition(day: string): BonusApparition {
-  return dayIndex(day) % 2 === 0 ? 'etoile' : 'cadeau'
-}
 
 // ————— Questions —————
 

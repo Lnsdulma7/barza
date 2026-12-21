@@ -219,14 +219,13 @@
   .cta.fete { background: var(--fc1, var(--accent-btn)); box-shadow: none; overflow: hidden; padding-bottom: 22px; }
   .c-k.fk { color: var(--fc3, #ffe7a8); font-size: 12px; font-weight: 700; letter-spacing: .02em; }
   .f-ic { image-rendering: pixelated; flex: none; filter: drop-shadow(0 2px 0 rgba(0,0,0,.35)); }
-  .cta.soft:active, .cta.bonus:active { box-shadow: none; }
+  .cta.soft:active { box-shadow: none; }
   .cta.soft { background: var(--surface); color: var(--text); border: 0; box-shadow: none; padding: 12px 14px 12px 16px; }
   .c-txt { flex: 1; display: flex; flex-direction: column; gap: 3px; min-width: 0; }
   .c-t { font-family: var(--font-title); font-size: 22px; font-weight: 700; line-height: 1.15; }
   .soft .c-t { font-family: var(--font-text); font-size: 15px; font-weight: 600; }
   .c-s { font-size: 14px; font-weight: 600; opacity: .88; }
   .soft .c-s { font-size: 13px; font-weight: 400; color: var(--text-2); opacity: 1; }
-  /* Jeu bonus (lot 19) : violet, distinct du rouge du fil et du vert vigne du Jeu du jour ; réagit au toucher (Braise). */
   .swap { display: grid; }
   .swap > * { grid-area: 1 / 1; }
   /* Carte du duel (VERSION DU DESIGNER, 2026-12-20) : cercle à 3 crans, texte court, bouton blanc de 48 px, boss à droite. */
