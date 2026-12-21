@@ -178,25 +178,25 @@
   .label .tm { font-weight: 700; opacity: .9; }
   /* Carte « Session du jour » (accueil Storklang, VALIDÉE le 2026-12-20) : un seul bloc, jauge à 3 traits lumineux, étapes en puces. */
   .sess-li { display: block; min-height: 0; }
-  .sess .cta { display: flex; flex-direction: column; align-items: stretch; gap: 4px; width: 100%; padding: 16px 18px 16px; border-radius: 22px; background: var(--accent-btn); color: #fff; box-shadow: 0 4px 0 color-mix(in srgb, var(--accent-btn) 70%, #000); text-align: left; position: relative; }
+  .sess .cta { display: flex; flex-direction: column; align-items: stretch; gap: 4px; width: 100%; padding: 13px 18px 13px; border-radius: 22px; background: var(--accent-btn); color: #fff; box-shadow: 0 4px 0 color-mix(in srgb, var(--accent-btn) 70%, #000); text-align: left; position: relative; }
   .sess .cta:active { box-shadow: none; transform: translateY(3px); }
   .sess.fete .cta { background: var(--fc1, var(--accent-btn)); box-shadow: 0 4px 0 var(--fc1d, rgba(0,0,0,.3)); }
   .sess.fini .cta { background: #3f7a45; box-shadow: 0 4px 0 #2c5b30; transform: none; }
   .sess.fini .label { color: #d6f0d0; }
-  .sess .c-t { font-size: 23px; padding-right: 56px; margin-top: 4px; }
+  .sess .c-t { font-size: 21px; padding-right: 56px; margin-top: 2px; }
   .sess .c-s { padding-right: 56px; }
   .sess .go { position: absolute; right: 16px; top: 16px; width: 44px; height: 44px; border-radius: 999px; background: #fff; color: var(--accent-btn); display: grid; place-items: center; }
   .sess.fete .go { color: var(--fc1, var(--accent-btn)); }
   .sess .f-ic { position: absolute; right: 18px; bottom: 56px; }
-  .gauge { display: flex; gap: 6px; margin: 8px 0 2px; padding-right: 56px; }
+  .gauge { display: flex; gap: 6px; margin: 6px 0 0; padding-right: 56px; }
   .gauge > span { flex: 1; height: 9px; border-radius: 999px; background: rgba(255,255,255,.22); overflow: hidden; position: relative; }
   .gauge i { position: absolute; inset: 0 auto 0 0; border-radius: 999px; background: linear-gradient(90deg, #ffb347, #ffd66b 60%, #fff4c2); box-shadow: 0 0 10px #ffcf5c, 0 0 18px rgba(255,155,61,.6); }
   .gauge i.cur { background: linear-gradient(90deg, #ff8a3a, #ffc24d, #fff1b0); animation: lueur 1.8s ease-in-out infinite; }
   @keyframes lueur { 50% { filter: brightness(1.25); } }
   :global(.reduce-motion) .gauge i.cur { animation: none; }
   @media (prefers-reduced-motion: reduce) { .gauge i.cur { animation: none; } }
-  .chips3 { display: flex; gap: 6px; margin-top: 12px; }
-  .chips3 > span { flex: 1; text-align: center; white-space: nowrap; font-size: 12px; font-weight: 700; background: rgba(255,255,255,.18); border-radius: 10px; padding: 7px 4px; }
+  .chips3 { display: flex; gap: 6px; margin-top: 8px; }
+  .chips3 > span { flex: 1; text-align: center; white-space: nowrap; font-size: 12px; font-weight: 700; background: rgba(255,255,255,.18); border-radius: 10px; padding: 6px 4px; }
   .chips3 > span.on { background: #fff; color: var(--accent-btn); }
   .sess.fete .chips3 > span.on { color: var(--fc1, var(--accent-btn)); }
   .chips3 > span.ok { opacity: .85; }

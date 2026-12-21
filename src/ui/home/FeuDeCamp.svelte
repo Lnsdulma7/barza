@@ -17,7 +17,7 @@
   onMount(() => {
     // Chargée à part (environ 50 Ko compressés) pour ne pas alourdir le démarrage.
     void import('./etang.svg?raw').then((m) => {
-      svg = m.default.replace('<svg ', '<svg preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%" ')
+      svg = m.default.replace('<svg ', '<svg preserveAspectRatio="xMidYMin slice" style="width:100%;height:100%" ')
     })
   })
 
@@ -93,10 +93,10 @@
   .feu { display: flex; flex-direction: column; padding: 2px 0 4px; }
   /* Réserve la hauteur pendant le chargement de la scène (pas de saut de page). */
   /* Scène épurée (v0.56) : plus de cadre ni de fond, elle est posée sur le fond de l'accueil. Format 1,3 / 1 réservé pendant le chargement. */
-  .scn { position: relative; line-height: 0; overflow: hidden; aspect-ratio: 1.3 / 1; border-radius: var(--radius); }
-  /* Barza (étang) occupe environ 14 % à 38 % de la largeur et 0 % à 36 % de la hauteur. */
+  .scn { position: relative; line-height: 0; overflow: hidden; aspect-ratio: 1.38 / 1; border-radius: var(--radius); }
+  /* Barza (étang) occupe environ 14 % à 38 % de la largeur et 0 % à 38 % de la hauteur ; le bas de la scène est rogné (v0.64.1). */
   .art { width: 100%; height: 100%; }
-  .hit { position: absolute; left: 12%; top: 0; width: 28%; height: 38%; background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .hit { position: absolute; left: 12%; top: 0; width: 28%; height: 40%; background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
   .hit:focus-visible { outline: 2px solid var(--ocre); outline-offset: -2px; border-radius: 10px; }
   /* Saut de Barza quand on la touche. */
   .poke :global(.stork) { animation: feu-poke .5s ease-out 1 !important; }
