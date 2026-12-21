@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { t } from '../../i18n'
+  import { allyShort } from '../../i18n/helpers'
   // Fête de fin de session (F1+ « Les 3 crans », VALIDÉE par Léo le 2026-12-20) : plein écran, une fois par jour quand les 3 étapes
   // sont faites. Les crans s'allument un à un, puis flash, rayons, confettis, Barza bondit ; le duel facultatif arrive avec son intérêt
   // en une ligne, « Relever le défi » ou « Plus tard » (la carte du boss attend alors sur l'accueil).
@@ -8,18 +10,18 @@
   import { feedback } from '../sfx'
   import { confetti, reducedMotion } from '../fx/confetti'
 
-  let { prenom = 'Léo', duel, onduel, onlater }: {
+  let { prenom = t('profil.nom'), duel, onduel, onlater }: {
     prenom?: string
     duel: { name: string; sprite: string }
     onduel: () => void
     onlater: () => void
   } = $props()
 
-  const STEPS = ['Vocabulaire', 'Grammaire et conjugaison', 'Synthèse']
+  const steps = () => [t('filDuJour.vocabulaire'), t('filDuJour.grammaire'), t('filDuJour.synthese')]
   const R = 100
   const C = 2 * Math.PI * R
   const SEG = C / 3 - 8 * (R / 38)
-  const TITRE = [...'Session accomplie']
+  const TITRE = [...t('filDuJour.accomplie')]
   let root = $state<HTMLElement>()
   let cap = $state<HTMLElement>()
   let ringEl = $state<HTMLElement>()
@@ -80,7 +82,7 @@
       for (let i = 0; i < 3; i++) {
         if (stopped) return
         await wait(i ? 260 : 120)
-        stepTxt = { n: i + 1, t: STEPS[i] }
+        stepTxt = { n: i + 1, t: steps()[i] }
         void A(cap, [{ opacity: 0, transform: 'scale(.6)' }, { opacity: 1, transform: 'scale(1.08)', offset: .6 }, { opacity: 1, transform: 'scale(1)' }], { duration: 320, easing: OUT })
         const a = arcs[i]
         a.setAttribute('opacity', '1')
@@ -129,8 +131,8 @@
   })
 </script>
 
-<div class="fete" bind:this={root} role="dialog" aria-modal="true" aria-label="Session accomplie">
-  <div class="lab" bind:this={label}>Session du jour</div>
+<div class="fete" bind:this={root} role="dialog" aria-modal="true" aria-label={t('filDuJour.accomplie')}>
+  <div class="lab" bind:this={label}>{t('filDuJour.sessionDuJour')}</div>
   <div class="rays" bind:this={rays} aria-hidden="true"></div>
   <div class="ringw" bind:this={ringEl} aria-hidden="true">
     <svg viewBox="0 0 240 240">
@@ -142,17 +144,17 @@
       <path bind:this={ck} d="M82 123l26 26 47-55" fill="none" stroke="#fff" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset={full ? 0 : 1} />
     </svg>
   </div>
-  <div class="cap" bind:this={cap}>{#if stepTxt}<small>Étape {stepTxt.n}</small>{stepTxt.t}{/if}</div>
+  <div class="cap" bind:this={cap}>{#if stepTxt}<small>{t('feteFin.etape', { n: stepTxt.n })}</small>{stepTxt.t}{/if}</div>
   <img class="bz" bind:this={bz} src={barzaHourra} alt="" width="118" />
   <div class="ttl" bind:this={titleEl} aria-hidden="true">{#each TITRE as ch}<span>{ch === ' ' ? '\u00a0' : ch}</span>{/each}</div>
-  <div class="sub" bind:this={sub}>Bravo {prenom}, c’est dans la poche pour aujourd’hui.</div>
+  <div class="sub" bind:this={sub}>{t('feteFin.bravo', { prenom })}</div>
   <div class="sheet" bind:this={sheet}>
     <img class="zmh" bind:this={zm} src={duel.sprite} alt="" width="104" />
-    <div class="k">Facultatif · <Leu size={16} /> 15 lei à gagner</div>
-    <b class="t">{duel.name} te défie</b>
-    <div class="why"><em>5 questions sur tes mots du jour.</em> Les retrouver une fois de plus aujourd’hui t’aide à les garder.</div>
-    <button class="go" bind:this={go} onclick={onduel}>Relever le défi</button>
-    <button class="later" onclick={onlater}>Plus tard<small>Il t’attendra sur l’accueil</small></button>
+    <div class="k">{t('feteFin.facultatif')} <Leu size={16} /> {t('feteFin.leiAGagner', { n: 15 })}</div>
+    <b class="t">{t('filDuJour.defie', { nom: duel.name })}</b>
+    <div class="why"><em>{t('feteFin.pourquoiTitre')}</em> {t('feteFin.pourquoi')}</div>
+    <button class="go" bind:this={go} onclick={onduel}>{t('filDuJour.relever')}</button>
+    <button class="later" onclick={onlater}>{t('feteFin.plusTard')}<small>{t('feteFin.attendra')}</small></button>
   </div>
   <div class="flash" bind:this={flash} aria-hidden="true"></div>
 </div>

@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { t } from '../../i18n'
+  import { allyShort } from '../../i18n/helpers'
   import { tx } from '../../engine/langs'
   // S1 · Scène des alliés (maquette validée) : 4 à 6 répliques, mots du jour surlignés,
   // toucher un mot = sa traduction, écoute réplique par réplique ou en entier, français à la demande.
@@ -17,7 +19,6 @@
     onquit: () => void
   } = $props()
 
-  const SHORT: Record<string, string> = { andrei: 'Andrei', bunica: 'Bunica', cumatra: 'Tania', nicu: 'Nea Nicu', lilia: 'Lilia', nanas: 'Nașul' }
   let first = $derived(scene.lines[0]?.who)
 
   let tip = $state<{ line: number; ref: string } | null>(null)
@@ -70,7 +71,7 @@
 
   <div class="head">
     <h1 lang="ro">{scene.title}</h1>
-    <span class="muted s13">{tx(scene.where)}. Touche un mot surligné pour sa traduction.</span>
+    <span class="muted s13">{t('scene.indice', { lieu: tx(scene.where) })}</span>
   </div>
 
   <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
@@ -80,7 +81,7 @@
       <div class="line" class:right>
         <div class="who">
           <img src={allySprite(line.who, speaking === i ? 'parle' : line.mood ?? 'content')} alt="" width="40" height="43" />
-          <span>{SHORT[line.who] ?? line.who}</span>
+          <span>{allyShort(line.who)}</span>
         </div>
         <div class="bubble" class:on={speaking === i}>
           <p lang="ro">
@@ -93,7 +94,7 @@
                   <span class="tip" role="status">
                     <b lang="ro">{it.ro}</b>
                     <span>{it.fr}</span>
-                    <span class="tip-n">{fresh.includes(seg.ref) ? 'Mot du jour · il entre dans tes révisions' : 'Déjà vu'}</span>
+                    <span class="tip-n">{fresh.includes(seg.ref) ? t('scene.motDuJour') : t('scene.dejaVu')}</span>
                   </span>
                 {/if}
               {:else}{seg.t}{/if}
@@ -101,7 +102,7 @@
           </p>
           {#if showFr}<span class="fr">{line.fr}</span>{/if}
           {#if canSpeak()}
-            <button class="say" aria-label="Écouter la réplique" onclick={() => say(i)}>
+            <button class="say" aria-label={t('scene.ecouterReplique')} onclick={() => say(i)}>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
             </button>
           {/if}
@@ -113,7 +114,7 @@
   <div class="spacer"></div>
 
   <div class="words">
-    <span class="label">Les {fresh.length} mots du jour</span>
+    <span class="label">{t('scene.motsDuJour', { n: fresh.length })}</span>
     <div class="chips">
       {#each scene.words.filter((w) => fresh.includes(w)) as w}
         {@const it = items.get(w)}
@@ -124,11 +125,11 @@
   <div class="foot">
   <div class="row">
     {#if canSpeak()}
-      <button class="btn secondary grow0" onclick={playAll}>{playingAll ? 'Arrêter' : 'Tout écouter'}</button>
+      <button class="btn secondary grow0" onclick={playAll}>{playingAll ? t('scene.arreter') : t('scene.toutEcouter')}</button>
     {/if}
-    <button class="btn secondary grow" aria-pressed={showFr} onclick={() => (showFr = !showFr)}>{showFr ? 'Cacher le français' : 'Voir en français'}</button>
+    <button class="btn secondary grow" aria-pressed={showFr} onclick={() => (showFr = !showFr)}>{showFr ? t('scene.cacherFr') : t('scene.voirFr')}</button>
   </div>
-  <button class="btn block big-btn" onclick={next}>On s’entraîne</button>
+  <button class="btn block big-btn" onclick={next}>{t('scene.sEntrainer')}</button>
   </div>
 </section>
 

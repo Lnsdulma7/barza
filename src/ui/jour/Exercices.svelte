@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { t } from '../../i18n'
+  import { allyShort } from '../../i18n/helpers'
   // S2-S5 · Exercices des mots du jour (maquettes validées) : écoute, paires, réplique à compléter,
   // FR → RO, remise en ordre. Pas de cœur perdu ici (session du jour). Chaque mot raté est noté.
   import { onDestroy } from 'svelte'
@@ -53,7 +55,6 @@
   let pairMiss = false
   let pairsEl = $state<HTMLElement | undefined>(undefined)
 
-  const SHORT: Record<string, string> = { andrei: 'Andrei', bunica: 'Bunica', cumatra: 'Tania', nicu: 'Nea Nicu', lilia: 'Lilia', nanas: 'Nașul' }
 
   function listen(e: JourEx, slow = false) {
     if (e.kind !== 'ecoute') return
@@ -158,8 +159,8 @@
       else validate()
     }
   }
-  const TITLES: Record<JourEx['kind'], string> = {
-    ecoute: 'Écoute et choisis', 'qcm-prod': 'Comment dit-on en roumain ?', paires: 'Associe les paires', trous: 'Complète la réplique', ordre: 'Remets dans l’ordre',
+  const TITLES: Record<JourEx['kind'], () => string> = {
+    ecoute: () => t('exercices.ecouteChoisis'), 'qcm-prod': () => t('exercices.commentDit'), paires: () => t('exercices.associe'), trous: () => t('exercices.complete'), ordre: () => t('exercices.remets'),
   }
 </script>
 
@@ -170,16 +171,16 @@
 {#if ex}
   <section class="ex">
     <Stepper phase={2} n={i + (verdict ? 1 : 0)} total={exercises.length} onquit={onquit} />
-    <Consigne text={ex.kind === 'ecoute' && ex.who ? `Écoute ${SHORT[ex.who]} et choisis` : TITLES[ex.kind]} />
+    <Consigne text={ex.kind === 'ecoute' && ex.who ? t('exercices.ecouteEt', { nom: allyShort(ex.who) }) : TITLES[ex.kind]()} />
 
     {#if ex.kind === 'ecoute'}
       <div class="listen-row">
         {#if ex.who}<img src={allySprite(ex.who, 'parle')} alt="" width="72" height="77" />{/if}
         {#if canSpeak()}
-          <button class="big-listen" aria-label="Écouter" onclick={() => listen(ex)}>
+          <button class="big-listen" aria-label={t('exercices.ecouter')} onclick={() => listen(ex)}>
             <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
           </button>
-          <button class="slow" aria-label="Écouter lentement" onclick={() => listen(ex, true)}>lent</button>
+          <button class="slow" aria-label={t('exercices.lentAria')} onclick={() => listen(ex, true)}>{t('exercices.lent')}</button>
         {:else}
           <span lang="ro" class="big">{ex.speak}</span>
         {/if}
@@ -190,14 +191,14 @@
     {:else if ex.kind === 'trous'}
       <div class="line">
         {#if ex.who}
-          <div class="who"><img src={allySprite(ex.who, 'pensif')} alt="" width="40" height="43" /><span>{SHORT[ex.who]}</span></div>
+          <div class="who"><img src={allySprite(ex.who, 'pensif')} alt="" width="40" height="43" /><span>{allyShort(ex.who)}</span></div>
         {/if}
         <p class="bubble" lang="ro">{ex.before}<span class="hole">{picked !== undefined ? ex.choices[picked] : ' '}</span>{ex.after}</p>
       </div>
       <p class="muted small13 tr">{ex.fr}</p>
     {:else if ex.kind === 'ordre'}
       <div class="line">
-        {#if ex.who}<div class="who"><img src={allySprite(ex.who, 'content')} alt="" width="40" height="43" /><span>{SHORT[ex.who]}</span></div>{/if}
+        {#if ex.who}<div class="who"><img src={allySprite(ex.who, 'content')} alt="" width="40" height="43" /><span>{allyShort(ex.who)}</span></div>{/if}
         <p class="prompt-fr">{ex.fr}</p>
       </div>
     {/if}
@@ -205,7 +206,7 @@
     <div class="spacer"></div>
 
     {#if ex.kind === 'paires'}
-      <p class="muted small13">Touche un mot roumain, puis sa traduction.</p>
+      <p class="muted small13">{t('exercices.touchePaires')}</p>
       <div class="pairs" bind:this={pairsEl}>
         {#each ex.pairs as p, k}
           {@const r = ex.right[k]}
@@ -220,16 +221,16 @@
         {#each placed as k, pos}
           <button class="tile placed" lang="ro" disabled={!!verdict} onclick={() => (placed = placed.filter((_, x) => x !== pos))}>{ex.tiles[k]}</button>
         {:else}
-          <span class="muted small13">Touche les mots dans l'ordre.</span>
+          <span class="muted small13">{t('exercices.toucheOrdre')}</span>
         {/each}
       </div>
       <div class="tiles">
-        {#each ex.tiles as t, k}
-          <button class="tile" lang="ro" disabled={placed.includes(k) || !!verdict} onclick={() => (placed = [...placed, k])}>{t}</button>
+        {#each ex.tiles as tile, k}
+          <button class="tile" lang="ro" disabled={placed.includes(k) || !!verdict} onclick={() => (placed = [...placed, k])}>{tile}</button>
         {/each}
       </div>
     {:else}
-      <div class="choices" role="radiogroup" aria-label="Propositions">
+      <div class="choices" role="radiogroup" aria-label={t('exercices.propositions')}>
         {#each ex.choices as c, k}
           <button role="radio" aria-checked={picked === k} class="choice" lang={ex.kind === 'ecoute' ? undefined : 'ro'}
             class:sel={picked === k && !verdict} class:ok={!!verdict && k === ex.answerIndex} class:ko={verdict === 'faux' && picked === k}
@@ -240,17 +241,17 @@
 
     {#if verdict}
       <div class="feedback {title?.tone ?? verdict}" role="status">
-        <span class="v-title" lang={title?.lang}>{verdict === 'faux' && ex.kind === 'paires' ? 'Toutes trouvées' : (title?.text ?? '')}</span>
+        <span class="v-title" lang={title?.lang}>{verdict === 'faux' && ex.kind === 'paires' ? t('exercices.toutesTrouvees') : (title?.text ?? '')}</span>
         {#if verdict === 'faux' && ex.kind !== 'paires'}
-          <span class="small13">Réponse : <b lang="ro">{expected(ex)}</b></span>
+          <span class="small13">{t('exercices.reponse')} <b lang="ro">{expected(ex)}</b></span>
         {/if}
         {#if ex.kind === 'paires' && verdict === 'faux'}
-          <span class="small13 muted">Les mots ratés reviendront bientôt dans tes révisions.</span>
+          <span class="small13 muted">{t('exercices.ratesReviennent')}</span>
         {/if}
-        <button class="btn block big-btn" onclick={next}>Continuer</button>
+        <button class="btn block big-btn" onclick={next}>{t('exercices.continuer')}</button>
       </div>
     {:else if ex.kind !== 'paires'}
-      <button class="btn block big-btn" disabled={!ready} onclick={validate}>Valider</button>
+      <button class="btn block big-btn" disabled={!ready} onclick={validate}>{t('exercices.valider')}</button>
     {/if}
   </section>
 {/if}
