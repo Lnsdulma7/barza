@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.100.0 — 2026-12-21
+
+Storklang v2, étape 23 : le coffre, la barre d'objets, la fenêtre « Pimenter » et le sablier lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/objets.ts`
+- Même texte qu'avant ; pas comparé dans le navigateur (il faut un sac garni), relu ligne à ligne. Seul écart : l'étiquette du sablier accorde « seconde » à 0 et 1
+- Les noms et effets des objets restent au moteur (PR « messages du moteur »)
+
 ## 0.99.0 — 2026-12-21
 
 Storklang v2, étape 22 : le barème d'XP, le combo, le gel et la fenêtre d'objectif lisent leurs textes dans le catalogue.

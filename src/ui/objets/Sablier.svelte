@@ -1,6 +1,7 @@
 <script lang="ts">
   // N3 / N4 · Sablier (v0.16.3) : barre de temps de la question affichée. Lit le chrono de la note (voix exclue) ;
   // à zéro, appelle `onexpire` une seule fois par question.
+  import { t } from '../../i18n'
   import { onDestroy } from 'svelte'
   import { chrono } from '../../engine/chrono'
   import { look } from '../skins/store'
@@ -36,8 +37,8 @@
 
 <div class="sab" class:low>
   <img src={$look('sablier')} alt="" width="22" height="22" />
-  <div class="track" role="timer" aria-label="{secs} secondes restantes"><div class="fill" style:width="{pct}%"></div></div>
-  <b>{secs} s</b>
+  <div class="track" role="timer" aria-label={t('sablier.aria', { n: secs })}><div class="fill" style:width="{pct}%"></div></div>
+  <b>{t('sablier.secs', { n: secs })}</b>
 </div>
 
 <style>
