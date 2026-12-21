@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { tx } from '../../engine/langs'
   // L3-L6 · Lecteur d'histoire (lot 18, VALIDÉ sur recos) : récit en Literata + bulles des alliés, page par page ;
   // écoute de la page (vitesse 1× ou 0,8×), français à la demande, mot touché = fiche et ajout aux révisions ;
   // puis 4 questions de compréhension et bilan (XP sur les bonnes réponses, lei à la 1re lecture, mots à ajouter).
@@ -317,7 +318,7 @@
           <span class="label">Forme de base</span>
           <span lang="ro"><b>{it.ro}</b></span>
           <span class="muted s13">{frNb(it.fr)}</span>
-          {#if it.md}<span class="s12"><b class="mdtag">MD</b> {it.md.note}</span>{/if}
+          {#if it.region}<span class="s12"><b class="mdtag">MD</b> {tx(it.region.note)}</span>{/if}
         </div>
         {@const st = states.get(it.id) ?? 'aucune'}
         {#if st === 'apprise'}

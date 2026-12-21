@@ -1,4 +1,5 @@
 // Signaux de faiblesse des 7 derniers jours, pour les pages de suggestion (engine/suggestions.ts). Lecture seule.
+import { tx } from '../engine/langs'
 import { indexGrammar, recentMisses } from '../engine/grammar'
 import { TENSE_BY_ID } from '../engine/conj'
 import { indexItems, themeOf } from '../engine/packs'
@@ -19,7 +20,7 @@ export async function loadSignals(now = new Date(), base = db): Promise<Signal[]
   const out: Signal[] = []
 
   const idx = indexGrammar(data)
-  const title = new Map(idx.lessons.map((l) => [l.id, l.title]))
+  const title = new Map(idx.lessons.map((l) => [l.id, tx(l.title)]))
   const g = gramSignal(recentMisses(attempts, idx, from), (id) => title.get(id))
   if (g) out.push(g)
 

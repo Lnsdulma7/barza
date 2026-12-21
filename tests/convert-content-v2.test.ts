@@ -1,0 +1,70 @@
+// Format de contenu 2 : la conversion ne perd, ne change et ne déplace aucun texte.
+import { describe, expect, it } from 'vitest'
+import { readdirSync, readFileSync } from 'node:fs'
+import { join } from 'node:path'
+import { convertPack, packFiles } from '../scripts/convert-content-v2'
+import { tx } from '../src/engine/langs'
+
+type Json = Record<string, any> // contenu JSON brut
+const read = (f: string): Json => JSON.parse(readFileSync(f, 'utf8'))
+const V1 = 'tests/fixtures/content-v1'
+const isLoc = (v: unknown): v is Record<string, string> => !!v && typeof v === 'object' && !Array.isArray(v) && Object.keys(v).every((k) => k === 'fr')
+
+/** Remet un pack converti dans la forme du format 1 (inverse de convertPack) pour comparer au fichier d'origine. */
+function backToV1(v: unknown, key = ''): unknown {
+  if (Array.isArray(v)) return v.map((x) => backToV1(x))
+  if (!v || typeof v !== 'object') return v
+  const o = v as Json
+  const out: Json = {}
+  for (const [k, x] of Object.entries(o)) {
+    if (k === 'region') out.md = { note: tx(x.note, 'fr') }
+    else if (k === 'lang' || k === 'sources') continue
+    else out[k] = isLoc(x) && k !== 'nodes' && k !== 'accept' && k !== 'forms' ? tx(x, 'fr') : backToV1(x, k)
+  }
+  void key
+  return out
+}
+
+describe('conversion du contenu au format 2', () => {
+  for (const f of readdirSync(V1)) {
+    it(`${f} : chaque texte est retrouvé à l'identique après la conversion`, () => {
+      const before = read(join(V1, f))
+      const after = convertPack(before)
+      expect(after.formatVersion).toBe(2)
+      expect(after.lang).toBe('ro')
+      expect(after.sources).toEqual(['fr'])
+      const back = backToV1(after) as Json
+      const original = { ...before, $schema: after.$schema }
+      back.formatVersion = 1
+      expect(back).toEqual(JSON.parse(JSON.stringify(original)))
+    })
+  }
+
+  it('est idempotent', () => {
+    const once = convertPack(read(join(V1, 'fete.martisor.json')))
+    expect(convertPack(once)).toBe(once)
+  })
+
+  it('les fichiers du dépôt sont ceux que produit le convertisseur', () => {
+    const fixtures = new Map(readdirSync(V1).map((f) => [f, read(join(V1, f))]))
+    for (const f of packFiles()) {
+      const name = f.split('/').pop()!
+      if (fixtures.has(name)) expect(read(f), f).toEqual(convertPack(fixtures.get(name)!))
+      expect(read(f).formatVersion, f).toBe(2)
+    }
+  })
+
+  it('region remplace md, et les consignes, leçons et exercices sont par langue', () => {
+    const p = read('content/packs/core.b1.grammaire-1.json')
+    const lesson = p.items.find((i: Json) => i.type === 'lesson')
+    expect(lesson.title).toEqual({ fr: expect.any(String) })
+    expect(lesson.steps[0].body).toEqual({ fr: expect.any(String) })
+    const ex = p.items.find((i: Json) => i.type === 'exercise')
+    expect(ex.explain).toEqual({ fr: expect.any(String) })
+    const famille = read('content/packs/core.b1.famille-quotidien.json')
+    const md = famille.items.find((i: Json) => i.region)
+    expect(md.region.code).toBe('md')
+    expect(md).not.toHaveProperty('md')
+    expect(typeof md.fr).toBe('string') // la traduction d'un mot reste un champ frère
+  })
+})

@@ -1,10 +1,16 @@
 {
-  "$schema": "../schema/pack-1.schema.json",
-  "formatVersion": 1,
+  "$schema": "../schema/pack-2.schema.json",
+  "formatVersion": 2,
+  "lang": "ro",
+  "sources": [
+    "fr"
+  ],
   "pack": {
     "id": "fete.paste",
     "version": "1.0.0",
-    "title": "Fête : Paștele (Pâques orthodoxe)",
+    "title": {
+      "fr": "Fête : Paștele (Pâques orthodoxe)"
+    },
     "level": "B1",
     "tags": [
       "theme:fete-paste"
@@ -27,8 +33,12 @@
         "theme:fete-paste"
       ],
       "fr": "Paștele, la Pâques orthodoxe",
-      "title": "Paștele, la Pâques orthodoxe",
-      "body": "Pâques est la plus grande fête de l’année. Pendant la **Săptămâna Mare** (semaine sainte), on fait le ménage, on peint les **ouă roșii** (œufs rouges) et on cuit la **pască**, une brioche ronde souvent garnie de fromage blanc, ainsi que des cozonaci.\n\nLa nuit de samedi à dimanche, on va à l’église avec un **coș** (panier) garni de pască, d’œufs, de sel et de vin, que le prêtre bénit, et l’on rapporte la **Lumina**, la flamme de la Résurrection. Le dimanche, on se salue par « Hristos a înviat! » et l’on répond « Adevărat a înviat! ». À table, on **ciocnește ouăle** : celui dont l’œuf reste intact a gagné.",
+      "title": {
+        "fr": "Paștele, la Pâques orthodoxe"
+      },
+      "body": {
+        "fr": "Pâques est la plus grande fête de l’année. Pendant la **Săptămâna Mare** (semaine sainte), on fait le ménage, on peint les **ouă roșii** (œufs rouges) et on cuit la **pască**, une brioche ronde souvent garnie de fromage blanc, ainsi que des cozonaci.\n\nLa nuit de samedi à dimanche, on va à l’église avec un **coș** (panier) garni de pască, d’œufs, de sel et de vin, que le prêtre bénit, et l’on rapporte la **Lumina**, la flamme de la Résurrection. Le dimanche, on se salue par « Hristos a înviat! » et l’on répond « Adevărat a înviat! ». À table, on **ciocnește ouăle** : celui dont l’œuf reste intact a gagné."
+      },
       "vocab": [
         "voc.fete-paste.paste",
         "voc.fete-paste.pasca",
@@ -50,8 +60,11 @@
         "exp.fete-paste.paste-fericit",
         "exp.fete-paste.sarbatori-luminoase"
       ],
-      "md": {
-        "note": "En Moldavie, la flamme de Jérusalem arrive en avion à Chișinău le samedi soir, puis elle est distribuée dans les églises de tout le pays."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "En Moldavie, la flamme de Jérusalem arrive en avion à Chișinău le samedi soir, puis elle est distribuée dans les églises de tout le pays."
+        }
       },
       "review": {
         "status": "ok"
@@ -66,8 +79,11 @@
       ],
       "ro": "Paște",
       "fr": "Pâques",
-      "md": {
-        "note": "En Moldavie on dit très souvent « de Paști » et « Paști fericit! »."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "En Moldavie on dit très souvent « de Paști » et « Paști fericit! »."
+        }
       },
       "review": {
         "status": "natif-requis"

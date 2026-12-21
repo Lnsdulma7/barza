@@ -1,10 +1,16 @@
 {
-  "$schema": "../schema/pack-1.schema.json",
-  "formatVersion": 1,
+  "$schema": "../schema/pack-2.schema.json",
+  "formatVersion": 2,
+  "lang": "ro",
+  "sources": [
+    "fr"
+  ],
   "pack": {
     "id": "fete.craciun-vechi",
     "version": "1.0.0",
-    "title": "Fête : Crăciunul pe stil vechi (7 janvier)",
+    "title": {
+      "fr": "Fête : Crăciunul pe stil vechi (7 janvier)"
+    },
     "level": "B1",
     "tags": [
       "theme:fete-craciun-vechi"
@@ -27,8 +33,12 @@
         "theme:fete-craciun-vechi"
       ],
       "fr": "Le Noël « sur le vieux style »",
-      "title": "Le Noël « sur le vieux style »",
-      "body": "La Métropole de Moldavie, l’Église orthodoxe majoritaire, suit l’ancien calendrier, le **stil vechi** : Noël y tombe le 7 janvier, et les 7 et 8 janvier sont fériés.\n\nAvant Noël, beaucoup de familles font le **post** (le jeûne) pendant quarante jours : ni viande, ni lait, ni œufs (le poisson est permis certains jours). Le soir du 6 janvier, on dresse une table **de post**, puis le 7 on va à la **slujbă** (l’office) et on retrouve les plats **de dulce**. Les garçons **umblă cu steaua**, l’étoile en papier, et on joue parfois encore, surtout à l’école, le **Vicleim**, une petite pièce sur la naissance du Christ.",
+      "title": {
+        "fr": "Le Noël « sur le vieux style »"
+      },
+      "body": {
+        "fr": "La Métropole de Moldavie, l’Église orthodoxe majoritaire, suit l’ancien calendrier, le **stil vechi** : Noël y tombe le 7 janvier, et les 7 et 8 janvier sont fériés.\n\nAvant Noël, beaucoup de familles font le **post** (le jeûne) pendant quarante jours : ni viande, ni lait, ni œufs (le poisson est permis certains jours). Le soir du 6 janvier, on dresse une table **de post**, puis le 7 on va à la **slujbă** (l’office) et on retrouve les plats **de dulce**. Les garçons **umblă cu steaua**, l’étoile en papier, et on joue parfois encore, surtout à l’école, le **Vicleim**, une petite pièce sur la naissance du Christ."
+      },
       "vocab": [
         "voc.fete-craciun-vechi.stil-vechi",
         "voc.fete-craciun-vechi.stil-nou",
@@ -66,8 +76,11 @@
       ],
       "ro": "stil vechi",
       "fr": "ancien calendrier (julien)",
-      "md": {
-        "note": "« Pe stil vechi » / « pe stil nou » s’entend tous les jours en Moldavie pour les fêtes religieuses ; en Roumanie, presque tout le monde suit le nouveau calendrier."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "« Pe stil vechi » / « pe stil nou » s’entend tous les jours en Moldavie pour les fêtes religieuses ; en Roumanie, presque tout le monde suit le nouveau calendrier."
+        }
       },
       "review": {
         "status": "natif-requis"
@@ -216,8 +229,11 @@
       ],
       "ro": "de dulce",
       "fr": "gras (avec viande, lait, œufs)",
-      "md": {
-        "note": "« De dulce » est l’usage courant en Moldavie ; « de frupt » s’entend surtout en Roumanie."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "« De dulce » est l’usage courant en Moldavie ; « de frupt » s’entend surtout en Roumanie."
+        }
       },
       "review": {
         "status": "natif-requis"
@@ -412,8 +428,11 @@
       ],
       "ro": "uzvar",
       "fr": "compote de fruits secs",
-      "md": {
-        "note": "Mot venu de l’ukrainien, très courant en Moldavie pour la compote de fruits secs servie aux fêtes. En Roumanie, on dirait « compot de fructe uscate »."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "Mot venu de l’ukrainien, très courant en Moldavie pour la compote de fruits secs servie aux fêtes. En Roumanie, on dirait « compot de fructe uscate »."
+        }
       },
       "review": {
         "status": "natif-requis"
@@ -563,8 +582,11 @@
       ],
       "ro": "Sărbătoare fericită!",
       "fr": "Bonne fête ! (vœu pour une fête religieuse)",
-      "md": {
-        "note": "À l’oral, en Moldavie, on entend très souvent « Cu sărbătoarea! » (calque du russe « С праздником »), à comprendre mais à éviter à l’écrit."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "À l’oral, en Moldavie, on entend très souvent « Cu sărbătoarea! » (calque du russe « С праздником »), à comprendre mais à éviter à l’écrit."
+        }
       },
       "review": {
         "status": "natif-requis"

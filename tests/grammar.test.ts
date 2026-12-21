@@ -1,3 +1,4 @@
+import { tx } from '../src/engine/langs'
 import { describe, expect, it } from 'vitest'
 import pack from '../content/packs/core.b1.grammaire-1.json'
 import type { ExerciseItem, LessonItem, Pack } from '../src/engine/content-types'
@@ -153,7 +154,7 @@ describe('markdown des leçons', () => {
   })
   it('extrait les tableaux pour le mémo', () => {
     const lesson = idx.lessonById.get('gram.pronoms.combinaisons')!
-    expect([lesson.body, ...(lesson.steps ?? []).map((s) => s.body)].flatMap(markdownTables)).toHaveLength(3)
+    expect([tx(lesson.body), ...(lesson.steps ?? []).map((s) => tx(s.body))].flatMap(markdownTables)).toHaveLength(3)
   })
   it('rend gras dans italique (***mot** suite*)', () => {
     // Dans l'italique (roumain), le trait d'union devient insécable : « dat-o » ne se coupe pas.

@@ -1,10 +1,16 @@
 {
-  "$schema": "../schema/pack-1.schema.json",
-  "formatVersion": 1,
+  "$schema": "../schema/pack-2.schema.json",
+  "formatVersion": 2,
+  "lang": "ro",
+  "sources": [
+    "fr"
+  ],
   "pack": {
     "id": "fete.blajini",
     "version": "1.0.0",
-    "title": "Fête : Paștele Blajinilor",
+    "title": {
+      "fr": "Fête : Paștele Blajinilor"
+    },
     "level": "B1",
     "tags": [
       "theme:fete-blajini"
@@ -27,8 +33,12 @@
         "theme:fete-blajini"
       ],
       "fr": "Paștele Blajinilor, la Pâques des défunts",
-      "title": "Paștele Blajinilor, la Pâques des défunts",
-      "body": "Le lundi qui suit le dimanche de saint Thomas, huit jours après Pâques, on fête les **Blajini** : c’est la « Pâques des défunts », jour férié en Moldavie. Les familles se rendent au **cimitir** (cimetière), nettoient les **morminte** (tombes), allument des **lumânări** et y déposent des œufs rouges, des colaci et des bonbons.\n\nOn donne de la **pomană** (offrande en mémoire des défunts) aux voisins, aux enfants et aux passants, « de sufletul » (pour l’âme) du défunt ; on répond « Bogdaproste » ou « Dumnezeu să-l ierte ». Souvent, la famille partage un repas près des tombes. Dans les croyances populaires, les Blajini sont aussi des êtres doux et paisibles qui vivent au bout du monde, au bord des eaux.",
+      "title": {
+        "fr": "Paștele Blajinilor, la Pâques des défunts"
+      },
+      "body": {
+        "fr": "Le lundi qui suit le dimanche de saint Thomas, huit jours après Pâques, on fête les **Blajini** : c’est la « Pâques des défunts », jour férié en Moldavie. Les familles se rendent au **cimitir** (cimetière), nettoient les **morminte** (tombes), allument des **lumânări** et y déposent des œufs rouges, des colaci et des bonbons.\n\nOn donne de la **pomană** (offrande en mémoire des défunts) aux voisins, aux enfants et aux passants, « de sufletul » (pour l’âme) du défunt ; on répond « Bogdaproste » ou « Dumnezeu să-l ierte ». Souvent, la famille partage un repas près des tombes. Dans les croyances populaires, les Blajini sont aussi des êtres doux et paisibles qui vivent au bout du monde, au bord des eaux."
+      },
       "vocab": [
         "voc.fete-blajini.blajini",
         "voc.fete-blajini.blajin",
@@ -48,8 +58,11 @@
         "exp.fete-blajini.dumnezeu-sa-l-ierte",
         "exp.fete-blajini.odihneasca-se-in-pace"
       ],
-      "md": {
-        "note": "C’est l’une des fêtes les plus moldaves : en Roumanie, elle n’est pas fériée et elle est moins suivie."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "C’est l’une des fêtes les plus moldaves : en Roumanie, elle n’est pas fériée et elle est moins suivie."
+        }
       },
       "review": {
         "status": "ok"
@@ -324,8 +337,11 @@
       ],
       "ro": "ștergar",
       "fr": "linge brodé (rituel)",
-      "md": {
-        "note": "« Ștergar » est le mot moldave du linge brodé rituel ; « prosop » est la serviette de tous les jours."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "« Ștergar » est le mot moldave du linge brodé rituel ; « prosop » est la serviette de tous les jours."
+        }
       },
       "review": {
         "status": "natif-requis"
@@ -425,13 +441,18 @@
       ],
       "ro": "Bogdaproste!",
       "fr": "Merci, paix à son âme ! (en recevant une pomană)",
-      "md": {
-        "note": "Mot d’origine slave, bien vivant en Moldavie chez les aînés et à la campagne (enterrements, pomană)."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "Mot d’origine slave, bien vivant en Moldavie chez les aînés et à la campagne (enterrements, pomană)."
+        }
       },
       "review": {
         "status": "natif-requis"
       },
-      "literal": "que Dieu pardonne (slavon « Bog da prosti »)",
+      "literal": {
+        "fr": "que Dieu pardonne (slavon « Bog da prosti »)"
+      },
       "examples": [
         {
           "ro": "— E de sufletul bunicii. — Bogdaproste, Dumnezeu s-o ierte!",
@@ -451,7 +472,9 @@
       "review": {
         "status": "ok"
       },
-      "literal": "que Dieu lui pardonne",
+      "literal": {
+        "fr": "que Dieu lui pardonne"
+      },
       "examples": [
         {
           "ro": "Bunelul tău era un om bun, Dumnezeu să-l ierte!",

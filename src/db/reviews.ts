@@ -15,7 +15,7 @@ export async function syncEmbeddedPacks(packs: Pack[], base: BarzaDB = db, now =
   await base.transaction('rw', [base.packs, base.cards], async () => {
     for (const pack of packs) {
       const installed = await base.packs.get(pack.pack.id)
-      if (!installed || compareSemver(pack.pack.version, installed.version) !== 0 || installed.source !== 'embarqué') {
+      if (!installed || compareSemver(pack.pack.version, installed.version) !== 0 || installed.source !== 'embarqué' || installed.data?.formatVersion !== pack.formatVersion) {
         if (installed?.source === 'importé' && compareSemver(installed.version, pack.pack.version) > 0) continue
         await base.packs.put({ id: pack.pack.id, version: pack.pack.version, source: 'embarqué', installedAt: now, data: pack })
       }

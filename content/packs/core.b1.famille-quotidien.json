@@ -1,10 +1,16 @@
 {
-  "$schema": "../schema/pack-1.schema.json",
-  "formatVersion": 1,
+  "$schema": "../schema/pack-2.schema.json",
+  "formatVersion": 2,
+  "lang": "ro",
+  "sources": [
+    "fr"
+  ],
   "pack": {
     "id": "core.b1.famille-quotidien",
     "version": "1.2.1",
-    "title": "Famille et quotidien",
+    "title": {
+      "fr": "Famille et quotidien"
+    },
     "level": "B1",
     "tags": [
       "theme:famille",
@@ -386,7 +392,9 @@
       "alt": [
         {
           "ro": "verișor",
-          "note": "Diminutif affectueux de « văr », très courant à l'oral (pl. verișori)."
+          "note": {
+            "fr": "Diminutif affectueux de « văr », très courant à l'oral (pl. verișori)."
+          }
         }
       ]
     },
@@ -422,7 +430,9 @@
       "alt": [
         {
           "ro": "vară",
-          "note": "Forme standard du dictionnaire (art. vara, pl. vere), plus rare à l'oral et ambiguë avec vară « été »."
+          "note": {
+            "fr": "Forme standard du dictionnaire (art. vara, pl. vere), plus rare à l'oral et ambiguë avec vară « été »."
+          }
         }
       ]
     },
@@ -487,8 +497,11 @@
       ],
       "ro": "bunel",
       "fr": "grand-père (au pluriel : les grands-parents)",
-      "md": {
-        "note": "En Moldavie, « bunel » (grand-père) et « buneii » (les grands-parents) sont l'usage courant. En Roumanie, on dit « bunic » et « bunicii ». « Bunică » (grand-mère) est commun aux deux."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "En Moldavie, « bunel » (grand-père) et « buneii » (les grands-parents) sont l'usage courant. En Roumanie, on dit « bunic » et « bunicii ». « Bunică » (grand-mère) est commun aux deux."
+        }
       },
       "review": {
         "status": "natif-requis"
@@ -535,7 +548,9 @@
       "alt": [
         {
           "ro": "tanti",
-          "note": "Familier, invariable ; sert aussi à appeler une femme plus âgée (« tanti Ileana »)."
+          "note": {
+            "fr": "Familier, invariable ; sert aussi à appeler une femme plus âgée (« tanti Ileana »)."
+          }
         }
       ]
     },
@@ -646,7 +661,9 @@
       "alt": [
         {
           "ro": "bărbat",
-          "note": "À l'oral, « bărbatul meu » = mon mari (populaire)."
+          "note": {
+            "fr": "À l'oral, « bărbatul meu » = mon mari (populaire)."
+          }
         }
       ]
     },
@@ -679,7 +696,9 @@
       "alt": [
         {
           "ro": "nevastă",
-          "note": "Très courant à l'oral (« nevasta mea »), un peu populaire ; soție reste la forme neutre."
+          "note": {
+            "fr": "Très courant à l'oral (« nevasta mea »), un peu populaire ; soție reste la forme neutre."
+          }
         }
       ]
     },
@@ -951,7 +970,9 @@
       "review": {
         "status": "ok"
       },
-      "literal": "Qu'il/elle vous vive !",
+      "literal": {
+        "fr": "Qu'il/elle vous vive !"
+      },
       "examples": [
         {
           "ro": "Ați avut o fetiță? Să vă trăiască!",
@@ -971,7 +992,9 @@
       "review": {
         "status": "ok"
       },
-      "literal": "Une maison de pierre !",
+      "literal": {
+        "fr": "Une maison de pierre !"
+      },
       "examples": [
         {
           "ro": "Vă dorim casă de piatră și mulți copii!",
@@ -1096,7 +1119,9 @@
       "review": {
         "status": "ok"
       },
-      "literal": "Avec affection !",
+      "literal": {
+        "fr": "Avec affection !"
+      },
       "examples": [
         {
           "ro": "— Mulțumesc pentru cadou! — Cu drag!",
@@ -1135,7 +1160,9 @@
       "review": {
         "status": "ok"
       },
-      "literal": "Ne vous fâchez pas…",
+      "literal": {
+        "fr": "Ne vous fâchez pas…"
+      },
       "examples": [
         {
           "ro": "Nu vă supărați, unde e stația de troleibuz?",
@@ -1292,13 +1319,18 @@
       ],
       "ro": "Să fiți sănătoși!",
       "fr": "Merci ! ; portez-vous bien ! (remerciement ou au revoir chaleureux)",
-      "md": {
-        "note": "Très fréquent en Moldavie pour remercier ou prendre congé, surtout avec les aînés. Compris et employé aussi en Roumanie."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "Très fréquent en Moldavie pour remercier ou prendre congé, surtout avec les aînés. Compris et employé aussi en Roumanie."
+        }
       },
       "review": {
         "status": "natif-requis"
       },
-      "literal": "Soyez en bonne santé !",
+      "literal": {
+        "fr": "Soyez en bonne santé !"
+      },
       "examples": [
         {
           "ro": "Mulțumim pentru masă, să fiți sănătoși!",
@@ -1335,14 +1367,19 @@
       ],
       "ro": "Noroc!",
       "fr": "Salut ! ; santé ! (en trinquant)",
-      "md": {
-        "note": "En Moldavie, « Noroc ! » sert couramment de salut familier, pour dire bonjour comme au revoir. En Roumanie, il sert surtout à trinquer."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "En Moldavie, « Noroc ! » sert couramment de salut familier, pour dire bonjour comme au revoir. En Roumanie, il sert surtout à trinquer."
+        }
       },
       "review": {
         "status": "natif-requis"
       },
       "register": "familier",
-      "literal": "Chance !",
+      "literal": {
+        "fr": "Chance !"
+      },
       "examples": [
         {
           "ro": "Noroc, Ioane! Ce mai faci?",
@@ -1366,7 +1403,9 @@
       "review": {
         "status": "ok"
       },
-      "literal": "Santé !",
+      "literal": {
+        "fr": "Santé !"
+      },
       "examples": [
         {
           "ro": "— Hapciu! — Sănătate! — Mulțumesc.",
@@ -1386,7 +1425,9 @@
       "review": {
         "status": "ok"
       },
-      "literal": "À beaucoup d'années !",
+      "literal": {
+        "fr": "À beaucoup d'années !"
+      },
       "examples": [
         {
           "ro": "La mulți ani, mamă! Să ne trăiești!",
@@ -1463,7 +1504,9 @@
       "review": {
         "status": "ok"
       },
-      "literal": "Que nous n'entendions que du bien !",
+      "literal": {
+        "fr": "Que nous n'entendions que du bien !"
+      },
       "examples": [
         {
           "ro": "Pe curând și să auzim numai de bine!",
@@ -1568,7 +1611,9 @@
       "alt": [
         {
           "ro": "Nu vă faceți griji!",
-          "note": "forme de politesse (vous)"
+          "note": {
+            "fr": "forme de politesse (vous)"
+          }
         }
       ]
     },
@@ -1581,8 +1626,11 @@
       ],
       "ro": "Fiți amabil, …",
       "fr": "Soyez aimable…, s'il vous plaît (pour demander poliment)",
-      "md": {
-        "note": "Très courant en Moldavie pour aborder quelqu'un ou demander un service ; probablement calqué sur le russe « будьте любезны ». La formule existe aussi en Roumanie, mais y paraît plus formelle et plus rare : on dit plutôt « Nu vă supărați… » ou « Vă rog… ». Accord : « amabil » (à un homme), « amabilă » (à une femme)."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "Très courant en Moldavie pour aborder quelqu'un ou demander un service ; probablement calqué sur le russe « будьте любезны ». La formule existe aussi en Roumanie, mais y paraît plus formelle et plus rare : on dit plutôt « Nu vă supărați… » ou « Vă rog… ». Accord : « amabil » (à un homme), « amabilă » (à une femme)."
+        }
       },
       "review": {
         "status": "natif-requis"
@@ -2491,8 +2539,11 @@
       ],
       "ro": "găluște",
       "fr": "sarmale, feuilles farcies (en Moldavie)",
-      "md": {
-        "note": "En République de Moldavie (comme dans la Moldavie roumaine et en Bucovine), « găluște » désigne les sarmale (feuilles de chou ou de vigne farcies). Ailleurs en Roumanie, « găluște » désigne plutôt des boulettes de pâte, comme les « găluște cu prune »."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "En République de Moldavie (comme dans la Moldavie roumaine et en Bucovine), « găluște » désigne les sarmale (feuilles de chou ou de vigne farcies). Ailleurs en Roumanie, « găluște » désigne plutôt des boulettes de pâte, comme les « găluște cu prune »."
+        }
       },
       "review": {
         "status": "natif-requis"
@@ -2518,8 +2569,11 @@
       ],
       "ro": "plăcintă",
       "fr": "galette fine farcie (fromage, chou, pommes de terre…)",
-      "md": {
-        "note": "En Moldavie, la plăcintă est une galette fine et farcie, souvent cuite à la poêle. En Roumanie, le mot désigne plutôt une tourte ou un gâteau cuit au four."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "En Moldavie, la plăcintă est une galette fine et farcie, souvent cuite à la poêle. En Roumanie, le mot désigne plutôt une tourte ou un gâteau cuit au four."
+        }
       },
       "review": {
         "status": "natif-requis"
@@ -2547,8 +2601,11 @@
       ],
       "ro": "zeamă",
       "fr": "soupe de poule aux nouilles maison",
-      "md": {
-        "note": "En Moldavie, « zeamă » (souvent « zeamă de găină ») est la soupe de poule aux nouilles maison, plat très courant, servi aussi aux fêtes et aux mariages. En roumain standard, « zeamă » signifie « jus, bouillon »."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "En Moldavie, « zeamă » (souvent « zeamă de găină ») est la soupe de poule aux nouilles maison, plat très courant, servi aussi aux fêtes et aux mariages. En roumain standard, « zeamă » signifie « jus, bouillon »."
+        }
       },
       "review": {
         "status": "natif-requis"
@@ -2771,7 +2828,9 @@
       "review": {
         "status": "ok"
       },
-      "literal": "Que cela vous soit bénéfique !",
+      "literal": {
+        "fr": "Que cela vous soit bénéfique !"
+      },
       "examples": [
         {
           "ro": "— Mulțumim pentru masă! — Să vă fie de bine!",
@@ -2781,7 +2840,9 @@
       "alt": [
         {
           "ro": "Să-ți fie de bine!",
-          "note": "À une seule personne que l'on tutoie."
+          "note": {
+            "fr": "À une seule personne que l'on tutoie."
+          }
         }
       ]
     },
@@ -3211,8 +3272,11 @@
       ],
       "ro": "pachet",
       "fr": "sachet en plastique (en Moldavie) ; paquet",
-      "md": {
-        "note": "En Moldavie, on dit couramment « pachet » pour le sachet en plastique (influence probable du russe « пакет »). En roumain standard, on dit « pungă » ; « pachet » y signifie « paquet, colis »."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "En Moldavie, on dit couramment « pachet » pour le sachet en plastique (influence probable du russe « пакет »). En roumain standard, on dit « pungă » ; « pachet » y signifie « paquet, colis »."
+        }
       },
       "review": {
         "status": "natif-requis"
@@ -3476,8 +3540,11 @@
       ],
       "ro": "poamă",
       "fr": "raisin (en Moldavie)",
-      "md": {
-        "note": "En Moldavie, on dit couramment « poamă » (collectif, au singulier) pour le raisin ; « struguri » est le terme standard, plus livresque là-bas. En roumain standard, « poamă » signifie « fruit »."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "En Moldavie, on dit couramment « poamă » (collectif, au singulier) pour le raisin ; « struguri » est le terme standard, plus livresque là-bas. En roumain standard, « poamă » signifie « fruit »."
+        }
       },
       "review": {
         "status": "natif-requis"
@@ -3613,8 +3680,11 @@
       ],
       "ro": "pătlăgele roșii",
       "fr": "tomates (en Moldavie)",
-      "md": {
-        "note": "En Moldavie, on entend « pătlăgele roșii » pour les tomates, surtout à la campagne et chez les aînés ; « roșii » (standard) est aussi très courant, notamment à Chișinău."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "En Moldavie, on entend « pătlăgele roșii » pour les tomates, surtout à la campagne et chez les aînés ; « roșii » (standard) est aussi très courant, notamment à Chișinău."
+        }
       },
       "review": {
         "status": "natif-requis"
@@ -3641,8 +3711,11 @@
       ],
       "ro": "pătlăgele vinete",
       "fr": "aubergines (en Moldavie)",
-      "md": {
-        "note": "« Pătlăgele vinete » (aubergines) est courant en Moldavie et dans une partie de la Roumanie ; le standard dit « vinete »."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "« Pătlăgele vinete » (aubergines) est courant en Moldavie et dans une partie de la Roumanie ; le standard dit « vinete »."
+        }
       },
       "review": {
         "status": "natif-requis"
@@ -3746,7 +3819,9 @@
       "review": {
         "status": "ok"
       },
-      "literal": "Combien je vous donne ?",
+      "literal": {
+        "fr": "Combien je vous donne ?"
+      },
       "examples": [
         {
           "ro": "Cât vă dau pentru tot?",
@@ -3847,7 +3922,9 @@
         "note": "Formule de marchandage orale : vérifier qu'elle est naturelle (variante : « Îmi lăsați mai ieftin? »)."
       },
       "register": "familier",
-      "literal": "Vous ne me laissez pas moins cher ?",
+      "literal": {
+        "fr": "Vous ne me laissez pas moins cher ?"
+      },
       "examples": [
         {
           "ro": "Iau două kilograme. Nu-mi lăsați mai ieftin?",
@@ -3885,8 +3962,11 @@
       ],
       "ro": "rutieră",
       "fr": "minibus (marchroutka)",
-      "md": {
-        "note": "Mot courant en Moldavie. En Roumanie, on dit plutôt « microbuz » ou « maxi-taxi ». À l'oral, on entend aussi « marșrutca », du russe."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "Mot courant en Moldavie. En Roumanie, on dit plutôt « microbuz » ou « maxi-taxi ». À l'oral, on entend aussi « marșrutca », du russe."
+        }
       },
       "review": {
         "status": "natif-requis",
@@ -4259,8 +4339,11 @@
       ],
       "ro": "taxatoare",
       "fr": "receveuse (qui vend les tickets à bord)",
-      "md": {
-        "note": "À Chișinău, une receveuse vendait traditionnellement les tickets à bord des trolleybus et des bus ; le paiement électronique progresse, situation actuelle à vérifier. Mot surtout entendu en Moldavie (masculin : taxator)."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "À Chișinău, une receveuse vendait traditionnellement les tickets à bord des trolleybus et des bus ; le paiement électronique progresse, situation actuelle à vérifier. Mot surtout entendu en Moldavie (masculin : taxator)."
+        }
       },
       "review": {
         "status": "natif-requis"
@@ -4658,7 +4741,9 @@
       "alt": [
         {
           "ro": "Ieșiți la următoarea?",
-          "note": "Variante moldave très courante à l'oral (calque du russe « выходите? »), peu employée en Roumanie."
+          "note": {
+            "fr": "Variante moldave très courante à l'oral (calque du russe « выходите? »), peu employée en Roumanie."
+          }
         }
       ]
     },
@@ -4671,8 +4756,11 @@
       ],
       "ro": "Transmiteți, vă rog!",
       "fr": "Faites passer, s'il vous plaît ! (l'argent au chauffeur)",
-      "md": {
-        "note": "Dans les rutiere, on fait passer l'argent de main en main jusqu'au chauffeur. Usage typiquement moldave, probablement calqué sur le russe « передайте »."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "Dans les rutiere, on fait passer l'argent de main en main jusqu'au chauffeur. Usage typiquement moldave, probablement calqué sur le russe « передайте »."
+        }
       },
       "review": {
         "status": "natif-requis"

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { tx } from '../../engine/langs'
   // R0 · Réviser en « escalier » (choisi par Léo le 2026-12-19, planche « Réviser et Apprendre ») :
   // 3 marches (cartes du jour, leçon à revoir, quiz mélangé), seule la marche du moment est dépliée.
   // Les outils passent dessous en 3 tuiles ; la prévision des 7 jours reste dans Calendrier.
@@ -56,7 +57,7 @@
       },
       {
         title: dueLessons.length > 1 ? `${dueLessons.length} leçons à revoir` : 'Une leçon à revoir',
-        sub: lesson ? `${lesson.title.split(' : ')[0]} · 3 exercices` : '',
+        sub: lesson ? `${tx(lesson.title).split(' : ')[0]} · 3 exercices` : '',
         doneSub: 'Aucune leçon à revoir',
         done: !lesson,
         body: lessonBody,
@@ -123,7 +124,7 @@
 
 {#snippet lessonBody()}
   {#if dueLessons[0]}
-    <p class="lt">{dueLessons[0].title}</p>
+    <p class="lt">{tx(dueLessons[0].title)}</p>
     {#if dueLessons[0].teaser}<p lang="ro" class="ro">{dueLessons[0].teaser}</p>{/if}
   {/if}
 {/snippet}

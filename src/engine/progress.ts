@@ -1,6 +1,7 @@
 // Progression (M0 à M3) : statistiques, journal d'erreurs regroupé, objectifs CECR « je peux… ».
 // Logique pure, testée dans tests/progress.test.ts.
 import type { CefrLevel } from './content-types'
+import { tx } from './langs'
 import { itemStatus } from './cards-list'
 import type { GrammarIndex } from './grammar'
 import type { CardItem } from './packs'
@@ -283,7 +284,7 @@ export function groupErrors(attempts: AttemptLike[], items: Map<string, CardItem
       // Exercice de grammaire : regroupé par leçon (les diacritiques gardent leur propre groupe).
       const c: Omit<ErrorGroup, 'count' | 'examples' | 'itemIds' | 'lastAt'> = v === 'presque'
         ? { id: 'diacritiques', label: 'Diacritiques (ă, â, î, ș, ț)', nature: 'diacritiques', kinds: ['taper', 'trous'] }
-        : { id: `lecon:${lesson.id}`, label: lesson.title, nature: 'grammaire', kinds: [], lessonId: lesson.id }
+        : { id: `lecon:${lesson.id}`, label: tx(lesson.title), nature: 'grammaire', kinds: [], lessonId: lesson.id }
       const g = groups.get(c.id) ?? { ...c, count: 0, examples: [], itemIds: [], lastAt: a.at }
       g.count++
       const right = a.expected

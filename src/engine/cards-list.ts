@@ -1,6 +1,7 @@
 // Mes cartes (R3/R4) : état des cartes, liste filtrable, historique. Logique pure, testée dans tests/cards-list.test.ts.
 // Une ligne = un mot ou une expression ; ses cartes (RO→FR, et FR→RO si débloquée) sont regroupées.
 import type { CefrLevel, Pack } from './content-types'
+import { tx } from './langs'
 import { isCardItem, type CardItem } from './packs'
 import { stripDiacritics } from './quiz'
 import { isDue, isNew, Rating, State, type Grade, type ReviewLogEntry, type StoredCard } from './srs'
@@ -80,7 +81,7 @@ export function buildRows(packs: Pack[], cards: StoredCard[], now: Date): CardRo
         cards: own,
         status: itemStatus(own, now),
         packId: p.pack.id,
-        packTitle: p.pack.title,
+        packTitle: tx(p.pack.title),
         haystack: stripDiacritics([item.ro, item.fr, ...forms].join(' | ')),
       })
     }

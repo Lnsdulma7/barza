@@ -3,6 +3,7 @@
 import file from '../../content/glossaire/glossaire.json'
 import type { ContentItem } from './content-types'
 import { termKeys } from './markdown'
+import { allTexts } from './langs'
 
 export interface GlossaryTerm {
   titre: string
@@ -21,12 +22,13 @@ export const GLOSSARY: Record<string, GlossaryTerm> = (file as GlossaryFile).ter
 /** Textes Markdown d'une leçon où un renvoi au glossaire est possible. */
 export function lessonTexts(item: ContentItem): string[] {
   if (item.type !== 'lesson') return []
+  // Toutes les langues : un renvoi cassé dans une traduction se voit autant que dans le français.
   return [
-    item.body,
-    item.idea ?? '',
-    item.pitfall ?? '',
-    item.scene?.note ?? '',
-    ...(item.steps ?? []).flatMap((s) => [s.body, s.check?.q ?? '', s.check?.a ?? '']),
+    ...allTexts(item.body),
+    ...allTexts(item.idea),
+    ...allTexts(item.pitfall),
+    ...allTexts(item.scene?.note),
+    ...(item.steps ?? []).flatMap((s) => [...allTexts(s.body), ...allTexts(s.check?.q), ...allTexts(s.check?.a)]),
   ]
 }
 

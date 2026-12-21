@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { tx } from '../../engine/langs'
   // Page « jour de fête » (v0.36, VALIDÉE par Léo le 2026-12-17) : à l'ouverture de l'app, une enveloppe scellée ;
   // on la touche, la carte de vœux sort (K1 brodée, K2 carte postale pour les anniversaires, K3 la troupe pour
   // Crăciun), confettis et musique de fête. Une seule fois par fête (marque « fetevue: » dans la sauvegarde),
@@ -69,7 +70,7 @@
   let quand = $derived(occ ? (fete?.id === 'anniversaire' ? 'Ton jour' : `${late > 0 ? '' : 'Aujourd’hui · '}${dayMonth(occ.date)}`) : '')
   let mots = $derived(fete ? feteItems(fete).filter((i) => i.type === 'vocab' && i.ro !== fete.ro).slice(0, 3) : [])
   let cult = $derived.by(() => {
-    const b = fete ? feteCulture(fete)?.body ?? '' : ''
+    const b = fete ? tx(feteCulture(fete)?.body) : ''
     const s = b.replace(/\*\*/g, '').replace(/\[\[([^\]|]*)(\|[^\]]*)?\]\]/g, '$1').split(/(?<=[.!?])\s/)[0] ?? ''
     return s.length > 170 ? '' : s
   })

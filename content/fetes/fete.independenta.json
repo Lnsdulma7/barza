@@ -1,10 +1,16 @@
 {
-  "$schema": "../schema/pack-1.schema.json",
-  "formatVersion": 1,
+  "$schema": "../schema/pack-2.schema.json",
+  "formatVersion": 2,
+  "lang": "ro",
+  "sources": [
+    "fr"
+  ],
   "pack": {
     "id": "fete.independenta",
     "version": "1.0.0",
-    "title": "Fête : Ziua Independenței (27 août)",
+    "title": {
+      "fr": "Fête : Ziua Independenței (27 août)"
+    },
     "level": "B1",
     "tags": [
       "theme:fete-independenta"
@@ -27,8 +33,12 @@
         "theme:fete-independenta"
       ],
       "fr": "Le 27 août, fête de l’indépendance",
-      "title": "Le 27 août, fête de l’indépendance",
-      "body": "Le 27 août 1991, le Parlement de la République de Moldavie a proclamé l’**independență** du pays, à la fin de l’URSS. C’est la fête nationale : défilé ou cérémonie sur la **Piața Marii Adunări Naționale** à Chișinău, concerts, et le soir des **artificii**.\n\nLe **drapel** (drapeau) est un **tricolor** bleu, jaune, rouge, avec au centre la **stemă** (armoiries) : un aigle qui tient une croix dans son bec, un sceptre et un rameau d’olivier, avec sur son poitrail un écu à tête d’aurochs (**bour**), symbole historique de la Moldavie.",
+      "title": {
+        "fr": "Le 27 août, fête de l’indépendance"
+      },
+      "body": {
+        "fr": "Le 27 août 1991, le Parlement de la République de Moldavie a proclamé l’**independență** du pays, à la fin de l’URSS. C’est la fête nationale : défilé ou cérémonie sur la **Piața Marii Adunări Naționale** à Chișinău, concerts, et le soir des **artificii**.\n\nLe **drapel** (drapeau) est un **tricolor** bleu, jaune, rouge, avec au centre la **stemă** (armoiries) : un aigle qui tient une croix dans son bec, un sceptre et un rameau d’olivier, avec sur son poitrail un écu à tête d’aurochs (**bour**), symbole historique de la Moldavie."
+      },
       "vocab": [
         "voc.fete-independenta.independenta",
         "voc.fete-independenta.independent",
@@ -48,8 +58,11 @@
         "exp.fete-independenta.la-multi-ani-moldova",
         "exp.fete-independenta.ziua-independentei"
       ],
-      "md": {
-        "note": "Le mot « bour » (aurochs) est le même que dans les armoiries anciennes de la principauté de Moldavie, attesté dès le XIVe siècle."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "Le mot « bour » (aurochs) est le même que dans les armoiries anciennes de la principauté de Moldavie, attesté dès le XIVe siècle."
+        }
       },
       "review": {
         "status": "ok"

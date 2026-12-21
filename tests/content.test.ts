@@ -10,6 +10,27 @@ describe('validation du contenu', () => {
     expect(checkPacks([load()])).toEqual([])
   })
 
+  it('refuse un pack au format 1 (à convertir avec scripts/convert-content-v2.ts)', () => {
+    const p = JSON.parse(JSON.stringify(load())) as Record<string, unknown>
+    p.formatVersion = 1
+    expect(checkPacks([p as unknown as Pack]).map((x) => x.message).join()).toMatch(/formatVersion/)
+  })
+
+  it('exige la langue apprise sur chaque mot et les explications dans chaque langue de sources', () => {
+    const p = load()
+    delete (p.items[0] as { ro?: string }).ro
+    p.pack.title = { en: 'Only English' }
+    const msgs = checkPacks([p]).map((x) => x.message).join('\n')
+    expect(msgs).toMatch(/champ « ro »/)
+    expect(msgs).toMatch(/traduction « fr » manquante/)
+  })
+
+  it('applique les règles de chaque langue : cyrillique seul dans un texte russe', () => {
+    const p = load()
+    p.items.push({ type: 'phrase', id: 'exp.ru.test', level: 'A1', tags: [], fr: 'Bonjour', ro: 'Salut', ru: 'Привет hello', examples: [{ ro: 'Salut', fr: 'Bonjour' }] } as never)
+    expect(checkPacks([p]).map((x) => x.message).join()).toMatch(/cyrillique seul/)
+  })
+
   it('bloque les diacritiques à cédille', () => {
     const p = load()
     ;(p.items[0] as { ro: string }).ro = 'şcoală'

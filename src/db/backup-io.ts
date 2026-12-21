@@ -1,7 +1,8 @@
 // Lien entre la base Dexie et le fichier de sauvegarde.
 import Dexie from 'dexie'
 import { buildBackup, parseBackup, type BackupFile } from './backup'
-import { db, type BarzaDB } from './db'
+import { db, type BarzaDB, type InstalledPack } from './db'
+import { convertPack } from '../engine/content-convert'
 
 export async function exportAll(appVersion: string, reason: BackupFile['reason'] = 'manual', base: BarzaDB = db) {
   const data = {
@@ -41,7 +42,8 @@ export async function importAll(text: string, base: BarzaDB = db) {
       await base.achievements.bulkPut(rows('achievements'))
       await base.canDo.bulkPut(rows('canDo'))
       await base.journal.bulkPut(rows('journal'))
-      await base.packs.bulkPut(rows('importedPacks'))
+      // Un pack importé au format 1 (sauvegarde d'avant Storklang) est converti à l'entrée.
+      await base.packs.bulkPut(rows<InstalledPack>('importedPacks').map((p) => ({ ...p, data: convertPack(p.data as never) as never })))
       await base.skills.bulkPut(rows('skills'))
     },
   )

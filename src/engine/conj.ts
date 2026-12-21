@@ -1,6 +1,7 @@
 // Moteur des conjugaisons (C0-C5, boss B1). Logique pure, testée dans tests/conj.test.ts.
 // Les formes viennent toutes des packs (l'app ne conjugue jamais à la volée).
 import type { ExerciseItem, Pack, VerbItem } from './content-types'
+import { tx } from './langs'
 import { gradeText, normalize, shuffle, type Rng, type Verdict } from './quiz'
 import { isMastered, isSkillDue, skillId, Rating, type Skill } from './skills'
 import type { Grade } from 'ts-fsrs'
@@ -280,7 +281,7 @@ export function choiceQuestion(ex: ExerciseItem, rng: Rng): ChoiceQuestion {
     options: mixed.map(cap),
     answerIndex: mixed.indexOf(accepted[0]),
     accepted,
-    explain: ex.explain,
+    explain: ex.explain ? tx(ex.explain) : undefined,
   }
 }
 

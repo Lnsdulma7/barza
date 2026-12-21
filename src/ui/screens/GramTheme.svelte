@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { tx } from '../../engine/langs'
   import PixIco from '../progress/PixIco.svelte'
   // G1 · Thème de grammaire (maquette validée le 2026-12-09) : leçons du thème et leur état.
   import { liveQuery } from 'dexie'
@@ -51,7 +52,7 @@
           <span class="ring" aria-hidden="true" style:--deg="{p.score * 360}deg" class:due={p.state === 'arevoir'}><span>{i + 1}</span></span>
         {/if}
         <span class="grow">
-          <span class="t">{lesson.title}</span>
+          <span class="t">{tx(lesson.title)}</span>
           {#if lesson.teaser}<span lang="ro" class="teaser muted">{lesson.teaser}</span>{/if}
           <span class="badges"><span class="badge">{lesson.level}</span><span class="badge {s.tone}">{s.label}{p.state === 'encours' ? ` · ${Math.round(p.score * 100)} %` : ''}</span></span>
         </span>

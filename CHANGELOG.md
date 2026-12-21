@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.68.0 — 2026-12-21
+
+Storklang v1, étape 2 : le contenu des packs passe au format 2, prêt pour 7 langues (rien ne change à l'écran).
+
+- Les 19 packs (grammaire, conjugaisons, famille, histoires, 15 fêtes, jeu d'exemple) portent leur langue apprise (`lang`) et les langues de leurs explications (`sources`)
+- Les textes en français seul (titres, leçons, pas à pas, consignes, explications, notes d'usage) sont rangés par langue : `{ "fr": "…" }` ; aucun texte n'est modifié ni déplacé ailleurs, un test le prouve sur 3 vrais packs
+- « MD » devient une variante régionale (`region`) ; niveaux A1, A2 et C2 acceptés
+- Le code lit les textes par langue avec secours (langue demandée, puis anglais, puis français) ; la langue de l'interface vient des réglages (français par défaut)
+- Contrôles par langue à chaque build : explications présentes dans chaque langue annoncée, mot dans la langue apprise, cédille roumaine interdite, cyrillique seul pour le russe
+- Convertisseur `scripts/convert-content-v2.ts` (idempotent) ; schéma `content/schema/pack-2.schema.json`
+- Les autres fichiers de contenu (scènes, marches, histoires, quête, test de positionnement, voyage…) passeront au format 2 dans les versions suivantes
+
 ## 0.67.0 — 2026-12-21
 
 Storklang v1, étape 1 : la sauvegarde passe au schéma 3, neutre en langue (rien ne change à l'écran).

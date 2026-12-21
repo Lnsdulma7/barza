@@ -1,10 +1,16 @@
 {
-  "$schema": "../schema/pack-1.schema.json",
-  "formatVersion": 1,
+  "$schema": "../schema/pack-2.schema.json",
+  "formatVersion": 2,
+  "lang": "ro",
+  "sources": [
+    "fr"
+  ],
   "pack": {
     "id": "fete.boboteaza",
     "version": "1.0.0",
-    "title": "Fête : Boboteaza (19 janvier)",
+    "title": {
+      "fr": "Fête : Boboteaza (19 janvier)"
+    },
     "level": "B1",
     "tags": [
       "theme:fete-boboteaza"
@@ -27,8 +33,12 @@
         "theme:fete-boboteaza"
       ],
       "fr": "Boboteaza, le baptême du Christ",
-      "title": "Boboteaza, le baptême du Christ",
-      "body": "Le 19 janvier (le 6 selon le nouveau calendrier), on fête le **Botezul Domnului**, le baptême du Christ dans le Jourdain. Le prêtre bénit l’eau : c’est l’**agheasmă**, que chacun rapporte à la maison dans une bouteille et garde toute l’année.\n\nLes plus courageux se baignent dans une **copcă**, un trou taillé dans la glace en forme de croix. Le **ger** de ces jours-là s’appelle le « gerul Bobotezei ». Le lendemain, le 20, c’est la Saint-Jean : Ion, Ioana, Ionel, Ivan… tous font la fête.",
+      "title": {
+        "fr": "Boboteaza, le baptême du Christ"
+      },
+      "body": {
+        "fr": "Le 19 janvier (le 6 selon le nouveau calendrier), on fête le **Botezul Domnului**, le baptême du Christ dans le Jourdain. Le prêtre bénit l’eau : c’est l’**agheasmă**, que chacun rapporte à la maison dans une bouteille et garde toute l’année.\n\nLes plus courageux se baignent dans une **copcă**, un trou taillé dans la glace en forme de croix. Le **ger** de ces jours-là s’appelle le « gerul Bobotezei ». Le lendemain, le 20, c’est la Saint-Jean : Ion, Ioana, Ionel, Ivan… tous font la fête."
+      },
       "vocab": [
         "voc.fete-boboteaza.boboteaza",
         "voc.fete-boboteaza.iordan",
@@ -49,8 +59,11 @@
         "exp.fete-boboteaza.la-multi-ani-ion",
         "exp.fete-boboteaza.ger-de-crapa-pietrele"
       ],
-      "md": {
-        "note": "En Moldavie, on appelle souvent cette fête « Iordanul » (le Jourdain), et l’on dit « de Iordan »."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "En Moldavie, on appelle souvent cette fête « Iordanul » (le Jourdain), et l’on dit « de Iordan »."
+        }
       },
       "review": {
         "status": "ok"
@@ -89,8 +102,11 @@
       ],
       "ro": "Iordan",
       "fr": "le Jourdain ; la fête de l’Épiphanie",
-      "md": {
-        "note": "« Iordanul » / « de Iordan » est le nom courant de la fête en Moldavie."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "« Iordanul » / « de Iordan » est le nom courant de la fête en Moldavie."
+        }
       },
       "review": {
         "status": "natif-requis"
@@ -477,8 +493,11 @@
       ],
       "ro": "La mulți ani de ziua numelui!",
       "fr": "Bonne fête ! (pour le prénom)",
-      "md": {
-        "note": "À l’oral en Moldavie, on dit aussi « Cu ziua îngerului! » (calque du russe), très fréquent."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "À l’oral en Moldavie, on dit aussi « Cu ziua îngerului! » (calque du russe), très fréquent."
+        }
       },
       "review": {
         "status": "natif-requis"
@@ -502,7 +521,9 @@
       "review": {
         "status": "ok"
       },
-      "literal": "un gel qui fend les pierres",
+      "literal": {
+        "fr": "un gel qui fend les pierres"
+      },
       "examples": [
         {
           "ro": "Nu ieși fără căciulă, e un ger de crapă pietrele!",

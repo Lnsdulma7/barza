@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { tx } from '../../engine/langs'
   import { endFlow } from '../jour/apprendre'
   // L0 · Apprendre en « escalier » (choisi par Léo le 2026-12-19, planche « Réviser et Apprendre ») :
   // sélecteur Grammaire / Conjugaisons, puis la leçon du jour en 3 marches (comprendre, s'exercer, défi du thème).
@@ -190,7 +191,7 @@
 
 {#snippet lessonBody()}
   {#if view?.lesson}
-    <p class="lt">{view.lesson.title}{#if view.lesson.level !== 'B1'} <span class="badge">{view.lesson.level}</span>{/if}</p>
+    <p class="lt">{tx(view.lesson.title)}{#if view.lesson.level !== 'B1'} <span class="badge">{view.lesson.level}</span>{/if}</p>
     {#if view.lesson.teaser}<p lang="ro" class="ro">{view.lesson.teaser}</p>{/if}
     <p class="note muted">{view.reason}</p>
   {/if}

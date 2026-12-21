@@ -1,10 +1,16 @@
 {
-  "$schema": "../schema/pack-1.schema.json",
-  "formatVersion": 1,
+  "$schema": "../schema/pack-2.schema.json",
+  "formatVersion": 2,
+  "lang": "ro",
+  "sources": [
+    "fr"
+  ],
   "pack": {
     "id": "fete.hram-chisinau",
     "version": "1.0.0",
-    "title": "Fête : Hramul Chișinăului (14 octobre)",
+    "title": {
+      "fr": "Fête : Hramul Chișinăului (14 octobre)"
+    },
     "level": "B1",
     "tags": [
       "theme:fete-hram-chisinau"
@@ -27,8 +33,12 @@
         "theme:fete-hram-chisinau"
       ],
       "fr": "Le Hram, la fête de Chișinău",
-      "title": "Le Hram, la fête de Chișinău",
-      "body": "Chaque village et chaque ville de Moldavie a son **hram** : la fête de son église, devenue la fête de toute la localité. Ce jour-là, on reçoit la famille et les amis, on met une grande table et l’on se promène au **iarmaroc** (foire).\n\nLe hram de Chișinău est fêté le 14 octobre depuis 2000, jour de l’**Acoperământul Maicii Domnului** (la Protection de la Mère de Dieu) selon l’ancien calendrier. Au programme : office à la **catedrală**, foire d’artisans, stands de nourriture et grand **concert** le soir, sur la place centrale. La ville apparaît pour la première fois dans un document en 1436.",
+      "title": {
+        "fr": "Le Hram, la fête de Chișinău"
+      },
+      "body": {
+        "fr": "Chaque village et chaque ville de Moldavie a son **hram** : la fête de son église, devenue la fête de toute la localité. Ce jour-là, on reçoit la famille et les amis, on met une grande table et l’on se promène au **iarmaroc** (foire).\n\nLe hram de Chișinău est fêté le 14 octobre depuis 2000, jour de l’**Acoperământul Maicii Domnului** (la Protection de la Mère de Dieu) selon l’ancien calendrier. Au programme : office à la **catedrală**, foire d’artisans, stands de nourriture et grand **concert** le soir, sur la place centrale. La ville apparaît pour la première fois dans un document en 1436."
+      },
       "vocab": [
         "voc.fete-hram-chisinau.hram",
         "voc.fete-hram-chisinau.oras",
@@ -48,8 +58,11 @@
         "exp.fete-hram-chisinau.la-multi-ani-de-hram",
         "exp.fete-hram-chisinau.veniti-la-noi"
       ],
-      "md": {
-        "note": "Le jour du hram est chômé dans chaque localité, à sa propre date : le 14 octobre ne vaut que pour Chișinău."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "Le jour du hram est chômé dans chaque localité, à sa propre date : le 14 octobre ne vaut que pour Chișinău."
+        }
       },
       "review": {
         "status": "ok"
@@ -142,8 +155,11 @@
       ],
       "ro": "iarmaroc",
       "fr": "foire",
-      "md": {
-        "note": "« Iarmaroc » (de l’allemand Jahrmarkt, via l’ukrainien et le russe) est courant en Moldavie ; en Roumanie on dit plutôt « târg »."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "« Iarmaroc » (de l’allemand Jahrmarkt, via l’ukrainien et le russe) est courant en Moldavie ; en Roumanie on dit plutôt « târg »."
+        }
       },
       "review": {
         "status": "natif-requis"
@@ -451,8 +467,11 @@
       ],
       "ro": "La mulți ani de hram!",
       "fr": "Bonne fête patronale ! (vœu aux hôtes)",
-      "md": {
-        "note": "À l’oral, on entend aussi « Cu hramul! » (calque du russe), très répandu."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "À l’oral, on entend aussi « Cu hramul! » (calque du russe), très répandu."
+        }
       },
       "review": {
         "status": "natif-requis"

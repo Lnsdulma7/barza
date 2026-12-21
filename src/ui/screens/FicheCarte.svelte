@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { tx } from '../../engine/langs'
   // R4 · Fiche carte : traduction, note MD, exemples, historique, suspendre / réinitialiser.
   import { liveQuery } from 'dexie'
   import { itemHistory, itemStatus, nextDue, STATUS_LABELS } from '../../engine/cards-list'
@@ -97,24 +98,24 @@
       </div>
       {#if view.status}<span class="pill st-{view.status}">{STATUS_LABELS[view.status]}</span>{/if}
     </div>
-    <span class="meta">{describe(item, view.pack.title)}</span>
+    <span class="meta">{describe(item, tx(view.pack.title))}</span>
     {#if item.type === 'phrase' && item.literal}
-      <span class="meta">Mot à mot : « {item.literal} »</span>
+      <span class="meta">Mot à mot : « {tx(item.literal)} »</span>
     {/if}
 
     {#if item.alt?.length}
       <div class="card altbox">
         <span class="bold small13">On dit aussi</span>
         {#each item.alt as a}
-          <span class="note"><b lang="ro">{a.ro}</b>{#if a.note} : {a.note}{/if}</span>
+          <span class="note"><b lang="ro">{a.ro}</b>{#if a.note} : {tx(a.note)}{/if}</span>
         {/each}
       </div>
     {/if}
 
-    {#if item.md}
+    {#if item.region}
       <div class="card mdbox">
         <span class="mdhead"><span class="md">MD</span><span class="bold">Usage moldave</span></span>
-        <span class="note">{item.md.note}</span>
+        <span class="note">{tx(item.region.note)}</span>
         {#if item.review?.status === 'natif-requis'}
           <span class="muted small12">À faire confirmer par un locuteur natif.</span>
         {/if}

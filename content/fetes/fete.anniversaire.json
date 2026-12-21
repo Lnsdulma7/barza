@@ -1,10 +1,16 @@
 {
-  "$schema": "../schema/pack-1.schema.json",
-  "formatVersion": 1,
+  "$schema": "../schema/pack-2.schema.json",
+  "formatVersion": 2,
+  "lang": "ro",
+  "sources": [
+    "fr"
+  ],
   "pack": {
     "id": "fete.anniversaire",
     "version": "1.0.0",
-    "title": "Fête : ton anniversaire",
+    "title": {
+      "fr": "Fête : ton anniversaire"
+    },
     "level": "B1",
     "tags": [
       "theme:fete-anniversaire"
@@ -27,8 +33,12 @@
         "theme:fete-anniversaire"
       ],
       "fr": "Un anniversaire à la moldave",
-      "title": "Un anniversaire à la moldave",
-      "body": "En Moldavie, on fête son anniversaire en invitant famille et amis à table, et c’est souvent celui qui fête qui régale. Les invités arrivent avec des fleurs (en nombre impair : un nombre pair est réservé aux enterrements) et un cadeau.\n\nOn porte des toasts un par un, chacun avec ses vœux : santé, bonheur, longue vie. Et quand on chante, c’est « **Mulți ani trăiască** », la chanson d’anniversaire.",
+      "title": {
+        "fr": "Un anniversaire à la moldave"
+      },
+      "body": {
+        "fr": "En Moldavie, on fête son anniversaire en invitant famille et amis à table, et c’est souvent celui qui fête qui régale. Les invités arrivent avec des fleurs (en nombre impair : un nombre pair est réservé aux enterrements) et un cadeau.\n\nOn porte des toasts un par un, chacun avec ses vœux : santé, bonheur, longue vie. Et quand on chante, c’est « **Mulți ani trăiască** », la chanson d’anniversaire."
+      },
       "vocab": [
         "voc.fete-anniversaire.zi-de-nastere",
         "voc.fete-anniversaire.aniversare",
@@ -50,8 +60,11 @@
         "exp.fete-anniversaire.multi-ani-traiasca",
         "exp.fete-anniversaire.sa-fii-sanatos"
       ],
-      "md": {
-        "note": "Le nombre impair de fleurs pour une fête est une règle très suivie en Moldavie : un bouquet pair se porte aux défunts."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "Le nombre impair de fleurs pour une fête est une règle très suivie en Moldavie : un bouquet pair se porte aux défunts."
+        }
       },
       "review": {
         "status": "ok"
@@ -224,8 +237,11 @@
       ],
       "ro": "a felicita",
       "fr": "féliciter, souhaiter (un anniversaire)",
-      "md": {
-        "note": "Le calque du russe « Te felicit cu ziua de naștere! » est très courant à l’oral en Moldavie ; à comprendre, mais on écrira « de ziua ta »."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "Le calque du russe « Te felicit cu ziua de naștere! » est très courant à l’oral en Moldavie ; à comprendre, mais on écrira « de ziua ta »."
+        }
       },
       "review": {
         "status": "natif-requis"
@@ -430,7 +446,9 @@
       "review": {
         "status": "ok"
       },
-      "literal": "à de nombreuses années",
+      "literal": {
+        "fr": "à de nombreuses années"
+      },
       "examples": [
         {
           "ro": "La mulți ani, Léo, și multă sănătate!",

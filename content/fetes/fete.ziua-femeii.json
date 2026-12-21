@@ -1,10 +1,16 @@
 {
-  "$schema": "../schema/pack-1.schema.json",
-  "formatVersion": 1,
+  "$schema": "../schema/pack-2.schema.json",
+  "formatVersion": 2,
+  "lang": "ro",
+  "sources": [
+    "fr"
+  ],
   "pack": {
     "id": "fete.ziua-femeii",
     "version": "1.0.0",
-    "title": "Fête : Ziua Femeii (8 mars)",
+    "title": {
+      "fr": "Fête : Ziua Femeii (8 mars)"
+    },
     "level": "B1",
     "tags": [
       "theme:fete-ziua-femeii"
@@ -27,8 +33,12 @@
         "theme:fete-ziua-femeii"
       ],
       "fr": "Le 8 mars, journée des femmes",
-      "title": "Le 8 mars, journée des femmes",
-      "body": "Le 8 mars est férié en Moldavie, et très fêté : les hommes offrent des **flori** (fleurs) et des petits cadeaux à leur mère, leur femme, leurs collègues et leurs amies. Les fleuristes et les marchés débordent de **lalele** (tulipes) et de mimosas.\n\nAu travail, les collègues masculins organisent souvent une petite fête ou un repas pour les collègues femmes. Rappel : on offre un nombre impair de fleurs.",
+      "title": {
+        "fr": "Le 8 mars, journée des femmes"
+      },
+      "body": {
+        "fr": "Le 8 mars est férié en Moldavie, et très fêté : les hommes offrent des **flori** (fleurs) et des petits cadeaux à leur mère, leur femme, leurs collègues et leurs amies. Les fleuristes et les marchés débordent de **lalele** (tulipes) et de mimosas.\n\nAu travail, les collègues masculins organisent souvent une petite fête ou un repas pour les collègues femmes. Rappel : on offre un nombre impair de fleurs."
+      },
       "vocab": [
         "voc.fete-ziua-femeii.femeie",
         "voc.fete-ziua-femeii.floare",
@@ -48,8 +58,11 @@
         "exp.fete-ziua-femeii.acestea-sunt-pentru-tine",
         "exp.fete-ziua-femeii.sa-fii-mereu-frumoasa"
       ],
-      "md": {
-        "note": "L’importance de cette fête en Moldavie vient de l’époque soviétique. On entend souvent « Cu 8 Martie! », calque du russe ; la formule soignée est « La mulți ani de 8 Martie! »."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "L’importance de cette fête en Moldavie vient de l’époque soviétique. On entend souvent « Cu 8 Martie! », calque du russe ; la formule soignée est « La mulți ani de 8 Martie! »."
+        }
       },
       "review": {
         "status": "ok"
@@ -428,8 +441,11 @@
       ],
       "ro": "La mulți ani de 8 Martie!",
       "fr": "Bonne fête du 8 mars !",
-      "md": {
-        "note": "À l’oral, on entend très souvent « Cu 8 Martie! » (calque du russe « С 8 Марта »)."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "À l’oral, on entend très souvent « Cu 8 Martie! » (calque du russe « С 8 Марта »)."
+        }
       },
       "review": {
         "status": "natif-requis"

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { tx } from '../../engine/langs'
   import Consigne from '../Consigne.svelte'
   import { endFlow, inFlow, startConj } from '../jour/apprendre'
   import { bumpChemin } from '../../db/jour-data'
@@ -375,7 +376,7 @@
     {:else}
     <div class="meta">
       <span class="meta-l">
-        <span class="muted small12">{recall ? 'Rappel' : 'Leçon'} · {lesson?.title}{isGramRetry(q) ? ' · deuxième essai' : ''}</span>
+        <span class="muted small12">{recall ? 'Rappel' : 'Leçon'} · {tx(lesson?.title)}{isGramRetry(q) ? ' · deuxième essai' : ''}</span>
         {#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}
       </span>
       <Combo {since} />

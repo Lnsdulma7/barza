@@ -4,6 +4,7 @@
 // réussis à la dernière tentative ; l'accès aux leçons est libre, avec une leçon conseillée ;
 // une carte FSRS par leçon acquise (table `skills`, kind « lecon »), rappelée par 3 exercices.
 import type { ExerciseItem, LessonItem, Pack } from './content-types'
+import { tx } from './langs'
 import { gradeText, normalize, sentenceTiles, shuffle, type Rng, type Verdict } from './quiz'
 import { Rating } from './skills'
 
@@ -113,9 +114,9 @@ export function toQuestion(ex: ExerciseItem, rng: Rng, n = 0): GramQuestion | un
     key: `${ex.id}#${n}`,
     exerciseId: ex.id,
     kind: ex.kind,
-    instruction: ex.instruction ?? DEFAULT_INSTRUCTIONS[ex.kind],
+    instruction: ex.instruction ? tx(ex.instruction) : DEFAULT_INSTRUCTIONS[ex.kind],
     translation: ex.fr,
-    explain: ex.explain,
+    explain: ex.explain ? tx(ex.explain) : undefined,
   }
   const first = ex.accept['1'] ?? []
   switch (ex.kind) {

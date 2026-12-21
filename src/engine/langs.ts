@@ -12,3 +12,44 @@ export const DEFAULT_UI_LANG: LangCode = 'fr'
 export function isLangCode(x: unknown): x is LangCode {
   return typeof x === 'string' && (LANGS as readonly string[]).includes(x)
 }
+
+/**
+ * Texte d'explication en plusieurs langues (format de contenu 2) : `{ "fr": "beau-père", "en": "father-in-law" }`.
+ * Une clé par langue de `sources` du pack ; les autres sont facultatives.
+ */
+export type Localized = Partial<Record<LangCode, string>>
+
+let currentUiLang: LangCode = DEFAULT_UI_LANG
+
+/** Langue de l'interface en cours (lue dans les réglages au démarrage ; français tant que rien d'autre n'existe). */
+export function setUiLang(lang: LangCode) {
+  currentUiLang = lang
+}
+export function getUiLang(): LangCode {
+  return currentUiLang
+}
+
+/** Ordre de secours d'un texte manquant : la langue demandée, puis l'anglais, puis le français, puis la première trouvée. */
+export function fallbackOrder(lang: LangCode): LangCode[] {
+  return [...new Set<LangCode>([lang, 'en', 'fr'])]
+}
+
+/**
+ * Texte dans la langue de l'interface (ou `lang`), avec secours. Une chaîne simple (contenu encore au
+ * format 1, ou note interne) est rendue telle quelle ; un texte absent donne une chaîne vide.
+ */
+export function tx(text: Localized | string | undefined | null, lang: LangCode = currentUiLang): string {
+  if (text == null) return ''
+  if (typeof text === 'string') return text
+  for (const l of fallbackOrder(lang)) {
+    const v = text[l]
+    if (v) return v
+  }
+  return Object.values(text).find((v) => v) ?? ''
+}
+
+/** Toutes les versions d'un texte (une par langue), pour les contrôles qui doivent les parcourir toutes. */
+export function allTexts(text: Localized | string | undefined | null): string[] {
+  if (text == null) return []
+  return typeof text === 'string' ? [text] : Object.values(text).filter((v): v is string => !!v)
+}
