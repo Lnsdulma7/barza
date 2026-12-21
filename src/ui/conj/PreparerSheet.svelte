@@ -1,5 +1,6 @@
 <script lang="ts">
   // C5 · Préparer un entraînement (volet). Maquette validée le 2026-12-09.
+  import { t } from '../../i18n'
   import { onMount } from 'svelte'
   import { loadConjContext, loadConjSettings, saveConjSettings, type ConjContext } from '../../db/conj-data'
   import { duePairs, filterVerbs, TENSES, VERB_SELECTIONS, type TenseId, type VerbSelection } from '../../engine/conj'
@@ -10,7 +11,7 @@
 
   interface Prefs { selection: VerbSelection; chosen: string[]; tenses: TenseId[]; length: number }
   const LENGTHS: Record<typeof mode, number[]> = { tableau: [5, 10, 15], sprint: [], roulette: [10, 15, 20], choix: [5, 10, 15] }
-  const UNIT: Record<typeof mode, string> = { tableau: 'tableaux', sprint: '', roulette: 'questions', choix: 'phrases' }
+  const UNIT: Record<typeof mode, string> = { tableau: t('conj.preparer.unites.tableau'), sprint: '', roulette: t('conj.preparer.unites.roulette'), choix: t('conj.preparer.unites.choix') }
   const defaults = (): Prefs => ({ selection: 'frequents', chosen: [], tenses: ['prezent', 'perfectCompus', 'imperfect'], length: LENGTHS[mode][1] ?? 10 })
 
   let ctx = $state<ConjContext | null>(null)
@@ -30,8 +31,8 @@
     prefs.selection === 'a-revoir' || (prefs.tenses.length > 0 && (mode === 'choix' || verbs.length > 0)),
   )
 
-  function toggleTense(t: TenseId) {
-    prefs.tenses = prefs.tenses.includes(t) ? prefs.tenses.filter((x) => x !== t) : TENSES.map((x) => x.id).filter((x) => x === t || prefs.tenses.includes(x))
+  function toggleTense(tn: TenseId) {
+    prefs.tenses = prefs.tenses.includes(tn) ? prefs.tenses.filter((x) => x !== tn) : TENSES.map((x) => x.id).filter((x) => x === tn || prefs.tenses.includes(x))
   }
   function toggleVerb(id: string) {
     prefs.chosen = prefs.chosen.includes(id) ? prefs.chosen.filter((x) => x !== id) : [...prefs.chosen, id]
@@ -40,7 +41,7 @@
   async function start() {
     if (!ready || !ctx) return
     await saveConjSettings(mode, $state.snapshot(prefs))
-    const title = prefs.selection === 'a-revoir' ? 'À revoir' : MODES[mode].label
+    const title = prefs.selection === 'a-revoir' ? t('conj.accueil.aRevoir') : MODES[mode].label
     conjSession.current = {
       mode, title,
       verbIds: verbs.map((v) => v.id),
@@ -57,22 +58,22 @@
 <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="prep-title">
   <div class="handle" aria-hidden="true"></div>
   <div class="title">
-    <span class="cj-sub">{MODES[mode].label}{mode === 'sprint' ? ' · 60 secondes' : ''}</span>
-    <h1 id="prep-title">Préparer l'entraînement</h1>
+    <span class="cj-sub">{MODES[mode].label}{mode === 'sprint' ? t('conj.preparer.secondes') : ''}</span>
+    <h1 id="prep-title">{t('conj.preparer.titre')}</h1>
   </div>
 
   {#if mode !== 'choix'}
     <div class="block">
-      <span class="cj-label">Verbes</span>
+      <span class="cj-label">{t('conj.preparer.verbes')}</span>
       <div class="cj-chips">
         {#each selections as s}
           <button class="cj-chip" aria-pressed={prefs.selection === s.id} onclick={() => (prefs.selection = s.id)}>
-            {s.id === 'a-revoir' ? `À revoir (${due.length})` : s.label}
+            {s.id === 'a-revoir' ? t('conj.preparer.aRevoir', { n: due.length }) : s.label}
           </button>
         {/each}
       </div>
       {#if prefs.selection === 'choisis' && ctx}
-        <div class="verb-list" role="group" aria-label="Verbes choisis">
+        <div class="verb-list" role="group" aria-label={t('conj.preparer.choisis')}>
           {#each ctx.verbs as v}
             <label class="check"><input type="checkbox" checked={prefs.chosen.includes(v.id)} onchange={() => toggleVerb(v.id)} /><span lang="ro">{v.inf}</span></label>
           {/each}
@@ -83,10 +84,10 @@
 
   {#if prefs.selection !== 'a-revoir' || mode !== 'tableau'}
     <div class="block">
-      <span class="cj-label">Temps</span>
+      <span class="cj-label">{t('conj.temps.label')}</span>
       <div class="tenses">
-        {#each TENSES as t}
-          <label class="check"><input type="checkbox" checked={prefs.tenses.includes(t.id)} onchange={() => toggleTense(t.id)} /><span>{t.label}</span></label>
+        {#each TENSES as tn}
+          <label class="check"><input type="checkbox" checked={prefs.tenses.includes(tn.id)} onchange={() => toggleTense(tn.id)} /><span>{tn.label}</span></label>
         {/each}
       </div>
     </div>
@@ -94,8 +95,8 @@
 
   {#if LENGTHS[mode].length}
     <div class="block">
-      <span class="cj-label">Longueur</span>
-      <div class="seg" role="radiogroup" aria-label="Longueur">
+      <span class="cj-label">{t('conj.preparer.longueur')}</span>
+      <div class="seg" role="radiogroup" aria-label={t('conj.preparer.longueur')}>
         {#each LENGTHS[mode] as n, i}
           <button role="radio" aria-checked={prefs.length === n} onclick={() => (prefs.length = n)}>{i === 0 ? `${n} ${UNIT[mode]}` : n}</button>
         {/each}
@@ -103,7 +104,7 @@
     </div>
   {/if}
 
-  <button class="btn block cj-big braise" disabled={!ready} onclick={start}>Commencer</button>
+  <button class="btn block cj-big braise" disabled={!ready} onclick={start}>{t('conj.preparer.commencer')}</button>
 </div>
 
 <style>

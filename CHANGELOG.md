@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.81.0 — 2026-12-21
+
+Storklang v2, étape 7 : les écrans de conjugaisons (accueil, temps, fiche verbe, liste, préparation, boss) lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/conj.ts` ; variable `t` du temps renommée `tid` dans `ConjTemps`
+- Seul écart visible : apostrophes droites passées en typographiques (’)
+- Restent : la session de conjugaison (`ConjSession`) et les libellés de modes, de temps et de groupes du moteur
+
 ## 0.80.0 — 2026-12-21
 
 Storklang v2, étape 6 : la session d'exercices de grammaire (leçon, rappel, boss) lit ses textes dans le catalogue (rien ne change à l'écran).

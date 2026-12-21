@@ -1,5 +1,6 @@
 <script lang="ts">
   // B1 · Boss des irréguliers : intro (maquette validée le 2026-12-09), puis la séance (ConjSession, mode boss).
+  import { t } from '../../i18n'
   import { liveQuery } from 'dexie'
   import { db } from '../../db/db'
   import { BOSS_ACHIEVEMENT, loadConjContext } from '../../db/conj-data'
@@ -24,26 +25,26 @@
     defi = true
   }
   function start() {
-    conjSession.current = { mode: 'boss', title: 'Boss : les irréguliers', verbIds: bossVerbs.map((v) => v.id), tenses: ['prezent', 'perfectCompus'], length: BOSS_SIZE }
+    conjSession.current = { mode: 'boss', title: t('conj.boss.titreBoss'), verbIds: bossVerbs.map((v) => v.id), tenses: ['prezent', 'perfectCompus'], length: BOSS_SIZE }
     go('apprendre', 'conjugaisons/session')
   }
   function trainFirst() {
-    conjSession.current = { mode: 'tableau', title: 'Irréguliers', verbIds: bossVerbs.map((v) => v.id), tenses: ['prezent', 'perfectCompus'], length: 5 }
+    conjSession.current = { mode: 'tableau', title: t('conj.boss.irreguliers'), verbIds: bossVerbs.map((v) => v.id), tenses: ['prezent', 'perfectCompus'], length: 5 }
     go('apprendre', 'conjugaisons/session')
   }
 </script>
 
 <section class="boss">
   <div class="close">
-    <button class="cj-icon" aria-label="Fermer" onclick={() => go('apprendre', 'conjugaisons')}>
+    <button class="cj-icon" aria-label={t('conj.boss.fermer')} onclick={() => go('apprendre', 'conjugaisons')}>
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
   </div>
   <div class="hero">
     <Cigogne humeur={unlocked ? 'fiere' : 'encourage'} taille={132} />
-    <span class="kicker">Boss du module 1</span>
-    <h1>Les irréguliers</h1>
-    <span class="muted center">Présent et passé composé des {bossVerbs.length} verbes qui font tout bouger.</span>
+    <span class="kicker">{t('conj.boss.kickerModule')}</span>
+    <h1>{t('conj.boss.titre')}</h1>
+    <span class="muted center">{t('conj.boss.sous', { n: bossVerbs.length })}</span>
   </div>
   <div class="frise" aria-hidden="true"></div>
   <div class="cj-chips center-chips" lang="ro">
@@ -51,30 +52,30 @@
   </div>
 
   <div class="cj-card facts">
-    <div><span class="muted">Épreuve</span><span class="b">{BOSS_SIZE} questions à taper</span></div>
-    <div><span class="muted">Droit à l'erreur</span><span class="b">{BOSS_HEARTS} erreurs au plus</span></div>
-    <div><span class="muted">Tes cœurs</span><span class="b">une erreur = un cœur</span></div>
-    <div><span class="muted">1re victoire</span><span class="b ocre">{$won ? 'Coffre gagné' : 'Coffre · 40 lei'}</span></div>
+    <div><span class="muted">{t('conj.boss.epreuve')}</span><span class="b">{t('conj.boss.epreuveTaper', { n: BOSS_SIZE })}</span></div>
+    <div><span class="muted">{t('conj.boss.droit')}</span><span class="b">{t('conj.boss.droitN', { n: BOSS_HEARTS })}</span></div>
+    <div><span class="muted">{t('conj.boss.coeurs')}</span><span class="b">{t('conj.boss.uneErreur')}</span></div>
+    <div><span class="muted">{t('conj.boss.premiere')}</span><span class="b ocre">{$won ? t('conj.boss.coffreGagne') : t('conj.boss.coffre')}</span></div>
   </div>
 
   <p class="muted note">
     {#if unlocked}
-      Débloqué. Les erreurs de diacritiques ne coûtent rien, et tu peux retenter autant que tu veux. Après la 1re victoire, chaque victoire a 1 chance sur 3 de lâcher un objet (une fois par jour).
+      {t('conj.boss.debloque')}
     {:else}
-      Se débloque quand tu réussis {Math.round(BOSS_UNLOCK * 100)} % de ces tableaux (présent et passé composé). Tu en es à {Math.round(progress * 100)} %.
+      {t('conj.boss.verrouille', { seuil: Math.round(BOSS_UNLOCK * 100), pct: Math.round(progress * 100) })}
     {/if}
   </p>
 
   <div class="grow"></div>
   {#if unlocked}
-    <button class="btn block cj-big braise" onclick={fight}>Affronter le boss</button>
+    <button class="btn block cj-big braise" onclick={fight}>{t('conj.boss.affronter')}</button>
   {:else}
-    <button class="btn block cj-big" onclick={trainFirst}>S'entraîner sur les irréguliers</button>
+    <button class="btn block cj-big" onclick={trainFirst}>{t('conj.boss.sEntrainer')}</button>
   {/if}
-  <button class="later" onclick={() => go('apprendre', 'conjugaisons')}>Plus tard</button>
+  <button class="later" onclick={() => go('apprendre', 'conjugaisons')}>{t('conj.boss.plusTard')}</button>
 </section>
 {#if defi}
-  <DefiDialogue bossId="spiridus" name="Spiridușul" kicker="Boss d’Apprendre · Chișinău" bubbles={apprendreBubbles('spiridus', { ro: 'Hai, prinde-mă dacă poți!', fr: 'Allez, attrape-moi si tu peux !' }, !!$won)}
+  <DefiDialogue bossId="spiridus" name="Spiridușul" kicker={t('conj.boss.kickerChisinau')} bubbles={apprendreBubbles('spiridus', { ro: 'Hai, prinde-mă dacă poți!', fr: t('conj.boss.bulleSpiridus') }, !!$won)}
     onstart={start} onskip={() => (defi = false)} />
 {/if}
 

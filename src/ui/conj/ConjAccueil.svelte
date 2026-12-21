@@ -1,6 +1,8 @@
 <script lang="ts">
   // C0 · Conjugaisons en « escalier » (choisi par Léo le 2026-12-19, planche « Réviser et Apprendre ») :
   // le verbe du jour en 3 marches (l'écouter, compléter son tableau, sprint), puis les autres entraînements.
+  import { t } from '../../i18n'
+  import { tSplit } from '../../i18n/helpers'
   import { liveQuery } from 'dexie'
   import { loadConjContext, loadConjSettings } from '../../db/conj-data'
   import { bossProgress, BOSS_UNLOCK, duePairs, filterVerbs, slots, verbOfDay, type TenseId, type VerbSelection } from '../../engine/conj'
@@ -43,7 +45,7 @@
   function table() {
     if (!view?.vdj) return
     mark(`tableau:${view.vdj.id}`)
-    conjSession.current = { mode: 'tableau', title: `Tableau · ${view.vdj.inf}`, verbIds: [view.vdj.id], tenses: ['prezent'], length: 1, pairs: [{ verbId: view.vdj.id, tense: 'prezent' }] }
+    conjSession.current = { mode: 'tableau', title: t('conj.accueil.tableau.titreSession', { inf: view.vdj.inf }), verbIds: [view.vdj.id], tenses: ['prezent'], length: 1, pairs: [{ verbId: view.vdj.id, tense: 'prezent' }] }
     go('apprendre', 'conjugaisons/session')
   }
 
@@ -61,7 +63,7 @@
 
   function reviewDue() {
     if (!view?.due.length) return
-    conjSession.current = { mode: 'tableau', title: 'À revoir', verbIds: [], tenses: [], length: Math.min(10, view.due.length), pairs: view.due.slice(0, 10) }
+    conjSession.current = { mode: 'tableau', title: t('conj.accueil.aRevoir'), verbIds: [], tenses: [], length: Math.min(10, view.due.length), pairs: view.due.slice(0, 10) }
     go('apprendre', 'conjugaisons/session')
   }
 
@@ -70,19 +72,19 @@
     if (!v) return []
     return [
       {
-        title: 'Verbe du jour', sub: `${v.inf} · ${v.fr}`, doneSub: `${v.inf} · écouté`,
+        title: t('conj.accueil.verbeDuJour.titre'), sub: `${v.inf} · ${v.fr}`, doneSub: t('conj.accueil.verbeDuJour.ecoute', { inf: v.inf }),
         done: isMarked(`vdj:${v.id}`), body: vdjBody,
-        cta: canSpeak() ? 'Écouter le présent' : 'Voir le verbe', minutes: '≈ 1 min', onGo: listen,
+        cta: canSpeak() ? t('conj.accueil.verbeDuJour.ecouter') : t('conj.accueil.verbeDuJour.voir'), minutes: t('apprendre.minutes', { min: 1 }), onGo: listen,
       },
       {
-        title: 'Le tableau', sub: 'Présent · les 6 personnes',
+        title: t('conj.accueil.tableau.titre'), sub: t('conj.accueil.tableau.sous'),
         done: isMarked(`tableau:${v.id}`), body: tableBody,
-        cta: 'Compléter le tableau', minutes: '≈ 2 min', onGo: table,
+        cta: t('conj.accueil.tableau.cta'), minutes: t('apprendre.minutes', { min: 2 }), onGo: table,
       },
       {
-        title: 'Sprint', sub: '60 secondes, le plus de formes possible',
+        title: t('conj.accueil.sprint.titre'), sub: t('conj.accueil.sprint.sous'),
         done: isMarked('sprint'), body: sprintBody,
-        cta: 'Lancer le sprint', minutes: '1 min', onGo: sprint,
+        cta: t('conj.accueil.sprint.cta'), minutes: t('conj.accueil.minute'), onGo: sprint,
       },
     ]
   })
@@ -92,13 +94,13 @@
     const k = stepsDone(steps.map((s) => s.done))
     anneau.k = k
     anneau.n = steps.length
-    anneau.sub = steps.length && k >= steps.length ? 'Verbe du jour terminé' : 'Ton verbe du jour en 3 étapes'
+    anneau.sub = steps.length && k >= steps.length ? t('conj.accueil.sousTitre.fait') : t('conj.accueil.sousTitre.etapes')
     return () => { anneau.n = 0 }
   })
 </script>
 
 {#if view && !view.count}
-  <div class="cj-card empty"><p class="muted">Le pack de conjugaisons s'installe…</p></div>
+  <div class="cj-card empty"><p class="muted">{t('conj.accueil.installation')}</p></div>
 {:else if view}
   {#if view.vdj}
     {#key view.vdj.id}<Escalier {steps} {fini} />{/key}
@@ -107,25 +109,25 @@
   {#if view.due.length}
     <button class="due" onclick={reviewDue}>
       <span class="ico"><PliIco name="tableau" size={26} /></span>
-      <span class="grow"><span class="t">Tableaux à revoir</span><span class="s muted">{view.due.length} tableau{view.due.length > 1 ? 'x' : ''} reviennent aujourd’hui</span></span>
+      <span class="grow"><span class="t">{t('conj.accueil.aRevoirTitre')}</span><span class="s muted">{t('conj.accueil.aRevoirSous', { n: view.due.length })}</span></span>
       <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
     </button>
   {/if}
 
-  <h2 class="sec">Autres entraînements</h2>
+  <h2 class="sec">{t('conj.accueil.autres')}</h2>
   <div class="chips">
     {#each Object.entries(MODES) as [id, m]}
       <button class="chip" onclick={() => (sheet = id as Exclude<ConjMode, 'boss'>)}>{m.label}</button>
     {/each}
-    <a class="chip" href="#/apprendre/conjugaisons/verbes">Tous les verbes</a>
-    <a class="chip" href="#/apprendre/conjugaisons/temps/prezent">Temps et modes</a>
+    <a class="chip" href="#/apprendre/conjugaisons/verbes">{t('conj.accueil.tousVerbes')}</a>
+    <a class="chip" href="#/apprendre/conjugaisons/temps/prezent">{t('conj.accueil.tempsModes')}</a>
   </div>
 
   <a class="boss" href="#/apprendre/conjugaisons/boss">
     <span class="ico"><PliIco name="boss" size={26} /></span>
     <span class="grow">
-      <span class="t">Boss : les irréguliers</span>
-      <span lang="ro" class="s muted">{view.bossVerbs.slice(0, 3).join(', ')}… · prêt à {Math.round(BOSS_UNLOCK * 100)} %</span>
+      <span class="t">{t('conj.accueil.boss')}</span>
+      <span lang="ro" class="s muted">{t('conj.accueil.bossSous', { verbes: view.bossVerbs.slice(0, 3).join(', '), pct: Math.round(BOSS_UNLOCK * 100) })}</span>
     </span>
     <span class="pct">{Math.round(view.boss * 100)} %</span>
   </a>
@@ -147,19 +149,19 @@
 {/snippet}
 
 {#snippet tableBody()}
-  <p class="lt">Complète le présent</p>
-  <p class="note muted">Tape les 6 formes de <span lang="ro" class="b">{view?.vdj?.inf}</span>, sans regarder.</p>
+  <p class="lt">{t('conj.accueil.tableau.corps')}</p>
+  <p class="note muted">{tSplit('conj.accueil.tableau.note', 'inf')[0]}<span lang="ro" class="b">{view?.vdj?.inf}</span>{tSplit('conj.accueil.tableau.note', 'inf')[1]}</p>
 {/snippet}
 
 {#snippet sprintBody()}
-  <p class="lt">Sprint de 60 secondes</p>
-  <p class="note muted">Le plus de bonnes formes possible, avec tes réglages habituels.</p>
+  <p class="lt">{t('conj.accueil.sprint.corps')}</p>
+  <p class="note muted">{t('conj.accueil.sprint.note')}</p>
 {/snippet}
 
 {#snippet fini()}
   <Cigogne humeur="fiere" taille={96} />
-  <b class="bravo">Verbe du jour maîtrisé !</b>
-  <p class="note muted">Un nouveau verbe t’attend demain.</p>
+  <b class="bravo">{t('conj.accueil.fini.bravo')}</b>
+  <p class="note muted">{t('conj.accueil.fini.texte')}</p>
 {/snippet}
 
 <style>

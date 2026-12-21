@@ -1,5 +1,6 @@
 <script lang="ts">
   // C3 · Fiche temps ou mode : formation, emplois, exemples. Maquette validée le 2026-12-09.
+  import { t } from '../../i18n'
   import fichesFile from '../../../content/conjugaisons/fiches-temps.json'
   import { liveQuery } from 'dexie'
   import { tx, type Localized } from '../../engine/langs'
@@ -27,30 +28,30 @@
   const FICHES = fichesFile.fiches as Record<TenseId, Fiche>
 
   let { tense }: { tense: string } = $props()
-  let t = $derived((tense in TENSE_BY_ID ? tense : 'prezent') as TenseId)
-  let fiche = $derived(FICHES[t])
+  let tid = $derived((tense in TENSE_BY_ID ? tense : 'prezent') as TenseId)
+  let fiche = $derived(FICHES[tid])
   const ctx = liveQuery(() => loadConjContext())
 
   function train() {
     const c = $ctx
     if (!c) return
-    const pairs = pickTables({ verbs: c.verbs, tenses: [t], count: 5, skills: c.skills, now: new Date(), rng: seededRng(Date.now()) })
-    conjSession.current = { mode: 'tableau', title: TENSE_BY_ID[t].label, verbIds: [], tenses: [t], length: pairs.length, pairs }
+    const pairs = pickTables({ verbs: c.verbs, tenses: [tid], count: 5, skills: c.skills, now: new Date(), rng: seededRng(Date.now()) })
+    conjSession.current = { mode: 'tableau', title: TENSE_BY_ID[tid].label, verbIds: [], tenses: [tid], length: pairs.length, pairs }
     go('apprendre', 'conjugaisons/session')
   }
 </script>
 
 <section>
   <div class="cj-back">
-    <button class="cj-icon" aria-label="Retour" onclick={() => go('apprendre', 'conjugaisons')}>
+    <button class="cj-icon" aria-label={t('conj.retour')} onclick={() => go('apprendre', 'conjugaisons')}>
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
     </button>
-    <div><span class="cj-sub">Temps et modes</span><h1>{TENSE_BY_ID[t].label}</h1></div>
+    <div><span class="cj-sub">{t('conj.temps.sous')}</span><h1>{TENSE_BY_ID[tid].label}</h1></div>
   </div>
 
-  <div class="tabs" role="tablist" aria-label="Temps">
+  <div class="tabs" role="tablist" aria-label={t('conj.temps.label')}>
     {#each TENSES as x}
-      <button class="cj-chip" role="tab" aria-selected={x.id === t} onclick={() => replace('apprendre', `conjugaisons/temps/${x.id}`)}>{x.short}</button>
+      <button class="cj-chip" role="tab" aria-selected={x.id === tid} onclick={() => replace('apprendre', `conjugaisons/temps/${x.id}`)}>{x.short}</button>
     {/each}
   </div>
 
@@ -62,21 +63,21 @@
     </div>
   {:else}
     <div class="sec">
-      <span class="cj-label">Formation</span>
+      <span class="cj-label">{t('conj.temps.formation')}</span>
       <p>{@html tx(fiche.formation)}</p>
     </div>
     <div class="sec">
-      <span class="cj-label">Emplois</span>
+      <span class="cj-label">{t('conj.temps.emplois')}</span>
       <p>{@html tx(fiche.emplois)}</p>
     </div>
   {/if}
   <div class="sec">
-    <span class="cj-label">Autres exemples</span>
+    <span class="cj-label">{t('conj.temps.autresExemples')}</span>
     {#each fiche.exemples as ex}
       <div class="ex">
         <span class="grow"><span lang="ro" class="ro">{ex.ro}</span><span class="muted fr">{ex.fr}</span></span>
         {#if canSpeak()}
-          <button class="cj-listen" aria-label="Écouter" onclick={() => speakRo(ex.ro)}>
+          <button class="cj-listen" aria-label={t('conj.ecouter')} onclick={() => speakRo(ex.ro)}>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--ocre)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
           </button>
         {/if}
@@ -84,7 +85,7 @@
     {/each}
   </div>
 
-  <button class="btn block cj-big braise" onclick={train}>S'exercer : {TENSE_BY_ID[t].label.toLowerCase()}</button>
+  <button class="btn block cj-big braise" onclick={train}>{t('conj.temps.sEntrainer', { temps: TENSE_BY_ID[tid].label.toLowerCase() })}</button>
 </section>
 
 <style>
