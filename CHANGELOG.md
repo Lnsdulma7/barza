@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.101.0 — 2026-12-21
+
+Storklang v2, étape 24 : les pages de célébration (série, objectif atteint), le coffre animé, la liste du butin et le fil de la semaine lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/celebration.ts`
+- Même texte qu'avant ; pages non comparées dans le navigateur (elles ne s'ouvrent qu'à la validation de la série), relues ligne à ligne
+- Les messages de série et les libellés des jours restent au moteur (PR « messages du moteur »)
+
 ## 0.100.0 — 2026-12-21
 
 Storklang v2, étape 23 : le coffre, la barre d'objets, la fenêtre « Pimenter » et le sablier lisent leurs textes dans le catalogue.

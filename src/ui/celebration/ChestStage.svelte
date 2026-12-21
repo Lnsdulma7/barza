@@ -3,6 +3,7 @@
   // se secoue au toucher, le couvercle se soulève, les rayons tournent et le butin jaillit.
   // Sons : « Trésor » à l'ouverture (coffre en bois) ou « Trésor du dragon » (coffre de boss), puis « Butin du jour ».
   // Vibrations et sons suivent les réglages du Profil (feedback). Animation réduite : le coffre s'ouvre sans mouvement.
+  import { t } from '../../i18n'
   import { onDestroy } from 'svelte'
   import { isRareLoot, type ChestContent, type ChestLook } from '../../engine/objets'
   import { objetIcon } from '../coeurs/store'
@@ -80,7 +81,7 @@
   <div class="flash"></div>
   <svg class="ring" viewBox="-22 -22 44 44" aria-hidden="true"><polygon points="18,0 14.6,10.6 5.6,17.1 -5.6,17.1 -14.6,10.6 -18,0 -14.6,-10.6 -5.6,-17.1 5.6,-17.1 14.6,-10.6" fill="none" stroke="#ffe28a" stroke-width="3" stroke-linejoin="round" /></svg>
   <div class="rays" class:on={phase === 'ouvert'} aria-hidden="true">{@html raysSvg(halo.ray, halo.ray2)}</div>
-  <button class="chest" class:idle={phase === 'ferme'} class:shake={phase === 'secoue'} class:l1={lvl === 1} class:l2={lvl === 2} class:l3={lvl === 3} class:open={phase === 'ouvert'} onclick={open} aria-label="Ouvrir le coffre" disabled={phase !== 'ferme'}>
+  <button class="chest" class:idle={phase === 'ferme'} class:shake={phase === 'secoue'} class:l1={lvl === 1} class:l2={lvl === 2} class:l3={lvl === 3} class:open={phase === 'ouvert'} onclick={open} aria-label={t('chestStage.ouvrir')} disabled={phase !== 'ferme'}>
     <span class="glow"></span>
     <img class="cal lueur" src={im.lueur} alt="" />
     <img class="cal corps" src={im.corps} alt="" />
