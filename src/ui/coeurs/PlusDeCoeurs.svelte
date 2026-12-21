@@ -10,7 +10,12 @@
   import { buildRecovery, finishRecovery, recordRecoveryAnswer, type RecoveryQuestion } from '../../db/hearts-data'
   import { loadReviewContext } from '../../db/review-data'
   import { grade, type Verdict } from '../../engine/quiz'
-  import { RECOVERY_FAULTS, RECOVERY_GAIN, RECOVERY_QUESTIONS, RECOVERY_TRIES } from '../../engine/hearts'
+  import { MINIGAME_GAIN, minigameAvailable, RECOVERY_FAULTS, RECOVERY_GAIN, RECOVERY_QUESTIONS, RECOVERY_TRIES } from '../../engine/hearts'
+  import { gameFor } from '../../engine/minijeu'
+  import { silentLive } from '../silent'
+  import { routeOf } from '../../engine/coeur-pages'
+  import { dayKey } from '../../engine/xp'
+  import { go } from '../router.svelte'
   import { answerFeedback, feedback } from '../sfx'
   import { verdictTitle, type Title } from '../../engine/praise'
   import { drink } from '../../db/objets-data'
@@ -42,6 +47,14 @@
   let busy = $state(false)
 
   let h = $derived($heartsLive)
+  const silent = silentLive()
+  // Le Jeu du jour de Vulpița rend aussi des cœurs (+2, une fois par jour) : proposé ici tant qu'il n'est pas gagné (Storklang v3).
+  let jeuOffert = $derived(!!h && minigameAvailable(h.state, dayKey(new Date())))
+  /** On quitte l'exercice (la place est gardée comme avec « Quitter ») puis on ouvre le jeu. */
+  function jouerJeu() {
+    onquit(keep)
+    setTimeout(() => go('accueil', routeOf(gameFor(dayKey(new Date()), !!$silent))), 0)
+  }
   // Plume de résurrection (v0.14, maquette O3) : +5 à la place de la récupération.
   let plumes = $derived(count($inventoryLive, 'plume'))
   async function plume(e?: Event) {
@@ -136,6 +149,7 @@
 {#if plumes > 0}<button class="btn block big plume" disabled={busy} onclick={plume}><img src={$look('plume')} alt="" width="26" height="26" />{t('plusDeCoeurs.plume', { n: PLUME_GAIN })}</button>{/if}
       <button class="btn block big" class:braise={plumes === 0} class:secondary={plumes > 0} disabled={busy} onclick={start}>{t('plusDeCoeurs.lancer')}</button>
       {#if plumes > 0}<span class="muted s12 center-t">{t('plusDeCoeurs.plumes', { n: plumes })}</span>{/if}
+      {#if jeuOffert}<button class="btn secondary block" onclick={jouerJeu}>{t('plusDeCoeurs.jeuVulpita', { n: MINIGAME_GAIN })}</button>{/if}
       <button class="later" onclick={() => onquit(keep)}>{keep ? t('plusDeCoeurs.quitterGarder') : t('plusDeCoeurs.quitter')}</button>
     </div>
   {:else if phase === 'recup' && cur}
@@ -196,7 +210,8 @@
       <CoeursLigne count={0} size={18} />
       <div class="grow"></div>
       {#if plumes > 0}<button class="btn block big plume" disabled={busy} onclick={plume}><img src={$look('plume')} alt="" width="26" height="26" />{t('plusDeCoeurs.plume', { n: PLUME_GAIN })}</button>{/if}
-      <button class="btn block big" class:secondary={plumes > 0} onclick={() => onquit(keep)}>{keep ? t('plusDeCoeurs.quitterGarder') : t('plusDeCoeurs.quitter')}</button>
+      {#if jeuOffert}<button class="btn block big" class:braise={plumes === 0} class:secondary={plumes > 0} onclick={jouerJeu}>{t('plusDeCoeurs.jeuVulpita', { n: MINIGAME_GAIN })}</button>{/if}
+      <button class="btn block big" class:secondary={plumes > 0 || jeuOffert} onclick={() => onquit(keep)}>{keep ? t('plusDeCoeurs.quitterGarder') : t('plusDeCoeurs.quitter')}</button>
     </section>
   {/if}
 </div>

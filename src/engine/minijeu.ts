@@ -23,6 +23,11 @@ export function gameOfDay(day: string): MiniGame {
   return dayIndex(day) % 2 === 0 ? 'vendange' : 'marche'
 }
 
+/** Jeu proposé à ce joueur : la vendange se joue à l'oreille, donc le mode « sans écoute ni oral » prend toujours le Marché. */
+export function gameFor(day: string, silent: boolean): MiniGame {
+  return silent ? 'marche' : gameOfDay(day)
+}
+
 // ---------------------------------------------------------------- Vendange
 
 export const VENDANGE_MS = 60_000

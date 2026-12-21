@@ -31,6 +31,9 @@ describe('pages cœur', () => {
   it('jeu du jour déjà gagné : pas de page de Vulpița', () => {
     expect(choisirPage(ctx({ jeuAvailable: false }), undefined).game).toBeNull()
   })
+  it('mode sans écoute : la page propose le Marché, jamais la vendange', () => {
+    for (const day of ['2026-12-18', '2026-12-19']) expect(choisirPage(ctx({ day, silent: true }), undefined).game).toBe('marche')
+  })
   it('une sortie sans page remet le compteur à zéro', () => {
     const a = choisirPage(ctx(), undefined)
     const b = choisirPage(ctx({ count: 5 }), a.memory)
