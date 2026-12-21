@@ -19,11 +19,15 @@ export function showUpgradeFailure(target: HTMLElement, err: unknown) {
   save.className = 'btn'
   save.textContent = 'Exporter ma sauvegarde'
   save.addEventListener('click', async () => {
+    save.disabled = true
     try {
       downloadBackup(await exportStoredBackup(__APP_VERSION__))
-      status.textContent = 'Sauvegarde exportée.'
+      status.textContent = 'Sauvegarde enregistrée dans tes Téléchargements.'
     } catch (e) {
-      status.textContent = `Export impossible : ${(e as Error).message}`
+      console.error('Export de secours impossible', e)
+      status.textContent = "L'export n'a pas marché. Réessaie : tes données restent sur ce téléphone."
+    } finally {
+      save.disabled = false
     }
   })
   const retry = document.createElement('button')
@@ -32,4 +36,7 @@ export function showUpgradeFailure(target: HTMLElement, err: unknown) {
   retry.addEventListener('click', () => window.location.reload())
   box.append(title, text, save, retry, status)
   target.append(box)
+  // Annoncé tout de suite par le lecteur d'écran.
+  title.tabIndex = -1
+  title.focus()
 }
