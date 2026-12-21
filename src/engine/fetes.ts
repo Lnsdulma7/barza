@@ -3,6 +3,7 @@
 // Dates vérifiées le 2026-12-10 (timeanddate, officeholidays, Moldpres) : voir content/fetes/calendrier.json.
 
 import type { Localized } from './langs'
+import { msg } from '../i18n/lazy'
 
 export type DateRule =
   /** Même jour chaque année (mois 1-12). */
@@ -178,5 +179,5 @@ export function daysUntil(date: Date, today: Date): number {
 
 /** « Demain », « Dans 9 jours » : un compte à rebours doux, jamais un reproche. */
 export function dansLabel(n: number): string {
-  return n <= 1 ? 'Demain' : `Dans ${n} jours`
+  return n <= 1 ? msg('feteMoteur.demain') : msg('feteMoteur.dansJours', { n })
 }

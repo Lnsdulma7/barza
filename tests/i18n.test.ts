@@ -8,6 +8,8 @@ import { ACCESSOIRES } from '../src/ui/accessoires'
 import { SUCCES, FAMILLES, NIVEAU_FR } from '../src/engine/succes'
 import { PALIER_FR, CAT_FR, SPECIAUX } from '../src/engine/trophees'
 import { ACCESSOIRES_EXPLOIT } from '../src/db/succes-data'
+import { FETE_COURT, FETE_GRAM } from '../src/engine/fete-jour'
+import { SAISON_BULLE, HABILLAGE_LABEL } from '../src/engine/saison'
 import { BULLES, CADRES, CONFETTIS, CRIS_BOUTIQUE, TENUES, THEME_VARA } from '../src/ui/cosmetiques'
 
 describe('t()', () => {
@@ -114,6 +116,10 @@ describe('catalogues à lecture paresseuse (objets, boutique, accessoires, cosm�
   for (const [k, c] of Object.entries(CAT_FR)) textes.push([`catégorie ${k} nom`, c.nom], [`catégorie ${k} aide`, c.aide])
   for (const d of SPECIAUX) textes.push([`trophée spécial ${d.id} nom`, d.nom], [`trophée spécial ${d.id} aide`, d.aide])
   for (const [k, a] of Object.entries(ACCESSOIRES_EXPLOIT)) textes.push([`exploit ${k} nom`, a.nom], [`exploit ${k} desc`, a.desc])
+  for (const [k, v] of Object.entries(FETE_COURT)) textes.push([`fête ${k} nom court`, v])
+  for (const [k, g] of Object.entries(FETE_GRAM)) textes.push([`fête ${k} titre`, g.titre], [`fête ${k} ro`, g.ro], [`fête ${k} fr`, g.fr], [`fête ${k} explication`, g.explication], [`fête ${k} q ro`, g.q.ro], [`fête ${k} q fr`, g.q.fr], ...g.q.choix.map((c, i): [string, string] => [`fête ${k} choix ${i}`, c]))
+  for (const [k, v] of Object.entries(SAISON_BULLE)) textes.push([`bulle ${k} ro`, v[0]], [`bulle ${k} fr`, v[1]])
+  for (const [k, v] of Object.entries(HABILLAGE_LABEL)) textes.push([`habillage ${k}`, v])
   textes.push(['thème Vară nom', THEME_VARA.nom], ['thème Vară desc', THEME_VARA.desc])
 
   it.each(textes)('%s a un texte', (_nom, texte) => {

@@ -3,6 +3,8 @@
 // le 1er juin, le 1er septembre et le 1er décembre, à minuit. L'hiver a deux habillages : « colinde au village »
 // jusqu'à Boboteaza (19 janvier), puis « neige douce » jusqu'à fin février (revue designer).
 
+import { lazyObject, msg } from '../i18n/lazy'
+
 export type Saison = 'printemps' | 'ete' | 'automne' | 'hiver'
 /** Habillage de la scène : une saison, ou l'hiver des colinde. Nom des fichiers : `<habillage>-<moment>.svg`. */
 export type Habillage = Saison | 'hiver-colinde'
@@ -28,19 +30,19 @@ export function saisonKey(d: Date = new Date()): string {
   return `${s}:${y}`
 }
 
-/** Phrase de Barza à la première ouverture d'une saison. */
-export const SAISON_BULLE: Record<Saison, [string, string]> = {
-  printemps: ['A venit primăvara!', 'Le printemps est là !'],
-  ete: ['Vara e în toi!', 'L’été bat son plein !'],
-  automne: ['A venit toamna.', 'L’automne est arrivé.'],
-  hiver: ['Iarna bate la ușă.', 'L’hiver frappe à la porte.'],
-}
+/** Phrase de Barza à la première ouverture d'une saison : [roumain, traduction]. */
+export const SAISON_BULLE: Record<Saison, [string, string]> = lazyObject({
+  printemps: () => [msg('feteMoteur.saison.printemps.ro'), msg('feteMoteur.saison.printemps.fr')],
+  ete: () => [msg('feteMoteur.saison.ete.ro'), msg('feteMoteur.saison.ete.fr')],
+  automne: () => [msg('feteMoteur.saison.automne.ro'), msg('feteMoteur.saison.automne.fr')],
+  hiver: () => [msg('feteMoteur.saison.hiver.ro'), msg('feteMoteur.saison.hiver.fr')],
+})
 
 /** Description de la scène pour les lecteurs d'écran. */
-export const HABILLAGE_LABEL: Record<Habillage, string> = {
-  printemps: 'au printemps, sous le noyer en fleurs',
-  ete: 'en été, devant les tournesols',
-  automne: 'en automne, sous les feuilles qui tombent',
-  'hiver-colinde': 'en hiver, sous la neige, avec l’étoile des colinde',
-  hiver: 'en hiver, sous la neige',
-}
+export const HABILLAGE_LABEL: Record<Habillage, string> = lazyObject({
+  printemps: () => msg('feteMoteur.habillage.printemps'),
+  ete: () => msg('feteMoteur.habillage.ete'),
+  automne: () => msg('feteMoteur.habillage.automne'),
+  'hiver-colinde': () => msg('feteMoteur.habillage.hiverColinde'),
+  hiver: () => msg('feteMoteur.habillage.hiver'),
+})
