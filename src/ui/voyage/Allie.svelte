@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../../i18n'
   import { tx } from '../../engine/langs'
   import SonIcone from '../SonIcone.svelte'
   // M7 · Fiche d'un allié : présentation, façon de parler, répliques avec l'audio (planche des fiches validée).
@@ -22,22 +23,22 @@
 
 <section class="fiche">
   {#if a && met}
-    <SubHead over="Carnet de famille" title={a.name} back="#/profil/carnet" />
+    <SubHead over={t('allie.carnet')} title={a.name} back="#/profil/carnet" />
     <div class="card who">
-      <img src={allySprite(a.id, mood)} alt="{a.name}{mood === 'parle' ? ' parle' : ''}" width="96" height="103" />
+      <img src={allySprite(a.id, mood)} alt={mood === 'parle' ? t('etapeVoyage.parle', { nom: a.name }) : a.name} width="96" height="103" />
       <div class="id">
         <span class="meta">{tx(a.age)} · {tx(a.place)}</span>
-        <span class="muted s13">Rencontré à {STAGES[allyStage(STAGES, a.id)].name}</span>
+        <span class="muted s13">{t('allie.rencontre', { ville: STAGES[allyStage(STAGES, a.id)].name })}</span>
       </div>
     </div>
     <p class="bio">{tx(a.bio)}</p>
     <div class="card facts">
-      <div><span class="label">Façon de parler</span><span>{tx(a.register)}</span></div>
-      <div><span class="label">Grammaire travaillée avec</span><span>{tx(a.grammar)}</span></div>
-      <div><span class="label">Sujets</span><span>{tx(a.themes)}</span></div>
+      <div><span class="label">{t('allie.facon')}</span><span>{tx(a.register)}</span></div>
+      <div><span class="label">{t('allie.grammaire')}</span><span>{tx(a.grammar)}</span></div>
+      <div><span class="label">{t('allie.sujets')}</span><span>{tx(a.themes)}</span></div>
     </div>
     <div class="card lines">
-      <span class="label">Répliques</span>
+      <span class="label">{t('allie.repliques')}</span>
       {#each a.lines as l (l.ro)}
         <button class="line" onclick={() => say(l.ro)}>
           <span style="color:var(--ocre);display:inline-flex"><SonIcone size={18} /></span>
@@ -47,10 +48,10 @@
       {/each}
     </div>
     {#if a.review.status !== 'ok'}
-      <p class="muted s12">Répliques à faire relire par un natif{a.review.status === 'natif-requis' ? ' (tournures moldaves)' : ''}.</p>
+      <p class="muted s12">{t('allie.relire')}{a.review.status === 'natif-requis' ? t('allie.relireMd') : ''}.</p>
     {/if}
   {:else if $j}
-    <SubHead title="Pas encore rencontré" back="#/profil/carnet" />
+    <SubHead title={t('allie.pasRencontre')} back="#/profil/carnet" />
   {/if}
 </section>
 
