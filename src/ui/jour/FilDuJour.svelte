@@ -7,6 +7,7 @@
   import { reducedMotion } from '../fx/confetti'
   import Leu from '../lei/Leu.svelte'
   import Lettres from '../accueil/Lettres.svelte'
+  import { t } from '../../i18n'
   
   type Cta = { t: string; s: string; go: () => void }
   let { state: cs, step, jour, apprendre, quiz, duel, fete, hold = false }: {
@@ -94,11 +95,11 @@
   const ORDER: CheminStep[] = ['jour', 'apprendre', 'quiz']
   let cur = $derived(step === 'fini' ? 3 : ORDER.indexOf(step))
   // Wording validé le 2026-12-20 (W1) : des noms de matière, universels ; le temps est celui de TOUTE la session.
-  const TITRES = ['Vocabulaire', 'Grammaire et conjugaison', 'Synthèse']
+  let titres = $derived([t('filDuJour.vocabulaire'), t('filDuJour.grammaire'), t('filDuJour.synthese')])
   let steps = $derived([
-    { t: fete?.t[0] ?? TITRES[0], s: fete?.s[0] ?? jour.s, go: jour.go },
-    { t: fete?.t[1] ?? TITRES[1], s: fete?.s[1] ?? `${Math.min(cs.apprendre, CHEMIN_APPRENDRE)} sur ${CHEMIN_APPRENDRE} leçons faites`, go: apprendre },
-    { t: fete?.t[2] ?? TITRES[2], s: fete?.s[2] ?? '10 questions sur les notions du jour', go: quiz },
+    { t: fete?.t[0] ?? titres[0], s: fete?.s[0] ?? jour.s, go: jour.go },
+    { t: fete?.t[1] ?? titres[1], s: fete?.s[1] ?? t('filDuJour.leconsFaites', { n: Math.min(cs.apprendre, CHEMIN_APPRENDRE), total: CHEMIN_APPRENDRE }), go: apprendre },
+    { t: fete?.t[2] ?? titres[2], s: fete?.s[2] ?? t('filDuJour.syntheseSous'), go: quiz },
   ])
   // Jauge en 3 traits lumineux : un trait par étape ; l'étape en cours se remplit avec les leçons faites (au moins un éclat).
   let fill = $derived([0, 1, 2].map((i) => (i < cur ? 100 : i === cur ? (i === 1 ? Math.max(14, Math.round((100 * Math.min(cs.apprendre, CHEMIN_APPRENDRE)) / CHEMIN_APPRENDRE)) : 14) : 0)))
@@ -107,29 +108,29 @@
   let showSess = $derived(!showDuel || moving)
 </script>
 
-<section class="fil" bind:this={filEl} aria-label="Session du jour" style={fete?.vars}>
+<section class="fil" bind:this={filEl} aria-label={t('filDuJour.aria')} style={fete?.vars}>
   <ol>
     <li class="cur sess-li">
       <div class="swap" bind:this={swap}>
       {#if showSess}
       <div class="sess" bind:this={sessEl} class:fini class:fete={!!fete}>
         {#snippet corps()}
-          <span class="label"><span class="fl1"><Lettres t="Session du jour" /></span>{#if fini}<span class="term gold"><Lettres t=" · terminée" />{#each GLINTS as g, i}<i class="glint" style="left:{g[0]}%;top:{g[1]}px;animation-delay:{i * 0.38}s" aria-hidden="true"></i>{/each}</span>{:else}<span class="tm"> · ≈ 9 min</span>{/if}</span>
+          <span class="label"><span class="fl1"><Lettres t={t('filDuJour.sessionDuJour')} /></span>{#if fini}<span class="term gold"><Lettres t={t('filDuJour.terminee')} />{#each GLINTS as g, i}<i class="glint" style="left:{g[0]}%;top:{g[1]}px;animation-delay:{i * 0.38}s" aria-hidden="true"></i>{/each}</span>{:else}<span class="tm">{t('filDuJour.duree')}</span>{/if}</span>
           <span class="gauge" aria-hidden="true">{#each fill as f}<span><i class:cur={f > 0 && f < 100} style="width:{f}%"></i></span>{/each}</span>
           {#if fini}
-            <span class="c-t">Session accomplie</span>
-            <span class="c-s">À demain pour la suite.</span>
+            <span class="c-t">{t('filDuJour.accomplie')}</span>
+            <span class="c-s">{t('filDuJour.aDemain')}</span>
           {:else}
             {#if fete}<span class="c-k fk">{fete.k[cur]}</span>{/if}
             <span class="c-t">{steps[cur].t}</span>
             <span class="c-s">{steps[cur].s}</span>
           {/if}
-          <span class="chips3" aria-hidden="true">{#each TITRES as t, i}<span class:on={i === cur} class:ok={i < cur || fini}>{i < cur || fini ? '✓ ' : ''}{t === 'Grammaire et conjugaison' ? 'Grammaire' : t}</span>{/each}</span>
+          <span class="chips3" aria-hidden="true">{#each titres as titre, i}<span class:on={i === cur} class:ok={i < cur || fini}>{i < cur || fini ? '✓ ' : ''}{i === 1 ? t('filDuJour.grammaireCourt') : titre}</span>{/each}</span>
         {/snippet}
         {#if fini}
           <div class="cta fin">{@render corps()}</div>
         {:else}
-          <button class="cta braise" data-snd="emerveil" onclick={steps[cur].go} aria-label="{steps[cur].t} : {steps[cur].s}. Étape {cur + 1} sur 3.">
+          <button class="cta braise" data-snd="emerveil" onclick={steps[cur].go} aria-label={t('filDuJour.ctaAria', { titre: steps[cur].t, sous: steps[cur].s, n: cur + 1 })}>
             {@render corps()}
             {#if fete}<img class="f-ic" src={fete.icone} alt="" width="40" height="40" />{/if}
             <span class="go" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
@@ -145,10 +146,10 @@
             <path d="M32 47l10 10 18-21" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
           <div class="dtx">
-            <div class="kr"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" /></svg>Session accomplie</div>
-            <h2>{duel.state === 'gagne' ? `${duel.name} est vaincu` : duel.state === 'perdu' ? `${duel.name} a gagné cette manche` : `${duel.name} te défie`}</h2>
-            <div class="sb">{#if duel.state === 'gagne'}+15 lei gagnés. Nouveau défi demain.{:else if duel.state === 'perdu'}Rien de perdu : retente ou à demain.{:else}5 questions · facultatif · <Leu size={13} /> 15 lei{/if}</div>
-            {#if duel.state !== 'gagne'}<span class="gob">{duel.state === 'perdu' ? 'Revanche' : 'Relever le défi'}</span>{/if}
+            <div class="kr"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" /></svg>{t('filDuJour.accomplie')}</div>
+            <h2>{duel.state === 'gagne' ? t('filDuJour.vaincu', { nom: duel.name }) : duel.state === 'perdu' ? t('filDuJour.manche', { nom: duel.name }) : t('filDuJour.defie', { nom: duel.name })}</h2>
+            <div class="sb">{#if duel.state === 'gagne'}{t('filDuJour.gagneSous')}{:else if duel.state === 'perdu'}{t('filDuJour.perduSous')}{:else}{t('filDuJour.dispoSous')} <Leu size={13} /> {t('filDuJour.lei', { n: 15 })}{/if}</div>
+            {#if duel.state !== 'gagne'}<span class="gob">{duel.state === 'perdu' ? t('filDuJour.revanche') : t('filDuJour.relever')}</span>{/if}
           </div>
           <img class="zm" src={duel.sprite} alt="" width="56" />
         </svelte:element>

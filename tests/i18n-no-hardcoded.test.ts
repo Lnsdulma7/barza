@@ -12,7 +12,8 @@ const EXTRACTED = ['src/ui/TabBar.svelte', 'src/ui/screens/Accueil.svelte', 'src
   'src/ui/conj/ConjAccueil.svelte', 'src/ui/conj/ConjTemps.svelte', 'src/ui/conj/ConjVerbe.svelte', 'src/ui/conj/ConjVerbes.svelte',
   'src/ui/conj/PreparerSheet.svelte', 'src/ui/conj/BossIntro.svelte', 'src/ui/conj/BossTemps.svelte', 'src/ui/conj/ConjSession.svelte',
   'src/ui/screens/Profil.svelte', 'src/ui/screens/Stats.svelte', 'src/ui/screens/Cecr.svelte', 'src/ui/screens/Reglages.svelte',
-  'src/ui/progress/InfoSheet.svelte', 'src/ui/progress/SubHead.svelte']
+  'src/ui/progress/InfoSheet.svelte', 'src/ui/progress/SubHead.svelte',
+  'src/ui/jour/Stepper.svelte', 'src/ui/jour/SessionJour.svelte', 'src/ui/jour/FilDuJour.svelte']
 
 /** Gabarit d'un fichier Svelte : tout sauf <script> et <style>, commentaires HTML et SVG retirés. */
 function template(src: string): string {

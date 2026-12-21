@@ -3,6 +3,7 @@
   import { summarizeSession } from '../../engine/xp'
   import { xpLive } from '../xp/store'
   import { jourSince } from './jourSince'
+  import { t } from '../../i18n'
   const xp = xpLive()
   const since = jourSince()
   // XP gagnée depuis le début de la session (bonus de rappel inclus), mise à jour à chaque réponse.
@@ -11,24 +12,24 @@
   let last = 0
   $effect(() => { if (gain > last) { pop = false; requestAnimationFrame(() => (pop = true)) } last = gain })
   let { phase, n = 0, total = 0, onquit }: { phase: 0 | 1 | 2 | 3 | 4; n?: number; total?: number; onquit: () => void } = $props()
-  const NAMES = ['Jeu', 'Scène', 'Exercices', 'Cartes', 'Bilan']
+  let names = $derived([t('stepper.jeu'), t('stepper.scene'), t('stepper.exercices'), t('stepper.cartes'), t('stepper.bilan')])
   const FLEX = [3, 2, 3, 2, 2]
   const fill = (i: number) => (i < phase ? 100 : i === phase ? (total ? Math.min(100, (n / total) * 100) : phase === 4 ? 100 : 0) : 0)
 </script>
 
 <div class="top">
-  <div class="segs" role="progressbar" aria-label="Vocabulaire : {NAMES[phase]}" aria-valuemin="0" aria-valuemax="5" aria-valuenow={phase + 1}>
-    {#each NAMES as _, i}
+  <div class="segs" role="progressbar" aria-label={t('stepper.progressAria', { etape: names[phase] })} aria-valuemin="0" aria-valuemax="5" aria-valuenow={phase + 1}>
+    {#each names as _, i}
       <div class="seg" style:flex={FLEX[i]}><div style:width="{fill(i)}%"></div></div>
     {/each}
   </div>
-  <button class="icon" aria-label="Quitter le vocabulaire" onclick={onquit}>
+  <button class="icon" aria-label={t('stepper.quitter')} onclick={onquit}>
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
   </button>
 </div>
 <div class="sub">
-  <span class="name">{NAMES[phase]}</span>
-  <span class="xp" class:pop aria-live="polite" onanimationend={() => (pop = false)}>+{gain} XP{#if total} · {Math.min(n, total)}/{total}{/if}</span>
+  <span class="name">{names[phase]}</span>
+  <span class="xp" class:pop aria-live="polite" onanimationend={() => (pop = false)}>{t('stepper.gain', { n: gain })}{#if total}{t('stepper.avancement', { n: Math.min(n, total), total })}{/if}</span>
 </div>
 
 <style>
