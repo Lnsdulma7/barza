@@ -7,10 +7,11 @@
 // - un trophée par personnage : Apprendre et le mini duel comptent ensemble ;
 // - aucune XP ni aucun lei pour un palier (le trophée est la récompense).
 // Logique pure, testée dans tests/trophees.test.ts.
+import { lazyFields, lazyList, msg } from '../i18n/lazy'
 
 export type TropheeCat = 'super' | 'boss' | 'jeu' | 'bonus' | 'spe'
 export type Palier = 0 | 1 | 2 | 3
-export const PALIER_FR = ['Verrouillé', 'Bronze', 'Argent', 'Or'] as const
+export const PALIER_FR = lazyList(['tropheesMoteur.palierVerrouille', 'tropheesMoteur.palierBronze', 'tropheesMoteur.palierArgent', 'tropheesMoteur.palierOr'])
 
 export interface TropheeDef {
   id: string
@@ -31,21 +32,17 @@ export const SEUILS_BOSS = [1, 3, 5] as const
 export const SEUILS_JEU = [1, 10, 25] as const
 export const SEUILS_BONUS = [1, 7, 20] as const
 
-export const CAT_FR: Record<TropheeCat, { nom: string; aide: string }> = {
-  super: { nom: 'Super boss de ville', aide: 'Un par ville, celui qui ouvre la suivante.' },
-  boss: { nom: 'Boss et mini boss', aide: 'Victoires d’Apprendre et du mini duel, cumulées.' },
-  jeu: { nom: 'Jeux du jour', aide: 'Avec Vulpița, un jour sur deux.' },
-  bonus: { nom: 'Jeux bonus', aide: 'Avec les alliés, un jour sur quatre.' },
-  spe: { nom: 'Trophées spéciaux', aide: 'Des exploits précis, jamais le temps passé.' },
-}
+export const CAT_FR = Object.fromEntries(
+  (['super', 'boss', 'jeu', 'bonus', 'spe'] as const).map((c) => [c, lazyFields({}, { nom: () => msg(`tropheesMoteur.cat${c[0].toUpperCase()}${c.slice(1)}.nom`), aide: () => msg(`tropheesMoteur.cat${c[0].toUpperCase()}${c.slice(1)}.aide`) })]),
+) as Record<TropheeCat, { nom: string; aide: string }>
 
 export const SPECIAUX: TropheeDef[] = [
-  { id: 'revanche', nom: 'La revanche', cat: 'spe', seuils: [1, 5, 15], parfait: false, mesure: 'revanches', aide: 'Battre un boss qui t’avait battu à votre dernière rencontre.' },
-  { id: 'duelp', nom: 'Duel parfait', cat: 'spe', seuils: [1, 5, 15], parfait: false, mesure: 'duels sans faute', aide: 'Gagner le mini duel 5 sur 5, sans la faute permise.' },
-  { id: 'chasse', nom: 'Tableau de chasse', cat: 'spe', seuils: [4, 8, 16], parfait: false, mesure: 'mini boss différents vaincus', aide: 'Avoir battu au moins une fois chacun des 16 mini boss.' },
-  { id: 'cle', nom: 'Les clés des villes', cat: 'spe', seuils: [1, 4, 8], parfait: false, mesure: 'villes libérées', aide: 'Une ville est libérée quand son super boss et ses boss d’Apprendre sont tous vaincus.' },
-  { id: 'nid', nom: 'Le nid retrouvé', cat: 'spe', seuils: [1, 1, 1], parfait: false, mesure: 'retrouvailles', aide: 'Pièce unique en or : les retrouvailles avec Cocostârc à Ungheni.' },
-  { id: 'fetes', nom: 'Le calendrier complet', cat: 'spe', seuils: [3, 8, 15], parfait: false, mesure: 'fêtes réussies dans l’année', aide: 'Fêtes réussies (70 % du premier coup) sur une même année. Le meilleur compte.' },
+  lazyFields({ id: 'revanche', cat: 'spe', seuils: [1, 5, 15], parfait: false }, { nom: () => msg('tropheesMoteur.revanche.nom'), mesure: () => msg('tropheesMoteur.revanche.mesure'), aide: () => msg('tropheesMoteur.revanche.aide') }) as TropheeDef,
+  lazyFields({ id: 'duelp', cat: 'spe', seuils: [1, 5, 15], parfait: false }, { nom: () => msg('tropheesMoteur.duelp.nom'), mesure: () => msg('tropheesMoteur.duelp.mesure'), aide: () => msg('tropheesMoteur.duelp.aide') }) as TropheeDef,
+  lazyFields({ id: 'chasse', cat: 'spe', seuils: [4, 8, 16], parfait: false }, { nom: () => msg('tropheesMoteur.chasse.nom'), mesure: () => msg('tropheesMoteur.chasse.mesure'), aide: () => msg('tropheesMoteur.chasse.aide') }) as TropheeDef,
+  lazyFields({ id: 'cle', cat: 'spe', seuils: [1, 4, 8], parfait: false }, { nom: () => msg('tropheesMoteur.cle.nom'), mesure: () => msg('tropheesMoteur.cle.mesure'), aide: () => msg('tropheesMoteur.cle.aide') }) as TropheeDef,
+  lazyFields({ id: 'nid', cat: 'spe', seuils: [1, 1, 1], parfait: false }, { nom: () => msg('tropheesMoteur.nid.nom'), mesure: () => msg('tropheesMoteur.nid.mesure'), aide: () => msg('tropheesMoteur.nid.aide') }) as TropheeDef,
+  lazyFields({ id: 'fetes', cat: 'spe', seuils: [3, 8, 15], parfait: false }, { nom: () => msg('tropheesMoteur.fetes.nom'), mesure: () => msg('tropheesMoteur.fetes.mesure'), aide: () => msg('tropheesMoteur.fetes.aide') }) as TropheeDef,
 ]
 
 export interface Ville { id: string; ville: string; superBoss: { id: string; name: string }; apprendreBoss: { id: string }[] }
@@ -54,8 +51,8 @@ export interface Ville { id: string; ville: string; superBoss: { id: string; nam
 export function tropheeDefs(villes: Ville[], miniBoss: { id: string; name: string }[]): TropheeDef[] {
   const out: TropheeDef[] = villes.map((v) => ({ id: v.superBoss.id, nom: v.superBoss.name, cat: 'super', seuils: SEUILS_BOSS, parfait: true, ville: v.ville }))
   for (const b of miniBoss) out.push({ id: b.id, nom: b.name, cat: 'boss', seuils: SEUILS_BOSS, parfait: true })
-  out.push({ id: 'vendange', nom: 'Vendange', cat: 'jeu', seuils: SEUILS_JEU, parfait: true }, { id: 'marche', nom: 'Marché', cat: 'jeu', seuils: SEUILS_JEU, parfait: true })
-  for (const [id, nom] of [['drum', 'La drum'], ['placinte', 'Plăcintele Bunicii'], ['cosuri', 'Coșurile Tanei'], ['hora', 'Hora perechilor']]) out.push({ id, nom, cat: 'bonus', seuils: SEUILS_BONUS, parfait: true })
+  for (const id of ['vendange', 'marche']) out.push(lazyFields({ id, cat: 'jeu' as const, seuils: SEUILS_JEU, parfait: true }, { nom: () => msg(`tropheesMoteur.${id}`) }) as TropheeDef)
+  for (const id of ['drum', 'placinte', 'cosuri', 'hora']) out.push(lazyFields({ id, cat: 'bonus' as const, seuils: SEUILS_BONUS, parfait: true }, { nom: () => msg(`tropheesMoteur.${id}`) }) as TropheeDef)
   return [...out, ...SPECIAUX]
 }
 

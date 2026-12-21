@@ -5,6 +5,9 @@ import { fr } from '../src/i18n/fr'
 import { OBJETS, OBJET_FAMILLES, OBJET_IDS } from '../src/engine/objets'
 import { CATALOGUE } from '../src/engine/boutique'
 import { ACCESSOIRES } from '../src/ui/accessoires'
+import { SUCCES, FAMILLES, NIVEAU_FR } from '../src/engine/succes'
+import { PALIER_FR, CAT_FR, SPECIAUX } from '../src/engine/trophees'
+import { ACCESSOIRES_EXPLOIT } from '../src/db/succes-data'
 import { BULLES, CADRES, CONFETTIS, CRIS_BOUTIQUE, TENUES, THEME_VARA } from '../src/ui/cosmetiques'
 
 describe('t()', () => {
@@ -104,6 +107,13 @@ describe('catalogues à lecture paresseuse (objets, boutique, accessoires, cosm�
   for (const [k, a] of Object.entries(ACCESSOIRES)) textes.push([`accessoire ${k} nom`, a.nom])
   for (const [k, a] of Object.entries(ACCESSOIRES)) if (k !== 'sac') textes.push([`accessoire ${k} avec`, a.avec])
   for (const [n, rec] of Object.entries({ TENUES, CADRES, BULLES, CONFETTIS, CRIS_BOUTIQUE })) for (const [k, v] of Object.entries(rec)) textes.push([`${n} ${k} nom`, v.nom], [`${n} ${k} desc`, v.desc])
+  for (const x of SUCCES) textes.push([`succès ${x.id} nom`, x.nom], [`succès ${x.id} mesure1`, x.mesure1], [`succès ${x.id} mesure`, x.mesure], [`succès ${x.id} aide`, x.aide])
+  for (const f of FAMILLES) textes.push([`famille de succès ${f.id}`, f.nom])
+  for (const [i, n] of [...NIVEAU_FR].entries()) textes.push([`niveau ${i}`, n])
+  for (const [i, n] of [...PALIER_FR].entries()) textes.push([`palier ${i}`, n])
+  for (const [k, c] of Object.entries(CAT_FR)) textes.push([`catégorie ${k} nom`, c.nom], [`catégorie ${k} aide`, c.aide])
+  for (const d of SPECIAUX) textes.push([`trophée spécial ${d.id} nom`, d.nom], [`trophée spécial ${d.id} aide`, d.aide])
+  for (const [k, a] of Object.entries(ACCESSOIRES_EXPLOIT)) textes.push([`exploit ${k} nom`, a.nom], [`exploit ${k} desc`, a.desc])
   textes.push(['thème Vară nom', THEME_VARA.nom], ['thème Vară desc', THEME_VARA.desc])
 
   it.each(textes)('%s a un texte', (_nom, texte) => {
