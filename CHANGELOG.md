@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.66.3 — 2026-12-21
+
+Marches de grammaire et de conjugaison : en-tête rangé, croix qui marche (retours de Léo).
+
+- La croix ouvre enfin la feuille « Quitter cette marche ? » : ses styles manquaient, elle s'affichait sous l'écran, hors de vue, et ne marchait pas non plus sur l'écran d'intro
+- Échelle d'étapes en mots courts sur une ligne (Voir, Aidé, Seul, Varier, Bravo) : plus de texte qui déborde de sa pastille, à 360 et 320 px
+- Contexte en 2 lignes : « Session du jour · grammaire » avec les cœurs, puis le titre de la marche seul (2 lignes au plus)
+- Compteur à chiffres de largeur fixe, croix alignée sur la marge
+
 ## 0.66.2 — 2026-12-21
 
 Scènes de l'accueil : flocons du renard et yeux fermés.
