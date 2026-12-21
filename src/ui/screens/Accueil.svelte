@@ -382,7 +382,7 @@
   /* Le ciel vide au-dessus de Barza est rogné (la carte de session est juste au-dessus). */
   .feuWrap { overflow: clip; }
   /* Scène de l'étang (v0.64) : pleine image, plus de ciel vide à rogner au-dessus (l'ancienne scène du feu remontait de 16,4vw). */
-  .feuWrap > :global(.feu) { margin-top: 14px; }
+  .feuWrap > :global(.scenes) { margin-top: 14px; }
   .hello h1 :global(.name) { display: inline-block; position: relative; transition: color .25s; }
   .hello h1 :global(.name.red) { color: #ef6a5c; }
   .hello h1 { margin: 0; font-size: clamp(26px, 8.4vw, 34px); line-height: 1.08; font-weight: 700; letter-spacing: -.01em; }

@@ -12,6 +12,21 @@ Storklang v1, étape 1 : la sauvegarde passe au schéma 3, neutre en langue (rie
 - Une session mise en pause avant la mise à jour reprend avec les nouveaux noms (ses réponses rapportent bien de l'XP)
 - Écran de secours « Mise à jour impossible » (seulement si la conversion échoue) : tes données restent intactes et un bouton permet de les exporter
 - Tests : équivalence sur une sauvegarde réaliste (90 cartes, 267 révisions, 54 réponses de quiz, 20 erreurs) dont la photo a été prise par le code d'avant : XP, série, cartes, file du jour, statistiques, erreurs identiques ; panne en cours de route sans effet ; onglet périmé rattrapé ; export de secours réimportable. Relecture par un agent senior faite, ses remarques corrigées
+## 0.66.3 — 2026-12-21
+
+Marches de grammaire et de conjugaison : en-tête rangé, croix qui marche (retours de Léo).
+
+- La croix ouvre enfin la feuille « Quitter cette marche ? » : ses styles manquaient, elle s'affichait sous l'écran, hors de vue, et ne marchait pas non plus sur l'écran d'intro
+- Échelle d'étapes en mots courts sur une ligne (Voir, Aidé, Seul, Varier, Bravo) : plus de texte qui déborde de sa pastille, à 360 et 320 px
+- Contexte en 2 lignes : « Session du jour · grammaire » avec les cœurs, puis le titre de la marche seul (2 lignes au plus)
+- Compteur à chiffres de largeur fixe, croix alignée sur la marge
+
+## 0.66.2 — 2026-12-21
+
+Scènes de l'accueil : flocons du renard et yeux fermés.
+
+- Les flocons de la scène du renard (et les éléments animés de la plage et de l'étang gelé) apparaissent enfin : une ancienne feuille de style de l'accueil (`feu.css`) les cachait parce que le bloc de la scène portait la classe `feu`. Le bloc s'appelle maintenant `scenes`
+- Barza a les yeux fermés dans toutes les scènes du feu (plus de clignement)
 
 ## 0.66.1 — 2026-12-21
 

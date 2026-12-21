@@ -158,7 +158,7 @@
   let done = $derived(reached || (goal > 0 && today >= goal))
 </script>
 
-<div class="feu" role="group" aria-label="{LABEL[choix.id]}, {LABEL_MOMENT[choix.m]}, {LABEL_SAISON[choix.s]}">
+<div class="scenes" role="group" aria-label="{LABEL[choix.id]}, {LABEL_MOMENT[choix.m]}, {LABEL_SAISON[choix.s]}">
   <div class="scn" class:poke use:endormir={{ defilement: true }}>
     <div class="art" aria-hidden="true">{@html html}</div>
     <button class="hit" style="left:{ZONE[choix.id][0]}%;top:{ZONE[choix.id][1]}%;width:{ZONE[choix.id][2]}%;height:{ZONE[choix.id][3]}%" aria-label="Barza. Touche-la pour qu’elle réagisse." onclick={touch}></button>
@@ -177,7 +177,7 @@
 </div>
 
 <style>
-  .feu { display: flex; flex-direction: column; padding: 2px 0 4px; }
+  .scenes { display: flex; flex-direction: column; padding: 2px 0 4px; }
   /* Réserve la hauteur pendant le chargement de la scène (pas de saut de page). */
   /* Scène épurée (v0.56) : plus de cadre ni de fond, elle est posée sur le fond de l'accueil. Format 1,3 / 1 réservé pendant le chargement. */
   .scn { position: relative; line-height: 0; overflow: hidden; aspect-ratio: 260 / 182; border-radius: var(--radius); }
