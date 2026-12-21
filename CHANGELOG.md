@@ -9,6 +9,16 @@ Storklang v2, étape 17 : les boss d'Apprendre, les super boss et les cœurs (pa
 - Restent dans le moteur : noms et effets des objets, titres des familles d'objets, intitulés d'exercices du quiz de récupération
 - Reste à faire avant une 2e langue : l'accord « Ta/Ton » du nom d'exercice (`PlusDeCoeurs`) et `paused.label`
 
+Nouvelle scène d'accueil : l'école des cigognes. En forêt, Barza observe de dos une leçon : le maître promène son bâton sur le tableau à la craie (une cigogne qui livre un bébé dans une cheminée), trois élèves restent les yeux rivés sur le tableau, et Barza se laisse distraire par un papillon rose.
+
+- Rotation : journée (moment « jour ») du printemps (`src/engine/scene-rotation.ts`)
+- Calques WebP + CSS de 12 s comme le feu, les lavandes et la chasse : `src/ui/home/feu3q/ecole.html` et `feu3q/ecole/` (~410 Ko, chargés à l'affichage et gardés dans le cache hors-ligne comme les autres scènes), préfixe `ecl-`
+- Réplique de Barza : « Uite, un fluture! » ; zone tactile et saut au toucher ; réglage « réduire les animations » respecté
+
+## 0.92.1 — 2026-12-21
+
+Hors connexion, les scènes d'accueil en calques (feu, lavandes, chasse des cigognes) s'affichent maintenant en entier : leurs images WebP manquaient dans le cache hors-ligne (`vite.config.ts`, environ 1 Mo de plus à la mise à jour).
+
 ## 0.92.0 — 2026-12-21
 
 Storklang v2, étape 16 : la boutique, le vestiaire, la fiche d'objet, l'animation d'achat et les lei (note de fin d'exercice, barème, tas de pièces) lisent leurs textes dans le catalogue.
