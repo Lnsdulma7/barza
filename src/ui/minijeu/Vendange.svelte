@@ -1,6 +1,7 @@
 <script lang="ts">
   // J2 · Vendange (lot 14) : des grappes tombent ; toucher celles dont le mot suit la règle du jour.
   // 60 s, 12 grappes pour gagner, 3 erreurs au plus (une bonne grappe laissée tomber ne compte pas).
+  import { t } from '../../i18n'
   import { onDestroy, onMount, untrack } from 'svelte'
   import type { CardItem } from '../../engine/packs'
   import type { VocabItem } from '../../engine/content-types'
@@ -96,8 +97,8 @@
       if (ex) retenir.push(note(ex))
     }
     const secs = Math.round(Math.min(elapsed, VENDANGE_MS) / 1000)
-    const sub = `${caught} grappe${caught > 1 ? 's' : ''} · ${errors} erreur${errors > 1 ? 's' : ''} · ${secs} s`
-    onend({ won, parfait: won && errors === 0, sub: won ? sub : `${sub} · il en fallait ${VENDANGE_GOAL}${errors > VENDANGE_MAX_ERRORS ? ', 3 erreurs au plus' : ''}`, retenir })
+    const sub = `${t('vendangeJeu.grappes', { n: caught })} · ${t('vendangeJeu.erreurs', { n: errors })} · ${t('vendangeJeu.secondes', { n: secs })}`
+    onend({ won, parfait: won && errors === 0, sub: won ? sub : `${sub} · ${t('vendangeJeu.ilEnFallait', { n: VENDANGE_GOAL })}${errors > VENDANGE_MAX_ERRORS ? `, ${t('vendangeJeu.troisErreurs')}` : ''}`, retenir })
   }
 
   let left = $derived(Math.max(0, Math.ceil((VENDANGE_MS - elapsed) / 1000)))
@@ -106,17 +107,17 @@
 
 <section class="vend">
   <div class="bar">
-    <div class="track" role="timer" aria-label="{left} secondes"><div class="fill" style:width="{(left / 60) * 100}%"></div></div>
+    <div class="track" role="timer" aria-label={t('vendangeJeu.timerAria', { n: left })}><div class="fill" style:width="{(left / 60) * 100}%"></div></div>
     <span class="time">{Math.floor(left / 60)}:{String(left % 60).padStart(2, '0')}</span>
-    <button class="close" aria-label="Quitter" onclick={onquit}>
+    <button class="close" aria-label={t('vendangeJeu.quitter')} onclick={onquit}>
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
   </div>
   <div class="score">
     <span class="n"><img class="px" src={jeuIcon('grappe')} alt="" width="22" height="22" />{caught} / {VENDANGE_GOAL}</span>
-    <span class="muted s13">Erreurs <b class="ko">{errors}</b> / {VENDANGE_MAX_ERRORS}</span>
+    <span class="muted s13">{t('vendangeJeu.erreursLabel')} <b class="ko">{errors}</b> / {VENDANGE_MAX_ERRORS}</span>
   </div>
-  <div class="rule">Noms <b>{rule.short}</b> seulement</div>
+  <div class="rule">{t('vendangeJeu.regleA')} <b>{rule.short}</b> {t('vendangeJeu.regleB')}</div>
 
   <div class="field" bind:clientHeight={fieldH} bind:clientWidth={fieldW}>
     {#each visible as g (g.id)}
@@ -137,8 +138,8 @@
   </div>
 
   <div class="foot">
-    <img class="px" src={vulpita(mood)} alt="Vulpița" width="64" height="69" />
-    <img class="px" src={jeuIcon('panier')} alt="Le panier" width="72" height="72" />
+    <img class="px" src={vulpita(mood)} alt={t('vendangeJeu.vulpita')} width="64" height="69" />
+    <img class="px" src={jeuIcon('panier')} alt={t('vendangeJeu.panier')} width="72" height="72" />
     <span style="width: 64px"></span>
   </div>
 </section>

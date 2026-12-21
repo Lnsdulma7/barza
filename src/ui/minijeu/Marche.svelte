@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { t } from '../../i18n'
+  import type { MessageKey } from '../../i18n'
   import SonIcone from '../SonIcone.svelte'
   // J4 · Marché et J5 · correction (lot 14) : Vulpița tient le stand, 8 clients ; le prix est dit et écrit
   // en toutes lettres, jamais en chiffres ; on rend la monnaie en 1, 2, 5, 10, 20, 50 lei. 6 justes pour gagner.
@@ -34,8 +36,9 @@
   let tableau = $state(false)
   let mood = $state<Humeur>('contente')
   let reaction = $state<{ ro: string; fr: string; id: number } | undefined>()
-  const BRAVO: [string, string][] = [['Exact, mulțumesc!', 'Exact, merci !'], ['Bravo!', 'Bravo !'], ['Perfect, așa e!', 'Parfait, c’est ça !'], ['Ai socotit bine!', 'Tu as bien compté !']]
-  const OUPS: [string, string][] = [['Hm, nu chiar…', 'Hum, pas tout à fait…'], ['Mai socotește o dată!', 'Recompte encore une fois !'], ['Hai că poți!', 'Allez, tu peux le faire !']]
+  const line = (k: string) => [t(`${k}.ro` as MessageKey), t(`${k}.fr` as MessageKey)] as [string, string]
+  const BRAVO = () => (['bravo1', 'bravo2', 'bravo3', 'bravo4'] as const).map((k) => line(`marcheJeu.${k}`))
+  const OUPS = () => (['oups1', 'oups2', 'oups3'] as const).map((k) => line(`marcheJeu.${k}`))
   const pickLine = (l: [string, string][]) => l[Math.floor(Math.random() * l.length)]
 
   let c = $derived(clients[i])
@@ -62,7 +65,7 @@
     }
     combo = verdict === 'juste' ? combo + 1 : 0
     title = verdictTitle(verdict, combo)
-    const [ro, fr] = pickLine(verdict === 'juste' ? BRAVO : OUPS)
+    const [ro, fr] = pickLine(verdict === 'juste' ? BRAVO() : OUPS())
     reaction = { ro, fr, id: i }
     mood = verdict === 'juste' ? (combo >= 3 ? 'fiere' : 'contente') : 'decue'
     if (isComboMilestone(combo)) fire = { n: combo, id: i }
@@ -84,35 +87,35 @@
     const won = marcheWon(right)
     const retenir: Retenir[] = misses.slice(0, 2).map((m) => {
       const o = confusable(m.price)
-      return { ro: numberRo(m.price), note: o === undefined ? `${m.price}` : `${m.price}, à ne pas confondre avec ${numberRo(o)} (${o})` }
+      return { ro: numberRo(m.price), note: o === undefined ? `${m.price}` : t('marcheJeu.confondre', { prix: m.price, ro: numberRo(o), n: o }) }
     })
     const de = clients.find((x) => x.price >= 20 && x.price % 10 !== 0)
-    if (de && retenir.length < 3) retenir.push({ ro: leiRo(de.price), note: '« de » à partir de 20' })
-    onend({ won, parfait: won && right === MARCHE_CLIENTS, sub: `${right} juste${right > 1 ? 's' : ''} sur ${MARCHE_CLIENTS}${won ? '' : ` · il en fallait ${MARCHE_GOAL}`}`, retenir })
+    if (de && retenir.length < 3) retenir.push({ ro: leiRo(de.price), note: t('marcheJeu.deRegle') })
+    onend({ won, parfait: won && right === MARCHE_CLIENTS, sub: `${t('marcheJeu.justesSur', { n: right, total: MARCHE_CLIENTS })}${won ? '' : ` · ${t('marcheJeu.ilEnFallait', { n: MARCHE_GOAL })}`}`, retenir })
   }
 
   const kind = (v: number) => (v < 10 ? 'piece' : 'billet') as 'piece' | 'billet'
-  const unit = (v: number) => (v === 1 ? '1 leu' : `${v} lei`)
+  const unit = (v: number) => (v === 1 ? t('marcheJeu.leu') : t('marcheJeu.lei', { n: v }))
 </script>
 
 <section class="marche">
   <div class="bar">
-    <div class="track" role="progressbar" aria-label="Client {i + 1} sur {MARCHE_CLIENTS}"><div class="fill" style:width="{((i + (verdict ? 1 : 0)) / MARCHE_CLIENTS) * 100}%"></div></div>
+    <div class="track" role="progressbar" aria-label={t('marcheJeu.clientAria', { n: i + 1, total: MARCHE_CLIENTS })}><div class="fill" style:width="{((i + (verdict ? 1 : 0)) / MARCHE_CLIENTS) * 100}%"></div></div>
     <span class="muted s13 b">{i + 1}/{MARCHE_CLIENTS}</span>
-    <button class="close" aria-label="Quitter" onclick={() => { stopSpeech(); onquit() }}>
+    <button class="close" aria-label={t('marcheJeu.quitter')} onclick={() => { stopSpeech(); onquit() }}>
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
   </div>
-  <div class="meta muted s13"><span>Jeu du jour · Marché</span><span>Justes <b class="oc">{right}</b> · il en faut {MARCHE_GOAL}</span></div>
+  <div class="meta muted s13"><span>{t('marcheJeu.kicker')}</span><span>{t('marcheJeu.justes')} <b class="oc">{right}</b> · {t('marcheJeu.ilEnFaut', { n: MARCHE_GOAL })}</span></div>
 
   <div class="stand">
     {#key reaction?.id ?? -1}
-      <img class="px fox" class:hop={verdict === 'juste'} class:sad={verdict === 'faux'} src={vulpita(mood)} alt="Vulpița, au stand" width="78" height="84" />
+      <img class="px fox" class:hop={verdict === 'juste'} class:sad={verdict === 'faux'} src={vulpita(mood)} alt={t('marcheJeu.vulpitaAlt')} width="78" height="84" />
     {/key}
     <div class="bubble">
-      <span class="who">Vulpița, au stand</span>
+      <span class="who">{t('marcheJeu.vulpitaAlt')}</span>
       <span lang="ro" class="line">{c.line}</span>
-      {#if canSpeak()}<button class="listen" onclick={listen}><SonIcone size={18} /> Écouter</button>{/if}
+      {#if canSpeak()}<button class="listen" onclick={listen}><SonIcone size={18} /> {t('marcheJeu.ecouter')}</button>{/if}
     </div>
   </div>
 
@@ -123,31 +126,31 @@
   {/if}
 
   <div class="card rend">
-    <span class="r-l"><span class="label">Tu rends</span><b class="sum">{unit(total)}</b></span>
+    <span class="r-l"><span class="label">{t('marcheJeu.tuRends')}</span><b class="sum">{unit(total)}</b></span>
     <span class="picked">{#each picked.slice(0, 8) as v, k (k)}<img class="px" src={jeuIcon(kind(v))} alt="" width="22" height="22" />{/each}</span>
   </div>
 
   {#if verdict === 'faux'}
     <div class="grow"></div>
     <div class="feedback faux" role="status">
-      <span class="v-title" lang={title?.lang}>{title?.text} · il fallait rendre {unit(change(c))}</span>
+      <span class="v-title" lang={title?.lang}>{title?.text} · {t('marcheJeu.ilFallait', { unite: unit(change(c)) })}</span>
       <span lang="ro" class="s14">{c.paid} − {c.price} = <b>{leiRo(change(c))}</b></span>
       {#if marcheHint(c)}<span class="muted s13">{marcheHint(c)}</span>{/if}
-      <button class="tab-link" onclick={() => (tableau = true)}>Revoir les nombres (tableau)</button>
-      <button class="btn block" onclick={next}>{i + 1 >= MARCHE_CLIENTS ? 'Voir le résultat' : 'Client suivant'}</button>
+      <button class="tab-link" onclick={() => (tableau = true)}>{t('marcheJeu.revoir')}</button>
+      <button class="btn block" onclick={next}>{i + 1 >= MARCHE_CLIENTS ? t('marcheJeu.resultat') : t('marcheJeu.suivant')}</button>
     </div>
   {:else if verdict === 'juste'}
     <div class="grow"></div>
     <div class="feedback" class:excellent={title?.tone === 'excellent'} role="status">
       <span class="v-title"><span lang={title?.lang}>{title?.text}</span> {unit(change(c))}</span>
       <span lang="ro" class="s14">{leiRo(change(c))}</span>
-      <button class="btn block" onclick={next}>{i + 1 >= MARCHE_CLIENTS ? 'Voir le résultat' : 'Client suivant'}</button>
+      <button class="btn block" onclick={next}>{i + 1 >= MARCHE_CLIENTS ? t('marcheJeu.resultat') : t('marcheJeu.suivant')}</button>
     </div>
   {:else}
-    <span class="muted s12">Le prix n’est jamais écrit en chiffres : écoute ou lis, puis rends la monnaie. <button class="tab-link inline" onclick={() => (tableau = true)}>Tableau des nombres</button></span>
+    <span class="muted s12">{t('marcheJeu.jamaisChiffres')} <button class="tab-link inline" onclick={() => (tableau = true)}>{t('marcheJeu.tableau')}</button></span>
     <div class="coins">
       {#each COINS as v (v)}
-        <button class="coin" class:on={sel[v]} onclick={() => add(v)} aria-label="Ajouter {unit(v)}">
+        <button class="coin" class:on={sel[v]} onclick={() => add(v)} aria-label={t('marcheJeu.ajouter', { unite: unit(v) })}>
           {#if sel[v]}<span class="badge">×{sel[v]}</span>{/if}
           <img class="px" src={jeuIcon(kind(v))} alt="" width="30" height="30" />{unit(v)}
         </button>
@@ -155,8 +158,8 @@
     </div>
     <div class="grow"></div>
     <div class="actions">
-      <button class="btn secondary clear" onclick={() => (sel = {})} disabled={total === 0}>Effacer</button>
-      <button class="btn go" onclick={give} disabled={total === 0}>Rendre</button>
+      <button class="btn secondary clear" onclick={() => (sel = {})} disabled={total === 0}>{t('marcheJeu.effacer')}</button>
+      <button class="btn go" onclick={give} disabled={total === 0}>{t('marcheJeu.rendre')}</button>
     </div>
   {/if}
 </section>

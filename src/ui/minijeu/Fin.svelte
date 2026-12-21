@@ -1,5 +1,6 @@
 <script lang="ts">
   // J3 (gagné, +1 cœur) et J6 (raté, on rejoue) du lot 14.
+  import { t } from '../../i18n'
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import { heartsLive } from '../coeurs/store'
   import { vulpita, type Retenir } from './assets'
@@ -25,33 +26,33 @@
 <section class="fin">
   <div class="grow"></div>
   <div class="top">
-    <img class="px" src={vulpita(won ? 'fiere' : 'decue')} alt={won ? 'Vulpița, fière' : 'Vulpița, déçue'} width="130" height="139" />
+    <img class="px" src={vulpita(won ? 'fiere' : 'decue')} alt={won ? t('minijeuFin.fiere') : t('minijeuFin.decue')} width="130" height="139" />
     <span class="label">{label}</span>
-    <h1>{won ? 'Bravo, Léo!' : 'Pas cette fois'}</h1>
+    <h1>{won ? t('minijeuFin.bravo', { nom: t('profil.nom') }) : t('minijeuFin.pasCetteFois')}</h1>
     <span class="muted s14">{sub}</span>
     {#if won && h}
       <span class="gain">
         <CoeursLigne count={h.count} size={22} />
         {#if gained}<b>+1</b>{/if}
       </span>
-      {#if !gained}<span class="muted s13">Ton cœur du jour est déjà gagné : cette partie était pour le plaisir.</span>{/if}
+      {#if !gained}<span class="muted s13">{t('minijeuFin.dejaGagne')}</span>{/if}
     {/if}
   </div>
   {#if won && ups.length}<TropheeGagne {ups} />{/if}
   <div class="card ret">
-    <span class="label">À retenir</span>
+    <span class="label">{t('minijeuFin.aRetenir')}</span>
     {#each retenir as r, k (k)}
       <span><b lang="ro">{r.ro}</b> <span class="muted">· {r.note}</span></span>
     {/each}
-    <span class="muted s12">{won ? demain : 'Aucun cœur perdu ici. Rejoue autant que tu veux aujourd’hui.'}</span>
+    <span class="muted s12">{won ? demain : t('minijeuFin.aucunCoeur')}</span>
   </div>
   <div class="grow"></div>
   {#if won}
-    <button class="btn block" onclick={onclose}>Continuer</button>
-    <button class="link" onclick={onagain}>Rejouer</button>
+    <button class="btn block" onclick={onclose}>{t('minijeuFin.continuer')}</button>
+    <button class="link" onclick={onagain}>{t('minijeuFin.rejouer')}</button>
   {:else}
-    <button class="btn block" onclick={onagain}>Rejouer</button>
-    <button class="link" onclick={onclose}>Plus tard</button>
+    <button class="btn block" onclick={onagain}>{t('minijeuFin.rejouer')}</button>
+    <button class="link" onclick={onclose}>{t('minijeuFin.plusTard')}</button>
   {/if}
 </section>
 

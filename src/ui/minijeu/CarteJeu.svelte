@@ -1,5 +1,6 @@
 <script lang="ts">
   // Carte « Jeu du jour » de l'accueil (tuile vert vigne, lot 17) et bouton compact pendant la pause (H5).
+  import { t } from '../../i18n'
   import { minigameAvailable } from '../../engine/hearts'
   import { gameOfDay, ruleOfDay } from '../../engine/minijeu'
   import { dayKey } from '../../engine/xp'
@@ -9,35 +10,35 @@
   let { compact = false }: { compact?: boolean } = $props()
   const today = dayKey(new Date())
   const game = gameOfDay(today)
-  const title = game === 'vendange' ? ruleOfDay(today).title : 'Rends la monnaie en lei'
+  const title = game === 'vendange' ? ruleOfDay(today).title : t('carteJeu.titreMarche')
   let h = $derived($heartsLive)
   let open = $derived(!h || minigameAvailable(h.state, today))
-  const nom = game === 'vendange' ? 'Vendange' : 'Marché'
+  const nom = game === 'vendange' ? t('carteJeu.vendange') : t('carteJeu.marche')
 </script>
 
 {#if compact}
   <a class="btn secondary block cmp" href="#/accueil/jeu">
-    <img class="px" src={vulpita('contente')} alt="" width="26" height="28" />Jeu du jour · +1 <img class="px" src={objetIcon('coeur')} alt="cœur" width="18" height="18" />
+    <img class="px" src={vulpita('contente')} alt="" width="26" height="28" />{t('carteJeu.compact')} <img class="px" src={objetIcon('coeur')} alt={t('carteJeu.coeurAlt')} width="18" height="18" />
   </a>
 {:else}
   <!-- Variante A (choisie par Léo le 2026-12-19) : Vulpița en très grand, son corps chevauche le bord droit du bloc vert. -->
   <div class="zone">
     <div class="jdj" class:fait={!open}>
       {#if open}
-        <a class="carre braise" style="--braise: var(--vigne-text)" href="#/accueil/jeu" aria-label={`Jeu du jour, ${nom} : ${title}. Un cœur à gagner. Entrer.`}>
-          <span class="lb">Jeu du jour · {nom}</span>
+        <a class="carre braise" style="--braise: var(--vigne-text)" href="#/accueil/jeu" aria-label={t('carteJeu.aria', { nom, titre: title })}>
+          <span class="lb">{t('carteJeu.kicker', { nom })}</span>
           <span class="t">{title}</span>
-          <span class="s">Gagne <img class="px hrt" src={objetIcon('coeur')} alt="un cœur" width="16" height="16" /> chaque jour.</span>
-          <span class="act"><span class="entrer">Entrer
+          <span class="s">{t('carteJeu.gagne')} <img class="px hrt" src={objetIcon('coeur')} alt={t('carteJeu.unCoeurAlt')} width="16" height="16" /> {t('carteJeu.chaqueJour')}</span>
+          <span class="act"><span class="entrer">{t('carteJeu.entrer')}
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" /></svg></span></span>
         </a>
         <a class="fox" href="#/accueil/jeu" tabindex="-1" aria-hidden="true"><img src={vulpita('contente')} alt="" /></a>
       {:else}
-        <div class="carre" role="group" aria-label="Jeu du jour fait : cœur gagné, prochain jeu demain.">
-          <span class="lb">Jeu du jour · {nom}</span>
+        <div class="carre" role="group" aria-label={t('carteJeu.faitAria')}>
+          <span class="lb">{t('carteJeu.kicker', { nom })}</span>
           <span class="t">{title}</span>
-          <span class="s">Prochain jeu demain</span>
-          <span class="act"><span class="gagne">✓ <img class="px hrt" src={objetIcon('coeur')} alt="Cœur" width="16" height="16" /> gagné</span></span>
+          <span class="s">{t('carteJeu.prochain')}</span>
+          <span class="act"><span class="gagne">✓ <img class="px hrt" src={objetIcon('coeur')} alt={t('carteJeu.coeurGagne')} width="16" height="16" /> {t('carteJeu.gagneLabel')}</span></span>
         </div>
         <span class="fox" aria-hidden="true"><img src={vulpita('fiere')} alt="" /></span>
       {/if}
