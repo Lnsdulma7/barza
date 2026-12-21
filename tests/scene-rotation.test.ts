@@ -47,6 +47,15 @@ describe('rotation des scènes de l’accueil', () => {
     expect(sceneSuivante('hiver', 'jour', null)).toBe('feu')
   })
 
+  it('les lavandes : seulement l’été, en plein jour', () => {
+    expect(scenesValables('ete', 'jour')).toEqual(['feu', 'plage', 'lavandes'])
+    for (const m of ['aube', 'soir', 'nuit'] as Moment[]) expect(scenesValables('ete', m)).not.toContain('lavandes')
+    for (const s of ['printemps', 'automne', 'hiver'] as Saison[]) for (const m of MOMENTS) expect(scenesValables(s, m)).not.toContain('lavandes')
+    expect(sceneSuivante('ete', 'jour', 'plage')).toBe('lavandes')
+    expect(sceneSuivante('ete', 'jour', 'lavandes')).toBe('feu')
+    expect(fichierScene('lavandes', 'ete', 'jour')).toBe('lavandes')
+  })
+
   it('les fichiers des variantes suivent le moment', () => {
     expect(fichierScene('feu', 'hiver', 'soir')).toBe('hiver-soir')
     expect(fichierScene('feu', 'ete', 'nuit')).toBe('ete-jour')
