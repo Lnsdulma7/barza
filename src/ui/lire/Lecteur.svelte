@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { t } from '../../i18n'
+  import { allyShort } from '../../i18n/helpers'
   import { tx } from '../../engine/langs'
   // L3-L6 · Lecteur d'histoire (lot 18, VALIDÉ sur recos) : récit en Literata + bulles des alliés, page par page ;
   // écoute de la page (vitesse 1× ou 0,8×), français à la demande, mot touché = fiche et ajout aux révisions ;
@@ -203,26 +205,25 @@
     phase = 'lire'
     window.scrollTo(0, 0)
   }
-  const SHORT: Record<string, string> = { andrei: 'Andrei', bunica: 'Bunica', cumatra: 'Tania', nicu: 'Nea Nicu', lilia: 'Lilia', nanas: 'Nașul', leo: 'Léo' }
-  const nameOf = (b: StoryBlock): string => b.name ?? SHORT[b.who ?? ''] ?? b.who ?? ''
+  const nameOf = (b: StoryBlock): string => b.name ?? (b.who === 'leo' ? t('profil.nom') : allyShort(b.who ?? ''))
   // Titres calculés page par page : une page qui commence par des répliques rouvre une partie.
   const titles = new Map<number, string>()
   if (story) for (const g of pages) for (const [k, v] of sectionTitles(g.map((i) => story.blocks[i]), nameOf)) titles.set(g[k], v)
 </script>
 
 {#if !story}
-  <section class="card"><p>Cette histoire n’existe pas.</p><a href="#/lire/histoires">Retour aux histoires</a></section>
+  <section class="card"><p>{t('lecteur.inexistante')}</p><a href="#/lire/histoires">{t('lecteur.retourHistoires')}</a></section>
 {:else if phase === 'lire'}
   <section class="reader" style={`--read-size: ${size}px`}>
     <header class="top">
-      <a href="#/lire/histoires" class="round" aria-label="Retour aux histoires">
+      <a href="#/lire/histoires" class="round" aria-label={t('lecteur.retourHistoires')}>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
       </a>
       <div class="titles">
         <h1 lang="ro">{story.title}</h1>
-        <span class="muted s12">{story.level} · {tx(story.where)} · paragraphe {page + 1} sur {pages.length}</span>
+        <span class="muted s12">{t('lecteur.sousTitre', { niveau: story.level, lieu: tx(story.where), n: page + 1, total: pages.length })}</span>
       </div>
-      <button class="round aa" onclick={cycleSize} aria-label={`Taille du texte : ${size} pixels`}>Aa</button>
+      <button class="round aa" onclick={cycleSize} aria-label={t('lecteur.tailleAria', { n: size })}>{t('lecteur.aa')}</button>
     </header>
     <div class="progress" aria-hidden="true"><span style={`width: ${Math.round((100 * (page + 1)) / pages.length)}%`}></span></div>
 
@@ -270,7 +271,7 @@
         </div>
       {/each}
       {#if page === 0}
-        <p class="hint muted s13">Touche un mot souligné pour sa traduction. L’accent de la voix est celui du roumain standard.</p>
+        <p class="hint muted s13">{t('lecteur.indice')}</p>
       {/if}
       {#if story.region && page === pages.length - 1}
         <p class="md s13"><b>{story.region.code.toUpperCase()}</b> {tx(story.region.note)}</p>
@@ -279,21 +280,21 @@
 
     <div class="player">
       {#if canSpeak()}
-        <button class="ghost" onclick={replay} aria-label="Réécouter la page">
+        <button class="ghost" onclick={replay} aria-label={t('lecteur.reecouterPage')}>
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
         </button>
-        <button class="play" onclick={playPage} aria-label={playing ? 'Pause' : 'Écouter la page'}>
+        <button class="play" onclick={playPage} aria-label={playing ? t('lecteur.pause') : t('lecteur.ecouterPage')}>
           {#if playing}
             <svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
           {:else}
             <svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>
           {/if}
         </button>
-        <button class="chip" aria-pressed={slow} onclick={() => (slow = !slow)} aria-label="Vitesse de lecture">{slow ? '0,8×' : '1×'}</button>
+        <button class="chip" aria-pressed={slow} onclick={() => (slow = !slow)} aria-label={t('lecteur.vitesse')}>{slow ? '0,8×' : '1×'}</button>
       {/if}
       <span class="grow"></span>
-      <button class="chip" aria-pressed={showFr} onclick={() => (showFr = !showFr)} aria-label="Afficher le français">FR</button>
-      <button class="btn suite" onclick={next}>{page < pages.length - 1 ? 'Suite' : 'Questions'}</button>
+      <button class="chip" aria-pressed={showFr} onclick={() => (showFr = !showFr)} aria-label={t('lecteur.afficherFr')}>FR</button>
+      <button class="btn suite" onclick={next}>{page < pages.length - 1 ? t('lecteur.suite') : t('lecteur.questions')}</button>
     </div>
   </section>
 
@@ -302,12 +303,12 @@
     {@const it = w?.ref ? ALL_ITEMS.get(w.ref) : undefined}
     <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
     <div class="veil" onclick={() => (open = null)}></div>
-    <div class="sheet" role="dialog" aria-label={`Mot : ${open.key}`}>
+    <div class="sheet" role="dialog" aria-label={t('lecteur.motAria', { mot: open.key })}>
       <span class="grip" aria-hidden="true"></span>
       <div class="sh-head">
         <span class="sh-w" lang="ro">{segments(`[${open.key}]`)[0].t}</span>
         {#if canSpeak()}
-          <button class="round" aria-label="Écouter" onclick={() => speakRo(open!.key, { rate: slow ? 0.8 : 1 })}>
+          <button class="round" aria-label={t('commun.ecouter')} onclick={() => speakRo(open!.key, { rate: slow ? 0.8 : 1 })}>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
           </button>
         {/if}
@@ -315,22 +316,22 @@
       <span class="sh-fr">{frNb(w?.fr ?? '')}</span>
       {#if it}
         <div class="sh-base">
-          <span class="label">Forme de base</span>
+          <span class="label">{t('lecteur.formeBase')}</span>
           <span lang="ro"><b>{it.ro}</b></span>
           <span class="muted s13">{frNb(it.fr)}</span>
           {#if it.region}<span class="s12"><b class="mdtag">MD</b> {tx(it.region.note)}</span>{/if}
         </div>
         {@const st = states.get(it.id) ?? 'aucune'}
         {#if st === 'apprise'}
-          <span class="in">Déjà dans tes révisions</span>
+          <span class="in">{t('lecteur.dejaRevisions')}</span>
         {:else if st === 'prioritaire'}
-          <span class="in">Ajouté : il arrive en tête de tes nouvelles cartes.</span>
+          <span class="in">{t('lecteur.ajoute')}</span>
         {:else}
-          <button class="btn block big" onclick={() => addNow(it.id)}>{st === 'nouvelle' ? 'Le réviser en priorité' : 'Ajouter aux révisions'}</button>
-          <span class="muted s12 c">{st === 'nouvelle' ? 'Ce mot attend déjà dans tes nouvelles cartes : il passera en tête.' : 'Tu peux aussi l’ajouter à la fin, avec les autres mots touchés.'}</span>
+          <button class="btn block big" onclick={() => addNow(it.id)}>{st === 'nouvelle' ? t('lecteur.reviserPriorite') : t('lecteur.ajouterRevisions')}</button>
+          <span class="muted s12 c">{st === 'nouvelle' ? t('lecteur.attendDeja') : t('lecteur.ajouterFin')}</span>
         {/if}
       {:else}
-        <span class="muted s12">Mot d’usage ou nom propre : pas de carte de révision.</span>
+        <span class="muted s12">{t('lecteur.sansCarte')}</span>
       {/if}
     </div>
   {/if}
@@ -338,10 +339,10 @@
   {@const q = qs[qi]}
   <section class="quest">
     <header class="top">
-      <button class="round" aria-label="Revenir à la lecture" onclick={() => (phase = 'lire')}>
+      <button class="round" aria-label={t('lecteur.revenirLecture')} onclick={() => (phase = 'lire')}>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
       </button>
-      <div class="titles"><h1 lang="ro">{story.title}</h1><span class="muted s12">Question {qi + 1} sur {qs.length}</span></div>
+      <div class="titles"><h1 lang="ro">{story.title}</h1><span class="muted s12">{t('lecteur.questionN', { n: qi + 1, total: qs.length })}</span></div>
     </header>
     <div class="steps" aria-hidden="true">
       {#each qs as _, i}<span class:ok={results[i] === true} class:ko={results[i] === false} class:cur={i === qi && results[i] === undefined}></span>{/each}
@@ -350,7 +351,7 @@
       <img src={allySprite(story.ally, 'pensif')} alt="" width="56" height="60" />
       <div class="ask-b"><span lang="ro" class="ask-q">{q.q}</span><span class="muted s13">{frNb(q.fr)}</span></div>
     </div>
-    <div class="opts" role="radiogroup" aria-label="Réponses">
+    <div class="opts" role="radiogroup" aria-label={t('lecteur.reponsesAria')}>
       {#each q.options as o, i}
         <button role="radio" aria-checked={picked === i} class="opt" class:good={picked !== null && i === q.answer} class:bad={picked === i && i !== q.answer} disabled={picked !== null && picked !== i && i !== q.answer} onclick={() => choose(i)}>
           <span lang="ro">{o}</span>
@@ -363,8 +364,8 @@
       <div class="feedback" class:faux={picked !== q.answer} class:excellent={picked === q.answer && qTitle?.tone === 'excellent'} role="status">
         <span class="v-title" lang={qTitle?.lang}>{qTitle?.text}</span>
         <span lang="ro">« {q.proof} »</span>
-        <span class="muted s12">La phrase du texte qui donne la réponse.</span>
-        <button class="btn block big" onclick={nextQuestion}>{qi < qs.length - 1 ? 'Continuer' : 'Voir le bilan'}</button>
+        <span class="muted s12">{t('lecteur.phraseProuve')}</span>
+        <button class="btn block big" onclick={nextQuestion}>{qi < qs.length - 1 ? t('lecteur.continuer') : t('lecteur.voirBilan')}</button>
       </div>
     {/if}
   </section>
@@ -373,25 +374,25 @@
     <div class="b-head">
       <Cigogne humeur={good === qs.length ? 'fiere' : good >= qs.length / 2 ? 'contente' : 'encourage'} taille={84} />
       <div class="col">
-        <span class="label">Histoire terminée</span>
+        <span class="label">{t('lecteur.terminee')}</span>
         <span class="b-t" lang="ro">{story.title}</span>
-        <span class="muted s14">{good} question{good > 1 ? 's' : ''} sur {qs.length} · {wordCount(story)} mots lus</span>
+        <span class="muted s14">{t('lecteur.bilanQuestions', { n: good, total: qs.length, mots: wordCount(story) })}</span>
       </div>
     </div>
     <div class="frise" aria-hidden="true"></div>
     <div class="gains">
-      <div class="gain"><span class="g-n xp">+{xp} XP</span><span class="muted s12">{xp ? 'sur les bonnes réponses' : 'pas d’XP cette fois'}</span></div>
-      <div class="gain"><span class="g-n"><Leu size={22} /> +{lei} lei</span><span class="muted s12">{lei ? '1re lecture' : 'déjà lue'}</span></div>
+      <div class="gain"><span class="g-n xp">{t('lecteur.xp', { n: xp })}</span><span class="muted s12">{xp ? t('lecteur.xpBonnes') : t('lecteur.xpAucun')}</span></div>
+      <div class="gain"><span class="g-n"><Leu size={22} /> {t('lecteur.lei', { n: lei })}</span><span class="muted s12">{lei ? t('lecteur.premiereLecture') : t('lecteur.dejaLue')}</span></div>
     </div>
     <a class="rep" href={`#/lire/repeter/${encodeURIComponent(story.id)}`}>
       <span class="rmic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg></span>
-      <span class="col"><span class="r-t">Répéter à voix haute</span><span class="muted s13">{shadowLines(story).length} phrases : écoute, répète, compare ta voix.</span><span class="muted s12">Pas de notation enregistrée dans ta progression. Ta voix est stockée seulement sur ton téléphone.</span></span>
+      <span class="col"><span class="r-t">{t('lecteur.repeter')}</span><span class="muted s13">{t('lecteur.repeterSous', { n: shadowLines(story).length })}</span><span class="muted s12">{t('lecteur.repeterPrive')}</span></span>
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
     </a>
     <div class="words">
-      <span class="label">Les mots que tu as touchés ({touched.length})</span>
+      <span class="label">{t('lecteur.motsTouches', { n: touched.length })}</span>
       {#if !touched.length}
-        <span class="muted s13">Aucun cette fois. À la relecture, touche les mots qui te résistent.</span>
+        <span class="muted s13">{t('lecteur.aucunMot')}</span>
       {/if}
       {#each touched as k}
         {@const w = story.words[k]}
@@ -399,23 +400,23 @@
         <div class="wrow">
           <span class="col"><b lang="ro">{it?.ro ?? k}</b><span class="muted s13">{it?.fr ?? w?.fr}</span></span>
           {#if !it}
-            <span class="muted s12">sans carte</span>
+            <span class="muted s12">{t('lecteur.sansCarteCourt')}</span>
           {:else if states.get(it.id) === 'apprise' || states.get(it.id) === 'prioritaire'}
-            <span class="muted s12">{states.get(it.id) === 'apprise' ? 'dans tes cartes' : 'ajouté'}</span>
+            <span class="muted s12">{states.get(it.id) === 'apprise' ? t('lecteur.dansCartes') : t('lecteur.ajouteCourt')}</span>
           {:else}
-            <button class="box" role="checkbox" aria-checked={choice.has(it.id)} aria-label={`Ajouter ${it.ro}`} onclick={() => toggle(it.id)}>{choice.has(it.id) ? '✓' : ''}</button>
+            <button class="box" role="checkbox" aria-checked={choice.has(it.id)} aria-label={t('lecteur.ajouterAria', { mot: it.ro })} onclick={() => toggle(it.id)}>{choice.has(it.id) ? '✓' : ''}</button>
           {/if}
         </div>
       {/each}
     </div>
     <span class="grow"></span>
-    {#if added}<p class="in" role="status">{added} mot{added > 1 ? 's' : ''} ajouté{added > 1 ? 's' : ''} : {added > 1 ? 'ils arrivent' : 'il arrive'} en tête de tes nouvelles cartes.</p>{/if}
+    {#if added}<p class="in" role="status">{t('lecteur.ajoutes', { n: added })}</p>{/if}
     {#if choice.size}
-      <button class="btn block big" onclick={addChosen}>Ajouter {choice.size} mot{choice.size > 1 ? 's' : ''} aux révisions</button>
+      <button class="btn block big" onclick={addChosen}>{t('lecteur.ajouterN', { n: choice.size })}</button>
     {:else}
-      <button class="btn block big" onclick={() => go('lire', 'histoires')}>Autres histoires</button>
+      <button class="btn block big" onclick={() => go('lire', 'histoires')}>{t('lecteur.autres')}</button>
     {/if}
-    <button class="link" onclick={reread}>Relire l’histoire</button>
+    <button class="link" onclick={reread}>{t('lecteur.relire')}</button>
   </section>
 {/if}
 

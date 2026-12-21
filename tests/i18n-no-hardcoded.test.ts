@@ -14,7 +14,8 @@ const EXTRACTED = ['src/ui/TabBar.svelte', 'src/ui/screens/Accueil.svelte', 'src
   'src/ui/screens/Profil.svelte', 'src/ui/screens/Stats.svelte', 'src/ui/screens/Cecr.svelte', 'src/ui/screens/Reglages.svelte',
   'src/ui/progress/InfoSheet.svelte', 'src/ui/progress/SubHead.svelte',
   'src/ui/jour/Stepper.svelte', 'src/ui/jour/SessionJour.svelte', 'src/ui/jour/FilDuJour.svelte',
-  'src/ui/jour/Scene.svelte', 'src/ui/jour/Exercices.svelte', 'src/ui/jour/JeuTrous.svelte', 'src/ui/jour/JeuVendange.svelte', 'src/ui/jour/FeteFin.svelte', 'src/ui/jour/Marche.svelte']
+  'src/ui/jour/Scene.svelte', 'src/ui/jour/Exercices.svelte', 'src/ui/jour/JeuTrous.svelte', 'src/ui/jour/JeuVendange.svelte', 'src/ui/jour/FeteFin.svelte', 'src/ui/jour/Marche.svelte',
+  'src/ui/lire/LireParler.svelte', 'src/ui/lire/Histoires.svelte', 'src/ui/lire/Lecteur.svelte', 'src/ui/lire/Repeter.svelte']
 
 /** Gabarit d'un fichier Svelte : tout sauf <script> et <style>, commentaires HTML et SVG retirés. */
 function template(src: string): string {
