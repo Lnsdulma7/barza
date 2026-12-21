@@ -2,6 +2,7 @@
   // C3 · Fiche temps ou mode : formation, emplois, exemples. Maquette validée le 2026-12-09.
   import fichesFile from '../../../content/conjugaisons/fiches-temps.json'
   import { liveQuery } from 'dexie'
+  import { tx, type Localized } from '../../engine/langs'
   import type { LessonScene, LessonStep } from '../../engine/content-types'
   import LeconBlocs from '../LeconBlocs.svelte'
   import { loadConjContext } from '../../db/conj-data'
@@ -15,13 +16,13 @@
   /** formation/emplois (HTML) : ancienne fiche, affichée seulement si la version pas à pas manque. */
   interface Fiche {
     badges: string[]
-    formation: string
-    emplois: string
+    formation: Localized
+    emplois: Localized
     exemples: { ro: string; fr: string }[]
-    idee?: string
+    idee?: Localized
     scene?: LessonScene
     etapes?: LessonStep[]
-    retenir?: string
+    retenir?: Localized
   }
   const FICHES = fichesFile.fiches as Record<TenseId, Fiche>
 
@@ -62,11 +63,11 @@
   {:else}
     <div class="sec">
       <span class="cj-label">Formation</span>
-      <p>{@html fiche.formation}</p>
+      <p>{@html tx(fiche.formation)}</p>
     </div>
     <div class="sec">
       <span class="cj-label">Emplois</span>
-      <p>{@html fiche.emplois}</p>
+      <p>{@html tx(fiche.emplois)}</p>
     </div>
   {/if}
   <div class="sec">

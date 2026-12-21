@@ -231,7 +231,7 @@ describe('surlignage des alternances', () => {
 describe('fiches de temps (C3)', () => {
   it('couvre les 12 temps, sans cédille, avec 3 exemples traduits', async () => {
     const { default: file } = await import('../content/conjugaisons/fiches-temps.json')
-    const fiches = (file as { fiches: Record<string, { formation: string; emplois: string; exemples: { ro: string; fr: string }[] }> }).fiches
+    const fiches = (file as { fiches: Record<string, { formation: unknown; emplois: unknown; exemples: { ro: string; fr: string }[] }> }).fiches
     const { TENSES } = await import('../src/engine/conj')
     for (const t of TENSES) {
       const f = fiches[t.id]

@@ -8,6 +8,7 @@
     criterionLabel, isChecked, levelProgress, SKILL_LABELS, SKILL_ORDER, themeMastery, type CanDoGoal,
   } from '../../engine/progress'
   import { themeLabel } from '../../engine/quiz'
+  import { tx } from '../../engine/langs'
   import Segmented from '../progress/Segmented.svelte'
   import SubHead from '../progress/SubHead.svelte'
 
@@ -65,7 +66,7 @@
               {#if on}<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1C140C" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>{/if}
             </span>
             <span class="txt">
-              <span>{g.text}</span>
+              <span>{tx(g.text)}</span>
               {#if n}<span class="muted note">{n}</span>{/if}
             </span>
           </label>

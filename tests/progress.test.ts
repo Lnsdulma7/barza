@@ -145,7 +145,7 @@ describe('objectifs CECR (M2)', () => {
     expect(levelProgress(goals, new Map(), 'B1').total).toBe(24)
     expect(levelProgress(goals, new Map(), 'B2').total).toBe(28)
     expect(levelProgress(goals, new Map(), 'C1').total).toBe(26)
-    expect(validateCanDo([{ id: 'cando.b1.x', level: 'B1', skill: 'ecrit', text: 'Savoir…', auto: { kind: 'theme', theme: 'lune', ratio: 0.8 } }], new Set())).toHaveLength(2)
+    expect(validateCanDo([{ id: 'cando.b1.x', level: 'B1', skill: 'ecrit', text: { fr: 'Savoir…' }, auto: { kind: 'theme', theme: 'lune', ratio: 0.8 } }], new Set())).toHaveLength(2)
   })
 
   it('l’app coche quand le thème est maîtrisé, sans jamais recocher ce que j’ai décoché', () => {

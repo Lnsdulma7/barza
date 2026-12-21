@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { tx } from '../engine/langs'
+  import { tx, type Localized } from '../engine/langs'
   // Blocs pédagogiques communs aux leçons de grammaire (G2) et aux fiches de temps (C3) :
   // l'idée, une scène de la vraie vie, la règle pas à pas avec petits tests, à retenir.
   // Les mots de grammaire soulignés ([[terme]]) ouvrent leur explication (glossaire).
@@ -14,7 +14,7 @@
     steps,
     recap,
     onTap,
-  }: { idea?: string; scene?: LessonScene; steps?: LessonStep[]; recap?: string; onTap?: (word: string) => void } = $props()
+  }: { idea?: Localized | string; scene?: LessonScene; steps?: LessonStep[]; recap?: Localized | string; onTap?: (word: string) => void } = $props()
 
   let term = $state<GlossaryTerm | null>(null)
   let revealed = $state<Record<number, boolean>>({})
@@ -51,7 +51,7 @@
   {#if idea}
     <div class="idea">
       <span class="label">L’idée</span>
-      <div class="md">{@html renderMarkdown(idea)}</div>
+      <div class="md">{@html renderMarkdown(tx(idea))}</div>
     </div>
   {/if}
 
@@ -93,19 +93,19 @@
 
   {#if recap}
     <span class="label">À retenir</span>
-    <div class="md recap">{@html renderMarkdown(recap)}</div>
+    <div class="md recap">{@html renderMarkdown(tx(recap))}</div>
   {/if}
 </div>
 
 {#if term}
   <div class="scrim" role="presentation" onclick={() => (term = null)}></div>
-  <div class="sheet" role="dialog" aria-modal="true" aria-label={term.titre}>
+  <div class="sheet" role="dialog" aria-modal="true" aria-label={tx(term.titre)}>
     <div class="handle" aria-hidden="true"></div>
     <span class="label">Mot de grammaire</span>
-    <span class="wt">{term.titre}</span>
-    <p class="court">{term.court}</p>
+    <span class="wt">{tx(term.titre)}</span>
+    <p class="court">{tx(term.court)}</p>
     <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
-    <div class="md small" onclick={onTermClick}>{@html renderMarkdown(term.explication)}</div>
+    <div class="md small" onclick={onTermClick}>{@html renderMarkdown(tx(term.explication))}</div>
     {#if term.exemple}
       <div class="row ex">
         <span class="grow"><span lang="ro" class="ro">{term.exemple.ro}</span><span class="muted fr">{term.exemple.fr}</span></span>
