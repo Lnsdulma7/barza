@@ -14,6 +14,15 @@ const input = (xp: number, ach: string[] = [], chests: string[] = []): PathInput
 const node = (m: ReturnType<typeof buildPath>, key: string) => m.cities.flatMap((c) => c.nodes).find((n) => n.key === key)!
 
 describe('Ta route en chemin', () => {
+  it('tous les textes des nœuds sont de vraies chaînes (contenu au format 2)', () => {
+    const nodes = buildPath(input(100000)).cities.flatMap((c) => c.nodes)
+    for (const n of nodes) {
+      expect(typeof n.title, n.key).toBe('string')
+      expect(typeof n.sub, n.key).toBe('string')
+      expect(`${n.title} ${n.sub}`, n.key).not.toMatch(/\[object Object\]|undefined/)
+    }
+  })
+
   it('8 villes de haut en bas, 5 étapes à Chișinău, 6 ailleurs, retrouvailles en plus à Ungheni', () => {
     const m = buildPath(input(0))
     expect(m.cities.map((c) => c.stage.id)).toEqual(V.stages.map((s) => s.id))

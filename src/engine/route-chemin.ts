@@ -77,7 +77,7 @@ export function buildPath(i: PathInput): PathModel {
       return { kind, key: `${stage.id}:${kind}`, title: name, sub: `Boss d’Apprendre · ${topic}`, state: lock(state), bossId: id, route }
     }
     const nodes: PathNode[] = [
-      { kind: 'arrivee', key: `${stage.id}:arrivee`, title: `Arrivée à ${stage.name}`, sub: `${stage.tagline}`, state: lock('done'), route: `accueil/etape/${stage.id}` },
+      { kind: 'arrivee', key: `${stage.id}:arrivee`, title: `Arrivée à ${stage.name}`, sub: tx(stage.tagline), state: lock('done'), route: `accueil/etape/${stage.id}` },
     ]
     if (k > 0) {
       const chestKey = `etape:${stage.id}`
