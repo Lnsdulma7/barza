@@ -1,6 +1,6 @@
 // Cœurs (v0.13) côté base : état dans `profile.hearts` (pas de nouvelle version Dexie ni de sauvegarde).
 // Les révisions FSRS ne coûtent jamais de cœur (VALIDÉ par Léo) : seuls quiz, grammaire, conjugaisons et boss appellent loseHeart.
-import { add, bonusAvailable, bonusWin, initial, lose, minigameAvailable, minigameWin, recoveryAttempt, regen, type HeartsState } from '../engine/hearts'
+import { add, initial, lose, minigameAvailable, minigameWin, recoveryAttempt, regen, type HeartsState } from '../engine/hearts'
 import { buildQuiz, DEFAULT_QUIZ_CONFIG, shuffle, seededRng, addToReviews, type Question, type Verdict } from '../engine/quiz'
 import { dayKey } from '../engine/xp'
 import type { CardItem } from '../engine/packs'
@@ -31,7 +31,7 @@ export async function addHearts(n: number, now = Date.now(), base: BarzaDB = db)
   return (await update((s) => add(s, n, now), now, base)).count
 }
 
-/** Jeu du jour gagné : +1 cœur la première fois du jour (même au-delà de 5). */
+/** Jeu du jour gagné : +2 cœurs la première fois du jour (même au-delà de 5). */
 export async function winMinigame(now = Date.now(), base: BarzaDB = db): Promise<{ gained: boolean; count: number }> {
   const day = dayKey(new Date(now))
   let gained = false
@@ -42,23 +42,6 @@ export async function winMinigame(now = Date.now(), base: BarzaDB = db): Promise
   // v0.15 : un jour gagné compte pour le succès « Amie de Vulpița ».
   if (!(await base.achievements.get(`jeu:${day}`))) await base.achievements.put({ id: `jeu:${day}`, at: new Date(now) })
   return { gained, count: s.count }
-}
-
-/** Jeu bonus gagné : +1 cœur la première fois du jour (séparé du Jeu du jour), et la journée de bonus est notée. */
-export async function winBonus(now = Date.now(), base: BarzaDB = db): Promise<{ gained: boolean; count: number }> {
-  const day = dayKey(new Date(now))
-  let gained = false
-  const s = await update((h) => {
-    gained = bonusAvailable(h, day)
-    return bonusWin(h, day, now)
-  }, now, base)
-  if (!(await base.achievements.get(`bonus:${day}`))) await base.achievements.put({ id: `bonus:${day}`, at: new Date(now) })
-  return { gained, count: s.count }
-}
-
-/** Le jeu bonus du jour a-t-il déjà été gagné ? */
-export async function bonusDone(now = Date.now(), base: BarzaDB = db): Promise<boolean> {
-  return !!(await base.achievements.get(`bonus:${dayKey(new Date(now))}`))
 }
 
 /** Fin d'un quiz de récupération (réussi = +3, dans tous les cas un essai du jour en moins). */

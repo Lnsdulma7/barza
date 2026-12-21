@@ -1,14 +1,13 @@
-// Cœurs : page « +1 cœur », ligne de cœurs, perte, fin d'exercice, sac d'objets, « Plus de cœurs » et quiz de récupération.
+// Cœurs : page « +2 cœurs », ligne de cœurs, perte, fin d'exercice, sac d'objets, « Plus de cœurs » et quiz de récupération.
 // (coeurs/CoeurPages.svelte, CoeursLigne.svelte, CoeursFin.svelte, PerteCoeur.svelte, Sac.svelte, PlusDeCoeurs.svelte)
 export const coeurPages = {
-  aria: '{kind} : {titre}, +1 cœur',
+  aria: '{kind} : {titre}, +2 cœurs',
   plusQue: { one: 'Plus que {n} cœur', other: 'Plus que {n} cœurs' },
   kicker: '{kind} · {titre} ·',
   avec: 'Avec {hote}, tu révises {apprend}.',
   jouer: 'Jouer',
   plusTard: 'Plus tard',
   jeuDuJour: 'Jeu du jour',
-  jeuBonus: 'Jeu bonus',
   vulpita: 'Vulpița',
   vendange: {
     titre: 'Vendange',
@@ -22,7 +21,6 @@ export const coeurPages = {
     fr: 'Viens au marché avec moi !',
     apprend: 'les prix en lei, dits en toutes lettres',
   },
-  hotes: { nicu: 'Nea Nicu', bunica: 'Bunica', cumatra: 'Tania', andrei: 'Andrei' },
 } as const
 
 export const coeursLigne = {
@@ -77,7 +75,7 @@ export const plusDeCoeurs = {
   titre: 'Plus de cœurs',
   quiz: 'Quiz de récupération',
   regles: '{questions} questions tirées de tes erreurs fréquentes, {fautes} faute permise. Réussi : +{gain} cœurs.',
-  essai: 'Essai {n} sur {total} aujourd’hui',
+  essai: 'Un seul essai par jour',
   plume: 'Utiliser une plume · +{n}',
   lancer: 'Lancer la récupération',
   plumes: {
@@ -105,13 +103,10 @@ export const plusDeCoeurs = {
   repasses: 'Tes points faibles viennent d’être revus. Une réponse ratée repart d’office dans tes révisions.',
   reprendreQ: 'Reprendre · question {n}',
   reprendre: 'Reprendre',
-  pasCetteFois: 'Pas cette fois',
-  deuxFautes: 'Deux fautes : la récupération n’est pas validée. Il te reste un essai aujourd’hui, avec d’autres questions.',
-  reessayer: 'Réessayer · essai {n} sur {total}',
   pause: 'Exercices en pause',
   repriseA: 'Reprise à {heure}',
   repriseBientot: 'Reprise bientôt',
   rechargeAuto: '+1 cœur toutes les 4 h',
-  pause1: 'Les {n} essais de récupération sont utilisés pour aujourd’hui.',
+  pause1: 'Le quiz de récupération du jour est utilisé.',
   pause2: 'Tes révisions « À revoir », la lecture des leçons et Mes cartes restent ouvertes.',
 } as const

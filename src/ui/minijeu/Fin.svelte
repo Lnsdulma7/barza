@@ -1,6 +1,7 @@
 <script lang="ts">
-  // J3 (gagné, +1 cœur) et J6 (raté, on rejoue) du lot 14.
+  // J3 (gagné, +2 cœurs) et J6 (raté, on rejoue) du lot 14.
   import { t } from '../../i18n'
+  import { MINIGAME_GAIN } from '../../engine/hearts'
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import { heartsLive } from '../coeurs/store'
   import { vulpita, type Retenir } from './assets'
@@ -11,7 +12,7 @@
     /** Montées de palier des trophées (v0.47). */
     ups?: TropheeUp[]
     won: boolean
-    /** +1 cœur gagné (première victoire du jour). */
+    /** +2 cœurs gagnés (première victoire du jour). */
     gained: boolean
     label: string
     sub: string
@@ -33,7 +34,7 @@
     {#if won && h}
       <span class="gain">
         <CoeursLigne count={h.count} size={22} />
-        {#if gained}<b>+1</b>{/if}
+        {#if gained}<b>+{MINIGAME_GAIN}</b>{/if}
       </span>
       {#if !gained}<span class="muted s13">{t('minijeuFin.dejaGagne')}</span>{/if}
     {/if}

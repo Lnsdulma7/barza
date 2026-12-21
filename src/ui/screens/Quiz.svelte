@@ -318,7 +318,7 @@
     else if (practice.current) go('profil', 'erreurs')
     else go(cheminAvant === 'quiz' ? 'accueil' : 'reviser')
   }
-  // Quiz mélangé du chemin du jour : après le bilan, retour à l'accueil, où le bouton du jeu bonus s'anime.
+  // Quiz mélangé du chemin du jour : après le bilan, retour à l'accueil.
   let cheminAvant: string | undefined
   onMount(() => { void loadChemin().then((c) => { cheminAvant = cheminStep(c) }) })
   onDestroy(() => {

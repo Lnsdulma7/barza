@@ -1,6 +1,6 @@
 <script lang="ts">
   // Jeu du jour (v0.13.1, lot 14 VALIDÉ le 2026-12-11) : consigne (J1), partie (J2 / J4-J5), fin (J3 / J6).
-  // Vendange et Marché alternent un jour sur deux. Victoire = +1 cœur une fois par jour, même au-delà de 5.
+  // Vendange et Marché alternent un jour sur deux. Victoire = +2 cœurs une fois par jour, même au-delà de 5.
   // Rejouable sans limite ; jamais de cœur perdu ; ni XP ni lei.
   import { t } from '../../i18n'
   import { loadReviewContext } from '../../db/review-data'

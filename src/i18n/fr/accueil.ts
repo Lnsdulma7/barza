@@ -28,7 +28,7 @@ export const accueil = {
     reprise: 'Reprise à {heure}',
     repriseBientot: 'Reprise bientôt',
     coeurRegagne: '+1 cœur toutes les 4 h',
-    essaisUtilises: 'Les 2 essais de récupération sont utilisés pour aujourd’hui.',
+    essaisUtilises: 'Le quiz de récupération du jour est utilisé.',
     gardeFeminin: 'Ta {label} reste gardée à la question {question}.',
     gardeMasculin: 'Ton {label} reste gardé à la question {question}.',
     plume: 'Utiliser une plume · +{n} cœurs',

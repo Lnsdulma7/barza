@@ -1,4 +1,4 @@
-// Musique des mini-jeux (v0.33) : Web Audio, aucun fichier. Chill hop en session, hora pour le Jeu du jour et les jeux bonus.
+// Musique des mini-jeux (v0.33) : Web Audio, aucun fichier. Chill hop en session, hora pour le Jeu du jour.
 // Coupée par « Sons » ou « Musique des mini-jeux » (Réglages), baisse pendant la voix roumaine, s'arrête avec l'écran.
 import { onDestroy, onMount } from 'svelte'
 import { db, DEFAULT_SETTINGS } from '../db/db'

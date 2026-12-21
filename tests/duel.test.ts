@@ -3,7 +3,7 @@ import pack from '../content/packs/core.b1.famille-quotidien.json'
 import type { CardItem } from '../src/engine/packs'
 import { gradeText, seededRng } from '../src/engine/quiz'
 import {
-  bonusApparition, buildDuel, DUEL_QUESTIONS, duelApparition, duelEnd, duelToday, duelXp, MINI_BOSSES, startTry, type DuelState,
+  buildDuel, DUEL_QUESTIONS, duelApparition, duelEnd, duelToday, duelXp, MINI_BOSSES, startTry, type DuelState,
 } from '../src/engine/duel'
 import { attemptEvent, scoreDay, totalXp } from '../src/engine/xp'
 
@@ -61,10 +61,6 @@ describe('apparitions', () => {
     const a = [0, 1, 2, 3].map((n) => duelApparition(day(n)))
     expect(new Set(a.slice(0, 3))).toEqual(new Set(['irruption', 'face', 'ombre']))
     expect(a[3]).toBe(a[0])
-  })
-  it('bonus : Étoile filante et Paquet-cadeau un jour sur deux', () => {
-    expect(bonusApparition(day(0))).not.toBe(bonusApparition(day(1)))
-    expect(bonusApparition(day(2))).toBe(bonusApparition(day(0)))
   })
 })
 
