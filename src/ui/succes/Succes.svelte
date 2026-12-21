@@ -1,5 +1,7 @@
 <script lang="ts">
   // U1 · Succès et U2 · fiche d'un succès (lot 16, VALIDÉ le 2026-12-11).
+  import { t } from '../../i18n'
+  import { localeOf } from '../../i18n/helpers'
   import { onMount } from 'svelte'
   import { loadSucces, syncSucces, ACCESSOIRES_EXPLOIT, type SuccesView } from '../../db/succes-data'
   import { achievementId, FAMILLES, mesure, LEI_NIVEAU, NIVEAU_FR, progressOf, SUCCES, TOTAL_BADGES, type Niveau, type Succes } from '../../engine/succes'
@@ -14,18 +16,18 @@
     await syncSucces()
     view = await loadSucces()
   })
-  const fmt = (d: Date) => d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' })
+  const fmt = (d: Date) => d.toLocaleDateString(localeOf(), { day: 'numeric', month: 'short' })
 </script>
 
 <section class="succes">
-  <SubHead over="Profil" title="Succès" />
+  <SubHead over={t('voyage.profil')} title={t('succes.titre')} />
   {#if view}
     <div class="card top">
       <img class="px" src={badgeUrl('exploit', 2)} alt="" width="40" height="40" />
       <span class="grow">
-        <b>{view.count} badge{view.count > 1 ? 's' : ''} sur {TOTAL_BADGES}</b>
+        <b>{t('succes.badges', { n: view.count, total: TOTAL_BADGES })}</b>
         <span class="bar" aria-hidden="true"><span style:width="{(view.count / TOTAL_BADGES) * 100}%"></span></span>
-        <span class="muted s12">16 succès × bronze, argent, or · 10, 25 ou 50 lei chacun · {view.lei} lei gagnés</span>
+        <span class="muted s12">{t('succes.detail', { lei: view.lei })}</span>
       </span>
     </div>
     {#each FAMILLES as f (f.id)}
@@ -38,14 +40,14 @@
           <span class="grow">
             <span class="hd"><b>{s.nom}</b>{#if p.niveau >= 0}<span class="lvl" style:color={TIER_COLOR[p.niveau]}>{NIVEAU_FR[p.niveau as Niveau]}</span>{/if}</span>
             <span class="bar" aria-hidden="true"><span style:width="{p.ratio * 100}%" style:background={p.niveau >= 0 ? TIER_COLOR[p.niveau] : undefined}></span></span>
-            <span class="muted s12">{p.next ? `${v} / ${p.next} ${mesure(s, p.next)}` : `Terminé · ${v} ${mesure(s, v)}`}</span>
-            {#if s.accessoire && p.next && p.niveau + 1 === s.accessoire.niveau}<span class="ocre s12">Au niveau {NIVEAU_FR[s.accessoire.niveau].toLowerCase()} : {ACCESSOIRES_EXPLOIT[s.accessoire.value].nom}</span>{/if}
+            <span class="muted s12">{p.next ? t('succes.progression', { v, next: p.next, mesure: mesure(s, p.next) }) : t('succes.termine', { v, mesure: mesure(s, v) })}</span>
+            {#if s.accessoire && p.next && p.niveau + 1 === s.accessoire.niveau}<span class="ocre s12">{t('succes.auNiveau', { niveau: NIVEAU_FR[s.accessoire.niveau].toLowerCase(), accessoire: ACCESSOIRES_EXPLOIT[s.accessoire.value].nom })}</span>{/if}
           </span>
         </button>
       {/each}
     {/each}
   {:else}
-    <p class="muted">Calcul des succès…</p>
+    <p class="muted">{t('succes.calcul')}</p>
   {/if}
 </section>
 
@@ -57,12 +59,12 @@
   <div class="sheet" role="dialog" aria-modal="true" aria-label={s.nom}>
     <div class="grip" aria-hidden="true"></div>
     <div class="sh-top">
-      <img class="px" src={badgeUrl(s.famille, p.niveau)} alt="Badge {s.nom}" width="64" height="64" />
+      <img class="px" src={badgeUrl(s.famille, p.niveau)} alt={t('succes.badgeAlt', { nom: s.nom })} width="64" height="64" />
       <span class="grow"><span class="label">{FAMILLES.find((f) => f.id === s.famille)?.nom}</span><h2>{s.nom}</h2><span class="muted s13">{s.aide}</span></span>
     </div>
     {#if p.next}
       <span class="bar" aria-hidden="true"><span style:width="{p.ratio * 100}%" style:background={p.niveau >= 0 ? TIER_COLOR[p.niveau] : undefined}></span></span>
-      <span class="s13">{v} / {p.next} {mesure(s, p.next)} · encore {p.next - v} pour {NIVEAU_FR[(p.niveau + 1) as Niveau].toLowerCase()}</span>
+      <span class="s13">{t('succes.encore', { v, next: p.next, mesure: mesure(s, p.next), reste: p.next - v, niveau: NIVEAU_FR[(p.niveau + 1) as Niveau].toLowerCase() })}</span>
     {/if}
     <div class="tiers">
       {#each [0, 1, 2] as n}
@@ -70,16 +72,16 @@
         <div class="tier" class:dim={!at}>
           <img class="px" src={badgeUrl(s.famille, n)} alt="" width="40" height="40" />
           <span class="grow">
-            <b style:color={TIER_COLOR[n]}>{NIVEAU_FR[n]} · {s.seuils[n]} {mesure(s, s.seuils[n])}</b>
-            <span class="s13 lei"><Leu size={16} /> +{LEI_NIVEAU[n]} lei</span>
-            {#if s.accessoire?.niveau === n}<span class="s13 ocre acc"><Icone objet={{ icone: s.accessoire.value }} size={20} /> + {ACCESSOIRES_EXPLOIT[s.accessoire.value].nom} pour Barza</span>{/if}
+            <b style:color={TIER_COLOR[n]}>{t('succes.niveauSeuil', { niveau: NIVEAU_FR[n], seuil: s.seuils[n], mesure: mesure(s, s.seuils[n]) })}</b>
+            <span class="s13 lei"><Leu size={16} /> {t('succes.lei', { n: LEI_NIVEAU[n] })}</span>
+            {#if s.accessoire?.niveau === n}<span class="s13 ocre acc"><Icone objet={{ icone: s.accessoire.value }} size={20} /> {t('succes.pourBarza', { nom: ACCESSOIRES_EXPLOIT[s.accessoire.value].nom })}</span>{/if}
           </span>
-          {#if at}<span class="ok s12">Obtenu le {fmt(at)}</span>{/if}
+          {#if at}<span class="ok s12">{t('succes.obtenu', { date: fmt(at) })}</span>{/if}
         </div>
       {/each}
     </div>
-    <span class="muted s12">Les succès ne rapportent pas d’XP : ils comptent ce que tu sais, pas le temps passé.</span>
-    <button class="btn secondary block" onclick={() => (open = undefined)}>Fermer</button>
+    <span class="muted s12">{t('succes.sansXp')}</span>
+    <button class="btn secondary block" onclick={() => (open = undefined)}>{t('succes.fermer')}</button>
   </div>
 {/if}
 

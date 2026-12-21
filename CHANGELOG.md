@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.96.0 — 2026-12-21
+
+Storklang v2, étape 19 : les succès (liste, fiche, badges de fin d'exercice, mărțișor), les records et le fantôme, et le mini duel lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/succes.ts` et `src/i18n/fr/duel.ts`
+- Aucun écart visible (comparaison avant/après : succès, fiche d'un succès, records, mini duel)
+- Restent dans le moteur : noms et aides des succès, niveaux Bronze/Argent/Or (`NIVEAU_FR`), mesures, `DUEL_TEXT`
+
 ## 0.95.0 — 2026-12-21
 
 Storklang v2, étape 18 : les fêtes (calendrier, fiche, carte de l'accueil, fin de fête, grammaire de fête, page « jour de fête ») lisent leurs textes dans le catalogue.

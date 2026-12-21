@@ -1,6 +1,7 @@
 <script lang="ts">
   // V2 · Le mărțișor du 1er mars (lot 16, VALIDÉ) : une fois par an, à la première ouverture de mars.
   // Il se porte tout le mois ; en avril, Barza le range seul (voir Cigogne.svelte).
+  import { t } from '../../i18n'
   import { onMount } from 'svelte'
   import { db } from '../../db/db'
   import { wear } from '../../db/boutique-data'
@@ -23,17 +24,17 @@
 </script>
 
 {#if show}
-  <div class="over" role="dialog" aria-modal="true" aria-label="Un mărțișor pour Barza">
+  <div class="over" role="dialog" aria-modal="true" aria-label={t('martisor.aria')}>
     <div class="in">
-      <span class="label">1er mars · Mărțișor</span>
+      <span class="label">{t('martisor.kicker')}</span>
       <Cigogne humeur="fiere" taille={170} accessoire="martisor" />
-      <h1>Un mărțișor pour Barza</h1>
-      <span lang="ro" class="ro">„La mulți ani de Mărțișor!”</span>
-      <p class="muted">Le cordon rouge et blanc fête l’arrivée du printemps. On l’offre le 1er mars et on le porte tout le mois.</p>
+      <h1>{t('martisor.titre')}</h1>
+      <span lang="ro" class="ro">{t('martisor.voeux')}</span>
+      <p class="muted">{t('martisor.texte')}</p>
     </div>
     <div class="acts">
-      <button class="btn block big" onclick={() => done(true)}>Le porter ce mois-ci</button>
-      <button class="btn secondary block" onclick={() => done(false)}>Plus tard</button>
+      <button class="btn block big" onclick={() => done(true)}>{t('martisor.porter')}</button>
+      <button class="btn secondary block" onclick={() => done(false)}>{t('martisor.plusTard')}</button>
     </div>
   </div>
 {/if}
