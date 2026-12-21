@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.66.1 — 2026-12-21
+
+Scène du feu d'hiver : neige rosée à l'aube et au crépuscule (feux d'hiver validés par Léo).
+
+- Sol et neige teintés de rose à l'aube et d'orangé au crépuscule, pour suivre le ciel
+- La boule de neige qui tombait sur la tête de Barza est retirée des 4 feux d'hiver
+
 ## 0.66.0 — 2026-12-21
 
 Accueil : les scènes tournent à chaque ouverture de l'app (demande de Léo).
