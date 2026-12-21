@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.109.0 — 2026-12-21
+
+Storklang v2, étape 32 (messages du moteur, 4/n) : les 16 succès (noms, mesures, aides), leurs familles et niveaux, les paliers et catégories de trophées, les 6 trophées spéciaux, les noms des jeux et les 5 accessoires d'exploit (avec leurs conditions d'obtention) lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/succesTrophees.ts` ; `lazyList` ajouté à `src/i18n/lazy.ts` (tableaux dont chaque case est lue à l'accès)
+- Les tables gardent leur forme ; contrôle : toutes les valeurs sont identiques à celles d'avant (apostrophes courbes mises à part)
+- Le test de balayage couvre ces tables
+
 ## 0.108.0 — 2026-12-21
 
 Storklang v2, étape 31 (messages du moteur, 3/n) : les noms et effets des objets, les familles de la page Objets, le catalogue de la boutique, les accessoires, les tenues, cadres, bulles, confettis, cris et le thème Vară lisent leurs textes dans le catalogue.

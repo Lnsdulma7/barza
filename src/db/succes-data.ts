@@ -5,7 +5,7 @@ import { itemStatus } from '../engine/cards-list'
 import { bossAchievement } from '../engine/boss'
 import { isMastered } from '../engine/skills'
 import { State } from '../engine/srs'
-import { achievementId, countCatchUps, isMartie, mesure, LEI_NIVEAU, longestRun, newBadges, SUCCES, type Badge, type SuccesStats } from '../engine/succes'
+import { achievementId, countCatchUps, isMartie, mesure, LEI_NIVEAU, NIVEAU_FR, longestRun, newBadges, SUCCES, type Badge, type SuccesStats } from '../engine/succes'
 import { dayKey, groupByDay, scoreDay, streakMinXp } from '../engine/xp'
 import { loadConjSettings } from './conj-data'
 import { db, type BarzaDB } from './db'
@@ -13,6 +13,7 @@ import { loadGrammarContext } from './grammar-data'
 import { loadJourneyContext } from './journey-data'
 import { BOSS_NAMES } from './objets-data'
 import { collectEvents, loadXpContext } from './xp-data'
+import { lazyFields, msg } from '../i18n/lazy'
 
 export async function computeStats(now = new Date(), base: BarzaDB = db): Promise<SuccesStats> {
   const [xp, log, cards, conjSkills, achievements, profile, events, gram, journey, sprint] = await Promise.all([
@@ -110,25 +111,21 @@ export async function exploitAccessories(now = new Date(), base: BarzaDB = db): 
   for (const s of SUCCES) {
     if (!s.accessoire) continue
     const a = ACCESSOIRES_EXPLOIT[s.accessoire.value]
-    const lvl = ['bronze', 'argent', 'or'][s.accessoire.niveau]
+    const lvl = NIVEAU_FR[s.accessoire.niveau].toLowerCase()
     const seuil = s.seuils[s.accessoire.niveau]
     out.push({
       value: s.accessoire.value, nom: a.nom, desc: a.desc,
-      condition: `${s.nom}, ${lvl} : ${seuil} ${mesure(s, seuil)}`,
-      origine: `succès « ${s.nom} », ${lvl}`,
+      condition: msg('exploitMoteur.condition', { nom: s.nom, niveau: lvl, seuil, mesure: mesure(s, seuil) }),
+      origine: msg('exploitMoteur.origine', { nom: s.nom, niveau: lvl }),
       earned: ids.has(achievementId(s.id, s.accessoire.niveau)),
       progress: [Math.min(view[s.stat], seuil), seuil],
     })
   }
-  out.push({ value: 'martisor', ...ACCESSOIRES_EXPLOIT.martisor, condition: 'Arrive le 1er mars, porté tout le mois', origine: 'mars, mois du mărțișor', earned: isMartie(now) })
-  out.push({ value: 'toque', ...ACCESSOIRES_EXPLOIT.toque, condition: 'Rang C1 atteint', origine: 'rang C1 atteint', earned: ids.has('palier:C1-1') })
+  out.push({ value: 'martisor', nom: ACCESSOIRES_EXPLOIT.martisor.nom, desc: ACCESSOIRES_EXPLOIT.martisor.desc, condition: msg('exploitMoteur.martisorCondition'), origine: msg('exploitMoteur.martisorOrigine'), earned: isMartie(now) })
+  out.push({ value: 'toque', nom: ACCESSOIRES_EXPLOIT.toque.nom, desc: ACCESSOIRES_EXPLOIT.toque.desc, condition: msg('exploitMoteur.toqueCondition'), origine: msg('exploitMoteur.toqueOrigine'), earned: ids.has('palier:C1-1') })
   return out
 }
 
-export const ACCESSOIRES_EXPLOIT: Record<string, { nom: string; desc: string }> = {
-  caciula: { nom: 'Căciulă', desc: 'Bonnet en laine d’agneau' },
-  couronne: { nom: 'Couronne de fleurs', desc: 'Fleurs des champs' },
-  raisin: { nom: 'Grappe de raisin', desc: 'La légende des cigognes' },
-  martisor: { nom: 'Mărțișor', desc: 'Cordon rouge et blanc' },
-  toque: { nom: 'Toque de diplômée', desc: 'Pour le passage de rang' },
-}
+export const ACCESSOIRES_EXPLOIT: Record<string, { nom: string; desc: string }> = Object.fromEntries(
+  ['caciula', 'couronne', 'raisin', 'martisor', 'toque'].map((k) => [k, lazyFields({}, { nom: () => msg(`exploitMoteur.${k}.nom`), desc: () => msg(`exploitMoteur.${k}.desc`) })]),
+)

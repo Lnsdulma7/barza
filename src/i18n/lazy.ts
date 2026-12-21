@@ -11,3 +11,10 @@ export function lazyFields<T extends object, F extends Record<string, () => stri
   for (const [k, get] of Object.entries(fields)) Object.defineProperty(out, k, { get, enumerable: true, configurable: true })
   return out as T & { [K in keyof F]: ReturnType<F[K]> }
 }
+
+/** Liste de textes indexable comme un tableau (`NIVEAU_FR[n]`), chaque élément lu dans la langue d'interface à chaque accès. */
+export function lazyList(keys: string[]): string[] {
+  const out: string[] = new Array(keys.length)
+  keys.forEach((k, i) => Object.defineProperty(out, String(i), { get: () => msg(k), enumerable: true, configurable: true }))
+  return out
+}
