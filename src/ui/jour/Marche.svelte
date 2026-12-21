@@ -70,6 +70,8 @@
   )
   let step = $derived(ladderStep(q, intro))
   const LADDER = ['Regarder', 'Avec aide', 'Tout seul', 'Autrement', 'Bravo']
+  // Mots courts pour tenir sur une ligne à 320 px ; les mots complets restent dans l'aria-label.
+  const LADDER_SHORT = ['Voir', 'Aidé', 'Seul', 'Varier', 'Bravo']
   const KIND_LABEL: Record<string, string> = { order: 'Remets en ordre', error: 'Trouve l’erreur', tense: 'Quel temps ?', table: 'Complète le tableau' }
   const flow = inFlow()
   useMiniMusic('hop')
@@ -180,7 +182,7 @@
 {#snippet ladder()}
   <div class="ladder" aria-label="Étape : {LADDER[step]}">
     {#each LADDER as l, i}
-      <span class="rung" class:done={i < step} class:cur={i === step}>{l}</span>
+      <span class="rung" class:done={i < step} class:cur={i === step} aria-label={l}>{LADDER_SHORT[i]}</span>
     {/each}
   </div>
 {/snippet}
@@ -196,8 +198,11 @@
     </button>
   </div>
   <div class="ctx">
-    <span>Session du jour · {isConj ? 'conjugaison' : 'grammaire'}{m?.level ? ` · ${m.level}` : ''} · {m?.title}</span>
-    {#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}
+    <div class="ctx-meta">
+      <span class="ctx-kind">Session du jour · {isConj ? 'conjugaison' : 'grammaire'}{m?.level ? ` · ${m.level}` : ''}</span>
+      {#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={14} />{/if}
+    </div>
+    <h2 class="ctx-title">{m?.title}</h2>
   </div>
 {/snippet}
 
@@ -339,17 +344,6 @@
       </div>
     {/if}
   </section>
-  {#if confirmExit}
-    <div class="scrim" role="presentation" onclick={() => (confirmExit = false)}></div>
-    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="exit-title">
-      <div class="handle" aria-hidden="true"></div>
-      <h1 id="exit-title">Quitter cette marche ?</h1>
-      <p class="muted">Rien n’est perdu : tes réponses comptent déjà.</p>
-      <!-- svelte-ignore a11y_autofocus -->
-      <button class="btn block big" autofocus onclick={() => (confirmExit = false)}>Continuer</button>
-      <button class="btn secondary block" onclick={quit}>Quitter</button>
-    </div>
-  {/if}
   {#if cheer && !ended}
     <EncouragementPage reste={run.total - run.answered} onclose={endCheer} />
   {/if}
@@ -358,18 +352,36 @@
   {/if}
 {/if}
 
+{#if confirmExit && !loading && !ended}
+  <div class="scrim" role="presentation" onclick={() => (confirmExit = false)}></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="exit-title">
+    <div class="handle" aria-hidden="true"></div>
+    <h1 id="exit-title">Quitter cette marche ?</h1>
+    <p class="muted">Rien n’est perdu : tes réponses comptent déjà.</p>
+    <!-- svelte-ignore a11y_autofocus -->
+    <button class="btn block big" autofocus onclick={() => (confirmExit = false)}>Continuer</button>
+    <button class="btn secondary block" onclick={quit}>Quitter</button>
+  </div>
+{/if}
+
 <style>
   .session, .end { display: flex; flex-direction: column; gap: 12px; min-height: calc(100dvh - 40px - env(safe-area-inset-top)); padding: 0 20px 20px; box-sizing: border-box; }
   .top { display: flex; align-items: center; gap: 12px; padding-top: 16px; }
   .progress { flex: 1; height: 10px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
   .progress div { height: 100%; background: var(--ocre); transition: width .3s; }
-  .count { font-size: 13px; font-weight: 600; color: var(--text-2); }
-  .icon { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; }
-  .ctx { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 12px; color: var(--text-2); }
-  .ladder { display: flex; gap: 6px; }
-  .rung { flex: 1; text-align: center; font-size: 12.5px; font-weight: 700; padding: 5px 0; border-radius: 999px; box-sizing: border-box; border: 1px dashed var(--line); color: var(--text-2); }
+  .count { font-size: 13px; font-weight: 600; color: var(--text-2); font-variant-numeric: tabular-nums; min-width: 3ch; text-align: right; }
+  /* Zone tactile 44 px ; la marge négative aligne l'icône sur la marge de 20 px de la page. */
+  .icon { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; margin-right: -10px; }
+  /* Contexte sur 2 lignes : métadonnées discrètes + cœurs, puis le titre de la marche (2 lignes au plus). */
+  .ctx { display: flex; flex-direction: column; gap: 4px; }
+  .ctx-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 12px; color: var(--text-2); }
+  .ctx-kind { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .ctx-title { margin: 0; font-size: 15px; font-weight: 600; line-height: 1.3; text-wrap: balance; display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .ladder { display: flex; gap: 4px; }
+  /* Mots courts, une seule ligne ; toutes les pastilles ont 2 px de bordure pour garder la même hauteur. */
+  .rung { flex: 1 1 0; min-width: 0; text-align: center; font-size: 12px; font-weight: 700; line-height: 1.2; white-space: nowrap; padding: 5px 2px; border-radius: 999px; box-sizing: border-box; border: 2px dashed var(--line); color: var(--text-2); }
   .rung.done { background: var(--ocre); color: #1c140c; border-color: var(--ocre); }
-  .rung.cur { background: var(--surface-2); color: var(--text); border: 2px solid var(--ocre); }
+  .rung.cur { background: var(--surface-2); color: var(--text); border-style: solid; border-color: var(--ocre); }
   .row-b { display: flex; gap: 12px; align-items: flex-start; margin-top: 8px; }
   .bubble { flex: 1; background: var(--surface-2); border-radius: 18px; padding: 11px 14px; font-size: 15px; line-height: 1.4; }
   .show { display: flex; flex-direction: column; gap: 12px; padding: 18px; border-radius: 18px; }
@@ -419,4 +431,10 @@
   .spacer { flex: 1; }
   .grow { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
   .big { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; }
+  /* Feuille « Quitter cette marche ? » : fixée en bas de l'écran, au-dessus du fond assombri. */
+  .scrim { position: fixed; inset: 0; background: rgba(0, 0, 0, .55); z-index: 30; }
+  .sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 31; max-width: 560px; margin: 0 auto; background: var(--surface); border-top: 1px solid var(--line); border-radius: 18px 18px 0 0; padding: 10px 20px calc(18px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 10px; }
+  .sheet h1 { margin: 0; font-size: 20px; }
+  .sheet p { margin: 0; }
+  .handle { width: 44px; height: 5px; border-radius: 999px; background: var(--line); align-self: center; }
 </style>
