@@ -7,6 +7,13 @@ Storklang v2, étape 2 : l'onglet Réviser lit ses textes dans le catalogue (rie
 - `src/i18n/fr/reviser.ts` : étapes du jour, leçons à revoir, quiz mélangé, outils ; pluriels (« carte t’attend / cartes t’attendent ») dans les messages
 - Le cliquet « plus de texte en dur » couvre aussi `Reviser.svelte`
 
+## 0.75.1 — 2026-12-21
+
+Accueil, scène du feu : la tête de Barza est bien enfoncée dans son écharpe (demande de Léo).
+
+- Tête descendue d'environ 1 % et découpée par l'écharpe dans les 7 variantes du feu (couleurs inchangées)
+- Pivot du cou ajusté d'autant pour les mouvements de tête
+
 ## 0.75.0 — 2026-12-21
 
 Storklang v2, étape 1 : le socle des textes d'interface (rien ne change à l'écran).
