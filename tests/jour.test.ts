@@ -7,10 +7,10 @@ import scenes3 from '../content/scenes/scenes-3.json'
 import scenes4 from '../content/scenes/scenes-4.json'
 import { newCard, type StoredCard } from '../src/engine/srs'
 import { advanceSession, startSession } from '../src/engine/queue'
-import { seededRng } from '../src/engine/quiz'
+import { normalize, seededRng } from '../src/engine/quiz'
 import type { CardItem } from '../src/engine/packs'
 import {
-  buildComprehension, buildJourExercises, checkScenes, COMPR_MAX, cheminBump, cheminStep, cheminToday, exItems, JOUR_DUE_MAX, JOUR_EXERCISES,
+  buildComprehension, buildJourExercises, checkScenes, COMPR_MAX, LISTENING_KINDS, cheminBump, cheminStep, cheminToday, exItems, JOUR_DUE_MAX, JOUR_EXERCISES,
   lineSegments, pickScene, plainLine, planJour, shortFr, type ScenesFile,
 } from '../src/engine/jour'
 
@@ -202,5 +202,29 @@ describe('compréhension de la scène (temps 3)', () => {
   it('scène trop courte : aucune question plutôt qu’un QCM à 2 choix', () => {
     const scene = { ...file.scenes[0], lines: file.scenes[0].lines.slice(0, 2) }
     expect(buildComprehension(scene, scene.words, seededRng(1))).toEqual([])
+  })
+})
+
+describe('Construire : taper et dictée', () => {
+  const scene = file.scenes[0]
+  const fresh = scene.words.map((w) => byId.get(w)!)
+  it('chaque session a 2 exercices à taper et 2 dictées, avec réponse acceptée', () => {
+    for (let seed = 1; seed <= 20; seed++) {
+      const ex = buildJourExercises(fresh, items, seededRng(seed), scene)
+      expect(ex.filter((e) => e.kind === 'taper')).toHaveLength(2)
+      expect(ex.filter((e) => e.kind === 'dictee')).toHaveLength(2)
+      for (const e of ex) {
+        if (e.kind !== 'taper' && e.kind !== 'dictee') continue
+        expect(e.accepted.length).toBeGreaterThan(0)
+        expect(e.accepted).toContain(normalize(e.answer))
+      }
+    }
+  })
+  it('les exercices d’écoute sont ceux que « Je ne peux pas écouter » écarte', () => {
+    expect(LISTENING_KINDS).toEqual(['ecoute', 'dictee'])
+  })
+  it('sans écoute, il reste au moins 5 exercices jouables', () => {
+    const ex = buildJourExercises(fresh, items, seededRng(4), scene)
+    expect(ex.filter((e) => !LISTENING_KINDS.includes(e.kind)).length).toBeGreaterThanOrEqual(5)
   })
 })

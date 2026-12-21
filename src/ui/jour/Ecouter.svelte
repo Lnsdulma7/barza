@@ -9,7 +9,7 @@
   import { canSpeak, stopSpeech } from '../speech'
   import Stepper from './Stepper.svelte'
 
-  let { scene, onnext, onskip, onquit }: { scene: Scene; onnext: () => void; onskip: () => void; onquit: () => void } = $props()
+  let { scene, silent = false, onnext, onskip, onquit }: { scene: Scene; silent?: boolean; onnext: () => void; onskip: () => void; onquit: () => void } = $props()
 
   let current = $state<number | null>(null)
   let playing = $state(false)
@@ -38,8 +38,8 @@
   }
 
   onMount(() => {
-    // Sans voix sur l'appareil, il n'y a rien à écouter : on passe à la lecture.
-    if (!canSpeak()) { onskip(); return }
+    // Sans voix sur l'appareil ou en mode silencieux, il n'y a rien à écouter : on passe à la lecture.
+    if (silent || !canSpeak()) { onskip(); return }
     const id = setTimeout(play, 350)
     return () => clearTimeout(id)
   })

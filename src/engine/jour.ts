@@ -4,7 +4,7 @@
 // Logique pure, testée dans tests/jour.test.ts.
 import type { CardItem } from './packs'
 import type { AllyId } from './journey'
-import { normalize, sentenceTiles, shuffle, type Rng } from './quiz'
+import { acceptedForms, normalize, sentenceTiles, shuffle, type Rng } from './quiz'
 import { revealsAnswer } from './leak'
 import { isActive, todayQueue } from './queue'
 import { isNew, type StoredCard } from './srs'
@@ -146,8 +146,15 @@ export type JourEx =
   | { kind: 'paires'; key: string; pairs: { itemId: string; ro: string; fr: string }[]; right: number[] }
   | { kind: 'trous'; key: string; itemId: string; who?: AllyId; before: string; after: string; fr: string; choices: string[]; answerIndex: number }
   | { kind: 'ordre'; key: string; itemId: string; who?: AllyId; fr: string; words: string[]; tiles: string[] }
+  /** À taper : le sens français est donné, on écrit le mot ou la phrase en roumain (diacritiques manquants = « presque juste »). */
+  | { kind: 'taper'; key: string; itemId: string; prompt: string; accepted: string[]; answer: string }
+  /** Dictée : on écoute puis on tape (jouable seulement avec le son, voir `LISTENING_KINDS`). */
+  | { kind: 'dictee'; key: string; itemId: string; speak: string; who?: AllyId; accepted: string[]; answer: string }
   /** Compréhension de la scène (temps 3) : une réplique roumaine, on choisit sa traduction. `itemId` = un mot du jour de la réplique. */
   | { kind: 'compr'; key: string; itemId: string; who: AllyId; ro: string; choices: string[]; answerIndex: number }
+
+/** Exercices qui exigent d'écouter : écartés par « Je ne peux pas écouter » et par le mode silencieux. */
+export const LISTENING_KINDS: JourEx['kind'][] = ['ecoute', 'dictee']
 
 /** Traduction courte (paires, choix) : avant le premier « ; », « ( » ou « : ». */
 export function shortFr(fr: string): string {
@@ -249,18 +256,25 @@ export function buildJourExercises(fresh: CardItem[], pool: CardItem[], rng: Rng
     return { kind: 'ordre', key: key('ordre'), itemId: it.id, who: src.who, fr: src.fr, words: w, tiles }
   }
 
+  const taper = (it: CardItem): JourEx => ({ kind: 'taper', key: key('taper'), itemId: it.id, prompt: shortFr(it.fr), accepted: [it.ro, ...(it.alt ?? []).map((a) => a.ro)].flatMap(acceptedForms), answer: it.ro })
+  const dictee = (it: CardItem): JourEx | undefined => {
+    const src = orderSource(it, scene)
+    const text = src?.ro ?? it.ro
+    return { kind: 'dictee', key: key('dictee'), itemId: it.id, speak: text, who: src?.who, accepted: [normalize(text)], answer: text }
+  }
+
   out.push(ecoute(at(0)))
-  out.push(ecoute(at(1)))
+  out.push(dictee(at(1))!)
   if (words.length >= 3) {
     const pairs = words.map((it) => ({ itemId: it.id, ro: it.ro, fr: shortFr(it.fr) }))
     out.push({ kind: 'paires', key: key('paires'), pairs, right: shuffle(pairs.map((_, i) => i), rng) })
   }
   out.push(trous(at(2)) ?? prodQcm(at(2)))
-  out.push(prodQcm(at(3)))
-  out.push(trous(at(4)) ?? ecoute(at(4)))
+  out.push(taper(at(3)))
   out.push(ordre(at(0)) ?? prodQcm(at(0)))
-  out.push(prodQcm(at(1)))
+  out.push(taper(at(4)))
   out.push(ordre(at(2)) ?? trous(at(3)) ?? ecoute(at(2)))
+  out.push(dictee(at(3))!)
   return out.slice(0, JOUR_EXERCISES)
 }
 

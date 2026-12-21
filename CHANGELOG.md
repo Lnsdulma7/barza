@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.118.0 — 2026-12-21
+
+Storklang v3, version 3 : temps « Construire » (taper et dictée), boutons « Je ne peux pas écouter » et mode silencieux.
+
+- Deux exercices **à taper** (le sens en français, on écrit en roumain ; diacritiques manquants = « presque juste ») et deux **dictées** (écoute puis tape) dans les 9 exercices
+- **« Je ne peux pas écouter »** (scène et exercices d'écoute) : l'exercice est validé sans perte de cœur ni de série, sans XP, sans avancer la mémorisation du mot (sa carte revient plus tard) ; l'écoute est écartée pour le reste de la session
+- Réglage **Sans écoute ni oral** (Réglages, « mode silencieux ») : écoute écartée d'office, et la vendange du début est remplacée par « Rejouer la scène »
+- Le bouton « Je ne peux pas parler » arrive avec l'étape « Parler »
+
 ## 0.117.0 — 2026-12-21
 
 Storklang v3, version 2 (session du jour en temps) : la scène s'écoute d'abord sans texte, puis se lit, puis 3 questions de compréhension avant les exercices.

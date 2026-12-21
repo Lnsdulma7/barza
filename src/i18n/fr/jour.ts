@@ -85,6 +85,11 @@ export const ecouterScene = {
 
 export const exercices = {
   comprends: 'Que veut dire cette réplique ?',
+  ecris: 'Écris en roumain',
+  ecoutEcris: 'Écoute et écris',
+  tape: 'Tape ta réponse',
+  nePeuxEcouter: 'Je ne peux pas écouter',
+  presque: 'Juste, mais attention aux diacritiques (ă, â, î, ș, ț).',
   voirScene: 'Voir la scène',
   cacherScene: 'Cacher la scène',
   ecouteEt: 'Écoute {nom} et choisis',
