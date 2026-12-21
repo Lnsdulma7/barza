@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.65.1 — 2026-12-21
+
+Accueil : retour de la scène de l'étang (choix de Léo : la scène du feu en trois-quarts n'est pas branchée pour l'instant).
+
+- Annule la 0.65.0 (scène du feu, images WebP et leur mise en cache hors ligne retirées)
+- La scène du feu reste disponible hors de l'app (page de démo et sources du projet)
+
 ## 0.65.0 — 2026-12-21
 
 Accueil : la scène du feu refaite en trois-quarts remplace l'étang (choix de Léo).
