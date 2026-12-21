@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.110.0 — 2026-12-21
+
+Storklang v2, étape 33 (messages du moteur, 5/n) : les noms courts des fêtes, les 15 points de grammaire de fête (phrase, explication, question et choix), la carte postale, la ligne de retard, le compte à rebours « Demain / Dans n jours », les phrases de saison de Barza et les descriptions de scène lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/fetesMoteur.ts` ; `lazyObject` ajouté à `src/i18n/lazy.ts`
+- Contrôle : toutes les valeurs sont identiques à celles d'avant ; le test de balayage couvre ces tables
+
 ## 0.109.0 — 2026-12-21
 
 Storklang v2, étape 32 (messages du moteur, 4/n) : les 16 succès (noms, mesures, aides), leurs familles et niveaux, les paliers et catégories de trophées, les 6 trophées spéciaux, les noms des jeux et les 5 accessoires d'exploit (avec leurs conditions d'obtention) lisent leurs textes dans le catalogue.

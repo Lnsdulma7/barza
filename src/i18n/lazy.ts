@@ -18,3 +18,10 @@ export function lazyList(keys: string[]): string[] {
   keys.forEach((k, i) => Object.defineProperty(out, String(i), { get: () => msg(k), enumerable: true, configurable: true }))
   return out
 }
+
+/** Objet dont chaque champ est lu (via son accesseur) à chaque accès : même forme qu'un objet ordinaire, texte dans la langue d'interface. */
+export function lazyObject<T extends object>(getters: { [K in keyof T]: () => T[K] }): T {
+  const out = {} as T
+  for (const k of Object.keys(getters) as (keyof T)[]) Object.defineProperty(out, k, { get: getters[k], enumerable: true, configurable: true })
+  return out
+}
