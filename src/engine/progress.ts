@@ -2,6 +2,7 @@
 // Logique pure, testée dans tests/progress.test.ts.
 import type { CefrLevel } from './content-types'
 import { tx, type Localized } from './langs'
+import { t, type MessageKey } from '../i18n'
 import { itemStatus } from './cards-list'
 import type { GrammarIndex } from './grammar'
 import type { CardItem } from './packs'
@@ -41,7 +42,7 @@ export interface Bar {
   goalReached: boolean
 }
 
-const DAY_LETTERS = ['D', 'L', 'M', 'M', 'J', 'V', 'S']
+const dayLetters = () => t('initialesJours.dimanche').split(' ')
 
 /** Nombre de cartes distinctes révisées par jour (clé = minuit local, en ms). */
 function distinctPerDay(log: Pick<ReviewLogEntry, 'cardId' | 'reviewedAt'>[]): Map<number, Set<string>> {
@@ -73,7 +74,7 @@ export function reviewBars(log: Pick<ReviewLogEntry, 'cardId' | 'reviewedAt'>[],
     return Array.from({ length: n }, (_, i) => {
       const start = addDays(today, i - n + 1)
       const count = perDay.get(start.getTime())?.size ?? 0
-      return { start, count, label: n === 7 ? DAY_LETTERS[start.getDay()] : '', goalReached: count >= goal }
+      return { start, count, label: n === 7 ? dayLetters()[start.getDay()] : '', goalReached: count >= goal }
     })
   }
   // « Tout » : semaines (lundi → dimanche) depuis la première révision, 52 au plus.
@@ -161,33 +162,34 @@ export function pct(x: number | undefined): string {
 // ————— M3 · Journal d'erreurs —————
 
 /** Points de grammaire reconnus à partir des tags `gram:*` des packs. */
-const GRAM_LABELS: Record<string, string> = {
-  reflechi: 'Verbes pronominaux',
-  'genre-neutre': 'Noms neutres',
-  'alternance-vocalique': 'Alternances de voyelles',
-  'pluriel-irregulier': 'Pluriels irréguliers',
-  imperatif: 'Impératif',
-  numeraux: 'Numéraux',
-  'reprise-complement': 'Reprise du complément (pe)',
+const GRAM_KEYS: Record<string, MessageKey> = {
+  reflechi: 'erreursMoteur.gramReflechi',
+  'genre-neutre': 'erreursMoteur.gramGenreNeutre',
+  'alternance-vocalique': 'erreursMoteur.gramAlternanceVocalique',
+  'pluriel-irregulier': 'erreursMoteur.gramPlurielIrregulier',
+  imperatif: 'erreursMoteur.gramImperatif',
+  numeraux: 'erreursMoteur.gramNumeraux',
+  'reprise-complement': 'erreursMoteur.gramRepriseComplement',
 }
+const gramLabel = (slug: string): string | undefined => (GRAM_KEYS[slug] ? t(GRAM_KEYS[slug]) : undefined)
 
 /** Point travaillé par une forme fléchie (clés `forms` des packs) dans une phrase à trous. */
-const FORM_GROUPS: Record<string, { id: string; label: string }> = {
-  sgDef: { id: 'forme:article-defini', label: 'Article défini collé au nom' },
-  plDef: { id: 'forme:article-defini', label: 'Article défini collé au nom' },
-  pl: { id: 'forme:pluriel', label: 'Pluriel des noms' },
-  f: { id: 'forme:accord-adjectif', label: "Accord de l'adjectif" },
-  fPl: { id: 'forme:accord-adjectif', label: "Accord de l'adjectif" },
-  mPl: { id: 'forme:accord-adjectif', label: "Accord de l'adjectif" },
-  prez1sg: { id: 'forme:present', label: 'Présent des verbes' },
-  prez3sg: { id: 'forme:present', label: 'Présent des verbes' },
-  participiu: { id: 'forme:participe', label: 'Participe (passé composé)' },
+const FORM_GROUPS: Record<string, { id: string; key: MessageKey }> = {
+  sgDef: { id: 'forme:article-defini', key: 'erreursMoteur.formeArticleDefini' },
+  plDef: { id: 'forme:article-defini', key: 'erreursMoteur.formeArticleDefini' },
+  pl: { id: 'forme:pluriel', key: 'erreursMoteur.formePluriel' },
+  f: { id: 'forme:accord-adjectif', key: 'erreursMoteur.formeAccordAdjectif' },
+  fPl: { id: 'forme:accord-adjectif', key: 'erreursMoteur.formeAccordAdjectif' },
+  mPl: { id: 'forme:accord-adjectif', key: 'erreursMoteur.formeAccordAdjectif' },
+  prez1sg: { id: 'forme:present', key: 'erreursMoteur.formePresent' },
+  prez3sg: { id: 'forme:present', key: 'erreursMoteur.formePresent' },
+  participiu: { id: 'forme:participe', key: 'erreursMoteur.formeParticipe' },
 }
 
 /** Libellés des temps (mêmes que src/engine/conj.ts, sans import circulaire). */
-const CONJ_TENSE_LABELS: Record<string, string> = {
-  prezent: 'Présent', perfectCompus: 'Passé composé', imperfect: 'Imparfait', viitor: 'Futur',
-  conjunctiv: 'Subjonctif', imperativ: 'Impératif', conditional: 'Conditionnel',
+const CONJ_TENSE_KEYS: Record<string, MessageKey> = {
+  prezent: 'erreursMoteur.tempsPrezent', perfectCompus: 'erreursMoteur.tempsPerfectCompus', imperfect: 'erreursMoteur.tempsImperfect', viitor: 'erreursMoteur.tempsViitor',
+  conjunctiv: 'erreursMoteur.tempsConjunctiv', imperativ: 'erreursMoteur.tempsImperativ', conditional: 'erreursMoteur.tempsConditional',
 }
 
 /** Exercices de production (où une erreur peut venir de la grammaire, pas seulement du sens). */
@@ -240,24 +242,24 @@ function themeOf(item: CardItem): string {
  * → ordre des mots → vocabulaire du thème.
  */
 export function classifyError(item: CardItem, exercise: string, verdict: 'presque' | 'faux'): Omit<ErrorGroup, 'count' | 'examples' | 'itemIds' | 'lastAt'> {
-  if (verdict === 'presque') return { id: 'diacritiques', label: 'Diacritiques (ă, â, î, ș, ț)', nature: 'diacritiques', kinds: ['taper', 'trous'] }
+  if (verdict === 'presque') return { id: 'diacritiques', label: t('erreursMoteur.diacritiques'), nature: 'diacritiques', kinds: ['taper', 'trous'] }
   if (exercise === 'trous') {
     const key = clozeFormKey(item)
     const g = key && FORM_GROUPS[key]
     if (g) {
       // Un pluriel raté sur un nom à alternance ou irrégulier : on garde le point le plus précis.
       const precise = key === 'pl' && item.tags.find((t) => t === 'gram:alternance-vocalique' || t === 'gram:pluriel-irregulier')
-      if (precise) return { id: precise, label: GRAM_LABELS[precise.slice(5)], nature: 'grammaire', kinds: ['trous', 'taper'] }
-      return { ...g, nature: 'grammaire', kinds: ['trous'] }
+      if (precise) return { id: precise, label: gramLabel(precise.slice(5)) ?? '', nature: 'grammaire', kinds: ['trous', 'taper'] }
+      return { id: g.id, label: t(g.key), nature: 'grammaire', kinds: ['trous'] }
     }
   }
   if (PRODUCTION.includes(exercise)) {
-    const tag = item.tags.find((t) => t.startsWith('gram:') && GRAM_LABELS[t.slice(5)])
-    if (tag) return { id: tag, label: GRAM_LABELS[tag.slice(5)], nature: 'grammaire', kinds: ['taper', 'trous', 'ordre'] }
-    if (exercise === 'ordre') return { id: 'ordre', label: 'Ordre des mots', nature: 'grammaire', kinds: ['ordre'] }
+    const tag = item.tags.find((tg) => tg.startsWith('gram:') && GRAM_KEYS[tg.slice(5)])
+    if (tag) return { id: tag, label: gramLabel(tag.slice(5)) ?? '', nature: 'grammaire', kinds: ['taper', 'trous', 'ordre'] }
+    if (exercise === 'ordre') return { id: 'ordre', label: t('erreursMoteur.ordre'), nature: 'grammaire', kinds: ['ordre'] }
   }
   const theme = themeOf(item)
-  return { id: `vocab:${theme}`, label: `Vocabulaire · ${themeLabel(theme)}`, nature: 'vocabulaire', kinds: [] }
+  return { id: `vocab:${theme}`, label: t('erreursMoteur.vocabulaire', { theme: themeLabel(theme) }), nature: 'vocabulaire', kinds: [] }
 }
 
 /** Verdict d'une tentative : champ `verdict` depuis la v0.6, sinon déduit de `correct` (les « presque » d'avant sont perdus). */
@@ -293,10 +295,10 @@ export function groupErrors(attempts: AttemptLike[], items: Map<string, CardItem
     // Conjugaisons (v0.7) : exercice `conj-<mode>:<temps>`, un groupe par temps ; les diacritiques gardent leur groupe.
     const conj = a.exercise.match(/^conj-[a-z]+:(\w+)$/)
     if (conj && verbs?.has(a.itemId)) {
-      const label = CONJ_TENSE_LABELS[conj[1]] ?? conj[1]
+      const label = CONJ_TENSE_KEYS[conj[1]] ? t(CONJ_TENSE_KEYS[conj[1]]) : conj[1]
       const c = v === 'presque'
-        ? { id: 'diacritiques', label: 'Diacritiques (ă, â, î, ș, ț)', nature: 'diacritiques' as const, kinds: ['taper', 'trous'] as QuizKind[] }
-        : { id: `conj:${conj[1]}`, label: `Conjugaison · ${label}`, nature: 'grammaire' as const, kinds: [] as QuizKind[] }
+        ? { id: 'diacritiques', label: t('erreursMoteur.diacritiques'), nature: 'diacritiques' as const, kinds: ['taper', 'trous'] as QuizKind[] }
+        : { id: `conj:${conj[1]}`, label: t('erreursMoteur.conjugaison', { temps: label }), nature: 'grammaire' as const, kinds: [] as QuizKind[] }
       const g = groups.get(c.id) ?? { ...c, count: 0, examples: [], itemIds: [], lastAt: a.at }
       g.count++
       if (!g.itemIds.includes(a.itemId)) g.itemIds.push(a.itemId)

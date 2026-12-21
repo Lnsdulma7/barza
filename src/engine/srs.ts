@@ -4,6 +4,8 @@
 // créée quand la stabilité atteint 7 jours ;
 // « Point faible » (sangsue) après 6 oublis.
 import { createEmptyCard, fsrs, generatorParameters, Rating, State, type Card, type Grade } from 'ts-fsrs'
+import { t } from '../i18n'
+import { getUiLang } from './langs'
 
 export { Rating, State }
 export type { Grade }
@@ -178,14 +180,14 @@ export function previewDue(
 /** Intervalle lisible : « < 10 min », « 1 h », « 5 j », « 2 mois », « 1,5 an ». */
 export function formatInterval(from: Date, to: Date): string {
   const min = Math.max(0, (to.getTime() - from.getTime()) / 60_000)
-  if (min < 10) return '< 10 min'
-  if (min < 60) return `${Math.round(min)} min`
+  if (min < 10) return t('intervalle.moins10')
+  if (min < 60) return t('intervalle.min', { n: Math.round(min) })
   const h = min / 60
-  if (h < 24) return `${Math.round(h)} h`
+  if (h < 24) return t('intervalle.h', { n: Math.round(h) })
   const d = h / 24
-  if (d < 30) return `${Math.round(d)} j`
+  if (d < 30) return t('intervalle.j', { n: Math.round(d) })
   const m = d / 30
-  if (m < 12) return `${Math.round(m)} mois`
+  if (m < 12) return t('intervalle.mois', { n: Math.round(m) })
   const y = Math.round((d / 365) * 10) / 10
-  return `${String(y).replace('.', ',')} an${y >= 2 ? 's' : ''}`
+  return t('intervalle.ans', { n: y, valeur: y.toLocaleString(getUiLang()) })
 }

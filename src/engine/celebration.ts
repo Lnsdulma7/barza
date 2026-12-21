@@ -29,7 +29,7 @@ export interface WeekDay {
   aujourdhui: boolean
 }
 
-const LETTRES = ['D', 'L', 'M', 'M', 'J', 'V', 'S']
+const lettres = () => t('initialesJours.dimanche').split(' ')
 
 /** Les 7 derniers jours, aujourd'hui en dernier : validé (100 XP), sauvé par un gel, ou vide. */
 export function semaineRecente(now: Date, dayXp: Map<string, number>, frozenDays: string[], goal = 200): WeekDay[] {
@@ -38,7 +38,7 @@ export function semaineRecente(now: Date, dayXp: Map<string, number>, frozenDays
     const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() - i)
     const key = dayKey(d)
     const statut: WeekDay['statut'] = (dayXp.get(key) ?? 0) >= streakMinXp(goal, key) ? 'fait' : frozenDays.includes(key) ? 'gel' : 'vide'
-    out.push({ key, lettre: LETTRES[d.getDay()], statut, aujourdhui: i === 0 })
+    out.push({ key, lettre: lettres()[d.getDay()], statut, aujourdhui: i === 0 })
   }
   return out
 }
