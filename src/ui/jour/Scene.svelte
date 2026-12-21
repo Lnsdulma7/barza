@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { tx } from '../../engine/langs'
   // S1 · Scène des alliés (maquette validée) : 4 à 6 répliques, mots du jour surlignés,
   // toucher un mot = sa traduction, écoute réplique par réplique ou en entier, français à la demande.
   import { onDestroy } from 'svelte'
@@ -69,7 +70,7 @@
 
   <div class="head">
     <h1 lang="ro">{scene.title}</h1>
-    <span class="muted s13">{scene.where}. Touche un mot surligné pour sa traduction.</span>
+    <span class="muted s13">{tx(scene.where)}. Touche un mot surligné pour sa traduction.</span>
   </div>
 
   <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->

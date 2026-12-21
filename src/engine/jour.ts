@@ -8,6 +8,7 @@ import { normalize, sentenceTiles, shuffle, type Rng } from './quiz'
 import { revealsAnswer } from './leak'
 import { isActive, todayQueue } from './queue'
 import { isNew, type StoredCard } from './srs'
+import type { Localized } from './langs'
 
 export const JOUR_DUE_MAX = 10
 export const JOUR_NEW = 5
@@ -20,7 +21,7 @@ export interface SceneLine { who: AllyId; ro: string; fr: string; refs: string[]
 export interface Scene {
   id: string
   title: string
-  where: string
+  where: Localized
   words: string[]
   lines: SceneLine[]
   review?: { status: 'ok' | 'doute' | 'natif-requis'; note?: string }

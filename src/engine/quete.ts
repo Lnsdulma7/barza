@@ -2,19 +2,20 @@
 // Cocostârc de ville en ville. Chaque ville a un super boss (garde la sortie) et un boss d'Apprendre.
 // Les textes viennent de content/quete/quete.json. Moteur pur, sans accès à la base.
 import type { Line } from './journey'
+import type { Localized } from './langs'
 
 export type BossMoodKey = 'defi' | 'moqueur' | 'touche' | 'vaincu'
 export interface BossLines { defi: Line; moqueur: Line; touche: Line; vaincu: Line }
 export interface QueteBoss { id: string; name: string; lines: BossLines }
 export interface QueteCity {
   stage: string
-  superBoss: QueteBoss & { place: string }
-  apprendreBoss: QueteBoss & { topic: string }
-  souvenir: { id: string; title: string }
+  superBoss: QueteBoss & { place: Localized }
+  apprendreBoss: QueteBoss & { topic: Localized }
+  souvenir: { id: string; title: Localized }
 }
 export interface QueteFile {
   version: string
-  story: { title: string; brother: string; defiBarza: Line; defiBoss: Line; finale: Line }
+  story: { title: Localized; brother: string; defiBarza: Line; defiBoss: Line; finale: Line }
   cities: QueteCity[]
 }
 
