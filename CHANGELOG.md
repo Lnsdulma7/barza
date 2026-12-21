@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.76.0 — 2026-12-21
+
+Storklang v2, étape 2 : l'onglet Réviser lit ses textes dans le catalogue (rien ne change à l'écran).
+
+- `src/i18n/fr/reviser.ts` : étapes du jour, leçons à revoir, quiz mélangé, outils ; pluriels (« carte t'attend / cartes t'attendent ») dans les messages
+- Le cliquet « plus de texte en dur » couvre aussi `Reviser.svelte`
+
 ## 0.75.0 — 2026-12-21
 
 Storklang v2, étape 1 : le socle des textes d'interface (rien ne change à l'écran).

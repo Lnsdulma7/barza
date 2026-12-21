@@ -4,7 +4,7 @@
 import { describe, expect, it } from 'vitest'
 import { readFileSync } from 'node:fs'
 
-const EXTRACTED = ['src/ui/TabBar.svelte', 'src/ui/screens/Accueil.svelte']
+const EXTRACTED = ['src/ui/TabBar.svelte', 'src/ui/screens/Accueil.svelte', 'src/ui/screens/Reviser.svelte']
 
 /** Gabarit d'un fichier Svelte : tout sauf <script> et <style>, commentaires HTML et SVG retirés. */
 function template(src: string): string {

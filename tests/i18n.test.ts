@@ -69,11 +69,12 @@ describe('catalogue français', () => {
     }
   })
 
-  it('donne les mêmes variables à toutes les formes d’un pluriel', () => {
+  it('donne les mêmes variables à toutes les formes d’un pluriel (sauf « one »)', () => {
     for (const k of keys) {
       const m = findMessage(fr, k)
       if (typeof m === 'string' || !m) continue
-      const sets = Object.values(m).map((s) => varsOf(s).join(','))
+      // La forme « one » peut écrire le nombre en toutes lettres (« Une leçon ») : elle a alors moins de variables.
+      const sets = Object.entries(m).filter(([form]) => form !== 'one').map(([, s]) => varsOf(s).join(','))
       expect(new Set(sets).size, k).toBe(1)
     }
   })
