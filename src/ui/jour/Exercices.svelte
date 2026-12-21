@@ -40,9 +40,8 @@
   let almost = $state(false)
   // « Je ne peux pas écouter » : l'exercice est validé sans XP ni cœur, sans toucher à la mémorisation ; l'écoute est écartée pour la suite.
   // svelte-ignore state_referenced_locally
-  let noListen = silent
+  let noListen = silent || !canSpeak()
   const skipped = new Set<string>()
-  const answered = new Set<string>()
   let skippedCount = 0
   let placed = $state<number[]>([])
   let verdict = $state<'juste' | 'faux' | undefined>(undefined)
@@ -124,7 +123,6 @@
     answerFeedback(verdict, title?.tone)
     if (ok) right++
     else missed.add(ex.itemId)
-    answered.add(ex.itemId)
     await recordJourAnswer({ itemId: ex.itemId, exercise: EXERCISE[ex.kind], correct: ok, answer, expected: expected(ex), ms: chrono.take() })
   }
 
@@ -159,7 +157,6 @@
         chrono.take()
       } else void pairFeedback(found.length - 1)
       speakRo(pair.ro)
-      answered.add(pair.itemId)
       await recordJourAnswer({ itemId: pair.itemId, exercise: 'qcm-rec', correct: true, answer: pair.fr, expected: pair.fr })
     } else {
       wrongPair = [l, r]
@@ -183,13 +180,15 @@
   function next() {
     stopSpeech()
     if (i + 1 >= exercises.length) {
-      onend({ missed, right, total: exercises.length - skippedCount, skipped: new Set([...skipped].filter((id) => !answered.has(id))) })
+      onend({ missed, right, total: exercises.length - skippedCount, skipped: new Set(skipped) })
     } else i += 1
   }
   onDestroy(stopSpeech)
 
   function onKey(e: KeyboardEvent) {
-    if (e.key === 'Enter') {
+    // Entrée sur un bouton (Écouter, « Je ne peux pas écouter »…) garde son rôle ; elle valide seulement depuis le champ ou la page.
+    const tag = (e.target as HTMLElement | null)?.tagName
+    if (e.key === 'Enter' && (tag === 'INPUT' || tag === 'BODY')) {
       e.preventDefault()
       if (verdict) next()
       else validate()
@@ -308,7 +307,7 @@
       </div>
     {:else if ex.kind !== 'paires'}
       {#if ex.kind === 'ecoute' || ex.kind === 'dictee'}
-        <button class="btn secondary block" onclick={() => skip(ex!)}>{t('exercices.nePeuxEcouter')}</button>
+        <button class="skip" onclick={() => skip(ex!)}>{t('exercices.nePeuxEcouter')}</button>
       {/if}
       <button class="btn block big-btn" disabled={!ready} onclick={validate}>{t('exercices.valider')}</button>
     {/if}
@@ -333,7 +332,9 @@
   .bubble { flex: 1; margin: 0; background: var(--surface-2); border: 0; border-radius: 10px; padding: 10px 12px; font-size: 17px; line-height: 1.5; }
   .hole { display: inline-block; min-width: 72px; border-bottom: 2px solid var(--ocre); color: var(--ocre); font-weight: 700; text-align: center; }
   .tr { margin: 0 0 0 60px; }
-  .typed { width: 100%; min-height: 56px; padding: 12px 16px; background: var(--surface); color: var(--text); border: 1px solid var(--chip-line); border-radius: 20px; font: inherit; font-size: 18px; font-weight: 600; box-sizing: border-box; }
+  .typed::placeholder { color: var(--text-2); }
+  .skip { min-height: 56px; background: transparent; color: var(--text-2); border: 1px solid color-mix(in srgb, var(--text) 40%, transparent); border-radius: 999px; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
+  .typed { width: 100%; min-height: 56px; padding: 12px 16px; background: var(--surface); color: var(--text); border: 1px solid color-mix(in srgb, var(--text) 45%, transparent); border-radius: 20px; font: inherit; font-size: 18px; font-weight: 600; box-sizing: border-box; }
   .typed:focus-visible { outline: 2px solid var(--ocre); outline-offset: 2px; }
   .typed.ok { border-color: var(--juste); }
   .typed.ko { border-color: var(--accent-soft); }

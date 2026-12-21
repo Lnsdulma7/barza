@@ -256,7 +256,7 @@ export function buildJourExercises(fresh: CardItem[], pool: CardItem[], rng: Rng
     return { kind: 'ordre', key: key('ordre'), itemId: it.id, who: src.who, fr: src.fr, words: w, tiles }
   }
 
-  const taper = (it: CardItem): JourEx => ({ kind: 'taper', key: key('taper'), itemId: it.id, prompt: shortFr(it.fr), accepted: acceptedForms(it.ro), answer: it.ro })
+  const taper = (it: CardItem): JourEx => ({ kind: 'taper', key: key('taper'), itemId: it.id, prompt: shortFr(it.fr), accepted: [it.ro, ...(it.alt ?? []).map((a) => a.ro)].flatMap(acceptedForms), answer: it.ro })
   const dictee = (it: CardItem): JourEx | undefined => {
     const src = orderSource(it, scene)
     const text = src?.ro ?? it.ro

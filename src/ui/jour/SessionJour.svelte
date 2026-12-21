@@ -40,7 +40,7 @@
   let retention = 0.9
   /** Mode silencieux (réglage) ou « Je ne peux pas écouter » dit pendant la session : l'écoute est écartée jusqu'au bilan. */
   let noListen = $state(false)
-  /** Mots dont l'exercice d'écoute a été passé sans autre réponse : ils n'avancent pas dans la mémorisation (la carte revient plus tard). */
+  /** Mots dont l'exercice d'écoute a été passé : ils n'avancent pas dans la mémorisation (la carte revient plus tard). */
   let skippedWords = $state<string[]>([])
   const since = new Date()
   startJour(since)
@@ -94,7 +94,8 @@
 
   /** Cartes de la fin : les mots du jour et les mots ratés au jeu du début. */
   function afterExercises(): Phase {
-    const ids = [...(plan?.fresh.filter((id) => !skippedWords.includes(id)) ?? []), ...jeu.failed].map((id) => cardId(id, 'rec'))
+    // Un mot dont l'écoute a été passée n'avance pas (sa carte revient plus tard), sauf s'il a été raté dans un autre exercice.
+    const ids = [...(plan?.fresh.filter((id) => !skippedWords.includes(id) || ex.missed.has(id)) ?? []), ...jeu.failed].map((id) => cardId(id, 'rec'))
     cartesIds = [...new Set(ids)]
     return cartesIds.length ? 'cartes' : 'bilan'
   }
@@ -116,7 +117,7 @@
     ex = r
     if (plan) {
       // Les mots ratés entrent tout de suite en « Encore » ; les autres sont notés par les cartes de la fin.
-      await gradeFresh(plan.fresh.filter((id) => r.missed.has(id) && !r0.skipped.has(id)), r.missed, retention)
+      await gradeFresh(plan.fresh.filter((id) => r.missed.has(id)), r.missed, retention)
       if (plan.scene) await markSceneDone(plan.scene.id)
     }
     phase = afterExercises()
