@@ -12,6 +12,10 @@ import { FETE_COURT, FETE_GRAM } from '../src/engine/fete-jour'
 import { SAISON_BULLE, HABILLAGE_LABEL } from '../src/engine/saison'
 import { palierLabel } from '../src/engine/palier'
 import { palierLabel as rankLabel } from '../src/engine/rank'
+import { GRAM_THEMES } from '../src/engine/grammar'
+import { GRAM_BOSSES } from '../src/engine/boss'
+import { TENSES, IMPERATIVE_PERSONS, VERB_SELECTIONS } from '../src/engine/conj'
+import { CONJ_BOSS_TEMPS } from '../src/engine/conj-boss'
 import { BULLES, CADRES, CONFETTIS, CRIS_BOUTIQUE, TENUES, THEME_VARA } from '../src/ui/cosmetiques'
 
 describe('t()', () => {
@@ -122,6 +126,12 @@ describe('catalogues à lecture paresseuse (objets, boutique, accessoires, cosm�
   for (const [k, g] of Object.entries(FETE_GRAM)) textes.push([`fête ${k} titre`, g.titre], [`fête ${k} ro`, g.ro], [`fête ${k} fr`, g.fr], [`fête ${k} explication`, g.explication], [`fête ${k} q ro`, g.q.ro], [`fête ${k} q fr`, g.q.fr], ...g.q.choix.map((c, i): [string, string] => [`fête ${k} choix ${i}`, c]))
   for (const [k, v] of Object.entries(SAISON_BULLE)) textes.push([`bulle ${k} ro`, v[0]], [`bulle ${k} fr`, v[1]])
   for (const [k, v] of Object.entries(HABILLAGE_LABEL)) textes.push([`habillage ${k}`, v])
+  for (const x of GRAM_THEMES) textes.push([`thème ${x.id} titre`, x.title], [`thème ${x.id} résumé`, x.summary], [`thème ${x.id} sujets`, x.topics])
+  for (const b of GRAM_BOSSES) textes.push([`boss ${b.id} titre`, b.title], [`boss ${b.id} leçons`, b.lessonsLabel], [`boss ${b.id} intro ro`, b.intro.ro], [`boss ${b.id} intro fr`, b.intro.fr], [`boss ${b.id} win ro`, b.win.ro], [`boss ${b.id} win fr`, b.win.fr])
+  for (const x of TENSES) textes.push([`temps ${x.id} label`, x.label], [`temps ${x.id} court`, x.short], [`temps ${x.id} au`, x.au])
+  for (const [i, x] of [...IMPERATIVE_PERSONS].entries()) textes.push([`personne impératif ${i}`, x])
+  for (const x of VERB_SELECTIONS) textes.push([`sélection ${x.id}`, x.label])
+  for (const b of CONJ_BOSS_TEMPS) textes.push([`boss temps ${b.id} titre`, b.title], [`boss temps ${b.id} sujet`, b.topic], [`boss temps ${b.id} intro ro`, b.intro.ro], [`boss temps ${b.id} intro fr`, b.intro.fr])
   textes.push(['thème Vară nom', THEME_VARA.nom], ['thème Vară desc', THEME_VARA.desc])
 
   it.each(textes)('%s a un texte', (_nom, texte) => {
@@ -132,6 +142,10 @@ describe('catalogues à lecture paresseuse (objets, boutique, accessoires, cosm�
     expect(palierLabel(1)).toBe('Palier 1 · Doux')
     expect(palierLabel(4)).toBe('Palier 4 · Expert')
     expect(rankLabel({ id: 'B2-3', level: 'B2', step: 3, xp: 30000 })).toBe('B2 · palier 3')
+  })
+  it('la raison « erreurs récentes » s’accorde', () => {
+    expect(t('grammaireMoteur.reasons.erreurs', { n: 1 })).toBe('1 erreur récente sur ce point')
+    expect(t('grammaireMoteur.reasons.erreurs', { n: 3 })).toBe('3 erreurs récentes sur ce point')
   })
   it('les noms des objets sont ceux d’avant', () => {
     expect(OBJETS['potion-verte'].nom).toBe('Potion')

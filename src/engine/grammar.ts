@@ -7,16 +7,12 @@ import type { ExerciseItem, LessonItem, Pack } from './content-types'
 import { tx } from './langs'
 import { gradeText, normalize, sentenceTiles, shuffle, type Rng, type Verdict } from './quiz'
 import { Rating } from './skills'
+import { lazyFields, lazyObject, msg } from '../i18n/lazy'
 
 /** Thèmes de grammaire, dans l'ordre d'affichage. La clé est le 2e segment de l'ID (`gram.<thème>.<slug>`). */
-export const GRAM_THEMES: { id: string; title: string; summary: string; topics: string }[] = [
-  { id: 'noms', title: 'Noms et articles', summary: 'Genres, pluriels, article défini collé au nom.', topics: 'genres, neutre, pluriels, article défini' },
-  { id: 'cas', title: 'Les cas', summary: 'Qui possède quoi, à qui on donne : les terminaisons qui changent la fin des noms.', topics: 'génitif-datif, al/a/ai/ale, datif' },
-  { id: 'pronoms', title: 'Pronoms', summary: 'Les petits mots qui remplacent un nom, avant le verbe ou collés à lui.', topics: 'COD, COI, îl văd pe Ion, mi-l, ți-o' },
-  { id: 'adjectifs', title: 'Adjectifs et comparaison', summary: 'Accords, place de l’adjectif, cel mai.', topics: 'accords, place, cel mai' },
-  { id: 'nombres', title: 'Prépositions et nombres', summary: 'Compter, dire l’heure et les prix, prépositions et leur cas.', topics: 'doi/două, « de » dès 20, heures, prix' },
-  { id: 'syntaxe', title: 'Syntaxe et négation', summary: 'Relatives, double négation, discours rapporté.', topics: 'care/căruia, double négation' },
-]
+export const GRAM_THEMES: { id: string; title: string; summary: string; topics: string }[] = (['noms', 'cas', 'pronoms', 'adjectifs', 'nombres', 'syntaxe'] as const).map((id) =>
+  lazyFields({ id }, { title: () => msg(`grammaireMoteur.themes.${id}.title`), summary: () => msg(`grammaireMoteur.themes.${id}.summary`), topics: () => msg(`grammaireMoteur.themes.${id}.topics`) }),
+)
 
 export const MASTERY_RATIO = 0.8
 
@@ -92,14 +88,14 @@ export interface GramQuestion {
   explain?: string
 }
 
-const DEFAULT_INSTRUCTIONS: Record<GramKind, string> = {
-  cloze: 'Complète la phrase',
-  order: 'Remets les mots dans l’ordre',
-  transform: 'Transforme',
-  'error-spot': 'Touche le mot faux',
-  'minimal-pair': 'Écoute et choisis',
-  choice: 'Choisis la bonne réponse',
-}
+const DEFAULT_INSTRUCTIONS: Record<GramKind, string> = lazyObject({
+  cloze: () => msg('grammaireMoteur.instructions.cloze'),
+  order: () => msg('grammaireMoteur.instructions.order'),
+  transform: () => msg('grammaireMoteur.instructions.transform'),
+  'error-spot': () => msg('grammaireMoteur.instructions.errorSpot'),
+  'minimal-pair': () => msg('grammaireMoteur.instructions.minimalPair'),
+  choice: () => msg('grammaireMoteur.instructions.choice'),
+})
 
 const HOLE = /\{\{(.+?)\}\}/
 
@@ -311,20 +307,20 @@ export function recommendLesson(
   const ls = idx.lessons
   const st = (l: LessonItem) => progress.get(l.id)?.state ?? 'nouvelle'
   const due = ls.find((l) => st(l) === 'arevoir')
-  if (due) return { lesson: due, reason: 'Leçon à revoir aujourd’hui' }
+  if (due) return { lesson: due, reason: msg('grammaireMoteur.reasons.revoir') }
   const withMisses = ls
     .filter((l) => st(l) !== 'acquise' && (misses.get(l.id) ?? 0) > 0)
     .sort((a, b) => (misses.get(b.id) ?? 0) - (misses.get(a.id) ?? 0))[0]
   if (withMisses) {
     const n = misses.get(withMisses.id)!
-    return { lesson: withMisses, reason: `${n} erreur${n > 1 ? 's' : ''} récente${n > 1 ? 's' : ''} sur ce point` }
+    return { lesson: withMisses, reason: msg('grammaireMoteur.reasons.erreurs', { n }) }
   }
   const started = ls.find((l) => st(l) === 'encours')
-  if (started) return { lesson: started, reason: 'Leçon commencée' }
+  if (started) return { lesson: started, reason: msg('grammaireMoteur.reasons.commencee') }
   const fresh = ls.filter((l) => st(l) === 'nouvelle')
   const atLevel = level ? fresh.find((l) => l.level.startsWith(level.slice(0, 2))) : undefined
   const pick = atLevel ?? fresh[0]
-  if (pick) return { lesson: pick, reason: 'Prochaine leçon' }
+  if (pick) return { lesson: pick, reason: msg('grammaireMoteur.reasons.prochaine') }
   return undefined
 }
 

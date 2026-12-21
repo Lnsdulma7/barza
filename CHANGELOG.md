@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.112.0 — 2026-12-21
+
+Storklang v2, étape 35 (messages du moteur, 7/n) : les 6 thèmes de grammaire, les consignes par défaut des exercices, les raisons de recommandation d'une leçon, les 4 boss de grammaire (titre, résumé, répliques), les 12 temps de conjugaison, les personnes de l'impératif, les sélections de verbes et les 5 boss de temps lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/grammaireMoteur.ts` ; `lazyObject` et `lazyWith` dans `src/i18n/lazy.ts`
+- Les noms propres des boss et des villes restent dans le moteur (identiques dans toutes les langues)
+- Contrôle : toutes les valeurs sont identiques à celles d'avant ; le test de balayage couvre ces tables
+
 ## 0.111.0 — 2026-12-21
 
 Storklang v2, étape 34 (messages du moteur, 6/n) : les titres et sous-titres des nœuds de « Ta route » (arrivée, coffre, fiche culture, boss d'Apprendre, super boss, retrouvailles) et les noms des paliers (rang CECR et jeux) lisent leurs textes dans le catalogue.

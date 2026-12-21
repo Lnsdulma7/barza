@@ -25,3 +25,10 @@ export function lazyObject<T extends object>(getters: { [K in keyof T]: () => T[
   for (const k of Object.keys(getters) as (keyof T)[]) Object.defineProperty(out, k, { get: getters[k], enumerable: true, configurable: true })
   return out
 }
+
+/** Copie `base` en y ajoutant des champs de tout type lus à chaque accès (comme `lazyFields`, sans la limite aux textes). */
+export function lazyWith<T extends object, X extends object>(base: T, getters: { [K in keyof X]: () => X[K] }): T & X {
+  const out = { ...base } as T & X
+  for (const k of Object.keys(getters) as (keyof X)[]) Object.defineProperty(out, k, { get: getters[k], enumerable: true, configurable: true })
+  return out
+}
