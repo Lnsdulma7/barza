@@ -50,7 +50,7 @@ export const combo = {
 
 export const gelInfo = {
   titre: 'Le gel de série',
-  protege: 'Un gel protège ta série quand tu rates un jour. Il se déclenche',
+  protege: 'Un gel protège ta série quand tu rates un jour. Il se déclenche {auto}.',
   toutSeul: 'tout seul',
   reserve: 'En réserve :',
   gels: { one: 'gel', other: 'gels' },
@@ -68,11 +68,9 @@ export const gelInfo = {
 export const goalSheet = {
   titre: 'Objectif du jour',
   converti: {
-    avant: 'Ton objectif de',
-    cartes: '{n} cartes',
-    devenu: 'est devenu',
+    phrase: 'Ton objectif de {cartes} est devenu {xp}. Révisions, quiz, grammaire et conjugaisons comptent tous.',
+    cartes: { one: '{n} carte', other: '{n} cartes' },
     xp: '{n} XP',
-    apres: 'Révisions, quiz, grammaire et conjugaisons comptent tous.',
   },
   xp: '{n} XP',
   equiv: '≈ {n} révisions',

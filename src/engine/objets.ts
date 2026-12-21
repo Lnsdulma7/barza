@@ -22,10 +22,17 @@ export const OBJET_IDS: ObjetId[] = ['potion-verte', 'potion', 'plume', 'bouclie
 /** Clé du catalogue d'un objet : `potion-verte` → `potionVerte`. */
 const objetKey = (id: string) => id.replace(/-(\w)/g, (_, c: string) => c.toUpperCase())
 
+const PIMENT_OBJETS = new Set<ObjetId>(['sablier', 'ardei', 'clochette', 'aiguille', 'miroir'])
+
 /** Nom et effet de chaque objet, lus dans la langue d'interface à chaque accès. */
 export const OBJETS = Object.fromEntries(
-  OBJET_IDS.map((id) => [id, lazyFields({}, { nom: () => msg(`objets.${objetKey(id)}.nom`), effet: () => msg(`objets.${objetKey(id)}.effet`) })]),
-) as Record<ObjetId, { nom: string; effet: string }>
+  OBJET_IDS.map((id) => [id, lazyFields({}, {
+    nom: () => msg(`objets.${objetKey(id)}.nom`),
+    effet: () => msg(`objets.${objetKey(id)}.effet`),
+    // Objets piment : l'effet sans le bonus d'XP, que l'écran « Pimenter » affiche à part.
+    effetCourt: () => (PIMENT_OBJETS.has(id) ? msg(`objets.${objetKey(id)}.court`) : msg(`objets.${objetKey(id)}.effet`)),
+  })]),
+) as Record<ObjetId, { nom: string; effet: string; effetCourt: string }>
 
 /** Familles de la page Objets (maquette N7). */
 export const OBJET_FAMILLES: { titre: string; ids: ObjetId[] }[] = [
@@ -139,12 +146,26 @@ export function bossReward(first: boolean, today: string, lootDay: string | unde
 
 // ————— Inventaire (profil) —————
 
+/** Ce qui sert à écrire le libellé d'un coffre dans la langue d'interface (noms propres et nombres, pas de phrase). */
+export interface ChestMeta {
+  kind: 'boss' | 'etape' | 'serie' | 'jour' | 'fete'
+  /** Ville de l'étape ou du boss. */
+  ville?: string
+  boss?: string
+  /** Jours de série. */
+  n?: number
+  /** Nom (roumain) de la fête. */
+  fete?: string
+}
+
 export interface ChestRef {
   key: string
-  /** « Coffre de Soroca », « Coffre de série (7 jours) »… */
+  /** Libellé français écrit à l'attribution : repli pour les coffres reçus avant la v0.120 (sans `meta`). */
   label: string
-  /** D'où il vient : « Gagné contre Zmeul ». */
+  /** Origine en français, même repli. */
   origin: string
+  /** Texte du libellé et de l'origine, recomposé dans la langue d'interface (v0.120). */
+  meta?: ChestMeta
   /** Coffre du jour (1 à 5) : rang dans la semaine de série, pour le fil d'Ariane et le taux de rare. */
   daily?: number
   at: number
@@ -266,4 +287,18 @@ export function rollDailyChest(rng: Rng, n: number): ChestContent {
   const rare = rng() < JOUR_RARE_CHANCE[i]
   const ids = rare ? RARES : OBJET_IDS.filter((k) => !RARES.includes(k))
   return { objet: rollObjetIn(rng, ids), lei: JOUR_LEI[Math.floor(rng() * JOUR_LEI.length)] }
+}
+
+/** « Coffre de Soroca », « Coffre du jour »… dans la langue d'interface ; le libellé enregistré si le coffre n'a pas de `meta`. */
+export function chestLabel(c: Pick<ChestRef, 'label' | 'meta'>): string {
+  const m = c.meta
+  if (!m) return c.label
+  return msg(`coffre.ref.label.${m.kind}`, { ville: m.ville ?? '' })
+}
+
+/** « Gagné contre Zmeul », « 7 jours de série »… dans la langue d'interface. */
+export function chestOrigin(c: Pick<ChestRef, 'origin' | 'meta'>): string {
+  const m = c.meta
+  if (!m) return c.origin
+  return msg(`coffre.ref.origin.${m.kind}`, { ville: m.ville ?? '', boss: m.boss ?? '', n: m.n ?? 0, fete: m.fete ?? '' })
 }

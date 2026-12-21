@@ -41,7 +41,7 @@
   import { drink, syncChests } from '../../db/objets-data'
   import { absorb } from '../objets/absorb'
   import { syncSucces } from '../../db/succes-data'
-  import { count, PLUME_GAIN } from '../../engine/objets'
+  import { chestLabel, chestOrigin, count, PLUME_GAIN } from '../../engine/objets'
   import { reveal } from '../reveal'
   import { lookLive } from '../look'
   import Lettres from '../accueil/Lettres.svelte'
@@ -114,7 +114,8 @@
   let h = $derived($heartsLive)
   let pause = $derived(!!h && h.count <= 0 && h.tries <= 0)
   const paused = readPaused()
-  const pausedFem = paused?.label === 'leçon'
+  // Le libellé enregistré est français (« quiz », « rappel », « leçon ») : on le réduit à un type, la phrase vient du catalogue.
+  const pausedType: 'quiz' | 'rappel' | 'lecon' = paused?.label === 'leçon' ? 'lecon' : paused?.label === 'rappel' ? 'rappel' : 'quiz'
   // v0.14 : coffres à ouvrir (boss, étapes, 7 jours de série) et plume de résurrection pendant la pause.
   let inv = $derived($inventoryLive)
   let chest = $derived(inv.coffres[0])
@@ -236,7 +237,7 @@
 {#snippet ruban()}
     <a class="ruban braise" style="--braise: var(--ocre)" data-fx="recompense" use:reveal href={`#/profil/coffre/${encodeURIComponent(chest.key)}`}>
       <img src={objetIcon('coffre')} alt="" width="30" height="30" class="px" />
-      <span class="r-txt"><b>{inv.coffres.length > 1 ? t('accueil.coffre.plusieurs', { n: inv.coffres.length }) : t('accueil.coffre.unSeul', { label: chest.label })}</b> <span class="muted">· {chest.origin}</span></span>
+      <span class="r-txt"><b>{inv.coffres.length > 1 ? t('accueil.coffre.plusieurs', { n: inv.coffres.length }) : t('accueil.coffre.unSeul', { label: chestLabel(chest) })}</b> <span class="muted">· {chestOrigin(chest)}</span></span>
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
     </a>
 {/snippet}
@@ -294,7 +295,7 @@
           <span class="muted s13">{t('accueil.pause.coeurRegagne')}</span>
         </div>
       </div>
-      <span class="muted s14">{t('accueil.pause.essaisUtilises')}{paused ? ` ${t(pausedFem ? 'accueil.pause.gardeFeminin' : 'accueil.pause.gardeMasculin', { label: paused.label, question: paused.question })}` : ''}</span>
+      <span class="muted s14">{t('accueil.pause.essaisUtilises')}{paused ? ` ${t(`accueil.pause.garde.${pausedType}`, { question: paused.question })}` : ''}</span>
       <CoeursLigne count={0} size={16} />
       {#if plumes > 0}<button class="btn block plume" onclick={plume}><img src={lookOf(inv, 'plume')} alt="" width="22" height="22" />{t('accueil.pause.plume', { n: PLUME_GAIN })}</button>{/if}
     </div>
@@ -321,7 +322,7 @@
 
     {#if paused}
       <a class="more" href={paused.route}>
-        <span class="m-txt"><span class="m-t">{t(pausedFem ? 'accueil.reprendre.feminin' : 'accueil.reprendre.masculin', { label: paused.label })}</span><span class="muted s13">{t(pausedFem ? 'accueil.reprendre.gardeFeminin' : 'accueil.reprendre.gardeMasculin', { question: paused.question })}</span></span>
+        <span class="m-txt"><span class="m-t">{t(`accueil.reprendre.titre.${pausedType}`)}</span><span class="muted s13">{t(`accueil.reprendre.garde.${pausedType}`, { question: paused.question })}</span></span>
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
       </a>
     {/if}

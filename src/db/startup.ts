@@ -4,11 +4,6 @@ import { EMBEDDED_PACKS } from '../content/embedded'
 import { syncEmbeddedPacks } from './reviews'
 import { freezePastDays } from './xp-data'
 import { markFetesStart, syncFetePacks } from './fetes-data'
-import { db } from './db'
-import { DEFAULT_UI_LANG, isLangCode, setUiLang } from '../engine/langs'
-
-// Langue de l'interface : celle des réglages (français tant que l'utilisateur n'en a pas choisi une autre).
-db.settings.get('me').then((s) => setUiLang(isLangCode(s?.uiLang) ? s.uiLang : DEFAULT_UI_LANG)).catch(() => undefined)
 
 // Packs des fêtes (v0.13) d'abord : ceux dont j'ai des cartes doivent être installés avant la création des cartes.
 export const packsReady: Promise<void> = syncFetePacks()

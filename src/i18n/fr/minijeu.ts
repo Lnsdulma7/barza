@@ -127,3 +127,20 @@ export const tableauNombres = {
   direLei: 'lei. Pas de « de » de 2 à 19.',
   revenir: 'Revenir au client',
 } as const
+
+// Textes écrits par le moteur du Jeu du jour (engine/minijeu.ts).
+export const minijeuMoteur = {
+  regle: {
+    f: { titre: 'Attrape les noms féminins', court: 'féminins', adj: 'féminin' },
+    m: { titre: 'Attrape les noms masculins', court: 'masculins', adj: 'masculin' },
+    n: { titre: 'Attrape les noms neutres', court: 'neutres', adj: 'neutre' },
+  },
+  noteGenre: '{genre} : {ex}',
+  noteGenrePiege: '{genre} (malgré le -ă) : {ex}',
+  piege: '« {dizaine} » = {nDizaine}, « {ado} » = {nAdo} : ils se ressemblent à l’oreille.',
+  nombres: {
+    unAdix: { titre: 'De 1 à 10', note: '1 et 2 changent au féminin : un leu, o bancnotă ; doi lei, două monede.' },
+    ados: { titre: 'De 11 à 19', note: 'Chiffre + « sprezece » (« sur dix »). À l’oral on raccourcit : unșpe, doișpe…' },
+    dizaines: { titre: 'Les dizaines', note: 'Chiffre + « zeci ». Puis « și » + l’unité : douăzeci și trei (23).' },
+  },
+} as const

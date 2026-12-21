@@ -16,6 +16,8 @@
   import SubHead from '../progress/SubHead.svelte'
   import { t } from '../../i18n'
   import { localeOf } from '../../i18n/helpers'
+  import { changeUiLang } from '../../i18n/ui-lang'
+  import { getUiLang, UI_LANGS, type LangCode } from '../../engine/langs'
 
   const settings = liveQuery(() => db.settings.get('me'))
   const profile = liveQuery(() => db.profile.get('me'))
@@ -92,6 +94,10 @@
   <SubHead title={t('reglages.titre')} />
 
   <div class="card group">
+    <label class="row vol"><span>{t('reglages.langue')}</span>
+      <select value={getUiLang()} aria-label={t('reglages.langueAria')} onchange={(e) => changeUiLang(e.currentTarget.value as LangCode)}>
+        {#each UI_LANGS as l}<option value={l.code} lang={l.code}>{l.name}</option>{/each}
+      </select></label>
     <button class="row" onclick={() => (goalOpen = true)} aria-haspopup="dialog">
       <span>{t('reglages.objectif')}</span><span class="val">{t('reglages.objectifVal', { n: goal })}
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span>

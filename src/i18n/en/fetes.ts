@@ -1,0 +1,95 @@
+// Holidays: calendar, holiday page, home card, end of holiday, holiday grammar and “holiday day” page.
+export const calendrierFetes = {
+  titre: 'Holiday calendar',
+  sous: 'Moldovan holidays and birthdays',
+  souvenirs: { one: 'keepsake', other: 'keepsakes' },
+  parAn: 'holidays per year',
+  prochaine: 'next',
+  faite: 'done',
+  afaire: 'to do',
+  rejouable: 'replayable',
+  note: 'Christmas is celebrated twice, on 25 December and 7 January; the other religious holidays follow the old calendar, like most families in Moldova. Easter changes date every year.',
+}
+
+export const fete = {
+  ecouterAria: 'Listen to {texte}',
+  calendrier: 'Holiday calendar',
+  prochaine: 'Next holiday',
+  duJour: 'Holiday of the day',
+  tonJour: 'your day',
+  ferie: 'Public holiday',
+  populaire: 'Folk holiday',
+  niveauMots: '{type} · B1 · {n} words',
+  dejaFaite: 'Already done this year: you can play it again.',
+  adire: 'To say today',
+  commencer: 'Start · 12 exercises',
+  compte: 'It counts towards your daily goal, like a session.',
+  inconnue: 'Unknown holiday',
+}
+
+export const feteCard = {
+  duJour: 'Holiday of the day',
+  duDate: 'Holiday of {date}',
+  fiche: '{fr} · a page and 12 exercises on {n} words',
+  reste: 'It stays here until you’ve done it',
+}
+
+export const feteFinFetes = {
+  accomplie: 'Holiday complete',
+  bonnes: {
+    one: '{n} correct answer out of {total} on the first try',
+    other: '{n} correct answers out of {total} on the first try',
+  },
+  souvenirAlt: 'Keepsake: {fr}',
+  souvenir: 'Keepsake: {fr}',
+  range: '· kept in your calendar',
+  coffreGagne: 'Holiday chest won',
+  coffreGagneSous: '3 holiday skins for your items, and 1 dressed-up item.',
+  ouvrir: 'Open',
+  coffre: 'Holiday chest',
+  coffreRate: 'It opens at {seuil}% correct answers on the first try (here: {pct}%). You can try again until the next holiday.',
+  retenter: 'Try again',
+  motsFete: '{n} words of the holiday',
+  ajoutes: '{n} words added: they go to the front of your new words of the day.',
+  dejaDans: 'They are already in your reviews.',
+  continuer: 'Continue',
+  ajouterQ: 'Add them to your reviews? They go to the front of your new words, at the usual pace of 10 a day.',
+  ajouter: 'Add to my reviews',
+  nonMerci: 'No thanks, continue',
+}
+
+export const feteGram = {
+  titre: 'Holiday grammar',
+  ecouterPhrase: 'Listen to the sentence',
+  atoi: 'Your turn',
+  reponses: 'Answers',
+  exact: 'Exactly! Well played.',
+  pasTout: 'Not quite: try again.',
+  continuerExo: 'Continue to the exercise',
+  passerExo: 'Skip to the exercise',
+}
+
+export const feteJour = {
+  tonAnniversaire: 'your birthday',
+  tonJour: 'Your day',
+  aujourdhui: 'Today · {date}',
+  doubleRo: 'Dublă sărbătoare!',
+  attendRo: 'Ai primit o felicitare!',
+  carteAttend: 'A card is waiting for you',
+  doubleFr: 'Two holidays on the same day: two cards are waiting for you.',
+  gardee: 'Barza kept it for you.',
+  recue: 'You received a greeting card.',
+  ouvrirAria: 'Open {nom}’s card',
+  toucher: 'Tap to open it',
+  retourner: 'Flip the card',
+  salutari: 'Salutări din Moldova!',
+  poste: 'CHIȘINĂU',
+  catre: 'Către: {nom}',
+  acasa: 'Acasă',
+  voirRecto: 'See the front',
+  voirVerso: 'See the back',
+  prietenii: 'Prietenii tăi îți urează:',
+  suivante: 'Next card ({n}/{total})',
+  feter: 'Celebrate with Barza',
+  plusTard: 'Later',
+}

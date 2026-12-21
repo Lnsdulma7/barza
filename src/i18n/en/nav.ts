@@ -1,0 +1,19 @@
+export const nav = {
+  principale: 'Main navigation',
+  accueil: 'Home',
+  reviser: 'Review',
+  apprendre: 'Learn',
+  lire: 'Read & speak',
+  profil: 'Profile',
+}
+
+/** Names of the languages, in the interface language (key = language code). */
+export const langues = {
+  ro: 'Romanian',
+  en: 'English',
+  fr: 'French',
+  es: 'Spanish',
+  de: 'German',
+  it: 'Italian',
+  ru: 'Russian',
+}

@@ -283,7 +283,7 @@ export function groupErrors(attempts: AttemptLike[], items: Map<string, CardItem
     if (lesson) {
       // Exercice de grammaire : regroupé par leçon (les diacritiques gardent leur propre groupe).
       const c: Omit<ErrorGroup, 'count' | 'examples' | 'itemIds' | 'lastAt'> = v === 'presque'
-        ? { id: 'diacritiques', label: 'Diacritiques (ă, â, î, ș, ț)', nature: 'diacritiques', kinds: ['taper', 'trous'] }
+        ? { id: 'diacritiques', label: t('erreursMoteur.diacritiques'), nature: 'diacritiques', kinds: ['taper', 'trous'] }
         : { id: `lecon:${lesson.id}`, label: tx(lesson.title), nature: 'grammaire', kinds: [], lessonId: lesson.id }
       const g = groups.get(c.id) ?? { ...c, count: 0, examples: [], itemIds: [], lastAt: a.at }
       g.count++

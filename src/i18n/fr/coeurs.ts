@@ -67,10 +67,11 @@ export const sac = {
 } as const
 
 export const plusDeCoeurs = {
-  gardeeF: 'Ta {nom} est gardée à la question {n}.',
-  gardeeM: 'Ton {nom} est gardé à la question {n}.',
-  finirLa: 'Regagne des cœurs pour la finir.',
-  finirLe: 'Regagne des cœurs pour le finir.',
+  gardee: {
+    quiz: 'Ton quiz est gardé à la question {n}. Regagne des cœurs pour le finir.',
+    rappel: 'Ton rappel est gardé à la question {n}. Regagne des cœurs pour le finir.',
+    lecon: 'Ta leçon est gardée à la question {n}. Regagne des cœurs pour la finir.',
+  },
   continuer: 'Regagne des cœurs pour continuer.',
   titre: 'Plus de cœurs',
   quiz: 'Quiz de récupération',

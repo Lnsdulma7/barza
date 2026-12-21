@@ -147,7 +147,12 @@ export const lei = {
   badge: 'Badge de succès',
   badgeSub: 'bronze 10, argent 25, or 50',
   memeContenu: 'Même contenu le même jour',
-  ordinal: 'e',
-  fois2: ' fois ½, 3',
-  fois3: ' fois ¼, ensuite 0. Un mot maîtrisé revu sans être dû compte ½.',
+  memeContenuTexte: '2{o2} fois ½, 3{o3} fois ¼, ensuite 0. Un mot maîtrisé revu sans être dû compte ½.',
+  ordinal2: 'e',
+  ordinal3: 'e',
+} as const
+
+// Textes écrits par le moteur de la boutique (db/boutique-data.ts).
+export const boutiqueMoteur = {
+  gagneA: 'gagné à {ville}',
 } as const

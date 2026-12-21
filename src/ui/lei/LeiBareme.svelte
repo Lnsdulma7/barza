@@ -1,6 +1,7 @@
 <script lang="ts">
   // X2 · Comment gagner des lei (maquette validée, lot 12). Feuille modale, même gabarit que X1.
   import { t } from '../../i18n'
+  import { tParts } from '../../i18n/helpers'
   import { GRADES, GRADE_MIN, LEI_BONUS, LEI_PER_10 } from '../../engine/lei'
   import Leu from './Leu.svelte'
   let { onclose }: { onclose: () => void } = $props()
@@ -51,7 +52,7 @@
     </div>
     <div class="card blk">
       <span class="label">{t('lei.memeContenu')}</span>
-      <p class="intro">2<sup>{t('lei.ordinal')}</sup>{t('lei.fois2')}<sup>{t('lei.ordinal')}</sup>{t('lei.fois3')}</p>
+      <p class="intro">{#each tParts('lei.memeContenuTexte', { o2: t('lei.ordinal2'), o3: t('lei.ordinal3') }) as p}{#if p.slot}<sup>{p.text}</sup>{:else}{p.text}{/if}{/each}</p>
     </div>
   </div>
 </div>

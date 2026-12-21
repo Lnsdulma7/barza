@@ -10,6 +10,7 @@ import type { CardItem } from './packs'
 import type { Rng } from './quiz'
 import type { Palier } from './palier'
 import { shuffle } from './quiz'
+import { lazyFields, msg } from '../i18n/lazy'
 
 export type MiniGame = 'vendange' | 'marche'
 
@@ -33,21 +34,29 @@ export type Gender = 'f' | 'm' | 'n'
 
 export interface VendangeRule {
   gender: Gender
-  /** « Attrape les noms féminins » */
+  /** « Attrape les noms féminins » (langue d'interface, lu à chaque accès). */
   title: string
   /** « féminins » */
   short: string
+  /** « féminin » (accordé avec « grappe », au singulier). */
+  adj: string
   /** Réplique de Vulpița, en roumain. */
   ro: string
   /** Exemples de la consigne : « o casă, o carte ». */
   sample: string
 }
 
+const RULE_TEXT: Record<Gender, string> = { f: 'f', m: 'm', n: 'n' }
+
 export const VENDANGE_RULES: VendangeRule[] = [
-  { gender: 'f', title: 'Attrape les noms féminins', short: 'féminins', ro: 'Hai la cules! Doar cuvintele feminine.', sample: 'o casă, două case' },
-  { gender: 'm', title: 'Attrape les noms masculins', short: 'masculins', ro: 'Hai la cules! Doar cuvintele masculine.', sample: 'un pom, doi pomi' },
-  { gender: 'n', title: 'Attrape les noms neutres', short: 'neutres', ro: 'Hai la cules! Doar cuvintele neutre.', sample: 'un scaun, două scaune' },
-]
+  { gender: 'f', ro: 'Hai la cules! Doar cuvintele feminine.', sample: 'o casă, două case' },
+  { gender: 'm', ro: 'Hai la cules! Doar cuvintele masculine.', sample: 'un pom, doi pomi' },
+  { gender: 'n', ro: 'Hai la cules! Doar cuvintele neutre.', sample: 'un scaun, două scaune' },
+].map((r) => lazyFields(r, {
+  title: () => msg(`minijeuMoteur.regle.${RULE_TEXT[r.gender as Gender]}.titre`),
+  short: () => msg(`minijeuMoteur.regle.${RULE_TEXT[r.gender as Gender]}.court`),
+  adj: () => msg(`minijeuMoteur.regle.${RULE_TEXT[r.gender as Gender]}.adj`),
+})) as VendangeRule[]
 
 /** Règle du jour : les jours de Vendange tournent sur féminin, masculin, neutre. */
 export function ruleOfDay(day: string): VendangeRule {
@@ -150,15 +159,13 @@ export function vendangeWon(s: VendangeScore): boolean {
   return s.caught >= VENDANGE_GOAL && s.errors <= VENDANGE_MAX_ERRORS
 }
 
-const GENDER_FR: Record<Gender, string> = { f: 'féminin', m: 'masculin', n: 'neutre' }
-
 /** Note « À retenir » pour un nom : « masculin : un pom, doi pomi ». */
 export function genderNote(word: string, gender: Gender, plural?: string): string {
   const one = gender === 'f' ? 'o' : 'un'
   const two = gender === 'm' ? 'doi' : 'două'
   const ex = plural ? `${one} ${word}, ${two} ${plural}` : `${one} ${word}`
-  const trap = gender === 'm' && /ă$/.test(word) ? ' (malgré le -ă)' : ''
-  return `${GENDER_FR[gender]}${trap} : ${ex}`
+  const trap = gender === 'm' && /ă$/.test(word)
+  return msg(trap ? 'minijeuMoteur.noteGenrePiege' : 'minijeuMoteur.noteGenre', { genre: msg(`genre.${gender}`), ex })
 }
 
 // ---------------------------------------------------------------- Marché
@@ -245,7 +252,7 @@ export function marcheHint(c: Pick<Client, 'price'>): string | undefined {
   const o = confusable(c.price)
   if (o === undefined) return undefined
   const [teen, ten] = c.price < o ? [c.price, o] : [o, c.price]
-  return `« ${numberRo(ten)} » = ${ten}, « ${numberRo(teen)} » = ${teen} : ils se ressemblent à l’oreille.`
+  return msg('minijeuMoteur.piege', { dizaine: numberRo(ten), nDizaine: ten, ado: numberRo(teen), nAdo: teen })
 }
 
 // ---------------------------------------------------------------- Tableau des nombres (v0.16.3)
@@ -272,9 +279,9 @@ const FEM: Record<number, string> = { 1: 'una (o)', 2: 'două', 12: 'douăspreze
 export function nombresTable(): NombreBloc[] {
   const row = (n: number): NombreLigne => ({ n, ro: numberRo(n), fem: FEM[n], oral: TEENS_ORAL[n] })
   return [
-    { title: 'De 1 à 10', note: '1 et 2 changent au féminin : un leu, o bancnotă ; doi lei, două monede.', rows: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(row) },
-    { title: 'De 11 à 19', note: 'Chiffre + « sprezece » (« sur dix »). À l’oral on raccourcit : unșpe, doișpe…', rows: [11, 12, 13, 14, 15, 16, 17, 18, 19].map(row) },
-    { title: 'Les dizaines', note: 'Chiffre + « zeci ». Puis « și » + l’unité : douăzeci și trei (23).', rows: [20, 30, 40, 50, 60, 70, 80, 90, 100].map(row) },
+    { title: msg('minijeuMoteur.nombres.unAdix.titre'), note: msg('minijeuMoteur.nombres.unAdix.note'), rows: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(row) },
+    { title: msg('minijeuMoteur.nombres.ados.titre'), note: msg('minijeuMoteur.nombres.ados.note'), rows: [11, 12, 13, 14, 15, 16, 17, 18, 19].map(row) },
+    { title: msg('minijeuMoteur.nombres.dizaines.titre'), note: msg('minijeuMoteur.nombres.dizaines.note'), rows: [20, 30, 40, 50, 60, 70, 80, 90, 100].map(row) },
   ]
 }
 

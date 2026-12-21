@@ -36,6 +36,24 @@ export function tSplit(key: MessageKey, name: string, vars: Record<string, strin
   return [before, rest.join(mark)]
 }
 
+/** Un morceau d'un message riche : du texte, ou la valeur d'une variable à mettre en valeur (gras…). */
+export interface Part { text: string; slot?: string }
+
+/**
+ * Message où plusieurs variables sont mises en valeur (ex. deux nombres en gras dans une phrase) :
+ * `tParts('goalSheet.converti', { cartes: '12 cartes', xp: '120 XP' })` → morceaux dans l'ordre de la traduction.
+ */
+export function tParts(key: MessageKey, slots: Record<string, string | number>, vars: Record<string, string | number> = {}): Part[] {
+  const marks = Object.fromEntries(Object.keys(slots).map((k) => [k, `\u0001${k}\u0001`]))
+  const raw = t(key, { ...vars, ...marks }).split('\u0001')
+  const out: Part[] = []
+  raw.forEach((piece, i) => {
+    if (i % 2 === 1 && piece in slots) out.push({ text: String(slots[piece]), slot: piece })
+    else if (piece) out.push({ text: piece })
+  })
+  return out
+}
+
 /** Périodes des statistiques et du journal d'erreurs, avec leur libellé dans la langue d'interface. */
 export function periodOptions(): { id: Period; label: string }[] {
   return PERIOD_IDS.map((id) => ({ id, label: t(`periodes.${id}` as MessageKey) }))

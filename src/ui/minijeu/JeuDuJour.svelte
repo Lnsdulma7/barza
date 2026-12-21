@@ -117,7 +117,7 @@
     </div>
     <div class="card rules">
       {#if game === 'vendange'}
-        <div class="r"><span class="ic"><img class="px" src={jeuIcon('grappe')} alt="" width="24" height="24" /></span><span><b>{t('jeuDuJour.toucheGrappes', { mot: rule.short.replace(/s$/, '') })}</b> (<span lang="ro">{rule.sample}</span>){t('jeuDuJour.laisseAutres')}</span></div>
+        <div class="r"><span class="ic"><img class="px" src={jeuIcon('grappe')} alt="" width="24" height="24" /></span><span><b>{t('jeuDuJour.toucheGrappes', { mot: rule.adj })}</b> (<span lang="ro">{rule.sample}</span>){t('jeuDuJour.laisseAutres')}</span></div>
         <div class="r"><span class="ic"><b class="big">60</b></span><span>{t('jeuDuJour.soixante')}</span></div>
         <div class="r"><span class="ic"><img class="px" src={jeuIcon('panier')} alt="" width="24" height="24" /></span><span><b>{t('jeuDuJour.grappesGoal', { n: VENDANGE_GOAL })}</b> {t('jeuDuJour.pourGagner', { max: VENDANGE_MAX_ERRORS })}</span></div>
       {:else}
