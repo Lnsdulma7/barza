@@ -3,6 +3,7 @@
 // en une ligne sur la page de série s'il tombe dans la même séance et n'a sa propre page que sinon.
 import { numberRo } from './minijeu'
 import { dayKey, streakMinXp } from './xp'
+import { t, type MessageKey } from '../i18n'
 
 export interface Celebrations {
   /** La journée vient d'être validée (100 XP) pendant cette séance. */
@@ -42,19 +43,19 @@ export function semaineRecente(now: Date, dayXp: Map<string, number>, frozenDays
   return out
 }
 
-const NOMS_JOURS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi']
+const NOMS_JOURS: MessageKey[] = ['filJoursMoteur.dimanche', 'filJoursMoteur.lundi', 'filJoursMoteur.mardi', 'filJoursMoteur.mercredi', 'filJoursMoteur.jeudi', 'filJoursMoteur.vendredi', 'filJoursMoteur.samedi']
 /** Libellé lu par les lecteurs d'écran pour une case du fil des jours : « jeudi, sauvé par un gel ». */
 export function libelleJour(d: WeekDay, allume = true): string {
-  const nom = d.aujourdhui ? 'aujourd’hui' : NOMS_JOURS[new Date(`${d.key}T12:00:00`).getDay()]
-  const etat = d.aujourdhui && !allume ? 'à valider' : d.statut === 'fait' ? 'série validée' : d.statut === 'gel' ? 'sauvé par un gel' : 'pas de série'
-  return `${nom}, ${etat}`
+  const jour = t(d.aujourdhui ? 'filJoursMoteur.aujourdhui' : NOMS_JOURS[new Date(`${d.key}T12:00:00`).getDay()])
+  const etat = t(d.aujourdhui && !allume ? 'filJoursMoteur.aValider' : d.statut === 'fait' ? 'filJoursMoteur.validee' : d.statut === 'gel' ? 'filJoursMoteur.gel' : 'filJoursMoteur.pasDeSerie')
+  return t('filJoursMoteur.jourEtat', { jour, etat })
 }
 
 /** Bulle de Barza sur la page de série : roumain et traduction. « Șapte zile la rând ! », « două zile », « douăzeci de zile »… */
 export function serieMessage(streak: number): { ro: string; fr: string } {
-  if (streak <= 1) return { ro: 'Seria începe azi!', fr: 'Ta série commence aujourd’hui. Demain, on vise le 2e jour.' }
-  if (streak > 100) return { ro: `${streak} de zile la rând!`, fr: `${streak} jours d’affilée. Demain, on vise le ${streak + 1}e.` }
+  if (streak <= 1) return { ro: 'Seria începe azi!', fr: t('filJoursMoteur.serieDemain') }
+  if (streak > 100) return { ro: `${streak} de zile la rând!`, fr: t('filJoursMoteur.serieSuite', { n: streak, suivant: streak + 1 }) }
   const nr = numberRo(streak).replace(/doi/g, 'două').replace(/unu$/, 'una')
   const cap = nr.charAt(0).toUpperCase() + nr.slice(1)
-  return { ro: `${cap}${streak >= 20 ? ' de' : ''} zile la rând!`, fr: `${streak} jours d’affilée. Demain, on vise le ${streak + 1}e.` }
+  return { ro: `${cap}${streak >= 20 ? ' de' : ''} zile la rând!`, fr: t('filJoursMoteur.serieSuite', { n: streak, suivant: streak + 1 }) }
 }

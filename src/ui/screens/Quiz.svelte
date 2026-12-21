@@ -40,7 +40,7 @@
   import FantomeChip from '../succes/FantomeChip.svelte'
   import ProtectionMsg from '../objets/Protection.svelte'
   import Sablier from '../objets/Sablier.svelte'
-  import { ObjetsSession, TIMEOUT_TEXT } from '../objets/session.svelte'
+  import { ObjetsSession } from '../objets/session.svelte'
   import { allowedKinds, respin, sablierMs, strictVerdict } from '../../engine/piment'
   import { objetIcon } from '../coeurs/store'
   import { lanternKeep, lanternStart, type Protection } from '../../engine/objets'
@@ -501,7 +501,7 @@
       <!-- S2 · Correction -->
       <div class="feedback {title?.tone ?? verdict}" role="status">
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
-        {#if timedOut}<span class="small14">{TIMEOUT_TEXT}</span>{/if}
+        {#if timedOut}<span class="small14">{t('objetsMoteur.tempsEcoule')}</span>{/if}
         {#if reste !== undefined}<PerteCoeur {reste} />{/if}
         {#if prot}<ProtectionMsg by={prot} />{/if}
         {#if verdict !== 'juste' && !gaveUp}

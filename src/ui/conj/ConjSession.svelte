@@ -30,7 +30,6 @@
   import PerteCoeur from '../coeurs/PerteCoeur.svelte'
   import ObjetsBarre from '../objets/ObjetsBarre.svelte'
   import Sablier from '../objets/Sablier.svelte'
-  import { TIMEOUT_TEXT } from '../objets/session.svelte'
   import { sablierMs, strictVerdict } from '../../engine/piment'
   import FantomeChip from '../succes/FantomeChip.svelte'
   import ProtectionMsg from '../objets/Protection.svelte'
@@ -603,7 +602,7 @@
       {@const ok = cellVerdicts.filter((v) => v !== 'faux').length}
       <div class="panel" class:bad={ok < cells.length} class:excellent={title?.tone === 'excellent'} role="status">
         <div class="panel-top"><span class="score">{t('conjSession.tableau.score', { n: ok, total: cells.length })}</span>{@render listen(cells.map((c) => c.expected).join(', '))}</div>
-        {#if timedOut}<span class="small14">{TIMEOUT_TEXT}</span>{/if}{#if reste !== undefined}<PerteCoeur {reste} />{/if}{#if prot}<ProtectionMsg by={prot} />{/if}
+        {#if timedOut}<span class="small14">{t('objetsMoteur.tempsEcoule')}</span>{/if}{#if reste !== undefined}<PerteCoeur {reste} />{/if}{#if prot}<ProtectionMsg by={prot} />{/if}
         {#if ok < cells.length}
           <p class="small14">{t('conjSession.tableau.journal')}</p>
         {:else if cellVerdicts.some((v) => v === 'presque')}
@@ -645,7 +644,7 @@
     {#if verdict}
       <div class="panel" class:bad={verdict === 'faux' && !gaveUp} class:mid={verdict === 'presque'} class:excellent={title?.tone === 'excellent'} class:abandon={gaveUp} role="status">
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
-        {#if timedOut}<span class="small14">{TIMEOUT_TEXT}</span>{/if}{#if reste !== undefined}<PerteCoeur {reste} />{/if}{#if prot}<ProtectionMsg by={prot} />{/if}
+        {#if timedOut}<span class="small14">{t('objetsMoteur.tempsEcoule')}</span>{/if}{#if reste !== undefined}<PerteCoeur {reste} />{/if}{#if prot}<ProtectionMsg by={prot} />{/if}
         {#if verdict === 'faux' && picked !== undefined}<span class="small14">{t('conjSession.correction.taReponseDeux')} <s lang="ro">{q.options[picked]}</s></span>{/if}
         <div class="expected"><span class="grow2"><span lang="ro" class="bold">{q.before}{q.options[q.answerIndex]}{q.after}</span><span class="muted small14">{q.fr}</span></span>{@render listen(q.before + q.options[q.answerIndex] + q.after)}</div>
         {#if q.explain}<p class="small14">{q.explain}</p>{/if}
@@ -729,7 +728,7 @@
     {#if verdict}
       <div class="panel" class:bad={verdict === 'faux' && !gaveUp} class:mid={verdict === 'presque'} class:excellent={title?.tone === 'excellent'} class:abandon={gaveUp} role="status">
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
-        {#if timedOut}<span class="small14">{TIMEOUT_TEXT}</span>{/if}{#if reste !== undefined}<PerteCoeur {reste} />{/if}{#if prot}<ProtectionMsg by={prot} />{/if}
+        {#if timedOut}<span class="small14">{t('objetsMoteur.tempsEcoule')}</span>{/if}{#if reste !== undefined}<PerteCoeur {reste} />{/if}{#if prot}<ProtectionMsg by={prot} />{/if}
         {#if verdict !== 'juste' && !gaveUp}<span class="small14">{t('conjSession.correction.taReponseDeux')} <s lang="ro">{typed}</s></span>{/if}
         <div class="expected"><span class="grow2"><span class="muted small12">{verdict === 'juste' ? t('quiz.correction.reponse') : t('quiz.correction.attendue')}</span><span lang="ro" class="bold">{prompt.expected}</span>{#if prompt.accepted.length > 1}<span lang="ro" class="muted small12">{t('conjSession.correction.aussi', { formes: prompt.accepted.filter((a) => a !== prompt!.expected).join(', ') })}</span>{/if}</span>{@render listen(prompt.expected)}</div>
         {#if verdict === 'presque'}<p class="small14">{t('conjSession.correction.presque')}{mode === 'boss' ? t('conjSession.correction.presqueBoss') : ''}</p>{/if}

@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.106.0 — 2026-12-21
+
+Storklang v2, étape 29 (messages du moteur, 1/n) : les titres de correction (Juste !, Bravo !…), les types et consignes de quiz, les noms de thèmes, les libellés du fil des jours, le message de bonne série et les messages de protection d'objets lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/moteurReponses.ts` ; `engine/praise.ts`, `engine/quiz.ts`, `engine/celebration.ts` appellent `t()`
+- `PRAISE`/`MISS`… deviennent `praiseTexts()`/`missTexts()`… (lus à l'appel) ; `QUIZ_KINDS` porte une clé `labelKey` ; `TIMEOUT_TEXT` et `PROTECTION_TEXT` disparaissent au profit de clés
+- Même texte qu'avant (hors apostrophes courbes, p. ex. « Mots dans l’ordre »). Comparé dans le navigateur : feuille du quiz et déroulé d'un quiz (questions tirées au hasard, seules les consignes diffèrent selon le tirage)
+
 ## 0.105.0 — 2026-12-21
 
 Storklang v2, étape 28 : l'écran d'encouragement, les blocs de leçon (idée, scène, pas à pas, mot de grammaire) et la scène d'accueil (libellés, réactions de Barza) lisent leurs textes dans le catalogue.

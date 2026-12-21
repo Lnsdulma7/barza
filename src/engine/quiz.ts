@@ -6,15 +6,16 @@
 import type { CardItem } from './packs'
 import { revealsAnswer } from './leak'
 import { isNew, type StoredCard } from './srs'
+import { t, type MessageKey } from '../i18n'
 
 export type QuizKind = 'qcm-rec' | 'qcm-prod' | 'taper' | 'trous' | 'ordre'
 
-export const QUIZ_KINDS: { id: QuizKind; label: string }[] = [
-  { id: 'qcm-rec', label: 'QCM roumain → français' },
-  { id: 'qcm-prod', label: 'QCM français → roumain' },
-  { id: 'taper', label: 'Traduction à taper' },
-  { id: 'trous', label: 'Phrase à trous' },
-  { id: 'ordre', label: "Mots dans l'ordre" },
+export const QUIZ_KINDS: { id: QuizKind; labelKey: MessageKey }[] = [
+  { id: 'qcm-rec', labelKey: 'quizTypes.qcmRec' },
+  { id: 'qcm-prod', labelKey: 'quizTypes.qcmProd' },
+  { id: 'taper', labelKey: 'quizTypes.taper' },
+  { id: 'trous', labelKey: 'quizTypes.trous' },
+  { id: 'ordre', labelKey: 'quizTypes.ordre' },
 ]
 
 export const QUIZ_LENGTHS = [10, 20, 30] as const
@@ -237,7 +238,7 @@ export function buildQuestion(item: CardItem, kind: QuizKind, pool: CardItem[], 
       const choices = shuffle([item[field], ...pickDistractors(item, pool, field, rng)], rng)
       return {
         ...base,
-        instruction: toFr ? (item.type === 'phrase' ? 'Que veut dire cette expression ?' : 'Que veut dire ce mot ?') : 'Comment dit-on en roumain ?',
+        instruction: toFr ? (item.type === 'phrase' ? t('quizTypes.consigneExpression') : t('quizTypes.consigneMot')) : t('quizTypes.consigneRoumain'),
         prompt: toFr ? item.ro : item.fr,
         promptLang: toFr ? 'ro' : 'fr',
         choices,
@@ -249,7 +250,7 @@ export function buildQuestion(item: CardItem, kind: QuizKind, pool: CardItem[], 
     case 'taper':
       return {
         ...base,
-        instruction: 'Traduis en roumain',
+        instruction: t('quizTypes.consigneTaper'),
         prompt: item.fr,
         promptLang: 'fr',
         answer: item.ro,
@@ -262,7 +263,7 @@ export function buildQuestion(item: CardItem, kind: QuizKind, pool: CardItem[], 
       const { word, ...cloze } = c
       return {
         ...base,
-        instruction: 'Complète la phrase',
+        instruction: t('quizTypes.consigneTrous'),
         prompt: `${c.before}…${c.after}`,
         promptLang: 'ro',
         cloze,
@@ -287,7 +288,7 @@ export function buildQuestion(item: CardItem, kind: QuizKind, pool: CardItem[], 
       }
       return {
         ...base,
-        instruction: 'Remets les mots dans l’ordre',
+        instruction: t('quizTypes.consigneOrdre'),
         prompt: ex.fr,
         promptLang: 'fr',
         tiles,
@@ -324,21 +325,21 @@ export function themeSlugs(items: Iterable<CardItem>): string[] {
   return [...s].sort()
 }
 
-const THEME_LABELS: Record<string, string> = {
-  famille: 'Famille',
-  politesse: 'Politesse',
-  repas: 'Repas',
-  marche: 'Au marché',
-  transport: 'Transports',
-  travail: 'Travail',
-  sport: 'Sport',
-  sante: 'Santé',
-  quotidien: 'Quotidien',
-  [WEAK_THEME]: 'Mes points faibles',
+const THEME_KEYS: Record<string, MessageKey> = {
+  famille: 'themes.famille',
+  politesse: 'themes.politesse',
+  repas: 'themes.repas',
+  marche: 'themes.marche',
+  transport: 'themes.transport',
+  travail: 'themes.travail',
+  sport: 'themes.sport',
+  sante: 'themes.sante',
+  quotidien: 'themes.quotidien',
+  [WEAK_THEME]: 'themes.pointsFaibles',
 }
 
 export function themeLabel(slug: string): string {
-  return THEME_LABELS[slug] ?? slug.charAt(0).toUpperCase() + slug.slice(1).replace(/-/g, ' ')
+  return (THEME_KEYS[slug] ? t(THEME_KEYS[slug]) : undefined) ?? slug.charAt(0).toUpperCase() + slug.slice(1).replace(/-/g, ' ')
 }
 
 /**
