@@ -5,6 +5,7 @@ import { tx } from './langs'
 import { gradeText, normalize, shuffle, type Rng, type Verdict } from './quiz'
 import { isMastered, isSkillDue, skillId, Rating, type Skill } from './skills'
 import type { Grade } from 'ts-fsrs'
+import { lazyFields, lazyList, msg } from '../i18n/lazy'
 
 export type TenseId = 'prezent' | 'perfectCompus' | 'imperfect' | 'viitor' | 'conjunctiv' | 'imperativ' | 'conditional'
   | 'plusCaPerfect' | 'conditionalPerfect' | 'conjunctivPerfect' | 'viitorAnterior' | 'prezumtiv'
@@ -20,25 +21,31 @@ export interface Tense {
   tag: string
 }
 
+/** Un temps dont le libellé, le libellé court et la forme de consigne sont lus dans le catalogue à chaque accès. */
+const tense = (base: Pick<Tense, 'id' | 'tag'>): Tense => {
+  const k = `grammaireMoteur.tenses.${base.id}`
+  return lazyFields(base, { label: () => msg(`${k}.label`), short: () => msg(`${k}.short`), au: () => msg(`${k}.au`) }) as Tense
+}
+
 export const TENSES: Tense[] = [
-  { id: 'prezent', label: 'Présent', short: 'Présent', au: 'présent', tag: 'gram:temps-present' },
-  { id: 'perfectCompus', label: 'Passé composé', short: 'Passé comp.', au: 'passé composé', tag: 'gram:temps-passe-compose' },
-  { id: 'imperfect', label: 'Imparfait', short: 'Imparfait', au: 'imparfait', tag: 'gram:temps-imparfait' },
-  { id: 'viitor', label: 'Futur', short: 'Futur', au: 'futur', tag: 'gram:temps-futur' },
-  { id: 'conjunctiv', label: 'Subjonctif', short: 'Subj.', au: 'subjonctif', tag: 'gram:temps-subjonctif' },
-  { id: 'imperativ', label: 'Impératif', short: 'Impér.', au: 'impératif', tag: 'gram:temps-imperatif' },
-  { id: 'conditional', label: 'Conditionnel', short: 'Cond.', au: 'conditionnel', tag: 'gram:temps-conditionnel' },
+  tense({ id: 'prezent', tag: 'gram:temps-present' }),
+  tense({ id: 'perfectCompus', tag: 'gram:temps-passe-compose' }),
+  tense({ id: 'imperfect', tag: 'gram:temps-imparfait' }),
+  tense({ id: 'viitor', tag: 'gram:temps-futur' }),
+  tense({ id: 'conjunctiv', tag: 'gram:temps-subjonctif' }),
+  tense({ id: 'imperativ', tag: 'gram:temps-imperatif' }),
+  tense({ id: 'conditional', tag: 'gram:temps-conditionnel' }),
   // Temps avancés (B2 / C1), seulement pour les verbes très fréquents du pack : les autres n'ont pas ces formes (hasTense).
-  { id: 'plusCaPerfect', label: 'Plus-que-parfait', short: 'Plus-q.-parf.', au: 'plus-que-parfait', tag: 'gram:temps-plus-que-parfait' },
-  { id: 'conditionalPerfect', label: 'Conditionnel passé', short: 'Cond. passé', au: 'conditionnel passé', tag: 'gram:temps-conditionnel-passe' },
-  { id: 'conjunctivPerfect', label: 'Subjonctif passé', short: 'Subj. passé', au: 'subjonctif passé', tag: 'gram:temps-subjonctif-passe' },
-  { id: 'viitorAnterior', label: 'Futur antérieur', short: 'Fut. ant.', au: 'futur antérieur', tag: 'gram:temps-futur-anterieur' },
-  { id: 'prezumtiv', label: 'Présomptif', short: 'Présomptif', au: 'présomptif', tag: 'gram:temps-presomptif' },
+  tense({ id: 'plusCaPerfect', tag: 'gram:temps-plus-que-parfait' }),
+  tense({ id: 'conditionalPerfect', tag: 'gram:temps-conditionnel-passe' }),
+  tense({ id: 'conjunctivPerfect', tag: 'gram:temps-subjonctif-passe' }),
+  tense({ id: 'viitorAnterior', tag: 'gram:temps-futur-anterieur' }),
+  tense({ id: 'prezumtiv', tag: 'gram:temps-presomptif' }),
 ]
 export const TENSE_BY_ID = Object.fromEntries(TENSES.map((t) => [t.id, t])) as Record<TenseId, Tense>
 
 export const PERSONS = ['eu', 'tu', 'el / ea', 'noi', 'voi', 'ei / ele'] as const
-export const IMPERATIVE_PERSONS = ['tu', 'voi', 'tu (négatif)', 'voi (négatif)'] as const
+export const IMPERATIVE_PERSONS = lazyList(['grammaireMoteur.impPersons.tu', 'grammaireMoteur.impPersons.voi', 'grammaireMoteur.impPersons.tuNeg', 'grammaireMoteur.impPersons.voiNeg'])
 
 /** Une case d'un tableau : personne, forme affichée, réponses acceptées. */
 export interface Slot {
@@ -152,13 +159,8 @@ export function bossProgress(verbs: VerbItem[], skills: Map<string, Skill>): num
 
 export type VerbSelection = 'a-revoir' | 'frequents' | 'irreguliers' | 'ez-esc' | 'choisis'
 
-export const VERB_SELECTIONS: { id: VerbSelection; label: string }[] = [
-  { id: 'a-revoir', label: 'À revoir' },
-  { id: 'frequents', label: 'Les verbes fréquents' },
-  { id: 'irreguliers', label: 'Irréguliers' },
-  { id: 'ez-esc', label: 'Groupes -ez / -esc' },
-  { id: 'choisis', label: 'Choisir…' },
-]
+const SELECTION_KEYS: [VerbSelection, string][] = [['a-revoir', 'aRevoir'], ['frequents', 'frequents'], ['irreguliers', 'irreguliers'], ['ez-esc', 'ezEsc'], ['choisis', 'choisir']]
+export const VERB_SELECTIONS: { id: VerbSelection; label: string }[] = SELECTION_KEYS.map(([id, k]) => lazyFields({ id }, { label: () => msg(`grammaireMoteur.selections.${k}`) }))
 
 export function filterVerbs(verbs: VerbItem[], sel: Exclude<VerbSelection, 'a-revoir'>, chosen: string[] = []): VerbItem[] {
   if (sel === 'irreguliers') return verbs.filter((v) => v.boss)
@@ -310,7 +312,7 @@ export function searchVerbs(verbs: VerbItem[], q: string): VerbItem[] {
 export function groupLabel(v: VerbItem): string {
   const sub = v.tags.find((t) => t.startsWith('gram:sous-groupe-'))?.slice(17)
   const g = `-${v.group}`
-  return v.boss ? 'irrég.' : sub ? `${g} · -${sub === 'asc' ? 'ăsc' : sub}` : g
+  return v.boss ? msg('grammaireMoteur.irregAbbr') : sub ? `${g} · -${sub === 'asc' ? 'ăsc' : sub}` : g
 }
 
 /** Identifiant d'exercice dans les tentatives : `conj-<mode>:<temps>` (journal d'erreurs M3). */

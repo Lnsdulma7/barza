@@ -4,6 +4,7 @@
 import type { GrammarIndex, GramQuestion } from './grammar'
 import { toQuestion } from './grammar'
 import { shuffle, type Rng } from './quiz'
+import { lazyWith, msg } from '../i18n/lazy'
 
 export const BOSS_QUESTIONS = 15
 export const BOSS_LIFE = 12
@@ -22,35 +23,34 @@ export interface GramBoss {
   win: { ro: string; fr: string }
 }
 
+/** Un boss de grammaire dont le titre, le résumé des leçons et les répliques sont lus dans le catalogue à chaque accès. */
+const gramBoss = (base: Omit<GramBoss, 'title' | 'lessonsLabel' | 'intro' | 'win'>): GramBoss => {
+  const k = `grammaireMoteur.boss.${base.id}`
+  return lazyWith<typeof base, Pick<GramBoss, 'title' | 'lessonsLabel' | 'intro' | 'win'>>(base, {
+    title: () => msg(`${k}.title`),
+    lessonsLabel: () => msg(`${k}.lessonsLabel`),
+    intro: () => ({ ro: msg(`${k}.introRo`), fr: msg(`${k}.introFr`) }),
+    win: () => ({ ro: msg(`${k}.winRo`), fr: msg(`${k}.winFr`) }),
+  })
+}
+
 export const GRAM_BOSSES: GramBoss[] = [
-  {
-    id: 'zmeu', name: 'Zmeul', stage: 'soroca', stageName: 'Soroca', title: 'Zmeul et les cas',
+  gramBoss({
+    id: 'zmeu', name: 'Zmeul', stage: 'soroca', stageName: 'Soroca',
     lessons: ['gram.cas.genitif-datif', 'gram.cas.article-possessif', 'gram.cas.datif-personnes'],
-    lessonsLabel: 'Génitif-datif · al, a, ai, ale · Datif',
-    intro: { ro: 'Cui îi dai cheia cetății? Arată-mi!', fr: 'À qui donnes-tu la clé de la forteresse ? Montre-moi !' },
-    win: { ro: 'Bine, bine… Ai câștigat cheia cetății.', fr: 'Bon, bon… Tu as gagné la clé de la forteresse.' },
-  },
-  {
-    id: 'pacala', name: 'Păcală', stage: 'balti', stageName: 'Bălți', title: 'Păcală et les pronoms',
+  }),
+  gramBoss({
+    id: 'pacala', name: 'Păcală', stage: 'balti', stageName: 'Bălți',
     lessons: ['gram.pronoms.cod', 'gram.pronoms.coi', 'gram.pronoms.reprise', 'gram.pronoms.combinaisons'],
-    lessonsLabel: 'îl, o · îmi, îți · îl văd pe Ion · ți-l, mi-o',
-    intro: { ro: 'Pe cine cauți? Pe mine? Nu mă prinzi tu!', fr: 'Qui cherches-tu ? Moi ? Tu ne m’attraperas pas !' },
-    win: { ro: 'Bravo, m-ai prins! Recunosc, ai câștigat.', fr: 'Bravo, tu m’as eu ! Je le reconnais, tu as gagné.' },
-  },
-  {
-    id: 'ursul', name: 'Ursul', stage: 'chisinau', stageName: 'Chișinău', title: 'Ursul et les genres',
+  }),
+  gramBoss({
+    id: 'ursul', name: 'Ursul', stage: 'chisinau', stageName: 'Chișinău',
     lessons: ['gram.noms.genres-pluriels'],
-    lessonsLabel: 'masculin, féminin, neutre · pluriels',
-    intro: { ro: 'Câte scaune, câte mese? Numără bine!', fr: 'Combien de chaises, combien de tables ? Compte bien !' },
-    win: { ro: 'Hm… ai numărat bine. Treci.', fr: 'Hm… tu as bien compté. Passe.' },
-  },
-  {
-    id: 'setila', name: 'Setilă', stage: 'cricova', stageName: 'Cricova', title: 'Setilă et les relatifs',
+  }),
+  gramBoss({
+    id: 'setila', name: 'Setilă', stage: 'cricova', stageName: 'Cricova',
     lessons: ['gram.syntaxe.relatifs'],
-    lessonsLabel: 'care · pe care o · cu care · căruia',
-    intro: { ro: 'Omul care știe tot… ce știi tu?', fr: 'L’homme qui sait tout… et toi, que sais-tu ?' },
-    win: { ro: 'Ai legat bine vorbele. Bravo!', fr: 'Tu as bien relié les mots. Bravo !' },
-  },
+  }),
 ]
 
 export const GRAM_BOSS_BY_ID = new Map(GRAM_BOSSES.map((b) => [b.id, b]))
