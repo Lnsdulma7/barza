@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.81.0 — 2026-12-21
+
+Nouvelle scène d'accueil : Barza dans un champ de lavandes, l'été, en plein jour (dans la rotation avec le feu et la plage).
+
+- Calques WebP rendus depuis la maquette 3D (comme le feu) + soleil de la scène du feu + boucle CSS de 12 s : papillon rose, Barza sent la lavande, éternue dans un nuage de pollen, le papillon se pose sur son bec ; vent irisé sur les épis, nuages en papier plié
+- `src/ui/home/feu3q/lavandes.html` (classes `lvd-`) et `feu3q/lavandes/*.webp` (~180 Ko, chargés seulement quand la scène s'affiche)
+- Toucher Barza : « Ce bine miroase levănțica! »
+
 ## 0.80.0 — 2026-12-21
 
 Storklang v2, étape 6 : la session d'exercices de grammaire (leçon, rappel, boss) lit ses textes dans le catalogue (rien ne change à l'écran).
