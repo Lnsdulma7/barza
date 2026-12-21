@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.93.0 — 2026-12-21
+
+Nouvelle scène d'accueil : l'école des cigognes. En forêt, Barza observe de dos une leçon : le maître promène son bâton sur le tableau à la craie (une cigogne qui livre un bébé dans une cheminée), trois élèves restent les yeux rivés sur le tableau, et Barza se laisse distraire par un papillon rose.
+
+- Rotation : journée (moment « jour ») du printemps (`src/engine/scene-rotation.ts`)
+- Calques WebP + CSS de 12 s comme le feu, les lavandes et la chasse : `src/ui/home/feu3q/ecole.html` et `feu3q/ecole/` (~410 Ko, chargés à l'affichage et gardés dans le cache hors-ligne comme les autres scènes), préfixe `ecl-`
+- Réplique de Barza : « Uite, un fluture! » ; zone tactile et saut au toucher ; réglage « réduire les animations » respecté
+
 ## 0.92.1 — 2026-12-21
 
 Hors connexion, les scènes d'accueil en calques (feu, lavandes, chasse des cigognes) s'affichent maintenant en entier : leurs images WebP manquaient dans le cache hors-ligne (`vite.config.ts`, environ 1 Mo de plus à la mise à jour).
