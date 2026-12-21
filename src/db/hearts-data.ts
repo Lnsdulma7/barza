@@ -87,7 +87,7 @@ export async function buildRecovery(items: Map<string, CardItem>, seed = Date.no
   if (ids.length < 5) ids = [...ids, ...shuffle([...items.keys()].filter((id) => !ids.includes(id) && !items.get(id)!.deprecated), rng)].slice(0, 5)
   const chosen = ids.map((id) => items.get(id)!)
   const pool = [...items.values()].filter((it) => !it.deprecated)
-  const qs = buildQuiz(chosen, pool, { ...DEFAULT_QUIZ_CONFIG, auto: false, kinds: ['qcm-ro-fr', 'qcm-fr-ro'], length: 5 }, rng)
+  const qs = buildQuiz(chosen, pool, { ...DEFAULT_QUIZ_CONFIG, auto: false, kinds: ['qcm-rec', 'qcm-prod'], length: 5 }, rng)
   return qs.slice(0, 5).map((q) => ({ q, misses: misses.get(q.itemId) ?? 0 }))
 }
 
@@ -101,7 +101,7 @@ export async function recordRecoveryAnswer(q: Question, verdict: Verdict, now = 
     const id = `${q.itemId}|${q.kind}`
     const prev = await base.errors.get(id)
     await base.errors.put({ id, itemId: q.itemId, kind: q.kind, count: (prev?.count ?? 0) + 1, lastAt: now })
-    const card = await base.cards.get(cardId(q.itemId, 'ro-fr'))
+    const card = await base.cards.get(cardId(q.itemId, 'rec'))
     if (card && !card.suspended) await base.cards.put(addToReviews(card, now))
   })
 }

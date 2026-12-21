@@ -20,7 +20,7 @@ describe('packs → cartes', () => {
     const cards = cardsToCreate(demo, new Set(), now)
     const n = demo.items.filter((i) => i.type === 'vocab' || i.type === 'phrase').length
     expect(cards).toHaveLength(n)
-    expect(cards.every((c) => c.direction === 'ro-fr')).toBe(true)
+    expect(cards.every((c) => c.direction === 'rec')).toBe(true)
     expect(cards[0].createdAt.getTime()).toBeLessThan(cards[1].createdAt.getTime())
     expect(cardsToCreate(demo, new Set(cards.map((c) => c.id)), now)).toHaveLength(0)
   })
@@ -42,7 +42,7 @@ describe('base locale', () => {
   it('installe les packs puis ne touche jamais à la progression existante', async () => {
     const db = new BarzaDB('t-sync')
     expect((await syncEmbeddedPacks([demo], db, now)).created).toBeGreaterThan(0)
-    const card = (await db.cards.get('voc.demo.socru#ro-fr'))!
+    const card = (await db.cards.get('voc.demo.socru#rec'))!
     await recordReview(card, Rating.Good, { now, base: db })
     const after = (await db.cards.get(card.id))!
 
@@ -62,7 +62,7 @@ describe('base locale', () => {
   it('enregistre la note, journalise, et crée la carte FR→RO une seule fois', async () => {
     const db = new BarzaDB('t-review')
     await syncEmbeddedPacks([demo], db, now)
-    let card = (await db.cards.get('voc.demo.piata#ro-fr'))!
+    let card = (await db.cards.get('voc.demo.piata#rec'))!
     let t = now
     for (let i = 0; i < 12; i++) {
       const r = await recordReview(card, Rating.Easy, { now: t, base: db })
@@ -77,7 +77,7 @@ describe('base locale', () => {
   it('suspend et réactive sans perdre l’historique', async () => {
     const db = new BarzaDB('t-suspend')
     await syncEmbeddedPacks([demo], db, now)
-    const card = (await db.cards.get('voc.demo.nora#ro-fr'))!
+    const card = (await db.cards.get('voc.demo.nora#rec'))!
     await recordReview(card, Rating.Again, { now, base: db })
     await setSuspended([card.id], true, db)
     expect((await db.cards.get(card.id))!.suspended).toBe(true)

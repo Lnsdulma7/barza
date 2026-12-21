@@ -51,13 +51,13 @@ describe('cœurs en base', () => {
     const ids = [...items.keys()].slice(0, 3)
     await base.errors.bulkPut([
       { id: `${ids[0]}|taper`, itemId: ids[0], kind: 'taper', count: 3, lastAt: new Date(T0) },
-      { id: `${ids[1]}|qcm-ro-fr`, itemId: ids[1], kind: 'qcm-ro-fr', count: 1, lastAt: new Date(T0) },
+      { id: `${ids[1]}|qcm-rec`, itemId: ids[1], kind: 'qcm-rec', count: 1, lastAt: new Date(T0) },
       { id: 'gram.inconnu|gram:x', itemId: 'gram.inconnu', kind: 'gram:x', count: 9, lastAt: new Date(T0) },
     ])
     const qs = await buildRecovery(items, 42, base)
     expect(qs).toHaveLength(5)
     expect(qs.every((r) => r.q.choices && r.q.choices.length >= 3)).toBe(true)
-    expect(qs.every((r) => r.q.kind === 'qcm-ro-fr' || r.q.kind === 'qcm-fr-ro')).toBe(true)
+    expect(qs.every((r) => r.q.kind === 'qcm-rec' || r.q.kind === 'qcm-prod')).toBe(true)
     const byItem = new Map(qs.map((r) => [r.q.itemId, r.misses]))
     expect(byItem.get(ids[0])).toBe(3)
     expect(byItem.get(ids[1])).toBe(1)

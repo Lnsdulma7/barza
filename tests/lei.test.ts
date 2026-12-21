@@ -6,8 +6,8 @@ import { BarzaDB } from '../src/db/db'
 import { leiBalance, settleSession, syncLeiBonuses } from '../src/db/lei-data'
 import type { XpAward } from '../src/engine/xp'
 
-const ok = (ms?: number, exercise = 'qcm-ro-fr'): Answer => ({ outcome: 'juste', ms, exercise, firstTry: true })
-const ko = (): Answer => ({ outcome: 'faux', exercise: 'qcm-ro-fr', firstTry: true })
+const ok = (ms?: number, exercise = 'qcm-rec'): Answer => ({ outcome: 'juste', ms, exercise, firstTry: true })
+const ko = (): Answer => ({ outcome: 'faux', exercise: 'qcm-rec', firstTry: true })
 const award = (repeat = 1, level = 'B1', mastered = false) => ({ repeat, event: { level, mastered } }) as unknown as XpAward
 
 describe('note de fin d’exercice', () => {
@@ -57,12 +57,12 @@ describe('note de fin d’exercice', () => {
   })
 
   it('presque juste compte pour moitié dans la précision', () => {
-    const g = gradeSession([ok(5000), { outcome: 'presque', exercise: 'qcm-ro-fr', ms: 5000 }])!
+    const g = gradeSession([ok(5000), { outcome: 'presque', exercise: 'qcm-rec', ms: 5000 }])!
     expect(g.precision).toBe(60)
   })
 
   it('cibles par type d’exercice', () => {
-    expect(targetMs('qcm-fr-ro')).toBe(6000)
+    expect(targetMs('qcm-prod')).toBe(6000)
     expect(targetMs('taper')).toBe(15000)
     expect(targetMs('gram:trous')).toBe(12000)
     expect(targetMs('conj-tableau:prezent')).toBe(5000)
@@ -122,7 +122,7 @@ const fresh = () => new BarzaDB(`lei-test-${n++}`)
 const at = (h: number, m: number, s = 0) => new Date(2026, 11, 10, h, m, s)
 
 async function quiz(base: BarzaDB, start: Date, verdicts: ('juste' | 'faux')[], ms = 4000, item = (i: number) => `voc.t.m${i}`) {
-  await base.attempts.bulkAdd(verdicts.map((v, i) => ({ itemId: item(i), exercise: 'qcm-ro-fr', correct: v === 'juste', verdict: v, at: new Date(start.getTime() + (i + 1) * 5000), ms })))
+  await base.attempts.bulkAdd(verdicts.map((v, i) => ({ itemId: item(i), exercise: 'qcm-rec', correct: v === 'juste', verdict: v, at: new Date(start.getTime() + (i + 1) * 5000), ms })))
 }
 
 describe('lei en base', () => {
@@ -164,7 +164,7 @@ describe('lei en base', () => {
     await base.profile.put({ id: 'me', rank: 'B1', journeyStage: 'chisinau', streakDays: 0, freezes: 0, dailyGoal: 40 })
     const since = at(9, 0)
     await quiz(base, since, [...Array(9).fill('juste'), 'faux'])
-    await base.attempts.add({ itemId: 'voc.t.m9', exercise: 'qcm-ro-fr', correct: true, verdict: 'juste', at: at(9, 1), ms: 3000 })
+    await base.attempts.add({ itemId: 'voc.t.m9', exercise: 'qcm-rec', correct: true, verdict: 'juste', at: at(9, 1), ms: 3000 })
     const r = (await settleSession(since, at(9, 5), base))!
     expect(r.grade.n).toBe(10)
     expect(r.grade.faults).toBe(1)

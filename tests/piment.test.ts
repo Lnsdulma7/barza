@@ -44,7 +44,7 @@ describe('objets de la v0.16.3', () => {
 
 describe('sablier (serré, 1,5 × la cible du rythme)', () => {
   it('temps par type', () => {
-    expect(sablierMs('qcm-ro-fr')).toBe(9000)
+    expect(sablierMs('qcm-rec')).toBe(9000)
     expect(sablierMs('taper')).toBe(22000)
     expect(sablierMs('gram:cloze')).toBe(18000)
     expect(sablierMs('conj-tableau:prezent')).toBe(8000)
@@ -78,7 +78,7 @@ describe('piments', () => {
     expect(ardei.map((q) => q.key)).toEqual(qs.map((q) => q.key))
     expect(ardei.every((q) => !q.choices)).toBe(true)
     const cloche = respin(qs, items, allowedKinds(['clochette'])!, rng)
-    expect(cloche.every((q) => q.kind === 'qcm-ro-fr')).toBe(true)
+    expect(cloche.every((q) => q.kind === 'qcm-rec')).toBe(true)
   })
   it('bonus enregistré sur une bonne réponse seulement, puis compté dans l’XP', async () => {
     expect(boostField('juste', 50)).toEqual({ boost: 50 })

@@ -88,7 +88,7 @@
     if (e.kind === 'paires') return ''
     return e.choices[e.answerIndex]
   }
-  const EXERCISE: Record<JourEx['kind'], string> = { ecoute: 'qcm-ro-fr', 'qcm-fr-ro': 'qcm-fr-ro', paires: 'qcm-ro-fr', trous: 'trous', ordre: 'ordre' }
+  const EXERCISE: Record<JourEx['kind'], string> = { ecoute: 'qcm-rec', 'qcm-prod': 'qcm-prod', paires: 'qcm-rec', trous: 'trous', ordre: 'ordre' }
 
   async function validate() {
     if (!ex || !ready || verdict || ex.kind === 'paires') return
@@ -133,13 +133,13 @@
         chrono.take()
       } else void pairFeedback(found.length - 1)
       speakRo(pair.ro)
-      await recordJourAnswer({ itemId: pair.itemId, exercise: 'qcm-ro-fr', correct: true, answer: pair.fr, expected: pair.fr })
+      await recordJourAnswer({ itemId: pair.itemId, exercise: 'qcm-rec', correct: true, answer: pair.fr, expected: pair.fr })
     } else {
       wrongPair = [l, r]
       pairMiss = true
       missed.add(pair.itemId)
       answerFeedback('faux')
-      await recordJourAnswer({ itemId: pair.itemId, exercise: 'qcm-ro-fr', correct: false, answer: ex.pairs[target].fr, expected: pair.fr })
+      await recordJourAnswer({ itemId: pair.itemId, exercise: 'qcm-rec', correct: false, answer: ex.pairs[target].fr, expected: pair.fr })
       setTimeout(() => { wrongPair = null; left = undefined }, 650)
     }
   }
@@ -159,7 +159,7 @@
     }
   }
   const TITLES: Record<JourEx['kind'], string> = {
-    ecoute: 'Écoute et choisis', 'qcm-fr-ro': 'Comment dit-on en roumain ?', paires: 'Associe les paires', trous: 'Complète la réplique', ordre: 'Remets dans l’ordre',
+    ecoute: 'Écoute et choisis', 'qcm-prod': 'Comment dit-on en roumain ?', paires: 'Associe les paires', trous: 'Complète la réplique', ordre: 'Remets dans l’ordre',
   }
 </script>
 
@@ -185,7 +185,7 @@
         {/if}
       </div>
       {#if verdict}<p lang="ro" class="said">{ex.speak}</p>{/if}
-    {:else if ex.kind === 'qcm-fr-ro'}
+    {:else if ex.kind === 'qcm-prod'}
       <p class="big">{ex.prompt}</p>
     {:else if ex.kind === 'trous'}
       <div class="line">

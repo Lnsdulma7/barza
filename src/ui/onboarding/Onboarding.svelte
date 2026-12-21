@@ -33,13 +33,18 @@
   async function detectVoices() {
     voices = await romanianVoices()
     const s = await db.settings.get('me')
-    voiceURI = s?.voiceURI && voices.some((v) => v.voiceURI === s.voiceURI) ? s.voiceURI : voices[0]?.voiceURI
+    const saved = s?.voices?.ro
+    voiceURI = saved && voices.some((v) => v.voiceURI === saved) ? saved : voices[0]?.voiceURI
     if (!voices.length) showHelp = true
   }
   async function pickVoice(uri: string) {
     voiceURI = uri
-    await patchSettings({ voiceURI: uri })
+    await patchSettings({ voices: await withVoice(uri) })
     speakRo(PHRASE)
+  }
+  /** Voix roumaine choisie, rangée avec celles des autres langues (schéma 3). */
+  async function withVoice(uri: string) {
+    return { ...(await db.settings.get('me'))?.voices, ro: uri }
   }
   const PHRASE = 'Bine ai venit în Moldova!'
 
@@ -73,7 +78,7 @@
   }
 
   async function voiceOk() {
-    await patchSettings({ voiceCheck: 'ok', ...(voiceURI ? { voiceURI } : {}) })
+    await patchSettings({ voiceCheck: 'ok', ...(voiceURI ? { voices: await withVoice(voiceURI) } : {}) })
     next()
   }
   async function voiceLater() {

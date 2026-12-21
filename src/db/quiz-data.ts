@@ -31,7 +31,7 @@ export async function recordQuizAnswer(q: Question, verdict: Verdict, answer: st
       await base.errors.put({ id, itemId: q.itemId, kind: verdict === 'presque' ? 'diacritiques' : q.kind, count: (prev?.count ?? 0) + 1, lastAt: now, note: answer || undefined })
     }
     if (verdict === 'faux') {
-      const card = await base.cards.get(cardId(q.itemId, 'ro-fr'))
+      const card = await base.cards.get(cardId(q.itemId, 'rec'))
       if (card && !card.suspended) {
         await base.cards.put(addToReviews(card, now))
         queued = true
@@ -43,7 +43,7 @@ export async function recordQuizAnswer(q: Question, verdict: Verdict, answer: st
 
 /** Bouton « Ajouter aux révisions » de la correction (S2). */
 export async function addItemToReviews(itemId: string, now = new Date(), base: BarzaDB = db) {
-  const card = await base.cards.get(cardId(itemId, 'ro-fr'))
+  const card = await base.cards.get(cardId(itemId, 'rec'))
   if (!card) return false
   await base.cards.put({ ...addToReviews(card, now), suspended: false })
   return true

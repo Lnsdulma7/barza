@@ -20,7 +20,7 @@ const file: ScenesFile = { ...(scenes1 as ScenesFile), scenes: [scenes1, scenes2
 const now = new Date('2026-12-11T10:00:00')
 
 function allNew(): StoredCard[] {
-  return items.flatMap((it, i) => [newCard(it.id, 'ro-fr', new Date(now.getTime() + i)), newCard(it.id, 'fr-ro', new Date(now.getTime() + i))])
+  return items.flatMap((it, i) => [newCard(it.id, 'rec', new Date(now.getTime() + i)), newCard(it.id, 'prod', new Date(now.getTime() + i))])
 }
 function seen(c: StoredCard, dueInDays = 3): StoredCard {
   return { ...c, state: State.Review, reps: 2, stability: 4, due: new Date(now.getTime() + dueInDays * 86_400_000) }
@@ -82,7 +82,7 @@ describe('plan de la session du jour', () => {
   })
 
   it('échauffement : 10 cartes dues au plus, aucune pour « Encore 5 mots »', () => {
-    const cards = allNew().map((c, i) => (i < 40 && c.direction === 'ro-fr' ? seen(c, -1) : c))
+    const cards = allNew().map((c, i) => (i < 40 && c.direction === 'rec' ? seen(c, -1) : c))
     const p = planJour(cards, now, { scenes: file.scenes, doneScenes: new Set() })
     expect(p.due).toHaveLength(JOUR_DUE_MAX)
     expect(planJour(cards, now, { scenes: file.scenes, doneScenes: new Set(), warmup: false }).due).toHaveLength(0)
@@ -97,8 +97,8 @@ describe('plan de la session du jour', () => {
 
 describe('échauffement : une carte ratée revient une seule fois', () => {
   it('fin garantie même si on rate toujours', () => {
-    const a = seen(newCard('voc.x.a', 'ro-fr', now), -1)
-    const b = seen(newCard('voc.x.b', 'ro-fr', now), -1)
+    const a = seen(newCard('voc.x.a', 'rec', now), -1)
+    const b = seen(newCard('voc.x.b', 'rec', now), -1)
     let s = startSession([a.id, b.id])
     let n = 0
     while (s.queue.length && n < 20) {
@@ -111,7 +111,7 @@ describe('échauffement : une carte ratée revient une seule fois', () => {
   })
 
   it('une carte réussie ne revient pas', () => {
-    const a = seen(newCard('voc.x.a', 'ro-fr', now), -1)
+    const a = seen(newCard('voc.x.a', 'rec', now), -1)
     const s = advanceSession(startSession([a.id]), { ...a, state: State.Relearning, due: now }, false, now, { once: true })
     expect(s.queue).toEqual([])
   })
@@ -135,7 +135,7 @@ describe('exercices des mots du jour', () => {
   it('les QCM ont 4 propositions distinctes dont la bonne', () => {
     for (let seed = 1; seed <= 30; seed++) {
       for (const e of buildJourExercises(fresh, items, seededRng(seed), scene)) {
-        if (e.kind === 'ecoute' || e.kind === 'qcm-fr-ro' || e.kind === 'trous') {
+        if (e.kind === 'ecoute' || e.kind === 'qcm-prod' || e.kind === 'trous') {
           expect(new Set(e.choices).size).toBe(e.choices.length)
           expect(e.choices.length).toBeGreaterThanOrEqual(3)
           expect(e.answerIndex).toBeGreaterThanOrEqual(0)

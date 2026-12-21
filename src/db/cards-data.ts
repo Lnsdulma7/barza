@@ -10,7 +10,7 @@ export async function loadCardsContext() {
 }
 
 export async function loadItemDetail(itemId: string) {
-  const ids = [cardId(itemId, 'ro-fr'), cardId(itemId, 'fr-ro')]
+  const ids = [cardId(itemId, 'rec'), cardId(itemId, 'prod')]
   const [cards, log, packs] = await Promise.all([
     db.cards.where('itemId').equals(itemId).toArray(),
     db.reviewLog.where('cardId').anyOf(ids).toArray(),

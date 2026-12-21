@@ -32,8 +32,8 @@
       pack: d.pack!.pack,
       status: d.cards.length ? itemStatus(d.cards, now) : undefined,
       history,
-      twoWays: history.some((h) => h.kind === 'review' && h.direction === 'fr-ro') || d.cards.some((c) => c.direction === 'fr-ro'),
-      hasFrRo: d.cards.some((c) => c.direction === 'fr-ro'),
+      twoWays: history.some((h) => h.kind === 'review' && h.direction === 'prod') || d.cards.some((c) => c.direction === 'prod'),
+      hasProd: d.cards.some((c) => c.direction === 'prod'),
       suspended,
       next: suspended ? 'suspendue' : !next ? 'pas encore vue' : isDue({ due: next } as never, now) ? "aujourd'hui" : `dans ${formatInterval(now, next)}`,
     } as const
@@ -148,7 +148,7 @@
             <span class="bold ocre">Réinitialisée</span>
           {:else}
             <span>
-              {#if view.twoWays}<span class="dir">{h.direction === 'ro-fr' ? 'RO → FR' : 'FR → RO'}</span>{/if}
+              {#if view.twoWays}<span class="dir">{h.direction === 'rec' ? 'RO → FR' : 'FR → RO'}</span>{/if}
               {#if h.first}<span class="muted">1re fois · </span>{/if}
               <span class="bold" class:accent={h.rating === 1}>{h.label}</span>
             </span>
@@ -181,7 +181,7 @@
     <h1 id="reset-title">Réinitialiser « <span lang="ro">{view.item.ro}</span> » ?</h1>
     <p class="muted">
       La carte redevient nouvelle : sa progression repart de zéro.
-      {#if view.hasFrRo}Le sens FR → RO est retiré et se redébloquera plus tard.{/if}
+      {#if view.hasProd}Le sens FR → RO est retiré et se redébloquera plus tard.{/if}
       L'historique reste visible.
     </p>
     <!-- svelte-ignore a11y_autofocus -->

@@ -1,4 +1,5 @@
 // Lien entre la base Dexie et le fichier de sauvegarde.
+import Dexie from 'dexie'
 import { buildBackup, parseBackup, type BackupFile } from './backup'
 import { db, type BarzaDB } from './db'
 
@@ -45,6 +46,26 @@ export async function importAll(text: string, base: BarzaDB = db) {
     },
   )
   return summary
+}
+
+/**
+ * Exporte la base telle qu'elle est sur le téléphone, sans la mettre à niveau : filet de sécurité
+ * quand une mise à niveau échoue (écran « Mise à jour impossible »). Le fichier porte la version
+ * de schéma réelle des données ; l'import d'une version plus récente de l'app saura le migrer.
+ */
+export async function exportStoredBackup(appVersion: string, name = 'barza'): Promise<BackupFile> {
+  const raw = new Dexie(name)
+  await raw.open()
+  try {
+    const has = (t: string) => raw.tables.some((x) => x.name === t)
+    const all = async (t: string) => (has(t) ? raw.table(t).toArray() : [])
+    const data: Record<string, unknown[]> = {}
+    for (const t of ['profile', 'settings', 'cards', 'reviewLog', 'attempts', 'errors', 'xpLog', 'achievements', 'canDo', 'journal', 'skills']) data[t] = await all(t)
+    data.importedPacks = ((await all('packs')) as { source?: string }[]).filter((p) => p.source === 'importé')
+    return buildBackup(data, { appVersion, reason: 'pre-update', schemaVersion: raw.verno })
+  } finally {
+    raw.close()
+  }
 }
 
 export function downloadBackup(file: BackupFile) {

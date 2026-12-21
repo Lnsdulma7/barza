@@ -5,6 +5,9 @@ import type { ReviewLogEntry, StoredCard } from '../engine/srs'
 import type { QuizConfig } from '../engine/quiz'
 import type { PlacementResult } from '../engine/placement'
 import type { Skill } from '../engine/skills'
+import type { LangCode } from '../engine/langs'
+import { attemptToV3, cardToV3, errorToV3, reviewToV3, settingsToV3 } from './migrations'
+import { repairLegacyNames, SAFETY_COPY_ID } from './repair-v3'
 
 export interface InstalledPack {
   id: string
@@ -104,7 +107,12 @@ export interface Settings {
   themeAuto?: boolean
   /** Ville servant au calcul du lever et du coucher du soleil (id de engine/theme-auto). */
   themeCity?: string
-  voiceURI?: string
+  /** Langue apprise (schéma 3). Absente = roumain. */
+  targetLang?: LangCode
+  /** Langue de l'interface (schéma 3). Absente = français. */
+  uiLang?: LangCode
+  /** Voix choisie pour chaque langue apprise (schéma 3 ; avant : `voiceURI`, toujours roumaine). */
+  voices?: Partial<Record<LangCode, string>>
   speechRate: number
   retention: number
   reduceMotion: boolean
@@ -123,6 +131,15 @@ export interface Settings {
   /** Jour local de la dernière ouverture de Barza (pas de rappel ce jour-là). */
   lastOpenedDay?: string
 }
+
+/**
+ * Copie de sécurité prise dans la base elle-même, juste avant une mise à niveau qui transforme
+ * mes données (schéma 3). Hors sauvegarde exportée. `data` a la forme d'une sauvegarde de ce schéma.
+ */
+export interface SafetyCopy { id: string; at: Date; schemaVersion: number; data: Record<string, unknown[]> }
+
+/** Tables transformées ou copiées par la mise à niveau vers le schéma 3. */
+const COPIED_TABLES = ['profile', 'settings', 'cards', 'reviewLog', 'attempts', 'errors', 'xpLog', 'achievements', 'canDo', 'journal', 'skills'] as const
 
 export const DEFAULT_SETTINGS: Settings = {
   id: 'me',
@@ -158,6 +175,7 @@ export class BarzaDB extends Dexie {
   recordings!: EntityTable<Recording, 'id'>
   settings!: EntityTable<Settings, 'id'>
   skills!: EntityTable<Skill, 'id'>
+  copies!: EntityTable<SafetyCopy, 'id'>
 
   constructor(name = 'barza') {
     super(name)
@@ -178,6 +196,37 @@ export class BarzaDB extends Dexie {
     })
     // Version 2 (v0.7) : suivi FSRS des conjugaisons (verbe + temps) et des leçons de grammaire.
     this.version(2).stores({ skills: 'id, kind, ref, due' })
+    // Version 3 (Storklang v1) : sens de cartes et exercices neutres en langue, langues dans les réglages.
+    // Même transformation que la migration de sauvegarde 2 → 3 (migrations.ts). Tout se passe dans
+    // la transaction de mise à niveau : si une étape échoue, la base reste entièrement en version 2.
+    this.version(3).stores({ copies: 'id' }).upgrade(async (tx) => {
+      const data: Record<string, unknown[]> = {}
+      for (const t of COPIED_TABLES) data[t] = await tx.table(t).toArray()
+      await tx.table('copies').put({ id: SAFETY_COPY_ID, at: new Date(), schemaVersion: 2, data })
+      // Clés primaires changées (cartes, erreurs) : on vide puis on réécrit.
+      await tx.table('cards').clear()
+      await tx.table('cards').bulkAdd(data.cards.map((r) => cardToV3(r as Record<string, unknown>)))
+      await tx.table('errors').clear()
+      await tx.table('errors').bulkPut(data.errors.map((r) => errorToV3(r as Record<string, unknown>)))
+      await tx.table('reviewLog').toCollection().modify((r: Record<string, unknown>) => { Object.assign(r, reviewToV3(r)) })
+      await tx.table('attempts').toCollection().modify((r: Record<string, unknown>) => { Object.assign(r, attemptToV3(r)) })
+      await tx.table('settings').toCollection().modify((r: Record<string, unknown>) => {
+        const next = settingsToV3(r)
+        for (const k of Object.keys(r)) if (!(k in next)) delete r[k]
+        Object.assign(r, next)
+      })
+    })
+    // Rattrapage des anciens noms écrits par un onglet resté sur l'ancienne version (voir repair-v3.ts).
+    this.on('ready', (vip) =>
+      vip.transaction('rw', ['copies', 'cards', 'reviewLog', 'attempts', 'errors', 'settings'], (tx) => repairLegacyNames(tx))
+        .catch((err) => console.error('Rattrapage du schéma 3 impossible', err)))
+    // Une version plus récente de l'app ouvre la base dans un autre onglet : on lâche la base et on
+    // recharge, pour ne jamais écrire avec du code périmé (le service worker, lui, s'arrête seulement).
+    this.on('versionchange', () => {
+      this.close({ disableAutoOpen: true })
+      if (typeof window !== 'undefined') window.location.reload()
+      return false
+    })
   }
 }
 

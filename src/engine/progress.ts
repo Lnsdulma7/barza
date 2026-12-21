@@ -226,7 +226,7 @@ export function clozeFormKey(item: CardItem): string | undefined {
 
 /** Réponse attendue quand la tentative ne l'a pas gardée (tentatives d'avant la v0.6). */
 export function expectedFor(item: CardItem, exercise: string): string | undefined {
-  if (exercise === 'qcm-ro-fr') return item.fr
+  if (exercise === 'qcm-rec') return item.fr
   if (exercise === 'trous') return findCloze(item)?.word
   if (exercise === 'ordre') return undefined
   return item.ro

@@ -60,7 +60,7 @@ describe('test de positionnement : la bonne réponse n\'est pas toujours au mêm
 
 describe('quiz : QCM dans les deux sens', () => {
   const items = load('content/packs/core.b1.famille-quotidien.json').items as CardItem[]
-  for (const kind of ['qcm-ro-fr', 'qcm-fr-ro'] as const) {
+  for (const kind of ['qcm-rec', 'qcm-prod'] as const) {
     it(kind, () => {
       const rng = seededRng(7)
       const pos: number[] = []

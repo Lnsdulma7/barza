@@ -42,11 +42,11 @@
     {#each rows as { card, item } (card.id)}
       <div class="card weak" class:paused={card.suspended}>
         <div class="row">
-          <span lang="ro" class="word">{card.direction === 'ro-fr' ? item.ro : item.fr}</span>
+          <span lang="ro" class="word">{card.direction === 'rec' ? item.ro : item.fr}</span>
           <span class="pill">oubliée {card.lapses} fois</span>
         </div>
         <span class="muted small14">
-          {card.direction === 'ro-fr' ? item.fr : item.ro} · {card.direction === 'ro-fr' ? 'RO → FR' : 'FR → RO'}
+          {card.direction === 'rec' ? item.fr : item.ro} · {card.direction === 'rec' ? 'RO → FR' : 'FR → RO'}
         </span>
         {#if item.examples[0]}
           <div class="ex">

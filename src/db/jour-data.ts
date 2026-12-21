@@ -50,7 +50,7 @@ export async function recordJourAnswer(
  */
 export async function gradeFresh(itemIds: string[], missed: Set<string>, retention: number, now = new Date(), base: BarzaDB = db) {
   for (const id of itemIds) {
-    const card = (await base.cards.get(cardId(id, 'ro-fr'))) as StoredCard | undefined
+    const card = (await base.cards.get(cardId(id, 'rec'))) as StoredCard | undefined
     if (!card) continue
     await recordReview(card, missed.has(id) ? Rating.Again : Rating.Good, { now, retention, base })
   }

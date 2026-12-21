@@ -56,7 +56,7 @@
     if (k === queue[0]) {
       busy = true
       hint = ''
-      await recordJourAnswer({ itemId: target.itemId, exercise: 'qcm-ro-fr', correct: true, answer: target.fr, expected: target.fr })
+      await recordJourAnswer({ itemId: target.itemId, exercise: 'qcm-rec', correct: true, answer: target.fr, expected: target.fr })
       answerFeedback('juste')
       const g = stage?.querySelector<HTMLElement>(`[data-k="${k}"]`)
       if (g && field && basketEl) {
@@ -81,7 +81,7 @@
       bad = k
       hint = 'Pas mûr : réécoute le mot, cette grappe reviendra.'
       setTimeout(() => { if (bad === k) bad = undefined }, 450)
-      await recordJourAnswer({ itemId: t.itemId, exercise: 'qcm-ro-fr', correct: false, answer: grapes[k].fr, expected: t.fr })
+      await recordJourAnswer({ itemId: t.itemId, exercise: 'qcm-rec', correct: false, answer: grapes[k].fr, expected: t.fr })
       answerFeedback('presque')
       const q = queue[0]
       if (!back.includes(q)) back = [...back, q]

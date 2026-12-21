@@ -236,7 +236,7 @@
     <div class="meta">
       {#if card.leech}<span class="badge weak">Point faible</span>{/if}
       <span class="muted small12">
-        {isNew(card) ? 'Nouvelle' : 'À revoir'} · {card.direction === 'ro-fr' ? 'RO → FR' : 'FR → RO'} · {item.level}{themeOf(item) ? ` · ${themeOf(item)}` : ''}
+        {isNew(card) ? 'Nouvelle' : 'À revoir'} · {card.direction === 'rec' ? 'RO → FR' : 'FR → RO'} · {item.level}{themeOf(item) ? ` · ${themeOf(item)}` : ''}
       </span>
       <span class="combo"><Combo {since} /></span>
     </div>
@@ -248,7 +248,7 @@
       onkeydown={(e) => { if (!flipped && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); e.stopPropagation(); flip() } }}>
       {#if !flipped}
         <div class="spacer"></div>
-        {#if card.direction === 'ro-fr'}
+        {#if card.direction === 'rec'}
           <span lang="ro" class="word">{item.ro}</span>
           {#if canSpeak()}
             <button class="listen" aria-label="Écouter" onclick={(e) => { e.stopPropagation(); speakRo(item.ro) }}>
@@ -260,7 +260,7 @@
         {/if}
         <div class="spacer"></div>
         <span class="muted small13">
-          {card.direction === 'ro-fr' ? 'Traduis mentalement, puis touche la carte pour la retourner.' : 'Dis-le en roumain, puis touche la carte pour la retourner.'}
+          {card.direction === 'rec' ? 'Traduis mentalement, puis touche la carte pour la retourner.' : 'Dis-le en roumain, puis touche la carte pour la retourner.'}
         </span>
       {:else}
         <!-- Verso (audit UX/UI 2026-12-16) : tout centré, de haut en bas ; haut-parleur à côté du mot. -->

@@ -143,7 +143,7 @@ export interface AttemptLike {
 
 /** Catégorie et base d'une tentative, d'après son type d'exercice. `undefined` : ne rapporte pas d'XP. */
 export function attemptBase(exercise: string): { category: XpCategory; base: number } | undefined {
-  if (exercise === 'qcm-ro-fr' || exercise === 'qcm-fr-ro') return { category: 'quiz', base: XP_BASE.qcm }
+  if (exercise === 'qcm-rec' || exercise === 'qcm-prod') return { category: 'quiz', base: XP_BASE.qcm }
   if (exercise === 'taper' || exercise === 'trous' || exercise === 'ordre') return { category: 'quiz', base: XP_BASE.production }
   if (exercise.startsWith('gram:')) return { category: 'grammaire', base: XP_BASE.grammaire }
   if (exercise.startsWith('hist:')) return { category: 'lecture', base: XP_BASE.lecture }

@@ -14,7 +14,7 @@ const items = (pack as { items: CardItem[] }).items
 const byId = new Map(items.map((i) => [i.id, i]))
 const scenes = [scenes1, scenes2, scenes3, scenes4].flatMap((f) => (f as ScenesFile).scenes)
 const now = new Date('2026-12-16T10:00:00')
-const card = (id: string, dir: 'ro-fr' | 'fr-ro' = 'ro-fr') => newCard(id, dir, now)
+const card = (id: string, dir: 'rec' | 'prod' = 'rec') => newCard(id, dir, now)
 
 describe('jeu de révision du début', () => {
   it('la note dépend des erreurs et ne donne jamais Facile', () => {
@@ -25,7 +25,7 @@ describe('jeu de révision du début', () => {
   })
 
   it('sélectionne 6 mots au plus, sans doublon ni carte suspendue', () => {
-    const due = [...items.slice(0, 12).map((i) => card(i.id)), card(items[0].id, 'fr-ro')]
+    const due = [...items.slice(0, 12).map((i) => card(i.id)), card(items[0].id, 'prod')]
     due[1] = { ...due[1], suspended: true }
     const ids = selectJeuItems(due, byId)
     expect(ids.length).toBe(JEU_MAX)

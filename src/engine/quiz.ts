@@ -7,11 +7,11 @@ import type { CardItem } from './packs'
 import { revealsAnswer } from './leak'
 import { isNew, type StoredCard } from './srs'
 
-export type QuizKind = 'qcm-ro-fr' | 'qcm-fr-ro' | 'taper' | 'trous' | 'ordre'
+export type QuizKind = 'qcm-rec' | 'qcm-prod' | 'taper' | 'trous' | 'ordre'
 
 export const QUIZ_KINDS: { id: QuizKind; label: string }[] = [
-  { id: 'qcm-ro-fr', label: 'QCM roumain → français' },
-  { id: 'qcm-fr-ro', label: 'QCM français → roumain' },
+  { id: 'qcm-rec', label: 'QCM roumain → français' },
+  { id: 'qcm-prod', label: 'QCM français → roumain' },
   { id: 'taper', label: 'Traduction à taper' },
   { id: 'trous', label: 'Phrase à trous' },
   { id: 'ordre', label: "Mots dans l'ordre" },
@@ -174,7 +174,7 @@ export function findCloze(item: CardItem): Question['cloze'] & { word: string } 
 export function kindsFor(item: CardItem, pool: CardItem[]): QuizKind[] {
   const out: QuizKind[] = []
   const sameType = pool.filter((p) => p.type === item.type && p.id !== item.id)
-  if (sameType.length >= 3) out.push('qcm-ro-fr', 'qcm-fr-ro')
+  if (sameType.length >= 3) out.push('qcm-rec', 'qcm-prod')
   out.push('taper')
   if (findCloze(item)) out.push('trous')
   if (orderExample(item)) out.push('ordre')
@@ -230,9 +230,9 @@ export function orderExtras(rank: number): number {
 export function buildQuestion(item: CardItem, kind: QuizKind, pool: CardItem[], rng: Rng, key: string, opts: { extra?: number } = {}): Question {
   const base = { key, kind, itemId: item.id }
   switch (kind) {
-    case 'qcm-ro-fr':
-    case 'qcm-fr-ro': {
-      const toFr = kind === 'qcm-ro-fr'
+    case 'qcm-rec':
+    case 'qcm-prod': {
+      const toFr = kind === 'qcm-rec'
       const field = toFr ? 'fr' : 'ro'
       const choices = shuffle([item[field], ...pickDistractors(item, pool, field, rng)], rng)
       return {
@@ -313,7 +313,7 @@ export interface QuizConfig {
 
 export const DEFAULT_QUIZ_CONFIG: QuizConfig = {
   auto: true,
-  kinds: ['qcm-ro-fr', 'qcm-fr-ro', 'taper', 'trous', 'ordre'],
+  kinds: ['qcm-rec', 'qcm-prod', 'taper', 'trous', 'ordre'],
   themes: [],
   length: 10,
 }

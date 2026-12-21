@@ -67,7 +67,7 @@ export async function finishStory(story: Story, good: number, now = new Date(), 
  */
 export type WordState = 'aucune' | 'nouvelle' | 'prioritaire' | 'apprise'
 export async function wordStates(refs: string[], base: BarzaDB = db): Promise<Map<string, WordState>> {
-  const cards = await base.cards.bulkGet(refs.map((r) => cardId(r, 'ro-fr')))
+  const cards = await base.cards.bulkGet(refs.map((r) => cardId(r, 'rec')))
   return new Map(refs.map((r, i) => {
     const c = cards[i]
     return [r, !c ? 'aucune' : !isNew(c) ? 'apprise' : c.picked ? 'prioritaire' : 'nouvelle'] as const
@@ -81,8 +81,8 @@ export async function wordStates(refs: string[], base: BarzaDB = db): Promise<Ma
  */
 export async function addStoryWords(refs: string[], now = new Date(), base: BarzaDB = db): Promise<number> {
   return base.transaction('rw', base.cards, async () => {
-    const have = await base.cards.bulkGet(refs.map((r) => cardId(r, 'ro-fr')))
-    const fresh = refs.filter((_, i) => !have[i]).map((r, i) => ({ ...newCard(r, 'ro-fr', new Date(now.getTime() + i)), picked: true }))
+    const have = await base.cards.bulkGet(refs.map((r) => cardId(r, 'rec')))
+    const fresh = refs.filter((_, i) => !have[i]).map((r, i) => ({ ...newCard(r, 'rec', new Date(now.getTime() + i)), picked: true }))
     const bumped = have.filter((c): c is NonNullable<typeof c> => !!c && isNew(c) && !c.picked).map((c) => ({ ...c, picked: true }))
     if (fresh.length) await base.cards.bulkAdd(fresh)
     if (bumped.length) await base.cards.bulkPut(bumped)

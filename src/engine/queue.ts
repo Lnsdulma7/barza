@@ -61,7 +61,7 @@ export function todayQueue(cards: StoredCard[], now: Date, opts: QueueOptions = 
     .filter((c) => isNew(c))
     .sort((a, b) =>
       a.direction !== b.direction
-        ? a.direction === 'ro-fr' ? -1 : 1
+        ? a.direction === 'rec' ? -1 : 1
         : !!b.picked !== !!a.picked ? (a.picked ? -1 : 1)
         : a.createdAt.getTime() - b.createdAt.getTime() || a.id.localeCompare(b.id),
     )
@@ -76,7 +76,7 @@ export function queueStats(cards: StoredCard[], now: Date, opts: QueueOptions = 
     due: due.length,
     newAvailable: active.filter(isNew).length,
     newToday: fresh.length,
-    newTodayProduction: fresh.filter((c) => c.direction === 'fr-ro').length,
+    newTodayProduction: fresh.filter((c) => c.direction === 'prod').length,
     leeches: active.filter((c) => c.leech).length,
     total: cards.length,
   }

@@ -111,8 +111,8 @@ describe('premier lancement', () => {
     const db = new BarzaDB('onboarding-test')
     await db.profile.put({ id: 'me', rank: 'B1', journeyStage: 'chisinau', streakDays: 5, freezes: 1, dailyGoal: 20, accessory: 'mărțișor' })
     await db.settings.put({ id: 'me', sounds: false, vibrations: true, theme: 'sombre', speechRate: 0.8, retention: 0.9, reduceMotion: true, newPerDay: 10 })
-    await db.cards.put({ id: 'voc.a.b#ro-fr', itemId: 'voc.a.b', direction: 'ro-fr', due: new Date('2026-12-12T08:00:00Z'), stability: 3.1, difficulty: 5, scheduledDays: 3, learningSteps: 0, reps: 2, lapses: 0, state: 2, leech: false, createdAt: new Date('2026-12-09T08:00:00Z') } as never)
-    await db.reviewLog.add({ cardId: 'voc.a.b#ro-fr', reviewedAt: new Date('2026-12-09T08:00:00Z'), rating: 3, stateBefore: 0, stabilityBefore: 0 } as never)
+    await db.cards.put({ id: 'voc.a.b#rec', itemId: 'voc.a.b', direction: 'rec', due: new Date('2026-12-12T08:00:00Z'), stability: 3.1, difficulty: 5, scheduledDays: 3, learningSteps: 0, reps: 2, lapses: 0, state: 2, leech: false, createdAt: new Date('2026-12-09T08:00:00Z') } as never)
+    await db.reviewLog.add({ cardId: 'voc.a.b#rec', reviewedAt: new Date('2026-12-09T08:00:00Z'), rating: 3, stateBefore: 0, stabilityBefore: 0 } as never)
     const before = await exportAll('test', 'manual', db)
 
     expect(await needsOnboarding(db)).toBe(true)

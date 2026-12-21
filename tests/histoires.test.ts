@@ -94,8 +94,8 @@ describe('pack « à la demande »', () => {
   })
   it('un mot ajouté depuis une histoire passe avant les autres nouvelles cartes', () => {
     const now = new Date(2026, 11, 11)
-    const old = newCard('voc.marche.rosie', 'ro-fr', new Date(2026, 11, 1))
-    const picked = { ...newCard('voc.hist.borcan', 'ro-fr', now), picked: true }
+    const old = newCard('voc.marche.rosie', 'rec', new Date(2026, 11, 1))
+    const picked = { ...newCard('voc.hist.borcan', 'rec', now), picked: true }
     expect(todayQueue([old, picked], now, { newPerDay: 1 }).fresh.map((c) => c.itemId)).toEqual(['voc.hist.borcan'])
   })
 })
@@ -120,14 +120,14 @@ describe('histoires en base', () => {
 
   it('ajout aux révisions : cartes « picked » en tête, une carte déjà révisée n’est pas touchée', async () => {
     const base = await fresh()
-    expect(await base.cards.get('voc.hist.borcan#ro-fr')).toBeUndefined()
+    expect(await base.cards.get('voc.hist.borcan#rec')).toBeUndefined()
     // roșie a déjà une carte jamais vue : elle passe en tête ; une carte déjà révisée n'est pas touchée.
-    const learned = { ...newCard('voc.marche.taraba', 'ro-fr', new Date()), state: 2, reps: 3 }
+    const learned = { ...newCard('voc.marche.taraba', 'rec', new Date()), state: 2, reps: 3 }
     await base.cards.put(learned)
     expect(await addStoryWords(['voc.hist.borcan', 'voc.marche.rosie', 'voc.marche.taraba'], new Date(), base)).toBe(2)
-    expect((await base.cards.get('voc.hist.borcan#ro-fr'))?.picked).toBe(true)
-    expect((await base.cards.get('voc.marche.rosie#ro-fr'))?.picked).toBe(true)
-    expect((await base.cards.get('voc.marche.taraba#ro-fr'))?.picked).toBeUndefined()
+    expect((await base.cards.get('voc.hist.borcan#rec'))?.picked).toBe(true)
+    expect((await base.cards.get('voc.marche.rosie#rec'))?.picked).toBe(true)
+    expect((await base.cards.get('voc.marche.taraba#rec'))?.picked).toBeUndefined()
     expect([...(await wordStates(['voc.hist.borcan', 'voc.hist.plic', 'voc.marche.taraba', 'voc.repas.cina'], base))]).toEqual([
       ['voc.hist.borcan', 'prioritaire'], ['voc.hist.plic', 'aucune'], ['voc.marche.taraba', 'apprise'], ['voc.repas.cina', 'nouvelle'],
     ])

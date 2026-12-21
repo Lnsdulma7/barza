@@ -41,7 +41,7 @@ export async function recordReview(
   const base = opts.base ?? db
   const now = opts.now ?? new Date()
   return base.transaction('rw', [base.cards, base.reviewLog], async () => {
-    const hasProductionCard = card.direction === 'ro-fr' && !!(await base.cards.get(cardId(card.itemId, 'fr-ro')))
+    const hasProductionCard = card.direction === 'rec' && !!(await base.cards.get(cardId(card.itemId, 'prod')))
     const r = review(card, rating, now, {
       scheduler: makeScheduler(opts.retention),
       hasProductionCard,
@@ -67,8 +67,8 @@ export async function resetItem(itemId: string, opts: { now?: Date; base?: Barza
   const base = opts.base ?? db
   const now = opts.now ?? new Date()
   await base.transaction('rw', [base.cards], async () => {
-    const recall = await base.cards.get(cardId(itemId, 'ro-fr'))
+    const recall = await base.cards.get(cardId(itemId, 'rec'))
     if (recall) await base.cards.put(resetCard(recall, now))
-    await base.cards.delete(cardId(itemId, 'fr-ro'))
+    await base.cards.delete(cardId(itemId, 'prod'))
   })
 }

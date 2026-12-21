@@ -1,22 +1,28 @@
 // Répétition espacée : enveloppe fine autour de ts-fsrs.
 // Décisions (journal du 2026-12-09) : FSRS, rétention cible 0,90 ;
-// vocabulaire RO→FR d'abord, FR→RO créée quand la stabilité atteint 7 jours ;
+// carte « comprendre » (langue apprise → ma langue) d'abord, carte « produire » (ma langue → langue apprise)
+// créée quand la stabilité atteint 7 jours ;
 // « Point faible » (sangsue) après 6 oublis.
 import { createEmptyCard, fsrs, generatorParameters, Rating, State, type Card, type Grade } from 'ts-fsrs'
 
 export { Rating, State }
 export type { Grade }
 
-export type Direction = 'ro-fr' | 'fr-ro'
+/**
+ * Sens d'une carte, neutre en langue depuis le schéma 3 (Storklang v1) :
+ * `rec` = comprendre (ex-RO→FR), `prod` = produire (ex-FR→RO). Ma progression ne dépend donc pas
+ * de la langue de l'interface. Les anciens noms ne vivent plus que dans db/migrations.ts.
+ */
+export type Direction = 'rec' | 'prod'
 
 export const DEFAULT_RETENTION = 0.9
 export const PRODUCTION_UNLOCK_STABILITY_DAYS = 7
 export const LEECH_LAPSES = 6
-/** Au moins 2 rappels réussis : un seul « Facile » sur une carte neuve ne suffit pas à débloquer FR→RO. */
+/** Au moins 2 rappels réussis : un seul « Facile » sur une carte neuve ne suffit pas à débloquer la carte « produire ». */
 export const PRODUCTION_UNLOCK_MIN_REPS = 2
 
 export interface StoredCard {
-  /** `<itemId>#<sens>`, ex. `voc.famille.socru#ro-fr` */
+  /** `<itemId>#<sens>`, ex. `voc.famille.socru#rec` (avant le schéma 3 : `#ro-fr`) */
   id: string
   itemId: string
   direction: Direction
@@ -97,13 +103,13 @@ export function makeScheduler(retention = DEFAULT_RETENTION, fuzz = true) {
 export interface ReviewResult {
   card: StoredCard
   log: ReviewLogEntry
-  /** Carte FR→RO à créer, si cette révision vient de la débloquer. */
+  /** Carte « produire » à créer, si cette révision vient de la débloquer. */
   unlocked?: StoredCard
 }
 
 /**
  * Applique une note à une carte.
- * `hasProductionCard` : la carte FR→RO existe-t-elle déjà ?
+ * `hasProductionCard` : la carte « produire » existe-t-elle déjà ?
  */
 export function review(
   card: StoredCard,
@@ -125,13 +131,13 @@ export function review(
   }
   const result: ReviewResult = { card: updated, log }
   if (
-    card.direction === 'ro-fr' &&
+    card.direction === 'rec' &&
     !opts.hasProductionCard &&
     rating !== Rating.Again &&
     updated.reps >= PRODUCTION_UNLOCK_MIN_REPS &&
     updated.stability >= PRODUCTION_UNLOCK_STABILITY_DAYS
   ) {
-    result.unlocked = newCard(card.itemId, 'fr-ro', now)
+    result.unlocked = newCard(card.itemId, 'prod', now)
   }
   return result
 }
