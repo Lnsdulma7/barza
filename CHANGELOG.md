@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.89.0 — 2026-12-21
+
+Storklang v2, étape 14 : le premier lancement (accueil de Barza, vérification de la voix, objectif du jour, sauvegarde) et le test de positionnement lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/onboarding.ts` ; `goal-unit.ts` supprimé (ses deux textes sont dans le catalogue)
+- Seul écart visible : apostrophes droites passées en typographiques (’)
+- Restent dans le moteur : points forts et points à travailler du résultat, libellés de palier de l'échelle
+
 ## 0.88.0 — 2026-12-21
 
 Storklang v2, étape 13 : Lire & parler (accueil de l'onglet, liste des histoires, lecteur, répétition à voix haute) lit ses textes dans le catalogue.

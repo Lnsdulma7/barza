@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../../i18n'
   import SonIcone from '../SonIcone.svelte'
   // Premier lancement : O1 bienvenue, O2 voix, O3 objectif, O4 test, O5 résultat, O6 sauvegarde.
   // Toutes les étapes après O1 se passent. Rien ici ne touche aux cartes ni à l'historique.
@@ -15,7 +16,6 @@
   import { exportAll, downloadBackup } from '../../db/backup-io'
   import { finishOnboarding, hasProgress, patchSettings, saveDailyGoal, savePlacement } from '../../db/onboarding'
   import { GOAL_CHOICES, initialGoal, RECOMMENDED_GOAL, type PlacementResult as Result } from '../../engine/placement'
-  import { GOAL_UNIT } from './goal-unit'
   import { goalXp } from '../../engine/xp'
 
   type Step = 'o1' | 'o2' | 'o3' | 'o4' | 'o5' | 'o6'
@@ -50,12 +50,7 @@
 
   // ——— O3 : objectif ———
   let goal = $state(RECOMMENDED_GOAL)
-  const GOALS: Record<number, [string, string]> = {
-    200: ['Tranquille', '≈ 20 révisions, pour garder le fil'],
-    400: ['Régulier', '≈ 40 révisions, le bon rythme vers B2'],
-    600: ['Soutenu', '≈ 60 révisions, les jours où tu as du temps'],
-    900: ['Intensif', '≈ 90 révisions, avant un voyage en Moldavie'],
-  }
+  const GOAL_KEY: Record<number, 'tranquille' | 'regulier' | 'soutenu' | 'intensif'> = { 200: 'tranquille', 400: 'regulier', 600: 'soutenu', 900: 'intensif' }
 
   // ——— O6 : sauvegarde ———
   let persisted = $state<boolean | null>(null)
@@ -105,9 +100,9 @@
   async function onInstall() {
     if (install.available) {
       const ok = await promptInstall()
-      installMsg = ok ? '' : 'Installation annulée. Tu pourras la faire plus tard depuis le menu du navigateur.'
+      installMsg = ok ? '' : t('onboarding.installAnnulee')
     } else {
-      installMsg = 'Dans Chrome : menu ⋮, puis « Installer l’application ». Si tu ne vois que « Ajouter à l’écran d’accueil », choisis « Installer » et pas « Créer un raccourci ».'
+      installMsg = t('onboarding.installChrome')
     }
   }
 
@@ -128,43 +123,43 @@
 {:else}
   <div class="ob">
     <div class="ob-top">
-      <div class="ob-dots" role="img" aria-label="Étape {index + 1} sur 6">
+      <div class="ob-dots" role="img" aria-label={t('onboarding.etapeAria', { n: index + 1 })}>
         {#each ORDER as _, i}<span class:on={i <= index} class:cur={i === index}></span>{/each}
       </div>
       {#if step !== 'o1'}
-        <button class="ob-skip" onclick={() => (step === 'o6' ? finish() : next())}>Passer</button>
+        <button class="ob-skip" onclick={() => (step === 'o6' ? finish() : next())}>{t('onboarding.passer')}</button>
       {/if}
     </div>
 
     {#if step === 'o1'}
       <div class="o1">
         <Cigogne humeur="contente" taille={150} />
-        <span lang="ro" class="ob-kicker ro-hello">Bună! Eu sunt Barza.</span>
-        <h1>Salut ! Je suis Barza, ta cigogne de voyage.</h1>
-        <p class="muted">On va pratiquer le roumain de tous les jours, celui de la famille et des voyages en Moldavie.</p>
+        <span lang="ro" class="ob-kicker ro-hello">{t('onboarding.bonjourRo')}</span>
+        <h1>{t('onboarding.salut')}</h1>
+        <p class="muted">{t('onboarding.intro')}</p>
       </div>
       <div class="ob-fill"></div>
       <div class="ob-box notes">
-        <span><b>La voix</b> a l'accent roumain standard, pas l'accent moldave.</span>
-        <span><span class="md-badge">MD</span> marque les mots et usages propres à la Moldavie.</span>
+        <span><b>{t('onboarding.laVoix')}</b> {t('onboarding.accentNote')}</span>
+        <span><span class="md-badge">MD</span> {t('onboarding.mdNote')}</span>
       </div>
-      <div class="ob-cta"><button class="btn block" onclick={() => next()}>Commencer</button></div>
+      <div class="ob-cta"><button class="btn block" onclick={() => next()}>{t('onboarding.commencer')}</button></div>
 
     {:else if step === 'o2'}
       <div class="ob-head">
-        <h1>Vérifions la voix</h1>
-        <p>Appuie sur le haut-parleur. Tu devrais entendre une phrase en roumain.</p>
+        <h1>{t('onboarding.voixTitre')}</h1>
+        <p>{t('onboarding.voixIntro')}</p>
       </div>
       <div class="speaker">
-        <button class="spk" aria-label="Écouter la phrase" onclick={() => speakRo(PHRASE)} disabled={!canSpeak()}>
+        <button class="spk" aria-label={t('onboarding.ecouterPhraseAria')} onclick={() => speakRo(PHRASE)} disabled={!canSpeak()}>
           <SonIcone size={44} />
         </button>
         <span lang="ro" class="phrase">{PHRASE}</span>
-        <span class="muted">Bienvenue en Moldavie !</span>
+        <span class="muted">{t('onboarding.bienvenue')}</span>
       </div>
       {#if voices && voices.length > 1}
         <label class="voice-pick">
-          <span class="muted">Voix roumaine</span>
+          <span class="muted">{t('onboarding.voixRoumaine')}</span>
           <select value={voiceURI} onchange={(e) => pickVoice(e.currentTarget.value)}>
             {#each voices as v}<option value={v.voiceURI}>{v.name}</option>{/each}
           </select>
@@ -172,88 +167,88 @@
       {/if}
       {#if showHelp}
         <div class="ob-box help" role="note">
-          {#if voices && !voices.length}<p><b>Aucune voix roumaine trouvée sur ce téléphone.</b></p>{/if}
-          <p class="muted">Pour l'installer sur Android (les noms varient selon le modèle) :</p>
+          {#if voices && !voices.length}<p><b>{t('onboarding.aucuneVoix')}</b></p>{/if}
+          <p class="muted">{t('onboarding.installerAndroid')}</p>
           <ol>
-            <li>Paramètres, puis Système (ou Accessibilité), puis <b>Synthèse vocale</b>.</li>
-            <li>Moteur préféré : <b>Services vocaux Google</b>.</li>
-            <li>Roue dentée, <b>Installer les données vocales</b>, puis <b>Română</b> : télécharger.</li>
-            <li>Reviens ici et touche « Réessayer ».</li>
+            <li>{t('onboarding.aide1Avant')}<b>{t('onboarding.aide1Gras')}</b>{t('onboarding.aide1Apres')}</li>
+            <li>{t('onboarding.aide2Avant')}<b>{t('onboarding.aide2Gras')}</b>{t('onboarding.aide1Apres')}</li>
+            <li>{t('onboarding.aide3Avant')}<b>{t('onboarding.aide3Gras1')}</b>{t('onboarding.aide3Milieu')}<b>{t('onboarding.aide3Gras2')}</b>{t('onboarding.aide3Apres')}</li>
+            <li>{t('onboarding.aide4')}</li>
           </ol>
-          <button class="btn secondary block" onclick={() => { voices = null; detectVoices().then(() => speakRo(PHRASE)) }}>Réessayer</button>
+          <button class="btn secondary block" onclick={() => { voices = null; detectVoices().then(() => speakRo(PHRASE)) }}>{t('onboarding.reessayer')}</button>
         </div>
       {/if}
       <div class="ob-fill"></div>
       <div class="ob-cta">
-        <button class="btn block" onclick={voiceOk}>Je l'entends bien</button>
+        <button class="btn block" onclick={voiceOk}>{t('onboarding.jeLEntends')}</button>
         {#if !showHelp}
-          <button class="btn secondary block" onclick={() => (showHelp = true)}>Je n'entends rien</button>
+          <button class="btn secondary block" onclick={() => (showHelp = true)}>{t('onboarding.jeNEntendsRien')}</button>
         {/if}
-        <button class="ob-link" onclick={voiceLater}>Plus tard</button>
+        <button class="ob-link" onclick={voiceLater}>{t('onboarding.plusTard')}</button>
       </div>
 
     {:else if step === 'o3'}
       <div class="ob-head">
-        <h1>Ton objectif du jour</h1>
-        <p>{GOAL_UNIT.explication} Tu pourras le changer dans les réglages.</p>
+        <h1>{t('onboarding.objectifTitre')}</h1>
+        <p>{t('onboarding.objectifIntro', { explication: t('onboarding.objectifExplication') })}</p>
       </div>
-      <div class="goals" role="radiogroup" aria-label="Objectif du jour">
+      <div class="goals" role="radiogroup" aria-label={t('onboarding.objectifAria')}>
         {#each GOAL_CHOICES as g}
           <label class="goal" class:sel={goal === g}>
             <input type="radio" name="goal" value={g} bind:group={goal} />
             <span class="radio" aria-hidden="true"></span>
             <span class="txt">
-              <span class="t">{GOALS[g][0]}{#if g === RECOMMENDED_GOAL}<span class="reco">conseillé</span>{/if}</span>
-              <span class="d">{GOALS[g][1]}</span>
+              <span class="t">{t(`onboarding.objectifs.${GOAL_KEY[g]}.nom`)}{#if g === RECOMMENDED_GOAL}<span class="reco">{t('onboarding.conseille')}</span>{/if}</span>
+              <span class="d">{t(`onboarding.objectifs.${GOAL_KEY[g]}.detail`)}</span>
             </span>
-            <span class="n">{g}<span class="sr">{GOAL_UNIT.court}</span></span>
+            <span class="n">{g}<span class="sr">{t('onboarding.xpCourt')}</span></span>
           </label>
         {/each}
       </div>
-      <div class="ob-cta"><button class="btn block" onclick={goalDone}>Continuer</button></div>
+      <div class="ob-cta"><button class="btn block" onclick={goalDone}>{t('onboarding.continuer')}</button></div>
 
     {:else if step === 'o6'}
       <div class="ob-head">
-        <h1>Garder ta progression</h1>
-        <p>Tout reste sur ton téléphone, sans compte. Trois réglages pour ne jamais rien perdre.</p>
+        <h1>{t('onboarding.garderTitre')}</h1>
+        <p>{t('onboarding.garderIntro')}</p>
       </div>
       <div class="checks">
         <div class="row">
           <span class="tick" class:ok={persisted} aria-hidden="true">{#if persisted}✓{/if}</span>
           <div>
-            <span class="t">{persisted ? 'Stockage durable activé' : persisted === false ? 'Stockage durable refusé' : 'Stockage durable…'}</span>
+            <span class="t">{persisted ? t('onboarding.durableOui') : persisted === false ? t('onboarding.durableNon') : t('onboarding.durableAttente')}</span>
             <span class="d">
               {#if persisted === false}
-                Le navigateur l'accorde souvent une fois l'app installée. Exporte une sauvegarde en attendant.
+                {t('onboarding.durableNonDetail')}
               {:else}
-                Android ne videra pas tes données pour faire de la place.
+                {t('onboarding.durableOuiDetail')}
               {/if}
             </span>
             {#if persisted === false}
-              <button class="mini" onclick={async () => (persisted = await requestPersistence())}>Redemander</button>
+              <button class="mini" onclick={async () => (persisted = await requestPersistence())}>{t('onboarding.redemander')}</button>
             {/if}
           </div>
         </div>
         <div class="row">
           <span class="tick" class:ok={exported} aria-hidden="true">{#if exported}✓{/if}</span>
           <div>
-            <span class="t">Sauvegarde exportée</span>
-            <span class="d">Un fichier JSON à garder dans ton Drive ou tes fichiers. Tu pourras le réimporter à tout moment.</span>
-            <button class="mini" onclick={onExport}>{exported ? 'Exporter à nouveau' : 'Exporter maintenant'}</button>
+            <span class="t">{t('onboarding.sauvegardeExportee')}</span>
+            <span class="d">{t('onboarding.sauvegardeDetail')}</span>
+            <button class="mini" onclick={onExport}>{exported ? t('onboarding.exporterNouveau') : t('onboarding.exporterMaintenant')}</button>
           </div>
         </div>
         <div class="row">
           <span class="tick" class:ok={install.installed} aria-hidden="true">{#if install.installed}✓{/if}</span>
           <div>
-            <span class="t">App sur l'écran d'accueil</span>
-            <span class="d">{install.installed ? 'Barza est installée : elle s’ouvre comme une vraie app, même hors ligne.' : 'Pour l’ouvrir comme une vraie app, même hors ligne.'}</span>
-            {#if !install.installed}<button class="mini" onclick={onInstall}>Installer Barza</button>{/if}
+            <span class="t">{t('onboarding.appAccueil')}</span>
+            <span class="d">{install.installed ? t('onboarding.installee') : t('onboarding.pasInstallee')}</span>
+            {#if !install.installed}<button class="mini" onclick={onInstall}>{t('onboarding.installer')}</button>{/if}
             {#if installMsg}<span class="d">{installMsg}</span>{/if}
           </div>
         </div>
       </div>
       <div class="ob-fill"></div>
-      <div class="ob-cta"><button class="btn block" onclick={finish}>C'est parti !</button></div>
+      <div class="ob-cta"><button class="btn block" onclick={finish}>{t('onboarding.cParti')}</button></div>
     {/if}
   </div>
 {/if}
