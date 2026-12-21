@@ -139,6 +139,8 @@ export const reglages = {
   ville: 'Ville du soleil',
   villeAria: 'Ville pour le lever et le coucher du soleil',
   vibrations: 'Vibrations',
+  silencieux: 'Sans écoute ni oral',
+  silencieuxAide: 'Les exercices d’écoute et d’oral sont passés d’office : ni XP, ni cœur perdu, ni série cassée. Les sons de l’app ne changent pas.',
   reduire: 'Réduire les animations',
   themeAutoNote: 'Ivoire de l’aube au crépuscule du soir, Broderie la nuit, calculés sur ton téléphone (sans réseau). Il remplace le thème porté tant qu’il est activé.',
   prononciation: 'Prononciation : voix roumaine de ton téléphone. Elle a l’accent du roumain standard, pas l’accent moldave.',

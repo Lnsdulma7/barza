@@ -5,9 +5,9 @@
   // FR → RO, remise en ordre. Pas de cœur perdu ici (session du jour). Chaque mot raté est noté.
   import { onDestroy } from 'svelte'
   import { chrono } from '../../engine/chrono'
-  import { normalize } from '../../engine/quiz'
+  import { gradeText, normalize } from '../../engine/quiz'
   import type { CardItem } from '../../engine/packs'
-  import { plainLine, type JourEx, type Scene } from '../../engine/jour'
+  import { LISTENING_KINDS, plainLine, type JourEx, type Scene } from '../../engine/jour'
   import { recordJourAnswer } from '../../db/jour-data'
   import { allySprite, speakAlly } from '../voyage/assets'
   import { canSpeak, speakRo, stopSpeech } from '../speech'
@@ -19,14 +19,16 @@
   import Stepper from './Stepper.svelte'
   import Consigne from '../Consigne.svelte'
 
-  let { exercises, items, temps = 3, scene, onend, onquit }: {
+  let { exercises, items, temps = 3, scene, silent = false, onend, onquit }: {
     exercises: JourEx[]
     /** Temps de la barre : 2 = comprendre, 3 = construire. */
     temps?: 2 | 3
     /** Scène à revoir au besoin (temps « comprendre »). */
     scene?: Scene
+    /** Mode silencieux ou « Je ne peux pas écouter » déjà dit : les exercices d'écoute sont écartés d'office. */
+    silent?: boolean
     items: Map<string, CardItem>
-    onend: (r: { missed: Set<string>; right: number; total: number }) => void
+    onend: (r: { missed: Set<string>; right: number; total: number; skipped: Set<string> }) => void
     onquit: () => void
   } = $props()
 
@@ -34,6 +36,13 @@
   let ex = $derived<JourEx | undefined>(exercises[i])
   let picked = $state<number | undefined>(undefined)
   let showScene = $state(false)
+  let typed = $state('')
+  let almost = $state(false)
+  // « Je ne peux pas écouter » : l'exercice est validé sans XP ni cœur, sans toucher à la mémorisation ; l'écoute est écartée pour la suite.
+  // svelte-ignore state_referenced_locally
+  let noListen = silent || !canSpeak()
+  const skipped = new Set<string>()
+  let skippedCount = 0
   let placed = $state<number[]>([])
   let verdict = $state<'juste' | 'faux' | undefined>(undefined)
   const missed = new Set<string>()
@@ -62,7 +71,7 @@
 
 
   function listen(e: JourEx, slow = false) {
-    if (e.kind !== 'ecoute') return
+    if (e.kind !== 'ecoute' && e.kind !== 'dictee') return
     if (e.who && !slow) speakAlly(e.who, e.speak)
     else speakRo(e.speak, { slower: slow })
   }
@@ -73,34 +82,42 @@
     if (!e) return
     picked = undefined
     showScene = false
+    typed = ''
+    almost = false
     placed = []
     verdict = undefined
     left = undefined
     found = []
     wrongPair = null
     pairMiss = false
+    if (noListen && LISTENING_KINDS.includes(e.kind)) { skip(e); return }
     chrono.start()
-    if (e.kind === 'ecoute') setTimeout(() => { if (exercises[i] === e) listen(e) }, 250)
+    if (e.kind === 'ecoute' || e.kind === 'dictee') setTimeout(() => { if (exercises[i] === e) listen(e) }, 250)
   })
 
   let ready = $derived.by(() => {
     if (!ex) return false
     if (ex.kind === 'ordre') return placed.length === ex.tiles.length
     if (ex.kind === 'paires') return false
+    if (ex.kind === 'taper' || ex.kind === 'dictee') return typed.trim().length > 0
     return picked !== undefined
   })
 
   function expected(e: JourEx): string {
     if (e.kind === 'ordre') return e.words.join(' ')
     if (e.kind === 'paires') return ''
+    if (e.kind === 'taper' || e.kind === 'dictee') return e.answer
     return e.choices[e.answerIndex]
   }
-  const EXERCISE: Record<JourEx['kind'], string> = { ecoute: 'qcm-rec', 'qcm-prod': 'qcm-prod', paires: 'qcm-rec', trous: 'trous', ordre: 'ordre', compr: 'qcm-rec' }
+  const EXERCISE: Record<JourEx['kind'], string> = { ecoute: 'qcm-rec', 'qcm-prod': 'qcm-prod', paires: 'qcm-rec', trous: 'trous', ordre: 'ordre', compr: 'qcm-rec', taper: 'taper', dictee: 'taper' }
 
   async function validate() {
     if (!ex || !ready || verdict || ex.kind === 'paires') return
-    const answer = ex.kind === 'ordre' ? placed.map((k) => ex.tiles[k]).join(' ') : ex.choices[picked!]
-    const ok = ex.kind === 'ordre' ? normalize(answer) === normalize(ex.words.join(' ')) : picked === ex.answerIndex
+    const typedKind = ex.kind === 'taper' || ex.kind === 'dictee'
+    const grade = typedKind ? gradeText(typed, ex.accepted) : undefined
+    const answer = typedKind ? typed.trim() : ex.kind === 'ordre' ? placed.map((k) => ex.tiles[k]).join(' ') : ex.choices[picked!]
+    const ok = typedKind ? grade !== 'faux' : ex.kind === 'ordre' ? normalize(answer) === normalize(ex.words.join(' ')) : picked === ex.answerIndex
+    almost = grade === 'presque'
     verdict = ok ? 'juste' : 'faux'
     setTitle(verdict)
     answerFeedback(verdict, title?.tone)
@@ -151,21 +168,34 @@
     }
   }
 
+  /** Exercice d'écoute passé : ni vrai ni faux, rien n'est enregistré ; le mot n'avance pas dans la mémorisation. */
+  function skip(e: JourEx) {
+    noListen = true
+    skippedCount++
+    if (e.kind !== 'paires') skipped.add(e.itemId)
+    chrono.take()
+    next()
+  }
+
   function next() {
     stopSpeech()
-    if (i + 1 >= exercises.length) onend({ missed, right, total: exercises.length })
-    else i += 1
+    if (i + 1 >= exercises.length) {
+      onend({ missed, right, total: exercises.length - skippedCount, skipped: new Set(skipped) })
+    } else i += 1
   }
   onDestroy(stopSpeech)
 
   function onKey(e: KeyboardEvent) {
-    if (e.key === 'Enter') {
+    // Entrée sur un bouton (Écouter, « Je ne peux pas écouter »…) garde son rôle ; elle valide seulement depuis le champ ou la page.
+    const tag = (e.target as HTMLElement | null)?.tagName
+    if (e.key === 'Enter' && (tag === 'INPUT' || tag === 'BODY')) {
       e.preventDefault()
       if (verdict) next()
       else validate()
     }
   }
   const TITLES: Record<JourEx['kind'], () => string> = {
+    taper: () => t('exercices.ecris'), dictee: () => t('exercices.ecoutEcris'),
     ecoute: () => t('exercices.ecouteChoisis'), 'qcm-prod': () => t('exercices.commentDit'), paires: () => t('exercices.associe'), trous: () => t('exercices.complete'), ordre: () => t('exercices.remets'), compr: () => t('exercices.comprends'),
   }
 </script>
@@ -179,7 +209,7 @@
     <Stepper phase={temps} n={i + (verdict ? 1 : 0)} total={exercises.length} onquit={onquit} />
     <Consigne text={ex.kind === 'ecoute' && ex.who ? t('exercices.ecouteEt', { nom: allyShort(ex.who) }) : TITLES[ex.kind]()} />
 
-    {#if ex.kind === 'ecoute'}
+    {#if ex.kind === 'ecoute' || ex.kind === 'dictee'}
       <div class="listen-row">
         {#if ex.who}<img src={allySprite(ex.who, 'parle')} alt="" width="72" height="77" />{/if}
         {#if canSpeak()}
@@ -192,6 +222,8 @@
         {/if}
       </div>
       {#if verdict}<p lang="ro" class="said">{ex.speak}</p>{/if}
+    {:else if ex.kind === 'taper'}
+      <p class="big">{ex.prompt}</p>
     {:else if ex.kind === 'compr'}
       <div class="line">
         <div class="who"><img src={allySprite(ex.who, 'parle')} alt="" width="40" height="43" /><span>{allyShort(ex.who)}</span></div>
@@ -235,6 +267,9 @@
             disabled={found.includes(r) || !!verdict} onclick={() => tapRight(k)}>{ex.pairs[r].fr}</button>
         {/each}
       </div>
+    {:else if ex.kind === 'taper' || ex.kind === 'dictee'}
+      <input class="typed" class:ok={verdict === 'juste'} class:ko={verdict === 'faux'} lang="ro" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="done"
+        aria-label={t('exercices.tape')} placeholder={t('exercices.tape')} bind:value={typed} disabled={!!verdict} />
     {:else if ex.kind === 'ordre'}
       <div class="answer-line">
         {#each placed as k, pos}
@@ -261,6 +296,7 @@
     {#if verdict}
       <div class="feedback {title?.tone ?? verdict}" role="status">
         <span class="v-title" lang={title?.lang}>{verdict === 'faux' && ex.kind === 'paires' ? t('exercices.toutesTrouvees') : (title?.text ?? '')}</span>
+        {#if almost}<span class="small13">{t('exercices.presque')}</span>{/if}
         {#if verdict === 'faux' && ex.kind !== 'paires'}
           <span class="small13">{t('exercices.reponse')} <b lang={ex.kind === 'compr' ? undefined : 'ro'}>{expected(ex)}</b></span>
         {/if}
@@ -270,6 +306,9 @@
         <button class="btn block big-btn" onclick={next}>{t('exercices.continuer')}</button>
       </div>
     {:else if ex.kind !== 'paires'}
+      {#if ex.kind === 'ecoute' || ex.kind === 'dictee'}
+        <button class="skip" onclick={() => skip(ex!)}>{t('exercices.nePeuxEcouter')}</button>
+      {/if}
       <button class="btn block big-btn" disabled={!ready} onclick={validate}>{t('exercices.valider')}</button>
     {/if}
   </section>
@@ -293,6 +332,12 @@
   .bubble { flex: 1; margin: 0; background: var(--surface-2); border: 0; border-radius: 10px; padding: 10px 12px; font-size: 17px; line-height: 1.5; }
   .hole { display: inline-block; min-width: 72px; border-bottom: 2px solid var(--ocre); color: var(--ocre); font-weight: 700; text-align: center; }
   .tr { margin: 0 0 0 60px; }
+  .typed::placeholder { color: var(--text-2); }
+  .skip { min-height: 56px; background: transparent; color: var(--text-2); border: 1px solid color-mix(in srgb, var(--text) 40%, transparent); border-radius: 999px; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
+  .typed { width: 100%; min-height: 56px; padding: 12px 16px; background: var(--surface); color: var(--text); border: 1px solid color-mix(in srgb, var(--text) 45%, transparent); border-radius: 20px; font: inherit; font-size: 18px; font-weight: 600; box-sizing: border-box; }
+  .typed:focus-visible { outline: 2px solid var(--ocre); outline-offset: 2px; }
+  .typed.ok { border-color: var(--juste); }
+  .typed.ko { border-color: var(--accent-soft); }
   .link-scene { align-self: flex-start; min-height: 44px; background: none; border: 0; padding: 0 4px; color: var(--ocre); font: inherit; font-size: 14px; font-weight: 700; text-decoration: underline; cursor: pointer; }
   .scene-ref { margin: 0; padding: 10px 12px; list-style: none; display: flex; flex-direction: column; gap: 6px; background: var(--surface); border-radius: 12px; font-size: 14px; line-height: 1.4; }
   .scene-ref b { color: var(--text-2); font-weight: 600; }

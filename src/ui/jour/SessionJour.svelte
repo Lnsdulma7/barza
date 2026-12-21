@@ -38,6 +38,10 @@
   /** Résultat du temps « comprendre », ajouté à celui des exercices. */
   let compr = $state({ missed: new Set<string>(), right: 0, total: 0 })
   let retention = 0.9
+  /** Mode silencieux (réglage) ou « Je ne peux pas écouter » dit pendant la session : l'écoute est écartée jusqu'au bilan. */
+  let noListen = $state(false)
+  /** Mots dont l'exercice d'écoute a été passé : ils n'avancent pas dans la mémorisation (la carte revient plus tard). */
+  let skippedWords = $state<string[]>([])
   const since = new Date()
   startJour(since)
   const t0 = Date.now()
@@ -57,6 +61,7 @@
     plan = p
     items = ctx.items
     retention = ctx.settings.retention
+    noListen = ctx.settings.silent === true
     const fresh = p.fresh.map((id) => ctx.items.get(id)).filter((x): x is CardItem => !!x)
     exercises = buildJourExercises(fresh, [...ctx.items.values()], seededRng(Date.now()), p.scene)
     comprehension = p.scene ? buildComprehension(p.scene, p.fresh, seededRng(Date.now() + 2)) : []
@@ -64,7 +69,8 @@
     if (ids.length >= JEU_MIN) {
       const rng = seededRng(Date.now() + 1)
       const vend = buildVendange(ids, ctx.items, rng)
-      jeuKind = pickJeu(dayKey(new Date()), vend.length >= JEU_MIN)
+      // La vendange se joue à l'oreille : en mode silencieux, on garde seulement « Rejouer la scène ».
+      jeuKind = noListen ? 'trous' : pickJeu(dayKey(new Date()), vend.length >= JEU_MIN)
       vendangeRounds = vend
       trousRounds = buildTrous(ids, ctx.items, [...ctx.items.values()], SCENES, rng)
       phase = 'jeu'
@@ -88,7 +94,8 @@
 
   /** Cartes de la fin : les mots du jour et les mots ratés au jeu du début. */
   function afterExercises(): Phase {
-    const ids = [...(plan?.fresh ?? []), ...jeu.failed].map((id) => cardId(id, 'rec'))
+    // Un mot dont l'écoute a été passée n'avance pas (sa carte revient plus tard), sauf s'il a été raté dans un autre exercice.
+    const ids = [...(plan?.fresh.filter((id) => !skippedWords.includes(id) || ex.missed.has(id)) ?? []), ...jeu.failed].map((id) => cardId(id, 'rec'))
     cartesIds = [...new Set(ids)]
     return cartesIds.length ? 'cartes' : 'bilan'
   }
@@ -103,7 +110,9 @@
     phase = 'exercices'
   }
 
-  async function finish(r0: { missed: Set<string>; right: number; total: number }) {
+  async function finish(r0: { missed: Set<string>; right: number; total: number; skipped: Set<string> }) {
+    skippedWords = [...r0.skipped]
+    if (r0.skipped.size) noListen = true
     const r = { missed: new Set([...compr.missed, ...r0.missed]), right: compr.right + r0.right, total: compr.total + r0.total }
     ex = r
     if (plan) {
@@ -143,11 +152,11 @@
 {:else if phase === 'scene' && plan?.scene}
   <Scene scene={plan.scene} fresh={plan.fresh} {items} onnext={() => (phase = comprehension.length ? 'comprendre' : 'exercices')} onquit={quit} />
 {:else if phase === 'ecoute' && plan?.scene}
-  <Ecouter scene={plan.scene} onnext={() => (phase = 'scene')} onskip={() => (phase = 'scene')} onquit={quit} />
+  <Ecouter scene={plan.scene} silent={noListen} onnext={() => (phase = 'scene')} onskip={() => { noListen = true; phase = 'scene' }} onquit={quit} />
 {:else if phase === 'comprendre'}
   <Exercices exercises={comprehension} {items} temps={2} scene={plan?.scene} onend={endCompr} onquit={quit} />
 {:else if phase === 'exercices'}
-  <Exercices {exercises} {items} onend={finish} onquit={quit} />
+  <Exercices {exercises} {items} silent={noListen} onend={finish} onquit={quit} />
 {:else if phase === 'cartes'}
   <Session jour={{ ids: cartesIds, onend: (r) => { warm = r; toBilan() }, onquit: quit }} />
 {:else if phase === 'bilan'}
