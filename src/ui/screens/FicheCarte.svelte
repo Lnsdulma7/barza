@@ -33,7 +33,7 @@
       status: d.cards.length ? itemStatus(d.cards, now) : undefined,
       history,
       twoWays: history.some((h) => h.kind === 'review' && h.direction === 'prod') || d.cards.some((c) => c.direction === 'prod'),
-      hasFrRo: d.cards.some((c) => c.direction === 'prod'),
+      hasProd: d.cards.some((c) => c.direction === 'prod'),
       suspended,
       next: suspended ? 'suspendue' : !next ? 'pas encore vue' : isDue({ due: next } as never, now) ? "aujourd'hui" : `dans ${formatInterval(now, next)}`,
     } as const
@@ -181,7 +181,7 @@
     <h1 id="reset-title">Réinitialiser « <span lang="ro">{view.item.ro}</span> » ?</h1>
     <p class="muted">
       La carte redevient nouvelle : sa progression repart de zéro.
-      {#if view.hasFrRo}Le sens FR → RO est retiré et se redébloquera plus tard.{/if}
+      {#if view.hasProd}Le sens FR → RO est retiré et se redébloquera plus tard.{/if}
       L'historique reste visible.
     </p>
     <!-- svelte-ignore a11y_autofocus -->

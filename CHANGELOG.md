@@ -7,7 +7,11 @@ Storklang v1, étape 1 : la sauvegarde passe au schéma 3, neutre en langue (rie
 - Les cartes ne portent plus la langue dans leur nom : `#ro-fr` devient `#rec` (comprendre) et `#fr-ro` devient `#prod` (produire) ; idem pour les QCM (`qcm-rec`, `qcm-prod`). Choix de Léo : « grand ménage maintenant »
 - Les réglages notent la langue apprise (`ro`) et celle de l'interface (`fr`) ; la voix choisie est rangée par langue
 - Mise à niveau de la base « tout ou rien », avec une copie de sécurité des données d'avant gardée sur le téléphone ; une sauvegarde exportée d'une ancienne version s'importe toujours (migration 2 → 3)
-- Test d'équivalence : sur une sauvegarde réaliste (90 cartes, 267 révisions), XP, série, cartes, file du jour et statistiques sont identiques avant et après ; test de panne : une erreur en cours de route laisse la base intacte
+- Rattrapage pendant 30 jours : si un onglet resté sur l'ancienne version écrit encore avec les anciens noms, l'ouverture suivante les convertit (en gardant la version la plus avancée d'une carte en double) ; la copie de sécurité est supprimée au bout de 30 jours
+- Une version plus récente ouverte ailleurs fait recharger l'onglet (plus jamais de code périmé qui écrit dans la base) ; le service worker ne lance jamais la mise à niveau lui-même
+- Une session mise en pause avant la mise à jour reprend avec les nouveaux noms (ses réponses rapportent bien de l'XP)
+- Écran de secours « Mise à jour impossible » (seulement si la conversion échoue) : tes données restent intactes et un bouton permet de les exporter
+- Tests : équivalence sur une sauvegarde réaliste (90 cartes, 267 révisions, 54 réponses de quiz, 20 erreurs) dont la photo a été prise par le code d'avant : XP, série, cartes, file du jour, statistiques, erreurs identiques ; panne en cours de route sans effet ; onglet périmé rattrapé ; export de secours réimportable. Relecture par un agent senior faite, ses remarques corrigées
 
 ## 0.66.1 — 2026-12-21
 

@@ -6,10 +6,20 @@ export interface Paused<T = unknown> { route: string; question: number; at: numb
 export function savePaused<T>(p: Omit<Paused<T>, 'at'>) {
   localStorage.setItem(KEY, JSON.stringify({ ...p, at: Date.now() }))
 }
+/**
+ * Une session mise en pause avant la v0.67 (schéma 3) porte les anciens noms de sens et d'exercices :
+ * on les rend neutres à la lecture, sinon ses réponses ne rapporteraient pas d'XP.
+ */
+function neutralNames(raw: string): string {
+  return raw
+    .replaceAll('"qcm-ro-fr"', '"qcm-rec"').replaceAll('"qcm-fr-ro"', '"qcm-prod"')
+    .replaceAll('"ro-fr"', '"rec"').replaceAll('"fr-ro"', '"prod"')
+    .replaceAll('#ro-fr"', '#rec"').replaceAll('#fr-ro"', '#prod"')
+}
 export function readPaused<T = unknown>(): Paused<T> | undefined {
   try {
     const raw = localStorage.getItem(KEY)
-    return raw ? (JSON.parse(raw) as Paused<T>) : undefined
+    return raw ? (JSON.parse(neutralNames(raw)) as Paused<T>) : undefined
   } catch {
     return undefined
   }

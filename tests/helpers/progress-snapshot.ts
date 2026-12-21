@@ -11,7 +11,13 @@ import { itemHistory, buildRows, nextDue } from '../../src/engine/cards-list'
 import { plannedByDay } from '../../src/engine/calendar'
 import type { Pack } from '../../src/engine/content-types'
 
-const sens = (d: string) => (d === 'ro-fr' || d === 'rec' ? 'rec' : 'prod')
+function sens(d: string): 'rec' | 'prod' {
+  if (d === 'ro-fr' || d === 'rec') return 'rec'
+  if (d === 'fr-ro' || d === 'prod') return 'prod'
+  throw new Error(`Sens de carte inconnu : ${d}`)
+}
+const EXERCICES: Record<string, string> = { 'qcm-ro-fr': 'qcm-rec', 'qcm-fr-ro': 'qcm-prod' }
+const neutralEx = (x: string) => x.split('|').map((p) => EXERCICES[p] ?? p).join('|')
 const neutralId = (id: string) => {
   const i = id.lastIndexOf('#')
   return `${id.slice(0, i)}#${sens(id.slice(i + 1))}`
@@ -52,5 +58,7 @@ export async function progressSnapshot(base: BarzaDB, packs: Pack[], now: Date) 
       itemHistory(cards.filter((c) => c.itemId === id), log.filter((l) => l.cardId.startsWith(`${id}#`))).map((h) =>
         h.kind === 'review' ? { ...h, direction: sens(h.direction), at: h.at.toISOString() } : { ...h, at: h.at.toISOString() })),
     nextDue: nextDue(cards)?.toISOString(),
+    errors: (await base.errors.toArray()).map((e) => ({ ...e, id: neutralEx(e.id), kind: neutralEx(e.kind), lastAt: e.lastAt.toISOString() })).sort((a, b) => a.id.localeCompare(b.id)),
+    attempts: (await base.attempts.orderBy('at').toArray()).map((a) => `${a.itemId}|${neutralEx(a.exercise)}|${a.correct}`),
   }
 }

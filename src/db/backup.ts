@@ -49,12 +49,12 @@ function mapDates(value: unknown, toDate: boolean): unknown {
 
 export async function buildBackup(
   data: BackupData,
-  opts: { appVersion: string; reason?: BackupFile['reason']; now?: Date },
+  opts: { appVersion: string; reason?: BackupFile['reason']; now?: Date; schemaVersion?: number },
 ): Promise<BackupFile> {
   const json = mapDates(data, false) as BackupData
   return {
     app: 'barza',
-    schemaVersion: CURRENT_SCHEMA_VERSION,
+    schemaVersion: opts.schemaVersion ?? CURRENT_SCHEMA_VERSION,
     appVersion: opts.appVersion,
     exportedAt: (opts.now ?? new Date()).toISOString(),
     reason: opts.reason ?? 'manual',

@@ -19,9 +19,16 @@ import App from './App.svelte'
 import './ui/install.svelte'
 import { markOpenedToday } from './ui/reminders'
 
-const app = mount(App, { target: document.getElementById('app')! })
+import { db } from './db/db'
+import { showUpgradeFailure } from './ui/upgrade-failure'
 
-export default app
+// La base est ouverte (et mise à niveau si besoin) avant l'app : si la mise à niveau échoue,
+// un écran de secours permet d'exporter ses données au lieu d'une page blanche.
+const target = document.getElementById('app')!
+db.open().then(
+  () => mount(App, { target }),
+  (err) => showUpgradeFailure(target, err),
+)
 
 // Rappels discrets : noter l'ouverture du jour (aucun rappel ce jour-là) et effacer un rappel affiché.
 markOpenedToday().catch(() => undefined)

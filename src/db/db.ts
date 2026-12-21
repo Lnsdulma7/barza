@@ -7,6 +7,7 @@ import type { PlacementResult } from '../engine/placement'
 import type { Skill } from '../engine/skills'
 import type { LangCode } from '../engine/langs'
 import { attemptToV3, cardToV3, errorToV3, reviewToV3, settingsToV3 } from './migrations'
+import { repairLegacyNames, SAFETY_COPY_ID } from './repair-v3'
 
 export interface InstalledPack {
   id: string
@@ -201,7 +202,7 @@ export class BarzaDB extends Dexie {
     this.version(3).stores({ copies: 'id' }).upgrade(async (tx) => {
       const data: Record<string, unknown[]> = {}
       for (const t of COPIED_TABLES) data[t] = await tx.table(t).toArray()
-      await tx.table('copies').put({ id: 'avant-schema-3', at: new Date(), schemaVersion: 2, data })
+      await tx.table('copies').put({ id: SAFETY_COPY_ID, at: new Date(), schemaVersion: 2, data })
       // Clés primaires changées (cartes, erreurs) : on vide puis on réécrit.
       await tx.table('cards').clear()
       await tx.table('cards').bulkAdd(data.cards.map((r) => cardToV3(r as Record<string, unknown>)))
@@ -214,6 +215,17 @@ export class BarzaDB extends Dexie {
         for (const k of Object.keys(r)) if (!(k in next)) delete r[k]
         Object.assign(r, next)
       })
+    })
+    // Rattrapage des anciens noms écrits par un onglet resté sur l'ancienne version (voir repair-v3.ts).
+    this.on('ready', (vip) =>
+      vip.transaction('rw', ['copies', 'cards', 'reviewLog', 'attempts', 'errors', 'settings'], (tx) => repairLegacyNames(tx))
+        .catch((err) => console.error('Rattrapage du schéma 3 impossible', err)))
+    // Une version plus récente de l'app ouvre la base dans un autre onglet : on lâche la base et on
+    // recharge, pour ne jamais écrire avec du code périmé (le service worker, lui, s'arrête seulement).
+    this.on('versionchange', () => {
+      this.close({ disableAutoOpen: true })
+      if (typeof window !== 'undefined') window.location.reload()
+      return false
     })
   }
 }

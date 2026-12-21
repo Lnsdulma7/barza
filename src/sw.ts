@@ -6,6 +6,7 @@
 //    Aucun appel réseau.
 import { cleanupOutdatedCaches, createHandlerBoundToURL, precacheAndRoute } from 'workbox-precaching'
 import { NavigationRoute, registerRoute } from 'workbox-routing'
+import Dexie from 'dexie'
 import { BarzaDB } from './db/db'
 import { indexItems } from './engine/packs'
 import { countDue, decideReminder, localDay, REMINDER_TAG } from './engine/reminders'
@@ -20,7 +21,25 @@ self.addEventListener('message', (event) => {
   if (event.data?.type === 'SKIP_WAITING') self.skipWaiting()
 })
 
+/**
+ * Version de la base telle qu'elle est, sans la mettre à niveau (0 si elle n'existe pas).
+ * Une mise à niveau qui transforme les données se fait dans l'app, pas dans un réveil du service worker
+ * que le navigateur peut couper à tout moment.
+ */
+async function storedVersion(): Promise<number> {
+  const probe = new Dexie('barza')
+  try {
+    await probe.open()
+    return probe.verno
+  } catch {
+    return 0
+  } finally {
+    probe.close()
+  }
+}
+
 async function maybeRemind(): Promise<void> {
+  if ((await storedVersion()) < 3) return
   const db = new BarzaDB()
   try {
     const now = new Date()
