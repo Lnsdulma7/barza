@@ -1,6 +1,7 @@
 <script lang="ts">
   // Accueil, entre « Ta garde-robe » et « Prochaine fête » : l'étagère des trophées (S1, CHOISIE par Léo le 2026-12-19).
   // Les 5 dernières médailles gagnées, le compte par métal, et le prochain palier le plus proche avec sa jauge.
+  import { t } from '../../i18n'
   import { mesure, palier, TROPHEES } from '../../db/trophees-data'
   import { objectif, PALIER_FR } from '../../engine/trophees'
   import { reveal } from '../reveal'
@@ -18,7 +19,7 @@
 </script>
 
 {#if $st}
-  <span class="lab" use:reveal>Salle des trophées</span>
+  <span class="lab" use:reveal>{t('etagere.titre')}</span>
   <a class="card shelf" use:reveal href="#/accueil/trophees">
     <span class="row-m">
       {#if recent.length}
@@ -29,19 +30,19 @@
     </span>
     <Planche />
     <span class="row">
-      <span class="k"><b>{won.length} trophée{won.length > 1 ? 's' : ''}</b> <span class="muted">sur {BASE.length}</span></span>
+      <span class="k"><b>{t('etagere.nb', { n: won.length })}</b> <span class="muted">{t('etagere.sur', { n: BASE.length })}</span></span>
       <span class="dots">
-        {#each counts as c, k}<span class="d"><i class="dot p{3 - k}" aria-hidden="true"></i><span class="sr">{PALIER_FR[3 - k]} :</span> {c}</span>{/each}
+        {#each counts as c, k}<span class="d"><i class="dot p{3 - k}" aria-hidden="true"></i><span class="sr">{t('etagere.palier', { nom: PALIER_FR[3 - k] })}</span> {c}</span>{/each}
       </span>
     </span>
     {#if goal}
       <span class="goal">
-        <b>Prochain : {goal.def.nom} en {PALIER_FR[goal.info.palier].toLowerCase()}</b>
-        <span class="muted">{goal.info.manqueParfait ? 'il manque une victoire sans faute' : `${goal.info.n} victoire${goal.info.n > 1 ? 's' : ''} sur ${goal.info.seuil}`}</span>
+        <b>{t('etagere.prochain', { nom: goal.def.nom, palier: PALIER_FR[goal.info.palier].toLowerCase() })}</b>
+        <span class="muted">{goal.info.manqueParfait ? t('etagere.manqueParfait') : t('etagere.victoires', { n: goal.info.n, seuil: goal.info.seuil })}</span>
         <span class="bar p{goal.info.palier}"><i style="width:{Math.min(100, (goal.info.n / goal.info.seuil) * 100)}%"></i></span>
       </span>
     {:else if !recent.length}
-      <span class="muted s13">Bats un boss ou gagne un jeu pour ta première médaille.</span>
+      <span class="muted s13">{t('etagere.premiere')}</span>
     {/if}
   </a>
 {/if}
