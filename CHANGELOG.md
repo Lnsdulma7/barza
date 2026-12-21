@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.66.0 — 2026-12-21
+
+Accueil : les scènes tournent à chaque ouverture de l'app (demande de Léo).
+
+- À chaque ouverture (ou retour au premier plan après 10 min d'absence), on passe à la scène suivante parmi celles valables pour la saison et le moment de la journée ; jamais deux fois de suite la même quand il y en a plusieurs
+- Hiver, aube, jour et crépuscule : le feu (nouvelles variantes aube, jour et crépuscule), le renard et le nid, l'étang gelé (la version de jour sert aussi à l'aube et au crépuscule)
+- Hiver, nuit : l'étang gelé de nuit et le feu de nuit
+- Été, jour et nuit : la plage (crabe, coquillages, vagues), avec le feu
+- Printemps (aube, jour, crépuscule) : l'étang sous la pluie, avec le feu ; automne : le feu
+- Pas de météo : le téléphone ne la donne pas hors ligne, et l'app n'appelle aucun service pour ça ; l'étang sous la pluie est donc simplement dans la rotation du printemps
+- Une seule scène est chargée (environ 50 Ko compressés pour une scène vectorielle) ; la table de rotation est dans `src/engine/scene-rotation.ts` (une ligne par nouvelle scène), testée
+- Zone tactile de Barza et petite phrase propres à chaque scène
+- La scène du feu (retirée en 0.65.1) revient, mais seulement comme une des scènes de la rotation
+
 ## 0.65.2 — 2026-12-21
 
 Accueil : la phrase de Barza tient sur une ligne.

@@ -1,0 +1,30 @@
+/* Scène du feu en trois-quarts (v0.65) : générée par scene-feu/src/app-build.py (projet), ne pas éditer à la main. */
+.q-sc{position:relative;aspect-ratio:260/182;overflow:hidden;contain:paint}
+.q-sc>*{position:absolute}.q-sc .ast,.q-sc .q-ly{inset:0;width:100%;height:100%}
+.q-pk,.q-bz,.q-hd,.q-lw,.q-fl,.q-fk{inset:0;position:absolute}.q-pc{position:absolute;display:block}
+.q-sc .ast .orays{animation:qray 60s linear infinite}.q-sc .ast .tw{animation:qtw 3s ease-in-out infinite alternate}
+@keyframes qray{to{transform:rotate(360deg)}}@keyframes qtw{to{opacity:.35}}
+.q-bz{animation:qbz 12s infinite}
+@keyframes qbz{0%,46.6%{transform:none}48%{transform:rotate(-3deg)}49.5%{transform:rotate(3deg)}51%{transform:rotate(-2.5deg)}52.5%{transform:rotate(2deg)}54.2%,60%{transform:none}
+ 68%,76%{transform:rotate(-5deg) translateY(.4%)}81.7%,82.5%{transform:none}85%{transform:translateY(-3%) rotate(1deg)}87.5%,100%{transform:none}}
+.q-hd{animation:qhd 12s infinite}
+@keyframes qhd{0%,11.7%{transform:none}18%,22%{transform:rotate(-14deg)}26.7%,46.6%{transform:none}48%{transform:rotate(6deg)}49.5%{transform:rotate(-6deg)}51%{transform:rotate(5deg)}52.5%{transform:rotate(-4deg)}54.2%,60%{transform:none}
+ 68%{transform:rotate(-12deg)}72%{transform:rotate(-9deg)}76%{transform:rotate(-12deg)}81.7%,82.5%{transform:none}85%{transform:rotate(-6deg)}88%,100%{transform:none}}
+.q-hc{opacity:0;animation:qbl 12s step-end infinite}
+@keyframes qbl{0%{opacity:0}8.3%{opacity:1}9.6%{opacity:0}40%{opacity:1}41.3%{opacity:0}76.7%{opacity:1}78%{opacity:0}97%{opacity:1}98.3%{opacity:0}}
+.q-lw{animation:12s linear infinite;opacity:0}
+.q-fl{animation:qfl 12s ease-in-out infinite}.q-fk{animation:qfk .5s ease-in-out infinite alternate}
+@keyframes qfl{0%,46%{transform:none}52%{transform:scale(1.05,1.1)}60%,81%{transform:none}84%{transform:scale(1.06,1.14)}91%,100%{transform:none}}
+@keyframes qfk{to{transform:scale(.95,1.07)}}
+.q-f0,.q-f1,.q-f2{opacity:0;animation:qff .42s step-end infinite}.q-f1{animation-delay:-.14s}.q-f2{animation-delay:-.28s}
+@keyframes qff{0%{opacity:1}33.3%,100%{opacity:0}}
+.q-gl{width:26%;aspect-ratio:1.6;translate:-50% -50%;border-radius:50%;background:radial-gradient(closest-side,#ffc06a99,#ff9a4a33 60%,#ff8a3a00);mix-blend-mode:screen;animation:qgw 1.6s ease-in-out infinite alternate}
+@keyframes qgw{to{opacity:.7;transform:scale(.94)}}
+.q-sp,.q-sb{width:.7%;aspect-ratio:1;border-radius:50%;background:#ffd36a;box-shadow:0 0 3px #ffb040}
+.q-sp{animation:qsp 2.4s linear infinite}@keyframes qsp{from{transform:none;opacity:1}to{transform:translate(var(--dx),-1500%);opacity:0}}
+.q-sb{opacity:0;animation:qsb 12s ease-out infinite}
+@keyframes qsb{0%,82.9%{opacity:0;transform:none}83%{opacity:1;transform:none}95%{opacity:0;transform:translate(var(--dx),var(--dy))}100%{opacity:0}}
+.q-pt{top:-6%;aspect-ratio:1;animation-name:qfall;animation-timing-function:linear;animation-iteration-count:infinite}.q-pt svg{display:block;width:100%;height:100%}
+@keyframes qfall{from{transform:translate(0,0) rotate(0)}50%{transform:translate(var(--sw),1850%) rotate(200deg)}to{transform:translate(0,3700%) rotate(400deg)}}
+@media(prefers-reduced-motion:reduce){.q-sc *{animation:none!important}.q-hc,.q-lw,.q-sb{opacity:0!important}.q-f0{opacity:1!important}}
+:root.reduce-motion .q-sc *{animation:none!important}:root.reduce-motion .q-hc,:root.reduce-motion .q-lw,:root.reduce-motion .q-sb{opacity:0!important}:root.reduce-motion .q-f0{opacity:1!important}

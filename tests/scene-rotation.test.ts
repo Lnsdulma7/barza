@@ -1,0 +1,59 @@
+import { describe, expect, it } from 'vitest'
+import { SCENES, fichierScene, sceneSuivante, scenesValables, type SceneId } from '../src/engine/scene-rotation'
+import type { Moment } from '../src/engine/moment'
+import type { Saison } from '../src/engine/saison'
+
+const SAISONS: Saison[] = ['printemps', 'ete', 'automne', 'hiver']
+const MOMENTS: Moment[] = ['aube', 'jour', 'soir', 'nuit']
+
+describe('rotation des scènes de l’accueil', () => {
+  it('chaque saison et chaque moment ont au moins une scène (le feu)', () => {
+    for (const s of SAISONS) for (const m of MOMENTS) expect(scenesValables(s, m)).toContain('feu')
+  })
+
+  it('hiver de jour : renard, feu et étang gelé ; hiver de nuit : étang gelé et feu', () => {
+    for (const m of ['aube', 'jour', 'soir'] as Moment[]) expect(scenesValables('hiver', m)).toEqual(['feu', 'renard', 'etang-gele'])
+    expect(scenesValables('hiver', 'nuit')).toEqual(['feu', 'etang-gele'])
+  })
+
+  it('l’été a la plage jour et nuit, le printemps l’étang sous la pluie', () => {
+    for (const m of MOMENTS) expect(scenesValables('ete', m)).toContain('plage')
+    expect(scenesValables('printemps', 'jour')).toContain('etang-pluie')
+    expect(scenesValables('automne', 'jour')).toEqual(['feu'])
+  })
+
+  it('tourne dans l’ordre sans jamais répéter la même scène quand il y en a plusieurs', () => {
+    let derniere: SceneId | null = null
+    const vues: SceneId[] = []
+    for (let i = 0; i < 6; i++) {
+      derniere = sceneSuivante('hiver', 'jour', derniere)
+      vues.push(derniere)
+    }
+    expect(vues).toEqual(['feu', 'renard', 'etang-gele', 'feu', 'renard', 'etang-gele'])
+  })
+
+  it('saute les scènes qui ne sont pas valables au moment courant', () => {
+    expect(sceneSuivante('hiver', 'nuit', 'feu')).toBe('etang-gele')
+    expect(sceneSuivante('hiver', 'nuit', 'renard')).toBe('etang-gele')
+    expect(sceneSuivante('hiver', 'nuit', 'etang-gele')).toBe('feu')
+  })
+
+  it('une scène seule reste la même ; une dernière scène inconnue repart du début', () => {
+    expect(sceneSuivante('automne', 'jour', 'feu')).toBe('feu')
+    expect(sceneSuivante('hiver', 'jour', 'n’importe quoi')).toBe('feu')
+    expect(sceneSuivante('hiver', 'jour', null)).toBe('feu')
+  })
+
+  it('les fichiers des variantes suivent le moment', () => {
+    expect(fichierScene('feu', 'hiver', 'soir')).toBe('hiver-soir')
+    expect(fichierScene('feu', 'ete', 'nuit')).toBe('ete-jour')
+    expect(fichierScene('etang-gele', 'hiver', 'nuit')).toBe('etang-gele-nuit')
+    expect(fichierScene('etang-gele', 'hiver', 'aube')).toBe('etang-gele')
+    expect(fichierScene('plage', 'ete', 'nuit')).toBe('plage-nuit')
+    expect(fichierScene('renard', 'hiver', 'jour')).toBe('renard')
+  })
+
+  it('table sans doublon d’identifiant', () => {
+    expect(new Set(SCENES.map((d) => d.id)).size).toBe(SCENES.length)
+  })
+})
