@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../../i18n'
   import SonIcone from '../SonIcone.svelte'
   // D1 · D2 · Dialogue de défi (v0.17) : 3 bulles très courtes entre le boss et Barza, avant chaque combat.
   // Plein écran, « Passer » à tout moment ; le super boss a un fond doré, les boss d'Apprendre un fond rouge brun.
@@ -12,8 +13,8 @@
   } = $props()
 </script>
 
-<div class="defi" class:sup role="dialog" aria-modal="true" aria-label="Défi de {name}">
-  <div class="top"><span class="kick">{kicker}</span><button class="skip" onclick={onskip ?? onstart}>Passer ›</button></div>
+<div class="defi" class:sup role="dialog" aria-modal="true" aria-label={t('defiDialogue.aria', { nom: name })}>
+  <div class="top"><span class="kick">{kicker}</span><button class="skip" onclick={onskip ?? onstart}>{t('defiDialogue.passer')}</button></div>
   <div class="boss">
     <div class="halo" aria-hidden="true"></div>
     <img class="px bob" src={bossSprite(bossId, 'defi')} alt={name} width={sup ? 170 : 150} height={sup ? 182 : 161} />
@@ -26,7 +27,7 @@
         <span class="who">{b.who === 'boss' ? name : 'Barza'}</span>
         <span lang="ro" class="ro">{b.ro}</span>
         <span class="fr">{b.fr}</span>
-        <button class="ear" aria-label="Écouter" onclick={() => speakRo(b.ro)}>
+        <button class="ear" aria-label={t('defiDialogue.ecouter')} onclick={() => speakRo(b.ro)}>
           <SonIcone size={16} />
         </button>
       </div>
@@ -35,7 +36,7 @@
   <div class="grow"></div>
   <div class="foot">
     <div class="barza"><Cigogne humeur={sup ? 'fiere' : 'surprise'} taille={92} /></div>
-    <button class="btn block go braise" onclick={onstart}>Au combat !</button>
+    <button class="btn block go braise" onclick={onstart}>{t('defiDialogue.auCombat')}</button>
   </div>
 </div>
 

@@ -1,5 +1,6 @@
 <script lang="ts">
   // B2 · Boss vaincu (butin) et B3 · boss raté (À retenir), lot 15. La cigogne est triste seulement ici (boss raté).
+  import { t } from '../../i18n'
   import { onMount } from 'svelte'
   import Cigogne from '../Cigogne.svelte'
   import { objetIcon } from '../coeurs/store'
@@ -44,15 +45,15 @@
   <div class="top">
     <div class="duo">
       {#if won}
-        <img class="px" src={bossSprite(boss.id, 'vaincu')} alt="{boss.name}, vaincu" width="110" height="118" />
+        <img class="px" src={bossSprite(boss.id, 'vaincu')} alt={t('bossFin.vaincuAlt', { nom: boss.name })} width="110" height="118" />
         <Cigogne humeur="fiere" taille={96} />
       {:else}
         <Cigogne humeur="triste" taille={96} />
-        <img class="px" src={bossSprite(boss.id, 'moqueur')} alt="{boss.name}, moqueur" width="110" height="118" />
+        <img class="px" src={bossSprite(boss.id, 'moqueur')} alt={t('bossFin.moqueurAlt', { nom: boss.name })} width="110" height="118" />
       {/if}
     </div>
-    <span class="kicker">{won ? `Boss vaincu · ${boss.stageName}` : `Boss · ${boss.stageName}`}</span>
-    <h1>{won ? `${boss.name} s’incline !` : `${boss.name} gagne cette manche`}</h1>
+    <span class="kicker">{won ? t('bossFin.kickerVaincu', { etape: boss.stageName }) : t('bossFin.kicker', { etape: boss.stageName })}</span>
+    <h1>{won ? t('bossFin.sIncline', { nom: boss.name }) : t('bossFin.gagne', { nom: boss.name })}</h1>
     {#if won}<span lang="ro" class="muted s15">„{boss.win.ro}”</span>{/if}
     <span class="muted s14">{sub}</span>
   </div>
@@ -61,39 +62,39 @@
 
   {#if won}
     <div class="card loot">
-      <span class="label">Butin</span>
+      <span class="label">{t('bossFin.butin')}</span>
       {#if !loot}
         <span class="muted s13">…</span>
       {:else if loot.chest}
-        <div class="li"><img class="px" src={objetIcon('coffre')} alt="" width="36" height="36" /><span class="t"><b>Coffre de {boss.stageName}</b><span class="muted s13">Première victoire contre {boss.name}</span></span></div>
-        <div class="li"><span class="leu"><Leu size={30} /></span><span class="t"><b>+{loot.lei} lei</b><span class="muted s13">Bonus de boss, une fois</span></span></div>
+        <div class="li"><img class="px" src={objetIcon('coffre')} alt="" width="36" height="36" /><span class="t"><b>{t('bossFin.coffre', { etape: boss.stageName })}</b><span class="muted s13">{t('bossFin.premiereVictoire', { nom: boss.name })}</span></span></div>
+        <div class="li"><span class="leu"><Leu size={30} /></span><span class="t"><b>{t('bossFin.leiBonus', { lei: loot.lei })}</b><span class="muted s13">{t('bossFin.bonusBoss')}</span></span></div>
       {:else if loot.objet}
-        <div class="li"><img class="px" src={objetIcon(loot.objet)} alt="" width="36" height="36" /><span class="t"><b>{OBJETS[loot.objet].nom}</b><span class="muted s13">{boss.name} l’a lâché. Rangé dans ton sac.</span></span></div>
+        <div class="li"><img class="px" src={objetIcon(loot.objet)} alt="" width="36" height="36" /><span class="t"><b>{OBJETS[loot.objet].nom}</b><span class="muted s13">{t('bossFin.lache', { nom: boss.name })}</span></span></div>
       {:else}
-        <span class="muted s13">Pas d’objet cette fois (1 chance sur 3, une fois par jour). La victoire compte quand même pour ta note et ton XP.</span>
+        <span class="muted s13">{t('bossFin.pasObjet')}</span>
       {/if}
     </div>
     {#if ups}{#await ups then list}<TropheeGagne ups={list} />{/await}{/if}
   {:else}
     <div class="card ret">
-      <span class="label">À retenir</span>
+      <span class="label">{t('bossFin.aRetenir')}</span>
       {#each retenir as r, k (k)}
         <span><b lang="ro">{r.ro}</b> <span class="muted">· {r.note}</span></span>
       {/each}
-      <span class="muted s12">Tes erreurs repartent dans les révisions. Retente quand tu veux, avec au moins 1 cœur.</span>
+      <span class="muted s12">{t('bossFin.repartent')}</span>
     </div>
   {/if}
 
   <div class="grow"></div>
   {#if won && loot?.chest}
-    <a class="btn block big braise" data-fx="recompense" href="#/profil/coffre/{encodeURIComponent(loot.chestKey ?? '')}">Ouvrir le coffre</a>
-    <button class="later" onclick={onclose}>Plus tard (il t’attend dans le sac)</button>
+    <a class="btn block big braise" data-fx="recompense" href="#/profil/coffre/{encodeURIComponent(loot.chestKey ?? '')}">{t('bossFin.ouvrirCoffre')}</a>
+    <button class="later" onclick={onclose}>{t('bossFin.plusTard')}</button>
   {:else if won}
-    <button class="btn block big" onclick={onclose}>Continuer</button>
-    <button class="later" onclick={onretry}>Rejouer</button>
+    <button class="btn block big" onclick={onclose}>{t('bossFin.continuer')}</button>
+    <button class="later" onclick={onretry}>{t('bossFin.rejouer')}</button>
   {:else}
-    <button class="btn block big" onclick={onretry}>Retenter</button>
-    <button class="later" onclick={onlesson}>Revoir les leçons</button>
+    <button class="btn block big" onclick={onretry}>{t('bossFin.retenter')}</button>
+    <button class="later" onclick={onlesson}>{t('bossFin.revoir')}</button>
   {/if}
 </section>
 

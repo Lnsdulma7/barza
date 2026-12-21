@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../../i18n'
   import { tx } from '../../engine/langs'
   // Intro d'un super boss de ville (v0.19) : il garde la sortie de la ville. 15 questions mélangées (tous les mots,
   // tous les types), 12 coups au but, 3 erreurs au plus, une erreur = un cœur. Le vaincre ouvre la ville suivante.
@@ -23,36 +24,36 @@
   let defi = $state(false)
 
   function fight() {
-    practice.current = { title: `Super boss · ${city!.superBoss.name}`, itemIds: [], kinds: [], superBoss: bossId }
+    practice.current = { title: t('superBossIntro.titre', { nom: city!.superBoss.name }), itemIds: [], kinds: [], superBoss: bossId }
     go('reviser', 'quiz')
   }
 </script>
 
 {#if city && stage}
 <section class="intro">
-  <div class="close"><button class="icon" aria-label="Fermer" onclick={() => go('accueil', 'voyage')}>
+  <div class="close"><button class="icon" aria-label={t('superBossIntro.fermer')} onclick={() => go('accueil', 'voyage')}>
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
   </button></div>
   <div class="hero">
     <img class="px" src={bossSprite(bossId, $won ? 'vaincu' : 'defi')} alt={city.superBoss.name} width="150" height="161" />
-    <span class="kicker">Super boss · {stage.name}</span>
+    <span class="kicker">{t('superBossIntro.kicker', { etape: stage.name })}</span>
     <h1 lang="ro">{city.superBoss.name}</h1>
-    <span class="muted">Il garde : {tx(city.superBoss.place)}</span>
+    <span class="muted">{t('superBossIntro.garde', { lieu: tx(city.superBoss.place) })}</span>
   </div>
   <div class="frise" aria-hidden="true"></div>
   <div class="card facts">
-    <div><span class="muted">Épreuve</span><span class="b">{BOSS_QUESTIONS} questions mélangées</span></div>
-    <div><span class="muted">Pour gagner</span><span class="b">{BOSS_LIFE} coups au but</span></div>
-    <div><span class="muted">Droit à l’erreur</span><span class="b">{BOSS_MAX_ERRORS} erreurs au plus</span></div>
-    <div class="last"><span class="muted">Tes cœurs</span><span class="b row">{#if h}<CoeursLigne count={h.count} size={16} />{/if}<span class="muted thin">une erreur = un cœur</span></span></div>
+    <div><span class="muted">{t('superBossIntro.epreuve')}</span><span class="b">{t('superBossIntro.questions', { n: BOSS_QUESTIONS })}</span></div>
+    <div><span class="muted">{t('superBossIntro.gagner')}</span><span class="b">{t('superBossIntro.coups', { n: BOSS_LIFE })}</span></div>
+    <div><span class="muted">{t('superBossIntro.erreur')}</span><span class="b">{t('superBossIntro.erreurs', { n: BOSS_MAX_ERRORS })}</span></div>
+    <div class="last"><span class="muted">{t('superBossIntro.coeurs')}</span><span class="b row">{#if h}<CoeursLigne count={h.count} size={16} />{/if}<span class="muted thin">{t('superBossIntro.uneErreur')}</span></span></div>
   </div>
-  <p class="muted note">{$won ? 'Revanche d’honneur : déjà vaincu, chaque victoire compte pour sa médaille (une par jour) et peut lâcher un objet bonus (1 chance sur 3).' : 'Le vaincre ouvre la ville suivante et te fait trouver un souvenir de ton frère.'}</p>
+  <p class="muted note">{$won ? t('superBossIntro.noteVaincu') : t('superBossIntro.noteNeuf')}</p>
   <div class="grow"></div>
-  <button class="btn block big braise" disabled={!!h && h.count <= 0} onclick={() => (defi = true)}>{h && h.count <= 0 ? 'Il te faut au moins 1 cœur' : ($won ? 'Revanche d’honneur' : `Affronter ${city.superBoss.name}`)}</button>
-  <button class="later" onclick={() => go('reviser')}>Réviser d’abord</button>
+  <button class="btn block big braise" disabled={!!h && h.count <= 0} onclick={() => (defi = true)}>{h && h.count <= 0 ? t('superBossIntro.unCoeur') : ($won ? t('superBossIntro.revanche') : t('superBossIntro.affronter', { nom: city.superBoss.name }))}</button>
+  <button class="later" onclick={() => go('reviser')}>{t('superBossIntro.reviser')}</button>
 </section>
 {#if defi}
-  <DefiDialogue sup bossId={bossId} name={city.superBoss.name} kicker="Super boss · fin de {stage.name}" bubbles={defiDialogue(QUETE, city.superBoss, !!$won)} onstart={fight} onskip={() => (defi = false)} />
+  <DefiDialogue sup bossId={bossId} name={city.superBoss.name} kicker={t('superBossIntro.kickerDefi', { etape: stage.name })} bubbles={defiDialogue(QUETE, city.superBoss, !!$won)} onstart={fight} onskip={() => (defi = false)} />
 {/if}
 {/if}
 

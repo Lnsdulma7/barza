@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.93.0 — 2026-12-21
+
+Storklang v2, étape 17 : les boss d'Apprendre, les super boss et les cœurs (page « +1 cœur », sac, « Plus de cœurs », quiz de récupération, fin d'exercice) lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/boss.ts` et `src/i18n/fr/coeurs.ts`
+- Aucun écart visible (comparaison avant/après dans le navigateur : sac, intro de boss, super boss, dialogue de défi)
+- Restent dans le moteur : noms et effets des objets, titres des familles d'objets, intitulés d'exercices du quiz de récupération
+- Reste à faire avant une 2e langue : l'accord « Ta/Ton » du nom d'exercice (`PlusDeCoeurs`) et `paused.label`
+
 ## 0.92.0 — 2026-12-21
 
 Storklang v2, étape 16 : la boutique, le vestiaire, la fiche d'objet, l'animation d'achat et les lei (note de fin d'exercice, barème, tas de pièces) lisent leurs textes dans le catalogue.

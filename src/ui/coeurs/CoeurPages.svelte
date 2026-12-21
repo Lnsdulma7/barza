@@ -1,6 +1,9 @@
 <script lang="ts">
   // Pages « regagner un cœur » (v0.45) : à la sortie d'un exercice, avec 3 cœurs ou moins, une page plein écran propose un jeu qui rend +1 cœur
   // (le jeu bonus d'abord, sinon le Jeu du jour de Vulpița). Règles dans engine/coeur-pages.ts. « Jouer » mène à la page de présentation du jeu.
+  import { t } from '../../i18n'
+  import type { MessageKey } from '../../i18n'
+  import { fr } from '../../i18n/fr'
   import { untrack } from 'svelte'
   import { route, go } from '../router.svelte'
   import { onboarding } from '../onboarding/state.svelte'
@@ -25,18 +28,18 @@
 
   // Fiches des jeux : fond, texte d'accueil et ce qu'ils font réviser.
   interface Fiche { kind: string; host: string; title: string; ro: string; fr: string; learns: string; bg: string }
-  const VULP = (title: string, ro: string, fr: string, learns: string, bg: string): Fiche => ({ kind: 'Jeu du jour', host: 'Vulpița', title, ro, fr, learns, bg })
+  const VULP = (title: string, ro: string, fr: string, learns: string, bg: string): Fiche => ({ kind: t('coeurPages.jeuDuJour'), host: t('coeurPages.vulpita'), title, ro, fr, learns, bg })
   const BG: Record<string, string> = {
     vendange: 'linear-gradient(180deg,#2f6a3e,#4f9a5a)', marche: 'linear-gradient(180deg,#2f5a3a,#6a8a3a)',
     drum: 'linear-gradient(180deg,#2f4a86,#5d7cc4)', placinte: 'linear-gradient(180deg,#9a5a22,#d08a3e)',
     cosuri: 'linear-gradient(180deg,#4a3278,#7a5ab0)', hora: 'linear-gradient(180deg,#8a2a24,#c8433d)',
   }
-  const HOTE: Record<string, string> = { nicu: 'Nea Nicu', bunica: 'Bunica', cumatra: 'Tania', andrei: 'Andrei' }
+  const HOTE = (id: string) => (id in fr.coeurPages.hotes ? t(`coeurPages.hotes.${id}` as MessageKey) : id)
   function fiche(g: PageGame): Fiche {
-    if (g === 'vendange') return VULP('Vendange', 'Hai la cules! Doar cuvintele neutre.', 'Viens vendanger ! Seulement les mots neutres.', 'le genre des noms, dans la vigne', BG.vendange)
-    if (g === 'marche') return VULP('Marché', 'Hai la piață cu mine!', 'Viens au marché avec moi !', 'les prix en lei, dits en toutes lettres', BG.marche)
+    if (g === 'vendange') return VULP(t('coeurPages.vendange.titre'), t('coeurPages.vendange.ro'), t('coeurPages.vendange.fr'), t('coeurPages.vendange.apprend'), BG.vendange)
+    if (g === 'marche') return VULP(t('coeurPages.marche.titre'), t('coeurPages.marche.ro'), t('coeurPages.marche.fr'), t('coeurPages.marche.apprend'), BG.marche)
     const b = BONUS[g]
-    return { kind: 'Jeu bonus', host: HOTE[b.host] ?? b.host, title: b.title, ro: b.ro, fr: b.fr, learns: b.learns, bg: BG[g] }
+    return { kind: t('coeurPages.jeuBonus'), host: HOTE(b.host), title: b.title, ro: b.ro, fr: b.fr, learns: b.learns, bg: BG[g] }
   }
 
   const arts = import.meta.glob<string>('./pages/*.svg', { query: '?raw', import: 'default' })
@@ -101,18 +104,18 @@
 
 {#if page}
   {@const f = fiche(page.game)}
-  <div class="coeurpage" role="dialog" aria-modal="true" aria-label="{f.kind} : {f.title}, +1 cœur" bind:this={box} style="background:{f.bg}"
+  <div class="coeurpage" role="dialog" aria-modal="true" aria-label={t('coeurPages.aria', { kind: f.kind, titre: f.title })} bind:this={box} style="background:{f.bg}"
     onkeydown={(e) => { if (e.key === 'Escape') close() }} tabindex="-1">
-    <div class="top"><CoeursLigne count={page.count} size={22} /><span class="why">Plus que {page.count} cœur{page.count > 1 ? 's' : ''}</span></div>
+    <div class="top"><CoeursLigne count={page.count} size={22} /><span class="why">{t('coeurPages.plusQue', { n: page.count })}</span></div>
     <div class="ill" aria-hidden="true">{@html page.svg}</div>
-    <div class="k">{f.kind} · {f.title} · <span class="chip"><img src={objetIcon('coeur')} alt="" width="14" height="14" />+1</span></div>
+    <div class="k">{t('coeurPages.kicker', { kind: f.kind, titre: f.title })} <span class="chip"><img src={objetIcon('coeur')} alt="" width="14" height="14" />+1</span></div>
     <div class="ro" lang="ro">{f.ro}</div>
     <div class="fr">{f.fr}</div>
-    <div class="ln">Avec {f.host}, tu révises {f.learns}.</div>
+    <div class="ln">{t('coeurPages.avec', { hote: f.host, apprend: f.learns })}</div>
     <div class="grow"></div>
     <div class="btns">
-      <button class="light jouer braise" data-fx="aucun" onclick={jouerMaintenant}>Jouer</button>
-      <button class="later" onclick={close}>Plus tard</button>
+      <button class="light jouer braise" data-fx="aucun" onclick={jouerMaintenant}>{t('coeurPages.jouer')}</button>
+      <button class="later" onclick={close}>{t('coeurPages.plusTard')}</button>
     </div>
   </div>
 {/if}

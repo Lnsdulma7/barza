@@ -2,6 +2,7 @@
   // H2 · Plus de cœurs, H3 · quiz de récupération, H4 · cœurs regagnés, H5 · pause (maquettes du lot 11).
   // Règles VALIDÉES par Léo : 5 questions, 1 faute permise, +3 cœurs, 2 essais par jour ; ensuite pause
   // jusqu'à la recharge (+1 toutes les 4 h), les révisions restant ouvertes. Cigogne triste ici (demande de Léo).
+  import { t } from '../../i18n'
   import Consigne from '../Consigne.svelte'
   import Cigogne from '../Cigogne.svelte'
   import CoeursLigne from './CoeursLigne.svelte'
@@ -60,7 +61,7 @@
   let faults = $derived(marks.filter((m) => m === 'faux').length)
   let essai = $derived(RECOVERY_TRIES - tries + 1)
   let fem = $derived(['leçon', 'session', 'série', 'séance'].includes(nom))
-  let gardé = $derived(`${fem ? 'Ta' : 'Ton'} ${nom} est ${fem ? 'gardée' : 'gardé'} à la question ${question}.`)
+  let gardé = $derived(t(fem ? 'plusDeCoeurs.gardeeF' : 'plusDeCoeurs.gardeeM', { nom, n: question }))
 
   $effect(() => {
     if (phase === 'vide' && h && h.tries <= 0) phase = 'pause'
@@ -124,33 +125,33 @@
         <Cigogne humeur="triste" taille={84} />
         <div class="h-txt">
           <CoeursLigne count={0} size={18} />
-          <h1 id="gate-title">Plus de cœurs</h1>
-          <span class="muted s14">{keep ? `${gardé} Regagne des cœurs pour ${fem ? 'la' : 'le'} finir.` : 'Regagne des cœurs pour continuer.'}</span>
+          <h1 id="gate-title">{t('plusDeCoeurs.titre')}</h1>
+          <span class="muted s14">{keep ? `${gardé} ${t(fem ? 'plusDeCoeurs.finirLa' : 'plusDeCoeurs.finirLe')}` : t('plusDeCoeurs.continuer')}</span>
         </div>
       </div>
       <div class="frise" aria-hidden="true"></div>
       <div class="card info">
-        <b>Quiz de récupération</b>
-        <span class="muted s13">{RECOVERY_QUESTIONS} questions tirées de tes erreurs fréquentes, {RECOVERY_FAULTS} faute permise. Réussi : +{RECOVERY_GAIN} cœurs.</span>
-        <span class="ocre s12">Essai {essai} sur {RECOVERY_TRIES} aujourd’hui</span>
+        <b>{t('plusDeCoeurs.quiz')}</b>
+        <span class="muted s13">{t('plusDeCoeurs.regles', { questions: RECOVERY_QUESTIONS, fautes: RECOVERY_FAULTS, gain: RECOVERY_GAIN })}</span>
+        <span class="ocre s12">{t('plusDeCoeurs.essai', { n: essai, total: RECOVERY_TRIES })}</span>
       </div>
-{#if plumes > 0}<button class="btn block big plume" disabled={busy} onclick={plume}><img src={$look('plume')} alt="" width="26" height="26" />Utiliser une plume · +{PLUME_GAIN}</button>{/if}
-      <button class="btn block big" class:braise={plumes === 0} class:secondary={plumes > 0} disabled={busy} onclick={start}>Lancer la récupération</button>
-      {#if plumes > 0}<span class="muted s12 center-t">Tu as {plumes} plume{plumes > 1 ? 's' : ''} de résurrection. Elle remplace le quiz de récupération.</span>{/if}
-      <button class="later" onclick={() => onquit(keep)}>{keep ? 'Quitter et garder ma place' : 'Quitter'}</button>
+{#if plumes > 0}<button class="btn block big plume" disabled={busy} onclick={plume}><img src={$look('plume')} alt="" width="26" height="26" />{t('plusDeCoeurs.plume', { n: PLUME_GAIN })}</button>{/if}
+      <button class="btn block big" class:braise={plumes === 0} class:secondary={plumes > 0} disabled={busy} onclick={start}>{t('plusDeCoeurs.lancer')}</button>
+      {#if plumes > 0}<span class="muted s12 center-t">{t('plusDeCoeurs.plumes', { n: plumes })}</span>{/if}
+      <button class="later" onclick={() => onquit(keep)}>{keep ? t('plusDeCoeurs.quitterGarder') : t('plusDeCoeurs.quitter')}</button>
     </div>
   {:else if phase === 'recup' && cur}
     <section class="recup">
       <div class="r-top">
-        <span class="label ocre">Récupération</span>
+        <span class="label ocre">{t('plusDeCoeurs.recuperation')}</span>
         <span class="steps" aria-hidden="true">
           {#each Array(RECOVERY_QUESTIONS) as _, i}<span class="step" class:ok={marks[i] && marks[i] !== 'faux'} class:ko={marks[i] === 'faux'}></span>{/each}
         </span>
         <span class="muted s13">{marks.length}/{RECOVERY_QUESTIONS}</span>
       </div>
       <div class="r-sub">
-        <span class="muted s12">{cur.misses ? `Tirée de ton journal d’erreurs (${cur.misses} fois ratée${cur.misses > 1 ? 's' : ''})` : 'Un mot que tu as déjà vu'}</span>
-        {#if faults >= 1}<span class="bad s12">Faute permise utilisée</span>{/if}
+        <span class="muted s12">{cur.misses ? t('plusDeCoeurs.tiree', { n: cur.misses }) : t('plusDeCoeurs.dejaVu')}</span>
+        {#if faults >= 1}<span class="bad s12">{t('plusDeCoeurs.fauteUtilisee')}</span>{/if}
       </div>
       <Consigne text={cur.q.instruction} />
       <h2 id="gate-title" class="question" lang={cur.q.promptLang === 'ro' ? 'ro' : undefined}>{cur.q.prompt}</h2>
@@ -165,12 +166,12 @@
       {#if verdict}
         <div class="feedback" class:faux={verdict === 'faux'} role="status">
           {#if verdict === 'faux'}
-            <b lang={title?.lang}>{title?.text}</b> Réponse : <span lang={cur.q.kind === 'qcm-rec' ? undefined : 'ro'}>{cur.q.answer}</span>.
-            {faults > RECOVERY_FAULTS ? ' Deuxième faute : la récupération s’arrête là.' : ' C’était ta faute permise.'}
+            <b lang={title?.lang}>{title?.text}</b> {t('plusDeCoeurs.reponse')} <span lang={cur.q.kind === 'qcm-rec' ? undefined : 'ro'}>{cur.q.answer}</span>.
+            {faults > RECOVERY_FAULTS ? t('plusDeCoeurs.deuxiemeFaute') : t('plusDeCoeurs.fautePermise')}
           {:else}
-            <b lang={title?.lang}>{title?.text}</b> {left > 0 ? `Encore ${left} question${left > 1 ? 's' : ''}.` : 'C’était la dernière.'}
+            <b lang={title?.lang}>{title?.text}</b> {left > 0 ? t('plusDeCoeurs.encore', { n: left }) : t('plusDeCoeurs.derniere')}
           {/if}
-          <button class="btn block big" disabled={busy} onclick={next}>Continuer</button>
+          <button class="btn block big" disabled={busy} onclick={next}>{t('plusDeCoeurs.continuerBtn')}</button>
         </div>
       {/if}
     </section>
@@ -178,37 +179,37 @@
     <section class="center-col">
       <div class="grow"></div>
       <Cigogne humeur="fiere" taille={140} />
-      <span class="ocre s14 bold">{RECOVERY_QUESTIONS - faults} sur {RECOVERY_QUESTIONS}{faults ? '' : ' · sans faute'}</span>
-      <h1 id="gate-title">Cœurs regagnés</h1>
+      <span class="ocre s14 bold">{t(faults ? 'plusDeCoeurs.surN' : 'plusDeCoeurs.surNSansFaute', { n: RECOVERY_QUESTIONS - faults, total: RECOVERY_QUESTIONS })}</span>
+      <h1 id="gate-title">{t('plusDeCoeurs.regagnes')}</h1>
       <span class="gain"><CoeursLigne count={h?.count ?? RECOVERY_GAIN} size={24} /><b class="plus">+{RECOVERY_GAIN}</b></span>
-      <span class="muted s14 txt">Tes points faibles viennent d’être revus. Une réponse ratée repart d’office dans tes révisions.</span>
+      <span class="muted s14 txt">{t('plusDeCoeurs.repasses')}</span>
       <div class="grow"></div>
       <div class="frise full" aria-hidden="true"></div>
-      <button class="btn block big" onclick={onresume}>{keep ? `Reprendre · question ${question}` : 'Reprendre'}</button>
+      <button class="btn block big" onclick={onresume}>{keep ? t('plusDeCoeurs.reprendreQ', { n: question }) : t('plusDeCoeurs.reprendre')}</button>
     </section>
   {:else if phase === 'rate'}
     <section class="center-col">
       <div class="grow"></div>
       <Cigogne humeur="encourage" taille={130} />
-      <h1 id="gate-title">Pas cette fois</h1>
-      <span class="muted s14 txt">Deux fautes : la récupération n’est pas validée. Il te reste un essai aujourd’hui, avec d’autres questions.</span>
+      <h1 id="gate-title">{t('plusDeCoeurs.pasCetteFois')}</h1>
+      <span class="muted s14 txt">{t('plusDeCoeurs.deuxFautes')}</span>
       <div class="grow"></div>
-{#if plumes > 0}<button class="btn block big plume" disabled={busy} onclick={plume}><img src={$look('plume')} alt="" width="26" height="26" />Utiliser une plume · +{PLUME_GAIN}</button>{/if}
-      <button class="btn block big" class:secondary={plumes > 0} disabled={busy} onclick={start}>Réessayer · essai {RECOVERY_TRIES} sur {RECOVERY_TRIES}</button>
-      <button class="later" onclick={() => onquit(keep)}>{keep ? 'Quitter et garder ma place' : 'Quitter'}</button>
+{#if plumes > 0}<button class="btn block big plume" disabled={busy} onclick={plume}><img src={$look('plume')} alt="" width="26" height="26" />{t('plusDeCoeurs.plume', { n: PLUME_GAIN })}</button>{/if}
+      <button class="btn block big" class:secondary={plumes > 0} disabled={busy} onclick={start}>{t('plusDeCoeurs.reessayer', { n: RECOVERY_TRIES, total: RECOVERY_TRIES })}</button>
+      <button class="later" onclick={() => onquit(keep)}>{keep ? t('plusDeCoeurs.quitterGarder') : t('plusDeCoeurs.quitter')}</button>
     </section>
   {:else}
     <section class="center-col">
       <div class="grow"></div>
       <Cigogne humeur="triste" taille={120} />
-      <span class="label">Exercices en pause</span>
-      <h1 id="gate-title">{h?.nextAt ? `Reprise à ${hhmm(h.nextAt)}` : 'Reprise bientôt'}</h1>
-      <span class="muted s13">+1 cœur toutes les 4 h</span>
-      <span class="muted s14 txt">Les {RECOVERY_TRIES} essais de récupération sont utilisés pour aujourd’hui.{keep ? ` ${gardé}` : ''} Tes révisions « À revoir », la lecture des leçons et Mes cartes restent ouvertes.</span>
+      <span class="label">{t('plusDeCoeurs.pause')}</span>
+      <h1 id="gate-title">{h?.nextAt ? t('plusDeCoeurs.repriseA', { heure: hhmm(h.nextAt) }) : t('plusDeCoeurs.repriseBientot')}</h1>
+      <span class="muted s13">{t('plusDeCoeurs.rechargeAuto')}</span>
+      <span class="muted s14 txt">{t('plusDeCoeurs.pause1', { n: RECOVERY_TRIES })}{keep ? ` ${gardé}` : ''} {t('plusDeCoeurs.pause2')}</span>
       <CoeursLigne count={0} size={18} />
       <div class="grow"></div>
-      {#if plumes > 0}<button class="btn block big plume" disabled={busy} onclick={plume}><img src={$look('plume')} alt="" width="26" height="26" />Utiliser une plume · +{PLUME_GAIN}</button>{/if}
-      <button class="btn block big" class:secondary={plumes > 0} onclick={() => onquit(keep)}>{keep ? 'Quitter et garder ma place' : 'Quitter'}</button>
+      {#if plumes > 0}<button class="btn block big plume" disabled={busy} onclick={plume}><img src={$look('plume')} alt="" width="26" height="26" />{t('plusDeCoeurs.plume', { n: PLUME_GAIN })}</button>{/if}
+      <button class="btn block big" class:secondary={plumes > 0} onclick={() => onquit(keep)}>{keep ? t('plusDeCoeurs.quitterGarder') : t('plusDeCoeurs.quitter')}</button>
     </section>
   {/if}
 </div>
