@@ -2,6 +2,7 @@
   // K1 · Calendrier de série (maquettes K1-calendrier et K1-fete, lot 13). S'ouvre depuis la flamme de
   // l'accueil, la carte « 7 prochains jours » de Réviser et la case Série du Profil.
   // Jours passés : série validée (moitié de l’objectif), révisé sous le seuil, gel. Jours à venir : cartes prévues.
+  import { t } from '../../i18n'
   import { liveQuery } from 'dexie'
   import SubHead from '../progress/SubHead.svelte'
   import { loadProgressContext } from '../../db/progress-data'
@@ -11,6 +12,7 @@
   import { dayKey, streakMinXp } from '../../engine/xp'
   import { GIVRE, xpLive } from '../xp/store'
   import { feteIcon, fetesLive } from '../fetes/store'
+  import { localeOf } from '../../i18n/helpers'
 
   let { back = '#/profil' }: { back?: string } = $props()
 
@@ -52,7 +54,7 @@
     return m
   })
   let selected = $derived(days.find((d) => d.key === selectedKey))
-  let title = $derived(first.toLocaleDateString('fr-FR', { month: 'long', year: 'numeric' }).replace(/^./, (c) => c.toUpperCase()))
+  let title = $derived(first.toLocaleDateString(localeOf(), { month: 'long', year: 'numeric' }).replace(/^./, (c) => c.toUpperCase()))
 
   function move(step: number) {
     offset += step
@@ -61,45 +63,44 @@
     selectedKey = offset === 0 ? dayKey(now) : dayKey(f)
   }
 
-  const plural = (n: number, w: string) => `${n} ${w}${n > 1 ? 's' : ''}`
   let seuil = $derived($xp?.streakMin ?? 200)
-  let STATE_LABEL = $derived({ valide: 'série validée', actif: `révisé, moins de ${seuil} XP`, gel: 'sauvé par un gel', vide: '' })
+  let STATE_LABEL = $derived({ valide: t('serieCal.etatValide'), actif: t('serieCal.etatActif', { n: seuil }), gel: t('serieCal.etatGel'), vide: '' })
   function cellLabel(d: CalendarDay): string {
-    const parts = [d.date.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' })]
-    if (d.today) parts.push("aujourd'hui")
+    const parts = [d.date.toLocaleDateString(localeOf(), { weekday: 'long', day: 'numeric', month: 'long' })]
+    if (d.today) parts.push(t('serieCal.aujourdhui'))
     if (STATE_LABEL[d.state]) parts.push(STATE_LABEL[d.state])
-    if (d.planned) parts.push(plural(d.planned, 'carte') + ' prévue' + (d.planned > 1 ? 's' : ''))
-    for (const o of events.get(d.key) ?? []) parts.push(`fête : ${o.fete.ro}`)
+    if (d.planned) parts.push(t('serieCal.prevues', { n: d.planned }))
+    for (const o of events.get(d.key) ?? []) parts.push(t('serieCal.fete', { nom: o.fete.ro }))
     return parts.join(', ')
   }
-  const longDate = (d: Date) => d.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' })
+  const longDate = (d: Date) => d.toLocaleDateString(localeOf(), { weekday: 'long', day: 'numeric', month: 'long' })
   const feteOpen = (o: Occurrence) => o.date.getTime() <= new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime()
 </script>
 
 <section class="cal">
-  <SubHead title="Calendrier" over="Série" {back} />
+  <SubHead title={t('serieCal.titre')} over={t('serieCal.over')} {back} />
 
   {#if $xp}
     <div class="tiles">
-      <div class="tile"><b class="flamme">{$xp.streak.streak} j</b><span>série en cours</span></div>
-      <div class="tile"><b>{$xp.streak.record} j</b><span>record</span></div>
-      <div class="tile"><b>{activeDays(days)}</b><span>jour{activeDays(days) > 1 ? 's' : ''} actif{activeDays(days) > 1 ? 's' : ''} ce mois</span></div>
-      <div class="tile" data-gel role="button" tabindex="0"><b style:color={GIVRE}>{$xp.streak.freezes + $xp.streak.boughtLeft}</b><span>gel{$xp.streak.freezes + $xp.streak.boughtLeft > 1 ? 's' : ''} en réserve</span></div>
+      <div class="tile"><b class="flamme">{t('serieCal.jours', { n: $xp.streak.streak })}</b><span>{t('serieCal.enCours')}</span></div>
+      <div class="tile"><b>{t('serieCal.jours', { n: $xp.streak.record })}</b><span>{t('serieCal.record')}</span></div>
+      <div class="tile"><b>{activeDays(days)}</b><span>{t('serieCal.actifs', { n: activeDays(days) })}</span></div>
+      <div class="tile" data-gel role="button" tabindex="0"><b style:color={GIVRE}>{$xp.streak.freezes + $xp.streak.boughtLeft}</b><span>{t('serieCal.gels', { n: $xp.streak.freezes + $xp.streak.boughtLeft })}</span></div>
     </div>
   {/if}
 
   <div class="month-nav">
-    <button class="arrow" aria-label="Mois précédent" disabled={!data || offset <= data.minOffset} onclick={() => move(-1)}>
+    <button class="arrow" aria-label={t('serieCal.moisPrec')} disabled={!data || offset <= data.minOffset} onclick={() => move(-1)}>
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
     </button>
     <h2 aria-live="polite">{title}</h2>
-    <button class="arrow" aria-label="Mois suivant" disabled={offset >= MAX_AHEAD} onclick={() => move(1)}>
+    <button class="arrow" aria-label={t('serieCal.moisSuiv')} disabled={offset >= MAX_AHEAD} onclick={() => move(1)}>
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
     </button>
   </div>
 
-  <div class="grid" role="grid" aria-label="Jours de {title}">
-    {#each ['L', 'M', 'M', 'J', 'V', 'S', 'D'] as j, i (i)}<span class="dow" aria-hidden="true">{j}</span>{/each}
+  <div class="grid" role="grid" aria-label={t('serieCal.joursDe', { mois: title })}>
+    {#each t('serieCal.initiales').split(' ') as j, i (i)}<span class="dow" aria-hidden="true">{j}</span>{/each}
     {#each Array(leadingBlanks(first)) as _, i (i)}<span></span>{/each}
     {#each days as d (d.key)}
       {@const ev = events.get(d.key) ?? []}
@@ -116,14 +117,14 @@
   </div>
 
   <div class="legend">
-    <span><i class="sw st-valide"></i>Série validée</span>
-    <span><i class="sw st-actif"></i>Révisé, moins de {seuil} XP</span>
-    <span data-gel role="button" tabindex="0"><i class="sw st-gel"></i>Gel</span>
-    <span><span class="planned w14">14</span>Cartes prévues</span>
-    <span><img src={feteIcon('craciun')} alt="" width="14" height="14" />Fête</span>
+    <span><i class="sw st-valide"></i>{t('serieCal.legValide')}</span>
+    <span><i class="sw st-actif"></i>{t('serieCal.legActif', { n: seuil })}</span>
+    <span data-gel role="button" tabindex="0"><i class="sw st-gel"></i>{t('serieCal.legGel')}</span>
+    <span><span class="planned w14">14</span>{t('serieCal.cartesPrevues')}</span>
+    <span><img src={feteIcon('craciun')} alt="" width="14" height="14" />{t('serieCal.legFete')}</span>
   </div>
 
-  <a class="btn secondary block fetes-lien" href="#/profil/fetes">Calendrier des fêtes</a>
+  <a class="btn secondary block fetes-lien" href="#/profil/fetes">{t('serieCal.calendrierFetes')}</a>
 
   {#if selected}
     {@const ev = events.get(selected.key) ?? []}
@@ -134,20 +135,20 @@
           <span class="f-t">
             <span class="label">{longDate(selected.date)}</span>
             <b lang="ro" class="f-ro">{o.fete.ro}</b>
-            <span class="muted s13">{o.fete.fr}{o.fete.ferie ? ' · jour férié' : ''}{feteOpen(o) ? '' : ' · la fête t’attendra ce jour-là'}</span>
+            <span class="muted s13">{o.fete.fr}{o.fete.ferie ? ` · ${t('serieCal.ferie')}` : ''}{feteOpen(o) ? '' : ` · ${t('serieCal.attendra')}`}</span>
           </span>
-          {#if feteOpen(o)}<a class="go" href="#/profil/fete/{o.key}">{$fetes?.done.has(o.key) ? 'Rejouer' : 'Ouvrir'}</a>{/if}
+          {#if feteOpen(o)}<a class="go" href="#/profil/fete/{o.key}">{$fetes?.done.has(o.key) ? t('serieCal.rejouer') : t('serieCal.ouvrir')}</a>{/if}
         </div>
       {/each}
-      {#if !ev.length}<span class="label">{selected.today ? `Aujourd’hui · ${longDate(selected.date)}` : longDate(selected.date)}</span>{/if}
+      {#if !ev.length}<span class="label">{selected.today ? t('serieCal.auj', { date: longDate(selected.date) }) : longDate(selected.date)}</span>{/if}
       {#if !selected.future}
         {@const a = selected.activity}
-        <div class="kv"><span class="muted">XP gagnée</span><b>{a?.xp ?? 0} XP{STATE_LABEL[selected.state] ? ` · ${STATE_LABEL[selected.state]}` : ''}</b></div>
-        <div class="kv"><span class="muted">Cartes révisées</span><b>{a?.cards ?? 0}</b></div>
-        <div class="kv"><span class="muted">Exercices</span><b>{a?.exercises ?? 0}</b></div>
+        <div class="kv"><span class="muted">{t('serieCal.xpGagnee')}</span><b>{t('serieCal.xp', { n: a?.xp ?? 0 })}{STATE_LABEL[selected.state] ? ` · ${STATE_LABEL[selected.state]}` : ''}</b></div>
+        <div class="kv"><span class="muted">{t('serieCal.cartesRevisees')}</span><b>{a?.cards ?? 0}</b></div>
+        <div class="kv"><span class="muted">{t('serieCal.exercices')}</span><b>{a?.exercises ?? 0}</b></div>
       {/if}
       {#if selected.future || selected.today}
-        <div class="kv"><span class="muted">Cartes prévues</span><b>{selected.planned ? `≈ ${selected.planned} à revoir` : 'aucune pour l’instant'}</b></div>
+        <div class="kv"><span class="muted">{t('serieCal.cartesPrevues')}</span><b>{selected.planned ? t('serieCal.aRevoir', { n: selected.planned }) : t('serieCal.aucune')}</b></div>
       {/if}
     </div>
   {/if}

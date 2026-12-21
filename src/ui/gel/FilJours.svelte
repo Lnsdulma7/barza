@@ -1,6 +1,7 @@
 <script lang="ts">
   // Fil des 7 derniers jours (flammes et gels), le même que sur la page « La flamme » : une petite flamme origami par jour validé,
   // un flocon par jour gelé, aujourd'hui en dernier. Pendant le dégel, la case du jour reste éteinte (bleutée) jusqu'à `allume`.
+  import { t } from '../../i18n'
   import { libelleJour, type WeekDay } from '../../engine/celebration'
   import { miniFlamme } from '../origami/flamme'
   import { cristalSvg } from './glace'
@@ -10,7 +11,7 @@
   const CR = cristalSvg()
 </script>
 
-<div class="wk" role="list" aria-label="Les 7 derniers jours">
+<div class="wk" role="list" aria-label={t('filJours.aria')}>
   {#each week as d (d.key)}
     <span class="j {d.statut}" class:auj={d.aujourdhui} class:eteint={d.aujourdhui && !allume} role="listitem" aria-label={libelleJour(d, allume)}>
       <b aria-hidden="true">{d.lettre}</b>
