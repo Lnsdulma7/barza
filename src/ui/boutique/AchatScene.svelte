@@ -3,6 +3,8 @@
   // cher (≥ 600 lei) ou souhaité, la version fête s'y ajoute : guirlande, rayons dorés, bandeau « Felicitări! », Barza qui
   // saute, canons de confettis et « Hora de noce ». Calque fixe au-dessus de la fiche (sous la barre d'onglets), animé en
   // transform/opacity seulement. Toucher la scène = passer à la fin. Animations réduites : fondu et son, ni secousse ni vibration.
+  import { t } from '../../i18n'
+  import { localeOf } from '../../i18n/helpers'
   import { onMount } from 'svelte'
   import { TIMELINE } from '../../engine/achat'
   import { blob, ell, oStrip, P, shade, tri } from '../origami/prims.js'
@@ -41,8 +43,8 @@
   const perfSvg = svg('0 0 210 80', 210, 80, Array.from({ length: 9 }, (_, i) => `<circle cx="152" cy="${5 + i * 8.8}" r="1.6" fill="#171210" opacity=".7"/>`).join(''))
   const outil = svg('0 0 60 80', 60, 80, blob('#8a5a34', ell(30, 18, 10, 14, 0, 7), [27, 14], 8, 21, 0.5) + tri('#8a5a34', [22, 30, 2], [38, 30, 2], [30, 46, 6], 0.9) + blob(shade('#8a5a34', 0.8), [[10, 50], [50, 50], [52, 62], [8, 62]], [28, 54], 6, 23, 0.55) + `<rect x="9" y="62" width="42" height="5" rx="1.5" fill="${ENCRE}"/>`)
   const tampon = svg('0 0 120 120', 128, 128, `<g opacity=".94"><circle cx="60" cy="60" r="54" fill="none" stroke="${ENCRE}" stroke-width="5"/><circle cx="60" cy="60" r="46" fill="none" stroke="${ENCRE}" stroke-width="1.6"/>` +
-    `<text x="60" y="64" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="19" font-weight="800" fill="${ENCRE}" lang="ro">Cumpărat!</text>` +
-    `<text x="60" y="86" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" letter-spacing="1" fill="${ENCRE}">PAYÉ · ${prix} LEI</text>` +
+    `<text x="60" y="64" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="19" font-weight="800" fill="${ENCRE}" lang="ro">${t('achatScene.cumparat')}</text>` +
+    `<text x="60" y="86" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" font-weight="700" letter-spacing="1" fill="${ENCRE}">${t('achatScene.paye', { prix })}</text>` +
     [0, 1, 2, 3, 4].map((i) => `<polygon points="${P(ell(26 + i * 17, 34, 3, 3, 0, 5, -Math.PI / 2) as [number, number][])}" fill="${ENCRE}"/>`).join('') + '</g>')
   const rayons = svg('0 0 300 300', 300, 300, Array.from({ length: 14 }, (_, i) => {
     const a = (i / 14) * Math.PI * 2, b = a + 0.12
@@ -54,7 +56,7 @@
       return `<g class="flag" style="transform-origin:${x.toFixed(1)}px ${y.toFixed(1)}px;animation-delay:${i * 40}ms">${tri(c, [x - 12, y, 0], [x, y, 2], [x, y + 24, 0], 1.05) + tri(c, [x, y, 2], [x + 12, y, 0], [x, y + 24, 0], 0.86)}</g>`
     }).join(''))
   const bandeau = svg('0 0 220 44', 220, 44, `<rect x="0" y="4" width="220" height="38" rx="4" fill="#fff6e6" opacity=".92"/>` + oStrip('#c8433d', [[8, 24], [60, 20], [160, 20], [212, 24]], 14) +
-    `<text x="110" y="28" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="18" font-weight="800" fill="#fff6e6" lang="ro">Felicitări!</text>`)
+    `<text x="110" y="28" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="18" font-weight="800" fill="#fff6e6" lang="ro">${t('achatScene.felicitari')}</text>`)
 
   let root: HTMLDivElement
   let ticket = $state<HTMLDivElement>()
@@ -224,9 +226,9 @@
       <div class="talon ly" style="left:150px">{@html talonSvg}</div>
       <div class="ly" style="left:0;top:0">{@html perfSvg}</div>
       <div class="texte ly">
-        <b class="t1">BON D'ACHAT · PIAȚA</b>
+        <b class="t1">{t('achatScene.bon')}</b>
         <b class="t2">{nom}</b>
-        <b class="t3">{prix.toLocaleString('fr-FR')} lei</b>
+        <b class="t3">{t('achatScene.prix', { prix: prix.toLocaleString(localeOf()) })}</b>
       </div>
       <div class="encre ly" style="left:62px;top:-34px;opacity:0">{@html tampon}</div>
       <div class="outil ly" style="left:80px;top:-30px;opacity:0">{@html outil}</div>
@@ -236,7 +238,7 @@
     <div class="fanions" style:top="{Math.max(0, skipArea.y - 26)}px">{@html fanions}</div>
     <div class="rayons" style:left="{skipArea.x + skipArea.w / 2 - 150}px" style:top="{skipArea.y + skipArea.h / 2 - 150}px" style="opacity:0">{@html rayons}</div>
     <div class="bandeau-w" style:left="{skipArea.x + skipArea.w / 2 - 110}px" style:top="{skipArea.y + skipArea.h - 58}px">
-      <div class="bandeau" style="opacity:0">{@html bandeau}<span class="sub">Bel achat, Léo !</span></div>
+      <div class="bandeau" style="opacity:0">{@html bandeau}<span class="sub">{t('achatScene.belAchat')}</span></div>
     </div>
     <img class="barza" src={hourra} alt="" width="120" height="120" style:right="24px" style:bottom="calc(var(--tabbar-h) + env(safe-area-inset-bottom) + 6px)" />
   {/if}

@@ -1,5 +1,8 @@
 <script lang="ts">
   // M8 · Boutique (maquette M8-boutique, lot 12, validée) : solde, vente du jour, rayons, objets en pixel art.
+  import { t } from '../../i18n'
+  import type { MessageKey } from '../../i18n'
+  import { localeOf } from '../../i18n/helpers'
   import { CATALOGUE, priceOf, type Objet } from '../../engine/boutique'
   import SubHead from '../progress/SubHead.svelte'
   import Leu from '../lei/Leu.svelte'
@@ -7,20 +10,21 @@
   import { RAYONS, shopLive } from './store'
 
   const shop = shopLive()
-  let rayon = $state<(typeof RAYONS)[number]['id']>('tout')
+  let rayon = $state<(typeof RAYONS)[number]>('tout')
+  const rayLabel = (r: (typeof RAYONS)[number]) => t(`boutique.rayon.${r}` as MessageKey)
   let items = $derived(CATALOGUE.filter((o) => rayon === 'tout' || o.rayon === rayon))
   const href = (o: Objet) => `#/profil/boutique/${encodeURIComponent(o.id)}`
 </script>
 
 <section class="shop">
   <div class="top">
-    <SubHead over="Profil" title="Boutique" />
-    {#if $shop}<span class="bal" aria-label="Solde : {$shop.balance} lei"><Leu size={18} />{$shop.balance.toLocaleString('fr-FR')}</span>{/if}
+    <SubHead over={t('voyage.profil')} title={t('boutique.titre')} />
+    {#if $shop}<span class="bal" aria-label={t('boutique.soldeAria', { n: $shop.balance })}><Leu size={18} />{$shop.balance.toLocaleString(localeOf())}</span>{/if}
   </div>
 
-  <div class="chips" role="tablist" aria-label="Rayons">
+  <div class="chips" role="tablist" aria-label={t('boutique.rayonsAria')}>
     {#each RAYONS as r}
-      <button role="tab" aria-selected={rayon === r.id} class="chip" class:on={rayon === r.id} onclick={() => (rayon = r.id)}>{r.label}</button>
+      <button role="tab" aria-selected={rayon === r} class="chip" class:on={rayon === r} onclick={() => (rayon = r)}>{rayLabel(r)}</button>
     {/each}
   </div>
 
@@ -29,18 +33,18 @@
       {@const s = $shop.sale}
       <a class="sale" href={href(s)}>
         <Icone objet={s} size={44} />
-        <span class="stxt"><span class="lab">Vente du jour</span><b>{s.nom}</b>
+        <span class="stxt"><span class="lab">{t('boutique.venteDuJour')}</span><b>{s.nom}</b>
           <span class="price"><s>{s.prix}</s> <Leu size={14} /> {priceOf(s, s)}</span></span>
-        <span class="muted s12 r">change<br />demain</span>
+        <span class="muted s12 r">{t('boutique.changeDemain')}<br />{t('boutique.changeDemain2')}</span>
       </a>
     {/if}
     {#if $shop.wish && rayon === 'tout'}
       {@const w = $shop.wish}
       {@const p = priceOf(w, $shop.sale)}
       <a class="card wish" href={href(w)}>
-        <span class="s14"><b>Souhait :</b> {w.nom}</span>
+        <span class="s14"><b>{t('boutique.souhait')}</b> {w.nom}</span>
         <span class="bar" aria-hidden="true"><span style:width="{Math.min(100, ($shop.balance / p) * 100)}%"></span></span>
-        <span class="muted s12">{$shop.balance >= p ? 'Tu peux l’acheter !' : `Encore ${p - $shop.balance} lei`}</span>
+        <span class="muted s12">{$shop.balance >= p ? t('boutique.peutAcheter') : t('boutique.encore', { n: p - $shop.balance })}</span>
       </a>
     {/if}
     {#snippet tile(o: Objet)}
@@ -49,23 +53,23 @@
       <a class="card item" href={href(o)}>
         <Icone objet={o} size={48} />
         <span class="nom" lang={o.lang}>{o.nom}</span>
-        {#if owned}<span class="acquis">Acquis</span>
-        {:else}<span class="p" class:cher={p > $shop!.balance}><Leu size={14} />{p.toLocaleString('fr-FR')}</span>{/if}
+        {#if owned}<span class="acquis">{t('boutique.acquis')}</span>
+        {:else}<span class="p" class:cher={p > $shop!.balance}><Leu size={14} />{p.toLocaleString(localeOf())}</span>{/if}
       </a>
     {/snippet}
     {#if rayon === 'tout'}
       <!-- Audit UX/UI (P3) : un rayon par catégorie, qui défile sur le côté, au lieu d'une seule grille de 33 tuiles. -->
-      {#each RAYONS.filter((r) => r.id !== 'tout') as r (r.id)}
-        {@const list = CATALOGUE.filter((o) => o.rayon === r.id)}
+      {#each RAYONS.filter((r) => r !== 'tout') as r (r)}
+        {@const list = CATALOGUE.filter((o) => o.rayon === r)}
         {#if list.length}
-          <div class="shelf-h"><h2>{r.label}</h2><button class="all" onclick={() => (rayon = r.id)}>Tout voir</button></div>
+          <div class="shelf-h"><h2>{rayLabel(r)}</h2><button class="all" onclick={() => (rayon = r)}>{t('boutique.toutVoir')}</button></div>
           <div class="shelf" class:fit={list.length <= 3}>{#each list as o (o.id)}{@render tile(o)}{/each}</div>
         {/if}
       {/each}
     {:else}
       <div class="grid">{#each items as o (o.id)}{@render tile(o)}{/each}</div>
     {/if}
-    <p class="muted s12 note">Les accessoires gagnés en jouant (voyage, exploits) ne s’achètent pas : ils t’attendent au vestiaire.</p>
+    <p class="muted s12 note">{t('boutique.note')}</p>
   {/if}
 </section>
 

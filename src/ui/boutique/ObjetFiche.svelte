@@ -1,5 +1,7 @@
 <script lang="ts">
   // M8 · Aperçu d'un objet (maquettes M8-apercu et M8-theme, lot 12, validées) : aperçu, prix, achat, souhait.
+  import { t } from '../../i18n'
+  import { localeOf } from '../../i18n/helpers'
   import { BY_ID, canBuy, OPTIONNELS, daysToEarn, priceOf } from '../../engine/boutique'
   import { buy, setWish, wear } from '../../db/boutique-data'
   import type { Timbre } from '../../engine/sfx-motifs'
@@ -77,61 +79,61 @@
 {#if o && $shop && check}
   <section class="fiche">
     <div class="top">
-      <SubHead over="Boutique" title={o.nom} back="#/profil/boutique" />
-      <span class="bal" bind:this={balEl} aria-label="Solde : {balShown ?? $shop.balance} lei"><Leu size={18} />{(balShown ?? $shop.balance).toLocaleString('fr-FR')}</span>
+      <SubHead over={t('objetFiche.boutique')} title={o.nom} back="#/profil/boutique" />
+      <span class="bal" bind:this={balEl} aria-label={t('boutique.soldeAria', { n: balShown ?? $shop.balance })}><Leu size={18} />{(balShown ?? $shop.balance).toLocaleString(localeOf())}</span>
     </div>
 
     <div class="stage" bind:this={stageEl}>
       {#if o.slot === 'accessoire'}
         <Cigogne humeur="contente" taille={170} accessoire={o.value} />
-        <span class="muted s12">Aperçu sur Barza</span>
+        <span class="muted s12">{t('objetFiche.apercuBarza')}</span>
       {:else if o.slot === 'theme'}
-        <div class="mini theme-{o.value}" role="img" aria-label="Aperçu du thème {o.nom}">
-          <b class="mt">Bună seara, Léo</b>
+        <div class="mini theme-{o.value}" role="img" aria-label={t('objetFiche.apercuTheme', { nom: o.nom })}>
+          <b class="mt">{t('objetFiche.bonsoir')}</b>
           <div class="frise" aria-hidden="true"></div>
-          <div class="mcard"><span class="muted">Objectif du jour</span><b>260 / 400 XP</b><span class="mbar"><span></span></span></div>
-          <div class="mbtn">Vocabulaire</div>
+          <div class="mcard"><span class="muted">{t('objetFiche.objectif')}</span><b>{t('objetFiche.xp')}</b><span class="mbar"><span></span></span></div>
+          <div class="mbtn">{t('objetFiche.vocabulaire')}</div>
         </div>
       {:else if o.slot === 'frise'}
         <div class="frise big f-{o.value}" aria-hidden="true"></div>
-        <span class="muted s12">En haut de chaque écran</span>
+        <span class="muted s12">{t('objetFiche.hautEcran')}</span>
       {:else if o.slot === 'timbre'}
         <Icone objet={o} size={64} />
-        <button class="btn secondary" onclick={listen}>Écouter</button>
+        <button class="btn secondary" onclick={listen}>{t('objetFiche.ecouter')}</button>
       {:else if o.slot === 'titre'}
-        <span class="ttl"><b>Léo</b><span lang="ro">« {o.value} »</span></span>
+        <span class="ttl"><b>{t('profil.nom')}</b><span lang="ro">« {o.value} »</span></span>
       {:else if o.slot === 'confettis'}
         <Icone objet={o} size={64} />
-        <button class="btn secondary" onclick={() => confetti({ x: innerWidth / 2, y: innerHeight * 0.4 }, 60, undefined, o!.value)}>Voir les confettis</button>
+        <button class="btn secondary" onclick={() => confetti({ x: innerWidth / 2, y: innerHeight * 0.4 }, 60, undefined, o!.value)}>{t('objetFiche.voirConfettis')}</button>
       {:else if o.slot === 'cri'}
         <Icone objet={o} size={64} />
-        <button class="btn secondary" onclick={() => cri(o!.value)}>Écouter</button>
+        <button class="btn secondary" onclick={() => cri(o!.value)}>{t('objetFiche.ecouter')}</button>
       {:else if o.slot === 'cadre'}
         <div class="cadre-p cadre-{o.value}"><Cigogne humeur="contente" taille={110} /></div>
-        <span class="muted s12">Autour de ta pastille et de Barza dans le Profil</span>
+        <span class="muted s12">{t('objetFiche.autourProfil')}</span>
       {:else if o.slot === 'bulle'}
-        <div class="bul bulle-{o.value}"><b lang="ro">Bună ziua, Léo!</b><span>Bonjour, Léo !</span></div>
+        <div class="bul bulle-{o.value}"><b lang="ro">{t('objetFiche.bulleRo')}</b><span>{t('objetFiche.bulleFr')}</span></div>
       {:else if o.slot?.startsWith('tenue_')}
         <img class="px" src={tenueSprite(o.value as TenueId)} alt="" width="112" height="120" />
-        <span class="muted s12">Dans toutes les scènes</span>
+        <span class="muted s12">{t('objetFiche.toutesScenes')}</span>
       {:else}
         <Icone objet={o} size={72} />
-        <span class="muted s12">{$shop.gelReserve ? 'Un gel acheté t’attend déjà en réserve.' : 'Aucun gel acheté en réserve.'}</span>
+        <span class="muted s12">{$shop.gelReserve ? t('objetFiche.gelReserve') : t('objetFiche.gelAucun')}</span>
       {/if}
     </div>
 
     <div class="info">
-      <div class="nh"><h2>{o.nom}</h2>{#if !owned}<span class="pr"><Leu size={18} />{check.price.toLocaleString('fr-FR')}</span>{/if}</div>
+      <div class="nh"><h2>{o.nom}</h2>{#if !owned}<span class="pr"><Leu size={18} />{check.price.toLocaleString(localeOf())}</span>{/if}</div>
       <p>{o.desc}</p>
       {#if owned}
-        <p class="ok">Acquis{worn ? ' · tu le portes' : ''}</p>
+        <p class="ok">{worn ? t('objetFiche.acquisPorte') : t('objetFiche.acquis')}</p>
       {:else if check.ok}
-        <div class="card line"><span class="muted">Solde après l’achat</span><span class="pr"><Leu size={14} />{($shop.balance - check.price).toLocaleString('fr-FR')}</span></div>
+        <div class="card line"><span class="muted">{t('objetFiche.soldeApres')}</span><span class="pr"><Leu size={14} />{($shop.balance - check.price).toLocaleString(localeOf())}</span></div>
       {:else if check.why === 'solde'}
         <div class="card miss">
-          <div class="line"><span>Il te manque</span><span class="pr"><Leu size={14} />{check.missing}</span></div>
+          <div class="line"><span>{t('objetFiche.ilTeManque')}</span><span class="pr"><Leu size={14} />{check.missing}</span></div>
           <span class="bar" aria-hidden="true"><span style:width="{Math.min(100, ($shop.balance / check.price) * 100)}%"></span></span>
-          <span class="muted s12">Environ {daysToEarn(check.missing ?? 0, $shop.perDay)} jour{daysToEarn(check.missing ?? 0, $shop.perDay) > 1 ? 's' : ''} à ton rythme habituel</span>
+          <span class="muted s12">{t('objetFiche.jours', { n: daysToEarn(check.missing ?? 0, $shop.perDay) })}</span>
         </div>
       {/if}
       {#if error}<p class="err" role="alert">{error}</p>{/if}
@@ -139,21 +141,21 @@
 
     <div class="actions">
       {#if owned && o.slot}
-        <button class="btn block" class:halo bind:this={porterBtn} disabled={worn || busy} onclick={() => wear(o!.slot!, o!.value)}>{worn ? 'Porté' : 'Porter'}</button>
-        {#if worn && (OPTIONNELS.includes(o.slot))}<button class="btn secondary block" onclick={() => wear(o!.slot!, undefined)}>Retirer</button>{/if}
+        <button class="btn block" class:halo bind:this={porterBtn} disabled={worn || busy} onclick={() => wear(o!.slot!, o!.value)}>{worn ? t('objetFiche.porte') : t('objetFiche.porter')}</button>
+        {#if worn && (OPTIONNELS.includes(o.slot))}<button class="btn secondary block" onclick={() => wear(o!.slot!, undefined)}>{t('objetFiche.retirer')}</button>{/if}
       {:else if check.ok}
-        <button class="btn block" bind:this={buyBtn} disabled={busy} onclick={purchase}>Acheter pour {check.price.toLocaleString('fr-FR')} lei</button>
+        <button class="btn block" bind:this={buyBtn} disabled={busy} onclick={purchase}>{t('objetFiche.acheter', { n: check.price.toLocaleString(localeOf()) })}</button>
       {:else}
-        <button class="btn block" disabled>{check.why === 'reserve' ? 'Un gel déjà en réserve' : 'Pas encore assez de lei'}</button>
+        <button class="btn block" disabled>{check.why === 'reserve' ? t('objetFiche.gelDejaReserve') : t('objetFiche.pasAssez')}</button>
       {/if}
       {#if !owned && o.id !== 'gel'}
         {#if $shop.wish?.id === o.id}
-          <button class="link" onclick={() => setWish(undefined)}>Dans tes souhaits · retirer</button>
+          <button class="link" onclick={() => setWish(undefined)}>{t('objetFiche.souhaitRetirer')}</button>
         {:else}
-          <button class="link" onclick={() => setWish(o!.id)}>Ajouter à mes souhaits</button>
+          <button class="link" onclick={() => setWish(o!.id)}>{t('objetFiche.souhaitAjouter')}</button>
         {/if}
       {/if}
-      {#if owned}<a class="link" href="#/profil/vestiaire">Voir le vestiaire →</a>{/if}
+      {#if owned}<a class="link" href="#/profil/vestiaire">{t('objetFiche.voirVestiaire')}</a>{/if}
     </div>
   </section>
 {/if}

@@ -1,6 +1,8 @@
 <script lang="ts">
   // S3 · Note de fin d'exercice D → S+ et lei gagnés (maquettes S3-note et S3-note-lent, lot 12, validées).
   // Les lei sont crédités une seule fois par session (clé = début de la session), voir db/lei-data.ts.
+  import { t } from '../../i18n'
+  import { localeOf } from '../../i18n/helpers'
   import { liveQuery } from 'dexie'
   import { onMount } from 'svelte'
   import { db, DEFAULT_SETTINGS } from '../../db/db'
@@ -27,20 +29,20 @@
   })
 
   const COL: Record<Grade, string> = { D: '#8c7e72', C: '#b07a4a', B: '#d9c29a', A: 'var(--ocre)', S: 'var(--accent)', 'S+': 'var(--accent)' }
-  const secs = (ms?: number) => (ms === undefined ? '' : `${(ms / 1000).toLocaleString('fr-FR', { maximumFractionDigits: 1 })} s`)
+  const secs = (ms?: number) => (ms === undefined ? '' : `${(ms / 1000).toLocaleString(localeOf(), { maximumFractionDigits: 1 })} s`)
   let g = $derived(res?.grade)
   let rhythmSub = $derived.by(() => {
     if (!g) return ''
-    if (g.untimed) return 'Pas de chrono ici : 10 points d’office'
-    const base = `${secs(g.avgMs)} par bonne réponse (cible ${secs(g.avgTargetMs)})`
-    return g.rhythm === 0 ? `${base} : pas de bonus, aucune pénalité` : `${base} · l’audio ne compte pas`
+    if (g.untimed) return t('lei.sansChrono')
+    const vars = { moy: secs(g.avgMs), cible: secs(g.avgTargetMs) }
+    return t(g.rhythm === 0 ? 'lei.rythmeNeutre' : 'lei.rythmeAudio', vars)
   })
 </script>
 
 {#if res && g}
   <div class="card note">
     <div class="top">
-      <div class="stamp" role="img" aria-label="Note {g.grade}" style:--c={COL[g.grade]}>
+      <div class="stamp" role="img" aria-label={t('lei.noteAria', { grade: g.grade })} style:--c={COL[g.grade]}>
         <svg width="88" height="88" viewBox="0 0 104 104" aria-hidden="true">
           <circle cx="52" cy="52" r="47" fill="var(--surface)" stroke="var(--c)" stroke-width="4" />
           <circle cx="52" cy="52" r="39" fill="none" stroke="var(--c)" stroke-width="2" stroke-dasharray="4 4" />
@@ -49,37 +51,37 @@
         <span class:plus={g.grade === 'S+'}>{g.grade}</span>
       </div>
       <div class="sum">
-        <span class="label">Note</span>
-        <span class="score">Score {g.score} sur 100</span>
-        <span class="muted s12">{g.n - g.faults} sur {g.n}{g.faults === 0 ? ' · sans faute' : ''}</span>
+        <span class="label">{t('lei.note')}</span>
+        <span class="score">{t('lei.score', { score: g.score })}</span>
+        <span class="muted s12">{t(g.faults === 0 ? 'lei.surNSansFaute' : 'lei.surN', { ok: g.n - g.faults, n: g.n })}</span>
       </div>
     </div>
     <div class="part">
-      <div class="ph"><span>Précision</span><b>{Math.round(g.precision)} / 80</b></div>
+      <div class="ph"><span>{t('lei.precision')}</span><b>{t('lei.sur80', { n: Math.round(g.precision) })}</b></div>
       <div class="meter" aria-hidden="true"><div style:width="{g.precision / 80 * 100}%"></div></div>
     </div>
     <div class="part">
-      <div class="ph"><span>Rythme</span><b>{Math.round(g.rhythm)} / 10</b></div>
+      <div class="ph"><span>{t('lei.rythme')}</span><b>{t('lei.sur10', { n: Math.round(g.rhythm) })}</b></div>
       <div class="meter" aria-hidden="true"><div style:width="{g.rhythm * 10}%"></div></div>
       <span class="muted s12">{rhythmSub}</span>
     </div>
     <div class="part">
-      <div class="ph"><span>Rattrapage</span><b>{g.catchUp} / 10</b></div>
+      <div class="ph"><span>{t('lei.rattrapage')}</span><b>{t('lei.sur10', { n: g.catchUp })}</b></div>
       <div class="meter ok" aria-hidden="true"><div style:width="{g.catchUp * 10}%"></div></div>
-      <span class="muted s12">{g.catchUpCount ? `${g.catchUpCount} élément${g.catchUpCount > 1 ? 's' : ''} déjà raté${g.catchUpCount > 1 ? 's' : ''} réussi${g.catchUpCount > 1 ? 's' : ''} du premier coup` : 'Aucune ancienne erreur rattrapée dans cette série'}</span>
+      <span class="muted s12">{g.catchUpCount ? t('lei.rattrapes', { n: g.catchUpCount }) : t('lei.aucunRattrapage')}</span>
     </div>
   </div>
 
   <div class="gain">
     <TasDePieces lei={res.total} {reduce} />
     <div class="gtxt">
-      <span class="label">Gagné</span>
-      <span class="big">+{res.total} <Leu size={26} label="lei" /></span>
-      <span class="muted s12">{g.grade} · {g.n} question{g.n > 1 ? 's' : ''} : {res.lei}</span>
+      <span class="label">{t('lei.gagne')}</span>
+      <span class="big">+{res.total} <Leu size={26} label={t('lei.leiMot')} /></span>
+      <span class="muted s12">{t('lei.detail', { grade: g.grade, n: g.n, lei: res.lei })}</span>
       {#each res.gains as x}<span class="muted s12">{x.label} : +{x.amount}</span>{/each}
     </div>
   </div>
-  <button class="link" onclick={() => (showBareme = true)}>Comment gagner des lei →</button>
+  <button class="link" onclick={() => (showBareme = true)}>{t('lei.comment')}</button>
   {#if res.ghost}<DuelFin duel={res.ghost} score={g.score} record={res.record} />{/if}
   {#if badges.length}<BadgesFin {badges} />{/if}
   {#if showBareme}<LeiBareme onclose={() => (showBareme = false)} />{/if}

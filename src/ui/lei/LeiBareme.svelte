@@ -1,56 +1,57 @@
 <script lang="ts">
   // X2 · Comment gagner des lei (maquette validée, lot 12). Feuille modale, même gabarit que X1.
+  import { t } from '../../i18n'
   import { GRADES, GRADE_MIN, LEI_BONUS, LEI_PER_10 } from '../../engine/lei'
   import Leu from './Leu.svelte'
   let { onclose }: { onclose: () => void } = $props()
   const range = (i: number) => {
     const g = GRADES[i]
-    if (g === 'S+') return `${GRADE_MIN['S+']} et plus, sans faute`
-    if (g === 'D') return `moins de ${GRADE_MIN.C}`
-    return `${GRADE_MIN[g]} à ${GRADE_MIN[GRADES[i + 1]] - 1}`
+    if (g === 'S+') return t('lei.plusSansFaute', { min: GRADE_MIN['S+'] })
+    if (g === 'D') return t('lei.moinsDe', { min: GRADE_MIN.C })
+    return t('lei.deA', { min: GRADE_MIN[g], max: GRADE_MIN[GRADES[i + 1]] - 1 })
   }
   const others: [string, number, string?][] = [
-    ['Objectif du jour atteint', LEI_BONUS.objectif],
-    ['7 jours de série', LEI_BONUS.serie7],
-    ['Nouvelle étape du voyage', LEI_BONUS.etape],
-    ['Nouveau palier de rang', LEI_BONUS.palier],
-    ['Record personnel battu', LEI_BONUS.record, 'tu bats ton fantôme : meilleur score sur ce type d’exercice, 8 questions ou plus'],
-    ['Boss vaincu (1re fois)', LEI_BONUS.boss, 'avec un coffre'],
-    ['Badge de succès', 10, 'bronze 10, argent 25, or 50'],
+    [t('lei.objectifAtteint'), LEI_BONUS.objectif],
+    [t('lei.serie7'), LEI_BONUS.serie7],
+    [t('lei.etape'), LEI_BONUS.etape],
+    [t('lei.palier'), LEI_BONUS.palier],
+    [t('lei.record'), LEI_BONUS.record, t('lei.recordSub')],
+    [t('lei.boss'), LEI_BONUS.boss, t('lei.bossSub')],
+    [t('lei.badge'), 10, t('lei.badgeSub')],
   ]
 </script>
 
 <div class="scrim" role="presentation" onclick={onclose}></div>
 <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="lei-title">
   <div class="head">
-    <button class="close" aria-label="Fermer" onclick={onclose}>
+    <button class="close" aria-label={t('lei.fermer')} onclick={onclose}>
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
-    <h1 id="lei-title">Comment gagner des lei</h1>
+    <h1 id="lei-title">{t('lei.baremeTitre')}</h1>
   </div>
   <div class="frise" aria-hidden="true"></div>
   <div class="body">
     <div class="card blk">
-      <span class="label">La note de fin d’exercice</span>
-      <p class="intro"><b>Précision</b> sur 80 (presque juste = ½) · <b>Rythme</b> sur 10, un bonus seulement · <b>Rattrapage</b> sur 10 : +5 par erreur passée réussie du premier coup.</p>
-      <p class="sub">Pas de chrono en révisions. L’écoute audio ne compte pas dans le temps.</p>
+      <span class="label">{t('lei.noteFinTitre')}</span>
+      <p class="intro"><b>{t('lei.introPrecision')}</b>{t('lei.introPrecisionSuite')}<b>{t('lei.introRythme')}</b>{t('lei.introRythmeSuite')}<b>{t('lei.introRattrapage')}</b>{t('lei.introRattrapageSuite')}</p>
+      <p class="sub">{t('lei.pasDeChrono')}</p>
     </div>
     <div class="card blk">
-      <span class="label">Lei pour 10 questions</span>
+      <span class="label">{t('lei.pour10')}</span>
       {#each [...GRADES].reverse() as g, k}
         <div class="row"><span><b>{g}</b> <span class="sub inline">{range(GRADES.length - 1 - k)}</span></span><span class="val">{LEI_PER_10[g]} <Leu size={14} /></span></div>
       {/each}
-      <p class="sub">Jusqu’à 20 questions comptées · B2 ×1,2, C1 ×1,4</p>
+      <p class="sub">{t('lei.jusqua')}</p>
     </div>
     <div class="card blk">
-      <span class="label">Autres gains</span>
+      <span class="label">{t('lei.autresGains')}</span>
       {#each others as [lab, n, sub]}
         <div class="row"><span>{lab}{#if sub}<span class="sub">{sub}</span>{/if}</span><span class="val">{n} <Leu size={14} /></span></div>
       {/each}
     </div>
     <div class="card blk">
-      <span class="label">Même contenu le même jour</span>
-      <p class="intro">2<sup>e</sup> fois ½, 3<sup>e</sup> fois ¼, ensuite 0. Un mot maîtrisé revu sans être dû compte ½.</p>
+      <span class="label">{t('lei.memeContenu')}</span>
+      <p class="intro">2<sup>{t('lei.ordinal')}</sup>{t('lei.fois2')}<sup>{t('lei.ordinal')}</sup>{t('lei.fois3')}</p>
     </div>
   </div>
 </div>

@@ -1,5 +1,7 @@
 <script lang="ts">
   // Boutique et Vestiaire côte à côte, illustrés (lot 20) : en bas de l'accueil et dans le Profil.
+  import { t } from '../../i18n'
+  import { localeOf } from '../../i18n/helpers'
   import { liveQuery } from 'dexie'
   import { leiBalance } from '../../db/lei-data'
   import Illus from './Illus.svelte'
@@ -10,13 +12,13 @@
 <div class="duo">
   <a class="shop" href="#/profil/boutique">
     <span class="pic"><Illus kind="boutique" /></span>
-    <b>Boutique</b>
-    <span class="s">{big ? 'Thèmes, frises, sons, tenues, décors' : `${($lei ?? 0).toLocaleString('fr-FR')} lei à dépenser`}</span>
+    <b>{t('boutiqueVestiaire.boutique')}</b>
+    <span class="s">{big ? t('boutiqueVestiaire.boutiqueGrand') : t('boutiqueVestiaire.leiADepenser', { n: ($lei ?? 0).toLocaleString(localeOf()) })}</span>
   </a>
   <a class="shop" href="#/profil/vestiaire">
     <span class="pic"><Illus kind="vestiaire" /></span>
-    <b>Vestiaire</b>
-    <span class="s">{big ? 'Ce que tu possèdes, ce que porte Barza' : 'Habille Barza'}</span>
+    <b>{t('boutiqueVestiaire.vestiaire')}</b>
+    <span class="s">{big ? t('boutiqueVestiaire.vestiaireGrand') : t('boutiqueVestiaire.habille')}</span>
   </a>
 </div>
 

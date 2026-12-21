@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.92.0 — 2026-12-21
+
+Storklang v2, étape 16 : la boutique, le vestiaire, la fiche d'objet, l'animation d'achat et les lei (note de fin d'exercice, barème, tas de pièces) lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/boutique.ts` ; `RAYONS` ne garde que les identifiants, les libellés viennent du catalogue
+- Aucun écart visible (comparaison avant/après dans le navigateur)
+- Restent dans le moteur : noms et descriptions du catalogue d'objets, libellés des gains de la note, `annonceAchat`
+
 ## 0.91.0 — 2026-12-21
 
 Storklang v2, étape 15 : le voyage (Ta route, fiche d'étape, récompenses d'étape et de palier, carnet de famille, fiche d'allié, bandeau d'étape) lit ses textes dans le catalogue.

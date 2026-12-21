@@ -17,7 +17,9 @@ const EXTRACTED = ['src/ui/TabBar.svelte', 'src/ui/screens/Accueil.svelte', 'src
   'src/ui/jour/Scene.svelte', 'src/ui/jour/Exercices.svelte', 'src/ui/jour/JeuTrous.svelte', 'src/ui/jour/JeuVendange.svelte', 'src/ui/jour/FeteFin.svelte', 'src/ui/jour/Marche.svelte',
   'src/ui/lire/LireParler.svelte', 'src/ui/lire/Histoires.svelte', 'src/ui/lire/Lecteur.svelte', 'src/ui/lire/Repeter.svelte',
   'src/ui/onboarding/Onboarding.svelte', 'src/ui/onboarding/PlacementTest.svelte', 'src/ui/onboarding/PlacementResult.svelte',
-  'src/ui/voyage/Voyage.svelte', 'src/ui/voyage/Etape.svelte', 'src/ui/voyage/Recompense.svelte', 'src/ui/voyage/Allie.svelte', 'src/ui/voyage/Carnet.svelte', 'src/ui/voyage/StageStrip.svelte']
+  'src/ui/voyage/Voyage.svelte', 'src/ui/voyage/Etape.svelte', 'src/ui/voyage/Recompense.svelte', 'src/ui/voyage/Allie.svelte', 'src/ui/voyage/Carnet.svelte', 'src/ui/voyage/StageStrip.svelte',
+  'src/ui/boutique/Boutique.svelte', 'src/ui/boutique/BoutiqueVestiaire.svelte', 'src/ui/boutique/Vestiaire.svelte', 'src/ui/boutique/ObjetFiche.svelte', 'src/ui/boutique/AchatScene.svelte',
+  'src/ui/lei/NoteFin.svelte', 'src/ui/lei/LeiBareme.svelte', 'src/ui/lei/TasDePieces.svelte']
 
 /** Gabarit d'un fichier Svelte : tout sauf <script> et <style>, commentaires HTML et SVG retirés. */
 function template(src: string): string {
