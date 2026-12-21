@@ -11,8 +11,8 @@ describe('rotation des scènes de l’accueil', () => {
     for (const s of SAISONS) for (const m of MOMENTS) expect(scenesValables(s, m)).toContain('feu')
   })
 
-  it('hiver de jour : renard, feu et étang gelé ; hiver de nuit : étang gelé et feu', () => {
-    for (const m of ['aube', 'jour', 'soir'] as Moment[]) expect(scenesValables('hiver', m)).toEqual(['feu', 'renard', 'etang-gele'])
+  it('hiver : feu et étang gelé, de jour comme de nuit', () => {
+    for (const m of ['aube', 'jour', 'soir'] as Moment[]) expect(scenesValables('hiver', m)).toEqual(['feu', 'etang-gele'])
     expect(scenesValables('hiver', 'nuit')).toEqual(['feu', 'etang-gele'])
   })
 
@@ -26,16 +26,17 @@ describe('rotation des scènes de l’accueil', () => {
   it('tourne dans l’ordre sans jamais répéter la même scène quand il y en a plusieurs', () => {
     let derniere: SceneId | null = null
     const vues: SceneId[] = []
-    for (let i = 0; i < 6; i++) {
+    for (let i = 0; i < 4; i++) {
       derniere = sceneSuivante('hiver', 'jour', derniere)
       vues.push(derniere)
     }
-    expect(vues).toEqual(['feu', 'renard', 'etang-gele', 'feu', 'renard', 'etang-gele'])
+    expect(vues).toEqual(['feu', 'etang-gele', 'feu', 'etang-gele'])
   })
 
   it('saute les scènes qui ne sont pas valables au moment courant', () => {
     expect(sceneSuivante('hiver', 'nuit', 'feu')).toBe('etang-gele')
-    expect(sceneSuivante('hiver', 'nuit', 'renard')).toBe('etang-gele')
+    // Ancienne scène retirée (renard), encore retenue sur certains téléphones : on repart du début.
+    expect(sceneSuivante('hiver', 'nuit', 'renard')).toBe('feu')
     expect(sceneSuivante('hiver', 'nuit', 'etang-gele')).toBe('feu')
   })
 
@@ -80,7 +81,6 @@ describe('rotation des scènes de l’accueil', () => {
     expect(fichierScene('etang-gele', 'hiver', 'nuit')).toBe('etang-gele-nuit')
     expect(fichierScene('etang-gele', 'hiver', 'aube')).toBe('etang-gele')
     expect(fichierScene('plage', 'ete', 'nuit')).toBe('plage-nuit')
-    expect(fichierScene('renard', 'hiver', 'jour')).toBe('renard')
     expect(fichierScene('etang-automne', 'automne', 'soir')).toBe('etang-automne')
     expect(fichierScene('etang-automne', 'automne', 'nuit')).toBe('etang-automne-nuit')
   })

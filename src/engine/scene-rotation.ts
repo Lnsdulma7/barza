@@ -6,7 +6,7 @@
 import type { Moment } from './moment'
 import type { Saison } from './saison'
 
-export type SceneId = 'feu' | 'renard' | 'etang-gele' | 'etang-pluie' | 'plage' | 'etang-automne' | 'lavandes' | 'chasse' | 'ecole'
+export type SceneId = 'feu' | 'etang-gele' | 'etang-pluie' | 'plage' | 'etang-automne' | 'lavandes' | 'chasse' | 'ecole'
 
 export interface SceneDef {
   id: SceneId
@@ -21,7 +21,6 @@ const JOURNEE: Moment[] = ['aube', 'jour', 'soir']
 export const SCENES: SceneDef[] = [
   // Le feu existe dans toutes les saisons (4 saisons, 4 moments en hiver, un seul habillage ailleurs).
   { id: 'feu', saisons: ['printemps', 'ete', 'automne', 'hiver'], moments: TOUS },
-  { id: 'renard', saisons: ['hiver'], moments: JOURNEE },
   { id: 'etang-gele', saisons: ['hiver'], moments: TOUS },
   // Étang sous la pluie : la météo du téléphone n'est pas lisible hors-ligne (voir le journal), donc simplement dans la rotation du printemps.
   { id: 'etang-pluie', saisons: ['printemps'], moments: JOURNEE },
