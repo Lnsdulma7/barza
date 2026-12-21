@@ -1,5 +1,7 @@
 // Installation de la PWA : on garde l'événement « beforeinstallprompt » d'Android/Chrome
 // pour proposer « Installer Barza » au bon moment (O6).
+import { isNativeApp } from '../platform/native'
+
 interface InstallPromptEvent extends Event {
   prompt(): Promise<void>
   userChoice: Promise<{ outcome: 'accepted' | 'dismissed' }>
@@ -9,7 +11,8 @@ export const install = $state({
   available: false,
   installed:
     typeof window !== 'undefined' &&
-    (window.matchMedia?.('(display-mode: standalone)').matches || (navigator as { standalone?: boolean }).standalone === true),
+    (isNativeApp() ||
+      window.matchMedia?.('(display-mode: standalone)').matches || (navigator as { standalone?: boolean }).standalone === true),
 })
 
 let deferred: InstallPromptEvent | null = null

@@ -3,6 +3,7 @@ import Dexie from 'dexie'
 import { buildBackup, parseBackup, type BackupFile } from './backup'
 import { db, type BarzaDB, type InstalledPack } from './db'
 import { convertPack } from '../engine/content-convert'
+import { saveFile } from '../platform/native'
 
 export async function exportAll(appVersion: string, reason: BackupFile['reason'] = 'manual', base: BarzaDB = db) {
   const data = {
@@ -70,11 +71,6 @@ export async function exportStoredBackup(appVersion: string, name = 'barza'): Pr
   }
 }
 
-export function downloadBackup(file: BackupFile) {
-  const blob = new Blob([JSON.stringify(file, null, 1)], { type: 'application/json' })
-  const a = document.createElement('a')
-  a.href = URL.createObjectURL(blob)
-  a.download = `barza-sauvegarde-${file.exportedAt.slice(0, 10)}.json`
-  a.click()
-  setTimeout(() => URL.revokeObjectURL(a.href), 1000)
+export async function downloadBackup(file: BackupFile): Promise<void> {
+  await saveFile(`barza-sauvegarde-${file.exportedAt.slice(0, 10)}.json`, 'application/json', JSON.stringify(file, null, 1))
 }

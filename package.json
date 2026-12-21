@@ -1,7 +1,7 @@
 {
   "name": "barza",
   "private": true,
-  "version": "0.121.0",
+  "version": "0.122.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -10,9 +10,12 @@
     "check": "svelte-check --tsconfig ./tsconfig.app.json && tsc -p tsconfig.node.json && tsc -p tsconfig.tools.json",
     "check:content": "tsx scripts/check-content.ts",
     "test": "vitest run",
-    "icons": "python3 -I scripts/make-icons.py src/assets/cigogne/contente.svg public/icons"
+    "icons": "python3 -I scripts/make-icons.py src/assets/cigogne/contente.svg public/icons",
+    "build:android": "BARZA_NATIVE=1 npm run build && cap sync android",
+    "android:debug": "npm run build:android && cd android && ./gradlew assembleDebug"
   },
   "devDependencies": {
+    "@capacitor/cli": "^8.7.1",
     "@fontsource/literata": "^5.3.1",
     "@sveltejs/vite-plugin-svelte": "^7.3.1",
     "@tsconfig/svelte": "^5.0.9",
@@ -31,6 +34,10 @@
     "workbox-routing": "^7.4.1"
   },
   "dependencies": {
+    "@capacitor/android": "^8.7.1",
+    "@capacitor/core": "^8.7.1",
+    "@capacitor/filesystem": "^8.1.7",
+    "@capacitor/share": "^8.0.4",
     "@fontsource/caveat": "^5.3.1",
     "@fontsource/plus-jakarta-sans": "^5.3.1",
     "dexie": "^4.4.7",

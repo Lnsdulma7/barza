@@ -4,15 +4,20 @@ import { defineConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
 import pkg from './package.json' with { type: 'json' }
 
-// L'app est servie par GitHub Pages sous /barza/.
-const base = process.env.BARZA_BASE ?? '/barza/'
+// Web : l'app est servie par GitHub Pages sous /barza/.
+// Android (Capacitor, BARZA_NATIVE=1) : les fichiers sont dans l'app, à la racine, et le service worker
+// est inutile (tout est déjà sur le téléphone ; les mises à jour passent par le store).
+const native = process.env.BARZA_NATIVE === '1'
+const base = process.env.BARZA_BASE ?? (native ? '/' : '/barza/')
 
 export default defineConfig({
   base,
   define: { __APP_VERSION__: JSON.stringify(pkg.version) },
+  build: native ? { outDir: 'dist-native', emptyOutDir: true } : undefined,
   plugins: [
     svelte(),
     VitePWA({
+      disable: native,
       // « prompt » : l'app affiche « Nouvelle version disponible » au lieu de se mettre à jour seule.
       registerType: 'prompt',
       // Service worker écrit à la main (src/sw.ts) pour les rappels discrets (v0.10).

@@ -9,6 +9,7 @@
   import GoalSheet from '../xp/GoalSheet.svelte'
   import { openPlacementTest } from '../onboarding/state.svelte'
   import { exportAll, downloadBackup, importAll } from '../../db/backup-io'
+  import { isNativeApp } from '../../platform/native'
   import { parseBackup, type ParsedBackup } from '../../db/backup'
   import { disableReminders, enableReminders, reminderSupport, showExampleReminder, type ReminderSupport } from '../reminders'
   import Switch from '../kit/Switch.svelte'
@@ -59,6 +60,7 @@
   }
 
   let message = $state('')
+  let safetyShared = false
   let pending = $state<{ text: string; preview: ParsedBackup['summary'] } | null>(null)
 
   async function save(patch: Partial<Settings>) {
@@ -66,8 +68,13 @@
   }
 
   async function onExport() {
-    downloadBackup(await exportAll(__APP_VERSION__))
-    message = t('reglages.exportee')
+    try {
+      await downloadBackup(await exportAll(__APP_VERSION__))
+      message = t('reglages.exportee')
+    } catch (err) {
+      console.error('Export impossible', err)
+      message = t('reglages.exportEchec')
+    }
   }
 
   async function onFile(e: Event) {
@@ -85,7 +92,22 @@
   async function confirmImport() {
     if (!pending) return
     // Filet de sécurité : on exporte l'état actuel avant de le remplacer.
-    downloadBackup(await exportAll(__APP_VERSION__, 'pre-update'))
+    if (!safetyShared) {
+      try {
+        await downloadBackup(await exportAll(__APP_VERSION__, 'pre-update'))
+      } catch (err) {
+        console.error('Sauvegarde de sécurité impossible', err)
+        message = t('reglages.sauvegardeEchec')
+        return
+      }
+      // Dans l'app Android, on ne sait pas si le fichier a bien été enregistré : second appui demandé.
+      if (isNativeApp()) {
+        safetyShared = true
+        message = t('reglages.sauvegardeVerifier')
+        return
+      }
+    }
+    safetyShared = false
     const sum = await importAll(pending.text)
     pending = null
     message = t('reglages.importee', { cartes: sum.cards, revisions: sum.reviews })
@@ -168,7 +190,7 @@
       </p>
       <div class="pair">
         <button class="btn" onclick={confirmImport}>{t('reglages.remplacer')}</button>
-        <button class="btn secondary" onclick={() => (pending = null)}>{t('reglages.annuler')}</button>
+        <button class="btn secondary" onclick={() => { pending = null; safetyShared = false }}>{t('reglages.annuler')}</button>
       </div>
     </div>
   {/if}

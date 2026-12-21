@@ -1,6 +1,7 @@
 // Écran de secours si la base locale ne peut pas être mise à niveau au lancement (schéma 3 et suivants).
 // La mise à niveau est « tout ou rien » : les données sont intactes, dans leur ancien format.
 // Sans cet écran, l'app resterait blanche à chaque ouverture. Volontairement sans Svelte ni dépendance.
+import { isNativeApp } from '../platform/native'
 import { downloadBackup, exportStoredBackup } from '../db/backup-io'
 
 export function showUpgradeFailure(target: HTMLElement, err: unknown) {
@@ -21,8 +22,8 @@ export function showUpgradeFailure(target: HTMLElement, err: unknown) {
   save.addEventListener('click', async () => {
     save.disabled = true
     try {
-      downloadBackup(await exportStoredBackup(__APP_VERSION__))
-      status.textContent = 'Sauvegarde enregistrée dans tes Téléchargements.'
+      await downloadBackup(await exportStoredBackup(__APP_VERSION__))
+      status.textContent = isNativeApp() ? 'Sauvegarde prête : choisis où l\'enregistrer.' : 'Sauvegarde enregistrée dans tes Téléchargements.'
     } catch (e) {
       console.error('Export de secours impossible', e)
       status.textContent = "L'export n'a pas marché. Réessaie : tes données restent sur ce téléphone."
