@@ -11,7 +11,7 @@
   import { canRecord, micError, playBlob, startRecording, type MicError } from '../lire/recorder'
   import Stepper from './Stepper.svelte'
 
-  let { lines, onend, onskip, onquit }: { lines: SceneLine[]; onend: (r: { said: number }) => void; onskip: () => void; onquit: () => void } = $props()
+  let { lines, onend, onskip, onquit }: { lines: SceneLine[]; onend: (r: { said: number }) => void; onskip: (r: { said: number }) => void; onquit: () => void } = $props()
 
   let i = $state(0)
   let phase = $state<'ecoute' | 'rec' | 'eval'>('ecoute')
@@ -21,6 +21,8 @@
   let playing = $state<'model' | 'me' | null>(null)
   let mic = $state<MicError | 'nostart' | null>(canRecord() ? null : 'absent')
   let said = 0
+  let starting = $state(false)
+  let destroyed = false
   let run = 0
   let stopRec: (() => void) | null = null
   let stopPlay: (() => void) | null = null
@@ -56,11 +58,14 @@
     stopPlay = playBlob(take, () => { if (mine === run) playing = null })
   }
   async function record() {
-    if (phase === 'rec') return
+    if (phase === 'rec' || starting) return
     halt()
+    starting = true
     try {
       live = []
       const r = await startRecording((v) => { live = [...live.slice(-39), v] })
+      // Quitté pendant la demande d'autorisation : on referme le micro tout de suite.
+      if (destroyed) { r.stop(); return }
       stopRec = r.stop
       phase = 'rec'
       const t0 = Date.now()
@@ -77,6 +82,8 @@
       const m = micError(e)
       mic = m === 'autre' ? 'nostart' : m
       phase = 'ecoute'
+    } finally {
+      starting = false
     }
   }
   function evaluate(v: 'refaire' | 'presque' | 'bien') {
@@ -93,7 +100,7 @@
     stopRec?.()
     f()
   }
-  onDestroy(() => { halt(); clearInterval(tick); stopRec?.() })
+  onDestroy(() => { destroyed = true; halt(); clearInterval(tick); stopRec?.() })
 </script>
 
 <section class="parler">
@@ -108,7 +115,7 @@
     <div class="bubble"><p lang="ro">{plainLine(line.ro)}</p><span class="fr">{line.fr}</span></div>
   </div>
 
-  {#if canSpeak()}
+  {#if canSpeak() && phase !== 'rec' && !starting}
     <button class="btn secondary" onclick={listen}>{playing === 'model' ? t('parler.arreterModele') : t('parler.ecouterModele')}</button>
   {/if}
 
@@ -116,12 +123,12 @@
     {#if phase === 'eval'}
       <p class="muted s14">{t('parler.evalTitre')}</p>
       <div class="row">
-        {#if take}<button class="btn secondary" onclick={playMine}>{playing === 'me' ? t('parler.arreterModele') : t('parler.reecouterMoi')}</button>{/if}
-        <button class="btn secondary" onclick={() => { halt(); take = null; phase = 'ecoute' }}>{t('parler.refaire')}</button>
+        {#if take}<button class="btn secondary" onclick={playMine}>{playing === 'me' ? t('parler.arreterMoi') : t('parler.reecouterMoi')}</button>{/if}
       </div>
     {:else if mic}
       <p class="muted s13" role="status">{mic === 'refuse' ? t('parler.micRefuse') : mic === 'absent' ? t('parler.micAbsent') : t('parler.micPasDemarre')}</p>
       <p class="muted s14">{t('parler.sansMicro')}</p>
+      {#if mic !== 'absent'}<button class="btn secondary" onclick={() => (mic = null)}>{t('parler.reessayerMicro')}</button>{/if}
     {:else if phase === 'rec'}
       <div class="wave" aria-hidden="true">{#each live as v}<i style:height="{8 + v * 38}px"></i>{/each}</div>
       <p class="muted s13" aria-live="polite">{t('parler.enCours', { n: elapsed })}</p>
@@ -134,7 +141,7 @@
 
   {#if phase === 'eval' || (mic && phase !== 'rec')}
     <div class="eval" role="group" aria-label={t('parler.evalTitre')}>
-      <button onclick={() => evaluate('refaire')}><span aria-hidden="true">😕</span>{t('parler.aRefaire')}</button>
+      {#if take}<button onclick={() => evaluate('refaire')}><span aria-hidden="true">😕</span>{t('parler.aRefaire')}</button>{/if}
       <button onclick={() => evaluate('presque')}><span aria-hidden="true">🙂</span>{t('parler.presque')}</button>
       <button onclick={() => evaluate('bien')}><span aria-hidden="true">😄</span>{t('parler.bienDit')}</button>
     </div>
@@ -142,14 +149,14 @@
 
   <p class="muted s12 note">{t('parler.note')}</p>
   <div class="foot">
-    <button class="skip" onclick={() => leave(onskip)}>{t('parler.nePeuxPas')}</button>
+    <button class="skip" onclick={() => leave(() => onskip({ said }))}>{t('parler.nePeuxPas')}</button>
   </div>
 </section>
 
 <style>
   .parler { display: flex; flex-direction: column; gap: 12px; min-height: calc(100dvh - 40px - env(safe-area-inset-top)); padding-bottom: env(safe-area-inset-bottom); }
   .head h1 { margin: 0; font-family: var(--font-title); font-size: 24px; font-weight: 700; }
-  .s12 { font-size: 12px; } .s13 { font-size: 13px; } .s14 { font-size: 14px; margin: 0; }
+  .s12 { font-size: 13px; } .s13 { font-size: 13px; } .s14 { font-size: 14px; margin: 0; }
   .line { display: flex; gap: 8px; align-items: flex-start; }
   .who img { image-rendering: pixelated; }
   .bubble { flex: 1; background: var(--surface-2); border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; gap: 4px; }
@@ -161,10 +168,11 @@
   .mic.on { animation: pulse 1s ease-in-out infinite; }
   @keyframes pulse { 50% { transform: scale(1.06); } }
   :global(html.reduce-motion) .mic.on { animation: none; }
+  @media (prefers-reduced-motion: reduce) { .mic.on { animation: none; } }
   .wave { display: flex; align-items: center; gap: 2px; height: 52px; }
   .wave i { width: 4px; background: var(--ocre); border-radius: 2px; }
-  .eval { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-  .eval button { min-height: 64px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; background: var(--surface); color: var(--text); border: 1px solid color-mix(in srgb, var(--text) 40%, transparent); border-radius: 14px; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+  .eval { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); gap: 8px; }
+  .eval button { min-height: 64px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; background: var(--surface); color: var(--text); border: 1px solid color-mix(in srgb, var(--text) 40%, transparent); border-radius: 14px; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
   .eval span { font-size: 22px; }
   .note { text-align: center; margin: 0; }
   .foot { display: flex; flex-direction: column; }

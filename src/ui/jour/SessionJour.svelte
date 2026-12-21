@@ -174,7 +174,7 @@
 {:else if phase === 'exercices'}
   <Exercices {exercises} {items} silent={noListen} onend={finish} onquit={quit} />
 {:else if phase === 'parler'}
-  <Parler lines={speakLines} onend={(r) => endParler(r.said)} onskip={() => { noSpeak = true; endParler(0) }} onquit={quit} />
+  <Parler lines={speakLines} onend={(r) => endParler(r.said)} onskip={(r) => { noSpeak = true; endParler(r.said) }} onquit={quit} />
 {:else if phase === 'cartes'}
   <Session jour={{ ids: cartesIds, onend: (r) => { warm = r; toBilan() }, onquit: quit }} />
 {:else if phase === 'bilan'}
