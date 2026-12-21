@@ -2,6 +2,7 @@
 // Une ligne = un mot ou une expression ; ses cartes (RO→FR, et FR→RO si débloquée) sont regroupées.
 import type { CefrLevel, Pack } from './content-types'
 import { tx } from './langs'
+import { t, type MessageKey } from '../i18n'
 import { isCardItem, type CardItem } from './packs'
 import { stripDiacritics } from './quiz'
 import { isDue, isNew, Rating, State, type Grade, type ReviewLogEntry, type StoredCard } from './srs'
@@ -11,14 +12,16 @@ export const MASTERED_DAYS = 21
 
 export type CardStatus = 'point-faible' | 'a-revoir' | 'en-cours' | 'nouvelle' | 'maitrisee' | 'suspendue'
 
-export const STATUS_LABELS: Record<CardStatus, string> = {
-  'a-revoir': 'À revoir',
-  'en-cours': 'En cours',
-  maitrisee: 'Maîtrisée',
-  'point-faible': 'Point faible',
-  nouvelle: 'Nouvelle',
-  suspendue: 'Suspendue',
+const STATUS_KEYS: Record<CardStatus, MessageKey> = {
+  'a-revoir': 'cartesMoteur.aRevoir',
+  'en-cours': 'cartesMoteur.enCours',
+  maitrisee: 'cartesMoteur.maitrisee',
+  'point-faible': 'cartesMoteur.pointFaible',
+  nouvelle: 'cartesMoteur.nouvelle',
+  suspendue: 'cartesMoteur.suspendue',
 }
+/** Libellé d'un état de carte dans la langue d'interface. */
+export const statusLabel = (s: CardStatus): string => t(STATUS_KEYS[s])
 
 /** Ordre du filtre « État ». */
 export const STATUS_ORDER: CardStatus[] = ['a-revoir', 'point-faible', 'en-cours', 'nouvelle', 'maitrisee', 'suspendue']
@@ -99,7 +102,7 @@ export interface CardFilters {
 }
 
 /** Libellé du filtre « Déjà vus » (lot 13, ouvert depuis « mots vus » du Profil). */
-export const SEEN_LABEL = 'Déjà vus'
+export const seenLabel = (): string => t('cartesMoteur.vus')
 
 /** Mot déjà vu en révision : au moins une carte non nouvelle (même règle que wordsSeen). */
 export function isSeen(r: Pick<CardRow, 'cards'>): boolean {
@@ -128,12 +131,13 @@ export function filterRows(rows: CardRow[], f: CardFilters): CardRow[] {
   return f.status === 'vus' ? out.sort((a, b) => lastSeen(b) - lastSeen(a)) : out
 }
 
-export const GRADE_LABELS: Record<Grade, string> = {
-  [Rating.Again]: 'À revoir',
-  [Rating.Hard]: 'Difficile',
-  [Rating.Good]: 'Bien',
-  [Rating.Easy]: 'Facile',
-} as Record<Grade, string>
+const GRADE_KEYS = {
+  [Rating.Again]: 'cartesMoteur.aRevoir',
+  [Rating.Hard]: 'cartesMoteur.difficile',
+  [Rating.Good]: 'cartesMoteur.bien',
+  [Rating.Easy]: 'cartesMoteur.facile',
+} as Record<Grade, MessageKey>
+export const gradeLabel = (g: Grade): string => t(GRADE_KEYS[g])
 
 export type HistoryEntry =
   | { kind: 'review'; at: Date; rating: Grade; label: string; direction: StoredCard['direction']; first: boolean }
@@ -146,7 +150,7 @@ export function itemHistory(cards: StoredCard[], log: ReviewLogEntry[]): History
     kind: 'review',
     at: l.reviewedAt,
     rating: l.rating,
-    label: GRADE_LABELS[l.rating],
+    label: gradeLabel(l.rating),
     direction: dir(l.cardId),
     first: l.stateBefore === State.New,
   }))

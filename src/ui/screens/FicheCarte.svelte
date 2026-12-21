@@ -4,7 +4,7 @@
   import { getUiLang, tx } from '../../engine/langs'
   // R4 · Fiche carte : traduction, note MD, exemples, historique, suspendre / réinitialiser.
   import { liveQuery } from 'dexie'
-  import { itemHistory, itemStatus, nextDue, STATUS_LABELS } from '../../engine/cards-list'
+  import { itemHistory, itemStatus, nextDue, statusLabel } from '../../engine/cards-list'
   import { isCardItem, type CardItem } from '../../engine/packs'
   import { formatInterval, isDue } from '../../engine/srs'
   import { themeLabel } from '../../engine/quiz'
@@ -98,7 +98,7 @@
         <span lang="ro" class="ro">{item.ro}</span>
         <span class="fr">{item.fr}</span>
       </div>
-      {#if view.status}<span class="pill st-{view.status}">{STATUS_LABELS[view.status]}</span>{/if}
+      {#if view.status}<span class="pill st-{view.status}">{statusLabel(view.status)}</span>{/if}
     </div>
     <span class="meta">{describe(item, tx(view.pack.title))}</span>
     {#if item.type === 'phrase' && item.literal}

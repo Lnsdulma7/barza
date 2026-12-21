@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.107.0 — 2026-12-21
+
+Storklang v2, étape 30 (messages du moteur, 2/n) : le journal d'erreurs (points de grammaire, formes, temps), les états des cartes, l'historique d'un mot, les intervalles de révision (« 5 j », « 2 mois »…) et les initiales des jours lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/moteurProgression.ts` ; `STATUS_LABELS`, `SEEN_LABEL`, `GRADE_LABELS` deviennent `statusLabel()`, `seenLabel()`, `gradeLabel()`
+- `formatInterval` écrit la décimale selon la langue de l'interface (« 1,1 an »)
+- Mes cartes, fiche d'une carte, Points faibles, Mémo, Erreurs, Profil et Statistiques comparés dans le navigateur : textes identiques à l'ancien
+
 ## 0.106.0 — 2026-12-21
 
 Storklang v2, étape 29 (messages du moteur, 1/n) : les titres de correction (Juste !, Bravo !…), les types et consignes de quiz, les noms de thèmes, les libellés du fil des jours, le message de bonne série et les messages de protection d'objets lisent leurs textes dans le catalogue.

@@ -83,3 +83,9 @@ describe('catalogue français', () => {
     }
   })
 })
+
+describe('listes dans un message', () => {
+  it('les initiales des jours sont sept, de dimanche à samedi', () => {
+    expect(t('initialesJours.semaine').split(' ')).toHaveLength(7)
+  })
+})

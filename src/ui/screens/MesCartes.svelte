@@ -4,7 +4,7 @@
   // R3 · Mes cartes : toutes les cartes, recherche (RO ou FR, sans diacritiques) et filtres.
   import { liveQuery } from 'dexie'
   import { tick } from 'svelte'
-  import { buildRows, filterRows, isSeen, SEEN_LABEL, STATUS_LABELS, STATUS_ORDER, type CardStatus } from '../../engine/cards-list'
+  import { buildRows, filterRows, isSeen, seenLabel, statusLabel, STATUS_ORDER, type CardStatus } from '../../engine/cards-list'
   import { themeLabel, themeSlugs } from '../../engine/quiz'
   import { loadCardsContext } from '../../db/cards-data'
   import { cardFilters as f, listView } from '../cards-filter.svelte'
@@ -39,7 +39,7 @@
       case 'level': return [{ value: '', label: t('mesCartes.tous.niveaux') }, ...options.levels.map((l) => ({ value: l, label: l }))]
       case 'theme': return [{ value: '', label: t('mesCartes.tous.themes') }, ...options.themes.map((th) => ({ value: th, label: themeLabel(th) }))]
       case 'pack': return [{ value: '', label: t('mesCartes.tous.packs') }, ...options.packs.map((p) => ({ value: p.id, label: tx(p.title) }))]
-      case 'status': return [{ value: '', label: t('mesCartes.tous.etats') }, { value: 'vus', label: SEEN_LABEL, count: options.seen }, ...options.statuses.map(({ s, n }) => ({ value: s, label: STATUS_LABELS[s], count: n }))]
+      case 'status': return [{ value: '', label: t('mesCartes.tous.etats') }, { value: 'vus', label: seenLabel(), count: options.seen }, ...options.statuses.map(({ s, n }) => ({ value: s, label: statusLabel(s), count: n }))]
     }
   }
   function current(k: FilterKey): string {
@@ -121,7 +121,7 @@
             </span>
             <span class="fr">{r.item.fr}</span>
           </span>
-          <span class="pill st-{r.status}">{STATUS_LABELS[r.status]}</span>
+          <span class="pill st-{r.status}">{statusLabel(r.status)}</span>
         </a>
       {/each}
     </div>
