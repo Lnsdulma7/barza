@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.77.0 — 2026-12-21
+
+Storklang v2, étape 3 : le Quiz (écran de jeu et feuille de préparation) lit ses textes dans le catalogue.
+
+- `src/i18n/fr/quiz.ts` : écran de jeu, correction, rattrapage, combat de boss, sortie du quiz, feuille de préparation ; pluriels dans les messages
+- Changements minimes à l'écran : apostrophes droites passées en typographiques (’), et « Tes 1 réponse est gardée » devient « Ta réponse est gardée »
+- Restent dans le moteur (étape « messages du moteur ») : consignes des exercices, félicitations, noms des types d'exercices
+
 ## 0.76.0 — 2026-12-21
 
 Storklang v2, étape 2 : l'onglet Réviser lit ses textes dans le catalogue (rien ne change à l'écran).

@@ -1,5 +1,6 @@
 <script lang="ts">
   // R5 · Préparer un quiz (feuille au-dessus de l'onglet Réviser). Maquette validée le 2026-12-09.
+  import { t } from '../i18n'
   import { onMount } from 'svelte'
   import { QUIZ_KINDS, QUIZ_LENGTHS, themeLabel, WEAK_THEME, DEFAULT_QUIZ_CONFIG, type QuizConfig, type QuizKind } from '../engine/quiz'
   import { loadQuizConfig, saveQuizConfig } from '../db/quiz-data'
@@ -36,19 +37,19 @@
 <div class="scrim" role="presentation" onclick={onclose}></div>
 <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="quiz-title">
   <div class="handle" aria-hidden="true"></div>
-  <h1 id="quiz-title">Préparer un quiz</h1>
+  <h1 id="quiz-title">{t('quiz.feuille.titre')}</h1>
 
   <button class="auto" role="switch" aria-checked={config.auto} onclick={() => (config.auto = !config.auto)}>
     <span class="grow">
-      <span class="t">Mélange automatique</span>
-      <span class="small muted">Types et thèmes choisis pour toi</span>
+      <span class="t">{t('quiz.feuille.melange')}</span>
+      <span class="small muted">{t('quiz.feuille.melangeSous')}</span>
     </span>
     <span class="switch" class:on={config.auto} aria-hidden="true"><span></span></span>
   </button>
 
   {#if !config.auto}
     <fieldset>
-      <legend class="kicker">Types d'exercices</legend>
+      <legend class="kicker">{t('quiz.feuille.types')}</legend>
       {#each QUIZ_KINDS as k}
         <label class="check">
           <input type="checkbox" checked={config.kinds.includes(k.id)} onchange={() => toggleKind(k.id)} />
@@ -60,13 +61,13 @@
       {/each}
       <div class="check off">
         <span class="box" aria-hidden="true"></span>
-        <span>Dictée et paires minimales</span>
-        <span class="soon">bientôt</span>
+        <span>{t('quiz.feuille.dictee')}</span>
+        <span class="soon">{t('quiz.feuille.bientot')}</span>
       </div>
     </fieldset>
 
     <fieldset>
-      <legend class="kicker">Thèmes</legend>
+      <legend class="kicker">{t('quiz.feuille.themes')}</legend>
       <div class="chips">
         {#each allThemes as t}
           <button class="chip" aria-pressed={config.themes.includes(t)} onclick={() => toggleTheme(t)}>{themeLabel(t)}</button>
@@ -77,15 +78,15 @@
   {/if}
 
   <fieldset>
-    <legend class="kicker">Longueur</legend>
-    <div class="seg" role="radiogroup" aria-label="Longueur">
+    <legend class="kicker">{t('quiz.feuille.longueur')}</legend>
+    <div class="seg" role="radiogroup" aria-label={t('quiz.feuille.longueur')}>
       {#each QUIZ_LENGTHS as n}
         <button role="radio" aria-checked={config.length === n} class:sel={config.length === n} onclick={() => (config.length = n)}>{n}</button>
       {/each}
     </div>
   </fieldset>
 
-  <button class="btn block big-btn braise" disabled={!canStart} onclick={start}>Lancer le quiz</button>
+  <button class="btn block big-btn braise" disabled={!canStart} onclick={start}>{t('quiz.feuille.lancer')}</button>
 </div>
 
 <style>

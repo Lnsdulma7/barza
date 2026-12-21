@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../../i18n'
   import { frNb } from '../../engine/histoires'
   import Consigne from '../Consigne.svelte'
   import { bumpChemin, loadChemin } from '../../db/jour-data'
@@ -245,7 +246,7 @@
     given = giveUp ? '' : q.choices ? q.choices[picked!] : String(answer)
     gaveUp = giveUp
     verdict = giveUp ? 'faux' : strictVerdict(grade(q, answer), obj.has('aiguille'))
-    title = timedOut ? { text: 'Temps écoulé', tone: 'faux' } as Title : verdictTitle(verdict, verdict === 'juste' ? quiz.combo + 1 : 0, { gaveUp })
+    title = timedOut ? { text: t('quiz.correction.tempsEcoule'), tone: 'faux' } as Title : verdictTitle(verdict, verdict === 'juste' ? quiz.combo + 1 : 0, { gaveUp })
     answerFeedback(verdict, title.tone)
     if (verdict === 'faux') {
       prot = await obj.miss(q.key)
@@ -327,37 +328,36 @@
 
   let missedWords = $derived(quiz.missed.map((id) => items.get(id)?.ro ?? id))
   let rate = $derived(quiz.total ? quiz.firstTry / quiz.total : 0)
-  const plural = (n: number, w: string) => `${n} ${w}${n > 1 ? 's' : ''}`
 </script>
 
 <svelte:window onkeydown={onKey} />
 
 {#snippet listen(text: string, size = 52)}
   {#if canSpeak()}
-    <button class="listen" style:width="{size}px" style:height="{size}px" aria-label="Écouter" onclick={() => speakRo(text)}>
+    <button class="listen" style:width="{size}px" style:height="{size}px" aria-label={t('quiz.ecouter')} onclick={() => speakRo(text)}>
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
     </button>
   {/if}
 {/snippet}
 
 {#if loading}
-  <p class="muted center">Préparation du quiz…</p>
+  <p class="muted center">{t('quiz.preparation')}</p>
 {:else if finished && quiz.total === 0}
   <section class="end">
     <div class="end-head">
       <Cigogne humeur="endormie" taille={104} />
       <div class="end-title">
-        <h1>Rien à interroger</h1>
-        <span class="muted small14">Aucun mot ne correspond à ces réglages. Coche d'autres thèmes ou active le mélange automatique.</span>
+        <h1>{t('quiz.vide.titre')}</h1>
+        <span class="muted small14">{t('quiz.vide.texte')}</span>
       </div>
     </div>
     <div class="spacer"></div>
-    <button class="btn block big-btn" onclick={quit}>Retour</button>
+    <button class="btn block big-btn" onclick={quit}>{t('quiz.vide.retour')}</button>
   </section>
 {:else if finished && sb && sbCity}
   <!-- B2 · Super boss vaincu / B3 · super boss raté -->
   <BossFin boss={{ id: sbCity.superBoss.id, name: sbCity.superBoss.name, stageName: STAGES.find((st) => st.id === sbCity.stage)?.name ?? '', win: sbCity.superBoss.lines.vaincu }}
-    won={sbOver === 'gagne'} sub="{hits} coup{hits > 1 ? 's' : ''} sur {BOSS_LIFE} · {errors} erreur{errors > 1 ? 's' : ''}" retenir={sbRetenir} faults={errors}
+    won={sbOver === 'gagne'} sub={t('quiz.boss.coups', { n: hits, hits, vie: BOSS_LIFE, errors })} retenir={sbRetenir} faults={errors}
     onretry={() => { hits = 0; errors = 0; asked = 0; void setup() }} onlesson={() => go('reviser')} onclose={() => go('accueil', 'voyage')} />
 {:else if finished && practice.current?.fete}
   <!-- E3 · Fête accomplie -->
@@ -369,8 +369,8 @@
       <Cigogne humeur={rate >= 0.7 ? 'fiere' : 'encourage'} taille={104} />
       <div class="end-title">
         <span lang="ro" class="ocre bold small14">{rate >= 0.7 ? 'Bravo, Léo!' : 'Bine, Léo!'}</span>
-        <h1>Quiz terminé</h1>
-        <span class="muted small14">{quiz.firstTry} réussite{quiz.firstTry > 1 ? 's' : ''} sur {quiz.total} du premier coup</span>
+        <h1>{t('quiz.fin.titre')}</h1>
+        <span class="muted small14">{t('quiz.fin.reussites', { n: quiz.firstTry, total: quiz.total })}</span>
       </div>
     </div>
     <div class="frise" aria-hidden="true"></div>
@@ -379,55 +379,55 @@
 
     {#if quiz.bestCombo >= 3}
       <div class="card row-card">
-        <span class="muted small12">Meilleur combo</span>
+        <span class="muted small12">{t('quiz.fin.meilleurCombo')}</span>
         <span class="bold ocre">×{quiz.bestCombo}</span>
       </div>
     {/if}
 
     {#if missedWords.length}
       <div class="card errors">
-        <span class="bold">{plural(missedWords.length, 'erreur')} à revoir</span>
+        <span class="bold">{t('quiz.fin.erreursARevoir', { n: missedWords.length })}</span>
         <span lang="ro" class="muted small12">{missedWords.join(' · ')}</span>
-        <span class="muted small12">Ils sont partis d'office dans tes révisions : les mots déjà appris reviennent aujourd'hui, les nouveaux passent en tête des prochains.</span>
+        <span class="muted small12">{t('quiz.fin.parties')}</span>
       </div>
     {/if}
 
     <div class="spacer"></div>
-    <button class="btn secondary block" onclick={setup}>Refaire un quiz</button>
-    <button class="btn block big-btn" onclick={quit}>Continuer</button>
+    <button class="btn secondary block" onclick={setup}>{t('quiz.fin.refaire')}</button>
+    <button class="btn block big-btn" onclick={quit}>{t('quiz.fin.continuer')}</button>
   </section>
 {:else if q}
   <!-- S1 · Question -->
   <section class="session">
     <div class="top">
-      <div class="progress" role="progressbar" aria-label="Progression" aria-valuemin="0" aria-valuemax={totalQ} aria-valuenow={Math.min(done, totalQ)}>
+      <div class="progress" role="progressbar" aria-label={t('quiz.progression')} aria-valuemin="0" aria-valuemax={totalQ} aria-valuenow={Math.min(done, totalQ)}>
         <div style:width="{(Math.min(done, totalQ) / Math.max(1, totalQ)) * 100}%" class:full={rattrapage}></div>
       </div>
       {#if rattrapage}
-        <span class="count ratt" aria-live="polite">Rattrapage {Math.min(retryDone + 1, retryTotal)}/{retryTotal}</span>
+        <span class="count ratt" aria-live="polite">{t('quiz.rattrapage.compteur', { n: Math.min(retryDone + 1, retryTotal), total: retryTotal })}</span>
       {:else}
       <span class="count">{#if practice.current?.fete}<img class="fete-ico" src={feteIcon(practice.current.fete.icone)} alt="" width="20" height="20" />{/if}{Math.min(done, totalQ)}/{totalQ}</span>
       {/if}
-      <button class="icon" aria-label="Quitter le quiz" onclick={() => (confirmExit = true)}>
+      <button class="icon" aria-label={t('quiz.quitterLabel')} onclick={() => (confirmExit = true)}>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
     </div>
     {#if rattrapage && retryDone === 0}
-      <div class="ratt-ban" role="status"><b>{quiz.total}/{quiz.total} !</b> Il te reste {retryTotal} erreur{retryTotal > 1 ? 's' : ''} à refaire. Dernière ligne droite.</div>
+      <div class="ratt-ban" role="status"><b>{quiz.total}/{quiz.total} !</b> {t('quiz.rattrapage.bandeau', { n: retryTotal })}</div>
     {/if}
     {#if sb && sbCity}
       <div class="card bosscard">
         <img class="px" src={bossSprite(sbCity.superBoss.id, sbMood)} alt={sbCity.superBoss.name} width="60" height="64" />
         <div class="life">
           <span class="life-t"><b>{sbCity.superBoss.name}</b><span class="muted">{BOSS_LIFE - hits} / {BOSS_LIFE}</span></span>
-          <div class="lifebar" role="meter" aria-label="Vie : {BOSS_LIFE - hits} sur {BOSS_LIFE}" aria-valuemin="0" aria-valuemax={BOSS_LIFE} aria-valuenow={BOSS_LIFE - hits}><div style:width="{((BOSS_LIFE - hits) / BOSS_LIFE) * 100}%"></div></div>
-          <span class="muted small12">Erreurs <b class="accent-t">{errors}</b> / {BOSS_MAX_ERRORS} · une erreur = un cœur</span>
+          <div class="lifebar" role="meter" aria-label={t('quiz.boss.vie', { reste: BOSS_LIFE - hits, vie: BOSS_LIFE })} aria-valuemin="0" aria-valuemax={BOSS_LIFE} aria-valuenow={BOSS_LIFE - hits}><div style:width="{((BOSS_LIFE - hits) / BOSS_LIFE) * 100}%"></div></div>
+          <span class="muted small12">{t('quiz.boss.erreurs')} <b class="accent-t">{errors}</b> / {BOSS_MAX_ERRORS} · {t('quiz.boss.uneErreur')}</span>
         </div>
       </div>
     {/if}
     <div class="meta">
       <span class="meta-l">
-        <span class="muted small12">{practice.current ? practice.current.title : 'Quiz'}{isRetry(q) ? ' · deuxième essai' : ''}{item ? ` · ${item.level}` : ''}</span>
+        <span class="muted small12">{practice.current ? practice.current.title : t('quiz.titreParDefaut')}{isRetry(q) ? ` · ${t('quiz.deuxiemeEssai')}` : ''}{item ? ` · ${item.level}` : ''}</span>
         {#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}
       </span>
       <Combo {since} />
@@ -442,9 +442,9 @@
       <Consigne text={q.instruction} />
       {#if q.cloze}
         <p lang="ro" class="cloze">{q.cloze.before}<span class="hole">{typed || '…'}</span>{q.cloze.after}</p>
-        <span class="muted small14 center-t">« {q.cloze.translation} » · forme de base : <b lang="ro">{q.cloze.hint}</b></span>
+        <span class="muted small14 center-t">« {q.cloze.translation} » · {t('quiz.cloze.forme')} : <b lang="ro">{q.cloze.hint}</b></span>
       {:else if deaf}
-        <button class="deaf" aria-label="Réécouter le mot" onclick={() => speakRo(q!.speak)}>
+        <button class="deaf" aria-label={t('quiz.reecouter')} onclick={() => speakRo(q!.speak)}>
           <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1C140C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
         </button>
       {:else if q.promptLang === 'ro'}
@@ -455,45 +455,45 @@
       {:else}
         <span class="big-prompt">{frNb(q.prompt)}</span>
       {/if}
-      {#if hint && !verdict}<span class="lhint">Lanterne : la réponse commence par <b lang="ro">« {hint}… »</b></span>{/if}
+      {#if hint && !verdict}<span class="lhint">{t('quiz.lanterne')} <b lang="ro">« {hint}… »</b></span>{/if}
     </div>
 
     <div class="spacer"></div>
 
     {#if cut}
-      <div class="note-obj" role="status"><img src={objetIcon('epee')} alt="" width="24" height="24" /><span><b>Question tranchée à l’épée.</b> Elle ne reviendra pas dans cet exercice : ni XP, ni cœur perdu, ni effet sur la note.</span></div>
-      <button class="btn block big-btn" onclick={next}>Question suivante</button>
+      <div class="note-obj" role="status"><img src={objetIcon('epee')} alt="" width="24" height="24" /><span><b>{t('quiz.tranchee.titre')}</b> {t('quiz.tranchee.texte')}</span></div>
+      <button class="btn block big-btn" onclick={next}>{t('quiz.tranchee.suivante')}</button>
     {:else if !verdict}
       {#if q.choices}
-        <div class="choices" role="radiogroup" aria-label="Propositions">
+        <div class="choices" role="radiogroup" aria-label={t('quiz.propositions')}>
           {#each q.choices as c, i}
             <button role="radio" aria-checked={picked === i} class="choice" class:sel={picked === i} class:off={keep && !keep.has(i)} disabled={keep && !keep.has(i)}
               lang={q.kind === 'qcm-prod' ? 'ro' : undefined} onclick={() => (picked = i)}>{c}</button>
           {/each}
         </div>
       {:else if q.tiles}
-        <div class="line-answer" aria-label="Ta phrase">
+        <div class="line-answer" aria-label={t('quiz.taPhrase')}>
           {#each placed as ti, pos}
             <button class="tile placed" lang="ro" onclick={() => (placed = placed.filter((_, k) => k !== pos))}>{q.tiles[ti]}</button>
           {:else}
-            <span class="muted small14">Touche les mots dans l'ordre.</span>
+            <span class="muted small14">{t('quiz.ordre.consigne')}</span>
           {/each}
         </div>
         {#if q.extra}
-          <span class="muted small12 extra-hint">Attention : {q.extra} mot{q.extra > 1 ? 's' : ''} en trop, à laisser de côté.</span>
+          <span class="muted small12 extra-hint">{t('quiz.ordre.enTrop', { n: q.extra })}</span>
         {/if}
         <div class="tiles">
-          {#each q.tiles as t, i}
-            <button class="tile" lang="ro" disabled={placed.includes(i)} onclick={() => (placed = [...placed, i])}>{t}</button>
+          {#each q.tiles as tile, i}
+            <button class="tile" lang="ro" disabled={placed.includes(i)} onclick={() => (placed = [...placed, i])}>{tile}</button>
           {/each}
         </div>
       {:else}
         <label class="field">
-          <span class="muted small12">Ta réponse</span>
+          <span class="muted small12">{t('quiz.saisie.taReponse')}</span>
           <input bind:this={input} bind:value={typed} lang="ro" autocomplete="off" autocapitalize="off" spellcheck="false"
             {...{ autocorrect: 'off' }} />
         </label>
-        <span class="muted small12">Les diacritiques comptent : ș et ț avec virgule.</span>
+        <span class="muted small12">{t('quiz.saisie.diacritiques')}</span>
       {/if}
     {/if}
 
@@ -505,42 +505,42 @@
         {#if reste !== undefined}<PerteCoeur {reste} />{/if}
         {#if prot}<ProtectionMsg by={prot} />{/if}
         {#if verdict !== 'juste' && !gaveUp}
-          <div class="pair"><span class="muted small12">Ta réponse</span><span lang={q.kind === 'qcm-rec' ? undefined : 'ro'} class="strike">{given}</span></div>
+          <div class="pair"><span class="muted small12">{t('quiz.saisie.taReponse')}</span><span lang={q.kind === 'qcm-rec' ? undefined : 'ro'} class="strike">{given}</span></div>
         {/if}
         <div class="pair expected">
           <span class="grow">
-            <span class="muted small12">{verdict === 'juste' ? 'Réponse' : 'Réponse attendue'}</span>
+            <span class="muted small12">{verdict === 'juste' ? t('quiz.correction.reponse') : t('quiz.correction.attendue')}</span>
             <span lang={q.kind === 'qcm-rec' ? undefined : 'ro'} class="bold">{q.answer}</span>
           </span>
           {@render listen(q.speak, 44)}
         </div>
         {#if verdict === 'presque'}
-          <p class="small14">Juste, mais attention aux diacritiques (ă, â, î, ș, ț). Pas de bonus de combo cette fois.</p>
+          <p class="small14">{t('quiz.correction.presque')}</p>
         {/if}
         {#if item && (q.kind === 'trous' || q.kind === 'ordre' || verdict !== 'juste')}
           <p class="small14 muted"><b lang="ro">{item.ro}</b> : {item.fr}</p>
         {/if}
         {#if verdict === 'faux' && queued}
-          <p class="small12 queued">Ajouté d'office à tes révisions.</p>
+          <p class="small12 queued">{t('quiz.correction.ajoute')}</p>
         {/if}
-        <button class="btn block big-btn" onclick={next}>Continuer</button>
+        <button class="btn block big-btn" onclick={next}>{t('quiz.correction.continuer')}</button>
         {#if verdict !== 'juste' && !isRetry(q)}
-          <span class="muted small12 center">Cette question reviendra plus loin dans le quiz.</span>
+          <span class="muted small12 center">{t('quiz.correction.reviendra')}</span>
         {/if}
       </div>
     {:else if !cut}
       <div class="bottom">
         {#if isText}
-          <div class="letters" aria-label="Lettres roumaines">
+          <div class="letters" aria-label={t('quiz.saisie.lettres')}>
             {#each LETTERS as l}
               <button class="letter" onpointerdown={(e) => e.preventDefault()} onclick={() => insertLetter(l)}>{l}</button>
             {/each}
           </div>
         {/if}
         <div class="actions">
-          <button class="btn big-btn block" disabled={!ready} onclick={() => validate()}>Valider</button>
+          <button class="btn big-btn block" disabled={!ready} onclick={() => validate()}>{t('quiz.saisie.valider')}</button>
           {#if isText || q.tiles}
-            <button class="dunno" onclick={() => validate(true)}>Je ne sais pas</button>
+            <button class="dunno" onclick={() => validate(true)}>{t('quiz.saisie.jeNeSaisPas')}</button>
           {/if}
         </div>
       </div>
@@ -552,13 +552,13 @@
     <div class="scrim" role="presentation" onclick={() => (confirmExit = false)}></div>
     <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="exit-title">
       <div class="handle" aria-hidden="true"></div>
-      <h1 id="exit-title">Quitter le quiz ?</h1>
+      <h1 id="exit-title">{t('quiz.quitter.titre')}</h1>
       <p class="muted">
-        {#if done}Tes {done} réponse{done > 1 ? 's sont gardées' : ' est gardée'} dans tes statistiques.{:else}Rien n'est perdu.{/if}
+        {#if done}{t('quiz.quitter.gardees', { n: done })}{:else}{t('quiz.quitter.rienPerdu')}{/if}
       </p>
       <!-- svelte-ignore a11y_autofocus -->
-      <button class="btn block big-btn" autofocus onclick={() => (confirmExit = false)}>Continuer le quiz</button>
-      <button class="btn secondary block" onclick={quit}>Quitter</button>
+      <button class="btn block big-btn" autofocus onclick={() => (confirmExit = false)}>{t('quiz.quitter.continuer')}</button>
+      <button class="btn secondary block" onclick={quit}>{t('quiz.quitter.quitter')}</button>
     </div>
   {/if}
 {/if}
