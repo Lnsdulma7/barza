@@ -6,7 +6,8 @@ Accueil : la scène du feu refaite en trois-quarts remplace l'étang (choix de L
 
 - Barza sur une patte, adossé au noyer, le feu devant lui ; paysage, soleil ou lune de la saison (printemps aube, été jour, automne soir, hiver nuit)
 - Boucle de 12 s : escarbille suivie du bec, feuille sur la tête, ébrouement, Barza s'adosse, bûche qui craque ; il cligne des yeux
-- Calques WebP rendus depuis la maquette 3D (environ 110 Ko par saison, une seule chargée) ; images WebP ajoutées au cache hors ligne
+- Calques WebP rendus depuis la maquette 3D (environ 110 Ko par saison) : la page n'affiche que la saison du moment ; les 4 saisons sont mises en cache hors ligne (environ 380 Ko)
+- Ailes et queue moins striées (2 rangs de plumes, 3 pennes) ; un peu plus d'espace entre la carte « Session du jour » et la scène
 - La scène de l'étang reste dans le code mais n'est plus affichée
 
 ## 0.64.1 — 2026-12-21
