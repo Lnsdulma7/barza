@@ -1,6 +1,8 @@
 <script lang="ts">
   // R1 « L'aube au nid » (VALIDÉE par Léo le 2026-12-17) : la scène du feu passe de la nuit à l'aube, Barza se réveille,
   // 5 plumes tombent dans leurs cases (les 5 cartes faciles). Jamais le nombre de jours manqués.
+  import { t } from '../../i18n'
+  import type { MessageKey } from '../../i18n'
   import { onMount, onDestroy } from 'svelte'
   import '../home/feu.css'
   import { habillageAt } from '../../engine/saison'
@@ -15,12 +17,11 @@
     onaction: () => void; onlater: () => void
   } = $props()
 
-  const TXT: Record<RetourTon, { ov: string; ro: string; fr: string; sb: string }> = {
-    a: { ov: 'De retour au nid', ro: 'Bine ai revenit !', fr: 'Bon retour !', sb: 'On reprend en douceur, avec des mots que tu connais déjà.' },
-    b: { ov: 'Ça faisait un moment', ro: 'Mi-a fost dor de tine !', fr: 'Tu m’as manqué !', sb: 'Tes mots t’ont attendu : aucun ne s’est perdu.' },
-    c: { ov: 'Le nid t’attendait', ro: 'Totul e la locul lui.', fr: 'Tout est à sa place.', sb: 'On repart tranquillement : quelques cartes, et c’est tout.' },
-  }
-  const t = $derived(TXT[ton])
+  const txtOf = (k: RetourTon) => ({
+    ov: t(`retourPage.${k}.ov` as MessageKey), ro: t(`retourPage.${k}.ro` as MessageKey),
+    fr: t(`retourPage.${k}.fr` as MessageKey), sb: t(`retourPage.${k}.sb` as MessageKey),
+  })
+  const txt = $derived(txtOf(ton))
   const slots = $derived(Math.max(0, Math.min(5, faciles)))
   let nuit = $state('')
   let aube = $state('')
@@ -63,21 +64,21 @@
     <canvas class="ar-cv" bind:this={cv}></canvas>
   </div>
   <div class="ar-sheet">
-    <p class="ar-ov ar-in" class:on={shown >= 1}>{t.ov}</p>
-    <h2 class="ar-tt ar-in" class:on={shown >= 1} id={titleId} tabindex="-1" lang="ro">{t.ro}</h2>
-    <p class="ar-ro ar-in" class:on={shown >= 1}>{t.fr}</p>
-    <p class="ar-sb ar-in" class:on={shown >= 1}>{t.sb}</p>
+    <p class="ar-ov ar-in" class:on={shown >= 1}>{txt.ov}</p>
+    <h2 class="ar-tt ar-in" class:on={shown >= 1} id={titleId} tabindex="-1" lang="ro">{txt.ro}</h2>
+    <p class="ar-ro ar-in" class:on={shown >= 1}>{txt.fr}</p>
+    <p class="ar-sb ar-in" class:on={shown >= 1}>{txt.sb}</p>
     {#if slots > 0}
       <div class="slots" aria-hidden="true">
         {#each Array(slots) as _, i (i)}
           <span class="slot" class:got={fallen > i}><img class="ar-px" class:fall={!rm && shown >= 2 && fallen <= i} class:in-place={fallen > i} src={plume} width="32" alt="" style="--fx:{(i - 2) * 14 + (i % 2 ? 18 : -18)}px;animation-delay:{i * 0.26}s" /></span>
         {/each}
       </div>
-      <p class="how ar-in" class:on={shown >= 9}>{slots} {slots > 1 ? 'cartes que tu connais déjà' : 'carte que tu connais déjà'}</p>
+      <p class="how ar-in" class:on={shown >= 9}>{t('retourPage.cartes', { n: slots })}</p>
     {/if}
     <div class="ar-actions ar-in" class:on={shown >= 9}>
-      <button class="btn block" onclick={onaction}>{slots > 0 ? 'Reprendre en douceur' : 'Voir mes révisions'}</button>
-      <button class="ar-later" onclick={onlater}>Plus tard</button>
+      <button class="btn block" onclick={onaction}>{slots > 0 ? t('retourPage.reprendre') : t('retourPage.revisions')}</button>
+      <button class="ar-later" onclick={onlater}>{t('retourPage.plusTard')}</button>
     </div>
   </div>
 </section>

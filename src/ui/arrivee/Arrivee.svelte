@@ -3,6 +3,7 @@
   // jusqu'à 3 pages plein écran qui s'enchaînent : Retour ou Gel, Cap, Revanche, Série (jamais de bandeau d'accueil).
   // « Plus tard » passe à la suivante, « Tout passer » (dès la 2e page) et le retour Android ferment tout.
   // Jamais de récompense du temps passé ni de reproche. Animations réduites : pages fixes, sans canvas.
+  import { t } from '../../i18n'
   import { onDestroy, tick } from 'svelte'
   import { fade } from 'svelte/transition'
   import type { ArriveePage } from '../../engine/arrivee'
@@ -125,10 +126,10 @@
       </div>
     {/key}
     {#if pages.length > 1}
-      <div class="dots" aria-label="Page {idx + 1} sur {pages.length}">{#each pages as _, i (i)}<i class:on={i === idx}></i>{/each}</div>
+      <div class="dots" aria-label={t('arrivee.pageAria', { n: idx + 1, total: pages.length })}>{#each pages as _, i (i)}<i class:on={i === idx}></i>{/each}</div>
     {/if}
     {#if idx >= 1}
-      <button class="skip" onclick={toutPasser} aria-label="Passer les pages d’arrivée">Tout passer</button>
+      <button class="skip" onclick={toutPasser} aria-label={t('arrivee.passerAria')}>{t('arrivee.toutPasser')}</button>
     {/if}
   </div>
 {/if}

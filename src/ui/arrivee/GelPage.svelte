@@ -4,6 +4,7 @@
   // un reflet traverse la vitre, puis le cristal du gel (un flocon origami) se pose.
   // Le gel protège la série : jamais de reproche. La glace se brise quand les 100 XP du jour sont atteints (dégel, ui/gel/Degel).
   // Animation réduite : la glace apparaît en fondu (0,25 s), sans fougères, reflet ni étincelles.
+  import { t } from '../../i18n'
   import { onMount, onDestroy } from 'svelte'
   import '../home/feu.css'
   import '../gel/glace.css'
@@ -83,14 +84,14 @@
     <canvas class="ar-cv" bind:this={fxCv}></canvas>
   </div>
   <div class="ar-sheet gel">
-    <p class="ar-ov ar-in" class:on={show >= 1}>{page.jours > 1 ? `${page.jours === 2 ? 'Deux' : page.jours} gels utilisés` : 'Gel utilisé'}</p>
-    <h2 class="ar-tt ar-in" class:on={show >= 1} id={titleId} tabindex="-1" lang="ro">Seria ta e la adăpost</h2>
-    <p class="ar-ro ar-in" class:on={show >= 1}>Ta série est à l’abri</p>
-    <p class="ar-sb ar-in" class:on={show >= 1}>{deux ? 'Des gels ont veillé sur ta série.' : 'Ton gel a veillé sur ta série.'} Fais tes {seuil} XP aujourd’hui et la glace cassera : ta flamme repartira à {next}.</p>
-    <p class="sr">Ta série de {page.streak} jour{page.streak > 1 ? 's' : ''} est gelée, donc protégée.</p>
+    <p class="ar-ov ar-in" class:on={show >= 1}>{page.jours > 1 ? (page.jours === 2 ? t('gelPage.deuxGels') : t('gelPage.nGels', { n: page.jours })) : t('gelPage.gelUtilise')}</p>
+    <h2 class="ar-tt ar-in" class:on={show >= 1} id={titleId} tabindex="-1" lang="ro">{t('gelPage.titreRo')}</h2>
+    <p class="ar-ro ar-in" class:on={show >= 1}>{t('gelPage.titreFr')}</p>
+    <p class="ar-sb ar-in" class:on={show >= 1}>{deux ? t('gelPage.veillePl') : t('gelPage.veilleSg')} {t('gelPage.suite', { seuil, next })}</p>
+    <p class="sr">{t('gelPage.sr', { n: page.streak })}</p>
     <div class="ar-actions ar-in" class:on={show >= 9}>
-      <button class="btn block" onclick={onaction}>On continue</button>
-      <button class="ar-later" onclick={onlater}>Plus tard</button>
+      <button class="btn block" onclick={onaction}>{t('gelPage.continuer')}</button>
+      <button class="ar-later" onclick={onlater}>{t('gelPage.plusTard')}</button>
     </div>
   </div>
 </section>

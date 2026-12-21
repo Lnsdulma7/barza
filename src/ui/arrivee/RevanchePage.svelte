@@ -1,6 +1,7 @@
 <script lang="ts">
   // V2 « Le duel du soir » (VALIDÉE par Léo le 2026-12-17) : Barza, épée au bec, face au verbe dans une arène au clair de
   // lune. On rejoue les essais : trois coups parés, deux qui portent. La barre de résistance se vide, le verbe se brise.
+  import { t } from '../../i18n'
   import { onMount, onDestroy } from 'svelte'
   import type { ArriveePage } from '../../engine/arrivee'
   import { TENSE_BY_ID, type TenseId } from '../../engine/conj'
@@ -102,7 +103,7 @@
       <img class="ar-px sw" src={epee} width="56" alt="" />
     </div>
     <div class="foe" class:shake>
-      <p class="res">Résistance</p>
+      <p class="res">{t('revanchePage.resistance')}</p>
       <div class="hp">{#each Array(bars) as _, i (i)}<span class:gone={i >= hpLeft}></span>{/each}</div>
       <div class="wc" class:won>
         <b class="wd" lang="ro">{inf}</b>
@@ -117,12 +118,12 @@
     <canvas class="ar-cv" bind:this={cv}></canvas>
   </div>
   <div class="ar-sheet">
-    <p class="ar-ov ar-in on-v" class:on={show >= 1}>Revanche · {tenseLabel}</p>
-    <h2 class="ar-tt ar-in" class:on={show >= 1} id={titleId} tabindex="-1">Ce verbe te résistait.<br />Plus maintenant.</h2>
-    <p class="ar-sb ar-in" class:on={show >= 1}>Réussi deux fois, deux jours différents.</p>
+    <p class="ar-ov ar-in on-v" class:on={show >= 1}>{t('revanchePage.kicker', { temps: tenseLabel })}</p>
+    <h2 class="ar-tt ar-in" class:on={show >= 1} id={titleId} tabindex="-1">{t('revanchePage.titre1')}<br />{t('revanchePage.titre2')}</h2>
+    <p class="ar-sb ar-in" class:on={show >= 1}>{t('revanchePage.sous')}</p>
     <div class="ar-actions ar-in" class:on={show >= 9}>
-      <button class="btn block" onclick={onaction}>Voir la fiche du verbe</button>
-      <button class="ar-later" onclick={onlater}>Plus tard</button>
+      <button class="btn block" onclick={onaction}>{t('revanchePage.fiche')}</button>
+      <button class="ar-later" onclick={onlater}>{t('revanchePage.plusTard')}</button>
     </div>
   </div>
 </section>
