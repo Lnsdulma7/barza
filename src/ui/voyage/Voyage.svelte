@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../../i18n'
   import { tx } from '../../engine/langs'
   // A1 · Ta route, version « Sentier plié » (choisie par Léo le 2026-12-18, planche « Ta route en cheminement ») :
   // un chemin en S qui part de Chișinău en haut et descend ville après ville jusqu'à Ungheni, comme un chemin de
@@ -106,13 +107,13 @@
 </script>
 
 <section class="route">
-  <SubHead over="Accueil" title="Ta route" subtitle="Sur la piste de {QUETE.story.brother}" back="#/accueil" />
+  <SubHead over={t('profil.accueil')} title={t('voyage.titre')} subtitle={t('voyage.sous', { frere: QUETE.story.brother })} back="#/accueil" />
   {#if model && $j}
     <div class="chips">
-      <span class="chip">{fmt(xp)} XP</span>
-      <span class="chip sv" aria-label="Souvenirs du frère : {model.souvenirs} sur 8">
+      <span class="chip">{t('voyage.xp', { n: fmt(xp) })}</span>
+      <span class="chip sv" aria-label={t('voyage.souvenirsAria', { n: model.souvenirs })}>
         <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M20 4C11 4 6 10 5 19"/><path d="M20 4c0 8-6 12-12 12"/></svg>
-        {model.souvenirs}/8 souvenirs
+        {t('voyage.souvenirs', { n: model.souvenirs })}
       </span>
     </div>
 
@@ -122,11 +123,11 @@
       {@const prev = model.cities[c.index - 1]}
       <div class="city" class:lk={!c.open} style="--c:{col}">
         <div class="band">
-          <span class="bt"><span class="et">Étape {c.index + 1} sur {STAGES.length} · {tx(c.stage.tagline)}</span><b>{c.stage.name}</b></span>
+          <span class="bt"><span class="et">{t('voyage.etapeSur', { n: c.index + 1, total: STAGES.length, slogan: tx(c.stage.tagline) })}</span><b>{c.stage.name}</b></span>
           {#if c.open}
-            <a class="btn secondary pill" href="#/accueil/etape/{c.stage.id}">Voir</a>
+            <a class="btn secondary pill" href="#/accueil/etape/{c.stage.id}">{t('voyage.voir')}</a>
           {:else}
-            <span class="bl">{@html glyph('cadenas', 18, 'currentColor')}<span>Dès {fmt(c.stage.xp)} XP<br />et {prev?.city.superBoss.name} vaincu</span></span>
+            <span class="bl">{@html glyph('cadenas', 18, 'currentColor')}<span>{t('voyage.desXp', { xp: fmt(c.stage.xp) })}<br />{t('voyage.etVaincu', { boss: prev?.city.superBoss.name ?? '' })}</span></span>
           {/if}
         </div>
 
@@ -142,7 +143,7 @@
             {@const n = p.n}
             {@const cur = n.key === model.current}
             <button class="nd {n.state}" class:cur class:sup={n.kind === 'super'} style="left:calc(50% + {p.x * DX}px);top:{p.y}px;--r:{p.r}px"
-              aria-label="{n.title}, {n.state === 'done' ? 'fait' : n.state === 'soon' ? 'bientôt' : n.state === 'locked' ? 'fermé' : 'ouvert'}" aria-expanded={openKey === n.key}
+              aria-label={t('voyage.noeudAria', { titre: n.title, etat: n.state === 'done' ? t('voyage.fait') : n.state === 'soon' ? t('voyage.bientot') : n.state === 'locked' ? t('voyage.ferme') : t('voyage.ouvert') })} aria-expanded={openKey === n.key}
               onclick={(e) => toggle(n.key, e)}>
               {@html paperNode(p.r, colorOf(c, n), n.kind === 'super' ? 10 : n.bossId ? 6 : 8, n.bossId && n.kind !== 'super' ? Math.PI / 6 : 0)}
               <span class="in">
@@ -153,7 +154,7 @@
                 {/if}
               </span>
               {#if n.state === 'done' && !n.bossId}<span class="ok">{@html glyph('coche', 14)}</span>{/if}
-              {#if cur}<span class="go">{n.state === 'locked' ? 'Gagne de l’XP' : 'À toi !'}</span>{/if}
+              {#if cur}<span class="go">{n.state === 'locked' ? t('voyage.gagneXp') : t('voyage.aToi')}</span>{/if}
             </button>
 
             {#if n.kind === 'arrivee' && c.open}
@@ -176,24 +177,24 @@
                   {:else if n.kind === 'finale' && n.state === 'open'}
                     <span class="say"><Cigogne humeur="fiere" taille={40} /><span><span lang="ro" class="ro">« {QUETE.story.finale.ro} »</span><span class="fr">{QUETE.story.finale.fr}</span></span></span>
                   {/if}
-                  {#if n.kind === 'super'}<span class="ps">À gagner : {tx(c.city.souvenir.title).toLowerCase()}{model.cities[c.index + 1] ? ` et la route de ${model.cities[c.index + 1].stage.name}` : ''}</span>{/if}
+                  {#if n.kind === 'super'}<span class="ps">{t('voyage.aGagner', { souvenir: tx(c.city.souvenir.title).toLowerCase(), suite: model.cities[c.index + 1] ? t('voyage.etLaRoute', { ville: model.cities[c.index + 1].stage.name }) : '' })}</span>{/if}
                   <span class="acts">
                     {#if n.kind === 'arrivee' && who}
-                      <button class="btn secondary" onclick={() => speakAlly(who.id, c.stage.greeting.ro)}><SonIcone size={16} /> Écouter</button>
-                      <a class="btn secondary" href="#/{n.route}">L’étape</a>
+                      <button class="btn secondary" onclick={() => speakAlly(who.id, c.stage.greeting.ro)}><SonIcone size={16} /> {t('voyage.ecouter')}</button>
+                      <a class="btn secondary" href="#/{n.route}">{t('voyage.etape')}</a>
                     {:else if n.state === 'open' && n.route}
-                      <a class="btn braise" href="#/{n.route}" data-fx={n.kind === 'coffre' ? 'recompense' : undefined}>{n.kind === 'coffre' ? 'Ouvrir le coffre' : n.kind === 'super' ? 'Défier' : 'Combattre'}</a>
+                      <a class="btn braise" href="#/{n.route}" data-fx={n.kind === 'coffre' ? 'recompense' : undefined}>{n.kind === 'coffre' ? t('voyage.ouvrirCoffre') : n.kind === 'super' ? t('voyage.defier') : t('voyage.combattre')}</a>
                     {:else if n.state === 'done' && n.route && n.bossId}
-                      <a class="btn secondary" href="#/{n.route}">{n.kind === 'super' ? 'Revanche d’honneur' : 'Rejouer'}</a>
+                      <a class="btn secondary" href="#/{n.route}">{n.kind === 'super' ? t('voyage.revanche') : t('voyage.rejouer')}</a>
                     {:else if n.state === 'done' && n.kind === 'coffre'}
-                      <button class="btn" disabled>Déjà ouvert</button>
+                      <button class="btn" disabled>{t('voyage.dejaOuvert')}</button>
                     {:else if n.state === 'soon'}
-                      <button class="btn" disabled>Bientôt</button>
+                      <button class="btn" disabled>{t('voyage.bientotBouton')}</button>
                     {:else if n.state === 'locked' && cur && n.thr}
-                      <span class="need">Encore {fmt(xpMissing(n, xp))} XP</span>
-                      <a class="btn braise" href="#/accueil/jour">Session du jour</a>
+                      <span class="need">{t('voyage.encore', { n: fmt(xpMissing(n, xp)) })}</span>
+                      <a class="btn braise" href="#/accueil/jour">{t('voyage.sessionDuJour')}</a>
                     {:else if n.state === 'locked'}
-                      <button class="btn" disabled>{!c.open ? 'Ville fermée' : n.kind === 'finale' ? `Après ${c.city.superBoss.name}` : n.thr ? `Dès ${fmt(n.thr)} XP` : 'À l’arrivée'}</button>
+                      <button class="btn" disabled>{!c.open ? t('voyage.villeFermee') : n.kind === 'finale' ? t('voyage.apres', { boss: c.city.superBoss.name }) : n.thr ? t('voyage.desXp', { xp: fmt(n.thr) }) : t('voyage.alArrivee')}</button>
                     {/if}
                   </span>
                 </div>
@@ -204,12 +205,12 @@
 
         {#if model.cities[c.index + 1]}
           {@const won = model.cities[c.index + 1].open}
-          <div class="gate" class:won><span class="ln"></span><span>{won ? `Souvenir trouvé : ${tx(c.city.souvenir.title).toLowerCase()}` : `Ensuite : ${model.cities[c.index + 1].stage.name}`}</span><span class="ln"></span></div>
+          <div class="gate" class:won><span class="ln"></span><span>{won ? t('voyage.souvenirTrouve', { souvenir: tx(c.city.souvenir.title).toLowerCase() }) : t('voyage.ensuite', { ville: model.cities[c.index + 1].stage.name })}</span><span class="ln"></span></div>
         {/if}
       </div>
     {/each}
 
-    <button class="fab" class:show={!!fab} class:up={fab === 'up'} aria-label="Revenir à ma position" tabindex={fab ? 0 : -1} onclick={() => toCur(true)}>
+    <button class="fab" class:show={!!fab} class:up={fab === 'up'} aria-label={t('voyage.revenirAria')} tabindex={fab ? 0 : -1} onclick={() => toCur(true)}>
       <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
     </button>
   {/if}

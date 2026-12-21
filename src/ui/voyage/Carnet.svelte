@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../../i18n'
   import { tx } from '../../engine/langs'
   // M7 · Carnet de famille (maquette M7-carnet, lot 9) : les alliés rencontrés au fil du voyage.
   import SubHead from '../progress/SubHead.svelte'
@@ -13,8 +14,8 @@
 </script>
 
 <section class="carnet">
-  <SubHead over="Profil" title="Carnet de famille" />
-  <p class="muted lead">Les gens que tu rencontres en route. Touche une fiche pour sa présentation, sa façon de parler et ses répliques, avec l’audio.</p>
+  <SubHead over={t('voyage.profil')} title={t('carnetFamille.titre')} />
+  <p class="muted lead">{t('carnetFamille.intro')}</p>
   {#if $j}
     {#each order as id (id)}
       {@const a = ALLIES.get(id)!}
@@ -28,7 +29,7 @@
         {@const k = allyStage(STAGES, id)}
         <div class="card row off">
           <span class="q" aria-hidden="true">?</span>
-          <span class="txt"><b>Pas encore rencontré</b><span class="muted s12">Étape {k + 1} · {STAGES[k].name}</span></span>
+          <span class="txt"><b>{t('allie.pasRencontre')}</b><span class="muted s12">{t('carnetFamille.etapeVille', { n: k + 1, ville: STAGES[k].name })}</span></span>
         </div>
       {/if}
     {/each}

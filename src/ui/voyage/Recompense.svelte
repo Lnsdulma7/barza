@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../../i18n'
   // S5 · Récompense (maquettes S5-etape et S5-palier, lot 9) : nouvelle étape du voyage ou nouveau palier.
   // Une fête par récompense, jamais de compte à rebours ni de reproche (section 7).
   import { onMount } from 'svelte'
@@ -28,8 +29,8 @@
     if (thenStage) go('accueil', `etape/${thenStage}`)
   }
 
-  let nicuLine = $derived(reward.kind === 'etape' ? `Am ajuns la ${reward.stage.name}! Coborâți, vă rog.` : '')
-  let nicuFr = $derived(reward.kind === 'etape' ? `On est arrivés à ${reward.stage.name} ! Descendez, s’il vous plaît.` : '')
+  let nicuLine = $derived(reward.kind === 'etape' ? t('recompense.nicuRo', { ville: reward.stage.name }) : '')
+  let nicuFr = $derived(reward.kind === 'etape' ? t('recompense.nicuFr', { ville: reward.stage.name }) : '')
   let lvl = $derived(reward.kind === 'palier' ? reward.palier.cando?.level ?? 'B1' : 'B1')
 </script>
 
@@ -38,57 +39,57 @@
   {#if reward.kind === 'etape'}
     {@const s = reward.stage}
     <div class="top">
-      <span class="label ocre">Nouvelle étape</span>
+      <span class="label ocre">{t('recompense.nouvelleEtape')}</span>
       <h1 id="s5-title">{s.name}</h1>
-      <span class="muted s14">Étape {reward.index + 1} sur {STAGES.length} · {fmt(s.xp)} XP</span>
+      <span class="muted s14">{t('recompense.etapeSur', { n: reward.index + 1, total: STAGES.length, xp: fmt(s.xp) })}</span>
     </div>
     <div class="duo">
       <Cigogne humeur="fiere" taille={140} accessoire={s.accessory ?? undefined} />
-      <img class="ally" src={allySprite('nicu', 'content')} alt="Nea Nicu, content" width="92" height="98" />
+      <img class="ally" src={allySprite('nicu', 'content')} alt={t('recompense.nicuAlt')} width="92" height="98" />
     </div>
-    <button class="say" onclick={() => speakAlly('nicu', nicuLine)} aria-label="Écouter Nea Nicu">
-      <span class="who">Nea Nicu, chauffeur de rutieră</span>
+    <button class="say" onclick={() => speakAlly('nicu', nicuLine)} aria-label={t('recompense.nicuAria')}>
+      <span class="who">{t('recompense.nicuQui')}</span>
       <span lang="ro" class="ro">{nicuLine}</span>
       <span class="muted s13">{nicuFr}</span>
     </button>
     {#if s.accessory || s.allies.length}
       <div class="card gains">
         {#if s.accessory}
-          <span class="g"><img src={iconUrl('sac')} alt="" width="22" height="22" /><span><b>Sac de voyage</b> <span class="muted">· nouvel accessoire pour la cigogne</span></span></span>
+          <span class="g"><img src={iconUrl('sac')} alt="" width="22" height="22" /><span><b>{t('recompense.sac')}</b> <span class="muted">{t('recompense.sacNote')}</span></span></span>
         {/if}
         {#each s.allies as a (a)}
-          <span class="g"><img src={iconUrl('carnet')} alt="" width="22" height="22" /><span><b>{ALLIES.get(a)?.name}</b> <span class="muted">· rejoint ton carnet de famille</span></span></span>
+          <span class="g"><img src={iconUrl('carnet')} alt="" width="22" height="22" /><span><b>{ALLIES.get(a)?.name}</b> <span class="muted">{t('recompense.rejoint')}</span></span></span>
         {/each}
       </div>
     {/if}
     <div class="grow"></div>
-    <button bind:this={btn} class="btn block" disabled={busy} onclick={() => done(s.id)}>Découvrir {s.name}</button>
-    <button class="later" disabled={busy} onclick={() => done()}>Plus tard</button>
+    <button bind:this={btn} class="btn block" disabled={busy} onclick={() => done(s.id)}>{t('recompense.decouvrir', { ville: s.name })}</button>
+    <button class="later" disabled={busy} onclick={() => done()}>{t('recompense.plusTard')}</button>
   {:else}
     {@const p = reward.palier}
     {@const c = ctx.counts[lvl]}
     <div class="top">
-      <span class="label ocre">Nouveau palier</span>
+      <span class="label ocre">{t('recompense.nouveauPalier')}</span>
       <h1 id="s5-title">{palierLabel(p)}</h1>
       {#if p.cando}
-        <span class="muted s14 why">Tu as validé {c.done} des {c.total} « je peux » de {lvl} et gagné plus de {fmt(p.xp)} XP.</span>
+        <span class="muted s14 why">{t('recompense.validees', { done: c.done, total: c.total, niveau: lvl, xp: fmt(p.xp) })}</span>
       {/if}
     </div>
     <div class="duo"><Cigogne humeur="fiere" taille={170} /></div>
     {#if ctx.next}
       {@const n = ctx.next}
       <div class="card next">
-        <span class="label">Prochain palier · {palierLabel(n.palier)}</span>
+        <span class="label">{t('recompense.prochain', { palier: palierLabel(n.palier) })}</span>
         {#if n.canDo}
-          <span class="s14">{n.canDo.needed} « je peux » de {n.canDo.level} <span class="muted">({n.canDo.done} aujourd’hui)</span></span>
+          <span class="s14">{t('recompense.jePeux', { needed: n.canDo.needed, niveau: n.canDo.level })} <span class="muted">{t('recompense.aujourdhui', { n: n.canDo.done })}</span></span>
           <span class="bar" aria-hidden="true"><span style:width="{Math.min(100, (n.canDo.done / n.canDo.needed) * 100)}%"></span></span>
         {/if}
-        <span class="s14">{fmt(n.xp.needed)} XP <span class="muted">({fmt(n.xp.have)} aujourd’hui)</span></span>
+        <span class="s14">{t('recompense.xp', { n: fmt(n.xp.needed) })} <span class="muted">{t('recompense.aujourdhui', { n: fmt(n.xp.have) })}</span></span>
         <span class="bar" aria-hidden="true"><span style:width="{Math.min(100, (n.xp.have / n.xp.needed) * 100)}%"></span></span>
       </div>
     {/if}
     <div class="grow"></div>
-    <button bind:this={btn} class="btn block" disabled={busy} onclick={() => done()}>Continuer</button>
+    <button bind:this={btn} class="btn block" disabled={busy} onclick={() => done()}>{t('recompense.continuer')}</button>
   {/if}
 </div>
 

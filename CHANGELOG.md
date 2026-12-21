@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.91.0 — 2026-12-21
+
+Storklang v2, étape 15 : le voyage (Ta route, fiche d'étape, récompenses d'étape et de palier, carnet de famille, fiche d'allié, bandeau d'étape) lit ses textes dans le catalogue.
+
+- `src/i18n/fr/voyage.ts` ; `fmt()` suit la langue d'interface
+- Aucun écart visible
+- Restent dans le moteur : titres et sous-titres des nœuds de la route (`buildPath`), libellé de palier
+
 ## 0.90.0 — 2026-12-21
 
 Nouvelle scène d'accueil : la chasse des cigognes. Barza au milieu d'une troupe de cigognes adultes qui pêchent dans un étang rose, au coucher du soleil (grand demi-soleil et son reflet, poisson qui saute, une cigogne remonte avec sa prise).

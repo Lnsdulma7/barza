@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { t } from '../../i18n'
+  import { localeOf } from '../../i18n/helpers'
   import { tx } from '../../engine/langs'
   import SonIcone from '../SonIcone.svelte'
   // A2 · Étape du voyage (maquette A2-etape, lot 9) : l'allié qui t'accueille, le lieu, ce qui est débloqué.
@@ -17,46 +19,46 @@
 
 <section class="etape">
   {#if s}
-    <SubHead over="Le voyage · étape {k + 1}" title={s.name} back="#/accueil/voyage" />
+    <SubHead over={t('etapeVoyage.sur', { n: k + 1 })} title={s.name} back="#/accueil/voyage" />
     {#if $j && !reached}
-      <p class="muted">Cette étape se débloque à {s.xp.toLocaleString('fr-FR')} XP.</p>
+      <p class="muted">{t('etapeVoyage.seDebloque', { xp: s.xp.toLocaleString(localeOf()) })}</p>
     {:else if $j && who}
       <div class="card hello">
-        <img class="ally" src={allySprite(who.id, 'parle')} alt="{who.name} parle" width="88" height="94" />
+        <img class="ally" src={allySprite(who.id, 'parle')} alt={t('etapeVoyage.parle', { nom: who.name })} width="88" height="94" />
         <div class="say">
-          <span class="who">{who.name} · {tx(who.age)}</span>
+          <span class="who">{t('etapeVoyage.agePlace', { nom: who.name, age: tx(who.age) })}</span>
           <span lang="ro" class="ro">{s.greeting.ro}</span>
           <span class="muted s13">{s.greeting.fr}</span>
           <button class="listen" onclick={() => speakAlly(who.id, s.greeting.ro)}>
-            <SonIcone size={16} /> Écouter
+            <SonIcone size={16} /> {t('voyage.ecouter')}
           </button>
         </div>
       </div>
       <p class="intro muted">{tx(s.intro)}</p>
 
       <div class="card list">
-        <span class="label">Débloqué à {s.name}</span>
+        <span class="label">{t('etapeVoyage.debloqueA', { ville: s.name })}</span>
         {#if s.accessory}
           <div class="row"><span class="ico"><img src={iconUrl('sac')} alt="" width="30" height="30" /></span>
-            <span class="r-t"><b>Sac de voyage</b><span class="muted s12">accessoire de la cigogne</span></span><span class="tag ok">débloqué</span></div>
+            <span class="r-t"><b>{t('etapeVoyage.sac')}</b><span class="muted s12">{t('etapeVoyage.accessoireCigogne')}</span></span><span class="tag ok">{t('etapeVoyage.debloque')}</span></div>
         {/if}
         {#each s.allies as a (a)}
           <a class="row" href="#/profil/carnet/{a}"><span class="ico"><img src={iconUrl('carnet')} alt="" width="30" height="30" /></span>
-            <span class="r-t"><b>{k === 0 ? ALLIES.get(a)?.name : `${ALLIES.get(a)?.name.split(' ')[0]} dans ton carnet de famille`}</b><span class="muted s12">{k === 0 ? tx(ALLIES.get(a)?.place) : 'sa fiche et ses répliques'}</span></span><span class="tag ok">débloqué</span></a>
+            <span class="r-t"><b>{k === 0 ? ALLIES.get(a)?.name : t('etapeVoyage.dansCarnet', { prenom: ALLIES.get(a)?.name.split(' ')[0] ?? '' })}</b><span class="muted s12">{k === 0 ? tx(ALLIES.get(a)?.place) : t('etapeVoyage.ficheRepliques')}</span></span><span class="tag ok">{t('etapeVoyage.debloque')}</span></a>
         {/each}
         {#if s.boss.route}
           <a class="row" href="#/{s.boss.route}"><span class="ico"><img src={bossSprite(s.boss.id)} alt="" width="34" height="38" /></span>
-            <span class="r-t"><b>Boss : {s.boss.name}</b><span class="muted s12">{tx(s.boss.topic)}</span></span><span class="tag ok">ouvert</span></a>
+            <span class="r-t"><b>{t('etapeVoyage.boss', { nom: s.boss.name })}</b><span class="muted s12">{tx(s.boss.topic)}</span></span><span class="tag ok">{t('etapeVoyage.ouvert')}</span></a>
         {:else}
           <div class="row"><span class="ico"><img src={bossSprite(s.boss.id)} alt="" width="34" height="38" /></span>
-            <span class="r-t"><b>Boss : {s.boss.name}</b><span class="muted s12">{tx(s.boss.topic)}</span></span><span class="tag">bientôt</span></div>
+            <span class="r-t"><b>{t('etapeVoyage.boss', { nom: s.boss.name })}</b><span class="muted s12">{tx(s.boss.topic)}</span></span><span class="tag">{t('etapeVoyage.bientot')}</span></div>
         {/if}
         <div class="row"><span class="ico"><img src={iconUrl(s.culture.icon)} alt="" width="30" height="30" /></span>
-          <span class="r-t"><b>{tx(s.culture.title)}</b><span class="muted s12">{tx(s.culture.sub)}</span></span><span class="tag">phase 5</span></div>
+          <span class="r-t"><b>{tx(s.culture.title)}</b><span class="muted s12">{tx(s.culture.sub)}</span></span><span class="tag">{t('etapeVoyage.phase5')}</span></div>
       </div>
     {/if}
   {:else}
-    <SubHead title="Étape inconnue" back="#/accueil/voyage" />
+    <SubHead title={t('etapeVoyage.inconnue')} back="#/accueil/voyage" />
   {/if}
 </section>
 

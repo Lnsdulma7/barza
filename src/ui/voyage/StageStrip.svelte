@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../../i18n'
   // A0 · bandeau de l'étape du voyage (maquette A0-voyage, lot 9) : ouvre la carte (A1).
   import { fmt, journeyLive } from './store'
   // `tile` : tuile en pointillés à côté du Jeu du jour (accueil repensé, lot 17).
@@ -8,21 +9,21 @@
 </script>
 
 {#if p && tile}
-  <a class="tile" href="#/accueil/voyage" aria-label="Étape {p.index + 1}, {p.stage.name} : ouvrir le voyage">
+  <a class="tile" href="#/accueil/voyage" aria-label={t('stageStrip.aria', { n: p.index + 1, ville: p.stage.name })}>
     <span class="t-top">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--ocre)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
-      <span class="t-lab">Étape {p.index + 1}</span>
+      <span class="t-lab">{t('stageStrip.etape', { n: p.index + 1 })}</span>
     </span>
     <span class="t-name">{p.stage.name}</span>
     <span class="bar" aria-hidden="true"><span style:width="{Math.round(p.ratio * 100)}%"></span></span>
-    <span class="t-s">{p.next ? `${fmt(p.toNext)} XP avant ${p.next.name}` : 'Bout du voyage'}</span>
+    <span class="t-s">{p.next ? t('stageStrip.avant', { xp: fmt(p.toNext), ville: p.next.name }) : t('stageStrip.boutVoyage')}</span>
   </a>
 {:else if p}
   <a class="strip" href="#/accueil/voyage">
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--ocre)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
     <span class="txt">
-      <span class="s13"><b>Étape {p.index + 1} · {p.stage.name}</b>
-        <span class="muted">· {p.next ? `${fmt(p.toNext)} XP avant ${p.next.name}` : 'bout du voyage'}</span></span>
+      <span class="s13"><b>{t('stageStrip.titreVille', { n: p.index + 1, ville: p.stage.name })}</b>
+        <span class="muted">· {p.next ? t('stageStrip.avant', { xp: fmt(p.toNext), ville: p.next.name }) : t('stageStrip.boutVoyageMin')}</span></span>
       <span class="bar" aria-hidden="true"><span style:width="{Math.round(p.ratio * 100)}%"></span></span>
     </span>
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
