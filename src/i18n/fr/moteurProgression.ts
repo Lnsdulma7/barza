@@ -49,5 +49,6 @@ export const intervalle = {
 } as const
 
 export const initialesJours = {
-  dimanche: 'D L M M J V S',
+  /** Sept initiales séparées par des espaces, de dimanche à samedi. */
+  semaine: 'D L M M J V S',
 } as const

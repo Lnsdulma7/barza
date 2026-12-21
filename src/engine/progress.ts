@@ -42,7 +42,7 @@ export interface Bar {
   goalReached: boolean
 }
 
-const dayLetters = () => t('initialesJours.dimanche').split(' ')
+const dayLetters = () => t('initialesJours.semaine').split(' ')
 
 /** Nombre de cartes distinctes révisées par jour (clé = minuit local, en ms). */
 function distinctPerDay(log: Pick<ReviewLogEntry, 'cardId' | 'reviewedAt'>[]): Map<number, Set<string>> {
@@ -71,10 +71,11 @@ export function reviewBars(log: Pick<ReviewLogEntry, 'cardId' | 'reviewedAt'>[],
   const today = startOfDay(now)
   if (period !== 'tout') {
     const n = period === '7j' ? 7 : 30
+    const initiales = dayLetters()
     return Array.from({ length: n }, (_, i) => {
       const start = addDays(today, i - n + 1)
       const count = perDay.get(start.getTime())?.size ?? 0
-      return { start, count, label: n === 7 ? dayLetters()[start.getDay()] : '', goalReached: count >= goal }
+      return { start, count, label: n === 7 ? initiales[start.getDay()] : '', goalReached: count >= goal }
     })
   }
   // « Tout » : semaines (lundi → dimanche) depuis la première révision, 52 au plus.
