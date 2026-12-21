@@ -1,5 +1,6 @@
 <script lang="ts">
   import { TABS, route, type TabId } from './router.svelte'
+  import { t } from '../i18n'
 
   // Barre à 4 onglets (Profil en pastille en haut à gauche de l'accueil). Icônes sobres au trait fin (v0.34, demande de Léo
   // du 2026-12-17 : plus de pixel art ici) : maison, cartes, livre ouvert, bulle de dialogue.
@@ -9,14 +10,14 @@
     apprendre: 'M12 6.5C10.5 5 8 4.5 4.5 5v12c3.5-.5 6 0 7.5 1.5 1.5-1.5 4-2 7.5-1.5V5C16 4.5 13.5 5 12 6.5zM12 6.5v12',
     lire: 'M5 6a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-7l-4 3.5V16H6a1 1 0 0 1-1-1V6zM9 9.5h6M9 12.5h4',
   }
-  const BAR = TABS.filter((t) => t.id !== 'profil')
+  const BAR = TABS.filter((tab) => tab.id !== 'profil')
 </script>
 
-<nav aria-label="Navigation principale">
+<nav aria-label={t('nav.principale')}>
   {#each BAR as tab (tab.id)}
     <a href="#/{tab.id}" aria-current={route.tab === tab.id ? 'page' : undefined}>
       <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={ICONS[tab.id as Exclude<TabId, 'profil'>]} /></svg></span>
-      <span>{tab.label}</span>
+      <span>{t(`nav.${tab.id}`)}</span>
     </a>
   {/each}
 </nav>

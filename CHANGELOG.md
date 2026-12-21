@@ -1,11 +1,18 @@
 # Changelog
 
-## 0.74.1 — 2026-12-21
+## 0.75.1 — 2026-12-21
 
 Accueil, scène du feu : la tête de Barza est bien enfoncée dans son écharpe (demande de Léo).
 
 - Tête descendue d'environ 1 % et découpée par l'écharpe dans les 7 variantes du feu (couleurs inchangées)
 - Pivot du cou ajusté d'autant pour les mouvements de tête
+## 0.75.0 — 2026-12-21
+
+Storklang v2, étape 1 : le socle des textes d'interface (rien ne change à l'écran).
+
+- `t('clé', { variables })` (`src/i18n/`) : catalogue français par domaine (`src/i18n/fr/`), clés vérifiées par TypeScript, pluriels selon la langue, secours anglais puis français pour les autres langues
+- La barre d'onglets et l'Accueil lisent leurs textes dans le catalogue ; les libellés d'onglets ne sont plus dans le routeur
+- Contrôles : `tests/i18n.test.ts` (catalogue, pluriels, secours) et `tests/i18n-no-hardcoded.test.ts` (cliquet : un écran extrait ne doit plus contenir de texte en dur)
 
 ## 0.74.0 — 2026-12-21
 
