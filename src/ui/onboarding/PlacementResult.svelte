@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../../i18n'
   // O5 : résultat du test de positionnement.
   import './onboarding.css'
   import Cigogne from '../Cigogne.svelte'
@@ -15,10 +16,10 @@
 <div class="ob">
   <div class="ob-top">
     {#if dots !== null}
-      <div class="ob-dots" role="img" aria-label="Étape {dots + 1} sur 6">
+      <div class="ob-dots" role="img" aria-label={t('onboarding.etapeAria', { n: dots + 1 })}>
         {#each Array(6) as _, i}<span class:on={i <= dots} class:cur={i === dots}></span>{/each}
       </div>
-      <button class="ob-skip" onclick={onSkip}>Passer</button>
+      <button class="ob-skip" onclick={onSkip}>{t('onboarding.passer')}</button>
     {:else}
       <span></span>
     {/if}
@@ -27,40 +28,40 @@
   <div class="hero">
     <Cigogne humeur="fiere" taille={110} />
     <div class="lv">
-      <span class="ob-kicker">Ton niveau estimé</span>
+      <span class="ob-kicker">{t('placementResult.niveauEstime')}</span>
       <span class="label">{result.label}</span>
-      <span class="muted small">{result.correct} bonne{result.correct > 1 ? 's' : ''} réponse{result.correct > 1 ? 's' : ''} sur {result.total}</span>
+      <span class="muted small">{t('placementResult.bonnes', { n: result.correct, total: result.total })}</span>
     </div>
   </div>
 
-  <div class="ladder" role="img" aria-label="Position sur l'échelle de B1 à C1 : {result.label}">
+  <div class="ladder" role="img" aria-label={t('placementResult.echelleAria', { label: result.label })}>
     {#each LADDER as l, i}<div class:on={i <= pos} title={l}></div>{/each}
   </div>
   <div class="ends muted"><span>B1</span><span>B2</span><span>C1</span></div>
 
   {#if result.strengths.length}
     <div class="list">
-      <span class="h">Points forts</span>
+      <span class="h">{t('placementResult.pointsForts')}</span>
       {#each result.strengths as s}<span class="it"><span class="dot good" aria-hidden="true"></span>{s}</span>{/each}
     </div>
   {/if}
   {#if result.weaknesses.length}
     <div class="list">
-      <span class="h">À travailler</span>
+      <span class="h">{t('placementResult.aTravailler')}</span>
       {#each result.weaknesses as s}<span class="it"><span class="dot work" aria-hidden="true"></span>{s}</span>{/each}
     </div>
   {/if}
   {#if result.skippedBlocks.includes('ecoute')}
-    <p class="muted small">Bloc écoute non compté (pas de voix roumaine).</p>
+    <p class="muted small">{t('placementResult.ecouteNonCompte')}</p>
   {/if}
 
   <div class="ob-box next">
-    <span class="h">Et ensuite</span>
-    <span class="muted small">Ton niveau est gardé dans ton profil. Tes points à travailler passeront en premier quand les leçons de grammaire et de conjugaison arriveront (phase 3). Tu peux refaire le test quand tu veux depuis le Profil.</span>
+    <span class="h">{t('placementResult.etEnsuite')}</span>
+    <span class="muted small">{t('placementResult.ensuiteTexte')}</span>
   </div>
 
   <div class="ob-fill"></div>
-  <div class="ob-cta"><button class="btn block" onclick={onNext}>Continuer</button></div>
+  <div class="ob-cta"><button class="btn block" onclick={onNext}>{t('placementResult.continuer')}</button></div>
 </div>
 
 <style>

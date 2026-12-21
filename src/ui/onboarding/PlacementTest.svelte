@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../../i18n'
   import { tx } from '../../engine/langs'
   import SonIcone from '../SonIcone.svelte'
   // O4 : test de positionnement en 4 blocs. Pas de correction affichée pendant le test :
@@ -69,34 +70,34 @@
 
 <div class="ob">
   <div class="top">
-    <div class="segs" role="progressbar" aria-label="Avancement du test" aria-valuemin="1" aria-valuemax={total} aria-valuenow={number}>
+    <div class="segs" role="progressbar" aria-label={t('placementTest.avancementAria')} aria-valuemin="1" aria-valuemax={total} aria-valuenow={number}>
       {#each blocks as _, i}<div class:done={i < b} class:cur={i === b}></div>{/each}
     </div>
-    <button class="x" aria-label="Quitter le test" onclick={quit}>
+    <button class="x" aria-label={t('placementTest.quitterAria')} onclick={quit}>
       <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
     </button>
   </div>
   <div class="meta">
-    <span class="ob-kicker">Bloc {b + 1} sur {blocks.length} · {tx(block.title)}</span>
-    {#if !skippedAudio}<span class="muted">question {number}</span>{/if}
+    <span class="ob-kicker">{t('placementTest.bloc', { n: b + 1, total: blocks.length, titre: tx(block.title) })}</span>
+    {#if !skippedAudio}<span class="muted">{t('placementTest.question', { n: number })}</span>{/if}
   </div>
 
   {#if skippedAudio}
     <div class="ob-head">
-      <h1>Bloc écoute passé</h1>
-      <p>Aucune voix roumaine n'est disponible sur ce téléphone. Ce bloc ne compte pas dans ton résultat ; tu pourras refaire le test depuis le Profil une fois la voix installée.</p>
+      <h1>{t('placementTest.blocPasse')}</h1>
+      <p>{t('placementTest.blocPasseTexte')}</p>
     </div>
     <div class="ob-fill"></div>
-    <div class="ob-cta"><button class="btn block" onclick={() => (b + 1 < blocks.length ? enterBlock(b + 1) : finish())}>Continuer</button></div>
+    <div class="ob-cta"><button class="btn block" onclick={() => (b + 1 < blocks.length ? enterBlock(b + 1) : finish())}>{t('placementTest.continuer')}</button></div>
   {:else}
     <div class="prompt">
       <span class="muted instr">{tx(question.instruction)}</span>
       {#if block.audio}
         <div class="listen">
-          <button class="spk" aria-label="Réécouter la phrase" onclick={() => speakRo(question.ro)}>
+          <button class="spk" aria-label={t('placementTest.reecouterAria')} onclick={() => speakRo(question.ro)}>
             <SonIcone size={36} />
           </button>
-          <button class="ob-link" onclick={() => speakRo(question.ro, { slower: true })}>Plus lentement</button>
+          <button class="ob-link" onclick={() => speakRo(question.ro, { slower: true })}>{t('placementTest.plusLentement')}</button>
         </div>
       {:else}
         <span lang="ro" class="ro">{#each parts(question.ro) as p}{#if p.strong}<strong>{p.t}</strong>{:else}{p.t}{/if}{/each}</span>
@@ -105,15 +106,15 @@
     </div>
     <div class="ob-fill"></div>
     {#key question.id}
-      <div class="choices" class:long={longChoices} role="radiogroup" aria-label="Réponses">
+      <div class="choices" class:long={longChoices} role="radiogroup" aria-label={t('placementTest.reponsesAria')}>
         {#each choices as c}
           <button role="radio" aria-checked={selected === c} class:sel={selected === c} lang={block.id === 'grammaire' || block.id === 'verbes' ? 'ro' : 'fr'} onclick={() => (selected = c)}>{c}</button>
         {/each}
       </div>
     {/key}
     <div class="ob-cta">
-      <button class="btn block" disabled={!selected} onclick={() => record(selected === question.answer ? 'juste' : 'faux')}>Valider</button>
-      <button class="ob-link" onclick={() => record('ne-sait-pas')}>Je ne sais pas</button>
+      <button class="btn block" disabled={!selected} onclick={() => record(selected === question.answer ? 'juste' : 'faux')}>{t('placementTest.valider')}</button>
+      <button class="ob-link" onclick={() => record('ne-sait-pas')}>{t('placementTest.jeNeSaisPas')}</button>
     </div>
   {/if}
 </div>
