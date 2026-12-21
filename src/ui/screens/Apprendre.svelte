@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../../i18n'
   import { tx } from '../../engine/langs'
   import { endFlow } from '../jour/apprendre'
   // L0 · Apprendre en « escalier » (choisi par Léo le 2026-12-19, planche « Réviser et Apprendre ») :
@@ -32,18 +33,18 @@
   let view = $derived.by(() => {
     const c = $ctx
     if (!c) return null
-    const themes = themesWithLessons(c.idx).map((t) => ({
-      ...t,
-      states: t.lessons.map((l) => c.progress.get(l.id)?.state ?? 'nouvelle'),
-      levels: levelRange(t.lessons.map((l) => l.level)),
+    const themes = themesWithLessons(c.idx).map((th) => ({
+      ...th,
+      states: th.lessons.map((l) => c.progress.get(l.id)?.state ?? 'nouvelle'),
+      levels: levelRange(th.lessons.map((l) => l.level)),
     }))
-    const acquired = themes.reduce((n, t) => n + t.states.filter((s) => s === 'acquise' || s === 'arevoir').length, 0)
+    const acquired = themes.reduce((n, th) => n + th.states.filter((s) => s === 'acquise' || s === 'arevoir').length, 0)
     const reco = recommendLesson(c.idx, c.progress, c.misses, c.profile.placement?.level)
     const id = lessonOfDay(escalier.lesson, today(), reco?.lesson.id, (x) => c.idx.lessonById.has(x))
     const lesson = id ? c.idx.lessonById.get(id) : undefined
     return {
       themes, acquired, total: c.idx.lessons.length, lesson,
-      reason: lesson && reco?.lesson.id === lesson.id ? reco.reason : 'Ta leçon du jour',
+      reason: lesson && reco?.lesson.id === lesson.id ? reco.reason : t('apprendre.leconDuJour'),
       progress: lesson ? c.progress.get(lesson.id) : undefined,
     }
   })
@@ -72,41 +73,41 @@
     const id = encodeURIComponent(l.id)
     const out: Marche[] = [
       {
-        title: 'Comprendre',
-        sub: 'Lire la leçon',
-        doneSub: 'Leçon lue',
+        title: t('apprendre.comprendre.titre'),
+        sub: t('apprendre.comprendre.sous'),
+        doneSub: t('apprendre.comprendre.fait'),
         done: p.state !== 'nouvelle' || isMarked(`lu:${l.id}`),
         body: lessonBody,
-        cta: 'Lire la leçon',
-        minutes: '≈ 2 min',
+        cta: t('apprendre.comprendre.cta'),
+        minutes: t('apprendre.minutes', { min: 2 }),
         onGo: () => { mark(`lu:${l.id}`); go('apprendre', `grammaire/lecon/${id}`) },
       },
       p.state === 'arevoir'
         ? {
-            title: 'Revoir', sub: '3 exercices pour ne pas oublier', done: false, body: practiceBody,
-            cta: 'Réviser · 3 exercices', minutes: '≈ 2 min',
+            title: t('apprendre.revoir.titre'), sub: t('apprendre.revoir.sous'), done: false, body: practiceBody,
+            cta: t('apprendre.revoir.cta'), minutes: t('apprendre.minutes', { min: 2 }),
             onGo: () => go('apprendre', `grammaire/rappel/${id}`),
           }
         : {
-            title: 'S’exercer',
-            sub: p.done ? `${p.done} sur ${n} exercices faits` : `${n} exercices`,
-            doneSub: 'Leçon acquise',
+            title: t('apprendre.exercer.titre'),
+            sub: p.done ? t('apprendre.exercer.faits', { done: p.done, n }) : t('apprendre.exercer.nombre', { n }),
+            doneSub: t('apprendre.exercer.acquise'),
             done: p.state === 'acquise',
             body: practiceBody,
-            cta: `S’exercer · ${n} exercices`,
-            minutes: `≈ ${Math.max(2, Math.round((n * 40) / 60))} min`,
+            cta: t('apprendre.exercer.cta', { n }),
+            minutes: t('apprendre.minutes', { min: Math.max(2, Math.round((n * 40) / 60)) }),
             onGo: () => go('apprendre', `grammaire/exercices/${id}`),
           },
     ]
     if (boss) {
       out.push({
-        title: `Défi : ${boss.name}`,
-        sub: `${BOSS_QUESTIONS} questions mélangées du thème`,
-        doneSub: `${boss.name} vaincu`,
+        title: t('apprendre.defi.titre', { nom: boss.name }),
+        sub: t('apprendre.defi.sous', { n: BOSS_QUESTIONS }),
+        doneSub: t('apprendre.defi.vaincu', { nom: boss.name }),
         done: !!$bossWins?.has(boss.id),
         body: bossBody,
-        cta: `Affronter ${boss.name}`,
-        minutes: '≈ 4 min',
+        cta: t('apprendre.defi.cta', { nom: boss.name }),
+        minutes: t('apprendre.minutes', { min: 4 }),
         onGo: () => go('apprendre', `grammaire/boss/${boss!.id}`),
       })
     }
@@ -124,9 +125,9 @@
 <section>
   <header class="top">
     <div>
-      <h1>Apprendre</h1>
+      <h1>{t('apprendre.titre')}</h1>
       {#if side === 'grammaire'}
-        <p class="sub muted">{steps.length && k >= steps.length ? 'Leçon du jour terminée' : `Ta leçon du jour en ${steps.length || 3} étapes`}</p>
+        <p class="sub muted">{steps.length && k >= steps.length ? t('apprendre.sousTitre.fait') : t('apprendre.sousTitre.etapes', { n: steps.length || 3 })}</p>
       {:else if anneau.n}
         <p class="sub muted">{anneau.sub}</p>
       {/if}
@@ -138,16 +139,16 @@
     {/if}
   </header>
 
-  <div class="seg" role="tablist" aria-label="Grammaire ou conjugaisons">
-    <button role="tab" aria-selected={side === 'grammaire'} class:on={side === 'grammaire'} onclick={() => pick('grammaire')}>Grammaire</button>
-    <button role="tab" aria-selected={side === 'conjugaisons'} class:on={side === 'conjugaisons'} onclick={() => pick('conjugaisons')}>Conjugaisons</button>
+  <div class="seg" role="tablist" aria-label={t('apprendre.onglets.label')}>
+    <button role="tab" aria-selected={side === 'grammaire'} class:on={side === 'grammaire'} onclick={() => pick('grammaire')}>{t('apprendre.onglets.grammaire')}</button>
+    <button role="tab" aria-selected={side === 'conjugaisons'} class:on={side === 'conjugaisons'} onclick={() => pick('conjugaisons')}>{t('apprendre.onglets.conjugaisons')}</button>
   </div>
 
   {#if side === 'conjugaisons'}
     {#if conjugaisons}
       {@render conjugaisons()}
     {:else}
-      <Bientot titre="Conjugaisons" phase="phase 3" contenu={['Verbe du jour et 7 modes d’entraînement', 'Dictionnaire de verbes', 'Boss des irréguliers']} />
+      <Bientot titre={t('apprendre.bientot.titre')} phase={t('apprendre.bientot.phase')} contenu={[t('apprendre.bientot.contenu1'), t('apprendre.bientot.contenu2'), t('apprendre.bientot.contenu3')]} />
     {/if}
   {:else if view}
     {#if view.lesson}
@@ -155,36 +156,36 @@
     {:else if view.total}
       <div class="card done-all">
         <Cigogne humeur="fiere" taille={88} />
-        <b>Bravo</b>
-        <span class="muted">Toutes les leçons disponibles sont acquises. Les prochaines arrivent avec les mises à jour.</span>
+        <b>{t('apprendre.toutesAcquises.titre')}</b>
+        <span class="muted">{t('apprendre.toutesAcquises.texte')}</span>
       </div>
     {:else}
-      <p class="muted">Aucune leçon installée pour l’instant.</p>
+      <p class="muted">{t('apprendre.aucuneLecon')}</p>
     {/if}
 
     {#if view.themes.length}
-      <h2 class="sec">Plus de leçons</h2>
+      <h2 class="sec">{t('apprendre.plus.titre')}</h2>
       <button class="all" aria-expanded={allOpen} onclick={() => (allOpen = !allOpen)}>
         <span class="ico"><PliIco name="livre" size={26} /></span>
-        <span class="grow"><span class="t">Toutes les leçons</span>
-          <span class="s muted">{view.acquired} acquise{view.acquired > 1 ? 's' : ''} sur {view.total} · {view.themes.length} thèmes</span></span>
+        <span class="grow"><span class="t">{t('apprendre.plus.toutes')}</span>
+          <span class="s muted">{t('apprendre.plus.bilan', { n: view.acquired, total: view.total, themes: view.themes.length })}</span></span>
         <svg class="chev" class:on={allOpen} width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
       </button>
       {#if allOpen}
         <div class="card list">
-          {#each view.themes as t, i (t.id)}
+          {#each view.themes as th, i (th.id)}
             {#if i}<div class="sep"></div>{/if}
-            <a class="row" href="#/apprendre/grammaire/theme/{t.id}">
-              <span class="grow"><span class="t">{t.title}</span>{#if t.levels !== 'B1'}<span class="s muted">{t.levels}</span>{/if}</span>
-              <span class="dots" aria-label="{t.states.filter((s) => s === 'acquise' || s === 'arevoir').length} sur {t.lessons.length}">
-                {#each t.states as s}<i class:on={s === 'acquise' || s === 'arevoir'} class:half={s === 'encours'}></i>{/each}
+            <a class="row" href="#/apprendre/grammaire/theme/{th.id}">
+              <span class="grow"><span class="t">{th.title}</span>{#if th.levels !== 'B1'}<span class="s muted">{th.levels}</span>{/if}</span>
+              <span class="dots" aria-label={t('apprendre.plus.avancement', { n: th.states.filter((s) => s === 'acquise' || s === 'arevoir').length, total: th.lessons.length })}>
+                {#each th.states as s}<i class:on={s === 'acquise' || s === 'arevoir'} class:half={s === 'encours'}></i>{/each}
               </span>
               <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
             </a>
           {/each}
         </div>
       {/if}
-      <div class="chips"><a class="chip" href="#/apprendre/grammaire/memo">Mémo des tableaux</a></div>
+      <div class="chips"><a class="chip" href="#/apprendre/grammaire/memo">{t('apprendre.memo')}</a></div>
     {/if}
   {/if}
 </section>
@@ -199,8 +200,8 @@
 
 {#snippet practiceBody()}
   {#if view?.lesson}
-    <p class="lt">{view.progress?.state === 'arevoir' ? 'Un petit rappel' : 'À toi de jouer'}</p>
-    <p class="note muted">{view.progress?.state === 'arevoir' ? 'Trois exercices au hasard pour que la leçon ne s’efface pas.' : 'D’abord avec des choix, puis tout seul. 80 % de réussite et la leçon est acquise.'}</p>
+    <p class="lt">{view.progress?.state === 'arevoir' ? t('apprendre.corps.rappel') : t('apprendre.corps.aToi')}</p>
+    <p class="note muted">{view.progress?.state === 'arevoir' ? t('apprendre.corps.rappelTexte') : t('apprendre.corps.aToiTexte')}</p>
   {/if}
 {/snippet}
 
@@ -215,9 +216,9 @@
 
 {#snippet fini()}
   <Cigogne humeur="fiere" taille={96} />
-  <b class="bravo">Leçon apprise !</b>
-  <p class="note muted">Elle reviendra en révision au bon moment.</p>
-  <button class="btn secondary again" onclick={() => lockLesson(undefined)}>Leçon suivante</button>
+  <b class="bravo">{t('apprendre.fini.bravo')}</b>
+  <p class="note muted">{t('apprendre.fini.texte')}</p>
+  <button class="btn secondary again" onclick={() => lockLesson(undefined)}>{t('apprendre.fini.suivante')}</button>
 {/snippet}
 
 <style>

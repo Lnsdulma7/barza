@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../../i18n'
   import { tx } from '../../engine/langs'
   import PixIco from '../progress/PixIco.svelte'
   // G1 · Thème de grammaire (maquette validée le 2026-12-09) : leçons du thème et leur état.
@@ -14,10 +15,10 @@
   const ctx = liveQuery(() => loadGrammarContext())
 
   const STATES: Record<LessonState, { label: string; tone: string }> = {
-    nouvelle: { label: 'Nouvelle', tone: '' },
-    encours: { label: 'En cours', tone: '' },
-    acquise: { label: 'Acquise', tone: 'ocre' },
-    arevoir: { label: 'À revoir', tone: 'red' },
+    nouvelle: { label: t('gramTheme.etats.nouvelle'), tone: '' },
+    encours: { label: t('gramTheme.etats.encours'), tone: '' },
+    acquise: { label: t('gramTheme.etats.acquise'), tone: 'ocre' },
+    arevoir: { label: t('gramTheme.etats.arevoir'), tone: 'red' },
   }
 
   let view = $derived.by(() => {
@@ -33,11 +34,11 @@
 </script>
 
 <section>
-  <SubHead title={themeTitle(themeId)} subtitle="Apprendre · Grammaire" back="#/apprendre" />
+  <SubHead title={themeTitle(themeId)} subtitle={t('gramTheme.sous')} back="#/apprendre" />
   {#if view}
     <div class="intro">
       {#if theme}<p class="muted">{theme.summary}</p>{/if}
-      <span class="muted small">{view.acquired} leçon{view.acquired > 1 ? 's' : ''} acquise{view.acquired > 1 ? 's' : ''} sur {view.lessons.length}</span>
+      <span class="muted small">{t('gramTheme.acquises', { n: view.acquired, total: view.lessons.length })}</span>
       <span class="bar" aria-hidden="true"><span style:width="{(view.acquired / Math.max(1, view.lessons.length)) * 100}%"></span></span>
     </div>
 
@@ -63,14 +64,14 @@
     {#if boss}
     <a class="boss open" href="#/apprendre/grammaire/boss/{boss.id}">
       <img src={bossSprite(boss.id)} alt="" width="34" height="38" />
-      <span class="grow"><span class="t small">Boss : {boss.name}</span><span class="muted xs">Étape {boss.stageName} · 15 questions mélangées</span></span>
-      <span class="badge ocre">ouvert</span>
+      <span class="grow"><span class="t small">{t('gramTheme.boss', { nom: boss.name })}</span><span class="muted xs">{t('gramTheme.bossSous', { etape: boss.stageName })}</span></span>
+      <span class="badge ocre">{t('gramTheme.ouvert')}</span>
     </a>
     {:else}
     <div class="boss">
       <PixIco name="etoile" size={24} />
-      <span class="grow"><span class="t small">Boss du thème</span><span class="muted xs">Arrivera avec les leçons de ce thème</span></span>
-      <span class="badge">bientôt</span>
+      <span class="grow"><span class="t small">{t('gramTheme.bossTheme')}</span><span class="muted xs">{t('gramTheme.bossBientot')}</span></span>
+      <span class="badge">{t('gramTheme.bientot')}</span>
     </div>
     {/if}
   {/if}

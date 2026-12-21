@@ -1,0 +1,71 @@
+// Onglet Apprendre : accueil grammaire/conjugaisons, leçon, thème (Apprendre, Lecon, GramTheme, Bientot).
+export const apprendre = {
+  titre: 'Apprendre',
+  sousTitre: { fait: 'Leçon du jour terminée', etapes: 'Ta leçon du jour en {n} étapes' },
+  onglets: { label: 'Grammaire ou conjugaisons', grammaire: 'Grammaire', conjugaisons: 'Conjugaisons' },
+  leconDuJour: 'Ta leçon du jour',
+  comprendre: { titre: 'Comprendre', sous: 'Lire la leçon', fait: 'Leçon lue', cta: 'Lire la leçon' },
+  revoir: { titre: 'Revoir', sous: '3 exercices pour ne pas oublier', cta: 'Réviser · 3 exercices' },
+  exercer: {
+    titre: 'S’exercer',
+    faits: '{done} sur {n} exercices faits',
+    nombre: '{n} exercices',
+    acquise: 'Leçon acquise',
+    cta: 'S’exercer · {n} exercices',
+  },
+  minutes: '≈ {min} min',
+  defi: {
+    titre: 'Défi : {nom}',
+    sous: '{n} questions mélangées du thème',
+    vaincu: '{nom} vaincu',
+    cta: 'Affronter {nom}',
+  },
+  corps: {
+    rappel: 'Un petit rappel',
+    aToi: 'À toi de jouer',
+    rappelTexte: 'Trois exercices au hasard pour que la leçon ne s’efface pas.',
+    aToiTexte: 'D’abord avec des choix, puis tout seul. 80 % de réussite et la leçon est acquise.',
+  },
+  fini: { bravo: 'Leçon apprise !', texte: 'Elle reviendra en révision au bon moment.', suivante: 'Leçon suivante' },
+  toutesAcquises: { titre: 'Bravo', texte: 'Toutes les leçons disponibles sont acquises. Les prochaines arrivent avec les mises à jour.' },
+  aucuneLecon: 'Aucune leçon installée pour l’instant.',
+  plus: { titre: 'Plus de leçons', toutes: 'Toutes les leçons', bilan: { one: '{n} acquise sur {total} · {themes} thèmes', other: '{n} acquises sur {total} · {themes} thèmes' }, avancement: '{n} sur {total}' },
+  memo: 'Mémo des tableaux',
+  bientot: {
+    titre: 'Conjugaisons',
+    phase: 'phase 3',
+    contenu1: 'Verbe du jour et 7 modes d’entraînement',
+    contenu2: 'Dictionnaire de verbes',
+    contenu3: 'Boss des irréguliers',
+    bientot: 'Bientôt',
+  },
+} as const
+
+export const lecon = {
+  position: '{theme} · leçon {n} sur {total} · {niveau}',
+  disparue: 'Cette leçon n’existe plus.',
+  retour: 'Retour',
+  ouvrirMemo: 'Ouvrir le mémo',
+  aVoirAvant: 'À voir avant :',
+  exemples: 'Exemples · touche un mot',
+  rappel: 'Rappel du jour · 3 exercices',
+  exercer: 'S’exercer · {n} exercices',
+  voix: 'Voix roumaine standard (synthèse du téléphone)',
+  mot: 'Mot',
+  ajouter: 'Ajouter aux révisions',
+  ajoute: 'Ajouté aux révisions',
+  pasDansPacks: 'Ce mot n’est pas encore dans tes packs de vocabulaire.',
+  fermer: 'Fermer',
+} as const
+
+export const gramTheme = {
+  sous: 'Apprendre · Grammaire',
+  acquises: { one: '{n} leçon acquise sur {total}', other: '{n} leçons acquises sur {total}' },
+  etats: { nouvelle: 'Nouvelle', encours: 'En cours', acquise: 'Acquise', arevoir: 'À revoir' },
+  boss: 'Boss : {nom}',
+  bossSous: 'Étape {etape} · 15 questions mélangées',
+  ouvert: 'ouvert',
+  bossTheme: 'Boss du thème',
+  bossBientot: 'Arrivera avec les leçons de ce thème',
+  bientot: 'bientôt',
+} as const
