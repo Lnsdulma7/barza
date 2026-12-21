@@ -23,7 +23,7 @@ describe('signaux', () => {
   it('quiz : 5 mots d’un thème ratés ou en retard', () => {
     const vocab = ['a', 'b', 'c', 'd', 'e', 'f'].map((l) => ({ id: `voc.${l}`, themes: ['famille'] }))
     const due = new Set(['voc.a', 'voc.b', 'voc.c'])
-    const a = [att('qcm-ro-fr', false, 2, 'voc.d'), att('taper', false, 3, 'voc.e')]
+    const a = [att('qcm-rec', false, 2, 'voc.d'), att('taper', false, 3, 'voc.e')]
     const s = quizSignal(vocab, a, due, now, (t) => t)
     expect(s?.ids?.length).toBe(5)
     expect(quizSignal(vocab, [], due, now, (t) => t)).toBeUndefined()

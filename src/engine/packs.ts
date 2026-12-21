@@ -32,8 +32,8 @@ export function cardsToCreate(pack: Pack, existingIds: Set<string>, now: Date): 
   let i = 0
   for (const item of pack.items) {
     if (!isCardItem(item)) continue
-    if (existingIds.has(cardId(item.id, 'ro-fr'))) continue
-    out.push(newCard(item.id, 'ro-fr', new Date(now.getTime() + i++)))
+    if (existingIds.has(cardId(item.id, 'rec'))) continue
+    out.push(newCard(item.id, 'rec', new Date(now.getTime() + i++)))
   }
   return out
 }

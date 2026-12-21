@@ -60,14 +60,14 @@ describe('quiz : tous les types, tous les mots', () => {
         for (let extra = 0; extra <= 2; extra++) {
           const q: Question = buildQuestion(c, kind, cards, rng, `${c.id}:${kind}`, { extra })
           const shownFr = [q.instruction, q.promptLang === 'fr' ? q.prompt : '', q.cloze?.translation ?? ''].join(' | ')
-          if ((kind === 'taper' || kind === 'qcm-fr-ro') && RO_ONLY.test(q.prompt)) bad.push(`${c.id} [${kind}] énoncé « ${q.prompt} » contient du roumain`)
-          if (kind === 'taper' || kind === 'qcm-fr-ro') {
+          if ((kind === 'taper' || kind === 'qcm-prod') && RO_ONLY.test(q.prompt)) bad.push(`${c.id} [${kind}] énoncé « ${q.prompt} » contient du roumain`)
+          if (kind === 'taper' || kind === 'qcm-prod') {
             for (const a of q.accepted ?? [q.answer]) if (reveals(shownFr, a)) bad.push(`${c.id} [${kind}] « ${shownFr} » révèle « ${a} »`)
           }
           if (kind === 'trous' && reveals(q.cloze!.translation, q.answer)) bad.push(`${c.id} [trous] traduction révèle « ${q.answer} »`)
           if (kind === 'trous' && q.answer.length > 2 && q.prompt.includes(q.answer)) bad.push(`${c.id} [trous] le trou laisse « ${q.answer} »`)
           // QCM roumain → français : le français n'a pas à répéter le mot de l'énoncé.
-          if (kind === 'qcm-ro-fr') for (const ch of q.choices ?? []) if (reveals(ch, q.prompt)) bad.push(`${c.id} [qcm-ro-fr] choix « ${ch} » répète « ${q.prompt} »`)
+          if (kind === 'qcm-rec') for (const ch of q.choices ?? []) if (reveals(ch, q.prompt)) bad.push(`${c.id} [qcm-rec] choix « ${ch} » répète « ${q.prompt} »`)
         }
       }
     }
@@ -140,9 +140,9 @@ describe('session du jour et jeu du début', () => {
       const fresh = scene.words.map((id) => pool.find((c) => c.id === id)).filter((c): c is CardItem => !!c)
       for (let seed = 1; seed <= 5; seed++) {
         for (const ex of buildJourExercises(fresh, pool, seededRng(seed), scene)) {
-          if (ex.kind === 'qcm-fr-ro') {
+          if (ex.kind === 'qcm-prod') {
             const a = ex.choices[ex.answerIndex]
-            if (reveals(ex.prompt, a) || RO_ONLY.test(ex.prompt)) bad.push(`${scene.id} [qcm-fr-ro] « ${ex.prompt} » révèle « ${a} »`)
+            if (reveals(ex.prompt, a) || RO_ONLY.test(ex.prompt)) bad.push(`${scene.id} [qcm-prod] « ${ex.prompt} » révèle « ${a} »`)
           }
           if (ex.kind === 'trous') {
             const a = ex.choices[ex.answerIndex]

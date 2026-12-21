@@ -45,7 +45,7 @@
   async function pick(k: number) {
     if (!r || solved || wrong.includes(k)) return
     const ok = k === r.answerIndex
-    await recordJourAnswer({ itemId: r.itemId, exercise: r.mode === 'qcm' ? 'qcm-fr-ro' : 'trous', correct: ok, answer: r.choices[k], expected: r.answer })
+    await recordJourAnswer({ itemId: r.itemId, exercise: r.mode === 'qcm' ? 'qcm-prod' : 'trous', correct: ok, answer: r.choices[k], expected: r.answer })
     if (ok) {
       combo = wrong.length ? 0 : combo + 1
       if (!wrong.length) firstTry++

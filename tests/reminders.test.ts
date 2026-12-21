@@ -48,14 +48,14 @@ describe('reminderContent', () => {
 describe('countDue', () => {
   const now = at(12)
   const seen = (id: string, due: Date, extra: Partial<StoredCard> = {}): StoredCard =>
-    ({ ...newCard(id, 'ro-fr', at(8, 0, 1)), state: State.Review, reps: 3, due, ...extra })
+    ({ ...newCard(id, 'rec', at(8, 0, 1)), state: State.Review, reps: 3, due, ...extra })
   it("compte les cartes vues et échues, comme l'onglet Réviser", () => {
     const cards = [
       seen('a', at(9)),
       seen('b', at(18)), // pas encore échue
       seen('c', at(9), { suspended: true }),
       seen('d', at(9)), // élément retiré du pack
-      newCard('e', 'ro-fr', at(8, 0, 1)), // nouvelle : pas « à revoir »
+      newCard('e', 'rec', at(8, 0, 1)), // nouvelle : pas « à revoir »
     ]
     expect(countDue(cards, now, new Set(['a', 'b', 'c', 'e']))).toBe(1)
     expect(countDue(cards, now)).toBe(2)

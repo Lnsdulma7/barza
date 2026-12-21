@@ -158,14 +158,14 @@
         {#each cur.q.choices ?? [] as c, i}
           <button class="choice" class:sel={picked === i && verdict !== 'faux'} class:wrong={picked === i && verdict === 'faux'}
             class:right={verdict === 'faux' && c === cur.q.answer} disabled={!!verdict}
-            lang={cur.q.kind === 'qcm-fr-ro' ? 'ro' : undefined} onclick={() => pick(i)}>{c}</button>
+            lang={cur.q.kind === 'qcm-prod' ? 'ro' : undefined} onclick={() => pick(i)}>{c}</button>
         {/each}
       </div>
       <div class="grow"></div>
       {#if verdict}
         <div class="feedback" class:faux={verdict === 'faux'} role="status">
           {#if verdict === 'faux'}
-            <b lang={title?.lang}>{title?.text}</b> Réponse : <span lang={cur.q.kind === 'qcm-ro-fr' ? undefined : 'ro'}>{cur.q.answer}</span>.
+            <b lang={title?.lang}>{title?.text}</b> Réponse : <span lang={cur.q.kind === 'qcm-rec' ? undefined : 'ro'}>{cur.q.answer}</span>.
             {faults > RECOVERY_FAULTS ? ' Deuxième faute : la récupération s’arrête là.' : ' C’était ta faute permise.'}
           {:else}
             <b lang={title?.lang}>{title?.text}</b> {left > 0 ? `Encore ${left} question${left > 1 ? 's' : ''}.` : 'C’était la dernière.'}

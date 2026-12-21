@@ -14,12 +14,12 @@ const now = new Date('2026-12-10T10:00:00')
 const DAY = 86_400_000
 
 function seen(over: Partial<StoredCard> = {}): StoredCard {
-  return { ...newCard('voc.x.y', 'ro-fr', now), state: State.Review, reps: 3, stability: 5, due: new Date(now.getTime() + DAY), ...over }
+  return { ...newCard('voc.x.y', 'rec', now), state: State.Review, reps: 3, stability: 5, due: new Date(now.getTime() + DAY), ...over }
 }
 
 describe('état d’une carte', () => {
   it('distingue nouvelle, en cours, à revoir, maîtrisée, point faible, suspendue', () => {
-    expect(cardStatus(newCard('voc.x.y', 'ro-fr', now), now)).toBe('nouvelle')
+    expect(cardStatus(newCard('voc.x.y', 'rec', now), now)).toBe('nouvelle')
     expect(cardStatus(seen(), now)).toBe('en-cours')
     expect(cardStatus(seen({ due: new Date(now.getTime() - 1) }), now)).toBe('a-revoir')
     expect(cardStatus(seen({ stability: MASTERED_DAYS }), now)).toBe('maitrisee')
@@ -30,7 +30,7 @@ describe('état d’une carte', () => {
 
   it('résume l’état d’un mot à deux sens', () => {
     const mastered = seen({ stability: 30 })
-    const fresh = newCard('voc.x.y', 'fr-ro', now)
+    const fresh = newCard('voc.x.y', 'prod', now)
     expect(itemStatus([mastered, fresh], now)).toBe('en-cours')
     expect(itemStatus([mastered, { ...fresh, suspended: true }], now)).toBe('maitrisee')
     expect(itemStatus([mastered, seen({ due: new Date(0) })], now)).toBe('a-revoir')
@@ -40,7 +40,7 @@ describe('état d’une carte', () => {
 
 describe('liste et filtres', () => {
   const items = demo.items.filter((i) => i.type === 'vocab' || i.type === 'phrase') as { id: string; ro: string; fr: string; level: string; tags: string[] }[]
-  const cards = items.map((it) => newCard(it.id, 'ro-fr', now))
+  const cards = items.map((it) => newCard(it.id, 'rec', now))
   const rows = buildRows([demo], cards, now)
 
   it('une ligne par mot, dans l’ordre du pack', () => {
@@ -49,10 +49,10 @@ describe('liste et filtres', () => {
   })
 
   it('regroupe RO→FR et FR→RO sur la même ligne, RO→FR en premier', () => {
-    const extra = [newCard(items[0].id, 'fr-ro', now), ...cards]
+    const extra = [newCard(items[0].id, 'prod', now), ...cards]
     const r = buildRows([demo], extra, now)
     expect(r).toHaveLength(rows.length)
-    expect(r[0].cards.map((c) => c.direction)).toEqual(['ro-fr', 'fr-ro'])
+    expect(r[0].cards.map((c) => c.direction)).toEqual(['rec', 'prod'])
   })
 
   it('cherche en roumain ou en français, sans tenir compte des diacritiques', () => {
@@ -88,17 +88,17 @@ describe('réinitialiser', () => {
     const base = new BarzaDB('test-reset-' + Math.random())
     await syncEmbeddedPacks([demo], base, now)
     const itemId = demo.items[0].id
-    let card = (await base.cards.get(cardId(itemId, 'ro-fr')))!
+    let card = (await base.cards.get(cardId(itemId, 'rec')))!
     for (let i = 0; i < 3; i++) {
       const at = new Date(now.getTime() + i * 10 * DAY)
       card = (await recordReview(card, Rating.Good, { now: at, base })).card
     }
-    await base.cards.put(newCard(itemId, 'fr-ro', now))
+    await base.cards.put(newCard(itemId, 'prod', now))
     const before = await base.reviewLog.count()
     await resetItem(itemId, { now, base })
     const after = await base.cards.where('itemId').equals(itemId).toArray()
     expect(after).toHaveLength(1)
-    expect(after[0]).toMatchObject({ direction: 'ro-fr', state: State.New, resetAt: now })
+    expect(after[0]).toMatchObject({ direction: 'rec', state: State.New, resetAt: now })
     expect(await base.reviewLog.count()).toBe(before)
     base.close()
   })
@@ -106,7 +106,7 @@ describe('réinitialiser', () => {
   it('suspendre puis réactiver garde la progression', async () => {
     const base = new BarzaDB('test-susp-' + Math.random())
     await syncEmbeddedPacks([demo], base, now)
-    const id = cardId(demo.items[0].id, 'ro-fr')
+    const id = cardId(demo.items[0].id, 'rec')
     const card = (await base.cards.get(id))!
     const reviewed = (await recordReview(card, Rating.Good, { now, base })).card
     await setSuspended([id], true, base)
@@ -119,20 +119,20 @@ describe('réinitialiser', () => {
 
 describe('historique', () => {
   it('du plus récent au plus ancien, avec la réinitialisation et la première vue', () => {
-    const c = newCard('voc.x.y', 'ro-fr', now)
+    const c = newCard('voc.x.y', 'rec', now)
     const r1 = review(c, Rating.Again, new Date(now.getTime() + 1000))
     const r2 = review(r1.card, Rating.Good, new Date(now.getTime() + DAY))
     const reset = resetCard(r2.card, new Date(now.getTime() + 2 * DAY))
     const h = itemHistory([reset], [r1.log, r2.log])
     expect(h.map((e) => e.kind)).toEqual(['reset', 'review', 'review'])
     expect(h[1]).toMatchObject({ label: 'Bien', first: false })
-    expect(h[2]).toMatchObject({ label: 'À revoir', first: true, direction: 'ro-fr' })
+    expect(h[2]).toMatchObject({ label: 'À revoir', first: true, direction: 'rec' })
   })
 
   it('prochaine échéance = la plus proche des cartes déjà vues et actives', () => {
     const a = seen({ due: new Date(now.getTime() + 5 * DAY) })
     const b = seen({ due: new Date(now.getTime() + 2 * DAY), suspended: true })
-    expect(nextDue([a, b, newCard('voc.x.y', 'fr-ro', now)])).toEqual(a.due)
-    expect(nextDue([newCard('voc.x.y', 'ro-fr', now)])).toBeUndefined()
+    expect(nextDue([a, b, newCard('voc.x.y', 'prod', now)])).toEqual(a.due)
+    expect(nextDue([newCard('voc.x.y', 'rec', now)])).toBeUndefined()
   })
 })

@@ -16,7 +16,7 @@ import {
 const items = [...indexItems([pack as unknown as Pack]).values()]
 const byId = (id: string) => items.find((i) => i.id === id) as CardItem
 const now = new Date('2026-12-10T10:00:00')
-const cards = items.map((i) => newCard(i.id, 'ro-fr', now))
+const cards = items.map((i) => newCard(i.id, 'rec', now))
 
 function seen(c: StoredCard, extra: Partial<StoredCard> = {}): StoredCard {
   return { ...c, state: State.Review, reps: 2, stability: 4, due: new Date(now.getTime() + 3 * 86_400_000), ...extra }
@@ -59,11 +59,11 @@ describe('construction des questions', () => {
 
   it('QCM : 4 propositions distinctes dont la bonne', () => {
     const it = byId('voc.famille.socru')
-    for (const kind of ['qcm-ro-fr', 'qcm-fr-ro'] as const) {
+    for (const kind of ['qcm-rec', 'qcm-prod'] as const) {
       const q = buildQuestion(it, kind, items, rng, 'k')
       expect(q.choices).toHaveLength(4)
       expect(new Set(q.choices!.map(normalize)).size).toBe(4)
-      expect(q.choices![q.answerIndex!]).toBe(kind === 'qcm-ro-fr' ? it.fr : it.ro)
+      expect(q.choices![q.answerIndex!]).toBe(kind === 'qcm-rec' ? it.fr : it.ro)
       expect(grade(q, q.answerIndex!)).toBe('juste')
       expect(grade(q, (q.answerIndex! + 1) % 4)).toBe('faux')
     }
@@ -245,7 +245,7 @@ describe('quiz et base locale', () => {
 
   it('une erreur : tentative, journal d’erreurs, et carte apprise due maintenant', async () => {
     const base = new BarzaDB('quiz-err')
-    const c = seen(newCard(q.itemId, 'ro-fr', now))
+    const c = seen(newCard(q.itemId, 'rec', now))
     await base.cards.put(c)
     await recordQuizAnswer(q, 'faux', 'socrul', now, base)
     await recordQuizAnswer(q, 'faux', 'socri', now, base)
@@ -258,7 +258,7 @@ describe('quiz et base locale', () => {
 
   it('une réussite ne touche pas au planning', async () => {
     const base = new BarzaDB('quiz-ok')
-    const c = seen(newCard(q.itemId, 'ro-fr', now))
+    const c = seen(newCard(q.itemId, 'rec', now))
     await base.cards.put(c)
     await recordQuizAnswer(q, 'juste', 'socru', now, base)
     expect((await base.cards.get(c.id))?.due).toEqual(c.due)
@@ -267,7 +267,7 @@ describe('quiz et base locale', () => {
 
   it('« Ajouter aux révisions » réactive aussi une carte suspendue', async () => {
     const base = new BarzaDB('quiz-add')
-    const c = seen(newCard(q.itemId, 'ro-fr', now), { suspended: true })
+    const c = seen(newCard(q.itemId, 'rec', now), { suspended: true })
     await base.cards.put(c)
     expect(await addItemToReviews(q.itemId, now, base)).toBe(true)
     const after = await base.cards.get(c.id)
@@ -313,7 +313,7 @@ describe('erreur de quiz : en révision d’office (2026-12-10)', () => {
 
   it('une carte nouvelle passe en tête des nouvelles', async () => {
     const base = new BarzaDB('quiz-auto-new')
-    const c = newCard(q.itemId, 'ro-fr', now)
+    const c = newCard(q.itemId, 'rec', now)
     await base.cards.put(c)
     expect(await recordQuizAnswer(q, 'faux', 'x', now, base)).toBe(true)
     expect((await base.cards.get(c.id))?.createdAt.getTime()).toBe(0)
@@ -321,7 +321,7 @@ describe('erreur de quiz : en révision d’office (2026-12-10)', () => {
 
   it('une carte suspendue reste suspendue, une réussite ne l’ajoute pas', async () => {
     const base = new BarzaDB('quiz-auto-susp')
-    const c = seen(newCard(q.itemId, 'ro-fr', now), { suspended: true })
+    const c = seen(newCard(q.itemId, 'rec', now), { suspended: true })
     await base.cards.put(c)
     expect(await recordQuizAnswer(q, 'faux', 'x', now, base)).toBe(false)
     expect((await base.cards.get(c.id))?.suspended).toBe(true)

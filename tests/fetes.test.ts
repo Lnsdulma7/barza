@@ -130,7 +130,7 @@ describe('fêtes en base locale', () => {
     const n = await addFeteWords(craciun, new Date(), base)
     expect(n).toBe(feteItems(craciun).length)
     expect(await addFeteWords(craciun, new Date(), base)).toBe(0)
-    const card = await base.cards.get(`${feteItems(craciun)[0].id}#ro-fr`)
+    const card = await base.cards.get(`${feteItems(craciun)[0].id}#rec`)
     expect(card?.createdAt.getFullYear()).toBe(2000)
     expect((await loadFetesContext(new Date(), base)).added.has('fete.craciun')).toBe(true)
     // Sauvegarde importée : cartes présentes, pack absent → réinstallé au démarrage.

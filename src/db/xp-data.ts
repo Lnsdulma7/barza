@@ -39,7 +39,7 @@ export async function collectEvents(base: BarzaDB = db, since?: Date): Promise<X
     base.skills.where('kind').equals('conj').toArray(),
   ])
   // « Maîtrisé » = même seuil que Mes cartes (stabilité ≥ 21 jours), état actuel.
-  const masteredItems = new Set(cards.filter((c) => c.direction === 'ro-fr' && c.state === State.Review && c.stability >= SKILL_MASTERED_DAYS).map((c) => c.itemId))
+  const masteredItems = new Set(cards.filter((c) => c.direction === 'rec' && c.state === State.Review && c.stability >= SKILL_MASTERED_DAYS).map((c) => c.itemId))
   const masteredConj = new Set(skills.filter((s) => isMastered(s)).map((s) => s.id))
   const out: XpEvent[] = []
   const prev = new Map<string, Date>()

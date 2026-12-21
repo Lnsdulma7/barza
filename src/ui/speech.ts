@@ -61,7 +61,7 @@ export async function speakRo(text: string, opts: { slower?: boolean; pitch?: nu
   const gendered = opts.gender ? voiceForGender(voices, opts.gender) : undefined
   const pitch = opts.gender ? allyPitch(opts.pitch ?? 1, opts.gender, !!gendered) : opts.pitch
   if (pitch) u.pitch = pitch
-  const voice = gendered ?? voices.find((v) => v.voiceURI === s.voiceURI) ?? voices.find((v) => v.lang.replace('_', '-').startsWith('ro'))
+  const voice = gendered ?? voices.find((v) => v.voiceURI === s.voices?.ro) ?? voices.find((v) => v.lang.replace('_', '-').startsWith('ro'))
   if (voice) u.voice = voice
   // Le temps d'écoute ne compte pas dans le rythme de la note de fin d'exercice.
   u.onstart = () => { chrono.pause(); speechHooks.start() }

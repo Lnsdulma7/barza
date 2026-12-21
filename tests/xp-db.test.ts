@@ -16,10 +16,10 @@ async function seed(base: BarzaDB) {
   await base.profile.put({ id: 'me', rank: 'B1', journeyStage: 'chisinau', streakDays: 0, freezes: 0, dailyGoal: 40 })
   const logs = []
   for (const d of [6, 7, 9]) for (let i = 0; i < 12; i++)
-    logs.push({ cardId: `voc.t.m${i}#ro-fr`, reviewedAt: day(d, 9, i), rating: Rating.Good as const, stateBefore: d === 6 ? State.New : State.Review, stabilityBefore: d === 6 ? 0 : 2 })
+    logs.push({ cardId: `voc.t.m${i}#rec`, reviewedAt: day(d, 9, i), rating: Rating.Good as const, stateBefore: d === 6 ? State.New : State.Review, stabilityBefore: d === 6 ? 0 : 2 })
   await base.reviewLog.bulkAdd(logs)
   await base.attempts.bulkAdd([
-    { itemId: 'voc.t.m1', exercise: 'qcm-ro-fr', correct: true, verdict: 'juste', at: day(9, 10) },
+    { itemId: 'voc.t.m1', exercise: 'qcm-rec', correct: true, verdict: 'juste', at: day(9, 10) },
     { itemId: 'voc.t.m2', exercise: 'taper', correct: false, verdict: 'faux', at: day(9, 10, 1) },
   ])
 }

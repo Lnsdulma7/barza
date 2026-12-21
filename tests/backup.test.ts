@@ -6,8 +6,8 @@ import { CURRENT_SCHEMA_VERSION, migrate } from '../src/db/migrations'
 const sample = {
   profile: [{ id: 'me', rank: 'B1', journeyStage: 'chisinau', streakDays: 3, freezes: 1, dailyGoal: 20 }],
   settings: [],
-  cards: [{ id: 'voc.a.b#ro-fr', itemId: 'voc.a.b', direction: 'ro-fr', due: new Date('2026-12-12T08:00:00Z'), stability: 3.1, difficulty: 5, scheduledDays: 3, learningSteps: 0, reps: 2, lapses: 0, state: 2, leech: false, createdAt: new Date('2026-12-09T08:00:00Z') }],
-  reviewLog: [{ id: 1, cardId: 'voc.a.b#ro-fr', reviewedAt: new Date('2026-12-09T08:00:00Z'), rating: 3, stateBefore: 0, stabilityBefore: 0 }],
+  cards: [{ id: 'voc.a.b#rec', itemId: 'voc.a.b', direction: 'rec', due: new Date('2026-12-12T08:00:00Z'), stability: 3.1, difficulty: 5, scheduledDays: 3, learningSteps: 0, reps: 2, lapses: 0, state: 2, leech: false, createdAt: new Date('2026-12-09T08:00:00Z') }],
+  reviewLog: [{ id: 1, cardId: 'voc.a.b#rec', reviewedAt: new Date('2026-12-09T08:00:00Z'), rating: 3, stateBefore: 0, stabilityBefore: 0 }],
   attempts: [],
   errors: [],
   xpLog: [{ id: 1, at: new Date('2026-12-09T08:00:00Z'), amount: 10, reason: 'révision due' }],

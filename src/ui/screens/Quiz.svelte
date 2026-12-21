@@ -468,7 +468,7 @@
         <div class="choices" role="radiogroup" aria-label="Propositions">
           {#each q.choices as c, i}
             <button role="radio" aria-checked={picked === i} class="choice" class:sel={picked === i} class:off={keep && !keep.has(i)} disabled={keep && !keep.has(i)}
-              lang={q.kind === 'qcm-fr-ro' ? 'ro' : undefined} onclick={() => (picked = i)}>{c}</button>
+              lang={q.kind === 'qcm-prod' ? 'ro' : undefined} onclick={() => (picked = i)}>{c}</button>
           {/each}
         </div>
       {:else if q.tiles}
@@ -505,12 +505,12 @@
         {#if reste !== undefined}<PerteCoeur {reste} />{/if}
         {#if prot}<ProtectionMsg by={prot} />{/if}
         {#if verdict !== 'juste' && !gaveUp}
-          <div class="pair"><span class="muted small12">Ta réponse</span><span lang={q.kind === 'qcm-ro-fr' ? undefined : 'ro'} class="strike">{given}</span></div>
+          <div class="pair"><span class="muted small12">Ta réponse</span><span lang={q.kind === 'qcm-rec' ? undefined : 'ro'} class="strike">{given}</span></div>
         {/if}
         <div class="pair expected">
           <span class="grow">
             <span class="muted small12">{verdict === 'juste' ? 'Réponse' : 'Réponse attendue'}</span>
-            <span lang={q.kind === 'qcm-ro-fr' ? undefined : 'ro'} class="bold">{q.answer}</span>
+            <span lang={q.kind === 'qcm-rec' ? undefined : 'ro'} class="bold">{q.answer}</span>
           </span>
           {@render listen(q.speak, 44)}
         </div>

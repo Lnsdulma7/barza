@@ -9,20 +9,20 @@ const now = new Date('2026-12-10T10:00:00')
 const sched = makeScheduler(0.9, false)
 
 function reviewed(id: string, dueInDays: number, extra: Partial<StoredCard> = {}): StoredCard {
-  const c = newCard(id, 'ro-fr', new Date('2026-12-01T08:00:00'))
+  const c = newCard(id, 'rec', new Date('2026-12-01T08:00:00'))
   return { ...c, state: State.Review, reps: 3, stability: 5, due: new Date(now.getTime() + dueInDays * 86_400_000), ...extra }
 }
 
 describe('file du jour', () => {
   it('sépare les révisions dues (plus en retard d’abord) et les nouvelles', () => {
-    const cards = [reviewed('voc.a.x', -1), reviewed('voc.a.y', -3), reviewed('voc.a.z', 2), newCard('voc.a.n', 'ro-fr', now)]
+    const cards = [reviewed('voc.a.x', -1), reviewed('voc.a.y', -3), reviewed('voc.a.z', 2), newCard('voc.a.n', 'rec', now)]
     const q = todayQueue(cards, now)
     expect(q.due.map((c) => c.itemId)).toEqual(['voc.a.y', 'voc.a.x'])
     expect(q.fresh.map((c) => c.itemId)).toEqual(['voc.a.n'])
   })
 
   it('limite les nouvelles à 10 par jour, en tenant compte de celles déjà commencées', () => {
-    const fresh = Array.from({ length: 30 }, (_, i) => newCard(`voc.a.n${i}`, 'ro-fr', new Date(now.getTime() + i)))
+    const fresh = Array.from({ length: 30 }, (_, i) => newCard(`voc.a.n${i}`, 'rec', new Date(now.getTime() + i)))
     expect(todayQueue(fresh, now).fresh).toHaveLength(10)
     expect(todayQueue(fresh, now, { newStartedToday: 7 }).fresh).toHaveLength(3)
     expect(todayQueue(fresh, now, { newStartedToday: 12 }).fresh).toHaveLength(0)
@@ -37,7 +37,7 @@ describe('file du jour', () => {
   })
 
   it('compte les points faibles, les nouvelles FR→RO, et compte les nouvelles commencées aujourd’hui', () => {
-    const cards = [reviewed('voc.a.x', -1, { leech: true }), newCard('voc.a.y', 'fr-ro', now), newCard('voc.a.z', 'ro-fr', now)]
+    const cards = [reviewed('voc.a.x', -1, { leech: true }), newCard('voc.a.y', 'prod', now), newCard('voc.a.z', 'rec', now)]
     const s = queueStats(cards, now)
     expect(s).toMatchObject({ due: 1, newToday: 2, newTodayProduction: 1, leeches: 1, total: 3 })
     const log = [
@@ -49,7 +49,7 @@ describe('file du jour', () => {
   })
 
   it('prévoit les révisions sur 7 jours, retards comptés aujourd’hui', () => {
-    const cards = [reviewed('voc.a.a', -5), reviewed('voc.a.b', 0), reviewed('voc.a.c', 1), reviewed('voc.a.d', 6), reviewed('voc.a.e', 9), newCard('voc.a.n', 'ro-fr', now)]
+    const cards = [reviewed('voc.a.a', -5), reviewed('voc.a.b', 0), reviewed('voc.a.c', 1), reviewed('voc.a.d', 6), reviewed('voc.a.e', 9), newCard('voc.a.n', 'rec', now)]
     expect(forecast(cards, now)).toEqual([2, 1, 0, 0, 0, 0, 1])
   })
 
@@ -66,8 +66,8 @@ describe('file du jour', () => {
 
 describe('session', () => {
   it('une carte ratée revient en fin de session ; une carte réussie sort', () => {
-    const a = newCard('voc.a.a', 'ro-fr', now)
-    const b = newCard('voc.a.b', 'ro-fr', now)
+    const a = newCard('voc.a.a', 'rec', now)
+    const b = newCard('voc.a.b', 'rec', now)
     let s = startSession([a.id, b.id])
     const ra = review(a, Rating.Again, now, { scheduler: sched }).card
     s = advanceSession(s, ra, true, now)
@@ -94,7 +94,7 @@ describe('session', () => {
   })
 
   it('refuse une note sur une carte qui n’est pas en tête de file', () => {
-    const a = newCard('voc.a.a', 'ro-fr', now)
+    const a = newCard('voc.a.a', 'rec', now)
     const s = startSession(['autre'])
     expect(() => advanceSession(s, a, false, now)).toThrow()
   })

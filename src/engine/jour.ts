@@ -101,8 +101,8 @@ function unseenItems(cards: StoredCard[], liveItems?: Set<string>): Set<string> 
   }
   const out = new Set<string>()
   for (const [id, list] of byItem) {
-    const rofr = list.find((c) => c.direction === 'ro-fr')
-    if (rofr && isActive(rofr, liveItems) && list.every(isNew)) out.add(id)
+    const recCard = list.find((c) => c.direction === 'rec')
+    if (recCard && isActive(recCard, liveItems) && list.every(isNew)) out.add(id)
   }
   return out
 }
@@ -131,7 +131,7 @@ export function planJour(
   const { fresh } = todayQueue(cards, now, { liveItems: opts.liveItems, newPerDay: 1000 })
   const ids: string[] = []
   for (const c of fresh) {
-    if (c.direction === 'ro-fr' && !ids.includes(c.itemId)) ids.push(c.itemId)
+    if (c.direction === 'rec' && !ids.includes(c.itemId)) ids.push(c.itemId)
     if (ids.length === JOUR_NEW) break
   }
   return { due: warm, fresh: ids }
@@ -141,7 +141,7 @@ export function planJour(
 
 export type JourEx =
   | { kind: 'ecoute'; key: string; itemId: string; speak: string; who?: AllyId; choices: string[]; answerIndex: number }
-  | { kind: 'qcm-fr-ro'; key: string; itemId: string; prompt: string; choices: string[]; answerIndex: number }
+  | { kind: 'qcm-prod'; key: string; itemId: string; prompt: string; choices: string[]; answerIndex: number }
   | { kind: 'paires'; key: string; pairs: { itemId: string; ro: string; fr: string }[]; right: number[] }
   | { kind: 'trous'; key: string; itemId: string; who?: AllyId; before: string; after: string; fr: string; choices: string[]; answerIndex: number }
   | { kind: 'ordre'; key: string; itemId: string; who?: AllyId; fr: string; words: string[]; tiles: string[] }
@@ -230,7 +230,7 @@ export function buildJourExercises(fresh: CardItem[], pool: CardItem[], rng: Rng
   const key = (k: string) => `${k}~${out.length}`
 
   const ecoute = (it: CardItem): JourEx => ({ kind: 'ecoute', key: key('ecoute'), itemId: it.id, speak: it.ro, who: whoSays(scene, it.id), ...qcm(shortFr(it.fr), others(it, fresh, pool, 'fr', rng), rng) })
-  const frro = (it: CardItem): JourEx => ({ kind: 'qcm-fr-ro', key: key('qcm-fr-ro'), itemId: it.id, prompt: shortFr(it.fr), ...qcm(it.ro, others(it, fresh, pool, 'ro', rng), rng) })
+  const prodQcm = (it: CardItem): JourEx => ({ kind: 'qcm-prod', key: key('qcm-prod'), itemId: it.id, prompt: shortFr(it.fr), ...qcm(it.ro, others(it, fresh, pool, 'ro', rng), rng) })
   const trous = (it: CardItem): JourEx | undefined => {
     if (!scene) return undefined
     const r = clozeRound(scene, it.id, rng)
@@ -252,11 +252,11 @@ export function buildJourExercises(fresh: CardItem[], pool: CardItem[], rng: Rng
     const pairs = words.map((it) => ({ itemId: it.id, ro: it.ro, fr: shortFr(it.fr) }))
     out.push({ kind: 'paires', key: key('paires'), pairs, right: shuffle(pairs.map((_, i) => i), rng) })
   }
-  out.push(trous(at(2)) ?? frro(at(2)))
-  out.push(frro(at(3)))
+  out.push(trous(at(2)) ?? prodQcm(at(2)))
+  out.push(prodQcm(at(3)))
   out.push(trous(at(4)) ?? ecoute(at(4)))
-  out.push(ordre(at(0)) ?? frro(at(0)))
-  out.push(frro(at(1)))
+  out.push(ordre(at(0)) ?? prodQcm(at(0)))
+  out.push(prodQcm(at(1)))
   out.push(ordre(at(2)) ?? trous(at(3)) ?? ecoute(at(2)))
   return out.slice(0, JOUR_EXERCISES)
 }

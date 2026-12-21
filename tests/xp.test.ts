@@ -10,7 +10,7 @@ const at = (min: number) => new Date(T0.getTime() + min * 60_000)
 const ev = (min: number, over: Partial<XpEvent> = {}): XpEvent => ({ at: at(min), key: `k${min}`, category: 'echeance', base: 10, outcome: 'juste', ...over })
 
 describe('événements', () => {
-  const log = { cardId: 'voc.x#ro-fr', reviewedAt: T0, rating: Rating.Good as const, stateBefore: State.Review, stabilityBefore: 10 }
+  const log = { cardId: 'voc.x#rec', reviewedAt: T0, rating: Rating.Good as const, stateBefore: State.Review, stabilityBefore: 10 }
   it('révision à l’échéance : 10', () => {
     expect(reviewEvent(log, new Date(T0.getTime() - 10 * 86_400_000))).toMatchObject({ category: 'echeance', base: 10, outcome: 'juste' })
   })
@@ -23,7 +23,7 @@ describe('événements', () => {
   })
   it('tentatives : quiz, grammaire, conjugaison', () => {
     const a = { itemId: 'voc.x', correct: true, at: T0 }
-    expect(attemptEvent({ ...a, exercise: 'qcm-ro-fr' })?.base).toBe(4)
+    expect(attemptEvent({ ...a, exercise: 'qcm-rec' })?.base).toBe(4)
     expect(attemptEvent({ ...a, exercise: 'taper' })?.base).toBe(6)
     expect(attemptEvent({ ...a, exercise: 'gram:trous' })?.base).toBe(8)
     expect(attemptEvent({ ...a, exercise: 'conj-tableau:prezent', expected: 'merg' })?.base).toBe(2)

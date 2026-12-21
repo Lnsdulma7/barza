@@ -99,9 +99,9 @@ describe('Série', () => {
 describe('Cap', () => {
   it('mots appris : cartes réussies au moins 2 fois', () => {
     const log = [
-      { cardId: 'a#ro-fr', rating: 3 }, { cardId: 'a#fr-ro', rating: 3 },
-      { cardId: 'b#ro-fr', rating: 1 }, { cardId: 'b#ro-fr', rating: 3 },
-      { cardId: 'c#ro-fr', rating: 4 }, { cardId: 'c#ro-fr', rating: 2 }, { cardId: 'c#ro-fr', rating: 2 },
+      { cardId: 'a#rec', rating: 3 }, { cardId: 'a#prod', rating: 3 },
+      { cardId: 'b#rec', rating: 1 }, { cardId: 'b#rec', rating: 3 },
+      { cardId: 'c#rec', rating: 4 }, { cardId: 'c#rec', rating: 2 }, { cardId: 'c#rec', rating: 2 },
     ]
     expect([...motsAppris(log)].sort()).toEqual(['a', 'c'])
   })
@@ -163,7 +163,7 @@ describe('file', () => {
 
 describe('5 cartes faciles', () => {
   const c = (id: string, stability: number, over: Partial<StoredCard> = {}): StoredCard => ({
-    id: `${id}#ro-fr`, itemId: id, direction: 'ro-fr', due: d(3), stability, difficulty: 5, scheduledDays: 5, learningSteps: 0, reps: 3, lapses: 0,
+    id: `${id}#rec`, itemId: id, direction: 'rec', due: d(3), stability, difficulty: 5, scheduledDays: 5, learningSteps: 0, reps: 3, lapses: 0,
     state: State.Review, leech: false, createdAt: d(30), ...over,
   })
   it('les mieux connues parmi celles à revoir, jamais de nouvelles ni de sangsues', () => {

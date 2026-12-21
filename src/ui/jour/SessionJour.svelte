@@ -82,7 +82,7 @@
 
   /** Cartes de la fin : les mots du jour et les mots ratés au jeu du début. */
   function afterExercises(): Phase {
-    const ids = [...(plan?.fresh ?? []), ...jeu.failed].map((id) => cardId(id, 'ro-fr'))
+    const ids = [...(plan?.fresh ?? []), ...jeu.failed].map((id) => cardId(id, 'rec'))
     cartesIds = [...new Set(ids)]
     return cartesIds.length ? 'cartes' : 'bilan'
   }

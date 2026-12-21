@@ -10,7 +10,7 @@ const now = new Date(2026, 11, 10, 15, 0) // jeudi 10 décembre 2026
 const at = (d: number, h = 10, m = 11) => new Date(2026, m, d, h)
 
 function seen(itemId: string, due: Date, over: Partial<StoredCard> = {}): StoredCard {
-  return { ...newCard(itemId, 'ro-fr', now), state: State.Review, reps: 3, stability: 5, due, ...over }
+  return { ...newCard(itemId, 'rec', now), state: State.Review, reps: 3, stability: 5, due, ...over }
 }
 
 describe('grille du mois', () => {
@@ -48,7 +48,7 @@ describe('cartes prévues', () => {
       seen('c', at(12)),
       seen('d', at(12, 18)),
       seen('e', at(12), { suspended: true }),
-      newCard('f', 'ro-fr', now),
+      newCard('f', 'rec', now),
       seen('g', at(12)),
     ]
     const p = plannedByDay(cards, now, new Set(['a', 'b', 'c', 'd', 'e', 'f']))
@@ -112,9 +112,9 @@ describe('filtre « Déjà vus » de Mes cartes', () => {
   const row = (id: string, cards: StoredCard[]): CardRow =>
     ({ item: { id, ro: id, fr: id, tags: [], level: 'B1' }, cards, status: 'en-cours', packId: 'p', packTitle: 'P', haystack: id }) as unknown as CardRow
   const rows = [
-    row('neuf', [newCard('neuf', 'ro-fr', now)]),
+    row('neuf', [newCard('neuf', 'rec', now)]),
     row('ancien', [seen('ancien', at(12), { lastReview: at(2) })]),
-    row('recent', [newCard('recent', 'fr-ro', now), seen('recent', at(12), { lastReview: at(9) })]),
+    row('recent', [newCard('recent', 'prod', now), seen('recent', at(12), { lastReview: at(9) })]),
   ]
   it('garde les mots vus au moins une fois, les plus récents d’abord', () => {
     expect(isSeen(rows[0])).toBe(false)

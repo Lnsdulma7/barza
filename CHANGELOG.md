@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.67.0 — 2026-12-21
+
+Storklang v1, étape 1 : la sauvegarde passe au schéma 3, neutre en langue (rien ne change à l'écran).
+
+- Les cartes ne portent plus la langue dans leur nom : `#ro-fr` devient `#rec` (comprendre) et `#fr-ro` devient `#prod` (produire) ; idem pour les QCM (`qcm-rec`, `qcm-prod`). Choix de Léo : « grand ménage maintenant »
+- Les réglages notent la langue apprise (`ro`) et celle de l'interface (`fr`) ; la voix choisie est rangée par langue
+- Mise à niveau de la base « tout ou rien », avec une copie de sécurité des données d'avant gardée sur le téléphone ; une sauvegarde exportée d'une ancienne version s'importe toujours (migration 2 → 3)
+- Test d'équivalence : sur une sauvegarde réaliste (90 cartes, 267 révisions), XP, série, cartes, file du jour et statistiques sont identiques avant et après ; test de panne : une erreur en cours de route laisse la base intacte
+
 ## 0.66.1 — 2026-12-21
 
 Scène du feu d'hiver : neige rosée à l'aube et au crépuscule (feux d'hiver validés par Léo).

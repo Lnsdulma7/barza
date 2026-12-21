@@ -29,15 +29,15 @@ const at = (daysAgo: number, h = 9) => {
   d.setHours(h, 0, 0, 0)
   return d
 }
-const mastered = (id: string): StoredCard => ({ ...newCard(id, 'ro-fr', now), state: State.Review, reps: 5, stability: 30, due: new Date(now.getTime() + 10 * DAY) })
+const mastered = (id: string): StoredCard => ({ ...newCard(id, 'rec', now), state: State.Review, reps: 5, stability: 30, due: new Date(now.getTime() + 10 * DAY) })
 
 describe('statistiques (M1)', () => {
   const log: ReviewLogEntry[] = ([
-    { cardId: 'a#ro-fr', reviewedAt: at(0), rating: Rating.Good, stateBefore: State.Review },
-    { cardId: 'a#ro-fr', reviewedAt: at(0, 10), rating: Rating.Good, stateBefore: State.Learning },
-    { cardId: 'b#ro-fr', reviewedAt: at(0), rating: Rating.Again, stateBefore: State.Review },
-    { cardId: 'c#ro-fr', reviewedAt: at(2), rating: Rating.Hard, stateBefore: State.Review },
-    { cardId: 'd#ro-fr', reviewedAt: at(40), rating: Rating.Good, stateBefore: State.New },
+    { cardId: 'a#rec', reviewedAt: at(0), rating: Rating.Good, stateBefore: State.Review },
+    { cardId: 'a#rec', reviewedAt: at(0, 10), rating: Rating.Good, stateBefore: State.Learning },
+    { cardId: 'b#rec', reviewedAt: at(0), rating: Rating.Again, stateBefore: State.Review },
+    { cardId: 'c#rec', reviewedAt: at(2), rating: Rating.Hard, stateBefore: State.Review },
+    { cardId: 'd#rec', reviewedAt: at(40), rating: Rating.Good, stateBefore: State.New },
   ]).map((l) => ({ ...l, rating: l.rating as Grade, stabilityBefore: 0 }))
 
   it('compte les cartes distinctes révisées par jour, comme l’objectif du jour', () => {
@@ -75,7 +75,7 @@ describe('statistiques (M1)', () => {
   it('compte les mots par état et les mots vus', () => {
     const live = new Set(['x', 'y', 'z', 'w'])
     const cards = [
-      newCard('x', 'ro-fr', now),
+      newCard('x', 'rec', now),
       mastered('y'),
       { ...mastered('z'), stability: 3 },
       { ...mastered('w'), suspended: true },
@@ -98,7 +98,7 @@ describe('journal d’erreurs (M3)', () => {
     expect(classifyError(item('voc.repas.gustos'), 'trous', 'faux').id).toBe('forme:accord-adjectif')
     expect(classifyError(item('voc.famille.se-casatori'), 'taper', 'faux').label).toBe('Verbes pronominaux')
     // Un QCM raté est une erreur de sens : vocabulaire du thème, même sur un verbe pronominal.
-    expect(classifyError(item('voc.famille.se-casatori'), 'qcm-ro-fr', 'faux').label).toBe('Vocabulaire · Famille')
+    expect(classifyError(item('voc.famille.se-casatori'), 'qcm-rec', 'faux').label).toBe('Vocabulaire · Famille')
     expect(classifyError(item('exp.transport.am-pierdut-rutiera'), 'ordre', 'faux').id).toBe('ordre')
   })
 
@@ -115,7 +115,7 @@ describe('journal d’erreurs (M3)', () => {
       { itemId: 'voc.famille.soacra', exercise: 'trous', correct: false, answer: 'soacra', verdict: 'faux', at: at(2) },
       { itemId: 'voc.famille.socru', exercise: 'taper', correct: true, answer: 'socru', verdict: 'juste', at: at(1) },
       { itemId: 'voc.famille.socru', exercise: 'taper', correct: true, answer: 'socrul', verdict: 'presque', at: at(1) },
-      { itemId: 'voc.famille.se-casatori', exercise: 'qcm-ro-fr', correct: false, answer: 'divorcer', at: at(40) },
+      { itemId: 'voc.famille.se-casatori', exercise: 'qcm-rec', correct: false, answer: 'divorcer', at: at(40) },
       { itemId: 'inconnu', exercise: 'taper', correct: false, at: at(1) },
     ]
     const g = groupErrors(attempts, items, periodStart('30j', now))

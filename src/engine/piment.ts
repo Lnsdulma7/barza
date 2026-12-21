@@ -59,8 +59,8 @@ export function allowedKinds(active: Iterable<PimentId>): QuizKind[] | undefined
   const keep = (list: QuizKind[]) => { kinds = (kinds ?? list).filter((k) => list.includes(k)) }
   for (const p of active) {
     if (p === 'ardei') keep(['taper', 'trous', 'ordre'])
-    if (p === 'miroir') keep(['qcm-fr-ro', 'taper', 'ordre'])
-    if (p === 'clochette') keep(['qcm-ro-fr'])
+    if (p === 'miroir') keep(['qcm-prod', 'taper', 'ordre'])
+    if (p === 'clochette') keep(['qcm-rec'])
   }
   return kinds
 }
