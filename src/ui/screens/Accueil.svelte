@@ -1,5 +1,6 @@
 <script lang="ts">
   import { lookOf } from '../skins/store'
+  import { t } from '../../i18n'
   // A0 · Accueil (maquettes validées A0-xp, A0-atteint, A0-gel du lot 8) : objectif du jour en XP,
   // série et gels (bleu givre), cigogne, « Session du jour ». v0.12 : étape du voyage (A0-voyage, lot 9).
   // v0.15.1 : accueil repensé, plus aéré (lot 17, proposition A « Le fil du jour » VALIDÉE) : Barza dans l'anneau,
@@ -102,7 +103,7 @@
     h2 = false
   }
   function feteDuel() { feteFin = false; go('accueil', 'duel') }
-  let jourSub = $derived(counts.due ? `${Math.min(counts.due, JOUR_DUE_MAX)} mot${Math.min(counts.due, JOUR_DUE_MAX) > 1 ? 's' : ''} à revoir + ${JOUR_NEW} nouveaux` : `${JOUR_NEW} nouveaux mots`)
+  let jourSub = $derived(counts.due ? t('accueil.jour.motsARevoir', { n: Math.min(counts.due, JOUR_DUE_MAX), nouveaux: JOUR_NEW }) : t('accueil.jour.nouveauxMots', { nouveaux: JOUR_NEW }))
   let today = $derived($xp?.today ?? 0)
   let goal = $derived($xp?.goal ?? 400)
   let streakMin = $derived($xp?.streakMin ?? 200)
@@ -176,24 +177,24 @@
   // Bulle de Barza : elle annonce l'étape suivante du chemin du jour (le bouton est dans le fil, juste dessous).
   let nudge = $derived<{ ro: string; fr: string } | null>(
     // Phrases courtes : la bulle tient sur UNE ligne, même sur un écran de 360 px (voir FeuDeCamp).
-    step === 'apprendre' && ($chemin?.state.apprendre ?? 0) >= 1 ? { ro: 'Bine! Conjugare?', fr: 'Bien ! Conjugaison ?' }
-    : step === 'apprendre' ? { ro: 'Bravo! Gramatică?', fr: 'Bravo ! Grammaire ?' }
-    : step === 'quiz' ? { ro: 'Un quiz scurt?', fr: 'Un petit quiz ?' }
+    step === 'apprendre' && ($chemin?.state.apprendre ?? 0) >= 1 ? { ro: 'Bine! Conjugare?', fr: t('accueil.bulle.conjugaison') }
+    : step === 'apprendre' ? { ro: 'Bravo! Gramatică?', fr: t('accueil.bulle.grammaire') }
+    : step === 'quiz' ? { ro: 'Un quiz scurt?', fr: t('accueil.bulle.quiz') }
     : null,
   )
   let bubble = $derived(
-    step === 'fini' ? ['Gata pe azi!', 'À demain !']
+    step === 'fini' ? ['Gata pe azi!', t('accueil.bulle.fini')]
     : nudge ? [nudge.ro, nudge.fr]
-    : reached ? ['Gata pe azi!', 'C’est bon pour aujourd’hui !']
+    : reached ? ['Gata pe azi!', t('accueil.bulle.objectifAtteint')]
     : menu ? [`${menu.fete.salut.ro}`, menu.fete.salut.fr]
-    : frost && today === 0 ? ['Flacăra doarme.', `${streakMin} XP et elle repart.`]
-    : notice === 'perdue' ? ['Bine ai revenit!', 'Content de te revoir !']
-    : today > 0 ? ['Hai, încă puțin!', 'Allez, encore un peu !']
-    : ['Hai, începem!', 'Allez, on commence !'],
+    : frost && today === 0 ? ['Flacăra doarme.', t('accueil.bulle.flammeRepart', { xp: streakMin })]
+    : notice === 'perdue' ? ['Bine ai revenit!', t('accueil.bulle.retour')]
+    : today > 0 ? ['Hai, încă puțin!', t('accueil.bulle.encore')]
+    : ['Hai, începem!', t('accueil.bulle.debut')],
   )
   // Allié de la prochaine scène, pour « Découvrir 5 nouveaux mots ? ».
   let jourCta = $derived({
-    t: 'Vocabulaire',
+    t: t('accueil.jour.vocabulaire'),
     s: jourSub,
     go: startSession,
   })
@@ -235,29 +236,29 @@
 {#snippet ruban()}
     <a class="ruban braise" style="--braise: var(--ocre)" data-fx="recompense" use:reveal href={`#/profil/coffre/${encodeURIComponent(chest.key)}`}>
       <img src={objetIcon('coffre')} alt="" width="30" height="30" class="px" />
-      <span class="r-txt"><b>{inv.coffres.length > 1 ? `${inv.coffres.length} coffres à ouvrir` : `${chest.label} à ouvrir`}</b> <span class="muted">· {chest.origin}</span></span>
+      <span class="r-txt"><b>{inv.coffres.length > 1 ? t('accueil.coffre.plusieurs', { n: inv.coffres.length }) : t('accueil.coffre.unSeul', { label: chest.label })}</b> <span class="muted">· {chest.origin}</span></span>
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
     </a>
 {/snippet}
 
 <section class="home" bind:this={homeEl}>
   <div class="head">
-    <span class="langue" aria-label="Langue apprise : roumain, niveau B1">
+    <span class="langue" aria-label={t('accueil.langueApprise', { langue: t('langues.ro'), niveau: 'B1' })}>
       <svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true"><rect width="7.34" height="16" fill="#0b3d91"/><rect x="7.34" width="7.34" height="16" fill="#f4c20d"/><rect x="14.68" width="7.34" height="16" fill="#cc1126"/></svg>
       <span class="niv">B1</span>
     </span>
-    <a class="avatar" class:cadre-brode={$lookLive.cadre === 'brode'} class:cadre-dore={$lookLive.cadre === 'dore'} class:cadre-vigne={$lookLive.cadre === 'vigne'} href="#/profil" aria-label="Profil"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.2 3.6-7 8-7s8 2.8 8 7"/></svg></a>
+    <a class="avatar" class:cadre-brode={$lookLive.cadre === 'brode'} class:cadre-dore={$lookLive.cadre === 'dore'} class:cadre-vigne={$lookLive.cadre === 'vigne'} href="#/profil" aria-label={t('nav.profil')}><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.2 3.6-7 8-7s8 2.8 8 7"/></svg></a>
     {#if streak}
       <div class="pills">
-        <a class="pill" href="#/accueil/calendrier" class:hi={streak.todayValidated} aria-label="Série de {streak.streak} jour{streak.streak > 1 ? 's' : ''}{frost ? ', gelée, protégée par un gel' : ''} : ouvrir le calendrier">
+        <a class="pill" href="#/accueil/calendrier" class:hi={streak.todayValidated} aria-label={t(frost ? 'accueil.serie.ouvrirGelee' : 'accueil.serie.ouvrir', { n: streak.streak })}>
           <svg class:gele={frost} width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="var(--flamme)" d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4-1-6 1-9z"/><path fill="var(--flamme-coeur)" d="M12 11c.6 2 3 3 3 6a3 3 0 0 1-6 0c0-1.5 1-2.5 1.5-3 .2 1 .8 1.5 1.5 1.5 0-2-.6-3 0-4.5z"/></svg>{streak.streak}
         </a>
         {#if h}
-          <a class="pill" href="#/profil/coeurs" aria-label="{h.count} cœur{h.count > 1 ? 's' : ''}{h.nextAt ? `, +1 à ${hhmm(h.nextAt)}` : ''} : ouvrir le sac">
+          <a class="pill" href="#/profil/coeurs" aria-label={h.nextAt ? t('accueil.coeurs.ouvrirProchain', { n: h.count, heure: hhmm(h.nextAt) }) : t('accueil.coeurs.ouvrir', { n: h.count })}>
             <img src={objetIcon(h.count > 0 ? 'coeur' : 'coeur-vide')} alt="" width="16" height="16" class="px" />{h.count}
           </a>
         {/if}
-        <button class="pill gelp" class:vide={gels === 0} data-gel type="button" aria-label="{gels} gel{gels > 1 ? 's' : ''} de série : voir à quoi ça sert">
+        <button class="pill gelp" class:vide={gels === 0} data-gel type="button" aria-label={t('accueil.gels', { n: gels })}>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke={GIVRE} stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M3 7l18 10M21 7L3 17"/></svg>{gels}
         </button>
       </div>
@@ -270,10 +271,10 @@
   {#if notice && streak}
     <div class="notice" role="status">
       {#if notice === 'perdue'}
-        <span class="n-txt"><span class="n-t">Nouvelle série, c’est reparti</span>
-          <span class="muted s13">Ton record reste à {streak.record} jour{streak.record > 1 ? 's' : ''}. La série se valide dès {streakMin} XP, et un gel se gagne au 7e jour.</span></span>
+        <span class="n-txt"><span class="n-t">{t('accueil.bandeau.titre')}</span>
+          <span class="muted s13">{t('accueil.bandeau.corps', { n: streak.record, xp: streakMin })}</span></span>
       {/if}
-      <button class="n-close" aria-label="Fermer" onclick={closeNotice}>×</button>
+      <button class="n-close" aria-label={t('accueil.bandeau.fermer')} onclick={closeNotice}>×</button>
     </div>
   {/if}
 
@@ -288,23 +289,23 @@
       <div class="p-top">
         <Cigogne humeur="triste" taille={72} />
         <div class="p-txt">
-          <span class="label">Exercices en pause</span>
-          <span class="p-big">{h.nextAt ? `Reprise à ${hhmm(h.nextAt)}` : 'Reprise bientôt'}</span>
-          <span class="muted s13">+1 cœur toutes les 4 h</span>
+          <span class="label">{t('accueil.pause.titre')}</span>
+          <span class="p-big">{h.nextAt ? t('accueil.pause.reprise', { heure: hhmm(h.nextAt) }) : t('accueil.pause.repriseBientot')}</span>
+          <span class="muted s13">{t('accueil.pause.coeurRegagne')}</span>
         </div>
       </div>
-      <span class="muted s14">Les 2 essais de récupération sont utilisés pour aujourd’hui.{paused ? ` ${pausedFem ? 'Ta' : 'Ton'} ${paused.label} reste ${pausedFem ? 'gardée' : 'gardé'} à la question ${paused.question}.` : ''}</span>
+      <span class="muted s14">{t('accueil.pause.essaisUtilises')}{paused ? ` ${t(pausedFem ? 'accueil.pause.gardeFeminin' : 'accueil.pause.gardeMasculin', { label: paused.label, question: paused.question })}` : ''}</span>
       <CoeursLigne count={0} size={16} />
-      {#if plumes > 0}<button class="btn block plume" onclick={plume}><img src={lookOf(inv, 'plume')} alt="" width="22" height="22" />Utiliser une plume · +{PLUME_GAIN} cœurs</button>{/if}
+      {#if plumes > 0}<button class="btn block plume" onclick={plume}><img src={lookOf(inv, 'plume')} alt="" width="22" height="22" />{t('accueil.pause.plume', { n: PLUME_GAIN })}</button>{/if}
     </div>
     <div class="card open">
-      <span class="label">Toujours ouvert</span>
-      <span class="s14">Révisions « À revoir » · Lecture des leçons · Mes cartes · Progression</span>
+      <span class="label">{t('accueil.pause.toujoursOuvert')}</span>
+      <span class="s14">{t('accueil.pause.toujoursOuvertListe')}</span>
     </div>
     <div class="grow"></div>
     <button class="today" onclick={() => go('reviser', counts.due + counts.fresh > 0 ? 'session' : '')}>
-      <span class="t-t">Faire mes révisions</span>
-      <span class="t-s">{counts.due ? `${counts.due} à revoir · sans cœurs` : 'Les révisions ne coûtent jamais de cœur'}</span>
+      <span class="t-t">{t('accueil.revisions.titre')}</span>
+      <span class="t-s">{counts.due ? t('accueil.revisions.aRevoirSansCoeur', { n: counts.due }) : t('accueil.revisions.gratuites')}</span>
     </button>
     <CarteJeu compact />
   {:else}
@@ -316,31 +317,31 @@
         {duel} hold={feteFin || h2 || (!feteVue && step === 'fini')} bind:this={filRef} />
     {/if}
 
-    <div class="feuWrap"><FeuDeCamp {today} {goal} {reached} {bubble} festive={!!menu} streakText={streak?.todayValidated ? 'Série validée aujourd’hui' : `Série validée dès ${streakMin} XP`} /></div>
+    <div class="feuWrap"><FeuDeCamp {today} {goal} {reached} {bubble} festive={!!menu} streakText={streak?.todayValidated ? t('accueil.serie.validee') : t('accueil.serie.valideeDes', { xp: streakMin })} /></div>
 
     {#if paused}
       <a class="more" href={paused.route}>
-        <span class="m-txt"><span class="m-t">Reprendre {pausedFem ? 'ta' : 'ton'} {paused.label}</span><span class="muted s13">{pausedFem ? 'gardée' : 'gardé'} à la question {paused.question}</span></span>
+        <span class="m-txt"><span class="m-t">{t(pausedFem ? 'accueil.reprendre.feminin' : 'accueil.reprendre.masculin', { label: paused.label })}</span><span class="muted s13">{t(pausedFem ? 'accueil.reprendre.gardeFeminin' : 'accueil.reprendre.gardeMasculin', { question: paused.question })}</span></span>
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
       </a>
     {/if}
 
     <div class="tiles" use:reveal>
       <button class="tile rev" onclick={() => go('reviser', counts.due + counts.fresh > 0 ? 'session' : '')}>
-        <span class="t-lab">À revoir</span>
-        <span class="t-big"><span class="t-ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M4 16V6a2 2 0 0 1 2-2h10"/></svg></span>{counts.due} mot{counts.due > 1 ? 's' : ''}</span>
-        <span class="t-go">Réviser · {Math.max(1, Math.round(counts.due / 4))} min →</span>
+        <span class="t-lab">{t('accueil.tuile.aRevoir')}</span>
+        <span class="t-big"><span class="t-ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M4 16V6a2 2 0 0 1 2-2h10"/></svg></span>{t('accueil.tuile.mots', { n: counts.due })}</span>
+        <span class="t-go">{t('accueil.tuile.reviser', { min: Math.max(1, Math.round(counts.due / 4)) })}</span>
       </button>
       <StageStrip tile />
     </div>
-    <span class="lab" use:reveal>Pour le plaisir</span>
+    <span class="lab" use:reveal>{t('accueil.pourLePlaisir')}</span>
     <div class="sec jeuSec" use:reveal><CarteJeu /></div>
     <!-- Bientôt (grisé, pas cliquable) : de quoi comprendre où va l'app, sans faux niveaux. -->
-    <div class="soon" aria-label="Bientôt disponible">
-      <div class="soon-hd"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Bientôt</div>
+    <div class="soon" aria-label={t('accueil.bientotDisponible')}>
+      <div class="soon-hd"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>{t('accueil.bientot')}</div>
       <div class="soon-box">
-        <div class="soon-r"><span class="soon-ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.5A8 8 0 1 1 21 12z"/></svg></span><div><b>Parler avec Lilia</b><small>Une vraie conversation, à voix haute</small></div></div>
-        <div class="soon-r"><span class="soon-ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></span><div><b>Niveau par compétence</b><small>Écouter, lire, écrire, parler</small></div></div>
+        <div class="soon-r"><span class="soon-ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.5A8 8 0 1 1 21 12z"/></svg></span><div><b>{t('accueil.parlerAvecLilia')}</b><small>{t('accueil.parlerAvecLiliaSous')}</small></div></div>
+        <div class="soon-r"><span class="soon-ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></span><div><b>{t('accueil.niveauParCompetence')}</b><small>{t('accueil.niveauParCompetenceSous')}</small></div></div>
       </div>
     </div>
     {#if chest}{@render ruban()}{/if}

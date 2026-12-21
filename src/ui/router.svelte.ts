@@ -2,11 +2,11 @@
 import { stopSpeech } from './speech'
 
 export const TABS = [
-  { id: 'accueil', label: 'Accueil' },
-  { id: 'reviser', label: 'Réviser' },
-  { id: 'apprendre', label: 'Apprendre' },
-  { id: 'lire', label: 'Lire & parler' },
-  { id: 'profil', label: 'Profil' },
+  { id: 'accueil' },
+  { id: 'reviser' },
+  { id: 'apprendre' },
+  { id: 'lire' },
+  { id: 'profil' },
 ] as const
 
 export type TabId = (typeof TABS)[number]['id']
