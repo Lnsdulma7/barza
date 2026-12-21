@@ -1,6 +1,6 @@
 <script lang="ts">
   // Accueil : scènes de Barza en rotation (v0.66, demande de Léo du 2026-12-21) : feu en trois-quarts (calques WebP rendus
-  // depuis la maquette 3D + astre SVG, boucle CSS de 12 s), renard et nid, étang gelé, étang sous la pluie, plage (SVG à facettes).
+  // depuis la maquette 3D + astre SVG, boucle CSS de 12 s), renard et nid, étang gelé, étang sous la pluie, plage, étang d’automne (SVG à facettes).
   // bulle de dialogue sobre dessous, puis jauge d'XP « fine et lumineuse » (corail, ocre doré à l'objectif).
   import { onMount } from 'svelte'
   import { momentAt, type Moment } from '../../engine/moment'
@@ -16,7 +16,7 @@
 
   // Rotation des scènes (demande de Léo du 2026-12-21) : une nouvelle scène à chaque ouverture de l'app, parmi celles
   // valables pour la saison et le moment de la journée (table dans engine/scene-rotation.ts). Une seule scène est chargée.
-  /** Aperçu en développement : ?s=printemps|ete|automne|hiver, ?m=aube|jour|soir|nuit, ?scene=feu|renard|etang-gele|etang-pluie|plage */
+  /** Aperçu en développement : ?s=printemps|ete|automne|hiver, ?m=aube|jour|soir|nuit, ?scene=feu|renard|etang-gele|etang-pluie|plage|etang-automne */
   function apercu(cle: string): string | null {
     return import.meta.env.DEV ? new URLSearchParams(location.search).get(cle) : null
   }
@@ -49,6 +49,7 @@
     'etang-gele': 'Barza au bord de l’étang gelé, avec un cygne pris dans la glace',
     'etang-pluie': 'Barza au bord de l’étang, sous la pluie',
     plage: 'Barza sur la plage, avec un crabe et des coquillages',
+    'etang-automne': 'Barza au bord de l’étang en automne, avec des feuilles sur l’eau et un canard',
   }
   /** Zone tactile de Barza (en % de la scène) : gauche, haut, largeur, hauteur. */
   const ZONE: Record<SceneId, [number, number, number, number]> = {
@@ -57,6 +58,7 @@
     'etang-gele': [12, 0, 28, 38],
     'etang-pluie': [12, 0, 28, 38],
     plage: [12, 0, 28, 38],
+    'etang-automne': [12, 0, 28, 38],
   }
 
   let choix = $state(choisir())
@@ -132,6 +134,7 @@
     'etang-gele': ['Gheața e tare!', 'La glace est solide !'],
     'etang-pluie': ['Ce frumos plouă!', 'Qu’il pleut joliment !'],
     plage: ['Ce cald e nisipul!', 'Que le sable est chaud !'],
+    'etang-automne': ['Câte frunze!', 'Que de feuilles !'],
   }
   let REACTIONS = $derived([...COMMUNES, PROPRE[choix.id]])
   let poke = $state(false)

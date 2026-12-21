@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.72.0 — 2026-12-21
+
+Nouvelle scène d'accueil en automne : Barza au bord de l'étang, sous les feuilles qui tombent.
+
+- Jour (aube, journée, soir) : feuilles d'érable, de tilleul et de chêne qui tombent et flottent, canard colvert en papier plié ; une feuille se pose sur la tête de Barza puis s'envole quand elle s'ébroue
+- Nuit : croissant de lune plié et son reflet, canard immobile
+- Rotation d'automne : le feu et l'étang d'automne alternent à chaque ouverture ; la scène n'apparaît jamais hors de l'automne
+- Toucher Barza : « Câte frunze! » (Que de feuilles !)
+
 ## 0.71.0 — 2026-12-21
 
 Storklang v1, étape 5 : les histoires de lecture, le test de niveau et le calendrier des fêtes passent au format 2 (rien ne change à l'écran).
