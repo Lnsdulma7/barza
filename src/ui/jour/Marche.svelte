@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../../i18n'
   import { tx } from '../../engine/langs'
   import SonIcone from '../SonIcone.svelte'
   // Une « marche » d'Aujourd'hui › Apprendre (lot 19, maquettes PA-A1 à PA-A3 validées) : la notion en une phrase (Regarder),
@@ -70,10 +71,11 @@
       : q.choices ? picked !== undefined : typed.trim().length > 0),
   )
   let step = $derived(ladderStep(q, intro))
-  const LADDER = ['Regarder', 'Avec aide', 'Tout seul', 'Autrement', 'Bravo']
+  let ladderNames = $derived([t('marche.regarder'), t('marche.avecAide'), t('marche.toutSeul'), t('marche.autrement'), t('marche.bravo')])
   // Mots courts pour tenir sur une ligne à 320 px ; les mots complets restent dans l'aria-label.
-  const LADDER_SHORT = ['Voir', 'Aidé', 'Seul', 'Varier', 'Bravo']
-  const KIND_LABEL: Record<string, string> = { order: 'Remets en ordre', error: 'Trouve l’erreur', tense: 'Quel temps ?', table: 'Complète le tableau' }
+  let ladderShort = $derived([t('marche.voir'), t('marche.aide'), t('marche.seul'), t('marche.varier'), t('marche.bravo')])
+  const KIND_KEYS = { order: 'marche.ordre', error: 'marche.erreur', tense: 'marche.temps', table: 'marche.tableau' } as const
+  const kindLabel = (k: keyof typeof KIND_KEYS) => t(KIND_KEYS[k])
   const flow = inFlow()
   useMiniMusic('hop')
 
@@ -181,26 +183,26 @@
 <svelte:window onkeydown={onKey} />
 
 {#snippet ladder()}
-  <div class="ladder" aria-label="Étape : {LADDER[step]}">
-    {#each LADDER as l, i}
-      <span class="rung" class:done={i < step} class:cur={i === step} aria-label={l}>{LADDER_SHORT[i]}</span>
+  <div class="ladder" aria-label={t('marche.etapeAria', { etape: ladderNames[step] })}>
+    {#each ladderNames as l, i}
+      <span class="rung" class:done={i < step} class:cur={i === step} aria-label={l}>{ladderShort[i]}</span>
     {/each}
   </div>
 {/snippet}
 
 {#snippet top()}
   <div class="top">
-    <div class="progress" role="progressbar" aria-label="Progression" aria-valuemin="0" aria-valuemax={run.total} aria-valuenow={shown}>
+    <div class="progress" role="progressbar" aria-label={t('commun.progression')} aria-valuemin="0" aria-valuemax={run.total} aria-valuenow={shown}>
       <div style:width="{(shown / Math.max(1, run.total)) * 100}%"></div>
     </div>
     <span class="count">{shown}/{run.total}</span>
-    <button class="icon" aria-label="Quitter" onclick={() => (confirmExit = true)}>
+    <button class="icon" aria-label={t('commun.quitter')} onclick={() => (confirmExit = true)}>
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
   </div>
   <div class="ctx">
     <div class="ctx-meta">
-      <span class="ctx-kind">Session du jour · {isConj ? 'conjugaison' : 'grammaire'}{m?.level ? ` · ${m.level}` : ''}</span>
+      <span class="ctx-kind">{t('marche.contexte', { type: isConj ? t('marche.conjugaison') : t('marche.grammaire') })}{m?.level ? ` · ${m.level}` : ''}</span>
       {#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={14} />{/if}
     </div>
     <h2 class="ctx-title">{tx(m?.title)}</h2>
@@ -208,17 +210,17 @@
 {/snippet}
 
 {#if !m}
-  <section class="end"><h1>Marche introuvable</h1><button class="btn block big" onclick={quit}>Retour</button></section>
+  <section class="end"><h1>{t('marche.introuvable')}</h1><button class="btn block big" onclick={quit}>{t('commun.retour')}</button></section>
 {:else if loading}
-  <p class="muted center">Préparation…</p>
+  <p class="muted center">{t('marche.preparation')}</p>
 {:else if ended}
   <section class="end">
     <div class="end-head">
       <Cigogne humeur={passed ? 'fiere' : 'encourage'} taille={104} />
       <div class="end-title">
-        <span lang="ro" class="ocre bold">{passed ? 'Bravo, Léo!' : 'Bine, Léo!'}</span>
-        <h1>{passed ? 'Marche franchie' : 'Marche à refaire'}</h1>
-        <span class="muted">{run.firstTry} réussite{run.firstTry > 1 ? 's' : ''} du premier coup sur {run.total}</span>
+        <span lang="ro" class="ocre bold">{t(passed ? 'sessionJour.bravo' : 'sessionJour.bine', { nom: t('profil.nom') })}</span>
+        <h1>{passed ? t('marche.franchie') : t('marche.aRefaire')}</h1>
+        <span class="muted">{t('marche.reussites', { n: run.firstTry, total: run.total })}</span>
       </div>
     </div>
     <div class="frise" aria-hidden="true"></div>
@@ -226,13 +228,13 @@
     <CoeursLigne count={$heartsLive?.count ?? 0} size={16} />
     <CoeursFin {lost} />
     <div class="card"><p class="nomargin">
-      {#if passed}La notion est posée. Demain, on passe à la marche suivante.
-      {:else}Il faut {passFor(run.total)} réussites sur {run.total} du premier coup. Relis « En une phrase », puis refais la marche : elle reste proposée tant qu’elle n’est pas franchie.{/if}
+      {#if passed}{t('marche.notionPosee')}
+      {:else}{t('marche.ilFaut', { n: passFor(run.total), total: run.total })}{/if}
     </p></div>
     <div class="spacer"></div>
-    {#if !passed}<button class="btn secondary block" onclick={build}>Refaire cette marche</button>{/if}
-    {#if flow && !isConj}<button class="btn block big" onclick={startConj}>Continuer : conjugaison</button>
-    {:else}<button class="btn block big" onclick={quit}>Retour à l’accueil</button>{/if}
+    {#if !passed}<button class="btn secondary block" onclick={build}>{t('marche.refaire')}</button>{/if}
+    {#if flow && !isConj}<button class="btn block big" onclick={startConj}>{t('marche.continuerConj')}</button>
+    {:else}<button class="btn block big" onclick={quit}>{t('sessionJour.retourAccueil')}</button>{/if}
   </section>
 {:else if intro}
   <section class="session">
@@ -243,7 +245,7 @@
       <div class="bubble"><span>{tx(m.barza)}</span></div>
     </div>
     <div class="card show">
-      <span class="label">{isConj ? 'Le motif, une personne à la fois' : 'En une phrase'}</span>
+      <span class="label">{isConj ? t('marche.motif') : t('marche.enUnePhrase')}</span>
       {#if !isConj}
         {#each (m as GramMarche).show as r}
           <div class="show-row">
@@ -265,22 +267,22 @@
       <div class="ally">
         <img src={allySprite(m.ex.who, 'parle')} alt="" width="40" height="43" />
         <span class="grow"><b lang="ro">{m.ex.ro}</b><br /><span class="muted small">{m.ex.fr}</span></span>
-        {#if canSpeak()}<button class="listen" aria-label="Écouter" onclick={listenIntro}><SonIcone size={22} /></button>{/if}
+        {#if canSpeak()}<button class="listen" aria-label={t('commun.ecouter')} onclick={listenIntro}><SonIcone size={22} /></button>{/if}
       </div>
     </div>
     <p class="muted small tipline">{tx(m.tip)}</p>
     <div class="spacer"></div>
-    <button class="btn block big" onclick={() => (intro = false)}>J’ai compris, on essaie</button>
+    <button class="btn block big" onclick={() => (intro = false)}>{t('marche.compris')}</button>
   </section>
 {:else if q}
   <section class="session">
     {@render top()}
     {@render ladder()}
     <div class="prompt">
-      <span class="label">{q.kind ? `Autrement · ${KIND_LABEL[q.kind]}` : q.choices ? (q.phase === 'aide' ? 'Choisis le bon mot' : 'Choisis') : 'Écris le mot'}{q.label ? ` · ${q.label}` : ''}</span>
+      <span class="label">{q.kind ? t('marche.autrementType', { type: kindLabel(q.kind) }) : q.choices ? (q.phase === 'aide' ? t('marche.bonMot') : t('marche.choisis')) : t('marche.ecrisMot')}{q.label ? ` · ${q.label}` : ''}</span>
       {#if q.kind !== 'error'}<span class="muted">{q.fr}</span>{/if}
       {#if q.kind === 'order'}
-        <div class="tray" lang="ro" aria-label="Ta phrase">
+        <div class="tray" lang="ro" aria-label={t('marche.taPhraseAria')}>
           {#each placed as i}<button class="tile" onclick={() => !verdict && toggleTile(i)}>{q.tiles![i]}</button>{/each}
         </div>
       {:else if q.kind === 'error'}
@@ -293,54 +295,54 @@
             {@const k = blanks.findIndex((b) => b.i === i)}
             <span class="muted">{c.person}</span>
             {#if c.blank}
-              <input class="cell" class:cur={focusCell === k} bind:value={cellTyped[k]} readonly={!!verdict} onfocus={() => (focusCell = k)} autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Forme pour {c.person}" />
+              <input class="cell" class:cur={focusCell === k} bind:value={cellTyped[k]} readonly={!!verdict} onfocus={() => (focusCell = k)} autocomplete="off" autocapitalize="off" spellcheck="false" aria-label={t('marche.formePour', { personne: c.person })} />
             {:else}<span class="form">{c.form}</span>{/if}
           {/each}
         </div>
       {:else}
         <p lang="ro" class="sentence">{q.ro.split('___')[0]}<span class="hole">{(q.choices ? picked : typed) || '?'}</span>{q.ro.split('___')[1]}</p>
       {/if}
-      {#if q.retry}<span class="muted small">Deuxième essai</span>{/if}
+      {#if q.retry}<span class="muted small">{t('marche.deuxiemeEssai')}</span>{/if}
     </div>
     <div class="spacer"></div>
     {#if verdict}
       <div class="feedback {title?.tone ?? verdict}" role="status">
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
         {#if reste !== undefined}<PerteCoeur {reste} />{/if}
-        {#if verdict === 'faux' && given}<div class="pair"><span class="muted small">Ta réponse</span><span lang="ro" class="strike">{given.split('|').join(' · ')}</span></div>{/if}
-        <div class="pair"><span class="grow"><span class="muted small">{verdict === 'juste' ? 'Réponse' : 'Réponse attendue'}</span><span lang="ro" class="bold">{q.solution ?? fill(q.ro, q.answer)}</span></span>
-          {#if canSpeak()}<button class="listen" aria-label="Écouter" onclick={() => speakRo(q!.speak)}><SonIcone size={22} /></button>{/if}
+        {#if verdict === 'faux' && given}<div class="pair"><span class="muted small">{t('marche.taReponse')}</span><span lang="ro" class="strike">{given.split('|').join(' · ')}</span></div>{/if}
+        <div class="pair"><span class="grow"><span class="muted small">{verdict === 'juste' ? t('marche.reponse') : t('marche.reponseAttendue')}</span><span lang="ro" class="bold">{q.solution ?? fill(q.ro, q.answer)}</span></span>
+          {#if canSpeak()}<button class="listen" aria-label={t('commun.ecouter')} onclick={() => speakRo(q!.speak)}><SonIcone size={22} /></button>{/if}
         </div>
-        {#if verdict === 'presque'}<p class="small">Juste, mais attention aux diacritiques (ă, â, î, ș, ț).</p>{/if}
-        {#if verdict === 'faux'}<p class="small tip"><b>Coup de pouce</b> · {q.why ?? tx(m.tip)}</p>{/if}
-        <button class="btn block big" onclick={next}>Continuer</button>
+        {#if verdict === 'presque'}<p class="small">{t('marche.presque')}</p>{/if}
+        {#if verdict === 'faux'}<p class="small tip"><b>{t('marche.coupDePouce')}</b> · {q.why ?? tx(m.tip)}</p>{/if}
+        <button class="btn block big" onclick={next}>{t('commun.continuer')}</button>
       </div>
     {:else}
       {#if q.kind === 'order'}
-        <div class="bank" lang="ro" aria-label="Mots">
-          {#each q.tiles! as t, i}<button class="tile" class:used={placed.includes(i)} disabled={placed.includes(i)} onclick={() => toggleTile(i)}>{t}</button>{/each}
+        <div class="bank" lang="ro" aria-label={t('marche.motsAria')}>
+          {#each q.tiles! as tile, i}<button class="tile" class:used={placed.includes(i)} disabled={placed.includes(i)} onclick={() => toggleTile(i)}>{tile}</button>{/each}
         </div>
       {:else if q.kind === 'table'}
-        <div class="letters" aria-label="Lettres roumaines">
+        <div class="letters" aria-label={t('marche.lettresAria')}>
           {#each LETTERS as l}<button class="letter" onpointerdown={(e) => e.preventDefault()} onclick={() => insertLetter(l)}>{l}</button>{/each}
         </div>
       {:else if q.choices}
-        <div class="choices" class:long={q.kind === 'error'} role="radiogroup" aria-label="Propositions">
+        <div class="choices" class:long={q.kind === 'error'} role="radiogroup" aria-label={t('marche.propositions')}>
           {#each q.choices as c}
             <button role="radio" aria-checked={picked === c} lang="ro" class="choice" class:sel={picked === c} onclick={() => (picked = c)}>{c}</button>
           {/each}
         </div>
       {:else}
-        <label class="field"><span class="muted small">Ta réponse</span>
+        <label class="field"><span class="muted small">{t('marche.taReponse')}</span>
           <input bind:value={typed} lang="ro" autocomplete="off" autocapitalize="off" spellcheck="false" {...{ autocorrect: 'off' }} />
         </label>
-        <div class="letters" aria-label="Lettres roumaines">
+        <div class="letters" aria-label={t('marche.lettresAria')}>
           {#each LETTERS as l}<button class="letter" onpointerdown={(e) => e.preventDefault()} onclick={() => insertLetter(l)}>{l}</button>{/each}
         </div>
       {/if}
       <div class="actions">
-        <button class="btn big block" disabled={!ready} onclick={() => validate()}>Valider</button>
-        {#if !q.choices && q.kind !== 'order'}<button class="dunno" onclick={() => validate(true)}>Je ne sais pas</button>{/if}
+        <button class="btn big block" disabled={!ready} onclick={() => validate()}>{t('marche.valider')}</button>
+        {#if !q.choices && q.kind !== 'order'}<button class="dunno" onclick={() => validate(true)}>{t('marche.jeNeSaisPas')}</button>{/if}
         <div class="combo"><Combo {since} /></div>
       </div>
     {/if}
@@ -357,11 +359,11 @@
   <div class="scrim" role="presentation" onclick={() => (confirmExit = false)}></div>
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="exit-title">
     <div class="handle" aria-hidden="true"></div>
-    <h1 id="exit-title">Quitter cette marche ?</h1>
-    <p class="muted">Rien n’est perdu : tes réponses comptent déjà.</p>
+    <h1 id="exit-title">{t('marche.quitterTitre')}</h1>
+    <p class="muted">{t('marche.quitterTexte')}</p>
     <!-- svelte-ignore a11y_autofocus -->
-    <button class="btn block big" autofocus onclick={() => (confirmExit = false)}>Continuer</button>
-    <button class="btn secondary block" onclick={quit}>Quitter</button>
+    <button class="btn block big" autofocus onclick={() => (confirmExit = false)}>{t('commun.continuer')}</button>
+    <button class="btn secondary block" onclick={quit}>{t('commun.quitter')}</button>
   </div>
 {/if}
 
