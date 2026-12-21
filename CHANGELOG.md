@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.120.0 — 2026-12-22
+
+Storklang v3, fin : le Jeu du jour de Vulpița est proposé quand tu tombes à 0 cœur en plein exercice, et le mode « Sans écoute ni oral » remplace la vendange (à l'oreille) par le Marché.
+
+- Écran « Plus de cœurs » : bouton « Jouer avec Vulpița · +2 cœurs » tant que le Jeu du jour n'est pas gagné ; la place dans l'exercice est gardée comme avec « Quitter »
+- Mode « Sans écoute ni oral » : la carte du Jeu du jour, la page de Vulpița et l'écran « Plus de cœurs » proposent toujours le Marché
+
 ## 0.119.0 — 2026-12-21
 
 Storklang v3, version 4 : temps « Parler » ; la session du jour a maintenant ses 6 temps (échauffement, scène, comprendre, construire, parler, bilan).

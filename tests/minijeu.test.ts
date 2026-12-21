@@ -137,7 +137,7 @@ describe('jeu du jour et cœurs', () => {
   })
 })
 
-import { LEI_EXEMPLES, nombresTable, PIEGES, TEENS_ORAL } from '../src/engine/minijeu'
+import { gameFor, LEI_EXEMPLES, nombresTable, PIEGES, TEENS_ORAL } from '../src/engine/minijeu'
 import { comboRo, isComboMilestone } from '../src/engine/praise'
 describe('tableau des nombres (v0.16.3)', () => {
   it('1 à 19 et les dizaines, avec les formes féminines et orales', () => {
@@ -161,5 +161,15 @@ describe('combo fêté', () => {
     expect([3, 5, 7, 10, 15, 20].filter(isComboMilestone)).toEqual([5, 10, 15, 20])
     expect(comboRo(5)).toBe('Cinci la rând!')
     expect(comboRo(25)).toBe('Douăzeci și cinci la rând!')
+  })
+})
+
+describe('mode sans écoute ni oral', () => {
+  it('le Marché remplace toujours la vendange, la rotation reste la même sinon', () => {
+    for (let d = 10; d < 20; d++) {
+      const day = `2026-12-${d}`
+      expect(gameFor(day, true)).toBe('marche')
+      expect(gameFor(day, false)).toBe(gameOfDay(day))
+    }
   })
 })

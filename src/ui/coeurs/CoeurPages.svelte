@@ -6,6 +6,7 @@
   import { route, go } from '../router.svelte'
   import { onboarding } from '../onboarding/state.svelte'
   import { readHearts } from '../../db/hearts-data'
+  import { db } from '../../db/db'
   import { minigameAvailable } from '../../engine/hearts'
   import { choisirPage, routeOf, sessionKind, type PageGame, type PageMemory } from '../../engine/coeur-pages'
   import { dayKey } from '../../engine/xp'
@@ -48,9 +49,11 @@
 
   async function sortie() {
     await new Promise((r) => setTimeout(r, 700)) // laisse les cœurs rendus se poser
+    // Entre-temps on est peut-être déjà dans un jeu ou un exercice (bouton « Jouer avec Vulpița » de l'écran « Plus de cœurs ») : pas de page par-dessus.
+    if (sessionKind(route.tab, route.sub) !== null) return
     const day = dayKey(new Date())
-    const h = await readHearts()
-    const r = choisirPage({ day, count: h.count, jeuAvailable: minigameAvailable(h, day) }, read())
+    const [h, settings] = await Promise.all([readHearts(), db.settings.get('me')])
+    const r = choisirPage({ day, count: h.count, silent: settings?.silent === true, jeuAvailable: minigameAvailable(h, day) }, read())
     write(r.memory)
     if (!r.game) return
     await apresPages()
