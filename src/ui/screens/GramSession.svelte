@@ -356,10 +356,15 @@
 {:else if q}
   <section class="session">
     <div class="top">
-      <div class="progress" role="progressbar" aria-label={t('commun.progression')} aria-valuemin="0" aria-valuemax={s.total} aria-valuenow={Math.min(s.answered, s.total)}>
-        <div style:width="{(Math.min(s.answered, s.total) / Math.max(1, s.total)) * 100}%"></div>
-      </div>
-      <span class="count">{Math.min(s.answered, s.total)}/{s.total}</span>
+      <!-- Boss : pas de compteur de questions, seule la barre de vie du boss compte. -->
+      {#if boss}
+        <span class="grow"></span>
+      {:else}
+        <div class="progress" role="progressbar" aria-label={t('commun.progression')} aria-valuemin="0" aria-valuemax={s.total} aria-valuenow={Math.min(s.answered, s.total)}>
+          <div style:width="{(Math.min(s.answered, s.total) / Math.max(1, s.total)) * 100}%"></div>
+        </div>
+        <span class="count">{Math.min(s.answered, s.total)}/{s.total}</span>
+      {/if}
       <button class="icon" aria-label={t('gramSession.quitterLabel')} onclick={() => (confirmExit = true)}>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>

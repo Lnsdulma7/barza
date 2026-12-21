@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.117.1 — 2026-12-21
+
+Combats de boss plus lisibles : le compteur de questions (0/15) et sa barre disparaissent pendant les combats de boss et de super boss. Seule la barre de vie du boss montre l'avancée. Les règles du combat ne changent pas.
+
 ## 0.117.0 — 2026-12-21
 
 Storklang v3, version 2 (session du jour en temps) : la scène s'écoute d'abord sans texte, puis se lit, puis 3 questions de compréhension avant les exercices.

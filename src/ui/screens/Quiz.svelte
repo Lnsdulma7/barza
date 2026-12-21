@@ -400,13 +400,18 @@
   <!-- S1 · Question -->
   <section class="session">
     <div class="top">
-      <div class="progress" role="progressbar" aria-label={t('quiz.progression')} aria-valuemin="0" aria-valuemax={totalQ} aria-valuenow={Math.min(done, totalQ)}>
-        <div style:width="{(Math.min(done, totalQ) / Math.max(1, totalQ)) * 100}%" class:full={rattrapage}></div>
-      </div>
-      {#if rattrapage}
-        <span class="count ratt" aria-live="polite">{t('quiz.rattrapage.compteur', { n: Math.min(retryDone + 1, retryTotal), total: retryTotal })}</span>
+      <!-- Super boss : pas de compteur de questions, seule la barre de vie du boss compte. -->
+      {#if sb}
+        <span class="grow"></span>
       {:else}
-      <span class="count">{#if practice.current?.fete}<img class="fete-ico" src={feteIcon(practice.current.fete.icone)} alt="" width="20" height="20" />{/if}{Math.min(done, totalQ)}/{totalQ}</span>
+        <div class="progress" role="progressbar" aria-label={t('quiz.progression')} aria-valuemin="0" aria-valuemax={totalQ} aria-valuenow={Math.min(done, totalQ)}>
+          <div style:width="{(Math.min(done, totalQ) / Math.max(1, totalQ)) * 100}%" class:full={rattrapage}></div>
+        </div>
+        {#if rattrapage}
+          <span class="count ratt" aria-live="polite">{t('quiz.rattrapage.compteur', { n: Math.min(retryDone + 1, retryTotal), total: retryTotal })}</span>
+        {:else}
+        <span class="count">{#if practice.current?.fete}<img class="fete-ico" src={feteIcon(practice.current.fete.icone)} alt="" width="20" height="20" />{/if}{Math.min(done, totalQ)}/{totalQ}</span>
+        {/if}
       {/if}
       <button class="icon" aria-label={t('quiz.quitterLabel')} onclick={() => (confirmExit = true)}>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
