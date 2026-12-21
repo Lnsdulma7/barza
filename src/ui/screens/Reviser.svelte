@@ -1,5 +1,6 @@
 <script lang="ts">
-  import { tx } from '../../engine/langs'
+  import { getUiLang, tx } from '../../engine/langs'
+  import { t } from '../../i18n'
   // R0 · Réviser en « escalier » (choisi par Léo le 2026-12-19, planche « Réviser et Apprendre ») :
   // 3 marches (cartes du jour, leçon à revoir, quiz mélangé), seule la marche du moment est dépliée.
   // Les outils passent dessous en 3 tuiles ; la prévision des 7 jours reste dans Calendrier.
@@ -37,7 +38,6 @@
     return { stats, reviewedToday: c.todayLog.length, streak: c.profile.streakDays ?? 0, themes: themeSlugs(c.items.values()) }
   })
 
-  const plural = (n: number, w: string) => `${n} ${w}${n > 1 ? 's' : ''}`
   let todo = $derived(view ? view.stats.due + view.stats.newToday : 0)
 
   let steps = $derived.by((): Marche[] => {
@@ -46,32 +46,32 @@
     const lesson = dueLessons[0]
     return [
       {
-        title: 'Tes cartes du jour',
-        sub: [s.due && `${s.due} à revoir`, s.newToday && plural(s.newToday, 'nouvelle')].filter(Boolean).join(' · '),
-        doneSub: view.reviewedToday ? `Fait · ${plural(view.reviewedToday, 'carte')} revue${view.reviewedToday > 1 ? 's' : ''}` : 'Rien à revoir aujourd’hui',
+        title: t('reviser.cartes.titre'),
+        sub: [s.due && t('reviser.cartes.aRevoir', { n: s.due }), s.newToday && t('reviser.cartes.nouvelles', { n: s.newToday })].filter(Boolean).join(' · '),
+        doneSub: view.reviewedToday ? t('reviser.cartes.faites', { n: view.reviewedToday }) : t('reviser.cartes.rien'),
         done: todo === 0,
         body: cardsBody,
-        cta: `Réviser · ${plural(todo, 'carte')}`,
-        minutes: `≈ ${cardsMinutes(todo)} min`,
+        cta: t('reviser.cartes.cta', { n: todo }),
+        minutes: t('reviser.minutes', { min: cardsMinutes(todo) }),
         onGo: () => go('reviser', 'session'),
       },
       {
-        title: dueLessons.length > 1 ? `${dueLessons.length} leçons à revoir` : 'Une leçon à revoir',
-        sub: lesson ? `${tx(lesson.title).split(' : ')[0]} · 3 exercices` : '',
-        doneSub: 'Aucune leçon à revoir',
+        title: t('reviser.lecons.titre', { n: dueLessons.length }),
+        sub: lesson ? t('reviser.lecons.sous', { titre: tx(lesson.title).split(' : ')[0] }) : '',
+        doneSub: t('reviser.lecons.aucune'),
         done: !lesson,
         body: lessonBody,
-        cta: 'Revoir la leçon',
-        minutes: '≈ 2 min',
+        cta: t('reviser.lecons.cta'),
+        minutes: t('reviser.minutes', { min: 2 }),
         onGo: () => lesson && go('apprendre', `grammaire/rappel/${encodeURIComponent(lesson.id)}`),
       },
       {
-        title: 'Quiz mélangé',
-        sub: 'Tous les types et tous les thèmes',
+        title: t('reviser.quiz.titre'),
+        sub: t('reviser.quiz.sous'),
         done: isMarked('quiz'),
         body: quizBody,
-        cta: 'Lancer le quiz',
-        minutes: '≈ 4 min',
+        cta: t('reviser.quiz.cta'),
+        minutes: t('reviser.minutes', { min: 4 }),
         onGo: () => (quizOpen = true),
       },
     ]
@@ -81,33 +81,33 @@
 
 <section>
   {#if view && view.stats.total === 0}
-    <header><h1>Réviser</h1></header>
+    <header><h1>{t('reviser.titre')}</h1></header>
     <div class="empty">
       <Cigogne humeur="endormie" taille={96} />
-      <h2>Aucune carte pour l'instant</h2>
-      <p class="muted">Le premier pack de vocabulaire (« Famille et quotidien ») arrive avec la prochaine mise à jour.</p>
+      <h2>{t('reviser.vide.titre')}</h2>
+      <p class="muted">{t('reviser.vide.texte')}</p>
     </div>
   {:else if view}
     <header class="top">
       <div>
-        <h1>Réviser</h1>
-        <p class="sub muted">{k >= steps.length ? 'Tout est fait pour aujourd’hui' : '3 petites étapes'}</p>
+        <h1>{t('reviser.titre')}</h1>
+        <p class="sub muted">{k >= steps.length ? t('reviser.sousTitre.fait') : t('reviser.sousTitre.etapes', { n: steps.length })}</p>
       </div>
       <Anneau {k} n={steps.length} />
     </header>
 
     <Escalier {steps} {fini} />
 
-    <h2 class="sec">Tes outils</h2>
-    <nav class="tools" aria-label="Tes outils">
+    <h2 class="sec">{t('reviser.outils.titre')}</h2>
+    <nav class="tools" aria-label={t('reviser.outils.titre')}>
       <a class="tool" href="#/reviser/points-faibles">
-        <PliIco name="faible" size={28} /><b>Points faibles</b><small>{view.stats.leeches || 'aucun'}</small>
+        <PliIco name="faible" size={28} /><b>{t('reviser.outils.pointsFaibles')}</b><small>{view.stats.leeches || t('reviser.outils.aucun')}</small>
       </a>
       <a class="tool" href="#/reviser/cartes" onclick={() => (listView.from = 'reviser')}>
-        <PliIco name="cartes2" size={28} /><b>Mes cartes</b><small>{view.stats.total}</small>
+        <PliIco name="cartes2" size={28} /><b>{t('reviser.outils.mesCartes')}</b><small>{view.stats.total}</small>
       </a>
       <a class="tool" href="#/reviser/calendrier">
-        <PliIco name="cal" size={28} /><b>Calendrier</b><small>{view.streak ? `série ${view.streak}` : 'à venir'}</small>
+        <PliIco name="cal" size={28} /><b>{t('reviser.outils.calendrier')}</b><small>{view.streak ? t('reviser.outils.serie', { n: view.streak }) : t('reviser.outils.aVenir')}</small>
       </a>
     </nav>
   {/if}
@@ -118,8 +118,8 @@
 {/if}
 
 {#snippet cardsBody()}
-  <p class="lt">{plural(todo, 'carte')} t’attend{todo > 1 ? 'ent' : ''}</p>
-  {#if view?.stats.newTodayProduction}<p class="muted note">dont {view.stats.newTodayProduction} FR → RO</p>{/if}
+  <p class="lt">{t('reviser.cartes.attendent', { n: todo })}</p>
+  {#if view?.stats.newTodayProduction}<p class="muted note">{t('reviser.cartes.dontProduction', { n: view.stats.newTodayProduction, source: getUiLang().toUpperCase(), cible: 'RO' })}</p>{/if}
 {/snippet}
 
 {#snippet lessonBody()}
@@ -130,15 +130,15 @@
 {/snippet}
 
 {#snippet quizBody()}
-  <p class="lt">10 questions mélangées</p>
-  <p class="muted note">QCM, mots à taper, phrases à trous, dictée.</p>
+  <p class="lt">{t('reviser.quiz.corps')}</p>
+  <p class="muted note">{t('reviser.quiz.types')}</p>
 {/snippet}
 
 {#snippet fini()}
   <Cigogne humeur="fiere" taille={96} />
-  <b class="bravo">Bravo, c’est fait !</b>
-  <p class="muted note">Les prochaines cartes reviennent au bon moment. <a href="#/reviser/calendrier">Voir le calendrier</a></p>
-  <button class="btn secondary again" onclick={() => (quizOpen = true)}>Encore un quiz</button>
+  <b class="bravo">{t('reviser.fini.bravo')}</b>
+  <p class="muted note">{t('reviser.fini.suite')} <a href="#/reviser/calendrier">{t('reviser.fini.calendrier')}</a></p>
+  <button class="btn secondary again" onclick={() => (quizOpen = true)}>{t('reviser.quiz.encore')}</button>
 {/snippet}
 
 <style>
