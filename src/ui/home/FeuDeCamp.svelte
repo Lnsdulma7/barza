@@ -106,7 +106,8 @@
   /* Phrase de Barza : une simple ligne sous la scène (audit UX, option A). Les bulles de la boutique gardent une forme de bulle. */
   .rpg { margin: 10px 2px 0; color: var(--text-2); font: 400 15px/1.45 var(--font-text); }
   .rpg:is(.bulle-papier, .bulle-brodee, .bulle-bois) { padding: 9px 13px; border-radius: 10px; background: var(--surface); }
-  .rpg p { margin: 0; }
+  /* Une seule ligne, toujours : pas de retour à la ligne ; ce qui dépasse est coupé (filet de sécurité, les phrases restent courtes). */
+  .rpg p { margin: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .rpg b { font-weight: 800; color: var(--text); }
   .xpbox { margin: 24px 2px 0; }
   .top { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 6px; min-height: 24px; }

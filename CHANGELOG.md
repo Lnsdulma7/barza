@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.64.2 — 2026-12-21
+
+Accueil : la phrase de Barza tient sur une ligne.
+
+- Phrases de Barza sous la scène raccourcies (étape suivante, fin de session, série) pour tenir sur une ligne à 360 px
+- Garde CSS : la phrase ne passe jamais à la ligne (ce qui déborde est coupé)
+
 ## 0.64.1 — 2026-12-21
 
 Accueil : la jauge d'XP remonte (retours de Léo).
