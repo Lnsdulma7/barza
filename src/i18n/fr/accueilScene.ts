@@ -1,0 +1,60 @@
+// Écran d'encouragement, blocs de leçon et scène d'accueil (feu, étang, plage…).
+// (EncouragementPage.svelte, LeconBlocs.svelte, home/FeuDeCamp.svelte)
+// Les paires « roumain / français » des réactions de Barza sont du contenu : elles restent ici, avec la page.
+// Phrase d'encouragement (pickEncouragement), étiquette (encouragementTag) et bulle de saison (SAISON_BULLE) : au moteur.
+export const encouragement = {
+  hai: 'HAI!',
+  continuer: 'On continue !',
+} as const
+
+export const leconBlocs = {
+  ecouter: 'Écouter',
+  idee: 'L’idée',
+  vraieVie: 'Dans la vraie vie · {lieu}',
+  pasAPas: 'Pas à pas',
+  petitTest: 'Petit test :',
+  voirReponse: 'Voir la réponse',
+  aRetenir: 'À retenir',
+  motGrammaire: 'Mot de grammaire',
+  compris: 'J’ai compris',
+} as const
+
+export const feuDeCamp = {
+  aria: '{scene}, {moment}, {saison}',
+  saisonPrintemps: 'au printemps',
+  saisonEte: 'en été',
+  saisonAutomne: 'en automne, sous les feuilles qui tombent',
+  saisonHiver: 'en hiver, sous la neige',
+  momentAube: 'à l’aube',
+  momentJour: 'en plein jour',
+  momentSoir: 'au crépuscule',
+  momentNuit: 'la nuit',
+  sceneFeu: 'Barza près du feu',
+  sceneEtangGele: 'Barza au bord de l’étang gelé, avec un cygne pris dans la glace',
+  sceneEtangPluie: 'Barza au bord de l’étang, sous la pluie',
+  scenePlage: 'Barza sur la plage, avec un crabe et des coquillages',
+  sceneEtangAutomne: 'Barza au bord de l’étang en automne, avec des feuilles sur l’eau et un canard',
+  sceneLavandes: 'Barza dans un champ de lavandes, avec un papillon',
+  sceneChasse: 'Barza au milieu des cigognes qui pêchent dans un étang rose, au coucher du soleil',
+  sceneEcole: 'Barza observe une leçon à l’école des cigognes, en forêt, distrait par un papillon',
+  touche: 'Barza. Touche-la pour qu’elle réagisse.',
+  objectifAtteint: 'Objectif atteint ✓',
+  xpDuJour: 'XP du jour',
+  surXp: '/ {goal} XP',
+  pied: 'Tes prochains succès comptent quand même dans ta progression.',
+} as const
+
+// Réactions de Barza quand on la touche (roumain + traduction française).
+export const feuReactions = {
+  gadili: { ro: 'Mă gâdili!', fr: 'Tu me chatouilles !' },
+  au: { ro: 'Au!', fr: 'Aïe, pas si fort !' },
+  fraza: { ro: 'Încă o frază?', fr: 'Encore une phrase ?' },
+  feu: { ro: 'Ce bine e lângă foc!', fr: 'Qu’on est bien près du feu !' },
+  etangGele: { ro: 'Gheața e tare!', fr: 'La glace est solide !' },
+  etangPluie: { ro: 'Ce frumos plouă!', fr: 'Qu’il pleut joliment !' },
+  plage: { ro: 'Ce cald e nisipul!', fr: 'Que le sable est chaud !' },
+  etangAutomne: { ro: 'Câte frunze!', fr: 'Que de feuilles !' },
+  lavandes: { ro: 'Ce bine miroase levănțica!', fr: 'Que la lavande sent bon !' },
+  chasse: { ro: 'Ce frumos apune soarele!', fr: 'Que le coucher de soleil est beau !' },
+  ecole: { ro: 'Uite, un fluture!', fr: 'Regarde, un papillon !' },
+} as const
