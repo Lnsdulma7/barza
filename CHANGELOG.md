@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.83.0 — 2026-12-21
+
+Storklang v2, étape 8 : la séance de conjugaison (tableau, choix du temps, sprint, roulette, boss) lit ses textes dans le catalogue.
+
+- `src/i18n/fr/conjSession.ts` ; textes communs réutilisés (`quiz.*`, `commun.*`)
+- Seul écart visible : apostrophes droites passées en typographiques (’)
+- Restent : libellés de temps et de groupes du moteur, étiquette de pause « séance »/« boss » passée aux cœurs
+
 ## 0.82.0 — 2026-12-21
 
 Storklang v2, étape 7 : les écrans de conjugaisons (accueil, temps, fiche verbe, liste, préparation, boss) lisent leurs textes dans le catalogue.
