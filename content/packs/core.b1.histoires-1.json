@@ -1,10 +1,16 @@
 {
-  "$schema": "../schema/pack-1.schema.json",
-  "formatVersion": 1,
+  "$schema": "../schema/pack-2.schema.json",
+  "formatVersion": 2,
+  "lang": "ro",
+  "sources": [
+    "fr"
+  ],
   "pack": {
     "id": "core.b1.histoires-1",
     "version": "1.0.1",
-    "title": "Mots des histoires (B1, lot 1)",
+    "title": {
+      "fr": "Mots des histoires (B1, lot 1)"
+    },
     "level": "B1",
     "optIn": true,
     "tags": [
@@ -620,8 +626,11 @@
           "fr": "Un café ? Allez, de toute façon je m’en fais un."
         }
       ],
-      "md": {
-        "note": "Emprunt au russe, très courant à l’oral en Moldavie, familier."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "Emprunt au russe, très courant à l’oral en Moldavie, familier."
+        }
       },
       "review": {
         "status": "natif-requis",

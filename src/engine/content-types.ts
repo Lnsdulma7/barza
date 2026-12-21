@@ -1,8 +1,10 @@
-// Types du contenu : miroir TypeScript de content/schema/pack-1.schema.json.
+// Types du contenu (format 2) : miroir TypeScript de content/schema/pack-2.schema.json.
 // Référence : doc « Barza — Schéma du contenu et de la sauvegarde ».
 
-export type CefrLevel = 'B1' | 'B1+' | 'B2' | 'B2+' | 'C1'
+export type CefrLevel = 'A1' | 'A2' | 'B1' | 'B1+' | 'B2' | 'B2+' | 'C1' | 'C2'
 export type ReviewStatus = 'ok' | 'doute' | 'natif-requis'
+
+import type { LangCode, Localized } from './langs'
 
 export interface Example {
   ro: string
@@ -14,7 +16,8 @@ interface ItemBase {
   level: CefrLevel
   tags: string[]
   fr: string
-  md?: { note: string }
+  /** Variante régionale (ex. moldave) : code et note d'usage. */
+  region?: { code: string; note: Localized }
   review?: { status: ReviewStatus; note?: string }
   see?: string[]
   deprecated?: boolean
@@ -27,7 +30,7 @@ export interface VocabItem extends ItemBase {
   gender?: 'm' | 'f' | 'n'
   forms?: Record<string, string>
   /** Variantes acceptées et affichées (ex. diminutifs courants : verișor pour văr). */
-  alt?: { ro: string; note?: string }[]
+  alt?: { ro: string; note?: Localized }[]
   examples: Example[]
 }
 
@@ -35,9 +38,9 @@ export interface PhraseItem extends ItemBase {
   type: 'phrase'
   ro: string
   register?: 'familier' | 'courant' | 'soutenu'
-  literal?: string
+  literal?: Localized
   /** Variantes acceptées et affichées (ex. « Ieșiți la următoarea? »). */
-  alt?: { ro: string; note?: string }[]
+  alt?: { ro: string; note?: Localized }[]
   examples: Example[]
 }
 
@@ -45,7 +48,7 @@ export interface ExerciseItem extends ItemBase {
   type: 'exercise'
   kind: 'cloze' | 'order' | 'transform' | 'error-spot' | 'minimal-pair' | 'choice'
   /** Consigne en français (« Complète la phrase », « Touche le mot faux »…). */
-  instruction?: string
+  instruction?: Localized
   /**
    * cloze : texte avec {{réponse}} ; error-spot : phrase fautive ; transform : texte de départ ;
    * order : la phrase correcte (mélangée par l'app) ; choice : la question.
@@ -55,37 +58,37 @@ export interface ExerciseItem extends ItemBase {
   options?: string[]
   /** cloze/transform/order/choice : { "1": [...] } ; error-spot : { faux: [mots fautifs], correct: [phrases corrigées] }. */
   accept: Record<string, string[]>
-  explain?: string
+  explain?: Localized
 }
 
 export interface LessonScene {
   /** Lieu et personnages (« Chez bunica, à Orhei »). */
-  where: string
+  where: Localized
   lines: { who?: string; ro: string; fr: string }[]
   /** Markdown : ce que la règle apporte dans cette scène. */
-  note: string
+  note: Localized
 }
 
 export interface LessonStep {
-  title: string
+  title: Localized
   /** Markdown (même syntaxe que body). */
-  body: string
+  body: Localized
   /** Petit test à révéler : question, puis réponse (Markdown). */
-  check?: { q: string; a: string }
+  check?: { q: Localized; a: Localized }
 }
 
 export interface LessonItem extends ItemBase {
   type: 'lesson'
-  title: string
+  title: Localized
   /** Extrait roumain affiché sous le titre (« casa vecinului · cartea Mariei »). */
   teaser?: string
   /**
    * « À retenir » : résumé court de la règle (Markdown : paragraphes, **gras**, *italique*, listes,
    * tableaux, [[terme|libellé]] pour un mot du glossaire). Ses tableaux alimentent le Mémo.
    */
-  body: string
+  body: Localized
   /** « L'idée » : la règle en une ou deux phrases simples, en partant du français. */
-  idea?: string
+  idea?: Localized
   /** Leçons à lire avant (IDs). */
   before?: string[]
   /** « Dans la vraie vie » : une petite scène où la règle sert, puis pourquoi elle sert. */
@@ -95,7 +98,7 @@ export interface LessonItem extends ItemBase {
   /** Exemples avec audio et mots touchables. */
   examples?: Example[]
   /** Piège à éviter (Markdown court). */
-  pitfall?: string
+  pitfall?: Localized
   exercises: string[]
   boss?: string
 }
@@ -117,7 +120,7 @@ export interface StoryToken {
 
 export interface StoryItem extends ItemBase {
   type: 'story'
-  title: string
+  title: Localized
   sentences: { ro: string; fr: string; speaker?: string; tokens?: StoryToken[] }[]
 }
 
@@ -126,20 +129,20 @@ export interface RoleplayChoice {
   fr: string
   next: string | null
   ok: boolean
-  remark?: string
+  remark?: Localized
 }
 
 export interface RoleplayItem extends ItemBase {
   type: 'roleplay'
-  title: string
+  title: Localized
   start: string
   nodes: Record<string, { speaker: string; ro: string; fr: string; choices: RoleplayChoice[] }>
 }
 
 export interface CultureItem extends ItemBase {
   type: 'culture'
-  title: string
-  body: string
+  title: Localized
+  body: Localized
   vocab?: string[]
 }
 
@@ -156,7 +159,7 @@ export type ContentItem =
 export interface PackManifest {
   id: string
   version: string
-  title: string
+  title: Localized
   level: CefrLevel
   tags: string[]
   requires?: string[]
@@ -169,7 +172,11 @@ export interface PackManifest {
 
 export interface Pack {
   $schema?: string
-  formatVersion: 1
+  formatVersion: 2
+  /** Langue apprise du pack (celle des champs `ro`, `inf`, `forms`…). */
+  lang: LangCode
+  /** Langues dans lesquelles les textes d'explication sont fournis (au moins une). */
+  sources: LangCode[]
   pack: PackManifest
   items: ContentItem[]
 }

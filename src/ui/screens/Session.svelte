@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { tx } from '../../engine/langs'
   // R1 · Session de révision (recto / verso), S6 · confirmation de sortie, S3 · fin de session.
   import { onMount } from 'svelte'
   import { Rating } from 'ts-fsrs'
@@ -286,8 +287,8 @@
         {#if item.alt?.length}
           <div class="muted small12 left">On dit aussi : {#each item.alt as a, i}{i ? ' · ' : ''}<b lang="ro">{a.ro}</b>{/each}</div>
         {/if}
-        {#if item.md}
-          <div class="md"><span class="md-badge">MD</span><span class="small12">{item.md.note}</span></div>
+        {#if item.region}
+          <div class="md"><span class="md-badge">MD</span><span class="small12">{tx(item.region.note)}</span></div>
         {/if}
         <div class="spacer"></div>
       {/if}

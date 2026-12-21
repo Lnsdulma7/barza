@@ -1,10 +1,16 @@
 {
-  "$schema": "../schema/pack-1.schema.json",
-  "formatVersion": 1,
+  "$schema": "../schema/pack-2.schema.json",
+  "formatVersion": 2,
+  "lang": "ro",
+  "sources": [
+    "fr"
+  ],
   "pack": {
     "id": "fete.martisor",
     "version": "1.0.0",
-    "title": "Fête : Mărțișor (1er mars)",
+    "title": {
+      "fr": "Fête : Mărțișor (1er mars)"
+    },
     "level": "B1",
     "tags": [
       "theme:fete-martisor"
@@ -27,8 +33,12 @@
         "theme:fete-martisor"
       ],
       "fr": "Mărțișor, l’arrivée du printemps",
-      "title": "Mărțișor, l’arrivée du printemps",
-      "body": "Le 1er mars, on offre un **mărțișor** : un petit cordon rouge et blanc, souvent avec une breloque (fleur, cœur, perce-neige). On l’épingle sur son manteau, côté cœur, et on le porte tout le mois de mars, ou jusqu’à ce que l’on voie un arbre en fleurs : on l’y accroche alors pour avoir de la chance.\n\nLe rouge et le blanc sont souvent expliqués comme l’hiver et le printemps, ou la vie et la pureté : les interprétations varient. La coutume est inscrite au patrimoine immatériel de l’UNESCO depuis 2017, en commun avec la Roumanie, la Bulgarie et la Macédoine du Nord.",
+      "title": {
+        "fr": "Mărțișor, l’arrivée du printemps"
+      },
+      "body": {
+        "fr": "Le 1er mars, on offre un **mărțișor** : un petit cordon rouge et blanc, souvent avec une breloque (fleur, cœur, perce-neige). On l’épingle sur son manteau, côté cœur, et on le porte tout le mois de mars, ou jusqu’à ce que l’on voie un arbre en fleurs : on l’y accroche alors pour avoir de la chance.\n\nLe rouge et le blanc sont souvent expliqués comme l’hiver et le printemps, ou la vie et la pureté : les interprétations varient. La coutume est inscrite au patrimoine immatériel de l’UNESCO depuis 2017, en commun avec la Roumanie, la Bulgarie et la Macédoine du Nord."
+      },
       "vocab": [
         "voc.fete-martisor.martisor",
         "voc.fete-martisor.martie",
@@ -49,8 +59,11 @@
         "exp.fete-martisor.ti-am-adus",
         "exp.fete-martisor.a-veni-primavara"
       ],
-      "md": {
-        "note": "En Moldavie, hommes et femmes portent le mărțișor, et l’on en offre à ses collègues comme à sa famille. Début mars, le festival de musique « Mărțișor » anime aussi Chișinău."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "En Moldavie, hommes et femmes portent le mărțișor, et l’on en offre à ses collègues comme à sa famille. Début mars, le festival de musique « Mărțișor » anime aussi Chișinău."
+        }
       },
       "review": {
         "status": "ok"

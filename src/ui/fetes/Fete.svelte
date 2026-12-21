@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { tx } from '../../engine/langs'
   import SonIcone from '../SonIcone.svelte'
   // E1 · Fiche de la fête (maquette E1-fiche, lot 10) : courte explication, note MD, phrases du jour,
   // puis la session de fête (12 exercices sur ses mots). Aussi rejouable depuis le calendrier (E4).
@@ -46,9 +47,9 @@
       </span>
     </div>
     {#if culture}
-      <div class="md body">{@html renderMarkdown(culture.body)}</div>
-      {#if culture.md}
-        <div class="card mdnote"><span class="md-tag">MD</span><span class="s13">{culture.md.note}</span></div>
+      <div class="md body">{@html renderMarkdown(tx(culture.body))}</div>
+      {#if culture.region}
+        <div class="card mdnote"><span class="md-tag">MD</span><span class="s13">{tx(culture.region.note)}</span></div>
       {/if}
     {/if}
     <div class="card say">

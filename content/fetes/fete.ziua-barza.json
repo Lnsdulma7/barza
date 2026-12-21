@@ -1,10 +1,16 @@
 {
-  "$schema": "../schema/pack-1.schema.json",
-  "formatVersion": 1,
+  "$schema": "../schema/pack-2.schema.json",
+  "formatVersion": 2,
+  "lang": "ro",
+  "sources": [
+    "fr"
+  ],
   "pack": {
     "id": "fete.ziua-barza",
     "version": "1.0.0",
-    "title": "Fête : l’anniversaire de Barza",
+    "title": {
+      "fr": "Fête : l’anniversaire de Barza"
+    },
     "level": "B1",
     "tags": [
       "theme:fete-ziua-barza"
@@ -27,8 +33,12 @@
         "theme:fete-ziua-barza"
       ],
       "fr": "La cigogne et le raisin",
-      "title": "La cigogne et le raisin",
-      "body": "Une légende moldave raconte qu’une forteresse assiégée allait se rendre, faute d’eau et de vivres. Des **berze** (cigognes) sont alors arrivées, chacune avec une **grappe de raisin** dans le bec, et les ont laissées tomber aux soldats, qui ont tenu bon.\n\nDepuis, la cigogne portant une grappe est un symbole du pays et de son vin. Et une cigogne qui fait son **cuib** (nid) sur ta maison porte bonheur.",
+      "title": {
+        "fr": "La cigogne et le raisin"
+      },
+      "body": {
+        "fr": "Une légende moldave raconte qu’une forteresse assiégée allait se rendre, faute d’eau et de vivres. Des **berze** (cigognes) sont alors arrivées, chacune avec une **grappe de raisin** dans le bec, et les ont laissées tomber aux soldats, qui ont tenu bon.\n\nDepuis, la cigogne portant une grappe est un symbole du pays et de son vin. Et une cigogne qui fait son **cuib** (nid) sur ta maison porte bonheur."
+      },
       "vocab": [
         "voc.fete-ziua-barza.barza",
         "voc.fete-ziua-barza.cuib",
@@ -46,8 +56,11 @@
         "exp.fete-ziua-barza.la-multi-ani-barza",
         "exp.fete-ziua-barza.a-tine-piept"
       ],
-      "md": {
-        "note": "La légende se raconte avec plusieurs forteresses et plusieurs époques, souvent au temps d’Étienne le Grand (Ștefan cel Mare) : c’est une légende, pas un fait historique."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "La légende se raconte avec plusieurs forteresses et plusieurs époques, souvent au temps d’Étienne le Grand (Ștefan cel Mare) : c’est une légende, pas un fait historique."
+        }
       },
       "review": {
         "status": "ok"
@@ -419,7 +432,9 @@
       "review": {
         "status": "ok"
       },
-      "literal": "tenir poitrine",
+      "literal": {
+        "fr": "tenir poitrine"
+      },
       "examples": [
         {
           "ro": "Cetatea a ținut piept asediului.",

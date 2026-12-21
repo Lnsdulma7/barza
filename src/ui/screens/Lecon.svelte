@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { tx } from '../../engine/langs'
   import { endFlow } from '../jour/apprendre'
   // G2 · Leçon (maquette validée le 2026-12-09, version pédagogique v0.13) : à voir avant, l'idée,
   // une scène de la vraie vie, la règle pas à pas avec petits tests, à retenir, exemples avec audio
@@ -76,7 +77,7 @@
       </a>
       <div class="grow">
         <span class="muted xs">{position}</span>
-        <h1>{lesson.title}</h1>
+        <h1>{tx(lesson.title)}</h1>
       </div>
       <a href="#/apprendre/grammaire/memo" aria-label="Ouvrir le mémo" class="icon">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--ocre)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
@@ -87,14 +88,14 @@
     {#if lesson.before?.length}
       <p class="before">
         <span class="muted">À voir avant :</span>
-        {#each lesson.before as id, i}{#if i}<span class="muted">{' · '}</span>{/if}<a href="#/apprendre/grammaire/lecon/{encodeURIComponent(id)}">{$ctx?.idx.lessonById.get(id)?.title ?? id}</a>{/each}
+        {#each lesson.before as id, i}{#if i}<span class="muted">{' · '}</span>{/if}<a href="#/apprendre/grammaire/lecon/{encodeURIComponent(id)}">{tx($ctx?.idx.lessonById.get(id)?.title) || id}</a>{/each}
       </p>
     {/if}
 
     {#if lesson.steps?.length}
-      <LeconBlocs idea={lesson.idea} scene={lesson.scene} steps={lesson.steps} recap={lesson.body} onTap={tap} />
+      <LeconBlocs idea={lesson.idea ? tx(lesson.idea) : undefined} scene={lesson.scene} steps={lesson.steps} recap={tx(lesson.body)} onTap={tap} />
     {:else}
-      <div class="md">{@html renderMarkdown(lesson.body)}</div>
+      <div class="md">{@html renderMarkdown(tx(lesson.body))}</div>
     {/if}
 
     {#if lesson.examples?.length}
@@ -113,14 +114,14 @@
     {#if lesson.pitfall}
       <div class="pitfall">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--ocre)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9L2 18a2 2 0 0 0 1.7 3h16.6a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>
-        <div class="md small">{@html renderMarkdown(lesson.pitfall)}</div>
+        <div class="md small">{@html renderMarkdown(tx(lesson.pitfall))}</div>
       </div>
     {/if}
 
-    {#if lesson.md}
+    {#if lesson.region}
       <div class="mdnote">
         <span class="badge">MD</span>
-        <p>{lesson.md.note}</p>
+        <p>{tx(lesson.region.note)}</p>
       </div>
     {/if}
 

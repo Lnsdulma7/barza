@@ -1,7 +1,8 @@
 // Contrôles du contenu (bloquants au build). Voir le doc de schéma, section « Contrôles automatiques ».
 import Ajv from 'ajv'
-import schema from '../content/schema/pack-1.schema.json' with { type: 'json' }
+import schema from '../content/schema/pack-2.schema.json' with { type: 'json' }
 import { ID_PREFIX, type ContentItem, type Pack } from '../src/engine/content-types.ts'
+import { LANGS, type LangCode } from '../src/engine/langs.ts'
 
 export interface Problem {
   pack: string
@@ -12,6 +13,14 @@ export interface Problem {
 const ajv = new Ajv({ allErrors: true, strict: false })
 const validateSchema = ajv.compile(schema)
 
+/** Règles propres à chaque langue (voir le doc « Storklang v1 », règle 10). Chaque règle vise les textes écrits dans cette langue. */
+interface LangRule { name: string; bad: RegExp; why: string }
+const LANG_RULES: Partial<Record<LangCode, LangRule[]>> = {
+  ro: [{ name: 'cédille', bad: /[şţŞŢ]/u, why: 'cédille interdite (ş ţ) : utiliser ș ț (virgule)' }],
+  ru: [{ name: 'latin', bad: /[A-Za-z]/, why: 'lettre latine dans un texte russe (cyrillique seul)' }],
+  es: [], de: [], it: [], en: [], fr: [],
+}
+/** Règle commune à toutes les langues : jamais de cédille roumaine, où que ce soit (ancien contrôle conservé). */
 const CEDILLA = /[şţŞŢ]/u
 
 /** Toutes les chaînes d'un objet, avec leur chemin. */
@@ -69,6 +78,43 @@ function checkRoleplay(item: Extract<ContentItem, { type: 'roleplay' }>): string
   return out
 }
 
+/** Chemin → code de langue, pour les clés `ro`, `fr`… d'un objet de texte (`{ ro, fr }`) ou d'un `Localized`. */
+function* langTexts(value: unknown, path = ''): Generator<[string, LangCode, string]> {
+  if (Array.isArray(value)) for (let i = 0; i < value.length; i++) yield* langTexts(value[i], `${path}[${i}]`)
+  else if (value && typeof value === 'object')
+    for (const [k, v] of Object.entries(value)) {
+      if ((LANGS as readonly string[]).includes(k) && typeof v === 'string') yield [path ? `${path}.${k}` : k, k as LangCode, v]
+      else yield* langTexts(v, path ? `${path}.${k}` : k)
+    }
+}
+
+/**
+ * Contrôles par langue d'un pack : `lang` fait partie de `sources` seulement s'il y a lieu, les textes d'explication
+ * existent dans chaque langue de `sources`, la langue apprise est présente sur chaque mot, et les règles de chaque
+ * langue (diacritiques…) s'appliquent aux textes écrits dans cette langue.
+ */
+export function checkLanguages(pack: Pack): string[] {
+  const out: string[] = []
+  if (pack.sources.includes(pack.lang)) out.push(`« sources » ne doit pas contenir la langue apprise (${pack.lang})`)
+  const need = (label: string, v: unknown) => {
+    if (v == null || typeof v === 'string') return
+    for (const l of pack.sources) if (!(v as Record<string, unknown>)[l]) out.push(`${label} : traduction « ${l} » manquante`)
+  }
+  need('titre du pack', pack.pack.title)
+  for (const item of pack.items) {
+    if ((item.type === 'vocab' || item.type === 'phrase') && typeof (item as unknown as Record<string, unknown>)[pack.lang] !== 'string')
+      out.push(`${item.id} : champ « ${pack.lang} » (mot dans la langue apprise) manquant`)
+    for (const k of ['title', 'body', 'idea', 'pitfall', 'literal', 'instruction', 'explain'] as const)
+      need(`${item.id}.${k}`, (item as unknown as Record<string, unknown>)[k])
+    if (item.region) need(`${item.id}.region.note`, item.region.note)
+  }
+  for (const [path, lang, text] of langTexts(pack.items)) {
+    for (const r of LANG_RULES[lang] ?? [])
+      if (r.bad.test(text)) out.push(`${path} : ${r.why} (« ${text.slice(0, 40)} »)`)
+  }
+  return out
+}
+
 /** Cohérence d'un exercice rédigé (voir ExerciseItem dans content-types.ts). */
 export function checkExercise(item: Extract<ContentItem, { type: 'exercise' }>): string[] {
   const out: string[] = []
@@ -120,6 +166,7 @@ export function checkPacks(packs: Pack[], previousIds: Iterable<string> = []): P
       if (CEDILLA.test(s)) problems.push({ pack: pid, message: `cédille interdite (ş ţ) dans ${path} : « ${s} »` })
       if (s !== s.normalize('NFC')) problems.push({ pack: pid, message: `texte non normalisé NFC dans ${path}` })
     }
+    for (const m of checkLanguages(pack)) problems.push({ pack: pid, message: m })
 
     for (const item of pack.items) {
       const prefix = ID_PREFIX[item.type]

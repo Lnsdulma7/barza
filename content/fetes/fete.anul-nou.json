@@ -1,10 +1,16 @@
 {
-  "$schema": "../schema/pack-1.schema.json",
-  "formatVersion": 1,
+  "$schema": "../schema/pack-2.schema.json",
+  "formatVersion": 2,
+  "lang": "ro",
+  "sources": [
+    "fr"
+  ],
   "pack": {
     "id": "fete.anul-nou",
     "version": "1.0.0",
-    "title": "Fête : Anul Nou (1er janvier)",
+    "title": {
+      "fr": "Fête : Anul Nou (1er janvier)"
+    },
     "level": "B1",
     "tags": [
       "theme:fete-anul-nou"
@@ -27,8 +33,12 @@
         "theme:fete-anul-nou"
       ],
       "fr": "Le Nouvel An",
-      "title": "Le Nouvel An",
-      "body": "Le **revelion**, la nuit du 31 décembre, se fête en famille ou entre amis. À **miezul nopții**, on trinque au champagne et on regarde les **artificii**.\n\nLe 1er janvier, les enfants passent dans les maisons avec la **sorcova**, un bâton orné de fleurs en papier : ils en touchent les gens en leur souhaitant santé et longue vie, et reçoivent des bonbons ou de l’argent. Les garçons font aussi le **Plugușorul**, une longue **urătură** (récitation de vœux) avec cloches et fouets : le 31 décembre, ou très souvent en Moldavie le soir du 13 janvier, avec la chèvre (capra) et l’ours (ursul).",
+      "title": {
+        "fr": "Le Nouvel An"
+      },
+      "body": {
+        "fr": "Le **revelion**, la nuit du 31 décembre, se fête en famille ou entre amis. À **miezul nopții**, on trinque au champagne et on regarde les **artificii**.\n\nLe 1er janvier, les enfants passent dans les maisons avec la **sorcova**, un bâton orné de fleurs en papier : ils en touchent les gens en leur souhaitant santé et longue vie, et reçoivent des bonbons ou de l’argent. Les garçons font aussi le **Plugușorul**, une longue **urătură** (récitation de vœux) avec cloches et fouets : le 31 décembre, ou très souvent en Moldavie le soir du 13 janvier, avec la chèvre (capra) et l’ours (ursul)."
+      },
       "vocab": [
         "voc.fete-anul-nou.revelion",
         "voc.fete-anul-nou.an-nou",
@@ -52,8 +62,11 @@
         "exp.fete-anul-nou.la-anul-si-la-multi-ani",
         "exp.fete-anul-nou.hai-sa-ciocnim"
       ],
-      "md": {
-        "note": "Le Nouvel An « sur le vieux style » se fête aussi, la nuit du 13 au 14 janvier : dans le nord de la Moldavie, la **Malanca** promène dans les villages des personnages déguisés. Le 14 au matin, les garçons **semănă** : ils lancent des grains (blé, parfois riz ou maïs) sur les hôtes et dans la maison, avec une formule de vœux pour une bonne récolte."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "Le Nouvel An « sur le vieux style » se fête aussi, la nuit du 13 au 14 janvier : dans le nord de la Moldavie, la **Malanca** promène dans les villages des personnages déguisés. Le 14 au matin, les garçons **semănă** : ils lancent des grains (blé, parfois riz ou maïs) sur les hôtes et dans la maison, avec une formule de vœux pour une bonne récolte."
+        }
       },
       "review": {
         "status": "ok"
@@ -377,8 +390,11 @@
       ],
       "ro": "a semăna",
       "fr": "semer ; (14 janvier) lancer du grain en souhaitant une bonne année",
-      "md": {
-        "note": "La coutume du « semănat » le matin du 14 janvier (Nouvel An selon l’ancien calendrier) est très vivante en Moldavie."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "La coutume du « semănat » le matin du 14 janvier (Nouvel An selon l’ancien calendrier) est très vivante en Moldavie."
+        }
       },
       "review": {
         "status": "natif-requis"
@@ -405,8 +421,11 @@
       ],
       "ro": "Malanca",
       "fr": "Malanca (défilé masqué du Nouvel An, nord de la Moldavie)",
-      "md": {
-        "note": "Coutume du nord de la Moldavie (région de Briceni, Ocnița, Edineț) et de Bucovine, la nuit du 13 au 14 janvier."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "Coutume du nord de la Moldavie (région de Briceni, Ocnița, Edineț) et de Bucovine, la nuit du 13 au 14 janvier."
+        }
       },
       "review": {
         "status": "natif-requis"
@@ -432,8 +451,11 @@
       ],
       "ro": "Moș Gerilă",
       "fr": "Grand-Père Gel (qui apporte les cadeaux au Nouvel An)",
-      "md": {
-        "note": "Héritage de l’époque soviétique (Ded Moroz) : en Moldavie, Moș Gerilă apporte encore souvent les cadeaux au Nouvel An, à côté de Moș Crăciun."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "Héritage de l’époque soviétique (Ded Moroz) : en Moldavie, Moș Gerilă apporte encore souvent les cadeaux au Nouvel An, à côté de Moș Crăciun."
+        }
       },
       "review": {
         "status": "natif-requis"
@@ -510,8 +532,11 @@
       ],
       "ro": "Un an nou fericit!",
       "fr": "Bonne année !",
-      "md": {
-        "note": "En Moldavie, on entend surtout « La mulți ani! » et, à l’oral, « Cu Anul Nou! » (calque du russe « С Новым годом »)."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "En Moldavie, on entend surtout « La mulți ani! » et, à l’oral, « Cu Anul Nou! » (calque du russe « С Новым годом »)."
+        }
       },
       "review": {
         "status": "natif-requis"

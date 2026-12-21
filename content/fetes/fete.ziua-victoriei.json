@@ -1,10 +1,16 @@
 {
-  "$schema": "../schema/pack-1.schema.json",
-  "formatVersion": 1,
+  "$schema": "../schema/pack-2.schema.json",
+  "formatVersion": 2,
+  "lang": "ro",
+  "sources": [
+    "fr"
+  ],
   "pack": {
     "id": "fete.ziua-victoriei",
     "version": "1.0.0",
-    "title": "Fête : 9 mai, Victoire et Europe",
+    "title": {
+      "fr": "Fête : 9 mai, Victoire et Europe"
+    },
     "level": "B1",
     "tags": [
       "theme:fete-ziua-victoriei"
@@ -27,8 +33,12 @@
         "theme:fete-ziua-victoriei"
       ],
       "fr": "Le 9 mai, jour de la Victoire et de l’Europe",
-      "title": "Le 9 mai, jour de la Victoire et de l’Europe",
-      "body": "Le 9 mai est férié en Moldavie et réunit deux commémorations. La **Ziua Victoriei** rappelle la fin de la Seconde Guerre mondiale en Europe : on dépose des **flori** devant les monuments, notamment au complexe **Memorialul „Eternitate”** de Chișinău et sa flamme éternelle, en mémoire des **soldați** morts.\n\nLe même jour, la **Ziua Europei** est célébrée avec des concerts et des stands dans le centre de Chișinău, en lien avec le chemin de la Moldavie vers l’**Uniunea Europeană** (candidate depuis 2022, négociations d’adhésion ouvertes en 2024).",
+      "title": {
+        "fr": "Le 9 mai, jour de la Victoire et de l’Europe"
+      },
+      "body": {
+        "fr": "Le 9 mai est férié en Moldavie et réunit deux commémorations. La **Ziua Victoriei** rappelle la fin de la Seconde Guerre mondiale en Europe : on dépose des **flori** devant les monuments, notamment au complexe **Memorialul „Eternitate”** de Chișinău et sa flamme éternelle, en mémoire des **soldați** morts.\n\nLe même jour, la **Ziua Europei** est célébrée avec des concerts et des stands dans le centre de Chișinău, en lien avec le chemin de la Moldavie vers l’**Uniunea Europeană** (candidate depuis 2022, négociations d’adhésion ouvertes en 2024)."
+      },
       "vocab": [
         "voc.fete-ziua-victoriei.victorie",
         "voc.fete-ziua-victoriei.razboi",
@@ -48,8 +58,11 @@
         "exp.fete-ziua-victoriei.sa-nu-mai-fie-razboi",
         "exp.fete-ziua-victoriei.un-minut-de-reculegere"
       ],
-      "md": {
-        "note": "Le sens de cette journée fait débat en Moldavie : certains insistent sur la commémoration de 1945, d’autres sur la Journée de l’Europe. Les deux sont fêtées le même jour."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "Le sens de cette journée fait débat en Moldavie : certains insistent sur la commémoration de 1945, d’autres sur la Journée de l’Europe. Les deux sont fêtées le même jour."
+        }
       },
       "review": {
         "status": "ok"

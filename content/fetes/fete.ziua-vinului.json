@@ -1,10 +1,16 @@
 {
-  "$schema": "../schema/pack-1.schema.json",
-  "formatVersion": 1,
+  "$schema": "../schema/pack-2.schema.json",
+  "formatVersion": 2,
+  "lang": "ro",
+  "sources": [
+    "fr"
+  ],
   "pack": {
     "id": "fete.ziua-vinului",
     "version": "1.0.0",
-    "title": "Fête : Ziua Vinului (octobre)",
+    "title": {
+      "fr": "Fête : Ziua Vinului (octobre)"
+    },
     "level": "B1",
     "tags": [
       "theme:fete-ziua-vinului"
@@ -27,8 +33,12 @@
         "theme:fete-ziua-vinului"
       ],
       "fr": "Ziua Națională a Vinului",
-      "title": "Ziua Națională a Vinului",
-      "body": "Depuis 2002, le premier week-end d’octobre, la Moldavie fête son vin. Sur la place centrale de Chișinău, des dizaines de **crame** (domaines viticoles) installent leurs stands : on y fait des **degustări** (dégustations) des vins de l’année, on danse et on mange.\n\nLa vigne est partout dans le pays : presque chaque famille de village a sa **vie** (vigne) et fait son **vin de casă**. Les grandes caves souterraines de Cricova et de Mileștii Mici, longues de plus de cent kilomètres, se visitent.",
+      "title": {
+        "fr": "Ziua Națională a Vinului"
+      },
+      "body": {
+        "fr": "Depuis 2002, le premier week-end d’octobre, la Moldavie fête son vin. Sur la place centrale de Chișinău, des dizaines de **crame** (domaines viticoles) installent leurs stands : on y fait des **degustări** (dégustations) des vins de l’année, on danse et on mange.\n\nLa vigne est partout dans le pays : presque chaque famille de village a sa **vie** (vigne) et fait son **vin de casă**. Les grandes caves souterraines de Cricova et de Mileștii Mici, longues de plus de cent kilomètres, se visitent."
+      },
       "vocab": [
         "voc.fete-ziua-vinului.vin",
         "voc.fete-ziua-vinului.vie",
@@ -49,8 +59,11 @@
         "exp.fete-ziua-vinului.sa-fie-de-bine",
         "exp.fete-ziua-vinului.ce-vin-imi-recomandati"
       ],
-      "md": {
-        "note": "Le **must** (moût, vin nouveau à peine fermenté) se boit à l’automne, juste après les **vendanges** (« culesul viilor »)."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "Le **must** (moût, vin nouveau à peine fermenté) se boit à l’automne, juste après les **vendanges** (« culesul viilor »)."
+        }
       },
       "review": {
         "status": "ok"
@@ -143,8 +156,11 @@
       ],
       "ro": "pivniță",
       "fr": "cave",
-      "md": {
-        "note": "En Moldavie, on dit très souvent « beci » pour la cave de la maison."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "En Moldavie, on dit très souvent « beci » pour la cave de la maison."
+        }
       },
       "review": {
         "status": "natif-requis"

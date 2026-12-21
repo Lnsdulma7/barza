@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { tx } from '../engine/langs'
   // Blocs pédagogiques communs aux leçons de grammaire (G2) et aux fiches de temps (C3) :
   // l'idée, une scène de la vraie vie, la règle pas à pas avec petits tests, à retenir.
   // Les mots de grammaire soulignés ([[terme]]) ouvrent leur explication (glossaire).
@@ -55,7 +56,7 @@
   {/if}
 
   {#if scene}
-    <span class="label">Dans la vraie vie · {scene.where}</span>
+    <span class="label">Dans la vraie vie · {tx(scene.where)}</span>
     <div class="scene">
       {#each scene.lines as l}
         <div class="line">
@@ -66,7 +67,7 @@
           </div>
         </div>
       {/each}
-      <div class="md small why">{@html renderMarkdown(scene.note)}</div>
+      <div class="md small why">{@html renderMarkdown(tx(scene.note))}</div>
     </div>
   {/if}
 
@@ -74,13 +75,13 @@
     <span class="label">Pas à pas</span>
     {#each steps as st, i}
       <div class="step">
-        <h2><span class="num">{i + 1}</span>{st.title}</h2>
-        <div class="md">{@html renderMarkdown(st.body)}</div>
+        <h2><span class="num">{i + 1}</span>{tx(st.title)}</h2>
+        <div class="md">{@html renderMarkdown(tx(st.body))}</div>
         {#if st.check}
           <div class="check">
-            <div class="md small"><strong class="q">Petit test :</strong> {@html renderMarkdown(st.check.q)}</div>
+            <div class="md small"><strong class="q">Petit test :</strong> {@html renderMarkdown(tx(st.check.q))}</div>
             {#if revealed[i]}
-              <div class="md small answer">{@html renderMarkdown(st.check.a)}</div>
+              <div class="md small answer">{@html renderMarkdown(tx(st.check.a))}</div>
             {:else}
               <button class="btn secondary reveal" onclick={() => (revealed[i] = true)}>Voir la réponse</button>
             {/if}

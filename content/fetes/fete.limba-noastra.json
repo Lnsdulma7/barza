@@ -1,10 +1,16 @@
 {
-  "$schema": "../schema/pack-1.schema.json",
-  "formatVersion": 1,
+  "$schema": "../schema/pack-2.schema.json",
+  "formatVersion": 2,
+  "lang": "ro",
+  "sources": [
+    "fr"
+  ],
   "pack": {
     "id": "fete.limba-noastra",
     "version": "1.0.0",
-    "title": "Fête : Limba noastră (31 août)",
+    "title": {
+      "fr": "Fête : Limba noastră (31 août)"
+    },
     "level": "B1",
     "tags": [
       "theme:fete-limba-noastra"
@@ -27,8 +33,12 @@
         "theme:fete-limba-noastra"
       ],
       "fr": "Le 31 août, « Notre langue »",
-      "title": "Le 31 août, « Notre langue »",
-      "body": "Le 31 août 1989, au moment du « réveil national », le Soviet suprême de la RSS de Moldavie a fait du roumain (appelé alors « moldave ») la langue officielle, et a rendu l’**alfabet latin**. Depuis 1990, le 31 août est férié : c’est la fête « **Limba noastră** » (notre langue).\n\nLe nom vient du poème d’Alexei Mateevici, « Limba noastră » (1917), dont plusieurs strophes forment l’**imn** national depuis 1994 : « Limba noastră-i o comoară… ». En 2023, une loi a remplacé « langue moldave » par « langue roumaine » dans tous les textes de loi.",
+      "title": {
+        "fr": "Le 31 août, « Notre langue »"
+      },
+      "body": {
+        "fr": "Le 31 août 1989, au moment du « réveil national », le Soviet suprême de la RSS de Moldavie a fait du roumain (appelé alors « moldave ») la langue officielle, et a rendu l’**alfabet latin**. Depuis 1990, le 31 août est férié : c’est la fête « **Limba noastră** » (notre langue).\n\nLe nom vient du poème d’Alexei Mateevici, « Limba noastră » (1917), dont plusieurs strophes forment l’**imn** national depuis 1994 : « Limba noastră-i o comoară… ». En 2023, une loi a remplacé « langue moldave » par « langue roumaine » dans tous les textes de loi."
+      },
       "vocab": [
         "voc.fete-limba-noastra.limba",
         "voc.fete-limba-noastra.comoara",
@@ -48,8 +58,11 @@
         "exp.fete-limba-noastra.cum-se-spune",
         "exp.fete-limba-noastra.nu-am-inteles"
       ],
-      "md": {
-        "note": "Le nom de la langue a longtemps été un sujet politique en Moldavie. Dans la vie de tous les jours, beaucoup disent simplement « vorbesc românește »."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "Le nom de la langue a longtemps été un sujet politique en Moldavie. Dans la vie de tous les jours, beaucoup disent simplement « vorbesc românește »."
+        }
       },
       "review": {
         "status": "ok"

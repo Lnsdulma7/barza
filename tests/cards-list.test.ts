@@ -1,3 +1,4 @@
+import { tx } from '../src/engine/langs'
 import 'fake-indexeddb/auto'
 import { describe, expect, it } from 'vitest'
 import { readFileSync } from 'node:fs'
@@ -45,7 +46,7 @@ describe('liste et filtres', () => {
 
   it('une ligne par mot, dans l’ordre du pack', () => {
     expect(rows.map((r) => r.item.id)).toEqual(items.map((i) => i.id))
-    expect(rows.every((r) => r.packTitle === demo.pack.title)).toBe(true)
+    expect(rows.every((r) => r.packTitle === tx(demo.pack.title))).toBe(true)
   })
 
   it('regroupe RO→FR et FR→RO sur la même ligne, RO→FR en premier', () => {

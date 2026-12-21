@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { tx } from '../../engine/langs'
   // R3 · Mes cartes : toutes les cartes, recherche (RO ou FR, sans diacritiques) et filtres.
   import { liveQuery } from 'dexie'
   import { tick } from 'svelte'
@@ -36,7 +37,7 @@
     switch (k) {
       case 'level': return [{ value: '', label: 'Tous les niveaux' }, ...options.levels.map((l) => ({ value: l, label: l }))]
       case 'theme': return [{ value: '', label: 'Tous les thèmes' }, ...options.themes.map((t) => ({ value: t, label: themeLabel(t) }))]
-      case 'pack': return [{ value: '', label: 'Tous les packs' }, ...options.packs.map((p) => ({ value: p.id, label: p.title }))]
+      case 'pack': return [{ value: '', label: 'Tous les packs' }, ...options.packs.map((p) => ({ value: p.id, label: tx(p.title) }))]
       case 'status': return [{ value: '', label: 'Tous les états' }, { value: 'vus', label: SEEN_LABEL, count: options.seen }, ...options.statuses.map(({ s, n }) => ({ value: s, label: STATUS_LABELS[s], count: n }))]
     }
   }
@@ -116,7 +117,7 @@
           <span class="txt">
             <span class="ro-line">
               <span lang="ro" class="ro">{r.item.ro}</span>
-              {#if r.item.md}<span class="md">MD</span>{/if}
+              {#if r.item.region}<span class="md">MD</span>{/if}
             </span>
             <span class="fr">{r.item.fr}</span>
           </span>

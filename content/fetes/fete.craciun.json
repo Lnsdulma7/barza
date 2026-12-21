@@ -1,10 +1,16 @@
 {
-  "$schema": "../schema/pack-1.schema.json",
-  "formatVersion": 1,
+  "$schema": "../schema/pack-2.schema.json",
+  "formatVersion": 2,
+  "lang": "ro",
+  "sources": [
+    "fr"
+  ],
   "pack": {
     "id": "fete.craciun",
     "version": "1.0.0",
-    "title": "Fête : Crăciun (25 décembre)",
+    "title": {
+      "fr": "Fête : Crăciun (25 décembre)"
+    },
     "level": "B1",
     "tags": [
       "theme:fete-craciun"
@@ -27,8 +33,12 @@
         "theme:fete-craciun"
       ],
       "fr": "Crăciun, le Noël du 25 décembre",
-      "title": "Crăciun, le Noël du 25 décembre",
-      "body": "La veille, l’**Ajunul Crăciunului**, les **colindători** passent de maison en maison chanter des **colinde**. La **gazdă** les remercie avec des colaci, des noix, des bonbons ou quelques lei.\n\nLe lendemain, la famille se retrouve autour d’une grande table : sarmale, răcituri, cozonac. En Moldavie, beaucoup gardent pourtant le grand colindat pour le soir du 6 janvier, et le **brad** décoré et les cadeaux restent souvent liés au Nouvel An, un héritage de l’époque soviétique.",
+      "title": {
+        "fr": "Crăciun, le Noël du 25 décembre"
+      },
+      "body": {
+        "fr": "La veille, l’**Ajunul Crăciunului**, les **colindători** passent de maison en maison chanter des **colinde**. La **gazdă** les remercie avec des colaci, des noix, des bonbons ou quelques lei.\n\nLe lendemain, la famille se retrouve autour d’une grande table : sarmale, răcituri, cozonac. En Moldavie, beaucoup gardent pourtant le grand colindat pour le soir du 6 janvier, et le **brad** décoré et les cadeaux restent souvent liés au Nouvel An, un héritage de l’époque soviétique."
+      },
       "vocab": [
         "voc.fete-craciun.craciun",
         "voc.fete-craciun.ajun",
@@ -56,8 +66,11 @@
         "exp.fete-craciun.primiti-colindatorii",
         "exp.fete-craciun.ce-ti-a-adus"
       ],
-      "md": {
-        "note": "Deux Noëls : le 25 décembre est férié en Moldavie depuis 2013, mais une grande partie des familles fêtent surtout le 7 janvier. La Métropole de Moldavie, majoritaire, suit l’ancien calendrier ; la Métropole de Bessarabie suit le nouveau. Beaucoup de familles fêtent les deux."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "Deux Noëls : le 25 décembre est férié en Moldavie depuis 2013, mais une grande partie des familles fêtent surtout le 7 janvier. La Métropole de Moldavie, majoritaire, suit l’ancien calendrier ; la Métropole de Bessarabie suit le nouveau. Beaucoup de familles fêtent les deux."
+        }
       },
       "review": {
         "status": "ok"
@@ -410,8 +423,11 @@
       ],
       "ro": "sarmale",
       "fr": "sarmale (feuilles de chou farcies)",
-      "md": {
-        "note": "En Moldavie, on dit très souvent « găluște » pour les sarmale, surtout en feuilles de vigne et à la campagne. « Sarmale » est compris partout."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "En Moldavie, on dit très souvent « găluște » pour les sarmale, surtout en feuilles de vigne et à la campagne. « Sarmale » est compris partout."
+        }
       },
       "review": {
         "status": "natif-requis"
@@ -438,8 +454,11 @@
       ],
       "ro": "răcituri",
       "fr": "gelée de viande (aspic)",
-      "md": {
-        "note": "« Răcituri » est le mot courant en Moldavie (et en Moldavie roumaine) ; ailleurs en Roumanie on dit plutôt « piftie ». À l’oral, on entend aussi « holodeț » (du russe)."
+      "region": {
+        "code": "md",
+        "note": {
+          "fr": "« Răcituri » est le mot courant en Moldavie (et en Moldavie roumaine) ; ailleurs en Roumanie on dit plutôt « piftie ». À l’oral, on entend aussi « holodeț » (du russe)."
+        }
       },
       "review": {
         "status": "natif-requis"

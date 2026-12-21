@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { tx } from '../../engine/langs'
   // G4 · Mémo (maquette validée le 2026-12-09) : les tableaux des leçons, rangés par thème,
   // chacun avec un lien vers sa leçon.
   import { liveQuery } from 'dexie'
@@ -12,7 +13,7 @@
   let themes = $derived(
     $ctx
       ? themesWithLessons($ctx.idx)
-          .map((t) => ({ ...t, sheets: t.lessons.flatMap((l) => [l.body, ...(l.steps ?? []).map((st) => st.body)].flatMap(markdownTables).map((md) => ({ lesson: l, md }))) }))
+          .map((t) => ({ ...t, sheets: t.lessons.flatMap((l) => [tx(l.body), ...(l.steps ?? []).map((st) => tx(st.body))].flatMap(markdownTables).map((md) => ({ lesson: l, md }))) }))
           .filter((t) => t.sheets.length)
       : [],
   )
@@ -31,7 +32,7 @@
     {#if current}
       {#each current.sheets as sh}
         <div class="sheet">
-          <span class="label">{sh.lesson.title}</span>
+          <span class="label">{tx(sh.lesson.title)}</span>
           <div class="md">{@html renderMarkdown(sh.md)}</div>
           <a href="#/apprendre/grammaire/lecon/{encodeURIComponent(sh.lesson.id)}">Voir la leçon →</a>
         </div>
