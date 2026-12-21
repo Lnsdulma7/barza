@@ -5,10 +5,11 @@
   import { onMount } from 'svelte'
   import { CANDO_GOALS, loadProgressContext, syncCanDo, toggleCanDo } from '../../db/progress-data'
   import {
-    criterionLabel, isChecked, levelProgress, SKILL_LABELS, SKILL_ORDER, themeMastery, type CanDoGoal,
+    isChecked, levelProgress, SKILL_ORDER, themeMastery, type CanDoGoal,
   } from '../../engine/progress'
   import { themeLabel } from '../../engine/quiz'
   import { tx } from '../../engine/langs'
+  import { t } from '../../i18n'
   import Segmented from '../progress/Segmented.svelte'
   import SubHead from '../progress/SubHead.svelte'
 
@@ -40,23 +41,26 @@
 
   function note(g: CanDoGoal): string {
     const s = $ctx?.canDo.get(g.id)
-    if (isChecked(s)) return s!.by === 'app' ? `validé par l'app${g.auto ? ` · ${criterionLabel(g.auto)}` : ''}` : 'coché par moi'
+    if (isChecked(s)) {
+      if (s!.by !== 'app') return t('cecr.cochePar')
+      return `${t('cecr.validePar')}${g.auto ? ` · ${t('cecr.critere', { pct: Math.round(g.auto.ratio * 100), theme: themeLabel(g.auto.theme) })}` : ''}`
+    }
     if (g.auto && $ctx && !s) {
       const now = Math.round(themeMastery(g.auto.theme, $ctx.items, $ctx.cards, new Date()) * 100)
-      return `l'app le coche à ${Math.round(g.auto.ratio * 100)} % des mots « ${themeLabel(g.auto.theme)} » maîtrisés · aujourd'hui ${now} %`
+      return t('cecr.autoCoche', { ratio: Math.round(g.auto.ratio * 100), theme: themeLabel(g.auto.theme), now })
     }
     return ''
   }
 </script>
 
 <section>
-  <SubHead title="Objectifs CECR" subtitle="Ce que je sais faire, niveau par niveau" />
-  <Segmented options={tabs} bind:value={level} label="Niveau" />
+  <SubHead title={t('cecr.titre')} subtitle={t('cecr.sousTitre')} />
+  <Segmented options={tabs} bind:value={level} label={t('cecr.niveau')} />
 
   {#if $ctx}
     <div class="card list">
       {#each groups as grp (grp.skill)}
-        <h2 class="label">{SKILL_LABELS[grp.skill]}</h2>
+        <h2 class="label">{t(`competences.${grp.skill}`)}</h2>
         {#each grp.goals as g (g.id)}
           {@const on = isChecked($ctx.canDo.get(g.id))}
           {@const n = note(g)}
@@ -76,9 +80,7 @@
   {/if}
 
   <p class="muted foot">
-    L'app coche un objectif quand les exercices liés sont réussis ; pour l'instant, seuls les thèmes de vocabulaire se mesurent,
-    les autres arriveront avec la grammaire, les histoires et les jeux de rôle. Tu peux aussi cocher ou décocher toi-même :
-    l'app ne revient jamais sur ton choix.
+    {t('cecr.pied')}
   </p>
 </section>
 

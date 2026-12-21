@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.84.0 — 2026-12-21
+
+Storklang v2, étape 9 : le Profil et ses sous-écrans (Profil, Statistiques, Objectifs CECR, Réglages, fenêtres d'explication) lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/profil.ts` ; `periodOptions()` remplace `PERIODS` (libellés), `SKILL_LABELS` et `criterionLabel` quittent le moteur
+- Dates et nombres suivent la langue d'interface (`localeOf()`)
+- Seul écart visible : apostrophes droites passées en typographiques (’)
+- Reste : le nom « Léo » du Profil (clé `profil.nom`, à brancher sur le profil), les libellés de palier du moteur
+
 ## 0.83.0 — 2026-12-21
 
 Storklang v2, étape 8 : la séance de conjugaison (tableau, choix du temps, sprint, roulette, boss) lit ses textes dans le catalogue.

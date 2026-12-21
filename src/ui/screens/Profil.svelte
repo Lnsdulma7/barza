@@ -21,6 +21,8 @@
   import LeiBareme from '../lei/LeiBareme.svelte'
   import { leiBalance, syncLeiBonuses } from '../../db/lei-data'
   import { openSeenWords } from '../cards-filter.svelte'
+  import { t } from '../../i18n'
+  import { localeOf } from '../../i18n/helpers'
 
   // Profil (audit UX/UI 2026-12-16) : trois parties nettes. En haut Barza, le rang et 3 chiffres ;
   // au milieu « Mon carnet » en liste simple ; réglages et sauvegarde sur un écran à part (roue dentée).
@@ -47,7 +49,6 @@
   const profile = liveQuery(() => db.profile.get('me'))
   const xp = xpLive()
   let gels = $derived($xp ? $xp.streak.freezes + $xp.streak.boughtLeft : 0)
-  const s = (n: number) => (n > 1 ? 's' : '')
 </script>
 
 {#snippet chevron()}
@@ -56,62 +57,62 @@
 
 <section>
   <div class="top">
-    <a class="back" href="#/accueil"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Accueil</a>
-    <a class="gear" href="#/profil/reglages" aria-label="Réglages et sauvegarde">
+    <a class="back" href="#/accueil"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>{t('profil.accueil')}</a>
+    <a class="gear" href="#/profil/reglages" aria-label={t('profil.reglagesAria')}>
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
     </a>
   </div>
 
   <div class="ph">
     <div class="cadre-p" class:cadre-brode={$look.cadre === 'brode'} class:cadre-dore={$look.cadre === 'dore'} class:cadre-vigne={$look.cadre === 'vigne'}><Cigogne humeur="fiere" taille={112} touchable /></div>
-    <h1>Léo</h1>
+    <h1>{t('profil.nom')}</h1>
     {#if $profile?.look?.titre}<span class="tit" lang="ro">« {$profile.look.titre} »</span>{/if}
     {#if $journey}
       <span class="rang">{palierLabel($journey.palier)}</span>
       {#if $journey.next}
         {@const n = $journey.next}
         <span class="bar" aria-hidden="true"><span style:width="{Math.round(n.ratio * 100)}%"></span></span>
-        <span class="muted small">Prochain palier : {n.canDo ? `${n.canDo.needed} « je peux » ${n.canDo.level} et ` : ''}{n.xp.needed.toLocaleString('fr-FR')} XP</span>
+        <span class="muted small">{t('profil.prochainPalier', { condition: n.canDo ? t('profil.prochainCondition', { n: n.canDo.needed, niveau: n.canDo.level }) : '', xp: n.xp.needed.toLocaleString(localeOf()) })}</span>
       {:else}
-        <span class="muted small">Dernier palier atteint</span>
+        <span class="muted small">{t('profil.dernierPalier')}</span>
       {/if}
     {/if}
   </div>
 
   {#if $xp}
     <div class="nums">
-      <a href="#/profil/calendrier" aria-label="Série de {$xp.streak.streak} jours, record {$xp.streak.record}, {gels} gel{s(gels)} : ouvrir le calendrier">
-        <b>{$xp.streak.streak} j</b><span>série</span>
-        <span class="sub">record {$xp.streak.record}{#if gels} · <span style:color={GIVRE} data-gel role="button" tabindex="0">{gels} gel{s(gels)}</span>{/if}</span>
+      <a href="#/profil/calendrier" aria-label={t('profil.serieAria', { jours: $xp.streak.streak, record: $xp.streak.record, n: gels })}>
+        <b>{t('profil.jours', { n: $xp.streak.streak })}</b><span>{t('profil.serie')}</span>
+        <span class="sub">{t('profil.record', { n: $xp.streak.record })}{#if gels} · <span style:color={GIVRE} data-gel role="button" tabindex="0">{t('profil.gels', { n: gels })}</span>{/if}</span>
       </a>
-      <div><b>{$xp.total.toLocaleString('fr-FR')}</b><span>XP</span></div>
+      <div><b>{$xp.total.toLocaleString(localeOf())}</b><span>{t('profil.xp')}</span></div>
       {#if hub}
-        <a href="#/reviser/cartes" onclick={openSeenWords} aria-label="{hub.seen} mots vus, dont {hub.mastered} maîtrisés : voir la liste">
-          <b>{hub.seen}</b><span>mots vus</span><span class="sub">{hub.mastered} maîtrisé{s(hub.mastered)}</span>
+        <a href="#/reviser/cartes" onclick={openSeenWords} aria-label={t('profil.motsVusAria', { vus: hub.seen, maitrises: hub.mastered })}>
+          <b>{hub.seen}</b><span>{t('profil.motsVus')}</span><span class="sub">{t('profil.maitrises', { n: hub.mastered })}</span>
         </a>
       {/if}
     </div>
   {/if}
 
-  <h2>Mon carnet</h2>
-  <nav class="card list" aria-label="Mon carnet">
-    <a href="#/profil/stats"><span class="gi"><PixIco name="stats" size={30} /></span><span class="grow"><b>Statistiques</b><span>Révisions, rétention, mots par état</span></span>{@render chevron()}</a>
-    <a href="#/profil/cecr"><span class="gi"><Icone objet={{ icone: 'titre' }} size={30} /></span><span class="grow"><b>Objectifs CECR</b><span>{hub ? `${hub.cando.done} sur ${hub.cando.total} « je peux » en ${hub.level}` : 'Ce que je sais faire'}</span></span>{@render chevron()}</a>
-    <a href="#/profil/erreurs"><span class="gi"><PixIco name="err" size={30} /></span><span class="grow"><b>Journal d’erreurs</b><span>{hub ? (hub.errorPoints ? `${hub.errorPoints} point${s(hub.errorPoints)} à retravailler` : 'Rien à retravailler sur 30 jours') : 'Erreurs, par point'}</span></span>{@render chevron()}</a>
-    <a href="#/profil/succes"><span class="gi"><PixIco name="med" size={30} /></span><span class="grow"><b>Succès</b><span>Badges brodés, bronze, argent, or</span></span>{@render chevron()}</a>
-    <a href="#/profil/records"><span class="gi"><PixIco name="rec" size={30} /></span><span class="grow"><b>Mes records</b><span>Ton fantôme, par exercice</span></span>{@render chevron()}</a>
-    <a href="#/profil/carnet"><span class="gi"><img class="px" src={allySprite('bunica')} alt="" width="24" height="26" /></span><span class="grow"><b>Carnet de famille</b><span>{$journey ? `${$journey.met.length} allié${s($journey.met.length)} sur ${ALLIES.size}` : 'Les gens rencontrés en route'}</span></span>{@render chevron()}</a>
-    <a href="#/profil/fetes"><span class="gi"><Icone objet={{ icone: 'martisor' }} size={30} /></span><span class="grow"><b>Fêtes</b><span>Calendrier et souvenirs</span></span>{@render chevron()}</a>
-    <a href="#/profil/album"><span class="gi"><img class="px" src={skinIcon('craciun:potion')} alt="" width="24" height="24" /></span><span class="grow"><b>Album des fêtes</b><span>Skins de fête portés et à gagner</span></span>{@render chevron()}</a>
-    <a href="#/profil/coeurs"><span class="gi"><img class="px" src={objetIcon('coeur')} alt="" width="22" height="22" /></span><span class="grow"><b>Cœurs et objets</b><span>{$heartsLive ? `${$heartsLive.count} cœur${s($heartsLive.count)} sur 5${$heartsLive.nextAt ? ` · +1 à ${hhmm($heartsLive.nextAt)}` : ''}` : 'Ton sac'}</span></span>{@render chevron()}</a>
-    <button onclick={() => (leiOpen = true)} aria-haspopup="dialog"><span class="gi"><Leu size={22} /></span><span class="grow"><b>Mes lei</b><span>{($lei ?? 0).toLocaleString('fr-FR')} lei · comment en gagner</span></span>{@render chevron()}</button>
+  <h2>{t('profil.carnet')}</h2>
+  <nav class="card list" aria-label={t('profil.carnet')}>
+    <a href="#/profil/stats"><span class="gi"><PixIco name="stats" size={30} /></span><span class="grow"><b>{t('profil.stats.titre')}</b><span>{t('profil.stats.sous')}</span></span>{@render chevron()}</a>
+    <a href="#/profil/cecr"><span class="gi"><Icone objet={{ icone: 'titre' }} size={30} /></span><span class="grow"><b>{t('profil.cecr.titre')}</b><span>{hub ? t('profil.cecr.sous', { done: hub.cando.done, total: hub.cando.total, niveau: hub.level }) : t('profil.cecr.sousVide')}</span></span>{@render chevron()}</a>
+    <a href="#/profil/erreurs"><span class="gi"><PixIco name="err" size={30} /></span><span class="grow"><b>{t('profil.erreurs.titre')}</b><span>{hub ? (hub.errorPoints ? t('profil.erreurs.sous', { n: hub.errorPoints }) : t('profil.erreurs.rien')) : t('profil.erreurs.sousVide')}</span></span>{@render chevron()}</a>
+    <a href="#/profil/succes"><span class="gi"><PixIco name="med" size={30} /></span><span class="grow"><b>{t('profil.succes.titre')}</b><span>{t('profil.succes.sous')}</span></span>{@render chevron()}</a>
+    <a href="#/profil/records"><span class="gi"><PixIco name="rec" size={30} /></span><span class="grow"><b>{t('profil.records.titre')}</b><span>{t('profil.records.sous')}</span></span>{@render chevron()}</a>
+    <a href="#/profil/carnet"><span class="gi"><img class="px" src={allySprite('bunica')} alt="" width="24" height="26" /></span><span class="grow"><b>{t('profil.famille.titre')}</b><span>{$journey ? t('profil.famille.sous', { n: $journey.met.length, total: ALLIES.size }) : t('profil.famille.sousVide')}</span></span>{@render chevron()}</a>
+    <a href="#/profil/fetes"><span class="gi"><Icone objet={{ icone: 'martisor' }} size={30} /></span><span class="grow"><b>{t('profil.fetes.titre')}</b><span>{t('profil.fetes.sous')}</span></span>{@render chevron()}</a>
+    <a href="#/profil/album"><span class="gi"><img class="px" src={skinIcon('craciun:potion')} alt="" width="24" height="24" /></span><span class="grow"><b>{t('profil.album.titre')}</b><span>{t('profil.album.sous')}</span></span>{@render chevron()}</a>
+    <a href="#/profil/coeurs"><span class="gi"><img class="px" src={objetIcon('coeur')} alt="" width="22" height="22" /></span><span class="grow"><b>{t('profil.coeurs.titre')}</b><span>{$heartsLive ? `${t('profil.coeurs.sous', { n: $heartsLive.count })}${$heartsLive.nextAt ? t('profil.coeurs.prochain', { heure: hhmm($heartsLive.nextAt) }) : ''}` : t('profil.coeurs.sousVide')}</span></span>{@render chevron()}</a>
+    <button onclick={() => (leiOpen = true)} aria-haspopup="dialog"><span class="gi"><Leu size={22} /></span><span class="grow"><b>{t('profil.lei.titre')}</b><span>{t('profil.lei.sous', { n: ($lei ?? 0).toLocaleString(localeOf()) })}</span></span>{@render chevron()}</button>
   </nav>
 
   <BoutiqueVestiaire />
   <Etagere />
 
   <a class="card reg" href="#/profil/reglages">
-    <span class="gi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></span><span class="grow"><b>Réglages et sauvegarde</b><span>Objectif, sons, rappels, export</span></span>{@render chevron()}
+    <span class="gi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></span><span class="grow"><b>{t('profil.reglages.titre')}</b><span>{t('profil.reglages.sous')}</span></span>{@render chevron()}
   </a>
 </section>
 

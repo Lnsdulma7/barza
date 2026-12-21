@@ -14,11 +14,8 @@ const DAY = 86_400_000
 // ————— Périodes —————
 
 export type Period = '7j' | '30j' | 'tout'
-export const PERIODS: { id: Period; label: string }[] = [
-  { id: '7j', label: '7 jours' },
-  { id: '30j', label: '30 jours' },
-  { id: 'tout', label: 'Tout' },
-]
+/** Périodes proposées, dans l'ordre d'affichage (leurs libellés : `periodOptions()` dans i18n/helpers). */
+export const PERIOD_IDS: Period[] = ['7j', '30j', 'tout']
 
 /** Début de la période (minuit local), ou undefined pour « Tout ». */
 export function periodStart(period: Period, now: Date): Date | undefined {
@@ -326,12 +323,6 @@ export function groupErrors(attempts: AttemptLike[], items: Map<string, CardItem
 // ————— M2 · Objectifs CECR —————
 
 export type CanDoSkill = 'conversation' | 'ecoute' | 'lecture' | 'ecrit'
-export const SKILL_LABELS: Record<CanDoSkill, string> = {
-  conversation: 'Conversation',
-  ecoute: 'Compréhension orale',
-  lecture: 'Lecture',
-  ecrit: 'Écrit',
-}
 export const SKILL_ORDER: CanDoSkill[] = ['conversation', 'ecoute', 'lecture', 'ecrit']
 
 /** Critère mesurable : part des mots d'un thème maîtrisés (intervalle ≥ 21 jours). */
@@ -365,10 +356,6 @@ export function themeMastery(theme: string, items: Map<string, CardItem>, cards:
 
 export function criterionMet(c: CanDoCriterion, items: Map<string, CardItem>, cards: StoredCard[], now: Date): boolean {
   return themeMastery(c.theme, items, cards, now) >= c.ratio
-}
-
-export function criterionLabel(c: CanDoCriterion): string {
-  return `${Math.round(c.ratio * 100)} % des mots « ${themeLabel(c.theme)} » maîtrisés`
 }
 
 /**

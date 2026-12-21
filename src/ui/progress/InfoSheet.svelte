@@ -3,6 +3,7 @@
   // les cases des Statistiques (et la case « rétention » du Profil).
   import { onMount } from 'svelte'
   import { pct, type StateCounts } from '../../engine/progress'
+  import { t } from '../../i18n'
   import { openSeenWords } from '../cards-filter.svelte'
 
   type Props =
@@ -18,44 +19,43 @@
     return () => removeEventListener('keydown', esc)
   })
   const total = (s: StateCounts) => s.nouvelles + s.enCours + s.maitrisees
-  const plural = (n: number, w: string) => `${n} ${w}${n > 1 ? 's' : ''}`
 </script>
 
 <div class="scrim" role="presentation" onclick={props.onclose}></div>
 <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="info-title">
   <div class="handle" aria-hidden="true"></div>
   {#if props.kind === 'retention'}
-    <h1 id="info-title">Rétention</h1>
+    <h1 id="info-title">{t('infoSheet.retention')}</h1>
     <div class="big-row">
       <span class="big">{pct(props.value)}</span>
-      <span class="muted s13">{props.periodLabel} · {props.reviewed
-        ? `${plural(props.reviewed, 'carte')} arrivée${props.reviewed > 1 ? 's' : ''} à échéance, ${props.recalled} retrouvée${props.recalled > 1 ? 's' : ''}`
-        : 'pas encore de carte arrivée à échéance'}</span>
+      <span class="muted s13">{t('infoSheet.retentionResume', { periode: props.periodLabel, detail: props.reviewed
+        ? `${t('infoSheet.arrivees', { n: props.reviewed })}, ${t('infoSheet.retrouvees', { n: props.recalled })}`
+        : t('infoSheet.retentionVide') })}</span>
     </div>
-    <p><b>C’est quoi ?</b> Parmi les cartes que tu connaissais déjà et qui revenaient à leur date prévue, la part que tu as retrouvée (Difficile, Bien ou Facile) plutôt que ratée (À revoir). Les nouvelles cartes et les quiz n’entrent pas dans ce chiffre.</p>
-    <p><b>À quoi ça sert ?</b> C’est le vrai thermomètre de ta mémoire à long terme. Barza règle les intervalles pour viser <b>90 %</b> : assez haut pour que tu retiennes, assez bas pour ne pas te faire réviser trop souvent.</p>
+    <p><b>{t('infoSheet.cestQuoiTitre')}</b> {t('infoSheet.cestQuoi')}</p>
+    <p><b>{t('infoSheet.aQuoiTitre')}</b> {t('infoSheet.aQuoiAvant')}<b>{t('infoSheet.aQuoiPct')}</b>{t('infoSheet.aQuoiApres')}</p>
     <div class="scale">
-      <span><b class="ok">85 à 95 %</b> · tout va bien</span>
-      <span><b class="ocre">Moins de 80 %</b> · trop de nouveaux mots d’un coup, ou des cartes mal formulées (va voir les points faibles)</span>
-      <span><b class="givre">Près de 100 %</b> · normal au début ; sur la durée, tu pourrais prendre plus de nouveaux mots</span>
+      <span><b class="ok">{t('infoSheet.echelleBien')}</b>{t('infoSheet.echelleBienTexte')}</span>
+      <span><b class="ocre">{t('infoSheet.echelleBas')}</b>{t('infoSheet.echelleBasTexte')}</span>
+      <span><b class="givre">{t('infoSheet.echelleHaut')}</b>{t('infoSheet.echelleHautTexte')}</span>
     </div>
-    <p class="muted s12">Avec peu de cartes, le chiffre bouge beaucoup : il devient fiable après une centaine de révisions.</p>
+    <p class="muted s12">{t('infoSheet.peuDeCartes')}</p>
   {:else}
-    <h1 id="info-title">Mots par état</h1>
-    <p>Chaque mot de tes packs passe par trois étapes. La barre montre où en sont tes {plural(total(props.states), 'mot')}.</p>
+    <h1 id="info-title">{t('infoSheet.etatsTitre')}</h1>
+    <p>{t('infoSheet.etatsIntro', { mots: t('infoSheet.mots', { n: total(props.states) }) })}</p>
     <div class="rows">
-      <div class="r"><i class="sw s-new"></i><span class="r-t"><span class="r-h"><b>Pas encore vus</b><b>{props.states.nouvelles}</b></span>
-        <span class="muted s13">Jamais révisés. Ils arrivent peu à peu dans tes révisions, au rythme des nouveaux mots du jour.</span></span></div>
-      <div class="r"><i class="sw s-mid"></i><span class="r-t"><span class="r-h"><b>En cours</b><b>{props.states.enCours}</b></span>
-        <span class="muted s13">Déjà vus, encore fragiles : ils reviennent souvent, à quelques jours d’intervalle.</span></span></div>
-      <div class="r"><i class="sw s-done"></i><span class="r-t"><span class="r-h"><b>Maîtrisés</b><b>{props.states.maitrisees}</b></span>
-        <span class="muted s13">Ta mémoire les tient au moins 3 semaines (intervalle de 21 jours ou plus). Ils reviennent rarement.</span></span></div>
+      <div class="r"><i class="sw s-new"></i><span class="r-t"><span class="r-h"><b>{t('infoSheet.pasVus')}</b><b>{props.states.nouvelles}</b></span>
+        <span class="muted s13">{t('infoSheet.pasVusTexte')}</span></span></div>
+      <div class="r"><i class="sw s-mid"></i><span class="r-t"><span class="r-h"><b>{t('infoSheet.enCours')}</b><b>{props.states.enCours}</b></span>
+        <span class="muted s13">{t('infoSheet.enCoursTexte')}</span></span></div>
+      <div class="r"><i class="sw s-done"></i><span class="r-t"><span class="r-h"><b>{t('infoSheet.maitrises')}</b><b>{props.states.maitrisees}</b></span>
+        <span class="muted s13">{t('infoSheet.maitrisesTexte')}</span></span></div>
     </div>
-    <p class="muted s13">{props.states.suspendues ? `Les ${props.states.suspendues} mots suspendus ne sont pas comptés.` : 'Les mots suspendus ne sont pas comptés.'} Un mot maîtrisé raté redevient « en cours ».</p>
-    <a class="link" href="#/reviser/cartes" onclick={openSeenWords}>Voir les mots déjà vus dans Mes cartes
+    <p class="muted s13">{props.states.suspendues ? t('infoSheet.suspendus', { n: props.states.suspendues }) : t('infoSheet.suspendusAucun')}{t('infoSheet.redevient')}</p>
+    <a class="link" href="#/reviser/cartes" onclick={openSeenWords}>{t('infoSheet.voirMots')}
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
   {/if}
-  <button class="btn secondary block" bind:this={btn} onclick={props.onclose}>Compris</button>
+  <button class="btn secondary block" bind:this={btn} onclick={props.onclose}>{t('infoSheet.compris')}</button>
 </div>
 
 <style>
