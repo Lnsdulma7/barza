@@ -6,7 +6,7 @@
   // Venu de l'accueil (cœur, boutique, vestiaire, fêtes) : le retour ramène là, pas au Profil.
   let origin = $derived(backOrigin())
   let href = $derived(back || origin || '#/profil')
-  let label = $derived(over === 'Profil' && !back && origin ? (origin === '#/accueil' ? 'Accueil' : 'Retour') : over)
+  let label = $derived(over === t('voyage.profil') && !back && origin ? (origin === '#/accueil' ? t('nav.accueil') : t('commun.retour')) : over)
 </script>
 
 <div class="head">

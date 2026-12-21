@@ -26,7 +26,7 @@ export const updatePrompt = {
 export const album = {
   over: 'Profile',
   titre: 'Holiday album',
-  intro: 'The skins you wore to the end: {portes} out of {total}. Each holiday passed gives 3 skins, and the same holiday gives them again the next year.',
+  intro: 'The skins you wore to the end: {portes} out of {total}. Each holiday completed gives 3 skins, and the same holiday gives them again the next year.',
   aGagnerAlt: 'Skin to earn for {nom}',
   fini: 'worn {n} times · {annees}',
   porte: 'worn right now · {left} of {n}',
@@ -65,4 +65,31 @@ export const prochaineFete = {
 
 export const ouverture = {
   titre: 'Barza',
+}
+
+// Session titles and holiday menu texts built in the code.
+export const titresSeance = {
+  jourARevoir: 'Daily session · to review',
+  jourConjugaison: 'Daily session · conjugation',
+  quizDe: 'Quiz: {label}',
+  motsARevoir: 'words to review',
+  quizFete: '{nom} quiz',
+}
+
+export const menuFete = {
+  motsDeLaFete: 'The words of the holiday',
+  apprendre: 'Learn',
+  grammaireDeFete: 'Holiday grammar',
+  quizDeFete: 'Holiday quiz',
+  fiche: 'Culture page + 12 exercises',
+  quizSous: '10 questions · half holiday, half reviews',
+  motsDe: '{nom} words',
+  quizCourt: 'holiday quiz',
+}
+
+export const modesConj = {
+  tableau: { label: 'Table', sub: '6 persons' },
+  sprint: { label: 'Sprint', sub: '60 seconds' },
+  roulette: { label: 'Roulette', sub: 'at random' },
+  choix: { label: 'Tense choice', sub: 'in context' },
 }

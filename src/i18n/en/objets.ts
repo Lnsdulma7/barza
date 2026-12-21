@@ -8,7 +8,7 @@ export const coffre = {
       etape: '{ville} stage reached',
       serie: { one: '{n}-day streak', other: '{n}-day streak' },
       jour: 'Streak day {n}',
-      fete: '{fete} passed',
+      fete: '{fete} completed',
     },
   },
   fermer: 'Close',

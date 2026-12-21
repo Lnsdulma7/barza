@@ -26,7 +26,7 @@ export const catalogue = {
 }
 
 export const tenues = {
-  lilia: { nom: 'Lilia’s festive ie', desc: 'Dark sleeves embroidered in red and ochre, for holiday days.' },
+  lilia: { nom: 'Lilia’s festive blouse (ie)', desc: 'Dark sleeves embroidered in red and ochre, for holiday days.' },
   nicu: { nom: 'Nicu’s căciulă', desc: 'Black lambskin hat instead of his grey cap.' },
   bunica: { nom: 'Bunica’s festive apron', desc: 'Embroidered red apron, the Sunday one.' },
 }

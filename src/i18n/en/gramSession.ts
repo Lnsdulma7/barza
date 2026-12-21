@@ -3,7 +3,7 @@ export const gramSession = {
   preparation: 'Preparing the exercises…',
   vide: { titre: 'No exercise', texte: 'This lesson has no exercises yet.' },
   fin: {
-    rappel: 'Recall finished',
+    rappel: 'Refresher finished',
     acquise: 'Lesson mastered',
     terminee: 'Lesson finished',
     reussites: { one: '{n} correct out of {total} on the first try', other: '{n} correct out of {total} on the first try' },
@@ -27,7 +27,7 @@ export const gramSession = {
   quitterLabel: 'Quit the exercises',
   vieBoss: '{nom}’s health: {reste} of {vie}',
   erreursBoss: 'Mistakes',
-  rappel: 'Recall',
+  rappel: 'Refresher',
   lecon: 'Lesson',
   deuxiemeEssai: 'second try',
   bienVu: 'Well spotted!',

@@ -58,7 +58,7 @@ export const gelInfo = {
   ajouter: 'Add a freeze',
   geler: 'Freeze my streak',
   prix: '{label} · {price} lei',
-  ilManque: 'You’re missing {n} lei.',
+  ilManque: 'You need {n} more lei.',
   dejaReserve: 'Freeze already in reserve',
   dejaAchete: 'You already have one bought: it’s waiting for you.',
   fermer: 'Close',

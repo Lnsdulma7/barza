@@ -68,13 +68,13 @@ export const sac = {
 export const plusDeCoeurs = {
   gardee: {
     quiz: 'Your quiz is saved at question {n}. Win back hearts to finish it.',
-    rappel: 'Your recall is saved at question {n}. Win back hearts to finish it.',
+    rappel: 'Your refresher is saved at question {n}. Win back hearts to finish it.',
     lecon: 'Your lesson is saved at question {n}. Win back hearts to finish it.',
   },
   continuer: 'Win back hearts to continue.',
   titre: 'No more hearts',
   quiz: 'Recovery quiz',
-  regles: '{questions} questions drawn from your frequent mistakes, {fautes} mistake allowed. Passed: +{gain} hearts.',
+  regles: '{questions} questions drawn from your frequent mistakes. Allowed mistakes: {fautes}. Passed: +{gain} hearts.',
   essai: 'Only one try per day',
   plume: 'Use a feather · +{n}',
   lancer: 'Start the recovery',

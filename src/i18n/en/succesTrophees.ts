@@ -13,7 +13,7 @@ export const succesMoteur = {
   boss: { nom: 'Boss hunter', mesure1: 'boss defeated', mesure: 'bosses defeated', aide: 'Every boss beaten at least once.' },
   carnet: { nom: 'Address book', mesure1: 'ally met', mesure: 'allies met', aide: 'The allies met along the way (family notebook).' },
   parfait: { nom: 'Perfect grade', mesure1: 'S+ grade', mesure: 'S+ grades', aide: 'An exercise ending with an S+: no mistakes and a good pace.' },
-  combo: { nom: 'Streak of hits', mesure1: 'correct answer in a row (record)', mesure: 'correct answers in a row (record)', aide: 'Your best combo of correct answers.' },
+  combo: { nom: 'Hit chain', mesure1: 'correct answer in a row (record)', mesure: 'correct answers in a row (record)', aide: 'Your best combo of correct answers.' },
   fantome: { nom: 'Stronger than the ghost', mesure1: 'record beaten', mesure: 'records beaten', aide: 'Every time you beat your ghost (your record on that exercise type).' },
   vulpita: { nom: 'Vulpița’s friend', mesure1: 'game of the day won', mesure: 'games of the day won', aide: 'The days you win the game of the day.' },
   familleSerie: 'Consistency',
@@ -42,13 +42,13 @@ export const tropheesMoteur = {
   chasse: { nom: 'Hunting board', mesure: 'different mini bosses defeated', aide: 'Have beaten each of the 16 mini bosses at least once.' },
   cle: { nom: 'The keys of the towns', mesure: 'towns freed', aide: 'A town is freed when its super boss and all its Learn bosses are defeated.' },
   nid: { nom: 'The nest found again', mesure: 'reunions', aide: 'A unique gold piece: the reunion with Cocostârc in Ungheni.' },
-  fetes: { nom: 'The full calendar', mesure: 'holidays passed in the year', aide: 'Holidays passed (70% on the first try) in the same year. The best one counts.' },
+  fetes: { nom: 'The full calendar', mesure: 'holidays completed in the year', aide: 'Holidays completed (70% on the first try) in the same year. The best one counts.' },
   vendange: 'Grape harvest',
   marche: 'Market',
-  drum: 'The drum',
-  placinte: 'Bunica’s plăcinte',
-  cosuri: 'Tania’s baskets',
-  hora: 'Hora of the pairs',
+  drum: 'La drum',
+  placinte: 'Plăcintele Bunicii',
+  cosuri: 'Coșurile Tanei',
+  hora: 'Hora perechilor',
 }
 
 export const exploitMoteur = {

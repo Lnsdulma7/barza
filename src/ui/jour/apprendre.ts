@@ -1,6 +1,7 @@
 // « Apprendre » d'Aujourd'hui (demande de Léo, 2026-12-11) : un clic lance directement un exercice de grammaire,
 // puis un de conjugaison, sans passer par l'onglet Apprendre. Le fil est gardé le temps de l'onglet (sessionStorage)
 // pour enchaîner grammaire → conjugaison → accueil.
+import { t } from '../../i18n'
 import { loadGrammarContext } from '../../db/grammar-data'
 import { recommendLesson } from '../../engine/grammar'
 import { loadConjContext } from '../../db/conj-data'
@@ -53,14 +54,14 @@ export async function startConjTableaux() {
   const c = await loadConjContext()
   const due = duePairs([...c.skills.values()], new Date())
   if (due.length) {
-    conjSession.current = { mode: 'tableau', title: 'Session du jour · à revoir', verbIds: [], tenses: [], length: Math.min(CONJ_TABLES, due.length), pairs: due.slice(0, CONJ_TABLES) }
+    conjSession.current = { mode: 'tableau', title: t('titresSeance.jourARevoir'), verbIds: [], tenses: [], length: Math.min(CONJ_TABLES, due.length), pairs: due.slice(0, CONJ_TABLES) }
   } else {
     const verbs = filterVerbs(c.verbs, 'frequents')
     if (!verbs.length) {
       endFlow()
       return go('apprendre', 'conjugaisons')
     }
-    conjSession.current = { mode: 'tableau', title: 'Session du jour · conjugaison', verbIds: verbs.map((v) => v.id), tenses: CONJ_TENSES, length: CONJ_TABLES }
+    conjSession.current = { mode: 'tableau', title: t('titresSeance.jourConjugaison'), verbIds: verbs.map((v) => v.id), tenses: CONJ_TENSES, length: CONJ_TABLES }
   }
   go('apprendre', 'conjugaisons/session')
 }

@@ -19,6 +19,12 @@
   import { changeUiLang } from '../../i18n/ui-lang'
   import { getUiLang, UI_LANGS, type LangCode } from '../../engine/langs'
 
+  let langChanging = $state(false)
+  async function switchLang(lang: LangCode) {
+    langChanging = true
+    try { await changeUiLang(lang) } catch { langChanging = false }
+  }
+
   const settings = liveQuery(() => db.settings.get('me'))
   const profile = liveQuery(() => db.profile.get('me'))
   let goal = $derived(goalXp({ ...DEFAULT_PROFILE, ...($profile ?? {}) }))
@@ -95,9 +101,10 @@
 
   <div class="card group">
     <label class="row vol"><span>{t('reglages.langue')}</span>
-      <select value={getUiLang()} aria-label={t('reglages.langueAria')} onchange={(e) => changeUiLang(e.currentTarget.value as LangCode)}>
+      <select value={getUiLang()} disabled={langChanging} aria-label={t('reglages.langueAria')} onchange={(e) => switchLang(e.currentTarget.value as LangCode)}>
         {#each UI_LANGS as l}<option value={l.code} lang={l.code}>{l.name}</option>{/each}
       </select></label>
+    {#if langChanging}<p class="note" role="status">{t('reglages.langueChange')}</p>{/if}
     <button class="row" onclick={() => (goalOpen = true)} aria-haspopup="dialog">
       <span>{t('reglages.objectif')}</span><span class="val">{t('reglages.objectifVal', { n: goal })}
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span>

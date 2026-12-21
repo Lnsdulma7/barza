@@ -68,3 +68,30 @@ export const prochaineFete = {
 export const ouverture = {
   titre: 'Barza',
 } as const
+
+// Titres de séances et textes du menu de fête construits dans le code (ui/jour/apprendre.ts, ui/suggestions/lancer.ts, ui/conj/state.svelte.ts, Accueil).
+export const titresSeance = {
+  jourARevoir: 'Session du jour · à revoir',
+  jourConjugaison: 'Session du jour · conjugaison',
+  quizDe: 'Quiz : {label}',
+  motsARevoir: 'mots à revoir',
+  quizFete: 'Quiz de {nom}',
+} as const
+
+export const menuFete = {
+  motsDeLaFete: 'Les mots de la fête',
+  apprendre: 'Apprendre',
+  grammaireDeFete: 'Grammaire de fête',
+  quizDeFete: 'Quiz de fête',
+  fiche: 'Fiche culture + 12 exercices',
+  quizSous: '10 questions · moitié fête, moitié révisions',
+  motsDe: 'mots de {nom}',
+  quizCourt: 'quiz de fête',
+} as const
+
+export const modesConj = {
+  tableau: { label: 'Tableau', sub: '6 personnes' },
+  sprint: { label: 'Sprint', sub: '60 secondes' },
+  roulette: { label: 'Roulette', sub: 'au hasard' },
+  choix: { label: 'Choix du temps', sub: 'en contexte' },
+} as const

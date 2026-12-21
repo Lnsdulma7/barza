@@ -26,7 +26,7 @@ export const erreursMoteur = {
 }
 
 export const cartesMoteur = {
-  aRevoir: 'Again',
+  aRevoir: 'To review',
   enCours: 'In progress',
   maitrisee: 'Mastered',
   pointFaible: 'Weak spot',

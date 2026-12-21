@@ -19,7 +19,7 @@ export const genre = { m: 'masculine', f: 'feminine', n: 'neuter' }
 export const formes = {
   sg: 'sing.', sgDef: 'definite', pl: 'plural', plDef: 'def. plural',
   f: 'fem.', mPl: 'masc. pl.', fPl: 'fem. pl.',
-  prez1sg: 'I', prez3sg: 'he/she', participiu: 'participle',
+  prez1sg: 'eu', prez3sg: 'el/ea', participiu: 'participle',
 }
 
 export const session = {

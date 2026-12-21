@@ -31,7 +31,7 @@ export const accueil = {
     essaisUtilises: 'Today’s recovery quiz has been used.',
     garde: {
       quiz: 'Your quiz is saved at question {question}.',
-      rappel: 'Your recall is saved at question {question}.',
+      rappel: 'Your refresher is saved at question {question}.',
       lecon: 'Your lesson is saved at question {question}.',
     },
     plume: 'Use a feather · +{n} hearts',
@@ -44,7 +44,7 @@ export const accueil = {
     gratuites: 'Reviews never cost a heart',
   },
   reprendre: {
-    titre: { quiz: 'Resume your quiz', rappel: 'Resume your recall', lecon: 'Resume your lesson' },
+    titre: { quiz: 'Resume your quiz', rappel: 'Resume your refresher', lecon: 'Resume your lesson' },
     garde: {
       quiz: 'saved at question {question}',
       rappel: 'saved at question {question}',

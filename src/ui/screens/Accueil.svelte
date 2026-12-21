@@ -210,10 +210,10 @@
     return {
       icone: feteIcon(f.icone),
       vars: `--fc1:${cols[0]};--fc1d:${dark(cols[0], 0.3)};--fc2:${cols[1]};--fc3:${cols[2]}`,
-      k: ['Les mots de la fête', gramDone || !gram ? 'Apprendre' : 'Grammaire de fête', 'Quiz de fête'],
-      t: [nom, !gramDone && gram ? gram.titre : undefined, `Quiz de ${nom}`],
-      s: ['Fiche culture + 12 exercices', !gramDone && gram ? `« ${gram.ro} »` : undefined, '10 questions · moitié fête, moitié révisions'],
-      short: [`mots de ${nom}`, undefined, 'quiz de fête'],
+      k: [t('menuFete.motsDeLaFete'), gramDone || !gram ? t('menuFete.apprendre') : t('menuFete.grammaireDeFete'), t('menuFete.quizDeFete')],
+      t: [nom, !gramDone && gram ? gram.titre : undefined, t('titresSeance.quizFete', { nom })],
+      s: [t('menuFete.fiche'), !gramDone && gram ? `« ${gram.ro} »` : undefined, t('menuFete.quizSous')],
+      short: [t('menuFete.motsDe', { nom }), undefined, t('menuFete.quizCourt')],
     }
   })
   function startApprendreOuFete() {
@@ -223,7 +223,7 @@
   function startQuiz() {
     if (menu) {
       const pool = feteItems(menu.fete)
-      practice.current = { title: `Quiz de ${menu.fete.ro}`, itemIds: [], kinds: [], pool, chemin: true }
+      practice.current = { title: t('titresSeance.quizFete', { nom: menu.fete.ro }), itemIds: [], kinds: [], pool, chemin: true }
     }
     go('reviser', 'quiz')
   }
