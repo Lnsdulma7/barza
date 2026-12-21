@@ -7,6 +7,7 @@
 // Les règles d'ouverture ne changent pas : ville = XP de l'étape ET super boss de la précédente (openStageIndex),
 // super boss = XP de la ville suivante. Les boss d'Apprendre ne bloquent rien : le chemin les propose dans l'ordre.
 import { stageIndex, type Stage } from './journey'
+import { tx } from './langs'
 import { bossAchievement } from './boss'
 import { openStageIndex, superBossAchievement, type QueteCity, type QueteFile } from './quete'
 
@@ -83,12 +84,12 @@ export function buildPath(i: PathInput): PathModel {
       const state: PathState = chests.has(chestKey) ? 'open' : ach.has(`etape:${stage.id}`) ? 'done' : 'locked'
       nodes.push({ kind: 'coffre', key: `${stage.id}:coffre`, title: `Coffre de ${stage.name}`, sub: 'Cadeau d’arrivée dans la ville', state: lock(state), chestKey, route: `profil/coffre/${encodeURIComponent(chestKey)}` })
     }
-    nodes.push({ kind: 'culture', key: `${stage.id}:culture`, title: stage.culture.title, sub: `Fiche culture · ${stage.culture.sub}`, state: lock('soon') })
-    nodes.push(boss('bossA', stage.boss.id, stage.boss.name, stage.boss.topic))
-    nodes.push(boss('bossB', city.apprendreBoss.id, city.apprendreBoss.name, city.apprendreBoss.topic.replace(/^[^·]*·\s*/, '')))
+    nodes.push({ kind: 'culture', key: `${stage.id}:culture`, title: tx(stage.culture.title), sub: `Fiche culture · ${tx(stage.culture.sub)}`, state: lock('soon') })
+    nodes.push(boss('bossA', stage.boss.id, stage.boss.name, tx(stage.boss.topic)))
+    nodes.push(boss('bossB', city.apprendreBoss.id, city.apprendreBoss.name, tx(city.apprendreBoss.topic).replace(/^[^·]*·\s*/, '')))
     const sb = city.superBoss
     const sbState: PathState = beaten.has(sb.id) ? 'done' : k === last || reached > k ? 'open' : 'locked'
-    nodes.push({ kind: 'super', key: `${stage.id}:super`, title: sb.name, sub: `Super boss · ${sb.place}`, state: lock(sbState), bossId: sb.id, route: `accueil/superboss/${sb.id}`, thr: next?.xp })
+    nodes.push({ kind: 'super', key: `${stage.id}:super`, title: sb.name, sub: `Super boss · ${tx(sb.place)}`, state: lock(sbState), bossId: sb.id, route: `accueil/superboss/${sb.id}`, thr: next?.xp })
     if (k === last) nodes.push({ kind: 'finale', key: `${stage.id}:finale`, title: 'Retrouvailles', sub: `${quete.story.brother} t’attend au bout du pont`, state: beaten.has(sb.id) ? 'open' : 'locked' })
     return { index: k, stage, city, open, nodes }
   })

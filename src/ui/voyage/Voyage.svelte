@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { tx } from '../../engine/langs'
   // A1 · Ta route, version « Sentier plié » (choisie par Léo le 2026-12-18, planche « Ta route en cheminement ») :
   // un chemin en S qui part de Chișinău en haut et descend ville après ville jusqu'à Ungheni, comme un chemin de
   // leçons. Chaque ville a sa bande de couleur collée en haut ; ses étapes sont en papier plié ; Barza se tient à
@@ -121,7 +122,7 @@
       {@const prev = model.cities[c.index - 1]}
       <div class="city" class:lk={!c.open} style="--c:{col}">
         <div class="band">
-          <span class="bt"><span class="et">Étape {c.index + 1} sur {STAGES.length} · {c.stage.tagline}</span><b>{c.stage.name}</b></span>
+          <span class="bt"><span class="et">Étape {c.index + 1} sur {STAGES.length} · {tx(c.stage.tagline)}</span><b>{c.stage.name}</b></span>
           {#if c.open}
             <a class="btn secondary pill" href="#/accueil/etape/{c.stage.id}">Voir</a>
           {:else}
@@ -175,7 +176,7 @@
                   {:else if n.kind === 'finale' && n.state === 'open'}
                     <span class="say"><Cigogne humeur="fiere" taille={40} /><span><span lang="ro" class="ro">« {QUETE.story.finale.ro} »</span><span class="fr">{QUETE.story.finale.fr}</span></span></span>
                   {/if}
-                  {#if n.kind === 'super'}<span class="ps">À gagner : {c.city.souvenir.title.toLowerCase()}{model.cities[c.index + 1] ? ` et la route de ${model.cities[c.index + 1].stage.name}` : ''}</span>{/if}
+                  {#if n.kind === 'super'}<span class="ps">À gagner : {tx(c.city.souvenir.title).toLowerCase()}{model.cities[c.index + 1] ? ` et la route de ${model.cities[c.index + 1].stage.name}` : ''}</span>{/if}
                   <span class="acts">
                     {#if n.kind === 'arrivee' && who}
                       <button class="btn secondary" onclick={() => speakAlly(who.id, c.stage.greeting.ro)}><SonIcone size={16} /> Écouter</button>
@@ -203,7 +204,7 @@
 
         {#if model.cities[c.index + 1]}
           {@const won = model.cities[c.index + 1].open}
-          <div class="gate" class:won><span class="ln"></span><span>{won ? `Souvenir trouvé : ${c.city.souvenir.title.toLowerCase()}` : `Ensuite : ${model.cities[c.index + 1].stage.name}`}</span><span class="ln"></span></div>
+          <div class="gate" class:won><span class="ln"></span><span>{won ? `Souvenir trouvé : ${tx(c.city.souvenir.title).toLowerCase()}` : `Ensuite : ${model.cities[c.index + 1].stage.name}`}</span><span class="ln"></span></div>
         {/if}
       </div>
     {/each}

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { tx } from '../../engine/langs'
   import SonIcone from '../SonIcone.svelte'
   // A2 · Étape du voyage (maquette A2-etape, lot 9) : l'allié qui t'accueille, le lieu, ce qui est débloqué.
   import SubHead from '../progress/SubHead.svelte'
@@ -23,7 +24,7 @@
       <div class="card hello">
         <img class="ally" src={allySprite(who.id, 'parle')} alt="{who.name} parle" width="88" height="94" />
         <div class="say">
-          <span class="who">{who.name} · {who.age}</span>
+          <span class="who">{who.name} · {tx(who.age)}</span>
           <span lang="ro" class="ro">{s.greeting.ro}</span>
           <span class="muted s13">{s.greeting.fr}</span>
           <button class="listen" onclick={() => speakAlly(who.id, s.greeting.ro)}>
@@ -31,7 +32,7 @@
           </button>
         </div>
       </div>
-      <p class="intro muted">{s.intro}</p>
+      <p class="intro muted">{tx(s.intro)}</p>
 
       <div class="card list">
         <span class="label">Débloqué à {s.name}</span>
@@ -41,17 +42,17 @@
         {/if}
         {#each s.allies as a (a)}
           <a class="row" href="#/profil/carnet/{a}"><span class="ico"><img src={iconUrl('carnet')} alt="" width="30" height="30" /></span>
-            <span class="r-t"><b>{k === 0 ? ALLIES.get(a)?.name : `${ALLIES.get(a)?.name.split(' ')[0]} dans ton carnet de famille`}</b><span class="muted s12">{k === 0 ? ALLIES.get(a)?.place : 'sa fiche et ses répliques'}</span></span><span class="tag ok">débloqué</span></a>
+            <span class="r-t"><b>{k === 0 ? ALLIES.get(a)?.name : `${ALLIES.get(a)?.name.split(' ')[0]} dans ton carnet de famille`}</b><span class="muted s12">{k === 0 ? tx(ALLIES.get(a)?.place) : 'sa fiche et ses répliques'}</span></span><span class="tag ok">débloqué</span></a>
         {/each}
         {#if s.boss.route}
           <a class="row" href="#/{s.boss.route}"><span class="ico"><img src={bossSprite(s.boss.id)} alt="" width="34" height="38" /></span>
-            <span class="r-t"><b>Boss : {s.boss.name}</b><span class="muted s12">{s.boss.topic}</span></span><span class="tag ok">ouvert</span></a>
+            <span class="r-t"><b>Boss : {s.boss.name}</b><span class="muted s12">{tx(s.boss.topic)}</span></span><span class="tag ok">ouvert</span></a>
         {:else}
           <div class="row"><span class="ico"><img src={bossSprite(s.boss.id)} alt="" width="34" height="38" /></span>
-            <span class="r-t"><b>Boss : {s.boss.name}</b><span class="muted s12">{s.boss.topic}</span></span><span class="tag">bientôt</span></div>
+            <span class="r-t"><b>Boss : {s.boss.name}</b><span class="muted s12">{tx(s.boss.topic)}</span></span><span class="tag">bientôt</span></div>
         {/if}
         <div class="row"><span class="ico"><img src={iconUrl(s.culture.icon)} alt="" width="30" height="30" /></span>
-          <span class="r-t"><b>{s.culture.title}</b><span class="muted s12">{s.culture.sub}</span></span><span class="tag">phase 5</span></div>
+          <span class="r-t"><b>{tx(s.culture.title)}</b><span class="muted s12">{tx(s.culture.sub)}</span></span><span class="tag">phase 5</span></div>
       </div>
     {/if}
   {:else}

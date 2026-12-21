@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.70.0 — 2026-12-21
+
+Storklang v1, étape 4 : le voyage, la quête et les scènes du jour passent au format 2 (rien ne change à l'écran).
+
+- Voyage (8 étapes, 6 alliés), quête (8 villes) et 4 fichiers de scènes rangent leurs textes explicatifs par langue : `{ "fr": "…" }` ; noms propres, titres de scènes roumains et répliques ro/fr restent tels quels
+- La note « MD » d'une réplique d'allié devient une variante régionale (`region`)
+- Le code lit ces textes par langue avec secours ; un test du convertisseur couvre les trois formats
+
 ## 0.69.0 — 2026-12-21
 
 Storklang v1, étape 3 : les fichiers de référence passent au format 2 (rien ne change à l'écran).

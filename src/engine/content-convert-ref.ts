@@ -35,3 +35,39 @@ export const convertFiches = (file: Json): Json =>
       }
     }
   })
+
+/** Variante régionale d'une réplique : `md: "…"` devient `region: { code: 'md', note: { fr } }`. */
+function regionOfLine(line: Json): void {
+  if (typeof line.md !== 'string') return
+  line.region = { code: 'md', note: { fr: line.md } }
+  delete line.md
+}
+
+/** Scènes de la session du jour : seul le lieu est un texte d'explication (les répliques sont des paires ro/fr). */
+export const convertScenes = (file: Json): Json =>
+  convertFile(file, (out) => (out.scenes as Json[]).forEach((s) => localize(s, ['where'])))
+
+/** Voyage : étapes (accroche, présentation, sujet du boss, culture) et fiches des alliés. */
+export const convertVoyage = (file: Json): Json =>
+  convertFile(file, (out) => {
+    for (const st of out.stages as Json[]) {
+      localize(st, ['tagline', 'intro'])
+      localize(st.boss, ['topic'])
+      localize(st.culture, ['title', 'sub'])
+    }
+    for (const a of out.allies as Json[]) {
+      localize(a, ['age', 'place', 'bio', 'register', 'grammar', 'themes'])
+      for (const l of a.lines as Json[]) regionOfLine(l)
+    }
+  })
+
+/** Quête : titre de l'histoire, lieu du super boss, sujet du boss d'Apprendre, souvenir. */
+export const convertQuete = (file: Json): Json =>
+  convertFile(file, (out) => {
+    localize(out.story, ['title'])
+    for (const c of out.cities as Json[]) {
+      localize(c.superBoss, ['place'])
+      localize(c.apprendreBoss, ['topic'])
+      localize(c.souvenir, ['title'])
+    }
+  })

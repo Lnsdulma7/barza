@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { tx } from '../../engine/langs'
   // Intro d'un super boss de ville (v0.19) : il garde la sortie de la ville. 15 questions mélangées (tous les mots,
   // tous les types), 12 coups au but, 3 erreurs au plus, une erreur = un cœur. Le vaincre ouvre la ville suivante.
   import { liveQuery } from 'dexie'
@@ -36,7 +37,7 @@
     <img class="px" src={bossSprite(bossId, $won ? 'vaincu' : 'defi')} alt={city.superBoss.name} width="150" height="161" />
     <span class="kicker">Super boss · {stage.name}</span>
     <h1 lang="ro">{city.superBoss.name}</h1>
-    <span class="muted">Il garde : {city.superBoss.place}</span>
+    <span class="muted">Il garde : {tx(city.superBoss.place)}</span>
   </div>
   <div class="frise" aria-hidden="true"></div>
   <div class="card facts">

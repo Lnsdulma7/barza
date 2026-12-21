@@ -2,33 +2,35 @@
 // Les textes et les seuils viennent de content/voyage/voyage.json (seuils VALIDÉS par Léo le 2026-12-09).
 // Moteur pur, sans accès à la base.
 
+import type { Localized } from './langs'
+
 export type AllyId = 'bunica' | 'nanas' | 'cumatra' | 'andrei' | 'nicu' | 'lilia'
 export const ALLY_IDS: AllyId[] = ['andrei', 'nicu', 'lilia', 'bunica', 'cumatra', 'nanas']
 export type IconId = 'sac' | 'carnet' | 'bol' | 'parchemin'
 
-export interface Line { ro: string; fr: string; md?: string }
+export interface Line { ro: string; fr: string; region?: { code: string; note: Localized } }
 export interface Stage {
   id: string
   name: string
   xp: number
-  tagline: string
-  intro: string
+  tagline: Localized
+  intro: Localized
   allies: AllyId[]
   greeting: Line & { ally: AllyId }
   accessory?: 'sac'
   /** `route` : boss déjà jouable (sinon il arrive en v0.13). */
-  boss: { id: string; name: string; topic: string; route?: string }
-  culture: { icon: IconId; title: string; sub: string }
+  boss: { id: string; name: string; topic: Localized; route?: string }
+  culture: { icon: IconId; title: Localized; sub: Localized }
 }
 export interface Ally {
   id: AllyId
   name: string
-  age: string
-  place: string
-  bio: string
-  register: string
-  grammar: string
-  themes: string
+  age: Localized
+  place: Localized
+  bio: Localized
+  register: Localized
+  grammar: Localized
+  themes: Localized
   /** `gender` : voix d'homme ou de femme (2026-12-10). */
   voice: { pitch: number; rate: number; gender?: 'm' | 'f' }
   lines: Line[]
