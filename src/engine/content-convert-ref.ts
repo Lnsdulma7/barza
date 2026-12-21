@@ -98,3 +98,13 @@ export const convertPlacement = (file: Json): Json =>
 /** Calendrier des fêtes : l'indication « quand » (français). Noms et saluts restent des paires ro/fr. */
 export const convertCalendrier = (file: Json): Json =>
   convertFile(file, (out) => (out.fetes as Json[]).forEach((f) => localize(f, ['quand'])))
+
+/** Marches (exercices pas à pas) : titre, bulle de Barza, coup de pouce et explications (français). Les phrases fr des exercices sont des paires ro/fr. */
+export const convertMarches = (file: Json): Json =>
+  convertFile(file, (out) => {
+    for (const g of out.grammaire as Json[]) {
+      localize(g, ['title', 'barza', 'tip'])
+      for (const e of [...(g.exercises ?? []), ...(g.autrement ?? [])] as Json[]) localize(e, ['why'])
+    }
+    for (const c of out.conjugaison as Json[]) localize(c, ['title', 'barza', 'tip'])
+  })
