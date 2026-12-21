@@ -4,7 +4,9 @@
 import { describe, expect, it } from 'vitest'
 import { readFileSync } from 'node:fs'
 
-const EXTRACTED = ['src/ui/TabBar.svelte', 'src/ui/screens/Accueil.svelte', 'src/ui/screens/Reviser.svelte', 'src/ui/screens/Quiz.svelte', 'src/ui/QuizSheet.svelte']
+const EXTRACTED = ['src/ui/TabBar.svelte', 'src/ui/screens/Accueil.svelte', 'src/ui/screens/Reviser.svelte', 'src/ui/screens/Quiz.svelte', 'src/ui/QuizSheet.svelte',
+  'src/ui/screens/Session.svelte', 'src/ui/screens/MesCartes.svelte', 'src/ui/screens/PointsFaibles.svelte',
+  'src/ui/screens/FicheCarte.svelte', 'src/ui/screens/Erreurs.svelte', 'src/ui/screens/Memo.svelte']
 
 /** Gabarit d'un fichier Svelte : tout sauf <script> et <style>, commentaires HTML et SVG retirés. */
 function template(src: string): string {
@@ -30,7 +32,8 @@ function stripExpressions(src: string): string {
 export function hardcodedTexts(src: string): string[] {
   const tpl = stripExpressions(template(src))
   const found: string[] = []
-  const letters = (x: string) => /\p{L}{2,}/u.test(x.replace(/\{\}/g, ' '))
+  // Un sigle en majuscules (« MD », « RO ») est un code, pas une phrase.
+  const letters = (x: string) => /\p{L}{2,}/u.test(x.replace(/\{\}/g, ' ')) && !/^[\p{Lu}\s{}]{1,6}$/u.test(x.trim())
   for (const m of tpl.matchAll(/(?:^|>)([^<>]+)(?=<|$)/g)) {
     if (letters(m[1])) found.push(m[1].trim())
   }

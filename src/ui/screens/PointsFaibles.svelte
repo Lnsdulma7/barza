@@ -1,5 +1,7 @@
 <script lang="ts">
   // R2 · Points faibles : cartes oubliées 6 fois ou plus. Suspendre = pause sans perte d'historique.
+  import { t } from '../../i18n'
+  import { sens } from '../../i18n/helpers'
   import { liveQuery } from 'dexie'
   import { LEECH_LAPSES } from '../../engine/srs'
   import { loadReviewContext } from '../../db/review-data'
@@ -19,34 +21,34 @@
 
 <section>
   <div class="head">
-    <a href="#/reviser" aria-label="Retour" class="back">
+    <a href="#/reviser" aria-label={t('commun.retour')} class="back">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
     </a>
     <div>
-      <h1>Points faibles</h1>
-      <span class="muted small12">Cartes oubliées encore et encore</span>
+      <h1>{t('pointsFaibles.titre')}</h1>
+      <span class="muted small12">{t('pointsFaibles.sous')}</span>
     </div>
   </div>
   <div class="frise" aria-hidden="true"></div>
 
   <p class="muted small13">
-    Une carte arrive ici après {LEECH_LAPSES} oublis. Le souci vient souvent de la carte, pas de toi : une autre formulation aide.
-    Les reformulations proposées arriveront avec les prochains packs ; en attendant, tu peux suspendre une carte (son historique est gardé).
+    {t('pointsFaibles.explication', { n: LEECH_LAPSES })}
+    {t('pointsFaibles.explication2')}
   </p>
 
   {#if rows && rows.length === 0}
     <div class="card center">
-      <p class="m0">Aucun point faible pour l'instant.</p>
+      <p class="m0">{t('pointsFaibles.aucun')}</p>
     </div>
   {:else if rows}
     {#each rows as { card, item } (card.id)}
       <div class="card weak" class:paused={card.suspended}>
         <div class="row">
           <span lang="ro" class="word">{card.direction === 'rec' ? item.ro : item.fr}</span>
-          <span class="pill">oubliée {card.lapses} fois</span>
+          <span class="pill">{t('pointsFaibles.oubliee', { n: card.lapses })}</span>
         </div>
         <span class="muted small14">
-          {card.direction === 'rec' ? item.fr : item.ro} · {card.direction === 'rec' ? 'RO → FR' : 'FR → RO'}
+          {card.direction === 'rec' ? item.fr : item.ro} · {sens(card.direction)}
         </span>
         {#if item.examples[0]}
           <div class="ex">
@@ -55,9 +57,9 @@
           </div>
         {/if}
         {#if card.suspended}
-          <button class="btn secondary" onclick={() => setSuspended([card.id], false)}>Réactiver</button>
+          <button class="btn secondary" onclick={() => setSuspended([card.id], false)}>{t('commun.reactiver')}</button>
         {:else}
-          <button class="btn secondary" onclick={() => setSuspended([card.id], true)}>Suspendre</button>
+          <button class="btn secondary" onclick={() => setSuspended([card.id], true)}>{t('commun.suspendre')}</button>
         {/if}
       </div>
     {/each}

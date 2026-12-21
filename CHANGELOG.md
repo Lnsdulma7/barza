@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.78.0 — 2026-12-21
+
+Storklang v2, étape 4 : les écrans des cartes de vocabulaire lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/cartes.ts` : session de révision, Mes cartes, Points faibles, Fiche carte, Journal d'erreurs, Mémo ; genres et étiquettes de formes partagés
+- `src/i18n/helpers.ts` : sens d'une carte (« RO → FR »), locale des dates, étiquette de forme, message coupé autour d'un mot (titre de réinitialisation)
+- Seul écart visible : apostrophes droites passées en typographiques (’)
+- Restent dans le moteur : états des cartes (« Maîtrisée »…), « Déjà vus », périodes du journal, libellés de l'historique
+
 ## 0.77.0 — 2026-12-21
 
 Storklang v2, étape 3 : le Quiz (écran de jeu et feuille de préparation) lit ses textes dans le catalogue.
