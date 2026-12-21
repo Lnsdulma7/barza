@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.66.2 — 2026-12-21
+
+Scènes de l'accueil : flocons du renard et yeux fermés.
+
+- Les flocons de la scène du renard (et les éléments animés de la plage et de l'étang gelé) apparaissent enfin : une ancienne feuille de style de l'accueil (`feu.css`) les cachait parce que le bloc de la scène portait la classe `feu`. Le bloc s'appelle maintenant `scenes`
+- Barza a les yeux fermés dans toutes les scènes du feu (plus de clignement)
+
 ## 0.66.1 — 2026-12-21
 
 Scène du feu d'hiver : neige rosée à l'aube et au crépuscule (feux d'hiver validés par Léo).

@@ -1,4 +1,4 @@
-/* Scène du feu en trois-quarts (v0.65) : générée par scene-feu/src/app-build.py (projet), ne pas éditer à la main. */
+/* Scène du feu en trois-quarts (v0.65) : générée par scene-feu/src/app-build.py (projet) ; yeux fermés en dur ajoutés à la main (v0.66.2). */
 .q-sc{position:relative;aspect-ratio:260/182;overflow:hidden;contain:paint}
 .q-sc>*{position:absolute}.q-sc .ast,.q-sc .q-ly{inset:0;width:100%;height:100%}
 .q-pk,.q-bz,.q-hd,.q-lw,.q-fl,.q-fk{inset:0;position:absolute}.q-pc{position:absolute;display:block}
@@ -10,7 +10,7 @@
 .q-hd{animation:qhd 12s infinite}
 @keyframes qhd{0%,11.7%{transform:none}18%,22%{transform:rotate(-14deg)}26.7%,46.6%{transform:none}48%{transform:rotate(6deg)}49.5%{transform:rotate(-6deg)}51%{transform:rotate(5deg)}52.5%{transform:rotate(-4deg)}54.2%,60%{transform:none}
  68%{transform:rotate(-12deg)}72%{transform:rotate(-9deg)}76%{transform:rotate(-12deg)}81.7%,82.5%{transform:none}85%{transform:rotate(-6deg)}88%,100%{transform:none}}
-.q-hc{opacity:0;animation:qbl 12s step-end infinite}
+.q-hc{opacity:1}.q-hd>.q-pc:not(.q-hc){opacity:0}/* yeux toujours fermés (choix de Léo, 2026-12-21) : la tête aux yeux ouverts et le clignement ne sont plus utilisés */
 @keyframes qbl{0%{opacity:0}8.3%{opacity:1}9.6%{opacity:0}40%{opacity:1}41.3%{opacity:0}76.7%{opacity:1}78%{opacity:0}97%{opacity:1}98.3%{opacity:0}}
 .q-lw{animation:12s linear infinite;opacity:0}
 .q-fl{animation:qfl 12s ease-in-out infinite}.q-fk{animation:qfk .5s ease-in-out infinite alternate}
@@ -26,5 +26,5 @@
 @keyframes qsb{0%,82.9%{opacity:0;transform:none}83%{opacity:1;transform:none}95%{opacity:0;transform:translate(var(--dx),var(--dy))}100%{opacity:0}}
 .q-pt{top:-6%;aspect-ratio:1;animation-name:qfall;animation-timing-function:linear;animation-iteration-count:infinite}.q-pt svg{display:block;width:100%;height:100%}
 @keyframes qfall{from{transform:translate(0,0) rotate(0)}50%{transform:translate(var(--sw),1850%) rotate(200deg)}to{transform:translate(0,3700%) rotate(400deg)}}
-@media(prefers-reduced-motion:reduce){.q-sc *{animation:none!important}.q-hc,.q-lw,.q-sb{opacity:0!important}.q-f0{opacity:1!important}}
-:root.reduce-motion .q-sc *{animation:none!important}:root.reduce-motion .q-hc,:root.reduce-motion .q-lw,:root.reduce-motion .q-sb{opacity:0!important}:root.reduce-motion .q-f0{opacity:1!important}
+@media(prefers-reduced-motion:reduce){.q-sc *{animation:none!important}.q-lw,.q-sb{opacity:0!important}.q-f0{opacity:1!important}}
+:root.reduce-motion .q-sc *{animation:none!important}:root.reduce-motion .q-lw,:root.reduce-motion .q-sb{opacity:0!important}:root.reduce-motion .q-f0{opacity:1!important}
