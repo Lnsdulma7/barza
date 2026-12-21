@@ -175,13 +175,14 @@
 
   // Bulle de Barza : elle annonce l'étape suivante du chemin du jour (le bouton est dans le fil, juste dessous).
   let nudge = $derived<{ ro: string; fr: string } | null>(
-    step === 'apprendre' && ($chemin?.state.apprendre ?? 0) >= 1 ? { ro: 'Bine! Acum, puțină conjugare?', fr: 'Bien ! Un peu de conjugaison, maintenant ?' }
-    : step === 'apprendre' ? { ro: 'Bravo! Acum, puțină gramatică?', fr: 'Bravo ! Un peu de grammaire, maintenant ?' }
-    : step === 'quiz' ? { ro: 'Un quiz scurt, ca să fixăm tot?', fr: 'Un petit quiz pour tout fixer ?' }
+    // Phrases courtes : la bulle tient sur UNE ligne, même sur un écran de 360 px (voir FeuDeCamp).
+    step === 'apprendre' && ($chemin?.state.apprendre ?? 0) >= 1 ? { ro: 'Bine! Conjugare?', fr: 'Bien ! Conjugaison ?' }
+    : step === 'apprendre' ? { ro: 'Bravo! Gramatică?', fr: 'Bravo ! Grammaire ?' }
+    : step === 'quiz' ? { ro: 'Un quiz scurt?', fr: 'Un petit quiz ?' }
     : null,
   )
   let bubble = $derived(
-    step === 'fini' ? ['Gata pe azi! Ne vedem mâine.', 'C’est bon pour aujourd’hui ! À demain.']
+    step === 'fini' ? ['Gata pe azi!', 'À demain !']
     : nudge ? [nudge.ro, nudge.fr]
     : reached ? ['Gata pe azi!', 'C’est bon pour aujourd’hui !']
     : menu ? [`${menu.fete.salut.ro}`, menu.fete.salut.fr]

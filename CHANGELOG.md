@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.65.2 — 2026-12-21
+
+Accueil : la phrase de Barza tient sur une ligne.
+
+- Phrases de Barza sous la scène (étape suivante, fin de session, série) raccourcies pour tenir sur une ligne à 360 px
+- Garde CSS : la phrase ne passe jamais à la ligne (ce qui déborde est coupé)
+
 ## 0.65.1 — 2026-12-21
 
 Accueil : retour de la scène de l'étang (choix de Léo : la scène du feu en trois-quarts n'est pas branchée pour l'instant).
