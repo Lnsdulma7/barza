@@ -6,6 +6,7 @@
 <script lang="ts">
   // S3 · bloc « Cœurs » de la fin d'exercice (maquette S3-coeurs du lot 11).
   // v0.16.3 : à 75 % de bonnes réponses ou plus, les cœurs perdus sont rendus (heartsRefund), avec un petit rebond.
+  import { t } from '../../i18n'
   import { onMount } from 'svelte'
   import CoeursLigne from './CoeursLigne.svelte'
   import { heartsLive, hhmm } from './store'
@@ -28,16 +29,16 @@
 {#if h}
   <div class="card coeurs" class:back={back > 0}>
     <div class="col">
-      <span class="label">Cœurs</span>
+      <span class="label">{t('coeursFin.titre')}</span>
       <CoeursLigne count={h.count} size={18} />
     </div>
     <div class="col right muted">
       {#if back > 0}
-        <span class="rendu">{back} rendu{back > 1 ? 's' : ''} : 75 % de réussite ou plus</span>
+        <span class="rendu">{t('coeursFin.rendus', { n: back })}</span>
       {:else}
-        <span>{lost ? `${lost} perdu${lost > 1 ? 's' : ''}` : 'aucun perdu'}</span>
+        <span>{lost ? t('coeursFin.perdus', { n: lost }) : t('coeursFin.aucunPerdu')}</span>
       {/if}
-      {#if h.nextAt}<span>+1 à {hhmm(h.nextAt)}</span>{/if}
+      {#if h.nextAt}<span>{t('coeursFin.prochain', { heure: hhmm(h.nextAt) })}</span>{/if}
     </div>
   </div>
 {/if}

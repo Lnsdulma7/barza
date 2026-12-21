@@ -1,5 +1,6 @@
 <script lang="ts">
   // H6 / O4 / N7 · Cœurs et objets : coffres pas encore ouverts, objets bonus rangés par famille (v0.16.3), potions à boire ici.
+  import { t } from '../../i18n'
   import { onMount } from 'svelte'
   import SubHead from '../progress/SubHead.svelte'
   import CoeursLigne from './CoeursLigne.svelte'
@@ -31,37 +32,37 @@
     if (n !== undefined) {
       void absorb(k, from, '.sac .ligne', src)
       feedback('objectif')
-      msg = `${OBJETS[k].nom} bue : ${n} cœur${n > 1 ? 's' : ''}.`
+      msg = t('sac.bue', { nom: OBJETS[k].nom, n })
     }
   }
 </script>
 
 <section class="sac">
-  <SubHead over="Profil" title="Cœurs et objets" />
+  <SubHead over={t('voyage.profil')} title={t('sac.titre')} />
   {#if h}
     <div class="card top">
       <CoeursLigne count={h.count} size={22} />
-      <span class="muted s13">{h.count > 5 ? `${h.count} cœurs, bonus compris` : `${h.count} sur 5`}{h.nextAt ? ` · +1 à ${hhmm(h.nextAt)}` : ''}{h.count <= 0 ? ` · ${h.tries} essai${h.tries > 1 ? 's' : ''} de récupération aujourd’hui` : ''}</span>
+      <span class="muted s13">{[h.count > 5 ? t('sac.bonus', { n: h.count }) : t('sac.surCinq', { n: h.count }), h.nextAt ? t('sac.prochain', { heure: hhmm(h.nextAt) }) : '', h.count <= 0 ? t('sac.essais', { n: h.tries }) : ''].filter(Boolean).join(' · ')}</span>
     </div>
   {/if}
   {#if msg}<p class="ok s13" role="status">{msg}</p>{/if}
   {#each inv.coffres as c (c.key)}
     <div class="card obj">
       <span class="ico"><img src={objetIcon('coffre')} alt="" width="30" height="30" /></span>
-      <span class="txt"><b>{c.label}</b><span class="s13">{c.origin}. Pas encore ouvert.</span></span>
-      <a class="btn primary act braise" data-fx="recompense" href={`#/profil/coffre/${encodeURIComponent(c.key)}`}>Ouvrir</a>
+      <span class="txt"><b>{c.label}</b><span class="s13">{t('sac.pasOuvert', { origine: c.origin })}</span></span>
+      <a class="btn primary act braise" data-fx="recompense" href={`#/profil/coffre/${encodeURIComponent(c.key)}`}>{t('sac.ouvrir')}</a>
     </div>
   {/each}
   {#if garde.length}
-    <h2 class="fam">Skins de fête</h2>
+    <h2 class="fam">{t('sac.skins')}</h2>
     <div class="garde">
       {#each garde as g (g.id)}
         {@const d = SKIN_BY_ID.get(g.id)}
         {#if d}
           <div class="wcard">
             <img src={skinIcon(g.id)} alt="" width="40" height="40" />
-            <span class="s13"><b lang="ro">{d.ro}</b><br /><span class="muted">pour {OBJETS[d.objet].nom} · {usesLeft(g)} sur {SKIN_USES}</span></span>
-            <button class="tog" onclick={() => applySkinNow(g.id)}>Appliquer</button>
+            <span class="s13"><b lang="ro">{d.ro}</b><br /><span class="muted">{t('sac.pourObjet', { objet: OBJETS[d.objet].nom, n: usesLeft(g), total: SKIN_USES })}</span></span>
+            <button class="tog" onclick={() => applySkinNow(g.id)}>{t('sac.appliquer')}</button>
           </div>
         {/if}
       {/each}
@@ -74,21 +75,21 @@
       {@const w = inv.skins?.worn?.[id]}
       <div class="card obj" class:off={n === 0}>
         <span class="ico"><img src={lookOf(inv, id)} alt="" width="30" height="30" /></span>
-        <span class="txt"><b>{OBJETS[id].nom} <span class="ocre">×{n}</span>{#if RARES.includes(id)}<span class="pill">Rare</span>{/if}</b>
+        <span class="txt"><b>{OBJETS[id].nom} <span class="ocre">×{n}</span>{#if RARES.includes(id)}<span class="pill">{t('sac.rare')}</span>{/if}</b>
           {#if w}
-            <span class="sk"><span lang="ro">{SKIN_BY_ID.get(w.id)?.ro}</span> · skin de fête</span>
-            <span class="pips" role="img" aria-label="{usesLeft(w)} utilisation{usesLeft(w) > 1 ? 's' : ''} sur {SKIN_USES} avant que le skin rejoigne l’album">{#each Array(SKIN_USES) as _, i}<i class:f={i < usesLeft(w)}></i>{/each}</span>
+            <span class="sk"><span lang="ro">{SKIN_BY_ID.get(w.id)?.ro}</span>{t('sac.skinDeFete')}</span>
+            <span class="pips" role="img" aria-label={t('sac.pips', { n: usesLeft(w), total: SKIN_USES })}>{#each Array(SKIN_USES) as _, i}<i class:f={i < usesLeft(w)}></i>{/each}</span>
           {:else}
             <span class="s13">{OBJETS[id].effet}</span>
           {/if}
         </span>
         {#if (id === 'potion' || id === 'potion-verte') && n > 0 && h && h.count >= 1 && h.count < 10}
-          <button class="btn primary act" disabled={busy} onclick={(e) => boire(id as 'potion' | 'potion-verte', e)}>Boire</button>
+          <button class="btn primary act" disabled={busy} onclick={(e) => boire(id as 'potion' | 'potion-verte', e)}>{t('sac.boire')}</button>
         {/if}
       </div>
     {/each}
   {/each}
-  <a class="card album" href="#/profil/album"><span class="txt"><b>Album des fêtes</b><span class="s13 muted">Les skins portés jusqu’au bout, et ceux à gagner.</span></span><span class="chev" aria-hidden="true">›</span></a>
+  <a class="card album" href="#/profil/album"><span class="txt"><b>{t('sac.album')}</b><span class="s13 muted">{t('sac.albumSous')}</span></span><span class="chev" aria-hidden="true">›</span></a>
 </section>
 
 <style>
