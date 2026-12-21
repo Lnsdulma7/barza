@@ -102,6 +102,7 @@ describe('catalogues à lecture paresseuse (objets, boutique, accessoires, cosm�
   for (const f of OBJET_FAMILLES) textes.push([`famille ${f.ids[0]}`, f.titre])
   for (const o of CATALOGUE) textes.push([`boutique ${o.id} nom`, o.nom], [`boutique ${o.id} desc`, o.desc])
   for (const [k, a] of Object.entries(ACCESSOIRES)) textes.push([`accessoire ${k} nom`, a.nom])
+  for (const [k, a] of Object.entries(ACCESSOIRES)) if (k !== 'sac') textes.push([`accessoire ${k} avec`, a.avec])
   for (const [n, rec] of Object.entries({ TENUES, CADRES, BULLES, CONFETTIS, CRIS_BOUTIQUE })) for (const [k, v] of Object.entries(rec)) textes.push([`${n} ${k} nom`, v.nom], [`${n} ${k} desc`, v.desc])
   textes.push(['thème Vară nom', THEME_VARA.nom], ['thème Vară desc', THEME_VARA.desc])
 
