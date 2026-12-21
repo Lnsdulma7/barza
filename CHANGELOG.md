@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.64.1 — 2026-12-21
+
+Accueil : la jauge d'XP remonte (retours de Léo).
+
+- Scène de l'étang légèrement rognée en bas (1,38 / 1 au lieu de 1,3 / 1, Barza reste entière)
+- Carte « Session du jour » un peu plus compacte (marges, titre, puces)
+- Sur un Pixel 7, la jauge d'XP remonte d'environ 37 px et se voit en entier au-dessus de la barre du bas
+- Feu, cœur et glace se rangent contre le profil, à droite
+
 ## 0.64.0 — 2026-12-21
 
 Nouvelle scène de l'accueil : Barza à l'étang (storyboard et scène validés par Léo).

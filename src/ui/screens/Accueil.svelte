@@ -385,7 +385,8 @@
   .hello h1 :global(.name) { display: inline-block; position: relative; transition: color .25s; }
   .hello h1 :global(.name.red) { color: #ef6a5c; }
   .hello h1 { margin: 0; font-size: clamp(26px, 8.4vw, 34px); line-height: 1.08; font-weight: 700; letter-spacing: -.01em; }
-  .pills { display: flex; gap: 8px; flex: none; }
+  /* Feu, cœur et glace collés au profil (à droite), la pastille de langue reste à gauche. */
+  .pills { display: flex; gap: 8px; flex: none; margin-left: auto; }
   .gelp { color: var(--text); font-family: inherit; cursor: pointer; }
   .gelp.vide { opacity: .5; }
   .pill svg.gele { filter: hue-rotate(170deg) saturate(.5) brightness(1.2); }
