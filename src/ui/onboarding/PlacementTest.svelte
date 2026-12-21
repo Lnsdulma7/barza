@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { tx } from '../../engine/langs'
   import SonIcone from '../SonIcone.svelte'
   // O4 : test de positionnement en 4 blocs. Pas de correction affichée pendant le test :
   // le bilan arrive en O5. « Je ne sais pas » compte comme une erreur, sans pénalité de plus.
@@ -76,7 +77,7 @@
     </button>
   </div>
   <div class="meta">
-    <span class="ob-kicker">Bloc {b + 1} sur {blocks.length} · {block.title}</span>
+    <span class="ob-kicker">Bloc {b + 1} sur {blocks.length} · {tx(block.title)}</span>
     {#if !skippedAudio}<span class="muted">question {number}</span>{/if}
   </div>
 
@@ -89,7 +90,7 @@
     <div class="ob-cta"><button class="btn block" onclick={() => (b + 1 < blocks.length ? enterBlock(b + 1) : finish())}>Continuer</button></div>
   {:else}
     <div class="prompt">
-      <span class="muted instr">{question.instruction}</span>
+      <span class="muted instr">{tx(question.instruction)}</span>
       {#if block.audio}
         <div class="listen">
           <button class="spk" aria-label="Réécouter la phrase" onclick={() => speakRo(question.ro)}>

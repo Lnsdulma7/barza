@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.71.0 — 2026-12-21
+
+Storklang v1, étape 5 : les histoires de lecture, le test de niveau et le calendrier des fêtes passent au format 2 (rien ne change à l'écran).
+
+- Histoires (8) : lieu et titres de paragraphes rangés par langue ; la note « MD » devient une variante régionale (`region`) ; titre roumain et sa traduction restent une paire
+- Test de niveau : consignes, titres de blocs et noms de compétences rangés par langue
+- Calendrier des fêtes : indication « quand » rangée par langue ; noms et saluts restent des paires ro/fr
+- Restent au format 1 : les marches (exercices pas à pas), dont les textes seront convertis dans la prochaine étape
+
 ## 0.70.0 — 2026-12-21
 
 Storklang v1, étape 4 : le voyage, la quête et les scènes du jour passent au format 2 (rien ne change à l'écran).

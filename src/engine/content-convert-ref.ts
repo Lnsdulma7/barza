@@ -71,3 +71,30 @@ export const convertQuete = (file: Json): Json =>
       localize(c.souvenir, ['title'])
     }
   })
+
+/** Histoires de lecture : lieu et titres de paragraphes (français) ; `md` devient une variante régionale. */
+export const convertHistoires = (file: Json): Json =>
+  convertFile(file, (out) => {
+    for (const st of out.stories as Json[]) {
+      localize(st, ['where'])
+      for (const b of st.blocks as Json[]) localize(b, ['title'])
+      if (st.md) {
+        st.region = { code: 'md', note: loc(st.md.note) }
+        delete st.md
+      }
+    }
+  })
+
+/** Test de positionnement : libellés de compétences, titres de blocs et consignes. */
+export const convertPlacement = (file: Json): Json =>
+  convertFile(file, (out) => {
+    for (const k of Object.keys(out.skills)) out.skills[k] = loc(out.skills[k])
+    for (const b of out.blocks as Json[]) {
+      localize(b, ['title'])
+      for (const q of b.questions as Json[]) localize(q, ['instruction'])
+    }
+  })
+
+/** Calendrier des fêtes : l'indication « quand » (français). Noms et saluts restent des paires ro/fr. */
+export const convertCalendrier = (file: Json): Json =>
+  convertFile(file, (out) => (out.fetes as Json[]).forEach((f) => localize(f, ['quand'])))

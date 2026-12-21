@@ -2,6 +2,8 @@
 // Une fête « en attente » reste en tête de l'accueil tant qu'elle n'est pas faite, jusqu'à la fête suivante.
 // Dates vérifiées le 2026-12-10 (timeanddate, officeholidays, Moldpres) : voir content/fetes/calendrier.json.
 
+import type { Localized } from './langs'
+
 export type DateRule =
   /** Même jour chaque année (mois 1-12). */
   | { type: 'fixe'; mois: number; jour: number }
@@ -28,7 +30,7 @@ export interface Fete {
   /** Première année où la fête existe dans l'app (ex. anniversaire de Barza : 2027). */
   depuis?: number
   /** Libellé de date quand la règle n'est pas fixe (« dimanche, date mobile »…). */
-  quand?: string
+  quand?: Localized
 }
 
 export interface CalendrierFile {
