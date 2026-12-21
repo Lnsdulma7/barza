@@ -16,10 +16,11 @@ describe('rotation des scènes de l’accueil', () => {
     expect(scenesValables('hiver', 'nuit')).toEqual(['feu', 'etang-gele'])
   })
 
-  it('l’été a la plage jour et nuit, le printemps l’étang sous la pluie', () => {
+  it('l’été a la plage jour et nuit, le printemps l’étang sous la pluie, l’automne l’étang d’automne', () => {
     for (const m of MOMENTS) expect(scenesValables('ete', m)).toContain('plage')
     expect(scenesValables('printemps', 'jour')).toContain('etang-pluie')
-    expect(scenesValables('automne', 'jour')).toEqual(['feu'])
+    for (const m of MOMENTS) expect(scenesValables('automne', m)).toEqual(['feu', 'etang-automne'])
+    for (const s of ['printemps', 'ete', 'hiver'] as Saison[]) for (const m of MOMENTS) expect(scenesValables(s, m)).not.toContain('etang-automne')
   })
 
   it('tourne dans l’ordre sans jamais répéter la même scène quand il y en a plusieurs', () => {
@@ -39,7 +40,9 @@ describe('rotation des scènes de l’accueil', () => {
   })
 
   it('une scène seule reste la même ; une dernière scène inconnue repart du début', () => {
-    expect(sceneSuivante('automne', 'jour', 'feu')).toBe('feu')
+    expect(sceneSuivante('printemps', 'nuit', 'feu')).toBe('feu')
+    expect(sceneSuivante('automne', 'jour', 'feu')).toBe('etang-automne')
+    expect(sceneSuivante('automne', 'nuit', 'etang-automne')).toBe('feu')
     expect(sceneSuivante('hiver', 'jour', 'n’importe quoi')).toBe('feu')
     expect(sceneSuivante('hiver', 'jour', null)).toBe('feu')
   })
@@ -51,6 +54,8 @@ describe('rotation des scènes de l’accueil', () => {
     expect(fichierScene('etang-gele', 'hiver', 'aube')).toBe('etang-gele')
     expect(fichierScene('plage', 'ete', 'nuit')).toBe('plage-nuit')
     expect(fichierScene('renard', 'hiver', 'jour')).toBe('renard')
+    expect(fichierScene('etang-automne', 'automne', 'soir')).toBe('etang-automne')
+    expect(fichierScene('etang-automne', 'automne', 'nuit')).toBe('etang-automne-nuit')
   })
 
   it('table sans doublon d’identifiant', () => {

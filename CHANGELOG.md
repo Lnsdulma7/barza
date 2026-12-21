@@ -1,11 +1,20 @@
 # Changelog
 
-## 0.72.0 — 2026-12-21
+## 0.73.0 — 2026-12-21
 
 Storklang v1, étape 6 : les marches (exercices pas à pas de grammaire et de conjugaison) passent au format 2 (rien ne change à l'écran).
 
 - 33 marches de grammaire et 33 de conjugaison : titre, bulle de Barza, coup de pouce et explications d'erreur rangés par langue ; phrases roumain/français et réponses inchangées
 - Tous les fichiers de contenu sont désormais au format 2, à l'exception des réponses du test de niveau et des questions d'histoires (la langue de la réponse reste à décider avec la 2e langue apprise)
+
+## 0.72.0 — 2026-12-21
+
+Nouvelle scène d'accueil en automne : Barza au bord de l'étang, sous les feuilles qui tombent.
+
+- Jour (aube, journée, soir) : feuilles d'érable, de tilleul et de chêne qui tombent et flottent, canard colvert en papier plié ; une feuille se pose sur la tête de Barza puis s'envole quand elle s'ébroue
+- Nuit : croissant de lune plié et son reflet, canard immobile
+- Rotation d'automne : le feu et l'étang d'automne alternent à chaque ouverture ; la scène n'apparaît jamais hors de l'automne
+- Toucher Barza : « Câte frunze! » (Que de feuilles !)
 
 ## 0.71.0 — 2026-12-21
 
