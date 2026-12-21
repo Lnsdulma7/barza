@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.97.0 — 2026-12-21
+
+Storklang v2, étape 20 : le Jeu du jour (carte d'accueil, consigne, Vendange, Marché, fin de partie, tableau des nombres) lit ses textes dans le catalogue.
+
+- `src/i18n/fr/minijeu.ts`
+- Aucun écart visible (comparaison avant/après : accueil, consignes, parties, verdict, tableau des nombres), hors client et félicitation tirés au hasard
+- Restent dans le moteur : règles de la vendange, `nombresTable`, `marcheHint`, `genderNote`, `palierLabel`
+
 ## 0.96.0 — 2026-12-21
 
 Storklang v2, étape 19 : les succès (liste, fiche, badges de fin d'exercice, mărțișor), les records et le fantôme, et le mini duel lisent leurs textes dans le catalogue.

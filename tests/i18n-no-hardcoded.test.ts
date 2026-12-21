@@ -23,7 +23,8 @@ const EXTRACTED = ['src/ui/TabBar.svelte', 'src/ui/screens/Accueil.svelte', 'src
   'src/ui/boss/BossFin.svelte', 'src/ui/boss/BossIntro.svelte', 'src/ui/boss/DefiDialogue.svelte', 'src/ui/boss/SuperBossIntro.svelte',
   'src/ui/coeurs/CoeurPages.svelte', 'src/ui/coeurs/CoeursFin.svelte', 'src/ui/coeurs/CoeursLigne.svelte', 'src/ui/coeurs/PerteCoeur.svelte', 'src/ui/coeurs/Sac.svelte', 'src/ui/coeurs/PlusDeCoeurs.svelte',
   'src/ui/fetes/Calendrier.svelte', 'src/ui/fetes/Fete.svelte', 'src/ui/fetes/FeteCard.svelte', 'src/ui/fetes/FeteFin.svelte', 'src/ui/fetes/FeteGram.svelte', 'src/ui/fetes/FeteJour.svelte',
-  'src/ui/succes/Succes.svelte', 'src/ui/succes/BadgesFin.svelte', 'src/ui/succes/DuelFin.svelte', 'src/ui/succes/FantomeChip.svelte', 'src/ui/succes/Records.svelte', 'src/ui/succes/Martisor.svelte', 'src/ui/duel/Duel.svelte']
+  'src/ui/succes/Succes.svelte', 'src/ui/succes/BadgesFin.svelte', 'src/ui/succes/DuelFin.svelte', 'src/ui/succes/FantomeChip.svelte', 'src/ui/succes/Records.svelte', 'src/ui/succes/Martisor.svelte', 'src/ui/duel/Duel.svelte',
+  'src/ui/minijeu/CarteJeu.svelte', 'src/ui/minijeu/Fin.svelte', 'src/ui/minijeu/JeuDuJour.svelte', 'src/ui/minijeu/Marche.svelte', 'src/ui/minijeu/TableauNombres.svelte', 'src/ui/minijeu/Vendange.svelte']
 
 /** Gabarit d'un fichier Svelte : tout sauf <script> et <style>, commentaires HTML et SVG retirés. */
 function template(src: string): string {

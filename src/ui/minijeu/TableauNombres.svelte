@@ -1,6 +1,7 @@
 <script lang="ts">
   // Tableau de révision des nombres (v0.16.3, demande de Léo du 2026-12-12) : feuille par-dessus le Marché,
   // ouverte depuis l'accueil du jeu et après chaque erreur. La fermer ramène exactement où on était.
+  import { t } from '../../i18n'
   import { onMount } from 'svelte'
   import { LEI_EXEMPLES, leiRo, nombresTable, numberRo, PIEGES } from '../../engine/minijeu'
   import { canSpeak, speakRo } from '../speech'
@@ -9,7 +10,7 @@
   const blocs = nombresTable()
   let box = $state<HTMLDivElement | undefined>()
   onMount(() => box?.focus({ preventScroll: true }))
-  const say = (t: string) => canSpeak() && speakRo(t)
+  const say = (texte: string) => canSpeak() && speakRo(texte)
   function onKey(e: KeyboardEvent) {
     if (e.key === 'Escape') {
       e.stopPropagation()
@@ -21,17 +22,17 @@
 <svelte:window onkeydown={onKey} />
 
 <div class="scrim" role="presentation" onclick={onclose}></div>
-<div class="sheet" role="dialog" aria-modal="true" aria-label="Tableau des nombres" tabindex="-1" bind:this={box}>
+<div class="sheet" role="dialog" aria-modal="true" aria-label={t('tableauNombres.aria')} tabindex="-1" bind:this={box}>
   <div class="handle" aria-hidden="true"></div>
   <div class="head">
-    <h2>Les nombres</h2>
-    <button class="close" aria-label="Fermer et revenir au jeu" onclick={onclose}>
+    <h2>{t('tableauNombres.titre')}</h2>
+    <button class="close" aria-label={t('tableauNombres.fermer')} onclick={onclose}>
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
   </div>
   <div class="frise" aria-hidden="true"></div>
   <div class="scroll">
-    <p class="muted s13">{canSpeak() ? 'Touche une ligne pour l’entendre. ' : ''}Ferme le tableau pour revenir au client, rien n’est perdu.</p>
+    <p class="muted s13">{canSpeak() ? `${t('tableauNombres.toucher')} ` : ''}{t('tableauNombres.fermerTableau')}</p>
     {#each blocs as b (b.title)}
       <section>
         <h3>{b.title}</h3>
@@ -40,16 +41,16 @@
           {#each b.rows as r (r.n)}
             <button class="row" onclick={() => say(r.ro)}>
               <b class="n">{r.n}</b>
-              <span class="ro" lang="ro">{r.ro}{#if r.fem}<span class="muted"> · fém. {r.fem}</span>{/if}</span>
-              {#if r.oral}<span class="oral" lang="ro">oral : {r.oral}</span>{/if}
+              <span class="ro" lang="ro">{r.ro}{#if r.fem}<span class="muted">{t('tableauNombres.fem', { n: r.fem })}</span>{/if}</span>
+              {#if r.oral}<span class="oral" lang="ro">{t('tableauNombres.oral', { n: r.oral })}</span>{/if}
             </button>
           {/each}
         </div>
       </section>
     {/each}
     <section>
-      <h3>Pièges à l’oreille</h3>
-      <p class="note">Le « -sprezece » (11 à 19) contre le « -zeci » (dizaines) : écoute la fin du mot.</p>
+      <h3>{t('tableauNombres.pieges')}</h3>
+      <p class="note">{t('tableauNombres.piegesNote')}</p>
       <div class="grid">
         {#each PIEGES as [a, b] (a)}
           <button class="row pair" onclick={() => say(`${numberRo(a)}, ${numberRo(b)}`)}>
@@ -60,8 +61,8 @@
       </div>
     </section>
     <section>
-      <h3>Dire un prix</h3>
-      <p class="note">1 leu, puis lei. À partir de 20, on ajoute « de » : douăzeci <b>de</b> lei. Pas de « de » de 2 à 19.</p>
+      <h3>{t('tableauNombres.dire')}</h3>
+      <p class="note">{t('tableauNombres.direA')} {t('tableauNombres.direDouazeci')} <b>{t('tableauNombres.direDe')}</b> {t('tableauNombres.direLei')}</p>
       <div class="grid">
         {#each LEI_EXEMPLES as n (n)}
           <button class="row" onclick={() => say(leiRo(n))}><b class="n">{n}</b><span class="ro" lang="ro">{leiRo(n)}</span></button>
@@ -69,7 +70,7 @@
       </div>
     </section>
   </div>
-  <button class="btn block" onclick={onclose}>Revenir au client</button>
+  <button class="btn block" onclick={onclose}>{t('tableauNombres.revenir')}</button>
 </div>
 
 <style>

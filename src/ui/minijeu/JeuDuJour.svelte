@@ -2,6 +2,7 @@
   // Jeu du jour (v0.13.1, lot 14 VALIDÉ le 2026-12-11) : consigne (J1), partie (J2 / J4-J5), fin (J3 / J6).
   // Vendange et Marché alternent un jour sur deux. Victoire = +1 cœur une fois par jour, même au-delà de 5.
   // Rejouable sans limite ; jamais de cœur perdu ; ni XP ni lei.
+  import { t } from '../../i18n'
   import { loadReviewContext } from '../../db/review-data'
   import { winMinigame } from '../../db/hearts-data'
   import { winTrophee, type TropheeUp } from '../../db/trophees-data'
@@ -32,7 +33,7 @@
   // Écran recréé à chaque changement d'adresse ({#key}) : le jeu est fixé à l'ouverture.
   const game: MiniGame = untrack(() => (force === 'vendange' || force === 'marche' ? force : gameOfDay(today)))
   const rule = ruleOfDay(today)
-  const other = game === 'vendange' ? 'Demain : le Marché, avec les prix en lei.' : 'Demain : la Vendange, avec les noms.'
+  const other = game === 'vendange' ? t('jeuDuJour.demainMarche') : t('jeuDuJour.demainVendange')
 
   let phase = $state<'consigne' | 'jeu' | 'fin'>('consigne')
   let round = $state(0)
@@ -61,7 +62,7 @@
       gained = (await winMinigame()).gained
       ups = await winTrophee(game, !!r.parfait)
       const p = await winPalier(game)
-      if (p.after > p.before) sub += ` · ★ ${palierLabel(p.after)} débloqué !`
+      if (p.after > p.before) sub += ` · ${t('jeuDuJour.palierDebloque', { palier: palierLabel(p.after) })}`
     }
     await loadPalier()
     feedback(r.won ? 'victoire' : 'fin')
@@ -76,7 +77,7 @@
   const hearts = heartsLive
   let fait = $derived(!!$hearts && !minigameAvailable($hearts.state, today))
   // Vulpița récite sa phrase d'accroche à l'oral, comme l'allié du jeu bonus (500 ms après l'arrivée).
-  const accroche = game === 'vendange' ? rule.ro : 'Bună ziua! Ajută-mă la tarabă.'
+  const accroche = game === 'vendange' ? rule.ro : t('jeuDuJour.accrocheMarche')
   onMount(() => {
     void feedback('vulpita')
     setTimeout(() => speakRo(accroche), 500)
@@ -93,50 +94,50 @@
     {/if}
   {/key}
 {:else if phase === 'fin' && result}
-  <Fin {ups} won={result.won} gained={result.gained} label={game === 'vendange' ? 'Vendange' : 'Marché'} sub={result.sub} retenir={result.retenir} demain={other} onagain={start} onclose={quit} />
+  <Fin {ups} won={result.won} gained={result.gained} label={game === 'vendange' ? t('carteJeu.vendange') : t('carteJeu.marche')} sub={result.sub} retenir={result.retenir} demain={other} onagain={start} onclose={quit} />
 {:else}
   <section class="cons">
     <div class="top-bar">
-      <button class="close" aria-label="Quitter" onclick={quit}>
+      <button class="close" aria-label={t('jeuDuJour.quitter')} onclick={quit}>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
     </div>
     <div class="scene"><VulpScene ferme={fait} /></div>
     <div class="head">
       {#if game === 'vendange'}
-        <span class="label">Jeu du jour · Vendange{fait ? ' · fait' : ''}</span>
+        <span class="label">{t('jeuDuJour.jeuDuJourFait', { nom: t('carteJeu.vendange') })}{fait ? ` · ${t('jeuDuJour.fait')}` : ''}</span>
         <h1>{rule.title}</h1>
-        <span lang="ro" class="muted s15">„{fait ? 'Gata pe azi! Ne vedem mâine la piață.' : rule.ro}”</span>
+        <span lang="ro" class="muted s15">„{fait ? t('jeuDuJour.gataRo') : rule.ro}”</span>
       {:else}
-        <span class="label">Jeu du jour · Marché{fait ? ' · fait' : ''}</span>
-        <h1>Rends la monnaie</h1>
-        <span lang="ro" class="muted s15">„{fait ? 'Gata pe azi! Ne vedem mâine la piață.' : 'Bună ziua! Ajută-mă la tarabă.'}”</span>
+        <span class="label">{t('jeuDuJour.jeuDuJourFait', { nom: t('carteJeu.marche') })}{fait ? ` · ${t('jeuDuJour.fait')}` : ''}</span>
+        <h1>{t('jeuDuJour.titreMarche')}</h1>
+        <span lang="ro" class="muted s15">„{fait ? t('jeuDuJour.gataRo') : t('jeuDuJour.accrocheMarche')}”</span>
       {/if}
-      {#if fait}<span class="muted s13">C’est fini pour aujourd’hui ! On se voit demain au marché.</span>{/if}
+      {#if fait}<span class="muted s13">{t('jeuDuJour.finiAujourdhui')}</span>{/if}
     </div>
     <div class="card rules">
       {#if game === 'vendange'}
-        <div class="r"><span class="ic"><img class="px" src={jeuIcon('grappe')} alt="" width="24" height="24" /></span><span><b>Touche les grappes dont le mot est {rule.short.replace(/s$/, '')}</b> (<span lang="ro">{rule.sample}</span>), laisse les autres.</span></div>
-        <div class="r"><span class="ic"><b class="big">60</b></span><span>60 secondes, de plus en plus vite.</span></div>
-        <div class="r"><span class="ic"><img class="px" src={jeuIcon('panier')} alt="" width="24" height="24" /></span><span><b>{VENDANGE_GOAL} grappes</b> pour gagner, {VENDANGE_MAX_ERRORS} erreurs au plus (une mauvaise grappe touchée).</span></div>
+        <div class="r"><span class="ic"><img class="px" src={jeuIcon('grappe')} alt="" width="24" height="24" /></span><span><b>{t('jeuDuJour.toucheGrappes', { mot: rule.short.replace(/s$/, '') })}</b> (<span lang="ro">{rule.sample}</span>){t('jeuDuJour.laisseAutres')}</span></div>
+        <div class="r"><span class="ic"><b class="big">60</b></span><span>{t('jeuDuJour.soixante')}</span></div>
+        <div class="r"><span class="ic"><img class="px" src={jeuIcon('panier')} alt="" width="24" height="24" /></span><span><b>{t('jeuDuJour.grappesGoal', { n: VENDANGE_GOAL })}</b> {t('jeuDuJour.pourGagner', { max: VENDANGE_MAX_ERRORS })}</span></div>
       {:else}
-        <div class="r"><span class="ic"><img class="px" src={jeuIcon('billet')} alt="" width="24" height="24" /></span><span>Vulpița annonce le prix et le billet du client <b>en toutes lettres</b>. Écoute ou lis.</span></div>
-        <div class="r"><span class="ic"><img class="px" src={jeuIcon('piece')} alt="" width="24" height="24" /></span><span>Rends la monnaie : pièces et billets de 1 à 50 lei.</span></div>
-        <div class="r"><span class="ic"><b class="big">{MARCHE_CLIENTS}</b></span><span><b>{MARCHE_CLIENTS} clients</b>, il en faut {MARCHE_GOAL} justes pour gagner. Pas de chrono.</span></div>
+        <div class="r"><span class="ic"><img class="px" src={jeuIcon('billet')} alt="" width="24" height="24" /></span><span>{t('jeuDuJour.annonce')} <b>{t('jeuDuJour.enLettres')}</b>{t('jeuDuJour.ecoute')}</span></div>
+        <div class="r"><span class="ic"><img class="px" src={jeuIcon('piece')} alt="" width="24" height="24" /></span><span>{t('jeuDuJour.rends')}</span></div>
+        <div class="r"><span class="ic"><b class="big">{MARCHE_CLIENTS}</b></span><span><b>{t('jeuDuJour.clients', { n: MARCHE_CLIENTS })}</b>, {t('jeuDuJour.ilEnFaut', { goal: MARCHE_GOAL })}</span></div>
       {/if}
-      <div class="r last"><span class="ic"><img class="px" src={objetIcon('coeur')} alt="" width="24" height="24" /></span><span><b>+1 cœur</b> si tu gagnes (une fois par jour). Rejouable.</span></div>
+      <div class="r last"><span class="ic"><img class="px" src={objetIcon('coeur')} alt="" width="24" height="24" /></span><span><b>{t('jeuDuJour.plusUnCoeur')}</b> {t('jeuDuJour.siTuGagnes')}</span></div>
     </div>
     {#if game === 'marche'}
-      <button class="tab-link" onclick={() => (tableau = true)}>Réviser les nombres avant de commencer (tableau)</button>
+      <button class="tab-link" onclick={() => (tableau = true)}>{t('jeuDuJour.reviser')}</button>
     {/if}
     <div class="foot">
     {#if fait}
-      <button class="btn block" disabled>✓ Fait · +1 cœur gagné</button>
+      <button class="btn block" disabled>{t('jeuDuJour.faitGagne')}</button>
       <p class="muted s13 demain">{other}</p>
     {:else}
-      <button class="btn block braise" onclick={start} disabled={!palierReady || (game === 'vendange' && !items)}>Commencer</button>
+      <button class="btn block braise" onclick={start} disabled={!palierReady || (game === 'vendange' && !items)}>{t('jeuDuJour.commencer')}</button>
     {/if}
-    <button class="link" onclick={quit}>{fait ? 'Retour' : 'Plus tard'}</button>
+    <button class="link" onclick={quit}>{fait ? t('jeuDuJour.retour') : t('jeuDuJour.plusTard')}</button>
     </div>
   </section>
 {/if}
