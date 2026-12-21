@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.74.1 — 2026-12-21
+
+Accueil, scène du feu : la tête de Barza est bien enfoncée dans son écharpe (demande de Léo).
+
+- Tête descendue d'environ 1 % et découpée par l'écharpe dans les 7 variantes du feu (couleurs inchangées)
+- Pivot du cou ajusté d'autant pour les mouvements de tête
+
 ## 0.74.0 — 2026-12-21
 
 Storklang v1, étape 7 (dernière) : la documentation rejoint le dépôt (rien ne change dans l'application).
