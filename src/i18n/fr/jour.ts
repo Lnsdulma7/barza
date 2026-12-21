@@ -9,7 +9,7 @@ export const stepper = {
   progressAria: 'Vocabulaire : {etape}',
   quitter: 'Quitter le vocabulaire',
   gain: '+{n} XP',
-  avancement: ' · {n}/{total}',
+  avancement: '· {n}/{total}',
 } as const
 
 export const sessionJour = {
