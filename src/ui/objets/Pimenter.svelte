@@ -1,6 +1,7 @@
 <script lang="ts">
   // N2 · Pimenter l'exercice (v0.16.3) : sablier et objets piment, à choisir avant la 1re réponse.
   // Chaque objet allumé est retiré du sac ; les bonus s'additionnent (plafond +100 %).
+  import { t } from '../../i18n'
   import { objetIcon } from '../coeurs/store'
   import { look } from '../skins/store'
   import { count, OBJETS } from '../../engine/objets'
@@ -15,7 +16,7 @@
   let on = $state<PimentId[]>([])
   let busy = $state(false)
   let pct = $derived(boostPct(on))
-  const NOMS: Record<PimentId, string> = { sablier: 'sablier', ardei: 'ardei iute', clochette: 'clochette', aiguille: 'aiguille', miroir: 'miroir' }
+  const nom = (p: PimentId) => ({ sablier: t('pimenter.nomSablier'), ardei: t('pimenter.nomArdei'), clochette: t('pimenter.nomClochette'), aiguille: t('pimenter.nomAiguille'), miroir: t('pimenter.nomMiroir') })[p]
 
   function toggle(p: PimentId) {
     if (on.includes(p)) on = on.filter((x) => x !== p)
@@ -33,7 +34,7 @@
 
 <div class="veil" role="presentation" onclick={() => onclose([])}></div>
 <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="pim-t">
-  <div class="head"><img src={objetIcon('ardei')} alt="" width="30" height="30" /><div><b id="pim-t">Pimenter l’exercice</b><span class="muted s13">Plus dur, plus d’XP sur chaque bonne réponse.</span></div></div>
+  <div class="head"><img src={objetIcon('ardei')} alt="" width="30" height="30" /><div><b id="pim-t">{t('pimenter.titre')}</b><span class="muted s13">{t('pimenter.sous')}</span></div></div>
   {#each list as p (p)}
     {@const n = count(inv, p)}
     <div class="row" class:off={n === 0}>
@@ -42,13 +43,13 @@
       {#if n > 0}
         <button class="sw" class:on={on.includes(p)} role="switch" aria-checked={on.includes(p)} aria-label={OBJETS[p].nom} onclick={() => toggle(p)}><span></span></button>
       {:else}
-        <span class="muted s12">aucun</span>
+        <span class="muted s12">{t('pimenter.aucun')}</span>
       {/if}
     </div>
   {/each}
-  <div class="tot"><span class="muted">Bonus total (plafond +100 %)</span><b class="pct big">+{pct} % XP</b></div>
-  <button class="btn primary block" disabled={!on.length || busy} onclick={go}>{on.length ? `Pimenter : ${on.map((p) => NOMS[p]).join(' + ')}` : 'Choisis un objet'}</button>
-  <button class="link" onclick={() => onclose([])}>Pas cette fois</button>
+  <div class="tot"><span class="muted">{t('pimenter.plafond')}</span><b class="pct big">{t('pimenter.bonusXp', { pct })}</b></div>
+  <button class="btn primary block" disabled={!on.length || busy} onclick={go}>{on.length ? t('pimenter.go', { noms: on.map(nom).join(' + ') }) : t('pimenter.choisis')}</button>
+  <button class="link" onclick={() => onclose([])}>{t('pimenter.pas')}</button>
 </div>
 
 <style>

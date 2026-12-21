@@ -2,6 +2,7 @@
   // Coffre à ouvrir depuis le sac ou la page d'un boss. v0.29 : coffre animé (ChestStage), coffre de boss « Fer du Zmeu »
   // (rare garanti), coffre du jour avec son fil d'Ariane. Sons : « Miroitement » fermé, « Trésor » à l'ouverture,
   // « Trésor du dragon » pour un boss (choix de Léo, 2026-12-11 et 2026-12-16), avec vibration.
+  import { t } from '../../i18n'
   import { openChest } from '../../db/objets-data'
   import { chestLook, semainePos, type ChestContent } from '../../engine/objets'
   import ChestStage from '../celebration/ChestStage.svelte'
@@ -19,7 +20,7 @@
   let done = $state(false)
   // Une fois ouvert, le coffre quitte le sac : on garde la page (et son animation) jusqu'au bout.
   let started = $state(false)
-  let label = $state('Coffre')
+  let label = $state(t('coffre.parDefaut'))
   let stage = $state<{ ouvrirCoffre: () => void } | undefined>()
   const look = $derived(chestLook(chestKey))
   // Jours de mémoire : coffre sans confettis (v0.37).
@@ -28,7 +29,7 @@
 
   function ouvrir() {
     started = true
-    label = ref?.label ?? 'Coffre'
+    label = ref?.label ?? t('coffre.parDefaut')
     return openChest(chestKey).then((c) => (content = c))
   }
 </script>
@@ -36,11 +37,11 @@
 {#if ref || content || started}
   <section class="coffre">
     {#if !done}
-      <div class="close"><button class="icon" aria-label="Fermer" onclick={() => history.back()}><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg></button></div>
+      <div class="close"><button class="icon" aria-label={t('coffre.fermer')} onclick={() => history.back()}><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg></button></div>
     {/if}
     <div class="head">
       <span class="kicker">{ref?.label ?? label}</span>
-      <h1>{done ? 'Dans le coffre' : look === 'boss' ? 'Le coffre du dragon' : look === 'fete' ? 'Le coffre de fête' : 'Un coffre pour toi'}</h1>
+      <h1>{done ? t('coffre.titreOuvert') : look === 'boss' ? t('coffre.titreBoss') : look === 'fete' ? t('coffre.titreFete') : t('coffre.titre')}</h1>
       <span class="muted s14">{ref?.origin ?? ''}</span>
     </div>
     <ChestStage bind:this={stage} {look} {ouvrir} {sobre} onopened={() => (done = true)} />
@@ -53,17 +54,17 @@
     {/if}
     <div class="grow"></div>
     {#if done}
-      <button class="btn block big braise" data-fx="recompense" onclick={() => go('profil', 'coeurs')}>Super !</button>
+      <button class="btn block big braise" data-fx="recompense" onclick={() => go('profil', 'coeurs')}>{t('coffre.super')}</button>
     {:else}
-      {#if !started}<button class="btn block big braise ouvrir" data-fx="recompense" onclick={() => stage?.ouvrirCoffre()}>Ouvrir le coffre</button>{/if}
-      <button class="later" onclick={() => go('profil', 'coeurs')}>Le garder pour plus tard</button>
+      {#if !started}<button class="btn block big braise ouvrir" data-fx="recompense" onclick={() => stage?.ouvrirCoffre()}>{t('coffre.ouvrir')}</button>{/if}
+      <button class="later" onclick={() => go('profil', 'coeurs')}>{t('coffre.plusTard')}</button>
     {/if}
   </section>
 {:else}
   <section class="coffre">
-    <div class="head"><h1>Coffre déjà ouvert</h1><span class="muted s14">Ce qu’il contenait est rangé dans ton sac.</span></div>
+    <div class="head"><h1>{t('coffre.dejaOuvert')}</h1><span class="muted s14">{t('coffre.dejaOuvertSub')}</span></div>
     <div class="grow"></div>
-    <button class="btn block big" onclick={() => go('profil', 'coeurs')}>Voir le sac</button>
+    <button class="btn block big" onclick={() => go('profil', 'coeurs')}>{t('coffre.voirSac')}</button>
   </section>
 {/if}
 

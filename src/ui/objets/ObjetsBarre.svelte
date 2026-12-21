@@ -2,6 +2,7 @@
   // Barre d'objets pendant un exercice (maquettes B1, O1, O2, N1). Rien n'apparaît si le sac ne contient aucun de ces
   // objets. v0.16.3 : épée (saute la question, jamais en boss) et bouton « Pimenter » (sablier et objets piment,
   // avant la 1re réponse).
+  import { t } from '../../i18n'
   import { objetIcon } from '../coeurs/store'
   import { look } from '../skins/store'
   import { count, OBJETS, type ObjetId } from '../../engine/objets'
@@ -92,31 +93,31 @@
 </script>
 
 {#if show}
-  <div class="bar" role="toolbar" aria-label="Objets">
+  <div class="bar" role="toolbar" aria-label={t('objetsBarre.barre')}>
     {#if lanternOk}
-      <button class="it" class:on={lit} disabled={!qKey || lit || nL === 0} onclick={ask('lanterne')} aria-label="Lanterne ({nL}) : un indice">
+      <button class="it" class:on={lit} disabled={!qKey || lit || nL === 0} onclick={ask('lanterne')} aria-label={t('objetsBarre.lanterne', { n: nL })}>
         <img src={$look('lanterne')} alt="" width="26" height="26" /><span class="n">{nL}</span>
       </button>
     {/if}
-    <button class="it" class:on={obj.s.shield} disabled={obj.s.shield || started || nB === 0} onclick={ask('bouclier')} aria-label={obj.s.shield ? 'Bouclier levé' : `Lever le bouclier (${nB})`}>
+    <button class="it" class:on={obj.s.shield} disabled={obj.s.shield || started || nB === 0} onclick={ask('bouclier')} aria-label={obj.s.shield ? t('objetsBarre.bouclierLeve') : t('objetsBarre.bouclier', { n: nB })}>
       <img src={$look('bouclier')} alt="" width="26" height="26" /><span class="n">{nB}</span>
     </button>
-    <button class="it" class:on={obj.s.ferArmed} disabled={nF === 0 && !obj.s.ferArmed} onclick={ferTap} aria-pressed={obj.s.ferArmed} aria-label="Fer à cheval ({nF}) : {obj.s.ferArmed ? 'armé' : 'armer'}">
+    <button class="it" class:on={obj.s.ferArmed} disabled={nF === 0 && !obj.s.ferArmed} onclick={ferTap} aria-pressed={obj.s.ferArmed} aria-label={t(obj.s.ferArmed ? 'objetsBarre.ferArme' : 'objetsBarre.ferArmer', { n: nF })}>
       <img src={$look('fer')} alt="" width="26" height="26" /><span class="n">{nF}</span>
     </button>
     {#if onsword}
-      <button class="it" disabled={!qKey || nE === 0} onclick={ask('epee')} aria-label="Épée ({nE}) : sauter cette question">
+      <button class="it" disabled={!qKey || nE === 0} onclick={ask('epee')} aria-label={t('objetsBarre.epee', { n: nE })}>
         <img src={$look('epee')} alt="" width="26" height="26" /><span class="n">{nE}</span>
       </button>
     {/if}
     {#if place}
       <span class="grow"></span>
-      <button bind:this={pimBtn} class="pim" class:on={spiced} disabled={spiced || started || nP === 0} onclick={() => (sheet = true)} aria-label={spiced ? `Exercice pimenté : +${obj.boost} % d’XP` : 'Pimenter l’exercice'}>
-        <img src={objetIcon('ardei')} alt="" width="22" height="22" />{spiced ? `+${obj.boost} %` : 'Pimenter'}
+      <button bind:this={pimBtn} class="pim" class:on={spiced} disabled={spiced || started || nP === 0} onclick={() => (sheet = true)} aria-label={spiced ? t('objetsBarre.pimenteAria', { n: obj.boost }) : t('objetsBarre.pimenter')}>
+        <img src={objetIcon('ardei')} alt="" width="22" height="22" />{spiced ? t('objetsBarre.boost', { n: obj.boost }) : t('objetsBarre.pimenterCourt')}
       </button>
     {:else}
       <span class="hint muted">
-        {#if obj.s.shield}Bouclier levé{:else if obj.s.ferArmed}Fer armé{:else if lit}Lanterne allumée{/if}
+        {#if obj.s.shield}{t('objetsBarre.hintBouclier')}{:else if obj.s.ferArmed}{t('objetsBarre.hintFer')}{:else if lit}{t('objetsBarre.hintLanterne')}{/if}
       </span>
     {/if}
   </div>
@@ -124,13 +125,13 @@
 {#if info}
   <div class="scrim" role="presentation" onclick={closeInfo}></div>
   <div class="info" role="dialog" aria-modal="true" aria-labelledby="objet-info-t" onkeydown={(e) => { if (e.key === 'Escape') closeInfo() }}>
-    <button class="x" aria-label="Fermer" onclick={closeInfo}>
+    <button class="x" aria-label={t('objetsBarre.fermer')} onclick={closeInfo}>
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
     <img src={$look(info.id)} alt="" width="48" height="48" />
     <b id="objet-info-t">{OBJETS[info.id as ObjetId].nom}</b>
     <p>{OBJETS[info.id as ObjetId].effet}</p>
-    <button class="btn block" bind:this={infoBtn} onclick={useIt}>Utiliser</button>
+    <button class="btn block" bind:this={infoBtn} onclick={useIt}>{t('objetsBarre.utiliser')}</button>
   </div>
 {/if}
 {#if sheet && place}
