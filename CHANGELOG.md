@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.115.0 — 2026-12-21
+
+Storklang v2, étape 38 (fin des messages du moteur) : le libellé du résultat du test de positionnement (« B1 · palier 2 ») passe par le catalogue, et l'échelle de l'écran de résultat se place d'après le niveau et le palier au lieu de comparer des textes. Documentation mise à jour (`docs/interface-i18n.md` : règles du moteur, ce qui reste hors catalogue, liste à faire avant la 2e langue).
+
+- Aucun changement visible
+
 ## 0.114.0 — 2026-12-21
 
 Storklang v2, étape 37 (messages du moteur, 9/n) : les raisons des gains de lei, les consignes du duel (dictée, phrase à trous), les libellés de futur et la phrase d'explication des marches de conjugaison, les titres « Dialogue · … » / « Récit » des histoires (liste de noms selon la langue) et l'annonce d'achat lue par les lecteurs d'écran lisent leurs textes dans le catalogue.

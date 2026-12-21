@@ -40,3 +40,6 @@ Schéma des packs : `content/schema/pack-2.schema.json` (le format 1 reste dans 
 ## Sauvegarde (schéma 3)
 
 Sens de cartes neutres `#rec` (comprendre) et `#prod` (produire) à la place de `#ro-fr` / `#fr-ro`, langues apprise et d'interface dans les réglages, voix rangée par langue. Migration 2 → 3 « tout ou rien », avec copie de sécurité (table `copies`) et rattrapage pendant 30 jours des anciens noms écrits par un onglet périmé (`src/db/repair-v3.ts`). Tests sur des sauvegardes figées : `tests/fixtures/backup-v2-realiste*.json`.
+
+## Textes d'interface
+Les textes de l'interface (écrans et messages du moteur) ne sont pas dans `content/` : voir `docs/interface-i18n.md`.
