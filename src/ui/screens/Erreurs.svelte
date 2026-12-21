@@ -2,9 +2,10 @@
   // M3 · Journal d'erreurs (maquette validée le 2026-12-09) : erreurs des quiz regroupées par point,
   // avec « S'entraîner dessus » (quiz ciblé sur les mots du point).
   import { t } from '../../i18n'
+  import { periodOptions } from '../../i18n/helpers'
   import { liveQuery } from 'dexie'
   import { loadProgressContext } from '../../db/progress-data'
-  import { groupErrors, PERIODS, periodStart, type ErrorGroup, type Period } from '../../engine/progress'
+  import { groupErrors, periodStart, type ErrorGroup, type Period } from '../../engine/progress'
   import { practice } from '../practice.svelte'
   import { conjSession } from '../conj/state.svelte'
   import type { TenseId } from '../../engine/conj'
@@ -33,7 +34,7 @@
 
 <section>
   <SubHead title={t('erreurs.titre')} subtitle={t('erreurs.sous')} />
-  <Segmented options={PERIODS} bind:value={period} label={t('erreurs.periode')} />
+  <Segmented options={periodOptions()} bind:value={period} label={t('erreurs.periode')} />
 
   {#if groups && groups.length === 0}
     <div class="card empty">

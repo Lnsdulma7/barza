@@ -2,6 +2,7 @@
 import { getUiLang, type LangCode } from '../engine/langs'
 import { t, type MessageKey } from './index'
 import { fr } from './fr'
+import { PERIOD_IDS, type Period } from '../engine/progress'
 
 /** Langue apprise affichée (en attendant le profil par langue : roumain). */
 const TARGET_LABEL = 'RO'
@@ -33,4 +34,9 @@ export function tSplit(key: MessageKey, name: string, vars: Record<string, strin
   const mark = '\u0000'
   const [before = '', ...rest] = t(key, { ...vars, [name]: mark }).split(mark)
   return [before, rest.join(mark)]
+}
+
+/** Périodes des statistiques et du journal d'erreurs, avec leur libellé dans la langue d'interface. */
+export function periodOptions(): { id: Period; label: string }[] {
+  return PERIOD_IDS.map((id) => ({ id, label: t(`periodes.${id}` as MessageKey) }))
 }

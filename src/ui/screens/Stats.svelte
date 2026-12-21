@@ -1,11 +1,13 @@
 <script lang="ts">
   import { goalXp } from '../../engine/xp'
+  import { t } from '../../i18n'
+  import { localeOf, periodOptions } from '../../i18n/helpers'
   // M1 · Statistiques (maquette validée le 2026-12-09). Les barres comptent les cartes révisées par jour,
   // comme l'objectif du jour (décision du 2026-12-09, en attendant l'XP de la phase 4).
   import { liveQuery } from 'dexie'
   import { loadProgressContext } from '../../db/progress-data'
   import {
-    cardsByState, goalDays, pct, PERIODS, periodStart, retentionCounts, reviewBars, successRate, type Period,
+    cardsByState, goalDays, pct, periodStart, retentionCounts, reviewBars, successRate, type Period,
   } from '../../engine/progress'
   import Segmented from '../progress/Segmented.svelte'
   import SubHead from '../progress/SubHead.svelte'
@@ -42,8 +44,9 @@
   })
 
   const share = (n: number, total: number) => (total ? (n / total) * 100 : 0)
-  const fmt = (d: Date) => d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' })
-  const revised = (n: number) => `${n} carte${n > 1 ? 's' : ''} révisée${n > 1 ? 's' : ''}`
+  const fmt = (d: Date) => d.toLocaleDateString(localeOf(), { day: 'numeric', month: 'short' })
+  const revised = (n: number) => t('stats.revisees', { n })
+  let periods = $derived(periodOptions())
 </script>
 
 {#snippet infoIcon()}
@@ -51,23 +54,23 @@
 {/snippet}
 
 <section>
-  <SubHead title="Statistiques" />
-  <Segmented options={PERIODS} bind:value={period} label="Période" />
+  <SubHead title={t('stats.titre')} />
+  <Segmented options={periods} bind:value={period} label={t('stats.periode')} />
 
   {#if view}
     <div class="card block">
       <div class="row">
-        <span class="label">{period === 'tout' ? 'Cartes révisées par semaine' : 'Cartes révisées par jour'}</span>
-        {#if period !== 'tout'}<span class="muted small12">objectif {view.goalXp} XP ≈ {view.goal} cartes</span>{/if}
+        <span class="label">{period === 'tout' ? t('stats.parSemaine') : t('stats.parJour')}</span>
+        {#if period !== 'tout'}<span class="muted small12">{t('stats.objectif', { xp: view.goalXp, cartes: view.goal })}</span>{/if}
       </div>
       {#if view.total === 0}
         <!-- Audit UX/UI : sans données, une phrase plutôt qu'une rangée de zéros. -->
-        <p class="empty muted">Aucune carte révisée sur la période. Fais une session pour voir ton graphique se remplir.</p>
+        <p class="empty muted">{t('stats.vide')}</p>
       {:else}
       <div
         class="bars" class:dense={view.bars.length > 7}
         role="img"
-        aria-label={`Cartes révisées : ${view.bars.map((b) => `${fmt(b.start)} ${b.count}`).join(', ')}`}
+        aria-label={t('stats.barresAria', { liste: view.bars.map((b) => `${fmt(b.start)} ${b.count}`).join(', ') })}
       >
         {#each view.bars as b (b.start.getTime())}
           <div class="col">
@@ -78,51 +81,51 @@
         {/each}
       </div>
       {#if view.bars.length > 7}
-        <div class="row muted small11"><span>{fmt(view.bars[0].start)}</span><span>{period === 'tout' ? 'cette semaine' : "aujourd'hui"}</span></div>
+        <div class="row muted small11"><span>{fmt(view.bars[0].start)}</span><span>{period === 'tout' ? t('stats.cetteSemaine') : t('stats.aujourdhui')}</span></div>
       {/if}
       {/if}
       <span class="muted small12">
         {#if period === 'tout'}
-          {revised(view.total)} au total
+          {t('stats.total', { revisees: revised(view.total) })}
         {:else}
-          Objectif atteint {view.reached} jour{view.reached > 1 ? 's' : ''} sur {view.bars.length} · {revised(view.total)}
+          {t('stats.objectifAtteint', { n: view.reached, total: view.bars.length, revisees: revised(view.total) })}
         {/if}
       </span>
     </div>
 
     <div class="tiles">
       <button class="card tile tap" onclick={() => (info = 'retention')} aria-haspopup="dialog">
-        <span class="t-head"><span class="label">Rétention</span>{@render infoIcon()}</span>
+        <span class="t-head"><span class="label">{t('stats.retention')}</span>{@render infoIcon()}</span>
         {#if view.retention !== undefined}<span class="big ocre">{pct(view.retention)}</span>{/if}
-        <span class="muted small12">{view.retention === undefined ? 'Pas encore de carte arrivée à échéance.' : `retrouvées à l'échéance · ${view.ret.reviewed} carte${view.ret.reviewed > 1 ? 's' : ''}`}</span>
+        <span class="muted small12">{view.retention === undefined ? t('stats.retentionVide') : t('stats.retentionNote', { n: view.ret.reviewed })}</span>
       </button>
       <div class="card tile">
-        <span class="label">Taux de réussite</span>
+        <span class="label">{t('stats.reussite')}</span>
         {#if view.success !== undefined}<span class="big">{pct(view.success)}</span>{/if}
-        <span class="muted small12">{view.success === undefined ? 'Fais ton premier quiz pour voir ton taux.' : 'quiz et exercices'}</span>
+        <span class="muted small12">{view.success === undefined ? t('stats.reussiteVide') : t('stats.reussiteNote')}</span>
       </div>
     </div>
 
     <button class="card block tap" onclick={() => (info = 'etats')} aria-haspopup="dialog">
-      <span class="t-head"><span class="label">Mots par état</span>{@render infoIcon()}</span>
-      <span class="split" role="img" aria-label={`${view.states.nouvelles} pas encore vus, ${view.states.enCours} en cours, ${view.states.maitrisees} maîtrisés`}>
+      <span class="t-head"><span class="label">{t('stats.motsParEtat')}</span>{@render infoIcon()}</span>
+      <span class="split" role="img" aria-label={t('stats.etatsAria', { nouvelles: view.states.nouvelles, enCours: view.states.enCours, maitrisees: view.states.maitrisees })}>
         <span style:width="{share(view.states.nouvelles, view.totalWords)}%" class="s-new"></span>
         <span style:width="{share(view.states.enCours, view.totalWords)}%" class="s-mid"></span>
         <span style:width="{share(view.states.maitrisees, view.totalWords)}%" class="s-done"></span>
       </span>
       <span class="row muted small12">
-        <span class="lg"><i class="dot s-new"></i>Pas encore vus {view.states.nouvelles}</span>
-        <span class="lg"><i class="dot s-mid"></i>En cours {view.states.enCours}</span>
-        <span class="lg"><i class="dot s-done"></i>Maîtrisés {view.states.maitrisees}</span>
+        <span class="lg"><i class="dot s-new"></i>{t('stats.pasVus', { n: view.states.nouvelles })}</span>
+        <span class="lg"><i class="dot s-mid"></i>{t('stats.enCours', { n: view.states.enCours })}</span>
+        <span class="lg"><i class="dot s-done"></i>{t('stats.maitrises', { n: view.states.maitrisees })}</span>
       </span>
-      {#if view.states.suspendues}<span class="muted small12">Suspendus : {view.states.suspendues}</span>{/if}
+      {#if view.states.suspendues}<span class="muted small12">{t('stats.suspendus', { n: view.states.suspendues })}</span>{/if}
     </button>
   {/if}
 </section>
 
 {#if info === 'retention' && view}
   <InfoSheet kind="retention" value={view.retention} reviewed={view.ret.reviewed} recalled={view.ret.recalled}
-    periodLabel={PERIODS.find((p) => p.id === period)?.label === 'Tout' ? 'depuis le début' : `sur ${PERIODS.find((p) => p.id === period)?.label}`}
+    periodLabel={period === 'tout' ? t('stats.depuisDebut') : t('stats.surPeriode', { periode: periods.find((p) => p.id === period)?.label ?? '' })}
     onclose={() => (info = null)} />
 {:else if info === 'etats' && view}
   <InfoSheet kind="etats" states={view.states} onclose={() => (info = null)} />

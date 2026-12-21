@@ -14,6 +14,8 @@
   import Switch from '../kit/Switch.svelte'
   import { CITIES, cityOf } from '../../engine/theme-auto'
   import SubHead from '../progress/SubHead.svelte'
+  import { t } from '../../i18n'
+  import { localeOf } from '../../i18n/helpers'
 
   const settings = liveQuery(() => db.settings.get('me'))
   const profile = liveQuery(() => db.profile.get('me'))
@@ -43,9 +45,9 @@
     }
   }
   function lastShownLabel(day?: string): string {
-    if (!day) return 'aucun pour l’instant'
+    if (!day) return t('reglages.aucunPourLInstant')
     const [y, m, d] = day.split('-').map(Number)
-    return 'le ' + new Date(y, m - 1, d).toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' })
+    return t('reglages.le', { date: new Date(y, m - 1, d).toLocaleDateString(localeOf(), { weekday: 'long', day: 'numeric', month: 'long' }) })
   }
 
   let message = $state('')
@@ -57,7 +59,7 @@
 
   async function onExport() {
     downloadBackup(await exportAll(__APP_VERSION__))
-    message = 'Sauvegarde exportée.'
+    message = t('reglages.exportee')
   }
 
   async function onFile(e: Event) {
@@ -78,7 +80,7 @@
     downloadBackup(await exportAll(__APP_VERSION__, 'pre-update'))
     const sum = await importAll(pending.text)
     pending = null
-    message = `Sauvegarde importée : ${sum.cards} cartes, ${sum.reviews} révisions.`
+    message = t('reglages.importee', { cartes: sum.cards, revisions: sum.reviews })
   }
 
   async function onPersist() {
@@ -87,90 +89,86 @@
 </script>
 
 <section>
-  <SubHead title="Réglages" />
+  <SubHead title={t('reglages.titre')} />
 
   <div class="card group">
     <button class="row" onclick={() => (goalOpen = true)} aria-haspopup="dialog">
-      <span>Objectif du jour</span><span class="val">{goal} XP
+      <span>{t('reglages.objectif')}</span><span class="val">{t('reglages.objectifVal', { n: goal })}
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span>
     </button>
-    <Switch label="Sons" checked={s.sounds} onchange={(e) => { const on = e.currentTarget.checked; save({ sounds: on }); if (on) playMotif('juste') }} />
-    <Switch label="Musique des mini-jeux" checked={s.music !== false} disabled={!s.sounds} onchange={(e) => save({ music: e.currentTarget.checked })} />
+    <Switch label={t('reglages.sons')} checked={s.sounds} onchange={(e) => { const on = e.currentTarget.checked; save({ sounds: on }); if (on) playMotif('juste') }} />
+    <Switch label={t('reglages.musique')} checked={s.music !== false} disabled={!s.sounds} onchange={(e) => save({ music: e.currentTarget.checked })} />
     {#if s.music !== false && s.sounds}
-      <label class="row vol"><span>Volume de la musique</span>
-        <input type="range" min="5" max="100" step="5" value={Math.round((s.musicVolume ?? 0.35) * 100)} aria-label="Volume de la musique"
+      <label class="row vol"><span>{t('reglages.volume')}</span>
+        <input type="range" min="5" max="100" step="5" value={Math.round((s.musicVolume ?? 0.35) * 100)} aria-label={t('reglages.volume')}
           onchange={(e) => save({ musicVolume: Number(e.currentTarget.value) / 100 })} /></label>
     {/if}
-    <Switch label="Thème automatique" checked={s.themeAuto === true} onchange={(e) => save({ themeAuto: e.currentTarget.checked })} />
+    <Switch label={t('reglages.themeAuto')} checked={s.themeAuto === true} onchange={(e) => save({ themeAuto: e.currentTarget.checked })} />
     {#if s.themeAuto}
-      <label class="row vol"><span>Ville du soleil</span>
-        <select value={cityOf(s.themeCity).id} aria-label="Ville pour le lever et le coucher du soleil" onchange={(e) => save({ themeCity: e.currentTarget.value })}>
+      <label class="row vol"><span>{t('reglages.ville')}</span>
+        <select value={cityOf(s.themeCity).id} aria-label={t('reglages.villeAria')} onchange={(e) => save({ themeCity: e.currentTarget.value })}>
           {#each CITIES as c}<option value={c.id}>{c.name}</option>{/each}
         </select></label>
     {/if}
-    <Switch label="Vibrations" checked={s.vibrations} onchange={(e) => { const on = e.currentTarget.checked; save({ vibrations: on }); if (on) navigator.vibrate?.(VIBRATIONS.faux) }} />
-    <Switch label="Réduire les animations" checked={s.reduceMotion} onchange={(e) => save({ reduceMotion: e.currentTarget.checked })} />
+    <Switch label={t('reglages.vibrations')} checked={s.vibrations} onchange={(e) => { const on = e.currentTarget.checked; save({ vibrations: on }); if (on) navigator.vibrate?.(VIBRATIONS.faux) }} />
+    <Switch label={t('reglages.reduire')} checked={s.reduceMotion} onchange={(e) => save({ reduceMotion: e.currentTarget.checked })} />
   </div>
-  {#if s.themeAuto}<p class="muted note">Ivoire de l'aube au crépuscule du soir, Broderie la nuit, calculés sur ton téléphone (sans réseau). Il remplace le thème porté tant qu'il est activé.</p>{/if}
-  <p class="muted note">Prononciation : voix roumaine de ton téléphone. Elle a l'accent du roumain standard, pas l'accent moldave.</p>
+  {#if s.themeAuto}<p class="muted note">{t('reglages.themeAutoNote')}</p>{/if}
+  <p class="muted note">{t('reglages.prononciation')}</p>
 
-  <h2>Rappels</h2>
+  <h2>{t('reglages.rappels')}</h2>
   <div class="card group">
-    <Switch label="Rappels discrets" checked={remindersOn} disabled={remindersBusy || (support !== null && support !== 'ok')}
+    <Switch label={t('reglages.rappelsDiscrets')} checked={remindersOn} disabled={remindersBusy || (support !== null && support !== 'ok')}
       onchange={(e) => toggleReminders(e.currentTarget)} />
   </div>
   {#if support === 'pas-installee' || support === 'non-supporte'}
-    <p class="tint">Disponible seulement dans l'app Barza installée avec Chrome. Ici, Barza est ouverte dans un onglet (ou un autre navigateur).</p>
+    <p class="tint">{t('reglages.pasInstallee')}</p>
   {:else if support === 'bloquees'}
-    <p class="tint">Les notifications de Barza sont bloquées. Pour les autoriser : Paramètres Android › Applications › Barza › Notifications.</p>
+    <p class="tint">{t('reglages.bloquees')}</p>
   {:else if remindersOn}
-    <p class="muted note"><strong class="ok">Actifs.</strong> Dernier rappel : {lastShownLabel(s.reminderLastShownDay)}.</p>
+    <p class="muted note"><strong class="ok">{t('reglages.actifs')}</strong> {t('reglages.dernierRappel', { quand: lastShownLabel(s.reminderLastShownDay) })}</p>
     <p class="muted note">
-      Chrome décide du moment : parfois un par jour, parfois aucun pendant plusieurs jours. Plus tu ouvres Barza,
-      plus Chrome lui laisse de créneaux. Aucun rappel la nuit (22 h – 8 h).
+      {t('reglages.chromeDecide')}
     </p>
-    <button class="btn secondary block" onclick={() => showExampleReminder()}>Voir un exemple de rappel</button>
+    <button class="btn secondary block" onclick={() => showExampleReminder()}>{t('reglages.exemple')}</button>
   {:else}
     <p class="muted note">
-      Désactivés. Si tu les actives, Chrome choisit lui-même le moment, sans horaire fixe. Au plus un rappel par jour,
-      et seulement s'il y a des cartes à revoir et que tu n'as pas encore ouvert Barza ce jour-là.
+      {t('reglages.desactives')}
     </p>
   {/if}
 
-  <h2>Sauvegarde</h2>
-  <p class="muted note">Tes données restent sur ce téléphone. Exporte‑les de temps en temps.</p>
+  <h2>{t('reglages.sauvegarde')}</h2>
+  <p class="muted note">{t('reglages.donnees')}</p>
   <div class="stack">
-    <button class="btn block" onclick={onExport}>Exporter ma sauvegarde</button>
+    <button class="btn block" onclick={onExport}>{t('reglages.exporter')}</button>
     <label class="btn secondary block">
-      Importer une sauvegarde
+      {t('reglages.importer')}
       <input type="file" accept="application/json,.json" onchange={onFile} hidden />
     </label>
   </div>
   {#if pending}
     <div class="tint">
       <p>
-        Sauvegarde du {new Date(pending.preview.exportedAt).toLocaleDateString('fr-FR')} :
-        {pending.preview.cards} cartes, {pending.preview.reviews} révisions, {pending.preview.xp} XP.
-        Elle remplacera ta progression actuelle (exportée juste avant, par sécurité).
+        {t('reglages.apercu', { date: new Date(pending.preview.exportedAt).toLocaleDateString(localeOf()), cartes: pending.preview.cards, revisions: pending.preview.reviews, xp: pending.preview.xp })}
       </p>
       <div class="pair">
-        <button class="btn" onclick={confirmImport}>Remplacer</button>
-        <button class="btn secondary" onclick={() => (pending = null)}>Annuler</button>
+        <button class="btn" onclick={confirmImport}>{t('reglages.remplacer')}</button>
+        <button class="btn secondary" onclick={() => (pending = null)}>{t('reglages.annuler')}</button>
       </div>
     </div>
   {/if}
   {#if message}<p class="msg" role="status">{message}</p>{/if}
   <p class="muted note">
-    Stockage protégé :
-    {#if persisted === null}inconnu{:else if persisted}oui{:else}non · <button class="link" onclick={onPersist}>le demander</button>{/if}
+    {t('reglages.stockage')}
+    {#if persisted === null}{t('reglages.inconnu')}{:else if persisted}{t('reglages.oui')}{:else}{t('reglages.non')} · <button class="link" onclick={onPersist}>{t('reglages.demander')}</button>{/if}
   </p>
 
-  <h2>Niveau</h2>
+  <h2>{t('reglages.niveau')}</h2>
   <button class="btn secondary block" onclick={openPlacementTest}>
-    {$profile?.placement ? 'Refaire le test de positionnement' : 'Faire le test de positionnement'}
+    {$profile?.placement ? t('reglages.refaireTest') : t('reglages.faireTest')}
   </button>
 
-  <p class="muted note center">Barza {__APP_VERSION__}</p>
+  <p class="muted note center">{t('reglages.version', { version: __APP_VERSION__ })}</p>
 </section>
 
 {#if goalOpen}<GoalSheet current={goal} {converted} onclose={() => (goalOpen = false)} />{/if}
