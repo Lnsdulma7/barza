@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.92.2 — 2026-12-21
+
+Accueil : la scène d'hiver du renard et de Barza sur son nid est retirée de la rotation (demande de Léo) ; en hiver, il reste le feu et l'étang gelé. Fichier `renard.svg` supprimé.
+
 ## 0.92.1 — 2026-12-21
 
 Hors connexion, les scènes d'accueil en calques (feu, lavandes, chasse des cigognes) s'affichent maintenant en entier : leurs images WebP manquaient dans le cache hors-ligne (`vite.config.ts`, environ 1 Mo de plus à la mise à jour).
