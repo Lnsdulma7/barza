@@ -3,10 +3,10 @@ name: Construire l'app iPhone (simulateur, sans signature)
 # Vérifie que le projet iOS (Capacitor) se compile sur un Mac GitHub. Aucun compte Apple, aucun secret,
 # aucune signature : on construit pour le simulateur, ce qui suffit à détecter une casse.
 # Le dépôt est public : ne JAMAIS y mettre de certificat ni de profil Apple (voir docs/ios.md).
+# Lancement à la main (onglet Actions > « Construire l'app iPhone » > Run workflow) : les Mac de GitHub
+# n'ont pas démarré sur ce dépôt lors des essais (tâche annulée après 15 min sans exécuteur), donc on ne
+# bloque pas les PR dessus. À repasser en push/pull_request dès qu'un lancement manuel réussit.
 on:
-  push:
-    branches: [main]
-  pull_request:
   workflow_dispatch:
 
 permissions:

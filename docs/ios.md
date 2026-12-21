@@ -6,7 +6,7 @@ La même app (code Svelte) est emballée pour iPhone avec Capacitor 8, dans le d
 
 - `npm run build:ios` : construit le site pour l'app (`BARZA_NATIVE=1 BARZA_IOS=1` : base `/`, pas de service worker, dossier `dist-native/`) et le copie dans `ios/` (`cap sync ios`).
 - `npm run ios:build` : fait la même chose puis compile pour le simulateur, sans signature. Demande un Mac avec Xcode 26.
-- La CI « Construire l'app iPhone » le fait à chaque envoi sur un Mac GitHub (`macos-26`). **Elle ne demande ni compte Apple, ni secret** : elle prouve que le projet compile, elle ne produit pas d'app installable sur un vrai iPhone (il faut la signature d'Apple pour ça).
+- La CI « Construire l'app iPhone » (lancement à la main dans l'onglet Actions) le fait sur un Mac GitHub. **Elle n'a jamais pu démarrer lors des essais** (aucun Mac GitHub disponible pour ce dépôt : tâche annulée après 15 minutes) : le projet iOS n'a donc **pas encore été compilé**. À tester en premier sur un Mac. **Elle ne demande ni compte Apple, ni secret** : elle prouve que le projet compile, elle ne produit pas d'app installable sur un vrai iPhone (il faut la signature d'Apple pour ça).
 - Pour ouvrir le projet dans Xcode : `BARZA_IOS=1 npx cap open ios` (sur un Mac ; sans `BARZA_IOS=1`, Capacitor écrit l'identifiant Android dans un fichier de réglages iOS non suivi par git, sans effet sur le paquet mais à éviter).
 
 ## Différences avec la PWA
