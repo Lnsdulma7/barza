@@ -22,5 +22,10 @@ export async function saveFile(name: string, mime: string, text: string): Promis
   }
   const [{ Filesystem, Directory, Encoding }, { Share }] = await Promise.all([import('@capacitor/filesystem'), import('@capacitor/share')])
   const { uri } = await Filesystem.writeFile({ path: name, data: text, directory: Directory.Cache, encoding: Encoding.UTF8 })
-  await Share.share({ files: [uri], dialogTitle: name })
+  try {
+    await Share.share({ files: [uri], dialogTitle: name })
+  } finally {
+    // La copie dans le cache de l'app contient toute la progression : on ne la garde pas.
+    await Filesystem.deleteFile({ path: name, directory: Directory.Cache }).catch(() => undefined)
+  }
 }

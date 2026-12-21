@@ -94,8 +94,12 @@
   }
 
   async function onExport() {
-    await downloadBackup(await exportAll(__APP_VERSION__))
-    exported = true
+    try {
+      await downloadBackup(await exportAll(__APP_VERSION__))
+      exported = true
+    } catch (err) {
+      console.error('Export impossible', err)
+    }
   }
   async function onInstall() {
     if (install.available) {

@@ -5,6 +5,7 @@ import groovy.json.JsonSlurper
 // Version affichée = celle de package.json. Le code de version doit augmenter à chaque envoi sur Google Play :
 // il vient de ANDROID_VERSION_CODE (fixé à la publication), 1 par défaut pour les APK de test.
 def appVersion = new JsonSlurper().parse(file('../../package.json')).version
+def versionCodeValue = (System.getenv("ANDROID_VERSION_CODE") ?: "1").toInteger()
 
 android {
     namespace = "app.storklang.android"
@@ -13,8 +14,8 @@ android {
         applicationId "app.storklang.android"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode (System.getenv("ANDROID_VERSION_CODE") ?: "1").toInteger()
-        versionName appVersion
+        versionCode = versionCodeValue
+        versionName = appVersion
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
