@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../../i18n'
   import Consigne from '../Consigne.svelte'
   import { bumpChemin } from '../../db/jour-data'
   import { endFlow, inFlow } from '../jour/apprendre'
@@ -277,7 +278,7 @@
     const allGood = cellVerdicts.every((v) => v === 'juste')
     combo = allGood ? combo + 1 : 0
     bestCombo = Math.max(bestCombo, combo)
-    title = timedOut ? { text: 'Temps écoulé', tone: 'faux' } : verdictTitle(allGood ? 'juste' : 'faux', combo)
+    title = timedOut ? { text: t('quiz.correction.tempsEcoule'), tone: 'faux' } : verdictTitle(allGood ? 'juste' : 'faux', combo)
     cells.forEach((c, i) => {
       if (cellVerdicts![i] === 'faux') misses = [...misses, { wrong: typedCells[i], right: c.expected, what: `${current!.inf} · ${TENSE_BY_ID[currentTense!].au} · ${c.person}` }]
     })
@@ -342,7 +343,7 @@
       nextPrompt()
       return
     }
-    title = timedOut ? { text: 'Temps écoulé', tone: 'faux' } : verdictTitle(v, combo, { gaveUp: giveUp })
+    title = timedOut ? { text: t('quiz.correction.tempsEcoule'), tone: 'faux' } : verdictTitle(v, combo, { gaveUp: giveUp })
     verdict = v
     if (mode === 'boss') {
       boss = answerBoss(boss, v, total, saved)
@@ -404,7 +405,7 @@
     if (v === 'juste') correct += 1
     combo = v === 'juste' ? combo + 1 : 0
     bestCombo = Math.max(bestCombo, combo)
-    title = timeout ? { text: 'Temps écoulé', tone: 'faux' } : verdictTitle(v, combo)
+    title = timeout ? { text: t('quiz.correction.tempsEcoule'), tone: 'faux' } : verdictTitle(v, combo)
     answerFeedback(v, title.tone)
     const pickedText = picked === undefined ? '' : q.options[picked]
     if (v === 'faux') {
@@ -476,7 +477,7 @@
 
 {#snippet listen(text: string)}
   {#if canSpeak()}
-    <button class="cj-listen" aria-label="Écouter" onclick={() => speakRo(text)}>
+    <button class="cj-listen" aria-label={t('conj.ecouter')} onclick={() => speakRo(text)}>
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--ocre)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
     </button>
   {/if}
@@ -484,7 +485,7 @@
 
 {#snippet extras(key: string | undefined, limit: number)}
   {#if swordMsg}
-    <div class="note-obj" role="status"><img src={objetIcon('epee')} alt="" width="22" height="22" /><span><b>Question tranchée à l’épée.</b> Ni XP, ni cœur perdu, ni effet sur la note.</span></div>
+    <div class="note-obj" role="status"><img src={objetIcon('epee')} alt="" width="22" height="22" /><span><b>{t('quiz.tranchee.titre')}</b> {t('conjSession.tranchee')}</span></div>
   {/if}
   {#if obj.has('sablier') && key}
     <Sablier limitMs={limit} qKey={key} running={!gate && !confirmExit && !cheer} onexpire={onTimeout} />
@@ -492,7 +493,7 @@
 {/snippet}
 
 {#snippet letters()}
-  <div class="letters" aria-label="Lettres roumaines">
+  <div class="letters" aria-label={t('quiz.saisie.lettres')}>
     {#each LETTERS as l}
       <button class="letter" onpointerdown={(e) => e.preventDefault()} onclick={() => insertLetter(l)}>{l}</button>
     {/each}
@@ -500,13 +501,13 @@
 {/snippet}
 
 {#snippet closeBtn()}
-  <button class="cj-icon" aria-label="Quitter la séance" onclick={() => (answered ? (confirmExit = true) : quit())}>
+  <button class="cj-icon" aria-label={t('conjSession.quitterLabel')} onclick={() => (answered ? (confirmExit = true) : quit())}>
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
   </button>
 {/snippet}
 
 {#if loading}
-  <p class="muted">Préparation…</p>
+  <p class="muted">{t('conjSession.preparation')}</p>
 {:else if finished}
   <!-- Fin de séance -->
   <section class="screen">
@@ -518,19 +519,19 @@
       {/if}
       <div class="end-title">
         {#if mode === 'boss'}
-          <span class="ocre bold small14">{boss.won ? 'Boss vaincu !' : 'Pas cette fois'}</span>
-          <h1>{boss.won ? 'Bravo, Léo !' : 'Le boss résiste'}</h1>
-          <span class="muted small14">{boss.correct} bonne{boss.correct > 1 ? 's' : ''} réponse{boss.correct > 1 ? 's' : ''} sur {boss.index}</span>
+          <span class="ocre bold small14">{boss.won ? t('conjSession.fin.bossVaincu') : t('conjSession.fin.pasCetteFois')}</span>
+          <h1>{boss.won ? t('conjSession.fin.bravo') : t('conjSession.fin.bossResiste')}</h1>
+          <span class="muted small14">{t('conjSession.fin.bonnesSur', { n: boss.correct, total: boss.index })}</span>
         {:else if mode === 'sprint'}
-          <span class="ocre bold small14">{newRecord ? 'Nouveau record !' : 'Sprint terminé'}</span>
-          <h1>{correct} bonne{correct > 1 ? 's' : ''} réponse{correct > 1 ? 's' : ''}</h1>
-          <span class="muted small14">Ton record : {record}</span>
+          <span class="ocre bold small14">{newRecord ? t('conjSession.fin.record') : t('conjSession.fin.sprintTermine')}</span>
+          <h1>{t('conjSession.fin.bonnes', { n: correct })}</h1>
+          <span class="muted small14">{t('conjSession.fin.tonRecord', { n: record })}</span>
         {:else if total === 0}
-          <h1>Rien à travailler</h1>
-          <span class="muted small14">Aucun exercice ne correspond à ces réglages.</span>
+          <h1>{t('conjSession.fin.rien')}</h1>
+          <span class="muted small14">{t('conjSession.fin.rienTexte')}</span>
         {:else}
-          <h1>Séance terminée</h1>
-          <span class="muted small14">{correct} forme{correct > 1 ? 's' : ''} juste{correct > 1 ? 's' : ''} sur {answered}</span>
+          <h1>{t('conjSession.fin.terminee')}</h1>
+          <span class="muted small14">{t('conjSession.fin.justesSur', { n: correct, total: answered })}</span>
         {/if}
       </div>
     </div>
@@ -538,46 +539,46 @@
     {#if total > 0 || mode === 'sprint'}<XpFin {since} cap={obj.cap} /><CoeursFin lost={lostHearts} refund={heartsRefund(correct, answered, lostHearts, mode === 'boss')} key="conj:{since.getTime()}" />{/if}
     {#if mode === 'boss' && boss.won && loot}
       {#if loot.chest}
-        <a class="cj-card row-card loot" href="#/profil/coffre/{encodeURIComponent(loot.chestKey ?? '')}"><img src={objetIcon('coffre')} alt="" width="32" height="32" /><span class="grow-t"><b>Coffre de Chișinău</b><span class="muted small12">+{loot.lei} lei · Ouvrir le coffre</span></span></a>
+        <a class="cj-card row-card loot" href="#/profil/coffre/{encodeURIComponent(loot.chestKey ?? '')}"><img src={objetIcon('coffre')} alt="" width="32" height="32" /><span class="grow-t"><b>{t('conjSession.fin.coffre')}</b><span class="muted small12">{t('conjSession.fin.coffreSous', { lei: loot.lei })}</span></span></a>
       {:else if loot.objet}
-        <div class="cj-card row-card loot"><img src={objetIcon(loot.objet)} alt="" width="32" height="32" /><span class="grow-t"><b>Spiridușul lâche un objet</b><span class="muted small12">Rangé dans ton sac</span></span></div>
+        <div class="cj-card row-card loot"><img src={objetIcon(loot.objet)} alt="" width="32" height="32" /><span class="grow-t"><b>{t('conjSession.fin.objet')}</b><span class="muted small12">{t('conjSession.fin.objetSous')}</span></span></div>
       {/if}
       {#if tropheeUps?.length}<TropheeGagne ups={tropheeUps} />{/if}
     {:else if mode === 'boss'}
-      <p class="muted small14">Les formes ratées reviennent dans « À revoir ». Retente quand tu veux, rien n'est perdu.</p>
+      <p class="muted small14">{t('conjSession.fin.ratees')}</p>
     {/if}
     {#if bestCombo >= 3}
-      <div class="cj-card row-card"><span class="muted small14">Meilleur combo</span><span class="bold ocre">×{bestCombo}</span></div>
+      <div class="cj-card row-card"><span class="muted small14">{t('quiz.fin.meilleurCombo')}</span><span class="bold ocre">×{bestCombo}</span></div>
     {/if}
     {#if misses.length}
       <div class="cj-card misses">
-        <span class="bold">{misses.length} erreur{misses.length > 1 ? 's' : ''} à revoir</span>
+        <span class="bold">{t('conjSession.fin.erreurs', { n: misses.length })}</span>
         {#each misses.slice(0, 6) as m}
           <span class="small14"><span class="muted">{m.what}</span> : <s class="muted">{m.wrong}</s> → <b lang="ro">{m.right}</b></span>
         {/each}
-        <span class="muted small12">Ces formes reviendront dans « Réviser mes conjugaisons ».</span>
+        <span class="muted small12">{t('conjSession.fin.reviendront')}</span>
       </div>
     {/if}
     <div class="grow"></div>
     {#if total > 0 || mode === 'sprint'}
-      <button class="btn secondary block" onclick={start}>{mode === 'boss' ? 'Retenter le boss' : 'Recommencer'}</button>
+      <button class="btn secondary block" onclick={start}>{mode === 'boss' ? t('conjSession.fin.retenter') : t('conjSession.fin.recommencer')}</button>
     {/if}
-    <button class="btn block cj-big" onclick={quit}>Terminer</button>
+    <button class="btn block cj-big" onclick={quit}>{t('conjSession.fin.terminer')}</button>
   </section>
 {:else if mode === 'tableau' && current && currentTense}
   <!-- C4 · Tableau à compléter -->
   <section class="screen">
     <div class="top">
-      <div class="progress" role="progressbar" aria-label="Progression" aria-valuemin="0" aria-valuemax={total} aria-valuenow={progressNow}><div style:width="{(progressNow / Math.max(1, total)) * 100}%"></div></div>
+      <div class="progress" role="progressbar" aria-label={t('commun.progression')} aria-valuemin="0" aria-valuemax={total} aria-valuenow={progressNow}><div style:width="{(progressNow / Math.max(1, total)) * 100}%"></div></div>
       <span class="count">{progressNow}/{total}</span>
       {@render closeBtn()}
     </div>
-    <div class="meta"><span class="meta-l"><span class="muted small12">{cfg?.title && cfg.title !== 'Tableau' ? `Tableau · ${cfg.title}` : 'Tableau'}</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}</span><Combo {since} /></div>
+    <div class="meta"><span class="meta-l"><span class="muted small12">{cfg?.title && cfg.title !== t('conjSession.tableau.titre') ? t('conjSession.tableau.titreNom', { nom: cfg.title }) : t('conjSession.tableau.titre')}</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}</span><Combo {since} /></div>
     <div class="ghost-l"><FantomeChip kind="conjugaison" {since} tick={answered} /></div>
     <ObjetsBarre {obj} qKey={cellVerdicts ? undefined : `t${index}`} started={answered > 0} lanternOk={false} onsword={onSword} place="conjugaison" />
     {@render extras(cellVerdicts ? undefined : `t${index}-${current.id}`, sablierMs('conj-tableau:') * cells.length)}
     <div class="ask">
-      <Consigne>Conjugue au <b class="ocre">{TENSE_BY_ID[currentTense].au}</b></Consigne>
+      <Consigne>{t('conjSession.tableau.conjugueAu')} <b class="ocre">{TENSE_BY_ID[currentTense].au}</b></Consigne>
       <div class="verb"><span lang="ro" class="inf">{current.inf}</span><span class="muted">{current.fr}</span></div>
     </div>
 
@@ -587,7 +588,7 @@
           <span class="person">{c.person}</span>
           {#if cellVerdicts}
             <span lang="ro" class="res {cellVerdicts[i]}">
-              {#if cellVerdicts[i] === 'faux'}<s class="muted">{typedCells[i]}</s> <b>{c.expected}</b>{:else}{c.expected}{#if cellVerdicts[i] === 'presque'}<span class="small12 ocre"> (diacritiques)</span>{/if}{/if}
+              {#if cellVerdicts[i] === 'faux'}<s class="muted">{typedCells[i]}</s> <b>{c.expected}</b>{:else}{c.expected}{#if cellVerdicts[i] === 'presque'}<span class="small12 ocre">{t('conjSession.tableau.diacritiques')}</span>{/if}{/if}
             </span>
           {:else}
             <input bind:this={inputs[i]} bind:value={typedCells[i]} lang="ro" placeholder="…" autocomplete="off" autocapitalize="off" spellcheck="false"
@@ -601,24 +602,24 @@
     {#if cellVerdicts}
       {@const ok = cellVerdicts.filter((v) => v !== 'faux').length}
       <div class="panel" class:bad={ok < cells.length} class:excellent={title?.tone === 'excellent'} role="status">
-        <div class="panel-top"><span class="score">{ok} sur {cells.length}</span>{@render listen(cells.map((c) => c.expected).join(', '))}</div>
+        <div class="panel-top"><span class="score">{t('conjSession.tableau.score', { n: ok, total: cells.length })}</span>{@render listen(cells.map((c) => c.expected).join(', '))}</div>
         {#if timedOut}<span class="small14">{TIMEOUT_TEXT}</span>{/if}{#if reste !== undefined}<PerteCoeur {reste} />{/if}{#if prot}<ProtectionMsg by={prot} />{/if}
         {#if ok < cells.length}
-          <p class="small14">Les formes ratées vont au journal d'erreurs, et ce tableau reviendra plus tôt.</p>
+          <p class="small14">{t('conjSession.tableau.journal')}</p>
         {:else if cellVerdicts.some((v) => v === 'presque')}
-          <p class="small14">Juste, attention aux diacritiques (ă, â, î, ș, ț).</p>
+          <p class="small14">{t('conjSession.correction.presqueTableau')}</p>
         {:else}
-          <p class="small14 praise" lang={title?.lang}>{title?.text ?? 'Parfait.'}</p>
+          <p class="small14 praise" lang={title?.lang}>{title?.text ?? t('conjSession.tableau.parfait')}</p>
         {/if}
-        {#if current.alternations?.length && ok < cells.length}<p lang="ro" class="muted small12">Alternances : {current.alternations.join(' ; ')}</p>{/if}
-        <button class="btn block cj-big" onclick={nextTable}>Continuer</button>
+        {#if current.alternations?.length && ok < cells.length}<p lang="ro" class="muted small12">{t('conjSession.tableau.alternances', { liste: current.alternations.join(' ; ') })}</p>{/if}
+        <button class="btn block cj-big" onclick={nextTable}>{t('quiz.correction.continuer')}</button>
       </div>
     {:else}
       <div class="bottom">
         {@render letters()}
         <div class="actions">
-          <button class="btn cj-big block" disabled={!tableReady} onclick={() => validateTable()}>Valider</button>
-          <button class="dunno" onclick={() => validateTable(true)}>Je ne sais pas</button>
+          <button class="btn cj-big block" disabled={!tableReady} onclick={() => validateTable()}>{t('quiz.saisie.valider')}</button>
+          <button class="dunno" onclick={() => validateTable(true)}>{t('quiz.saisie.jeNeSaisPas')}</button>
         </div>
       </div>
     {/if}
@@ -627,57 +628,57 @@
   <!-- C4 · Choix du temps en contexte -->
   <section class="screen">
     <div class="top">
-      <div class="progress" role="progressbar" aria-label="Progression" aria-valuemin="0" aria-valuemax={total} aria-valuenow={index}><div style:width="{(index / Math.max(1, total)) * 100}%"></div></div>
+      <div class="progress" role="progressbar" aria-label={t('commun.progression')} aria-valuemin="0" aria-valuemax={total} aria-valuenow={index}><div style:width="{(index / Math.max(1, total)) * 100}%"></div></div>
       <span class="count">{index}/{total}</span>
       {@render closeBtn()}
     </div>
-    <div class="meta"><span class="meta-l"><span class="muted small12">Choix du temps en contexte</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}</span><Combo {since} /></div>
+    <div class="meta"><span class="meta-l"><span class="muted small12">{t('conjSession.choix.titre')}</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}</span><Combo {since} /></div>
     <div class="ghost-l"><FantomeChip kind="conjugaison" {since} tick={answered} /></div>
     <ObjetsBarre {obj} qKey={verdict ? undefined : `c${index}`} started={answered > 0} lanternOk={false} onsword={onSword} place="conjugaison" />
     {@render extras(verdict ? undefined : `c${index}-${q.before}`, sablierMs('conj-choix'))}
     <div class="ask">
-      <Consigne text="Choisis la forme qui convient" />
+      <Consigne text={t('conjSession.choix.consigne')} />
       <p lang="ro" class="sentence">{q.before}<span class="hole" class:ok={!!verdict}>{verdict ? q.options[q.answerIndex] : picked !== undefined ? q.options[picked] : ' '}</span>{q.after}</p>
-      {#if !verdict}<details class="tr"><summary>Voir la traduction</summary><span>{q.fr}</span></details>{/if}
+      {#if !verdict}<details class="tr"><summary>{t('conjSession.choix.traduction')}</summary><span>{q.fr}</span></details>{/if}
     </div>
     <div class="grow"></div>
     {#if verdict}
       <div class="panel" class:bad={verdict === 'faux' && !gaveUp} class:mid={verdict === 'presque'} class:excellent={title?.tone === 'excellent'} class:abandon={gaveUp} role="status">
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
         {#if timedOut}<span class="small14">{TIMEOUT_TEXT}</span>{/if}{#if reste !== undefined}<PerteCoeur {reste} />{/if}{#if prot}<ProtectionMsg by={prot} />{/if}
-        {#if verdict === 'faux' && picked !== undefined}<span class="small14">Ta réponse : <s lang="ro">{q.options[picked]}</s></span>{/if}
+        {#if verdict === 'faux' && picked !== undefined}<span class="small14">{t('conjSession.correction.taReponseDeux')} <s lang="ro">{q.options[picked]}</s></span>{/if}
         <div class="expected"><span class="grow2"><span lang="ro" class="bold">{q.before}{q.options[q.answerIndex]}{q.after}</span><span class="muted small14">{q.fr}</span></span>{@render listen(q.before + q.options[q.answerIndex] + q.after)}</div>
         {#if q.explain}<p class="small14">{q.explain}</p>{/if}
-        <button class="btn block cj-big" onclick={nextChoice}>Continuer</button>
+        <button class="btn block cj-big" onclick={nextChoice}>{t('quiz.correction.continuer')}</button>
       </div>
     {:else}
-      <div class="choices" role="radiogroup" aria-label="Propositions">
+      <div class="choices" role="radiogroup" aria-label={t('quiz.propositions')}>
         {#each q.options as o, i}
           <button role="radio" aria-checked={picked === i} class="choice" class:sel={picked === i} lang="ro" onclick={() => (picked = i)}>{o}</button>
         {/each}
       </div>
-      <div class="bottom"><button class="btn block cj-big" disabled={picked === undefined} onclick={() => validateChoice()}>Valider</button></div>
+      <div class="bottom"><button class="btn block cj-big" disabled={picked === undefined} onclick={() => validateChoice()}>{t('quiz.saisie.valider')}</button></div>
     {/if}
   </section>
 {:else if prompt}
   <!-- C4 · Sprint, roulette ; B1 · boss -->
   <section class="screen">
     {#if mode === 'sprint'}
-      <div class="top"><span class="muted small12 grow">Sprint · {SPRINT_SECONDS} secondes</span>{@render closeBtn()}</div>
+      <div class="top"><span class="muted small12 grow">{t('conjSession.sprint.titre', { n: SPRINT_SECONDS })}</span>{@render closeBtn()}</div>
       <div class="sprint-head">
-        <div class="ring" role="timer" aria-label="{left} secondes restantes" style:--p="{(left / SPRINT_SECONDS) * 100}%"><span>{left}</span></div>
-        <div class="sprint-score"><span class="big-num">{correct}</span><span class="muted small14">bonne{correct > 1 ? 's' : ''} réponse{correct > 1 ? 's' : ''}</span>{#if record > 0}<span class="ocre bold small14">Ton record : {record}</span>{/if}</div>
+        <div class="ring" role="timer" aria-label={t('conjSession.sprint.restantes', { n: left })} style:--p="{(left / SPRINT_SECONDS) * 100}%"><span>{left}</span></div>
+        <div class="sprint-score"><span class="big-num">{correct}</span><span class="muted small14">{t('conjSession.fin.bonnesLabel', { n: correct })}</span>{#if record > 0}<span class="ocre bold small14">{t('conjSession.fin.tonRecord', { n: record })}</span>{/if}</div>
       </div>
     {:else}
       <div class="top">
-        <div class="progress" role="progressbar" aria-label="Progression" aria-valuemin="0" aria-valuemax={total} aria-valuenow={progressNow}><div style:width="{(progressNow / Math.max(1, total)) * 100}%"></div></div>
+        <div class="progress" role="progressbar" aria-label={t('commun.progression')} aria-valuemin="0" aria-valuemax={total} aria-valuenow={progressNow}><div style:width="{(progressNow / Math.max(1, total)) * 100}%"></div></div>
         <span class="count">{progressNow}/{total}</span>
         {@render closeBtn()}
       </div>
       <div class="meta">
-        <span class="meta-l"><span class="muted small12">{mode === 'boss' ? (cfg?.title ?? 'Boss : les irréguliers') : 'Roulette · au hasard'}</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}</span>
+        <span class="meta-l"><span class="muted small12">{mode === 'boss' ? (cfg?.title ?? t('conj.boss.titreBoss')) : t('conjSession.roulette.titre')}</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}</span>
         {#if mode === 'boss'}
-          <span class="muted small12">Erreurs <b class="accent-t">{BOSS_HEARTS - boss.hearts}</b> / {BOSS_HEARTS}</span>
+          <span class="muted small12">{t('conjSession.erreursBoss')} <b class="accent-t">{BOSS_HEARTS - boss.hearts}</b> / {BOSS_HEARTS}</span>
         {:else}<Combo {since} />{/if}
       </div>
       {#if mode === 'roulette'}
@@ -690,16 +691,16 @@
 
     {#if mode === 'roulette'}
       <div class="reels">
-        <div class="reel"><span class="cj-label">Verbe</span><div class="box"><span lang="ro">{prompt.inf}</span></div></div>
-        <div class="reel"><span class="cj-label">Temps</span><div class="box"><span>{TENSE_BY_ID[prompt.tense].label}</span></div></div>
-        <div class="reel"><span class="cj-label">Personne</span><div class="box"><span lang="ro">{prompt.person}</span></div></div>
+        <div class="reel"><span class="cj-label">{t('conjSession.roulette.verbe')}</span><div class="box"><span lang="ro">{prompt.inf}</span></div></div>
+        <div class="reel"><span class="cj-label">{t('conjSession.roulette.temps')}</span><div class="box"><span>{TENSE_BY_ID[prompt.tense].label}</span></div></div>
+        <div class="reel"><span class="cj-label">{t('conjSession.roulette.personne')}</span><div class="box"><span lang="ro">{prompt.person}</span></div></div>
       </div>
       {#if !verdict}
-        <button class="relaunch" disabled={relaunches <= 0} onclick={relaunch}>Relancer ({relaunches} restant{relaunches > 1 ? 's' : ''})</button>
+        <button class="relaunch" disabled={relaunches <= 0} onclick={relaunch}>{t('conjSession.roulette.relancer', { n: relaunches })}</button>
       {/if}
     {:else}
       <div class="ask">
-        <Consigne text="Écris la forme conjuguée" />
+        <Consigne text={t('conjSession.roulette.consigne')} />
         <div class="cj-chips">
           <span class="cj-chip on static" lang="ro">{prompt.inf}</span>
           <span class="cj-chip static">{TENSE_BY_ID[prompt.tense].label}</span>
@@ -711,16 +712,16 @@
 
     {#if !verdict}
       <label class="field">
-        <span class="muted small12">Ta réponse</span>
+        <span class="muted small12">{t('quiz.saisie.taReponse')}</span>
         <input bind:this={single} bind:value={typed} lang="ro" autocomplete="off" autocapitalize="off" spellcheck="false" {...{ autocorrect: 'off' }} />
       </label>
       {#if mode === 'sprint'}
-        <div class="hist" aria-label="Dernières réponses" aria-live="polite">
+        <div class="hist" aria-label={t('conjSession.sprint.derniers')} aria-live="polite">
           {#each history as h}
             <span class={h.ok}>{h.ok === 'faux' ? '✗' : '✓'} <span lang="ro">{h.text}</span>{#if h.ok === 'faux'} → <b lang="ro">{h.expected}</b> <span class="muted">· {h.what}</span>{/if}</span>
           {/each}
         </div>
-        <span class="muted small12">Pas de correction détaillée pendant le sprint : le récapitulatif vient à la fin.</span>
+        <span class="muted small12">{t('conjSession.sprint.pasDeCorrection')}</span>
       {/if}
     {/if}
     <div class="grow"></div>
@@ -729,18 +730,18 @@
       <div class="panel" class:bad={verdict === 'faux' && !gaveUp} class:mid={verdict === 'presque'} class:excellent={title?.tone === 'excellent'} class:abandon={gaveUp} role="status">
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
         {#if timedOut}<span class="small14">{TIMEOUT_TEXT}</span>{/if}{#if reste !== undefined}<PerteCoeur {reste} />{/if}{#if prot}<ProtectionMsg by={prot} />{/if}
-        {#if verdict !== 'juste' && !gaveUp}<span class="small14">Ta réponse : <s lang="ro">{typed}</s></span>{/if}
-        <div class="expected"><span class="grow2"><span class="muted small12">{verdict === 'juste' ? 'Réponse' : 'Réponse attendue'}</span><span lang="ro" class="bold">{prompt.expected}</span>{#if prompt.accepted.length > 1}<span lang="ro" class="muted small12">aussi : {prompt.accepted.filter((a) => a !== prompt!.expected).join(', ')}</span>{/if}</span>{@render listen(prompt.expected)}</div>
-        {#if verdict === 'presque'}<p class="small14">Juste, attention aux diacritiques.{mode === 'boss' ? ' Pas de cœur perdu.' : ''}</p>{/if}
-        {#if mode === 'boss' && verdict === 'faux'}<p class="small14">{boss.hearts > 0 ? `Encore ${boss.hearts} cœur${boss.hearts > 1 ? 's' : ''}.` : 'Plus de cœur.'}</p>{/if}
-        <button class="btn block cj-big" onclick={nextSingle}>{mode === 'boss' && boss.done ? 'Voir le résultat' : 'Continuer'}</button>
+        {#if verdict !== 'juste' && !gaveUp}<span class="small14">{t('conjSession.correction.taReponseDeux')} <s lang="ro">{typed}</s></span>{/if}
+        <div class="expected"><span class="grow2"><span class="muted small12">{verdict === 'juste' ? t('quiz.correction.reponse') : t('quiz.correction.attendue')}</span><span lang="ro" class="bold">{prompt.expected}</span>{#if prompt.accepted.length > 1}<span lang="ro" class="muted small12">{t('conjSession.correction.aussi', { formes: prompt.accepted.filter((a) => a !== prompt!.expected).join(', ') })}</span>{/if}</span>{@render listen(prompt.expected)}</div>
+        {#if verdict === 'presque'}<p class="small14">{t('conjSession.correction.presque')}{mode === 'boss' ? t('conjSession.correction.presqueBoss') : ''}</p>{/if}
+        {#if mode === 'boss' && verdict === 'faux'}<p class="small14">{boss.hearts > 0 ? t('conjSession.correction.coeursRestants', { n: boss.hearts }) : t('conjSession.correction.plusDeCoeur')}</p>{/if}
+        <button class="btn block cj-big" onclick={nextSingle}>{mode === 'boss' && boss.done ? t('conjSession.correction.voirResultat') : t('quiz.correction.continuer')}</button>
       </div>
     {:else}
       <div class="bottom">
         {@render letters()}
         <div class="actions">
-          <button class="btn cj-big block" disabled={!typed.trim()} onclick={() => validateSingle()}>Valider</button>
-          {#if mode !== 'sprint'}<button class="dunno" onclick={() => validateSingle(true)}>Je ne sais pas</button>{/if}
+          <button class="btn cj-big block" disabled={!typed.trim()} onclick={() => validateSingle()}>{t('quiz.saisie.valider')}</button>
+          {#if mode !== 'sprint'}<button class="dunno" onclick={() => validateSingle(true)}>{t('quiz.saisie.jeNeSaisPas')}</button>{/if}
         </div>
       </div>
     {/if}
@@ -759,11 +760,11 @@
   <div class="scrim" role="presentation" onclick={() => (confirmExit = false)}></div>
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="exit-title">
     <div class="handle" aria-hidden="true"></div>
-    <h1 id="exit-title">Quitter la séance ?</h1>
-    <p class="muted">Tes réponses déjà données sont gardées.</p>
+    <h1 id="exit-title">{t('conjSession.quitter.titre')}</h1>
+    <p class="muted">{t('conjSession.quitter.texte')}</p>
     <!-- svelte-ignore a11y_autofocus -->
-    <button class="btn block cj-big" autofocus onclick={() => (confirmExit = false)}>Continuer</button>
-    <button class="btn secondary block" onclick={quit}>Quitter</button>
+    <button class="btn block cj-big" autofocus onclick={() => (confirmExit = false)}>{t('commun.continuer')}</button>
+    <button class="btn secondary block" onclick={quit}>{t('commun.quitter')}</button>
   </div>
 {/if}
 

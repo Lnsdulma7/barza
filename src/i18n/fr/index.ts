@@ -3,9 +3,10 @@ import { accueil } from './accueil'
 import { langues, nav } from './nav'
 import { apprendre, gramTheme, lecon } from './apprendre'
 import { commun, erreurs, fiche, formes, genre, memo, mesCartes, pointsFaibles, session } from './cartes'
+import { conjSession } from './conjSession'
 import { conj } from './conj'
 import { gramSession } from './gramSession'
 import { quiz } from './quiz'
 import { reviser } from './reviser'
 
-export const fr = { nav, langues, accueil, reviser, quiz, commun, genre, formes, session, mesCartes, pointsFaibles, fiche, erreurs, memo, apprendre, lecon, gramTheme, gramSession, conj } as const
+export const fr = { nav, langues, accueil, reviser, quiz, commun, genre, formes, session, mesCartes, pointsFaibles, fiche, erreurs, memo, apprendre, lecon, gramTheme, gramSession, conj, conjSession } as const
