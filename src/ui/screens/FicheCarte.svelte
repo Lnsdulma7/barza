@@ -1,5 +1,7 @@
 <script lang="ts">
-  import { tx } from '../../engine/langs'
+  import { t } from '../../i18n'
+  import { localeOf, sens, tSplit } from '../../i18n/helpers'
+  import { getUiLang, tx } from '../../engine/langs'
   // R4 · Fiche carte : traduction, note MD, exemples, historique, suspendre / réinitialiser.
   import { liveQuery } from 'dexie'
   import { itemHistory, itemStatus, nextDue, STATUS_LABELS } from '../../engine/cards-list'
@@ -14,6 +16,7 @@
 
   const detail = $derived(liveQuery(() => loadItemDetail(itemId)))
 
+  const reinitTitre = tSplit('fiche.reinitTitre', 'mot')
   let confirmReset = $state(false)
   let showAll = $state(false)
 
@@ -36,31 +39,30 @@
       twoWays: history.some((h) => h.kind === 'review' && h.direction === 'prod') || d.cards.some((c) => c.direction === 'prod'),
       hasProd: d.cards.some((c) => c.direction === 'prod'),
       suspended,
-      next: suspended ? 'suspendue' : !next ? 'pas encore vue' : isDue({ due: next } as never, now) ? "aujourd'hui" : `dans ${formatInterval(now, next)}`,
+      next: suspended ? t('fiche.suspendue') : !next ? t('fiche.pasEncoreVue') : isDue({ due: next } as never, now) ? t('fiche.aujourdhui') : t('fiche.dans', { duree: formatInterval(now, next) }),
     } as const
   })
 
-  const GENRES = { m: 'masculin', f: 'féminin', n: 'neutre' } as const
   function describe(item: CardItem, packTitle: string): string {
     const parts: string[] = []
     if (item.type === 'vocab') {
       let pos: string = item.pos
-      if (item.gender) pos += ' ' + GENRES[item.gender]
-      if (item.forms && !item.forms.sg && !item.forms.sgDef && item.forms.plDef) pos += ' pluriel'
+      if (item.gender) pos += ' ' + t(`genre.${item.gender}`)
+      if (item.forms && !item.forms.sg && !item.forms.sgDef && item.forms.plDef) pos += ' ' + t('fiche.pluriel')
       parts.push(pos)
     } else {
-      parts.push(item.register && item.register !== 'courant' ? `expression (${item.register})` : 'expression')
+      parts.push(item.register && item.register !== 'courant' ? t('fiche.expressionRegistre', { registre: item.register }) : t('fiche.expression'))
     }
     parts.push(item.level)
-    const themes = item.tags.filter((t) => t.startsWith('theme:')).map((t) => themeLabel(t.slice(6)).toLowerCase())
+    const themes = item.tags.filter((tag) => tag.startsWith('theme:')).map((tag) => themeLabel(tag.slice(6)).toLowerCase())
     if (themes.length) parts.push(themes.join(', '))
-    parts.push(`pack ${packTitle}`)
+    parts.push(t('fiche.pack', { titre: packTitle }))
     return parts.join(' · ')
   }
 
   const fmtDate = (d: Date) => {
     const sameYear = d.getFullYear() === new Date().getFullYear()
-    return d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'short', ...(sameYear ? {} : { year: 'numeric' }) })
+    return d.toLocaleDateString(localeOf(), { day: 'numeric', month: 'short', ...(sameYear ? {} : { year: 'numeric' }) })
   }
 
   async function toggleSuspend() {
@@ -75,20 +77,20 @@
 
 <section>
   <div class="head">
-    <a href="#/reviser/cartes" aria-label="Retour à Mes cartes" class="back">
+    <a href="#/reviser/cartes" aria-label={t('fiche.retourLabel')} class="back">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
     </a>
-    <h1>Fiche carte</h1>
+    <h1>{t('fiche.titre')}</h1>
   </div>
   <div class="frise" aria-hidden="true"></div>
 
   {#if view && !view.item}
-    <div class="card center"><p class="m0">Cette carte n'existe plus dans les packs installés.</p></div>
+    <div class="card center"><p class="m0">{t('fiche.disparue')}</p></div>
   {:else if view?.item}
     {@const item = view.item}
     <div class="word">
       {#if canSpeak()}
-        <button class="listen" aria-label="Écouter" onclick={() => speakRo(item.ro)}>
+        <button class="listen" aria-label={t('commun.ecouter')} onclick={() => speakRo(item.ro)}>
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
         </button>
       {/if}
@@ -100,12 +102,12 @@
     </div>
     <span class="meta">{describe(item, tx(view.pack.title))}</span>
     {#if item.type === 'phrase' && item.literal}
-      <span class="meta">Mot à mot : « {tx(item.literal)} »</span>
+      <span class="meta">{t('fiche.motAMot', { texte: tx(item.literal) })}</span>
     {/if}
 
     {#if item.alt?.length}
       <div class="card altbox">
-        <span class="bold small13">On dit aussi</span>
+        <span class="bold small13">{t('fiche.onDitAussi')}</span>
         {#each item.alt as a}
           <span class="note"><b lang="ro">{a.ro}</b>{#if a.note} : {tx(a.note)}{/if}</span>
         {/each}
@@ -114,15 +116,15 @@
 
     {#if item.region}
       <div class="card mdbox">
-        <span class="mdhead"><span class="md">MD</span><span class="bold">Usage moldave</span></span>
+        <span class="mdhead"><span class="md">MD</span><span class="bold">{t('fiche.usageMoldave')}</span></span>
         <span class="note">{tx(item.region.note)}</span>
         {#if item.review?.status === 'natif-requis'}
-          <span class="muted small12">À faire confirmer par un locuteur natif.</span>
+          <span class="muted small12">{t('fiche.natif')}</span>
         {/if}
       </div>
     {:else if item.review?.status === 'doute'}
       <div class="card mdbox">
-        <span class="bold small13">Formulation à vérifier</span>
+        <span class="bold small13">{t('fiche.aVerifier')}</span>
         {#if item.review.note}<span class="note">{item.review.note}</span>{/if}
       </div>
     {/if}
@@ -136,40 +138,40 @@
 
     <div class="card hist">
       <div class="hist-head">
-        <span class="kicker">Historique</span>
-        <span class="muted small12">prochaine : {view.next}</span>
+        <span class="kicker">{t('fiche.historique')}</span>
+        <span class="muted small12">{t('fiche.prochaine', { quand: view.next })}</span>
       </div>
       {#if view.history.length === 0}
-        <span class="muted small13">Pas encore révisée.</span>
+        <span class="muted small13">{t('fiche.pasEncoreRevisee')}</span>
       {/if}
       {#each showAll ? view.history : view.history.slice(0, 8) as h}
         <div class="hrow">
           <span class="muted">{fmtDate(h.at)}</span>
           {#if h.kind === 'reset'}
-            <span class="bold ocre">Réinitialisée</span>
+            <span class="bold ocre">{t('fiche.reinitialisee')}</span>
           {:else}
             <span>
-              {#if view.twoWays}<span class="dir">{h.direction === 'rec' ? 'RO → FR' : 'FR → RO'}</span>{/if}
-              {#if h.first}<span class="muted">1re fois · </span>{/if}
+              {#if view.twoWays}<span class="dir">{sens(h.direction)}</span>{/if}
+              {#if h.first}<span class="muted">{t('fiche.premiereFois')}</span>{/if}
               <span class="bold" class:accent={h.rating === 1}>{h.label}</span>
             </span>
           {/if}
         </div>
       {/each}
       {#if !showAll && view.history.length > 8}
-        <button class="more" onclick={() => (showAll = true)}>Tout afficher ({view.history.length})</button>
+        <button class="more" onclick={() => (showAll = true)}>{t('fiche.toutAfficher', { n: view.history.length })}</button>
       {/if}
     </div>
 
     {#if view.cards.length}
       <div class="actions">
-        <button class="btn secondary" onclick={toggleSuspend}>{view.suspended ? 'Réactiver' : 'Suspendre'}</button>
-        <button class="btn secondary" onclick={() => (confirmReset = true)}>Réinitialiser</button>
+        <button class="btn secondary" onclick={toggleSuspend}>{view.suspended ? t('commun.reactiver') : t('commun.suspendre')}</button>
+        <button class="btn secondary" onclick={() => (confirmReset = true)}>{t('commun.reinitialiser')}</button>
       </div>
       <p class="muted small12 m0">
         {view.suspended
-          ? 'Suspendue : hors des révisions, progression et historique gardés.'
-          : 'Suspendre met la carte en pause sans rien perdre. Réinitialiser la fait repartir de zéro.'}
+          ? t('fiche.aideSuspendue')
+          : t('fiche.aide')}
       </p>
     {/if}
   {/if}
@@ -179,15 +181,15 @@
   <div class="scrim" role="presentation" onclick={() => (confirmReset = false)}></div>
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="reset-title">
     <div class="handle" aria-hidden="true"></div>
-    <h1 id="reset-title">Réinitialiser « <span lang="ro">{view.item.ro}</span> » ?</h1>
+    <h1 id="reset-title">{reinitTitre[0]}<span lang="ro">{view.item.ro}</span>{reinitTitre[1]}</h1>
     <p class="muted">
-      La carte redevient nouvelle : sa progression repart de zéro.
-      {#if view.hasProd}Le sens FR → RO est retiré et se redébloquera plus tard.{/if}
-      L'historique reste visible.
+      {t('fiche.reinitTexte')}
+      {#if view.hasProd}{t('fiche.reinitProd', { source: getUiLang().toUpperCase(), cible: 'RO' })}{/if}
+      {t('fiche.reinitHistorique')}
     </p>
     <!-- svelte-ignore a11y_autofocus -->
-    <button class="btn secondary block" autofocus onclick={() => (confirmReset = false)}>Annuler</button>
-    <button class="btn block" onclick={doReset}>Réinitialiser</button>
+    <button class="btn secondary block" autofocus onclick={() => (confirmReset = false)}>{t('commun.annuler')}</button>
+    <button class="btn block" onclick={doReset}>{t('commun.reinitialiser')}</button>
   </div>
 {/if}
 

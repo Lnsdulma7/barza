@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../../i18n'
   import { tx } from '../../engine/langs'
   // G4 · Mémo (maquette validée le 2026-12-09) : les tableaux des leçons, rangés par thème,
   // chacun avec un lien vers sa leçon.
@@ -22,11 +23,11 @@
 </script>
 
 <section>
-  <SubHead title="Mémo" subtitle="Apprendre · Grammaire" back="#/apprendre" />
+  <SubHead title={t('memo.titre')} subtitle={t('memo.sous')} back="#/apprendre" />
   {#if themes.length}
-    <div class="chips" role="tablist" aria-label="Thèmes">
-      {#each themes as t (t.id)}
-        <button role="tab" aria-selected={current?.id === t.id} class:on={current?.id === t.id} onclick={() => (active = t.id)}>{t.title}</button>
+    <div class="chips" role="tablist" aria-label={t('memo.themes')}>
+      {#each themes as th (th.id)}
+        <button role="tab" aria-selected={current?.id === th.id} class:on={current?.id === th.id} onclick={() => (active = th.id)}>{th.title}</button>
       {/each}
     </div>
     {#if current}
@@ -34,12 +35,12 @@
         <div class="sheet">
           <span class="label">{tx(sh.lesson.title)}</span>
           <div class="md">{@html renderMarkdown(sh.md)}</div>
-          <a href="#/apprendre/grammaire/lecon/{encodeURIComponent(sh.lesson.id)}">Voir la leçon →</a>
+          <a href="#/apprendre/grammaire/lecon/{encodeURIComponent(sh.lesson.id)}">{t('memo.voirLecon')}</a>
         </div>
       {/each}
     {/if}
   {:else if $ctx}
-    <p class="muted">Les tableaux arriveront avec les leçons.</p>
+    <p class="muted">{t('memo.bientot')}</p>
   {/if}
 </section>
 

@@ -1,6 +1,7 @@
 <script lang="ts">
   // M3 · Journal d'erreurs (maquette validée le 2026-12-09) : erreurs des quiz regroupées par point,
   // avec « S'entraîner dessus » (quiz ciblé sur les mots du point).
+  import { t } from '../../i18n'
   import { liveQuery } from 'dexie'
   import { loadProgressContext } from '../../db/progress-data'
   import { groupErrors, PERIODS, periodStart, type ErrorGroup, type Period } from '../../engine/progress'
@@ -31,31 +32,31 @@
 </script>
 
 <section>
-  <SubHead title="Journal d'erreurs" subtitle="Regroupées par point de grammaire" />
-  <Segmented options={PERIODS} bind:value={period} label="Période" />
+  <SubHead title={t('erreurs.titre')} subtitle={t('erreurs.sous')} />
+  <Segmented options={PERIODS} bind:value={period} label={t('erreurs.periode')} />
 
   {#if groups && groups.length === 0}
     <div class="card empty">
-      <p>Aucune erreur sur cette période.</p>
-      <p class="muted small13">Les erreurs des quiz et des leçons arrivent ici, rangées par point : article, pluriel, diacritiques, vocabulaire d'un thème…</p>
+      <p>{t('erreurs.aucune')}</p>
+      <p class="muted small13">{t('erreurs.aucuneAide')}</p>
     </div>
   {:else if groups}
     {#each groups as g (g.id)}
       <div class="card grp">
         <div class="row">
           <span class="title">{g.label}</span>
-          <span class="count">{g.count} erreur{g.count > 1 ? 's' : ''}</span>
+          <span class="count">{t('erreurs.nombre', { n: g.count })}</span>
         </div>
         {#each g.examples as ex}
           <span lang="ro" class="ex"><s>{ex.wrong}</s> → <span class="right">{ex.right}</span></span>
         {/each}
-        <button class="train" onclick={() => train(g)}>S'entraîner dessus</button>
+        <button class="train" onclick={() => train(g)}>{t('erreurs.sEntrainer')}</button>
       </div>
     {/each}
   {/if}
 
   <p class="muted foot">
-    Les cartes oubliées en révision sont dans « Points faibles » (onglet Réviser).
+    {t('erreurs.pied')}
   </p>
 </section>
 

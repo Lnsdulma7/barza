@@ -1,5 +1,7 @@
 <script lang="ts">
-  import { tx } from '../../engine/langs'
+  import { t } from '../../i18n'
+  import { formLabel, sens } from '../../i18n/helpers'
+  import { getUiLang, tx } from '../../engine/langs'
   // R1 · Session de révision (recto / verso), S6 · confirmation de sortie, S3 · fin de session.
   import { onMount } from 'svelte'
   import { Rating } from 'ts-fsrs'
@@ -93,22 +95,15 @@
   })
 
   const GRADES: { g: Grade; label: string; cls: string }[] = [
-    { g: Rating.Again, label: 'À revoir', cls: 'again' },
-    { g: Rating.Hard, label: 'Difficile', cls: 'hard' },
-    { g: Rating.Good, label: 'Bien', cls: 'good' },
-    { g: Rating.Easy, label: 'Facile', cls: 'easy' },
+    { g: Rating.Again, label: t('session.notes.again'), cls: 'again' },
+    { g: Rating.Hard, label: t('session.notes.hard'), cls: 'hard' },
+    { g: Rating.Good, label: t('session.notes.good'), cls: 'good' },
+    { g: Rating.Easy, label: t('session.notes.easy'), cls: 'easy' },
   ]
-
-  const FORM_LABELS: Record<string, string> = {
-    sg: 'sing.', sgDef: 'défini', pl: 'pluriel', plDef: 'pl. défini',
-    f: 'fém.', mPl: 'masc. pl.', fPl: 'fém. pl.',
-    prez1sg: 'eu', prez3sg: 'el/ea', participiu: 'participe',
-  }
-  const GENRES = { m: 'masculin', f: 'féminin', n: 'neutre' } as const
 
   function formsLine(it: CardItem): string {
     if (it.type !== 'vocab' || !it.forms) return ''
-    return Object.entries(it.forms).map(([k, v]) => `${FORM_LABELS[k] ?? k} : ${v}`).join(' · ')
+    return Object.entries(it.forms).map(([k, v]) => `${formLabel(k)} : ${v}`).join(' · ')
   }
 
   // Toucher la carte la retourne (v0.12.1) : demi-tour du recto, puis le verso arrive.
@@ -139,8 +134,8 @@
       cards[r.card.id] = r.card
       session = advanceSession(session, r.card, g === Rating.Again, now, { once: !!jour })
       answerFeedback(g === Rating.Again ? 'faux' : 'juste')
-      if (!before.leech && r.card.leech) showToast('Carte ajoutée aux points faibles')
-      else if (r.unlocked) showToast('Bien ancré : la carte FR → RO est débloquée')
+      if (!before.leech && r.card.leech) showToast(t('session.toastFaible'))
+      else if (r.unlocked) showToast(t('session.toastDebloquee', { source: getUiLang().toUpperCase(), cible: 'RO' }))
     } finally {
       flipped = false
       busy = false
@@ -185,7 +180,7 @@
 <svelte:window onkeydown={onKey} />
 
 {#if loading}
-  <p class="muted center">Chargement…</p>
+  <p class="muted center">{t('session.chargement')}</p>
 {:else if finished && jour}
   <p class="muted center">…</p>
 {:else if finished}
@@ -195,9 +190,9 @@
       <Cigogne humeur={session.total === 0 ? 'endormie' : successRate >= 0.7 ? 'fiere' : 'encourage'} taille={104} />
       <div class="end-title">
         <span lang="ro" class="ocre bold small14">{session.total === 0 ? 'Nimic azi' : successRate >= 0.7 ? 'Bravo, Léo!' : 'Bine, Léo!'}</span>
-        <h1>{session.total === 0 ? 'Rien à revoir' : 'Session terminée'}</h1>
+        <h1>{session.total === 0 ? t('session.finTitre.rien') : t('session.finTitre.terminee')}</h1>
         {#if session.total}
-          <span class="muted small14">{session.firstTrySuccess} réussite{session.firstTrySuccess > 1 ? 's' : ''} sur {session.total} du premier coup</span>
+          <span class="muted small14">{t('session.reussites', { n: session.firstTrySuccess, total: session.total })}</span>
         {/if}
       </div>
     </div>
@@ -208,26 +203,26 @@
 
       {#if failedWords.length}
         <div class="card errors">
-          <span class="bold">{failedWords.length} erreur{failedWords.length > 1 ? 's' : ''} à revoir</span>
+          <span class="bold">{t('session.erreursARevoir', { n: failedWords.length })}</span>
           <span lang="ro" class="muted small12">{failedWords.join(' · ')}</span>
-          <span class="muted small12">Elles reviennent bientôt dans tes révisions.</span>
+          <span class="muted small12">{t('session.reviennent')}</span>
         </div>
       {/if}
     {/if}
 
     <div class="spacer"></div>
-    <button class="btn block big-btn" onclick={quit}>Continuer</button>
+    <button class="btn block big-btn" onclick={quit}>{t('commun.continuer')}</button>
   </section>
 {:else if card && item}
   <!-- R1 · Session -->
   <section class="session" class:jour={!!jour}>
     {#if !jour}
     <div class="top">
-      <div class="progress" role="progressbar" aria-label="Progression" aria-valuemin="0" aria-valuemax={session.total} aria-valuenow={done}>
+      <div class="progress" role="progressbar" aria-label={t('commun.progression')} aria-valuemin="0" aria-valuemax={session.total} aria-valuenow={done}>
         <div style:width="{(done / Math.max(1, session.total)) * 100}%"></div>
       </div>
       <span class="count">{done}/{session.total}</span>
-      <button class="icon" aria-label="Quitter la session" onclick={() => (confirmExit = true)}>
+      <button class="icon" aria-label={t('session.quitterLabel')} onclick={() => (confirmExit = true)}>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
     </div>
@@ -235,9 +230,9 @@
       <Stepper phase={3} n={done} total={session.total} onquit={() => (confirmExit = true)} />
     {/if}
     <div class="meta">
-      {#if card.leech}<span class="badge weak">Point faible</span>{/if}
+      {#if card.leech}<span class="badge weak">{t('session.pointFaible')}</span>{/if}
       <span class="muted small12">
-        {isNew(card) ? 'Nouvelle' : 'À revoir'} · {card.direction === 'rec' ? 'RO → FR' : 'FR → RO'} · {item.level}{themeOf(item) ? ` · ${themeOf(item)}` : ''}
+        {isNew(card) ? t('session.nouvelle') : t('session.aRevoir')} · {sens(card.direction)} · {item.level}{themeOf(item) ? ` · ${themeOf(item)}` : ''}
       </span>
       <span class="combo"><Combo {since} /></span>
     </div>
@@ -245,14 +240,14 @@
     <!-- svelte-ignore a11y_no_noninteractive_tabindex -->
     <div class="face" class:front={!flipped} class:turning class:revealed={flipped}
       role={flipped ? undefined : 'button'} tabindex={flipped ? undefined : 0}
-      aria-label={flipped ? undefined : 'Retourner la carte'} onclick={flip}
+      aria-label={flipped ? undefined : t('session.retourner')} onclick={flip}
       onkeydown={(e) => { if (!flipped && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); e.stopPropagation(); flip() } }}>
       {#if !flipped}
         <div class="spacer"></div>
         {#if card.direction === 'rec'}
           <span lang="ro" class="word">{item.ro}</span>
           {#if canSpeak()}
-            <button class="listen" aria-label="Écouter" onclick={(e) => { e.stopPropagation(); speakRo(item.ro) }}>
+            <button class="listen" aria-label={t('commun.ecouter')} onclick={(e) => { e.stopPropagation(); speakRo(item.ro) }}>
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
             </button>
           {/if}
@@ -261,7 +256,7 @@
         {/if}
         <div class="spacer"></div>
         <span class="muted small13">
-          {card.direction === 'rec' ? 'Traduis mentalement, puis touche la carte pour la retourner.' : 'Dis-le en roumain, puis touche la carte pour la retourner.'}
+          {card.direction === 'rec' ? t('session.consigneRec') : t('session.consigneProd')}
         </span>
       {:else}
         <!-- Verso (audit UX/UI 2026-12-16) : tout centré, de haut en bas ; haut-parleur à côté du mot. -->
@@ -269,13 +264,13 @@
         <div class="answer">
           <span lang="ro" class="word back">{item.ro}</span>
           {#if canSpeak()}
-            <button class="listen sm" aria-label="Écouter" onclick={() => speakRo(item.ro)}>
+            <button class="listen sm" aria-label={t('commun.ecouter')} onclick={() => speakRo(item.ro)}>
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
             </button>
           {/if}
         </div>
         <span class="fr-answer">{item.fr}</span>
-        {#if item.type === 'vocab' && item.gender}<span class="muted small12">nom {GENRES[item.gender]}</span>{/if}
+        {#if item.type === 'vocab' && item.gender}<span class="muted small12">{t('session.nom', { genre: t(`genre.${item.gender}`) })}</span>{/if}
         <div class="line"></div>
         {#each item.examples.slice(0, 2) as ex}
           <div class="example">
@@ -285,7 +280,7 @@
         {/each}
         {#if formsLine(item)}<div lang="ro" class="muted small12 left">{formsLine(item)}</div>{/if}
         {#if item.alt?.length}
-          <div class="muted small12 left">On dit aussi : {#each item.alt as a, i}{i ? ' · ' : ''}<b lang="ro">{a.ro}</b>{/each}</div>
+          <div class="muted small12 left">{t('session.onDitAussi')} {#each item.alt as a, i}{i ? ' · ' : ''}<b lang="ro">{a.ro}</b>{/each}</div>
         {/if}
         {#if item.region}
           <div class="md"><span class="md-badge">MD</span><span class="small12">{tx(item.region.note)}</span></div>
@@ -296,9 +291,9 @@
 
     <div class="bottom">
       {#if !flipped}
-        <button class="btn block big-btn" onclick={flip}>Afficher la réponse</button>
+        <button class="btn block big-btn" onclick={flip}>{t('session.afficher')}</button>
       {:else}
-        <span class="muted small12 center">Comment l'as-tu retrouvée ?</span>
+        <span class="muted small12 center">{t('session.commentRetrouvee')}</span>
         <div class="grades">
           {#each GRADES as { g, label, cls }}
             <button class="grade {cls}" disabled={busy} onclick={() => grade(g)}>
@@ -318,14 +313,14 @@
     <div class="scrim" role="presentation" onclick={() => (confirmExit = false)}></div>
     <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="exit-title">
       <div class="handle" aria-hidden="true"></div>
-      <h1 id="exit-title">Quitter la session ?</h1>
+      <h1 id="exit-title">{t('session.quitter.titre')}</h1>
       <p class="muted">
-        {#if done}Tes {done} réponse{done > 1 ? 's sont gardées' : ' est gardée'}.{:else}Rien n'est perdu.{/if}
-        {jour ? 'Tu pourras reprendre le vocabulaire depuis l’accueil.' : 'Tu pourras reprendre depuis l\'onglet Réviser.'}
+        {#if done}{t('session.quitter.gardees', { n: done })}{:else}{t('session.quitter.rienPerdu')}{/if}
+        {jour ? t('session.quitter.reprendreJour') : t('session.quitter.reprendre')}
       </p>
       <!-- svelte-ignore a11y_autofocus -->
-      <button class="btn block big-btn" autofocus onclick={() => (confirmExit = false)}>Continuer la session</button>
-      <button class="btn secondary block" onclick={quit}>Quitter</button>
+      <button class="btn block big-btn" autofocus onclick={() => (confirmExit = false)}>{t('session.quitter.continuer')}</button>
+      <button class="btn secondary block" onclick={quit}>{t('commun.quitter')}</button>
     </div>
   {/if}
 {/if}

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../../i18n'
   import { tx } from '../../engine/langs'
   // R3 · Mes cartes : toutes les cartes, recherche (RO ou FR, sans diacritiques) et filtres.
   import { liveQuery } from 'dexie'
@@ -29,16 +30,16 @@
   // Filtres en feuilles « Broderie » (2026-12-10) au lieu des listes déroulantes natives.
   type FilterKey = 'level' | 'theme' | 'pack' | 'status'
   const FILTERS: FilterKey[] = ['level', 'theme', 'pack', 'status']
-  const PLACEHOLDER: Record<FilterKey, string> = { level: 'Niveau', theme: 'Thème', pack: 'Pack', status: 'État' }
-  const SHEET_TITLE: Record<FilterKey, string> = { level: 'Niveau', theme: 'Thème', pack: 'Pack', status: 'État des cartes' }
+  const PLACEHOLDER: Record<FilterKey, string> = { level: t('mesCartes.filtres.niveau'), theme: t('mesCartes.filtres.theme'), pack: t('mesCartes.filtres.pack'), status: t('mesCartes.filtres.etat') }
+  const SHEET_TITLE: Record<FilterKey, string> = { level: t('mesCartes.titresFeuille.niveau'), theme: t('mesCartes.titresFeuille.theme'), pack: t('mesCartes.titresFeuille.pack'), status: t('mesCartes.titresFeuille.etat') }
   let open = $state<FilterKey | null>(null)
   function choices(k: FilterKey): PickOption[] {
     if (!options) return []
     switch (k) {
-      case 'level': return [{ value: '', label: 'Tous les niveaux' }, ...options.levels.map((l) => ({ value: l, label: l }))]
-      case 'theme': return [{ value: '', label: 'Tous les thèmes' }, ...options.themes.map((t) => ({ value: t, label: themeLabel(t) }))]
-      case 'pack': return [{ value: '', label: 'Tous les packs' }, ...options.packs.map((p) => ({ value: p.id, label: tx(p.title) }))]
-      case 'status': return [{ value: '', label: 'Tous les états' }, { value: 'vus', label: SEEN_LABEL, count: options.seen }, ...options.statuses.map(({ s, n }) => ({ value: s, label: STATUS_LABELS[s], count: n }))]
+      case 'level': return [{ value: '', label: t('mesCartes.tous.niveaux') }, ...options.levels.map((l) => ({ value: l, label: l }))]
+      case 'theme': return [{ value: '', label: t('mesCartes.tous.themes') }, ...options.themes.map((th) => ({ value: th, label: themeLabel(th) }))]
+      case 'pack': return [{ value: '', label: t('mesCartes.tous.packs') }, ...options.packs.map((p) => ({ value: p.id, label: tx(p.title) }))]
+      case 'status': return [{ value: '', label: t('mesCartes.tous.etats') }, { value: 'vus', label: SEEN_LABEL, count: options.seen }, ...options.statuses.map(({ s, n }) => ({ value: s, label: STATUS_LABELS[s], count: n }))]
     }
   }
   function current(k: FilterKey): string {
@@ -62,18 +63,17 @@
     Object.assign(f, { query: '', level: '', theme: '', pack: '', status: '' })
   }
 
-  const plural = (n: number, w: string) => `${n} ${w}${n > 1 ? 's' : ''}`
 </script>
 
 <section>
   <div class="head">
-    <a href={listView.from === 'profil' ? '#/profil' : '#/reviser'} aria-label="Retour" class="back">
+    <a href={listView.from === 'profil' ? '#/profil' : '#/reviser'} aria-label={t('commun.retour')} class="back">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
     </a>
     <div>
-      <h1>Mes cartes</h1>
+      <h1>{t('mesCartes.titre')}</h1>
       {#if rows}
-        <span class="muted small12">{filtered ? `${found.length} sur ${plural(rows.length, 'mot')}` : plural(rows.length, 'mot')}</span>
+        <span class="muted small12">{filtered ? t('mesCartes.filtrees', { trouvees: found.length, total: t('mesCartes.mots', { n: rows.length }) }) : t('mesCartes.mots', { n: rows.length })}</span>
       {/if}
     </div>
   </div>
@@ -81,7 +81,7 @@
 
   <label class="search">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
-    <input type="search" bind:value={f.query} placeholder="Chercher en roumain ou en français" aria-label="Chercher une carte"
+    <input type="search" bind:value={f.query} placeholder={t('mesCartes.chercherPlaceholder')} aria-label={t('mesCartes.chercherLabel')}
       autocomplete="off" autocapitalize="off" spellcheck="false" />
   </label>
 
@@ -90,7 +90,7 @@
       {#snippet chip(label: string, on: boolean)}
         <span>{label}</span>
         <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-        {#if on}<span class="sr">(filtre actif)</span>{/if}
+        {#if on}<span class="sr">{t('mesCartes.filtreActif')}</span>{/if}
       {/snippet}
       {#each FILTERS as k}
         {@const on = !!f[k]}
@@ -103,11 +103,11 @@
   {/if}
 
   {#if rows && rows.length === 0}
-    <div class="card center"><p class="m0">Aucune carte pour l'instant.</p></div>
+    <div class="card center"><p class="m0">{t('mesCartes.aucune')}</p></div>
   {:else if rows && found.length === 0}
     <div class="card center empty">
-      <p class="m0">Aucune carte ne correspond.</p>
-      <button class="btn secondary" onclick={clear}>Effacer la recherche et les filtres</button>
+      <p class="m0">{t('mesCartes.aucuneCorrespond')}</p>
+      <button class="btn secondary" onclick={clear}>{t('mesCartes.effacer')}</button>
     </div>
   {:else if rows}
     <div class="card list">
@@ -127,7 +127,7 @@
     </div>
     {#if found.length > listView.shown}
       <button class="btn secondary" onclick={() => (listView.shown += 100)}>
-        Afficher plus ({found.length - listView.shown} restantes)
+        {t('mesCartes.afficherPlus', { n: found.length - listView.shown })}
       </button>
     {/if}
   {/if}
