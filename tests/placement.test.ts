@@ -1,3 +1,4 @@
+import { tx } from '../src/engine/langs'
 import 'fake-indexeddb/auto'
 import { describe, expect, it } from 'vitest'
 import data from '../content/placement/test-positionnement.json'
@@ -86,11 +87,11 @@ describe('niveau estimé', () => {
   it('donne points forts et points à travailler par compétence', () => {
     const a = answersFor({ B1: 12, B2: 0 })
     const r = scorePlacement(test_, a)
-    expect(r.strengths).toContain(test_.skills['vocab-quotidien'])
+    expect(r.strengths).toContain(tx(test_.skills['vocab-quotidien']))
     expect(r.weaknesses.length).toBeGreaterThan(0)
     expect(r.weaknesses.length).toBeLessThanOrEqual(3)
     // Le C1 raté n'est pas un point à travailler pour un B1.
-    expect(r.weaknesses).not.toContain(test_.skills['nuances-c1'])
+    expect(r.weaknesses).not.toContain(tx(test_.skills['nuances-c1']))
   })
 })
 

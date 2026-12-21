@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { tx } from '../../engine/langs'
   // L2 · Liste des histoires (lot 18) : niveau B1 (B2 et C1 à venir), état de chaque histoire.
   import { STORIES } from '../../db/histoires-data'
   import { wordCount } from '../../engine/histoires'
@@ -22,7 +23,7 @@
       <span class="col">
         <span class="t" lang="ro">{s.title}</span>
         <span class="muted s13">{s.titleFr}</span>
-        <span class="muted s12">{s.where} · {wordCount(s)} mots</span>
+        <span class="muted s12">{tx(s.where)} · {wordCount(s)} mots</span>
       </span>
       {#if state === 'lu'}
         <span class="marks">

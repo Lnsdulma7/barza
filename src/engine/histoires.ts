@@ -2,6 +2,7 @@
 // Logique pure, testée dans tests/histoires.test.ts. Maquettes L1-L6 (lot 18).
 import type { AllyId } from './journey'
 import type { CefrLevel } from './content-types'
+import { tx, type Localized } from './langs'
 import { shuffle } from './quiz'
 
 export type StoryMood = 'content' | 'parle' | 'surpris' | 'pensif'
@@ -10,7 +11,7 @@ export type StoryMood = 'content' | 'parle' | 'surpris' | 'pensif'
  * Un bloc : paragraphe de récit (sans `who`) ou réplique. `who` = un allié, `leo`, ou un autre
  * personnage nommé par `name` (sans sprite). Les mots touchables sont entre [crochets].
  */
-export interface StoryBlock { ro: string; fr: string; who?: AllyId | 'leo' | string; mood?: StoryMood; name?: string; title?: string }
+export interface StoryBlock { ro: string; fr: string; who?: AllyId | 'leo' | string; mood?: StoryMood; name?: string; title?: Localized }
 /** Mot touchable : traduction dans ce contexte, et l'élément de pack à ajouter aux révisions s'il y en a un. */
 export interface StoryWord { fr: string; ref?: string }
 /** Question de compréhension : la première option est la bonne (mélangée à l'affichage). */
@@ -21,14 +22,14 @@ export interface Story {
   level: CefrLevel
   title: string
   titleFr: string
-  where: string
+  where: Localized
   ally: AllyId
   tags: string[]
   blocks: StoryBlock[]
   /** Clé = texte entre crochets, en minuscules. */
   words: Record<string, StoryWord>
   questions: StoryQuestion[]
-  md?: { note: string }
+  region?: { code: string; note: Localized }
   review?: { status: string; note?: string }
 }
 
@@ -122,9 +123,9 @@ export function sectionTitles(blocks: StoryBlock[], nameOf: (b: StoryBlock) => s
       if (talk && !names.includes(n)) names.push(n)
       j++
     }
-    out.set(i, talk ? `Dialogue · ${names.length > 1 ? `${names.slice(0, -1).join(', ')} et ${names[names.length - 1]}` : names[0]}` : blocks[i].title ?? 'Récit')
+    out.set(i, talk ? `Dialogue · ${names.length > 1 ? `${names.slice(0, -1).join(', ')} et ${names[names.length - 1]}` : names[0]}` : tx(blocks[i].title) || 'Récit')
     // Plusieurs paragraphes de suite : chacun garde son titre.
-    if (!talk) for (let k = i + 1; k < j; k++) if (blocks[k].title) out.set(k, blocks[k].title!)
+    if (!talk) for (let k = i + 1; k < j; k++) if (blocks[k].title) out.set(k, tx(blocks[k].title))
     i = j
   }
   return out
@@ -160,7 +161,7 @@ export function checkStories(file: StoriesFile, items: Set<string>): string[] {
     for (const b of s.blocks) {
       if (b.who && b.who !== 'leo' && !ALLIES.includes(b.who) && !b.name) errs.push(`${s.id} : personnage ${b.who} sans nom`)
       if (!b.ro.trim() || !b.fr.trim()) errs.push(`${s.id} : bloc sans texte ou sans traduction`)
-      if (!b.who && !b.title?.trim()) errs.push(`${s.id} : paragraphe sans titre « ${b.ro.slice(0, 30)}… »`)
+      if (!b.who && !tx(b.title).trim()) errs.push(`${s.id} : paragraphe sans titre « ${b.ro.slice(0, 30)}… »`)
       if (/\[[^\]]*\[|\][^[]*\]/.test(b.ro)) errs.push(`${s.id} : crochets mal fermés dans « ${b.ro} »`)
       for (const m of b.ro.matchAll(/\[([^\]]+)\]/g)) marks.add(wordKey(m[1]))
     }

@@ -3,6 +3,7 @@
 // « Je ne sais pas » compte comme une erreur, un bloc passé (ou sans voix) ne compte pas.
 
 import { shuffle } from './quiz'
+import { tx, type Localized } from './langs'
 
 export type Level = 'B1' | 'B2' | 'C1'
 
@@ -10,18 +11,18 @@ export interface PlacementQuestion {
   id: string
   level: Level
   skill: string
-  instruction: string
+  instruction: Localized
   /** Phrase roumaine : `____` = trou, `**mot**` = mot ciblé. */
   ro: string
   fr?: string
   answer: string
   distractors: string[]
 }
-export interface PlacementBlock { id: string; title: string; audio?: boolean; questions: PlacementQuestion[] }
+export interface PlacementBlock { id: string; title: Localized; audio?: boolean; questions: PlacementQuestion[] }
 export interface PlacementTest {
   id: string
   version: string
-  skills: Record<string, string>
+  skills: Record<string, Localized>
   blocks: PlacementBlock[]
 }
 
@@ -96,7 +97,7 @@ export function scorePlacement(
     skills.set(q.skill, s)
   }
   const entries = [...skills.entries()].map(([id, s]) => ({ id, r: s.ok / s.n, n: s.n, minLevel: s.minLevel }))
-  const label = (id: string) => test.skills[id] ?? id
+  const label = (id: string) => (test.skills[id] ? tx(test.skills[id]) : id)
   const strengths = entries
     .filter((e) => e.n >= 2 && e.r >= 0.75)
     .sort((a, b) => b.r - a.r || b.n - a.n)
@@ -143,7 +144,7 @@ export function checkPlacementTest(test: PlacementTest): string[] {
       if (new Set(all).size !== all.length) out.push(`${q.id} : choix en double`)
       for (const s of [q.ro, q.answer, ...q.distractors, q.fr ?? ''])
         if (/[şţŞŢ]/u.test(s)) out.push(`${q.id} : cédille interdite dans « ${s} »`)
-      if (!b.audio && !q.ro.includes('____') && !q.ro.includes('**') && !q.instruction.includes('phrase') && !q.instruction.includes('expression'))
+      if (!b.audio && !q.ro.includes('____') && !q.ro.includes('**') && !tx(q.instruction).includes('phrase') && !tx(q.instruction).includes('expression'))
         out.push(`${q.id} : rien n'est ciblé dans la phrase`)
     }
   return out
