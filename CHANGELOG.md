@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.113.0 — 2026-12-21
+
+Storklang v2, étape 36 (messages du moteur, 8/n) : les raisons des suggestions après la session, les 4 défis d'alliés (catégorie, réplique, bouton), le rappel quotidien (titre et corps de la notification), les messages et étiquettes d'encouragement et les phrases du duel contre le fantôme lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/rappelsMoteur.ts` ; pluriels « 1 carte à revoir / n cartes à revoir » et « Plus qu'une question / Plus que n questions » portés par le catalogue
+- Test : balayage étendu, accords du rappel et de l'étiquette
+
 ## 0.112.0 — 2026-12-21
 
 Storklang v2, étape 35 (messages du moteur, 7/n) : les 6 thèmes de grammaire, les consignes par défaut des exercices, les raisons de recommandation d'une leçon, les 4 boss de grammaire (titre, résumé, répliques), les 12 temps de conjugaison, les personnes de l'impératif, les sélections de verbes et les 5 boss de temps lisent leurs textes dans le catalogue.
