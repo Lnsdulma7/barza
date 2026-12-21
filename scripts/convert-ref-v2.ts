@@ -1,7 +1,7 @@
 // Convertit les fichiers de référence (CECR, glossaire, fiches de temps, voyage, quête, scènes) au format 2.
 // Idempotent. Usage : npx tsx scripts/convert-ref-v2.ts
 import { readFileSync, writeFileSync } from 'node:fs'
-import { convertCecr, convertFiches, convertGlossary, convertQuete, convertScenes, convertVoyage } from '../src/engine/content-convert-ref.ts'
+import { convertCalendrier, convertCecr, convertFiches, convertGlossary, convertHistoires, convertPlacement, convertQuete, convertScenes, convertVoyage } from '../src/engine/content-convert-ref.ts'
 
 export const REF_FILES: [string, (f: any) => any][] = [
   ['content/cecr/objectifs-cecr.json', convertCecr],
@@ -9,6 +9,9 @@ export const REF_FILES: [string, (f: any) => any][] = [
   ['content/conjugaisons/fiches-temps.json', convertFiches],
   ['content/voyage/voyage.json', convertVoyage],
   ['content/quete/quete.json', convertQuete],
+  ['content/histoires/histoires-b1-1.json', convertHistoires],
+  ['content/placement/test-positionnement.json', convertPlacement],
+  ['content/fetes/calendrier.json', convertCalendrier],
   ...[1, 2, 3, 4].map((n): [string, (f: any) => any] => [`content/scenes/scenes-${n}.json`, convertScenes]),
 ]
 

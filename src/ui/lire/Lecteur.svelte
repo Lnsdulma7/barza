@@ -220,7 +220,7 @@
       </a>
       <div class="titles">
         <h1 lang="ro">{story.title}</h1>
-        <span class="muted s12">{story.level} · {story.where} · paragraphe {page + 1} sur {pages.length}</span>
+        <span class="muted s12">{story.level} · {tx(story.where)} · paragraphe {page + 1} sur {pages.length}</span>
       </div>
       <button class="round aa" onclick={cycleSize} aria-label={`Taille du texte : ${size} pixels`}>Aa</button>
     </header>
@@ -272,8 +272,8 @@
       {#if page === 0}
         <p class="hint muted s13">Touche un mot souligné pour sa traduction. L’accent de la voix est celui du roumain standard.</p>
       {/if}
-      {#if story.md && page === pages.length - 1}
-        <p class="md s13"><b>MD</b> {story.md.note}</p>
+      {#if story.region && page === pages.length - 1}
+        <p class="md s13"><b>{story.region.code.toUpperCase()}</b> {tx(story.region.note)}</p>
       {/if}
     </div>
 

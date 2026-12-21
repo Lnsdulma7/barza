@@ -3,26 +3,48 @@
   "version": "1.0.0",
   "reviewedAt": "2026-12-09",
   "skills": {
-    "vocab-quotidien": "Vocabulaire du quotidien (famille, marché, transports)",
-    "expressions": "Expressions toutes faites",
-    "articles": "Articles, accords et nombres",
-    "genitif-datif": "Génitif-datif (al, a, ai, ale ; -ului, -ei)",
-    "pronoms": "Pronoms clitiques et relatifs (îl, căreia…)",
-    "temps-courants": "Présent, passé composé et futur",
-    "modes": "Subjonctif, conditionnel et imparfait",
-    "nuances-c1": "Nuances avancées (niveau C1)",
-    "ecoute": "Compréhension orale"
+    "vocab-quotidien": {
+      "fr": "Vocabulaire du quotidien (famille, marché, transports)"
+    },
+    "expressions": {
+      "fr": "Expressions toutes faites"
+    },
+    "articles": {
+      "fr": "Articles, accords et nombres"
+    },
+    "genitif-datif": {
+      "fr": "Génitif-datif (al, a, ai, ale ; -ului, -ei)"
+    },
+    "pronoms": {
+      "fr": "Pronoms clitiques et relatifs (îl, căreia…)"
+    },
+    "temps-courants": {
+      "fr": "Présent, passé composé et futur"
+    },
+    "modes": {
+      "fr": "Subjonctif, conditionnel et imparfait"
+    },
+    "nuances-c1": {
+      "fr": "Nuances avancées (niveau C1)"
+    },
+    "ecoute": {
+      "fr": "Compréhension orale"
+    }
   },
   "blocks": [
     {
       "id": "vocab",
-      "title": "Vocabulaire",
+      "title": {
+        "fr": "Vocabulaire"
+      },
       "questions": [
         {
           "id": "placement.vocab.soacra",
           "level": "B1",
           "skill": "vocab-quotidien",
-          "instruction": "Que veut dire le mot en gras ?",
+          "instruction": {
+            "fr": "Que veut dire le mot en gras ?"
+          },
           "ro": "**Soacra** mea gătește foarte bine.",
           "answer": "la belle-mère (mère du conjoint)",
           "distractors": [
@@ -35,7 +57,9 @@
           "id": "placement.vocab.rosii",
           "level": "B1",
           "skill": "vocab-quotidien",
-          "instruction": "Que veut dire le mot en gras ?",
+          "instruction": {
+            "fr": "Que veut dire le mot en gras ?"
+          },
           "ro": "Cât costă un kilogram de **roșii**?",
           "answer": "tomates",
           "distractors": [
@@ -48,7 +72,9 @@
           "id": "placement.vocab.pierdut-autobuzul",
           "level": "B1",
           "skill": "vocab-quotidien",
-          "instruction": "Que veut dire le mot en gras ?",
+          "instruction": {
+            "fr": "Que veut dire le mot en gras ?"
+          },
           "ro": "Am **pierdut** autobuzul și am venit pe jos.",
           "answer": "raté",
           "distractors": [
@@ -61,7 +87,9 @@
           "id": "placement.vocab.nu-mi-vine-sa-cred",
           "level": "B2",
           "skill": "expressions",
-          "instruction": "Que veut dire cette expression ?",
+          "instruction": {
+            "fr": "Que veut dire cette expression ?"
+          },
           "ro": "Nu-mi vine să cred!",
           "answer": "Je n'arrive pas à y croire !",
           "distractors": [
@@ -74,7 +102,9 @@
           "id": "placement.vocab.s-a-suparat",
           "level": "B2",
           "skill": "vocab-quotidien",
-          "instruction": "Que veut dire la phrase ?",
+          "instruction": {
+            "fr": "Que veut dire la phrase ?"
+          },
           "ro": "S-a supărat pe mine.",
           "answer": "Il s'est fâché contre moi.",
           "distractors": [
@@ -87,7 +117,9 @@
           "id": "placement.vocab.ma-descurc",
           "level": "B2",
           "skill": "expressions",
-          "instruction": "Que veut dire le mot en gras ?",
+          "instruction": {
+            "fr": "Que veut dire le mot en gras ?"
+          },
           "ro": "Nu-ți face griji, mă **descurc**.",
           "answer": "je me débrouille",
           "distractors": [
@@ -100,7 +132,9 @@
           "id": "placement.vocab.taie-frunze",
           "level": "C1",
           "skill": "nuances-c1",
-          "instruction": "Que veut dire l'expression en gras ?",
+          "instruction": {
+            "fr": "Que veut dire l'expression en gras ?"
+          },
           "ro": "Toată ziua **taie frunze la câini**.",
           "answer": "il ne fait rien de la journée",
           "distractors": [
@@ -113,13 +147,17 @@
     },
     {
       "id": "grammaire",
-      "title": "Grammaire",
+      "title": {
+        "fr": "Grammaire"
+      },
       "questions": [
         {
           "id": "placement.gram.copilul-meu",
           "level": "B1",
           "skill": "articles",
-          "instruction": "Complète la phrase",
+          "instruction": {
+            "fr": "Complète la phrase"
+          },
           "ro": "____ meu are cinci ani.",
           "fr": "Mon enfant a cinq ans.",
           "answer": "Copilul",
@@ -133,7 +171,9 @@
           "id": "placement.gram.doua-surori",
           "level": "B1",
           "skill": "articles",
-          "instruction": "Complète la phrase",
+          "instruction": {
+            "fr": "Complète la phrase"
+          },
           "ro": "Am ____ surori.",
           "fr": "J'ai deux sœurs.",
           "answer": "două",
@@ -147,7 +187,9 @@
           "id": "placement.gram.casa-parintilor",
           "level": "B1",
           "skill": "genitif-datif",
-          "instruction": "Complète la phrase",
+          "instruction": {
+            "fr": "Complète la phrase"
+          },
           "ro": "Casa ____ mei este în Orhei.",
           "fr": "La maison de mes parents est à Orhei.",
           "answer": "părinților",
@@ -161,7 +203,9 @@
           "id": "placement.gram.o-prietena-a",
           "level": "B2",
           "skill": "genitif-datif",
-          "instruction": "Complète la phrase",
+          "instruction": {
+            "fr": "Complète la phrase"
+          },
           "ro": "Ea este o prietenă ____ mamei mele.",
           "fr": "C'est une amie de ma mère.",
           "answer": "a",
@@ -175,7 +219,9 @@
           "id": "placement.gram.pe-ion-il",
           "level": "B2",
           "skill": "pronoms",
-          "instruction": "Complète la phrase",
+          "instruction": {
+            "fr": "Complète la phrase"
+          },
           "ro": "Pe Ion ____ văd mâine.",
           "fr": "Ion, je le vois demain.",
           "answer": "îl",
@@ -189,7 +235,9 @@
           "id": "placement.gram.femeia-careia",
           "level": "B2",
           "skill": "pronoms",
-          "instruction": "Complète la phrase",
+          "instruction": {
+            "fr": "Complète la phrase"
+          },
           "ro": "Femeia ____ i-am dat florile este vecina mea.",
           "fr": "La femme à qui j'ai donné les fleurs est ma voisine.",
           "answer": "căreia",
@@ -203,7 +251,9 @@
           "id": "placement.gram.in-ciuda",
           "level": "C1",
           "skill": "nuances-c1",
-          "instruction": "Complète la phrase",
+          "instruction": {
+            "fr": "Complète la phrase"
+          },
           "ro": "____ oboselii, a terminat lucrarea la timp.",
           "fr": "Malgré la fatigue, il a fini le travail à temps.",
           "answer": "În ciuda",
@@ -217,13 +267,17 @@
     },
     {
       "id": "verbes",
-      "title": "Verbes",
+      "title": {
+        "fr": "Verbes"
+      },
       "questions": [
         {
           "id": "placement.verb.merg",
           "level": "B1",
           "skill": "temps-courants",
-          "instruction": "Complète la phrase",
+          "instruction": {
+            "fr": "Complète la phrase"
+          },
           "ro": "Eu ____ la piață în fiecare sâmbătă.",
           "fr": "Je vais au marché tous les samedis.",
           "answer": "merg",
@@ -237,7 +291,9 @@
           "id": "placement.verb.am-fost",
           "level": "B1",
           "skill": "temps-courants",
-          "instruction": "Complète la phrase",
+          "instruction": {
+            "fr": "Complète la phrase"
+          },
           "ro": "Ieri noi ____ la bunica.",
           "fr": "Hier, nous sommes allés chez grand-mère.",
           "answer": "am fost",
@@ -251,7 +307,9 @@
           "id": "placement.verb.va-ploua",
           "level": "B1",
           "skill": "temps-courants",
-          "instruction": "Complète la phrase",
+          "instruction": {
+            "fr": "Complète la phrase"
+          },
           "ro": "Mâine ____ ploua.",
           "fr": "Demain, il pleuvra.",
           "answer": "va",
@@ -265,7 +323,9 @@
           "id": "placement.verb.sa-devina",
           "level": "B2",
           "skill": "modes",
-          "instruction": "Complète la phrase",
+          "instruction": {
+            "fr": "Complète la phrase"
+          },
           "ro": "Mama vrea ca fratele meu să ____ medic.",
           "fr": "Ma mère veut que mon frère devienne médecin.",
           "answer": "devină",
@@ -279,7 +339,9 @@
           "id": "placement.verb.as-veni",
           "level": "B2",
           "skill": "modes",
-          "instruction": "Complète la phrase",
+          "instruction": {
+            "fr": "Complète la phrase"
+          },
           "ro": "Dacă aș avea timp, ____ mai des la voi.",
           "fr": "Si j'avais le temps, je viendrais plus souvent chez vous.",
           "answer": "aș veni",
@@ -293,7 +355,9 @@
           "id": "placement.verb.mergeam",
           "level": "B2",
           "skill": "modes",
-          "instruction": "Complète la phrase",
+          "instruction": {
+            "fr": "Complète la phrase"
+          },
           "ro": "Când eram mici, ____ în fiecare vară la Soroca.",
           "fr": "Quand nous étions petits, nous allions chaque été à Soroca.",
           "answer": "mergeam",
@@ -307,7 +371,9 @@
           "id": "placement.verb.o-fi-dormind",
           "level": "C1",
           "skill": "nuances-c1",
-          "instruction": "Complète la phrase",
+          "instruction": {
+            "fr": "Complète la phrase"
+          },
           "ro": "Ion nu răspunde la telefon. ____ dormind.",
           "fr": "Ion ne répond pas au téléphone. Il doit être en train de dormir.",
           "answer": "O fi",
@@ -321,14 +387,18 @@
     },
     {
       "id": "ecoute",
-      "title": "Écoute",
+      "title": {
+        "fr": "Écoute"
+      },
       "audio": true,
       "questions": [
         {
           "id": "placement.ecoute.mi-e-foame",
           "level": "B1",
           "skill": "ecoute",
-          "instruction": "Écoute et choisis le sens",
+          "instruction": {
+            "fr": "Écoute et choisis le sens"
+          },
           "ro": "Mi-e foame, hai să mâncăm ceva.",
           "answer": "J'ai faim, allons manger quelque chose.",
           "distractors": [
@@ -341,7 +411,9 @@
           "id": "placement.ecoute.autobuzul-chisinau",
           "level": "B1",
           "skill": "ecoute",
-          "instruction": "Écoute et choisis le sens",
+          "instruction": {
+            "fr": "Écoute et choisis le sens"
+          },
           "ro": "La ce oră pleacă autobuzul spre Chișinău?",
           "answer": "À quelle heure part le bus pour Chișinău ?",
           "distractors": [
@@ -354,7 +426,9 @@
           "id": "placement.ecoute.bunica-la-masa",
           "level": "B1",
           "skill": "ecoute",
-          "instruction": "Écoute et choisis le sens",
+          "instruction": {
+            "fr": "Écoute et choisis le sens"
+          },
           "ro": "Bunica ne-a invitat la masă duminică.",
           "answer": "Grand-mère nous a invités à manger dimanche.",
           "distractors": [
@@ -367,7 +441,9 @@
           "id": "placement.ecoute.intarziem-la-nunta",
           "level": "B2",
           "skill": "ecoute",
-          "instruction": "Écoute et choisis le sens",
+          "instruction": {
+            "fr": "Écoute et choisis le sens"
+          },
           "ro": "Dacă nu te grăbești, o să întârziem la nuntă.",
           "answer": "Si tu ne te dépêches pas, on va être en retard au mariage.",
           "distractors": [
@@ -380,7 +456,9 @@
           "id": "placement.ecoute.sa-i-spunem-inca",
           "level": "B2",
           "skill": "ecoute",
-          "instruction": "Écoute et choisis le sens",
+          "instruction": {
+            "fr": "Écoute et choisis le sens"
+          },
           "ro": "Nu cred că ar trebui să-i spunem încă.",
           "answer": "Je ne pense pas qu'on devrait le lui dire pour l'instant.",
           "distractors": [
@@ -393,7 +471,9 @@
           "id": "placement.ecoute.fara-bani",
           "level": "B2",
           "skill": "ecoute",
-          "instruction": "Écoute et choisis le sens",
+          "instruction": {
+            "fr": "Écoute et choisis le sens"
+          },
           "ro": "Am rămas fără bani, așa că m-am întors acasă mai devreme.",
           "answer": "Je n'avais plus d'argent, alors je suis rentré plus tôt.",
           "distractors": [
@@ -406,7 +486,9 @@
           "id": "placement.ecoute.las-o-balta",
           "level": "C1",
           "skill": "nuances-c1",
-          "instruction": "Écoute et choisis le sens",
+          "instruction": {
+            "fr": "Écoute et choisis le sens"
+          },
           "ro": "Las-o baltă, nu merită să-ți faci griji.",
           "answer": "Laisse tomber, ça ne vaut pas la peine de t'inquiéter.",
           "distractors": [
@@ -418,5 +500,9 @@
       ]
     }
   ],
-  "review": "Relu par un agent relecteur indépendant le 2026-12-09 : 5 corrections (doua → a doua, « chez grand-mère », încă = pas encore, présomptif sans ambiguïté d'impératif)."
+  "review": "Relu par un agent relecteur indépendant le 2026-12-09 : 5 corrections (doua → a doua, « chez grand-mère », încă = pas encore, présomptif sans ambiguïté d'impératif).",
+  "formatVersion": 2,
+  "sources": [
+    "fr"
+  ]
 }

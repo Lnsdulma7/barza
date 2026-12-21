@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.71.0 — 2026-12-21
+## 0.72.0 — 2026-12-21
 
 Nouvelle scène d'accueil en automne : Barza au bord de l'étang, sous les feuilles qui tombent.
 
@@ -8,6 +8,15 @@ Nouvelle scène d'accueil en automne : Barza au bord de l'étang, sous les feuil
 - Nuit : croissant de lune plié et son reflet, canard immobile
 - Rotation d'automne : le feu et l'étang d'automne alternent à chaque ouverture ; la scène n'apparaît jamais hors de l'automne
 - Toucher Barza : « Câte frunze! » (Que de feuilles !)
+
+## 0.71.0 — 2026-12-21
+
+Storklang v1, étape 5 : les histoires de lecture, le test de niveau et le calendrier des fêtes passent au format 2 (rien ne change à l'écran).
+
+- Histoires (8) : lieu et titres de paragraphes rangés par langue ; la note « MD » devient une variante régionale (`region`) ; titre roumain et sa traduction restent une paire
+- Test de niveau : consignes, titres de blocs et noms de compétences rangés par langue
+- Calendrier des fêtes : indication « quand » rangée par langue ; noms et saluts restent des paires ro/fr
+- Restent au format 1 : les marches (exercices pas à pas), dont les textes seront convertis dans la prochaine étape
 
 ## 0.70.0 — 2026-12-21
 

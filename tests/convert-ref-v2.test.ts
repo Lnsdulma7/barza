@@ -1,7 +1,7 @@
 // Fichiers de référence au format 2 : conversion sans perte de texte, idempotente, et fichiers du dépôt à jour.
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { convertCecr, convertFiches, convertGlossary, convertQuete, convertScenes, convertVoyage } from '../src/engine/content-convert-ref'
+import { convertCalendrier, convertCecr, convertFiches, convertGlossary, convertHistoires, convertPlacement, convertQuete, convertScenes, convertVoyage } from '../src/engine/content-convert-ref'
 import { REF_FILES } from '../scripts/convert-ref-v2'
 import { allTexts, tx } from '../src/engine/langs'
 
@@ -43,6 +43,23 @@ describe('fichiers de référence au format 2', () => {
     expect(q.story).toEqual({ title: { fr: 'Le nid vide' }, brother: 'Cocostârc' })
     expect(q.cities[0].superBoss).toEqual({ name: 'Statu', place: { fr: 'gare' } })
     expect(convertQuete(q)).toBe(q)
+  })
+
+  it('histoires, test de niveau et calendrier : seuls les textes en français seul changent', () => {
+    const h = convertHistoires({ stories: [{ title: 'Rutiera', titleFr: 'Le minibus', where: 'Chișinău', blocks: [{ title: 'Le départ', ro: 'a', fr: 'b' }, { ro: 'c', fr: 'd', who: 'nicu' }], md: { note: 'usage' } }] })
+    const st = h.stories[0]
+    expect([st.title, st.titleFr]).toEqual(['Rutiera', 'Le minibus']) // titre roumain et sa traduction : paire
+    expect(st.where).toEqual({ fr: 'Chișinău' })
+    expect(st.blocks[0].title).toEqual({ fr: 'Le départ' })
+    expect(st.blocks[1]).toEqual({ ro: 'c', fr: 'd', who: 'nicu' })
+    expect(st.region).toEqual({ code: 'md', note: { fr: 'usage' } })
+    expect(st.md).toBeUndefined()
+    const p = convertPlacement({ skills: { vocab: 'Vocabulaire' }, blocks: [{ title: 'Bloc', questions: [{ instruction: 'Que veut dire ?', answer: 'x', distractors: ['y'] }] }] })
+    expect(p.skills.vocab).toEqual({ fr: 'Vocabulaire' })
+    expect(p.blocks[0].questions[0]).toEqual({ instruction: { fr: 'Que veut dire ?' }, answer: 'x', distractors: ['y'] })
+    const c = convertCalendrier({ fetes: [{ id: 'paste', ro: 'Paștele', fr: 'Pâques', quand: 'dimanche' }] })
+    expect(c.fetes[0]).toMatchObject({ ro: 'Paștele', fr: 'Pâques', quand: { fr: 'dimanche' } })
+    expect(convertHistoires(h)).toBe(h)
   })
 
   it('les fichiers du dépôt sont exactement la sortie du convertisseur, et aucun texte n’est un simple string', () => {
