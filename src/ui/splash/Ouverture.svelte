@@ -2,6 +2,7 @@
   // Animation d'ouverture « Point de croix » (VALIDÉE par Léo le 2026-12-10) : un losange brodé
   // se dessine du centre vers les bords, puis la cigogne surgit au milieu. 1,2 s, jouée une fois
   // par lancement de l'app ; un toucher l'interrompt. Animations réduites : écran fixe 0,3 s.
+  import { t } from '../../i18n'
   import contente from '../../assets/cigogne/contente.svg?raw'
   import { dureeOuverture, losange, salut } from '../../engine/salut'
   import { feedback, unlockAudio } from '../sfx'
@@ -51,7 +52,7 @@
       </svg>
       <div class="st">{@html contente}</div>
     </div>
-    <p class="titre">Barza</p>
+    <p class="titre">{t('ouverture.titre')}</p>
     <p class="salut" lang="ro">{bonjour}</p>
   </div>
 {/if}

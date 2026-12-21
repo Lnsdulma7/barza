@@ -1,6 +1,7 @@
 <script lang="ts">
   // Accueil, tout en bas : aperçu de la prochaine fête (VALIDÉ par Léo le 2026-12-16). Compte à rebours doux,
   // pas d'XP. Depuis v0.63 : seulement la veille (bandeau) ; le calendrier complet est dans le Profil.
+  import { t } from '../../i18n'
   import { FETES, feteItems } from '../../db/fetes-data'
   import { dansLabel, daysUntil, nextFete } from '../../engine/fetes'
   import { dayMonth, feteIcon, fetesLive } from '../fetes/store'
@@ -13,17 +14,17 @@
 </script>
 
 {#if next && daysUntil(next.date, now) <= 1}
-  <span class="lab" use:reveal>Prochaine fête</span>
+  <span class="lab" use:reveal>{t('prochaineFete.titre')}</span>
   <a class="card" use:reveal href="#/accueil/fete/{next.key}">
     <img src={feteIcon(next.fete.icone)} alt="" width="64" height="64" />
     <span class="t">
       <b lang="ro">{next.fete.ro}</b>
       <i>{dansLabel(daysUntil(next.date, now))} · {dayMonth(next.date)}</i>
-      <span class="s">« {next.fete.salut.ro} »{n ? ` · ${n} mots à découvrir` : ''}</span>
+      <span class="s">« {next.fete.salut.ro} »{n ? ` · ${t('prochaineFete.mots', { n })}` : ''}</span>
     </span>
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
   </a>
-  <a class="cal" use:reveal href="#/profil/fetes">Voir le calendrier des fêtes</a>
+  <a class="cal" use:reveal href="#/profil/fetes">{t('prochaineFete.calendrier')}</a>
 {/if}
 
 <style>

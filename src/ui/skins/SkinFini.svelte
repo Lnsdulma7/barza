@@ -1,6 +1,7 @@
 <script lang="ts">
   // Annonce d'un skin de fête usé (v0.37) : après sa 5e utilisation, il rejoint l'album et l'objet reprend son allure.
   // Petit bandeau en bas de l'écran, 4 s, sans bloquer l'exercice. Animations réduites : il apparaît sans glisser.
+  import { t } from '../../i18n'
   import { ackSkinsFinis, SKIN_BY_ID } from '../../db/objets-data'
   import { OBJETS } from '../../engine/objets'
   import { inventoryLive } from '../objets/session.svelte'
@@ -20,7 +21,7 @@
 {#if d}
   <a class="toast" href="#/profil/album" aria-live="polite">
     <img src={skinIcon(d.id)} alt="" width="34" height="34" />
-    <span><b lang="ro">{d.ro}</b> a fini sa fête : il rejoint ton album. {OBJETS[d.objet].nom} reprend son allure habituelle.</span>
+    <span><b lang="ro">{d.ro}</b> {t('skinFini.texte', { nom: OBJETS[d.objet].nom })}</span>
   </a>
 {/if}
 
