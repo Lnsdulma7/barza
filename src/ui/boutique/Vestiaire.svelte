@@ -1,6 +1,8 @@
 <script lang="ts">
   // M9 · Vestiaire (maquette M9-vestiaire, lot 12, validée) : ce que tu portes et tout ce que tu possèdes,
   // achats et objets gagnés ensemble. Un seul objet par emplacement.
+  import { t } from '../../i18n'
+  import type { MessageKey } from '../../i18n'
   import { wear, wearable } from '../../db/boutique-data'
   import { CATALOGUE, OPTIONNELS, type Emplacement } from '../../engine/boutique'
   import { ACCESSOIRES } from '../accessoires'
@@ -16,20 +18,22 @@
   onMount(async () => { exploits = await exploitAccessories() })
 
   const shop = shopLive()
-  const SLOTS: { slot: Emplacement; label: string; icone: string; vide: string }[] = [
-    { slot: 'accessoire', label: 'Accessoire', icone: 'chapeau', vide: 'Aucun' },
-    { slot: 'theme', label: 'Thème', icone: 'palette', vide: 'Broderie' },
-    { slot: 'frise', label: 'Frise', icone: 'frise', vide: 'Damier' },
-    { slot: 'timbre', label: 'Sons', icone: 'notes', vide: 'Bois' },
-    { slot: 'titre', label: 'Titre', icone: 'titre', vide: 'Aucun' },
-    { slot: 'confettis', label: 'Confettis', icone: 'confettis', vide: 'Habituels' },
-    { slot: 'cri', label: 'Cri de Barza', icone: 'fluier', vide: 'Claquement' },
-    { slot: 'cadre', label: 'Cadre de profil', icone: 'frise', vide: 'Aucun' },
-    { slot: 'bulle', label: 'Bulle de Barza', icone: 'souhait', vide: 'Habituelle' },
-    { slot: 'tenue_lilia', label: 'Tenue de Lilia', icone: 'ie', vide: 'Habituelle' },
-    { slot: 'tenue_nicu', label: 'Tenue de Nicu', icone: 'caciula', vide: 'Habituelle' },
-    { slot: 'tenue_bunica', label: 'Tenue de bunica', icone: 'tenue', vide: 'Habituelle' },
+  const SLOTS: { slot: Emplacement; icone: string }[] = [
+    { slot: 'accessoire', icone: 'chapeau' },
+    { slot: 'theme', icone: 'palette' },
+    { slot: 'frise', icone: 'frise' },
+    { slot: 'timbre', icone: 'notes' },
+    { slot: 'titre', icone: 'titre' },
+    { slot: 'confettis', icone: 'confettis' },
+    { slot: 'cri', icone: 'fluier' },
+    { slot: 'cadre', icone: 'frise' },
+    { slot: 'bulle', icone: 'souhait' },
+    { slot: 'tenue_lilia', icone: 'ie' },
+    { slot: 'tenue_nicu', icone: 'caciula' },
+    { slot: 'tenue_bunica', icone: 'tenue' },
   ]
+  const slotLabel = (slot: Emplacement) => t(`vestiaire.slot.${slot}` as MessageKey)
+  const slotVide = (slot: Emplacement) => t(`vestiaire.vide.${slot}` as MessageKey)
   let open = $state<Emplacement | null>(null)
   const current = (slot: Emplacement) => (slot === 'accessoire' ? $shop?.accessory : $shop?.look[slot])
   function nameOf(slot: Emplacement, value?: string): string | undefined {
@@ -42,7 +46,7 @@
 </script>
 
 <section class="vest">
-  <SubHead over="Profil" title="Vestiaire" />
+  <SubHead over={t('voyage.profil')} title={t('vestiaire.titre')} />
   {#if $shop}
     <div class="hero"><Cigogne humeur="fiere" taille={120} /></div>
     <div class="card slots">
@@ -51,17 +55,17 @@
         {@const options = wearable(s.slot, $shop)}
         <div class="slot">
           <Icone objet={iconOf(s.slot, v)} size={36} />
-          <span class="st"><span class="muted s12">{s.label}</span><b lang={s.slot === 'titre' ? 'ro' : undefined}>{s.slot === 'titre' && v ? `« ${v} »` : nameOf(s.slot, v) ?? s.vide}</b></span>
+          <span class="st"><span class="muted s12">{slotLabel(s.slot)}</span><b lang={s.slot === 'titre' ? 'ro' : undefined}>{s.slot === 'titre' && v ? `« ${v} »` : nameOf(s.slot, v) ?? slotVide(s.slot)}</b></span>
           {#if options.length > (OPTIONNELS.includes(s.slot) ? 0 : 1)}
-            <button class="chg" aria-expanded={open === s.slot} onclick={() => (open = open === s.slot ? null : s.slot)}>Changer</button>
+            <button class="chg" aria-expanded={open === s.slot} onclick={() => (open = open === s.slot ? null : s.slot)}>{t('vestiaire.changer')}</button>
           {:else}
-            <a class="chg" href="#/profil/boutique">Boutique</a>
+            <a class="chg" href="#/profil/boutique">{t('vestiaire.boutique')}</a>
           {/if}
         </div>
         {#if open === s.slot}
-          <div class="opts" role="radiogroup" aria-label={s.label}>
+          <div class="opts" role="radiogroup" aria-label={slotLabel(s.slot)}>
             {#if OPTIONNELS.includes(s.slot)}
-              <button role="radio" aria-checked={!v} class="opt" class:on={!v} onclick={() => wear(s.slot, undefined)}>Aucun</button>
+              <button role="radio" aria-checked={!v} class="opt" class:on={!v} onclick={() => wear(s.slot, undefined)}>{t('vestiaire.aucun')}</button>
             {/if}
             {#each options as w}
               <button role="radio" aria-checked={v === w.value} class="opt" class:on={v === w.value} onclick={() => wear(s.slot, w.value)}>
@@ -73,7 +77,7 @@
       {/each}
     </div>
     {#if exploits.some((x) => !x.earned)}
-      <span class="label">Accessoires à gagner</span>
+      <span class="label">{t('vestiaire.aGagner')}</span>
       {#each exploits.filter((x) => !x.earned) as x (x.value)}
         <div class="card lock">
           <span class="ico"><Icone objet={{ icone: x.value }} size={30} /></span>
@@ -84,7 +88,7 @@
         </div>
       {/each}
     {/if}
-    <p class="muted s12">Les objets gagnés (voyage, exploits, coffres) et achetés sont rangés ici ensemble. <a href="#/profil/boutique">Aller à la boutique →</a></p>
+    <p class="muted s12">{t('vestiaire.note')} <a href="#/profil/boutique">{t('vestiaire.versBoutique')}</a></p>
   {/if}
 </section>
 

@@ -2,6 +2,7 @@
   // Tas de pièces de fin d'exercice (idée de Léo, lot 12) : les pièces tombent après le son de victoire,
   // le tas grossit avec les lei gagnés (15 pièces au plus), moins de 1,5 s, un toucher passe l'animation.
   // Animation coupée si « Réduire les animations » est activé (réglage ou système).
+  import { t } from '../../i18n'
   import { onMount } from 'svelte'
   import { pileSize } from '../../engine/lei'
   import { coinSounds } from './pieces-son'
@@ -35,7 +36,7 @@
 </script>
 
 {#if n > 0}
-  <button class="pile" class:skip style:width="{W}px" aria-label="Un tas de {n} pièce{n > 1 ? 's' : ''}" onclick={() => (skip = true)}>
+  <button class="pile" class:skip style:width="{W}px" aria-label={t('lei.piles', { n })} onclick={() => (skip = true)}>
     {#each coins as c (c.i)}
       <span class="coin" style:left="{c.x}px" style:top="{c.y}px" style:animation-delay="{delay + c.i * STEP}ms"><Leu size={22} /></span>
     {/each}

@@ -4,17 +4,4 @@ import { loadShop } from '../../db/boutique-data'
 
 export const shopLive = () => liveQuery(() => loadShop())
 
-export const RAYONS = [
-  { id: 'tout', label: 'Tout' },
-  { id: 'cigogne', label: 'Cigogne' },
-  { id: 'allies', label: 'Alliés' },
-  { id: 'confettis', label: 'Confettis' },
-  { id: 'cri', label: 'Cris' },
-  { id: 'cadre', label: 'Cadres' },
-  { id: 'bulle', label: 'Bulles' },
-  { id: 'theme', label: 'Thèmes' },
-  { id: 'frise', label: 'Frises' },
-  { id: 'sons', label: 'Sons' },
-  { id: 'titre', label: 'Titres' },
-  { id: 'utile', label: 'Utile' },
-] as const
+export const RAYONS = ['tout', 'cigogne', 'allies', 'confettis', 'cri', 'cadre', 'bulle', 'theme', 'frise', 'sons', 'titre', 'utile'] as const
