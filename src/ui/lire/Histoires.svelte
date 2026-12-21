@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../../i18n'
   import { tx } from '../../engine/langs'
   // L2 · Liste des histoires (lot 18) : niveau B1 (B2 et C1 à venir), état de chaque histoire.
   import { STORIES } from '../../db/histoires-data'
@@ -11,9 +12,9 @@
 </script>
 
 <section class="list">
-  <SubHead title="Histoires" subtitle="Lis, écoute, puis réponds à 4 questions." back="#/lire" />
+  <SubHead title={t('histoires.titre')} subtitle={t('histoires.sous')} back="#/lire" />
   <!-- Audit UX/UI : le niveau une seule fois, les niveaux à venir en une ligne. -->
-  <p class="levels muted">Niveau B1 · B2 et C1 arrivent bientôt.</p>
+  <p class="levels muted">{t('histoires.niveaux')}</p>
   {#each STORIES as s (s.id)}
     {@const p = $progress?.[s.id]}
     {@const state = p?.doneAt ? 'lu' : p && (p.pos > 0 || p.touched.length) ? 'cours' : 'neuf'}
@@ -23,19 +24,19 @@
       <span class="col">
         <span class="t" lang="ro">{s.title}</span>
         <span class="muted s13">{s.titleFr}</span>
-        <span class="muted s12">{tx(s.where)} · {wordCount(s)} mots</span>
+        <span class="muted s12">{t('histoires.lieuMots', { lieu: tx(s.where), n: wordCount(s) })}</span>
       </span>
       {#if state === 'lu'}
         <span class="marks">
           <span class="ok"><span class="dot" aria-hidden="true">✓</span>{p?.best ?? 0}/4</span>
-          {#if p?.shadow?.doneAt}<span class="rep"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg>répétée</span>{/if}
+          {#if p?.shadow?.doneAt}<span class="rep"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg>{t('histoires.repetee')}</span>{/if}
         </span>
       {:else if state === 'cours'}
-        <span class="enc">En cours</span>
+        <span class="enc">{t('histoires.enCours')}</span>
       {/if}
     </a>
     {#if state === 'lu'}
-      <a class="again" href={`#/lire/repeter/${encodeURIComponent(s.id)}`} aria-label={`Répéter à voix haute : ${s.title}`}>
+      <a class="again" href={`#/lire/repeter/${encodeURIComponent(s.id)}`} aria-label={t('histoires.repeterAria', { titre: s.title })}>
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--ocre)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg>
       </a>
     {/if}

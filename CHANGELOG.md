@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.88.0 — 2026-12-21
+
+Storklang v2, étape 13 : Lire & parler (accueil de l'onglet, liste des histoires, lecteur, répétition à voix haute) lit ses textes dans le catalogue.
+
+- `src/i18n/fr/lire.ts` ; `allyFull()` pour les noms complets des personnages
+- Seul écart visible : néant
+- Restent dans le moteur : titres de section des histoires (`sectionTitles`), messages de questions
+
 ## 0.87.0 — 2026-12-21
 
 Storklang v2, étape 12 : les « marches » de grammaire et de conjugaison (Aujourd'hui › Apprendre) lisent leurs textes dans le catalogue. Le dossier `ui/jour` est terminé.

@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { t } from '../../i18n'
+  import type { MessageKey } from '../../i18n'
   // L1 · Lire & parler (lot 18) : reprise de l'histoire en cours, Histoires, et les rubriques à venir.
   import { STORIES } from '../../db/histoires-data'
   import { allySprite, iconUrl } from '../voyage/assets'
@@ -13,8 +15,8 @@
 
 <section class="hub">
   <div class="head">
-    <h1>Lire &amp; parler</h1>
-    <span class="muted s13">Des textes de la vie en Moldavie, à lire et à écouter.</span>
+    <h1>{t('lireParler.titre')}</h1>
+    <span class="muted s13">{t('lireParler.sous')}</span>
   </div>
   <div class="frise" aria-hidden="true"></div>
 
@@ -22,10 +24,10 @@
     <a class="resume" href={`#/lire/histoire/${current.id}`}>
       <img src={allySprite(current.ally)} alt="" width="52" height="56" />
       <span class="col">
-        <span class="label">Reprendre</span>
+        <span class="label">{t('lireParler.reprendre')}</span>
         <span class="t" lang="ro">{current.title}</span>
         <span class="bar"><span style={`width: ${Math.round((100 * Math.min(cur.pos, current.blocks.length)) / current.blocks.length)}%`}></span></span>
-        <span class="muted s12">{cur.touched.length} mot{cur.touched.length > 1 ? 's' : ''} touché{cur.touched.length > 1 ? 's' : ''} · {pages} paragraphes</span>
+        <span class="muted s12">{t('lireParler.avancement', { n: cur.touched.length, pages })}</span>
       </span>
     </a>
   {/if}
@@ -33,13 +35,13 @@
   <div class="tiles">
     <a class="tile live" href="#/lire/histoires">
       <span class="ico"><img src={iconUrl('parchemin')} alt="" width="30" height="30" /></span>
-      <span class="col"><span class="tt">Histoires</span><span class="muted s13">{STORIES.length} histoires B1 · {done} lue{done > 1 ? 's' : ''}</span></span>
+      <span class="col"><span class="tt">{t('lireParler.histoires')}</span><span class="muted s13">{t('lireParler.histoiresSous', { total: STORIES.length, n: done })}</span></span>
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
     </a>
-    {#each [['Jeux de rôle', 'Choisis ta réplique', 'bol'], ['Journal', 'Écris, puis corrige avec Claude', 'carnet'], ['Culture', 'Traditions, famille, cuisine', 'sac']] as [t, s, ic]}
+    {#each [['jeuxRole', 'bol'], ['journal', 'carnet'], ['culture', 'sac']] as [k, ic]}
       <div class="tile off" aria-disabled="true">
         <span class="ico"><img src={iconUrl(ic as 'bol')} alt="" width="30" height="30" /></span>
-        <span class="col"><span class="tt">{t} <span class="soon">bientôt</span></span><span class="muted s13">{s}</span></span>
+        <span class="col"><span class="tt">{t(`lireParler.tuiles.${k}.titre` as MessageKey)} <span class="soon">{t('lireParler.bientot')}</span></span><span class="muted s13">{t(`lireParler.tuiles.${k}.sous` as MessageKey)}</span></span>
       </div>
     {/each}
   </div>
