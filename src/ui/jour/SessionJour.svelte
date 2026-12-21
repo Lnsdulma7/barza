@@ -26,6 +26,7 @@
   import Stepper from './Stepper.svelte'
   import { startApprendre } from './apprendre'
   import { startJour } from './jourSince'
+  import { t } from '../../i18n'
 
   type Phase = 'chargement' | 'jeu' | 'scene' | 'exercices' | 'cartes' | 'bilan'
   let phase = $state<Phase>('chargement')
@@ -122,7 +123,7 @@
 </script>
 
 {#if phase === 'chargement'}
-  <p class="muted center">Préparation de la session…</p>
+  <p class="muted center">{t('sessionJour.preparation')}</p>
 {:else if phase === 'jeu' && jeuKind === 'vendange'}
   <JeuVendange rounds={vendangeRounds} onend={endJeu} onquit={quit} />
 {:else if phase === 'jeu'}
@@ -140,35 +141,35 @@
     <div class="end-head">
       <Cigogne humeur={good >= 0.7 ? 'fiere' : 'encourage'} taille={96} />
       <div class="end-title">
-        <span lang="ro" class="ocre bold s14">{good >= 0.7 ? 'Bravo, Léo!' : 'Bine, Léo!'}</span>
-        <h1>Vocabulaire terminé</h1>
-        <span class="muted s13">{minutes} min · {firstTries} réussite{firstTries > 1 ? 's' : ''} sur {tot} du premier coup</span>
+        <span lang="ro" class="ocre bold s14">{t(good >= 0.7 ? 'sessionJour.bravo' : 'sessionJour.bine', { nom: t('profil.nom') })}</span>
+        <h1>{t('sessionJour.titre')}</h1>
+        <span class="muted s13">{t('sessionJour.resume', { minutes, n: firstTries, total: tot })}</span>
       </div>
     </div>
     <div class="frise" aria-hidden="true"></div>
 
     <div class="stats">
-      <div class="card stat"><span class="n">{jeu.total + warm.total}</span><span class="muted s12">mots revus</span></div>
-      <div class="card stat"><span class="n ocre">{plan?.fresh.length ?? 0}</span><span class="muted s12">nouveaux mots</span></div>
-      <div class="card stat"><span class="n">{ex.right}/{ex.total}</span><span class="muted s12">exercices</span></div>
+      <div class="card stat"><span class="n">{jeu.total + warm.total}</span><span class="muted s12">{t('sessionJour.motsRevus')}</span></div>
+      <div class="card stat"><span class="n ocre">{plan?.fresh.length ?? 0}</span><span class="muted s12">{t('sessionJour.nouveauxMots')}</span></div>
+      <div class="card stat"><span class="n">{ex.right}/{ex.total}</span><span class="muted s12">{t('sessionJour.exercices')}</span></div>
     </div>
 
     {#if tot > 0}<XpFin {since} />{/if}
 
     {#if toRework.length}
       <div class="card col">
-        <span class="bold">{toRework.length} mot{toRework.length > 1 ? 's' : ''} à retravailler</span>
+        <span class="bold">{t('sessionJour.aRetravailler', { n: toRework.length })}</span>
         <span lang="ro" class="muted s12">{toRework.join(' · ')}</span>
-        <span class="muted s12">Ils reviennent bientôt dans tes révisions.</span>
+        <span class="muted s12">{t('sessionJour.reviennent')}</span>
       </div>
     {/if}
     {#if !plan?.fresh.length}
-      <div class="card col"><span class="muted s13">Tu as découvert tous les mots disponibles. De nouveaux packs arriveront bientôt.</span></div>
+      <div class="card col"><span class="muted s13">{t('sessionJour.tousDecouverts')}</span></div>
     {/if}
 
     <div class="spacer"></div>
-    <button class="btn block big-btn" onclick={startApprendre}>Continuer : grammaire</button>
-    <button class="btn secondary block" onclick={quit}>Retour à l’accueil</button>
+    <button class="btn block big-btn" onclick={startApprendre}>{t('sessionJour.continuer')}</button>
+    <button class="btn secondary block" onclick={quit}>{t('sessionJour.retourAccueil')}</button>
   </section>
 {/if}
 

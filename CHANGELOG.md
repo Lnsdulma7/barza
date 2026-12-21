@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.85.0 — 2026-12-21
+
+Storklang v2, étape 10 : la session du jour (barre d'étapes, bilan, fil du jour de l'accueil) lit ses textes dans le catalogue.
+
+- `src/i18n/fr/jour.ts` ; « Bravo, Léo ! » reprend le nom via `profil.nom`
+- Seul écart visible : néant (les apostrophes de ces écrans étaient déjà typographiques)
+- Restent dans `ui/jour` : Scène, Exercices, Marche, jeux Trous et Vendange, FeteFin
+
 ## 0.84.1 — 2026-12-21
 
 Scène des lavandes : nuages redessinés avec moins de facettes (grands pans pliés en demi-dômes, sommet éclairé côté soleil, ventre plat), petit nuage écarté des rayons du soleil.
