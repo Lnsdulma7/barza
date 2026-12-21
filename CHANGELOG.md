@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.123.0 — 2026-12-22
+## 0.123.0 — 2026-12-21
 
 Storklang v7 : l'app s'emballe pour iPhone avec Capacitor (même code ; PWA et app Android inchangées).
 
