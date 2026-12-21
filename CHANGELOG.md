@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.93.0 — 2026-12-21
+## 0.94.0 — 2026-12-21
 
 Storklang v2, étape 17 : les boss d'Apprendre, les super boss et les cœurs (page « +1 cœur », sac, « Plus de cœurs », quiz de récupération, fin d'exercice) lisent leurs textes dans le catalogue.
 
@@ -8,6 +8,8 @@ Storklang v2, étape 17 : les boss d'Apprendre, les super boss et les cœurs (pa
 - Aucun écart visible (comparaison avant/après dans le navigateur : sac, intro de boss, super boss, dialogue de défi)
 - Restent dans le moteur : noms et effets des objets, titres des familles d'objets, intitulés d'exercices du quiz de récupération
 - Reste à faire avant une 2e langue : l'accord « Ta/Ton » du nom d'exercice (`PlusDeCoeurs`) et `paused.label`
+
+## 0.93.0 — 2026-12-21
 
 Nouvelle scène d'accueil : l'école des cigognes. En forêt, Barza observe de dos une leçon : le maître promène son bâton sur le tableau à la craie (une cigogne qui livre un bébé dans une cheminée), trois élèves restent les yeux rivés sur le tableau, et Barza se laisse distraire par un papillon rose.
 
