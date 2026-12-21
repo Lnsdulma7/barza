@@ -3,6 +3,7 @@
 // acquis même si un « je peux » est décoché ensuite (voir db/journey-data.ts).
 // Seuils B1 tirés des maquettes validées (B1·2 = 1/3 des « je peux » B1 + 3 000 XP, B1·3 = 2/3 + 8 000 XP) ;
 // au-delà, même logique : palier 1 d'un niveau = tous les « je peux » du niveau précédent.
+import { t } from '../i18n'
 
 export type CecrLevel = 'B1' | 'B2' | 'C1'
 export const CECR_LEVELS: CecrLevel[] = ['B1', 'B2', 'C1']
@@ -42,7 +43,7 @@ export function palierMet(p: Palier, xp: number, counts: CanDoCounts): boolean {
 }
 
 export function palierLabel(p: Palier): string {
-  return `${p.level} · palier ${p.step}`
+  return t('voyageMoteur.palierRang', { niveau: p.level, n: p.step })
 }
 
 /**

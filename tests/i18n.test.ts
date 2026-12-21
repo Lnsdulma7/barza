@@ -10,6 +10,8 @@ import { PALIER_FR, CAT_FR, SPECIAUX } from '../src/engine/trophees'
 import { ACCESSOIRES_EXPLOIT } from '../src/db/succes-data'
 import { FETE_COURT, FETE_GRAM } from '../src/engine/fete-jour'
 import { SAISON_BULLE, HABILLAGE_LABEL } from '../src/engine/saison'
+import { palierLabel } from '../src/engine/palier'
+import { palierLabel as rankLabel } from '../src/engine/rank'
 import { BULLES, CADRES, CONFETTIS, CRIS_BOUTIQUE, TENUES, THEME_VARA } from '../src/ui/cosmetiques'
 
 describe('t()', () => {
@@ -125,6 +127,11 @@ describe('catalogues à lecture paresseuse (objets, boutique, accessoires, cosm�
   it.each(textes)('%s a un texte', (_nom, texte) => {
     expect(texte).toBeTruthy()
     expect(texte).not.toMatch(cle)
+  })
+  it('les paliers de jeu et de rang gardent leur texte', () => {
+    expect(palierLabel(1)).toBe('Palier 1 · Doux')
+    expect(palierLabel(4)).toBe('Palier 4 · Expert')
+    expect(rankLabel({ id: 'B2-3', level: 'B2', step: 3, xp: 30000 })).toBe('B2 · palier 3')
   })
   it('les noms des objets sont ceux d’avant', () => {
     expect(OBJETS['potion-verte'].nom).toBe('Potion')

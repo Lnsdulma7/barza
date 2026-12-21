@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.111.0 — 2026-12-21
+
+Storklang v2, étape 34 (messages du moteur, 6/n) : les titres et sous-titres des nœuds de « Ta route » (arrivée, coffre, fiche culture, boss d'Apprendre, super boss, retrouvailles) et les noms des paliers (rang CECR et jeux) lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/voyageMoteur.ts` ; `PALIER_NAMES` retiré (inutilisé hors du moteur)
+- Test : les libellés de palier gardent leur texte
+
 ## 0.110.0 — 2026-12-21
 
 Storklang v2, étape 33 (messages du moteur, 5/n) : les noms courts des fêtes, les 15 points de grammaire de fête (phrase, explication, question et choix), la carte postale, la ligne de retard, le compte à rebours « Demain / Dans n jours », les phrases de saison de Barza et les descriptions de scène lisent leurs textes dans le catalogue.
