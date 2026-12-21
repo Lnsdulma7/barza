@@ -1,38 +1,104 @@
 <script lang="ts">
-  // Accueil : scène du feu en trois-quarts (v0.65, choix de Léo du 2026-12-21) : Barza sur une patte, adossé au noyer,
-  // le feu devant lui, paysage et astre de la saison (4 variantes : printemps aube, été jour, automne soir, hiver nuit).
-  // Calques WebP rendus depuis la maquette 3D + soleil ou lune vectoriels déjà validés, boucle CSS de 12 s
-  // (feuille, ébrouement, s'adosse, bûche qui craque, clignements). Une seule saison chargée.
-  // L'ancienne scène de l'étang (etang.svg, v0.64) reste dans le dossier mais n'est plus chargée.
+  // Accueil : scènes de Barza en rotation (v0.66, demande de Léo du 2026-12-21) : feu en trois-quarts (calques WebP rendus
+  // depuis la maquette 3D + astre SVG, boucle CSS de 12 s), renard et nid, étang gelé, étang sous la pluie, plage (SVG à facettes).
   // bulle de dialogue sobre dessous, puis jauge d'XP « fine et lumineuse » (corail, ocre doré à l'objectif).
   import { onMount } from 'svelte'
+  import { momentAt, type Moment } from '../../engine/moment'
   import { SAISON_BULLE, saisonAt, saisonKey, type Saison } from '../../engine/saison'
+  import { fichierScene, type SceneId } from '../../engine/scene-rotation'
   import { cri } from '../sfx'
   import { lookLive } from '../look'
   import { endormir } from '../fx/endormir'
+  import { ABSENCE_MS, sceneCourante } from './sceneChoice'
   import './feu3q/feu3q.css'
 
   let { today, goal, reached, bubble, streakText, festive = false }: { today: number; goal: number; reached: boolean; bubble: string[]; streakText: string; festive?: boolean } = $props()
 
-  const VARIANTE: Record<Saison, string> = { printemps: 'printemps-aube', ete: 'ete-jour', automne: 'automne-soir', hiver: 'hiver-nuit' }
-  const LABEL: Record<Saison, string> = {
-    printemps: 'au printemps, à l’aube',
-    ete: 'en été, en plein jour',
-    automne: 'en automne, le soir, sous les feuilles qui tombent',
-    hiver: 'en hiver, la nuit, sous la neige',
+  // Rotation des scènes (demande de Léo du 2026-12-21) : une nouvelle scène à chaque ouverture de l'app, parmi celles
+  // valables pour la saison et le moment de la journée (table dans engine/scene-rotation.ts). Une seule scène est chargée.
+  /** Aperçu en développement : ?s=printemps|ete|automne|hiver, ?m=aube|jour|soir|nuit, ?scene=feu|renard|etang-gele|etang-pluie|plage */
+  function apercu(cle: string): string | null {
+    return import.meta.env.DEV ? new URLSearchParams(location.search).get(cle) : null
   }
-  const saison = saisonAt()
-  // Adresses des images (seules celles de la saison affichée sont téléchargées par le navigateur).
-  const IMAGES = import.meta.glob('./feu3q/*/*.webp', { query: '?url&no-inline', import: 'default', eager: true }) as Record<string, string>
-  const FRAGMENTS = import.meta.glob('./feu3q/*.html', { query: '?raw', import: 'default' }) as Record<string, () => Promise<string>>
+  function saisonCourante(): Saison {
+    const v = apercu('s')
+    return v === 'printemps' || v === 'ete' || v === 'automne' || v === 'hiver' ? v : saisonAt()
+  }
+  function momentCourant(): Moment {
+    const v = apercu('m')
+    return v === 'aube' || v === 'jour' || v === 'soir' || v === 'nuit' ? v : momentAt()
+  }
+  function choisir(nouvelle = false): { id: SceneId; s: Saison; m: Moment } {
+    const s = saisonCourante()
+    const m = momentCourant()
+    const demande = apercu('scene')
+    const force = demande && demande in ZONE ? (demande as SceneId) : null
+    return { id: force ?? sceneCourante(s, m, nouvelle), s, m }
+  }
 
+  const LABEL_SAISON: Record<Saison, string> = {
+    printemps: 'au printemps',
+    ete: 'en été',
+    automne: 'en automne, sous les feuilles qui tombent',
+    hiver: 'en hiver, sous la neige',
+  }
+  const LABEL_MOMENT: Record<Moment, string> = { aube: 'à l’aube', jour: 'en plein jour', soir: 'au crépuscule', nuit: 'la nuit' }
+  const LABEL: Record<SceneId, string> = {
+    feu: 'Barza près du feu',
+    renard: 'Barza sur son nid, observée par un renard',
+    'etang-gele': 'Barza au bord de l’étang gelé, avec un cygne pris dans la glace',
+    'etang-pluie': 'Barza au bord de l’étang, sous la pluie',
+    plage: 'Barza sur la plage, avec un crabe et des coquillages',
+  }
+  /** Zone tactile de Barza (en % de la scène) : gauche, haut, largeur, hauteur. */
+  const ZONE: Record<SceneId, [number, number, number, number]> = {
+    feu: [19, 44, 26, 46],
+    renard: [60, 24, 22, 28],
+    'etang-gele': [12, 0, 28, 38],
+    'etang-pluie': [12, 0, 28, 38],
+    plage: [12, 0, 28, 38],
+  }
+
+  let choix = $state(choisir())
   let svg = $state('')
+  let seq = 0
+
+  // Adresses des images du feu (seules celles de la scène affichée sont téléchargées par le navigateur).
+  const IMAGES = import.meta.glob('./feu3q/*/*.webp', { query: '?url&no-inline', import: 'default', eager: true }) as Record<string, string>
+  const FEUX = import.meta.glob('./feu3q/*.html', { query: '?raw', import: 'default' }) as Record<string, () => Promise<string>>
+  const SVGS = import.meta.glob('./scenes-home/*.svg', { query: '?raw', import: 'default' }) as Record<string, () => Promise<string>>
+
+  // Chargée à part pour ne pas alourdir le démarrage ; l'ancienne scène reste affichée jusqu'à l'arrivée de la nouvelle.
+  async function charger(c: { id: SceneId; s: Saison; m: Moment }) {
+    const n = ++seq
+    const f = fichierScene(c.id, c.s, c.m)
+    let h: string | undefined
+    if (c.id === 'feu') {
+      const brut = await FEUX[`./feu3q/${f}.html`]?.()
+      h = brut?.replace(/src="([\w-]+\/[\w]+\.webp)"/g, (_, x: string) => `src="${IMAGES[`./feu3q/${x}`] ?? ''}" decoding="async"`)
+    } else {
+      h = (await SVGS[`./scenes-home/${f}.svg`]?.())?.replace('<svg ', '<svg preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%" ')
+    }
+    if (n !== seq) return
+    if (h) svg = h
+    else if (c.id !== 'feu') choix = { ...c, id: 'feu' } // fichier introuvable : repli sur le feu, pour que la zone tactile et le texte restent justes
+  }
+  $effect(() => { void charger(choix) })
+
   onMount(() => {
-    const v = VARIANTE[saison]
-    // Chargé à part pour ne pas alourdir le démarrage.
-    void FRAGMENTS[`./feu3q/${v}.html`]().then((h) => {
-      svg = h.replace(/src="([\w-]+\/[\w]+\.webp)"/g, (_, f: string) => `src="${IMAGES[`./feu3q/${f}`] ?? ''}" decoding="async"`)
-    })
+    // Le moment de la journée change (aube, jour, soir, nuit) : on ne remplace la scène que si elle n'est plus valable.
+    const t = setInterval(() => {
+      const c = choisir()
+      if (c.id !== choix.id || fichierScene(c.id, c.s, c.m) !== fichierScene(choix.id, choix.s, choix.m)) choix = c
+    }, 60_000)
+    // Retour au premier plan après une longue absence = nouvelle ouverture : scène suivante.
+    let cache = 0
+    const vis = () => {
+      if (document.visibilityState === 'hidden') cache = Date.now()
+      else if (cache && Date.now() - cache >= ABSENCE_MS) { choix = choisir(true); cache = 0 }
+    }
+    document.addEventListener('visibilitychange', vis)
+    return () => { clearInterval(t); document.removeEventListener('visibilitychange', vis) }
   })
 
   // Nouvelle saison : Barza l'annonce à la première ouverture de la saison (une fête du jour passe avant).
@@ -55,12 +121,19 @@
   let html = $derived(svg)
 
   // Toucher Barza : elle saute, claque du bec (cri) et répond dans la bulle quelques secondes.
-  const REACTIONS: string[][] = [
+  const COMMUNES: string[][] = [
     ['Mă gâdili!', 'Tu me chatouilles !'],
     ['Au!', 'Aïe, pas si fort !'],
-    ['Ce bine e lângă foc!', 'Qu’on est bien près du feu !'],
     ['Încă o frază?', 'Encore une phrase ?'],
   ]
+  const PROPRE: Record<SceneId, string[]> = {
+    feu: ['Ce bine e lângă foc!', 'Qu’on est bien près du feu !'],
+    renard: ['Mi-e frig!', 'J’ai froid !'],
+    'etang-gele': ['Gheața e tare!', 'La glace est solide !'],
+    'etang-pluie': ['Ce frumos plouă!', 'Qu’il pleut joliment !'],
+    plage: ['Ce cald e nisipul!', 'Que le sable est chaud !'],
+  }
+  let REACTIONS = $derived([...COMMUNES, PROPRE[choix.id]])
   let poke = $state(false)
   let reaction = $state<string[] | null>(null)
   let last = -1
@@ -85,10 +158,10 @@
   let done = $derived(reached || (goal > 0 && today >= goal))
 </script>
 
-<div class="feu" role="group" aria-label="Barza près du feu, {LABEL[saison]}">
+<div class="feu" role="group" aria-label="{LABEL[choix.id]}, {LABEL_MOMENT[choix.m]}, {LABEL_SAISON[choix.s]}">
   <div class="scn" class:poke use:endormir={{ defilement: true }}>
     <div class="art" aria-hidden="true">{@html html}</div>
-    <button class="hit" aria-label="Barza. Touche-la pour qu’elle réagisse." onclick={touch}></button>
+    <button class="hit" style="left:{ZONE[choix.id][0]}%;top:{ZONE[choix.id][1]}%;width:{ZONE[choix.id][2]}%;height:{ZONE[choix.id][3]}%" aria-label="Barza. Touche-la pour qu’elle réagisse." onclick={touch}></button>
   </div>
   <div class="rpg" class:bulle-papier={$lookLive.bulle === 'papier'} class:bulle-brodee={$lookLive.bulle === 'brodee'} class:bulle-bois={$lookLive.bulle === 'bois'}>
     <p aria-live="polite"><b lang="ro">{said[0]}</b> {said[1]}</p>
@@ -108,14 +181,14 @@
   /* Réserve la hauteur pendant le chargement de la scène (pas de saut de page). */
   /* Scène épurée (v0.56) : plus de cadre ni de fond, elle est posée sur le fond de l'accueil. Format 1,3 / 1 réservé pendant le chargement. */
   .scn { position: relative; line-height: 0; overflow: hidden; aspect-ratio: 260 / 182; border-radius: var(--radius); }
-  /* Barza (feu) occupe environ 21 % à 43 % de la largeur et 47 % à 88 % de la hauteur. */
+  /* Zone tactile de Barza : voir ZONE (une par scène). */
   .art { width: 100%; height: 100%; }
-  .hit { position: absolute; left: 19%; top: 44%; width: 26%; height: 46%; background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .hit { position: absolute; background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
   .hit:focus-visible { outline: 2px solid var(--ocre); outline-offset: -2px; border-radius: 10px; }
   /* Saut de Barza quand on la touche. */
-  .poke :global(.q-pk) { animation: feu-poke .5s ease-out 1 !important; }
-  :global(:root.reduce-motion) .poke :global(.q-pk) { animation: none !important; }
-  @media (prefers-reduced-motion: reduce) { .poke :global(.q-pk) { animation: none !important; } }
+  .poke :global(.q-pk), .poke :global(.bz) { animation: feu-poke .5s ease-out 1 !important; }
+  :global(:root.reduce-motion) .poke :global(.q-pk), :global(:root.reduce-motion) .poke :global(.bz) { animation: none !important; }
+  @media (prefers-reduced-motion: reduce) { .poke :global(.q-pk), .poke :global(.bz) { animation: none !important; } }
   @keyframes feu-poke { 0% { transform: translateY(0); } 25% { transform: translateY(-4%); } 50% { transform: translateY(0); } 70% { transform: translateY(-1.5%); } 100% { transform: translateY(0); } }
   /* Phrase de Barza : une simple ligne sous la scène (audit UX, option A). Les bulles de la boutique gardent une forme de bulle. */
   .rpg { margin: 10px 2px 0; color: var(--text-2); font: 400 15px/1.45 var(--font-text); }
