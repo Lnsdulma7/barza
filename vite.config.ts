@@ -38,7 +38,7 @@ export default defineConfig({
         ],
       },
       injectManifest: {
-        globPatterns: ['**/*.{js,css,html,svg,png,webp,woff2,json}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,woff2,json}'],
         // Le paquet principal dépasse 2 Mio (v0.36) : il doit rester dans le cache hors-ligne.
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
       },

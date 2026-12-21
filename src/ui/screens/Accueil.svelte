@@ -175,13 +175,14 @@
 
   // Bulle de Barza : elle annonce l'étape suivante du chemin du jour (le bouton est dans le fil, juste dessous).
   let nudge = $derived<{ ro: string; fr: string } | null>(
-    step === 'apprendre' && ($chemin?.state.apprendre ?? 0) >= 1 ? { ro: 'Bine! Acum, puțină conjugare?', fr: 'Bien ! Un peu de conjugaison, maintenant ?' }
-    : step === 'apprendre' ? { ro: 'Bravo! Acum, puțină gramatică?', fr: 'Bravo ! Un peu de grammaire, maintenant ?' }
-    : step === 'quiz' ? { ro: 'Un quiz scurt, ca să fixăm tot?', fr: 'Un petit quiz pour tout fixer ?' }
+    // Phrases courtes : la bulle tient sur UNE ligne, même sur un écran de 360 px (voir FeuDeCamp).
+    step === 'apprendre' && ($chemin?.state.apprendre ?? 0) >= 1 ? { ro: 'Bine! Conjugare?', fr: 'Bien ! Conjugaison ?' }
+    : step === 'apprendre' ? { ro: 'Bravo! Gramatică?', fr: 'Bravo ! Grammaire ?' }
+    : step === 'quiz' ? { ro: 'Un quiz scurt?', fr: 'Un petit quiz ?' }
     : null,
   )
   let bubble = $derived(
-    step === 'fini' ? ['Gata pe azi! Ne vedem mâine.', 'C’est bon pour aujourd’hui ! À demain.']
+    step === 'fini' ? ['Gata pe azi!', 'À demain !']
     : nudge ? [nudge.ro, nudge.fr]
     : reached ? ['Gata pe azi!', 'C’est bon pour aujourd’hui !']
     : menu ? [`${menu.fete.salut.ro}`, menu.fete.salut.fr]
@@ -380,8 +381,8 @@
   .home :global(.fil) { margin-top: 10px; }
   /* Le ciel vide au-dessus de Barza est rogné (la carte de session est juste au-dessus). */
   .feuWrap { overflow: clip; }
-  /* Scène du feu en trois-quarts (v0.65) : pleine image, un peu d'air sous le halo de la carte de session. */
-  .feuWrap > :global(.feu) { margin-top: 22px; }
+  /* Scène de l'étang (v0.64) : pleine image, plus de ciel vide à rogner au-dessus (l'ancienne scène du feu remontait de 16,4vw). */
+  .feuWrap > :global(.feu) { margin-top: 14px; }
   .hello h1 :global(.name) { display: inline-block; position: relative; transition: color .25s; }
   .hello h1 :global(.name.red) { color: #ef6a5c; }
   .hello h1 { margin: 0; font-size: clamp(26px, 8.4vw, 34px); line-height: 1.08; font-weight: 700; letter-spacing: -.01em; }

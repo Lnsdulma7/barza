@@ -12,6 +12,21 @@ Accueil : les scènes tournent à chaque ouverture de l'app (demande de Léo).
 - Pas de météo : le téléphone ne la donne pas hors ligne, et l'app n'appelle aucun service pour ça ; l'étang sous la pluie est donc simplement dans la rotation du printemps
 - Une seule scène est chargée (environ 50 Ko compressés pour une scène vectorielle) ; la table de rotation est dans `src/engine/scene-rotation.ts` (une ligne par nouvelle scène), testée
 - Zone tactile de Barza et petite phrase propres à chaque scène
+- La scène du feu (retirée en 0.65.1) revient, mais seulement comme une des scènes de la rotation
+
+## 0.65.2 — 2026-12-21
+
+Accueil : la phrase de Barza tient sur une ligne.
+
+- Phrases de Barza sous la scène (étape suivante, fin de session, série) raccourcies pour tenir sur une ligne à 360 px
+- Garde CSS : la phrase ne passe jamais à la ligne (ce qui déborde est coupé)
+
+## 0.65.1 — 2026-12-21
+
+Accueil : retour de la scène de l'étang (choix de Léo : la scène du feu en trois-quarts n'est pas branchée pour l'instant).
+
+- Annule la 0.65.0 (scène du feu, images WebP et leur mise en cache hors ligne retirées)
+- La scène du feu reste disponible hors de l'app (page de démo et sources du projet)
 
 ## 0.65.0 — 2026-12-21
 
