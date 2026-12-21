@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.102.0 — 2026-12-21
+
+Storklang v2, étape 25 : le dégel de la série, le fil des 7 jours et le calendrier de série lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/gel.ts`
+- Calendrier comparé dans le navigateur : mêmes lignes qu'avant, seul écart l'apostrophe courbe (« aujourd’hui », étiquette d'accessibilité) ; dégel relu ligne à ligne
+- Les dates du calendrier suivent la langue de l'interface (`localeOf()`)
+
 ## 0.101.0 — 2026-12-21
 
 Storklang v2, étape 24 : les pages de célébration (série, objectif atteint), le coffre animé, la liste du butin et le fil de la semaine lisent leurs textes dans le catalogue.

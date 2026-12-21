@@ -6,6 +6,7 @@
   //  - D2 « Le coup de bec » : Barza frappe la vitre (trois coups qui s'enchaînent seuls ; on peut aussi taper soi-même).
   // ≈ 2 s ; « Continuer » reste désactivé pendant l'animation. Animation réduite : la glace s'efface en fondu (0,25 s), sans éclats.
   // Jamais de reproche : on célèbre la flamme qui repart, on ne parle pas du jour manqué.
+  import { t } from '../../i18n'
   import { onMount, onDestroy, tick } from 'svelte'
   import type { DegelVariante } from '../../engine/degel'
   import { semaineRecente } from '../../engine/celebration'
@@ -203,16 +204,16 @@
   }
 </script>
 
-<div class="dg" bind:this={root} role="dialog" aria-modal="true" aria-label="Ta série repart">
+<div class="dg" bind:this={root} role="dialog" aria-modal="true" aria-label={t('degel.aria')}>
   <div class="halo" class:on={warm}></div>
   <div class="glow" class:go={glow} style="left:50%;top:{cy || 220}px"></div>
   <div class="col">
-    <p class="kick">Seria continuă</p>
+    <p class="kick">{t('degel.kick')}</p>
     <div class="fl" class:warm class:live bind:this={flameEl} aria-hidden="true">{@html FLAMME}</div>
-    <div class="nombre" aria-live="polite"><span class="sr">Ta série repart à {streak} jour{streak > 1 ? 's' : ''}.</span><span aria-hidden="true">{num}</span></div>
-    <div class="sub">jour{streak > 1 ? 's' : ''} d’affilée</div>
-    <p class="ro" lang="ro">Flacăra arde din nou</p>
-    <p class="fr">Ta flamme repart.</p>
+    <div class="nombre" aria-live="polite"><span class="sr">{t('degel.sr', { n: streak })}</span><span aria-hidden="true">{num}</span></div>
+    <div class="sub">{t('degel.sub', { n: streak })}</div>
+    <p class="ro" lang="ro">{t('degel.ro')}</p>
+    <p class="fr">{t('degel.fr')}</p>
     <FilJours {week} {allume} />
   </div>
   <div class="glace ice" class:off={iceOff} bind:this={glaceEl}>{@html vitre}</div>
@@ -223,7 +224,7 @@
   {/if}
   <canvas class="cf" bind:this={cfCv} aria-hidden="true"></canvas>
   {#if !ready}<div class="tap" onpointerdown={tapScreen} aria-hidden="true"></div>{/if}
-  <button class="btn block go" bind:this={btn} disabled={!ready} onclick={onclose}>Continuer</button>
+  <button class="btn block go" bind:this={btn} disabled={!ready} onclick={onclose}>{t('degel.continuer')}</button>
 </div>
 
 <style>
