@@ -2,6 +2,8 @@
   // C1 « L'altitude » (VALIDÉE par Léo le 2026-12-17) : Barza s'envole au-dessus de Chișinău, le ciel fonce, l'altimètre monte
   // avec le compteur de mots appris, un anneau doré à traverser, une mer de nuages dorés sous les étoiles.
   // Variante « thème maîtrisé » : même vol, le compteur est le pourcentage du thème.
+  import { t } from '../../i18n'
+  import type { MessageKey } from '../../i18n'
   import { onMount, onDestroy } from 'svelte'
   import { CAPS_MOTS, type ArriveePage } from '../../engine/arrivee'
   import hourra from '../../assets/cigogne/hourra.svg?url'
@@ -15,15 +17,14 @@
     page: Extract<ArriveePage, { kind: 'cap' }>; rm: boolean; audio: ArriveeAudio; titleId: string; onaction: () => void; onlater: () => void
   } = $props()
 
-  const RO: Record<number, string> = {
-    25: 'Douăzeci și cinci de cuvinte !', 50: 'Cincizeci de cuvinte !', 100: 'O sută de cuvinte !',
-    250: 'Două sute cincizeci de cuvinte !', 500: 'Cinci sute de cuvinte !', 1000: 'O mie de cuvinte !',
+  const RO: Record<number, MessageKey> = {
+    25: 'capPage.c25', 50: 'capPage.c50', 100: 'capPage.c100', 250: 'capPage.c250', 500: 'capPage.c500', 1000: 'capPage.c1000',
   }
   const theme = page.theme
   const target = theme ? Math.round(theme.pct * 100) : page.cap
   const marks = theme ? [0, 25, 50, 80, 100] : [0, ...CAPS_MOTS.filter((c) => c <= page.cap)]
   const next = CAPS_MOTS.find((c) => c > page.cap)
-  const ro = theme ? 'Ai stăpânit tema !' : RO[page.cap] ?? `${page.cap} de cuvinte !`
+  const ro = theme ? t('capPage.themeRo') : RO[page.cap] ? t(RO[page.cap]) : t('capPage.autre', { n: page.cap })
   let e = $state(rm ? 1 : 0)
   let count = $state(rm ? target : 0)
   let show = $state(rm ? 9 : 0)
@@ -84,7 +85,7 @@
     <div class="ring" class:go={ring} aria-hidden="true"></div>
     <div class="count">
       <div class="n">{count}{theme ? ' %' : ''}</div>
-      <div class="u">{theme ? 'maîtrisés' : 'mots appris'}</div>
+      <div class="u">{theme ? t('capPage.maitrises') : t('capPage.motsAppris')}</div>
     </div>
     <div class="alt" aria-hidden="true">
       <i class="track"></i>
@@ -94,20 +95,20 @@
     <canvas class="ar-cv" bind:this={cv} aria-hidden="true"></canvas>
   </div>
   <div class="ar-sheet sh">
-    <p class="ar-ov ar-in" class:on={show >= 1}>{theme ? 'Thème maîtrisé' : 'Cap franchi'}</p>
-    <h2 class="ar-tt ar-in" class:on={show >= 1} id={titleId} tabindex="-1">{theme ? theme.label : 'La cigogne prend de l’altitude'}</h2>
+    <p class="ar-ov ar-in" class:on={show >= 1}>{theme ? t('capPage.themeMaitrise') : t('capPage.capFranchi')}</p>
+    <h2 class="ar-tt ar-in" class:on={show >= 1} id={titleId} tabindex="-1">{theme ? theme.label : t('capPage.altitude')}</h2>
     <p class="ar-ro ar-in" class:on={show >= 1} lang="ro">« {ro} »</p>
     <div class="st ar-in" class:on={show >= 9}>
       {#if theme}
-        <div class="ar-stat"><b>{page.maitrises}</b><span>mots maîtrisés en tout</span></div>
+        <div class="ar-stat"><b>{page.maitrises}</b><span>{t('capPage.maitrisesTotal')}</span></div>
       {:else}
-        <div class="ar-stat"><b>{page.maitrises}</b><span>déjà maîtrisés</span></div>
-        {#if next}<div class="ar-stat"><b>{next}</b><span>prochain cap</span></div>{/if}
+        <div class="ar-stat"><b>{page.maitrises}</b><span>{t('capPage.dejaMaitrises')}</span></div>
+        {#if next}<div class="ar-stat"><b>{next}</b><span>{t('capPage.prochainCap')}</span></div>{/if}
       {/if}
     </div>
     <div class="ar-actions ar-in" class:on={show >= 9}>
-      <button class="btn block" onclick={onaction}>Voir mes mots</button>
-      <button class="ar-later" onclick={onlater}>Plus tard</button>
+      <button class="btn block" onclick={onaction}>{t('capPage.voirMots')}</button>
+      <button class="ar-later" onclick={onlater}>{t('capPage.plusTard')}</button>
     </div>
   </div>
 </section>

@@ -1,6 +1,7 @@
 <script lang="ts">
   // S1 « La flamme vive » (VALIDÉE par Léo le 2026-12-17) : un feu en pixels qui grandit avec le palier, le chiffre compte
   // les jours, la semaine s'allume (gel compris), puis les jours au total et le record. Jamais de reproche.
+  import { t } from '../../i18n'
   import { onMount, onDestroy } from 'svelte'
   import { serieMessage } from '../../engine/celebration'
   import { FLAMME, FLAMME_MINI } from '../celebration/flamme'
@@ -128,7 +129,7 @@
 
 <section class="ar-pg s1">
   <div class="ar-stage" bind:this={stage}>
-    <p class="ar-ov ov">Série · palier</p>
+    <p class="ar-ov ov">{t('seriePage.kicker')}</p>
     <div class="halo" style="opacity:{rm ? 1 : 0.3 + 0.7 * Math.min(1, num / n)}"></div>
     <div class="fire">
       {#if rm}<div class="still" aria-hidden="true">{@html FLAMME}</div>
@@ -140,22 +141,22 @@
   </div>
   <div class="low">
     <div class="num" class:pop={num === n && !rm}>{num}</div>
-    <h2 class="lab" id={titleId} tabindex="-1">jours d’affilée</h2>
+    <h2 class="lab" id={titleId} tabindex="-1">{t('seriePage.jours')}</h2>
     <p class="ar-ro ar-in" class:on={show >= 1} lang="ro">« {msg.ro} »</p>
-    <div class="week ar-in" class:on={show >= 2} role="list" aria-label="Les 7 derniers jours">
+    <div class="week ar-in" class:on={show >= 2} role="list" aria-label={t('seriePage.semaineAria')}>
       {#each page.week as d, i (d.key)}
         <div class="d" role="listitem">
           <span class="c" class:fait={lit > i && d.statut === 'fait'} class:gel={lit > i && d.statut === 'gel'} class:auj={d.aujourdhui}>
-            {#if lit > i && d.statut === 'fait'}<i class="fl">{@html FLAMME_MINI}</i>{:else if lit > i && d.statut === 'gel'}<img class="ar-px" src={gelIcon} width="22" alt="gel" />{/if}
+            {#if lit > i && d.statut === 'fait'}<i class="fl">{@html FLAMME_MINI}</i>{:else if lit > i && d.statut === 'gel'}<img class="ar-px" src={gelIcon} width="22" alt={t('seriePage.gelAlt')} />{/if}
           </span>
-          <b>{d.aujourdhui ? 'Auj.' : d.lettre}</b>
+          <b>{d.aujourdhui ? t('seriePage.auj') : d.lettre}</b>
         </div>
       {/each}
     </div>
-    <p class="stats ar-in" class:on={show >= 2}><span><b>{page.total} jours</b> au total</span> · <span>record : <b>{page.record} jours</b></span>{#if gels}<span class="g"> · {gels} gel utilisé</span>{/if}</p>
+    <p class="stats ar-in" class:on={show >= 2}><span><b>{t('seriePage.total', { n: page.total })}</b> {t('seriePage.auTotal')}</span> · <span>{t('seriePage.record')} <b>{t('seriePage.total', { n: page.record })}</b></span>{#if gels}<span class="g">{t('seriePage.gelsUtilises', { n: gels })}</span>{/if}</p>
     <div class="ar-actions ar-in" class:on={show >= 9}>
-      <button class="btn block" onclick={onaction}>On continue</button>
-      <button class="ar-later" onclick={onlater}>Plus tard</button>
+      <button class="btn block" onclick={onaction}>{t('seriePage.continuer')}</button>
+      <button class="ar-later" onclick={onlater}>{t('seriePage.plusTard')}</button>
     </div>
   </div>
 </section>

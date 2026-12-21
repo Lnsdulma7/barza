@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.98.0 — 2026-12-21
+
+Storklang v2, étape 21 : les pages plein écran de l'ouverture (retour, gel utilisé, série, cap de mots, revanche d'un verbe) lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/arrivee.ts`
+- Texte de chaque page identique à l'ancien (relu ligne à ligne), mais non comparé dans le navigateur : ces pages ne s'affichent que dans des situations précises (retour après absence, cap franchi…)
+- Restent dans le moteur : `serieMessage`, libellés des temps (`TENSE_BY_ID`), nom des thèmes
+
 ## 0.97.0 — 2026-12-21
 
 Storklang v2, étape 20 : le Jeu du jour (carte d'accueil, consigne, Vendange, Marché, fin de partie, tableau des nombres) lit ses textes dans le catalogue.
