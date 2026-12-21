@@ -10,7 +10,7 @@ import { advanceSession, startSession } from '../src/engine/queue'
 import { seededRng } from '../src/engine/quiz'
 import type { CardItem } from '../src/engine/packs'
 import {
-  buildJourExercises, checkScenes, cheminBump, cheminStep, cheminToday, exItems, JOUR_DUE_MAX, JOUR_EXERCISES,
+  buildComprehension, buildJourExercises, checkScenes, COMPR_MAX, cheminBump, cheminStep, cheminToday, exItems, JOUR_DUE_MAX, JOUR_EXERCISES,
   lineSegments, pickScene, plainLine, planJour, shortFr, type ScenesFile,
 } from '../src/engine/jour'
 
@@ -169,5 +169,27 @@ describe('chemin du jour', () => {
     expect(cheminStep(c)).toBe('fini')
     // Le lendemain, tout repart à zéro.
     expect(cheminStep(cheminToday(c, '2026-12-12'))).toBe('jour')
+  })
+})
+
+describe('compréhension de la scène (temps 3)', () => {
+  it('pour chaque scène : questions sur des répliques avec un mot du jour, bonne traduction et choix distincts', () => {
+    for (const scene of file.scenes) {
+      for (let seed = 1; seed <= 5; seed++) {
+        const qs = buildComprehension(scene, scene.words, seededRng(seed))
+        expect(qs.length).toBeGreaterThanOrEqual(1)
+        expect(qs.length).toBeLessThanOrEqual(COMPR_MAX)
+        for (const q of qs) {
+          if (q.kind !== 'compr') throw new Error('type inattendu')
+          const line = scene.lines.find((l) => plainLine(l.ro) === q.ro)
+          expect(line).toBeDefined()
+          expect(q.choices[q.answerIndex]).toBe(line!.fr)
+          expect(new Set(q.choices).size).toBe(q.choices.length)
+          expect(q.choices.length).toBeGreaterThanOrEqual(3)
+          expect(scene.words).toContain(q.itemId)
+        }
+        expect(new Set(qs.map((q) => q.kind === 'compr' && q.ro)).size).toBe(qs.length)
+      }
+    }
   })
 })

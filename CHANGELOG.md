@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.117.0 — 2026-12-21
+
+Storklang v3, version 2 (session du jour en temps) : la scène s'écoute d'abord sans texte, puis se lit, puis 3 questions de compréhension avant les exercices.
+
+- Nouveau écran « Écouter » (scène sans texte, « Réécouter », « Afficher le texte ») ; « Je ne peux pas écouter » passe directement à la lecture
+- Nouveau temps « Comprendre » : jusqu'à 3 répliques de la scène à traduire (QCM existant, aucun nouveau type d'épreuve) ; une erreur compte pour le mot du jour de la réplique, comme dans les exercices
+- La barre de progression a 5 segments : Jeu, Scène, Comprendre, Construire, Bilan (« Parler » arrive à la version suivante)
+- Sans voix sur l'appareil, l'écoute est sautée automatiquement
+
 ## 0.116.0 — 2026-12-21
 
 Storklang v3, version 1 (session du jour en 6 temps) : suppression des 4 jeux bonus (La drum, Plăcintele Bunicii, Coșurile Tanei, Hora perechilor) et nouveaux cœurs, décidés par Léo les 2026-12-20.

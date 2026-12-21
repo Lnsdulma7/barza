@@ -146,6 +146,8 @@ export type JourEx =
   | { kind: 'paires'; key: string; pairs: { itemId: string; ro: string; fr: string }[]; right: number[] }
   | { kind: 'trous'; key: string; itemId: string; who?: AllyId; before: string; after: string; fr: string; choices: string[]; answerIndex: number }
   | { kind: 'ordre'; key: string; itemId: string; who?: AllyId; fr: string; words: string[]; tiles: string[] }
+  /** Compréhension de la scène (temps 3) : une réplique roumaine, on choisit sa traduction. `itemId` = un mot du jour de la réplique. */
+  | { kind: 'compr'; key: string; itemId: string; who: AllyId; ro: string; choices: string[]; answerIndex: number }
 
 /** Traduction courte (paires, choix) : avant le premier « ; », « ( » ou « : ». */
 export function shortFr(fr: string): string {
@@ -260,6 +262,27 @@ export function buildJourExercises(fresh: CardItem[], pool: CardItem[], rng: Rng
   out.push(prodQcm(at(1)))
   out.push(ordre(at(2)) ?? trous(at(3)) ?? ecoute(at(2)))
   return out.slice(0, JOUR_EXERCISES)
+}
+
+/** Temps 3 : jusqu'à 3 répliques de la scène (de préférence avec un mot du jour), traduction à retrouver parmi celles des autres répliques. */
+export const COMPR_MAX = 3
+export function buildComprehension(scene: Scene, fresh: string[], rng: Rng): JourEx[] {
+  const usable = scene.lines.filter((l) => l.refs.length > 0)
+  const withFresh = usable.filter((l) => l.refs.some((r) => fresh.includes(r)))
+  const out: JourEx[] = []
+  for (const line of shuffle([...withFresh, ...usable.filter((l) => !withFresh.includes(l))], rng)) {
+    if (out.length === COMPR_MAX) break
+    const seen = new Set([normalize(line.fr)])
+    const others: string[] = []
+    for (const o of shuffle(scene.lines, rng)) {
+      if (seen.has(normalize(o.fr))) continue
+      seen.add(normalize(o.fr))
+      others.push(o.fr)
+    }
+    if (others.length < 2) continue
+    out.push({ kind: 'compr', key: `compr~${out.length}`, itemId: line.refs.find((r) => fresh.includes(r)) ?? line.refs[0], who: line.who, ro: plainLine(line.ro), ...qcm(line.fr, others, rng) })
+  }
+  return out
 }
 
 /** Élément(s) concernés par un exercice (les paires en couvrent plusieurs). */

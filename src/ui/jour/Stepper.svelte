@@ -1,5 +1,5 @@
 <script lang="ts">
-  // Barre des 5 temps de la session du jour (jeu, scène, exercices, cartes, bilan) : le segment en cours se remplit.
+  // Barre des temps de la session du jour (jeu, scène, comprendre, construire, bilan ; Storklang v3) : le segment en cours se remplit.
   import { summarizeSession } from '../../engine/xp'
   import { xpLive } from '../xp/store'
   import { jourSince } from './jourSince'
@@ -12,8 +12,8 @@
   let last = 0
   $effect(() => { if (gain > last) { pop = false; requestAnimationFrame(() => (pop = true)) } last = gain })
   let { phase, n = 0, total = 0, onquit }: { phase: 0 | 1 | 2 | 3 | 4; n?: number; total?: number; onquit: () => void } = $props()
-  let names = $derived([t('stepper.jeu'), t('stepper.scene'), t('stepper.exercices'), t('stepper.cartes'), t('stepper.bilan')])
-  const FLEX = [3, 2, 3, 2, 2]
+  let names = $derived([t('stepper.jeu'), t('stepper.scene'), t('stepper.comprendre'), t('stepper.construire'), t('stepper.bilan')])
+  const FLEX = [3, 2, 2, 3, 2]
   const fill = (i: number) => (i < phase ? 100 : i === phase ? (total ? Math.min(100, (n / total) * 100) : phase === 4 ? 100 : 0) : 0)
 </script>
 

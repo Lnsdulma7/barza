@@ -19,8 +19,10 @@
   import Stepper from './Stepper.svelte'
   import Consigne from '../Consigne.svelte'
 
-  let { exercises, items, onend, onquit }: {
+  let { exercises, items, temps = 3, onend, onquit }: {
     exercises: JourEx[]
+    /** Temps de la barre : 2 = comprendre, 3 = construire. */
+    temps?: 2 | 3
     items: Map<string, CardItem>
     onend: (r: { missed: Set<string>; right: number; total: number }) => void
     onquit: () => void
@@ -89,7 +91,7 @@
     if (e.kind === 'paires') return ''
     return e.choices[e.answerIndex]
   }
-  const EXERCISE: Record<JourEx['kind'], string> = { ecoute: 'qcm-rec', 'qcm-prod': 'qcm-prod', paires: 'qcm-rec', trous: 'trous', ordre: 'ordre' }
+  const EXERCISE: Record<JourEx['kind'], string> = { ecoute: 'qcm-rec', 'qcm-prod': 'qcm-prod', paires: 'qcm-rec', trous: 'trous', ordre: 'ordre', compr: 'qcm-rec' }
 
   async function validate() {
     if (!ex || !ready || verdict || ex.kind === 'paires') return
@@ -160,7 +162,7 @@
     }
   }
   const TITLES: Record<JourEx['kind'], () => string> = {
-    ecoute: () => t('exercices.ecouteChoisis'), 'qcm-prod': () => t('exercices.commentDit'), paires: () => t('exercices.associe'), trous: () => t('exercices.complete'), ordre: () => t('exercices.remets'),
+    ecoute: () => t('exercices.ecouteChoisis'), 'qcm-prod': () => t('exercices.commentDit'), paires: () => t('exercices.associe'), trous: () => t('exercices.complete'), ordre: () => t('exercices.remets'), compr: () => t('exercices.comprends'),
   }
 </script>
 
@@ -170,7 +172,7 @@
 
 {#if ex}
   <section class="ex">
-    <Stepper phase={2} n={i + (verdict ? 1 : 0)} total={exercises.length} onquit={onquit} />
+    <Stepper phase={temps} n={i + (verdict ? 1 : 0)} total={exercises.length} onquit={onquit} />
     <Consigne text={ex.kind === 'ecoute' && ex.who ? t('exercices.ecouteEt', { nom: allyShort(ex.who) }) : TITLES[ex.kind]()} />
 
     {#if ex.kind === 'ecoute'}
@@ -186,6 +188,11 @@
         {/if}
       </div>
       {#if verdict}<p lang="ro" class="said">{ex.speak}</p>{/if}
+    {:else if ex.kind === 'compr'}
+      <div class="line">
+        <div class="who"><img src={allySprite(ex.who, 'parle')} alt="" width="40" height="43" /><span>{allyShort(ex.who)}</span></div>
+        <p class="bubble" lang="ro">{ex.ro}</p>
+      </div>
     {:else if ex.kind === 'qcm-prod'}
       <p class="big">{ex.prompt}</p>
     {:else if ex.kind === 'trous'}
@@ -232,7 +239,7 @@
     {:else}
       <div class="choices" role="radiogroup" aria-label={t('exercices.propositions')}>
         {#each ex.choices as c, k}
-          <button role="radio" aria-checked={picked === k} class="choice" lang={ex.kind === 'ecoute' ? undefined : 'ro'}
+          <button role="radio" aria-checked={picked === k} class="choice" lang={ex.kind === 'ecoute' || ex.kind === 'compr' ? undefined : 'ro'}
             class:sel={picked === k && !verdict} class:ok={!!verdict && k === ex.answerIndex} class:ko={verdict === 'faux' && picked === k}
             disabled={!!verdict} onclick={() => (picked = k)}>{c}</button>
         {/each}
@@ -243,7 +250,7 @@
       <div class="feedback {title?.tone ?? verdict}" role="status">
         <span class="v-title" lang={title?.lang}>{verdict === 'faux' && ex.kind === 'paires' ? t('exercices.toutesTrouvees') : (title?.text ?? '')}</span>
         {#if verdict === 'faux' && ex.kind !== 'paires'}
-          <span class="small13">{t('exercices.reponse')} <b lang="ro">{expected(ex)}</b></span>
+          <span class="small13">{t('exercices.reponse')} <b lang={ex.kind === 'compr' ? undefined : 'ro'}>{expected(ex)}</b></span>
         {/if}
         {#if ex.kind === 'paires' && verdict === 'faux'}
           <span class="small13 muted">{t('exercices.ratesReviennent')}</span>

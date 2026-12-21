@@ -227,7 +227,7 @@
       </button>
     </div>
     {:else}
-      <Stepper phase={3} n={done} total={session.total} onquit={() => (confirmExit = true)} />
+      <Stepper phase={4} n={done} total={session.total} onquit={() => (confirmExit = true)} />
     {/if}
     <div class="meta">
       {#if card.leech}<span class="badge weak">{t('session.pointFaible')}</span>{/if}
