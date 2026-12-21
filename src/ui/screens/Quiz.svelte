@@ -432,7 +432,8 @@
     {/if}
     <div class="meta">
       <span class="meta-l">
-        <span class="muted small12">{practice.current ? practice.current.title : t('quiz.titreParDefaut')}{isRetry(q) ? ` · ${t('quiz.deuxiemeEssai')}` : ''}{item ? ` · ${item.level}` : ''}</span>
+        <!-- Super boss : le nom est déjà sur la carte du boss, pas de titre au-dessus des cœurs. -->
+        {#if !sb}<span class="muted small12">{practice.current ? practice.current.title : t('quiz.titreParDefaut')}{isRetry(q) ? ` · ${t('quiz.deuxiemeEssai')}` : ''}{item ? ` · ${item.level}` : ''}</span>{/if}
         {#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}
       </span>
       <Combo {since} />

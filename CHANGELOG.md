@@ -2,7 +2,7 @@
 
 ## 0.118.1 — 2026-12-21
 
-Combats de boss plus lisibles : le compteur de questions (0/15) et sa barre disparaissent pendant les combats de boss et de super boss. Seule la barre de vie du boss montre l'avancée. Les règles du combat ne changent pas.
+Combats de boss plus lisibles : le compteur de questions (0/15) et sa barre disparaissent pendant les combats de boss et de super boss. Seule la barre de vie du boss montre l'avancée. Chez les super boss, le titre « Super boss · nom » au-dessus des cœurs est retiré. Les règles du combat ne changent pas.
 
 ## 0.118.0 — 2026-12-21
 
