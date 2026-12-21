@@ -6,7 +6,7 @@
 import type { Moment } from './moment'
 import type { Saison } from './saison'
 
-export type SceneId = 'feu' | 'renard' | 'etang-gele' | 'etang-pluie' | 'plage'
+export type SceneId = 'feu' | 'renard' | 'etang-gele' | 'etang-pluie' | 'plage' | 'etang-automne'
 
 export interface SceneDef {
   id: SceneId
@@ -26,6 +26,8 @@ export const SCENES: SceneDef[] = [
   // Étang sous la pluie : la météo du téléphone n'est pas lisible hors-ligne (voir le journal), donc simplement dans la rotation du printemps.
   { id: 'etang-pluie', saisons: ['printemps'], moments: JOURNEE },
   { id: 'plage', saisons: ['ete'], moments: TOUS },
+  // Étang d'automne : feuilles qui tombent et flottent, canard colvert ; version de nuit avec la lune pliée.
+  { id: 'etang-automne', saisons: ['automne'], moments: TOUS },
 ]
 
 /** Fichier de la scène pour un moment donné (sans extension). Une scène sans entrée garde un seul fichier. */
@@ -34,6 +36,7 @@ const VARIANTES: Partial<Record<SceneId, (s: Saison, m: Moment) => string>> = {
   feu: (s, m) => (s === 'hiver' ? `hiver-${m}` : { printemps: 'printemps-aube', ete: 'ete-jour', automne: 'automne-soir' }[s]),
   'etang-gele': (_s, m) => (m === 'nuit' ? 'etang-gele-nuit' : 'etang-gele'),
   plage: (_s, m) => (m === 'nuit' ? 'plage-nuit' : 'plage'),
+  'etang-automne': (_s, m) => (m === 'nuit' ? 'etang-automne-nuit' : 'etang-automne'),
 }
 
 export function fichierScene(id: SceneId, s: Saison, m: Moment): string {
