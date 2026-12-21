@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.105.0 — 2026-12-21
+
+Storklang v2, étape 28 : l'écran d'encouragement, les blocs de leçon (idée, scène, pas à pas, mot de grammaire) et la scène d'accueil (libellés, réactions de Barza) lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/accueilScene.ts`
+- Accueil, liste des leçons, leçon et fiche d'un mot comparés dans le navigateur : textes identiques à l'ancien
+- Les jeux bonus (`ui/bonus/*`) ne sont pas extraits : leur suppression est décidée, ils partiront dans une version dédiée
+
 ## 0.104.0 — 2026-12-21
 
 Storklang v2, étape 27 : la cigogne (libellés d'accessibilité), la feuille de choix, l'invite de mise à jour, l'album et les annonces de skins, l'escalier, l'aperçu de la prochaine fête et l'écran d'ouverture lisent leurs textes dans le catalogue.
