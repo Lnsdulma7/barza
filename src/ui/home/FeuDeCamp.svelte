@@ -1,6 +1,6 @@
 <script lang="ts">
   // Accueil : scènes de Barza en rotation (v0.66, demande de Léo du 2026-12-21) : feu en trois-quarts (calques WebP rendus
-  // depuis la maquette 3D + astre SVG, boucle CSS de 12 s), champ de lavandes l'été chasse des cigognes au crépuscule et école des cigognes au printemps (même technique), renard et nid, étang gelé, étang sous la pluie, plage,
+  // depuis la maquette 3D + astre SVG, boucle CSS de 12 s), champ de lavandes l'été, chasse des cigognes au crépuscule et école des cigognes au printemps (même technique), renard et nid, étang gelé, étang sous la pluie, plage,
   // étang d’automne (SVG à facettes).
   // bulle de dialogue sobre dessous, puis jauge d'XP « fine et lumineuse » (corail, ocre doré à l'objectif).
   import { onMount } from 'svelte'
