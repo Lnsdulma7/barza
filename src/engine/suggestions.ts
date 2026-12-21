@@ -82,12 +82,12 @@ export function nextSuggestion(signals: Signal[], memory: SugMemory | undefined,
   return { signal, memory: { ...m, shown: [...m.shown, signal.cat] }, left: Math.min(rest.length, SUG_MAX - m.shown.length) }
 }
 
-/** Les défis des 4 alliés (choisis par Léo : P3 « Défi d'allié »). */
 /** Un défi d'allié : l'allié, son nom et ses couleurs restent ici ; la catégorie, la réplique et le bouton sont lus dans le catalogue. */
 function defi<K extends SugCat>(cle: K, base: { ally: 'bunica' | 'nicu' | 'cumatra' | 'lilia'; name: string; couleur: [string, string] }) {
   return lazyFields(base, { cat: () => msg(`rappelsMoteur.defi.${cle}.cat`), ro: () => msg(`rappelsMoteur.defi.${cle}.ro`), fr: () => msg(`rappelsMoteur.defi.${cle}.fr`), cta: () => msg(`rappelsMoteur.defi.${cle}.cta`) }) as typeof base & { cat: string; ro: string; fr: string; cta: string }
 }
 
+/** Les défis des 4 alliés (choisis par Léo : P3 « Défi d'allié »). */
 export const DEFI: Record<SugCat, { ally: 'bunica' | 'nicu' | 'cumatra' | 'lilia'; name: string; cat: string; ro: string; fr: string; cta: string; couleur: [string, string] }> = {
   gram: defi('gram', { ally: 'bunica', name: 'Bunica', couleur: ['#3f5fa8', '#5d7cc4'] }),
   conj: defi('conj', { ally: 'nicu', name: 'Nea Nicu', couleur: ['#c8433d', '#dc6a5c'] }),
