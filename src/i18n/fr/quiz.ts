@@ -34,10 +34,8 @@ export const quiz = {
     },
   },
   boss: {
-    coups: {
-      one: '{hits} coup sur {vie} · {errors} erreur',
-      other: '{hits} coups sur {vie} · {errors} erreurs',
-    },
+    coups: { one: '{n} coup sur {vie}', other: '{n} coups sur {vie}' },
+    erreursN: { one: '{n} erreur', other: '{n} erreurs' },
     vie: 'Vie : {reste} sur {vie}',
     erreurs: 'Erreurs',
     uneErreur: 'une erreur = un cœur',
@@ -88,6 +86,7 @@ export const quiz = {
     dictee: 'Dictée et paires minimales',
     bientot: 'bientôt',
     themes: 'Thèmes',
+    aucunTheme: 'Aucun thème coché : tous les thèmes.',
     longueur: 'Longueur',
     lancer: 'Lancer le quiz',
   },

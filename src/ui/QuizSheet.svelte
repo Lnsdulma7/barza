@@ -13,7 +13,7 @@
   onMount(async () => {
     const c = await loadQuizConfig()
     // On ne garde que les thèmes qui existent encore.
-    config = { ...c, themes: c.themes.filter((t) => t === WEAK_THEME ? hasWeak : themes.includes(t)) }
+    config = { ...c, themes: c.themes.filter((th) => th === WEAK_THEME ? hasWeak : themes.includes(th)) }
   })
 
   let allThemes = $derived(hasWeak ? [WEAK_THEME, ...themes] : themes)
@@ -22,8 +22,8 @@
   function toggleKind(k: QuizKind) {
     config.kinds = config.kinds.includes(k) ? config.kinds.filter((x) => x !== k) : [...config.kinds, k]
   }
-  function toggleTheme(t: string) {
-    config.themes = config.themes.includes(t) ? config.themes.filter((x) => x !== t) : [...config.themes, t]
+  function toggleTheme(th: string) {
+    config.themes = config.themes.includes(th) ? config.themes.filter((x) => x !== th) : [...config.themes, th]
   }
 
   async function start() {
@@ -69,11 +69,11 @@
     <fieldset>
       <legend class="kicker">{t('quiz.feuille.themes')}</legend>
       <div class="chips">
-        {#each allThemes as t}
-          <button class="chip" aria-pressed={config.themes.includes(t)} onclick={() => toggleTheme(t)}>{themeLabel(t)}</button>
+        {#each allThemes as th}
+          <button class="chip" aria-pressed={config.themes.includes(th)} onclick={() => toggleTheme(th)}>{themeLabel(th)}</button>
         {/each}
       </div>
-      <span class="small muted">{config.themes.length ? '' : 'Aucun thème coché : tous les thèmes.'}</span>
+      <span class="small muted">{config.themes.length ? '' : t('quiz.feuille.aucunTheme')}</span>
     </fieldset>
   {/if}
 
