@@ -45,7 +45,7 @@ describe('contenu des histoires', () => {
     for (const it of hist.items) expect(used.has(it.id)).toBe(true)
   })
   it('détecte un mot entre crochets sans traduction et une preuve absente', () => {
-    const bad: StoriesFile = { ...file, stories: [{ ...story, blocks: [{ ro: 'Un [cuvânt] nou.', fr: 'Un mot nouveau.', title: 'Titre' }], words: {}, questions: story.questions }] }
+    const bad: StoriesFile = { ...file, stories: [{ ...story, blocks: [{ ro: 'Un [cuvânt] nou.', fr: 'Un mot nouveau.', title: { fr: 'Titre' } }], words: {}, questions: story.questions }] }
     const errs = checkStories(bad, ids)
     expect(errs.some((e) => e.includes('sans traduction'))).toBe(true)
     expect(errs.some((e) => e.includes('preuve absente'))).toBe(true)
