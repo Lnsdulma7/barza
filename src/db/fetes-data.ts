@@ -118,7 +118,7 @@ export async function syncFetePacks(base: BarzaDB = db, now = new Date()) {
       const installed = await base.packs.get(pack.pack.id)
       const prefix = (pack.items.find(isCardItem)?.id ?? '').replace(/\.[^.]+$/, '.')
       const needed = installed
-        ? compareSemver(pack.pack.version, installed.version) !== 0
+        ? compareSemver(pack.pack.version, installed.version) !== 0 || installed.data?.formatVersion !== pack.formatVersion
         : !!prefix && (await base.cards.where('itemId').startsWith(prefix).count()) > 0
       if (needed) await base.packs.put({ id: pack.pack.id, version: pack.pack.version, source: 'embarqué', installedAt: now, data: pack })
     }

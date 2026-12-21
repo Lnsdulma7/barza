@@ -107,7 +107,7 @@
       <div class="card altbox">
         <span class="bold small13">On dit aussi</span>
         {#each item.alt as a}
-          <span class="note"><b lang="ro">{a.ro}</b>{#if a.note} : {a.note}{/if}</span>
+          <span class="note"><b lang="ro">{a.ro}</b>{#if a.note} : {tx(a.note)}{/if}</span>
         {/each}
       </div>
     {/if}

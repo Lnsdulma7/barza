@@ -88,6 +88,17 @@ function* langTexts(value: unknown, path = ''): Generator<[string, LangCode, str
     }
 }
 
+/** Champs d'explication à traduire (un objet par langue, voir content-types.ts), avec leur chemin. */
+const LOCALIZED_KEYS = new Set(['title', 'body', 'idea', 'pitfall', 'literal', 'instruction', 'explain', 'where', 'note', 'remark', 'q', 'a'])
+function* localizedFields(value: unknown, path: string): Generator<[string, Record<string, unknown>]> {
+  if (Array.isArray(value)) for (let i = 0; i < value.length; i++) yield* localizedFields(value[i], `${path}[${i}]`)
+  else if (value && typeof value === 'object')
+    for (const [k, v] of Object.entries(value)) {
+      if (!LOCALIZED_KEYS.has(k) || k === 'note' && path.endsWith('review')) { yield* localizedFields(v, `${path}.${k}`); continue }
+      if (v && typeof v === 'object' && !Array.isArray(v) && Object.keys(v).every((x) => (LANGS as readonly string[]).includes(x))) yield [`${path}.${k}`, v as Record<string, unknown>]
+    }
+}
+
 /**
  * Contrôles par langue d'un pack : `lang` fait partie de `sources` seulement s'il y a lieu, les textes d'explication
  * existent dans chaque langue de `sources`, la langue apprise est présente sur chaque mot, et les règles de chaque
@@ -96,17 +107,15 @@ function* langTexts(value: unknown, path = ''): Generator<[string, LangCode, str
 export function checkLanguages(pack: Pack): string[] {
   const out: string[] = []
   if (pack.sources.includes(pack.lang)) out.push(`« sources » ne doit pas contenir la langue apprise (${pack.lang})`)
-  const need = (label: string, v: unknown) => {
-    if (v == null || typeof v === 'string') return
-    for (const l of pack.sources) if (!(v as Record<string, unknown>)[l]) out.push(`${label} : traduction « ${l} » manquante`)
+  // Un champ localisé doit être un objet par langue (jamais une chaîne), avec une version dans chaque langue de `sources`.
+  const missing = (label: string, v: Record<string, unknown>) => {
+    for (const l of pack.sources) if (!v[l]) out.push(`${label} : traduction « ${l} » manquante`)
   }
-  need('titre du pack', pack.pack.title)
+  missing('titre du pack', pack.pack.title as Record<string, unknown>)
   for (const item of pack.items) {
     if ((item.type === 'vocab' || item.type === 'phrase') && typeof (item as unknown as Record<string, unknown>)[pack.lang] !== 'string')
       out.push(`${item.id} : champ « ${pack.lang} » (mot dans la langue apprise) manquant`)
-    for (const k of ['title', 'body', 'idea', 'pitfall', 'literal', 'instruction', 'explain'] as const)
-      need(`${item.id}.${k}`, (item as unknown as Record<string, unknown>)[k])
-    if (item.region) need(`${item.id}.region.note`, item.region.note)
+    for (const [path, v] of localizedFields(item, item.id)) missing(path, v)
   }
   for (const [path, lang, text] of langTexts(pack.items)) {
     for (const r of LANG_RULES[lang] ?? [])
