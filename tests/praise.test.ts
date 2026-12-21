@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { readdirSync, readFileSync, statSync } from 'node:fs'
 import { join } from 'node:path'
-import { EXCELLENT, EXCELLENT_COMBO, MISS, PRAISE, verdictTitle } from '../src/engine/praise'
+import { EXCELLENT_COMBO, excellentText, missTexts, praiseTexts, verdictTitle } from '../src/engine/praise'
 import { seededRng } from '../src/engine/quiz'
 import { allyPitch, voiceForGender } from '../src/ui/speech'
 
@@ -11,15 +11,15 @@ describe('titres de correction variés (2026-12-10)', () => {
     const seen = Array.from({ length: 30 }, () => verdictTitle('juste', 1, { rng }).text)
     expect(new Set(seen).size).toBeGreaterThan(4)
     for (let i = 1; i < seen.length; i++) expect(seen[i]).not.toBe(seen[i - 1])
-    expect(seen.every((t) => PRAISE.includes(t))).toBe(true)
-    expect(seen).not.toContain(EXCELLENT)
+    expect(seen.every((t) => praiseTexts().includes(t))).toBe(true)
+    expect(seen).not.toContain(excellentText())
   })
   it('« Excellent » seulement en combo, ton violet', () => {
     expect(verdictTitle('juste', EXCELLENT_COMBO - 1).tone).toBe('juste')
-    expect(verdictTitle('juste', EXCELLENT_COMBO)).toEqual({ text: EXCELLENT, tone: 'excellent' })
+    expect(verdictTitle('juste', EXCELLENT_COMBO)).toEqual({ text: excellentText(), tone: 'excellent' })
   })
   it('erreurs variées, « Je ne sais pas » à part', () => {
-    expect(MISS).toContain(verdictTitle('faux', 0).text)
+    expect(missTexts()).toContain(verdictTitle('faux', 0).text)
     expect(verdictTitle('faux', 0, { gaveUp: true }).tone).toBe('abandon')
     expect(verdictTitle('presque', 3).tone).toBe('presque')
   })

@@ -81,12 +81,3 @@ export class ObjetsSession {
     piment.clear()
   }
 }
-
-/** Une erreur due au sablier vide : même règle qu'une mauvaise réponse (VALIDÉ). */
-export const TIMEOUT_TEXT = 'Temps écoulé : ça compte comme une erreur.'
-
-export const PROTECTION_TEXT: Record<Protection, string> = {
-  bouclier: 'Le bouclier te protège : aucun cœur perdu.',
-  lanterne: 'Lanterne : pas de cœur perdu sur cette question.',
-  fer: 'Erreur annulée par le fer à cheval : aucun cœur perdu. La carte repart quand même en révision.',
-}

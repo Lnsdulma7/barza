@@ -37,7 +37,6 @@
   import { savePaused, takePaused } from '../coeurs/paused'
   import ObjetsBarre from '../objets/ObjetsBarre.svelte'
   import Sablier from '../objets/Sablier.svelte'
-  import { TIMEOUT_TEXT } from '../objets/session.svelte'
   import { sablierMs, strictVerdict } from '../../engine/piment'
   import { objetIcon } from '../coeurs/store'
   import FantomeChip from '../succes/FantomeChip.svelte'
@@ -458,7 +457,7 @@
     {#if verdict}
       <div class="feedback {title?.tone ?? verdict}" role="status">
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
-        {#if timedOut}<span class="small14">{TIMEOUT_TEXT}</span>{/if}
+        {#if timedOut}<span class="small14">{t('objetsMoteur.tempsEcoule')}</span>{/if}
         {#if reste !== undefined}<PerteCoeur {reste} />{/if}
         {#if prot}<ProtectionMsg by={prot} />{/if}
         {#if verdict === 'faux' && given}
