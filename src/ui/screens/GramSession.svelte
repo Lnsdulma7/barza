@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { t } from '../../i18n'
+  import { localeOf } from '../../i18n/helpers'
   import { tx } from '../../engine/langs'
   import Consigne from '../Consigne.svelte'
   import { endFlow, inFlow, startConj } from '../jour/apprendre'
@@ -150,7 +152,9 @@
     }
   })
   const dateFr = (d: Date) =>
-    d.toDateString() === new Date().toDateString() ? 'plus tard aujourd’hui' : `le ${d.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' })}`
+    d.toDateString() === new Date().toDateString()
+      ? t('gramSession.date.plusTard')
+      : t('gramSession.date.le', { date: d.toLocaleDateString(localeOf(), { weekday: 'long', day: 'numeric', month: 'long' }) })
   let isText = $derived(!!q && !q.choices && !q.tokens)
   let ready = $derived.by(() => {
     if (!q) return false
@@ -211,8 +215,8 @@
     gaveUp = giveUp
     verdict = giveUp ? 'faux' : strictVerdict(gradeGram(q, answer), obj.has('aiguille'))
     given = giveUp ? '' : givenText(q, answer)
-    title = timedOut ? { text: 'Temps écoulé', tone: 'faux' } : q.kind === 'error-spot' && verdict === 'juste' && s.combo + 1 < 5
-      ? { text: 'Bien vu !', tone: 'juste' }
+    title = timedOut ? { text: t('quiz.correction.tempsEcoule'), tone: 'faux' } : q.kind === 'error-spot' && verdict === 'juste' && s.combo + 1 < 5
+      ? { text: t('gramSession.bienVu'), tone: 'juste' }
       : verdictTitle(verdict, verdict === 'juste' ? s.combo + 1 : 0, { gaveUp })
     answerFeedback(verdict, title.tone)
     if (verdict === 'faux') {
@@ -287,23 +291,23 @@
 
 {#snippet listen(text: string, size = 52)}
   {#if canSpeak()}
-    <button class="listen" style:width="{size}px" style:height="{size}px" aria-label="Écouter" onclick={() => speakRo(text)}>
+    <button class="listen" style:width="{size}px" style:height="{size}px" aria-label={t('commun.ecouter')} onclick={() => speakRo(text)}>
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
     </button>
   {/if}
 {/snippet}
 
 {#if loading}
-  <p class="muted center">Préparation des exercices…</p>
+  <p class="muted center">{t('gramSession.preparation')}</p>
 {:else if finished && s.total === 0}
   <section class="end">
-    <h1>Pas d’exercice</h1>
-    <p class="muted">Cette leçon n’a pas encore d’exercices.</p>
-    <button class="btn block big" onclick={quit}>Retour</button>
+    <h1>{t('gramSession.vide.titre')}</h1>
+    <p class="muted">{t('gramSession.vide.texte')}</p>
+    <button class="btn block big" onclick={quit}>{t('commun.retour')}</button>
   </section>
 {:else if finished && boss}
   <!-- B2 · Boss vaincu / B3 · boss raté -->
-  <BossFin {boss} won={bossOver === 'gagne'} sub="{hits} coup{hits > 1 ? 's' : ''} sur {BOSS_LIFE} · {errors} erreur{errors > 1 ? 's' : ''}" retenir={bossRetenir} faults={errors}
+  <BossFin {boss} won={bossOver === 'gagne'} sub="{t('quiz.boss.coups', { n: hits, vie: BOSS_LIFE })} · {t('quiz.boss.erreursN', { n: errors })}" retenir={bossRetenir} faults={errors}
     onretry={setup} onlesson={() => go('apprendre', `grammaire/lecon/${encodeURIComponent(boss.lessons[0])}`)} onclose={() => go('apprendre', 'grammaire')}>
     <XpFin {since} cap={obj.cap} />
     <CoeursFin lost={lostHearts} />
@@ -315,49 +319,49 @@
       <Cigogne humeur={rate >= MASTERY_RATIO ? 'fiere' : 'encourage'} taille={104} />
       <div class="end-title">
         <span lang="ro" class="ocre bold small14">{rate >= MASTERY_RATIO ? 'Bravo, Léo!' : 'Bine, Léo!'}</span>
-        <h1>{recall ? 'Rappel terminé' : rate >= MASTERY_RATIO ? 'Leçon acquise' : 'Leçon terminée'}</h1>
-        <span class="muted small14">{s.firstTry} réussite{s.firstTry > 1 ? 's' : ''} sur {s.total} du premier coup</span>
+        <h1>{recall ? t('gramSession.fin.rappel') : rate >= MASTERY_RATIO ? t('gramSession.fin.acquise') : t('gramSession.fin.terminee')}</h1>
+        <span class="muted small14">{t('gramSession.fin.reussites', { n: s.firstTry, total: s.total })}</span>
       </div>
     </div>
     <div class="frise" aria-hidden="true"></div>
     <XpFin {since} cap={obj.cap} />
     <CoeursFin lost={lostHearts} refund={heartsRefund(s.firstTry, s.total, lostHearts)} key="gram:{since.getTime()}" />
     {#if s.bestCombo >= 3}
-      <div class="card row-card"><span class="muted small12">Meilleur combo</span><span class="bold ocre">×{s.bestCombo}</span></div>
+      <div class="card row-card"><span class="muted small12">{t('quiz.fin.meilleurCombo')}</span><span class="bold ocre">×{s.bestCombo}</span></div>
     {/if}
     <div class="card">
       <p class="small14 nomargin">
         {#if recall}
-          {rate >= MASTERY_RATIO ? 'La règle tient bien.' : rate >= 0.5 ? 'Presque : la règle reviendra un peu plus tôt.' : 'Elle reviendra vite : relis la règle si besoin.'}
-          {#if skill}Prochain rappel {dateFr(skill.due)}.{/if}
+          {rate >= MASTERY_RATIO ? t('gramSession.bilan.tientBien') : rate >= 0.5 ? t('gramSession.bilan.presque') : t('gramSession.bilan.vite')}
+          {#if skill}{t('gramSession.bilan.prochainRappel', { quand: dateFr(skill.due) })}{/if}
         {:else if rate >= MASTERY_RATIO}
-          Tu as réussi au moins {Math.round(MASTERY_RATIO * 100)} % des exercices : la leçon est acquise.
-          {#if skill}Elle reviendra dans « À revoir » {dateFr(skill.due)}, en 3 exercices.{/if}
+          {t('gramSession.bilan.acquise', { pct: Math.round(MASTERY_RATIO * 100) })}
+          {#if skill}{t('gramSession.bilan.reviendra', { quand: dateFr(skill.due) })}{/if}
         {:else}
-          Il faut {Math.round(MASTERY_RATIO * 100)} % de réussite au premier essai pour acquérir la leçon. Relis la règle, puis réessaie : seule ta dernière réponse à chaque exercice compte.
+          {t('gramSession.bilan.pasAcquise', { pct: Math.round(MASTERY_RATIO * 100) })}
         {/if}
       </p>
     </div>
     <div class="spacer"></div>
     {#if recall}
-      <button class="btn secondary block" onclick={quit}>Relire la leçon</button>
-      {#if flow}<button class="btn block big" onclick={startConj}>Continuer : conjugaison</button>
-      {:else}<button class="btn block big" onclick={() => go('reviser')}>Continuer</button>{/if}
+      <button class="btn secondary block" onclick={quit}>{t('gramSession.boutons.relire')}</button>
+      {#if flow}<button class="btn block big" onclick={startConj}>{t('gramSession.boutons.continuerConj')}</button>
+      {:else}<button class="btn block big" onclick={() => go('reviser')}>{t('commun.continuer')}</button>{/if}
     {:else}
-      <button class="btn secondary block" onclick={setup}>Refaire les exercices</button>
-      {#if flow}<button class="btn block big" onclick={startConj}>Continuer : conjugaison</button>
-      {:else}<button class="btn block big" onclick={() => go('apprendre', lesson ? `grammaire/theme/${themeOfLesson(lesson.id)}` : '')}>Continuer</button>{/if}
+      <button class="btn secondary block" onclick={setup}>{t('gramSession.boutons.refaire')}</button>
+      {#if flow}<button class="btn block big" onclick={startConj}>{t('gramSession.boutons.continuerConj')}</button>
+      {:else}<button class="btn block big" onclick={() => go('apprendre', lesson ? `grammaire/theme/${themeOfLesson(lesson.id)}` : '')}>{t('commun.continuer')}</button>{/if}
     {/if}
-    <button class="btn secondary block" onclick={() => { if (flow) endFlow(); go('accueil') }}>Retour à l’accueil</button>
+    <button class="btn secondary block" onclick={() => { if (flow) endFlow(); go('accueil') }}>{t('gramSession.boutons.accueil')}</button>
   </section>
 {:else if q}
   <section class="session">
     <div class="top">
-      <div class="progress" role="progressbar" aria-label="Progression" aria-valuemin="0" aria-valuemax={s.total} aria-valuenow={Math.min(s.answered, s.total)}>
+      <div class="progress" role="progressbar" aria-label={t('commun.progression')} aria-valuemin="0" aria-valuemax={s.total} aria-valuenow={Math.min(s.answered, s.total)}>
         <div style:width="{(Math.min(s.answered, s.total) / Math.max(1, s.total)) * 100}%"></div>
       </div>
       <span class="count">{Math.min(s.answered, s.total)}/{s.total}</span>
-      <button class="icon" aria-label="Quitter les exercices" onclick={() => (confirmExit = true)}>
+      <button class="icon" aria-label={t('gramSession.quitterLabel')} onclick={() => (confirmExit = true)}>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
     </div>
@@ -366,17 +370,17 @@
         <img class="px" src={bossSprite(boss.id, bossMood)} alt={boss.name} width="60" height="64" />
         <div class="life">
           <span class="life-t"><b>{boss.name}</b><span class="muted">{BOSS_LIFE - hits} / {BOSS_LIFE}</span></span>
-          <div class="lifebar" role="meter" aria-label="Vie de {boss.name} : {BOSS_LIFE - hits} sur {BOSS_LIFE}" aria-valuemin="0" aria-valuemax={BOSS_LIFE} aria-valuenow={BOSS_LIFE - hits}><div style:width="{((BOSS_LIFE - hits) / BOSS_LIFE) * 100}%"></div></div>
+          <div class="lifebar" role="meter" aria-label={t('gramSession.vieBoss', { nom: boss.name, reste: BOSS_LIFE - hits, vie: BOSS_LIFE })} aria-valuemin="0" aria-valuemax={BOSS_LIFE} aria-valuenow={BOSS_LIFE - hits}><div style:width="{((BOSS_LIFE - hits) / BOSS_LIFE) * 100}%"></div></div>
         </div>
       </div>
       <div class="meta">
         {#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}
-        <span class="muted small12">Erreurs <b class="accent-t">{errors}</b> / {BOSS_MAX_ERRORS}</span>
+        <span class="muted small12">{t('gramSession.erreursBoss')} <b class="accent-t">{errors}</b> / {BOSS_MAX_ERRORS}</span>
       </div>
     {:else}
     <div class="meta">
       <span class="meta-l">
-        <span class="muted small12">{recall ? 'Rappel' : 'Leçon'} · {tx(lesson?.title)}{isGramRetry(q) ? ' · deuxième essai' : ''}</span>
+        <span class="muted small12">{recall ? t('gramSession.rappel') : t('gramSession.lecon')} · {tx(lesson?.title)}{isGramRetry(q) ? ` · ${t('quiz.deuxiemeEssai')}` : ''}</span>
         {#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}
       </span>
       <Combo {since} />
@@ -396,8 +400,8 @@
         <span class="muted small14">{q.translation}</span>
       {:else if q.kind === 'error-spot'}
         <div class="tokens">
-          {#each q.tokens! as t, i}
-            <button lang="ro" class="tok" class:sel={tokenPicked === i} disabled={!!verdict} onclick={() => (tokenPicked = i)}>{t}</button>
+          {#each q.tokens! as tok, i}
+            <button lang="ro" class="tok" class:sel={tokenPicked === i} disabled={!!verdict} onclick={() => (tokenPicked = i)}>{tok}</button>
           {/each}
         </div>
         <span class="muted small14">{q.translation}</span>
@@ -409,43 +413,43 @@
         <span lang="ro" class="big-prompt">{q.prompt}</span>
         <span class="muted small14 arrow">→ {q.translation}</span>
       {/if}
-      {#if hint && !verdict}<span class="lhint">Lanterne : la réponse commence par <b lang="ro">« {hint}… »</b></span>{/if}
+      {#if hint && !verdict}<span class="lhint">{t('quiz.lanterne')} <b lang="ro">« {hint}… »</b></span>{/if}
     </div>
 
     <div class="spacer"></div>
 
     {#if cut}
-      <div class="note-obj" role="status"><img src={objetIcon('epee')} alt="" width="24" height="24" /><span><b>Question tranchée à l’épée.</b> Elle ne reviendra pas dans cet exercice : ni XP, ni cœur perdu, ni effet sur la note.</span></div>
-      <button class="btn block big" onclick={next}>Question suivante</button>
+      <div class="note-obj" role="status"><img src={objetIcon('epee')} alt="" width="24" height="24" /><span><b>{t('quiz.tranchee.titre')}</b> {t('quiz.tranchee.texte')}</span></div>
+      <button class="btn block big" onclick={next}>{t('quiz.tranchee.suivante')}</button>
     {:else if !verdict}
       {#if q.choices && q.kind === 'cloze'}
-        <div class="chips" role="radiogroup" aria-label="Propositions">
+        <div class="chips" role="radiogroup" aria-label={t('quiz.propositions')}>
           {#each q.choices as c, ci}
             <button role="radio" aria-checked={picked === c} lang="ro" class="chip" class:sel={picked === c} class:off={keep && !keep.has(ci)} disabled={keep && !keep.has(ci)} onclick={() => (picked = c)}>{c}</button>
           {/each}
         </div>
       {:else if q.choices}
-        <div class="choices" role="radiogroup" aria-label="Propositions">
+        <div class="choices" role="radiogroup" aria-label={t('quiz.propositions')}>
           {#each q.choices as c, ci}
             <button role="radio" aria-checked={picked === c} lang="ro" class="choice" class:sel={picked === c} class:off={keep && !keep.has(ci)} disabled={keep && !keep.has(ci)} onclick={() => (picked = c)}>{c}</button>
           {/each}
         </div>
       {:else if q.kind === 'order'}
-        <div class="line-answer" aria-label="Ta phrase">
+        <div class="line-answer" aria-label={t('quiz.taPhrase')}>
           {#each placed as ti, pos}
             <button class="tile placed" lang="ro" onclick={() => (placed = placed.filter((_, k) => k !== pos))}>{q.tokens![ti]}</button>
           {:else}
-            <span class="muted small14">Touche les mots dans l’ordre.</span>
+            <span class="muted small14">{t('quiz.ordre.consigne')}</span>
           {/each}
         </div>
         <div class="tiles">
-          {#each q.tokens! as t, i}
-            <button class="tile" lang="ro" disabled={placed.includes(i)} onclick={() => (placed = [...placed, i])}>{t}</button>
+          {#each q.tokens! as tok, i}
+            <button class="tile" lang="ro" disabled={placed.includes(i)} onclick={() => (placed = [...placed, i])}>{tok}</button>
           {/each}
         </div>
       {:else if isText}
         <label class="field">
-          <span class="muted small12">Ta réponse</span>
+          <span class="muted small12">{t('quiz.saisie.taReponse')}</span>
           <input bind:this={input} bind:value={typed} lang="ro" autocomplete="off" autocapitalize="off" spellcheck="false" {...{ autocorrect: 'off' }} />
         </label>
       {/if}
@@ -458,39 +462,39 @@
         {#if reste !== undefined}<PerteCoeur {reste} />{/if}
         {#if prot}<ProtectionMsg by={prot} />{/if}
         {#if verdict === 'faux' && given}
-          <div class="pair"><span class="muted small12">{q.kind === 'error-spot' ? 'Tu as touché' : 'Ta réponse'}</span><span lang="ro" class="strike">{given}</span></div>
+          <div class="pair"><span class="muted small12">{q.kind === 'error-spot' ? t('gramSession.tuAsTouche') : t('quiz.saisie.taReponse')}</span><span lang="ro" class="strike">{given}</span></div>
         {/if}
         <div class="pair expected">
           <span class="grow">
-            <span class="muted small12">{q.kind === 'error-spot' ? 'Phrase corrigée' : verdict === 'juste' ? 'Réponse' : 'Réponse attendue'}</span>
+            <span class="muted small12">{q.kind === 'error-spot' ? t('gramSession.phraseCorrigee') : verdict === 'juste' ? t('quiz.correction.reponse') : t('quiz.correction.attendue')}</span>
             <span lang="ro" class="bold">{q.kind === 'cloze' ? q.speak : q.answer}</span>
           </span>
           {@render listen(q.speak, 44)}
         </div>
         {#if verdict === 'presque'}
-          <p class="small14">Juste, mais attention aux diacritiques (ă, â, î, ș, ț).</p>
+          <p class="small14">{t('gramSession.diacritiques')}</p>
         {/if}
         {#if q.explain}
-          <p class="explain small14">{q.explain}{#if !boss} <a href="#/apprendre/grammaire/lecon/{encodeURIComponent(lessonOf.get(q.exerciseId) ?? lessonId)}">Revoir la règle</a>{/if}</p>
+          <p class="explain small14">{q.explain}{#if !boss} <a href="#/apprendre/grammaire/lecon/{encodeURIComponent(lessonOf.get(q.exerciseId) ?? lessonId)}">{t('gramSession.revoirRegle')}</a>{/if}</p>
         {/if}
-        <button class="btn block big" onclick={next}>Continuer</button>
+        <button class="btn block big" onclick={next}>{t('quiz.correction.continuer')}</button>
         {#if verdict === 'faux' && !isGramRetry(q) && !boss && !prot}
-          <span class="muted small12 center">Cet exercice reviendra en fin de série.</span>
+          <span class="muted small12 center">{t('gramSession.reviendra')}</span>
         {/if}
       </div>
     {:else if !cut}
       <div class="bottom">
         {#if isText}
-          <div class="letters" aria-label="Lettres roumaines">
+          <div class="letters" aria-label={t('quiz.saisie.lettres')}>
             {#each LETTERS as l}
               <button class="letter" onpointerdown={(e) => e.preventDefault()} onclick={() => insertLetter(l)}>{l}</button>
             {/each}
           </div>
         {/if}
         <div class="actions">
-          <button class="btn big block" disabled={!ready} onclick={() => validate()}>Valider</button>
+          <button class="btn big block" disabled={!ready} onclick={() => validate()}>{t('quiz.saisie.valider')}</button>
           {#if isText || q.kind === 'order'}
-            <button class="dunno" onclick={() => validate(true)}>Je ne sais pas</button>
+            <button class="dunno" onclick={() => validate(true)}>{t('quiz.saisie.jeNeSaisPas')}</button>
           {/if}
         </div>
       </div>
@@ -501,11 +505,11 @@
     <div class="scrim" role="presentation" onclick={() => (confirmExit = false)}></div>
     <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="exit-title">
       <div class="handle" aria-hidden="true"></div>
-      <h1 id="exit-title">Quitter les exercices ?</h1>
-      <p class="muted">{s.answered ? 'Tes réponses sont gardées : elles comptent pour l’état de la leçon.' : 'Rien n’est perdu.'}</p>
+      <h1 id="exit-title">{t('gramSession.quitter.titre')}</h1>
+      <p class="muted">{s.answered ? t('gramSession.quitter.gardees') : t('quiz.quitter.rienPerdu')}</p>
       <!-- svelte-ignore a11y_autofocus -->
-      <button class="btn block big" autofocus onclick={() => (confirmExit = false)}>Continuer</button>
-      <button class="btn secondary block" onclick={quit}>Quitter</button>
+      <button class="btn block big" autofocus onclick={() => (confirmExit = false)}>{t('commun.continuer')}</button>
+      <button class="btn secondary block" onclick={quit}>{t('commun.quitter')}</button>
     </div>
   {/if}
 {/if}
