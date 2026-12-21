@@ -39,7 +39,7 @@
     {@const n = count(inv, p)}
     <div class="row" class:off={n === 0}>
       <span class="ico"><img src={$look(p)} alt="" width="28" height="28" /></span>
-      <span class="txt"><b>{OBJETS[p].nom} <span class="ocre">×{n}</span> <span class="pct">+{PIMENT_PCT[p]} %</span></b><span class="muted s13">{OBJETS[p].effet.replace(/ \+\d+ % d’XP\.$/, '')}</span></span>
+      <span class="txt"><b>{OBJETS[p].nom} <span class="ocre">×{n}</span> <span class="pct">+{PIMENT_PCT[p]} %</span></b><span class="muted s13">{OBJETS[p].effetCourt}</span></span>
       {#if n > 0}
         <button class="sw" class:on={on.includes(p)} role="switch" aria-checked={on.includes(p)} aria-label={OBJETS[p].nom} onclick={() => toggle(p)}><span></span></button>
       {:else}

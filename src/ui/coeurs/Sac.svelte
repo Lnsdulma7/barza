@@ -8,7 +8,7 @@
   import { inventoryLive } from '../objets/session.svelte'
   import { drink, syncChests } from '../../db/objets-data'
   import { absorb } from '../objets/absorb'
-  import { count, OBJET_FAMILLES, OBJETS, RARES } from '../../engine/objets'
+  import { chestLabel, chestOrigin, count, OBJET_FAMILLES, OBJETS, RARES } from '../../engine/objets'
   import { feedback } from '../sfx'
   import { applySkinNow, SKIN_BY_ID } from '../../db/objets-data'
   import { usesLeft, SKIN_USES } from '../../engine/skins'
@@ -49,7 +49,7 @@
   {#each inv.coffres as c (c.key)}
     <div class="card obj">
       <span class="ico"><img src={objetIcon('coffre')} alt="" width="30" height="30" /></span>
-      <span class="txt"><b>{c.label}</b><span class="s13">{t('sac.pasOuvert', { origine: c.origin })}</span></span>
+      <span class="txt"><b>{chestLabel(c)}</b><span class="s13">{t('sac.pasOuvert', { origine: chestOrigin(c) })}</span></span>
       <a class="btn primary act braise" data-fx="recompense" href={`#/profil/coffre/${encodeURIComponent(c.key)}`}>{t('sac.ouvrir')}</a>
     </div>
   {/each}

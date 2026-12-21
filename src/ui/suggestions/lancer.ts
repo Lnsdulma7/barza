@@ -1,4 +1,5 @@
 // Lance l'exercice proposé par une suggestion (« Relever le défi »).
+import { t } from '../../i18n'
 import { loadConjContext } from '../../db/conj-data'
 import { pickTables, TENSE_BY_ID, type TenseId } from '../../engine/conj'
 import { seededRng } from '../../engine/quiz'
@@ -17,7 +18,7 @@ export async function lancer(s: Signal): Promise<void> {
     return go('apprendre', 'conjugaisons/session')
   }
   if (s.cat === 'quiz' && s.ids?.length) {
-    practice.current = { title: `Quiz : ${s.label ?? 'mots à revoir'}`, itemIds: s.ids, kinds: [] }
+    practice.current = { title: t('titresSeance.quizDe', { label: s.label ?? t('titresSeance.motsARevoir') }), itemIds: s.ids, kinds: [] }
     return go('reviser', 'quiz')
   }
   go('lire')

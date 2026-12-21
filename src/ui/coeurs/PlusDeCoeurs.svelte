@@ -71,8 +71,8 @@
     }
   }
   let faults = $derived(marks.filter((m) => m === 'faux').length)
-  let fem = $derived(['leçon', 'session', 'série', 'séance'].includes(nom))
-  let gardé = $derived(t(fem ? 'plusDeCoeurs.gardeeF' : 'plusDeCoeurs.gardeeM', { nom, n: question }))
+  // Phrase « gardé à la question n » : une par type d'exercice (l'accord ta/ton dépend de la langue, pas du code).
+  let gardé = $derived(t(nom === 'rappel' ? 'plusDeCoeurs.gardee.rappel' : nom === 'leçon' ? 'plusDeCoeurs.gardee.lecon' : 'plusDeCoeurs.gardee.quiz', { n: question }))
 
   $effect(() => {
     if (phase === 'vide' && h && h.tries <= 0) phase = 'pause'
@@ -137,7 +137,7 @@
         <div class="h-txt">
           <CoeursLigne count={0} size={18} />
           <h1 id="gate-title">{t('plusDeCoeurs.titre')}</h1>
-          <span class="muted s14">{keep ? `${gardé} ${t(fem ? 'plusDeCoeurs.finirLa' : 'plusDeCoeurs.finirLe')}` : t('plusDeCoeurs.continuer')}</span>
+          <span class="muted s14">{keep ? gardé : t('plusDeCoeurs.continuer')}</span>
         </div>
       </div>
       <div class="frise" aria-hidden="true"></div>

@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.121.0 — 2026-12-22
+
+Storklang v5 : l'interface existe en anglais, avec un sélecteur dans Réglages.
+
+- Réglages : « Langue de l'interface » (Français / English) ; l'appli se recharge pour tout changer d'un coup, la progression n'est pas touchée
+- Catalogue anglais complet (≈ 40 fichiers), typé pour rester aligné sur le français ; relu par un relecteur indépendant (pas un natif)
+- Préparatifs : accord ta/ton par type de pause, libellés de coffres traduisibles (ancien texte gardé pour les coffres existants), phrases découpées réunies, regex française du Pimenter retirée, « Sac de voyage » et règles de la vendange au catalogue, titres de séance et noms de modes au catalogue
+- Le contenu d'apprentissage (cartes, histoires, leçons, fêtes) reste en français quand il n'a pas de version anglaise
+
 ## 0.120.0 — 2026-12-22
 
 Storklang v3, fin : le Jeu du jour de Vulpița est proposé quand tu tombes à 0 cœur en plein exercice, et le mode « Sans écoute ni oral » remplace la vendange (à l'oreille) par le Marché.

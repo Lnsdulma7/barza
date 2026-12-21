@@ -29,8 +29,11 @@ export const accueil = {
     repriseBientot: 'Reprise bientôt',
     coeurRegagne: '+1 cœur toutes les 4 h',
     essaisUtilises: 'Le quiz de récupération du jour est utilisé.',
-    gardeFeminin: 'Ta {label} reste gardée à la question {question}.',
-    gardeMasculin: 'Ton {label} reste gardé à la question {question}.',
+    garde: {
+      quiz: 'Ton quiz reste gardé à la question {question}.',
+      rappel: 'Ton rappel reste gardé à la question {question}.',
+      lecon: 'Ta leçon reste gardée à la question {question}.',
+    },
     plume: 'Utiliser une plume · +{n} cœurs',
     toujoursOuvert: 'Toujours ouvert',
     toujoursOuvertListe: 'Révisions « À revoir » · Lecture des leçons · Mes cartes · Progression',
@@ -41,10 +44,12 @@ export const accueil = {
     gratuites: 'Les révisions ne coûtent jamais de cœur',
   },
   reprendre: {
-    feminin: 'Reprendre ta {label}',
-    masculin: 'Reprendre ton {label}',
-    gardeFeminin: 'gardée à la question {question}',
-    gardeMasculin: 'gardé à la question {question}',
+    titre: { quiz: 'Reprendre ton quiz', rappel: 'Reprendre ton rappel', lecon: 'Reprendre ta leçon' },
+    garde: {
+      quiz: 'gardé à la question {question}',
+      rappel: 'gardé à la question {question}',
+      lecon: 'gardée à la question {question}',
+    },
   },
   tuile: {
     aRevoir: 'À revoir',

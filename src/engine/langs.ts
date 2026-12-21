@@ -4,6 +4,12 @@
 export const LANGS = ['ro', 'en', 'fr', 'es', 'de', 'it', 'ru'] as const
 export type LangCode = (typeof LANGS)[number]
 
+/** Langues d'interface disponibles aujourd'hui, avec leur nom dans leur propre langue (jamais traduit). */
+export const UI_LANGS: { code: LangCode; name: string }[] = [
+  { code: 'fr', name: 'Français' },
+  { code: 'en', name: 'English' },
+]
+
 /** Langue apprise par défaut : celle de Barza avant Storklang. */
 export const DEFAULT_TARGET_LANG: LangCode = 'ro'
 /** Langue de l'interface par défaut : celle de Barza avant Storklang. */

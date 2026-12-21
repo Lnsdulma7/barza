@@ -3,6 +3,7 @@
 // le profil (`accessory`, `look`). Pas de nouvelle table, pas de migration de sauvegarde.
 import { BY_ID, canBuy, CATALOGUE, DEFAULT_LOOK, saleOfDay, type Emplacement, type Objet } from '../engine/boutique'
 import { dayKey } from '../engine/xp'
+import { msg } from '../i18n/lazy'
 import { db, DEFAULT_PROFILE, type BarzaDB, type Profile } from './db'
 import { STAGES } from './journey-data'
 import { leiBalance, LEI_PREFIX } from './lei-data'
@@ -34,7 +35,7 @@ export async function loadShop(now = new Date(), base: BarzaDB = db): Promise<Sh
   const balance = lei.reduce((n, e) => n + e.amount, 0)
   const owned = new Set(lei.filter((e) => e.reason === 'lei:achat' && e.itemId && e.itemId !== 'gel').map((e) => e.itemId!))
   const seen = new Set(achievements.map((a) => a.id))
-  const earned: Gagne[] = STAGES.filter((s) => s.accessory && seen.has(`etape:${s.id}`)).map((s) => ({ value: s.accessory!, nom: 'Sac de voyage', origine: `gagné à ${s.name}` }))
+  const earned: Gagne[] = STAGES.filter((s) => s.accessory && seen.has(`etape:${s.id}`)).map((s) => ({ value: s.accessory!, nom: msg('accessoires.sac.nom'), origine: msg('boutiqueMoteur.gagneA', { ville: s.name }) }))
   // v0.15 : accessoires d'exploit gagnés (succès, rang C1, mărțișor en mars).
   for (const x of await exploitAccessories(now, base)) if (x.earned) earned.push({ value: x.value, nom: x.nom, origine: x.origine })
   const week = now.getTime() - 7 * 86_400_000

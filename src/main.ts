@@ -21,12 +21,15 @@ import { markOpenedToday } from './ui/reminders'
 
 import { db } from './db/db'
 import { showUpgradeFailure } from './ui/upgrade-failure'
+import { loadUiLang } from './i18n/ui-lang'
 
 // La base est ouverte (et mise à niveau si besoin) avant l'app : si la mise à niveau échoue,
 // un écran de secours permet d'exporter ses données au lieu d'une page blanche.
 const target = document.getElementById('app')!
+// La langue de l'interface est lue avant le premier rendu : les textes ne changent plus en cours de route
+// (changer de langue dans les Réglages recharge l'appli, voir src/i18n/ui-lang.ts).
 db.open().then(
-  () => mount(App, { target }),
+  () => loadUiLang().then(() => mount(App, { target })),
   (err) => showUpgradeFailure(target, err),
 )
 

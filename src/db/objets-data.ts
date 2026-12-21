@@ -68,18 +68,18 @@ export async function syncChests(now = new Date(), base: BarzaDB = db): Promise<
   const ids = new Set(achievements.map((a) => a.id))
   const refs: Omit<ChestRef, 'at'>[] = []
   for (const boss of Object.keys(BOSS_NAMES)) {
-    if (ids.has(bossAchievement(boss))) refs.push({ key: chestKeyBoss(boss), label: `Coffre de ${BOSS_STAGE[boss] ?? 'boss'}`, origin: `Gagné contre ${BOSS_NAMES[boss]}` })
+    if (ids.has(bossAchievement(boss))) refs.push({ key: chestKeyBoss(boss), label: `Coffre de ${BOSS_STAGE[boss] ?? 'boss'}`, origin: `Gagné contre ${BOSS_NAMES[boss]}`, meta: { kind: 'boss', ville: BOSS_STAGE[boss] ?? '', boss: BOSS_NAMES[boss] } })
   }
   for (const s of STAGES) {
-    if (ids.has(`etape:${s.id}`)) refs.push({ key: chestKeyEtape(s.id), label: `Coffre de ${s.name}`, origin: `Étape ${s.name} atteinte` })
+    if (ids.has(`etape:${s.id}`)) refs.push({ key: chestKeyEtape(s.id), label: `Coffre de ${s.name}`, origin: `Étape ${s.name} atteinte`, meta: { kind: 'etape', ville: s.name } })
   }
   if (xp.streak.todayValidated && xp.streak.streak > 0 && xp.streak.streak % 7 === 0) {
-    refs.push({ key: chestKeySerie(dayKey(now)), label: 'Coffre de série', origin: `${xp.streak.streak} jours de série` })
+    refs.push({ key: chestKeySerie(dayKey(now)), label: 'Coffre de série', origin: `${xp.streak.streak} jours de série`, meta: { kind: 'serie', n: xp.streak.streak } })
   }
   // Coffre du jour : petit coffre du jour 2 au jour 6 de la semaine de série (le jour 7 est le coffre de série ci-dessus).
   if (xp.streak.todayValidated) {
     const c = coffreDuJour(xp.streak.streak)
-    if (c.kind === 'petit') refs.push({ key: chestKeyJour(dayKey(now)), label: 'Coffre du jour', origin: `Jour ${xp.streak.streak} de série`, daily: c.n })
+    if (c.kind === 'petit') refs.push({ key: chestKeyJour(dayKey(now)), label: 'Coffre du jour', origin: `Jour ${xp.streak.streak} de série`, meta: { kind: 'jour', n: xp.streak.streak }, daily: c.n })
   }
   // Lei des boss déjà vaincus avant la v0.14 (boss des irréguliers).
   for (const boss of Object.keys(BOSS_NAMES)) if (ids.has(bossAchievement(boss))) await addLei(`boss:${boss}`, 'lei:boss', 40, now, base)
@@ -120,7 +120,7 @@ export async function grantFeteChest(occKey: string, firstTry: number, total: nu
   }
   if (!feteChestOpen(FETES, occ, now, birthday)) return { kind: 'ferme' }
   if (!feteReussie(firstTry, total)) return { kind: 'rate', pct: total ? Math.round((100 * firstTry) / total) : 0 }
-  await grantChest({ key, label: 'Coffre de fête', origin: `${occ.fete.ro} réussie` }, now, base)
+  await grantChest({ key, label: 'Coffre de fête', origin: `${occ.fete.ro} réussie`, meta: { kind: 'fete', fete: occ.fete.ro } }, now, base)
   return { kind: 'gagne', key }
 }
 
@@ -182,7 +182,7 @@ export async function winBoss(bossId: string, now = new Date(), base: BarzaDB = 
     await base.achievements.put({ id: ach, at: now })
     await addLei(`boss:${bossId}`, 'lei:boss', r.lei, now, base)
     const key = chestKeyBoss(bossId)
-    await grantChest({ key, label: `Coffre de ${BOSS_STAGE[bossId] ?? 'boss'}`, origin: `Gagné contre ${BOSS_NAMES[bossId] ?? bossId}` }, now, base)
+    await grantChest({ key, label: `Coffre de ${BOSS_STAGE[bossId] ?? 'boss'}`, origin: `Gagné contre ${BOSS_NAMES[bossId] ?? bossId}`, meta: { kind: 'boss', ville: BOSS_STAGE[bossId] ?? '', boss: BOSS_NAMES[bossId] ?? bossId } }, now, base)
     return { ...r, chestKey: key }
   }
   if (r.objet) await updateInv((i) => ({ ...addObjet(i, r.objet!), loot: { ...i.loot, [bossId]: today } }), base)

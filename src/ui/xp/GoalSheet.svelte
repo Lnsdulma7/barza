@@ -1,6 +1,7 @@
 <script lang="ts">
   // M6 · Objectif du jour en XP (maquette validée, lot 8). Feuille ouverte depuis Profil > Réglages.
   import { t } from '../../i18n'
+  import { tParts } from '../../i18n/helpers'
   import { saveDailyGoal } from '../../db/onboarding'
   import { GOAL_CHOICES, RECOMMENDED_GOAL } from '../../engine/placement'
   import { streakMinXp } from '../../engine/xp'
@@ -18,7 +19,7 @@
   <div class="handle" aria-hidden="true"></div>
   <h1 id="goal-title">{t('goalSheet.titre')}</h1>
   {#if converted}
-    <div class="note">{t('goalSheet.converti.avant')} <b>{t('goalSheet.converti.cartes', { n: converted })}</b> {t('goalSheet.converti.devenu')} <b>{t('goalSheet.converti.xp', { n: converted * 10 })}</b>. {t('goalSheet.converti.apres')}</div>
+    <div class="note">{#each tParts('goalSheet.converti.phrase', { cartes: t('goalSheet.converti.cartes', { n: converted }), xp: t('goalSheet.converti.xp', { n: converted * 10 }) }) as p}{#if p.slot}<b>{p.text}</b>{:else}{p.text}{/if}{/each}</div>
   {/if}
   <div class="opts" role="radiogroup" aria-label={t('goalSheet.titre')}>
     {#each [...new Set([...GOAL_CHOICES, current])].sort((a, b) => a - b) as g}

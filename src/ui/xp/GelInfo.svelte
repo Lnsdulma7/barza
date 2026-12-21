@@ -1,6 +1,7 @@
 <script lang="ts">
   // Explication du gel de série, ouverte en touchant un gel (data-gel) n'importe où dans l'app.
   import { t } from '../../i18n'
+  import { tParts } from '../../i18n/helpers'
   import { onMount } from 'svelte'
   import { liveQuery } from 'dexie'
   import { loadXpContext } from '../../db/xp-data'
@@ -44,7 +45,7 @@
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="gel-title">
     <div class="handle" aria-hidden="true"></div>
     <h1 id="gel-title"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke={GIVRE} stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M3 7l18 10M21 7L3 17"/></svg>{t('gelInfo.titre')}</h1>
-    <p>{t('gelInfo.protege')} <b>{t('gelInfo.toutSeul')}</b>.</p>
+    <p>{#each tParts('gelInfo.protege', { auto: t('gelInfo.toutSeul') }) as p}{#if p.slot}<b>{p.text}</b>{:else}{p.text}{/if}{/each}</p>
     {#if $xp}<p class="stock">{t('gelInfo.reserve')} <b style:color={GIVRE}>{have}</b> {t('gelInfo.gels', { n: have })}</p>{/if}
     <p class="muted s13">{t('gelInfo.offert', { every: FREEZE_EVERY, max: FREEZE_MAX })}</p>
     {#if done}

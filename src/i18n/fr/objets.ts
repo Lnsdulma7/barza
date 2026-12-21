@@ -2,6 +2,17 @@
 // (objets/Coffre.svelte, ObjetsBarre.svelte, Pimenter.svelte, Sablier.svelte)
 // Noms et effets des objets : au moteur (engine/objets.ts), repris dans la PR « messages du moteur ».
 export const coffre = {
+  // Libellé et origine d'un coffre, recomposés à l'affichage (ChestRef.meta).
+  ref: {
+    label: { boss: 'Coffre de {ville}', etape: 'Coffre de {ville}', serie: 'Coffre de série', jour: 'Coffre du jour', fete: 'Coffre de fête' },
+    origin: {
+      boss: 'Gagné contre {boss}',
+      etape: 'Étape {ville} atteinte',
+      serie: { one: '{n} jour de série', other: '{n} jours de série' },
+      jour: 'Jour {n} de série',
+      fete: '{fete} réussie',
+    },
+  },
   fermer: 'Fermer',
   parDefaut: 'Coffre',
   titreOuvert: 'Dans le coffre',

@@ -1,0 +1,71 @@
+// Learn tab: grammar/conjugation home, lesson, theme.
+export const apprendre = {
+  titre: 'Learn',
+  sousTitre: { fait: 'Today’s lesson done', etapes: 'Your lesson of the day in {n} steps' },
+  onglets: { label: 'Grammar or conjugations', grammaire: 'Grammar', conjugaisons: 'Conjugations' },
+  leconDuJour: 'Your lesson of the day',
+  comprendre: { titre: 'Understand', sous: 'Read the lesson', fait: 'Lesson read', cta: 'Read the lesson' },
+  revoir: { titre: 'Review', sous: '3 exercises so you don’t forget', cta: 'Review · 3 exercises' },
+  exercer: {
+    titre: 'Practise',
+    faits: '{done} of {n} exercises done',
+    nombre: '{n} exercises',
+    acquise: 'Lesson mastered',
+    cta: 'Practise · {n} exercises',
+  },
+  minutes: '≈ {min} min',
+  defi: {
+    titre: 'Challenge: {nom}',
+    sous: '{n} mixed questions from the theme',
+    vaincu: '{nom} defeated',
+    cta: 'Face {nom}',
+  },
+  corps: {
+    rappel: 'A quick reminder',
+    aToi: 'Your turn',
+    rappelTexte: 'Three random exercises so the lesson doesn’t fade.',
+    aToiTexte: 'First with choices, then on your own. 80% correct and the lesson is mastered.',
+  },
+  fini: { bravo: 'Lesson learned!', texte: 'It will come back in review at the right time.', suivante: 'Next lesson' },
+  toutesAcquises: { titre: 'Well done', texte: 'All available lessons are mastered. The next ones arrive with updates.' },
+  aucuneLecon: 'No lesson installed yet.',
+  plus: { titre: 'More lessons', toutes: 'All lessons', bilan: { one: '{n} mastered out of {total} · {themes} themes', other: '{n} mastered out of {total} · {themes} themes' }, avancement: '{n} of {total}' },
+  memo: 'Table memo',
+  bientot: {
+    titre: 'Conjugations',
+    phase: 'phase 3',
+    contenu1: 'Verb of the day and 7 training modes',
+    contenu2: 'Verb dictionary',
+    contenu3: 'Irregular-verb boss',
+    bientot: 'Soon',
+  },
+}
+
+export const lecon = {
+  position: '{theme} · lesson {n} of {total} · {niveau}',
+  disparue: 'This lesson no longer exists.',
+  retour: 'Back',
+  ouvrirMemo: 'Open the memo',
+  aVoirAvant: 'See first:',
+  exemples: 'Examples · tap a word',
+  rappel: 'Today’s reminder · 3 exercises',
+  exercer: 'Practise · {n} exercises',
+  voix: 'Standard Romanian voice (phone speech synthesis)',
+  mot: 'Word',
+  ajouter: 'Add to reviews',
+  ajoute: 'Added to reviews',
+  pasDansPacks: 'This word is not in your vocabulary packs yet.',
+  fermer: 'Close',
+}
+
+export const gramTheme = {
+  sous: 'Learn · Grammar',
+  acquises: { one: '{n} lesson mastered out of {total}', other: '{n} lessons mastered out of {total}' },
+  etats: { nouvelle: 'New', encours: 'In progress', acquise: 'Mastered', arevoir: 'To review' },
+  boss: 'Boss: {nom}',
+  bossSous: 'Stage {etape} · 15 mixed questions',
+  ouvert: 'open',
+  bossTheme: 'Theme boss',
+  bossBientot: 'Arrives with the lessons of this theme',
+  bientot: 'soon',
+}

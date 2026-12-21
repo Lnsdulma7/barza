@@ -1,0 +1,97 @@
+// XP: scale, combo, streak freeze, daily goal and end-of-exercise XP block.
+export const xpCategorie = {
+  echeance: 'Reviews that were due',
+  oublie: 'Almost-forgotten words recovered',
+  nouveau: 'New words',
+  quiz: 'Quiz questions',
+  grammaire: 'Grammar exercises',
+  conjugaison: 'Conjugations',
+  lecture: 'Questions about a story',
+}
+
+export const bareme = {
+  fermer: 'Close',
+  titre: 'How to earn XP',
+  intro: 'XP rewards what you retain, not the time spent. A mistake costs nothing.',
+  parBonne: 'Per correct answer',
+  echeance: 'Review that was due',
+  oublie: 'Almost-forgotten word recovered',
+  oublieSub: 'overdue card that you were likely to forget',
+  nouveau: 'New word learned',
+  quiz: 'Quiz',
+  quizVal: '4 to 6',
+  quizSub: 'Multiple choice 4 · typed, fill-in, ordering 6',
+  grammaire: 'Grammar exercise',
+  grammaireSub: 'lesson recall passed: +15',
+  conjugaison: 'Conjugation',
+  conjugaisonVal: '2 to 5',
+  conjugaisonSub: 'table cell 2 · sprint, roulette, tense choice 5',
+  multiplicateurs: 'Multipliers',
+  niveau: 'Content level',
+  combo: 'Combo of 5 · 10 · 20',
+  comboSub: '“almost right” doesn’t raise the combo',
+  presque: 'Almost right (diacritics)',
+  antiFarming: 'Anti-farming',
+  memeElement: 'Same item, same day',
+  memeElementVal: '× ½ then × ¼, then 0',
+  maitrise: 'Mastered word reviewed when not due',
+  maitriseSub: 'quiz on words already stable at 21 days',
+  objectif: 'Daily goal: the sum of the day’s XP. The streak is completed at half the daily goal; a freeze is earned every 7 streak days (2 at most) and protects a missed day on its own.',
+}
+
+export const combo = {
+  aria: 'Combo of {n}',
+  chip: 'Combo ×{n}',
+  chipPct: 'Combo ×{n} · +{pct}%',
+  xp: '+{n} XP',
+  fete: '{n} correct answers in a row',
+}
+
+export const gelInfo = {
+  titre: 'The streak freeze',
+  protege: 'A freeze protects your streak when you miss a day. It triggers {auto}.',
+  toutSeul: 'on its own',
+  reserve: 'In reserve:',
+  gels: { one: 'freeze', other: 'freezes' },
+  offert: 'A freeze is given every {every} streak days, or found in a chest. You can keep {max} at most.',
+  ajoute: 'Freeze added. Your streak is protected ❄',
+  ajouter: 'Add a freeze',
+  geler: 'Freeze my streak',
+  prix: '{label} · {price} lei',
+  ilManque: 'You need {n} more lei.',
+  dejaReserve: 'Freeze already in reserve',
+  dejaAchete: 'You already have one bought: it’s waiting for you.',
+  fermer: 'Close',
+}
+
+export const goalSheet = {
+  titre: 'Daily goal',
+  converti: {
+    phrase: 'Your goal of {cartes} became {xp}. Reviews, quizzes, grammar and conjugations all count.',
+    cartes: { one: '{n} card', other: '{n} cards' },
+    xp: '{n} XP',
+  },
+  xp: '{n} XP',
+  equiv: '≈ {n} reviews',
+  conseille: 'recommended',
+  note: 'Expressed in XP, never in minutes. The streak is completed at half the goal: {min} XP for {current}.',
+}
+
+export const xpFin = {
+  gagnee: 'XP earned',
+  rappel: 'Lesson recall passed',
+  combo: 'Combo bonus',
+  piment: 'Chili bonus',
+  reduite: 'Reduced XP: already seen today or mastered ({n})',
+  erreurs: 'Mistakes ({n})',
+  total: 'Total',
+  totalXp: '+{n} XP',
+  objectif: 'Daily goal',
+  surGoal: '{today} / {goal} XP',
+  serie: 'Streak',
+  jours: { one: '{n} day', other: '{n} days' },
+  validee: 'completed today',
+  encore: '{n} more XP to complete it',
+  comment: 'How XP is calculated →',
+  categorie: '{label} ({n})',
+}

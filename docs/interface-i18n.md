@@ -21,10 +21,15 @@ Les noms propres (boss, villes, personnages) restent dans le moteur. Les répliq
 - messages de contrôle du contenu (`errs.push(...)`, scripts) : destinés aux développeurs ;
 - l'écran de secours de mise à jour (`src/ui/upgrade-failure.ts`) : affiché avant le démarrage de l'appli ;
 
-## À faire avant la 2e langue d'interface
-- Réactivité : `getUiLang()` n'est pas réactif ; passer la langue en état Svelte (ou recharger) et l'initialiser avant le premier rendu.
-- Genre/accord : remplacer `pausedFem` (libellé français) par une clé par type de pause.
-- Textes enregistrés en base (`paused.label`, `chest.label`, `chest.origin`, créés dans `db/objets-data.ts`) : enregistrer une clé et ses variables, pas la phrase.
-- Fragments de phrases à réunir en un message (`goalSheet.converti.*`, `gelInfo.protege`) ; `sens()` qui écrit « RO » en dur ; regex française du Pimenter sur `OBJETS[p].effet` ; `STAGES` / « Sac de voyage » dans `db/boutique-data.ts` ; `libelleJour` (doublon avec `serieCal.etat*`) ; `ACCESSOIRES_EXPLOIT`.
+## Deuxième langue d'interface : l'anglais (Storklang v5)
+- **Choix de la langue** : `src/i18n/ui-lang.ts`. `loadUiLang()` lit `settings.uiLang` avant le premier rendu (`main.ts`) ; `changeUiLang()` l'enregistre puis recharge l'appli. Pas d'état réactif : tout change d'un coup. Sélecteur dans Réglages (`UI_LANGS` dans `engine/langs.ts`).
+- **Catalogue** : `src/i18n/en/` reprend les fichiers de `fr/`, typé `Translated<typeof fr>` : TypeScript refuse une clé manquante ou en trop. `catalogs.ts` les enregistre. `tests/i18n-en.test.ts` vérifie mêmes clés, mêmes variables, pas de cédille ni d'accent français. Pour ajouter une langue : copier `en/`, traduire, l'ajouter à `catalogs.ts` et `UI_LANGS`.
+- **Phrases en morceaux** : `tParts(clé, emplacements, vars)` (helpers.ts) laisse placer du balisage dans une phrase unique.
+- **Coffres** : `ChestRef.meta` (additif, sans migration) ; l'affichage passe par `chestLabel()` / `chestOrigin()`, avec repli sur le texte français stocké pour les anciens coffres.
+- **Pauses** : `pausedType` (quiz, rappel, leçon) et des clés par type (ta/ton).
+- **Limite connue** : le CONTENU (cartes, CECR, histoires, fêtes, alliés, leçons, slogans de voyage) est en `Localized` sans clé `en` : repli sur le français. `sens()` écrit « RO » en dur (acceptable tant que la langue apprise est unique).
+
+## À revoir
 - Clés construites avec `as MessageKey` (`msg()`, `paire()` de FeuDeCamp) : non vérifiées par TypeScript, couvertes par le test de balayage.
-- Accords du français « 0 et 1 au singulier » : revoir à la 2e langue (`reminderContent(0)`).
+- Accords du français « 0 et 1 au singulier » : revoir (`reminderContent(0)`).
+- Pluriels anglais à une seule forme (relecture v5) : « {n} mistakes at most », « {n} days ago », « {n} seconds left »…

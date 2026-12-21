@@ -4,7 +4,7 @@
   // « Trésor du dragon » pour un boss (choix de Léo, 2026-12-11 et 2026-12-16), avec vibration.
   import { t } from '../../i18n'
   import { openChest } from '../../db/objets-data'
-  import { chestLook, semainePos, type ChestContent } from '../../engine/objets'
+  import { chestLabel, chestOrigin, chestLook, semainePos, type ChestContent } from '../../engine/objets'
   import ChestStage from '../celebration/ChestStage.svelte'
   import LootList from '../celebration/LootList.svelte'
   import Trail from '../celebration/Trail.svelte'
@@ -29,7 +29,7 @@
 
   function ouvrir() {
     started = true
-    label = ref?.label ?? t('coffre.parDefaut')
+    label = ref ? chestLabel(ref) : t('coffre.parDefaut')
     return openChest(chestKey).then((c) => (content = c))
   }
 </script>
@@ -40,9 +40,9 @@
       <div class="close"><button class="icon" aria-label={t('coffre.fermer')} onclick={() => history.back()}><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg></button></div>
     {/if}
     <div class="head">
-      <span class="kicker">{ref?.label ?? label}</span>
+      <span class="kicker">{ref ? chestLabel(ref) : label}</span>
       <h1>{done ? t('coffre.titreOuvert') : look === 'boss' ? t('coffre.titreBoss') : look === 'fete' ? t('coffre.titreFete') : t('coffre.titre')}</h1>
-      <span class="muted s14">{ref?.origin ?? ''}</span>
+      <span class="muted s14">{ref ? chestOrigin(ref) : ''}</span>
     </div>
     <ChestStage bind:this={stage} {look} {ouvrir} {sobre} onopened={() => (done = true)} />
     {#if done && content?.skins?.length}

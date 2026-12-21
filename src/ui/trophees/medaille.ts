@@ -2,7 +2,7 @@
 // rouge et blanc (mărțișor), effigie entièrement en métal et en relief, losanges gravés en bordure. Le nombre de
 // losanges sous l'effigie dit le palier (1, 2, 3) sans compter sur la couleur. L'or porte un reflet qui passe.
 // Dessin calculé (aucune image en plus) ; les filtres et dégradés sont partagés dans un <svg> caché du document.
-import type { Palier, TropheeDef } from '../../engine/trophees'
+import { PALIER_FR, type Palier, type TropheeDef } from '../../engine/trophees'
 import { bossSprite, allySprite } from '../voyage/assets'
 import { vulpita, jeuIcon } from '../minijeu/assets'
 import { objetIcon } from '../coeurs/store'
@@ -103,6 +103,6 @@ export function medaille(def: TropheeDef, p: Palier, w = 86): string {
   s += `<g clip-path="url(#trci)"><image href="${img}" x="17" y="34" width="${ew}" height="${eh}" filter="${f}"/>${ic ? `<image href="${ic}" x="${17 + ew * 0.58}" y="${34 + eh * 0.5}" width="${ew * 0.38}" height="${ew * 0.38}" filter="${f}"/>` : ''}</g>`
   for (let i = 0; i < p; i++) { const x = 50 + (i - (p - 1) / 2) * 9; s += loz(x, 96, 3.6, MET[k][0]) + loz(x, 96, 2.6, MET[k][2]) }
   if (p === 3) s += `<g clip-path="url(#trco)" style="mix-blend-mode:screen"><rect class="tr-sheen" x="-40" y="-20" width="34" height="160" fill="url(#trsheen)" transform="rotate(18 50 60)"/></g>`
-  const label = `${def.nom}, ${['verrouillé', 'bronze', 'argent', 'or'][p]}`.replace(/"/g, '&quot;')
+  const label = `${def.nom}, ${PALIER_FR[p]}`.replace(/"/g, '&quot;')
   return `<svg viewBox="-4 -6 108 128" width="${w}" height="${Math.round((w * 128) / 108)}" role="img" aria-label="${label}">${s}</svg>`
 }

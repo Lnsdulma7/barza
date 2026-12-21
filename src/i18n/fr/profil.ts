@@ -130,6 +130,9 @@ export const cecr = {
 
 export const reglages = {
   titre: 'Réglages',
+  langue: 'Langue de l’interface',
+  langueChange: 'Changement de langue…',
+  langueAria: 'Langue de l’interface (l’appli se recharge)',
   objectif: 'Objectif du jour',
   objectifVal: '{n} XP',
   sons: 'Sons',
