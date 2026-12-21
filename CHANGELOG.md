@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.87.0 — 2026-12-21
+
+Storklang v2, étape 12 : les « marches » de grammaire et de conjugaison (Aujourd'hui › Apprendre) lisent leurs textes dans le catalogue. Le dossier `ui/jour` est terminé.
+
+- Ajouts à `src/i18n/fr/jour.ts` (groupe `marche`) ; textes communs réutilisés (`commun.*`, `sessionJour.*`)
+- Aucun écart visible
+- Reste lié aux cœurs : l'étiquette « marche » passée à la page « plus de cœurs » (donnée, pas affichée telle quelle)
+
 ## 0.86.0 — 2026-12-21
 
 Storklang v2, étape 11 : le déroulé de la session du jour (scène, exercices, jeu des trous, jeu de la vendange, page de fête de fin) lit ses textes dans le catalogue.
