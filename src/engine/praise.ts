@@ -2,11 +2,10 @@
 // formules pour les erreurs ; « Excellent » est réservé aux séries (combo) et s'affiche en violet.
 import type { Verdict } from './quiz'
 import type { Rng } from './quiz'
+import { t, type MessageKey } from '../i18n'
 
 /** Combo à partir duquel une bonne réponse devient « Excellent » (même seuil que la cigogne fière). */
 export const EXCELLENT_COMBO = 5
-
-import { t, type MessageKey } from '../i18n'
 
 const PRAISE_KEYS: MessageKey[] = ['praise.juste1', 'praise.juste2', 'praise.juste3', 'praise.juste4', 'praise.juste5', 'praise.juste6', 'praise.juste7', 'praise.bine', 'praise.foarteBine']
 /** Formules roumaines (contenu) parmi les félicitations : balisées lang=ro. */

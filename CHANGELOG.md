@@ -6,7 +6,7 @@ Storklang v2, étape 29 (messages du moteur, 1/n) : les titres de correction (Ju
 
 - `src/i18n/fr/moteurReponses.ts` ; `engine/praise.ts`, `engine/quiz.ts`, `engine/celebration.ts` appellent `t()`
 - `PRAISE`/`MISS`… deviennent `praiseTexts()`/`missTexts()`… (lus à l'appel) ; `QUIZ_KINDS` porte une clé `labelKey` ; `TIMEOUT_TEXT` et `PROTECTION_TEXT` disparaissent au profit de clés
-- Même texte qu'avant. Comparé dans le navigateur : feuille du quiz et déroulé d'un quiz (questions tirées au hasard, seules les consignes diffèrent selon le tirage)
+- Même texte qu'avant (hors apostrophes courbes, p. ex. « Mots dans l’ordre »). Comparé dans le navigateur : feuille du quiz et déroulé d'un quiz (questions tirées au hasard, seules les consignes diffèrent selon le tirage)
 
 ## 0.105.0 — 2026-12-21
 
