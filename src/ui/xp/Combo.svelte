@@ -1,6 +1,7 @@
 <script lang="ts">
   // S1 · Combo et XP de la dernière réponse (maquette validée, lot 8). v0.16.3 : la pastille rebondit et brille à
   // chaque bonne réponse de la série ; tous les 5 d'affilée, Barza surgit au centre (ComboFete) avec la vibration.
+  import { t } from '../../i18n'
   import ComboFete from './ComboFete.svelte'
   import { isComboMilestone } from '../../engine/praise'
   import { feedback } from '../sfx'
@@ -41,11 +42,11 @@
 
 {#if combo >= 2}
   {#key combo}
-    <span class="chip" class:hot={combo >= 5} class:fete={isComboMilestone(combo)} aria-label="Combo de {combo}">Combo ×{combo}{#if last && last.comboPct} · +{last.comboPct} %{/if}</span>
+    <span class="chip" class:hot={combo >= 5} class:fete={isComboMilestone(combo)} aria-label={t('combo.aria', { n: combo })}>{last && last.comboPct ? t('combo.chipPct', { n: combo, pct: last.comboPct }) : t('combo.chip', { n: combo })}</span>
   {/key}
 {/if}
 {#if pop}
-  {#key pop.id}<span class="pop" role="status">+{pop.xp} XP</span>{/key}
+  {#key pop.id}<span class="pop" role="status">{t('combo.xp', { n: pop.xp })}</span>{/key}
 {/if}
 <ComboFete {fire} />
 

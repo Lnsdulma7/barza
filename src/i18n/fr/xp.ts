@@ -1,0 +1,100 @@
+// XP : barème, combo, gel de série, objectif du jour et bloc XP de fin d'exercice.
+// (xp/Bareme.svelte, Combo.svelte, ComboFete.svelte, GelInfo.svelte, GoalSheet.svelte, XpFin.svelte, store.ts)
+export const xpCategorie = {
+  echeance: 'Révisions à l’échéance',
+  oublie: 'Mots presque oubliés retrouvés',
+  nouveau: 'Nouveaux mots',
+  quiz: 'Questions de quiz',
+  grammaire: 'Exercices de grammaire',
+  conjugaison: 'Conjugaisons',
+  lecture: 'Questions sur une histoire',
+} as const
+
+export const bareme = {
+  fermer: 'Fermer',
+  titre: 'Comment gagner de l’XP',
+  intro: 'L’XP récompense ce que tu retiens, pas le temps passé. Une erreur ne coûte rien.',
+  parBonne: 'Par bonne réponse',
+  echeance: 'Révision à l’échéance',
+  oublie: 'Mot presque oublié retrouvé',
+  oublieSub: 'carte en retard, que tu avais de bonnes chances d’oublier',
+  nouveau: 'Nouveau mot appris',
+  quiz: 'Quiz',
+  quizVal: '4 à 6',
+  quizSub: 'QCM 4 · à taper, à trous, dans l’ordre 6',
+  grammaire: 'Exercice de grammaire',
+  grammaireSub: 'rappel de leçon réussi : +15',
+  conjugaison: 'Conjugaison',
+  conjugaisonVal: '2 à 5',
+  conjugaisonSub: 'case de tableau 2 · sprint, roulette, choix du temps 5',
+  multiplicateurs: 'Multiplicateurs',
+  niveau: 'Niveau du contenu',
+  combo: 'Combo de 5 · 10 · 20',
+  comboSub: '« presque juste » ne fait pas monter le combo',
+  presque: 'Presque juste (diacritiques)',
+  antiFarming: 'Anti-farming',
+  memeElement: 'Même élément, même jour',
+  memeElementVal: '× ½ puis × ¼, puis 0',
+  maitrise: 'Mot maîtrisé revu sans être dû',
+  maitriseSub: 'quiz sur des mots déjà stables à 21 jours',
+  objectif: 'Objectif du jour : la somme de l’XP de la journée. La série se valide à la moitié de l’objectif du jour ; un gel se gagne tous les 7 jours de série (2 au plus) et protège tout seul un jour manqué.',
+} as const
+
+export const combo = {
+  aria: 'Combo de {n}',
+  chip: 'Combo ×{n}',
+  chipPct: 'Combo ×{n} · +{pct} %',
+  xp: '+{n} XP',
+  fete: '{n} bonnes réponses d’affilée',
+} as const
+
+export const gelInfo = {
+  titre: 'Le gel de série',
+  protege: 'Un gel protège ta série quand tu rates un jour. Il se déclenche',
+  toutSeul: 'tout seul',
+  reserve: 'En réserve :',
+  gels: { one: 'gel', other: 'gels' },
+  offert: 'Un gel est offert tous les {every} jours de série, ou trouvé dans un coffre. Tu peux en garder {max} au plus.',
+  ajoute: 'Gel ajouté. Ta série est protégée ❄',
+  ajouter: 'Ajouter un gel',
+  geler: 'Geler ma série',
+  prix: '{label} · {price} lei',
+  ilManque: 'Il te manque {n} lei.',
+  dejaReserve: 'Gel déjà en réserve',
+  dejaAchete: 'Tu en as déjà un d’acheté : il t’attend.',
+  fermer: 'Fermer',
+} as const
+
+export const goalSheet = {
+  titre: 'Objectif du jour',
+  converti: {
+    avant: 'Ton objectif de',
+    cartes: '{n} cartes',
+    devenu: 'est devenu',
+    xp: '{n} XP',
+    apres: 'Révisions, quiz, grammaire et conjugaisons comptent tous.',
+  },
+  xp: '{n} XP',
+  equiv: '≈ {n} révisions',
+  conseille: 'conseillé',
+  note: 'Exprimé en XP, jamais en minutes. La série se valide à la moitié de l’objectif : {min} XP pour {current}.',
+} as const
+
+export const xpFin = {
+  gagnee: 'XP gagnée',
+  rappel: 'Rappel de leçon réussi',
+  combo: 'Bonus de combo',
+  piment: 'Bonus piment',
+  reduite: 'XP réduite : déjà vus aujourd’hui ou maîtrisés ({n})',
+  erreurs: 'Erreurs ({n})',
+  total: 'Total',
+  totalXp: '+{n} XP',
+  objectif: 'Objectif du jour',
+  surGoal: '{today} / {goal} XP',
+  serie: 'Série',
+  jours: { one: '{n} jour', other: '{n} jours' },
+  validee: 'validée aujourd’hui',
+  encore: 'encore {n} XP pour la valider',
+  comment: 'Comment l’XP est calculée →',
+  categorie: '{label} ({n})',
+} as const
