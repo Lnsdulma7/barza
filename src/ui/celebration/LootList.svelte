@@ -1,6 +1,7 @@
 <script lang="ts">
   // Contenu d'un coffre ouvert : une carte par objet, révélées l'une après l'autre (v0.38). L'objet rare est en dernier, sur une carte
   // d'or brossé avec étincelles et reflet (choix de Léo, 2026-12-17). L'accessoire garde un cercle ocre, sans pastille « Rare ».
+  import { t } from '../../i18n'
   import { BY_ID } from '../../engine/boutique'
   import { lootOrder, OBJETS, RARES, type ChestContent, type ObjetId } from '../../engine/objets'
   import { objetIcon } from '../coeurs/store'
@@ -20,17 +21,17 @@
   {#each objets.filter((k) => !RARES.includes(k)) as id, i}
     <div class="it" style={step(i)}>
       <img class="px" src={objetIcon(id)} alt="" width="34" height="34" />
-      <span class="t"><b>{OBJETS[id].nom}</b><span class="muted">{OBJETS[id].effet} Rangé dans le sac.</span></span>
+      <span class="t"><b>{OBJETS[id].nom}</b><span class="muted">{OBJETS[id].effet} {t('lootList.range')}</span></span>
     </div>
   {/each}
   {#if content.lei}
-    <div class="it" style={step(nOrd)}><Leu size={34} /><span class="t"><b>+{content.lei} lei</b><span class="muted">Pour la boutique</span></span></div>
+    <div class="it" style={step(nOrd)}><Leu size={34} /><span class="t"><b>{t('lootList.lei', { n: content.lei })}</b><span class="muted">{t('lootList.boutique')}</span></span></div>
   {/if}
   {#if acc}
-    <div class="it acc" style={step(nOrd + (content.lei ? 1 : 0))}><Icone objet={acc} size={34} /><span class="t"><b>Accessoire : {acc.nom}</b><span class="muted">À porter dans le vestiaire.</span></span></div>
+    <div class="it acc" style={step(nOrd + (content.lei ? 1 : 0))}><Icone objet={acc} size={34} /><span class="t"><b>{t('lootList.accessoire', { nom: acc.nom })}</b><span class="muted">{t('lootList.vestiaire')}</span></span></div>
   {/if}
   {#if content.gel}
-    <div class="it" data-gel role="button" tabindex="0" style={step(nAutres - 1)}><Icone objet={{ icone: 'gel' }} size={34} /><span class="t"><b>Gel de série</b><span class="muted">Rangé en réserve : il protège ta série un jour manqué.</span></span></div>
+    <div class="it" data-gel role="button" tabindex="0" style={step(nAutres - 1)}><Icone objet={{ icone: 'gel' }} size={34} /><span class="t"><b>{t('lootList.gel')}</b><span class="muted">{t('lootList.gelRange')}</span></span></div>
   {/if}
   {#each objets.filter((k) => RARES.includes(k)) as id, i}
     <div class="it gold" data-rare style={step(nAutres + i)}>
@@ -38,7 +39,7 @@
       <img class="tw" style="right:8px;top:6px;animation-delay:.7s" src={objetIcon('etincelle')} alt="" />
       <img class="tw" style="left:6px;bottom:3px;animation-delay:1.3s" src={objetIcon('etincelle')} alt="" />
       <img class="px" src={objetIcon(id)} alt="" width="34" height="34" />
-      <span class="t"><b>{OBJETS[id].nom}</b><span class="muted">{OBJETS[id].effet} Rangé dans le sac.</span></span>
+      <span class="t"><b>{OBJETS[id].nom}</b><span class="muted">{OBJETS[id].effet} {t('lootList.range')}</span></span>
     </div>
   {/each}
 </div>

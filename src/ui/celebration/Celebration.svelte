@@ -3,6 +3,7 @@
   //  - « La flamme » : la série du jour est validée (100 XP), en 2 temps : la série, puis le coffre du jour ;
   //  - « Objectif atteint » : seulement si l'objectif d'XP tombe sans que la série le fasse ; sinon une ligne sur la page de série.
   // Jamais de reproche, jamais de gain de temps passé. Sons et vibrations suivent les réglages ; animation réduite = sans mouvement.
+  import { t } from '../../i18n'
   import { onDestroy, onMount } from 'svelte'
   import { openChest, syncChests } from '../../db/objets-data'
   import { LEI_BONUS } from '../../engine/lei'
@@ -65,7 +66,7 @@
     at(500 + (20 - start) * 120 + 200, () => { goalHit = true; void feedback('plein'); confetti(undefined, 90) })
   }
 
-  const label = $derived(coffre.kind === 'petit' ? 'Ouvrir mon coffre du jour' : coffre.kind === 'grand' ? 'Ouvrir mon grand coffre de série' : 'Continuer')
+  const label = $derived(coffre.kind === 'petit' ? t('celebration.ouvrirJour') : coffre.kind === 'grand' ? t('celebration.ouvrirSerie') : t('celebration.continuer'))
   function next() {
     if (step === 'serie' && chestKey) { step = 'coffre'; return }
     onclose()
@@ -74,7 +75,7 @@
   const pos = $derived(semainePos(streak))
 </script>
 
-<div class="ov" role="dialog" aria-modal="true" aria-label={step === 'objectif' ? 'Objectif du jour atteint' : step === 'coffre' ? 'Coffre du jour' : 'Série du jour'}>
+<div class="ov" role="dialog" aria-modal="true" aria-label={step === 'objectif' ? t('celebration.ariaObjectif') : step === 'coffre' ? t('celebration.ariaCoffre') : t('celebration.ariaSerie')}>
   {#if step === 'serie'}
     <section class="page s1">
       <div class="bubble"><b lang="ro">{msg.ro}</b> {msg.fr}</div>
@@ -84,8 +85,8 @@
         <div class="cig"><Cigogne humeur="fiere" taille={96} /></div>
         {#each [[70, 1.2, -10], [110, 1.6, 14], [94, 2.1, -4], [82, 0.5, 8]] as [l, d, x], i}<i class="ember" aria-hidden="true" style:left="{l}px" style:--d="{d}s" style:--x="{x}px">{@html BRAISES[i % 2]}</i>{/each}
       </div>
-      <div class="nombre"><span class="sr" aria-live="polite">{streak} jour{streak > 1 ? 's' : ''} de série</span><span class="roll" aria-hidden="true"><span class:go={rolled}>{Math.max(0, streak - 1)}<br />{streak}</span></span></div>
-      <div class="sub">jour{streak > 1 ? 's' : ''} de série</div>
+      <div class="nombre"><span class="sr" aria-live="polite">{t('celebration.serieJours', { n: streak })}</span><span class="roll" aria-hidden="true"><span class:go={rolled}>{Math.max(0, streak - 1)}<br />{streak}</span></span></div>
+      <div class="sub">{t('celebration.jourSerie', { n: streak })}</div>
       <div class="week" role="list">
         {#each week as d, i}
           <div class="d" class:today={d.aujourdhui} role="listitem" aria-label={libelleJour(d)}>
@@ -97,7 +98,7 @@
         {/each}
       </div>
       {#if objectif}
-        <p class="line"><b>Objectif du jour atteint aussi</b> : {xpToday} XP, +{LEI_BONUS.objectif} lei</p>
+        <p class="line"><b>{t('celebration.objectifAussi')}</b> : {t('celebration.objectifAussiSuite', { xp: xpToday, lei: LEI_BONUS.objectif })}</p>
       {/if}
       <div class="grow"></div>
       <button class="btn block big" class:tremble={!!chestKey && ready} onclick={next} disabled={!ready && !!chestKey}>
@@ -106,27 +107,27 @@
     </section>
   {:else if step === 'coffre' && chestKey}
     <section class="page">
-      <span class="kick">{coffre.kind === 'petit' ? `COFFRE ${coffre.n} SUR 5` : 'GRAND COFFRE DE SÉRIE'}</span>
-      <h1>{opened === false ? 'Ta récompense t’attend' : 'Dans le coffre'}</h1>
+      <span class="kick">{coffre.kind === 'petit' ? t('celebration.kickCoffre', { n: coffre.n }) : t('celebration.kickGrand')}</span>
+      <h1>{opened === false ? t('celebration.recompense') : t('celebration.dansCoffre')}</h1>
       <ChestStage look={chestLook(chestKey)} {ouvrir} onopened={(c) => (opened = c)} />
       {#if opened}<LootList content={opened} />{/if}
       <div class="grow"></div>
       <Trail pos={Math.max(2, pos)} ouvert={opened !== false} />
-      <button class="btn block big sec" class:ghost={opened === false} onclick={onclose} disabled={opened === false}>Continuer</button>
+      <button class="btn block big sec" class:ghost={opened === false} onclick={onclose} disabled={opened === false}>{t('celebration.continuer')}</button>
     </section>
   {:else}
     <section class="page xpg">
-      <span class="kick">OBJECTIF DU JOUR</span>
-      <h1 class:in={goalHit}>Objectif atteint</h1>
+      <span class="kick">{t('celebration.kickObjectif')}</span>
+      <h1 class:in={goalHit}>{t('celebration.objectifAtteint')}</h1>
       <div class="cigx" class:jump={goalHit}><Cigogne humeur="fiere" taille={120} /></div>
-      <div class="count">{xpToday} <small>XP</small></div>
-      <div class="meter" class:full={goalHit} role="progressbar" aria-label="Objectif du jour" aria-valuemin="0" aria-valuemax={goal} aria-valuenow={Math.min(xpToday, goal)}>
+      <div class="count">{xpToday} <small>{t('celebration.xp')}</small></div>
+      <div class="meter" class:full={goalHit} role="progressbar" aria-label={t('celebration.objectifAria')} aria-valuemin="0" aria-valuemax={goal} aria-valuenow={Math.min(xpToday, goal)}>
         {#each Array(20) as _, i}<i class:f={i < filled}></i>{/each}
       </div>
-      <p class="lei" class:in={goalHit}>+{LEI_BONUS.objectif} lei</p>
+      <p class="lei" class:in={goalHit}>{t('celebration.lei', { n: LEI_BONUS.objectif })}</p>
       {#if goalHit}<TasDePieces lei={LEI_BONUS.objectif} reduce={reduced} delay={400} />{/if}
       <div class="grow"></div>
-      <button class="btn block big" onclick={onclose}>Continuer</button>
+      <button class="btn block big" onclick={onclose}>{t('celebration.continuer')}</button>
     </section>
   {/if}
 </div>

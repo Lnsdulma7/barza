@@ -1,22 +1,23 @@
 <script lang="ts">
   // Fil d'Ariane de la semaine de série : coffres des jours 2 à 6, puis le grand coffre du jour 7. Le jour d'aujourd'hui est cerclé.
+  import { t } from '../../i18n'
   import { objetIcon } from '../coeurs/store'
 
   /** `pos` : place d'aujourd'hui dans la semaine (2 à 7). `ouvert` : le coffre d'aujourd'hui est ouvert. */
   let { pos, ouvert = false }: { pos: number; ouvert?: boolean } = $props()
   const noeuds = [2, 3, 4, 5, 6, 7]
   const etat = (p: number) => (p < pos || (p === pos && ouvert) ? 'passe' : p === pos ? 'now' : 'fut')
-  const label = (p: number) => (p === pos ? 'Auj.' : p === pos + 1 ? 'Demain' : `Jour ${p}`)
+  const label = (p: number) => (p === pos ? t('trail.auj') : p === pos + 1 ? t('trail.demain') : t('trail.jour', { n: p }))
   const rempli = $derived(Math.max(0, Math.min(5, (ouvert ? pos : pos - 1) - 2)) / 5)
 </script>
 
-<div class="trail" role="list" aria-label="Les coffres de la semaine">
+<div class="trail" role="list" aria-label={t('trail.aria')}>
   <i class="rail"></i><i class="fill" style:width="{rempli * 84}%"></i>
   {#each noeuds as p}
     <div class="n {etat(p)}" class:big={p === 7} role="listitem">
       <div class="ic"><img class="px" src={objetIcon(etat(p) === 'passe' ? 'coffre-ouvert' : 'coffre')} alt="" /></div>
       <span>{label(p)}</span>
-      <span class="star">{p === 6 ? 'rare sûr' : p === 7 ? 'grand' : ' '}</span>
+      <span class="star">{p === 6 ? t('trail.rare') : p === 7 ? t('trail.grand') : ' '}</span>
     </div>
   {/each}
 </div>
