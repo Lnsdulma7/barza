@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.82.0 — 2026-12-21
+
+Storklang v2, étape 7 : les écrans de conjugaisons (accueil, temps, fiche verbe, liste, préparation, boss) lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/conj.ts` ; variable `t` du temps renommée `tid` dans `ConjTemps`
+- Seul écart visible : apostrophes droites passées en typographiques (’)
+- Restent : la session de conjugaison (`ConjSession`) et les libellés de modes, de temps et de groupes du moteur
+
 ## 0.81.0 — 2026-12-21
 
 Nouvelle scène d'accueil : Barza dans un champ de lavandes, l'été, en plein jour (dans la rotation avec le feu et la plage).

@@ -1,5 +1,6 @@
 <script lang="ts">
   // C1 · Tous les verbes : recherche, filtres par groupe, temps maîtrisés. Maquette validée le 2026-12-09.
+  import { t } from '../../i18n'
   import { liveQuery } from 'dexie'
   import { loadConjContext } from '../../db/conj-data'
   import { groupLabel, masteredTenses, searchVerbs, tensesOf } from '../../engine/conj'
@@ -12,13 +13,13 @@
   type Filter = 'tous' | 'a' | 'ea' | 'e' | 'i' | 'î' | 'ez-esc' | 'irreg'
   let filter = $state<Filter>('tous')
   const FILTERS: { id: Filter; label: string }[] = [
-    { id: 'tous', label: 'Tous' }, { id: 'a', label: '-a' }, { id: 'ea', label: '-ea' }, { id: 'e', label: '-e' },
-    { id: 'i', label: '-i' }, { id: 'î', label: '-î' }, { id: 'ez-esc', label: '-ez / -esc' }, { id: 'irreg', label: 'Irréguliers' },
+    { id: 'tous', label: t('conj.verbes.tous') }, { id: 'a', label: '-a' }, { id: 'ea', label: '-ea' }, { id: 'e', label: '-e' },
+    { id: 'i', label: '-i' }, { id: 'î', label: '-î' }, { id: 'ez-esc', label: '-ez / -esc' }, { id: 'irreg', label: t('conj.verbes.irreguliers') },
   ]
   function keep(v: VerbItem): boolean {
     if (filter === 'tous') return true
     if (filter === 'irreg') return !!v.boss
-    if (filter === 'ez-esc') return v.tags.some((t) => /^gram:sous-groupe-/.test(t))
+    if (filter === 'ez-esc') return v.tags.some((tag) => /^gram:sous-groupe-/.test(tag))
     return v.group === filter
   }
   let list = $derived($ctx ? searchVerbs($ctx.verbs, q).filter(keep) : [])
@@ -26,18 +27,18 @@
 
 <section>
   <div class="cj-back">
-    <button class="cj-icon" aria-label="Retour" onclick={() => go('apprendre', 'conjugaisons')}>
+    <button class="cj-icon" aria-label={t('conj.retour')} onclick={() => go('apprendre', 'conjugaisons')}>
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
     </button>
-    <div><span class="cj-sub">Conjugaisons</span><h1>Tous les verbes</h1></div>
+    <div><span class="cj-sub">{t('conj.verbes.sous')}</span><h1>{t('conj.verbes.titre')}</h1></div>
   </div>
 
   <label class="search">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
-    <span class="sr">Rechercher un verbe</span>
-    <input bind:value={q} placeholder="Rechercher (roumain ou français)" autocomplete="off" spellcheck="false" />
+    <span class="sr">{t('conj.verbes.rechercher')}</span>
+    <input bind:value={q} placeholder={t('conj.verbes.placeholder')} autocomplete="off" spellcheck="false" />
   </label>
-  <div class="cj-chips filters" role="group" aria-label="Filtrer">
+  <div class="cj-chips filters" role="group" aria-label={t('conj.verbes.filtrer')}>
     {#each FILTERS as f}
       <button class="cj-chip" aria-pressed={filter === f.id} onclick={() => (filter = f.id)}>{f.label}</button>
     {/each}
@@ -51,18 +52,18 @@
         {@const total = tensesOf(v).length}
         <a class="cj-row" href="#/apprendre/conjugaisons/verbe/{encodeURIComponent(v.id)}">
           <span class="grow">
-            <span class="name"><span lang="ro" class="inf">{v.inf}</span>{#if v.boss}<span class="cj-badge ocre">boss</span>{/if}</span>
+            <span class="name"><span lang="ro" class="inf">{v.inf}</span>{#if v.boss}<span class="cj-badge ocre">{t('conj.verbes.boss')}</span>{/if}</span>
             <span class="muted small">{v.fr} · {groupLabel(v)}</span>
           </span>
-          <span class="cj-dots" role="img" aria-label="{n} temps sur {total} maîtrisés">
+          <span class="cj-dots" role="img" aria-label={t('conj.verbes.maitrises', { n, total })}>
             {#each Array(total) as _, k}<span class:on={k < n}></span>{/each}
           </span>
         </a>
       {:else}
-        <p class="muted none">Aucun verbe ne correspond.</p>
+        <p class="muted none">{t('conj.verbes.aucun')}</p>
       {/each}
     </div>
-    <p class="muted note">Carrés = temps maîtrisés · {$ctx.verbs.length} verbes</p>
+    <p class="muted note">{t('conj.verbes.legende', { n: $ctx.verbs.length })}</p>
   {/if}
 </section>
 

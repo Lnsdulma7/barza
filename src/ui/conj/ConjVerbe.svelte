@@ -1,5 +1,6 @@
 <script lang="ts">
   // C2 · Fiche verbe : tous les temps, audio, alternances surlignées. Maquette validée le 2026-12-09.
+  import { t } from '../../i18n'
   import { liveQuery } from 'dexie'
   import { loadConjContext } from '../../db/conj-data'
   import { groupLabel, slots, TENSE_BY_ID, TENSES, tensesOf, type TenseId } from '../../engine/conj'
@@ -23,8 +24,8 @@
 
   function train() {
     if (!verb || !$ctx) return
-    const rest = tensesOf(verb).filter((t) => t !== tense && !isMastered($ctx!.skills.get(conjSkillId(verb!.id, t))))
-    const pairs = [tense, ...rest].slice(0, 3).map((t) => ({ verbId: verb!.id, tense: t }))
+    const rest = tensesOf(verb).filter((tn) => tn !== tense && !isMastered($ctx!.skills.get(conjSkillId(verb!.id, tn))))
+    const pairs = [tense, ...rest].slice(0, 3).map((tn) => ({ verbId: verb!.id, tense: tn }))
     conjSession.current = { mode: 'tableau', title: verb.inf, verbIds: [verb.id], tenses: pairs.map((p) => p.tense), length: pairs.length, pairs }
     go('apprendre', 'conjugaisons/session')
   }
@@ -32,30 +33,30 @@
 
 <section>
   <div class="cj-back">
-    <button class="cj-icon" aria-label="Retour" onclick={() => history.back()}>
+    <button class="cj-icon" aria-label={t('conj.retour')} onclick={() => history.back()}>
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
     </button>
-    <div><span class="cj-sub">Fiche verbe</span><h1 lang="ro">{verb?.inf ?? '…'}</h1></div>
+    <div><span class="cj-sub">{t('conj.verbe.sous')}</span><h1 lang="ro">{verb?.inf ?? '…'}</h1></div>
   </div>
 
   {#if $ctx && !verb}
-    <p class="muted">Ce verbe n'existe plus dans les packs installés.</p>
+    <p class="muted">{t('conj.verbe.disparu')}</p>
   {:else if verb}
     <div class="info">
       <div class="line"><span class="fr">{verb.fr}</span><span class="muted small">{groupLabel(verb)}</span>
         <span class="grow"></span>
         {#if canSpeak()}
-          <button class="cj-listen" aria-label="Écouter le tableau" onclick={() => speakRo(cells.map((c) => c.expected).join(', '))}>
+          <button class="cj-listen" aria-label={t('conj.verbe.ecouterTableau')} onclick={() => speakRo(cells.map((c) => c.expected).join(', '))}>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--ocre)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
           </button>
         {/if}
       </div>
-      <span class="muted small">Participe <b lang="ro">{verb.forms.participiu}</b> · Gérondif <b lang="ro">{verb.forms.gerunziu}</b></span>
+      <span class="muted small">{t('conj.verbe.participe')} <b lang="ro">{verb.forms.participiu}</b> · {t('conj.verbe.gerondif')} <b lang="ro">{verb.forms.gerunziu}</b></span>
     </div>
 
-    <div class="tabs" role="tablist" aria-label="Temps">
-      {#each TENSES.filter((t) => tensesOf(verb!).includes(t.id)) as t}
-        <button class="cj-chip" role="tab" aria-selected={tense === t.id} onclick={() => (tense = t.id)}>{t.short}</button>
+    <div class="tabs" role="tablist" aria-label={t('conj.temps.label')}>
+      {#each TENSES.filter((tn) => tensesOf(verb!).includes(tn.id)) as tn}
+        <button class="cj-chip" role="tab" aria-selected={tense === tn.id} onclick={() => (tense = tn.id)}>{tn.short}</button>
       {/each}
     </div>
 
@@ -71,7 +72,7 @@
               {/each}
             </span>
             {#if others[i]}<span lang="ro" class="muted small">{others[i]}</span>{/if}
-            {#if c.accepted.length > 1 && tense !== 'viitor'}<span lang="ro" class="muted small">aussi : {c.accepted.slice(1).join(', ')}</span>{/if}
+            {#if c.accepted.length > 1 && tense !== 'viitor'}<span lang="ro" class="muted small">{t('conj.verbe.aussi', { formes: c.accepted.slice(1).join(', ') })}</span>{/if}
           </span>
         </div>
       {/each}
@@ -79,15 +80,15 @@
 
     {#if verb.alternations?.length}
       <div class="note">
-        <span class="nt">Alternances</span>
+        <span class="nt">{t('conj.verbe.alternances')}</span>
         {#each verb.alternations as a}<span lang="ro" class="small14">{a}</span>{/each}
       </div>
     {/if}
     {#if verb.review?.status && verb.review.status !== 'ok'}
-      <p class="muted small doubt">À vérifier par un natif : {verb.review.note ?? ''}</p>
+      <p class="muted small doubt">{t('conj.verbe.aVerifier', { note: verb.review.note ?? '' })}</p>
     {/if}
 
-    <button class="btn block cj-big cta" onclick={train}>S'entraîner sur {verb.inf}</button>
+    <button class="btn block cj-big cta" onclick={train}>{t('conj.verbe.sEntrainer', { inf: verb.inf })}</button>
   {/if}
 </section>
 

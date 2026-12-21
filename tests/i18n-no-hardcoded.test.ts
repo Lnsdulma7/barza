@@ -8,7 +8,9 @@ const EXTRACTED = ['src/ui/TabBar.svelte', 'src/ui/screens/Accueil.svelte', 'src
   'src/ui/screens/Session.svelte', 'src/ui/screens/MesCartes.svelte', 'src/ui/screens/PointsFaibles.svelte',
   'src/ui/screens/FicheCarte.svelte', 'src/ui/screens/Erreurs.svelte', 'src/ui/screens/Memo.svelte',
   'src/ui/screens/Apprendre.svelte', 'src/ui/screens/Lecon.svelte', 'src/ui/screens/GramTheme.svelte', 'src/ui/screens/Bientot.svelte',
-  'src/ui/screens/GramSession.svelte']
+  'src/ui/screens/GramSession.svelte',
+  'src/ui/conj/ConjAccueil.svelte', 'src/ui/conj/ConjTemps.svelte', 'src/ui/conj/ConjVerbe.svelte', 'src/ui/conj/ConjVerbes.svelte',
+  'src/ui/conj/PreparerSheet.svelte', 'src/ui/conj/BossIntro.svelte', 'src/ui/conj/BossTemps.svelte']
 
 /** Gabarit d'un fichier Svelte : tout sauf <script> et <style>, commentaires HTML et SVG retirés. */
 function template(src: string): string {

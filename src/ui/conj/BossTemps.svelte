@@ -1,5 +1,6 @@
 <script lang="ts">
   // Boss d'Apprendre par temps (quête, lot 21) : intro puis dialogue de défi, puis la séance de boss (ConjSession).
+  import { t } from '../../i18n'
   import { liveQuery } from 'dexie'
   import { db } from '../../db/db'
   import { apprendreBubbles } from '../../db/quete-data'
@@ -20,7 +21,7 @@
 
   function start() {
     if (!boss) return
-    conjSession.current = { mode: 'boss', title: `Boss : ${boss.name}`, verbIds: [], tenses: boss.tenses, length: BOSS_SIZE, bossId: boss.id }
+    conjSession.current = { mode: 'boss', title: t('conj.boss.titreBossNom', { nom: boss.name }), verbIds: [], tenses: boss.tenses, length: BOSS_SIZE, bossId: boss.id }
     go('apprendre', 'conjugaisons/session')
   }
 </script>
@@ -29,25 +30,25 @@
   <section class="boss">
     <div class="hero">
       <img class="px" src={bossSprite(boss.id)} alt={boss.name} width="104" height="112" />
-      <span class="kicker">Boss d’Apprendre</span>
+      <span class="kicker">{t('conj.boss.kickerApprendre')}</span>
       <h1>{boss.name}</h1>
       <span class="muted center">{boss.topic}</span>
     </div>
     <div class="cj-card facts">
-      <div><span class="muted">Épreuve</span><span class="b">{BOSS_SIZE} formes à taper</span></div>
-      <div><span class="muted">Droit à l'erreur</span><span class="b">{BOSS_HEARTS} erreurs au plus</span></div>
-      <div><span class="muted">Tes cœurs</span><span class="b">une erreur = un cœur</span></div>
-      <div><span class="muted">1re victoire</span><span class="b ocre">{$won ? 'Coffre gagné' : 'Coffre · 40 lei'}</span></div>
+      <div><span class="muted">{t('conj.boss.epreuve')}</span><span class="b">{t('conj.boss.epreuveFormes', { n: BOSS_SIZE })}</span></div>
+      <div><span class="muted">{t('conj.boss.droit')}</span><span class="b">{t('conj.boss.droitN', { n: BOSS_HEARTS })}</span></div>
+      <div><span class="muted">{t('conj.boss.coeurs')}</span><span class="b">{t('conj.boss.uneErreur')}</span></div>
+      <div><span class="muted">{t('conj.boss.premiere')}</span><span class="b ocre">{$won ? t('conj.boss.coffreGagne') : t('conj.boss.coffre')}</span></div>
     </div>
     <div class="grow"></div>
-    <button class="btn block cj-big" onclick={() => (defi = true)}>Affronter {boss.name}</button>
-    <button class="later" onclick={() => go('accueil', 'voyage')}>Plus tard</button>
+    <button class="btn block cj-big" onclick={() => (defi = true)}>{t('conj.boss.affronterNom', { nom: boss.name })}</button>
+    <button class="later" onclick={() => go('accueil', 'voyage')}>{t('conj.boss.plusTard')}</button>
   </section>
   {#if defi}
-    <DefiDialogue bossId={boss.id} name={boss.name} kicker="Boss d’Apprendre" bubbles={apprendreBubbles(boss.id, boss.intro, !!$won)} onstart={start} onskip={() => (defi = false)} />
+    <DefiDialogue bossId={boss.id} name={boss.name} kicker={t('conj.boss.kickerApprendre')} bubbles={apprendreBubbles(boss.id, boss.intro, !!$won)} onstart={start} onskip={() => (defi = false)} />
   {/if}
 {:else}
-  <section class="boss"><p class="muted">Boss inconnu.</p><Cigogne humeur="surprise" taille={96} /></section>
+  <section class="boss"><p class="muted">{t('conj.boss.inconnu')}</p><Cigogne humeur="surprise" taille={96} /></section>
 {/if}
 
 <style>
