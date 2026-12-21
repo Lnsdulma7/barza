@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../../i18n'
   import { tx } from '../../engine/langs'
   import { endFlow } from '../jour/apprendre'
   // G2 · Leçon (maquette validée le 2026-12-09, version pédagogique v0.13) : à voir avant, l'idée,
@@ -25,7 +26,7 @@
     if (!$ctx || !lesson) return ''
     const theme = themeOfLesson(lesson.id)
     const same = $ctx.idx.lessons.filter((l) => themeOfLesson(l.id) === theme)
-    return `${themeTitle(theme)} · leçon ${same.indexOf(lesson) + 1} sur ${same.length} · ${lesson.level}`
+    return t('lecon.position', { theme: themeTitle(theme), n: same.indexOf(lesson) + 1, total: same.length, niveau: lesson.level })
   })
 
   /** Formes du vocabulaire → élément, pour les mots touchables. */
@@ -41,9 +42,9 @@
   let word = $state<{ text: string; item?: CardItem } | null>(null)
   let added = $state(false)
 
-  function tap(t: string) {
+  function tap(w: string) {
     added = false
-    word = { text: t.replace(/[.,!?;:«»"“”]/g, ''), item: lexicon.get(normalize(t)) }
+    word = { text: w.replace(/[.,!?;:«»"“”]/g, ''), item: lexicon.get(normalize(w)) }
   }
 
   async function add() {
@@ -55,7 +56,7 @@
 
 {#snippet listen(text: string)}
   {#if canSpeak()}
-    <button class="listen" aria-label="Écouter" onclick={() => speakRo(text)}>
+    <button class="listen" aria-label={t('commun.ecouter')} onclick={() => speakRo(text)}>
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
     </button>
   {/if}
@@ -63,23 +64,23 @@
 
 {#snippet roLine(text: string)}
   <span lang="ro" class="ro">
-    {#each text.split(' ') as t, i}{#if i}{' '}{/if}<button class="w" onclick={() => tap(t)}>{t}</button>{/each}
+    {#each text.split(' ') as w, i}{#if i}{' '}{/if}<button class="w" onclick={() => tap(w)}>{w}</button>{/each}
   </span>
 {/snippet}
 
 {#if $ctx && !lesson}
-  <p class="muted">Cette leçon n’existe plus. <a href="#/apprendre">Retour</a></p>
+  <p class="muted">{t('lecon.disparue')} <a href="#/apprendre">{t('lecon.retour')}</a></p>
 {:else if lesson}
   <section>
     <div class="head">
-      <a href="#/apprendre/grammaire/theme/{themeOfLesson(lesson.id)}" aria-label="Retour" class="icon">
+      <a href="#/apprendre/grammaire/theme/{themeOfLesson(lesson.id)}" aria-label={t('lecon.retour')} class="icon">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
       </a>
       <div class="grow">
         <span class="muted xs">{position}</span>
         <h1>{tx(lesson.title)}</h1>
       </div>
-      <a href="#/apprendre/grammaire/memo" aria-label="Ouvrir le mémo" class="icon">
+      <a href="#/apprendre/grammaire/memo" aria-label={t('lecon.ouvrirMemo')} class="icon">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--ocre)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
       </a>
     </div>
@@ -87,7 +88,7 @@
 
     {#if lesson.before?.length}
       <p class="before">
-        <span class="muted">À voir avant :</span>
+        <span class="muted">{t('lecon.aVoirAvant')}</span>
         {#each lesson.before as id, i}{#if i}<span class="muted">{' · '}</span>{/if}<a href="#/apprendre/grammaire/lecon/{encodeURIComponent(id)}">{tx($ctx?.idx.lessonById.get(id)?.title) || id}</a>{/each}
       </p>
     {/if}
@@ -99,7 +100,7 @@
     {/if}
 
     {#if lesson.examples?.length}
-      <span class="label">Exemples · touche un mot</span>
+      <span class="label">{t('lecon.exemples')}</span>
       {#each lesson.examples as ex}
         <div class="ex">
           <span class="grow">
@@ -127,18 +128,18 @@
 
     <div class="bottom">
       {#if $ctx?.progress.get(lesson.id)?.state === 'arevoir'}
-        <button class="btn secondary block" onclick={() => go('apprendre', `grammaire/rappel/${encodeURIComponent(lesson.id)}`)}>Rappel du jour · 3 exercices</button>
+        <button class="btn secondary block" onclick={() => go('apprendre', `grammaire/rappel/${encodeURIComponent(lesson.id)}`)}>{t('lecon.rappel')}</button>
       {/if}
       <button class="btn block big braise" onclick={() => go('apprendre', `grammaire/exercices/${encodeURIComponent(lesson.id)}`)}>
-        S’exercer · {lesson.exercises.length} exercices
+        {t('lecon.exercer', { n: lesson.exercises.length })}
       </button>
-      <span class="muted xs center">Voix roumaine standard (synthèse du téléphone)</span>
+      <span class="muted xs center">{t('lecon.voix')}</span>
     </div>
   </section>
 
   {#if word}
     <div class="scrim" role="presentation" onclick={() => (word = null)}></div>
-    <div class="sheet" role="dialog" aria-modal="true" aria-label="Mot">
+    <div class="sheet" role="dialog" aria-modal="true" aria-label={t('lecon.mot')}>
       <div class="handle" aria-hidden="true"></div>
       <div class="wrow">
         <span lang="ro" class="wt">{word.item ? word.item.ro : word.text}</span>
@@ -146,11 +147,11 @@
       </div>
       {#if word.item}
         <span>{word.item.fr}</span>
-        <button class="btn secondary block" disabled={added} onclick={add}>{added ? 'Ajouté aux révisions' : 'Ajouter aux révisions'}</button>
+        <button class="btn secondary block" disabled={added} onclick={add}>{added ? t('lecon.ajoute') : t('lecon.ajouter')}</button>
       {:else}
-        <span class="muted">Ce mot n’est pas encore dans tes packs de vocabulaire.</span>
+        <span class="muted">{t('lecon.pasDansPacks')}</span>
       {/if}
-      <button class="btn block" onclick={() => (word = null)}>Fermer</button>
+      <button class="btn block" onclick={() => (word = null)}>{t('lecon.fermer')}</button>
     </div>
   {/if}
 

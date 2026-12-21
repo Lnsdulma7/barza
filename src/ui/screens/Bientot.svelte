@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../../i18n'
   import Cigogne from '../Cigogne.svelte'
 
   let { titre, contenu, phase }: { titre: string; contenu: string[]; phase: string } = $props()
@@ -8,7 +9,7 @@
   <h1>{titre}</h1>
   <div class="card center">
     <div class="stage"><Cigogne humeur="endormie" taille={96} /></div>
-    <p><strong>Bientôt</strong> · {phase}</p>
+    <p><strong>{t('apprendre.bientot.bientot')}</strong> · {phase}</p>
   </div>
   <ul>
     {#each contenu as c}<li>{c}</li>{/each}

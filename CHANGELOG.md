@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.79.0 — 2026-12-21
+
+Storklang v2, étape 5 : l'onglet Apprendre (accueil, leçon, thème de grammaire) lit ses textes dans le catalogue (rien ne change à l'écran).
+
+- `src/i18n/fr/apprendre.ts` : Apprendre, Lecon, GramTheme, Bientot
+- Restent dans le moteur : raison de la leçon recommandée, titres de thèmes et de boss ; la session de grammaire suit dans la PR d'après
+
 ## 0.78.0 — 2026-12-21
 
 Storklang v2, étape 4 : les écrans des cartes de vocabulaire lisent leurs textes dans le catalogue.
