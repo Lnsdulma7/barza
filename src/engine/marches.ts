@@ -10,6 +10,7 @@ import type { VerbItem } from './content-types'
 import { tx, type Localized } from './langs'
 import { slots, PERSONS, TENSES, TENSE_BY_ID, type TenseId } from './conj'
 import { gradeText, shuffle, type Rng, type Verdict } from './quiz'
+import { msg } from '../i18n/lazy'
 
 export type Phase = 'aide' | 'choix' | 'taper' | 'autre'
 /** Phase de chaque exercice d'une marche, dans l'ordre. */
@@ -158,7 +159,7 @@ function gramGaps(m: GramMarche, rng: Rng): MarcheQ[] {
 // ————— Conjugaison —————
 
 const marcheLabel = (m: Pick<ConjMarche, 'tense' | 'key'>) =>
-  m.key === 'viitorO' ? 'futur avec « o să »' : m.key === 'viitorAm' ? 'futur avec « am să »' : TENSE_BY_ID[m.tense].au
+  m.key === 'viitorO' ? msg('divMoteur.futurOSa') : m.key === 'viitorAm' ? msg('divMoteur.futurAmSa') : TENSE_BY_ID[m.tense].au
 
 const PRONOUN: Record<string, string> = { eu: 'Eu', tu: 'Tu', 'el / ea': 'El / Ea', noi: 'Noi', voi: 'Voi', 'ei / ele': 'Ei / Ele' }
 
@@ -280,7 +281,7 @@ function conjTenseQ(m: ConjMarche, v: VerbItem, i: number, rng: Rng): MarcheQ | 
     key: `${m.id}#a${i}`, phase: 'autre', kind: 'tense',
     fr: `${v.inf} (${v.fr})`, ro: sentence, answer: label, accepted: [label],
     choices: shuffle([label, ...wrong], rng), speak: sentence, solution: label,
-    why: `« ${sentence} » est au ${TENSE_BY_ID[m.tense].au}.`,
+    why: msg('divMoteur.estAu', { phrase: sentence, temps: TENSE_BY_ID[m.tense].au }),
     itemId: v.id, exercise: `conj-marche:${m.tense}`,
   }
 }

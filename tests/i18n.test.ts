@@ -20,6 +20,7 @@ import { DEFI } from '../src/engine/suggestions'
 import { DUEL_TEXT } from '../src/engine/fantome'
 import { ENCOURAGEMENT_MESSAGES, encouragementTag } from '../src/engine/encouragement'
 import { reminderContent } from '../src/engine/reminders'
+import { annonceAchat } from '../src/engine/achat'
 import { BULLES, CADRES, CONFETTIS, CRIS_BOUTIQUE, TENUES, THEME_VARA } from '../src/ui/cosmetiques'
 
 describe('t()', () => {
@@ -160,6 +161,9 @@ describe('catalogues à lecture paresseuse (objets, boutique, accessoires, cosm�
     expect(encouragementTag(1)).toBe('Plus qu’une question')
     expect(encouragementTag(4)).toBe('Plus que 4 questions')
     expect(encouragementTag()).toBe('Presque au bout')
+  })
+  it('l’annonce d’achat garde sa phrase', () => {
+    expect(annonceAchat('Plume', 1250)).toBe('Plume acheté. Solde : 1\u202f250 lei.')
   })
   it('les noms des objets sont ceux d’avant', () => {
     expect(OBJETS['potion-verte'].nom).toBe('Potion')

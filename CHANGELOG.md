@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.114.0 — 2026-12-21
+
+Storklang v2, étape 37 (messages du moteur, 9/n) : les raisons des gains de lei, les consignes du duel (dictée, phrase à trous), les libellés de futur et la phrase d'explication des marches de conjugaison, les titres « Dialogue · … » / « Récit » des histoires (liste de noms selon la langue) et l'annonce d'achat lue par les lecteurs d'écran lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/divMoteur.ts` ; la liste des interlocuteurs d'un dialogue suit la langue d'interface (`Intl.ListFormat`)
+- Volontairement laissés : les messages de contrôle du contenu (développeurs), l'écran de secours de mise à jour (avant le démarrage de l'appli), les libellés de coffres enregistrés en base
+
 ## 0.113.0 — 2026-12-21
 
 Storklang v2, étape 36 (messages du moteur, 8/n) : les raisons des suggestions après la session, les 4 défis d'alliés (catégorie, réplique, bouton), le rappel quotidien (titre et corps de la notification), les messages et étiquettes d'encouragement et les phrases du duel contre le fantôme lisent leurs textes dans le catalogue.

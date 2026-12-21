@@ -1,6 +1,8 @@
 // Achat en boutique (v0.48, choix de Léo le 2026-12-18) : animation « Cumpărat! » et version fête des objets chers.
 // Pur : seuil, règle de fête et durées de l'animation (ms). Le rendu est dans ui/boutique/AchatScene.svelte.
 import type { Objet } from './boutique'
+import { getUiLang } from './langs'
+import { msg } from '../i18n/lazy'
 
 /** Prix catalogue (jamais le prix soldé) à partir duquel un achat fait la fête. */
 export const SEUIL_FETE = 600
@@ -27,5 +29,5 @@ export const REVEAL_AT = TIMELINE.monte + TIMELINE.tampon + TIMELINE.reste + TIM
 
 /** Phrase lue par les lecteurs d'écran (aria-live) après l'achat. */
 export function annonceAchat(nom: string, solde: number): string {
-  return `${nom} acheté. Solde : ${solde.toLocaleString('fr-FR')} lei.`
+  return msg('divMoteur.annonceAchat', { nom, solde: solde.toLocaleString(getUiLang()) })
 }

@@ -7,6 +7,7 @@
 import type { CardItem } from './packs'
 import { acceptedForms, buildQuestion, findCloze, sentenceTiles, shuffle, type Question, type Rng } from './quiz'
 import { dayIndex } from './minijeu'
+import { msg } from '../i18n/lazy'
 
 export const DUEL_QUESTIONS = 5
 /** Fautes permises : la suivante fait perdre le duel. */
@@ -114,7 +115,7 @@ function dictee(item: CardItem, key: string): DuelQuestion | undefined {
   if (!d) return undefined
   return {
     key, kind: 'taper', duel: 'dictee', itemId: item.id,
-    instruction: 'Écoute et écris la phrase', prompt: d.fr, promptLang: 'fr',
+    instruction: msg('divMoteur.duelDictee'), prompt: d.fr, promptLang: 'fr',
     answer: d.ro, accepted: acceptedForms(d.ro), speak: d.ro,
   }
 }
@@ -145,7 +146,7 @@ export function buildDuel(today: CardItem[], seen: CardItem[], pool: CardItem[],
   // 2. Phrase à trous, réponse à taper
   take((it) => !!findCloze(it), (it, key) => {
     const b = buildQuestion(it, 'trous', pool, rng, key)
-    return { ...b, duel: 'trous', instruction: 'Complète la phrase (à taper)' }
+    return { ...b, duel: 'trous', instruction: msg('divMoteur.duelTrous') }
   })
   // 3. Mots dans l'ordre, avec 2 mots en trop
   take((it) => it.examples.some((e) => !e.ro.includes('—') && sentenceTiles(e.ro).length >= 3 && sentenceTiles(e.ro).length <= 9), q('ordre', 2))
