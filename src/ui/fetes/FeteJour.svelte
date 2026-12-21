@@ -234,7 +234,7 @@
               <span class="rt" aria-hidden="true">
                 <span class="stamp"><span><img src={feteIcon(fete.icone)} alt="" /></span></span>
                 <span class="pm">{t('feteJour.poste')}<br />{dayMonth(occ.date).toUpperCase()}<br />{occ.date.getFullYear()}</span>
-                <span class="addr"><span>{t('feteJour.catre')}</span><span>{t('feteJour.acasa')}</span></span>
+                <span class="addr"><span>{t('feteJour.catre', { nom: t('profil.nom') })}</span><span>{t('feteJour.acasa')}</span></span>
               </span>
             </button>
           </div>

@@ -85,7 +85,7 @@ export const feteJour = {
   retourner: 'Retourner la carte',
   salutari: 'Salutări din Moldova!',
   poste: 'CHIȘINĂU',
-  catre: 'Către: Léo',
+  catre: 'Către: {nom}',
   acasa: 'Acasă',
   voirRecto: 'Voir le recto',
   voirVerso: 'Voir le verso',
