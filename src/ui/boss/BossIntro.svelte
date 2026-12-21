@@ -1,5 +1,6 @@
 <script lang="ts">
   // B0 · Intro d'un boss de grammaire (lot 15, VALIDÉ le 2026-12-11).
+  import { t } from '../../i18n'
   import { liveQuery } from 'dexie'
   import { db } from '../../db/db'
   import { bossAchievement, BOSS_LIFE, BOSS_MAX_ERRORS, BOSS_QUESTIONS, GRAM_BOSS_BY_ID } from '../../engine/boss'
@@ -21,32 +22,32 @@
 {#if boss}
 <section class="intro">
   <div class="close">
-    <button class="icon" aria-label="Fermer" onclick={() => history.back()}>
+    <button class="icon" aria-label={t('bossIntro.fermer')} onclick={() => history.back()}>
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
   </div>
   <div class="hero">
     <img class="px" src={bossSprite(boss.id, $won ? 'vaincu' : 'defi')} alt="{boss.name}" width="132" height="141" />
-    <span class="kicker">Boss de {boss.stageName}</span>
+    <span class="kicker">{t('bossIntro.kicker', { etape: boss.stageName })}</span>
     <h1>{boss.title}</h1>
     <span lang="ro" class="muted">„{boss.intro.ro}”</span>
   </div>
   <div class="frise" aria-hidden="true"></div>
   <div class="card facts">
-    <div><span class="muted">Leçons</span><span class="b" lang="ro">{boss.lessonsLabel}</span></div>
-    <div><span class="muted">Épreuve</span><span class="b">{BOSS_QUESTIONS} questions mélangées</span></div>
-    <div><span class="muted">Pour gagner</span><span class="b">{BOSS_LIFE} coups au but (sa vie : {BOSS_LIFE})</span></div>
-    <div><span class="muted">Droit à l’erreur</span><span class="b">{BOSS_MAX_ERRORS} erreurs au plus</span></div>
-    <div><span class="muted">Tes cœurs</span><span class="b row">{#if h}<CoeursLigne count={h.count} size={16} />{/if}<span class="muted thin">une erreur = un cœur</span></span></div>
-    <div class="last"><span class="muted">1re victoire</span><span class="b ocre row"><img class="px" src={objetIcon('coffre')} alt="" width="22" height="22" />{$won ? 'Coffre déjà gagné' : 'Coffre · 40 lei'}</span></div>
+    <div><span class="muted">{t('bossIntro.lecons')}</span><span class="b" lang="ro">{boss.lessonsLabel}</span></div>
+    <div><span class="muted">{t('bossIntro.epreuve')}</span><span class="b">{t('bossIntro.questions', { n: BOSS_QUESTIONS })}</span></div>
+    <div><span class="muted">{t('bossIntro.gagner')}</span><span class="b">{t('bossIntro.coups', { n: BOSS_LIFE })}</span></div>
+    <div><span class="muted">{t('bossIntro.erreur')}</span><span class="b">{t('bossIntro.erreurs', { n: BOSS_MAX_ERRORS })}</span></div>
+    <div><span class="muted">{t('bossIntro.coeurs')}</span><span class="b row">{#if h}<CoeursLigne count={h.count} size={16} />{/if}<span class="muted thin">{t('bossIntro.uneErreur')}</span></span></div>
+    <div class="last"><span class="muted">{t('bossIntro.premiere')}</span><span class="b ocre row"><img class="px" src={objetIcon('coffre')} alt="" width="22" height="22" />{$won ? t('bossIntro.coffreDeja') : t('bossIntro.coffre40')}</span></div>
   </div>
-  <p class="muted note">{$won ? 'Déjà vaincu : chaque nouvelle victoire a 1 chance sur 3 de lâcher un objet bonus (une fois par jour).' : 'Ensuite, chaque victoire a 1 chance sur 3 de lâcher un objet bonus (une fois par jour et par boss).'}</p>
+  <p class="muted note">{$won ? t('bossIntro.noteVaincu') : t('bossIntro.noteNeuf')}</p>
   <div class="grow"></div>
-  <button class="btn block big braise" disabled={!!h && h.count <= 0} onclick={() => (defi = true)}>{h && h.count <= 0 ? 'Il te faut au moins 1 cœur' : `Affronter ${boss.name}`}</button>
-  <button class="later" onclick={() => go('apprendre', `grammaire/lecon/${encodeURIComponent(boss!.lessons[0])}`)}>Revoir les leçons d’abord</button>
+  <button class="btn block big braise" disabled={!!h && h.count <= 0} onclick={() => (defi = true)}>{h && h.count <= 0 ? t('bossIntro.unCoeur') : t('bossIntro.affronter', { nom: boss.name })}</button>
+  <button class="later" onclick={() => go('apprendre', `grammaire/lecon/${encodeURIComponent(boss!.lessons[0])}`)}>{t('bossIntro.revoirD')}</button>
 </section>
 {#if defi}
-  <DefiDialogue bossId={boss.id} name={boss.name} kicker="Boss d’Apprendre · {boss.stageName}" bubbles={apprendreBubbles(boss.id, boss.intro, !!$won)}
+  <DefiDialogue bossId={boss.id} name={boss.name} kicker={t('bossIntro.kickerDefi', { etape: boss.stageName })} bubbles={apprendreBubbles(boss.id, boss.intro, !!$won)}
     onstart={() => go('apprendre', `grammaire/boss/${boss!.id}/combat`)} onskip={() => (defi = false)} />
 {/if}
 {/if}

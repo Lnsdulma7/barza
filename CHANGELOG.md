@@ -1,8 +1,25 @@
 # Changelog
 
-## 0.92.2 — 2026-12-21
+## 0.94.1 — 2026-12-21
 
 Accueil : la scène d'hiver du renard et de Barza sur son nid est retirée de la rotation (demande de Léo) ; en hiver, il reste le feu et l'étang gelé. Fichier `renard.svg` supprimé.
+
+## 0.94.0 — 2026-12-21
+
+Storklang v2, étape 17 : les boss d'Apprendre, les super boss et les cœurs (page « +1 cœur », sac, « Plus de cœurs », quiz de récupération, fin d'exercice) lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/boss.ts` et `src/i18n/fr/coeurs.ts`
+- Aucun écart visible (comparaison avant/après dans le navigateur : sac, intro de boss, super boss, dialogue de défi)
+- Restent dans le moteur : noms et effets des objets, titres des familles d'objets, intitulés d'exercices du quiz de récupération
+- Reste à faire avant une 2e langue : l'accord « Ta/Ton » du nom d'exercice (`PlusDeCoeurs`) et `paused.label`
+
+## 0.93.0 — 2026-12-21
+
+Nouvelle scène d'accueil : l'école des cigognes. En forêt, Barza observe de dos une leçon : le maître promène son bâton sur le tableau à la craie (une cigogne qui livre un bébé dans une cheminée), trois élèves restent les yeux rivés sur le tableau, et Barza se laisse distraire par un papillon rose.
+
+- Rotation : journée (moment « jour ») du printemps (`src/engine/scene-rotation.ts`)
+- Calques WebP + CSS de 12 s comme le feu, les lavandes et la chasse : `src/ui/home/feu3q/ecole.html` et `feu3q/ecole/` (~410 Ko, chargés à l'affichage et gardés dans le cache hors-ligne comme les autres scènes), préfixe `ecl-`
+- Réplique de Barza : « Uite, un fluture! » ; zone tactile et saut au toucher ; réglage « réduire les animations » respecté
 
 ## 0.92.1 — 2026-12-21
 

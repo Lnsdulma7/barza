@@ -66,6 +66,15 @@ describe('rotation des scènes de l’accueil', () => {
     expect(fichierScene('chasse', 'ete', 'soir')).toBe('chasse')
   })
 
+  it('l’école des cigognes : seulement en journée de printemps', () => {
+    expect(scenesValables('printemps', 'jour')).toEqual(['feu', 'etang-pluie', 'ecole'])
+    for (const m of ['aube', 'soir', 'nuit'] as Moment[]) expect(scenesValables('printemps', m)).not.toContain('ecole')
+    for (const s of ['ete', 'automne', 'hiver'] as Saison[]) for (const m of MOMENTS) expect(scenesValables(s, m)).not.toContain('ecole')
+    expect(sceneSuivante('printemps', 'jour', 'etang-pluie')).toBe('ecole')
+    expect(sceneSuivante('printemps', 'jour', 'ecole')).toBe('feu')
+    expect(fichierScene('ecole', 'printemps', 'jour')).toBe('ecole')
+  })
+
   it('les fichiers des variantes suivent le moment', () => {
     expect(fichierScene('feu', 'hiver', 'soir')).toBe('hiver-soir')
     expect(fichierScene('feu', 'ete', 'nuit')).toBe('ete-jour')

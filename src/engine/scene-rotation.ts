@@ -2,11 +2,11 @@
 // À chaque ouverture de l'app, on passe à la scène suivante parmi celles valables pour la saison et le moment
 // de la journée. Tout est calculé hors-ligne (date et heure du téléphone, aucun appel réseau).
 // Pour ajouter une scène : une ligne dans SCENES (saisons et moments où elle apparaît) et, si elle a des variantes,
-// une ligne dans VARIANTES. Le fichier de la scène va dans src/ui/home/scenes-home/ (SVG) ou src/ui/home/feu3q/ (feu, lavandes et chasse, en calques WebP).
+// une ligne dans VARIANTES. Le fichier de la scène va dans src/ui/home/scenes-home/ (SVG) ou src/ui/home/feu3q/ (feu, lavandes, chasse et école, en calques WebP).
 import type { Moment } from './moment'
 import type { Saison } from './saison'
 
-export type SceneId = 'feu' | 'etang-gele' | 'etang-pluie' | 'plage' | 'etang-automne' | 'lavandes' | 'chasse'
+export type SceneId = 'feu' | 'etang-gele' | 'etang-pluie' | 'plage' | 'etang-automne' | 'lavandes' | 'chasse' | 'ecole'
 
 export interface SceneDef {
   id: SceneId
@@ -31,6 +31,8 @@ export const SCENES: SceneDef[] = [
   { id: 'lavandes', saisons: ['ete'], moments: ['jour'] },
   // Chasse des cigognes dans un étang rose au coucher du soleil (calques WebP) : crépuscule du printemps et de l'été.
   { id: 'chasse', saisons: ['printemps', 'ete'], moments: ['soir'] },
+  // École des cigognes en forêt (calques WebP) : leçon au tableau, Barza distrait par un papillon ; journée de printemps.
+  { id: 'ecole', saisons: ['printemps'], moments: ['jour'] },
 ]
 
 /** Fichier de la scène pour un moment donné (sans extension). Une scène sans entrée garde un seul fichier. */
