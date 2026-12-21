@@ -100,7 +100,7 @@
         message = t('reglages.sauvegardeEchec')
         return
       }
-      // Dans l'app Android, on ne sait pas si le fichier a bien été enregistré : second appui demandé.
+      // Dans l'app (Android ou iPhone), on ne sait pas si le fichier a bien été enregistré : second appui demandé.
       if (isNativeApp()) {
         safetyShared = true
         message = t('reglages.sauvegardeVerifier')

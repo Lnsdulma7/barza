@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.123.0 — 2026-12-22
+
+Storklang v7 : l'app s'emballe pour iPhone avec Capacitor (même code ; PWA et app Android inchangées).
+
+- Projet `ios/` (Swift Package Manager, pas de CocoaPods), paquet `app.storklang.ios`, iPhone seulement, portrait, icône et écran de démarrage aux couleurs de l'app
+- Micro déclaré avec un texte d'usage clair (shadowing, enregistrement local) ; fiche de confidentialité Apple (`PrivacyInfo.xcprivacy`) : aucun suivi, aucune donnée collectée ; pas de permission de notification
+- `npm run build:ios` ; CI « Construire l'app iPhone » sur un Mac GitHub (simulateur, sans signature, sans compte Apple, sans secret)
+- Sauvegarde exportée : passe par la feuille de partage d'iOS (« Enregistrer dans Fichiers »)
+- Guide `docs/ios.md` : compte développeur, certificats, TestFlight, fiche de confidentialité, règles de l'App Store (à vérifier sur un iPhone, démarches de Léo)
+
 ## 0.122.0 — 2026-12-22
 
 Storklang v6 : l'app s'emballe pour Android avec Capacitor (même code, la PWA continue de marcher).
