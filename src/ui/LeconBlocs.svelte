@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../i18n'
   import { tx, type Localized } from '../engine/langs'
   // Blocs pédagogiques communs aux leçons de grammaire (G2) et aux fiches de temps (C3) :
   // l'idée, une scène de la vraie vie, la règle pas à pas avec petits tests, à retenir.
@@ -32,7 +33,7 @@
 
 {#snippet listen(text: string)}
   {#if canSpeak()}
-    <button class="listen" aria-label="Écouter" onclick={() => speakRo(text)}>
+    <button class="listen" aria-label={t('leconBlocs.ecouter')} onclick={() => speakRo(text)}>
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
     </button>
   {/if}
@@ -41,7 +42,7 @@
 {#snippet roLine(text: string)}
   <span lang="ro" class="ro">
     {#if onTap}
-      {#each text.split(' ') as t, i}{#if i}{' '}{/if}<button class="w" onclick={() => onTap(t)}>{t}</button>{/each}
+      {#each text.split(' ') as mot, i}{#if i}{' '}{/if}<button class="w" onclick={() => onTap(mot)}>{mot}</button>{/each}
     {:else}{text}{/if}
   </span>
 {/snippet}
@@ -50,13 +51,13 @@
 <div class="blocs" onclick={onTermClick}>
   {#if idea}
     <div class="idea">
-      <span class="label">L’idée</span>
+      <span class="label">{t('leconBlocs.idee')}</span>
       <div class="md">{@html renderMarkdown(tx(idea))}</div>
     </div>
   {/if}
 
   {#if scene}
-    <span class="label">Dans la vraie vie · {tx(scene.where)}</span>
+    <span class="label">{t('leconBlocs.vraieVie', { lieu: tx(scene.where) })}</span>
     <div class="scene">
       {#each scene.lines as l}
         <div class="line">
@@ -72,18 +73,18 @@
   {/if}
 
   {#if steps?.length}
-    <span class="label">Pas à pas</span>
+    <span class="label">{t('leconBlocs.pasAPas')}</span>
     {#each steps as st, i}
       <div class="step">
         <h2><span class="num">{i + 1}</span>{tx(st.title)}</h2>
         <div class="md">{@html renderMarkdown(tx(st.body))}</div>
         {#if st.check}
           <div class="check">
-            <div class="md small"><strong class="q">Petit test :</strong> {@html renderMarkdown(tx(st.check.q))}</div>
+            <div class="md small"><strong class="q">{t('leconBlocs.petitTest')}</strong> {@html renderMarkdown(tx(st.check.q))}</div>
             {#if revealed[i]}
               <div class="md small answer">{@html renderMarkdown(tx(st.check.a))}</div>
             {:else}
-              <button class="btn secondary reveal" onclick={() => (revealed[i] = true)}>Voir la réponse</button>
+              <button class="btn secondary reveal" onclick={() => (revealed[i] = true)}>{t('leconBlocs.voirReponse')}</button>
             {/if}
           </div>
         {/if}
@@ -92,7 +93,7 @@
   {/if}
 
   {#if recap}
-    <span class="label">À retenir</span>
+    <span class="label">{t('leconBlocs.aRetenir')}</span>
     <div class="md recap">{@html renderMarkdown(tx(recap))}</div>
   {/if}
 </div>
@@ -101,7 +102,7 @@
   <div class="scrim" role="presentation" onclick={() => (term = null)}></div>
   <div class="sheet" role="dialog" aria-modal="true" aria-label={tx(term.titre)}>
     <div class="handle" aria-hidden="true"></div>
-    <span class="label">Mot de grammaire</span>
+    <span class="label">{t('leconBlocs.motGrammaire')}</span>
     <span class="wt">{tx(term.titre)}</span>
     <p class="court">{tx(term.court)}</p>
     <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
@@ -112,7 +113,7 @@
         {@render listen(term.exemple.ro)}
       </div>
     {/if}
-    <button class="btn block" onclick={() => (term = null)}>J’ai compris</button>
+    <button class="btn block" onclick={() => (term = null)}>{t('leconBlocs.compris')}</button>
   </div>
 {/if}
 

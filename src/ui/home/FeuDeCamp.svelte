@@ -3,8 +3,10 @@
   // depuis la maquette 3D + astre SVG, boucle CSS de 12 s), champ de lavandes l'été, chasse des cigognes au crépuscule et école des cigognes au printemps (même technique), étang gelé, étang sous la pluie, plage,
   // étang d’automne (SVG à facettes).
   // bulle de dialogue sobre dessous, puis jauge d'XP « fine et lumineuse » (corail, ocre doré à l'objectif).
+  import { t } from '../../i18n'
   import { onMount } from 'svelte'
   import { momentAt, type Moment } from '../../engine/moment'
+  import type { MessageKey } from '../../i18n'
   import { SAISON_BULLE, saisonAt, saisonKey, type Saison } from '../../engine/saison'
   import { fichierScene, type SceneId } from '../../engine/scene-rotation'
   import { cri } from '../sfx'
@@ -37,22 +39,22 @@
     return { id: force ?? sceneCourante(s, m, nouvelle), s, m }
   }
 
-  const LABEL_SAISON: Record<Saison, string> = {
-    printemps: 'au printemps',
-    ete: 'en été',
-    automne: 'en automne, sous les feuilles qui tombent',
-    hiver: 'en hiver, sous la neige',
+  const LABEL_SAISON: Record<Saison, MessageKey> = {
+    printemps: 'feuDeCamp.saisonPrintemps',
+    ete: 'feuDeCamp.saisonEte',
+    automne: 'feuDeCamp.saisonAutomne',
+    hiver: 'feuDeCamp.saisonHiver',
   }
-  const LABEL_MOMENT: Record<Moment, string> = { aube: 'à l’aube', jour: 'en plein jour', soir: 'au crépuscule', nuit: 'la nuit' }
-  const LABEL: Record<SceneId, string> = {
-    feu: 'Barza près du feu',
-    'etang-gele': 'Barza au bord de l’étang gelé, avec un cygne pris dans la glace',
-    'etang-pluie': 'Barza au bord de l’étang, sous la pluie',
-    plage: 'Barza sur la plage, avec un crabe et des coquillages',
-    'etang-automne': 'Barza au bord de l’étang en automne, avec des feuilles sur l’eau et un canard',
-    lavandes: 'Barza dans un champ de lavandes, avec un papillon',
-    chasse: 'Barza au milieu des cigognes qui pêchent dans un étang rose, au coucher du soleil',
-    ecole: 'Barza observe une leçon à l’école des cigognes, en forêt, distrait par un papillon',
+  const LABEL_MOMENT: Record<Moment, MessageKey> = { aube: 'feuDeCamp.momentAube', jour: 'feuDeCamp.momentJour', soir: 'feuDeCamp.momentSoir', nuit: 'feuDeCamp.momentNuit' }
+  const LABEL: Record<SceneId, MessageKey> = {
+    feu: 'feuDeCamp.sceneFeu',
+    'etang-gele': 'feuDeCamp.sceneEtangGele',
+    'etang-pluie': 'feuDeCamp.sceneEtangPluie',
+    plage: 'feuDeCamp.scenePlage',
+    'etang-automne': 'feuDeCamp.sceneEtangAutomne',
+    lavandes: 'feuDeCamp.sceneLavandes',
+    chasse: 'feuDeCamp.sceneChasse',
+    ecole: 'feuDeCamp.sceneEcole',
   }
   /** Zone tactile de Barza (en % de la scène) : gauche, haut, largeur, hauteur. */
   const ZONE: Record<SceneId, [number, number, number, number]> = {
@@ -96,7 +98,7 @@
 
   onMount(() => {
     // Le moment de la journée change (aube, jour, soir, nuit) : on ne remplace la scène que si elle n'est plus valable.
-    const t = setInterval(() => {
+    const tick = setInterval(() => {
       const c = choisir()
       if (c.id !== choix.id || fichierScene(c.id, c.s, c.m) !== fichierScene(choix.id, choix.s, choix.m)) choix = c
     }, 60_000)
@@ -107,7 +109,7 @@
       else if (cache && Date.now() - cache >= ABSENCE_MS) { choix = choisir(true); cache = 0 }
     }
     document.addEventListener('visibilitychange', vis)
-    return () => { clearInterval(t); document.removeEventListener('visibilitychange', vis) }
+    return () => { clearInterval(tick); document.removeEventListener('visibilitychange', vis) }
   })
 
   // Nouvelle saison : Barza l'annonce à la première ouverture de la saison (une fête du jour passe avant).
@@ -130,22 +132,18 @@
   let html = $derived(svg)
 
   // Toucher Barza : elle saute, claque du bec (cri) et répond dans la bulle quelques secondes.
-  const COMMUNES: string[][] = [
-    ['Mă gâdili!', 'Tu me chatouilles !'],
-    ['Au!', 'Aïe, pas si fort !'],
-    ['Încă o frază?', 'Encore une phrase ?'],
-  ]
-  const PROPRE: Record<SceneId, string[]> = {
-    feu: ['Ce bine e lângă foc!', 'Qu’on est bien près du feu !'],
-    'etang-gele': ['Gheața e tare!', 'La glace est solide !'],
-    'etang-pluie': ['Ce frumos plouă!', 'Qu’il pleut joliment !'],
-    plage: ['Ce cald e nisipul!', 'Que le sable est chaud !'],
-    'etang-automne': ['Câte frunze!', 'Que de feuilles !'],
-    lavandes: ['Ce bine miroase levănțica!', 'Que la lavande sent bon !'],
-    chasse: ['Ce frumos apune soarele!', 'Que le coucher de soleil est beau !'],
-    ecole: ['Uite, un fluture!', 'Regarde, un papillon !'],
+  const paire = (cle: string): string[] => [t(`feuReactions.${cle}.ro` as MessageKey), t(`feuReactions.${cle}.fr` as MessageKey)]
+  const PROPRE: Record<SceneId, string> = {
+    feu: 'feu',
+    'etang-gele': 'etangGele',
+    'etang-pluie': 'etangPluie',
+    plage: 'plage',
+    'etang-automne': 'etangAutomne',
+    lavandes: 'lavandes',
+    chasse: 'chasse',
+    ecole: 'ecole',
   }
-  let REACTIONS = $derived([...COMMUNES, PROPRE[choix.id]])
+  let REACTIONS = $derived([paire('gadili'), paire('au'), paire('fraza'), paire(PROPRE[choix.id])])
   let poke = $state(false)
   let reaction = $state<string[] | null>(null)
   let last = -1
@@ -170,21 +168,21 @@
   let done = $derived(reached || (goal > 0 && today >= goal))
 </script>
 
-<div class="scenes" role="group" aria-label="{LABEL[choix.id]}, {LABEL_MOMENT[choix.m]}, {LABEL_SAISON[choix.s]}">
+<div class="scenes" role="group" aria-label={t('feuDeCamp.aria', { scene: t(LABEL[choix.id]), moment: t(LABEL_MOMENT[choix.m]), saison: t(LABEL_SAISON[choix.s]) })}>
   <div class="scn" class:poke use:endormir={{ defilement: true }}>
     <div class="art" aria-hidden="true">{@html html}</div>
-    <button class="hit" style="left:{ZONE[choix.id][0]}%;top:{ZONE[choix.id][1]}%;width:{ZONE[choix.id][2]}%;height:{ZONE[choix.id][3]}%" aria-label="Barza. Touche-la pour qu’elle réagisse." onclick={touch}></button>
+    <button class="hit" style="left:{ZONE[choix.id][0]}%;top:{ZONE[choix.id][1]}%;width:{ZONE[choix.id][2]}%;height:{ZONE[choix.id][3]}%" aria-label={t('feuDeCamp.touche')} onclick={touch}></button>
   </div>
   <div class="rpg" class:bulle-papier={$lookLive.bulle === 'papier'} class:bulle-brodee={$lookLive.bulle === 'brodee'} class:bulle-bois={$lookLive.bulle === 'bois'}>
     <p aria-live="polite"><b lang="ro">{said[0]}</b> {said[1]}</p>
   </div>
   <div class="xpbox" class:done style="--p:{pct}%">
     <div class="top">
-      <div class="num"><b>{Math.round(today)}</b><span>/ {goal} XP</span></div>
-      {#if done}<span class="chip">Objectif atteint ✓</span>{/if}
+      <div class="num"><b>{Math.round(today)}</b><span>{t('feuDeCamp.surXp', { goal })}</span></div>
+      {#if done}<span class="chip">{t('feuDeCamp.objectifAtteint')}</span>{/if}
     </div>
-    <div class="trk" role="progressbar" aria-valuemin="0" aria-valuemax={goal} aria-valuenow={Math.round(today)} aria-label="XP du jour"><div class="gf"></div></div>
-    <div class="foot">{done ? 'Tes prochains succès comptent quand même dans ta progression.' : streakText}</div>
+    <div class="trk" role="progressbar" aria-valuemin="0" aria-valuemax={goal} aria-valuenow={Math.round(today)} aria-label={t('feuDeCamp.xpDuJour')}><div class="gf"></div></div>
+    <div class="foot">{done ? t('feuDeCamp.pied') : streakText}</div>
   </div>
 </div>
 

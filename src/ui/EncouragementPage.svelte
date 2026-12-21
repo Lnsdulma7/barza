@@ -3,6 +3,7 @@
   // « toutes les animations en origami », choisie par Léo le 2026-12-18) : Barza fonce vers l'écran, « HAI ! » éclate avec un éclair,
   // une onde et une secousse, des rayons tournent derrière, la piste d'arrivée se remplit. Son « Claque et élan » (v0.27).
   // Jamais de gain, jamais de reproche. Elle reste jusqu'à ce qu'on touche l'écran ou « On continue ! ».
+  import { t } from '../i18n'
   import { onMount } from 'svelte'
   import Cigogne from './Cigogne.svelte'
   import { feedback } from './sfx'
@@ -21,14 +22,14 @@
 
   onMount(() => {
     // Le son part avec l'apparition ; les réglages « Sons » et « Vibrations » du Profil sont respectés par feedback().
-    const t = setTimeout(() => void feedback('encouragement'), 120)
+    const tSon = setTimeout(() => void feedback('encouragement'), 120)
     // Le « HAI ! » éclate quand Barza arrive : éclair blanc, onde de choc, secousse.
-    const t2 = still ? undefined : setTimeout(() => {
+    const tHai = still ? undefined : setTimeout(() => {
       slam = true; flash = true; shake = true
       setTimeout(() => (flash = false), 320)
       setTimeout(() => (shake = false), 420)
     }, 450)
-    return () => { clearTimeout(t); clearTimeout(t2) }
+    return () => { clearTimeout(tSon); clearTimeout(tHai) }
   })
   function onKey(e: KeyboardEvent) {
     if (e.key === 'Escape' || e.key === 'Enter') { e.preventDefault(); onclose() }
@@ -45,13 +46,13 @@
   {#if slam && !still}<div class="shock" aria-hidden="true"></div>{/if}
   <span class="tag">{encouragementTag(reste)}</span>
   <div class="bz"><Cigogne humeur="hourra" taille={230} /></div>
-  <div class="hai" class:on={slam} lang="ro" aria-hidden="true">HAI!</div>
+  <div class="hai" class:on={slam} lang="ro" aria-hidden="true">{t('encouragement.hai')}</div>
   <div class="say">
     <div class="ro" id="enc-ro" lang="ro">{msg.ro}</div>
     <div class="fr">{msg.fr}</div>
     <div class="track" aria-hidden="true"><i class="tf"></i><b class="fin"></b></div>
   </div>
-  <button class="btn go" onclick={(e) => { e.stopPropagation(); onclose() }}>On continue !</button>
+  <button class="btn go" onclick={(e) => { e.stopPropagation(); onclose() }}>{t('encouragement.continuer')}</button>
 </div>
 
 <style>
