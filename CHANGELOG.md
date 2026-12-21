@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.103.0 — 2026-12-21
+
+Storklang v2, étape 26 : la salle des trophées (étagère de l'accueil, vitrine, fiche d'un trophée, montée de palier) et les pages de défi d'allié lisent leurs textes dans le catalogue.
+
+- `src/i18n/fr/trophees.ts`
+- Vitrine, fiche d'un trophée et étagère comparées dans le navigateur : textes identiques à l'ancien
+- Les noms de trophées, familles, paliers, défis et raisons restent au moteur (PR « messages du moteur ») ; la date de la vitrine suit la langue de l'interface
+
 ## 0.102.0 — 2026-12-21
 
 Storklang v2, étape 25 : le dégel de la série, le fil des 7 jours et le calendrier de série lisent leurs textes dans le catalogue.

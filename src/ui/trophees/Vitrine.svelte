@@ -1,6 +1,7 @@
 <script lang="ts">
   // Salle des trophées (v0.47, #/accueil/trophees) : la vitrine par famille, et la fiche d'un trophée
   // (médaille qu'on incline du doigt, paliers avec ce qu'il manque). Rien ne s'y gagne : c'est un tableau d'honneur.
+  import { t } from '../../i18n'
   import SubHead from '../progress/SubHead.svelte'
   import { mesure, palier, TROPHEES } from '../../db/trophees-data'
   import { CAT_FR, PALIER_FR, type Palier, type TropheeCat, type TropheeDef } from '../../engine/trophees'
@@ -8,6 +9,7 @@
   import Medaille from './Medaille.svelte'
   import Planche from './Planche.svelte'
   import { tropheesLive } from './store'
+  import { localeOf } from '../../i18n/helpers'
 
   const st = tropheesLive()
   const CATS: TropheeCat[] = ['super', 'boss', 'jeu', 'bonus', 'spe']
@@ -18,8 +20,8 @@
 
   let open = $state<TropheeDef>()
   let tilt = $state('')
-  const fmt = (day?: string) => day ? new Date(`${day}T12:00:00`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' }).replace('.', '') : ''
-  const unit = (d: TropheeDef, n: number) => d.mesure ?? (n > 1 ? 'victoires' : 'victoire')
+  const fmt = (day?: string) => day ? new Date(`${day}T12:00:00`).toLocaleDateString(localeOf(), { day: 'numeric', month: 'short' }).replace('.', '') : ''
+  const qty = (d: TropheeDef, n: number) => (d.mesure ? `${n} ${d.mesure}` : t('vitrine.victoires', { n }))
   function move(e: PointerEvent) {
     if (reducedMotion()) return
     const r = (e.currentTarget as HTMLElement).getBoundingClientRect()
@@ -27,8 +29,8 @@
     tilt = `rotateY(${(x * 34).toFixed(1)}deg) rotateX(${(-y * 26).toFixed(1)}deg)`
   }
   function sub(d: TropheeDef) {
-    if (d.cat === 'super') return `Super boss de ${d.ville}`
-    return ({ boss: 'Boss et mini boss', jeu: 'Jeu du jour', bonus: 'Jeu bonus', spe: 'Trophée spécial' } as const)[d.cat]
+    if (d.cat === 'super') return t('vitrine.superBoss', { ville: d.ville ?? '' })
+    return ({ boss: t('vitrine.boss'), jeu: t('vitrine.jeu'), bonus: t('vitrine.bonus'), spe: t('vitrine.spe') } as const)[d.cat]
   }
   function onkey(e: KeyboardEvent) { if (e.key === 'Escape') open = undefined }
 </script>
@@ -36,9 +38,9 @@
 <svelte:window onkeydown={onkey} />
 
 <section class="vit">
-  <SubHead title="Salle des trophées" back="#/accueil" />
+  <SubHead title={t('vitrine.titre')} back="#/accueil" />
   <div class="hero">
-    <span><b class="tot">{total}</b> <span class="sur">sur {BASE.length}</span><span class="lb">trophées gagnés</span></span>
+    <span><b class="tot">{total}</b> <span class="sur">{t('vitrine.sur', { n: BASE.length })}</span><span class="lb">{t('vitrine.gagnes')}</span></span>
     <span class="tiers">
       {#each counts as c, k}<span><i class="dot p{3 - k}"></i><b>{c}</b><small>{PALIER_FR[3 - k]}</small></span>{/each}
     </span>
@@ -52,7 +54,7 @@
       <div class="grid">
         {#each list as d (d.id)}
           <div class="cell">
-            <button class="tr" onclick={() => { open = d; tilt = '' }} aria-label="{d.nom}, {PALIER_FR[p(d)]}"><Medaille def={d} palier={p(d)} taille={84} /></button>
+            <button class="tr" onclick={() => { open = d; tilt = '' }} aria-label={t('vitrine.cellAria', { nom: d.nom, palier: PALIER_FR[p(d)] })}><Medaille def={d} palier={p(d)} taille={84} /></button>
             <Planche />
             <span class="nm" class:off={!p(d)}>{d.nom}</span>
           </div>
@@ -76,7 +78,7 @@
       <h3>{d.nom}</h3>
       <p class="rk">{PALIER_FR[pa]} <span class="muted">· {sub(d)}</span></p>
       <p class="info muted">
-        {#if d.cat === 'spe'}{d.aide}{:else if n}{n} {unit(d, n)}{rec?.p ? ' · dont sans faute' : ''} · première le {fmt(rec?.first)}{:else}Pas encore gagné{/if}
+        {#if d.cat === 'spe'}{d.aide}{:else if n}{rec?.p ? t('vitrine.infoParfait', { qty: qty(d, n), date: fmt(rec?.first) }) : t('vitrine.info', { qty: qty(d, n), date: fmt(rec?.first) })}{:else}{t('vitrine.pasGagne')}{/if}
       </p>
       <div class="ladder">
         {#each [1, 2, 3] as k}
@@ -84,13 +86,13 @@
           {@const ok = pa >= k}
           <div class="step" class:ok>
             <i class="dot p{k}"></i><b>{PALIER_FR[k]}</b>
-            <span>{d.id === 'nid' ? 'Retrouver Cocostârc' : `${s} ${unit(d, s)}`}{k === 3 && d.parfait ? ' dont 1 sans faute' : ''}</span>
-            <span class="stt">{ok ? 'obtenu ✓' : k === pa + 1 ? (n >= s ? 'manque le sans faute' : `${n} / ${s}`) : ''}</span>
+            <span>{d.id === 'nid' ? t('vitrine.retrouver') : qty(d, s)}{k === 3 && d.parfait ? ` ${t('vitrine.dontUn')}` : ''}</span>
+            <span class="stt">{ok ? t('vitrine.obtenu') : k === pa + 1 ? (n >= s ? t('vitrine.manqueParfait') : `${n} / ${s}`) : ''}</span>
           </div>
         {/each}
       </div>
-      <p class="muted s13">Une victoire comptée par jour. Une défaite ne fait jamais perdre de palier.</p>
-      <button class="btn block" onclick={() => (open = undefined)}>Fermer</button>
+      <p class="muted s13">{t('vitrine.regle')}</p>
+      <button class="btn block" onclick={() => (open = undefined)}>{t('vitrine.fermer')}</button>
     </div>
   </div>
 {/if}

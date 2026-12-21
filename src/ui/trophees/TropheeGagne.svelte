@@ -2,6 +2,7 @@
   // Montée de palier sur l'écran de victoire (v0.47) : la médaille se replie et revient dans le nouveau métal,
   // éclats de papier, Verre chantant (une note par palier). Jamais pendant le combat. Animations réduites :
   // le métal change directement, sans bascule ni éclats.
+  import { t } from '../../i18n'
   import { onMount } from 'svelte'
   import type { TropheeUp } from '../../db/trophees-data'
   import { PALIER_FR, type Palier } from '../../engine/trophees'
@@ -37,7 +38,7 @@
       }, rm ? 0 : 360)
     }, rm ? 0 : 700)
   })
-  const titre = (u: TropheeUp) => (u.avant === 0 ? 'Nouveau trophée !' : `Trophée en ${PALIER_FR[u.apres].toLowerCase()} !`)
+  const titre = (u: TropheeUp) => (u.avant === 0 ? t('tropheeGagne.nouveau') : t('tropheeGagne.enPalier', { palier: PALIER_FR[u.apres].toLowerCase() }))
 </script>
 
 {#if list[0]}
@@ -47,9 +48,9 @@
     <span class="t">
       <span class="label">{titre(u)}</span>
       <b>{u.def.nom}</b>
-      <span class="muted s13">{PALIER_FR[u.apres]} · {u.n} {u.def.mesure ?? (u.n > 1 ? 'victoires' : 'victoire')}</span>
+      <span class="muted s13">{PALIER_FR[u.apres]} · {u.def.mesure ? `${u.n} ${u.def.mesure}` : t('tropheeGagne.victoires', { n: u.n })}</span>
       {#each list.slice(1) as o}
-        <span class="muted s13">Aussi : {o.def.nom}, {PALIER_FR[o.apres].toLowerCase()}</span>
+        <span class="muted s13">{t('tropheeGagne.aussi', { nom: o.def.nom, palier: PALIER_FR[o.apres].toLowerCase() })}</span>
       {/each}
     </span>
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>

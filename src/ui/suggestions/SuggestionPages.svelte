@@ -2,6 +2,7 @@
   // Pages de suggestion après la session du jour (v0.45, choix de Léo le 2026-12-18 : « Défi d'allié »). Un allié lance un défi sur un point faible
   // des 7 derniers jours (grammaire, conjugaison, quiz ou oral). 3 pages au plus par jour, une par catégorie, enchaînées après chaque exercice
   // proposé ; « Plus tard » arrête les suggestions pour la journée. Elles passent après les pages cœur (voir ui/coeurs/CoeurPages.svelte).
+  import { t } from '../../i18n'
   import { untrack } from 'svelte'
   import { route } from '../router.svelte'
   import { onboarding } from '../onboarding/state.svelte'
@@ -106,20 +107,20 @@
 
 {#if page}
   {@const d = DEFI[page.signal.cat]}
-  <div class="sug" role="dialog" aria-modal="true" aria-label="Défi du jour : {d.cat}" bind:this={box} tabindex="-1"
+  <div class="sug" role="dialog" aria-modal="true" aria-label={t('suggestionPages.aria', { cat: d.cat })} bind:this={box} tabindex="-1"
     style="background:linear-gradient(170deg,{d.couleur[1]},{d.couleur[0]})" onkeydown={(e) => { if (e.key === 'Escape') plusTard() }}>
-    <div class="top"><span class="ribbon">DÉFI DU JOUR</span><span class="emb" aria-hidden="true">{@html page.embleme}</span></div>
+    <div class="top"><span class="ribbon">{t('suggestionPages.ruban')}</span><span class="emb" aria-hidden="true">{@html page.embleme}</span></div>
     <div class="grow g1"></div>
     <div class="bubble"><div class="r" lang="ro">{d.ro}</div><div class="f">{d.fr}</div></div>
     <img class="ally" src={allySprite(d.ally, 'content')} alt="" width="170" height="191" />
-    <div class="txt"><div class="who">{d.name} te lance un défi · {d.cat}</div><div class="why">Pourquoi : {page.signal.why}</div></div>
+    <div class="txt"><div class="who">{t('suggestionPages.qui', { nom: d.name, cat: d.cat })}</div><div class="why">{t('suggestionPages.pourquoi', { why: page.signal.why })}</div></div>
     <div class="grow"></div>
     <div class="btns">
-      <button class="relever braise" data-fx="aucun" style="color:{d.couleur[0]}" onclick={relever}>Relever le défi</button>
-      <button class="later" onclick={plusTard}>Plus tard</button>
+      <button class="relever braise" data-fx="aucun" style="color:{d.couleur[0]}" onclick={relever}>{t('suggestionPages.relever')}</button>
+      <button class="later" onclick={plusTard}>{t('suggestionPages.plusTard')}</button>
     </div>
     {#if page.sur > 1}
-      <div class="pos" role="img" aria-label="Suggestion {page.rang} sur {page.sur}">{#each Array(page.sur) as _, j}<i class:on={j === page.rang - 1}></i>{/each}</div>
+      <div class="pos" role="img" aria-label={t('suggestionPages.position', { rang: page.rang, sur: page.sur })}>{#each Array(page.sur) as _, j}<i class:on={j === page.rang - 1}></i>{/each}</div>
     {/if}
   </div>
 {/if}
