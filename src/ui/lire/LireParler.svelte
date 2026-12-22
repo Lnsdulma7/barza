@@ -52,7 +52,12 @@
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
       </a>
     {/each}
-    {#each [['jeuxRole', 'bol'], ['journal', 'carnet'], ['culture', 'sac']] as [k, ic]}
+    <a class="tile live" href="#/lire/journal">
+      <span class="ico"><img src={iconUrl('carnet')} alt="" width="30" height="30" /></span>
+      <span class="col"><span class="tt">{t('lireParler.tuiles.journal.titre')}</span><span class="muted s13">{t('lireParler.tuiles.journal.sous')}</span></span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+    </a>
+    {#each [['jeuxRole', 'bol'], ['culture', 'sac']] as [k, ic]}
       <div class="tile off" aria-disabled="true">
         <span class="ico"><img src={iconUrl(ic as 'bol')} alt="" width="30" height="30" /></span>
         <span class="col"><span class="tt">{t(`lireParler.tuiles.${k}.titre` as MessageKey)} <span class="soon">{t('lireParler.bientot')}</span></span><span class="muted s13">{t(`lireParler.tuiles.${k}.sous` as MessageKey)}</span></span>

@@ -22,7 +22,7 @@ export const lireParler = {
   bientot: 'bientôt',
   tuiles: {
     jeuxRole: { titre: 'Jeux de rôle', sous: 'Choisis ta réplique' },
-    journal: { titre: 'Journal', sous: 'Écris, puis corrige avec Claude' },
+    journal: { titre: 'Journal', sous: 'Écris, puis corrige avec l’IA' },
     culture: { titre: 'Culture', sous: 'Traditions, famille, cuisine' },
   },
 } as const

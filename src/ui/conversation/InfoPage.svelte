@@ -4,7 +4,7 @@
   import { allySprite } from '../voyage/assets'
   import { t } from '../../i18n'
   let { ally, mood = 'content', title, text, soft = '', cta, ctaGhost = '', link = '', onlink, onquit, onconfirm, onghost }: {
-    ally: AllyId; mood?: 'content' | 'parle' | 'pensif'; title: string; text: string; soft?: string
+    ally: AllyId; mood?: 'content' | 'parle' | 'pensif' | 'surpris'; title: string; text: string; soft?: string
     cta: string; ctaGhost?: string; link?: string; onlink?: () => void; onquit: () => void; onconfirm: () => void; onghost?: () => void
   } = $props()
 </script>

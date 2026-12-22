@@ -21,7 +21,7 @@ export const lireParler = {
   bientot: 'soon',
   tuiles: {
     jeuxRole: { titre: 'Role plays', sous: 'Choose your line' },
-    journal: { titre: 'Journal', sous: 'Write, then correct with Claude' },
+    journal: { titre: 'Journal', sous: 'Write, then correct with AI' },
     culture: { titre: 'Culture', sous: 'Traditions, family, food' },
   },
 }
