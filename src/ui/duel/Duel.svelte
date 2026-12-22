@@ -20,6 +20,8 @@
   import Cigogne from '../Cigogne.svelte'
   import { objetIcon } from '../coeurs/store'
   import Leu from '../lei/Leu.svelte'
+  import { eclatPourTon } from '../../engine/verdict-fx'
+  import { eclatVerdict } from '../fx/verdict'
 
   let round = $state(0)
   let boss = $state<{ id: string; name: string }>()
@@ -209,7 +211,7 @@
 
     <div class="grow"></div>
     {#if verdict}
-      <div class="feedback {verdict}" role="status">
+      <div class="feedback {verdict}" role="status" use:eclatVerdict={eclatPourTon(verdict)}>
         <span class="v-title">{verdict === 'juste' ? t('duel.touche') : verdict === 'presque' ? t('duel.touchePresque') : faults > DUEL_FAULTS ? t('duel.deuxiemeFaute') : t('duel.faute')}</span>
         {#if verdict !== 'juste'}<span class="s14">{t('duel.reponse')} <b lang="ro">{q.answer}</b></span>{/if}
         <button class="btn block big" onclick={next}>{faults > DUEL_FAULTS || i + 1 >= qs.length ? t('duel.voirFin') : t('duel.continuer')}</button>

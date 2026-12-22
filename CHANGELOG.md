@@ -1,12 +1,20 @@
 # Changelog
 
-## 0.141.0 — 2026-12-22
+## 0.142.0 — 2026-12-22
 
 Storklang v9 : trois nouveaux packs d'anglais A1.
 
 - **Famille** (45 mots et expressions, leçon « have », 8 exercices), **Nourriture et boissons** (52, leçon « like / want / I'd like », 6 exercices), **Nombres, jours et heure** (56, leçon « at / on / in » et l'heure, 6 exercices) : 150 mots et expressions de plus
 - Passés par les contrôles automatiques (orthographe, typographie, fuite de la réponse, grammaire LanguageTool, fréquence), l'aller-retour de traduction et une relecture indépendante (non native) : 14 corrections appliquées (habitude « on Mondays », « douze heures », anglais américain signalé, réponses acceptées, glosses)
 - Le contrôle de grammaire ignore les explications françaises qui citent de l'anglais (faux positifs)
+
+## 0.141.0 — 2026-12-22
+
+Éclat de papier sur le bandeau de verdict « juste » (choix de Léo).
+
+- Le bandeau de retour arrive d'un coup et laisse échapper une gerbe d'éclats de papier par son bord haut, dans le vert de la bonne réponse
+- Uniquement sur un « juste » simple : rien sur presque juste, faux, abandon, ni sur « excellent », qui lance déjà ses confettis
+- Rien non plus si « réduire les animations » est actif ; partout ailleurs le bandeau garde son arrivée d'origine
 
 ## 0.140.0 — 2026-12-22
 
