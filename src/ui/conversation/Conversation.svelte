@@ -191,7 +191,7 @@
   <InfoPage ally="bunica" title={t('conversation.introuvable')} text="" cta={t('conversation.revue.retour')} onquit={quit} onconfirm={quit} />
 {:else if phase === 'consent'}
   <InfoPage ally={conv.ally} mood="parle" title={t('conversation.consentement.titre', { nom })} text={t('conversation.consentement.texte', { nom })} soft={t('conversation.consentement.doux')}
-    cta={t('conversation.consentement.accepter')} ctaGhost={t('conversation.consentement.plusTard')} onquit={quit} onconfirm={accept} onghost={() => begin('guide')} />
+    link={t('confidentialite.lien')} onlink={() => go('profil', 'confidentialite')} cta={t('conversation.consentement.accepter')} ctaGhost={t('conversation.consentement.plusTard')} onquit={quit} onconfirm={accept} onghost={() => begin('guide')} />
 {:else if phase === 'reseau'}
   <InfoPage ally={conv.ally} title={t('conversation.reseau.titre')} text={t('conversation.reseau.texte', { nom })} soft={t('conversation.reseau.suite')}
     cta={t('conversation.reseau.cta', { nom })} ctaGhost={t('conversation.quitter')} onquit={quit} onconfirm={() => begin('guide')} />

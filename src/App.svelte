@@ -23,6 +23,7 @@
   import FicheCarte from './ui/screens/FicheCarte.svelte'
   import Stats from './ui/screens/Stats.svelte'
   import Reglages from './ui/screens/Reglages.svelte'
+  import Confidentialite from './ui/screens/Confidentialite.svelte'
   import Cecr from './ui/screens/Cecr.svelte'
   import Erreurs from './ui/screens/Erreurs.svelte'
   import Apprendre from './ui/screens/Apprendre.svelte'
@@ -273,6 +274,8 @@
     <Vestiaire />
   {:else if route.sub === 'reglages'}
     <Reglages />
+  {:else if route.sub === 'confidentialite'}
+    <Confidentialite />
   {:else if route.sub.startsWith('carnet/')}
     <Allie allyId={route.sub.slice(7)} />
   {:else}

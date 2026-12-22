@@ -3,9 +3,9 @@
   import type { AllyId } from '../../engine/journey'
   import { allySprite } from '../voyage/assets'
   import { t } from '../../i18n'
-  let { ally, mood = 'content', title, text, soft = '', cta, ctaGhost = '', onquit, onconfirm, onghost }: {
+  let { ally, mood = 'content', title, text, soft = '', cta, ctaGhost = '', link = '', onlink, onquit, onconfirm, onghost }: {
     ally: AllyId; mood?: 'content' | 'parle' | 'pensif'; title: string; text: string; soft?: string
-    cta: string; ctaGhost?: string; onquit: () => void; onconfirm: () => void; onghost?: () => void
+    cta: string; ctaGhost?: string; link?: string; onlink?: () => void; onquit: () => void; onconfirm: () => void; onghost?: () => void
   } = $props()
 </script>
 
@@ -18,6 +18,7 @@
     <h1>{title}</h1>
     <p class="lead">{text}</p>
     {#if soft}<p class="soft">{soft}</p>{/if}
+    {#if link}<button class="link" onclick={onlink}>{link}</button>{/if}
   </div>
   <div class="foot">
     <button class="btn block" onclick={onconfirm}>{cta}</button>
@@ -33,5 +34,6 @@
   h1 { margin: 12px 0 0; font-size: 26px; }
   .lead { margin: 8px 0 0; font-size: 18px; line-height: 1.5; font-weight: 500; }
   .soft { margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: var(--text-2); }
+  .link { background: none; border: 0; padding: 8px; min-height: 44px; font: inherit; font-size: 15px; font-weight: 600; color: var(--text); text-decoration: underline; cursor: pointer; }
   .foot { display: flex; flex-direction: column; gap: 10px; }
 </style>

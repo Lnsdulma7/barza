@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.126.0 — 2026-12-22
+
+Storklang v8 : page Confidentialité.
+
+- Nouvelle page (Profil > Réglages et page de consentement de la conversation libre) : ce qui reste sur le téléphone, ce qui part vers l'IA, version de test
+- Le texte ne promet que ce qui est vrai aujourd'hui (IA simulée) : à revoir quand le vrai serveur sera branché (`docs/conversation-ia.md`)
+
 ## 0.125.0 — 2026-12-22
 
 Combats de boss : le boss porte maintenant trois écus d'acier au bout de sa barre de vie, et les « erreurs permises » disparaissent.
