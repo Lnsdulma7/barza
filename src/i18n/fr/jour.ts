@@ -215,7 +215,7 @@ export const explication = {
   fermer: 'Fermer l’explication',
   pourquoiIci: 'Pourquoi ici',
   piege: 'Le piège',
-  vraieVie: 'Dans la vraie vie',
+  phrases: 'Des phrases entières',
   retourExercice: 'Revenir à l’exercice',
   titreDefaut: 'L’explication',
 } as const

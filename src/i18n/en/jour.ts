@@ -214,7 +214,7 @@ export const explication = {
   fermer: 'Close the explanation',
   pourquoiIci: 'Why here',
   piege: 'The trap',
-  vraieVie: 'In real life',
+  phrases: 'Whole sentences',
   retourExercice: 'Back to the exercise',
   titreDefaut: 'The explanation',
 }

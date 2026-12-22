@@ -113,6 +113,8 @@
   let explicationTitre = $derived(tx(m?.title) || t('explication.titreDefaut'))
   /** Bonne réponse à montrer (encadré de verdict et rappel de la feuille). */
   let attendu = $derived(q ? (q.solution ?? fill(q.ro, q.answer)) : '')
+  /** Réponse donnée remise dans la phrase, pour qu'elle se compare à `attendu` (revue UX/UI). */
+  let donne = $derived(q && given ? fill(q.ro, given.split('|').join(' ')) : '')
   let explicationExemples = $derived(
     isConj
       ? (fiche?.exemples ?? []).map((e) => ({ text: e.ro, fr: e.fr }))
@@ -346,7 +348,7 @@
     {#if verdict}
       <div class="feedback {title?.tone ?? verdict}" role="status" use:eclatVerdict={eclatPourTon(title?.tone ?? verdict)}>
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
-        {#if verdict === 'faux' && given}<div class="pair"><span class="muted small">{t('marche.taReponse')}</span><span lang="ro" class="strike">{given.split('|').join(' · ')}</span></div>{/if}
+        {#if verdict === 'faux' && given}<div class="pair"><span class="grow"><span class="muted small">{t('marche.taReponse')}</span><span lang="ro" class="strike">{donne}</span></span></div>{/if}
         <div class="pair"><span class="grow"><span class="muted small">{verdict === 'juste' ? t('marche.reponse') : t('marche.reponseAttendue')}</span><span lang="ro" class="bold">{attendu}</span></span>
           {#if canSpeak()}<button class="listen" aria-label={t('commun.ecouter')} onclick={() => speakTarget(q!.speak)}><SonIcone size={22} /></button>{/if}
         </div>
@@ -408,7 +410,7 @@
       recap={isConj ? fiche?.retenir : lesson?.body}
       pitfall={isConj ? undefined : lesson?.pitfall}
       examples={explicationExemples}
-      given={verdict === 'faux' ? given.split('|').join(' · ') : ''}
+      given={verdict === 'faux' ? donne : ''}
       expected={attendu}
       onclose={closeExplication}
     />
@@ -480,7 +482,7 @@
   .actions { display: flex; flex-direction: column; gap: 6px; }
   .combo:empty { display: none; }
   .dunno { background: none; border: 0; color: var(--text-2); font-size: 14px; min-height: 40px; cursor: pointer; text-decoration: underline; }
-  .pair { display: flex; align-items: center; gap: 10px; }
+  .pair { display: flex; align-items: center; gap: 10px; min-width: 0; }
   .strike { text-decoration: line-through; }
   .tip { margin: 0; }
   .listen { width: 44px; height: 44px; border-radius: 999px; background: var(--surface-2); border: 0; cursor: pointer; }
@@ -492,10 +494,10 @@
     margin-top: 12px; padding: 13px 14px; border-radius: 14px; cursor: pointer;
     color: var(--v-tx, var(--text));
     background: color-mix(in srgb, currentColor 9%, transparent);
-    border: 2px solid color-mix(in srgb, currentColor 55%, transparent);
+    border: 2px solid color-mix(in srgb, currentColor 75%, transparent);
     font-family: var(--font-title); font-size: 15px; font-weight: 700;
   }
-  .split { height: 1px; background: color-mix(in srgb, var(--text) 14%, transparent); margin: 14px -4px 2px; }
+  .split { height: 1px; background: color-mix(in srgb, var(--v-tx, var(--text)) 22%, transparent); margin: 14px -4px 2px; }
   /* Le score du premier coup passe devant l'XP (revue UX/UI du 2026-12-22) : c'est le seul chiffre qui parle d'apprentissage. */
   .score { font-size: 15px; font-weight: 700; color: var(--text); }
   .small { font-size: 13px; }
