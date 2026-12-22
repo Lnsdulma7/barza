@@ -15,7 +15,7 @@ Référence du format des fichiers de `content/`. Il rend le contenu capable d'a
 7. **Variante régionale** : `region: { code: "md", note: { "fr": "…" } }` (l'ancien `md`).
 8. **Codes de grammaire** (`pos`, `gender`, `group`, temps de `forms`) : restent des codes, jamais affichés tels quels.
 9. **Russe** : accent tonique par l'accent aigu combinant (U+0301), retiré pour comparer une réponse tapée ; `translit` facultatif ; `aspect` (`perf`/`imperf`) et `pair` pour les verbes ; cas en balises `gram:`.
-10. **IDs** : inchangés pour le roumain ; pour une autre langue apprise, préfixe de langue (`es.voc.familia.suegro`), contrôlé automatiquement.
+10. **IDs** : inchangés pour le roumain ; pour une autre langue apprise, la langue suit le préfixe de type (`voc.es.familia.suegro`, `exp.en.salutations.hello`), contrôlé automatiquement.
 11. **Contrôles par langue** (`npm run check:content`) : chaque texte a sa version dans `lang` et dans chaque langue de `sources` ; règles propres (roumain : ș/ț à virgule ; russe : lettres cyrilliques ; espagnol : ¿ ¡ ; allemand : ß, trémas…).
 12. **Conversion** : les scripts sont idempotents, un test vérifie que chaque texte d'origine se retrouve à l'identique à sa nouvelle place, et un pack importé au format 1 est converti à la lecture.
 

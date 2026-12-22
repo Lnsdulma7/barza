@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.130.0 — 2026-12-22
+
+Storklang v9 (3/4) : pack anglais « Salutations » (A1), pas encore visible dans l'app.
+
+- 52 mots et expressions, 1 leçon (« to be » au présent), 6 exercices ; relu par un relecteur indépendant (jamais présenté comme natif), corrections faites
+- Les IDs des autres langues suivent le préfixe de type : `voc.en.salutations.hello`
+- Embarqué mais invisible tant que la langue apprise est le roumain (sélecteur : étape 4) ; à valider mot par mot par Léo
+
 ## 0.129.0 — 2026-12-22
 
 Storklang v9 (2/4) : tout ce qui se révise vient des packs de la langue apprise.

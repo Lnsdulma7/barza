@@ -71,3 +71,13 @@ describe('validation du contenu', () => {
     expect(checkPacks([p]).map((x) => x.message).join()).toMatch(/aucun chemin/)
   })
 })
+
+describe('pack anglais « Salutations »', () => {
+  const en = JSON.parse(readFileSync('content/packs/en.core.a1.salutations.json', 'utf8')) as Pack
+  it('passe les contrôles et porte une leçon avec ses exercices', () => {
+    expect(checkPacks([en])).toEqual([])
+    const lesson = en.items.find((i) => i.type === 'lesson')
+    expect(lesson?.type === 'lesson' && lesson.exercises.length).toBe(6)
+    expect(en.items.filter((i) => i.type === 'vocab' || i.type === 'phrase').length).toBeGreaterThanOrEqual(50)
+  })
+})
