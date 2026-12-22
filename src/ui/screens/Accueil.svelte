@@ -35,7 +35,7 @@
   import { cheminLive } from '../jour/store'
   import { db } from '../../db/db'
   import { startApprendre } from '../jour/apprendre'
-  import { JOUR_DUE_MAX, JOUR_NEW } from '../../engine/jour'
+  import { planMinutes } from '../../engine/minutes'
   import { onDestroy, onMount, tick } from 'svelte'
   import { inventoryLive } from '../objets/session.svelte'
   import { drink, syncChests } from '../../db/objets-data'
@@ -108,7 +108,8 @@
     h2 = false
   }
   function feteDuel() { feteFin = false; go('accueil', 'duel') }
-  let jourSub = $derived(counts.due ? t('accueil.jour.motsARevoir', { n: Math.min(counts.due, JOUR_DUE_MAX), nouveaux: JOUR_NEW }) : t('accueil.jour.nouveauxMots', { nouveaux: JOUR_NEW }))
+  let jourPlan = $derived(planMinutes($xp?.minutes ?? 10))
+  let jourSub = $derived(counts.due ? t('accueil.jour.motsARevoir', { n: Math.min(counts.due, jourPlan.due), nouveaux: jourPlan.fresh }) : t('accueil.jour.nouveauxMots', { nouveaux: jourPlan.fresh }))
   let today = $derived($xp?.today ?? 0)
   let goal = $derived($xp?.goal ?? 400)
   let streakMin = $derived($xp?.streakMin ?? 200)

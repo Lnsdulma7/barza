@@ -1,19 +1,28 @@
 # Changelog
 
-## 0.149.0 — 2026-12-22
+## 0.150.0 — 2026-12-22
 
 Storklang v9 : trois packs d'anglais A2 de plus.
 
 - **Voyage et tourisme** (leçon « could », demandes polies), **Émotions et sentiments** (leçon « because / so »), **Démarches et administration** (leçon « have to ») : 150 éléments, 18 exercices. Anglais A2 = 8 packs, ≈ 405 éléments
 - Mêmes contrôles : orthographe, grammaire, fréquence, aller-retour de traduction, relecture indépendante (non native, une dizaine de corrections appliquées : « fill out », « check », présent continu pour les projets, vouvoiement au guichet), anglais américain
 
-## 0.148.0 — 2026-12-22
+## 0.149.0 — 2026-12-22
 
 Storklang v9 : retouches du monde anglais.
 
 - Pages de défi d'allié après la session : Nan Peggy, Dev, Olly et Rosie parlent anglais (la Bunica et ses amis restent pour le roumain)
 - Carnet du profil : l'icône est Nan Peggy en anglais
 - Voyage : le sous-titre de l'étape est tronqué proprement au lieu de passer sous le premier nœud
+## 0.148.0 — 2026-12-22
+
+Objectif du jour en minutes : la logique (aucun nouvel écran).
+
+- Nouveau réglage « minutes par jour » (5, 10, 15, 20) dans le profil, avec l'historique des changements : un changement s'applique **le lendemain** (sauf le tout premier choix), donc la session et le seuil de série d'un jour ne bougent jamais en cours de journée. Sans réglage, les minutes se déduisent de l'ancien objectif (200/400/600/900 XP = 5/10/15/20 min) : rien à migrer, rien n'est perdu
+- Répartition du budget (environ, durées estimées 25 s par carte, 40 s par exercice) : 5 min = 3 cartes, 3 mots, 3 exercices ; 10 min = 8, 4, 6 ; 15 min = 14, 5, 10 ; 20 min = 18, 5, 15 ; compréhension et répliques à dire en plus. La session du jour et le sous-titre de l'accueil suivent ce budget
+- Le temps actif d'un jour est déduit de l'historique (révisions et tentatives, pauses de plus de 90 s écartées) : rien de plus stocké
+- La série se valide à la **moitié du temps prévu** à partir du 23 décembre 2026. Avant cette date elle reste calculée sur l'XP, donc aucune série existante n'est cassée. L'XP devient un score interne
+- Pas encore branchés (en attente des maquettes validées) : écran de réglage, jauge d'avancement de l'accueil, pages de célébration (encore déclenchées par l'XP)
 
 ## 0.147.0 — 2026-12-22
 
