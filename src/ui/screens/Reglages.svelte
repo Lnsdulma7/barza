@@ -156,7 +156,7 @@
   <h2>{t('convReglages.titre')}</h2>
   <div class="card group">
     <Switch label={t('convReglages.ia')} checked={s.aiConsent === true} disabled={s.aiConsent !== true} onchange={(e) => save({ aiConsent: e.currentTarget.checked })} />
-    <p class="muted note">{t('convReglages.iaAide')}</p>
+    <p class="muted note">{t('convReglages.iaAide')} <a href="#/profil/confidentialite">{t('confidentialite.lien')}</a></p>
     <Switch label={t('convReglages.sim')} checked={s.aiSim === true} onchange={(e) => save({ aiSim: e.currentTarget.checked })} />
     <p class="muted note">{t('convReglages.simAide')}</p>
   </div>

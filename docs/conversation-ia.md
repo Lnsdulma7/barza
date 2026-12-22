@@ -6,3 +6,4 @@
 - Un vrai serveur devra : garder la clé du modèle, appliquer le plafond, ne transmettre aucun identifiant (le texte de consentement l'affirme), et ne pas compter un message non parti.
 - Une conversation écourtée par le plafond n'enregistre pas de « meilleure note ».
 - Contenu : `content/conversations/*.json`, validé par `npm run check:content`.
+- Page Confidentialité (`src/ui/screens/Confidentialite.svelte`, catalogues `confidentialite`) : à relire quand le vrai serveur d'IA sera branché (retirer « Version de test »).
