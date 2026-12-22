@@ -41,3 +41,17 @@ describe('phrases de la langue apprise', () => {
     setUiLang('fr'); expect(pair('bulleQuiz', 'Un petit quiz ?')).toEqual(['A quick quiz?', 'Un petit quiz ?'])
   })
 })
+
+describe('nom de la langue apprise dans les consignes', () => {
+  afterEach(() => { setTargetLang('ro'); setUiLang('fr') })
+  it('{cible} suit la langue apprise, dans la langue de l\'interface', () => {
+    setTargetLang('ro'); setUiLang('fr'); expect(t('quizTypes.consigneTaper')).toBe('Traduis en roumain')
+    setTargetLang('en'); expect(t('quizTypes.consigneTaper')).toBe('Traduis en anglais')
+    setUiLang('en'); expect(t('quizTypes.consigneTaper')).toBe('Translate into English')
+  })
+  it('seul le roumain affiche la barre de diacritiques roumains', async () => {
+    const { SPECIAL_LETTERS } = await import('../src/engine/langs')
+    expect(SPECIAL_LETTERS.ro).toContain('ș')
+    expect(SPECIAL_LETTERS.en).toBeUndefined()
+  })
+})
