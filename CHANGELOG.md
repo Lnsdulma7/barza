@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.138.0 — 2026-12-22
+
+Un seul test de niveau, adaptatif.
+
+- **Test de niveau** : plus de choix entre test rapide et test complet (retiré après un benchmark des concurrents — aucun ne fait poser ce choix). Un seul test : il pose toujours le cœur (12 questions, une par niveau et par bloc), puis continue sur les 16 questions restantes seulement si le profil est avancé ou ambigu et pas un sans-faute ; sinon il s'arrête là. Lien « Je débute » toujours disponible.
+
 ## 0.137.0 — 2026-12-22
 
 Choix de langue, difficulté de l'objectif, curseur de série.
