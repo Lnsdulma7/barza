@@ -75,7 +75,7 @@ export const superBossIntro = {
   titre: 'Super boss · {nom}',
 }
 
-/** Boss health bar: three steel plates at the end of the bar, then the health (v0.124.0). */
+/** Boss health bar: three steel plates at the end of the bar, then the health (v0.125.0). */
 export const bossVie = {
   vulnerable: 'Vulnerable · {n}',
   aria: 'Health of {nom}: {n} of {total}, plates included',

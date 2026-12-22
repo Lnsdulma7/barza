@@ -76,7 +76,7 @@ export const superBossIntro = {
   titre: 'Super boss · {nom}',
 } as const
 
-/** Barre de vie du boss : trois écus d'acier au bout de la barre, puis la vie (v0.124.0). */
+/** Barre de vie du boss : trois écus d'acier au bout de la barre, puis la vie (v0.125.0). */
 export const bossVie = {
   vulnerable: 'Vulnérable · {n}',
   aria: 'Vie de {nom} : {n} sur {total}, écus compris',

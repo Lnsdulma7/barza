@@ -86,3 +86,18 @@ if (glossErrs.length) {
   process.exit(1)
 }
 console.log(`✓ glossaire valide : ${Object.keys(GLOSSARY).length} termes.`)
+
+// Conversations guidées (Storklang v8) : 10 tours, une réponse juste/presque/faux par tour, virgules roumaines, ponctuation.
+import { validateConversations, type ConversationsFile } from '../src/engine/conversation.ts'
+const convFiles = readdirSync('content/conversations').filter((f) => f.endsWith('.json'))
+let convCount = 0
+for (const f of convFiles) {
+  const file: ConversationsFile = JSON.parse(readFileSync(join('content/conversations', f), 'utf8'))
+  const errs = validateConversations(file)
+  if (errs.length) {
+    for (const e of errs) console.error(`✗ [conversations/${f}] ${e}`)
+    process.exit(1)
+  }
+  convCount += file.conversations.length
+}
+console.log(`✓ ${convCount} conversation(s) valide(s).`)

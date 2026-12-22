@@ -1,0 +1,326 @@
+{
+ "$comment": "Conversation guidée (Storklang v8). Une seule réponse juste par tour ; « presque » = compréhensible mais fautive, avec la forme correcte et une note ; « faux » = ne répond pas. Voir src/engine/conversation.ts.",
+ "conversations": [
+  {
+   "id": "conv.bunica.visite",
+   "ally": "bunica",
+   "level": "A2",
+   "title": {
+    "fr": "Chez Bunica",
+    "en": "At Bunica's"
+   },
+   "turns": [
+    {
+     "say": {
+      "ro": "Bună, puiule! Ce mai faci?",
+      "fr": "Bonjour, mon petit ! Comment vas-tu ?",
+      "en": "Hello, little one! How are you?"
+     },
+     "choices": [
+      {
+       "ro": "Bine, mulțumesc! Dar tu?",
+       "quality": "juste"
+      },
+      {
+       "ro": "Sunt bun, mulțumesc!",
+       "quality": "presque",
+       "fix": "Sunt bine, mulțumesc!",
+       "note": {
+        "fr": "« Bine » (bien) dit comment on va. « Bun » veut dire « bon » : on le dit d'une chose ou d'une personne.",
+        "en": "“Bine” (well) says how you are. “Bun” means “good”: it describes a thing or a person."
+       }
+      },
+      {
+       "ro": "La revedere, bunico!",
+       "quality": "faux",
+       "fix": "Bine, mulțumesc! Dar tu?",
+       "note": {
+        "fr": "« La revedere » se dit en partant. Ici, Bunica demande comment tu vas.",
+        "en": "“La revedere” is said when leaving. Here, Bunica is asking how you are."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Ți-e foame? Am făcut plăcinte!",
+      "fr": "Tu as faim ? J'ai fait des plăcinte !",
+      "en": "Are you hungry? I made plăcinte!"
+     },
+     "choices": [
+      {
+       "ro": "Da, mi-e foame! Mulțumesc!",
+       "quality": "juste"
+      },
+      {
+       "ro": "Da, sunt foame!",
+       "quality": "presque",
+       "fix": "Da, mi-e foame!",
+       "note": {
+        "fr": "Pour la faim, la soif ou le froid, on dit « mi-e » suivi du nom.",
+        "en": "For hunger, thirst or cold, you say “mi-e” followed by the noun."
+       }
+      },
+      {
+       "ro": "Ieri am fost la piață.",
+       "quality": "faux",
+       "fix": "Da, mi-e foame! Mulțumesc!",
+       "note": {
+        "fr": "Bunica demande si tu as faim. « Ieri am fost la piață » veut dire « hier, je suis allé au marché ».",
+        "en": "Bunica asks if you are hungry. “Ieri am fost la piață” means “yesterday I went to the market”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Cu ce le vrei, cu brânză sau cu varză?",
+      "fr": "Tu les veux à quoi, au fromage ou au chou ?",
+      "en": "What filling do you want, cheese or cabbage?"
+     },
+     "choices": [
+      {
+       "ro": "Cu brânză, te rog!",
+       "quality": "juste"
+      },
+      {
+       "ro": "La brânză, te rog!",
+       "quality": "presque",
+       "fix": "Cu brânză, te rog!",
+       "note": {
+        "fr": "« Avec » se dit « cu » : « cu brânză » (au fromage).",
+        "en": "“With” is “cu”: “cu brânză” (with cheese)."
+       }
+      },
+      {
+       "ro": "Sunt acasă de două zile.",
+       "quality": "faux",
+       "fix": "Cu brânză, te rog!",
+       "note": {
+        "fr": "Bunica te propose un choix de garniture. Ta phrase veut dire « je suis chez moi depuis deux jours ».",
+        "en": "Bunica offers a choice of filling. Your sentence means “I have been at home for two days”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Vrei și un pahar de lapte?",
+      "fr": "Tu veux aussi un verre de lait ?",
+      "en": "Do you also want a glass of milk?"
+     },
+     "choices": [
+      {
+       "ro": "Da, vreau, mulțumesc!",
+       "quality": "juste"
+      },
+      {
+       "ro": "Da, vrei, mulțumesc!",
+       "quality": "presque",
+       "fix": "Da, vreau, mulțumesc!",
+       "note": {
+        "fr": "Tu parles de toi : « vreau » (je veux). « Vrei » veut dire « tu veux ».",
+        "en": "You are talking about yourself: “vreau” (I want). “Vrei” means “you want”."
+       }
+      },
+      {
+       "ro": "Bună seara, bunico!",
+       "quality": "faux",
+       "fix": "Da, vreau, mulțumesc!",
+       "note": {
+        "fr": "« Bună seara » est un bonjour du soir. Bunica te demande si tu veux du lait.",
+        "en": "“Bună seara” is an evening greeting. Bunica is asking if you want milk."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Cât stai la noi, puiule?",
+      "fr": "Combien de temps restes-tu chez nous, mon petit ?",
+      "en": "How long are you staying with us, little one?"
+     },
+     "choices": [
+      {
+       "ro": "Stau două zile.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Stau doi zile.",
+       "quality": "presque",
+       "fix": "Stau două zile.",
+       "note": {
+        "fr": "« Zi » est un nom féminin : on dit « două zile ». « Doi » s'emploie avec le masculin.",
+        "en": "“Zi” is a feminine noun: you say “două zile”. “Doi” goes with masculine nouns."
+       }
+      },
+      {
+       "ro": "Mulțumesc, nu mai vreau.",
+       "quality": "faux",
+       "fix": "Stau două zile.",
+       "note": {
+        "fr": "Bunica demande combien de temps tu restes. Ta phrase veut dire « merci, je n'en veux plus ».",
+        "en": "Bunica asks how long you are staying. Your sentence means “thank you, I don't want any more”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Cum a fost drumul de la Chișinău?",
+      "fr": "Comment était le trajet depuis Chișinău ?",
+      "en": "How was the trip from Chișinău?"
+     },
+     "choices": [
+      {
+       "ro": "A fost lung, dar frumos.",
+       "quality": "juste"
+      },
+      {
+       "ro": "A fost lungă, dar frumos.",
+       "quality": "presque",
+       "fix": "A fost lung, dar frumos.",
+       "note": {
+        "fr": "« Drum » est masculin : on dit « lung ». « Lungă » va avec un nom féminin.",
+        "en": "“Drum” is masculine: you say “lung”. “Lungă” goes with a feminine noun."
+       }
+      },
+      {
+       "ro": "Am mâncat două plăcinte.",
+       "quality": "faux",
+       "fix": "A fost lung, dar frumos.",
+       "note": {
+        "fr": "Bunica demande comment était le trajet. Ta phrase veut dire « j'ai mangé deux plăcinte ».",
+        "en": "Bunica asks how the trip was. Your sentence means “I ate two plăcinte”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Te-ai odihnit puțin?",
+      "fr": "Tu t'es un peu reposé ?",
+      "en": "Did you rest a little?"
+     },
+     "choices": [
+      {
+       "ro": "Da, m-am odihnit puțin.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Da, am odihnit puțin.",
+       "quality": "presque",
+       "fix": "Da, m-am odihnit puțin.",
+       "note": {
+        "fr": "« Se odihni » est réfléchi : au passé composé, on ajoute « m- » : « m-am odihnit ».",
+        "en": "“A se odihni” is reflexive: in the past tense you add “m-”: “m-am odihnit”."
+       }
+      },
+      {
+       "ro": "Bunica este în bucătărie.",
+       "quality": "faux",
+       "fix": "Da, m-am odihnit puțin.",
+       "note": {
+        "fr": "Bunica demande si tu t'es reposé. Ta phrase veut dire « Bunica est dans la cuisine ».",
+        "en": "Bunica asks if you rested. Your sentence means “Bunica is in the kitchen”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Mă ajuți în bucătărie?",
+      "fr": "Tu m'aides dans la cuisine ?",
+      "en": "Will you help me in the kitchen?"
+     },
+     "choices": [
+      {
+       "ro": "Cu plăcere! Ce trebuie să fac?",
+       "quality": "juste"
+      },
+      {
+       "ro": "Cu plăcere! Ce trebuie să face?",
+       "quality": "presque",
+       "fix": "Cu plăcere! Ce trebuie să fac?",
+       "note": {
+        "fr": "Après « să », le verbe se conjugue : « să fac » (que je fasse).",
+        "en": "After “să”, the verb is conjugated: “să fac” (that I do)."
+       }
+      },
+      {
+       "ro": "Foarte bine, mulțumesc!",
+       "quality": "faux",
+       "fix": "Cu plăcere! Ce trebuie să fac?",
+       "note": {
+        "fr": "Bunica te demande de l'aide. « Foarte bine, mulțumesc » ne répond pas à sa question.",
+        "en": "Bunica asks for your help. “Foarte bine, mulțumesc” does not answer her question."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Speli tu merele?",
+      "fr": "Tu laves les pommes ?",
+      "en": "Will you wash the apples?"
+     },
+     "choices": [
+      {
+       "ro": "Da, le spăl acum.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Da, le spălez acum.",
+       "quality": "presque",
+       "fix": "Da, le spăl acum.",
+       "note": {
+        "fr": "Le verbe « a spăla » fait « eu spăl » : il n'y a pas de -ez.",
+        "en": "The verb “a spăla” gives “eu spăl”: there is no -ez."
+       }
+      },
+      {
+       "ro": "Da, mi-e foame!",
+       "quality": "faux",
+       "fix": "Da, le spăl acum.",
+       "note": {
+        "fr": "Bunica te demande de laver les pommes. « Mi-e foame » veut dire « j'ai faim ».",
+        "en": "Bunica asks you to wash the apples. “Mi-e foame” means “I am hungry”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Ești un copil bun! Mâine mergem la piață?",
+      "fr": "Tu es un bon enfant ! Demain, on va au marché ?",
+      "en": "You are a good child! Shall we go to the market tomorrow?"
+     },
+     "choices": [
+      {
+       "ro": "Da, mergem împreună!",
+       "quality": "juste"
+      },
+      {
+       "ro": "Da, mergi împreună!",
+       "quality": "presque",
+       "fix": "Da, mergem împreună!",
+       "note": {
+        "fr": "Avec « nous », on dit « mergem » (nous allons). « Mergi » veut dire « tu vas ».",
+        "en": "With “we”, you say “mergem” (we go). “Mergi” means “you go”."
+       }
+      },
+      {
+       "ro": "Bună dimineața, bunico!",
+       "quality": "faux",
+       "fix": "Da, mergem împreună!",
+       "note": {
+        "fr": "Bunica te propose d'aller au marché demain. « Bună dimineața » est un bonjour du matin.",
+        "en": "Bunica suggests going to the market tomorrow. “Bună dimineața” is a morning greeting."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

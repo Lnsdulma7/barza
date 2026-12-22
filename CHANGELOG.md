@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.124.0 — 2026-12-22
+## 0.125.0 — 2026-12-22
 
 Combats de boss : le boss porte maintenant trois écus d'acier au bout de sa barre de vie, et les « erreurs permises » disparaissent.
 
@@ -10,6 +10,16 @@ Combats de boss : le boss porte maintenant trois écus d'acier au bout de sa bar
 - Même règle pour les boss de grammaire, les super boss et les boss de conjugaison (qui ont maintenant leur carte avec barre de vie) ; jusqu'à 20 questions, le combat s'arrête dès que le boss tombe
 - Écu animé (bris en deux moitiés, vibration), son de métal, vibration du téléphone ; sans animation quand « Réduire les animations » est actif
 - À la victoire, l'écran ne rappelle plus le nombre de cœurs restants
+
+## 0.124.0 — 2026-12-22
+
+Storklang v8 : conversation avec Bunica, en deux modes (IA simulée pour l'instant, aucun serveur ni service payant).
+
+- « Chez Bunica » : 10 échanges dans un seul fil. Mode guidé (3 réponses à choisir, hors ligne, toujours disponible) et mode libre (réponses écrites jugées par l'IA, consentement, plafond de 10 échanges par jour, repli sur le guidé hors ligne ou au plafond)
+- Page de fin avec la roue animée, « Revoir mes erreurs », liste des erreurs corrigées
+- Réglages : désactiver l'IA ; interrupteur de test « IA simulée » (à retirer avant la publication)
+- Sauvegarde : champs ajoutés sans migration, présents dans l'export JSON
+- Limites : saisie au clavier seulement (pas de dictée), correction du Journal non faite, pas de page de confidentialité
 
 ## 0.123.0 — 2026-12-21
 
