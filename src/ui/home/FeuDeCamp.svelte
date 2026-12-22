@@ -15,6 +15,7 @@
   import { ABSENCE_MS, sceneCourante } from './sceneChoice'
   import './feu3q/feu3q.css'
 
+  import { streakMinXp } from '../../engine/xp'
   let { today, goal, reached, bubble, streakText, festive = false }: { today: number; goal: number; reached: boolean; bubble: string[]; streakText: string; festive?: boolean } = $props()
 
   // Rotation des scènes (demande de Léo du 2026-12-21) : une nouvelle scène à chaque ouverture de l'app, parmi celles
@@ -165,6 +166,8 @@
   let said = $derived(reaction ?? (saisonNeuve && !festive ? SAISON_BULLE[saisonAt()] : bubble))
 
   let pct = $derived(Math.max(0, Math.min(100, goal > 0 ? (today / goal) * 100 : 0)))
+  let pinPct = $derived(goal > 0 ? Math.min(100, (streakMinXp(goal) / goal) * 100) : 50)
+  let serieOk = $derived(goal > 0 && today >= streakMinXp(goal))
   let done = $derived(reached || (goal > 0 && today >= goal))
 </script>
 
@@ -181,8 +184,11 @@
       <div class="num"><b>{Math.round(today)}</b><span>{t('feuDeCamp.surXp', { goal })}</span></div>
       {#if done}<span class="chip">{t('feuDeCamp.objectifAtteint')}</span>{/if}
     </div>
-    <div class="trk" role="progressbar" aria-valuemin="0" aria-valuemax={goal} aria-valuenow={Math.round(today)} aria-label={t('feuDeCamp.xpDuJour')}><div class="gf"></div></div>
-    <div class="foot">{done ? t('feuDeCamp.pied') : streakText}</div>
+    <div class="trk" role="progressbar" aria-valuemin="0" aria-valuemax={goal} aria-valuenow={Math.round(today)} aria-label={t('feuDeCamp.xpDuJour')}><div class="gf"></div>
+      <span class="pin" class:ok={serieOk} class:gold={done} style="left:{pinPct}%" role="img" aria-label={streakText}>
+        <svg viewBox="0 0 20 24" aria-hidden="true"><path d="M10 1c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-4 3-7 1 1 2 2 2 3 1-2 1-5 1-8z" /><path class="core" d="M10 13c1 2 3 3 3 5a3 3 0 0 1-6 0c0-2 2-3 3-5z" /></svg>
+      </span>
+    </div>
   </div>
 </div>
 
@@ -223,7 +229,15 @@
   .gf::before { content: ''; position: absolute; left: 6px; right: 6px; top: 1px; height: 2px; border-radius: 2px; background: #ffffff55; }
   .gf::after { content: ''; position: absolute; top: 0; bottom: 0; width: 40px; left: -50px; background: linear-gradient(100deg, transparent, #ffffff55, transparent); animation: gsheen 3.2s ease-in-out infinite 1s; }
   .done .gf { background: linear-gradient(90deg, #c98d3a, #e9b872 60%, #ffdd9a); box-shadow: 0 0 18px #e9b87299; }
-  .foot { font: 500 11px var(--font-text); color: var(--text-2); margin-top: 5px; }
+  /* Curseur de la série (moitié de l'objectif) : gris avant, rouge-orangé quand la série est validée, doré uni à l'objectif atteint. Sans texte. */
+  .pin { position: absolute; top: 50%; width: 26px; height: 26px; margin: -13px 0 0 -13px; border-radius: 50%; display: grid; place-items: center; background: color-mix(in srgb, var(--text) 6%, var(--bg)); border: 2px solid color-mix(in srgb, var(--text) 24%, transparent); box-sizing: border-box; transition: border-color .4s, background .4s; }
+  .pin svg { width: 12px; height: 14px; fill: color-mix(in srgb, var(--text) 24%, transparent); transition: fill .4s; }
+  .pin .core { fill: color-mix(in srgb, var(--text) 12%, transparent); }
+  .pin.ok { border-color: #ef6a5c; background: color-mix(in srgb, #ef6a5c 16%, var(--bg)); }
+  .pin.ok svg { fill: #e8584a; }
+  .pin.ok .core { fill: #ff9d7e; }
+  .pin.gold { border-color: #d9a03f; background: color-mix(in srgb, #d9a03f 20%, var(--bg)); }
+  .pin.gold svg, .pin.gold .core { fill: #d9a03f; }
   @keyframes gsheen { 0%, 40% { left: -50px; } 80%, 100% { left: 110%; } }
   :global(:root.reduce-motion) .gf::after { display: none; }
   @media (prefers-reduced-motion: reduce) { .gf { transition: none; } .gf::after { animation: none; display: none; } }

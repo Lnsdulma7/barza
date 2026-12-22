@@ -17,12 +17,22 @@
   import { finishOnboarding, hasProgress, patchSettings, saveDailyGoal, savePlacement } from '../../db/onboarding'
   import { GOAL_CHOICES, initialGoal, RECOMMENDED_GOAL, type PlacementResult as Result } from '../../engine/placement'
   import { goalXp } from '../../engine/xp'
+  import LangTiles from '../LangTiles.svelte'
+  import { getTargetLang, getUiLang, LANG_NAMES, LEARN_LANGS, UI_LANGS, type LangCode } from '../../engine/langs'
+  import { changeTargetLang, changeUiLang } from '../../i18n/ui-lang'
+  import type { PlacementMode } from '../../engine/placement'
 
-  type Step = 'o1' | 'o2' | 'o3' | 'o4' | 'o5' | 'o6'
-  const ORDER: Step[] = ['o1', 'o2', 'o3', 'o4', 'o5', 'o6']
+  type Step = 'o0' | 'o1' | 'o2' | 'o3' | 'o3t' | 'o4' | 'o5' | 'o6'
   const testOnly = onboarding.mode === 'test'
 
-  let step = $state<Step>(testOnly ? 'o4' : 'o1')
+  // Langue apprise choisie en o0 (appliquée à la fin : changer de langue recharge l'appli).
+  let chosenTarget = $state<LangCode>(getTargetLang())
+  let uiOpen = $state(false)
+  let testMode = $state<PlacementMode>('complet')
+  // Voix, test de niveau et accueil sont écrits pour le roumain : pour une autre langue, le parcours est plus court.
+  let ORDER = $derived<Step[]>(chosenTarget === 'ro' ? ['o0', 'o1', 'o2', 'o3', 'o3t', 'o4', 'o5', 'o6'] : ['o0', 'o3', 'o6'])
+
+  let step = $state<Step>(testOnly ? 'o4' : 'o0')
   let index = $derived(ORDER.indexOf(step))
   let result = $state<Result | null>(null)
 
@@ -112,6 +122,7 @@
 
   async function finish() {
     if (!testOnly) await finishOnboarding()
+    if (!testOnly && chosenTarget !== getTargetLang()) return changeTargetLang(chosenTarget)
     close()
   }
   function close() {
@@ -121,13 +132,13 @@
 </script>
 
 {#if step === 'o4'}
-  <PlacementTest onDone={testDone} />
+  <PlacementTest onDone={testDone} mode={testMode} />
 {:else if step === 'o5' && result}
   <PlacementResult {result} dots={testOnly ? null : index} onNext={() => (testOnly ? close() : next('o6'))} onSkip={() => (testOnly ? close() : next('o6'))} />
 {:else}
   <div class="ob">
     <div class="ob-top">
-      <div class="ob-dots" role="img" aria-label={t('onboarding.etapeAria', { n: index + 1 })}>
+      <div class="ob-dots" role="img" aria-label={t('onboarding.etapeAria', { n: index + 1, total: ORDER.length })}>
         {#each ORDER as _, i}<span class:on={i <= index} class:cur={i === index}></span>{/each}
       </div>
       {#if step !== 'o1'}
@@ -135,7 +146,49 @@
       {/if}
     </div>
 
-    {#if step === 'o1'}
+    {#if step === 'o0'}
+      <div class="ob-head">
+        <Cigogne humeur="contente" taille={96} />
+        <h1>{t('premiereLangue.titre')}</h1>
+      </div>
+      <LangTiles selected={chosenTarget} available={LEARN_LANGS.map((l) => l.code)} onselect={(c) => (chosenTarget = c)} />
+      <p class="o0-parle">
+        {t('premiereLangue.parle', { langue: LANG_NAMES[getUiLang()] })} ·
+        <button class="ob-link inline" aria-expanded={uiOpen} onclick={() => (uiOpen = !uiOpen)}>{t('premiereLangue.modifier')}</button>
+      </p>
+      {#if uiOpen}
+        <div class="o0-ui" role="radiogroup" aria-label={t('premiereLangue.langueInterface')}>
+          {#each UI_LANGS as l}
+            <button class="btn secondary" role="radio" aria-checked={getUiLang() === l.code} lang={l.code} onclick={() => changeUiLang(l.code)}>{l.name}</button>
+          {/each}
+        </div>
+      {/if}
+      <div class="ob-fill"></div>
+      <div class="ob-cta"><button class="btn block" onclick={() => next()}>{t('onboarding.continuer')}</button></div>
+
+    {:else if step === 'o3t'}
+      <div class="ob-head">
+        <h1>{t('premiereLangue.niveauTitre', { langue: t('langues.ro') })}</h1>
+      </div>
+      <div class="goals" role="radiogroup" aria-label={t('premiereLangue.aria')}>
+        {#each ['rapide', 'complet'] as const as m}
+          <label class="goal" class:sel={testMode === m}>
+            <input type="radio" name="testmode" value={m} bind:group={testMode} />
+            <span class="radio" aria-hidden="true"></span>
+            <span class="txt">
+              <span class="t">{t(`premiereLangue.${m}.nom`)}{#if m === 'complet'}<span class="reco">{t('premiereLangue.conseille')}</span>{/if}</span>
+              <span class="d">{t(`premiereLangue.${m}.detail`)}</span>
+            </span>
+          </label>
+        {/each}
+      </div>
+      <div class="ob-fill"></div>
+      <div class="ob-cta">
+        <button class="btn block" onclick={() => next('o4')}>{t('premiereLangue.commencerTest')}</button>
+        <button class="ob-link" onclick={() => next('o6')}>{t('premiereLangue.jeDebute', { langue: t('langues.ro') })}</button>
+      </div>
+
+    {:else if step === 'o1'}
       <div class="o1">
         <Cigogne humeur="contente" taille={150} />
         <span lang="ro" class="ob-kicker ro-hello">{t('onboarding.bonjourRo')}</span>

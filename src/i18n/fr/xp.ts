@@ -75,7 +75,12 @@ export const goalSheet = {
   xp: '{n} XP',
   equiv: '≈ {n} révisions',
   conseille: 'conseillé',
-  note: 'Exprimé en XP, jamais en minutes. La série se valide à la moitié de l’objectif : {min} XP pour {current}.',
+  niveaux: {
+    '200': { nom: 'Promenade', difficulte: 'Facile' },
+    '400': { nom: 'Randonnée', difficulte: 'Régulier' },
+    '600': { nom: 'Ascension', difficulte: 'Costaud' },
+    '900': { nom: 'Légendaire', difficulte: 'Légendaire' },
+  },
 } as const
 
 export const xpFin = {

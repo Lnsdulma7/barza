@@ -1,7 +1,7 @@
 // Premier lancement et test de positionnement.
 // (onboarding/Onboarding.svelte, onboarding/PlacementTest.svelte, onboarding/PlacementResult.svelte)
 export const onboarding = {
-  etapeAria: 'Étape {n} sur 6',
+  etapeAria: 'Étape {n} sur {total}',
   passer: 'Passer',
   /** Phrase d'accueil en roumain (contenu de la langue apprise). */
   bonjourRo: 'Bună! Eu sunt Barza.',
@@ -93,3 +93,22 @@ export const placementResult = {
   ensuiteTexte: 'Ton niveau est gardé dans ton profil. Tes points à travailler passeront en premier quand les leçons de grammaire et de conjugaison arriveront (phase 3). Tu peux refaire le test quand tu veux depuis le Profil.',
   continuer: 'Continuer',
 } as const
+
+export const langTiles = {
+  aria: 'Langue à apprendre',
+  bientot: 'Bientôt',
+}
+
+export const premiereLangue = {
+  titre: 'Quelle langue veux-tu apprendre\u00a0?',
+  parle: 'Je parle {langue}',
+  modifier: 'Modifier',
+  langueInterface: 'Langue de l’appli',
+  niveauTitre: 'Voyons où tu en es en {langue}',
+  rapide: { nom: 'Test rapide', detail: '12 questions · une estimation de ton niveau' },
+  complet: { nom: 'Test complet', detail: '28 questions · des leçons mieux ciblées' },
+  conseille: 'conseillé',
+  commencerTest: 'Commencer le test',
+  jeDebute: 'Je débute en {langue}',
+  aria: 'Type de test',
+}
