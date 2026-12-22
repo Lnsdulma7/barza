@@ -1,6 +1,6 @@
 <script lang="ts">
   import { t } from '../../i18n'
-  import { tx } from '../../engine/langs'
+  import { BOOT_TARGET_LANG, gloss, tx } from '../../engine/langs'
   // A1 · Ta route, version « Sentier plié » (choisie par Léo le 2026-12-18, planche « Ta route en cheminement ») :
   // un chemin en S qui part de Chișinău en haut et descend ville après ville jusqu'à Ungheni, comme un chemin de
   // leçons. Chaque ville a sa bande de couleur collée en haut ; ses étapes sont en papier plié ; Barza se tient à
@@ -171,11 +171,11 @@
                 <div class="pop">
                   <b class="pt">{n.title}</b><span class="ps">{n.sub}</span>
                   {#if n.kind === 'arrivee' && who}
-                    <span class="say"><img src={allySprite(who.id, 'parle')} alt="" width="40" height="45" /><span><span lang="ro" class="ro">« {c.stage.greeting.ro} »</span><span class="fr">{c.stage.greeting.fr}</span></span></span>
+                    <span class="say"><img src={allySprite(who.id, 'parle')} alt="" width="40" height="45" /><span><span lang={BOOT_TARGET_LANG} class="ro">« {c.stage.greeting.ro} »</span><span class="fr">{gloss(c.stage.greeting)}</span></span></span>
                   {:else if n.kind === 'super' && n.state !== 'locked'}
-                    <span class="say"><img src={bossSprite(c.city.superBoss.id)} alt="" width="40" height="45" /><span><span lang="ro" class="ro">« {c.city.superBoss.lines.defi.ro} »</span><span class="fr">{c.city.superBoss.lines.defi.fr}</span></span></span>
+                    <span class="say"><img src={bossSprite(c.city.superBoss.id)} alt="" width="40" height="45" /><span><span lang={BOOT_TARGET_LANG} class="ro">« {c.city.superBoss.lines.defi.ro} »</span><span class="fr">{gloss(c.city.superBoss.lines.defi)}</span></span></span>
                   {:else if n.kind === 'finale' && n.state === 'open'}
-                    <span class="say"><Cigogne humeur="fiere" taille={40} /><span><span lang="ro" class="ro">« {QUETE.story.finale.ro} »</span><span class="fr">{QUETE.story.finale.fr}</span></span></span>
+                    <span class="say"><Cigogne humeur="fiere" taille={40} /><span><span lang={BOOT_TARGET_LANG} class="ro">« {QUETE.story.finale.ro} »</span><span class="fr">{gloss(QUETE.story.finale)}</span></span></span>
                   {/if}
                   {#if n.kind === 'super'}<span class="ps">{t('voyage.aGagner', { souvenir: tx(c.city.souvenir.title).toLowerCase(), suite: model.cities[c.index + 1] ? t('voyage.etLaRoute', { ville: model.cities[c.index + 1].stage.name }) : '' })}</span>{/if}
                   <span class="acts">
