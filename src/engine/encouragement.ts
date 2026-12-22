@@ -5,6 +5,7 @@
 // sauté si la session est très courte, aucun gain (ni XP ni lei : on ne récompense pas le temps passé),
 // et un message qui ne parle ni d'erreurs ni de temps.
 import { lazyObject, msg } from '../i18n/lazy'
+import { phrase } from './phrases-langue'
 
 /** Sous ce nombre de questions, la session est trop courte pour qu'on l'interrompe. */
 export const ENCOURAGEMENT_MIN = 6
@@ -25,8 +26,9 @@ export function shouldEncourage(answered: number, total: number, shown: boolean)
 
 export interface EncouragementMessage { ro: string; fr: string }
 
-/** Messages en roumain standard, courants et bienveillants : rien sur les erreurs, rien sur le temps passé. */
-export const ENCOURAGEMENT_MESSAGES: readonly EncouragementMessage[] = ['effort', 'presque', 'toutAinsi'].map((k) => lazyObject<EncouragementMessage>({ ro: () => msg(`rappelsMoteur.encouragement.${k}.ro`), fr: () => msg(`rappelsMoteur.encouragement.${k}.fr`) }))
+/** Messages dans la langue apprise (roumain standard par défaut), courants et bienveillants : rien sur les erreurs, rien sur le temps passé. */
+const ENC_IDS = { effort: 'encEffort', presque: 'encPresque', toutAinsi: 'encToutAinsi' } as const
+export const ENCOURAGEMENT_MESSAGES: readonly EncouragementMessage[] = (['effort', 'presque', 'toutAinsi'] as const).map((k) => lazyObject<EncouragementMessage>({ ro: () => phrase(ENC_IDS[k]), fr: () => msg(`rappelsMoteur.encouragement.${k}.fr`) }))
 
 /** Un message tiré au hasard (`r` dans [0, 1[, pour les tests). */
 export function pickEncouragement(r = Math.random()): EncouragementMessage {

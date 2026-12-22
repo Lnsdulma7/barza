@@ -4,6 +4,8 @@
   // une onde et une secousse, des rayons tournent derrière, la piste d'arrivée se remplit. Son « Claque et élan » (v0.27).
   // Jamais de gain, jamais de reproche. Elle reste jusqu'à ce qu'on touche l'écran ou « On continue ! ».
   import { t } from '../i18n'
+  import { getTargetLang, getUiLang } from '../engine/langs'
+  import { phrase } from '../engine/phrases-langue'
   import { onMount } from 'svelte'
   import Cigogne from './Cigogne.svelte'
   import { feedback } from './sfx'
@@ -46,10 +48,10 @@
   {#if slam && !still}<div class="shock" aria-hidden="true"></div>{/if}
   <span class="tag">{encouragementTag(reste)}</span>
   <div class="bz"><Cigogne humeur="hourra" taille={230} /></div>
-  <div class="hai" class:on={slam} lang="ro" aria-hidden="true">{t('encouragement.hai')}</div>
+  <div class="hai" class:on={slam} lang={getTargetLang()} aria-hidden="true">{phrase('encHai')}</div>
   <div class="say">
-    <div class="ro" id="enc-ro" lang="ro">{msg.ro}</div>
-    <div class="fr">{msg.fr}</div>
+    <div class="ro" id="enc-ro" lang={getTargetLang()}>{msg.ro}</div>
+    {#if getUiLang() !== getTargetLang()}<div class="fr">{msg.fr}</div>{/if}
     <div class="track" aria-hidden="true"><i class="tf"></i><b class="fin"></b></div>
   </div>
   <button class="btn go" onclick={(e) => { e.stopPropagation(); onclose() }}>{t('encouragement.continuer')}</button>

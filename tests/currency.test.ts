@@ -1,0 +1,43 @@
+import { afterEach, describe, expect, it } from 'vitest'
+import { currencyName, setTargetLang, setUiLang } from '../src/engine/langs'
+import { registerAllCatalogs } from '../src/i18n/catalogs'
+import { t } from '../src/i18n'
+
+describe('monnaie selon la langue apprise', () => {
+  registerAllCatalogs()
+  afterEach(() => { setTargetLang('ro'); setUiLang('fr') })
+
+  it('garde les lei en roumain', () => {
+    setTargetLang('ro'); setUiLang('en')
+    expect(t('objetFiche.acheter', { n: 300 })).toBe('Buy for 300 lei')
+  })
+  it('passe aux crowns en anglais, aux couronnes en interface française', () => {
+    setTargetLang('en'); setUiLang('en')
+    expect(t('objetFiche.acheter', { n: 300 })).toBe('Buy for 300 crowns')
+    setUiLang('fr')
+    expect(t('objetFiche.acheter', { n: 300 })).toBe('Acheter pour 300 couronnes')
+    expect(t('lei.pour10')).toBe('Couronnes pour 10 questions')
+  })
+  it('ne touche ni au Marché ni aux leçons de roumain', () => {
+    setTargetLang('en'); setUiLang('en')
+    expect(t('jeuDuJour.rends')).toContain('lei')
+    expect(t('tableauNombres.direLei')).toContain('lei')
+    expect(t('minijeuMoteur.nombres.unAdix.note' as never)).toContain('doi lei')
+  })
+  it('donne lei par défaut', () => { expect(currencyName('ro', 'fr')).toBe('lei'); expect(currencyName('es', 'fr')).toBe('lei') })
+})
+
+describe('phrases de la langue apprise', () => {
+  afterEach(() => { setTargetLang('ro'); setUiLang('fr') })
+  it('le salut suit la langue apprise', async () => {
+    const { salut } = await import('../src/engine/salut')
+    setTargetLang('en'); expect(salut(7)).toBe('Good morning'); expect(salut(20)).toBe('Good evening')
+    setTargetLang('ro'); expect(salut(7)).toBe('Bună dimineața')
+  })
+  it('chaque phrase existe dans chaque langue apprise, et la traduction disparaît quand l\'interface est la langue apprise', async () => {
+    const { PHRASE_IDS, phrase, pair } = await import('../src/engine/phrases-langue')
+    for (const id of PHRASE_IDS) { expect(phrase(id, 'en')).toBeTruthy(); expect(phrase(id, 'en')).not.toBe(phrase(id, 'ro')) }
+    setTargetLang('en'); setUiLang('en'); expect(pair('bulleQuiz', 'x')).toEqual(['A quick quiz?'])
+    setUiLang('fr'); expect(pair('bulleQuiz', 'Un petit quiz ?')).toEqual(['A quick quiz?', 'Un petit quiz ?'])
+  })
+})

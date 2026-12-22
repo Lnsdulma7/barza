@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.136.0 — 2026-12-22
+## 0.137.0 — 2026-12-22
 
 Choix de langue, difficulté de l'objectif, curseur de série.
 
@@ -10,6 +10,13 @@ Choix de langue, difficulté de l'objectif, curseur de série.
 - **Réglages** : « Je veux apprendre » ouvre une feuille avec la grille des langues.
 - **Objectif du jour** : chaque objectif porte un nom et sa difficulté (Promenade/Facile, Randonnée/Régulier, Ascension/Costaud, Légendaire) ; la phrase sur la validation de la série est retirée.
 - **Accueil** : un curseur sur la barre d'XP marque la moitié de l'objectif (série) : gris, rouge-orangé quand la série est validée, doré à l'objectif atteint. La ligne explicative sous la barre disparaît.
+
+## 0.136.0 — 2026-12-22
+
+Storklang v9 : monnaie et phrases de Barza selon la langue apprise.
+
+- Monnaie par langue : « lei » en roumain, « crowns » (« couronnes » en interface française) en anglais ; le Marché et les leçons de roumain gardent les vrais lei
+- Salut d'ouverture et de l'accueil, bulle de Barza, messages d'encouragement et phrases de saison dans la langue apprise (`src/engine/phrases-langue.ts`) ; la traduction disparaît quand l'interface est déjà dans la langue apprise
 
 ## 0.135.0 — 2026-12-22
 

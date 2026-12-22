@@ -1,8 +1,10 @@
-// Salut de l'écran d'ouverture, selon l'heure locale.
+// Salut de l'écran d'ouverture, selon l'heure locale, dans la langue apprise.
+import { phrase } from './phrases-langue'
+
 export function salut(heure: number): string {
-  if (heure >= 5 && heure < 11) return 'Bună dimineața'
-  if (heure >= 11 && heure < 18) return 'Bună ziua'
-  return 'Bună seara'
+  if (heure >= 5 && heure < 11) return phrase('salutMatin')
+  if (heure >= 11 && heure < 18) return phrase('salutJour')
+  return phrase('salutSoir')
 }
 
 // Losange brodé 13×13 de l'ouverture « Point de croix » (validée le 2026-12-10) :

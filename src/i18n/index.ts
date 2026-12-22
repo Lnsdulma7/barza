@@ -2,7 +2,7 @@
 // (src/i18n/fr/) fait référence et fixe le type des clés. Les autres langues sont des catalogues partiels
 // enregistrés avec `registerCatalog` : une clé absente retombe sur l'anglais, puis sur le français.
 // Les textes de CONTENU (leçons, histoires, fêtes…) ne passent pas ici : ils sont dans content/ (voir `tx`).
-import { getUiLang, type LangCode } from '../engine/langs'
+import { CURRENCY_FIXED_PREFIXES, currencyName, getTargetLang, getUiLang, type LangCode } from '../engine/langs'
 import { fr } from './fr'
 
 /** Un texte, ou ses formes de pluriel (catégories de `Intl.PluralRules` : `one`, `few`, `many`, `other`…). */
@@ -52,12 +52,23 @@ export function t(key: MessageKey, vars?: Vars, lang: LangCode = getUiLang()): s
   for (const l of new Set<LangCode>([lang, 'en', 'fr'])) {
     const msg = find(catalogs[l], key)
     if (msg == null) continue
-    if (typeof msg === 'string') return fill(msg, vars)
+    if (typeof msg === 'string') return fill(localizeCurrency(key, msg, lang), vars)
     const n = typeof vars?.n === 'number' ? vars.n : Number(vars?.n ?? 1)
     const form = new Intl.PluralRules(l).select(n)
-    return fill(msg[form] ?? msg.other, vars)
+    return fill(localizeCurrency(key, msg[form] ?? msg.other, lang), vars)
   }
   return key
+}
+
+/**
+ * « lei » devient la monnaie de la langue apprise (crowns en anglais), sauf dans le Marché et les leçons de roumain.
+ * Appliqué au gabarit, avant le remplissage des variables : un mot inséré par une variable n'est jamais réécrit.
+ */
+function localizeCurrency(key: string, text: string, ui: LangCode): string {
+  if (!/lei/i.test(text)) return text
+  const name = currencyName(getTargetLang(), ui)
+  if (name === 'lei' || CURRENCY_FIXED_PREFIXES.some((p) => key.startsWith(p))) return text
+  return text.replace(/\blei\b/g, name).replace(/\bLei\b/g, name[0].toUpperCase() + name.slice(1)).replace(/\bLEI\b/g, name.toUpperCase())
 }
 
 /** Clés d'un catalogue, pour les contrôles. */
