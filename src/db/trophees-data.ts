@@ -11,17 +11,22 @@ import {
 } from '../engine/trophees'
 import { dayKey } from '../engine/xp'
 import { db, type BarzaDB } from './db'
+import { BOOT_TARGET_LANG } from '../engine/langs'
 import { STAGES } from './journey-data'
 
 type Q = { cities: { stage: string; superBoss: { id: string; name: string }; apprendreBoss: { id: string } | { id: string }[] }[] }
 export const VILLES: Ville[] = (queteFile as Q).cities.map((c) => ({
   id: c.stage, ville: STAGES.find((s) => s.id === c.stage)?.name ?? c.stage, superBoss: c.superBoss, apprendreBoss: ([] as { id: string }[]).concat(c.apprendreBoss),
 }))
-export const TROPHEES: TropheeDef[] = tropheeDefs(VILLES, MINI_BOSSES)
+/** « Boss » de la vitrine : les mini boss du duel (roumain) ou, dans le monde anglais, les 8 boss d'Apprendre (16 trophées en tout). */
+const BOSS_VITRINE: { id: string; name: string }[] = BOOT_TARGET_LANG === 'en'
+  ? queteFile.cities.map((c) => (c as unknown as { apprendreBoss: { id: string; name: string } }).apprendreBoss)
+  : MINI_BOSSES
+export const TROPHEES: TropheeDef[] = tropheeDefs(VILLES, BOSS_VITRINE)
 export const TROPHEE_BY_ID = new Map(TROPHEES.map((t) => [t.id, t]))
 
-export const palier = (def: TropheeDef, s: TropheesState): Palier => palierDe(def, s, VILLES, MINI_BOSSES)
-export const mesure = (def: TropheeDef, s: TropheesState): number => mesureOf(def, s, VILLES, MINI_BOSSES)
+export const palier = (def: TropheeDef, s: TropheesState): Palier => palierDe(def, s, VILLES, BOSS_VITRINE)
+export const mesure = (def: TropheeDef, s: TropheesState): number => mesureOf(def, s, VILLES, BOSS_VITRINE)
 
 /** Une montée de palier, à fêter sur l'écran de victoire. */
 export interface TropheeUp { def: TropheeDef; avant: Palier; apres: Palier; n: number }
