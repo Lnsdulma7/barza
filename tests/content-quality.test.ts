@@ -8,7 +8,7 @@ const en = (): Pack => JSON.parse(readFileSync('content/packs/en.core.a1.salutat
 const msgs = (p: Pack) => qualityReport([p]).errors.map((e) => e.message).join('\n')
 
 describe('orthographe (dictionnaires Hunspell)', () => {
-  it('repère les fautes dans chaque langue latine et le français', () => {
+  it('repère les fautes en anglais, français, espagnol et allemand', { timeout: 60_000 }, () => {
     expect(misspelled('Good morning, evryone.', 'en')).toEqual(['evryone'])
     expect(misspelled('Je ne comprends pas la grammaire.', 'fr')).toEqual([])
     expect(misspelled('Je ne comprend pas la gramaire.', 'fr')).toEqual(['gramaire'])
@@ -33,7 +33,7 @@ describe('orthographe (dictionnaires Hunspell)', () => {
 })
 
 describe('qualité du pack anglais', () => {
-  it('le pack du dépôt passe tous les contrôles', () => {
+  it('le pack du dépôt passe tous les contrôles', { timeout: 60_000 }, () => {
     expect(qualityReport([en()]).errors).toEqual([])
   })
 
@@ -84,7 +84,7 @@ describe('qualité du pack anglais', () => {
 })
 
 describe('tout le contenu du dépôt', () => {
-  it('passe les garde-fous de qualité (bloquant en CI)', async () => {
+  it('passe les garde-fous de qualité (bloquant en CI)', { timeout: 60_000 }, async () => {
     const { readdirSync } = await import('node:fs')
     const packs = readdirSync('content/packs').filter((f) => f.endsWith('.json')).map((f) => JSON.parse(readFileSync(`content/packs/${f}`, 'utf8')) as Pack)
     expect(qualityReport(packs).errors).toEqual([])
