@@ -2,6 +2,8 @@
 // On ne touche qu'à des champs précis du profil et des réglages, en fusionnant avec l'existant ;
 // cartes, historique, tentatives, journal… ne sont jamais lus en écriture ici.
 import { db, DEFAULT_PROFILE, DEFAULT_SETTINGS, type BarzaDB, type Profile, type Settings } from './db'
+import { dayKey } from '../engine/xp'
+import { minutesFor, withMinutes, type Minutes } from '../engine/minutes'
 import { ONBOARDING_VERSION, shouldShowOnboarding, type PlacementResult } from '../engine/placement'
 
 /** Fusionne un changement dans le profil (créé avec les valeurs par défaut s'il n'existe pas). */
@@ -41,4 +43,19 @@ export async function savePlacement(result: PlacementResult, base: BarzaDB = db)
 /** Fin du parcours (terminé ou passé) : il ne s'affichera plus. */
 export async function finishOnboarding(base: BarzaDB = db, now = new Date()) {
   await patchProfile({ onboarding: { version: ONBOARDING_VERSION, at: now } }, base)
+}
+
+/**
+ * Objectif du jour en MINUTES. Premier choix (parcours de démarrage) : appliqué tout de suite ; ensuite : dès demain,
+ * pour que la session et le seuil de série du jour en cours ne changent pas. `dailyGoalXp` est mis à jour pour les
+ * écrans encore en XP (200/400/600/900).
+ */
+export async function saveDailyMinutes(value: Minutes, opts: { immediate?: boolean } = {}, base: BarzaDB = db, now = new Date()) {
+  const today = dayKey(now)
+  await base.transaction('rw', base.profile, async () => {
+    const cur = { ...DEFAULT_PROFILE, ...(await base.profile.get('me')) }
+    const history = withMinutes(cur.dailyMinutes, value, today, { current: minutesFor(cur, today), immediate: opts.immediate })
+    const xpGoal = ({ 5: 200, 10: 400, 15: 600, 20: 900 } as const)[value]
+    await base.profile.put({ ...cur, dailyMinutes: history, ...(opts.immediate ? { dailyGoalXp: xpGoal, dailyGoal: xpGoal / 10 } : {}), id: 'me' })
+  })
 }

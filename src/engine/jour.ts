@@ -122,18 +122,20 @@ export function pickScene(scenes: Scene[], cards: StoredCard[], done: Set<string
 export function planJour(
   cards: StoredCard[],
   now: Date,
-  opts: { scenes: Scene[]; doneScenes: Set<string>; liveItems?: Set<string>; warmup?: boolean },
+  opts: { scenes: Scene[]; doneScenes: Set<string>; liveItems?: Set<string>; warmup?: boolean; dueMax?: number; freshMax?: number },
 ): JourPlan {
   const { due } = todayQueue(cards, now, { liveItems: opts.liveItems, newPerDay: 0 })
-  const warm = opts.warmup === false ? [] : due.filter((c) => !c.suspended).slice(0, JOUR_DUE_MAX)
+  const dueMax = opts.dueMax ?? JOUR_DUE_MAX
+  const freshMax = opts.freshMax ?? JOUR_NEW
+  const warm = opts.warmup === false ? [] : due.filter((c) => !c.suspended).slice(0, dueMax)
   const picked = pickScene(opts.scenes, cards, opts.doneScenes, opts.liveItems)
-  if (picked) return { due: warm, scene: picked.scene, fresh: picked.fresh.slice(0, JOUR_NEW) }
+  if (picked) return { due: warm, scene: picked.scene, fresh: picked.fresh.slice(0, freshMax) }
   // Plus de scène disponible : les 5 prochains mots nouveaux, sans scène.
   const { fresh } = todayQueue(cards, now, { liveItems: opts.liveItems, newPerDay: 1000 })
   const ids: string[] = []
   for (const c of fresh) {
     if (c.direction === 'rec' && !ids.includes(c.itemId)) ids.push(c.itemId)
-    if (ids.length === JOUR_NEW) break
+    if (ids.length === freshMax) break
   }
   return { due: warm, fresh: ids }
 }
@@ -232,7 +234,7 @@ function whoSays(scene: Scene | undefined, itemId: string): AllyId | undefined {
  * Les 9 exercices des mots du jour, types mélangés : écoute, paires, trous dans une réplique,
  * FR → RO, remise en ordre. Chaque mot est travaillé au moins une fois hors des paires.
  */
-export function buildJourExercises(fresh: CardItem[], pool: CardItem[], rng: Rng, scene?: Scene): JourEx[] {
+export function buildJourExercises(fresh: CardItem[], pool: CardItem[], rng: Rng, scene?: Scene, count: number = JOUR_EXERCISES): JourEx[] {
   if (!fresh.length) return []
   const words = shuffle(fresh, rng)
   const at = (i: number) => words[i % words.length]
@@ -275,18 +277,24 @@ export function buildJourExercises(fresh: CardItem[], pool: CardItem[], rng: Rng
   out.push(taper(at(4)))
   out.push(ordre(at(2)) ?? trous(at(3)) ?? ecoute(at(2)))
   out.push(dictee(at(3))!)
-  return out.slice(0, JOUR_EXERCISES)
+  // Budget plus long : on refait un tour avec d'autres mots (taper, ordre ou QCM, trous, écoute), sans nouvelle paire.
+  for (let i = 0; out.length < count && i < count; i++) {
+    const it = at(i + 1)
+    const extra = [taper(it), ordre(it) ?? prodQcm(it), trous(it) ?? prodQcm(it), ecoute(it), dictee(it)!]
+    out.push(extra[i % extra.length])
+  }
+  return out.slice(0, count)
 }
 
 /** Temps 3 : jusqu'à 3 répliques de la scène (de préférence avec un mot du jour), traduction à retrouver parmi celles des autres répliques. */
 export const COMPR_MAX = 3
-export function buildComprehension(scene: Scene, fresh: string[], rng: Rng): JourEx[] {
+export function buildComprehension(scene: Scene, fresh: string[], rng: Rng, max: number = COMPR_MAX): JourEx[] {
   const usable = scene.lines.filter((l) => l.refs.length > 0)
   const withFresh = usable.filter((l) => l.refs.some((r) => fresh.includes(r)))
   const out: JourEx[] = []
   // Seules les répliques avec un mot du jour comptent (l'erreur est portée par ce mot) ; sans mot du jour, n'importe quelle réplique.
   for (const line of shuffle(withFresh.length ? withFresh : usable, rng)) {
-    if (out.length === COMPR_MAX) break
+    if (out.length === max) break
     const seen = new Set([normalize(line.fr)])
     const others: string[] = []
     for (const o of shuffle(scene.lines, rng)) {
@@ -302,10 +310,10 @@ export function buildComprehension(scene: Scene, fresh: string[], rng: Rng): Jou
 
 /** Temps 5 « Parler » : 2 répliques de la scène à répéter, de préférence avec un mot du jour, dans l'ordre de la scène. */
 export const PARLER_LINES = 2
-export function pickSpeakLines(scene: Scene, fresh: string[]): SceneLine[] {
+export function pickSpeakLines(scene: Scene, fresh: string[], count: number = PARLER_LINES): SceneLine[] {
   const usable = scene.lines.filter((l) => plainLine(l.ro).trim().length > 0)
   const withFresh = usable.filter((l) => l.refs.some((r) => fresh.includes(r)))
-  const picked = new Set([...withFresh, ...usable].slice(0, PARLER_LINES))
+  const picked = new Set([...withFresh, ...usable].slice(0, count))
   return usable.filter((l) => picked.has(l))
 }
 

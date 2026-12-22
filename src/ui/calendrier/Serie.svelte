@@ -42,7 +42,7 @@
   })
 
   let first = $derived(monthStart(now, offset))
-  let days = $derived(data ? monthDays(first, now, data.activity, data.frozen, data.planned, (k) => streakMinXp($xp?.goal ?? 400, k)) : [])
+  let days = $derived(data ? monthDays(first, now, data.activity, data.frozen, data.planned, (k) => streakMinXp($xp?.goal ?? 400, k), $xp?.validated) : [])
   let events = $derived.by(() => {
     const m = new Map<string, Occurrence[]>()
     if (!$fetes) return m
