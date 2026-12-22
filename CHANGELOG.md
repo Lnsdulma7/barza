@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.145.0 — 2026-12-22
+
+Le bilan de fin de marche propose enfin les deux sorties.
+
+- Après la grammaire d'« Aujourd'hui », le bilan affichait seulement « Continuer : conjugaison » : le retour à l'accueil était remplacé au lieu d'être ajouté, et l'écran n'avait aucune autre sortie. Les deux boutons sont maintenant empilés (choix de Léo, option A)
+- Le score du premier coup passe devant l'XP sur le bilan (revue UX/UI) : c'est le seul chiffre qui parle d'apprentissage
+
 ## 0.144.0 — 2026-12-22
 
 Storklang v9 : quatre nouveaux packs d'anglais A1 et le frère de Barza s'appelle Cocor.

@@ -222,7 +222,7 @@
       <div class="end-title">
         <span lang="ro" class="ocre bold">{t(passed ? 'sessionJour.bravo' : 'sessionJour.bine', { nom: t('profil.nom') })}</span>
         <h1>{passed ? t('marche.franchie') : t('marche.aRefaire')}</h1>
-        <span class="muted">{t('marche.reussites', { n: run.firstTry, total: run.total })}</span>
+        <span class="score">{t('marche.reussites', { n: run.firstTry, total: run.total })}</span>
       </div>
     </div>
     <div class="frise" aria-hidden="true"></div>
@@ -235,8 +235,10 @@
     </p></div>
     <div class="spacer"></div>
     {#if !passed}<button class="btn secondary block" onclick={build}>{t('marche.refaire')}</button>{/if}
-    {#if flow && !isConj}<button class="btn block big" onclick={startConj}>{t('marche.continuerConj')}</button>
-    {:else}<button class="btn block big" onclick={quit}>{t('sessionJour.retourAccueil')}</button>{/if}
+    <!-- Les deux sorties sont toujours visibles (choix de Léo, 2026-12-22, option A) : avant, le retour à l'accueil
+         était REMPLACÉ par « Continuer : conjugaison » dans le fil d'Aujourd'hui, et le bilan n'avait aucune sortie. -->
+    {#if flow && !isConj}<button class="btn block big" onclick={startConj}>{t('marche.continuerConj')}</button>{/if}
+    <button class="btn block {flow && !isConj ? 'secondary' : 'big'}" onclick={quit}>{t('sessionJour.retourAccueil')}</button>
   </section>
 {:else if intro}
   <section class="session">
@@ -428,6 +430,8 @@
   .listen { width: 44px; height: 44px; border-radius: 999px; background: var(--surface-2); border: 0; cursor: pointer; }
   .end-head { display: flex; gap: 14px; align-items: center; padding-top: 24px; }
   .end-title { display: flex; flex-direction: column; gap: 2px; }
+  /* Le score du premier coup passe devant l'XP (revue UX/UI du 2026-12-22) : c'est le seul chiffre qui parle d'apprentissage. */
+  .score { font-size: 15px; font-weight: 700; color: var(--text); }
   .small { font-size: 13px; }
   .center { text-align: center; }
   .bold { font-weight: 700; }
