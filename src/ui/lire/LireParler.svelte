@@ -5,8 +5,14 @@
   import { STORIES } from '../../db/histoires-data'
   import { allySprite, iconUrl } from '../voyage/assets'
   import { storiesLive } from './store'
+  import { CONVERSATIONS } from '../../db/conversation-data'
+  import { convLive } from '../conversation/store'
+  import { EXCHANGES } from '../../engine/conversation'
+  import { allyShort } from '../../i18n/helpers'
+  import { getUiLang, tx } from '../../engine/langs'
 
   const progress = storiesLive()
+  const convs = convLive()
   let done = $derived(STORIES.filter((s) => $progress?.[s.id]?.doneAt).length)
   let current = $derived(STORIES.find((s) => { const p = $progress?.[s.id]; return p && !p.doneAt && (p.pos > 0 || p.touched.length) }))
   let cur = $derived(current ? $progress?.[current.id] : undefined)
@@ -38,6 +44,14 @@
       <span class="col"><span class="tt">{t('lireParler.histoires')}</span><span class="muted s13">{t('lireParler.histoiresSous', { total: STORIES.length, n: done })}</span></span>
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
     </a>
+    {#each CONVERSATIONS as c (c.id)}
+      <a class="tile live" href={`#/lire/conversation/${c.id}`}>
+        <span class="ico"><img src={allySprite(c.ally)} alt="" width="34" height="38" /></span>
+        <span class="col"><span class="tt">{tx(c.title, getUiLang())}</span>
+          <span class="muted s13">{#if $convs?.progress[c.id]}{t('convTuile.sousMeilleure', { n: $convs.progress[c.id].best, total: EXCHANGES })}{:else}{t('convTuile.sous')}{/if}</span></span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+      </a>
+    {/each}
     {#each [['jeuxRole', 'bol'], ['journal', 'carnet'], ['culture', 'sac']] as [k, ic]}
       <div class="tile off" aria-disabled="true">
         <span class="ico"><img src={iconUrl(ic as 'bol')} alt="" width="30" height="30" /></span>

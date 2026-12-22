@@ -1,0 +1,8 @@
+# Conversation avec un allié (v8)
+
+- Deux modes, même déroulé de 10 échanges : **guidé** (réponses à choisir, hors ligne, gratuit) et **libre** (réponses écrites jugées par une IA, en ligne, avec plafond de 10 échanges par jour, consentement requis).
+- Choix du mode : `chooseMode` (`src/engine/conversation.ts`). Hors ligne ou plafond atteint → guidé.
+- L'IA est **simulée** (`src/engine/conversation-ai.ts`) et activée par `Settings.aiSim` (test). **À retirer avant la publication.**
+- Un vrai serveur devra : garder la clé du modèle, appliquer le plafond, ne transmettre aucun identifiant (le texte de consentement l'affirme), et ne pas compter un message non parti.
+- Une conversation écourtée par le plafond n'enregistre pas de « meilleure note ».
+- Contenu : `content/conversations/*.json`, validé par `npm run check:content`.

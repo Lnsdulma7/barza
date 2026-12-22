@@ -15,7 +15,7 @@ const EXTRACTED = ['src/ui/TabBar.svelte', 'src/ui/screens/Accueil.svelte', 'src
   'src/ui/progress/InfoSheet.svelte', 'src/ui/progress/SubHead.svelte',
   'src/ui/jour/Stepper.svelte', 'src/ui/jour/SessionJour.svelte', 'src/ui/jour/FilDuJour.svelte',
   'src/ui/jour/Scene.svelte', 'src/ui/jour/Ecouter.svelte', 'src/ui/jour/Parler.svelte', 'src/ui/jour/Exercices.svelte', 'src/ui/jour/JeuTrous.svelte', 'src/ui/jour/JeuVendange.svelte', 'src/ui/jour/FeteFin.svelte', 'src/ui/jour/Marche.svelte',
-  'src/ui/lire/LireParler.svelte', 'src/ui/lire/Histoires.svelte', 'src/ui/lire/Lecteur.svelte', 'src/ui/lire/Repeter.svelte',
+  'src/ui/lire/LireParler.svelte', 'src/ui/conversation/Conversation.svelte', 'src/ui/conversation/InfoPage.svelte', 'src/ui/conversation/Revue.svelte', 'src/ui/conversation/Fin.svelte', 'src/ui/lire/Histoires.svelte', 'src/ui/lire/Lecteur.svelte', 'src/ui/lire/Repeter.svelte',
   'src/ui/onboarding/Onboarding.svelte', 'src/ui/onboarding/PlacementTest.svelte', 'src/ui/onboarding/PlacementResult.svelte',
   'src/ui/voyage/Voyage.svelte', 'src/ui/voyage/Etape.svelte', 'src/ui/voyage/Recompense.svelte', 'src/ui/voyage/Allie.svelte', 'src/ui/voyage/Carnet.svelte', 'src/ui/voyage/StageStrip.svelte',
   'src/ui/boutique/Boutique.svelte', 'src/ui/boutique/BoutiqueVestiaire.svelte', 'src/ui/boutique/Vestiaire.svelte', 'src/ui/boutique/ObjetFiche.svelte', 'src/ui/boutique/AchatScene.svelte',

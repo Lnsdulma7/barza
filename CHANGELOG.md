@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.124.0 — 2026-12-22
+
+Storklang v8 : conversation avec Bunica, en deux modes (IA simulée pour l'instant, aucun serveur ni service payant).
+
+- « Chez Bunica » : 10 échanges dans un seul fil. Mode guidé (3 réponses à choisir, hors ligne, toujours disponible) et mode libre (réponses écrites jugées par l'IA, consentement, plafond de 10 échanges par jour, repli sur le guidé hors ligne ou au plafond)
+- Page de fin avec la roue animée, « Revoir mes erreurs », liste des erreurs corrigées
+- Réglages : désactiver l'IA ; interrupteur de test « IA simulée » (à retirer avant la publication)
+- Sauvegarde : champs ajoutés sans migration, présents dans l'export JSON
+- Limites : saisie au clavier seulement (pas de dictée), correction du Journal non faite, pas de page de confidentialité
+
 ## 0.123.0 — 2026-12-21
 
 Storklang v7 : l'app s'emballe pour iPhone avec Capacitor (même code ; PWA et app Android inchangées).
