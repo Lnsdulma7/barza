@@ -13,7 +13,12 @@ async function readUiLang(): Promise<LangCode> {
     // Première installation (parcours de premier lancement pas encore fait) : langue du téléphone.
     // Qui a déjà son appli garde le français : rien ne change sous ses yeux.
     const prof = await db.profile.get('me')
-    return !prof?.onboarding && (await db.reviewLog.count()) === 0 && typeof navigator !== 'undefined' ? detectUiLang(navigator.languages ?? [navigator.language]) : DEFAULT_UI_LANG
+    if (prof?.onboarding || (await db.reviewLog.count()) > 0 || typeof navigator === 'undefined') return DEFAULT_UI_LANG
+    // On l'enregistre : sans cela, le choix repartirait au français dès le lancement suivant.
+    const detected = detectUiLang(navigator.languages ?? [navigator.language])
+    if (s) await db.settings.update('me', { uiLang: detected })
+    else await db.settings.put({ ...DEFAULT_SETTINGS, uiLang: detected })
+    return detected
   } catch {
     return DEFAULT_UI_LANG
   }

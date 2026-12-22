@@ -18,7 +18,7 @@
   import { GOAL_CHOICES, initialGoal, RECOMMENDED_GOAL, type PlacementResult as Result } from '../../engine/placement'
   import { goalXp } from '../../engine/xp'
   import LangTiles from '../LangTiles.svelte'
-  import { getTargetLang, getUiLang, LANG_NAMES, LEARN_LANGS, UI_LANGS, type LangCode } from '../../engine/langs'
+  import { getTargetLang, getUiLang, isLangCode, LANG_NAMES, LEARN_LANGS, UI_LANGS, type LangCode } from '../../engine/langs'
   import { changeTargetLang, changeUiLang } from '../../i18n/ui-lang'
   import type { PlacementMode } from '../../engine/placement'
 
@@ -26,7 +26,9 @@
   const testOnly = onboarding.mode === 'test'
 
   // Langue apprise choisie en o0 (appliquée à la fin : changer de langue recharge l'appli).
-  let chosenTarget = $state<LangCode>(getTargetLang())
+  const SAVED_TARGET = 'storklang.ob.target'
+  const savedTarget = sessionStorage.getItem(SAVED_TARGET)
+  let chosenTarget = $state<LangCode>(isLangCode(savedTarget) && LEARN_LANGS.some((l) => l.code === savedTarget) ? savedTarget : getTargetLang())
   let uiOpen = $state(false)
   let testMode = $state<PlacementMode>('complet')
   // Voix, test de niveau et accueil sont écrits pour le roumain : pour une autre langue, le parcours est plus court.
@@ -142,7 +144,7 @@
         {#each ORDER as _, i}<span class:on={i <= index} class:cur={i === index}></span>{/each}
       </div>
       {#if step !== 'o1'}
-        <button class="ob-skip" onclick={() => (step === 'o6' ? finish() : next())}>{t('onboarding.passer')}</button>
+        <button class="ob-skip" onclick={() => (step === 'o6' ? finish() : step === 'o3t' ? next('o6') : next())}>{t('onboarding.passer')}</button>
       {/if}
     </div>
 
@@ -159,7 +161,7 @@
       {#if uiOpen}
         <div class="o0-ui" role="radiogroup" aria-label={t('premiereLangue.langueInterface')}>
           {#each UI_LANGS as l}
-            <button class="btn secondary" role="radio" aria-checked={getUiLang() === l.code} lang={l.code} onclick={() => changeUiLang(l.code)}>{l.name}</button>
+            <button class="btn secondary" role="radio" aria-checked={getUiLang() === l.code} lang={l.code} onclick={() => { sessionStorage.setItem(SAVED_TARGET, chosenTarget); changeUiLang(l.code) }}>{l.name}</button>
           {/each}
         </div>
       {/if}

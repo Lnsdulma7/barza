@@ -231,7 +231,7 @@
   .gf::after { content: ''; position: absolute; top: 0; bottom: 0; width: 40px; left: -50px; background: linear-gradient(100deg, transparent, #ffffff55, transparent); animation: gsheen 3.2s ease-in-out infinite 1s; }
   .done .gf { background: linear-gradient(90deg, #c98d3a, #e9b872 60%, #ffdd9a); box-shadow: 0 0 18px #e9b87299; }
   /* Curseur de la série (moitié de l'objectif) : gris avant, rouge-orangé quand la série est validée, doré uni à l'objectif atteint. Sans texte. */
-  .pin { position: absolute; top: 50%; width: 26px; height: 26px; margin: -13px 0 0 -13px; border-radius: 50%; display: grid; place-items: center; background: color-mix(in srgb, var(--text) 6%, var(--bg)); border: 2px solid color-mix(in srgb, var(--text) 24%, transparent); box-sizing: border-box; transition: border-color .4s, background .4s; }
+  .pin { position: absolute; top: 50%; width: 26px; height: 26px; margin: -13px 0 0 -13px; border-radius: 50%; display: grid; place-items: center; background: color-mix(in srgb, var(--text) 6%, var(--bg)); border: 2px solid color-mix(in srgb, var(--text) 34%, transparent); box-sizing: border-box; transition: border-color .4s, background .4s; }
   .pin svg { width: 12px; height: 14px; fill: color-mix(in srgb, var(--text) 24%, transparent); transition: fill .4s; }
   .pin .core { fill: color-mix(in srgb, var(--text) 12%, transparent); }
   .pin.ok { border-color: #ef6a5c; background: color-mix(in srgb, #ef6a5c 16%, var(--bg)); }
