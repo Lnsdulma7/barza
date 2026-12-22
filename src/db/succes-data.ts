@@ -29,7 +29,7 @@ export async function computeStats(now = new Date(), base: BarzaDB = db): Promis
     loadConjSettings('sprintRecord', { best: 0 }, base),
   ])
   const ids = new Set(achievements.map((a) => a.id))
-  const validated = [...xp.days].filter(([d, v]) => v >= streakMinXp(xp.goal, d)).map(([d]) => d)
+  const validated = [...xp.validated]
   const byItem = new Map<string, typeof cards>()
   for (const c of cards) byItem.set(c.itemId, [...(byItem.get(c.itemId) ?? []), c])
   const sessions = log.filter((e) => e.reason === 'lei:session')

@@ -64,16 +64,16 @@
   let cheer = $state(false)
 
   onMount(async () => {
-    const { ctx, plan: p } = await loadJour(true)
+    const { ctx, plan: p, budget } = await loadJour(true)
     plan = p
     items = ctx.items
     retention = ctx.settings.retention
     noListen = ctx.settings.silent === true
     silentMode = noListen
     const fresh = p.fresh.map((id) => ctx.items.get(id)).filter((x): x is CardItem => !!x)
-    exercises = buildJourExercises(fresh, [...ctx.items.values()], seededRng(Date.now()), p.scene)
-    speakLines = p.scene ? pickSpeakLines(p.scene, p.fresh) : []
-    comprehension = p.scene ? buildComprehension(p.scene, p.fresh, seededRng(Date.now() + 2)) : []
+    exercises = buildJourExercises(fresh, [...ctx.items.values()], seededRng(Date.now()), p.scene, budget.exercises)
+    speakLines = p.scene ? pickSpeakLines(p.scene, p.fresh, budget.parlerLines) : []
+    comprehension = p.scene ? buildComprehension(p.scene, p.fresh, seededRng(Date.now() + 2), budget.compr) : []
     const ids = selectJeuItems(p.due, ctx.items)
     if (ids.length >= JEU_MIN) {
       const rng = seededRng(Date.now() + 1)

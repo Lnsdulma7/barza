@@ -6,6 +6,8 @@ import scenes3 from '../../content/scenes/scenes-3.json'
 import scenes4 from '../../content/scenes/scenes-4.json'
 import { cheminBump, cheminToday, planJour, type CheminState, type ScenesFile } from '../engine/jour'
 import { dayKey } from '../engine/xp'
+import { minutesFor, planMinutes } from '../engine/minutes'
+import { DEFAULT_PROFILE } from './db'
 import { jeuNote } from '../engine/jeu'
 import { cardId, type StoredCard } from '../engine/srs'
 import { Rating } from 'ts-fsrs'
@@ -23,9 +25,11 @@ export async function doneScenes(base: BarzaDB = db): Promise<Set<string>> {
 
 /** Prépare la session : contexte des révisions, plan (échauffement, scène, mots nouveaux). */
 export async function loadJour(warmup: boolean, now = new Date()) {
-  const [ctx, done] = await Promise.all([loadReviewContext(now), doneScenes()])
-  const plan = planJour(ctx.cards, now, { scenes: SCENES, doneScenes: done, liveItems: ctx.liveItems, warmup })
-  return { ctx, plan }
+  const [ctx, done, profile] = await Promise.all([loadReviewContext(now), doneScenes(), db.profile.get('me')])
+  // Budget du jour en minutes : nombre de cartes dues, de mots nouveaux, d'exercices, de compréhension et de répliques à dire.
+  const budget = planMinutes(minutesFor({ ...DEFAULT_PROFILE, ...profile }, dayKey(now)))
+  const plan = planJour(ctx.cards, now, { scenes: SCENES, doneScenes: done, liveItems: ctx.liveItems, warmup, dueMax: budget.due, freshMax: budget.fresh })
+  return { ctx, plan, budget }
 }
 
 /** Réponse à un exercice : tentative (XP, note de fin) et journal d'erreurs. Le planning est noté en fin d'exercices. */
