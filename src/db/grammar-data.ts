@@ -90,3 +90,9 @@ export async function recordLessonResult(lessonId: string, rate: number, now = n
     return next
   })
 }
+
+/** Une leçon de grammaire par son ID (feuille « Comprendre pourquoi » : on ne charge pas tout le contexte). */
+export async function loadLesson(id: string, base: BarzaDB = db) {
+  const packs = await base.packs.toArray()
+  return indexGrammar(packsOfLang(packs.map((p) => p.data))).lessons.find((l) => l.id === id)
+}

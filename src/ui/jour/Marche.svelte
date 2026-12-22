@@ -1,6 +1,6 @@
 <script lang="ts">
   import { t } from '../../i18n'
-  import { tx } from '../../engine/langs'
+  import { tx, type Localized } from '../../engine/langs'
   import SonIcone from '../SonIcone.svelte'
   // Une « marche » d'Aujourd'hui › Apprendre (lot 19, maquettes PA-A1 à PA-A3 validées) : la notion en une phrase (Regarder),
   // puis 6 exercices qui montent doucement (Avec aide, Tout seul), puis Bravo. Chaque erreur coûte un cœur (choix de Léo).
@@ -17,7 +17,7 @@
   import { bumpChemin, recordJourAnswer } from '../../db/jour-data'
   import { loseHeart } from '../../db/hearts-data'
   import { MARCHE_BY_ID, markMarchePassed, nextMarcheOf } from '../../db/marches-data'
-  import type { VerbItem } from '../../engine/content-types'
+  import type { LessonItem, LessonScene, LessonStep, VerbItem } from '../../engine/content-types'
   import Cigogne from '../Cigogne.svelte'
   import Combo from '../xp/Combo.svelte'
   import XpFin from '../xp/XpFin.svelte'
@@ -26,6 +26,9 @@
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import PlusDeCoeurs from '../coeurs/PlusDeCoeurs.svelte'
   import EncouragementPage from '../EncouragementPage.svelte'
+  import ExplicationSheet from './ExplicationSheet.svelte'
+  import fichesFile from '../../../content/conjugaisons/fiches-temps.json'
+  import { loadLesson } from '../../db/grammar-data'
   import { shouldEncourage } from '../../engine/encouragement'
   import { heartsLive } from '../coeurs/store'
   import { allySprite, speakAlly } from '../voyage/assets'
@@ -64,6 +67,10 @@
   let cellTyped = $state<string[]>([])
   let focusCell = $state(0)
   let shown = $state(0)
+  // Feuille « Comprendre pourquoi » (option E1, 2026-12-22) : le contenu vient de la notion
+  // (leçon de grammaire ou fiche du temps), jamais de l'exercice.
+  let explication = $state(false)
+  let lesson = $state<LessonItem | undefined>(undefined)
 
   let q = $derived<MarcheQ | undefined>(run.queue[0])
   let blanks = $derived((q?.cells ?? []).map((c, i) => ({ c, i })).filter((x) => x.c.blank))
@@ -84,9 +91,22 @@
   onMount(async () => {
     since = new Date()
     if (isConj) verbs = (await loadConjContext()).byId
+    else if (m) lesson = await loadLesson((m as GramMarche).lesson)
     build()
     loading = false
   })
+
+  /** Fiche du temps (conjugaison) : même matière pédagogique que l'onglet Apprendre. */
+  const FICHES = fichesFile.fiches as Record<string, {
+    idee?: Localized; etapes?: LessonStep[]; retenir?: Localized; scene?: LessonScene; exemples?: { ro: string; fr: string }[]
+  }>
+  let fiche = $derived(isConj && m ? FICHES[(m as ConjMarche).tense] : undefined)
+  let explicationTitre = $derived(tx(m?.title) || t('explication.titreDefaut'))
+  let explicationExemples = $derived(
+    isConj
+      ? (fiche?.exemples ?? []).map((e) => ({ text: e.ro, fr: e.fr }))
+      : (lesson?.examples ?? []),
+  )
 
   function build() {
     if (!m) return
@@ -312,14 +332,21 @@
     {#if verdict}
       <div class="feedback {title?.tone ?? verdict}" role="status" use:eclatVerdict={eclatPourTon(title?.tone ?? verdict)}>
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
-        {#if reste !== undefined}<PerteCoeur {reste} />{/if}
         {#if verdict === 'faux' && given}<div class="pair"><span class="muted small">{t('marche.taReponse')}</span><span lang="ro" class="strike">{given.split('|').join(' · ')}</span></div>{/if}
         <div class="pair"><span class="grow"><span class="muted small">{verdict === 'juste' ? t('marche.reponse') : t('marche.reponseAttendue')}</span><span lang="ro" class="bold">{q.solution ?? fill(q.ro, q.answer)}</span></span>
           {#if canSpeak()}<button class="listen" aria-label={t('commun.ecouter')} onclick={() => speakTarget(q!.speak)}><SonIcone size={22} /></button>{/if}
         </div>
         {#if verdict === 'presque'}<p class="small">{t('marche.presque')}</p>{/if}
         {#if verdict === 'faux'}<p class="small tip"><b>{t('marche.coupDePouce')}</b> · {q.why ?? tx(m.tip)}</p>{/if}
+        <!-- Le coup de pouce court reste : il suffit souvent. Le bouton ouvre la vraie explication (option E1). -->
+        <button class="explain-link" onclick={() => (explication = true)}>
+          {t('explication.bouton')}
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+        </button>
+        <div class="split" aria-hidden="true"></div>
         <button class="btn block big" onclick={next}>{t('commun.continuer')}</button>
+        <!-- La perte de cœur passe après la bonne réponse (revue UX/UI) : on ne lit plus la sanction avant l'enseignement. -->
+        {#if reste !== undefined}<PerteCoeur {reste} />{/if}
       </div>
     {:else}
       {#if q.kind === 'order'}
@@ -356,6 +383,21 @@
   {/if}
   {#if gate}
     <PlusDeCoeurs question={Math.min(run.answered + 1, run.total)} nom="marche" keep={false} onresume={() => (gate = false)} onquit={quit} />
+  {/if}
+  {#if explication && m}
+    <ExplicationSheet
+      titre={explicationTitre}
+      deep={m.deep}
+      idea={isConj ? fiche?.idee : lesson?.idea}
+      scene={isConj ? fiche?.scene : lesson?.scene}
+      steps={isConj ? fiche?.etapes : lesson?.steps}
+      recap={isConj ? fiche?.retenir : lesson?.body}
+      pitfall={isConj ? undefined : lesson?.pitfall}
+      examples={explicationExemples}
+      given={verdict === 'faux' ? given.split('|').join(' · ') : ''}
+      expected={q ? (q.solution ?? fill(q.ro, q.answer)) : ''}
+      onclose={() => (explication = false)}
+    />
   {/if}
 {/if}
 
@@ -430,6 +472,16 @@
   .listen { width: 44px; height: 44px; border-radius: 999px; background: var(--surface-2); border: 0; cursor: pointer; }
   .end-head { display: flex; gap: 14px; align-items: center; padding-top: 24px; }
   .end-title { display: flex; flex-direction: column; gap: 2px; }
+  /* Bouton « Comprendre pourquoi » : encadré, et séparé de Continuer pour qu'on ne le rate pas du pouce. */
+  .explain-link {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%;
+    margin-top: 12px; padding: 13px 14px; border-radius: 14px; cursor: pointer;
+    color: var(--v-tx, var(--text));
+    background: color-mix(in srgb, currentColor 9%, transparent);
+    border: 2px solid color-mix(in srgb, currentColor 55%, transparent);
+    font-family: var(--font-title); font-size: 15px; font-weight: 700;
+  }
+  .split { height: 1px; background: color-mix(in srgb, var(--text) 14%, transparent); margin: 14px -4px 2px; }
   /* Le score du premier coup passe devant l'XP (revue UX/UI du 2026-12-22) : c'est le seul chiffre qui parle d'apprentissage. */
   .score { font-size: 15px; font-weight: 700; color: var(--text); }
   .small { font-size: 13px; }

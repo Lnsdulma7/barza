@@ -62,6 +62,13 @@ export interface GramMarche {
   ex: AllyLine
   /** Coup de pouce, montré à chaque erreur. */
   tip: Localized
+  /**
+   * « Pourquoi ici » de la feuille « Comprendre pourquoi » (option E1, 2026-12-22) : la notion expliquée
+   * au regard de ce qu'on demande dans cette marche, en deux ou trois phrases. Le reste de la feuille
+   * (idée, pas à pas, à retenir, piège, exemples) vient de la leçon `lesson`. Absent = la feuille s'ouvre
+   * quand même, avec la leçon seule.
+   */
+  deep?: Localized
   exercises: GramEx[]
   /** 4 exercices « Autrement » après les 6 à trou. */
   autrement?: GramAutre[]
@@ -78,6 +85,8 @@ export interface ConjMarche {
   barza: Localized
   ex: AllyLine
   tip: Localized
+  /** « Pourquoi ici » de la feuille « Comprendre pourquoi » ; le reste vient de la fiche du temps. */
+  deep?: Localized
   /** Verbes du pack, dans l'ordre (le 1er sert au tableau de la carte « Le motif »). */
   verbs: string[]
   /** Personnes travaillées (indices dans les cases du temps : 0 = eu… 5 = ei / ele ; impératif : 0 = tu…). */

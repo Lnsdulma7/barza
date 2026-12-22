@@ -207,3 +207,14 @@ export const marche = {
   quitterTitre: 'Quit this step?',
   quitterTexte: 'Nothing is lost: your answers already count.',
 }
+
+/** « Understand why » sheet (option E1, chosen by Léo on 2026-12-22). */
+export const explication = {
+  bouton: 'Understand why',
+  fermer: 'Close the explanation',
+  pourquoiIci: 'Why here',
+  piege: 'The trap',
+  vraieVie: 'In real life',
+  retourExercice: 'Back to the exercise',
+  titreDefaut: 'The explanation',
+}

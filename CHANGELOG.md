@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.146.0 — 2026-12-22
+
+« Comprendre pourquoi » : une vraie explication après une réponse, sans quitter l'exercice.
+
+- Dans l'encadré de verdict (juste, presque juste ou faux), un bouton **Comprendre pourquoi** ouvre une feuille : « Pourquoi ici », l'idée, la scène de la vraie vie, la règle pas à pas, à retenir, le piège et des exemples. On la ferme par la croix, par Échap ou par le bouton retour d'Android, et l'encadré est toujours là (option E1 validée par Léo)
+- La feuille rappelle en haut ta réponse et la réponse attendue
+- La perte de cœur passe après la bonne réponse dans l'encadré : on ne lit plus la sanction avant l'enseignement
+- Nouveau champ de contenu `deep` sur une marche (format 2, documenté) : l'explication est **attachée à la notion, pas à l'exercice**. 33 explications de grammaire écrites et relues indépendamment ; la conjugaison suivra
+
 ## 0.145.0 — 2026-12-22
 
 Le bilan de fin de marche propose enfin les deux sorties.

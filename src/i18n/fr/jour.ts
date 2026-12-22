@@ -208,3 +208,14 @@ export const marche = {
   quitterTitre: 'Quitter cette marche ?',
   quitterTexte: 'Rien n’est perdu : tes réponses comptent déjà.',
 } as const
+
+/** Feuille « Comprendre pourquoi » (option E1 validée par Léo le 2026-12-22). */
+export const explication = {
+  bouton: 'Comprendre pourquoi',
+  fermer: 'Fermer l’explication',
+  pourquoiIci: 'Pourquoi ici',
+  piege: 'Le piège',
+  vraieVie: 'Dans la vraie vie',
+  retourExercice: 'Revenir à l’exercice',
+  titreDefaut: 'L’explication',
+} as const
