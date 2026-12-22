@@ -203,6 +203,8 @@ export function grammarSegments(packs: Pack[]): { id: string; lang: LangCode; te
   for (const pack of packs.filter((p) => p.lang !== 'ro'))
     for (const item of pack.items)
       for (const f of texts(item as unknown as Record<string, unknown>, item.id, pack.lang)) {
+        // Les explications en français citent de l'anglais entre « » : une fois les citations retirées, la phrase n'a plus de sens pour le correcteur.
+        if (/\.(body|idea|pitfall|explain|instruction|note)\./.test(f.path)) continue
         const plain = plainText(f.text, f.lang).replace(/\s+/g, ' ').trim()
         if ((plain.match(WORD) ?? []).length < 3) continue
         out.push({ id: `${pack.pack.id}\t${item.id}\t${f.path}`, lang: f.lang, text: plain })

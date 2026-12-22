@@ -1,4 +1,8 @@
 <script lang="ts">
+  import { getTargetLang, SPECIAL_LETTERS } from '../../engine/langs'
+  import { phrase } from '../../engine/phrases-langue'
+  // Langue apprise : attribut `lang` du texte appris (lecteurs d'écran, correcteur du clavier).
+  const langue = getTargetLang()
   import { t } from '../../i18n'
   import { frNb } from '../../engine/histoires'
   import Consigne from '../Consigne.svelte'
@@ -51,8 +55,10 @@
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import { heartsLive } from '../coeurs/store'
   import { savePaused, takePaused } from '../coeurs/paused'
+  import { eclatPourTon } from '../../engine/verdict-fx'
+  import { eclatVerdict } from '../fx/verdict'
 
-  const LETTERS = ['ă', 'â', 'î', 'ș', 'ț']
+  const LETTERS = SPECIAL_LETTERS[langue] ?? []
 
   let loading = $state(true)
   let items = $state<Map<string, CardItem>>(new Map())
@@ -372,7 +378,7 @@
     <div class="end-head">
       <Cigogne humeur={rate >= 0.7 ? 'fiere' : 'encourage'} taille={104} />
       <div class="end-title">
-        <span lang="ro" class="ocre bold small14">{rate >= 0.7 ? 'Bravo, Léo!' : 'Bine, Léo!'}</span>
+        <span lang={langue} class="ocre bold small14">{rate >= 0.7 ? phrase('bravoLeo') : phrase('bineLeo')}</span>
         <h1>{t('quiz.fin.titre')}</h1>
         <span class="muted small14">{t('quiz.fin.reussites', { n: quiz.firstTry, total: quiz.total })}</span>
       </div>
@@ -391,7 +397,7 @@
     {#if missedWords.length}
       <div class="card errors">
         <span class="bold">{t('quiz.fin.erreursARevoir', { n: missedWords.length })}</span>
-        <span lang="ro" class="muted small12">{missedWords.join(' · ')}</span>
+        <span lang={langue} class="muted small12">{missedWords.join(' · ')}</span>
         <span class="muted small12">{t('quiz.fin.parties')}</span>
       </div>
     {/if}
@@ -444,8 +450,8 @@
     <div class="prompt">
       <Consigne text={q.instruction} />
       {#if q.cloze}
-        <p lang="ro" class="cloze">{q.cloze.before}<span class="hole">{typed || '…'}</span>{q.cloze.after}</p>
-        <span class="muted small14 center-t">« {q.cloze.translation} » · {t('quiz.cloze.forme')} : <b lang="ro">{q.cloze.hint}</b></span>
+        <p lang={langue} class="cloze">{q.cloze.before}<span class="hole">{typed || '…'}</span>{q.cloze.after}</p>
+        <span class="muted small14 center-t">« {q.cloze.translation} » · {t('quiz.cloze.forme')} : <b lang={langue}>{q.cloze.hint}</b></span>
       {:else if deaf}
         <button class="deaf" aria-label={t('quiz.reecouter')} onclick={() => speakTarget(q!.speak)}>
           <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1C140C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
@@ -453,12 +459,12 @@
       {:else if q.promptLang === 'ro'}
         <div class="with-listen">
           {@render listen(q.speak)}
-          <span lang="ro" class="big-prompt">{q.prompt}</span>
+          <span lang={langue} class="big-prompt">{q.prompt}</span>
         </div>
       {:else}
         <span class="big-prompt">{frNb(q.prompt)}</span>
       {/if}
-      {#if hint && !verdict}<span class="lhint">{t('quiz.lanterne')} <b lang="ro">« {hint}… »</b></span>{/if}
+      {#if hint && !verdict}<span class="lhint">{t('quiz.lanterne')} <b lang={langue}>« {hint}… »</b></span>{/if}
     </div>
 
     <div class="spacer"></div>
@@ -477,7 +483,7 @@
       {:else if q.tiles}
         <div class="line-answer" aria-label={t('quiz.taPhrase')}>
           {#each placed as ti, pos}
-            <button class="tile placed" lang="ro" onclick={() => (placed = placed.filter((_, k) => k !== pos))}>{q.tiles[ti]}</button>
+            <button class="tile placed" lang={langue} onclick={() => (placed = placed.filter((_, k) => k !== pos))}>{q.tiles[ti]}</button>
           {:else}
             <span class="muted small14">{t('quiz.ordre.consigne')}</span>
           {/each}
@@ -487,22 +493,22 @@
         {/if}
         <div class="tiles">
           {#each q.tiles as tile, i}
-            <button class="tile" lang="ro" disabled={placed.includes(i)} onclick={() => (placed = [...placed, i])}>{tile}</button>
+            <button class="tile" lang={langue} disabled={placed.includes(i)} onclick={() => (placed = [...placed, i])}>{tile}</button>
           {/each}
         </div>
       {:else}
         <label class="field">
           <span class="muted small12">{t('quiz.saisie.taReponse')}</span>
-          <input bind:this={input} bind:value={typed} lang="ro" autocomplete="off" autocapitalize="off" spellcheck="false"
+          <input bind:this={input} bind:value={typed} lang={langue} autocomplete="off" autocapitalize="off" spellcheck="false"
             {...{ autocorrect: 'off' }} />
         </label>
-        <span class="muted small12">{t('quiz.saisie.diacritiques')}</span>
+        {#if langue === 'ro'}<span class="muted small12">{t('quiz.saisie.diacritiques')}</span>{/if}
       {/if}
     {/if}
 
     {#if verdict}
       <!-- S2 · Correction -->
-      <div class="feedback {title?.tone ?? verdict}" role="status">
+      <div class="feedback {title?.tone ?? verdict}" role="status" use:eclatVerdict={eclatPourTon(title?.tone ?? verdict)}>
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
         {#if timedOut}<span class="small14">{t('objetsMoteur.tempsEcoule')}</span>{/if}
         {#if reste !== undefined}<PerteCoeur {reste} />{/if}
@@ -521,7 +527,7 @@
           <p class="small14">{t('quiz.correction.presque')}</p>
         {/if}
         {#if item && (q.kind === 'trous' || q.kind === 'ordre' || verdict !== 'juste')}
-          <p class="small14 muted"><b lang="ro">{item.text}</b> : {item.fr}</p>
+          <p class="small14 muted"><b lang={langue}>{item.text}</b> : {item.fr}</p>
         {/if}
         {#if verdict === 'faux' && queued}
           <p class="small12 queued">{t('quiz.correction.ajoute')}</p>
@@ -533,7 +539,7 @@
       </div>
     {:else if !cut}
       <div class="bottom">
-        {#if isText}
+        {#if isText && LETTERS.length}
           <div class="letters" aria-label={t('quiz.saisie.lettres')}>
             {#each LETTERS as l}
               <button class="letter" onpointerdown={(e) => e.preventDefault()} onclick={() => insertLetter(l)}>{l}</button>

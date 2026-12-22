@@ -15,6 +15,8 @@
   import TableauNombres from './TableauNombres.svelte'
   import ComboFete from '../xp/ComboFete.svelte'
   import { isComboMilestone } from '../../engine/praise'
+  import { eclatPourTon } from '../../engine/verdict-fx'
+  import { eclatVerdict } from '../fx/verdict'
 
   let { palier = 2, onend, onquit }: {
     palier?: Palier
@@ -141,7 +143,7 @@
     </div>
   {:else if verdict === 'juste'}
     <div class="grow"></div>
-    <div class="feedback" class:excellent={title?.tone === 'excellent'} role="status">
+    <div class="feedback" class:excellent={title?.tone === 'excellent'} role="status" use:eclatVerdict={eclatPourTon(title?.tone ?? 'juste')}>
       <span class="v-title"><span lang={title?.lang}>{title?.text}</span> {unit(change(c))}</span>
       <span lang="ro" class="s14">{leiRo(change(c))}</span>
       <button class="btn block" onclick={next}>{i + 1 >= MARCHE_CLIENTS ? t('marcheJeu.resultat') : t('marcheJeu.suivant')}</button>

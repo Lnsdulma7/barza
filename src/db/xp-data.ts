@@ -5,10 +5,11 @@ import { startOfDay } from '../engine/queue'
 import { isMastered, skillId } from '../engine/skills'
 import { SKILL_MASTERED_DAYS } from '../engine/skills'
 import {
-  attemptEvent, computeStreak, conjTenseOf, dayKey, goalXp, groupByDay, streakMinXp, reviewEvent, scoreDay, testBonusXp, totalXp,
+  attemptEvent, computeStreakFrom, conjTenseOf, dayKey, goalXp, groupByDay, streakMinXp, reviewEvent, scoreDay, testBonusXp, totalXp,
   XP_RULES_VERSION, XP_TEST_BONUS_REASON, type StreakState, type XpAward, type XpEvent,
 } from '../engine/xp'
 import { State } from '../engine/srs'
+import { activeSecondsByDay, dayValidated, minutesFor, MINUTES_CUTOVER, streakSeconds, type Minutes, type StudyStamp } from '../engine/minutes'
 import { db, DEFAULT_PROFILE, type BarzaDB, type XpEntry } from './db'
 
 /** Niveau CECR de chaque élément des packs (mots, phrases, exercices, leçons, verbes). */
@@ -103,6 +104,13 @@ export interface XpContext {
   /** Bonus du jour (rappels de leçon), hors réponses. */
   todayBonuses: XpEntry[]
   streak: StreakState
+  /** Objectif du jour en minutes (5/10/15/20) et temps actif d'aujourd'hui, en secondes (≈, déduit de l'historique). */
+  minutes: Minutes
+  todaySeconds: number
+  /** Secondes d'activité qui valident la série aujourd'hui (moitié du temps prévu). */
+  streakSeconds: number
+  /** Jours validés pour la série : XP avant la bascule aux minutes (MINUTES_CUTOVER), temps actif ensuite. */
+  validated: Set<string>
   /** XP par jour (clé AAAA-MM-JJ) : jours figés et aujourd'hui. Pour le calendrier de série. */
   days: Map<string, number>
 }
@@ -129,8 +137,34 @@ export async function loadXpContext(now = new Date(), base: BarzaDB = db): Promi
   days.set(dayKey(now), today)
   // Gels achetés en boutique (lignes `lei:achat` de l'objet « gel »), par jour d'achat.
   const bought = entries.filter((e) => e.reason === 'lei:achat' && e.itemId === 'gel').map((e) => dayKey(e.at))
-  const goal = goalXp({ ...DEFAULT_PROFILE, ...profile })
-  return { total, today, goal, streakMin: streakMinXp(goal), todayAwards, todayBonuses, streak: computeStreak(days, now, (k) => streakMinXp(goal, k), bought), days }
+  const full = { ...DEFAULT_PROFILE, ...profile }
+  const goal = goalXp(full)
+  const seconds = await activeSecondsPerDay(base)
+  const validated = new Set<string>()
+  for (const k of new Set([...days.keys(), ...seconds.keys()]))
+    if (dayValidated(k, seconds.get(k) ?? 0, minutesFor(full, k), (days.get(k) ?? 0) >= streakMinXp(goal, k))) validated.add(k)
+  const todayKey = dayKey(now)
+  const minutes = minutesFor(full, todayKey)
+  return {
+    total, today, goal, streakMin: streakMinXp(goal), todayAwards, todayBonuses,
+    streak: computeStreakFrom(validated, now, bought),
+    minutes, todaySeconds: seconds.get(todayKey) ?? 0, streakSeconds: streakSeconds(minutes), validated, days,
+  }
+}
+
+/** Temps actif par jour depuis la bascule aux minutes (révisions + tentatives), en secondes. */
+export async function activeSecondsPerDay(base: BarzaDB = db): Promise<Map<string, number>> {
+  const [y, m, d] = MINUTES_CUTOVER.split('-').map(Number)
+  const since = new Date(y, m - 1, d)
+  const [log, att] = await Promise.all([
+    base.reviewLog.where('reviewedAt').aboveOrEqual(since).toArray(),
+    base.attempts.where('at').aboveOrEqual(since).toArray(),
+  ])
+  const stamps: StudyStamp[] = [
+    ...log.map((l) => ({ at: l.reviewedAt.getTime(), ms: l.durationMs })),
+    ...att.map((a) => ({ at: a.at.getTime(), ms: a.ms })),
+  ]
+  return activeSecondsByDay(stamps, dayKey)
 }
 
 export interface TestBonusResult { before: number; offered: number; after: number; goal: number; streakDay: number }

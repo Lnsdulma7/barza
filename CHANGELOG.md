@@ -1,10 +1,120 @@
 # Changelog
 
-## 0.138.0 — 2026-12-22
+## 0.151.0 — 2026-12-22
 
 Un seul test de niveau, adaptatif.
 
-- **Test de niveau** : plus de choix entre test rapide et test complet (retiré après un benchmark des concurrents — aucun ne fait poser ce choix). Un seul test : il pose toujours le cœur (12 questions, une par niveau et par bloc), puis continue sur les 16 questions restantes seulement si le profil est avancé ou ambigu et pas un sans-faute ; sinon il s'arrête là. Lien « Je débute » toujours disponible.
+- **Test de niveau** : plus de choix entre test rapide et test complet (retiré après un benchmark des concurrents — aucun ne fait poser ce choix). Un seul test : il pose toujours le cœur (12 questions, une par niveau et par bloc), puis continue sur les 16 questions restantes seulement si le profil est avancé ou ambigu et pas un sans-faute ; sinon il s'arrête là. Lien « Je débute » toujours disponible
+- Pendant la suite, l'écran ne réaffiche plus « Bloc 1 sur 8 » : titre de bloc nu + compteur relatif à la phase (n/12 puis n/16 max), et un écran « On continue un peu » (cigogne) prévient une seule fois avant d'enchaîner, sans surprise
+- Quitter en pleine suite garde le score déjà acquis (le cœur complet suffit à un résultat fiable) au lieu de tout jeter
+- Points moteur prêts pour l'écran « niveau ressenti + raisons d'apprendre » (maquette dans un autre fil) : le ressenti choisit l'ordre de départ du cœur par bloc, les raisons orientent la question retenue à thème égal (28 questions taguées) ; aucun des deux ne change le nombre de questions ni la règle d'arrêt
+- Bonus d'XP de bienvenue après le test (jusqu'au curseur de série validée), prêt côté moteur mais pas encore branché à l'écran
+
+## 0.150.0 — 2026-12-22
+
+Storklang v9 : trois packs d'anglais A2 de plus.
+
+- **Voyage et tourisme** (leçon « could », demandes polies), **Émotions et sentiments** (leçon « because / so »), **Démarches et administration** (leçon « have to ») : 150 éléments, 18 exercices. Anglais A2 = 8 packs, ≈ 405 éléments
+- Mêmes contrôles : orthographe, grammaire, fréquence, aller-retour de traduction, relecture indépendante (non native, une dizaine de corrections appliquées : « fill out », « check », présent continu pour les projets, vouvoiement au guichet), anglais américain
+
+## 0.149.0 — 2026-12-22
+
+Storklang v9 : retouches du monde anglais.
+
+- Pages de défi d'allié après la session : Nan Peggy, Dev, Olly et Rosie parlent anglais (la Bunica et ses amis restent pour le roumain)
+- Carnet du profil : l'icône est Nan Peggy en anglais
+- Voyage : le sous-titre de l'étape est tronqué proprement au lieu de passer sous le premier nœud
+## 0.148.0 — 2026-12-22
+
+Objectif du jour en minutes : la logique (aucun nouvel écran).
+
+- Nouveau réglage « minutes par jour » (5, 10, 15, 20) dans le profil, avec l'historique des changements : un changement s'applique **le lendemain** (sauf le tout premier choix), donc la session et le seuil de série d'un jour ne bougent jamais en cours de journée. Sans réglage, les minutes se déduisent de l'ancien objectif (200/400/600/900 XP = 5/10/15/20 min) : rien à migrer, rien n'est perdu
+- Répartition du budget (environ, durées estimées 25 s par carte, 40 s par exercice) : 5 min = 3 cartes, 3 mots, 3 exercices ; 10 min = 8, 4, 6 ; 15 min = 14, 5, 10 ; 20 min = 18, 5, 15 ; compréhension et répliques à dire en plus. La session du jour et le sous-titre de l'accueil suivent ce budget
+- Le temps actif d'un jour est déduit de l'historique (révisions et tentatives, pauses de plus de 90 s écartées) : rien de plus stocké
+- La série se valide à la **moitié du temps prévu** à partir du 23 décembre 2026. Avant cette date elle reste calculée sur l'XP, donc aucune série existante n'est cassée. L'XP devient un score interne
+- Pas encore branchés (en attente des maquettes validées) : écran de réglage, jauge d'avancement de l'accueil, pages de célébration (encore déclenchées par l'XP)
+
+## 0.147.0 — 2026-12-22
+
+Storklang v9 : le monde anglais est branché au voyage.
+
+- **Voyage anglais** (`content/voyage/voyage.en.json`) : 8 villes (London, Windsor, Sherwood, The Fens, Durham, Cornwall, Yorkshire, The Highlands), 6 alliés (Nan Peggy, Olly, Rosie, Dev, Morwenna, Hamish) avec leurs 5 répliques. Quand on apprend l'anglais, le chemin, l'écran d'étape, le Carnet, les boss, les trophées et les récompenses suivent ce monde ; le roumain ne change pas
+- Le monde est choisi au démarrage d'après une copie locale de la langue apprise (rechargement unique si elle était en retard) ; progression et identifiants intacts (aucun id commun entre les deux mondes)
+- 24 dessins origami des alliés anglais ; bulles « parle » et « pensif » en prune pour toute la troupe, roumaine comprise (lisibles à 24 px)
+- Glose des répliques masquée quand l'interface est dans la langue apprise ; l'écran de récompense d'étape fait parler l'allié de la ville, pas Nea Nicu
+- Pas encore en anglais : boss de grammaire jouables (« bientôt »), trophées de mini-boss, objets
+- Relecture indépendante (non native) des répliques ; doutes : « I've worked on this line » (present perfect, niveau B1), prononciation de « loch », « moor », « Durham », « Morwenna » par la voix américaine
+
+## 0.146.0 — 2026-12-22
+
+Storklang v9 : les cinq premiers packs d'anglais A2.
+
+- **Le travail et les métiers** (leçon « present continuous »), **Les études et l'école** (leçon « past simple »), **Se loger et déménager** (leçon « comparatifs »), **Faire les courses et payer** (leçon « some, any, much, many »), **Loisirs et sorties** (leçon « be going to ») : 253 mots et expressions, 30 exercices. L'anglais compte 16 packs, environ 830 éléments (A1 : environ 575, A2 : environ 255)
+- Mêmes contrôles : orthographe, grammaire, fréquence, aller-retour de traduction, relecture indépendante (non native), anglais américain (livres plutôt que kilos, utilities, security deposit)
+
+## 0.145.0 — 2026-12-22
+
+Storklang v9 : trois packs d'anglais A1 de plus.
+
+- **Le temps et les saisons** (leçon « it is, it's raining »), **Vêtements et couleurs** (leçon « adjectif avant le nom »), **Transports et voyage** (leçon « by + transport ») : 154 mots et expressions, 18 exercices. L'anglais A1 compte 11 packs, environ 575 éléments
+- Mêmes contrôles que les précédents : orthographe, grammaire, fréquence, aller-retour de traduction, relecture indépendante (non native), anglais américain
+
+## 0.144.0 — 2026-12-22
+
+Storklang v9 : quatre nouveaux packs d'anglais A1 et le frère de Barza s'appelle Cocor.
+
+- **La maison et les objets** (leçon « there is / there are »), **Les verbes de tous les jours** (leçon « can »), **La ville et demander son chemin** (leçon « where is » et prépositions de lieu), **Le corps et la santé** : 207 mots et expressions de plus, 18 exercices. L'anglais A1 compte maintenant 8 packs, environ 420 éléments
+- Passés par les contrôles automatiques, l'aller-retour de traduction à l'aveugle et une relecture indépendante (non native) : anglais américain (« second floor » = premier étage, « across from »), glosses précisées, réponses acceptées élargies
+- Le frère de Barza s'appelle **Cocor** dans toutes les langues (choix de Léo) : quête, trophées et textes remplacent « Cocostârc »
+
+## 0.143.0 — 2026-12-22
+
+Storklang v9 : les 16 boss du monde anglais entrent dans l'app (données seulement).
+
+- 64 dessins origami (8 super boss de ville et 8 boss d'Apprendre, 4 humeurs chacun), tels que figés dans le fil des maquettes
+- Quête anglaise `content/quete/quete.en.json` : 8 villes de Londres aux Highlands, répliques en anglais américain simple, relues par un relecteur indépendant (non natif, 9 corrections), traduites en français
+- Le moteur lit le texte appris sous `text` (`normalizeQuete`) ; `queteOf(lang)` choisit la quête. Pas encore branchée aux écrans : les étapes du voyage anglais viennent ensuite
+- Exemples de prix en dollars dans le pack Nombres (anglais américain partout)
+
+## 0.142.0 — 2026-12-22
+
+Storklang v9 : trois nouveaux packs d'anglais A1.
+
+- **Famille** (45 mots et expressions, leçon « have », 8 exercices), **Nourriture et boissons** (52, leçon « like / want / I'd like », 6 exercices), **Nombres, jours et heure** (56, leçon « at / on / in » et l'heure, 6 exercices) : 150 mots et expressions de plus
+- Passés par les contrôles automatiques (orthographe, typographie, fuite de la réponse, grammaire LanguageTool, fréquence), l'aller-retour de traduction et une relecture indépendante (non native) : 14 corrections appliquées (habitude « on Mondays », « douze heures », anglais américain signalé, réponses acceptées, glosses)
+- Le contrôle de grammaire ignore les explications françaises qui citent de l'anglais (faux positifs)
+
+## 0.141.0 — 2026-12-22
+
+Éclat de papier sur le bandeau de verdict « juste » (choix de Léo).
+
+- Le bandeau de retour arrive d'un coup et laisse échapper une gerbe d'éclats de papier par son bord haut, dans le vert de la bonne réponse
+- Uniquement sur un « juste » simple : rien sur presque juste, faux, abandon, ni sur « excellent », qui lance déjà ses confettis
+- Rien non plus si « réduire les animations » est actif ; partout ailleurs le bandeau garde son arrivée d'origine
+
+## 0.140.0 — 2026-12-22
+
+Storklang v9 : l'apprentissage de l'anglais ne parle plus de roumain.
+
+- Consignes (« Traduis en … », « Dis-le en … », QCM, saisie) avec le nom de la langue apprise (`{cible}`, connu de tout message)
+- Sens des cartes « EN → FR » au lieu de « RO → … »
+- Barre de lettres spéciales et rappel des diacritiques : roumain seulement, lettres propres à chaque langue (`SPECIAL_LETTERS`)
+- Lire & parler : les histoires et « Chez Bunica » sont marquées « pas encore disponibles » en dehors du roumain
+
+## 0.139.0 — 2026-12-22
+
+Storklang v9 : textes appris des écrans de révision en langue apprise.
+
+- Quiz, Réviser, fiche d'une carte, points faibles et séances de grammaire : l'attribut `lang` suit la langue apprise (lecteurs d'écran, correcteur du clavier) au lieu du roumain en dur
+- Félicitations de fin de séance (« Bravo, Léo! ») dans la langue apprise
+- Tuiles de mots du Quiz : mise en minuscules selon la langue apprise
+
+## 0.138.0 — 2026-12-22
+
+Storklang v9 : voyage en anglais et pastille de langue.
+
+- Étapes du voyage, cartes de culture, sujets de boss et fiches des alliés traduits en anglais (`en` dans content/voyage/voyage.json) ; test qui exige l'anglais sur chaque texte
+- Pastille de l'accueil : code « EN » et niveau A1 quand on apprend l'anglais (au lieu du drapeau roumain et de B1)
 
 ## 0.137.0 — 2026-12-22
 

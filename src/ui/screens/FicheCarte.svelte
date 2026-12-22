@@ -1,4 +1,7 @@
 <script lang="ts">
+  import { getTargetLang } from '../../engine/langs'
+  // Langue apprise : attribut `lang` du texte appris (lecteurs d'écran, correcteur du clavier).
+  const langue = getTargetLang()
   import { t } from '../../i18n'
   import { localeOf, sens, tSplit } from '../../i18n/helpers'
   import { getUiLang, tx } from '../../engine/langs'
@@ -95,7 +98,7 @@
         </button>
       {/if}
       <div class="wt">
-        <span lang="ro" class="ro">{item.text}</span>
+        <span lang={langue} class="ro">{item.text}</span>
         <span class="fr">{item.fr}</span>
       </div>
       {#if view.status}<span class="pill st-{view.status}">{statusLabel(view.status)}</span>{/if}
@@ -109,7 +112,7 @@
       <div class="card altbox">
         <span class="bold small13">{t('fiche.onDitAussi')}</span>
         {#each item.alt as a}
-          <span class="note"><b lang="ro">{a.text}</b>{#if a.note} : {tx(a.note)}{/if}</span>
+          <span class="note"><b lang={langue}>{a.text}</b>{#if a.note} : {tx(a.note)}{/if}</span>
         {/each}
       </div>
     {/if}
@@ -131,7 +134,7 @@
 
     {#each item.examples as ex}
       <div class="ex">
-        <span lang="ro" class="ex-ro">{ex.text}</span>
+        <span lang={langue} class="ex-ro">{ex.text}</span>
         <span class="muted small13">{ex.fr}</span>
       </div>
     {/each}
@@ -181,7 +184,7 @@
   <div class="scrim" role="presentation" onclick={() => (confirmReset = false)}></div>
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="reset-title">
     <div class="handle" aria-hidden="true"></div>
-    <h1 id="reset-title">{reinitTitre[0]}<span lang="ro">{view.item.text}</span>{reinitTitre[1]}</h1>
+    <h1 id="reset-title">{reinitTitre[0]}<span lang={langue}>{view.item.text}</span>{reinitTitre[1]}</h1>
     <p class="muted">
       {t('fiche.reinitTexte')}
       {#if view.hasProd}{t('fiche.reinitProd', { source: getUiLang().toUpperCase(), cible: 'RO' })}{/if}

@@ -33,7 +33,7 @@ export const vitrine = {
   info: '{qty} · première le {date}',
   infoParfait: '{qty} · dont sans faute · première le {date}',
   pasGagne: 'Pas encore gagné',
-  retrouver: 'Retrouver Cocostârc',
+  retrouver: 'Retrouver Cocor',
   dontUn: 'dont 1 sans faute',
   obtenu: 'obtenu ✓',
   manqueParfait: 'manque le sans faute',

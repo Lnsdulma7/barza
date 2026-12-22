@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { BOOT_TARGET_LANG } from '../../engine/langs'
   import { liveQuery } from 'dexie'
   import { db } from '../../db/db'
   import { GIVRE, xpLive } from '../xp/store'
@@ -101,7 +102,7 @@
     <a href="#/profil/erreurs"><span class="gi"><PixIco name="err" size={30} /></span><span class="grow"><b>{t('profil.erreurs.titre')}</b><span>{hub ? (hub.errorPoints ? t('profil.erreurs.sous', { n: hub.errorPoints }) : t('profil.erreurs.rien')) : t('profil.erreurs.sousVide')}</span></span>{@render chevron()}</a>
     <a href="#/profil/succes"><span class="gi"><PixIco name="med" size={30} /></span><span class="grow"><b>{t('profil.succes.titre')}</b><span>{t('profil.succes.sous')}</span></span>{@render chevron()}</a>
     <a href="#/profil/records"><span class="gi"><PixIco name="rec" size={30} /></span><span class="grow"><b>{t('profil.records.titre')}</b><span>{t('profil.records.sous')}</span></span>{@render chevron()}</a>
-    <a href="#/profil/carnet"><span class="gi"><img class="px" src={allySprite('bunica')} alt="" width="24" height="26" /></span><span class="grow"><b>{t('profil.famille.titre')}</b><span>{$journey ? t('profil.famille.sous', { n: $journey.met.length, total: ALLIES.size }) : t('profil.famille.sousVide')}</span></span>{@render chevron()}</a>
+    <a href="#/profil/carnet"><span class="gi"><img class="px" src={allySprite(BOOT_TARGET_LANG === 'en' ? 'peggy' : 'bunica')} alt="" width="24" height="26" /></span><span class="grow"><b>{t('profil.famille.titre')}</b><span>{$journey ? t('profil.famille.sous', { n: $journey.met.length, total: ALLIES.size }) : t('profil.famille.sousVide')}</span></span>{@render chevron()}</a>
     <a href="#/profil/fetes"><span class="gi"><Icone objet={{ icone: 'martisor' }} size={30} /></span><span class="grow"><b>{t('profil.fetes.titre')}</b><span>{t('profil.fetes.sous')}</span></span>{@render chevron()}</a>
     <a href="#/profil/album"><span class="gi"><img class="px" src={skinIcon('craciun:potion')} alt="" width="24" height="24" /></span><span class="grow"><b>{t('profil.album.titre')}</b><span>{t('profil.album.sous')}</span></span>{@render chevron()}</a>
     <a href="#/profil/coeurs"><span class="gi"><img class="px" src={objetIcon('coeur')} alt="" width="22" height="22" /></span><span class="grow"><b>{t('profil.coeurs.titre')}</b><span>{$heartsLive ? `${t('profil.coeurs.sous', { n: $heartsLive.count })}${$heartsLive.nextAt ? t('profil.coeurs.prochain', { heure: hhmm($heartsLive.nextAt) }) : ''}` : t('profil.coeurs.sousVide')}</span></span>{@render chevron()}</a>

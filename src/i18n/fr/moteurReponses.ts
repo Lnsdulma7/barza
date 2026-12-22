@@ -27,15 +27,15 @@ export const praise = {
 } as const
 
 export const quizTypes = {
-  qcmRec: 'QCM roumain → français',
-  qcmProd: 'QCM français → roumain',
+  qcmRec: 'QCM {cible} → français',
+  qcmProd: 'QCM français → {cible}',
   taper: 'Traduction à taper',
   trous: 'Phrase à trous',
   ordre: 'Mots dans l’ordre',
   consigneExpression: 'Que veut dire cette expression ?',
   consigneMot: 'Que veut dire ce mot ?',
-  consigneRoumain: 'Comment dit-on en roumain ?',
-  consigneTaper: 'Traduis en roumain',
+  consigneRoumain: 'Comment dit-on en {cible} ?',
+  consigneTaper: 'Traduis en {cible}',
   consigneTrous: 'Complète la phrase',
   consigneOrdre: 'Remets les mots dans l’ordre',
 } as const

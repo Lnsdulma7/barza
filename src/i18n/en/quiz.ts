@@ -50,7 +50,7 @@ export const quiz = {
   saisie: {
     taReponse: 'Your answer',
     diacritiques: 'Diacritics count: ș and ț with a comma.',
-    lettres: 'Romanian letters',
+    lettres: 'Special letters',
     valider: 'Check',
     jeNeSaisPas: 'I don’t know',
   },

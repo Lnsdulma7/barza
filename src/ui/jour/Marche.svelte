@@ -33,6 +33,8 @@
   import { answerFeedback, feedback } from '../sfx'
   import { endFlow, inFlow, startConj } from './apprendre'
   import { go } from '../router.svelte'
+  import { eclatPourTon } from '../../engine/verdict-fx'
+  import { eclatVerdict } from '../fx/verdict'
 
   let { marcheId }: { marcheId: string } = $props()
 
@@ -306,7 +308,7 @@
     </div>
     <div class="spacer"></div>
     {#if verdict}
-      <div class="feedback {title?.tone ?? verdict}" role="status">
+      <div class="feedback {title?.tone ?? verdict}" role="status" use:eclatVerdict={eclatPourTon(title?.tone ?? verdict)}>
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
         {#if reste !== undefined}<PerteCoeur {reste} />{/if}
         {#if verdict === 'faux' && given}<div class="pair"><span class="muted small">{t('marche.taReponse')}</span><span lang="ro" class="strike">{given.split('|').join(' · ')}</span></div>{/if}

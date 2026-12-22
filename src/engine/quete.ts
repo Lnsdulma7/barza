@@ -1,5 +1,5 @@
 // Quête de Barza (v0.17, histoire A « Le nid vide » VALIDÉE par Léo le 2026-12-13) : Barza cherche son frère
-// Cocostârc de ville en ville. Chaque ville a un super boss (garde la sortie) et un boss d'Apprendre.
+// Cocor de ville en ville. Chaque ville a un super boss (garde la sortie) et un boss d'Apprendre.
 // Les textes viennent de content/quete/quete.json. Moteur pur, sans accès à la base.
 import type { Line } from './journey'
 import type { Localized } from './langs'
@@ -17,6 +17,31 @@ export interface QueteFile {
   version: string
   story: { title: Localized; brother: string; defiBarza: Line; defiBoss: Line; finale: Line }
   cities: QueteCity[]
+}
+
+/**
+ * Les quêtes et voyages des langues autres que le roumain portent le texte appris sous `text` (format de contenu 3) ;
+ * le moteur et l'interface lisent encore `ro` : on convertit à la lecture, sans toucher au fichier.
+ */
+export function normalizeQuete(raw: unknown): QueteFile {
+  return normalizeLearned(raw) as QueteFile
+}
+
+/** Convertit `{ text, fr }` en `{ ro, fr }` partout dans un fichier de contenu (quête, voyage). */
+export function normalizeLearned(raw: unknown): unknown {
+  const walk = (v: unknown): unknown => {
+    if (Array.isArray(v)) return v.map(walk)
+    if (v && typeof v === 'object') {
+      const o = v as Record<string, unknown>
+      if (typeof o.text === 'string' && typeof o.fr === 'string' && !('ro' in o)) {
+        const { text, ...rest } = o
+        return { ...(walk(rest) as object), ro: text }
+      }
+      return Object.fromEntries(Object.entries(o).map(([k, x]) => [k, walk(x)]))
+    }
+    return v
+  }
+  return walk(raw)
 }
 
 export interface DefiBubble { who: 'boss' | 'barza'; ro: string; fr: string }

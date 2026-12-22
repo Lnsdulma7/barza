@@ -1,15 +1,12 @@
 // Petits assistants de formatage pour l'interface : sens d'une carte, locale des dates.
-import { getUiLang, type LangCode } from '../engine/langs'
+import { getTargetLang, getUiLang, type LangCode } from '../engine/langs'
 import { t, type MessageKey } from './index'
 import { fr } from './fr'
 import { PERIOD_IDS, type Period } from '../engine/progress'
 
-/** Langue apprise affichée (en attendant le profil par langue : roumain). */
-const TARGET_LABEL = 'RO'
-
 /** « RO → FR » (comprendre) ou « FR → RO » (produire), selon la langue d'interface. */
 export function sens(direction: 'rec' | 'prod'): string {
-  return t(direction === 'rec' ? 'commun.sensRec' : 'commun.sensProd', { source: getUiLang().toUpperCase(), cible: TARGET_LABEL })
+  return t(direction === 'rec' ? 'commun.sensRec' : 'commun.sensProd', { source: getUiLang().toUpperCase(), cible: getTargetLang().toUpperCase() })
 }
 
 const LOCALES: Record<LangCode, string> = {

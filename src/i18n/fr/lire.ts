@@ -19,6 +19,7 @@ export const lireParler = {
     one: '{total} histoires B1 · {n} lue',
     other: '{total} histoires B1 · {n} lues',
   },
+  pasEncoreLangue: 'Pas encore disponibles en {cible}',
   bientot: 'bientôt',
   tuiles: {
     jeuxRole: { titre: 'Jeux de rôle', sous: 'Choisis ta réplique' },
