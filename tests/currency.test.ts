@@ -22,6 +22,7 @@ describe('monnaie selon la langue apprise', () => {
     setTargetLang('en'); setUiLang('en')
     expect(t('jeuDuJour.rends')).toContain('lei')
     expect(t('tableauNombres.direLei')).toContain('lei')
+    expect(t('minijeuMoteur.nombres.unAdix.note' as never)).toContain('doi lei')
   })
   it('donne lei par défaut', () => { expect(currencyName('ro', 'fr')).toBe('lei'); expect(currencyName('es', 'fr')).toBe('lei') })
 })

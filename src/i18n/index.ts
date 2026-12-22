@@ -49,26 +49,26 @@ export function fill(text: string, vars?: Vars): string {
  * Ex. : `t('accueil.motsARevoir', { n: 3 })` → « 3 mots à revoir ».
  */
 export function t(key: MessageKey, vars?: Vars, lang: LangCode = getUiLang()): string {
-  return localizeCurrency(key, tRaw(key, vars, lang), lang)
-}
-
-/** « lei » devient la monnaie de la langue apprise (crowns en anglais), sauf dans le Marché et les leçons de roumain. */
-function localizeCurrency(key: string, text: string, ui: LangCode): string {
-  const name = currencyName(getTargetLang(), ui)
-  if (name === 'lei' || CURRENCY_FIXED_PREFIXES.some((p) => key.startsWith(p))) return text
-  return text.replace(/\blei\b/g, name).replace(/\bLei\b/g, name[0].toUpperCase() + name.slice(1))
-}
-
-function tRaw(key: MessageKey, vars: Vars | undefined, lang: LangCode): string {
   for (const l of new Set<LangCode>([lang, 'en', 'fr'])) {
     const msg = find(catalogs[l], key)
     if (msg == null) continue
-    if (typeof msg === 'string') return fill(msg, vars)
+    if (typeof msg === 'string') return fill(localizeCurrency(key, msg, lang), vars)
     const n = typeof vars?.n === 'number' ? vars.n : Number(vars?.n ?? 1)
     const form = new Intl.PluralRules(l).select(n)
-    return fill(msg[form] ?? msg.other, vars)
+    return fill(localizeCurrency(key, msg[form] ?? msg.other, lang), vars)
   }
   return key
+}
+
+/**
+ * « lei » devient la monnaie de la langue apprise (crowns en anglais), sauf dans le Marché et les leçons de roumain.
+ * Appliqué au gabarit, avant le remplissage des variables : un mot inséré par une variable n'est jamais réécrit.
+ */
+function localizeCurrency(key: string, text: string, ui: LangCode): string {
+  if (!/lei/i.test(text)) return text
+  const name = currencyName(getTargetLang(), ui)
+  if (name === 'lei' || CURRENCY_FIXED_PREFIXES.some((p) => key.startsWith(p))) return text
+  return text.replace(/\blei\b/g, name).replace(/\bLei\b/g, name[0].toUpperCase() + name.slice(1)).replace(/\bLEI\b/g, name.toUpperCase())
 }
 
 /** Clés d'un catalogue, pour les contrôles. */

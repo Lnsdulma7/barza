@@ -85,7 +85,7 @@ const CURRENCY: Partial<Record<LangCode, Partial<Record<LangCode, string>>>> = {
 
 /** Textes qui restent en lei quelle que soit la langue apprise : le Marché, les leçons et le contenu du roumain. */
 export const CURRENCY_FIXED_PREFIXES = [
-  'marcheJeu.', 'tableauNombres.', 'apprendre.', 'lecon.', 'gramTheme.', 'coeurPages.',
+  'marcheJeu.', 'tableauNombres.', 'minijeuMoteur.', 'apprendre.', 'lecon.', 'gramTheme.', 'coeurPages.',
   'carteJeu.titreMarche', 'jeuDuJour.demainMarche', 'jeuDuJour.rends',
 ]
 
