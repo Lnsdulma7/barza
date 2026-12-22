@@ -16,7 +16,9 @@ describe('orthographe (dictionnaires Hunspell)', () => {
     expect(misspelled('Buenos dias, ¿comoo estas?', 'es')).toContain('comoo')
     expect(misspelled('Guten Morgen, wie geht es dir?', 'de')).toEqual([])
     expect(misspelled('Guten Morgn, wie geht es dir?', 'de')).toEqual(['Morgn'])
-    expect(misspelled('Buongiorno, come stta?', 'it')).toEqual([]) // pas de dictionnaire italien utilisable
+    expect(misspelled('Buongiorno, come sta? Un\'amica è qui perché.', 'it')).toEqual([])
+    expect(misspelled('Buongiorno, come stta?', 'it')).toEqual(['stta'])
+    expect(misspelled('Das Kinderzimmer ist klein.', 'de')).toEqual([]) // mot composé
   })
 
   it('accepte les contractions anglaises, les élisions françaises et les mots du lexique', () => {
@@ -116,14 +118,6 @@ describe('cas limites des garde-fous', () => {
     v.fr = 'restaurant'
     v.examples = [{ text: 'A good restaurant.', fr: 'Un bon restaurant.' }]
     expect(msgs(p)).not.toMatch(/fuite/)
-  })
-
-  it('l’allemand ne bloque pas sur un mot composé (avertissement)', () => {
-    const p = en()
-    p.lang = 'de'
-    p.pack.id = 'de.core.a1.test'
-    const r = qualityReport([p])
-    expect(r.warnings.length).toBeGreaterThan(0)
   })
 
   it('les packs roumains : la traduction française n’est qu’un avertissement', () => {

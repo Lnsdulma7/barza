@@ -5,25 +5,25 @@
 // française des packs roumains, déjà relue à la main, ne produit que des avertissements.
 import { readFileSync, existsSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
-import nspell from 'nspell'
+import { createRequire } from 'node:module'
 import dictEn from 'dictionary-en'
 import dictFr from 'dictionary-fr'
 import dictEs from 'dictionary-es'
 import dictDe from 'dictionary-de'
+import dictIt from 'dictionary-it'
 import type { Pack } from '../src/engine/content-types.ts'
 import { LANGS, type LangCode } from '../src/engine/langs.ts'
 
 export interface QualityProblem { pack: string; item?: string; message: string }
 export interface QualityReport { errors: QualityProblem[]; warnings: QualityProblem[] }
 
-// Les paquets `dictionary-*` typent `aff` et `dic` en Uint8Array, nspell les attend en Buffer : mêmes octets.
-const asDict = (d: unknown) => d as Parameters<typeof nspell>[0]
+// Nodehun est le vrai Hunspell (module natif, outil de développement seulement) : il gère les mots composés allemands et
+// le dictionnaire italien, que la version en JavaScript pur (nspell) ne savait pas traiter.
+const { Nodehun } = createRequire(import.meta.url)('nodehun') as typeof import('nodehun')
+type Dict = { aff: Uint8Array; dic: Uint8Array }
+const DICTIONARIES: Partial<Record<LangCode, Dict>> = { en: dictEn, fr: dictFr, es: dictEs, de: dictDe, it: dictIt }
 
-// Italien : le dictionnaire Hunspell (dictionary-it 2.0.0) rend nspell inutilisable (plus d'une minute sans terminer).
-// L'italien n'a donc pas de contrôle orthographique automatique : relecteur indépendant et typographie seulement.
-const DICTIONARIES: Partial<Record<LangCode, Parameters<typeof nspell>[0]>> = { en: asDict(dictEn), fr: asDict(dictFr), es: asDict(dictEs), de: asDict(dictDe) }
-
-type Speller = ReturnType<typeof nspell>
+type Speller = InstanceType<typeof Nodehun>
 const spellers = new Map<LangCode, Speller | null>()
 
 /** Mots acceptés en plus du dictionnaire : prénoms, noms propres, mots de la langue du jeu (content/lexique/<langue>.txt). */
@@ -37,8 +37,8 @@ function lexicon(lang: LangCode, name: string = lang): string[] {
 function speller(lang: LangCode): Speller | null {
   if (spellers.has(lang)) return spellers.get(lang)!
   const dict = DICTIONARIES[lang]
-  const s = dict ? nspell(dict) : null
-  if (s) for (const w of lexicon(lang)) s.add(w)
+  const s = dict ? new Nodehun(Buffer.from(dict.aff), Buffer.from(dict.dic)) : null
+  if (s) for (const w of lexicon(lang)) s.addSync(w)
   spellers.set(lang, s)
   return s
 }
@@ -50,7 +50,7 @@ export function plainText(raw: string, lang?: LangCode): string {
   const quote = (_all: string, inner: string) => {
     const words = inner.match(WORD) ?? []
     const s = lang ? speller(lang) : null
-    const mine = s ? words.filter((w) => s.correct(w) || s.correct(w.toLowerCase())).length : 0
+    const mine = s ? words.filter((w) => s.spellSync(w) || s.spellSync(w.toLowerCase())).length : 0
     return words.length > 4 && s && mine * 2 > words.length ? ` ${inner} ` : ' '
   }
   return raw
@@ -69,7 +69,7 @@ export function misspelled(text: string, lang: LangCode, known: ReadonlySet<stri
   const s = speller(lang)
   if (!s) return []
   const bad: string[] = []
-  const ok = (w: string) => s.correct(w) || s.correct(w.toLowerCase())
+  const ok = (w: string) => s.spellSync(w) || s.spellSync(w.toLowerCase())
   for (const w of plainText(text, lang).match(WORD) ?? []) {
     if (ok(w) || known.has(w.toLowerCase())) continue
     const parts = w.split(/['’-]/).filter((p) => p.length > 1)
@@ -177,8 +177,7 @@ export function qualityReport(packs: Pack[]): QualityReport {
         for (const r of TYPO[f.lang] ?? []) if (r.bad.test(typed)) add(item.id, `${f.path} : ${r.why} (« ${f.text.slice(0, 40)} »)`, f.lang === 'fr' && pack.lang === 'ro' ? 'warn-in-ro' : 'error')
         // Orthographe.
         const bad = [...new Set(misspelled(f.text, f.lang, f.kind === 'source' ? taught : undefined))]
-        // Allemand : nspell ne sait pas former les mots composés (Kinderzimmer refusé) ; avertissement seulement.
-        if (bad.length) add(item.id, `${f.path} : mot(s) inconnu(s) du dictionnaire ${f.lang} : ${bad.slice(0, 6).join(', ')} (faute, ou à ajouter à content/lexique/${f.lang}.txt)`, f.lang === 'de' ? 'warn' : f.lang === 'fr' && pack.lang === 'ro' ? 'warn-in-ro' : 'error')
+        if (bad.length) add(item.id, `${f.path} : mot(s) inconnu(s) du dictionnaire ${f.lang} : ${bad.slice(0, 6).join(', ')} (faute, ou à ajouter à content/lexique/${f.lang}.txt)`, f.lang === 'fr' && pack.lang === 'ro' ? 'warn-in-ro' : 'error')
         // Phrase : majuscule initiale.
         if (f.kind === 'learned' && f.sentence && /^\p{Ll}/u.test(f.text) && pack.lang !== 'ro') add(item.id, `${f.path} : une phrase commence par une majuscule (« ${f.text.slice(0, 40)} »)`)
       }
