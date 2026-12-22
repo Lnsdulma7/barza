@@ -32,3 +32,6 @@ const ACC_EN = {
 Object.assign(ACC, { casquette: ACC_EN.casquette, bonnet: ACC_EN.bonnet, houx: ACC_EN.houx, chene: ACC_EN.chene, tasse: ACC_EN.tasse, marron: ACC_EN.marron });
 /* x, y, taille, rotation dans le repère du sprite de Barza (-2 8 80 80) */
 Object.assign(ACC_AT, { casquette: [28, 9, 33, -5], bonnet: [28, 7, 32, -11], chene: [26, 7, 36, -5], houx: [14, 50, 21, -8], tasse: [13, 48, 23, -5], marron: [18, 46, 21, 8] });
+// Icônes de boutique des six accessoires (assets/icones/<nom>.svg, lot « icones » de gen.mjs).
+for (const k of ['casquette', 'bonnet', 'houx', 'chene', 'tasse', 'marron']) SHOP[k] = ACC[k];
+Object.assign(SHOP_NOM, { casquette: 'Casquette plate', bonnet: 'Bonnet écossais', houx: 'Branche de houx', chene: 'Couronne de chêne', tasse: 'Tasse de thé', marron: 'Marron sur ficelle' });
