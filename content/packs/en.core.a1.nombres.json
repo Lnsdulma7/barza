@@ -1,0 +1,1375 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.a1.nombres",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Nombres, jours et heure"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:nombres-temps",
+      "gram:heure"
+    ],
+    "reviewedAt": "2026-12-22",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-22",
+        "note": "Création : 53 mots et expressions (nombres de 0 à 100, jours, heure), 1 leçon (at, on, in, dire l'heure) et 6 exercices. En attente de la relecture indépendante."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-22",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (exemples d'habitude « on Mondays », « douze heures », anglais américain signalé, réponses acceptées, glosses). À valider par Léo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.zero",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "zero",
+      "fr": "zéro",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "My phone number starts with zero.",
+          "fr": "Mon numéro de téléphone commence par zéro."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.one",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "one",
+      "fr": "un, une",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "I have one brother.",
+          "fr": "J'ai un frère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.two",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "two",
+      "fr": "deux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "We have two children.",
+          "fr": "Nous avons deux enfants."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.three",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "three",
+      "fr": "trois",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "I have three sisters.",
+          "fr": "J'ai trois sœurs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.four",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "four",
+      "fr": "quatre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "There are four chairs.",
+          "fr": "Il y a quatre chaises."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.five",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "five",
+      "fr": "cinq",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "I work five days a week.",
+          "fr": "Je travaille cinq jours par semaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.six",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "six",
+      "fr": "six",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "My son is six.",
+          "fr": "Mon fils a six ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.seven",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "seven",
+      "fr": "sept",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "I get up at seven.",
+          "fr": "Je me lève à sept heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.eight",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "eight",
+      "fr": "huit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "School starts at eight.",
+          "fr": "L'école commence à huit heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.nine",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "nine",
+      "fr": "neuf",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "I'm at work at nine.",
+          "fr": "Je suis au travail à neuf heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.ten",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "ten",
+      "fr": "dix",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "I have ten minutes.",
+          "fr": "J'ai dix minutes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.eleven",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "eleven",
+      "fr": "onze",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "There are eleven players.",
+          "fr": "Il y a onze joueurs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.twelve",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "twelve",
+      "fr": "douze",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "It is twelve o'clock.",
+          "fr": "Il est douze heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.thirteen",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "thirteen",
+      "fr": "treize",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "My cousin is thirteen.",
+          "fr": "Mon cousin a treize ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.fourteen",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "fourteen",
+      "fr": "quatorze",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "My brother is fourteen.",
+          "fr": "Mon frère a quatorze ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.fifteen",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "fifteen",
+      "fr": "quinze",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "The lesson is fifteen minutes long.",
+          "fr": "La leçon dure quinze minutes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.sixteen",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "sixteen",
+      "fr": "seize",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "She is sixteen.",
+          "fr": "Elle a seize ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.eighteen",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "eighteen",
+      "fr": "dix-huit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "He is eighteen.",
+          "fr": "Il a dix-huit ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.nineteen",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "nineteen",
+      "fr": "dix-neuf",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "There are nineteen students.",
+          "fr": "Il y a dix-neuf élèves."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.twenty",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "twenty",
+      "fr": "vingt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "I'm twenty years old.",
+          "fr": "J'ai vingt ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.thirty",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "thirty",
+      "fr": "trente",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "My mother is thirty-five.",
+          "fr": "Ma mère a trente-cinq ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.forty",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "forty",
+      "fr": "quarante",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "He is forty.",
+          "fr": "Il a quarante ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.fifty",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "fifty",
+      "fr": "cinquante",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "This book costs fifty euros.",
+          "fr": "Ce livre coûte cinquante euros."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.sixty",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "sixty",
+      "fr": "soixante",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "The bus takes sixty minutes.",
+          "fr": "Le bus met soixante minutes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.eighty",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "eighty",
+      "fr": "quatre-vingts",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "My grandfather is eighty.",
+          "fr": "Mon grand-père a quatre-vingts ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.hundred",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "hundred",
+      "fr": "cent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "The house is a hundred years old.",
+          "fr": "La maison a cent ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.monday",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "Monday",
+      "fr": "lundi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I work on Mondays.",
+          "fr": "Je travaille le lundi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.tuesday",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "Tuesday",
+      "fr": "mardi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Tuesday is my day off.",
+          "fr": "Le mardi est mon jour de repos."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.wednesday",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "Wednesday",
+      "fr": "mercredi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We have a meeting on Wednesday.",
+          "fr": "Nous avons une réunion mercredi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.thursday",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "Thursday",
+      "fr": "jeudi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I swim on Thursdays.",
+          "fr": "Je nage le jeudi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.friday",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "Friday",
+      "fr": "vendredi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "See you on Friday!",
+          "fr": "À vendredi !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.saturday",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "Saturday",
+      "fr": "samedi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We eat out on Saturdays.",
+          "fr": "Nous mangeons dehors le samedi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.sunday",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "Sunday",
+      "fr": "dimanche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "On Sundays we visit my grandmother.",
+          "fr": "Le dimanche, nous rendons visite à ma grand-mère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.week",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "week",
+      "fr": "semaine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "weeks"
+      },
+      "examples": [
+        {
+          "text": "I work five days a week.",
+          "fr": "Je travaille cinq jours par semaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.day",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "day",
+      "fr": "jour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "days"
+      },
+      "examples": [
+        {
+          "text": "It's a beautiful day.",
+          "fr": "C'est une belle journée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.weekend",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "weekend",
+      "fr": "week-end",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "weekends"
+      },
+      "examples": [
+        {
+          "text": "I'm at home on weekends.",
+          "fr": "Je suis à la maison le week-end."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.hour",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "hour",
+      "fr": "heure (durée)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "hours"
+      },
+      "examples": [
+        {
+          "text": "The lesson is one hour long.",
+          "fr": "La leçon dure une heure."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.minute",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "minute",
+      "fr": "minute",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "minutes"
+      },
+      "examples": [
+        {
+          "text": "Wait a minute, please.",
+          "fr": "Attendez une minute, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.time",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "time",
+      "fr": "heure, temps, fois",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "What time is it?",
+          "fr": "Quelle heure est-il ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.noon",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "noon",
+      "fr": "midi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We have lunch at noon.",
+          "fr": "Nous déjeunons à midi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.midnight",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "midnight",
+      "fr": "minuit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The shop closes at midnight.",
+          "fr": "Le magasin ferme à minuit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.early",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "early",
+      "fr": "tôt, en avance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "I get up early.",
+          "fr": "Je me lève tôt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.late",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "late",
+      "fr": "tard, en retard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "I'm late for work.",
+          "fr": "Je suis en retard au travail."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.now",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "now",
+      "fr": "maintenant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "I'm busy now.",
+          "fr": "Je suis occupé maintenant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nombres.always",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "always",
+      "fr": "toujours",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "She is always on time.",
+          "fr": "Elle est toujours à l'heure."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.nombres.what-time",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "What time is it?",
+      "fr": "Quelle heure est-il ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Excuse me, what time is it?",
+          "fr": "Excusez-moi, quelle heure est-il ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.nombres.its-oclock",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "It's … o'clock.",
+      "fr": "Il est … heures (pile).",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "It's three o'clock.",
+          "fr": "Il est trois heures."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.nombres.half-past",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "It's half past …",
+      "fr": "Il est … heures et demie.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "It's half past four.",
+          "fr": "Il est quatre heures et demie."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.nombres.quarter-past",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "It's quarter past …",
+      "fr": "Il est … heures et quart.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "It's quarter past five.",
+          "fr": "Il est cinq heures et quart."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.nombres.quarter-to",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "It's quarter to …",
+      "fr": "Il est … heures moins le quart.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "It's quarter to six.",
+          "fr": "Il est six heures moins le quart."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.nombres.at-oclock",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "at … o'clock",
+      "fr": "à … heures",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "The film starts at eight o'clock.",
+          "fr": "Le film commence à huit heures."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.nombres.what-day",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "What day is it today?",
+      "fr": "Quel jour sommes-nous aujourd'hui ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "What day is it today? — It's Friday.",
+          "fr": "Quel jour sommes-nous aujourd'hui ? — C'est vendredi."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.nombres.how-many",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "How many …?",
+      "fr": "Combien de … ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "How many brothers do you have?",
+          "fr": "Combien de frères as-tu ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.nombres.how-much",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "How much is it?",
+      "fr": "Combien ça coûte ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "How much is it? — Ten euros.",
+          "fr": "Combien ça coûte ? — Dix euros."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.nombres.on-monday",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "on Monday",
+      "fr": "lundi (un lundi précis) ; on Mondays : tous les lundis",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I'm free on Monday.",
+          "fr": "Je suis libre lundi."
+        },
+        {
+          "text": "I work on Mondays.",
+          "fr": "Je travaille le lundi, tous les lundis."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.nombres.in-the-morning",
+      "level": "A1",
+      "tags": [
+        "theme:nombres-temps"
+      ],
+      "text": "in the morning",
+      "fr": "le matin",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I run in the morning.",
+          "fr": "Je cours le matin."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.en.telling-time",
+      "level": "A1",
+      "tags": [
+        "gram:heure"
+      ],
+      "fr": "Dire l'heure et le jour : o'clock, at, on, in",
+      "title": {
+        "fr": "Dire l'heure et le jour : o'clock, at, on, in"
+      },
+      "teaser": "It's three o'clock · at eight · on Monday",
+      "body": {
+        "fr": "- **What time is it?** → **It's three o'clock.** (heure pile)\n- **half past four** : quatre heures et demie\n- **quarter past five** : cinq heures et quart\n- **quarter to six** : six heures moins le quart (en américain, on entend aussi *quarter after* et *quarter of*)\n- **at** + heure : *at eight o'clock*\n- **on** + jour : *on Monday* (lundi, un jour précis) ou *on Mondays* (chaque lundi)\n- **in** + moment de la journée : *in the morning*\n\n| | préposition |\n|---|---|\n| heure | **at** |\n| jour | **on** |\n| matin, après-midi, soir | **in** |"
+      },
+      "idea": {
+        "fr": "En français, on dit « à huit heures », « le lundi », « le matin » : trois façons différentes. En anglais, il faut choisir entre **at**, **on** et **in** selon ce qu'on précise : l'heure, le jour ou le moment de la journée."
+      },
+      "examples": [
+        {
+          "text": "It's half past four.",
+          "fr": "Il est quatre heures et demie."
+        },
+        {
+          "text": "The film starts at eight.",
+          "fr": "Le film commence à huit heures."
+        },
+        {
+          "text": "I'm free on Monday.",
+          "fr": "Je suis libre lundi."
+        },
+        {
+          "text": "I run in the morning.",
+          "fr": "Je cours le matin."
+        }
+      ],
+      "pitfall": {
+        "fr": "On ne dit pas *in Monday* ni *at the morning*. Et « night » fait exception : on dit *at night* (la nuit)."
+      },
+      "exercises": [
+        "ex.en.time-01",
+        "ex.en.time-02",
+        "ex.en.time-03",
+        "ex.en.time-04",
+        "ex.en.time-05",
+        "ex.en.time-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.time-01",
+      "level": "A1",
+      "tags": [
+        "gram:heure"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le nombre ou l'heure."
+      },
+      "prompt": "It's {{three}} o'clock.",
+      "fr": "Il est trois heures.",
+      "accept": {
+        "1": [
+          "three"
+        ]
+      },
+      "explain": {
+        "fr": "On dit le nombre, puis « o'clock » pour une heure pile."
+      },
+      "see": [
+        "gram.en.telling-time"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.time-02",
+      "level": "A1",
+      "tags": [
+        "gram:heure"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le nombre ou l'heure."
+      },
+      "prompt": "It's {{half}} past four.",
+      "fr": "Il est quatre heures et demie.",
+      "accept": {
+        "1": [
+          "half"
+        ]
+      },
+      "explain": {
+        "fr": "« Half past » : et demie."
+      },
+      "see": [
+        "gram.en.telling-time"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.time-03",
+      "level": "A1",
+      "tags": [
+        "gram:heure"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le nombre ou l'heure."
+      },
+      "prompt": "It's {{quarter}} past five.",
+      "fr": "Il est cinq heures et quart.",
+      "accept": {
+        "1": [
+          "quarter"
+        ]
+      },
+      "explain": {
+        "fr": "« Quarter past » : et quart."
+      },
+      "see": [
+        "gram.en.telling-time"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.time-04",
+      "level": "A1",
+      "tags": [
+        "gram:heure"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « at », « on » ou « in »."
+      },
+      "prompt": "The lesson starts {{at}} eight o'clock.",
+      "fr": "La leçon commence à huit heures.",
+      "accept": {
+        "1": [
+          "at"
+        ]
+      },
+      "explain": {
+        "fr": "Avec une heure précise, on emploie « at »."
+      },
+      "see": [
+        "gram.en.telling-time"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.time-05",
+      "level": "A1",
+      "tags": [
+        "gram:heure"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « at », « on » ou « in »."
+      },
+      "prompt": "I work {{on}} Mondays.",
+      "fr": "Je travaille le lundi.",
+      "accept": {
+        "1": [
+          "on"
+        ]
+      },
+      "explain": {
+        "fr": "Avec un jour de la semaine, on emploie « on » ; le -s final (Mondays) dit « chaque lundi »."
+      },
+      "see": [
+        "gram.en.telling-time"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.time-06",
+      "level": "A1",
+      "tags": [
+        "gram:heure"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « at », « on » ou « in »."
+      },
+      "prompt": "I get up {{in}} the morning.",
+      "fr": "Je me lève le matin.",
+      "accept": {
+        "1": [
+          "in"
+        ]
+      },
+      "explain": {
+        "fr": "Avec « the morning », « the afternoon », « the evening », on emploie « in »."
+      },
+      "see": [
+        "gram.en.telling-time"
+      ]
+    }
+  ]
+}
