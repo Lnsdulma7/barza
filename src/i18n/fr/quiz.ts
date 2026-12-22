@@ -51,7 +51,7 @@ export const quiz = {
   saisie: {
     taReponse: 'Ta réponse',
     diacritiques: 'Les diacritiques comptent : ș et ț avec virgule.',
-    lettres: 'Lettres roumaines',
+    lettres: 'Lettres spéciales',
     valider: 'Valider',
     jeNeSaisPas: 'Je ne sais pas',
   },

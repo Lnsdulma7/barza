@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { getTargetLang } from '../../engine/langs'
+  import { getTargetLang, SPECIAL_LETTERS } from '../../engine/langs'
   import { phrase } from '../../engine/phrases-langue'
   // Langue apprise : attribut `lang` du texte appris (lecteurs d'écran, correcteur du clavier).
   const langue = getTargetLang()
@@ -88,7 +88,7 @@
     else hint = lanternStart(q.accepted[0] ?? q.answer)
   }
 
-  const LETTERS = ['ă', 'â', 'î', 'ș', 'ț']
+  const LETTERS = SPECIAL_LETTERS[langue] ?? []
 
   let loading = $state(true)
   let lesson = $state<LessonItem | undefined>(undefined)
@@ -481,7 +481,7 @@
           </span>
           {@render listen(q.speak, 44)}
         </div>
-        {#if verdict === 'presque'}
+        {#if verdict === 'presque' && langue === 'ro'}
           <p class="small14">{t('gramSession.diacritiques')}</p>
         {/if}
         {#if q.explain}
@@ -494,7 +494,7 @@
       </div>
     {:else if !cut}
       <div class="bottom">
-        {#if isText}
+        {#if isText && LETTERS.length}
           <div class="letters" aria-label={t('quiz.saisie.lettres')}>
             {#each LETTERS as l}
               <button class="letter" onpointerdown={(e) => e.preventDefault()} onclick={() => insertLetter(l)}>{l}</button>
