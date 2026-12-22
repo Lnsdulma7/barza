@@ -94,7 +94,7 @@ describe('base locale', () => {
 describe('langue apprise : packs filtrés', () => {
   const en = (): Pack => ({
     formatVersion: 3, lang: 'en', sources: ['fr'],
-    pack: { id: 'core.a1.salutations', version: '1.0.0', title: { fr: 'Salutations' }, level: 'A1', tags: [], reviewedAt: '2026-12-22', changelog: [{ version: '1.0.0', date: '2026-12-22', note: 'test' }] },
+    pack: { id: 'en.core.a1.salutations', version: '1.0.0', title: { fr: 'Salutations' }, level: 'A1', tags: [], reviewedAt: '2026-12-22', changelog: [{ version: '1.0.0', date: '2026-12-22', note: 'test' }] },
     items: [{ type: 'vocab', id: 'en.voc.salutations.hello', level: 'A1', tags: [], text: 'hello', fr: 'bonjour', pos: 'interjection', examples: [] }],
   } as Pack)
 
@@ -114,5 +114,13 @@ describe('langue apprise : packs filtrés', () => {
     } finally {
       setTargetLang('ro')
     }
+  })
+})
+
+describe('IDs de pack par langue', () => {
+  it('un pack non roumain doit avoir un ID préfixé par sa langue', () => {
+    const p = JSON.parse(JSON.stringify(demo)) as Pack
+    p.lang = 'en'
+    expect(checkPacks([p]).map((x) => x.message).join()).toMatch(/doit commencer par « en\. »/)
   })
 })
