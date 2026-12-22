@@ -1,0 +1,1324 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.a2.achats",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Faire les courses et payer"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:achats",
+      "gram:some-any"
+    ],
+    "reviewedAt": "2026-12-22",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-22",
+        "note": "Création : 40 mots et 10 expressions sur les achats, les magasins et les quantités, 1 leçon (some, any, much, many) et 6 exercices. En attente de la relecture indépendante."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-22",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (anglais américain, glosses, exemples, réponses acceptées). À valider par Léo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.store",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "store",
+      "fr": "magasin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "stores"
+      },
+      "examples": [
+        {
+          "text": "The store opens at nine.",
+          "fr": "Le magasin ouvre à neuf heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.grocery-store",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "grocery store",
+      "fr": "épicerie, supermarché",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I go to the grocery store on Sundays.",
+          "fr": "Je vais à l'épicerie le dimanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.cashier",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "cashier",
+      "fr": "caissier, caissière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "cashiers"
+      },
+      "examples": [
+        {
+          "text": "The cashier is very friendly.",
+          "fr": "Le caissier est très sympathique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.cart",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "cart",
+      "fr": "chariot",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "carts"
+      },
+      "examples": [
+        {
+          "text": "I need a cart.",
+          "fr": "J'ai besoin d'un chariot."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.basket",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "basket",
+      "fr": "panier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "baskets"
+      },
+      "examples": [
+        {
+          "text": "Put the apples in the basket.",
+          "fr": "Mets les pommes dans le panier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.receipt",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "receipt",
+      "fr": "ticket de caisse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Can I have the receipt, please?",
+          "fr": "Puis-je avoir le ticket de caisse, s'il vous plaît ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.change",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "change",
+      "fr": "monnaie (rendue)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Here is your change.",
+          "fr": "Voici votre monnaie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.cash",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "cash",
+      "fr": "espèces",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Are you paying in cash?",
+          "fr": "Payez-vous en espèces ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.credit-card",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "credit card",
+      "fr": "carte de crédit, carte bancaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Can I pay by credit card?",
+          "fr": "Puis-je payer par carte bancaire ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.discount",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "discount",
+      "fr": "réduction",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "discounts"
+      },
+      "examples": [
+        {
+          "text": "Is there a discount today?",
+          "fr": "Y a-t-il une réduction aujourd'hui ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.sale",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "sale",
+      "fr": "soldes, promotion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The shoes are on sale.",
+          "fr": "Les chaussures sont en solde."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.gift",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "gift",
+      "fr": "cadeau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "gifts"
+      },
+      "examples": [
+        {
+          "text": "I want to buy a gift.",
+          "fr": "Je veux acheter un cadeau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.bakery",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "bakery",
+      "fr": "boulangerie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The bakery opens early.",
+          "fr": "La boulangerie ouvre tôt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.butcher",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "butcher",
+      "fr": "boucher, boucherie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I buy meat at the butcher shop.",
+          "fr": "J'achète la viande à la boucherie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.vegetables",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "vegetables",
+      "fr": "légumes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I buy fresh vegetables at the market.",
+          "fr": "J'achète des légumes frais au marché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.fruit",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "fruit",
+      "fr": "fruits",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We eat a lot of fruit.",
+          "fr": "Nous mangeons beaucoup de fruits."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.pound",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "pound",
+      "fr": "livre (environ 450 g)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "kilos"
+      },
+      "examples": [
+        {
+          "text": "Two pounds of apples, please.",
+          "fr": "Deux livres de pommes, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.bottle",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "bottle",
+      "fr": "bouteille",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "bottles"
+      },
+      "examples": [
+        {
+          "text": "A bottle of water, please.",
+          "fr": "Une bouteille d'eau, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.bag",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "bag",
+      "fr": "sac",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "bags"
+      },
+      "examples": [
+        {
+          "text": "Do you need a bag?",
+          "fr": "As-tu besoin d'un sac ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.box",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "box",
+      "fr": "boîte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "boxes"
+      },
+      "examples": [
+        {
+          "text": "I need a box for these books.",
+          "fr": "J'ai besoin d'une boîte pour ces livres."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.package",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "package",
+      "fr": "colis, paquet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "packages"
+      },
+      "examples": [
+        {
+          "text": "I have a package to pick up.",
+          "fr": "J'ai un colis à récupérer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.some",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "some",
+      "fr": "du, de la, des, quelques",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "I'd like some water, please.",
+          "fr": "Je voudrais de l'eau, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.any",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "any",
+      "fr": "du, de la, des (questions, négations)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Do you have any milk?",
+          "fr": "Avez-vous du lait ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.much",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "much",
+      "fr": "beaucoup de (surtout questions et négations)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "How much milk do you need?",
+          "fr": "De combien de lait as-tu besoin ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.many",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "many",
+      "fr": "beaucoup (dénombrables)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "How many apples do you want?",
+          "fr": "Combien de pommes veux-tu ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.a-lot-of",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "a lot of",
+      "fr": "beaucoup de",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "I buy a lot of fruit.",
+          "fr": "J'achète beaucoup de fruits."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.a-little",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "a little",
+      "fr": "un peu (indénombrable)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "I need a little sugar.",
+          "fr": "J'ai besoin d'un peu de sucre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.a-few",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "a few",
+      "fr": "quelques (dénombrables)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "I need a few apples.",
+          "fr": "J'ai besoin de quelques pommes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.enough",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "enough",
+      "fr": "assez",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Do we have enough bread?",
+          "fr": "Avons-nous assez de pain ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.buy",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "buy",
+      "fr": "acheter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "bought"
+      },
+      "examples": [
+        {
+          "text": "I buy bread every day.",
+          "fr": "J'achète du pain tous les jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.sell",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "sell",
+      "fr": "vendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "sold"
+      },
+      "examples": [
+        {
+          "text": "They sell fresh bread here.",
+          "fr": "Ils vendent du pain frais ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.pay",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "pay",
+      "fr": "payer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "paid"
+      },
+      "examples": [
+        {
+          "text": "I pay with my card.",
+          "fr": "Je paie avec ma carte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.spend",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "spend",
+      "fr": "dépenser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "spent"
+      },
+      "examples": [
+        {
+          "text": "I spend too much money.",
+          "fr": "Je dépense trop d'argent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.save",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "save",
+      "fr": "économiser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I save money every month.",
+          "fr": "J'économise de l'argent chaque mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.return",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "return",
+      "fr": "rapporter, retourner (un article)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I want to return this shirt.",
+          "fr": "Je veux rapporter cette chemise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.exchange",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "exchange",
+      "fr": "échanger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Can I exchange this for a bigger size?",
+          "fr": "Puis-je l'échanger contre une taille plus grande ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.choose",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "choose",
+      "fr": "choisir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "chose"
+      },
+      "examples": [
+        {
+          "text": "I can't choose between the two.",
+          "fr": "Je n'arrive pas à choisir entre les deux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.order",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "order",
+      "fr": "commander",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I order food online.",
+          "fr": "Je commande de la nourriture en ligne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.deliver",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "deliver",
+      "fr": "livrer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "They deliver on Mondays.",
+          "fr": "Ils livrent le lundi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.cheap",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "cheap",
+      "fr": "bon marché",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Vegetables are cheap at the market.",
+          "fr": "Les légumes sont bon marché au marché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.expensive",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "expensive",
+      "fr": "cher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "This coat is expensive.",
+          "fr": "Ce manteau est cher."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.achats.fresh",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "fresh",
+      "fr": "frais",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The bread is fresh.",
+          "fr": "Le pain est frais."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.achats.how-much-is-this",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "How much is this?",
+      "fr": "Combien ça coûte ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "How much is this jacket?",
+          "fr": "Combien coûte cette veste ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.achats.how-much-does-it-cost",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "How much does it cost?",
+      "fr": "Combien ça coûte ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "How much does this coat cost?",
+          "fr": "Combien coûte ce manteau ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.achats.do-you-have-any",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Do you have any …?",
+      "fr": "Avez-vous du … ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Do you have any bread?",
+          "fr": "Avez-vous du pain ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.achats.id-like-some",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "I'd like some …",
+      "fr": "Je voudrais du …",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I'd like some cheese, please.",
+          "fr": "Je voudrais du fromage, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.achats.a-pound-of-please",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "A pound of …, please.",
+      "fr": "Une livre de …, s'il vous plaît.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "A pound of apples, please.",
+          "fr": "Une livre de pommes, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.achats.can-i-pay-by-card",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Can I pay by card?",
+      "fr": "Puis-je payer par carte ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Can I pay by card here?",
+          "fr": "Puis-je payer par carte ici ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.achats.keep-the-change",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Keep the change.",
+      "fr": "Gardez la monnaie.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Thank you. Keep the change.",
+          "fr": "Merci. Gardez la monnaie."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.achats.do-you-have-a-bag",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Do you have a bag?",
+      "fr": "As-tu un sac ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Do you have a bag for this?",
+          "fr": "As-tu un sac pour ça ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.achats.im-just-looking",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "I'm just looking.",
+      "fr": "Je regarde seulement.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I'm just looking, thanks.",
+          "fr": "Je regarde seulement, merci."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.achats.is-there-a-discount",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Is there a discount?",
+      "fr": "Y a-t-il une réduction ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Is there a discount for students?",
+          "fr": "Y a-t-il une réduction pour les étudiants ?"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.en.some-any",
+      "level": "A2",
+      "tags": [
+        "gram:some-any"
+      ],
+      "fr": "Quantités : some, any, much, many",
+      "title": {
+        "fr": "Quantités : some, any, much, many"
+      },
+      "teaser": "some water · any bread · how much · how many",
+      "body": {
+        "fr": "- **some** : du, de la, des (phrases affirmatives et demandes).\n- **any** : du, de la, des (questions et négations).\n- **how much** + indénombrable : *how much milk*.\n- **how many** + dénombrable : *how many apples*.\n- **a few** + dénombrable, **a little** + indénombrable."
+      },
+      "idea": {
+        "fr": "Un mot **dénombrable** se compte (*apple*, *apples*) ; un mot **indénombrable** ne se compte pas (*milk*, *water*, *bread*). On choisit **many** et **a few** pour les dénombrables, **much** et **a little** pour les indénombrables. **Some** va dans les phrases affirmatives et les offres (*Would you like some tea*), **any** dans les questions et les négations. Pour dire « beaucoup » dans une phrase affirmative, on préfère **a lot of**."
+      },
+      "examples": [
+        {
+          "text": "I'd like some water.",
+          "fr": "Je voudrais de l'eau."
+        },
+        {
+          "text": "Do you have any bread?",
+          "fr": "Avez-vous du pain ?"
+        },
+        {
+          "text": "How much milk do you need?",
+          "fr": "De combien de lait as-tu besoin ?"
+        },
+        {
+          "text": "How many apples do you want?",
+          "fr": "Combien de pommes veux-tu ?"
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *I don't have some money* : après une négation, c'est **any**. Et pas de pluriel pour *milk*, *water*, *bread* : *two breads* ne se dit pas, on dit *two loaves of bread*."
+      },
+      "exercises": [
+        "ex.en.some-01",
+        "ex.en.some-02",
+        "ex.en.some-03",
+        "ex.en.some-04",
+        "ex.en.some-05",
+        "ex.en.some-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.some-01",
+      "level": "A2",
+      "tags": [
+        "gram:some-any"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « some » ou « any »."
+      },
+      "prompt": "I'd like {{some}} water, please.",
+      "fr": "Je voudrais de l'eau, s'il vous plaît.",
+      "accept": {
+        "1": [
+          "some"
+        ]
+      },
+      "explain": {
+        "fr": "Dans une demande polie, on emploie « some »."
+      },
+      "see": [
+        "gram.en.some-any"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.some-02",
+      "level": "A2",
+      "tags": [
+        "gram:some-any"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « some » ou « any »."
+      },
+      "prompt": "Do you have {{any}} bread?",
+      "fr": "Avez-vous du pain ?",
+      "accept": {
+        "1": [
+          "any"
+        ]
+      },
+      "explain": {
+        "fr": "Dans une question, on emploie « any »."
+      },
+      "see": [
+        "gram.en.some-any"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.some-03",
+      "level": "A2",
+      "tags": [
+        "gram:some-any"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « some » ou « any »."
+      },
+      "prompt": "I don't have {{any}} money.",
+      "fr": "Je n'ai pas d'argent.",
+      "accept": {
+        "1": [
+          "any"
+        ]
+      },
+      "explain": {
+        "fr": "Dans une négation, on emploie « any »."
+      },
+      "see": [
+        "gram.en.some-any"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.some-04",
+      "level": "A2",
+      "tags": [
+        "gram:some-any"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « much » ou « many »."
+      },
+      "prompt": "How {{much}} milk do you need?",
+      "fr": "De combien de lait as-tu besoin ?",
+      "accept": {
+        "1": [
+          "much"
+        ]
+      },
+      "explain": {
+        "fr": "Lait = indénombrable, donc « much »."
+      },
+      "see": [
+        "gram.en.some-any"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.some-05",
+      "level": "A2",
+      "tags": [
+        "gram:some-any"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « much » ou « many »."
+      },
+      "prompt": "How {{many}} apples do you want?",
+      "fr": "Combien de pommes veux-tu ?",
+      "accept": {
+        "1": [
+          "many"
+        ]
+      },
+      "explain": {
+        "fr": "Pommes = dénombrable, donc « many »."
+      },
+      "see": [
+        "gram.en.some-any"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.some-06",
+      "level": "A2",
+      "tags": [
+        "gram:some-any"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « a few » ou « a little »."
+      },
+      "prompt": "I need {{a few}} eggs.",
+      "fr": "J'ai besoin de quelques œufs.",
+      "accept": {
+        "1": [
+          "a few"
+        ]
+      },
+      "explain": {
+        "fr": "Œufs = dénombrable : « a few »."
+      },
+      "see": [
+        "gram.en.some-any"
+      ]
+    }
+  ]
+}
