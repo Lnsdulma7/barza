@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { BOOT_TARGET_LANG, gloss } from '../../engine/langs'
   // Pages de suggestion après la session du jour (v0.45, choix de Léo le 2026-12-18 : « Défi d'allié »). Un allié lance un défi sur un point faible
   // des 7 derniers jours (grammaire, conjugaison, quiz ou oral). 3 pages au plus par jour, une par catégorie, enchaînées après chaque exercice
   // proposé ; « Plus tard » arrête les suggestions pour la journée. Elles passent après les pages cœur (voir ui/coeurs/CoeurPages.svelte).
@@ -111,7 +112,7 @@
     style="background:linear-gradient(170deg,{d.couleur[1]},{d.couleur[0]})" onkeydown={(e) => { if (e.key === 'Escape') plusTard() }}>
     <div class="top"><span class="ribbon">{t('suggestionPages.ruban')}</span><span class="emb" aria-hidden="true">{@html page.embleme}</span></div>
     <div class="grow g1"></div>
-    <div class="bubble"><div class="r" lang="ro">{d.ro}</div><div class="f">{d.fr}</div></div>
+    <div class="bubble"><div class="r" lang={BOOT_TARGET_LANG}>{d.ro}</div><div class="f">{gloss(d)}</div></div>
     <img class="ally" src={allySprite(d.ally, 'content')} alt="" width="170" height="191" />
     <div class="txt"><div class="who">{t('suggestionPages.qui', { nom: d.name, cat: d.cat })}</div><div class="why">{t('suggestionPages.pourquoi', { why: page.signal.why })}</div></div>
     <div class="grow"></div>
