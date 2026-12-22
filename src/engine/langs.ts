@@ -109,3 +109,12 @@ export const CURRENCY_FIXED_PREFIXES = [
 export function currencyName(target: LangCode, ui: LangCode): string {
   return CURRENCY[target]?.[ui] ?? CURRENCY[target]?.en ?? 'lei'
 }
+
+/** Lettres qu'un clavier de téléphone cache (barre de saisie des quiz) : une langue sans lettre spéciale n'a pas de barre. */
+export const SPECIAL_LETTERS: Partial<Record<LangCode, readonly string[]>> = {
+  ro: ['ă', 'â', 'î', 'ș', 'ț'],
+  fr: ['é', 'è', 'ê', 'à', 'ç', 'ù', 'ô', 'œ'],
+  es: ['á', 'é', 'í', 'ó', 'ú', 'ñ', 'ü', '¿', '¡'],
+  it: ['à', 'è', 'é', 'ì', 'ò', 'ù'],
+  de: ['ä', 'ö', 'ü', 'ß'],
+}
