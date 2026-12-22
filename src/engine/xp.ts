@@ -37,6 +37,11 @@ export const XP_BASE = {
 
 /** Bonus enregistré dans `xpLog` (non déductible de l'historique) : rappel de leçon réussi à l'échéance. */
 export const XP_LESSON_BONUS_REASON = 'bonus:rappel-lecon'
+/**
+ * Bonus de bienvenue (v0.139) : offert une fois, juste après le test de niveau, pour valider la série
+ * du jour (demande de Léo le 2026-12-22 — le test ne récompense jamais rien pendant qu'il se déroule).
+ */
+export const XP_TEST_BONUS_REASON = 'bonus:test-niveau'
 
 export const LEVEL_MULT: Record<string, number> = { B1: 1, 'B1+': 1.1, B2: 1.2, 'B2+': 1.3, C1: 1.4 }
 /** Rétrievabilité sous laquelle un mot retrouvé compte comme « presque oublié ». */
@@ -61,6 +66,11 @@ export function streakMinXp(goal: number, key?: string): number {
   if (key && key < STREAK_CUTOVER) return STREAK_MIN_XP
   return STREAK_SEUILS[goal] ?? Math.max(1, Math.round(goal / 2))
 }
+/** XP à offrir après le test de niveau pour tomber pile sur le curseur de série validée (jamais plus). */
+export function testBonusXp(todayXp: number, goal: number): number {
+  return Math.max(0, streakMinXp(goal) - todayXp)
+}
+
 /** Un gel gagné tous les 7 jours de série, 2 en réserve au plus, utilisé automatiquement. */
 export const FREEZE_EVERY = 7
 export const FREEZE_MAX = 2

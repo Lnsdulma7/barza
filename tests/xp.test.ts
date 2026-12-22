@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { Rating, State } from 'ts-fsrs'
 import {
-  attemptEvent, computeStreak, dayKey, goalXp, groupByDay, reviewEvent, scoreDay, summarizeSession, totalXp,
+  attemptEvent, computeStreak, dayKey, goalXp, groupByDay, reviewEvent, scoreDay, streakMinXp, summarizeSession, testBonusXp, totalXp,
   type XpEvent,
 } from '../src/engine/xp'
 
@@ -128,5 +128,16 @@ describe('objectif et série', () => {
   it('regroupement par jour local', () => {
     const m = groupByDay([ev(0), ev(60 * 20)])
     expect([...m.keys()]).toEqual(['2026-12-09', '2026-12-10'])
+  })
+})
+
+describe('bonus de bienvenue (test de niveau)', () => {
+  it('offre exactement de quoi tomber sur le curseur de série, jamais plus', () => {
+    expect(testBonusXp(0, 400)).toBe(streakMinXp(400))
+    expect(testBonusXp(50, 400)).toBe(streakMinXp(400) - 50)
+  })
+  it('rien à offrir si le curseur est déjà atteint', () => {
+    expect(testBonusXp(streakMinXp(400), 400)).toBe(0)
+    expect(testBonusXp(streakMinXp(400) + 20, 400)).toBe(0)
   })
 })
