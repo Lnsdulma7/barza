@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { BOOT_TARGET_LANG, gloss } from '../../engine/langs'
   import { t } from '../../i18n'
   // S5 · Récompense (maquettes S5-etape et S5-palier, lot 9) : nouvelle étape du voyage ou nouveau palier.
   // Une fête par récompense, jamais de compte à rebours ni de reproche (section 7).
@@ -29,8 +30,12 @@
     if (thenStage) go('accueil', `etape/${thenStage}`)
   }
 
-  let nicuLine = $derived(reward.kind === 'etape' ? t('recompense.nicuRo', { ville: reward.stage.name }) : '')
-  let nicuFr = $derived(reward.kind === 'etape' ? t('recompense.nicuFr', { ville: reward.stage.name }) : '')
+  // Monde roumain : Nea Nicu accueille chaque étape ; monde anglais : l'allié de l'étape, avec sa salutation.
+  const nicu = ALLIES.has('nicu')
+  let host = $derived(nicu || reward.kind !== 'etape' ? 'nicu' : reward.stage.greeting.ally)
+  let nicuLine = $derived(reward.kind !== 'etape' ? '' : nicu ? t('recompense.nicuRo', { ville: reward.stage.name }) : reward.stage.greeting.ro)
+  let nicuFr = $derived(reward.kind !== 'etape' ? '' : nicu ? t('recompense.nicuFr', { ville: reward.stage.name }) : gloss(reward.stage.greeting))
+  let hostName = $derived(nicu ? t('recompense.nicuQui') : (ALLIES.get(host)?.name ?? ''))
   let lvl = $derived(reward.kind === 'palier' ? reward.palier.cando?.level ?? 'B1' : 'B1')
 </script>
 
@@ -45,11 +50,11 @@
     </div>
     <div class="duo">
       <Cigogne humeur="fiere" taille={140} accessoire={s.accessory ?? undefined} />
-      <img class="ally" src={allySprite('nicu', 'content')} alt={t('recompense.nicuAlt')} width="92" height="98" />
+      <img class="ally" src={allySprite(host, 'content')} alt={hostName} width="92" height="98" />
     </div>
-    <button class="say" onclick={() => speakAlly('nicu', nicuLine)} aria-label={t('recompense.nicuAria')}>
-      <span class="who">{t('recompense.nicuQui')}</span>
-      <span lang="ro" class="ro">{nicuLine}</span>
+    <button class="say" onclick={() => speakAlly(host, nicuLine)} aria-label={hostName}>
+      <span class="who">{hostName}</span>
+      <span lang={BOOT_TARGET_LANG} class="ro">{nicuLine}</span>
       <span class="muted s13">{nicuFr}</span>
     </button>
     {#if s.accessory || s.allies.length}

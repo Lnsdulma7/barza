@@ -57,14 +57,44 @@ export function getUiLang(): LangCode {
   return currentUiLang
 }
 
-let currentTargetLang: LangCode = DEFAULT_TARGET_LANG
+/**
+ * Copie de la langue apprise lisible tout de suite (localStorage) : les données du monde (voyage, quête) sont choisies
+ * à l'import des modules, avant que la base ne soit lue. `loadTargetLang` recharge l'appli si les deux diffèrent.
+ */
+const TARGET_MIRROR_KEY = 'storklang.targetLang'
+export function bootTargetLang(): LangCode {
+  try {
+    const v = globalThis.localStorage?.getItem(TARGET_MIRROR_KEY)
+    return isLangCode(v) ? v : DEFAULT_TARGET_LANG
+  } catch {
+    return DEFAULT_TARGET_LANG
+  }
+}
+/** Langue apprise au démarrage de l'appli : celle des données du monde chargées à l'import. */
+export const BOOT_TARGET_LANG: LangCode = bootTargetLang()
+
+let currentTargetLang: LangCode = BOOT_TARGET_LANG
 
 /** Langue apprise en cours (lue dans les réglages au démarrage ; roumain tant qu'on n'en choisit pas une autre). */
 export function setTargetLang(lang: LangCode) {
   currentTargetLang = lang
+  try {
+    globalThis.localStorage?.setItem(TARGET_MIRROR_KEY, lang)
+  } catch {
+    /* stockage indisponible : le monde reste celui du roumain */
+  }
 }
 export function getTargetLang(): LangCode {
   return currentTargetLang
+}
+
+/**
+ * Traduction affichée sous une réplique apprise : le français du contenu, sauf quand l'interface est dans la langue
+ * apprise (anglais appris avec l'interface anglaise) : la glose n'aurait alors rien à traduire.
+ */
+export function gloss(line: { fr: string; en?: string }): string {
+  if (currentUiLang === currentTargetLang) return ''
+  return currentUiLang === 'en' && line.en ? line.en : line.fr
 }
 
 /** Ordre de secours d'un texte manquant : la langue demandée, puis l'anglais, puis le français, puis la première trouvée. */

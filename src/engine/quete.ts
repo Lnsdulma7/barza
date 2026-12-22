@@ -20,20 +20,28 @@ export interface QueteFile {
 }
 
 /**
- * Les quêtes des langues autres que le roumain portent le texte appris sous `text` (format de contenu 3) ;
+ * Les quêtes et voyages des langues autres que le roumain portent le texte appris sous `text` (format de contenu 3) ;
  * le moteur et l'interface lisent encore `ro` : on convertit à la lecture, sans toucher au fichier.
  */
 export function normalizeQuete(raw: unknown): QueteFile {
+  return normalizeLearned(raw) as QueteFile
+}
+
+/** Convertit `{ text, fr }` en `{ ro, fr }` partout dans un fichier de contenu (quête, voyage). */
+export function normalizeLearned(raw: unknown): unknown {
   const walk = (v: unknown): unknown => {
     if (Array.isArray(v)) return v.map(walk)
     if (v && typeof v === 'object') {
       const o = v as Record<string, unknown>
-      if (typeof o.text === 'string' && typeof o.fr === 'string' && !('ro' in o)) return { ro: o.text, fr: o.fr }
+      if (typeof o.text === 'string' && typeof o.fr === 'string' && !('ro' in o)) {
+        const { text, ...rest } = o
+        return { ...(walk(rest) as object), ro: text }
+      }
       return Object.fromEntries(Object.entries(o).map(([k, x]) => [k, walk(x)]))
     }
     return v
   }
-  return walk(raw) as QueteFile
+  return walk(raw)
 }
 
 export interface DefiBubble { who: 'boss' | 'barza'; ro: string; fr: string }

@@ -1,6 +1,13 @@
 // Coffres en origami, en calques empilés (animations d'ouverture, v0.43). Le couvercle est un calque à part : il se soulève,
 // tremble ou s'envole. Coffre en bois (jour, série, étape), « Fer du Zmeu » (boss), brodé (fête). Halo et rayons propres à chacun.
 import type { ChestLook } from '../../engine/objets'
+import { BOOT_TARGET_LANG } from '../../engine/langs'
+import enCorps from '../../assets/objets/coffre/en-corps.svg?url'
+import enCouvercle from '../../assets/objets/coffre/en-couvercle.svg?url'
+import enBossCorps from '../../assets/objets/coffre/en-boss-corps.svg?url'
+import enBossCouvercle from '../../assets/objets/coffre/en-boss-couvercle.svg?url'
+import enFeteCorps from '../../assets/objets/coffre/en-fete-corps.svg?url'
+import enFeteCouvercle from '../../assets/objets/coffre/en-fete-couvercle.svg?url'
 import corps from '../../assets/objets/coffre/corps.svg?url'
 import couvercle from '../../assets/objets/coffre/couvercle.svg?url'
 import pieces from '../../assets/objets/coffre/pieces.svg?url'
@@ -14,6 +21,11 @@ export interface ChestImages { corps: string; couvercle: string; pieces: string;
 
 /** Les calques d'un coffre, du plus bas au plus haut : lueur, corps, pièces (visibles à l'ouverture), couvercle. */
 export function chestImages(look: ChestLook): ChestImages {
+  if (BOOT_TARGET_LANG === 'en') {
+    if (look === 'boss') return { corps: enBossCorps, couvercle: enBossCouvercle, pieces, lueur }
+    if (look === 'fete') return { corps: enFeteCorps, couvercle: enFeteCouvercle, pieces, lueur }
+    return { corps: enCorps, couvercle: enCouvercle, pieces, lueur }
+  }
   if (look === 'boss') return { corps: bossCorps, couvercle: bossCouvercle, pieces, lueur }
   if (look === 'fete') return { corps: feteCorps, couvercle: feteCouvercle, pieces, lueur }
   return { corps, couvercle, pieces, lueur }

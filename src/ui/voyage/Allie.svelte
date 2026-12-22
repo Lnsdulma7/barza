@@ -1,6 +1,6 @@
 <script lang="ts">
   import { t } from '../../i18n'
-  import { tx } from '../../engine/langs'
+  import { BOOT_TARGET_LANG, gloss, tx } from '../../engine/langs'
   import SonIcone from '../SonIcone.svelte'
   // M7 · Fiche d'un allié : présentation, façon de parler, répliques avec l'audio (planche des fiches validée).
   import SubHead from '../progress/SubHead.svelte'
@@ -42,7 +42,7 @@
       {#each a.lines as l (l.ro)}
         <button class="line" onclick={() => say(l.ro)}>
           <span style="color:var(--ocre);display:inline-flex"><SonIcone size={18} /></span>
-          <span class="l-t"><span lang="ro" class="ro">{l.ro}</span><span class="muted s13">{l.fr}</span>
+          <span class="l-t"><span lang={BOOT_TARGET_LANG} class="ro">{l.ro}</span><span class="muted s13">{gloss(l)}</span>
             {#if l.region}<span class="md"><b>{l.region.code.toUpperCase()}</b> {tx(l.region.note)}</span>{/if}</span>
         </button>
       {/each}

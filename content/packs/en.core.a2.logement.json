@@ -1,0 +1,1254 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.a2.logement",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Se loger et déménager"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:logement",
+      "gram:comparatives"
+    ],
+    "reviewedAt": "2026-12-22",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-22",
+        "note": "Création : 40 mots et 10 expressions sur le logement, la location et le déménagement, 1 leçon (comparatifs) et 6 exercices. En attente de la relecture indépendante."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-22",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (anglais américain, glosses, exemples, réponses acceptées). À valider par Léo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.rent",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "rent",
+      "fr": "loyer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The rent is expensive.",
+          "fr": "Le loyer est cher."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.landlord",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "landlord",
+      "fr": "propriétaire (qui loue)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "landlords"
+      },
+      "examples": [
+        {
+          "text": "My landlord is very kind.",
+          "fr": "Mon propriétaire est très gentil."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.tenant",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "tenant",
+      "fr": "locataire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "tenants"
+      },
+      "examples": [
+        {
+          "text": "The tenant pays on the first.",
+          "fr": "Le locataire paie le premier du mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.lease",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "lease",
+      "fr": "bail",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I'm signing the lease today.",
+          "fr": "Je signe le bail aujourd'hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.deposit",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "deposit",
+      "fr": "dépôt de garantie, caution",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The security deposit is one month's rent.",
+          "fr": "Le dépôt de garantie est d'un mois de loyer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.bill",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "bill",
+      "fr": "facture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "bills"
+      },
+      "examples": [
+        {
+          "text": "I pay the electricity bill.",
+          "fr": "Je paie la facture d'électricité."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.electricity",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "electricity",
+      "fr": "électricité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The electricity is included.",
+          "fr": "L'électricité est comprise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.heating",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "heating",
+      "fr": "chauffage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The heating is broken.",
+          "fr": "Le chauffage est en panne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.internet",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "internet",
+      "fr": "internet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The internet is very slow.",
+          "fr": "Internet est très lent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.furniture",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "furniture",
+      "fr": "meubles",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The apartment has no furniture.",
+          "fr": "L'appartement n'a pas de meubles."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.furnished",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "furnished",
+      "fr": "meublé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "I'm looking for a furnished apartment.",
+          "fr": "Je cherche un appartement meublé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.neighborhood",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "neighborhood",
+      "fr": "quartier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "neighborhoods"
+      },
+      "examples": [
+        {
+          "text": "This is a quiet neighborhood.",
+          "fr": "C'est un quartier calme."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.downtown",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "downtown",
+      "fr": "centre-ville",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I live downtown.",
+          "fr": "J'habite en centre-ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.suburb",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "suburb",
+      "fr": "banlieue (résidentielle)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We live in the suburbs.",
+          "fr": "Nous habitons en banlieue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.address",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "address",
+      "fr": "adresse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "addresses"
+      },
+      "examples": [
+        {
+          "text": "What's your address?",
+          "fr": "Quelle est ton adresse ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.elevator",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "elevator",
+      "fr": "ascenseur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The elevator is broken.",
+          "fr": "L'ascenseur est en panne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.balcony",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "balcony",
+      "fr": "balcon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I have a small balcony.",
+          "fr": "J'ai un petit balcon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.garage",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "garage",
+      "fr": "garage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The house has a garage.",
+          "fr": "La maison a un garage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.yard",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "yard",
+      "fr": "jardin (de maison)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The kids play in the yard.",
+          "fr": "Les enfants jouent dans le jardin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.floor-plan",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "floor plan",
+      "fr": "plan de l'appartement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Can I see the floor plan?",
+          "fr": "Puis-je voir le plan de l'appartement ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.move",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "move",
+      "fr": "déménager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "We're moving next month.",
+          "fr": "Nous déménageons le mois prochain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.pack",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "pack",
+      "fr": "faire ses cartons",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I'm packing my things tonight.",
+          "fr": "Je fais mes cartons ce soir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.unpack",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "unpack",
+      "fr": "défaire ses cartons",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I'm unpacking the boxes tomorrow.",
+          "fr": "Je défais les cartons demain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.repair",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "repair",
+      "fr": "réparer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "The landlord is repairing the heating.",
+          "fr": "Le propriétaire répare le chauffage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.clean",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "clean",
+      "fr": "nettoyer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I clean the kitchen on Saturdays.",
+          "fr": "Je nettoie la cuisine le samedi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.decorate",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "decorate",
+      "fr": "décorer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "We're decorating the living room.",
+          "fr": "Nous décorons le salon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.share",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "share",
+      "fr": "partager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I share an apartment with a friend.",
+          "fr": "Je partage un appartement avec un ami."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.roommate",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "roommate",
+      "fr": "colocataire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "roommates"
+      },
+      "examples": [
+        {
+          "text": "My roommate is very tidy.",
+          "fr": "Mon colocataire est très ordonné."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.bigger",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "bigger",
+      "fr": "plus grand",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "I want a bigger apartment.",
+          "fr": "Je veux un appartement plus grand."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.smaller",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "smaller",
+      "fr": "plus petit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "This room is smaller than that one.",
+          "fr": "Cette pièce est plus petite que celle-là."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.cheaper",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "cheaper",
+      "fr": "moins cher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "This apartment is cheaper.",
+          "fr": "Cet appartement est moins cher."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.quieter",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "quieter",
+      "fr": "plus calme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The suburbs are quieter.",
+          "fr": "La banlieue est plus calme."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.closer",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "closer",
+      "fr": "plus proche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "I want a place closer to work.",
+          "fr": "Je veux un endroit plus proche du travail."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.comfortable",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "comfortable",
+      "fr": "confortable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The bed is very comfortable.",
+          "fr": "Le lit est très confortable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.noisy",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "noisy",
+      "fr": "bruyant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The street is noisy.",
+          "fr": "La rue est bruyante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.quiet",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "quiet",
+      "fr": "calme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "It's a quiet street.",
+          "fr": "C'est une rue calme."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.expensive",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "expensive",
+      "fr": "cher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Houses downtown are expensive.",
+          "fr": "Les maisons du centre-ville sont chères."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.cheap",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "cheap",
+      "fr": "bon marché",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Rent is cheap in this neighborhood.",
+          "fr": "Le loyer est bon marché dans ce quartier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.spacious",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "spacious",
+      "fr": "spacieux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The living room is spacious.",
+          "fr": "Le salon est spacieux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.logement.modern",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "modern",
+      "fr": "moderne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "It's a modern building.",
+          "fr": "C'est un immeuble moderne."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.logement.im-looking-for-an-apartment",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "I'm looking for an apartment.",
+      "fr": "Je cherche un appartement.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I'm looking for a two-bedroom apartment.",
+          "fr": "Je cherche un appartement de deux chambres."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.logement.how-much-is-the-rent",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "How much is the rent?",
+      "fr": "Combien coûte le loyer ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "How much is the rent per month?",
+          "fr": "Combien coûte le loyer par mois ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.logement.is-it-furnished",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "Is it furnished?",
+      "fr": "Est-il meublé ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Is the apartment furnished?",
+          "fr": "L'appartement est-il meublé ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.logement.are-utilities-included",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "Are utilities included?",
+      "fr": "Eau, électricité… sont-elles comprises ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Are utilities included in the rent?",
+          "fr": "Eau, électricité… sont-elles comprises dans le loyer ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.logement.when-can-i-move-in",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "When can I move in?",
+      "fr": "Quand puis-je emménager ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "When can I move in? — Next Monday.",
+          "fr": "Quand puis-je emménager ? — Lundi prochain."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.logement.can-i-see-the-apartment",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "Can I see the apartment?",
+      "fr": "Puis-je visiter l'appartement ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Can I see the apartment tomorrow?",
+          "fr": "Puis-je visiter l'appartement demain ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.logement.its-too-expensive",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "It's too expensive.",
+      "fr": "C'est trop cher.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "It's too expensive for me.",
+          "fr": "C'est trop cher pour moi."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.logement.its-close-to-the-subway",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "It's close to the subway.",
+      "fr": "C'est près du métro.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "The apartment is close to the subway.",
+          "fr": "L'appartement est près du métro."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.logement.its-bigger-than-my-old-place",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "It's bigger than my old place.",
+      "fr": "C'est plus grand que mon ancien logement.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Is it bigger than your old place?",
+          "fr": "Est-ce plus grand que ton ancien logement ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.logement.welcome-to-your-new-home",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "Welcome to your new home.",
+      "fr": "Bienvenue chez toi !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Welcome to your new home!",
+          "fr": "Bienvenue chez toi !"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.en.comparatives",
+      "level": "A2",
+      "tags": [
+        "gram:comparatives"
+      ],
+      "fr": "Comparer : bigger than, more expensive than",
+      "title": {
+        "fr": "Comparer : bigger than, more expensive than"
+      },
+      "teaser": "bigger than · more expensive than",
+      "body": {
+        "fr": "- **bigger than** : plus grand que (adjectif court : + -er).\n- **cheaper than** : moins cher que.\n- **more expensive than** : plus cher que (adjectif long : « more »).\n- **better** : meilleur (« good » est irrégulier)."
+      },
+      "idea": {
+        "fr": "Pour comparer deux choses, on utilise **than**. Avec un adjectif court (une syllabe, ou deux comme *quiet*), on ajoute **-er** (ou **-r** si le mot finit par -e : *close → closer*) : *big → bigger*, *cheap → cheaper*. Avec un adjectif long, on met **more** devant : *more expensive*, *more comfortable*. Attention à *good → better*, qui est irrégulier."
+      },
+      "examples": [
+        {
+          "text": "My new place is bigger than my old place.",
+          "fr": "Mon nouveau logement est plus grand que l'ancien."
+        },
+        {
+          "text": "The suburbs are quieter than downtown.",
+          "fr": "La banlieue est plus calme que le centre-ville."
+        },
+        {
+          "text": "This apartment is more expensive.",
+          "fr": "Cet appartement est plus cher."
+        },
+        {
+          "text": "This one is better.",
+          "fr": "Celui-ci est meilleur."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *more bigger* : on choisit **bigger** **ou** *more* + adjectif long, jamais les deux. Et après un comparatif, on emploie **than** (pas *that*)."
+      },
+      "exercises": [
+        "ex.en.compare-01",
+        "ex.en.compare-02",
+        "ex.en.compare-03",
+        "ex.en.compare-04",
+        "ex.en.compare-05",
+        "ex.en.compare-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.compare-01",
+      "level": "A2",
+      "tags": [
+        "gram:comparatives"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la forme qui convient."
+      },
+      "prompt": "This apartment is {{bigger}} than that one.",
+      "fr": "Cet appartement est plus grand que celui-là.",
+      "accept": {
+        "1": [
+          "bigger"
+        ]
+      },
+      "explain": {
+        "fr": "Adjectif court : big + -er (on double le g)."
+      },
+      "see": [
+        "gram.en.comparatives"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.compare-02",
+      "level": "A2",
+      "tags": [
+        "gram:comparatives"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la forme qui convient."
+      },
+      "prompt": "The suburbs are {{quieter}} than downtown.",
+      "fr": "La banlieue est plus calme que le centre-ville.",
+      "accept": {
+        "1": [
+          "quieter"
+        ]
+      },
+      "explain": {
+        "fr": "Adjectif court : quiet + -er."
+      },
+      "see": [
+        "gram.en.comparatives"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.compare-03",
+      "level": "A2",
+      "tags": [
+        "gram:comparatives"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la forme qui convient."
+      },
+      "prompt": "This room is {{cheaper}} than the other one.",
+      "fr": "Cette pièce est moins chère que l'autre.",
+      "accept": {
+        "1": [
+          "cheaper"
+        ]
+      },
+      "explain": {
+        "fr": "Adjectif court : cheap + -er."
+      },
+      "see": [
+        "gram.en.comparatives"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.compare-04",
+      "level": "A2",
+      "tags": [
+        "gram:comparatives"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « more » ou « -er »."
+      },
+      "prompt": "This apartment is {{more}} expensive than mine.",
+      "fr": "Cet appartement est plus cher que le mien.",
+      "accept": {
+        "1": [
+          "more"
+        ]
+      },
+      "explain": {
+        "fr": "Adjectif long : « more » + adjectif."
+      },
+      "see": [
+        "gram.en.comparatives"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.compare-05",
+      "level": "A2",
+      "tags": [
+        "gram:comparatives"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la forme qui convient."
+      },
+      "prompt": "My new place is {{closer}} to work than my old place.",
+      "fr": "Mon nouveau logement est plus proche du travail.",
+      "accept": {
+        "1": [
+          "closer"
+        ]
+      },
+      "explain": {
+        "fr": "Adjectif court : close + -r."
+      },
+      "see": [
+        "gram.en.comparatives"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.compare-06",
+      "level": "A2",
+      "tags": [
+        "gram:comparatives"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « more » ou « -er »."
+      },
+      "prompt": "The living room is {{more}} comfortable than the bedroom.",
+      "fr": "Le salon est plus confortable que la chambre.",
+      "accept": {
+        "1": [
+          "more"
+        ]
+      },
+      "explain": {
+        "fr": "Adjectif long : « more comfortable »."
+      },
+      "see": [
+        "gram.en.comparatives"
+      ]
+    }
+  ]
+}

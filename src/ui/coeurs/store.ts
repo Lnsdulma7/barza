@@ -2,6 +2,7 @@
 import { liveQuery } from 'dexie'
 import { readable } from 'svelte/store'
 import { db } from '../../db/db'
+import { BOOT_TARGET_LANG } from '../../engine/langs'
 import { BASE, initial, nextRegenAt, regen, triesLeft, type HeartsState } from '../../engine/hearts'
 import { dayKey } from '../../engine/xp'
 
@@ -42,4 +43,10 @@ const ICONS = Object.fromEntries(
   Object.entries(import.meta.glob('../../assets/objets/*.svg', { eager: true, query: '?url', import: 'default' }) as Record<string, string>)
     .map(([k, v]) => [k.replace(/^.*\/|\.svg$/g, ''), v]),
 )
+// Monde anglais : le pot de moutarde prend la place du piment.
+if (BOOT_TARGET_LANG === 'en' && ICONS.moutarde) {
+  ICONS.ardei = ICONS.moutarde
+  ICONS.coffre = ICONS['en-coffre']
+  ICONS['coffre-ouvert'] = ICONS['en-coffre-ouvert']
+}
 export const objetIcon = (id: string) => ICONS[id]

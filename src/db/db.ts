@@ -61,6 +61,8 @@ export interface Profile {
   dailyGoal: number
   /** Objectif du jour en XP (v0.11, VALIDÉ par Léo : l'objectif compte l'XP du jour). */
   dailyGoalXp?: number
+  /** Objectif du jour en MINUTES (5/10/15/20), historique des réglages avec leur jour d'effet (engine/minutes.ts). Absent = dérivé de `dailyGoalXp`. */
+  dailyMinutes?: import('../engine/minutes').MinutesSetting[]
   accessory?: string
   /** Vestiaire (v0.12.7) : thème, frise, timbre et titre portés ; absent = Broderie, damier, Bois, sans titre. */
   look?: { theme?: string; frise?: string; timbre?: string; titre?: string; confettis?: string; cri?: string; cadre?: string; bulle?: string; tenue_lilia?: string; tenue_nicu?: string; tenue_bunica?: string }

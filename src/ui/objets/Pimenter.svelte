@@ -2,6 +2,7 @@
   // N2 · Pimenter l'exercice (v0.16.3) : sablier et objets piment, à choisir avant la 1re réponse.
   // Chaque objet allumé est retiré du sac ; les bonus s'additionnent (plafond +100 %).
   import { t } from '../../i18n'
+  import { BOOT_TARGET_LANG } from '../../engine/langs'
   import { objetIcon } from '../coeurs/store'
   import { look } from '../skins/store'
   import { count, OBJETS } from '../../engine/objets'
@@ -16,7 +17,7 @@
   let on = $state<PimentId[]>([])
   let busy = $state(false)
   let pct = $derived(boostPct(on))
-  const nom = (p: PimentId) => ({ sablier: t('pimenter.nomSablier'), ardei: t('pimenter.nomArdei'), clochette: t('pimenter.nomClochette'), aiguille: t('pimenter.nomAiguille'), miroir: t('pimenter.nomMiroir') })[p]
+  const nom = (p: PimentId) => ({ sablier: t('pimenter.nomSablier'), ardei: t(BOOT_TARGET_LANG === 'en' ? 'pimenter.nomMoutarde' : 'pimenter.nomArdei'), clochette: t('pimenter.nomClochette'), aiguille: t('pimenter.nomAiguille'), miroir: t('pimenter.nomMiroir') })[p]
 
   function toggle(p: PimentId) {
     if (on.includes(p)) on = on.filter((x) => x !== p)

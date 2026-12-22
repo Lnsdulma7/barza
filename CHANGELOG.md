@@ -1,17 +1,17 @@
 # Changelog
 
-## 0.148.0
+## 0.156.0
 
 - « Comprendre pourquoi » arrive aussi dans les exercices de grammaire d'Apprendre. Le lien « Revoir la règle », qui faisait quitter la session, est remplacé par la feuille : la leçon s'ouvre par-dessus et l'exercice reste derrière.
 
-## 0.147.0
+## 0.155.0
 
 - « Comprendre pourquoi » couvre maintenant la conjugaison : les 33 marches de temps ont leur explication approfondie.
 - Relecture indépendante : 10 erreurs de fond corrigées (place des pronoms au passé composé, déclencheur de l'alternance consonantique, personnes du subjonctif, plus-que-parfait des participes en -s, impératif, imparfait des verbes en -î, exceptions de a fi).
 - Le coup de pouce du plus-que-parfait donnait des formes non standard (făcusei) : corrigé en făcuseși, făcuserăm, făcuserăți.
 - Feuille d'explication : filet de séparation visible, contour du bouton au contraste requis, un seul style de titres, poignée qui ferme vraiment au glissé, focus déplacé à l'ouverture.
 
-## 0.146.0 — 2026-12-22
+## 0.154.0 — 2026-12-22
 
 « Comprendre pourquoi » : une vraie explication après une réponse, sans quitter l'exercice.
 
@@ -20,12 +20,74 @@
 - La perte de cœur passe après la bonne réponse dans l'encadré : on ne lit plus la sanction avant l'enseignement
 - Nouveau champ de contenu `deep` sur une marche (format 2, documenté) : l'explication est **attachée à la notion, pas à l'exercice**. 33 explications de grammaire écrites et relues indépendamment ; la conjugaison suivra
 
-## 0.145.0 — 2026-12-22
+## 0.153.0 — 2026-12-22
 
 Le bilan de fin de marche propose enfin les deux sorties.
 
 - Après la grammaire d'« Aujourd'hui », le bilan affichait seulement « Continuer : conjugaison » : le retour à l'accueil était remplacé au lieu d'être ajouté, et l'écran n'avait aucune autre sortie. Les deux boutons sont maintenant empilés (choix de Léo, option A)
 - Le score du premier coup passe devant l'XP sur le bilan (revue UX/UI) : c'est le seul chiffre qui parle d'apprentissage
+## 0.152.0 — 2026-12-22
+
+Storklang v9 : trophées, objets, coffres et icônes du monde britannique.
+
+- **Trophées** : 16 médailles de boss anglais (8 super boss + 8 boss d'Apprendre) avec un cadrage d'effigie par boss, pour que cornes, lanterne, queue ou boucle ne soient plus tranchés par l'anneau ; la vitrine suit la langue apprise. Les boss roumains gardent leur cadrage
+- **Objets** : le pot de moutarde anglaise remplace le piment (même effet, même famille « Pimenter »)
+- **Coffres** : coffre de chêne (jour, série, étape), coffre de boss (chêne noirci, ferrures de laiton) et coffre de fête (houx et ruban), en deux calques comme les coffres roumains
+- **Voyage** : une icône et une carte de culture par ville (horloge, bois de cerf, arc, péniche, viaduc, phare, mur de pierres sèches, chardon)
+- Le monde s'appelle « monde britannique » dans l'interface (il contient l'Écosse et le pays de Galles) ; la langue apprise reste « anglais »
+
+## 0.151.0 — 2026-12-22
+
+Minutes par jour : les crans (5, 10, 15, 20) et leur équivalent XP vivent dans un seul tableau (`LADDER`, engine/minutes.ts). Passer à 30 min au lieu de 20 = changer ce tableau (plafonds de la session dans `CAPS`). Rien de visible.
+
+## 0.150.0 — 2026-12-22
+
+Storklang v9 : trois packs d'anglais A2 de plus.
+
+- **Voyage et tourisme** (leçon « could », demandes polies), **Émotions et sentiments** (leçon « because / so »), **Démarches et administration** (leçon « have to ») : 150 éléments, 18 exercices. Anglais A2 = 8 packs, ≈ 405 éléments
+- Mêmes contrôles : orthographe, grammaire, fréquence, aller-retour de traduction, relecture indépendante (non native, une dizaine de corrections appliquées : « fill out », « check », présent continu pour les projets, vouvoiement au guichet), anglais américain
+
+## 0.149.0 — 2026-12-22
+
+Storklang v9 : retouches du monde anglais.
+
+- Pages de défi d'allié après la session : Nan Peggy, Dev, Olly et Rosie parlent anglais (la Bunica et ses amis restent pour le roumain)
+- Carnet du profil : l'icône est Nan Peggy en anglais
+- Voyage : le sous-titre de l'étape est tronqué proprement au lieu de passer sous le premier nœud
+## 0.148.0 — 2026-12-22
+
+Objectif du jour en minutes : la logique (aucun nouvel écran).
+
+- Nouveau réglage « minutes par jour » (5, 10, 15, 20) dans le profil, avec l'historique des changements : un changement s'applique **le lendemain** (sauf le tout premier choix), donc la session et le seuil de série d'un jour ne bougent jamais en cours de journée. Sans réglage, les minutes se déduisent de l'ancien objectif (200/400/600/900 XP = 5/10/15/20 min) : rien à migrer, rien n'est perdu
+- Répartition du budget (environ, durées estimées 25 s par carte, 40 s par exercice) : 5 min = 3 cartes, 3 mots, 3 exercices ; 10 min = 8, 4, 6 ; 15 min = 14, 5, 10 ; 20 min = 18, 5, 15 ; compréhension et répliques à dire en plus. La session du jour et le sous-titre de l'accueil suivent ce budget
+- Le temps actif d'un jour est déduit de l'historique (révisions et tentatives, pauses de plus de 90 s écartées) : rien de plus stocké
+- La série se valide à la **moitié du temps prévu** à partir du 23 décembre 2026. Avant cette date elle reste calculée sur l'XP, donc aucune série existante n'est cassée. L'XP devient un score interne
+- Pas encore branchés (en attente des maquettes validées) : écran de réglage, jauge d'avancement de l'accueil, pages de célébration (encore déclenchées par l'XP)
+
+## 0.147.0 — 2026-12-22
+
+Storklang v9 : le monde anglais est branché au voyage.
+
+- **Voyage anglais** (`content/voyage/voyage.en.json`) : 8 villes (London, Windsor, Sherwood, The Fens, Durham, Cornwall, Yorkshire, The Highlands), 6 alliés (Nan Peggy, Olly, Rosie, Dev, Morwenna, Hamish) avec leurs 5 répliques. Quand on apprend l'anglais, le chemin, l'écran d'étape, le Carnet, les boss, les trophées et les récompenses suivent ce monde ; le roumain ne change pas
+- Le monde est choisi au démarrage d'après une copie locale de la langue apprise (rechargement unique si elle était en retard) ; progression et identifiants intacts (aucun id commun entre les deux mondes)
+- 24 dessins origami des alliés anglais ; bulles « parle » et « pensif » en prune pour toute la troupe, roumaine comprise (lisibles à 24 px)
+- Glose des répliques masquée quand l'interface est dans la langue apprise ; l'écran de récompense d'étape fait parler l'allié de la ville, pas Nea Nicu
+- Pas encore en anglais : boss de grammaire jouables (« bientôt »), trophées de mini-boss, objets
+- Relecture indépendante (non native) des répliques ; doutes : « I've worked on this line » (present perfect, niveau B1), prononciation de « loch », « moor », « Durham », « Morwenna » par la voix américaine
+
+## 0.146.0 — 2026-12-22
+
+Storklang v9 : les cinq premiers packs d'anglais A2.
+
+- **Le travail et les métiers** (leçon « present continuous »), **Les études et l'école** (leçon « past simple »), **Se loger et déménager** (leçon « comparatifs »), **Faire les courses et payer** (leçon « some, any, much, many »), **Loisirs et sorties** (leçon « be going to ») : 253 mots et expressions, 30 exercices. L'anglais compte 16 packs, environ 830 éléments (A1 : environ 575, A2 : environ 255)
+- Mêmes contrôles : orthographe, grammaire, fréquence, aller-retour de traduction, relecture indépendante (non native), anglais américain (livres plutôt que kilos, utilities, security deposit)
+
+## 0.145.0 — 2026-12-22
+
+Storklang v9 : trois packs d'anglais A1 de plus.
+
+- **Le temps et les saisons** (leçon « it is, it's raining »), **Vêtements et couleurs** (leçon « adjectif avant le nom »), **Transports et voyage** (leçon « by + transport ») : 154 mots et expressions, 18 exercices. L'anglais A1 compte 11 packs, environ 575 éléments
+- Mêmes contrôles que les précédents : orthographe, grammaire, fréquence, aller-retour de traduction, relecture indépendante (non native), anglais américain
 
 ## 0.144.0 — 2026-12-22
 

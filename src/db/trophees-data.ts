@@ -1,6 +1,6 @@
 // Salle des trophées (v0.47) côté base : état dans `profile.trophees` (pas de nouvelle version Dexie, sauvegardé
 // avec le profil). La reprise des victoires d'avant la mise à jour se fait à la première lecture.
-import queteFile from '../../content/quete/quete.json'
+import { WORLD_QUETE as queteFile } from './world'
 import { bossAchievement } from '../engine/boss'
 import { bonusOfDay } from '../engine/bonus'
 import { MINI_BOSSES } from '../engine/duel'
@@ -17,11 +17,13 @@ type Q = { cities: { stage: string; superBoss: { id: string; name: string }; app
 export const VILLES: Ville[] = (queteFile as Q).cities.map((c) => ({
   id: c.stage, ville: STAGES.find((s) => s.id === c.stage)?.name ?? c.stage, superBoss: c.superBoss, apprendreBoss: ([] as { id: string }[]).concat(c.apprendreBoss),
 }))
+/** « Boss » de la vitrine : les mini boss du monde actif (roumain : 16 ; britannique : les 8 boss d'Apprendre). */
+const BOSS_VITRINE = MINI_BOSSES
 export const TROPHEES: TropheeDef[] = tropheeDefs(VILLES, MINI_BOSSES)
 export const TROPHEE_BY_ID = new Map(TROPHEES.map((t) => [t.id, t]))
 
-export const palier = (def: TropheeDef, s: TropheesState): Palier => palierDe(def, s, VILLES, MINI_BOSSES)
-export const mesure = (def: TropheeDef, s: TropheesState): number => mesureOf(def, s, VILLES, MINI_BOSSES)
+export const palier = (def: TropheeDef, s: TropheesState): Palier => palierDe(def, s, VILLES, BOSS_VITRINE)
+export const mesure = (def: TropheeDef, s: TropheesState): number => mesureOf(def, s, VILLES, BOSS_VITRINE)
 
 /** Une montée de palier, à fêter sur l'écran de victoire. */
 export interface TropheeUp { def: TropheeDef; avant: Palier; apres: Palier; n: number }

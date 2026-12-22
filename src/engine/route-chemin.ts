@@ -87,7 +87,8 @@ export function buildPath(i: PathInput): PathModel {
     }
     nodes.push({ kind: 'culture', key: `${stage.id}:culture`, title: tx(stage.culture.title), sub: t('voyageMoteur.ficheCulture', { sujet: tx(stage.culture.sub) }), state: lock('soon') })
     nodes.push(boss('bossA', stage.boss.id, stage.boss.name, tx(stage.boss.topic)))
-    nodes.push(boss('bossB', city.apprendreBoss.id, city.apprendreBoss.name, tx(city.apprendreBoss.topic).replace(/^[^·]*·\s*/, '')))
+    // Monde sans boss de grammaire jouable : le boss d'étape EST celui d'Apprendre (pas de doublon).
+    if (city.apprendreBoss.id !== stage.boss.id) nodes.push(boss('bossB', city.apprendreBoss.id, city.apprendreBoss.name, tx(city.apprendreBoss.topic).replace(/^[^·]*·\s*/, '')))
     const sb = city.superBoss
     const sbState: PathState = beaten.has(sb.id) ? 'done' : k === last || reached > k ? 'open' : 'locked'
     nodes.push({ kind: 'super', key: `${stage.id}:super`, title: sb.name, sub: t('voyageMoteur.superBoss', { lieu: tx(sb.place) }), state: lock(sbState), bossId: sb.id, route: `accueil/superboss/${sb.id}`, thr: next?.xp })

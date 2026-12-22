@@ -1,0 +1,680 @@
+{
+ "version": "0.1.0",
+ "lang": "en",
+ "title": "Le voyage à travers l’Angleterre, l’Écosse et le Pays de Galles, et les alliés",
+ "note": "Voyage du monde britannique (folklore anglais, gallois et écossais ; la langue apprise reste « anglais ») : 8 villes et 6 alliés dessinés dans le fil « Maquetter les boss anglais ». Répliques en anglais américain simple, relues par un relecteur indépendant (non natif). Les seuils d’XP sont ceux du voyage roumain.",
+ "reviewedAt": "2026-12-22",
+ "formatVersion": 3,
+ "sources": [
+  "fr"
+ ],
+ "stages": [
+  {
+   "id": "london",
+   "name": "London",
+   "xp": 0,
+   "tagline": {
+    "fr": "la ville où tout commence",
+    "en": "where it all begins"
+   },
+   "intro": {
+    "fr": "Londres, ses gares et ses cafés. Nan Peggy t’offre un thé : par ici commence la recherche de ton frère.",
+    "en": "London, its stations and cafés. Nan Peggy offers you tea: this is where the search for your brother begins."
+   },
+   "allies": [
+    "peggy"
+   ],
+   "greeting": {
+    "text": "Hello, love. Come in, it’s cold outside.",
+    "fr": "Bonjour, mon petit. Entre, il fait froid dehors.",
+    "ally": "peggy"
+   },
+   "culture": {
+    "icon": "horloge",
+    "title": {
+     "fr": "L’horloge de la gare",
+     "en": "The station clock"
+    },
+    "sub": {
+     "fr": "les gares de Londres et l’heure anglaise",
+     "en": "London’s stations and English time"
+    }
+   },
+   "boss": {
+    "id": "kelpie",
+    "name": "The Kelpie",
+    "topic": {
+     "fr": "verbes irréguliers",
+     "en": "irregular verbs"
+    }
+   }
+  },
+  {
+   "id": "windsor",
+   "name": "Windsor",
+   "xp": 1500,
+   "tagline": {
+    "fr": "la forêt du chasseur fantôme",
+    "en": "the forest of the ghost hunter"
+   },
+   "intro": {
+    "fr": "Windsor et sa forêt. Olly, étudiant et guide à vélo, connaît tous les raccourcis.",
+    "en": "Windsor and its forest. Olly, a student and bike guide, knows every shortcut."
+   },
+   "allies": [
+    "olly"
+   ],
+   "greeting": {
+    "text": "Hey! Are you lost? Everyone gets lost here.",
+    "fr": "Hé ! Tu es perdu ? Tout le monde se perd ici.",
+    "ally": "olly"
+   },
+   "culture": {
+    "icon": "bois",
+    "title": {
+     "fr": "Les bois de cerf",
+     "en": "The antlers"
+    },
+    "sub": {
+     "fr": "la forêt royale et la chasse de Herne",
+     "en": "the royal forest and Herne’s hunt"
+    }
+   },
+   "boss": {
+    "id": "afanc",
+    "name": "The Afanc",
+    "topic": {
+     "fr": "le futur",
+     "en": "the future"
+    }
+   },
+   "accessory": "sac"
+  },
+  {
+   "id": "sherwood",
+   "name": "Sherwood",
+   "xp": 4000,
+   "tagline": {
+    "fr": "les farces de Puck",
+    "en": "Puck’s pranks"
+   },
+   "intro": {
+    "fr": "La forêt de Sherwood, ses clairières et ses lutins. Olly te guide encore, et Puck brouille les mots.",
+    "en": "Sherwood forest, its glades and its sprites. Olly still guides you, and Puck mixes up the words."
+   },
+   "allies": [],
+   "greeting": {
+    "text": "Follow me, I know a shortcut through the trees.",
+    "fr": "Suis-moi, je connais un raccourci dans les arbres.",
+    "ally": "olly"
+   },
+   "culture": {
+    "icon": "arc",
+    "title": {
+     "fr": "L’arc de Sherwood",
+     "en": "The Sherwood bow"
+    },
+    "sub": {
+     "fr": "Robin des Bois, les hors-la-loi et la forêt",
+     "en": "Robin Hood, the outlaws and the forest"
+    }
+   },
+   "boss": {
+    "id": "brownie",
+    "name": "The Brownie",
+    "topic": {
+     "fr": "possessifs et articles",
+     "en": "possessives and articles"
+    }
+   }
+  },
+  {
+   "id": "fens",
+   "name": "The Fens",
+   "xp": 8000,
+   "tagline": {
+    "fr": "les canaux et la sorcière des eaux",
+    "en": "the canals and the water witch"
+   },
+   "intro": {
+    "fr": "Les Fens, plat et mouillé, traversé de canaux. Rosie descend l’eau sur sa péniche.",
+    "en": "The Fens, flat and wet, crossed by canals. Rosie travels the water on her boat."
+   },
+   "allies": [
+    "rosie"
+   ],
+   "greeting": {
+    "text": "Watch your step. The boat moves when you jump on it.",
+    "fr": "Attention à la marche. Le bateau bouge quand on saute dessus.",
+    "ally": "rosie"
+   },
+   "culture": {
+    "icon": "peniche",
+    "title": {
+     "fr": "La péniche du canal",
+     "en": "The canal narrowboat"
+    },
+    "sub": {
+     "fr": "les canaux, les écluses et la vie sur l’eau",
+     "en": "canals, locks and life on the water"
+    }
+   },
+   "boss": {
+    "id": "knocker",
+    "name": "The Knocker",
+    "topic": {
+     "fr": "prépositions de lieu et de temps",
+     "en": "prepositions of place and time"
+    }
+   }
+  },
+  {
+   "id": "durham",
+   "name": "Durham",
+   "xp": 13000,
+   "tagline": {
+    "fr": "le ver de Lambton",
+    "en": "the Lambton Worm"
+   },
+   "intro": {
+    "fr": "Durham, sa cathédrale sur la colline et la rivière qui l’enserre. Dev, le contrôleur, annonce les arrêts.",
+    "en": "Durham, its cathedral on the hill and the river around it. Dev, the conductor, calls the stops."
+   },
+   "allies": [
+    "dev"
+   ],
+   "greeting": {
+    "text": "Next stop: Durham. Two minutes.",
+    "fr": "Prochain arrêt : Durham. Deux minutes.",
+    "ally": "dev"
+   },
+   "culture": {
+    "icon": "pont",
+    "title": {
+     "fr": "Le viaduc",
+     "en": "The viaduct"
+    },
+    "sub": {
+     "fr": "le train de la côte est et les ponts de pierre",
+     "en": "the east coast train and stone bridges"
+    }
+   },
+   "boss": {
+    "id": "selkie",
+    "name": "The Selkie",
+    "topic": {
+     "fr": "say, tell, ask",
+     "en": "say, tell, ask"
+    }
+   }
+  },
+  {
+   "id": "cornwall",
+   "name": "Cornwall",
+   "xp": 19000,
+   "tagline": {
+    "fr": "la sirène qui écoute",
+    "en": "the mermaid who listens"
+   },
+   "intro": {
+    "fr": "La Cornouailles, ses falaises et ses criques. Morwenna fait cuire le pain du port.",
+    "en": "Cornwall, its cliffs and coves. Morwenna bakes the harbor bread."
+   },
+   "allies": [
+    "morwenna"
+   ],
+   "greeting": {
+    "text": "Hot meat pies! Take one, you look hungry.",
+    "fr": "Des petits chaussons à la viande, tout chauds ! Prends-en un, tu as l’air d’avoir faim.",
+    "ally": "morwenna"
+   },
+   "culture": {
+    "icon": "phare",
+    "title": {
+     "fr": "Le phare",
+     "en": "The lighthouse"
+    },
+    "sub": {
+     "fr": "les côtes, les marées et les naufrages",
+     "en": "coasts, tides and shipwrecks"
+    }
+   },
+   "boss": {
+    "id": "greenman",
+    "name": "The Green Man",
+    "topic": {
+     "fr": "pluriels, dénombrables et indénombrables",
+     "en": "plurals, countable and uncountable"
+    }
+   }
+  },
+  {
+   "id": "yorkshire",
+   "name": "Yorkshire",
+   "xp": 26000,
+   "tagline": {
+    "fr": "le grand chien noir",
+    "en": "the great black dog"
+   },
+   "intro": {
+    "fr": "Le Yorkshire et sa lande immense. Dev raconte la lande depuis son train.",
+    "en": "Yorkshire and its vast moor. Dev tells the story of the moor from his train."
+   },
+   "allies": [],
+   "greeting": {
+    "text": "The moor is beautiful. It’s big and empty. Don’t go out there at night.",
+    "fr": "La lande est belle. Elle est grande et vide. N’y va pas la nuit.",
+    "ally": "dev"
+   },
+   "culture": {
+    "icon": "mur",
+    "title": {
+     "fr": "Le mur de pierres sèches",
+     "en": "The dry stone wall"
+    },
+    "sub": {
+     "fr": "la lande, les moutons et les murets sans mortier",
+     "en": "the moor, the sheep and walls without mortar"
+    }
+   },
+   "boss": {
+    "id": "boggart",
+    "name": "The Boggart",
+    "topic": {
+     "fr": "phrasal verbs",
+     "en": "phrasal verbs"
+    }
+   }
+  },
+  {
+   "id": "highlands",
+   "name": "The Highlands",
+   "xp": 34000,
+   "tagline": {
+    "fr": "la femme de l’hiver",
+    "en": "the winter woman"
+   },
+   "intro": {
+    "fr": "Les Highlands, sous la neige. Hamish garde une chambre pour les voyageurs en retard. Le bout du voyage, pas celui de l’apprentissage.",
+    "en": "The Highlands, under snow. Hamish keeps a room for late travelers. The end of the trip, not of the learning."
+   },
+   "allies": [
+    "hamish"
+   ],
+   "greeting": {
+    "text": "Come in. The fire is still burning.",
+    "fr": "Entre. Le feu brûle encore.",
+    "ally": "hamish"
+   },
+   "culture": {
+    "icon": "chardon",
+    "title": {
+     "fr": "Le chardon",
+     "en": "The thistle"
+    },
+    "sub": {
+     "fr": "l’emblème de l’Écosse, les lochs et l’hiver",
+     "en": "Scotland’s emblem, the lochs and winter"
+    }
+   },
+   "boss": {
+    "id": "grendel",
+    "name": "Grendel",
+    "topic": {
+     "fr": "past perfect",
+     "en": "past perfect"
+    }
+   }
+  }
+ ],
+ "allies": [
+  {
+   "id": "peggy",
+   "name": "Nan Peggy",
+   "age": {
+    "fr": "71 ans",
+    "en": "71 years old"
+   },
+   "place": {
+    "fr": "café de la gare de St Pancras, Londres",
+    "en": "St Pancras station café, London"
+   },
+   "bio": {
+    "fr": "Elle tient le café de la gare depuis quarante ans et offre un thé à qui a l’air perdu. Chaleureuse et bavarde.",
+    "en": "She has run the station café for forty years and offers tea to anyone who looks lost. Warm and chatty."
+   },
+   "register": {
+    "fr": "Oral familier, « love » comme petit nom",
+    "en": "Informal speech, « love » as a pet name"
+   },
+   "grammar": {
+    "fr": "Présent simple, impératif poli",
+    "en": "Simple present, polite imperative"
+   },
+   "themes": {
+    "fr": "Café, trains, thé, accueil",
+    "en": "Cafe, trains, tea, welcoming"
+   },
+   "voice": {
+    "pitch": 1.1,
+    "rate": 0.85,
+    "gender": "f"
+   },
+   "lines": [
+    {
+     "text": "Hello, love. Come in, it’s cold outside.",
+     "fr": "Bonjour, mon petit. Entre, il fait froid dehors."
+    },
+    {
+     "text": "Do you want some tea? I always make too much.",
+     "fr": "Tu veux du thé ? J’en fais toujours trop."
+    },
+    {
+     "text": "I know every train that leaves this station.",
+     "fr": "Je connais tous les trains qui partent de cette gare."
+    },
+    {
+     "text": "Say it again, slowly. I’m listening.",
+     "fr": "Redis-le, doucement. Je t’écoute."
+    },
+    {
+     "text": "Your brother? A big bird like you? He sat right there.",
+     "fr": "Ton frère ? Un grand oiseau comme toi ? Il était assis juste là."
+    }
+   ],
+   "review": {
+    "status": "doute"
+   }
+  },
+  {
+   "id": "olly",
+   "name": "Olly",
+   "age": {
+    "fr": "19 ans",
+    "en": "19 years old"
+   },
+   "place": {
+    "fr": "le parc, Windsor et Sherwood",
+    "en": "the park, Windsor and Sherwood"
+   },
+   "bio": {
+    "fr": "Étudiant, guide à vélo le week-end ; il connaît tous les raccourcis de la forêt. Rapide et décontracté.",
+    "en": "A student and weekend bike guide who knows every shortcut in the forest. Quick and relaxed."
+   },
+   "register": {
+    "fr": "Oral jeune, américain simple",
+    "en": "Young, simple American speech"
+   },
+   "grammar": {
+    "fr": "Présent continu, there is / there are",
+    "en": "Present continuous, there is / there are"
+   },
+   "themes": {
+    "fr": "Forêt, promenade, raccourcis, légendes",
+    "en": "Forest, walks, shortcuts, legends"
+   },
+   "voice": {
+    "pitch": 1.1,
+    "rate": 1.05,
+    "gender": "m"
+   },
+   "lines": [
+    {
+     "text": "Hey! Are you lost? Everyone gets lost here.",
+     "fr": "Hé ! Tu es perdu ? Tout le monde se perd ici."
+    },
+    {
+     "text": "Follow me, I know a shortcut through the trees.",
+     "fr": "Suis-moi, je connais un raccourci dans les arbres."
+    },
+    {
+     "text": "We’re going up the hill. It’s not far, I promise.",
+     "fr": "On monte la colline. Ce n’est pas loin, promis."
+    },
+    {
+     "text": "That was a good answer. Seriously.",
+     "fr": "C’était une bonne réponse. Vraiment."
+    },
+    {
+     "text": "Be careful at night. People say the hunter is out there.",
+     "fr": "Fais attention la nuit. On dit que le Chasseur rôde."
+    }
+   ],
+   "review": {
+    "status": "doute"
+   }
+  },
+  {
+   "id": "rosie",
+   "name": "Rosie",
+   "age": {
+    "fr": "34 ans",
+    "en": "34 years old"
+   },
+   "place": {
+    "fr": "la péniche du canal, Les Fens",
+    "en": "the canal boat, the Fens"
+   },
+   "bio": {
+    "fr": "Elle vit sur une péniche et descend les canaux en saluant tout le monde. Posée et attentive.",
+    "en": "She lives on a canal boat and greets everyone as she goes. Calm and attentive."
+   },
+   "register": {
+    "fr": "Oral posé, phrases courtes",
+    "en": "Calm speech, short sentences"
+   },
+   "grammar": {
+    "fr": "Présent simple, jours de la semaine",
+    "en": "Simple present, days of the week"
+   },
+   "themes": {
+    "fr": "Canal, bateau, habitudes, jours",
+    "en": "Canal, boat, routines, days"
+   },
+   "voice": {
+    "pitch": 1.05,
+    "rate": 0.95,
+    "gender": "f"
+   },
+   "lines": [
+    {
+     "text": "Watch your step. The boat moves when you jump on it.",
+     "fr": "Attention à la marche. Le bateau bouge quand on saute dessus."
+    },
+    {
+     "text": "I go up the canal on Mondays and come back on Fridays.",
+     "fr": "Je monte le canal le lundi et je redescends le vendredi."
+    },
+    {
+     "text": "The water is very green here. Don’t drink it.",
+     "fr": "L’eau est très verte ici. Ne la bois pas."
+    },
+    {
+     "text": "Ask me again when we pass the bridge.",
+     "fr": "Redemande-moi quand on passera le pont."
+    },
+    {
+     "text": "You speak better today. I can hear it.",
+     "fr": "Tu parles mieux aujourd’hui. Je l’entends."
+    }
+   ],
+   "review": {
+    "status": "doute"
+   }
+  },
+  {
+   "id": "dev",
+   "name": "Dev",
+   "age": {
+    "fr": "47 ans",
+    "en": "47 years old"
+   },
+   "place": {
+    "fr": "le train de la côte est, Durham et Yorkshire",
+    "en": "the east coast train, Durham and Yorkshire"
+   },
+   "bio": {
+    "fr": "Contrôleur sur la ligne de la côte est ; il annonce les arrêts et raconte la lande. Grave et calme.",
+    "en": "A conductor on the east coast line who announces the stops and tells stories of the moor. Deep and calm."
+   },
+   "register": {
+    "fr": "Oral clair, annonces",
+    "en": "Clear speech, announcements"
+   },
+   "grammar": {
+    "fr": "Présent simple, present perfect (une réplique)",
+    "en": "Simple present, present perfect (one line)"
+   },
+   "themes": {
+    "fr": "Trains, horaires, lande, voyage",
+    "en": "Trains, schedules, moor, travel"
+   },
+   "voice": {
+    "pitch": 0.8,
+    "rate": 0.9,
+    "gender": "m"
+   },
+   "lines": [
+    {
+     "text": "Tickets, please. Yours is free today.",
+     "fr": "Les billets, s’il vous plaît. Le tien est gratuit aujourd’hui."
+    },
+    {
+     "text": "Next stop: Durham. Two minutes.",
+     "fr": "Prochain arrêt : Durham. Deux minutes."
+    },
+    {
+     "text": "The moor is beautiful. It’s big and empty. Don’t go out there at night.",
+     "fr": "La lande est belle. Elle est grande et vide. N’y va pas la nuit."
+    },
+    {
+     "text": "Take your time. The train is late anyway.",
+     "fr": "Prends ton temps. Le train a du retard de toute façon."
+    },
+    {
+     "text": "I’ve worked on this line for twenty years.",
+     "fr": "Je travaille sur cette ligne depuis vingt ans."
+    }
+   ],
+   "review": {
+    "status": "doute"
+   }
+  },
+  {
+   "id": "morwenna",
+   "name": "Morwenna",
+   "age": {
+    "fr": "29 ans",
+    "en": "29 years old"
+   },
+   "place": {
+    "fr": "la boulangerie de la crique, Cornouailles",
+    "en": "the cove bakery, Cornwall"
+   },
+   "bio": {
+    "fr": "Elle fait les chaussons à la viande du port et connaît l’heure des marées par cœur. Claire et joyeuse.",
+    "en": "She bakes the harbor meat pies and knows the tides by heart. Bright and cheerful."
+   },
+   "register": {
+    "fr": "Oral chaleureux",
+    "en": "Warm speech"
+   },
+   "grammar": {
+    "fr": "Présent simple, nourriture, heure",
+    "en": "Simple present, food, time"
+   },
+   "themes": {
+    "fr": "Pain, marées, port, chants",
+    "en": "Bread, tides, harbor, songs"
+   },
+   "voice": {
+    "pitch": 1.15,
+    "rate": 1.0,
+    "gender": "f"
+   },
+   "lines": [
+    {
+     "text": "Hot meat pies! Take one, you look hungry.",
+     "fr": "Des petits chaussons à la viande, tout chauds ! Prends-en un, tu as l’air d’avoir faim."
+    },
+    {
+     "text": "The tide goes out at four. We can walk to the rock.",
+     "fr": "La marée descend à quatre heures. On pourra marcher jusqu’au rocher."
+    },
+    {
+     "text": "Don’t sing near the water. She’s listening.",
+     "fr": "Ne chante pas près de l’eau. Elle écoute."
+    },
+    {
+     "text": "Can you say that word again? I like the way you say it.",
+     "fr": "Tu peux redire ce mot ? J’aime la façon dont tu le dis."
+    },
+    {
+     "text": "My bread is the best in the village. It’s true.",
+     "fr": "Mon pain est le meilleur du village. C’est vrai."
+    }
+   ],
+   "review": {
+    "status": "doute"
+   }
+  },
+  {
+   "id": "hamish",
+   "name": "Hamish",
+   "age": {
+    "fr": "63 ans",
+    "en": "63 years old"
+   },
+   "place": {
+    "fr": "l’auberge de la lande, Highlands",
+    "en": "the inn on the moor, the Highlands"
+   },
+   "bio": {
+    "fr": "Aubergiste et violoneux ; il garde une chambre libre pour les voyageurs en retard. Lent et grave.",
+    "en": "An innkeeper and fiddler who keeps a room free for late travelers. Slow and deep."
+   },
+   "register": {
+    "fr": "Oral lent, quelques mots écossais glosés",
+    "en": "Slow speech, a few Scots words explained"
+   },
+   "grammar": {
+    "fr": "Présent simple, futur avec will",
+    "en": "Simple present, future with will"
+   },
+   "themes": {
+    "fr": "Auberge, feu, neige, chansons",
+    "en": "Inn, fire, snow, songs"
+   },
+   "voice": {
+    "pitch": 0.75,
+    "rate": 0.8,
+    "gender": "m"
+   },
+   "lines": [
+    {
+     "text": "Come in. The fire is still burning.",
+     "fr": "Entre. Le feu brûle encore."
+    },
+    {
+     "text": "There’s one room left, and it’s yours.",
+     "fr": "Il reste une chambre, et elle est pour toi."
+    },
+    {
+     "text": "If the snow stops, we’ll walk down to the loch tomorrow — the lake.",
+     "fr": "Si la neige s’arrête, on descendra jusqu’au loch demain, le lac."
+    },
+    {
+     "text": "Sit down. I’ll play you an old song.",
+     "fr": "Assieds-toi. Je vais te jouer une vieille chanson."
+    },
+    {
+     "text": "The winter woman is out there. Be polite to her.",
+     "fr": "La femme de l’hiver est dehors. Sois poli avec elle."
+    }
+   ],
+   "review": {
+    "status": "doute"
+   }
+  }
+ ]
+}

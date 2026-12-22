@@ -34,9 +34,9 @@ export function leadingBlanks(first: Date): number {
 }
 
 /** État d'un jour passé ou d'aujourd'hui. Un jour sauvé par un gel peut avoir un peu d'activité. */
-export function dayState(key: string, xp: number | undefined, frozen: Set<string>, minXp = STREAK_MIN_XP): DayState {
+export function dayState(key: string, xp: number | undefined, frozen: Set<string>, minXp = STREAK_MIN_XP, validated?: Set<string>): DayState {
   if (frozen.has(key)) return 'gel'
-  if (xp !== undefined && xp >= minXp) return 'valide'
+  if (validated ? validated.has(key) : xp !== undefined && xp >= minXp) return 'valide'
   if (xp !== undefined && xp > 0) return 'actif'
   return 'vide'
 }
@@ -80,6 +80,7 @@ export function monthDays(
   frozen: Set<string>,
   planned: Map<string, number>,
   minOf: (key: string) => number = () => STREAK_MIN_XP,
+  validated?: Set<string>,
 ): CalendarDay[] {
   const today = dayKey(now)
   const out: CalendarDay[] = []
@@ -90,7 +91,7 @@ export function monthDays(
     out.push({
       date: d,
       key,
-      state: future ? 'vide' : dayState(key, act?.xp, frozen, minOf(key)),
+      state: future ? 'vide' : dayState(key, act?.xp, frozen, minOf(key), validated),
       today: key === today,
       future,
       planned: key >= today ? planned.get(key) ?? 0 : 0,

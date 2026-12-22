@@ -45,6 +45,16 @@ if (voyageErrs.length) {
 }
 console.log(`✓ voyage valide : ${voyage.stages.length} étapes, ${voyage.allies.length} alliés.`)
 
+// Voyage anglais : mêmes contrôles (6 alliés propres au monde anglais, texte appris sous `text`).
+import { normalizeLearned } from '../src/engine/quete.ts'
+const voyageEn = normalizeLearned(JSON.parse(readFileSync('content/voyage/voyage.en.json', 'utf8'))) as VoyageFile
+const voyageEnErrs = validateVoyage(voyageEn)
+if (voyageEnErrs.length) {
+  for (const e of voyageEnErrs) console.error(`✗ [voyage en] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ voyage anglais valide : ${voyageEn.stages.length} étapes, ${voyageEn.allies.length} alliés.`)
+
 // Quête de Barza (v0.17) : 8 villes alignées sur le voyage, répliques complètes, diacritiques.
 import { normalizeQuete, validateQuete, type QueteFile } from '../src/engine/quete.ts'
 const quete: QueteFile = JSON.parse(readFileSync('content/quete/quete.json', 'utf8'))

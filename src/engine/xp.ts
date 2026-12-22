@@ -329,7 +329,12 @@ function addDays(d: Date, n: number): Date {
  */
 export function computeStreak(dayXp: Map<string, number>, now: Date, minXp: number | ((key: string) => number) = STREAK_MIN_XP, bought: string[] = []): StreakState {
   const minOf = typeof minXp === 'function' ? minXp : () => minXp
-  const days = [...dayXp.entries()].filter(([k, xp]) => xp >= minOf(k)).map(([k]) => k).sort()
+  return computeStreakFrom([...dayXp.entries()].filter(([k, xp]) => xp >= minOf(k)).map(([k]) => k), now, bought)
+}
+
+/** Même calcul à partir des jours déjà validés (XP avant la bascule aux minutes, temps actif ensuite). */
+export function computeStreakFrom(validDays: Iterable<string>, now: Date, bought: string[] = []): StreakState {
+  const days = [...validDays].sort()
   const today = dayKey(now)
   // Gels achetés (jour d'achat) : disponibles à partir du lendemain, utilisés après les gels gagnés.
   const buys = [...bought].sort()

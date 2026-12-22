@@ -13,6 +13,7 @@
 import type { Rng } from './quiz'
 import type { Grade } from './lei'
 import { lazyFields, msg } from '../i18n/lazy'
+import { BOOT_TARGET_LANG } from './langs'
 import { FETE_CHEST_PREFIX, useSkin, type SkinsState } from './skins'
 
 export type ObjetId = 'potion' | 'plume' | 'bouclier' | 'lanterne' | 'fer'
@@ -20,7 +21,8 @@ export type ObjetId = 'potion' | 'plume' | 'bouclier' | 'lanterne' | 'fer'
 export const OBJET_IDS: ObjetId[] = ['potion-verte', 'potion', 'plume', 'bouclier', 'lanterne', 'fer', 'epee', 'sablier', 'ardei', 'clochette', 'aiguille', 'miroir']
 
 /** Clé du catalogue d'un objet : `potion-verte` → `potionVerte`. */
-const objetKey = (id: string) => id.replace(/-(\w)/g, (_, c: string) => c.toUpperCase())
+// Monde anglais : le piment (ardei) devient le pot de moutarde anglaise, même effet.
+const objetKey = (id: string) => (id === 'ardei' && BOOT_TARGET_LANG === 'en' ? 'moutarde' : id.replace(/-(\w)/g, (_, c: string) => c.toUpperCase()))
 
 const PIMENT_OBJETS = new Set<ObjetId>(['sablier', 'ardei', 'clochette', 'aiguille', 'miroir'])
 
