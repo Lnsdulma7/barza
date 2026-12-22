@@ -91,13 +91,19 @@
     enterBlock(b + 1)
   }
 
+  /** Le cœur (12 questions, 1 par niveau et par bloc) est la plus petite base qui donne un score fiable : en dessous, un niveau peut n'avoir aucune réponse et retomber à 0 par défaut. */
+  const coreQuestionIds = core.blocks.flatMap((bl) => bl.questions.map((qn) => qn.id))
+  function coreComplete() {
+    return coreQuestionIds.every((id) => answers[id] !== undefined)
+  }
+
   function finish() {
-    if (Object.keys(answers).length === 0) return onDone(null)
     onDone(scorePlacement(full, answers))
   }
 
+  /** Quitter en pleine suite (cœur déjà complet) garde le score au lieu de tout jeter ; avant la fin du cœur, le résultat ne serait pas fiable. */
   function quit() {
-    onDone(null)
+    onDone(coreComplete() ? scorePlacement(full, answers) : null)
   }
 </script>
 
