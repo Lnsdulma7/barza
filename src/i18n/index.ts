@@ -52,12 +52,20 @@ export function t(key: MessageKey, vars?: Vars, lang: LangCode = getUiLang()): s
   for (const l of new Set<LangCode>([lang, 'en', 'fr'])) {
     const msg = find(catalogs[l], key)
     if (msg == null) continue
-    if (typeof msg === 'string') return fill(localizeCurrency(key, msg, lang), vars)
+    if (typeof msg === 'string') return render(key, msg, vars, lang)
     const n = typeof vars?.n === 'number' ? vars.n : Number(vars?.n ?? 1)
     const form = new Intl.PluralRules(l).select(n)
-    return fill(localizeCurrency(key, msg[form] ?? msg.other, lang), vars)
+    return render(key, msg[form] ?? msg.other, vars, lang)
   }
   return key
+}
+
+/** Monnaie, puis variables. `{cible}` (nom de la langue apprise dans la langue de l'interface : « roumain », « anglais ») est connu de tous les messages. */
+function render(key: string, text: string, vars: Vars | undefined, lang: LangCode): string {
+  const local = localizeCurrency(key, text, lang)
+  if (!local.includes('{cible}')) return fill(local, vars)
+  const cible = (find(catalogs[lang], `langues.${getTargetLang()}`) ?? find(fr, `langues.${getTargetLang()}`)) as string
+  return fill(local, { cible, ...vars })
 }
 
 /**

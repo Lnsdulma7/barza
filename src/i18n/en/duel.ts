@@ -13,7 +13,7 @@ export const duel = {
   lent: 'slow',
   touchezMots: 'Tap the words in order. Careful: 2 words are extra.',
   placeholderDictee: 'Write what you hear',
-  placeholderRo: 'Write in Romanian',
+  placeholderRo: 'Write in {cible}',
   reponseAria: 'Your answer',
   touche: 'Hit!',
   touchePresque: 'Hit, almost right',

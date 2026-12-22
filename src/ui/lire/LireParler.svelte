@@ -1,4 +1,7 @@
 <script lang="ts">
+  import { getTargetLang } from '../../engine/langs'
+  // Les histoires et la conversation « Chez Bunica » n'existent qu'en roumain pour l'instant.
+  const roOnly = getTargetLang() === 'ro'
   import { t } from '../../i18n'
   import type { MessageKey } from '../../i18n'
   // L1 · Lire & parler (lot 18) : reprise de l'histoire en cours, Histoires, et les rubriques à venir.
@@ -26,7 +29,7 @@
   </div>
   <div class="frise" aria-hidden="true"></div>
 
-  {#if current && cur}
+  {#if roOnly && current && cur}
     <a class="resume" href={`#/lire/histoire/${current.id}`}>
       <img src={allySprite(current.ally)} alt="" width="52" height="56" />
       <span class="col">
@@ -39,12 +42,20 @@
   {/if}
 
   <div class="tiles">
+    {#if !roOnly}
+      <div class="tile off" aria-disabled="true">
+        <span class="ico"><img src={iconUrl('parchemin')} alt="" width="30" height="30" /></span>
+        <span class="col"><span class="tt">{t('lireParler.histoires')} <span class="soon">{t('lireParler.bientot')}</span></span><span class="muted s13">{t('lireParler.pasEncoreLangue')}</span></span>
+      </div>
+    {/if}
+    {#if roOnly}
     <a class="tile live" href="#/lire/histoires">
       <span class="ico"><img src={iconUrl('parchemin')} alt="" width="30" height="30" /></span>
       <span class="col"><span class="tt">{t('lireParler.histoires')}</span><span class="muted s13">{t('lireParler.histoiresSous', { total: STORIES.length, n: done })}</span></span>
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
     </a>
-    {#each CONVERSATIONS as c (c.id)}
+    {/if}
+    {#each roOnly ? CONVERSATIONS : [] as c (c.id)}
       <a class="tile live" href={`#/lire/conversation/${c.id}`}>
         <span class="ico"><img src={allySprite(c.ally)} alt="" width="34" height="38" /></span>
         <span class="col"><span class="tt">{tx(c.title, getUiLang())}</span>

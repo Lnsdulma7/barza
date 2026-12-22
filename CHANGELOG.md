@@ -1,12 +1,21 @@
 # Changelog
 
-## 0.140.0 — 2026-12-22
+## 0.141.0 — 2026-12-22
 
 Éclat de papier sur le bandeau de verdict « juste » (choix de Léo).
 
 - Le bandeau de retour arrive d'un coup et laisse échapper une gerbe d'éclats de papier par son bord haut, dans le vert de la bonne réponse
 - Uniquement sur un « juste » simple : rien sur presque juste, faux, abandon, ni sur « excellent », qui lance déjà ses confettis
 - Rien non plus si « réduire les animations » est actif ; partout ailleurs le bandeau garde son arrivée d'origine
+
+## 0.140.0 — 2026-12-22
+
+Storklang v9 : l'apprentissage de l'anglais ne parle plus de roumain.
+
+- Consignes (« Traduis en … », « Dis-le en … », QCM, saisie) avec le nom de la langue apprise (`{cible}`, connu de tout message)
+- Sens des cartes « EN → FR » au lieu de « RO → … »
+- Barre de lettres spéciales et rappel des diacritiques : roumain seulement, lettres propres à chaque langue (`SPECIAL_LETTERS`)
+- Lire & parler : les histoires et « Chez Bunica » sont marquées « pas encore disponibles » en dehors du roumain
 
 ## 0.139.0 — 2026-12-22
 

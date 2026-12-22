@@ -25,15 +25,15 @@ export const praise = {
 }
 
 export const quizTypes = {
-  qcmRec: 'Multiple choice Romanian → English',
-  qcmProd: 'Multiple choice English → Romanian',
+  qcmRec: 'Multiple choice {cible} → English',
+  qcmProd: 'Multiple choice English → {cible}',
   taper: 'Typed translation',
   trous: 'Fill in the blank',
   ordre: 'Words in order',
   consigneExpression: 'What does this expression mean?',
   consigneMot: 'What does this word mean?',
-  consigneRoumain: 'How do you say it in Romanian?',
-  consigneTaper: 'Translate into Romanian',
+  consigneRoumain: 'How do you say it in {cible}?',
+  consigneTaper: 'Translate into {cible}',
   consigneTrous: 'Complete the sentence',
   consigneOrdre: 'Put the words in order',
 }
