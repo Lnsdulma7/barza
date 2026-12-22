@@ -192,6 +192,8 @@ export function checkPacks(packs: Pack[], previousIds: Iterable<string> = []): P
       const prefix = ID_PREFIX[item.type]
       if (!item.id.startsWith(prefix))
         problems.push({ pack: pid, item: item.id, message: `l'ID d'un élément « ${item.type} » doit commencer par « ${prefix} »` })
+      if (pack.lang !== 'ro' && !item.id.startsWith(`${prefix}${pack.lang}.`))
+        problems.push({ pack: pid, item: item.id, message: `l'ID d'un élément d'un pack en « ${pack.lang} » doit commencer par « ${prefix}${pack.lang}. »` })
       if (allIds.has(item.id))
         problems.push({ pack: pid, item: item.id, message: `ID déjà utilisé dans le pack ${allIds.get(item.id)}` })
       allIds.set(item.id, pid)
