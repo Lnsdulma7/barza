@@ -47,6 +47,9 @@
   import Lettres from '../accueil/Lettres.svelte'
   import { pair, phrase } from '../../engine/phrases-langue'
   import { getTargetLang } from '../../engine/langs'
+  // Langue apprise et niveau affichés dans la pastille (B1 : niveau de Léo en roumain ; une langue neuve commence à A1).
+  const cible = getTargetLang()
+  const niveauCible = cible === 'ro' ? 'B1' : 'A1'
   import { apresPages, dejaVu, grosCta, premiereFois, quandVisible, salut, termine } from '../accueil/anim'
 
   const ctx = liveQuery(() => loadReviewContext())
@@ -246,9 +249,14 @@
 
 <section class="home" bind:this={homeEl}>
   <div class="head">
-    <span class="langue" aria-label={t('accueil.langueApprise', { langue: t('langues.ro'), niveau: 'B1' })}>
-      <svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true"><rect width="7.34" height="16" fill="#0b3d91"/><rect x="7.34" width="7.34" height="16" fill="#f4c20d"/><rect x="14.68" width="7.34" height="16" fill="#cc1126"/></svg>
-      <span class="niv">B1</span>
+    <span class="langue" aria-label={t('accueil.langueApprise', { langue: t(`langues.${cible}`), niveau: niveauCible })}>
+      {#if cible === 'ro'}
+        <svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true"><rect width="7.34" height="16" fill="#0b3d91"/><rect x="7.34" width="7.34" height="16" fill="#f4c20d"/><rect x="14.68" width="7.34" height="16" fill="#cc1126"/></svg>
+      {:else}
+        <!-- Pas de drapeau pour l'anglais (britannique ou américain ? la langue n'est pas un pays) : le code de langue. -->
+        <svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true"><rect width="22" height="16" rx="3" fill="#2f4a7a"/><text x="11" y="11.6" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="system-ui, sans-serif">{cible.toUpperCase()}</text></svg>
+      {/if}
+      <span class="niv">{niveauCible}</span>
     </span>
     <a class="avatar" class:cadre-brode={$lookLive.cadre === 'brode'} class:cadre-dore={$lookLive.cadre === 'dore'} class:cadre-vigne={$lookLive.cadre === 'vigne'} href="#/profil" aria-label={t('nav.profil')}><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.2 3.6-7 8-7s8 2.8 8 7"/></svg></a>
     {#if streak}
