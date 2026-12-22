@@ -90,3 +90,47 @@ describe('tout le contenu du dépôt', () => {
     expect(qualityReport(packs).errors).toEqual([])
   })
 })
+
+describe('cas limites des garde-fous', () => {
+  it('une citation française de la phrase apprise n’est pas contrôlée comme du français', () => {
+    const p = en()
+    p.items[0].fr = 'On dit « How are you? » pour demander des nouvelles.'
+    expect(msgs(p)).toBe('')
+  })
+
+  it('une citation longue est vérifiée', () => {
+    expect(misspelled('Dis « Je ne comprend pas la gramaire » en classe.', 'fr')).toContain('gramaire')
+  })
+
+  it('l’exemple doit contenir le mot entier ou une terminaison, pas une simple sous-chaîne', () => {
+    const p = en()
+    const v = p.items.find((i) => i.type === 'vocab' && i.text === 'night')!
+    if (v.type === 'vocab') v.examples = [{ text: 'It is a knightly story.', fr: 'C’est une histoire de chevalier.' }]
+    expect(msgs(p)).toMatch(/ne contient pas le mot « night »/)
+  })
+
+  it('un vrai cognat du lexique n’est pas une fuite', () => {
+    const p = en()
+    p.items[0].text = 'restaurant'
+    p.items[0].fr = 'restaurant'
+    ;(p.items[0] as { examples: { text: string; fr: string }[] }).examples = [{ text: 'A good restaurant.', fr: 'Un bon restaurant.' }]
+    expect(msgs(p)).not.toMatch(/fuite/)
+  })
+
+  it('l’allemand ne bloque pas sur un mot composé (avertissement)', () => {
+    const p = en()
+    p.lang = 'de'
+    p.pack.id = 'de.core.a1.test'
+    const r = qualityReport([p])
+    expect(r.warnings.length).toBeGreaterThan(0)
+  })
+
+  it('les packs roumains : la traduction française n’est qu’un avertissement', () => {
+    const p = en()
+    p.lang = 'ro'
+    p.items[1].fr = 'salutt'
+    const r = qualityReport([p])
+    expect(r.errors.map((e) => e.message).join()).not.toMatch(/salutt/)
+    expect(r.warnings.map((e) => e.message).join()).toMatch(/salutt/)
+  })
+})

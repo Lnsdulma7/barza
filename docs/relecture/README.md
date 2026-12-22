@@ -12,6 +12,9 @@ Le bouton de signalement d'erreur de l'app complète le dispositif quand le serv
 ## Limites connues (à dire telles quelles)
 
 - L'orthographe **italienne** n'est pas contrôlée automatiquement : le dictionnaire Hunspell italien rend `nspell` inutilisable (plus d'une minute sans terminer). L'italien dépend donc du relecteur et de la typographie.
+- Allemand : `nspell` ne forme pas les mots composés (Kinderzimmer refusé) ; l'orthographe allemande ne produit donc que des avertissements, et ne vérifie pas la majuscule des noms.
+- Espagnol : la paire `¿ ?` est contrôlée sur le texte entier, pas phrase par phrase ; `¡ !` n'est pas contrôlé.
+- Un exemple doit contenir le mot ou une de ses formes : pour un verbe irrégulier, renseigner `forms` ou `alt` (sinon le contrôle bloque).
 - Un dictionnaire ne voit pas une faute qui donne un autre mot valide (« a / à », « their / there », « ou / où »), ni une phrase grammaticalement fausse faite de mots corrects : c'est le rôle du relecteur.
 - Le russe, le roumain et les langues sans dictionnaire n'ont que la typographie et les règles de `content-check.ts`.
 - Le même modèle écrit et relit : ses erreurs sont corrélées. D'où les contrôles automatiques qui ne dépendent pas de lui, et la validation de Léo mot par mot pour chaque nouvelle langue.

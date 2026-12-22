@@ -4,6 +4,7 @@
 // Les packs d'une autre langue que le roumain sont contrôlés strictement (erreurs bloquantes) ; la traduction
 // française des packs roumains, déjà relue à la main, ne produit que des avertissements.
 import { readFileSync, existsSync } from 'node:fs'
+import { fileURLToPath } from 'node:url'
 import nspell from 'nspell'
 import dictEn from 'dictionary-en'
 import dictFr from 'dictionary-fr'
@@ -26,8 +27,9 @@ type Speller = ReturnType<typeof nspell>
 const spellers = new Map<LangCode, Speller | null>()
 
 /** Mots acceptés en plus du dictionnaire : prénoms, noms propres, mots de la langue du jeu (content/lexique/<langue>.txt). */
-function lexicon(lang: LangCode): string[] {
-  const file = `content/lexique/${lang}.txt`
+const LEXICON_DIR = fileURLToPath(new URL('../content/lexique/', import.meta.url))
+function lexicon(lang: LangCode, name: string = lang): string[] {
+  const file = `${LEXICON_DIR}${name}.txt`
   if (!existsSync(file)) return []
   return readFileSync(file, 'utf8').split('\n').map((l) => l.replace(/#.*$/, '').trim()).filter(Boolean)
 }
@@ -42,12 +44,20 @@ function speller(lang: LangCode): Speller | null {
 }
 
 /** Retire ce qui n'est pas dans la langue contrôlée : Markdown, marques de trou, mots étrangers cités entre « » ou en italique/gras. */
-export function plainText(raw: string): string {
+export function plainText(raw: string, lang?: LangCode): string {
+  // Une citation courte (4 mots au plus) est un mot étranger montré en exemple.
+  // Une citation longue n'est gardée que si elle est bien écrite dans la langue contrôlée (plus de la moitié de ses mots y sont connus).
+  const quote = (_all: string, inner: string) => {
+    const words = inner.match(WORD) ?? []
+    const s = lang ? speller(lang) : null
+    const mine = s ? words.filter((w) => s.correct(w) || s.correct(w.toLowerCase())).length : 0
+    return words.length > 4 && s && mine * 2 > words.length ? ` ${inner} ` : ' '
+  }
   return raw
     .replace(/\[\[([^\]|#]*)[^\]]*\]\]/g, '$1')
-    .replace(/\*\*[^*]+\*\*/g, ' ')
-    .replace(/\*[^*]+\*/g, ' ')
-    .replace(/«[^»]*»/g, ' ')
+    .replace(/\*\*([^*]+)\*\*/g, quote)
+    .replace(/\*([^*]+)\*/g, quote)
+    .replace(/«([^»]*)»/g, quote)
     .replace(/\{\{([^}]*)\}\}/g, '$1')
     .replace(/[|#>_`~]/g, ' ')
 }
@@ -59,8 +69,8 @@ export function misspelled(text: string, lang: LangCode, known: ReadonlySet<stri
   const s = speller(lang)
   if (!s) return []
   const bad: string[] = []
-  const ok = (w: string) => s.correct(w) || s.correct(w.toLowerCase()) || (w.length > 1 && w === w.toUpperCase() && s.correct(w.toLowerCase()))
-  for (const w of plainText(text).match(WORD) ?? []) {
+  const ok = (w: string) => s.correct(w) || s.correct(w.toLowerCase())
+  for (const w of plainText(text, lang).match(WORD) ?? []) {
     if (ok(w) || known.has(w.toLowerCase())) continue
     const parts = w.split(/['’-]/).filter((p) => p.length > 1)
     if (parts.length > 1 && parts.every((p) => ok(p) || known.has(p.toLowerCase()))) continue
@@ -117,16 +127,25 @@ function* texts(item: Record<string, unknown>, id: string, learned: LangCode): G
 
 const norm = (s: string) => s.normalize('NFC').toLowerCase()
 
-/** Le mot (ou une de ses formes) doit apparaître dans chacun de ses exemples. */
+/** Mots significatifs d'une entrée (sans parenthèses ni articles courts) : « (to) be » donne « be », « der Tisch » donne « tisch ». */
+const significant = (entry: string): string[] => {
+  const words = norm(entry).replace(/\([^)]*\)/g, ' ').match(WORD) ?? []
+  const long = words.filter((w) => w.length >= 3)
+  return long.length ? long : words
+}
+
+/** Le mot (ou une de ses formes) doit apparaître, entier ou avec une terminaison, dans chacun de ses exemples. */
 function exampleContainsWord(item: { text: string; forms?: Record<string, string>; alt?: { text: string }[] }, example: string): boolean {
-  const words = [item.text, ...Object.values(item.forms ?? {}), ...(item.alt ?? []).map((a) => a.text)].map(norm)
-  const ex = norm(example)
-  const tokens = ex.match(WORD) ?? []
-  return words.some((w) => {
-    if (ex.includes(w)) return true
-    const stem = w.replace(/[^\p{L}]/gu, '').slice(0, 4)
-    return stem.length >= 3 && tokens.some((t) => t.startsWith(stem))
-  })
+  const tokens = new Set(norm(example).match(WORD) ?? [])
+  const entries = [item.text, ...Object.values(item.forms ?? {}), ...(item.alt ?? []).map((a) => a.text)]
+  return entries.flatMap(significant).some((w) => tokens.has(w) || (w.length >= 4 && [...tokens].some((t) => t.startsWith(w.slice(0, Math.max(3, w.length - 2))))))
+}
+
+const cognates = new Map<LangCode, Set<string>>()
+/** Mots identiques dans la langue apprise et en français (restaurant, table…) : jamais une fuite. */
+function cognateSet(lang: LangCode): Set<string> {
+  if (!cognates.has(lang)) cognates.set(lang, new Set(lexicon(lang, `cognats.${lang}`).map(norm)))
+  return cognates.get(lang)!
 }
 
 /** Contrôles de qualité d'un ensemble de packs. */
@@ -137,7 +156,8 @@ export function qualityReport(packs: Pack[]): QualityReport {
     const pid = pack.pack.id
     const strict = pack.lang !== 'ro'
     /** Pack non roumain : erreur bloquante. Pack roumain : avertissement seulement pour la traduction française (`soft`), erreur sinon. */
-    const add = (item: string | undefined, message: string, soft = false) => (soft && !strict ? warnings : errors).push({ pack: pid, item, message })
+    const add = (item: string | undefined, message: string, level: 'error' | 'warn' | 'warn-in-ro' = 'error') =>
+      (level === 'warn' || (level === 'warn-in-ro' && !strict) ? warnings : errors).push({ pack: pid, item, message })
 
     // Étapes de relecture : un pack d'une autre langue n'est « validé » qu'avec une relecture indépendante notée.
     if (strict && !pack.pack.changelog.some((c) => /relecture ind[ée]pendante/i.test(c.note)))
@@ -153,10 +173,12 @@ export function qualityReport(packs: Pack[]): QualityReport {
       const rec = item as unknown as Record<string, unknown>
       for (const f of texts(rec, item.id, pack.lang)) {
         // Typographie : la langue du texte décide des règles ; pour le roumain, les règles existantes de content-check s'appliquent.
-        for (const r of TYPO[f.lang] ?? []) if (r.bad.test(f.text)) add(item.id, `${f.path} : ${r.why} (« ${f.text.slice(0, 40)} »)`, f.lang === 'fr' && pack.lang === 'ro')
+        const typed = f.text.replace(/«[^»]*»/g, '« »') // la typographie d'une citation est celle de sa propre langue
+        for (const r of TYPO[f.lang] ?? []) if (r.bad.test(typed)) add(item.id, `${f.path} : ${r.why} (« ${f.text.slice(0, 40)} »)`, f.lang === 'fr' && pack.lang === 'ro' ? 'warn-in-ro' : 'error')
         // Orthographe.
         const bad = [...new Set(misspelled(f.text, f.lang, f.kind === 'source' ? taught : undefined))]
-        if (bad.length) add(item.id, `${f.path} : mot(s) inconnu(s) du dictionnaire ${f.lang} : ${bad.slice(0, 6).join(', ')} (faute, ou à ajouter à content/lexique/${f.lang}.txt)`, f.lang === 'fr' && pack.lang === 'ro')
+        // Allemand : nspell ne sait pas former les mots composés (Kinderzimmer refusé) ; avertissement seulement.
+        if (bad.length) add(item.id, `${f.path} : mot(s) inconnu(s) du dictionnaire ${f.lang} : ${bad.slice(0, 6).join(', ')} (faute, ou à ajouter à content/lexique/${f.lang}.txt)`, f.lang === 'de' ? 'warn' : f.lang === 'fr' && pack.lang === 'ro' ? 'warn-in-ro' : 'error')
         // Phrase : majuscule initiale.
         if (f.kind === 'learned' && f.sentence && /^\p{Ll}/u.test(f.text) && pack.lang !== 'ro') add(item.id, `${f.path} : une phrase commence par une majuscule (« ${f.text.slice(0, 40)} »)`)
       }
@@ -165,7 +187,10 @@ export function qualityReport(packs: Pack[]): QualityReport {
           for (const [i, e] of item.examples.entries())
             if (!exampleContainsWord(item, e.text)) add(item.id, `exemple ${i + 1} : ne contient pas le mot « ${item.text} » ni une de ses formes (« ${e.text} »)`)
         if (!item.examples.length && item.type === 'vocab') add(item.id, 'aucun exemple')
-        if (item.fr.includes(item.text) && item.text.length > 3) add(item.id, `la traduction contient le mot appris « ${item.text} » (fuite de la réponse)`)
+        const cognates = cognateSet(pack.lang)
+        const frWords = new Set(norm(plainText(item.fr)).match(WORD) ?? [])
+        if (item.text.length > 3 && !cognates.has(norm(item.text)) && significant(item.text).every((w) => frWords.has(w)))
+          add(item.id, `la traduction contient le mot appris « ${item.text} » (fuite de la réponse ; si c'est un vrai cognat, l'ajouter à content/lexique/cognats.${pack.lang}.txt)`)
       }
     }
   }
