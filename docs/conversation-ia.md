@@ -7,3 +7,4 @@
 - Une conversation écourtée par le plafond n'enregistre pas de « meilleure note ».
 - Contenu : `content/conversations/*.json`, validé par `npm run check:content`.
 - Page Confidentialité (`src/ui/screens/Confidentialite.svelte`, catalogues `confidentialite`) : à relire quand le vrai serveur d'IA sera branché (retirer « Version de test »).
+- Dictée : app Android seulement (`src/platform/dictee.ts`). iPhone à faire : NSSpeechRecognitionUsageDescription dans Info.plist + retirer le test de plateforme.
