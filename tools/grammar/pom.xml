@@ -1,0 +1,27 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>app.storklang</groupId>
+  <artifactId>grammar-check</artifactId>
+  <version>1</version>
+  <properties>
+    <maven.compiler.source>21</maven.compiler.source>
+    <maven.compiler.target>21</maven.compiler.target>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+  </properties>
+  <dependencies>
+    <!-- LanguageTool 6.8 : correcteur de grammaire libre, hors ligne, outil de développement seulement (jamais dans l'app). -->
+    <dependency><groupId>org.languagetool</groupId><artifactId>language-en</artifactId><version>6.8</version></dependency>
+    <dependency><groupId>org.languagetool</groupId><artifactId>language-fr</artifactId><version>6.8</version></dependency>
+    <dependency><groupId>org.languagetool</groupId><artifactId>language-es</artifactId><version>6.8</version></dependency>
+    <dependency><groupId>org.languagetool</groupId><artifactId>language-it</artifactId><version>6.8</version></dependency>
+    <dependency><groupId>org.languagetool</groupId><artifactId>language-de</artifactId><version>6.8</version></dependency>
+  </dependencies>
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.codehaus.mojo</groupId><artifactId>exec-maven-plugin</artifactId><version>3.5.0</version>
+        <configuration><mainClass>Check</mainClass></configuration>
+      </plugin>
+    </plugins>
+  </build>
+</project>

@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.134.0 — 2026-12-22
+
+Storklang v9 : trois contrôles de qualité complémentaires.
+
+- Grammaire avec LanguageTool (`npm run check:grammar`, workflow « Qualité du contenu », avertissements)
+- Fréquence des mots et adéquation au niveau (`npm run check:frequence`)
+- Aller-retour de traduction (`npm run check:retro`) : première passe sur le pack anglais, un exemple corrigé (« meet »)
+
 ## 0.133.0 — 2026-12-22
 
 Storklang v9 : orthographe italienne et allemande.

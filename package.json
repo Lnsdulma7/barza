@@ -1,7 +1,7 @@
 {
   "name": "barza",
   "private": true,
-  "version": "0.133.0",
+  "version": "0.134.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -9,8 +9,11 @@
     "preview": "vite preview",
     "check": "svelte-check --tsconfig ./tsconfig.app.json && tsc -p tsconfig.node.json && tsc -p tsconfig.tools.json",
     "check:content": "tsx scripts/check-content.ts",
+    "check:grammar": "bash scripts/check-grammar.sh",
+    "check:frequence": "python3 scripts/check-frequence.py",
+    "check:retro": "tsx scripts/retro-traduction.ts",
     "test": "vitest run",
-    "icons": "python3 -I scripts/make-icons.py src/assets/cigogne/contente.svg public/icons",
+    "icons": "python3 scripts/make-icons.py src/assets/cigogne/contente.svg public/icons",
     "build:android": "BARZA_NATIVE=1 npm run build && cap sync android",
     "android:debug": "npm run build:android && cd android && ./gradlew assembleDebug",
     "build:ios": "BARZA_NATIVE=1 BARZA_IOS=1 npm run build && BARZA_IOS=1 cap sync ios",
