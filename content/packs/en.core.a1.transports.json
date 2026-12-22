@@ -1,0 +1,1319 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.a1.transports",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Transports et voyage"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:transports",
+      "gram:by-transport"
+    ],
+    "reviewedAt": "2026-12-22",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-22",
+        "note": "Création : 40 mots et 10 expressions sur les transports et le voyage, 1 leçon (by + transport, on foot) et 6 exercices. En attente de la relecture indépendante."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-22",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (anglais américain, glosses, exemples, réponses acceptées). À valider par Léo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.bus",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "bus",
+      "fr": "bus",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "buses"
+      },
+      "examples": [
+        {
+          "text": "I take the bus to work.",
+          "fr": "Je prends le bus pour aller au travail."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.train",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "train",
+      "fr": "train",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "trains"
+      },
+      "examples": [
+        {
+          "text": "The train leaves at nine.",
+          "fr": "Le train part à neuf heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.subway",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "subway",
+      "fr": "métro",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I take the subway every morning.",
+          "fr": "Je prends le métro tous les matins."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.tram",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "tram",
+      "fr": "tramway (en américain : « streetcar »)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The tram is fast.",
+          "fr": "Le tram est rapide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.taxi",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "taxi",
+      "fr": "taxi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "taxis"
+      },
+      "examples": [
+        {
+          "text": "Let's take a taxi.",
+          "fr": "Prenons un taxi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.car",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "car",
+      "fr": "voiture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "cars"
+      },
+      "examples": [
+        {
+          "text": "My car is old.",
+          "fr": "Ma voiture est vieille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.bike",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "bike",
+      "fr": "vélo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "bikes"
+      },
+      "examples": [
+        {
+          "text": "I go to work by bike.",
+          "fr": "Je vais au travail à vélo."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.plane",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "plane",
+      "fr": "avion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "planes"
+      },
+      "examples": [
+        {
+          "text": "The plane is late.",
+          "fr": "L'avion est en retard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.boat",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "boat",
+      "fr": "bateau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "boats"
+      },
+      "examples": [
+        {
+          "text": "We take a boat to the island.",
+          "fr": "Nous prenons un bateau pour aller sur l'île."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.ticket",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "ticket",
+      "fr": "billet, ticket",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "tickets"
+      },
+      "examples": [
+        {
+          "text": "One ticket to Boston, please.",
+          "fr": "Un billet pour Boston, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.passport",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "passport",
+      "fr": "passeport",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Do you have your passport?",
+          "fr": "As-tu ton passeport ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.luggage",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "luggage",
+      "fr": "bagages",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "My luggage is heavy.",
+          "fr": "Mes bagages sont lourds."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.suitcase",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "suitcase",
+      "fr": "valise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "suitcases"
+      },
+      "examples": [
+        {
+          "text": "I need a bigger suitcase.",
+          "fr": "J'ai besoin d'une plus grande valise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.platform",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "platform",
+      "fr": "quai (en américain, souvent : « track »)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The train is at platform three.",
+          "fr": "Le train est au quai trois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.gate",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "gate",
+      "fr": "porte d'embarquement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The flight leaves from gate twelve.",
+          "fr": "Le vol part de la porte douze."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.flight",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "flight",
+      "fr": "vol",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "flights"
+      },
+      "examples": [
+        {
+          "text": "My flight is at six.",
+          "fr": "Mon vol est à six heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.trip",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "trip",
+      "fr": "voyage, trajet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "trips"
+      },
+      "examples": [
+        {
+          "text": "Have a nice trip!",
+          "fr": "Bon voyage !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.journey",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "journey",
+      "fr": "trajet, voyage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The journey takes four hours.",
+          "fr": "Le trajet dure quatre heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.road",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "road",
+      "fr": "route",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "roads"
+      },
+      "examples": [
+        {
+          "text": "The road is closed.",
+          "fr": "La route est fermée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.traffic",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "traffic",
+      "fr": "circulation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "There is a lot of traffic today.",
+          "fr": "Il y a beaucoup de circulation aujourd'hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.driver",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "driver",
+      "fr": "conducteur, chauffeur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "drivers"
+      },
+      "examples": [
+        {
+          "text": "The bus driver is very kind.",
+          "fr": "Le chauffeur de bus est très gentil."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.passenger",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "passenger",
+      "fr": "passager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "passengers"
+      },
+      "examples": [
+        {
+          "text": "The bus is full of passengers.",
+          "fr": "Le bus est plein de passagers."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.seat",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "seat",
+      "fr": "siège, place",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "seats"
+      },
+      "examples": [
+        {
+          "text": "Please take a seat.",
+          "fr": "Prenez place, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.schedule",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "schedule",
+      "fr": "horaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "schedules"
+      },
+      "examples": [
+        {
+          "text": "Where is the train schedule?",
+          "fr": "Où est l'horaire des trains ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.delay",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "delay",
+      "fr": "retard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "delays"
+      },
+      "examples": [
+        {
+          "text": "There is a delay of ten minutes.",
+          "fr": "Il y a dix minutes de retard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.late",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "late",
+      "fr": "en retard, tard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "I go to bed late.",
+          "fr": "Je me couche tard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.early",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "early",
+      "fr": "tôt, en avance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "I get up early.",
+          "fr": "Je me lève tôt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.fast",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "fast",
+      "fr": "rapide",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The train is very fast.",
+          "fr": "Le train est très rapide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.slow",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "slow",
+      "fr": "lent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The bus is slow today.",
+          "fr": "Le bus est lent aujourd'hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.full",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "full",
+      "fr": "plein",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The bus is full.",
+          "fr": "Le bus est plein."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.free",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "free",
+      "fr": "libre (place)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The table by the window is free.",
+          "fr": "La table près de la fenêtre est libre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.leave",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "leave",
+      "fr": "partir, quitter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "left"
+      },
+      "examples": [
+        {
+          "text": "The train leaves at nine.",
+          "fr": "Le train part à neuf heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.arrive",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "arrive",
+      "fr": "arriver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "We arrive at noon.",
+          "fr": "Nous arrivons à midi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.travel",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "travel",
+      "fr": "voyager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I like to travel by train.",
+          "fr": "J'aime voyager en train."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.drive",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "drive",
+      "fr": "conduire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "drove"
+      },
+      "examples": [
+        {
+          "text": "I drive to work.",
+          "fr": "Je conduis pour aller au travail."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.ride",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "ride",
+      "fr": "aller à vélo ou à cheval, rouler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "rode"
+      },
+      "examples": [
+        {
+          "text": "I ride my bike to school.",
+          "fr": "Je vais à l'école à vélo."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.catch",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "catch",
+      "fr": "prendre (un bus, un train)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "caught"
+      },
+      "examples": [
+        {
+          "text": "I catch the bus at eight.",
+          "fr": "Je prends le bus à huit heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.miss",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "miss",
+      "fr": "rater, manquer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I miss the bus every day.",
+          "fr": "Je rate le bus tous les jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.get-on",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "get on",
+      "fr": "monter (dans un bus, un train)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Get on the bus at the next stop.",
+          "fr": "Montez dans le bus au prochain arrêt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.get-off",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "get off",
+      "fr": "descendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Get off at the next stop.",
+          "fr": "Descendez au prochain arrêt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.transports.change",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "change",
+      "fr": "changer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "You change trains at the next station.",
+          "fr": "Vous changez de train à la prochaine station."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.transports.by-car",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "By car.",
+      "fr": "En voiture.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "How do you go to work? By car.",
+          "fr": "Comment vas-tu au travail ? En voiture."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.transports.one-ticket-please",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "One ticket, please.",
+      "fr": "Un billet, s'il vous plaît.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "One ticket to Boston, please.",
+          "fr": "Un billet pour Boston, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.transports.round-trip-or-one-way",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "Round trip or one way?",
+      "fr": "Aller-retour ou aller simple ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Round trip or one way?",
+          "fr": "Aller-retour ou aller simple ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.transports.what-time-does-it-leave",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "What time does it leave?",
+      "fr": "À quelle heure part-il ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "What time does the train leave?",
+          "fr": "À quelle heure part le train ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.transports.what-time-does-it-arrive",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "What time does it arrive?",
+      "fr": "À quelle heure arrive-t-il ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "What time does the bus arrive?",
+          "fr": "À quelle heure arrive le bus ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.transports.which-platform",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "Which platform?",
+      "fr": "Quel quai ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Which platform for Boston?",
+          "fr": "Quel quai pour Boston ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.transports.is-this-seat-free",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "Is this seat free?",
+      "fr": "Cette place est-elle libre ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Excuse me, is this seat free?",
+          "fr": "Excusez-moi, cette place est-elle libre ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.transports.the-train-is-late",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "The train is late.",
+      "fr": "Le train est en retard.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Sorry, the train is late.",
+          "fr": "Désolé, le train est en retard."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.transports.have-a-nice-trip",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "Have a nice trip!",
+      "fr": "Bon voyage !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Have a nice trip! Call me!",
+          "fr": "Bon voyage ! Appelle-moi !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.transports.next-stop",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "Next stop, …",
+      "fr": "Prochain arrêt, …",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Next stop, Central Station.",
+          "fr": "Prochain arrêt, Central Station."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.en.by-transport",
+      "level": "A1",
+      "tags": [
+        "gram:by-transport"
+      ],
+      "fr": "Les transports : by bus, by train, on foot",
+      "title": {
+        "fr": "Les transports : by bus, by train, on foot"
+      },
+      "teaser": "by bus · by train · on foot",
+      "body": {
+        "fr": "- **by bus** : en bus.\n- **by train** : en train.\n- **by car** : en voiture.\n- **by plane** : en avion.\n- **on foot** : à pied (exception)."
+      },
+      "idea": {
+        "fr": "Pour dire comment on voyage, on emploie **by** + le moyen de transport, **sans article** : *by bus*, *by train*. Pour marcher, on dit **on foot**. Si on veut parler d'un bus précis, on dit *the bus* : *I take the bus.*"
+      },
+      "examples": [
+        {
+          "text": "I go to work by bus.",
+          "fr": "Je vais au travail en bus."
+        },
+        {
+          "text": "We travel by train.",
+          "fr": "Nous voyageons en train."
+        },
+        {
+          "text": "She goes to school on foot.",
+          "fr": "Elle va à l'école à pied."
+        },
+        {
+          "text": "I take the bus at eight.",
+          "fr": "Je prends le bus à huit heures."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *by the bus* ni *by a car* pour dire « en bus » : **by bus**, sans « the » ni « a ». Et à pied se dit **on foot**, pas *by foot*."
+      },
+      "exercises": [
+        "ex.en.by-01",
+        "ex.en.by-02",
+        "ex.en.by-03",
+        "ex.en.by-04",
+        "ex.en.by-05",
+        "ex.en.by-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.by-01",
+      "level": "A1",
+      "tags": [
+        "gram:by-transport"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « by » ou « on »."
+      },
+      "prompt": "I go to work {{by}} bus.",
+      "fr": "Je vais au travail en bus.",
+      "accept": {
+        "1": [
+          "by"
+        ]
+      },
+      "explain": {
+        "fr": "« By » + moyen de transport, sans article : « by bus »."
+      },
+      "see": [
+        "gram.en.by-transport"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.by-02",
+      "level": "A1",
+      "tags": [
+        "gram:by-transport"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « by » ou « on »."
+      },
+      "prompt": "We travel {{by}} train.",
+      "fr": "Nous voyageons en train.",
+      "accept": {
+        "1": [
+          "by"
+        ]
+      },
+      "explain": {
+        "fr": "« By train » : sans « the »."
+      },
+      "see": [
+        "gram.en.by-transport"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.by-03",
+      "level": "A1",
+      "tags": [
+        "gram:by-transport"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « by » ou « on »."
+      },
+      "prompt": "I go to school {{on}} foot.",
+      "fr": "Je vais à l'école à pied.",
+      "accept": {
+        "1": [
+          "on"
+        ]
+      },
+      "explain": {
+        "fr": "À pied : « on foot » (exception)."
+      },
+      "see": [
+        "gram.en.by-transport"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.by-04",
+      "level": "A1",
+      "tags": [
+        "gram:by-transport"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « by » ou « on »."
+      },
+      "prompt": "She goes to work {{by}} car.",
+      "fr": "Elle va au travail en voiture.",
+      "accept": {
+        "1": [
+          "by"
+        ]
+      },
+      "explain": {
+        "fr": "« By car » : en voiture."
+      },
+      "see": [
+        "gram.en.by-transport"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.by-05",
+      "level": "A1",
+      "tags": [
+        "gram:by-transport"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « by » ou « on »."
+      },
+      "prompt": "We go {{by}} plane.",
+      "fr": "Nous partons en avion.",
+      "accept": {
+        "1": [
+          "by"
+        ]
+      },
+      "explain": {
+        "fr": "« By plane » : en avion."
+      },
+      "see": [
+        "gram.en.by-transport"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.by-06",
+      "level": "A1",
+      "tags": [
+        "gram:by-transport"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « by » ou « on »."
+      },
+      "prompt": "I go to the park {{by}} bike.",
+      "fr": "Je vais au parc à vélo.",
+      "accept": {
+        "1": [
+          "by"
+        ]
+      },
+      "explain": {
+        "fr": "« By bike » : à vélo."
+      },
+      "see": [
+        "gram.en.by-transport"
+      ]
+    }
+  ]
+}

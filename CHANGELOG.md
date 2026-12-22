@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.145.0 — 2026-12-22
+
+Storklang v9 : trois packs d'anglais A1 de plus.
+
+- **Le temps et les saisons** (leçon « it is, it's raining »), **Vêtements et couleurs** (leçon « adjectif avant le nom »), **Transports et voyage** (leçon « by + transport ») : 154 mots et expressions, 18 exercices. L'anglais A1 compte 11 packs, environ 575 éléments
+- Mêmes contrôles que les précédents : orthographe, grammaire, fréquence, aller-retour de traduction, relecture indépendante (non native), anglais américain
+
 ## 0.144.0 — 2026-12-22
 
 Storklang v9 : quatre nouveaux packs d'anglais A1 et le frère de Barza s'appelle Cocor.
