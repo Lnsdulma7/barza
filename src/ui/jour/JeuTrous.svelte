@@ -9,7 +9,7 @@
   import { verdictTitle, type Title } from '../../engine/praise'
   import { recordJourAnswer } from '../../db/jour-data'
   import { allySprite, speakAlly } from '../voyage/assets'
-  import { speakRo, stopSpeech } from '../speech'
+  import { speakTarget, stopSpeech } from '../speech'
   import { answerFeedback } from '../sfx'
   import Cigogne from '../Cigogne.svelte'
   import Stepper from './Stepper.svelte'
@@ -40,7 +40,7 @@
   }
   function say(x: TrousRound) {
     if (x.who) speakAlly(x.who, full(x))
-    else speakRo(full(x))
+    else speakTarget(full(x))
   }
 
   async function pick(k: number) {

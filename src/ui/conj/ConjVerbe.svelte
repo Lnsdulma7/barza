@@ -8,7 +8,7 @@
   import { isMastered } from '../../engine/skills'
   import { conjSkillId } from '../../engine/conj'
   import { go } from '../router.svelte'
-  import { canSpeak, speakRo } from '../speech'
+  import { canSpeak, speakTarget } from '../speech'
   import { conjSession } from './state.svelte'
   import './conj.css'
 
@@ -46,7 +46,7 @@
       <div class="line"><span class="fr">{verb.fr}</span><span class="muted small">{groupLabel(verb)}</span>
         <span class="grow"></span>
         {#if canSpeak()}
-          <button class="cj-listen" aria-label={t('conj.verbe.ecouterTableau')} onclick={() => speakRo(cells.map((c) => c.expected).join(', '))}>
+          <button class="cj-listen" aria-label={t('conj.verbe.ecouterTableau')} onclick={() => speakTarget(cells.map((c) => c.expected).join(', '))}>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--ocre)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
           </button>
         {/if}

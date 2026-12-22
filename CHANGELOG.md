@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.131.0 — 2026-12-22
+
+Storklang v9 (4/4) : on peut apprendre l'anglais (aperçu).
+
+- Réglages > Langue apprise : Română ou English (l'appli se recharge ; cartes et progression de l'autre langue restent intactes)
+- Voix : la synthèse vocale lit la langue apprise (`speakRo` devient `speakTarget`, voix choisie par langue)
+- « Mes cartes » ne compte que les cartes de la langue apprise
+- Aperçu : l'anglais propose Réviser, Quiz et Grammaire ; histoires, fêtes, voyage et session du jour restent en roumain
+
 ## 0.130.0 — 2026-12-22
 
 Storklang v9 (3/4) : pack anglais « Salutations » (A1), pas encore visible dans l'app.

@@ -24,7 +24,7 @@
   import { shouldEncourage } from '../../engine/encouragement'
   import XpFin from '../xp/XpFin.svelte'
   import { go } from '../router.svelte'
-  import { canSpeak, speakRo, stopSpeech } from '../speech'
+  import { canSpeak, speakTarget, stopSpeech } from '../speech'
   import { verdictTitle, type Title } from '../../engine/praise'
   import { answerFeedback, feedback } from '../sfx'
   import { loseHeart } from '../../db/hearts-data'
@@ -298,7 +298,7 @@
 
 {#snippet listen(text: string, size = 52)}
   {#if canSpeak()}
-    <button class="listen" style:width="{size}px" style:height="{size}px" aria-label={t('commun.ecouter')} onclick={() => speakRo(text)}>
+    <button class="listen" style:width="{size}px" style:height="{size}px" aria-label={t('commun.ecouter')} onclick={() => speakTarget(text)}>
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
     </button>
   {/if}

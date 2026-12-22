@@ -131,6 +131,9 @@ export const cecr = {
 export const reglages = {
   titre: 'Réglages',
   langue: 'Langue de l’interface',
+  langueApprise: 'Langue apprise',
+  langueAppriseAria: 'Langue apprise (l’appli se recharge)',
+  langueAppriseApercu: 'Aperçu : pour l’instant, l’anglais propose Réviser, Quiz et Grammaire. Les histoires, les fêtes, le voyage et la session du jour restent en roumain.',
   langueChange: 'Changement de langue…',
   langueAria: 'Langue de l’interface (l’appli se recharge)',
   objectif: 'Objectif du jour',

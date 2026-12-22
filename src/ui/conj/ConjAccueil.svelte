@@ -8,7 +8,7 @@
   import { bossProgress, BOSS_UNLOCK, duePairs, filterVerbs, slots, verbOfDay, type TenseId, type VerbSelection } from '../../engine/conj'
   import { stepsDone } from '../../engine/escalier'
   import { go } from '../router.svelte'
-  import { canSpeak, speakRo } from '../speech'
+  import { canSpeak, speakTarget } from '../speech'
   import Cigogne from '../Cigogne.svelte'
   import Escalier, { type Marche } from '../escalier/Escalier.svelte'
   import PliIco from '../escalier/PliIco.svelte'
@@ -38,7 +38,7 @@
   function listen() {
     if (!view?.vdj) return
     mark(`vdj:${view.vdj.id}`)
-    if (canSpeak()) speakRo(view.vdjSlots.map((s) => s.expected).join(', '))
+    if (canSpeak()) speakTarget(view.vdjSlots.map((s) => s.expected).join(', '))
     else go('apprendre', `conjugaisons/verbe/${encodeURIComponent(view.vdj.id)}`)
   }
 

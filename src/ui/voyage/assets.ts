@@ -1,6 +1,6 @@
 // Dessins origami des alliés et des boss, icônes d'objets (scripts/origami/gen.mjs ; jamais d'émoji).
 import type { AllyId, IconId } from '../../engine/journey'
-import { speakRo } from '../speech'
+import { speakTarget } from '../speech'
 import { ALLIES } from '../../db/journey-data'
 import { TENUES, type TenueId } from '../cosmetiques'
 import { onLook, type Look } from '../look'
@@ -25,5 +25,5 @@ export const iconUrl = (id: IconId) => ICON_SVG[id]
 /** Lit une réplique avec la voix de l'allié (hauteur et débit propres). */
 export function speakAlly(id: AllyId, text: string) {
   const v = ALLIES.get(id)?.voice
-  return speakRo(text, v ? { pitch: v.pitch, rate: v.rate, gender: v.gender } : {})
+  return speakTarget(text, v ? { pitch: v.pitch, rate: v.rate, gender: v.gender } : {})
 }

@@ -78,7 +78,7 @@ export function queueStats(cards: StoredCard[], now: Date, opts: QueueOptions = 
     newToday: fresh.length,
     newTodayProduction: fresh.filter((c) => c.direction === 'prod').length,
     leeches: active.filter((c) => c.leech).length,
-    total: cards.length,
+    total: opts.liveItems ? cards.filter((c) => opts.liveItems!.has(c.itemId)).length : cards.length,
   }
 }
 

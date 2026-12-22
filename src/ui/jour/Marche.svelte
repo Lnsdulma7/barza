@@ -29,7 +29,7 @@
   import { shouldEncourage } from '../../engine/encouragement'
   import { heartsLive } from '../coeurs/store'
   import { allySprite, speakAlly } from '../voyage/assets'
-  import { canSpeak, speakRo, stopSpeech } from '../speech'
+  import { canSpeak, speakTarget, stopSpeech } from '../speech'
   import { answerFeedback, feedback } from '../sfx'
   import { endFlow, inFlow, startConj } from './apprendre'
   import { go } from '../router.svelte'
@@ -311,7 +311,7 @@
         {#if reste !== undefined}<PerteCoeur {reste} />{/if}
         {#if verdict === 'faux' && given}<div class="pair"><span class="muted small">{t('marche.taReponse')}</span><span lang="ro" class="strike">{given.split('|').join(' · ')}</span></div>{/if}
         <div class="pair"><span class="grow"><span class="muted small">{verdict === 'juste' ? t('marche.reponse') : t('marche.reponseAttendue')}</span><span lang="ro" class="bold">{q.solution ?? fill(q.ro, q.answer)}</span></span>
-          {#if canSpeak()}<button class="listen" aria-label={t('commun.ecouter')} onclick={() => speakRo(q!.speak)}><SonIcone size={22} /></button>{/if}
+          {#if canSpeak()}<button class="listen" aria-label={t('commun.ecouter')} onclick={() => speakTarget(q!.speak)}><SonIcone size={22} /></button>{/if}
         </div>
         {#if verdict === 'presque'}<p class="small">{t('marche.presque')}</p>{/if}
         {#if verdict === 'faux'}<p class="small tip"><b>{t('marche.coupDePouce')}</b> · {q.why ?? tx(m.tip)}</p>{/if}

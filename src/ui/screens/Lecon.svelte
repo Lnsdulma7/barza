@@ -15,7 +15,7 @@
   import { normalize } from '../../engine/quiz'
   import { go } from '../router.svelte'
   import LeconBlocs from '../LeconBlocs.svelte'
-  import { canSpeak, speakRo } from '../speech'
+  import { canSpeak, speakTarget } from '../speech'
 
   let { lessonId }: { lessonId: string } = $props()
 
@@ -56,7 +56,7 @@
 
 {#snippet listen(text: string)}
   {#if canSpeak()}
-    <button class="listen" aria-label={t('commun.ecouter')} onclick={() => speakRo(text)}>
+    <button class="listen" aria-label={t('commun.ecouter')} onclick={() => speakTarget(text)}>
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
     </button>
   {/if}

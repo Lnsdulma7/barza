@@ -31,7 +31,7 @@
   import Combo from '../xp/Combo.svelte'
   import XpFin from '../xp/XpFin.svelte'
   import { go } from '../router.svelte'
-  import { canSpeak, speakRo, stopSpeech } from '../speech'
+  import { canSpeak, speakTarget, stopSpeech } from '../speech'
   import { answerFeedback, feedback } from '../sfx'
   import FeteFin from '../fetes/FeteFin.svelte'
   import { feteIcon } from '../fetes/store'
@@ -118,7 +118,7 @@
   }
 
   // Clochette : le mot est lu dès qu'il s'affiche, puisqu'il n'est pas écrit.
-  $effect(() => { if (deaf && q) speakRo(q.speak) })
+  $effect(() => { if (deaf && q) speakTarget(q.speak) })
 
   function onLantern() {
     if (!q) return
@@ -338,7 +338,7 @@
 
 {#snippet listen(text: string, size = 52)}
   {#if canSpeak()}
-    <button class="listen" style:width="{size}px" style:height="{size}px" aria-label={t('quiz.ecouter')} onclick={() => speakRo(text)}>
+    <button class="listen" style:width="{size}px" style:height="{size}px" aria-label={t('quiz.ecouter')} onclick={() => speakTarget(text)}>
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
     </button>
   {/if}
@@ -447,7 +447,7 @@
         <p lang="ro" class="cloze">{q.cloze.before}<span class="hole">{typed || '…'}</span>{q.cloze.after}</p>
         <span class="muted small14 center-t">« {q.cloze.translation} » · {t('quiz.cloze.forme')} : <b lang="ro">{q.cloze.hint}</b></span>
       {:else if deaf}
-        <button class="deaf" aria-label={t('quiz.reecouter')} onclick={() => speakRo(q!.speak)}>
+        <button class="deaf" aria-label={t('quiz.reecouter')} onclick={() => speakTarget(q!.speak)}>
           <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1C140C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
         </button>
       {:else if q.promptLang === 'ro'}

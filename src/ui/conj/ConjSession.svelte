@@ -23,7 +23,7 @@
   import Combo from '../xp/Combo.svelte'
   import XpFin from '../xp/XpFin.svelte'
   import { go } from '../router.svelte'
-  import { canSpeak, speakRo, stopSpeech } from '../speech'
+  import { canSpeak, speakTarget, stopSpeech } from '../speech'
   import { EXCELLENT_COMBO, verdictTitle, type Title } from '../../engine/praise'
   import { answerFeedback, feedback, haptic } from '../sfx'
   import { startBossMusic, stopBossMusic } from '../bossMusic'
@@ -493,7 +493,7 @@
 
 {#snippet listen(text: string)}
   {#if canSpeak()}
-    <button class="cj-listen" aria-label={t('conj.ecouter')} onclick={() => speakRo(text)}>
+    <button class="cj-listen" aria-label={t('conj.ecouter')} onclick={() => speakTarget(text)}>
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--ocre)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
     </button>
   {/if}

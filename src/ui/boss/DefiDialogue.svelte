@@ -5,7 +5,7 @@
   // Plein écran, « Passer » à tout moment ; le super boss a un fond doré, les boss d'Apprendre un fond rouge brun.
   import type { DefiBubble } from '../../engine/quete'
   import Cigogne from '../Cigogne.svelte'
-  import { speakRo } from '../speech'
+  import { speakTarget } from '../speech'
   import { bossSprite } from '../voyage/assets'
 
   let { bossId, name, kicker, bubbles, sup = false, onstart, onskip }: {
@@ -27,7 +27,7 @@
         <span class="who">{b.who === 'boss' ? name : 'Barza'}</span>
         <span lang="ro" class="ro">{b.ro}</span>
         <span class="fr">{b.fr}</span>
-        <button class="ear" aria-label={t('defiDialogue.ecouter')} onclick={() => speakRo(b.ro)}>
+        <button class="ear" aria-label={t('defiDialogue.ecouter')} onclick={() => speakTarget(b.ro)}>
           <SonIcone size={16} />
         </button>
       </div>

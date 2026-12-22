@@ -9,7 +9,7 @@
   import { renderMarkdown } from '../../engine/markdown'
   import { practice } from '../practice.svelte'
   import { go } from '../router.svelte'
-  import { canSpeak, speakRo } from '../speech'
+  import { canSpeak, speakTarget } from '../speech'
   import { dayMonth, feteIcon, fetesLive } from './store'
 
   let { occKey, from = 'accueil' }: { occKey: string; from?: 'accueil' | 'calendrier' } = $props()
@@ -30,7 +30,7 @@
 
 {#snippet listen(text: string)}
   {#if canSpeak()}
-    <button class="play" aria-label={t('fete.ecouterAria', { texte: text })} onclick={() => speakRo(text)}>
+    <button class="play" aria-label={t('fete.ecouterAria', { texte: text })} onclick={() => speakTarget(text)}>
       <SonIcone size={16} />
     </button>
   {/if}

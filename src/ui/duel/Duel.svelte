@@ -13,7 +13,7 @@
   import { grade, normalize } from '../../engine/quiz'
   import { go } from '../router.svelte'
   import { answerFeedback, feedback } from '../sfx'
-  import { canSpeak, speakRo, stopSpeech } from '../speech'
+  import { canSpeak, speakTarget, stopSpeech } from '../speech'
   import { bossSprite, type BossMood } from '../voyage/assets'
   import { duckBossMusic, setBossRage, startBossMusic, stopBossMusic } from '../bossMusic'
   import { confetti, reducedMotion } from '../fx/confetti'
@@ -78,7 +78,7 @@
     if (i === DUEL_QUESTIONS - 1) setBossRage(true)
     setTimeout(() => input?.focus(), 50)
   }
-  const listen = (slow = false) => { if (q) speakRo(q.speak, { slower: slow }) }
+  const listen = (slow = false) => { if (q) speakTarget(q.speak, { slower: slow }) }
 
   let ready = $derived(!!q && !verdict && (q.duel === 'ordre' ? placed.length > 0 : typed.trim().length > 0))
 
