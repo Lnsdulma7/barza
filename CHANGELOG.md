@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.137.0 — 2026-12-22
+
+Storklang v9 : voyage en anglais et pastille de langue.
+
+- Étapes du voyage, cartes de culture, sujets de boss et fiches des alliés traduits en anglais (`en` dans content/voyage/voyage.json) ; test qui exige l'anglais sur chaque texte
+- Pastille de l'accueil : code « EN » et niveau A1 quand on apprend l'anglais (au lieu du drapeau roumain et de B1)
+
 ## 0.136.0 — 2026-12-22
 
 Storklang v9 : monnaie et phrases de Barza selon la langue apprise.
