@@ -55,6 +55,8 @@
   import type { Retenir } from '../minijeu/assets'
   import { untrack } from 'svelte'
   import { startMiniMusic, stopMiniMusic } from '../miniMusic'
+  import { eclatPourTon } from '../../engine/verdict-fx'
+  import { eclatVerdict } from '../fx/verdict'
 
   /** `rappel` : 3 exercices tirés au hasard, pour la carte de révision de la leçon (« À revoir »). */
   /** `boss` (v0.14) : combat contre un boss de grammaire (`bossId`), sans deuxième essai. */
@@ -466,7 +468,7 @@
     {/if}
 
     {#if verdict}
-      <div class="feedback {title?.tone ?? verdict}" role="status">
+      <div class="feedback {title?.tone ?? verdict}" role="status" use:eclatVerdict={eclatPourTon(title?.tone ?? verdict)}>
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
         {#if timedOut}<span class="small14">{t('objetsMoteur.tempsEcoule')}</span>{/if}
         {#if reste !== undefined}<PerteCoeur {reste} />{/if}

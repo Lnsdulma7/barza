@@ -90,13 +90,13 @@ const pick = <T,>(a: readonly T[]): T => a[Math.floor(Math.random() * a.length)]
 
 export interface At { x: number; y: number }
 
-/** Gerbe d'éclats de papier (triangles pliés et quelques étoiles). */
-export function boomBurst(at: At, o: { n?: number; sp?: number; life?: number; cols?: readonly (readonly [string, string])[] } = {}) {
+/** Gerbe d'éclats de papier (triangles pliés et quelques étoiles). `up` les pousse vers le haut au départ. */
+export function boomBurst(at: At, o: { n?: number; sp?: number; life?: number; up?: number; cols?: readonly (readonly [string, string])[] } = {}) {
   if (reducedMotion() || !ensure()) return
   const n = Math.min(o.n ?? 40, MAX - items.length)
   for (let i = 0; i < n; i++) {
     const a = Math.random() * Math.PI * 2, v = (o.sp ?? 6) * (0.35 + Math.random() * 0.75)
-    items.push({ k: 'pt', x: at.x, y: at.y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, g: 0.06, life: (o.life ?? 60) * (0.6 + Math.random() * 0.6), age: 0, s: 6.5 * (0.6 + Math.random() * 0.8), col: pick(o.cols ?? ORI), star: Math.random() < 0.18, r: Math.random() * 6, vr: (Math.random() - 0.5) * 0.4 })
+    items.push({ k: 'pt', x: at.x, y: at.y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - (o.up ?? 0), g: 0.06, life: (o.life ?? 60) * (0.6 + Math.random() * 0.6), age: 0, s: 6.5 * (0.6 + Math.random() * 0.8), col: pick(o.cols ?? ORI), star: Math.random() < 0.18, r: Math.random() * 6, vr: (Math.random() - 0.5) * 0.4 })
   }
   run()
 }

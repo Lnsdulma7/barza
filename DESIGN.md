@@ -167,6 +167,8 @@ Sans données, une phrase qui dit quoi faire (« Fais ton premier quiz pour voir
 ### Feedback banner
 Grande carte flottante de 28 px d'arrondi, qui monte en 0,28 s. Fond, titre et bouton prennent la couleur du verdict ; le bouton y reprend cette couleur.
 
+**L'éclat du juste** (choix de Léo, 2026-12-22). Sur un « juste » simple, le bandeau arrive d'un coup (0,32 s, léger dépassement) et laisse échapper une gerbe d'éclats de papier par son bord haut, dans le vert de la bonne réponse. Jamais sur presque juste, faux ni abandon, et jamais sur « excellent », qui a déjà ses confettis. Action `use:eclatVerdict` (`ui/fx/verdict.ts`), muette si les animations sont réduites.
+
 ### Focus
 Anneau ocre de 3 px, décalé de 2 px, sur tout élément focalisé au clavier.
 
