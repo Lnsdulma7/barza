@@ -10,6 +10,13 @@ export const NOUVEAUX_ACCESSOIRES = {
   // Mouchoir brodé glissé sous l'aile, croix rouge au point de croix.
   spice: lazyFields({}, { nom: () => msg('accessoires.spice.nom'), avec: () => msg('accessoires.spice.avec') }),
   // Couronne d'épis de blé, à la moisson.
+  casquette: lazyFields({}, { nom: () => msg('accessoires.casquette.nom'), avec: () => msg('accessoires.casquette.avec') }),
+  bonnet: lazyFields({}, { nom: () => msg('accessoires.bonnet.nom'), avec: () => msg('accessoires.bonnet.avec') }),
+  houx: lazyFields({}, { nom: () => msg('accessoires.houx.nom'), avec: () => msg('accessoires.houx.avec') }),
+  chene: lazyFields({}, { nom: () => msg('accessoires.chene.nom'), avec: () => msg('accessoires.chene.avec') }),
+  tasse: lazyFields({}, { nom: () => msg('accessoires.tasse.nom'), avec: () => msg('accessoires.tasse.avec') }),
+  marron: lazyFields({}, { nom: () => msg('accessoires.marron.nom'), avec: () => msg('accessoires.marron.avec') }),
+  // Monde britannique : casquette, bonnet, houx, couronne de chêne, tasse de thé, marron (boutique anglaise).
 }
 
 // ————— Tenues des alliés : dessins habillés (assets/allies/tenues, scripts/origami/gen.mjs) —————

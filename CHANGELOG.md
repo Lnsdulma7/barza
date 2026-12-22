@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.153.0 — 2026-12-22
+
+Storklang v9 : le foulard anglais de Barza et six accessoires britanniques.
+
+- **Foulard** : en anglais, Barza porte un foulard blanc à bande rouge (croix rouge bordée de blanc) au lieu du bleu-blanc-rouge qui se lisait comme le drapeau français ; 7 humeurs (`en-*.svg`), le roumain ne change pas
+- **Six accessoires** dans la boutique du monde britannique (350 couronnes) : casquette plate, bonnet écossais, branche de houx, couronne de chêne, tasse de thé, marron sur ficelle. Les objets propres à un monde n'apparaissent que dans ce monde
+- Sources de dessin dans `scripts/origami/src/britannique.js` (régénérables avec `node scripts/origami/gen.mjs barza`)
+
 ## 0.152.0 — 2026-12-22
 
 Storklang v9 : trophées, objets, coffres et icônes du monde britannique.

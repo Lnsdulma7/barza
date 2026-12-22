@@ -44,6 +44,7 @@ function oStrip(c,pts,w){let s='';for(let i=0;i<pts.length-1;i++){const a=pts[i]
 function origami(mood,flag){
  const u='o'+(UID++),C={pl:'#f6eee2',no:'#5d5772',be:'#ee8b5e',lg:'#ea8a60',ch:'#f0a39c',tu:'#b6aebf',ey:'#3a3148'};
  const fc=FL[flag].map(c=>mix(c,'#f6eee2',.12));
+ const kc=flag==='gb'?fc[1]:fc[2]; // anglais : nœud rouge sur la bande rouge
  const sh=`filter="url(#${u}ds)"`;
  const R={
   shadow:()=>`<ellipse cx="40" cy="84" rx="13" ry="2" fill="#3a2418" opacity=".22" filter="url(#${u}b1)"/>`,
@@ -62,7 +63,7 @@ function origami(mood,flag){
   cheek:()=>{const[x,y]=G.cheek;return tri(C.ch,[x-3.2,y,0],[x,y-1.9,0],[x,y+1.9,.8])+tri(C.ch,[x,y-1.9,0],[x+3.2,y,0],[x,y+1.9,.8],.92)},
   scarf:()=>{const{L,r}=G.sc,x0=-r,x1=L+r,n=6,w=(x1-x0)/n;let s='';for(let k=0;k<n;k++){const c=fc[Math.floor(k/2)],a=x0+k*w,b=a+w+.05;const up=k%2===0;s+=up?tri(c,[a,-r,0],[b,-r,1.5],[a,r,0],1.02)+tri(c,[b,-r,1.5],[b,r,0],[a,r,0],1.02):tri(c,[a,-r,1.5],[b,-r,0],[b,r,0],.86)+tri(c,[a,-r,1.5],[b,r,0],[a,r,0],.86)}return `<g ${sh}>`+scarfG(s)+`</g>`},
   pan:()=>`<g ${sh}>${tri(fc[0],[53.5,47,0],[58.5,47,0],[56.5,56,1.5])}${tri(fc[0],[58.5,47,0],[60.5,55.4,0],[56.5,56,1.5],.82)}</g>`,
-  knot:()=>{const[x,y]=G.knot;return `<g ${sh}>${tri(fc[2],[x-2.3,y,0],[x,y-2,0],[x,y,1.4])}${tri(fc[2],[x,y-2,0],[x+2.3,y,0],[x,y,1.4])}${tri(fc[2],[x+2.3,y,0],[x,y+2,0],[x,y,1.4])}${tri(fc[2],[x,y+2,0],[x-2.3,y,0],[x,y,1.4])}</g>`}
+  knot:()=>{const[x,y]=G.knot;return `<g ${sh}>${tri(kc,[x-2.3,y,0],[x,y-2,0],[x,y,1.4])}${tri(kc,[x,y-2,0],[x+2.3,y,0],[x,y,1.4])}${tri(kc,[x+2.3,y,0],[x,y+2,0],[x,y,1.4])}${tri(kc,[x,y+2,0],[x-2.3,y,0],[x,y,1.4])}</g>`}
  };
  const defs=`<defs><filter id="${u}ds" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx=".45" dy=".7" stdDeviation=".45" flood-color="#2a1a20" flood-opacity=".38"/></filter><filter id="${u}b1" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1"/></filter><filter id="${u}pp" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="3" seed="2" result="n"/><feTurbulence type="fractalNoise" baseFrequency=".04 .9" numOctaves="2" seed="7" result="f"/><feBlend in="n" in2="f" mode="multiply" result="nf"/><feColorMatrix in="nf" type="saturate" values="0" result="g"/><feComponentTransfer in="g" result="g2"><feFuncR type="linear" slope=".22" intercept=".86"/><feFuncG type="linear" slope=".22" intercept=".86"/><feFuncB type="linear" slope=".22" intercept=".86"/></feComponentTransfer><feBlend in="SourceGraphic" in2="g2" mode="multiply" result="m"/><feComposite in="m" in2="SourceGraphic" operator="in"/></filter></defs>`;
  return `<svg viewBox="-2 8 80 80" xmlns="http://www.w3.org/2000/svg">${defs}<g filter="url(#${u}pp)">${assemble(R,mood,flag)}</g></svg>`;

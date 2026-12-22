@@ -8,6 +8,15 @@
   import endormie from '../assets/cigogne/endormie.svg?raw'
   import triste from '../assets/cigogne/triste.svg?raw'
   import hourra from '../assets/cigogne/hourra.svg?raw'
+  // Monde britannique : même Barza, foulard anglais (croix rouge bordée de blanc).
+  import enContente from '../assets/cigogne/en-contente.svg?raw'
+  import enEncourage from '../assets/cigogne/en-encourage.svg?raw'
+  import enSurprise from '../assets/cigogne/en-surprise.svg?raw'
+  import enFiere from '../assets/cigogne/en-fiere.svg?raw'
+  import enEndormie from '../assets/cigogne/en-endormie.svg?raw'
+  import enTriste from '../assets/cigogne/en-triste.svg?raw'
+  import enHourra from '../assets/cigogne/en-hourra.svg?raw'
+  import { BOOT_TARGET_LANG } from '../engine/langs'
   import { liveQuery } from 'dexie'
   import { db } from '../db/db'
   import { ACCESSOIRES, withAccessory } from './accessoires'
@@ -16,7 +25,9 @@
   import type { MessageKey } from '../i18n'
 
   export type Humeur = 'contente' | 'encourage' | 'surprise' | 'fiere' | 'endormie' | 'triste' | 'hourra'
-  const SPRITES: Record<Humeur, string> = { contente, encourage, surprise, fiere, endormie, triste, hourra }
+  const SPRITES: Record<Humeur, string> = BOOT_TARGET_LANG === 'en'
+    ? { contente: enContente, encourage: enEncourage, surprise: enSurprise, fiere: enFiere, endormie: enEndormie, triste: enTriste, hourra: enHourra }
+    : { contente, encourage, surprise, fiere, endormie, triste, hourra }
   const LABELS: Record<Humeur, MessageKey> = {
     contente: 'cigogne.contente',
     encourage: 'cigogne.encourage',

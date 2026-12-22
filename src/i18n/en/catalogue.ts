@@ -18,6 +18,12 @@ export const catalogue = {
   titreGospodar: { nom: '“Gospodar”', desc: 'Good head of the household: under your name in the profile.' },
   accFluier: { nom: 'Fluier', desc: 'The shepherd’s flute of the hills, held in front of the body.' },
   accBatista: { nom: 'Embroidered batistă', desc: 'A handkerchief embroidered in cross-stitch, tucked under the wing.' },
+  accCasquette: { nom: 'Flat cap', desc: 'A tweed flat cap, Yorkshire style.' },
+  accBonnet: { nom: 'Scottish bonnet', desc: 'A pom-pom bonnet from the Highlands.' },
+  accHoux: { nom: 'Holly sprig', desc: 'A holly sprig with red berries, held under the wing.' },
+  accChene: { nom: 'Oak crown', desc: 'A crown of oak leaves and acorns, like the Green Man.' },
+  accTasse: { nom: 'Cup of tea', desc: 'A hot cup of tea, just like at Nan Peggy’s.' },
+  accMarron: { nom: 'Conker on a string', desc: 'A conker on a string, for the game of conkers.' },
   accSpice: { nom: 'Wheat crown', desc: 'A crown of wheat ears, as at harvest.' },
   gel: { nom: 'Streak freeze', desc: 'Protects your streak on a day you can’t play, after the freezes you earned. Only one bought in reserve.' },
   suffixeTenue: 'Visible in every scene.',
@@ -71,6 +77,12 @@ export const accessoires = {
   fluier: { nom: 'Fluier', avec: 'a fluier' },
   batista: { nom: 'Embroidered batistă', avec: 'an embroidered batistă' },
   spice: { nom: 'Wheat crown', avec: 'a wheat crown' },
+  casquette: { nom: 'Flat cap', avec: 'a flat cap' },
+  bonnet: { nom: 'Scottish bonnet', avec: 'a Scottish bonnet' },
+  houx: { nom: 'Holly sprig', avec: 'a holly sprig' },
+  chene: { nom: 'Oak crown', avec: 'an oak crown' },
+  tasse: { nom: 'Cup of tea', avec: 'a cup of tea' },
+  marron: { nom: 'Conker on a string', avec: 'a conker' },
 }
 
 export const objets = {
