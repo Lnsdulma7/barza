@@ -4,7 +4,7 @@ name: Qualité du contenu (grammaire et fréquence)
 # Avertissements seulement : la sortie liste ce qu'un relecteur doit regarder, elle ne bloque pas la fusion.
 on:
   pull_request:
-    paths: ['content/**', 'scripts/**', 'tools/grammar/**', 'package.json', '.github/workflows/qualite-contenu.yml']
+    paths: ['content/**', 'src/**', 'scripts/**', 'tools/grammar/**', 'package.json', '.github/workflows/qualite-contenu.yml']
   workflow_dispatch:
 
 permissions:
@@ -29,3 +29,9 @@ jobs:
       - run: npm run check:grammar
       - run: pip install wordfreq==3.1.1
       - run: npm run check:frequence
+      # Textes dans la mauvaise langue sur les écrans (français en interface anglaise, roumain en apprenant l'anglais) : informatif.
+      - run: npm run build
+      - run: npx vite preview --port 4173 &
+      - run: |
+          sleep 5
+          npm run audit:langues

@@ -2,6 +2,12 @@
 
 ## 0.135.0 — 2026-12-22
 
+Storklang v9 : audit systématique des langues à l'écran.
+
+- `npm run audit:langues` parcourt 14 écrans dans 4 combinaisons (interface fr/en × langue apprise ro/en) et signale les textes dans la mauvaise langue ; branché en informatif dans le workflow « Qualité du contenu »
+
+## 0.135.0 — 2026-12-22
+
 - Journal d'écriture : écran « Journal » dans Lire & parler (sujet du jour, mes textes), écriture, puis « Corriger avec l'IA » avec Bunica.
 - La correction est simulée (aucun serveur, aucun coût) : texte corrigé, formes à retenir, ajout aux révisions (pack « Mes corrections »). Plafond de 3 corrections par jour, accord demandé avant le premier envoi, brouillon gardé hors connexion.
 
