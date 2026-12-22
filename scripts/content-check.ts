@@ -124,6 +124,7 @@ export function checkLanguages(pack: Pack): string[] {
   for (const [path, lang, text] of langTexts(pack.items)) rules(lang, path, text)
   // Dans un mot, une expression ou un exemple, la langue apprise du pack s'écrit sous la clé `text`.
   for (const item of pack.items) {
+    if (item.type === 'lesson') for (const [i, e] of (item.examples ?? []).entries()) rules(pack.lang, `${item.id}.examples[${i}].text`, e.text)
     if (item.type !== 'vocab' && item.type !== 'phrase') continue
     rules(pack.lang, `${item.id}.text`, item.text)
     for (const [i, a] of (item.alt ?? []).entries()) rules(pack.lang, `${item.id}.alt[${i}].text`, a.text)

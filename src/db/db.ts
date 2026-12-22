@@ -6,6 +6,7 @@ import type { QuizConfig } from '../engine/quiz'
 import type { PlacementResult } from '../engine/placement'
 import type { Skill } from '../engine/skills'
 import type { LangCode } from '../engine/langs'
+import { convertPack } from '../engine/content-convert'
 import { attemptToV3, cardToV3, errorToV3, reviewToV3, settingsToV3 } from './migrations'
 import { repairLegacyNames, SAFETY_COPY_ID } from './repair-v3'
 
@@ -230,6 +231,15 @@ export class BarzaDB extends Dexie {
     this.on('ready', (vip) =>
       vip.transaction('rw', ['copies', 'cards', 'reviewLog', 'attempts', 'errors', 'settings'], (tx) => repairLegacyNames(tx))
         .catch((err) => console.error('Rattrapage du schéma 3 impossible', err)))
+    // Storklang v9 : les packs installés au format de contenu 2 passent au format 3 (`text` au lieu de `ro`) dès l'ouverture,
+    // car les écrans lisent les packs avant que la synchronisation de démarrage ne les réinstalle. Pas de nouvelle version
+    // Dexie : le numéro de version sert aussi de numéro de schéma de sauvegarde (sw.ts, backup-io.ts).
+    this.on('ready', (vip) =>
+      vip.transaction('rw', ['packs'], (tx) =>
+        tx.table('packs').toCollection().modify((r: { data?: unknown }) => {
+          if (r.data && typeof r.data === 'object' && Array.isArray((r.data as { items?: unknown }).items)) r.data = convertPack(r.data as Record<string, unknown>)
+        }))
+        .catch((err) => console.error('Conversion des packs au format 3 impossible', err)))
     // Une version plus récente de l'app ouvre la base dans un autre onglet : on lâche la base et on
     // recharge, pour ne jamais écrire avec du code périmé (le service worker, lui, s'arrête seulement).
     this.on('versionchange', () => {

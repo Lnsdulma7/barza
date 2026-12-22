@@ -72,3 +72,25 @@ describe('tx : secours de langue', () => {
     expect(allTexts({ fr: 'a', en: 'b' })).toEqual(['a', 'b'])
   })
 })
+
+describe('ouverture de la base locale : packs convertis au format 3', () => {
+  it('convertit les packs déjà installés au format 2 avant toute lecture', async () => {
+    const name = `fmt-${n++}`
+    const old = new BarzaDB(name)
+    old.close()
+    // Une base en version 3 avec un pack au format 2 (celui des fichiers d'avant la v9, reconstruit à partir du format 3).
+    const { default: Dexie } = await import('dexie')
+    const v3 = new Dexie(name)
+    v3.version(1).stores({ packs: 'id', cards: 'id, itemId, due, leech', reviewLog: '++id, cardId, reviewedAt', attempts: '++id, itemId, at', errors: 'id, itemId, lastAt', xpLog: '++id, at', profile: 'id', achievements: 'id', canDo: 'id', journal: 'id, updatedAt', recordings: 'id, sentenceRef', settings: 'id' })
+    v3.version(2).stores({ skills: 'id, kind, ref, due' })
+    v3.version(3).stores({ copies: 'id' })
+    await v3.open()
+    const v2 = { formatVersion: 2, lang: 'ro', sources: ['fr'], pack: { id: 'a.b', version: '1.0.0' }, items: [{ type: 'vocab', id: 'voc.a.b', ro: 'casă', fr: 'maison', examples: [{ ro: 'O casă.', fr: 'Une maison.' }] }] }
+    await v3.table('packs').put({ id: 'a.b', version: '1.0.0', source: 'embarqué', installedAt: new Date(), data: v2 })
+    v3.close()
+    const base = new BarzaDB(name)
+    const p = (await base.packs.get('a.b'))!.data as Pack
+    expect(p.formatVersion).toBe(3)
+    expect(p.items[0]).toMatchObject({ text: 'casă', examples: [{ text: 'O casă.' }] })
+  })
+})

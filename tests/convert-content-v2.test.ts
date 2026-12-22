@@ -81,3 +81,21 @@ describe('conversion du contenu au format 3', () => {
     expect(typeof md.fr).toBe('string') // la traduction d'un mot reste un champ frère
   })
 })
+
+describe('conversion : cas limites', () => {
+  it('un format plus récent ou un pack sans items est rendu tel quel', () => {
+    const futur = { formatVersion: 4, lang: 'ro', items: [{ type: 'vocab', id: 'voc.a.b', ro: 'x' }] }
+    expect(convertPack(futur)).toBe(futur)
+    const vide = { formatVersion: 2, pack: { id: 'a.b' } }
+    expect(convertPack(vide)).toBe(vide)
+  })
+
+  it('une variante avec note et un exemple de leçon passent au format 3', () => {
+    const v3 = convertPack({ formatVersion: 2, lang: 'ro', sources: ['fr'], pack: { id: 'a.b' }, items: [
+      { type: 'vocab', id: 'voc.a.b', ro: 'văr', fr: 'cousin', alt: [{ ro: 'verișor', note: { fr: 'oral' } }], examples: [] },
+      { type: 'lesson', id: 'gram.a.b', title: { fr: 't' }, body: { fr: 'b' }, exercises: [], examples: [{ ro: 'Casa.', fr: 'La maison.' }] },
+    ] })
+    expect(v3.items[0].alt).toEqual([{ text: 'verișor', note: { fr: 'oral' } }])
+    expect(v3.items[1].examples).toEqual([{ text: 'Casa.', fr: 'La maison.' }])
+  })
+})

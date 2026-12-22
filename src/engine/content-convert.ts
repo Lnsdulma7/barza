@@ -20,8 +20,10 @@ function localize(o: Json, keys: string[]) {
 
 /** Pack au format 1, 2 ou 3 (JSON brut) → format 3. */
 export function convertPack(pack: Json): Json {
-  if (pack.formatVersion === 3) return pack
-  return pack.formatVersion === 2 ? toFormat3(pack) : toFormat3(toFormat2(pack))
+  if (!Array.isArray(pack?.items)) return pack // pack malformé : rendu tel quel, le contrôle du contenu le signalera
+  if (pack.formatVersion === 2) return toFormat3(pack)
+  if (pack.formatVersion === undefined || pack.formatVersion === 1) return toFormat3(toFormat2(pack))
+  return pack // format 3 ou plus récent (sauvegarde d'une version plus récente) : jamais réécrit
 }
 
 /** Format 2 → 3 : `ro` devient `text` (mot, expression, exemple de mot ou de leçon, variante). */
