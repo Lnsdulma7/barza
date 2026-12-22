@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.149.0 — 2026-12-22
+
+Storklang v9 : trois packs d'anglais A2 de plus.
+
+- **Voyage et tourisme** (leçon « could », demandes polies), **Émotions et sentiments** (leçon « because / so »), **Démarches et administration** (leçon « have to ») : 150 éléments, 18 exercices. Anglais A2 = 8 packs, ≈ 405 éléments
+- Mêmes contrôles : orthographe, grammaire, fréquence, aller-retour de traduction, relecture indépendante (non native, une dizaine de corrections appliquées : « fill out », « check », présent continu pour les projets, vouvoiement au guichet), anglais américain
+
 ## 0.148.0 — 2026-12-22
 
 Storklang v9 : retouches du monde anglais.
