@@ -1,9 +1,17 @@
 # Changelog
 
-## 0.134.0 — 2026-12-22
+## 0.135.0 — 2026-12-22
 
 - Journal d'écriture : écran « Journal » dans Lire & parler (sujet du jour, mes textes), écriture, puis « Corriger avec l'IA » avec Bunica.
 - La correction est simulée (aucun serveur, aucun coût) : texte corrigé, formes à retenir, ajout aux révisions (pack « Mes corrections »). Plafond de 3 corrections par jour, accord demandé avant le premier envoi, brouillon gardé hors connexion.
+
+## 0.134.0 — 2026-12-22
+
+Storklang v9 : trois contrôles de qualité complémentaires.
+
+- Grammaire avec LanguageTool (`npm run check:grammar`, workflow « Qualité du contenu », avertissements)
+- Fréquence des mots et adéquation au niveau (`npm run check:frequence`)
+- Aller-retour de traduction (`npm run check:retro`) : première passe sur le pack anglais, un exemple corrigé (« meet »)
 
 ## 0.133.0 — 2026-12-22
 

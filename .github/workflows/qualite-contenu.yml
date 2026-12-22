@@ -1,0 +1,31 @@
+name: Qualité du contenu (grammaire et fréquence)
+
+# Contrôles complémentaires des packs d'une autre langue que le roumain (LanguageTool et wordfreq).
+# Avertissements seulement : la sortie liste ce qu'un relecteur doit regarder, elle ne bloque pas la fusion.
+on:
+  pull_request:
+    paths: ['content/**', 'scripts/**', 'tools/grammar/**', 'package.json', '.github/workflows/qualite-contenu.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  qualite:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: maven
+          cache-dependency-path: tools/grammar/pom.xml
+      - run: npm ci
+      - run: npm run check:grammar
+      - run: pip install wordfreq==3.1.1
+      - run: npm run check:frequence

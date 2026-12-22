@@ -43,3 +43,10 @@ Briefer l'agent avec : le fichier du pack, la checklist commune, la checklist de
 ### Par langue apprise
 
 [Anglais](en.md) · [Espagnol](es.md) · [Italien](it.md) · [Allemand](de.md) · [Russe](ru.md)
+
+## Contrôles complémentaires (v0.134.0)
+
+- `npm run check:grammar` : LanguageTool (Java 21 et Maven) contrôle l'accord et la conjugaison des phrases en anglais, français, espagnol et allemand. L'italien est chargé mais ses règles de grammaire sont très pauvres : il ne repère presque rien. Avertissements, jamais bloquants (workflow « Qualité du contenu »).
+- `npm run check:frequence` : wordfreq signale un mot rare pour son niveau, ou des mots rares dans les exemples de niveau A1-A2. Seuils d'amorçage dans le script, à ajuster.
+- `npm run check:retro -- export|compare <pack>` : aller-retour de traduction. Un traducteur qui ne voit pas la traduction du pack retraduit les textes appris, puis un second relecteur juge les écarts de sens (voir l'en-tête de `scripts/retro-traduction.ts`). À faire à chaque nouveau pack ou grosse modification, et à noter au journal du pack.
+- Limite commune : c'est toujours le même modèle qui écrit et qui relit ; ces filtres attrapent les fautes grossières, pas les erreurs systématiques.
