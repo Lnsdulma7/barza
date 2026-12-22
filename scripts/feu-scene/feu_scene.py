@@ -100,7 +100,7 @@ VAR = {
    trunk=(14, 66, 12), canopy=[(14, 19, 17), (33, 13, 15), (30, 28, 11), (49, 23, 10), (7, 34, 9), (46, 7, 10), (20, 36, 8), (58, 14, 11), (66, 9, 8)], bg='village', extra=None, sx=40),
  'B': dict(name='B · Le noyer et les vignes', desc="Un noyer moldave, dos de Barza contre le tronc, avec des noix qui pendent. Vignes et clocher sur les collines.",
    trunk=(28, 66, 13), canopy=[(27, 17, 17), (47, 11, 13), (11, 24, 12), (44, 24, 10), (57, 19, 8), (21, 5, 10), (34, 31, 9), (62, 11, 10), (70, 7, 7)], bg='vignes', extra='noix', sx=42),
- 'C': dict(name='C · Le nid vide', desc="Un arbre élancé avec un nid vide dans la fourche : clin d'œil à la quête du frère Cocostârc. Lisière de forêt au loin.",
+ 'C': dict(name='C · Le nid vide', desc="Un arbre élancé avec un nid vide dans la fourche : clin d'œil à la quête du frère Cocor. Lisière de forêt au loin.",
    trunk=(13, 66, 11), canopy=[(13, 15, 16), (29, 11, 14), (7, 29, 10), (36, 25, 11), (22, 25, 10), (49, 21, 9), (42, 8, 9), (59, 13, 10), (67, 8, 7)], bg='foret', extra='nid', sx=40),
 }
 

@@ -1,5 +1,5 @@
 // Quête de Barza (v0.17, histoire A « Le nid vide » VALIDÉE par Léo le 2026-12-13) : Barza cherche son frère
-// Cocostârc de ville en ville. Chaque ville a un super boss (garde la sortie) et un boss d'Apprendre.
+// Cocor de ville en ville. Chaque ville a un super boss (garde la sortie) et un boss d'Apprendre.
 // Les textes viennent de content/quete/quete.json. Moteur pur, sans accès à la base.
 import type { Line } from './journey'
 import type { Localized } from './langs'

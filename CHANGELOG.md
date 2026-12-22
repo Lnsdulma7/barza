@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.144.0 — 2026-12-22
+
+Storklang v9 : quatre nouveaux packs d'anglais A1 et le frère de Barza s'appelle Cocor.
+
+- **La maison et les objets** (leçon « there is / there are »), **Les verbes de tous les jours** (leçon « can »), **La ville et demander son chemin** (leçon « where is » et prépositions de lieu), **Le corps et la santé** : 207 mots et expressions de plus, 18 exercices. L'anglais A1 compte maintenant 8 packs, environ 420 éléments
+- Passés par les contrôles automatiques, l'aller-retour de traduction à l'aveugle et une relecture indépendante (non native) : anglais américain (« second floor » = premier étage, « across from »), glosses précisées, réponses acceptées élargies
+- Le frère de Barza s'appelle **Cocor** dans toutes les langues (choix de Léo) : quête, trophées et textes remplacent « Cocostârc »
+
 ## 0.143.0 — 2026-12-22
 
 Storklang v9 : les 16 boss du monde anglais entrent dans l'app (données seulement).

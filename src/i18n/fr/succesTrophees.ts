@@ -42,7 +42,7 @@ export const tropheesMoteur = {
   duelp: { nom: 'Duel parfait', mesure: 'duels sans faute', aide: 'Gagner le mini duel 5 sur 5, sans la faute permise.' },
   chasse: { nom: 'Tableau de chasse', mesure: 'mini boss différents vaincus', aide: 'Avoir battu au moins une fois chacun des 16 mini boss.' },
   cle: { nom: 'Les clés des villes', mesure: 'villes libérées', aide: 'Une ville est libérée quand son super boss et ses boss d’Apprendre sont tous vaincus.' },
-  nid: { nom: 'Le nid retrouvé', mesure: 'retrouvailles', aide: 'Pièce unique en or : les retrouvailles avec Cocostârc à Ungheni.' },
+  nid: { nom: 'Le nid retrouvé', mesure: 'retrouvailles', aide: 'Pièce unique en or : les retrouvailles avec Cocor à Ungheni.' },
   fetes: { nom: 'Le calendrier complet', mesure: 'fêtes réussies dans l’année', aide: 'Fêtes réussies (70 % du premier coup) sur une même année. Le meilleur compte.' },
   vendange: 'Vendange',
   marche: 'Marché',

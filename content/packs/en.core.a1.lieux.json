@@ -1,0 +1,1292 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.a1.lieux",
+    "version": "0.1.1",
+    "title": {
+      "fr": "La ville et demander son chemin"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:lieux",
+      "gram:prepositions-place"
+    ],
+    "reviewedAt": "2026-12-22",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-22",
+        "note": "Création : 40 mots et 10 expressions sur la ville et l'orientation, 1 leçon (where is, prépositions de lieu, indications) et 6 exercices. En attente de la relecture indépendante."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-22",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (anglais américain, glosses, exemples, réponses acceptées). À valider par Léo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.city",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "city",
+      "fr": "ville",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "cities"
+      },
+      "examples": [
+        {
+          "text": "I live in a big city.",
+          "fr": "J'habite dans une grande ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.town",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "town",
+      "fr": "ville moyenne, petite ville",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "This is a small town.",
+          "fr": "C'est une petite ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.village",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "village",
+      "fr": "village",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "My grandmother lives in a village.",
+          "fr": "Ma grand-mère habite dans un village."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.school",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "school",
+      "fr": "école",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "schools"
+      },
+      "examples": [
+        {
+          "text": "The school is near my house.",
+          "fr": "L'école est près de ma maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.hospital",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "hospital",
+      "fr": "hôpital",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The hospital is near the park.",
+          "fr": "L'hôpital est près du parc."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.pharmacy",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "pharmacy",
+      "fr": "pharmacie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Is there a pharmacy near here?",
+          "fr": "Y a-t-il une pharmacie près d'ici ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.bank",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "bank",
+      "fr": "banque",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The bank opens at nine.",
+          "fr": "La banque ouvre à neuf heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.post-office",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "post office",
+      "fr": "bureau de poste, la poste",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The post office is closed on Sundays.",
+          "fr": "La poste est fermée le dimanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.supermarket",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "supermarket",
+      "fr": "supermarché",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I go to the supermarket on Saturday.",
+          "fr": "Je vais au supermarché le samedi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.market",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "market",
+      "fr": "marché",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The market is open on Sundays.",
+          "fr": "Le marché est ouvert le dimanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.shop",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "shop",
+      "fr": "magasin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "shops"
+      },
+      "examples": [
+        {
+          "text": "The shop is closed.",
+          "fr": "Le magasin est fermé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.restaurant",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "restaurant",
+      "fr": "restaurant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We eat at a restaurant on Saturdays.",
+          "fr": "Nous mangeons au restaurant le samedi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.cafe",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "cafe",
+      "fr": "café (lieu)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I meet my friend at the cafe.",
+          "fr": "Je retrouve mon ami au café."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.hotel",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "hotel",
+      "fr": "hôtel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The hotel is near the station.",
+          "fr": "L'hôtel est près de la gare."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.station",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "station",
+      "fr": "gare, arrêt de métro",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The station is five minutes away.",
+          "fr": "La gare est à cinq minutes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.airport",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "airport",
+      "fr": "aéroport",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The airport is far from the city.",
+          "fr": "L'aéroport est loin de la ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.bus-stop",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "bus stop",
+      "fr": "arrêt de bus",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The bus stop is on the corner.",
+          "fr": "L'arrêt de bus est au coin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.park",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "park",
+      "fr": "parc",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We walk in the park on Sundays.",
+          "fr": "Nous nous promenons dans le parc le dimanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.library",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "library",
+      "fr": "bibliothèque",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I study at the library.",
+          "fr": "J'étudie à la bibliothèque."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.museum",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "museum",
+      "fr": "musée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The museum is free on Sundays.",
+          "fr": "Le musée est gratuit le dimanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.church",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "church",
+      "fr": "église",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The church is very old.",
+          "fr": "L'église est très ancienne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.bridge",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "bridge",
+      "fr": "pont",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The bridge is long.",
+          "fr": "Le pont est long."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.block",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "block",
+      "fr": "pâté de maisons",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The bank is two blocks from here.",
+          "fr": "La banque est à deux pâtés de maisons d'ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.corner",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "corner",
+      "fr": "coin (de rue)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The cafe is on the corner.",
+          "fr": "Le café est au coin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.map",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "map",
+      "fr": "plan, carte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Do you have a map?",
+          "fr": "As-tu un plan ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.left",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "left",
+      "fr": "gauche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Turn left at the bank.",
+          "fr": "Tourne à gauche à la banque."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.right",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "right",
+      "fr": "droite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The bank is on the right.",
+          "fr": "La banque est sur la droite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.straight",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "straight",
+      "fr": "tout droit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Go straight, then turn right.",
+          "fr": "Va tout droit, puis tourne à droite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.near",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "near",
+      "fr": "près de",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "préposition",
+      "examples": [
+        {
+          "text": "The school is near my house.",
+          "fr": "L'école est près de ma maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.far",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "far",
+      "fr": "loin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "The airport is far from here.",
+          "fr": "L'aéroport est loin d'ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.next-to",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "next to",
+      "fr": "à côté de",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "préposition",
+      "examples": [
+        {
+          "text": "The bank is next to the pharmacy.",
+          "fr": "La banque est à côté de la pharmacie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.behind",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "behind",
+      "fr": "derrière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "préposition",
+      "examples": [
+        {
+          "text": "The park is behind the school.",
+          "fr": "Le parc est derrière l'école."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.in-front-of",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "in front of",
+      "fr": "devant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "préposition",
+      "examples": [
+        {
+          "text": "The bus stop is in front of the hotel.",
+          "fr": "L'arrêt de bus est devant l'hôtel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.between",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "between",
+      "fr": "entre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "préposition",
+      "examples": [
+        {
+          "text": "The cafe is between the bank and the shop.",
+          "fr": "Le café est entre la banque et le magasin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.across-from",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "across from",
+      "fr": "en face de (américain)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "préposition",
+      "examples": [
+        {
+          "text": "The hotel is across from the station.",
+          "fr": "L'hôtel est en face de la gare."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.opposite",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "opposite",
+      "fr": "en face de",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "préposition",
+      "examples": [
+        {
+          "text": "The hotel is opposite the station.",
+          "fr": "L'hôtel est en face de la gare."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.turn",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "turn",
+      "fr": "tourner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Turn left at the corner.",
+          "fr": "Tourne à gauche au coin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.cross",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "cross",
+      "fr": "traverser (une rue, un pont)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Cross the bridge, then turn left.",
+          "fr": "Traverse le pont, puis tourne à gauche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.find",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "find",
+      "fr": "trouver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "found"
+      },
+      "examples": [
+        {
+          "text": "I can't find the station.",
+          "fr": "Je ne trouve pas la gare."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.lost",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "lost",
+      "fr": "perdu",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Excuse me, I'm lost.",
+          "fr": "Excusez-moi, je suis perdu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.open",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "open",
+      "fr": "ouvert (magasin)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The shop is open until six.",
+          "fr": "Le magasin est ouvert jusqu'à six heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.lieux.closed",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "closed",
+      "fr": "fermé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The bank is closed today.",
+          "fr": "La banque est fermée aujourd'hui."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.lieux.where-is",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "Where is …?",
+      "fr": "Où est … ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Where is the station?",
+          "fr": "Où est la gare ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.lieux.excuse-me",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "Excuse me.",
+      "fr": "Excusez-moi.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Excuse me, where is the bank?",
+          "fr": "Excusez-moi, où est la banque ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.lieux.how-do-i-get-to",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "How do I get to …?",
+      "fr": "Comment aller à … ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "How do I get to the airport?",
+          "fr": "Comment aller à l'aéroport ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.lieux.is-it-far",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "Is it far?",
+      "fr": "Est-ce loin ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Is it far from here?",
+          "fr": "Est-ce loin d'ici ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.lieux.its-five-minutes-away",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "It's five minutes away.",
+      "fr": "C'est à cinq minutes.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "The park is five minutes away.",
+          "fr": "Le parc est à cinq minutes."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.lieux.turn-left",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "Turn left.",
+      "fr": "Tourne à gauche.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Turn left at the bank.",
+          "fr": "Tourne à gauche à la banque."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.lieux.turn-right",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "Turn right.",
+      "fr": "Tourne à droite.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Turn right at the corner.",
+          "fr": "Tourne à droite au coin."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.lieux.go-straight",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "Go straight.",
+      "fr": "Va tout droit.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Go straight for two blocks.",
+          "fr": "Va tout droit sur deux pâtés de maisons."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.lieux.im-lost",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "I'm lost.",
+      "fr": "Je suis perdu.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I'm lost. Can you help me?",
+          "fr": "Je suis perdu. Pouvez-vous m'aider ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.lieux.its-on-the-left",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "It's on the left.",
+      "fr": "C'est sur la gauche.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "The pharmacy is on the left.",
+          "fr": "La pharmacie est sur la gauche."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.en.where-is",
+      "level": "A1",
+      "tags": [
+        "gram:prepositions-place"
+      ],
+      "fr": "Demander son chemin : where is, et les lieux",
+      "title": {
+        "fr": "Demander son chemin : where is, et les lieux"
+      },
+      "teaser": "Where is the bank? · next to · between",
+      "body": {
+        "fr": "- **Where is the bank?** : où est la banque ?\n- **It's next to the pharmacy** : c'est à côté de la pharmacie.\n- **It's between… and…** : c'est entre… et…\n- **Turn left. Go straight.** : tourne à gauche, va tout droit."
+      },
+      "idea": {
+        "fr": "Pour demander son chemin, on dit **Where is… ?** ou **How do I get to… ?**. Pour répondre, on place le lieu avec une préposition de lieu comme « next to », « behind » ou « across from ». Pour guider quelqu'un, on emploie le verbe seul : *Turn left*, *Go straight*."
+      },
+      "examples": [
+        {
+          "text": "Where is the station?",
+          "fr": "Où est la gare ?"
+        },
+        {
+          "text": "It's next to the bank.",
+          "fr": "C'est à côté de la banque."
+        },
+        {
+          "text": "Turn left at the corner.",
+          "fr": "Tourne à gauche au coin."
+        },
+        {
+          "text": "Go straight, then turn right.",
+          "fr": "Va tout droit, puis tourne à droite."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *Where is the way to the bank?* : on dit simplement **Where is the bank?** ou **How do I get to the bank?**."
+      },
+      "exercises": [
+        "ex.en.where-01",
+        "ex.en.where-02",
+        "ex.en.where-03",
+        "ex.en.where-04",
+        "ex.en.where-05",
+        "ex.en.where-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.where-01",
+      "level": "A1",
+      "tags": [
+        "gram:prepositions-place"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne préposition."
+      },
+      "prompt": "The bank is {{next to}} the pharmacy.",
+      "fr": "La banque est à côté de la pharmacie.",
+      "accept": {
+        "1": [
+          "next to",
+          "beside"
+        ]
+      },
+      "explain": {
+        "fr": "« Next to » : à côté de."
+      },
+      "see": [
+        "gram.en.where-is"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.where-02",
+      "level": "A1",
+      "tags": [
+        "gram:prepositions-place"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne préposition."
+      },
+      "prompt": "The park is {{behind}} the school.",
+      "fr": "Le parc est derrière l'école.",
+      "accept": {
+        "1": [
+          "behind"
+        ]
+      },
+      "explain": {
+        "fr": "« Behind » : derrière."
+      },
+      "see": [
+        "gram.en.where-is"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.where-03",
+      "level": "A1",
+      "tags": [
+        "gram:prepositions-place"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne préposition."
+      },
+      "prompt": "The hotel is {{opposite}} the station.",
+      "fr": "L'hôtel est en face de la gare.",
+      "accept": {
+        "1": [
+          "opposite",
+          "across from"
+        ]
+      },
+      "explain": {
+        "fr": "« Opposite » : en face de."
+      },
+      "see": [
+        "gram.en.where-is"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.where-04",
+      "level": "A1",
+      "tags": [
+        "gram:prepositions-place"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne préposition."
+      },
+      "prompt": "The cafe is {{between}} the bank and the shop.",
+      "fr": "Le café est entre la banque et le magasin.",
+      "accept": {
+        "1": [
+          "between"
+        ]
+      },
+      "explain": {
+        "fr": "« Between » : entre deux choses."
+      },
+      "see": [
+        "gram.en.where-is"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.where-05",
+      "level": "A1",
+      "tags": [
+        "gram:prepositions-place"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « Turn » ou « Go »."
+      },
+      "prompt": "{{Turn}} left at the corner.",
+      "fr": "Tourne à gauche au coin.",
+      "accept": {
+        "1": [
+          "Turn",
+          "turn"
+        ]
+      },
+      "explain": {
+        "fr": "Pour donner un ordre, on utilise le verbe seul : « Turn »."
+      },
+      "see": [
+        "gram.en.where-is"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.where-06",
+      "level": "A1",
+      "tags": [
+        "gram:prepositions-place"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « Turn » ou « Go »."
+      },
+      "prompt": "{{Go}} straight for two blocks.",
+      "fr": "Va tout droit sur deux pâtés de maisons.",
+      "accept": {
+        "1": [
+          "Go",
+          "go"
+        ]
+      },
+      "explain": {
+        "fr": "« Go straight » : aller tout droit."
+      },
+      "see": [
+        "gram.en.where-is"
+      ]
+    }
+  ]
+}
