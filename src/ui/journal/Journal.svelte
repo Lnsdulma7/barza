@@ -65,14 +65,14 @@
   .bub small { display: block; margin-top: 6px; font-size: 15px; color: var(--text-2); }
   .card { display: flex; flex-direction: column; gap: 4px; background: var(--surface); border: 1px solid var(--card-line, var(--surface-2)); border-radius: 18px; padding: 16px 18px; color: var(--text); text-decoration: none; min-height: 64px; }
   .card strong { font-size: 19px; line-height: 1.3; }
-  .kicker { font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--text-2); }
+  .kicker { font-size: 14px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--text-2); }
   .muted { font-size: 15px; color: var(--text-2); }
   h2 { margin: 12px 0 0; font-size: 16px; }
   ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
   .row { flex-direction: row; align-items: center; gap: 12px; }
   .col { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
   .title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .chip { flex: none; font-size: 13px; font-weight: 700; border-radius: 99px; padding: 4px 11px; background: var(--surface-2); color: var(--text-2); }
+  .chip { flex: none; font-size: 14px; font-weight: 700; border-radius: 99px; padding: 4px 11px; background: var(--surface-2); color: var(--text-2); }
   .chip.done { background: #d9f3cb; color: #245c18; }
   .foot { margin-top: auto; position: sticky; bottom: 0; background: var(--bg); padding: 10px 0 4px; }
   .foot .btn { display: flex; align-items: center; justify-content: center; text-decoration: none; }

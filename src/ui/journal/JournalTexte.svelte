@@ -35,6 +35,7 @@
   let correction = $state<JournalCorrection | null>(null)
   let error = $state('')
   let added = $state(0)
+  let working = false
   let left = $derived(journalLeft(usage, day))
 
   onMount(async () => {
@@ -68,12 +69,17 @@
   }
 
   async function ask() {
+    if (working) return
+    working = true
     error = ''
-    await keep().catch(() => {})
-    if (!navigator.onLine) { phase = 'reseau'; return }
-    if (left === 0) { phase = 'plafond'; return }
-    if (consent !== true) { phase = 'consent'; return }
-    await run()
+    try {
+      await keep().catch(() => {})
+      if (ctl.signal.aborted) return
+      if (!navigator.onLine) { phase = 'reseau'; return }
+      if (left === 0) { phase = 'plafond'; return }
+      if (consent !== true) { phase = 'consent'; return }
+      await run()
+    } finally { working = false }
   }
   async function accept() {
     await setAiConsent(true)
@@ -81,15 +87,17 @@
     await run()
   }
   async function run() {
+    if (ctl.signal.aborted) return
+    const sent = text.trim() // le texte envoyé : ce qu'on garde même si le champ change pendant l'attente
     phase = 'attente'
     attente = new AbortController()
     const stop = () => attente?.abort()
     ctl.signal.addEventListener('abort', stop, { once: true })
     try {
-      const c = await provider.correct(text.trim(), attente.signal)
+      const c = await provider.correct(sent, attente.signal)
       // Le plafond ne compte que les corrections réussies : un texte qui n'est pas parti ne coûte rien.
       usage = await countJournalUse(day)
-      const e = await saveJournalEntry({ id: entryId, prompt, text: text.trim(), correction: c })
+      const e = await saveJournalEntry({ id: entryId, prompt, text: sent, correction: c })
       entryId = e.id
       correction = c
       phase = 'resultat'
@@ -156,7 +164,7 @@
     {/if}
     <div class="foot">
       {#if correction.keep.length}
-        {#if added > 0}<p class="ok" role="status">{t('journal.resultat.ajoute', { n: added })}</p>
+        {#if added > 0}<p class="ok" role="status"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>{t('journal.resultat.ajoute', { n: added })}</p>
         {:else}<button class="btn block" onclick={addAll}>{t('journal.resultat.ajouter')}</button>{/if}
       {/if}
       <button class="btn secondary block" onclick={() => go('lire', 'journal')}>{t('journal.resultat.terminer')}</button>
@@ -169,7 +177,7 @@
       <span class="tt">{t(`journal.sujets.${prompt}.titre` as MessageKey)}</span>
     </div>
     <textarea bind:value={text} lang="ro" maxlength={JOURNAL_MAX_CHARS} placeholder={t('journal.placeholder')} aria-label={t('journal.zoneAria')} autocapitalize="sentences" autocorrect="off" spellcheck="false"></textarea>
-    <p class="meta"><span>{t('journal.phrases', { n: sentences })}</span>{#if aiOn}<span>{t('journal.restantes', { n: left })}</span>{/if}</p>
+    <p class="meta"><span>{t('journal.phrases', { n: sentences })}</span>{#if aiOn && left <= 1}<span>{t('journal.restantes', { n: left })}</span>{/if}</p>
     {#if error}<p class="err" role="alert">{error}</p>{/if}
     {#if !aiOn}<p class="soft">{t('journal.desactive')}</p>{/if}
     <div class="foot">
@@ -189,7 +197,7 @@
   .meta { display: flex; justify-content: space-between; gap: 10px; margin: 0; font-size: 14px; color: var(--text-2); }
   .soft { margin: 0; font-size: 15px; line-height: 1.5; color: var(--text-2); }
   .err { margin: 0; font-size: 14px; color: var(--accent); }
-  .foot { margin-top: auto; display: flex; flex-direction: column; gap: 10px; position: sticky; bottom: 0; background: var(--bg); padding: 8px 0 4px; }
+  .foot { margin-top: auto; display: flex; flex-direction: column; gap: 12px; position: sticky; bottom: 0; background: var(--bg); padding: 8px 0 4px; }
   .mid { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 8px; }
   .mid img { max-width: 60%; height: auto; }
   h1 { margin: 12px 0 0; font-size: 26px; }
@@ -210,7 +218,7 @@
   .chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
   .chips li { background: var(--surface); border: 1px solid var(--card-line, var(--surface-2)); border-radius: 16px; padding: 12px 18px; font-size: 19px; font-weight: 700; }
   .chips small { display: block; font-size: 14px; font-weight: 500; color: var(--text-2); }
-  .ok { margin: 0; text-align: center; font-size: 15px; font-weight: 700; color: #245c18; }
+  .ok { margin: 0; display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; font-size: 16px; font-weight: 700; color: #245c18; }
   @media (prefers-reduced-motion: reduce) { .dots i { animation: none; opacity: .7; } }
   :global(:root.reduce-motion) .dots i { animation: none; opacity: .7; }
 </style>

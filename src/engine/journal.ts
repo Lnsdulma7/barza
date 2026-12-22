@@ -56,9 +56,9 @@ const FEEL: Record<string, string> = { foame: 'j’ai faim', sete: 'j’ai soif'
 
 const RULES: Rule[] = [
   { re: /\bmergut\b/gi, fix: () => 'mers', keep: () => ({ text: 'am mers', fr: 'je suis allé' }) },
-  { re: /\b(două|trei|patru|cinci|șase|șapte|opt|nouă|zece) (kilogram|litru)\b/gi, group: 2, fix: (m) => `${m[2]}${m[2].toLowerCase() === 'litru' ? 'i' : 'e'}`,
+  { re: /\b(două|trei|patru|cinci|șase|șapte|opt|nouă|zece) (kilogram|litru)\b/gi, group: 2, fix: (m) => (m[2].toLowerCase() === 'litru' ? `${m[2].slice(0, -1)}i` : `${m[2]}e`),
     keep: (m) => (m[2].toLowerCase() === 'litru' ? { text: 'litri', fr: 'litres' } : { text: 'kilograme', fr: 'kilos' }) },
-  { re: /\bam (foame|sete|frig)\b/gi, fix: (m) => `mi-e ${m[1]}`, keep: (m) => ({ text: `mi-e ${m[1].toLowerCase()}`, fr: FEEL[m[1].toLowerCase()] }) },
+  { re: /\bam (foame|sete|frig)\b/gi, fix: (m) => `mi-e ${m[1].toLowerCase()}`, keep: (m) => ({ text: `mi-e ${m[1].toLowerCase()}`, fr: FEEL[m[1].toLowerCase()] }) },
   { re: /\bmult frumos\b/gi, fix: () => 'foarte frumos', keep: () => ({ text: 'foarte frumos', fr: 'très beau' }) },
   { re: /\b(?:si|piata|acasa|tara|mancare|buna)\b/gi, fix: (m) => DIACRITICS[m[0].toLowerCase()][0], keep: (m) => ({ text: DIACRITICS[m[0].toLowerCase()][0], fr: DIACRITICS[m[0].toLowerCase()][1] }) },
   { re: /[\p{L}]*[şţŞŢ][\p{L}]*/gu, fix: (m) => m[0].replace(/[şţŞŢ]/g, (c) => CEDILLA_FIX[c]) },

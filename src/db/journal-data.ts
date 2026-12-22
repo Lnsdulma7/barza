@@ -5,7 +5,8 @@ import { getTargetLang } from '../engine/langs'
 import { cardId, newCard } from '../engine/srs'
 import { db, DEFAULT_PROFILE, type BarzaDB, type JournalEntry } from './db'
 
-export const JOURNAL_PACK_ID = 'user.journal'
+/** Un pack par langue apprise : les formes gardées restent dans la langue du texte. */
+export const journalPackId = (lang: string) => `user.journal.${lang}`
 
 export const listJournal = (base: BarzaDB = db): Promise<JournalEntry[]> => base.journal.orderBy('updatedAt').reverse().toArray()
 export const getJournalEntry = (id: string, base: BarzaDB = db) => base.journal.get(id)
@@ -39,6 +40,7 @@ export async function countJournalUse(day: string, base: BarzaDB = db): Promise<
   })
 }
 
+const itemId = (k: JournalKeep) => `exp.user.journal.${slug(k.text) || k.text.length}`
 const slug = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 
 /**
@@ -47,20 +49,21 @@ const slug = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').t
  */
 export async function addJournalKeep(keep: JournalKeep[], now = new Date(), base: BarzaDB = db): Promise<number> {
   const lang = getTargetLang()
+  const packId = journalPackId(lang)
   return base.transaction('rw', [base.packs, base.cards], async () => {
-    const installed = await base.packs.get(JOURNAL_PACK_ID)
+    const installed = await base.packs.get(packId)
     const pack: Pack = installed?.data ?? {
       formatVersion: 3, lang, sources: ['fr'],
-      pack: { id: JOURNAL_PACK_ID, version: '1.0.0', title: { fr: 'Mes corrections', en: 'My corrections' }, level: 'B1', tags: ['journal'], reviewedAt: now.toISOString().slice(0, 10), changelog: [] },
+      pack: { id: packId, version: '1.0.0', title: { fr: 'Mes corrections', en: 'My corrections' }, level: 'B1', tags: ['journal'], reviewedAt: now.toISOString().slice(0, 10), changelog: [] },
       items: [],
     }
     const have = new Set(pack.items.map((i) => i.id))
     const items: PhraseItem[] = keep.flatMap((k) => {
-      const id = `exp.user.journal.${slug(k.text)}`
+      const id = itemId(k)
       return have.has(id) ? [] : [{ type: 'phrase' as const, id, level: 'B1' as const, tags: ['journal'], fr: k.fr, text: k.text, examples: [] }]
     })
-    const ids = keep.map((k) => `exp.user.journal.${slug(k.text)}`)
-    if (items.length) await base.packs.put({ id: JOURNAL_PACK_ID, version: pack.pack.version, source: 'importé', installedAt: now, data: { ...pack, items: [...pack.items, ...items] } })
+    const ids = keep.map(itemId)
+    if (items.length) await base.packs.put({ id: packId, version: pack.pack.version, source: 'importé', installedAt: now, data: { ...pack, items: [...pack.items, ...items] } })
     const cards = await base.cards.bulkGet(ids.map((i) => cardId(i, 'rec')))
     const fresh = ids.filter((_, i) => !cards[i]).map((id, i) => ({ ...newCard(id, 'rec', new Date(now.getTime() + i)), picked: true }))
     if (fresh.length) await base.cards.bulkAdd(fresh)

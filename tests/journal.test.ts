@@ -36,6 +36,9 @@ describe('correction simulée du Journal', () => {
     expect(parseCorrection('pas du json')).toBeUndefined()
     expect(parseCorrection(undefined)).toBeUndefined()
   })
+  it('met « litru » au pluriel et garde la casse de la phrase', () => {
+    expect(correctedText(correctText('Trei litru de lapte. Am Frig.'))).toBe('Trei litri de lapte. Mi-e frig.')
+  })
   it('compte les phrases', () => expect(countSentences(SAMPLE)).toBe(3))
 })
 
@@ -77,7 +80,7 @@ describe('Journal dans la base', () => {
     const keep = correctText(SAMPLE).keep
     expect(await addJournalKeep(keep, new Date('2026-12-22T10:00:00Z'), base)).toBe(2)
     expect(await addJournalKeep(keep, new Date('2026-12-22T11:00:00Z'), base)).toBe(0)
-    const pack = await base.packs.get('user.journal')
+    const pack = await base.packs.get('user.journal.ro')
     expect(pack?.data.items.map((i) => i.id)).toEqual(['exp.user.journal.am-mers', 'exp.user.journal.kilograme'])
     expect(await base.cards.count()).toBe(2)
     expect((await base.cards.toArray()).every((c) => c.picked)).toBe(true)

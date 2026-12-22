@@ -13,5 +13,5 @@
 - Écrans : `src/ui/journal/Journal.svelte` (liste) et `JournalTexte.svelte` (écrire, attente, résultat). Routes `#/lire/journal` et `#/lire/journal/<id|nouveau>`.
 - Correction **simulée** (`src/engine/journal.ts`, règles sur quelques fautes courantes) derrière `JournalProvider` (`journal-ai.ts`) : le vrai serveur remplacera `simulatedJournalProvider`. Même interrupteur `Settings.aiSim` et même accord que la conversation ; à retirer avant la publication.
 - Plafond : 3 corrections par jour (`Profile.journalAi`), comptées seulement si la correction a abouti.
-- Texte corrigé gardé dans `JournalEntry.correction` (JSON, `parseCorrection`). Formes « à retenir » : pack utilisateur `user.journal` (source `importé`), cartes créées en priorité.
+- Texte corrigé gardé dans `JournalEntry.correction` (JSON, `parseCorrection`). Formes « à retenir » : pack utilisateur `user.journal.<langue>` (source `importé`), cartes créées en priorité.
 - Hors connexion, plafond atteint ou quitter : le texte est gardé en brouillon.
