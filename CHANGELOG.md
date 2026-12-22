@@ -9,6 +9,7 @@ Storklang v9 : trophées, objets, coffres et icônes du monde britannique.
 - **Coffres** : coffre de chêne (jour, série, étape), coffre de boss (chêne noirci, ferrures de laiton) et coffre de fête (houx et ruban), en deux calques comme les coffres roumains
 - **Voyage** : une icône et une carte de culture par ville (horloge, bois de cerf, arc, péniche, viaduc, phare, mur de pierres sèches, chardon)
 - Le monde s'appelle « monde britannique » dans l'interface (il contient l'Écosse et le pays de Galles) ; la langue apprise reste « anglais »
+
 ## 0.151.0 — 2026-12-22
 
 Minutes par jour : les crans (5, 10, 15, 20) et leur équivalent XP vivent dans un seul tableau (`LADDER`, engine/minutes.ts). Passer à 30 min au lieu de 20 = changer ce tableau (plafonds de la session dans `CAPS`). Rien de visible.
