@@ -2,7 +2,7 @@
 // Beaucoup d'écrans et de tables gardent les textes en mémoire : recharger est le seul moyen sûr
 // que tout change d'un coup, sans état à synchroniser.
 import { db, DEFAULT_SETTINGS } from '../db/db'
-import { DEFAULT_TARGET_LANG, DEFAULT_UI_LANG, detectUiLang, isLangCode, setTargetLang, setUiLang, type LangCode } from '../engine/langs'
+import { BOOT_TARGET_LANG, DEFAULT_TARGET_LANG, DEFAULT_UI_LANG, detectUiLang, isLangCode, setTargetLang, setUiLang, type LangCode } from '../engine/langs'
 import { registerAllCatalogs } from './catalogs'
 
 /** Langue d'interface choisie dans les réglages, ou la langue par défaut (français). */
@@ -34,9 +34,24 @@ async function readTargetLang(): Promise<LangCode> {
   }
 }
 
+const WORLD_RELOAD = 'storklang.worldReload'
+
 /** Lit la langue apprise dans les réglages et la rend active (aussi appelé avant la synchronisation des packs). */
 export async function loadTargetLang(): Promise<void> {
-  setTargetLang(await readTargetLang())
+  const lang = await readTargetLang()
+  setTargetLang(lang)
+  // Voyage et quête sont choisis à l'import des modules, d'après la copie locale de la langue : si elle était en
+  // retard (première ouverture après la mise à jour), on recharge une seule fois, la copie est alors à jour.
+  try {
+    if (lang === BOOT_TARGET_LANG) sessionStorage.removeItem(WORLD_RELOAD)
+    else if (!sessionStorage.getItem(WORLD_RELOAD)) {
+      sessionStorage.setItem(WORLD_RELOAD, '1')
+      location.reload()
+      return
+    }
+  } catch {
+    /* pas de stockage de session (tests) : pas de rechargement */
+  }
 }
 
 /** À appeler avant de monter l'appli (et avant la lecture des packs) : langues d'interface et apprise. */
@@ -64,5 +79,6 @@ export async function changeTargetLang(lang: LangCode): Promise<void> {
   const cur = await db.settings.get('me')
   if (cur) await db.settings.update('me', { targetLang: lang })
   else await db.settings.put({ ...DEFAULT_SETTINGS, targetLang: lang })
+  setTargetLang(lang) // met à jour la copie locale : le monde (voyage, quête) du prochain démarrage est le bon
   location.reload()
 }

@@ -1,16 +1,16 @@
 <script lang="ts">
   import { t } from '../../i18n'
-  import { tx } from '../../engine/langs'
+  import { BOOT_TARGET_LANG, tx } from '../../engine/langs'
   // M7 · Carnet de famille (maquette M7-carnet, lot 9) : les alliés rencontrés au fil du voyage.
   import SubHead from '../progress/SubHead.svelte'
-  import { allyStage, ALLY_IDS } from '../../engine/journey'
+  import { allyStage } from '../../engine/journey'
   import { ALLIES, STAGES } from '../../db/journey-data'
   import { allySprite } from './assets'
   import { journeyLive } from './store'
 
   const j = journeyLive()
   // Ordre du voyage : ceux de Chișinău d'abord, puis par étape.
-  const order = [...ALLY_IDS].sort((a, b) => allyStage(STAGES, a) - allyStage(STAGES, b))
+  const order = [...ALLIES.keys()].sort((a, b) => allyStage(STAGES, a) - allyStage(STAGES, b))
 </script>
 
 <section class="carnet">
@@ -22,7 +22,7 @@
       {#if $j.met.includes(id)}
         <a class="card row" href="#/profil/carnet/{id}">
           <img src={allySprite(id, 'content')} alt={a.name} width="56" height="60" />
-          <span class="txt"><b>{a.name}</b><span class="meta">{tx(a.age)} · {tx(a.place)}</span><span lang="ro" class="s13">« {a.lines[0].ro} »</span></span>
+          <span class="txt"><b>{a.name}</b><span class="meta">{tx(a.age)} · {tx(a.place)}</span><span lang={BOOT_TARGET_LANG} class="s13">« {a.lines[0].ro} »</span></span>
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
         </a>
       {:else}

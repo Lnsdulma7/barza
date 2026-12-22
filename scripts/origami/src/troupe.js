@@ -37,8 +37,8 @@ mouth = function (mood, x = 40, y = 42, k = 1) {
 function moodFx(m, hx = 56, hy = 22) {
   if (m === 'touche') return `<path d="M${hx},${hy} q2.4,3.6 0,5 q-2.4,-1.4 0,-5Z" fill="#9cc8e6" stroke="#6a9cc0" stroke-width=".3"/>` + dia(hx - 30, hy - 2, 1.6, '#f2c94e') + dia(hx - 34, hy + 3, 1.1, '#f2c94e');
   if (m === 'surpris') return `<g SH>${tri('#c8433d', [hx + 1, hy - 6, 0], [hx + 3.4, hy - 6, 0], [hx + 2, hy + 1, 1])}<circle cx="${hx + 2.2}" cy="${hy + 3}" r="1.2" fill="#c8433d"/></g>`;
-  if (m === 'pensif') return [[hx + 1, hy + 2, 1], [hx + 3.4, hy - 1.4, 1.5], [hx + 7, hy - 6, 2.4]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#fffdf8" stroke="#cdb9a0" stroke-width=".4"/>`).join('');
-  if (m === 'parle') return `<g SH>${blob('#fffdf8', [[hx - 1, hy - 8], [hx + 12, hy - 8], [hx + 12, hy - 1], [hx + 4, hy - 1], [hx + 1, hy + 2], [hx + 1, hy - 1], [hx - 1, hy - 1]], [hx + 5, hy - 4], 2, 9, .6)}${[0, 1, 2].map(i => `<circle cx="${hx + 2.6 + i * 3}" cy="${hy - 4.5}" r=".7" fill="#7a6455"/>`).join('')}</g>`;
+  if (m === 'pensif') return [[hx + 1, hy + 2, 1], [hx + 3.4, hy - 1.4, 1.5], [hx + 7, hy - 6, 2.4]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#2b1f30" stroke="#2b1f30" stroke-width=".4"/>`).join('');
+  if (m === 'parle') return `<g SH>${blob('#2b1f30', [[hx - 1, hy - 8], [hx + 12, hy - 8], [hx + 12, hy - 1], [hx + 4, hy - 1], [hx + 1, hy + 2], [hx + 1, hy - 1], [hx - 1, hy - 1]], [hx + 5, hy - 4], 2, 9, .6)}${[0, 1, 2].map(i => `<circle cx="${hx + 2.6 + i * 3}" cy="${hy - 4.5}" r=".7" fill="#fffdf8"/>`).join('')}</g>`;
   if (m === 'moqueur') return `<g SH>${tri('#f2c94e', [hx + 2, hy - 2, 0], [hx + 5, hy - 5, 1], [hx + 4, hy, 0])}</g>`;
   return '';
 }

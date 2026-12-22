@@ -1,6 +1,6 @@
 // Salle des trophées (v0.47) côté base : état dans `profile.trophees` (pas de nouvelle version Dexie, sauvegardé
 // avec le profil). La reprise des victoires d'avant la mise à jour se fait à la première lecture.
-import queteFile from '../../content/quete/quete.json'
+import { WORLD_QUETE as queteFile } from './world'
 import { bossAchievement } from '../engine/boss'
 import { bonusOfDay } from '../engine/bonus'
 import { MINI_BOSSES } from '../engine/duel'

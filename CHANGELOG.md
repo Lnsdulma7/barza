@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.147.0 — 2026-12-22
+
+Storklang v9 : le monde anglais est branché au voyage.
+
+- **Voyage anglais** (`content/voyage/voyage.en.json`) : 8 villes (London, Windsor, Sherwood, The Fens, Durham, Cornwall, Yorkshire, The Highlands), 6 alliés (Nan Peggy, Olly, Rosie, Dev, Morwenna, Hamish) avec leurs 5 répliques. Quand on apprend l'anglais, le chemin, l'écran d'étape, le Carnet, les boss, les trophées et les récompenses suivent ce monde ; le roumain ne change pas
+- Le monde est choisi au démarrage d'après une copie locale de la langue apprise (rechargement unique si elle était en retard) ; progression et identifiants intacts (aucun id commun entre les deux mondes)
+- 24 dessins origami des alliés anglais ; bulles « parle » et « pensif » en prune pour toute la troupe, roumaine comprise (lisibles à 24 px)
+- Glose des répliques masquée quand l'interface est dans la langue apprise ; l'écran de récompense d'étape fait parler l'allié de la ville, pas Nea Nicu
+- Pas encore en anglais : boss de grammaire jouables (« bientôt »), trophées de mini-boss, objets
+- Relecture indépendante (non native) des répliques ; doutes : « I've worked on this line » (present perfect, niveau B1), prononciation de « loch », « moor », « Durham », « Morwenna » par la voix américaine
+
 ## 0.146.0 — 2026-12-22
 
 Storklang v9 : les cinq premiers packs d'anglais A2.

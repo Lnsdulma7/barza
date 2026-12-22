@@ -1,0 +1,22 @@
+// Monde de la langue apprise : voyage (étapes, alliés) et quête (villes, boss).
+// Choisi UNE fois au démarrage, d'après la copie locale de la langue (BOOT_TARGET_LANG) : beaucoup de modules
+// gardent les étapes et les boss dans des constantes, et changer de langue recharge l'appli.
+import voyageRo from '../../content/voyage/voyage.json'
+import voyageEn from '../../content/voyage/voyage.en.json'
+import queteRo from '../../content/quete/quete.json'
+import queteEn from '../../content/quete/quete.en.json'
+import { normalizeLearned, normalizeQuete, type QueteFile } from '../engine/quete'
+import type { VoyageFile } from '../engine/journey'
+import { BOOT_TARGET_LANG, type LangCode } from '../engine/langs'
+
+export const VOYAGE_RO = voyageRo as unknown as VoyageFile
+export const VOYAGE_EN = normalizeLearned(voyageEn) as VoyageFile
+export const QUETE_RO = queteRo as unknown as QueteFile
+export const QUETE_EN = normalizeQuete(queteEn)
+
+export const voyageOf = (lang: LangCode): VoyageFile => (lang === 'en' ? VOYAGE_EN : VOYAGE_RO)
+export const queteOfLang = (lang: LangCode): QueteFile => (lang === 'en' ? QUETE_EN : QUETE_RO)
+
+/** Voyage et quête du monde actif. */
+export const WORLD_VOYAGE = voyageOf(BOOT_TARGET_LANG)
+export const WORLD_QUETE = queteOfLang(BOOT_TARGET_LANG)
