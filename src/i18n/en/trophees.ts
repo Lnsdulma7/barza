@@ -31,7 +31,7 @@ export const vitrine = {
   info: '{qty} · first on {date}',
   infoParfait: '{qty} · including flawless · first on {date}',
   pasGagne: 'Not won yet',
-  retrouver: 'Find Cocostârc again',
+  retrouver: 'Find Cocor again',
   dontUn: 'including 1 flawless',
   obtenu: 'earned ✓',
   manqueParfait: 'flawless win missing',

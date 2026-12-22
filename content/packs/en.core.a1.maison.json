@@ -1,0 +1,1354 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.a1.maison",
+    "version": "0.1.1",
+    "title": {
+      "fr": "La maison et les objets"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:maison",
+      "gram:there-is"
+    ],
+    "reviewedAt": "2026-12-22",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-22",
+        "note": "Création : 40 mots et 10 expressions sur la maison et les objets du quotidien, 1 leçon (there is, there are) et 6 exercices. En attente de la relecture indépendante."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-22",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (anglais américain, glosses, exemples, réponses acceptées). À valider par Léo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.house",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "house",
+      "fr": "maison",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "houses"
+      },
+      "examples": [
+        {
+          "text": "We live in a small house.",
+          "fr": "Nous habitons dans une petite maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.apartment",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "apartment",
+      "fr": "appartement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "apartments"
+      },
+      "examples": [
+        {
+          "text": "My apartment is on the second floor.",
+          "fr": "Mon appartement est au premier étage (second floor américain)."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.room",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "room",
+      "fr": "pièce, chambre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "rooms"
+      },
+      "examples": [
+        {
+          "text": "This room is big.",
+          "fr": "Cette pièce est grande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.kitchen",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "kitchen",
+      "fr": "cuisine (pièce)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Mom is in the kitchen.",
+          "fr": "Maman est dans la cuisine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.bedroom",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "bedroom",
+      "fr": "chambre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "bedrooms"
+      },
+      "examples": [
+        {
+          "text": "My bedroom is small.",
+          "fr": "Ma chambre est petite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.bathroom",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "bathroom",
+      "fr": "salle de bain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The bathroom is next to the bedroom.",
+          "fr": "La salle de bain est à côté de la chambre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.living-room",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "living room",
+      "fr": "salon, séjour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We watch TV in the living room.",
+          "fr": "Nous regardons la télé dans le salon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.garden",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "garden",
+      "fr": "jardin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The garden is beautiful in spring.",
+          "fr": "Le jardin est beau au printemps."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.door",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "door",
+      "fr": "porte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "doors"
+      },
+      "examples": [
+        {
+          "text": "Please close the door.",
+          "fr": "Ferme la porte, s'il te plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.window",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "window",
+      "fr": "fenêtre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "windows"
+      },
+      "examples": [
+        {
+          "text": "Open the window, please.",
+          "fr": "Ouvre la fenêtre, s'il te plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.floor",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "floor",
+      "fr": "sol, plancher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "floors"
+      },
+      "examples": [
+        {
+          "text": "The keys are on the floor.",
+          "fr": "Les clés sont par terre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.wall",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "wall",
+      "fr": "mur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "walls"
+      },
+      "examples": [
+        {
+          "text": "There is a picture on the wall.",
+          "fr": "Il y a un tableau sur le mur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.table",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "table",
+      "fr": "table",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "tables"
+      },
+      "examples": [
+        {
+          "text": "The plates are on the table.",
+          "fr": "Les assiettes sont sur la table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.chair",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "chair",
+      "fr": "chaise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "chairs"
+      },
+      "examples": [
+        {
+          "text": "This chair is comfortable.",
+          "fr": "Cette chaise est confortable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.bed",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "bed",
+      "fr": "lit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "beds"
+      },
+      "examples": [
+        {
+          "text": "My bed is very comfortable.",
+          "fr": "Mon lit est très confortable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.sofa",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "sofa",
+      "fr": "canapé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "sofas"
+      },
+      "examples": [
+        {
+          "text": "The cat is on the sofa.",
+          "fr": "Le chat est sur le canapé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.shelf",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "shelf",
+      "fr": "étagère",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "shelves"
+      },
+      "examples": [
+        {
+          "text": "The books are on the shelf.",
+          "fr": "Les livres sont sur l'étagère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.lamp",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "lamp",
+      "fr": "lampe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "lamps"
+      },
+      "examples": [
+        {
+          "text": "Turn on the lamp, please.",
+          "fr": "Allume la lampe, s'il te plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.key",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "key",
+      "fr": "clé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "keys"
+      },
+      "examples": [
+        {
+          "text": "Where is my key?",
+          "fr": "Où est ma clé ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.fridge",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "fridge",
+      "fr": "réfrigérateur, frigo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "fridges"
+      },
+      "examples": [
+        {
+          "text": "The milk is in the fridge.",
+          "fr": "Le lait est dans le frigo."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.stove",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "stove",
+      "fr": "cuisinière, plaque de cuisson",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The soup is on the stove.",
+          "fr": "La soupe est sur la cuisinière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.bathtub",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "bathtub",
+      "fr": "baignoire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The bathtub is old.",
+          "fr": "La baignoire est vieille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.shower",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "shower",
+      "fr": "douche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "showers"
+      },
+      "examples": [
+        {
+          "text": "I take a shower every morning.",
+          "fr": "Je prends une douche tous les matins."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.towel",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "towel",
+      "fr": "serviette (de toilette ou de bain)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "towels"
+      },
+      "examples": [
+        {
+          "text": "I need a clean towel.",
+          "fr": "J'ai besoin d'une serviette propre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.blanket",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "blanket",
+      "fr": "couverture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "blankets"
+      },
+      "examples": [
+        {
+          "text": "I have a warm blanket.",
+          "fr": "J'ai une couverture chaude."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.pillow",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "pillow",
+      "fr": "oreiller",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "pillows"
+      },
+      "examples": [
+        {
+          "text": "This pillow is too hard.",
+          "fr": "Cet oreiller est trop dur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.mirror",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "mirror",
+      "fr": "miroir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "mirrors"
+      },
+      "examples": [
+        {
+          "text": "There is a mirror in the bathroom.",
+          "fr": "Il y a un miroir dans la salle de bain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.clock",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "clock",
+      "fr": "horloge, pendule",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "clocks"
+      },
+      "examples": [
+        {
+          "text": "The clock is on the wall.",
+          "fr": "La pendule est sur le mur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.stairs",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "stairs",
+      "fr": "escalier (toujours au pluriel en anglais)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The stairs are narrow.",
+          "fr": "L'escalier est étroit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.roof",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "roof",
+      "fr": "toit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The roof is red.",
+          "fr": "Le toit est rouge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.street",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "street",
+      "fr": "rue",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "streets"
+      },
+      "examples": [
+        {
+          "text": "My house is on a quiet street.",
+          "fr": "Ma maison est dans une rue calme."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.neighbor",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "neighbor",
+      "fr": "voisin, voisine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "neighbors"
+      },
+      "examples": [
+        {
+          "text": "My neighbor is very nice.",
+          "fr": "Mon voisin est très gentil."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.big",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "big",
+      "fr": "grand, gros",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "We have a big kitchen.",
+          "fr": "Nous avons une grande cuisine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.small",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "small",
+      "fr": "petit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "My room is small.",
+          "fr": "Ma chambre est petite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.clean",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "clean",
+      "fr": "propre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The bathroom is clean.",
+          "fr": "La salle de bain est propre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.dirty",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "dirty",
+      "fr": "sale",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The window is dirty.",
+          "fr": "La fenêtre est sale."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.new",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "new",
+      "fr": "neuf, nouveau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "We have a new sofa.",
+          "fr": "Nous avons un nouveau canapé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.old",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "old",
+      "fr": "vieux, ancien",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "This is an old house.",
+          "fr": "C'est une vieille maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.open",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "open",
+      "fr": "ouvrir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Can you open the window?",
+          "fr": "Peux-tu ouvrir la fenêtre ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.close",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "close",
+      "fr": "fermer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Close the door, please.",
+          "fr": "Ferme la porte, s'il te plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.live",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "live",
+      "fr": "habiter, vivre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I live in a small apartment.",
+          "fr": "J'habite dans un petit appartement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.maison.rent",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "rent",
+      "fr": "louer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "We rent a small house.",
+          "fr": "Nous louons une petite maison."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.maison.there-is",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "There is …",
+      "fr": "Il y a … (un seul)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "There is a table in the kitchen.",
+          "fr": "Il y a une table dans la cuisine."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.maison.there-are",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "There are …",
+      "fr": "Il y a … (plusieurs)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "There are two chairs in the room.",
+          "fr": "Il y a deux chaises dans la pièce."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.maison.is-there",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "Is there …?",
+      "fr": "Y a-t-il … ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Is there a bathroom here?",
+          "fr": "Y a-t-il une salle de bain ici ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.maison.where-is-the-bathroom",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "Where is the bathroom?",
+      "fr": "Où est la salle de bain ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Excuse me, where is the bathroom?",
+          "fr": "Excusez-moi, où est la salle de bain ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.maison.make-yourself-at-home",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "Make yourself at home.",
+      "fr": "Fais comme chez toi.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Come in! Make yourself at home.",
+          "fr": "Entre ! Fais comme chez toi."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.maison.come-in",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "Come in.",
+      "fr": "Entrez. Entre.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Come in, the door is open.",
+          "fr": "Entre, la porte est ouverte."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.maison.welcome-to-my-home",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "Welcome to my home.",
+      "fr": "Bienvenue chez moi.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Welcome to my home!",
+          "fr": "Bienvenue chez moi !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.maison.i-live-in",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "I live in …",
+      "fr": "J'habite à …",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I live in an apartment.",
+          "fr": "J'habite dans un appartement."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.maison.its-on-the-second-floor",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "It's on the second floor.",
+      "fr": "C'est au premier étage (étage 2 américain).",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "My apartment is on the second floor.",
+          "fr": "Mon appartement est au premier étage (second floor américain)."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.maison.turn-on-the-light",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "Turn on the light.",
+      "fr": "Allume la lumière.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "It's dark. Turn on the light.",
+          "fr": "Il fait sombre. Allume la lumière."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.en.there-is",
+      "level": "A1",
+      "tags": [
+        "gram:there-is"
+      ],
+      "fr": "Il y a : there is, there are",
+      "title": {
+        "fr": "Il y a : there is, there are"
+      },
+      "teaser": "There is a table · there are two chairs",
+      "body": {
+        "fr": "- **There is** + un seul objet : *There is a lamp.*\n- **There are** + plusieurs objets : *There are two chairs.*\n- **Question** : *Is there a lamp?* / *Are there two chairs?*\n- **Négation** : *There isn't a lamp.* / *There aren't any chairs.*"
+      },
+      "idea": {
+        "fr": "Pour dire « il y a » dans une pièce, on emploie « there is » pour un seul objet et « there are » pour plusieurs. On ne traduit pas « il y a » par « it has »."
+      },
+      "examples": [
+        {
+          "text": "There is a sofa in the living room.",
+          "fr": "Il y a un canapé dans le salon."
+        },
+        {
+          "text": "There are two beds in the bedroom.",
+          "fr": "Il y a deux lits dans la pièce."
+        },
+        {
+          "text": "Is there a garden?",
+          "fr": "Y a-t-il un jardin ?"
+        },
+        {
+          "text": "There aren't any chairs.",
+          "fr": "Il n'y a pas de chaises."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *it has a table in the kitchen* : en anglais, « il y a » se dit **there is** ou **there are**, selon le nombre."
+      },
+      "exercises": [
+        "ex.en.there-01",
+        "ex.en.there-02",
+        "ex.en.there-03",
+        "ex.en.there-04",
+        "ex.en.there-05",
+        "ex.en.there-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.there-01",
+      "level": "A1",
+      "tags": [
+        "gram:there-is"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « is » ou « are »."
+      },
+      "prompt": "There {{is}} a table in the kitchen.",
+      "fr": "Il y a une table dans la cuisine.",
+      "accept": {
+        "1": [
+          "is",
+          "is"
+        ]
+      },
+      "explain": {
+        "fr": "Un seul objet : « there is »."
+      },
+      "see": [
+        "gram.en.there-is"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.there-02",
+      "level": "A1",
+      "tags": [
+        "gram:there-is"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « is » ou « are »."
+      },
+      "prompt": "There {{are}} two beds in the room.",
+      "fr": "Il y a deux lits dans la pièce.",
+      "accept": {
+        "1": [
+          "are",
+          "are"
+        ]
+      },
+      "explain": {
+        "fr": "Plusieurs objets : « there are »."
+      },
+      "see": [
+        "gram.en.there-is"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.there-03",
+      "level": "A1",
+      "tags": [
+        "gram:there-is"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « is » ou « are »."
+      },
+      "prompt": "{{Is}} there a bathroom here?",
+      "fr": "Y a-t-il une salle de bain ici ?",
+      "accept": {
+        "1": [
+          "Is",
+          "is"
+        ]
+      },
+      "explain": {
+        "fr": "Pour la question, on met « is » devant : « Is there… ? »."
+      },
+      "see": [
+        "gram.en.there-is"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.there-04",
+      "level": "A1",
+      "tags": [
+        "gram:there-is"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « is » ou « are »."
+      },
+      "prompt": "There {{are}} three windows in the living room.",
+      "fr": "Il y a trois fenêtres dans le salon.",
+      "accept": {
+        "1": [
+          "are",
+          "are"
+        ]
+      },
+      "explain": {
+        "fr": "Trois fenêtres : « there are »."
+      },
+      "see": [
+        "gram.en.there-is"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.there-05",
+      "level": "A1",
+      "tags": [
+        "gram:there-is"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « is » ou « are »."
+      },
+      "prompt": "There {{is}} a lamp on the table.",
+      "fr": "Il y a une lampe sur la table.",
+      "accept": {
+        "1": [
+          "is",
+          "is"
+        ]
+      },
+      "explain": {
+        "fr": "Une lampe : « there is »."
+      },
+      "see": [
+        "gram.en.there-is"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.there-06",
+      "level": "A1",
+      "tags": [
+        "gram:there-is"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « is » ou « are »."
+      },
+      "prompt": "{{Are}} there any chairs?",
+      "fr": "Y a-t-il des chaises ?",
+      "accept": {
+        "1": [
+          "Are",
+          "are"
+        ]
+      },
+      "explain": {
+        "fr": "Avec un pluriel, on dit « Are there… ? »."
+      },
+      "see": [
+        "gram.en.there-is"
+      ]
+    }
+  ]
+}
