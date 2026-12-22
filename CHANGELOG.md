@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.141.0 — 2026-12-22
+
+Storklang v9 : trois nouveaux packs d'anglais A1.
+
+- **Famille** (45 mots et expressions, leçon « have », 8 exercices), **Nourriture et boissons** (52, leçon « like / want / I'd like », 6 exercices), **Nombres, jours et heure** (56, leçon « at / on / in » et l'heure, 6 exercices) : 150 mots et expressions de plus
+- Passés par les contrôles automatiques (orthographe, typographie, fuite de la réponse, grammaire LanguageTool, fréquence), l'aller-retour de traduction et une relecture indépendante (non native) : 14 corrections appliquées (habitude « on Mondays », « douze heures », anglais américain signalé, réponses acceptées, glosses)
+- Le contrôle de grammaire ignore les explications françaises qui citent de l'anglais (faux positifs)
+
 ## 0.140.0 — 2026-12-22
 
 Storklang v9 : l'apprentissage de l'anglais ne parle plus de roumain.

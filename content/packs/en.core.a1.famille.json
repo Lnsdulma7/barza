@@ -1,0 +1,1410 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.a1.famille",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Famille"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:famille",
+      "gram:avoir"
+    ],
+    "reviewedAt": "2026-12-22",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-22",
+        "note": "Création : 45 mots et expressions sur la famille, 1 leçon (have au présent, adjectifs possessifs) et 8 exercices. En attente de la relecture indépendante."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-22",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (exemples d'habitude « on Mondays », « douze heures », anglais américain signalé, réponses acceptées, glosses). À valider par Léo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.family",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "family",
+      "fr": "famille",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "families"
+      },
+      "examples": [
+        {
+          "text": "I have a big family.",
+          "fr": "J'ai une grande famille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.mother",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "mother",
+      "fr": "mère",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "mothers"
+      },
+      "examples": [
+        {
+          "text": "My mother is a nurse.",
+          "fr": "Ma mère est infirmière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.father",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "father",
+      "fr": "père",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "fathers"
+      },
+      "examples": [
+        {
+          "text": "My father works in a bank.",
+          "fr": "Mon père travaille dans une banque."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.mom",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "mom",
+      "fr": "maman (américain ; en britannique : « mum »)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "moms"
+      },
+      "examples": [
+        {
+          "text": "Mom is in the kitchen.",
+          "fr": "Maman est dans la cuisine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.dad",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "dad",
+      "fr": "papa",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "dads"
+      },
+      "examples": [
+        {
+          "text": "Dad is at work.",
+          "fr": "Papa est au travail."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.parents",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "parents",
+      "fr": "parents (père et mère)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "My parents live in Lyon.",
+          "fr": "Mes parents habitent à Lyon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.brother",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "brother",
+      "fr": "frère",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "brothers"
+      },
+      "examples": [
+        {
+          "text": "My brother is twelve.",
+          "fr": "Mon frère a douze ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.sister",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "sister",
+      "fr": "sœur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "sisters"
+      },
+      "examples": [
+        {
+          "text": "My sister is a student.",
+          "fr": "Ma sœur est étudiante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.son",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "son",
+      "fr": "fils",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "sons"
+      },
+      "examples": [
+        {
+          "text": "They have one son.",
+          "fr": "Ils ont un fils."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.daughter",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "daughter",
+      "fr": "fille (par rapport aux parents)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "daughters"
+      },
+      "examples": [
+        {
+          "text": "Their daughter is two.",
+          "fr": "Leur fille a deux ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.husband",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "husband",
+      "fr": "mari",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "husbands"
+      },
+      "examples": [
+        {
+          "text": "Her husband is a doctor.",
+          "fr": "Son mari est médecin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.wife",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "wife",
+      "fr": "épouse, femme (mariée)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "wives"
+      },
+      "examples": [
+        {
+          "text": "His wife is from Italy.",
+          "fr": "Sa femme vient d'Italie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.grandmother",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "grandmother",
+      "fr": "grand-mère",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "grandmothers"
+      },
+      "examples": [
+        {
+          "text": "My grandmother lives with us.",
+          "fr": "Ma grand-mère vit avec nous."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.grandfather",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "grandfather",
+      "fr": "grand-père",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "grandfathers"
+      },
+      "examples": [
+        {
+          "text": "My grandfather is eighty.",
+          "fr": "Mon grand-père a quatre-vingts ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.uncle",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "uncle",
+      "fr": "oncle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "uncles"
+      },
+      "examples": [
+        {
+          "text": "My uncle has a farm.",
+          "fr": "Mon oncle a une ferme."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.aunt",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "aunt",
+      "fr": "tante",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "aunts"
+      },
+      "examples": [
+        {
+          "text": "My aunt lives in Paris.",
+          "fr": "Ma tante habite à Paris."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.cousin",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "cousin",
+      "fr": "cousin, cousine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "cousins"
+      },
+      "examples": [
+        {
+          "text": "My cousin is a teacher.",
+          "fr": "Mon cousin est professeur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.baby",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "baby",
+      "fr": "bébé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "babies"
+      },
+      "examples": [
+        {
+          "text": "The baby is asleep.",
+          "fr": "Le bébé dort."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.child",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "child",
+      "fr": "enfant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "children"
+      },
+      "examples": [
+        {
+          "text": "She is a quiet child.",
+          "fr": "C'est une enfant calme."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.man",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "man",
+      "fr": "homme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "men"
+      },
+      "examples": [
+        {
+          "text": "That man is my uncle.",
+          "fr": "Cet homme est mon oncle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.woman",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "woman",
+      "fr": "femme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "women"
+      },
+      "examples": [
+        {
+          "text": "That woman is my teacher.",
+          "fr": "Cette femme est ma professeure."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.boy",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "boy",
+      "fr": "garçon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "boys"
+      },
+      "examples": [
+        {
+          "text": "The boy is my brother.",
+          "fr": "Le garçon est mon frère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.girl",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "girl",
+      "fr": "fille (enfant)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "girls"
+      },
+      "examples": [
+        {
+          "text": "The girl has a red bag.",
+          "fr": "La fille a un sac rouge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.people",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "people",
+      "fr": "gens, personnes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Many people live here.",
+          "fr": "Beaucoup de gens habitent ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.married",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "married",
+      "fr": "marié(e)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "My sister is married.",
+          "fr": "Ma sœur est mariée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.single",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "single",
+      "fr": "célibataire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "My brother is single.",
+          "fr": "Mon frère est célibataire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.old",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "old",
+      "fr": "vieux, âgé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "My grandfather is old.",
+          "fr": "Mon grand-père est âgé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.young",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "young",
+      "fr": "jeune",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "My aunt is young.",
+          "fr": "Ma tante est jeune."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.tall",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "tall",
+      "fr": "grand (de taille)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "My father is tall.",
+          "fr": "Mon père est grand."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.short",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "short",
+      "fr": "petit (de taille), court",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "My sister is short.",
+          "fr": "Ma sœur est petite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.big",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "big",
+      "fr": "grand, gros",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "We have a big family.",
+          "fr": "Nous avons une grande famille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.small",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "small",
+      "fr": "petit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "They live in a small house.",
+          "fr": "Ils habitent dans une petite maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.have",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "have",
+      "fr": "avoir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "third": "has",
+        "past": "had"
+      },
+      "examples": [
+        {
+          "text": "I have two sisters.",
+          "fr": "J'ai deux sœurs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.live",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "live",
+      "fr": "habiter, vivre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "third": "lives",
+        "past": "lived"
+      },
+      "examples": [
+        {
+          "text": "They live in London.",
+          "fr": "Ils habitent à Londres."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.work",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "work",
+      "fr": "travailler ; travail",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "third": "works",
+        "past": "worked"
+      },
+      "examples": [
+        {
+          "text": "My mother works in a hospital.",
+          "fr": "Ma mère travaille dans un hôpital."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.love",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "love",
+      "fr": "aimer (d'amour), adorer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "third": "loves",
+        "past": "loved"
+      },
+      "examples": [
+        {
+          "text": "I love my family.",
+          "fr": "J'aime ma famille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.my",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "my",
+      "fr": "mon, ma, mes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "This is my brother.",
+          "fr": "Voici mon frère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.your",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "your",
+      "fr": "ton, ta, tes, votre, vos",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Is this your sister?",
+          "fr": "C'est ta sœur ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.his",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "his",
+      "fr": "son, sa, ses (à lui)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "His mother is a nurse.",
+          "fr": "Sa mère est infirmière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.her",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "her",
+      "fr": "son, sa, ses (à elle)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Her father is tall.",
+          "fr": "Son père est grand."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.our",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "our",
+      "fr": "notre, nos",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Our house is small.",
+          "fr": "Notre maison est petite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.famille.their",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "their",
+      "fr": "leur, leurs",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Their son is six.",
+          "fr": "Leur fils a six ans."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.famille.this-is-my",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "This is my …",
+      "fr": "Voici mon / ma …",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "This is my mother.",
+          "fr": "Voici ma mère."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.famille.i-have-a",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "I have a …",
+      "fr": "J'ai un / une …",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I have a brother and a sister.",
+          "fr": "J'ai un frère et une sœur."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.famille.do-you-have",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "Do you have any brothers or sisters?",
+      "fr": "As-tu des frères et sœurs ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Do you have any brothers or sisters? — Yes, one sister.",
+          "fr": "As-tu des frères et sœurs ? — Oui, une sœur."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.famille.how-old",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "How old are you?",
+      "fr": "Quel âge as-tu ? Quel âge avez-vous ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "How old are you? — I'm twenty.",
+          "fr": "Quel âge as-tu ? — J'ai vingt ans."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.famille.im-years-old",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "I'm … years old.",
+      "fr": "J'ai … ans.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I'm thirty years old.",
+          "fr": "J'ai trente ans."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.famille.only-child",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "I'm an only child.",
+      "fr": "Je suis enfant unique.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I'm an only child.",
+          "fr": "Je suis enfant unique."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.famille.tell-me-about",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "Tell me about your family.",
+      "fr": "Parle-moi de ta famille.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Tell me about your family, please.",
+          "fr": "Parle-moi de ta famille, s'il te plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.famille.big-family",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "I come from a big family.",
+      "fr": "Je viens d'une famille nombreuse.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I come from a big family.",
+          "fr": "Je viens d'une famille nombreuse."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.famille.live-with",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "I live with my parents.",
+      "fr": "J'habite chez mes parents.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I live with my parents.",
+          "fr": "J'habite chez mes parents."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.famille.whos-that",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "Who's that?",
+      "fr": "Qui est-ce ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Who's that? — That's my cousin.",
+          "fr": "Qui est-ce ? — C'est mon cousin."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.en.have-present",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "fr": "« Have » au présent : I have, she has",
+      "title": {
+        "fr": "« Have » au présent : I have, she has"
+      },
+      "teaser": "I have · she has · they have",
+      "body": {
+        "fr": "- « To have » = avoir.\n- **I have** · **you have** · **we have** · **they have**\n- **he / she / it has** (seule forme différente)\n- Les adjectifs possessifs : **my** (mon), **your** (ton, votre), **his** (son, à lui), **her** (son, à elle), **our** (notre), **their** (leur).\n\n| | avoir |\n|---|---|\n| **I / you / we / they** | **have** |\n| **he / she / it** | **has** |"
+      },
+      "idea": {
+        "fr": "En français, *il a* s'oppose à *ils ont*. En anglais, une seule forme change : **has** après « he », « she », « it ». Tout le reste reste « have ». Et « his » ou « her » dépend de qui possède, pas de ce qui est possédé : *his mother* = sa mère à lui, *her mother* = sa mère à elle."
+      },
+      "examples": [
+        {
+          "text": "I have a sister.",
+          "fr": "J'ai une sœur."
+        },
+        {
+          "text": "She has two brothers.",
+          "fr": "Elle a deux frères."
+        },
+        {
+          "text": "We have a small house.",
+          "fr": "Nous avons une petite maison."
+        },
+        {
+          "text": "His mother is a nurse.",
+          "fr": "Sa mère est infirmière."
+        }
+      ],
+      "pitfall": {
+        "fr": "On n'écrit pas *he have* : après « he », « she », « it », c'est « has ». Et « his » / « her » ne s'accordent pas avec le nom : *her brothers*, pas *hers brothers*."
+      },
+      "exercises": [
+        "ex.en.have-01",
+        "ex.en.have-02",
+        "ex.en.have-03",
+        "ex.en.have-04",
+        "ex.en.have-05",
+        "ex.en.have-06",
+        "ex.en.have-07",
+        "ex.en.have-08"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.have-01",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « have » ou « has »."
+      },
+      "prompt": "I {{have}} two brothers.",
+      "fr": "J'ai deux frères.",
+      "accept": {
+        "1": [
+          "have"
+        ]
+      },
+      "explain": {
+        "fr": "Avec I, you, we, they : « have »."
+      },
+      "see": [
+        "gram.en.have-present"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.have-02",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « have » ou « has »."
+      },
+      "prompt": "She {{has}} a big family.",
+      "fr": "Elle a une grande famille.",
+      "accept": {
+        "1": [
+          "has"
+        ]
+      },
+      "explain": {
+        "fr": "Avec « he », « she », « it » : « has »."
+      },
+      "see": [
+        "gram.en.have-present"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.have-03",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « have » ou « has »."
+      },
+      "prompt": "We {{have}} a small house.",
+      "fr": "Nous avons une petite maison.",
+      "accept": {
+        "1": [
+          "have"
+        ]
+      },
+      "explain": {
+        "fr": "Avec we : « have »."
+      },
+      "see": [
+        "gram.en.have-present"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.have-04",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « have » ou « has »."
+      },
+      "prompt": "My father {{has}} a car.",
+      "fr": "Mon père a une voiture.",
+      "accept": {
+        "1": [
+          "has"
+        ]
+      },
+      "explain": {
+        "fr": "« My father » = « he » : « has »."
+      },
+      "see": [
+        "gram.en.have-present"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.have-05",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « have » ou « has »."
+      },
+      "prompt": "They {{have}} three children.",
+      "fr": "Ils ont trois enfants.",
+      "accept": {
+        "1": [
+          "have"
+        ]
+      },
+      "explain": {
+        "fr": "Avec they : « have »."
+      },
+      "see": [
+        "gram.en.have-present"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.have-06",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « have » ou « has »."
+      },
+      "prompt": "My sister {{has}} a baby.",
+      "fr": "Ma sœur a un bébé.",
+      "accept": {
+        "1": [
+          "has"
+        ]
+      },
+      "explain": {
+        "fr": "« My sister » = « she » : « has »."
+      },
+      "see": [
+        "gram.en.have-present"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.have-07",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « his » ou « her »."
+      },
+      "prompt": "Anna has a brother. {{Her}} brother is tall.",
+      "fr": "Anna a un frère. Son frère est grand.",
+      "accept": {
+        "1": [
+          "Her"
+        ]
+      },
+      "explain": {
+        "fr": "« Her » : le frère appartient à Anna (une fille)."
+      },
+      "see": [
+        "gram.en.have-present"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.have-08",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « his » ou « her »."
+      },
+      "prompt": "Tom has a sister. {{His}} sister is tall.",
+      "fr": "Tom a une sœur. Sa sœur est grande.",
+      "accept": {
+        "1": [
+          "His"
+        ]
+      },
+      "explain": {
+        "fr": "« His » : la sœur appartient à Tom (un garçon)."
+      },
+      "see": [
+        "gram.en.have-present"
+      ]
+    }
+  ]
+}
