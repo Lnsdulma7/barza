@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.135.0 — 2026-12-22
+
+- Journal d'écriture : écran « Journal » dans Lire & parler (sujet du jour, mes textes), écriture, puis « Corriger avec l'IA » avec Bunica.
+- La correction est simulée (aucun serveur, aucun coût) : texte corrigé, formes à retenir, ajout aux révisions (pack « Mes corrections »). Plafond de 3 corrections par jour, accord demandé avant le premier envoi, brouillon gardé hors connexion.
+
 ## 0.134.0 — 2026-12-22
 
 Storklang v9 : trois contrôles de qualité complémentaires.

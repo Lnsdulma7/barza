@@ -86,6 +86,8 @@ export interface Profile {
   conversations?: Record<string, import('../engine/conversation').ConvProgress>
   /** Échanges déjà faits avec l'IA aujourd'hui (plafond par jour, v8). */
   aiUsage?: import('../engine/conversation').AiUsage
+  /** Corrections du Journal faites avec l'IA aujourd'hui (plafond par jour, v8). */
+  journalAi?: import('../engine/journal').JournalUsage
   /** Salle des trophées (v0.47) : victoires comptées par trophée, revanches, duels parfaits, fêtes par année. */
   trophees?: import('../engine/trophees').TropheesState
 }
