@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.139.0 — 2026-12-22
+
+Storklang v9 : textes appris des écrans de révision en langue apprise.
+
+- Quiz, Réviser, fiche d'une carte, points faibles et séances de grammaire : l'attribut `lang` suit la langue apprise (lecteurs d'écran, correcteur du clavier) au lieu du roumain en dur
+- Félicitations de fin de séance (« Bravo, Léo! ») dans la langue apprise
+- Tuiles de mots du Quiz : mise en minuscules selon la langue apprise
+
 ## 0.138.0 — 2026-12-22
 
 Storklang v9 : voyage en anglais et pastille de langue.

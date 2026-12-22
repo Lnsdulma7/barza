@@ -1,4 +1,7 @@
 <script lang="ts">
+  import { getTargetLang } from '../../engine/langs'
+  // Langue apprise : attribut `lang` du texte appris (lecteurs d'écran, correcteur du clavier).
+  const langue = getTargetLang()
   // R2 · Points faibles : cartes oubliées 6 fois ou plus. Suspendre = pause sans perte d'historique.
   import { t } from '../../i18n'
   import { sens } from '../../i18n/helpers'
@@ -44,7 +47,7 @@
     {#each rows as { card, item } (card.id)}
       <div class="card weak" class:paused={card.suspended}>
         <div class="row">
-          <span lang="ro" class="word">{card.direction === 'rec' ? item.text : item.fr}</span>
+          <span lang={langue} class="word">{card.direction === 'rec' ? item.text : item.fr}</span>
           <span class="pill">{t('pointsFaibles.oubliee', { n: card.lapses })}</span>
         </div>
         <span class="muted small14">
@@ -52,7 +55,7 @@
         </span>
         {#if item.examples[0]}
           <div class="ex">
-            <span lang="ro">{item.examples[0].text}</span>
+            <span lang={langue}>{item.examples[0].text}</span>
             <span class="muted">{item.examples[0].fr}</span>
           </div>
         {/if}

@@ -3,6 +3,7 @@
 // Décisions (2026-12-09) : types et thèmes mélangés ; thèmes tirés des tags `theme:*` des packs ;
 // réponse juste sauf les diacritiques = « presque juste » (acceptée, sans bonus de combo,
 // l'élément revient plus loin dans la session) ; une erreur ne retire jamais d'XP.
+import { getTargetLang } from './langs'
 import type { CardItem } from './packs'
 import { revealsAnswer } from './leak'
 import { isNew, type StoredCard } from './srs'
@@ -214,7 +215,7 @@ export function extraWords(item: CardItem, words: string[], pool: CardItem[], co
   const others = pool
     .filter((it) => it.id !== item.id)
     .flatMap((it) => it.examples.flatMap((e) => sentenceTiles(e.text)))
-    .map((w) => w.toLocaleLowerCase('ro'))
+    .map((w) => w.toLocaleLowerCase(getTargetLang()))
   const out: string[] = []
   for (const w of [...shuffle(own, rng), ...shuffle([...new Set(others)], rng)]) {
     if (out.length >= count) break
