@@ -81,6 +81,10 @@ export interface Profile {
   histoires?: Record<string, import('../engine/histoires').StoryProgress>
   /** Mini duel du jour (v0.35) : boss du jour, essais, victoire, cycle des 16 mini boss. */
   duel?: import('../engine/duel').DuelState
+  /** Conversations avec un allié (v8) : meilleure note et nombre de conversations finies, par conversation. */
+  conversations?: Record<string, import('../engine/conversation').ConvProgress>
+  /** Échanges déjà faits avec l'IA aujourd'hui (plafond par jour, v8). */
+  aiUsage?: import('../engine/conversation').AiUsage
   /** Salle des trophées (v0.47) : victoires comptées par trophée, revanches, duels parfaits, fêtes par année. */
   trophees?: import('../engine/trophees').TropheesState
 }
@@ -115,6 +119,10 @@ export interface Settings {
   voices?: Partial<Record<LangCode, string>>
   /** Mode silencieux (Storklang v3) : pas d'écoute ni d'oral ; ces exercices sont écartés d'office, sans perte ni gain. */
   silent?: boolean
+  /** Conversation libre avec l'IA (v8) : l'apprenant a accepté l'envoi de ses messages ; false = désactivée. Absent = pas encore demandé. */
+  aiConsent?: boolean
+  /** TEST (v8) : simule l'IA sans réseau ni coût, tant qu'il n'y a pas de serveur. À retirer avant la publication. */
+  aiSim?: boolean
   speechRate: number
   retention: number
   reduceMotion: boolean
