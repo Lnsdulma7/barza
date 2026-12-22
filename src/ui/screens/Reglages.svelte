@@ -135,6 +135,7 @@
       <select value={getTargetLang()} disabled={langChanging} aria-label={t('reglages.langueAppriseAria')} onchange={(e) => switchTarget(e.currentTarget.value as LangCode)}>
         {#each LEARN_LANGS as l}<option value={l.code} lang={l.code}>{l.name}</option>{/each}
       </select></label>
+    <p class="note">{t('reglages.langueAppriseRecharge')}</p>
     {#if getTargetLang() !== 'ro'}<p class="note">{t('reglages.langueAppriseApercu')}</p>{/if}
     {#if langChanging}<p class="note" role="status">{t('reglages.langueChange')}</p>{/if}
     <button class="row" onclick={() => (goalOpen = true)} aria-haspopup="dialog">

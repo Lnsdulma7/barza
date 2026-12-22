@@ -129,10 +129,11 @@ export const cecr = {
 
 export const reglages = {
   titre: 'Settings',
-  langue: 'Interface language',
-  langueApprise: 'Language you learn',
+  langue: 'App language',
+  langueApprise: 'I want to learn',
   langueAppriseAria: 'Language you learn (the app reloads)',
-  langueAppriseApercu: 'Preview: for now, English offers Review, Quiz and Grammar. Stories, holidays, the journey and the daily session are still in Romanian.',
+  langueAppriseApercu: 'Preview: in English, only Review, Quiz and Grammar are available. The rest stays in Romanian.',
+  langueAppriseRecharge: 'Changing language reloads the app. Your progress is kept.',
   langueChange: 'Changing language…',
   langueAria: 'Interface language (the app reloads)',
   objectif: 'Daily goal',

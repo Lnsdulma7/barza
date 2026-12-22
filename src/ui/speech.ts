@@ -54,12 +54,12 @@ export function allyPitch(pitch: number, gender: VoiceGender | undefined, hasGen
   return pitch
 }
 
-/** Lit un texte dans la langue apprise avec la voix et le débit choisis dans les réglages. */
-export async function speakTarget(text: string, opts: { slower?: boolean; pitch?: number; rate?: number; gender?: VoiceGender } = {}) {
+/** Lit un texte dans la langue apprise (ou dans `opts.lang` : le test de voix et de niveau restent en roumain) avec la voix et le débit choisis dans les réglages. */
+export async function speakTarget(text: string, opts: { slower?: boolean; pitch?: number; rate?: number; gender?: VoiceGender; lang?: LangCode } = {}) {
   if (!canSpeak()) return
   const mine = ++ticket
   const s = { ...DEFAULT_SETTINGS, ...(await db.settings.get('me')) }
-  const lang = getTargetLang()
+  const lang = opts.lang ?? getTargetLang()
   const u = new SpeechSynthesisUtterance(text)
   u.lang = SPEECH_LANG[lang]
   u.rate = (opts.slower ? Math.max(0.5, s.speechRate - 0.25) : s.speechRate) * (opts.rate ?? 1)

@@ -40,7 +40,7 @@
   async function pickVoice(uri: string) {
     voiceURI = uri
     await patchSettings({ voices: await withVoice(uri) })
-    speakTarget(PHRASE)
+    speakTarget(PHRASE, { lang: 'ro' })
   }
   /** Voix roumaine choisie, rangée avec celles des autres langues (schéma 3). */
   async function withVoice(uri: string) {
@@ -155,7 +155,7 @@
         <p>{t('onboarding.voixIntro')}</p>
       </div>
       <div class="speaker">
-        <button class="spk" aria-label={t('onboarding.ecouterPhraseAria')} onclick={() => speakTarget(PHRASE)} disabled={!canSpeak()}>
+        <button class="spk" aria-label={t('onboarding.ecouterPhraseAria')} onclick={() => speakTarget(PHRASE, { lang: 'ro' })} disabled={!canSpeak()}>
           <SonIcone size={44} />
         </button>
         <span lang="ro" class="phrase">{PHRASE}</span>
@@ -179,7 +179,7 @@
             <li>{t('onboarding.aide3Avant')}<b>{t('onboarding.aide3Gras1')}</b>{t('onboarding.aide3Milieu')}<b>{t('onboarding.aide3Gras2')}</b>{t('onboarding.aide3Apres')}</li>
             <li>{t('onboarding.aide4')}</li>
           </ol>
-          <button class="btn secondary block" onclick={() => { voices = null; detectVoices().then(() => speakTarget(PHRASE)) }}>{t('onboarding.reessayer')}</button>
+          <button class="btn secondary block" onclick={() => { voices = null; detectVoices().then(() => speakTarget(PHRASE, { lang: 'ro' })) }}>{t('onboarding.reessayer')}</button>
         </div>
       {/if}
       <div class="ob-fill"></div>
