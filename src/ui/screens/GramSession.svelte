@@ -1,4 +1,8 @@
 <script lang="ts">
+  import { getTargetLang } from '../../engine/langs'
+  import { phrase } from '../../engine/phrases-langue'
+  // Langue apprise : attribut `lang` du texte appris (lecteurs d'écran, correcteur du clavier).
+  const langue = getTargetLang()
   import { t } from '../../i18n'
   import { localeOf } from '../../i18n/helpers'
   import { tx } from '../../engine/langs'
@@ -326,7 +330,7 @@
     <div class="end-head">
       <Cigogne humeur={rate >= MASTERY_RATIO ? 'fiere' : 'encourage'} taille={104} />
       <div class="end-title">
-        <span lang="ro" class="ocre bold small14">{rate >= MASTERY_RATIO ? 'Bravo, Léo!' : 'Bine, Léo!'}</span>
+        <span lang={langue} class="ocre bold small14">{rate >= MASTERY_RATIO ? phrase('bravoLeo') : phrase('bineLeo')}</span>
         <h1>{recall ? t('gramSession.fin.rappel') : rate >= MASTERY_RATIO ? t('gramSession.fin.acquise') : t('gramSession.fin.terminee')}</h1>
         <span class="muted small14">{t('gramSession.fin.reussites', { n: s.firstTry, total: s.total })}</span>
       </div>
@@ -402,12 +406,12 @@
     <div class="prompt" class:dim={!!verdict && q.kind === 'error-spot'}>
       <Consigne text={q.instruction} />
       {#if q.cloze}
-        <p lang="ro" class="sentence">{q.cloze.before}<span class="hole">{(q.choices ? picked : typed) || '…'}</span>{q.cloze.after}</p>
+        <p lang={langue} class="sentence">{q.cloze.before}<span class="hole">{(q.choices ? picked : typed) || '…'}</span>{q.cloze.after}</p>
         <span class="muted small14">{q.translation}</span>
       {:else if q.kind === 'error-spot'}
         <div class="tokens">
           {#each q.tokens! as tok, i}
-            <button lang="ro" class="tok" class:sel={tokenPicked === i} disabled={!!verdict} onclick={() => (tokenPicked = i)}>{tok}</button>
+            <button lang={langue} class="tok" class:sel={tokenPicked === i} disabled={!!verdict} onclick={() => (tokenPicked = i)}>{tok}</button>
           {/each}
         </div>
         <span class="muted small14">{q.translation}</span>
@@ -416,10 +420,10 @@
       {:else if q.kind === 'choice'}
         <span class="big-prompt fr">{q.prompt}</span>
       {:else}
-        <span lang="ro" class="big-prompt">{q.prompt}</span>
+        <span lang={langue} class="big-prompt">{q.prompt}</span>
         <span class="muted small14 arrow">→ {q.translation}</span>
       {/if}
-      {#if hint && !verdict}<span class="lhint">{t('quiz.lanterne')} <b lang="ro">« {hint}… »</b></span>{/if}
+      {#if hint && !verdict}<span class="lhint">{t('quiz.lanterne')} <b lang={langue}>« {hint}… »</b></span>{/if}
     </div>
 
     <div class="spacer"></div>
@@ -431,32 +435,32 @@
       {#if q.choices && q.kind === 'cloze'}
         <div class="chips" role="radiogroup" aria-label={t('quiz.propositions')}>
           {#each q.choices as c, ci}
-            <button role="radio" aria-checked={picked === c} lang="ro" class="chip" class:sel={picked === c} class:off={keep && !keep.has(ci)} disabled={keep && !keep.has(ci)} onclick={() => (picked = c)}>{c}</button>
+            <button role="radio" aria-checked={picked === c} lang={langue} class="chip" class:sel={picked === c} class:off={keep && !keep.has(ci)} disabled={keep && !keep.has(ci)} onclick={() => (picked = c)}>{c}</button>
           {/each}
         </div>
       {:else if q.choices}
         <div class="choices" role="radiogroup" aria-label={t('quiz.propositions')}>
           {#each q.choices as c, ci}
-            <button role="radio" aria-checked={picked === c} lang="ro" class="choice" class:sel={picked === c} class:off={keep && !keep.has(ci)} disabled={keep && !keep.has(ci)} onclick={() => (picked = c)}>{c}</button>
+            <button role="radio" aria-checked={picked === c} lang={langue} class="choice" class:sel={picked === c} class:off={keep && !keep.has(ci)} disabled={keep && !keep.has(ci)} onclick={() => (picked = c)}>{c}</button>
           {/each}
         </div>
       {:else if q.kind === 'order'}
         <div class="line-answer" aria-label={t('quiz.taPhrase')}>
           {#each placed as ti, pos}
-            <button class="tile placed" lang="ro" onclick={() => (placed = placed.filter((_, k) => k !== pos))}>{q.tokens![ti]}</button>
+            <button class="tile placed" lang={langue} onclick={() => (placed = placed.filter((_, k) => k !== pos))}>{q.tokens![ti]}</button>
           {:else}
             <span class="muted small14">{t('quiz.ordre.consigne')}</span>
           {/each}
         </div>
         <div class="tiles">
           {#each q.tokens! as tok, i}
-            <button class="tile" lang="ro" disabled={placed.includes(i)} onclick={() => (placed = [...placed, i])}>{tok}</button>
+            <button class="tile" lang={langue} disabled={placed.includes(i)} onclick={() => (placed = [...placed, i])}>{tok}</button>
           {/each}
         </div>
       {:else if isText}
         <label class="field">
           <span class="muted small12">{t('quiz.saisie.taReponse')}</span>
-          <input bind:this={input} bind:value={typed} lang="ro" autocomplete="off" autocapitalize="off" spellcheck="false" {...{ autocorrect: 'off' }} />
+          <input bind:this={input} bind:value={typed} lang={langue} autocomplete="off" autocapitalize="off" spellcheck="false" {...{ autocorrect: 'off' }} />
         </label>
       {/if}
     {/if}
@@ -468,12 +472,12 @@
         {#if reste !== undefined}<PerteCoeur {reste} />{/if}
         {#if prot}<ProtectionMsg by={prot} />{/if}
         {#if verdict === 'faux' && given}
-          <div class="pair"><span class="muted small12">{q.kind === 'error-spot' ? t('gramSession.tuAsTouche') : t('quiz.saisie.taReponse')}</span><span lang="ro" class="strike">{given}</span></div>
+          <div class="pair"><span class="muted small12">{q.kind === 'error-spot' ? t('gramSession.tuAsTouche') : t('quiz.saisie.taReponse')}</span><span lang={langue} class="strike">{given}</span></div>
         {/if}
         <div class="pair expected">
           <span class="grow">
             <span class="muted small12">{q.kind === 'error-spot' ? t('gramSession.phraseCorrigee') : verdict === 'juste' ? t('quiz.correction.reponse') : t('quiz.correction.attendue')}</span>
-            <span lang="ro" class="bold">{q.kind === 'cloze' ? q.speak : q.answer}</span>
+            <span lang={langue} class="bold">{q.kind === 'cloze' ? q.speak : q.answer}</span>
           </span>
           {@render listen(q.speak, 44)}
         </div>

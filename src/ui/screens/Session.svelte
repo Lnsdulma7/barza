@@ -1,4 +1,8 @@
 <script lang="ts">
+  import { getTargetLang } from '../../engine/langs'
+  import { phrase } from '../../engine/phrases-langue'
+  // Langue apprise : attribut `lang` du texte appris (lecteurs d'écran, correcteur du clavier).
+  const langue = getTargetLang()
   import { t } from '../../i18n'
   import { formLabel, sens } from '../../i18n/helpers'
   import { getUiLang, tx } from '../../engine/langs'
@@ -189,7 +193,7 @@
     <div class="end-head">
       <Cigogne humeur={session.total === 0 ? 'endormie' : successRate >= 0.7 ? 'fiere' : 'encourage'} taille={104} />
       <div class="end-title">
-        <span lang="ro" class="ocre bold small14">{session.total === 0 ? 'Nimic azi' : successRate >= 0.7 ? 'Bravo, Léo!' : 'Bine, Léo!'}</span>
+        <span lang={langue} class="ocre bold small14">{session.total === 0 ? phrase('nimicAzi') : successRate >= 0.7 ? phrase('bravoLeo') : phrase('bineLeo')}</span>
         <h1>{session.total === 0 ? t('session.finTitre.rien') : t('session.finTitre.terminee')}</h1>
         {#if session.total}
           <span class="muted small14">{t('session.reussites', { n: session.firstTrySuccess, total: session.total })}</span>
@@ -204,7 +208,7 @@
       {#if failedWords.length}
         <div class="card errors">
           <span class="bold">{t('session.erreursARevoir', { n: failedWords.length })}</span>
-          <span lang="ro" class="muted small12">{failedWords.join(' · ')}</span>
+          <span lang={langue} class="muted small12">{failedWords.join(' · ')}</span>
           <span class="muted small12">{t('session.reviennent')}</span>
         </div>
       {/if}
@@ -245,7 +249,7 @@
       {#if !flipped}
         <div class="spacer"></div>
         {#if card.direction === 'rec'}
-          <span lang="ro" class="word">{item.text}</span>
+          <span lang={langue} class="word">{item.text}</span>
           {#if canSpeak()}
             <button class="listen" aria-label={t('commun.ecouter')} onclick={(e) => { e.stopPropagation(); speakTarget(item.text) }}>
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
@@ -262,7 +266,7 @@
         <!-- Verso (audit UX/UI 2026-12-16) : tout centré, de haut en bas ; haut-parleur à côté du mot. -->
         <div class="spacer"></div>
         <div class="answer">
-          <span lang="ro" class="word back">{item.text}</span>
+          <span lang={langue} class="word back">{item.text}</span>
           {#if canSpeak()}
             <button class="listen sm" aria-label={t('commun.ecouter')} onclick={() => speakTarget(item.text)}>
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
@@ -274,13 +278,13 @@
         <div class="line"></div>
         {#each item.examples.slice(0, 2) as ex}
           <div class="example">
-            <span lang="ro" class="ex-ro">{ex.text}</span>
+            <span lang={langue} class="ex-ro">{ex.text}</span>
             <span class="muted ex-fr">{ex.fr}</span>
           </div>
         {/each}
-        {#if formsLine(item)}<div lang="ro" class="muted small12 left">{formsLine(item)}</div>{/if}
+        {#if formsLine(item)}<div lang={langue} class="muted small12 left">{formsLine(item)}</div>{/if}
         {#if item.alt?.length}
-          <div class="muted small12 left">{t('session.onDitAussi')} {#each item.alt as a, i}{i ? ' · ' : ''}<b lang="ro">{a.text}</b>{/each}</div>
+          <div class="muted small12 left">{t('session.onDitAussi')} {#each item.alt as a, i}{i ? ' · ' : ''}<b lang={langue}>{a.text}</b>{/each}</div>
         {/if}
         {#if item.region}
           <div class="md"><span class="md-badge">MD</span><span class="small12">{tx(item.region.note)}</span></div>
