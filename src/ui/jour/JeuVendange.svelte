@@ -19,6 +19,7 @@
   import { jeuIcon } from '../minijeu/assets'
   const TEINTE = { p: 'none', r: 'hue-rotate(38deg) saturate(1.15)', g: 'hue-rotate(125deg) saturate(1.1)' } as const
   import { useMiniMusic } from '../miniMusic'
+  import { eclatVerdict } from '../fx/verdict'
 
   let { rounds, onend, onquit }: {
     rounds: VendangeRound[]
@@ -125,7 +126,7 @@
   </div>
 
   {#if done}
-    <div class="feedback {title?.tone ?? 'juste'}" role="status">
+    <div class="feedback {title?.tone ?? 'juste'}" role="status" use:eclatVerdict>
       <span class="v-title" lang={title?.lang}>{title?.text}</span>
       <span class="small13 muted">{t('jeuVendange.panierPlein', { n: rounds.length })}</span>
       <button class="btn block big-btn" onclick={finish}>{t('jeuVendange.continuer')}</button>

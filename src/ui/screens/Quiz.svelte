@@ -55,6 +55,7 @@
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import { heartsLive } from '../coeurs/store'
   import { savePaused, takePaused } from '../coeurs/paused'
+  import { eclatVerdict } from '../fx/verdict'
 
   const LETTERS = ['ă', 'â', 'î', 'ș', 'ț']
 
@@ -506,7 +507,7 @@
 
     {#if verdict}
       <!-- S2 · Correction -->
-      <div class="feedback {title?.tone ?? verdict}" role="status">
+      <div class="feedback {title?.tone ?? verdict}" role="status" use:eclatVerdict>
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
         {#if timedOut}<span class="small14">{t('objetsMoteur.tempsEcoule')}</span>{/if}
         {#if reste !== undefined}<PerteCoeur {reste} />{/if}

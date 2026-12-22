@@ -14,6 +14,7 @@
   import Cigogne from '../Cigogne.svelte'
   import Stepper from './Stepper.svelte'
   import { useMiniMusic } from '../miniMusic'
+  import { eclatVerdict } from '../fx/verdict'
 
   let { rounds, onend, onquit }: {
     rounds: TrousRound[]
@@ -87,7 +88,7 @@
     </div>
 
     {#if solved}
-      <div class="feedback {title?.tone ?? 'juste'}" role="status">
+      <div class="feedback {title?.tone ?? 'juste'}" role="status" use:eclatVerdict>
         <span class="v-title" lang={title?.lang}>{title?.text}</span>
         <span class="small13 muted">{r.fr}</span>
         <button class="btn block big-btn" onclick={next}>{t('jeuTrous.continuer')}</button>

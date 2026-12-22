@@ -22,6 +22,7 @@
   import Fin from './Fin.svelte'
   import InfoPage from './InfoPage.svelte'
   import Revue from './Revue.svelte'
+  import { eclatVerdict } from '../fx/verdict'
 
   let { id }: { id: string } = $props()
   const conv = conversationById(id)
@@ -300,7 +301,7 @@
     {/if}
 
     {#if verdict}
-      <div class="feedback" class:presque={verdict.quality === 'presque'} class:faux={verdict.quality === 'faux'} role="status">
+      <div class="feedback" class:presque={verdict.quality === 'presque'} class:faux={verdict.quality === 'faux'} role="status" use:eclatVerdict>
         <span class="v-title">{titleVerdict}</span>
         {#if verdict.fix}<div class="explain fixline" lang="ro">{verdict.fix}</div>{/if}
         <p>{verdict.note ?? t('conversation.accents')}</p>
