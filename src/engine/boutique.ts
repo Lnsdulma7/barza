@@ -5,6 +5,7 @@
 
 import { BULLES, CADRES, CONFETTIS, CRIS_BOUTIQUE, TENUES, THEME_VARA } from '../ui/cosmetiques'
 import { lazyFields, msg } from '../i18n/lazy'
+import { BOOT_TARGET_LANG } from './langs'
 
 export const CADRE_COULEURS = { brode: ['#EF6A5C', '#E9B872', '#17120F'], dore: ['#E9B872', '#f6d38a', '#17120F'], vigne: ['#3A6446', '#A9DDB0', '#17120F'] }
 export const BULLE_COULEURS = { papier: ['#f6eee4', '#d9ccb8', '#24160f'], brodee: ['#2D2420', '#EF6A5C', '#F6EEE4'], bois: ['#6e452c', '#E9B872', '#F6EEE4'] }
@@ -31,6 +32,8 @@ export interface Objet {
   icone?: string
   nuancier?: string[]
   lang?: 'ro'
+  /** Objet d'un seul monde (absent = tous les mondes). */
+  monde?: 'en'
 }
 
 /** Objet de la boutique dont le nom et la description sont lus dans le catalogue (`catalogue.<clé>.nom`). */
@@ -38,7 +41,7 @@ const std = (base: Omit<Objet, 'nom' | 'desc'>, cle: string): Objet => lazyField
 /** Objet dont le nom et la description viennent d'une autre table lazy (cosmétiques). */
 const from = (base: Omit<Objet, 'nom' | 'desc'>, nom: () => string, desc: () => string): Objet => lazyFields(base, { nom, desc }) as Objet
 
-export const CATALOGUE: Objet[] = [
+const CATALOGUE_TOUS: Objet[] = [
   std({ id: 'acc:chapeau', rayon: 'cigogne', slot: 'accessoire', value: 'chapeau', prix: 350, icone: 'chapeau' }, 'accChapeau'),
   std({ id: 'acc:lunettes', rayon: 'cigogne', slot: 'accessoire', value: 'lunettes', prix: 350, icone: 'lunettes' }, 'accLunettes'),
   std({ id: 'acc:ghiocel', rayon: 'cigogne', slot: 'accessoire', value: 'ghiocel', prix: 350, icone: 'ghiocel' }, 'accGhiocel'),
@@ -66,7 +69,17 @@ export const CATALOGUE: Objet[] = [
   ...(['brode', 'dore', 'vigne'] as const).map((c): Objet => from({ id: `cadre:${c}`, rayon: 'cadre', slot: 'cadre', value: c, prix: 300, nuancier: CADRE_COULEURS[c] }, () => CADRES[c].nom, () => CADRES[c].desc)),
   ...(['papier', 'brodee', 'bois'] as const).map((b): Objet => from({ id: `bulle:${b}`, rayon: 'bulle', slot: 'bulle', value: b, prix: 250, nuancier: BULLE_COULEURS[b] }, () => BULLES[b].nom, () => `${BULLES[b].desc} ${msg('catalogue.suffixeBulle')}`)),
   std({ id: 'gel', rayon: 'utile', value: 'gel', prix: 300, icone: 'gel' }, 'gel'),
+  // Monde britannique : les six accessoires de Barza.
+  std({ id: 'acc:casquette', rayon: 'cigogne', slot: 'accessoire', value: 'casquette', prix: 350, icone: 'casquette', monde: 'en' }, 'accCasquette'),
+  std({ id: 'acc:bonnet', rayon: 'cigogne', slot: 'accessoire', value: 'bonnet', prix: 350, icone: 'bonnet', monde: 'en' }, 'accBonnet'),
+  std({ id: 'acc:houx', rayon: 'cigogne', slot: 'accessoire', value: 'houx', prix: 350, icone: 'houx', monde: 'en' }, 'accHoux'),
+  std({ id: 'acc:chene', rayon: 'cigogne', slot: 'accessoire', value: 'chene', prix: 350, icone: 'chene', monde: 'en' }, 'accChene'),
+  std({ id: 'acc:tasse', rayon: 'cigogne', slot: 'accessoire', value: 'tasse', prix: 350, icone: 'tasse', monde: 'en' }, 'accTasse'),
+  std({ id: 'acc:marron', rayon: 'cigogne', slot: 'accessoire', value: 'marron', prix: 350, icone: 'marron', monde: 'en' }, 'accMarron'),
 ]
+
+/** Catalogue du monde actif : les objets des autres mondes n'y sont pas. */
+export const CATALOGUE: Objet[] = CATALOGUE_TOUS.filter((o) => !o.monde || o.monde === BOOT_TARGET_LANG)
 
 export const BY_ID = new Map(CATALOGUE.map((o) => [o.id, o]))
 
