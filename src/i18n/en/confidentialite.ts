@@ -8,5 +8,6 @@ export const confidentialite = {
   locale: { titre: 'On your phone', texte: 'Your progress, your cards and your settings stay on your device. No account, no ads, no tracking of how you use the app.' },
   guide: { titre: 'Conversation with answers to choose', texte: 'It works offline. Nothing is sent anywhere.' },
   libre: { titre: 'Free conversation', texte: 'So that {nom} can answer what you write, your messages are sent to an AI (Claude, by Anthropic). Your first name and your other data are not sent. You can turn this option off at any time in Settings.' },
-  test: { titre: 'Test version', texte: 'For now, the AI is simulated on your phone: nothing is sent.' },
+  voix: { titre: 'Dictation (Android app)', texte: 'When you dictate, your voice is sent to your phone’s speech recognition service (usually Google’s), which may process it on its servers. Storklang does not keep the recording. You can always type instead.' },
+  test: { titre: 'Test version', texte: 'For now, the AI is simulated on your phone: your written messages are not sent anywhere.' },
 }

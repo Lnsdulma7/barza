@@ -20,6 +20,10 @@
   <p>{t('confidentialite.libre.texte', { nom })}</p>
 </div>
 <div class="card">
+  <h2>{t('confidentialite.voix.titre')}</h2>
+  <p>{t('confidentialite.voix.texte')}</p>
+</div>
+<div class="card">
   <h2>{t('confidentialite.test.titre')}</h2>
   <p>{t('confidentialite.test.texte')}</p>
 </div>

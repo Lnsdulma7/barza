@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.127.0 — 2026-12-22
+
+Storklang v8 : dictée dans la conversation libre (app Android seulement).
+
+- Bouton micro à côté du champ : le texte reconnu (roumain) remplit le champ, on relit et on corrige avant d'envoyer
+- Visible seulement dans l'app Android, jamais dans le navigateur (la dictée du navigateur peut envoyer l'audio à un tiers)
+- Plugin `@capacitor-community/speech-recognition` 8.0.0 (gratuit, MIT) ; permission micro demandée au premier usage
+- Page Confidentialité : paragraphe sur la dictée. À tester sur un téléphone avec l'APK de test (voix roumaine, refus du micro)
+- iPhone : pas encore (il faudra la description d'usage de la reconnaissance vocale dans `Info.plist`)
+
 ## 0.126.0 — 2026-12-22
 
 Storklang v8 : page Confidentialité.

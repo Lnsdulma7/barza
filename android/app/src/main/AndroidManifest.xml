@@ -39,8 +39,14 @@
     <!-- Permissions -->
 
     <uses-permission android:name="android.permission.INTERNET" />
-    <!-- Micro : seulement pour « s'enregistrer » dans Lire et parler / Parler (shadowing local, rien n'est envoyé). -->
+    <!-- Micro : « s'enregistrer » (shadowing local, rien n'est envoyé) et dictée de la conversation libre (service de reconnaissance du téléphone). -->
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
     <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
     <!-- Pas de POST_NOTIFICATIONS : les rappels de la PWA (service worker) n'existent pas dans l'app Android. -->
+    <!-- Android 11+ : voir le service de reconnaissance vocale du téléphone (dictée). -->
+    <queries>
+        <intent>
+            <action android:name="android.speech.RecognitionService" />
+        </intent>
+    </queries>
 </manifest>

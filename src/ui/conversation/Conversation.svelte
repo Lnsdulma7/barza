@@ -14,6 +14,7 @@
   import { go } from '../router.svelte'
   import { allySprite, speakAlly } from '../voyage/assets'
   import { canSpeak } from '../speech'
+  import { canDictate, startDictation, type Dictation, type DictationError } from '../../platform/dictee'
   import { feedback } from '../sfx'
   import { reducedMotion } from '../fx/confetti'
   import SonIcone from '../SonIcone.svelte'
@@ -43,6 +44,11 @@
   let thinking = $state(false)
   let error = $state('')
   let draft = $state('')
+  let dictable = $state(false)
+  let mic = $state<'idle' | 'starting' | 'listening'>('idle')
+  let listening = $derived(mic === 'listening')
+  let dictation: Dictation | null = null
+  let destroyed = false
   let rects = $state<DOMRect[]>([])
   let finSeen = $state(false)
   let options = $state<ConvChoice[]>([])
@@ -59,13 +65,35 @@
     if (!conv) return
     try { prefs = await loadConvPrefs() } catch { prefs = { progress: {}, usage: undefined, consent: undefined, sim: false } as ConvPrefs }
     if (ctl.signal.aborted) return
+    void canDictate().then((ok) => { dictable = ok })
     const m: ConvMode = chooseMode({ aiAvailable: prefs.sim && prefs.consent !== false, consent: prefs.consent === true, online: navigator.onLine, usage: prefs.usage, day })
     if (m.mode === 'consent') phase = 'consent'
     else if (m.mode === 'guide' && m.why === 'offline') phase = 'reseau'
     else if (m.mode === 'guide' && m.why === 'quota') phase = 'plafond'
     else begin(m.mode === 'ia' ? 'ia' : 'guide')
   })
-  onDestroy(() => ctl.abort())
+  onDestroy(() => { destroyed = true; ctl.abort(); dictation?.stop(false) })
+
+  /** Micro : le texte reconnu remplit le champ, qu'on relit et corrige avant d'envoyer. */
+  async function toggleMic() {
+    if (mic === 'starting') return
+    if (mic === 'listening') { dictation?.stop(); return }
+    error = ''
+    mic = 'starting'
+    const before = draft.trim()
+    try {
+      const d = await startDictation(
+        (text) => { draft = before ? `${before} ${text}` : text },
+        (why) => { mic = 'idle'; dictation = null; if (why === 'rien') error = t('conversation.micRien') },
+      )
+      if (destroyed) { d.stop(false); return }
+      dictation = d
+      if (mic === 'starting') mic = 'listening'
+    } catch (e) {
+      mic = 'idle'
+      error = (e as DictationError) === 'refuse' ? t('conversation.micRefuse') : t('conversation.micErreur')
+    }
+  }
 
   function quit() { go('lire') }
 
@@ -143,6 +171,7 @@
     e.preventDefault()
     const text = draft.trim()
     if (busy || !text) return
+    dictation?.stop(false)
     busy = true
     error = ''
     draft = ''
@@ -182,6 +211,9 @@
     hearing = true
     Promise.resolve(speakAlly(conv!.ally, ro)).finally(() => (hearing = false))
   }
+
+  // Le champ disparaît (verdict, fin) : on coupe le micro.
+  $effect(() => { if (!(phase === 'jeu' && !verdict)) dictation?.stop(false) })
 
   let mood = $derived<'content' | 'parle' | 'surpris' | 'pensif'>(thinking ? 'pensif' : verdict?.quality === 'presque' || verdict?.quality === 'faux' ? 'surpris' : 'content')
   let titleVerdict = $derived(verdict?.quality === 'faux' ? t('conversation.faux') : t('conversation.presque'))
@@ -249,7 +281,16 @@
           {/each}
         {:else}
           <form class="field" onsubmit={send}>
-            <input bind:value={draft} lang="ro" placeholder={t('conversation.ecris')} aria-label={t('conversation.ecris')} autocomplete="off" autocapitalize="sentences" autocorrect="off" spellcheck="false" disabled={busy} />
+            <input bind:value={draft} lang="ro" readonly={listening} placeholder={listening ? t('conversation.micEcoute') : t('conversation.ecris')} aria-label={t('conversation.ecris')} autocomplete="off" autocapitalize="sentences" autocorrect="off" spellcheck="false" disabled={busy} />
+            {#if dictable}
+              <button type="button" class="mic" class:on={listening} aria-pressed={listening} aria-label={t('conversation.micDicter')} disabled={busy || mic === 'starting'} onclick={toggleMic}>
+                {#if listening}
+                  <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="6.5" width="11" height="11" rx="2.5" fill="currentColor" /></svg>
+                {:else}
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="2.5" width="6" height="12" rx="3" fill="currentColor" stroke="none"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3.5M8.5 21.5h7"/></svg>
+                {/if}
+              </button>
+            {/if}
             <button class="send" aria-label={t('conversation.envoyer')} disabled={busy || !draft.trim()}>
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg>
             </button>
@@ -301,6 +342,9 @@
   .err { margin: 0; font-size: 14px; color: var(--accent); }
   .field { display: flex; align-items: center; gap: 8px; height: 58px; background: var(--surface); border: 1px solid var(--card-line, var(--surface-2)); border-radius: 999px; padding: 0 7px 0 20px; }
   .field input { flex: 1; min-width: 0; border: 0; background: none; font: inherit; font-size: 17px; font-weight: 500; color: var(--text); outline: none; }
+  .mic { width: 44px; height: 44px; flex: none; border: 0; border-radius: 50%; background: var(--surface-2); color: var(--text-2); display: grid; place-items: center; cursor: pointer; }
+  .mic:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+  .mic.on { background: var(--accent-btn); color: #fff; }
   .send { width: 44px; height: 44px; flex: none; border: 0; border-radius: 50%; background: var(--accent-btn); color: #fff; display: grid; place-items: center; cursor: pointer; }
   .send:disabled { background: var(--surface-2); color: var(--text-2); cursor: default; }
   .fixline { font-size: 21px; font-weight: 700; padding: 13px 16px; }
