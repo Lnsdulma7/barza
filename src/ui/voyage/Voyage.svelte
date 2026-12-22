@@ -226,7 +226,7 @@
     background: var(--c); color: #fff; border-radius: 18px; padding: 12px 14px 12px 16px; overflow: hidden; }
   .band::after { content: ''; position: absolute; right: 0; top: 0; border-style: solid; border-color: transparent; border-width: 0 18px 18px 0; border-right-color: var(--bg); }
   .bt { display: flex; flex-direction: column; line-height: 1.15; min-width: 0; }
-  .et { font-size: 12.5px; font-weight: 600; opacity: .92; }
+  .et { font-size: 12.5px; font-weight: 600; opacity: .92; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .bt b { font-family: var(--font-title); font-size: 26px; font-weight: 700; }
   .pill { min-height: 44px; padding: 0 16px; font-size: 14px; flex: none; color: #fff; box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.7); text-decoration: none; }
   .bl { display: flex; gap: 6px; align-items: center; font-size: 12px; font-weight: 600; line-height: 1.25; text-align: right; }

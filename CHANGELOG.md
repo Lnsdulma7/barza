@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.148.0 — 2026-12-22
+
+Storklang v9 : retouches du monde anglais.
+
+- Pages de défi d'allié après la session : Nan Peggy, Dev, Olly et Rosie parlent anglais (la Bunica et ses amis restent pour le roumain)
+- Carnet du profil : l'icône est Nan Peggy en anglais
+- Voyage : le sous-titre de l'étape est tronqué proprement au lieu de passer sous le premier nœud
+
 ## 0.147.0 — 2026-12-22
 
 Storklang v9 : le monde anglais est branché au voyage.

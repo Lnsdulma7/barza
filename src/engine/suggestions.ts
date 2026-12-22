@@ -2,6 +2,8 @@
 // (grammaire, conjugaison, quiz, oral), d'après les faiblesses des 7 derniers jours. 3 pages par jour au plus, une par catégorie,
 // « Plus tard » arrête les suggestions pour la journée. Logique pure, testée dans tests/suggestions.test.ts.
 import { lazyFields, msg } from '../i18n/lazy'
+import { BOOT_TARGET_LANG } from './langs'
+import type { AllyId } from './journey'
 export type SugCat = 'gram' | 'conj' | 'quiz' | 'oral'
 export const SUG_MAX = 3
 export const WINDOW_DAYS = 7
@@ -83,14 +85,36 @@ export function nextSuggestion(signals: Signal[], memory: SugMemory | undefined,
 }
 
 /** Un défi d'allié : l'allié, son nom et ses couleurs restent ici ; la catégorie, la réplique et le bouton sont lus dans le catalogue. */
-function defi<K extends SugCat>(cle: K, base: { ally: 'bunica' | 'nicu' | 'cumatra' | 'lilia'; name: string; couleur: [string, string] }) {
+function defi<K extends SugCat>(cle: K, base: { ally: AllyId; name: string; couleur: [string, string] }) {
   return lazyFields(base, { cat: () => msg(`rappelsMoteur.defi.${cle}.cat`), ro: () => msg(`rappelsMoteur.defi.${cle}.ro`), fr: () => msg(`rappelsMoteur.defi.${cle}.fr`), cta: () => msg(`rappelsMoteur.defi.${cle}.cta`) }) as typeof base & { cat: string; ro: string; fr: string; cta: string }
 }
 
 /** Les défis des 4 alliés (choisis par Léo : P3 « Défi d'allié »). */
-export const DEFI: Record<SugCat, { ally: 'bunica' | 'nicu' | 'cumatra' | 'lilia'; name: string; cat: string; ro: string; fr: string; cta: string; couleur: [string, string] }> = {
+export const DEFI_RO: Record<SugCat, { ally: AllyId; name: string; cat: string; ro: string; fr: string; cta: string; couleur: [string, string] }> = {
   gram: defi('gram', { ally: 'bunica', name: 'Bunica', couleur: ['#3f5fa8', '#5d7cc4'] }),
   conj: defi('conj', { ally: 'nicu', name: 'Nea Nicu', couleur: ['#c8433d', '#dc6a5c'] }),
   quiz: defi('quiz', { ally: 'cumatra', name: 'Tania', couleur: ['#b8701a', '#d9892c'] }),
   oral: defi('oral', { ally: 'lilia', name: 'Lilia', couleur: ['#4f7f8a', '#6a9aa4'] }),
 }
+
+const COULEURS: Record<SugCat, [string, string]> = { gram: ['#3f5fa8', '#5d7cc4'], conj: ['#c8433d', '#dc6a5c'], quiz: ['#b8701a', '#d9892c'], oral: ['#4f7f8a', '#6a9aa4'] }
+
+/** Défis du monde anglais : les alliés du voyage anglais, leurs répliques en anglais (le reste vient du catalogue). */
+const EN_LINES: Record<SugCat, { ally: AllyId; name: string; ro: string; fr: string }> = {
+  gram: { ally: 'peggy', name: 'Nan Peggy', ro: 'Love, whose coat is this?', fr: 'Mon petit, à qui est ce manteau ?' },
+  conj: { ally: 'dev', name: 'Dev', ro: 'What were you doing yesterday at this time?', fr: 'Que faisais-tu hier à cette heure-ci ?' },
+  quiz: { ally: 'olly', name: 'Olly', ro: 'Come on, ten questions, quick!', fr: 'Allez, dix questions, vite !' },
+  oral: { ally: 'rosie', name: 'Rosie', ro: 'Listen carefully and say it out loud!', fr: 'Écoute bien et répète à voix haute !' },
+}
+export const DEFI_EN = Object.fromEntries(
+  (Object.keys(EN_LINES) as SugCat[]).map((k) => [
+    k,
+    lazyFields(
+      { ally: EN_LINES[k].ally, name: EN_LINES[k].name, ro: EN_LINES[k].ro, fr: EN_LINES[k].fr, couleur: COULEURS[k] },
+      { cat: () => msg(`rappelsMoteur.defi.${k}.cat`), cta: () => msg(`rappelsMoteur.defi.${k}.cta`) },
+    ),
+  ]),
+) as typeof DEFI_RO
+
+/** Défis du monde actif (roumain ou anglais). */
+export const DEFI = BOOT_TARGET_LANG === 'en' ? DEFI_EN : DEFI_RO
