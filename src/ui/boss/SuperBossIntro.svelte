@@ -1,8 +1,8 @@
 <script lang="ts">
   import { t } from '../../i18n'
   import { tx } from '../../engine/langs'
-  // Intro d'un super boss de ville (v0.19) : il garde la sortie de la ville. 15 questions mélangées (tous les mots,
-  // tous les types), 12 coups au but, 3 erreurs au plus, une erreur = un cœur. Le vaincre ouvre la ville suivante.
+  // Intro d'un super boss de ville (v0.19) : il garde la sortie de la ville. jusqu'à 20 questions mélangées (tous les mots,
+  // tous les types) ; 3 écus puis 7 vies à faire tomber ; une erreur = un cœur, défaite à 0 cœur. Le vaincre ouvre la ville suivante.
   import { liveQuery } from 'dexie'
   import { db } from '../../db/db'
   import { STAGES } from '../../db/journey-data'

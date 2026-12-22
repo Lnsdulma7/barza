@@ -55,7 +55,8 @@ export function ecuSvg(half?: 'g' | 'd'): string {
     body += `<polygon points="${f.pts.map((p) => p.join(',')).join(' ')}" fill="url(#${id}f${i})" stroke="${ramp(f.metal, f.t - 0.32)}" stroke-width=".35" stroke-linejoin="round"/>`
   })
   const rivets = RIVETS.map(([x, y]) => `<circle cx="${x}" cy="${y}" r="1.7" fill="${ramp(ACIER, 0.25)}"/><circle cx="${x - 0.45}" cy="${y - 0.5}" r="1.05" fill="${ramp(ACIER, 0.95)}"/>`).join('')
-  const cut = half === 'g' ? 'clip-path="inset(0 50% 0 0)"' : half === 'd' ? 'clip-path="inset(0 0 0 50%)"' : ''
+  if (half) defs += `<clipPath id="${id}m"><rect x="${half === 'g' ? -2 : 23}" y="-2" width="25" height="56"/></clipPath>`
+  const cut = half ? `clip-path="url(#${id}m)"` : ''
   return `<svg viewBox="-2 -2 50 56" aria-hidden="true" focusable="false"><defs>${defs}</defs>`
     + `<g ${cut}><g clip-path="url(#${id}c)">${body}</g>${rivets}`
     + `<path d="${CONTOUR}" fill="url(#${id}h)"/>`

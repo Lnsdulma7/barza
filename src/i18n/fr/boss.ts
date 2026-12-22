@@ -82,6 +82,6 @@ export const bossVie = {
   aria: 'Vie de {nom} : {n} sur {total}, écus compris',
   ariaVulnerable: 'Vie de {nom} : {n} sur {total}, plus d’écu, vulnérable',
   brise: { one: 'Écu brisé · {n} restant', other: 'Écu brisé · {n} restants' },
-  tombes: 'Écus tombés : le boss est vulnérable, chaque réponse juste ou presque juste lui retire une vie.',
-  vibre: 'Presque juste : l’écu vibre mais tient. Il faut une réponse parfaite pour le briser.',
+  tombes: 'Plus d’écu : le boss est vulnérable.',
+  vibre: 'L’écu vibre mais tient. Il faut une réponse parfaite pour le briser.',
 } as const

@@ -1,5 +1,5 @@
 // Boss d'Apprendre de conjugaison par temps (quête, lot 21) : même combat que le boss des irréguliers
-// (20 formes à taper, 3 erreurs au plus, une erreur = un cœur), mais sur un temps et des verbes précis.
+// (jusqu'à 20 formes à taper, écus et vies comme les autres boss, une erreur = un cœur), mais sur un temps et des verbes précis.
 import type { TenseId } from './conj'
 import type { VerbItem } from './content-types'
 import { lazyWith, msg } from '../i18n/lazy'

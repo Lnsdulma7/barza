@@ -571,7 +571,6 @@
 {/if}
 
 <style>
-  .accent-t { color: var(--accent); }
   .ghost-l:empty { display: none; }
   .ghost-l { display: flex; }
   .meta-l { display: flex; flex-direction: column; gap: 4px; }

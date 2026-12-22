@@ -81,6 +81,6 @@ export const bossVie = {
   aria: 'Health of {nom}: {n} of {total}, plates included',
   ariaVulnerable: 'Health of {nom}: {n} of {total}, no plates left, vulnerable',
   brise: { one: 'Plate broken · {n} left', other: 'Plate broken · {n} left' },
-  tombes: 'Plates down: the boss is vulnerable, every correct or almost correct answer takes a life.',
-  vibre: 'Almost correct: the plate rattles but holds. Only a perfect answer breaks it.',
+  tombes: 'No plates left: the boss is vulnerable.',
+  vibre: 'The plate rattles but holds. Only a perfect answer breaks it.',
 } as const

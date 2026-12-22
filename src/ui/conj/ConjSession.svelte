@@ -212,7 +212,7 @@
   let waiting = $derived(mode === 'tableau' ? !cellVerdicts : mode === 'sprint' ? answered === 0 : !verdict)
   $effect(() => {
     // En plein combat de boss, 0 cœur = combat perdu : la fenêtre ne s'ouvre qu'avant la première question.
-    if (!loading && !finished && waiting && $heartsLive && $heartsLive.count <= 0 && !gate && (mode !== 'boss' || boss.asked === 0)) {
+    if (!loading && !finished && waiting && $heartsLive && $heartsLive.count <= 0 && !gate && (mode !== 'boss' || answered === 0)) {
       gate = true
       if (mode === 'sprint') clearInterval(timer)
     }
@@ -841,7 +841,6 @@
   .loot { display: flex; gap: 12px; align-items: center; color: var(--text); text-decoration: none; }
   .loot img { image-rendering: pixelated; }
   .grow-t { flex: 1; display: flex; flex-direction: column; gap: 2px; }
-  .accent-t { color: var(--accent); }
   .choice{ width: 100%; min-height: 56px; text-align: left; padding: 12px 16px; background: transparent; color: var(--text); border: 1px solid var(--chip-line); border-radius: 20px; font-size: 16px; font-weight: 600; cursor: pointer; box-shadow: none; }
   .choice.sel{ background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 55%, transparent); }
   .static { cursor: default; }

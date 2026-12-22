@@ -2,7 +2,7 @@
   // Carte du boss en combat : portrait, nom, barre de vie, et trois écus d'acier au bout de la barre (choix de Léo,
   // 2026-12-22, « La barre blindée »). L'écu du bout se brise en premier (réponse juste) ; « presque juste » le fait
   // vibrer sans le briser ; écus tombés, le boss est vulnérable et la barre s'éclaire. Règle : engine/boss-fight.ts.
-  import { untrack } from 'svelte'
+  import { onDestroy, untrack } from 'svelte'
   import { t } from '../../i18n'
   import { BOSS_LIFE, BOSS_SHIELDS, BOSS_TOTAL, bossRemaining, isVulnerable, type BossFight, type BossHit } from '../../engine/boss-fight'
   import { reducedMotion } from '../fx/confetti'
@@ -33,17 +33,22 @@
       if (reducedMotion()) return
       for (let k = now; k < before; k++) {
         breaking[k] = true
-        setTimeout(() => (breaking[k] = false), BREAK_MS)
+        timers.add(setTimeout(() => (breaking[k] = false), BREAK_MS))
       }
     } else if (now > before) breaking = SLOTS.map(() => false)
   })
+  const timers = new Set<ReturnType<typeof setTimeout>>()
+  onDestroy(() => timers.forEach(clearTimeout))
 
   $effect(() => {
     if (hit?.kind !== 'ecu-vibre' || reducedMotion()) return
     const k = untrack(() => fight.shields) - 1
     buzzing = k
     const id = setTimeout(() => (buzzing = -1), 600)
-    return () => clearTimeout(id)
+    return () => {
+      clearTimeout(id)
+      buzzing = -1
+    }
   })
 
   let message = $derived.by(() => {
@@ -79,7 +84,7 @@
     </div>
   </div>
 </div>
-<p class="msg small12" role="status" aria-live="polite">{message}</p>
+<p class="msg" role="status" aria-live="polite">{message}</p>
 
 <style>
   .bosscard { display: flex; gap: 12px; align-items: center; padding: 10px 12px; position: relative; overflow: visible; }
@@ -95,13 +100,13 @@
   .slot { position: absolute; top: 0; height: 34px; display: flex; align-items: center; justify-content: center; }
   .ecu, .half { position: absolute; inset: 0; display: block; filter: drop-shadow(0 2px 2px rgba(0, 0, 0, .5)); }
   .ecu :global(svg), .half :global(svg) { width: 100%; height: 100%; display: block; }
-  .ecu.buzz { animation: buzz .55s; filter: drop-shadow(0 0 5px #ffd488) brightness(1.2); }
+  .ecu.buzz { animation: buzz .55s; filter: drop-shadow(0 0 5px #ffd488) brightness(1.08); }
   .half.g { animation: fly-g .8s cubic-bezier(.3, .6, .5, 1) forwards; }
   .half.d { animation: fly-d .8s cubic-bezier(.3, .6, .5, 1) forwards; }
-  .ring { position: absolute; left: 50%; top: 50%; width: 14px; height: 14px; margin: -7px 0 0 -7px; border: 2px solid #e9f3ff; border-radius: 50%; animation: ring .45s ease-out forwards; }
+  .ring { position: absolute; left: 50%; top: 50%; width: 14px; height: 14px; margin: -7px 0 0 -7px; border: 2px solid #f4f9ff; border-radius: 50%; animation: ring .45s ease-out forwards; }
   .spark { position: absolute; left: 50%; top: 50%; width: 3px; height: 9px; margin: -4px 0 0 -1px; border-radius: 2px; background: #fff; box-shadow: 0 0 5px #cfe6ff; transform: rotate(var(--a)) translateY(0); animation: spark .55s ease-out forwards; }
   /* Deux lignes réservées : le message apparaît sans faire sauter la question. */
-  .msg { min-height: 2.7em; margin: 0; text-align: center; color: var(--text-2); line-height: 1.35; }
+  .msg { min-height: 2.7em; margin: 4px 0 0; font-size: 13px; text-align: center; color: var(--text-2); line-height: 1.35; }
   @keyframes buzz {
     0%, 100% { transform: translate(0, 0); }
     10% { transform: translate(-3px, 1px) rotate(-3deg); }
@@ -112,8 +117,8 @@
     70% { transform: translate(2px, 0); }
     85% { transform: translate(-1px, 0); }
   }
-  @keyframes fly-g { to { transform: translate(-16px, 22px) rotate(-38deg); opacity: 0; } }
-  @keyframes fly-d { to { transform: translate(16px, 22px) rotate(38deg); opacity: 0; } }
-  @keyframes ring { to { transform: scale(3.2); opacity: 0; } }
+  @keyframes fly-g { to { transform: translate(-12px, 14px) rotate(-30deg); opacity: 0; } }
+  @keyframes fly-d { to { transform: translate(12px, 14px) rotate(30deg); opacity: 0; } }
+  @keyframes ring { to { transform: scale(2.2); opacity: 0; } }
   @keyframes spark { to { transform: rotate(var(--a)) translateY(-26px); opacity: 0; } }
 </style>

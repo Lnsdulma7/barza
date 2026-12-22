@@ -63,7 +63,7 @@ export const gramTheme = {
   acquises: { one: '{n} leçon acquise sur {total}', other: '{n} leçons acquises sur {total}' },
   etats: { nouvelle: 'Nouvelle', encours: 'En cours', acquise: 'Acquise', arevoir: 'À revoir' },
   boss: 'Boss : {nom}',
-  bossSous: 'Étape {etape} · 15 questions mélangées',
+  bossSous: 'Étape {etape} · Jusqu’à 20 questions mélangées',
   ouvert: 'ouvert',
   bossTheme: 'Boss du thème',
   bossBientot: 'Arrivera avec les leçons de ce thème',
