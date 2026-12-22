@@ -129,3 +129,15 @@ describe('cas limites des garde-fous', () => {
     expect(r.warnings.map((e) => e.message).join()).toMatch(/salutt/)
   })
 })
+
+describe('phrases pour le correcteur de grammaire', () => {
+  it('ne garde que les vraies phrases des packs non roumains', async () => {
+    const { grammarSegments } = await import('../scripts/content-quality.ts')
+    const en = JSON.parse(readFileSync('content/packs/en.core.a1.salutations.json', 'utf8'))
+    const ro = JSON.parse(readFileSync('content/packs/core.b1.famille-quotidien.json', 'utf8'))
+    const segs = grammarSegments([en, ro])
+    expect(segs.length).toBeGreaterThan(50)
+    expect(segs.every((s) => s.id.startsWith('en.'))).toBe(true)
+    expect(segs.every((s) => s.text.split(/\s+/).length >= 3)).toBe(true)
+  })
+})

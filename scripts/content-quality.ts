@@ -100,12 +100,12 @@ const TYPO: Partial<Record<LangCode, TypoRule[]>> = {
 }
 
 type Kind = 'learned' | 'source'
-interface Found { path: string; lang: LangCode; kind: Kind; text: string; sentence: boolean }
+export interface Found { path: string; lang: LangCode; kind: Kind; text: string; sentence: boolean }
 
 const isLang = (k: string): k is LangCode => (LANGS as readonly string[]).includes(k)
 
 /** Tous les textes d'un élément, avec leur langue : texte appris sous `text`, traductions et explications sous le code de langue. */
-function* texts(item: Record<string, unknown>, id: string, learned: LangCode): Generator<Found> {
+export function* texts(item: Record<string, unknown>, id: string, learned: LangCode): Generator<Found> {
   const walk = function* (v: unknown, path: string, inExercise: boolean): Generator<Found> {
     if (Array.isArray(v)) { for (const [i, x] of v.entries()) yield* walk(x, `${path}[${i}]`, inExercise); return }
     if (!v || typeof v !== 'object') return
@@ -194,4 +194,18 @@ export function qualityReport(packs: Pack[]): QualityReport {
     }
   }
   return { errors, warnings }
+}
+
+/** Phrases à soumettre à un correcteur de grammaire : lignes `id<TAB>langue<TAB>texte`. Seules les vraies phrases (3 mots ou plus) comptent. */
+export function grammarSegments(packs: Pack[]): { id: string; lang: LangCode; text: string }[] {
+  const out: { id: string; lang: LangCode; text: string }[] = []
+  // Les packs roumains sont écartés : leurs explications françaises citent du roumain, ce qui donne trop de faux positifs.
+  for (const pack of packs.filter((p) => p.lang !== 'ro'))
+    for (const item of pack.items)
+      for (const f of texts(item as unknown as Record<string, unknown>, item.id, pack.lang)) {
+        const plain = plainText(f.text, f.lang).replace(/\s+/g, ' ').trim()
+        if ((plain.match(WORD) ?? []).length < 3) continue
+        out.push({ id: `${pack.pack.id}\t${item.id}\t${f.path}`, lang: f.lang, text: plain })
+      }
+  return out
 }
