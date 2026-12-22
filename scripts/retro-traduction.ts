@@ -1,4 +1,4 @@
-// npm run check:retro -- <pack.json> : prépare l'aller-retour de traduction d'un pack non roumain.
+// npm run check:retro -- export|compare <pack.json> [dossier] : prépare l'aller-retour de traduction d'un pack non roumain.
 //   export  : écrit <dossier>/a-traduire.json (textes appris SEULS, sans leur traduction) pour un traducteur « à l'aveugle » ;
 //   compare : lit <dossier>/retraduit.json (id → traduction à l'aveugle) et écrit <dossier>/a-comparer.json
 //             (traduction du pack et retraduction côte à côte) pour un second relecteur qui juge les écarts de sens.

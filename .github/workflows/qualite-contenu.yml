@@ -4,7 +4,7 @@ name: Qualité du contenu (grammaire et fréquence)
 # Avertissements seulement : la sortie liste ce qu'un relecteur doit regarder, elle ne bloque pas la fusion.
 on:
   pull_request:
-    paths: ['content/**', 'scripts/content-quality.ts', 'scripts/check-frequence.py', 'tools/grammar/**']
+    paths: ['content/**', 'scripts/**', 'tools/grammar/**', 'package.json', '.github/workflows/qualite-contenu.yml']
   workflow_dispatch:
 
 permissions:
@@ -27,5 +27,5 @@ jobs:
           cache-dependency-path: tools/grammar/pom.xml
       - run: npm ci
       - run: npm run check:grammar
-      - run: pip install wordfreq
+      - run: pip install wordfreq==3.1.1
       - run: npm run check:frequence

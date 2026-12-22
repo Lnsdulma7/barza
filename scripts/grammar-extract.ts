@@ -4,9 +4,6 @@ import { join } from 'node:path'
 import { grammarSegments } from './content-quality.ts'
 import type { Pack } from '../src/engine/content-types.ts'
 
-const files = [
-  ...readdirSync('content/packs').filter((f) => f.endsWith('.json')).map((f) => join('content/packs', f)),
-  ...readdirSync('content/fetes').filter((f) => /^fete\..+\.json$/.test(f)).map((f) => join('content/fetes', f)),
-]
+const files = readdirSync('content/packs').filter((f) => f.endsWith('.json')).map((f) => join('content/packs', f)) // les fêtes sont en roumain : écartées
 const packs = files.map((f) => JSON.parse(readFileSync(f, 'utf8')) as Pack)
 for (const s of grammarSegments(packs)) console.log(`${s.id}\t${s.lang}\t${s.text.replace(/\t/g, ' ')}`)

@@ -5,7 +5,7 @@ Pour chaque mot ou expression d'un pack non roumain : sa fréquence (échelle Zi
 correspondre au niveau déclaré (un mot A1 doit être courant). Les mots rares dans les exemples d'un élément A1-A2 sont aussi
 signalés. Avertissements seulement : un mot de thème précis (une ville, un plat) est légitimement rare.
 """
-import json, re, sys
+import json, re, sys, os
 from pathlib import Path
 from wordfreq import zipf_frequency
 
@@ -16,6 +16,8 @@ WORD = re.compile(r"[^\W\d_]+(?:['’-][^\W\d_]+)*", re.U)
 
 def known_names(path: Path) -> set[str]:
     return {l.split('#')[0].strip().lower() for l in path.read_text(encoding='utf8').splitlines() if l.split('#')[0].strip()} if path.exists() else set()
+
+os.chdir(Path(__file__).resolve().parent.parent)
 
 warnings = []
 for f in sorted(Path('content/packs').glob('*.json')):
@@ -29,7 +31,7 @@ for f in sorted(Path('content/packs').glob('*.json')):
             continue
         level = item.get('level', 'A1')
         text = re.sub(r'\([^)]*\)', ' ', item['text']).strip()
-        floor = MIN_ZIPF.get(level)
+        floor = MIN_ZIPF.get(level) if len(text.split()) <= 2 else None  # une phrase longue combine mal les fréquences
         if floor and zipf_frequency(text, lang) < floor and text.lower() not in names:
             warnings.append(f"[{pack['pack']['id']}] {item['id']} : « {item['text']} » est rare ({zipf_frequency(text, lang):.1f}) pour le niveau {level}")
         lo = EXAMPLE_MIN.get(level)
@@ -40,5 +42,8 @@ for f in sorted(Path('content/packs').glob('*.json')):
 
 for w in warnings:
     print('⚠', w)
+if os.environ.get('GITHUB_STEP_SUMMARY'):
+    with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf8') as out:
+        out.write(f"### Fréquence des mots : {len(warnings)} avertissement(s)\n\n" + ''.join(f"- {w}\n" for w in warnings))
 print(f"→ {len(warnings)} avertissement(s) de fréquence")
 sys.exit(0)
