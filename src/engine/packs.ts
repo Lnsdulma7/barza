@@ -1,5 +1,6 @@
 // Packs de contenu → cartes de révision. Logique pure, testée dans tests/packs.test.ts.
 import type { ContentItem, Pack, PhraseItem, VocabItem } from './content-types'
+import { getTargetLang, type LangCode } from './langs'
 import { cardId, newCard, type StoredCard } from './srs'
 
 export type CardItem = VocabItem | PhraseItem
@@ -7,6 +8,14 @@ export type CardItem = VocabItem | PhraseItem
 /** Les éléments qui donnent des cartes de révision en v0.2 : vocabulaire et expressions. */
 export function isCardItem(item: ContentItem): item is CardItem {
   return (item.type === 'vocab' || item.type === 'phrase') && !item.deprecated
+}
+
+/**
+ * Les packs de la langue apprise (par défaut celle des réglages). Tout ce qui s'affiche ou se révise vient de ces
+ * packs-là : les packs d'une autre langue restent installés mais n'apparaissent ni dans les cartes, ni dans les quiz.
+ */
+export function packsOfLang(packs: Pack[], lang: LangCode = getTargetLang()): Pack[] {
+  return packs.filter((p) => p.lang === lang)
 }
 
 /** Compare deux versions semver simples (x.y.z). */

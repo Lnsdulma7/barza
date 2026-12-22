@@ -3,7 +3,7 @@
 import goalsFile from '../../content/cecr/objectifs-cecr.json'
 import { indexGrammar } from '../engine/grammar'
 import { verbsOf } from '../engine/conj'
-import { indexItems } from '../engine/packs'
+import { indexItems, packsOfLang } from '../engine/packs'
 import { newlyMet, toggleState, type CanDoGoal, type CanDoState } from '../engine/progress'
 import { db, DEFAULT_PROFILE, type BarzaDB } from './db'
 
@@ -18,11 +18,11 @@ export async function loadProgressContext(base: BarzaDB = db) {
     base.canDo.toArray(),
     base.profile.get('me'),
   ])
-  const items = indexItems(packs.map((p) => p.data), new Set(cards.map((c) => c.itemId)))
+  const items = indexItems(packsOfLang(packs.map((p) => p.data)), new Set(cards.map((c) => c.itemId)))
   return {
     items,
-    grammar: indexGrammar(packs.map((p) => p.data)),
-    verbs: new Map(verbsOf(packs.map((p) => p.data)).map((v) => [v.id, v])),
+    grammar: indexGrammar(packsOfLang(packs.map((p) => p.data))),
+    verbs: new Map(verbsOf(packsOfLang(packs.map((p) => p.data))).map((v) => [v.id, v])),
     liveItems: new Set(items.keys()),
     cards,
     log,
@@ -38,7 +38,7 @@ export type ProgressContext = Awaited<ReturnType<typeof loadProgressContext>>
 export async function syncCanDo(goals: CanDoGoal[] = CANDO_GOALS, now = new Date(), base: BarzaDB = db): Promise<string[]> {
   return base.transaction('rw', [base.canDo, base.cards, base.packs], async () => {
     const [packs, cards, rows] = await Promise.all([base.packs.toArray(), base.cards.toArray(), base.canDo.toArray()])
-    const ids = newlyMet(goals, new Map(rows.map((r) => [r.id, r])), indexItems(packs.map((p) => p.data), new Set(cards.map((c) => c.itemId))), cards, now)
+    const ids = newlyMet(goals, new Map(rows.map((r) => [r.id, r])), indexItems(packsOfLang(packs.map((p) => p.data)), new Set(cards.map((c) => c.itemId))), cards, now)
     if (ids.length) await base.canDo.bulkPut(ids.map((id) => ({ id, at: now, by: 'app' as const })))
     return ids
   })

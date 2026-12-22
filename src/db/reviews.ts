@@ -1,6 +1,7 @@
 // Opérations de révision sur la base locale. Chaque note est enregistrée tout de suite :
 // quitter une session ne perd rien.
 import type { Pack } from '../engine/content-types'
+import { getTargetLang } from '../engine/langs'
 import { cardsToCreate, compareSemver } from '../engine/packs'
 import { cardId, review, type Grade, type StoredCard } from '../engine/srs'
 import { makeScheduler, resetCard } from '../engine/srs'
@@ -22,7 +23,8 @@ export async function syncEmbeddedPacks(packs: Pack[], base: BarzaDB = db, now =
     }
     const all = await base.packs.toArray()
     const existing = new Set((await base.cards.toCollection().primaryKeys()) as string[])
-    for (const p of all) {
+    // Cartes créées seulement pour la langue apprise ; changer de langue relance cette synchronisation.
+    for (const p of all.filter((x) => x.data.lang === getTargetLang())) {
       const fresh = cardsToCreate(p.data, existing, now)
       fresh.forEach((c) => existing.add(c.id))
       created += fresh.length

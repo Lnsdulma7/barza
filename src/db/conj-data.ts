@@ -1,5 +1,6 @@
 // Conjugaisons côté base locale : contenu des packs installés, suivi `skills`, tentatives et journal d'erreurs.
 // Pas d'attente de `packsReady` : la requête reste suivie par liveQuery (voir cards-data.ts).
+import { packsOfLang } from '../engine/packs'
 import { chrono } from '../engine/chrono'
 import { attemptKind, choiceExercisesOf, conjSkillId, tableRating, verbsOf, type FormPrompt, type Slot, type TenseId } from '../engine/conj'
 import type { Verdict } from '../engine/quiz'
@@ -9,7 +10,7 @@ import { db, DEFAULT_SETTINGS, type BarzaDB } from './db'
 
 export async function loadConjContext(base: BarzaDB = db) {
   const [packs, skills] = await Promise.all([base.packs.toArray(), base.skills.where('kind').equals('conj').toArray()])
-  const data = packs.map((p) => p.data)
+  const data = packsOfLang(packs.map((p) => p.data))
   const verbs = verbsOf(data).sort((a, b) => a.inf.localeCompare(b.inf, 'ro'))
   return {
     verbs,

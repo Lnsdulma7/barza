@@ -3,7 +3,8 @@ import { describe, expect, it } from 'vitest'
 import { readFileSync } from 'node:fs'
 import { Rating } from 'ts-fsrs'
 import type { Pack } from '../src/engine/content-types'
-import { cardsToCreate, compareSemver, indexItems, themeOf } from '../src/engine/packs'
+import { cardsToCreate, compareSemver, indexItems, packsOfLang, themeOf } from '../src/engine/packs'
+import { setTargetLang } from '../src/engine/langs'
 import { checkPacks } from '../scripts/content-check'
 import { BarzaDB } from '../src/db/db'
 import { recordReview, setSuspended, syncEmbeddedPacks } from '../src/db/reviews'
@@ -87,5 +88,31 @@ describe('base locale', () => {
     expect(back.reps).toBe(1)
     expect(await db.reviewLog.where('cardId').equals(card.id).count()).toBe(1)
     db.close()
+  })
+})
+
+describe('langue apprise : packs filtrés', () => {
+  const en = (): Pack => ({
+    formatVersion: 3, lang: 'en', sources: ['fr'],
+    pack: { id: 'core.a1.salutations', version: '1.0.0', title: { fr: 'Salutations' }, level: 'A1', tags: [], reviewedAt: '2026-12-22', changelog: [{ version: '1.0.0', date: '2026-12-22', note: 'test' }] },
+    items: [{ type: 'vocab', id: 'en.voc.salutations.hello', level: 'A1', tags: [], text: 'hello', fr: 'bonjour', pos: 'interjection', examples: [] }],
+  } as Pack)
+
+  it('packsOfLang ne garde que les packs de la langue demandée', () => {
+    expect(packsOfLang([demo, en()], 'en').map((p) => p.lang)).toEqual(['en'])
+    expect(packsOfLang([demo, en()], 'ro').map((p) => p.pack.id)).toEqual([demo.pack.id])
+  })
+
+  it('les cartes ne naissent que pour la langue apprise', async () => {
+    const base = new BarzaDB('lang-ro')
+    await syncEmbeddedPacks([demo, en()], base)
+    expect((await base.cards.toArray()).some((c) => c.itemId.startsWith('en.'))).toBe(false)
+    setTargetLang('en')
+    try {
+      await syncEmbeddedPacks([demo, en()], base)
+      expect((await base.cards.toArray()).some((c) => c.itemId === 'en.voc.salutations.hello')).toBe(true)
+    } finally {
+      setTargetLang('ro')
+    }
   })
 })

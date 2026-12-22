@@ -1,5 +1,5 @@
 // Lectures pour les écrans de révision (requêtes Dexie réutilisées par l'accueil et l'onglet Réviser).
-import { indexItems } from '../engine/packs'
+import { indexItems, packsOfLang } from '../engine/packs'
 import { startOfDay } from '../engine/queue'
 import { db, DEFAULT_PROFILE, DEFAULT_SETTINGS } from './db'
 import { packsReady } from './startup'
@@ -13,7 +13,7 @@ export async function loadReviewContext(now = new Date()) {
     db.settings.get('me'),
     db.profile.get('me'),
   ])
-  const items = indexItems(packs.map((p) => p.data), new Set(cards.map((c) => c.itemId)))
+  const items = indexItems(packsOfLang(packs.map((p) => p.data)), new Set(cards.map((c) => c.itemId)))
   return {
     cards,
     items,

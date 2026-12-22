@@ -2,7 +2,7 @@
 // Beaucoup d'écrans et de tables gardent les textes en mémoire : recharger est le seul moyen sûr
 // que tout change d'un coup, sans état à synchroniser.
 import { db, DEFAULT_SETTINGS } from '../db/db'
-import { DEFAULT_UI_LANG, isLangCode, setUiLang, type LangCode } from '../engine/langs'
+import { DEFAULT_TARGET_LANG, DEFAULT_UI_LANG, isLangCode, setTargetLang, setUiLang, type LangCode } from '../engine/langs'
 import { registerAllCatalogs } from './catalogs'
 
 /** Langue d'interface choisie dans les réglages, ou la langue par défaut (français). */
@@ -15,11 +15,27 @@ async function readUiLang(): Promise<LangCode> {
   }
 }
 
-/** À appeler avant de monter l'appli. */
+/** Langue apprise choisie dans les réglages, ou le roumain tant qu'aucune autre n'est choisie. */
+async function readTargetLang(): Promise<LangCode> {
+  try {
+    const s = await db.settings.get('me')
+    return isLangCode(s?.targetLang) ? s.targetLang : DEFAULT_TARGET_LANG
+  } catch {
+    return DEFAULT_TARGET_LANG
+  }
+}
+
+/** Lit la langue apprise dans les réglages et la rend active (aussi appelé avant la synchronisation des packs). */
+export async function loadTargetLang(): Promise<void> {
+  setTargetLang(await readTargetLang())
+}
+
+/** À appeler avant de monter l'appli (et avant la lecture des packs) : langues d'interface et apprise. */
 export async function loadUiLang(): Promise<void> {
   registerAllCatalogs()
   const lang = await readUiLang()
   setUiLang(lang)
+  await loadTargetLang()
   document.documentElement.lang = lang
 }
 
