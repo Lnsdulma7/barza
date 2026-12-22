@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest'
 import pack from '../content/packs/core.b1.famille-quotidien.json'
 import scenes1 from '../content/scenes/scenes-1.json'
 import { BarzaDB } from '../src/db/db'
-import { saveDailyMinutes } from '../src/db/onboarding'
+import { saveDailyGoal, saveDailyMinutes } from '../src/db/onboarding'
 import { activeSecondsPerDay, loadXpContext } from '../src/db/xp-data'
 import type { CardItem } from '../src/engine/packs'
 import { buildComprehension, buildJourExercises, pickSpeakLines, planJour, type ScenesFile } from '../src/engine/jour'
@@ -14,6 +14,9 @@ import {
 import { seededRng } from '../src/engine/quiz'
 import { newCard } from '../src/engine/srs'
 import { computeStreakFrom } from '../src/engine/xp'
+
+let n = 0
+const fresh = () => new BarzaDB(`minutes-test-${n++}`)
 
 describe('répartition du budget', () => {
   it('chaque rythme tient dans son budget (à une demi-unité près) et ne retombe pas dessous de 80 %', () => {
@@ -67,6 +70,23 @@ describe('réglage et historique', () => {
     const h: MinutesSetting[] = [{ from: '2026-12-23', value: 5 }, { from: '2026-12-30', value: 20 }]
     const p = { dailyMinutes: h, dailyGoalXp: 400 }
     expect([minutesFor(p, '2026-12-22'), minutesFor(p, '2026-12-29'), minutesFor(p, '2026-12-30')]).toEqual([10, 5, 20])
+  })
+})
+
+describe('minutes figées', () => {
+  it('changer l\'objectif en XP ne bouge pas les jours passés', async () => {
+    const db = fresh()
+    await db.profile.put({ id: 'me', rank: 'B1', journeyStage: 'chisinau', streakDays: 0, freezes: 0, dailyGoal: 40, dailyGoalXp: 400, onboarding: { version: 1, at: new Date() } })
+    await saveDailyGoal(900, db, new Date(2026, 11, 24, 12))
+    const p = (await db.profile.get('me'))!
+    expect(minutesFor(p, '2026-12-23')).toBe(10)
+    expect(minutesFor(p, '2026-12-24')).toBe(10)
+    expect(minutesFor(p, '2026-12-25')).toBe(20)
+  })
+  it('au premier lancement le choix vaut dès aujourd\'hui', async () => {
+    const db = fresh()
+    await saveDailyGoal(200, db, new Date(2026, 11, 24, 12))
+    expect(minutesFor((await db.profile.get('me'))!, '2026-12-24')).toBe(5)
   })
 })
 
@@ -130,6 +150,15 @@ describe('plan de la session', () => {
       expect(pickSpeakLines(scene, scene.words, b.parlerLines).length).toBeLessThanOrEqual(b.parlerLines)
     }
   })
+  it('clés uniques de 3 à 15 exercices, 1 ou 2 mots sans paires', () => {
+    const scene = scenes[0]
+    const words = scene.words.map((w) => items.find((i) => i.id === w)!).filter(Boolean)
+    for (let c = 3; c <= 15; c++) {
+      const ex = buildJourExercises(words, items, seededRng(c), scene, c)
+      expect(new Set(ex.map((e) => e.key)).size).toBe(ex.length)
+    }
+    expect(buildJourExercises(words.slice(0, 2), items, seededRng(1), scene).length).toBeLessThanOrEqual(9)
+  })
   it('sans budget, les valeurs d\'origine (9 exercices)', () => {
     const scene = scenes[0]
     const fresh = scene.words.map((w) => items.find((i) => i.id === w)!).filter(Boolean)
@@ -137,8 +166,6 @@ describe('plan de la session', () => {
   })
 })
 
-let n = 0
-const fresh = () => new BarzaDB(`minutes-test-${n++}`)
 
 describe('base locale', () => {
   it('saveDailyMinutes : demain par défaut, immédiat au premier choix, XP et progression intactes', async () => {

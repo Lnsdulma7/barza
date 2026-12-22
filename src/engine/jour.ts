@@ -277,11 +277,11 @@ export function buildJourExercises(fresh: CardItem[], pool: CardItem[], rng: Rng
   out.push(taper(at(4)))
   out.push(ordre(at(2)) ?? trous(at(3)) ?? ecoute(at(2)))
   out.push(dictee(at(3))!)
-  // Budget plus long : on refait un tour avec d'autres mots (taper, ordre ou QCM, trous, écoute), sans nouvelle paire.
-  for (let i = 0; out.length < count && i < count; i++) {
-    const it = at(i + 1)
-    const extra = [taper(it), ordre(it) ?? prodQcm(it), trous(it) ?? prodQcm(it), ecoute(it), dictee(it)!]
-    out.push(extra[i % extra.length])
+  // Budget plus long que le tour de base : on refait un tour avec d'autres mots (taper, ordre ou QCM, trous, écoute, dictée), sans nouvelle paire.
+  const extras: ((it: CardItem) => JourEx | undefined)[] = [taper, (it) => ordre(it) ?? prodQcm(it), (it) => trous(it) ?? prodQcm(it), ecoute, dictee]
+  for (let i = 0; count > JOUR_EXERCISES && out.length < count && i < count; i++) {
+    const ex = extras[i % extras.length](at(i + 1))
+    if (ex) out.push(ex)
   }
   return out.slice(0, count)
 }

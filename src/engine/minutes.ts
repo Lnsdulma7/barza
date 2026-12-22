@@ -31,9 +31,18 @@ export function nearestMinutes(n: number): Minutes {
   return MINUTES_CHOICES.reduce((best, m) => (Math.abs(m - n) < Math.abs(best - n) ? m : best))
 }
 
+/** Palier de départ gardé dans l'historique : date infiniment ancienne, valeur dérivée de l'ancien objectif en XP. */
+export const BASE_FROM = '0000-00-00'
+
+/** Historique avec son palier de départ figé : plus aucun changement de `dailyGoalXp` ne peut ensuite bouger les jours passés. */
+export function frozenHistory(profile: { dailyMinutes?: MinutesSetting[]; dailyGoalXp?: number }): MinutesSetting[] {
+  const h = profile.dailyMinutes ?? []
+  return h.some((s) => s.from === BASE_FROM) ? h : [{ from: BASE_FROM, value: minutesFromXpGoal(profile.dailyGoalXp) }, ...h]
+}
+
 /** Minutes du jour `day` : dernier réglage dont le jour d'effet est passé ; sinon dérivé de l'ancien objectif en XP. */
 export function minutesFor(profile: { dailyMinutes?: MinutesSetting[]; dailyGoalXp?: number }, day: string): Minutes {
-  const hit = [...(profile.dailyMinutes ?? [])].filter((s) => s.from <= day).sort((a, b) => (a.from < b.from ? -1 : 1)).pop()
+  const hit = (profile.dailyMinutes ?? []).filter((s) => s.from <= day).reduce<MinutesSetting | undefined>((best, s) => (!best || s.from >= best.from ? s : best), undefined)
   return hit ? nearestMinutes(hit.value) : minutesFromXpGoal(profile.dailyGoalXp)
 }
 
