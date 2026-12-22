@@ -9,7 +9,7 @@ import type { CardItem } from '../src/engine/packs'
 import { buildComprehension, buildJourExercises, pickSpeakLines, planJour, type ScenesFile } from '../src/engine/jour'
 import {
   activeSeconds, CAPS, dayValidated, freshFor, MINUTES_CHOICES, MINUTES_CUTOVER, minutesFor, minutesFromXpGoal, planMinutes, planSeconds,
-  streakSeconds, withMinutes, type MinutesSetting,
+  LADDER, streakSeconds, withMinutes, xpGoalFor, type MinutesSetting,
 } from '../src/engine/minutes'
 import { seededRng } from '../src/engine/quiz'
 import { newCard } from '../src/engine/srs'
@@ -49,6 +49,10 @@ describe('répartition du budget', () => {
 })
 
 describe('réglage et historique', () => {
+  it('un seul tableau de crans : minutes et XP équivalents restent cohérents', () => {
+    expect(LADDER.map((l) => minutesFromXpGoal(l.xp))).toEqual(LADDER.map((l) => l.minutes))
+    expect(MINUTES_CHOICES.map(xpGoalFor)).toEqual(LADDER.map((l) => l.xp))
+  })
   it('ancien objectif en XP → minutes', () => {
     expect([200, 400, 600, 900, undefined].map(minutesFromXpGoal)).toEqual([5, 10, 15, 20, 10])
   })
