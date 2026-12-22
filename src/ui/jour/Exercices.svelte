@@ -18,6 +18,7 @@
   import { verdictTitle, type Title } from '../../engine/praise'
   import Stepper from './Stepper.svelte'
   import Consigne from '../Consigne.svelte'
+  import { eclatPourTon } from '../../engine/verdict-fx'
   import { eclatVerdict } from '../fx/verdict'
 
   let { exercises, items, temps = 3, scene, silent = false, onend, onquit }: {
@@ -295,7 +296,7 @@
     {/if}
 
     {#if verdict}
-      <div class="feedback {title?.tone ?? verdict}" role="status" use:eclatVerdict>
+      <div class="feedback {title?.tone ?? verdict}" role="status" use:eclatVerdict={eclatPourTon(title?.tone ?? verdict, almost)}>
         <span class="v-title" lang={title?.lang}>{verdict === 'faux' && ex.kind === 'paires' ? t('exercices.toutesTrouvees') : (title?.text ?? '')}</span>
         {#if almost}<span class="small13">{t('exercices.presque')}</span>{/if}
         {#if verdict === 'faux' && ex.kind !== 'paires'}

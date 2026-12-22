@@ -23,6 +23,7 @@
   import { count, PLUME_GAIN } from '../../engine/objets'
   import { inventoryLive } from '../objets/session.svelte'
   import { look } from '../skins/store'
+  import { eclatPourTon } from '../../engine/verdict-fx'
   import { eclatVerdict } from '../fx/verdict'
 
   let { question, nom = 'quiz', keep = true, onresume, onquit }: {
@@ -177,7 +178,7 @@
       </div>
       <div class="grow"></div>
       {#if verdict}
-        <div class="feedback" class:faux={verdict === 'faux'} role="status" use:eclatVerdict>
+        <div class="feedback" class:faux={verdict === 'faux'} role="status" use:eclatVerdict={eclatPourTon(verdict === 'faux' ? 'faux' : (title?.tone ?? 'juste'))}>
           {#if verdict === 'faux'}
             <b lang={title?.lang}>{title?.text}</b> {t('plusDeCoeurs.reponse')} <span lang={cur.q.kind === 'qcm-rec' ? undefined : 'ro'}>{cur.q.answer}</span>.
             {faults > RECOVERY_FAULTS ? t('plusDeCoeurs.deuxiemeFaute') : t('plusDeCoeurs.fautePermise')}

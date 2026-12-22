@@ -1,12 +1,13 @@
 // Éclat de papier sur le bandeau de verdict (choix de Léo, 2026-12-22).
-// Il ne se joue QUE sur un « juste » simple : jamais sur presque, faux, abandon,
+// Il ne se joue QUE sur un « juste » simple : jamais sur presque, faux ou abandon,
 // ni sur « excellent », qui lance déjà ses propres confettis à partir de cinq bonnes réponses d'affilée.
 
-/** Classes du bandeau qui disent « ce n'est pas un juste simple » (voir .feedback et .panel dans app.css). */
-export const PAS_UN_JUSTE = ['presque', 'mid', 'faux', 'bad', 'excellent', 'abandon'] as const
-
-/** `true` si ces classes décrivent un bandeau « juste » simple, donc éligible à l'éclat. */
-export function eclatPourClasses(classes: Iterable<string>): boolean {
-  const set = new Set(classes)
-  return !PAS_UN_JUSTE.some((c) => set.has(c))
+/**
+ * `true` si ce verdict mérite l'éclat.
+ * @param ton ton du bandeau : `title.tone` quand il existe, sinon le verdict brut.
+ * @param presque vrai quand l'écran compte la réponse comme juste tout en signalant un « presque »
+ *   (diacritiques oubliés, tableau de conjugaison rempli sans les signes) : pas d'éclat non plus.
+ */
+export function eclatPourTon(ton: string | undefined, presque = false): boolean {
+  return ton === 'juste' && !presque
 }

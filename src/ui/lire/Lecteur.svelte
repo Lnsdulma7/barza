@@ -21,6 +21,7 @@
   import { canSpeak, speakTarget, stopSpeech } from '../speech'
   import { allySprite } from '../voyage/assets'
   import { ALL_ITEMS } from './store'
+  import { eclatPourTon } from '../../engine/verdict-fx'
   import { eclatVerdict } from '../fx/verdict'
 
   let { id }: { id: string } = $props()
@@ -362,7 +363,7 @@
     </div>
     {#if picked !== null}
       <span class="grow"></span>
-      <div class="feedback" class:faux={picked !== q.answer} class:excellent={picked === q.answer && qTitle?.tone === 'excellent'} role="status" use:eclatVerdict>
+      <div class="feedback" class:faux={picked !== q.answer} class:excellent={picked === q.answer && qTitle?.tone === 'excellent'} role="status" use:eclatVerdict={eclatPourTon(picked === q.answer ? (qTitle?.tone ?? 'juste') : 'faux')}>
         <span class="v-title" lang={qTitle?.lang}>{qTitle?.text}</span>
         <span lang="ro">« {q.proof} »</span>
         <span class="muted s12">{t('lecteur.phraseProuve')}</span>

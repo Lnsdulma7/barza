@@ -1,20 +1,21 @@
 import { describe, expect, it } from 'vitest'
-import { eclatPourClasses } from '../src/engine/verdict-fx'
+import { eclatPourTon } from '../src/engine/verdict-fx'
 
 describe('Éclat du bandeau de verdict (choix de Léo, 2026-12-22)', () => {
-  it('se joue sur un juste simple, quelle que soit la base du bandeau', () => {
-    expect(eclatPourClasses(['feedback', 'juste'])).toBe(true)
-    expect(eclatPourClasses(['panel'])).toBe(true) // le panneau des conjugaisons sans modificateur = juste
+  it('se joue sur un juste simple', () => {
+    expect(eclatPourTon('juste')).toBe(true)
   })
   it('ne se joue ni sur presque, ni sur faux, ni sur un abandon', () => {
-    expect(eclatPourClasses(['feedback', 'presque'])).toBe(false)
-    expect(eclatPourClasses(['feedback', 'faux'])).toBe(false)
-    expect(eclatPourClasses(['panel', 'mid'])).toBe(false)
-    expect(eclatPourClasses(['panel', 'bad'])).toBe(false)
-    expect(eclatPourClasses(['feedback', 'abandon'])).toBe(false)
+    expect(eclatPourTon('presque')).toBe(false)
+    expect(eclatPourTon('faux')).toBe(false)
+    expect(eclatPourTon('abandon')).toBe(false)
+    expect(eclatPourTon(undefined)).toBe(false)
   })
   it('ne se joue pas sur « excellent », qui a déjà ses confettis', () => {
-    expect(eclatPourClasses(['feedback', 'excellent'])).toBe(false)
-    expect(eclatPourClasses(['panel', 'excellent'])).toBe(false)
+    expect(eclatPourTon('excellent')).toBe(false)
+  })
+  it('ne se joue pas quand l’écran compte un « presque » comme juste', () => {
+    // Exercices de la session du jour : diacritiques oubliés, et tableau de conjugaison rempli sans les signes.
+    expect(eclatPourTon('juste', true)).toBe(false)
   })
 })

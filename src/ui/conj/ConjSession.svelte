@@ -52,6 +52,7 @@
   import './conj.css'
   import { lossTrophee, winTrophee, type TropheeUp } from '../../db/trophees-data'
   import TropheeGagne from '../trophees/TropheeGagne.svelte'
+  import { eclatPourTon } from '../../engine/verdict-fx'
   import { eclatVerdict } from '../fx/verdict'
 
   const LETTERS = ['ă', 'â', 'î', 'ș', 'ț']
@@ -619,7 +620,8 @@
 
     {#if cellVerdicts}
       {@const ok = cellVerdicts.filter((v) => v !== 'faux').length}
-      <div class="panel" class:bad={ok < cells.length} class:excellent={title?.tone === 'excellent'} role="status" use:eclatVerdict>
+      <div class="panel" class:bad={ok < cells.length} class:excellent={title?.tone === 'excellent'} role="status"
+        use:eclatVerdict={eclatPourTon(title?.tone ?? 'juste', cellVerdicts.some((v) => v !== 'juste'))}>
         <div class="panel-top"><span class="score">{t('conjSession.tableau.score', { n: ok, total: cells.length })}</span>{@render listen(cells.map((c) => c.expected).join(', '))}</div>
         {#if timedOut}<span class="small14">{t('objetsMoteur.tempsEcoule')}</span>{/if}{#if reste !== undefined}<PerteCoeur {reste} />{/if}{#if prot}<ProtectionMsg by={prot} />{/if}
         {#if ok < cells.length}
@@ -661,7 +663,7 @@
     </div>
     <div class="grow"></div>
     {#if verdict}
-      <div class="panel" class:bad={verdict === 'faux' && !gaveUp} class:mid={verdict === 'presque'} class:excellent={title?.tone === 'excellent'} class:abandon={gaveUp} role="status" use:eclatVerdict>
+      <div class="panel" class:bad={verdict === 'faux' && !gaveUp} class:mid={verdict === 'presque'} class:excellent={title?.tone === 'excellent'} class:abandon={gaveUp} role="status" use:eclatVerdict={eclatPourTon(gaveUp ? 'abandon' : (title?.tone ?? verdict))}>
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
         {#if timedOut}<span class="small14">{t('objetsMoteur.tempsEcoule')}</span>{/if}{#if reste !== undefined}<PerteCoeur {reste} />{/if}{#if prot}<ProtectionMsg by={prot} />{/if}
         {#if verdict === 'faux' && picked !== undefined}<span class="small14">{t('conjSession.correction.taReponseDeux')} <s lang="ro">{q.options[picked]}</s></span>{/if}
@@ -749,7 +751,7 @@
     <div class="grow"></div>
 
     {#if verdict}
-      <div class="panel" class:bad={verdict === 'faux' && !gaveUp} class:mid={verdict === 'presque'} class:excellent={title?.tone === 'excellent'} class:abandon={gaveUp} role="status" use:eclatVerdict>
+      <div class="panel" class:bad={verdict === 'faux' && !gaveUp} class:mid={verdict === 'presque'} class:excellent={title?.tone === 'excellent'} class:abandon={gaveUp} role="status" use:eclatVerdict={eclatPourTon(gaveUp ? 'abandon' : (title?.tone ?? verdict))}>
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
         {#if timedOut}<span class="small14">{t('objetsMoteur.tempsEcoule')}</span>{/if}{#if reste !== undefined}<PerteCoeur {reste} />{/if}{#if prot}<ProtectionMsg by={prot} />{/if}
         {#if verdict !== 'juste' && !gaveUp}<span class="small14">{t('conjSession.correction.taReponseDeux')} <s lang="ro">{typed}</s></span>{/if}

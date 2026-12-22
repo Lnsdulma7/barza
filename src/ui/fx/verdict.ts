@@ -1,7 +1,6 @@
 // Arrivée du bandeau de verdict (v0.140) : sur un « juste » simple, le bandeau arrive d'un coup
 // et laisse échapper une gerbe d'éclats de papier par son bord haut. Partout ailleurs (presque, faux,
 // abandon, excellent), on garde l'arrivée d'origine du thème (`bandeau-in`).
-import { eclatPourClasses } from '../../engine/verdict-fx'
 import { boomBurst } from './boom'
 import { reducedMotion } from './confetti'
 
@@ -19,7 +18,7 @@ const POINTS = 8
 
 /**
  * Gerbe d'éclats le long du bord haut du bandeau. `up` dépasse la vitesse radiale maximale
- * (`sp` × 1,1) : tous les éclats partent vers le haut, aucun ne retombe sur le texte du bandeau.
+ * (`sp` × 1,1) : tous les éclats s'élancent vers le haut, hors du bandeau, avant de retomber.
  */
 function gerbe(node: HTMLElement): void {
   const r = node.getBoundingClientRect()
@@ -32,12 +31,13 @@ function gerbe(node: HTMLElement): void {
 }
 
 /**
- * Action Svelte à poser sur le bandeau de verdict (`.feedback` ou `.panel`).
- * Elle ne fait rien si le bandeau n'est pas un « juste » simple, ni si l'utilisateur
- * a demandé moins d'animations.
+ * Action Svelte à poser sur le bandeau de verdict (`.feedback` ou `.panel`) :
+ * `use:eclatVerdict={eclatPourTon(title?.tone ?? verdict)}`. Chaque écran dit lui-même
+ * si c'est un « juste » simple, car la couleur du bandeau ne suffit pas à le savoir.
+ * Ne fait rien sinon, ni si l'utilisateur a demandé moins d'animations.
  */
-export function eclatVerdict(node: HTMLElement) {
-  if (reducedMotion() || !eclatPourClasses(node.classList)) return
+export function eclatVerdict(node: HTMLElement, juste: boolean) {
+  if (!juste || reducedMotion()) return
   node.style.animation = 'none' // remplace `bandeau-in` le temps de cette arrivée
   node.animate(
     [
