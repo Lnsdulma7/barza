@@ -92,7 +92,7 @@
                   onclick={() => (tip = tip?.line === i && tip.ref === seg.ref ? null : { line: i, ref: seg.ref! })}>{seg.t}</button>
                 {#if tip?.line === i && tip.ref === seg.ref && it}
                   <span class="tip" role="status">
-                    <b lang="ro">{it.ro}</b>
+                    <b lang="ro">{it.text}</b>
                     <span>{it.fr}</span>
                     <span class="tip-n">{fresh.includes(seg.ref) ? t('scene.motDuJour') : t('scene.dejaVu')}</span>
                   </span>
@@ -118,7 +118,7 @@
     <div class="chips">
       {#each scene.words.filter((w) => fresh.includes(w)) as w}
         {@const it = items.get(w)}
-        {#if it}<span class="chip" lang="ro" title={shortFr(it.fr)}>{it.ro}</span>{/if}
+        {#if it}<span class="chip" lang="ro" title={shortFr(it.fr)}>{it.text}</span>{/if}
       {/each}
     </div>
   </div>

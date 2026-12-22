@@ -33,7 +33,7 @@
   let lexicon = $derived.by(() => {
     const m = new Map<string, CardItem>()
     for (const it of $ctx?.vocab.values() ?? []) {
-      const forms = [it.ro.replace(/^a\s+/, ''), ...(it.type === 'vocab' ? Object.values(it.forms ?? {}) : [])]
+      const forms = [it.text.replace(/^a\s+/, ''), ...(it.type === 'vocab' ? Object.values(it.forms ?? {}) : [])]
       for (const f of forms) if (!f.includes(' ') && !m.has(normalize(f))) m.set(normalize(f), it)
     }
     return m
@@ -104,10 +104,10 @@
       {#each lesson.examples as ex}
         <div class="ex">
           <span class="grow">
-            {@render roLine(ex.ro)}
+            {@render roLine(ex.text)}
             <span class="muted fr">{ex.fr}</span>
           </span>
-          {@render listen(ex.ro)}
+          {@render listen(ex.text)}
         </div>
       {/each}
     {/if}
@@ -142,8 +142,8 @@
     <div class="sheet" role="dialog" aria-modal="true" aria-label={t('lecon.mot')}>
       <div class="handle" aria-hidden="true"></div>
       <div class="wrow">
-        <span lang="ro" class="wt">{word.item ? word.item.ro : word.text}</span>
-        {@render listen(word.item ? word.item.ro : word.text)}
+        <span lang="ro" class="wt">{word.item ? word.item.text : word.text}</span>
+        {@render listen(word.item ? word.item.text : word.text)}
       </div>
       {#if word.item}
         <span>{word.item.fr}</span>

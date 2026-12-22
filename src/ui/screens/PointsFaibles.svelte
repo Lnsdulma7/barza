@@ -44,15 +44,15 @@
     {#each rows as { card, item } (card.id)}
       <div class="card weak" class:paused={card.suspended}>
         <div class="row">
-          <span lang="ro" class="word">{card.direction === 'rec' ? item.ro : item.fr}</span>
+          <span lang="ro" class="word">{card.direction === 'rec' ? item.text : item.fr}</span>
           <span class="pill">{t('pointsFaibles.oubliee', { n: card.lapses })}</span>
         </div>
         <span class="muted small14">
-          {card.direction === 'rec' ? item.fr : item.ro} · {sens(card.direction)}
+          {card.direction === 'rec' ? item.fr : item.text} · {sens(card.direction)}
         </span>
         {#if item.examples[0]}
           <div class="ex">
-            <span lang="ro">{item.examples[0].ro}</span>
+            <span lang="ro">{item.examples[0].text}</span>
             <span class="muted">{item.examples[0].fr}</span>
           </div>
         {/if}

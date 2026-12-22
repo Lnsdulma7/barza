@@ -1,6 +1,6 @@
 // Contrôles du contenu (bloquants au build). Voir le doc de schéma, section « Contrôles automatiques ».
 import Ajv from 'ajv'
-import schema from '../content/schema/pack-2.schema.json' with { type: 'json' }
+import schema from '../content/schema/pack-3.schema.json' with { type: 'json' }
 import { ID_PREFIX, type ContentItem, type Pack } from '../src/engine/content-types.ts'
 import { LANGS, type LangCode } from '../src/engine/langs.ts'
 
@@ -113,13 +113,22 @@ export function checkLanguages(pack: Pack): string[] {
   }
   missing('titre du pack', pack.pack.title as Record<string, unknown>)
   for (const item of pack.items) {
-    if ((item.type === 'vocab' || item.type === 'phrase') && typeof (item as unknown as Record<string, unknown>)[pack.lang] !== 'string')
-      out.push(`${item.id} : champ « ${pack.lang} » (mot dans la langue apprise) manquant`)
+    if ((item.type === 'vocab' || item.type === 'phrase') && typeof item.text !== 'string')
+      out.push(`${item.id} : champ « text » (mot dans la langue apprise) manquant`)
     for (const [path, v] of localizedFields(item, item.id)) missing(path, v)
   }
-  for (const [path, lang, text] of langTexts(pack.items)) {
+  const rules = (lang: LangCode, path: string, text: string) => {
     for (const r of LANG_RULES[lang] ?? [])
       if (r.bad.test(text)) out.push(`${path} : ${r.why} (« ${text.slice(0, 40)} »)`)
+  }
+  for (const [path, lang, text] of langTexts(pack.items)) rules(lang, path, text)
+  // Dans un mot, une expression ou un exemple, la langue apprise du pack s'écrit sous la clé `text`.
+  for (const item of pack.items) {
+    if (item.type === 'lesson') for (const [i, e] of (item.examples ?? []).entries()) rules(pack.lang, `${item.id}.examples[${i}].text`, e.text)
+    if (item.type !== 'vocab' && item.type !== 'phrase') continue
+    rules(pack.lang, `${item.id}.text`, item.text)
+    for (const [i, a] of (item.alt ?? []).entries()) rules(pack.lang, `${item.id}.alt[${i}].text`, a.text)
+    for (const [i, e] of item.examples.entries()) rules(pack.lang, `${item.id}.examples[${i}].text`, e.text)
   }
   return out
 }

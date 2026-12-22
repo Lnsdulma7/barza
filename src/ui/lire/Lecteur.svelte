@@ -317,7 +317,7 @@
       {#if it}
         <div class="sh-base">
           <span class="label">{t('lecteur.formeBase')}</span>
-          <span lang="ro"><b>{it.ro}</b></span>
+          <span lang="ro"><b>{it.text}</b></span>
           <span class="muted s13">{frNb(it.fr)}</span>
           {#if it.region}<span class="s12"><b class="mdtag">MD</b> {tx(it.region.note)}</span>{/if}
         </div>
@@ -398,13 +398,13 @@
         {@const w = story.words[k]}
         {@const it = w?.ref ? ALL_ITEMS.get(w.ref) : undefined}
         <div class="wrow">
-          <span class="col"><b lang="ro">{it?.ro ?? k}</b><span class="muted s13">{it?.fr ?? w?.fr}</span></span>
+          <span class="col"><b lang="ro">{it?.text ?? k}</b><span class="muted s13">{it?.fr ?? w?.fr}</span></span>
           {#if !it}
             <span class="muted s12">{t('lecteur.sansCarteCourt')}</span>
           {:else if states.get(it.id) === 'apprise' || states.get(it.id) === 'prioritaire'}
             <span class="muted s12">{states.get(it.id) === 'apprise' ? t('lecteur.dansCartes') : t('lecteur.ajouteCourt')}</span>
           {:else}
-            <button class="box" role="checkbox" aria-checked={choice.has(it.id)} aria-label={t('lecteur.ajouterAria', { mot: it.ro })} onclick={() => toggle(it.id)}>{choice.has(it.id) ? '✓' : ''}</button>
+            <button class="box" role="checkbox" aria-checked={choice.has(it.id)} aria-label={t('lecteur.ajouterAria', { mot: it.text })} onclick={() => toggle(it.id)}>{choice.has(it.id) ? '✓' : ''}</button>
           {/if}
         </div>
       {/each}

@@ -69,7 +69,7 @@
   let late = $derived(occ ? -daysUntil(occ.date, today) : 0)
   let retard = $derived(fete ? retardTexte(late, fete.id === 'anniversaire' ? t('feteJour.tonAnniversaire') : fete.fr) : undefined)
   let quand = $derived(occ ? (fete?.id === 'anniversaire' ? t('feteJour.tonJour') : late > 0 ? dayMonth(occ.date) : t('feteJour.aujourdhui', { date: dayMonth(occ.date) })) : '')
-  let mots = $derived(fete ? feteItems(fete).filter((i) => i.type === 'vocab' && i.ro !== fete.ro).slice(0, 3) : [])
+  let mots = $derived(fete ? feteItems(fete).filter((i) => i.type === 'vocab' && i.text !== fete.ro).slice(0, 3) : [])
   let cult = $derived.by(() => {
     const b = fete ? tx(feteCulture(fete)?.body) : ''
     const s = b.replace(/\*\*/g, '').replace(/\[\[([^\]|]*)(\|[^\]]*)?\]\]/g, '$1').split(/(?<=[.!?])\s/)[0] ?? ''
@@ -215,7 +215,7 @@
             <h2 class="rib" lang="ro" id="fj-t" tabindex="-1">{fete.salut.ro}</h2>
             <p class="ffr">{fete.salut.fr}</p>
             {#if retard}<p class="late">{retard}</p>{/if}
-            <div class="tags">{#each mots as m (m.id)}<span><b lang="ro">{m.ro}</b> · {m.fr}</span>{/each}</div>
+            <div class="tags">{#each mots as m (m.id)}<span><b lang="ro">{m.text}</b> · {m.fr}</span>{/each}</div>
             {#if cult}<p class="cult">{cult}</p>{/if}
             <img class="stork" src={fiere} alt="" />
           </div>
@@ -244,7 +244,7 @@
             <h2 class="fro" lang="ro" id="fj-t" tabindex="-1">{fete.salut.ro}</h2>
             <p class="ffr">{fete.salut.fr}</p>
             {#if retard}<p class="late">{retard}</p>{/if}
-            <div class="tags">{#each mots as m (m.id)}<span><b lang="ro">{m.ro}</b> · {m.fr}</span>{/each}</div>
+            <div class="tags">{#each mots as m (m.id)}<span><b lang="ro">{m.text}</b> · {m.fr}</span>{/each}</div>
           </div>
         </div>
       {:else}
@@ -255,7 +255,7 @@
           <h2 class="gold" lang="ro" id="fj-t" tabindex="-1">{fete.salut.ro}</h2>
           <p class="ffr">{fete.salut.fr}</p>
           {#if retard}<p class="late">{retard}</p>{/if}
-          <div class="tags">{#each mots as m (m.id)}<span><b lang="ro">{m.ro}</b> · {m.fr}</span>{/each}</div>
+          <div class="tags">{#each mots as m (m.id)}<span><b lang="ro">{m.text}</b> · {m.fr}</span>{/each}</div>
           <p class="pr" lang="ro">{t('feteJour.prietenii')}</p>
           <div class="troupe">
             {#each TROUPE as [a, txt], i (a)}

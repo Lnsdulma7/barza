@@ -78,14 +78,14 @@ export function buildRows(packs: Pack[], cards: StoredCard[], now: Date): CardRo
       if (!own?.length) continue
       seen.add(item.id)
       own.sort((a, b) => (a.direction === b.direction ? 0 : a.direction === 'rec' ? -1 : 1))
-      const forms = item.type === 'vocab' ? [...Object.values(item.forms ?? {}), ...(item.alt ?? []).map((a) => a.ro)] : []
+      const forms = item.type === 'vocab' ? [...Object.values(item.forms ?? {}), ...(item.alt ?? []).map((a) => a.text)] : []
       rows.push({
         item,
         cards: own,
         status: itemStatus(own, now),
         packId: p.pack.id,
         packTitle: tx(p.pack.title),
-        haystack: stripDiacritics([item.ro, item.fr, ...forms].join(' | ')),
+        haystack: stripDiacritics([item.text, item.fr, ...forms].join(' | ')),
       })
     }
   }

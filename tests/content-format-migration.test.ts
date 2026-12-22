@@ -16,14 +16,14 @@ const V1 = JSON.parse(readFileSync('tests/fixtures/content-v1/core.b1.famille-qu
 const V2 = JSON.parse(readFileSync('content/packs/core.b1.famille-quotidien.json', 'utf8')) as Pack
 
 describe('packs déjà installés au format 1', () => {
-  it('sont remplacés par le format 2 à même version, sans toucher aux cartes', async () => {
+  it('sont remplacés par le format 3 à même version, sans toucher aux cartes', async () => {
     const base = new BarzaDB(`fmt-${n++}`)
     await base.packs.put({ id: V1.pack.id, version: V2.pack.version, source: 'embarqué', installedAt: new Date(2026, 11, 1), data: V1 })
     await syncEmbeddedPacks([V2], base, new Date(2026, 11, 2))
     const cards = await base.cards.toArray()
     expect(cards.length).toBeGreaterThan(100)
     const before = JSON.stringify(cards)
-    expect((await base.packs.get(V1.pack.id))?.data.formatVersion).toBe(2)
+    expect((await base.packs.get(V1.pack.id))?.data.formatVersion).toBe(3)
     await syncEmbeddedPacks([V2], base, new Date(2026, 11, 3))
     expect(JSON.stringify(await base.cards.toArray())).toBe(before)
   })
@@ -33,7 +33,7 @@ describe('packs déjà installés au format 1', () => {
     const f1 = JSON.parse(readFileSync('tests/fixtures/content-v1/fete.martisor.json', 'utf8'))
     await base.packs.put({ id: f1.pack.id, version: f1.pack.version, source: 'embarqué', installedAt: new Date(2026, 11, 1), data: f1 })
     await syncFetePacks(base)
-    expect((await base.packs.get(f1.pack.id))?.data.formatVersion).toBe(2)
+    expect((await base.packs.get(f1.pack.id))?.data.formatVersion).toBe(3)
   })
 
   it('un pack importé au format 1 par une sauvegarde est converti à l’entrée', async () => {
@@ -43,7 +43,7 @@ describe('packs déjà installés au format 1', () => {
     const dst = new BarzaDB(`fmt-${n++}`)
     await importAll(JSON.stringify(file), dst)
     const p = (await dst.packs.get(V1.pack.id))!.data
-    expect(p.formatVersion).toBe(2)
+    expect(p.formatVersion).toBe(3)
     expect(tx(p.pack.title)).toBe(V1.pack.title)
   })
 })
@@ -70,5 +70,27 @@ describe('tx : secours de langue', () => {
     expect(tx('simple', 'es')).toBe('simple')
     expect(tx(undefined)).toBe('')
     expect(allTexts({ fr: 'a', en: 'b' })).toEqual(['a', 'b'])
+  })
+})
+
+describe('ouverture de la base locale : packs convertis au format 3', () => {
+  it('convertit les packs déjà installés au format 2 avant toute lecture', async () => {
+    const name = `fmt-${n++}`
+    const old = new BarzaDB(name)
+    old.close()
+    // Une base en version 3 avec un pack au format 2 (celui des fichiers d'avant la v9, reconstruit à partir du format 3).
+    const { default: Dexie } = await import('dexie')
+    const v3 = new Dexie(name)
+    v3.version(1).stores({ packs: 'id', cards: 'id, itemId, due, leech', reviewLog: '++id, cardId, reviewedAt', attempts: '++id, itemId, at', errors: 'id, itemId, lastAt', xpLog: '++id, at', profile: 'id', achievements: 'id', canDo: 'id', journal: 'id, updatedAt', recordings: 'id, sentenceRef', settings: 'id' })
+    v3.version(2).stores({ skills: 'id, kind, ref, due' })
+    v3.version(3).stores({ copies: 'id' })
+    await v3.open()
+    const v2 = { formatVersion: 2, lang: 'ro', sources: ['fr'], pack: { id: 'a.b', version: '1.0.0' }, items: [{ type: 'vocab', id: 'voc.a.b', ro: 'casă', fr: 'maison', examples: [{ ro: 'O casă.', fr: 'Une maison.' }] }] }
+    await v3.table('packs').put({ id: 'a.b', version: '1.0.0', source: 'embarqué', installedAt: new Date(), data: v2 })
+    v3.close()
+    const base = new BarzaDB(name)
+    const p = (await base.packs.get('a.b'))!.data as Pack
+    expect(p.formatVersion).toBe(3)
+    expect(p.items[0]).toMatchObject({ text: 'casă', examples: [{ text: 'O casă.' }] })
   })
 })

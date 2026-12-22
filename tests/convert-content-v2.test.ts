@@ -1,4 +1,4 @@
-// Format de contenu 2 : la conversion ne perd, ne change et ne déplace aucun texte.
+// Format de contenu 3 (depuis le format 1 ou 2) : la conversion ne perd, ne change et ne déplace aucun texte.
 import { describe, expect, it } from 'vitest'
 import { readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
@@ -17,7 +17,8 @@ function backToV1(v: unknown, key = ''): unknown {
   const o = v as Json
   const out: Json = {}
   for (const [k, x] of Object.entries(o)) {
-    if (k === 'region') out.md = { note: tx(x.note, 'fr') }
+    if (k === 'text') out.ro = x
+    else if (k === 'region') out.md = { note: tx(x.note, 'fr') }
     else if (k === 'lang' || k === 'sources') continue
     else out[k] = isLoc(x) && k !== 'nodes' && k !== 'accept' && k !== 'forms' ? tx(x, 'fr') : backToV1(x, k)
   }
@@ -25,12 +26,12 @@ function backToV1(v: unknown, key = ''): unknown {
   return out
 }
 
-describe('conversion du contenu au format 2', () => {
+describe('conversion du contenu au format 3', () => {
   for (const f of readdirSync(V1)) {
     it(`${f} : chaque texte est retrouvé à l'identique après la conversion`, () => {
       const before = read(join(V1, f))
       const after = convertPack(before)
-      expect(after.formatVersion).toBe(2)
+      expect(after.formatVersion).toBe(3)
       expect(after.lang).toBe('ro')
       expect(after.sources).toEqual(['fr'])
       const back = backToV1(after) as Json
@@ -39,6 +40,18 @@ describe('conversion du contenu au format 2', () => {
       expect(back).toEqual(JSON.parse(JSON.stringify(original)))
     })
   }
+
+  it('format 2 → 3 : le texte appris d’un mot, d’une expression et d’un exemple s’appelle text', () => {
+    const v2 = { formatVersion: 2, lang: 'ro', sources: ['fr'], pack: { id: 'a.b' }, items: [
+      { type: 'vocab', id: 'voc.a.b', ro: 'casă', fr: 'maison', alt: [{ ro: 'căsuță' }], examples: [{ ro: 'O casă.', fr: 'Une maison.' }] },
+      { type: 'exercise', id: 'ex.a.b', prompt: 'x', accept: { '1': ['x'] } },
+    ] }
+    const v3 = convertPack(v2)
+    expect(v3.formatVersion).toBe(3)
+    expect(v3.items[0]).toEqual({ type: 'vocab', id: 'voc.a.b', text: 'casă', fr: 'maison', alt: [{ text: 'căsuță' }], examples: [{ text: 'O casă.', fr: 'Une maison.' }] })
+    expect(v3.items[1]).toEqual(v2.items[1])
+    expect(convertPack(v3)).toBe(v3)
+  })
 
   it('est idempotent', () => {
     const once = convertPack(read(join(V1, 'fete.martisor.json')))
@@ -50,7 +63,7 @@ describe('conversion du contenu au format 2', () => {
     for (const f of packFiles()) {
       const name = f.split('/').pop()!
       if (fixtures.has(name)) expect(read(f), f).toEqual(convertPack(fixtures.get(name)!))
-      expect(read(f).formatVersion, f).toBe(2)
+      expect(read(f).formatVersion, f).toBe(3)
     }
   })
 
@@ -66,5 +79,23 @@ describe('conversion du contenu au format 2', () => {
     expect(md.region.code).toBe('md')
     expect(md).not.toHaveProperty('md')
     expect(typeof md.fr).toBe('string') // la traduction d'un mot reste un champ frère
+  })
+})
+
+describe('conversion : cas limites', () => {
+  it('un format plus récent ou un pack sans items est rendu tel quel', () => {
+    const futur = { formatVersion: 4, lang: 'ro', items: [{ type: 'vocab', id: 'voc.a.b', ro: 'x' }] }
+    expect(convertPack(futur)).toBe(futur)
+    const vide = { formatVersion: 2, pack: { id: 'a.b' } }
+    expect(convertPack(vide)).toBe(vide)
+  })
+
+  it('une variante avec note et un exemple de leçon passent au format 3', () => {
+    const v3 = convertPack({ formatVersion: 2, lang: 'ro', sources: ['fr'], pack: { id: 'a.b' }, items: [
+      { type: 'vocab', id: 'voc.a.b', ro: 'văr', fr: 'cousin', alt: [{ ro: 'verișor', note: { fr: 'oral' } }], examples: [] },
+      { type: 'lesson', id: 'gram.a.b', title: { fr: 't' }, body: { fr: 'b' }, exercises: [], examples: [{ ro: 'Casa.', fr: 'La maison.' }] },
+    ] })
+    expect(v3.items[0].alt).toEqual([{ text: 'verișor', note: { fr: 'oral' } }])
+    expect(v3.items[1].examples).toEqual([{ text: 'Casa.', fr: 'La maison.' }])
   })
 })

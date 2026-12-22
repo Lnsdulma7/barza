@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.128.0 — 2026-12-22
+
+Storklang v9 (1/4) : le texte de la langue apprise n'est plus écrit en dur « ro » dans les mots et les exemples.
+
+- Format de contenu 3 : `ro` devient `text` pour les mots, expressions, exemples et variantes des packs (schéma `pack-3`) ; la traduction reste `fr`
+- Les packs installés et les sauvegardes importées sont convertis tout seuls ; cartes et progression inchangées (testé)
+- Aucun changement visible : le contenu reste roumain. Prochaine étape : filtrer les cartes par langue apprise, puis le pack anglais « Salutations »
+
 ## 0.127.0 — 2026-12-22
 
 Storklang v8 : dictée dans la conversation libre (app Android seulement).

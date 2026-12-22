@@ -330,7 +330,7 @@
     obj.reset()
   })
 
-  let missedWords = $derived(quiz.missed.map((id) => items.get(id)?.ro ?? id))
+  let missedWords = $derived(quiz.missed.map((id) => items.get(id)?.text ?? id))
   let rate = $derived(quiz.total ? quiz.firstTry / quiz.total : 0)
 </script>
 
@@ -521,7 +521,7 @@
           <p class="small14">{t('quiz.correction.presque')}</p>
         {/if}
         {#if item && (q.kind === 'trous' || q.kind === 'ordre' || verdict !== 'juste')}
-          <p class="small14 muted"><b lang="ro">{item.ro}</b> : {item.fr}</p>
+          <p class="small14 muted"><b lang="ro">{item.text}</b> : {item.fr}</p>
         {/if}
         {#if verdict === 'faux' && queued}
           <p class="small12 queued">{t('quiz.correction.ajoute')}</p>

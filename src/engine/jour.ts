@@ -169,7 +169,7 @@ function qcm<T>(answer: T, others: T[], rng: Rng): { choices: T[]; answerIndex: 
 
 /** Distracteurs : d'abord les autres mots de la session, complétés par le reste du pack (même type). */
 function others(item: CardItem, mates: CardItem[], pool: CardItem[], field: 'ro' | 'fr', rng: Rng): string[] {
-  const val = (c: CardItem) => (field === 'fr' ? shortFr(c.fr) : c.ro)
+  const val = (c: CardItem) => (field === 'fr' ? shortFr(c.fr) : c.text)
   const seen = new Set([normalize(val(item))])
   const out: string[] = []
   const rest = shuffle(pool.filter((c) => c.type === item.type && !mates.includes(c)), rng)
@@ -220,8 +220,8 @@ function orderSource(item: CardItem, scene?: Scene): { ro: string; fr: string; w
     return n >= 3 && n <= 9 && !ro.includes('—')
   }
   for (const l of scene?.lines ?? []) if (l.refs.includes(item.id) && ok(plainLine(l.ro))) return { ro: plainLine(l.ro), fr: l.fr, who: l.who }
-  const ex = item.examples.find((e) => ok(e.ro))
-  return ex ? { ro: ex.ro, fr: ex.fr } : undefined
+  const ex = item.examples.find((e) => ok(e.text))
+  return ex ? { ro: ex.text, fr: ex.fr } : undefined
 }
 
 function whoSays(scene: Scene | undefined, itemId: string): AllyId | undefined {
@@ -239,8 +239,8 @@ export function buildJourExercises(fresh: CardItem[], pool: CardItem[], rng: Rng
   const out: JourEx[] = []
   const key = (k: string) => `${k}~${out.length}`
 
-  const ecoute = (it: CardItem): JourEx => ({ kind: 'ecoute', key: key('ecoute'), itemId: it.id, speak: it.ro, who: whoSays(scene, it.id), ...qcm(shortFr(it.fr), others(it, fresh, pool, 'fr', rng), rng) })
-  const prodQcm = (it: CardItem): JourEx => ({ kind: 'qcm-prod', key: key('qcm-prod'), itemId: it.id, prompt: shortFr(it.fr), ...qcm(it.ro, others(it, fresh, pool, 'ro', rng), rng) })
+  const ecoute = (it: CardItem): JourEx => ({ kind: 'ecoute', key: key('ecoute'), itemId: it.id, speak: it.text, who: whoSays(scene, it.id), ...qcm(shortFr(it.fr), others(it, fresh, pool, 'fr', rng), rng) })
+  const prodQcm = (it: CardItem): JourEx => ({ kind: 'qcm-prod', key: key('qcm-prod'), itemId: it.id, prompt: shortFr(it.fr), ...qcm(it.text, others(it, fresh, pool, 'ro', rng), rng) })
   const trous = (it: CardItem): JourEx | undefined => {
     if (!scene) return undefined
     const r = clozeRound(scene, it.id, rng)
@@ -256,17 +256,17 @@ export function buildJourExercises(fresh: CardItem[], pool: CardItem[], rng: Rng
     return { kind: 'ordre', key: key('ordre'), itemId: it.id, who: src.who, fr: src.fr, words: w, tiles }
   }
 
-  const taper = (it: CardItem): JourEx => ({ kind: 'taper', key: key('taper'), itemId: it.id, prompt: shortFr(it.fr), accepted: [it.ro, ...(it.alt ?? []).map((a) => a.ro)].flatMap(acceptedForms), answer: it.ro })
+  const taper = (it: CardItem): JourEx => ({ kind: 'taper', key: key('taper'), itemId: it.id, prompt: shortFr(it.fr), accepted: [it.text, ...(it.alt ?? []).map((a) => a.text)].flatMap(acceptedForms), answer: it.text })
   const dictee = (it: CardItem): JourEx | undefined => {
     const src = orderSource(it, scene)
-    const text = src?.ro ?? it.ro
+    const text = src?.ro ?? it.text
     return { kind: 'dictee', key: key('dictee'), itemId: it.id, speak: text, who: src?.who, accepted: [normalize(text)], answer: text }
   }
 
   out.push(ecoute(at(0)))
   out.push(dictee(at(1))!)
   if (words.length >= 3) {
-    const pairs = words.map((it) => ({ itemId: it.id, ro: it.ro, fr: shortFr(it.fr) }))
+    const pairs = words.map((it) => ({ itemId: it.id, ro: it.text, fr: shortFr(it.fr) }))
     out.push({ kind: 'paires', key: key('paires'), pairs, right: shuffle(pairs.map((_, i) => i), rng) })
   }
   out.push(trous(at(2)) ?? prodQcm(at(2)))

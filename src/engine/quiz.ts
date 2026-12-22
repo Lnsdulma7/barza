@@ -135,13 +135,13 @@ export function sentenceTiles(ro: string): string[] {
 
 /** Exemple utilisable pour « mots dans l'ordre » : 3 à 9 mots, pas de dialogue. */
 function orderExample(item: CardItem) {
-  return item.examples.find((e) => !e.ro.includes('—') && sentenceTiles(e.ro).length >= 3 && sentenceTiles(e.ro).length <= 9)
+  return item.examples.find((e) => !e.text.includes('—') && sentenceTiles(e.text).length >= 3 && sentenceTiles(e.text).length <= 9)
 }
 
 /** Formes cherchées dans un exemple pour la phrase à trous (mot de base et formes fléchies). */
 function clozeCandidates(item: CardItem): string[] {
   if (item.type !== 'vocab') return []
-  const base = item.ro.replace(/^a\s+/, '')
+  const base = item.text.replace(/^a\s+/, '')
   const forms = Object.values(item.forms ?? {})
   // Pour les réfléchis (« mă satur »), on cherche le verbe sans le pronom.
   const words = [base, ...forms].flatMap((f) => [f, f.split(/\s+/).at(-1) ?? f])
@@ -153,16 +153,16 @@ export function findCloze(item: CardItem): Question['cloze'] & { word: string } 
   const cands = clozeCandidates(item)
   for (const ex of item.examples) {
     const re = /[\p{L}'-]+/gu
-    for (const m of ex.ro.matchAll(re)) {
+    for (const m of ex.text.matchAll(re)) {
       const tok = m[0]
       // Une traduction qui cite déjà le mot (« la plăcintă ») trahirait la réponse : on passe à l'exemple suivant.
-      if (cands.some((c) => normalize(c) === normalize(tok)) && !revealsAnswer(ex.fr, tok) && !revealsAnswer(ex.fr, item.ro)) {
+      if (cands.some((c) => normalize(c) === normalize(tok)) && !revealsAnswer(ex.fr, tok) && !revealsAnswer(ex.fr, item.text)) {
         const i = m.index ?? 0
         return {
           word: tok,
-          before: ex.ro.slice(0, i),
-          after: ex.ro.slice(i + tok.length),
-          hint: item.ro,
+          before: ex.text.slice(0, i),
+          after: ex.text.slice(i + tok.length),
+          hint: item.text,
           translation: ex.fr,
         }
       }
@@ -186,7 +186,7 @@ export function kindsFor(item: CardItem, pool: CardItem[]): QuizKind[] {
  * Trois distracteurs : même type d'élément, de préférence même nature (nom, verbe…) et même thème,
  * sans doublon de texte avec la bonne réponse.
  */
-export function pickDistractors(item: CardItem, pool: CardItem[], field: 'ro' | 'fr', rng: Rng): string[] {
+export function pickDistractors(item: CardItem, pool: CardItem[], field: 'text' | 'fr', rng: Rng): string[] {
   const theme = item.tags.find((t) => t.startsWith('theme:'))
   const pos = item.type === 'vocab' ? item.pos : undefined
   const score = (c: CardItem) =>
@@ -213,7 +213,7 @@ export function extraWords(item: CardItem, words: string[], pool: CardItem[], co
   const own = item.type === 'vocab' ? Object.values(item.forms ?? {}).filter((f) => !f.includes(' ')) : []
   const others = pool
     .filter((it) => it.id !== item.id)
-    .flatMap((it) => it.examples.flatMap((e) => sentenceTiles(e.ro)))
+    .flatMap((it) => it.examples.flatMap((e) => sentenceTiles(e.text)))
     .map((w) => w.toLocaleLowerCase('ro'))
   const out: string[] = []
   for (const w of [...shuffle(own, rng), ...shuffle([...new Set(others)], rng)]) {
@@ -234,17 +234,17 @@ export function buildQuestion(item: CardItem, kind: QuizKind, pool: CardItem[], 
     case 'qcm-rec':
     case 'qcm-prod': {
       const toFr = kind === 'qcm-rec'
-      const field = toFr ? 'fr' : 'ro'
+      const field = toFr ? 'fr' : 'text'
       const choices = shuffle([item[field], ...pickDistractors(item, pool, field, rng)], rng)
       return {
         ...base,
         instruction: toFr ? (item.type === 'phrase' ? t('quizTypes.consigneExpression') : t('quizTypes.consigneMot')) : t('quizTypes.consigneRoumain'),
-        prompt: toFr ? item.ro : item.fr,
+        prompt: toFr ? item.text : item.fr,
         promptLang: toFr ? 'ro' : 'fr',
         choices,
         answerIndex: choices.indexOf(item[field]),
         answer: item[field],
-        speak: item.ro,
+        speak: item.text,
       }
     }
     case 'taper':
@@ -253,9 +253,9 @@ export function buildQuestion(item: CardItem, kind: QuizKind, pool: CardItem[], 
         instruction: t('quizTypes.consigneTaper'),
         prompt: item.fr,
         promptLang: 'fr',
-        answer: item.ro,
-        accepted: [item.ro, ...(item.alt ?? []).map((a) => a.ro)].flatMap(acceptedForms),
-        speak: item.ro,
+        answer: item.text,
+        accepted: [item.text, ...(item.alt ?? []).map((a) => a.text)].flatMap(acceptedForms),
+        speak: item.text,
       }
     case 'trous': {
       const c = findCloze(item)
@@ -275,7 +275,7 @@ export function buildQuestion(item: CardItem, kind: QuizKind, pool: CardItem[], 
     case 'ordre': {
       const ex = orderExample(item)
       if (!ex) throw new Error(`Pas de phrase à remettre dans l'ordre pour ${item.id}`)
-      const words = sentenceTiles(ex.ro)
+      const words = sentenceTiles(ex.text)
       let tiles = shuffle(words, rng)
       // Jamais déjà dans le bon ordre.
       for (let i = 0; i < 5 && tiles.join(' ') === words.join(' '); i++) tiles = shuffle(words, rng)
@@ -295,7 +295,7 @@ export function buildQuestion(item: CardItem, kind: QuizKind, pool: CardItem[], 
         ...(extras.length ? { extra: extras.length } : {}),
         answer: words.join(' '),
         accepted: [words.join(' ')],
-        speak: ex.ro,
+        speak: ex.text,
       }
     }
   }

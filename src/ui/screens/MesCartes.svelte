@@ -116,7 +116,7 @@
         <a class="row" href="#/reviser/carte/{encodeURIComponent(r.item.id)}" onclick={remember}>
           <span class="txt">
             <span class="ro-line">
-              <span lang="ro" class="ro">{r.item.ro}</span>
+              <span lang="ro" class="ro">{r.item.text}</span>
               {#if r.item.region}<span class="md">MD</span>{/if}
             </span>
             <span class="fr">{r.item.fr}</span>

@@ -98,13 +98,13 @@ export function fallTime(t: number, tempo = 1): number {
   return Math.round((5200 - 1600 * k) * tempo)
 }
 
-type Noun = CardItem & { ro: string; gender: Gender }
+type Noun = CardItem & { text: string; gender: Gender }
 
 export function nounsOf(pool: Iterable<CardItem>): Noun[] {
   const out: Noun[] = []
   for (const it of pool) {
-    const v = it as CardItem & { pos?: string; gender?: Gender; ro?: string }
-    if (it.type === 'vocab' && !it.deprecated && v.pos === 'nom' && v.gender && v.ro && !v.ro.includes(' ')) out.push(v as Noun)
+    const v = it as CardItem & { pos?: string; gender?: Gender; text?: string }
+    if (it.type === 'vocab' && !it.deprecated && v.pos === 'nom' && v.gender && v.text && !v.text.includes(' ')) out.push(v as Noun)
   }
   return out
 }
@@ -140,7 +140,7 @@ export function buildVendange(pool: Iterable<CardItem>, rule: VendangeRule, rng:
     let x = rng()
     if (Math.abs(x - lastX) < 0.3) x = (x + 0.5) % 1
     lastX = x
-    out.push({ id, itemId: n.id, word: n.ro, gender: n.gender, ok, at: t, fall: fallTime(t, tempo), x: x * 0.8 })
+    out.push({ id, itemId: n.id, word: n.text, gender: n.gender, ok, at: t, fall: fallTime(t, tempo), x: x * 0.8 })
   })
   return out
 }
