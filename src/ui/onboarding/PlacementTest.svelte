@@ -2,19 +2,25 @@
   import { t } from '../../i18n'
   import { tx } from '../../engine/langs'
   import SonIcone from '../SonIcone.svelte'
-  // O4 : test de positionnement en 4 blocs. Pas de correction affichée pendant le test :
+  // O4 : test de positionnement, en 4 blocs. Pas de correction affichée pendant le test :
   // le bilan arrive en O5. « Je ne sais pas » compte comme une erreur, sans pénalité de plus.
+  // Test unique à longueur adaptative (plus de choix « rapide »/« complet », voir placement.ts) :
+  // on pose d'abord le cœur (12 questions) puis, seulement si le profil est avancé ou ambigu,
+  // on enchaîne sur les questions restantes sans que l'utilisateur ait rien à choisir.
   import './onboarding.css'
   import data from '../../../content/placement/test-positionnement.json'
-  import { placementSubset, scorePlacement, shuffledChoices, type Outcome, type PlacementMode, type PlacementResult, type PlacementTest } from '../../engine/placement'
+  import { placementCore, placementContinuation, scorePlacement, shouldContinuePlacement, shuffledChoices, type Outcome, type PlacementResult, type PlacementTest } from '../../engine/placement'
   import { romanianVoices, speakTarget } from '../speech'
   import { db } from '../../db/db'
 
-  let { onDone, mode = 'complet' }: { onDone: (r: PlacementResult | null) => void; mode?: PlacementMode } = $props()
+  let { onDone }: { onDone: (r: PlacementResult | null) => void } = $props()
 
-  const test = placementSubset(data as unknown as PlacementTest, mode)
-  const blocks = test.blocks
-  const total = blocks.reduce((n, b) => n + b.questions.length, 0)
+  const full = data as unknown as PlacementTest
+  const core = placementCore(full)
+
+  let blocks = $state(core.blocks)
+  let extended = $state(false)
+  let total = $derived(blocks.reduce((n, b) => n + b.questions.length, 0))
 
   let b = $state(0)
   let q = $state(0)
@@ -54,13 +60,25 @@
       q++
       if (block.audio) speakTarget(block.questions[q].ro, { lang: 'ro' })
     } else if (b + 1 < blocks.length) enterBlock(b + 1)
-    else finish()
+    else continueOrFinish()
     window.scrollTo(0, 0)
+  }
+
+  /** Fin du cœur : on continue avec les questions restantes sur un profil avancé ou ambigu, sinon on conclut. */
+  function continueOrFinish() {
+    if (!extended && shouldContinuePlacement(scorePlacement(full, answers))) {
+      extended = true
+      const rest = placementContinuation(full, core).blocks
+      blocks = [...blocks, ...rest]
+      enterBlock(b + 1)
+      return
+    }
+    finish()
   }
 
   function finish() {
     if (Object.keys(answers).length === 0) return onDone(null)
-    onDone(scorePlacement(test, answers))
+    onDone(scorePlacement(full, answers))
   }
 
   function quit() {
@@ -88,7 +106,7 @@
       <p>{t('placementTest.blocPasseTexte')}</p>
     </div>
     <div class="ob-fill"></div>
-    <div class="ob-cta"><button class="btn block" onclick={() => (b + 1 < blocks.length ? enterBlock(b + 1) : finish())}>{t('placementTest.continuer')}</button></div>
+    <div class="ob-cta"><button class="btn block" onclick={() => (b + 1 < blocks.length ? enterBlock(b + 1) : continueOrFinish())}>{t('placementTest.continuer')}</button></div>
   {:else}
     <div class="prompt">
       <span class="muted instr">{tx(question.instruction)}</span>

@@ -5,8 +5,10 @@ import data from '../content/placement/test-positionnement.json'
 import {
   checkPlacementTest,
   initialGoal,
-  placementSubset,
+  placementCore,
+  placementContinuation,
   scorePlacement,
+  shouldContinuePlacement,
   shouldShowOnboarding,
   shuffledChoices,
   ONBOARDING_VERSION,
@@ -141,17 +143,54 @@ describe('premier lancement', () => {
   })
 })
 
-describe('test rapide', () => {
-  it('garde une question par niveau et par bloc (12 questions) et reste notable', () => {
-    const quick = placementSubset(test_, 'rapide')
-    expect(quick.blocks.every((b) => b.questions.length === 3)).toBe(true)
-    expect(quick.blocks.flatMap((b) => b.questions)).toHaveLength(12)
+describe('test adaptatif (cœur + continuation)', () => {
+  const core = placementCore(test_)
+  const coreByLevel = (l: string) => core.blocks.flatMap((b) => b.questions).filter((q) => q.level === l).map((q) => q.id)
+
+  /** Réponses sur le cœur seul : `ok` justes par niveau (sur 4, un par bloc), fausses ensuite. */
+  function coreAnswers(ok: Partial<Record<string, number>>): Record<string, Outcome> {
+    const out: Record<string, Outcome> = {}
+    for (const level of ['B1', 'B2', 'C1']) {
+      const ids = coreByLevel(level)
+      ids.forEach((id, i) => (out[id] = i < (ok[level] ?? 0) ? 'juste' : 'faux'))
+    }
+    return out
+  }
+
+  it('le cœur garde une question par niveau et par bloc (12 questions)', () => {
+    expect(core.blocks.every((b) => b.questions.length === 3)).toBe(true)
+    expect(core.blocks.flatMap((b) => b.questions)).toHaveLength(12)
     const ids = new Set(all.map((q) => q.id))
-    expect(quick.blocks.flatMap((b) => b.questions).every((q) => ids.has(q.id))).toBe(true)
-    const answers = Object.fromEntries(quick.blocks.flatMap((b) => b.questions).map((q) => [q.id, 'juste' as Outcome]))
-    expect(scorePlacement(quick, answers).level).toBe('C1')
+    expect(core.blocks.flatMap((b) => b.questions).every((q) => ids.has(q.id))).toBe(true)
+    expect(scorePlacement(core, coreAnswers({ B1: 4, B2: 4, C1: 4 })).level).toBe('C1')
   })
-  it('le test complet reste entier', () => {
-    expect(placementSubset(test_, 'complet')).toBe(test_)
+
+  it('la continuation couvre exactement les questions hors cœur (16 questions)', () => {
+    const rest = placementContinuation(test_, core)
+    const restIds = new Set(rest.blocks.flatMap((b) => b.questions.map((q) => q.id)))
+    const coreIds = new Set(core.blocks.flatMap((b) => b.questions.map((q) => q.id)))
+    expect(restIds.size).toBe(16)
+    for (const id of restIds) expect(coreIds.has(id)).toBe(false)
+    expect(restIds.size + coreIds.size).toBe(all.length)
+  })
+
+  it('on s’arrête sur un profil net : débutant ou B1 solide', () => {
+    expect(scorePlacement(core, coreAnswers({ B1: 0 })).label).toBe('B1 · palier 1')
+    expect(shouldContinuePlacement(scorePlacement(core, coreAnswers({ B1: 0 })))).toBe(false)
+    expect(scorePlacement(core, coreAnswers({ B1: 3 })).label).toBe('B1 · palier 2')
+    expect(shouldContinuePlacement(scorePlacement(core, coreAnswers({ B1: 3 })))).toBe(false)
+  })
+
+  it('on continue sur un profil avancé ou ambigu : B1 palier 3, ou B2/C1', () => {
+    expect(scorePlacement(core, coreAnswers({ B1: 4, B2: 2 })).label).toBe('B1 · palier 3')
+    expect(shouldContinuePlacement(scorePlacement(core, coreAnswers({ B1: 4, B2: 2 })))).toBe(true)
+    expect(shouldContinuePlacement(scorePlacement(core, coreAnswers({ B1: 4, B2: 3, C1: 1 })))).toBe(true)
+  })
+
+  it('on s’arrête aussi sur un sans-faute : le cœur a déjà posé la seule question C1 de chaque bloc', () => {
+    const perfect = scorePlacement(core, coreAnswers({ B1: 4, B2: 4, C1: 4 }))
+    expect(perfect.level).toBe('C1')
+    expect(perfect.correct).toBe(perfect.total)
+    expect(shouldContinuePlacement(perfect)).toBe(false)
   })
 })

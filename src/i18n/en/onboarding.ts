@@ -104,10 +104,7 @@ export const premiereLangue = {
   modifier: 'Change',
   langueInterface: 'App language',
   niveauTitre: 'Let’s see where you stand in {langue}',
-  rapide: { nom: 'Quick test', detail: '12 questions · an estimate of your level' },
-  complet: { nom: 'Full test', detail: '28 questions · better-targeted lessons' },
-  conseille: 'recommended',
+  test: { nom: 'Level test', detail: 'A few questions, or many more, depending on your level. It stops as soon as it is sure of your level.' },
   commencerTest: 'Start the test',
   jeDebute: 'I’m a beginner in {langue}',
-  aria: 'Test type',
 }
