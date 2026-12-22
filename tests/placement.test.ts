@@ -52,6 +52,10 @@ describe('contenu du test de positionnement', () => {
     const c = shuffledChoices(q, () => 0.3)
     expect([...c].sort()).toEqual([q.answer, ...q.distractors].sort())
   })
+  it('rejette un thème inconnu', () => {
+    const bad: PlacementTest = { ...test_, blocks: [{ ...test_.blocks[0], questions: [{ ...all[0], theme: ['voyages' as never] }] }] }
+    expect(checkPlacementTest(bad)).toEqual([`${all[0].id} : thème inconnu « voyages »`])
+  })
 })
 
 describe('niveau estimé', () => {

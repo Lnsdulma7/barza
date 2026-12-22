@@ -26,6 +26,7 @@ export interface PlacementQuestion {
 export type Ressenti = 1 | 2 | 3 | 4 | 5
 /** Raison d'apprendre (même écran) ; sert seulement à préférer un item du même thème, à difficulté égale. */
 export type Raison = 'famille' | 'voyage' | 'travail' | 'etudes' | 'installer' | 'culture' | 'plaisir'
+export const RAISONS: Raison[] = ['famille', 'voyage', 'travail', 'etudes', 'installer', 'culture', 'plaisir']
 
 /** Mapping décidé avec ce fil : 1-3 → B1, 4 → B2, 5 → C1. Le ressenti ne fait que choisir par où commencer. */
 export function startLevelFromRessenti(r: Ressenti): Level {
@@ -159,6 +160,7 @@ export function checkPlacementTest(test: PlacementTest): string[] {
         if (/[şţŞŢ]/u.test(s)) out.push(`${q.id} : cédille interdite dans « ${s} »`)
       if (!b.audio && !q.ro.includes('____') && !q.ro.includes('**') && !tx(q.instruction).includes('phrase') && !tx(q.instruction).includes('expression'))
         out.push(`${q.id} : rien n'est ciblé dans la phrase`)
+      for (const th of q.theme ?? []) if (!RAISONS.includes(th)) out.push(`${q.id} : thème inconnu « ${th} »`)
     }
   return out
 }
