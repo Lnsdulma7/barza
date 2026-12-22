@@ -70,8 +70,11 @@ export const onboarding = {
 export const placementTest = {
   avancementAria: 'Avancement du test',
   quitterAria: 'Quitter le test',
-  bloc: 'Bloc {n} sur {total} · {titre}',
-  question: 'question {n}',
+  bloc: '{titre}',
+  question: '{n}/{max}',
+  questionMax: '{n}/{max} max',
+  onContinue: 'On continue un peu',
+  onContinueTexte: 'Ton niveau est plus élevé ou plus difficile à situer : jusqu’à {max} questions de plus pour être précis.',
   blocPasse: 'Bloc écoute passé',
   blocPasseTexte: 'Aucune voix roumaine n’est disponible sur ce téléphone. Ce bloc ne compte pas dans ton résultat ; tu pourras refaire le test depuis le Profil une fois la voix installée.',
   continuer: 'Continuer',

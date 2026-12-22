@@ -69,8 +69,11 @@ export const onboarding = {
 export const placementTest = {
   avancementAria: 'Test progress',
   quitterAria: 'Quit the test',
-  bloc: 'Block {n} of {total} · {titre}',
-  question: 'question {n}',
+  bloc: '{titre}',
+  question: '{n}/{max}',
+  questionMax: '{n}/{max} max',
+  onContinue: 'Let’s go a bit further',
+  onContinueTexte: 'Your level is higher or harder to pin down: up to {max} more questions to be precise.',
   blocPasse: 'Listening block skipped',
   blocPasseTexte: 'No Romanian voice is available on this phone. This block doesn’t count in your result; you can retake the test from the Profile once the voice is installed.',
   continuer: 'Continue',
