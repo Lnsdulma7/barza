@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.151.0 — 2026-12-22
+
+Minutes par jour : les crans (5, 10, 15, 20) et leur équivalent XP vivent dans un seul tableau (`LADDER`, engine/minutes.ts). Passer à 30 min au lieu de 20 = changer ce tableau (plafonds de la session dans `CAPS`). Rien de visible.
+
 ## 0.150.0 — 2026-12-22
 
 Storklang v9 : trois packs d'anglais A2 de plus.

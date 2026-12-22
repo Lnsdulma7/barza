@@ -3,7 +3,7 @@
 // cartes, historique, tentatives, journal… ne sont jamais lus en écriture ici.
 import { db, DEFAULT_PROFILE, DEFAULT_SETTINGS, type BarzaDB, type Profile, type Settings } from './db'
 import { dayKey } from '../engine/xp'
-import { frozenHistory, minutesFor, minutesFromXpGoal, withMinutes, type Minutes } from '../engine/minutes'
+import { frozenHistory, minutesFor, xpGoalFor, minutesFromXpGoal, withMinutes, type Minutes } from '../engine/minutes'
 import { ONBOARDING_VERSION, shouldShowOnboarding, type PlacementResult } from '../engine/placement'
 
 /** Fusionne un changement dans le profil (créé avec les valeurs par défaut s'il n'existe pas). */
@@ -62,7 +62,7 @@ export async function saveDailyMinutes(value: Minutes, opts: { immediate?: boole
   await base.transaction('rw', base.profile, async () => {
     const cur = { ...DEFAULT_PROFILE, ...(await base.profile.get('me')) }
     const history = withMinutes(frozenHistory(cur), value, today, { current: minutesFor(cur, today), immediate: opts.immediate })
-    const xpGoal = ({ 5: 200, 10: 400, 15: 600, 20: 900 } as const)[value]
+    const xpGoal = xpGoalFor(value)
     await base.profile.put({ ...cur, dailyMinutes: history, ...(opts.immediate ? { dailyGoalXp: xpGoal, dailyGoal: xpGoal / 10 } : {}), id: 'me' })
   })
 }
