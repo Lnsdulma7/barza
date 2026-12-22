@@ -1,9 +1,8 @@
 // Voyage, rangs et récompenses (v0.12) côté base locale.
 // Récompenses déjà montrées = lignes `achievements` (« etape:orhei », « palier:B1-2 ») : elles servent aussi
 // de plancher, un palier obtenu ne se perd jamais. Pas d'attente de `packsReady` (requêtes suivies par liveQuery).
-import voyageFile from '../../content/voyage/voyage.json'
 import { journeyProgress, metAllies, type Ally, type AllyId, type JourneyProgress, type Stage, type VoyageFile } from '../engine/journey'
-import queteFile from '../../content/quete/quete.json'
+import { WORLD_QUETE, WORLD_VOYAGE } from './world'
 import { openStageIndex, superBossAchievement, type QueteFile } from '../engine/quete'
 import { levelProgress, type CanDoState } from '../engine/progress'
 import { CECR_LEVELS, currentPalierIndex, nextPalier, PALIERS, type CanDoCounts, type NextPalier, type Palier } from '../engine/rank'
@@ -11,7 +10,7 @@ import { db, type BarzaDB } from './db'
 import { CANDO_GOALS } from './progress-data'
 import { loadXpContext } from './xp-data'
 
-export const VOYAGE = voyageFile as VoyageFile
+export const VOYAGE: VoyageFile = WORLD_VOYAGE
 export const STAGES: Stage[] = VOYAGE.stages
 export const ALLIES = new Map<AllyId, Ally>(VOYAGE.allies.map((a) => [a.id, a]))
 
@@ -49,8 +48,8 @@ export async function loadJourneyContext(now = new Date(), base: BarzaDB = db): 
   const journey = journeyProgress(STAGES, xp)
   // Les récompenses d'étape (coffre, allié, accessoire) s'ouvrent comme la ville : XP de l'étape ET super boss de la
   // précédente vaincu (VALIDÉ le 2026-12-13, appliqué en v0.19.3).
-  const beaten = new Set((queteFile as QueteFile).cities.map((c) => c.superBoss.id).filter((id) => done.has(superBossAchievement(id))))
-  const open = openStageIndex(queteFile as QueteFile, journey.index, beaten)
+  const beaten = new Set(WORLD_QUETE.cities.map((c) => c.superBoss.id).filter((id) => done.has(superBossAchievement(id))))
+  const open = openStageIndex(WORLD_QUETE, journey.index, beaten)
   const openStage = STAGES[open]
   let pending: Reward | undefined
   if (open > 0 && !done.has(`etape:${openStage.id}`)) pending = { kind: 'etape', index: open, stage: openStage }

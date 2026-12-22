@@ -4,8 +4,12 @@
 
 import type { Localized } from './langs'
 
-export type AllyId = 'bunica' | 'nanas' | 'cumatra' | 'andrei' | 'nicu' | 'lilia'
+export type RoAllyId = 'bunica' | 'nanas' | 'cumatra' | 'andrei' | 'nicu' | 'lilia'
+/** Alliés du monde anglais (voyage.en.json). */
+export type EnAllyId = 'peggy' | 'olly' | 'rosie' | 'dev' | 'morwenna' | 'hamish'
+export type AllyId = RoAllyId | EnAllyId
 export const ALLY_IDS: AllyId[] = ['andrei', 'nicu', 'lilia', 'bunica', 'cumatra', 'nanas']
+export const EN_ALLY_IDS: EnAllyId[] = ['peggy', 'olly', 'rosie', 'dev', 'morwenna', 'hamish']
 export type IconId = 'sac' | 'carnet' | 'bol' | 'parchemin'
 
 export interface Line { ro: string; fr: string; region?: { code: string; note: Localized } }
@@ -81,6 +85,8 @@ const RO_SPACE = /\s[!?:;]/
 export function validateVoyage(v: VoyageFile): string[] {
   const errs: string[] = []
   const allyIds = new Set(v.allies.map((a) => a.id))
+  const expected = v.allies.some((a) => (EN_ALLY_IDS as string[]).includes(a.id)) ? EN_ALLY_IDS : ALLY_IDS
+  for (const id of expected) if (!allyIds.has(id)) errs.push(`allié manquant : ${id}`)
   if (v.stages[0]?.xp !== 0) errs.push('la première étape doit être à 0 XP')
   const seen = new Set<string>()
   v.stages.forEach((s, i) => {
@@ -89,7 +95,7 @@ export function validateVoyage(v: VoyageFile): string[] {
     if (i > 0 && s.xp <= v.stages[i - 1].xp) errs.push(`étape ${s.id} : seuil non croissant`)
     for (const a of [...s.allies, s.greeting.ally]) if (!allyIds.has(a)) errs.push(`étape ${s.id} : allié inconnu ${a}`)
   })
-  for (const a of ALLY_IDS) {
+  for (const a of allyIds) {
     const n = v.stages.filter((s) => s.allies.includes(a)).length
     if (n !== 1) errs.push(`allié ${a} : rencontré dans ${n} étape(s) au lieu d'une`)
   }
