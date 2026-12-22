@@ -1,7 +1,9 @@
+import { readdirSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import quete from '../content/quete/quete.json'
+import queteEn from '../content/quete/quete.en.json'
 import voyage from '../content/voyage/voyage.json'
-import { cityOf, defiDialogue, openStageIndex, souvenirsFound, validateQuete, type QueteFile } from '../src/engine/quete'
+import { cityOf, defiDialogue, normalizeQuete, openStageIndex, souvenirsFound, validateQuete, type QueteFile } from '../src/engine/quete'
 
 const Q = quete as QueteFile
 const stageIds = voyage.stages.map((s) => s.id)
@@ -39,5 +41,37 @@ describe('quête de Barza', () => {
 
   it('un souvenir du frère par super boss vaincu', () => {
     expect(souvenirsFound(Q, new Set(['muma']))).toEqual(['ruban'])
+  })
+})
+
+describe('quête du monde anglais', () => {
+  const EN = normalizeQuete(queteEn)
+  const stages = ['london', 'windsor', 'sherwood', 'fens', 'durham', 'cornwall', 'yorkshire', 'highlands']
+
+  it('8 villes, 16 boss, répliques complètes, sans « text » oublié', () => {
+    expect(validateQuete(EN, stages)).toEqual([])
+    expect(EN.cities).toHaveLength(8)
+    expect(EN.cities.flatMap((c) => [c.superBoss.id, c.apprendreBoss.id])).toHaveLength(16)
+  })
+
+  it('chaque boss a ses 4 dessins et ses répliques ont une traduction française', () => {
+    const files = readdirSync('src/assets/boss')
+    for (const c of EN.cities) {
+      for (const b of [c.superBoss, c.apprendreBoss]) {
+        for (const m of ['defi', 'moqueur', 'touche', 'vaincu']) expect(files, `${b.id}-${m}`).toContain(`${b.id}-${m}.svg`)
+        for (const l of Object.values(b.lines)) expect(l.fr.length).toBeGreaterThan(3)
+      }
+    }
+  })
+
+  it('aucun identifiant de boss anglais ne recoupe un boss roumain', () => {
+    const ro = new Set(Q.cities.flatMap((c) => [c.superBoss.id, c.apprendreBoss.id]))
+    for (const c of EN.cities) for (const id of [c.superBoss.id, c.apprendreBoss.id]) expect(ro.has(id)).toBe(false)
+  })
+
+  it('le défi anglais se lit dans les bulles existantes', () => {
+    const d = defiDialogue(EN, EN.cities[0].superBoss)
+    expect(d[0].ro).toBe('Two heads, two questions. Who are you?')
+    expect(d[1].ro).toBe('I’m looking for my brother. Will you let me through?')
   })
 })

@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.143.0 — 2026-12-22
+
+Storklang v9 : les 16 boss du monde anglais entrent dans l'app (données seulement).
+
+- 64 dessins origami (8 super boss de ville et 8 boss d'Apprendre, 4 humeurs chacun), tels que figés dans le fil des maquettes
+- Quête anglaise `content/quete/quete.en.json` : 8 villes de Londres aux Highlands, répliques en anglais américain simple, relues par un relecteur indépendant (non natif, 9 corrections), traduites en français
+- Le moteur lit le texte appris sous `text` (`normalizeQuete`) ; `queteOf(lang)` choisit la quête. Pas encore branchée aux écrans : les étapes du voyage anglais viennent ensuite
+- Exemples de prix en dollars dans le pack Nombres (anglais américain partout)
+
 ## 0.142.0 — 2026-12-22
 
 Storklang v9 : trois nouveaux packs d'anglais A1.

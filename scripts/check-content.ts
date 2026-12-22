@@ -46,7 +46,7 @@ if (voyageErrs.length) {
 console.log(`✓ voyage valide : ${voyage.stages.length} étapes, ${voyage.allies.length} alliés.`)
 
 // Quête de Barza (v0.17) : 8 villes alignées sur le voyage, répliques complètes, diacritiques.
-import { validateQuete, type QueteFile } from '../src/engine/quete.ts'
+import { normalizeQuete, validateQuete, type QueteFile } from '../src/engine/quete.ts'
 const quete: QueteFile = JSON.parse(readFileSync('content/quete/quete.json', 'utf8'))
 const queteErrs = validateQuete(quete, voyage.stages.map((s) => s.id))
 if (queteErrs.length) {
@@ -54,6 +54,13 @@ if (queteErrs.length) {
   process.exit(1)
 }
 console.log(`✓ quête valide : ${quete.cities.length} villes, ${quete.cities.length * 2} boss.`)
+const queteEn = normalizeQuete(JSON.parse(readFileSync('content/quete/quete.en.json', 'utf8')))
+const queteEnErrs = validateQuete(queteEn, queteEn.cities.map((c) => c.stage))
+if (queteEnErrs.length) {
+  for (const e of queteEnErrs) console.error(`✗ [quête en] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ quête anglaise valide : ${queteEn.cities.length} villes, ${queteEn.cities.length * 2} boss.`)
 
 // Fêtes (v0.13) : calendrier cohérent avec les packs des fêtes.
 import { validateCalendrier, type CalendrierFile } from '../src/engine/fetes.ts'
