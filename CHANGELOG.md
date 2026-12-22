@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.133.0 — 2026-12-22
+
+Storklang v9 : orthographe italienne et allemande.
+
+- Le contrôle orthographique passe de nspell à Nodehun (le vrai Hunspell, module natif, outil de développement seulement) : l'italien est vérifié, les mots composés allemands sont acceptés et l'allemand redevient bloquant
+
 ## 0.132.0 — 2026-12-22
 
 Storklang v9 : garde-fous de qualité du contenu (langues latines et français).

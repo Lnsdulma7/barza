@@ -2,7 +2,7 @@
 
 Sans budget de relecture native, la qualité repose sur **quatre couches**, de la moins chère à la plus fine. Aucune ne fait de l'agent relecteur un « natif » : il ne l'est pas, et l'app ne le prétend jamais.
 
-1. **Contrôles automatiques** (`npm run check:content`, bloquants en CI via `npm test`) : `scripts/content-check.ts` (schéma, IDs, règles par langue, exercices) et `scripts/content-quality.ts` (orthographe Hunspell en anglais, français, espagnol, allemand ; typographie par langue ; exemples qui contiennent leur mot ; fuite de la réponse ; majuscule de phrase ; relecture indépendante notée dans le journal du pack). Mots propres au jeu : `content/lexique/<langue>.txt`.
+1. **Contrôles automatiques** (`npm run check:content`, bloquants en CI via `npm test`) : `scripts/content-check.ts` (schéma, IDs, règles par langue, exercices) et `scripts/content-quality.ts` (orthographe Hunspell (Nodehun) en anglais, français, espagnol, italien, allemand ; typographie par langue ; exemples qui contiennent leur mot ; fuite de la réponse ; majuscule de phrase ; relecture indépendante notée dans le journal du pack). Mots propres au jeu : `content/lexique/<langue>.txt`.
 2. **Relecteur indépendant par langue** : un agent sans contexte de production relit chaque lot avec la checklist de sa langue (ci-dessous), sans modifier les fichiers. Il sépare **erreurs certaines**, **améliorations** et **doutes** (jamais tranchés par lui).
 3. **Passe de correction** : les erreurs certaines sont corrigées, les améliorations appliquées si elles n'abîment rien, les doutes consignés dans le journal du pack et remontés à Léo.
 4. **Journal** : une entrée du changelog du pack contenant « relecture indépendante » est **obligatoire** pour tout pack d'une autre langue que le roumain (contrôlée). Les éléments douteux gardent `review.status: "doute"` ; ceux à faire valider par un humain, `"natif-requis"`.
@@ -11,8 +11,7 @@ Le bouton de signalement d'erreur de l'app complète le dispositif quand le serv
 
 ## Limites connues (à dire telles quelles)
 
-- L'orthographe **italienne** n'est pas contrôlée automatiquement : le dictionnaire Hunspell italien rend `nspell` inutilisable (plus d'une minute sans terminer). L'italien dépend donc du relecteur et de la typographie.
-- Allemand : `nspell` ne forme pas les mots composés (Kinderzimmer refusé) ; l'orthographe allemande ne produit donc que des avertissements, et ne vérifie pas la majuscule des noms.
+- Allemand : le contrôle ne vérifie pas la majuscule des noms.
 - Espagnol : la paire `¿ ?` est contrôlée sur le texte entier, pas phrase par phrase ; `¡ !` n'est pas contrôlé.
 - Un exemple doit contenir le mot ou une de ses formes : pour un verbe irrégulier, renseigner `forms` ou `alt` (sinon le contrôle bloque).
 - Un dictionnaire ne voit pas une faute qui donne un autre mot valide (« a / à », « their / there », « ou / où »), ni une phrase grammaticalement fausse faite de mots corrects : c'est le rôle du relecteur.
