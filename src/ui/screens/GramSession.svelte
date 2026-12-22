@@ -7,6 +7,7 @@
   import { localeOf } from '../../i18n/helpers'
   import { tx } from '../../engine/langs'
   import Consigne from '../Consigne.svelte'
+  import ExplicationSheet from '../jour/ExplicationSheet.svelte'
   import { endFlow, inFlow, startConj } from '../jour/apprendre'
   import { bumpChemin } from '../../db/jour-data'
   import { chrono } from '../../engine/chrono'
@@ -14,7 +15,7 @@
   // correction (S2) avec renvoi à la règle, sortie (S6) et fin de session (S3).
   import { onDestroy, onMount, tick } from 'svelte'
   import { duckBossMusic, startBossMusic, stopBossMusic } from '../bossMusic'
-  import { loadGrammarContext, recordGramAnswer, recordLessonResult } from '../../db/grammar-data'
+  import { loadGrammarContext, loadLesson, recordGramAnswer, recordLessonResult } from '../../db/grammar-data'
   import {
     answerGram, givenText, gradeGram, isGramRetry, skipGram, lessonQuestions, MASTERY_RATIO, recallQuestions, startGramSession, themeOfLesson,
     type GramQuestion, type GramSession,
@@ -94,6 +95,20 @@
 
   let loading = $state(true)
   let lesson = $state<LessonItem | undefined>(undefined)
+  /** Feuille « Comprendre pourquoi » : la leçon de l'exercice, sans quitter la session. */
+  let explication = $state(false)
+  let lessonQ = $state<LessonItem | undefined>(undefined)
+
+  async function openExplication() {
+    const id = q ? (lessonOf.get(q.exerciseId) ?? lessonId) : lessonId
+    // La leçon de l'exercice en cours n'est pas toujours celle de la session (rappel, boss).
+    lessonQ = id === lesson?.id ? lesson : ((await loadLesson(id)) ?? lesson)
+    explication = true
+  }
+  function closeExplication() {
+    explication = false
+    stopSpeech()
+  }
   let s = $state<GramSession>(startGramSession([]))
   let confirmExit = $state(false)
 
@@ -487,8 +502,14 @@
           <p class="small14">{t('gramSession.diacritiques')}</p>
         {/if}
         {#if q.explain}
-          <p class="explain small14">{q.explain}{#if !boss} <a href="#/apprendre/grammaire/lecon/{encodeURIComponent(lessonOf.get(q.exerciseId) ?? lessonId)}">{t('gramSession.revoirRegle')}</a>{/if}</p>
+          <p class="explain small14">{q.explain}</p>
         {/if}
+        <!-- Avant, « Revoir la règle » était un lien qui quittait la session. La feuille garde l'exercice derrière. -->
+        <button class="explain-link" onclick={() => void openExplication()}>
+          {t('explication.bouton')}
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+        </button>
+        <div class="split" aria-hidden="true"></div>
         <button class="btn block big" onclick={next}>{t('quiz.correction.continuer')}</button>
         {#if verdict === 'faux' && !isGramRetry(q) && !boss && !prot}
           <span class="muted small12 center">{t('gramSession.reviendra')}</span>
@@ -524,6 +545,21 @@
       <button class="btn secondary block" onclick={quit}>{t('commun.quitter')}</button>
     </div>
   {/if}
+{/if}
+
+{#if explication}
+  <ExplicationSheet
+    titre={tx(lessonQ?.title) || t('explication.titreDefaut')}
+    idea={lessonQ?.idea}
+    scene={lessonQ?.scene}
+    steps={lessonQ?.steps}
+    recap={lessonQ?.body}
+    pitfall={lessonQ?.pitfall}
+    examples={lessonQ?.examples ?? []}
+    given={verdict === 'faux' ? given : ''}
+    expected={q ? (q.kind === 'cloze' ? q.speak : q.answer) : ''}
+    onclose={closeExplication}
+  />
 {/if}
 
 {#if cheer && !finished}
@@ -587,6 +623,17 @@
   .tile:disabled { opacity: .25; cursor: default; }
   .tile.placed{ background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 55%, transparent); }
 
+  /* Même entrée que dans les marches (option E1). */
+  .explain-link {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%;
+    margin-top: 12px; padding: 13px 14px; border-radius: 14px; cursor: pointer;
+    color: var(--v-tx, var(--text));
+    background: color-mix(in srgb, currentColor 9%, transparent);
+    border: 2px solid color-mix(in srgb, currentColor 75%, transparent);
+    font-family: var(--font-title); font-size: 15px; font-weight: 700;
+  }
+  .split { height: 1px; background: color-mix(in srgb, var(--v-tx, var(--text)) 22%, transparent); margin: 14px -4px 2px; }
+
   .field { display: flex; flex-direction: column; gap: 6px; }
   .field input { min-height: 56px; padding: 0 14px; background: var(--surface); color: var(--text); border: 2px solid var(--line); border-radius: 10px; font-size: 18px; }
   .field input:focus { border-color: var(--ocre); outline: none; }
@@ -601,7 +648,6 @@
   .dunno { align-self: center; background: none; border: 0; min-height: 44px; padding: 0 16px; font-size: 14px; font-weight: 600; color: var(--text-2); cursor: pointer; }
   .feedback p { margin: 0; }
   .explain { background: var(--surface-2); border-radius: 10px; padding: 10px 12px; line-height: 1.45; }
-  .explain a { font-weight: 600; color: var(--accent); }
   .pair { display: flex; flex-direction: column; gap: 2px; }
   .pair.expected { flex-direction: row; align-items: center; gap: 12px; }
   .strike { text-decoration: line-through; text-decoration-color: var(--accent); }

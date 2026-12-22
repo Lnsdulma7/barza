@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.148.0
+
+- « Comprendre pourquoi » arrive aussi dans les exercices de grammaire d'Apprendre. Le lien « Revoir la règle », qui faisait quitter la session, est remplacé par la feuille : la leçon s'ouvre par-dessus et l'exercice reste derrière.
+
 ## 0.147.0
 
 - « Comprendre pourquoi » couvre maintenant la conjugaison : les 33 marches de temps ont leur explication approfondie.
