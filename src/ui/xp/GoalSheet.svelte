@@ -1,10 +1,11 @@
 <script lang="ts">
   // M6 · Objectif du jour en XP (maquette validée, lot 8). Feuille ouverte depuis Profil > Réglages.
   import { t } from '../../i18n'
+  import { msg } from '../../i18n/lazy'
   import { tParts } from '../../i18n/helpers'
   import { saveDailyGoal } from '../../db/onboarding'
   import { GOAL_CHOICES, RECOMMENDED_GOAL } from '../../engine/placement'
-  import { streakMinXp } from '../../engine/xp'
+  const NIVEAUX = new Set<number>(GOAL_CHOICES)
 
   let { current, converted, onclose }: { current: number; converted?: number; onclose: () => void } = $props()
 
@@ -25,12 +26,14 @@
     {#each [...new Set([...GOAL_CHOICES, current])].sort((a, b) => a - b) as g}
       <button role="radio" aria-checked={g === current} class="opt" class:on={g === current} onclick={() => pick(g)}>
         <span class="xp">{t('goalSheet.xp', { n: g })}</span>
-        <span class="muted eq">{t('goalSheet.equiv', { n: Math.round(g / 10) })}</span>
+        <span class="eq">
+          {#if NIVEAUX.has(g)}<b>{msg(`goalSheet.niveaux.${g}.nom`)}</b>{/if}
+          <span class="muted">{#if NIVEAUX.has(g)}{msg(`goalSheet.niveaux.${g}.difficulte`)} · {/if}{t('goalSheet.equiv', { n: Math.round(g / 10) })}</span>
+        </span>
         {#if g === RECOMMENDED_GOAL}<span class="reco">{t('goalSheet.conseille')}</span>{/if}
       </button>
     {/each}
   </div>
-  <p class="muted s13">{t('goalSheet.note', { min: streakMinXp(current), current })}</p>
 </div>
 
 <style>
@@ -43,7 +46,7 @@
   .opt { display: flex; align-items: center; gap: 12px; min-height: 60px; padding: 0 16px; background: var(--bg); border: 0; border-radius: var(--radius); color: var(--text); cursor: pointer; text-align: left; }
   .opt.on { background: var(--sel-bg); }
   .xp { font-family: var(--font-title); font-size: 22px; font-weight: 700; min-width: 86px; }
-  .eq { flex: 1; font-size: 14px; }
+  .eq { flex: 1; display: flex; flex-direction: column; font-size: 14px; }
+  .eq b { font-size: 16px; font-weight: 700; }
   .reco { font-size: 11px; font-weight: 700; color: #1c140c; background: var(--ocre); border-radius: 10px; padding: 1px 6px; }
-  .s13 { font-size: 13px; line-height: 1.45; margin: 0; }
 </style>

@@ -1,6 +1,6 @@
 // First launch and placement test.
 export const onboarding = {
-  etapeAria: 'Step {n} of 6',
+  etapeAria: 'Step {n} of {total}',
   passer: 'Skip',
   /** Welcome sentence in Romanian (content of the language being learned). */
   bonjourRo: 'Bună! Eu sunt Barza.',
@@ -91,4 +91,23 @@ export const placementResult = {
   etEnsuite: 'What next',
   ensuiteTexte: 'Your level is kept in your profile. Your weak points will come first when the grammar and conjugation lessons arrive (phase 3). You can retake the test any time from the Profile.',
   continuer: 'Continue',
+}
+
+export const langTiles = {
+  aria: 'Language to learn',
+  bientot: 'Coming soon',
+}
+
+export const premiereLangue = {
+  titre: 'Which language do you want to learn?',
+  parle: 'I speak {langue}',
+  modifier: 'Change',
+  langueInterface: 'App language',
+  niveauTitre: 'Let’s see where you stand in {langue}',
+  rapide: { nom: 'Quick test', detail: '12 questions · an estimate of your level' },
+  complet: { nom: 'Full test', detail: '28 questions · better-targeted lessons' },
+  conseille: 'recommended',
+  commencerTest: 'Start the test',
+  jeDebute: 'I’m a beginner in {langue}',
+  aria: 'Test type',
 }

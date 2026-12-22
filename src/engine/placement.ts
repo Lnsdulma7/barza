@@ -151,6 +151,23 @@ export function checkPlacementTest(test: PlacementTest): string[] {
   return out
 }
 
+/** Test complet (toutes les questions) ou rapide (une question par niveau et par bloc, soit 12 questions). */
+export type PlacementMode = 'rapide' | 'complet'
+
+/** Le test à passer : en mode rapide, la question du milieu de chaque niveau dans chaque bloc. */
+export function placementSubset(test: PlacementTest, mode: PlacementMode): PlacementTest {
+  if (mode === 'complet') return test
+  const blocks = test.blocks.map((b) => {
+    const picked: PlacementQuestion[] = []
+    for (const level of ['B1', 'B2', 'C1'] as Level[]) {
+      const qs = b.questions.filter((q) => q.level === level)
+      if (qs.length) picked.push(qs[Math.floor((qs.length - 1) / 2)])
+    }
+    return { ...b, questions: picked }
+  })
+  return { ...test, blocks }
+}
+
 // ——— Premier lancement ———
 
 export const ONBOARDING_VERSION = 1

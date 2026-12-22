@@ -6,13 +6,13 @@
   // le bilan arrive en O5. « Je ne sais pas » compte comme une erreur, sans pénalité de plus.
   import './onboarding.css'
   import data from '../../../content/placement/test-positionnement.json'
-  import { scorePlacement, shuffledChoices, type Outcome, type PlacementResult, type PlacementTest } from '../../engine/placement'
+  import { placementSubset, scorePlacement, shuffledChoices, type Outcome, type PlacementMode, type PlacementResult, type PlacementTest } from '../../engine/placement'
   import { romanianVoices, speakTarget } from '../speech'
   import { db } from '../../db/db'
 
-  let { onDone }: { onDone: (r: PlacementResult | null) => void } = $props()
+  let { onDone, mode = 'complet' }: { onDone: (r: PlacementResult | null) => void; mode?: PlacementMode } = $props()
 
-  const test = data as unknown as PlacementTest
+  const test = placementSubset(data as unknown as PlacementTest, mode)
   const blocks = test.blocks
   const total = blocks.reduce((n, b) => n + b.questions.length, 0)
 

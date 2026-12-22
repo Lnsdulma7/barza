@@ -5,6 +5,7 @@ import data from '../content/placement/test-positionnement.json'
 import {
   checkPlacementTest,
   initialGoal,
+  placementSubset,
   scorePlacement,
   shouldShowOnboarding,
   shuffledChoices,
@@ -137,5 +138,20 @@ describe('premier lancement', () => {
     await finishOnboarding(db)
     expect(await db.profile.get('me')).toMatchObject({ rank: 'B1', streakDays: 0, dailyGoal: 60, dailyGoalXp: 600, onboarding: { version: ONBOARDING_VERSION } })
     db.close()
+  })
+})
+
+describe('test rapide', () => {
+  it('garde une question par niveau et par bloc (12 questions) et reste notable', () => {
+    const quick = placementSubset(test_, 'rapide')
+    expect(quick.blocks.every((b) => b.questions.length === 3)).toBe(true)
+    expect(quick.blocks.flatMap((b) => b.questions)).toHaveLength(12)
+    const ids = new Set(all.map((q) => q.id))
+    expect(quick.blocks.flatMap((b) => b.questions).every((q) => ids.has(q.id))).toBe(true)
+    const answers = Object.fromEntries(quick.blocks.flatMap((b) => b.questions).map((q) => [q.id, 'juste' as Outcome]))
+    expect(scorePlacement(quick, answers).level).toBe('C1')
+  })
+  it('le test complet reste entier', () => {
+    expect(placementSubset(test_, 'complet')).toBe(test_)
   })
 })

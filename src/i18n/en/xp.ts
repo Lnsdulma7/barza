@@ -74,7 +74,12 @@ export const goalSheet = {
   xp: '{n} XP',
   equiv: '≈ {n} reviews',
   conseille: 'recommended',
-  note: 'Expressed in XP, never in minutes. The streak is completed at half the goal: {min} XP for {current}.',
+  niveaux: {
+    '200': { nom: 'Stroll', difficulte: 'Easy' },
+    '400': { nom: 'Hike', difficulte: 'Steady' },
+    '600': { nom: 'Climb', difficulte: 'Tough' },
+    '900': { nom: 'Legendary', difficulte: 'Legendary' },
+  },
 }
 
 export const xpFin = {

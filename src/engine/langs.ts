@@ -16,6 +16,22 @@ export const LEARN_LANGS: { code: LangCode; name: string }[] = [
   { code: 'en', name: 'English' },
 ]
 
+/** Nom de chaque langue dans sa propre langue (jamais traduit). */
+export const LANG_NAMES: Record<LangCode, string> = { ro: 'Română', en: 'English', fr: 'Français', es: 'Español', de: 'Deutsch', it: 'Italiano', ru: 'Русский' }
+
+/**
+ * Langue d'interface à proposer au premier lancement : la première langue du téléphone que l'app propose,
+ * sinon l'anglais (la langue du téléphone n'existe pas en interface), sinon le français si rien n'est lisible.
+ */
+export function detectUiLang(preferred: readonly string[]): LangCode {
+  const codes = UI_LANGS.map((l) => l.code)
+  for (const tag of preferred) {
+    const base = tag.toLowerCase().split('-')[0]
+    if (isLangCode(base) && codes.includes(base)) return base
+  }
+  return preferred.length ? 'en' : DEFAULT_UI_LANG
+}
+
 /** Langue apprise par défaut : celle de Barza avant Storklang. */
 export const DEFAULT_TARGET_LANG: LangCode = 'ro'
 /** Langue de l'interface par défaut : celle de Barza avant Storklang. */
