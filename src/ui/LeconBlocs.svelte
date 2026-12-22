@@ -157,8 +157,8 @@
   .reveal { align-self: flex-start; min-height: 40px; padding: 0 14px; }
   .recap { padding: 12px 14px; border: 0; border-radius: 10px; }
 
-  .scrim { position: fixed; inset: 0; background: rgba(0,0,0,.55); z-index: 20; }
-  .sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 21; max-width: 560px; max-height: 85vh; overflow-y: auto; margin: 0 auto; background: var(--surface); border-top: 1px solid var(--line); border-radius: 18px 18px 0 0; padding: 10px 20px calc(24px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 12px; }
+  .scrim { position: fixed; inset: 0; background: rgba(0,0,0,.55); z-index: 40; }
+  .sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 41; max-width: 560px; max-height: 85vh; overflow-y: auto; margin: 0 auto; background: var(--surface); border-top: 1px solid var(--line); border-radius: 18px 18px 0 0; padding: 10px 20px calc(24px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 12px; }
   .sheet .ex { padding: 10px 12px; background: var(--bg); border: 0; border-radius: 10px; }
   .handle { width: 44px; height: 5px; border-radius: 999px; background: var(--line); align-self: center; }
   .wt { font-family: var(--font-title); font-size: 24px; font-weight: 700; }

@@ -198,3 +198,21 @@ describe('déroulé', () => {
     expect(nextMarche([{ id: 'a' }], new Set(['a']))).toBeUndefined()
   })
 })
+
+describe('explication approfondie (champ deep)', () => {
+  it('chaque marche de grammaire a son « Pourquoi ici »', () => {
+    for (const m of file.grammaire) {
+      expect(m.deep, m.id).toBeTruthy()
+      expect((m.deep as { fr: string }).fr.length, m.id).toBeGreaterThan(80)
+    }
+  })
+
+  it('les explications respectent les diacritiques à virgule et l’apostrophe courbe', () => {
+    for (const m of [...file.grammaire, ...file.conjugaison]) {
+      const txt = (m.deep as { fr?: string } | undefined)?.fr
+      if (!txt) continue
+      expect(txt, `${m.id} : cédille interdite (ş, ţ)`).not.toMatch(/[şţŞŢ]/)
+      expect(txt, `${m.id} : apostrophe droite`).not.toContain("'")
+    }
+  })
+})

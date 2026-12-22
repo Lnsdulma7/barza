@@ -71,6 +71,16 @@
   // (leçon de grammaire ou fiche du temps), jamais de l'exercice.
   let explication = $state(false)
   let lesson = $state<LessonItem | undefined>(undefined)
+  // La leçon n'est lue qu'à la première ouverture de la feuille : lire tous les packs coûte cher,
+  // et la plupart des marches se font sans jamais l'ouvrir.
+  async function openExplication() {
+    if (!isConj && m && !lesson) lesson = await loadLesson((m as GramMarche).lesson)
+    explication = true
+  }
+  function closeExplication() {
+    explication = false
+    stopSpeech()
+  }
 
   let q = $derived<MarcheQ | undefined>(run.queue[0])
   let blanks = $derived((q?.cells ?? []).map((c, i) => ({ c, i })).filter((x) => x.c.blank))
@@ -91,7 +101,6 @@
   onMount(async () => {
     since = new Date()
     if (isConj) verbs = (await loadConjContext()).byId
-    else if (m) lesson = await loadLesson((m as GramMarche).lesson)
     build()
     loading = false
   })
@@ -102,6 +111,8 @@
   }>
   let fiche = $derived(isConj && m ? FICHES[(m as ConjMarche).tense] : undefined)
   let explicationTitre = $derived(tx(m?.title) || t('explication.titreDefaut'))
+  /** Bonne réponse à montrer (encadré de verdict et rappel de la feuille). */
+  let attendu = $derived(q ? (q.solution ?? fill(q.ro, q.answer)) : '')
   let explicationExemples = $derived(
     isConj
       ? (fiche?.exemples ?? []).map((e) => ({ text: e.ro, fr: e.fr }))
@@ -123,6 +134,7 @@
     cellTyped = []
     focusCell = 0
     verdict = undefined
+    explication = false
     title = undefined
     given = ''
     reste = undefined
@@ -178,7 +190,9 @@
   }
 
   function onKey(e: KeyboardEvent) {
-    if (confirmExit || loading || ended) return
+    // La feuille d'explication a la main sur le clavier : sinon Échap ouvrirait « Quitter cette marche ? »
+    // et Entrée passerait à la question suivante derrière la feuille.
+    if (explication || confirmExit || loading || ended) return
     if (e.key === 'Enter') {
       e.preventDefault()
       if (intro) intro = false
@@ -333,13 +347,13 @@
       <div class="feedback {title?.tone ?? verdict}" role="status" use:eclatVerdict={eclatPourTon(title?.tone ?? verdict)}>
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
         {#if verdict === 'faux' && given}<div class="pair"><span class="muted small">{t('marche.taReponse')}</span><span lang="ro" class="strike">{given.split('|').join(' · ')}</span></div>{/if}
-        <div class="pair"><span class="grow"><span class="muted small">{verdict === 'juste' ? t('marche.reponse') : t('marche.reponseAttendue')}</span><span lang="ro" class="bold">{q.solution ?? fill(q.ro, q.answer)}</span></span>
+        <div class="pair"><span class="grow"><span class="muted small">{verdict === 'juste' ? t('marche.reponse') : t('marche.reponseAttendue')}</span><span lang="ro" class="bold">{attendu}</span></span>
           {#if canSpeak()}<button class="listen" aria-label={t('commun.ecouter')} onclick={() => speakTarget(q!.speak)}><SonIcone size={22} /></button>{/if}
         </div>
         {#if verdict === 'presque'}<p class="small">{t('marche.presque')}</p>{/if}
         {#if verdict === 'faux'}<p class="small tip"><b>{t('marche.coupDePouce')}</b> · {q.why ?? tx(m.tip)}</p>{/if}
         <!-- Le coup de pouce court reste : il suffit souvent. Le bouton ouvre la vraie explication (option E1). -->
-        <button class="explain-link" onclick={() => (explication = true)}>
+        <button class="explain-link" onclick={() => void openExplication()}>
           {t('explication.bouton')}
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
         </button>
@@ -395,8 +409,8 @@
       pitfall={isConj ? undefined : lesson?.pitfall}
       examples={explicationExemples}
       given={verdict === 'faux' ? given.split('|').join(' · ') : ''}
-      expected={q ? (q.solution ?? fill(q.ro, q.answer)) : ''}
-      onclose={() => (explication = false)}
+      expected={attendu}
+      onclose={closeExplication}
     />
   {/if}
 {/if}
