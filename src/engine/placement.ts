@@ -18,6 +18,18 @@ export interface PlacementQuestion {
   fr?: string
   answer: string
   distractors: string[]
+  /** Thème(s) de la question (voyage, travail…), pour préférer un item au contenu demandé (écran « pourquoi j'apprends »). */
+  theme?: Raison[]
+}
+
+/** Niveau ressenti déclaré par l'apprenant (écran « niveau ressenti » du fil Maquetter les tests de niveau, 2026-12-22). */
+export type Ressenti = 1 | 2 | 3 | 4 | 5
+/** Raison d'apprendre (même écran) ; sert seulement à préférer un item du même thème, à difficulté égale. */
+export type Raison = 'famille' | 'voyage' | 'travail' | 'etudes' | 'installer' | 'culture' | 'plaisir'
+
+/** Mapping décidé avec ce fil : 1-3 → B1, 4 → B2, 5 → C1. Le ressenti ne fait que choisir par où commencer. */
+export function startLevelFromRessenti(r: Ressenti): Level {
+  return r <= 3 ? 'B1' : r === 4 ? 'B2' : 'C1'
 }
 export interface PlacementBlock { id: string; title: Localized; audio?: boolean; questions: PlacementQuestion[] }
 export interface PlacementTest {
@@ -158,13 +170,22 @@ export function checkPlacementTest(test: PlacementTest): string[] {
  * là sur un profil net ; on continue avec les questions restantes sur un profil avancé ou ambigu.
  */
 
-/** Le cœur du test, toujours posé en premier : la question du milieu de chaque niveau dans chaque bloc. */
-export function placementCore(test: PlacementTest): PlacementTest {
+/**
+ * Le cœur du test, toujours posé en premier (12 questions, rien n'est sauté : voir `shouldContinuePlacement`
+ * pour la suite). `startLevel` (déduit du niveau ressenti) ne fait que réordonner les blocs — niveau de
+ * départ de chaque bloc — sans changer ni les questions posées ni la règle d'arrêt. À niveau égal dans un
+ * bloc, `raisons` fait préférer l'item dont le thème correspond, sinon on garde celui du milieu.
+ */
+export function placementCore(test: PlacementTest, startLevel: Level = 'B1', raisons: Raison[] = []): PlacementTest {
+  const order = [startLevel, ...(['B1', 'B2', 'C1'] as Level[]).filter((l) => l !== startLevel)]
   const blocks = test.blocks.map((b) => {
     const picked: PlacementQuestion[] = []
-    for (const level of ['B1', 'B2', 'C1'] as Level[]) {
+    for (const level of order) {
       const qs = b.questions.filter((q) => q.level === level)
-      if (qs.length) picked.push(qs[Math.floor((qs.length - 1) / 2)])
+      if (!qs.length) continue
+      const themed = raisons.length ? qs.filter((q) => q.theme?.some((th) => raisons.includes(th))) : []
+      const pool = themed.length ? themed : qs
+      picked.push(pool[Math.floor((pool.length - 1) / 2)])
     }
     return { ...b, questions: picked }
   })

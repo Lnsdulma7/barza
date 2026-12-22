@@ -11,8 +11,10 @@ import {
   shouldContinuePlacement,
   shouldShowOnboarding,
   shuffledChoices,
+  startLevelFromRessenti,
   ONBOARDING_VERSION,
   type Outcome,
+  type PlacementQuestion,
   type PlacementTest,
 } from '../src/engine/placement'
 import { BarzaDB } from '../src/db/db'
@@ -192,5 +194,41 @@ describe('test adaptatif (cœur + continuation)', () => {
     expect(perfect.level).toBe('C1')
     expect(perfect.correct).toBe(perfect.total)
     expect(shouldContinuePlacement(perfect)).toBe(false)
+  })
+})
+
+describe('niveau ressenti et raisons (écran « avant le test »)', () => {
+  it('mapping du niveau ressenti (1-3 → B1, 4 → B2, 5 → C1)', () => {
+    expect([1, 2, 3].map((r) => startLevelFromRessenti(r as 1 | 2 | 3))).toEqual(['B1', 'B1', 'B1'])
+    expect(startLevelFromRessenti(4)).toBe('B2')
+    expect(startLevelFromRessenti(5)).toBe('C1')
+  })
+
+  it('le niveau de départ ne fait que réordonner les blocs du cœur, sans rien sauter ni changer le total', () => {
+    for (const startLevel of ['B1', 'B2', 'C1'] as const) {
+      const c = placementCore(test_, startLevel)
+      expect(c.blocks.flatMap((b) => b.questions)).toHaveLength(12)
+      for (const b of c.blocks) expect(b.questions[0].level).toBe(startLevel)
+    }
+    // Mêmes questions posées quel que soit le niveau de départ : seul l'ordre change.
+    const ids = (t: PlacementTest) => new Set(t.blocks.flatMap((b) => b.questions.map((q) => q.id)))
+    expect(ids(placementCore(test_, 'C1'))).toEqual(ids(placementCore(test_, 'B1')))
+  })
+
+  it('à niveau égal, préfère l’item dont le thème correspond à une raison choisie, sinon garde celui du milieu', () => {
+    const withTheme: PlacementTest = {
+      ...test_,
+      blocks: [{
+        id: 'b', title: { fr: 'B' }, questions: [
+          { id: 'a', level: 'B1', skill: 's', instruction: { fr: '' }, ro: '', answer: 'x', distractors: ['y'] },
+          { id: 'b', level: 'B1', skill: 's', instruction: { fr: '' }, ro: '', answer: 'x', distractors: ['y'] },
+          { id: 'c', level: 'B1', skill: 's', instruction: { fr: '' }, ro: '', answer: 'x', distractors: ['y'] },
+          { id: 'd', level: 'B1', skill: 's', instruction: { fr: '' }, ro: '', answer: 'x', distractors: ['y'], theme: ['travail'] },
+        ] as PlacementQuestion[],
+      }],
+    }
+    expect(placementCore(withTheme, 'B1', []).blocks[0].questions[0].id).toBe('b')
+    expect(placementCore(withTheme, 'B1', ['voyage']).blocks[0].questions[0].id).toBe('b')
+    expect(placementCore(withTheme, 'B1', ['travail']).blocks[0].questions[0].id).toBe('d')
   })
 })
