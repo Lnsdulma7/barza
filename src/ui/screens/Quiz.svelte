@@ -14,7 +14,9 @@
     type Question, type QuizState, type Verdict,
   } from '../../engine/quiz'
   import { practice } from '../practice.svelte'
-  import { BOSS_LIFE, BOSS_MAX_ERRORS, BOSS_QUESTIONS, bossEnd } from '../../engine/boss'
+  import { BOSS_QUESTIONS, BOSS_TOTAL, bossEnd, bossRemaining, hitBoss, startFight } from '../../engine/boss'
+  import BossVie, { type HitEvent } from '../boss/BossVie.svelte'
+  import { bossHitFeedback } from '../boss/bossSfx'
   import { superBossOf } from '../../engine/quete'
   import { QUETE } from '../../db/quete-data'
   import { STAGES } from '../../db/journey-data'
@@ -71,15 +73,16 @@
   let input = $state<HTMLInputElement | undefined>(undefined)
 
   let since = $state(new Date())
-  // Super boss de ville (v0.19) : 15 questions mélangées, 12 coups au but, 3 erreurs au plus, une erreur = un cœur.
+  // Super boss de ville : jusqu'à 20 questions ; 3 écus puis 7 vies à faire tomber (engine/boss-fight.ts) ; une erreur = un cœur, à 0 cœur le combat est perdu.
   const sb = untrack(() => practice.current?.superBoss)
   const sbCity = sb ? superBossOf(QUETE, sb) : undefined
-  let hits = $state(0)
-  let errors = $state(0)
-  let asked = $state(0)
+  let fight = $state(startFight())
+  let bossHit = $state<HitEvent | undefined>(undefined)
+  let hitN = 0
   let sbMood = $state<'defi' | 'touche' | 'moqueur'>('defi')
   let sbRetenir = $state<{ ro: string; note: string }[]>([])
-  let sbOver = $derived(sb ? (bossEnd({ hits, errors, asked }, BOSS_QUESTIONS) ?? (!loading && !quiz.queue[0] ? (hits >= BOSS_LIFE ? 'gagne' : 'perdu') : undefined)) : undefined)
+  // La fin n'est annoncée qu'après la correction de la dernière réponse (le coup et la perte de cœur se voient).
+  let sbOver = $derived(sb && !verdict ? (bossEnd(fight, BOSS_QUESTIONS) ?? (!loading && !quiz.queue[0] ? 'perdu' : undefined)) : undefined)
   // Cœurs (v0.13) : perdus pendant ce quiz, restants après la dernière erreur, fenêtre « Plus de cœurs ».
   let lostHearts = $state(0)
   let reste = $state<number | undefined>(undefined)
@@ -143,7 +146,7 @@
       since = new Date(saved.data.since)
       lostHearts = saved.data.lost
     } else if (sb) {
-      hits = 0; errors = 0; asked = 0; sbMood = 'defi'; sbRetenir = []
+      fight = startFight(); bossHit = undefined; sbMood = 'defi'; sbRetenir = []
       const chosen = selectItems(pool, ctx.cards, [], rng)
       quiz = startQuiz(buildQuiz(chosen, pool, { ...DEFAULT_QUIZ_CONFIG, auto: true, length: BOSS_QUESTIONS }, rng))
     } else if (p?.pool && p.chemin) {
@@ -177,7 +180,7 @@
   onMount(setup)
   // Musique S1 « Marche de la forteresse » tout au long du combat ; le tempo monte au dernier quart de vie.
   if (sb) { onMount(() => void startBossMusic('super')); onDestroy(() => stopBossMusic()) }
-  $effect(() => { if (sb) { setBossRage(isRage(BOSS_LIFE - hits, BOSS_LIFE)); if (sbOver) stopBossMusic() } })
+  $effect(() => { if (sb) { setBossRage(isRage(bossRemaining(fight), BOSS_TOTAL)); if (sbOver) stopBossMusic() } })
 
   let q = $derived<Question | undefined>(quiz.queue[0])
   // Rythme de la note de fin d'exercice : le chrono part quand une question s'affiche.
@@ -194,8 +197,8 @@
       if (!practice.current || practice.current.chemin) bumpChemin('quiz')
     }
   })
-  let done = $derived(sb ? asked : quiz.answered.length)
-  let totalQ = $derived(sb ? Math.min(BOSS_QUESTIONS, asked + quiz.queue.length) : quiz.total)
+  let done = $derived(sb ? fight.asked : quiz.answered.length)
+  let totalQ = $derived(sb ? Math.min(BOSS_QUESTIONS, fight.asked + quiz.queue.length) : quiz.total)
   let isText = $derived(!!q && !q.choices && !q.tiles)
 
   let ready = $derived.by(() => {
@@ -207,7 +210,8 @@
 
   // À 0 cœur, la question suivante est remplacée par la fenêtre « Plus de cœurs » (H2).
   $effect(() => {
-    if (!loading && q && !verdict && $heartsLive && $heartsLive.count <= 0) gate = true
+    // En plein combat de boss, 0 cœur = combat perdu : la fenêtre ne s'ouvre qu'avant la première question.
+    if (!loading && q && !verdict && $heartsLive && $heartsLive.count <= 0 && (!sb || fight.asked === 0)) gate = true
   })
 
   function leave(keepPlace: boolean) {
@@ -256,15 +260,15 @@
       }
     }
     if (sb) {
-      asked += 1
+      const wasShielded = fight.shields === 1
+      const r = hitBoss(fight, verdict, { saved: verdict === 'faux' && !!prot, heartsLeft: reste })
+      fight = r.fight
+      bossHit = { kind: r.hit, n: ++hitN }
       if (verdict === 'faux') {
-        errors += 1
         sbMood = 'moqueur'
         if (sbRetenir.length < 3) sbRetenir = [...sbRetenir, { ro: q.answer, note: q.prompt }]
-      } else {
-        hits += 1
-        sbMood = 'touche'
-      }
+      } else sbMood = r.hit === 'ecu-vibre' ? 'moqueur' : 'touche'
+      void bossHitFeedback(r.hit, r.hit === 'ecu-brise' && wasShielded)
       duckBossMusic()
     }
     queued = await recordQuizAnswer($state.snapshot(q) as Question, verdict, given)
@@ -282,7 +286,7 @@
     // Pas de deuxième essai pendant un boss : l'erreur et le « presque » passent leur chemin.
     if (isRetry(q) && !sb) retryDone++
     quiz = cut || (sb && verdict !== 'juste') ? skipQuiz(quiz) : answerQuiz(quiz, verdict!, isRetry(q))
-    if (sb) sbMood = 'defi'
+    if (sb) { sbMood = 'defi'; bossHit = undefined }
     resetAnswer()
     // Pas de focus automatique (v0.12.1) : le clavier s'ouvre seulement quand on touche la case.
   }
@@ -357,8 +361,8 @@
 {:else if finished && sb && sbCity}
   <!-- B2 · Super boss vaincu / B3 · super boss raté -->
   <BossFin boss={{ id: sbCity.superBoss.id, name: sbCity.superBoss.name, stageName: STAGES.find((st) => st.id === sbCity.stage)?.name ?? '', win: sbCity.superBoss.lines.vaincu }}
-    won={sbOver === 'gagne'} sub="{t('quiz.boss.coups', { n: hits, vie: BOSS_LIFE })} · {t('quiz.boss.erreursN', { n: errors })}" retenir={sbRetenir} faults={errors}
-    onretry={() => { hits = 0; errors = 0; asked = 0; void setup() }} onlesson={() => go('reviser')} onclose={() => go('accueil', 'voyage')} />
+    won={sbOver === 'gagne'} sub={t('quiz.boss.erreursN', { n: fight.errors })} retenir={sbRetenir} faults={fight.errors}
+    onretry={() => void setup()} onlesson={() => go('reviser')} onclose={() => go('accueil', 'voyage')} />
 {:else if finished && practice.current?.fete}
   <!-- E3 · Fête accomplie -->
   <FeteFin occKey={practice.current.fete.key} firstTry={quiz.firstTry} total={quiz.total} {since} />
@@ -421,14 +425,7 @@
       <div class="ratt-ban" role="status"><b>{quiz.total}/{quiz.total} !</b> {t('quiz.rattrapage.bandeau', { n: retryTotal })}</div>
     {/if}
     {#if sb && sbCity}
-      <div class="card bosscard">
-        <img class="px" src={bossSprite(sbCity.superBoss.id, sbMood)} alt={sbCity.superBoss.name} width="60" height="64" />
-        <div class="life">
-          <span class="life-t"><b>{sbCity.superBoss.name}</b><span class="muted">{BOSS_LIFE - hits} / {BOSS_LIFE}</span></span>
-          <div class="lifebar" role="meter" aria-label={t('quiz.boss.vie', { reste: BOSS_LIFE - hits, vie: BOSS_LIFE })} aria-valuemin="0" aria-valuemax={BOSS_LIFE} aria-valuenow={BOSS_LIFE - hits}><div style:width="{((BOSS_LIFE - hits) / BOSS_LIFE) * 100}%"></div></div>
-          <span class="muted small12">{t('quiz.boss.erreurs')} <b class="accent-t">{errors}</b> / {BOSS_MAX_ERRORS} · {t('quiz.boss.uneErreur')}</span>
-        </div>
-      </div>
+      <BossVie name={sbCity.superBoss.name} sprite={bossSprite(sbCity.superBoss.id, sbMood)} alt={sbCity.superBoss.name} {fight} hit={bossHit} />
     {/if}
     <div class="meta">
       <span class="meta-l">
@@ -574,13 +571,6 @@
 {/if}
 
 <style>
-  .bosscard { display: flex; gap: 12px; align-items: center; padding: 10px 12px; }
-  .bosscard .px { image-rendering: pixelated; }
-  .life { flex: 1; display: flex; flex-direction: column; gap: 4px; }
-  .life-t { display: flex; justify-content: space-between; font-size: 13px; }
-  .lifebar { height: 12px; background: var(--surface-2); border: 0; border-radius: 3px; overflow: hidden; }
-  .lifebar div { height: 100%; background: repeating-linear-gradient(90deg, #8fc489 0 8px, #7ab074 8px 10px); transition: width .3s; }
-  .accent-t { color: var(--accent); }
   .ghost-l:empty { display: none; }
   .ghost-l { display: flex; }
   .meta-l { display: flex; flex-direction: column; gap: 4px; }

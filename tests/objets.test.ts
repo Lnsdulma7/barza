@@ -7,7 +7,7 @@ import { readHearts, loseHeart } from '../src/db/hearts-data'
 import { leiBalance } from '../src/db/lei-data'
 import { seededRng } from '../src/engine/quiz'
 import { indexGrammar } from '../src/engine/grammar'
-import { BOSS_LIFE, BOSS_QUESTIONS, bossEnd, bossQuestions, GRAM_BOSSES } from '../src/engine/boss'
+import { BOSS_QUESTIONS, bossQuestions, GRAM_BOSSES } from '../src/engine/boss'
 import {
   addObjet, bossReward, EMPTY_INVENTORY, gradeCap, lanternKeep, lanternStart, NO_OBJETS, OBJET_IDS, protect, rollChest, rollObjet,
 } from '../src/engine/objets'
@@ -81,20 +81,17 @@ describe('boss de grammaire', () => {
   const pack = JSON.parse(readFileSync('content/packs/core.b1.grammaire-1.json', 'utf8'))
   const idx = indexGrammar([pack])
   for (const b of GRAM_BOSSES) {
-    it(`${b.name} : 15 questions de ses leçons, sans doublon`, () => {
+    it(`${b.name} : jusqu'à 20 questions de ses leçons, sans doublon`, () => {
       for (const l of b.lessons) expect(idx.lessonById.get(l), l).toBeDefined()
       const qs = bossQuestions(b, idx, seededRng(5))
-      expect(qs).toHaveLength(BOSS_QUESTIONS)
-      expect(new Set(qs.map((q) => q.exerciseId)).size).toBe(BOSS_QUESTIONS)
       const allowed = new Set(b.lessons.flatMap((l) => idx.lessonById.get(l)!.exercises))
+      // Au moins de quoi faire tomber le boss (10 réponses justes) avec de la marge, au plus le plafond.
+      expect(qs.length).toBeGreaterThanOrEqual(Math.min(14, allowed.size))
+      expect(qs).toHaveLength(Math.min(BOSS_QUESTIONS, allowed.size))
+      expect(new Set(qs.map((q) => q.exerciseId)).size).toBe(qs.length)
       for (const q of qs) expect(allowed.has(q.exerciseId)).toBe(true)
     })
   }
-  it('fin du combat', () => {
-    expect(bossEnd({ hits: BOSS_LIFE, errors: 3, asked: 15 })).toBe('gagne')
-    expect(bossEnd({ hits: 8, errors: 4, asked: 12 })).toBe('perdu')
-    expect(bossEnd({ hits: 11, errors: 3, asked: 14 })).toBeUndefined()
-  })
 })
 
 describe('inventaire en base', () => {

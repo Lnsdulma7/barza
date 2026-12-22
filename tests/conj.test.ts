@@ -7,6 +7,7 @@ import {
   masteredTenses, pickTables, randomPrompt, searchVerbs, slots, startBoss, tableRating, TENSES, tensesOf, verbOfDay, verbsOf,
   BOSS_SIZE, PERSONS,
 } from '../src/engine/conj'
+import { bossEnd } from '../src/engine/boss-fight'
 import { seededRng } from '../src/engine/quiz'
 import { newSkill, reviewSkill, Rating, type Skill } from '../src/engine/skills'
 import { BarzaDB } from '../src/db/db'
@@ -127,22 +128,19 @@ describe('sprint, roulette, boss, choix du temps', () => {
     }
   })
 
-  it('le boss pose 20 questions sur les irréguliers, 3 erreurs au plus, presque juste gratuit', () => {
+  it('le boss pose 20 formes sur les irréguliers ; il suit la règle des écus et des vies', () => {
     const qs = bossPrompts(verbs, seededRng(4))
     expect(qs).toHaveLength(BOSS_SIZE)
     expect(qs.every((q) => V(q.verbId.slice(10)).boss && ['prezent', 'perfectCompus'].includes(q.tense))).toBe(true)
     let s = startBoss()
-    s = answerBoss(s, 'presque', 20)
-    s = answerBoss(s, 'faux', 20)
-    s = answerBoss(s, 'faux', 20)
-    s = answerBoss(s, 'faux', 20, true)
-    s = answerBoss(s, 'faux', 20)
-    expect(s).toMatchObject({ hearts: 0, done: false })
-    s = answerBoss(s, 'faux', 20)
-    expect(s).toMatchObject({ hearts: -1, done: true, won: false })
-    let w = startBoss()
-    for (let i = 0; i < 20; i++) w = answerBoss(w, i < 3 ? 'faux' : 'juste', 20)
-    expect(w).toMatchObject({ done: true, won: true, correct: 17 })
+    // « Presque juste » fait vibrer l'écu sans le briser ; une erreur n'abîme pas le boss.
+    expect(answerBoss(s, 'presque')).toMatchObject({ hit: 'ecu-vibre', fight: { shields: 3, life: 7, asked: 1 } })
+    s = answerBoss(s, 'faux', { heartsLeft: 4 }).fight
+    expect(s).toMatchObject({ shields: 3, errors: 1, asked: 1, down: false })
+    for (let i = 0; i < 3; i++) s = answerBoss(s, 'juste').fight
+    expect(s).toMatchObject({ shields: 0, life: 7 })
+    for (let i = 0; i < 7; i++) s = answerBoss(s, i % 2 ? 'presque' : 'juste').fight
+    expect(bossEnd(s, 20)).toBe('gagne')
   })
 
   it('une phrase à choix met la bonne réponse parmi les choix, avec majuscule en début de phrase', () => {

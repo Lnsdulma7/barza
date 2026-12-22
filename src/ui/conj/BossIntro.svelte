@@ -4,7 +4,8 @@
   import { liveQuery } from 'dexie'
   import { db } from '../../db/db'
   import { BOSS_ACHIEVEMENT, loadConjContext } from '../../db/conj-data'
-  import { bossProgress, BOSS_HEARTS, BOSS_SIZE, BOSS_UNLOCK } from '../../engine/conj'
+  import { bossProgress, BOSS_SIZE, BOSS_UNLOCK } from '../../engine/conj'
+  import { BOSS_LIFE, BOSS_SHIELDS } from '../../engine/boss-fight'
   import Cigogne from '../Cigogne.svelte'
   import { go } from '../router.svelte'
   import { conjSession } from './state.svelte'
@@ -53,7 +54,7 @@
 
   <div class="cj-card facts">
     <div><span class="muted">{t('conj.boss.epreuve')}</span><span class="b">{t('conj.boss.epreuveTaper', { n: BOSS_SIZE })}</span></div>
-    <div><span class="muted">{t('conj.boss.droit')}</span><span class="b">{t('conj.boss.droitN', { n: BOSS_HEARTS })}</span></div>
+    <div><span class="muted">{t('conj.boss.droit')}</span><span class="b">{t('conj.boss.droitN', { ecus: BOSS_SHIELDS, vies: BOSS_LIFE })}</span></div>
     <div><span class="muted">{t('conj.boss.coeurs')}</span><span class="b">{t('conj.boss.uneErreur')}</span></div>
     <div><span class="muted">{t('conj.boss.premiere')}</span><span class="b ocre">{$won ? t('conj.boss.coffreGagne') : t('conj.boss.coffre')}</span></div>
   </div>

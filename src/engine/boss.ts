@@ -1,14 +1,16 @@
 // Boss de grammaire (v0.14, lot 15 VALIDÉ le 2026-12-11) : Zmeul (Soroca, les cas) et Păcală (Bălți, les pronoms).
-// 15 questions tirées des exercices de leurs leçons ; le boss a 12 points de vie (un coup au but par bonne réponse) ;
-// 3 erreurs au plus, et chaque erreur coûte aussi un cœur (VALIDÉ). Pas de deuxième essai pendant un boss.
+// Jusqu'à 20 questions tirées des exercices de leurs leçons ; le combat s'arrête quand le boss tombe ou à 0 cœur.
+// Règle des écus et des vies : voir boss-fight.ts. Pas de deuxième essai pendant un boss.
 import type { GrammarIndex, GramQuestion } from './grammar'
 import { toQuestion } from './grammar'
 import { shuffle, type Rng } from './quiz'
 import { lazyWith, msg } from '../i18n/lazy'
 
-export const BOSS_QUESTIONS = 15
-export const BOSS_LIFE = 12
-export const BOSS_MAX_ERRORS = 3
+export { BOSS_LIFE, BOSS_SHIELDS, BOSS_TOTAL, bossEnd, bossRemaining, hitBoss, isVulnerable, startFight } from './boss-fight'
+export type { BossEnd, BossFight, BossHit } from './boss-fight'
+
+/** Plafond de questions : le combat finit avant dès que le boss tombe (une dizaine de questions en général). */
+export const BOSS_QUESTIONS = 20
 
 export interface GramBoss {
   id: string
@@ -55,7 +57,7 @@ export const GRAM_BOSSES: GramBoss[] = [
 
 export const GRAM_BOSS_BY_ID = new Map(GRAM_BOSSES.map((b) => [b.id, b]))
 
-/** Questions du boss : les leçons à tour de rôle, exercices mélangés, 15 au plus. */
+/** Questions du boss : les leçons à tour de rôle, exercices mélangés, 20 au plus. */
 export function bossQuestions(boss: GramBoss, idx: GrammarIndex, rng: Rng, n = BOSS_QUESTIONS): GramQuestion[] {
   const pools = boss.lessons
     .map((id) => idx.lessonById.get(id))
@@ -71,17 +73,6 @@ export function bossQuestions(boss: GramBoss, idx: GrammarIndex, rng: Rng, n = B
     }
   }
   return out
-}
-
-export interface BossFight { hits: number; errors: number; asked: number }
-
-export type BossEnd = 'gagne' | 'perdu' | undefined
-
-export function bossEnd(f: BossFight, total = BOSS_QUESTIONS): BossEnd {
-  if (f.errors > BOSS_MAX_ERRORS) return 'perdu'
-  if (f.hits >= BOSS_LIFE) return 'gagne'
-  if (f.asked >= total) return 'perdu'
-  return undefined
 }
 
 /** Achievement de victoire : le boss des irréguliers garde son ancien identifiant. */

@@ -10,10 +10,14 @@
   import { loadConjContext, loadConjSettings, recordBossWin, recordForm, recordTable, saveConjSettings, type ConjContext } from '../../db/conj-data'
   import {
     answerBoss, bossPrompts, choiceQuestion, filterVerbs, gradeForm, pickChoices, pickTables, randomPrompt, slots, startBoss,
-    BOSS_HEARTS, ROULETTE_RELAUNCHES, SPRINT_SECONDS, TENSE_BY_ID,
+    ROULETTE_RELAUNCHES, SPRINT_SECONDS, TENSE_BY_ID,
     type BossState, type ChoiceQuestion, type FormPrompt, type Pair, type Slot,
   } from '../../engine/conj'
+  import { bossEnd } from '../../engine/boss-fight'
   import type { VerbItem } from '../../engine/content-types'
+  import BossVie, { type HitEvent } from '../boss/BossVie.svelte'
+  import { bossHitFeedback } from '../boss/bossSfx'
+  import { bossSprite, type BossMood } from '../voyage/assets'
   import { seededRng, type Verdict } from '../../engine/quiz'
   import Cigogne from '../Cigogne.svelte'
   import Combo from '../xp/Combo.svelte'
@@ -66,7 +70,7 @@
   let cheered = false
   $effect(() => {
     if (!finished) cheered = false
-    else if (!cheered && (mode === 'boss' ? boss.won : mode === 'sprint' || total > 0)) {
+    else if (!cheered && (mode === 'boss' ? bossOver === 'gagne' : mode === 'sprint' || total > 0)) {
       cheered = true
       feedback('fin')
       bumpChemin('apprendre')
@@ -114,6 +118,13 @@
 
   // Boss
   let boss = $state<BossState>(startBoss())
+  let bossHit = $state<HitEvent | undefined>(undefined)
+  let hitN = 0
+  /** Fin du combat : boss tombé, cœurs à 0 ou questions épuisées. */
+  let bossOver = $derived(cfg?.mode === 'boss' && total > 0 ? bossEnd(boss, total) : undefined)
+  let bossId = $derived(cfg?.bossId ?? 'spiridus')
+  let bossName = $derived(CONJ_BOSS_TEMPS_BY_ID.get(bossId)?.name ?? 'Spiridușul')
+  let bossFace = $derived<BossMood>(!verdict ? 'defi' : verdict === 'faux' || bossHit?.kind === 'ecu-vibre' ? 'moqueur' : 'touche')
   let bossMood = $state<'triste' | 'encourage' | 'fiere'>('fiere')
 
   let verbs = $derived(ctx && cfg ? (cfg.verbIds.length ? cfg.verbIds.map((id) => ctx!.byId.get(id)).filter((v): v is VerbItem => !!v) : ctx.verbs) : [])
@@ -200,7 +211,8 @@
   // Pendant un sprint, pas d'interruption : la fenêtre ne s'ouvre qu'avant la première réponse (chrono arrêté).
   let waiting = $derived(mode === 'tableau' ? !cellVerdicts : mode === 'sprint' ? answered === 0 : !verdict)
   $effect(() => {
-    if (!loading && !finished && waiting && $heartsLive && $heartsLive.count <= 0 && !gate) {
+    // En plein combat de boss, 0 cœur = combat perdu : la fenêtre ne s'ouvre qu'avant la première question.
+    if (!loading && !finished && waiting && $heartsLive && $heartsLive.count <= 0 && !gate && (mode !== 'boss' || answered === 0)) {
       gate = true
       if (mode === 'sprint') clearInterval(timer)
     }
@@ -231,6 +243,7 @@
       prompts = bt ? bossPrompts(ctx.verbs, rng, { tenses: bt.tenses, keep: bt.keep }) : bossPrompts(ctx.verbs, rng)
       total = prompts.length
       boss = startBoss()
+      bossHit = undefined
       bossMood = 'fiere'
       nextPrompt()
     } else {
@@ -306,7 +319,7 @@
     gaveUp = false
     timedOut = false
     if (mode !== 'sprint') { reste = undefined; prot = undefined }
-    if (mode === 'boss') prompt = prompts[boss.index] ?? null
+    if (mode === 'boss') prompt = prompts[boss.asked] ?? null
     else prompt = randomPrompt(verbs, cfg!.tenses, rng, prompt ?? undefined)
   }
 
@@ -345,17 +358,21 @@
     title = timedOut ? { text: t('quiz.correction.tempsEcoule'), tone: 'faux' } : verdictTitle(v, combo, { gaveUp: giveUp })
     verdict = v
     if (mode === 'boss') {
-      boss = answerBoss(boss, v, total, saved)
+      const wasShielded = boss.shields === 1
+      const r = answerBoss(boss, v, { saved, heartsLeft: reste })
+      boss = r.fight
+      bossHit = { kind: r.hit, n: ++hitN }
       if (v === 'faux') bossMood = 'encourage'
-      else haptic('touche')
+      void bossHitFeedback(r.hit, r.hit === 'ecu-brise' && wasShielded)
     }
   }
 
   async function nextSingle() {
     if (!verdict) return
     if (mode === 'boss') {
-      if (boss.done) return endBoss()
-      index = boss.index
+      bossHit = undefined
+      if (bossOver) return endBoss()
+      index = boss.asked
       nextPrompt()
       return
     }
@@ -381,11 +398,11 @@
 
   async function endBoss() {
     finished = true
-    if (boss.won) {
+    if (bossOver === 'gagne') {
       bossMood = 'fiere'
       loot = await winBoss(cfg?.bossId ?? 'spiridus')
       if (!cfg?.bossId) await recordBossWin()
-      tropheeUps = await winTrophee(cfg?.bossId ?? 'spiridus', boss.hearts === BOSS_HEARTS && boss.correct === boss.index)
+      tropheeUps = await winTrophee(cfg?.bossId ?? 'spiridus', correct === answered)
     } else {
       // Cigogne triste brièvement après un boss raté, puis elle encourage (décision du 2026-12-09).
       bossMood = 'triste'
@@ -468,7 +485,7 @@
     else go('apprendre', 'conjugaisons')
   }
 
-  let progressNow = $derived(mode === 'boss' ? boss.index : index)
+  let progressNow = $derived(mode === 'boss' ? boss.asked : index)
   let rate = $derived(answered ? correct / answered : 0)
 </script>
 
@@ -518,9 +535,9 @@
       {/if}
       <div class="end-title">
         {#if mode === 'boss'}
-          <span class="ocre bold small14">{boss.won ? t('conjSession.fin.bossVaincu') : t('conjSession.fin.pasCetteFois')}</span>
-          <h1>{boss.won ? t('conjSession.fin.bravo') : t('conjSession.fin.bossResiste')}</h1>
-          <span class="muted small14">{t('conjSession.fin.bonnesSur', { n: boss.correct, total: boss.index })}</span>
+          <span class="ocre bold small14">{bossOver === 'gagne' ? t('conjSession.fin.bossVaincu') : t('conjSession.fin.pasCetteFois')}</span>
+          <h1>{bossOver === 'gagne' ? t('conjSession.fin.bravo') : t('conjSession.fin.bossResiste')}</h1>
+          <span class="muted small14">{t('conjSession.fin.bonnesSur', { n: correct, total: answered })}</span>
         {:else if mode === 'sprint'}
           <span class="ocre bold small14">{newRecord ? t('conjSession.fin.record') : t('conjSession.fin.sprintTermine')}</span>
           <h1>{t('conjSession.fin.bonnes', { n: correct })}</h1>
@@ -535,8 +552,9 @@
       </div>
     </div>
     <div class="frise" aria-hidden="true"></div>
-    {#if total > 0 || mode === 'sprint'}<XpFin {since} cap={obj.cap} /><CoeursFin lost={lostHearts} refund={heartsRefund(correct, answered, lostHearts, mode === 'boss')} key="conj:{since.getTime()}" />{/if}
-    {#if mode === 'boss' && boss.won && loot}
+    <!-- Boss vaincu : pas de compte des cœurs restants (demande de Léo, 2026-12-22). -->
+    {#if total > 0 || mode === 'sprint'}<XpFin {since} cap={obj.cap} />{#if bossOver !== 'gagne'}<CoeursFin lost={lostHearts} refund={heartsRefund(correct, answered, lostHearts, mode === 'boss')} key="conj:{since.getTime()}" />{/if}{/if}
+    {#if mode === 'boss' && bossOver === 'gagne' && loot}
       {#if loot.chest}
         <a class="cj-card row-card loot" href="#/profil/coffre/{encodeURIComponent(loot.chestKey ?? '')}"><img src={objetIcon('coffre')} alt="" width="32" height="32" /><span class="grow-t"><b>{t('conjSession.fin.coffre')}</b><span class="muted small12">{t('conjSession.fin.coffreSous', { lei: loot.lei })}</span></span></a>
       {:else if loot.objet}
@@ -670,15 +688,19 @@
       </div>
     {:else}
       <div class="top">
-        <div class="progress" role="progressbar" aria-label={t('commun.progression')} aria-valuemin="0" aria-valuemax={total} aria-valuenow={progressNow}><div style:width="{(progressNow / Math.max(1, total)) * 100}%"></div></div>
-        <span class="count">{progressNow}/{total}</span>
+        <!-- Boss : pas de compteur de questions, seule la barre de vie du boss compte. -->
+        {#if mode === 'boss'}
+          <span class="grow"></span>
+        {:else}
+          <div class="progress" role="progressbar" aria-label={t('commun.progression')} aria-valuemin="0" aria-valuemax={total} aria-valuenow={progressNow}><div style:width="{(progressNow / Math.max(1, total)) * 100}%"></div></div>
+          <span class="count">{progressNow}/{total}</span>
+        {/if}
         {@render closeBtn()}
       </div>
+      {#if mode === 'boss'}<BossVie name={bossName} sprite={bossSprite(bossId, bossFace)} alt={bossName} fight={boss} hit={bossHit} />{/if}
       <div class="meta">
-        <span class="meta-l"><span class="muted small12">{mode === 'boss' ? (cfg?.title ?? t('conj.boss.titreBoss')) : t('conjSession.roulette.titre')}</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}</span>
-        {#if mode === 'boss'}
-          <span class="muted small12">{t('conjSession.erreursBoss')} <b class="accent-t">{BOSS_HEARTS - boss.hearts}</b> / {BOSS_HEARTS}</span>
-        {:else}<Combo {since} />{/if}
+        <span class="meta-l">{#if mode !== 'boss'}<span class="muted small12">{t('conjSession.roulette.titre')}</span>{/if}{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}</span>
+        {#if mode !== 'boss'}<Combo {since} />{/if}
       </div>
       {#if mode === 'roulette'}
         <ObjetsBarre {obj} qKey={verdict ? undefined : `r${answered}`} started={answered > 0} lanternOk={false} onsword={onSword} place="conjugaison" />
@@ -732,8 +754,7 @@
         {#if verdict !== 'juste' && !gaveUp}<span class="small14">{t('conjSession.correction.taReponseDeux')} <s lang="ro">{typed}</s></span>{/if}
         <div class="expected"><span class="grow2"><span class="muted small12">{verdict === 'juste' ? t('quiz.correction.reponse') : t('quiz.correction.attendue')}</span><span lang="ro" class="bold">{prompt.expected}</span>{#if prompt.accepted.length > 1}<span lang="ro" class="muted small12">{t('conjSession.correction.aussi', { formes: prompt.accepted.filter((a) => a !== prompt!.expected).join(', ') })}</span>{/if}</span>{@render listen(prompt.expected)}</div>
         {#if verdict === 'presque'}<p class="small14">{t('conjSession.correction.presque')}{mode === 'boss' ? t('conjSession.correction.presqueBoss') : ''}</p>{/if}
-        {#if mode === 'boss' && verdict === 'faux'}<p class="small14">{boss.hearts > 0 ? t('conjSession.correction.coeursRestants', { n: boss.hearts }) : t('conjSession.correction.plusDeCoeur')}</p>{/if}
-        <button class="btn block cj-big" onclick={nextSingle}>{mode === 'boss' && boss.done ? t('conjSession.correction.voirResultat') : t('quiz.correction.continuer')}</button>
+        <button class="btn block cj-big" onclick={nextSingle}>{mode === 'boss' && bossOver ? t('conjSession.correction.voirResultat') : t('quiz.correction.continuer')}</button>
       </div>
     {:else}
       <div class="bottom">
@@ -820,7 +841,6 @@
   .loot { display: flex; gap: 12px; align-items: center; color: var(--text); text-decoration: none; }
   .loot img { image-rendering: pixelated; }
   .grow-t { flex: 1; display: flex; flex-direction: column; gap: 2px; }
-  .accent-t { color: var(--accent); }
   .choice{ width: 100%; min-height: 56px; text-align: left; padding: 12px 16px; background: transparent; color: var(--text); border: 1px solid var(--chip-line); border-radius: 20px; font-size: 16px; font-weight: 600; cursor: pointer; box-shadow: none; }
   .choice.sel{ background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 55%, transparent); }
   .static { cursor: default; }

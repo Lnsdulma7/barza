@@ -1,13 +1,13 @@
 <script lang="ts">
   import { t } from '../../i18n'
   import { tx } from '../../engine/langs'
-  // Intro d'un super boss de ville (v0.19) : il garde la sortie de la ville. 15 questions mélangées (tous les mots,
-  // tous les types), 12 coups au but, 3 erreurs au plus, une erreur = un cœur. Le vaincre ouvre la ville suivante.
+  // Intro d'un super boss de ville (v0.19) : il garde la sortie de la ville. jusqu'à 20 questions mélangées (tous les mots,
+  // tous les types) ; 3 écus puis 7 vies à faire tomber ; une erreur = un cœur, défaite à 0 cœur. Le vaincre ouvre la ville suivante.
   import { liveQuery } from 'dexie'
   import { db } from '../../db/db'
   import { STAGES } from '../../db/journey-data'
   import { QUETE } from '../../db/quete-data'
-  import { BOSS_LIFE, BOSS_MAX_ERRORS, BOSS_QUESTIONS } from '../../engine/boss'
+  import { BOSS_LIFE, BOSS_QUESTIONS, BOSS_SHIELDS } from '../../engine/boss'
   import { defiDialogue, superBossAchievement, superBossOf } from '../../engine/quete'
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import { heartsLive } from '../coeurs/store'
@@ -43,8 +43,8 @@
   <div class="frise" aria-hidden="true"></div>
   <div class="card facts">
     <div><span class="muted">{t('superBossIntro.epreuve')}</span><span class="b">{t('superBossIntro.questions', { n: BOSS_QUESTIONS })}</span></div>
-    <div><span class="muted">{t('superBossIntro.gagner')}</span><span class="b">{t('superBossIntro.coups', { n: BOSS_LIFE })}</span></div>
-    <div><span class="muted">{t('superBossIntro.erreur')}</span><span class="b">{t('superBossIntro.erreurs', { n: BOSS_MAX_ERRORS })}</span></div>
+    <div><span class="muted">{t('superBossIntro.gagner')}</span><span class="b">{t('superBossIntro.coups', { ecus: BOSS_SHIELDS, vies: BOSS_LIFE })}</span></div>
+    <div><span class="muted">{t('superBossIntro.erreur')}</span><span class="b">{t('superBossIntro.erreurs')}</span></div>
     <div class="last"><span class="muted">{t('superBossIntro.coeurs')}</span><span class="b row">{#if h}<CoeursLigne count={h.count} size={16} />{/if}<span class="muted thin">{t('superBossIntro.uneErreur')}</span></span></div>
   </div>
   <p class="muted note">{$won ? t('superBossIntro.noteVaincu') : t('superBossIntro.noteNeuf')}</p>
