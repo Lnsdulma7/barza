@@ -17,10 +17,12 @@
   import SubHead from '../progress/SubHead.svelte'
   import { t } from '../../i18n'
   import { localeOf } from '../../i18n/helpers'
+  import LangSheet from '../LangSheet.svelte'
   import { changeTargetLang, changeUiLang } from '../../i18n/ui-lang'
-  import { getTargetLang, getUiLang, LEARN_LANGS, UI_LANGS, type LangCode } from '../../engine/langs'
+  import { getTargetLang, getUiLang, LANG_NAMES, UI_LANGS, type LangCode } from '../../engine/langs'
 
   let langChanging = $state(false)
+  let langOpen = $state(false)
   async function switchLang(lang: LangCode) {
     langChanging = true
     try { await changeUiLang(lang) } catch { langChanging = false }
@@ -131,10 +133,10 @@
       <select value={getUiLang()} disabled={langChanging} aria-label={t('reglages.langueAria')} onchange={(e) => switchLang(e.currentTarget.value as LangCode)}>
         {#each UI_LANGS as l}<option value={l.code} lang={l.code}>{l.name}</option>{/each}
       </select></label>
-    <label class="row vol"><span>{t('reglages.langueApprise')}</span>
-      <select value={getTargetLang()} disabled={langChanging} aria-label={t('reglages.langueAppriseAria')} onchange={(e) => switchTarget(e.currentTarget.value as LangCode)}>
-        {#each LEARN_LANGS as l}<option value={l.code} lang={l.code}>{l.name}</option>{/each}
-      </select></label>
+    <button class="row" onclick={() => (langOpen = true)} aria-haspopup="dialog" disabled={langChanging} aria-label={t('reglages.langueAppriseAria')}>
+      <span>{t('reglages.langueApprise')}</span><span class="val">{LANG_NAMES[getTargetLang()]}
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span>
+    </button>
     <p class="note">{t('reglages.langueAppriseRecharge')}</p>
     {#if getTargetLang() !== 'ro'}<p class="note">{t('reglages.langueAppriseApercu')}</p>{/if}
     {#if langChanging}<p class="note" role="status">{t('reglages.langueChange')}</p>{/if}
@@ -228,6 +230,7 @@
 </section>
 
 {#if goalOpen}<GoalSheet current={goal} {converted} onclose={() => (goalOpen = false)} />{/if}
+{#if langOpen}<LangSheet onpick={(c) => { langOpen = false; switchTarget(c) }} onclose={() => (langOpen = false)} />{/if}
 
 <style>
   section { display: grid; gap: 12px; padding-bottom: 12px; }

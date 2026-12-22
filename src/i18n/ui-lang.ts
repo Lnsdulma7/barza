@@ -2,14 +2,23 @@
 // Beaucoup d'écrans et de tables gardent les textes en mémoire : recharger est le seul moyen sûr
 // que tout change d'un coup, sans état à synchroniser.
 import { db, DEFAULT_SETTINGS } from '../db/db'
-import { DEFAULT_TARGET_LANG, DEFAULT_UI_LANG, isLangCode, setTargetLang, setUiLang, type LangCode } from '../engine/langs'
+import { DEFAULT_TARGET_LANG, DEFAULT_UI_LANG, detectUiLang, isLangCode, setTargetLang, setUiLang, type LangCode } from '../engine/langs'
 import { registerAllCatalogs } from './catalogs'
 
 /** Langue d'interface choisie dans les réglages, ou la langue par défaut (français). */
 async function readUiLang(): Promise<LangCode> {
   try {
     const s = await db.settings.get('me')
-    return isLangCode(s?.uiLang) ? s.uiLang : DEFAULT_UI_LANG
+    if (isLangCode(s?.uiLang)) return s.uiLang
+    // Première installation (parcours de premier lancement pas encore fait) : langue du téléphone.
+    // Qui a déjà son appli garde le français : rien ne change sous ses yeux.
+    const prof = await db.profile.get('me')
+    if (prof?.onboarding || (await db.reviewLog.count()) > 0 || typeof navigator === 'undefined') return DEFAULT_UI_LANG
+    // On l'enregistre : sans cela, le choix repartirait au français dès le lancement suivant.
+    const detected = detectUiLang(navigator.languages ?? [navigator.language])
+    if (s) await db.settings.update('me', { uiLang: detected })
+    else await db.settings.put({ ...DEFAULT_SETTINGS, uiLang: detected })
+    return detected
   } catch {
     return DEFAULT_UI_LANG
   }

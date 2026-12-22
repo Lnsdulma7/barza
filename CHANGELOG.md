@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.137.0 — 2026-12-22
+
+Choix de langue, difficulté de l'objectif, curseur de série.
+
+- **Premier lancement** : nouvelle première étape « Quelle langue veux-tu apprendre ? » (grille de tuiles avec drapeaux ; les langues sans contenu prêt sont marquées « Bientôt »). Pour une langue autre que le roumain, le parcours se réduit à l'objectif et à la sauvegarde.
+- **Langue de l'interface** : choisie d'après la langue du téléphone à la première installation (français ou anglais), anglais si la langue du téléphone n'existe pas ; « Je parle … · Modifier » pour la changer. Les installations existantes ne changent pas.
+- **Niveau** : plus de choix de niveau. Test rapide (12 questions, une par niveau et par bloc) ou test complet (28 questions) ; lien « Je débute » pour passer. Le test reste celui du roumain (B1 à C1).
+- **Réglages** : « Je veux apprendre » ouvre une feuille avec la grille des langues.
+- **Objectif du jour** : chaque objectif porte un nom et sa difficulté (Promenade/Facile, Randonnée/Régulier, Ascension/Costaud, Légendaire) ; la phrase sur la validation de la série est retirée.
+- **Accueil** : un curseur sur la barre d'XP marque la moitié de l'objectif (série) : gris, rouge-orangé quand la série est validée, doré à l'objectif atteint. La ligne explicative sous la barre disparaît.
+
 ## 0.136.0 — 2026-12-22
 
 Storklang v9 : monnaie et phrases de Barza selon la langue apprise.
