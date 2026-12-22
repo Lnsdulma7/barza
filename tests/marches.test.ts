@@ -200,8 +200,8 @@ describe('déroulé', () => {
 })
 
 describe('explication approfondie (champ deep)', () => {
-  it('chaque marche de grammaire a son « Pourquoi ici »', () => {
-    for (const m of file.grammaire) {
+  it('chaque marche a son « Pourquoi ici »', () => {
+    for (const m of [...file.grammaire, ...file.conjugaison]) {
       expect(m.deep, m.id).toBeTruthy()
       expect((m.deep as { fr: string }).fr.length, m.id).toBeGreaterThan(80)
     }

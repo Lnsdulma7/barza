@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.147.0
+
+- « Comprendre pourquoi » couvre maintenant la conjugaison : les 33 marches de temps ont leur explication approfondie.
+- Relecture indépendante : 10 erreurs de fond corrigées (place des pronoms au passé composé, déclencheur de l'alternance consonantique, personnes du subjonctif, plus-que-parfait des participes en -s, impératif, imparfait des verbes en -î, exceptions de a fi).
+- Le coup de pouce du plus-que-parfait donnait des formes non standard (făcusei) : corrigé en făcuseși, făcuserăm, făcuserăți.
+- Feuille d'explication : filet de séparation visible, contour du bouton au contraste requis, un seul style de titres, poignée qui ferme vraiment au glissé, focus déplacé à l'ouverture.
+
 ## 0.146.0 — 2026-12-22
 
 « Comprendre pourquoi » : une vraie explication après une réponse, sans quitter l'exercice.
