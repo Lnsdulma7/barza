@@ -101,3 +101,15 @@ for (const f of convFiles) {
   convCount += file.conversations.length
 }
 console.log(`✓ ${convCount} conversation(s) valide(s).`)
+
+// Garde-fous de qualité (v9) : orthographe, typographie, exemples, relecture indépendante notée.
+import { qualityReport } from './content-quality.ts'
+const quality = qualityReport(packs)
+for (const w of quality.warnings.slice(0, 5)) console.warn(`⚠ [${w.pack}]${w.item ? ` ${w.item}` : ''} : ${w.message}`)
+if (quality.warnings.length > 5) console.warn(`⚠ … et ${quality.warnings.length - 5} autre(s) avertissement(s) (traduction française des packs roumains).`)
+if (quality.errors.length) {
+  for (const e of quality.errors) console.error(`✗ [${e.pack}]${e.item ? ` ${e.item}` : ''} : ${e.message}`)
+  console.error(`\n${quality.errors.length} problème(s) de qualité.`)
+  process.exit(1)
+}
+console.log(`✓ qualité du contenu : ${packs.length} pack(s), ${quality.warnings.length} avertissement(s).`)
