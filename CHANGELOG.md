@@ -8,7 +8,7 @@ Un seul test de niveau, adaptatif.
 - Pendant la suite, l'écran ne réaffiche plus « Bloc 1 sur 8 » : titre de bloc nu + compteur relatif à la phase (n/12 puis n/16 max), et un écran « On continue un peu » (cigogne) prévient une seule fois avant d'enchaîner, sans surprise
 - Quitter en pleine suite garde le score déjà acquis (le cœur complet suffit à un résultat fiable) au lieu de tout jeter
 - Points moteur prêts pour l'écran « niveau ressenti + raisons d'apprendre » (maquette dans un autre fil) : le ressenti choisit l'ordre de départ du cœur par bloc, les raisons orientent la question retenue à thème égal (28 questions taguées) ; aucun des deux ne change le nombre de questions ni la règle d'arrêt
-- Bonus d'XP de bienvenue après le test (jusqu'au curseur de série validée), prêt côté moteur mais pas encore branché à l'écran
+- Le bonus d'XP de bienvenue après le test (`testBonusXp`/`grantTestBonus`) est retiré : la série se valide désormais au temps actif (depuis le 23 décembre), un bonus d'XP ne validerait donc plus rien. La page de série validée après le test reste à faire, sans rien stocker de plus (fil « Maquetter les tests de niveau »)
 
 ## 0.150.0 — 2026-12-22
 

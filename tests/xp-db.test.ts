@@ -2,7 +2,7 @@ import 'fake-indexeddb/auto'
 import { describe, expect, it } from 'vitest'
 import { Rating, State } from 'ts-fsrs'
 import { BarzaDB } from '../src/db/db'
-import { freezePastDays, grantTestBonus, loadXpContext } from '../src/db/xp-data'
+import { freezePastDays, loadXpContext } from '../src/db/xp-data'
 import { exportAll, importAll } from '../src/db/backup-io'
 import { recordLessonResult } from '../src/db/grammar-data'
 import { newSkill, reviewSkill } from '../src/engine/skills'
@@ -109,22 +109,3 @@ describe('XP en base', () => {
   })
 })
 
-describe('bonus de bienvenue (test de niveau)', () => {
-  it('offre l’XP jusqu’au curseur, valide la série, une seule fois', async () => {
-    const base = fresh()
-    const now = day(9, 8)
-    const r = await grantTestBonus(now, base)
-    expect(r).toMatchObject({ before: 0, offered: 100, after: 100, goal: 200, streakDay: 1 })
-    expect(await grantTestBonus(now, base)).toBeNull()
-    expect(await base.xpLog.filter((e) => e.reason === 'bonus:test-niveau').count()).toBe(1)
-  })
-
-  it('rien à offrir si le curseur est déjà atteint (ex. test refait plus tard dans la journée)', async () => {
-    const base = fresh()
-    const now = day(9, 8)
-    await base.attempts.bulkAdd(Array.from({ length: 30 }, (_, i) => ({ itemId: `x${i}`, exercise: 'qcm-rec', correct: true, verdict: 'juste' as const, at: new Date(now.getTime() + i) })))
-    expect((await loadXpContext(now, base)).today).toBeGreaterThanOrEqual(100)
-    expect(await grantTestBonus(now, base)).toBeNull()
-    expect(await base.xpLog.count()).toBe(0)
-  })
-})

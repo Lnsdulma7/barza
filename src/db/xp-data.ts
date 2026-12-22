@@ -5,8 +5,8 @@ import { startOfDay } from '../engine/queue'
 import { isMastered, skillId } from '../engine/skills'
 import { SKILL_MASTERED_DAYS } from '../engine/skills'
 import {
-  attemptEvent, computeStreakFrom, conjTenseOf, dayKey, goalXp, groupByDay, streakMinXp, reviewEvent, scoreDay, testBonusXp, totalXp,
-  XP_RULES_VERSION, XP_TEST_BONUS_REASON, type StreakState, type XpAward, type XpEvent,
+  attemptEvent, computeStreakFrom, conjTenseOf, dayKey, goalXp, groupByDay, streakMinXp, reviewEvent, scoreDay, totalXp,
+  XP_RULES_VERSION, type StreakState, type XpAward, type XpEvent,
 } from '../engine/xp'
 import { State } from '../engine/srs'
 import { activeSecondsByDay, dayValidated, minutesFor, MINUTES_CUTOVER, streakSeconds, type Minutes, type StudyStamp } from '../engine/minutes'
@@ -165,27 +165,4 @@ export async function activeSecondsPerDay(base: BarzaDB = db): Promise<Map<strin
     ...att.map((a) => ({ at: a.at.getTime(), ms: a.ms })),
   ]
   return activeSecondsByDay(stamps, dayKey)
-}
-
-export interface TestBonusResult { before: number; offered: number; after: number; goal: number; streakDay: number }
-
-/**
- * Offre l'XP du bonus de bienvenue (une seule fois, à la fin du test de niveau). `null` si déjà
- * offert, ou si le curseur de série est déjà atteint sans bonus (rien à offrir).
- */
-export async function grantTestBonus(now = new Date(), base: BarzaDB = db): Promise<TestBonusResult | null> {
-  // Lecture + écriture dans la même transaction : deux appels concurrents (double-tap, effet rejoué) ne
-  // doivent jamais accorder le bonus deux fois.
-  const granted = await base.transaction('rw', [base.profile, base.reviewLog, base.attempts, base.packs, base.cards, base.skills, base.xpLog], async () => {
-    const already = await base.xpLog.filter((e) => e.reason === XP_TEST_BONUS_REASON).count()
-    if (already) return null
-    const before = await loadXpContext(now, base)
-    const offered = testBonusXp(before.today, before.goal)
-    if (offered <= 0) return null
-    await base.xpLog.add({ at: now, amount: offered, reason: XP_TEST_BONUS_REASON })
-    return { before: before.today, offered, goal: before.goal }
-  })
-  if (!granted) return null
-  const after = await loadXpContext(now, base)
-  return { ...granted, after: after.today, streakDay: after.streak.streak }
 }
