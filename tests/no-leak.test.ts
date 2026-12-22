@@ -44,8 +44,8 @@ describe('contenu : le français d\'un mot ne contient pas son roumain', () => {
   it('fr ne révèle ni le mot, ni ses variantes', () => {
     const bad: string[] = []
     for (const c of cards) {
-      const answers = [c.ro, ...(c.alt ?? []).map((a) => a.ro)]
-      if (answers.some((a) => reveals(c.fr, a)) || RO_ONLY.test(c.fr)) bad.push(`${c.id} : « ${c.fr} » contient « ${c.ro} »`)
+      const answers = [c.text, ...(c.alt ?? []).map((a) => a.text)]
+      if (answers.some((a) => reveals(c.fr, a)) || RO_ONLY.test(c.fr)) bad.push(`${c.id} : « ${c.fr} » contient « ${c.text} »`)
     }
     fails(bad)
   })

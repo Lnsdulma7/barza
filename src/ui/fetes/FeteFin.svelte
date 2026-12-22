@@ -80,7 +80,7 @@
       <button class="btn block big" onclick={() => go('accueil')}>{t('feteFinFetes.continuer')}</button>
     {:else}
       <div class="card words"><b>{t('feteFinFetes.motsFete', { n: words.length })}</b>
-        <span class="muted s13" lang="ro">{words.slice(0, 5).map((w) => w.ro).join(', ')}…</span>
+        <span class="muted s13" lang="ro">{words.slice(0, 5).map((w) => w.text).join(', ')}…</span>
         <span class="muted s13">{t('feteFinFetes.ajouterQ')}</span></div>
       <div class="spacer"></div>
       <button class="btn block big" onclick={add}>{t('feteFinFetes.ajouter')}</button>

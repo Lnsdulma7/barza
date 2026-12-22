@@ -151,7 +151,7 @@
 
   let toRework = $derived.by(() => {
     const ids = [...jeu.failed, ...warm.failed.map((cid) => cid.slice(0, cid.lastIndexOf('#'))), ...ex.missed]
-    return [...new Set(ids)].map((id) => items.get(id)?.ro ?? id)
+    return [...new Set(ids)].map((id) => items.get(id)?.text ?? id)
   })
   let minutes = $derived(Math.max(1, Math.round((Date.now() - t0) / 60000)))
   let tot = $derived(jeu.total + warm.total + ex.total)

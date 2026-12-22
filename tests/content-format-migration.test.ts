@@ -16,14 +16,14 @@ const V1 = JSON.parse(readFileSync('tests/fixtures/content-v1/core.b1.famille-qu
 const V2 = JSON.parse(readFileSync('content/packs/core.b1.famille-quotidien.json', 'utf8')) as Pack
 
 describe('packs déjà installés au format 1', () => {
-  it('sont remplacés par le format 2 à même version, sans toucher aux cartes', async () => {
+  it('sont remplacés par le format 3 à même version, sans toucher aux cartes', async () => {
     const base = new BarzaDB(`fmt-${n++}`)
     await base.packs.put({ id: V1.pack.id, version: V2.pack.version, source: 'embarqué', installedAt: new Date(2026, 11, 1), data: V1 })
     await syncEmbeddedPacks([V2], base, new Date(2026, 11, 2))
     const cards = await base.cards.toArray()
     expect(cards.length).toBeGreaterThan(100)
     const before = JSON.stringify(cards)
-    expect((await base.packs.get(V1.pack.id))?.data.formatVersion).toBe(2)
+    expect((await base.packs.get(V1.pack.id))?.data.formatVersion).toBe(3)
     await syncEmbeddedPacks([V2], base, new Date(2026, 11, 3))
     expect(JSON.stringify(await base.cards.toArray())).toBe(before)
   })
@@ -33,7 +33,7 @@ describe('packs déjà installés au format 1', () => {
     const f1 = JSON.parse(readFileSync('tests/fixtures/content-v1/fete.martisor.json', 'utf8'))
     await base.packs.put({ id: f1.pack.id, version: f1.pack.version, source: 'embarqué', installedAt: new Date(2026, 11, 1), data: f1 })
     await syncFetePacks(base)
-    expect((await base.packs.get(f1.pack.id))?.data.formatVersion).toBe(2)
+    expect((await base.packs.get(f1.pack.id))?.data.formatVersion).toBe(3)
   })
 
   it('un pack importé au format 1 par une sauvegarde est converti à l’entrée', async () => {
@@ -43,7 +43,7 @@ describe('packs déjà installés au format 1', () => {
     const dst = new BarzaDB(`fmt-${n++}`)
     await importAll(JSON.stringify(file), dst)
     const p = (await dst.packs.get(V1.pack.id))!.data
-    expect(p.formatVersion).toBe(2)
+    expect(p.formatVersion).toBe(3)
     expect(tx(p.pack.title)).toBe(V1.pack.title)
   })
 })

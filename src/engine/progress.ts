@@ -230,7 +230,7 @@ export function expectedFor(item: CardItem, exercise: string): string | undefine
   if (exercise === 'qcm-rec') return item.fr
   if (exercise === 'trous') return findCloze(item)?.word
   if (exercise === 'ordre') return undefined
-  return item.ro
+  return item.text
 }
 
 function themeOf(item: CardItem): string {

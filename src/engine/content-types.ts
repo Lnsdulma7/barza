@@ -1,4 +1,4 @@
-// Types du contenu (format 2) : miroir TypeScript de content/schema/pack-2.schema.json.
+// Types du contenu (format 3) : miroir TypeScript de content/schema/pack-3.schema.json.
 // Référence : doc « Barza — Schéma du contenu et de la sauvegarde ».
 
 export type CefrLevel = 'A1' | 'A2' | 'B1' | 'B1+' | 'B2' | 'B2+' | 'C1' | 'C2'
@@ -7,7 +7,8 @@ export type ReviewStatus = 'ok' | 'doute' | 'natif-requis'
 import type { LangCode, Localized } from './langs'
 
 export interface Example {
-  ro: string
+  /** Texte dans la langue apprise du pack. */
+  text: string
   fr: string
 }
 
@@ -25,22 +26,23 @@ interface ItemBase {
 
 export interface VocabItem extends ItemBase {
   type: 'vocab'
-  ro: string
+  /** Texte dans la langue apprise du pack. */
+  text: string
   pos: 'nom' | 'verbe' | 'adjectif' | 'adverbe' | 'pronom' | 'préposition' | 'conjonction' | 'numéral' | 'interjection' | 'autre'
   gender?: 'm' | 'f' | 'n'
   forms?: Record<string, string>
   /** Variantes acceptées et affichées (ex. diminutifs courants : verișor pour văr). */
-  alt?: { ro: string; note?: Localized }[]
+  alt?: { text: string; note?: Localized }[]
   examples: Example[]
 }
 
 export interface PhraseItem extends ItemBase {
   type: 'phrase'
-  ro: string
+  text: string
   register?: 'familier' | 'courant' | 'soutenu'
   literal?: Localized
   /** Variantes acceptées et affichées (ex. « Ieșiți la următoarea? »). */
-  alt?: { ro: string; note?: Localized }[]
+  alt?: { text: string; note?: Localized }[]
   examples: Example[]
 }
 
@@ -172,8 +174,8 @@ export interface PackManifest {
 
 export interface Pack {
   $schema?: string
-  formatVersion: 2
-  /** Langue apprise du pack (celle des champs `ro`, `inf`, `forms`…). */
+  formatVersion: 3
+  /** Langue apprise du pack (celle des champs `text`, `inf`, `forms`…). */
   lang: LangCode
   /** Langues dans lesquelles les textes d'explication sont fournis (au moins une). */
   sources: LangCode[]

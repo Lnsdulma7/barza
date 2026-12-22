@@ -50,7 +50,7 @@ describe('base locale', () => {
     const v2: Pack = {
       ...demo,
       pack: { ...demo.pack, version: '1.1.0' },
-      items: [...demo.items, { ...demo.items[0], id: 'voc.demo.bunic', ro: 'bunic', fr: 'grand-père' } as Pack['items'][number]],
+      items: [...demo.items, { ...demo.items[0], id: 'voc.demo.bunic', text: 'bunic', fr: 'grand-père' } as Pack['items'][number]],
     }
     expect((await syncEmbeddedPacks([v2], db, now)).created).toBe(1)
     expect(await db.cards.get(card.id)).toEqual(after)

@@ -172,7 +172,7 @@
     session.failed.map((id) => {
       const c = cards[id]
       const it = c ? items.get(c.itemId) : undefined
-      return it ? it.ro : id
+      return it ? it.text : id
     }),
   )
 </script>
@@ -245,9 +245,9 @@
       {#if !flipped}
         <div class="spacer"></div>
         {#if card.direction === 'rec'}
-          <span lang="ro" class="word">{item.ro}</span>
+          <span lang="ro" class="word">{item.text}</span>
           {#if canSpeak()}
-            <button class="listen" aria-label={t('commun.ecouter')} onclick={(e) => { e.stopPropagation(); speakRo(item.ro) }}>
+            <button class="listen" aria-label={t('commun.ecouter')} onclick={(e) => { e.stopPropagation(); speakRo(item.text) }}>
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
             </button>
           {/if}
@@ -262,9 +262,9 @@
         <!-- Verso (audit UX/UI 2026-12-16) : tout centré, de haut en bas ; haut-parleur à côté du mot. -->
         <div class="spacer"></div>
         <div class="answer">
-          <span lang="ro" class="word back">{item.ro}</span>
+          <span lang="ro" class="word back">{item.text}</span>
           {#if canSpeak()}
-            <button class="listen sm" aria-label={t('commun.ecouter')} onclick={() => speakRo(item.ro)}>
+            <button class="listen sm" aria-label={t('commun.ecouter')} onclick={() => speakRo(item.text)}>
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
             </button>
           {/if}
@@ -274,13 +274,13 @@
         <div class="line"></div>
         {#each item.examples.slice(0, 2) as ex}
           <div class="example">
-            <span lang="ro" class="ex-ro">{ex.ro}</span>
+            <span lang="ro" class="ex-ro">{ex.text}</span>
             <span class="muted ex-fr">{ex.fr}</span>
           </div>
         {/each}
         {#if formsLine(item)}<div lang="ro" class="muted small12 left">{formsLine(item)}</div>{/if}
         {#if item.alt?.length}
-          <div class="muted small12 left">{t('session.onDitAussi')} {#each item.alt as a, i}{i ? ' · ' : ''}<b lang="ro">{a.ro}</b>{/each}</div>
+          <div class="muted small12 left">{t('session.onDitAussi')} {#each item.alt as a, i}{i ? ' · ' : ''}<b lang="ro">{a.text}</b>{/each}</div>
         {/if}
         {#if item.region}
           <div class="md"><span class="md-badge">MD</span><span class="small12">{tx(item.region.note)}</span></div>

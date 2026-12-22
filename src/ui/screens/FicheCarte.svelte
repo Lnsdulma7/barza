@@ -90,12 +90,12 @@
     {@const item = view.item}
     <div class="word">
       {#if canSpeak()}
-        <button class="listen" aria-label={t('commun.ecouter')} onclick={() => speakRo(item.ro)}>
+        <button class="listen" aria-label={t('commun.ecouter')} onclick={() => speakRo(item.text)}>
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
         </button>
       {/if}
       <div class="wt">
-        <span lang="ro" class="ro">{item.ro}</span>
+        <span lang="ro" class="ro">{item.text}</span>
         <span class="fr">{item.fr}</span>
       </div>
       {#if view.status}<span class="pill st-{view.status}">{statusLabel(view.status)}</span>{/if}
@@ -109,7 +109,7 @@
       <div class="card altbox">
         <span class="bold small13">{t('fiche.onDitAussi')}</span>
         {#each item.alt as a}
-          <span class="note"><b lang="ro">{a.ro}</b>{#if a.note} : {tx(a.note)}{/if}</span>
+          <span class="note"><b lang="ro">{a.text}</b>{#if a.note} : {tx(a.note)}{/if}</span>
         {/each}
       </div>
     {/if}
@@ -131,7 +131,7 @@
 
     {#each item.examples as ex}
       <div class="ex">
-        <span lang="ro" class="ex-ro">{ex.ro}</span>
+        <span lang="ro" class="ex-ro">{ex.text}</span>
         <span class="muted small13">{ex.fr}</span>
       </div>
     {/each}
@@ -181,7 +181,7 @@
   <div class="scrim" role="presentation" onclick={() => (confirmReset = false)}></div>
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="reset-title">
     <div class="handle" aria-hidden="true"></div>
-    <h1 id="reset-title">{reinitTitre[0]}<span lang="ro">{view.item.ro}</span>{reinitTitre[1]}</h1>
+    <h1 id="reset-title">{reinitTitre[0]}<span lang="ro">{view.item.text}</span>{reinitTitre[1]}</h1>
     <p class="muted">
       {t('fiche.reinitTexte')}
       {#if view.hasProd}{t('fiche.reinitProd', { source: getUiLang().toUpperCase(), cible: 'RO' })}{/if}

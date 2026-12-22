@@ -63,7 +63,7 @@ describe('construction des questions', () => {
       const q = buildQuestion(it, kind, items, rng, 'k')
       expect(q.choices).toHaveLength(4)
       expect(new Set(q.choices!.map(normalize)).size).toBe(4)
-      expect(q.choices![q.answerIndex!]).toBe(kind === 'qcm-rec' ? it.fr : it.ro)
+      expect(q.choices![q.answerIndex!]).toBe(kind === 'qcm-rec' ? it.fr : it.text)
       expect(grade(q, q.answerIndex!)).toBe('juste')
       expect(grade(q, (q.answerIndex! + 1) % 4)).toBe('faux')
     }
@@ -71,8 +71,8 @@ describe('construction des questions', () => {
 
   it('les distracteurs sont de même nature (nom avec nom)', () => {
     const it = byId('voc.famille.socru')
-    const d = pickDistractors(it, items, 'ro', seededRng(3))
-    const pos = d.map((ro) => items.find((i) => i.ro === ro)).map((i) => (i?.type === 'vocab' ? i.pos : i?.type))
+    const d = pickDistractors(it, items, 'text', seededRng(3))
+    const pos = d.map((ro) => items.find((i) => i.text === ro)).map((i) => (i?.type === 'vocab' ? i.pos : i?.type))
     expect(pos).toEqual(['nom', 'nom', 'nom'])
   })
 
@@ -90,7 +90,7 @@ describe('construction des questions', () => {
     for (let seed = 0; seed < 30; seed++) {
       const q = buildQuestion(it, 'ordre', items, seededRng(seed), 'k')
       expect(q.tiles!.join(' ')).not.toBe(q.answer)
-      expect([...q.tiles!].sort()).toEqual([...sentenceTiles(it.examples[0].ro)].sort())
+      expect([...q.tiles!].sort()).toEqual([...sentenceTiles(it.examples[0].text)].sort())
       expect(grade(q, q.answer)).toBe('juste')
     }
   })

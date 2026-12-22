@@ -49,26 +49,26 @@ const FORM_KEYS = ['sgDef', 'pl', 'plDef'] as const
 /** Quelle forme du mot est écrite dans la phrase d'exemple ? (« ro » = la forme de base). */
 function formKey(item: CardItem, token: string): 'ro' | (typeof FORM_KEYS)[number] | undefined {
   const t = normalize(token)
-  if (normalize(item.ro) === t) return 'ro'
+  if (normalize(item.text) === t) return 'ro'
   if (item.type !== 'vocab') return undefined
   return FORM_KEYS.find((k) => item.forms?.[k] && normalize(item.forms[k]) === t)
 }
 function formOf(item: CardItem, key: 'ro' | (typeof FORM_KEYS)[number]): string | undefined {
-  if (key === 'ro') return item.ro
+  if (key === 'ro') return item.text
   return item.type === 'vocab' ? item.forms?.[key] : undefined
 }
 
 /** Réplique à trou tirée d'une phrase d'exemple du mot (mot isolé, forme reconnue, assez de propositions de même forme). */
 function exampleRound(item: CardItem, pool: CardItem[], rng: Rng): TrousRound | undefined {
-  if (/\s/.test(item.ro)) return undefined
+  if (/\s/.test(item.text)) return undefined
   for (const ex of item.examples) {
-    for (const m of ex.ro.matchAll(/[\p{L}'’-]+/gu)) {
+    for (const m of ex.text.matchAll(/[\p{L}'’-]+/gu)) {
       const token = m[0]
       const key = formKey(item, token)
       if (!key || revealsAnswer(ex.fr, token)) continue
       const i = m.index ?? 0
-      const before = ex.ro.slice(0, i)
-      const after = ex.ro.slice(i + token.length)
+      const before = ex.text.slice(0, i)
+      const after = ex.text.slice(i + token.length)
       const start = !before.trim() || /[.!?…]\s*$/.test(before)
       const cased = (f: string) => (start ? f.charAt(0).toLocaleUpperCase('ro') + f.slice(1) : f.toLocaleLowerCase('ro'))
       const pos = item.type === 'vocab' ? item.pos : undefined
@@ -94,9 +94,9 @@ function exampleRound(item: CardItem, pool: CardItem[], rng: Rng): TrousRound | 
 
 /** Dernier recours : question « comment dit-on … ? » à 3 propositions. */
 function qcmRound(item: CardItem, pool: CardItem[], rng: Rng): TrousRound {
-  const others = shuffle(pool.filter((c) => c.id !== item.id && c.type === item.type && normalize(c.ro) !== normalize(item.ro)), rng)
-  const choices = shuffle([item.ro, ...others.slice(0, 2).map((c) => c.ro)], rng)
-  return { itemId: item.id, mode: 'qcm', before: '', after: '', fr: shortFr(item.fr), answer: item.ro, choices, answerIndex: choices.indexOf(item.ro) }
+  const others = shuffle(pool.filter((c) => c.id !== item.id && c.type === item.type && normalize(c.text) !== normalize(item.text)), rng)
+  const choices = shuffle([item.text, ...others.slice(0, 2).map((c) => c.text)], rng)
+  return { itemId: item.id, mode: 'qcm', before: '', after: '', fr: shortFr(item.fr), answer: item.text, choices, answerIndex: choices.indexOf(item.text) }
 }
 
 /** « Rejouer la scène » : pour chaque mot, sa réplique dans la scène où il est apparu, sinon une phrase d'exemple, sinon un QCM. */
@@ -126,7 +126,7 @@ export function buildVendange(itemIds: string[], items: Map<string, CardItem>, r
     const key = normalize(fr)
     if (seen.has(key)) continue
     seen.add(key)
-    out.push({ itemId: id, ro: item.ro, fr })
+    out.push({ itemId: id, ro: item.text, fr })
     if (out.length === VENDANGE_MAX) break
   }
   return out

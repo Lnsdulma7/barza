@@ -18,7 +18,7 @@
   let fete = $derived(occ?.fete)
   let culture = $derived(fete ? feteCulture(fete) : undefined)
   let items = $derived(fete ? feteItems(fete) : [])
-  let phrases = $derived(items.filter((i) => i.type === 'phrase' && i.ro !== fete?.salut.ro).slice(0, 2))
+  let phrases = $derived(items.filter((i) => i.type === 'phrase' && i.text !== fete?.salut.ro).slice(0, 2))
   let done = $derived(!!$ctx && $ctx.done.has(occKey))
 
   function start() {
@@ -55,8 +55,8 @@
     {/if}
     <div class="card say">
       <span class="label">{t('fete.adire')}</span>
-      {#each [{ ro: fete.salut.ro, fr: fete.salut.fr }, ...phrases] as p (p.ro)}
-        <div class="row"><span class="r-t"><b lang="ro">{p.ro}</b><span class="muted s13">{p.fr}</span></span>{@render listen(p.ro)}</div>
+      {#each [{ text: fete.salut.ro, fr: fete.salut.fr }, ...phrases] as p (p.text)}
+        <div class="row"><span class="r-t"><b lang="ro">{p.text}</b><span class="muted s13">{p.fr}</span></span>{@render listen(p.text)}</div>
       {/each}
     </div>
     <div class="spacer"></div>

@@ -99,10 +99,10 @@ export interface DuelQuestion extends Question {
 }
 
 /** Exemple court pour la dictée : 3 à 8 mots, pas de dialogue. */
-function dictation(item: CardItem): { ro: string; fr: string } | undefined {
-  const ex = item.examples.find((e) => !e.ro.includes('—') && sentenceTiles(e.ro).length >= 3 && sentenceTiles(e.ro).length <= 8)
+function dictation(item: CardItem): { text: string; fr: string } | undefined {
+  const ex = item.examples.find((e) => !e.text.includes('—') && sentenceTiles(e.text).length >= 3 && sentenceTiles(e.text).length <= 8)
   if (ex) return ex
-  return item.type === 'phrase' && sentenceTiles(item.ro).length >= 3 && !/…|\.\.\./.test(item.ro) ? { ro: item.ro, fr: item.fr } : undefined
+  return item.type === 'phrase' && sentenceTiles(item.text).length >= 3 && !/…|\.\.\./.test(item.text) ? { text: item.text, fr: item.fr } : undefined
 }
 
 function dictee(item: CardItem, key: string): DuelQuestion | undefined {
@@ -111,7 +111,7 @@ function dictee(item: CardItem, key: string): DuelQuestion | undefined {
   return {
     key, kind: 'taper', duel: 'dictee', itemId: item.id,
     instruction: msg('divMoteur.duelDictee'), prompt: d.fr, promptLang: 'fr',
-    answer: d.ro, accepted: acceptedForms(d.ro), speak: d.ro,
+    answer: d.text, accepted: acceptedForms(d.text), speak: d.text,
   }
 }
 
@@ -144,11 +144,11 @@ export function buildDuel(today: CardItem[], seen: CardItem[], pool: CardItem[],
     return { ...b, duel: 'trous', instruction: msg('divMoteur.duelTrous') }
   })
   // 3. Mots dans l'ordre, avec 2 mots en trop
-  take((it) => it.examples.some((e) => !e.ro.includes('—') && sentenceTiles(e.ro).length >= 3 && sentenceTiles(e.ro).length <= 9), q('ordre', 2))
+  take((it) => it.examples.some((e) => !e.text.includes('—') && sentenceTiles(e.text).length >= 3 && sentenceTiles(e.text).length <= 9), q('ordre', 2))
   // 4. Dictée
   take(() => true, dictee)
   // 5. Une expression à traduire, sinon un autre mot
-  take((it) => it.type === 'phrase' && !/…|\.\.\./.test(it.ro), q('taper')) || take(() => true, q('taper'))
+  take((it) => it.type === 'phrase' && !/…|\.\.\./.test(it.text), q('taper')) || take(() => true, q('taper'))
   // Contenu trop maigre : on complète par des mots à traduire.
   while (out.length < DUEL_QUESTIONS && take(() => true, q('taper'))) { /* rien */ }
   return out.slice(0, DUEL_QUESTIONS)

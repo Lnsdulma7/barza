@@ -40,7 +40,7 @@ describe('état d’une carte', () => {
 })
 
 describe('liste et filtres', () => {
-  const items = demo.items.filter((i) => i.type === 'vocab' || i.type === 'phrase') as { id: string; ro: string; fr: string; level: string; tags: string[] }[]
+  const items = demo.items.filter((i) => i.type === 'vocab' || i.type === 'phrase') as { id: string; text: string; fr: string; level: string; tags: string[] }[]
   const cards = items.map((it) => newCard(it.id, 'rec', now))
   const rows = buildRows([demo], cards, now)
 
@@ -57,8 +57,8 @@ describe('liste et filtres', () => {
   })
 
   it('cherche en roumain ou en français, sans tenir compte des diacritiques', () => {
-    const withDia = items.find((i) => /[ăâîșț]/.test(i.ro))!
-    const plain = withDia.ro.normalize('NFD').replace(/\p{M}/gu, '').toUpperCase()
+    const withDia = items.find((i) => /[ăâîșț]/.test(i.text))!
+    const plain = withDia.text.normalize('NFD').replace(/\p{M}/gu, '').toUpperCase()
     expect(filterRows(rows, { ...EMPTY_FILTERS, query: plain }).map((r) => r.item.id)).toContain(withDia.id)
     expect(filterRows(rows, { ...EMPTY_FILTERS, query: items[1].fr }).map((r) => r.item.id)).toContain(items[1].id)
     expect(filterRows(rows, { ...EMPTY_FILTERS, query: 'zzzzqx' })).toEqual([])
