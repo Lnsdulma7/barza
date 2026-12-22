@@ -1,6 +1,7 @@
 // Moteur des conjugaisons (C0-C5, boss B1). Logique pure, testée dans tests/conj.test.ts.
 // Les formes viennent toutes des packs (l'app ne conjugue jamais à la volée).
 import type { ExerciseItem, Pack, VerbItem } from './content-types'
+import { hitBoss, startFight, type BossFight, type BossHit } from './boss-fight'
 import { tx } from './langs'
 import { gradeText, normalize, shuffle, type Rng, type Verdict } from './quiz'
 import { isMastered, isSkillDue, skillId, Rating, type Skill } from './skills'
@@ -56,7 +57,6 @@ export interface Slot {
 
 export const BOSS_TENSES: TenseId[] = ['prezent', 'perfectCompus']
 export const BOSS_SIZE = 20
-export const BOSS_HEARTS = 3
 export const BOSS_UNLOCK = 0.8
 export const SPRINT_SECONDS = 60
 export const ROULETTE_RELAUNCHES = 2
@@ -230,23 +230,19 @@ export function bossPrompts(verbs: VerbItem[], rng: Rng, opts: { tenses?: TenseI
   return shuffle(all, rng).slice(0, BOSS_SIZE)
 }
 
-export interface BossState { index: number; hearts: number; correct: number; done: boolean; won: boolean }
+/** Le boss de conjugaison suit la règle commune des écus et des vies (boss-fight.ts). */
+export type BossState = BossFight
 
 export function startBoss(): BossState {
-  return { index: 0, hearts: BOSS_HEARTS, correct: 0, done: false, won: false }
+  return startFight()
 }
 
 /**
- * « Presque juste » (diacritiques) ne coûte rien. `hearts` = erreurs encore permises : 3 erreurs au plus, la 4e fait
- * perdre (règle commune aux boss, VALIDÉE le 2026-12-11). Une erreur évitée par un objet (`saved`) ne compte pas.
+ * Une réponse au boss : juste brise un écu, « presque juste » le fait vibrer (puis, écus tombés, juste et presque
+ * retirent une vie). Une erreur coûte un cœur, sauf si un objet la protège (`saved`).
  */
-export function answerBoss(s: BossState, verdict: Verdict, total: number, saved = false): BossState {
-  const hearts = verdict === 'faux' && !saved ? s.hearts - 1 : s.hearts
-  const correct = s.correct + (verdict === 'faux' ? 0 : 1)
-  const index = s.index + 1
-  const lost = hearts < 0
-  const done = lost || index >= total
-  return { index, hearts, correct, done, won: done && !lost }
+export function answerBoss(s: BossState, verdict: Verdict, opts: { saved?: boolean; heartsLeft?: number } = {}): { fight: BossState; hit: BossHit } {
+  return hitBoss(s, verdict, opts)
 }
 
 // ————— Choix du temps en contexte —————

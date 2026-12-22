@@ -3,7 +3,7 @@
   import { t } from '../../i18n'
   import { liveQuery } from 'dexie'
   import { db } from '../../db/db'
-  import { bossAchievement, BOSS_LIFE, BOSS_MAX_ERRORS, BOSS_QUESTIONS, GRAM_BOSS_BY_ID } from '../../engine/boss'
+  import { bossAchievement, BOSS_LIFE, BOSS_QUESTIONS, BOSS_SHIELDS, GRAM_BOSS_BY_ID } from '../../engine/boss'
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import { heartsLive, objetIcon } from '../coeurs/store'
   import { go } from '../router.svelte'
@@ -36,8 +36,8 @@
   <div class="card facts">
     <div><span class="muted">{t('bossIntro.lecons')}</span><span class="b" lang="ro">{boss.lessonsLabel}</span></div>
     <div><span class="muted">{t('bossIntro.epreuve')}</span><span class="b">{t('bossIntro.questions', { n: BOSS_QUESTIONS })}</span></div>
-    <div><span class="muted">{t('bossIntro.gagner')}</span><span class="b">{t('bossIntro.coups', { n: BOSS_LIFE })}</span></div>
-    <div><span class="muted">{t('bossIntro.erreur')}</span><span class="b">{t('bossIntro.erreurs', { n: BOSS_MAX_ERRORS })}</span></div>
+    <div><span class="muted">{t('bossIntro.gagner')}</span><span class="b">{t('bossIntro.coups', { ecus: BOSS_SHIELDS, vies: BOSS_LIFE })}</span></div>
+    <div><span class="muted">{t('bossIntro.erreur')}</span><span class="b">{t('bossIntro.erreurs')}</span></div>
     <div><span class="muted">{t('bossIntro.coeurs')}</span><span class="b row">{#if h}<CoeursLigne count={h.count} size={16} />{/if}<span class="muted thin">{t('bossIntro.uneErreur')}</span></span></div>
     <div class="last"><span class="muted">{t('bossIntro.premiere')}</span><span class="b ocre row"><img class="px" src={objetIcon('coffre')} alt="" width="22" height="22" />{$won ? t('bossIntro.coffreDeja') : t('bossIntro.coffre40')}</span></div>
   </div>

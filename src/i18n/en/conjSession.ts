@@ -63,12 +63,9 @@ export const conjSession = {
     aussi: 'also: {formes}',
     presque: 'Correct, watch the diacritics.',
     presqueBoss: ' No heart lost.',
-    coeursRestants: { one: '{n} heart left.', other: '{n} hearts left.' },
-    plusDeCoeur: 'No hearts left.',
     voirResultat: 'See the result',
     presqueTableau: 'Correct, watch the diacritics (ă, â, î, ș, ț).',
   },
-  erreursBoss: 'Mistakes',
   quitter: {
     titre: 'Quit the session?',
     texte: 'The answers you already gave are kept.',

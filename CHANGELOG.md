@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.124.0 — 2026-12-22
+
+Combats de boss : le boss porte maintenant trois écus d'acier au bout de sa barre de vie, et les « erreurs permises » disparaissent.
+
+- Le boss a 10 vies : 3 écus, puis 7 vies. Seule une réponse juste brise un écu (le dernier de la barre d'abord) ; une réponse « presque juste » (accent, diacritique) fait seulement vibrer l'écu
+- Écus tombés, le boss est **vulnérable** : toute réponse juste ou presque juste lui retire une vie
+- Fini les « 3 erreurs au plus » : on se bat avec les cœurs qu'on a en entrant et les objets ; une erreur coûte un cœur, et le combat est perdu à 0 cœur (la fenêtre « Plus de cœurs » ne coupe plus un combat en cours)
+- Même règle pour les boss de grammaire, les super boss et les boss de conjugaison (qui ont maintenant leur carte avec barre de vie) ; jusqu'à 20 questions, le combat s'arrête dès que le boss tombe
+- Écu animé (bris en deux moitiés, vibration), son de métal, vibration du téléphone ; sans animation quand « Réduire les animations » est actif
+- À la victoire, l'écran ne rappelle plus le nombre de cœurs restants
+
 ## 0.123.0 — 2026-12-21
 
 Storklang v7 : l'app s'emballe pour iPhone avec Capacitor (même code ; PWA et app Android inchangées).

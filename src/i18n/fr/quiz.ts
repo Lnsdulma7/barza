@@ -34,11 +34,7 @@ export const quiz = {
     },
   },
   boss: {
-    coups: { one: '{n} coup sur {vie}', other: '{n} coups sur {vie}' },
     erreursN: { one: '{n} erreur', other: '{n} erreurs' },
-    vie: 'Vie : {reste} sur {vie}',
-    erreurs: 'Erreurs',
-    uneErreur: 'une erreur = un cœur',
   },
   deuxiemeEssai: 'deuxième essai',
   lanterne: 'Lanterne : la réponse commence par',

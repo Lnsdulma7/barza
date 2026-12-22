@@ -63,12 +63,9 @@ export const conjSession = {
     aussi: 'aussi : {formes}',
     presque: 'Juste, attention aux diacritiques.',
     presqueBoss: ' Pas de cœur perdu.',
-    coeursRestants: { one: 'Encore {n} cœur.', other: 'Encore {n} cœurs.' },
-    plusDeCoeur: 'Plus de cœur.',
     voirResultat: 'Voir le résultat',
     presqueTableau: 'Juste, attention aux diacritiques (ă, â, î, ș, ț).',
   },
-  erreursBoss: 'Erreurs',
   quitter: {
     titre: 'Quitter la séance ?',
     texte: 'Tes réponses déjà données sont gardées.',

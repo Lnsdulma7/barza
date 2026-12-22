@@ -5,7 +5,8 @@
   import { db } from '../../db/db'
   import { apprendreBubbles } from '../../db/quete-data'
   import { bossAchievement } from '../../engine/boss'
-  import { BOSS_HEARTS, BOSS_SIZE } from '../../engine/conj'
+  import { BOSS_SIZE } from '../../engine/conj'
+  import { BOSS_LIFE, BOSS_SHIELDS } from '../../engine/boss-fight'
   import { CONJ_BOSS_TEMPS_BY_ID } from '../../engine/conj-boss'
   import DefiDialogue from '../boss/DefiDialogue.svelte'
   import Cigogne from '../Cigogne.svelte'
@@ -36,7 +37,7 @@
     </div>
     <div class="cj-card facts">
       <div><span class="muted">{t('conj.boss.epreuve')}</span><span class="b">{t('conj.boss.epreuveFormes', { n: BOSS_SIZE })}</span></div>
-      <div><span class="muted">{t('conj.boss.droit')}</span><span class="b">{t('conj.boss.droitN', { n: BOSS_HEARTS })}</span></div>
+      <div><span class="muted">{t('conj.boss.droit')}</span><span class="b">{t('conj.boss.droitN', { ecus: BOSS_SHIELDS, vies: BOSS_LIFE })}</span></div>
       <div><span class="muted">{t('conj.boss.coeurs')}</span><span class="b">{t('conj.boss.uneErreur')}</span></div>
       <div><span class="muted">{t('conj.boss.premiere')}</span><span class="b ocre">{$won ? t('conj.boss.coffreGagne') : t('conj.boss.coffre')}</span></div>
     </div>

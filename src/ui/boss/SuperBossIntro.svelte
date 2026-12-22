@@ -7,7 +7,7 @@
   import { db } from '../../db/db'
   import { STAGES } from '../../db/journey-data'
   import { QUETE } from '../../db/quete-data'
-  import { BOSS_LIFE, BOSS_MAX_ERRORS, BOSS_QUESTIONS } from '../../engine/boss'
+  import { BOSS_LIFE, BOSS_QUESTIONS, BOSS_SHIELDS } from '../../engine/boss'
   import { defiDialogue, superBossAchievement, superBossOf } from '../../engine/quete'
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import { heartsLive } from '../coeurs/store'
@@ -43,8 +43,8 @@
   <div class="frise" aria-hidden="true"></div>
   <div class="card facts">
     <div><span class="muted">{t('superBossIntro.epreuve')}</span><span class="b">{t('superBossIntro.questions', { n: BOSS_QUESTIONS })}</span></div>
-    <div><span class="muted">{t('superBossIntro.gagner')}</span><span class="b">{t('superBossIntro.coups', { n: BOSS_LIFE })}</span></div>
-    <div><span class="muted">{t('superBossIntro.erreur')}</span><span class="b">{t('superBossIntro.erreurs', { n: BOSS_MAX_ERRORS })}</span></div>
+    <div><span class="muted">{t('superBossIntro.gagner')}</span><span class="b">{t('superBossIntro.coups', { ecus: BOSS_SHIELDS, vies: BOSS_LIFE })}</span></div>
+    <div><span class="muted">{t('superBossIntro.erreur')}</span><span class="b">{t('superBossIntro.erreurs')}</span></div>
     <div class="last"><span class="muted">{t('superBossIntro.coeurs')}</span><span class="b row">{#if h}<CoeursLigne count={h.count} size={16} />{/if}<span class="muted thin">{t('superBossIntro.uneErreur')}</span></span></div>
   </div>
   <p class="muted note">{$won ? t('superBossIntro.noteVaincu') : t('superBossIntro.noteNeuf')}</p>

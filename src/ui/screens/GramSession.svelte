@@ -26,7 +26,7 @@
   import { go } from '../router.svelte'
   import { canSpeak, speakRo, stopSpeech } from '../speech'
   import { verdictTitle, type Title } from '../../engine/praise'
-  import { answerFeedback, feedback, haptic } from '../sfx'
+  import { answerFeedback, feedback } from '../sfx'
   import { loseHeart } from '../../db/hearts-data'
   import PlusDeCoeurs from '../coeurs/PlusDeCoeurs.svelte'
   import PerteCoeur from '../coeurs/PerteCoeur.svelte'
@@ -43,7 +43,9 @@
   import ProtectionMsg from '../objets/Protection.svelte'
   import { ObjetsSession } from '../objets/session.svelte'
   import { lanternKeep, lanternStart, type Protection } from '../../engine/objets'
-  import { BOSS_LIFE, BOSS_MAX_ERRORS, bossEnd, bossQuestions, GRAM_BOSS_BY_ID, type BossEnd } from '../../engine/boss'
+  import { bossEnd, bossQuestions, GRAM_BOSS_BY_ID, hitBoss, startFight, type BossEnd } from '../../engine/boss'
+  import BossVie, { type HitEvent } from '../boss/BossVie.svelte'
+  import { bossHitFeedback } from '../boss/bossSfx'
   import BossFin from '../boss/BossFin.svelte'
   import { bossSprite } from '../voyage/assets'
   import type { Retenir } from '../minijeu/assets'
@@ -61,9 +63,10 @@
   // Musique de fond (chill hop, comme au début de la session du jour) pendant les exercices hors boss ; coupée au bilan.
   onDestroy(() => stopMiniMusic())
   $effect(() => { if (!boss && !loading && !finished) void startMiniMusic('hop'); else if (!boss) stopMiniMusic() })
-  // Combat : coups au but, erreurs comptées (3 au plus), fin du combat.
-  let hits = $state(0)
-  let errors = $state(0)
+  // Combat : 3 écus puis 7 vies à faire tomber (engine/boss-fight.ts), fin du combat.
+  let fight = $state(startFight())
+  let bossHit = $state<HitEvent | undefined>(undefined)
+  let hitN = 0
   let bossOver = $state<BossEnd>(undefined)
   let bossMood = $state<'defi' | 'touche' | 'moqueur'>('defi')
   let bossRetenir = $state<Retenir[]>([])
@@ -111,8 +114,8 @@
     lostHearts = 0
     gate = false
     obj.reset()
-    hits = 0
-    errors = 0
+    fight = startFight()
+    bossHit = undefined
     bossOver = undefined
     bossMood = 'defi'
     bossRetenir = []
@@ -164,7 +167,8 @@
   })
 
   $effect(() => {
-    if (!loading && q && !verdict && $heartsLive && $heartsLive.count <= 0) gate = true
+    // En plein combat de boss, 0 cœur = combat perdu : la fenêtre ne s'ouvre qu'avant la première question.
+    if (!loading && q && !verdict && $heartsLive && $heartsLive.count <= 0 && (!boss || fight.asked === 0)) gate = true
   })
 
   function leave(keepPlace: boolean) {
@@ -224,15 +228,18 @@
         lostHearts += 1
         reste = await loseHeart()
         if (boss) {
-          errors += 1
           bossMood = 'moqueur'
           if (bossRetenir.length < 3) bossRetenir = [...bossRetenir, { ro: q.kind === 'cloze' ? q.speak : q.answer, note: q.explain ?? q.translation }]
         }
       }
-    } else if (boss) {
-      hits += 1
-      haptic('touche')
-      bossMood = 'touche'
+    }
+    if (boss) {
+      const wasShielded = fight.shields === 1
+      const r = hitBoss(fight, verdict, { saved: verdict === 'faux' && !!prot, heartsLeft: reste })
+      fight = r.fight
+      bossHit = { kind: r.hit, n: ++hitN }
+      if (verdict !== 'faux') bossMood = r.hit === 'ecu-vibre' ? 'moqueur' : 'touche'
+      void bossHitFeedback(r.hit, r.hit === 'ecu-brise' && wasShielded)
     }
     await recordGramAnswer($state.snapshot(q) as GramQuestion, verdict, given)
   }
@@ -253,7 +260,8 @@
     if (!boss && shouldEncourage(s.answered, s.total, cheered)) { cheered = true; cheer = true }
     if (boss) {
       bossMood = 'defi'
-      bossOver = bossEnd({ hits, errors, asked: s.answered }, s.total)
+      bossHit = undefined
+      bossOver = bossEnd(fight, s.total)
     }
     // Pas de focus automatique (v0.12.1) : le clavier s'ouvre seulement quand on touche la case.
   }
@@ -306,10 +314,11 @@
   </section>
 {:else if finished && boss}
   <!-- B2 · Boss vaincu / B3 · boss raté -->
-  <BossFin {boss} won={bossOver === 'gagne'} sub="{t('quiz.boss.coups', { n: hits, vie: BOSS_LIFE })} · {t('quiz.boss.erreursN', { n: errors })}" retenir={bossRetenir} faults={errors}
+  <BossFin {boss} won={bossOver === 'gagne'} sub={t('quiz.boss.erreursN', { n: fight.errors })} retenir={bossRetenir} faults={fight.errors}
     onretry={setup} onlesson={() => go('apprendre', `grammaire/lecon/${encodeURIComponent(boss.lessons[0])}`)} onclose={() => go('apprendre', 'grammaire')}>
     <XpFin {since} cap={obj.cap} />
-    <CoeursFin lost={lostHearts} />
+    <!-- Boss vaincu : pas de compte des cœurs restants (demande de Léo, 2026-12-22). -->
+    {#if bossOver !== 'gagne'}<CoeursFin lost={lostHearts} />{/if}
   </BossFin>
 {:else if finished}
   <!-- S3 · Fin de la leçon -->
@@ -370,16 +379,9 @@
       </button>
     </div>
     {#if boss}
-      <div class="card bosscard">
-        <img class="px" src={bossSprite(boss.id, bossMood)} alt={boss.name} width="60" height="64" />
-        <div class="life">
-          <span class="life-t"><b>{boss.name}</b><span class="muted">{BOSS_LIFE - hits} / {BOSS_LIFE}</span></span>
-          <div class="lifebar" role="meter" aria-label={t('gramSession.vieBoss', { nom: boss.name, reste: BOSS_LIFE - hits, vie: BOSS_LIFE })} aria-valuemin="0" aria-valuemax={BOSS_LIFE} aria-valuenow={BOSS_LIFE - hits}><div style:width="{((BOSS_LIFE - hits) / BOSS_LIFE) * 100}%"></div></div>
-        </div>
-      </div>
+      <BossVie name={boss.name} sprite={bossSprite(boss.id, bossMood)} alt={boss.name} {fight} hit={bossHit} />
       <div class="meta">
         {#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}
-        <span class="muted small12">{t('gramSession.erreursBoss')} <b class="accent-t">{errors}</b> / {BOSS_MAX_ERRORS}</span>
       </div>
     {:else}
     <div class="meta">
@@ -530,12 +532,6 @@
   .ghost-l:empty { display: none; }
   .ghost-l { display: flex; }
   .meta-l { display: flex; flex-direction: column; gap: 4px; }
-  .bosscard { display: flex; gap: 12px; align-items: center; padding: 10px 12px; }
-  .bosscard .px { image-rendering: pixelated; }
-  .life { flex: 1; display: flex; flex-direction: column; gap: 4px; }
-  .life-t { display: flex; justify-content: space-between; font-size: 13px; }
-  .lifebar { height: 12px; background: var(--surface-2); border: 0; border-radius: 3px; overflow: hidden; }
-  .lifebar div { height: 100%; background: repeating-linear-gradient(90deg, #8fc489 0 8px, #7ab074 8px 10px); transition: width .3s; }
   .accent-t { color: var(--accent); }
   .lhint { font-size: 13px; color: var(--ocre); }
   .chip.off, .choice.off { text-decoration: line-through; opacity: .45; }
