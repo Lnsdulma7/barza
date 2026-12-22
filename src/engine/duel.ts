@@ -8,6 +8,7 @@ import type { CardItem } from './packs'
 import { acceptedForms, buildQuestion, findCloze, sentenceTiles, shuffle, type Question, type Rng } from './quiz'
 import { dayIndex } from './minijeu'
 import { msg } from '../i18n/lazy'
+import { BOOT_TARGET_LANG } from './langs'
 
 export const DUEL_QUESTIONS = 5
 /** Fautes permises : la suivante fait perdre le duel. */
@@ -18,7 +19,7 @@ export const DUEL_TRY_MULT = [1, 0.5] as const
 
 export interface MiniBoss { id: string; name: string }
 /** Les 16 mini boss : les 8 boss historiques du voyage et les 8 boss d'Apprendre de la quête. */
-export const MINI_BOSSES: MiniBoss[] = [
+const MINI_BOSSES_RO: MiniBoss[] = [
   { id: 'spiridus', name: 'Spiridușul' },
   { id: 'cocos', name: 'Cocoșul' },
   { id: 'zmeu', name: 'Zmeul' },
@@ -36,6 +37,13 @@ export const MINI_BOSSES: MiniBoss[] = [
   { id: 'setila', name: 'Setilă' },
   { id: 'gerila', name: 'Gerilă' },
 ]
+/** Monde britannique : les 8 boss d'Apprendre de la quête anglaise (les super boss ont leur propre trophée). */
+const MINI_BOSSES_EN: MiniBoss[] = [
+  { id: 'kelpie', name: 'The Kelpie' }, { id: 'afanc', name: 'The Afanc' }, { id: 'brownie', name: 'The Brownie' }, { id: 'knocker', name: 'The Knocker' },
+  { id: 'selkie', name: 'The Selkie' }, { id: 'greenman', name: 'The Green Man' }, { id: 'boggart', name: 'The Boggart' }, { id: 'grendel', name: 'Grendel' },
+]
+/** Mini boss du monde actif ; le cycle du duel s'adapte à leur nombre et ignore les identifiants de l'autre monde. */
+export const MINI_BOSSES: MiniBoss[] = BOOT_TARGET_LANG === 'en' ? MINI_BOSSES_EN : MINI_BOSSES_RO
 export const MINI_BOSS_BY_ID = new Map(MINI_BOSSES.map((b) => [b.id, b]))
 
 /** État gardé dans le profil. `cycle` : ordre mélangé en cours ; `pos` : prochain boss à tirer. */
