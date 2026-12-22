@@ -19,6 +19,23 @@ export interface QueteFile {
   cities: QueteCity[]
 }
 
+/**
+ * Les quêtes des langues autres que le roumain portent le texte appris sous `text` (format de contenu 3) ;
+ * le moteur et l'interface lisent encore `ro` : on convertit à la lecture, sans toucher au fichier.
+ */
+export function normalizeQuete(raw: unknown): QueteFile {
+  const walk = (v: unknown): unknown => {
+    if (Array.isArray(v)) return v.map(walk)
+    if (v && typeof v === 'object') {
+      const o = v as Record<string, unknown>
+      if (typeof o.text === 'string' && typeof o.fr === 'string' && !('ro' in o)) return { ro: o.text, fr: o.fr }
+      return Object.fromEntries(Object.entries(o).map(([k, x]) => [k, walk(x)]))
+    }
+    return v
+  }
+  return walk(raw) as QueteFile
+}
+
 export interface DefiBubble { who: 'boss' | 'barza'; ro: string; fr: string }
 
 /** Dialogue de défi (D1 · D2) : 3 bulles, une phrase de roumain simple chacune. */

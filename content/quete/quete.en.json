@@ -1,0 +1,522 @@
+{
+ "version": "0.1.1",
+ "lang": "en",
+ "note": "Quête de Barza dans le monde anglais (folklore britannique, troupe dessinée dans le fil « Maquetter les boss anglais »). Répliques en anglais américain simple (A2), à signaler à la relecture indépendante, jamais « natif ».",
+ "review": {
+  "status": "doute",
+  "note": "Relecture indépendante (non native) faite le 2026-12-22, 9 corrections appliquées (toward, directions de la route, Selkie, Brownie…) ; nom du frère de Barza en anglais à trouver."
+ },
+ "formatVersion": 3,
+ "sources": [
+  "fr"
+ ],
+ "story": {
+  "title": {
+   "fr": "Le nid vide",
+   "en": "The empty nest"
+  },
+  "brother": "Cocostârc",
+  "defiBarza": {
+   "text": "I’m looking for my brother. Will you let me through?",
+   "fr": "Je cherche mon frère. Tu me laisses passer ?"
+  },
+  "defiBoss": {
+   "text": "Then show me what you know!",
+   "fr": "Alors montre-moi ce que tu sais !"
+  },
+  "finale": {
+   "text": "You came! I learned English too.",
+   "fr": "Tu es venu ! J’ai appris l’anglais, moi aussi."
+  }
+ },
+ "cities": [
+  {
+   "stage": "london",
+   "superBoss": {
+    "id": "gogmagog",
+    "name": "Gog and Magog",
+    "lines": {
+     "defi": {
+      "text": "Two heads, two questions. Who are you?",
+      "fr": "Deux têtes, deux questions. Qui es-tu ?"
+     },
+     "moqueur": {
+      "text": "Wrong! We are not amused.",
+      "fr": "Faux ! Ça ne nous amuse pas."
+     },
+     "touche": {
+      "text": "Hm. Not bad, bird.",
+      "fr": "Hm. Pas mal, l’oiseau."
+     },
+     "vaincu": {
+      "text": "Go on. Your brother took the road to Windsor.",
+      "fr": "Passe. Ton frère a pris la route de Windsor."
+     }
+    },
+    "place": {
+     "fr": "gare de St Pancras",
+     "en": "St Pancras station"
+    }
+   },
+   "apprendreBoss": {
+    "id": "kelpie",
+    "name": "The Kelpie",
+    "lines": {
+     "defi": {
+      "text": "Ride me if you can. Quick: go, went, gone!",
+      "fr": "Monte sur moi si tu peux. Vite : go, went, gone !"
+     },
+     "moqueur": {
+      "text": "Too slow! Wrong form.",
+      "fr": "Trop lent ! Mauvaise forme."
+     },
+     "touche": {
+      "text": "You know that one… Hm.",
+      "fr": "Tu connais celle-là… Hm."
+     },
+     "vaincu": {
+      "text": "Well done. The water is yours.",
+      "fr": "Bravo. L’eau est à toi."
+     }
+    },
+    "topic": {
+     "fr": "Loch Ness · verbes irréguliers",
+     "en": "Loch Ness · irregular verbs"
+    }
+   },
+   "souvenir": {
+    "id": "plume",
+    "title": {
+     "fr": "Une plume brodée"
+    }
+   }
+  },
+  {
+   "stage": "windsor",
+   "superBoss": {
+    "id": "herne",
+    "name": "Herne the Hunter",
+    "lines": {
+     "defi": {
+      "text": "The forest is hunting tonight. What are you doing here?",
+      "fr": "La forêt chasse ce soir. Que fais-tu ici ?"
+     },
+     "moqueur": {
+      "text": "You are losing, little stork.",
+      "fr": "Tu perds, petite cigogne."
+     },
+     "touche": {
+      "text": "The lantern is shaking…",
+      "fr": "La lanterne tremble…"
+     },
+     "vaincu": {
+      "text": "Follow the river. He is walking toward Sherwood.",
+      "fr": "Suis la rivière. Il marche vers Sherwood."
+     }
+    },
+    "place": {
+     "fr": "forêt du Grand Parc",
+     "en": "the Great Park forest"
+    }
+   },
+   "apprendreBoss": {
+    "id": "afanc",
+    "name": "The Afanc",
+    "lines": {
+     "defi": {
+      "text": "The river is going to rise. What will you do?",
+      "fr": "La rivière va monter. Que feras-tu ?"
+     },
+     "moqueur": {
+      "text": "That is not the future! Use “will”.",
+      "fr": "Ce n’est pas le futur ! Utilise « will »."
+     },
+     "touche": {
+      "text": "I think you will manage.",
+      "fr": "Je crois que tu t’en sortiras."
+     },
+     "vaincu": {
+      "text": "The river is calm. You will go far.",
+      "fr": "La rivière est calme. Tu iras loin."
+     }
+    },
+    "topic": {
+     "fr": "Pays de Galles · le futur",
+     "en": "Wales · the future"
+    }
+   },
+   "souvenir": {
+    "id": "ruban",
+    "title": {
+     "fr": "Un ruban rouge"
+    }
+   }
+  },
+  {
+   "stage": "sherwood",
+   "superBoss": {
+    "id": "puck",
+    "name": "Puck",
+    "lines": {
+     "defi": {
+      "text": "I mixed up all your words. Find them!",
+      "fr": "J’ai mélangé tous tes mots. Retrouve-les !"
+     },
+     "moqueur": {
+      "text": "Ha! Wrong again.",
+      "fr": "Ha ! Encore raté."
+     },
+     "touche": {
+      "text": "Oh. You remember that one.",
+      "fr": "Oh. Tu te souviens de celui-là."
+     },
+     "vaincu": {
+      "text": "Fine, fine. He went east, to the Fens.",
+      "fr": "Bon, bon. Il est parti à l’est, vers les Fens."
+     }
+    },
+    "place": {
+     "fr": "clairière",
+     "en": "the glade"
+    }
+   },
+   "apprendreBoss": {
+    "id": "brownie",
+    "name": "The Brownie",
+    "lines": {
+     "defi": {
+      "text": "This is my farm and that is your bowl. I have a cat, the cat is mine.",
+      "fr": "Ceci est ma ferme et cela est ton bol. J’ai un chat, le chat est à moi."
+     },
+     "moqueur": {
+      "text": "Not yours! Mine!",
+      "fr": "Pas à toi ! À moi !"
+     },
+     "touche": {
+      "text": "Hm. That one was yours.",
+      "fr": "Hm. Celui-là était à toi."
+     },
+     "vaincu": {
+      "text": "Take the bowl. It is yours now.",
+      "fr": "Prends le bol. Il est à toi maintenant."
+     }
+    },
+    "topic": {
+     "fr": "Shropshire · possessifs et articles",
+     "en": "Shropshire · possessives and articles"
+    }
+   },
+   "souvenir": {
+    "id": "bouton",
+    "title": {
+     "fr": "Un bouton de bois"
+    }
+   }
+  },
+  {
+   "stage": "fens",
+   "superBoss": {
+    "id": "jenny",
+    "name": "Jenny Greenteeth",
+    "lines": {
+     "defi": {
+      "text": "Come closer. Do you know what is under the water?",
+      "fr": "Approche. Sais-tu ce qu’il y a sous l’eau ?"
+     },
+     "moqueur": {
+      "text": "You don’t know? Really?",
+      "fr": "Tu ne sais pas ? Vraiment ?"
+     },
+     "touche": {
+      "text": "Not so fast!",
+      "fr": "Pas si vite !"
+     },
+     "vaincu": {
+      "text": "Take the north road. He passed by Durham.",
+      "fr": "Prends la route du nord. Il est passé par Durham."
+     }
+    },
+    "place": {
+     "fr": "canal vert",
+     "en": "the green canal"
+    }
+   },
+   "apprendreBoss": {
+    "id": "knocker",
+    "name": "The Knocker",
+    "lines": {
+     "defi": {
+      "text": "Down the shaft, under the hill, before dawn.",
+      "fr": "Au fond du puits, sous la colline, avant l’aube."
+     },
+     "moqueur": {
+      "text": "Wrong place! Knock, knock!",
+      "fr": "Mauvais endroit ! Toc, toc !"
+     },
+     "touche": {
+      "text": "You found the tunnel.",
+      "fr": "Tu as trouvé le tunnel."
+     },
+     "vaincu": {
+      "text": "Good. Go up the shaft before dawn.",
+      "fr": "Bien. Remonte le puits avant l’aube."
+     }
+    },
+    "topic": {
+     "fr": "Cornouailles · prépositions de lieu et de temps",
+     "en": "Cornwall · prepositions of place and time"
+    }
+   },
+   "souvenir": {
+    "id": "grelot",
+    "title": {
+     "fr": "Un petit grelot"
+    }
+   }
+  },
+  {
+   "stage": "durham",
+   "superBoss": {
+    "id": "worm",
+    "name": "The Lambton Worm",
+    "lines": {
+     "defi": {
+      "text": "I have slept here for a hundred years.",
+      "fr": "Je dors ici depuis cent ans."
+     },
+     "moqueur": {
+      "text": "You have learned nothing!",
+      "fr": "Tu n’as rien appris !"
+     },
+     "touche": {
+      "text": "You have hurt me, little one.",
+      "fr": "Tu m’as fait mal, petit."
+     },
+     "vaincu": {
+      "text": "Go south. He has gone to Cornwall.",
+      "fr": "Va vers le sud. Il est parti en Cornouailles."
+     }
+    },
+    "place": {
+     "fr": "boucle de la Wear",
+     "en": "the bend of the Wear"
+    }
+   },
+   "apprendreBoss": {
+    "id": "selkie",
+    "name": "The Selkie",
+    "lines": {
+     "defi": {
+      "text": "Don’t tell them where my skin is.",
+      "fr": "Ne leur dis pas où est ma peau."
+     },
+     "moqueur": {
+      "text": "You said it wrong!",
+      "fr": "Tu l’as mal dit !"
+     },
+     "touche": {
+      "text": "You speak well, little one.",
+      "fr": "Tu parles bien, petit."
+     },
+     "vaincu": {
+      "text": "You told no one. Thank you.",
+      "fr": "Tu n’as rien dit à personne. Merci."
+     }
+    },
+    "topic": {
+     "fr": "Orcades · say, tell, ask",
+     "en": "Orkney · say, tell, ask"
+    }
+   },
+   "souvenir": {
+    "id": "epingle",
+    "title": {
+     "fr": "Une épingle brodée"
+    }
+   }
+  },
+  {
+   "stage": "cornwall",
+   "superBoss": {
+    "id": "zennor",
+    "name": "The Mermaid of Zennor",
+    "lines": {
+     "defi": {
+      "text": "My song is the sweetest of all. Can you do better?",
+      "fr": "Mon chant est le plus doux de tous. Peux-tu faire mieux ?"
+     },
+     "moqueur": {
+      "text": "That was worse than before.",
+      "fr": "C’était pire qu’avant."
+     },
+     "touche": {
+      "text": "You sing better than I thought.",
+      "fr": "Tu chantes mieux que je ne pensais."
+     },
+     "vaincu": {
+      "text": "The moors are colder than the sea. Go north, to Yorkshire.",
+      "fr": "Les landes sont plus froides que la mer. Va vers le nord, dans le Yorkshire."
+     }
+    },
+    "place": {
+     "fr": "crique de Zennor",
+     "en": "Zennor cove"
+    }
+   },
+   "apprendreBoss": {
+    "id": "greenman",
+    "name": "The Green Man",
+    "lines": {
+     "defi": {
+      "text": "One leaf, many leaves, too much green.",
+      "fr": "Une feuille, beaucoup de feuilles, trop de vert."
+     },
+     "moqueur": {
+      "text": "Not enough leaves!",
+      "fr": "Pas assez de feuilles !"
+     },
+     "touche": {
+      "text": "A few leaves fall…",
+      "fr": "Quelques feuilles tombent…"
+     },
+     "vaincu": {
+      "text": "The forest is quiet. Go in peace.",
+      "fr": "La forêt est calme. Va en paix."
+     }
+    },
+    "topic": {
+     "fr": "Somerset · pluriels, dénombrables et indénombrables",
+     "en": "Somerset · plurals, countable and uncountable"
+    }
+   },
+   "souvenir": {
+    "id": "fil",
+    "title": {
+     "fr": "Un fil d’or"
+    }
+   }
+  },
+  {
+   "stage": "yorkshire",
+   "superBoss": {
+    "id": "barghest",
+    "name": "The Barghest",
+    "lines": {
+     "defi": {
+      "text": "You must not cross the moor at night.",
+      "fr": "Tu ne dois pas traverser la lande la nuit."
+     },
+     "moqueur": {
+      "text": "You should go home.",
+      "fr": "Tu devrais rentrer chez toi."
+     },
+     "touche": {
+      "text": "You can fight. I see that.",
+      "fr": "Tu sais te battre. Je le vois."
+     },
+     "vaincu": {
+      "text": "He had to go north. Look for him in the Highlands.",
+      "fr": "Il a dû partir vers le nord. Cherche-le dans les Highlands."
+     }
+    },
+    "place": {
+     "fr": "lande",
+     "en": "the moor"
+    }
+   },
+   "apprendreBoss": {
+    "id": "boggart",
+    "name": "The Boggart",
+    "lines": {
+     "defi": {
+      "text": "I knocked it over and I ran away.",
+      "fr": "Je l’ai renversé et je me suis enfui."
+     },
+     "moqueur": {
+      "text": "Wrong! Try again.",
+      "fr": "Faux ! Réessaie."
+     },
+     "touche": {
+      "text": "You picked that one up fast.",
+      "fr": "Tu as vite compris celle-là."
+     },
+     "vaincu": {
+      "text": "OK, OK. I give up.",
+      "fr": "Bon, bon. Je laisse tomber."
+     }
+    },
+    "topic": {
+     "fr": "Lancashire · phrasal verbs",
+     "en": "Lancashire · phrasal verbs"
+    }
+   },
+   "souvenir": {
+    "id": "grappe",
+    "title": {
+     "fr": "Un grain de raisin"
+    }
+   }
+  },
+  {
+   "stage": "highlands",
+   "superBoss": {
+    "id": "cailleach",
+    "name": "The Cailleach",
+    "lines": {
+     "defi": {
+      "text": "If you answer me, winter will end.",
+      "fr": "Si tu me réponds, l’hiver finira."
+     },
+     "moqueur": {
+      "text": "You said you could speak English.",
+      "fr": "Tu as dit que tu savais parler anglais."
+     },
+     "touche": {
+      "text": "If you keep going, I will melt.",
+      "fr": "Si tu continues, je vais fondre."
+     },
+     "vaincu": {
+      "text": "He said he was waiting for you. Spring is coming.",
+      "fr": "Il a dit qu’il t’attendait. Le printemps arrive."
+     }
+    },
+    "place": {
+     "fr": "lande gelée",
+     "en": "the frozen moor"
+    }
+   },
+   "apprendreBoss": {
+    "id": "grendel",
+    "name": "Grendel",
+    "lines": {
+     "defi": {
+      "text": "They had sung all night. Then I came.",
+      "fr": "Ils avaient chanté toute la nuit. Puis je suis venu."
+     },
+     "moqueur": {
+      "text": "You are late. They had already gone.",
+      "fr": "Tu es en retard. Ils étaient déjà partis."
+     },
+     "touche": {
+      "text": "You remember the old song…",
+      "fr": "Tu te souviens de la vieille chanson…"
+     },
+     "vaincu": {
+      "text": "The marsh is quiet. You have won.",
+      "fr": "Le marais est calme. Tu as gagné."
+     }
+    },
+    "topic": {
+     "fr": "Northumbrie · past perfect",
+     "en": "Northumbria · past perfect"
+    }
+   },
+   "souvenir": {
+    "id": "nid",
+    "title": {
+     "fr": "Un brin du nid"
+    }
+   }
+  }
+ ]
+}
