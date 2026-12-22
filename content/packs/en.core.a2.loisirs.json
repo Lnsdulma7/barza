@@ -1,0 +1,1302 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.a2.loisirs",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Loisirs et sorties"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:loisirs",
+      "gram:going-to"
+    ],
+    "reviewedAt": "2026-12-22",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-22",
+        "note": "Création : 40 mots et 10 expressions sur les loisirs, le sport et les sorties, 1 leçon (be going to) et 6 exercices. En attente de la relecture indépendante."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-22",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (anglais américain, glosses, exemples, réponses acceptées). À valider par Léo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.hobby",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "hobby",
+      "fr": "passe-temps",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "hobbies"
+      },
+      "examples": [
+        {
+          "text": "My hobby is photography.",
+          "fr": "Mon passe-temps, c'est la photographie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.music",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "music",
+      "fr": "musique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I listen to music every day.",
+          "fr": "J'écoute de la musique tous les jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.movie",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "movie",
+      "fr": "film",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "movies"
+      },
+      "examples": [
+        {
+          "text": "We watch a movie on Fridays.",
+          "fr": "Nous regardons un film le vendredi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.show",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "show",
+      "fr": "émission, série, spectacle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "shows"
+      },
+      "examples": [
+        {
+          "text": "I watch a funny show.",
+          "fr": "Je regarde une émission drôle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.concert",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "concert",
+      "fr": "concert",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "concerts"
+      },
+      "examples": [
+        {
+          "text": "We go to a concert tonight.",
+          "fr": "Nous allons à un concert ce soir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.game",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "game",
+      "fr": "jeu, match, partie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "games"
+      },
+      "examples": [
+        {
+          "text": "We play a game on Sundays.",
+          "fr": "Nous jouons à un jeu le dimanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.sport",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "sport",
+      "fr": "sport",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "sports"
+      },
+      "examples": [
+        {
+          "text": "My favorite sport is tennis.",
+          "fr": "Mon sport préféré est le tennis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.team",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "team",
+      "fr": "équipe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "teams"
+      },
+      "examples": [
+        {
+          "text": "My team plays on Saturday.",
+          "fr": "Mon équipe joue samedi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.soccer",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "soccer",
+      "fr": "football",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I play soccer with friends.",
+          "fr": "Je joue au football avec des amis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.tennis",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "tennis",
+      "fr": "tennis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "She plays tennis on Sundays.",
+          "fr": "Elle joue au tennis le dimanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.swimming",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "swimming",
+      "fr": "natation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I love swimming.",
+          "fr": "J'adore la natation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.running",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "running",
+      "fr": "course à pied",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Running is good for your health.",
+          "fr": "La course à pied est bonne pour la santé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.cycling",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "cycling",
+      "fr": "cyclisme, vélo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I like cycling in the park.",
+          "fr": "J'aime faire du vélo dans le parc."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.hiking",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "hiking",
+      "fr": "randonnée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We go hiking in the mountains.",
+          "fr": "Nous faisons de la randonnée en montagne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.gym",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "gym",
+      "fr": "salle de sport",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I go to the gym on Tuesdays.",
+          "fr": "Je vais à la salle de sport le mardi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.book",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "book",
+      "fr": "livre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "books"
+      },
+      "examples": [
+        {
+          "text": "I read a book every week.",
+          "fr": "Je lis un livre chaque semaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.guitar",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "guitar",
+      "fr": "guitare",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "He plays the guitar.",
+          "fr": "Il joue de la guitare."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.piano",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "piano",
+      "fr": "piano",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "She plays the piano very well.",
+          "fr": "Elle joue très bien du piano."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.painting",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "painting",
+      "fr": "peinture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I like painting on weekends.",
+          "fr": "J'aime peindre le week-end."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.cooking",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "cooking",
+      "fr": "cuisine (activité)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Cooking is my hobby.",
+          "fr": "La cuisine est mon passe-temps."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.travel",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "travel",
+      "fr": "voyager ; voyage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I love to travel.",
+          "fr": "J'adore voyager."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.picnic",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "picnic",
+      "fr": "pique-nique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We have a picnic in the park.",
+          "fr": "Nous faisons un pique-nique dans le parc."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.party",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "party",
+      "fr": "fête",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "parties"
+      },
+      "examples": [
+        {
+          "text": "I'm going to a party tonight.",
+          "fr": "Je vais à une fête ce soir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.invitation",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "invitation",
+      "fr": "invitation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "invitations"
+      },
+      "examples": [
+        {
+          "text": "Thank you for the invitation.",
+          "fr": "Merci pour l'invitation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.weekend",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "weekend",
+      "fr": "week-end",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "weekends"
+      },
+      "examples": [
+        {
+          "text": "What are you doing this weekend?",
+          "fr": "Que fais-tu ce week-end ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.free-time",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "free time",
+      "fr": "temps libre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "What do you do in your free time?",
+          "fr": "Que fais-tu pendant ton temps libre ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.fun",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "fun",
+      "fr": "amusant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The game is fun.",
+          "fr": "Le jeu est amusant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.boring",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "boring",
+      "fr": "ennuyeux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The movie is boring.",
+          "fr": "Le film est ennuyeux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.exciting",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "exciting",
+      "fr": "passionnant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The game is exciting.",
+          "fr": "Le match est passionnant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.favorite",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "favorite",
+      "fr": "préféré",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "What's your favorite movie?",
+          "fr": "Quel est ton film préféré ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.enjoy",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "enjoy",
+      "fr": "aimer, prendre plaisir à",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I enjoy reading.",
+          "fr": "J'aime lire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.relax",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "relax",
+      "fr": "se détendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I relax on Sunday afternoons.",
+          "fr": "Je me détends le dimanche après-midi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.go-out",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "go out",
+      "fr": "sortir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "went out"
+      },
+      "examples": [
+        {
+          "text": "We go out on Saturdays.",
+          "fr": "Nous sortons le samedi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.invite",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "invite",
+      "fr": "inviter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I invite my friends for dinner.",
+          "fr": "J'invite mes amis à dîner."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.join",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "join",
+      "fr": "rejoindre, se joindre à",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Do you want to join us?",
+          "fr": "Veux-tu te joindre à nous ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.sing",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "sing",
+      "fr": "chanter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "sang"
+      },
+      "examples": [
+        {
+          "text": "I sing in the shower.",
+          "fr": "Je chante sous la douche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.dance",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "dance",
+      "fr": "danser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "We dance at the party.",
+          "fr": "Nous dansons à la fête."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.draw",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "draw",
+      "fr": "dessiner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "drew"
+      },
+      "examples": [
+        {
+          "text": "She draws very well.",
+          "fr": "Elle dessine très bien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.swim",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "swim",
+      "fr": "nager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "swam"
+      },
+      "examples": [
+        {
+          "text": "I swim twice a week.",
+          "fr": "Je nage deux fois par semaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.plan",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "plan",
+      "fr": "prévoir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "We're planning a trip for the summer.",
+          "fr": "Nous prévoyons un voyage pour l'été."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.loisirs.visit",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "visit",
+      "fr": "visiter, rendre visite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "We visit my aunt on Sundays.",
+          "fr": "Nous rendons visite à ma tante le dimanche."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.loisirs.what-do-you-do-in-your-free",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "What do you do in your free time?",
+      "fr": "Que fais-tu pendant ton temps libre ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "What do you do in your free time?",
+          "fr": "Que fais-tu pendant ton temps libre ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.loisirs.i-enjoy",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "I enjoy …",
+      "fr": "J'aime … (avec plaisir)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I enjoy swimming.",
+          "fr": "J'aime beaucoup nager."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.loisirs.im-going-to",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "I'm going to …",
+      "fr": "Je vais … (prévu)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I'm going to visit my aunt.",
+          "fr": "Je vais rendre visite à ma tante."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.loisirs.what-are-you-going-to-do",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "What are you going to do?",
+      "fr": "Qu'est-ce que tu vas faire ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "What are you going to do tonight?",
+          "fr": "Qu'est-ce que tu vas faire ce soir ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.loisirs.do-you-want-to",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "Do you want to …?",
+      "fr": "As-tu envie de … ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Do you want to see a movie?",
+          "fr": "As-tu envie d'aller voir un film ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.loisirs.lets",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "Let's …",
+      "fr": "Et si on … ? / Allons …",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Let's go to the park.",
+          "fr": "Allons au parc."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.loisirs.sounds-good",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "Sounds good!",
+      "fr": "Ça me paraît bien !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Dinner at eight? Sounds good!",
+          "fr": "Dîner à vingt heures ? Ça me va !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.loisirs.are-you-free-on-saturday",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "Are you free on Saturday?",
+      "fr": "Es-tu libre samedi ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Are you free on Saturday?",
+          "fr": "Es-tu libre samedi ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.loisirs.id-love-to",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "I'd love to!",
+      "fr": "Avec plaisir !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Come to the party! I'd love to!",
+          "fr": "Viens à la fête ! Avec plaisir !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.loisirs.have-fun",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "Have fun!",
+      "fr": "Amuse-toi bien !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Have fun at the concert!",
+          "fr": "Amuse-toi bien au concert !"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.en.going-to",
+      "level": "A2",
+      "tags": [
+        "gram:going-to"
+      ],
+      "fr": "Parler de projets : be going to",
+      "title": {
+        "fr": "Parler de projets : be going to"
+      },
+      "teaser": "I'm going to visit · are you going to come?",
+      "body": {
+        "fr": "- **I am going to visit my aunt** : je vais rendre visite à ma tante.\n- **She is going to play tennis** : elle va jouer au tennis.\n- **Are you going to come?** : vas-tu venir ?\n- **I'm not going to stay** : je ne vais pas rester."
+      },
+      "idea": {
+        "fr": "Pour parler de ce qu'on a prévu de faire, on utilise **be going to** + le verbe à la base : *I'm going to visit my aunt*. C'est comme « aller + infinitif » en français. Pour la question, on met **be** devant : *Are you going to come?*"
+      },
+      "examples": [
+        {
+          "text": "I'm going to visit my aunt.",
+          "fr": "Je vais rendre visite à ma tante."
+        },
+        {
+          "text": "She is going to play tennis.",
+          "fr": "Elle va jouer au tennis."
+        },
+        {
+          "text": "Are you going to come?",
+          "fr": "Vas-tu venir ?"
+        },
+        {
+          "text": "We aren't going to stay home.",
+          "fr": "Nous n'allons pas rester à la maison."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *I'm going visit* : il faut le petit mot **to**, **I'm going to visit**. Et après **to**, le verbe reste à la base : *going to play*, pas *going to plays*. À l'oral, on entend souvent « gonna » pour « going to »."
+      },
+      "exercises": [
+        "ex.en.going-01",
+        "ex.en.going-02",
+        "ex.en.going-03",
+        "ex.en.going-04",
+        "ex.en.going-05",
+        "ex.en.going-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.going-01",
+      "level": "A2",
+      "tags": [
+        "gram:going-to"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « am », « is » ou « are »."
+      },
+      "prompt": "I {{am}} going to visit my aunt.",
+      "fr": "Je vais rendre visite à ma tante.",
+      "accept": {
+        "1": [
+          "am"
+        ]
+      },
+      "explain": {
+        "fr": "« I am going to » + verbe : un projet prévu."
+      },
+      "see": [
+        "gram.en.going-to"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.going-02",
+      "level": "A2",
+      "tags": [
+        "gram:going-to"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « am », « is » ou « are »."
+      },
+      "prompt": "She {{is}} going to play tennis.",
+      "fr": "Elle va jouer au tennis.",
+      "accept": {
+        "1": [
+          "is"
+        ]
+      },
+      "explain": {
+        "fr": "Avec « she », on emploie « is »."
+      },
+      "see": [
+        "gram.en.going-to"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.going-03",
+      "level": "A2",
+      "tags": [
+        "gram:going-to"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « to » ou « for »."
+      },
+      "prompt": "We are going {{to}} watch a movie.",
+      "fr": "Nous allons regarder un film.",
+      "accept": {
+        "1": [
+          "to"
+        ]
+      },
+      "explain": {
+        "fr": "« Going to » : le petit mot « to » est obligatoire."
+      },
+      "see": [
+        "gram.en.going-to"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.going-04",
+      "level": "A2",
+      "tags": [
+        "gram:going-to"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « swim » ou « swims »."
+      },
+      "prompt": "They are going to {{swim}} tomorrow.",
+      "fr": "Ils vont nager demain.",
+      "accept": {
+        "1": [
+          "swim"
+        ]
+      },
+      "explain": {
+        "fr": "Après « going to », le verbe est à la base : « swim »."
+      },
+      "see": [
+        "gram.en.going-to"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.going-05",
+      "level": "A2",
+      "tags": [
+        "gram:going-to"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « Are » ou « Do »."
+      },
+      "prompt": "{{Are}} you going to come?",
+      "fr": "Vas-tu venir ?",
+      "accept": {
+        "1": [
+          "Are",
+          "are"
+        ]
+      },
+      "explain": {
+        "fr": "Dans la question, « are » passe avant le sujet."
+      },
+      "see": [
+        "gram.en.going-to"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.going-06",
+      "level": "A2",
+      "tags": [
+        "gram:going-to"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « to » ou « do »."
+      },
+      "prompt": "I'm not going {{to}} stay home.",
+      "fr": "Je ne vais pas rester à la maison.",
+      "accept": {
+        "1": [
+          "to"
+        ]
+      },
+      "explain": {
+        "fr": "« I'm not going to » : je ne vais pas."
+      },
+      "see": [
+        "gram.en.going-to"
+      ]
+    }
+  ]
+}

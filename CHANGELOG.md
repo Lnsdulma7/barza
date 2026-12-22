@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.146.0 — 2026-12-22
+
+Storklang v9 : les cinq premiers packs d'anglais A2.
+
+- **Le travail et les métiers** (leçon « present continuous »), **Les études et l'école** (leçon « past simple »), **Se loger et déménager** (leçon « comparatifs »), **Faire les courses et payer** (leçon « some, any, much, many »), **Loisirs et sorties** (leçon « be going to ») : 253 mots et expressions, 30 exercices. L'anglais compte 16 packs, environ 830 éléments (A1 : environ 575, A2 : environ 255)
+- Mêmes contrôles : orthographe, grammaire, fréquence, aller-retour de traduction, relecture indépendante (non native), anglais américain (livres plutôt que kilos, utilities, security deposit)
+
 ## 0.145.0 — 2026-12-22
 
 Storklang v9 : trois packs d'anglais A1 de plus.
