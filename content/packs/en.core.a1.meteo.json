@@ -1,0 +1,1273 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.a1.meteo",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Le temps et les saisons"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:meteo",
+      "gram:weather-it"
+    ],
+    "reviewedAt": "2026-12-22",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-22",
+        "note": "Création : 40 mots et 10 expressions sur la météo et les saisons, 1 leçon (it is, it's raining) et 6 exercices. En attente de la relecture indépendante."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-22",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (anglais américain, glosses, exemples, réponses acceptées). À valider par Léo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.weather",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "weather",
+      "fr": "temps (météo)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The weather is nice today.",
+          "fr": "Il fait beau aujourd'hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.sun",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "sun",
+      "fr": "soleil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The sun is hot today.",
+          "fr": "Le soleil est chaud aujourd'hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.rain",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "rain",
+      "fr": "pluie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I don't like the rain.",
+          "fr": "Je n'aime pas la pluie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.snow",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "snow",
+      "fr": "neige",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "There is snow on the mountain.",
+          "fr": "Il y a de la neige sur la montagne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.wind",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "wind",
+      "fr": "vent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The wind is strong today.",
+          "fr": "Le vent est fort aujourd'hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.cloud",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "cloud",
+      "fr": "nuage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "clouds"
+      },
+      "examples": [
+        {
+          "text": "There is a big cloud over the hill.",
+          "fr": "Il y a un gros nuage au-dessus de la colline."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.storm",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "storm",
+      "fr": "orage, tempête",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "A storm is coming.",
+          "fr": "Un orage arrive."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.fog",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "fog",
+      "fr": "brouillard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The fog is thick this morning.",
+          "fr": "Le brouillard est épais ce matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.ice",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "ice",
+      "fr": "glace ; verglas",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Be careful, there is ice on the road.",
+          "fr": "Fais attention, il y a du verglas sur la route."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.temperature",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "temperature",
+      "fr": "température",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The temperature is ten degrees.",
+          "fr": "La température est de dix degrés."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.degree",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "degree",
+      "fr": "degré",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "degrees"
+      },
+      "examples": [
+        {
+          "text": "It's twenty degrees outside.",
+          "fr": "Il fait vingt degrés dehors."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.sky",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "sky",
+      "fr": "ciel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The sky is blue.",
+          "fr": "Le ciel est bleu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.umbrella",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "umbrella",
+      "fr": "parapluie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "umbrellas"
+      },
+      "examples": [
+        {
+          "text": "Take an umbrella, it's raining.",
+          "fr": "Prends un parapluie, il pleut."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.sunny",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "sunny",
+      "fr": "ensoleillé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "It's sunny today.",
+          "fr": "Il y a du soleil aujourd'hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.rainy",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "rainy",
+      "fr": "pluvieux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "It's a rainy day.",
+          "fr": "C'est une journée pluvieuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.cloudy",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "cloudy",
+      "fr": "nuageux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "It's cloudy this morning.",
+          "fr": "Le ciel est nuageux ce matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.windy",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "windy",
+      "fr": "venteux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "It's very windy today.",
+          "fr": "Il y a beaucoup de vent aujourd'hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.snowy",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "snowy",
+      "fr": "neigeux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "It's a snowy day.",
+          "fr": "C'est une journée enneigée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.hot",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "hot",
+      "fr": "très chaud",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "It's hot in the summer.",
+          "fr": "Il fait chaud en été."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.warm",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "warm",
+      "fr": "doux, tiède",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "It's warm today.",
+          "fr": "Il fait doux aujourd'hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.cool",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "cool",
+      "fr": "frais",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The evening is cool.",
+          "fr": "La soirée est fraîche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.cold",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "cold",
+      "fr": "froid",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "It's cold in the winter.",
+          "fr": "Il fait froid en hiver."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.wet",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "wet",
+      "fr": "mouillé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The grass is wet.",
+          "fr": "L'herbe est mouillée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.dry",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "dry",
+      "fr": "sec",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The air is dry today.",
+          "fr": "L'air est sec aujourd'hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.freezing",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "freezing",
+      "fr": "glacial",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "It's freezing outside.",
+          "fr": "Il fait un froid glacial dehors."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.rain-verb",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "rain",
+      "fr": "pleuvoir (il pleut)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "It rains a lot in April.",
+          "fr": "Il pleut beaucoup en avril."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.snow-verb",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "snow",
+      "fr": "neiger (il neige)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "It snows in January.",
+          "fr": "Il neige en janvier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.season",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "season",
+      "fr": "saison",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "seasons"
+      },
+      "examples": [
+        {
+          "text": "Summer is my favorite season.",
+          "fr": "L'été est ma saison préférée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.spring",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "spring",
+      "fr": "printemps",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Flowers come out in spring.",
+          "fr": "Les fleurs sortent au printemps."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.summer",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "summer",
+      "fr": "été",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We go to the beach in summer.",
+          "fr": "Nous allons à la plage en été."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.fall",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "fall",
+      "fr": "automne (en britannique : « autumn »)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I love the fall.",
+          "fr": "J'adore l'automne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.winter",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "winter",
+      "fr": "hiver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "It's very cold in winter.",
+          "fr": "Il fait très froid en hiver."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.forecast",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "forecast",
+      "fr": "prévisions météo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "What's the forecast for tomorrow?",
+          "fr": "Quelles sont les prévisions pour demain ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.tomorrow",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "tomorrow",
+      "fr": "demain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "It will rain tomorrow.",
+          "fr": "Il pleuvra demain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.today",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "today",
+      "fr": "aujourd'hui",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "It's sunny today.",
+          "fr": "Il y a du soleil aujourd'hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.tonight",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "tonight",
+      "fr": "ce soir, cette nuit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "It will be cold tonight.",
+          "fr": "Il fera froid ce soir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.outside",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "outside",
+      "fr": "dehors",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "It's cold outside.",
+          "fr": "Il fait froid dehors."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.inside",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "inside",
+      "fr": "dedans, à l'intérieur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Let's stay inside.",
+          "fr": "Restons à l'intérieur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.beach",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "beach",
+      "fr": "plage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We go to the beach in summer.",
+          "fr": "Nous allons à la plage en été."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.mountain",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "mountain",
+      "fr": "montagne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "mountains"
+      },
+      "examples": [
+        {
+          "text": "There is snow on the mountain.",
+          "fr": "Il y a de la neige sur la montagne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.meteo.lake",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "lake",
+      "fr": "lac",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The lake is frozen.",
+          "fr": "Le lac est gelé."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.meteo.whats-the-weather-like",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "What's the weather like?",
+      "fr": "Quel temps fait-il ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "What's the weather like today?",
+          "fr": "Quel temps fait-il aujourd'hui ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.meteo.its-sunny",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "It's sunny.",
+      "fr": "Il y a du soleil.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "It's sunny and warm.",
+          "fr": "Il y a du soleil et doux."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.meteo.its-raining",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "It's raining.",
+      "fr": "Il pleut.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Take an umbrella. It's raining.",
+          "fr": "Prends un parapluie. Il pleut."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.meteo.its-snowing",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "It's snowing.",
+      "fr": "Il neige.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Look! It's snowing!",
+          "fr": "Regarde ! Il neige !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.meteo.its-cold",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "It's cold.",
+      "fr": "Il fait froid.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "It's cold today. Wear a coat.",
+          "fr": "Il fait froid aujourd'hui. Mets un manteau."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.meteo.its-hot",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "It's hot.",
+      "fr": "Il fait chaud.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "It's hot. Let's go to the beach.",
+          "fr": "Il fait chaud. Allons à la plage."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.meteo.whats-the-temperature",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "What's the temperature?",
+      "fr": "Quelle est la température ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "What's the temperature outside?",
+          "fr": "Quelle est la température dehors ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.meteo.what-a-beautiful-day",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "What a beautiful day!",
+      "fr": "Quelle belle journée !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "What a beautiful day! Let's go out.",
+          "fr": "Quelle belle journée ! Sortons."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.meteo.its-going-to-rain",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "It's going to rain.",
+      "fr": "Il va pleuvoir.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "It's going to rain tonight.",
+          "fr": "Il va pleuvoir ce soir."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.meteo.i-love-the-summer",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "I love the summer.",
+      "fr": "J'adore l'été.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I love the summer. I love the beach.",
+          "fr": "J'adore l'été. J'adore la plage."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.en.weather-it",
+      "level": "A1",
+      "tags": [
+        "gram:weather-it"
+      ],
+      "fr": "Parler du temps : it is, it's raining",
+      "title": {
+        "fr": "Parler du temps : it is, it's raining"
+      },
+      "teaser": "It is cold · It's raining",
+      "body": {
+        "fr": "- **It is sunny** : il fait soleil.\n- **It is cold** : il fait froid.\n- **It's raining** : il pleut (maintenant).\n- **It rains in April** : il pleut en avril (en général).\n- **What's the weather like?** : quel temps fait-il ?"
+      },
+      "idea": {
+        "fr": "Pour parler du temps, le sujet est toujours « it ». On utilise « it is » avec un adjectif (*sunny*, *cold*, *hot*) et un verbe pour la pluie ou la neige (*it rains*, *it snows*). « It rains » dit une habitude, « it's raining » dit ce qui se passe maintenant."
+      },
+      "examples": [
+        {
+          "text": "It is sunny today.",
+          "fr": "Il y a du soleil aujourd'hui."
+        },
+        {
+          "text": "It's cold in winter.",
+          "fr": "Il fait froid en hiver."
+        },
+        {
+          "text": "It's raining now.",
+          "fr": "Il pleut maintenant."
+        },
+        {
+          "text": "What's the weather like?",
+          "fr": "Quel temps fait-il ?"
+        }
+      ],
+      "pitfall": {
+        "fr": "On ne dit pas *is cold* ni *it's rain* : il faut toujours le petit mot **it** devant, et **it's raining** (ou **it's rainy**) pour la pluie."
+      },
+      "exercises": [
+        "ex.en.weather-01",
+        "ex.en.weather-02",
+        "ex.en.weather-03",
+        "ex.en.weather-04",
+        "ex.en.weather-05",
+        "ex.en.weather-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.weather-01",
+      "level": "A1",
+      "tags": [
+        "gram:weather-it"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot."
+      },
+      "prompt": "{{It}} is sunny today.",
+      "fr": "Il y a du soleil aujourd'hui.",
+      "accept": {
+        "1": [
+          "It",
+          "it"
+        ]
+      },
+      "explain": {
+        "fr": "Pour la météo, le sujet est toujours « it »."
+      },
+      "see": [
+        "gram.en.weather-it"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.weather-02",
+      "level": "A1",
+      "tags": [
+        "gram:weather-it"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot."
+      },
+      "prompt": "It {{is}} cold in winter.",
+      "fr": "Il fait froid en hiver.",
+      "accept": {
+        "1": [
+          "is"
+        ]
+      },
+      "explain": {
+        "fr": "« It is cold » : le verbe « be » pour la température."
+      },
+      "see": [
+        "gram.en.weather-it"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.weather-03",
+      "level": "A1",
+      "tags": [
+        "gram:weather-it"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot."
+      },
+      "prompt": "What's the {{weather}} like today?",
+      "fr": "Quel temps fait-il aujourd'hui ?",
+      "accept": {
+        "1": [
+          "weather"
+        ]
+      },
+      "explain": {
+        "fr": "« What's the weather like? » : la question habituelle sur le temps."
+      },
+      "see": [
+        "gram.en.weather-it"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.weather-04",
+      "level": "A1",
+      "tags": [
+        "gram:weather-it"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot."
+      },
+      "prompt": "{{It's}} raining. Take an umbrella.",
+      "fr": "Il pleut. Prends un parapluie.",
+      "accept": {
+        "1": [
+          "It's",
+          "It is"
+        ]
+      },
+      "explain": {
+        "fr": "« It's raining » : il pleut en ce moment."
+      },
+      "see": [
+        "gram.en.weather-it"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.weather-05",
+      "level": "A1",
+      "tags": [
+        "gram:weather-it"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'adjectif qui convient."
+      },
+      "prompt": "It is {{hot}} in the summer.",
+      "fr": "Il fait très chaud en été.",
+      "accept": {
+        "1": [
+          "hot"
+        ]
+      },
+      "explain": {
+        "fr": "« Hot » : très chaud."
+      },
+      "see": [
+        "gram.en.weather-it"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.weather-06",
+      "level": "A1",
+      "tags": [
+        "gram:weather-it"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « snow » ou « snows »."
+      },
+      "prompt": "It {{snows}} in January.",
+      "fr": "Il neige en janvier.",
+      "accept": {
+        "1": [
+          "snows"
+        ]
+      },
+      "explain": {
+        "fr": "À la troisième personne (« it »), on ajoute un -s : « snows »."
+      },
+      "see": [
+        "gram.en.weather-it"
+      ]
+    }
+  ]
+}
