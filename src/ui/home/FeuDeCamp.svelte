@@ -7,6 +7,7 @@
   import { onMount } from 'svelte'
   import { momentAt, type Moment } from '../../engine/moment'
   import type { MessageKey } from '../../i18n'
+  import { getTargetLang } from '../../engine/langs'
   import { SAISON_BULLE, saisonAt, saisonKey, type Saison } from '../../engine/saison'
   import { fichierScene, type SceneId } from '../../engine/scene-rotation'
   import { cri } from '../sfx'
@@ -174,7 +175,7 @@
     <button class="hit" style="left:{ZONE[choix.id][0]}%;top:{ZONE[choix.id][1]}%;width:{ZONE[choix.id][2]}%;height:{ZONE[choix.id][3]}%" aria-label={t('feuDeCamp.touche')} onclick={touch}></button>
   </div>
   <div class="rpg" class:bulle-papier={$lookLive.bulle === 'papier'} class:bulle-brodee={$lookLive.bulle === 'brodee'} class:bulle-bois={$lookLive.bulle === 'bois'}>
-    <p aria-live="polite"><b lang="ro">{said[0]}</b> {said[1]}</p>
+    <p aria-live="polite"><b lang={getTargetLang()}>{said[0]}</b>{said[1] ? ` ${said[1]}` : ''}</p>
   </div>
   <div class="xpbox" class:done style="--p:{pct}%">
     <div class="top">

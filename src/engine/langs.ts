@@ -75,3 +75,21 @@ export function allTexts(text: Localized | string | undefined | null): string[] 
   if (text == null) return []
   return typeof text === 'string' ? [text] : Object.values(text).filter((v): v is string => !!v)
 }
+
+/**
+ * Monnaie du jeu selon la langue apprise (un monde par langue) : « lei » pour le roumain, « crowns » pour l'anglais.
+ * Le mot s'écrit dans la langue de l'interface (en français, « couronnes »). Le jeu du Marché et les leçons de roumain
+ * parlent de vrais lei : leurs textes ne changent jamais (voir CURRENCY_FIXED_PREFIXES).
+ */
+const CURRENCY: Partial<Record<LangCode, Partial<Record<LangCode, string>>>> = { en: { en: 'crowns', fr: 'couronnes' } }
+
+/** Textes qui restent en lei quelle que soit la langue apprise : le Marché, les leçons et le contenu du roumain. */
+export const CURRENCY_FIXED_PREFIXES = [
+  'marcheJeu.', 'tableauNombres.', 'apprendre.', 'lecon.', 'gramTheme.', 'coeurPages.',
+  'carteJeu.titreMarche', 'jeuDuJour.demainMarche', 'jeuDuJour.rends',
+]
+
+/** Nom de la monnaie quand on apprend `target`, écrit en `ui` (« lei » si la langue apprise n'a pas sa propre monnaie). */
+export function currencyName(target: LangCode, ui: LangCode): string {
+  return CURRENCY[target]?.[ui] ?? CURRENCY[target]?.en ?? 'lei'
+}

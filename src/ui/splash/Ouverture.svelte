@@ -4,6 +4,7 @@
   // par lancement de l'app ; un toucher l'interrompt. Animations réduites : écran fixe 0,3 s.
   import { t } from '../../i18n'
   import contente from '../../assets/cigogne/contente.svg?raw'
+  import { getTargetLang } from '../../engine/langs'
   import { dureeOuverture, losange, salut } from '../../engine/salut'
   import { feedback, unlockAudio } from '../sfx'
   import { finOuverture } from './fin'
@@ -53,7 +54,7 @@
       <div class="st">{@html contente}</div>
     </div>
     <p class="titre">{t('ouverture.titre')}</p>
-    <p class="salut" lang="ro">{bonjour}</p>
+    <p class="salut" lang={getTargetLang()}>{bonjour}</p>
   </div>
 {/if}
 

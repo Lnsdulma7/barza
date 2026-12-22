@@ -2,7 +2,7 @@
 // (src/i18n/fr/) fait référence et fixe le type des clés. Les autres langues sont des catalogues partiels
 // enregistrés avec `registerCatalog` : une clé absente retombe sur l'anglais, puis sur le français.
 // Les textes de CONTENU (leçons, histoires, fêtes…) ne passent pas ici : ils sont dans content/ (voir `tx`).
-import { getUiLang, type LangCode } from '../engine/langs'
+import { CURRENCY_FIXED_PREFIXES, currencyName, getTargetLang, getUiLang, type LangCode } from '../engine/langs'
 import { fr } from './fr'
 
 /** Un texte, ou ses formes de pluriel (catégories de `Intl.PluralRules` : `one`, `few`, `many`, `other`…). */
@@ -49,6 +49,17 @@ export function fill(text: string, vars?: Vars): string {
  * Ex. : `t('accueil.motsARevoir', { n: 3 })` → « 3 mots à revoir ».
  */
 export function t(key: MessageKey, vars?: Vars, lang: LangCode = getUiLang()): string {
+  return localizeCurrency(key, tRaw(key, vars, lang), lang)
+}
+
+/** « lei » devient la monnaie de la langue apprise (crowns en anglais), sauf dans le Marché et les leçons de roumain. */
+function localizeCurrency(key: string, text: string, ui: LangCode): string {
+  const name = currencyName(getTargetLang(), ui)
+  if (name === 'lei' || CURRENCY_FIXED_PREFIXES.some((p) => key.startsWith(p))) return text
+  return text.replace(/\blei\b/g, name).replace(/\bLei\b/g, name[0].toUpperCase() + name.slice(1))
+}
+
+function tRaw(key: MessageKey, vars: Vars | undefined, lang: LangCode): string {
   for (const l of new Set<LangCode>([lang, 'en', 'fr'])) {
     const msg = find(catalogs[l], key)
     if (msg == null) continue
