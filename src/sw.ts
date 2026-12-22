@@ -8,7 +8,8 @@ import { cleanupOutdatedCaches, createHandlerBoundToURL, precacheAndRoute } from
 import { NavigationRoute, registerRoute } from 'workbox-routing'
 import Dexie from 'dexie'
 import { BarzaDB } from './db/db'
-import { indexItems } from './engine/packs'
+import { isLangCode, setTargetLang } from './engine/langs'
+import { indexItems, packsOfLang } from './engine/packs'
 import { countDue, decideReminder, localDay, REMINDER_TAG } from './engine/reminders'
 
 declare const self: ServiceWorkerGlobalScope & { __WB_MANIFEST: (string | { url: string; revision: string | null })[] }
@@ -44,6 +45,7 @@ async function maybeRemind(): Promise<void> {
   try {
     const now = new Date()
     const settings = await db.settings.get('me')
+    if (isLangCode(settings?.targetLang)) setTargetLang(settings.targetLang)
     const state = {
       enabled: !!settings?.reminders,
       lastShownDay: settings?.reminderLastShownDay,
@@ -53,7 +55,7 @@ async function maybeRemind(): Promise<void> {
     const early = decideReminder(state, 1, now)
     if (!early.show) return
     const [cards, packs] = await Promise.all([db.cards.where('due').belowOrEqual(now).toArray(), db.packs.toArray()])
-    const live = new Set(indexItems(packs.map((p) => p.data)).keys())
+    const live = new Set(indexItems(packsOfLang(packs.map((p) => p.data))).keys())
     const decision = decideReminder(state, countDue(cards, now, live), now)
     if (!decision.show) return
     if (Notification.permission !== 'granted') return

@@ -6,7 +6,7 @@ import {
   GRAM_ATTEMPT, indexGrammar, latestByExercise, lessonGrade, lessonProgress, recentMisses, shouldGradeLesson,
   type GramQuestion, type LessonProgress,
 } from '../engine/grammar'
-import { indexItems } from '../engine/packs'
+import { indexItems, packsOfLang } from '../engine/packs'
 import type { Verdict } from '../engine/quiz'
 import { isSkillDue, newSkill, reviewSkill, skillId, type Skill } from '../engine/skills'
 import { makeScheduler, Rating } from '../engine/srs'
@@ -24,7 +24,7 @@ export async function loadGrammarContext(now = new Date(), base: BarzaDB = db) {
     base.profile.get('me'),
     base.skills.where('kind').equals('lecon').toArray(),
   ])
-  const data = packs.map((p) => p.data)
+  const data = packsOfLang(packs.map((p) => p.data))
   const idx = indexGrammar(data)
   const latest = latestByExercise(attempts)
   const skillByLesson = new Map<string, Skill>(skills.map((s) => [s.ref, s]))

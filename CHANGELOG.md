@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.129.0 — 2026-12-22
+
+Storklang v9 (2/4) : tout ce qui se révise vient des packs de la langue apprise.
+
+- `settings.targetLang` (roumain par défaut) est lu au démarrage, avant la synchronisation des packs et dans le service worker (rappels)
+- Cartes, quiz, révisions, grammaire, conjugaisons, progression et suggestions ne voient que les packs de la langue apprise ; les cartes ne naissent que pour elle
+- Aucun changement visible tant qu'on n'a pas choisi une autre langue (sélecteur : étape 4)
+
 ## 0.128.0 — 2026-12-22
 
 Storklang v9 (1/4) : le texte de la langue apprise n'est plus écrit en dur « ro » dans les mots et les exemples.

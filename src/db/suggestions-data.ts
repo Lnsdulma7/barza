@@ -2,7 +2,7 @@
 import { tx } from '../engine/langs'
 import { indexGrammar, recentMisses } from '../engine/grammar'
 import { TENSE_BY_ID } from '../engine/conj'
-import { indexItems, themeOf } from '../engine/packs'
+import { indexItems, themeOf, packsOfLang } from '../engine/packs'
 import { conjSignal, gramSignal, oralSignal, quizSignal, WINDOW_DAYS, type Signal } from '../engine/suggestions'
 import { db } from './db'
 
@@ -16,7 +16,7 @@ export async function loadSignals(now = new Date(), base = db): Promise<Signal[]
     base.cards.toArray(),
     base.recordings.toArray(),
   ])
-  const data = packs.map((p) => p.data)
+  const data = packsOfLang(packs.map((p) => p.data))
   const out: Signal[] = []
 
   const idx = indexGrammar(data)

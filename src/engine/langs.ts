@@ -35,6 +35,16 @@ export function getUiLang(): LangCode {
   return currentUiLang
 }
 
+let currentTargetLang: LangCode = DEFAULT_TARGET_LANG
+
+/** Langue apprise en cours (lue dans les réglages au démarrage ; roumain tant qu'on n'en choisit pas une autre). */
+export function setTargetLang(lang: LangCode) {
+  currentTargetLang = lang
+}
+export function getTargetLang(): LangCode {
+  return currentTargetLang
+}
+
 /** Ordre de secours d'un texte manquant : la langue demandée, puis l'anglais, puis le français, puis la première trouvée. */
 export function fallbackOrder(lang: LangCode): LangCode[] {
   return [...new Set<LangCode>([lang, 'en', 'fr'])]

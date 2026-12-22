@@ -178,6 +178,8 @@ export function checkPacks(packs: Pack[], previousIds: Iterable<string> = []): P
       continue
     }
     if (packIds.has(pid)) problems.push({ pack: pid, message: 'pack en double' })
+    // Les packs roumains gardent leurs IDs d'avant Storklang ; ceux des autres langues sont préfixés (`en.core.a1.salutations`).
+    if (pack.lang !== 'ro' && !pid.startsWith(`${pack.lang}.`)) problems.push({ pack: pid, message: `l'ID d'un pack en « ${pack.lang} » doit commencer par « ${pack.lang}. »` })
     packIds.add(pid)
 
     for (const [path, s] of strings(pack)) {
