@@ -8,7 +8,7 @@
   import type { VendangeRound } from '../../engine/jeu'
   import { verdictTitle, type Title } from '../../engine/praise'
   import { recordJourAnswer } from '../../db/jour-data'
-  import { canSpeak, speakRo, stopSpeech } from '../speech'
+  import { canSpeak, speakTarget, stopSpeech } from '../speech'
   import { answerFeedback } from '../sfx'
   import Cigogne from '../Cigogne.svelte'
   import Stepper from './Stepper.svelte'
@@ -49,7 +49,7 @@
   let target = $derived(queue.length ? grapes[queue[0]] : undefined)
   let filled = $derived(gone.length)
 
-  function hear() { if (target) speakRo(target.ro) }
+  function hear() { if (target) speakTarget(target.ro) }
   onMount(() => { setTimeout(() => { if (alive) hear() }, 400) })
   onDestroy(() => { alive = false; stopSpeech() })
 

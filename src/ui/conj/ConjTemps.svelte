@@ -10,7 +10,7 @@
   import { pickTables, TENSE_BY_ID, TENSES, type TenseId } from '../../engine/conj'
   import { seededRng } from '../../engine/quiz'
   import { go, replace } from '../router.svelte'
-  import { canSpeak, speakRo } from '../speech'
+  import { canSpeak, speakTarget } from '../speech'
   import { conjSession } from './state.svelte'
   import './conj.css'
 
@@ -77,7 +77,7 @@
       <div class="ex">
         <span class="grow"><span lang="ro" class="ro">{ex.ro}</span><span class="muted fr">{ex.fr}</span></span>
         {#if canSpeak()}
-          <button class="cj-listen" aria-label={t('conj.ecouter')} onclick={() => speakRo(ex.ro)}>
+          <button class="cj-listen" aria-label={t('conj.ecouter')} onclick={() => speakTarget(ex.ro)}>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--ocre)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
           </button>
         {/if}

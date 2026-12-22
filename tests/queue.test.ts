@@ -99,3 +99,12 @@ describe('session', () => {
     expect(() => advanceSession(s, a, false, now)).toThrow()
   })
 })
+
+describe('queueStats : langue apprise', () => {
+  it('le total ne compte que les cartes des éléments vivants (langue apprise)', () => {
+    const now = new Date('2026-12-22T10:00:00')
+    const cards = [newCard('voc.a.x', 'rec', now), newCard('voc.en.salutations.hello', 'rec', now)]
+    expect(queueStats(cards, now).total).toBe(2)
+    expect(queueStats(cards, now, { liveItems: new Set(['voc.en.salutations.hello']) }).total).toBe(1)
+  })
+})

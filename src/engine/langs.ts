@@ -10,6 +10,12 @@ export const UI_LANGS: { code: LangCode; name: string }[] = [
   { code: 'en', name: 'English' },
 ]
 
+/** Langues qu'on peut apprendre aujourd'hui (celles dont un pack existe), avec leur nom dans leur propre langue. */
+export const LEARN_LANGS: { code: LangCode; name: string }[] = [
+  { code: 'ro', name: 'Română' },
+  { code: 'en', name: 'English' },
+]
+
 /** Langue apprise par défaut : celle de Barza avant Storklang. */
 export const DEFAULT_TARGET_LANG: LangCode = 'ro'
 /** Langue de l'interface par défaut : celle de Barza avant Storklang. */

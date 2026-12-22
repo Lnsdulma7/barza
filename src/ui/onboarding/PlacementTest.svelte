@@ -7,7 +7,7 @@
   import './onboarding.css'
   import data from '../../../content/placement/test-positionnement.json'
   import { scorePlacement, shuffledChoices, type Outcome, type PlacementResult, type PlacementTest } from '../../engine/placement'
-  import { romanianVoices, speakRo } from '../speech'
+  import { romanianVoices, speakTarget } from '../speech'
   import { db } from '../../db/db'
 
   let { onDone }: { onDone: (r: PlacementResult | null) => void } = $props()
@@ -43,7 +43,7 @@
       const s = await db.settings.get('me')
       const voices = await romanianVoices()
       if (s?.voiceCheck === 'absente' || !voices.length) skippedAudio = true
-      else speakRo(blocks[i].questions[0].ro)
+      else speakTarget(blocks[i].questions[0].ro, { lang: 'ro' })
     }
   }
 
@@ -52,7 +52,7 @@
     selected = null
     if (q + 1 < block.questions.length) {
       q++
-      if (block.audio) speakRo(block.questions[q].ro)
+      if (block.audio) speakTarget(block.questions[q].ro, { lang: 'ro' })
     } else if (b + 1 < blocks.length) enterBlock(b + 1)
     else finish()
     window.scrollTo(0, 0)
@@ -94,10 +94,10 @@
       <span class="muted instr">{tx(question.instruction)}</span>
       {#if block.audio}
         <div class="listen">
-          <button class="spk" aria-label={t('placementTest.reecouterAria')} onclick={() => speakRo(question.ro)}>
+          <button class="spk" aria-label={t('placementTest.reecouterAria')} onclick={() => speakTarget(question.ro, { lang: 'ro' })}>
             <SonIcone size={36} />
           </button>
-          <button class="ob-link" onclick={() => speakRo(question.ro, { slower: true })}>{t('placementTest.plusLentement')}</button>
+          <button class="ob-link" onclick={() => speakTarget(question.ro, { slower: true, lang: 'ro' })}>{t('placementTest.plusLentement')}</button>
         </div>
       {:else}
         <span lang="ro" class="ro">{#each parts(question.ro) as p}{#if p.strong}<strong>{p.t}</strong>{:else}{p.t}{/if}{/each}</span>

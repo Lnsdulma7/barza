@@ -74,3 +74,15 @@ describe('aucun titre de correction en dur dans les écrans', () => {
     expect(BAD.test('Justes <b>{right}</b>')).toBe(false)
   })
 })
+
+describe('voiceForGender : langue demandée', () => {
+  const list = [
+    { name: 'English female', voiceURI: 'en-f', lang: 'en-US' },
+    { name: 'Română femeie', voiceURI: 'ro-f', lang: 'ro-RO' },
+  ]
+  it('ne choisit que parmi les voix de la langue demandée', () => {
+    expect(voiceForGender(list, 'f', 'en')?.voiceURI).toBe('en-f')
+    expect(voiceForGender(list, 'f')?.voiceURI).toBe('ro-f')
+    expect(voiceForGender(list, 'm', 'en')).toBeUndefined()
+  })
+})

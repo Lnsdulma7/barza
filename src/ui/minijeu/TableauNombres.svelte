@@ -4,13 +4,13 @@
   import { t } from '../../i18n'
   import { onMount } from 'svelte'
   import { LEI_EXEMPLES, leiRo, nombresTable, numberRo, PIEGES } from '../../engine/minijeu'
-  import { canSpeak, speakRo } from '../speech'
+  import { canSpeak, speakTarget } from '../speech'
 
   let { onclose }: { onclose: () => void } = $props()
   const blocs = nombresTable()
   let box = $state<HTMLDivElement | undefined>()
   onMount(() => box?.focus({ preventScroll: true }))
-  const say = (texte: string) => canSpeak() && speakRo(texte)
+  const say = (texte: string) => canSpeak() && speakTarget(texte)
   function onKey(e: KeyboardEvent) {
     if (e.key === 'Escape') {
       e.stopPropagation()

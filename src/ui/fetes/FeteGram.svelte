@@ -6,7 +6,7 @@
   import SubHead from '../progress/SubHead.svelte'
   import { FETE_GRAM, FETE_COURT, couleursOf } from '../../engine/fete-jour'
   import { shuffle, seededRng } from '../../engine/quiz'
-  import { canSpeak, speakRo } from '../speech'
+  import { canSpeak, speakTarget } from '../speech'
   import { startApprendre } from '../jour/apprendre'
   import { feteById } from '../../db/fetes-data'
   import { feteIcon } from './store'
@@ -30,7 +30,7 @@
     </div>
     <div class="card phrase">
       <span class="row"><b lang="ro">{g.ro}</b>
-        {#if canSpeak()}<button class="play" aria-label={t('feteGram.ecouterPhrase')} onclick={() => speakRo(g.ro)}><SonIcone size={16} /></button>{/if}
+        {#if canSpeak()}<button class="play" aria-label={t('feteGram.ecouterPhrase')} onclick={() => speakTarget(g.ro)}><SonIcone size={16} /></button>{/if}
       </span>
       <span class="muted">{g.fr}</span>
     </div>

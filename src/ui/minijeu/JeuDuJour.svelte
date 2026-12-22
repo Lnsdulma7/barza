@@ -22,7 +22,7 @@
   import TableauNombres from './TableauNombres.svelte'
   import { onMount, untrack } from 'svelte'
   import { useMiniMusic } from '../miniMusic'
-  import { speakRo } from '../speech'
+  import { speakTarget } from '../speech'
   import { getPalier, winPalier } from '../../db/palier-data'
   import { palierLabel, type Palier } from '../../engine/palier'
 
@@ -80,7 +80,7 @@
   const accroche = game === 'vendange' ? rule.ro : t('jeuDuJour.accrocheMarche')
   onMount(() => {
     void feedback('vulpita')
-    setTimeout(() => speakRo(accroche), 500)
+    setTimeout(() => speakTarget(accroche), 500)
   })
   let tableau = $state(false)
 </script>

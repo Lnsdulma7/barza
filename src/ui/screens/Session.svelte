@@ -16,7 +16,7 @@
   import { recordReview } from '../../db/reviews'
   import Cigogne from '../Cigogne.svelte'
   import { go } from '../router.svelte'
-  import { canSpeak, speakRo } from '../speech'
+  import { canSpeak, speakTarget } from '../speech'
   import { answerFeedback, feedback } from '../sfx'
   import Combo from '../xp/Combo.svelte'
   import XpFin from '../xp/XpFin.svelte'
@@ -247,7 +247,7 @@
         {#if card.direction === 'rec'}
           <span lang="ro" class="word">{item.text}</span>
           {#if canSpeak()}
-            <button class="listen" aria-label={t('commun.ecouter')} onclick={(e) => { e.stopPropagation(); speakRo(item.text) }}>
+            <button class="listen" aria-label={t('commun.ecouter')} onclick={(e) => { e.stopPropagation(); speakTarget(item.text) }}>
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
             </button>
           {/if}
@@ -264,7 +264,7 @@
         <div class="answer">
           <span lang="ro" class="word back">{item.text}</span>
           {#if canSpeak()}
-            <button class="listen sm" aria-label={t('commun.ecouter')} onclick={() => speakRo(item.text)}>
+            <button class="listen sm" aria-label={t('commun.ecouter')} onclick={() => speakTarget(item.text)}>
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
             </button>
           {/if}

@@ -46,3 +46,14 @@ export async function changeUiLang(lang: LangCode): Promise<void> {
   else await db.settings.put({ ...DEFAULT_SETTINGS, uiLang: lang })
   location.reload()
 }
+
+/**
+ * Enregistre la langue apprise puis recharge l'appli : la synchronisation de démarrage crée alors les cartes de
+ * cette langue (celles de l'autre restent intactes, avec leur progression).
+ */
+export async function changeTargetLang(lang: LangCode): Promise<void> {
+  const cur = await db.settings.get('me')
+  if (cur) await db.settings.update('me', { targetLang: lang })
+  else await db.settings.put({ ...DEFAULT_SETTINGS, targetLang: lang })
+  location.reload()
+}

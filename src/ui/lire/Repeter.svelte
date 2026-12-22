@@ -13,7 +13,7 @@
   import { frNb, modelBars, nbHyphen, peaks, shadowCount, shadowLines, type ShadowLine, type Story } from '../../engine/histoires'
   import Cigogne from '../Cigogne.svelte'
   import { go } from '../router.svelte'
-  import { canSpeak, speakRo, stopSpeech } from '../speech'
+  import { canSpeak, speakTarget, stopSpeech } from '../speech'
   import { allySprite } from '../voyage/assets'
   import { canRecord, micError, playBlob, startRecording, type MicError } from './recorder'
 
@@ -60,7 +60,7 @@
   // ————— Écoute du modèle —————
   async function speakModel(token: number) {
     const v = voiceOf(line)
-    speakRo(line.ro, { ...v, rate: (v.rate ?? 1) * (slow ? 0.8 : 1) })
+    speakTarget(line.ro, { ...v, rate: (v.rate ?? 1) * (slow ? 0.8 : 1) })
     await new Promise((r) => setTimeout(r, 400))
     while (token === run && window.speechSynthesis?.speaking) await new Promise((r) => setTimeout(r, 120))
   }

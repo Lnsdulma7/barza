@@ -8,7 +8,7 @@
   import { seededRng } from '../../engine/quiz'
   import { buildMarche, change, COINS, confusable, leiRo, MARCHE_CLIENTS, MARCHE_GOAL, marcheHint, marcheWon, numberRo, type Client } from '../../engine/minijeu'
   import { answerFeedback } from '../sfx'
-  import { canSpeak, speakRo, stopSpeech } from '../speech'
+  import { canSpeak, speakTarget, stopSpeech } from '../speech'
   import { verdictTitle, type Title } from '../../engine/praise'
   import { jeuIcon, vulpita, type Humeur, type Retenir } from './assets'
   import type { Palier } from '../../engine/palier'
@@ -45,7 +45,7 @@
   let total = $derived(COINS.reduce((s, v) => s + v * (sel[v] ?? 0), 0))
   let picked = $derived(COINS.filter((v) => sel[v]).flatMap((v) => Array(sel[v]).fill(v) as number[]))
 
-  const listen = () => canSpeak() && speakRo(c.line)
+  const listen = () => canSpeak() && speakTarget(c.line)
   onMount(() => { listen() })
 
   function add(v: number) {

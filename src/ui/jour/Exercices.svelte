@@ -10,7 +10,7 @@
   import { LISTENING_KINDS, plainLine, type JourEx, type Scene } from '../../engine/jour'
   import { recordJourAnswer } from '../../db/jour-data'
   import { allySprite, speakAlly } from '../voyage/assets'
-  import { canSpeak, speakRo, stopSpeech } from '../speech'
+  import { canSpeak, speakTarget, stopSpeech } from '../speech'
   import { answerFeedback, feedback, pairFeedback } from '../sfx'
   import { centerOf, superFinal, supernova } from '../fx/boom'
   import ComboFete from '../xp/ComboFete.svelte'
@@ -73,7 +73,7 @@
   function listen(e: JourEx, slow = false) {
     if (e.kind !== 'ecoute' && e.kind !== 'dictee') return
     if (e.who && !slow) speakAlly(e.who, e.speak)
-    else speakRo(e.speak, { slower: slow })
+    else speakTarget(e.speak, { slower: slow })
   }
 
   // Nouvelle question : remise à zéro, chrono, écoute lancée d'office.
@@ -156,7 +156,7 @@
         await answerFeedback(verdict, title?.tone)
         chrono.take()
       } else void pairFeedback(found.length - 1)
-      speakRo(pair.ro)
+      speakTarget(pair.ro)
       await recordJourAnswer({ itemId: pair.itemId, exercise: 'qcm-rec', correct: true, answer: pair.fr, expected: pair.fr })
     } else {
       wrongPair = [l, r]

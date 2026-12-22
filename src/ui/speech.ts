@@ -1,7 +1,12 @@
-// Prononciation par la synthèse vocale du système (voix roumaine de Google sur Android).
+// Prononciation par la synthèse vocale du système (voix de Google sur Android), dans la langue apprise.
 import { db, DEFAULT_SETTINGS } from '../db/db'
 import { afterSfx } from './sfx'
 import { chrono } from '../engine/chrono'
+import { getTargetLang, type LangCode } from '../engine/langs'
+
+/** Code de langue demandé à la synthèse vocale pour chaque langue apprise. */
+const SPEECH_LANG: Record<LangCode, string> = { ro: 'ro-RO', en: 'en-US', fr: 'fr-FR', es: 'es-ES', de: 'de-DE', it: 'it-IT', ru: 'ru-RU' }
+const isLang = (v: Pick<SpeechSynthesisVoice, 'lang'>, lang: LangCode) => v.lang.replace('_', '-').toLowerCase().startsWith(lang)
 
 /** Crochets de début et de fin de voix (la musique des mini-jeux baisse pendant la voix). */
 export const speechHooks: { start: () => void; end: () => void } = { start: () => {}, end: () => {} }
@@ -19,7 +24,6 @@ export function canSpeak(): boolean {
   return typeof window !== 'undefined' && 'speechSynthesis' in window
 }
 
-/** Lit un texte roumain avec la voix et le débit choisis dans les réglages. */
 let ticket = 0
 
 /** Coupe net la lecture en cours (ou sur le point de partir). Appelé par « Continuer » (2026-12-10). */
@@ -33,11 +37,11 @@ export type VoiceGender = 'm' | 'f'
 const MALE_HINT = /\b(male|man|bărbat|barbat|masculin)\b|#male/i
 const FEMALE_HINT = /\b(female|woman|femeie|feminin)\b|#female/i
 
-/** Voix roumaine la plus proche du genre voulu ; `undefined` si rien ne le distingue. */
-export function voiceForGender<V extends Pick<SpeechSynthesisVoice, 'name' | 'voiceURI' | 'lang'>>(list: V[], gender: VoiceGender): V | undefined {
-  const ro = list.filter((v) => v.lang.replace('_', '-').toLowerCase().startsWith('ro'))
+/** Voix de la langue la plus proche du genre voulu ; `undefined` si rien ne le distingue. */
+export function voiceForGender<V extends Pick<SpeechSynthesisVoice, 'name' | 'voiceURI' | 'lang'>>(list: V[], gender: VoiceGender, lang: LangCode = 'ro'): V | undefined {
+  const mine = list.filter((v) => isLang(v, lang))
   const hint = gender === 'm' ? MALE_HINT : FEMALE_HINT
-  return ro.find((v) => hint.test(`${v.name} ${v.voiceURI}`))
+  return mine.find((v) => hint.test(`${v.name} ${v.voiceURI}`))
 }
 
 /**
@@ -50,18 +54,20 @@ export function allyPitch(pitch: number, gender: VoiceGender | undefined, hasGen
   return pitch
 }
 
-export async function speakRo(text: string, opts: { slower?: boolean; pitch?: number; rate?: number; gender?: VoiceGender } = {}) {
+/** Lit un texte dans la langue apprise (ou dans `opts.lang` : le test de voix et de niveau restent en roumain) avec la voix et le débit choisis dans les réglages. */
+export async function speakTarget(text: string, opts: { slower?: boolean; pitch?: number; rate?: number; gender?: VoiceGender; lang?: LangCode } = {}) {
   if (!canSpeak()) return
   const mine = ++ticket
   const s = { ...DEFAULT_SETTINGS, ...(await db.settings.get('me')) }
+  const lang = opts.lang ?? getTargetLang()
   const u = new SpeechSynthesisUtterance(text)
-  u.lang = 'ro-RO'
+  u.lang = SPEECH_LANG[lang]
   u.rate = (opts.slower ? Math.max(0.5, s.speechRate - 0.25) : s.speechRate) * (opts.rate ?? 1)
   // Voix des alliés (v0.12) : même voix système, hauteur et débit propres à chacun.
-  const gendered = opts.gender ? voiceForGender(voices, opts.gender) : undefined
+  const gendered = opts.gender ? voiceForGender(voices, opts.gender, lang) : undefined
   const pitch = opts.gender ? allyPitch(opts.pitch ?? 1, opts.gender, !!gendered) : opts.pitch
   if (pitch) u.pitch = pitch
-  const voice = gendered ?? voices.find((v) => v.voiceURI === s.voices?.ro) ?? voices.find((v) => v.lang.replace('_', '-').startsWith('ro'))
+  const voice = gendered ?? voices.find((v) => v.voiceURI === s.voices?.[lang]) ?? voices.find((v) => isLang(v, lang))
   if (voice) u.voice = voice
   // Le temps d'écoute ne compte pas dans le rythme de la note de fin d'exercice.
   u.onstart = () => { chrono.pause(); speechHooks.start() }

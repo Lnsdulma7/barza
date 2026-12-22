@@ -18,7 +18,7 @@
   import { go } from '../router.svelte'
   import { answerFeedback, feedback } from '../sfx'
   import { verdictTitle, type Title } from '../../engine/praise'
-  import { canSpeak, speakRo, stopSpeech } from '../speech'
+  import { canSpeak, speakTarget, stopSpeech } from '../speech'
   import { allySprite } from '../voyage/assets'
   import { ALL_ITEMS } from './store'
 
@@ -78,7 +78,7 @@
       if (mine !== run) break
       speaking = i
       const v = voiceOf(story.blocks[i])
-      speakRo(plain(story.blocks[i].ro), { ...v, rate: (v.rate ?? 1) * (slow ? 0.8 : 1) })
+      speakTarget(plain(story.blocks[i].ro), { ...v, rate: (v.rate ?? 1) * (slow ? 0.8 : 1) })
       await waitEnd(mine)
       if (mine === run) await new Promise((r) => setTimeout(r, 300))
     }
@@ -308,7 +308,7 @@
       <div class="sh-head">
         <span class="sh-w" lang="ro">{segments(`[${open.key}]`)[0].t}</span>
         {#if canSpeak()}
-          <button class="round" aria-label={t('commun.ecouter')} onclick={() => speakRo(open!.key, { rate: slow ? 0.8 : 1 })}>
+          <button class="round" aria-label={t('commun.ecouter')} onclick={() => speakTarget(open!.key, { rate: slow ? 0.8 : 1 })}>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
           </button>
         {/if}
