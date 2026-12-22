@@ -111,9 +111,10 @@ describe('cas limites des garde-fous', () => {
 
   it('un vrai cognat du lexique n’est pas une fuite', () => {
     const p = en()
-    p.items[0].text = 'restaurant'
-    p.items[0].fr = 'restaurant'
-    ;(p.items[0] as { examples: { text: string; fr: string }[] }).examples = [{ text: 'A good restaurant.', fr: 'Un bon restaurant.' }]
+    const v = p.items[0] as { text: string; fr: string; examples: { text: string; fr: string }[] }
+    v.text = 'restaurant'
+    v.fr = 'restaurant'
+    v.examples = [{ text: 'A good restaurant.', fr: 'Un bon restaurant.' }]
     expect(msgs(p)).not.toMatch(/fuite/)
   })
 
