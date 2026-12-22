@@ -1,0 +1,43 @@
+# Relecture du contenu : garde-fous de qualité
+
+Sans budget de relecture native, la qualité repose sur **quatre couches**, de la moins chère à la plus fine. Aucune ne fait de l'agent relecteur un « natif » : il ne l'est pas, et l'app ne le prétend jamais.
+
+1. **Contrôles automatiques** (`npm run check:content`, bloquants en CI via `npm test`) : `scripts/content-check.ts` (schéma, IDs, règles par langue, exercices) et `scripts/content-quality.ts` (orthographe Hunspell en anglais, français, espagnol, allemand ; typographie par langue ; exemples qui contiennent leur mot ; fuite de la réponse ; majuscule de phrase ; relecture indépendante notée dans le journal du pack). Mots propres au jeu : `content/lexique/<langue>.txt`.
+2. **Relecteur indépendant par langue** : un agent sans contexte de production relit chaque lot avec la checklist de sa langue (ci-dessous), sans modifier les fichiers. Il sépare **erreurs certaines**, **améliorations** et **doutes** (jamais tranchés par lui).
+3. **Passe de correction** : les erreurs certaines sont corrigées, les améliorations appliquées si elles n'abîment rien, les doutes consignés dans le journal du pack et remontés à Léo.
+4. **Journal** : une entrée du changelog du pack contenant « relecture indépendante » est **obligatoire** pour tout pack d'une autre langue que le roumain (contrôlée). Les éléments douteux gardent `review.status: "doute"` ; ceux à faire valider par un humain, `"natif-requis"`.
+
+Le bouton de signalement d'erreur de l'app complète le dispositif quand le serveur existera.
+
+## Limites connues (à dire telles quelles)
+
+- L'orthographe **italienne** n'est pas contrôlée automatiquement : le dictionnaire Hunspell italien rend `nspell` inutilisable (plus d'une minute sans terminer). L'italien dépend donc du relecteur et de la typographie.
+- Un dictionnaire ne voit pas une faute qui donne un autre mot valide (« a / à », « their / there », « ou / où »), ni une phrase grammaticalement fausse faite de mots corrects : c'est le rôle du relecteur.
+- Le russe, le roumain et les langues sans dictionnaire n'ont que la typographie et les règles de `content-check.ts`.
+- Le même modèle écrit et relit : ses erreurs sont corrélées. D'où les contrôles automatiques qui ne dépendent pas de lui, et la validation de Léo mot par mot pour chaque nouvelle langue.
+
+## Lancer une relecture
+
+Briefer l'agent avec : le fichier du pack, la checklist commune, la checklist de la langue apprise, celle du français (traductions et explications), et la consigne « ne modifie rien, sépare erreurs, améliorations, doutes ».
+
+### Checklist commune (toutes langues)
+
+- Chaque phrase de la langue apprise est grammaticalement correcte, naturelle, au niveau annoncé (A1, A2…).
+- Chaque traduction française est juste et naturelle ; les ambiguïtés tu/vous, genre, singulier/pluriel sont signalées ou traitées.
+- Les exemples contiennent bien le mot qu'ils illustrent et ne contredisent pas sa traduction.
+- Aucune fuite : la traduction ou la consigne ne contient pas la réponse.
+- Les registres (familier, courant, soutenu) sont justes ; les différences régionales (britannique/américain, Espagne/Amérique latine, Allemagne/Autriche/Suisse…) sont nommées.
+- Exercices : une seule bonne réponse, `accept` cohérent avec le prompt, explication exacte.
+- Leçons : règles exactes, tableaux justes, pièges réels, pas de simplification fausse.
+
+### Français (traductions, explications, consignes)
+
+- Orthographe et accords (participes passés, pluriels, genre des mots d'emprunt).
+- Typographie : espace insécable avant `? ! ; :`, guillemets « », points de suspension `…`, majuscules et accents (À, É, Ç), ligatures œ/æ.
+- Tutoiement cohérent dans l'app (« tu » pour les consignes) ; « vous » seulement quand la phrase source l'impose.
+- Un mot de la langue apprise cité dans une explication est entre « » ou en italique.
+- Pas d'anglicisme inutile ; pas de calque de la langue apprise.
+
+### Par langue apprise
+
+[Anglais](en.md) · [Espagnol](es.md) · [Italien](it.md) · [Allemand](de.md) · [Russe](ru.md)

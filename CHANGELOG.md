@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.132.0 — 2026-12-22
+
+Storklang v9 : garde-fous de qualité du contenu (langues latines et français).
+
+- Orthographe automatique (Hunspell via nspell, outils de développement seulement) en anglais, français, espagnol, allemand ; mots propres dans `content/lexique/`
+- Typographie par langue (espaces avant ? ! ; : en français, guillemets, …, apostrophes, ¿ ? en espagnol), phrases à majuscule, exemples qui contiennent leur mot, fuite de la réponse
+- Un pack d'une autre langue que le roumain doit noter sa « relecture indépendante » dans son journal
+- Bloquant en CI (`npm test`) ; la traduction française des packs roumains ne donne que des avertissements
+- Checklists de relecture par langue dans `docs/relecture/` ; limite : pas de contrôle orthographique italien (dictionnaire incompatible)
+
 ## 0.131.0 — 2026-12-22
 
 Storklang v9 (4/4) : on peut apprendre l'anglais (aperçu).
