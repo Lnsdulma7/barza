@@ -45,6 +45,8 @@
   import { reveal } from '../reveal'
   import { lookLive } from '../look'
   import Lettres from '../accueil/Lettres.svelte'
+  import { pair, phrase } from '../../engine/phrases-langue'
+  import { getTargetLang } from '../../engine/langs'
   import { apresPages, dejaVu, grosCta, premiereFois, quandVisible, salut, termine } from '../accueil/anim'
 
   const ctx = liveQuery(() => loadReviewContext())
@@ -173,25 +175,25 @@
   let frost = $derived(!!streak && streak.yesterday === 'gel' && !streak.todayValidated)
 
   const now = new Date()
-  const greet = now.getHours() < 12 ? 'Bună dimineața' : now.getHours() < 18 ? 'Bună ziua' : 'Bună seara'
+  const greet = phrase(now.getHours() < 12 ? 'salutMatin' : now.getHours() < 18 ? 'salutJour' : 'salutSoir')
 
   // Bulle de Barza : elle annonce l'étape suivante du chemin du jour (le bouton est dans le fil, juste dessous).
-  let nudge = $derived<{ ro: string; fr: string } | null>(
+  let nudge = $derived<string[] | null>(
     // Phrases courtes : la bulle tient sur UNE ligne, même sur un écran de 360 px (voir FeuDeCamp).
-    step === 'apprendre' && ($chemin?.state.apprendre ?? 0) >= 1 ? { ro: 'Bine! Conjugare?', fr: t('accueil.bulle.conjugaison') }
-    : step === 'apprendre' ? { ro: 'Bravo! Gramatică?', fr: t('accueil.bulle.grammaire') }
-    : step === 'quiz' ? { ro: 'Un quiz scurt?', fr: t('accueil.bulle.quiz') }
+    step === 'apprendre' && ($chemin?.state.apprendre ?? 0) >= 1 ? pair('bulleConjugaison', t('accueil.bulle.conjugaison'))
+    : step === 'apprendre' ? pair('bulleGrammaire', t('accueil.bulle.grammaire'))
+    : step === 'quiz' ? pair('bulleQuiz', t('accueil.bulle.quiz'))
     : null,
   )
   let bubble = $derived(
-    step === 'fini' ? ['Gata pe azi!', t('accueil.bulle.fini')]
-    : nudge ? [nudge.ro, nudge.fr]
-    : reached ? ['Gata pe azi!', t('accueil.bulle.objectifAtteint')]
+    step === 'fini' ? pair('bulleFini', t('accueil.bulle.fini'))
+    : nudge ? nudge
+    : reached ? pair('bulleFini', t('accueil.bulle.objectifAtteint'))
     : menu ? [`${menu.fete.salut.ro}`, menu.fete.salut.fr]
-    : frost && today === 0 ? ['Flacăra doarme.', t('accueil.bulle.flammeRepart', { xp: streakMin })]
-    : notice === 'perdue' ? ['Bine ai revenit!', t('accueil.bulle.retour')]
-    : today > 0 ? ['Hai, încă puțin!', t('accueil.bulle.encore')]
-    : ['Hai, începem!', t('accueil.bulle.debut')],
+    : frost && today === 0 ? pair('bulleFlamme', t('accueil.bulle.flammeRepart', { xp: streakMin }))
+    : notice === 'perdue' ? pair('bulleRetour', t('accueil.bulle.retour'))
+    : today > 0 ? pair('bulleEncore', t('accueil.bulle.encore'))
+    : pair('bulleDebut', t('accueil.bulle.debut')),
   )
   // Allié de la prochaine scène, pour « Découvrir 5 nouveaux mots ? ».
   let jourCta = $derived({
@@ -266,7 +268,7 @@
     {/if}
   </div>
   <div class="hello">
-    <h1 lang="ro" bind:this={greetEl}><span class="w1"><Lettres t="{greet}," /></span> <span class="name"><Lettres t="Léo" /></span></h1>
+    <h1 lang={getTargetLang()} bind:this={greetEl}><span class="w1"><Lettres t="{greet}," /></span> <span class="name"><Lettres t="Léo" /></span></h1>
   </div>
 
   {#if notice && streak}

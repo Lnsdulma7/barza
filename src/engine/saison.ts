@@ -4,6 +4,7 @@
 // jusqu'à Boboteaza (19 janvier), puis « neige douce » jusqu'à fin février (revue designer).
 
 import { lazyObject, msg } from '../i18n/lazy'
+import { pair } from './phrases-langue'
 
 export type Saison = 'printemps' | 'ete' | 'automne' | 'hiver'
 /** Habillage de la scène : une saison, ou l'hiver des colinde. Nom des fichiers : `<habillage>-<moment>.svg`. */
@@ -30,12 +31,12 @@ export function saisonKey(d: Date = new Date()): string {
   return `${s}:${y}`
 }
 
-/** Phrase de Barza à la première ouverture d'une saison : [roumain, traduction]. */
-export const SAISON_BULLE: Record<Saison, [string, string]> = lazyObject({
-  printemps: () => [msg('feteMoteur.saison.printemps.ro'), msg('feteMoteur.saison.printemps.fr')],
-  ete: () => [msg('feteMoteur.saison.ete.ro'), msg('feteMoteur.saison.ete.fr')],
-  automne: () => [msg('feteMoteur.saison.automne.ro'), msg('feteMoteur.saison.automne.fr')],
-  hiver: () => [msg('feteMoteur.saison.hiver.ro'), msg('feteMoteur.saison.hiver.fr')],
+/** Phrase de Barza à la première ouverture d'une saison : [langue apprise, traduction]. */
+export const SAISON_BULLE: Record<Saison, string[]> = lazyObject({
+  printemps: () => pair('saisonPrintemps', msg('feteMoteur.saison.printemps.fr')),
+  ete: () => pair('saisonEte', msg('feteMoteur.saison.ete.fr')),
+  automne: () => pair('saisonAutomne', msg('feteMoteur.saison.automne.fr')),
+  hiver: () => pair('saisonHiver', msg('feteMoteur.saison.hiver.fr')),
 })
 
 /** Description de la scène pour les lecteurs d'écran. */
