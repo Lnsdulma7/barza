@@ -1,6 +1,6 @@
 <script lang="ts">
   import { t } from '../../i18n'
-  // Premier lancement (planche parcours4) : langue, niveau ressenti, raisons, encouragement, rythme, ce que ça représente,
+  // Premier lancement (planche parcours4) : scène d'intro, langue, niveau ressenti, raisons, encouragement, rythme, ce que ça représente,
   // promesse, puis le test de niveau et son résultat. Toutes les étapes se passent. Rien ici ne touche aux cartes ni à l'historique.
   import './onboarding.css'
   import { onMount } from 'svelte'
@@ -14,6 +14,8 @@
   import Rythme from './etapes/Rythme.svelte'
   import Represente from './etapes/Represente.svelte'
   import Promesse from './etapes/Promesse.svelte'
+  import Intro from '../intro/Intro.svelte'
+  import { introDejaVue } from '../intro/vue'
   import { onboarding } from './state.svelte'
   import { go } from '../router.svelte'
   import { db, DEFAULT_PROFILE, requestPersistence } from '../../db/db'
@@ -38,6 +40,8 @@
   // Niveau, raisons et test sont écrits pour le roumain : pour une autre langue, le parcours est plus court.
   let ORDER = $derived<Etape[]>(chosenTarget === 'ro' ? ['langue', 'ressenti', 'raisons', 'encour', 'rythme', 'represente', 'promesse'] : ['langue', 'rythme'])
 
+  /** Barza se présente d'abord (une seule fois), puis le parcours commence. */
+  let intro = $state(!testOnly && !introDejaVue())
   let etape = $state<Etape>(testOnly ? 'test' : 'langue')
   let index = $derived(ORDER.indexOf(etape))
   let result = $state<Result | null>(null)
@@ -116,7 +120,9 @@
   let langue = $derived(t('langues.ro'))
 </script>
 
-{#if !pret}
+{#if intro}<Intro onfin={() => (intro = false)} />{/if}
+
+{#if !pret || intro}
   <div class="ob"></div>
 {:else if etape === 'test'}
   <PlacementTest onDone={testFini} {reprise} lang={chosenTarget} startLevel={ressenti ? startLevelFromRessenti(ressenti, chosenTarget) : chosenTarget === 'en' ? 'A1' : 'B1'} raisons={raisonsDuTest(raisons)} />
