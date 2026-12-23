@@ -1,0 +1,986 @@
+{
+  "version": "1.0.0",
+  "note": "Histoires graduées anglaises A1-A2 (6 histoires). Texte appris sous `text` (lu comme `ro`). Mots touchables entre crochets ; questions : la 1re option est la bonne.",
+  "stories": [
+    {
+      "id": "hist.a1.en-new-friend",
+      "level": "A1",
+      "title": "A new friend",
+      "titleFr": "Un nouvel ami",
+      "where": {
+        "fr": "Londres"
+      },
+      "ally": "olly",
+      "tags": [
+        "theme:salutations"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Dans le parc"
+          },
+          "text": "It is a sunny morning in London. Léo sits in the park with a cup of [tea].",
+          "fr": "C’est un matin ensoleillé à Londres. Léo est assis dans le parc avec une tasse de thé."
+        },
+        {
+          "who": "olly",
+          "text": "[Hello]! Is this seat free?",
+          "fr": "Bonjour ! Cette place est libre ?",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "Yes, please. I am Léo. I am from France.",
+          "fr": "Oui, je vous en prie. Je suis Léo. Je viens de France.",
+          "mood": "content"
+        },
+        {
+          "who": "olly",
+          "text": "[Nice] to [meet] you, Léo. My [name] is Olly.",
+          "fr": "Enchanté, Léo. Je m’appelle Olly.",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "Une conversation"
+          },
+          "text": "Olly is a [friend] of Nan Peggy. He asks Léo about his [family]. Léo has a [brother] and a [sister].",
+          "fr": "Olly est un ami de Nan Peggy. Il pose des questions à Léo sur sa famille. Léo a un frère et une sœur."
+        },
+        {
+          "who": "olly",
+          "text": "Do you [speak] English every day?",
+          "fr": "Tu parles anglais tous les jours ?",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "No, only a little. Can you speak [slowly], please?",
+          "fr": "Non, seulement un peu. Tu peux parler lentement, s’il te plaît ?",
+          "mood": "pensif"
+        },
+        {
+          "who": "olly",
+          "text": "Of course! Come to Nan Peggy’s house [tomorrow]. She loves new friends.",
+          "fr": "Bien sûr ! Viens chez Nan Peggy demain. Elle adore les nouveaux amis.",
+          "mood": "content"
+        }
+      ],
+      "words": {
+        "brother": {
+          "fr": "frère",
+          "ref": "voc.en.famille.brother"
+        },
+        "family": {
+          "fr": "famille",
+          "ref": "voc.en.famille.family"
+        },
+        "friend": {
+          "fr": "ami(e)",
+          "ref": "voc.en.salutations.friend"
+        },
+        "hello": {
+          "fr": "bonjour",
+          "ref": "voc.en.salutations.hello"
+        },
+        "meet": {
+          "fr": "rencontrer",
+          "ref": "voc.en.travail.meet"
+        },
+        "name": {
+          "fr": "nom, prénom",
+          "ref": "voc.en.salutations.name"
+        },
+        "nice": {
+          "fr": "agréable, sympa",
+          "ref": "voc.en.salutations.nice"
+        },
+        "sister": {
+          "fr": "sœur",
+          "ref": "voc.en.famille.sister"
+        },
+        "slowly": {
+          "fr": "lentement"
+        },
+        "speak": {
+          "fr": "parler",
+          "ref": "voc.en.verbes.speak"
+        },
+        "tea": {
+          "fr": "thé",
+          "ref": "voc.en.nourriture.tea"
+        },
+        "tomorrow": {
+          "fr": "demain",
+          "ref": "voc.en.meteo.tomorrow"
+        }
+      },
+      "questions": [
+        {
+          "q": "Where is Léo?",
+          "fr": "Où est Léo ?",
+          "options": [
+            "In a park in London.",
+            "In a café in Paris.",
+            "At Nan Peggy’s house.",
+            "On a train."
+          ],
+          "proof": "It is a sunny morning in London."
+        },
+        {
+          "q": "Where is Léo from?",
+          "fr": "D’où vient Léo ?",
+          "options": [
+            "From France.",
+            "From London.",
+            "From Sherwood.",
+            "From Scotland."
+          ],
+          "proof": "I am from France."
+        },
+        {
+          "q": "What is the name of Léo’s new friend?",
+          "fr": "Comment s’appelle le nouvel ami de Léo ?",
+          "options": [
+            "Olly.",
+            "Dev.",
+            "Hamish.",
+            "Peggy."
+          ],
+          "proof": "My name is Olly."
+        },
+        {
+          "q": "When is the visit to Nan Peggy’s house?",
+          "fr": "Quand est la visite chez Nan Peggy ?",
+          "options": [
+            "Tomorrow.",
+            "Today.",
+            "On Sunday evening.",
+            "Next year."
+          ],
+          "proof": "Come to Nan Peggy’s house tomorrow."
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    },
+    {
+      "id": "hist.a1.en-nan-peggy",
+      "level": "A1",
+      "title": "Lunch at Nan Peggy’s",
+      "titleFr": "Déjeuner chez Nan Peggy",
+      "where": {
+        "fr": "Londres"
+      },
+      "ally": "peggy",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "À la porte"
+          },
+          "text": "Nan Peggy opens the door. She is [old], but she is very [kind].",
+          "fr": "Nan Peggy ouvre la porte. Elle est âgée, mais elle est très gentille."
+        },
+        {
+          "who": "peggy",
+          "text": "Come in, dear! Are you [hungry]?",
+          "fr": "Entre, mon chéri ! Tu as faim ?",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "Yes, I am. It smells [delicious]!",
+          "fr": "Oui. Ça sent super bon !",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "Dans la cuisine"
+          },
+          "text": "In the [kitchen] there is a big [table]. There is [soup], [chicken] and [bread] for [lunch].",
+          "fr": "Dans la cuisine, il y a une grande table. Il y a de la soupe, du poulet et du pain pour le déjeuner."
+        },
+        {
+          "who": "peggy",
+          "text": "Do you want [milk] in your tea?",
+          "fr": "Tu veux du lait dans ton thé ?",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "Yes, [please]. And [thanks] for the lunch!",
+          "fr": "Oui, s’il vous plaît. Et merci pour le déjeuner !",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "Après le repas"
+          },
+          "text": "After lunch, Nan Peggy brings a [cake]. Léo eats two pieces. He is very [happy].",
+          "fr": "Après le déjeuner, Nan Peggy apporte un gâteau. Léo en mange deux parts. Il est très content."
+        }
+      ],
+      "words": {
+        "bread": {
+          "fr": "pain",
+          "ref": "voc.en.nourriture.bread"
+        },
+        "cake": {
+          "fr": "gâteau"
+        },
+        "chicken": {
+          "fr": "poulet",
+          "ref": "voc.en.nourriture.chicken"
+        },
+        "delicious": {
+          "fr": "délicieux",
+          "ref": "voc.en.nourriture.delicious"
+        },
+        "happy": {
+          "fr": "content",
+          "ref": "voc.en.emotions.happy"
+        },
+        "hungry": {
+          "fr": "qui a faim",
+          "ref": "voc.en.nourriture.hungry"
+        },
+        "kind": {
+          "fr": "gentil",
+          "ref": "voc.en.emotions.kind"
+        },
+        "kitchen": {
+          "fr": "cuisine",
+          "ref": "voc.en.maison.kitchen"
+        },
+        "lunch": {
+          "fr": "déjeuner",
+          "ref": "voc.en.nourriture.lunch"
+        },
+        "milk": {
+          "fr": "lait",
+          "ref": "voc.en.nourriture.milk"
+        },
+        "old": {
+          "fr": "vieux, âgé",
+          "ref": "voc.en.maison.old"
+        },
+        "please": {
+          "fr": "s’il vous plaît",
+          "ref": "voc.en.salutations.please"
+        },
+        "soup": {
+          "fr": "soupe",
+          "ref": "voc.en.nourriture.soup"
+        },
+        "table": {
+          "fr": "table",
+          "ref": "voc.en.maison.table"
+        },
+        "thanks": {
+          "fr": "merci",
+          "ref": "voc.en.salutations.thanks"
+        }
+      },
+      "questions": [
+        {
+          "q": "How is Nan Peggy?",
+          "fr": "Comment est Nan Peggy ?",
+          "options": [
+            "Old and kind.",
+            "Young and busy.",
+            "Tired and sad.",
+            "Tall and angry."
+          ],
+          "proof": "She is old, but she is very kind."
+        },
+        {
+          "q": "What is on the table for lunch?",
+          "fr": "Qu’y a-t-il sur la table pour le déjeuner ?",
+          "options": [
+            "Soup, chicken and bread.",
+            "Fish and rice.",
+            "Pasta and salad.",
+            "Eggs and cheese."
+          ],
+          "proof": "There is soup, chicken and bread for lunch."
+        },
+        {
+          "q": "What does Nan Peggy put in the tea?",
+          "fr": "Que met Nan Peggy dans le thé ?",
+          "options": [
+            "Milk.",
+            "Sugar.",
+            "Lemon.",
+            "Nothing."
+          ],
+          "proof": "Do you want milk in your tea?"
+        },
+        {
+          "q": "What does Nan Peggy bring after lunch?",
+          "fr": "Qu’apporte Nan Peggy après le déjeuner ?",
+          "options": [
+            "A cake.",
+            "A coffee.",
+            "An apple.",
+            "A map."
+          ],
+          "proof": "Nan Peggy brings a cake."
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    },
+    {
+      "id": "hist.a1.en-bakery",
+      "level": "A1",
+      "title": "At the bakery",
+      "titleFr": "À la boulangerie",
+      "where": {
+        "fr": "Windsor"
+      },
+      "ally": "rosie",
+      "tags": [
+        "theme:achats"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Un matin à Windsor"
+          },
+          "text": "Rosie works in a small [bakery] in Windsor. Today is a [busy] day.",
+          "fr": "Rosie travaille dans une petite boulangerie à Windsor. Aujourd’hui, c’est une journée chargée."
+        },
+        {
+          "who": "rosie",
+          "text": "Good morning! Can I help you?",
+          "fr": "Bonjour ! Je peux vous aider ?",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "Yes. I want a [sandwich] and a [coffee], please.",
+          "fr": "Oui. Je voudrais un sandwich et un café, s’il vous plaît.",
+          "mood": "content"
+        },
+        {
+          "who": "rosie",
+          "text": "Sure. Do you want it [hot] or iced?",
+          "fr": "Bien sûr. Vous le voulez chaud ou glacé ?",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "[Hot], please. It is [cold] outside.",
+          "fr": "Chaud, s’il vous plaît. Il fait froid dehors.",
+          "mood": "pensif"
+        },
+        {
+          "title": {
+            "fr": "À table"
+          },
+          "text": "Léo sits near the [window]. The sandwich is [delicious]. He likes this place.",
+          "fr": "Léo s’assoit près de la fenêtre. Le sandwich est délicieux. Il aime cet endroit."
+        },
+        {
+          "who": "rosie",
+          "text": "Come back [tomorrow]. I have a new cake!",
+          "fr": "Reviens demain. J’ai un nouveau gâteau !",
+          "mood": "content"
+        }
+      ],
+      "words": {
+        "bakery": {
+          "fr": "boulangerie",
+          "ref": "voc.en.achats.bakery"
+        },
+        "busy": {
+          "fr": "occupé",
+          "ref": "voc.en.travail.busy"
+        },
+        "coffee": {
+          "fr": "café",
+          "ref": "voc.en.nourriture.coffee"
+        },
+        "cold": {
+          "fr": "froid",
+          "ref": "voc.en.meteo.cold"
+        },
+        "delicious": {
+          "fr": "délicieux",
+          "ref": "voc.en.nourriture.delicious"
+        },
+        "hot": {
+          "fr": "chaud",
+          "ref": "voc.en.meteo.hot"
+        },
+        "sandwich": {
+          "fr": "sandwich"
+        },
+        "tomorrow": {
+          "fr": "demain",
+          "ref": "voc.en.meteo.tomorrow"
+        },
+        "window": {
+          "fr": "fenêtre",
+          "ref": "voc.en.maison.window"
+        }
+      },
+      "questions": [
+        {
+          "q": "What does Rosie do?",
+          "fr": "Que fait Rosie ?",
+          "options": [
+            "She works in a bakery.",
+            "She works at a station.",
+            "She works in a park.",
+            "She works on a train."
+          ],
+          "proof": "Rosie works in a small bakery in Windsor."
+        },
+        {
+          "q": "What does Léo want?",
+          "fr": "Que veut Léo ?",
+          "options": [
+            "A sandwich and a coffee.",
+            "Tea and a cake.",
+            "Soup and bread.",
+            "Juice and an egg."
+          ],
+          "proof": "I want a sandwich and a coffee, please."
+        },
+        {
+          "q": "What kind of coffee does Léo choose?",
+          "fr": "Quel café Léo choisit-il ?",
+          "options": [
+            "Hot coffee.",
+            "Cold coffee.",
+            "Coffee with milk.",
+            "No coffee."
+          ],
+          "proof": "Hot, please."
+        },
+        {
+          "q": "Where does Léo sit?",
+          "fr": "Où Léo s’assoit-il ?",
+          "options": [
+            "Near the window.",
+            "Near the door.",
+            "In the garden.",
+            "At the counter."
+          ],
+          "proof": "Léo sits near the window."
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    },
+    {
+      "id": "hist.a2.en-train",
+      "level": "A2",
+      "title": "The train to Sherwood",
+      "titleFr": "Le train pour Sherwood",
+      "where": {
+        "fr": "Sherwood"
+      },
+      "ally": "dev",
+      "tags": [
+        "theme:transport"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "À la gare"
+          },
+          "text": "Léo is at the [station] early in the [morning]. He has a [ticket] to Sherwood. Dev is with him.",
+          "fr": "Léo est à la gare tôt le matin. Il a un billet pour Sherwood. Dev est avec lui."
+        },
+        {
+          "who": "dev",
+          "text": "Hurry up! The [train] leaves in five [minute]s.",
+          "fr": "Dépêche-toi ! Le train part dans cinq minutes.",
+          "mood": "surpris"
+        },
+        {
+          "who": "leo",
+          "text": "Don’t worry. We are not [late].",
+          "fr": "Ne t’inquiète pas. Nous ne sommes pas en retard.",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "Dans le train"
+          },
+          "text": "They find two seats by the [window]. Outside, there are green fields and small houses. Dev is [tired] and drinks his coffee.",
+          "fr": "Ils trouvent deux places près de la fenêtre. Dehors, il y a des champs verts et des petites maisons. Dev est fatigué et boit son café."
+        },
+        {
+          "who": "dev",
+          "text": "My family has a [house] near Sherwood. We can eat [dinner] there tonight.",
+          "fr": "Ma famille a une maison près de Sherwood. On peut y dîner ce soir.",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "That sounds great. Do I need to [bring] anything?",
+          "fr": "Ça a l’air super. Je dois apporter quelque chose ?",
+          "mood": "pensif"
+        },
+        {
+          "who": "dev",
+          "text": "Just yourself. My mother loves to [cook] for guests.",
+          "fr": "Juste toi. Ma mère adore cuisiner pour les invités.",
+          "mood": "content"
+        }
+      ],
+      "words": {
+        "bring": {
+          "fr": "apporter"
+        },
+        "cook": {
+          "fr": "cuisiner",
+          "ref": "voc.en.verbes.cook"
+        },
+        "dinner": {
+          "fr": "dîner",
+          "ref": "voc.en.nourriture.dinner"
+        },
+        "house": {
+          "fr": "maison",
+          "ref": "voc.en.maison.house"
+        },
+        "late": {
+          "fr": "en retard",
+          "ref": "voc.en.transports.late"
+        },
+        "minute": {
+          "fr": "minute",
+          "ref": "voc.en.nombres.minute"
+        },
+        "morning": {
+          "fr": "matin",
+          "ref": "voc.en.salutations.morning"
+        },
+        "station": {
+          "fr": "gare",
+          "ref": "voc.en.lieux.station"
+        },
+        "ticket": {
+          "fr": "billet",
+          "ref": "voc.en.transports.ticket"
+        },
+        "tired": {
+          "fr": "fatigué",
+          "ref": "voc.en.travail.tired"
+        },
+        "train": {
+          "fr": "train",
+          "ref": "voc.en.transports.train"
+        },
+        "window": {
+          "fr": "fenêtre",
+          "ref": "voc.en.maison.window"
+        }
+      },
+      "questions": [
+        {
+          "q": "When does the train leave?",
+          "fr": "Quand part le train ?",
+          "options": [
+            "In five minutes.",
+            "In one hour.",
+            "At noon.",
+            "Tomorrow."
+          ],
+          "proof": "The train leaves in five minutes."
+        },
+        {
+          "q": "Why does Dev say “Hurry up”?",
+          "fr": "Pourquoi Dev dit-il « Dépêche-toi » ?",
+          "options": [
+            "The train leaves soon.",
+            "He lost his ticket.",
+            "He is hungry.",
+            "He does not like trains."
+          ],
+          "proof": "The train leaves in five minutes."
+        },
+        {
+          "q": "What does Dev drink on the train?",
+          "fr": "Que boit Dev dans le train ?",
+          "options": [
+            "Coffee.",
+            "Tea.",
+            "Juice.",
+            "Water."
+          ],
+          "proof": "Dev is tired and drinks his coffee."
+        },
+        {
+          "q": "What does Dev’s mother like to do?",
+          "fr": "Qu’aime faire la mère de Dev ?",
+          "options": [
+            "Cook for guests.",
+            "Travel by train.",
+            "Work in a garden.",
+            "Read books."
+          ],
+          "proof": "My mother loves to cook for guests."
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    },
+    {
+      "id": "hist.a2.en-lost",
+      "level": "A2",
+      "title": "Lost in the city",
+      "titleFr": "Perdu en ville",
+      "where": {
+        "fr": "Londres"
+      },
+      "ally": "hamish",
+      "tags": [
+        "theme:lieux"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Une rue inconnue"
+          },
+          "text": "Léo is [lost]. He has no [map] and his [phone] is dead. He asks a man in the [street].",
+          "fr": "Léo est perdu. Il n’a pas de plan et son téléphone n’a plus de batterie. Il demande à un homme dans la rue."
+        },
+        {
+          "who": "leo",
+          "text": "Excuse me. Where is the [bus] [station]?",
+          "fr": "Excusez-moi. Où est la gare routière ?",
+          "mood": "pensif"
+        },
+        {
+          "who": "hamish",
+          "text": "Go [straight] and turn [left] at the [market].",
+          "fr": "Allez tout droit et tournez à gauche au marché.",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "Is it [far]? I don’t [understand] well.",
+          "fr": "C’est loin ? Je ne comprends pas bien.",
+          "mood": "pensif"
+        },
+        {
+          "who": "hamish",
+          "text": "No, it is [near]. Let me [help] you. I am going there too.",
+          "fr": "Non, c’est près. Laissez-moi vous aider. J’y vais aussi.",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "Arrivée"
+          },
+          "text": "They walk together past the [park]. At the corner, Hamish points to a big building on the [right].",
+          "fr": "Ils marchent ensemble devant le parc. Au coin, Hamish montre un grand bâtiment sur la droite."
+        },
+        {
+          "who": "leo",
+          "text": "Thank you so much! You are very [kind].",
+          "fr": "Merci beaucoup ! Vous êtes très gentil.",
+          "mood": "content"
+        }
+      ],
+      "words": {
+        "bus": {
+          "fr": "bus",
+          "ref": "voc.en.transports.bus"
+        },
+        "far": {
+          "fr": "loin",
+          "ref": "voc.en.lieux.far"
+        },
+        "help": {
+          "fr": "aider, aide",
+          "ref": "voc.en.verbes.help"
+        },
+        "kind": {
+          "fr": "gentil",
+          "ref": "voc.en.emotions.kind"
+        },
+        "left": {
+          "fr": "à gauche",
+          "ref": "voc.en.lieux.left"
+        },
+        "lost": {
+          "fr": "perdu",
+          "ref": "voc.en.lieux.lost"
+        },
+        "map": {
+          "fr": "plan, carte",
+          "ref": "voc.en.lieux.map"
+        },
+        "market": {
+          "fr": "marché",
+          "ref": "voc.en.lieux.market"
+        },
+        "near": {
+          "fr": "près",
+          "ref": "voc.en.lieux.near"
+        },
+        "park": {
+          "fr": "parc",
+          "ref": "voc.en.lieux.park"
+        },
+        "phone": {
+          "fr": "téléphone"
+        },
+        "right": {
+          "fr": "à droite",
+          "ref": "voc.en.lieux.right"
+        },
+        "station": {
+          "fr": "gare",
+          "ref": "voc.en.lieux.station"
+        },
+        "straight": {
+          "fr": "tout droit",
+          "ref": "voc.en.lieux.straight"
+        },
+        "street": {
+          "fr": "rue",
+          "ref": "voc.en.maison.street"
+        },
+        "understand": {
+          "fr": "comprendre",
+          "ref": "voc.en.verbes.understand"
+        }
+      },
+      "questions": [
+        {
+          "q": "What is Léo’s problem?",
+          "fr": "Quel est le problème de Léo ?",
+          "options": [
+            "He is lost.",
+            "He is hungry.",
+            "He is late for work.",
+            "He lost his ticket."
+          ],
+          "proof": "Léo is lost."
+        },
+        {
+          "q": "What does Léo look for?",
+          "fr": "Que cherche Léo ?",
+          "options": [
+            "The bus station.",
+            "The train station.",
+            "A bakery.",
+            "A park."
+          ],
+          "proof": "Where is the bus station?"
+        },
+        {
+          "q": "Where does he turn left?",
+          "fr": "Où doit-il tourner à gauche ?",
+          "options": [
+            "At the market.",
+            "At the park.",
+            "At the bus stop.",
+            "At the bank."
+          ],
+          "proof": "Go straight and turn left at the market."
+        },
+        {
+          "q": "What does Hamish do?",
+          "fr": "Que fait Hamish ?",
+          "options": [
+            "He walks with Léo.",
+            "He gives Léo a map.",
+            "He calls a taxi.",
+            "He goes home."
+          ],
+          "proof": "Let me help you."
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    },
+    {
+      "id": "hist.a2.en-weekend",
+      "level": "A2",
+      "title": "Weekend plans",
+      "titleFr": "Projets pour le week-end",
+      "where": {
+        "fr": "Londres"
+      },
+      "ally": "morwenna",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Un appel"
+          },
+          "text": "It is Friday [afternoon]. Morwenna calls Léo about the [weekend].",
+          "fr": "C’est vendredi après-midi. Morwenna appelle Léo au sujet du week-end."
+        },
+        {
+          "who": "morwenna",
+          "text": "Are you [free] on Saturday? I want to go for a [walk].",
+          "fr": "Tu es libre samedi ? Je voudrais aller faire une promenade.",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "Yes! What is the [weather] going to be like?",
+          "fr": "Oui ! Quel temps va-t-il faire ?",
+          "mood": "content"
+        },
+        {
+          "who": "morwenna",
+          "text": "It will be [sunny] in the morning, but there will be [rain] in the [evening].",
+          "fr": "Il fera beau le matin, mais il y aura de la pluie le soir.",
+          "mood": "pensif"
+        },
+        {
+          "who": "leo",
+          "text": "Then I will bring my [umbrella] and a [coat].",
+          "fr": "Alors j’apporterai mon parapluie et un manteau.",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "Le plan"
+          },
+          "text": "They make a [plan]: a walk by the river in the morning, then [lunch] at Morwenna’s house. On Sunday, Léo wants to [visit] Nan Peggy.",
+          "fr": "Ils font un plan : une promenade au bord de la rivière le matin, puis un déjeuner chez Morwenna. Dimanche, Léo veut rendre visite à Nan Peggy."
+        },
+        {
+          "who": "morwenna",
+          "text": "Perfect. I will [wait] for you at ten o’clock.",
+          "fr": "Parfait. Je t’attendrai à dix heures.",
+          "mood": "content"
+        }
+      ],
+      "words": {
+        "afternoon": {
+          "fr": "après-midi",
+          "ref": "voc.en.salutations.afternoon"
+        },
+        "coat": {
+          "fr": "manteau",
+          "ref": "voc.en.vetements.coat"
+        },
+        "evening": {
+          "fr": "soir",
+          "ref": "voc.en.salutations.evening"
+        },
+        "free": {
+          "fr": "libre",
+          "ref": "voc.en.administration.free"
+        },
+        "lunch": {
+          "fr": "déjeuner",
+          "ref": "voc.en.nourriture.lunch"
+        },
+        "plan": {
+          "fr": "projet, plan",
+          "ref": "voc.en.opinions.plan"
+        },
+        "rain": {
+          "fr": "pluie",
+          "ref": "voc.en.meteo.rain"
+        },
+        "sunny": {
+          "fr": "ensoleillé",
+          "ref": "voc.en.meteo.sunny"
+        },
+        "umbrella": {
+          "fr": "parapluie",
+          "ref": "voc.en.meteo.umbrella"
+        },
+        "visit": {
+          "fr": "rendre visite",
+          "ref": "voc.en.loisirs.visit"
+        },
+        "wait": {
+          "fr": "attendre",
+          "ref": "voc.en.verbes.wait"
+        },
+        "walk": {
+          "fr": "marcher, promenade",
+          "ref": "voc.en.verbes.walk"
+        },
+        "weather": {
+          "fr": "météo, temps",
+          "ref": "voc.en.meteo.weather"
+        },
+        "weekend": {
+          "fr": "week-end",
+          "ref": "voc.en.nombres.weekend"
+        }
+      },
+      "questions": [
+        {
+          "q": "When does Morwenna call?",
+          "fr": "Quand Morwenna appelle-t-elle ?",
+          "options": [
+            "On Friday afternoon.",
+            "On Saturday morning.",
+            "On Sunday evening.",
+            "On Monday."
+          ],
+          "proof": "It is Friday afternoon."
+        },
+        {
+          "q": "What will the weather be like in the morning?",
+          "fr": "Quel temps fera-t-il le matin ?",
+          "options": [
+            "Sunny.",
+            "Rainy.",
+            "Cold and windy.",
+            "Snowy."
+          ],
+          "proof": "It will be sunny in the morning"
+        },
+        {
+          "q": "What does Léo bring?",
+          "fr": "Qu’apporte Léo ?",
+          "options": [
+            "An umbrella and a coat.",
+            "A map and a phone.",
+            "Cake and tea.",
+            "Nothing."
+          ],
+          "proof": "I will bring my umbrella and a coat."
+        },
+        {
+          "q": "What does Léo want to do on Sunday?",
+          "fr": "Que veut faire Léo dimanche ?",
+          "options": [
+            "Visit Nan Peggy.",
+            "Go to the market.",
+            "Take a train.",
+            "Cook lunch."
+          ],
+          "proof": "On Sunday, Léo wants to visit Nan Peggy."
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { getTargetLang } from '../../engine/langs'
   import { t } from '../../i18n'
   import { tx } from '../../engine/langs'
   // L2 · Liste des histoires (lot 18) : niveau B1 (B2 et C1 à venir), état de chaque histoire.
@@ -14,7 +15,7 @@
 <section class="list">
   <SubHead title={t('histoires.titre')} subtitle={t('histoires.sous')} back="#/lire" />
   <!-- Audit UX/UI : le niveau une seule fois, les niveaux à venir en une ligne. -->
-  <p class="levels muted">{t('histoires.niveaux')}</p>
+  {#if getTargetLang() === 'ro'}<p class="levels muted">{t('histoires.niveaux')}</p>{/if}
   {#each STORIES as s (s.id)}
     {@const p = $progress?.[s.id]}
     {@const state = p?.doneAt ? 'lu' : p && (p.pos > 0 || p.touched.length) ? 'cours' : 'neuf'}
@@ -22,7 +23,7 @@
     <a class="story" class:cours={state === 'cours'} href={`#/lire/histoire/${s.id}`}>
       <span class="av"><img src={allySprite(s.ally)} alt="" width="40" height="43" /></span>
       <span class="col">
-        <span class="t" lang="ro">{s.title}</span>
+        <span class="t" lang={getTargetLang()}>{s.title}</span>
         <span class="muted s13">{s.titleFr}</span>
         <span class="muted s12">{t('histoires.lieuMots', { lieu: tx(s.where), n: wordCount(s) })}</span>
       </span>
