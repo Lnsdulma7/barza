@@ -21,9 +21,9 @@
 
 <style>
   .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-  .tile { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-height: 96px; padding: 10px; background: var(--surface); border: 1.5px solid var(--line); border-radius: 18px; color: var(--text); cursor: pointer; }
+  .tile { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-height: 96px; padding: 10px; background: var(--surface); border: 2px solid var(--line); border-radius: 18px; color: var(--text); cursor: pointer; transition: border-color .25s, background-color .25s; }
   .tile.last { grid-column: span 2; }
-  .tile.on { border-color: var(--accent-btn); background: color-mix(in srgb, var(--accent-btn) 8%, var(--surface)); }
+  .tile.on { border-color: var(--sq-line-on); background: var(--sq-card-on); }
   .tile:disabled { cursor: default; background: transparent; }
   .tile:disabled .fl { opacity: .6; }
   .tile:disabled b { color: var(--text-2); }
