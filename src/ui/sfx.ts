@@ -6,7 +6,7 @@ import { confetti, originOf } from './fx/confetti'
 import { CRIS_NOTES } from './cosmetiques'
 import { lookNow } from './look'
 import { BRAISE_VIBRATION, GLASS_PARTIALS, pairVoice, verreChantant, verreTrophee, type BraiseSound, type GlassVoice } from '../engine/press-fx'
-import { BASE_DECAY, BRASS_UNIT, type Propulsion, CRIS, HAPTICS, MOTIFS, VIBRATIONS, VIBRATION_CRI, clacks, masterGain, midiToHz, motifDuration, type SfxEvent, type Timbre } from '../engine/sfx-motifs'
+import { BASE_DECAY, BRASS_UNIT, CRIS, HAPTICS, MOTIFS, VIBRATIONS, VIBRATION_CRI, clacks, masterGain, midiToHz, motifDuration, type Motif, type Propulsion, type SfxEvent, type Timbre } from '../engine/sfx-motifs'
 
 export type { SfxEvent }
 export type { Haptic } from '../engine/sfx-motifs'
@@ -28,6 +28,7 @@ let ctx: AudioContext | undefined
 
 /** App en arrière-plan : le son (musiques de mini-jeux et de boss comprises) est suspendu, puis repris au retour. */
 let suspendedByUs = false
+const enArrierePlan = () => typeof document !== 'undefined' && document.visibilityState === 'hidden'
 if (typeof document !== 'undefined') {
   document.addEventListener('visibilitychange', () => {
     if (!ctx) return
@@ -56,7 +57,11 @@ function audio(): AudioContext | undefined {
     master.connect(comp)
     comp.connect(ctx.destination)
   }
-  if (ctx.state === 'suspended') void ctx.resume().catch(() => {})
+  if (ctx.state === 'suspended') {
+    // Jamais de son app cachée : il reprendra au retour.
+    if (enArrierePlan()) suspendedByUs = true
+    else void ctx.resume().catch(() => {})
+  }
   return ctx
 }
 
@@ -180,6 +185,20 @@ function tambour(c: AudioContext, out: AudioNode, midi: number, t: number, v: nu
   o.stop(t + len + 0.05)
 }
 
+/** Note glissée : un triangle dont la hauteur va d'une note à l'autre. */
+function glisse(c: AudioContext, out: AudioNode, t: number, len: number, de: number, a: number, v: number) {
+  const o = c.createOscillator()
+  const g = c.createGain()
+  o.type = 'triangle'
+  o.frequency.setValueAtTime(midiToHz(de), t)
+  o.frequency.exponentialRampToValueAtTime(midiToHz(a), t + len)
+  o.connect(g)
+  g.connect(out)
+  envelope(g, t, 0.008, v * 0.6, len)
+  o.start(t)
+  o.stop(t + len + 0.05)
+}
+
 const VOICES = { bois, tambal, cloche }
 
 /**
@@ -190,6 +209,7 @@ export async function unlockAudio(ms = 300): Promise<boolean> {
   const c = audio()
   if (!c) return false
   if (c.state !== 'running') {
+    if (enArrierePlan()) return false
     try {
       await Promise.race([c.resume(), new Promise((r) => setTimeout(r, ms))])
     } catch {
@@ -200,11 +220,17 @@ export async function unlockAudio(ms = 300): Promise<boolean> {
 }
 
 /** Joue le motif d'un événement, sans lire les réglages (page d'essai, tests). */
-export function playMotif(ev: SfxEvent, timbre: Timbre = current, sortie?: AudioNode): boolean {
+export function playMotif(ev: SfxEvent, timbre: Timbre = current): boolean {
+  if (!jouer(MOTIFS[ev], timbre)) return false
+  busyUntil = performance.now() + motifDuration(ev, timbre) * 1000
+  return true
+}
+
+/** Programme toutes les notes d'un motif, vers la sortie générale ou vers `sortie`. */
+function jouer(motif: Motif, timbre: Timbre, sortie?: AudioNode): boolean {
   const c = audio()
   if (!c || !master) return false
   const t = c.currentTime + 0.02
-  const motif = MOTIFS[ev]
   let out: AudioNode = sortie ?? master
   if (motif.gain && motif.gain !== 1) {
     const bus = c.createGain()
@@ -224,8 +250,8 @@ export function playMotif(ev: SfxEvent, timbre: Timbre = current, sortie?: Audio
   for (const [n, at, vel, len] of motif.drums ?? []) tambour(c, out, n, t + at, vel, len)
   for (const p of motif.propulsion ?? []) propulsion(c, out, t + p.at, p)
   for (const at of motif.papier ?? []) froissement(c, out, t + at)
+  for (const [at, len, de, a, vel] of motif.glisses ?? []) glisse(c, out, t + at, len, de, a, vel)
   for (const [at, f, v] of clacks(motif.rafales ?? [])) clack(c, out, t + at, v * 0.75, f)
-  busyUntil = performance.now() + motifDuration(ev, timbre) * 1000
   return true
 }
 
@@ -244,15 +270,20 @@ async function releaseSpeech(ev: SfxEvent): Promise<void> {
   await new Promise((r) => setTimeout(r, DUCK_RELEASE_MS))
 }
 
-/** Joue un motif qu'on peut interrompre : renvoie de quoi le faire taire (rien si le son est coupé). */
-export async function motifCoupable(ev: SfxEvent): Promise<() => void> {
+/** Joue un motif (celui d'un événement, ou un motif propre à une scène) qu'on peut interrompre : renvoie de quoi le faire taire. */
+export async function motifCoupable(son: SfxEvent | Motif): Promise<() => void> {
   const s = { ...DEFAULT_SETTINGS, ...(await db.settings.get('me')) }
   const c = audio()
   if (!s.sounds || !c || !master) return () => {}
   const bus = c.createGain()
   bus.connect(master)
   try {
-    playMotif(ev, current, bus)
+    if (typeof son === 'string') {
+      jouer(MOTIFS[son], current, bus)
+      busyUntil = performance.now() + motifDuration(son, current) * 1000
+    } else {
+      jouer(son, current, bus)
+    }
   } catch {
     // Audio indisponible : on reste silencieux.
   }
