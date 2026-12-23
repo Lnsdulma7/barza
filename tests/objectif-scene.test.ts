@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest'
 import paquet from '../src/assets/objectif/barza.json'
-import { cadreA, cheminA, imageA, lumiereA, MONTEE, T, vitesseA, type Segments } from '../src/ui/celebration/objectif/deroule'
+import { bulleA } from '../src/ui/celebration/objectif/scene'
+import { hasard } from '../src/ui/celebration/objectif/papier'
+import { borne, cadreA, doux, freine, pop, cheminA, imageA, lumiereA, MONTEE, T, vitesseA, type Segments } from '../src/ui/celebration/objectif/deroule'
 
 const segments = paquet.segments as unknown as Segments
 const total = paquet.tailles.length - 3 // trois nuages devant les images de Barza
@@ -57,5 +59,33 @@ describe('scène « Objectif atteint » : horloge', () => {
     expect(T.compteur).toBeLessThan(T.compteurFin)
     expect(T.compteurFin).toBeLessThan(T.objectif + 1)
     expect(T.objectif).toBeLessThan(T.gain)
+  })
+})
+
+describe('scène « Objectif atteint » : petites fonctions', () => {
+  it('borne, doux, freine et pop restent entre 0 et 1 aux extrémités', () => {
+    expect(borne(-3)).toBe(0)
+    expect(borne(7)).toBe(1)
+    for (const f of [doux, freine]) {
+      expect(f(0)).toBeCloseTo(0)
+      expect(f(1)).toBeCloseTo(1)
+      expect(f(-1)).toBeCloseTo(0)
+      expect(f(2)).toBeCloseTo(1)
+    }
+    expect(pop(0)).toBeCloseTo(0)
+  })
+
+  it('le hasard est stable et dans [0, 1[', () => {
+    for (let i = 0; i < 500; i++) {
+      const x = hasard(i)
+      expect(x).toBeGreaterThanOrEqual(0)
+      expect(x).toBeLessThan(1)
+      expect(hasard(i)).toBe(x)
+    }
+  })
+
+  it('la bulle est cachée avant T.bulle et pleine ensuite', () => {
+    expect(bulleA(T.bulle - 0.1).opacite).toBe(0)
+    expect(bulleA(T.bulle + 1).opacite).toBe(1)
   })
 })

@@ -27,7 +27,7 @@
 
   const fixe = reducedMotion()
   /** Netteté du canvas : au-delà, l'œil ne voit plus la différence et le téléphone chauffe. */
-  const NETTETE_MAX = 2.5
+  const NETTETE_MAX = 2
   /** Fin des confettis et des gerbes : la pose tient, seule la lumière bouge encore. */
   const CALME = T.bulle + 6
 
@@ -43,6 +43,9 @@
     return `opacity: ${k}; transform: translateY(${(1 - k) * 16}px)`
   }
   let boutonVisible = $derived(instant > T.bouton)
+  let bouton = $state<HTMLButtonElement>()
+  // Au clavier, le focus arrive sur « Continuer » dès qu'il apparaît.
+  $effect(() => { if (boutonVisible) bouton?.focus({ preventScroll: true }) })
 
   // Son et vibration au moment où l'étoile est dans sa main (animations réduites : dès l'ouverture, la pose est déjà là).
   let annonce = false
@@ -62,10 +65,11 @@
     let trame = 0
     let pellicule: Pellicule | undefined
     let demontee = false
+    let nuages: ImageBitmap[] = []
 
     async function lancer() {
       const blobs = await chargerImages(annuler.signal)
-      const nuages = await Promise.all(blobs.nuages.map((b) => createImageBitmap(b)))
+      nuages = await Promise.all(blobs.nuages.map((b) => createImageBitmap(b)))
       await document.fonts.load("800 26px 'Plus Jakarta Sans'").catch(() => undefined)
       if (demontee) return
       const p = (pellicule = new Pellicule(blobs.barza))
@@ -95,13 +99,21 @@
         return
       }
       let precedent = performance.now()
+      let derniereTrame = 0
       horloge = debut
       const tic = (maintenant: number) => {
         // Pas plus de 0,1 s à la fois : au retour d'une autre appli, la scène reprend où elle en était.
         horloge = (horloge ?? 0) + Math.min(0.1, (maintenant - precedent) / 1000)
         precedent = maintenant
-        for (let k = 0; k <= 8; k++) p.prevoir(imageA(SEGMENTS, horloge + k / FPS))
-        peindre(horloge)
+        for (let k = 0; k <= 8; k++) {
+          const i = imageA(SEGMENTS, horloge + k / FPS)
+          if (!p.image(i)) p.prevoir(i)
+        }
+        // Une fois la pose tenue, seule la lumière respire : 30 images par seconde suffisent.
+        if (horloge < CALME || maintenant - derniereTrame >= 33) {
+          peindre(horloge)
+          derniereTrame = maintenant
+        }
         trame = requestAnimationFrame(tic)
       }
       if (fixe) peindre(debut)
@@ -118,6 +130,7 @@
       annuler.abort()
       cancelAnimationFrame(trame)
       pellicule?.fermer()
+      nuages.forEach((n) => n.close())
     }
   })
 </script>
@@ -143,7 +156,7 @@
     <p class="gain" style={entree(T.gain)}><Leu size={22} /> {t('objectif.gain', { n: lei })}</p>
   </div>
   <div class="fin" style={entree(T.bouton)} class:cachee={!boutonVisible}>
-    <button class="btn block" onclick={(e) => { e.stopPropagation(); onclose() }}>{t('objectif.continuer')}</button>
+    <button class="btn block" bind:this={bouton} onclick={(e) => { e.stopPropagation(); onclose() }}>{t('objectif.continuer')}</button>
   </div>
 </div>
 
@@ -168,7 +181,7 @@
   h1 svg { position: absolute; left: calc(50% - var(--u) * .5); top: calc(100% - 1.5px); width: 30px; height: 17px; margin-left: -15px; overflow: visible; }
 
   .bilan { position: absolute; left: 16px; right: 16px; top: calc(var(--milieu) + var(--u) * 2.55); display: flex; flex-direction: column; align-items: center; text-align: center; }
-  .xp { font-size: clamp(52px, 8.8cqh, 76px); font-weight: 800; line-height: 1; letter-spacing: -.03em; font-variant-numeric: tabular-nums; color: #d95a0b; }
+  .xp { font-size: clamp(52px, 8.8cqh, 76px); font-weight: 800; line-height: 1; letter-spacing: -.03em; font-variant-numeric: tabular-nums; color: #b84508; }
   .xp small { font-size: .36em; letter-spacing: 0; margin-left: -.12em; color: #6a5444; }
   .bilan p { margin: 8px 0 0; font-size: 17px; font-weight: 600; line-height: 1.4; color: #6a5444; }
   .serie { white-space: nowrap; }
