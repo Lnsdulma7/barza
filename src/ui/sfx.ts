@@ -185,7 +185,25 @@ function tambour(c: AudioContext, out: AudioNode, midi: number, t: number, v: nu
   o.stop(t + len + 0.05)
 }
 
-/** Note glissée : un triangle dont la hauteur va d'une note à l'autre. */
+/** Souffle d'air : bruit dans un filtre dont la hauteur glisse ; il enfle puis retombe. */
+function souffle(c: AudioContext, out: AudioNode, t: number, len: number, de: number, a: number, v: number) {
+  const n = bruitBlanc(c)
+  n.loop = true
+  const bp = c.createBiquadFilter()
+  bp.type = 'bandpass'
+  bp.Q.value = 1.4
+  bp.frequency.setValueAtTime(de, t)
+  bp.frequency.exponentialRampToValueAtTime(a, t + len)
+  const g = c.createGain()
+  n.connect(bp)
+  bp.connect(g)
+  g.connect(out)
+  envelope(g, t, len * 0.45, v, len * 0.55)
+  n.start(t)
+  n.stop(t + len + 0.05)
+}
+
+/** Note glissée (sifflement, « pop », « boing ») : un triangle dont la hauteur va d'une note à l'autre. */
 function glisse(c: AudioContext, out: AudioNode, t: number, len: number, de: number, a: number, v: number) {
   const o = c.createOscillator()
   const g = c.createGain()
@@ -250,6 +268,7 @@ function jouer(motif: Motif, timbre: Timbre, sortie?: AudioNode): boolean {
   for (const [n, at, vel, len] of motif.drums ?? []) tambour(c, out, n, t + at, vel, len)
   for (const p of motif.propulsion ?? []) propulsion(c, out, t + p.at, p)
   for (const at of motif.papier ?? []) froissement(c, out, t + at)
+  for (const [at, len, de, a, vel] of motif.souffles ?? []) souffle(c, out, t + at, len, de, a, vel)
   for (const [at, len, de, a, vel] of motif.glisses ?? []) glisse(c, out, t + at, len, de, a, vel)
   for (const [at, f, v] of clacks(motif.rafales ?? [])) clack(c, out, t + at, v * 0.75, f)
   return true

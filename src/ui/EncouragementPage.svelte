@@ -83,7 +83,7 @@
     /** Fait taire les bruitages encore programmés quand on quitte la page. */
     const taire: (() => void)[] = []
 
-    async function bruiter(son: 'culbute' | 'detale') {
+    async function bruiter(son: 'culbute' | 'bulle' | 'bond' | 'detale') {
       const couper = await motifCoupable(son)
       if (fermee) couper()
       else taire.push(couper)
@@ -93,7 +93,9 @@
       ? [{ a: 0, jouer: () => feedback('encouragement') }]
       : [
           { a: 0, jouer: () => bruiter('culbute') },
+          { a: deroule.bulle - 0.08, jouer: () => bruiter('bulle') },
           { a: deroule.bulle - 0.05, jouer: () => feedback('encouragement') },
+          { a: deroule.bond, jouer: () => bruiter('bond') },
           { a: deroule.course, jouer: () => bruiter('detale') },
         ]
 

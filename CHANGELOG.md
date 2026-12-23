@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.190.0 — 2026-12-23
+## 0.191.0 — 2026-12-23
 
 Page « Le retour » animée (validée par Léo, liste A : mots seuls).
 
@@ -11,6 +11,14 @@ Page « Le retour » animée (validée par Léo, liste A : mots seuls).
 - Remplace l'ancienne scène du feu et les cinq plumes ; `scripts/film/paquet.py` sert aux deux scènes
 - Musique « Retrouvailles » (țambal, clochettes, flûte ; choisie par Léo parmi trois) calée sur la scène : sursaut quand il nous entend, accord de joie au demi-tour, phrase sur « Content de te revoir ! », arpèges sur la deuxième bulle, une note par mot, clochettes sur le bouton. Suit le réglage « Sons » et le toucher qui saute une étape
 - Tests `tests/retour.test.ts`, `cartesFaciles`
+
+## 0.190.0 — 2026-12-23
+
+Barza encourage : plus de bruitages (demande de Léo).
+
+- L'air qu'il déplace en roulant et un petit « ouille » à l'atterrissage, un « pop » quand sa bulle s'ouvre, un « boing » quand il bondit, un « fiou » quand il file
+- Le volume de la culbute et de la course est relevé, au niveau de « Claque et élan »
+- Toujours des sons générés en code ; l'interrupteur « Sons » les coupe tous, et fermer la page aussi (sauf « Claque et élan », très court, comme avant)
 
 ## 0.189.0 — 2026-12-23
 
