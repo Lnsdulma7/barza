@@ -1,12 +1,20 @@
 # Changelog
 
-## 0.173.0 — 2026-12-23
+## 0.175.0 — 2026-12-23
 
 Accueil : les étangs et la plage refaits avec le nouveau Barza (celui de la scène du feu), debout sur une patte, face à l'eau, ailes repliées.
 
 - **Quatre décors, de jour et de nuit** : étang d'automne (canard, feuille qui se pose sur la tête), étang sous la pluie (cygne), étang gelé (cygne qui se débat dans la glace) et plage (vague, crabe, coquillages), en boucle de 12 secondes
 - L'étang sous la pluie a maintenant sa version de nuit : il tourne avec le feu les nuits de printemps
 - Les anciens dessins SVG de ces scènes sont retirés ; toutes les scènes de l'accueil sont en calques WebP
+
+## 0.174.0 — 2026-12-23
+
+Quitter le test de niveau et le reprendre plus tard (parcours d'entrée, écrans 11 et 16).
+
+- La croix du test ouvre « Quitter le test ? » : « Continuer le test » ou « Quitter et reprendre plus tard » ; les réponses sont gardées (`profile.testEnPause`) et le test reprend à la première question sans réponse
+- Accueil : carte « Test de niveau en pause · Question n sur 12 · environ 3 min » avec « Reprendre le test », jusqu'à la fin du test
+- Un test déjà avancé au-delà du cœur garde son score à la sortie (comportement inchangé)
 
 ## 0.172.0 — 2026-12-23
 
