@@ -24,7 +24,7 @@ export default defineConfig({
       strategies: 'injectManifest',
       srcDir: 'src',
       filename: 'sw.ts',
-      includeAssets: ['icons/favicon-64.png', 'icons/apple-touch-icon.png', 'icons/badge-96.png'],
+      includeAssets: ['icons/favicon-64-v2.png', 'icons/apple-touch-icon-v2.png', 'icons/badge-96.png'],
       manifest: {
         name: 'Barza — roumain de Moldavie',
         short_name: 'Barza',
@@ -37,9 +37,9 @@ export default defineConfig({
         background_color: '#17120F',
         theme_color: '#17120F',
         icons: [
-          { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png' },
-          { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' },
-          { src: 'icons/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+          { src: 'icons/icon-192-v2.png', sizes: '192x192', type: 'image/png' },
+          { src: 'icons/icon-512-v2.png', sizes: '512x512', type: 'image/png' },
+          { src: 'icons/icon-maskable-512-v2.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
         ],
       },
       injectManifest: {

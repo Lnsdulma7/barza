@@ -200,16 +200,16 @@ export async function unlockAudio(ms = 300): Promise<boolean> {
 }
 
 /** Joue le motif d'un événement, sans lire les réglages (page d'essai, tests). */
-export function playMotif(ev: SfxEvent, timbre: Timbre = current): boolean {
+export function playMotif(ev: SfxEvent, timbre: Timbre = current, sortie?: AudioNode): boolean {
   const c = audio()
   if (!c || !master) return false
   const t = c.currentTime + 0.02
   const motif = MOTIFS[ev]
-  let out: AudioNode = master
+  let out: AudioNode = sortie ?? master
   if (motif.gain && motif.gain !== 1) {
     const bus = c.createGain()
     bus.gain.value = motif.gain
-    bus.connect(master)
+    bus.connect(out)
     out = bus
   }
   for (const [n, at, vel, len = 1] of motif.notes) {
@@ -222,6 +222,7 @@ export function playMotif(ev: SfxEvent, timbre: Timbre = current): boolean {
   for (const [n, at, vel, len = 1] of motif.tambal ?? []) tambal(c, out, midiToHz(n), t + at, vel, len)
   for (const [n, at, vel, len = 1] of motif.brass ?? []) cuivre(c, out, midiToHz(n), t + at, vel, len)
   for (const [n, at, vel, len] of motif.drums ?? []) tambour(c, out, n, t + at, vel, len)
+  for (const at of motif.papier ?? []) froissement(c, out, t + at)
   for (const [at, f, v] of clacks(motif.rafales ?? [])) clack(c, out, t + at, v * 0.75, f)
   busyUntil = performance.now() + motifDuration(ev, timbre) * 1000
   return true
@@ -240,6 +241,21 @@ async function releaseSpeech(ev: SfxEvent): Promise<void> {
   if (!sp.speaking && !sp.pending) return
   sp.cancel()
   await new Promise((r) => setTimeout(r, DUCK_RELEASE_MS))
+}
+
+/** Joue un motif qu'on peut interrompre : renvoie de quoi le faire taire (rien si le son est coupé). */
+export async function motifCoupable(ev: SfxEvent): Promise<() => void> {
+  const s = { ...DEFAULT_SETTINGS, ...(await db.settings.get('me')) }
+  const c = audio()
+  if (!s.sounds || !c || !master) return () => {}
+  const bus = c.createGain()
+  bus.connect(master)
+  try {
+    playMotif(ev, current, bus)
+  } catch {
+    // Audio indisponible : on reste silencieux.
+  }
+  return () => bus.gain.setTargetAtTime(0, c.currentTime, 0.04)
 }
 
 /** Retour d'un événement : son et vibration, chacun selon son interrupteur. */
@@ -266,15 +282,38 @@ export async function feedback(ev: SfxEvent): Promise<void> {
 }
 
 let noiseBuf: AudioBuffer | undefined
-/** Un claquement de bec : bruit très court filtré, plus un petit « toc » boisé. */
-function clack(c: AudioContext, out: AudioNode, t: number, v: number, f: number) {
+/** Une source de bruit blanc (tampon partagé). */
+function bruitBlanc(c: AudioContext): AudioBufferSourceNode {
   if (!noiseBuf) {
-    noiseBuf = c.createBuffer(1, Math.floor(c.sampleRate * 0.1), c.sampleRate)
+    noiseBuf = c.createBuffer(1, Math.floor(c.sampleRate * 0.2), c.sampleRate)
     const d = noiseBuf.getChannelData(0)
     for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1
   }
   const n = c.createBufferSource()
   n.buffer = noiseBuf
+  return n
+}
+
+/** Un pli de papier : bruit filtré qui s'assourdit en un dixième de seconde. */
+function froissement(c: AudioContext, out: AudioNode, t: number) {
+  const n = bruitBlanc(c)
+  const bp = c.createBiquadFilter()
+  bp.type = 'bandpass'
+  bp.Q.value = 1.2
+  bp.frequency.setValueAtTime(3200, t)
+  bp.frequency.exponentialRampToValueAtTime(1800, t + 0.12)
+  const g = c.createGain()
+  n.connect(bp)
+  bp.connect(g)
+  g.connect(out)
+  envelope(g, t, 0.02, 0.1, 0.12)
+  n.start(t)
+  n.stop(t + 0.17)
+}
+
+/** Un claquement de bec : bruit très court filtré, plus un petit « toc » boisé. */
+function clack(c: AudioContext, out: AudioNode, t: number, v: number, f: number) {
+  const n = bruitBlanc(c)
   const bp = c.createBiquadFilter()
   bp.type = 'bandpass'
   bp.frequency.value = f
