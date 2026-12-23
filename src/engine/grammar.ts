@@ -10,14 +10,24 @@ import { Rating } from './skills'
 import { lazyFields, lazyObject, msg } from '../i18n/lazy'
 
 /** Thèmes de grammaire, dans l'ordre d'affichage. La clé est le 2e segment de l'ID (`gram.<thème>.<slug>`). */
-export const GRAM_THEMES: { id: string; title: string; summary: string; topics: string }[] = (['noms', 'cas', 'pronoms', 'adjectifs', 'nombres', 'syntaxe'] as const).map((id) =>
+export const GRAM_THEMES: { id: string; title: string; summary: string; topics: string }[] = (['noms', 'cas', 'pronoms', 'adjectifs', 'nombres', 'syntaxe', 'enbase', 'entemps', 'enconditions', 'enstructures', 'envoix'] as const).map((id) =>
   lazyFields({ id }, { title: () => msg(`grammaireMoteur.themes.${id}.title`), summary: () => msg(`grammaireMoteur.themes.${id}.summary`), topics: () => msg(`grammaireMoteur.themes.${id}.topics`) }),
 )
 
 export const MASTERY_RATIO = 0.8
 
+/** Thème des leçons d'anglais (`gram.en.<slug>`) : l'anglais n'a pas les thèmes du roumain, ses leçons sont regroupées ici. */
+const EN_THEMES: Record<string, string[]> = {
+  enbase: ['to-be-present', 'have-present', 'there-is', 'can', 'like-want', 'where-is', 'weather-it', 'telling-time', 'by-transport', 'adjectives-place', 'have-to', 'could-requests', 'because-so'],
+  entemps: ['present-continuous', 'past-simple', 'past-continuous', 'going-to', 'present-perfect-for-since', 'simple-past-vs-perfect', 'present-perfect-experience', 'future-perfect', 'used-to', 'future-past'],
+  enconditions: ['first-conditional', 'second-conditional', 'third-conditional', 'mixed-conditionals', 'unless-provided', 'wish-if-only', 'subjunctive'],
+  envoix: ['passive-culture', 'passive-simple', 'passive-reporting', 'reported-speech', 'causative-verbs', 'causative-have', 'participle-clauses', 'modal-perfect', 'phrasal-verbs'],
+}
+
 export function themeOfLesson(id: string): string {
-  return id.split('.')[1] ?? 'divers'
+  const [, theme, slug] = id.split('.')
+  if (theme === 'en') return Object.entries(EN_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'enstructures'
+  return theme ?? 'divers'
 }
 
 export function themeTitle(id: string): string {

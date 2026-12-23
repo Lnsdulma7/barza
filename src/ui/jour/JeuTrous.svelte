@@ -1,10 +1,11 @@
 <script lang="ts">
+  import { getTargetLang } from '../../engine/langs'
   import { t } from '../../i18n'
   import { allyShort } from '../../i18n/helpers'
   // Jeu du début de session, version « Rejouer la scène » (maquette B de la planche, validée par Léo) :
   // la conversation d'une scène d'un autre jour revient, il choisit le mot qui manque. Les alliés réagissent.
   // Mots déjà vus seulement ; pas de cœur, pas de chrono. Erreurs comptées par mot (jeuNote).
-  import { onDestroy } from 'svelte'
+  import { onDestroy, onMount } from 'svelte'
   import type { TrousRound } from '../../engine/jeu'
   import { verdictTitle, type Title } from '../../engine/praise'
   import { recordJourAnswer } from '../../db/jour-data'
@@ -13,27 +14,33 @@
   import { answerFeedback } from '../sfx'
   import Cigogne from '../Cigogne.svelte'
   import Stepper from './Stepper.svelte'
+  import type { TrousProgress } from './reprise'
   import { useMiniMusic } from '../miniMusic'
   import { eclatPourTon } from '../../engine/verdict-fx'
   import { eclatVerdict } from '../fx/verdict'
 
-  let { rounds, onend, onquit }: {
+  let { rounds, resume, onsave, onend, onquit }: {
     rounds: TrousRound[]
+    resume?: TrousProgress
+    onsave?: (p: TrousProgress) => void
     onend: (r: { misses: Record<string, number>; total: number; firstTry: number }) => void
     onquit: () => void
   } = $props()
   useMiniMusic('hop')
 
 
-  let i = $state(0)
-  let wrong = $state<number[]>([])
+  // svelte-ignore state_referenced_locally
+  const from = resume
+  let i = $state(from?.i ?? 0)
+  let wrong = $state<number[]>([...(from?.wrong ?? [])])
   let solved = $state(false)
   let title = $state<Title | undefined>(undefined)
-  let combo = 0
-  const misses: Record<string, number> = {}
-  let firstTry = 0
+  let combo = from?.combo ?? 0
+  const misses: Record<string, number> = { ...from?.misses }
+  let firstTry = from?.firstTry ?? 0
   /** Réplique déjà jouées, gardées au-dessus : ça fait une conversation. */
-  let past = $state<{ r: TrousRound }[]>([])
+  // svelte-ignore state_referenced_locally
+  let past = $state<{ r: TrousRound }[]>(rounds.slice(0, from?.i ?? 0).map((r) => ({ r })))
   let chat = $state<HTMLElement | undefined>(undefined)
   let r = $derived(rounds[i])
 
@@ -45,6 +52,12 @@
     else speakTarget(full(x))
   }
 
+  /** Une réplique résolue reprend à la suivante. */
+  function save() {
+    onsave?.({ i: solved ? i + 1 : i, wrong: solved ? [] : [...wrong], misses: { ...misses }, firstTry, combo })
+  }
+  onMount(() => { if (i >= rounds.length) onend({ misses, total: rounds.length, firstTry }) })
+
   async function pick(k: number) {
     if (!r || solved || wrong.includes(k)) return
     const ok = k === r.answerIndex
@@ -54,12 +67,14 @@
       if (!wrong.length) firstTry++
       title = verdictTitle('juste', combo)
       solved = true
+      save()
       answerFeedback('juste', title.tone)
       say(r)
     } else {
       wrong = [...wrong, k]
       misses[r.itemId] = (misses[r.itemId] ?? 0) + 1
       combo = 0
+      save()
       answerFeedback('presque')
     }
   }
@@ -97,7 +112,7 @@
     {:else}
       <div class="choices" role="group" aria-label={t('jeuTrous.propositions')}>
         {#each r.choices as c, k}
-          <button class="choice" lang="ro" class:ko={wrong.includes(k)} disabled={wrong.includes(k)} onclick={() => pick(k)}>{c}</button>
+          <button class="choice" lang={getTargetLang()} class:ko={wrong.includes(k)} disabled={wrong.includes(k)} onclick={() => pick(k)}>{c}</button>
         {/each}
         {#if wrong.length}<p class="hint small13 muted" role="status">{t('jeuTrous.presque')}</p>{/if}
       </div>
@@ -116,7 +131,7 @@
         <span>{t('jeuTrous.barza')}</span>
       {/if}
     </div>
-    <div class="bubble" lang="ro">
+    <div class="bubble" lang={getTargetLang()}>
       {#if x.mode === 'phrase'}
         {x.before}<span class="hole" class:filled={done || (x === r && solved)}>{done || (x === r && solved) ? x.answer : ' '}</span>{x.after}
       {:else}

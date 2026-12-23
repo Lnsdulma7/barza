@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { getTargetLang } from '../../engine/langs'
   // Session du jour (v0.26, demande de Léo du 2026-12-16 ; Storklang v3 : 6 temps une fois « Parler » ajouté) : jeu de révision sur les mots dus
   // (« Rejouer la scène » ou « La vendange », en alternance ; remplace l'échauffement) → scène écoutée sans texte puis lue →
   // comprendre (3 questions sur la scène) → 9 exercices variés sur les 5 mots du jour → cartes retournées (mots du jour + mots ratés au jeu) → bilan.
@@ -28,6 +29,9 @@
   import Stepper from './Stepper.svelte'
   import { startApprendre } from './apprendre'
   import { startJour } from './jourSince'
+  import { clearJour, readJour, saveJour, type ExercicesProgress, type ParlerProgress, type TrousProgress, type VendangeProgress } from './reprise'
+  import { loadReviewContext } from '../../db/review-data'
+  import type { SessionState } from '../../engine/queue'
   import { t } from '../../i18n'
 
   type Phase = 'chargement' | 'jeu' | 'ecoute' | 'scene' | 'comprendre' | 'exercices' | 'parler' | 'cartes' | 'bilan'
@@ -49,9 +53,8 @@
   let silentMode = $state(false)
   /** Mots dont l'exercice d'écoute a été passé : ils n'avancent pas dans la mémorisation (la carte revient plus tard). */
   let skippedWords = $state<string[]>([])
-  const since = new Date()
-  startJour(since)
-  const t0 = Date.now()
+  let since = $state(new Date())
+  let t0 = Date.now()
   /** Jeu du début : mots joués, réussis du premier coup, et mots ratés (2 erreurs ou plus, repris dans les cartes). */
   let jeu = $state<{ failed: string[]; total: number; firstTry: number }>({ failed: [], total: 0, firstTry: 0 })
   /** Cartes retournées de la fin (ids de cartes ratées). */
@@ -63,7 +66,69 @@
   let ex = $state<{ missed: Set<string>; right: number; total: number }>({ missed: new Set(), right: 0, total: 0 })
   let cheer = $state(false)
 
+  /** Avancement du temps en cours, donné par le composant affiché : `phase` évite de le rendre au temps suivant. */
+  type Step = ExercicesProgress | TrousProgress | VendangeProgress | ParlerProgress | SessionState
+  let step = $state.raw<{ phase: Phase; data: Step } | undefined>(undefined)
+  const resume = <T extends Step>() => (step?.phase === phase ? (step.data as T) : undefined)
+  const keep = (data: Step) => { step = { phase, data } }
+
+  interface Snapshot {
+    phase: Phase; step?: { phase: Phase; data: Step }; since: string; elapsed: number
+    plan: JourPlan; exercises: JourEx[]; comprehension: JourEx[]; speakLines: SceneLine[]
+    jeuKind: JeuKind; trousRounds: TrousRound[]; vendangeRounds: VendangeRound[]; cartesIds: string[]
+    jeu: typeof jeu; warm: typeof warm; spoken: number; skippedWords: string[]; refused: boolean; noSpeak: boolean
+    savedAt: string; elsewhere: string[]
+    compr: { missed: string[]; right: number; total: number }; ex: { missed: string[]; right: number; total: number }
+  }
+
+  /** « Je ne peux pas écouter » dit pendant la session (le réglage silencieux, lui, est relu à chaque reprise). */
+  let refused = false
+  /** Cartes notées ailleurs (Réviser) pendant que la session était quittée : on ne les note pas une seconde fois. */
+  let elsewhere: string[] = []
+  /** Session finie : plus rien à garder, même si un dernier changement d'état arrive avant le bilan. */
+  let done = false
+
+  // Chaque réponse et chaque changement de temps sont gardés : quitter la session ne la fait pas recommencer.
+  $effect(() => {
+    if (done || phase === 'chargement' || phase === 'bilan' || !plan) return
+    // Daté du début de la session : commencée avant minuit, elle ne remplace pas celle du lendemain.
+    saveJour<Snapshot>({
+      savedAt: new Date().toISOString(), elsewhere,
+      phase, step, since: since.toISOString(), elapsed: Date.now() - t0,
+      plan, exercises, comprehension, speakLines, jeuKind, trousRounds, vendangeRounds, cartesIds,
+      jeu, warm, spoken, skippedWords, refused, noSpeak,
+      compr: { ...compr, missed: [...compr.missed] }, ex: { ...ex, missed: [...ex.missed] },
+    }, since)
+  })
+
+  async function restore(s: Snapshot) {
+    const ctx = await loadReviewContext()
+    items = ctx.items
+    retention = ctx.settings.retention
+    silentMode = ctx.settings.silent === true
+    refused = s.refused
+    noListen = refused || silentMode
+    noSpeak = s.noSpeak
+    ;({ plan, exercises, comprehension, speakLines, jeuKind, trousRounds, vendangeRounds, cartesIds, jeu, warm, spoken, skippedWords, step } = s)
+    compr = { ...s.compr, missed: new Set(s.compr.missed) }
+    ex = { ...s.ex, missed: new Set(s.ex.missed) }
+    since = new Date(s.since)
+    startJour(since)
+    t0 = Date.now() - s.elapsed
+    const savedAt = new Date(s.savedAt).getTime()
+    const reviewed = new Set(ctx.cards.filter((c) => c.lastReview && c.lastReview.getTime() > savedAt).map((c) => c.id))
+    elsewhere = [...s.elsewhere, ...reviewed]
+    plan = { ...s.plan, due: s.plan.due.filter((c) => !reviewed.has(c.id)) }
+    cartesIds = s.cartesIds.filter((id) => !reviewed.has(id))
+    phase = s.phase
+    // Mode silencieux activé entre-temps : « Parler » est passé.
+    if (phase === 'parler' && silentMode) await endParler(0)
+  }
+
   onMount(async () => {
+    const saved = readJour<Snapshot>()
+    if (saved) return restore(saved)
+    startJour(since)
     const { ctx, plan: p, budget } = await loadJour(true)
     plan = p
     items = ctx.items
@@ -105,7 +170,7 @@
   function afterExercises(): Phase {
     // Un mot dont l'écoute a été passée n'avance pas (sa carte revient plus tard), sauf s'il a été raté dans un autre exercice.
     const ids = [...(plan?.fresh.filter((id) => !skippedWords.includes(id) || ex.missed.has(id)) ?? []), ...jeu.failed].map((id) => cardId(id, 'rec'))
-    cartesIds = [...new Set(ids)]
+    cartesIds = [...new Set(ids)].filter((id) => !elsewhere.includes(id))
     return cartesIds.length ? 'cartes' : 'bilan'
   }
 
@@ -128,12 +193,12 @@
 
   async function finish(r0: { missed: Set<string>; right: number; total: number; skipped: Set<string> }) {
     skippedWords = [...r0.skipped]
-    if (r0.skipped.size) noListen = true
+    if (r0.skipped.size && !silentMode) refused = noListen = true
     const r = { missed: new Set([...compr.missed, ...r0.missed]), right: compr.right + r0.right, total: compr.total + r0.total }
     ex = r
     if (plan) {
       // Les mots ratés entrent tout de suite en « Encore » ; les autres sont notés par les cartes de la fin.
-      await gradeFresh(plan.fresh.filter((id) => r.missed.has(id)), r.missed, retention)
+      await gradeFresh(plan.fresh.filter((id) => r.missed.has(id) && !elsewhere.includes(cardId(id, 'rec'))), r.missed, retention)
       if (plan.scene) await markSceneDone(plan.scene.id)
     }
     phase = speakLines.length && !noSpeak && !silentMode ? 'parler' : afterExercises()
@@ -144,6 +209,8 @@
   }
 
   async function toBilan() {
+    done = true
+    clearJour()
     await bumpChemin('jour')
     phase = 'bilan'
     feedback('fin')
@@ -162,21 +229,21 @@
 {#if phase === 'chargement'}
   <p class="muted center">{t('sessionJour.preparation')}</p>
 {:else if phase === 'jeu' && jeuKind === 'vendange'}
-  <JeuVendange rounds={vendangeRounds} onend={endJeu} onquit={quit} />
+  <JeuVendange rounds={vendangeRounds} resume={resume<VendangeProgress>()} onsave={keep} onend={endJeu} onquit={quit} />
 {:else if phase === 'jeu'}
-  <JeuTrous rounds={trousRounds} onend={endJeu} onquit={quit} />
+  <JeuTrous rounds={trousRounds} resume={resume<TrousProgress>()} onsave={keep} onend={endJeu} onquit={quit} />
 {:else if phase === 'scene' && plan?.scene}
   <Scene scene={plan.scene} fresh={plan.fresh} {items} onnext={() => (phase = comprehension.length ? 'comprendre' : 'exercices')} onquit={quit} />
 {:else if phase === 'ecoute' && plan?.scene}
-  <Ecouter scene={plan.scene} silent={noListen} onnext={() => (phase = 'scene')} onskip={() => { noListen = true; phase = 'scene' }} onquit={quit} />
+  <Ecouter scene={plan.scene} silent={noListen} onnext={() => (phase = 'scene')} onskip={() => { refused = noListen = true; phase = 'scene' }} onquit={quit} />
 {:else if phase === 'comprendre'}
-  <Exercices exercises={comprehension} {items} temps={2} scene={plan?.scene} onend={endCompr} onquit={quit} />
+  <Exercices exercises={comprehension} resume={resume<ExercicesProgress>()} onsave={keep} {items} temps={2} scene={plan?.scene} onend={endCompr} onquit={quit} />
 {:else if phase === 'exercices'}
-  <Exercices {exercises} {items} silent={noListen} onend={finish} onquit={quit} />
+  <Exercices {exercises} {items} resume={resume<ExercicesProgress>()} onsave={keep} silent={noListen} onend={finish} onquit={quit} />
 {:else if phase === 'parler'}
-  <Parler lines={speakLines} onend={(r) => endParler(r.said)} onskip={(r) => { noSpeak = true; endParler(r.said) }} onquit={quit} />
+  <Parler lines={speakLines} resume={resume<ParlerProgress>()} onsave={keep} onend={(r) => endParler(r.said)} onskip={(r) => { noSpeak = true; endParler(r.said) }} onquit={quit} />
 {:else if phase === 'cartes'}
-  <Session jour={{ ids: cartesIds, onend: (r) => { warm = r; toBilan() }, onquit: quit }} />
+  <Session jour={{ ids: cartesIds, resume: resume<SessionState>(), onsave: keep, onend: (r) => { warm = r; toBilan() }, onquit: quit }} />
 {:else if phase === 'bilan'}
   <!-- S6 · Bilan -->
   <section class="end">
@@ -184,7 +251,7 @@
     <div class="end-head">
       <Cigogne humeur={good >= 0.7 ? 'fiere' : 'encourage'} taille={96} />
       <div class="end-title">
-        <span lang="ro" class="ocre bold s14">{t(good >= 0.7 ? 'sessionJour.bravo' : 'sessionJour.bine', { nom: t('profil.nom') })}</span>
+        <span lang={getTargetLang()} class="ocre bold s14">{t(good >= 0.7 ? 'sessionJour.bravo' : 'sessionJour.bine', { nom: t('profil.nom') })}</span>
         <h1>{t('sessionJour.titre')}</h1>
         <span class="muted s13">{t('sessionJour.resume', { minutes, n: firstTries, total: tot })}</span>
       </div>
@@ -203,7 +270,7 @@
     {#if toRework.length}
       <div class="card col">
         <span class="bold">{t('sessionJour.aRetravailler', { n: toRework.length })}</span>
-        <span lang="ro" class="muted s12">{toRework.join(' · ')}</span>
+        <span lang={getTargetLang()} class="muted s12">{toRework.join(' · ')}</span>
         <span class="muted s12">{t('sessionJour.reviennent')}</span>
       </div>
     {/if}

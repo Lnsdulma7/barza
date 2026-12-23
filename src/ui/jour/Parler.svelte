@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { getTargetLang } from '../../engine/langs'
   // Temps 5 de la session du jour, « Parler » (Storklang v3, maquette validée) : 2 répliques de la scène. Pour chacune : écouter le
   // modèle, s'enregistrer (micro local), réécouter sa voix, s'évaluer. Aucune note automatique, ni XP ni mémorisation ; la voix reste
   // en mémoire le temps de la phrase et n'est jamais gardée. « Je ne peux pas parler » passe tout le temps sans perte (onskip).
@@ -10,17 +11,20 @@
   import { canSpeak, stopSpeech } from '../speech'
   import { canRecord, micError, playBlob, startRecording, type MicError } from '../lire/recorder'
   import Stepper from './Stepper.svelte'
+  import type { ParlerProgress } from './reprise'
 
-  let { lines, onend, onskip, onquit }: { lines: SceneLine[]; onend: (r: { said: number }) => void; onskip: (r: { said: number }) => void; onquit: () => void } = $props()
+  let { lines, resume, onsave, onend, onskip, onquit }: { lines: SceneLine[]; resume?: ParlerProgress; onsave?: (p: ParlerProgress) => void; onend: (r: { said: number }) => void; onskip: (r: { said: number }) => void; onquit: () => void } = $props()
 
-  let i = $state(0)
+  // svelte-ignore state_referenced_locally
+  let i = $state(resume?.i ?? 0)
   let phase = $state<'ecoute' | 'rec' | 'eval'>('ecoute')
   let take = $state<Blob | null>(null)
   let live = $state<number[]>([])
   let elapsed = $state(0)
   let playing = $state<'model' | 'me' | null>(null)
   let mic = $state<MicError | 'nostart' | null>(canRecord() ? null : 'absent')
-  let said = 0
+  // svelte-ignore state_referenced_locally
+  let said = resume?.said ?? 0
   let starting = $state(false)
   let destroyed = false
   let run = 0
@@ -94,6 +98,7 @@
     i++
     take = null
     phase = 'ecoute'
+    onsave?.({ i, said })
   }
   function leave(f: () => void) {
     halt()
@@ -112,7 +117,7 @@
 
   <div class="line">
     <div class="who"><img src={allySprite(line.who, playing === 'model' ? 'parle' : 'content')} alt="" width="48" height="52" /></div>
-    <div class="bubble"><p lang="ro">{plainLine(line.ro)}</p><span class="fr">{line.fr}</span></div>
+    <div class="bubble"><p lang={getTargetLang()}>{plainLine(line.ro)}</p><span class="fr">{line.fr}</span></div>
   </div>
 
   {#if canSpeak() && phase !== 'rec' && !starting}

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { getTargetLang } from '../../engine/langs'
   // Temps 2a de la session du jour (Storklang v3, maquette validée) : la scène écoutée SANS texte, puis « Afficher le texte »
   // mène à la lecture (Scene.svelte). « Je ne peux pas écouter » passe directement à la lecture et le signale (onskip).
   import { onDestroy, onMount } from 'svelte'
@@ -49,7 +50,7 @@
 <section class="ecoute">
   <Stepper phase={1} onquit={() => leave(onquit)} />
   <div class="head">
-    <h1 lang="ro">{scene.title}</h1>
+    <h1 lang={getTargetLang()}>{scene.title}</h1>
     <span class="muted s13">{t('ecouterScene.indice', { lieu: tx(scene.where) })}</span>
   </div>
 

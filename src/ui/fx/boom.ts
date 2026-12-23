@@ -115,12 +115,12 @@ export function boomRays(at: At, len = 170, life = 44, n = 12, col: readonly [st
   run()
 }
 
-/** Éclair blanc doux centré sur le point. */
-export function boomFlash(at: At, a = 0.9, ms = 380) {
+/** Éclair blanc doux centré sur le point. `radius` (px) le garde local ; sans lui, il couvre une grande part de l'écran. */
+export function boomFlash(at: At, a = 0.9, ms = 380, radius?: number) {
   if (reducedMotion()) return
   const f = document.createElement('div')
   f.setAttribute('aria-hidden', 'true')
-  f.style.cssText = `position:fixed;inset:0;pointer-events:none;z-index:9989;background:radial-gradient(circle at ${at.x}px ${at.y}px,rgba(255,250,220,${a}) 0,rgba(255,250,220,${a * 0.45}) 22%,transparent 62%)`
+  f.style.cssText = `position:fixed;inset:0;pointer-events:none;z-index:9989;background:radial-gradient(circle at ${at.x}px ${at.y}px,rgba(255,250,220,${a}) 0,rgba(255,250,220,${a * 0.45}) ${radius ? radius * 0.4 + 'px' : '22%'},transparent ${radius ? radius + 'px' : '62%'})`
   document.body.appendChild(f)
   f.animate([{ opacity: 1 }, { opacity: 0 }], { duration: ms, easing: 'ease-out' }).finished.then(() => f.remove(), () => f.remove())
 }
@@ -152,14 +152,15 @@ export function centerOf(el: Element): At {
   return { x: r.left + r.width / 2, y: r.top + r.height / 2 }
 }
 
-/** Supernova d'une paire : éclair, onde, rayons, gerbe de la couleur k, petit tremblement. */
-export function supernova(at: At, k: number, shakeEl?: Element | null) {
-  boomFlash(at, 0.95, 380)
-  boomRing(at, 150)
-  boomRing(at, 90, 26, ORI[k % ORI.length])
-  boomRays(at, 170, 40, 12, ORI[k % ORI.length])
-  boomBurst(at, { n: 46, sp: 7 })
-  boomShake(shakeEl, 4)
+/**
+ * Supernova d'une paire : éclair local, onde, rayons courts et gerbe de la couleur k. Allégée le 2026-12-23 (demande de Léo :
+ * les autres mots doivent rester lisibles et touchables pendant l'effet), donc sans éclair plein écran ni tremblement.
+ */
+export function supernova(at: At, k: number) {
+  boomFlash(at, 0.5, 220, 110)
+  boomRing(at, 80, 24, ORI[k % ORI.length])
+  boomRays(at, 80, 22, 10, ORI[k % ORI.length])
+  boomBurst(at, { n: 20, sp: 4.5, life: 34 })
 }
 
 /** Supernova géante de fin d'exercice : trois vagues, rayons plein écran, mot « Parfait ! » si la série est sans faute. */
