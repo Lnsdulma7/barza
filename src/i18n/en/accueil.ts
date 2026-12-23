@@ -58,6 +58,7 @@ export const accueil = {
   },
   jour: {
     vocabulaire: 'Vocabulary',
+    reprendre: 'Pick up where you left off',
     motsARevoir: {
       one: '{n} word to review + {nouveaux} new',
       other: '{n} words to review + {nouveaux} new',

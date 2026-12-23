@@ -13,6 +13,7 @@
   import { answerFeedback } from '../sfx'
   import Cigogne from '../Cigogne.svelte'
   import Stepper from './Stepper.svelte'
+  import type { VendangeProgress } from './reprise'
   import nid from '../../assets/icones/nid.svg'
   import panier from '../../assets/minijeu/panier.svg'
   import { GRAPPES } from './vendange-art'
@@ -23,23 +24,28 @@
   import { eclatPourTon } from '../../engine/verdict-fx'
   import { eclatVerdict } from '../fx/verdict'
 
-  let { rounds, onend, onquit }: {
+  let { rounds, resume, onsave, onend, onquit }: {
     rounds: VendangeRound[]
+    resume?: VendangeProgress
+    onsave?: (p: VendangeProgress) => void
     onend: (r: { misses: Record<string, number>; total: number; firstTry: number }) => void
     onquit: () => void
   } = $props()
   useMiniMusic('hop')
 
   const grapes = rounds.map((x, k) => ({ ...x, pos: GRAPPES[k], svg: `<img class="cl" src="${jeuIcon('grappe')}" alt="" width="92" height="92" style="filter:${TEINTE[GRAPPES[k][2]]}" />` }))
-  let queue = $state<number[]>(rounds.map((_, k) => k))
-  let gone = $state<number[]>([])
+  // svelte-ignore state_referenced_locally
+  const from = resume
+  // svelte-ignore state_referenced_locally
+  let queue = $state<number[]>(from ? [...from.queue] : rounds.map((_, k) => k))
+  let gone = $state<number[]>([...(from?.gone ?? [])])
   let bad = $state<number | undefined>(undefined)
-  let back = $state<number[]>([])
+  let back = $state<number[]>([...(from?.back ?? [])])
   let busy = false
   let done = $state(false)
   let title = $state<Title | undefined>(undefined)
   let hint = $state('')
-  const misses: Record<string, number> = {}
+  const misses: Record<string, number> = { ...from?.misses }
   let stage = $state<HTMLElement | undefined>(undefined)
   let field = $state<HTMLElement | undefined>(undefined)
   let basketEl = $state<HTMLElement | undefined>(undefined)
@@ -52,6 +58,16 @@
   let target = $derived(queue.length ? grapes[queue[0]] : undefined)
   let filled = $derived(gone.length)
 
+  function save(q: number[], g: number[]) {
+    onsave?.({ queue: [...q], gone: [...g], back: [...back], misses: { ...misses } })
+  }
+  // Panier déjà plein au moment de quitter : on retrouve l'écran de fin.
+  onMount(() => { if (!queue.length) finished() })
+  function finished() {
+    title = verdictTitle('juste', Object.keys(misses).length ? 0 : 99)
+    done = true
+  }
+
   function hear() { if (target) speakTarget(target.ro) }
   onMount(() => { setTimeout(() => { if (alive) hear() }, 400) })
   onDestroy(() => { alive = false; stopSpeech() })
@@ -63,6 +79,7 @@
       hint = ''
       await recordJourAnswer({ itemId: target.itemId, exercise: 'qcm-rec', correct: true, answer: target.fr, expected: target.fr })
       answerFeedback('juste')
+      save(queue.slice(1), [...gone, k])
       const g = stage?.querySelector<HTMLElement>(`[data-k="${k}"]`)
       if (g && field && basketEl) {
         const gr = g.getBoundingClientRect(), fr = field.getBoundingClientRect(), br = basketEl.getBoundingClientRect()
@@ -74,11 +91,8 @@
       } else gone = [...gone, k]
       flyerAt = 'translate(20px, 4px)'
       queue = queue.slice(1)
-      if (!queue.length) {
-        const clean = Object.keys(misses).length === 0
-        title = verdictTitle('juste', clean ? 99 : 0)
-        done = true
-      } else if (alive) setTimeout(() => { if (alive) hear() }, 300)
+      if (!queue.length) finished()
+      else if (alive) setTimeout(() => { if (alive) hear() }, 300)
       busy = false
     } else {
       const tg = target
@@ -91,6 +105,7 @@
       const q = queue[0]
       if (!back.includes(q)) back = [...back, q]
       queue = [...queue.slice(1), q]
+      save(queue, gone)
       setTimeout(() => { if (alive) hear() }, 900)
     }
   }

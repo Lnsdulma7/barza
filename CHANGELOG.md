@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.198.0 — 2026-12-23
+## 0.199.0 — 2026-12-23
 
 Parcours d'entrée et test de niveau.
 
@@ -9,6 +9,11 @@ Parcours d'entrée et test de niveau.
 - Sans voix pour l'écoute, les 10 questions sont prises dans les autres blocs
 - La barre d'étapes du premier lancement ne passe plus de 7 à 2 crans quand on touche « English » : l'anglais suit le même parcours que le roumain
 - « Pourquoi apprends-tu cette langue ? » (évite « le anglais »)
+
+## 0.198.0 — 2026-12-23
+
+- Session du jour : quitter en cours de route ne fait plus recommencer. On reprend à la même question, le même jour (l'accueil affiche « Reprendre là où tu t'es arrêté »).
+- « Associe les paires » : explosion de chaque paire allégée (plus d'éclair plein écran ni de tremblement, gerbe plus petite et plus courte) pour enchaîner sur les autres mots.
 
 ## 0.197.0 — 2026-12-23
 

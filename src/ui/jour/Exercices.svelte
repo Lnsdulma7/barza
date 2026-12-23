@@ -4,7 +4,7 @@
   import { allyShort } from '../../i18n/helpers'
   // S2-S5 · Exercices des mots du jour (maquettes validées) : écoute, paires, réplique à compléter,
   // FR → RO, remise en ordre. Pas de cœur perdu ici (session du jour). Chaque mot raté est noté.
-  import { onDestroy } from 'svelte'
+  import { onDestroy, onMount, untrack } from 'svelte'
   import { chrono } from '../../engine/chrono'
   import { gradeText, normalize } from '../../engine/quiz'
   import type { CardItem } from '../../engine/packs'
@@ -18,11 +18,12 @@
   import { isComboMilestone } from '../../engine/praise'
   import { verdictTitle, type Title } from '../../engine/praise'
   import Stepper from './Stepper.svelte'
+  import type { ExercicesProgress } from './reprise'
   import Consigne from '../Consigne.svelte'
   import { eclatPourTon } from '../../engine/verdict-fx'
   import { eclatVerdict } from '../fx/verdict'
 
-  let { exercises, items, temps = 3, scene, silent = false, onend, onquit }: {
+  let { exercises, items, temps = 3, scene, silent = false, resume, onsave, onend, onquit }: {
     exercises: JourEx[]
     /** Temps de la barre : 2 = comprendre, 3 = construire. */
     temps?: 2 | 3
@@ -31,11 +32,16 @@
     /** Mode silencieux ou « Je ne peux pas écouter » déjà dit : les exercices d'écoute sont écartés d'office. */
     silent?: boolean
     items: Map<string, CardItem>
+    /** Reprise d'une session quittée : question en cours, erreurs, paires déjà trouvées. */
+    resume?: ExercicesProgress
+    onsave?: (p: ExercicesProgress) => void
     onend: (r: { missed: Set<string>; right: number; total: number; skipped: Set<string> }) => void
     onquit: () => void
   } = $props()
 
-  let i = $state(0)
+  // svelte-ignore state_referenced_locally
+  const from = resume
+  let i = $state(from?.i ?? 0)
   let ex = $derived<JourEx | undefined>(exercises[i])
   let picked = $state<number | undefined>(undefined)
   let showScene = $state(false)
@@ -43,15 +49,17 @@
   let almost = $state(false)
   // « Je ne peux pas écouter » : l'exercice est validé sans XP ni cœur, sans toucher à la mémorisation ; l'écoute est écartée pour la suite.
   // svelte-ignore state_referenced_locally
-  let noListen = silent || !canSpeak()
-  const skipped = new Set<string>()
-  let skippedCount = 0
+  let refused = from?.refused === true
+  // svelte-ignore state_referenced_locally
+  let noListen = silent || !canSpeak() || refused
+  const skipped = new Set<string>(from?.skipped)
+  let skippedCount = from?.skippedCount ?? 0
   let placed = $state<number[]>([])
   let verdict = $state<'juste' | 'faux' | undefined>(undefined)
-  const missed = new Set<string>()
-  let right = 0
+  const missed = new Set<string>(from?.missed)
+  let right = from?.right ?? 0
   // Corrections variées (praise.ts, comme les quiz) : « Excellent » en violet à partir de 5 d'affilée.
-  let combo = 0
+  let combo = from?.combo ?? 0
   let title = $state<Title | undefined>(undefined)
   let fire = $state<{ n: number; id: number } | null>(null)
   function setTitle(v: 'juste' | 'faux') {
@@ -93,7 +101,9 @@
     found = []
     wrongPair = null
     pairMiss = false
-    if (noListen && LISTENING_KINDS.includes(e.kind)) { skip(e); return }
+    // Paires à moitié faites au moment de quitter : on les retrouve cochées.
+    if (from && from.i === i && e.kind === 'paires') { found = [...from.found]; pairMiss = from.pairMiss }
+    if (noListen && LISTENING_KINDS.includes(e.kind)) { untrack(() => skip(e)); return }
     chrono.start()
     if (e.kind === 'ecoute' || e.kind === 'dictee') setTimeout(() => { if (exercises[i] === e) listen(e) }, 250)
   })
@@ -114,6 +124,17 @@
   }
   const EXERCISE: Record<JourEx['kind'], string> = { ecoute: 'qcm-rec', 'qcm-prod': 'qcm-prod', paires: 'qcm-rec', trous: 'trous', ordre: 'ordre', compr: 'qcm-rec', taper: 'taper', dictee: 'taper' }
 
+  /** Garde l'avancement. Une question déjà corrigée (ou des paires complètes) reprend à la suivante. */
+  function save() {
+    const done = !!verdict
+    onsave?.({ i: done ? i + 1 : i, right, missed: [...missed], skipped: [...skipped], skippedCount, refused, combo, found: done ? [] : [...found], pairMiss: done ? false : pairMiss })
+  }
+  function finishAll() {
+    onend({ missed, right, total: exercises.length - skippedCount, skipped: new Set(skipped) })
+  }
+  // Quitté juste après la dernière réponse : on enchaîne directement.
+  onMount(() => { if (i >= exercises.length) finishAll() })
+
   async function validate() {
     if (!ex || !ready || verdict || ex.kind === 'paires') return
     const typedKind = ex.kind === 'taper' || ex.kind === 'dictee'
@@ -126,6 +147,7 @@
     answerFeedback(verdict, title?.tone)
     if (ok) right++
     else missed.add(ex.itemId)
+    save()
     await recordJourAnswer({ itemId: ex.itemId, exercise: EXERCISE[ex.kind], correct: ok, answer, expected: expected(ex), ms: chrono.take() })
   }
 
@@ -143,7 +165,7 @@
       const ta = btns?.[2 * l], tb = btns?.[2 * r + 1]
       if (ta && tb && pairsEl) {
         const A = centerOf(ta), B = centerOf(tb)
-        supernova({ x: (A.x + B.x) / 2, y: (A.y + B.y) / 2 }, found.length - 1, pairsEl)
+        supernova({ x: (A.x + B.x) / 2, y: (A.y + B.y) / 2 }, found.length - 1)
         if (found.length === ex.pairs.length) {
           const c = centerOf(pairsEl), perfect = !pairMiss, grid = pairsEl
           setTimeout(() => superFinal(c, perfect, grid), 650)
@@ -156,15 +178,20 @@
         verdict = pairMiss ? 'faux' : 'juste'
         setTitle(verdict)
         if (!pairMiss) right++
+        save()
         await answerFeedback(verdict, title?.tone)
         chrono.take()
-      } else void pairFeedback(found.length - 1)
+      } else {
+        save()
+        void pairFeedback(found.length - 1)
+      }
       speakTarget(pair.ro)
       await recordJourAnswer({ itemId: pair.itemId, exercise: 'qcm-rec', correct: true, answer: pair.fr, expected: pair.fr })
     } else {
       wrongPair = [l, r]
       pairMiss = true
       missed.add(pair.itemId)
+      save()
       answerFeedback('faux')
       await recordJourAnswer({ itemId: pair.itemId, exercise: 'qcm-rec', correct: false, answer: ex.pairs[target].fr, expected: pair.fr })
       setTimeout(() => { wrongPair = null; left = undefined }, 650)
@@ -182,9 +209,12 @@
 
   function next() {
     stopSpeech()
-    if (i + 1 >= exercises.length) {
-      onend({ missed, right, total: exercises.length - skippedCount, skipped: new Set(skipped) })
-    } else i += 1
+    if (i + 1 >= exercises.length) return finishAll()
+    i += 1
+    verdict = undefined
+    found = []
+    pairMiss = false
+    save()
   }
   onDestroy(stopSpeech)
 
@@ -310,7 +340,7 @@
       </div>
     {:else if ex.kind !== 'paires'}
       {#if ex.kind === 'ecoute' || ex.kind === 'dictee'}
-        <button class="skip" onclick={() => skip(ex!)}>{t('exercices.nePeuxEcouter')}</button>
+        <button class="skip" onclick={() => { refused = true; skip(ex!) }}>{t('exercices.nePeuxEcouter')}</button>
       {/if}
       <button class="btn block big-btn" disabled={!ready} onclick={validate}>{t('exercices.valider')}</button>
     {/if}
