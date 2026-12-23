@@ -5,7 +5,8 @@
   // sont faites. Les crans s'allument un à un, puis flash, rayons, confettis, Barza bondit ; le duel facultatif arrive avec son intérêt
   // en une ligne, « Relever le défi » ou « Plus tard » (la carte du boss attend alors sur l'accueil).
   import { onMount } from 'svelte'
-  import barzaHourra from '../../assets/cigogne/hourra.svg?url'
+  import { cigogneUrl } from '../cigogne-url'
+  const barzaHourra = cigogneUrl('hourra')
   import Leu from '../lei/Leu.svelte'
   import { feedback } from '../sfx'
   import { confetti, reducedMotion } from '../fx/confetti'

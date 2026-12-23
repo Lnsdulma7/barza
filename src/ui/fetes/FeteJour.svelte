@@ -22,8 +22,9 @@
   import type { AllyId } from '../../engine/journey'
   import { replace, route } from '../router.svelte'
   import { dayMonth, feteIcon, fetesLive } from './store'
-  import hourra from '../../assets/cigogne/hourra.svg?url'
-  import fiere from '../../assets/cigogne/fiere.svg?url'
+  import { cigogneUrl } from '../cigogne-url'
+  const hourra = cigogneUrl('hourra')
+  const fiere = cigogneUrl('fiere')
 
   const ctx = fetesLive()
   const scenes = import.meta.glob<string>('../home/scenes/*.svg', { query: '?raw', import: 'default' })
