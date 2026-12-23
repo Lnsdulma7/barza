@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.181.0 — 2026-12-23
+## 0.182.0 — 2026-12-23
 
 Scène d'intro du premier lancement, juste avant le choix de la langue (demande de Léo).
 
@@ -8,6 +8,20 @@ Scène d'intro du premier lancement, juste avant le choix de la langue (demande 
 - Jouée une seule fois ; toucher l'écran passe à la bulle suivante. La durée de chaque bulle suit la longueur du texte traduit
 - Dialogue en français et en anglais, les deux langues d'interface d'aujourd'hui ; roumain, espagnol, allemand, italien et russe écrits et relus (passe indépendante, non native), prêts pour l'ouverture de ces langues
 - Images (2 Mo) chargées au premier lancement seulement, hors du cache hors-ligne ; si elles n'arrivent pas, on passe au choix de la langue. Animations réduites : Barza est déjà assis, seules les bulles se suivent
+
+La chasse des cigognes redessinée avec le nouveau Barza (accueil, crépuscules de printemps et d'été).
+
+- **Barza** : celui de la scène du feu, debout dans l'eau. Il observe les adultes, trempe son bec, s'ébroue, sursaute quand le poisson retombe et bat des ailes devant la prise
+- **Troupe** : sept adultes en papier plié, vraies réflexions dans l'eau, demi-soleil et horizon dégagé conservés
+- Boucle de 12 s en transform et opacity seulement ; zone tactile de Barza recalée ; réglage « réduire les animations » respecté. Images de la scène : ≈ 715 Ko (350 Ko avant), gardées hors connexion
+
+## 0.180.0 — 2026-12-23
+
+Anglais B2, lot 4 : 4 packs (technologie, économie, verbes à particule, tourisme ; ≈ 120 mots et expressions hors doublons).
+
+- Leçons : passif d'opinion (be said to), « the more … the more », verbes à particule, used to / be used to / get used to ; 24 exercices
+- Contrôles : check:content, aller-retour de traduction à l'aveugle, relecture indépendante (non native) par pack, corrections appliquées
+- Les mots déjà présents dans un pack précédent ne sont pas répétés
 
 ## 0.179.0 — 2026-12-23
 

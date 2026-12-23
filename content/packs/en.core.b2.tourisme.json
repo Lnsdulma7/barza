@@ -1,0 +1,820 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.b2.tourisme",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Tourisme et voyages à l'étranger"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:tourisme",
+      "gram:used-to"
+    ],
+    "reviewedAt": "2026-12-22",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-22",
+        "note": "Création : mots et expressions sur le tourisme et les voyages, 1 leçon (used to, be used to, get used to) et 6 exercices. En attente de la relecture indépendante."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-22",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (anglais américain, glosses, exemples, réponses acceptées). À valider par Léo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.tourisme.tourism",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "tourism",
+      "fr": "tourisme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Tourism is the main industry here.",
+          "fr": "Le tourisme est la principale industrie locale."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.tourisme.tourist-attraction",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "tourist attraction",
+      "fr": "site touristique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The castle is a popular tourist attraction.",
+          "fr": "Le château est un site touristique très prisé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.tourisme.itinerary",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "itinerary",
+      "fr": "itinéraire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Here is our itinerary for the trip.",
+          "fr": "Voici notre itinéraire pour le voyage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.tourisme.destination",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "destination",
+      "fr": "destination",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Iceland is a popular destination.",
+          "fr": "L'Islande est une destination populaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.tourisme.landmark",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "landmark",
+      "fr": "monument, site emblématique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The tower is a famous landmark.",
+          "fr": "La tour est un monument célèbre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.tourisme.guidebook",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "guidebook",
+      "fr": "guide de voyage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The guidebook recommends this café.",
+          "fr": "Le guide de voyage recommande ce café."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.tourisme.backpack",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "backpack",
+      "fr": "sac à dos",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "She traveled with just a backpack.",
+          "fr": "Elle a voyagé avec juste un sac à dos."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.tourisme.resort",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "resort",
+      "fr": "complexe hôtelier, station",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "They stayed at a beach resort.",
+          "fr": "Ils ont séjourné dans un complexe en bord de mer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.tourisme.excursion",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "excursion",
+      "fr": "excursion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We booked an excursion to the island.",
+          "fr": "Nous avons réservé une excursion sur l'île."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.tourisme.jet-lag",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "jet lag",
+      "fr": "décalage horaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I still have jet lag.",
+          "fr": "J'ai encore le décalage horaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.tourisme.boarding-pass",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "boarding pass",
+      "fr": "carte d'embarquement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Show your boarding pass, please.",
+          "fr": "Montrez votre carte d'embarquement, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.tourisme.layover",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "layover",
+      "fr": "escale",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We had a three-hour layover in Chicago.",
+          "fr": "Nous avons eu une escale de trois heures à Chicago."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.tourisme.culture-shock",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "culture shock",
+      "fr": "choc culturel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "He experienced culture shock in Tokyo.",
+          "fr": "Il a vécu un choc culturel à Tokyo."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.tourisme.set-off",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "set off",
+      "fr": "partir (en voyage)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "set off",
+        "pp": "set off"
+      },
+      "examples": [
+        {
+          "text": "We set off at dawn.",
+          "fr": "Nous sommes partis à l'aube."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.tourisme.scenic",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "scenic",
+      "fr": "panoramique, pittoresque",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "We took the scenic route.",
+          "fr": "Nous avons pris la route panoramique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.tourisme.exotic",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "exotic",
+      "fr": "exotique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "She loves exotic food.",
+          "fr": "Elle adore la cuisine exotique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.tourisme.touristy",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "touristy",
+      "fr": "trop touristique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Downtown is too touristy for me.",
+          "fr": "Le centre-ville est trop touristique pour moi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.tourisme.overrated",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "overrated",
+      "fr": "surfait",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "I thought the museum was overrated.",
+          "fr": "J'ai trouvé le musée surfait."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.tourisme.breathtaking",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "breathtaking",
+      "fr": "à couper le souffle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The view is breathtaking.",
+          "fr": "La vue est à couper le souffle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.tourisme.authentic",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "authentic",
+      "fr": "authentique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "We wanted an authentic experience.",
+          "fr": "Nous voulions une expérience authentique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.tourisme.off-the-beaten-track",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "off the beaten track",
+      "fr": "hors des sentiers battus",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "We like places off the beaten track.",
+          "fr": "Nous aimons les endroits hors des sentiers battus."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.tourisme.is-this-your-first-time-here",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "Is this your first time here?",
+      "fr": "C'est ta première fois ici ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Is this your first time here? Welcome!",
+          "fr": "C'est ta première fois ici ? Bienvenue !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.tourisme.im-used-to-the-heat",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "I'm used to the heat.",
+      "fr": "Je suis habitué à la chaleur.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I'm used to the heat. I grew up here.",
+          "fr": "Je suis habitué à la chaleur. J'ai grandi ici."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.tourisme.im-getting-used-to-the-time",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "I'm getting used to the time difference.",
+      "fr": "Je m'habitue au décalage horaire.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I'm slowly getting used to the time difference.",
+          "fr": "Je m'habitue peu à peu au décalage horaire."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.tourisme.we-used-to-travel-every-summ",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "We used to travel every summer.",
+      "fr": "Nous voyagions tous les étés.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "We used to travel every summer when I was a child.",
+          "fr": "Nous voyagions tous les étés quand j'étais enfant."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.tourisme.could-you-recommend-a-good-r",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "Could you recommend a good restaurant?",
+      "fr": "Pourriez-vous recommander un bon restaurant ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Could you recommend a good restaurant nearby?",
+          "fr": "Pourriez-vous recommander un bon restaurant près d'ici ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.tourisme.were-running-late",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "We're running late.",
+      "fr": "Nous sommes en retard.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "We're running late. Let's hurry.",
+          "fr": "Nous sommes en retard. Dépêchons-nous."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.tourisme.safe-travels",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "Safe travels!",
+      "fr": "Bon voyage !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Safe travels! Call me when you land.",
+          "fr": "Bon voyage ! Appelle-moi quand tu atterris."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.tourisme.have-a-safe-trip",
+      "level": "B2",
+      "tags": [
+        "theme:tourisme"
+      ],
+      "text": "Have a safe trip.",
+      "fr": "Fais un bon voyage, et sois prudent.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Have a safe trip. See you next week.",
+          "fr": "Fais un bon voyage, et sois prudent. À la semaine prochaine."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.en.used-to",
+      "level": "B2",
+      "tags": [
+        "gram:used-to"
+      ],
+      "fr": "Used to, be used to, get used to",
+      "title": {
+        "fr": "Used to, be used to, get used to"
+      },
+      "teaser": "I used to live in a small village.",
+      "body": {
+        "fr": "- **I used to live in a village** : j'habitais dans un village (avant).\n- **I'm used to waking up early** : je suis habitué à me lever tôt.\n- **I'm getting used to the heat** : je m'habitue à la chaleur."
+      },
+      "idea": {
+        "fr": "**Used to** + **verbe** parle d'une **habitude ou un état passé** qui n'existe plus : *I used to live in a village*. **Be used to** + **verbe en -ing** veut dire « être habitué à » : *I'm used to waking up early*. **Get used to** + **-ing** veut dire « s'habituer à » : *I'm getting used to the heat*. Dans une question ou une négation, on écrit **use to** : *Did you use to…?*"
+      },
+      "examples": [
+        {
+          "text": "I used to live in a small village.",
+          "fr": "J'habitais dans un petit village."
+        },
+        {
+          "text": "I'm used to waking up early.",
+          "fr": "Je suis habitué à me lever tôt."
+        },
+        {
+          "text": "She is getting used to the heat.",
+          "fr": "Elle s'habitue à la chaleur."
+        },
+        {
+          "text": "Did you use to go camping?",
+          "fr": "Tu faisais du camping ?"
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne confonds pas **used to** (habitude passée) et **be used to** (être habitué). Après **be/get used to**, le verbe est en **-ing** : *I'm used to driving*, pas *I'm used to drive*."
+      },
+      "exercises": [
+        "ex.en.usedto-01",
+        "ex.en.usedto-02",
+        "ex.en.usedto-03",
+        "ex.en.usedto-04",
+        "ex.en.usedto-05",
+        "ex.en.usedto-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.usedto-01",
+      "level": "B2",
+      "tags": [
+        "gram:used-to"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « used to » ou « am used to »."
+      },
+      "prompt": "I {{used to}} live in a small village.",
+      "fr": "J'habitais dans un petit village.",
+      "accept": {
+        "1": [
+          "used to"
+        ]
+      },
+      "explain": {
+        "fr": "« Used to » + verbe : une habitude passée qui n'existe plus."
+      },
+      "see": [
+        "gram.en.used-to"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.usedto-02",
+      "level": "B2",
+      "tags": [
+        "gram:used-to"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « used » ou « use »."
+      },
+      "prompt": "I'm {{used}} to waking up early.",
+      "fr": "Je suis habitué à me lever tôt.",
+      "accept": {
+        "1": [
+          "used"
+        ]
+      },
+      "explain": {
+        "fr": "« Be used to » + -ing : être habitué à."
+      },
+      "see": [
+        "gram.en.used-to"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.usedto-03",
+      "level": "B2",
+      "tags": [
+        "gram:used-to"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « drive » ou « driving »."
+      },
+      "prompt": "It took me a month to get used to {{driving}} on the left.",
+      "fr": "Il m'a fallu un mois pour m'habituer à conduire à gauche.",
+      "accept": {
+        "1": [
+          "driving"
+        ]
+      },
+      "explain": {
+        "fr": "« Get used to » est suivi du verbe en « -ing »."
+      },
+      "see": [
+        "gram.en.used-to"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.usedto-04",
+      "level": "B2",
+      "tags": [
+        "gram:used-to"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « used » ou « use »."
+      },
+      "prompt": "We {{used}} to travel by train every summer.",
+      "fr": "Nous voyagions en train tous les étés.",
+      "accept": {
+        "1": [
+          "used"
+        ]
+      },
+      "explain": {
+        "fr": "Habitude passée : « used to » + base verbale."
+      },
+      "see": [
+        "gram.en.used-to"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.usedto-05",
+      "level": "B2",
+      "tags": [
+        "gram:used-to"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « eat » ou « eating »."
+      },
+      "prompt": "She isn't used to {{eating}} spicy food.",
+      "fr": "Elle n'est pas habituée à manger épicé.",
+      "accept": {
+        "1": [
+          "eating"
+        ]
+      },
+      "explain": {
+        "fr": "« Be used to » + verbe en « -ing »."
+      },
+      "see": [
+        "gram.en.used-to"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.usedto-06",
+      "level": "B2",
+      "tags": [
+        "gram:used-to"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « use » ou « used »."
+      },
+      "prompt": "Did you {{use}} to go camping as a child?",
+      "fr": "Tu faisais du camping quand tu étais enfant ?",
+      "accept": {
+        "1": [
+          "use"
+        ]
+      },
+      "explain": {
+        "fr": "Après « did » : « use to » sans -d."
+      },
+      "see": [
+        "gram.en.used-to"
+      ]
+    }
+  ]
+}
