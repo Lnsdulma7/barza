@@ -1,0 +1,1225 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.b2.debat",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Débattre et argumenter"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:debat",
+      "gram:modal-perfect"
+    ],
+    "reviewedAt": "2026-12-22",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-22",
+        "note": "Création : mots et expressions pour débattre et argumenter, 1 leçon (modaux au passé) et 6 exercices. En attente de la relecture indépendante."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-22",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (anglais américain, glosses, exemples, réponses acceptées). À valider par Léo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.point",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "point",
+      "fr": "point, argument",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "You make a good point.",
+          "fr": "Tu as un bon argument."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.claim",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "claim",
+      "fr": "affirmation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "His claim is not true.",
+          "fr": "Son affirmation n'est pas vraie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.assume",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "assume",
+      "fr": "présumer, supposer (sans preuve)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I assumed you knew.",
+          "fr": "J'ai supposé que tu le savais."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.suppose",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "suppose",
+      "fr": "imaginer, supposer (hypothèse)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Suppose you win. What would you do?",
+          "fr": "Imagine que tu gagnes. Que ferais-tu ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.conclude",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "conclude",
+      "fr": "conclure",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "They concluded that the plan was risky.",
+          "fr": "Ils ont conclu que le projet était risqué."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.conclusion",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "conclusion",
+      "fr": "conclusion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "What is your conclusion?",
+          "fr": "Quelle est ta conclusion ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.consequence",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "consequence",
+      "fr": "conséquence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The consequences were serious.",
+          "fr": "Les conséquences étaient graves."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.cause",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "cause",
+      "fr": "cause",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "What was the cause of the delay?",
+          "fr": "Quelle était la cause du retard ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.effect",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "effect",
+      "fr": "effet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The drug had an immediate effect.",
+          "fr": "Le médicament a eu un effet immédiat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.impact",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "impact",
+      "fr": "impact",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The impact on the town was huge.",
+          "fr": "L'impact sur la ville a été énorme."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.factor",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "factor",
+      "fr": "facteur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Price is an important factor.",
+          "fr": "Le prix est un facteur important."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.benefit",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "benefit",
+      "fr": "avantage, bénéfice",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The benefits outweigh the risks.",
+          "fr": "Les avantages l'emportent sur les risques."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.risk",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "risk",
+      "fr": "risque",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "There is a risk of failure.",
+          "fr": "Il y a un risque d'échec."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.challenge",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "challenge",
+      "fr": "défi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Learning a language is a challenge.",
+          "fr": "Apprendre une langue est un défi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.opportunity",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "opportunity",
+      "fr": "occasion, opportunité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "This is a great opportunity.",
+          "fr": "C'est une excellente occasion."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.approach",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "approach",
+      "fr": "approche, méthode",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We need a new approach.",
+          "fr": "Nous avons besoin d'une nouvelle approche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.perspective",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "perspective",
+      "fr": "point de vue",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Try to see it from my perspective.",
+          "fr": "Essaie de voir ça de mon point de vue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.attitude",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "attitude",
+      "fr": "attitude",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "His attitude surprised me.",
+          "fr": "Son attitude m'a surpris."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.priority",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "priority",
+      "fr": "priorité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Safety is our top priority.",
+          "fr": "La sécurité est notre priorité absolue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.concern",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "concern",
+      "fr": "préoccupation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I have some concerns about the plan.",
+          "fr": "J'ai quelques inquiétudes au sujet du projet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.doubt",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "doubt",
+      "fr": "doute",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I have no doubt about it.",
+          "fr": "Je n'ai aucun doute là-dessus."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.admit",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "admit",
+      "fr": "admettre, reconnaître",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "He admitted his mistake.",
+          "fr": "Il a reconnu son erreur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.deny",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "deny",
+      "fr": "nier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "She denied everything.",
+          "fr": "Elle a tout nié."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.insist",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "insist",
+      "fr": "insister",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I insist on paying.",
+          "fr": "J'insiste pour payer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.convince",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "convince",
+      "fr": "convaincre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I couldn't convince him.",
+          "fr": "Je n'ai pas réussi à le convaincre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.persuade",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "persuade",
+      "fr": "persuader",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "She persuaded us to stay.",
+          "fr": "Elle nous a persuadés de rester."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.emphasize",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "emphasize",
+      "fr": "souligner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "The teacher emphasized the key points.",
+          "fr": "Le professeur a souligné les points clés."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.point-out",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "point out",
+      "fr": "faire remarquer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "He pointed out a mistake.",
+          "fr": "Il a fait remarquer une erreur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.turn-out",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "turn out",
+      "fr": "s'avérer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "It turned out to be true.",
+          "fr": "Cela s'est avéré vrai."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.come-up-with",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "come up with",
+      "fr": "trouver (une idée)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "came up with"
+      },
+      "examples": [
+        {
+          "text": "She came up with a good solution.",
+          "fr": "Elle a trouvé une bonne solution."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.deal-with",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "deal with",
+      "fr": "s'occuper de",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I'll deal with it tomorrow.",
+          "fr": "Je m'en occuperai demain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.tend-to",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "tend to",
+      "fr": "avoir tendance à",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "People tend to forget names.",
+          "fr": "Les gens ont tendance à oublier les noms."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.obvious",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "obvious",
+      "fr": "évident",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The answer is obvious.",
+          "fr": "La réponse est évidente."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.relevant",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "relevant",
+      "fr": "pertinent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "That is not relevant here.",
+          "fr": "Ce n'est pas pertinent ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.reasonable",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "reasonable",
+      "fr": "raisonnable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "It's a reasonable price.",
+          "fr": "C'est un prix raisonnable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.biased",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "biased",
+      "fr": "partial, biaisé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The article is biased.",
+          "fr": "L'article est partial."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.convincing",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "convincing",
+      "fr": "convaincant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Her argument was convincing.",
+          "fr": "Son argument était convaincant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.necessarily",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "necessarily",
+      "fr": "forcément",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Expensive doesn't necessarily mean good.",
+          "fr": "Cher ne veut pas forcément dire bon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.debat.therefore",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "therefore",
+      "fr": "donc, par conséquent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "He was late; therefore, he missed it.",
+          "fr": "Il était en retard, donc il l'a raté."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.debat.from-my-point-of-view",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "From my point of view,",
+      "fr": "De mon point de vue,",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "From my point of view, it's a mistake.",
+          "fr": "De mon point de vue, c'est une erreur."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.debat.i-couldnt-agree-more",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "I couldn't agree more.",
+      "fr": "Je suis entièrement d'accord.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "You're right. I couldn't agree more.",
+          "fr": "Tu as raison. Je suis entièrement d'accord."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.debat.im-not-convinced",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "I'm not convinced.",
+      "fr": "Je ne suis pas convaincu.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "It's a nice idea, but I'm not convinced.",
+          "fr": "C'est une belle idée, mais je ne suis pas convaincu."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.debat.that-doesnt-make-sense",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "That doesn't make sense.",
+      "fr": "Ça n'a pas de sens.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "That doesn't make sense to me.",
+          "fr": "Ça n'a pas de sens pour moi."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.debat.having-said-that",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "Having said that,",
+      "fr": "Cela dit,",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Having said that, I still like it.",
+          "fr": "Cela dit, je l'aime quand même."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.debat.to-be-honest",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "To be honest,",
+      "fr": "Pour être honnête,",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "To be honest, I didn't like it.",
+          "fr": "Pour être honnête, je n'ai pas aimé."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.debat.it-all-comes-down-to",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "It all comes down to …",
+      "fr": "Tout se résume à …",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "It all comes down to money.",
+          "fr": "Tout se résume à l'argent."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.debat.in-the-long-run",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "In the long run,",
+      "fr": "À long terme,",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "In the long run, it will save money.",
+          "fr": "À long terme, cela fera économiser de l'argent."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.debat.there-are-two-sides-to-every",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "There are two sides to every story.",
+      "fr": "Toute histoire a deux versions.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Listen to him. There are two sides to every story.",
+          "fr": "Écoute-le. Toute histoire a deux versions."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.debat.let-me-put-it-another-way",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "Let me put it another way.",
+      "fr": "Laisse-moi le dire autrement.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Let me put it another way: it's too risky.",
+          "fr": "Laisse-moi le dire autrement : c'est trop risqué."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.en.modal-perfect",
+      "level": "B2",
+      "tags": [
+        "gram:modal-perfect"
+      ],
+      "fr": "Les modaux au passé : should have, must have",
+      "title": {
+        "fr": "Les modaux au passé : should have, must have"
+      },
+      "teaser": "You should have called me.",
+      "body": {
+        "fr": "- **You should have called me** : tu aurais dû m'appeler.\n- **He must have forgotten** : il a dû oublier.\n- **It could have been worse** : ça aurait pu être pire."
+      },
+      "idea": {
+        "fr": "Pour parler du **passé** avec un modal, on utilise **modal** + **have** + **participe passé**. **Should have** exprime un reproche ou un regret, **must have** une déduction presque certaine, **might / could have** une possibilité, **could have** aussi pour une possibilité non réalisée, et **can't / couldn't have** une impossibilité. *He must have forgotten* : il a dû oublier."
+      },
+      "examples": [
+        {
+          "text": "You should have called me.",
+          "fr": "Tu aurais dû m'appeler."
+        },
+        {
+          "text": "He must have forgotten the meeting.",
+          "fr": "Il a dû oublier la réunion."
+        },
+        {
+          "text": "She might have missed the bus.",
+          "fr": "Elle a peut-être raté le bus."
+        },
+        {
+          "text": "It could have been worse.",
+          "fr": "Ça aurait pu être pire."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *should had* ni *must forgot* : après le modal, on a toujours **have** + participe passé. À l'oral et à l'écrit informel, **have** devient souvent *'ve* (*should've*) ; à l'écrit soigné, on l'écrit en entier."
+      },
+      "exercises": [
+        "ex.en.modperf-01",
+        "ex.en.modperf-02",
+        "ex.en.modperf-03",
+        "ex.en.modperf-04",
+        "ex.en.modperf-05",
+        "ex.en.modperf-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.modperf-01",
+      "level": "B2",
+      "tags": [
+        "gram:modal-perfect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « should » ou « should have »."
+      },
+      "prompt": "You {{should have}} called me.",
+      "fr": "Tu aurais dû m'appeler.",
+      "accept": {
+        "1": [
+          "should have"
+        ]
+      },
+      "explain": {
+        "fr": "Reproche sur le passé : « should have » + participe passé."
+      },
+      "see": [
+        "gram.en.modal-perfect"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.modperf-02",
+      "level": "B2",
+      "tags": [
+        "gram:modal-perfect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « must » ou « must have »."
+      },
+      "prompt": "He {{must have}} forgotten the meeting.",
+      "fr": "Il a dû oublier la réunion.",
+      "accept": {
+        "1": [
+          "must have"
+        ]
+      },
+      "explain": {
+        "fr": "Déduction sur le passé : « must have » + participe passé."
+      },
+      "see": [
+        "gram.en.modal-perfect"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.modperf-03",
+      "level": "B2",
+      "tags": [
+        "gram:modal-perfect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « might » ou « might have »."
+      },
+      "prompt": "She {{might have}} missed the bus.",
+      "fr": "Elle a peut-être raté le bus.",
+      "accept": {
+        "1": [
+          "might have",
+          "may have",
+          "could have"
+        ]
+      },
+      "explain": {
+        "fr": "Possibilité sur le passé : « might have » + participe passé."
+      },
+      "see": [
+        "gram.en.modal-perfect"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.modperf-04",
+      "level": "B2",
+      "tags": [
+        "gram:modal-perfect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « can't » ou « can't have »."
+      },
+      "prompt": "They {{can't have}} left already.",
+      "fr": "Ils ne peuvent pas être déjà partis.",
+      "accept": {
+        "1": [
+          "can't have",
+          "couldn't have",
+          "cannot have"
+        ]
+      },
+      "explain": {
+        "fr": "Impossibilité sur le passé : « can't have » + participe passé."
+      },
+      "see": [
+        "gram.en.modal-perfect"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.modperf-05",
+      "level": "B2",
+      "tags": [
+        "gram:modal-perfect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « shouldn't » ou « shouldn't have »."
+      },
+      "prompt": "I {{shouldn't have}} said that.",
+      "fr": "Je n'aurais pas dû dire ça.",
+      "accept": {
+        "1": [
+          "shouldn't have",
+          "should not have"
+        ]
+      },
+      "explain": {
+        "fr": "Regret : « shouldn't have » + participe passé."
+      },
+      "see": [
+        "gram.en.modal-perfect"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.modperf-06",
+      "level": "B2",
+      "tags": [
+        "gram:modal-perfect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « could » ou « could have »."
+      },
+      "prompt": "It {{could have}} been worse.",
+      "fr": "Ça aurait pu être pire.",
+      "accept": {
+        "1": [
+          "could have",
+          "might have"
+        ]
+      },
+      "explain": {
+        "fr": "Possibilité passée non réalisée : « could have » + participe passé."
+      },
+      "see": [
+        "gram.en.modal-perfect"
+      ]
+    }
+  ]
+}
