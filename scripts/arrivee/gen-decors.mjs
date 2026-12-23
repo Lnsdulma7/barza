@@ -92,6 +92,8 @@ function arene() {
     o += poly([[x + 1, y], [x + 19, y], [x + 19, y + 6], [x + 1, y + 6]], row % 2 ? '#b78a86' : '#a97a7c')
     o += poly([[x + 1, y + 3], [x + 19, y + 3], [x + 19, y + 6], [x + 1, y + 6]], '#8a6578')
   }
+  // Deux torches : les flammes sont posées par la page (animées).
+  o += poly([[17, 98], [18, 70], [22, 70], [23, 98]], '#4a2a3a') + poly([[97, 98], [98, 70], [102, 70], [103, 98]], '#4a2a3a')
   return svg(W, H, o, grad('soir', [[0, '#1d0f2e'], [0.45, '#5a2a52'], [0.8, '#b0545c'], [1, '#e8935a']]))
 }
 

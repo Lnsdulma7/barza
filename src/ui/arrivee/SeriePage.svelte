@@ -23,58 +23,15 @@
   let num = $state(rm ? n : 0)
   let lit = $state(rm ? 9 : 0)
   let show = $state(rm ? 9 : 0)
-  let fireCv = $state<HTMLCanvasElement>()
+  let flameEl = $state<HTMLElement>()
   let fxCv = $state<HTMLCanvasElement>()
   let stage = $state<HTMLElement>()
-  let I = 0.12
-  let W = 9
+  // Intensité (0 à 1) et largeur de la flamme : animées pendant l'ouverture, elles pilotent la taille de la flamme.
+  let I = $state(0.12)
+  let W = $state(9)
   const tl = new Timeline()
   let fx: Confetti | undefined
 
-  // Feu « Doom » : 5 tons + tramage, 12 images par seconde, comme la scène du feu.
-  const COL = [[90, 34, 6], [196, 64, 47], [255, 140, 26], [255, 210, 63], [255, 244, 194]]
-  const TH = [0.12, 0.27, 0.43, 0.62, 0.8]
-  const BY = [[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]]
-  function hs(x: number, y: number) { let h = (x * 374761393 + y * 668265263) | 0; h = (h ^ (h >>> 13)) * 1274126177 | 0; return ((h ^ (h >>> 16)) & 65535) / 65535 }
-  function vn(x: number, y: number) {
-    const xi = Math.floor(x), yi = Math.floor(y), fx0 = x - xi, fy = y - yi, sx = fx0 * fx0 * (3 - 2 * fx0), sy = fy * fy * (3 - 2 * fy)
-    const a = hs(xi, yi), b = hs(xi + 1, yi), c = hs(xi, yi + 1), d = hs(xi + 1, yi + 1)
-    return a + (b - a) * sx + (c - a) * sy + (a - b - c + d) * sx * sy
-  }
-  function startFire(cv: HTMLCanvasElement) {
-    const c = cv.getContext('2d')!
-    const FW = 72, FH = 80
-    const im = c.createImageData(FW, FH)
-    let acc = 0, t = 0
-    tl.loop((dt) => {
-      acc += dt; t += dt
-      if (acc < 1 / 12) return
-      acc = 0
-      const D = im.data, tip = 1 - Math.min(0.96, 0.2 + I * 0.8)
-      for (let y = 0; y < FH; y++) {
-        const ny = y / FH
-        for (let x = 0; x < FW; x++) {
-          const o = (y * FW + x) * 4
-          let v = 0
-          if (ny > tip) {
-            const rel = (ny - tip) / (1 - tip)
-            const sway = Math.sin(t * 2.3 + y * 0.11) * 2.2 * (1 - rel) + Math.sin(t * 5.1 + y * 0.3) * 0.8 * (1 - rel)
-            const w = W * Math.pow(rel, 0.55) * (0.85 + 0.15 * Math.sin(t * 3 + y * 0.2))
-            const d = Math.abs(x - FW / 2 - sway) / Math.max(1, w)
-            const nz = vn(x * 0.2, y * 0.13 + t * 4.2) * 0.6 + vn(x * 0.45, y * 0.3 + t * 7) * 0.4
-            v = (1 - d) * (0.5 + 0.5 * Math.pow(rel, 0.7)) + (nz - 0.5) * 0.62 * (1.1 - rel * 0.5)
-            if (rel > 0.92) v -= (rel - 0.92) * 4
-          }
-          v += (BY[y & 3][x & 3] / 16 - 0.5) * 0.07
-          let k = -1
-          for (let i = TH.length - 1; i >= 0; i--) if (v > TH[i]) { k = i; break }
-          if (k < 0) D[o + 3] = 0
-          else { const col = COL[k]; D[o] = col[0]; D[o + 1] = col[1]; D[o + 2] = col[2]; D[o + 3] = 255 }
-        }
-      }
-      c.putImageData(im, 0, 0)
-    }, 7)
-  }
   function startEmbers(cv: HTMLCanvasElement, fire: HTMLElement) {
     const c = cv.getContext('2d')!
     const r = cv.getBoundingClientRect(), fr = fire.getBoundingClientRect()
@@ -91,7 +48,7 @@
         const e = E[i]
         e.l -= dt; e.x += e.vx * dt + Math.sin(e.l * 6) * 0.1; e.y += e.vy * dt
         c.fillStyle = e.l > 1 ? '#ffd23f' : e.l > 0.5 ? '#ff8c1a' : '#a83a0a'
-        c.fillRect(e.x | 0, e.y | 0, 1, 1)
+        c.beginPath(); c.moveTo(e.x, e.y - 1.2); c.lineTo(e.x + 0.9, e.y); c.lineTo(e.x, e.y + 1.2); c.lineTo(e.x - 0.9, e.y); c.fill()
         if (e.l <= 0) E.splice(i, 1)
       }
     }, 7)
@@ -100,8 +57,7 @@
   onMount(() => {
     if (rm) return
     const A = audio
-    const fire = fireCv?.parentElement as HTMLElement
-    if (fireCv) startFire(fireCv)
+    const fire = flameEl?.parentElement as HTMLElement
     if (fxCv && fire) startEmbers(fxCv, fire)
     A.crackle(0, 4.5, 14, 0.05)
     A.noise(0, 4.5, 0.05, 'lowpass', 400)
@@ -133,7 +89,16 @@
     <div class="halo" style="opacity:{rm ? 1 : 0.3 + 0.7 * Math.min(1, num / n)}"></div>
     <div class="fire">
       {#if rm}<div class="still" aria-hidden="true">{@html FLAMME}</div>
-      {:else}<canvas bind:this={fireCv} width="72" height="80" aria-hidden="true"></canvas>{/if}
+      {:else}
+        <div class="flame" bind:this={flameEl} aria-hidden="true" style="--sy:{0.22 + 0.55 * I};--sx:{0.5 + (W - 9) / 50 + 0.25 * I}">
+          <svg viewBox="0 0 72 80" preserveAspectRatio="none">
+            <g class="fl o"><polygon points="36,2 10,52 14,70 36,78" fill="#c4402f"/><polygon points="36,2 62,52 58,70 36,78" fill="#8f2a1c"/></g>
+            <g class="fl m"><polygon points="36,18 17,56 21,72 36,77" fill="#ff8c1a"/><polygon points="36,18 55,56 51,72 36,77" fill="#d96a12"/></g>
+            <g class="fl i"><polygon points="36,34 24,60 28,73 36,76" fill="#ffd23f"/><polygon points="36,34 48,60 44,73 36,76" fill="#f0b42a"/></g>
+            <g class="fl c"><polygon points="36,50 30,66 36,74" fill="#fff4c2"/><polygon points="36,50 42,66 36,74" fill="#f3e0a0"/></g>
+          </svg>
+        </div>
+      {/if}
       <img class="logs" src={buches} alt="" />
     </div>
     <canvas class="ar-cv" bind:this={fxCv} aria-hidden="true"></canvas>
@@ -166,7 +131,14 @@
   .ov { position: absolute; top: calc(48px + env(safe-area-inset-top)); left: 0; right: 0; text-align: center; z-index: 3; }
   .halo { position: absolute; left: 10%; right: 10%; top: 12%; bottom: 0; background: radial-gradient(closest-side, rgba(255, 140, 26, .4), transparent); }
   .fire { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); width: min(78vw, 300px); }
-  .fire canvas, .still { display: block; width: 100%; aspect-ratio: 72 / 80; image-rendering: pixelated; }
+  .flame, .still { display: block; width: 100%; aspect-ratio: 72 / 80; }
+  .flame { display: flex; align-items: flex-end; justify-content: center; }
+  .flame svg { width: 72%; height: 100%; overflow: visible; transform-origin: 50% 100%; transform: scale(var(--sx), var(--sy)); }
+  .fl { transform-box: fill-box; transform-origin: 50% 100%; animation: flick 0.9s ease-in-out infinite alternate; }
+  .fl.m { animation-duration: 0.7s; animation-delay: -0.2s; }
+  .fl.i { animation-duration: 0.55s; animation-delay: -0.35s; }
+  .fl.c { animation-duration: 0.45s; }
+  @keyframes flick { from { transform: skewX(-3deg) scaleY(0.96); } to { transform: skewX(3deg) scaleY(1.04); } }
   .still :global(svg) { width: 60%; margin: 8% auto 0; display: block; }
   .logs { width: 100%; margin-top: -9%; position: relative; }
   .low { flex: none; padding: 6px 18px calc(16px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; align-items: center; text-align: center; position: relative; z-index: 4; }
