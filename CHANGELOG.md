@@ -1,12 +1,20 @@
 # Changelog
 
-## 0.172.0 — 2026-12-23
+## 0.174.0 — 2026-12-23
 
 Quitter le test de niveau et le reprendre plus tard (parcours d'entrée, écrans 11 et 16).
 
 - La croix du test ouvre « Quitter le test ? » : « Continuer le test » ou « Quitter et reprendre plus tard » ; les réponses sont gardées (`profile.testEnPause`) et le test reprend à la première question sans réponse
 - Accueil : carte « Test de niveau en pause · Question n sur 12 · environ 3 min » avec « Reprendre le test », jusqu'à la fin du test
 - Un test déjà avancé au-delà du cœur garde son score à la sortie (comportement inchangé)
+
+## 0.172.0 — 2026-12-23
+
+L'école des cigognes redessinée, avec le Barza de la nouvelle scène du feu.
+
+- **Scène de l'école** (printemps, en journée) : Barza, les trois élèves, le maître, la forêt et le papillon sont refaits en papier plié plus fin
+- Le papillon se pose maintenant sur une marguerite ; Barza tourne la tête en douceur pour le regarder, puis revient au tableau. Le maître ne bouge que son bâton
+- Poids des images équivalent à avant ; pose fixe si les animations sont réduites
 
 ## 0.171.0 — 2026-12-23
 
