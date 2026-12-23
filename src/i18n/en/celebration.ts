@@ -14,11 +14,6 @@ export const celebration = {
   kickGrand: 'BIG STREAK CHEST',
   recompense: 'Your reward is waiting',
   dansCoffre: 'In the chest',
-  kickObjectif: 'DAILY GOAL',
-  objectifAtteint: 'Goal reached',
-  xp: 'XP',
-  objectifAria: 'Daily goal',
-  lei: '+{n} lei',
 }
 
 export const chestStage = {

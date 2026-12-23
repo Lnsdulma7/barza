@@ -1,12 +1,22 @@
 # Changelog
 
-## 0.187.0 — 2026-12-23
+## 0.188.0 — 2026-12-23
 
 Barza encourage : plus de bruitages (demande de Léo).
 
 - L'air qu'il déplace en roulant et un petit « ouille » à l'atterrissage, un « pop » quand sa bulle s'ouvre, un « boing » quand il bondit, un « fiou » quand il file
 - Le volume de la culbute et de la course est relevé, au niveau de « Claque et élan »
 - Toujours des sons générés en code ; l'interrupteur « Sons » les coupe tous, et fermer la page aussi (sauf « Claque et élan », très court, comme avant)
+
+## 0.187.0 — 2026-12-23
+
+Page « Objectif du jour atteint » animée (demande de Léo).
+
+- **Barza fonce vers le ciel** : il se ramasse, décolle en flammes dans le vent, attrape une étoile, fait un tour sur lui-même puis la brandit dans un jeu de lumière (éclair, onde, rayons, confettis de papier) ; la bulle « Objectif atteint ! » s'ouvre à 2,6 s. Toucher l'écran passe directement à l'annonce
+- En dessous, comme avant : l'XP du jour (qui monte), « Objectif du jour : 200 XP · série validée » et le gain en lei. La jauge à 20 cases est retirée
+- Bulle et textes dans les 7 langues (français et anglais actifs, les cinq autres écrits et relus par une passe indépendante, non native)
+- Nouveau son « Étoile ! » : bruit de réacteur qui monte pendant l'envol, gerbe de clochettes magique quand il brandit l'étoile, fanfare victorieuse en ré majeur ; vibration à l'instant de la prise ; animations réduites : la pose finale, sans mouvement
+- Images (2,3 Mo, `.pack`) dans le cache hors-ligne : la page revient chaque jour. Fond blanc dans tous les thèmes
 
 ## 0.186.0 — 2026-12-23
 

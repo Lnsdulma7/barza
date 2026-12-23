@@ -4,7 +4,7 @@
 import { describe, expect, it } from 'vitest'
 import { readFileSync } from 'node:fs'
 
-const EXTRACTED = ['src/ui/TabBar.svelte', 'src/ui/screens/Accueil.svelte', 'src/ui/screens/Reviser.svelte', 'src/ui/screens/Quiz.svelte', 'src/ui/QuizSheet.svelte',
+const EXTRACTED = ['src/ui/celebration/objectif/Objectif.svelte', 'src/ui/TabBar.svelte', 'src/ui/screens/Accueil.svelte', 'src/ui/screens/Reviser.svelte', 'src/ui/screens/Quiz.svelte', 'src/ui/QuizSheet.svelte',
   'src/ui/screens/Session.svelte', 'src/ui/screens/MesCartes.svelte', 'src/ui/screens/PointsFaibles.svelte',
   'src/ui/screens/FicheCarte.svelte', 'src/ui/screens/Erreurs.svelte', 'src/ui/screens/Memo.svelte',
   'src/ui/screens/Apprendre.svelte', 'src/ui/screens/Lecon.svelte', 'src/ui/screens/GramTheme.svelte', 'src/ui/screens/Bientot.svelte',
