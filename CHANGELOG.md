@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.177.0 — 2026-12-23
+
+Anglais B2, lot 3 : 4 packs (presse, santé et mode de vie, droit, arts ; ≈ 117 mots et expressions hors doublons).
+
+- Leçons : inversion après adverbe négatif, futur antérieur et continu, conditionnels mixtes, phrases de mise en valeur ; 24 exercices
+- Contrôles : check:content, aller-retour de traduction à l'aveugle, relecture indépendante (non native) par pack, corrections appliquées
+- Les mots déjà présents dans un pack précédent ne sont pas répétés
+
 ## 0.176.0 — 2026-12-23
 
 Barza de profil redessinée en volume, comme dans les scènes du feu.

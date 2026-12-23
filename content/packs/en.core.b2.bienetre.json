@@ -1,0 +1,848 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.b2.bienetre",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Santé et mode de vie"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:bienetre",
+      "gram:future-perfect"
+    ],
+    "reviewedAt": "2026-12-22",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-22",
+        "note": "Création : mots et expressions sur la santé et le mode de vie, 1 leçon (futur antérieur et futur continu) et 6 exercices. En attente de la relecture indépendante."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-22",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (anglais américain, glosses, exemples, réponses acceptées). À valider par Léo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.bienetre.lifestyle",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "lifestyle",
+      "fr": "mode de vie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "A healthy lifestyle starts with sleep.",
+          "fr": "Un mode de vie sain commence par le sommeil."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.bienetre.nutrition",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "nutrition",
+      "fr": "nutrition",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Good nutrition helps children grow.",
+          "fr": "Une bonne nutrition aide les enfants à grandir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.bienetre.workout",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "workout",
+      "fr": "séance d'entraînement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I do a short workout every morning.",
+          "fr": "Je fais une courte séance d'entraînement chaque matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.bienetre.fitness",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "fitness",
+      "fr": "forme physique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "He works hard on his fitness.",
+          "fr": "Il travaille dur pour améliorer sa forme physique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.bienetre.stamina",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "stamina",
+      "fr": "endurance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Running builds stamina.",
+          "fr": "La course à pied développe l'endurance."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.bienetre.burnout",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "burnout",
+      "fr": "épuisement professionnel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "She took a month off after a burnout.",
+          "fr": "Elle a pris un mois de congé après un épuisement professionnel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.bienetre.insomnia",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "insomnia",
+      "fr": "insomnie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "He suffers from insomnia.",
+          "fr": "Il souffre d'insomnie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.bienetre.treatment",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "treatment",
+      "fr": "traitement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The treatment lasts six weeks.",
+          "fr": "Le traitement dure six semaines."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.bienetre.recovery",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "recovery",
+      "fr": "guérison, rétablissement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "His recovery was quick.",
+          "fr": "Son rétablissement a été rapide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.bienetre.meditation",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "meditation",
+      "fr": "méditation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Meditation helps me relax.",
+          "fr": "La méditation m'aide à me détendre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.bienetre.well-being",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "well-being",
+      "fr": "bien-être",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Sleep is essential for well-being.",
+          "fr": "Le sommeil est essentiel au bien-être."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.bienetre.addiction",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "addiction",
+      "fr": "dépendance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Sugar addiction is hard to break.",
+          "fr": "La dépendance au sucre est difficile à vaincre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.bienetre.calorie",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "calorie",
+      "fr": "calorie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "This snack has two hundred calories.",
+          "fr": "Cette collation contient deux cents calories."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.bienetre.prevent",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "prevent",
+      "fr": "empêcher, prévenir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Exercise can prevent many diseases.",
+          "fr": "L'exercice peut prévenir de nombreuses maladies."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.bienetre.cut-down-on",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "cut down on",
+      "fr": "réduire sa consommation de",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "cut down on",
+        "pp": "cut down on"
+      },
+      "examples": [
+        {
+          "text": "I'm trying to cut down on sugar.",
+          "fr": "J'essaie de réduire ma consommation de sucre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.bienetre.work-out",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "work out",
+      "fr": "faire de l'exercice",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "worked out",
+        "pp": "worked out"
+      },
+      "examples": [
+        {
+          "text": "I work out three times a week.",
+          "fr": "Je fais de l'exercice trois fois par semaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.bienetre.stretch",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "stretch",
+      "fr": "s'étirer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Stretch before you run.",
+          "fr": "Étire-toi avant de courir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.bienetre.sleep-in",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "sleep in",
+      "fr": "faire la grasse matinée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "slept in",
+        "pp": "slept in"
+      },
+      "examples": [
+        {
+          "text": "I like to sleep in on Sundays.",
+          "fr": "J'aime faire la grasse matinée le dimanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.bienetre.unhealthy",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "unhealthy",
+      "fr": "malsain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Fast food is unhealthy.",
+          "fr": "La restauration rapide est malsaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.bienetre.overweight",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "overweight",
+      "fr": "en surpoids",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Many adults are overweight.",
+          "fr": "Beaucoup d'adultes sont en surpoids."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.bienetre.balanced",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "balanced",
+      "fr": "équilibré",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Eat a balanced diet.",
+          "fr": "Adopte une alimentation équilibrée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.bienetre.sedentary",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "sedentary",
+      "fr": "sédentaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "A sedentary job can hurt your back.",
+          "fr": "Un travail sédentaire peut abîmer le dos."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.bienetre.chronic",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "chronic",
+      "fr": "chronique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "She has chronic back pain.",
+          "fr": "Elle a des douleurs chroniques au dos."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.bienetre.im-trying-to-eat-healthier",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "I'm trying to eat healthier.",
+      "fr": "J'essaie de manger plus sainement.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I'm trying to eat healthier this year.",
+          "fr": "J'essaie de manger plus sainement cette année."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.bienetre.i-need-to-get-in-shape",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "I need to get in shape.",
+      "fr": "Je dois me mettre en forme.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I need to get in shape before summer.",
+          "fr": "Je dois me remettre en forme avant l'été."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.bienetre.im-under-a-lot-of-stress",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "I'm under a lot of stress.",
+      "fr": "Je suis très stressé.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I'm under a lot of stress at work.",
+          "fr": "Je suis très stressé au travail."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.bienetre.i-feel-run-down",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "I feel run down.",
+      "fr": "Je me sens à plat.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I feel run down. I need a vacation.",
+          "fr": "Je me sens à plat. J'ai besoin de vacances."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.bienetre.an-ounce-of-prevention-is-wo",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "An ounce of prevention is worth a pound of cure.",
+      "fr": "Mieux vaut prévenir que guérir.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Get a checkup. An ounce of prevention is worth a pound of cure.",
+          "fr": "Fais un bilan de santé. Mieux vaut prévenir que guérir."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.bienetre.im-on-the-mend",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "I'm on the mend.",
+      "fr": "Je suis en voie de guérison.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Thanks for asking. I'm on the mend.",
+          "fr": "Merci de demander. Je suis en voie de guérison."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.bienetre.ill-have-quit-by-june",
+      "level": "B2",
+      "tags": [
+        "theme:bienetre"
+      ],
+      "text": "I'll have quit by June.",
+      "fr": "J'aurai arrêté d'ici juin.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I'll have quit smoking by June.",
+          "fr": "J'aurai arrêté de fumer d'ici juin."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.en.future-perfect",
+      "level": "B2",
+      "tags": [
+        "gram:future-perfect"
+      ],
+      "fr": "Le futur antérieur et le futur continu",
+      "title": {
+        "fr": "Le futur antérieur et le futur continu"
+      },
+      "teaser": "By June, I will have lost five kilos.",
+      "body": {
+        "fr": "- **By June, I will have lost five kilos** : d'ici juin, j'aurai perdu cinq kilos.\n- **This time tomorrow, I will be running** : demain à cette heure-ci, je courrai.\n- **She will have finished by Friday** : elle aura fini d'ici vendredi."
+      },
+      "idea": {
+        "fr": "Le **futur antérieur** (**will have** + participe passé) parle d'une action **terminée avant** un moment du futur : *By June, I will have lost five kilos*. Le **futur continu** (**will be** + verbe en **-ing**) parle d'une action **en cours** à un moment du futur : *This time tomorrow, I will be running*. On les rencontre souvent avec **by** (« d'ici ») et **by the time**."
+      },
+      "examples": [
+        {
+          "text": "By June, I will have lost five kilos.",
+          "fr": "D'ici juin, j'aurai perdu cinq kilos."
+        },
+        {
+          "text": "This time tomorrow, I will be running the marathon.",
+          "fr": "Demain à cette heure-ci, je serai en train de courir le marathon."
+        },
+        {
+          "text": "She will have finished by Friday.",
+          "fr": "Elle aura fini d'ici vendredi."
+        },
+        {
+          "text": "In five years, he will have been a doctor for ten years.",
+          "fr": "Dans cinq ans, cela fera dix ans qu'il est médecin."
+        }
+      ],
+      "pitfall": {
+        "fr": "Après **by the time**, on ne met pas **will** : *By the time you arrive, I will have cooked*, pas *By the time you will arrive*. Et ne confonds pas **will have lost** (action terminée) et **will be losing** (action en cours)."
+      },
+      "exercises": [
+        "ex.en.fperf-01",
+        "ex.en.fperf-02",
+        "ex.en.fperf-03",
+        "ex.en.fperf-04",
+        "ex.en.fperf-05",
+        "ex.en.fperf-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.fperf-01",
+      "level": "B2",
+      "tags": [
+        "gram:future-perfect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « will lose » ou « will have lost »."
+      },
+      "prompt": "By June, I {{will have lost}} five kilos.",
+      "fr": "D'ici juin, j'aurai perdu cinq kilos.",
+      "accept": {
+        "1": [
+          "will have lost"
+        ]
+      },
+      "explain": {
+        "fr": "Futur antérieur : « will have » + participe passé, pour une action terminée avant un moment futur."
+      },
+      "see": [
+        "gram.en.future-perfect"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.fperf-02",
+      "level": "B2",
+      "tags": [
+        "gram:future-perfect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « will finish » ou « will have finished »."
+      },
+      "prompt": "By next year, she {{will have finished}} her treatment.",
+      "fr": "D'ici l'an prochain, elle aura terminé son traitement.",
+      "accept": {
+        "1": [
+          "will have finished"
+        ]
+      },
+      "explain": {
+        "fr": "« By next year » indique une date limite : « will have » + participe passé."
+      },
+      "see": [
+        "gram.en.future-perfect"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.fperf-03",
+      "level": "B2",
+      "tags": [
+        "gram:future-perfect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « will run » ou « will be running » pour traduire la phrase."
+      },
+      "prompt": "This time tomorrow, I {{will be running}} the marathon.",
+      "fr": "Demain à cette heure-ci, je serai en train de courir le marathon.",
+      "accept": {
+        "1": [
+          "will be running"
+        ]
+      },
+      "explain": {
+        "fr": "Futur continu : « will be » + verbe en « -ing », pour une action en cours à un moment futur."
+      },
+      "see": [
+        "gram.en.future-perfect"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.fperf-04",
+      "level": "B2",
+      "tags": [
+        "gram:future-perfect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « will have » ou « will be having »."
+      },
+      "prompt": "Don't call at eight. We {{will be having}} dinner.",
+      "fr": "N'appelle pas à huit heures. Nous serons en train de dîner.",
+      "accept": {
+        "1": [
+          "will be having"
+        ]
+      },
+      "explain": {
+        "fr": "Action qui sera en cours à ce moment-là : « will be » + verbe en « -ing »."
+      },
+      "see": [
+        "gram.en.future-perfect"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.fperf-05",
+      "level": "B2",
+      "tags": [
+        "gram:future-perfect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « will cook » ou « will have cooked »."
+      },
+      "prompt": "By the time you arrive, I {{will have cooked}} dinner.",
+      "fr": "Quand tu arriveras, j'aurai préparé le dîner.",
+      "accept": {
+        "1": [
+          "will have cooked"
+        ]
+      },
+      "explain": {
+        "fr": "« By the time » + présent, et « will have » + participe passé pour l'action déjà terminée."
+      },
+      "see": [
+        "gram.en.future-perfect"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.fperf-06",
+      "level": "B2",
+      "tags": [
+        "gram:future-perfect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « will be » ou « will have been »."
+      },
+      "prompt": "In five years, he {{will have been}} a doctor for ten years.",
+      "fr": "Dans cinq ans, cela fera dix ans qu'il est médecin.",
+      "accept": {
+        "1": [
+          "will have been"
+        ]
+      },
+      "explain": {
+        "fr": "« Will have been » + durée : depuis combien de temps à ce moment futur."
+      },
+      "see": [
+        "gram.en.future-perfect"
+      ]
+    }
+  ]
+}
