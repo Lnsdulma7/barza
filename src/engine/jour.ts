@@ -50,7 +50,7 @@ export function plainLine(ro: string): string {
   return ro.replace(/\[([^\]]+)\]/g, '$1')
 }
 
-const ALLIES: AllyId[] = ['bunica', 'nanas', 'cumatra', 'andrei', 'nicu', 'lilia']
+const ALLIES: AllyId[] = ['bunica', 'nanas', 'cumatra', 'andrei', 'nicu', 'lilia', 'peggy', 'olly', 'rosie', 'dev', 'morwenna', 'hamish']
 
 /** Contrôles des scènes (bloquants en test) : éléments existants, crochets ↔ refs, mots couverts, pas de cédille. */
 export function checkScenes(file: ScenesFile, items: Map<string, { id: string }>): string[] {

@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.185.0 — 2026-12-23
+## 0.186.0 — 2026-12-23
 
 Barza encourage : une nouvelle scène aux trois quarts d'une session (demande de Léo), au niveau de la scène d'intro.
 
@@ -10,6 +10,15 @@ Barza encourage : une nouvelle scène aux trois quarts d'une session (demande de
 - Deux sons générés en code : la culbute, puis les petits pas quand il détale. « Claque et élan » reste, calé sur la bulle
 - Images gardées hors connexion. Animations réduites : Barza est déjà là, l'aile levée, avec sa bulle
 - Le lecteur d'images et la bulle de l'intro sont partagés entre les deux scènes (`src/ui/film/`)
+
+## 0.185.0 — 2026-12-23
+
+Scènes de la session du jour en anglais (A1).
+
+- 14 scènes (`scenes-en-1.json`) : salutations, famille, nourriture ; 5 éléments par scène, alliés anglais (Nan Peggy, Olly, Rosie, Dev, Morwenna, Hamish)
+- Les scènes se chargent selon la langue du monde (`scenesOfLang`) ; roumain inchangé (38 scènes) ; les contrôles des scènes acceptent les alliés anglais
+- Relecture indépendante (non native) faite : 9 corrections appliquées (contexte de la scène des langues, traductions, tutoiement)
+- Test `tests/jour-en.test.ts`
 
 ## 0.184.0 — 2026-12-23
 

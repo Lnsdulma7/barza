@@ -4,7 +4,9 @@ import scenes1 from '../../content/scenes/scenes-1.json'
 import scenes2 from '../../content/scenes/scenes-2.json'
 import scenes3 from '../../content/scenes/scenes-3.json'
 import scenes4 from '../../content/scenes/scenes-4.json'
+import scenesEn1 from '../../content/scenes/scenes-en-1.json'
 import { cheminBump, cheminToday, planJour, type CheminState, type ScenesFile } from '../engine/jour'
+import { BOOT_TARGET_LANG, type LangCode } from '../engine/langs'
 import { dayKey } from '../engine/xp'
 import { minutesFor, planMinutes } from '../engine/minutes'
 import { DEFAULT_PROFILE } from './db'
@@ -15,8 +17,22 @@ import { db, type BarzaDB } from './db'
 import { loadReviewContext } from './review-data'
 import { recordReview } from './reviews'
 
-/** Scènes dans l'ordre de jeu : lot 1, puis les lots suivants. */
-export const SCENES = [scenes1, scenes2, scenes3, scenes4].flatMap((f) => (f as ScenesFile).scenes)
+/** Scènes d'une langue apprise : le texte appris est sous `text` (format neutre) ou `ro` (roumain), lu comme `ro`. */
+function scenesOf(files: unknown[]): ScenesFile['scenes'] {
+  return (files as { scenes: Record<string, unknown>[] }[]).flatMap((f) =>
+    f.scenes.map((s) => ({
+      ...s,
+      lines: (s.lines as Record<string, unknown>[]).map((l) => ({ ...l, ro: (l.ro ?? l.text) as string })),
+    })),
+  ) as unknown as ScenesFile['scenes']
+}
+
+export const SCENES_RO = scenesOf([scenes1, scenes2, scenes3, scenes4])
+export const SCENES_EN = scenesOf([scenesEn1])
+export const scenesOfLang = (lang: LangCode) => (lang === 'en' ? SCENES_EN : SCENES_RO)
+
+/** Scènes du monde actif, dans l'ordre de jeu. */
+export const SCENES = scenesOfLang(BOOT_TARGET_LANG)
 
 export async function doneScenes(base: BarzaDB = db): Promise<Set<string>> {
   const rows = await base.achievements.where('id').startsWith('scene:').toArray()
