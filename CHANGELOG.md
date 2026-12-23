@@ -9,6 +9,7 @@ Parcours d'entrée et test de niveau.
 - Sans voix pour l'écoute, les 10 questions sont prises dans les autres blocs
 - La barre d'étapes du premier lancement ne passe plus de 7 à 2 crans quand on touche « English » : l'anglais suit le même parcours que le roumain
 - « Pourquoi apprends-tu cette langue ? » (évite « le anglais »)
+- Le thème de base est l’Ivoire (clair). Qui a déjà un thème enregistré le garde (Profil → Vestiaire pour changer)
 
 ## 0.199.0 — 2026-12-23
 

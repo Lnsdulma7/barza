@@ -84,7 +84,7 @@ export const CATALOGUE: Objet[] = CATALOGUE_TOUS.filter((o) => !o.monde || o.mon
 export const BY_ID = new Map(CATALOGUE.map((o) => [o.id, o]))
 
 /** Ce que porte la cigogne et l'app au départ (gratuit). */
-export const DEFAULT_LOOK = { theme: 'broderie', frise: 'damier', timbre: 'bois' }
+export const DEFAULT_LOOK = { theme: 'ivoire', frise: 'damier', timbre: 'bois' }
 
 export const SALE_PCT = 20
 

@@ -42,7 +42,7 @@ export const vestiaire = {
     tenue_lilia: 'Tenue de Lilia', tenue_nicu: 'Tenue de Nicu', tenue_bunica: 'Tenue de bunica',
   },
   vide: {
-    accessoire: 'Aucun', theme: 'Broderie', frise: 'Damier', timbre: 'Bois', titre: 'Aucun', confettis: 'Habituels',
+    accessoire: 'Aucun', theme: 'Ivoire', frise: 'Damier', timbre: 'Bois', titre: 'Aucun', confettis: 'Habituels',
     cri: 'Claquement', cadre: 'Aucun', bulle: 'Habituelle',
     tenue_lilia: 'Habituelle', tenue_nicu: 'Habituelle', tenue_bunica: 'Habituelle',
   },
