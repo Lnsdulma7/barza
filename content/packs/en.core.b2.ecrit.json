@@ -1,0 +1,1161 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.b2.ecrit",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Écrire un texte structuré"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:ecrit",
+      "gram:contrast-connectors"
+    ],
+    "reviewedAt": "2026-12-22",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-22",
+        "note": "Création : mots et expressions pour écrire un texte structuré, 1 leçon (although, despite, whereas) et 6 exercices. En attente de la relecture indépendante."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-22",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (anglais américain, glosses, exemples, réponses acceptées). À valider par Léo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.essay",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "essay",
+      "fr": "dissertation, essai",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I have to write an essay about climate change.",
+          "fr": "Je dois écrire une dissertation sur le changement climatique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.paragraph",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "paragraph",
+      "fr": "paragraphe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Start a new paragraph here.",
+          "fr": "Commence un nouveau paragraphe ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.introduction",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "introduction",
+      "fr": "introduction",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The introduction should be short.",
+          "fr": "L'introduction doit être courte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.thesis-statement",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "thesis statement",
+      "fr": "thèse (idée centrale)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Your thesis statement must be clear.",
+          "fr": "Ta thèse doit être claire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.outline",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "outline",
+      "fr": "plan (d'un texte)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Make an outline before you write.",
+          "fr": "Fais un plan avant d'écrire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.draft",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "draft",
+      "fr": "brouillon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "This is only a first draft.",
+          "fr": "Ce n'est qu'un premier brouillon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.proofread",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "proofread",
+      "fr": "relire (pour corriger)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Please proofread your essay.",
+          "fr": "Merci de relire ta dissertation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.edit",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "edit",
+      "fr": "réviser, corriger (un texte)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I edited the report.",
+          "fr": "J'ai révisé le rapport."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.cite",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "cite",
+      "fr": "citer (une source)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Always cite your sources.",
+          "fr": "Cite toujours tes sources."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.reference",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "reference",
+      "fr": "référence (bibliographique)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The list of references is at the end.",
+          "fr": "La liste de références est à la fin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.summary",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "summary",
+      "fr": "résumé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Write a short summary of the article.",
+          "fr": "Écris un court résumé de l'article."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.abstract",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "abstract",
+      "fr": "résumé (d'un article scientifique)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The abstract is about a hundred words long.",
+          "fr": "Le résumé fait environ cent mots."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.heading",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "heading",
+      "fr": "titre, intertitre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Add a heading to each section.",
+          "fr": "Ajoute un intertitre à chaque section."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.footnote",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "footnote",
+      "fr": "note de bas de page",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The footnote explains the term.",
+          "fr": "La note de bas de page explique le terme."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.statement",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "statement",
+      "fr": "déclaration, affirmation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The statement is not accurate.",
+          "fr": "L'affirmation n'est pas exacte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.example",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "example",
+      "fr": "exemple",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Give an example, please.",
+          "fr": "Donne un exemple, s'il te plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.illustrate",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "illustrate",
+      "fr": "illustrer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "This graph illustrates the trend.",
+          "fr": "Ce graphique illustre la tendance."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.highlight",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "highlight",
+      "fr": "souligner, mettre en évidence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "The report highlights three problems.",
+          "fr": "Le rapport met en évidence trois problèmes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.contrast",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "contrast",
+      "fr": "opposer, mettre en contraste",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "The author contrasts the two cities.",
+          "fr": "L'auteur oppose les deux villes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.despite",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "despite",
+      "fr": "malgré",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "préposition",
+      "examples": [
+        {
+          "text": "Despite the rain, we went out.",
+          "fr": "Malgré la pluie, nous sommes sortis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.in-spite-of",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "in spite of",
+      "fr": "en dépit de",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "préposition",
+      "examples": [
+        {
+          "text": "In spite of his age, he runs daily.",
+          "fr": "Malgré son âge, il court tous les jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.whereas",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "whereas",
+      "fr": "alors que",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "He likes tea, whereas I prefer coffee.",
+          "fr": "Il aime le thé, alors que je préfère le café."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.nevertheless",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "nevertheless",
+      "fr": "néanmoins",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "It was hard; nevertheless, we finished.",
+          "fr": "C'était dur ; néanmoins, nous avons fini."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.moreover",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "moreover",
+      "fr": "de plus",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Moreover, the price is lower.",
+          "fr": "De plus, le prix est plus bas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.furthermore",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "furthermore",
+      "fr": "en outre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Furthermore, the service is excellent.",
+          "fr": "En outre, le service est excellent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.in-addition",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "in addition",
+      "fr": "en outre, de plus",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "In addition, they offer free delivery.",
+          "fr": "En outre, ils proposent la livraison gratuite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.consequently",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "consequently",
+      "fr": "par conséquent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Consequently, sales dropped.",
+          "fr": "Par conséquent, les ventes ont baissé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.on-the-contrary",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "on the contrary",
+      "fr": "au contraire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "I didn't hate it. On the contrary, I enjoyed it.",
+          "fr": "Je n'ai pas détesté. Au contraire, j'ai aimé ça."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.for-instance",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "for instance",
+      "fr": "par exemple",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "For instance, you could take the train.",
+          "fr": "Par exemple, tu pourrais prendre le train."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.in-conclusion",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "in conclusion",
+      "fr": "en conclusion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "In conclusion, the plan is realistic.",
+          "fr": "En conclusion, le plan est réaliste."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.to-sum-up",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "to sum up",
+      "fr": "pour résumer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "To sum up, we need more time.",
+          "fr": "Pour résumer, nous avons besoin de plus de temps."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.briefly",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "briefly",
+      "fr": "brièvement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Let me briefly explain the idea.",
+          "fr": "Laisse-moi expliquer brièvement l'idée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.clearly",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "clearly",
+      "fr": "clairement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Please write clearly.",
+          "fr": "Écris clairement, s'il te plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.mainly",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "mainly",
+      "fr": "principalement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "The audience is mainly young people.",
+          "fr": "Le public est principalement composé de jeunes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.formal",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "formal",
+      "fr": "soutenu, formel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Use a formal tone in the letter.",
+          "fr": "Utilise un ton formel dans la lettre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.informal",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "informal",
+      "fr": "familier, informel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "An informal email is fine here.",
+          "fr": "Un e-mail informel convient ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.ecrit.concise",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "concise",
+      "fr": "concis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Keep your answer concise.",
+          "fr": "Garde ta réponse concise."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.ecrit.to-begin-with",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "To begin with,",
+      "fr": "Pour commencer,",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "To begin with, let's define the term.",
+          "fr": "Pour commencer, définissons le terme."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.ecrit.first-of-all",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "First of all,",
+      "fr": "Tout d'abord,",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "First of all, I'd like to thank you.",
+          "fr": "Tout d'abord, je voudrais vous remercier."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.ecrit.in-other-words",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "In other words,",
+      "fr": "En d'autres termes,",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "In other words, it costs too much.",
+          "fr": "En d'autres termes, ça coûte trop cher."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.ecrit.it-is-widely-believed-that",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "It is widely believed that …",
+      "fr": "On pense généralement que …",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "It is widely believed that sleep helps memory.",
+          "fr": "On pense généralement que le sommeil aide la mémoire."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.ecrit.this-suggests-that",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "This suggests that …",
+      "fr": "Cela suggère que …",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "This suggests that prices will rise.",
+          "fr": "Cela suggère que les prix vont monter."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.ecrit.on-balance",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "On balance,",
+      "fr": "Tout bien considéré,",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "On balance, the benefits outweigh the risks.",
+          "fr": "Tout bien considéré, les avantages l'emportent sur les risques."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.ecrit.to-whom-it-may-concern",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "To Whom It May Concern,",
+      "fr": "À l'attention de qui de droit,",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "To Whom It May Concern, I am writing to apply.",
+          "fr": "À l'attention de qui de droit, je vous écris pour postuler."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.ecrit.i-look-forward-to-hearing-fr",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "I look forward to hearing from you.",
+      "fr": "Dans l'attente de votre réponse.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Thank you. I look forward to hearing from you.",
+          "fr": "Merci. Dans l'attente de votre réponse."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.ecrit.sincerely",
+      "level": "B2",
+      "tags": [
+        "theme:ecrit"
+      ],
+      "text": "Sincerely,",
+      "fr": "Cordialement,",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Thank you for your time. Sincerely, Anna",
+          "fr": "Merci de votre temps. Cordialement, Anna"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.en.contrast-connectors",
+      "level": "B2",
+      "tags": [
+        "gram:contrast-connectors"
+      ],
+      "fr": "Le contraste : although, despite, whereas",
+      "title": {
+        "fr": "Le contraste : although, despite, whereas"
+      },
+      "teaser": "Although it rained, we went out.",
+      "body": {
+        "fr": "- **Although it was raining, we went for a walk** : bien qu'il pleuve, nous sommes allés nous promener.\n- **Despite the rain, we went for a walk** : malgré la pluie, nous sommes allés nous promener.\n- **He likes tea, whereas I prefer coffee** : il aime le thé, alors que je préfère le café."
+      },
+      "idea": {
+        "fr": "Pour exprimer le **contraste**, **although** (et **though**) est suivi d'une **phrase complète** (sujet + verbe), alors que **despite** et **in spite of** sont suivis d'un **nom** ou d'un **verbe en -ing**. **Whereas** et **while** opposent deux idées. Pour commencer une nouvelle phrase, on utilise **however** ou **nevertheless**."
+      },
+      "examples": [
+        {
+          "text": "Although it was raining, we went for a walk.",
+          "fr": "Bien qu'il pleuve, nous sommes allés nous promener."
+        },
+        {
+          "text": "Despite the rain, we went for a walk.",
+          "fr": "Malgré la pluie, nous sommes allés nous promener."
+        },
+        {
+          "text": "He likes tea, whereas I prefer coffee.",
+          "fr": "Il aime le thé, alors que je préfère le café."
+        },
+        {
+          "text": "In spite of the delay, we arrived on time.",
+          "fr": "Malgré le retard, nous sommes arrivés à l'heure."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *Despite of the rain* : on dit **despite** tout seul ou **in spite of**. Et ne mets pas de phrase complète après **despite** : *Despite it was raining* est faux, dis *Although it was raining*."
+      },
+      "exercises": [
+        "ex.en.contrast-01",
+        "ex.en.contrast-02",
+        "ex.en.contrast-03",
+        "ex.en.contrast-04",
+        "ex.en.contrast-05",
+        "ex.en.contrast-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.contrast-01",
+      "level": "B2",
+      "tags": [
+        "gram:contrast-connectors"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « Although » ou « Despite »."
+      },
+      "prompt": "{{Although}} it was raining, we went for a walk.",
+      "fr": "Bien qu'il pleuve, nous sommes allés nous promener.",
+      "accept": {
+        "1": [
+          "Although"
+        ]
+      },
+      "explain": {
+        "fr": "« Although » + sujet + verbe."
+      },
+      "see": [
+        "gram.en.contrast-connectors"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.contrast-02",
+      "level": "B2",
+      "tags": [
+        "gram:contrast-connectors"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « Although » ou « Despite »."
+      },
+      "prompt": "{{Despite}} the rain, we went for a walk.",
+      "fr": "Malgré la pluie, nous sommes allés nous promener.",
+      "accept": {
+        "1": [
+          "Despite",
+          "In spite of"
+        ]
+      },
+      "explain": {
+        "fr": "« Despite » + nom."
+      },
+      "see": [
+        "gram.en.contrast-connectors"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.contrast-03",
+      "level": "B2",
+      "tags": [
+        "gram:contrast-connectors"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « whereas » ou « because »."
+      },
+      "prompt": "He likes tea, {{whereas}} I prefer coffee.",
+      "fr": "Il aime le thé, alors que je préfère le café.",
+      "accept": {
+        "1": [
+          "whereas",
+          "while"
+        ]
+      },
+      "explain": {
+        "fr": "« Whereas » oppose deux idées."
+      },
+      "see": [
+        "gram.en.contrast-connectors"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.contrast-04",
+      "level": "B2",
+      "tags": [
+        "gram:contrast-connectors"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « In spite of » ou « Although »."
+      },
+      "prompt": "{{In spite of}} the delay, we arrived on time.",
+      "fr": "Malgré le retard, nous sommes arrivés à l'heure.",
+      "accept": {
+        "1": [
+          "In spite of",
+          "Despite"
+        ]
+      },
+      "explain": {
+        "fr": "« In spite of » + nom, comme « despite »."
+      },
+      "see": [
+        "gram.en.contrast-connectors"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.contrast-05",
+      "level": "B2",
+      "tags": [
+        "gram:contrast-connectors"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « Despite » ou « Although »."
+      },
+      "prompt": "{{Despite}} being tired, she kept working.",
+      "fr": "Malgré la fatigue, elle a continué à travailler.",
+      "accept": {
+        "1": [
+          "Despite",
+          "In spite of"
+        ]
+      },
+      "explain": {
+        "fr": "« Despite » + verbe en « -ing »."
+      },
+      "see": [
+        "gram.en.contrast-connectors"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.contrast-06",
+      "level": "B2",
+      "tags": [
+        "gram:contrast-connectors"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « Nevertheless » ou « Moreover »."
+      },
+      "prompt": "It was hard. {{Nevertheless}}, we finished.",
+      "fr": "C'était dur. Néanmoins, nous avons fini.",
+      "accept": {
+        "1": [
+          "Nevertheless",
+          "However"
+        ]
+      },
+      "explain": {
+        "fr": "« Nevertheless » marque le contraste."
+      },
+      "see": [
+        "gram.en.contrast-connectors"
+      ]
+    }
+  ]
+}
