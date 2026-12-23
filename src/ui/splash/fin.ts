@@ -5,6 +5,8 @@
 let done!: () => void
 const fin = new Promise<void>((r) => { done = r; setTimeout(r, 4000) })
 export const finOuverture = () => done()
+/** L'écran d'ouverture est fermé (la scène d'intro du premier lancement démarre ici). */
+export const pliFini = fin
 
 let held = false
 let feteDone!: () => void
