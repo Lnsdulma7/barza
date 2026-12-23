@@ -1,12 +1,21 @@
 # Changelog
 
-## 0.163.0 — 2026-12-23
+## 0.164.0 — 2026-12-23
 
 Accueil : scène des lavandes refaite avec le nouveau Barza.
 
 - **Champ de lavandes** (été, en journée) : Barza a l'aspect de la nouvelle scène du feu (tête à grands pans de papier, écharpe plissée), debout et de profil. Lavandes, terre, puits et village refaits dans le même rendu ; cadrage, ciel, soleil et nuages inchangés
 - Boucle de 12 s refaite : elle plonge le bec dans la lavande, éternue les yeux plissés, s'ébroue, puis le papillon se pose sur son bec
 - Même poids d’images (185 Ko) et même charge mesurée que la scène précédente
+
+## 0.163.0 — 2026-12-23
+
+Parcours d'entrée refait (planche parcours4) : langue, niveau ressenti, raisons, encouragement, rythme, chiffres, promesse, puis le test.
+
+- **Écrans** : niveau ressenti (5 choix) et raisons d'apprendre (plusieurs, avec pictos origami sur fonds de couleurs différentes) ; Barza accuse réception (3 phrases par raison, phrases dédiées pour 5 paires, modèle pour les autres) ; rythme 5/10/15/30 min ; « En une semaine » avec les chiffres du moteur (mots nouveaux, scènes, phrases dites à voix haute) ; promesse « Dans un mois, tu pourras… » selon les raisons et le niveau ressenti, avec le frère de Barza
+- **Test** : il commence par le niveau ressenti et préfère, à niveau égal, une question d'une raison choisie ; écran d'entrée avec Vulpița ; une barre verte par question ; réponse choisie encadrée d'encre ; écran « Tu t'en sors bien ! » avant la suite
+- Les anciennes étapes voix, objectif en XP et sauvegarde disparaissent du premier lancement (voix et sauvegarde restent dans Réglages) ; le stockage durable est demandé sans bruit
+- Sélection verte sur les tuiles de langue ; `profile.ressenti` et `profile.raisons` enregistrés (sans migration)
 
 ## 0.162.0 — 2026-12-23
 
@@ -15,7 +24,7 @@ Anglais : deuxième pack B1.
 - **Donner son avis** (B1) : 41 mots et 10 expressions (opinion, accord, désaccord, connecteurs), une leçon sur le premier conditionnel (if + présent, will), 6 exercices. Relecture indépendante et aller-retour de traduction faits, corrections appliquées
 - L'anglais compte 21 packs, environ 1 080 éléments
 
-## 0.161.0
+## 0.161.0 — 2026-12-23
 
 Un seul test de niveau, adaptatif.
 
