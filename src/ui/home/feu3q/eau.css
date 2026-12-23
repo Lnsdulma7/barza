@@ -1,0 +1,24 @@
+/* Étangs (automne, pluie, gelé) et plage, de jour et de nuit : base commune des 8 scènes.
+   Généré avec les fragments etang-*.html et plage*.html par scenes-etang-plage-v2/src/anime.py (dossier du projet). */
+.eau { position: relative; width: 100%; height: 100%; aspect-ratio: 260 / 182; overflow: hidden; contain: paint; container-type: inline-size; }
+/* --u = 1 unité du dessin (repère 260 x 182). */
+.eau-st { position: absolute; inset: 0; --u: calc(100cqw / 260); }
+.eau-st * { position: absolute; }
+.eau-st svg { inset: 0; width: 100%; height: 100%; overflow: hidden; }
+.eau-st svg * { position: static; }
+.eau-g, .eau-pl { inset: 0; }
+.eau-halo { background: radial-gradient(closest-side, rgba(255, 240, 196, .42), rgba(190, 205, 255, .16) 48%, transparent); mix-blend-mode: screen; }
+.eau-om { border-radius: 50%; background: rgba(74, 44, 20, .34); filter: blur(calc(var(--u) * 1.4)); }
+.eau-pied { background: rgba(30, 30, 50, .42); filter: blur(calc(var(--u) * 1)); }
+
+/* Barza touché : petit saut */
+.poke .eau-pk { animation: eau-poke .5s ease-out 1 !important; }
+@keyframes eau-poke { 0% { transform: none; } 25% { transform: translateY(-4%); } 50% { transform: none; } 70% { transform: translateY(-1.5%); } 100% { transform: none; } }
+
+/* Animations réduites : pose calme, sans vague, neige, pluie ni fissures */
+@media (prefers-reduced-motion: reduce) {
+  .eau *, .poke .eau-pk { animation: none !important; }
+  .eau-fx { display: none; }
+}
+:root.reduce-motion .eau *, :root.reduce-motion .poke .eau-pk { animation: none !important; }
+:root.reduce-motion .eau-fx { display: none; }
