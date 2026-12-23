@@ -2,19 +2,30 @@
   import { t } from '../../i18n'
   import { tx } from '../../engine/langs'
   import SonIcone from '../SonIcone.svelte'
-  // O4 : test de positionnement en 4 blocs. Pas de correction affichée pendant le test :
+  import Cigogne from '../Cigogne.svelte'
+  // O4 : test de positionnement, en 4 blocs. Pas de correction affichée pendant le test :
   // le bilan arrive en O5. « Je ne sais pas » compte comme une erreur, sans pénalité de plus.
+  // Test unique à longueur adaptative (plus de choix « rapide »/« complet », voir placement.ts) :
+  // on pose d'abord le cœur (12 questions) puis, seulement si le profil est avancé ou ambigu,
+  // on enchaîne sur les questions restantes sans que l'utilisateur ait rien à choisir.
   import './onboarding.css'
   import data from '../../../content/placement/test-positionnement.json'
-  import { placementSubset, scorePlacement, shuffledChoices, type Outcome, type PlacementMode, type PlacementResult, type PlacementTest } from '../../engine/placement'
+  import { placementCore, placementContinuation, scorePlacement, shouldContinuePlacement, shuffledChoices, type Outcome, type PlacementResult, type PlacementTest } from '../../engine/placement'
   import { romanianVoices, speakTarget } from '../speech'
   import { db } from '../../db/db'
 
-  let { onDone, mode = 'complet' }: { onDone: (r: PlacementResult | null) => void; mode?: PlacementMode } = $props()
+  let { onDone }: { onDone: (r: PlacementResult | null) => void } = $props()
 
-  const test = placementSubset(data as unknown as PlacementTest, mode)
-  const blocks = test.blocks
-  const total = blocks.reduce((n, b) => n + b.questions.length, 0)
+  const full = data as unknown as PlacementTest
+  const core = placementCore(full)
+
+  const coreLen = core.blocks.reduce((n, b) => n + b.questions.length, 0)
+
+  let blocks = $state(core.blocks)
+  let extended = $state(false)
+  /** Écran « On continue un peu » entre le cœur et la suite : pas de surprise, pas de « Bloc 1 » qui revient. */
+  let showTransition = $state(false)
+  let total = $derived(blocks.reduce((n, b) => n + b.questions.length, 0))
 
   let b = $state(0)
   let q = $state(0)
@@ -27,6 +38,11 @@
   let question = $derived(block.questions[q])
   let choices = $derived(shuffledChoices(question))
   let number = $derived(blocks.slice(0, b).reduce((n, x) => n + x.questions.length, 0) + q + 1)
+  /** Compteur affiché : relatif à la phase en cours (n/12, puis n/16 max pendant la suite), jamais le total cumulé. */
+  let phaseNumber = $derived(extended ? number - coreLen : number)
+  let phaseMax = $derived(extended ? total - coreLen : coreLen)
+  /** Pendant l'écran de transition, on ne montre pas encore les segments de la suite (pas de surprise avant qu'elle soit confirmée). */
+  let segCount = $derived(showTransition ? core.blocks.length : blocks.length)
   let longChoices = $derived(choices.some((c) => c.length > 22))
 
   /** Découpe `**mot**` pour mettre le mot ciblé en valeur. */
@@ -54,41 +70,74 @@
       q++
       if (block.audio) speakTarget(block.questions[q].ro, { lang: 'ro' })
     } else if (b + 1 < blocks.length) enterBlock(b + 1)
-    else finish()
+    else continueOrFinish()
     window.scrollTo(0, 0)
   }
 
-  function finish() {
-    if (Object.keys(answers).length === 0) return onDone(null)
-    onDone(scorePlacement(test, answers))
+  /** Fin du cœur : on continue avec les questions restantes sur un profil avancé ou ambigu, sinon on conclut. */
+  function continueOrFinish() {
+    if (!extended && shouldContinuePlacement(scorePlacement(full, answers))) {
+      extended = true
+      const rest = placementContinuation(full, core).blocks
+      blocks = [...blocks, ...rest]
+      showTransition = true
+      return
+    }
+    finish()
   }
 
+  function confirmExtension() {
+    showTransition = false
+    enterBlock(b + 1)
+  }
+
+  /** Le cœur (12 questions, 1 par niveau et par bloc) est la plus petite base qui donne un score fiable : en dessous, un niveau peut n'avoir aucune réponse et retomber à 0 par défaut. */
+  const coreQuestionIds = core.blocks.flatMap((bl) => bl.questions.map((qn) => qn.id))
+  function coreComplete() {
+    return coreQuestionIds.every((id) => answers[id] !== undefined)
+  }
+
+  function finish() {
+    onDone(scorePlacement(full, answers))
+  }
+
+  /** Quitter en pleine suite (cœur déjà complet) garde le score au lieu de tout jeter ; avant la fin du cœur, le résultat ne serait pas fiable. */
   function quit() {
-    onDone(null)
+    onDone(coreComplete() ? scorePlacement(full, answers) : null)
   }
 </script>
 
 <div class="ob">
   <div class="top">
     <div class="segs" role="progressbar" aria-label={t('placementTest.avancementAria')} aria-valuemin="1" aria-valuemax={total} aria-valuenow={number}>
-      {#each blocks as _, i}<div class:done={i < b} class:cur={i === b}></div>{/each}
+      {#each Array.from({ length: segCount }) as _, i}<div class:done={i < b} class:cur={i === b}></div>{/each}
     </div>
     <button class="x" aria-label={t('placementTest.quitterAria')} onclick={quit}>
       <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
     </button>
   </div>
-  <div class="meta">
-    <span class="ob-kicker">{t('placementTest.bloc', { n: b + 1, total: blocks.length, titre: tx(block.title) })}</span>
-    {#if !skippedAudio}<span class="muted">{t('placementTest.question', { n: number })}</span>{/if}
-  </div>
+  {#if !showTransition}
+    <div class="meta">
+      <span class="ob-kicker">{t('placementTest.bloc', { titre: tx(block.title) })}</span>
+      {#if !skippedAudio}<span class="muted">{t(extended ? 'placementTest.questionMax' : 'placementTest.question', { n: phaseNumber, max: phaseMax })}</span>{/if}
+    </div>
+  {/if}
 
-  {#if skippedAudio}
+  {#if showTransition}
+    <div class="ob-head">
+      <Cigogne humeur="fiere" taille={96} />
+      <h1>{t('placementTest.onContinue')}</h1>
+    </div>
+    <p class="muted transition-txt">{t('placementTest.onContinueTexte', { max: total - coreLen })}</p>
+    <div class="ob-fill"></div>
+    <div class="ob-cta"><button class="btn block" onclick={confirmExtension}>{t('placementTest.continuer')}</button></div>
+  {:else if skippedAudio}
     <div class="ob-head">
       <h1>{t('placementTest.blocPasse')}</h1>
       <p>{t('placementTest.blocPasseTexte')}</p>
     </div>
     <div class="ob-fill"></div>
-    <div class="ob-cta"><button class="btn block" onclick={() => (b + 1 < blocks.length ? enterBlock(b + 1) : finish())}>{t('placementTest.continuer')}</button></div>
+    <div class="ob-cta"><button class="btn block" onclick={() => (b + 1 < blocks.length ? enterBlock(b + 1) : continueOrFinish())}>{t('placementTest.continuer')}</button></div>
   {:else}
     <div class="prompt">
       <span class="muted instr">{tx(question.instruction)}</span>
@@ -138,4 +187,5 @@
   .choices.long button { flex-basis: 100%; font-size: 15px; text-align: left; }
   .choices button.sel { background: var(--sel-bg); }
   .btn:disabled { opacity: .45; cursor: default; }
+  .transition-txt { text-align: center; font-size: 14px; line-height: 1.45; padding: 0 8px; }
 </style>

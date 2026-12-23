@@ -1,11 +1,21 @@
 # Changelog
 
-## 0.161.0 — 2026-12-23
+## 0.162.0 — 2026-12-23
 
 Anglais : deuxième pack B1.
 
 - **Donner son avis** (B1) : 41 mots et 10 expressions (opinion, accord, désaccord, connecteurs), une leçon sur le premier conditionnel (if + présent, will), 6 exercices. Relecture indépendante et aller-retour de traduction faits, corrections appliquées
 - L'anglais compte 21 packs, environ 1 080 éléments
+
+## 0.161.0
+
+Un seul test de niveau, adaptatif.
+
+- **Test de niveau** : plus de choix entre test rapide et test complet (retiré après un benchmark des concurrents — aucun ne fait poser ce choix). Un seul test : il pose toujours le cœur (12 questions, une par niveau et par bloc), puis continue sur les 16 questions restantes seulement si le profil est avancé ou ambigu et pas un sans-faute ; sinon il s'arrête là. Lien « Je débute » toujours disponible
+- Pendant la suite, l'écran ne réaffiche plus « Bloc 1 sur 8 » : titre de bloc nu + compteur relatif à la phase (n/12 puis n/16 max), et un écran « On continue un peu » (cigogne) prévient une seule fois avant d'enchaîner, sans surprise
+- Quitter en pleine suite garde le score déjà acquis (le cœur complet suffit à un résultat fiable) au lieu de tout jeter
+- Points moteur prêts pour l'écran « niveau ressenti + raisons d'apprendre » (maquette dans un autre fil) : le ressenti choisit l'ordre de départ du cœur par bloc, les raisons orientent la question retenue à thème égal (28 questions taguées) ; aucun des deux ne change le nombre de questions ni la règle d'arrêt
+- Le bonus d'XP de bienvenue après le test (`testBonusXp`/`grantTestBonus`) est retiré : la série se valide désormais au temps actif (depuis le 23 décembre), un bonus d'XP ne validerait donc plus rien. La page de série validée après le test reste à faire, sans rien stocker de plus (fil « Maquetter les tests de niveau »)
 
 ## 0.160.0
 

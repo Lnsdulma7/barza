@@ -20,7 +20,6 @@
   import LangTiles from '../LangTiles.svelte'
   import { getTargetLang, getUiLang, isLangCode, LANG_NAMES, LEARN_LANGS, UI_LANGS, type LangCode } from '../../engine/langs'
   import { changeTargetLang, changeUiLang } from '../../i18n/ui-lang'
-  import type { PlacementMode } from '../../engine/placement'
 
   type Step = 'o0' | 'o1' | 'o2' | 'o3' | 'o3t' | 'o4' | 'o5' | 'o6'
   const testOnly = onboarding.mode === 'test'
@@ -30,7 +29,6 @@
   const savedTarget = sessionStorage.getItem(SAVED_TARGET)
   let chosenTarget = $state<LangCode>(isLangCode(savedTarget) && LEARN_LANGS.some((l) => l.code === savedTarget) ? savedTarget : getTargetLang())
   let uiOpen = $state(false)
-  let testMode = $state<PlacementMode>('complet')
   // Voix, test de niveau et accueil sont écrits pour le roumain : pour une autre langue, le parcours est plus court.
   let ORDER = $derived<Step[]>(chosenTarget === 'ro' ? ['o0', 'o1', 'o2', 'o3', 'o3t', 'o4', 'o5', 'o6'] : ['o0', 'o3', 'o6'])
 
@@ -134,7 +132,7 @@
 </script>
 
 {#if step === 'o4'}
-  <PlacementTest onDone={testDone} mode={testMode} />
+  <PlacementTest onDone={testDone} />
 {:else if step === 'o5' && result}
   <PlacementResult {result} dots={testOnly ? null : index} onNext={() => (testOnly ? close() : next('o6'))} onSkip={() => (testOnly ? close() : next('o6'))} />
 {:else}
@@ -170,19 +168,12 @@
 
     {:else if step === 'o3t'}
       <div class="ob-head">
+        <Cigogne humeur="fiere" taille={96} />
         <h1>{t('premiereLangue.niveauTitre', { langue: t('langues.ro') })}</h1>
       </div>
-      <div class="goals" role="radiogroup" aria-label={t('premiereLangue.aria')}>
-        {#each ['rapide', 'complet'] as const as m}
-          <label class="goal" class:sel={testMode === m}>
-            <input type="radio" name="testmode" value={m} bind:group={testMode} />
-            <span class="radio" aria-hidden="true"></span>
-            <span class="txt">
-              <span class="t">{t(`premiereLangue.${m}.nom`)}{#if m === 'complet'}<span class="reco">{t('premiereLangue.conseille')}</span>{/if}</span>
-              <span class="d">{t(`premiereLangue.${m}.detail`)}</span>
-            </span>
-          </label>
-        {/each}
+      <div class="ob-box test-info">
+        <span class="t">{t('premiereLangue.test.nom')}</span>
+        <span class="d">{t('premiereLangue.test.detail')}</span>
       </div>
       <div class="ob-fill"></div>
       <div class="ob-cta">
@@ -328,6 +319,10 @@
   .voice-pick select { min-height: 44px; background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: var(--radius-s); padding: 0 10px; font: inherit; }
   .help { margin-top: 12px; font-size: 14px; }
   .help ol { margin: 0 0 12px; padding-left: 1.2em; display: grid; gap: 4px; }
+
+  .test-info { display: grid; gap: 6px; margin-top: 20px; }
+  .test-info .t { font-size: 16px; font-weight: 700; }
+  .test-info .d { font-size: 14px; color: var(--text-2); line-height: 1.45; }
 
   .goals { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 10px; padding: 20px 0; }
   .goal { display: flex; align-items: center; gap: 14px; padding: 14px 16px; background: var(--surface); border: 0; border-radius: var(--radius); cursor: pointer; }
