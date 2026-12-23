@@ -1,4 +1,4 @@
-// Textes du moteur des suggestions, du rappel quotidien, des encouragements et du duel contre le fantôme.
+// Textes du moteur des suggestions, du rappel quotidien, des encouragements (étiquette) et du duel contre le fantôme.
 // Les répliques `ro` des alliés et de Barza sont du contenu d'apprentissage.
 export const rappelsMoteur = {
   laGrammaire: 'la grammaire',
@@ -15,11 +15,6 @@ export const rappelsMoteur = {
   carteARevoir: { one: '{n} carte à revoir', other: '{n} cartes à revoir' },
   corps: 'Quand tu veux, ça prend 5 minutes.',
   duel: { devant: 'tu mènes', egalite: 'à égalité', derriere: 'le fantôme mène' },
-  encouragement: {
-    effort: { ro: 'Hai, încă puțin!', fr: 'Allez, encore un petit effort !' },
-    presque: { ro: 'Ești aproape!', fr: 'Tu y es presque !' },
-    toutAinsi: { ro: 'Ține-o tot așa!', fr: 'Continue comme ça !' },
-  },
   tagFin: 'Presque au bout',
   tagReste: { one: 'Plus qu’une question', other: 'Plus que {n} questions' },
 } as const
