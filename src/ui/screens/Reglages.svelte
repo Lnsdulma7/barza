@@ -8,6 +8,7 @@
   import { dayKey } from '../../engine/xp'
   import { minutesFor } from '../../engine/minutes'
   import MinutesSheet from '../xp/MinutesSheet.svelte'
+  import VoiceSheet from '../VoiceSheet.svelte'
   import { openPlacementTest } from '../onboarding/state.svelte'
   import { exportAll, downloadBackup, importAll } from '../../db/backup-io'
   import { isNativeApp } from '../../platform/native'
@@ -20,7 +21,7 @@
   import { localeOf } from '../../i18n/helpers'
   import LangSheet from '../LangSheet.svelte'
   import { changeTargetLang, changeUiLang } from '../../i18n/ui-lang'
-  import { getTargetLang, getUiLang, LANG_NAMES, UI_LANGS, type LangCode } from '../../engine/langs'
+  import { getTargetLang, getUiLang, LANG_NAMES, LEARN_LANGS, UI_LANGS, type LangCode } from '../../engine/langs'
 
   let langChanging = $state(false)
   let langOpen = $state(false)
@@ -38,6 +39,7 @@
   const profile = liveQuery(() => db.profile.get('me'))
   let minutesNow = $derived(minutesFor({ ...DEFAULT_PROFILE, ...($profile ?? {}) }, dayKey(new Date())))
   let minutesOpen = $state(false)
+  let voiceLang = $state<LangCode | null>(null)
   let s = $derived<Settings>({ ...DEFAULT_SETTINGS, ...($settings ?? {}) })
 
   let persisted = $state<boolean | null>(null)
@@ -161,6 +163,12 @@
     <p class="muted note">{t('reglages.silencieuxAide')}</p>
     <Switch label={t('reglages.vibrations')} checked={s.vibrations} onchange={(e) => { const on = e.currentTarget.checked; save({ vibrations: on }); if (on) navigator.vibrate?.(VIBRATIONS.faux) }} />
     <Switch label={t('reglages.reduire')} checked={s.reduceMotion} onchange={(e) => save({ reduceMotion: e.currentTarget.checked })} />
+    {#each LEARN_LANGS as l}
+      <button class="row" onclick={() => (voiceLang = l.code)} aria-haspopup="dialog">
+        <span>{t('voix.ligne', { langue: l.name })}</span><span class="val">{s.voices?.[l.code] ? t('voix.perso') : t('voix.auto')}
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span>
+      </button>
+    {/each}
   </div>
   {#if s.themeAuto}<p class="muted note">{t('reglages.themeAutoNote')}</p>{/if}
   <p class="muted note">{t('reglages.prononciation')}</p>
@@ -228,6 +236,7 @@
   <p class="muted note center">{t('reglages.version', { version: __APP_VERSION__ })}</p>
 </section>
 
+{#if voiceLang}<VoiceSheet lang={voiceLang} onclose={() => (voiceLang = null)} />{/if}
 {#if minutesOpen}<MinutesSheet current={minutesNow} onclose={() => (minutesOpen = false)} />{/if}
 {#if langOpen}<LangSheet onpick={(c) => { langOpen = false; switchTarget(c) }} onclose={() => (langOpen = false)} />{/if}
 
@@ -237,7 +246,7 @@
   .group { padding: 4px 16px; display: grid; }
   .group > :global(* + *) { box-shadow: 0 -1px 0 var(--line); }
   .vol select { min-height: 44px; max-width: 50%; background: var(--surface-2); color: var(--text); border: 0; border-radius: 12px; padding: 0 12px; font: inherit; }
-  .vol input { width: 45%; min-height: 44px; accent-color: var(--accent, #D9A441); }
+  .vol input { width: 45%; min-height: 44px; accent-color: var(--sq-on); }
   .row { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; background: none; border: 0; padding: 0; color: var(--text); text-align: left; cursor: pointer; }
   .lbl { display: flex; flex-direction: column; gap: 2px; }
   .lbl small { font-size: 13px; color: var(--text-2); }

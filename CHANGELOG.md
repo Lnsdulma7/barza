@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.165.0 — 2026-12-23
+## 0.168.0 — 2026-12-23
 
 Barza de profil redessinée en volume, comme dans les scènes du feu.
 
@@ -8,6 +8,30 @@ Barza de profil redessinée en volume, comme dans les scènes du feu.
 - **Partout où elle est de profil** : sessions, profil, vestiaire, pages plein écran, fêtes, carte postale, page « De retour au nid ». Les 19 accessoires sont recalés ; les coiffes cachent la huppe, les lunettes sont dessinées de profil. Barza cligne des yeux, et son aile bat depuis l'épaule quand elle fête
 - **Ouverture de l'app « Le pli »** (choisie le 2026-12-19) : une feuille se plie en quatre, devient Barza dans une salve de confettis, puis le salut du moment et sa traduction ; froissements de papier, țambal et clochettes. Elle remplace « Point de croix »
 - **Icônes** : Barza découpée dans du papier crème sur un fond rouge plié (PWA, Android, iOS, pastille de notification). Nouveaux noms de fichiers, pour que le téléphone voie le changement
+
+## 0.167.0 — 2026-12-23
+
+Choix de la voix pour chaque langue apprise.
+
+- **Réglages > Voix** : une ligne par langue apprise (roumain, anglais) ; la feuille liste les voix de l'appareil, lit une phrase d'essai dans la langue et garde le choix (`settings.voices`, déjà lu par la synthèse vocale). Sans voix pour la langue, aide d'installation sur Android et bouton « Réessayer »
+- `voicesOfLang(lang)` remplace la recherche réservée au roumain (`romanianVoices` reste pour le test de niveau)
+- Le curseur du volume des Réglages passe au vert (le rouge reste réservé au bouton principal)
+
+## 0.166.0 — 2026-12-23
+
+Anglais : premiers packs B2.
+
+- **Société et vie publique** (discours rapporté), **Sciences et technologie** (troisième conditionnel), **Entreprise et économie** (propositions relatives) et **Débattre et argumenter** (modaux au passé) : 1 leçon et 6 exercices chacun, mots déjà présents dans un pack précédent retirés
+- Relecture indépendante et aller-retour de traduction faits pour chaque pack, corrections appliquées (réponses alternatives acceptées dans les exercices)
+- L'anglais compte 33 packs : environ 1 440 mots et expressions différents
+
+## 0.165.0 — 2026-12-23
+
+Anglais : quatre autres packs B1, le niveau B1 atteint son volume cible.
+
+- **Relations et caractère** (comparatif et superlatif), **Argent et banque** (second conditionnel), **Culture et traditions** (passif) et **Raconter une histoire** (prétérit et « past continuous ») : 1 leçon et 6 exercices chacun, mots déjà présents dans un pack précédent retirés
+- Relecture indépendante et aller-retour de traduction faits pour chaque pack, corrections appliquées
+- L'anglais compte 29 packs : environ 1 250 mots et expressions différents (A1 550, A2 380, B1 400)
 
 ## 0.164.0 — 2026-12-23
 

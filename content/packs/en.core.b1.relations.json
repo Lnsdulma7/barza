@@ -1,0 +1,1057 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.b1.relations",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Relations et caractère"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:relations",
+      "gram:comparatives-superlatives"
+    ],
+    "reviewedAt": "2026-12-22",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-22",
+        "note": "Création : 40 mots et 10 expressions sur les relations et le caractère, 1 leçon (comparatif et superlatif) et 6 exercices. En attente de la relecture indépendante."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-22",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (anglais américain, glosses, exemples, réponses acceptées). À valider par Léo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.relationship",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "relationship",
+      "fr": "relation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "They have a good relationship.",
+          "fr": "Ils ont une bonne relation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.friendship",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "friendship",
+      "fr": "amitié",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Their friendship lasted for years.",
+          "fr": "Leur amitié a duré des années."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.partner",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "partner",
+      "fr": "partenaire (conjoint, compagnon)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "She lives with her partner.",
+          "fr": "Elle vit avec son compagnon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.boyfriend",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "boyfriend",
+      "fr": "petit ami",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Her boyfriend plays the guitar.",
+          "fr": "Son petit ami joue de la guitare."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.girlfriend",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "girlfriend",
+      "fr": "petite amie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "His girlfriend is a teacher.",
+          "fr": "Sa petite amie est professeure."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.wedding",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "wedding",
+      "fr": "mariage (cérémonie)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We were invited to their wedding.",
+          "fr": "Nous avons été invités à leur mariage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.divorced",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "divorced",
+      "fr": "divorcé(e)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "My parents are divorced.",
+          "fr": "Mes parents sont divorcés."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.engaged",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "engaged",
+      "fr": "fiancé(e)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "They got engaged in June.",
+          "fr": "Ils se sont fiancés en juin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.date",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "date",
+      "fr": "rendez-vous galant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We have a date on Saturday.",
+          "fr": "Nous avons un rendez-vous galant samedi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.fall-in-love",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "fall in love",
+      "fr": "tomber amoureux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "fell in love"
+      },
+      "examples": [
+        {
+          "text": "They fell in love in college.",
+          "fr": "Ils sont tombés amoureux à l'université."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.get-along",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "get along",
+      "fr": "s'entendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "got along"
+      },
+      "examples": [
+        {
+          "text": "I get along with my coworkers.",
+          "fr": "Je m'entends bien avec mes collègues."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.break-up",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "break up",
+      "fr": "rompre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "broke up"
+      },
+      "examples": [
+        {
+          "text": "They broke up last month.",
+          "fr": "Ils ont rompu le mois dernier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.introduce",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "introduce",
+      "fr": "présenter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Let me introduce my sister.",
+          "fr": "Laisse-moi te présenter ma sœur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.support",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "support",
+      "fr": "soutenir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "My family supports me.",
+          "fr": "Ma famille me soutient."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.forgive",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "forgive",
+      "fr": "pardonner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "forgave"
+      },
+      "examples": [
+        {
+          "text": "I forgive you.",
+          "fr": "Je te pardonne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.apologize",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "apologize",
+      "fr": "s'excuser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "He apologized for being late.",
+          "fr": "Il s'est excusé d'être en retard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.gossip",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "gossip",
+      "fr": "commérages, potins",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I don't like gossip.",
+          "fr": "Je n'aime pas les potins."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.secret",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "secret",
+      "fr": "secret",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Can you keep a secret?",
+          "fr": "Peux-tu garder un secret ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.promise",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "promise",
+      "fr": "promettre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I promise to call you.",
+          "fr": "Je promets de t'appeler."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.respect",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "respect",
+      "fr": "respect",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We have a lot of respect for him.",
+          "fr": "Nous avons beaucoup de respect pour lui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.generous",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "generous",
+      "fr": "généreux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "She is very generous.",
+          "fr": "Elle est très généreuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.honest",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "honest",
+      "fr": "honnête",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "I want you to be honest.",
+          "fr": "Je veux que tu sois honnête."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.loyal",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "loyal",
+      "fr": "loyal, fidèle (en amitié)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "A loyal friend never leaves.",
+          "fr": "Un ami loyal ne part jamais."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.selfish",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "selfish",
+      "fr": "égoïste",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Don't be selfish.",
+          "fr": "Ne sois pas égoïste."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.rude",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "rude",
+      "fr": "impoli",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "It's rude to interrupt.",
+          "fr": "C'est impoli d'interrompre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.polite",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "polite",
+      "fr": "poli",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The children are very polite.",
+          "fr": "Les enfants sont très polis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.easygoing",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "easygoing",
+      "fr": "facile à vivre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "My boss is easygoing.",
+          "fr": "Mon patron est facile à vivre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.outgoing",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "outgoing",
+      "fr": "sociable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "She is outgoing and funny.",
+          "fr": "Elle est sociable et drôle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.grow-up",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "grow up",
+      "fr": "grandir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "grew up"
+      },
+      "examples": [
+        {
+          "text": "I grew up in a small town.",
+          "fr": "J'ai grandi dans une petite ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.get-married",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "get married",
+      "fr": "se marier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "got married"
+      },
+      "examples": [
+        {
+          "text": "They got married in 2019.",
+          "fr": "Ils se sont mariés en 2019."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.relations.hang-out",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "hang out",
+      "fr": "traîner, passer du temps ensemble",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "hung out"
+      },
+      "examples": [
+        {
+          "text": "We hang out on weekends.",
+          "fr": "On traîne ensemble le week-end."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.relations.we-get-along-well",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "We get along well.",
+      "fr": "On s'entend bien.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "We get along well, even after ten years.",
+          "fr": "On s'entend bien, même après dix ans."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.relations.weve-known-each-other-for-ye",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "We've known each other for years.",
+      "fr": "On se connaît depuis des années.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "We've known each other for years, since school.",
+          "fr": "On se connaît depuis des années, depuis l'école."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.relations.id-like-you-to-meet-my-siste",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "I'd like you to meet my sister.",
+      "fr": "Je voudrais te présenter ma sœur.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I'd like you to meet my sister, Anna.",
+          "fr": "Je voudrais te présenter ma sœur, Anna."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.relations.nice-to-finally-meet-you",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "Nice to finally meet you.",
+      "fr": "Enchanté de faire enfin ta connaissance.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Nice to finally meet you. I've heard a lot about you.",
+          "fr": "Enchanté de faire enfin ta connaissance. J'ai beaucoup entendu parler de toi."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.relations.im-sorry-it-was-my-fault",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "I'm sorry. It was my fault.",
+      "fr": "Désolé. C'était ma faute.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I'm sorry. It was my fault.",
+          "fr": "Désolé. C'était ma faute."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.relations.dont-take-it-personally",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "Don't take it personally.",
+      "fr": "Ne le prends pas personnellement.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Don't take it personally. He's just tired.",
+          "fr": "Ne le prends pas personnellement. Il est juste fatigué."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.relations.you-can-count-on-me",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "You can count on me.",
+      "fr": "Tu peux compter sur moi.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "You can count on me. I'll be there.",
+          "fr": "Tu peux compter sur moi. Je serai là."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.relations.congratulations",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "Congratulations!",
+      "fr": "Félicitations !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Congratulations on your wedding!",
+          "fr": "Félicitations pour votre mariage !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.relations.i-miss-you",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "I miss you.",
+      "fr": "Tu me manques.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I miss you. Call me soon.",
+          "fr": "Tu me manques. Appelle-moi vite."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.en.comparatives-superlatives",
+      "level": "B1",
+      "tags": [
+        "gram:comparatives-superlatives"
+      ],
+      "fr": "Comparer : -er / more, -est / most",
+      "title": {
+        "fr": "Comparer : -er / more, -est / most"
+      },
+      "teaser": "taller than · more interesting than · the funniest",
+      "body": {
+        "fr": "- **She is taller than her brother** : elle est plus grande que son frère.\n- **This book is more interesting than that one** : ce livre est plus intéressant que celui-là.\n- **He is the funniest person I know** : c'est la personne la plus drôle que je connaisse."
+      },
+      "idea": {
+        "fr": "Pour **comparer** deux choses : adjectif court + **-er** + **than** (*taller than*), adjectif long : **more** + adjectif + **than** (*more interesting than*). Pour dire **le plus** : **the** + adjectif + **-est** (*the funniest*) ou **the most** + adjectif long (*the most generous*). Quelques irréguliers : *good → better → the best*, *bad → worse → the worst*."
+      },
+      "examples": [
+        {
+          "text": "She is taller than her brother.",
+          "fr": "Elle est plus grande que son frère."
+        },
+        {
+          "text": "This book is more interesting than that one.",
+          "fr": "Ce livre est plus intéressant que celui-là."
+        },
+        {
+          "text": "He is the funniest person I know.",
+          "fr": "C'est la personne la plus drôle que je connaisse."
+        },
+        {
+          "text": "Today is better than yesterday.",
+          "fr": "Aujourd'hui, c'est mieux qu'hier."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne combine pas les deux formes : *more taller* est faux. Et après un comparatif, on utilise **than**, pas *that* ni *as*."
+      },
+      "exercises": [
+        "ex.en.compar-01",
+        "ex.en.compar-02",
+        "ex.en.compar-03",
+        "ex.en.compar-04",
+        "ex.en.compar-05",
+        "ex.en.compar-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.compar-01",
+      "level": "B1",
+      "tags": [
+        "gram:comparatives-superlatives"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le comparatif de « tall »."
+      },
+      "prompt": "She is {{taller}} than her brother.",
+      "fr": "Elle est plus grande que son frère.",
+      "accept": {
+        "1": [
+          "taller"
+        ]
+      },
+      "explain": {
+        "fr": "Adjectif court : on ajoute « -er » + « than »."
+      },
+      "see": [
+        "gram.en.comparatives-superlatives"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.compar-02",
+      "level": "B1",
+      "tags": [
+        "gram:comparatives-superlatives"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « more » ou « most »."
+      },
+      "prompt": "This book is {{more}} interesting than that one.",
+      "fr": "Ce livre est plus intéressant que celui-là.",
+      "accept": {
+        "1": [
+          "more"
+        ]
+      },
+      "explain": {
+        "fr": "Adjectif long : « more » + adjectif + « than »."
+      },
+      "see": [
+        "gram.en.comparatives-superlatives"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.compar-03",
+      "level": "B1",
+      "tags": [
+        "gram:comparatives-superlatives"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le superlatif de « funny »."
+      },
+      "prompt": "He is the {{funniest}} person I know.",
+      "fr": "C'est la personne la plus drôle que je connaisse.",
+      "accept": {
+        "1": [
+          "funniest"
+        ]
+      },
+      "explain": {
+        "fr": "Superlatif d'un adjectif court : « the » + « -est »."
+      },
+      "see": [
+        "gram.en.comparatives-superlatives"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.compar-04",
+      "level": "B1",
+      "tags": [
+        "gram:comparatives-superlatives"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « more » ou « most »."
+      },
+      "prompt": "She is the {{most}} generous of all my friends.",
+      "fr": "Elle est la plus généreuse de mes amis.",
+      "accept": {
+        "1": [
+          "most"
+        ]
+      },
+      "explain": {
+        "fr": "Adjectif long : « the most » + adjectif."
+      },
+      "see": [
+        "gram.en.comparatives-superlatives"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.compar-05",
+      "level": "B1",
+      "tags": [
+        "gram:comparatives-superlatives"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le comparatif de « old »."
+      },
+      "prompt": "My sister is {{older}} than me.",
+      "fr": "Ma sœur est plus âgée que moi.",
+      "accept": {
+        "1": [
+          "older"
+        ]
+      },
+      "explain": {
+        "fr": "Adjectif court : « old » devient « older »."
+      },
+      "see": [
+        "gram.en.comparatives-superlatives"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.compar-06",
+      "level": "B1",
+      "tags": [
+        "gram:comparatives-superlatives"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le comparatif de « good »."
+      },
+      "prompt": "Today is {{better}} than yesterday.",
+      "fr": "Aujourd'hui, c'est mieux qu'hier.",
+      "accept": {
+        "1": [
+          "better"
+        ]
+      },
+      "explain": {
+        "fr": "« Good » est irrégulier : « better »."
+      },
+      "see": [
+        "gram.en.comparatives-superlatives"
+      ]
+    }
+  ]
+}
