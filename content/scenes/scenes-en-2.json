@@ -1,0 +1,608 @@
+{
+  "version": "1.0.0",
+  "pack": "core.en.a2",
+  "note": "Scènes de la session du jour en anglais (A2) : 5 éléments par scène, entre crochets ; refs dans l'ordre des crochets. Texte appris sous `text`.",
+  "scenes": [
+    {
+      "id": "scene.en.interview",
+      "title": "Job interview",
+      "where": {
+        "fr": "Dans un bureau de Windsor"
+      },
+      "words": [
+        "voc.en.travail.interview",
+        "voc.en.travail.resume",
+        "voc.en.travail.experience",
+        "voc.en.travail.apply",
+        "voc.en.travail.hire"
+      ],
+      "lines": [
+        {
+          "who": "rosie",
+          "text": "Thank you for coming to the [interview], Dev.",
+          "fr": "Merci d'être venu à l'entretien, Dev.",
+          "refs": [
+            "voc.en.travail.interview"
+          ]
+        },
+        {
+          "who": "dev",
+          "text": "Thank you. I brought my [resume].",
+          "fr": "Merci. J'ai apporté mon CV.",
+          "refs": [
+            "voc.en.travail.resume"
+          ]
+        },
+        {
+          "who": "rosie",
+          "text": "Do you have any [experience] with customers?",
+          "fr": "Avez-vous de l'expérience avec les clients ?",
+          "refs": [
+            "voc.en.travail.experience"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "dev",
+          "text": "Yes, two years. That is why I decided to [apply].",
+          "fr": "Oui, deux ans. C'est pour ça que j'ai décidé de postuler.",
+          "refs": [
+            "voc.en.travail.apply"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "rosie",
+          "text": "We want to [hire] someone this month.",
+          "fr": "Nous voulons embaucher quelqu'un ce mois-ci.",
+          "refs": [
+            "voc.en.travail.hire"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.en.office",
+      "title": "A busy office",
+      "where": {
+        "fr": "Au bureau, à Londres"
+      },
+      "words": [
+        "voc.en.travail.office",
+        "voc.en.travail.boss",
+        "voc.en.travail.colleague",
+        "voc.en.travail.meeting",
+        "voc.en.travail.deadline"
+      ],
+      "lines": [
+        {
+          "who": "hamish",
+          "text": "Our [boss] wants a [meeting] at ten.",
+          "fr": "Notre chef veut une réunion à dix heures.",
+          "refs": [
+            "voc.en.travail.boss",
+            "voc.en.travail.meeting"
+          ]
+        },
+        {
+          "who": "rosie",
+          "text": "Again? We have a [deadline] on Friday!",
+          "fr": "Encore ? Nous avons une date limite vendredi !",
+          "refs": [
+            "voc.en.travail.deadline"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "hamish",
+          "text": "I know. My [colleague] Dev is helping us.",
+          "fr": "Je sais. Mon collègue Dev nous aide.",
+          "refs": [
+            "voc.en.travail.colleague"
+          ]
+        },
+        {
+          "who": "rosie",
+          "text": "Good. Let's meet in the main [office] downstairs.",
+          "fr": "Bien. Retrouvons-nous au bureau principal en bas.",
+          "refs": [
+            "voc.en.travail.office"
+          ],
+          "mood": "pensif"
+        }
+      ]
+    },
+    {
+      "id": "scene.en.flat",
+      "title": "Looking for an apartment",
+      "where": {
+        "fr": "Dans un appartement à louer"
+      },
+      "words": [
+        "voc.en.logement.rent",
+        "voc.en.logement.landlord",
+        "voc.en.logement.deposit",
+        "voc.en.logement.furnished",
+        "voc.en.logement.balcony"
+      ],
+      "lines": [
+        {
+          "who": "olly",
+          "text": "How much is the [rent] for this apartment?",
+          "fr": "Combien coûte le loyer de cet appartement ?",
+          "refs": [
+            "voc.en.logement.rent"
+          ]
+        },
+        {
+          "who": "morwenna",
+          "text": "It is nine hundred pounds a month. I am the [landlord].",
+          "fr": "C'est neuf cents par mois. Je suis la propriétaire.",
+          "refs": [
+            "voc.en.logement.landlord"
+          ]
+        },
+        {
+          "who": "olly",
+          "text": "Is it [furnished]? And is there a [balcony]?",
+          "fr": "Est-il meublé ? Et y a-t-il un balcon ?",
+          "refs": [
+            "voc.en.logement.furnished",
+            "voc.en.logement.balcony"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "morwenna",
+          "text": "Yes, to both. The [deposit] is one month's rent.",
+          "fr": "Oui aux deux. La caution est d'un mois de loyer.",
+          "refs": [
+            "voc.en.logement.deposit"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.en.moving",
+      "title": "Moving day",
+      "where": {
+        "fr": "Dans un nouveau quartier"
+      },
+      "words": [
+        "voc.en.logement.move",
+        "voc.en.logement.pack",
+        "voc.en.logement.unpack",
+        "voc.en.logement.neighborhood",
+        "voc.en.logement.roommate"
+      ],
+      "lines": [
+        {
+          "who": "olly",
+          "text": "Today I am [moving] to a new [neighborhood].",
+          "fr": "Aujourd'hui je déménage dans un nouveau quartier.",
+          "refs": [
+            "voc.en.logement.move",
+            "voc.en.logement.neighborhood"
+          ]
+        },
+        {
+          "who": "dev",
+          "text": "I will help you [pack] the last boxes.",
+          "fr": "Je vais t'aider à emballer les derniers cartons.",
+          "refs": [
+            "voc.en.logement.pack"
+          ]
+        },
+        {
+          "who": "olly",
+          "text": "Thanks. My new [roommate] will help me [unpack] tonight.",
+          "fr": "Merci. Mon nouveau colocataire m'aide à déballer ce soir.",
+          "refs": [
+            "voc.en.logement.roommate",
+            "voc.en.logement.unpack"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "dev",
+          "text": "Great. You will love it here.",
+          "fr": "Super. Tu vas aimer ici.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "scene.en.shop",
+      "title": "At the store",
+      "where": {
+        "fr": "Dans un magasin de Windsor"
+      },
+      "words": [
+        "voc.en.achats.store",
+        "voc.en.achats.cashier",
+        "voc.en.achats.receipt",
+        "voc.en.achats.discount",
+        "voc.en.achats.change"
+      ],
+      "lines": [
+        {
+          "who": "rosie",
+          "text": "This [store] has a big [discount] today.",
+          "fr": "Ce magasin a une grosse réduction aujourd'hui.",
+          "refs": [
+            "voc.en.achats.store",
+            "voc.en.achats.discount"
+          ]
+        },
+        {
+          "who": "morwenna",
+          "text": "That is great. I will take these shoes.",
+          "fr": "C'est super. Je prends ces chaussures.",
+          "refs": []
+        },
+        {
+          "who": "rosie",
+          "text": "Here is the [receipt] and your [change], madam.",
+          "fr": "Voici le ticket de caisse et votre monnaie, madame.",
+          "refs": [
+            "voc.en.achats.receipt",
+            "voc.en.achats.change"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "morwenna",
+          "text": "Thank you, miss. You are a very kind [cashier].",
+          "fr": "Merci, mademoiselle. Vous êtes une caissière très aimable.",
+          "refs": [
+            "voc.en.achats.cashier"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.en.gift",
+      "title": "Buying a gift",
+      "where": {
+        "fr": "Dans une boutique de cadeaux"
+      },
+      "words": [
+        "voc.en.achats.gift",
+        "voc.en.achats.buy",
+        "voc.en.achats.pay",
+        "voc.en.achats.cash",
+        "voc.en.achats.credit-card"
+      ],
+      "lines": [
+        {
+          "who": "peggy",
+          "text": "I want to [buy] a [gift] for my neighbor.",
+          "fr": "Je veux acheter un cadeau pour ma voisine.",
+          "refs": [
+            "voc.en.achats.buy",
+            "voc.en.achats.gift"
+          ]
+        },
+        {
+          "who": "olly",
+          "text": "How do you want to [pay], Nan?",
+          "fr": "Comment veux-tu payer, mamie ?",
+          "refs": [
+            "voc.en.achats.pay"
+          ]
+        },
+        {
+          "who": "peggy",
+          "text": "I have no [cash] today. I will use my [credit card].",
+          "fr": "Je n'ai pas d'argent liquide aujourd'hui. J'utiliserai ma carte bancaire.",
+          "refs": [
+            "voc.en.achats.cash",
+            "voc.en.achats.credit-card"
+          ],
+          "mood": "pensif"
+        }
+      ]
+    },
+    {
+      "id": "scene.en.hobbies",
+      "title": "Free time",
+      "where": {
+        "fr": "Chez Rosie"
+      },
+      "words": [
+        "voc.en.loisirs.hobby",
+        "voc.en.loisirs.guitar",
+        "voc.en.loisirs.concert",
+        "voc.en.loisirs.invite",
+        "voc.en.loisirs.join"
+      ],
+      "lines": [
+        {
+          "who": "rosie",
+          "text": "What is your [hobby], Olly?",
+          "fr": "Quel est ton passe-temps, Olly ?",
+          "refs": [
+            "voc.en.loisirs.hobby"
+          ]
+        },
+        {
+          "who": "olly",
+          "text": "I play the [guitar]. Tonight I have a [concert].",
+          "fr": "Je joue de la guitare. Ce soir j'ai un concert.",
+          "refs": [
+            "voc.en.loisirs.guitar",
+            "voc.en.loisirs.concert"
+          ]
+        },
+        {
+          "who": "rosie",
+          "text": "Can I come? I want to [join] the audience!",
+          "fr": "Je peux venir ? Je veux faire partie du public !",
+          "refs": [
+            "voc.en.loisirs.join"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "olly",
+          "text": "Of course. I am [inviting] you and your sister.",
+          "fr": "Bien sûr. Je vous invite, toi et ta sœur.",
+          "refs": [
+            "voc.en.loisirs.invite"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.en.outdoors",
+      "title": "Sunday outside",
+      "where": {
+        "fr": "Sur un sentier de Sherwood"
+      },
+      "words": [
+        "voc.en.loisirs.hiking",
+        "voc.en.loisirs.picnic",
+        "voc.en.loisirs.swimming",
+        "voc.en.loisirs.favorite",
+        "voc.en.loisirs.boring"
+      ],
+      "lines": [
+        {
+          "who": "hamish",
+          "text": "[Hiking] is my [favorite] weekend activity.",
+          "fr": "La randonnée est mon activité préférée du week-end.",
+          "refs": [
+            "voc.en.loisirs.hiking",
+            "voc.en.loisirs.favorite"
+          ]
+        },
+        {
+          "who": "dev",
+          "text": "Mine is a [picnic] by the river.",
+          "fr": "Le mien, c'est un pique-nique au bord de la rivière.",
+          "refs": [
+            "voc.en.loisirs.picnic"
+          ]
+        },
+        {
+          "who": "hamish",
+          "text": "And [swimming] after lunch?",
+          "fr": "Et une baignade après le déjeuner ?",
+          "refs": [
+            "voc.en.loisirs.swimming"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "dev",
+          "text": "Yes! Staying home is [boring].",
+          "fr": "Oui ! Rester à la maison, c'est ennuyeux.",
+          "refs": [
+            "voc.en.loisirs.boring"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.en.airport",
+      "title": "At the airport",
+      "where": {
+        "fr": "À l'aéroport de Londres"
+      },
+      "words": [
+        "voc.en.voyage.airport",
+        "voc.en.voyage.passport",
+        "voc.en.voyage.luggage",
+        "voc.en.voyage.flight",
+        "voc.en.voyage.gate"
+      ],
+      "lines": [
+        {
+          "who": "dev",
+          "text": "We are at the [airport]. Do you have your [passport]?",
+          "fr": "Nous sommes à l'aéroport. As-tu ton passeport ?",
+          "refs": [
+            "voc.en.voyage.airport",
+            "voc.en.voyage.passport"
+          ]
+        },
+        {
+          "who": "olly",
+          "text": "Yes. And my [luggage] is not heavy.",
+          "fr": "Oui. Et mes bagages ne sont pas lourds.",
+          "refs": [
+            "voc.en.voyage.luggage"
+          ]
+        },
+        {
+          "who": "dev",
+          "text": "Our [flight] leaves from [gate] twelve.",
+          "fr": "Notre vol part de la porte douze.",
+          "refs": [
+            "voc.en.voyage.flight",
+            "voc.en.voyage.gate"
+          ],
+          "mood": "parle"
+        }
+      ]
+    },
+    {
+      "id": "scene.en.hotel",
+      "title": "Hotel check-in",
+      "where": {
+        "fr": "Dans un hôtel, à Durham"
+      },
+      "words": [
+        "voc.en.voyage.hotel",
+        "voc.en.voyage.reservation",
+        "voc.en.voyage.room",
+        "voc.en.voyage.check-in",
+        "voc.en.voyage.map"
+      ],
+      "lines": [
+        {
+          "who": "morwenna",
+          "text": "Good morning. I have a [reservation] at your [hotel].",
+          "fr": "Bonjour. J'ai une réservation dans votre hôtel.",
+          "refs": [
+            "voc.en.voyage.reservation",
+            "voc.en.voyage.hotel"
+          ]
+        },
+        {
+          "who": "hamish",
+          "text": "Welcome. Your [room] is on the top floor.",
+          "fr": "Bienvenue. Votre chambre est au dernier étage.",
+          "refs": [
+            "voc.en.voyage.room"
+          ]
+        },
+        {
+          "who": "morwenna",
+          "text": "Is [check in] at three? We are early.",
+          "fr": "L'enregistrement est à quinze heures ? Nous sommes en avance.",
+          "refs": [
+            "voc.en.voyage.check-in"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "hamish",
+          "text": "No problem. Here is a [map] of the city.",
+          "fr": "Pas de problème. Voici un plan de la ville.",
+          "refs": [
+            "voc.en.voyage.map"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.en.nerves",
+      "title": "Big day",
+      "where": {
+        "fr": "Chez Nan Peggy"
+      },
+      "words": [
+        "voc.en.emotions.nervous",
+        "voc.en.emotions.worried",
+        "voc.en.emotions.excited",
+        "voc.en.emotions.proud",
+        "voc.en.emotions.calm"
+      ],
+      "lines": [
+        {
+          "who": "rosie",
+          "text": "I am [nervous] about my exam tomorrow.",
+          "fr": "Je suis nerveuse à cause de mon examen demain.",
+          "refs": [
+            "voc.en.emotions.nervous"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "peggy",
+          "text": "Don't be [worried], dear. Stay [calm].",
+          "fr": "Ne t'inquiète pas, ma chérie. Reste calme.",
+          "refs": [
+            "voc.en.emotions.worried",
+            "voc.en.emotions.calm"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "rosie",
+          "text": "I am also [excited]. It is a big day!",
+          "fr": "Je suis aussi impatiente. C'est un grand jour !",
+          "refs": [
+            "voc.en.emotions.excited"
+          ]
+        },
+        {
+          "who": "peggy",
+          "text": "I am so [proud] of you.",
+          "fr": "Je suis si fière de toi.",
+          "refs": [
+            "voc.en.emotions.proud"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.en.mood",
+      "title": "Not a good day",
+      "where": {
+        "fr": "Dans un café de Windsor"
+      },
+      "words": [
+        "voc.en.emotions.sad",
+        "voc.en.emotions.angry",
+        "voc.en.emotions.upset",
+        "voc.en.emotions.glad",
+        "voc.en.emotions.hope"
+      ],
+      "lines": [
+        {
+          "who": "rosie",
+          "text": "You look [sad], Dev. Are you [upset]?",
+          "fr": "Tu as l'air triste, Dev. Tu es contrarié ?",
+          "refs": [
+            "voc.en.emotions.sad",
+            "voc.en.emotions.upset"
+          ]
+        },
+        {
+          "who": "dev",
+          "text": "A little. I am [angry] about the train delay.",
+          "fr": "Un peu. Je suis en colère à cause du retard du train.",
+          "refs": [
+            "voc.en.emotions.angry"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "rosie",
+          "text": "I am [glad] you came. Let's have tea.",
+          "fr": "Je suis contente que tu sois venu. Prenons un thé.",
+          "refs": [
+            "voc.en.emotions.glad"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "dev",
+          "text": "Thanks. I [hope] tomorrow is better.",
+          "fr": "Merci. J'espère que demain sera mieux.",
+          "refs": [
+            "voc.en.emotions.hope"
+          ]
+        }
+      ]
+    }
+  ]
+}

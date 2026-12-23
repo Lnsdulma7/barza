@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.195.0 — 2026-12-23
+
+12 scènes anglaises A2 pour la session du jour (travail, logement, achats, loisirs, voyage, émotions), avec les alliés anglais. L'anglais compte maintenant 26 scènes.
+
+- Relecture indépendante (non native) : 12 corrections appliquées (cohérence des scènes, temps verbes, traductions)
+
 ## 0.194.0 — 2026-12-23
 
 Le niveau du test d'entrée en anglais (A1 à B2) ne choisit plus l'onglet de départ des objectifs CECR ni le niveau du profil : ces objectifs sont ceux du roumain, l'onglet reste B1 quand on apprend une autre langue.
