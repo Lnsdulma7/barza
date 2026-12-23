@@ -43,6 +43,10 @@ export interface PlacementTest {
 /** Réponse à une question : juste, fausse ou « Je ne sais pas » (= fausse). */
 export type Outcome = 'juste' | 'faux' | 'ne-sait-pas'
 
+/** Niveau mesuré dans un bloc du test ; « A2 » = sous le plancher B1 du test. */
+export type NiveauBloc = 'A2' | Level
+export interface NiveauDeBloc { id: string; level: NiveauBloc }
+
 export interface PlacementResult {
   testVersion: string
   level: Level
@@ -54,6 +58,8 @@ export interface PlacementResult {
   strengths: string[]
   weaknesses: string[]
   skippedBlocks: string[]
+  /** Niveau mesuré dans chaque bloc répondu (vocabulaire, grammaire, conjugaison, écoute). Absent sur un ancien résultat. */
+  blocs?: NiveauDeBloc[]
   at: Date
 }
 
@@ -139,9 +145,33 @@ export function scorePlacement(
     strengths,
     weaknesses,
     skippedBlocks,
+    blocs: niveauxParBloc(test, answers),
     at: now,
   }
 }
+
+/**
+ * Niveau mesuré par bloc, avec les mêmes seuils que le niveau global (C1 : ≥ 60 % en C1 et ≥ 70 % en B2 ; B2 : ≥ 60 % en B2 et
+ * ≥ 70 % en B1 ; B1 : ≥ 50 % en B1) ; en dessous, « A2 ». Un bloc sans réponse est absent (rien n'est mesuré).
+ */
+export function niveauxParBloc(test: PlacementTest, answers: Record<string, Outcome>): NiveauDeBloc[] {
+  const out: NiveauDeBloc[] = []
+  for (const b of test.blocks) {
+    const answered = b.questions.filter((q) => answers[q.id] !== undefined)
+    if (!answered.length) continue
+    const byLevel = (l: Level) => {
+      const qs = answered.filter((q) => q.level === l)
+      return rate(qs.filter((q) => answers[q.id] === 'juste').length, qs.length) ?? 0
+    }
+    const b1 = byLevel('B1'), b2 = byLevel('B2'), c1 = byLevel('C1')
+    const level: NiveauBloc = c1 >= 0.6 && b2 >= 0.7 ? 'C1' : b2 >= 0.6 && b1 >= 0.7 ? 'B2' : b1 >= 0.5 ? 'B1' : 'A2'
+    out.push({ id: b.id, level })
+  }
+  return out
+}
+
+/** Ce que l'apprenant disait savoir (niveau ressenti 1 à 5), en niveaux du CECR : « Tu estimais … ». */
+export const RESSENTI_CECR: Record<Ressenti, string> = { 1: 'A1', 2: 'A1–A2', 3: 'A2–B1', 4: 'B1–B2', 5: 'B2–C1' }
 
 /** Problèmes de structure ou d'orthographe du test (vérifiés par les tests automatisés). */
 export function checkPlacementTest(test: PlacementTest): string[] {

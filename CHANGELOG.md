@@ -1,12 +1,28 @@
 # Changelog
 
-## 0.168.0 — 2026-12-23
+## 0.171.0 — 2026-12-23
 
 Anglais B2, lot 2 : 4 packs (≈ 170 mots et expressions nouveaux, hors doublons des packs précédents).
 
 - **Études supérieures** (verbe + -ing ou to), **Personnalité et sentiments** (wish, if only), **Vie urbaine et logement** (have/get something done), **Écrire un texte structuré** (although, despite, whereas) : 4 leçons, 24 exercices
 - Contrôles : check:content, check:frequence, aller-retour de traduction à l'aveugle, relecture indépendante (non native) par pack, corrections appliquées (anglais américain : Sincerely, To Whom It May Concern, just like her)
 - Les mots déjà présents dans un pack précédent ne sont pas répétés
+
+## 0.170.0 — 2026-12-23
+
+Écran « Ton niveau de départ » refait (parcours d'entrée, écran 13).
+
+- Le résultat du test affiche le niveau en grand, sa description, la case « Tu estimais … / Mesuré … » (d'après le niveau ressenti) et une jauge « jaune feu » par compétence mesurée (vocabulaire, grammaire, conjugaison, écoute)
+- `PlacementResult.blocs` : niveau mesuré par bloc (mêmes seuils que le niveau global, « A2 » sous le plancher B1 du test) ; champ facultatif, aucun résultat déjà enregistré n'est touché
+- Écrit et oral ne sont pas affichés : le test ne les mesure pas
+
+## 0.168.0 — 2026-12-23
+
+Accueil : scène des lavandes refaite avec le nouveau Barza.
+
+- **Champ de lavandes** (été, en journée) : Barza a l'aspect de la nouvelle scène du feu (tête à grands pans de papier, écharpe plissée), debout et de profil. Lavandes, terre, puits et village refaits dans le même rendu ; cadrage, ciel, soleil et nuages inchangés
+- Boucle de 12 s refaite : elle plonge le bec dans la lavande, éternue les yeux plissés, s'ébroue, puis le papillon se pose sur son bec
+- Même poids d’images (185 Ko) et même charge mesurée que la scène précédente
 
 ## 0.167.0 — 2026-12-23
 

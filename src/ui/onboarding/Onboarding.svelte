@@ -110,7 +110,7 @@
 {:else if etape === 'test'}
   <PlacementTest onDone={testFini} startLevel={ressenti ? startLevelFromRessenti(ressenti) : 'B1'} raisons={raisonsDuTest(raisons)} />
 {:else if etape === 'resultat' && result}
-  <PlacementResult {result} dots={null} onNext={terminer} onSkip={terminer} />
+  <PlacementResult {result} {ressenti} onNext={terminer} />
 {:else if etape === 'ressenti'}
   <Ressenti etape={index + 1} total={ORDER.length} bind:valeur={ressenti} {langue} onretour={retour} onsuite={validerRessenti} />
 {:else if etape === 'raisons'}
