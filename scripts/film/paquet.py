@@ -5,6 +5,7 @@
     intro         : … src/assets/intro/barza                   (sources : dossier du projet, scene-intro/src/)
     encouragement : … src/assets/encourager/encourager 70 100  (sources : dossier du projet, scene-encouragement/src/ ;
                     plus légère, car gardée hors connexion)
+    bravo         : … src/assets/bravo/bravo 78 90          (sources : dossier du projet, scene-bravo/src/)
     retour        : … src/assets/retour/retour                 (sources : dossier du projet, scene-retour/images/ ; deux ombres)
 
 Le dossier contient 000.png, 001.png…, meta.json ({ segment: [première image, nombre d'images] })

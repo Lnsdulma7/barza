@@ -5,6 +5,7 @@
   import './onboarding.css'
   import { onMount } from 'svelte'
   import PlacementTest from './PlacementTest.svelte'
+  import Bravo from '../bravo/Bravo.svelte'
   import PlacementResult from './PlacementResult.svelte'
   import Haut from './etapes/Haut.svelte'
   import Bulle from './etapes/Bulle.svelte'
@@ -29,7 +30,7 @@
   import { getTargetLang, getUiLang, isLangCode, LANG_NAMES, LEARN_LANGS, UI_LANGS, type LangCode } from '../../engine/langs'
   import { changeTargetLang, changeUiLang } from '../../i18n/ui-lang'
 
-  type Etape = 'langue' | 'ressenti' | 'raisons' | 'encour' | 'rythme' | 'represente' | 'promesse' | 'test' | 'resultat'
+  type Etape = 'langue' | 'ressenti' | 'raisons' | 'encour' | 'rythme' | 'represente' | 'promesse' | 'test' | 'bravo' | 'resultat'
   const testOnly = onboarding.mode === 'test'
 
   // Langue apprise choisie à la première étape (appliquée à la fin : changer de langue recharge l'appli).
@@ -95,7 +96,7 @@
     result = r
     await savePlacement(r)
     await patchProfile({ testEnPause: undefined })
-    etape = 'resultat'
+    etape = 'bravo'
   }
 
   /** Fin du parcours, terminé ou passé (✕ de la première étape) : il ne s'affichera plus, la langue choisie s'applique. */
@@ -126,6 +127,8 @@
   <div class="ob"></div>
 {:else if etape === 'test'}
   <PlacementTest onDone={testFini} {reprise} lang={chosenTarget} startLevel={ressenti ? startLevelFromRessenti(ressenti, chosenTarget) : chosenTarget === 'en' ? 'A1' : 'B1'} raisons={raisonsDuTest(raisons)} />
+{:else if etape === 'bravo'}
+  <Bravo onfin={() => (etape = 'resultat')} />
 {:else if etape === 'resultat' && result}
   <PlacementResult {result} {ressenti} lang={chosenTarget} onNext={terminer} />
 {:else if etape === 'ressenti'}
