@@ -70,6 +70,10 @@ export interface Profile {
   wish?: string
   /** Résultat du dernier test de positionnement (O5). Les champs détaillés arrivent en v0.4. */
   placement?: { level: string; at: Date } & Partial<Omit<PlacementResult, 'level' | 'at'>>
+  /** Niveau ressenti (1 à 5) déclaré au parcours d'entrée : choisit seulement par où le test commence. */
+  ressenti?: import('../engine/placement').Ressenti
+  /** Raisons d'apprendre choisies au parcours d'entrée (plusieurs possibles) ; servent au test et aux messages d'accueil. */
+  raisons?: import('../engine/parcours').RaisonChoix[]
   /** Premier lancement terminé ou passé (O1-O6). Absent = parcours à proposer. */
   onboarding?: { version: number; at: Date }
   /** Date d'anniversaire « MM-JJ » (fêtes, v0.13). Absente = celle de Léo, 08-07. */
