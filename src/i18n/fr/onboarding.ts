@@ -67,7 +67,17 @@ export const onboarding = {
   cParti: 'C’est parti !',
 } as const
 
+export const testPause = {
+  titre: 'Test de niveau en pause',
+  detail: 'Question {n} sur {max} · environ {min} min',
+  reprendre: 'Reprendre le test',
+} as const
+
 export const placementTest = {
+  quitterTitre: 'Quitter le test ?',
+  quitterTexte: 'Tes réponses sont gardées. Tu reprendras exactement où tu t’es arrêté.',
+  quitterContinuer: 'Continuer le test',
+  quitterPlusTard: 'Quitter et reprendre plus tard',
   avancementAria: 'Avancement du test',
   quitterAria: 'Quitter le test',
   bloc: '{titre}',
