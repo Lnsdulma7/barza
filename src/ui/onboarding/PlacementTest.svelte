@@ -8,8 +8,9 @@
   // on pose d'abord le cœur (12 questions) puis, seulement si le profil est avancé ou ambigu,
   // on enchaîne sur les questions restantes sans que l'utilisateur ait rien à choisir.
   import './onboarding.css'
-  import data from '../../../content/placement/test-positionnement.json'
-  import { placementCore, placementContinuation, scorePlacement, shouldContinuePlacement, shuffledChoices, type Level, type Outcome, type PlacementResult, type PlacementTest, type Raison } from '../../engine/placement'
+  import { placementOf } from './placement-data'
+  import type { LangCode } from '../../engine/langs'
+  import { levelsOfTest, placementCore, placementContinuation, scorePlacement, shouldContinuePlacement, shuffledChoices, type Level, type Outcome, type PlacementResult, type PlacementTest, type Raison } from '../../engine/placement'
   import vulpita from '../../assets/minijeu/vulpita-contente.svg'
   import { romanianVoices, speakTarget } from '../speech'
   import { db } from '../../db/db'
@@ -17,11 +18,13 @@
 
   // `startLevel` et `raisons` viennent du niveau ressenti et des raisons d'apprendre : ils règlent l'ordre et le choix des questions,
   // jamais leur nombre ni la règle d'arrêt (engine/placement.ts).
-  let { onDone, startLevel = 'B1', raisons = [], reprise }: { onDone: (r: PlacementResult | null) => void; startLevel?: Level; raisons?: Raison[]; reprise?: Record<string, Outcome> } = $props()
+  let { onDone, startLevel = 'B1', raisons = [], reprise, lang = 'ro' }: { onDone: (r: PlacementResult | null) => void; startLevel?: Level; raisons?: Raison[]; reprise?: Record<string, Outcome>; lang?: LangCode } = $props()
   /** Écran d'entrée du test (planche parcours4, écran 8). */
   let entre = $state(false)
 
-  const full = data as unknown as PlacementTest
+  // Test de la langue apprise (la langue choisie au premier lancement n'est pas encore appliquée à l'appli).
+  const full: PlacementTest = placementOf(lang)
+  const plancher = levelsOfTest(full)[0]
   const core = placementCore(full, startLevel, raisons)
 
   const coreLen = core.blocks.reduce((n, b) => n + b.questions.length, 0)
@@ -91,7 +94,7 @@
 
   /** Fin du cœur : on continue avec les questions restantes sur un profil avancé ou ambigu, sinon on conclut. */
   function continueOrFinish() {
-    if (!extended && shouldContinuePlacement(scorePlacement(full, answers))) {
+    if (!extended && shouldContinuePlacement(scorePlacement(full, answers), plancher)) {
       extended = true
       const rest = placementContinuation(full, core).blocks
       blocks = [...blocks, ...rest]
@@ -189,7 +192,7 @@
           <button class="ob-link" onclick={() => speakTarget(question.ro, { slower: true, lang: 'ro' })}>{t('placementTest.plusLentement')}</button>
         </div>
       {:else}
-        <span lang="ro" class="ro">{#each parts(question.ro) as p}{#if p.strong}<strong>{p.t}</strong>{:else}{p.t}{/if}{/each}</span>
+        <span {lang} class="ro">{#each parts(question.ro) as p}{#if p.strong}<strong>{p.t}</strong>{:else}{p.t}{/if}{/each}</span>
         {#if question.fr}<span class="muted fr">{question.fr}</span>{/if}
       {/if}
     </div>
@@ -197,7 +200,7 @@
     {#key question.id}
       <div class="choices" class:long={longChoices} role="radiogroup" aria-label={t('placementTest.reponsesAria')}>
         {#each choices as c}
-          <button role="radio" aria-checked={selected === c} class:sel={selected === c} lang={block.id === 'grammaire' || block.id === 'verbes' ? 'ro' : 'fr'} onclick={() => (selected = c)}>{c}</button>
+          <button role="radio" aria-checked={selected === c} class:sel={selected === c} lang={block.id === 'grammaire' || block.id === 'verbes' ? lang : 'fr'} onclick={() => (selected = c)}>{c}</button>
         {/each}
       </div>
     {/key}

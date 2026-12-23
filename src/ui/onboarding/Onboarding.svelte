@@ -86,7 +86,8 @@
   }
   async function validerRythme() {
     await saveDailyMinutes(minutes, { immediate: !testOnly && !dejaProgresse })
-    chosenTarget === 'ro' ? suite() : void terminer()
+    // Roumain : parcours complet ; anglais : le rythme est suivi du test de niveau ; autre langue : fin du parcours.
+    chosenTarget === 'ro' || chosenTarget === 'en' ? suite() : void terminer()
   }
 
   async function testFini(r: Result | null) {
@@ -105,7 +106,11 @@
     if (result && !dejaProgresse && (await crediterTestEntree())) celeb.page = { serie: true, objectif: false, before: 0 }
     // Stockage durable demandé sans bruit : la sauvegarde exportée reste dans Profil > Réglages.
     requestPersistence().catch(() => undefined)
-    if (chosenTarget !== getTargetLang()) return changeTargetLang(chosenTarget)
+    if (chosenTarget !== getTargetLang()) {
+      // Un test en pause appartient à la langue qu'on quitte.
+      await patchProfile({ testEnPause: undefined })
+      return changeTargetLang(chosenTarget)
+    }
     close()
   }
   function close() {
@@ -120,9 +125,9 @@
 {#if !pret || intro}
   <div class="ob"></div>
 {:else if etape === 'test'}
-  <PlacementTest onDone={testFini} {reprise} startLevel={ressenti ? startLevelFromRessenti(ressenti) : 'B1'} raisons={raisonsDuTest(raisons)} />
+  <PlacementTest onDone={testFini} {reprise} lang={chosenTarget} startLevel={ressenti ? startLevelFromRessenti(ressenti, chosenTarget) : chosenTarget === 'en' ? 'A1' : 'B1'} raisons={raisonsDuTest(raisons)} />
 {:else if etape === 'resultat' && result}
-  <PlacementResult {result} {ressenti} onNext={terminer} />
+  <PlacementResult {result} {ressenti} lang={chosenTarget} onNext={terminer} />
 {:else if etape === 'ressenti'}
   <Ressenti etape={index + 1} total={ORDER.length} bind:valeur={ressenti} {langue} onretour={retour} onsuite={validerRessenti} />
 {:else if etape === 'raisons'}
