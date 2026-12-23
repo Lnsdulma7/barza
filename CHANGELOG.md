@@ -1,12 +1,19 @@
 # Changelog
 
-## 0.162.0 — 2026-12-23
+## 0.163.0 — 2026-12-23
 
 Un nouveau Barza au coin du feu, dans toutes les saisons.
 
 - Les sept scènes du feu de l'accueil (hiver aube, jour, soir et nuit, printemps, été, automne) sont refaites : Barza est assis contre le noyer, les pattes vers le feu, vu de trois quarts face. Sa tête reste ronde mais en grands pans de papier, sans l'effet « balle de golf », et la lueur du feu se pose sur lui
 - Nouvelle boucle de 12 secondes : il lève une patte vers le feu, reçoit de la neige, une fleur ou une feuille sur la huppe, s'ébroue, tend les ailes quand le feu monte, puis se laisse aller contre le tronc
 - La zone tactile de Barza suit sa nouvelle place ; avec les animations réduites, la scène reste sur sa pose calme
+
+## 0.162.0 — 2026-12-23
+
+Anglais : deuxième pack B1.
+
+- **Donner son avis** (B1) : 41 mots et 10 expressions (opinion, accord, désaccord, connecteurs), une leçon sur le premier conditionnel (if + présent, will), 6 exercices. Relecture indépendante et aller-retour de traduction faits, corrections appliquées
+- L'anglais compte 21 packs, environ 1 080 éléments
 
 ## 0.161.0 — 2026-12-23
 
