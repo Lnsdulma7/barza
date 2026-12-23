@@ -98,6 +98,8 @@
 
     async function preparer() {
       const film = new Pellicule(await chargerImages(annuler.signal), GARDEES)
+      // Les graisses de la bulle doivent être là avant de mesurer ses lignes.
+      await Promise.allSettled([600, 800].map((g) => document.fonts.load(`${g} 18px 'Plus Jakarta Sans'`)))
       await film.preparer(imageEn(0))
       if (annuler.signal.aborted) film.fermer()
       else pellicule = film
@@ -115,7 +117,8 @@
         avant = maintenant
         dessiner(horloge)
         if (!fixe) orchestre.avancer(horloge)
-        trame = requestAnimationFrame(tic)
+        // Animations réduites : une fois l'image dessinée, plus rien ne bouge.
+        if (!fixe || dessinee < 0) trame = requestAnimationFrame(tic)
       }
       trame = requestAnimationFrame(tic)
       if (fixe) orchestre.avancer(deroule.face, true)
@@ -148,8 +151,10 @@
     <canvas bind:this={toile} width={TAILLE_IMAGE} height={TAILLE_IMAGE} style:--cote={COTE} aria-hidden="true"
       style:transform="translate({place.x * unite}px, {place.y * unite}px) rotate({place.angle}deg)"></canvas>
     {#if !fixe}<svg class="fx" viewBox="-0.5 -0.5 1 1" aria-hidden="true">{@html devant(deroule, instant, demi, bas)}</svg>{/if}
-    <div class="dit" style={styleBulle} role="status"><Bulle titre={t('bravo.titre')} texte={t('bravo.texte')} pointe="calc(50% - var(--u) * .1)" /></div>
+    <div class="dit" style={styleBulle} aria-hidden="true"><Bulle titre={t('bravo.titre')} texte={t('bravo.texte')} pointe="calc(50% - var(--u) * .1)" /></div>
   </div>
+  <!-- Toujours présent, rempli à l'ouverture de la bulle : le lecteur d'écran l'annonce à ce moment-là. -->
+  <p class="lu" role="status">{#if horloge !== null && (fixe || instant >= deroule.bulle)}{t('bravo.titre')} {t('bravo.texte')}{/if}</p>
   <div class="fin" class:cachee={!boutonVisible} style:opacity={entreeBouton} style:transform="translateY({(1 - entreeBouton) * 18}px)">
     <button class="btn block" onclick={terminer}>{t('bravo.voir')}</button>
   </div>
@@ -164,6 +169,7 @@
   /* --u : une unité du modèle ; --y : hauteur du milieu de Barza à l'écran. */
   .bravo > * { --u: min(15.3cqw, 7.4cqh, 72px); --y: 56cqh; }
   .cachee { visibility: hidden; }
+  .lu { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .regle { position: absolute; width: var(--u); height: 0; }
   .scene { position: absolute; left: 50%; top: var(--y); width: 0; height: 0; }
   canvas {

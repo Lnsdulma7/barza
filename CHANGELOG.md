@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.196.0 — 2026-12-23
+
+« Bravo ! » entre le test de niveau et son résultat (demande de Léo, animation validée en vidéo).
+
+- Barza arrive en volant, fait un tour sur lui-même, puis nous félicite d'être allé au bout ; la bulle s'ouvre après 1,2 s, le bouton « Voir mon niveau » suit. Toucher l'écran passe le vol
+- Au premier lancement comme en refaisant le test depuis le profil. Animations réduites : Barza est déjà là, bulle ouverte
+- Sons générés en code : coups d'ailes, vent du tour, petite mélodie, claquement de bec (réglage « Sons »)
+- 60 images (1,2 Mo) chargées après un test seulement, hors du cache hors-ligne : si elles n'arrivent pas en 3 s, le résultat s'affiche directement
+- Textes : français et anglais branchés ; roumain, espagnol, allemand, italien et russe prêts (relecture non native)
+
 ## 0.195.0 — 2026-12-23
 
 12 scènes anglaises A2 pour la session du jour (travail, logement, achats, loisirs, voyage, émotions), avec les alliés anglais. L'anglais compte maintenant 26 scènes.

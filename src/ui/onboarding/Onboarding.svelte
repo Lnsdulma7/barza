@@ -99,6 +99,18 @@
     etape = 'bravo'
   }
 
+  /** Le bouton du résultat prend la place de celui de « Bravo ! » : un double appui ne doit pas fermer le résultat à peine affiché. */
+  const DOUBLE_APPUI = 400
+  let resultatDepuis = 0
+  function montrerResultat() {
+    window.scrollTo(0, 0)
+    etape = 'resultat'
+    resultatDepuis = performance.now()
+  }
+  function quitterResultat() {
+    if (performance.now() - resultatDepuis > DOUBLE_APPUI) void terminer()
+  }
+
   /** Fin du parcours, terminé ou passé (✕ de la première étape) : il ne s'affichera plus, la langue choisie s'applique. */
   async function terminer() {
     if (testOnly) return close()
@@ -128,9 +140,9 @@
 {:else if etape === 'test'}
   <PlacementTest onDone={testFini} {reprise} lang={chosenTarget} startLevel={ressenti ? startLevelFromRessenti(ressenti, chosenTarget) : chosenTarget === 'en' ? 'A1' : 'B1'} raisons={raisonsDuTest(raisons)} />
 {:else if etape === 'bravo'}
-  <Bravo onfin={() => (etape = 'resultat')} />
+  <Bravo onfin={montrerResultat} />
 {:else if etape === 'resultat' && result}
-  <PlacementResult {result} {ressenti} lang={chosenTarget} onNext={terminer} />
+  <PlacementResult {result} {ressenti} lang={chosenTarget} onNext={quitterResultat} />
 {:else if etape === 'ressenti'}
   <Ressenti etape={index + 1} total={ORDER.length} bind:valeur={ressenti} {langue} onretour={retour} onsuite={validerRessenti} />
 {:else if etape === 'raisons'}
