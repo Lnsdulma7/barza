@@ -11,7 +11,7 @@ for (const f of readdirSync('content/packs').filter((n) => n.startsWith('en.core
 describe('scènes anglaises de la session du jour', () => {
   const scenes = scenesOfLang('en')
   it('passent les contrôles des scènes (éléments existants, crochets, couverture)', () => {
-    expect(scenes.length).toBeGreaterThanOrEqual(14)
+    expect(scenes.length).toBeGreaterThanOrEqual(26)
     expect(checkScenes({ version: '1.0.0', pack: 'core.en.a1', scenes } as never, items)).toEqual([])
   })
   it('le monde roumain garde ses 38 scènes', () => {
