@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.168.0 — 2026-12-23
+## 0.169.0 — 2026-12-23
 
 Barza de profil redessinée en volume, comme dans les scènes du feu.
 
@@ -8,6 +8,14 @@ Barza de profil redessinée en volume, comme dans les scènes du feu.
 - **Partout où elle est de profil** : sessions, profil, vestiaire, pages plein écran, fêtes, carte postale, page « De retour au nid ». Les 19 accessoires sont recalés ; les coiffes cachent la huppe, les lunettes sont dessinées de profil. Barza cligne des yeux, et son aile bat depuis l'épaule quand elle fête
 - **Ouverture de l'app « Le pli »** (choisie le 2026-12-19) : une feuille se plie en quatre, devient Barza dans une salve de confettis, puis le salut du moment et sa traduction ; froissements de papier, țambal et clochettes. Elle remplace « Point de croix »
 - **Icônes** : Barza découpée dans du papier crème sur un fond rouge plié (PWA, Android, iOS, pastille de notification). Nouveaux noms de fichiers, pour que le téléphone voie le changement
+
+## 0.168.0 — 2026-12-23
+
+Accueil : scène des lavandes refaite avec le nouveau Barza.
+
+- **Champ de lavandes** (été, en journée) : Barza a l'aspect de la nouvelle scène du feu (tête à grands pans de papier, écharpe plissée), debout et de profil. Lavandes, terre, puits et village refaits dans le même rendu ; cadrage, ciel, soleil et nuages inchangés
+- Boucle de 12 s refaite : elle plonge le bec dans la lavande, éternue les yeux plissés, s'ébroue, puis le papillon se pose sur son bec
+- Même poids d’images (185 Ko) et même charge mesurée que la scène précédente
 
 ## 0.167.0 — 2026-12-23
 
