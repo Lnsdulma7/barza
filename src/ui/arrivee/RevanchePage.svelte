@@ -5,8 +5,9 @@
   import { onMount, onDestroy } from 'svelte'
   import type { ArriveePage } from '../../engine/arrivee'
   import { TENSE_BY_ID, type TenseId } from '../../engine/conj'
-  import encourage from '../../assets/cigogne/encourage.svg?url'
-  import hourra from '../../assets/cigogne/hourra.svg?url'
+  import { cigogneUrl } from '../cigogne-url'
+  const encourage = cigogneUrl('encourage')
+  const hourra = cigogneUrl('hourra')
   import epee from '../../assets/objets/epee.svg?url'
   import bouclier from '../../assets/objets/bouclier.svg?url'
   import arene from '../../assets/arrivee/arene.png'
