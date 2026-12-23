@@ -8,6 +8,11 @@ export const grammaireMoteur = {
     adjectifs: { title: 'Adjectifs et comparaison', summary: 'Accords, place de l’adjectif, cel mai.', topics: 'accords, place, cel mai' },
     nombres: { title: 'Prépositions et nombres', summary: 'Compter, dire l’heure et les prix, prépositions et leur cas.', topics: 'doi/două, « de » dès 20, heures, prix' },
     syntaxe: { title: 'Syntaxe et négation', summary: 'Relatives, double négation, discours rapporté.', topics: 'care/căruia, double négation' },
+    enbase: { title: 'Les bases de l’anglais', summary: 'Être, avoir, il y a, pouvoir, aimer, l’heure, les lieux.', topics: 'to be, have, there is, can, like, want' },
+    entemps: { title: 'Les temps', summary: 'Présent, passé, futur : quand et comment dire ce qui se passe.', topics: 'past simple, present perfect, going to, used to' },
+    enconditions: { title: 'Si et les conditions', summary: 'Les hypothèses, les souhaits et les regrets.', topics: 'conditionnels, wish, unless, subjonctif' },
+    enstructures: { title: 'Comparer, compter, relier', summary: 'Comparaisons, quantités, relatives et mots de liaison.', topics: 'comparatifs, some/any, who/which, although' },
+    envoix: { title: 'Passif, discours rapporté, formes', summary: 'Dire qui fait quoi autrement : passif, rapporter, faire faire.', topics: 'passif, discours rapporté, make/let/have/get, phrasal verbs' },
   },
   instructions: {
     cloze: 'Complète la phrase',

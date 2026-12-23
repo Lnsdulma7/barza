@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { getTargetLang } from '../../engine/langs'
   import { t } from '../../i18n'
   import { allyShort } from '../../i18n/helpers'
   // S2-S5 · Exercices des mots du jour (maquettes validées) : écoute, paires, réplique à compléter,
@@ -220,21 +221,21 @@
           </button>
           <button class="slow" aria-label={t('exercices.lentAria')} onclick={() => listen(ex, true)}>{t('exercices.lent')}</button>
         {:else}
-          <span lang="ro" class="big">{ex.speak}</span>
+          <span lang={getTargetLang()} class="big">{ex.speak}</span>
         {/if}
       </div>
-      {#if verdict}<p lang="ro" class="said">{ex.speak}</p>{/if}
+      {#if verdict}<p lang={getTargetLang()} class="said">{ex.speak}</p>{/if}
     {:else if ex.kind === 'taper'}
       <p class="big">{ex.prompt}</p>
     {:else if ex.kind === 'compr'}
       <div class="line">
         <div class="who"><img src={allySprite(ex.who, 'parle')} alt="" width="40" height="43" /><span>{allyShort(ex.who)}</span></div>
-        <p class="bubble" lang="ro">{ex.ro}</p>
+        <p class="bubble" lang={getTargetLang()}>{ex.ro}</p>
       </div>
       {#if scene}
         <button class="link-scene" aria-expanded={showScene} onclick={() => (showScene = !showScene)}>{showScene ? t('exercices.cacherScene') : t('exercices.voirScene')}</button>
         {#if showScene}
-          <ul class="scene-ref" lang="ro">
+          <ul class="scene-ref" lang={getTargetLang()}>
             {#each scene.lines as l}<li><b>{allyShort(l.who)}</b> {plainLine(l.ro)}</li>{/each}
           </ul>
         {/if}
@@ -246,7 +247,7 @@
         {#if ex.who}
           <div class="who"><img src={allySprite(ex.who, 'pensif')} alt="" width="40" height="43" /><span>{allyShort(ex.who)}</span></div>
         {/if}
-        <p class="bubble" lang="ro">{ex.before}<span class="hole">{picked !== undefined ? ex.choices[picked] : ' '}</span>{ex.after}</p>
+        <p class="bubble" lang={getTargetLang()}>{ex.before}<span class="hole">{picked !== undefined ? ex.choices[picked] : ' '}</span>{ex.after}</p>
       </div>
       <p class="muted small13 tr">{ex.fr}</p>
     {:else if ex.kind === 'ordre'}
@@ -263,26 +264,26 @@
       <div class="pairs" bind:this={pairsEl}>
         {#each ex.pairs as p, k}
           {@const r = ex.right[k]}
-          <button class="pair" lang="ro" class:ok={found.includes(k)} class:hit={justFound === k} class:sel={left === k} class:ko={wrongPair?.[0] === k}
+          <button class="pair" lang={getTargetLang()} class:ok={found.includes(k)} class:hit={justFound === k} class:sel={left === k} class:ko={wrongPair?.[0] === k}
             disabled={found.includes(k) || !!verdict} onclick={() => (left = k)}>{p.ro}</button>
           <button class="pair" class:ok={found.includes(r)} class:hit={justFound === r} class:ko={wrongPair?.[1] === k}
             disabled={found.includes(r) || !!verdict} onclick={() => tapRight(k)}>{ex.pairs[r].fr}</button>
         {/each}
       </div>
     {:else if ex.kind === 'taper' || ex.kind === 'dictee'}
-      <input class="typed" class:ok={verdict === 'juste'} class:ko={verdict === 'faux'} lang="ro" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="done"
+      <input class="typed" class:ok={verdict === 'juste'} class:ko={verdict === 'faux'} lang={getTargetLang()} type="text" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="done"
         aria-label={t('exercices.tape')} placeholder={t('exercices.tape')} bind:value={typed} disabled={!!verdict} />
     {:else if ex.kind === 'ordre'}
       <div class="answer-line">
         {#each placed as k, pos}
-          <button class="tile placed" lang="ro" disabled={!!verdict} onclick={() => (placed = placed.filter((_, x) => x !== pos))}>{ex.tiles[k]}</button>
+          <button class="tile placed" lang={getTargetLang()} disabled={!!verdict} onclick={() => (placed = placed.filter((_, x) => x !== pos))}>{ex.tiles[k]}</button>
         {:else}
           <span class="muted small13">{t('exercices.toucheOrdre')}</span>
         {/each}
       </div>
       <div class="tiles">
         {#each ex.tiles as tile, k}
-          <button class="tile" lang="ro" disabled={placed.includes(k) || !!verdict} onclick={() => (placed = [...placed, k])}>{tile}</button>
+          <button class="tile" lang={getTargetLang()} disabled={placed.includes(k) || !!verdict} onclick={() => (placed = [...placed, k])}>{tile}</button>
         {/each}
       </div>
     {:else}
