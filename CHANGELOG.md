@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.196.0 — 2026-12-23
+
+Grammaire anglaise rangée en 5 thèmes : les 50 leçons étaient toutes sous un thème intitulé « en ».
+
+- Thèmes : bases, temps, si et conditions, comparer-compter-relier, passif-discours rapporté-formes (interface française et anglaise ; les autres langues retombent sur l'anglais)
+- L'attribut `lang` des textes de la session du jour et des leçons suit la langue apprise (il était fixé sur le roumain)
+
 ## 0.195.0 — 2026-12-23
 
 12 scènes anglaises A2 pour la session du jour (travail, logement, achats, loisirs, voyage, émotions), avec les alliés anglais. L'anglais compte maintenant 26 scènes.
