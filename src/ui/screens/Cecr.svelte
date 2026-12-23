@@ -64,11 +64,8 @@
         {#each grp.goals as g (g.id)}
           {@const on = isChecked($ctx.canDo.get(g.id))}
           {@const n = note(g)}
-          <label class="goal">
-            <input type="checkbox" checked={on} onchange={() => toggleCanDo(g.id)} />
-            <span class="box" class:on aria-hidden="true">
-              {#if on}<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1C140C" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>{/if}
-            </span>
+          <label class="goal sq-row">
+            <input type="checkbox" class="sq" checked={on} onchange={() => toggleCanDo(g.id)} />
             <span class="txt">
               <span>{tx(g.text)}</span>
               {#if n}<span class="muted note">{n}</span>{/if}
@@ -91,14 +88,8 @@
     margin: 0; padding: 12px 14px 4px; font-family: var(--font-text);
     font-size: 13px; font-weight: 700; color: var(--text-2);
   }
-  .goal { display: flex; gap: 12px; padding: 10px 14px; align-items: flex-start; cursor: pointer; position: relative; min-height: 44px; }
-  .goal input { position: absolute; opacity: 0; width: 1px; height: 1px; }
-  .goal:has(input:focus-visible) .box { outline: 3px solid var(--ocre); outline-offset: 2px; }
-  .box {
-    width: 22px; height: 22px; margin-top: 1px; border-radius: 10px; flex: none;
-    display: flex; align-items: center; justify-content: center; border: 2px solid var(--line);
-  }
-  .box.on { background: var(--ocre); border-color: var(--ocre); }
+  .goal { display: flex; gap: 12px; padding: 10px 14px; align-items: flex-start; cursor: pointer; position: relative; min-height: 44px; border: 2px solid transparent; border-radius: 16px; }
+  .goal .sq { margin-top: 2px; }
   .txt { display: flex; flex-direction: column; gap: 2px; font-size: 14px; line-height: 1.4; }
   .note { font-size: 11px; }
   .foot { font-size: 12px; line-height: 1.4; margin: 0; }

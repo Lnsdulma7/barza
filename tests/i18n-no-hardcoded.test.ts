@@ -54,10 +54,11 @@ const EXTRACTED = ['src/ui/TabBar.svelte', 'src/ui/screens/Accueil.svelte', 'src
   'src/ui/LeconBlocs.svelte',
   'src/ui/home/FeuDeCamp.svelte',
   'src/ui/xp/Bareme.svelte',
+  'src/ui/xp/MinutesSheet.svelte',
+  'src/ui/kit/MinutesChoices.svelte',
   'src/ui/xp/Combo.svelte',
   'src/ui/xp/ComboFete.svelte',
   'src/ui/xp/GelInfo.svelte',
-  'src/ui/xp/GoalSheet.svelte',
   'src/ui/xp/XpFin.svelte',
   'src/ui/arrivee/Arrivee.svelte', 'src/ui/arrivee/RetourPage.svelte', 'src/ui/arrivee/CapPage.svelte', 'src/ui/arrivee/GelPage.svelte', 'src/ui/arrivee/RevanchePage.svelte', 'src/ui/arrivee/SeriePage.svelte']
 

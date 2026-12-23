@@ -24,7 +24,8 @@ describe('répartition du budget', () => {
       const p = planMinutes(m)
       expect(p.seconds).toBe(planSeconds(p))
       expect(p.seconds).toBeLessThanOrEqual(m * 60 + 20)
-      expect(p.seconds).toBeGreaterThanOrEqual(m * 60 * 0.8)
+      // Au-delà du plafond des blocs (~21 min), « Encore 5 mots » prend le relais : le plan s'arrête au plafond.
+      expect(p.seconds).toBeGreaterThanOrEqual(Math.min(m * 60 * 0.8, planMinutes(60).seconds))
     }
   })
   it('plus de minutes = jamais moins de chaque bloc, plafonds respectés', () => {
@@ -41,17 +42,23 @@ describe('répartition du budget', () => {
   it('valeurs retenues (à recalibrer avec les temps mesurés)', () => {
     const rows = MINUTES_CHOICES.map((m) => { const p = planMinutes(m); return [m, p.due, p.fresh, p.exercises, p.compr, p.parlerLines] })
     // [minutes, cartes dues, mots nouveaux, exercices, compréhension, répliques]
-    expect(rows).toEqual([[5, 3, 3, 3, 2, 1], [10, 8, 4, 6, 3, 2], [15, 14, 5, 10, 3, 2], [20, 18, 5, 15, 3, 2]])
+    expect(rows).toEqual([[5, 3, 3, 3, 2, 1], [10, 8, 4, 6, 3, 2], [15, 14, 5, 10, 3, 2], [30, 20, 5, 15, 3, 2]])
   })
   it('mots nouveaux : 3, 4 puis 5', () => {
-    expect([5, 10, 15, 20].map(freshFor)).toEqual([3, 4, 5, 5])
+    expect([5, 10, 15, 20, 30].map(freshFor)).toEqual([3, 4, 5, 5, 5])
   })
 })
 
 describe('réglage et historique', () => {
+  it('crans proposés : 5, 10, 15, 30 ; le cran 20 reste valide pour un réglage déjà enregistré', () => {
+    expect(MINUTES_CHOICES).toEqual([5, 10, 15, 30])
+    expect(minutesFor({ dailyMinutes: [{ from: '2026-12-01', value: 20 }] }, '2026-12-23')).toBe(20)
+    expect(minutesFromXpGoal(1200)).toBe(30)
+    expect(minutesFromXpGoal(1000)).toBe(20) // ancien plafond : repli à 20, jamais 30 sans choix
+  })
   it('un seul tableau de crans : minutes et XP équivalents restent cohérents', () => {
     expect(LADDER.map((l) => minutesFromXpGoal(l.xp))).toEqual(LADDER.map((l) => l.minutes))
-    expect(MINUTES_CHOICES.map(xpGoalFor)).toEqual(LADDER.map((l) => l.xp))
+    expect(MINUTES_CHOICES.map(xpGoalFor)).toEqual(LADDER.filter((l) => MINUTES_CHOICES.includes(l.minutes)).map((l) => l.xp))
   })
   it('ancien objectif en XP → minutes', () => {
     expect([200, 400, 600, 900, undefined].map(minutesFromXpGoal)).toEqual([5, 10, 15, 20, 10])
@@ -112,7 +119,7 @@ describe('temps actif', () => {
 
 describe('série à mi-temps', () => {
   it('seuil = moitié du temps prévu', () => {
-    expect(MINUTES_CHOICES.map(streakSeconds)).toEqual([150, 300, 450, 600])
+    expect(MINUTES_CHOICES.map(streakSeconds)).toEqual([150, 300, 450, 900])
   })
   it('avant la bascule c\'est l\'XP qui décide, après c\'est le temps', () => {
     expect(dayValidated('2026-12-22', 0, 10, true)).toBe(true)

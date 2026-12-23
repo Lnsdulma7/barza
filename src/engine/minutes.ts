@@ -10,16 +10,20 @@
 
 /**
  * Les crans de l'objectif du jour : minutes et équivalent de l'ancien objectif en XP (écrans encore en XP).
- * Passer de 20 à 30 min = changer ce tableau seulement (voir `CAPS` : au-delà de ~21 min, « Encore 5 mots » complète).
+ * Le cran 20 min n'est plus proposé (planche parcours4 : 5, 10, 15, 30) mais reste valide : un réglage déjà enregistré à 20
+ * ne change jamais, ni pour les jours passés ni pour la suite (`legacy`). Au-delà de ~21 min, `CAPS` est atteint :
+ * « Encore 5 mots » complète la session.
  */
 export const LADDER = [
   { minutes: 5, xp: 200 },
   { minutes: 10, xp: 400 },
   { minutes: 15, xp: 600 },
-  { minutes: 20, xp: 900 },
+  { minutes: 20, xp: 900, legacy: true },
+  { minutes: 30, xp: 1200 },
 ] as const
 export type Minutes = (typeof LADDER)[number]['minutes']
-export const MINUTES_CHOICES: readonly Minutes[] = LADDER.map((l) => l.minutes)
+/** Les crans proposés à l'apprenant (sans les crans hérités). */
+export const MINUTES_CHOICES: readonly Minutes[] = LADDER.filter((l) => !('legacy' in l)).map((l) => l.minutes)
 export const DEFAULT_MINUTES: Minutes = 10
 
 /** Ancien objectif en XP équivalent à un cran de minutes. */
@@ -36,11 +40,13 @@ export interface MinutesSetting { from: string; value: number }
 /** Ancien objectif en XP → minutes (200/400/600/900 XP ↔ 5/10/15/20 min, mêmes crans qu'avant). */
 export function minutesFromXpGoal(goalXp: number | undefined): Minutes {
   if (!goalXp || goalXp <= 0) return DEFAULT_MINUTES
-  return (LADDER.find((l) => goalXp <= l.xp) ?? LADDER[LADDER.length - 1]).minutes
+  if (goalXp === xpGoalFor(30)) return 30
+  // Au-delà de 900 XP (ancien plafond), le repli reste 20 min : un profil ancien ne passe jamais à 30 sans l'avoir choisi.
+  return (LADDER.filter((l) => l.minutes !== 30).find((l) => goalXp <= l.xp) ?? { minutes: 20 as const }).minutes
 }
 
 export function nearestMinutes(n: number): Minutes {
-  return MINUTES_CHOICES.reduce((best, m) => (Math.abs(m - n) < Math.abs(best - n) ? m : best))
+  return LADDER.map((l) => l.minutes as Minutes).reduce((best, m) => (Math.abs(m - n) < Math.abs(best - n) ? m : best))
 }
 
 /** Palier de départ gardé dans l'historique : date infiniment ancienne, valeur dérivée de l'ancien objectif en XP. */

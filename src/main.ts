@@ -38,3 +38,13 @@ markOpenedToday().catch(() => undefined)
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState === 'visible') markOpenedToday().catch(() => undefined)
 })
+
+// Animation de la case carrée (`.sq`) : elle ne se joue qu'au toucher, jamais à l'affichage d'une case déjà cochée.
+document.addEventListener('change', (e) => {
+  const el = e.target
+  if (el instanceof HTMLInputElement && el.classList.contains('sq')) {
+    el.classList.remove('anim')
+    void el.offsetWidth
+    el.classList.add('anim')
+  }
+})
