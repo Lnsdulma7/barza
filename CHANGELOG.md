@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.188.0 — 2026-12-23
+## 0.190.0 — 2026-12-23
 
 Histoires anglaises (Lire & parler).
 
@@ -8,6 +8,15 @@ Histoires anglaises (Lire & parler).
 - L'onglet Lire & parler propose les histoires en anglais (la conversation « Chez Bunica » reste en roumain) ; `lang` des textes suit la langue apprise ; alliés anglais acceptés
 - Relecture indépendante (non native) : 8 corrections appliquées
 - Test `tests/histoires-en.test.ts`
+
+## 0.189.0 — 2026-12-23
+
+Sons de la scène d'intro (demande de Léo).
+
+- **Un bruitage discret par plan** : sifflement de la chute, coups sourds du choc et des deux rebonds, deux claquements de bec pour la douleur, deux notes qui montent pour la surprise, léger froissement à chaque bulle
+- **Une mélodie d'accueil** en ré majeur, comme l'ouverture : elle commence à « Salut, moi c'est Barza ! », passe en mineur pour le frère égaré, marche tranquillement pendant l'explication et revient en fête pour « On s'entraîne ensemble ? ». Chaque phrase suit la durée de sa bulle, dans toutes les langues
+- Toucher l'écran passe aussi les sons ; ils s'arrêtent en quittant la scène et suivent l'interrupteur « Sons ». Animations réduites : la mélodie seule. Dans un navigateur, le son n'est permis qu'après un premier toucher
+- Plus aucun son de l'appli ne peut repartir pendant qu'elle est en arrière-plan
 
 ## 0.187.0 — 2026-12-23
 
