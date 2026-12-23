@@ -2,7 +2,6 @@
   import { t } from '../../i18n'
   import { tx } from '../../engine/langs'
   import SonIcone from '../SonIcone.svelte'
-  import Cigogne from '../Cigogne.svelte'
   // O4 : test de positionnement, en 4 blocs. Pas de correction affichée pendant le test :
   // le bilan arrive en O5. « Je ne sais pas » compte comme une erreur, sans pénalité de plus.
   // Test unique à longueur adaptative (plus de choix « rapide »/« complet », voir placement.ts) :
@@ -10,14 +9,19 @@
   // on enchaîne sur les questions restantes sans que l'utilisateur ait rien à choisir.
   import './onboarding.css'
   import data from '../../../content/placement/test-positionnement.json'
-  import { placementCore, placementContinuation, scorePlacement, shouldContinuePlacement, shuffledChoices, type Outcome, type PlacementResult, type PlacementTest } from '../../engine/placement'
+  import { placementCore, placementContinuation, scorePlacement, shouldContinuePlacement, shuffledChoices, type Level, type Outcome, type PlacementResult, type PlacementTest, type Raison } from '../../engine/placement'
+  import vulpita from '../../assets/minijeu/vulpita-contente.svg'
   import { romanianVoices, speakTarget } from '../speech'
   import { db } from '../../db/db'
 
-  let { onDone }: { onDone: (r: PlacementResult | null) => void } = $props()
+  // `startLevel` et `raisons` viennent du niveau ressenti et des raisons d'apprendre : ils règlent l'ordre et le choix des questions,
+  // jamais leur nombre ni la règle d'arrêt (engine/placement.ts).
+  let { onDone, startLevel = 'B1', raisons = [] }: { onDone: (r: PlacementResult | null) => void; startLevel?: Level; raisons?: Raison[] } = $props()
+  /** Écran d'entrée du test (planche parcours4, écran 8). */
+  let entre = $state(false)
 
   const full = data as unknown as PlacementTest
-  const core = placementCore(full)
+  const core = placementCore(full, startLevel, raisons)
 
   const coreLen = core.blocks.reduce((n, b) => n + b.questions.length, 0)
 
@@ -42,7 +46,7 @@
   let phaseNumber = $derived(extended ? number - coreLen : number)
   let phaseMax = $derived(extended ? total - coreLen : coreLen)
   /** Pendant l'écran de transition, on ne montre pas encore les segments de la suite (pas de surprise avant qu'elle soit confirmée). */
-  let segCount = $derived(showTransition ? core.blocks.length : blocks.length)
+  let segCount = $derived(showTransition ? coreLen : total)
   let longChoices = $derived(choices.some((c) => c.length > 22))
 
   /** Découpe `**mot**` pour mettre le mot ciblé en valeur. */
@@ -109,27 +113,32 @@
 
 <div class="ob">
   <div class="top">
-    <div class="segs" role="progressbar" aria-label={t('placementTest.avancementAria')} aria-valuemin="1" aria-valuemax={total} aria-valuenow={number}>
-      {#each Array.from({ length: segCount }) as _, i}<div class:done={i < b} class:cur={i === b}></div>{/each}
-    </div>
     <button class="x" aria-label={t('placementTest.quitterAria')} onclick={quit}>
       <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
     </button>
+    <div class="segs" role="progressbar" aria-label={t('placementTest.avancementAria')} aria-valuemin="1" aria-valuemax={total} aria-valuenow={number}>
+      {#each Array.from({ length: segCount }) as _, i}<div class:done={i < number}></div>{/each}
+    </div>
   </div>
-  {#if !showTransition}
+  {#if entre && !showTransition}
     <div class="meta">
       <span class="ob-kicker">{t('placementTest.bloc', { titre: tx(block.title) })}</span>
       {#if !skippedAudio}<span class="muted">{t(extended ? 'placementTest.questionMax' : 'placementTest.question', { n: phaseNumber, max: phaseMax })}</span>{/if}
     </div>
   {/if}
 
-  {#if showTransition}
-    <div class="ob-head">
-      <Cigogne humeur="fiere" taille={96} />
-      <h1>{t('placementTest.onContinue')}</h1>
+  {#if !entre}
+    <div class="entree">
+      <img src={vulpita} alt="" width="170" />
+      <h1>{t('placementTest.entree')}</h1>
     </div>
-    <p class="muted transition-txt">{t('placementTest.onContinueTexte', { max: total - coreLen })}</p>
-    <div class="ob-fill"></div>
+    <div class="ob-cta"><button class="btn block" onclick={() => (entre = true)}>{t('placementTest.cEstParti')}</button></div>
+  {:else if showTransition}
+    <div class="entree">
+      <img src={vulpita} alt="" width="170" />
+      <h1>{t('placementTest.onContinue')}</h1>
+      <p class="muted transition-txt">{t('placementTest.onContinueTexte')}</p>
+    </div>
     <div class="ob-cta"><button class="btn block" onclick={confirmExtension}>{t('placementTest.continuer')}</button></div>
   {:else if skippedAudio}
     <div class="ob-head">
@@ -172,20 +181,21 @@
   .top { display: flex; align-items: center; gap: 14px; }
   .segs { flex: 1; display: flex; gap: 4px; }
   .segs div { flex: 1; height: 8px; border-radius: 999px; background: var(--surface-2); }
-  .segs div.done { background: var(--ocre); }
-  .segs div.cur { background: var(--accent); }
-  .x { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; color: var(--text-2); cursor: pointer; }
+  .segs div.done { background: var(--sq-on); }
+  .x { width: 44px; height: 44px; margin-left: -12px; display: grid; place-items: center; background: none; border: 0; color: var(--text-2); cursor: pointer; }
   .meta { display: flex; justify-content: space-between; padding-top: 6px; font-size: 12px; }
   .prompt { padding-top: 32px; display: flex; flex-direction: column; gap: 14px; }
   .instr, .fr { font-size: 14px; }
   .ro { font-family: var(--font-title); font-size: 26px; font-weight: 700; line-height: 1.3; }
   .ro strong { color: var(--ocre); }
   .listen { display: flex; flex-direction: column; align-items: center; gap: 4px; padding-top: 16px; }
-  .spk { width: 96px; height: 96px; border-radius: 999px; border: 0; background: var(--accent-btn); color: #fff; display: grid; place-items: center; cursor: pointer; }
+  .spk { width: 84px; height: 84px; border-radius: 999px; border: 0; background: var(--accent-btn); color: #fff; display: grid; place-items: center; cursor: pointer; }
   .choices { display: flex; flex-wrap: wrap; gap: 10px; }
-  .choices button { flex: 1 1 40%; min-height: 56px; padding: 8px 12px; background: var(--surface); color: var(--text); border: 0; border-radius: var(--radius-s); font-size: 17px; font-weight: 600; cursor: pointer; }
+  .choices button { flex: 1 1 40%; min-height: 56px; padding: 8px 12px; background: var(--surface); color: var(--text); border: 2px solid transparent; border-radius: var(--radius-s); font-size: 17px; font-weight: 600; cursor: pointer; }
   .choices.long button { flex-basis: 100%; font-size: 15px; text-align: left; }
-  .choices button.sel { background: var(--sel-bg); }
+  .choices button.sel { border-color: var(--text); }
   .btn:disabled { opacity: .45; cursor: default; }
+  .entree { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 12px; padding: 0 8px; }
+  .entree h1 { margin: 0; font-size: 22px; font-weight: 800; line-height: 1.25; }
   .transition-txt { text-align: center; font-size: 14px; line-height: 1.45; padding: 0 8px; }
 </style>
