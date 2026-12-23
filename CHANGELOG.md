@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.155.0 — 2026-12-23
+
+Anglais : premier pack B1.
+
+- **Santé et médecin** (B1) : 40 mots et 10 expressions, une leçon sur le « present perfect » avec for / since (« depuis »), 6 exercices. Relecture indépendante et aller-retour de traduction faits, corrections appliquées (ill/sick, recover/cure, formules figées)
+- L'anglais compte 20 packs, environ 1 030 éléments
+
 ## 0.154.0 — 2026-12-23
 
 Le foulard anglais de Barza sur les pages plein écran.
