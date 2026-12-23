@@ -18,7 +18,7 @@
   import ChestStage from './ChestStage.svelte'
   import LootList from './LootList.svelte'
   import Trail from './Trail.svelte'
-  import TasDePieces from '../lei/TasDePieces.svelte'
+  import Objectif from './objectif/Objectif.svelte'
   import { BRAISES, FLAMME, PASTILLE_FAIT, PASTILLE_GEL } from './flamme'
 
   /** `serie` : page de série ; `objectif` : l'objectif tombe dans la même séance (ligne) ou seul (page). `before` : XP du jour avant la séance. */
@@ -38,8 +38,6 @@
   let ready = $state(false)
   let shown = $state(0) // jours de la semaine déjà cochés (cascade)
   let rolled = $state(false)
-  let filled = $state(0)
-  let goalHit = $state(false)
   const reduced = reducedMotion()
   const timers: ReturnType<typeof setTimeout>[] = []
   const at = (ms: number, fn: () => void) => { timers.push(setTimeout(fn, reduced ? 0 : ms)) }
@@ -49,7 +47,6 @@
     // Le coffre est donné avant la page : il est déjà dans le sac si on ferme sans l'ouvrir.
     void syncChests().then(() => (ready = true))
     if (step === 'serie') playSerie()
-    else playObjectif()
   })
 
   function playSerie() {
@@ -58,12 +55,6 @@
     at(700, () => (rolled = true))
     for (let i = 0; i < 7; i++) at(950 + i * 160, () => { shown = i + 1; if (week[i]?.statut !== 'vide') void haptic('tic') })
     at(1300, () => { void feedback('serie'); confetti(undefined, 70, ['#ff8c1a', '#ffd23f', '#ef6a5c', '#fff4c2']) })
-  }
-  function playObjectif() {
-    const start = Math.min(20, Math.floor((Math.min(before, goal) / Math.max(1, goal)) * 20))
-    filled = reduced ? 20 : start
-    for (let i = start; i < 20; i++) at(500 + (i - start) * Math.max(70, 700 / Math.max(1, 20 - start)), () => { filled = i + 1; void haptic('tic') })
-    at(500 + (20 - start) * 120 + 200, () => { goalHit = true; void feedback('plein'); confetti(undefined, 90) })
   }
 
   const label = $derived(coffre.kind === 'petit' ? t('celebration.ouvrirJour') : coffre.kind === 'grand' ? t('celebration.ouvrirSerie') : t('celebration.continuer'))
@@ -75,7 +66,7 @@
   const pos = $derived(semainePos(streak))
 </script>
 
-<div class="ov" role="dialog" aria-modal="true" aria-label={step === 'objectif' ? t('celebration.ariaObjectif') : step === 'coffre' ? t('celebration.ariaCoffre') : t('celebration.ariaSerie')}>
+<div class="ov" class:blanc={step === 'objectif'} role="dialog" aria-modal="true" aria-label={step === 'objectif' ? t('celebration.ariaObjectif') : step === 'coffre' ? t('celebration.ariaCoffre') : t('celebration.ariaSerie')}>
   {#if step === 'serie'}
     <section class="page s1">
       <div class="bubble"><b lang="ro">{msg.ro}</b> {msg.fr}</div>
@@ -116,25 +107,14 @@
       <button class="btn block big sec" class:ghost={opened === false} onclick={onclose} disabled={opened === false}>{t('celebration.continuer')}</button>
     </section>
   {:else}
-    <section class="page xpg">
-      <span class="kick">{t('celebration.kickObjectif')}</span>
-      <h1 class:in={goalHit}>{t('celebration.objectifAtteint')}</h1>
-      <div class="cigx" class:jump={goalHit}><Cigogne humeur="fiere" taille={120} /></div>
-      <div class="count">{xpToday} <small>{t('celebration.xp')}</small></div>
-      <div class="meter" class:full={goalHit} role="progressbar" aria-label={t('celebration.objectifAria')} aria-valuemin="0" aria-valuemax={goal} aria-valuenow={Math.min(xpToday, goal)}>
-        {#each Array(20) as _, i}<i class:f={i < filled}></i>{/each}
-      </div>
-      <p class="lei" class:in={goalHit}>{t('celebration.lei', { n: LEI_BONUS.objectif })}</p>
-      {#if goalHit}<TasDePieces lei={LEI_BONUS.objectif} reduce={reduced} delay={400} />{/if}
-      <div class="grow"></div>
-      <button class="btn block big" onclick={onclose}>{t('celebration.continuer')}</button>
-    </section>
+    <Objectif avant={Math.min(before, xpToday)} xp={xpToday} objectif={goal} serie={!!$xp?.streak.todayValidated} lei={LEI_BONUS.objectif} {onclose} />
   {/if}
 </div>
 
 <style>
   .ov { position: fixed; inset: 0; z-index: 48; background: var(--bg); overflow-y: auto; animation: fade .25s ease-out both; }
   .page { min-height: 100dvh; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px; padding: calc(30px + env(safe-area-inset-top)) 20px calc(20px + env(safe-area-inset-bottom)); max-width: 460px; margin: 0 auto; }
+  .ov.blanc { background: #fff; overflow: hidden; }
   .grow { flex: 1; min-height: 8px; }
   .kick { font-size: 12.5px; font-weight: 800; letter-spacing: .04em; color: var(--ocre); }
   h1 { margin: 0; font-size: 28px; font-weight: 800; }
@@ -174,21 +154,6 @@
   .line { margin: 14px 0 0; font-size: 14px; color: var(--text-2); animation: up .5s 2.4s both; }
   .line b { color: var(--text); }
 
-  /* Objectif d'XP */
-  .xpg h1 { opacity: 0; margin-top: 6px; }
-  .xpg h1.in { animation: stamp .5s cubic-bezier(.2, 1.8, .4, 1) both; }
-  .cigx { margin-top: 18px; }
-  .cigx.jump { animation: jump .7s cubic-bezier(.3, 1.6, .5, 1) 2; }
-  .count { font-size: 72px; line-height: 1; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--ocre); margin-top: 8px; }
-  .count small { font-size: 24px; color: var(--text-2); }
-  .meter { width: 100%; display: grid; grid-template-columns: repeat(20, minmax(0, 1fr)); gap: 3px; padding: 6px; background: #0f0b09; border-radius: 10px; margin-top: 14px; }
-  .meter i { height: 22px; background: var(--surface-2); border-radius: 2px; }
-  .meter i.f { background: var(--ocre); box-shadow: inset 0 -4px 0 #b98536; }
-  .meter.full { animation: flash .5s steps(2) 3; }
-  .meter.full i { background: var(--flamme-coeur); box-shadow: inset 0 -4px 0 #d49a1a; }
-  .lei { margin: 18px 0 0; font-size: 20px; font-weight: 800; color: var(--ocre); opacity: 0; }
-  .lei.in { animation: up .5s .6s cubic-bezier(.2, 1.4, .4, 1) both; }
-
   @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
   @keyframes up { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
   @keyframes flameIn { 0% { transform: scale(.1); } 40% { transform: scale(1.15, .8); } 65% { transform: scale(.9, 1.18); } 100% { transform: scale(1); } }
@@ -198,12 +163,8 @@
   @keyframes ember { 0% { transform: translate(0, 0) rotate(0); opacity: 0; } 15% { opacity: 1; } 100% { transform: translate(var(--x), -150px) rotate(220deg); opacity: 0; } }
   @keyframes dotpop { 0% { transform: scale(.4); } 60% { transform: scale(1.25); } 100% { transform: scale(1); } }
   @keyframes ring { 0% { transform: scale(.6); opacity: 1; } 100% { transform: scale(1.6); opacity: 0; } }
-  @keyframes stamp { 0% { transform: scale(2.2); opacity: 0; } 100% { transform: none; opacity: 1; } }
-  @keyframes jump { 0%, 100% { transform: none; } 40% { transform: translateY(-26px) scale(1.05, .95); } }
-  @keyframes flash { 50% { filter: brightness(1.6); } }
-  @media (prefers-reduced-motion: reduce) {
+    @media (prefers-reduced-motion: reduce) {
     .ov *, .ov *::before { animation: none !important; transition: none !important; }
-    .xpg h1, .lei { opacity: 1; }
     .flame :global(.lay) { opacity: 1; }
   }
   /* Le bouton « Ouvrir mon coffre » vibre par à-coups (un petit tremblement, puis une pause) pour inviter à toucher. */
@@ -216,6 +177,5 @@
   }
   @media (prefers-reduced-motion: reduce) { .tremble { animation: none; } }
   :global(.reduce-motion) .ov *, :global(.reduce-motion) .ov *::before { animation: none !important; transition: none !important; }
-  :global(.reduce-motion) .xpg h1, :global(.reduce-motion) .lei { opacity: 1; }
   :global(.reduce-motion) .flame :global(.lay) { opacity: 1; }
 </style>

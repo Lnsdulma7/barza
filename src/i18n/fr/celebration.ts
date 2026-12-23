@@ -16,11 +16,6 @@ export const celebration = {
   kickGrand: 'GRAND COFFRE DE SÉRIE',
   recompense: 'Ta récompense t’attend',
   dansCoffre: 'Dans le coffre',
-  kickObjectif: 'OBJECTIF DU JOUR',
-  objectifAtteint: 'Objectif atteint',
-  xp: 'XP',
-  objectifAria: 'Objectif du jour',
-  lei: '+{n} lei',
 } as const
 
 export const chestStage = {
