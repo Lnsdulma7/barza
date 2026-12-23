@@ -1,12 +1,20 @@
 # Changelog
 
-## 0.165.0 — 2026-12-23
+## 0.166.0 — 2026-12-23
 
 Choix de la voix pour chaque langue apprise.
 
 - **Réglages > Voix** : une ligne par langue apprise (roumain, anglais) ; la feuille liste les voix de l'appareil, lit une phrase d'essai dans la langue et garde le choix (`settings.voices`, déjà lu par la synthèse vocale). Sans voix pour la langue, aide d'installation sur Android et bouton « Réessayer »
 - `voicesOfLang(lang)` remplace la recherche réservée au roumain (`romanianVoices` reste pour le test de niveau)
 - Le curseur du volume des Réglages passe au vert (le rouge reste réservé au bouton principal)
+
+## 0.165.0 — 2026-12-23
+
+Anglais : quatre autres packs B1, le niveau B1 atteint son volume cible.
+
+- **Relations et caractère** (comparatif et superlatif), **Argent et banque** (second conditionnel), **Culture et traditions** (passif) et **Raconter une histoire** (prétérit et « past continuous ») : 1 leçon et 6 exercices chacun, mots déjà présents dans un pack précédent retirés
+- Relecture indépendante et aller-retour de traduction faits pour chaque pack, corrections appliquées
+- L'anglais compte 29 packs : environ 1 250 mots et expressions différents (A1 550, A2 380, B1 400)
 
 ## 0.164.0 — 2026-12-23
 
