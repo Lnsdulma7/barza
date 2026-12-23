@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.182.0 — 2026-12-23
+## 0.183.0 — 2026-12-23
 
 Scène d'intro du premier lancement, juste avant le choix de la langue (demande de Léo).
 
@@ -8,6 +8,14 @@ Scène d'intro du premier lancement, juste avant le choix de la langue (demande 
 - Jouée une seule fois ; toucher l'écran passe à la bulle suivante. La durée de chaque bulle suit la longueur du texte traduit
 - Dialogue en français et en anglais, les deux langues d'interface d'aujourd'hui ; roumain, espagnol, allemand, italien et russe écrits et relus (passe indépendante, non native), prêts pour l'ouverture de ces langues
 - Images (2 Mo) chargées au premier lancement seulement, hors du cache hors-ligne ; si elles n'arrivent pas, on passe au choix de la langue. Animations réduites : Barza est déjà assis, seules les bulles se suivent
+
+## 0.182.0 — 2026-12-23
+
+Anglais B2, lot 5 : 4 packs (humour, politique et histoire, énergie et environnement, sport ; ≈ 110 mots et expressions hors doublons).
+
+- Leçons : so / such, subjonctif (suggest that he take), unless / as long as / provided that, propositions participiales ; 24 exercices
+- Contrôles : check:content, aller-retour de traduction à l'aveugle, relecture indépendante (non native) par pack, corrections appliquées
+- Les mots déjà présents dans un pack précédent ne sont pas répétés
 
 ## 0.181.0 — 2026-12-23
 

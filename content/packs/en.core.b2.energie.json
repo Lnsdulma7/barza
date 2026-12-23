@@ -1,0 +1,676 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.b2.energie",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Énergie et environnement"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:energie",
+      "gram:unless-provided"
+    ],
+    "reviewedAt": "2026-12-22",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-22",
+        "note": "Création : mots et expressions sur l'énergie et l'environnement, 1 leçon (unless, as long as, provided that) et 6 exercices. En attente de la relecture indépendante."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-22",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (anglais américain, glosses, exemples, réponses acceptées). À valider par Léo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.energie.fossil-fuel",
+      "level": "B2",
+      "tags": [
+        "theme:energie"
+      ],
+      "text": "fossil fuel",
+      "fr": "combustible fossile",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Fossil fuels cause pollution.",
+          "fr": "Les combustibles fossiles causent de la pollution."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.energie.solar-panel",
+      "level": "B2",
+      "tags": [
+        "theme:energie"
+      ],
+      "text": "solar panel",
+      "fr": "panneau solaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "They installed solar panels on the roof.",
+          "fr": "Ils ont installé des panneaux solaires sur le toit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.energie.wind-turbine",
+      "level": "B2",
+      "tags": [
+        "theme:energie"
+      ],
+      "text": "wind turbine",
+      "fr": "éolienne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Wind turbines line the coast.",
+          "fr": "Des éoliennes bordent la côte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.energie.nuclear",
+      "level": "B2",
+      "tags": [
+        "theme:energie"
+      ],
+      "text": "nuclear",
+      "fr": "nucléaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The country relies on nuclear power.",
+          "fr": "Le pays dépend de l'énergie nucléaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.energie.power-plant",
+      "level": "B2",
+      "tags": [
+        "theme:energie"
+      ],
+      "text": "power plant",
+      "fr": "centrale électrique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The power plant closed last year.",
+          "fr": "La centrale a fermé l'an dernier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.energie.grid",
+      "level": "B2",
+      "tags": [
+        "theme:energie"
+      ],
+      "text": "grid",
+      "fr": "réseau électrique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The storm damaged the grid.",
+          "fr": "La tempête a endommagé le réseau électrique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.energie.blackout",
+      "level": "B2",
+      "tags": [
+        "theme:energie"
+      ],
+      "text": "blackout",
+      "fr": "coupure de courant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "A blackout hit the city.",
+          "fr": "Une panne d'électricité a touché la ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.energie.emission",
+      "level": "B2",
+      "tags": [
+        "theme:energie"
+      ],
+      "text": "emission",
+      "fr": "émission",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Car emissions must be reduced.",
+          "fr": "Les émissions des voitures doivent être réduites."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.energie.carbon-footprint",
+      "level": "B2",
+      "tags": [
+        "theme:energie"
+      ],
+      "text": "carbon footprint",
+      "fr": "empreinte carbone",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Flying increases your carbon footprint.",
+          "fr": "Prendre l'avion augmente ton empreinte carbone."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.energie.wildfire",
+      "level": "B2",
+      "tags": [
+        "theme:energie"
+      ],
+      "text": "wildfire",
+      "fr": "incendie de forêt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The wildfire spread quickly.",
+          "fr": "L'incendie de forêt s'est propagé rapidement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.energie.habitat",
+      "level": "B2",
+      "tags": [
+        "theme:energie"
+      ],
+      "text": "habitat",
+      "fr": "habitat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Forests are the habitat of many species.",
+          "fr": "Les forêts sont l'habitat de nombreuses espèces."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.energie.endangered",
+      "level": "B2",
+      "tags": [
+        "theme:energie"
+      ],
+      "text": "endangered",
+      "fr": "menacé, en voie de disparition",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The tiger is an endangered species.",
+          "fr": "Le tigre est une espèce en voie de disparition."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.energie.conserve",
+      "level": "B2",
+      "tags": [
+        "theme:energie"
+      ],
+      "text": "conserve",
+      "fr": "économiser, préserver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "We must conserve water.",
+          "fr": "Nous devons économiser l'eau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.energie.switch-to",
+      "level": "B2",
+      "tags": [
+        "theme:energie"
+      ],
+      "text": "switch to",
+      "fr": "passer à",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "They switched to solar power.",
+          "fr": "Ils sont passés à l'énergie solaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.energie.eco-friendly",
+      "level": "B2",
+      "tags": [
+        "theme:energie"
+      ],
+      "text": "eco-friendly",
+      "fr": "écologique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "I buy eco-friendly products.",
+          "fr": "J'achète des produits écologiques."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.energie.unless-we-act-now-it-will-be",
+      "level": "B2",
+      "tags": [
+        "theme:energie"
+      ],
+      "text": "Unless we act now, it will be too late.",
+      "fr": "À moins d'agir maintenant, il sera trop tard.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Unless we act now, it will be too late.",
+          "fr": "À moins d'agir maintenant, il sera trop tard."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.energie.as-long-as-we-recycle-it-hel",
+      "level": "B2",
+      "tags": [
+        "theme:energie"
+      ],
+      "text": "As long as we recycle, it helps.",
+      "fr": "Tant qu'on recycle, ça aide.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "As long as we recycle, it helps.",
+          "fr": "Tant qu'on recycle, ça aide."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.energie.provided-that-its-safe-ill-g",
+      "level": "B2",
+      "tags": [
+        "theme:energie"
+      ],
+      "text": "Provided that it's safe, I'll go.",
+      "fr": "À condition que ce soit sans danger, j'irai.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Provided that it's safe, I'll go.",
+          "fr": "À condition que ce soit sans danger, j'irai."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.energie.its-a-drop-in-the-ocean",
+      "level": "B2",
+      "tags": [
+        "theme:energie"
+      ],
+      "text": "It's a drop in the ocean.",
+      "fr": "C'est une goutte d'eau dans l'océan.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "One bottle is a drop in the ocean.",
+          "fr": "Une bouteille, c'est une goutte d'eau dans l'océan."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.energie.were-running-out-of-time",
+      "level": "B2",
+      "tags": [
+        "theme:energie"
+      ],
+      "text": "We're running out of time.",
+      "fr": "Le temps presse.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "We're running out of time to protect the planet.",
+          "fr": "Le temps presse pour protéger la planète."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.energie.go-green",
+      "level": "B2",
+      "tags": [
+        "theme:energie"
+      ],
+      "text": "Go green.",
+      "fr": "Passe au vert.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Go green and save energy.",
+          "fr": "Passe au vert et économise l'énergie."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.energie.its-a-step-in-the-right-dire",
+      "level": "B2",
+      "tags": [
+        "theme:energie"
+      ],
+      "text": "It's a step in the right direction.",
+      "fr": "C'est un pas dans la bonne direction.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "The new law is a step in the right direction.",
+          "fr": "La nouvelle loi est un pas dans la bonne direction."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.en.unless-provided",
+      "level": "B2",
+      "tags": [
+        "gram:unless-provided"
+      ],
+      "fr": "Les conditions : unless, as long as, provided that",
+      "title": {
+        "fr": "Les conditions : unless, as long as, provided that"
+      },
+      "teaser": "Unless we act now, it will be too late.",
+      "body": {
+        "fr": "- **Unless we act now, it will be too late** : à moins d'agir maintenant, il sera trop tard.\n- **I'll go as long as it doesn't rain** : j'irai à condition qu'il ne pleuve pas.\n- **Provided that it's safe, I'll go** : pourvu que ce soit sûr, j'irai."
+      },
+      "idea": {
+        "fr": "**Unless** veut dire « **if … not** » (à moins que) : *Unless we act, it will be too late*. **As long as** et **provided that** veulent dire « à condition que » : *I'll go as long as it doesn't rain*. Après ces mots, on utilise le **présent** pour parler du futur, comme avec **if**. Avec **unless**, on ne met pas de négation de plus."
+      },
+      "examples": [
+        {
+          "text": "Unless we act now, it will be too late.",
+          "fr": "À moins d'agir maintenant, il sera trop tard."
+        },
+        {
+          "text": "I'll go as long as it doesn't rain.",
+          "fr": "J'irai à condition qu'il ne pleuve pas."
+        },
+        {
+          "text": "You can borrow my car provided that you drive carefully.",
+          "fr": "Tu peux emprunter ma voiture à condition que tu conduises prudemment."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *Unless you don't hurry* : **unless** contient déjà la négation. Dis *Unless you hurry* ou *If you don't hurry*. Et ne mets pas **will** après ces mots : *as long as it doesn't rain*."
+      },
+      "exercises": [
+        "ex.en.cond-01",
+        "ex.en.cond-02",
+        "ex.en.cond-03",
+        "ex.en.cond-04",
+        "ex.en.cond-05",
+        "ex.en.cond-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.cond-01",
+      "level": "B2",
+      "tags": [
+        "gram:unless-provided"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « Unless » ou « Because »."
+      },
+      "prompt": "{{Unless}} we reduce emissions, the planet will keep warming.",
+      "fr": "À moins de réduire les émissions, la planète continuera à se réchauffer.",
+      "accept": {
+        "1": [
+          "Unless"
+        ]
+      },
+      "explain": {
+        "fr": "« Unless » = « if … not »."
+      },
+      "see": [
+        "gram.en.unless-provided"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.cond-02",
+      "level": "B2",
+      "tags": [
+        "gram:unless-provided"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « as long as » ou « although »."
+      },
+      "prompt": "I'll go {{as long as}} it doesn't rain.",
+      "fr": "J'irai à condition qu'il ne pleuve pas.",
+      "accept": {
+        "1": [
+          "as long as",
+          "provided that",
+          "provided"
+        ]
+      },
+      "explain": {
+        "fr": "« As long as » : à condition que."
+      },
+      "see": [
+        "gram.en.unless-provided"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.cond-03",
+      "level": "B2",
+      "tags": [
+        "gram:unless-provided"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « provided that » ou « although »."
+      },
+      "prompt": "You can borrow my car {{provided that}} you drive carefully.",
+      "fr": "Tu peux emprunter ma voiture à condition que tu conduises prudemment.",
+      "accept": {
+        "1": [
+          "provided that",
+          "as long as",
+          "provided"
+        ]
+      },
+      "explain": {
+        "fr": "« Provided that » : à condition que."
+      },
+      "see": [
+        "gram.en.unless-provided"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.cond-04",
+      "level": "B2",
+      "tags": [
+        "gram:unless-provided"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « Unless » ou « Until »."
+      },
+      "prompt": "{{Unless}} you hurry, you'll miss the bus.",
+      "fr": "À moins de te dépêcher, tu vas rater le bus.",
+      "accept": {
+        "1": [
+          "Unless"
+        ]
+      },
+      "explain": {
+        "fr": "« Unless » + présent : « if … not »."
+      },
+      "see": [
+        "gram.en.unless-provided"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.cond-05",
+      "level": "B2",
+      "tags": [
+        "gram:unless-provided"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « if » ou « unless »."
+      },
+      "prompt": "We'll save energy {{if}} everyone helps.",
+      "fr": "Nous économiserons l'énergie si tout le monde aide.",
+      "accept": {
+        "1": [
+          "if"
+        ]
+      },
+      "explain": {
+        "fr": "« If » + présent pour une condition réelle."
+      },
+      "see": [
+        "gram.en.unless-provided"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.cond-06",
+      "level": "B2",
+      "tags": [
+        "gram:unless-provided"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « unless » ou « if »."
+      },
+      "prompt": "He won't come {{unless}} you invite him.",
+      "fr": "Il ne viendra pas à moins que tu ne l'invites.",
+      "accept": {
+        "1": [
+          "unless"
+        ]
+      },
+      "explain": {
+        "fr": "« Unless » = « if … not » : pas de négation de plus."
+      },
+      "see": [
+        "gram.en.unless-provided"
+      ]
+    }
+  ]
+}
