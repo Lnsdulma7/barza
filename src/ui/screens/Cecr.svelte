@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { getTargetLang } from '../../engine/langs'
   // M2 · Objectifs CECR « je peux… » (maquette validée le 2026-12-09).
   // L'app coche quand un critère mesurable est atteint ; Léo coche ou décoche toujours lui-même.
   import { liveQuery } from 'dexie'
@@ -21,7 +22,7 @@
   let picked = false
   $effect(() => {
     // Onglet de départ : le niveau estimé par le test de positionnement.
-    const l = $ctx?.profile.placement?.level?.slice(0, 2)
+    const l = getTargetLang() === 'ro' ? $ctx?.profile.placement?.level?.slice(0, 2) : undefined
     if (!picked && $ctx) {
       picked = true
       if (l === 'B2' || l === 'C1') level = l

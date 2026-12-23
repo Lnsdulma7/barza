@@ -1,0 +1,657 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.b2.nature",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Nature et paysages"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:nature",
+      "gram:quantifiers"
+    ],
+    "reviewedAt": "2026-12-23",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-22",
+        "note": "Création : mots et expressions sur la nature, 1 leçon (quantificateurs) et 6 exercices. En attente de la relecture indépendante."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-22",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (anglais américain, glosses, exemples, réponses acceptées). À valider par Léo."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-23",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (américain, gloses, exemples, distracteurs). À valider par Léo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.nature.wildlife",
+      "level": "B2",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "wildlife",
+      "fr": "faune sauvage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The park is full of wildlife.",
+          "fr": "Le parc est plein de faune sauvage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nature.landscape",
+      "level": "B2",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "landscape",
+      "fr": "paysage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The landscape is stunning.",
+          "fr": "Le paysage est époustouflant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nature.valley",
+      "level": "B2",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "valley",
+      "fr": "vallée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "A river runs through the valley.",
+          "fr": "Une rivière traverse la vallée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nature.cliff",
+      "level": "B2",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "cliff",
+      "fr": "falaise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We walked along the cliff.",
+          "fr": "Nous avons marché le long de la falaise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nature.coast",
+      "level": "B2",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "coast",
+      "fr": "côte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "They live on the west coast.",
+          "fr": "Ils vivent sur la côte ouest."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nature.wave",
+      "level": "B2",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "wave",
+      "fr": "vague",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The waves were huge.",
+          "fr": "Les vagues étaient énormes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nature.soil",
+      "level": "B2",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "soil",
+      "fr": "sol, terre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The soil here is very rich.",
+          "fr": "Le sol ici est très riche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nature.harvest",
+      "level": "B2",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "harvest",
+      "fr": "récolte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The harvest was good this year.",
+          "fr": "La récolte était bonne cette année."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nature.preserve",
+      "level": "B2",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "preserve",
+      "fr": "préserver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "We must preserve the rainforest.",
+          "fr": "Nous devons préserver la forêt tropicale."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nature.hunt",
+      "level": "B2",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "hunt",
+      "fr": "chasser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Owls hunt at night.",
+          "fr": "Les hiboux chassent la nuit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nature.migrate",
+      "level": "B2",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "migrate",
+      "fr": "migrer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Birds migrate south in the fall.",
+          "fr": "Les oiseaux migrent vers le sud à l'automne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nature.wild",
+      "level": "B2",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "wild",
+      "fr": "sauvage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "They saw a wild horse.",
+          "fr": "Ils ont vu un cheval sauvage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nature.fertile",
+      "level": "B2",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "fertile",
+      "fr": "fertile",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "This is fertile land.",
+          "fr": "C'est une terre fertile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.nature.steep",
+      "level": "B2",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "steep",
+      "fr": "raide",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The path was steep and slippery.",
+          "fr": "Le chemin était raide et glissant."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.nature.a-great-deal-of",
+      "level": "B2",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "a great deal of",
+      "fr": "beaucoup de",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "We spent a great deal of time outdoors.",
+          "fr": "Nous avons passé beaucoup de temps dehors."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.nature.a-number-of",
+      "level": "B2",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "a number of",
+      "fr": "un certain nombre de",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "A number of animals live here.",
+          "fr": "Un certain nombre d'animaux vivent ici."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.nature.plenty-of",
+      "level": "B2",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "plenty of",
+      "fr": "beaucoup de, largement assez de",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "There is plenty of food for everyone.",
+          "fr": "Il y a largement de quoi manger pour tout le monde."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.nature.a-handful-of",
+      "level": "B2",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "a handful of",
+      "fr": "une poignée de",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "A handful of people came to the hike.",
+          "fr": "Une poignée de personnes sont venues à la randonnée."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.nature.the-great-outdoors",
+      "level": "B2",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "the great outdoors",
+      "fr": "la nature, le plein air",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "He loves the great outdoors.",
+          "fr": "Il adore le grand air."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.nature.in-the-wild",
+      "level": "B2",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "in the wild",
+      "fr": "à l'état sauvage",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I've never seen a bear in the wild.",
+          "fr": "Je n'ai jamais vu d'ours à l'état sauvage."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.nature.the-tip-of-the-iceberg",
+      "level": "B2",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "the tip of the iceberg",
+      "fr": "la partie émergée de l'iceberg",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "These cases are just the tip of the iceberg.",
+          "fr": "Ces cas ne sont que la partie émergée de l'iceberg."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.en.quantifiers",
+      "level": "B2",
+      "tags": [
+        "gram:quantifiers"
+      ],
+      "fr": "Les quantificateurs",
+      "title": {
+        "fr": "Les quantificateurs"
+      },
+      "teaser": "There is plenty of water in the river.",
+      "body": {
+        "fr": "- **plenty of water** : beaucoup d'eau.\n- **a number of birds** : un certain nombre d'oiseaux.\n- **a great deal of money** : beaucoup d'argent."
+      },
+      "idea": {
+        "fr": "Un quantificateur dit **combien**. Avec un nom **dénombrable** (au pluriel) : *many*, *a number of*, *a handful of*, *a few*. Avec un nom **indénombrable** : *much*, *a great deal of*, *a little*. **Plenty of** et **a lot of** marchent avec les deux."
+      },
+      "examples": [
+        {
+          "text": "There is plenty of water.",
+          "fr": "Il y a largement assez d'eau."
+        },
+        {
+          "text": "A number of birds nest here.",
+          "fr": "Un certain nombre d'oiseaux nichent ici."
+        },
+        {
+          "text": "We lost a great deal of money.",
+          "fr": "Nous avons perdu beaucoup d'argent."
+        }
+      ],
+      "pitfall": {
+        "fr": "*A number of* + pluriel (*A number of birds are here*), mais *the number of* + singulier (*The number of birds is growing*)."
+      },
+      "exercises": [
+        "ex.en.quant-01",
+        "ex.en.quant-02",
+        "ex.en.quant-03",
+        "ex.en.quant-04",
+        "ex.en.quant-05",
+        "ex.en.quant-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.quant-01",
+      "level": "B2",
+      "tags": [
+        "gram:quantifiers"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « plenty » ou « few »."
+      },
+      "prompt": "There is {{plenty}} of water in the river.",
+      "fr": "Il y a largement assez d'eau dans la rivière.",
+      "accept": {
+        "1": [
+          "plenty"
+        ]
+      },
+      "explain": {
+        "fr": "« Plenty of » : une quantité plus que suffisante."
+      },
+      "see": [
+        "gram.en.quantifiers"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.quant-02",
+      "level": "B2",
+      "tags": [
+        "gram:quantifiers"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « number » ou « amount »."
+      },
+      "prompt": "A {{number}} of birds nest here.",
+      "fr": "Un certain nombre d'oiseaux nichent ici.",
+      "accept": {
+        "1": [
+          "number"
+        ]
+      },
+      "explain": {
+        "fr": "« A number of » + pluriel : plusieurs."
+      },
+      "see": [
+        "gram.en.quantifiers"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.quant-03",
+      "level": "B2",
+      "tags": [
+        "gram:quantifiers"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « deal » ou « many »."
+      },
+      "prompt": "We lost a great {{deal}} of money.",
+      "fr": "Nous avons perdu beaucoup d'argent.",
+      "accept": {
+        "1": [
+          "deal"
+        ]
+      },
+      "explain": {
+        "fr": "« A great deal of » + nom indénombrable."
+      },
+      "see": [
+        "gram.en.quantifiers"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.quant-04",
+      "level": "B2",
+      "tags": [
+        "gram:quantifiers"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « handful » ou « plenty »."
+      },
+      "prompt": "Only a {{handful}} of tourists visit the island.",
+      "fr": "Seule une poignée de touristes visitent l'île.",
+      "accept": {
+        "1": [
+          "handful"
+        ]
+      },
+      "explain": {
+        "fr": "« A handful of » : très peu."
+      },
+      "see": [
+        "gram.en.quantifiers"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.quant-05",
+      "level": "B2",
+      "tags": [
+        "gram:quantifiers"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « much » ou « many »."
+      },
+      "prompt": "There isn't {{much}} snow this year.",
+      "fr": "Il n'y a pas beaucoup de neige cette année.",
+      "accept": {
+        "1": [
+          "much"
+        ]
+      },
+      "explain": {
+        "fr": "« Much » avec un nom indénombrable, surtout au négatif."
+      },
+      "see": [
+        "gram.en.quantifiers"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.quant-06",
+      "level": "B2",
+      "tags": [
+        "gram:quantifiers"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « many » ou « much »."
+      },
+      "prompt": "How {{many}} species live in the forest?",
+      "fr": "Combien d'espèces vivent dans la forêt ?",
+      "accept": {
+        "1": [
+          "many"
+        ]
+      },
+      "explain": {
+        "fr": "« Many » avec un nom dénombrable."
+      },
+      "see": [
+        "gram.en.quantifiers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,897 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.b2.cuisine",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Cuisine et recettes"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:cuisine",
+      "gram:causative-verbs"
+    ],
+    "reviewedAt": "2026-12-23",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-22",
+        "note": "Création : mots et expressions de cuisine, 1 leçon (make, let, have, get + personne) et 6 exercices. En attente de la relecture indépendante."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-22",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (anglais américain, glosses, exemples, réponses acceptées). À valider par Léo."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-23",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (américain, gloses, exemples, distracteurs). À valider par Léo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine.recipe",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "recipe",
+      "fr": "recette",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I found a great recipe online.",
+          "fr": "J'ai trouvé une excellente recette en ligne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine.ingredient",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "ingredient",
+      "fr": "ingrédient",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Fresh ingredients make a big difference.",
+          "fr": "Des ingrédients frais font une grande différence."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine.flavor",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "flavor",
+      "fr": "saveur, goût",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "This soup has a rich flavor.",
+          "fr": "Cette soupe a une saveur riche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine.seasoning",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "seasoning",
+      "fr": "assaisonnement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Add a little seasoning at the end.",
+          "fr": "Ajoute un peu d'assaisonnement à la fin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine.dough",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "dough",
+      "fr": "pâte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Let the dough rest for an hour.",
+          "fr": "Laisse reposer la pâte pendant une heure."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine.sauce",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "sauce",
+      "fr": "sauce",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The sauce is too thick.",
+          "fr": "La sauce est trop épaisse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine.oven",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "oven",
+      "fr": "four",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Preheat the oven to 350 degrees.",
+          "fr": "Préchauffe le four à 350 °F (environ 180 °C)."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine.pan",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "pan",
+      "fr": "poêle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Heat the oil in a large pan.",
+          "fr": "Fais chauffer l'huile dans une grande poêle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine.leftovers",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "leftovers",
+      "fr": "restes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We ate the leftovers for lunch.",
+          "fr": "Nous avons mangé les restes au déjeuner."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine.portion",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "portion",
+      "fr": "portion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The portions are huge here.",
+          "fr": "Les portions sont énormes ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine.chop",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "chop",
+      "fr": "hacher, couper",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Chop the onions finely.",
+          "fr": "Coupe les oignons finement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine.stir",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "stir",
+      "fr": "remuer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Stir the sauce slowly.",
+          "fr": "Remue la sauce lentement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine.boil",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "boil",
+      "fr": "faire bouillir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Boil the water first.",
+          "fr": "Fais d'abord bouillir l'eau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine.fry",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "fry",
+      "fr": "faire frire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Fry the eggs for two minutes.",
+          "fr": "Fais frire les œufs pendant deux minutes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine.bake",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "bake",
+      "fr": "faire cuire au four",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "She bakes bread every Sunday.",
+          "fr": "Elle fait du pain tous les dimanches."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine.roast",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "roast",
+      "fr": "rôtir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "We roasted a chicken for dinner.",
+          "fr": "Nous avons rôti un poulet pour le dîner."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine.slice",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "slice",
+      "fr": "couper en tranches",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Slice the bread thinly.",
+          "fr": "Coupe le pain en tranches fines."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine.mix",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "mix",
+      "fr": "mélanger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Mix the flour and the eggs.",
+          "fr": "Mélange la farine et les œufs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine.taste",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "taste",
+      "fr": "goûter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Taste the soup before you serve it.",
+          "fr": "Goûte la soupe avant de la servir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine.spicy",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "spicy",
+      "fr": "épicé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "I can't eat very spicy food.",
+          "fr": "Je ne supporte pas la nourriture très épicée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine.bitter",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "bitter",
+      "fr": "amer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The coffee tastes bitter.",
+          "fr": "Le café a un goût amer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine.crispy",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "crispy",
+      "fr": "croustillant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The chicken was crispy outside.",
+          "fr": "Le poulet était croustillant à l'extérieur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine.tender",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "tender",
+      "fr": "tendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The meat was juicy and tender.",
+          "fr": "La viande était juteuse et tendre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine.raw",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "raw",
+      "fr": "cru",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Don't eat raw chicken.",
+          "fr": "Ne mange pas de poulet cru."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine.homemade",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "homemade",
+      "fr": "fait maison",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The bread is homemade.",
+          "fr": "Le pain est fait maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine.vegetarian",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "vegetarian",
+      "fr": "végétarien",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "My sister is vegetarian.",
+          "fr": "Ma sœur est végétarienne."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.cuisine.its-out-of-this-world",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "It's out of this world.",
+      "fr": "C'est incroyable (en parlant de nourriture).",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "This chocolate cake is out of this world.",
+          "fr": "Ce gâteau au chocolat est incroyable."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.cuisine.let-it-simmer",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "Let it simmer.",
+      "fr": "Laisse mijoter.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Add the tomatoes and let it simmer.",
+          "fr": "Ajoute les tomates et laisse mijoter."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.cuisine.season-to-taste",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "Season to taste.",
+      "fr": "Assaisonne selon ton goût.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Add salt and season to taste.",
+          "fr": "Ajoute du sel et assaisonne selon ton goût."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.cuisine.im-full",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "I'm full.",
+      "fr": "Je n'ai plus faim.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "No more, thanks. I'm full.",
+          "fr": "Non merci, je n'ai plus faim."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.cuisine.its-my-treat",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "It's my treat.",
+      "fr": "C'est moi qui invite.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Put your wallet away. It's my treat.",
+          "fr": "Range ton portefeuille. C'est moi qui invite."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.cuisine.help-yourself",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "Help yourself.",
+      "fr": "Sers-toi.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Help yourself to some more rice.",
+          "fr": "Sers-toi encore du riz."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.cuisine.it-needs-more-salt",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "It needs more salt.",
+      "fr": "Il manque du sel.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "The soup needs more salt.",
+          "fr": "Il manque du sel dans la soupe."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.en.causative-verbs",
+      "level": "B2",
+      "tags": [
+        "gram:causative-verbs"
+      ],
+      "fr": "Faire faire : make, let, have, get",
+      "title": {
+        "fr": "Faire faire : make, let, have, get"
+      },
+      "teaser": "My mother makes me eat vegetables.",
+      "body": {
+        "fr": "- **She makes me eat vegetables** : elle me fait manger des légumes (obligation).\n- **They let the kids stay up** : ils laissent les enfants veiller (permission).\n- **I got him to help** : je l'ai convaincu de m'aider."
+      },
+      "idea": {
+        "fr": "Ces verbes décrivent **qui fait faire quoi**. **Make** + personne + verbe sans *to* : on **oblige**. **Let** + personne + verbe sans *to* : on **permet**. **Have** + personne + verbe sans *to* : on **demande** (registre neutre). **Get** + personne + **to** + verbe : on **convainc**."
+      },
+      "examples": [
+        {
+          "text": "She makes me laugh.",
+          "fr": "Elle me fait rire."
+        },
+        {
+          "text": "They let us leave early.",
+          "fr": "Ils nous ont laissés partir tôt."
+        },
+        {
+          "text": "I got him to help me.",
+          "fr": "Je l'ai convaincu de m'aider."
+        }
+      ],
+      "pitfall": {
+        "fr": "Seul **get** garde le *to* : on dit *I made him cry* mais *I got him to cry*. Et au passif, *make* reprend le *to* : *He was made to wait*."
+      },
+      "exercises": [
+        "ex.en.caus-01",
+        "ex.en.caus-02",
+        "ex.en.caus-03",
+        "ex.en.caus-04",
+        "ex.en.caus-05",
+        "ex.en.caus-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.caus-01",
+      "level": "B2",
+      "tags": [
+        "gram:causative-verbs"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « makes » ou « lets »."
+      },
+      "prompt": "My mother always {{makes}} me eat vegetables.",
+      "fr": "Ma mère me fait toujours manger des légumes.",
+      "accept": {
+        "1": [
+          "makes"
+        ]
+      },
+      "explain": {
+        "fr": "« Make » + personne + verbe sans « to » : obliger quelqu'un."
+      },
+      "see": [
+        "gram.en.causative-verbs"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.caus-02",
+      "level": "B2",
+      "tags": [
+        "gram:causative-verbs"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « let » ou « to let »."
+      },
+      "prompt": "The teacher {{let}} us leave early.",
+      "fr": "Le professeur nous a laissés partir tôt.",
+      "accept": {
+        "1": [
+          "let"
+        ]
+      },
+      "explain": {
+        "fr": "« Let » + personne + verbe sans « to » : permettre."
+      },
+      "see": [
+        "gram.en.causative-verbs"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.caus-03",
+      "level": "B2",
+      "tags": [
+        "gram:causative-verbs"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « got » ou « let »."
+      },
+      "prompt": "She {{got}} her brother to cook dinner.",
+      "fr": "Elle a convaincu son frère de préparer le dîner.",
+      "accept": {
+        "1": [
+          "got"
+        ]
+      },
+      "explain": {
+        "fr": "« Get » + personne + **to** + verbe : convaincre."
+      },
+      "see": [
+        "gram.en.causative-verbs"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.caus-04",
+      "level": "B2",
+      "tags": [
+        "gram:causative-verbs"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « bring » ou « to bring »."
+      },
+      "prompt": "He had the waiter {{bring}} another bottle.",
+      "fr": "Il a demandé au serveur d'apporter une autre bouteille.",
+      "accept": {
+        "1": [
+          "bring"
+        ]
+      },
+      "explain": {
+        "fr": "« Have » + personne + verbe sans « to » : donner une consigne."
+      },
+      "see": [
+        "gram.en.causative-verbs"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.caus-05",
+      "level": "B2",
+      "tags": [
+        "gram:causative-verbs"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « made » ou « let »."
+      },
+      "prompt": "The smell {{made}} me hungry.",
+      "fr": "L'odeur m'a donné faim.",
+      "accept": {
+        "1": [
+          "made"
+        ]
+      },
+      "explain": {
+        "fr": "« Make » + personne + adjectif aussi : provoquer un état."
+      },
+      "see": [
+        "gram.en.causative-verbs"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.caus-06",
+      "level": "B2",
+      "tags": [
+        "gram:causative-verbs"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « let » ou « to make »."
+      },
+      "prompt": "They didn't {{let}} the kids stay up late.",
+      "fr": "Ils n'ont pas laissé les enfants veiller tard.",
+      "accept": {
+        "1": [
+          "let"
+        ]
+      },
+      "explain": {
+        "fr": "« Let » : permettre, sans « to »."
+      },
+      "see": [
+        "gram.en.causative-verbs"
+      ]
+    }
+  ]
+}

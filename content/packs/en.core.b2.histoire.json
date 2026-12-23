@@ -1,0 +1,737 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.b2.histoire",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Histoire et patrimoine"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:histoire",
+      "gram:future-past"
+    ],
+    "reviewedAt": "2026-12-23",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-22",
+        "note": "Création : mots et expressions d'histoire, 1 leçon (le futur dans le passé) et 6 exercices. En attente de la relecture indépendante."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-22",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (anglais américain, glosses, exemples, réponses acceptées). À valider par Léo."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-23",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (américain, gloses, exemples, distracteurs). À valider par Léo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.histoire.century",
+      "level": "B2",
+      "tags": [
+        "theme:histoire"
+      ],
+      "text": "century",
+      "fr": "siècle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The castle is eight centuries old.",
+          "fr": "Le château a huit siècles."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.histoire.kingdom",
+      "level": "B2",
+      "tags": [
+        "theme:histoire"
+      ],
+      "text": "kingdom",
+      "fr": "royaume",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "England was once a small kingdom.",
+          "fr": "L'Angleterre était autrefois un petit royaume."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.histoire.king",
+      "level": "B2",
+      "tags": [
+        "theme:histoire"
+      ],
+      "text": "king",
+      "fr": "roi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The king ruled for forty years.",
+          "fr": "Le roi a régné pendant quarante ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.histoire.queen",
+      "level": "B2",
+      "tags": [
+        "theme:histoire"
+      ],
+      "text": "queen",
+      "fr": "reine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The queen opened the new bridge.",
+          "fr": "La reine a inauguré le nouveau pont."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.histoire.battle",
+      "level": "B2",
+      "tags": [
+        "theme:histoire"
+      ],
+      "text": "battle",
+      "fr": "bataille",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The battle took place in 1066.",
+          "fr": "La bataille a eu lieu en 1066."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.histoire.war",
+      "level": "B2",
+      "tags": [
+        "theme:histoire"
+      ],
+      "text": "war",
+      "fr": "guerre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The war ended in 1945.",
+          "fr": "La guerre s'est terminée en 1945."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.histoire.ruins",
+      "level": "B2",
+      "tags": [
+        "theme:histoire"
+      ],
+      "text": "ruins",
+      "fr": "ruines",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We explored the ruins of a castle.",
+          "fr": "Nous avons exploré les ruines d'un château."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.histoire.treasure",
+      "level": "B2",
+      "tags": [
+        "theme:histoire"
+      ],
+      "text": "treasure",
+      "fr": "trésor",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Pirates hid the treasure on an island.",
+          "fr": "Des pirates ont caché le trésor sur une île."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.histoire.invade",
+      "level": "B2",
+      "tags": [
+        "theme:histoire"
+      ],
+      "text": "invade",
+      "fr": "envahir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "The Romans invaded Britain.",
+          "fr": "Les Romains ont envahi la Grande-Bretagne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.histoire.conquer",
+      "level": "B2",
+      "tags": [
+        "theme:histoire"
+      ],
+      "text": "conquer",
+      "fr": "conquérir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "He conquered half of Europe.",
+          "fr": "Il a conquis la moitié de l'Europe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.histoire.rule",
+      "level": "B2",
+      "tags": [
+        "theme:histoire"
+      ],
+      "text": "rule",
+      "fr": "gouverner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "The family ruled the region for years.",
+          "fr": "La famille a gouverné la région pendant des années."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.histoire.found",
+      "level": "B2",
+      "tags": [
+        "theme:histoire"
+      ],
+      "text": "found",
+      "fr": "fonder",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "They founded the city in 1200.",
+          "fr": "Ils ont fondé la ville en 1200."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.histoire.survive",
+      "level": "B2",
+      "tags": [
+        "theme:histoire"
+      ],
+      "text": "survive",
+      "fr": "survivre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Only a few buildings survived the fire.",
+          "fr": "Seuls quelques bâtiments ont survécu à l'incendie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.histoire.surrender",
+      "level": "B2",
+      "tags": [
+        "theme:histoire"
+      ],
+      "text": "surrender",
+      "fr": "se rendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "The army finally surrendered.",
+          "fr": "L'armée a fini par se rendre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.histoire.historic",
+      "level": "B2",
+      "tags": [
+        "theme:histoire"
+      ],
+      "text": "historic",
+      "fr": "historique (important)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "It was a historic day.",
+          "fr": "C'était un jour historique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.histoire.medieval",
+      "level": "B2",
+      "tags": [
+        "theme:histoire"
+      ],
+      "text": "medieval",
+      "fr": "médiéval",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "We walked through a medieval town.",
+          "fr": "Nous avons traversé une ville médiévale."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.histoire.royal",
+      "level": "B2",
+      "tags": [
+        "theme:histoire"
+      ],
+      "text": "royal",
+      "fr": "royal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The royal family lives in the palace.",
+          "fr": "La famille royale vit dans le palais."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.histoire.it-was-meant-to-be",
+      "level": "B2",
+      "tags": [
+        "theme:histoire"
+      ],
+      "text": "It was meant to be.",
+      "fr": "C'était écrit.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "They met by chance. It was meant to be.",
+          "fr": "Ils se sont rencontrés par hasard. C'était écrit."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.histoire.i-was-going-to-call-you",
+      "level": "B2",
+      "tags": [
+        "theme:histoire"
+      ],
+      "text": "I was going to call you.",
+      "fr": "J'allais t'appeler.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I was going to call you, but I forgot.",
+          "fr": "J'allais t'appeler, mais j'ai oublié."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.histoire.he-said-he-would-come",
+      "level": "B2",
+      "tags": [
+        "theme:histoire"
+      ],
+      "text": "He said he would come.",
+      "fr": "Il a dit qu'il viendrait.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "He said he would come, but he never did.",
+          "fr": "Il a dit qu'il viendrait, mais il n'est jamais venu."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.histoire.it-goes-back-centuries",
+      "level": "B2",
+      "tags": [
+        "theme:histoire"
+      ],
+      "text": "It goes back centuries.",
+      "fr": "Ça remonte à des siècles.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "The tradition goes back centuries.",
+          "fr": "La tradition remonte à des siècles."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.histoire.the-good-old-days",
+      "level": "B2",
+      "tags": [
+        "theme:histoire"
+      ],
+      "text": "the good old days",
+      "fr": "le bon vieux temps",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "People talk about the good old days.",
+          "fr": "Les gens parlent du bon vieux temps."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.histoire.to-make-history",
+      "level": "B2",
+      "tags": [
+        "theme:histoire"
+      ],
+      "text": "to make history",
+      "fr": "entrer dans l'histoire",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "The team made history last night.",
+          "fr": "L'équipe est entrée dans l'histoire hier soir."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.histoire.history-repeats-itself",
+      "level": "B2",
+      "tags": [
+        "theme:histoire"
+      ],
+      "text": "history repeats itself",
+      "fr": "l'histoire se répète",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "They say history repeats itself.",
+          "fr": "On dit que l'histoire se répète."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.histoire.in-those-days",
+      "level": "B2",
+      "tags": [
+        "theme:histoire"
+      ],
+      "text": "in those days",
+      "fr": "à cette époque",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "In those days, few people had cars.",
+          "fr": "À cette époque, peu de gens avaient une voiture."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.en.future-past",
+      "level": "B2",
+      "tags": [
+        "gram:future-past"
+      ],
+      "fr": "Le futur dans le passé",
+      "title": {
+        "fr": "Le futur dans le passé"
+      },
+      "teaser": "I was going to call you.",
+      "body": {
+        "fr": "- **I was going to call you** : j'allais t'appeler (et je ne l'ai pas fait).\n- **He said he would come** : il a dit qu'il viendrait.\n- **We were about to leave** : nous allions partir."
+      },
+      "idea": {
+        "fr": "Pour parler d'un **futur vu depuis le passé**, on décale les formes. **Will** devient **would** : *He said he would come*. **Be going to** devient **was/were going to** : *I was going to call you*, souvent un projet **qui n'a pas eu lieu**. **Was/were about to** : sur le point de."
+      },
+      "examples": [
+        {
+          "text": "I was going to call you.",
+          "fr": "J'allais t'appeler."
+        },
+        {
+          "text": "He said he would come.",
+          "fr": "Il a dit qu'il viendrait."
+        },
+        {
+          "text": "We were about to leave.",
+          "fr": "Nous allions partir."
+        }
+      ],
+      "pitfall": {
+        "fr": "*Was going to* laisse souvent entendre que le projet **n'a pas abouti** : *I was going to call you* suggère que tu n'as pas appelé (mais *He said he was going to come* n'implique rien)."
+      },
+      "exercises": [
+        "ex.en.fpast-01",
+        "ex.en.fpast-02",
+        "ex.en.fpast-03",
+        "ex.en.fpast-04",
+        "ex.en.fpast-05",
+        "ex.en.fpast-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.fpast-01",
+      "level": "B2",
+      "tags": [
+        "gram:future-past"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « was » ou « am »."
+      },
+      "prompt": "I {{was}} going to call you, but I forgot.",
+      "fr": "J'allais t'appeler, mais j'ai oublié.",
+      "accept": {
+        "1": [
+          "was"
+        ]
+      },
+      "explain": {
+        "fr": "« Was going to » : un projet passé qui ne s'est pas réalisé."
+      },
+      "see": [
+        "gram.en.future-past"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.fpast-02",
+      "level": "B2",
+      "tags": [
+        "gram:future-past"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « would » ou « will »."
+      },
+      "prompt": "He said he {{would}} be late, but he arrived on time.",
+      "fr": "Il a dit qu'il serait en retard, mais il est arrivé à l'heure.",
+      "accept": {
+        "1": [
+          "would"
+        ]
+      },
+      "explain": {
+        "fr": "« Would » : le futur vu depuis le passé."
+      },
+      "see": [
+        "gram.en.future-past"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.fpast-03",
+      "level": "B2",
+      "tags": [
+        "gram:future-past"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « were » ou « are »."
+      },
+      "prompt": "We {{were}} about to leave when it rained.",
+      "fr": "Nous allions partir quand il a plu.",
+      "accept": {
+        "1": [
+          "were"
+        ]
+      },
+      "explain": {
+        "fr": "« Were about to » : sur le point de, dans le passé."
+      },
+      "see": [
+        "gram.en.future-past"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.fpast-04",
+      "level": "B2",
+      "tags": [
+        "gram:future-past"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « would » ou « will »."
+      },
+      "prompt": "She knew he {{would}} win.",
+      "fr": "Elle savait qu'il gagnerait.",
+      "accept": {
+        "1": [
+          "would"
+        ]
+      },
+      "explain": {
+        "fr": "« Would » après un verbe au passé : futur dans le passé."
+      },
+      "see": [
+        "gram.en.future-past"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.fpast-05",
+      "level": "B2",
+      "tags": [
+        "gram:future-past"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « were » ou « are »."
+      },
+      "prompt": "They {{were}} going to move, but changed their minds.",
+      "fr": "Ils allaient déménager, mais ils ont changé d'avis.",
+      "accept": {
+        "1": [
+          "were"
+        ]
+      },
+      "explain": {
+        "fr": "« Were going to » : projet passé abandonné."
+      },
+      "see": [
+        "gram.en.future-past"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.fpast-06",
+      "level": "B2",
+      "tags": [
+        "gram:future-past"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « would » ou « will »."
+      },
+      "prompt": "I thought it {{would}} rain yesterday.",
+      "fr": "Je pensais qu'il pleuvrait hier.",
+      "accept": {
+        "1": [
+          "would"
+        ]
+      },
+      "explain": {
+        "fr": "« Would » : la prévision faite dans le passé."
+      },
+      "see": [
+        "gram.en.future-past"
+      ]
+    }
+  ]
+}

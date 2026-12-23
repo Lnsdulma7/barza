@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.195.0 — 2026-12-23
+
+12 scènes anglaises A2 pour la session du jour (travail, logement, achats, loisirs, voyage, émotions), avec les alliés anglais. L'anglais compte maintenant 26 scènes.
+
+- Relecture indépendante (non native) : 12 corrections appliquées (cohérence des scènes, temps verbes, traductions)
+
+## 0.194.0 — 2026-12-23
+
+Le niveau du test d'entrée en anglais (A1 à B2) ne choisit plus l'onglet de départ des objectifs CECR ni le niveau du profil : ces objectifs sont ceux du roumain, l'onglet reste B1 quand on apprend une autre langue.
+
+## 0.193.0 — 2026-12-23
+
+Anglais B2, lot 6 : 4 packs (cuisine, nature, histoire, véhicules ; ≈ 95 mots et expressions hors doublons). L'anglais passe 2 000 mots et expressions uniques (≈ 2 050).
+
+- Leçons : faire faire (make, let, have, get), quantificateurs, futur dans le passé, renforcer une comparaison ; 24 exercices
+- Relecture indépendante (non native), aller-retour de traduction à l'aveugle : 14 corrections appliquées (°F, « pass » américain, distracteurs ambigus, « C'était écrit »…)
+
 ## 0.192.0 — 2026-12-23
 
 Page « Le retour » animée (validée par Léo, liste A : mots seuls).
