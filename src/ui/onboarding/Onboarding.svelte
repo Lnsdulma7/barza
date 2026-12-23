@@ -17,7 +17,8 @@
   import { onboarding } from './state.svelte'
   import { go } from '../router.svelte'
   import { db, DEFAULT_PROFILE, requestPersistence } from '../../db/db'
-  import { finishOnboarding, hasProgress, patchProfile, saveDailyMinutes, savePlacement } from '../../db/onboarding'
+  import { finishOnboarding, hasProgress, patchProfile, saveDailyMinutes, savePlacement, crediterTestEntree } from '../../db/onboarding'
+  import { celeb } from '../celebration/host.svelte'
   import { startLevelFromRessenti, type PlacementResult as Result, type Ressenti as RessentiNiveau } from '../../engine/placement'
   import { raisonsDuTest, type RaisonChoix } from '../../engine/parcours'
   import { DEFAULT_MINUTES, minutesFor, type Minutes } from '../../engine/minutes'
@@ -93,6 +94,8 @@
   async function terminer() {
     if (testOnly) return close()
     await finishOnboarding()
+    // Premier test d'un nouvel apprenant : la série du jour est validée, on montre la page de série juste après.
+    if (result && !dejaProgresse && (await crediterTestEntree())) celeb.page = { serie: true, objectif: false, before: 0 }
     // Stockage durable demandé sans bruit : la sauvegarde exportée reste dans Profil > Réglages.
     requestPersistence().catch(() => undefined)
     if (chosenTarget !== getTargetLang()) return changeTargetLang(chosenTarget)
@@ -110,7 +113,7 @@
 {:else if etape === 'test'}
   <PlacementTest onDone={testFini} startLevel={ressenti ? startLevelFromRessenti(ressenti) : 'B1'} raisons={raisonsDuTest(raisons)} />
 {:else if etape === 'resultat' && result}
-  <PlacementResult {result} dots={null} onNext={terminer} onSkip={terminer} />
+  <PlacementResult {result} {ressenti} onNext={terminer} />
 {:else if etape === 'ressenti'}
   <Ressenti etape={index + 1} total={ORDER.length} bind:valeur={ressenti} {langue} onretour={retour} onsuite={validerRessenti} />
 {:else if etape === 'raisons'}

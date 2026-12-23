@@ -220,3 +220,14 @@ describe('base locale', () => {
     expect(ctx.streakSeconds).toBe(300)
   })
 })
+
+describe('crédit du test d\'entrée', () => {
+  it('valide la série du jour une seule fois, sans toucher à l\'historique', async () => {
+    const { crediterTestEntree } = await import('../src/db/onboarding')
+    const base = fresh()
+    const now = new Date(2026, 11, 24, 10)
+    expect(await crediterTestEntree(now, base)).toBe(true)
+    expect(await crediterTestEntree(now, base)).toBe(false)
+    expect((await activeSecondsPerDay(base)).get('2026-12-24')).toBe(streakSeconds(10))
+  })
+})

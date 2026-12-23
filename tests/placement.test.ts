@@ -236,3 +236,22 @@ describe('niveau ressenti et raisons (écran « avant le test »)', () => {
     expect(placementCore(withTheme, 'B1', ['travail']).blocks[0].questions[0].id).toBe('d')
   })
 })
+
+describe('niveau par bloc', () => {
+  const q = (id: string, level: 'B1' | 'B2' | 'C1') => ({ id, level, skill: 's', ro: '', answer: 'a', distractors: ['b'], instruction: { fr: '' } }) as never
+  const test = {
+    version: 't', skills: { s: { fr: 's' } },
+    blocks: [
+      { id: 'vocab', title: { fr: 'v' }, questions: [q('v1', 'B1'), q('v2', 'B2'), q('v3', 'C1')] },
+      { id: 'ecoute', title: { fr: 'e' }, audio: true, questions: [q('e1', 'B1'), q('e2', 'B2'), q('e3', 'C1')] },
+      { id: 'grammaire', title: { fr: 'g' }, questions: [q('g1', 'B1'), q('g2', 'B2')] },
+    ],
+  } as never
+  it('mesure chaque bloc avec les seuils du niveau global ; un bloc sans réponse est absent', async () => {
+    const { niveauxParBloc } = await import('../src/engine/placement')
+    const res = niveauxParBloc(test, { v1: 'juste', v2: 'juste', v3: 'faux', e1: 'faux', e2: 'faux', e3: 'faux' })
+    expect(res).toEqual([{ id: 'vocab', level: 'B2' }, { id: 'ecoute', level: 'A2' }])
+    expect(niveauxParBloc(test, { v1: 'juste', v2: 'juste', v3: 'juste' })).toEqual([{ id: 'vocab', level: 'C1' }])
+    expect(niveauxParBloc(test, { g1: 'juste', g2: 'faux' })).toEqual([{ id: 'grammaire', level: 'B1' }])
+  })
+})
