@@ -1,9 +1,10 @@
 """Range les images d'une scène calculée dans Blender dans un seul fichier, chargé d'un coup par l'appli.
 
-    python3 scripts/film/paquet.py <dossier d'images> <sortie sans extension>
+    python3 scripts/film/paquet.py <dossier d'images> <sortie sans extension> [qualité] [qualité de la transparence]
 
-    intro        : … src/assets/intro/barza            (sources : dossier du projet, scene-intro/src/anim.py)
-    encouragement : … src/assets/encourager/encourager  (sources : dossier du projet, scene-encouragement/src/)
+    intro         : … src/assets/intro/barza                   (sources : dossier du projet, scene-intro/src/)
+    encouragement : … src/assets/encourager/encourager 70 100  (sources : dossier du projet, scene-encouragement/src/ ;
+                    plus légère, car gardée hors connexion)
 
 Le dossier contient 000.png, 001.png…, meta.json ({ segment: [première image, nombre d'images] })
 et, si l'ombre est à part, ombre.png.
@@ -19,20 +20,21 @@ from pathlib import Path
 from PIL import Image
 
 
-def webp(fichier: Path) -> bytes:
+def webp(fichier: Path, qualite: int, transparence: int) -> bytes:
     tampon = io.BytesIO()
-    Image.open(fichier).convert('RGBA').save(tampon, 'WEBP', quality=78, method=6, alpha_quality=80)
+    Image.open(fichier).convert('RGBA').save(tampon, 'WEBP', quality=qualite, method=6, alpha_quality=transparence)
     return tampon.getvalue()
 
 
 def main() -> None:
     dossier, sortie = Path(sys.argv[1]), Path(sys.argv[2])
+    qualite, transparence = (int(x) for x in (sys.argv[3:5] or (78, 80)))
     segments = json.loads((dossier / 'meta.json').read_text())
     total = sum(nombre for _, nombre in segments.values())
     ombre = dossier / 'ombre.png'
     fichiers = [*([ombre] if ombre.exists() else []), *(dossier / f'{i:03d}.png' for i in range(total))]
     with ThreadPoolExecutor(4) as pool:
-        images = list(pool.map(webp, fichiers))
+        images = list(pool.map(lambda f: webp(f, qualite, transparence), fichiers))
     sortie.parent.mkdir(parents=True, exist_ok=True)
     sortie.with_suffix('.bin').write_bytes(b''.join(images))
     sortie.with_suffix('.json').write_text(json.dumps({'segments': segments, 'tailles': [len(i) for i in images]}) + '\n')
