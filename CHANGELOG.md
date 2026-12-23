@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.195.0 — 2026-12-23
+
+Parcours d'entrée et test de niveau.
+
+- Le test affiche une seule jauge continue, sans numéro de question (le cœur remplit les trois quarts, la suite éventuelle le dernier quart ; elle ne recule jamais)
+- La barre d'étapes du premier lancement ne passe plus de 7 à 2 crans quand on touche « English » : l'anglais suit le même parcours que le roumain (niveau ressenti, raisons, promesse)
+- « Pourquoi apprends-tu cette langue ? » (évite « le anglais »)
+
 ## 0.193.0 — 2026-12-23
 
 Anglais B2, lot 6 : 4 packs (cuisine, nature, histoire, véhicules ; ≈ 95 mots et expressions hors doublons). L'anglais passe 2 000 mots et expressions uniques (≈ 2 050).

@@ -281,6 +281,18 @@ export function shouldContinuePlacement(coreResult: PlacementResult, floor: Leve
   return coreResult.level !== floor || coreResult.tier === 3
 }
 
+/** Part de la jauge remplie par le cœur quand une suite reste possible. */
+const PART_DU_COEUR = 0.75
+
+/**
+ * Remplissage de la jauge (0 à 1). La longueur du test n'est connue qu'à la fin du cœur : celui-ci remplit les trois
+ * quarts, la suite éventuelle le dernier quart. La jauge ne recule jamais.
+ */
+export function avancementTest(faites: number, coeur: number, total: number, suite: boolean): number {
+  if (!suite) return (faites / coeur) * PART_DU_COEUR
+  return PART_DU_COEUR + ((faites - coeur) / (total - coeur)) * (1 - PART_DU_COEUR)
+}
+
 // ——— Premier lancement ———
 
 export const ONBOARDING_VERSION = 1

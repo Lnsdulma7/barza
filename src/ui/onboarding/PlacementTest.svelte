@@ -10,7 +10,7 @@
   import './onboarding.css'
   import { placementOf } from './placement-data'
   import type { LangCode } from '../../engine/langs'
-  import { levelsOfTest, placementCore, placementContinuation, scorePlacement, shouldContinuePlacement, shuffledChoices, type Level, type Outcome, type PlacementResult, type PlacementTest, type Raison } from '../../engine/placement'
+  import { avancementTest, levelsOfTest, placementCore, placementContinuation, scorePlacement, shouldContinuePlacement, shuffledChoices, type Level, type Outcome, type PlacementResult, type PlacementTest, type Raison } from '../../engine/placement'
   import vulpita from '../../assets/minijeu/vulpita-contente.svg'
   import { romanianVoices, speakTarget } from '../speech'
   import { db } from '../../db/db'
@@ -46,11 +46,8 @@
   let question = $derived(block.questions[q])
   let choices = $derived(shuffledChoices(question))
   let number = $derived(blocks.slice(0, b).reduce((n, x) => n + x.questions.length, 0) + q + 1)
-  /** Compteur affiché : relatif à la phase en cours (n/12, puis n/16 max pendant la suite), jamais le total cumulé. */
-  let phaseNumber = $derived(extended ? number - coreLen : number)
-  let phaseMax = $derived(extended ? total - coreLen : coreLen)
-  /** Pendant l'écran de transition, on ne montre pas encore les segments de la suite (pas de surprise avant qu'elle soit confirmée). */
-  let segCount = $derived(showTransition ? coreLen : total)
+  /** Jauge unique, sans compteur : la longueur du test n'est jamais annoncée. */
+  let avancement = $derived(avancementTest(showTransition ? coreLen : number - 1, coreLen, total, extended))
   let longChoices = $derived(choices.some((c) => c.length > 22))
 
   /** Découpe `**mot**` pour mettre le mot ciblé en valeur. */
@@ -150,15 +147,12 @@
     <button class="x" aria-label={t('placementTest.quitterAria')} onclick={quit}>
       <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
     </button>
-    <div class="segs" role="progressbar" aria-label={t('placementTest.avancementAria')} aria-valuemin="1" aria-valuemax={total} aria-valuenow={number}>
-      {#each Array.from({ length: segCount }) as _, i}<div class:done={i < number}></div>{/each}
+    <div class="jauge" role="progressbar" aria-label={t('placementTest.avancementAria')} aria-valuemin="0" aria-valuemax="100" aria-valuenow={Math.round(avancement * 100)}>
+      <i style:width="{avancement * 100}%"></i>
     </div>
   </div>
   {#if entre && !showTransition}
-    <div class="meta">
-      <span class="ob-kicker">{t('placementTest.bloc', { titre: tx(block.title) })}</span>
-      {#if !skippedAudio}<span class="muted">{t(extended ? 'placementTest.questionMax' : 'placementTest.question', { n: phaseNumber, max: phaseMax })}</span>{/if}
-    </div>
+    <div class="meta"><span class="ob-kicker">{t('placementTest.bloc', { titre: tx(block.title) })}</span></div>
   {/if}
 
   {#if !entre}
@@ -214,11 +208,11 @@
 
 <style>
   .top { display: flex; align-items: center; gap: 14px; }
-  .segs { flex: 1; display: flex; gap: 4px; }
-  .segs div { flex: 1; height: 8px; border-radius: 999px; background: var(--surface-2); }
-  .segs div.done { background: var(--sq-on); }
+  .jauge { flex: 1; height: 12px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
+  .jauge i { display: block; height: 100%; min-width: 12px; border-radius: 999px; background: var(--sq-on); transition: width .45s ease-out; }
+  @media (prefers-reduced-motion: reduce) { .jauge i { transition: none; } }
   .x { width: 44px; height: 44px; margin-left: -12px; display: grid; place-items: center; background: none; border: 0; color: var(--text-2); cursor: pointer; }
-  .meta { display: flex; justify-content: space-between; padding-top: 6px; font-size: 12px; }
+  .meta { padding-top: 6px; }
   .prompt { padding-top: 32px; display: flex; flex-direction: column; gap: 14px; }
   .instr, .fr { font-size: 14px; }
   .ro { font-family: var(--font-title); font-size: 26px; font-weight: 700; line-height: 1.3; }

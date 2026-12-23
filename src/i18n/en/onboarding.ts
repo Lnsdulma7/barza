@@ -80,8 +80,6 @@ export const placementTest = {
   avancementAria: 'Test progress',
   quitterAria: 'Quit the test',
   bloc: '{titre}',
-  question: '{n}/{max}',
-  questionMax: '{n}/{max} max',
   onContinue: 'You’re doing well!',
   onContinueTexte: 'Final stretch to fine-tune your learning routine.',
   entree: 'Now, let’s see where you stand',

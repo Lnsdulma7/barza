@@ -81,8 +81,6 @@ export const placementTest = {
   avancementAria: 'Avancement du test',
   quitterAria: 'Quitter le test',
   bloc: '{titre}',
-  question: '{n}/{max}',
-  questionMax: '{n}/{max} max',
   onContinue: 'Tu t’en sors bien !',
   onContinueTexte: 'Dernière ligne droite pour affiner ta routine d’apprentissage.',
   entree: 'Maintenant, voyons où tu en es',

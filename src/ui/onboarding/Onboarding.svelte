@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { t } from '../../i18n'
+  import { t, type MessageKey } from '../../i18n'
   // Premier lancement (planche parcours4) : scène d'intro, langue, niveau ressenti, raisons, encouragement, rythme, ce que ça représente,
   // promesse, puis le test de niveau et son résultat. Toutes les étapes se passent. Rien ici ne touche aux cartes ni à l'historique.
   import './onboarding.css'
@@ -37,8 +37,8 @@
   const savedTarget = sessionStorage.getItem(SAVED_TARGET)
   let chosenTarget = $state<LangCode>(isLangCode(savedTarget) && LEARN_LANGS.some((l) => l.code === savedTarget) ? savedTarget : getTargetLang())
   let uiOpen = $state(false)
-  // Niveau, raisons et test sont écrits pour le roumain : pour une autre langue, le parcours est plus court.
-  let ORDER = $derived<Etape[]>(chosenTarget === 'ro' ? ['langue', 'ressenti', 'raisons', 'encour', 'rythme', 'represente', 'promesse'] : ['langue', 'rythme'])
+  /** Le même parcours pour toutes les langues : la barre d'étapes ne change pas quand on touche une langue. */
+  const ORDER: Etape[] = ['langue', 'ressenti', 'raisons', 'encour', 'rythme', 'represente', 'promesse']
 
   /** Barza se présente d'abord (une seule fois), puis le parcours commence. */
   let intro = $state(!testOnly && !introDejaVue())
@@ -86,8 +86,7 @@
   }
   async function validerRythme() {
     await saveDailyMinutes(minutes, { immediate: !testOnly && !dejaProgresse })
-    // Roumain : parcours complet ; anglais : le rythme est suivi du test de niveau ; autre langue : fin du parcours.
-    chosenTarget === 'ro' || chosenTarget === 'en' ? suite() : void terminer()
+    suite()
   }
 
   async function testFini(r: Result | null) {
@@ -117,7 +116,7 @@
     onboarding.open = false
     go(testOnly ? 'profil' : 'accueil')
   }
-  let langue = $derived(t('langues.ro'))
+  let langue = $derived(t(`langues.${chosenTarget}` as MessageKey))
 </script>
 
 {#if intro}<Intro onfin={() => (intro = false)} />{/if}

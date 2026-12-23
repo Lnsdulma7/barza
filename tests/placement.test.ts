@@ -3,6 +3,7 @@ import 'fake-indexeddb/auto'
 import { describe, expect, it } from 'vitest'
 import data from '../content/placement/test-positionnement.json'
 import {
+  avancementTest,
   checkPlacementTest,
   initialGoal,
   placementCore,
@@ -253,5 +254,17 @@ describe('niveau par bloc', () => {
     expect(res).toEqual([{ id: 'vocab', level: 'B2' }, { id: 'ecoute', level: 'A2' }])
     expect(niveauxParBloc(test, { v1: 'juste', v2: 'juste', v3: 'juste' })).toEqual([{ id: 'vocab', level: 'C1' }])
     expect(niveauxParBloc(test, { g1: 'juste', g2: 'faux' })).toEqual([{ id: 'grammaire', level: 'B1' }])
+  })
+})
+
+describe('jauge du test', () => {
+  it('avance sans jamais reculer, cœur puis suite', () => {
+    const valeurs = [
+      ...Array.from({ length: 13 }, (_, i) => avancementTest(i, 12, 12, false)),
+      ...Array.from({ length: 17 }, (_, i) => avancementTest(12 + i, 12, 28, true)),
+    ]
+    expect(valeurs[0]).toBe(0)
+    expect(valeurs.at(-1)).toBe(1)
+    expect([...valeurs].sort((a, b) => a - b)).toEqual(valeurs)
   })
 })
