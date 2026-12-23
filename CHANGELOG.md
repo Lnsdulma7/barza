@@ -1,12 +1,37 @@
 # Changelog
 
-## 0.163.0 — 2026-12-23
+## 0.166.0 — 2026-12-23
 
 Un nouveau Barza au coin du feu, dans toutes les saisons.
 
 - Le feu de l'accueil a maintenant une scène pour chaque saison et chaque moment : aube, jour, crépuscule et nuit, soit 16 scènes : 9 nouvelles et 7 refaites (avant, seul l'hiver suivait l'heure). Barza est assis contre le noyer, les pattes vers le feu, vu de trois quarts face. Sa tête reste ronde mais en grands pans de papier, sans l'effet « balle de golf », et la lueur du feu se pose sur lui
 - Nouvelle boucle de 12 secondes : il lève une patte vers le feu, reçoit de la neige, une fleur ou une feuille sur la huppe, s'ébroue, tend les ailes quand le feu monte, puis se laisse aller contre le tronc
 - La zone tactile de Barza suit sa nouvelle place ; avec les animations réduites, la scène reste sur sa pose calme
+
+## 0.165.0 — 2026-12-23
+
+Anglais : quatre autres packs B1, le niveau B1 atteint son volume cible.
+
+- **Relations et caractère** (comparatif et superlatif), **Argent et banque** (second conditionnel), **Culture et traditions** (passif) et **Raconter une histoire** (prétérit et « past continuous ») : 1 leçon et 6 exercices chacun, mots déjà présents dans un pack précédent retirés
+- Relecture indépendante et aller-retour de traduction faits pour chaque pack, corrections appliquées
+- L'anglais compte 29 packs : environ 1 250 mots et expressions différents (A1 550, A2 380, B1 400)
+
+## 0.164.0 — 2026-12-23
+
+Anglais : quatre packs B1 de plus.
+
+- **Médias et technologie** (passif simple), **Environnement et nature** (much / many), **Voyager : imprévus et séjours** (« present perfect » avec ever, never, already, yet, just) et **Carrière et entreprise** (prétérit ou « present perfect ») : entre 23 et 47 éléments chacun (les mots déjà présents dans un pack précédent sont retirés pour ne pas créer de cartes en double), 1 leçon et 6 exercices
+- Relecture indépendante et aller-retour de traduction faits pour chaque pack, corrections appliquées
+- L'anglais compte 25 packs, environ 1 250 mots et expressions différents
+
+## 0.163.0 — 2026-12-23
+
+Parcours d'entrée refait (planche parcours4) : langue, niveau ressenti, raisons, encouragement, rythme, chiffres, promesse, puis le test.
+
+- **Écrans** : niveau ressenti (5 choix) et raisons d'apprendre (plusieurs, avec pictos origami sur fonds de couleurs différentes) ; Barza accuse réception (3 phrases par raison, phrases dédiées pour 5 paires, modèle pour les autres) ; rythme 5/10/15/30 min ; « En une semaine » avec les chiffres du moteur (mots nouveaux, scènes, phrases dites à voix haute) ; promesse « Dans un mois, tu pourras… » selon les raisons et le niveau ressenti, avec le frère de Barza
+- **Test** : il commence par le niveau ressenti et préfère, à niveau égal, une question d'une raison choisie ; écran d'entrée avec Vulpița ; une barre verte par question ; réponse choisie encadrée d'encre ; écran « Tu t'en sors bien ! » avant la suite
+- Les anciennes étapes voix, objectif en XP et sauvegarde disparaissent du premier lancement (voix et sauvegarde restent dans Réglages) ; le stockage durable est demandé sans bruit
+- Sélection verte sur les tuiles de langue ; `profile.ressenti` et `profile.raisons` enregistrés (sans migration)
 
 ## 0.162.0 — 2026-12-23
 
