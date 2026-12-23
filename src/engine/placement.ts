@@ -290,18 +290,11 @@ export function nextQuestion(
   return null
 }
 
-/**
- * Reprise d'un test en pause : on rejoue le parcours avec les réponses gardées. Celles qui n'en font pas partie (test
- * commencé avec l'ancienne formule) sont oubliées.
- */
-export function replayPlacement(test: PlacementTest, gardees: Record<string, Outcome>, options: PlacementOptions = {}): Record<string, Outcome> {
-  const answers: Record<string, Outcome> = {}
-  let suivante = nextQuestion(test, answers, options)
-  while (suivante && gardees[suivante.question.id] !== undefined) {
-    answers[suivante.question.id] = gardees[suivante.question.id]
-    suivante = nextQuestion(test, answers, options)
-  }
-  return answers
+/** Remplissage de la jauge (0 à 1) : les réponses données sur les réponses données et restantes. */
+export function placementProgress(test: PlacementTest, answers: Record<string, Outcome>, { audio = true }: PlacementOptions = {}): number {
+  const faites = Object.keys(answers).length
+  const restantes = quotas(test, audio).reduce((s, { block, n }) => s + Math.max(0, n - block.questions.filter((q) => answers[q.id] !== undefined).length), 0)
+  return faites + restantes === 0 ? 0 : faites / (faites + restantes)
 }
 
 // ——— Premier lancement ———

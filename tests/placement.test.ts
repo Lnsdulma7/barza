@@ -8,7 +8,7 @@ import {
   nextQuestion,
   niveauxParBloc,
   placementLength,
-  replayPlacement,
+  placementProgress,
   scorePlacement,
   shouldShowOnboarding,
   shuffledChoices,
@@ -193,13 +193,14 @@ describe('salve unique de 10 questions', () => {
     expect(nextQuestion(test, {})!.question.id).toBe('b')
     expect(nextQuestion(test, {}, { raisons: ['travail'] })!.question.id).toBe('d')
   })
-  it('reprend un test en pause à la même question, en oubliant les réponses hors parcours', () => {
+  it('reprend un test en pause sans perdre de réponse, même si la voix a disparu', () => {
     const d = derouler(() => true)
-    const debut = Object.fromEntries(d.posees.slice(0, 4).map((q) => [q.id, d.answers[q.id]]))
-    const hors = all.find((q) => !d.posees.includes(q))!
-    const reprises = replayPlacement(test_, { ...debut, [hors.id]: 'faux' })
-    expect(reprises).toEqual(debut)
-    expect(nextQuestion(test_, reprises)!.question).toBe(d.posees[4])
+    const debut = Object.fromEntries(d.posees.slice(0, 9).map((q) => [q.id, d.answers[q.id]]))
+    expect(nextQuestion(test_, debut)!.question).toBe(d.posees[9])
+    expect(nextQuestion(test_, debut, { audio: false })).not.toBeNull()
+    expect(placementProgress(test_, debut)).toBeCloseTo(0.9)
+    expect(placementProgress(test_, debut, { audio: false })).toBeLessThan(1)
+    expect(placementProgress(test_, d.answers)).toBe(1)
   })
 })
 

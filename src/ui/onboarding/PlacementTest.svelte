@@ -9,7 +9,7 @@
   import { onMount } from 'svelte'
   import { placementOf } from './placement-data'
   import type { LangCode } from '../../engine/langs'
-  import { nextQuestion, placementLength, replayPlacement, scorePlacement, shuffledChoices, type Level, type Outcome, type PlacementOptions, type PlacementResult, type PlacementTest, type Raison } from '../../engine/placement'
+  import { nextQuestion, placementProgress, scorePlacement, shuffledChoices, type Level, type Outcome, type PlacementOptions, type PlacementResult, type PlacementTest, type Raison } from '../../engine/placement'
   import vulpita from '../../assets/minijeu/vulpita-contente.svg'
   import { romanianVoices, speakTarget } from '../speech'
   import { db } from '../../db/db'
@@ -35,7 +35,7 @@
 
   let choices = $derived(current ? shuffledChoices(current.question) : [])
   /** Jauge unique, sans compteur. */
-  let avancement = $derived(audio === null ? 0 : Object.keys(answers).length / placementLength(full, options()))
+  let avancement = $derived(audio === null ? 0 : placementProgress(full, answers, options()))
   let longChoices = $derived(choices.some((c) => c.length > 22))
 
   async function preparer() {
@@ -43,7 +43,8 @@
       const s = await db.settings.get('me')
       audio = s?.voiceCheck !== 'absente' && (await romanianVoices()).length > 0
     } else audio = true
-    if (reprise) answers = replayPlacement(full, reprise, options())
+    // Toutes les réponses gardées comptent, même si la voix a disparu depuis.
+    if (reprise) answers = { ...reprise }
     current = nextQuestion(full, answers, options())
     // Reprise d'un test en pause : on retombe directement sur la question suivante.
     if (Object.keys(answers).length) {
@@ -90,7 +91,9 @@
   /** Écran « Quitter le test ? » (planche parcours4, écran 11) : les réponses sont gardées, on reprend où on s'est arrêté. */
   let quitter = $state(false)
   async function reprendrePlusTard() {
-    if (Object.keys(answers).length) await patchProfile({ testEnPause: $state.snapshot(answers) })
+    if (fini) return
+    fini = true
+    await patchProfile({ testEnPause: Object.keys(answers).length ? $state.snapshot(answers) : undefined })
     onDone(null)
   }
 </script>
