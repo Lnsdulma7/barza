@@ -1,12 +1,21 @@
 # Changelog
 
-## 0.176.0 — 2026-12-23
+## 0.177.0 — 2026-12-23
 
 Anglais B2, lot 3 : 4 packs (presse, santé et mode de vie, droit, arts ; ≈ 117 mots et expressions hors doublons).
 
 - Leçons : inversion après adverbe négatif, futur antérieur et continu, conditionnels mixtes, phrases de mise en valeur ; 24 exercices
 - Contrôles : check:content, aller-retour de traduction à l'aveugle, relecture indépendante (non native) par pack, corrections appliquées
 - Les mots déjà présents dans un pack précédent ne sont pas répétés
+
+## 0.176.0 — 2026-12-23
+
+Barza de profil redessinée en volume, comme dans les scènes du feu.
+
+- **Barza** : les 7 humeurs viennent maintenant d'un modèle en volume (tête et corps en grands pans bombés, foulard plissé, aile en coque, une patte levée). Foulard rouge dans toutes les postures et toutes les langues : le foulard anglais disparaît
+- **Partout où elle est de profil** : sessions, profil, vestiaire, pages plein écran, fêtes, carte postale, page « De retour au nid ». Les 19 accessoires sont recalés ; les coiffes cachent la huppe, les lunettes sont dessinées de profil. Barza cligne des yeux, et son aile bat depuis l'épaule quand elle fête
+- **Ouverture de l'app « Le pli »** (choisie le 2026-12-19) : une feuille se plie en quatre, devient Barza dans une salve de confettis, puis le salut du moment et sa traduction ; froissements de papier, țambal et clochettes. Elle remplace « Point de croix »
+- **Icônes** : Barza découpée dans du papier crème sur un fond rouge plié (PWA, Android, iOS, pastille de notification). Nouveaux noms de fichiers, pour que le téléphone voie le changement
 
 ## 0.175.0 — 2026-12-23
 

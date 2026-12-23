@@ -31,8 +31,9 @@ describe('phrases de la langue apprise', () => {
   afterEach(() => { setTargetLang('ro'); setUiLang('fr') })
   it('le salut suit la langue apprise', async () => {
     const { salut } = await import('../src/engine/salut')
-    setTargetLang('en'); expect(salut(7)).toBe('Good morning'); expect(salut(20)).toBe('Good evening')
-    setTargetLang('ro'); expect(salut(7)).toBe('Bună dimineața')
+    const { phrase } = await import('../src/engine/phrases-langue')
+    setTargetLang('en'); expect(phrase(salut(7))).toBe('Good morning'); expect(phrase(salut(20))).toBe('Good evening')
+    setTargetLang('ro'); expect(phrase(salut(7))).toBe('Bună dimineața')
   })
   it('chaque phrase existe dans chaque langue apprise, et la traduction disparaît quand l\'interface est la langue apprise', async () => {
     const { PHRASE_IDS, phrase, pair } = await import('../src/engine/phrases-langue')

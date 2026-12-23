@@ -16,7 +16,7 @@ PWA personnelle pour apprendre le roumain parlé en Moldavie (niveau B1 → C1).
 | `npm run check` | Vérification des types |
 | `npm run check:content` | Validation des packs (bloquante au build) |
 | `npm run build` | Build de production dans `dist/` |
-| `npm run icons` | Regénère les icônes PWA depuis le sprite de la cigogne |
+| `npm run icons` | Regénère les icônes (PWA, Android, iOS) depuis le dessin de Barza |
 
 ## Structure
 

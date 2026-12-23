@@ -1,7 +1,4 @@
-// Monde britannique (langue apprise : anglais) : foulard de Barza et six accessoires, dessinés dans le fil de maquettes (2026-12-23).
-// Le foulard anglais est blanc avec une bande rouge au centre : une croix rouge bordée de blanc (le bleu-blanc-rouge se lisait comme le drapeau français).
-FL.gb = ['#f6eee2', '#c8433d', '#f6eee2'];
-
+// Monde britannique (langue apprise : anglais) : six accessoires de Barza, dessinés dans le fil de maquettes (2026-12-23).
 const ACC_EN = {
   casquette: () => blob('#ab8a56', [[8, 21], [10, 15], [20, 12], [30, 15], [32, 21], [20, 23]], [18, 15], 4, 821, .5)
     + blob('#9a7a4a', [[8, 21], [32, 21], [31, 24], [9, 24]], [20, 21.6], 1.5, 820, .5)
@@ -30,8 +27,9 @@ const ACC_EN = {
 };
 
 Object.assign(ACC, { casquette: ACC_EN.casquette, bonnet: ACC_EN.bonnet, houx: ACC_EN.houx, chene: ACC_EN.chene, tasse: ACC_EN.tasse, marron: ACC_EN.marron });
-/* x, y, taille, rotation dans le repère du sprite de Barza (-2 8 80 80) */
-Object.assign(ACC_AT, { casquette: [28, 9, 33, -5], bonnet: [28, 7, 32, -11], chene: [26, 7, 36, -5], houx: [14, 50, 21, -8], tasse: [13, 48, 23, -5], marron: [18, 46, 21, 8] });
+/* x, y, taille, rotation, écrasement dans le repère du sprite de Barza (-2 8 80 80) */
+Object.assign(ACC_ZONE, { casquette: 'coiffe', bonnet: 'coiffe', chene: 'tete' });
+Object.assign(ACC_AT, { casquette: [17, 8, 37, -5], bonnet: [18, 5, 35, -8], chene: [21, 13, 30, -6, .42], houx: [23.5, 40, 18, -8], tasse: [23, 54, 22, -4], marron: [24, 55, 20, 4] });
 // Icônes de boutique des six accessoires (assets/icones/<nom>.svg, lot « icones » de gen.mjs).
 for (const k of ['casquette', 'bonnet', 'houx', 'chene', 'tasse', 'marron']) SHOP[k] = ACC[k];
 Object.assign(SHOP_NOM, { casquette: 'Casquette plate', bonnet: 'Bonnet écossais', houx: 'Branche de houx', chene: 'Couronne de chêne', tasse: 'Tasse de thé', marron: 'Marron sur ficelle' });
