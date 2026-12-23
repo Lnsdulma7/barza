@@ -4,7 +4,7 @@
 
 Le dossier vient de Blender (sources : dossier du projet, scene-objectif/src/) : nuage0.png à nuage2.png, 000.png, 001.png…
 et meta.json ({ segments: { nom: [première image, nombre] }, etoile: [[x, y], …] }).
-Écrit src/assets/objectif/barza.bin (les WebP bout à bout, les nuages en premier) et barza.json.
+Écrit src/assets/objectif/barza.pack (les WebP bout à bout, les nuages en premier) et barza.json.
 """
 import io
 import json
@@ -31,7 +31,7 @@ def main() -> None:
     with ThreadPoolExecutor(4) as pool:
         images = list(pool.map(webp, fichiers))
     SORTIE.mkdir(parents=True, exist_ok=True)
-    (SORTIE / 'barza.bin').write_bytes(b''.join(images))
+    (SORTIE / 'barza.pack').write_bytes(b''.join(images))
     (SORTIE / 'barza.json').write_text(json.dumps({**meta, 'tailles': [len(i) for i in images]}) + '\n')
     print(f'{total} images, {sum(map(len, images)) // 1024} Ko')
 

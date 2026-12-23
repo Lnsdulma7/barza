@@ -1,5 +1,6 @@
 // Images de la scène « Objectif atteint » : un seul fichier (scripts/objectif-scene/paquet.py), les nuages en premier puis Barza.
-import paquetUrl from '../../../assets/objectif/barza.bin?url'
+// Extension .pack : contrairement au .bin de l'intro (vue une seule fois), cette page revient chaque jour, donc elle est dans le cache hors-ligne.
+import paquetUrl from '../../../assets/objectif/barza.pack?url'
 import paquet from '../../../assets/objectif/barza.json'
 import { decouper } from '../../intro/images'
 import type { Segments } from './deroule'

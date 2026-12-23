@@ -5,6 +5,7 @@
   import { onMount } from 'svelte'
   import { t } from '../../../i18n'
   import { reducedMotion } from '../../fx/confetti'
+  import { feedback, haptic } from '../../sfx'
   import { Pellicule } from '../../intro/images'
   import Leu from '../../lei/Leu.svelte'
   import { borne, doux, FPS, freine, imageA, pop, T } from './deroule'
@@ -42,6 +43,15 @@
     return `opacity: ${k}; transform: translateY(${(1 - k) * 16}px)`
   }
   let boutonVisible = $derived(instant > T.bouton)
+
+  // Son et vibration au moment où l'étoile est dans sa main (animations réduites : dès l'ouverture, la pose est déjà là).
+  let annonce = false
+  $effect(() => {
+    if (annonce || horloge === null || (!fixe && horloge < T.eclat)) return
+    annonce = true
+    void feedback('plein')
+    void haptic('tic')
+  })
 
   function passer() {
     if (horloge !== null && horloge > T.depart && horloge < T.bulle) horloge = T.bulle
