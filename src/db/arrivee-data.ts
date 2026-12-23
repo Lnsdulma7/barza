@@ -75,10 +75,16 @@ export async function markArriveeVue(marks: string[], now = new Date(), base: Ba
   }
 }
 
-/** Les 5 cartes faciles du Retour doux (ids de cartes) : les mieux connues parmi celles à revoir. */
-export async function loadFaciles(now = new Date()): Promise<string[]> {
+/** Un mot facile du Retour doux : le mot tel qu'on l'apprend (jamais sa traduction : la révision qui suit la demande). */
+export interface MotFacile { id: string; texte: string }
+
+/** Les 5 mots faciles du Retour doux : les mieux connus parmi ceux à revoir, ceux de la session douce. */
+export async function loadFaciles(now = new Date()): Promise<MotFacile[]> {
   const ctx = await loadReviewContext(now)
-  return cartesFaciles(ctx.cards, now, ctx.liveItems).map((c) => c.id)
+  return cartesFaciles(ctx.cards, now, ctx.liveItems).flatMap((c) => {
+    const texte = ctx.items.get(c.itemId)?.text
+    return texte ? [{ id: c.id, texte }] : []
+  })
 }
 
 /** Verbe d'une Revanche : infinitif et forme « eu » au temps travaillé. */

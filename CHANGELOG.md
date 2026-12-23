@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.192.0 — 2026-12-23
+
+Page « Le retour » animée (validée par Léo, liste A : mots seuls).
+
+- Après cinq jours d'absence ou plus, sur fond blanc : Barza est assis de dos, nous entend, se retourne ravi (« Content de te revoir ! »), puis sourit (« On reprend en douceur, avec des mots que tu connais déjà. »), montre cinq mots de la session douce et le bouton
+- Un seul texte pour les trois durées d'absence ; jamais le nombre de jours manqués. Les mots sont ceux de la session douce, sans traduction, un seul sens par mot (`cartesFaciles` dédoublonné)
+- Images de Barza (229, 2,7 Mo) hors du précache, gardées par le service worker après la première vue (une seule version) ; images illisibles : la page est sautée et reviendra à l'ouverture suivante
+- Textes : français et anglais dans le catalogue ; roumain, espagnol, allemand, italien et russe prêts dans `src/i18n/<langue>/retour.ts` (relecture non native)
+- Remplace l'ancienne scène du feu et les cinq plumes ; `scripts/film/paquet.py` sert aux deux scènes
+- Musique « Retrouvailles » (țambal, clochettes, flûte ; choisie par Léo parmi trois) calée sur la scène : sursaut quand il nous entend, accord de joie au demi-tour, phrase sur « Content de te revoir ! », arpèges sur la deuxième bulle, une note par mot, clochettes sur le bouton. Suit le réglage « Sons » et le toucher qui saute une étape
+- Tests `tests/retour.test.ts`, `cartesFaciles`
+
 ## 0.191.0 — 2026-12-23
 
 Histoires anglaises (Lire & parler).

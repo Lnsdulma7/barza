@@ -17,7 +17,7 @@ export const THEME_MIN_MOTS = 10
 export const THEME_RATIO = 0.8
 export const FACILES = 5
 
-/** Ton du Retour : doux (5-13 j), « dor » (14-29 j), « tout est à sa place » (30 j et plus). */
+/** Ton du Retour : doux (5-13 j), « dor » (14-29 j), « tout est à sa place » (30 j et plus). La scène animée du 2026-12-23 n'a qu'un texte : le ton est gardé pour une variante future. */
 export type RetourTon = 'a' | 'b' | 'c'
 
 export interface ArriveeRevanche { verbId: string; tense: string; day: string; /** Les 5 derniers essais, du plus ancien au plus récent (true = réussi). */ essais: boolean[] }
@@ -185,10 +185,16 @@ export function detecterRevanches(tentatives: TentativeConj[], now: Date, recent
   return out
 }
 
-/** Les 5 cartes les mieux connues parmi celles à revoir (jamais de nouvelles) : le Retour doux. */
+/** Les 5 mots les mieux connus parmi ceux à revoir (jamais de nouveaux) : le Retour doux. Une seule carte par mot, la mieux connue des deux sens. */
 export function cartesFaciles(cards: StoredCard[], now: Date, liveItems?: Set<string>, n = FACILES): StoredCard[] {
+  const dejaPris = new Set<string>()
   return cards
     .filter((c) => !c.suspended && !c.leech && !isNew(c) && c.due.getTime() <= now.getTime() && (!liveItems || liveItems.has(c.itemId)))
     .sort((a, b) => b.stability - a.stability)
+    .filter((c) => {
+      if (dejaPris.has(c.itemId)) return false
+      dejaPris.add(c.itemId)
+      return true
+    })
     .slice(0, n)
 }
