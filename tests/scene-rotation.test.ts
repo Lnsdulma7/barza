@@ -19,7 +19,7 @@ describe('rotation des scènes de l’accueil', () => {
 
   it('l’été a la plage jour et nuit, le printemps l’étang sous la pluie, l’automne l’étang d’automne', () => {
     for (const m of MOMENTS) expect(scenesValables('ete', m)).toContain('plage')
-    expect(scenesValables('printemps', 'jour')).toContain('etang-pluie')
+    for (const m of MOMENTS) expect(scenesValables('printemps', m)).toContain('etang-pluie')
     for (const m of MOMENTS) expect(scenesValables('automne', m)).toEqual(['feu', 'etang-automne'])
     for (const s of ['printemps', 'ete', 'hiver'] as Saison[]) for (const m of MOMENTS) expect(scenesValables(s, m)).not.toContain('etang-automne')
   })
@@ -41,8 +41,9 @@ describe('rotation des scènes de l’accueil', () => {
     expect(sceneSuivante('hiver', 'nuit', 'etang-gele')).toBe('feu')
   })
 
-  it('une scène seule reste la même ; une dernière scène inconnue repart du début', () => {
-    expect(sceneSuivante('printemps', 'nuit', 'feu')).toBe('feu')
+  it('à deux scènes, elles alternent ; une dernière scène inconnue repart du début', () => {
+    expect(sceneSuivante('printemps', 'nuit', 'feu')).toBe('etang-pluie')
+    expect(sceneSuivante('printemps', 'nuit', 'etang-pluie')).toBe('feu')
     expect(sceneSuivante('automne', 'jour', 'feu')).toBe('etang-automne')
     expect(sceneSuivante('automne', 'nuit', 'etang-automne')).toBe('feu')
     expect(sceneSuivante('hiver', 'jour', 'n’importe quoi')).toBe('feu')
@@ -81,19 +82,22 @@ describe('rotation des scènes de l’accueil', () => {
     expect(fichierScene('feu', 'ete', 'nuit')).toBe('ete-nuit')
     expect(fichierScene('etang-gele', 'hiver', 'nuit')).toBe('etang-gele-nuit')
     expect(fichierScene('etang-gele', 'hiver', 'aube')).toBe('etang-gele')
+    expect(fichierScene('etang-pluie', 'printemps', 'nuit')).toBe('etang-pluie-nuit')
+    expect(fichierScene('etang-pluie', 'printemps', 'soir')).toBe('etang-pluie')
     expect(fichierScene('plage', 'ete', 'nuit')).toBe('plage-nuit')
     expect(fichierScene('etang-automne', 'automne', 'soir')).toBe('etang-automne')
     expect(fichierScene('etang-automne', 'automne', 'nuit')).toBe('etang-automne-nuit')
   })
 
-  it('le feu a son fichier pour chaque saison et chaque moment', () => {
-    for (const s of SAISONS)
-      for (const m of MOMENTS) {
-        const html = readFileSync(`src/ui/home/feu3q/${fichierScene('feu', s, m)}.html`, 'utf8')
-        const images = [...html.matchAll(/src="([^"]+\.webp)"/g)].map((x) => x[1])
-        expect(images.length, `${s} ${m}`).toBeGreaterThan(0)
-        for (const i of images) expect(existsSync(`src/ui/home/feu3q/${i}`), i).toBe(true)
-      }
+  it('chaque scène de la table a son fragment et tous ses calques', () => {
+    for (const d of SCENES)
+      for (const s of d.saisons)
+        for (const m of d.moments) {
+          const html = readFileSync(`src/ui/home/feu3q/${fichierScene(d.id, s, m)}.html`, 'utf8')
+          const calques = [...html.matchAll(/(?:src="|url\()([\w-]+\/\w+\.webp)/g)].map((x) => x[1])
+          expect(calques.length, `${d.id} ${s} ${m}`).toBeGreaterThan(0)
+          for (const c of calques) expect(existsSync(`src/ui/home/feu3q/${c}`), c).toBe(true)
+        }
   })
 
   it('table sans doublon d’identifiant', () => {

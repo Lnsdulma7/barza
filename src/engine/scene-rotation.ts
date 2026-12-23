@@ -2,7 +2,7 @@
 // À chaque ouverture de l'app, on passe à la scène suivante parmi celles valables pour la saison et le moment
 // de la journée. Tout est calculé hors-ligne (date et heure du téléphone, aucun appel réseau).
 // Pour ajouter une scène : une ligne dans SCENES (saisons et moments où elle apparaît) et, si elle a des variantes,
-// une ligne dans VARIANTES. Le fichier de la scène va dans src/ui/home/scenes-home/ (SVG) ou src/ui/home/feu3q/ (feu, lavandes, chasse et école, en calques WebP).
+// une ligne dans VARIANTES. Chaque scène est un fragment src/ui/home/feu3q/<fichier>.html avec ses calques WebP dans src/ui/home/feu3q/<fichier>/.
 import type { Moment } from './moment'
 import type { Saison } from './saison'
 
@@ -15,15 +15,14 @@ export interface SceneDef {
 }
 
 const TOUS: Moment[] = ['aube', 'jour', 'soir', 'nuit']
-const JOURNEE: Moment[] = ['aube', 'jour', 'soir']
 
 /** Ordre de la table = ordre de la rotation. */
 export const SCENES: SceneDef[] = [
   // Le feu existe dans toutes les saisons et à tous les moments (16 fichiers).
   { id: 'feu', saisons: ['printemps', 'ete', 'automne', 'hiver'], moments: TOUS },
   { id: 'etang-gele', saisons: ['hiver'], moments: TOUS },
-  // Étang sous la pluie : la météo du téléphone n'est pas lisible hors-ligne (voir le journal), donc simplement dans la rotation du printemps.
-  { id: 'etang-pluie', saisons: ['printemps'], moments: JOURNEE },
+  // Étang sous la pluie : la météo du téléphone n'est pas lisible hors-ligne (voir le journal), donc simplement dans la rotation du printemps ; version de nuit avec la lune pliée.
+  { id: 'etang-pluie', saisons: ['printemps'], moments: TOUS },
   { id: 'plage', saisons: ['ete'], moments: TOUS },
   // Étang d'automne : feuilles qui tombent et flottent, canard colvert ; version de nuit avec la lune pliée.
   { id: 'etang-automne', saisons: ['automne'], moments: TOUS },
@@ -40,6 +39,7 @@ const VARIANTES: Partial<Record<SceneId, (s: Saison, m: Moment) => string>> = {
   // Feu : un fichier par saison et par moment.
   feu: (s, m) => `${s}-${m}`,
   'etang-gele': (_s, m) => (m === 'nuit' ? 'etang-gele-nuit' : 'etang-gele'),
+  'etang-pluie': (_s, m) => (m === 'nuit' ? 'etang-pluie-nuit' : 'etang-pluie'),
   plage: (_s, m) => (m === 'nuit' ? 'plage-nuit' : 'plage'),
   'etang-automne': (_s, m) => (m === 'nuit' ? 'etang-automne-nuit' : 'etang-automne'),
 }
