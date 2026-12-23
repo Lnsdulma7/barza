@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.188.0 — 2026-12-23
+## 0.190.0 — 2026-12-23
 
 Page « Le retour » animée (validée par Léo, liste A : mots seuls).
 
@@ -11,6 +11,15 @@ Page « Le retour » animée (validée par Léo, liste A : mots seuls).
 - Remplace l'ancienne scène du feu et les cinq plumes ; `scripts/film/paquet.py` sert aux deux scènes
 - Musique « Retrouvailles » (țambal, clochettes, flûte ; choisie par Léo parmi trois) calée sur la scène : sursaut quand il nous entend, accord de joie au demi-tour, phrase sur « Content de te revoir ! », arpèges sur la deuxième bulle, une note par mot, clochettes sur le bouton. Suit le réglage « Sons » et le toucher qui saute une étape
 - Tests `tests/retour.test.ts`, `cartesFaciles`
+
+## 0.189.0 — 2026-12-23
+
+Sons de la scène d'intro (demande de Léo).
+
+- **Un bruitage discret par plan** : sifflement de la chute, coups sourds du choc et des deux rebonds, deux claquements de bec pour la douleur, deux notes qui montent pour la surprise, léger froissement à chaque bulle
+- **Une mélodie d'accueil** en ré majeur, comme l'ouverture : elle commence à « Salut, moi c'est Barza ! », passe en mineur pour le frère égaré, marche tranquillement pendant l'explication et revient en fête pour « On s'entraîne ensemble ? ». Chaque phrase suit la durée de sa bulle, dans toutes les langues
+- Toucher l'écran passe aussi les sons ; ils s'arrêtent en quittant la scène et suivent l'interrupteur « Sons ». Animations réduites : la mélodie seule. Dans un navigateur, le son n'est permis qu'après un premier toucher
+- Plus aucun son de l'appli ne peut repartir pendant qu'elle est en arrière-plan
 
 ## 0.187.0 — 2026-12-23
 
