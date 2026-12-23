@@ -79,7 +79,7 @@ describe('rotation des scènes de l’accueil', () => {
 
   it('les fichiers des variantes suivent le moment', () => {
     expect(fichierScene('feu', 'hiver', 'soir')).toBe('hiver-soir')
-    expect(fichierScene('feu', 'ete', 'nuit')).toBe('ete-jour')
+    expect(fichierScene('feu', 'ete', 'nuit')).toBe('ete-nuit')
     expect(fichierScene('etang-gele', 'hiver', 'nuit')).toBe('etang-gele-nuit')
     expect(fichierScene('etang-gele', 'hiver', 'aube')).toBe('etang-gele')
     expect(fichierScene('etang-pluie', 'printemps', 'nuit')).toBe('etang-pluie-nuit')

@@ -18,7 +18,7 @@ const TOUS: Moment[] = ['aube', 'jour', 'soir', 'nuit']
 
 /** Ordre de la table = ordre de la rotation. */
 export const SCENES: SceneDef[] = [
-  // Le feu existe dans toutes les saisons (4 saisons, 4 moments en hiver, un seul habillage ailleurs).
+  // Le feu existe dans toutes les saisons et à tous les moments (16 fichiers).
   { id: 'feu', saisons: ['printemps', 'ete', 'automne', 'hiver'], moments: TOUS },
   { id: 'etang-gele', saisons: ['hiver'], moments: TOUS },
   // Étang sous la pluie : la météo du téléphone n'est pas lisible hors-ligne (voir le journal), donc simplement dans la rotation du printemps ; version de nuit avec la lune pliée.
@@ -36,8 +36,8 @@ export const SCENES: SceneDef[] = [
 
 /** Fichier de la scène pour un moment donné (sans extension). Une scène sans entrée garde un seul fichier. */
 const VARIANTES: Partial<Record<SceneId, (s: Saison, m: Moment) => string>> = {
-  // Feu : quatre moments en hiver ; un seul habillage pour les autres saisons (comme avant la rotation).
-  feu: (s, m) => (s === 'hiver' ? `hiver-${m}` : { printemps: 'printemps-aube', ete: 'ete-jour', automne: 'automne-soir' }[s]),
+  // Feu : un fichier par saison et par moment.
+  feu: (s, m) => `${s}-${m}`,
   'etang-gele': (_s, m) => (m === 'nuit' ? 'etang-gele-nuit' : 'etang-gele'),
   'etang-pluie': (_s, m) => (m === 'nuit' ? 'etang-pluie-nuit' : 'etang-pluie'),
   plage: (_s, m) => (m === 'nuit' ? 'plage-nuit' : 'plage'),
