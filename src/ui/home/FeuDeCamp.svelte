@@ -66,7 +66,7 @@
     plage: [12, 0, 28, 38],
     'etang-automne': [12, 0, 28, 38],
     lavandes: [40, 41, 18, 31],
-    chasse: [40, 54, 14, 42],
+    chasse: [39, 48, 16, 34],
     ecole: [1, 42, 25, 53],
   }
 
@@ -208,10 +208,9 @@
   /* Lavandes : réglage « réduire les animations » de l'app (le fragment gère déjà celui du système). */
   :global(:root.reduce-motion .lvd *) { animation: none !important; }
   :global(:root.reduce-motion .lvd .lvd-hi), :global(:root.reduce-motion .lvd .lvd-he), :global(:root.reduce-motion .lvd .lvd-w1), :global(:root.reduce-motion .lvd .lvd-wv), :global(:root.reduce-motion .lvd i) { opacity: 0; }
-  /* Chasse : même chose (pose de départ de chaque cigogne et de Barza, pas de ronds ni de gouttes). */
+  /* Chasse : même chose (sans animation, chaque planche montre sa première pose ; poisson, gerbe, ronds et gouttes sont invisibles). */
   :global(:root.reduce-motion .chs *) { animation: none !important; }
-  :global(:root.reduce-motion .chs [class*="p0"]), :global(:root.reduce-motion .chs .chsbI) { opacity: 1 !important; }
-  :global(:root.reduce-motion .chs .chs-rg i), :global(:root.reduce-motion .chs .chs-dr i) { opacity: 0 !important; }
+  :global(:root.reduce-motion .chs .chs-v1) { opacity: 0; }
   @media (prefers-reduced-motion: reduce) { .poke :global(.q-pk), .poke :global(.bz), .poke :global(.lvd-pk), .poke :global(.chs-pk), .poke :global(.ecl-pk) { animation: none !important; } }
   @keyframes feu-poke { 0% { transform: translateY(0); } 25% { transform: translateY(-4%); } 50% { transform: translateY(0); } 70% { transform: translateY(-1.5%); } 100% { transform: translateY(0); } }
   /* Phrase de Barza : une simple ligne sous la scène (audit UX, option A). Les bulles de la boutique gardent une forme de bulle. */

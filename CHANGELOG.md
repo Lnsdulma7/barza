@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.178.0 — 2026-12-23
+
+La chasse des cigognes redessinée avec le nouveau Barza (accueil, crépuscules de printemps et d'été).
+
+- **Barza** : celui de la scène du feu, debout dans l'eau. Il observe les adultes, trempe son bec, s'ébroue, sursaute quand le poisson retombe et bat des ailes devant la prise
+- **Troupe** : sept adultes en papier plié, vraies réflexions dans l'eau, demi-soleil et horizon dégagé conservés
+- Boucle de 12 s en transform et opacity seulement ; zone tactile de Barza recalée ; réglage « réduire les animations » respecté
+
 ## 0.177.0 — 2026-12-23
 
 Anglais B2, lot 3 : 4 packs (presse, santé et mode de vie, droit, arts ; ≈ 117 mots et expressions hors doublons).
