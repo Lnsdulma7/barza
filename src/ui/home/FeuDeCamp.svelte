@@ -1,7 +1,7 @@
 <script lang="ts">
   // Accueil : scènes de Barza en rotation (v0.66, demande de Léo du 2026-12-21) : feu en trois-quarts (calques WebP rendus
-  // depuis la maquette 3D + astre SVG, boucle CSS de 12 s), champ de lavandes l'été, chasse des cigognes au crépuscule et école des cigognes au printemps (même technique), étang gelé, étang sous la pluie, plage,
-  // étang d’automne (SVG à facettes).
+  // depuis la maquette 3D + astre SVG, boucle CSS de 12 s), champ de lavandes l'été, chasse des cigognes au crépuscule et école des cigognes au printemps,
+  // étang gelé, étang sous la pluie, étang d’automne et plage (même technique, refaits avec le Barza du feu).
   // bulle de dialogue sobre dessous, puis jauge d'XP « fine et lumineuse » (corail, ocre doré à l'objectif).
   import { t } from '../../i18n'
   import { onMount } from 'svelte'
@@ -15,6 +15,7 @@
   import { endormir } from '../fx/endormir'
   import { ABSENCE_MS, sceneCourante } from './sceneChoice'
   import './feu3q/feu3q.css'
+  import './feu3q/eau.css'
 
   import { streakMinXp } from '../../engine/xp'
   let { today, goal, reached, bubble, streakText, festive = false }: { today: number; goal: number; reached: boolean; bubble: string[]; streakText: string; festive?: boolean } = $props()
@@ -61,39 +62,33 @@
   /** Zone tactile de Barza (en % de la scène) : gauche, haut, largeur, hauteur. */
   const ZONE: Record<SceneId, [number, number, number, number]> = {
     feu: [19, 44, 26, 46],
-    'etang-gele': [12, 0, 28, 38],
-    'etang-pluie': [12, 0, 28, 38],
-    plage: [12, 0, 28, 38],
-    'etang-automne': [12, 0, 28, 38],
+    'etang-gele': [16, 3, 20, 39],
+    'etang-pluie': [16, 3, 20, 39],
+    plage: [16, 3, 20, 39],
+    'etang-automne': [16, 3, 20, 39],
     lavandes: [40, 41, 18, 31],
     chasse: [39, 48, 16, 34],
     ecole: [1, 42, 25, 53],
   }
 
   let choix = $state(choisir())
-  let svg = $state('')
+  let dessin = $state('')
   let seq = 0
 
-  // Adresses des images du feu (seules celles de la scène affichée sont téléchargées par le navigateur).
+  // Adresses des calques (seuls ceux de la scène affichée sont téléchargés par le navigateur).
   const IMAGES = import.meta.glob('./feu3q/*/*.webp', { query: '?url&no-inline', import: 'default', eager: true }) as Record<string, string>
-  const FEUX = import.meta.glob('./feu3q/*.html', { query: '?raw', import: 'default' }) as Record<string, () => Promise<string>>
-  const SVGS = import.meta.glob('./scenes-home/*.svg', { query: '?raw', import: 'default' }) as Record<string, () => Promise<string>>
+  const FRAGMENTS = import.meta.glob('./feu3q/*.html', { query: '?raw', import: 'default' }) as Record<string, () => Promise<string>>
 
   // Chargée à part pour ne pas alourdir le démarrage ; l'ancienne scène reste affichée jusqu'à l'arrivée de la nouvelle.
   async function charger(c: { id: SceneId; s: Saison; m: Moment }) {
     const n = ++seq
     const f = fichierScene(c.id, c.s, c.m)
-    let h: string | undefined
-    if (c.id === 'feu' || c.id === 'lavandes' || c.id === 'chasse' || c.id === 'ecole') {
-      const brut = await FEUX[`./feu3q/${f}.html`]?.()
-      h = brut
-        ?.replace(/src="([\w-]+\/[\w]+\.webp)"/g, (_, x: string) => `src="${IMAGES[`./feu3q/${x}`] ?? ''}" decoding="async"`)
-        .replace(/url\(([\w-]+\/[\w]+\.webp)\)/g, (_, x: string) => `url(${IMAGES[`./feu3q/${x}`] ?? ''})`)
-    } else {
-      h = (await SVGS[`./scenes-home/${f}.svg`]?.())?.replace('<svg ', '<svg preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%" ')
-    }
+    const brut = await FRAGMENTS[`./feu3q/${f}.html`]?.()
+    const h = brut
+      ?.replace(/src="([\w-]+\/[\w]+\.webp)"/g, (_, x: string) => `src="${IMAGES[`./feu3q/${x}`] ?? ''}" decoding="async"`)
+      .replace(/url\(([\w-]+\/[\w]+\.webp)\)/g, (_, x: string) => `url(${IMAGES[`./feu3q/${x}`] ?? ''})`)
     if (n !== seq) return
-    if (h) svg = h
+    if (h) dessin = h
     else if (c.id !== 'feu') choix = { ...c, id: 'feu' } // fichier introuvable : repli sur le feu, pour que la zone tactile et le texte restent justes
   }
   $effect(() => { void charger(choix) })
@@ -131,7 +126,7 @@
   })
 
   // Accessoires du Vestiaire : pas encore dessinés pour cette Barza en trois-quarts (calques images, pas de repère <!--ACC-TETE--> et <!--ACC-CORPS-->).
-  let html = $derived(svg)
+  let html = $derived(dessin)
 
   // Toucher Barza : elle saute, claque du bec (cri) et répond dans la bulle quelques secondes.
   const paire = (cle: string): string[] => [t(`feuReactions.${cle}.ro` as MessageKey), t(`feuReactions.${cle}.fr` as MessageKey)]
