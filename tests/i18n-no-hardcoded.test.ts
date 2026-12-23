@@ -55,7 +55,7 @@ const EXTRACTED = ['src/ui/TabBar.svelte', 'src/ui/screens/Accueil.svelte', 'src
   'src/ui/LeconBlocs.svelte',
   'src/ui/home/FeuDeCamp.svelte',
   'src/ui/xp/Bareme.svelte',
-  'src/ui/xp/MinutesSheet.svelte',
+  'src/ui/xp/MinutesSheet.svelte', 'src/ui/VoiceSheet.svelte',
   'src/ui/kit/MinutesChoices.svelte',
   'src/ui/xp/Combo.svelte',
   'src/ui/xp/ComboFete.svelte',

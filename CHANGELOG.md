@@ -1,12 +1,20 @@
 # Changelog
 
-## 0.167.0 — 2026-12-23
+## 0.168.0 — 2026-12-23
 
 L'école des cigognes redessinée, avec le Barza de la nouvelle scène du feu.
 
 - **Scène de l'école** (printemps, en journée) : Barza, les trois élèves, le maître, la forêt et le papillon sont refaits en papier plié plus fin
 - Le papillon se pose maintenant sur une marguerite ; Barza tourne la tête en douceur pour le regarder, puis revient au tableau. Le maître ne bouge que son bâton
 - Poids des images équivalent à avant ; pose fixe si les animations sont réduites
+
+## 0.167.0 — 2026-12-23
+
+Choix de la voix pour chaque langue apprise.
+
+- **Réglages > Voix** : une ligne par langue apprise (roumain, anglais) ; la feuille liste les voix de l'appareil, lit une phrase d'essai dans la langue et garde le choix (`settings.voices`, déjà lu par la synthèse vocale). Sans voix pour la langue, aide d'installation sur Android et bouton « Réessayer »
+- `voicesOfLang(lang)` remplace la recherche réservée au roumain (`romanianVoices` reste pour le test de niveau)
+- Le curseur du volume des Réglages passe au vert (le rouge reste réservé au bouton principal)
 
 ## 0.166.0 — 2026-12-23
 
