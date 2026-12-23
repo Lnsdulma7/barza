@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.162.0 — 2026-12-23
+## 0.163.0 — 2026-12-23
 
 Parcours d'entrée refait (planche parcours4) : langue, niveau ressenti, raisons, encouragement, rythme, chiffres, promesse, puis le test.
 
@@ -8,6 +8,13 @@ Parcours d'entrée refait (planche parcours4) : langue, niveau ressenti, raisons
 - **Test** : il commence par le niveau ressenti et préfère, à niveau égal, une question d'une raison choisie ; écran d'entrée avec Vulpița ; une barre verte par question ; réponse choisie encadrée d'encre ; écran « Tu t'en sors bien ! » avant la suite
 - Les anciennes étapes voix, objectif en XP et sauvegarde disparaissent du premier lancement (voix et sauvegarde restent dans Réglages) ; le stockage durable est demandé sans bruit
 - Sélection verte sur les tuiles de langue ; `profile.ressenti` et `profile.raisons` enregistrés (sans migration)
+
+## 0.162.0 — 2026-12-23
+
+Anglais : deuxième pack B1.
+
+- **Donner son avis** (B1) : 41 mots et 10 expressions (opinion, accord, désaccord, connecteurs), une leçon sur le premier conditionnel (if + présent, will), 6 exercices. Relecture indépendante et aller-retour de traduction faits, corrections appliquées
+- L'anglais compte 21 packs, environ 1 080 éléments
 
 ## 0.161.0 — 2026-12-23
 
