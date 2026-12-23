@@ -166,7 +166,7 @@
       <canvas bind:this={toile} width={TAILLE_IMAGE} height={TAILLE_IMAGE} style:--cote={COTE} style:--sol={SOL}
         style:transform="translateX({x * unite}px) skewX({-7 * etire}deg) scaleX({1 + 0.1 * etire})"></canvas>
     {/if}
-    <div class="dit" id="enc-bulle" style={styleBulle}><Bulle {texte} forte pointe="calc(50% + var(--u) * .3)" /></div>
+    <div class="dit" id="enc-bulle" style={styleBulle}><Bulle {texte} forte pointe="calc(50% - var(--u) * .3)" /></div>
   </div>
 
   <div class="jauge" aria-hidden="true"><i></i><b></b></div>
@@ -203,7 +203,16 @@
   }
 
   .jauge { position: absolute; left: 50%; top: calc(var(--y) + var(--u) * 1.3); width: 240px; height: 14px; margin-left: -120px; border-radius: 8px; background: #efe6d6; animation: up .3s .3s both; }
-  .jauge i { position: absolute; left: 0; top: 0; bottom: 0; width: 75%; border-radius: 8px; background: #ffd23f; animation: fill .9s .5s ease-out backwards; }
+  /* Jauge brillante, comme sur la carte « Session du jour » (dégradé, lueur) et la jauge d'XP de l'accueil (filet clair, reflet qui passe). */
+  .jauge i {
+    position: absolute; left: 0; top: 0; bottom: 0; width: 75%; border-radius: 8px; overflow: hidden; background: linear-gradient(90deg, #ff8a3a, #ffc24d 60%, #ffe37a);
+    box-shadow: 0 0 10px #ffcf5c, 0 0 18px rgb(255 155 61 / .6); animation: fill .9s .5s ease-out backwards, lueur 1.8s 1.4s ease-in-out infinite;
+  }
+  .jauge i::before { content: ''; position: absolute; left: 7px; right: 7px; top: 2.5px; height: 3px; border-radius: 3px; background: rgb(255 255 255 / .6); }
+  .jauge i::after {
+    content: ''; position: absolute; top: 0; bottom: 0; left: -50px; width: 40px; background: linear-gradient(100deg, transparent, rgb(255 255 255 / .75), transparent);
+    animation: reflet 3.2s 1s ease-in-out infinite;
+  }
   /* Le drapeau d'arrivée, en pastille au bout de la jauge. */
   .jauge b {
     position: absolute; right: -16px; top: -9px; width: 32px; height: 32px; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 0 0 1.5px #2a1d16;
@@ -212,9 +221,11 @@
 
   .go { position: absolute; left: 16px; right: 16px; bottom: calc(24px + env(safe-area-inset-bottom)); width: auto; max-width: 420px; margin: 0 auto; animation: up .3s .45s both; }
 
-  .immobile, .immobile * { animation: none !important; }
+  .immobile, .immobile *, .immobile .jauge i::after { animation: none !important; }
   @container (max-height: 640px) { .ov > * { --u: min(15.3cqw, 6.6cqh); --y: 66cqh; } }
   @keyframes fade { from { opacity: 0; } }
   @keyframes up { from { opacity: 0; transform: translateY(14px); } }
   @keyframes fill { from { width: 0; } }
+  @keyframes lueur { 50% { filter: brightness(1.12); } }
+  @keyframes reflet { 0%, 40% { left: -50px; } 80%, 100% { left: 110%; } }
 </style>

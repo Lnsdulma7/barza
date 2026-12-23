@@ -54,9 +54,9 @@ const NUAGES_DU_DEPART = [[-0.5, -1, 1.25], [-0.1, -1, 0.95], [0.4, -0.5, 1.1], 
 function nuages(d: Deroule, demi: number): Nuage[] {
   const enRoulant = CONTACTS.flatMap((t) => [-1, 1].map((sens) => ({ t, x: positionA(d, t, demi) + sens * 0.6, sens, force: 0.7 })))
   const atterrissage = [
-    { t: d.pose, x: -0.7, sens: -1, force: 0.95 },
-    { t: d.pose + 0.02, x: 1, sens: 1, force: 0.65 },
-    { t: d.pose + 0.03, x: -0.4, sens: -1, force: 0.6 },
+    { t: d.pose, x: 0.7, sens: 1, force: 0.95 },
+    { t: d.pose + 0.02, x: -1, sens: -1, force: 0.65 },
+    { t: d.pose + 0.03, x: 0.4, sens: 1, force: 0.6 },
   ]
   // Un petit nuage par appui, derrière lui, de plus en plus gros.
   const surPlace = Array.from({ length: 6 }, (_, i) => {

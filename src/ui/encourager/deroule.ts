@@ -1,5 +1,5 @@
-// Barza encourage, aux trois quarts d'une session (demande de Léo, 2026-12-23) : il arrive de la droite en roulé-boulé,
-// se tourne vers nous, nous encourage dans une bulle, puis bondit et repart en courant par la droite.
+// Barza encourage, aux trois quarts d'une session (demande de Léo, 2026-12-23) : il arrive de la gauche en roulé-boulé,
+// se tourne vers nous, nous encourage dans une bulle, puis bondit et repart en courant : toujours vers la droite.
 // Tout dépend d'une seule horloge `t` (secondes). Fonctions pures, sans affichage.
 // Unité de longueur : celle du modèle 3D (Barza assis mesure un peu plus de 4 unités).
 import { borne, doux, FPS, lecture } from '../film/temps'
@@ -69,7 +69,7 @@ export const imageFixe = (segments: Segments): number => segments.scande[0]
 export function positionA(d: Deroule, t: number, demi: number): number {
   const dehors = demi + DEMI_BARZA
   // Il roule encore un peu sur les fesses après avoir atterri.
-  if (t < d.course) return dehors * (1 - borne(t / (d.pose + 0.1))) ** 1.6
+  if (t < d.course) return -dehors * (1 - borne(t / (d.pose + 0.1))) ** 1.6
   if (t < d.depart) return -ELAN * doux((t - d.course) / (d.depart - d.course))
   return -ELAN + (dehors + ELAN) * borne((t - d.depart) / DUREE_SORTIE) ** 2
 }

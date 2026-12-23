@@ -65,10 +65,10 @@ describe('scène : roulé-boulé, bulle, départ en courant', () => {
   const d = derouler(segments, fr.bulle)
   const DEMI_ECRAN = 3.3
 
-  it('entre par la droite, s’arrête au milieu, repart par la droite', () => {
-    expect(positionA(d, 0, DEMI_ECRAN)).toBeGreaterThan(DEMI_ECRAN + 2)
-    expect(positionA(d, d.bulle, DEMI_ECRAN)).toBe(0)
-    expect(positionA(d, d.bond, DEMI_ECRAN)).toBe(0)
+  it('entre par la gauche, s’arrête au milieu, repart par la droite', () => {
+    expect(positionA(d, 0, DEMI_ECRAN)).toBeLessThan(-DEMI_ECRAN - 2)
+    expect(positionA(d, d.bulle, DEMI_ECRAN)).toBeCloseTo(0)
+    expect(positionA(d, d.bond, DEMI_ECRAN)).toBeCloseTo(0)
     expect(positionA(d, d.sorti, DEMI_ECRAN)).toBeGreaterThan(DEMI_ECRAN + 2)
   })
 
