@@ -101,5 +101,5 @@ export function hauteurA(d: Deroule, t: number): number {
     const x = (t - debut) / duree
     return x > 0 && x < 1 ? haut * 4 * x * (1 - x) : 0
   }
-  return saut(d.choc + 0.07, 0.27, 0.17) + saut(d.choc + 0.4, 0.14, 0.045) + saut(d.surprise + 0.16, 0.2, 0.035) + saut(d.bulles[3] + 0.14, 0.24, 0.05)
+  return saut(d.choc + 0.07, 0.27, 0.17) + saut(d.choc + 0.4, 0.14, 0.045) + saut(d.surprise + 0.16, 0.2, 0.035) + saut(d.bulles[3] + 0.14, 0.24, 0.02)
 }
