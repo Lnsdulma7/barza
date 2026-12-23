@@ -1,27 +1,17 @@
-// Salut de l'écran d'ouverture, selon l'heure locale, dans la langue apprise.
-import { phrase } from './phrases-langue'
+// Écran d'ouverture « Le pli » : salut selon l'heure locale et durées.
+export type Salut = 'salutMatin' | 'salutJour' | 'salutSoir'
 
-export function salut(heure: number): string {
-  if (heure >= 5 && heure < 11) return phrase('salutMatin')
-  if (heure >= 11 && heure < 18) return phrase('salutJour')
-  return phrase('salutSoir')
+/** Quel salut dire à cette heure ; le texte vient de `phrase()` (langue apprise) et du catalogue (traduction). */
+export function salut(heure: number): Salut {
+  if (heure >= 5 && heure < 11) return 'salutMatin'
+  if (heure >= 11 && heure < 18) return 'salutJour'
+  return 'salutSoir'
 }
 
-// Losange brodé 13×13 de l'ouverture « Point de croix » (validée le 2026-12-10) :
-// cellules rouges et ocre, `d` = distance au centre, qui règle l'ordre d'apparition.
-export interface Point { x: number; y: number; d: number; ocre: boolean }
-export function losange(): Point[] {
-  const pts: Point[] = []
-  for (let y = 0; y < 13; y++)
-    for (let x = 0; x < 13; x++) {
-      const d = Math.abs(x - 6) + Math.abs(y - 6)
-      if (d === 0 || d === 3 || d === 6) pts.push({ x, y, d, ocre: d === 3 })
-      else if (d === 5 && (x + y) % 2 === 0) pts.push({ x, y, d, ocre: true })
-    }
-  return pts
-}
+/** Instant où la feuille pliée devient Barza (ms). */
+export const ECLOSION = 1150
 
-// Durée de l'animation (ms) : 1,2 s, ou un écran fixe de 0,3 s si les animations sont réduites.
+/** Durée de l'animation (ms), ou écran fixe plus court si les animations sont réduites. */
 export function dureeOuverture(reduire: boolean): number {
-  return reduire ? 300 : 1200
+  return reduire ? 900 : 3200
 }

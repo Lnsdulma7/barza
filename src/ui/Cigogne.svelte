@@ -1,5 +1,5 @@
 <script lang="ts">
-  // Barza en origami à facettes (charte du 2026-12-18), sept humeurs : scripts/origami/gen.mjs.
+  // Barza de profil en origami, sept humeurs, foulard rouge partout : dessinée en volume par scripts/origami/src/barza/.
   import { t } from '../i18n'
   import contente from '../assets/cigogne/contente.svg?raw'
   import encourage from '../assets/cigogne/encourage.svg?raw'
@@ -8,15 +8,6 @@
   import endormie from '../assets/cigogne/endormie.svg?raw'
   import triste from '../assets/cigogne/triste.svg?raw'
   import hourra from '../assets/cigogne/hourra.svg?raw'
-  // Monde britannique : même Barza, foulard anglais (croix rouge bordée de blanc).
-  import enContente from '../assets/cigogne/en-contente.svg?raw'
-  import enEncourage from '../assets/cigogne/en-encourage.svg?raw'
-  import enSurprise from '../assets/cigogne/en-surprise.svg?raw'
-  import enFiere from '../assets/cigogne/en-fiere.svg?raw'
-  import enEndormie from '../assets/cigogne/en-endormie.svg?raw'
-  import enTriste from '../assets/cigogne/en-triste.svg?raw'
-  import enHourra from '../assets/cigogne/en-hourra.svg?raw'
-  import { BOOT_TARGET_LANG } from '../engine/langs'
   import { liveQuery } from 'dexie'
   import { db } from '../db/db'
   import { ACCESSOIRES, withAccessory } from './accessoires'
@@ -25,9 +16,7 @@
   import type { MessageKey } from '../i18n'
 
   export type Humeur = 'contente' | 'encourage' | 'surprise' | 'fiere' | 'endormie' | 'triste' | 'hourra'
-  const SPRITES: Record<Humeur, string> = BOOT_TARGET_LANG === 'en'
-    ? { contente: enContente, encourage: enEncourage, surprise: enSurprise, fiere: enFiere, endormie: enEndormie, triste: enTriste, hourra: enHourra }
-    : { contente, encourage, surprise, fiere, endormie, triste, hourra }
+  const SPRITES: Record<Humeur, string> = { contente, encourage, surprise, fiere, endormie, triste, hourra }
   const LABELS: Record<Humeur, MessageKey> = {
     contente: 'cigogne.contente',
     encourage: 'cigogne.encourage',
@@ -74,10 +63,12 @@
   .cigogne :global(svg) { width: 100%; height: auto; overflow: visible; }
   .cigogne :global(.x-happy) { animation: hop 1.4s ease-in-out infinite; transform-origin: 50% 100%; }
   .cigogne :global(.x-hourra) { animation: hop .8s ease-in-out infinite; transform-origin: 50% 100%; }
-  .cigogne :global(.x-hourra .wl) { transform-box: fill-box; transform-origin: 100% 100%; animation: flapl .4s ease-in-out infinite alternate; }
-  .cigogne :global(.x-hourra .wr) { transform-box: fill-box; transform-origin: 0 100%; animation: flapr .4s ease-in-out infinite alternate; }
-  @keyframes flapl { to { transform: rotate(14deg); } }
-  @keyframes flapr { to { transform: rotate(-14deg); } }
+  /* Hourra : l'aile levée bat depuis l'épaule, en 6 images par battement (le grain du papier est redessiné à chaque image). */
+  .cigogne :global(.x-hourra .wl) { transform-box: fill-box; transform-origin: 90% 90%; animation: bat .4s steps(6, jump-none) infinite alternate; }
+  @keyframes bat { from { transform: rotate(-6deg); } to { transform: rotate(12deg); } }
+  /* Yeux ouverts : un clignement net toutes les 4 s (par sauts, pour ne redessiner que deux images). */
+  .cigogne :global(.blink) { transform-box: fill-box; transform-origin: center; animation: cligne 4s step-end infinite; }
+  @keyframes cligne { 0%, 95% { transform: none; } 92% { transform: scaleY(.12); } }
   .cigogne :global(.x-enc) { animation: hop 2.4s ease-in-out infinite; transform-origin: 50% 100%; }
   .cigogne :global(.x-wow) { animation: jump 2.4s ease-out infinite; transform-origin: 50% 100%; }
   .cigogne :global(.x-proud) { animation: puff 3s ease-in-out infinite; transform-origin: 50% 100%; }

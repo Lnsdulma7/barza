@@ -1,12 +1,21 @@
 # Changelog
 
-## 0.176.0 — 2026-12-23
+## 0.177.0 — 2026-12-23
 
 Accueil : les étangs et la plage refaits avec le nouveau Barza (celui de la scène du feu), debout sur une patte, face à l'eau, ailes repliées.
 
 - **Quatre décors, de jour et de nuit** : étang d'automne (canard, feuille qui se pose sur la tête), étang sous la pluie (cygne), étang gelé (cygne qui se débat dans la glace) et plage (vague, crabe, coquillages), en boucle de 12 secondes
 - L'étang sous la pluie a maintenant sa version de nuit : il tourne avec le feu les nuits de printemps
 - Les anciens dessins SVG de ces scènes sont retirés ; toutes les scènes de l'accueil sont en calques WebP
+
+## 0.176.0 — 2026-12-23
+
+Barza de profil redessinée en volume, comme dans les scènes du feu.
+
+- **Barza** : les 7 humeurs viennent maintenant d'un modèle en volume (tête et corps en grands pans bombés, foulard plissé, aile en coque, une patte levée). Foulard rouge dans toutes les postures et toutes les langues : le foulard anglais disparaît
+- **Partout où elle est de profil** : sessions, profil, vestiaire, pages plein écran, fêtes, carte postale, page « De retour au nid ». Les 19 accessoires sont recalés ; les coiffes cachent la huppe, les lunettes sont dessinées de profil. Barza cligne des yeux, et son aile bat depuis l'épaule quand elle fête
+- **Ouverture de l'app « Le pli »** (choisie le 2026-12-19) : une feuille se plie en quatre, devient Barza dans une salve de confettis, puis le salut du moment et sa traduction ; froissements de papier, țambal et clochettes. Elle remplace « Point de croix »
+- **Icônes** : Barza découpée dans du papier crème sur un fond rouge plié (PWA, Android, iOS, pastille de notification). Nouveaux noms de fichiers, pour que le téléphone voie le changement
 
 ## 0.175.0 — 2026-12-23
 

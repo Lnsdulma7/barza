@@ -327,7 +327,6 @@
   .tags { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin-top: 8px; }
   .tags span { font-size: 12px; border: 1.5px dashed var(--c1); border-radius: 8px; padding: 3px 8px; background: #fff9ee; color: #2a1c14; }
   .tags b { color: var(--c1); }
-  .stork { image-rendering: pixelated; }
 
   /* K1 brodée */
   .k1 { background: var(--emb) 0 0 / 14px 10px, #fbf3e4; padding: 20px; }

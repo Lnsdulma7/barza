@@ -65,7 +65,7 @@ export async function showExampleReminder(): Promise<void> {
   const ctx = await loadReviewContext()
   const c = reminderContent(Math.max(1, countDue(ctx.cards, new Date(), ctx.liveItems)))
   await reg.showNotification(c.title, {
-    body: c.body, tag: REMINDER_TAG, icon: 'icons/icon-192.png', badge: 'icons/badge-96.png', lang: 'fr', data: { url: './#/reviser' },
+    body: c.body, tag: REMINDER_TAG, icon: 'icons/icon-192-v2.png', badge: 'icons/badge-96.png', lang: 'fr', data: { url: './#/reviser' },
   })
 }
 
