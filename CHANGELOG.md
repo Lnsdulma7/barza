@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.175.0 — 2026-12-23
+
+Anglais B2, lot 2 : 4 packs (≈ 170 mots et expressions nouveaux, hors doublons des packs précédents).
+
+- **Études supérieures** (verbe + -ing ou to), **Personnalité et sentiments** (wish, if only), **Vie urbaine et logement** (have/get something done), **Écrire un texte structuré** (although, despite, whereas) : 4 leçons, 24 exercices
+- Contrôles : check:content, check:frequence, aller-retour de traduction à l'aveugle, relecture indépendante (non native) par pack, corrections appliquées (anglais américain : Sincerely, To Whom It May Concern, just like her)
+- Les mots déjà présents dans un pack précédent ne sont pas répétés
+
 ## 0.174.0 — 2026-12-23
 
 Quitter le test de niveau et le reprendre plus tard (parcours d'entrée, écrans 11 et 16).
