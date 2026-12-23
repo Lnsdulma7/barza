@@ -6,7 +6,7 @@
   import { t } from '../../../i18n'
   import { reducedMotion } from '../../fx/confetti'
   import { feedback, haptic } from '../../sfx'
-  import { Pellicule } from '../../intro/images'
+  import { Pellicule } from '../../film/pellicule'
   import Leu from '../../lei/Leu.svelte'
   import { borne, doux, FPS, freine, imageA, pop, T } from './deroule'
   import { chargerImages, ETOILE, SEGMENTS } from './images'

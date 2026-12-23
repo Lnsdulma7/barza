@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.186.0 — 2026-12-23
+## 0.187.0 — 2026-12-23
 
 Page « Objectif du jour atteint » animée (demande de Léo).
 
@@ -9,6 +9,17 @@ Page « Objectif du jour atteint » animée (demande de Léo).
 - Bulle et textes dans les 7 langues (français et anglais actifs, les cinq autres écrits et relus par une passe indépendante, non native)
 - Son « plein » et vibration à l'instant de la prise ; animations réduites : la pose finale, sans mouvement
 - Images (2,3 Mo, `.pack`) dans le cache hors-ligne : la page revient chaque jour. Fond blanc dans tous les thèmes
+
+## 0.186.0 — 2026-12-23
+
+Barza encourage : une nouvelle scène aux trois quarts d'une session (demande de Léo), au niveau de la scène d'intro.
+
+- **Le roulé-boulé** : sur fond blanc, Barza arrive de la gauche en roulant, atterrit sur les fesses, se tourne aussitôt vers nous et dit « Allez, encore un peu ! », puis bondit et repart en courant par la droite. Une plume retombe derrière lui. Environ 5 secondes
+- La bulle est seulement dans la langue de l'interface. Textes en français et en anglais ; roumain, espagnol, allemand, italien et russe écrits et relus (passe indépendante, non native), prêts pour l'ouverture de ces langues
+- « Plus que 3 questions », la jauge et le bouton sont gardés ; la jauge brille (dégradé, lueur, reflet qui passe) et le drapeau d'arrivée devient une pastille au bout de la jauge. On peut toujours continuer sans attendre la fin
+- Deux sons générés en code : la culbute, puis les petits pas quand il détale. « Claque et élan » reste, calé sur la bulle
+- Images gardées hors connexion. Animations réduites : Barza est déjà là, l'aile levée, avec sa bulle
+- Le lecteur d'images et la bulle de l'intro sont partagés entre les deux scènes (`src/ui/film/`)
 
 ## 0.185.0 — 2026-12-23
 

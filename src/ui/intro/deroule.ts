@@ -1,7 +1,7 @@
 // Déroulé de la scène d'intro : tout dépend d'une seule horloge `t` (secondes). Fonctions pures, sans affichage.
 // Chute, choc, douleur, surprise, puis quatre bulles ; toucher l'écran fait avancer l'horloge à la bulle suivante.
 
-export const FPS = 24
+import { borne, FPS, lecture } from '../film/temps'
 
 export type Segment = 'chute' | 'choc' | 'mal' | 'vu' | 'salut' | 'coucou' | 'frere' | 'cligne' | 'explique' | 'parle' | 'cil' | 'joie' | 'ravi'
 /** Pour chaque mouvement de Barza : sa première image et son nombre d'images. */
@@ -24,15 +24,6 @@ const CHUTE = 0.12
 const DUREE_CHUTE = 0.42
 /** Temps minimal de chaque bulle avant la suivante (la quatrième reste). */
 const LECTURE_MIN = [1.5, 2.1, 2.4]
-
-export const borne = (x: number, min = 0, max = 1) => Math.min(max, Math.max(min, x))
-/** Départ et arrivée en douceur, de 0 à 1. */
-export const doux = (x: number) => { const k = borne(x); return k * k * (3 - 2 * k) }
-/** Apparition avec un petit dépassement, de 0 à 1. */
-export const pop = (x: number) => { const k = borne(x); return k === 0 ? 0 : 1 + 2.2 * (k - 1) ** 3 + 1.2 * (k - 1) ** 2 }
-
-/** Temps de lecture d'une bulle : il suit la longueur du texte, donc celle de la traduction. */
-const lecture = (texte: string, min: number) => Math.max(min, 0.45 + texte.length * 0.042)
 
 export function derouler(segments: Segments, textes: Bulles): Deroule {
   const duree = (s: Segment) => segments[s][1] / FPS

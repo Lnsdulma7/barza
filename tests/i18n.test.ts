@@ -17,8 +17,8 @@ import { GRAM_BOSSES } from '../src/engine/boss'
 import { TENSES, IMPERATIVE_PERSONS, VERB_SELECTIONS } from '../src/engine/conj'
 import { CONJ_BOSS_TEMPS } from '../src/engine/conj-boss'
 import { DEFI } from '../src/engine/suggestions'
+import { encouragementTag } from '../src/engine/encouragement'
 import { DUEL_TEXT } from '../src/engine/fantome'
-import { ENCOURAGEMENT_MESSAGES, encouragementTag } from '../src/engine/encouragement'
 import { reminderContent } from '../src/engine/reminders'
 import { annonceAchat } from '../src/engine/achat'
 import { BULLES, CADRES, CONFETTIS, CRIS_BOUTIQUE, TENUES, THEME_VARA } from '../src/ui/cosmetiques'
@@ -139,7 +139,6 @@ describe('catalogues à lecture paresseuse (objets, boutique, accessoires, cosm�
   for (const b of CONJ_BOSS_TEMPS) textes.push([`boss temps ${b.id} titre`, b.title], [`boss temps ${b.id} sujet`, b.topic], [`boss temps ${b.id} intro ro`, b.intro.ro], [`boss temps ${b.id} intro fr`, b.intro.fr])
   for (const [k, d] of Object.entries(DEFI)) textes.push([`défi ${k} cat`, d.cat], [`défi ${k} ro`, d.ro], [`défi ${k} fr`, d.fr], [`défi ${k} cta`, d.cta])
   for (const [k, v] of Object.entries(DUEL_TEXT)) textes.push([`duel ${k}`, v])
-  for (const [i, m] of ENCOURAGEMENT_MESSAGES.entries()) textes.push([`encouragement ${i} ro`, m.ro], [`encouragement ${i} fr`, m.fr])
   textes.push(['thème Vară nom', THEME_VARA.nom], ['thème Vară desc', THEME_VARA.desc])
 
   it.each(textes)('%s a un texte', (_nom, texte) => {

@@ -2,8 +2,9 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import paquet from '../src/assets/intro/barza.json'
-import { bulleOuverte, bulleSuivante, derouler, FPS, hauteurA, imageA, imageFixe, type Bulles, type Segments } from '../src/ui/intro/deroule'
-import { decouper } from '../src/ui/intro/images'
+import { decouper } from '../src/ui/film/pellicule'
+import { FPS } from '../src/ui/film/temps'
+import { bulleOuverte, bulleSuivante, derouler, hauteurA, imageA, imageFixe, type Bulles, type Segments } from '../src/ui/intro/deroule'
 import { intro as de } from '../src/i18n/de/intro'
 import { intro as en } from '../src/i18n/en/intro'
 import { intro as es } from '../src/i18n/es/intro'
@@ -60,7 +61,7 @@ describe('images', () => {
     const donnees = octets.buffer.slice(octets.byteOffset, octets.byteOffset + octets.byteLength) as ArrayBuffer
     expect(Object.values(segments).reduce((somme, [, nombre]) => somme + nombre, 0)).toBe(total)
     const images = decouper(donnees, paquet.tailles)
-    expect(images.barza).toHaveLength(total)
+    expect(images).toHaveLength(total + 1)
     let debut = 0
     for (const taille of paquet.tailles) {
       expect(octets.toString('latin1', debut + 8, debut + 12)).toBe('WEBP')

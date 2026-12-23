@@ -1,7 +1,7 @@
 // Encouragement screen, lesson blocks and home scene (fire, pond, beach…).
 export const encouragement = {
-  hai: 'HAI!',
-  continuer: 'Let’s go on!',
+  bulle: 'Come on, just a little more!',
+  continuer: 'Let’s keep going!',
 }
 
 export const leconBlocs = {
