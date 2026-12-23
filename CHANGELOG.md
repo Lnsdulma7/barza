@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.187.0 — 2026-12-23
+
+Barza encourage : plus de bruitages (demande de Léo).
+
+- L'air qu'il déplace en roulant et un petit « ouille » à l'atterrissage, un « pop » quand sa bulle s'ouvre, un « boing » quand il bondit, un « fiou » quand il file
+- Le volume de la culbute et de la course est relevé, au niveau de « Claque et élan »
+- Toujours des sons générés en code ; l'interrupteur « Sons » les coupe tous, et fermer la page aussi (sauf « Claque et élan », très court, comme avant)
+
 ## 0.186.0 — 2026-12-23
 
 Barza encourage : une nouvelle scène aux trois quarts d'une session (demande de Léo), au niveau de la scène d'intro.

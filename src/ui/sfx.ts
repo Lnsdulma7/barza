@@ -180,6 +180,38 @@ function tambour(c: AudioContext, out: AudioNode, midi: number, t: number, v: nu
   o.stop(t + len + 0.05)
 }
 
+/** Souffle d'air : bruit dans un filtre dont la hauteur glisse ; il enfle puis retombe. */
+function souffle(c: AudioContext, out: AudioNode, t: number, len: number, de: number, a: number, v: number) {
+  const n = bruitBlanc(c)
+  n.loop = true
+  const bp = c.createBiquadFilter()
+  bp.type = 'bandpass'
+  bp.Q.value = 1.4
+  bp.frequency.setValueAtTime(de, t)
+  bp.frequency.exponentialRampToValueAtTime(a, t + len)
+  const g = c.createGain()
+  n.connect(bp)
+  bp.connect(g)
+  g.connect(out)
+  envelope(g, t, len * 0.45, v, len * 0.55)
+  n.start(t)
+  n.stop(t + len + 0.05)
+}
+
+/** Note glissée (« pop », « boing ») : un triangle dont la hauteur va d'une note à l'autre. */
+function glisse(c: AudioContext, out: AudioNode, t: number, len: number, de: number, a: number, v: number) {
+  const o = c.createOscillator()
+  const g = c.createGain()
+  o.type = 'triangle'
+  o.frequency.setValueAtTime(midiToHz(de), t)
+  o.frequency.exponentialRampToValueAtTime(midiToHz(a), t + len)
+  o.connect(g)
+  g.connect(out)
+  envelope(g, t, 0.008, v * 0.6, len)
+  o.start(t)
+  o.stop(t + len + 0.05)
+}
+
 const VOICES = { bois, tambal, cloche }
 
 /**
@@ -223,6 +255,8 @@ export function playMotif(ev: SfxEvent, timbre: Timbre = current, sortie?: Audio
   for (const [n, at, vel, len = 1] of motif.brass ?? []) cuivre(c, out, midiToHz(n), t + at, vel, len)
   for (const [n, at, vel, len] of motif.drums ?? []) tambour(c, out, n, t + at, vel, len)
   for (const at of motif.papier ?? []) froissement(c, out, t + at)
+  for (const [at, len, de, a, vel] of motif.souffles ?? []) souffle(c, out, t + at, len, de, a, vel)
+  for (const [at, len, de, a, vel] of motif.glisses ?? []) glisse(c, out, t + at, len, de, a, vel)
   for (const [at, f, v] of clacks(motif.rafales ?? [])) clack(c, out, t + at, v * 0.75, f)
   busyUntil = performance.now() + motifDuration(ev, timbre) * 1000
   return true

@@ -16,8 +16,8 @@ export type SfxEvent =
   | 'excellent' | 'paire' | 'vulpita'
   // v0.27 : Barza surgit en plein écran aux trois quarts d'une session (« Claque et élan », choisi par Léo le 2026-12-16).
   | 'encouragement'
-  // Même page, scène du 2026-12-23 : Barza arrive en roulé-boulé, puis détale.
-  | 'culbute' | 'detale'
+  // Même page, scène du 2026-12-23 : Barza arrive en roulé-boulé, sa bulle s'ouvre, il bondit, puis détale.
+  | 'culbute' | 'bulle' | 'bond' | 'detale'
   // v0.29 : pages de célébration, une musique dédiée par page (demande de Léo, 2026-12-16).
   // serie = « Hora de la flamme » (țambal), butin = « Butin du jour » (cuivres), dragon = « Trésor du dragon » (coffre de boss),
   // plein = « Plein ! » (objectif d'XP atteint).
@@ -50,6 +50,10 @@ export interface Motif {
   papier?: number[]
   /** Coups de tambour grave : [note MIDI (grave), départ, vélocité, durée en s]. */
   drums?: [midi: number, at: number, vel: number, len: number][]
+  /** Souffles d'air (bruit filtré dont la hauteur glisse) : [départ, durée en s, Hz au début, Hz à la fin, vélocité]. */
+  souffles?: [at: number, len: number, de: number, a: number, vel: number][]
+  /** Notes glissées, « pop » ou « boing » : [départ, durée en s, note MIDI au début, à la fin, vélocité]. */
+  glisses?: [at: number, len: number, de: number, a: number, vel: number][]
 }
 
 /** Durée d'une note de cuivres de longueur relative 1, en s. */
@@ -81,14 +85,25 @@ export const MOTIFS: Record<SfxEvent, Motif> = {
     notes: [[67, 0.55, 0.5], [72, 0.66, 0.55], [76, 0.77, 0.62], [79, 0.9, 0.75, 1.5], [74, 0.9, 0.35, 1.5]],
     bells: [[91, 0.9, 0.4, 1.4]],
   },
-  // Roulé-boulé : papier froissé, deux chocs sourds en roulant et un troisième sur les fesses (voir encourager/deroule.ts).
+  // Roulé-boulé : l'air qu'il déplace, papier froissé, deux chocs sourds en roulant et un troisième sur les fesses
+  // (voir encourager/deroule.ts), puis un petit « ouille » qui retombe.
   culbute: {
-    papier: [0, 0.3, 0.62],
+    gain: 2.6,
+    souffles: [[0, 0.5, 350, 1300, 0.45], [0.42, 0.45, 1100, 400, 0.35]],
+    glisses: [[1.02, 0.22, 74, 62, 0.4]],
+    papier: [0, 0.3, 0.62, 0.96],
     drums: [[43, 0.11, 0.55, 0.16], [40, 0.68, 0.6, 0.18], [36, 0.96, 0.85, 0.24]],
     notes: [[52, 0.11, 0.2, 0.4], [49, 0.68, 0.22, 0.4], [45, 0.96, 0.34, 0.5]],
   },
-  // Il détale : petits pas de bois de plus en plus aigus, puis un froissement quand il file.
+  // La bulle s'ouvre : un « pop » de papier.
+  bulle: { gain: 4, notes: [[88, 0.06, 0.25, 0.4]], glisses: [[0, 0.09, 69, 88, 0.6]], papier: [0] },
+  // Il bondit sur ses pattes : « boing » qui monte.
+  bond: { gain: 2.8, notes: [[79, 0.2, 0.25, 0.4]], drums: [[48, 0, 0.45, 0.14]], glisses: [[0.04, 0.26, 57, 81, 0.55]] },
+  // Il détale : petits pas de bois de plus en plus aigus, puis « fiou » et un froissement quand il file.
   detale: {
+    gain: 2,
+    souffles: [[0.4, 0.5, 500, 4200, 0.8]],
+    glisses: [[0.42, 0.36, 67, 91, 0.25]],
     papier: [0.42],
     notes: Array.from({ length: 9 }, (_, i): Note => [64 + (i % 2) * 3 + i, i * 0.065, 0.22 + 0.02 * i, 0.25]),
   },
@@ -168,6 +183,8 @@ export const VIBRATIONS: Record<SfxEvent, number | number[]> = {
   encouragement: [20, 30, 20, 30, 20, 90, 40, 40, 120],
   // Bruitages coupés si on ferme la page : pas de vibration, on ne pourrait pas l'arrêter avec eux.
   culbute: 0,
+  bulle: 0,
+  bond: 0,
   detale: 0,
 }
 
@@ -197,6 +214,8 @@ export function motifDuration(ev: SfxEvent, timbre: Timbre): number {
     ...(m.tambal ?? []).map(([, at, , len = 1]) => at + Math.min(1.05, BASE_DECAY.tambal * len)),
     ...(m.brass ?? []).map(([, at, , len = 1]) => at + BRASS_UNIT * len + 0.05),
     ...(m.drums ?? []).map(([, at, , len]) => at + len),
+    ...(m.souffles ?? []).map(([at, len]) => at + len),
+    ...(m.glisses ?? []).map(([at, len]) => at + len),
   )
 }
 
