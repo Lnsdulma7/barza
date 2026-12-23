@@ -1,12 +1,19 @@
 # Changelog
 
-## 0.171.0 — 2026-12-23
+## 0.172.0 — 2026-12-23
 
 Anglais B2, lot 2 : 4 packs (≈ 170 mots et expressions nouveaux, hors doublons des packs précédents).
 
 - **Études supérieures** (verbe + -ing ou to), **Personnalité et sentiments** (wish, if only), **Vie urbaine et logement** (have/get something done), **Écrire un texte structuré** (although, despite, whereas) : 4 leçons, 24 exercices
 - Contrôles : check:content, check:frequence, aller-retour de traduction à l'aveugle, relecture indépendante (non native) par pack, corrections appliquées (anglais américain : Sincerely, To Whom It May Concern, just like her)
 - Les mots déjà présents dans un pack précédent ne sont pas répétés
+
+## 0.171.0 — 2026-12-23
+
+Série validée juste après le test d'entrée.
+
+- À la fin du premier test d'un nouvel apprenant, on crédite l'équivalent en temps actif de la moitié du temps prévu aujourd'hui (`profile.creditTest`, écrit une fois) : la série du jour est validée et la page de série s'ouvre ensuite, sans rien annoncer comme cadeau
+- Le crédit s'ajoute au temps actif du jour (`activeSecondsPerDay`) ; l'historique, les cartes et les séries existantes ne sont pas touchés ; rien pour un apprenant qui a déjà de la progression
 
 ## 0.170.0 — 2026-12-23
 

@@ -156,13 +156,18 @@ export async function loadXpContext(now = new Date(), base: BarzaDB = db): Promi
 export async function activeSecondsPerDay(base: BarzaDB = db): Promise<Map<string, number>> {
   const [y, m, d] = MINUTES_CUTOVER.split('-').map(Number)
   const since = new Date(y, m - 1, d)
-  const [log, att] = await Promise.all([
+  const [log, att, profile] = await Promise.all([
     base.reviewLog.where('reviewedAt').aboveOrEqual(since).toArray(),
     base.attempts.where('at').aboveOrEqual(since).toArray(),
+    base.profile.get('me'),
   ])
   const stamps: StudyStamp[] = [
     ...log.map((l) => ({ at: l.reviewedAt.getTime(), ms: l.durationMs })),
     ...att.map((a) => ({ at: a.at.getTime(), ms: a.ms })),
   ]
-  return activeSecondsByDay(stamps, dayKey)
+  const seconds = activeSecondsByDay(stamps, dayKey)
+  // Crédit du test d'entrée : s'ajoute au temps réel du jour (rien d'annoncé comme cadeau).
+  const credit = profile?.creditTest
+  if (credit && credit.day >= MINUTES_CUTOVER) seconds.set(credit.day, (seconds.get(credit.day) ?? 0) + credit.seconds)
+  return seconds
 }
