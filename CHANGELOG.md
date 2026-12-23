@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.185.0 — 2026-12-23
+
+Scènes de la session du jour en anglais (A1).
+
+- 14 scènes (`scenes-en-1.json`) : salutations, famille, nourriture ; 5 éléments par scène, alliés anglais (Nan Peggy, Olly, Rosie, Dev, Morwenna, Hamish)
+- Les scènes se chargent selon la langue du monde (`scenesOfLang`) ; roumain inchangé (38 scènes) ; les contrôles des scènes acceptent les alliés anglais
+- Relecture indépendante (non native) faite : 9 corrections appliquées (contexte de la scène des langues, traductions, tutoiement)
+- Test `tests/jour-en.test.ts`
+
 ## 0.184.0 — 2026-12-23
 
 Test de niveau en anglais (A1 à B2) dans le parcours d'entrée.
