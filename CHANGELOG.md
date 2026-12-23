@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.169.0 — 2026-12-23
+## 0.171.0 — 2026-12-23
 
 Série validée juste après le test d'entrée.
 
