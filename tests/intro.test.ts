@@ -39,6 +39,8 @@ describe('déroulé', () => {
       expect(bulleOuverte(d, t)).toBe(n)
     }
     expect(bulleSuivante(d, t)).toBeUndefined()
+    // Un toucher juste avant une ouverture automatique n’en saute aucune.
+    expect(bulleSuivante(d, d.bulles[1] - 0.01)).toBe(d.bulles[1])
   })
 
   it('demande toujours une image qui existe, et finit posé au sol', () => {

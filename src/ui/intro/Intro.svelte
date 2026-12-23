@@ -17,6 +17,8 @@
   /** Attente maximale des images après l'écran d'ouverture (réseau lent) : au-delà, on passe au choix de la langue. */
   const ATTENTE_MAX = 4000
   const TAILLE_IMAGE = 640
+  /** Graisses des bulles 1 à 3, puis de la dernière. */
+  const GRAISSES = [600, 800]
 
   const textes: Bulles = [t('intro.bulle1'), t('intro.bulle2'), t('intro.bulle3'), t('intro.bulle4')]
   /** Une phrase par ligne au moins : jamais « … la langue. Je » en fin de ligne. */
@@ -63,9 +65,9 @@
   function dessiner(x: number) {
     if (!pellicule || !toile) return
     // Les prochaines images, et le début de la bulle suivante (un toucher peut y sauter).
-    for (let k = 0; k <= 8; k++) void pellicule.preparer(imageEn(x + k / FPS))
+    for (let k = 0; k <= 8; k++) pellicule.prevoir(imageEn(x + k / FPS))
     const saut = bulleSuivante(deroule, x)
-    if (saut !== undefined) for (let k = 0; k < 4; k++) void pellicule.preparer(imageEn(saut + k / FPS))
+    if (saut !== undefined) for (let k = 0; k < 4; k++) pellicule.prevoir(imageEn(saut + k / FPS))
     const numero = imageEn(x)
     const image = pellicule.image(numero)
     if (!image || numero === dessinee) return
@@ -82,7 +84,7 @@
     if (debut !== undefined) horloge = debut
   }
   function touche(e: KeyboardEvent) {
-    if (e.key !== 'Enter' && e.key !== ' ') return
+    if (e.repeat || (e.key !== 'Enter' && e.key !== ' ')) return
     e.preventDefault()
     if (boutonVisible) terminer()
     else suite()
@@ -98,17 +100,28 @@
     const annuler = new AbortController()
     let trame = 0
     let limite: ReturnType<typeof setTimeout> | undefined
+    let demontee = false
+    const debut = fixe ? deroule.bulles[0] : 0
+
+    async function preparer() {
+      const images = await chargerImages(annuler.signal)
+      annuler.signal.throwIfAborted()
+      pellicule = new Pellicule(images.barza)
+      ombre = URL.createObjectURL(images.ombre)
+      // La graisse des bulles doit être là avant de mesurer leurs lignes.
+      await Promise.allSettled(GRAISSES.map((g) => document.fonts.load(`${g} 18px 'Plus Jakarta Sans'`)))
+      await pellicule.preparer(imageEn(debut))
+    }
+    /** Échoue quand l'attente maximale est dépassée, même si un décodage ne finit jamais. */
+    const abandon = new Promise<never>((_, refuser) => {
+      annuler.signal.addEventListener('abort', () => refuser(annuler.signal.reason), { once: true })
+    })
 
     async function lancer() {
       const attente = pliFini.then(() => { limite = setTimeout(() => annuler.abort(), ATTENTE_MAX) })
-      const images = await chargerImages(annuler.signal)
-      pellicule = new Pellicule(images.barza)
-      ombre = URL.createObjectURL(images.ombre)
-      const debut = fixe ? deroule.bulles[0] : 0
-      await pellicule.preparer(imageEn(debut))
-      await attente
+      await Promise.race([Promise.all([preparer(), attente]), abandon])
       clearTimeout(limite)
-      if (annuler.signal.aborted) return
+      if (demontee) return
 
       let avant = performance.now()
       horloge = debut
@@ -121,7 +134,6 @@
       }
       trame = requestAnimationFrame(tic)
     }
-    let demontee = false
     lancer().catch((err) => {
       if (demontee) return
       console.error('Scène d’intro : images indisponibles', err)
@@ -130,8 +142,8 @@
 
     return () => {
       demontee = true
-      annuler.abort()
       clearTimeout(limite)
+      annuler.abort()
       cancelAnimationFrame(trame)
       pellicule?.fermer()
       if (ombre) URL.revokeObjectURL(ombre)

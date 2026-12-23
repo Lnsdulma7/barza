@@ -37,6 +37,11 @@ export class Pellicule {
 
   constructor(private blobs: Blob[]) {}
 
+  /** Décode d'avance ; une image illisible est retentée au passage suivant, Barza garde sa pose en attendant. */
+  prevoir(i: number): void {
+    this.preparer(i).catch(() => undefined)
+  }
+
   /** Prépare une image ; la promesse est tenue quand elle peut être dessinée. */
   preparer(i: number): Promise<void> {
     if (!this.blobs[i]) return Promise.resolve()
@@ -49,12 +54,13 @@ export class Pellicule {
     }
     let promesse = this.enCours.get(i)
     if (!promesse) {
-      promesse = createImageBitmap(this.blobs[i]).then((image) => {
-        this.enCours.delete(i)
-        if (this.ferme) return image.close()
-        this.pretes.set(i, image)
-        this.liberer()
-      })
+      promesse = createImageBitmap(this.blobs[i])
+        .then((image) => {
+          if (this.ferme) return image.close()
+          this.pretes.set(i, image)
+          this.liberer()
+        })
+        .finally(() => this.enCours.delete(i))
       this.enCours.set(i, promesse)
     }
     return promesse

@@ -53,7 +53,7 @@ export function bulleOuverte(d: Deroule, t: number): number {
 
 /** Début de la bulle suivante, ou `undefined` si la dernière est ouverte. */
 export function bulleSuivante(d: Deroule, t: number): number | undefined {
-  return d.bulles.find((debut) => debut > t + 0.05)
+  return d.bulles.find((debut) => debut > t)
 }
 
 /** Image de Barza à l'instant `t`. */
