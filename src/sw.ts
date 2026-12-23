@@ -6,6 +6,7 @@
 //    Aucun appel réseau.
 import { cleanupOutdatedCaches, createHandlerBoundToURL, precacheAndRoute } from 'workbox-precaching'
 import { NavigationRoute, registerRoute } from 'workbox-routing'
+import { CacheFirst } from 'workbox-strategies'
 import Dexie from 'dexie'
 import { BarzaDB } from './db/db'
 import { isLangCode, setTargetLang } from './engine/langs'
@@ -17,6 +18,8 @@ declare const self: ServiceWorkerGlobalScope & { __WB_MANIFEST: (string | { url:
 precacheAndRoute(self.__WB_MANIFEST)
 cleanupOutdatedCaches()
 registerRoute(new NavigationRoute(createHandlerBoundToURL('index.html')))
+// Images de la scène « Le retour » (2,7 Mo, hors précache) : gardées après la première vue, pour la rejouer sans réseau.
+registerRoute(({ url }) => /\/retour-[\w-]+\.bin$/.test(url.pathname), new CacheFirst({ cacheName: 'retour-scene' }))
 
 self.addEventListener('message', (event) => {
   if (event.data?.type === 'SKIP_WAITING') self.skipWaiting()

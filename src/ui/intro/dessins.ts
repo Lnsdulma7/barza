@@ -5,11 +5,11 @@ import { borne, doux, hauteurA, pop, type Deroule } from './deroule'
 type Point = readonly [number, number]
 
 const ligne = (points: readonly Point[]) => points.map(([x, y]) => `${x.toFixed(2)} ${y.toFixed(2)}`).join('L')
-const facette = (points: readonly Point[], couleur: string) =>
+export const facette = (points: readonly Point[], couleur: string) =>
   `<path d="M${ligne(points)}z" fill="${couleur}" stroke="${couleur}" stroke-width=".15" stroke-linejoin="round"/>`
 
 /** Étoile de papier à 4 branches : centre, rayon, angle. */
-function etoile(x: number, y: number, rayon: number, angle: number): string {
+export function etoile(x: number, y: number, rayon: number, angle: number): string {
   if (rayon <= 0.01) return ''
   const pointe = (i: number): Point => {
     const a = (i / 8) * 2 * Math.PI - Math.PI / 2 + angle
@@ -55,7 +55,7 @@ function traits(d: Deroule, t: number): string {
   return `<g opacity="${opacite}" stroke="#c8433d" stroke-width="1.35" stroke-linecap="round">${chemins.join('')}</g>`
 }
 
-const EXCLAMATION = facette([[-3.3, -17], [0, -17], [0, 0]], '#d8493c') + facette([[0, -17], [3.3, -17], [0, 0]], '#b0362f')
+export const EXCLAMATION = facette([[-3.3, -17], [0, -17], [0, 0]], '#d8493c') + facette([[0, -17], [3.3, -17], [0, 0]], '#b0362f')
   + facette([[-2.5, 5], [0, 2.4], [0, 7.6]], '#d8493c') + facette([[2.5, 5], [0, 2.4], [0, 7.6]], '#b0362f')
 
 /** « ! » de l'humeur Surprise. */

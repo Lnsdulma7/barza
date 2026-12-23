@@ -185,10 +185,16 @@ export function detecterRevanches(tentatives: TentativeConj[], now: Date, recent
   return out
 }
 
-/** Les 5 cartes les mieux connues parmi celles à revoir (jamais de nouvelles) : le Retour doux. */
+/** Les 5 mots les mieux connus parmi ceux à revoir (jamais de nouveaux) : le Retour doux. Une seule carte par mot, la mieux connue des deux sens. */
 export function cartesFaciles(cards: StoredCard[], now: Date, liveItems?: Set<string>, n = FACILES): StoredCard[] {
+  const dejaPris = new Set<string>()
   return cards
     .filter((c) => !c.suspended && !c.leech && !isNew(c) && c.due.getTime() <= now.getTime() && (!liveItems || liveItems.has(c.itemId)))
     .sort((a, b) => b.stability - a.stability)
+    .filter((c) => {
+      if (dejaPris.has(c.itemId)) return false
+      dejaPris.add(c.itemId)
+      return true
+    })
     .slice(0, n)
 }

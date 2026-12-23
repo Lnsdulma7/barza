@@ -6,11 +6,9 @@ export const arrivee = {
 }
 
 export const retourPage = {
-  a: { ov: 'Back at the nest', ro: 'Bine ai revenit !', fr: 'Welcome back!', sb: 'We’ll ease back in, with words you already know.' },
-  b: { ov: 'It’s been a while', ro: 'Mi-a fost dor de tine !', fr: 'I missed you!', sb: 'Your words waited for you: none got lost.' },
-  c: { ov: 'The nest was waiting', ro: 'Totul e la locul lui.', fr: 'Everything is in its place.', sb: 'We’ll restart gently: a few cards, and that’s all.' },
-  cartes: { one: '{n} card you already know', other: '{n} cards you already know' },
-  reprendre: 'Ease back in',
+  bulle1: 'Good to see you again!',
+  bulle2: 'We’ll ease back in, with words you already know.',
+  commencer: 'Let’s go',
   revisions: 'See my reviews',
   plusTard: 'Later',
 }

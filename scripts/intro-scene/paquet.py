@@ -1,10 +1,10 @@
-"""Range les images de la scène d'intro dans un seul fichier, chargé d'un coup au premier lancement.
+"""Range les images d'une scène de Barza (intro, retour) dans un seul fichier, chargé d'un coup à l'ouverture de la scène.
 
-    python3 scripts/intro-scene/paquet.py <dossier d'images>
+    python3 scripts/intro-scene/paquet.py <dossier d'images> [intro | retour]
 
-Le dossier vient de Blender (sources : dossier du projet, scene-intro/src/anim.py) : 000.png, 001.png…,
-ombre.png et meta.json ({ segment: [première image, nombre d'images] }).
-Écrit src/assets/intro/barza.bin (les WebP bout à bout, l'ombre en premier) et src/assets/intro/barza.json
+Le dossier vient de Blender (sources : dossier du projet, scene-intro/src/anim.py, scene-retour/src/anim_retour.py) : 000.png, 001.png…,
+ombre*.png et meta.json ({ segment: [première image, nombre d'images] }).
+Écrit src/assets/<scène>/<nom>.bin (les WebP bout à bout, les ombres en premier) et <nom>.json ; <nom> = barza pour l'intro, retour pour le retour
 (les segments et la taille de chaque WebP, dans le même ordre).
 """
 import io
@@ -15,7 +15,7 @@ from pathlib import Path
 
 from PIL import Image
 
-SORTIE = Path(__file__).resolve().parents[2] / 'src/assets/intro'
+ASSETS = Path(__file__).resolve().parents[2] / 'src/assets'
 
 
 def webp(fichier: Path) -> bytes:
@@ -26,14 +26,18 @@ def webp(fichier: Path) -> bytes:
 
 def main() -> None:
     dossier = Path(sys.argv[1])
+    scene = sys.argv[2] if len(sys.argv) > 2 else 'intro'
+    sortie = ASSETS / scene
+    # Le paquet de l'intro garde son nom ; celui du retour porte le sien (le service worker le garde en cache : sw.ts).
+    nom = 'barza' if scene == 'intro' else scene
     segments = json.loads((dossier / 'meta.json').read_text())
     total = sum(nombre for _, nombre in segments.values())
-    fichiers = [dossier / 'ombre.png', *(dossier / f'{i:03d}.png' for i in range(total))]
+    fichiers = [*sorted(dossier.glob('ombre*.png')), *(dossier / f'{i:03d}.png' for i in range(total))]
     with ThreadPoolExecutor(4) as pool:
         images = list(pool.map(webp, fichiers))
-    SORTIE.mkdir(parents=True, exist_ok=True)
-    (SORTIE / 'barza.bin').write_bytes(b''.join(images))
-    (SORTIE / 'barza.json').write_text(json.dumps({'segments': segments, 'tailles': [len(i) for i in images]}) + '\n')
+    sortie.mkdir(parents=True, exist_ok=True)
+    (sortie / f'{nom}.bin').write_bytes(b''.join(images))
+    (sortie / f'{nom}.json').write_text(json.dumps({'segments': segments, 'tailles': [len(i) for i in images]}) + '\n')
     print(f'{total} images, {sum(map(len, images)) // 1024} Ko')
 
 
