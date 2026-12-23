@@ -40,7 +40,9 @@ export interface MinutesSetting { from: string; value: number }
 /** Ancien objectif en XP → minutes (200/400/600/900 XP ↔ 5/10/15/20 min, mêmes crans qu'avant). */
 export function minutesFromXpGoal(goalXp: number | undefined): Minutes {
   if (!goalXp || goalXp <= 0) return DEFAULT_MINUTES
-  return (LADDER.find((l) => goalXp <= l.xp) ?? LADDER[LADDER.length - 1]).minutes
+  if (goalXp === xpGoalFor(30)) return 30
+  // Au-delà de 900 XP (ancien plafond), le repli reste 20 min : un profil ancien ne passe jamais à 30 sans l'avoir choisi.
+  return (LADDER.filter((l) => l.minutes !== 30).find((l) => goalXp <= l.xp) ?? { minutes: 20 as const }).minutes
 }
 
 export function nearestMinutes(n: number): Minutes {

@@ -37,7 +37,7 @@
   const settings = liveQuery(() => db.settings.get('me'))
   const profile = liveQuery(() => db.profile.get('me'))
   let minutesNow = $derived(minutesFor({ ...DEFAULT_PROFILE, ...($profile ?? {}) }, dayKey(new Date())))
-  let goalOpen = $state(false)
+  let minutesOpen = $state(false)
   let s = $derived<Settings>({ ...DEFAULT_SETTINGS, ...($settings ?? {}) })
 
   let persisted = $state<boolean | null>(null)
@@ -139,7 +139,7 @@
     <p class="note">{t('reglages.langueAppriseRecharge')}</p>
     {#if getTargetLang() !== 'ro'}<p class="note">{t('reglages.langueAppriseApercu')}</p>{/if}
     {#if langChanging}<p class="note" role="status">{t('reglages.langueChange')}</p>{/if}
-    <button class="row" onclick={() => (goalOpen = true)} aria-haspopup="dialog">
+    <button class="row" onclick={() => (minutesOpen = true)} aria-haspopup="dialog">
       <span class="lbl">{t('minutes.titre')}<small>{t(`minutes.rythme.${minutesNow}`)}</small></span><span class="val">{t('minutes.valeur', { n: minutesNow })}
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span>
     </button>
@@ -228,7 +228,7 @@
   <p class="muted note center">{t('reglages.version', { version: __APP_VERSION__ })}</p>
 </section>
 
-{#if goalOpen}<MinutesSheet current={minutesNow} onclose={() => (goalOpen = false)} />{/if}
+{#if minutesOpen}<MinutesSheet current={minutesNow} onclose={() => (minutesOpen = false)} />{/if}
 {#if langOpen}<LangSheet onpick={(c) => { langOpen = false; switchTarget(c) }} onclose={() => (langOpen = false)} />{/if}
 
 <style>

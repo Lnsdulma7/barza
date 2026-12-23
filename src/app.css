@@ -75,7 +75,8 @@ button { font: inherit; color: inherit; }
 /* Case carrée en relief (planche parcours4, 2026-12-23) : grise au repos, verte une fois cochée, la carte (`.sq-row`) se teinte.
    À poser sur un `<input type="checkbox" class="sq">` ; l'animation (enfoncement, rebond, trait qui se dessine) est coupée
    par les règles « animations réduites » ci-dessous. Le rouge reste réservé au bouton principal. */
-:root { --sq-off: #8c7f72; --sq-off-d: #5f554b; --sq-on: #58b83f; --sq-on-d: #3d8a2a; --sq-card-on: rgba(88, 184, 63, .14); --sq-line-on: #3d7a2a; }
+:root { --sq-off: #8c7f72; --sq-off-d: #5f554b; --sq-on: #58b83f; --sq-on-d: #3d8a2a; --sq-card-on: rgba(88, 184, 63, .14); --sq-line-on: #6fcf55; }
+:root[data-theme="ivoire"], .theme-ivoire { --sq-line-on: #3d7a2a; }
 :root[data-theme="ivoire"], .theme-ivoire { --sq-card-on: #f1faea; }
 .sq {
   appearance: none; -webkit-appearance: none; margin: 0; flex: none; position: relative; cursor: pointer;

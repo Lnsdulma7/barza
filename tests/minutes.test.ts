@@ -54,6 +54,7 @@ describe('réglage et historique', () => {
     expect(MINUTES_CHOICES).toEqual([5, 10, 15, 30])
     expect(minutesFor({ dailyMinutes: [{ from: '2026-12-01', value: 20 }] }, '2026-12-23')).toBe(20)
     expect(minutesFromXpGoal(1200)).toBe(30)
+    expect(minutesFromXpGoal(1000)).toBe(20) // ancien plafond : repli à 20, jamais 30 sans choix
   })
   it('un seul tableau de crans : minutes et XP équivalents restent cohérents', () => {
     expect(LADDER.map((l) => minutesFromXpGoal(l.xp))).toEqual(LADDER.map((l) => l.minutes))
