@@ -339,10 +339,10 @@
         <button class="btn block big-btn" onclick={next}>{t('exercices.continuer')}</button>
       </div>
     {:else if ex.kind !== 'paires'}
+      <button class="btn block big-btn" disabled={!ready} onclick={validate}>{t('exercices.valider')}</button>
       {#if ex.kind === 'ecoute' || ex.kind === 'dictee'}
         <button class="skip" onclick={() => { refused = true; skip(ex!) }}>{t('exercices.nePeuxEcouter')}</button>
       {/if}
-      <button class="btn block big-btn" disabled={!ready} onclick={validate}>{t('exercices.valider')}</button>
     {/if}
   </section>
 {/if}
@@ -366,7 +366,7 @@
   .hole { display: inline-block; min-width: 72px; border-bottom: 2px solid var(--ocre); color: var(--ocre); font-weight: 700; text-align: center; }
   .tr { margin: 0 0 0 60px; }
   .typed::placeholder { color: var(--text-2); }
-  .skip { min-height: 56px; background: transparent; color: var(--text-2); border: 1px solid color-mix(in srgb, var(--text) 40%, transparent); border-radius: 999px; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
+  .skip { display: block; width: 100%; min-height: 48px; margin-top: 4px; background: none; border: 0; padding: 8px 0 0; color: var(--text); font: inherit; font-size: 15px; font-weight: 600; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; cursor: pointer; }
   .typed { width: 100%; min-height: 56px; padding: 12px 16px; background: var(--surface); color: var(--text); border: 1px solid color-mix(in srgb, var(--text) 45%, transparent); border-radius: 20px; font: inherit; font-size: 18px; font-weight: 600; box-sizing: border-box; }
   .typed:focus-visible { outline: 2px solid var(--ocre); outline-offset: 2px; }
   .typed.ok { border-color: var(--juste); }

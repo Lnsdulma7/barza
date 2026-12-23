@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.199.0 — 2026-12-23
+## 0.200.0 — 2026-12-23
 
 Parcours d'entrée et test de niveau.
 
@@ -9,6 +9,10 @@ Parcours d'entrée et test de niveau.
 - Sans voix pour l'écoute, les 10 questions sont prises dans les autres blocs
 - La barre d'étapes du premier lancement ne passe plus de 7 à 2 crans quand on touche « English » : l'anglais suit le même parcours que le roumain
 - « Pourquoi apprends-tu cette langue ? » (évite « le anglais »)
+
+## 0.199.0 — 2026-12-23
+
+- « Je ne peux pas écouter » et « Je ne peux pas parler » : phrase soulignée, sans cadre, placée sous le bouton d’action.
 
 ## 0.198.0 — 2026-12-23
 
