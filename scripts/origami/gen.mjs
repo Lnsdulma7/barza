@@ -7,6 +7,7 @@ import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import vm from 'node:vm'
 import { createHash } from 'node:crypto'
+import { barzaProfil, POSES } from './src/barza/profil.mjs'
 
 const HERE = dirname(fileURLToPath(import.meta.url))
 const ROOT = join(HERE, '..', '..')
@@ -14,6 +15,8 @@ const FILES = ['lib', 'scene', 'scene2', 'scene3', 'persos', 'persos2', 'troupe'
 const ctx = vm.createContext({ console, Math })
 for (const f of FILES) vm.runInContext(readFileSync(join(HERE, 'src', f + '.js'), 'utf8'), ctx, { filename: f + '.js' })
 const O = (expr) => vm.runInContext(expr, ctx)
+// Barza (de profil, contente) posé dans une scène : les fichiers scene*.js l'appellent avec sa place et sa taille.
+ctx.barzaScene = (x, y, taille) => barzaProfil('contente').replace(/^<svg class="[^"]*" /, `<svg x="${x}" y="${y}" width="${taille}" height="${taille}" `)
 
 // Identifiants propres à chaque fichier (tirés de son nom) : plusieurs images sont posées dans la même page.
 function scopeIds(svg, name) {
@@ -55,26 +58,32 @@ const LOTS = {
     }
   },
   barza() {
-    // Classe d'animation de chaque humeur (Cigogne.svelte), comme les anciens dessins.
-    const CLS = { contente: 'x-happy', encourage: 'x-enc', fiere: 'x-proud', hourra: 'x-hourra', surprise: 'x-wow', triste: 'x-sad', endormie: 'x-sleep' }
-    for (const [m, c] of Object.entries(CLS)) {
-      const svg = O(`barza(${JSON.stringify(m)}, 'md')`).replace('<svg ', `<svg class="st ${c}" `)
-      out(`src/assets/cigogne/${m}.svg`, svg, 'barza')
-    }
-    // Monde britannique : même Barza avec le foulard anglais (croix rouge bordée de blanc), 7 humeurs.
-    for (const [m, c] of Object.entries(CLS)) {
-      const svg = O(`barza(${JSON.stringify(m)}, 'gb')`).replace('<svg ', `<svg class="st ${c}" `)
-      out(`src/assets/cigogne/en-${m}.svg`, svg, 'barza')
-    }
-    // Accessoires : calques dans le repère de Barza (viewBox -2 8 80 80), un seul porté à la fois.
+    // Sept humeurs, foulard rouge dans toutes les langues ; la classe d'animation (x-happy…) est posée par barzaProfil.
+    for (const m of Object.keys(POSES)) out(`src/assets/cigogne/${m}.svg`, barzaProfil(m), 'barza')
+    // Accessoires : calques dans le repère de Barza « contente » (viewBox -2 8 80 80), un seul porté à la fois.
     const ids = O('Object.keys(ACC)')
-    let ts = '// Généré par scripts/origami/gen.mjs (ne pas modifier à la main) : accessoires de Barza en origami.\n'
-    ts += "import type { Accessoire } from './accessoires'\n\nexport const CALQUES: Record<Accessoire, string> = {\n"
+    const calques = {}
+    const zones = {}
     for (const a of ids) {
-      const g = O(`(() => { const [ax, ay, sz, r] = ACC_AT[${JSON.stringify(a)}]; return \`<g class="acc" transform="rotate(\${r} \${ax + sz / 2} \${ay + sz / 2})">\${noGrain(wrapO(ACC[${JSON.stringify(a)}](), '0 0 40 40')).replace('<svg ', \`<svg x="\${ax}" y="\${ay}" width="\${sz}" height="\${sz}" \`)}</g>\` })()`)
-      ts += `  ${a}: ${JSON.stringify(scopeIds(g, 'acc:' + a).replace(/>\s+</g, '><'))},\n`
+      const [x, y, taille, angle, ecrase = 1] = O(`ACC_AT[${JSON.stringify(a)}]`)
+      const haut = +(taille * ecrase).toFixed(2)
+      const dessin = O(`noGrain(wrapO((ACC_PROFIL[${JSON.stringify(a)}] || ACC[${JSON.stringify(a)}])(), '0 0 40 40'))`)
+        .replace('<svg ', `<svg x="${x}" y="${y}" width="${taille}" height="${haut}" ${ecrase === 1 ? '' : 'preserveAspectRatio="none" '}`)
+      const g = `<g class="acc" transform="rotate(${angle} ${x + taille / 2} ${y + haut / 2})">${dessin}</g>`
+      calques[a] = scopeIds(g, 'acc:' + a).replace(/>\s+</g, '><')
+      zones[a] = O(`ACC_ZONE[${JSON.stringify(a)}] || 'corps'`)
     }
-    ts += '}\n'
+    const lignes = (o) => Object.entries(o).map(([k, v]) => `  ${k}: ${JSON.stringify(v)},\n`).join('')
+    const ts = `// Généré par scripts/origami/gen.mjs (ne pas modifier à la main) : accessoires de Barza en origami.
+import type { Accessoire } from './accessoires'
+
+/** Partie de Barza que l'accessoire suit : sa tête ou son corps. Une coiffe suit la tête et cache la huppe. */
+export const ZONES: Record<Accessoire, 'coiffe' | 'tete' | 'corps'> = {
+${lignes(zones)}}
+
+export const CALQUES: Record<Accessoire, string> = {
+${lignes(calques)}}
+`
     writeFileSync(join(ROOT, 'src/ui/accessoires-origami.ts'), ts)
     console.log(`accessoires : ${ids.length}, ${(ts.length / 1024).toFixed(0)} Ko`)
   },

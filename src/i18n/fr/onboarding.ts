@@ -67,7 +67,17 @@ export const onboarding = {
   cParti: 'C’est parti !',
 } as const
 
+export const testPause = {
+  titre: 'Test de niveau en pause',
+  detail: 'Question {n} sur {max} · environ {min} min',
+  reprendre: 'Reprendre le test',
+} as const
+
 export const placementTest = {
+  quitterTitre: 'Quitter le test ?',
+  quitterTexte: 'Tes réponses sont gardées. Tu reprendras exactement où tu t’es arrêté.',
+  quitterContinuer: 'Continuer le test',
+  quitterPlusTard: 'Quitter et reprendre plus tard',
   avancementAria: 'Avancement du test',
   quitterAria: 'Quitter le test',
   bloc: '{titre}',
@@ -88,6 +98,12 @@ export const placementTest = {
 } as const
 
 export const placementResult = {
+  titre: 'Ton niveau de départ',
+  estimais: 'Tu estimais {niveau}',
+  mesure: 'Mesuré',
+  jaugesAria: 'Niveau mesuré par compétence',
+  niveaux: { B1: 'Tu te débrouilles dans la plupart des situations du quotidien.', B2: 'Tu t’exprimes avec aisance sur des sujets variés.', C1: 'Tu t’exprimes spontanément, avec nuance, sur des sujets complexes.' },
+  blocs: { vocab: 'Vocabulaire', grammaire: 'Grammaire', verbes: 'Conjugaison', ecoute: 'Écoute' },
   niveauEstime: 'Ton niveau estimé',
   bonnes: { one: '{n} bonne réponse sur {total}', other: '{n} bonnes réponses sur {total}' },
   echelleAria: 'Position sur l’échelle de B1 à C1 : {label}',

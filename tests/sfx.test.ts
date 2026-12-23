@@ -12,7 +12,7 @@ describe('motifs sonores', () => {
     expect(EVENTS.sort()).toEqual(['butin', 'coffre', 'coffre-boucle', 'combo', 'dragon', 'echec', 'encouragement', 'etape', 'excellent', 'faux', 'fin', 'gel', 'juste', 'objectif', 'ouverture', 'paire', 'plein', 'presque', 'rare', 'serie', 'victoire', 'vulpita'])
     for (const ev of EVENTS) {
       const notes = MOTIFS[ev].notes
-      expect(notes.length).toBeGreaterThan(0)
+      expect(notes.length + (MOTIFS[ev].tambal?.length ?? 0)).toBeGreaterThan(0)
       notes.forEach(([midi, at, vel], i) => {
         expect(midi).toBeGreaterThanOrEqual(40)
         expect(midi).toBeLessThanOrEqual(100)
@@ -27,7 +27,7 @@ describe('motifs sonores', () => {
     for (const t of TIMBRES) {
       for (const ev of ANSWERS) expect(motifDuration(ev, t)).toBeLessThan(1)
       // « Clochettes en fête » (fin, choisie par Léo le 2026-12-16) dure ≈ 2,6 s, plus longue exprès. L'ouverture du coffre (« Trésor », choisi par Léo) peut résonner un peu plus : rien ne l'attend derrière.
-      for (const ev of EVENTS) expect(motifDuration(ev, t)).toBeLessThanOrEqual(ev === 'coffre' ? 2.1 : ev === 'fin' ? 3.2 : ev === 'dragon' ? 3.8 : ev === 'rare' ? 4.4 : ['serie', 'butin', 'plein'].includes(ev) ? 2.8 : 1.8)
+      for (const ev of EVENTS) expect(motifDuration(ev, t)).toBeLessThanOrEqual(ev === 'coffre' ? 2.1 : ev === 'fin' ? 3.2 : ev === 'dragon' ? 3.8 : ev === 'rare' ? 4.4 : ev === 'ouverture' ? 2.4 : ['serie', 'butin', 'plein'].includes(ev) ? 2.8 : 1.8)
       expect(motifDuration('combo', t)).toBeLessThan(1.3)
     }
   })

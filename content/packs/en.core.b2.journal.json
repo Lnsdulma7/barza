@@ -1,0 +1,924 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.b2.journal",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Presse et information"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:medias-info",
+      "gram:inversion"
+    ],
+    "reviewedAt": "2026-12-22",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-22",
+        "note": "Création : mots et expressions sur la presse et l'information, 1 leçon (inversion) et 6 exercices. En attente de la relecture indépendante."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-22",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (anglais américain, glosses, exemples, réponses acceptées). À valider par Léo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.medias-info.reporter",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "reporter",
+      "fr": "reporter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "A reporter was waiting outside.",
+          "fr": "Un reporter attendait dehors."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.medias-info.editor",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "editor",
+      "fr": "rédacteur en chef",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The editor rejected the story.",
+          "fr": "Le rédacteur en chef a refusé l'article."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.medias-info.column",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "column",
+      "fr": "chronique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "She writes a weekly column.",
+          "fr": "Elle écrit une chronique hebdomadaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.medias-info.scandal",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "scandal",
+      "fr": "scandale",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The scandal ended his career.",
+          "fr": "Le scandale a mis fin à sa carrière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.medias-info.rumor",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "rumor",
+      "fr": "rumeur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "There is a rumor about a merger.",
+          "fr": "Il y a une rumeur de fusion."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.medias-info.fake-news",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "fake news",
+      "fr": "fausses informations",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Fake news spreads quickly online.",
+          "fr": "Les fausses informations se propagent vite en ligne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.medias-info.bias",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "bias",
+      "fr": "parti pris",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The report shows a clear bias.",
+          "fr": "Le rapport montre un parti pris évident."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.medias-info.censorship",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "censorship",
+      "fr": "censure",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Censorship limits free speech.",
+          "fr": "La censure limite la liberté d'expression."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.medias-info.audience",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "audience",
+      "fr": "public (d'un média)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The show has a huge audience.",
+          "fr": "L'émission a un public énorme."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.medias-info.subscriber",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "subscriber",
+      "fr": "abonné",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The magazine has ten thousand subscribers.",
+          "fr": "Le magazine compte dix mille abonnés."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.medias-info.coverage",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "coverage",
+      "fr": "couverture (médiatique)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The coverage of the election was excellent.",
+          "fr": "La couverture médiatique de l'élection était excellente."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.medias-info.publish",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "publish",
+      "fr": "publier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "The newspaper published the photos.",
+          "fr": "Le journal a publié les photos."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.medias-info.report",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "report",
+      "fr": "rapporter, relater",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Several media reported the accident.",
+          "fr": "Plusieurs médias ont rapporté l'accident."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.medias-info.announce",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "announce",
+      "fr": "annoncer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "The company announced its results.",
+          "fr": "L'entreprise a annoncé ses résultats."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.medias-info.reveal",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "reveal",
+      "fr": "révéler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "The investigation revealed the truth.",
+          "fr": "L'enquête a révélé la vérité."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.medias-info.investigate",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "investigate",
+      "fr": "enquêter sur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Reporters investigated the case for months.",
+          "fr": "Des reporters ont enquêté sur l'affaire pendant des mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.medias-info.spread",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "spread",
+      "fr": "se propager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "spread",
+        "pp": "spread"
+      },
+      "examples": [
+        {
+          "text": "The news spread quickly.",
+          "fr": "La nouvelle s'est propagée rapidement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.medias-info.mislead",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "mislead",
+      "fr": "induire en erreur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "misled",
+        "pp": "misled"
+      },
+      "examples": [
+        {
+          "text": "The ad misleads customers.",
+          "fr": "La publicité induit les clients en erreur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.medias-info.exaggerate",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "exaggerate",
+      "fr": "exagérer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Don't exaggerate the problem.",
+          "fr": "N'exagère pas le problème."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.medias-info.breaking",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "breaking",
+      "fr": "de dernière minute",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "This is breaking news.",
+          "fr": "C'est une information de dernière minute."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.medias-info.misleading",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "misleading",
+      "fr": "trompeur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The headline is misleading.",
+          "fr": "Le titre est trompeur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.medias-info.viral",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "viral",
+      "fr": "viral",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The video went viral overnight.",
+          "fr": "La vidéo est devenue virale en une nuit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.medias-info.anonymous",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "anonymous",
+      "fr": "anonyme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "An anonymous source gave the information.",
+          "fr": "Une source anonyme a donné l'information."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.medias-info.sensational",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "sensational",
+      "fr": "à sensation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The tabloid prefers sensational stories.",
+          "fr": "Le tabloïd préfère les histoires à sensation."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.medias-info.its-all-over-the-news",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "It's all over the news.",
+      "fr": "On ne parle que de ça aux informations.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "It's all over the news. Did you see it?",
+          "fr": "On ne parle que de ça aux informations. Tu as vu ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.medias-info.dont-believe-everything-you",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "Don't believe everything you read.",
+      "fr": "Ne crois pas tout ce que tu lis.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Be careful. Don't believe everything you read online.",
+          "fr": "Fais attention. Ne crois pas tout ce que tu lis en ligne."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.medias-info.according-to-the-report",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "According to the report,",
+      "fr": "D'après le rapport,",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "According to the report, sales fell by ten percent.",
+          "fr": "D'après le rapport, les ventes ont baissé de dix pour cent."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.medias-info.its-making-headlines",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "It's making headlines.",
+      "fr": "Ça fait la une.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "The story is making headlines everywhere.",
+          "fr": "L'histoire fait la une partout."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.medias-info.i-saw-it-on-the-news",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "I saw it on the news.",
+      "fr": "Je l'ai vu aux informations.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I saw it on the news last night.",
+          "fr": "Je l'ai vu aux informations hier soir."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.medias-info.lets-read-between-the-lines",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "Let's read between the lines.",
+      "fr": "Lisons entre les lignes.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Let's read between the lines of his statement.",
+          "fr": "Lisons entre les lignes de sa déclaration."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.medias-info.its-off-the-record",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "It's off the record.",
+      "fr": "C'est off (à ne pas publier).",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "What I'm telling you is off the record.",
+          "fr": "Ce que je te dis est off : ce n'est pas pour publication."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.medias-info.i-take-it-with-a-grain-of-sa",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "I take it with a grain of salt.",
+      "fr": "Je prends ça avec des pincettes.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I take rumors with a grain of salt.",
+          "fr": "Je prends les rumeurs avec des pincettes."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.medias-info.rumor-has-it-that",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "Rumor has it that …",
+      "fr": "La rumeur dit que …",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Rumor has it that he is leaving.",
+          "fr": "La rumeur dit qu'il part."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.medias-info.rarely-have-i-seen-such-a-cr",
+      "level": "B2",
+      "tags": [
+        "theme:medias-info"
+      ],
+      "text": "Rarely have I seen such a crowd.",
+      "fr": "Rarement ai-je vu une telle foule.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Rarely have I seen such a crowd at a protest.",
+          "fr": "Rarement ai-je vu une telle foule lors d'une manifestation."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.en.inversion",
+      "level": "B2",
+      "tags": [
+        "gram:inversion"
+      ],
+      "fr": "L'inversion après un adverbe négatif",
+      "title": {
+        "fr": "L'inversion après un adverbe négatif"
+      },
+      "teaser": "Never have I seen such a mess.",
+      "body": {
+        "fr": "- **Never have I seen such a mess** : jamais je n'ai vu un tel désordre.\n- **Rarely does he give interviews** : il donne rarement des interviews.\n- **Not only did she lie…** : non seulement elle a menti…"
+      },
+      "idea": {
+        "fr": "Pour insister, on peut commencer la phrase par un adverbe négatif (**never**, **rarely**, **hardly**, **not only**, **only then**). On **inverse** alors l'auxiliaire et le sujet, comme dans une question : *Never have I seen…*, *Rarely does he give…*. S'il n'y a pas d'auxiliaire, on ajoute **do/does/did**. Cette forme est surtout **écrite ou soutenue**."
+      },
+      "examples": [
+        {
+          "text": "Never have I seen such a mess.",
+          "fr": "Jamais je n'ai vu un tel désordre."
+        },
+        {
+          "text": "Rarely does he give interviews.",
+          "fr": "Il donne rarement des interviews."
+        },
+        {
+          "text": "Not only did she lie, but she also hid the truth.",
+          "fr": "Non seulement elle a menti, mais elle a aussi caché la vérité."
+        },
+        {
+          "text": "No sooner had we left than it started to rain.",
+          "fr": "À peine étions-nous partis qu'il s'est mis à pleuvoir."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *Never I have seen* : après l'adverbe négatif, l'auxiliaire passe **avant** le sujet. Et pour « à peine … que », dis **hardly … when** ou **no sooner … than**."
+      },
+      "exercises": [
+        "ex.en.invers-01",
+        "ex.en.invers-02",
+        "ex.en.invers-03",
+        "ex.en.invers-04",
+        "ex.en.invers-05",
+        "ex.en.invers-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.invers-01",
+      "level": "B2",
+      "tags": [
+        "gram:inversion"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « have » ou « did »."
+      },
+      "prompt": "Never {{have}} I seen such a mess.",
+      "fr": "Jamais je n'ai vu un tel désordre.",
+      "accept": {
+        "1": [
+          "have"
+        ]
+      },
+      "explain": {
+        "fr": "Après « Never » en début de phrase, on inverse : « have » + sujet."
+      },
+      "see": [
+        "gram.en.inversion"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.invers-02",
+      "level": "B2",
+      "tags": [
+        "gram:inversion"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « does » ou « is »."
+      },
+      "prompt": "Rarely {{does}} he give interviews.",
+      "fr": "Il donne rarement des interviews.",
+      "accept": {
+        "1": [
+          "does"
+        ]
+      },
+      "explain": {
+        "fr": "Après « Rarely » en début de phrase, on inverse : « does » + sujet."
+      },
+      "see": [
+        "gram.en.inversion"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.invers-03",
+      "level": "B2",
+      "tags": [
+        "gram:inversion"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « did » ou « was »."
+      },
+      "prompt": "Not only {{did}} she lie, but she also hid the truth.",
+      "fr": "Non seulement elle a menti, mais elle a aussi caché la vérité.",
+      "accept": {
+        "1": [
+          "did"
+        ]
+      },
+      "explain": {
+        "fr": "Après « Not only » en début de phrase, on inverse : « did » + sujet."
+      },
+      "see": [
+        "gram.en.inversion"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.invers-04",
+      "level": "B2",
+      "tags": [
+        "gram:inversion"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « did » ou « have »."
+      },
+      "prompt": "Only then {{did}} we understand the problem.",
+      "fr": "Ce n'est qu'alors que nous avons compris le problème.",
+      "accept": {
+        "1": [
+          "did"
+        ]
+      },
+      "explain": {
+        "fr": "Après « Only then » en début de phrase, on inverse : « did » + sujet."
+      },
+      "see": [
+        "gram.en.inversion"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.invers-05",
+      "level": "B2",
+      "tags": [
+        "gram:inversion"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « when » ou « than »."
+      },
+      "prompt": "Hardly had he arrived {{when}} the phone rang.",
+      "fr": "À peine était-il arrivé que le téléphone a sonné.",
+      "accept": {
+        "1": [
+          "when"
+        ]
+      },
+      "explain": {
+        "fr": "« Hardly had … when » : à peine … que."
+      },
+      "see": [
+        "gram.en.inversion"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.invers-06",
+      "level": "B2",
+      "tags": [
+        "gram:inversion"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « when » ou « than »."
+      },
+      "prompt": "No sooner had we left {{than}} it started to rain.",
+      "fr": "À peine étions-nous partis qu'il s'est mis à pleuvoir.",
+      "accept": {
+        "1": [
+          "than"
+        ]
+      },
+      "explain": {
+        "fr": "« No sooner had … than » : à peine … que."
+      },
+      "see": [
+        "gram.en.inversion"
+      ]
+    }
+  ]
+}

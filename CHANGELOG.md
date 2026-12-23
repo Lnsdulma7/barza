@@ -1,12 +1,68 @@
 # Changelog
 
-## 0.169.0 — 2026-12-23
+## 0.178.0 — 2026-12-23
 
 Un nouveau Barza au coin du feu, dans toutes les saisons.
 
 - Le feu de l'accueil a maintenant une scène pour chaque saison et chaque moment : aube, jour, crépuscule et nuit, soit 16 scènes : 9 nouvelles et 7 refaites (avant, seul l'hiver suivait l'heure). Barza est assis contre le noyer, les pattes vers le feu, vu de trois quarts face. Sa tête reste ronde mais en grands pans de papier, sans l'effet « balle de golf », et la lueur du feu se pose sur lui
 - Nouvelle boucle de 12 secondes : il lève une patte vers le feu, reçoit de la neige, une fleur ou une feuille sur la huppe, s'ébroue, tend les ailes quand le feu monte, puis se laisse aller contre le tronc
 - La zone tactile de Barza suit sa nouvelle place ; avec les animations réduites, la scène reste sur sa pose calme
+
+## 0.177.0 — 2026-12-23
+
+Anglais B2, lot 3 : 4 packs (presse, santé et mode de vie, droit, arts ; ≈ 117 mots et expressions hors doublons).
+
+- Leçons : inversion après adverbe négatif, futur antérieur et continu, conditionnels mixtes, phrases de mise en valeur ; 24 exercices
+- Contrôles : check:content, aller-retour de traduction à l'aveugle, relecture indépendante (non native) par pack, corrections appliquées
+- Les mots déjà présents dans un pack précédent ne sont pas répétés
+
+## 0.176.0 — 2026-12-23
+
+Barza de profil redessinée en volume, comme dans les scènes du feu.
+
+- **Barza** : les 7 humeurs viennent maintenant d'un modèle en volume (tête et corps en grands pans bombés, foulard plissé, aile en coque, une patte levée). Foulard rouge dans toutes les postures et toutes les langues : le foulard anglais disparaît
+- **Partout où elle est de profil** : sessions, profil, vestiaire, pages plein écran, fêtes, carte postale, page « De retour au nid ». Les 19 accessoires sont recalés ; les coiffes cachent la huppe, les lunettes sont dessinées de profil. Barza cligne des yeux, et son aile bat depuis l'épaule quand elle fête
+- **Ouverture de l'app « Le pli »** (choisie le 2026-12-19) : une feuille se plie en quatre, devient Barza dans une salve de confettis, puis le salut du moment et sa traduction ; froissements de papier, țambal et clochettes. Elle remplace « Point de croix »
+- **Icônes** : Barza découpée dans du papier crème sur un fond rouge plié (PWA, Android, iOS, pastille de notification). Nouveaux noms de fichiers, pour que le téléphone voie le changement
+
+## 0.175.0 — 2026-12-23
+
+Anglais B2, lot 2 : 4 packs (≈ 170 mots et expressions nouveaux, hors doublons des packs précédents).
+
+- **Études supérieures** (verbe + -ing ou to), **Personnalité et sentiments** (wish, if only), **Vie urbaine et logement** (have/get something done), **Écrire un texte structuré** (although, despite, whereas) : 4 leçons, 24 exercices
+- Contrôles : check:content, check:frequence, aller-retour de traduction à l'aveugle, relecture indépendante (non native) par pack, corrections appliquées (anglais américain : Sincerely, To Whom It May Concern, just like her)
+- Les mots déjà présents dans un pack précédent ne sont pas répétés
+
+## 0.174.0 — 2026-12-23
+
+Quitter le test de niveau et le reprendre plus tard (parcours d'entrée, écrans 11 et 16).
+
+- La croix du test ouvre « Quitter le test ? » : « Continuer le test » ou « Quitter et reprendre plus tard » ; les réponses sont gardées (`profile.testEnPause`) et le test reprend à la première question sans réponse
+- Accueil : carte « Test de niveau en pause · Question n sur 12 · environ 3 min » avec « Reprendre le test », jusqu'à la fin du test
+- Un test déjà avancé au-delà du cœur garde son score à la sortie (comportement inchangé)
+
+## 0.172.0 — 2026-12-23
+
+L'école des cigognes redessinée, avec le Barza de la nouvelle scène du feu.
+
+- **Scène de l'école** (printemps, en journée) : Barza, les trois élèves, le maître, la forêt et le papillon sont refaits en papier plié plus fin
+- Le papillon se pose maintenant sur une marguerite ; Barza tourne la tête en douceur pour le regarder, puis revient au tableau. Le maître ne bouge que son bâton
+- Poids des images équivalent à avant ; pose fixe si les animations sont réduites
+
+## 0.171.0 — 2026-12-23
+
+Série validée juste après le test d'entrée.
+
+- À la fin du premier test d'un nouvel apprenant, on crédite l'équivalent en temps actif de la moitié du temps prévu aujourd'hui (`profile.creditTest`, écrit une fois) : la série du jour est validée et la page de série s'ouvre ensuite, sans rien annoncer comme cadeau
+- Le crédit s'ajoute au temps actif du jour (`activeSecondsPerDay`) ; l'historique, les cartes et les séries existantes ne sont pas touchés ; rien pour un apprenant qui a déjà de la progression
+
+## 0.170.0 — 2026-12-23
+
+Écran « Ton niveau de départ » refait (parcours d'entrée, écran 13).
+
+- Le résultat du test affiche le niveau en grand, sa description, la case « Tu estimais … / Mesuré … » (d'après le niveau ressenti) et une jauge « jaune feu » par compétence mesurée (vocabulaire, grammaire, conjugaison, écoute)
+- `PlacementResult.blocs` : niveau mesuré par bloc (mêmes seuils que le niveau global, « A2 » sous le plancher B1 du test) ; champ facultatif, aucun résultat déjà enregistré n'est touché
+- Écrit et oral ne sont pas affichés : le test ne les mesure pas
 
 ## 0.168.0 — 2026-12-23
 

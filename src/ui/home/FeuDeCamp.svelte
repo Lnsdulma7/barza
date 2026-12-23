@@ -1,6 +1,6 @@
 <script lang="ts">
   // Accueil : scènes de Barza en rotation (v0.66, demande de Léo du 2026-12-21) : feu, Barza assis contre le noyer (calques
-  // WebP rendus depuis la maquette 3D + astre SVG, boucle CSS de 12 s, refaite en v0.169, une par saison et par moment), champ de lavandes l'été, chasse des cigognes au crépuscule et école des cigognes au printemps (même technique), étang gelé, étang sous la pluie, plage,
+  // WebP rendus depuis la maquette 3D + astre SVG, boucle CSS de 12 s, refaite en v0.178, une par saison et par moment), champ de lavandes l'été, chasse des cigognes au crépuscule et école des cigognes au printemps (même technique), étang gelé, étang sous la pluie, plage,
   // étang d’automne (SVG à facettes).
   // bulle de dialogue sobre dessous, puis jauge d'XP « fine et lumineuse » (corail, ocre doré à l'objectif).
   import { t } from '../../i18n'
@@ -67,7 +67,7 @@
     'etang-automne': [12, 0, 28, 38],
     lavandes: [40, 41, 18, 31],
     chasse: [40, 54, 14, 42],
-    ecole: [2, 44, 28, 56],
+    ecole: [1, 42, 25, 53],
   }
 
   let choix = $state(choisir())
@@ -130,7 +130,7 @@
     } catch { /* stockage indisponible : pas d'annonce */ }
   })
 
-  // Accessoires du Vestiaire : pas encore dessinés pour cette Barza en trois-quarts (calques images, pas de repère <!--ACC-->).
+  // Accessoires du Vestiaire : pas encore dessinés pour cette Barza en trois-quarts (calques images, pas de repère <!--ACC-TETE--> et <!--ACC-CORPS-->).
   let html = $derived(svg)
 
   // Toucher Barza : elle saute, claque du bec (cri) et répond dans la bulle quelques secondes.

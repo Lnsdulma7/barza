@@ -13,10 +13,11 @@
   import vulpita from '../../assets/minijeu/vulpita-contente.svg'
   import { romanianVoices, speakTarget } from '../speech'
   import { db } from '../../db/db'
+  import { patchProfile } from '../../db/onboarding'
 
   // `startLevel` et `raisons` viennent du niveau ressenti et des raisons d'apprendre : ils règlent l'ordre et le choix des questions,
   // jamais leur nombre ni la règle d'arrêt (engine/placement.ts).
-  let { onDone, startLevel = 'B1', raisons = [] }: { onDone: (r: PlacementResult | null) => void; startLevel?: Level; raisons?: Raison[] } = $props()
+  let { onDone, startLevel = 'B1', raisons = [], reprise }: { onDone: (r: PlacementResult | null) => void; startLevel?: Level; raisons?: Raison[]; reprise?: Record<string, Outcome> } = $props()
   /** Écran d'entrée du test (planche parcours4, écran 8). */
   let entre = $state(false)
 
@@ -33,7 +34,7 @@
 
   let b = $state(0)
   let q = $state(0)
-  let answers = $state<Record<string, Outcome>>({})
+  let answers = $state<Record<string, Outcome>>({ ...reprise })
   let selected = $state<string | null>(null)
   /** Bloc audio passé faute de voix roumaine : écran d'explication. */
   let skippedAudio = $state(false)
@@ -52,6 +53,16 @@
   /** Découpe `**mot**` pour mettre le mot ciblé en valeur. */
   function parts(s: string) {
     return s.split(/\*\*(.+?)\*\*/g).map((t, i) => ({ t, strong: i % 2 === 1 }))
+  }
+
+  // Reprise d'un test en pause : on se place sur la première question du cœur sans réponse.
+  if (reprise) {
+    const bi = core.blocks.findIndex((bl) => bl.questions.some((qn) => answers[qn.id] === undefined))
+    if (bi >= 0) {
+      b = bi
+      q = core.blocks[bi].questions.findIndex((qn) => answers[qn.id] === undefined)
+      entre = true
+    }
   }
 
   async function enterBlock(i: number) {
@@ -107,10 +118,30 @@
 
   /** Quitter en pleine suite (cœur déjà complet) garde le score au lieu de tout jeter ; avant la fin du cœur, le résultat ne serait pas fiable. */
   function quit() {
-    onDone(coreComplete() ? scorePlacement(full, answers) : null)
+    if (coreComplete()) return onDone(scorePlacement(full, answers))
+    quitter = true
+  }
+  /** Écran « Quitter le test ? » (planche parcours4, écran 11) : les réponses sont gardées, on reprend où on s'est arrêté. */
+  let quitter = $state(false)
+  async function reprendrePlusTard() {
+    if (Object.keys(answers).length) await patchProfile({ testEnPause: $state.snapshot(answers) })
+    onDone(null)
   }
 </script>
 
+{#if quitter}
+  <div class="ob">
+    <div class="entree">
+      <img src={vulpita} alt="" width="170" />
+      <h1>{t('placementTest.quitterTitre')}</h1>
+      <p class="muted transition-txt">{t('placementTest.quitterTexte')}</p>
+    </div>
+    <div class="ob-cta">
+      <button class="btn block" onclick={() => (quitter = false)}>{t('placementTest.quitterContinuer')}</button>
+      <button class="btn block secondary" onclick={reprendrePlusTard}>{t('placementTest.quitterPlusTard')}</button>
+    </div>
+  </div>
+{:else}
 <div class="ob">
   <div class="top">
     <button class="x" aria-label={t('placementTest.quitterAria')} onclick={quit}>
@@ -176,6 +207,7 @@
     </div>
   {/if}
 </div>
+{/if}
 
 <style>
   .top { display: flex; align-items: center; gap: 14px; }

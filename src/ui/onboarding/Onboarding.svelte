@@ -17,7 +17,8 @@
   import { onboarding } from './state.svelte'
   import { go } from '../router.svelte'
   import { db, DEFAULT_PROFILE, requestPersistence } from '../../db/db'
-  import { finishOnboarding, hasProgress, patchProfile, saveDailyMinutes, savePlacement } from '../../db/onboarding'
+  import { finishOnboarding, hasProgress, patchProfile, saveDailyMinutes, savePlacement, crediterTestEntree } from '../../db/onboarding'
+  import { celeb } from '../celebration/host.svelte'
   import { startLevelFromRessenti, type PlacementResult as Result, type Ressenti as RessentiNiveau } from '../../engine/placement'
   import { raisonsDuTest, type RaisonChoix } from '../../engine/parcours'
   import { DEFAULT_MINUTES, minutesFor, type Minutes } from '../../engine/minutes'
@@ -48,6 +49,7 @@
   let pret = $state(!testOnly)
   /** Y a-t-il déjà de la progression ? Alors le rythme choisi ne change rien au jour en cours (il s'applique dès demain). */
   let dejaProgresse = $state(false)
+  let reprise = $state<Record<string, import('../../engine/placement').Outcome> | undefined>(undefined)
 
   onMount(async () => {
     const [profile, progress] = await Promise.all([db.profile.get('me'), hasProgress()])
@@ -55,6 +57,7 @@
     if (progress && profile) minutes = minutesFor({ ...DEFAULT_PROFILE, ...profile }, dayKey(new Date()))
     if (profile?.ressenti) ressenti = profile.ressenti
     if (profile?.raisons) raisons = profile.raisons
+    if (profile?.testEnPause) reprise = profile.testEnPause
     pret = true
   })
 
@@ -86,6 +89,7 @@
     if (!r) return testOnly ? close() : void terminer()
     result = r
     await savePlacement(r)
+    await patchProfile({ testEnPause: undefined })
     etape = 'resultat'
   }
 
@@ -93,6 +97,8 @@
   async function terminer() {
     if (testOnly) return close()
     await finishOnboarding()
+    // Premier test d'un nouvel apprenant : la série du jour est validée, on montre la page de série juste après.
+    if (result && !dejaProgresse && (await crediterTestEntree())) celeb.page = { serie: true, objectif: false, before: 0 }
     // Stockage durable demandé sans bruit : la sauvegarde exportée reste dans Profil > Réglages.
     requestPersistence().catch(() => undefined)
     if (chosenTarget !== getTargetLang()) return changeTargetLang(chosenTarget)
@@ -108,9 +114,9 @@
 {#if !pret}
   <div class="ob"></div>
 {:else if etape === 'test'}
-  <PlacementTest onDone={testFini} startLevel={ressenti ? startLevelFromRessenti(ressenti) : 'B1'} raisons={raisonsDuTest(raisons)} />
+  <PlacementTest onDone={testFini} {reprise} startLevel={ressenti ? startLevelFromRessenti(ressenti) : 'B1'} raisons={raisonsDuTest(raisons)} />
 {:else if etape === 'resultat' && result}
-  <PlacementResult {result} dots={null} onNext={terminer} onSkip={terminer} />
+  <PlacementResult {result} {ressenti} onNext={terminer} />
 {:else if etape === 'ressenti'}
   <Ressenti etape={index + 1} total={ORDER.length} bind:valeur={ressenti} {langue} onretour={retour} onsuite={validerRessenti} />
 {:else if etape === 'raisons'}
