@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.184.0 — 2026-12-23
+## 0.185.0 — 2026-12-23
 
 Barza encourage : une nouvelle scène aux trois quarts d'une session (demande de Léo), au niveau de la scène d'intro.
 
@@ -10,6 +10,15 @@ Barza encourage : une nouvelle scène aux trois quarts d'une session (demande de
 - Deux sons générés en code : la culbute, puis les petits pas quand il détale. « Claque et élan » reste, calé sur la bulle
 - Images gardées hors connexion. Animations réduites : Barza est déjà là, l'aile levée, avec sa bulle
 - Le lecteur d'images et la bulle de l'intro sont partagés entre les deux scènes (`src/ui/film/`)
+
+## 0.184.0 — 2026-12-23
+
+Test de niveau en anglais (A1 à B2) dans le parcours d'entrée.
+
+- Nouveau test `test-positionnement.en.json` : 36 questions (vocabulaire, grammaire, expressions), 3 par niveau et par bloc ; même règle adaptative (12 questions, la suite seulement sur un profil au-dessus du plancher)
+- Le moteur (`placement.ts`) accepte A1 à C1 : le test roumain (B1 à C1) donne les mêmes niveaux, paliers et jauges qu'avant (tests inchangés)
+- Parcours d'entrée en anglais : langue, rythme, puis test, puis résultat ; niveau ressenti anglais A1 à B2
+- Limites : un seul `profile.placement` pour toutes les langues ; pas de bloc d'écoute en anglais ; relecture indépendante du test faite (non native)
 
 ## 0.183.0 — 2026-12-23
 
