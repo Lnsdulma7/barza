@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { getTargetLang } from '../../engine/langs'
   import { t } from '../../i18n'
   import SonIcone from '../SonIcone.svelte'
   // D1 · D2 · Dialogue de défi (v0.17) : 3 bulles très courtes entre le boss et Barza, avant chaque combat.
@@ -19,13 +20,13 @@
     <div class="halo" aria-hidden="true"></div>
     <img class="px bob" src={bossSprite(bossId, 'defi')} alt={name} width={sup ? 170 : 150} height={sup ? 182 : 161} />
   </div>
-  <h1 lang="ro">{name}</h1>
+  <h1 lang={getTargetLang()}>{name}</h1>
   <div class="frise" aria-hidden="true"></div>
   <div class="talk">
     {#each bubbles as b, i (i)}
       <div class="bub {b.who}" style:animation-delay="{i * 0.45}s">
         <span class="who">{b.who === 'boss' ? name : 'Barza'}</span>
-        <span lang="ro" class="ro">{b.ro}</span>
+        <span lang={getTargetLang()} class="ro">{b.ro}</span>
         <span class="fr">{b.fr}</span>
         <button class="ear" aria-label={t('defiDialogue.ecouter')} onclick={() => speakTarget(b.ro)}>
           <SonIcone size={16} />

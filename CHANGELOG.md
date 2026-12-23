@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.200.0 — 2026-12-23
+
+Boss de grammaire anglais jouables : les 8 boss d'Apprendre de la route anglaise (Kelpie, Afanc, Brownie, Knocker, Selkie, Green Man, Boggart, Grendel) ne sont plus « bientôt ».
+
+- Chaque boss tire ses questions des leçons d'anglais les plus proches de sa notion (3 leçons au plus), avec ses répliques d'intro et de victoire en anglais ; mêmes écrans, écus et vies que les boss roumains
+- Les boss comptent dans le chemin de la route, les coffres et les trophées comme ceux du roumain
+- Test `tests/boss-en.test.ts` ; `lang` des écrans de boss suit la langue apprise
+
 ## 0.199.0 — 2026-12-23
 
 - « Je ne peux pas écouter » et « Je ne peux pas parler » : phrase soulignée, sans cadre, placée sous le bouton d’action.
