@@ -87,6 +87,12 @@ export const placementTest = {
 }
 
 export const placementResult = {
+  titre: 'Your starting level',
+  estimais: 'You estimated {niveau}',
+  mesure: 'Measured',
+  jaugesAria: 'Level measured by skill',
+  niveaux: { B1: 'You can handle most everyday situations.', B2: 'You express yourself with ease on a range of topics.', C1: 'You express yourself spontaneously and with nuance on complex topics.' },
+  blocs: { vocab: 'Vocabulary', grammaire: 'Grammar', verbes: 'Verbs', ecoute: 'Listening' },
   niveauEstime: 'Your estimated level',
   bonnes: { one: '{n} correct answer out of {total}', other: '{n} correct answers out of {total}' },
   echelleAria: 'Position on the B1 to C1 scale: {label}',

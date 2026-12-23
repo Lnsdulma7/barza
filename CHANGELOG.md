@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.169.0 — 2026-12-23
+## 0.171.0 — 2026-12-23
 
 Barza de profil redessinée en volume, comme dans les scènes du feu.
 
@@ -8,6 +8,14 @@ Barza de profil redessinée en volume, comme dans les scènes du feu.
 - **Partout où elle est de profil** : sessions, profil, vestiaire, pages plein écran, fêtes, carte postale, page « De retour au nid ». Les 19 accessoires sont recalés ; les coiffes cachent la huppe, les lunettes sont dessinées de profil. Barza cligne des yeux, et son aile bat depuis l'épaule quand elle fête
 - **Ouverture de l'app « Le pli »** (choisie le 2026-12-19) : une feuille se plie en quatre, devient Barza dans une salve de confettis, puis le salut du moment et sa traduction ; froissements de papier, țambal et clochettes. Elle remplace « Point de croix »
 - **Icônes** : Barza découpée dans du papier crème sur un fond rouge plié (PWA, Android, iOS, pastille de notification). Nouveaux noms de fichiers, pour que le téléphone voie le changement
+
+## 0.170.0 — 2026-12-23
+
+Écran « Ton niveau de départ » refait (parcours d'entrée, écran 13).
+
+- Le résultat du test affiche le niveau en grand, sa description, la case « Tu estimais … / Mesuré … » (d'après le niveau ressenti) et une jauge « jaune feu » par compétence mesurée (vocabulaire, grammaire, conjugaison, écoute)
+- `PlacementResult.blocs` : niveau mesuré par bloc (mêmes seuils que le niveau global, « A2 » sous le plancher B1 du test) ; champ facultatif, aucun résultat déjà enregistré n'est touché
+- Écrit et oral ne sont pas affichés : le test ne les mesure pas
 
 ## 0.168.0 — 2026-12-23
 
