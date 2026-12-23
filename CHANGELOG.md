@@ -1,12 +1,20 @@
 # Changelog
 
-## 0.166.0 — 2026-12-23
+## 0.167.0 — 2026-12-23
 
 L'école des cigognes redessinée, avec le Barza de la nouvelle scène du feu.
 
 - **Scène de l'école** (printemps, en journée) : Barza, les trois élèves, le maître, la forêt et le papillon sont refaits en papier plié plus fin
 - Le papillon se pose maintenant sur une marguerite ; Barza tourne la tête en douceur pour le regarder, puis revient au tableau. Le maître ne bouge que son bâton
 - Poids des images équivalent à avant ; pose fixe si les animations sont réduites
+
+## 0.166.0 — 2026-12-23
+
+Anglais : premiers packs B2.
+
+- **Société et vie publique** (discours rapporté), **Sciences et technologie** (troisième conditionnel), **Entreprise et économie** (propositions relatives) et **Débattre et argumenter** (modaux au passé) : 1 leçon et 6 exercices chacun, mots déjà présents dans un pack précédent retirés
+- Relecture indépendante et aller-retour de traduction faits pour chaque pack, corrections appliquées (réponses alternatives acceptées dans les exercices)
+- L'anglais compte 33 packs : environ 1 440 mots et expressions différents
 
 ## 0.165.0 — 2026-12-23
 
