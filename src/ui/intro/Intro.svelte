@@ -2,6 +2,7 @@
   // Scène d'intro du premier lancement (demande de Léo, 2026-12-23), juste avant le choix de la langue : Barza tombe sur
   // les fesses, a mal, nous voit, puis se présente en quatre bulles. Toucher l'écran passe à la bulle suivante.
   // Animations réduites : Barza est déjà assis, seules les bulles se suivent. Images illisibles : on passe à la suite.
+  // Sons : un bruitage par plan et une mélodie d'accueil (sons.ts), selon l'interrupteur « Sons ».
   import { onMount } from 'svelte'
   import { fade } from 'svelte/transition'
   import { t } from '../../i18n'
@@ -13,6 +14,8 @@
   import { bulleOuverte, bulleSuivante, derouler, hauteurA, imageA, imageFixe, type Bulles } from './deroule'
   import { bribes, eclairs, effets, etoiles, PIQUANTS } from './dessins'
   import { chargerImages, SEGMENTS } from './images'
+  import { Orchestre } from './orchestre'
+  import { composer } from './sons'
   import { marquerIntroVue } from './vue'
 
   let { onfin }: { onfin: () => void } = $props()
@@ -28,6 +31,7 @@
   const enLignes = (texte: string) => texte.replaceAll('. ', '.\n')
   const deroule = derouler(SEGMENTS, textes)
   const fixe = reducedMotion()
+  const orchestre = new Orchestre(composer(deroule))
 
   /** L'horloge de la scène, en secondes ; `null` tant que les images ne sont pas prêtes. */
   let horloge = $state<number | null>(null)
@@ -84,7 +88,9 @@
   function suite() {
     if (horloge === null || horloge < deroule.choc) return
     const debut = bulleSuivante(deroule, horloge)
-    if (debut !== undefined) horloge = debut
+    if (debut === undefined) return
+    horloge = debut
+    orchestre.avancer(debut, true)
   }
   function touche(e: KeyboardEvent) {
     if (e.repeat || (e.key !== 'Enter' && e.key !== ' ')) return
@@ -128,11 +134,13 @@
 
       let avant = performance.now()
       horloge = debut
+      orchestre.avancer(debut, true)
       const tic = (maintenant: number) => {
         // Pas plus de 0,1 s à la fois : au retour d'une autre appli, la scène reprend où elle en était.
         horloge = (horloge ?? debut) + Math.min(0.1, (maintenant - avant) / 1000)
         avant = maintenant
         dessiner(horloge)
+        orchestre.avancer(horloge)
         trame = requestAnimationFrame(tic)
       }
       trame = requestAnimationFrame(tic)
@@ -148,6 +156,7 @@
       clearTimeout(limite)
       annuler.abort()
       cancelAnimationFrame(trame)
+      orchestre.fermer()
       pellicule?.fermer()
       if (ombre) URL.revokeObjectURL(ombre)
     }

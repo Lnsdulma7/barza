@@ -1,12 +1,21 @@
 # Changelog
 
-## 0.188.0 — 2026-12-23
+## 0.190.0 — 2026-12-23
 
 Barza encourage : plus de bruitages (demande de Léo).
 
 - L'air qu'il déplace en roulant et un petit « ouille » à l'atterrissage, un « pop » quand sa bulle s'ouvre, un « boing » quand il bondit, un « fiou » quand il file
 - Le volume de la culbute et de la course est relevé, au niveau de « Claque et élan »
 - Toujours des sons générés en code ; l'interrupteur « Sons » les coupe tous, et fermer la page aussi (sauf « Claque et élan », très court, comme avant)
+
+## 0.189.0 — 2026-12-23
+
+Sons de la scène d'intro (demande de Léo).
+
+- **Un bruitage discret par plan** : sifflement de la chute, coups sourds du choc et des deux rebonds, deux claquements de bec pour la douleur, deux notes qui montent pour la surprise, léger froissement à chaque bulle
+- **Une mélodie d'accueil** en ré majeur, comme l'ouverture : elle commence à « Salut, moi c'est Barza ! », passe en mineur pour le frère égaré, marche tranquillement pendant l'explication et revient en fête pour « On s'entraîne ensemble ? ». Chaque phrase suit la durée de sa bulle, dans toutes les langues
+- Toucher l'écran passe aussi les sons ; ils s'arrêtent en quittant la scène et suivent l'interrupteur « Sons ». Animations réduites : la mélodie seule. Dans un navigateur, le son n'est permis qu'après un premier toucher
+- Plus aucun son de l'appli ne peut repartir pendant qu'elle est en arrière-plan
 
 ## 0.187.0 — 2026-12-23
 

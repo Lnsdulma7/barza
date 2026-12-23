@@ -54,10 +54,10 @@ export interface Motif {
   drums?: [midi: number, at: number, vel: number, len: number][]
   /** Souffles d'air (bruit filtré dont la hauteur glisse) : [départ, durée en s, Hz au début, Hz à la fin, vélocité]. */
   souffles?: [at: number, len: number, de: number, a: number, vel: number][]
-  /** Notes glissées, « pop » ou « boing » : [départ, durée en s, note MIDI au début, à la fin, vélocité]. */
-  glisses?: [at: number, len: number, de: number, a: number, vel: number][]
   /** Souffle d'un réacteur : bruit qui ronfle, dont le filtre monte de `de` à `a` (Hz) pendant `len` s. */
   propulsion?: Propulsion[]
+  /** Notes glissées (sifflement d'une chute, « pop », « boing ») : [départ, durée en s, note MIDI au début, à la fin, vélocité]. */
+  glisses?: [at: number, len: number, de: number, a: number, vel: number][]
 }
 
 export interface Propulsion { at: number; len: number; de: number; a: number; vel: number }
@@ -242,8 +242,8 @@ export function motifDuration(ev: SfxEvent, timbre: Timbre): number {
     ...(m.brass ?? []).map(([, at, , len = 1]) => at + BRASS_UNIT * len + 0.05),
     ...(m.drums ?? []).map(([, at, , len]) => at + len),
     ...(m.souffles ?? []).map(([at, len]) => at + len),
-    ...(m.glisses ?? []).map(([at, len]) => at + len),
     ...(m.propulsion ?? []).map((p) => p.at + p.len + 0.05),
+    ...(m.glisses ?? []).map(([at, len]) => at + len),
   )
 }
 
