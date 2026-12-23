@@ -71,6 +71,8 @@ export interface Profile {
   /** Résultat du dernier test de positionnement (O5). Les champs détaillés arrivent en v0.4. */
   placement?: { level: string; at: Date } & Partial<Omit<PlacementResult, 'level' | 'at'>>
   /** Niveau ressenti (1 à 5) déclaré au parcours d'entrée : choisit seulement par où le test commence. */
+  /** Temps actif crédité le jour où le test d'entrée est terminé (moitié du temps prévu) : la toute première série démarre validée. */
+  creditTest?: { day: string; seconds: number }
   ressenti?: import('../engine/placement').Ressenti
   /** Raisons d'apprendre choisies au parcours d'entrée (plusieurs possibles) ; servent au test et aux messages d'accueil. */
   raisons?: import('../engine/parcours').RaisonChoix[]
