@@ -54,7 +54,7 @@
     if (!page) return close()
     const audio = new ArriveeAudio()
     const [, faciles, verbe] = await Promise.all([
-      audio.start(),
+      page.kind === 'retour' ? Promise.resolve() : audio.start(),
       page.kind === 'retour' ? loadFaciles() : Promise.resolve([] as MotFacile[]),
       page.kind === 'revanche' ? loadVerbe(page.verbId, page.tense) : Promise.resolve(undefined),
     ])

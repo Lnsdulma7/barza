@@ -6,7 +6,6 @@
 //    Aucun appel réseau.
 import { cleanupOutdatedCaches, createHandlerBoundToURL, precacheAndRoute } from 'workbox-precaching'
 import { NavigationRoute, registerRoute } from 'workbox-routing'
-import { CacheFirst } from 'workbox-strategies'
 import Dexie from 'dexie'
 import { BarzaDB } from './db/db'
 import { isLangCode, setTargetLang } from './engine/langs'
@@ -19,7 +18,21 @@ precacheAndRoute(self.__WB_MANIFEST)
 cleanupOutdatedCaches()
 registerRoute(new NavigationRoute(createHandlerBoundToURL('index.html')))
 // Images de la scène « Le retour » (2,7 Mo, hors précache) : gardées après la première vue, pour la rejouer sans réseau.
-registerRoute(({ url }) => /\/retour-[\w-]+\.bin$/.test(url.pathname), new CacheFirst({ cacheName: 'retour-scene' }))
+registerRoute(
+  ({ url }) => /\/retour-[\w-]+\.bin$/.test(url.pathname),
+  async ({ request }) => {
+    const cache = await caches.open('retour-scene')
+    const gardee = await cache.match(request)
+    if (gardee) return gardee
+    const reponse = await fetch(request)
+    if (reponse.ok) {
+      await cache.put(request, reponse.clone())
+      // Une seule version gardée : les paquets des versions précédentes sont retirés.
+      for (const autre of await cache.keys()) if (autre.url !== request.url) await cache.delete(autre)
+    }
+    return reponse
+  },
+)
 
 self.addEventListener('message', (event) => {
   if (event.data?.type === 'SKIP_WAITING') self.skipWaiting()

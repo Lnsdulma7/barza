@@ -32,7 +32,11 @@ def main() -> None:
     nom = 'barza' if scene == 'intro' else scene
     segments = json.loads((dossier / 'meta.json').read_text())
     total = sum(nombre for _, nombre in segments.values())
-    fichiers = [*sorted(dossier.glob('ombre*.png')), *(dossier / f'{i:03d}.png' for i in range(total))]
+    ombres = sorted(dossier.glob('ombre*.png'))
+    attendues = 1 if scene == 'intro' else 2
+    if len(ombres) != attendues:
+        sys.exit(f'{attendues} ombre(s) attendue(s) pour « {scene} », {len(ombres)} trouvée(s) dans {dossier}')
+    fichiers = [*ombres, *(dossier / f'{i:03d}.png' for i in range(total))]
     with ThreadPoolExecutor(4) as pool:
         images = list(pool.map(webp, fichiers))
     sortie.mkdir(parents=True, exist_ok=True)

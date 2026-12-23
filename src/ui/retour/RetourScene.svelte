@@ -111,6 +111,8 @@
   }
   function touche(e: KeyboardEvent) {
     if (boutonVisible || e.repeat || (e.key !== 'Enter' && e.key !== ' ')) return
+    // Un bouton (« Tout passer » des pages d'arrivée) garde sa touche.
+    if ((e.target as Element | null)?.closest('button, a')) return
     e.preventDefault()
     suite()
   }
@@ -183,6 +185,8 @@
 <!-- Le clavier passe par la fenêtre (Entrée ou Espace) : la scène entière est la zone à toucher. -->
 <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
 <div class="retour" onclick={suite} bind:clientWidth={largeur} bind:clientHeight={hauteurPage}>
+  <!-- Titre stable pour le lecteur d'écran et pour le focus (les bulles, elles, se renouvellent). -->
+  <h2 class="titre" id={titleId} tabindex="-1">{bulles[0]}</h2>
   <div class="monde" class:cachee={horloge === null}>
     <div class="barza" style:width="{grand}px" style:height="{grand}px" style:transform="translate({(largeur - taille) / 2}px, {haut}px) scale({zoom})">
       {#if ombres}
@@ -196,7 +200,7 @@
       <div class="souffle" style={styleBulle} bind:clientHeight={hauteurBulle}>
         {#key bulle}
           {#if bulle}
-            <p class:grande={bulle === 1} id={titleId} tabindex="-1" {@attach ajuster}>
+            <p class:grande={bulle === 1} {@attach ajuster}>
               <span>{bulles[bulle - 1]}</span>
               <svg viewBox="0 0 26 14" aria-hidden="true" style:margin-left="{-13 - taille * 0.055}px">
                 <path d="M2 0L13 12L24 0" fill="#fffdf8" stroke="#e0d5c0" stroke-width="1.5" stroke-linejoin="round" />
@@ -213,7 +217,7 @@
     <ul class:traduits={enTraduction}>
       {#each mots as mot, i (i)}
         <li style={styleMot(i)}>
-          <b lang={langue}>{mot.texte}</b>
+          <b lang={langue} class="mot-sans-ligature">{mot.texte}</b>
           {#if mot.traduction}<span>{mot.traduction}</span>{/if}
         </li>
       {/each}
@@ -232,6 +236,9 @@
     cursor: pointer; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; touch-action: manipulation;
   }
   .cachee { visibility: hidden; }
+  .titre { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; font-size: 1px; }
+  .titre:focus { outline: none; }
+  .mot-sans-ligature { font-variant-ligatures: none; }
   .monde { position: absolute; inset: 0; }
   .barza { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
   canvas { position: absolute; inset: 0; width: 100%; height: 100%; }

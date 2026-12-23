@@ -17,7 +17,7 @@ export const THEME_MIN_MOTS = 10
 export const THEME_RATIO = 0.8
 export const FACILES = 5
 
-/** Ton du Retour : doux (5-13 j), « dor » (14-29 j), « tout est à sa place » (30 j et plus). */
+/** Ton du Retour : doux (5-13 j), « dor » (14-29 j), « tout est à sa place » (30 j et plus). La scène animée du 2026-12-23 n'a qu'un texte : le ton est gardé pour une variante future. */
 export type RetourTon = 'a' | 'b' | 'c'
 
 export interface ArriveeRevanche { verbId: string; tense: string; day: string; /** Les 5 derniers essais, du plus ancien au plus récent (true = réussi). */ essais: boolean[] }

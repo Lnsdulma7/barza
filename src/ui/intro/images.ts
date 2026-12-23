@@ -10,7 +10,7 @@ export interface ImagesIntro { ombre: Blob; barza: Blob[] }
 
 /** Découpe le fichier en images, l'ombre en premier. */
 export function decouper(donnees: ArrayBuffer, tailles: readonly number[]): ImagesIntro {
-  if (donnees.byteLength !== tailles.reduce((a, b) => a + b, 0)) throw new Error('Images de l’intro incomplètes')
+  if (donnees.byteLength !== tailles.reduce((a, b) => a + b, 0)) throw new Error('Images de la scène incomplètes')
   let debut = 0
   const images = tailles.map((taille) => {
     const image = new Blob([donnees.slice(debut, debut + taille)], { type: 'image/webp' })
