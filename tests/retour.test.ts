@@ -13,6 +13,9 @@ import { retour as it_ } from '../src/i18n/it/retour'
 import { retour as ro } from '../src/i18n/ro/retour'
 import { retour as ru } from '../src/i18n/ru/retour'
 import { LANGS } from '../src/engine/langs'
+import { BATTEMENT, composerRetour } from '../src/engine/retour-musique'
+import type { ArriveeAudio } from '../src/ui/arrivee/audio'
+import { MusiqueRetour } from '../src/ui/retour/musique'
 
 const segments = paquet.segments as unknown as SegmentsRetour
 const bulles = (x: { bulle1: string; bulle2: string }): BullesRetour => [x.bulle1, x.bulle2]
@@ -97,5 +100,61 @@ describe('dialogue traduit', () => {
         expect(texte, `${langue}.${cle}`).not.toMatch(/\w'\w|[şţŞŢ]/)
       }
     }
+  })
+})
+
+describe('musique', () => {
+  const notes = composerRetour(d, 5)
+  const longue = composerRetour(deroulerRetour(segments, ['x'.repeat(70), fr.bulle2], 5), 5)
+
+  it('est rangée dans le temps et tient dans la scène', () => {
+    expect(notes.map((n) => n.t)).toEqual(notes.map((n) => n.t).sort((a, b) => a - b))
+    expect(notes[0].t).toBeGreaterThanOrEqual(0)
+    expect(notes.at(-1)!.t).toBeLessThan(d.bouton + 0.5)
+    for (const n of notes) {
+      expect(n.v).toBeGreaterThan(0)
+      expect(n.v).toBeLessThan(0.6)
+      if (n.voix !== 'souffle') expect(n.m !== undefined || n.voix === 'tambour' || n.voix === 'maracas').toBe(true)
+    }
+  })
+  it('joue une note par mot, qui monte, à l’instant où l’étiquette se déplie', () => {
+    const mots = notes.filter((n) => n.voix === 'tambal' && n.t >= d.liste && n.t < d.bouton - 0.4)
+    expect(mots).toHaveLength(5)
+    expect(mots.map((n) => n.m)).toEqual([...mots.map((n) => n.m!)].sort((a, b) => a - b))
+    expect(mots[0].t).toBeCloseTo(d.liste + 0.45)
+  })
+  it('suit la grille des battements d’ailes quand la première bulle dure plus longtemps', () => {
+    const pose = longue.find((n) => n.voix === 'tambal' && n.m === 62)!.t
+    const basses = longue.filter((n) => n.voix === 'tambal' && n.m! < 60 && n.t > pose + 1.4)
+    expect(basses.length).toBeGreaterThan(0)
+    for (const b of basses.slice(0, 2)) expect((b.t - pose) / BATTEMENT).toBeCloseTo(Math.round((b.t - pose) / BATTEMENT))
+  })
+  it('sans mot, il n’y a ni note de mot ni clochette de fin de liste', () => {
+    expect(composerRetour(deroulerRetour(segments, bulles(fr), 0), 0).length).toBeLessThan(notes.length)
+  })
+
+  function joueur() {
+    const joues: string[] = []
+    const faux = new Proxy({}, { get: (_, voix: string) => (m?: number) => { joues.push(`${voix}:${m}`) } }) as unknown as ArriveeAudio
+    return { joues, musique: new MusiqueRetour(faux, notes) }
+  }
+  it('joue chaque note une seule fois, quand l’horloge la dépasse', () => {
+    const { joues, musique } = joueur()
+    for (let t = 0; t <= 11; t += 1 / 24) musique.avance(t)
+    expect(joues).toHaveLength(notes.length)
+  })
+  it('ne rejoue pas ce qu’un saut a passé, mais joue ce qui tombe sur l’étape visée', () => {
+    const { joues, musique } = joueur()
+    musique.avance(1)
+    const avant = joues.length
+    musique.saute(d.pivote)
+    expect(joues.length).toBe(avant + notes.filter((n) => Math.abs(n.t - d.pivote) < 1e-3).length)
+    musique.avance(d.pivote + 0.2)
+    expect(joues.length).toBe(avant + notes.filter((n) => n.t >= d.pivote - 1e-3 && n.t <= d.pivote + 0.2).length)
+  })
+  it('oublie une note très en retard (onglet endormi)', () => {
+    const { joues, musique } = joueur()
+    musique.avance(5)
+    expect(joues.length).toBe(notes.filter((n) => n.t >= 5 - 0.35 && n.t <= 5).length)
   })
 })

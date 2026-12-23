@@ -1,24 +1,26 @@
 <script lang="ts">
   // « Le retour » après une absence (demande de Léo, 2026-12-23) : sur fond blanc, Barza est assis de dos, il nous entend,
   // se retourne ravi (« Content de te revoir ! »), propose de reprendre en douceur, puis montre les mots et le bouton.
-  // Toucher l'écran passe à la suite. Animations réduites : Barza est déjà face à nous, seules les bulles se suivent.
+  // Toucher l'écran passe à la suite ; la musique (faireMusique) suit la même horloge. Animations réduites : Barza est déjà face à nous, seules les bulles se suivent.
   import { onMount } from 'svelte'
   import { reducedMotion } from '../fx/confetti'
   import { borne, doux, FPS, pop } from '../intro/deroule'
   import { Pellicule } from '../intro/images'
-  import { bulleRetour, demiTour, depliage, deroulerRetour, etapeSuivante, hauteurRetour, imageFixeRetour, imageRetour, placement } from './deroule'
+  import { bulleRetour, demiTour, depliage, deroulerRetour, etapeSuivante, hauteurRetour, imageFixeRetour, imageRetour, placement, type DerouleRetour } from './deroule'
   import { effetsRetour } from './dessins'
   import { chargerImagesRetour, SEGMENTS_RETOUR } from './images'
 
   export interface MotRetour { texte: string; traduction?: string }
 
-  let { bulles, mots, langue, bouton, plusTard, titleId, onaction, onlater, onpret, onpanne }: {
+  let { bulles, mots, langue, bouton, plusTard, titleId, onaction, onlater, onpret, onpanne, faireMusique }: {
     bulles: readonly [string, string]; mots: MotRetour[]; langue: string; bouton: string; plusTard: string; titleId: string
     onaction: () => void; onlater: () => void
     /** Les images sont prêtes, la scène démarre. */
     onpret: () => void
     /** Images illisibles ou trop lentes à venir. */
     onpanne: () => void
+    /** Musique calée sur le déroulé : appelée une fois, à l'ouverture de la scène. */
+    faireMusique?: (d: DerouleRetour) => { avance: (t: number) => void; saute: (t: number) => void } | undefined
   } = $props()
 
   const ATTENTE_MAX = 4000
@@ -36,6 +38,8 @@
   // svelte-ignore state_referenced_locally
   const enTraduction = mots.some((m) => m.traduction)
   const fixe = reducedMotion()
+  // svelte-ignore state_referenced_locally
+  const musique = faireMusique?.(deroule)
 
   let horloge = $state<number | null>(null)
   let ombres = $state<[string, string]>()
@@ -107,7 +111,9 @@
   function suite() {
     if (horloge === null) return
     const debut = etapeSuivante(deroule, horloge)
-    if (debut !== undefined) horloge = debut
+    if (debut === undefined) return
+    horloge = debut
+    musique?.saute(debut)
   }
   function touche(e: KeyboardEvent) {
     if (boutonVisible || e.repeat || (e.key !== 'Enter' && e.key !== ' ')) return
@@ -142,11 +148,13 @@
       if (demontee) return
       let avant = performance.now()
       horloge = debut
+      musique?.saute(debut)
       onpret()
       const tic = (maintenant: number) => {
         horloge = (horloge ?? debut) + Math.min(0.1, Math.max(0, maintenant - avant) / 1000)
         avant = maintenant
         dessiner(horloge)
+        musique?.avance(horloge)
         trame = requestAnimationFrame(tic)
       }
       trame = requestAnimationFrame(tic)

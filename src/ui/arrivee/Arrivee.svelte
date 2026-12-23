@@ -54,7 +54,7 @@
     if (!page) return close()
     const audio = new ArriveeAudio()
     const [, faciles, verbe] = await Promise.all([
-      page.kind === 'retour' ? Promise.resolve() : audio.start(),
+      audio.start(),
       page.kind === 'retour' ? loadFaciles() : Promise.resolve([] as MotFacile[]),
       page.kind === 'revanche' ? loadVerbe(page.verbId, page.tense) : Promise.resolve(undefined),
     ])
@@ -117,7 +117,7 @@
     {#key cur.page.key}
       <div class="pgwrap" in:fade={{ duration: rm ? 0 : 240 }} out:fade={{ duration: rm ? 0 : 160 }}>
         {#if cur.page.kind === 'retour'}
-          <RetourPage faciles={cur.faciles} {titleId} onaction={() => action(destination(cur!.page, cur!.faciles))} onlater={plusTard} onpret={retourPret} onpanne={plusTard} />
+          <RetourPage faciles={cur.faciles} audio={cur.audio} {titleId} onaction={() => action(destination(cur!.page, cur!.faciles))} onlater={plusTard} onpret={retourPret} onpanne={plusTard} />
         {:else if cur.page.kind === 'gel'}
           <GelPage page={cur.page} {rm} audio={cur.audio} {titleId} onaction={() => action(destination(cur!.page, cur!.faciles))} onlater={plusTard} />
         {:else if cur.page.kind === 'serie'}

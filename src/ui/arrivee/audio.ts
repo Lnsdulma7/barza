@@ -16,7 +16,7 @@ export class ArriveeAudio {
 
   /** À appeler à l'ouverture de la page : lit les réglages et réveille l'audio si le navigateur le permet. */
   async start(): Promise<void> {
-    const s = { ...DEFAULT_SETTINGS, ...(await db.settings.get('me')) }
+    const s = { ...DEFAULT_SETTINGS, ...(await db.settings.get('me').catch(() => undefined)) }
     this.vibrations = s.vibrations
     if (!s.sounds) return
     const c = audioContext()

@@ -5,10 +5,14 @@
   import { t } from '../../i18n'
   import { getTargetLang } from '../../engine/langs'
   import type { MotFacile } from '../../db/arrivee-data'
+  import { composerRetour } from '../../engine/retour-musique'
   import RetourScene from '../retour/RetourScene.svelte'
+  import { MusiqueRetour } from '../retour/musique'
+  import type { DerouleRetour } from '../retour/deroule'
+  import type { ArriveeAudio } from './audio'
 
-  let { faciles, titleId, onaction, onlater, onpret, onpanne }: {
-    faciles: MotFacile[]; titleId: string
+  let { faciles, audio, titleId, onaction, onlater, onpret, onpanne }: {
+    faciles: MotFacile[]; audio: ArriveeAudio; titleId: string
     onaction: () => void; onlater: () => void
     /** La scène démarre (images prêtes) : la page compte alors comme vue. */
     onpret: () => void
@@ -19,6 +23,9 @@
   // La page ne change pas de mots pendant qu'elle joue.
   // svelte-ignore state_referenced_locally
   const mots = faciles.map((m) => ({ texte: m.texte }))
+
+  // Musique « Retrouvailles » (choisie par Léo le 2026-12-23), calée sur la scène. Suit le réglage « Sons » ; sans son autorisé, elle reste muette.
+  const faireMusique = (d: DerouleRetour) => new MusiqueRetour(audio, composerRetour(d, mots.length))
 </script>
 
 <RetourScene
@@ -32,4 +39,5 @@
   {onlater}
   {onpret}
   {onpanne}
+  {faireMusique}
 />
