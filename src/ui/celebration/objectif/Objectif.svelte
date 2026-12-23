@@ -47,12 +47,20 @@
   // Au clavier, le focus arrive sur « Continuer » dès qu'il apparaît.
   $effect(() => { if (boutonVisible) bouton?.focus({ preventScroll: true }) })
 
-  // Son et vibration au moment où l'étoile est dans sa main (animations réduites : dès l'ouverture, la pose est déjà là).
+  // « Étoile ! » démarre au décollage : l'envol monte pendant 1,4 s et l'étoile est brandie sur la gerbe de clochettes (T.eclat).
+  // Animations réduites : la pose est déjà là, on joue seulement le court « Plein ! ».
   let annonce = false
   $effect(() => {
-    if (annonce || horloge === null || (!fixe && horloge < T.eclat)) return
+    if (annonce || horloge === null || (!fixe && horloge < T.depart)) return
     annonce = true
-    void feedback('plein')
+    void feedback(fixe ? 'plein' : 'etoile')
+    if (fixe) void haptic('tic')
+  })
+  // La vibration tombe avec l'étoile brandie.
+  let vibre = false
+  $effect(() => {
+    if (vibre || horloge === null || horloge < T.eclat) return
+    vibre = true
     void haptic('tic')
   })
 

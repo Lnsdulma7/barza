@@ -24,6 +24,8 @@ export type SfxEvent =
   | 'serie' | 'butin' | 'dragon' | 'plein'
   // v0.38 : ouverture d'un objet rare (« Montée de cuivres », choisie par Léo le 2026-12-17) : 2 s de montée, l'explosion tombe à 2,0 s.
   | 'rare'
+  // « Étoile ! » : Barza fonce vers le ciel, brandit l'étoile (bruit magique) et la page d'objectif sonne la victoire (demande de Léo, 2026-12-23).
+  | 'etoile'
 
 export type Timbre = 'bois' | 'tambal' | 'cloche'
 
@@ -50,7 +52,11 @@ export interface Motif {
   papier?: number[]
   /** Coups de tambour grave : [note MIDI (grave), départ, vélocité, durée en s]. */
   drums?: [midi: number, at: number, vel: number, len: number][]
+  /** Souffle d'un réacteur : bruit qui ronfle, dont le filtre monte de `de` à `a` (Hz) pendant `len` s. */
+  propulsion?: Propulsion[]
 }
+
+export interface Propulsion { at: number; len: number; de: number; a: number; vel: number }
 
 /** Durée d'une note de cuivres de longueur relative 1, en s. */
 export const BRASS_UNIT = 0.12
@@ -121,6 +127,25 @@ export const MOTIFS: Record<SfxEvent, Motif> = {
     notes: [[50, 2, 0.5, 2.6]],
     bells: [[86, 2.05, 0.4, 1.4], [90, 2.18, 0.4, 1.4], [93, 2.31, 0.4, 1.4], [98, 2.44, 0.4, 1.4], [93, 2.57, 0.4, 1.4], [98, 2.7, 0.4, 1.4], [102, 2.83, 0.45, 1.8]],
   },
+  // « Étoile ! » (jouée au décollage de Barza) : tambour et cuivres qui montent pendant l'envol (1,4 s), l'étoile est brandie à 1,42 s
+  // (gerbe de clochettes qui monte, puis scintillements : le bruit magique), fanfare en ré majeur, phrase victorieuse, accord final tenu.
+  etoile: {
+    // Réacteur : une allumée courte, puis un ronflement qui s'aiguise et grossit jusqu'à l'étoile, coupé net par le choc.
+    propulsion: [{ at: 0, len: 0.3, de: 1800, a: 500, vel: 0.5 }, { at: 0.2, len: 1.22, de: 300, a: 2600, vel: 0.75 }],
+    drums: [[38, 0, 0.5, 0.3], [38, 0.45, 0.6, 0.3], [38, 0.8, 0.7, 0.3], [38, 1.05, 0.8, 0.3], [38, 1.25, 0.9, 0.3], [26, 1.42, 1, 1]],
+    brass: [
+      [50, 0.1, 0.3, 1.5], [54, 0.3, 0.33, 1.5], [57, 0.5, 0.36, 1.5], [59, 0.7, 0.4, 1.5], [62, 0.9, 0.44, 1.5], [66, 1.1, 0.48, 1.5], [69, 1.25, 0.5, 1.5],
+      [62, 1.42, 0.65, 6], [66, 1.44, 0.65, 6], [69, 1.46, 0.65, 6], [74, 1.48, 0.7, 6],
+      [69, 2.25, 0.5, 1.2], [69, 2.4, 0.5, 1.2], [74, 2.55, 0.55, 1.2], [78, 2.7, 0.6, 1.2], [81, 2.85, 0.65, 5],
+      [78, 3.5, 0.55, 1.2], [81, 3.65, 0.6, 1.2], [86, 3.8, 0.7, 12], [74, 3.8, 0.6, 12], [66, 3.8, 0.55, 12], [62, 3.8, 0.55, 12],
+    ],
+    notes: [[50, 1.42, 0.55, 2.6], [50, 3.8, 0.55, 3]],
+    bells: [
+      [86, 1.42, 0.45, 1.6], [90, 1.47, 0.42, 1.5], [93, 1.52, 0.42, 1.5], [98, 1.57, 0.45, 1.5], [102, 1.62, 0.45, 1.5], [105, 1.67, 0.45, 1.6], [110, 1.72, 0.5, 2.2],
+      [108, 1.95, 0.3, 1.4], [105, 2.02, 0.3, 1.4], [110, 2.1, 0.32, 1.6],
+      [98, 3.8, 0.3, 1.8], [102, 3.9, 0.3, 1.8], [105, 4, 0.32, 1.8], [110, 4.1, 0.4, 2.4],
+    ],
+  },
   // « Plein ! » : un accord de bois qui monte, puis une pluie de clochettes. Page d'objectif d'XP.
   plein: {
     notes: [[72, 0, 0.5, 0.9], [76, 0, 0.45, 0.9], [79, 0.12, 0.5, 0.9], [83, 0.24, 0.6, 3], [76, 0.24, 0.45, 3], [72, 0.24, 0.45, 3]],
@@ -161,6 +186,8 @@ export const VIBRATIONS: Record<SfxEvent, number | number[]> = {
   butin: [30, 40, 30, 40, 120],
   dragon: [100, 60, 100, 60, 230],
   plein: [60, 60, 60, 60, 200],
+  // Pas de vibration dans l'événement : la page vibre à l'instant où l'étoile est brandie (haptic « tic »).
+  etoile: 0,
   rare: [30, 60, 40, 60, 50, 50, 60, 40, 200],
   ouverture: 0,
   paire: 30,
@@ -197,6 +224,7 @@ export function motifDuration(ev: SfxEvent, timbre: Timbre): number {
     ...(m.tambal ?? []).map(([, at, , len = 1]) => at + Math.min(1.05, BASE_DECAY.tambal * len)),
     ...(m.brass ?? []).map(([, at, , len = 1]) => at + BRASS_UNIT * len + 0.05),
     ...(m.drums ?? []).map(([, at, , len]) => at + len),
+    ...(m.propulsion ?? []).map((p) => p.at + p.len + 0.05),
   )
 }
 
