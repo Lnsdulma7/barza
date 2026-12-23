@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { choixAlignes } from '../fx/choix'
   import { t } from '../../i18n'
   import { tx } from '../../engine/langs'
   import SonIcone from '../SonIcone.svelte'
@@ -145,7 +146,7 @@
     </div>
     <div class="ob-fill"></div>
     {#key current.question.id}
-      <div class="choices" class:long={longChoices} role="radiogroup" aria-label={t('placementTest.reponsesAria')}>
+      <div class="choices" class:long={longChoices} use:choixAlignes role="radiogroup" aria-label={t('placementTest.reponsesAria')}>
         {#each choices as c}
           <button role="radio" aria-checked={selected === c} class:sel={selected === c} lang={current.block.id === 'grammaire' || current.block.id === 'verbes' ? lang : 'fr'} onclick={() => (selected = c)}>{c}</button>
         {/each}

@@ -78,7 +78,8 @@
       busy = true
       hint = ''
       await recordJourAnswer({ itemId: target.itemId, exercise: 'qcm-rec', correct: true, answer: target.fr, expected: target.fr })
-      answerFeedback('juste')
+      // Dernière grappe d'un panier sans faute : le bandeau dit « Excellent », avec son son et ses confettis.
+      answerFeedback('juste', queue.length === 1 && !Object.keys(misses).length ? 'excellent' : undefined)
       save(queue.slice(1), [...gone, k])
       const g = stage?.querySelector<HTMLElement>(`[data-k="${k}"]`)
       if (g && field && basketEl) {

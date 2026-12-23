@@ -2,16 +2,8 @@
 export const degel = {
   aria: 'Your streak restarts',
   // Romanian text (content), kept here with the page.
-  kick: 'Seria continuă',
-  sr: { one: 'Your streak restarts at {n} day.', other: 'Your streak restarts at {n} days.' },
-  sub: { one: 'day in a row', other: 'days in a row' },
   ro: 'Flacăra arde din nou',
   fr: 'Your flame is back.',
-  continuer: 'Continue',
-}
-
-export const filJours = {
-  aria: 'The last 7 days',
 }
 
 export const serieCal = {

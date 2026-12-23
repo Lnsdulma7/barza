@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.201.0 — 2026-12-23
+
+- Dégel : la glace se brise sur la page « La flamme » elle-même (une seule page de série, plus deux à la suite).
+- « Excellent » retrouve son son et ses confettis dans les marches de la session du jour et à la fin d'une vendange sans faute.
+- Choix de réponse : quand un libellé est trop long pour tenir côte à côte, les boutons passent les uns sous les autres.
+- Accueil : la flamme au milieu de la jauge d'XP n'est plus coupée.
+- « Comprendre pourquoi » : protection contre le décalage de l'écran vers la gauche.
+
 ## 0.200.0 — 2026-12-23
 
 Parcours d'entrée et test de niveau.
