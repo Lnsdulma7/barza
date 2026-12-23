@@ -5,8 +5,9 @@
   import { VIBRATIONS } from '../../engine/sfx-motifs'
   import { liveQuery } from 'dexie'
   import { db, DEFAULT_PROFILE, DEFAULT_SETTINGS, requestPersistence, type Settings } from '../../db/db'
-  import { goalXp } from '../../engine/xp'
-  import GoalSheet from '../xp/GoalSheet.svelte'
+  import { dayKey } from '../../engine/xp'
+  import { minutesFor } from '../../engine/minutes'
+  import MinutesSheet from '../xp/MinutesSheet.svelte'
   import { openPlacementTest } from '../onboarding/state.svelte'
   import { exportAll, downloadBackup, importAll } from '../../db/backup-io'
   import { isNativeApp } from '../../platform/native'
@@ -35,9 +36,7 @@
 
   const settings = liveQuery(() => db.settings.get('me'))
   const profile = liveQuery(() => db.profile.get('me'))
-  let goal = $derived(goalXp({ ...DEFAULT_PROFILE, ...($profile ?? {}) }))
-  // Objectif choisi avant la v0.11 (en cartes) et jamais revu depuis : on montre la conversion.
-  let converted = $derived($profile && !$profile.dailyGoalXp ? $profile.dailyGoal : undefined)
+  let minutesNow = $derived(minutesFor({ ...DEFAULT_PROFILE, ...($profile ?? {}) }, dayKey(new Date())))
   let goalOpen = $state(false)
   let s = $derived<Settings>({ ...DEFAULT_SETTINGS, ...($settings ?? {}) })
 
@@ -141,7 +140,7 @@
     {#if getTargetLang() !== 'ro'}<p class="note">{t('reglages.langueAppriseApercu')}</p>{/if}
     {#if langChanging}<p class="note" role="status">{t('reglages.langueChange')}</p>{/if}
     <button class="row" onclick={() => (goalOpen = true)} aria-haspopup="dialog">
-      <span>{t('reglages.objectif')}</span><span class="val">{t('reglages.objectifVal', { n: goal })}
+      <span class="lbl">{t('minutes.titre')}<small>{t(`minutes.rythme.${minutesNow}`)}</small></span><span class="val">{t('minutes.valeur', { n: minutesNow })}
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span>
     </button>
     <Switch label={t('reglages.sons')} checked={s.sounds} onchange={(e) => { const on = e.currentTarget.checked; save({ sounds: on }); if (on) playMotif('juste') }} />
@@ -229,7 +228,7 @@
   <p class="muted note center">{t('reglages.version', { version: __APP_VERSION__ })}</p>
 </section>
 
-{#if goalOpen}<GoalSheet current={goal} {converted} onclose={() => (goalOpen = false)} />{/if}
+{#if goalOpen}<MinutesSheet current={minutesNow} onclose={() => (goalOpen = false)} />{/if}
 {#if langOpen}<LangSheet onpick={(c) => { langOpen = false; switchTarget(c) }} onclose={() => (langOpen = false)} />{/if}
 
 <style>
@@ -240,6 +239,8 @@
   .vol select { min-height: 44px; max-width: 50%; background: var(--surface-2); color: var(--text); border: 0; border-radius: 12px; padding: 0 12px; font: inherit; }
   .vol input { width: 45%; min-height: 44px; accent-color: var(--accent, #D9A441); }
   .row { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; background: none; border: 0; padding: 0; color: var(--text); text-align: left; cursor: pointer; }
+  .lbl { display: flex; flex-direction: column; gap: 2px; }
+  .lbl small { font-size: 13px; color: var(--text-2); }
   .val { display: inline-flex; align-items: center; gap: 4px; color: var(--text-2); font-weight: 600; }
   .note { font-size: .875rem; margin: 0; }
   .tint { margin: 0; padding: 12px 14px; border-radius: 18px; background: color-mix(in srgb, var(--accent) 12%, var(--surface)); font-size: .875rem; }
