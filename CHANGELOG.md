@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.170.0 — 2026-12-23
+
+Écran « Ton niveau de départ » refait (parcours d'entrée, écran 13).
+
+- Le résultat du test affiche le niveau en grand, sa description, la case « Tu estimais … / Mesuré … » (d'après le niveau ressenti) et une jauge « jaune feu » par compétence mesurée (vocabulaire, grammaire, conjugaison, écoute)
+- `PlacementResult.blocs` : niveau mesuré par bloc (mêmes seuils que le niveau global, « A2 » sous le plancher B1 du test) ; champ facultatif, aucun résultat déjà enregistré n'est touché
+- Écrit et oral ne sont pas affichés : le test ne les mesure pas
+
 ## 0.168.0 — 2026-12-23
 
 Accueil : scène des lavandes refaite avec le nouveau Barza.
