@@ -48,7 +48,9 @@
   let almost = $state(false)
   // « Je ne peux pas écouter » : l'exercice est validé sans XP ni cœur, sans toucher à la mémorisation ; l'écoute est écartée pour la suite.
   // svelte-ignore state_referenced_locally
-  let noListen = silent || !canSpeak() || from?.noListen === true
+  let refused = from?.refused === true
+  // svelte-ignore state_referenced_locally
+  let noListen = silent || !canSpeak() || refused
   const skipped = new Set<string>(from?.skipped)
   let skippedCount = from?.skippedCount ?? 0
   let placed = $state<number[]>([])
@@ -124,7 +126,7 @@
   /** Garde l'avancement. Une question déjà corrigée (ou des paires complètes) reprend à la suivante. */
   function save() {
     const done = !!verdict
-    onsave?.({ i: done ? i + 1 : i, right, missed: [...missed], skipped: [...skipped], skippedCount, noListen, combo, found: done ? [] : [...found], pairMiss: done ? false : pairMiss })
+    onsave?.({ i: done ? i + 1 : i, right, missed: [...missed], skipped: [...skipped], skippedCount, refused, combo, found: done ? [] : [...found], pairMiss: done ? false : pairMiss })
   }
   function finishAll() {
     onend({ missed, right, total: exercises.length - skippedCount, skipped: new Set(skipped) })
@@ -210,6 +212,7 @@
     i += 1
     verdict = undefined
     found = []
+    pairMiss = false
     save()
   }
   onDestroy(stopSpeech)
@@ -336,7 +339,7 @@
       </div>
     {:else if ex.kind !== 'paires'}
       {#if ex.kind === 'ecoute' || ex.kind === 'dictee'}
-        <button class="skip" onclick={() => skip(ex!)}>{t('exercices.nePeuxEcouter')}</button>
+        <button class="skip" onclick={() => { refused = true; skip(ex!) }}>{t('exercices.nePeuxEcouter')}</button>
       {/if}
       <button class="btn block big-btn" disabled={!ready} onclick={validate}>{t('exercices.valider')}</button>
     {/if}

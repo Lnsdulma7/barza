@@ -119,7 +119,8 @@
     safetyShared = false
     const sum = await importAll(pending.text)
     // La session du jour quittée en route appartenait à l'ancienne progression.
-    clearJour()
+    clearJour('ro')
+    clearJour('en')
     pending = null
     message = t('reglages.importee', { cartes: sum.cards, revisions: sum.reviews })
   }
