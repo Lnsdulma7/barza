@@ -108,3 +108,4 @@ describe('XP en base', () => {
     expect(await base.xpLog.count()).toBe(0)
   })
 })
+

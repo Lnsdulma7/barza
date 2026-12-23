@@ -18,6 +18,19 @@ export interface PlacementQuestion {
   fr?: string
   answer: string
   distractors: string[]
+  /** Thème(s) de la question (voyage, travail…), pour préférer un item au contenu demandé (écran « pourquoi j'apprends »). */
+  theme?: Raison[]
+}
+
+/** Niveau ressenti déclaré par l'apprenant (écran « niveau ressenti » du fil Maquetter les tests de niveau, 2026-12-22). */
+export type Ressenti = 1 | 2 | 3 | 4 | 5
+/** Raison d'apprendre (même écran) ; sert seulement à préférer un item du même thème, à difficulté égale. */
+export type Raison = 'famille' | 'voyage' | 'travail' | 'etudes' | 'installer' | 'culture' | 'plaisir'
+export const RAISONS: Raison[] = ['famille', 'voyage', 'travail', 'etudes', 'installer', 'culture', 'plaisir']
+
+/** Mapping décidé avec ce fil : 1-3 → B1, 4 → B2, 5 → C1. Le ressenti ne fait que choisir par où commencer. */
+export function startLevelFromRessenti(r: Ressenti): Level {
+  return r <= 3 ? 'B1' : r === 4 ? 'B2' : 'C1'
 }
 export interface PlacementBlock { id: string; title: Localized; audio?: boolean; questions: PlacementQuestion[] }
 export interface PlacementTest {
@@ -147,25 +160,60 @@ export function checkPlacementTest(test: PlacementTest): string[] {
         if (/[şţŞŢ]/u.test(s)) out.push(`${q.id} : cédille interdite dans « ${s} »`)
       if (!b.audio && !q.ro.includes('____') && !q.ro.includes('**') && !tx(q.instruction).includes('phrase') && !tx(q.instruction).includes('expression'))
         out.push(`${q.id} : rien n'est ciblé dans la phrase`)
+      for (const th of q.theme ?? []) if (!RAISONS.includes(th)) out.push(`${q.id} : thème inconnu « ${th} »`)
     }
   return out
 }
 
-/** Test complet (toutes les questions) ou rapide (une question par niveau et par bloc, soit 12 questions). */
-export type PlacementMode = 'rapide' | 'complet'
+/**
+ * Test unique à longueur adaptative (plus de choix « rapide »/« complet » demandé à l'utilisateur,
+ * voir benchmark concurrents 2026-12-22 : aucune app étudiée ne fait poser ce choix).
+ * On commence toujours par le cœur (une question par niveau et par bloc, 12 questions). On s'arrête
+ * là sur un profil net ; on continue avec les questions restantes sur un profil avancé ou ambigu.
+ */
 
-/** Le test à passer : en mode rapide, la question du milieu de chaque niveau dans chaque bloc. */
-export function placementSubset(test: PlacementTest, mode: PlacementMode): PlacementTest {
-  if (mode === 'complet') return test
+/**
+ * Le cœur du test, toujours posé en premier (12 questions, rien n'est sauté : voir `shouldContinuePlacement`
+ * pour la suite). `startLevel` (déduit du niveau ressenti) ne fait que réordonner les blocs — niveau de
+ * départ de chaque bloc — sans changer ni les questions posées ni la règle d'arrêt. À niveau égal dans un
+ * bloc, `raisons` fait préférer l'item dont le thème correspond, sinon on garde celui du milieu.
+ */
+export function placementCore(test: PlacementTest, startLevel: Level = 'B1', raisons: Raison[] = []): PlacementTest {
+  const order = [startLevel, ...(['B1', 'B2', 'C1'] as Level[]).filter((l) => l !== startLevel)]
   const blocks = test.blocks.map((b) => {
     const picked: PlacementQuestion[] = []
-    for (const level of ['B1', 'B2', 'C1'] as Level[]) {
+    for (const level of order) {
       const qs = b.questions.filter((q) => q.level === level)
-      if (qs.length) picked.push(qs[Math.floor((qs.length - 1) / 2)])
+      if (!qs.length) continue
+      const themed = raisons.length ? qs.filter((q) => q.theme?.some((th) => raisons.includes(th))) : []
+      const pool = themed.length ? themed : qs
+      picked.push(pool[Math.floor((pool.length - 1) / 2)])
     }
     return { ...b, questions: picked }
   })
   return { ...test, blocks }
+}
+
+/** Les questions restantes (hors cœur), posées seulement si le cœur ne suffit pas à conclure. */
+export function placementContinuation(test: PlacementTest, core: PlacementTest): PlacementTest {
+  const asked = new Set(core.blocks.flatMap((b) => b.questions.map((q) => q.id)))
+  const blocks = test.blocks
+    .map((b) => ({ ...b, questions: b.questions.filter((q) => !asked.has(q.id)) }))
+    .filter((b) => b.questions.length > 0)
+  return { ...test, blocks }
+}
+
+/**
+ * Faut-il continuer après le cœur (12 questions), ou s'arrêter là ?
+ * Avis (benchmark 2026-12-22) : on s'arrête sur un profil net — débutant (B1 palier 1), B1 solide
+ * (palier 2), ou un sans-faute (rien à affiner : le cœur a déjà posé la seule question C1 de chaque
+ * bloc, la continuation n'apporte que du B1/B2 en plus). On continue sur un profil avancé ou ambigu
+ * avec au moins une erreur — B1 palier 3 (proche de B2), ou B2/C1 — pour affiner le niveau par
+ * compétence, comme le font Duolingo, Glossika ou Immerse.
+ */
+export function shouldContinuePlacement(coreResult: PlacementResult): boolean {
+  if (coreResult.correct === coreResult.total) return false
+  return coreResult.level !== 'B1' || coreResult.tier === 3
 }
 
 // ——— Premier lancement ———
