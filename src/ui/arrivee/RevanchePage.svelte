@@ -86,8 +86,9 @@
     <svg class="lan" viewBox="0 0 120 128" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
       {#each [20, 100] as x}
         <g transform="translate({x} 70)"><g class="torch" class:still={rm}>
-          <polygon points="0,-12 -4,0 0,2" fill="#e8933a"/><polygon points="0,-12 4,0 0,2" fill="#c4402f"/>
-          <polygon points="0,-7 -2,0 0,1" fill="#ffd23f"/><polygon points="0,-7 2,0 0,1" fill="#f0b42a"/>
+          <polygon points="0,-18 -6,0 0,3" fill="#e8933a"/><polygon points="0,-18 6,0 0,3" fill="#c4402f"/>
+          <polygon points="0,-11 -3.5,0 0,2" fill="#ffd23f"/><polygon points="0,-11 3.5,0 0,2" fill="#f0b42a"/>
+          <polygon points="0,-6 -1.5,0 0,1" fill="#fff4c2"/><polygon points="0,-6 1.5,0 0,1" fill="#f3e0a0"/>
         </g></g>
       {/each}
     </svg>
@@ -127,7 +128,7 @@
   .lan { position: absolute; inset: 0; width: 100%; height: 100%; }
   .torch { transform-box: fill-box; transform-origin: 50% 100%; animation: torch .6s ease-in-out infinite alternate; }
   .torch.still { animation: none; }
-  @keyframes torch { from { transform: scaleY(.92); } to { transform: scaleY(1.08); } }
+  @keyframes torch { from { transform: skewX(-4deg) scaleY(.9); } to { transform: skewX(4deg) scaleY(1.1); } }
   .bird { position: absolute; left: 7%; bottom: 23%; z-index: 3; transition: transform .35s cubic-bezier(.3, 1.2, .5, 1); }
   .bird img { display: block; }
   .bird .sw { position: absolute; left: 70px; top: 14px; transform: rotate(30deg); }

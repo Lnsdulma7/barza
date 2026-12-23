@@ -90,12 +90,12 @@
     <div class="fire">
       {#if rm}<div class="still" aria-hidden="true">{@html FLAMME}</div>
       {:else}
-        <div class="flame" bind:this={flameEl} aria-hidden="true" style="--sy:{0.22 + 0.55 * I};--sx:{0.5 + (W - 9) / 50 + 0.25 * I}">
+        <div class="flame" bind:this={flameEl} aria-hidden="true" style="--sy:{0.2 + 0.5 * I};--sx:{0.5 + (W - 9) / 50 + 0.25 * I}">
           <svg viewBox="0 0 72 80" preserveAspectRatio="none">
-            <g class="fl o"><polygon points="36,2 10,52 14,70 36,78" fill="#c4402f"/><polygon points="36,2 62,52 58,70 36,78" fill="#8f2a1c"/></g>
-            <g class="fl m"><polygon points="36,18 17,56 21,72 36,77" fill="#ff8c1a"/><polygon points="36,18 55,56 51,72 36,77" fill="#d96a12"/></g>
-            <g class="fl i"><polygon points="36,34 24,60 28,73 36,76" fill="#ffd23f"/><polygon points="36,34 48,60 44,73 36,76" fill="#f0b42a"/></g>
-            <g class="fl c"><polygon points="36,50 30,66 36,74" fill="#fff4c2"/><polygon points="36,50 42,66 36,74" fill="#f3e0a0"/></g>
+            <g class="tg o"><polygon points="36,2 10,52 14,70 36,78" fill="#c4402f"/><polygon points="36,2 62,52 58,70 36,78" fill="#8f2a1c"/></g>
+            <g class="tg m"><polygon points="36,18 17,56 21,72 36,77" fill="#ff8c1a"/><polygon points="36,18 55,56 51,72 36,77" fill="#d96a12"/></g>
+            <g class="tg i"><polygon points="36,34 24,60 28,73 36,76" fill="#ffd23f"/><polygon points="36,34 48,60 44,73 36,76" fill="#f0b42a"/></g>
+            <g class="tg c"><polygon points="36,50 30,66 36,74" fill="#fff4c2"/><polygon points="36,50 42,66 36,74" fill="#f3e0a0"/></g>
           </svg>
         </div>
       {/if}
@@ -128,16 +128,16 @@
 
 <style>
   .s1 { background: radial-gradient(120% 70% at 50% 62%, #6a2a0c 0%, #2a1209 52%, var(--bg) 100%); }
-  .ov { position: absolute; top: calc(48px + env(safe-area-inset-top)); left: 0; right: 0; text-align: center; z-index: 3; }
+  .ov { position: absolute; top: calc(40px + env(safe-area-inset-top)); left: 0; right: 0; text-align: center; z-index: 3; }
   .halo { position: absolute; left: 10%; right: 10%; top: 12%; bottom: 0; background: radial-gradient(closest-side, rgba(255, 140, 26, .4), transparent); }
   .fire { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); width: min(78vw, 300px); }
   .flame, .still { display: block; width: 100%; aspect-ratio: 72 / 80; }
   .flame { display: flex; align-items: flex-end; justify-content: center; }
   .flame svg { width: 72%; height: 100%; overflow: visible; transform-origin: 50% 100%; transform: scale(var(--sx), var(--sy)); }
-  .fl { transform-box: fill-box; transform-origin: 50% 100%; animation: flick 0.9s ease-in-out infinite alternate; }
-  .fl.m { animation-duration: 0.7s; animation-delay: -0.2s; }
-  .fl.i { animation-duration: 0.55s; animation-delay: -0.35s; }
-  .fl.c { animation-duration: 0.45s; }
+  .tg { transform-box: fill-box; transform-origin: 50% 100%; animation: flick 0.9s ease-in-out infinite alternate; }
+  .tg.m { animation-duration: 0.7s; animation-delay: -0.2s; }
+  .tg.i { animation-duration: 0.55s; animation-delay: -0.35s; }
+  .tg.c { animation-duration: 0.45s; }
   @keyframes flick { from { transform: skewX(-3deg) scaleY(0.96); } to { transform: skewX(3deg) scaleY(1.04); } }
   .still :global(svg) { width: 60%; margin: 8% auto 0; display: block; }
   .logs { width: 100%; margin-top: -9%; position: relative; }
