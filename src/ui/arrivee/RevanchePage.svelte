@@ -33,27 +33,12 @@
   let shake = $state(false)
   let show = $state(rm ? 9 : 0)
   let cv = $state<HTMLCanvasElement>()
-  let flameCv = $state<HTMLCanvasElement>()
   const tl = new Timeline()
   let fx: Confetti | undefined
   const bars = 5
   const hpLeft = $derived(rm ? 0 : Math.max(0, bars - Math.round((hit * bars) / nHits)))
 
   onMount(() => {
-    if (flameCv && !rm) {
-      const c = flameCv.getContext('2d')!
-      let t = 0
-      tl.loop((dt) => {
-        t += dt
-        c.clearRect(0, 0, 120, 128)
-        for (const x of [7, 113]) {
-          const f = (Math.sin(t * 17 + x) + Math.sin(t * 7)) * 0.5
-          c.fillStyle = '#ff8c1a'; c.fillRect(x - 1, 66, 3, 4)
-          c.fillStyle = '#ffd23f'; c.fillRect(x, 66 + (f > 0 ? 0 : 1), 1, 3)
-          c.fillStyle = `rgba(255,180,60,${0.12 + f * 0.04})`; c.fillRect(x - 4, 62, 9, 10)
-        }
-      }, 8)
-    }
     if (rm) return
     if (cv) fx = new Confetti(cv, rm)
     const A = audio
@@ -98,7 +83,15 @@
 <section class="ar-pg v2">
   <div class="ar-stage" aria-hidden="true">
     <img class="bg" src={arene} alt="" />
-    <canvas class="lan ar-px" bind:this={flameCv} width="120" height="128"></canvas>
+    <svg class="lan" viewBox="0 0 120 128" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      {#each [20, 100] as x}
+        <g transform="translate({x} 70)"><g class="torch" class:still={rm}>
+          <polygon points="0,-18 -6,0 0,3" fill="#e8933a"/><polygon points="0,-18 6,0 0,3" fill="#c4402f"/>
+          <polygon points="0,-11 -3.5,0 0,2" fill="#ffd23f"/><polygon points="0,-11 3.5,0 0,2" fill="#f0b42a"/>
+          <polygon points="0,-6 -1.5,0 0,1" fill="#fff4c2"/><polygon points="0,-6 1.5,0 0,1" fill="#f3e0a0"/>
+        </g></g>
+      {/each}
+    </svg>
     <div class="bird" class:lunge class:jump>
       <img class="ar-px" src={won ? hourra : encourage} width={won ? 123 : 96} alt="" />
       <img class="ar-px sw" src={epee} width="56" alt="" />
@@ -133,6 +126,9 @@
   .v2 { background: #120b22; }
   .bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center bottom; }
   .lan { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .torch { transform-box: fill-box; transform-origin: 50% 100%; animation: torch .6s ease-in-out infinite alternate; }
+  .torch.still { animation: none; }
+  @keyframes torch { from { transform: skewX(-4deg) scaleY(.9); } to { transform: skewX(4deg) scaleY(1.1); } }
   .bird { position: absolute; left: 7%; bottom: 23%; z-index: 3; transition: transform .35s cubic-bezier(.3, 1.2, .5, 1); }
   .bird img { display: block; }
   .bird .sw { position: absolute; left: 70px; top: 14px; transform: rotate(30deg); }
