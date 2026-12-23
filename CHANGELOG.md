@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.199.0 — 2026-12-23
+
+- « Je ne peux pas écouter » et « Je ne peux pas parler » : phrase soulignée, sans cadre, placée sous le bouton d’action.
+
 ## 0.198.0 — 2026-12-23
 
 - Session du jour : quitter en cours de route ne fait plus recommencer. On reprend à la même question, le même jour (l'accueil affiche « Reprendre là où tu t'es arrêté »).
