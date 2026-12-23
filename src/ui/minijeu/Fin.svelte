@@ -27,7 +27,7 @@
 <section class="fin">
   <div class="grow"></div>
   <div class="top">
-    <img class="px" src={vulpita(won ? 'fiere' : 'decue')} alt={won ? t('minijeuFin.fiere') : t('minijeuFin.decue')} width="130" height="139" />
+    <img src={vulpita(won ? 'fiere' : 'decue')} alt={won ? t('minijeuFin.fiere') : t('minijeuFin.decue')} width="130" height="141" />
     <span class="label">{label}</span>
     <h1>{won ? t('minijeuFin.bravo', { nom: t('profil.nom') }) : t('minijeuFin.pasCetteFois')}</h1>
     <span class="muted s14">{sub}</span>
@@ -67,7 +67,6 @@
   .ret { display: flex; flex-direction: column; gap: 6px; padding: 10px 14px; font-size: 14px; }
   .label { font-size: 13px; font-weight: 700; color: var(--ocre); }
   .ret .label { color: var(--text-2); }
-  .px { image-rendering: pixelated; }
   .link { min-height: 52px; background: none; border: 0; color: var(--text-2); font: inherit; font-size: 15px; cursor: pointer; }
   .s14 { font-size: 14px; } .s13 { font-size: 13px; } .s12 { font-size: 12px; }
 </style>
