@@ -193,6 +193,7 @@ export const marche = {
   ecrisMot: 'Write the word',
   taPhraseAria: 'Your sentence',
   formePour: 'Form for {personne}',
+  jaugeEssai: '{repris} done again, {manques} missed, {restants} to go',
   deuxiemeEssai: 'Second try',
   taReponse: 'Your answer',
   reponse: 'Answer',

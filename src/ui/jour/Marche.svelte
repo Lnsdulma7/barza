@@ -112,6 +112,8 @@
   let fiche = $derived(isConj && m ? FICHES[(m as ConjMarche).tense] : undefined)
   let explicationTitre = $derived(tx(m?.title) || t('explication.titreDefaut'))
   /** Bonne réponse à montrer (encadré de verdict et rappel de la feuille). */
+  /** Toutes les questions du premier passage sont faites : on est dans les deuxièmes essais. */
+  let enRattrapage = $derived(run.retryQueued > 0 && (q?.retry ?? false))
   let attendu = $derived(q ? (q.solution ?? fill(q.ro, q.answer)) : '')
   /** Réponse donnée remise dans la phrase, pour qu'elle se compare à `attendu` (revue UX/UI). */
   let donne = $derived(q && given ? fill(q.ro, given.split('|').join(' ')) : '')
@@ -221,7 +223,7 @@
 <svelte:window onkeydown={onKey} />
 
 {#snippet ladder()}
-  <div class="ladder" aria-label={t('marche.etapeAria', { etape: ladderNames[step] })}>
+  <div class="ladder" class:dim={enRattrapage} aria-label={t('marche.etapeAria', { etape: ladderNames[step] })}>
     {#each ladderNames as l, i}
       <span class="rung" class:done={i < step} class:cur={i === step} aria-label={l}>{ladderShort[i]}</span>
     {/each}
@@ -230,10 +232,34 @@
 
 {#snippet top()}
   <div class="top">
-    <div class="progress" role="progressbar" aria-label={t('commun.progression')} aria-valuemin="0" aria-valuemax={run.total} aria-valuenow={shown}>
-      <div style:width="{(shown / Math.max(1, run.total)) * 100}%"></div>
-    </div>
-    <span class="count">{shown}/{run.total}</span>
+    {#if enRattrapage}
+      <!-- Deuxième essai : la même jauge, découpée en un cran par question à reprendre (choix de Léo). -->
+      <div
+        class="progress seg"
+        class:dense={run.retryQueued > 6}
+        role="progressbar"
+        aria-label={t('marche.deuxiemeEssai')}
+        aria-valuemin="0"
+        aria-valuemax={run.retryQueued}
+        aria-valuenow={run.retries.length}
+        aria-valuetext={t('marche.jaugeEssai', {
+          repris: run.retries.filter((r) => r === 'ok').length,
+          manques: run.retries.filter((r) => r === 'ko').length,
+          restants: run.retryQueued - run.retries.length,
+        })}
+      >
+        {#each { length: run.retryQueued } as _, i}
+          <span class="cran" class:ok={run.retries[i] === 'ok'} class:ko={run.retries[i] === 'ko'} class:cur={i === run.retries.length}></span>
+        {/each}
+      </div>
+      <!-- Pas de compteur ici : les crans comptent déjà, et un « 0/3 » après « 8/10 » se lit comme une régression. -->
+      <span class="phase">{t('marche.deuxiemeEssai')}</span>
+    {:else}
+      <div class="progress" role="progressbar" aria-label={t('commun.progression')} aria-valuemin="0" aria-valuemax={run.total} aria-valuenow={shown}>
+        <div style:width="{(shown / Math.max(1, run.total)) * 100}%"></div>
+      </div>
+      <span class="count">{shown}/{run.total}</span>
+    {/if}
     <button class="icon" aria-label={t('commun.quitter')} onclick={() => (confirmExit = true)}>
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
@@ -342,7 +368,6 @@
       {:else}
         <p lang="ro" class="sentence">{q.ro.split('___')[0]}<span class="hole">{(q.choices ? picked : typed) || '?'}</span>{q.ro.split('___')[1]}</p>
       {/if}
-      {#if q.retry}<span class="muted small">{t('marche.deuxiemeEssai')}</span>{/if}
     </div>
     <div class="spacer"></div>
     {#if verdict}
@@ -434,6 +459,16 @@
   .top { display: flex; align-items: center; gap: 12px; padding-top: 16px; }
   .progress { flex: 1; height: 10px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
   .progress div { height: 100%; background: var(--ocre); transition: width .3s; }
+  /* Deuxième essai : un cran par question à reprendre, même grain que la jauge ci-dessus. */
+  .progress.seg { display: flex; gap: 4px; background: none; overflow: visible; }
+  .progress.seg.dense { gap: 3px; }
+  .progress.seg.dense .cran { border-radius: 4px; }
+  .cran { flex: 1; height: 10px; border-radius: 999px; background: var(--cran-avenir); transition: background .25s, box-shadow .25s; }
+  .cran.ok { background: var(--ocre); }
+  .cran.ko { background: var(--cran-manque); }
+  /* Creux cerclé : un remplissage ambré faisait compter le cran en cours comme déjà repris. */
+  .cran.cur { background: var(--surface-2); box-shadow: inset 0 0 0 2px var(--ocre); }
+  .phase { font-size: 12px; font-weight: 700; color: var(--ocre); flex: none; }
   .count { font-size: 13px; font-weight: 600; color: var(--text-2); font-variant-numeric: tabular-nums; min-width: 3ch; text-align: right; }
   /* Zone tactile 44 px ; la marge négative aligne l'icône sur la marge de 20 px de la page. */
   .icon { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; margin-right: -10px; }
@@ -443,6 +478,8 @@
   .ctx-kind { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .ctx-title { margin: 0; font-size: 15px; font-weight: 600; line-height: 1.3; text-wrap: balance; display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .ladder { display: flex; gap: 4px; }
+  /* Pendant le deuxième essai, l'échelle redescendrait à l'étape d'origine de la question : on l'estompe. */
+  .ladder.dim { opacity: .45; }
   /* Mots courts, une seule ligne ; toutes les pastilles ont 2 px de bordure pour garder la même hauteur. */
   .rung { flex: 1 1 0; min-width: 0; text-align: center; font-size: 12px; font-weight: 700; line-height: 1.2; white-space: nowrap; padding: 5px 2px; border-radius: 999px; box-sizing: border-box; border: 2px dashed var(--line); color: var(--text-2); }
   .rung.done { background: var(--ocre); color: #1c140c; border-color: var(--ocre); }

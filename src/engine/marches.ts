@@ -312,10 +312,21 @@ function conjTableQ(m: ConjMarche, v: VerbItem, i: number, rng: Rng): MarcheQ {
 
 // ————— Déroulé —————
 
-export interface MarcheRun { queue: MarcheQ[]; answered: number; firstTry: number; total: number; combo: number; bestCombo: number }
+export interface MarcheRun {
+  queue: MarcheQ[]
+  answered: number
+  firstTry: number
+  total: number
+  combo: number
+  bestCombo: number
+  /** Questions renvoyées en deuxième essai depuis le début de la marche (= nombre de crans de la jauge). */
+  retryQueued: number
+  /** Résultat de chaque deuxième essai déjà joué, dans l'ordre. */
+  retries: ('ok' | 'ko')[]
+}
 
 export function startRun(qs: MarcheQ[]): MarcheRun {
-  return { queue: qs, answered: 0, firstTry: 0, total: qs.length, combo: 0, bestCombo: 0 }
+  return { queue: qs, answered: 0, firstTry: 0, total: qs.length, combo: 0, bestCombo: 0, retryQueued: 0, retries: [] }
 }
 
 /** Corrige une réponse (choix ou saisie ; « presque » = diacritiques oubliés, accepté). */
@@ -336,13 +347,16 @@ export function answerRun(r: MarcheRun, v: Verdict): MarcheRun {
   if (!q) return r
   const ok = v !== 'faux'
   const combo = v === 'juste' ? r.combo + 1 : v === 'presque' ? r.combo : 0
+  const requeued = !ok && !q.retry
   return {
     ...r,
-    queue: !ok && !q.retry ? [...rest, { ...q, retry: true }] : rest,
+    queue: requeued ? [...rest, { ...q, retry: true }] : rest,
     answered: r.answered + (q.retry ? 0 : 1),
     firstTry: r.firstTry + (ok && !q.retry ? 1 : 0),
     combo,
     bestCombo: Math.max(r.bestCombo, combo),
+    retryQueued: r.retryQueued + (requeued ? 1 : 0),
+    retries: q.retry ? [...r.retries, ok ? 'ok' : 'ko'] : r.retries,
   }
 }
 

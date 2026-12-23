@@ -194,6 +194,7 @@ export const marche = {
   ecrisMot: 'Écris le mot',
   taPhraseAria: 'Ta phrase',
   formePour: 'Forme pour {personne}',
+  jaugeEssai: '{repris} repris, {manques} manqués, {restants} à reprendre',
   deuxiemeEssai: 'Deuxième essai',
   taReponse: 'Ta réponse',
   reponse: 'Réponse',

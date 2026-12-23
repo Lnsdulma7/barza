@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.157.0
+
+Le deuxième essai se voit enfin : la jauge se découpe en un cran par question à reprendre.
+
+- Pendant la phase de reprise, la barre de progression devient une rangée de crans, un par question à refaire (demande de Léo). Même hauteur, même rayon, même ocre que la barre normale
+- Quatre états lisibles sans couleur seule : repris (plein), en cours (creux cerclé), manqué (sourd), à venir (vide). Variables de thème dédiées, car un mélange unique s'inversait en thème clair
+- Le compteur chiffré disparaît pendant la reprise, remplacé par « Deuxième essai » : un « 0/3 » après « 8/10 » se lisait comme une régression (revue UX/UI)
+- L'échelle Voir / Aidé / Seul s'estompe pendant la reprise, au lieu de redescendre à l'étape d'origine de la question
+
 ## 0.156.0
 
 - « Comprendre pourquoi » arrive aussi dans les exercices de grammaire d'Apprendre. Le lien « Revoir la règle », qui faisait quitter la session, est remplacé par la feuille : la leçon s'ouvre par-dessus et l'exercice reste derrière.
