@@ -78,6 +78,11 @@ describe('scène : roulé-boulé, bulle, départ en courant', () => {
     }
   })
 
+  it('commence chaque mouvement par sa première image', () => {
+    const debuts = [['voila', d.pose], ['allez', d.bulle], ['bondit', d.bond], ['surplace', d.course], ['file', d.depart]] as const
+    for (const [mouvement, instant] of debuts) expect(imageA(segments, d, instant), mouvement).toBe(segments[mouvement][0])
+  })
+
   it('demande toujours une image qui existe, et joue chaque mouvement en entier', () => {
     const vues = new Set<number>()
     for (let i = 0; i < (d.sorti + 1) * FPS; i++) {

@@ -96,8 +96,8 @@ export function plume(d: Deroule, t: number): string {
   const k = borne(depuis / 1.9)
   const reste = (1 - k) ** 1.2
   const balance = Math.sin(depuis * 4.4)
-  // Aspirée par le départ, elle monte un peu avant de redescendre.
-  const y = -0.1 - 3 * reste * pop(depuis / 0.3)
+  // Arrachée à hauteur du dos, elle monte un peu avant de redescendre.
+  const y = -0.1 - 3 * reste * (0.7 + 0.3 * pop(depuis / 0.3))
   const x = 0.3 + 0.95 * balance * reste
   const angle = -8 + 34 * Math.cos(depuis * 4.4) * reste
   return `<ellipse cx="${(x + 0.12).toFixed(3)}" cy="0" rx="${(0.72 - 0.3 * reste).toFixed(3)}" ry=".07" fill="#2a1d16" opacity="${(0.16 * (1 - reste)).toFixed(3)}"/>`

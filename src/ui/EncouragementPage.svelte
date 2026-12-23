@@ -159,14 +159,13 @@
 
   <div class="regle" bind:clientWidth={unite} aria-hidden="true"></div>
   <div class="scene" class:cachee={horloge === null && !secours}>
-    {#if !immobile}<svg class="fx" viewBox="-0.5 -0.5 1 1" aria-hidden="true">{@html poussiere(deroule, instant, demi)}</svg>{/if}
+    {#if !immobile}<svg class="fx" viewBox="-0.5 -0.5 1 1" aria-hidden="true">{@html poussiere(deroule, instant, demi) + plume(deroule, instant)}</svg>{/if}
     {#if secours}
       <div class="secours"><Cigogne humeur="hourra" taille={Math.min(230, unite * 4.4)} /></div>
     {:else}
       <canvas bind:this={toile} width={TAILLE_IMAGE} height={TAILLE_IMAGE} style:--cote={COTE} style:--sol={SOL}
         style:transform="translateX({x * unite}px) skewX({-7 * etire}deg) scaleX({1 + 0.1 * etire})"></canvas>
     {/if}
-    {#if !immobile}<svg class="fx" viewBox="-0.5 -0.5 1 1" aria-hidden="true">{@html plume(deroule, instant)}</svg>{/if}
     <div class="dit" id="enc-bulle" style={styleBulle}><Bulle {texte} forte pointe="calc(50% + var(--u) * .3)" /></div>
   </div>
 
@@ -208,7 +207,7 @@
   /* Le drapeau d'arrivée, en pastille au bout de la jauge. */
   .jauge b {
     position: absolute; right: -16px; top: -9px; width: 32px; height: 32px; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 0 0 1.5px #2a1d16;
-    background: conic-gradient(#fff 25%, #2a1d16 0 50%, #fff 0 75%, #2a1d16 0) 50% 50% / 13px 13px;
+    background: conic-gradient(#fff 25%, #2a1d16 0 50%, #fff 0 75%, #2a1d16 0) 50% 50% / 10px 10px;
   }
 
   .go { position: absolute; left: 16px; right: 16px; bottom: calc(24px + env(safe-area-inset-bottom)); width: auto; max-width: 420px; margin: 0 auto; animation: up .3s .45s both; }

@@ -46,9 +46,10 @@ export function derouler(segments: Segments, texte: string): Deroule {
 }
 
 /** Image de Barza à l'instant `t`. */
-export function imageA(segments: Segments, d: Deroule, t: number): number {
-  // Un centième d'image d'avance : 0,9583 × 24 doit donner 23, pas 22,99.
-  const rang = (dt: number) => Math.floor(dt * FPS + 0.01)
+export function imageA(segments: Segments, d: Deroule, instant: number): number {
+  // Un centième d'image d'avance : un instant qui tombe pile sur un changement donne la nouvelle image, malgré les arrondis.
+  const t = instant + 0.01 / FPS
+  const rang = (dt: number) => Math.floor(dt * FPS)
   const jouer = (s: Segment, dt: number) => segments[s][0] + borne(rang(dt), 0, segments[s][1] - 1)
   const boucler = (s: Segment, dt: number) => segments[s][0] + (rang(dt) % segments[s][1])
   if (t < d.pose) return jouer('roule', t)
