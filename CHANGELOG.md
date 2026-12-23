@@ -1,12 +1,21 @@
 # Changelog
 
-## 0.196.0 — 2026-12-23
+## 0.197.0 — 2026-12-23
 
 Parcours d'entrée et test de niveau.
 
-- Le test affiche une seule jauge continue, sans numéro de question (le cœur remplit les trois quarts, la suite éventuelle le dernier quart ; elle ne recule jamais)
-- La barre d'étapes du premier lancement ne passe plus de 7 à 2 crans quand on touche « English » : l'anglais suit le même parcours que le roumain (niveau ressenti, raisons, promesse)
+- Test de niveau : une seule salve de 10 questions, chacune choisie selon les réponses précédentes (plus de suite « affiner »), pour toutes les langues
+- Une seule jauge continue, sans numéro de question ; la carte « test en pause » de l'accueil n'en affiche plus non plus
+- Sans voix pour l'écoute, les 10 questions sont prises dans les autres blocs
+- La barre d'étapes du premier lancement ne passe plus de 7 à 2 crans quand on touche « English » : l'anglais suit le même parcours que le roumain
 - « Pourquoi apprends-tu cette langue ? » (évite « le anglais »)
+
+## 0.196.0 — 2026-12-23
+
+Grammaire anglaise rangée en 5 thèmes : les 50 leçons étaient toutes sous un thème intitulé « en ».
+
+- Thèmes : bases, temps, si et conditions, comparer-compter-relier, passif-discours rapporté-formes (interface française et anglaise ; les autres langues retombent sur l'anglais)
+- L'attribut `lang` des textes de la session du jour et des leçons suit la langue apprise (il était fixé sur le roumain)
 
 ## 0.195.0 — 2026-12-23
 

@@ -8,6 +8,11 @@ export const grammaireMoteur = {
     adjectifs: { title: 'Adjectives and comparison', summary: 'Agreement, adjective position, cel mai.', topics: 'agreement, position, cel mai' },
     nombres: { title: 'Prepositions and numbers', summary: 'Counting, telling the time and prices, prepositions and their case.', topics: 'doi/două, “de” from 20, times, prices' },
     syntaxe: { title: 'Syntax and negation', summary: 'Relative clauses, double negation, reported speech.', topics: 'care/căruia, double negation' },
+    enbase: { title: 'English basics', summary: 'To be, to have, there is, can, like, the time, places.', topics: 'to be, have, there is, can, like, want' },
+    entemps: { title: 'Tenses', summary: 'Present, past, future: when and how to say what happens.', topics: 'past simple, present perfect, going to, used to' },
+    enconditions: { title: 'If and conditions', summary: 'Hypotheses, wishes and regrets.', topics: 'conditionals, wish, unless, subjunctive' },
+    enstructures: { title: 'Compare, count, connect', summary: 'Comparisons, quantities, relative clauses and linking words.', topics: 'comparatives, some/any, who/which, although' },
+    envoix: { title: 'Passive, reported speech, forms', summary: 'Saying who does what another way: passive, reporting, causatives.', topics: 'passive, reported speech, make/let/have/get, phrasal verbs' },
   },
   instructions: {
     cloze: 'Complete the sentence',

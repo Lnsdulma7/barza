@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { getTargetLang } from '../../engine/langs'
   // Feuille « Comprendre pourquoi » (option E1, validée par Léo le 2026-12-22) : une vraie explication
   // de la notion, ouverte par-dessus l'exercice et sans le quitter. On la ferme, l'encadré de verdict est
   // toujours là, on clique sur Continuer.
@@ -107,9 +108,9 @@
     {#if expected}
       <div class="rappel">
         {#if given}
-          <span class="col"><span class="k">{t('marche.taReponse')}</span><span class="bad" lang="ro">{given}</span></span>
+          <span class="col"><span class="k">{t('marche.taReponse')}</span><span class="bad" lang={getTargetLang()}>{given}</span></span>
         {/if}
-        <span class="col"><span class="k">{t('marche.reponseAttendue')}</span><b lang="ro">{expected}</b></span>
+        <span class="col"><span class="k">{t('marche.reponseAttendue')}</span><b lang={getTargetLang()}>{expected}</b></span>
       </div>
     {/if}
   </div>
@@ -131,7 +132,7 @@
       <h3>{t('explication.phrases')}</h3>
       {#each examples.slice(0, 3) as ex}
         <div class="ex">
-          <span class="grow"><b lang="ro">{ex.text}</b><br /><span class="muted small">{ex.fr}</span></span>
+          <span class="grow"><b lang={getTargetLang()}>{ex.text}</b><br /><span class="muted small">{ex.fr}</span></span>
           {#if canSpeak()}
             <button class="listen" aria-label={t('commun.ecouter')} onclick={() => speakTarget(ex.text)}><SonIcone size={20} /></button>
           {/if}

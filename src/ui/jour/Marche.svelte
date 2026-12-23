@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { getTargetLang } from '../../engine/langs'
   import { t } from '../../i18n'
   import { tx, type Localized } from '../../engine/langs'
   import SonIcone from '../SonIcone.svelte'
@@ -294,7 +295,7 @@
     <div class="end-head">
       <Cigogne humeur={passed ? 'fiere' : 'encourage'} taille={104} />
       <div class="end-title">
-        <span lang="ro" class="ocre bold">{t(passed ? 'sessionJour.bravo' : 'sessionJour.bine', { nom: t('profil.nom') })}</span>
+        <span lang={getTargetLang()} class="ocre bold">{t(passed ? 'sessionJour.bravo' : 'sessionJour.bine', { nom: t('profil.nom') })}</span>
         <h1>{passed ? t('marche.franchie') : t('marche.aRefaire')}</h1>
         <span class="score">{t('marche.reussites', { n: run.firstTry, total: run.total })}</span>
       </div>
@@ -327,7 +328,7 @@
       {#if !isConj}
         {#each (m as GramMarche).show as r}
           <div class="show-row">
-            <span lang="ro" class="show-ro">
+            <span lang={getTargetLang()} class="show-ro">
               {#if r.hi}{@const i = r.ro.indexOf(r.hi)}{r.ro.slice(0, i)}<b class="hi">{r.hi}</b>{r.ro.slice(i + r.hi.length)}{:else}{r.ro}{/if}
             </span>
             <span class="muted small">{r.fr}</span>
@@ -335,7 +336,7 @@
         {/each}
       {:else}
         <span class="muted small">{patternVerb?.inf} · {patternVerb?.fr}</span>
-        <div class="pattern" lang="ro">
+        <div class="pattern" lang={getTargetLang()}>
           {#each pattern as row}
             <span class="muted">{row.person}</span>
             <span class="form">{#each row.parts as p}{#if p.hi}<b class="hi">{p.t}</b>{:else}{p.t}{/if}{/each}</span>
@@ -344,7 +345,7 @@
       {/if}
       <div class="ally">
         <img src={allySprite(m.ex.who, 'parle')} alt="" width="40" height="43" />
-        <span class="grow"><b lang="ro">{m.ex.ro}</b><br /><span class="muted small">{m.ex.fr}</span></span>
+        <span class="grow"><b lang={getTargetLang()}>{m.ex.ro}</b><br /><span class="muted small">{m.ex.fr}</span></span>
         {#if canSpeak()}<button class="listen" aria-label={t('commun.ecouter')} onclick={listenIntro}><SonIcone size={22} /></button>{/if}
       </div>
     </div>
@@ -360,15 +361,15 @@
       <span class="label">{q.kind ? t('marche.autrementType', { type: kindLabel(q.kind) }) : q.choices ? (q.phase === 'aide' ? t('marche.bonMot') : t('marche.choisis')) : t('marche.ecrisMot')}{q.label ? ` · ${q.label}` : ''}</span>
       {#if q.kind !== 'error'}<span class="muted">{q.fr}</span>{/if}
       {#if q.kind === 'order'}
-        <div class="tray" lang="ro" aria-label={t('marche.taPhraseAria')}>
+        <div class="tray" lang={getTargetLang()} aria-label={t('marche.taPhraseAria')}>
           {#each placed as i}<button class="tile" onclick={() => !verdict && toggleTile(i)}>{q.tiles![i]}</button>{/each}
         </div>
       {:else if q.kind === 'error'}
         <p class="sentence small-s">{q.fr}</p>
       {:else if q.kind === 'tense'}
-        <p lang="ro" class="sentence">{q.ro}</p>
+        <p lang={getTargetLang()} class="sentence">{q.ro}</p>
       {:else if q.kind === 'table'}
-        <div class="table" lang="ro">
+        <div class="table" lang={getTargetLang()}>
           {#each q.cells! as c, i}
             {@const k = blanks.findIndex((b) => b.i === i)}
             <span class="muted">{c.person}</span>
@@ -378,15 +379,15 @@
           {/each}
         </div>
       {:else}
-        <p lang="ro" class="sentence">{q.ro.split('___')[0]}<span class="hole">{(q.choices ? picked : typed) || '?'}</span>{q.ro.split('___')[1]}</p>
+        <p lang={getTargetLang()} class="sentence">{q.ro.split('___')[0]}<span class="hole">{(q.choices ? picked : typed) || '?'}</span>{q.ro.split('___')[1]}</p>
       {/if}
     </div>
     <div class="spacer"></div>
     {#if verdict}
       <div class="feedback {title?.tone ?? verdict}" role="status" use:eclatVerdict={eclatPourTon(title?.tone ?? verdict)}>
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
-        {#if verdict === 'faux' && given}<div class="pair"><span class="grow"><span class="muted small">{t('marche.taReponse')}</span><span lang="ro" class="strike">{donne}</span></span></div>{/if}
-        <div class="pair"><span class="grow"><span class="muted small">{verdict === 'juste' ? t('marche.reponse') : t('marche.reponseAttendue')}</span><span lang="ro" class="bold">{attendu}</span></span>
+        {#if verdict === 'faux' && given}<div class="pair"><span class="grow"><span class="muted small">{t('marche.taReponse')}</span><span lang={getTargetLang()} class="strike">{donne}</span></span></div>{/if}
+        <div class="pair"><span class="grow"><span class="muted small">{verdict === 'juste' ? t('marche.reponse') : t('marche.reponseAttendue')}</span><span lang={getTargetLang()} class="bold">{attendu}</span></span>
           {#if canSpeak()}<button class="listen" aria-label={t('commun.ecouter')} onclick={() => speakTarget(q!.speak)}><SonIcone size={22} /></button>{/if}
         </div>
         {#if verdict === 'presque'}<p class="small">{t('marche.presque')}</p>{/if}
@@ -403,7 +404,7 @@
       </div>
     {:else}
       {#if q.kind === 'order'}
-        <div class="bank" lang="ro" aria-label={t('marche.motsAria')}>
+        <div class="bank" lang={getTargetLang()} aria-label={t('marche.motsAria')}>
           {#each q.tiles! as tile, i}<button class="tile" class:used={placed.includes(i)} disabled={placed.includes(i)} onclick={() => toggleTile(i)}>{tile}</button>{/each}
         </div>
       {:else if q.kind === 'table'}
@@ -413,12 +414,12 @@
       {:else if q.choices}
         <div class="choices" class:long={q.kind === 'error'} role="radiogroup" aria-label={t('marche.propositions')}>
           {#each q.choices as c}
-            <button role="radio" aria-checked={picked === c} lang="ro" class="choice" class:sel={picked === c} onclick={() => (picked = c)}>{c}</button>
+            <button role="radio" aria-checked={picked === c} lang={getTargetLang()} class="choice" class:sel={picked === c} onclick={() => (picked = c)}>{c}</button>
           {/each}
         </div>
       {:else}
         <label class="field"><span class="muted small">{t('marche.taReponse')}</span>
-          <input bind:value={typed} lang="ro" autocomplete="off" autocapitalize="off" spellcheck="false" {...{ autocorrect: 'off' }} />
+          <input bind:value={typed} lang={getTargetLang()} autocomplete="off" autocapitalize="off" spellcheck="false" {...{ autocorrect: 'off' }} />
         </label>
         <div class="letters" aria-label={t('marche.lettresAria')}>
           {#each LETTERS as l}<button class="letter" onpointerdown={(e) => e.preventDefault()} onclick={() => insertLetter(l)}>{l}</button>{/each}

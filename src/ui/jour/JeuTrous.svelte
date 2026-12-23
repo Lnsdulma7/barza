@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { getTargetLang } from '../../engine/langs'
   import { t } from '../../i18n'
   import { allyShort } from '../../i18n/helpers'
   // Jeu du début de session, version « Rejouer la scène » (maquette B de la planche, validée par Léo) :
@@ -97,7 +98,7 @@
     {:else}
       <div class="choices" role="group" aria-label={t('jeuTrous.propositions')}>
         {#each r.choices as c, k}
-          <button class="choice" lang="ro" class:ko={wrong.includes(k)} disabled={wrong.includes(k)} onclick={() => pick(k)}>{c}</button>
+          <button class="choice" lang={getTargetLang()} class:ko={wrong.includes(k)} disabled={wrong.includes(k)} onclick={() => pick(k)}>{c}</button>
         {/each}
         {#if wrong.length}<p class="hint small13 muted" role="status">{t('jeuTrous.presque')}</p>{/if}
       </div>
@@ -116,7 +117,7 @@
         <span>{t('jeuTrous.barza')}</span>
       {/if}
     </div>
-    <div class="bubble" lang="ro">
+    <div class="bubble" lang={getTargetLang()}>
       {#if x.mode === 'phrase'}
         {x.before}<span class="hole" class:filled={done || (x === r && solved)}>{done || (x === r && solved) ? x.answer : ' '}</span>{x.after}
       {:else}
