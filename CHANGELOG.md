@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.172.0 — 2026-12-23
+## 0.175.0 — 2026-12-23
 
 Barza de profil redessinée en volume, comme dans les scènes du feu.
 
@@ -8,6 +8,22 @@ Barza de profil redessinée en volume, comme dans les scènes du feu.
 - **Partout où elle est de profil** : sessions, profil, vestiaire, pages plein écran, fêtes, carte postale, page « De retour au nid ». Les 19 accessoires sont recalés ; les coiffes cachent la huppe, les lunettes sont dessinées de profil. Barza cligne des yeux, et son aile bat depuis l'épaule quand elle fête
 - **Ouverture de l'app « Le pli »** (choisie le 2026-12-19) : une feuille se plie en quatre, devient Barza dans une salve de confettis, puis le salut du moment et sa traduction ; froissements de papier, țambal et clochettes. Elle remplace « Point de croix »
 - **Icônes** : Barza découpée dans du papier crème sur un fond rouge plié (PWA, Android, iOS, pastille de notification). Nouveaux noms de fichiers, pour que le téléphone voie le changement
+
+## 0.174.0 — 2026-12-23
+
+Quitter le test de niveau et le reprendre plus tard (parcours d'entrée, écrans 11 et 16).
+
+- La croix du test ouvre « Quitter le test ? » : « Continuer le test » ou « Quitter et reprendre plus tard » ; les réponses sont gardées (`profile.testEnPause`) et le test reprend à la première question sans réponse
+- Accueil : carte « Test de niveau en pause · Question n sur 12 · environ 3 min » avec « Reprendre le test », jusqu'à la fin du test
+- Un test déjà avancé au-delà du cœur garde son score à la sortie (comportement inchangé)
+
+## 0.172.0 — 2026-12-23
+
+L'école des cigognes redessinée, avec le Barza de la nouvelle scène du feu.
+
+- **Scène de l'école** (printemps, en journée) : Barza, les trois élèves, le maître, la forêt et le papillon sont refaits en papier plié plus fin
+- Le papillon se pose maintenant sur une marguerite ; Barza tourne la tête en douceur pour le regarder, puis revient au tableau. Le maître ne bouge que son bâton
+- Poids des images équivalent à avant ; pose fixe si les animations sont réduites
 
 ## 0.171.0 — 2026-12-23
 

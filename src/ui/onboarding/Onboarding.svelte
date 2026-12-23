@@ -49,6 +49,7 @@
   let pret = $state(!testOnly)
   /** Y a-t-il déjà de la progression ? Alors le rythme choisi ne change rien au jour en cours (il s'applique dès demain). */
   let dejaProgresse = $state(false)
+  let reprise = $state<Record<string, import('../../engine/placement').Outcome> | undefined>(undefined)
 
   onMount(async () => {
     const [profile, progress] = await Promise.all([db.profile.get('me'), hasProgress()])
@@ -56,6 +57,7 @@
     if (progress && profile) minutes = minutesFor({ ...DEFAULT_PROFILE, ...profile }, dayKey(new Date()))
     if (profile?.ressenti) ressenti = profile.ressenti
     if (profile?.raisons) raisons = profile.raisons
+    if (profile?.testEnPause) reprise = profile.testEnPause
     pret = true
   })
 
@@ -87,6 +89,7 @@
     if (!r) return testOnly ? close() : void terminer()
     result = r
     await savePlacement(r)
+    await patchProfile({ testEnPause: undefined })
     etape = 'resultat'
   }
 
@@ -111,7 +114,7 @@
 {#if !pret}
   <div class="ob"></div>
 {:else if etape === 'test'}
-  <PlacementTest onDone={testFini} startLevel={ressenti ? startLevelFromRessenti(ressenti) : 'B1'} raisons={raisonsDuTest(raisons)} />
+  <PlacementTest onDone={testFini} {reprise} startLevel={ressenti ? startLevelFromRessenti(ressenti) : 'B1'} raisons={raisonsDuTest(raisons)} />
 {:else if etape === 'resultat' && result}
   <PlacementResult {result} {ressenti} onNext={terminer} />
 {:else if etape === 'ressenti'}
