@@ -181,5 +181,5 @@
   .eval span { font-size: 22px; }
   .note { text-align: center; margin: 0; }
   .foot { display: flex; flex-direction: column; }
-  .skip { min-height: 56px; background: transparent; color: var(--text-2); border: 1px solid color-mix(in srgb, var(--text) 40%, transparent); border-radius: 999px; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
+  .skip { display: block; width: 100%; min-height: 48px; margin-top: 4px; background: none; border: 0; padding: 8px 0 0; color: var(--text); font: inherit; font-size: 15px; font-weight: 600; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; cursor: pointer; }
 </style>
