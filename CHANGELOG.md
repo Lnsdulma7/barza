@@ -1,6 +1,13 @@
 # Changelog
 
-## 0.161.0 — 2026-12-23
+## 0.162.0 — 2026-12-23
+
+Anglais : deuxième pack B1.
+
+- **Donner son avis** (B1) : 41 mots et 10 expressions (opinion, accord, désaccord, connecteurs), une leçon sur le premier conditionnel (if + présent, will), 6 exercices. Relecture indépendante et aller-retour de traduction faits, corrections appliquées
+- L'anglais compte 21 packs, environ 1 080 éléments
+
+## 0.161.0
 
 Un seul test de niveau, adaptatif.
 
