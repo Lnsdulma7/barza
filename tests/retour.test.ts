@@ -78,7 +78,7 @@ describe('images', () => {
     const donnees = octets.buffer.slice(octets.byteOffset, octets.byteOffset + octets.byteLength) as ArrayBuffer
     expect(Object.values(segments).reduce((somme, [, nombre]) => somme + nombre, 0)).toBe(total)
     const images = decouper(donnees, paquet.tailles)
-    expect(images.barza).toHaveLength(total + 1)
+    expect(images).toHaveLength(total + 2)
     let debut = 0
     for (const taille of paquet.tailles) {
       expect(octets.toString('latin1', debut + 8, debut + 12)).toBe('WEBP')
