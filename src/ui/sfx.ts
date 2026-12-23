@@ -6,7 +6,7 @@ import { confetti, originOf } from './fx/confetti'
 import { CRIS_NOTES } from './cosmetiques'
 import { lookNow } from './look'
 import { BRAISE_VIBRATION, GLASS_PARTIALS, pairVoice, verreChantant, verreTrophee, type BraiseSound, type GlassVoice } from '../engine/press-fx'
-import { BASE_DECAY, BRASS_UNIT, CRIS, HAPTICS, MOTIFS, VIBRATIONS, VIBRATION_CRI, clacks, masterGain, midiToHz, motifDuration, type SfxEvent, type Timbre } from '../engine/sfx-motifs'
+import { BASE_DECAY, BRASS_UNIT, type Propulsion, CRIS, HAPTICS, MOTIFS, VIBRATIONS, VIBRATION_CRI, clacks, masterGain, midiToHz, motifDuration, type SfxEvent, type Timbre } from '../engine/sfx-motifs'
 
 export type { SfxEvent }
 export type { Haptic } from '../engine/sfx-motifs'
@@ -222,6 +222,7 @@ export function playMotif(ev: SfxEvent, timbre: Timbre = current, sortie?: Audio
   for (const [n, at, vel, len = 1] of motif.tambal ?? []) tambal(c, out, midiToHz(n), t + at, vel, len)
   for (const [n, at, vel, len = 1] of motif.brass ?? []) cuivre(c, out, midiToHz(n), t + at, vel, len)
   for (const [n, at, vel, len] of motif.drums ?? []) tambour(c, out, n, t + at, vel, len)
+  for (const p of motif.propulsion ?? []) propulsion(c, out, t + p.at, p)
   for (const at of motif.papier ?? []) froissement(c, out, t + at)
   for (const [at, f, v] of clacks(motif.rafales ?? [])) clack(c, out, t + at, v * 0.75, f)
   busyUntil = performance.now() + motifDuration(ev, timbre) * 1000
@@ -233,7 +234,7 @@ export function playMotif(ev: SfxEvent, timbre: Timbre = current, sortie?: Audio
  * roumaine parle, le système baisse (« duck ») le son des autres lectures, dont le nôtre. Avant un son de réponse
  * ou de fin, on coupe la voix encore en cours et on laisse au système le temps de rendre le volume.
  */
-const LOUD: ReadonlySet<SfxEvent> = new Set(['juste', 'excellent', 'faux', 'presque', 'combo', 'objectif', 'fin', 'victoire', 'echec', 'etape', 'coffre', 'encouragement', 'serie', 'butin', 'dragon', 'plein', 'rare'])
+const LOUD: ReadonlySet<SfxEvent> = new Set(['juste', 'excellent', 'faux', 'presque', 'combo', 'objectif', 'fin', 'victoire', 'echec', 'etape', 'coffre', 'encouragement', 'serie', 'butin', 'dragon', 'plein', 'rare', 'etoile'])
 export const DUCK_RELEASE_MS = 160
 async function releaseSpeech(ev: SfxEvent): Promise<void> {
   if (!LOUD.has(ev) || typeof window === 'undefined' || !('speechSynthesis' in window)) return
@@ -292,6 +293,39 @@ function bruitBlanc(c: AudioContext): AudioBufferSourceNode {
   const n = c.createBufferSource()
   n.buffer = noiseBuf
   return n
+}
+
+/** Souffle de réacteur : bruit en boucle, filtre passe-bas qui monte, ronflement (modulation rapide) qui s'amplifie puis coupe net. */
+function propulsion(c: AudioContext, out: AudioNode, t: number, p: Propulsion) {
+  const n = bruitBlanc(c)
+  n.loop = true
+  const lp = c.createBiquadFilter()
+  lp.type = 'lowpass'
+  lp.Q.value = 1.4
+  lp.frequency.setValueAtTime(p.de, t)
+  lp.frequency.exponentialRampToValueAtTime(p.a, t + p.len)
+  const g = c.createGain()
+  g.gain.setValueAtTime(0.0001, t)
+  g.gain.exponentialRampToValueAtTime(p.vel * 0.35, t + Math.min(0.12, p.len / 3))
+  g.gain.exponentialRampToValueAtTime(p.vel, t + p.len)
+  g.gain.setTargetAtTime(0, t + p.len, 0.02)
+  // Crépitement de la flamme : la sortie « tremble » environ 30 fois par seconde.
+  const trem = c.createGain()
+  trem.gain.value = 0.7
+  const lfo = c.createOscillator()
+  lfo.frequency.value = 31
+  const profondeur = c.createGain()
+  profondeur.gain.value = 0.3
+  lfo.connect(profondeur)
+  profondeur.connect(trem.gain)
+  n.connect(lp)
+  lp.connect(trem)
+  trem.connect(g)
+  g.connect(out)
+  n.start(t)
+  lfo.start(t)
+  n.stop(t + p.len + 0.15)
+  lfo.stop(t + p.len + 0.15)
 }
 
 /** Un pli de papier : bruit filtré qui s'assourdit en un dixième de seconde. */
