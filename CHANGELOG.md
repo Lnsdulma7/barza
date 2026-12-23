@@ -1,12 +1,20 @@
 # Changelog
 
-## 0.165.0 — 2026-12-23
+## 0.166.0 — 2026-12-23
 
 Accueil : scène des lavandes refaite avec le nouveau Barza.
 
 - **Champ de lavandes** (été, en journée) : Barza a l'aspect de la nouvelle scène du feu (tête à grands pans de papier, écharpe plissée), debout et de profil. Lavandes, terre, puits et village refaits dans le même rendu ; cadrage, ciel, soleil et nuages inchangés
 - Boucle de 12 s refaite : elle plonge le bec dans la lavande, éternue les yeux plissés, s'ébroue, puis le papillon se pose sur son bec
 - Même poids d’images (185 Ko) et même charge mesurée que la scène précédente
+
+## 0.165.0 — 2026-12-23
+
+Anglais : quatre autres packs B1, le niveau B1 atteint son volume cible.
+
+- **Relations et caractère** (comparatif et superlatif), **Argent et banque** (second conditionnel), **Culture et traditions** (passif) et **Raconter une histoire** (prétérit et « past continuous ») : 1 leçon et 6 exercices chacun, mots déjà présents dans un pack précédent retirés
+- Relecture indépendante et aller-retour de traduction faits pour chaque pack, corrections appliquées
+- L'anglais compte 29 packs : environ 1 250 mots et expressions différents (A1 550, A2 380, B1 400)
 
 ## 0.164.0 — 2026-12-23
 
