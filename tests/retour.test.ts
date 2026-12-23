@@ -1,6 +1,6 @@
 // Scène « Le retour » : déroulé, images et traductions.
 import { readFileSync } from 'node:fs'
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 import paquet from '../src/assets/retour/retour.json'
 import { decouper } from '../src/ui/film/pellicule'
 import { FPS } from '../src/ui/film/temps'
@@ -13,7 +13,7 @@ import { retour as it_ } from '../src/i18n/it/retour'
 import { retour as ro } from '../src/i18n/ro/retour'
 import { retour as ru } from '../src/i18n/ru/retour'
 import { LANGS } from '../src/engine/langs'
-import { BATTEMENT, composerRetour } from '../src/engine/retour-musique'
+import { BATTEMENT, composerRetour, type NoteRetour } from '../src/engine/retour-musique'
 import type { ArriveeAudio } from '../src/ui/arrivee/audio'
 import { MusiqueRetour } from '../src/ui/retour/musique'
 
@@ -107,6 +107,9 @@ describe('musique', () => {
   const notes = composerRetour(d, 5)
   const longue = composerRetour(deroulerRetour(segments, ['x'.repeat(70), fr.bulle2], 5), 5)
 
+  it('suit les constantes du déroulé : un battement = une demi-boucle de « ravi »', () => {
+    expect(BATTEMENT).toBeCloseTo(segments.ravi[1] / FPS / 2)
+  })
   it('est rangée dans le temps et tient dans la scène', () => {
     expect(notes.map((n) => n.t)).toEqual(notes.map((n) => n.t).sort((a, b) => a - b))
     expect(notes[0].t).toBeGreaterThanOrEqual(0)
@@ -114,7 +117,7 @@ describe('musique', () => {
     for (const n of notes) {
       expect(n.v).toBeGreaterThan(0)
       expect(n.v).toBeLessThan(0.6)
-      if (n.voix !== 'souffle') expect(n.m !== undefined || n.voix === 'tambour' || n.voix === 'maracas').toBe(true)
+      if (n.voix !== 'souffle') expect(n.m).toBeGreaterThanOrEqual(36)
     }
   })
   it('joue une note par mot, qui monte, à l’instant où l’étiquette se déplie', () => {
@@ -122,6 +125,7 @@ describe('musique', () => {
     expect(mots).toHaveLength(5)
     expect(mots.map((n) => n.m)).toEqual([...mots.map((n) => n.m!)].sort((a, b) => a - b))
     expect(mots[0].t).toBeCloseTo(d.liste + 0.45)
+    expect(depliage(d, mots[0].t, 0)).toBeCloseTo(0)
   })
   it('suit la grille des battements d’ailes quand la première bulle dure plus longtemps', () => {
     const pose = longue.find((n) => n.voix === 'tambal' && n.m === 62)!.t
@@ -129,32 +133,54 @@ describe('musique', () => {
     expect(basses.length).toBeGreaterThan(0)
     for (const b of basses.slice(0, 2)) expect((b.t - pose) / BATTEMENT).toBeCloseTo(Math.round((b.t - pose) / BATTEMENT))
   })
-  it('sans mot, il n’y a ni note de mot ni clochette de fin de liste', () => {
-    expect(composerRetour(deroulerRetour(segments, bulles(fr), 0), 0).length).toBeLessThan(notes.length)
+  it('sans mot, la liste reste muette : ni note de mot ni clochette de fin de liste', () => {
+    const sans = deroulerRetour(segments, bulles(fr), 0)
+    expect(composerRetour(sans, 0).filter((n) => n.t >= sans.liste && n.t < sans.bouton)).toEqual([])
   })
 
-  function joueur() {
+  /** Un faux ArriveeAudio qui note la méthode et tous les arguments reçus. */
+  function joueur(liste: readonly NoteRetour[] = notes) {
     const joues: string[] = []
-    const faux = new Proxy({}, { get: (_, voix: string) => (m?: number) => { joues.push(`${voix}:${m}`) } }) as unknown as ArriveeAudio
-    return { joues, musique: new MusiqueRetour(faux, notes) }
+    const enregistre = (nom: string) => (...args: unknown[]) => { joues.push(`${nom}(${args.join(',')})`) }
+    const faux = Object.fromEntries(['tambal', 'flute', 'bell', 'whoosh'].map((nom) => [nom, enregistre(nom)])) as unknown as ArriveeAudio
+    return { joues, musique: new MusiqueRetour(faux, liste) }
   }
+  it('envoie à ArriveeAudio les bons arguments, dans l’ordre de ses méthodes', () => {
+    const essai = (n: NoteRetour) => { const { joues, musique } = joueur([n]); musique.avance(99); return joues[0] }
+    expect(essai({ t: 0, voix: 'tambal', m: 62, v: 0.4 })).toBe('tambal(62,0,0.4)')
+    expect(essai({ t: 0, voix: 'flute', m: 74, v: 0.1, sec: 0.5 })).toBe('flute(74,0,0.5,0.1)')
+    expect(essai({ t: 0, voix: 'cloche', m: 86, v: 0.1, sec: 1.8 })).toBe('bell(86,0,0.1,3.5,1.8)')
+    expect(essai({ t: 0, voix: 'souffle', v: 0.1, sec: 0.55 })).toBe('whoosh(0,0.55,0.1,400,2600)')
+  })
   it('joue chaque note une seule fois, quand l’horloge la dépasse', () => {
     const { joues, musique } = joueur()
-    for (let t = 0; t <= 11; t += 1 / 24) musique.avance(t)
+    for (let t = 0; t <= d.bouton + 1; t += 1 / 24) musique.avance(t)
     expect(joues).toHaveLength(notes.length)
   })
   it('ne rejoue pas ce qu’un saut a passé, mais joue ce qui tombe sur l’étape visée', () => {
-    const { joues, musique } = joueur()
-    musique.avance(1)
-    const avant = joues.length
-    musique.saute(d.pivote)
-    expect(joues.length).toBe(avant + notes.filter((n) => Math.abs(n.t - d.pivote) < 1e-3).length)
-    musique.avance(d.pivote + 0.2)
-    expect(joues.length).toBe(avant + notes.filter((n) => n.t >= d.pivote - 1e-3 && n.t <= d.pivote + 0.2).length)
+    for (const vers of [d.pivote, d.bulles[1], d.liste]) {
+      const { joues, musique } = joueur()
+      musique.avance(1)
+      const avant = joues.length
+      musique.saute(vers)
+      const surEtape = notes.filter((n) => Math.abs(n.t - vers) < 1e-3).length
+      expect(joues.length).toBe(avant + surEtape)
+      musique.avance(vers + 0.2)
+      expect(joues.length).toBe(avant + notes.filter((n) => n.t >= vers - 1e-3 && n.t <= vers + 0.2).length)
+    }
   })
-  it('oublie une note très en retard (onglet endormi)', () => {
+  it('animations réduites : partir de la première bulle joue l’accord de joie, pas le souffle du demi-tour', () => {
     const { joues, musique } = joueur()
-    musique.avance(5)
-    expect(joues.length).toBe(notes.filter((n) => n.t >= 5 - 0.35 && n.t <= 5).length)
+    musique.saute(d.bulles[0])
+    musique.avance(d.bulles[0] + 0.2)
+    expect(joues.some((j) => j.startsWith('whoosh'))).toBe(false)
+    expect(joues.some((j) => j.startsWith('tambal(62,'))).toBe(true)
+  })
+  it('une note qui échoue ne casse pas la suite', () => {
+    const faux = { tambal: () => { throw new Error('refusée') }, flute: () => {}, bell: () => {}, whoosh: () => {} } as unknown as ArriveeAudio
+    const musique = new MusiqueRetour(faux, notes)
+    const silence = vi.spyOn(console, 'warn').mockImplementation(() => {})
+    expect(() => musique.avance(99)).not.toThrow()
+    silence.mockRestore()
   })
 })

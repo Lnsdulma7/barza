@@ -2,23 +2,18 @@
 // Pur : donne la liste des notes avec leur instant sur l'horloge de la scène ; ui/retour/musique.ts les joue (Web Audio, aucun fichier).
 // Choisie parmi trois propositions (Retrouvailles, Berceuse, Petite hora) par Léo le 2026-12-23.
 // Un battement d'ailes de Barza (« ravi ») dure une demi-seconde : la mélodie suit cette grille, comme le déroulé.
-import type { DerouleRetour } from '../ui/retour/deroule'
+import { DEPLIAGE, ECART_MOTS, RETARD_LISTE, type DerouleRetour } from '../ui/retour/deroule'
 
-export type VoixRetour = 'tambal' | 'flute' | 'cloche' | 'souffle' | 'tambour' | 'maracas'
+export type VoixRetour = 'tambal' | 'flute' | 'cloche'
 
-/** Une note : `t` en secondes sur l'horloge de la scène, `m` note MIDI (voix chantées), `sec` durée ou résonance. */
-export interface NoteRetour {
-  t: number
-  voix: VoixRetour
-  m?: number
-  v: number
-  sec?: number
-}
+/** Une note : `t` en secondes sur l'horloge de la scène, `m` note MIDI, `sec` durée (flûte, souffle) ou résonance (cloche). */
+export type NoteRetour = { t: number; v: number; sec?: number } & ({ voix: VoixRetour; m: number } | { voix: 'souffle'; m?: undefined })
 
-/** Battement d'ailes de Barza, en secondes (la demi-boucle de « ravi »). */
+/** Battement d'ailes de Barza, en secondes : la demi-boucle de « ravi » (déroulé.ts), vérifié par les tests. */
 export const BATTEMENT = 0.5
 
-const note = (t: number, voix: VoixRetour, m: number | undefined, v: number, sec?: number): NoteRetour => ({ t, voix, m, v, sec })
+const note = (t: number, voix: VoixRetour, m: number, v: number, sec?: number): NoteRetour => ({ t, voix, m, v, sec })
+const souffle = (t: number, v: number, sec: number): NoteRetour => ({ t, voix: 'souffle', v, sec })
 const trier = (notes: NoteRetour[]) => notes.sort((a, b) => a.t - b.t)
 
 /** Repères communs : l'atterrissage, la fin de la phrase « ravi » et, après, les mots. */
@@ -29,7 +24,7 @@ function reperes(d: DerouleRetour) {
 }
 
 /** Instant où le dernier mot a fini de se déplier. */
-const finMots = (d: DerouleRetour, mots: number) => d.liste + 0.45 + Math.max(0, mots - 1) * 0.13 + 0.42
+const finMots = (d: DerouleRetour, mots: number) => d.liste + RETARD_LISTE + Math.max(0, mots - 1) * ECART_MOTS + DEPLIAGE
 
 /** Gamme pentatonique : le i-ième degré à partir de `base` (monte d'une octave tous les 5 degrés). */
 const penta = (base: number, i: number) => base + [0, 2, 4, 7, 9][i % 5] + 12 * Math.floor(i / 5)
@@ -46,7 +41,7 @@ export function composerRetour(d: DerouleRetour, mots: number): NoteRetour[] {
     note(d.tourne + 0.1, 'tambal', 66, 0.34), note(d.tourne + 0.4, 'tambal', 69, 0.38), note(d.tourne + 0.65, 'tambal', 71, 0.4),
     note(d.tourne + 0.68, 'flute', 74, 0.11, 0.55),
     // Il pivote d'un bond.
-    note(d.pivote, 'souffle', undefined, 0.1, 0.55),
+    souffle(d.pivote, 0.1, 0.55),
     // Il retombe face à nous : l'accord de joie, puis « Content de te revoir ! ».
     note(pose, 'tambal', 62, 0.42), note(pose + 0.005, 'tambal', 69, 0.34), note(pose + 0.01, 'tambal', 74, 0.36),
     note(pose + 0.02, 'cloche', 86, 0.12, 1.8), note(pose + 0.05, 'cloche', 93, 0.07, 1.4),
@@ -64,10 +59,9 @@ export function composerRetour(d: DerouleRetour, mots: number): NoteRetour[] {
   arpege(deux + 1.5, [69, 73, 76], 0.12, 0.27)
   n.push(note(deux + 0.1, 'flute', 78, 0.12, 0.85), note(deux + 1, 'flute', 79, 0.1, 0.45), note(deux + 1.5, 'flute', 76, 0.11, 0.5))
   // Les mots se déplient : une note par étiquette, qui monte.
-  for (let i = 0; i < mots; i++) n.push(note(liste + 0.45 + i * 0.13, 'tambal', penta(74, i), 0.36 + 0.02 * Math.min(i, 4)))
+  for (let i = 0; i < mots; i++) n.push(note(liste + RETARD_LISTE + i * ECART_MOTS, 'tambal', penta(74, i), 0.36 + 0.02 * Math.min(i, 4)))
   // Le bouton : l'accord de ré s'ouvre et résonne.
-  const fin = finMots(d, mots) + 0.1
-  if (mots) n.push(note(fin - 0.1, 'cloche', 86, 0.08, 1.6))
+  if (mots) n.push(note(finMots(d, mots), 'cloche', 86, 0.08, 1.6))
   n.push(note(d.bouton, 'tambal', 62, 0.32), note(d.bouton + 0.01, 'tambal', 69, 0.26), note(d.bouton + 0.02, 'tambal', 74, 0.28))
   n.push(note(d.bouton + 0.03, 'cloche', 86, 0.11, 2), note(d.bouton + 0.1, 'cloche', 90, 0.07, 1.8), note(d.bouton + 0.16, 'cloche', 93, 0.06, 1.6))
   return trier(n)

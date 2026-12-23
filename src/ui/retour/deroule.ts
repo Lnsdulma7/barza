@@ -22,8 +22,10 @@ export interface DerouleRetour {
 
 /** Temps minimal de la première bulle avant la suite. */
 const LECTURE_MIN = 1.5
-const RETARD_LISTE = 0.45
+/** Après le début de la liste : attente, écart entre deux mots, durée du dépliage d'une étiquette (la musique s'y cale). */
+export const RETARD_LISTE = 0.45
 export const ECART_MOTS = 0.13
+export const DEPLIAGE = 0.42
 
 export function deroulerRetour(segments: SegmentsRetour, textes: BullesRetour, mots: number): DerouleRetour {
   const duree = (s: SegmentRetour) => segments[s][1] / FPS
@@ -52,7 +54,7 @@ export function etapeSuivante(d: DerouleRetour, t: number): number | undefined {
 }
 
 /** Dépliage du i-ième mot, de 0 à 1. */
-export const depliage = (d: DerouleRetour, t: number, i: number) => borne((t - d.liste - RETARD_LISTE - i * ECART_MOTS) / 0.42)
+export const depliage = (d: DerouleRetour, t: number, i: number) => borne((t - d.liste - RETARD_LISTE - i * ECART_MOTS) / DEPLIAGE)
 
 /** Passage de la scène en grand à la scène au-dessus de la liste, de 0 à 1. */
 export const placement = (d: DerouleRetour, t: number) => doux((t - d.liste) / 0.55)

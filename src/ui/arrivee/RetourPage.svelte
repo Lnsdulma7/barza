@@ -25,7 +25,11 @@
   const mots = faciles.map((m) => ({ texte: m.texte }))
 
   // Musique « Retrouvailles » (choisie par Léo le 2026-12-23), calée sur la scène. Suit le réglage « Sons » ; sans son autorisé, elle reste muette.
-  const faireMusique = (d: DerouleRetour) => new MusiqueRetour(audio, composerRetour(d, mots.length))
+  const faireMusique = (d: DerouleRetour) => {
+    const musique = new MusiqueRetour(audio, composerRetour(d, mots.length))
+    // Le navigateur peut avoir refusé le son à l'ouverture : le premier toucher le réveille (sans effet si déjà en route).
+    return { avance: (t: number) => musique.avance(t), saute: (t: number) => { void audio.start(); musique.saute(t) } }
+  }
 </script>
 
 <RetourScene
