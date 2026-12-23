@@ -28,7 +28,7 @@
 
   // Session du jour : cartes retournées sur des cartes données (v0.26 : après les exercices), une seule reprise par carte ratée,
   // pas d'écran de fin (la session du jour enchaîne sur la scène).
-  let { jour, douce = false }: { jour?: { ids: string[]; onend: (r: { failed: string[]; total: number; firstTry: number }) => void; onquit: () => void }; douce?: boolean } = $props()
+  let { jour, douce = false }: { jour?: { ids: string[]; resume?: SessionState; onsave?: (s: SessionState) => void; onend: (r: { failed: string[]; total: number; firstTry: number }) => void; onquit: () => void }; douce?: boolean } = $props()
 
   let loading = $state(true)
   let cards = $state<Record<string, StoredCard>>({})
@@ -63,7 +63,9 @@
     cards = Object.fromEntries(list.map((c) => [c.id, c]))
     items = ctx.items
     retention = ctx.settings.retention
-    session = startSession(list.map((c) => c.id))
+    // Session du jour reprise : on garde la file et les notes déjà données.
+    const saved = jour?.resume
+    session = saved ? { ...saved, queue: saved.queue.filter((id) => id in cards) } : startSession(list.map((c) => c.id))
     loading = false
     shownAt = Date.now()
   })
@@ -137,6 +139,7 @@
       const r = await recordReview($state.snapshot(before) as StoredCard, g, { now, retention, durationMs: Date.now() - shownAt })
       cards[r.card.id] = r.card
       session = advanceSession(session, r.card, g === Rating.Again, now, { once: !!jour })
+      jour?.onsave?.($state.snapshot(session) as SessionState)
       answerFeedback(g === Rating.Again ? 'faux' : 'juste')
       if (!before.leech && r.card.leech) showToast(t('session.toastFaible'))
       else if (r.unlocked) showToast(t('session.toastDebloquee', { source: getUiLang().toUpperCase(), cible: 'RO' }))

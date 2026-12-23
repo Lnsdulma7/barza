@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.196.0 — 2026-12-23
+
+- Session du jour : quitter en cours de route ne fait plus recommencer. On reprend à la même question, le même jour (l'accueil affiche « Reprendre là où tu t'es arrêté »).
+- « Associe les paires » : explosion de chaque paire allégée (plus d'éclair plein écran ni de tremblement, gerbe plus petite et plus courte) pour enchaîner sur les autres mots.
+
 ## 0.195.0 — 2026-12-23
 
 12 scènes anglaises A2 pour la session du jour (travail, logement, achats, loisirs, voyage, émotions), avec les alliés anglais. L'anglais compte maintenant 26 scènes.

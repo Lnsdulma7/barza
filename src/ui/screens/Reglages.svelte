@@ -11,6 +11,7 @@
   import VoiceSheet from '../VoiceSheet.svelte'
   import { openPlacementTest } from '../onboarding/state.svelte'
   import { exportAll, downloadBackup, importAll } from '../../db/backup-io'
+  import { clearJour } from '../jour/reprise'
   import { isNativeApp } from '../../platform/native'
   import { parseBackup, type ParsedBackup } from '../../db/backup'
   import { disableReminders, enableReminders, reminderSupport, showExampleReminder, type ReminderSupport } from '../reminders'
@@ -117,6 +118,8 @@
     }
     safetyShared = false
     const sum = await importAll(pending.text)
+    // La session du jour quittée en route appartenait à l'ancienne progression.
+    clearJour()
     pending = null
     message = t('reglages.importee', { cartes: sum.cards, revisions: sum.reviews })
   }
