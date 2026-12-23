@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.154.0 — 2026-12-23
+
+Le foulard anglais de Barza sur les pages plein écran.
+
+- En anglais, Barza garde son foulard blanc à croix rouge à l'ouverture, au dégel, aux fêtes, à l'achat, sur les pages Cap et Revanche et sur les médailles (adresse unique `cigogneUrl`)
+- Reste en foulard français : la Barza des scènes d'accueil
+
 ## 0.153.0 — 2026-12-22
 
 Storklang v9 : le foulard anglais de Barza et six accessoires britanniques.
