@@ -47,7 +47,8 @@
   let choices = $derived(shuffledChoices(question))
   let number = $derived(blocks.slice(0, b).reduce((n, x) => n + x.questions.length, 0) + q + 1)
   /** Jauge unique, sans compteur : la longueur du test n'est jamais annoncée. */
-  let avancement = $derived(avancementTest(showTransition ? coreLen : number - 1, coreLen, total, extended))
+  let termine = $state(false)
+  let avancement = $derived(termine ? 1 : avancementTest(showTransition ? coreLen : number - 1, coreLen, total, extended))
   let longChoices = $derived(choices.some((c) => c.length > 22))
 
   /** Découpe `**mot**` pour mettre le mot ciblé en valeur. */
@@ -79,6 +80,7 @@
   }
 
   function record(o: Outcome) {
+    if (termine) return
     answers[question.id] = o
     selected = null
     if (q + 1 < block.questions.length) {
@@ -112,8 +114,10 @@
     return coreQuestionIds.every((id) => answers[id] !== undefined)
   }
 
+  /** Dernière réponse : la jauge finit de se remplir avant de passer au résultat. */
   function finish() {
-    onDone(scorePlacement(full, answers))
+    termine = true
+    setTimeout(() => onDone(scorePlacement(full, answers)), 500)
   }
 
   /** Quitter en pleine suite (cœur déjà complet) garde le score au lieu de tout jeter ; avant la fin du cœur, le résultat ne serait pas fiable. */

@@ -204,7 +204,10 @@ export function niveauxParBloc(test: PlacementTest, answers: Record<string, Outc
 }
 
 /** Ce que l'apprenant disait savoir (niveau ressenti 1 à 5), en niveaux du CECR : « Tu estimais … ». */
-export const RESSENTI_CECR: Record<Ressenti, string> = { 1: 'A1', 2: 'A1–A2', 3: 'A2–B1', 4: 'B1–B2', 5: 'B2–C1' }
+export function ressentiCecr(r: Ressenti, lang: string = 'ro'): string {
+  const bandes = lang === 'en' ? ['A1', 'A1–A2', 'A2–B1', 'B1–B2', 'B2'] : ['A1', 'A1–A2', 'A2–B1', 'B1–B2', 'B2–C1']
+  return bandes[r - 1]
+}
 
 /** Problèmes de structure ou d'orthographe du test (vérifiés par les tests automatisés). */
 export function checkPlacementTest(test: PlacementTest): string[] {

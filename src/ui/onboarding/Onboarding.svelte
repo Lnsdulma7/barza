@@ -89,8 +89,14 @@
     suite()
   }
 
+  /** Test mis en pause pendant ce parcours : ses réponses sont pour la langue choisie, on les garde. */
+  let misEnPause = false
+
   async function testFini(r: Result | null) {
-    if (!r) return testOnly ? close() : void terminer()
+    if (!r) {
+      misEnPause = true
+      return testOnly ? close() : void terminer()
+    }
     result = r
     await savePlacement(r)
     await patchProfile({ testEnPause: undefined })
@@ -106,8 +112,8 @@
     // Stockage durable demandé sans bruit : la sauvegarde exportée reste dans Profil > Réglages.
     requestPersistence().catch(() => undefined)
     if (chosenTarget !== getTargetLang()) {
-      // Un test en pause appartient à la langue qu'on quitte.
-      await patchProfile({ testEnPause: undefined })
+      // Un test en pause plus ancien appartient à la langue qu'on quitte.
+      if (!misEnPause) await patchProfile({ testEnPause: undefined })
       return changeTargetLang(chosenTarget)
     }
     close()
