@@ -64,8 +64,8 @@
   </div>
 
   <div class="foot">
-    <button class="btn secondary block" onclick={() => leave(onskip)}>{t('ecouterScene.nePeuxPas')}</button>
     <button class="btn block big-btn" onclick={() => leave(onnext)}>{t('ecouterScene.afficher')}</button>
+    <button class="skip" onclick={() => leave(onskip)}>{t('ecouterScene.nePeuxPas')}</button>
   </div>
 </section>
 
@@ -82,5 +82,6 @@
   :global(html.reduce-motion) .cast img { transition: none; }
   .foot { display: flex; flex-direction: column; gap: 10px; }
   .foot .btn { min-height: 52px; }
+  .skip { display: block; width: 100%; min-height: 48px; margin-top: 4px; background: none; border: 0; padding: 8px 0 0; color: var(--text); font: inherit; font-size: 15px; font-weight: 600; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; cursor: pointer; }
   .big-btn { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; }
 </style>
