@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.194.0 — 2026-12-23
+
+Le niveau du test d'entrée en anglais (A1 à B2) ne choisit plus l'onglet de départ des objectifs CECR ni le niveau du profil : ces objectifs sont ceux du roumain, l'onglet reste B1 quand on apprend une autre langue.
+
 ## 0.193.0 — 2026-12-23
 
 Anglais B2, lot 6 : 4 packs (cuisine, nature, histoire, véhicules ; ≈ 95 mots et expressions hors doublons). L'anglais passe 2 000 mots et expressions uniques (≈ 2 050).
