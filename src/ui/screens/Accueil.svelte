@@ -45,6 +45,7 @@
   import { reveal } from '../reveal'
   import { lookLive } from '../look'
   import Lettres from '../accueil/Lettres.svelte'
+  import TestEnPause from '../accueil/TestEnPause.svelte'
   import { pair, phrase } from '../../engine/phrases-langue'
   import { getTargetLang } from '../../engine/langs'
   // Langue apprise et niveau affichés dans la pastille (B1 : niveau de Léo en roumain ; une langue neuve commence à A1).
@@ -289,6 +290,8 @@
       <button class="n-close" aria-label={t('accueil.bandeau.fermer')} onclick={closeNotice}>×</button>
     </div>
   {/if}
+
+  <TestEnPause />
 
   {#if frost}<HomeFrost />{/if}
 
