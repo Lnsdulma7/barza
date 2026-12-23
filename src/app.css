@@ -64,7 +64,7 @@ a { color: var(--text); text-decoration-color: color-mix(in srgb, var(--text) 45
 /* Un mot plus long que son bouton passe à la ligne au lieu de déborder. */
 button { font: inherit; color: inherit; overflow-wrap: break-word; }
 /* Choix de réponse en ligne (ui/fx/choix.ts) : `mesure` le temps de vérifier que tout tient sur une ligne, sinon `pile`. */
-.mesure > * { white-space: nowrap !important; }
+.mesure > * { white-space: nowrap !important; min-width: 0 !important; }
 .pile { flex-direction: column !important; }
 .pile > * { flex: none !important; width: 100%; white-space: normal !important; }
 /* Boutons « Plat moderne » (choisi par Léo le 2026-12-18) : pilule pleine, sans relief, sans ombre ni reflet.

@@ -55,7 +55,6 @@
   const echelle = () => GW / 340
 
   onMount(async () => {
-    await audio.start()
     // Taille réelle de l'écran : la vitre est dessinée à cette taille et les points d'impact suivent la flamme.
     const r = root!.getBoundingClientRect()
     GW = Math.round(r.width); GH = Math.round(r.height)
@@ -66,24 +65,23 @@
     impacts = glaceEl!.querySelector<SVGGElement>('.impacts')
     const fr = cible.getBoundingClientRect()
     cx = fr.left + fr.width / 2 - r.left; cy = fr.top + fr.height * 0.55 - r.top
+    await audio.start()
     if (rm) { rmPlay(); return }
     fx = new Confetti(cfCv!, rm)
     if (variante === 'D1') playD1(); else playD2()
   })
   onDestroy(() => { tl.dispose(); fx?.dispose(); audio.stop() })
 
-  /** La vitre a cédé : la page dessous s'anime ; on retire la couche quand plus rien ne bouge. */
-  let fini = false
-  const terminer = () => { if (!fini) { fini = true; ondone() } }
-  function cede(delai: number) {
+  /** La vitre a cédé : la page dessous s'anime. La couche (inerte) reste le temps que la mélodie et les éclats finissent. */
+  function cede() {
     onbreak()
-    tl.at(delai, terminer)
+    tl.at(2600, ondone)
   }
 
   function rmPlay() {
     tl.at(500, () => {
       audio.iceTing(0, 91, 0.06); audio.pluck(69, 0.1, 0.3); audio.pluck(74, 0.15, 0.3); audio.vibe(30)
-      iceOff = true; cede(300)
+      iceOff = true; cede()
     })
   }
 
@@ -94,7 +92,7 @@
     if (broke) return
     broke = true
     glow = false
-    impacts?.setAttribute('opacity', '0')
+    if (impacts) impacts.style.display = 'none' // le style de glace.css l'emporte sur l'attribut opacity
     const E: Eclat[] = eclats(pl, mode, cx, cy, GH)
     const dos = els.map((e) => e.querySelector<SVGElement>('.dos'))
     const face = els.map((e) => e.querySelector<SVGElement>('.face'))
@@ -112,10 +110,10 @@
         if (b !== back[e.i]) { back[e.i] = b; face[e.i]?.setAttribute('visibility', b ? 'hidden' : 'visible'); dos[e.i]?.setAttribute('visibility', b ? 'visible' : 'hidden') }
         if (!landed && e.d <= 0 && e.y + e.cy > GH - 6) { landed = true; audio.tinkles(0, 3, 0.1, 0.04) }
       }
-      if (!vivants) { vitre = ''; tl.at(350, terminer); return false }
+      if (!vivants) { vitre = ''; return false }
     }, 5)
     fx?.burst(GW / 2, cy, 60, ['#ffd23f', '#ff8c1a', '#ef6a5c', '#ffffff'], 'p', 3, 0.05)
-    cede(2600) // filet : la couche part au plus tard ici, même si un éclat traîne
+    cede()
   }
 
   // ---- D1 : la flamme brise la glace

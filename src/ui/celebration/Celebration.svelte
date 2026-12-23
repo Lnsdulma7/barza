@@ -30,6 +30,8 @@
   let glace = $state(!!degel) // la vitre est à l'écran
   // svelte-ignore state_referenced_locally
   let gelee = $state(!!degel) // pas encore brisée : flamme bleutée, série immobile
+  // svelte-ignore state_referenced_locally
+  let attente = $state(!!degel) // « Continuer » attend que la vitre ait bien cédé
   let scene = $state<HTMLElement>()
   const xp = xpLive()
   const now = new Date()
@@ -58,7 +60,7 @@
   })
 
   /** La glace cède : la page de série s'anime dessous. */
-  function briser() { gelee = false; playSerie(true) }
+  function briser() { gelee = false; playSerie(true); at(800, () => (attente = false)) }
 
   /** `apresDegel` : le dégel joue déjà sa mélodie et ses éclats, on ne les double pas. */
   function playSerie(apresDegel = false) {
@@ -82,7 +84,7 @@
   {#if step === 'serie'}
     <section class="page s1">
       <div class="bubble"><b lang="ro">{degel ? t('degel.ro') : msg.ro}</b> {degel ? t('degel.fr') : msg.fr}</div>
-      <div class="scene" class:gelee bind:this={scene}>
+      <div class="scene" class:gelee class:bec={degel?.variante === 'D2'} bind:this={scene}>
         <div class="shadow"></div>
         <div class="flame">{@html FLAMME}</div>
         <div class="cig"><Cigogne humeur="fiere" taille={96} /></div>
@@ -104,7 +106,7 @@
         <p class="line"><b>{t('celebration.objectifAussi')}</b> : {t('celebration.objectifAussiSuite', { xp: xpToday, lei: LEI_BONUS.objectif })}</p>
       {/if}
       <div class="grow"></div>
-      <button class="btn block big" class:tremble={!!chestKey && ready && !glace} onclick={next} disabled={glace || (!ready && !!chestKey)}>
+      <button class="btn block big" class:tremble={!!chestKey && ready && !attente} onclick={next} disabled={attente || (!ready && !!chestKey)}>
         {#if chestKey}<img class="px" src={objetIcon('coffre')} alt="" width="28" height="28" />{/if}{label}
       </button>
     </section>
@@ -146,6 +148,8 @@
   .flame { position: absolute; left: 50%; bottom: 10px; width: 150px; margin-left: -92px; transform-origin: 50% 100%; animation: flameIn .9s .1s cubic-bezier(.3, 1.6, .5, 1) both; }
   .scene .flame { transition: filter .5s; }
   .scene.gelee .flame { filter: hue-rotate(185deg) saturate(.55) brightness(1.18); }
+  /* Coup de bec : une seule cigogne à l'écran, celle de la page arrive quand la vitre cède. */
+  .scene.gelee.bec .cig { visibility: hidden; }
   .flame :global(svg) { display: block; width: 100%; height: auto; overflow: visible; }
   /* Les trois couches se dépliaient une à une (rouge, orange, jaune), puis se balancent chacune à son rythme. */
   .flame :global(.lay) { transform-box: view-box; transform-origin: 50% 92%; opacity: 0; animation: layin .5s cubic-bezier(.2, 1.6, .4, 1) both, sway 1.3s ease-in-out infinite; }
