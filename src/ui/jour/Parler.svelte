@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { getTargetLang } from '../../engine/langs'
   // Temps 5 de la session du jour, « Parler » (Storklang v3, maquette validée) : 2 répliques de la scène. Pour chacune : écouter le
   // modèle, s'enregistrer (micro local), réécouter sa voix, s'évaluer. Aucune note automatique, ni XP ni mémorisation ; la voix reste
   // en mémoire le temps de la phrase et n'est jamais gardée. « Je ne peux pas parler » passe tout le temps sans perte (onskip).
@@ -116,7 +117,7 @@
 
   <div class="line">
     <div class="who"><img src={allySprite(line.who, playing === 'model' ? 'parle' : 'content')} alt="" width="48" height="52" /></div>
-    <div class="bubble"><p lang="ro">{plainLine(line.ro)}</p><span class="fr">{line.fr}</span></div>
+    <div class="bubble"><p lang={getTargetLang()}>{plainLine(line.ro)}</p><span class="fr">{line.fr}</span></div>
   </div>
 
   {#if canSpeak() && phase !== 'rec' && !starting}

@@ -1,9 +1,16 @@
 # Changelog
 
-## 0.196.0 — 2026-12-23
+## 0.197.0 — 2026-12-23
 
 - Session du jour : quitter en cours de route ne fait plus recommencer. On reprend à la même question, le même jour (l'accueil affiche « Reprendre là où tu t'es arrêté »).
 - « Associe les paires » : explosion de chaque paire allégée (plus d'éclair plein écran ni de tremblement, gerbe plus petite et plus courte) pour enchaîner sur les autres mots.
+
+## 0.196.0 — 2026-12-23
+
+Grammaire anglaise rangée en 5 thèmes : les 50 leçons étaient toutes sous un thème intitulé « en ».
+
+- Thèmes : bases, temps, si et conditions, comparer-compter-relier, passif-discours rapporté-formes (interface française et anglaise ; les autres langues retombent sur l'anglais)
+- L'attribut `lang` des textes de la session du jour et des leçons suit la langue apprise (il était fixé sur le roumain)
 
 ## 0.195.0 — 2026-12-23
 

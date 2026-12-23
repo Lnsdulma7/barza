@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { getTargetLang } from '../../engine/langs'
   // Session du jour (v0.26, demande de Léo du 2026-12-16 ; Storklang v3 : 6 temps une fois « Parler » ajouté) : jeu de révision sur les mots dus
   // (« Rejouer la scène » ou « La vendange », en alternance ; remplace l'échauffement) → scène écoutée sans texte puis lue →
   // comprendre (3 questions sur la scène) → 9 exercices variés sur les 5 mots du jour → cartes retournées (mots du jour + mots ratés au jeu) → bilan.
@@ -250,7 +251,7 @@
     <div class="end-head">
       <Cigogne humeur={good >= 0.7 ? 'fiere' : 'encourage'} taille={96} />
       <div class="end-title">
-        <span lang="ro" class="ocre bold s14">{t(good >= 0.7 ? 'sessionJour.bravo' : 'sessionJour.bine', { nom: t('profil.nom') })}</span>
+        <span lang={getTargetLang()} class="ocre bold s14">{t(good >= 0.7 ? 'sessionJour.bravo' : 'sessionJour.bine', { nom: t('profil.nom') })}</span>
         <h1>{t('sessionJour.titre')}</h1>
         <span class="muted s13">{t('sessionJour.resume', { minutes, n: firstTries, total: tot })}</span>
       </div>
@@ -269,7 +270,7 @@
     {#if toRework.length}
       <div class="card col">
         <span class="bold">{t('sessionJour.aRetravailler', { n: toRework.length })}</span>
-        <span lang="ro" class="muted s12">{toRework.join(' · ')}</span>
+        <span lang={getTargetLang()} class="muted s12">{toRework.join(' · ')}</span>
         <span class="muted s12">{t('sessionJour.reviennent')}</span>
       </div>
     {/if}

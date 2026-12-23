@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { getTargetLang } from '../../engine/langs'
   import { t } from '../../i18n'
   import { allyShort } from '../../i18n/helpers'
   // Jeu du début de session, version « La vendange de Barza » (maquette C de la planche, validée par Léo) :
@@ -135,7 +136,7 @@
         <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
       </button>
     {:else}
-      <span class="nospeak" lang="ro">{target?.ro}</span>
+      <span class="nospeak" lang={getTargetLang()}>{target?.ro}</span>
     {/if}
     <div class="pan" bind:this={basketEl}><img src={panier} alt="" width="72" height="72" /><span class="pcnt">{filled}/{rounds.length}</span></div>
     <div class="flyer" bind:this={flyer} style="transform:{flyerAt}"><Cigogne humeur={done ? 'fiere' : 'contente'} taille={54} /></div>
