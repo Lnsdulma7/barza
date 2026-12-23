@@ -1,12 +1,20 @@
 # Changelog
 
-## 0.177.0 — 2026-12-23
+## 0.178.0 — 2026-12-23
 
 Accueil : les étangs et la plage refaits avec le nouveau Barza (celui de la scène du feu), debout sur une patte, face à l'eau, ailes repliées.
 
 - **Quatre décors, de jour et de nuit** : étang d'automne (canard, feuille qui se pose sur la tête), étang sous la pluie (cygne), étang gelé (cygne qui se débat dans la glace) et plage (vague, crabe, coquillages), en boucle de 12 secondes
 - L'étang sous la pluie a maintenant sa version de nuit : il tourne avec le feu les nuits de printemps
 - Les anciens dessins SVG de ces scènes sont retirés ; toutes les scènes de l'accueil sont en calques WebP
+
+## 0.177.0 — 2026-12-23
+
+Anglais B2, lot 3 : 4 packs (presse, santé et mode de vie, droit, arts ; ≈ 117 mots et expressions hors doublons).
+
+- Leçons : inversion après adverbe négatif, futur antérieur et continu, conditionnels mixtes, phrases de mise en valeur ; 24 exercices
+- Contrôles : check:content, aller-retour de traduction à l'aveugle, relecture indépendante (non native) par pack, corrections appliquées
+- Les mots déjà présents dans un pack précédent ne sont pas répétés
 
 ## 0.176.0 — 2026-12-23
 
