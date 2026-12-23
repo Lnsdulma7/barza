@@ -3,7 +3,7 @@
 // cartes, historique, tentatives, journal… ne sont jamais lus en écriture ici.
 import { db, DEFAULT_PROFILE, DEFAULT_SETTINGS, type BarzaDB, type Profile, type Settings } from './db'
 import { dayKey } from '../engine/xp'
-import { frozenHistory, minutesFor, xpGoalFor, minutesFromXpGoal, withMinutes, type Minutes } from '../engine/minutes'
+import { frozenHistory, MINUTES_CUTOVER, minutesFor, streakSeconds, xpGoalFor, minutesFromXpGoal, withMinutes, type Minutes } from '../engine/minutes'
 import { ONBOARDING_VERSION, shouldShowOnboarding, type PlacementResult } from '../engine/placement'
 
 /** Fusionne un changement dans le profil (créé avec les valeurs par défaut s'il n'existe pas). */
@@ -65,4 +65,18 @@ export async function saveDailyMinutes(value: Minutes, opts: { immediate?: boole
     const xpGoal = xpGoalFor(value)
     await base.profile.put({ ...cur, dailyMinutes: history, ...(opts.immediate ? { dailyGoalXp: xpGoal, dailyGoal: xpGoal / 10 } : {}), id: 'me' })
   })
+}
+
+/**
+ * Fin du test d'entrée d'un nouvel apprenant : crédite l'équivalent en temps actif de la moitié du temps prévu aujourd'hui,
+ * donc la série du jour est validée. Une seule fois (le crédit est écrit une fois, jamais cumulé). Renvoie vrai si crédité.
+ */
+export async function crediterTestEntree(now = new Date(), base: BarzaDB = db): Promise<boolean> {
+  const cur = await base.profile.get('me')
+  if (cur?.creditTest) return false
+  const day = dayKey(now)
+  if (day < MINUTES_CUTOVER) return false
+  const seconds = streakSeconds(minutesFor({ ...DEFAULT_PROFILE, ...cur }, day))
+  await patchProfile({ creditTest: { day, seconds } }, base)
+  return true
 }

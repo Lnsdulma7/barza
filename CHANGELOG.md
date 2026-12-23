@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.171.0 — 2026-12-23
+## 0.172.0 — 2026-12-23
 
 Barza de profil redessinée en volume, comme dans les scènes du feu.
 
@@ -8,6 +8,13 @@ Barza de profil redessinée en volume, comme dans les scènes du feu.
 - **Partout où elle est de profil** : sessions, profil, vestiaire, pages plein écran, fêtes, carte postale, page « De retour au nid ». Les 19 accessoires sont recalés ; les coiffes cachent la huppe, les lunettes sont dessinées de profil. Barza cligne des yeux, et son aile bat depuis l'épaule quand elle fête
 - **Ouverture de l'app « Le pli »** (choisie le 2026-12-19) : une feuille se plie en quatre, devient Barza dans une salve de confettis, puis le salut du moment et sa traduction ; froissements de papier, țambal et clochettes. Elle remplace « Point de croix »
 - **Icônes** : Barza découpée dans du papier crème sur un fond rouge plié (PWA, Android, iOS, pastille de notification). Nouveaux noms de fichiers, pour que le téléphone voie le changement
+
+## 0.171.0 — 2026-12-23
+
+Série validée juste après le test d'entrée.
+
+- À la fin du premier test d'un nouvel apprenant, on crédite l'équivalent en temps actif de la moitié du temps prévu aujourd'hui (`profile.creditTest`, écrit une fois) : la série du jour est validée et la page de série s'ouvre ensuite, sans rien annoncer comme cadeau
+- Le crédit s'ajoute au temps actif du jour (`activeSecondsPerDay`) ; l'historique, les cartes et les séries existantes ne sont pas touchés ; rien pour un apprenant qui a déjà de la progression
 
 ## 0.170.0 — 2026-12-23
 
