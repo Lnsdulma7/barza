@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.164.0 — 2026-12-23
+
+L'école des cigognes redessinée, avec le Barza de la nouvelle scène du feu.
+
+- **Scène de l'école** (printemps, en journée) : Barza, les trois élèves, le maître, la forêt et le papillon sont refaits en papier plié plus fin
+- Le papillon se pose maintenant sur une marguerite ; Barza tourne la tête en douceur pour le regarder, puis revient au tableau. Le maître ne bouge que son bâton
+- Images plus légères qu'avant ; pose fixe si les animations sont réduites
+
 ## 0.162.0 — 2026-12-23
 
 Anglais : deuxième pack B1.
