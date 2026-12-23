@@ -6,7 +6,9 @@ import { shuffle } from './quiz'
 import { tx, type Localized } from './langs'
 import { t } from '../i18n'
 
-export type Level = 'B1' | 'B2' | 'C1'
+/** Niveaux du CECR du test : le test roumain va de B1 à C1, le test anglais de A1 à B2. */
+export type Level = 'A1' | 'A2' | 'B1' | 'B2' | 'C1'
+export const LEVELS: Level[] = ['A1', 'A2', 'B1', 'B2', 'C1']
 
 export interface PlacementQuestion {
   id: string
@@ -28,9 +30,47 @@ export type Ressenti = 1 | 2 | 3 | 4 | 5
 export type Raison = 'famille' | 'voyage' | 'travail' | 'etudes' | 'installer' | 'culture' | 'plaisir'
 export const RAISONS: Raison[] = ['famille', 'voyage', 'travail', 'etudes', 'installer', 'culture', 'plaisir']
 
-/** Mapping décidé avec ce fil : 1-3 → B1, 4 → B2, 5 → C1. Le ressenti ne fait que choisir par où commencer. */
-export function startLevelFromRessenti(r: Ressenti): Level {
+/** Mapping décidé avec ce fil : 1-3 → B1, 4 → B2, 5 → C1 (roumain) ; en anglais 1 → A1, 2 → A2, 3 → B1, 4-5 → B2. Le ressenti ne fait que choisir par où commencer. */
+export function startLevelFromRessenti(r: Ressenti, lang: string = 'ro'): Level {
+  if (lang === 'en') return (['A1', 'A2', 'B1', 'B2', 'B2'] as Level[])[r - 1]
   return r <= 3 ? 'B1' : r === 4 ? 'B2' : 'C1'
+}
+
+/** Test d'une autre langue : le texte appris est sous `text` (comme les packs), le moteur le lit sous `ro`. */
+export function normalizePlacementTest(raw: unknown): PlacementTest {
+  const t = raw as PlacementTest
+  return {
+    ...t,
+    blocks: t.blocks.map((b) => ({
+      ...b,
+      questions: b.questions.map((q) => {
+        const { text, ...rest } = q as PlacementQuestion & { text?: string }
+        return { ...rest, ro: text ?? q.ro }
+      }),
+    })),
+  }
+}
+
+/** Niveaux présents dans un test, du plus bas au plus haut. */
+export function levelsOfTest(test: PlacementTest): Level[] {
+  const present = new Set(test.blocks.flatMap((b) => b.questions.map((q) => q.level)))
+  return LEVELS.filter((l) => present.has(l))
+}
+
+/**
+ * Niveau atteint selon le taux de réussite par niveau : on vise le plus haut niveau L dont le taux est ≥ 60 % et dont le
+ * niveau juste en dessous est ≥ 70 % ; sinon le plancher du test. Palier d'un niveau qui n'est pas le dernier : 3 si le niveau
+ * suivant est ≥ 40 %, 2 si le niveau atteint est ≥ 80 % (≥ 70 % au plancher), sinon 1.
+ */
+function decideLevel(levels: Level[], rateOf: (l: Level) => number): { level: Level; tier?: 1 | 2 | 3 } {
+  const n = levels.length
+  for (let k = n - 1; k >= 1; k--) {
+    if (rateOf(levels[k]) >= 0.6 && rateOf(levels[k - 1]) >= 0.7) {
+      if (k === n - 1) return { level: levels[k] }
+      return { level: levels[k], tier: rateOf(levels[k + 1]) >= 0.4 ? 3 : rateOf(levels[k]) >= 0.8 ? 2 : 1 }
+    }
+  }
+  return { level: levels[0], tier: n > 1 && rateOf(levels[1]) >= 0.4 ? 3 : rateOf(levels[0]) >= 0.7 ? 2 : 1 }
 }
 export interface PlacementBlock { id: string; title: Localized; audio?: boolean; questions: PlacementQuestion[] }
 export interface PlacementTest {
@@ -43,8 +83,8 @@ export interface PlacementTest {
 /** Réponse à une question : juste, fausse ou « Je ne sais pas » (= fausse). */
 export type Outcome = 'juste' | 'faux' | 'ne-sait-pas'
 
-/** Niveau mesuré dans un bloc du test ; « A2 » = sous le plancher B1 du test. */
-export type NiveauBloc = 'A2' | Level
+/** Niveau mesuré dans un bloc du test ; sous le plancher du test : le niveau juste en dessous (« A2 » pour le roumain), « A1 » au plus bas. */
+export type NiveauBloc = Level
 export interface NiveauDeBloc { id: string; level: NiveauBloc }
 
 export interface PlacementResult {
@@ -71,13 +111,12 @@ export function shuffledChoices(q: PlacementQuestion, rng: () => number = Math.r
 const rate = (ok: number, n: number) => (n === 0 ? null : ok / n)
 
 /**
- * Calcule le niveau estimé.
+ * Calcule le niveau estimé (règle générale : voir `decideLevel`). Test roumain (B1 à C1) :
  * - C1 si ≥ 60 % de réussite en C1 et ≥ 70 % en B2 ;
  * - sinon B2 si ≥ 60 % en B2 et ≥ 70 % en B1 ;
- * - sinon B1 (plancher : les rangs de l'app vont de B1 à C1).
- * Palier B1 : 3 si ≥ 40 % en B2, 2 si ≥ 70 % en B1, sinon 1.
- * Palier B2 : 3 si ≥ 40 % en C1, 2 si ≥ 80 % en B2, sinon 1.
- * Un niveau sans question répondue (blocs passés) est traité comme non atteint.
+ * - sinon B1 (plancher du test).
+ * Palier B1 : 3 si ≥ 40 % en B2, 2 si ≥ 70 % en B1, sinon 1. Palier B2 : 3 si ≥ 40 % en C1, 2 si ≥ 80 % en B2, sinon 1.
+ * Même règle pour l'anglais (A1 à B2). Un niveau sans question répondue (blocs passés) est traité comme non atteint.
  */
 export function scorePlacement(
   test: PlacementTest,
@@ -90,22 +129,9 @@ export function scorePlacement(
 
   const byLevel = (l: Level) => {
     const qs = answered.filter((q) => q.level === l)
-    return rate(qs.filter(ok).length, qs.length)
+    return rate(qs.filter(ok).length, qs.length) ?? 0
   }
-  const b1 = byLevel('B1') ?? 0
-  const b2 = byLevel('B2') ?? 0
-  const c1 = byLevel('C1') ?? 0
-
-  let level: Level
-  let tier: 1 | 2 | 3 | undefined
-  if (c1 >= 0.6 && b2 >= 0.7) level = 'C1'
-  else if (b2 >= 0.6 && b1 >= 0.7) {
-    level = 'B2'
-    tier = c1 >= 0.4 ? 3 : b2 >= 0.8 ? 2 : 1
-  } else {
-    level = 'B1'
-    tier = b2 >= 0.4 ? 3 : b1 >= 0.7 ? 2 : 1
-  }
+  const { level, tier } = decideLevel(levelsOfTest(test), byLevel)
 
   // Points forts et points à travailler, par compétence.
   const skills = new Map<string, { ok: number; n: number; minLevel: Level }>()
@@ -163,8 +189,15 @@ export function niveauxParBloc(test: PlacementTest, answers: Record<string, Outc
       const qs = answered.filter((q) => q.level === l)
       return rate(qs.filter((q) => answers[q.id] === 'juste').length, qs.length) ?? 0
     }
-    const b1 = byLevel('B1'), b2 = byLevel('B2'), c1 = byLevel('C1')
-    const level: NiveauBloc = c1 >= 0.6 && b2 >= 0.7 ? 'C1' : b2 >= 0.6 && b1 >= 0.7 ? 'B2' : b1 >= 0.5 ? 'B1' : 'A2'
+    const levels = levelsOfTest(test)
+    let level: NiveauBloc = LEVELS[Math.max(0, LEVELS.indexOf(levels[0]) - 1)]
+    if (byLevel(levels[0]) >= 0.5) level = levels[0]
+    for (let k = levels.length - 1; k >= 1; k--) {
+      if (byLevel(levels[k]) >= 0.6 && byLevel(levels[k - 1]) >= 0.7) {
+        level = levels[k]
+        break
+      }
+    }
     out.push({ id: b.id, level })
   }
   return out
@@ -209,7 +242,9 @@ export function checkPlacementTest(test: PlacementTest): string[] {
  * bloc, `raisons` fait préférer l'item dont le thème correspond, sinon on garde celui du milieu.
  */
 export function placementCore(test: PlacementTest, startLevel: Level = 'B1', raisons: Raison[] = []): PlacementTest {
-  const order = [startLevel, ...(['B1', 'B2', 'C1'] as Level[]).filter((l) => l !== startLevel)]
+  const levels = levelsOfTest(test)
+  const start = levels.includes(startLevel) ? startLevel : levels[0]
+  const order = [start, ...levels.filter((l) => l !== start)]
   const blocks = test.blocks.map((b) => {
     const picked: PlacementQuestion[] = []
     for (const level of order) {
@@ -241,9 +276,9 @@ export function placementContinuation(test: PlacementTest, core: PlacementTest):
  * avec au moins une erreur — B1 palier 3 (proche de B2), ou B2/C1 — pour affiner le niveau par
  * compétence, comme le font Duolingo, Glossika ou Immerse.
  */
-export function shouldContinuePlacement(coreResult: PlacementResult): boolean {
+export function shouldContinuePlacement(coreResult: PlacementResult, floor: Level = 'B1'): boolean {
   if (coreResult.correct === coreResult.total) return false
-  return coreResult.level !== 'B1' || coreResult.tier === 3
+  return coreResult.level !== floor || coreResult.tier === 3
 }
 
 // ——— Premier lancement ———

@@ -6,9 +6,10 @@
   import './onboarding.css'
   import { RESSENTI_CECR, type NiveauBloc, type PlacementResult, type Ressenti } from '../../engine/placement'
 
-  let { result, ressenti, onNext }: { result: PlacementResult; ressenti?: Ressenti; onNext: () => void } = $props()
+  let { result, ressenti, lang = 'ro', onNext }: { result: PlacementResult; ressenti?: Ressenti; lang?: string; onNext: () => void } = $props()
 
-  const ECHELLE: NiveauBloc[] = ['A2', 'B1', 'B2', 'C1']
+  // Échelle de la jauge : test roumain A2 (sous le plancher) à C1, test anglais A1 à B2.
+  const ECHELLE: NiveauBloc[] = lang === 'en' ? ['A1', 'A2', 'B1', 'B2'] : ['A2', 'B1', 'B2', 'C1']
   const part = (l: NiveauBloc) => `${((ECHELLE.indexOf(l) + 1) / ECHELLE.length) * 100}%`
 </script>
 
