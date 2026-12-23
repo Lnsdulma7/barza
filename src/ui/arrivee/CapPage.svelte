@@ -6,8 +6,9 @@
   import type { MessageKey } from '../../i18n'
   import { onMount, onDestroy } from 'svelte'
   import { CAPS_MOTS, type ArriveePage } from '../../engine/arrivee'
-  import hourra from '../../assets/cigogne/hourra.svg?url'
-  import contente from '../../assets/cigogne/contente.svg?url'
+  import { cigogneUrl } from '../cigogne-url'
+  const hourra = cigogneUrl('hourra')
+  const contente = cigogneUrl('contente')
   import world from '../../assets/arrivee/altitude.png'
   import front from '../../assets/arrivee/nuages-avant.png'
   import { Confetti, Timeline } from './anim'

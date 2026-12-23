@@ -19,6 +19,12 @@ export const catalogue = {
   titreGospodar: { nom: '« Gospodar »', desc: 'Bon maître de maison : sous ton nom dans le profil.' },
   accFluier: { nom: 'Fluier', desc: 'La flûte de berger des collines, tenue devant le corps.' },
   accBatista: { nom: 'Batistă brodée', desc: 'Un mouchoir brodé au point de croix, glissé sous l’aile.' },
+  accCasquette: { nom: 'Casquette plate', desc: 'Une casquette en tweed, comme dans le Yorkshire.' },
+  accBonnet: { nom: 'Bonnet écossais', desc: 'Un bonnet à pompon des Highlands.' },
+  accHoux: { nom: 'Branche de houx', desc: 'Une branche de houx aux baies rouges, tenue sous l’aile.' },
+  accChene: { nom: 'Couronne de chêne', desc: 'Une couronne de feuilles et de glands, comme le Green Man.' },
+  accTasse: { nom: 'Tasse de thé', desc: 'Une tasse de thé bien chaud, comme chez Nan Peggy.' },
+  accMarron: { nom: 'Marron sur ficelle', desc: 'Un marron au bout d’une ficelle, pour le jeu des conkers.' },
   accSpice: { nom: 'Coroniță d’épis', desc: 'Une couronne d’épis de blé, comme à la moisson.' },
   gel: { nom: 'Gel de série', desc: 'Protège ta série un jour où tu ne peux pas jouer, après les gels gagnés. Un seul acheté en réserve.' },
   suffixeTenue: 'Visible dans toutes les scènes.',
@@ -72,6 +78,12 @@ export const accessoires = {
   fluier: { nom: 'Fluier', avec: 'son fluier' },
   batista: { nom: 'Batistă brodée', avec: 'sa batistă brodée' },
   spice: { nom: 'Coroniță d’épis', avec: 'sa coroniță d’épis' },
+  casquette: { nom: 'Casquette plate', avec: 'sa casquette' },
+  bonnet: { nom: 'Bonnet écossais', avec: 'son bonnet écossais' },
+  houx: { nom: 'Branche de houx', avec: 'sa branche de houx' },
+  chene: { nom: 'Couronne de chêne', avec: 'sa couronne de chêne' },
+  tasse: { nom: 'Tasse de thé', avec: 'sa tasse de thé' },
+  marron: { nom: 'Marron sur ficelle', avec: 'son marron' },
 } as const
 
 export const objets = {

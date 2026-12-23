@@ -6,9 +6,9 @@ import { PALIER_FR, type Palier, type TropheeDef } from '../../engine/trophees'
 import { bossSprite, allySprite } from '../voyage/assets'
 import { vulpita, jeuIcon } from '../minijeu/assets'
 import { objetIcon } from '../coeurs/store'
+import { cigogneUrl } from '../cigogne-url'
 
 const named = (m: Record<string, string>) => Object.fromEntries(Object.entries(m).map(([k, v]) => [k.replace(/^.*\/|\.svg$/g, ''), v]))
-const CIGOGNE = named(import.meta.glob('../../assets/cigogne/*.svg', { eager: true, query: '?url', import: 'default' }) as Record<string, string>)
 const ICONES = named(import.meta.glob('../../assets/icones/*.svg', { eager: true, query: '?url', import: 'default' }) as Record<string, string>)
 
 type Metal = 'lk' | 'br' | 'ar' | 'or'
@@ -53,7 +53,7 @@ export function effigie(def: TropheeDef): { img: string; ic?: string } {
     revanche: objetIcon('epee'), duelp: objetIcon('etincelle'), chasse: objetIcon('bouclier'),
     cle: ICONES.cadenas, nid: ICONES.nid, fetes: ICONES.martisor,
   }
-  return { img: CIGOGNE[def.id === 'revanche' ? 'encourage' : 'fiere'], ic: ic[def.id] }
+  return { img: cigogneUrl(def.id === 'revanche' ? 'encourage' : 'fiere'), ic: ic[def.id] }
 }
 
 const hx = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16))

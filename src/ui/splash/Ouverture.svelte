@@ -3,7 +3,10 @@
   // se dessine du centre vers les bords, puis la cigogne surgit au milieu. 1,2 s, jouée une fois
   // par lancement de l'app ; un toucher l'interrompt. Animations réduites : écran fixe 0,3 s.
   import { t } from '../../i18n'
-  import contente from '../../assets/cigogne/contente.svg?raw'
+  import contenteFr from '../../assets/cigogne/contente.svg?raw'
+  import contenteEn from '../../assets/cigogne/en-contente.svg?raw'
+  import { BOOT_TARGET_LANG } from '../../engine/langs'
+  const contente = BOOT_TARGET_LANG === 'en' ? contenteEn : contenteFr
   import { getTargetLang } from '../../engine/langs'
   import { dureeOuverture, losange, salut } from '../../engine/salut'
   import { feedback, unlockAudio } from '../sfx'

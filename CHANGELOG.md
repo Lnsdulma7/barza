@@ -28,21 +28,21 @@ Le deuxième essai se voit enfin : la jauge se découpe en un cran par question 
 - Le coup de pouce du plus-que-parfait donnait des formes non standard (făcusei) : corrigé en făcuseși, făcuserăm, făcuserăți.
 - Feuille d'explication : filet de séparation visible, contour du bouton au contraste requis, un seul style de titres, poignée qui ferme vraiment au glissé, focus déplacé à l'ouverture.
 
-## 0.154.0 — 2026-12-22
+## 0.154.0 — 2026-12-23
 
-« Comprendre pourquoi » : une vraie explication après une réponse, sans quitter l'exercice.
+Le foulard anglais de Barza sur les pages plein écran.
 
-- Dans l'encadré de verdict (juste, presque juste ou faux), un bouton **Comprendre pourquoi** ouvre une feuille : « Pourquoi ici », l'idée, la scène de la vraie vie, la règle pas à pas, à retenir, le piège et des exemples. On la ferme par la croix, par Échap ou par le bouton retour d'Android, et l'encadré est toujours là (option E1 validée par Léo)
-- La feuille rappelle en haut ta réponse et la réponse attendue
-- La perte de cœur passe après la bonne réponse dans l'encadré : on ne lit plus la sanction avant l'enseignement
-- Nouveau champ de contenu `deep` sur une marche (format 2, documenté) : l'explication est **attachée à la notion, pas à l'exercice**. 33 explications de grammaire écrites et relues indépendamment ; la conjugaison suivra
+- En anglais, Barza garde son foulard blanc à croix rouge à l'ouverture, au dégel, aux fêtes, à l'achat, sur les pages Cap et Revanche et sur les médailles (adresse unique `cigogneUrl`)
+- Reste en foulard français : la Barza des scènes d'accueil
 
 ## 0.153.0 — 2026-12-22
 
-Le bilan de fin de marche propose enfin les deux sorties.
+Storklang v9 : le foulard anglais de Barza et six accessoires britanniques.
 
-- Après la grammaire d'« Aujourd'hui », le bilan affichait seulement « Continuer : conjugaison » : le retour à l'accueil était remplacé au lieu d'être ajouté, et l'écran n'avait aucune autre sortie. Les deux boutons sont maintenant empilés (choix de Léo, option A)
-- Le score du premier coup passe devant l'XP sur le bilan (revue UX/UI) : c'est le seul chiffre qui parle d'apprentissage
+- **Foulard** : en anglais, Barza porte un foulard blanc à bande rouge (croix rouge bordée de blanc) au lieu du bleu-blanc-rouge qui se lisait comme le drapeau français ; 7 humeurs (`en-*.svg`), le roumain ne change pas
+- **Six accessoires** dans la boutique du monde britannique (350 couronnes) : casquette plate, bonnet écossais, branche de houx, couronne de chêne, tasse de thé, marron sur ficelle. Les objets propres à un monde n'apparaissent que dans ce monde
+- Sources de dessin dans `scripts/origami/src/britannique.js` (régénérables avec `node scripts/origami/gen.mjs barza`)
+
 ## 0.152.0 — 2026-12-22
 
 Storklang v9 : trophées, objets, coffres et icônes du monde britannique.

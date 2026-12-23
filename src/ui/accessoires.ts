@@ -5,8 +5,9 @@ import { lazyFields, msg } from '../i18n/lazy'
 // Accessoires de la cigogne. Un seul porté à la fois.
 // Dessins origami (charte du 2026-12-18) générés par scripts/origami/gen.mjs, posés dans le repère de Barza (viewBox -2 8 80 80).
 export type Accessoire = 'fluier' | 'batista' | 'spice' | 'sac' | 'chapeau' | 'lunettes' | 'ghiocel' | 'cozonac' | 'martisor' | 'caciula' | 'couronne' | 'raisin' | 'toque'
+  | 'casquette' | 'bonnet' | 'houx' | 'chene' | 'tasse' | 'marron'
 
-const BASE: Record<Exclude<Accessoire, 'fluier' | 'batista' | 'spice'>, { nom: string; avec?: string }> = {
+const BASE: Record<Exclude<Accessoire, 'fluier' | 'batista' | 'spice' | 'casquette' | 'bonnet' | 'houx' | 'chene' | 'tasse' | 'marron'>, { nom: string; avec?: string }> = {
   sac: lazyFields({}, { nom: () => msg('accessoires.sac.nom'), avec: () => undefined }),
   chapeau: lazyFields({}, { nom: () => msg('accessoires.chapeau.nom'), avec: () => msg('accessoires.chapeau.avec') }),
   lunettes: lazyFields({}, { nom: () => msg('accessoires.lunettes.nom'), avec: () => msg('accessoires.lunettes.avec') }),

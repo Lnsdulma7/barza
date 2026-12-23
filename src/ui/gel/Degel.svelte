@@ -10,9 +10,10 @@
   import { onMount, onDestroy, tick } from 'svelte'
   import type { DegelVariante } from '../../engine/degel'
   import { semaineRecente } from '../../engine/celebration'
-  import cContente from '../../assets/cigogne/contente.svg?url'
-  import cSurprise from '../../assets/cigogne/surprise.svg?url'
-  import cHourra from '../../assets/cigogne/hourra.svg?url'
+  import { cigogneUrl } from '../cigogne-url'
+  const cContente = cigogneUrl('contente')
+  const cSurprise = cigogneUrl('surprise')
+  const cHourra = cigogneUrl('hourra')
   import { Confetti, Timeline } from '../arrivee/anim'
   import { ArriveeAudio } from '../arrivee/audio'
   import { FLAMME } from '../celebration/flamme'
