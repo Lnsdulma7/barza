@@ -4,9 +4,9 @@
 
 Anglais : quatre packs B1 de plus.
 
-- **Médias et technologie** (passif simple), **Environnement et nature** (much / many), **Voyager : imprévus et séjours** (« present perfect » avec ever, never, already, yet, just) et **Carrière et entreprise** (prétérit ou « present perfect ») : 40 mots et 10 expressions chacun, 1 leçon et 6 exercices
+- **Médias et technologie** (passif simple), **Environnement et nature** (much / many), **Voyager : imprévus et séjours** (« present perfect » avec ever, never, already, yet, just) et **Carrière et entreprise** (prétérit ou « present perfect ») : entre 23 et 47 éléments chacun (les mots déjà présents dans un pack précédent sont retirés pour ne pas créer de cartes en double), 1 leçon et 6 exercices
 - Relecture indépendante et aller-retour de traduction faits pour chaque pack, corrections appliquées
-- L'anglais compte 25 packs, environ 1 280 éléments
+- L'anglais compte 25 packs, environ 1 250 mots et expressions différents
 
 ## 0.162.0 — 2026-12-23
 
