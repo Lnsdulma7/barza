@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.180.0 — 2026-12-23
+
+Anglais B2, lot 4 : 4 packs (technologie, économie, verbes à particule, tourisme ; ≈ 120 mots et expressions hors doublons).
+
+- Leçons : passif d'opinion (be said to), « the more … the more », verbes à particule, used to / be used to / get used to ; 24 exercices
+- Contrôles : check:content, aller-retour de traduction à l'aveugle, relecture indépendante (non native) par pack, corrections appliquées
+- Les mots déjà présents dans un pack précédent ne sont pas répétés
+
 ## 0.179.0 — 2026-12-23
 
 Un nouveau Barza au coin du feu, dans toutes les saisons.
