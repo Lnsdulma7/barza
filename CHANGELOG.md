@@ -1,12 +1,20 @@
 # Changelog
 
-## 0.165.0 — 2026-12-23
+## 0.166.0 — 2026-12-23
 
 L'école des cigognes redessinée, avec le Barza de la nouvelle scène du feu.
 
 - **Scène de l'école** (printemps, en journée) : Barza, les trois élèves, le maître, la forêt et le papillon sont refaits en papier plié plus fin
 - Le papillon se pose maintenant sur une marguerite ; Barza tourne la tête en douceur pour le regarder, puis revient au tableau. Le maître ne bouge que son bâton
 - Poids des images équivalent à avant ; pose fixe si les animations sont réduites
+
+## 0.165.0 — 2026-12-23
+
+Anglais : quatre autres packs B1, le niveau B1 atteint son volume cible.
+
+- **Relations et caractère** (comparatif et superlatif), **Argent et banque** (second conditionnel), **Culture et traditions** (passif) et **Raconter une histoire** (prétérit et « past continuous ») : 1 leçon et 6 exercices chacun, mots déjà présents dans un pack précédent retirés
+- Relecture indépendante et aller-retour de traduction faits pour chaque pack, corrections appliquées
+- L'anglais compte 29 packs : environ 1 250 mots et expressions différents (A1 550, A2 380, B1 400)
 
 ## 0.164.0 — 2026-12-23
 
