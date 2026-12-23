@@ -6,7 +6,7 @@
   import { serieMessage } from '../../engine/celebration'
   import { FLAMME, FLAMME_MINI } from '../celebration/flamme'
   import gelIcon from '../../assets/icones/gel.svg?url'
-  import buches from '../../assets/arrivee/buches.png'
+  import buches from '../../assets/arrivee/buches.svg'
   import type { ArriveePage } from '../../engine/arrivee'
   import { Confetti, Timeline } from './anim'
   import type { ArriveeAudio } from './audio'
@@ -134,7 +134,7 @@
     <div class="fire">
       {#if rm}<div class="still" aria-hidden="true">{@html FLAMME}</div>
       {:else}<canvas bind:this={fireCv} width="72" height="80" aria-hidden="true"></canvas>{/if}
-      <img class="ar-px logs" src={buches} alt="" />
+      <img class="logs" src={buches} alt="" />
     </div>
     <canvas class="ar-cv" bind:this={fxCv} aria-hidden="true"></canvas>
     <canvas class="ar-cv" bind:this={cfCv} aria-hidden="true"></canvas>
