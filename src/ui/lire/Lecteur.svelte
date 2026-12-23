@@ -439,7 +439,7 @@
   .reader { display: flex; flex-direction: column; min-height: calc(100dvh - 40px - env(safe-area-inset-top)); }
   .text { flex: 1; padding: 22px 2px 120px; display: flex; flex-direction: column; gap: 22px; }
   .page { display: flex; flex-direction: column; gap: 22px; scroll-margin-top: 12px; }
-  .para { margin: 0; font-family: 'Literata', Georgia, serif; font-size: var(--read-size); line-height: 1.75; letter-spacing: .005em; color: #efe6da; padding-left: 16px; }
+  .para { margin: 0; font-family: 'Literata', Georgia, serif; font-size: var(--read-size); line-height: 1.75; letter-spacing: .005em; color: var(--text); padding-left: 16px; }
   .para.on { padding: 6px 10px 6px 13px; background: rgba(233, 184, 114, .1); border-radius: 10px; }
   .fr { display: block; margin-top: 6px; font-family: var(--font-text); font-size: 14px; line-height: 1.45; color: var(--text-2); }
   .w { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; border-bottom: 1.5px dotted var(--text-2); }
