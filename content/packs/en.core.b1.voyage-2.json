@@ -1,0 +1,1239 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.b1.voyage-2",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Voyager : imprévus et séjours"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:voyage2",
+      "gram:present-perfect-experience"
+    ],
+    "reviewedAt": "2026-12-22",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-22",
+        "note": "Création : 40 mots et 10 expressions sur le voyage et ses imprévus, 1 leçon (« present perfect » : ever, never, already, yet, just) et 6 exercices. En attente de la relecture indépendante."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-22",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (anglais américain, glosses, exemples, réponses acceptées). À valider par Léo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.trip",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "trip",
+      "fr": "voyage (court), excursion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We took a trip to the mountains.",
+          "fr": "Nous avons fait une excursion à la montagne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.journey",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "journey",
+      "fr": "trajet (long), périple",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The journey took six hours.",
+          "fr": "Le trajet a duré six heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.flight",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "flight",
+      "fr": "vol",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Our flight was delayed.",
+          "fr": "Notre vol a été retardé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.delay",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "delay",
+      "fr": "retard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "There is a two-hour delay.",
+          "fr": "Il y a deux heures de retard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.cancel",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "cancel",
+      "fr": "annuler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "They canceled the train.",
+          "fr": "Ils ont annulé le train."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.miss",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "miss",
+      "fr": "rater",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I missed my bus this morning.",
+          "fr": "J'ai raté mon bus ce matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.passport",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "passport",
+      "fr": "passeport",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Don't forget your passport.",
+          "fr": "N'oublie pas ton passeport."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.visa",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "visa",
+      "fr": "visa",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Do I need a visa for this country?",
+          "fr": "Ai-je besoin d'un visa pour ce pays ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.customs",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "customs",
+      "fr": "douane",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We waited at customs for an hour.",
+          "fr": "Nous avons attendu une heure à la douane."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.luggage",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "luggage",
+      "fr": "bagages",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "My luggage is heavy.",
+          "fr": "Mes bagages sont lourds."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.lost",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "lost",
+      "fr": "perdu",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "I'm lost. Can you help me?",
+          "fr": "Je suis perdu. Pouvez-vous m'aider ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.gate",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "gate",
+      "fr": "porte d'embarquement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Go to gate 12.",
+          "fr": "Va à la porte 12."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.departure",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "departure",
+      "fr": "départ",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Our departure is at nine.",
+          "fr": "Notre départ est à neuf heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.arrival",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "arrival",
+      "fr": "arrivée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "What time is our arrival?",
+          "fr": "À quelle heure est notre arrivée ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.reservation",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "reservation",
+      "fr": "réservation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I have a reservation under Smith.",
+          "fr": "J'ai une réservation au nom de Smith."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.book",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "book",
+      "fr": "réserver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I booked a room for two nights.",
+          "fr": "J'ai réservé une chambre pour deux nuits."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.check-in",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "check in",
+      "fr": "s'enregistrer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "You can check in online.",
+          "fr": "Tu peux t'enregistrer en ligne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.check-out",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "check out",
+      "fr": "quitter l'hôtel (libérer la chambre)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "We check out at eleven.",
+          "fr": "Nous libérons la chambre à onze heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.hostel",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "hostel",
+      "fr": "auberge de jeunesse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We stayed in a cheap hostel.",
+          "fr": "Nous avons séjourné dans une auberge de jeunesse bon marché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.guide",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "guide",
+      "fr": "guide",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The guide spoke three languages.",
+          "fr": "Le guide parlait trois langues."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.sightseeing",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "sightseeing",
+      "fr": "visite touristique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We went sightseeing in the morning.",
+          "fr": "Nous avons fait du tourisme le matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.tourist",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "tourist",
+      "fr": "touriste",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The beach is full of tourists.",
+          "fr": "La plage est pleine de touristes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.souvenir",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "souvenir",
+      "fr": "souvenir (objet)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I bought a souvenir for my mom.",
+          "fr": "J'ai acheté un souvenir pour ma mère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.map",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "map",
+      "fr": "carte, plan",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Do you have a map of the city?",
+          "fr": "Avez-vous un plan de la ville ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.direction",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "direction",
+      "fr": "direction",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We went in the wrong direction.",
+          "fr": "Nous sommes partis dans la mauvaise direction."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.route",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "route",
+      "fr": "itinéraire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Which route do you take?",
+          "fr": "Quel itinéraire prends-tu ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.traffic",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "traffic",
+      "fr": "circulation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The traffic was terrible.",
+          "fr": "La circulation était épouvantable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.fare",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "fare",
+      "fr": "tarif (transport)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The bus fare is two dollars.",
+          "fr": "Le prix du ticket de bus est de deux dollars."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.round-trip",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "round trip",
+      "fr": "aller-retour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "A round trip to Boston, please.",
+          "fr": "Un aller-retour pour Boston, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.one-way",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "one-way",
+      "fr": "aller simple",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "I need a one-way ticket.",
+          "fr": "Il me faut un billet aller simple."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.crowded",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "crowded",
+      "fr": "bondé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The train was crowded.",
+          "fr": "Le train était bondé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.exhausted",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "exhausted",
+      "fr": "épuisé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "We were exhausted after the flight.",
+          "fr": "Nous étions épuisés après le vol."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.abroad",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "abroad",
+      "fr": "à l'étranger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "She lives abroad.",
+          "fr": "Elle vit à l'étranger."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.tip",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "tip",
+      "fr": "conseil ; pourboire (aux États-Unis)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "tips"
+      },
+      "examples": [
+        {
+          "text": "Do you have any tips for the trip?",
+          "fr": "As-tu des conseils pour le voyage ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.pack",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "pack",
+      "fr": "faire ses valises",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I still need to pack.",
+          "fr": "Je dois encore faire mes valises."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.unpack",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "unpack",
+      "fr": "défaire ses valises",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Let's unpack before dinner.",
+          "fr": "Défaisons nos valises avant le dîner."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.land",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "land",
+      "fr": "atterrir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "The plane lands at six.",
+          "fr": "L'avion atterrit à six heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.board",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "board",
+      "fr": "embarquer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Passengers are boarding now.",
+          "fr": "Les passagers embarquent maintenant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.rent",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "rent",
+      "fr": "louer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "We rented a car for the week.",
+          "fr": "Nous avons loué une voiture pour la semaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.voyage2.explore",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "explore",
+      "fr": "explorer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I love exploring new cities.",
+          "fr": "J'adore explorer de nouvelles villes."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.voyage2.our-flight-has-been-canceled",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "Our flight has been canceled.",
+      "fr": "Notre vol a été annulé.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Our flight has been canceled. What should we do?",
+          "fr": "Notre vol a été annulé. Que devons-nous faire ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.voyage2.id-like-to-change-my-reserva",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "I'd like to change my reservation.",
+      "fr": "Je voudrais modifier ma réservation.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I'd like to change my reservation to Friday.",
+          "fr": "Je voudrais modifier ma réservation pour vendredi."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.voyage2.how-do-i-get-to-the-station",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "How do I get to the station?",
+      "fr": "Comment aller à la gare ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Excuse me, how do I get to the station?",
+          "fr": "Excusez-moi, comment aller à la gare ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.voyage2.is-breakfast-included",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "Is breakfast included?",
+      "fr": "Le petit-déjeuner est-il compris ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Is breakfast included in the price?",
+          "fr": "Le petit-déjeuner est-il compris dans le prix ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.voyage2.we-missed-our-connection",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "We missed our connection.",
+      "fr": "Nous avons raté notre correspondance.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "We missed our connection in Chicago.",
+          "fr": "Nous avons raté notre correspondance à Chicago."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.voyage2.have-a-safe-trip",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "Have a safe trip!",
+      "fr": "Bon voyage !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Have a safe trip and call me!",
+          "fr": "Bon voyage et appelle-moi !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.voyage2.welcome-aboard",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "Welcome aboard.",
+      "fr": "Bienvenue à bord.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Welcome aboard, ladies and gentlemen.",
+          "fr": "Bienvenue à bord, mesdames et messieurs."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.voyage2.where-can-i-rent-a-car",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "Where can I rent a car?",
+      "fr": "Où puis-je louer une voiture ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Where can I rent a car near here?",
+          "fr": "Où puis-je louer une voiture près d'ici ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.voyage2.its-my-first-time-here",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "It's my first time here.",
+      "fr": "C'est la première fois que je viens ici.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "It's my first time here, so I'm a bit lost.",
+          "fr": "C'est la première fois que je viens ici, alors je suis un peu perdu."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.voyage2.keep-the-change",
+      "level": "B1",
+      "tags": [
+        "theme:voyage2"
+      ],
+      "text": "Keep the change.",
+      "fr": "Gardez la monnaie.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Thanks for the ride. Keep the change.",
+          "fr": "Merci pour la course. Gardez la monnaie."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.en.present-perfect-experience",
+      "level": "B1",
+      "tags": [
+        "gram:present-perfect-experience"
+      ],
+      "fr": "Le « present perfect » : never, ever, already, yet, just",
+      "title": {
+        "fr": "Le « present perfect » : never, ever, already, yet, just"
+      },
+      "teaser": "Have you ever been to Boston?",
+      "body": {
+        "fr": "- **I have never been to Canada** : je ne suis jamais allé au Canada.\n- **Have you ever visited Boston?** : as-tu déjà visité Boston ?\n- **We haven't booked the hotel yet** : nous n'avons pas encore réservé l'hôtel."
+      },
+      "idea": {
+        "fr": "Le **present perfect** (**have / has** + participe passé) parle d'une expérience ou d'un résultat **sans dire quand**. On le combine avec : **ever** (dans une question, « déjà »), **never** (« jamais »), **already** (« déjà », phrase positive), **yet** (« pas encore », phrase négative ou question, en fin de phrase) et **just** (« venir de » : *They have just arrived*). En américain, on emploie aussi souvent le prétérit avec **already**, **yet** et **just** (*Did you eat yet?*)."
+      },
+      "examples": [
+        {
+          "text": "I have never been to Canada.",
+          "fr": "Je ne suis jamais allé au Canada."
+        },
+        {
+          "text": "Have you ever visited Boston?",
+          "fr": "As-tu déjà visité Boston ?"
+        },
+        {
+          "text": "She has already packed her bags.",
+          "fr": "Elle a déjà fait ses valises."
+        },
+        {
+          "text": "We haven't booked the hotel yet.",
+          "fr": "Nous n'avons pas encore réservé l'hôtel."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne combine pas le « present perfect » avec une date précise : *I have been there yesterday* est faux. Avec **yesterday** ou **last week**, on utilise le prétérit (« simple past ») : *I went there yesterday*."
+      },
+      "exercises": [
+        "ex.en.ppexp-01",
+        "ex.en.ppexp-02",
+        "ex.en.ppexp-03",
+        "ex.en.ppexp-04",
+        "ex.en.ppexp-05",
+        "ex.en.ppexp-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.ppexp-01",
+      "level": "B1",
+      "tags": [
+        "gram:present-perfect-experience"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « never » ou « ever »."
+      },
+      "prompt": "I have {{never}} been to Canada.",
+      "fr": "Je ne suis jamais allé au Canada.",
+      "accept": {
+        "1": [
+          "never"
+        ]
+      },
+      "explain": {
+        "fr": "« Never » se place entre « have » et le participe passé."
+      },
+      "see": [
+        "gram.en.present-perfect-experience"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.ppexp-02",
+      "level": "B1",
+      "tags": [
+        "gram:present-perfect-experience"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « never » ou « ever »."
+      },
+      "prompt": "Have you {{ever}} visited Boston?",
+      "fr": "As-tu déjà visité Boston ?",
+      "accept": {
+        "1": [
+          "ever"
+        ]
+      },
+      "explain": {
+        "fr": "Dans une question, on utilise « ever » pour « déjà »."
+      },
+      "see": [
+        "gram.en.present-perfect-experience"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.ppexp-03",
+      "level": "B1",
+      "tags": [
+        "gram:present-perfect-experience"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « already » ou « yet »."
+      },
+      "prompt": "She has {{already}} packed her bags.",
+      "fr": "Elle a déjà fait ses valises.",
+      "accept": {
+        "1": [
+          "already"
+        ]
+      },
+      "explain": {
+        "fr": "« Already » : c'est déjà fait."
+      },
+      "see": [
+        "gram.en.present-perfect-experience"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.ppexp-04",
+      "level": "B1",
+      "tags": [
+        "gram:present-perfect-experience"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « already » ou « yet »."
+      },
+      "prompt": "We haven't booked the hotel {{yet}}.",
+      "fr": "Nous n'avons pas encore réservé l'hôtel.",
+      "accept": {
+        "1": [
+          "yet"
+        ]
+      },
+      "explain": {
+        "fr": "« Yet » : pas encore, en fin de phrase négative."
+      },
+      "see": [
+        "gram.en.present-perfect-experience"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.ppexp-05",
+      "level": "B1",
+      "tags": [
+        "gram:present-perfect-experience"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le verbe « arrive » au participe passé."
+      },
+      "prompt": "They have just {{arrived}}.",
+      "fr": "Ils viennent d'arriver.",
+      "accept": {
+        "1": [
+          "arrived"
+        ]
+      },
+      "explain": {
+        "fr": "« Have just » + participe passé : « arrived »."
+      },
+      "see": [
+        "gram.en.present-perfect-experience"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.ppexp-06",
+      "level": "B1",
+      "tags": [
+        "gram:present-perfect-experience"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le verbe « land » au participe passé."
+      },
+      "prompt": "Has the plane {{landed}} yet?",
+      "fr": "L'avion a-t-il déjà atterri ?",
+      "accept": {
+        "1": [
+          "landed"
+        ]
+      },
+      "explain": {
+        "fr": "« Has » + sujet + participe passé : « landed »."
+      },
+      "see": [
+        "gram.en.present-perfect-experience"
+      ]
+    }
+  ]
+}

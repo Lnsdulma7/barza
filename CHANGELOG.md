@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.163.0 — 2026-12-23
+
+Anglais : quatre packs B1 de plus.
+
+- **Médias et technologie** (passif simple), **Environnement et nature** (much / many), **Voyager : imprévus et séjours** (« present perfect » avec ever, never, already, yet, just) et **Carrière et entreprise** (prétérit ou « present perfect ») : 40 mots et 10 expressions chacun, 1 leçon et 6 exercices
+- Relecture indépendante et aller-retour de traduction faits pour chaque pack, corrections appliquées
+- L'anglais compte 25 packs, environ 1 280 éléments
+
 ## 0.162.0 — 2026-12-23
 
 Anglais : deuxième pack B1.
