@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.163.0 — 2026-12-23
+
+Accueil : scène des lavandes refaite avec le nouveau Barza.
+
+- **Champ de lavandes** (été, en journée) : Barza a l'aspect de la nouvelle scène du feu (tête à grands pans de papier, écharpe plissée), debout et de profil. Lavandes, terre, puits et village refaits dans le même rendu ; cadrage, ciel, soleil et nuages inchangés
+- Boucle de 12 s refaite : elle plonge le bec dans la lavande, éternue les yeux plissés, s'ébroue, puis le papillon se pose sur son bec
+- Animations plus légères pour le téléphone (déplacements et transparence seulement), images de même poids qu'avant (185 Ko)
+
 ## 0.162.0 — 2026-12-23
 
 Anglais : deuxième pack B1.
