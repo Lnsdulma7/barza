@@ -51,7 +51,7 @@ function traits(d: Deroule, t: number): string {
   return `<g opacity="${opacite}" stroke="#c8433d" stroke-width="1.35" stroke-linecap="round">${chemins.join('')}</g>`
 }
 
-const EXCLAMATION = facette([[-3.3, -17], [0, -17], [0, 0]], '#d8493c') + facette([[0, -17], [3.3, -17], [0, 0]], '#b0362f')
+export const EXCLAMATION = facette([[-3.3, -17], [0, -17], [0, 0]], '#d8493c') + facette([[0, -17], [3.3, -17], [0, 0]], '#b0362f')
   + facette([[-2.5, 5], [0, 2.4], [0, 7.6]], '#d8493c') + facette([[2.5, 5], [0, 2.4], [0, 7.6]], '#b0362f')
 
 /** « ! » de l'humeur Surprise. */

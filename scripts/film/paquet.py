@@ -5,9 +5,10 @@
     intro         : … src/assets/intro/barza                   (sources : dossier du projet, scene-intro/src/)
     encouragement : … src/assets/encourager/encourager 70 100  (sources : dossier du projet, scene-encouragement/src/ ;
                     plus légère, car gardée hors connexion)
+    retour        : … src/assets/retour/retour                 (sources : dossier du projet, scene-retour/images/ ; deux ombres)
 
 Le dossier contient 000.png, 001.png…, meta.json ({ segment: [première image, nombre d'images] })
-et, si l'ombre est à part, ombre.png.
+et, si les ombres sont à part, ombre.png (ou ombre-dos.png, ombre-face.png… : toutes, par ordre alphabétique).
 Écrit <sortie>.bin (les WebP bout à bout, l'ombre en premier) et <sortie>.json
 (les segments et la taille de chaque WebP, dans le même ordre).
 """
@@ -31,8 +32,7 @@ def main() -> None:
     qualite, transparence = (int(x) for x in (sys.argv[3:5] or (78, 80)))
     segments = json.loads((dossier / 'meta.json').read_text())
     total = sum(nombre for _, nombre in segments.values())
-    ombre = dossier / 'ombre.png'
-    fichiers = [*([ombre] if ombre.exists() else []), *(dossier / f'{i:03d}.png' for i in range(total))]
+    fichiers = [*sorted(dossier.glob('ombre*.png')), *(dossier / f'{i:03d}.png' for i in range(total))]
     with ThreadPoolExecutor(4) as pool:
         images = list(pool.map(lambda f: webp(f, qualite, transparence), fichiers))
     sortie.parent.mkdir(parents=True, exist_ok=True)

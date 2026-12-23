@@ -170,4 +170,10 @@ describe('5 cartes faciles', () => {
     const cards = [c('a', 3), c('b', 30), c('c', 12), c('d', 50, { leech: true }), c('e', 8, { state: State.New }), c('f', 20, { due: d(-2) }), c('g', 9), c('h', 15), c('i', 4)]
     expect(cartesFaciles(cards, now).map((x) => x.itemId)).toEqual(['b', 'h', 'c', 'g', 'i'])
   })
+
+  it('une seule carte par mot : la mieux connue des deux sens', () => {
+    const cards = [c('a', 3), c('b', 30), c('b', 40, { id: 'b#prod', direction: 'prod' }), c('c', 12), c('c', 5, { id: 'c#prod', direction: 'prod' }), c('d', 9), c('e', 8), c('f', 7)]
+    const faciles = cartesFaciles(cards, now)
+    expect(faciles.map((x) => x.id)).toEqual(['b#prod', 'c#rec', 'd#rec', 'e#rec', 'f#rec'])
+  })
 })

@@ -7,7 +7,7 @@
   import { onDestroy, tick } from 'svelte'
   import { fade } from 'svelte/transition'
   import type { ArriveePage } from '../../engine/arrivee'
-  import { loadArrivees, loadFaciles, loadVerbe, markArriveeVue } from '../../db/arrivee-data'
+  import { loadArrivees, loadFaciles, loadVerbe, markArriveeVue, type MotFacile } from '../../db/arrivee-data'
   import { fetesFinies, finArrivee } from '../splash/fin'
   import { reducedMotion } from '../fx/confetti'
   import { go, route } from '../router.svelte'
@@ -19,7 +19,7 @@
   import RevanchePage from './RevanchePage.svelte'
   import SeriePage from './SeriePage.svelte'
 
-  interface Current { page: ArriveePage; audio: ArriveeAudio; faciles: string[]; verbe?: { inf: string; forme: string } }
+  interface Current { page: ArriveePage; audio: ArriveeAudio; faciles: MotFacile[]; verbe?: { inf: string; forme: string } }
 
   let pages = $state<ArriveePage[]>([])
   let idx = $state(0)
@@ -55,12 +55,13 @@
     const audio = new ArriveeAudio()
     const [, faciles, verbe] = await Promise.all([
       audio.start(),
-      page.kind === 'retour' ? loadFaciles() : Promise.resolve([] as string[]),
+      page.kind === 'retour' ? loadFaciles() : Promise.resolve([] as MotFacile[]),
       page.kind === 'revanche' ? loadVerbe(page.verbId, page.tense) : Promise.resolve(undefined),
     ])
     if (closed) { audio.stop(); return }
     cur?.audio.stop()
-    void markArriveeVue(page.marks)
+    // Le Retour compte comme vu quand sa scène démarre (voir `retourPret`) : sans ses images, il revient à la prochaine ouverture.
+    if (page.kind !== 'retour') void markArriveeVue(page.marks)
     idx = i
     cur = { page, audio, faciles, verbe }
     await tick()
@@ -93,7 +94,10 @@
     close()
     dest()
   }
-  function destination(p: ArriveePage, faciles: string[]) {
+  function retourPret() {
+    if (cur?.page.kind === 'retour') void markArriveeVue(cur.page.marks)
+  }
+  function destination(p: ArriveePage, faciles: MotFacile[]) {
     if (p.kind === 'retour') return () => (faciles.length ? go('reviser', 'douce') : go('reviser'))
     if (p.kind === 'gel') return () => go('accueil', 'jour')
     if (p.kind === 'cap') return () => go('reviser', 'cartes')
@@ -109,11 +113,11 @@
 </script>
 
 {#if cur}
-  <div class="ar" role="dialog" aria-modal="true" aria-labelledby={titleId}>
+  <div class="ar" class:clair={cur.page.kind === 'retour'} role="dialog" aria-modal="true" aria-labelledby={titleId}>
     {#key cur.page.key}
       <div class="pgwrap" in:fade={{ duration: rm ? 0 : 240 }} out:fade={{ duration: rm ? 0 : 160 }}>
         {#if cur.page.kind === 'retour'}
-          <RetourPage ton={cur.page.ton} faciles={cur.faciles.length} {rm} audio={cur.audio} {titleId} onaction={() => action(destination(cur!.page, cur!.faciles))} onlater={plusTard} />
+          <RetourPage faciles={cur.faciles} audio={cur.audio} {titleId} onaction={() => action(destination(cur!.page, cur!.faciles))} onlater={plusTard} onpret={retourPret} onpanne={plusTard} />
         {:else if cur.page.kind === 'gel'}
           <GelPage page={cur.page} {rm} audio={cur.audio} {titleId} onaction={() => action(destination(cur!.page, cur!.faciles))} onlater={plusTard} />
         {:else if cur.page.kind === 'serie'}
@@ -140,6 +144,10 @@
   .dots { position: absolute; top: calc(18px + env(safe-area-inset-top)); left: 0; right: 0; display: flex; gap: 6px; justify-content: center; z-index: 20; pointer-events: none; }
   .dots i { width: 8px; height: 8px; border-radius: 50%; background: rgba(246, 238, 228, .3); }
   .dots i.on { background: var(--ocre); }
+  /* Le Retour est sur fond blanc dans tous les thèmes : points et « Tout passer » passent en encre. */
+  .clair .dots i { background: rgba(42, 29, 22, .22); }
+  .clair .dots i.on { background: #c4402f; }
+  .clair .skip { color: #6b5a4c; text-shadow: none; }
   .skip {
     position: absolute; top: calc(6px + env(safe-area-inset-top)); right: 6px; z-index: 21; min-height: 48px; padding: 0 14px;
     background: none; border: 0; color: var(--text-2); font: inherit; font-weight: 700; font-size: 14px; cursor: pointer; text-shadow: 0 1px 3px rgba(0, 0, 0, .7);

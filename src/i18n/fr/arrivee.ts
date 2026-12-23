@@ -7,11 +7,9 @@ export const arrivee = {
 } as const
 
 export const retourPage = {
-  a: { ov: 'De retour au nid', ro: 'Bine ai revenit !', fr: 'Bon retour !', sb: 'On reprend en douceur, avec des mots que tu connais déjà.' },
-  b: { ov: 'Ça faisait un moment', ro: 'Mi-a fost dor de tine !', fr: 'Tu m’as manqué !', sb: 'Tes mots t’ont attendu : aucun ne s’est perdu.' },
-  c: { ov: 'Le nid t’attendait', ro: 'Totul e la locul lui.', fr: 'Tout est à sa place.', sb: 'On repart tranquillement : quelques cartes, et c’est tout.' },
-  cartes: { one: '{n} carte que tu connais déjà', other: '{n} cartes que tu connais déjà' },
-  reprendre: 'Reprendre en douceur',
+  bulle1: 'Content de te revoir\u00a0!',
+  bulle2: 'On reprend en douceur, avec des mots que tu connais déjà.',
+  commencer: 'C’est parti',
   revisions: 'Voir mes révisions',
   plusTard: 'Plus tard',
 } as const
