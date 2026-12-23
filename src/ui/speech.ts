@@ -79,10 +79,10 @@ export async function speakTarget(text: string, opts: { slower?: boolean; pitch?
   window.speechSynthesis.speak(u)
 }
 
-/** Voix roumaines installées sur l'appareil (la liste arrive parfois en différé). */
-export async function romanianVoices(waitMs = 1500): Promise<SpeechSynthesisVoice[]> {
+/** Voix installées sur l'appareil pour une langue (la liste arrive parfois en différé). */
+export async function voicesOfLang(lang: LangCode, waitMs = 1500): Promise<SpeechSynthesisVoice[]> {
   if (!canSpeak()) return []
-  const pick = () => voices.filter((v) => v.lang.replace('_', '-').toLowerCase().startsWith('ro'))
+  const pick = () => voices.filter((v) => isLang(v, lang))
   if (!voices.length) loadVoices()
   if (voices.length) return pick()
   await new Promise<void>((resolve) => {
@@ -93,6 +93,9 @@ export async function romanianVoices(waitMs = 1500): Promise<SpeechSynthesisVoic
   loadVoices()
   return pick()
 }
+
+/** Voix roumaines installées sur l'appareil (le test de niveau reste en roumain). */
+export const romanianVoices = (waitMs = 1500) => voicesOfLang('ro', waitMs)
 
 /** Petite vibration si l'option est active (API Vibration). */
 export async function buzz(pattern: number | number[]) {
