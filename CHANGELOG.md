@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.192.0 — 2026-12-23
+
+Anglais B2, lot 6 : 4 packs (cuisine, nature, histoire, véhicules ; ≈ 95 mots et expressions hors doublons). L'anglais passe 2 000 mots et expressions uniques (≈ 2 050).
+
+- Leçons : faire faire (make, let, have, get), quantificateurs, futur dans le passé, renforcer une comparaison ; 24 exercices
+- Relecture indépendante (non native), aller-retour de traduction à l'aveugle : 14 corrections appliquées (°F, « pass » américain, distracteurs ambigus, « C'était écrit »…)
+
 ## 0.191.0 — 2026-12-23
 
 Histoires anglaises (Lire & parler).
