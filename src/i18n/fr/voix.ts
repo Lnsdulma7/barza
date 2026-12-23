@@ -3,6 +3,7 @@ export const voix = {
   titre: 'Voix · {langue}',
   ligne: 'Voix · {langue}',
   perso: 'Choisie',
+  recherche: 'Recherche des voix…',
   auto: 'Automatique',
   intro: 'Choisis la voix, puis touche le haut-parleur pour l’écouter.',
   ecouterAria: 'Écouter la phrase d’essai',

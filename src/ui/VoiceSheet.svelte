@@ -45,7 +45,9 @@
   <button class="spk" aria-label={t('voix.ecouterAria')} onclick={essayer} disabled={!canSpeak()}><SonIcone size={36} /></button>
   <span class="phrase" {lang}>{PHRASE_VOIX[lang]}</span>
 
-  {#if voices && voices.length}
+  {#if voices === null}
+    <p class="muted" role="status">{t('voix.recherche')}</p>
+  {:else if voices.length}
     <div class="liste" role="radiogroup" aria-label={t('voix.aria')}>
       <label class="v sq-row">
         <span>{t('voix.auto')}</span>
@@ -58,7 +60,7 @@
         </label>
       {/each}
     </div>
-  {:else if voices}
+  {:else}
     <div class="aide" role="note">
       <p><b>{t('voix.aucune', { langue })}</b></p>
       <p class="muted">{t('voix.installer')}</p>
@@ -71,7 +73,7 @@
       <button class="btn secondary block" onclick={charger}>{t('voix.reessayer')}</button>
     </div>
   {/if}
-  <button class="btn block" onclick={onclose}>{t('voix.fermer')}</button>
+  <button class="btn secondary block" onclick={onclose}>{t('voix.fermer')}</button>
 </div>
 
 <style>
