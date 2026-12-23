@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.165.0 — 2026-12-23
+
+Barza de profil redessinée en volume, comme dans les scènes du feu.
+
+- **Barza** : les 7 humeurs viennent maintenant d'un modèle en volume (tête et corps en grands pans bombés, foulard plissé, aile en coque, une patte levée). Foulard rouge dans toutes les postures et toutes les langues : le foulard anglais disparaît
+- **Partout où elle est de profil** : sessions, profil, vestiaire, pages plein écran, fêtes, carte postale, page « De retour au nid ». Les 19 accessoires sont recalés ; les coiffes cachent la huppe, les lunettes sont dessinées de profil. Barza cligne des yeux, et son aile bat depuis l'épaule quand elle fête
+- **Ouverture de l'app « Le pli »** (choisie le 2026-12-19) : une feuille se plie en quatre, devient Barza dans une salve de confettis, puis le salut du moment et sa traduction ; froissements de papier, țambal et clochettes. Elle remplace « Point de croix »
+- **Icônes** : Barza découpée dans du papier crème sur un fond rouge plié (PWA, Android, iOS, pastille de notification). Nouveaux noms de fichiers, pour que le téléphone voie le changement
+
 ## 0.164.0 — 2026-12-23
 
 Anglais : quatre packs B1 de plus.

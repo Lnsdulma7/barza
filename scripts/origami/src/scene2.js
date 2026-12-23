@@ -299,7 +299,7 @@ function scene2(sn = 'printemps', moment = 'jour', flag = 'md', astre = 'std') {
   if (sn === 'hiver') s += [[30, 150, 40, 5], [100, 158, 26, 4], [226, 150, 36, 5], [160, 136, 30, 3], [60, 132, 34, 3]].map(([x, y, w, h], i) => blob('#ffffff', [[x - w, y + h * .6], [x - w * .55, y - h * .5], [x, y - h], [x + w * .6, y - h * .4], [x + w, y + h * .6]], [x, y], 2, 71 + i, .55)).join('');
   s += `<g ${FILT}>${pr}</g>`;
   // Barza
-  const bz = '<g class="stork">' + origami('content', flag).replace('<svg ', `<svg x="46" y="78" width="76" height="76" `).replace(/<\/svg>$/, '<!--ACC--></svg>') + '</g>';
+  const bz = '<g class="stork">' + barzaScene(46, 78, 76) + '</g>';
   let over = '';
   if (C.snow && false) over += '';
   const G2 = GRADE[moment];

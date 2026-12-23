@@ -1,4 +1,4 @@
-/* Barza (7 humeurs + accessoires), tenues des alliés, objets, skins de fête, icônes. Dépend de lib.js, persos.js, persos2.js, troupe.js. */
+/* Accessoires de Barza, tenues des alliés, objets, skins de fête, icônes. Dépend de lib.js, persos.js, persos2.js, troupe.js. */
 
 /* ---------- PETITS OBJETS (viewBox 0 0 40 40) ---------- */
 const noGrain = svg => svg.replace(/ filter="url\(#p\d+pp\)"/, '');
@@ -88,34 +88,29 @@ const ACC = {
   caciula: () => blob('#2f2a2a', [[6, 32], [8, 12], [20, 6], [32, 12], [34, 32], [20, 34]], [20, 16], 7, 66, .5) + fx(6, '#4a4242', 9, 18, 4.4) + fx(5, '#4a4242', 11, 25, 4.4),
   couronne: () => ring(20, 24, 12, 2, '#4f8a3c', 14) + [[8, 22], [12, 15], [20, 12], [28, 15], [32, 22], [26, 30], [14, 30]].map(([x, y], i) => blob(['#e85a6a', '#f2c94e', '#f6eee2', '#7a6ab8'][i % 4], ell(x, y, 3, 3, 0, 6, .2), [x - .3, y - .3], 2, 67 + i, .5) + `<circle cx="${x}" cy="${y}" r=".9" fill="#f2c94e"/>`).join(''),
   raisin: () => oStrip('#6a4a34', [[20, 6], [20, 12]], .7) + oLeaf('#5a8a3c', [20, 9], [30, 5], 3) + [[14, 14], [20, 13], [26, 14], [11, 20], [17, 20], [23, 20], [29, 20], [14, 26], [20, 26], [26, 26], [17, 32], [23, 32], [20, 37]].map(([x, y], i) => blob(i % 3 ? '#6a3a7a' : '#7e4a8e', ell(x, y, 3.2, 3.2, 0, 7, .2), [x - .6, y - .6], 2, 74 + i, .5)).join(''),
-  toque: () => blob('#2a2a3a', [[8, 24], [32, 24], [31, 32], [9, 32]], [20, 27], 3, 87, .5) + tri('#2a2a3a', [2, 18, 0], [20, 10, 2], [20, 24, 0], 1.08) + tri('#2a2a3a', [20, 10, 2], [38, 18, 0], [20, 24, 0], .86) + oStrip('#f2c94e', [[20, 17], [31, 22], [31, 30]], .5) + blob('#f2c94e', ell(31, 32, 1.6, 2.6, 0, 6, .2), [31, 31.6], 1, 88, .5),
+  toque: () => blob('#2a2a3a', [[9, 19], [31, 19], [31, 31], [9, 31]], [20, 26], 3, 87, .5) + tri('#2a2a3a', [2, 18, 0], [20, 10, 2], [20, 24, 0], 1.08) + tri('#2a2a3a', [20, 10, 2], [38, 18, 0], [20, 24, 0], .86) + oStrip('#f2c94e', [[20, 17], [31, 22], [31, 30]], .5) + blob('#f2c94e', ell(31, 32, 1.6, 2.6, 0, 6, .2), [31, 31.6], 1, 88, .5),
   fluier: () => oStrip('#c98a4a', [[4, 30], [36, 10]], 2) + [0, 1, 2, 3, 4].map(i => `<circle cx="${12 + i * 4.6}" cy="${25 - i * 2.9}" r=".9" fill="#5a3a26"/>`).join('') + lozRow(6, 10, 28.6, .8, '#c8433d', 4),
   batista: () => blob('#f6eee2', [[6, 8], [34, 8], [34, 34], [6, 34]], [18, 18], 4, 89, .5) + `<rect x="9" y="11" width="22" height="20" fill="none" stroke="#c8433d" stroke-width=".7" stroke-dasharray="1.6 1"/>` + dia(20, 21, 4, '#c8433d') + dia(20, 21, 1.6, '#f2c94e') + [[11, 13], [29, 13], [11, 29], [29, 29]].map(([x, y]) => dia(x, y, 1.1, '#3f5fa8')).join(''),
   spice: () => [[-1, 10], [0, 4], [1, 10]].map(([d, y]) => oStrip('#c9963a', [[20 + d * 10, 36], [20 + d * 6, y + 12]], .5) + [0, 1, 2, 3].map(j => oLeaf('#e8b84a', [20 + d * 6 - .4, y + 12 - j * 3], [20 + d * 6 - 3.6, y + 9 - j * 3], 1.4) + oLeaf('#d9a53c', [20 + d * 6 + .4, y + 12 - j * 3], [20 + d * 6 + 3.6, y + 9 - j * 3], 1.4)).join('') + oLeaf('#e8b84a', [20 + d * 6, y + 2], [20 + d * 6, y - 2], 1.2)).join('') + oStrip('#c8433d', [[11, 30], [29, 30]], 1.1),
 };
 ACC.chapeau = () => blob('#e8c46a', ell(20, 24, 18, 4.4, 0, 12, .2), [20, 23], 2, 14, .5) + blob('#e8c46a', [[11, 24], [12, 14], [20, 11], [28, 14], [29, 24]], [20, 16], 4, 15, .5) + oStrip('#c8433d', [[11.5, 21.6], [28.5, 21.6]], 1.2);
 const ACC_NOM = { sac: 'Sac de voyage', chapeau: 'Chapeau de paille', lunettes: 'Lunettes de soleil', ghiocel: 'Perce-neige', cozonac: 'Cozonac', martisor: 'Mărțișor', caciula: 'Căciulă', couronne: 'Couronne de fleurs', raisin: 'Grappe de raisin', toque: 'Toque de diplômée', fluier: 'Fluier', batista: 'Batistă brodée', spice: 'Coroniță d’épis' };
-// placement sur Barza (repère du sprite -2 8 80 80) : x, y, taille, rotation ; dessous = avant le corps
-const ACC_AT = { sac: [16, 50, 22, -8], chapeau: [27, 5, 38, -6], lunettes: [40, 24, 16, 0], ghiocel: [26, 4, 20, -18], cozonac: [18, 54, 20, -10], martisor: [49, 41, 14, 0], caciula: [32, 5, 30, -4], couronne: [31, 5, 32, -6], raisin: [58, 34, 17, 0], toque: [31, 4, 32, -8], fluier: [62, 18, 22, 0], batista: [38, 51, 14, -8], spice: [32, 3, 30, -6] };
+// Placement sur Barza de profil (repère du sprite -2 8 80 80) : x, y, taille, rotation, écrasement en hauteur (couronnes vues de côté).
+const ACC_AT = {
+  sac: [23, 54, 22, -4], chapeau: [16.5, 4, 38, -6], lunettes: [32.4, 23.4, 20, 0], ghiocel: [43.8, 36, 22, 70], cozonac: [23, 55, 21, -6],
+  martisor: [39.6, 47.4, 21, 26], caciula: [18.5, 8, 34, -5, .74], couronne: [16, 13, 40, -6, .46], raisin: [56, 34.6, 17, 0],
+  toque: [19.5, 2, 33, -6], fluier: [52.5, 26.5, 22, 80], batista: [36.5, 61, 13, -6], spice: [20.5, 1.5, 31, -5],
+};
 
-/* ---------- BARZA : 7 humeurs + accessoire ---------- */
-const BZ_MOODS = ['contente', 'encourage', 'fiere', 'hourra', 'surprise', 'triste', 'endormie'];
-const BZ_MOOD_FR = { contente: 'Contente', encourage: 'Encourage', fiere: 'Fière', hourra: 'Hourra', surprise: 'Surprise', triste: 'Triste', endormie: 'Endormie' };
-function barza(m = 'contente', flag = 'md', acc = null) {
-  const base = ['surprise', 'triste'].includes(m) ? 'ouvert' : 'content';
-  let svg = origami(base, flag);
-  let x = '';
-  const pl = '#f1e8db';
-  if (m === 'endormie') x += blob(pl, ell(51.2, 32, 3.6, 4.2, 0, 7, .2), [51, 31.6], 1, 130, .5) + `<path d="M48.4,32.4 Q51.2,34.4 54,32.4" fill="none" stroke="#3a3148" stroke-width="1.1"/>` + `<text x="60" y="22" font-family="Plus Jakarta Sans,Arial" font-weight="800" font-size="6" fill="#7c9bb8">z</text><text x="65" y="15" font-family="Plus Jakarta Sans,Arial" font-weight="800" font-size="8" fill="#7c9bb8">Z</text>`;
-  if (m === 'triste') x += `<polyline points="48,27 54,25.4" stroke="#3a3148" stroke-width=".9" stroke-linecap="round"/>` + `<path d="M50,36.4 q1.6,2.6 0,3.8 q-1.6,-1.2 0,-3.8Z" fill="#7ab4e0"/>`;
-  if (m === 'fiere') x += `<polyline points="48,27.6 54,27" stroke="#3a3148" stroke-width=".9" stroke-linecap="round"/>` + star5(64, 20, 4, '#f2c94e', 4, .3) + star5(70, 26, 2.4, '#f2c94e', 4, .3);
-  if (['surprise', 'hourra', 'encourage'].includes(m)) x += `<polygon points="60.5,35 70.6,35.2 60.5,39" fill="#7a2a2a"/>` + tri('#ee8b5e', [60.5, 38.6, 0], [70.6, 36.4, 0], [60.5, 40.4, -1.5], .85);
-  if (m === 'surprise') x += tri('#c8433d', [66, 14, 0], [69, 14, 0], [67.4, 23, 1]) + `<circle cx="67.6" cy="26" r="1.4" fill="#c8433d"/>`;
-  if (m === 'hourra') x += [[10, 20, '#e85a6a'], [20, 12, '#f2c94e'], [66, 16, '#5ab0e0'], [72, 26, '#e85a6a'], [8, 34, '#5aa05a'], [74, 44, '#f2c94e']].map(([a, b, c], i) => `<polygon points="${P([[a, b - 1.6], [a + 1.2, b], [a, b + 1.6], [a - 1.2, b]])}" transform="rotate(${i * 25} ${a} ${b})" fill="${c}"/>`).join('');
-  if (m === 'encourage') x += [[66, 18], [72, 24]].map(([a, b], i) => `<path d="M${a},${b + 2} l-2.4,-2.4 a1.4,1.4 0 0 1 2.4,-1.8 a1.4,1.4 0 0 1 2.4,1.8Z" fill="#e85a6a" transform="scale(${1 - i * .2})" transform-origin="${a} ${b}"/>`).join('');
-  if (acc && ACC[acc]) { const [ax, ay, sz, r] = ACC_AT[acc]; x += `<g transform="rotate(${r} ${ax + sz / 2} ${ay + sz / 2})">${noGrain(wrapO(ACC[acc](), '0 0 40 40')).replace('<svg ', `<svg x="${ax}" y="${ay}" width="${sz}" height="${sz}" `)}</g>`; }
-  return svg.replace(/<\/g><\/svg>$/, x + '</g></svg>');
-}
+/* Barza lui-même (7 humeurs) : scripts/origami/src/barza/. */
+/* Ce que suit chaque accessoire : la tête quand elle se penche, ou le corps (par défaut). Une coiffe cache la huppe. */
+const ACC_ZONE = { chapeau: 'coiffe', caciula: 'coiffe', toque: 'coiffe', spice: 'coiffe', couronne: 'tete', lunettes: 'tete', raisin: 'tete', fluier: 'tete' };
+/* Lunettes vues de profil : un verre sur l'œil, un bout de l'autre et la branche (l'icône de la boutique reste de face). */
+const ACC_PROFIL = {
+  lunettes: () => oStrip('#3a3a4c', [[16, 18.4], [-2, 16]], .9) + oStrip('#c9963a', [[32, 18], [36, 17.4]], .8)
+    + blob('#2a2a3a', ell(37.2, 19, 2.6, 6.4, 0, 8, .2), [36.8, 17], 1.5, 63, .5)
+    + blob('#2a2a3a', ell(24.4, 20, 9.4, 7.6, 0, 10, .2), [22.6, 17], 2.5, 62, .5) + `<polygon points="18.6,18 22.6,15.2 20,22" fill="#fffdf8" opacity=".55"/>`,
+};
 
 /* ---------- TENUES DES ALLIÉS ---------- */
 function tenue(id, m = 'content') {

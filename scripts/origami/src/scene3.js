@@ -152,7 +152,7 @@ function sceneMin2(sn = 'printemps', moment = 'jour', theme = 'ivoire', soleil =
   s += `<g filter="url(#${u}ds)">${m2Season(u, sn)}</g>`;
   // Barza
   const { x: bx, y: by, s: bs } = M2.barza;
-  s += '<g class="stork">' + origami('content', 'md').replace('<svg ', `<svg x="${bx}" y="${by}" width="${bs}" height="${bs}" `).replace(/<\/svg>$/, '<!--ACC--></svg>') + '</g>';
+  s += '<g class="stork">' + barzaScene(bx, by, bs) + '</g>';
   if (moment !== 'jour' && theme !== 'ivoire') s += `<g style="opacity:calc(${tv(theme, 'dark')} * ${night ? .3 : .16})"><ellipse class="ogl" cx="104" cy="128" rx="34" ry="40" fill="url(#${u}gl)"/></g>`;
   s += m2Fire();
   s += m2Fall(sn, theme);

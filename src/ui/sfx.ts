@@ -222,6 +222,7 @@ export function playMotif(ev: SfxEvent, timbre: Timbre = current): boolean {
   for (const [n, at, vel, len = 1] of motif.tambal ?? []) tambal(c, out, midiToHz(n), t + at, vel, len)
   for (const [n, at, vel, len = 1] of motif.brass ?? []) cuivre(c, out, midiToHz(n), t + at, vel, len)
   for (const [n, at, vel, len] of motif.drums ?? []) tambour(c, out, n, t + at, vel, len)
+  for (const at of motif.papier ?? []) froissement(c, out, t + at)
   for (const [at, f, v] of clacks(motif.rafales ?? [])) clack(c, out, t + at, v * 0.75, f)
   busyUntil = performance.now() + motifDuration(ev, timbre) * 1000
   return true
@@ -266,15 +267,38 @@ export async function feedback(ev: SfxEvent): Promise<void> {
 }
 
 let noiseBuf: AudioBuffer | undefined
-/** Un claquement de bec : bruit très court filtré, plus un petit « toc » boisé. */
-function clack(c: AudioContext, out: AudioNode, t: number, v: number, f: number) {
+/** Une source de bruit blanc (tampon partagé). */
+function bruitBlanc(c: AudioContext): AudioBufferSourceNode {
   if (!noiseBuf) {
-    noiseBuf = c.createBuffer(1, Math.floor(c.sampleRate * 0.1), c.sampleRate)
+    noiseBuf = c.createBuffer(1, Math.floor(c.sampleRate * 0.2), c.sampleRate)
     const d = noiseBuf.getChannelData(0)
     for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1
   }
   const n = c.createBufferSource()
   n.buffer = noiseBuf
+  return n
+}
+
+/** Un pli de papier : bruit filtré qui s'assourdit en un dixième de seconde. */
+function froissement(c: AudioContext, out: AudioNode, t: number) {
+  const n = bruitBlanc(c)
+  const bp = c.createBiquadFilter()
+  bp.type = 'bandpass'
+  bp.Q.value = 1.2
+  bp.frequency.setValueAtTime(3200, t)
+  bp.frequency.exponentialRampToValueAtTime(1800, t + 0.12)
+  const g = c.createGain()
+  n.connect(bp)
+  bp.connect(g)
+  g.connect(out)
+  envelope(g, t, 0.02, 0.1, 0.12)
+  n.start(t)
+  n.stop(t + 0.17)
+}
+
+/** Un claquement de bec : bruit très court filtré, plus un petit « toc » boisé. */
+function clack(c: AudioContext, out: AudioNode, t: number, v: number, f: number) {
+  const n = bruitBlanc(c)
   const bp = c.createBiquadFilter()
   bp.type = 'bandpass'
   bp.frequency.value = f

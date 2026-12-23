@@ -10,7 +10,7 @@ export type SfxEvent =
   | 'coffre-boucle'
   // v0.12.1 : fin d'une session, d'un quiz, d'une leçon ou d'un exercice.
   | 'fin'
-  // v0.12.5 : musique d'ouverture, calée sur l'animation « Point de croix ».
+  // Musique d'ouverture, calée sur l'animation « Le pli » (ui/splash/Ouverture.svelte).
   | 'ouverture'
   // v0.16.3 (retours vivants) : bonne réponse en série « Excellent » (plus long), paire trouvée, cri de Vulpița.
   | 'excellent' | 'paire' | 'vulpita'
@@ -44,6 +44,8 @@ export interface Motif {
   tambal?: Note[]
   /** Notes de cuivres (petite fanfare), durée relative à BRASS_UNIT. */
   brass?: Note[]
+  /** Froissements de papier : départs en s. */
+  papier?: number[]
   /** Coups de tambour grave : [note MIDI (grave), départ, vélocité, durée en s]. */
   drums?: [midi: number, at: number, vel: number, len: number][]
 }
@@ -117,9 +119,8 @@ export const MOTIFS: Record<SfxEvent, Motif> = {
     bells: [[79, 0, 0.72], [84, 0.12, 0.74], [88, 0.24, 0.78], [91, 0.36, 0.82], [84, 0.54, 0.74], [88, 0.66, 0.78], [91, 0.78, 0.82], [96, 0.9, 0.9], [96, 1.05, 0.72, 2], [100, 1.17, 0.62, 1.8], [103, 1.29, 0.58, 1.8], [108, 1.43, 0.55, 2], [103, 1.6, 0.45, 1.6], [108, 1.74, 0.4, 1.8]],
     notes: [[72, 1.05, 0.8, 2.8], [79, 1.05, 0.74, 2.8], [84, 1.05, 0.9, 3], [88, 1.05, 0.62, 3], [84, 1.05, 0.36, 2.2], [91, 1.05, 0.33, 2.2], [96, 1.05, 0.4, 2.4]],
   },
-  // « Point par point » (A, choisi par Léo le 2026-12-10) : une note par rang du losange qui se brode
-  // (0, 0,24, 0,40, 0,48 s), un accord quand Barza surgit (0,6 s), une dernière note quand le titre monte.
-  ouverture: { notes: [[62, 0, 0.5], [65, 0.24, 0.55], [69, 0.4, 0.6], [74, 0.48, 0.65], [74, 0.6, 0.42, 1.6], [78, 0.6, 0.42, 1.6], [81, 0.6, 0.42, 1.6], [86, 0.92, 0.28, 1.2]] },
+  // « Le pli » (choisi par Léo le 2026-12-19) : un froissement et une note de țambal par coin qui se plie, deux clochettes quand Barza apparaît.
+  ouverture: { notes: [], papier: [0.15, 0.35, 0.55, 0.75], tambal: [[62, 0.2, 0.5], [66, 0.4, 0.5], [69, 0.6, 0.55], [74, 0.8, 0.6]], bells: [[86, 1.25, 0.4, 1.8], [91, 1.3, 0.3, 1.8]] },
   // « Miroitement » (L1, choisi par Léo le 2026-12-11) : deux notes de bois voilées, trois clochettes au-dessus ; rejoué toutes les 1,8 s.
   'coffre-boucle': { frost: true, notes: [[84, 0, 0.12], [91, 0.5, 0.1]], bells: [[96, 0.1, 0.32], [103, 0.32, 0.26], [100, 0.78, 0.28], [108, 1.0, 0.22, 1.4]] },
   // « Trésor » (O2, choisi par Léo le 2026-12-11) : « toc » grave du couvercle, trois marches, accord chaud et étincelle.

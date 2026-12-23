@@ -1,5 +1,5 @@
 import { NOUVEAUX_ACCESSOIRES } from './cosmetiques'
-import { CALQUES } from './accessoires-origami'
+import { CALQUES, ZONES } from './accessoires-origami'
 import { lazyFields, msg } from '../i18n/lazy'
 
 // Accessoires de la cigogne. Un seul porté à la fois.
@@ -26,8 +26,11 @@ export const ACCESSOIRES = Object.fromEntries(
   (Object.keys(NOMS) as Accessoire[]).map((k) => [k, lazyFields({ calque: CALQUES[k] }, { nom: () => NOMS[k].nom, avec: () => NOMS[k].avec })]),
 ) as Record<Accessoire, { nom: string; avec?: string; calque: string }>
 
-/** Ajoute le calque de l'accessoire à la fin d'un dessin de la cigogne. */
+/** Pose l'accessoire sur un dessin de Barza, là où il suit sa tête ou son corps (repères laissés par scripts/origami/src/barza/). */
 export function withAccessory(svg: string, acc?: string): string {
-  const a = acc && (ACCESSOIRES as Record<string, { calque: string }>)[acc]
-  return a ? svg.replace(/<\/svg>\s*$/, a.calque + '</svg>') : svg
+  if (!acc || !(acc in CALQUES)) return svg
+  const a = acc as Accessoire
+  const zone = ZONES[a]
+  const base = zone === 'coiffe' ? svg.replace('<g class="tuft"', '<g class="tuft" display="none"') : svg
+  return base.replace(zone === 'corps' ? '<!--ACC-CORPS-->' : '<!--ACC-TETE-->', CALQUES[a])
 }
