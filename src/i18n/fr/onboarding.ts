@@ -88,6 +88,12 @@ export const placementTest = {
 } as const
 
 export const placementResult = {
+  titre: 'Ton niveau de départ',
+  estimais: 'Tu estimais {niveau}',
+  mesure: 'Mesuré',
+  jaugesAria: 'Niveau mesuré par compétence',
+  niveaux: { B1: 'Tu te débrouilles dans la plupart des situations du quotidien.', B2: 'Tu t’exprimes avec aisance sur des sujets variés.', C1: 'Tu t’exprimes spontanément, avec nuance, sur des sujets complexes.' },
+  blocs: { vocab: 'Vocabulaire', grammaire: 'Grammaire', verbes: 'Conjugaison', ecoute: 'Écoute' },
   niveauEstime: 'Ton niveau estimé',
   bonnes: { one: '{n} bonne réponse sur {total}', other: '{n} bonnes réponses sur {total}' },
   echelleAria: 'Position sur l’échelle de B1 à C1 : {label}',
