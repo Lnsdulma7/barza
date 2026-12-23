@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.151.0 — 2026-12-22
+## 0.154.0 — 2026-12-23
 
 Un seul test de niveau, adaptatif.
 
@@ -9,6 +9,28 @@ Un seul test de niveau, adaptatif.
 - Quitter en pleine suite garde le score déjà acquis (le cœur complet suffit à un résultat fiable) au lieu de tout jeter
 - Points moteur prêts pour l'écran « niveau ressenti + raisons d'apprendre » (maquette dans un autre fil) : le ressenti choisit l'ordre de départ du cœur par bloc, les raisons orientent la question retenue à thème égal (28 questions taguées) ; aucun des deux ne change le nombre de questions ni la règle d'arrêt
 - Le bonus d'XP de bienvenue après le test (`testBonusXp`/`grantTestBonus`) est retiré : la série se valide désormais au temps actif (depuis le 23 décembre), un bonus d'XP ne validerait donc plus rien. La page de série validée après le test reste à faire, sans rien stocker de plus (fil « Maquetter les tests de niveau »)
+
+## 0.153.0 — 2026-12-22
+
+Storklang v9 : le foulard anglais de Barza et six accessoires britanniques.
+
+- **Foulard** : en anglais, Barza porte un foulard blanc à bande rouge (croix rouge bordée de blanc) au lieu du bleu-blanc-rouge qui se lisait comme le drapeau français ; 7 humeurs (`en-*.svg`), le roumain ne change pas
+- **Six accessoires** dans la boutique du monde britannique (350 couronnes) : casquette plate, bonnet écossais, branche de houx, couronne de chêne, tasse de thé, marron sur ficelle. Les objets propres à un monde n'apparaissent que dans ce monde
+- Sources de dessin dans `scripts/origami/src/britannique.js` (régénérables avec `node scripts/origami/gen.mjs barza`)
+
+## 0.152.0 — 2026-12-22
+
+Storklang v9 : trophées, objets, coffres et icônes du monde britannique.
+
+- **Trophées** : 16 médailles de boss anglais (8 super boss + 8 boss d'Apprendre) avec un cadrage d'effigie par boss, pour que cornes, lanterne, queue ou boucle ne soient plus tranchés par l'anneau ; la vitrine suit la langue apprise. Les boss roumains gardent leur cadrage
+- **Objets** : le pot de moutarde anglaise remplace le piment (même effet, même famille « Pimenter »)
+- **Coffres** : coffre de chêne (jour, série, étape), coffre de boss (chêne noirci, ferrures de laiton) et coffre de fête (houx et ruban), en deux calques comme les coffres roumains
+- **Voyage** : une icône et une carte de culture par ville (horloge, bois de cerf, arc, péniche, viaduc, phare, mur de pierres sèches, chardon)
+- Le monde s'appelle « monde britannique » dans l'interface (il contient l'Écosse et le pays de Galles) ; la langue apprise reste « anglais »
+
+## 0.151.0 — 2026-12-22
+
+Minutes par jour : les crans (5, 10, 15, 20) et leur équivalent XP vivent dans un seul tableau (`LADDER`, engine/minutes.ts). Passer à 30 min au lieu de 20 = changer ce tableau (plafonds de la session dans `CAPS`). Rien de visible.
 
 ## 0.150.0 — 2026-12-22
 

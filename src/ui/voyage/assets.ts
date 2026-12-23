@@ -20,7 +20,7 @@ export const tenueSprite = (id: TenueId, mood: AllyMood = 'content') => TENUE_SV
 export const allySprite = (id: AllyId, mood: AllyMood = 'content') => (worn.has(id as TenueId) && TENUE_SVG[`${id}-${mood}`]) || ALLY_SVG[`${id}-${mood}`]
 export type BossMood = 'defi' | 'moqueur' | 'touche' | 'vaincu'
 export const bossSprite = (id: string, mood: BossMood = 'defi') => BOSS_SVG[`${id}-${mood}`] ?? BOSS_SVG[`${id}-defi`]
-export const iconUrl = (id: IconId) => ICON_SVG[id]
+export const iconUrl = (id: IconId) => ICON_SVG[id] ?? ICON_SVG[`en-${id}`]
 
 /** Lit une réplique avec la voix de l'allié (hauteur et débit propres). */
 export function speakAlly(id: AllyId, text: string) {

@@ -8,9 +8,24 @@
 //   et le seuil de série d'un jour passé ne changent jamais ;
 // - tous les chiffres de durée sont des estimations : l'interface écrit « environ ».
 
-export const MINUTES_CHOICES = [5, 10, 15, 20] as const
-export type Minutes = (typeof MINUTES_CHOICES)[number]
+/**
+ * Les crans de l'objectif du jour : minutes et équivalent de l'ancien objectif en XP (écrans encore en XP).
+ * Passer de 20 à 30 min = changer ce tableau seulement (voir `CAPS` : au-delà de ~21 min, « Encore 5 mots » complète).
+ */
+export const LADDER = [
+  { minutes: 5, xp: 200 },
+  { minutes: 10, xp: 400 },
+  { minutes: 15, xp: 600 },
+  { minutes: 20, xp: 900 },
+] as const
+export type Minutes = (typeof LADDER)[number]['minutes']
+export const MINUTES_CHOICES: readonly Minutes[] = LADDER.map((l) => l.minutes)
 export const DEFAULT_MINUTES: Minutes = 10
+
+/** Ancien objectif en XP équivalent à un cran de minutes. */
+export function xpGoalFor(minutes: Minutes): number {
+  return (LADDER.find((l) => l.minutes === minutes) ?? LADDER[1]).xp
+}
 
 /** À partir de ce jour (inclus), la série se valide au temps actif ; avant, elle reste calculée sur l'XP (jamais de série cassée). */
 export const MINUTES_CUTOVER = '2026-12-23'
@@ -21,10 +36,7 @@ export interface MinutesSetting { from: string; value: number }
 /** Ancien objectif en XP → minutes (200/400/600/900 XP ↔ 5/10/15/20 min, mêmes crans qu'avant). */
 export function minutesFromXpGoal(goalXp: number | undefined): Minutes {
   if (!goalXp || goalXp <= 0) return DEFAULT_MINUTES
-  if (goalXp <= 200) return 5
-  if (goalXp <= 400) return 10
-  if (goalXp <= 600) return 15
-  return 20
+  return (LADDER.find((l) => goalXp <= l.xp) ?? LADDER[LADDER.length - 1]).minutes
 }
 
 export function nearestMinutes(n: number): Minutes {

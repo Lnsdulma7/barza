@@ -11,6 +11,8 @@ export type AllyId = RoAllyId | EnAllyId
 export const ALLY_IDS: AllyId[] = ['andrei', 'nicu', 'lilia', 'bunica', 'cumatra', 'nanas']
 export const EN_ALLY_IDS: EnAllyId[] = ['peggy', 'olly', 'rosie', 'dev', 'morwenna', 'hamish']
 export type IconId = 'sac' | 'carnet' | 'bol' | 'parchemin'
+/** Icônes de culture du monde anglais (assets/icones/en-<nom>.svg). */
+  | 'horloge' | 'bois' | 'arc' | 'peniche' | 'pont' | 'phare' | 'mur' | 'chardon'
 
 export interface Line { ro: string; fr: string; region?: { code: string; note: Localized } }
 export interface Stage {

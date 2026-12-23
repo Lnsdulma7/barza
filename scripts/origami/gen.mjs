@@ -10,7 +10,7 @@ import { createHash } from 'node:crypto'
 
 const HERE = dirname(fileURLToPath(import.meta.url))
 const ROOT = join(HERE, '..', '..')
-const FILES = ['lib', 'scene', 'scene2', 'scene3', 'persos', 'persos2', 'troupe', 'troupe2', 'calques', 'vulp', 'art']
+const FILES = ['lib', 'scene', 'scene2', 'scene3', 'persos', 'persos2', 'troupe', 'troupe2', 'britannique', 'calques', 'vulp', 'art']
 const ctx = vm.createContext({ console, Math })
 for (const f of FILES) vm.runInContext(readFileSync(join(HERE, 'src', f + '.js'), 'utf8'), ctx, { filename: f + '.js' })
 const O = (expr) => vm.runInContext(expr, ctx)
@@ -60,6 +60,11 @@ const LOTS = {
     for (const [m, c] of Object.entries(CLS)) {
       const svg = O(`barza(${JSON.stringify(m)}, 'md')`).replace('<svg ', `<svg class="st ${c}" `)
       out(`src/assets/cigogne/${m}.svg`, svg, 'barza')
+    }
+    // Monde britannique : même Barza avec le foulard anglais (croix rouge bordée de blanc), 7 humeurs.
+    for (const [m, c] of Object.entries(CLS)) {
+      const svg = O(`barza(${JSON.stringify(m)}, 'gb')`).replace('<svg ', `<svg class="st ${c}" `)
+      out(`src/assets/cigogne/en-${m}.svg`, svg, 'barza')
     }
     // Accessoires : calques dans le repère de Barza (viewBox -2 8 80 80), un seul porté à la fois.
     const ids = O('Object.keys(ACC)')
