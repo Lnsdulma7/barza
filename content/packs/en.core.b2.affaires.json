@@ -1,0 +1,1143 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.b2.affaires",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Entreprise et économie"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:affaires",
+      "gram:relative-clauses"
+    ],
+    "reviewedAt": "2026-12-22",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-22",
+        "note": "Création : mots et expressions sur l'entreprise et l'économie, 1 leçon (propositions relatives) et 6 exercices. En attente de la relecture indépendante."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-22",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (anglais américain, glosses, exemples, réponses acceptées). À valider par Léo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.business",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "business",
+      "fr": "entreprise, affaires",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "She runs a small business.",
+          "fr": "Elle dirige une petite entreprise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.startup",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "startup",
+      "fr": "start-up",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "He founded a startup last year.",
+          "fr": "Il a fondé une start-up l'an dernier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.industry",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "industry",
+      "fr": "industrie, secteur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The tourism industry is growing.",
+          "fr": "Le secteur du tourisme est en croissance."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.economy",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "economy",
+      "fr": "économie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The economy grew by two percent.",
+          "fr": "L'économie a progressé de deux pour cent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.trade",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "trade",
+      "fr": "commerce, échanges",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Trade between the two countries has doubled.",
+          "fr": "Les échanges entre les deux pays ont doublé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.export",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "export",
+      "fr": "exporter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "The country exports cars and machines.",
+          "fr": "Le pays exporte des voitures et des machines."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.import",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "import",
+      "fr": "importer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "We import most of our food.",
+          "fr": "Nous importons la plupart de notre nourriture."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.supply",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "supply",
+      "fr": "offre (économie)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Supply is lower than demand.",
+          "fr": "L'offre est inférieure à la demande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.demand",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "demand",
+      "fr": "demande",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Demand for housing is high.",
+          "fr": "La demande de logements est forte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.profit",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "profit",
+      "fr": "bénéfice",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The company made a big profit.",
+          "fr": "L'entreprise a fait un gros bénéfice."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.loss",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "loss",
+      "fr": "perte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "They reported a loss this year.",
+          "fr": "Ils ont annoncé une perte cette année."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.revenue",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "revenue",
+      "fr": "chiffre d'affaires, recettes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Revenue rose by ten percent.",
+          "fr": "Le chiffre d'affaires a augmenté de dix pour cent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.investor",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "investor",
+      "fr": "investisseur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The investors were happy with the results.",
+          "fr": "Les investisseurs étaient contents des résultats."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.shareholder",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "shareholder",
+      "fr": "actionnaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The shareholders voted on the plan.",
+          "fr": "Les actionnaires ont voté le plan."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.competitor",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "competitor",
+      "fr": "concurrent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Our competitors lowered their prices.",
+          "fr": "Nos concurrents ont baissé leurs prix."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.brand",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "brand",
+      "fr": "marque",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "It's a well-known brand.",
+          "fr": "C'est une marque très connue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.advertising",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "advertising",
+      "fr": "publicité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Advertising is expensive.",
+          "fr": "La publicité coûte cher."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.customer-service",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "customer service",
+      "fr": "service client",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Customer service answered quickly.",
+          "fr": "Le service client a répondu rapidement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.negotiate",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "negotiate",
+      "fr": "négocier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "We negotiated a better price.",
+          "fr": "Nous avons négocié un meilleur prix."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.agreement",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "agreement",
+      "fr": "accord",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "They signed an agreement yesterday.",
+          "fr": "Ils ont signé un accord hier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.proposal",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "proposal",
+      "fr": "proposition, offre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The proposal was accepted.",
+          "fr": "La proposition a été acceptée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.deal",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "deal",
+      "fr": "marché, affaire conclue",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We closed the deal on Monday.",
+          "fr": "Nous avons conclu l'affaire lundi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.merge",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "merge",
+      "fr": "fusionner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "The two banks merged last year.",
+          "fr": "Les deux banques ont fusionné l'an dernier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.launch",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "launch",
+      "fr": "lancer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "They launched a new product.",
+          "fr": "Ils ont lancé un nouveau produit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.expand",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "expand",
+      "fr": "se développer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "The company is expanding abroad.",
+          "fr": "L'entreprise se développe à l'étranger."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.outsource",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "outsource",
+      "fr": "externaliser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Many firms outsource customer service.",
+          "fr": "Beaucoup d'entreprises externalisent le service client."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.growth",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "growth",
+      "fr": "croissance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The company is aiming for rapid growth.",
+          "fr": "L'entreprise vise une croissance rapide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.decline",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "decline",
+      "fr": "baisse, déclin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "There was a sharp decline in sales.",
+          "fr": "Il y a eu une forte baisse des ventes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.increase",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "increase",
+      "fr": "augmenter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Prices increased by five percent.",
+          "fr": "Les prix ont augmenté de cinq pour cent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.decrease",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "decrease",
+      "fr": "diminuer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Sales decreased last quarter.",
+          "fr": "Les ventes ont diminué le trimestre dernier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.rise",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "rise",
+      "fr": "monter, augmenter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "rose"
+      },
+      "examples": [
+        {
+          "text": "Oil prices rose sharply.",
+          "fr": "Les prix du pétrole ont fortement monté."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.drop",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "drop",
+      "fr": "baisser, chuter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Prices dropped in March.",
+          "fr": "Les prix ont baissé en mars."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.competitive",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "competitive",
+      "fr": "concurrentiel, compétitif",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "We offer competitive prices.",
+          "fr": "Nous proposons des prix compétitifs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.successful",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "successful",
+      "fr": "prospère, qui réussit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "She is a successful businesswoman.",
+          "fr": "C'est une femme d'affaires qui a réussi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.affaires.efficient",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "efficient",
+      "fr": "efficace, performant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The new system is more efficient.",
+          "fr": "Le nouveau système est plus efficace."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.affaires.lets-get-down-to-business",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "Let's get down to business.",
+      "fr": "Passons aux choses sérieuses.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Let's get down to business. We have little time.",
+          "fr": "Passons aux choses sérieuses. Nous avons peu de temps."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.affaires.were-on-track",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "We're on track.",
+      "fr": "Nous sommes dans les temps.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "The project is on track for May.",
+          "fr": "Le projet est dans les temps pour mai."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.affaires.were-behind-schedule",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "We're behind schedule.",
+      "fr": "Nous avons du retard.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "We're two weeks behind schedule.",
+          "fr": "Nous avons deux semaines de retard."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.affaires.its-a-win-win-situation",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "It's a win-win situation.",
+      "fr": "Tout le monde y gagne.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "This deal is a win-win situation.",
+          "fr": "Cet accord est gagnant pour tout le monde."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.affaires.lets-touch-base",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "Let's touch base.",
+      "fr": "Reprenons contact.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Let's touch base on Friday.",
+          "fr": "Reprenons contact vendredi."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.affaires.id-like-to-follow-up-on",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "I'd like to follow up on …",
+      "fr": "Je voudrais revenir sur …",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I'd like to follow up on our last meeting.",
+          "fr": "Je voudrais revenir sur notre dernière réunion."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.affaires.could-you-send-me-a-quote",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "Could you send me a quote?",
+      "fr": "Pourriez-vous m'envoyer un devis ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Could you send me a quote for the job?",
+          "fr": "Pourriez-vous m'envoyer un devis pour ce travail ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.affaires.we-need-to-cut-costs",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "We need to cut costs.",
+      "fr": "Nous devons réduire les coûts.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "We need to cut costs by ten percent.",
+          "fr": "Nous devons réduire les coûts de dix pour cent."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.affaires.the-deadline-is-tight",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "The deadline is tight.",
+      "fr": "Le délai est serré.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "The deadline is tight, but we can do it.",
+          "fr": "Le délai est serré, mais nous pouvons y arriver."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.affaires.unfortunately-we-cant-accept",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "Unfortunately, we can't accept that.",
+      "fr": "Malheureusement, nous ne pouvons pas accepter cela.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Unfortunately, we can't accept that price.",
+          "fr": "Malheureusement, nous ne pouvons pas accepter ce prix."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.en.relative-clauses",
+      "level": "B2",
+      "tags": [
+        "gram:relative-clauses"
+      ],
+      "fr": "Les relatives : who, which, that, whose, where",
+      "title": {
+        "fr": "Les relatives : who, which, that, whose, where"
+      },
+      "teaser": "The man who called you is my boss.",
+      "body": {
+        "fr": "- **The man who called you is my boss** : l'homme qui t'a appelé est mon patron.\n- **The report which he wrote is long** : le rapport qu'il a écrit est long.\n- **The woman whose car was stolen called the police** : la femme dont la voiture a été volée a appelé la police."
+      },
+      "idea": {
+        "fr": "Une **proposition relative** précise un nom. On utilise **who** pour une **personne**, **which** pour une **chose**, **that** pour les deux, **whose** pour la **possession** (« dont ») et **where** pour un **lieu**. Le pronom relatif reste le même, que le nom soit singulier ou pluriel."
+      },
+      "examples": [
+        {
+          "text": "The man who called you is my boss.",
+          "fr": "L'homme qui t'a appelé est mon patron."
+        },
+        {
+          "text": "The report which he wrote is very long.",
+          "fr": "Le rapport qu'il a écrit est très long."
+        },
+        {
+          "text": "The woman whose car was stolen called the police.",
+          "fr": "La femme dont la voiture a été volée a appelé la police."
+        },
+        {
+          "text": "This is the office where I work.",
+          "fr": "C'est le bureau où je travaille."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne répète pas le pronom : *The report which he wrote it* est faux. Et **who** ne s'emploie pas pour une chose : *the company who hired me* est déconseillé à l'écrit : préfère **that** ou **which**."
+      },
+      "exercises": [
+        "ex.en.relative-01",
+        "ex.en.relative-02",
+        "ex.en.relative-03",
+        "ex.en.relative-04",
+        "ex.en.relative-05",
+        "ex.en.relative-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.relative-01",
+      "level": "B2",
+      "tags": [
+        "gram:relative-clauses"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « who » ou « which »."
+      },
+      "prompt": "The man {{who}} called you is my boss.",
+      "fr": "L'homme qui t'a appelé est mon patron.",
+      "accept": {
+        "1": [
+          "who",
+          "that"
+        ]
+      },
+      "explain": {
+        "fr": "« Who » remplace une personne sujet."
+      },
+      "see": [
+        "gram.en.relative-clauses"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.relative-02",
+      "level": "B2",
+      "tags": [
+        "gram:relative-clauses"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « who » ou « which »."
+      },
+      "prompt": "The report {{which}} he wrote is very long.",
+      "fr": "Le rapport qu'il a écrit est très long.",
+      "accept": {
+        "1": [
+          "which",
+          "that"
+        ]
+      },
+      "explain": {
+        "fr": "« Which » remplace une chose."
+      },
+      "see": [
+        "gram.en.relative-clauses"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.relative-03",
+      "level": "B2",
+      "tags": [
+        "gram:relative-clauses"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « that » ou « who »."
+      },
+      "prompt": "That's the company {{that}} hired me.",
+      "fr": "C'est l'entreprise qui m'a embauché.",
+      "accept": {
+        "1": [
+          "that",
+          "which"
+        ]
+      },
+      "explain": {
+        "fr": "« That » peut remplacer « which » pour une chose."
+      },
+      "see": [
+        "gram.en.relative-clauses"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.relative-04",
+      "level": "B2",
+      "tags": [
+        "gram:relative-clauses"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « who » ou « whose »."
+      },
+      "prompt": "The woman {{whose}} car was stolen called the police.",
+      "fr": "La femme dont la voiture a été volée a appelé la police.",
+      "accept": {
+        "1": [
+          "whose"
+        ]
+      },
+      "explain": {
+        "fr": "« Whose » indique la possession."
+      },
+      "see": [
+        "gram.en.relative-clauses"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.relative-05",
+      "level": "B2",
+      "tags": [
+        "gram:relative-clauses"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « where » ou « which »."
+      },
+      "prompt": "This is the office {{where}} I work.",
+      "fr": "C'est le bureau où je travaille.",
+      "accept": {
+        "1": [
+          "where"
+        ]
+      },
+      "explain": {
+        "fr": "« Where » remplace un lieu."
+      },
+      "see": [
+        "gram.en.relative-clauses"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.relative-06",
+      "level": "B2",
+      "tags": [
+        "gram:relative-clauses"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « who » ou « which »."
+      },
+      "prompt": "The colleague {{who}} helped me is on vacation.",
+      "fr": "Le collègue qui m'a aidé est en vacances.",
+      "accept": {
+        "1": [
+          "who",
+          "that"
+        ]
+      },
+      "explain": {
+        "fr": "« Who » pour une personne sujet."
+      },
+      "see": [
+        "gram.en.relative-clauses"
+      ]
+    }
+  ]
+}
