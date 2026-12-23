@@ -51,16 +51,13 @@
     <fieldset>
       <legend class="kicker">{t('quiz.feuille.types')}</legend>
       {#each QUIZ_KINDS as k}
-        <label class="check">
-          <input type="checkbox" checked={config.kinds.includes(k.id)} onchange={() => toggleKind(k.id)} />
-          <span class="box" aria-hidden="true">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>
-          </span>
+        <label class="check sq-row">
+          <input type="checkbox" class="sq" checked={config.kinds.includes(k.id)} onchange={() => toggleKind(k.id)} />
           <span>{t(k.labelKey)}</span>
         </label>
       {/each}
       <div class="check off">
-        <span class="box" aria-hidden="true"></span>
+        <input type="checkbox" class="sq" disabled aria-hidden="true" tabindex="-1" />
         <span>{t('quiz.feuille.dictee')}</span>
         <span class="soon">{t('quiz.feuille.bientot')}</span>
       </div>
@@ -103,18 +100,13 @@
   .auto { display: flex; align-items: center; gap: 12px; background: var(--surface-2); border: 0; border-radius: 10px; padding: 12px 14px; text-align: left; cursor: pointer; }
   .grow { flex: 1; display: flex; flex-direction: column; gap: 2px; }
   .t { font-size: 15px; font-weight: 600; }
-  .switch { width: 50px; height: 30px; border-radius: 999px; background: var(--line); position: relative; flex: none; transition: background .2s; }
-  .switch span { position: absolute; left: 3px; top: 3px; width: 24px; height: 24px; border-radius: 999px; background: #fff; transition: left .2s; }
-  .switch.on { background: var(--accent-btn); }
-  .switch.on span { left: 23px; }
+  .switch { width: 50px; height: 30px; border-radius: 16px; background: var(--surface-2); border: 2px solid var(--sq-off); box-sizing: border-box; position: relative; flex: none; transition: background-color .25s, border-color .25s; }
+  .switch span { position: absolute; left: 2px; top: 2px; width: 22px; height: 22px; border-radius: 999px; background: var(--surface); border: 2px solid var(--sq-off); box-shadow: 0 3px 0 var(--sq-off-d); transform: translateY(-1px); box-sizing: border-box; transition: left .28s cubic-bezier(.3, 1.6, .5, 1), border-color .2s; }
+  .switch.on { background: var(--sq-on); border-color: var(--sq-on); }
+  .switch.on span { left: 22px; border-color: var(--sq-on-d); box-shadow: 0 3px 0 var(--sq-on-d); }
 
   .check { display: flex; align-items: center; gap: 12px; min-height: 44px; font-size: 15px; cursor: pointer; }
-  .check input { position: absolute; opacity: 0; width: 1px; height: 1px; }
-  .box { width: 22px; height: 22px; border-radius: 10px; flex: none; display: grid; place-items: center; border: 2px solid var(--line); }
-  .box svg { opacity: 0; }
-  .check input:checked + .box { background: var(--accent-btn); border-color: var(--accent-btn); }
-  .check input:checked + .box svg { opacity: 1; }
-  .check input:focus-visible + .box { outline: 3px solid var(--ocre); outline-offset: 2px; }
+  .check { padding: 0 12px; border: 2px solid transparent; border-radius: 16px; }
   .check.off { opacity: .5; cursor: default; }
   .soon { margin-left: auto; font-size: 13px; font-weight: 700; color: var(--text-2); border: 0; border-radius: 10px; padding: 1px 5px; }
 

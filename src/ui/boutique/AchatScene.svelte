@@ -8,7 +8,8 @@
   import { onMount } from 'svelte'
   import { TIMELINE } from '../../engine/achat'
   import { blob, ell, oStrip, P, shade, tri } from '../origami/prims.js'
-  import hourra from '../../assets/cigogne/hourra.svg?url'
+  import { cigogneUrl } from '../cigogne-url'
+  const hourra = cigogneUrl('hourra')
   import leu from '../../assets/icones/leu.svg?raw'
   import { confetti, reducedMotion } from '../fx/confetti'
   import { buzz } from '../sfx'

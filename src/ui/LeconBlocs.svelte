@@ -15,7 +15,13 @@
     steps,
     recap,
     onTap,
-  }: { idea?: Localized | string; scene?: LessonScene; steps?: LessonStep[]; recap?: Localized | string; onTap?: (word: string) => void } = $props()
+    feuille = false,
+  }: {
+    idea?: Localized | string; scene?: LessonScene; steps?: LessonStep[]; recap?: Localized | string
+    onTap?: (word: string) => void
+    /** Dans la feuille « Comprendre pourquoi » : titres de section au même style que la feuille, sans petits tests. */
+    feuille?: boolean
+  } = $props()
 
   let term = $state<GlossaryTerm | null>(null)
   let revealed = $state<Record<number, boolean>>({})
@@ -48,7 +54,7 @@
 {/snippet}
 
 <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
-<div class="blocs" onclick={onTermClick}>
+<div class="blocs" class:feuille onclick={onTermClick}>
   {#if idea}
     <div class="idea">
       <span class="label">{t('leconBlocs.idee')}</span>
@@ -78,7 +84,7 @@
       <div class="step">
         <h2><span class="num">{i + 1}</span>{tx(st.title)}</h2>
         <div class="md">{@html renderMarkdown(tx(st.body))}</div>
-        {#if st.check}
+        {#if st.check && !feuille}
           <div class="check">
             <div class="md small"><strong class="q">{t('leconBlocs.petitTest')}</strong> {@html renderMarkdown(tx(st.check.q))}</div>
             {#if revealed[i]}
@@ -120,6 +126,9 @@
 <style>
   .blocs { display: flex; flex-direction: column; gap: 12px; }
   .label { font-size: 13px; font-weight: 700; color: var(--text-2); margin-top: 4px; }
+  /* Un seul style de titre de section dans la feuille d'explication (revue UX/UI). */
+  .feuille .label { font-size: 13px; font-weight: 800; color: var(--ocre); text-transform: uppercase; letter-spacing: .4px; margin-top: 10px; }
+  .feuille .scene { background: var(--surface-2); }
   .grow { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
   .md { font-size: 15px; line-height: 1.55; }
   .md.small { font-size: 14px; line-height: 1.45; }
@@ -157,8 +166,8 @@
   .reveal { align-self: flex-start; min-height: 40px; padding: 0 14px; }
   .recap { padding: 12px 14px; border: 0; border-radius: 10px; }
 
-  .scrim { position: fixed; inset: 0; background: rgba(0,0,0,.55); z-index: 20; }
-  .sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 21; max-width: 560px; max-height: 85vh; overflow-y: auto; margin: 0 auto; background: var(--surface); border-top: 1px solid var(--line); border-radius: 18px 18px 0 0; padding: 10px 20px calc(24px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 12px; }
+  .scrim { position: fixed; inset: 0; background: rgba(0,0,0,.55); z-index: 40; }
+  .sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 41; max-width: 560px; max-height: 85vh; overflow-y: auto; margin: 0 auto; background: var(--surface); border-top: 1px solid var(--line); border-radius: 18px 18px 0 0; padding: 10px 20px calc(24px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 12px; }
   .sheet .ex { padding: 10px 12px; background: var(--bg); border: 0; border-radius: 10px; }
   .handle { width: 44px; height: 5px; border-radius: 999px; background: var(--line); align-self: center; }
   .wt { font-family: var(--font-title); font-size: 24px; font-weight: 700; }

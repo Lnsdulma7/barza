@@ -194,6 +194,7 @@ export const marche = {
   ecrisMot: 'Écris le mot',
   taPhraseAria: 'Ta phrase',
   formePour: 'Forme pour {personne}',
+  jaugeEssai: '{repris} repris, {manques} manqués, {restants} à reprendre',
   deuxiemeEssai: 'Deuxième essai',
   taReponse: 'Ta réponse',
   reponse: 'Réponse',
@@ -207,4 +208,25 @@ export const marche = {
   jeNeSaisPas: 'Je ne sais pas',
   quitterTitre: 'Quitter cette marche ?',
   quitterTexte: 'Rien n’est perdu : tes réponses comptent déjà.',
+} as const
+
+/** Feuille « Comprendre pourquoi » (option E1 validée par Léo le 2026-12-22). */
+export const explication = {
+  bouton: 'Comprendre pourquoi',
+  fermer: 'Fermer l’explication',
+  pourquoiIci: 'Pourquoi ici',
+  piege: 'Le piège',
+  phrases: 'Des phrases entières',
+  retourExercice: 'Revenir à l’exercice',
+  titreDefaut: 'L’explication',
+} as const
+
+/** Page de défi des deuxièmes essais (option D1 validée par Léo le 2026-12-22). */
+export const defiEssais = {
+  tag: 'On les revoit ensemble',
+  phraseFr: 'Allez, on les attrape tous !',
+  exercices: 'exercices à reprendre',
+  compte: '{n} exercices à reprendre',
+  promesse: 'La reprise compte : va au bout et la marche est à toi.',
+  go: 'On y va',
 } as const

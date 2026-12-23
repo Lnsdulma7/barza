@@ -82,6 +82,16 @@ export const goalSheet = {
   },
 }
 
+export const minutes = {
+  titre: 'Minutes per day',
+  demain: 'The new pace starts tomorrow.',
+  enregistrer: 'Save',
+  aria: 'Minutes per day',
+  min: 'min',
+  valeur: '{n} min',
+  rythme: { '5': 'Between two things', '10': 'A good habit', '15': 'To move fast', '20': 'Your current pace', '30': 'To really dive in' },
+} as const
+
 export const xpFin = {
   gagnee: 'XP earned',
   rappel: 'Lesson recall passed',

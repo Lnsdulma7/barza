@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.154.0 — 2026-12-23
+## 0.161.0 — 2026-12-23
 
 Un seul test de niveau, adaptatif.
 
@@ -9,6 +9,56 @@ Un seul test de niveau, adaptatif.
 - Quitter en pleine suite garde le score déjà acquis (le cœur complet suffit à un résultat fiable) au lieu de tout jeter
 - Points moteur prêts pour l'écran « niveau ressenti + raisons d'apprendre » (maquette dans un autre fil) : le ressenti choisit l'ordre de départ du cœur par bloc, les raisons orientent la question retenue à thème égal (28 questions taguées) ; aucun des deux ne change le nombre de questions ni la règle d'arrêt
 - Le bonus d'XP de bienvenue après le test (`testBonusXp`/`grantTestBonus`) est retiré : la série se valide désormais au temps actif (depuis le 23 décembre), un bonus d'XP ne validerait donc plus rien. La page de série validée après le test reste à faire, sans rien stocker de plus (fil « Maquetter les tests de niveau »)
+
+## 0.160.0
+
+Barza lance le défi quand les deuxièmes essais commencent.
+
+- À partir de 2 exercices à reprendre, une page pleine annonce la reprise : Barza, le nombre en ocre, la rangée de crans de la jauge qui suit, et « On y va ». Elle se ferme en touchant l'écran (option D1 validée par Léo)
+- Elle prend la place de l'encouragement des trois quarts dans la même marche : deux pages pleines à une minute d'intervalle se gêneraient
+- Revue UX/UI : les crans de la page suivent la même grammaire que la jauge (le premier en cours, les autres à venir) ; couleurs figées comme sur la page d'encouragement, car un fond sombre en dur avec des couleurs de thème devient illisible en thème clair ; ton et son revus, la page arrive juste après une série d'erreurs
+
+## 0.159.0
+
+Le deuxième essai se voit enfin : la jauge se découpe en un cran par question à reprendre.
+
+- Pendant la phase de reprise, la barre de progression devient une rangée de crans, un par question à refaire (demande de Léo). Même hauteur, même rayon, même ocre que la barre normale
+- Quatre états lisibles sans couleur seule : repris (plein), en cours (creux cerclé), manqué (sourd), à venir (vide). Variables de thème dédiées, car un mélange unique s'inversait en thème clair
+- Le compteur chiffré disparaît pendant la reprise, remplacé par « Deuxième essai » : un « 0/3 » après « 8/10 » se lisait comme une régression (revue UX/UI)
+- L'échelle Voir / Aidé / Seul s'estompe pendant la reprise, au lieu de redescendre à l'étape d'origine de la question
+
+## 0.158.0
+
+- « Comprendre pourquoi » arrive aussi dans les exercices de grammaire d'Apprendre. Le lien « Revoir la règle », qui faisait quitter la session, est remplacé par la feuille : la leçon s'ouvre par-dessus et l'exercice reste derrière.
+
+## 0.157.0
+
+- « Comprendre pourquoi » couvre maintenant la conjugaison : les 33 marches de temps ont leur explication approfondie.
+- Relecture indépendante : 10 erreurs de fond corrigées (place des pronoms au passé composé, déclencheur de l'alternance consonantique, personnes du subjonctif, plus-que-parfait des participes en -s, impératif, imparfait des verbes en -î, exceptions de a fi).
+- Le coup de pouce du plus-que-parfait donnait des formes non standard (făcusei) : corrigé en făcuseși, făcuserăm, făcuserăți.
+- Feuille d'explication : filet de séparation visible, contour du bouton au contraste requis, un seul style de titres, poignée qui ferme vraiment au glissé, focus déplacé à l'ouverture.
+
+## 0.156.0 — 2026-12-23
+
+Coches carrées animées dans toute l'app et rythme en minutes (planche parcours4).
+
+- **Case carrée en relief** (`.sq`, `app.css`) : grise au repos, elle s'enfonce au toucher puis passe au vert avec un trait qui se dessine ; la carte (`.sq-row`) se teinte. Posée sur les objectifs CECR, le quiz à préparer, les temps de conjugaison et les interrupteurs des Réglages (le rouge reste réservé au bouton principal). Animations coupées en mode « animations réduites »
+- **Minutes par jour** : feuille des Réglages refaite (5, 10, 15 ou 30 min, sans noms de rythme) à la place de l'objectif en XP ; s'applique dès demain. Le cran 20 min n'est plus proposé mais reste valide pour un réglage déjà enregistré (jamais de série recalculée)
+- Composant partagé `MinutesChoices` (réutilisé par le parcours d'entrée)
+
+## 0.155.0 — 2026-12-23
+
+Anglais : premier pack B1.
+
+- **Santé et médecin** (B1) : 40 mots et 10 expressions, une leçon sur le « present perfect » avec for / since (« depuis »), 6 exercices. Relecture indépendante et aller-retour de traduction faits, corrections appliquées (ill/sick, recover/cure, formules figées)
+- L'anglais compte 20 packs, environ 1 030 éléments
+
+## 0.154.0 — 2026-12-23
+
+Le foulard anglais de Barza sur les pages plein écran.
+
+- En anglais, Barza garde son foulard blanc à croix rouge à l'ouverture, au dégel, aux fêtes, à l'achat, sur les pages Cap et Revanche et sur les médailles (adresse unique `cigogneUrl`)
+- Reste en foulard français : la Barza des scènes d'accueil
 
 ## 0.153.0 — 2026-12-22
 

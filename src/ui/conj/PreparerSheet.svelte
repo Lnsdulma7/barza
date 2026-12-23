@@ -75,7 +75,7 @@
       {#if prefs.selection === 'choisis' && ctx}
         <div class="verb-list" role="group" aria-label={t('conj.preparer.choisis')}>
           {#each ctx.verbs as v}
-            <label class="check"><input type="checkbox" checked={prefs.chosen.includes(v.id)} onchange={() => toggleVerb(v.id)} /><span lang="ro">{v.inf}</span></label>
+            <label class="check sq-row"><input type="checkbox" class="sq" checked={prefs.chosen.includes(v.id)} onchange={() => toggleVerb(v.id)} /><span lang="ro">{v.inf}</span></label>
           {/each}
         </div>
       {/if}
@@ -87,7 +87,7 @@
       <span class="cj-label">{t('conj.temps.label')}</span>
       <div class="tenses">
         {#each TENSES as tn}
-          <label class="check"><input type="checkbox" checked={prefs.tenses.includes(tn.id)} onchange={() => toggleTense(tn.id)} /><span>{tn.label}</span></label>
+          <label class="check sq-row"><input type="checkbox" class="sq" checked={prefs.tenses.includes(tn.id)} onchange={() => toggleTense(tn.id)} /><span>{tn.label}</span></label>
         {/each}
       </div>
     </div>
@@ -115,11 +115,7 @@
   .title h1 { margin: 0; font-size: 24px; font-weight: 700; }
   .block { display: flex; flex-direction: column; gap: 8px; }
   .tenses { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8px; }
-  .check { display: flex; align-items: center; gap: 10px; min-height: 40px; font-size: 14px; cursor: pointer; }
-  /* Case dessinée (audit UX/UI) au lieu de la case native du navigateur. */
-  .check input { appearance: none; -webkit-appearance: none; width: 24px; height: 24px; margin: 0; flex: none; border-radius: 10px; background: var(--surface-2); box-shadow: inset 0 0 0 2px var(--line); cursor: pointer; display: grid; place-items: center; }
-  .check input:checked { background: var(--accent-btn) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 16px no-repeat; box-shadow: none; }
-  .check input:focus-visible { outline: 3px solid var(--ocre); outline-offset: 2px; }
+  .check { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 10px; border: 2px solid transparent; border-radius: 14px; font-size: 14px; cursor: pointer; }
   .verb-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8px; max-height: 200px; overflow-y: auto; border: 0; border-radius: 10px; padding: 4px 10px; }
   .seg { display: flex; background: var(--surface-2); border-radius: 10px; padding: 4px; }
   .seg button { flex: 1; min-height: 40px; border: 0; border-radius: 10px; background: transparent; color: var(--text-2); font-size: 14px; font-weight: 600; cursor: pointer; }

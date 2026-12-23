@@ -62,6 +62,13 @@ export interface GramMarche {
   ex: AllyLine
   /** Coup de pouce, montré à chaque erreur. */
   tip: Localized
+  /**
+   * « Pourquoi ici » de la feuille « Comprendre pourquoi » (option E1, 2026-12-22) : la notion expliquée
+   * au regard de ce qu'on demande dans cette marche, en deux ou trois phrases. Le reste de la feuille
+   * (idée, pas à pas, à retenir, piège, exemples) vient de la leçon `lesson`. Absent = la feuille s'ouvre
+   * quand même, avec la leçon seule.
+   */
+  deep?: Localized
   exercises: GramEx[]
   /** 4 exercices « Autrement » après les 6 à trou. */
   autrement?: GramAutre[]
@@ -78,6 +85,8 @@ export interface ConjMarche {
   barza: Localized
   ex: AllyLine
   tip: Localized
+  /** « Pourquoi ici » de la feuille « Comprendre pourquoi » ; le reste vient de la fiche du temps. */
+  deep?: Localized
   /** Verbes du pack, dans l'ordre (le 1er sert au tableau de la carte « Le motif »). */
   verbs: string[]
   /** Personnes travaillées (indices dans les cases du temps : 0 = eu… 5 = ei / ele ; impératif : 0 = tu…). */
@@ -303,10 +312,21 @@ function conjTableQ(m: ConjMarche, v: VerbItem, i: number, rng: Rng): MarcheQ {
 
 // ————— Déroulé —————
 
-export interface MarcheRun { queue: MarcheQ[]; answered: number; firstTry: number; total: number; combo: number; bestCombo: number }
+export interface MarcheRun {
+  queue: MarcheQ[]
+  answered: number
+  firstTry: number
+  total: number
+  combo: number
+  bestCombo: number
+  /** Questions renvoyées en deuxième essai depuis le début de la marche (= nombre de crans de la jauge). */
+  retryQueued: number
+  /** Résultat de chaque deuxième essai déjà joué, dans l'ordre. */
+  retries: ('ok' | 'ko')[]
+}
 
 export function startRun(qs: MarcheQ[]): MarcheRun {
-  return { queue: qs, answered: 0, firstTry: 0, total: qs.length, combo: 0, bestCombo: 0 }
+  return { queue: qs, answered: 0, firstTry: 0, total: qs.length, combo: 0, bestCombo: 0, retryQueued: 0, retries: [] }
 }
 
 /** Corrige une réponse (choix ou saisie ; « presque » = diacritiques oubliés, accepté). */
@@ -327,13 +347,16 @@ export function answerRun(r: MarcheRun, v: Verdict): MarcheRun {
   if (!q) return r
   const ok = v !== 'faux'
   const combo = v === 'juste' ? r.combo + 1 : v === 'presque' ? r.combo : 0
+  const requeued = !ok && !q.retry
   return {
     ...r,
-    queue: !ok && !q.retry ? [...rest, { ...q, retry: true }] : rest,
+    queue: requeued ? [...rest, { ...q, retry: true }] : rest,
     answered: r.answered + (q.retry ? 0 : 1),
     firstTry: r.firstTry + (ok && !q.retry ? 1 : 0),
     combo,
     bestCombo: Math.max(r.bestCombo, combo),
+    retryQueued: r.retryQueued + (requeued ? 1 : 0),
+    retries: q.retry ? [...r.retries, ok ? 'ok' : 'ko'] : r.retries,
   }
 }
 
