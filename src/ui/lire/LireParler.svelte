@@ -1,7 +1,9 @@
 <script lang="ts">
   import { getTargetLang } from '../../engine/langs'
-  // Les histoires et la conversation « Chez Bunica » n'existent qu'en roumain pour l'instant.
+  // La conversation « Chez Bunica » n'existe qu'en roumain ; les histoires existent en roumain et en anglais.
   const roOnly = getTargetLang() === 'ro'
+  const lang = getTargetLang()
+  const hasStories = lang === 'ro' || lang === 'en'
   import { t } from '../../i18n'
   import type { MessageKey } from '../../i18n'
   // L1 · Lire & parler (lot 18) : reprise de l'histoire en cours, Histoires, et les rubriques à venir.
@@ -29,12 +31,12 @@
   </div>
   <div class="frise" aria-hidden="true"></div>
 
-  {#if roOnly && current && cur}
+  {#if hasStories && current && cur}
     <a class="resume" href={`#/lire/histoire/${current.id}`}>
       <img src={allySprite(current.ally)} alt="" width="52" height="56" />
       <span class="col">
         <span class="label">{t('lireParler.reprendre')}</span>
-        <span class="t" lang="ro">{current.title}</span>
+        <span class="t" lang={lang}>{current.title}</span>
         <span class="bar"><span style={`width: ${Math.round((100 * Math.min(cur.pos, current.blocks.length)) / current.blocks.length)}%`}></span></span>
         <span class="muted s12">{t('lireParler.avancement', { n: cur.touched.length, pages })}</span>
       </span>
@@ -42,13 +44,13 @@
   {/if}
 
   <div class="tiles">
-    {#if !roOnly}
+    {#if !hasStories}
       <div class="tile off" aria-disabled="true">
         <span class="ico"><img src={iconUrl('parchemin')} alt="" width="30" height="30" /></span>
         <span class="col"><span class="tt">{t('lireParler.histoires')} <span class="soon">{t('lireParler.bientot')}</span></span><span class="muted s13">{t('lireParler.pasEncoreLangue')}</span></span>
       </div>
     {/if}
-    {#if roOnly}
+    {#if hasStories}
     <a class="tile live" href="#/lire/histoires">
       <span class="ico"><img src={iconUrl('parchemin')} alt="" width="30" height="30" /></span>
       <span class="col"><span class="tt">{t('lireParler.histoires')}</span><span class="muted s13">{t('lireParler.histoiresSous', { total: STORIES.length, n: done })}</span></span>

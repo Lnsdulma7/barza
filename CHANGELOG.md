@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.191.0 — 2026-12-23
+## 0.192.0 — 2026-12-23
 
 Page « Le retour » animée (validée par Léo, liste A : mots seuls).
 
@@ -11,6 +11,15 @@ Page « Le retour » animée (validée par Léo, liste A : mots seuls).
 - Remplace l'ancienne scène du feu et les cinq plumes ; `scripts/film/paquet.py` sert aux deux scènes
 - Musique « Retrouvailles » (țambal, clochettes, flûte ; choisie par Léo parmi trois) calée sur la scène : sursaut quand il nous entend, accord de joie au demi-tour, phrase sur « Content de te revoir ! », arpèges sur la deuxième bulle, une note par mot, clochettes sur le bouton. Suit le réglage « Sons » et le toucher qui saute une étape
 - Tests `tests/retour.test.ts`, `cartesFaciles`
+
+## 0.191.0 — 2026-12-23
+
+Histoires anglaises (Lire & parler).
+
+- 6 histoires A1-A2 (`histoires-en-1.json`) : nouvel ami, déjeuner chez Nan Peggy, boulangerie, train pour Sherwood, perdu en ville, projets de week-end ; mots touchables reliés aux packs anglais, 4 questions chacune
+- L'onglet Lire & parler propose les histoires en anglais (la conversation « Chez Bunica » reste en roumain) ; `lang` des textes suit la langue apprise ; alliés anglais acceptés
+- Relecture indépendante (non native) : 8 corrections appliquées
+- Test `tests/histoires-en.test.ts`
 
 ## 0.190.0 — 2026-12-23
 
