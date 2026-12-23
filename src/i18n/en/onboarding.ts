@@ -66,7 +66,17 @@ export const onboarding = {
   cParti: 'Let’s go!',
 }
 
+export const testPause = {
+  titre: 'Level test paused',
+  detail: 'Question {n} of {max} · about {min} min',
+  reprendre: 'Resume the test',
+}
+
 export const placementTest = {
+  quitterTitre: 'Leave the test?',
+  quitterTexte: 'Your answers are saved. You will pick up exactly where you stopped.',
+  quitterContinuer: 'Keep going',
+  quitterPlusTard: 'Leave and resume later',
   avancementAria: 'Test progress',
   quitterAria: 'Quit the test',
   bloc: '{titre}',
