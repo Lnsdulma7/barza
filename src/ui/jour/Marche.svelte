@@ -25,6 +25,7 @@
   import CoeursFin from '../coeurs/CoeursFin.svelte'
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import PlusDeCoeurs from '../coeurs/PlusDeCoeurs.svelte'
+  import DefiEssais from './DefiEssais.svelte'
   import EncouragementPage from '../EncouragementPage.svelte'
   import ExplicationSheet from './ExplicationSheet.svelte'
   import fichesFile from '../../../content/conjugaisons/fiches-temps.json'
@@ -163,6 +164,9 @@
 
   let cheered = false
   let cheer = $state(false)
+  /** Page de défi des deuxièmes essais : une seule fois par marche, à partir de 2 exercices à reprendre. */
+  let defi = $state(0)
+  let defiVu = false
   function endCheer() {
     cheer = false
     chrono.start() // le temps de réflexion ne compte qu'à partir d'ici
@@ -173,8 +177,16 @@
     stopSpeech()
     run = answerRun(run, verdict)
     reset()
-    // Aux trois quarts de la marche, une seule fois : Barza encourage (pas de gain).
-    if (run.queue.length && shouldEncourage(run.answered, run.total, cheered)) { cheered = true; cheer = true }
+    // Les deuxièmes essais commencent : Barza lance le défi, et prend la place de l'encouragement.
+    if (!defiVu && run.retryQueued >= 2 && (run.queue[0]?.retry ?? false)) {
+      defiVu = true
+      cheered = true
+      defi = run.retryQueued
+    } else if (run.queue.length && shouldEncourage(run.answered, run.total, cheered)) {
+      // Aux trois quarts de la marche, une seule fois : Barza encourage (pas de gain).
+      cheered = true
+      cheer = true
+    }
     if (!run.queue.length) {
       ended = true
       feedback('fin')
@@ -419,6 +431,10 @@
       </div>
     {/if}
   </section>
+  {#if defi && !ended}
+    <DefiEssais nombre={defi} onclose={() => { defi = 0; chrono.start() }} />
+  {/if}
+
   {#if cheer && !ended}
     <EncouragementPage reste={run.total - run.answered} onclose={endCheer} />
   {/if}

@@ -7,7 +7,7 @@ import { getTargetLang, getUiLang, type LangCode } from './langs'
 export const PHRASE_IDS = [
   'salutMatin', 'salutJour', 'salutSoir',
   'bulleConjugaison', 'bulleGrammaire', 'bulleQuiz', 'bulleFini', 'bulleFlamme', 'bulleRetour', 'bulleEncore', 'bulleDebut',
-  'encEffort', 'encPresque', 'encToutAinsi', 'encHai',
+  'encEffort', 'encPresque', 'encToutAinsi', 'encHai', 'defiEssais',
   'bravoLeo', 'bineLeo', 'nimicAzi',
   'saisonPrintemps', 'saisonEte', 'saisonAutomne', 'saisonHiver',
 ] as const
@@ -18,6 +18,7 @@ const RO: Record<PhraseId, string> = {
   bulleConjugaison: 'Bine! Conjugare?', bulleGrammaire: 'Bravo! Gramatică?', bulleQuiz: 'Un quiz scurt?', bulleFini: 'Gata pe azi!',
   bulleFlamme: 'Flacăra doarme.', bulleRetour: 'Bine ai revenit!', bulleEncore: 'Hai, încă puțin!', bulleDebut: 'Hai, începem!',
   encEffort: 'Hai, încă puțin!', encPresque: 'Ești aproape!', encToutAinsi: 'Ține-o tot așa!', encHai: 'HAI!',
+  defiEssais: 'Hai, le prindem pe toate!',
   bravoLeo: 'Bravo, Léo!', bineLeo: 'Bine, Léo!', nimicAzi: 'Nimic azi',
   saisonPrintemps: 'A venit primăvara!', saisonEte: 'Vara e în toi!', saisonAutomne: 'A venit toamna.', saisonHiver: 'Iarna bate la ușă.',
 }
@@ -27,6 +28,7 @@ const EN: Record<PhraseId, string> = {
   bulleConjugaison: 'Well done! Verbs?', bulleGrammaire: 'Nice! Grammar?', bulleQuiz: 'A quick quiz?', bulleFini: 'That’s it for today!',
   bulleFlamme: 'The fire is resting.', bulleRetour: 'Welcome back!', bulleEncore: 'Come on, a little more!', bulleDebut: 'Let’s begin!',
   encEffort: 'Come on, a little more!', encPresque: 'You’re almost there!', encToutAinsi: 'Keep it up!', encHai: 'COME ON!',
+  defiEssais: 'Come on, let’s catch them all!',
   bravoLeo: 'Great job, Léo!', bineLeo: 'Good, Léo!', nimicAzi: 'Nothing today',
   saisonPrintemps: 'Spring has come!', saisonEte: 'Summer is in full swing!', saisonAutomne: 'Autumn has come.', saisonHiver: 'Winter is at the door.',
 }

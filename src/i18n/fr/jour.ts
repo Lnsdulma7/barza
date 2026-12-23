@@ -220,3 +220,13 @@ export const explication = {
   retourExercice: 'Revenir à l’exercice',
   titreDefaut: 'L’explication',
 } as const
+
+/** Page de défi des deuxièmes essais (option D1 validée par Léo le 2026-12-22). */
+export const defiEssais = {
+  tag: 'On les revoit ensemble',
+  phraseFr: 'Allez, on les attrape tous !',
+  exercices: 'exercices à reprendre',
+  compte: '{n} exercices à reprendre',
+  promesse: 'La reprise compte : va au bout et la marche est à toi.',
+  go: 'On y va',
+} as const

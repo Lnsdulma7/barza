@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.158.0
+
+Barza lance le défi quand les deuxièmes essais commencent.
+
+- À partir de 2 exercices à reprendre, une page pleine annonce la reprise : Barza, le nombre en ocre, la rangée de crans de la jauge qui suit, et « On y va ». Elle se ferme en touchant l'écran (option D1 validée par Léo)
+- Elle prend la place de l'encouragement des trois quarts dans la même marche : deux pages pleines à une minute d'intervalle se gêneraient
+- Revue UX/UI : les crans de la page suivent la même grammaire que la jauge (le premier en cours, les autres à venir) ; couleurs figées comme sur la page d'encouragement, car un fond sombre en dur avec des couleurs de thème devient illisible en thème clair ; ton et son revus, la page arrive juste après une série d'erreurs
+
 ## 0.157.0
 
 Le deuxième essai se voit enfin : la jauge se découpe en un cran par question à reprendre.
