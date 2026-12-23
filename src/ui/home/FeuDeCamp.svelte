@@ -1,6 +1,6 @@
 <script lang="ts">
-  // Accueil : scènes de Barza en rotation (v0.66, demande de Léo du 2026-12-21) : feu en trois-quarts (calques WebP rendus
-  // depuis la maquette 3D + astre SVG, boucle CSS de 12 s), champ de lavandes l'été, chasse des cigognes au crépuscule et école des cigognes au printemps,
+  // Accueil : scènes de Barza en rotation (v0.66, demande de Léo du 2026-12-21) : feu, Barza assis contre le noyer (calques WebP
+  // rendus depuis la maquette 3D + astre SVG, boucle CSS de 12 s, une par saison et par moment), champ de lavandes l'été, chasse des cigognes au crépuscule et école des cigognes au printemps,
   // étang gelé, étang sous la pluie, étang d’automne et plage (même technique, refaits avec le Barza du feu).
   // bulle de dialogue sobre dessous, puis jauge d'XP « fine et lumineuse » (corail, ocre doré à l'objectif).
   import { t } from '../../i18n'
@@ -61,7 +61,7 @@
   }
   /** Zone tactile de Barza (en % de la scène) : gauche, haut, largeur, hauteur. */
   const ZONE: Record<SceneId, [number, number, number, number]> = {
-    feu: [19, 44, 26, 46],
+    feu: [19, 40, 32, 52],
     'etang-gele': [16, 3, 20, 39],
     'etang-pluie': [16, 3, 20, 39],
     plage: [16, 3, 20, 39],
