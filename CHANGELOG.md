@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.184.0 — 2026-12-23
+
+Barza encourage : une nouvelle scène aux trois quarts d'une session (demande de Léo), au niveau de la scène d'intro.
+
+- **Le roulé-boulé** : sur fond blanc, Barza arrive de la droite en roulant, atterrit sur les fesses, se tourne aussitôt vers nous et dit « Allez, encore un peu ! », puis bondit et repart en courant par la droite. Une plume retombe derrière lui. Environ 5 secondes
+- La bulle est seulement dans la langue de l'interface. Textes en français et en anglais ; roumain, espagnol, allemand, italien et russe écrits et relus (passe indépendante, non native), prêts pour l'ouverture de ces langues
+- « Plus que 3 questions », la jauge et le bouton sont gardés ; le drapeau d'arrivée devient une pastille au bout de la jauge. On peut toujours continuer sans attendre la fin
+- Deux sons générés en code : la culbute, puis les petits pas quand il détale. « Claque et élan » reste, calé sur la bulle
+- Images gardées hors connexion. Animations réduites : Barza est déjà là, l'aile levée, avec sa bulle
+- Le lecteur d'images et la bulle de l'intro sont partagés entre les deux scènes (`src/ui/film/`)
+
 ## 0.183.0 — 2026-12-23
 
 Scène d'intro du premier lancement, juste avant le choix de la langue (demande de Léo).

@@ -1,5 +1,18 @@
+import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { ENCOURAGEMENT_MESSAGES, ENCOURAGEMENT_MIN, encouragementAt, encouragementTag, pickEncouragement, shouldEncourage } from '../src/engine/encouragement'
+import paquet from '../src/assets/encourager/encourager.json'
+import { LANGS } from '../src/engine/langs'
+import { encouragement as de } from '../src/i18n/de/encouragement'
+import { encouragement as en } from '../src/i18n/en/accueilScene'
+import { encouragement as es } from '../src/i18n/es/encouragement'
+import { encouragement as fr } from '../src/i18n/fr/accueilScene'
+import { encouragement as italien } from '../src/i18n/it/encouragement'
+import { encouragement as ro } from '../src/i18n/ro/encouragement'
+import { encouragement as ru } from '../src/i18n/ru/encouragement'
+import { derouler, imageA, imageFixe, positionA, type Segments } from '../src/ui/encourager/deroule'
+import { decouper } from '../src/ui/film/pellicule'
+import { FPS } from '../src/ui/film/temps'
+import { ENCOURAGEMENT_MIN, encouragementAt, encouragementTag, shouldEncourage } from '../src/engine/encouragement'
 import { MOTIFS, VIBRATIONS } from '../src/engine/sfx-motifs'
 
 describe('encouragement aux trois quarts', () => {
@@ -32,14 +45,6 @@ describe('encouragement aux trois quarts', () => {
     for (let total = ENCOURAGEMENT_MIN; total <= 40; total++) expect(encouragementAt(total)).toBeLessThan(total)
   })
 
-  it('messages sans culpabilisation ni mention du temps, diacritiques avec virgule', () => {
-    for (const m of ENCOURAGEMENT_MESSAGES) {
-      expect(m.ro + m.fr).not.toMatch(/erreur|faute|raté|minute|temps|lent|vite|[şţ]/i)
-    }
-    expect(pickEncouragement(0)).toBe(ENCOURAGEMENT_MESSAGES[0])
-    expect(pickEncouragement(0.999)).toBe(ENCOURAGEMENT_MESSAGES.at(-1))
-  })
-
   it('étiquette au singulier et au pluriel', () => {
     expect(encouragementTag(1)).toBe('Plus qu’une question')
     expect(encouragementTag(2)).toBe('Plus que 2 questions')
@@ -51,5 +56,60 @@ describe('encouragement aux trois quarts', () => {
     expect(m.rafales?.length).toBe(2)
     expect(MOTIFS.fin.rafales).toBeUndefined()
     expect(VIBRATIONS.encouragement).not.toEqual(VIBRATIONS.fin)
+  })
+})
+
+describe('scène : roulé-boulé, bulle, départ en courant', () => {
+  const segments = paquet.segments as unknown as Segments
+  const textes = { ro, en, fr, es, de, it: italien, ru }
+  const d = derouler(segments, fr.bulle)
+  const DEMI_ECRAN = 3.3
+
+  it('entre par la droite, s’arrête au milieu, repart par la droite', () => {
+    expect(positionA(d, 0, DEMI_ECRAN)).toBeGreaterThan(DEMI_ECRAN + 2)
+    expect(positionA(d, d.bulle, DEMI_ECRAN)).toBe(0)
+    expect(positionA(d, d.bond, DEMI_ECRAN)).toBe(0)
+    expect(positionA(d, d.sorti, DEMI_ECRAN)).toBeGreaterThan(DEMI_ECRAN + 2)
+  })
+
+  it('ne saute jamais : pas plus d’une unité par image, sauf à l’entrée et à la sortie', () => {
+    for (let t = d.pose; t < d.depart; t += 1 / FPS) {
+      expect(Math.abs(positionA(d, t + 1 / FPS, DEMI_ECRAN) - positionA(d, t, DEMI_ECRAN))).toBeLessThan(1)
+    }
+  })
+
+  it('demande toujours une image qui existe, et joue chaque mouvement en entier', () => {
+    const vues = new Set<number>()
+    for (let i = 0; i < (d.sorti + 1) * FPS; i++) {
+      const image = imageA(segments, d, i / FPS)
+      expect(Number.isInteger(image) && image >= 0 && image < paquet.tailles.length, `image ${image}`).toBe(true)
+      vues.add(image)
+    }
+    expect(vues.size).toBe(paquet.tailles.length)
+    expect(imageFixe(segments)).toBeLessThan(paquet.tailles.length)
+  })
+
+  it('reste courte : la bulle s’ouvre avant 2 s, il est reparti avant 6 s dans toutes les langues', () => {
+    expect(Object.keys(textes).sort()).toEqual([...LANGS].sort())
+    for (const [langue, { bulle }] of Object.entries(textes)) {
+      const x = derouler(segments, bulle)
+      expect(x.bulle, langue).toBeLessThan(2)
+      expect(x.bond - x.bulle, langue).toBeGreaterThanOrEqual(1.7)
+      expect(x.sorti, langue).toBeLessThan(6)
+    }
+  })
+
+  it('la bulle n’accuse pas et ne parle pas du temps', () => {
+    for (const [langue, { bulle, continuer }] of Object.entries(textes)) {
+      expect(bulle.trim().length, langue).toBeGreaterThan(0)
+      expect(bulle + continuer, langue).not.toMatch(/\w'\w|[şţŞŢ]|erreur|faute|raté|minute|temps|vite/i)
+    }
+  })
+
+  it('le fichier contient toutes les images annoncées, et reste léger (gardé hors connexion)', () => {
+    const octets = readFileSync('src/assets/encourager/encourager.bin')
+    const donnees = octets.buffer.slice(octets.byteOffset, octets.byteOffset + octets.byteLength) as ArrayBuffer
+    expect(decouper(donnees, paquet.tailles)).toHaveLength(Object.values(segments).reduce((somme, [, nombre]) => somme + nombre, 0))
+    expect(octets.byteLength).toBeLessThan(1.8 * 1024 * 1024)
   })
 })

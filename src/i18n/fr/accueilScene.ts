@@ -1,11 +1,12 @@
 // Écran d'encouragement, blocs de leçon et scène d'accueil (feu, étang, plage…).
 // (EncouragementPage.svelte, LeconBlocs.svelte, home/FeuDeCamp.svelte)
 // Les paires « roumain / français » des réactions de Barza sont du contenu : elles restent ici, avec la page.
-// Phrase d'encouragement (pickEncouragement), étiquette (encouragementTag) et bulle de saison (SAISON_BULLE) : au moteur.
+// Étiquette « Plus que 3 questions » (encouragementTag) et bulle de saison (SAISON_BULLE) : au moteur.
 export const encouragement = {
-  hai: 'HAI!',
+  bulle: 'Allez, encore un peu\u00a0!',
   continuer: 'On continue !',
 } as const
+export type EncouragementTraduit = Record<keyof typeof encouragement, string>
 
 export const leconBlocs = {
   ecouter: 'Écouter',

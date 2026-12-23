@@ -7,9 +7,12 @@
   import { t } from '../../i18n'
   import { reducedMotion } from '../fx/confetti'
   import { pliFini } from '../splash/fin'
-  import { borne, bulleOuverte, bulleSuivante, derouler, doux, FPS, hauteurA, imageA, imageFixe, pop, type Bulles } from './deroule'
+  import Bulle from '../film/Bulle.svelte'
+  import { Pellicule } from '../film/pellicule'
+  import { borne, doux, FPS, pop } from '../film/temps'
+  import { bulleOuverte, bulleSuivante, derouler, hauteurA, imageA, imageFixe, type Bulles } from './deroule'
   import { bribes, eclairs, effets, etoiles, PIQUANTS } from './dessins'
-  import { chargerImages, Pellicule, SEGMENTS } from './images'
+  import { chargerImages, SEGMENTS } from './images'
   import { marquerIntroVue } from './vue'
 
   let { onfin }: { onfin: () => void } = $props()
@@ -149,18 +152,6 @@
       if (ombre) URL.revokeObjectURL(ombre)
     }
   })
-
-  /** La bulle épouse ses lignes : sans cela, un texte sur deux lignes laisse du vide sur les côtés. */
-  function ajuster(p: HTMLElement) {
-    const portee = document.createRange()
-    portee.selectNodeContents(p.firstElementChild!)
-    const lignes = [...portee.getClientRects()]
-    if (!lignes.length) return
-    const echelle = p.getBoundingClientRect().width / p.offsetWidth || 1
-    const largeur = (Math.max(...lignes.map((l) => l.right)) - Math.min(...lignes.map((l) => l.left))) / echelle
-    const { paddingLeft, paddingRight } = getComputedStyle(p)
-    p.style.width = `${Math.ceil(largeur + parseFloat(paddingLeft) + parseFloat(paddingRight)) + 4}px`
-  }
 </script>
 
 <svelte:window onkeydown={touche} />
@@ -186,13 +177,7 @@
     <div class="dit" style={styleBulle} aria-live="polite">
       {#key bulle}
         {#if bulle}
-          <p class:finale={bulle === 4} {@attach ajuster}>
-            <span>{enLignes(textes[bulle - 1])}</span>
-            <svg viewBox="0 0 26 14" aria-hidden="true">
-              <path d="M2 0L13 12L24 0" fill="#fffdf8" stroke="#e0d5c0" stroke-width="1.5" stroke-linejoin="round" />
-              <path d="M1 -1H25V.6H1z" fill="#fffdf8" />
-            </svg>
-          </p>
+          <Bulle texte={enLignes(textes[bulle - 1])} forte={bulle === 4} pointe="calc(50% - var(--s) * .065)" />
         {/if}
       {/key}
     </div>
@@ -223,19 +208,11 @@
     position: absolute; left: 0; right: 0; bottom: calc(100cqh - var(--y) + var(--s) * .455); margin: auto;
     width: min(100cqw - 40px, 372px); display: flex; justify-content: center; transform-origin: 43% calc(100% + 14px);
   }
-  .dit p {
-    position: relative; margin: 0; max-width: 100%; padding: 14px 18px; background: #fffdf8; border: 1.5px solid #e0d5c0; border-radius: 18px;
-    font-size: 18px; font-weight: 600; line-height: 1.4; text-align: center; text-wrap: balance; white-space: pre-line;
-  }
-  .dit p.finale { font-size: 21px; font-weight: 800; line-height: 1.25; }
-  .dit svg { position: absolute; left: calc(50% - var(--s) * .065); top: calc(100% - 1.5px); width: 26px; height: 14px; margin-left: -13px; overflow: visible; }
 
   .fin { position: absolute; left: 20px; right: 20px; bottom: calc(20px + env(safe-area-inset-bottom)); max-width: 520px; margin: auto; }
   .fin .btn { min-height: 60px; font-family: var(--font-title); font-size: 19px; }
 
   @container (max-height: 700px) {
     .monde { --s: min(84cqw, 43cqh); --y: 62cqh; }
-    .dit p { font-size: 16px; padding: 11px 16px; }
-    .dit p.finale { font-size: 18px; }
   }
 </style>
