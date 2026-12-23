@@ -193,6 +193,7 @@ export const marche = {
   ecrisMot: 'Write the word',
   taPhraseAria: 'Your sentence',
   formePour: 'Form for {personne}',
+  jaugeEssai: '{repris} done again, {manques} missed, {restants} to go',
   deuxiemeEssai: 'Second try',
   taReponse: 'Your answer',
   reponse: 'Answer',
@@ -207,3 +208,24 @@ export const marche = {
   quitterTitre: 'Quit this step?',
   quitterTexte: 'Nothing is lost: your answers already count.',
 }
+
+/** « Understand why » sheet (option E1, chosen by Léo on 2026-12-22). */
+export const explication = {
+  bouton: 'Understand why',
+  fermer: 'Close the explanation',
+  pourquoiIci: 'Why here',
+  piege: 'The trap',
+  phrases: 'Whole sentences',
+  retourExercice: 'Back to the exercise',
+  titreDefaut: 'The explanation',
+}
+
+/** Second-try challenge page (option D1, chosen by Léo on 2026-12-22). */
+export const defiEssais = {
+  tag: 'We’ll go through them together',
+  phraseFr: 'Come on, let’s catch them all!',
+  exercices: 'exercises to redo',
+  compte: '{n} exercises to redo',
+  promesse: 'Redoing them counts: get through them and the step is yours.',
+  go: 'Let’s go',
+} as const

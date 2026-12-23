@@ -1,6 +1,6 @@
 <script lang="ts">
   import { t } from '../../i18n'
-  import { tx } from '../../engine/langs'
+  import { tx, type Localized } from '../../engine/langs'
   import SonIcone from '../SonIcone.svelte'
   // Une « marche » d'Aujourd'hui › Apprendre (lot 19, maquettes PA-A1 à PA-A3 validées) : la notion en une phrase (Regarder),
   // puis 6 exercices qui montent doucement (Avec aide, Tout seul), puis Bravo. Chaque erreur coûte un cœur (choix de Léo).
@@ -17,7 +17,7 @@
   import { bumpChemin, recordJourAnswer } from '../../db/jour-data'
   import { loseHeart } from '../../db/hearts-data'
   import { MARCHE_BY_ID, markMarchePassed, nextMarcheOf } from '../../db/marches-data'
-  import type { VerbItem } from '../../engine/content-types'
+  import type { LessonItem, LessonScene, LessonStep, VerbItem } from '../../engine/content-types'
   import Cigogne from '../Cigogne.svelte'
   import Combo from '../xp/Combo.svelte'
   import XpFin from '../xp/XpFin.svelte'
@@ -25,7 +25,11 @@
   import CoeursFin from '../coeurs/CoeursFin.svelte'
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import PlusDeCoeurs from '../coeurs/PlusDeCoeurs.svelte'
+  import DefiEssais from './DefiEssais.svelte'
   import EncouragementPage from '../EncouragementPage.svelte'
+  import ExplicationSheet from './ExplicationSheet.svelte'
+  import fichesFile from '../../../content/conjugaisons/fiches-temps.json'
+  import { loadLesson } from '../../db/grammar-data'
   import { shouldEncourage } from '../../engine/encouragement'
   import { heartsLive } from '../coeurs/store'
   import { allySprite, speakAlly } from '../voyage/assets'
@@ -64,6 +68,20 @@
   let cellTyped = $state<string[]>([])
   let focusCell = $state(0)
   let shown = $state(0)
+  // Feuille « Comprendre pourquoi » (option E1, 2026-12-22) : le contenu vient de la notion
+  // (leçon de grammaire ou fiche du temps), jamais de l'exercice.
+  let explication = $state(false)
+  let lesson = $state<LessonItem | undefined>(undefined)
+  // La leçon n'est lue qu'à la première ouverture de la feuille : lire tous les packs coûte cher,
+  // et la plupart des marches se font sans jamais l'ouvrir.
+  async function openExplication() {
+    if (!isConj && m && !lesson) lesson = await loadLesson((m as GramMarche).lesson)
+    explication = true
+  }
+  function closeExplication() {
+    explication = false
+    stopSpeech()
+  }
 
   let q = $derived<MarcheQ | undefined>(run.queue[0])
   let blanks = $derived((q?.cells ?? []).map((c, i) => ({ c, i })).filter((x) => x.c.blank))
@@ -88,6 +106,24 @@
     loading = false
   })
 
+  /** Fiche du temps (conjugaison) : même matière pédagogique que l'onglet Apprendre. */
+  const FICHES = fichesFile.fiches as Record<string, {
+    idee?: Localized; etapes?: LessonStep[]; retenir?: Localized; scene?: LessonScene; exemples?: { ro: string; fr: string }[]
+  }>
+  let fiche = $derived(isConj && m ? FICHES[(m as ConjMarche).tense] : undefined)
+  let explicationTitre = $derived(tx(m?.title) || t('explication.titreDefaut'))
+  /** Bonne réponse à montrer (encadré de verdict et rappel de la feuille). */
+  /** Toutes les questions du premier passage sont faites : on est dans les deuxièmes essais. */
+  let enRattrapage = $derived(run.retryQueued > 0 && (q?.retry ?? false))
+  let attendu = $derived(q ? (q.solution ?? fill(q.ro, q.answer)) : '')
+  /** Réponse donnée remise dans la phrase, pour qu'elle se compare à `attendu` (revue UX/UI). */
+  let donne = $derived(q && given ? fill(q.ro, given.split('|').join(' ')) : '')
+  let explicationExemples = $derived(
+    isConj
+      ? (fiche?.exemples ?? []).map((e) => ({ text: e.ro, fr: e.fr }))
+      : (lesson?.examples ?? []),
+  )
+
   function build() {
     if (!m) return
     const rng = seededRng(Date.now() + tries++)
@@ -103,6 +139,7 @@
     cellTyped = []
     focusCell = 0
     verdict = undefined
+    explication = false
     title = undefined
     given = ''
     reste = undefined
@@ -127,6 +164,9 @@
 
   let cheered = false
   let cheer = $state(false)
+  /** Page de défi des deuxièmes essais : une seule fois par marche, à partir de 2 exercices à reprendre. */
+  let defi = $state(0)
+  let defiVu = false
   function endCheer() {
     cheer = false
     chrono.start() // le temps de réflexion ne compte qu'à partir d'ici
@@ -137,8 +177,16 @@
     stopSpeech()
     run = answerRun(run, verdict)
     reset()
-    // Aux trois quarts de la marche, une seule fois : Barza encourage (pas de gain).
-    if (run.queue.length && shouldEncourage(run.answered, run.total, cheered)) { cheered = true; cheer = true }
+    // Les deuxièmes essais commencent : Barza lance le défi, et prend la place de l'encouragement.
+    if (!defiVu && run.retryQueued >= 2 && (run.queue[0]?.retry ?? false)) {
+      defiVu = true
+      cheered = true
+      defi = run.retryQueued
+    } else if (run.queue.length && shouldEncourage(run.answered, run.total, cheered)) {
+      // Aux trois quarts de la marche, une seule fois : Barza encourage (pas de gain).
+      cheered = true
+      cheer = true
+    }
     if (!run.queue.length) {
       ended = true
       feedback('fin')
@@ -158,7 +206,9 @@
   }
 
   function onKey(e: KeyboardEvent) {
-    if (confirmExit || loading || ended) return
+    // La feuille d'explication a la main sur le clavier : sinon Échap ouvrirait « Quitter cette marche ? »
+    // et Entrée passerait à la question suivante derrière la feuille.
+    if (explication || confirmExit || loading || ended) return
     if (e.key === 'Enter') {
       e.preventDefault()
       if (intro) intro = false
@@ -185,7 +235,7 @@
 <svelte:window onkeydown={onKey} />
 
 {#snippet ladder()}
-  <div class="ladder" aria-label={t('marche.etapeAria', { etape: ladderNames[step] })}>
+  <div class="ladder" class:dim={enRattrapage} aria-label={t('marche.etapeAria', { etape: ladderNames[step] })}>
     {#each ladderNames as l, i}
       <span class="rung" class:done={i < step} class:cur={i === step} aria-label={l}>{ladderShort[i]}</span>
     {/each}
@@ -194,10 +244,34 @@
 
 {#snippet top()}
   <div class="top">
-    <div class="progress" role="progressbar" aria-label={t('commun.progression')} aria-valuemin="0" aria-valuemax={run.total} aria-valuenow={shown}>
-      <div style:width="{(shown / Math.max(1, run.total)) * 100}%"></div>
-    </div>
-    <span class="count">{shown}/{run.total}</span>
+    {#if enRattrapage}
+      <!-- Deuxième essai : la même jauge, découpée en un cran par question à reprendre (choix de Léo). -->
+      <div
+        class="progress seg"
+        class:dense={run.retryQueued > 6}
+        role="progressbar"
+        aria-label={t('marche.deuxiemeEssai')}
+        aria-valuemin="0"
+        aria-valuemax={run.retryQueued}
+        aria-valuenow={run.retries.length}
+        aria-valuetext={t('marche.jaugeEssai', {
+          repris: run.retries.filter((r) => r === 'ok').length,
+          manques: run.retries.filter((r) => r === 'ko').length,
+          restants: run.retryQueued - run.retries.length,
+        })}
+      >
+        {#each { length: run.retryQueued } as _, i}
+          <span class="cran" class:ok={run.retries[i] === 'ok'} class:ko={run.retries[i] === 'ko'} class:cur={i === run.retries.length}></span>
+        {/each}
+      </div>
+      <!-- Pas de compteur ici : les crans comptent déjà, et un « 0/3 » après « 8/10 » se lit comme une régression. -->
+      <span class="phase">{t('marche.deuxiemeEssai')}</span>
+    {:else}
+      <div class="progress" role="progressbar" aria-label={t('commun.progression')} aria-valuemin="0" aria-valuemax={run.total} aria-valuenow={shown}>
+        <div style:width="{(shown / Math.max(1, run.total)) * 100}%"></div>
+      </div>
+      <span class="count">{shown}/{run.total}</span>
+    {/if}
     <button class="icon" aria-label={t('commun.quitter')} onclick={() => (confirmExit = true)}>
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
@@ -222,7 +296,7 @@
       <div class="end-title">
         <span lang="ro" class="ocre bold">{t(passed ? 'sessionJour.bravo' : 'sessionJour.bine', { nom: t('profil.nom') })}</span>
         <h1>{passed ? t('marche.franchie') : t('marche.aRefaire')}</h1>
-        <span class="muted">{t('marche.reussites', { n: run.firstTry, total: run.total })}</span>
+        <span class="score">{t('marche.reussites', { n: run.firstTry, total: run.total })}</span>
       </div>
     </div>
     <div class="frise" aria-hidden="true"></div>
@@ -235,8 +309,10 @@
     </p></div>
     <div class="spacer"></div>
     {#if !passed}<button class="btn secondary block" onclick={build}>{t('marche.refaire')}</button>{/if}
-    {#if flow && !isConj}<button class="btn block big" onclick={startConj}>{t('marche.continuerConj')}</button>
-    {:else}<button class="btn block big" onclick={quit}>{t('sessionJour.retourAccueil')}</button>{/if}
+    <!-- Les deux sorties sont toujours visibles (choix de Léo, 2026-12-22, option A) : avant, le retour à l'accueil
+         était REMPLACÉ par « Continuer : conjugaison » dans le fil d'Aujourd'hui, et le bilan n'avait aucune sortie. -->
+    {#if flow && !isConj}<button class="btn block big" onclick={startConj}>{t('marche.continuerConj')}</button>{/if}
+    <button class="btn block {flow && !isConj ? 'secondary' : 'big'}" onclick={quit}>{t('sessionJour.retourAccueil')}</button>
   </section>
 {:else if intro}
   <section class="session">
@@ -304,20 +380,26 @@
       {:else}
         <p lang="ro" class="sentence">{q.ro.split('___')[0]}<span class="hole">{(q.choices ? picked : typed) || '?'}</span>{q.ro.split('___')[1]}</p>
       {/if}
-      {#if q.retry}<span class="muted small">{t('marche.deuxiemeEssai')}</span>{/if}
     </div>
     <div class="spacer"></div>
     {#if verdict}
       <div class="feedback {title?.tone ?? verdict}" role="status" use:eclatVerdict={eclatPourTon(title?.tone ?? verdict)}>
         <span class="v-title" lang={title?.lang}>{title?.text ?? ''}</span>
-        {#if reste !== undefined}<PerteCoeur {reste} />{/if}
-        {#if verdict === 'faux' && given}<div class="pair"><span class="muted small">{t('marche.taReponse')}</span><span lang="ro" class="strike">{given.split('|').join(' · ')}</span></div>{/if}
-        <div class="pair"><span class="grow"><span class="muted small">{verdict === 'juste' ? t('marche.reponse') : t('marche.reponseAttendue')}</span><span lang="ro" class="bold">{q.solution ?? fill(q.ro, q.answer)}</span></span>
+        {#if verdict === 'faux' && given}<div class="pair"><span class="grow"><span class="muted small">{t('marche.taReponse')}</span><span lang="ro" class="strike">{donne}</span></span></div>{/if}
+        <div class="pair"><span class="grow"><span class="muted small">{verdict === 'juste' ? t('marche.reponse') : t('marche.reponseAttendue')}</span><span lang="ro" class="bold">{attendu}</span></span>
           {#if canSpeak()}<button class="listen" aria-label={t('commun.ecouter')} onclick={() => speakTarget(q!.speak)}><SonIcone size={22} /></button>{/if}
         </div>
         {#if verdict === 'presque'}<p class="small">{t('marche.presque')}</p>{/if}
         {#if verdict === 'faux'}<p class="small tip"><b>{t('marche.coupDePouce')}</b> · {q.why ?? tx(m.tip)}</p>{/if}
+        <!-- Le coup de pouce court reste : il suffit souvent. Le bouton ouvre la vraie explication (option E1). -->
+        <button class="explain-link" onclick={() => void openExplication()}>
+          {t('explication.bouton')}
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+        </button>
+        <div class="split" aria-hidden="true"></div>
         <button class="btn block big" onclick={next}>{t('commun.continuer')}</button>
+        <!-- La perte de cœur passe après la bonne réponse (revue UX/UI) : on ne lit plus la sanction avant l'enseignement. -->
+        {#if reste !== undefined}<PerteCoeur {reste} />{/if}
       </div>
     {:else}
       {#if q.kind === 'order'}
@@ -349,11 +431,30 @@
       </div>
     {/if}
   </section>
+  {#if defi && !ended}
+    <DefiEssais nombre={defi} onclose={() => { defi = 0; chrono.start() }} />
+  {/if}
+
   {#if cheer && !ended}
     <EncouragementPage reste={run.total - run.answered} onclose={endCheer} />
   {/if}
   {#if gate}
     <PlusDeCoeurs question={Math.min(run.answered + 1, run.total)} nom="marche" keep={false} onresume={() => (gate = false)} onquit={quit} />
+  {/if}
+  {#if explication && m}
+    <ExplicationSheet
+      titre={explicationTitre}
+      deep={m.deep}
+      idea={isConj ? fiche?.idee : lesson?.idea}
+      scene={isConj ? fiche?.scene : lesson?.scene}
+      steps={isConj ? fiche?.etapes : lesson?.steps}
+      recap={isConj ? fiche?.retenir : lesson?.body}
+      pitfall={isConj ? undefined : lesson?.pitfall}
+      examples={explicationExemples}
+      given={verdict === 'faux' ? donne : ''}
+      expected={attendu}
+      onclose={closeExplication}
+    />
   {/if}
 {/if}
 
@@ -374,6 +475,16 @@
   .top { display: flex; align-items: center; gap: 12px; padding-top: 16px; }
   .progress { flex: 1; height: 10px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
   .progress div { height: 100%; background: var(--ocre); transition: width .3s; }
+  /* Deuxième essai : un cran par question à reprendre, même grain que la jauge ci-dessus. */
+  .progress.seg { display: flex; gap: 4px; background: none; overflow: visible; }
+  .progress.seg.dense { gap: 3px; }
+  .progress.seg.dense .cran { border-radius: 4px; }
+  .cran { flex: 1; height: 10px; border-radius: 999px; background: var(--cran-avenir); transition: background .25s, box-shadow .25s; }
+  .cran.ok { background: var(--ocre); }
+  .cran.ko { background: var(--cran-manque); }
+  /* Creux cerclé : un remplissage ambré faisait compter le cran en cours comme déjà repris. */
+  .cran.cur { background: var(--surface-2); box-shadow: inset 0 0 0 2px var(--ocre); }
+  .phase { font-size: 12px; font-weight: 700; color: var(--ocre); flex: none; }
   .count { font-size: 13px; font-weight: 600; color: var(--text-2); font-variant-numeric: tabular-nums; min-width: 3ch; text-align: right; }
   /* Zone tactile 44 px ; la marge négative aligne l'icône sur la marge de 20 px de la page. */
   .icon { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; margin-right: -10px; }
@@ -383,6 +494,8 @@
   .ctx-kind { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .ctx-title { margin: 0; font-size: 15px; font-weight: 600; line-height: 1.3; text-wrap: balance; display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .ladder { display: flex; gap: 4px; }
+  /* Pendant le deuxième essai, l'échelle redescendrait à l'étape d'origine de la question : on l'estompe. */
+  .ladder.dim { opacity: .45; }
   /* Mots courts, une seule ligne ; toutes les pastilles ont 2 px de bordure pour garder la même hauteur. */
   .rung { flex: 1 1 0; min-width: 0; text-align: center; font-size: 12px; font-weight: 700; line-height: 1.2; white-space: nowrap; padding: 5px 2px; border-radius: 999px; box-sizing: border-box; border: 2px dashed var(--line); color: var(--text-2); }
   .rung.done { background: var(--ocre); color: #1c140c; border-color: var(--ocre); }
@@ -422,12 +535,24 @@
   .actions { display: flex; flex-direction: column; gap: 6px; }
   .combo:empty { display: none; }
   .dunno { background: none; border: 0; color: var(--text-2); font-size: 14px; min-height: 40px; cursor: pointer; text-decoration: underline; }
-  .pair { display: flex; align-items: center; gap: 10px; }
+  .pair { display: flex; align-items: center; gap: 10px; min-width: 0; }
   .strike { text-decoration: line-through; }
   .tip { margin: 0; }
   .listen { width: 44px; height: 44px; border-radius: 999px; background: var(--surface-2); border: 0; cursor: pointer; }
   .end-head { display: flex; gap: 14px; align-items: center; padding-top: 24px; }
   .end-title { display: flex; flex-direction: column; gap: 2px; }
+  /* Bouton « Comprendre pourquoi » : encadré, et séparé de Continuer pour qu'on ne le rate pas du pouce. */
+  .explain-link {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%;
+    margin-top: 12px; padding: 13px 14px; border-radius: 14px; cursor: pointer;
+    color: var(--v-tx, var(--text));
+    background: color-mix(in srgb, currentColor 9%, transparent);
+    border: 2px solid color-mix(in srgb, currentColor 75%, transparent);
+    font-family: var(--font-title); font-size: 15px; font-weight: 700;
+  }
+  .split { height: 1px; background: color-mix(in srgb, var(--v-tx, var(--text)) 22%, transparent); margin: 14px -4px 2px; }
+  /* Le score du premier coup passe devant l'XP (revue UX/UI du 2026-12-22) : c'est le seul chiffre qui parle d'apprentissage. */
+  .score { font-size: 15px; font-weight: 700; color: var(--text); }
   .small { font-size: 13px; }
   .center { text-align: center; }
   .bold { font-weight: 700; }

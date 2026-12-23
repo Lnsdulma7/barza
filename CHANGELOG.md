@@ -1,5 +1,33 @@
 # Changelog
 
+## 0.160.0
+
+Barza lance le défi quand les deuxièmes essais commencent.
+
+- À partir de 2 exercices à reprendre, une page pleine annonce la reprise : Barza, le nombre en ocre, la rangée de crans de la jauge qui suit, et « On y va ». Elle se ferme en touchant l'écran (option D1 validée par Léo)
+- Elle prend la place de l'encouragement des trois quarts dans la même marche : deux pages pleines à une minute d'intervalle se gêneraient
+- Revue UX/UI : les crans de la page suivent la même grammaire que la jauge (le premier en cours, les autres à venir) ; couleurs figées comme sur la page d'encouragement, car un fond sombre en dur avec des couleurs de thème devient illisible en thème clair ; ton et son revus, la page arrive juste après une série d'erreurs
+
+## 0.159.0
+
+Le deuxième essai se voit enfin : la jauge se découpe en un cran par question à reprendre.
+
+- Pendant la phase de reprise, la barre de progression devient une rangée de crans, un par question à refaire (demande de Léo). Même hauteur, même rayon, même ocre que la barre normale
+- Quatre états lisibles sans couleur seule : repris (plein), en cours (creux cerclé), manqué (sourd), à venir (vide). Variables de thème dédiées, car un mélange unique s'inversait en thème clair
+- Le compteur chiffré disparaît pendant la reprise, remplacé par « Deuxième essai » : un « 0/3 » après « 8/10 » se lisait comme une régression (revue UX/UI)
+- L'échelle Voir / Aidé / Seul s'estompe pendant la reprise, au lieu de redescendre à l'étape d'origine de la question
+
+## 0.158.0
+
+- « Comprendre pourquoi » arrive aussi dans les exercices de grammaire d'Apprendre. Le lien « Revoir la règle », qui faisait quitter la session, est remplacé par la feuille : la leçon s'ouvre par-dessus et l'exercice reste derrière.
+
+## 0.157.0
+
+- « Comprendre pourquoi » couvre maintenant la conjugaison : les 33 marches de temps ont leur explication approfondie.
+- Relecture indépendante : 10 erreurs de fond corrigées (place des pronoms au passé composé, déclencheur de l'alternance consonantique, personnes du subjonctif, plus-que-parfait des participes en -s, impératif, imparfait des verbes en -î, exceptions de a fi).
+- Le coup de pouce du plus-que-parfait donnait des formes non standard (făcusei) : corrigé en făcuseși, făcuserăm, făcuserăți.
+- Feuille d'explication : filet de séparation visible, contour du bouton au contraste requis, un seul style de titres, poignée qui ferme vraiment au glissé, focus déplacé à l'ouverture.
+
 ## 0.156.0 — 2026-12-23
 
 Coches carrées animées dans toute l'app et rythme en minutes (planche parcours4).

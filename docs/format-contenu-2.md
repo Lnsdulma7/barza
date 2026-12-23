@@ -9,7 +9,7 @@ Référence du format des fichiers de `content/`. Il rend le contenu capable d'a
 1. **En-tête** : chaque pack porte `formatVersion: 2`, `lang` (langue apprise, `"ro"` aujourd'hui) et `sources` (langues de traduction fournies, `["fr"]` aujourd'hui). Les autres fichiers (CECR, glossaire, fiches de temps, voyage, quête, scènes, histoires, test de niveau, calendrier, marches) portent `formatVersion: 2` et `sources`.
 2. **Clés de langue** : `ro`, `en`, `fr`, `es`, `de`, `it`, `ru`. Un objet qui porte un texte en plusieurs langues les utilise comme clés, à côté de ses autres champs (`{ "who": "andrei", "ro": "…", "fr": "…" }`). Aucun autre champ ne porte ce nom.
 3. **Chaîne simple** = texte dans la langue apprise (`prompt`, `options`, `accept`, `forms`, `inf`, titres roumains de scènes ou d'histoires) ou note interne (`review.note`, changelog).
-4. **Explications** (titres, consignes, leçons, pas à pas, pièges, notes de scène, remarques, `literal`, notes de variante, bulles et coups de pouce des marches, présentations du voyage) : un objet par langue, `{ "fr": "…" }`, une clé par langue de `sources`. Type `Localized` dans `src/engine/langs.ts`.
+4. **Explications** (titres, consignes, leçons, pas à pas, pièges, notes de scène, remarques, `literal`, notes de variante, bulles, coups de pouce et explications approfondies `deep` des marches, présentations du voyage) : un objet par langue, `{ "fr": "…" }`, une clé par langue de `sources`. Type `Localized` dans `src/engine/langs.ts`.
 5. **Paires de traduction** (`ro`/`fr` d'une réplique, d'un exemple, d'un exercice) : champs frères, inchangés.
 6. **Niveaux** : A1, A2, B1, B1+, B2, B2+, C1, C2.
 7. **Variante régionale** : `region: { code: "md", note: { "fr": "…" } }` (l'ancien `md`).
@@ -33,6 +33,14 @@ Toujours passer par `tx(texte)` (`src/engine/langs.ts`) : langue d'interface (`g
 | CECR, glossaire, fiches de temps, voyage, quête, scènes, histoires, test de niveau, calendrier, marches | `src/engine/content-convert-ref.ts` | `scripts/convert-ref-v2.ts` |
 
 Schéma des packs : `content/schema/pack-2.schema.json` (le format 1 reste dans `pack-1.schema.json`). Les packs déjà installés sur l'appareil sont remplacés quand `formatVersion` diffère (`src/db/reviews.ts`, `src/db/fetes-data.ts`).
+
+## Explication approfondie d'une notion (`deep`)
+
+La feuille « Comprendre pourquoi » d'un exercice n'a pas de contenu à elle : elle est **attachée à la notion, jamais à l'exercice** (66 marches au lieu d'environ 530 exercices, et autant de paires de langues en moins à écrire).
+
+- `deep` (`Localized`, facultatif) sur une marche de `content/marches/*.json` : le « Pourquoi ici », deux ou trois phrases qui partent de la langue de départ et expliquent la notion au regard de ce que la marche demande.
+- Le reste de la feuille est repris tel quel de la notion : leçon de grammaire du pack (`idea`, `scene`, `steps`, `body`, `pitfall`, `examples`) pour une marche de grammaire, fiche du temps (`idee`, `scene`, `etapes`, `retenir`, `exemples`) pour une marche de conjugaison. Rien n'est dupliqué.
+- Sans `deep`, la feuille s'ouvre quand même, avec la notion seule : une langue peut donc démarrer sans ce champ et le recevoir plus tard.
 
 ## Reste à décider
 
