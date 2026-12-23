@@ -7,6 +7,9 @@ Coches carrées animées dans toute l'app et rythme en minutes (planche parcours
 - **Case carrée en relief** (`.sq`, `app.css`) : grise au repos, elle s'enfonce au toucher puis passe au vert avec un trait qui se dessine ; la carte (`.sq-row`) se teinte. Posée sur les objectifs CECR, le quiz à préparer, les temps de conjugaison et les interrupteurs des Réglages (le rouge reste réservé au bouton principal). Animations coupées en mode « animations réduites »
 - **Minutes par jour** : feuille des Réglages refaite (5, 10, 15 ou 30 min, sans noms de rythme) à la place de l'objectif en XP ; s'applique dès demain. Le cran 20 min n'est plus proposé mais reste valide pour un réglage déjà enregistré (jamais de série recalculée)
 - Composant partagé `MinutesChoices` (réutilisé par le parcours d'entrée)
+
+## 0.154.0 — 2026-12-23
+
 Le foulard anglais de Barza sur les pages plein écran.
 
 - En anglais, Barza garde son foulard blanc à croix rouge à l'ouverture, au dégel, aux fêtes, à l'achat, sur les pages Cap et Revanche et sur les médailles (adresse unique `cigogneUrl`)
