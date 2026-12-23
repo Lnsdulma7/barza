@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.191.0 — 2026-12-23
+
+Histoires anglaises (Lire & parler).
+
+- 6 histoires A1-A2 (`histoires-en-1.json`) : nouvel ami, déjeuner chez Nan Peggy, boulangerie, train pour Sherwood, perdu en ville, projets de week-end ; mots touchables reliés aux packs anglais, 4 questions chacune
+- L'onglet Lire & parler propose les histoires en anglais (la conversation « Chez Bunica » reste en roumain) ; `lang` des textes suit la langue apprise ; alliés anglais acceptés
+- Relecture indépendante (non native) : 8 corrections appliquées
+- Test `tests/histoires-en.test.ts`
+
 ## 0.190.0 — 2026-12-23
 
 Barza encourage : plus de bruitages (demande de Léo).

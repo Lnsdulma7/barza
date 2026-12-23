@@ -57,7 +57,7 @@ export const STORY_XP = 10
 /** Lei à la première fin : 2 par bonne réponse. */
 export const STORY_LEI_PER_GOOD = 2
 
-const ALLIES: string[] = ['bunica', 'nanas', 'cumatra', 'andrei', 'nicu', 'lilia']
+const ALLIES: string[] = ['bunica', 'nanas', 'cumatra', 'andrei', 'nicu', 'lilia', 'peggy', 'olly', 'rosie', 'dev', 'morwenna', 'hamish']
 
 export const wordKey = (t: string) => t.toLowerCase()
 

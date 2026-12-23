@@ -1,13 +1,26 @@
 // Histoires graduées (v0.16) côté base locale : progression (profil), réponses aux questions (attempts → XP),
 // lei de première lecture (xpLog), et ajout des mots touchés aux révisions (cartes « picked »).
 import histoiresB1 from '../../content/histoires/histoires-b1-1.json'
+import histoiresEn1 from '../../content/histoires/histoires-en-1.json'
+import { BOOT_TARGET_LANG, type LangCode } from '../engine/langs'
 import { addableRefs, questionExercise, storyLei, type ShadowProgress, type StoriesFile, type Story, type StoryProgress } from '../engine/histoires'
 import { cardId, isNew, newCard } from '../engine/srs'
 import { dayKey } from '../engine/xp'
 import { db, DEFAULT_PROFILE, type BarzaDB, type Recording } from './db'
 
-/** Histoires dans l'ordre de lecture conseillé. */
-export const STORIES: Story[] = [histoiresB1].flatMap((f) => (f as unknown as StoriesFile).stories)
+/** Texte appris d'un bloc : sous `text` (format neutre) ou `ro` (roumain), lu comme `ro`. */
+function storiesOf(files: unknown[]): Story[] {
+  return (files as { stories: { blocks: Record<string, unknown>[] }[] }[]).flatMap((f) =>
+    f.stories.map((s) => ({ ...s, blocks: s.blocks.map((b) => ({ ...b, ro: (b.ro ?? b.text) as string })) })),
+  ) as unknown as Story[]
+}
+
+export const STORIES_RO = storiesOf([histoiresB1])
+export const STORIES_EN = storiesOf([histoiresEn1])
+export const storiesOfLang = (lang: LangCode): Story[] => (lang === 'en' ? STORIES_EN : lang === 'ro' ? STORIES_RO : [])
+
+/** Histoires du monde actif, dans l'ordre de lecture conseillé. */
+export const STORIES: Story[] = storiesOfLang(BOOT_TARGET_LANG)
 export const storyById = (id: string) => STORIES.find((s) => s.id === id)
 
 export async function loadStoriesProgress(base: BarzaDB = db): Promise<Record<string, StoryProgress>> {
