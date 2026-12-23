@@ -14,7 +14,7 @@
   import { Pellicule } from './film/pellicule'
   import { borne, doux, FPS, pop } from './film/temps'
   import { reducedMotion } from './fx/confetti'
-  import { feedback } from './sfx'
+  import { feedback, motifCoupable } from './sfx'
 
   /** `reste` : questions restantes (étiquette) ; absent = « Presque au bout ». */
   let { reste, onclose }: { reste?: number; onclose: () => void } = $props()
@@ -23,6 +23,13 @@
   /** Côté de l'image et distance entre son milieu et le sol, en unités du modèle (caméra de anim.py). */
   const COTE = 7
   const SOL = 2.517
+  /** Images décodées d'avance, et gardées en mémoire (la plus longue boucle en compte 18). */
+  const AVANCE = 8
+  const GARDEES = 30
+  /** Attente maximale des images : au-delà, l'ancienne cigogne tient la bulle. */
+  const ATTENTE_MAX = 2500
+  /** Temps que met la plume à se poser, après le départ de Barza. */
+  const REPOS = 2.5
 
   const texte = t('encouragement.bulle')
   const deroule = derouler(SEGMENTS, texte)
@@ -32,6 +39,7 @@
   let horloge = $state<number | null>(null)
   /** Images illisibles : l'ancienne cigogne tient la bulle, immobile. */
   let secours = $state(false)
+  let page = $state<HTMLDivElement>()
   let toile = $state<HTMLCanvasElement>()
   let largeur = $state(390)
   let unite = $state(60)
@@ -39,24 +47,25 @@
 
   let immobile = $derived(fixe || secours)
   let instant = $derived(horloge ?? 0)
-  let demi = $derived(largeur / 2 / unite)
+  let demi = $derived(largeur / 2 / Math.max(1, unite))
   let x = $derived(immobile ? 0 : positionA(deroule, instant, demi))
   /** Il s'étire quand il file. */
   let etire = $derived(immobile ? 0 : doux((instant - deroule.depart) / 0.2))
   let styleBulle = $derived.by(() => {
     if (immobile) return ''
     const ouverte = instant - deroule.bulle
-    const reste = 1 - doux((instant - deroule.bond) / 0.12)
-    return `opacity: ${borne(ouverte / 0.08) * reste}; transform: scale(${(0.6 + 0.4 * pop(ouverte / 0.24)) * (0.9 + 0.1 * reste)})`
+    const presence = 1 - doux((instant - deroule.bond) / 0.12)
+    const taille = (0.6 + 0.4 * pop(ouverte / 0.24)) * (0.9 + 0.1 * presence)
+    return `opacity: ${borne(ouverte / 0.08) * presence}; transform: scale(${taille})`
   })
 
-  const imageEn = (t: number) => (fixe ? imageFixe(SEGMENTS) : imageA(SEGMENTS, deroule, t))
+  const imageEn = (x: number) => (fixe ? imageFixe(SEGMENTS) : imageA(SEGMENTS, deroule, x))
 
   let dessinee = -1
-  function dessiner(t: number) {
+  function dessiner(x: number) {
     if (!pellicule || !toile) return
-    for (let k = 0; k <= 8; k++) pellicule.prevoir(imageEn(t + k / FPS))
-    const numero = imageEn(t)
+    for (let k = 0; k <= AVANCE; k++) pellicule.prevoir(imageEn(x + k / FPS))
+    const numero = imageEn(x)
     const image = pellicule.image(numero)
     if (!image || numero === dessinee) return
     const ctx = toile.getContext('2d')
@@ -67,66 +76,92 @@
   }
 
   onMount(() => {
+    page?.focus()
     let trame = 0
-    let demontee = false
+    let fermee = false
+    let limite: ReturnType<typeof setTimeout> | undefined
+    /** Fait taire les bruitages encore programmés quand on quitte la page. */
+    const taire: (() => void)[] = []
+
+    async function bruiter(son: 'culbute' | 'detale') {
+      const couper = await motifCoupable(son)
+      if (fermee) couper()
+      else taire.push(couper)
+    }
     /** Les sons, chacun joué une fois quand l'horloge passe son instant. */
     const sons = fixe
-      ? [{ a: 0, son: 'encouragement' as const }]
-      : [{ a: 0, son: 'culbute' as const }, { a: deroule.bulle - 0.05, son: 'encouragement' as const }, { a: deroule.course, son: 'detale' as const }]
+      ? [{ a: 0, jouer: () => feedback('encouragement') }]
+      : [
+          { a: 0, jouer: () => bruiter('culbute') },
+          { a: deroule.bulle - 0.05, jouer: () => feedback('encouragement') },
+          { a: deroule.course, jouer: () => bruiter('detale') },
+        ]
 
-    function sonner(t: number) {
-      while (sons.length && t >= sons[0].a) void feedback(sons.shift()!.son)
+    async function preparer() {
+      const film = new Pellicule(await chargerImages(), GARDEES)
+      await film.preparer(imageEn(0))
+      // Trop tard : la page est fermée, ou l'ancienne cigogne a pris le relais.
+      if (fermee || secours) film.fermer()
+      else pellicule = film
     }
 
     async function lancer() {
-      pellicule = new Pellicule(await chargerImages())
-      await pellicule.preparer(imageEn(0))
-      if (demontee) return pellicule.fermer()
-      horloge = 0
+      const abandon = new Promise<never>((_, refuser) => {
+        limite = setTimeout(() => refuser(new Error('Images trop longues à venir')), ATTENTE_MAX)
+      })
+      await Promise.race([preparer(), abandon])
+      clearTimeout(limite)
+      if (fermee) return
       let avant = performance.now()
+      horloge = 0
       const tic = (maintenant: number) => {
         // Pas plus de 0,1 s à la fois : au retour d'une autre appli, la scène reprend où elle en était.
-        const t = (horloge ?? 0) + Math.min(0.1, (maintenant - avant) / 1000)
+        const x = (horloge ?? 0) + Math.min(0.1, (maintenant - avant) / 1000)
         avant = maintenant
-        horloge = t
-        sonner(t)
-        dessiner(t)
+        horloge = x
+        while (sons.length && x >= sons[0].a) void sons.shift()!.jouer()
+        dessiner(x)
         // Une fois la plume posée, plus rien ne bouge : on laisse le téléphone se reposer.
-        const fin = fixe ? dessinee >= 0 : t > deroule.depart + 2.5
-        if (!fin) trame = requestAnimationFrame(tic)
+        const finie = fixe ? dessinee >= 0 : x > deroule.depart + REPOS
+        if (!finie) trame = requestAnimationFrame(tic)
       }
       trame = requestAnimationFrame(tic)
     }
     lancer().catch((err) => {
-      if (demontee) return
+      if (fermee) return
       console.error('Encouragement : images indisponibles', err)
       secours = true
       void feedback('encouragement')
     })
 
     return () => {
-      demontee = true
+      fermee = true
+      clearTimeout(limite)
       cancelAnimationFrame(trame)
+      taire.forEach((couper) => couper())
       pellicule?.fermer()
     }
   })
 
   function onKey(e: KeyboardEvent) {
-    if (e.key === 'Escape' || e.key === 'Enter') { e.preventDefault(); onclose() }
+    // Touche restée enfoncée depuis la réponse : elle ne doit pas fermer la page à peine ouverte.
+    if (e.repeat || (e.key !== 'Escape' && e.key !== 'Enter')) return
+    e.preventDefault()
+    onclose()
   }
 </script>
 
 <svelte:window onkeydown={onKey} />
 
 <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
-<div class="ov" class:immobile role="dialog" aria-modal="true" aria-labelledby="enc-reste" aria-describedby="enc-bulle" tabindex="-1" onclick={onclose} bind:clientWidth={largeur}>
+<div class="ov" class:immobile role="dialog" aria-modal="true" aria-labelledby="enc-reste" aria-describedby="enc-bulle" tabindex="-1" onclick={onclose} bind:this={page} bind:clientWidth={largeur}>
   <span class="tag" id="enc-reste">{encouragementTag(reste)}</span>
 
   <div class="regle" bind:clientWidth={unite} aria-hidden="true"></div>
   <div class="scene" class:cachee={horloge === null && !secours}>
     {#if !immobile}<svg class="fx" viewBox="-0.5 -0.5 1 1" aria-hidden="true">{@html poussiere(deroule, instant, demi)}</svg>{/if}
     {#if secours}
-      <div class="secours"><Cigogne humeur="hourra" taille={230} /></div>
+      <div class="secours"><Cigogne humeur="hourra" taille={Math.min(230, unite * 4.4)} /></div>
     {:else}
       <canvas bind:this={toile} width={TAILLE_IMAGE} height={TAILLE_IMAGE} style:--cote={COTE} style:--sol={SOL}
         style:transform="translateX({x * unite}px) skewX({-7 * etire}deg) scaleX({1 + 0.1 * etire})"></canvas>
@@ -142,7 +177,7 @@
 <style>
   /* Fond blanc dans tous les thèmes (demande de Léo) : les couleurs de la scène sont fixes, comme celles de ses images. */
   .ov {
-    position: fixed; inset: 0; z-index: 45; overflow: hidden; container-type: size; background: #fff; color: #2a1d16; text-align: center;
+    position: fixed; inset: 0; z-index: 45; overflow: hidden; container-type: size; background: #fff; color: #2a1d16; text-align: center; outline: none;
     cursor: pointer; animation: fade .25s ease-out both; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent;
     /* --u : une unité du modèle ; --y : hauteur du sol à l'écran. */
   }

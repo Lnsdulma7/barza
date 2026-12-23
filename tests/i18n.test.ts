@@ -19,7 +19,6 @@ import { CONJ_BOSS_TEMPS } from '../src/engine/conj-boss'
 import { DEFI } from '../src/engine/suggestions'
 import { encouragementTag } from '../src/engine/encouragement'
 import { DUEL_TEXT } from '../src/engine/fantome'
-
 import { reminderContent } from '../src/engine/reminders'
 import { annonceAchat } from '../src/engine/achat'
 import { BULLES, CADRES, CONFETTIS, CRIS_BOUTIQUE, TENUES, THEME_VARA } from '../src/ui/cosmetiques'

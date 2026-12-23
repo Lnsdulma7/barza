@@ -166,8 +166,9 @@ export const VIBRATIONS: Record<SfxEvent, number | number[]> = {
   paire: 30,
   vulpita: [25, 40, 25, 40, 70],
   encouragement: [20, 30, 20, 30, 20, 90, 40, 40, 120],
-  culbute: [30, 260, 40, 200, 70],
-  detale: [12, 50, 12, 50, 12, 50, 12],
+  // Bruitages coupés si on ferme la page : pas de vibration, on ne pourrait pas l'arrêter avec eux.
+  culbute: 0,
+  detale: 0,
 }
 
 /** Vibrations sans son (v0.16.3) : cœur perdu (remplace celle de l'erreur, en plus lourd), boss touché,

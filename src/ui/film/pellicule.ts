@@ -17,7 +17,7 @@ export async function chargerPaquet(url: string, tailles: readonly number[], sig
   return decouper(await reponse.arrayBuffer(), tailles)
 }
 
-/** Nombre d'images décodées gardées en mémoire (environ 2 Mo chacune). */
+/** Nombre d'images décodées gardées en mémoire, sauf demande contraire (environ 2 Mo chacune). */
 const GARDEES = 60
 
 /** Décode les images un peu avant leur passage et libère les plus anciennes. */
@@ -26,7 +26,7 @@ export class Pellicule {
   private enCours = new Map<number, Promise<void>>()
   private ferme = false
 
-  constructor(private blobs: Blob[]) {}
+  constructor(private blobs: Blob[], private gardees = GARDEES) {}
 
   /** Décode d'avance ; une image illisible est retentée au passage suivant, Barza garde sa pose en attendant. */
   prevoir(i: number): void {
@@ -69,7 +69,7 @@ export class Pellicule {
 
   private liberer() {
     for (const [i, image] of this.pretes) {
-      if (this.pretes.size <= GARDEES) return
+      if (this.pretes.size <= this.gardees) return
       this.pretes.delete(i)
       image.close()
     }

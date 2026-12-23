@@ -463,7 +463,7 @@
   }
 
   function onKey(e: KeyboardEvent) {
-    if (confirmExit || finished || loading) return
+    if (cheer || confirmExit || finished || loading) return
     if (e.key === 'Escape') { confirmExit = true; return }
     if (e.key !== 'Enter') return
     e.preventDefault()

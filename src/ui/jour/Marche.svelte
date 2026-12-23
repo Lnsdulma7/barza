@@ -208,7 +208,7 @@
   function onKey(e: KeyboardEvent) {
     // La feuille d'explication a la main sur le clavier : sinon Échap ouvrirait « Quitter cette marche ? »
     // et Entrée passerait à la question suivante derrière la feuille.
-    if (explication || confirmExit || loading || ended) return
+    if (explication || cheer || confirmExit || loading || ended) return
     if (e.key === 'Enter') {
       e.preventDefault()
       if (intro) intro = false

@@ -296,7 +296,7 @@
   }
 
   function onKey(e: KeyboardEvent) {
-    if (confirmExit || finished || loading) return
+    if (cheer || confirmExit || finished || loading) return
     if (e.key === 'Enter') {
       e.preventDefault()
       if (verdict) next()

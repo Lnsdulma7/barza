@@ -47,17 +47,24 @@ function nuage({ t: debut, x, sens, force }: Nuage, rang: number, t: number): st
   return `<g opacity="${(1 - doux((k - 0.45) / 0.55)).toFixed(3)}">${boules.join('')}</g>`
 }
 
+/** Nuages soulevés quand il file : position, sens, force. */
+const NUAGES_DU_DEPART = [[-0.5, -1, 1.25], [-0.1, -1, 0.95], [0.4, -0.5, 1.1], [1.1, -0.4, 0.8], [2, -0.3, 0.6]]
+
 /** Tous les nuages de la scène : à chaque contact en roulant, à l'atterrissage, sous ses pattes, et au départ. */
 function nuages(d: Deroule, demi: number): Nuage[] {
-  const pieds = Array.from({ length: 6 }, (_, i) => ({ t: d.course + 0.03 + i * 0.07, x: positionA(d, d.course + i * 0.07, demi) - 0.3 - 0.12 * (i % 3), sens: -1, force: 0.6 + 0.13 * (i % 3) + i * 0.04 }))
-  return [
-    ...CONTACTS.flatMap((t) => [-1, 1].map((sens) => ({ t, x: positionA(d, t, demi) + sens * 0.6, sens, force: 0.7 }))),
+  const enRoulant = CONTACTS.flatMap((t) => [-1, 1].map((sens) => ({ t, x: positionA(d, t, demi) + sens * 0.6, sens, force: 0.7 })))
+  const atterrissage = [
     { t: d.pose, x: -0.7, sens: -1, force: 0.95 },
-    { t: d.pose + 0.03, x: -0.4, sens: -1, force: 0.6 },
     { t: d.pose + 0.02, x: 1, sens: 1, force: 0.65 },
-    ...pieds,
-    ...[[-0.5, -1, 1.25], [-0.1, -1, 0.95], [0.4, -0.5, 1.1], [1.1, -0.4, 0.8], [2, -0.3, 0.6]].map(([x, sens, force], i) => ({ t: d.depart + 0.05 + i * 0.045, x, sens, force })),
+    { t: d.pose + 0.03, x: -0.4, sens: -1, force: 0.6 },
   ]
+  // Un petit nuage par appui, derrière lui, de plus en plus gros.
+  const surPlace = Array.from({ length: 6 }, (_, i) => {
+    const t = d.course + i * 0.07
+    return { t: t + 0.03, x: positionA(d, t, demi) - 0.3 - 0.12 * (i % 3), sens: -1, force: 0.6 + 0.13 * (i % 3) + 0.04 * i }
+  })
+  const depart = NUAGES_DU_DEPART.map(([x, sens, force], i) => ({ t: d.depart + 0.05 + i * 0.045, x, sens, force }))
+  return [...enRoulant, ...atterrissage, ...surPlace, ...depart]
 }
 
 /** Traits de vitesse dans son sillage : hauteur, longueur, retard. */
