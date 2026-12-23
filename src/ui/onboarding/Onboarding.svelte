@@ -46,9 +46,12 @@
   let minutes = $state<Minutes>(DEFAULT_MINUTES)
   /** Le « Refaire le test » du Profil attend d'avoir relu le niveau ressenti et les raisons déjà enregistrés. */
   let pret = $state(!testOnly)
+  /** Y a-t-il déjà de la progression ? Alors le rythme choisi ne change rien au jour en cours (il s'applique dès demain). */
+  let dejaProgresse = $state(false)
 
   onMount(async () => {
     const [profile, progress] = await Promise.all([db.profile.get('me'), hasProgress()])
+    dejaProgresse = progress
     if (progress && profile) minutes = minutesFor({ ...DEFAULT_PROFILE, ...profile }, dayKey(new Date()))
     if (profile?.ressenti) ressenti = profile.ressenti
     if (profile?.raisons) raisons = profile.raisons
@@ -62,7 +65,7 @@
   }
   function retour() {
     window.scrollTo(0, 0)
-    if (index <= 0) void passer()
+    if (index <= 0) void terminer()
     else etape = ORDER[index - 1]
   }
 
@@ -75,7 +78,7 @@
     suite()
   }
   async function validerRythme() {
-    await saveDailyMinutes(minutes, { immediate: !testOnly })
+    await saveDailyMinutes(minutes, { immediate: !testOnly && !dejaProgresse })
     chosenTarget === 'ro' ? suite() : void terminer()
   }
 
@@ -86,11 +89,7 @@
     etape = 'resultat'
   }
 
-  /** « Passer » : le parcours ne s'affichera plus ; le rythme et le niveau gardent leurs valeurs par défaut. */
-  async function passer() {
-    if (!testOnly) await finishOnboarding()
-    close()
-  }
+  /** Fin du parcours, terminé ou passé (✕ de la première étape) : il ne s'affichera plus, la langue choisie s'applique. */
   async function terminer() {
     if (testOnly) return close()
     await finishOnboarding()

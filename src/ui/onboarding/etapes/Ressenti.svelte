@@ -27,7 +27,7 @@
 
 <style>
   .rs { display: flex; flex-direction: column; gap: 8px; }
-  .rs-ligne { display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 6px 14px; background: var(--surface); border: 2px solid var(--line); border-radius: 16px; font-size: 15px; font-weight: 700; cursor: pointer; transition: border-color .25s, background-color .25s; }
+  .rs-ligne { position: relative; display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 6px 14px; background: var(--surface); border: 2px solid var(--line); border-radius: 16px; font-size: 15px; font-weight: 700; cursor: pointer; transition: border-color .25s, background-color .25s; }
   .rs-ligne input { position: absolute; opacity: 0; pointer-events: none; }
   .rs-ligne.sel { border-color: var(--sq-line-on); background: var(--sq-card-on); }
   .rs-ligne:has(input:focus-visible) { outline: 3px solid var(--ocre); outline-offset: 2px; }
