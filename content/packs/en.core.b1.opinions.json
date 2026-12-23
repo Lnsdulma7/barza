@@ -1,0 +1,1262 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.b1.opinions",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Donner son avis"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:opinions",
+      "gram:first-conditional"
+    ],
+    "reviewedAt": "2026-12-22",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-22",
+        "note": "Création : 40 mots et 10 expressions pour donner son avis et discuter, 1 leçon (premier conditionnel) et 6 exercices. En attente de la relecture indépendante."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-22",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (anglais américain, glosses, exemples, réponses acceptées). À valider par Léo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.opinion",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "opinion",
+      "fr": "opinion, avis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "In my opinion, it's a good idea.",
+          "fr": "À mon avis, c'est une bonne idée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.believe",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "believe",
+      "fr": "croire, penser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I believe he is right.",
+          "fr": "Je crois qu'il a raison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.agree",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "agree",
+      "fr": "être d'accord",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I agree with you.",
+          "fr": "Je suis d'accord avec toi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.disagree",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "disagree",
+      "fr": "ne pas être d'accord",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I disagree with that idea.",
+          "fr": "Je ne suis pas d'accord avec cette idée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.argue",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "argue",
+      "fr": "se disputer ; soutenir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "They argue about money.",
+          "fr": "Ils se disputent à propos d'argent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.suggest",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "suggest",
+      "fr": "suggérer, proposer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I suggest we leave early.",
+          "fr": "Je propose que nous partions tôt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.recommend",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "recommend",
+      "fr": "recommander",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I recommend this restaurant.",
+          "fr": "Je recommande ce restaurant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.expect",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "expect",
+      "fr": "s'attendre à",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I expect it to be difficult.",
+          "fr": "Je m'attends à ce que ce soit difficile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.prefer",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "prefer",
+      "fr": "préférer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "preferred"
+      },
+      "examples": [
+        {
+          "text": "I prefer tea to coffee.",
+          "fr": "Je préfère le thé au café."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.decide",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "decide",
+      "fr": "décider",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "We decided to stay home.",
+          "fr": "Nous avons décidé de rester à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.choose",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "choose",
+      "fr": "choisir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "chose"
+      },
+      "examples": [
+        {
+          "text": "It's hard to choose a gift.",
+          "fr": "C'est difficile de choisir un cadeau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.compare",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "compare",
+      "fr": "comparer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Let's compare the two phones.",
+          "fr": "Comparons les deux téléphones."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.explain",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "explain",
+      "fr": "expliquer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Can you explain the rule?",
+          "fr": "Peux-tu expliquer la règle ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.complain",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "complain",
+      "fr": "se plaindre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Customers complain about the noise.",
+          "fr": "Les clients se plaignent du bruit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.mention",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "mention",
+      "fr": "mentionner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "She mentioned a new project.",
+          "fr": "Elle a mentionné un nouveau projet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.discuss",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "discuss",
+      "fr": "discuter de",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "We discussed the problem for an hour.",
+          "fr": "Nous avons discuté du problème pendant une heure."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.argument",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "argument",
+      "fr": "dispute ; argument",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "They had an argument last night.",
+          "fr": "Ils ont eu une dispute hier soir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.reason",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "reason",
+      "fr": "raison",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "What's the reason for the delay?",
+          "fr": "Quelle est la raison du retard ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.advantage",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "advantage",
+      "fr": "avantage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "One advantage is the price.",
+          "fr": "Un avantage, c'est le prix."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.disadvantage",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "disadvantage",
+      "fr": "inconvénient",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The main disadvantage is the distance.",
+          "fr": "Le principal inconvénient, c'est la distance."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.problem",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "problem",
+      "fr": "problème",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We have a small problem.",
+          "fr": "Nous avons un petit problème."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.solution",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "solution",
+      "fr": "solution",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I think I found a solution.",
+          "fr": "Je crois que j'ai trouvé une solution."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.choice",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "choice",
+      "fr": "choix",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "You have two choices.",
+          "fr": "Tu as deux choix."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.plan",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "plan",
+      "fr": "projet, plan",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "What's your plan for the weekend?",
+          "fr": "Quel est ton projet pour le week-end ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.difference",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "difference",
+      "fr": "différence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "What's the difference between them?",
+          "fr": "Quelle est la différence entre les deux ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.important",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "important",
+      "fr": "important",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "It's important to sleep well.",
+          "fr": "Il est important de bien dormir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.necessary",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "necessary",
+      "fr": "nécessaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Is it necessary to book a table?",
+          "fr": "Est-il nécessaire de réserver une table ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.possible",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "possible",
+      "fr": "possible",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Is it possible to pay by card?",
+          "fr": "Est-il possible de payer par carte ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.difficult",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "difficult",
+      "fr": "difficile",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The test was difficult.",
+          "fr": "L'examen était difficile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.useful",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "useful",
+      "fr": "utile",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "This app is very useful.",
+          "fr": "Cette application est très utile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.sure",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "sure",
+      "fr": "sûr (de soi), certain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Are you sure about that?",
+          "fr": "Es-tu sûr de ça ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.probably",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "probably",
+      "fr": "probablement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "It will probably rain tomorrow.",
+          "fr": "Il va probablement pleuvoir demain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.maybe",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "maybe",
+      "fr": "peut-être",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Maybe we can meet on Friday.",
+          "fr": "On peut peut-être se voir vendredi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.actually",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "actually",
+      "fr": "en fait",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Actually, I prefer the blue one.",
+          "fr": "En fait, je préfère le bleu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.however",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "however",
+      "fr": "cependant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "I like it. However, it's too expensive.",
+          "fr": "Je l'aime bien. Cependant, c'est trop cher."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.although",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "although",
+      "fr": "bien que, même si",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Although it was late, we kept talking.",
+          "fr": "Même s'il était tard, nous avons continué à parler."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.instead",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "instead",
+      "fr": "à la place, plutôt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Let's walk instead.",
+          "fr": "Marchons plutôt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.especially",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "especially",
+      "fr": "surtout",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "I love fruit, especially apples.",
+          "fr": "J'adore les fruits, surtout les pommes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.fair",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "fair",
+      "fr": "juste, équitable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "That's not fair!",
+          "fr": "Ce n'est pas juste !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.wrong",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "wrong",
+      "fr": "faux, qui a tort",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "I think you are wrong.",
+          "fr": "Je pense que tu as tort."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.opinions.true",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "true",
+      "fr": "vrai",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Is it true that he left?",
+          "fr": "Est-ce vrai qu'il est parti ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.opinions.in-my-opinion",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "In my opinion,",
+      "fr": "À mon avis,",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "In my opinion, the first plan is better.",
+          "fr": "À mon avis, le premier plan est meilleur."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.opinions.i-think-so",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "I think so.",
+      "fr": "Je pense que oui.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Is it ready? I think so.",
+          "fr": "C'est prêt ? Je pense que oui."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.opinions.i-dont-think-so",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "I don't think so.",
+      "fr": "Je ne pense pas.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Will he come? I don't think so.",
+          "fr": "Va-t-il venir ? Je ne pense pas."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.opinions.im-not-sure",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "I'm not sure.",
+      "fr": "Je ne suis pas sûr.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Is this the right bus? I'm not sure.",
+          "fr": "C'est le bon bus ? Je ne suis pas sûr."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.opinions.thats-a-good-point",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "That's a good point.",
+      "fr": "Bien vu ! / C'est un bon argument.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "That's a good point. I hadn't thought of it.",
+          "fr": "C'est un bon argument. Je n'y avais pas pensé."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.opinions.i-see-what-you-mean",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "I see what you mean.",
+      "fr": "Je vois ce que tu veux dire.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I see what you mean, but I disagree.",
+          "fr": "Je vois ce que tu veux dire, mais je ne suis pas d'accord."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.opinions.it-depends",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "It depends.",
+      "fr": "Ça dépend.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Do you like spicy food? It depends.",
+          "fr": "Tu aimes la nourriture épicée ? Ça dépend."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.opinions.on-the-other-hand",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "On the other hand,",
+      "fr": "D'un autre côté,",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "On the other hand, it's cheaper.",
+          "fr": "D'un autre côté, c'est moins cher."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.opinions.if-i-were-you",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "If I were you,",
+      "fr": "À ta place,",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "If I were you, I would wait.",
+          "fr": "À ta place, j'attendrais."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.opinions.what-do-you-think",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "What do you think?",
+      "fr": "Qu'en penses-tu ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "We could go by train. What do you think?",
+          "fr": "On pourrait y aller en train. Qu'en penses-tu ?"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.en.first-conditional",
+      "level": "B1",
+      "tags": [
+        "gram:first-conditional"
+      ],
+      "fr": "Si… : le premier conditionnel",
+      "title": {
+        "fr": "Si… : le premier conditionnel"
+      },
+      "teaser": "If it rains, we will stay home.",
+      "body": {
+        "fr": "- **If it rains, we will stay home** : s'il pleut, nous resterons à la maison.\n- **If you study, you will pass** : si tu étudies, tu réussiras.\n- **What do you think?** : qu'en penses-tu ?"
+      },
+      "idea": {
+        "fr": "Pour parler d'une situation **possible dans le futur**, on utilise **if** + **présent**, puis **will** + verbe : *If it rains, we will stay home*. Le français fait pareil avec le présent puis le futur (« s'il pleut, nous resterons »). Attention : après **if**, on ne met **jamais will** : *If it will rain* est faux."
+      },
+      "examples": [
+        {
+          "text": "If it rains, we will stay home.",
+          "fr": "S'il pleut, nous resterons à la maison."
+        },
+        {
+          "text": "If you study, you will pass the test.",
+          "fr": "Si tu étudies, tu réussiras l'examen."
+        },
+        {
+          "text": "If we leave now, we will arrive on time.",
+          "fr": "Si nous partons maintenant, nous arriverons à l'heure."
+        },
+        {
+          "text": "If she calls me, I will answer.",
+          "fr": "Si elle m'appelle, je répondrai."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *If it will rain* : après **if**, on met le **présent**. Le **will** va dans l'autre partie de la phrase."
+      },
+      "exercises": [
+        "ex.en.cond1-01",
+        "ex.en.cond1-02",
+        "ex.en.cond1-03",
+        "ex.en.cond1-04",
+        "ex.en.cond1-05",
+        "ex.en.cond1-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.cond1-01",
+      "level": "B1",
+      "tags": [
+        "gram:first-conditional"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « will » ou « would »."
+      },
+      "prompt": "If it rains, we {{will}} stay home.",
+      "fr": "S'il pleut, nous resterons à la maison.",
+      "accept": {
+        "1": [
+          "will"
+        ]
+      },
+      "explain": {
+        "fr": "Dans la phrase principale, on utilise « will » + verbe."
+      },
+      "see": [
+        "gram.en.first-conditional"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.cond1-02",
+      "level": "B1",
+      "tags": [
+        "gram:first-conditional"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le verbe « study » à la bonne forme."
+      },
+      "prompt": "If you {{study}}, you will pass the test.",
+      "fr": "Si tu étudies, tu réussiras l'examen.",
+      "accept": {
+        "1": [
+          "study"
+        ]
+      },
+      "explain": {
+        "fr": "Après « if », on met le présent, pas « will »."
+      },
+      "see": [
+        "gram.en.first-conditional"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.cond1-03",
+      "level": "B1",
+      "tags": [
+        "gram:first-conditional"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « will » ou « would »."
+      },
+      "prompt": "If I see him, I {{will}} tell him.",
+      "fr": "Si je le vois, je le lui dirai.",
+      "accept": {
+        "1": [
+          "will"
+        ]
+      },
+      "explain": {
+        "fr": "Résultat probable : « will » + verbe."
+      },
+      "see": [
+        "gram.en.first-conditional"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.cond1-04",
+      "level": "B1",
+      "tags": [
+        "gram:first-conditional"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « will » ou « would »."
+      },
+      "prompt": "If we leave now, we {{will}} arrive on time.",
+      "fr": "Si nous partons maintenant, nous arriverons à l'heure.",
+      "accept": {
+        "1": [
+          "will"
+        ]
+      },
+      "explain": {
+        "fr": "Situation possible dans le futur : « will »."
+      },
+      "see": [
+        "gram.en.first-conditional"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.cond1-05",
+      "level": "B1",
+      "tags": [
+        "gram:first-conditional"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le verbe « call » à la bonne forme."
+      },
+      "prompt": "If she {{calls}} me, I will answer.",
+      "fr": "Si elle m'appelle, je répondrai.",
+      "accept": {
+        "1": [
+          "calls"
+        ]
+      },
+      "explain": {
+        "fr": "Après « if », on reste au présent, avec « -s » à la 3e personne du singulier."
+      },
+      "see": [
+        "gram.en.first-conditional"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.cond1-06",
+      "level": "B1",
+      "tags": [
+        "gram:first-conditional"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « will » ou « would »."
+      },
+      "prompt": "If it is sunny, we {{will}} go to the beach.",
+      "fr": "S'il fait beau, nous irons à la plage.",
+      "accept": {
+        "1": [
+          "will"
+        ]
+      },
+      "explain": {
+        "fr": "« If » + présent, puis « will » + verbe."
+      },
+      "see": [
+        "gram.en.first-conditional"
+      ]
+    }
+  ]
+}
