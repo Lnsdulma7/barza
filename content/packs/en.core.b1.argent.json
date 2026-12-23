@@ -1,0 +1,802 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.b1.argent",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Argent et banque"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:argent",
+      "gram:second-conditional"
+    ],
+    "reviewedAt": "2026-12-22",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-22",
+        "note": "Création : 40 mots et 10 expressions sur l'argent et la banque, 1 leçon (second conditionnel) et 6 exercices. En attente de la relecture indépendante."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-22",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (anglais américain, glosses, exemples, réponses acceptées). À valider par Léo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.argent.money",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "money",
+      "fr": "argent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I don't have much money.",
+          "fr": "Je n'ai pas beaucoup d'argent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.argent.balance",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "balance",
+      "fr": "solde",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Check your account balance.",
+          "fr": "Vérifie le solde de ton compte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.argent.withdraw",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "withdraw",
+      "fr": "retirer (de l'argent)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I need to withdraw some cash.",
+          "fr": "Je dois retirer un peu d'espèces."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.argent.transfer",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "transfer",
+      "fr": "virement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I made a transfer to my sister.",
+          "fr": "J'ai fait un virement à ma sœur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.argent.loan",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "loan",
+      "fr": "prêt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "They took out a loan for the house.",
+          "fr": "Ils ont contracté un prêt pour la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.argent.debt",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "debt",
+      "fr": "dette",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "He is paying off his debt.",
+          "fr": "Il rembourse sa dette."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.argent.interest",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "interest",
+      "fr": "intérêt (financier)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The interest rate is low.",
+          "fr": "Le taux d'intérêt est bas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.argent.budget",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "budget",
+      "fr": "budget",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "We have a tight budget.",
+          "fr": "Nous avons un budget serré."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.argent.income",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "income",
+      "fr": "revenu",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Their income is not high.",
+          "fr": "Leurs revenus ne sont pas élevés."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.argent.expense",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "expense",
+      "fr": "dépense",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Rent is our biggest expense.",
+          "fr": "Le loyer est notre plus grosse dépense."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.argent.borrow",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "borrow",
+      "fr": "emprunter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Can I borrow ten dollars?",
+          "fr": "Je peux t'emprunter dix dollars ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.argent.lend",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "lend",
+      "fr": "prêter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "lent"
+      },
+      "examples": [
+        {
+          "text": "I can lend you my car.",
+          "fr": "Je peux te prêter ma voiture."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.argent.owe",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "owe",
+      "fr": "devoir (de l'argent)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I owe you twenty dollars.",
+          "fr": "Je te dois vingt dollars."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.argent.pay-back",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "pay back",
+      "fr": "rembourser (quelqu'un)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "paid back"
+      },
+      "examples": [
+        {
+          "text": "I'll pay back the money on Friday.",
+          "fr": "Je rembourserai l'argent vendredi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.argent.afford",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "afford",
+      "fr": "avoir les moyens de",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "We can't afford a new car.",
+          "fr": "Nous n'avons pas les moyens d'acheter une voiture neuve."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.argent.invest",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "invest",
+      "fr": "investir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "He invested in a small business.",
+          "fr": "Il a investi dans une petite entreprise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.argent.rich",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "rich",
+      "fr": "riche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "He became rich very young.",
+          "fr": "Il est devenu riche très jeune."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.argent.poor",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "poor",
+      "fr": "pauvre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The family was poor.",
+          "fr": "La famille était pauvre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.argent.broke",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "broke",
+      "fr": "fauché (familier)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "I'm broke until Friday.",
+          "fr": "Je suis fauché jusqu'à vendredi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.argent.worth",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "worth",
+      "fr": "valant, qui vaut",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "This painting is worth a lot.",
+          "fr": "Ce tableau vaut beaucoup."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.argent.refund",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "refund",
+      "fr": "remboursement (d'un achat)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I asked for a refund.",
+          "fr": "J'ai demandé un remboursement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.argent.coin",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "coin",
+      "fr": "pièce de monnaie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I need a coin for the machine.",
+          "fr": "Il me faut une pièce pour la machine."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.argent.its-a-good-deal",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "It's a good deal.",
+      "fr": "C'est une bonne affaire.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Forty dollars? It's a good deal.",
+          "fr": "Quarante dollars ? C'est une bonne affaire."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.argent.thats-too-expensive",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "That's too expensive.",
+      "fr": "C'est trop cher.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "That's too expensive for me.",
+          "fr": "C'est trop cher pour moi."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.argent.im-on-a-budget",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "I'm on a budget.",
+      "fr": "Je dois faire attention à mon budget.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I'm on a budget this month.",
+          "fr": "Je dois faire attention à mon budget ce mois-ci."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.argent.its-on-me",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "It's on me.",
+      "fr": "C'est moi qui invite.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Dinner is on me tonight.",
+          "fr": "Ce soir, c'est moi qui offre le dîner."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.argent.lets-split-the-bill",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "Let's split the bill.",
+      "fr": "Partageons l'addition.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Let's split the bill in three.",
+          "fr": "Partageons l'addition en trois."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.argent.im-out-of-cash",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "I'm out of cash.",
+      "fr": "Je n'ai plus d'espèces.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Sorry, I'm out of cash.",
+          "fr": "Désolé, je n'ai plus d'espèces."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.en.second-conditional",
+      "level": "B1",
+      "tags": [
+        "gram:second-conditional"
+      ],
+      "fr": "Si j'avais… : le second conditionnel",
+      "title": {
+        "fr": "Si j'avais… : le second conditionnel"
+      },
+      "teaser": "If I had more money, I would travel.",
+      "body": {
+        "fr": "- **If I had more money, I would travel more** : si j'avais plus d'argent, je voyagerais plus.\n- **If I were rich, I would help my family** : si j'étais riche, j'aiderais ma famille.\n- **They would buy it if it were cheaper** : ils l'achèteraient si c'était moins cher."
+      },
+      "idea": {
+        "fr": "Pour parler d'une situation **imaginaire ou peu probable**, on utilise **if** + **prétérit**, puis **would** + verbe : *If I had more money, I would travel more*. Avec **be**, la forme standard est **were** pour tous les sujets : *If I were rich…* (à l'oral, on entend aussi *If I was rich*). Ce temps correspond à l'imparfait puis au conditionnel du français."
+      },
+      "examples": [
+        {
+          "text": "If I had more money, I would travel more.",
+          "fr": "Si j'avais plus d'argent, je voyagerais plus."
+        },
+        {
+          "text": "If she won the lottery, she would buy a house.",
+          "fr": "Si elle gagnait à la loterie, elle achèterait une maison."
+        },
+        {
+          "text": "If I were rich, I would help my family.",
+          "fr": "Si j'étais riche, j'aiderais ma famille."
+        },
+        {
+          "text": "They would buy it if it were cheaper.",
+          "fr": "Ils l'achèteraient si c'était moins cher."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *If I would have money* : après **if**, on met en général le **prétérit**, pas *would*. Le **would** va dans l'autre partie de la phrase."
+      },
+      "exercises": [
+        "ex.en.cond2-01",
+        "ex.en.cond2-02",
+        "ex.en.cond2-03",
+        "ex.en.cond2-04",
+        "ex.en.cond2-05",
+        "ex.en.cond2-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.cond2-01",
+      "level": "B1",
+      "tags": [
+        "gram:second-conditional"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le verbe « have » à la bonne forme."
+      },
+      "prompt": "If I {{had}} more money, I would travel more.",
+      "fr": "Si j'avais plus d'argent, je voyagerais plus.",
+      "accept": {
+        "1": [
+          "had"
+        ]
+      },
+      "explain": {
+        "fr": "Après « if », on met le prétérit : « had »."
+      },
+      "see": [
+        "gram.en.second-conditional"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.cond2-02",
+      "level": "B1",
+      "tags": [
+        "gram:second-conditional"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le verbe « win » au prétérit."
+      },
+      "prompt": "If she {{won}} the lottery, she would buy a house.",
+      "fr": "Si elle gagnait à la loterie, elle achèterait une maison.",
+      "accept": {
+        "1": [
+          "won"
+        ]
+      },
+      "explain": {
+        "fr": "Après « if », prétérit : « won »."
+      },
+      "see": [
+        "gram.en.second-conditional"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.cond2-03",
+      "level": "B1",
+      "tags": [
+        "gram:second-conditional"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « will » ou « would »."
+      },
+      "prompt": "I {{would}} save more if my rent were lower.",
+      "fr": "J'économiserais plus si mon loyer était moins élevé.",
+      "accept": {
+        "1": [
+          "would"
+        ]
+      },
+      "explain": {
+        "fr": "Dans l'autre partie de la phrase : « would » + verbe."
+      },
+      "see": [
+        "gram.en.second-conditional"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.cond2-04",
+      "level": "B1",
+      "tags": [
+        "gram:second-conditional"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le verbe « earn » au prétérit."
+      },
+      "prompt": "If we {{earned}} more, we would invest.",
+      "fr": "Si nous gagnions plus, nous investirions.",
+      "accept": {
+        "1": [
+          "earned"
+        ]
+      },
+      "explain": {
+        "fr": "Après « if », prétérit : « earned »."
+      },
+      "see": [
+        "gram.en.second-conditional"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.cond2-05",
+      "level": "B1",
+      "tags": [
+        "gram:second-conditional"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « will » ou « would »."
+      },
+      "prompt": "They {{would}} buy it if it were cheaper.",
+      "fr": "Ils l'achèteraient si c'était moins cher.",
+      "accept": {
+        "1": [
+          "would"
+        ]
+      },
+      "explain": {
+        "fr": "Hypothèse irréelle : « would » + verbe."
+      },
+      "see": [
+        "gram.en.second-conditional"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.cond2-06",
+      "level": "B1",
+      "tags": [
+        "gram:second-conditional"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « was » ou « were »."
+      },
+      "prompt": "If I {{were}} rich, I would help my family.",
+      "fr": "Si j'étais riche, j'aiderais ma famille.",
+      "accept": {
+        "1": [
+          "were"
+        ]
+      },
+      "explain": {
+        "fr": "Avec « if », la forme standard est « were » pour tous les sujets."
+      },
+      "see": [
+        "gram.en.second-conditional"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1102 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.b1.recits",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Raconter une histoire"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:recits",
+      "gram:past-continuous"
+    ],
+    "reviewedAt": "2026-12-22",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-22",
+        "note": "Création : 40 mots et 10 expressions pour raconter une histoire, 1 leçon (prétérit et « past continuous ») et 6 exercices. En attente de la relecture indépendante."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-22",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (anglais américain, glosses, exemples, réponses acceptées). À valider par Léo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.story",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "story",
+      "fr": "histoire, récit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "She told us a funny story.",
+          "fr": "Elle nous a raconté une histoire drôle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.tell",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "tell",
+      "fr": "raconter, dire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "told"
+      },
+      "examples": [
+        {
+          "text": "He told me about his trip.",
+          "fr": "Il m'a raconté son voyage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.happen",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "happen",
+      "fr": "arriver, se passer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "What happened yesterday?",
+          "fr": "Que s'est-il passé hier ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.suddenly",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "suddenly",
+      "fr": "soudain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Suddenly, the lights went out.",
+          "fr": "Soudain, les lumières se sont éteintes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.then",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "then",
+      "fr": "puis, ensuite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "First we ate, then we walked.",
+          "fr": "D'abord nous avons mangé, puis nous avons marché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.finally",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "finally",
+      "fr": "enfin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Finally, the bus arrived.",
+          "fr": "Enfin, le bus est arrivé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.meanwhile",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "meanwhile",
+      "fr": "pendant ce temps",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Meanwhile, the kids played outside.",
+          "fr": "Pendant ce temps, les enfants jouaient dehors."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.afterward",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "afterward",
+      "fr": "après, par la suite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Afterward, we got coffee.",
+          "fr": "Ensuite, nous sommes allés prendre un café."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.at-first",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "at first",
+      "fr": "au début",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "At first, I didn't recognize him.",
+          "fr": "Au début, je ne l'ai pas reconnu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.in-the-end",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "in the end",
+      "fr": "finalement, au final",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "In the end, everything was fine.",
+          "fr": "Au final, tout s'est bien passé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.while",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "while",
+      "fr": "pendant que",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "I was cooking while he was reading.",
+          "fr": "Je cuisinais pendant qu'il lisait."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.when",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "when",
+      "fr": "quand",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "When I arrived, they were eating.",
+          "fr": "Quand je suis arrivé, ils étaient en train de manger."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.as-soon-as",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "as soon as",
+      "fr": "dès que",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Call me as soon as you arrive.",
+          "fr": "Appelle-moi dès que tu arrives."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.before",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "before",
+      "fr": "avant (que)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "I left before it started to rain.",
+          "fr": "Je suis parti avant qu'il commence à pleuvoir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.after",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "after",
+      "fr": "après (que)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "After we ate, we went home.",
+          "fr": "Après avoir mangé, nous sommes rentrés."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.ago",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "ago",
+      "fr": "il y a",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "I met her ten years ago.",
+          "fr": "Je l'ai rencontrée il y a dix ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.once",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "once",
+      "fr": "une fois",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "I met him once in Paris.",
+          "fr": "Je l'ai rencontré une fois à Paris."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.used-to",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "used to",
+      "fr": "avoir l'habitude de (autrefois)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I used to play soccer.",
+          "fr": "Avant, je jouais au foot."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.notice",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "notice",
+      "fr": "remarquer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I didn't notice the sign.",
+          "fr": "Je n'ai pas remarqué le panneau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.realize",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "realize",
+      "fr": "se rendre compte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I realized I was lost.",
+          "fr": "Je me suis rendu compte que j'étais perdu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.discover",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "discover",
+      "fr": "découvrir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "She discovered a small café.",
+          "fr": "Elle a découvert un petit café."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.lose",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "lose",
+      "fr": "perdre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "lost"
+      },
+      "examples": [
+        {
+          "text": "I lost my wallet on the train.",
+          "fr": "J'ai perdu mon portefeuille dans le train."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.hurry",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "hurry",
+      "fr": "se dépêcher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "We had to hurry.",
+          "fr": "Nous avons dû nous dépêcher."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.shout",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "shout",
+      "fr": "crier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "She shouted for help.",
+          "fr": "Elle a crié au secours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.surprise",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "surprise",
+      "fr": "surprise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "It was a big surprise.",
+          "fr": "C'était une grosse surprise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.adventure",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "adventure",
+      "fr": "aventure",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "It was an amazing adventure.",
+          "fr": "C'était une aventure formidable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.accident",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "accident",
+      "fr": "accident",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "There was an accident on the road.",
+          "fr": "Il y a eu un accident sur la route."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.memory",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "memory",
+      "fr": "souvenir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I have good memories of that summer.",
+          "fr": "J'ai de bons souvenirs de cet été-là."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.childhood",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "childhood",
+      "fr": "enfance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I had a happy childhood.",
+          "fr": "J'ai eu une enfance heureuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.lucky",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "lucky",
+      "fr": "chanceux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "We got lucky with the weather.",
+          "fr": "Nous avons eu de la chance avec le temps."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.terrible",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "terrible",
+      "fr": "affreux, épouvantable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The weather was terrible.",
+          "fr": "Le temps était affreux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.unforgettable",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "unforgettable",
+      "fr": "inoubliable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "It was an unforgettable day.",
+          "fr": "C'était une journée inoubliable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.recits.embarrassing",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "embarrassing",
+      "fr": "gênant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "It was a very embarrassing moment.",
+          "fr": "C'était un moment très gênant."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.recits.guess-what-happened",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "Guess what happened!",
+      "fr": "Devine ce qui s'est passé !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Guess what happened! I met a famous actor.",
+          "fr": "Devine ce qui s'est passé ! J'ai rencontré un acteur célèbre."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.recits.you-wont-believe-this",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "You won't believe this.",
+      "fr": "Tu ne vas pas le croire.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "You won't believe this. I won a trip!",
+          "fr": "Tu ne vas pas le croire. J'ai gagné un voyage !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.recits.long-story-short",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "Long story short,",
+      "fr": "Pour faire court,",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Long story short, we missed the train.",
+          "fr": "Pour faire court, nous avons raté le train."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.recits.it-all-started-when",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "It all started when …",
+      "fr": "Tout a commencé quand …",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "It all started when I lost my phone.",
+          "fr": "Tout a commencé quand j'ai perdu mon téléphone."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.recits.it-was-a-long-time-ago",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "It was a long time ago.",
+      "fr": "C'était il y a longtemps.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I lived there, but it was a long time ago.",
+          "fr": "J'y ai vécu, mais c'était il y a longtemps."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.recits.ill-never-forget-it",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "I'll never forget it.",
+      "fr": "Je ne l'oublierai jamais.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "That was the best day of my life. I'll never forget it.",
+          "fr": "C'était le plus beau jour de ma vie. Je ne l'oublierai jamais."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.recits.back-then",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "Back then,",
+      "fr": "À l'époque,",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Back then, I had no phone.",
+          "fr": "À l'époque, je n'avais pas de téléphone."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.recits.what-a-coincidence",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "What a coincidence!",
+      "fr": "Quelle coïncidence !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "You're from Ohio too? What a coincidence!",
+          "fr": "Tu viens de l'Ohio aussi ? Quelle coïncidence !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.recits.luckily",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "Luckily, …",
+      "fr": "Heureusement, …",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Luckily, nobody was hurt.",
+          "fr": "Heureusement, personne n'a été blessé."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.recits.to-make-matters-worse",
+      "level": "B1",
+      "tags": [
+        "theme:recits"
+      ],
+      "text": "To make matters worse,",
+      "fr": "Pour ne rien arranger,",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "To make matters worse, it started to rain.",
+          "fr": "Pour ne rien arranger, il s'est mis à pleuvoir."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.en.past-continuous",
+      "level": "B1",
+      "tags": [
+        "gram:past-continuous"
+      ],
+      "fr": "Raconter : prétérit et « past continuous »",
+      "title": {
+        "fr": "Raconter : prétérit et « past continuous »"
+      },
+      "teaser": "I was cooking when the phone rang.",
+      "body": {
+        "fr": "- **I was cooking when the phone rang** : je cuisinais quand le téléphone a sonné.\n- **It was raining when we left** : il pleuvait quand nous sommes partis.\n- **Suddenly, the lights went out** : soudain, les lumières se sont éteintes."
+      },
+      "idea": {
+        "fr": "Pour raconter, on utilise deux temps. Le **prétérit** (*rang*, *fell*) donne les **actions courtes** qui font avancer l'histoire. Le **past continuous** (**was / were** + verbe en **-ing**) décrit ce qui **était en cours** à ce moment-là : le décor ou une action plus longue (*I was cooking*). Il correspond souvent à l'imparfait du français."
+      },
+      "examples": [
+        {
+          "text": "I was cooking when the phone rang.",
+          "fr": "Je cuisinais quand le téléphone a sonné."
+        },
+        {
+          "text": "It was raining when we left.",
+          "fr": "Il pleuvait quand nous sommes partis."
+        },
+        {
+          "text": "She fell while she was running.",
+          "fr": "Elle est tombée pendant qu'elle courait."
+        },
+        {
+          "text": "We were walking home when it started to rain.",
+          "fr": "Nous rentrions à pied quand il s'est mis à pleuvoir."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne mets pas le « past continuous » : pour une suite d'actions terminées, on emploie le prétérit : *I opened the door and went in* (et non *I was opening the door and was going in*). Pour l'événement qui en interrompt un autre, utilise aussi le prétérit : *the phone rang*."
+      },
+      "exercises": [
+        "ex.en.past-cont-01",
+        "ex.en.past-cont-02",
+        "ex.en.past-cont-03",
+        "ex.en.past-cont-04",
+        "ex.en.past-cont-05",
+        "ex.en.past-cont-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.past-cont-01",
+      "level": "B1",
+      "tags": [
+        "gram:past-continuous"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le verbe « ring » au prétérit."
+      },
+      "prompt": "I was cooking when the phone {{rang}}.",
+      "fr": "Je cuisinais quand le téléphone a sonné.",
+      "accept": {
+        "1": [
+          "rang"
+        ]
+      },
+      "explain": {
+        "fr": "Action courte qui interrompt : prétérit (« rang »)."
+      },
+      "see": [
+        "gram.en.past-continuous"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.past-cont-02",
+      "level": "B1",
+      "tags": [
+        "gram:past-continuous"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « was reading » ou « read » (le sens est « pendant qu'il lisait »)."
+      },
+      "prompt": "While he {{was reading}}, I was cooking.",
+      "fr": "Pendant qu'il lisait, je cuisinais.",
+      "accept": {
+        "1": [
+          "was reading"
+        ]
+      },
+      "explain": {
+        "fr": "Action en cours : « was » + verbe en « -ing »."
+      },
+      "see": [
+        "gram.en.past-continuous"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.past-cont-03",
+      "level": "B1",
+      "tags": [
+        "gram:past-continuous"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « was raining » ou « rained » (le sens est « il pleuvait »)."
+      },
+      "prompt": "It {{was raining}} when we left.",
+      "fr": "Il pleuvait quand nous sommes partis.",
+      "accept": {
+        "1": [
+          "was raining"
+        ]
+      },
+      "explain": {
+        "fr": "Situation en cours : « was » + « -ing »."
+      },
+      "see": [
+        "gram.en.past-continuous"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.past-cont-04",
+      "level": "B1",
+      "tags": [
+        "gram:past-continuous"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « were eating » ou « ate » (le sens est « étaient en train de manger »)."
+      },
+      "prompt": "When I arrived, they {{were eating}}.",
+      "fr": "Quand je suis arrivé, ils étaient en train de manger.",
+      "accept": {
+        "1": [
+          "were eating"
+        ]
+      },
+      "explain": {
+        "fr": "Action en cours, sujet pluriel : « were eating »."
+      },
+      "see": [
+        "gram.en.past-continuous"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.past-cont-05",
+      "level": "B1",
+      "tags": [
+        "gram:past-continuous"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le verbe « fall » au prétérit."
+      },
+      "prompt": "She {{fell}} while she was running.",
+      "fr": "Elle est tombée pendant qu'elle courait.",
+      "accept": {
+        "1": [
+          "fell"
+        ]
+      },
+      "explain": {
+        "fr": "Action courte : prétérit. « Fall » devient « fell »."
+      },
+      "see": [
+        "gram.en.past-continuous"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.past-cont-06",
+      "level": "B1",
+      "tags": [
+        "gram:past-continuous"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « were walking » ou « walked » (le sens est « rentrions à pied »)."
+      },
+      "prompt": "We {{were walking}} home when it started to rain.",
+      "fr": "Nous rentrions à pied quand il s'est mis à pleuvoir.",
+      "accept": {
+        "1": [
+          "were walking"
+        ]
+      },
+      "explain": {
+        "fr": "Action en cours interrompue : « were walking »."
+      },
+      "see": [
+        "gram.en.past-continuous"
+      ]
+    }
+  ]
+}
