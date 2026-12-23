@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.156.0 — 2026-12-23
+
+Coches carrées animées dans toute l'app et rythme en minutes (planche parcours4).
+
+- **Case carrée en relief** (`.sq`, `app.css`) : grise au repos, elle s'enfonce au toucher puis passe au vert avec un trait qui se dessine ; la carte (`.sq-row`) se teinte. Posée sur les objectifs CECR, le quiz à préparer, les temps de conjugaison et les interrupteurs des Réglages (le rouge reste réservé au bouton principal). Animations coupées en mode « animations réduites »
+- **Minutes par jour** : feuille des Réglages refaite (5, 10, 15 ou 30 min, sans noms de rythme) à la place de l'objectif en XP ; s'applique dès demain. Le cran 20 min n'est plus proposé mais reste valide pour un réglage déjà enregistré (jamais de série recalculée)
+- Composant partagé `MinutesChoices` (réutilisé par le parcours d'entrée)
+
 ## 0.155.0 — 2026-12-23
 
 Anglais : premier pack B1.
