@@ -1,0 +1,1251 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.b1.sante",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Santé et médecin"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:sante",
+      "gram:present-perfect-for-since"
+    ],
+    "reviewedAt": "2026-12-22",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-22",
+        "note": "Création : 40 mots et 10 expressions sur la santé, 1 leçon (present perfect avec for / since) et 6 exercices. En attente de la relecture indépendante."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-22",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (anglais américain, glosses, exemples, réponses acceptées). À valider par Léo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.health",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "health",
+      "fr": "santé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Good health is important.",
+          "fr": "Une bonne santé est importante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.doctor",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "doctor",
+      "fr": "médecin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I have an appointment with the doctor.",
+          "fr": "J'ai rendez-vous chez le médecin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.patient",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "patient",
+      "fr": "patient",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "patients"
+      },
+      "examples": [
+        {
+          "text": "The doctor sees ten patients a day.",
+          "fr": "Le médecin voit dix patients par jour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.nurse",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "nurse",
+      "fr": "infirmier, infirmière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The nurse took my blood pressure.",
+          "fr": "L'infirmière a pris ma tension."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.hospital",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "hospital",
+      "fr": "hôpital",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "He spent a week in the hospital.",
+          "fr": "Il a passé une semaine à l'hôpital."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.pharmacy",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "pharmacy",
+      "fr": "pharmacie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The pharmacy is open until nine.",
+          "fr": "La pharmacie est ouverte jusqu'à neuf heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.prescription",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "prescription",
+      "fr": "ordonnance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I need a prescription for this medicine.",
+          "fr": "J'ai besoin d'une ordonnance pour ce médicament."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.medicine",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "medicine",
+      "fr": "médicament",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Take this medicine twice a day.",
+          "fr": "Prends ce médicament deux fois par jour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.symptom",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "symptom",
+      "fr": "symptôme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Fever is a common symptom.",
+          "fr": "La fièvre est un symptôme courant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.fever",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "fever",
+      "fr": "fièvre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "She has a high fever.",
+          "fr": "Elle a une forte fièvre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.cough",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "cough",
+      "fr": "toux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I have a bad cough.",
+          "fr": "J'ai une mauvaise toux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.headache",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "headache",
+      "fr": "mal de tête",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I've had a headache since morning.",
+          "fr": "J'ai mal à la tête depuis ce matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.stomachache",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "stomachache",
+      "fr": "mal au ventre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "He has a stomachache after lunch.",
+          "fr": "Il a mal au ventre après le déjeuner."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.cold",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "cold",
+      "fr": "rhume (bénin)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I caught a cold last week.",
+          "fr": "J'ai attrapé un rhume la semaine dernière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.flu",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "flu",
+      "fr": "grippe (plus sévère qu'un rhume)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Half of the office has the flu.",
+          "fr": "La moitié du bureau a la grippe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.allergy",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "allergy",
+      "fr": "allergie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "allergies"
+      },
+      "examples": [
+        {
+          "text": "He has an allergy to peanuts.",
+          "fr": "Il a une allergie aux cacahuètes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.injury",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "injury",
+      "fr": "blessure",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "injuries"
+      },
+      "examples": [
+        {
+          "text": "The injury kept him out of the game.",
+          "fr": "La blessure l'a empêché de jouer le match."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.pain",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "pain",
+      "fr": "douleur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I feel a sharp pain in my back.",
+          "fr": "Je ressens une vive douleur dans le dos."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.hurt",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "hurt",
+      "fr": "faire mal, blesser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "hurt"
+      },
+      "examples": [
+        {
+          "text": "My knee hurts when I run.",
+          "fr": "Mon genou me fait mal quand je cours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.sneeze",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "sneeze",
+      "fr": "éternuer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "The dust makes me sneeze.",
+          "fr": "La poussière me fait éternuer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.recover",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "recover",
+      "fr": "se remettre, se rétablir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "She is recovering from surgery.",
+          "fr": "Elle se remet d'une opération."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.cure",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "cure",
+      "fr": "guérir (une maladie)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "This treatment can cure the infection.",
+          "fr": "Ce traitement peut guérir l'infection."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.treat",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "treat",
+      "fr": "soigner, traiter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Doctors treat many illnesses.",
+          "fr": "Les médecins soignent beaucoup de maladies."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.rest",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "rest",
+      "fr": "se reposer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "You need to rest for a few days.",
+          "fr": "Tu dois te reposer quelques jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.exercise",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "exercise",
+      "fr": "faire de l'exercice",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I exercise three times a week.",
+          "fr": "Je fais de l'exercice trois fois par semaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.diet",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "diet",
+      "fr": "alimentation, régime",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "A balanced diet keeps you healthy.",
+          "fr": "Une alimentation équilibrée te garde en bonne santé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.sleep",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "sleep",
+      "fr": "dormir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "past": "slept"
+      },
+      "examples": [
+        {
+          "text": "I can't sleep when it's hot.",
+          "fr": "Je n'arrive pas à dormir quand il fait chaud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.healthy",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "healthy",
+      "fr": "en bonne santé, sain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "He is young and healthy.",
+          "fr": "Il est jeune et en bonne santé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.sick",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "sick",
+      "fr": "malade (le plus courant en américain)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "He stayed home because he was sick.",
+          "fr": "Il est resté à la maison parce qu'il était malade."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.ill",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "ill",
+      "fr": "malade (durable ; plus soutenu que « sick » en américain)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "My grandmother has been ill for a month.",
+          "fr": "Ma grand-mère est malade depuis un mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.dizzy",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "dizzy",
+      "fr": "étourdi, qui a la tête qui tourne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "I feel dizzy when I stand up.",
+          "fr": "J'ai la tête qui tourne quand je me lève."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.sore",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "sore",
+      "fr": "douloureux, endolori",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "My throat is sore.",
+          "fr": "J'ai mal à la gorge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.swollen",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "swollen",
+      "fr": "enflé, gonflé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "His ankle is swollen.",
+          "fr": "Sa cheville est enflée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.serious",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "serious",
+      "fr": "grave (une maladie)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Don't worry, it isn't serious.",
+          "fr": "Ne t'inquiète pas, ce n'est pas grave."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.appointment",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "appointment",
+      "fr": "rendez-vous",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "I made an appointment for Monday.",
+          "fr": "J'ai pris rendez-vous pour lundi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.insurance",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "insurance",
+      "fr": "assurance (santé)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "My health insurance covers the visit.",
+          "fr": "Mon assurance couvre la consultation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.emergency",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "emergency",
+      "fr": "urgence (aux États-Unis : le 911)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Call 911 in an emergency.",
+          "fr": "Appelle le 911 en cas d'urgence."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.ambulance",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "ambulance",
+      "fr": "ambulance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The ambulance arrived in five minutes.",
+          "fr": "L'ambulance est arrivée en cinq minutes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.advice",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "advice",
+      "fr": "conseil(s) (jamais de « s » en anglais)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The doctor gave me good advice.",
+          "fr": "Le médecin m'a donné de bons conseils."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.sante.side-effect",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "side effect",
+      "fr": "effet secondaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "This pill has a few side effects.",
+          "fr": "Ce comprimé a quelques effets secondaires."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.sante.i-dont-feel-well",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "I don't feel well.",
+      "fr": "Je ne me sens pas bien.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I don't feel well, so I'm going home.",
+          "fr": "Je ne me sens pas bien, alors je rentre."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.sante.ive-got-a-sore-throat",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "I've got a sore throat.",
+      "fr": "J'ai mal à la gorge.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I've got a sore throat and a cough.",
+          "fr": "J'ai mal à la gorge et je tousse."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.sante.where-does-it-hurt",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Where does it hurt?",
+      "fr": "Où avez-vous mal ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Where does it hurt? Show me, please.",
+          "fr": "Où avez-vous mal ? Montrez-moi, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.sante.how-long-have-you-had-it",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "How long have you had it?",
+      "fr": "Depuis combien de temps avez-vous ça ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "You have a fever? How long have you had it?",
+          "fr": "Vous avez de la fièvre ? Depuis combien de temps avez-vous ça ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.sante.ive-had-it-for-two-days",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "I've had it for two days.",
+      "fr": "Je l'ai depuis deux jours.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I've had this cough for two days.",
+          "fr": "Ça fait deux jours que j'ai cette toux."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.sante.get-well-soon",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Get well soon!",
+      "fr": "Bon rétablissement !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "You're sick? Get well soon!",
+          "fr": "Tu es malade ? Bon rétablissement !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.sante.you-should-see-a-doctor",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "You should see a doctor.",
+      "fr": "Tu devrais voir un médecin.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "That cough is bad. You should see a doctor.",
+          "fr": "Cette toux est mauvaise. Tu devrais voir un médecin."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.sante.take-it-easy",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Take it easy.",
+      "fr": "Ménage-toi.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Take it easy for a few days.",
+          "fr": "Ménage-toi pendant quelques jours."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.sante.its-nothing-serious",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "It's nothing serious.",
+      "fr": "Ce n'est rien de grave.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Don't worry, it's nothing serious.",
+          "fr": "Ne t'inquiète pas, ce n'est rien de grave."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.sante.im-allergic-to-it",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "I'm allergic to it.",
+      "fr": "J'y suis allergique.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I can't eat nuts. I'm allergic to them.",
+          "fr": "Je ne peux pas manger de noix. J'y suis allergique."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.en.present-perfect-for-since",
+      "level": "B1",
+      "tags": [
+        "gram:present-perfect-for-since"
+      ],
+      "fr": "Depuis : « present perfect » avec for / since",
+      "title": {
+        "fr": "Depuis : « present perfect » avec for / since"
+      },
+      "teaser": "I've had a cough for two days · since Monday",
+      "body": {
+        "fr": "- **I've had a cough for two days** : ça fait deux jours que j'ai une toux.\n- **She has been ill since Monday** : elle est malade depuis lundi.\n- **How long have you had it?** : depuis combien de temps l'avez-vous ?"
+      },
+      "idea": {
+        "fr": "Pour dire qu'une situation **continue depuis un moment**, l'anglais utilise le **present perfect** : **have / has** + participe passé (*I have had*, *she has been*). On ajoute **for** + une durée (*for two days*) ou **since** + un point de départ (*since Monday*). Le français emploie le présent (« j'ai mal depuis… »), l'anglais **pas** : *I have a headache since morning* est faux."
+      },
+      "examples": [
+        {
+          "text": "I've had a headache since morning.",
+          "fr": "J'ai mal à la tête depuis ce matin."
+        },
+        {
+          "text": "She has been sick for a week.",
+          "fr": "Elle est malade depuis une semaine."
+        },
+        {
+          "text": "They have lived here for ten years.",
+          "fr": "Ils vivent ici depuis dix ans."
+        },
+        {
+          "text": "How long have you known him?",
+          "fr": "Depuis combien de temps le connais-tu ?"
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *I am sick since Monday* : pour « depuis », on utilise le **present perfect** (*I have been sick since Monday*). Et retiens : **for** = durée, **since** = début."
+      },
+      "exercises": [
+        "ex.en.pp-for-since-01",
+        "ex.en.pp-for-since-02",
+        "ex.en.pp-for-since-03",
+        "ex.en.pp-for-since-04",
+        "ex.en.pp-for-since-05",
+        "ex.en.pp-for-since-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.pp-for-since-01",
+      "level": "B1",
+      "tags": [
+        "gram:present-perfect-for-since"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « have » ou « has » (forme complète)."
+      },
+      "prompt": "I {{have}} had a headache since morning.",
+      "fr": "J'ai mal à la tête depuis ce matin.",
+      "accept": {
+        "1": [
+          "have"
+        ]
+      },
+      "explain": {
+        "fr": "Au « present perfect », on met « have » + participe passé (« had »)."
+      },
+      "see": [
+        "gram.en.present-perfect-for-since"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.pp-for-since-02",
+      "level": "B1",
+      "tags": [
+        "gram:present-perfect-for-since"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « have » ou « has » (forme complète)."
+      },
+      "prompt": "She {{has}} been ill for a week.",
+      "fr": "Elle est malade depuis une semaine.",
+      "accept": {
+        "1": [
+          "has"
+        ]
+      },
+      "explain": {
+        "fr": "À la 3e personne du singulier, on utilise « has »."
+      },
+      "see": [
+        "gram.en.present-perfect-for-since"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.pp-for-since-03",
+      "level": "B1",
+      "tags": [
+        "gram:present-perfect-for-since"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « for » ou « since »."
+      },
+      "prompt": "I've had this cough {{for}} two days.",
+      "fr": "Ça fait deux jours que j'ai cette toux.",
+      "accept": {
+        "1": [
+          "for"
+        ]
+      },
+      "explain": {
+        "fr": "« For » + une durée (two days, a week)."
+      },
+      "see": [
+        "gram.en.present-perfect-for-since"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.pp-for-since-04",
+      "level": "B1",
+      "tags": [
+        "gram:present-perfect-for-since"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « for » ou « since »."
+      },
+      "prompt": "He has been sick {{since}} Monday.",
+      "fr": "Il est malade depuis lundi.",
+      "accept": {
+        "1": [
+          "since"
+        ]
+      },
+      "explain": {
+        "fr": "« Since » + un point de départ (Monday, 2020, morning)."
+      },
+      "see": [
+        "gram.en.present-perfect-for-since"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.pp-for-since-05",
+      "level": "B1",
+      "tags": [
+        "gram:present-perfect-for-since"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « for » ou « since »."
+      },
+      "prompt": "They have lived here {{for}} ten years.",
+      "fr": "Ils vivent ici depuis dix ans.",
+      "accept": {
+        "1": [
+          "for"
+        ]
+      },
+      "explain": {
+        "fr": "« Ten years » est une durée : « for »."
+      },
+      "see": [
+        "gram.en.present-perfect-for-since"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.pp-for-since-06",
+      "level": "B1",
+      "tags": [
+        "gram:present-perfect-for-since"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « for » ou « since »."
+      },
+      "prompt": "We have known each other {{since}} 2015.",
+      "fr": "Nous nous connaissons depuis 2015.",
+      "accept": {
+        "1": [
+          "since"
+        ]
+      },
+      "explain": {
+        "fr": "« 2015 » est un point de départ : « since »."
+      },
+      "see": [
+        "gram.en.present-perfect-for-since"
+      ]
+    }
+  ]
+}
