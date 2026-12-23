@@ -11,17 +11,20 @@
   import { canSpeak, stopSpeech } from '../speech'
   import { canRecord, micError, playBlob, startRecording, type MicError } from '../lire/recorder'
   import Stepper from './Stepper.svelte'
+  import type { ParlerProgress } from './reprise'
 
-  let { lines, onend, onskip, onquit }: { lines: SceneLine[]; onend: (r: { said: number }) => void; onskip: (r: { said: number }) => void; onquit: () => void } = $props()
+  let { lines, resume, onsave, onend, onskip, onquit }: { lines: SceneLine[]; resume?: ParlerProgress; onsave?: (p: ParlerProgress) => void; onend: (r: { said: number }) => void; onskip: (r: { said: number }) => void; onquit: () => void } = $props()
 
-  let i = $state(0)
+  // svelte-ignore state_referenced_locally
+  let i = $state(resume?.i ?? 0)
   let phase = $state<'ecoute' | 'rec' | 'eval'>('ecoute')
   let take = $state<Blob | null>(null)
   let live = $state<number[]>([])
   let elapsed = $state(0)
   let playing = $state<'model' | 'me' | null>(null)
   let mic = $state<MicError | 'nostart' | null>(canRecord() ? null : 'absent')
-  let said = 0
+  // svelte-ignore state_referenced_locally
+  let said = resume?.said ?? 0
   let starting = $state(false)
   let destroyed = false
   let run = 0
@@ -95,6 +98,7 @@
     i++
     take = null
     phase = 'ecoute'
+    onsave?.({ i, said })
   }
   function leave(f: () => void) {
     halt()

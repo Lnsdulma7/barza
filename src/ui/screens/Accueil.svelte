@@ -29,6 +29,7 @@
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import { heartsLive, hhmm, objetIcon } from '../coeurs/store'
   import { readPaused } from '../coeurs/paused'
+  import { readJour } from '../jour/reprise'
   import CarteJeu from '../minijeu/CarteJeu.svelte'
   import FilDuJour from '../jour/FilDuJour.svelte'
   import FeteFin from '../jour/FeteFin.svelte'
@@ -200,10 +201,12 @@
     : today > 0 ? pair('bulleEncore', t('accueil.bulle.encore'))
     : pair('bulleDebut', t('accueil.bulle.debut')),
   )
+  // Session quittée en cours de route : la carte propose de la reprendre.
+  const enCours = !!readJour()
   // Allié de la prochaine scène, pour « Découvrir 5 nouveaux mots ? ».
   let jourCta = $derived({
     t: t('accueil.jour.vocabulaire'),
-    s: jourSub,
+    s: enCours ? t('accueil.jour.reprendre') : jourSub,
     go: startSession,
   })
   const dark = (h: string, k: number) => { const n = parseInt(h.slice(1), 16); const f = (c: number) => Math.round(c * (1 - k)).toString(16).padStart(2, '0'); return `#${f(n >> 16)}${f((n >> 8) & 255)}${f(n & 255)}` }
