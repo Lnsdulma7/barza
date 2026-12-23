@@ -4,8 +4,8 @@
   // Toucher l'écran passe à la suite ; la musique (faireMusique) suit la même horloge. Animations réduites : Barza est déjà face à nous, seules les bulles se suivent.
   import { onMount } from 'svelte'
   import { reducedMotion } from '../fx/confetti'
-  import { borne, doux, FPS, pop } from '../intro/deroule'
-  import { Pellicule } from '../intro/images'
+  import { Pellicule } from '../film/pellicule'
+  import { borne, doux, FPS, pop } from '../film/temps'
   import { bulleRetour, demiTour, depliage, deroulerRetour, etapeSuivante, hauteurRetour, imageFixeRetour, imageRetour, placement, type DerouleRetour } from './deroule'
   import { effetsRetour } from './dessins'
   import { chargerImagesRetour, SEGMENTS_RETOUR } from './images'

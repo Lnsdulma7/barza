@@ -1,6 +1,6 @@
 // Déroulé de la scène « Le retour » : tout dépend d'une seule horloge `t` (secondes). Fonctions pures, sans affichage.
 // Barza, assis de dos, nous entend, se retourne, pivote d'un bond, dit deux bulles, puis montre les mots à revoir.
-import { borne, doux, FPS } from '../intro/deroule'
+import { borne, doux, FPS, lecture } from '../film/temps'
 
 export type SegmentRetour = 'attend' | 'entend' | 'tourne' | 'pivote' | 'ravi' | 'doux' | 'parle' | 'montre' | 'calme'
 /** Pour chaque mouvement de Barza : sa première image et son nombre d'images. */
@@ -25,8 +25,6 @@ const LECTURE_MIN = 1.5
 const RETARD_LISTE = 0.45
 export const ECART_MOTS = 0.13
 
-const lecture = (texte: string) => Math.max(LECTURE_MIN, 0.45 + texte.length * 0.042)
-
 export function deroulerRetour(segments: SegmentsRetour, textes: BullesRetour, mots: number): DerouleRetour {
   const duree = (s: SegmentRetour) => segments[s][1] / FPS
   const entend = duree('attend')
@@ -37,7 +35,7 @@ export function deroulerRetour(segments: SegmentsRetour, textes: BullesRetour, m
   const b1 = pose - 0.12
   // Chaque mouvement va à son terme avant le suivant (un battement d'ailes = une demi-boucle) : aucun à-coup.
   const battement = duree('ravi') / 2
-  const b2 = pose + Math.ceil((lecture(textes[0]) - 0.12) / battement) * battement
+  const b2 = pose + Math.ceil((lecture(textes[0], LECTURE_MIN) - 0.12) / battement) * battement
   // La deuxième bulle reste affichée au-dessus de la liste : inutile d'attendre qu'elle soit lue en entier.
   const liste = b2 + duree('doux') + duree('parle')
   return { entend, tourne, pivote, bulles: [b1, b2], liste, bouton: liste + RETARD_LISTE + Math.max(0, mots - 1) * ECART_MOTS + 0.5 }

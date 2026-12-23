@@ -1,5 +1,5 @@
 // Petits dessins en papier plié de la scène « Le retour » (SVG, repère 100 × 100) : traits d'attention, « ! », étoiles.
-import { doux, pop } from '../intro/deroule'
+import { doux, pop } from '../film/temps'
 import { etoiles, EXCLAMATION } from '../intro/dessins'
 import type { DerouleRetour } from './deroule'
 

@@ -14,11 +14,6 @@ export const rappelsMoteur = {
   carteARevoir: { one: '{n} card to review', other: '{n} cards to review' },
   corps: 'Whenever you like, it takes 5 minutes.',
   duel: { devant: 'you’re leading', egalite: 'tied', derriere: 'the ghost leads' },
-  encouragement: {
-    effort: { ro: 'Hai, încă puțin!', fr: 'Come on, a little more effort!' },
-    presque: { ro: 'Ești aproape!', fr: 'You’re almost there!' },
-    toutAinsi: { ro: 'Ține-o tot așa!', fr: 'Keep it up!' },
-  },
   tagFin: 'Almost there',
   tagReste: { one: 'Only one question left', other: 'Only {n} questions left' },
 }

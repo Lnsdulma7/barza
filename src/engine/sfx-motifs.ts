@@ -16,6 +16,8 @@ export type SfxEvent =
   | 'excellent' | 'paire' | 'vulpita'
   // v0.27 : Barza surgit en plein écran aux trois quarts d'une session (« Claque et élan », choisi par Léo le 2026-12-16).
   | 'encouragement'
+  // Même page, scène du 2026-12-23 : Barza arrive en roulé-boulé, puis détale.
+  | 'culbute' | 'detale'
   // v0.29 : pages de célébration, une musique dédiée par page (demande de Léo, 2026-12-16).
   // serie = « Hora de la flamme » (țambal), butin = « Butin du jour » (cuivres), dragon = « Trésor du dragon » (coffre de boss),
   // plein = « Plein ! » (objectif d'XP atteint).
@@ -78,6 +80,17 @@ export const MOTIFS: Record<SfxEvent, Motif> = {
     rafales: [{ at: 0, n: 3, rate: 18, f: 2000 }, { at: 0.28, n: 3, rate: 18, f: 2250 }],
     notes: [[67, 0.55, 0.5], [72, 0.66, 0.55], [76, 0.77, 0.62], [79, 0.9, 0.75, 1.5], [74, 0.9, 0.35, 1.5]],
     bells: [[91, 0.9, 0.4, 1.4]],
+  },
+  // Roulé-boulé : papier froissé, deux chocs sourds en roulant et un troisième sur les fesses (voir encourager/deroule.ts).
+  culbute: {
+    papier: [0, 0.3, 0.62],
+    drums: [[43, 0.11, 0.55, 0.16], [40, 0.68, 0.6, 0.18], [36, 0.96, 0.85, 0.24]],
+    notes: [[52, 0.11, 0.2, 0.4], [49, 0.68, 0.22, 0.4], [45, 0.96, 0.34, 0.5]],
+  },
+  // Il détale : petits pas de bois de plus en plus aigus, puis un froissement quand il file.
+  detale: {
+    papier: [0.42],
+    notes: Array.from({ length: 9 }, (_, i): Note => [64 + (i % 2) * 3 + i, i * 0.065, 0.22 + 0.02 * i, 0.25]),
   },
   // « Hora de la flamme » : țambal pincé, ré majeur syncopé, trille final et accord tenu. Page de série.
   serie: {
@@ -153,6 +166,9 @@ export const VIBRATIONS: Record<SfxEvent, number | number[]> = {
   paire: 30,
   vulpita: [25, 40, 25, 40, 70],
   encouragement: [20, 30, 20, 30, 20, 90, 40, 40, 120],
+  // Bruitages coupés si on ferme la page : pas de vibration, on ne pourrait pas l'arrêter avec eux.
+  culbute: 0,
+  detale: 0,
 }
 
 /** Vibrations sans son (v0.16.3) : cœur perdu (remplace celle de l'erreur, en plus lourd), boss touché,

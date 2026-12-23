@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.186.0 — 2026-12-23
+## 0.187.0 — 2026-12-23
 
 Page « Le retour » animée (validée par Léo, liste A : mots seuls).
 
@@ -8,8 +8,20 @@ Page « Le retour » animée (validée par Léo, liste A : mots seuls).
 - Un seul texte pour les trois durées d'absence ; jamais le nombre de jours manqués. Les mots sont ceux de la session douce, sans traduction, un seul sens par mot (`cartesFaciles` dédoublonné)
 - Images de Barza (229, 2,7 Mo) hors du précache, gardées par le service worker après la première vue (une seule version) ; images illisibles : la page est sautée et reviendra à l'ouverture suivante
 - Textes : français et anglais dans le catalogue ; roumain, espagnol, allemand, italien et russe prêts dans `src/i18n/<langue>/retour.ts` (relecture non native)
-- Remplace l'ancienne scène du feu et les cinq plumes ; `scripts/intro-scene/paquet.py` sert aux deux scènes
+- Remplace l'ancienne scène du feu et les cinq plumes ; `scripts/film/paquet.py` sert aux deux scènes
+- Musique « Retrouvailles » (țambal, clochettes, flûte ; choisie par Léo parmi trois) calée sur la scène : sursaut quand il nous entend, accord de joie au demi-tour, phrase sur « Content de te revoir ! », arpèges sur la deuxième bulle, une note par mot, clochettes sur le bouton. Suit le réglage « Sons » et le toucher qui saute une étape
 - Tests `tests/retour.test.ts`, `cartesFaciles`
+
+## 0.186.0 — 2026-12-23
+
+Barza encourage : une nouvelle scène aux trois quarts d'une session (demande de Léo), au niveau de la scène d'intro.
+
+- **Le roulé-boulé** : sur fond blanc, Barza arrive de la gauche en roulant, atterrit sur les fesses, se tourne aussitôt vers nous et dit « Allez, encore un peu ! », puis bondit et repart en courant par la droite. Une plume retombe derrière lui. Environ 5 secondes
+- La bulle est seulement dans la langue de l'interface. Textes en français et en anglais ; roumain, espagnol, allemand, italien et russe écrits et relus (passe indépendante, non native), prêts pour l'ouverture de ces langues
+- « Plus que 3 questions », la jauge et le bouton sont gardés ; la jauge brille (dégradé, lueur, reflet qui passe) et le drapeau d'arrivée devient une pastille au bout de la jauge. On peut toujours continuer sans attendre la fin
+- Deux sons générés en code : la culbute, puis les petits pas quand il détale. « Claque et élan » reste, calé sur la bulle
+- Images gardées hors connexion. Animations réduites : Barza est déjà là, l'aile levée, avec sa bulle
+- Le lecteur d'images et la bulle de l'intro sont partagés entre les deux scènes (`src/ui/film/`)
 
 ## 0.185.0 — 2026-12-23
 

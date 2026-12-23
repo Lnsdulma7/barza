@@ -1,15 +1,11 @@
 // Petits dessins en papier plié autour de Barza (SVG, repère 100 × 100) : bribes soulevées par le choc,
 // traits et éclairs de douleur, « ! » de surprise, étoiles de joie.
-import { borne, doux, hauteurA, pop, type Deroule } from './deroule'
-
-type Point = readonly [number, number]
-
-const ligne = (points: readonly Point[]) => points.map(([x, y]) => `${x.toFixed(2)} ${y.toFixed(2)}`).join('L')
-export const facette = (points: readonly Point[], couleur: string) =>
-  `<path d="M${ligne(points)}z" fill="${couleur}" stroke="${couleur}" stroke-width=".15" stroke-linejoin="round"/>`
+import { borne, doux, pop } from '../film/temps'
+import { facette, ligne, type Point } from '../film/papier'
+import { hauteurA, type Deroule } from './deroule'
 
 /** Étoile de papier à 4 branches : centre, rayon, angle. */
-export function etoile(x: number, y: number, rayon: number, angle: number): string {
+function etoile(x: number, y: number, rayon: number, angle: number): string {
   if (rayon <= 0.01) return ''
   const pointe = (i: number): Point => {
     const a = (i / 8) * 2 * Math.PI - Math.PI / 2 + angle
