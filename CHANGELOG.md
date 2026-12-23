@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.181.0 — 2026-12-23
+
+Anglais B2, lot 5 : 4 packs (humour, politique et histoire, énergie et environnement, sport ; ≈ 110 mots et expressions hors doublons).
+
+- Leçons : so / such, subjonctif (suggest that he take), unless / as long as / provided that, propositions participiales ; 24 exercices
+- Contrôles : check:content, aller-retour de traduction à l'aveugle, relecture indépendante (non native) par pack, corrections appliquées
+- Les mots déjà présents dans un pack précédent ne sont pas répétés
+
 ## 0.180.0 — 2026-12-23
 
 Anglais B2, lot 4 : 4 packs (technologie, économie, verbes à particule, tourisme ; ≈ 120 mots et expressions hors doublons).
