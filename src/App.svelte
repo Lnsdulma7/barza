@@ -1,5 +1,6 @@
 <script lang="ts">
   import { autoTheme } from './engine/theme-auto'
+  import { DEFAULT_LOOK } from './engine/boutique'
   import { liveQuery } from 'dexie'
   import { setTimbre } from './ui/sfx'
   import { db } from './db/db'
@@ -112,18 +113,22 @@
     document.addEventListener('visibilitychange', vis)
     return () => { clearInterval(t); document.removeEventListener('visibilitychange', vis) }
   })
-  const look = liveQuery(async () => (await db.profile.get('me'))?.look)
+  const look = liveQuery(async () => (await db.profile.get('me'))?.look ?? {})
   $effect(() => {
     const l = $look
+    // Profil pas encore lu : on garde le thème posé par index.html.
+    if (!l) return
     const root = document.documentElement
     // Thème automatique : remplace le thème porté (Ivoire de jour, Broderie la nuit), recalculé chaque minute.
-    const theme = $settings?.themeAuto ? autoTheme(new Date(autoTick), $settings.themeCity) : l?.theme
-    if (theme && theme !== 'broderie') root.dataset.theme = theme
+    const theme = $settings?.themeAuto ? autoTheme(new Date(autoTick), $settings.themeCity) : (l.theme ?? DEFAULT_LOOK.theme)
+    if (theme !== 'broderie') root.dataset.theme = theme
     else delete root.dataset.theme
+    // Copie lue par index.html au prochain lancement, pour ne pas changer de thème sous les yeux.
+    try { localStorage.setItem('storklang.theme', theme) } catch { /* stockage indisponible */ }
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'ivoire' ? '#f8f3e8' : '#17120F')
-    if (l?.frise && l.frise !== 'damier') root.dataset.frise = l.frise
+    if (l.frise && l.frise !== 'damier') root.dataset.frise = l.frise
     else delete root.dataset.frise
-    setTimbre(l?.timbre)
+    setTimbre(l.timbre)
   })
   // Animations au toucher (v0.43) : Braise, Pli de papier, Lueur des lettres.
   $effect(() => installPress())

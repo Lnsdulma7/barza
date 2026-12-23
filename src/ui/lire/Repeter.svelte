@@ -359,7 +359,7 @@
   .spk img { image-rendering: pixelated; flex: none; }
   .init { width: 40px; height: 40px; flex: none; border-radius: 99px; background: var(--surface-2); border: 0; display: grid; place-items: center; font-weight: 700; }
   .init.leo { background: var(--accent-btn); border-color: var(--accent-btn); color: #fff; }
-  .ro { margin: 0; font-family: 'Literata', Georgia, serif; font-size: 22px; line-height: 1.6; color: #efe6da; }
+  .ro { margin: 0; font-family: 'Literata', Georgia, serif; font-size: 22px; line-height: 1.6; color: var(--text); }
   .frp { font-weight: 600; color: var(--text-2); }
   .fr { font-size: 14px; line-height: 1.45; color: var(--text-2); }
 

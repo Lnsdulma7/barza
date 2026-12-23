@@ -57,21 +57,43 @@ export function levelsOfTest(test: PlacementTest): Level[] {
   return LEVELS.filter((l) => present.has(l))
 }
 
-/**
- * Niveau atteint selon le taux de réussite par niveau : on vise le plus haut niveau L dont le taux est ≥ 60 % et dont le
- * niveau juste en dessous est ≥ 70 % ; sinon le plancher du test. Palier d'un niveau qui n'est pas le dernier : 3 si le niveau
- * suivant est ≥ 40 %, 2 si le niveau atteint est ≥ 80 % (≥ 70 % au plancher), sinon 1.
- */
-function decideLevel(levels: Level[], rateOf: (l: Level) => number): { level: Level; tier?: 1 | 2 | 3 } {
-  const n = levels.length
-  for (let k = n - 1; k >= 1; k--) {
-    if (rateOf(levels[k]) >= 0.6 && rateOf(levels[k - 1]) >= 0.7) {
-      if (k === n - 1) return { level: levels[k] }
-      return { level: levels[k], tier: rateOf(levels[k + 1]) >= 0.4 ? 3 : rateOf(levels[k]) >= 0.8 ? 2 : 1 }
-    }
-  }
-  return { level: levels[0], tier: n > 1 && rateOf(levels[1]) >= 0.4 ? 3 : rateOf(levels[0]) >= 0.7 ? 2 : 1 }
+// ——— Estimation du niveau ———
+// Les questions sont choisies au fil des réponses : les niveaux ne sont pas posés à parts égales, un taux de réussite par
+// niveau ne veut donc plus rien dire. On estime une position continue : 0 à 1 = premier niveau du test, 1 à 2 = le suivant…
+// La probabilité de réussir monte avec cette position (réglages choisis par simulation, pas calibrés sur de vraies réponses).
+const HASARD = 0.2
+const PENTE = 3
+const PAS = 10
+
+type Reponse = readonly [niveau: number, juste: boolean]
+
+const chance = (theta: number, d: number) => HASARD + ((1 - HASARD) * 0.98) / (1 + Math.exp(-PENTE * (theta - d - 0.1)))
+
+/** Vraisemblance de chaque position (grille au dixième de niveau), éventuellement pondérée par un a priori. */
+function posterior(n: number, reponses: readonly Reponse[], apriori: (theta: number) => number = () => 1): { theta: number; p: number }[] {
+  return Array.from({ length: n * PAS }, (_, i) => {
+    const theta = (i + 0.5) / PAS
+    const p = reponses.reduce((acc, [d, juste]) => acc * (juste ? chance(theta, d) : 1 - chance(theta, d)), apriori(theta))
+    return { theta, p }
+  })
 }
+
+const moyenne = (grille: { theta: number; p: number }[]) => grille.reduce((s, x) => s + x.theta * x.p, 0) / grille.reduce((s, x) => s + x.p, 0)
+
+/** Niveau le plus probable, et palier (1 à 3) selon la position dans ce niveau ; pas de palier au niveau le plus haut. */
+function decideLevel(levels: Level[], reponses: readonly Reponse[]): { level: Level; tier?: 1 | 2 | 3 } {
+  const grille = posterior(levels.length, reponses)
+  const tranches = levels.map((_, k) => grille.slice(k * PAS, (k + 1) * PAS))
+  const masses = tranches.map((t) => t.reduce((s, x) => s + x.p, 0))
+  const k = masses.indexOf(Math.max(...masses))
+  if (k === levels.length - 1 && k > 0) return { level: levels[k] }
+  const position = moyenne(tranches[k]) - k
+  return { level: levels[k], tier: position < 0.25 ? 1 : position < 0.65 ? 2 : 3 }
+}
+
+const reponsesDe = (levels: Level[], questions: PlacementQuestion[], answers: Record<string, Outcome>): Reponse[] =>
+  questions.filter((q) => answers[q.id] !== undefined).map((q) => [levels.indexOf(q.level), answers[q.id] === 'juste'])
+
 export interface PlacementBlock { id: string; title: Localized; audio?: boolean; questions: PlacementQuestion[] }
 export interface PlacementTest {
   id: string
@@ -108,15 +130,9 @@ export function shuffledChoices(q: PlacementQuestion, rng: () => number = Math.r
   return shuffle([q.answer, ...q.distractors], rng)
 }
 
-const rate = (ok: number, n: number) => (n === 0 ? null : ok / n)
-
 /**
- * Calcule le niveau estimé (règle générale : voir `decideLevel`). Test roumain (B1 à C1) :
- * - C1 si ≥ 60 % de réussite en C1 et ≥ 70 % en B2 ;
- * - sinon B2 si ≥ 60 % en B2 et ≥ 70 % en B1 ;
- * - sinon B1 (plancher du test).
- * Palier B1 : 3 si ≥ 40 % en B2, 2 si ≥ 70 % en B1, sinon 1. Palier B2 : 3 si ≥ 40 % en C1, 2 si ≥ 80 % en B2, sinon 1.
- * Même règle pour l'anglais (A1 à B2). Un niveau sans question répondue (blocs passés) est traité comme non atteint.
+ * Calcule le niveau estimé à partir des seules questions répondues (voir `decideLevel`). Un bloc passé (pas de voix)
+ * ne compte ni juste ni faux ; « Je ne sais pas » compte comme une erreur.
  */
 export function scorePlacement(
   test: PlacementTest,
@@ -127,11 +143,8 @@ export function scorePlacement(
   const answered = questions.filter((q) => answers[q.id] !== undefined)
   const ok = (q: PlacementQuestion) => answers[q.id] === 'juste'
 
-  const byLevel = (l: Level) => {
-    const qs = answered.filter((q) => q.level === l)
-    return rate(qs.filter(ok).length, qs.length) ?? 0
-  }
-  const { level, tier } = decideLevel(levelsOfTest(test), byLevel)
+  const levels = levelsOfTest(test)
+  const { level, tier } = decideLevel(levels, reponsesDe(levels, questions, answers))
 
   // Points forts et points à travailler, par compétence.
   const skills = new Map<string, { ok: number; n: number; minLevel: Level }>()
@@ -177,34 +190,35 @@ export function scorePlacement(
 }
 
 /**
- * Niveau mesuré par bloc, avec les mêmes seuils que le niveau global (C1 : ≥ 60 % en C1 et ≥ 70 % en B2 ; B2 : ≥ 60 % en B2 et
- * ≥ 70 % en B1 ; B1 : ≥ 50 % en B1) ; en dessous, « A2 ». Un bloc sans réponse est absent (rien n'est mesuré).
+ * Niveau mesuré par bloc. Deux ou trois réponses par bloc ne suffisent pas seules : on part du niveau global, que les
+ * réponses du bloc corrigent. Jamais plus haut que la question la plus difficile réussie dans le bloc ; aucune réussite =
+ * sous le plancher du test. Un bloc sans réponse est absent (rien n'est mesuré).
  */
 export function niveauxParBloc(test: PlacementTest, answers: Record<string, Outcome>): NiveauDeBloc[] {
+  const levels = levelsOfTest(test)
+  const global = moyenne(posterior(levels.length, reponsesDe(levels, test.blocks.flatMap((b) => b.questions), answers)))
+  const sousPlancher = LEVELS[Math.max(0, LEVELS.indexOf(levels[0]) - 1)]
   const out: NiveauDeBloc[] = []
   for (const b of test.blocks) {
-    const answered = b.questions.filter((q) => answers[q.id] !== undefined)
-    if (!answered.length) continue
-    const byLevel = (l: Level) => {
-      const qs = answered.filter((q) => q.level === l)
-      return rate(qs.filter((q) => answers[q.id] === 'juste').length, qs.length) ?? 0
+    const reponses = reponsesDe(levels, b.questions, answers)
+    if (!reponses.length) continue
+    const reussies = reponses.filter(([, juste]) => juste).map(([d]) => d)
+    if (!reussies.length) {
+      out.push({ id: b.id, level: sousPlancher })
+      continue
     }
-    const levels = levelsOfTest(test)
-    let level: NiveauBloc = LEVELS[Math.max(0, LEVELS.indexOf(levels[0]) - 1)]
-    if (byLevel(levels[0]) >= 0.5) level = levels[0]
-    for (let k = levels.length - 1; k >= 1; k--) {
-      if (byLevel(levels[k]) >= 0.6 && byLevel(levels[k - 1]) >= 0.7) {
-        level = levels[k]
-        break
-      }
-    }
-    out.push({ id: b.id, level })
+    const grille = posterior(levels.length, reponses, (theta) => Math.exp(-((theta - global) ** 2) / 2))
+    const k = Math.min(Math.floor(moyenne(grille)), Math.max(...reussies))
+    out.push({ id: b.id, level: levels[k] })
   }
   return out
 }
 
 /** Ce que l'apprenant disait savoir (niveau ressenti 1 à 5), en niveaux du CECR : « Tu estimais … ». */
-export const RESSENTI_CECR: Record<Ressenti, string> = { 1: 'A1', 2: 'A1–A2', 3: 'A2–B1', 4: 'B1–B2', 5: 'B2–C1' }
+export function ressentiCecr(r: Ressenti, lang: string = 'ro'): string {
+  const bandes = lang === 'en' ? ['A1', 'A1–A2', 'A2–B1', 'B1–B2', 'B2'] : ['A1', 'A1–A2', 'A2–B1', 'B1–B2', 'B2–C1']
+  return bandes[r - 1]
+}
 
 /** Problèmes de structure ou d'orthographe du test (vérifiés par les tests automatisés). */
 export function checkPlacementTest(test: PlacementTest): string[] {
@@ -228,57 +242,59 @@ export function checkPlacementTest(test: PlacementTest): string[] {
   return out
 }
 
-/**
- * Test unique à longueur adaptative (plus de choix « rapide »/« complet » demandé à l'utilisateur,
- * voir benchmark concurrents 2026-12-22 : aucune app étudiée ne fait poser ce choix).
- * On commence toujours par le cœur (une question par niveau et par bloc, 12 questions). On s'arrête
- * là sur un profil net ; on continue avec les questions restantes sur un profil avancé ou ambigu.
- */
+// ——— Le test : une seule salve, chaque question choisie selon les réponses précédentes ———
 
-/**
- * Le cœur du test, toujours posé en premier (12 questions, rien n'est sauté : voir `shouldContinuePlacement`
- * pour la suite). `startLevel` (déduit du niveau ressenti) ne fait que réordonner les blocs — niveau de
- * départ de chaque bloc — sans changer ni les questions posées ni la règle d'arrêt. À niveau égal dans un
- * bloc, `raisons` fait préférer l'item dont le thème correspond, sinon on garde celui du milieu.
- */
-export function placementCore(test: PlacementTest, startLevel: Level = 'B1', raisons: Raison[] = []): PlacementTest {
+/** Nombre de questions du test, quelle que soit la langue. */
+export const NB_QUESTIONS = 10
+/** Difficulté visée sous la position estimée : la question la plus instructive est un peu en dessous. */
+const MARGE = 0.2
+
+export interface PlacementOptions {
+  /** Niveau de la première question (déduit du niveau ressenti). */
+  startLevel?: Level
+  /** À niveau égal, préfère une question du même thème. */
+  raisons?: Raison[]
+  /** Faux sans voix pour l'écoute : les blocs audio sont écartés et les autres se partagent les questions. */
+  audio?: boolean
+}
+
+/** Questions par bloc : 10 réparties dans l'ordre des blocs (roumain 3, 3, 2, 2 ; anglais 4, 3, 3). */
+function quotas(test: PlacementTest, audio: boolean): { block: PlacementBlock; n: number }[] {
+  const blocks = test.blocks.filter((b) => audio || !b.audio)
+  return blocks.map((block, i) => ({ block, n: Math.min(block.questions.length, Math.floor(NB_QUESTIONS / blocks.length) + (i < NB_QUESTIONS % blocks.length ? 1 : 0)) }))
+}
+
+export function placementLength(test: PlacementTest, { audio = true }: PlacementOptions = {}): number {
+  return quotas(test, audio).reduce((s, x) => s + x.n, 0)
+}
+
+/** Question suivante et son bloc, ou `null` quand le test est fini. Le même passé donne toujours la même question. */
+export function nextQuestion(
+  test: PlacementTest,
+  answers: Record<string, Outcome>,
+  { startLevel, raisons = [], audio = true }: PlacementOptions = {},
+): { block: PlacementBlock; question: PlacementQuestion } | null {
   const levels = levelsOfTest(test)
-  const start = levels.includes(startLevel) ? startLevel : levels[0]
-  const order = [start, ...levels.filter((l) => l !== start)]
-  const blocks = test.blocks.map((b) => {
-    const picked: PlacementQuestion[] = []
-    for (const level of order) {
-      const qs = b.questions.filter((q) => q.level === level)
-      if (!qs.length) continue
-      const themed = raisons.length ? qs.filter((q) => q.theme?.some((th) => raisons.includes(th))) : []
-      const pool = themed.length ? themed : qs
-      picked.push(pool[Math.floor((pool.length - 1) / 2)])
-    }
-    return { ...b, questions: picked }
-  })
-  return { ...test, blocks }
+  const passe = reponsesDe(levels, test.blocks.flatMap((b) => b.questions), answers)
+  const vise = passe.length ? moyenne(posterior(levels.length, passe)) - MARGE : Math.max(0, levels.indexOf(startLevel ?? levels[0]))
+  for (const { block, n } of quotas(test, audio)) {
+    if (block.questions.filter((q) => answers[q.id] !== undefined).length >= n) continue
+    const reste = block.questions.filter((q) => answers[q.id] === undefined)
+    const ecart = (q: PlacementQuestion) => Math.abs(levels.indexOf(q.level) - vise)
+    const niveau = [...reste].sort((a, b) => ecart(a) - ecart(b) || levels.indexOf(a.level) - levels.indexOf(b.level))[0].level
+    const qs = reste.filter((q) => q.level === niveau)
+    const themed = raisons.length ? qs.filter((q) => q.theme?.some((th) => raisons.includes(th))) : []
+    const pool = themed.length ? themed : qs
+    return { block, question: pool[Math.floor((pool.length - 1) / 2)] }
+  }
+  return null
 }
 
-/** Les questions restantes (hors cœur), posées seulement si le cœur ne suffit pas à conclure. */
-export function placementContinuation(test: PlacementTest, core: PlacementTest): PlacementTest {
-  const asked = new Set(core.blocks.flatMap((b) => b.questions.map((q) => q.id)))
-  const blocks = test.blocks
-    .map((b) => ({ ...b, questions: b.questions.filter((q) => !asked.has(q.id)) }))
-    .filter((b) => b.questions.length > 0)
-  return { ...test, blocks }
-}
-
-/**
- * Faut-il continuer après le cœur (12 questions), ou s'arrêter là ?
- * Avis (benchmark 2026-12-22) : on s'arrête sur un profil net — débutant (B1 palier 1), B1 solide
- * (palier 2), ou un sans-faute (rien à affiner : le cœur a déjà posé la seule question C1 de chaque
- * bloc, la continuation n'apporte que du B1/B2 en plus). On continue sur un profil avancé ou ambigu
- * avec au moins une erreur — B1 palier 3 (proche de B2), ou B2/C1 — pour affiner le niveau par
- * compétence, comme le font Duolingo, Glossika ou Immerse.
- */
-export function shouldContinuePlacement(coreResult: PlacementResult, floor: Level = 'B1'): boolean {
-  if (coreResult.correct === coreResult.total) return false
-  return coreResult.level !== floor || coreResult.tier === 3
+/** Remplissage de la jauge (0 à 1) : les réponses données sur les réponses données et restantes. */
+export function placementProgress(test: PlacementTest, answers: Record<string, Outcome>, { audio = true }: PlacementOptions = {}): number {
+  const faites = Object.keys(answers).length
+  const restantes = quotas(test, audio).reduce((s, { block, n }) => s + Math.max(0, n - block.questions.filter((q) => answers[q.id] !== undefined).length), 0)
+  return faites + restantes === 0 ? 0 : faites / (faites + restantes)
 }
 
 // ——— Premier lancement ———

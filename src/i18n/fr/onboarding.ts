@@ -69,7 +69,7 @@ export const onboarding = {
 
 export const testPause = {
   titre: 'Test de niveau en pause',
-  detail: 'Question {n} sur {max} · environ {min} min',
+  detail: 'Tes réponses sont gardées · environ {min} min',
   reprendre: 'Reprendre le test',
 } as const
 
@@ -81,15 +81,8 @@ export const placementTest = {
   avancementAria: 'Avancement du test',
   quitterAria: 'Quitter le test',
   bloc: '{titre}',
-  question: '{n}/{max}',
-  questionMax: '{n}/{max} max',
-  onContinue: 'Tu t’en sors bien !',
-  onContinueTexte: 'Dernière ligne droite pour affiner ta routine d’apprentissage.',
   entree: 'Maintenant, voyons où tu en es',
   cEstParti: 'C’est parti',
-  blocPasse: 'Bloc écoute passé',
-  blocPasseTexte: 'Aucune voix roumaine n’est disponible sur ce téléphone. Ce bloc ne compte pas dans ton résultat ; tu pourras refaire le test depuis le Profil une fois la voix installée.',
-  continuer: 'Continuer',
   reecouterAria: 'Réécouter la phrase',
   plusLentement: 'Plus lentement',
   reponsesAria: 'Réponses',
