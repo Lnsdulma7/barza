@@ -114,8 +114,8 @@
   .top { display: flex; justify-content: space-between; align-items: center; min-height: 36px; }
   .why { font-size: 13px; font-weight: 700; }
   /* Petits écrans : la clairière rétrécit pour que « Jouer » reste visible, Vulpița toujours en entier. */
-  .ill :global(.vscene) { aspect-ratio: auto !important; height: clamp(120px, min(calc((100vw - 36px) / 1.3), calc(50dvh - 140px)), 420px); }
-  .ill { flex: none; border-radius: 20px; overflow: hidden; line-height: 0; margin-top: 12px; box-shadow: 0 6px 18px rgba(0, 0, 0, .18); }
+  .ill :global(.vscene) { aspect-ratio: auto !important; height: clamp(120px, min(calc(min(100vw - 36px, 560px) / 1.3), calc(50dvh - 140px)), 420px); }
+  .ill { flex: none; align-self: center; width: min(100%, 560px, max(228px, calc((50dvh - 140px) * 1.9))); border-radius: 20px; overflow: hidden; line-height: 0; margin-top: 12px; box-shadow: 0 6px 18px rgba(0, 0, 0, .18); }
   .k { font-size: 13px; font-weight: 800; letter-spacing: .02em; margin-top: 16px; opacity: .9; }
   .chip { display: inline-flex; align-items: center; gap: 6px; background: rgba(255, 253, 248, .2); border-radius: 999px; padding: 3px 10px; font-size: 13px; font-weight: 800; }
   .ro { font-size: 26px; font-weight: 800; line-height: 1.15; margin-top: 4px; }

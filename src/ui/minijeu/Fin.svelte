@@ -61,6 +61,7 @@
   .fin { display: flex; flex-direction: column; gap: 12px; min-height: calc(100dvh - 32px - env(safe-area-inset-top)); }
   .grow { flex: 1; }
   .top { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; }
+  .top img { margin-bottom: 6px; }
   h1 { margin: 0; font-size: 30px; font-weight: 700; }
   .gain { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
   .gain b { font-family: var(--font-title); font-size: 22px; color: var(--accent); }

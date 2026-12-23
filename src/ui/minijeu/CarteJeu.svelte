@@ -78,7 +78,7 @@
   @keyframes resp { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(1.015); } }
   @media (prefers-reduced-motion: reduce) { .fox { animation: none; } }
   :global(.reduce-motion) .fox { animation: none; }
-  @container (max-width: 300px) { .t { font-size: 17px; } }
+  @container (max-width: 300px) { .jdj { --H: 72cqw; } .t { font-size: 17px; } }
   .cmp { position: relative; display: flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; }
   .px { image-rendering: pixelated; flex: none; }
   .hrt { vertical-align: -3px; margin: 0 1px; image-rendering: pixelated; }
