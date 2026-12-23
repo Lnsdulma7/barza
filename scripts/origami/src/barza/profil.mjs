@@ -7,8 +7,8 @@ import { BOUCHE, POSES, modele, squelette } from './modele.mjs'
 
 export { POSES }
 
-const YAW = 86
-const ELEVATION = 0.12
+const YAW = 86 // degrés : presque plein profil
+const ELEVATION = 0.12 // radians : la caméra regarde à peine de haut
 const ECHELLE = 14.7
 const SOL = { x: 35.5, y: 83 }
 /** Classe d'animation de chaque humeur (src/ui/Cigogne.svelte). */

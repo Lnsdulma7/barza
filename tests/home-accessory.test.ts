@@ -37,6 +37,7 @@ describe('scène épurée de l’accueil (v0.56)', () => {
   })
   it('chaque scène a une Barza agrandie qui saute, avec une place pour l’accessoire', () => {
     for (const svg of Object.values(epurees)) {
+      for (const zone of ['<!--ACC-TETE-->', '<!--ACC-CORPS-->']) expect(svg.split(zone)).toHaveLength(2)
       expect(svg).toContain('<g class="stork"><svg x="-9" y="40" width="136" height="136" viewBox="-2 8 80 80"')
       expect(withAccessory(svg, 'chapeau')).toContain(ACCESSOIRES.chapeau.calque)
     }

@@ -201,10 +201,10 @@ function scene2(sn = 'printemps', moment = 'jour', flag = 'md', astre = 'std') {
 .${u} .owd{stroke-dasharray:60 200;animation:${u}wd 9s ease-in-out infinite}
 .${u} .otr{transform-box:fill-box;transform-origin:50% 100%;animation:${u}t 5s ease-in-out infinite alternate}
 .${u} .up{animation:${u}br 3.2s ease-in-out infinite}
-.${u} .leg2{transform-box:view-box;transform-origin:44px 61px;animation:${u}lg 3.2s ease-in-out infinite}
-.${u} .pan{transform-box:view-box;transform-origin:56px 47px;animation:${u}pn 2.4s ease-in-out infinite}
-.${u} .tuft{transform-box:view-box;transform-origin:43px 21px;animation:${u}tf 3.2s ease-in-out infinite}
-.${u} .fan{transform-box:view-box;transform-origin:29px 54px;animation:${u}fn 3.2s ease-in-out infinite}
+.${u} .leg2{transform-box:view-box;transform-origin:40px 67px;animation:${u}lg 3.2s ease-in-out infinite}
+.${u} .pan{transform-box:view-box;transform-origin:44px 49px;animation:${u}pn 2.4s ease-in-out infinite}
+.${u} .tuft{transform-box:view-box;transform-origin:34px 21px;animation:${u}tf 3.2s ease-in-out infinite}
+.${u} .fan{transform-box:view-box;transform-origin:27px 60px;animation:${u}fn 3.2s ease-in-out infinite}
 @keyframes ${u}r{to{transform:rotate(360deg)}}
 @keyframes ${u}bg{0%{transform:scale(1)}100%{transform:scale(1.035)}}
 @keyframes ${u}c{to{transform:translateX(16px)}}

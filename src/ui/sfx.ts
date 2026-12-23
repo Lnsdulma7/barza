@@ -200,16 +200,16 @@ export async function unlockAudio(ms = 300): Promise<boolean> {
 }
 
 /** Joue le motif d'un événement, sans lire les réglages (page d'essai, tests). */
-export function playMotif(ev: SfxEvent, timbre: Timbre = current): boolean {
+export function playMotif(ev: SfxEvent, timbre: Timbre = current, sortie?: AudioNode): boolean {
   const c = audio()
   if (!c || !master) return false
   const t = c.currentTime + 0.02
   const motif = MOTIFS[ev]
-  let out: AudioNode = master
+  let out: AudioNode = sortie ?? master
   if (motif.gain && motif.gain !== 1) {
     const bus = c.createGain()
     bus.gain.value = motif.gain
-    bus.connect(master)
+    bus.connect(out)
     out = bus
   }
   for (const [n, at, vel, len = 1] of motif.notes) {
@@ -241,6 +241,21 @@ async function releaseSpeech(ev: SfxEvent): Promise<void> {
   if (!sp.speaking && !sp.pending) return
   sp.cancel()
   await new Promise((r) => setTimeout(r, DUCK_RELEASE_MS))
+}
+
+/** Joue un motif qu'on peut interrompre : renvoie de quoi le faire taire (rien si le son est coupé). */
+export async function motifCoupable(ev: SfxEvent): Promise<() => void> {
+  const s = { ...DEFAULT_SETTINGS, ...(await db.settings.get('me')) }
+  const c = audio()
+  if (!s.sounds || !c || !master) return () => {}
+  const bus = c.createGain()
+  bus.connect(master)
+  try {
+    playMotif(ev, current, bus)
+  } catch {
+    // Audio indisponible : on reste silencieux.
+  }
+  return () => bus.gain.setTargetAtTime(0, c.currentTime, 0.04)
 }
 
 /** Retour d'un événement : son et vibration, chacun selon son interrupteur. */

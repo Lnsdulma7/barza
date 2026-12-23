@@ -97,9 +97,9 @@ ACC.chapeau = () => blob('#e8c46a', ell(20, 24, 18, 4.4, 0, 12, .2), [20, 23], 2
 const ACC_NOM = { sac: 'Sac de voyage', chapeau: 'Chapeau de paille', lunettes: 'Lunettes de soleil', ghiocel: 'Perce-neige', cozonac: 'Cozonac', martisor: 'Mărțișor', caciula: 'Căciulă', couronne: 'Couronne de fleurs', raisin: 'Grappe de raisin', toque: 'Toque de diplômée', fluier: 'Fluier', batista: 'Batistă brodée', spice: 'Coroniță d’épis' };
 // Placement sur Barza de profil (repère du sprite -2 8 80 80) : x, y, taille, rotation, écrasement en hauteur (couronnes vues de côté).
 const ACC_AT = {
-  sac: [23, 54, 22, -4], chapeau: [16.5, 4, 38, -6], lunettes: [32.4, 23.4, 20, 0], ghiocel: [43.8, 36, 22, 70], cozonac: [23, 55, 21, -6],
-  martisor: [39.6, 47.4, 21, 26], caciula: [18.5, 8, 34, -5, .74], couronne: [16, 13, 40, -6, .46], raisin: [56, 34.6, 17, 0],
-  toque: [19.5, 2, 33, -6], fluier: [52.5, 26.5, 22, 80], batista: [36.5, 61, 13, -6], spice: [20.5, 1.5, 31, -5],
+  sac: [23, 54, 22, -4], chapeau: [16.5, 4, 38, -6], lunettes: [32.4, 23.4, 20, 0], ghiocel: [43.8, 36, 22, 40], cozonac: [23, 55, 21, -6],
+  martisor: [33, 47.4, 21, 20], caciula: [18.5, 8, 34, -5, .74], couronne: [19, 12, 36, -6, .42], raisin: [56, 34.6, 17, 0],
+  toque: [19.5, 2, 33, -6], fluier: [62.3, 35.6, 22, 100], batista: [30, 57, 13, -6], spice: [24, 0, 25, -5],
 };
 
 /* Barza lui-même (7 humeurs) : scripts/origami/src/barza/. */

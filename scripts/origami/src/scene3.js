@@ -115,10 +115,10 @@ function sceneMin2(sn = 'printemps', moment = 'jour', theme = 'ivoire', soleil =
 .${u} .ospk{animation:${u}k 2.4s linear infinite}
 .${u} .opf{animation:${u}p 10s linear infinite}
 .${u} .up{animation:${u}br 3.2s ease-in-out infinite}
-.${u} .leg2{transform-box:view-box;transform-origin:44px 61px;animation:${u}lg 3.2s ease-in-out infinite}
-.${u} .pan{transform-box:view-box;transform-origin:56px 47px;animation:${u}pn 2.4s ease-in-out infinite}
-.${u} .tuft{transform-box:view-box;transform-origin:43px 21px;animation:${u}tf 3.2s ease-in-out infinite}
-.${u} .fan{transform-box:view-box;transform-origin:29px 54px;animation:${u}fn 3.2s ease-in-out infinite}
+.${u} .leg2{transform-box:view-box;transform-origin:40px 67px;animation:${u}lg 3.2s ease-in-out infinite}
+.${u} .pan{transform-box:view-box;transform-origin:44px 49px;animation:${u}pn 2.4s ease-in-out infinite}
+.${u} .tuft{transform-box:view-box;transform-origin:34px 21px;animation:${u}tf 3.2s ease-in-out infinite}
+.${u} .fan{transform-box:view-box;transform-origin:27px 60px;animation:${u}fn 3.2s ease-in-out infinite}
 @keyframes ${u}r{to{transform:rotate(360deg)}}
 @keyframes ${u}bg{0%{transform:scale(1)}100%{transform:scale(1.03)}}
 @keyframes ${u}f{0%{transform:scale(1,1) skewX(0)}100%{transform:scale(.93,1.1) skewX(-4deg)}}

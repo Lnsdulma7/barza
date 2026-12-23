@@ -130,7 +130,7 @@
     } catch { /* stockage indisponible : pas d'annonce */ }
   })
 
-  // Accessoires du Vestiaire : pas encore dessinés pour cette Barza en trois-quarts (calques images, pas de repère <!--ACC-->).
+  // Accessoires du Vestiaire : pas encore dessinés pour cette Barza en trois-quarts (calques images, pas de repère <!--ACC-TETE--> et <!--ACC-CORPS-->).
   let html = $derived(svg)
 
   // Toucher Barza : elle saute, claque du bec (cri) et répond dans la bulle quelques secondes.

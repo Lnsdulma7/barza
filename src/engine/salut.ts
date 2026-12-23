@@ -13,5 +13,5 @@ export const ECLOSION = 1150
 
 /** Durée de l'animation (ms), ou écran fixe plus court si les animations sont réduites. */
 export function dureeOuverture(reduire: boolean): number {
-  return reduire ? 600 : 2400
+  return reduire ? 900 : 3200
 }

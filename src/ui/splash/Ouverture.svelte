@@ -9,7 +9,7 @@
   import { dureeOuverture, ECLOSION, salut } from '../../engine/salut'
   import { PaperStage } from '../origami/paper'
   import { tri } from '../origami/prims.js'
-  import { buzz, feedback, unlockAudio } from '../sfx'
+  import { buzz, motifCoupable, unlockAudio } from '../sfx'
   import { finOuverture } from './fin'
 
   const CREME = ['#f6eee2', '#efe3cc']
@@ -38,20 +38,22 @@
 
   // Musique selon l'interrupteur Sons. Chrome laisse jouer le son sans geste pour une app installée sur l'écran
   // d'accueil ; sinon rien n'est programmé : le son ne part jamais en retard, hors de l'ouverture.
-  let joue = false
+  // Elle suit le mouvement : pas de musique quand les animations sont réduites.
+  let taire = () => {}
   async function musique() {
-    if (joue) return
-    if (!(await unlockAudio()) || joue) return
-    joue = true
-    void feedback('ouverture')
+    if (!(await unlockAudio()) || sortie) return
+    const couper = await motifCoupable('ouverture')
+    if (sortie) couper()
+    else taire = couper
   }
-  void musique()
+  if (!reduire) void musique()
 
+  let eclosion: ReturnType<typeof setTimeout> | undefined
   $effect(() => {
     if (reduire || !confettis || !barza) return
     const papier = new PaperStage(confettis)
     const { left, top, width, height } = barza.getBoundingClientRect()
-    const eclosion = setTimeout(() => {
+    eclosion = setTimeout(() => {
       papier.burst(left + width / 2, top + height / 2, { n: 50, colors: CONFETTIS, speed: 7, up: 2, gravity: 0.12, size: 0.8 })
       void buzz([20, 30, 60])
     }, ECLOSION)
@@ -63,12 +65,18 @@
     sortie = true
     setTimeout(() => { visible = false; finOuverture() }, reduire ? 0 : 250)
   }
+  /** Un toucher passe l'ouverture : le son et la vibration à venir s'arrêtent avec elle. */
+  function passer() {
+    taire()
+    clearTimeout(eclosion)
+    fermer()
+  }
   setTimeout(fermer, dureeOuverture(reduire))
 </script>
 
 {#if visible}
   <!-- svelte-ignore a11y_click_events_have_key_events -->
-  <div class="ouv" class:sortie class:fixe={reduire} style:--eclosion="{ECLOSION}ms" onclick={fermer} role="presentation" aria-hidden="true">
+  <div class="ouv" class:sortie class:fixe={reduire} style:--eclosion="{ECLOSION}ms" onclick={passer} role="presentation" aria-hidden="true">
     <div class="pli">
       <svg class="feuille" viewBox="-120 -120 240 240">
         {#each coins as coin, i}<g class="coin" style:--d="{150 + i * 200}ms">{@html coin}</g>{/each}

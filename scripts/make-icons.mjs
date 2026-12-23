@@ -24,7 +24,8 @@ function melange(a, b, part) {
 function fond() {
   const bords = ['0,0', '56,0', '100,0', '100,46', '100,100', '44,100', '0,100', '0,52']
   const lumiere = [0.12, 0.05, -0.02, -0.12, -0.2, -0.12, 0, 0.1]
-  return bords.map((bord, i) => {
+  // L'aplat dessous évite un liseré clair entre deux pans.
+  return `<rect width="100" height="100" fill="${ROUGE}"/>` + bords.map((bord, i) => {
     const couleur = lumiere[i] > 0 ? melange(ROUGE, '#ff8a70', lumiere[i]) : melange(ROUGE, '#3a0a10', -lumiere[i])
     return `<polygon points="${bord} ${bords[(i + 1) % 8]} 42,40" fill="${couleur}" stroke="${couleur}" stroke-width=".3"/>`
   }).join('')
@@ -51,7 +52,7 @@ const badge = () => `<defs>${SILHOUETTE}</defs><g filter="url(#contour)">${place
 
 const PLEINE = 80
 const MASQUABLE = 70 // tient dans le cercle garanti par les icônes masquables du web (80 %)
-const ADAPTATIVE = 55 // tient dans le cercle garanti par les icônes adaptatives d'Android (61 %)
+const ADAPTATIVE = 52 // tient dans le cercle garanti par les icônes adaptatives d'Android (61 %)
 
 const RES = 'android/app/src/main/res'
 const DENSITES = { mdpi: 48, hdpi: 72, xhdpi: 96, xxhdpi: 144, xxxhdpi: 192 }
