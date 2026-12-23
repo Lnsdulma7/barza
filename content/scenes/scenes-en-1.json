@@ -1,0 +1,683 @@
+{
+  "version": "1.0.0",
+  "pack": "core.en.a1",
+  "note": "Scènes de la session du jour en anglais : 5 éléments par scène, entre crochets ; refs dans l'ordre des crochets. Texte appris sous `text`.",
+  "scenes": [
+    {
+      "id": "scene.en.hello",
+      "title": "A warm welcome",
+      "where": {
+        "fr": "Chez Nan Peggy, à Londres"
+      },
+      "words": [
+        "voc.en.salutations.hello",
+        "voc.en.salutations.please",
+        "voc.en.salutations.thanks",
+        "voc.en.salutations.sorry",
+        "voc.en.salutations.goodbye"
+      ],
+      "lines": [
+        {
+          "who": "olly",
+          "text": "[Hello], Nan Peggy! Can I come in, [please]?",
+          "fr": "Bonjour, Nan Peggy ! Je peux entrer, s'il te plaît ?",
+          "refs": [
+            "voc.en.salutations.hello",
+            "voc.en.salutations.please"
+          ]
+        },
+        {
+          "who": "peggy",
+          "text": "[Hello], Olly! Come in, come in.",
+          "fr": "Bonjour, Olly ! Entre, entre.",
+          "refs": [
+            "voc.en.salutations.hello"
+          ]
+        },
+        {
+          "who": "olly",
+          "text": "I'm [sorry] I'm late. The bus was slow.",
+          "fr": "Je suis désolé d'être en retard. Le bus était lent.",
+          "refs": [
+            "voc.en.salutations.sorry"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "peggy",
+          "text": "Is that tea for me? [Thanks], dear!",
+          "fr": "C'est du thé pour moi ? Merci, mon chéri !",
+          "refs": [
+            "voc.en.salutations.thanks"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "peggy",
+          "text": "Stay for lunch. Then you can say [goodbye].",
+          "fr": "Reste déjeuner. Ensuite tu pourras dire au revoir.",
+          "refs": [
+            "voc.en.salutations.goodbye"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.en.names",
+      "title": "New friends",
+      "where": {
+        "fr": "Dans le jardin de Nan Peggy"
+      },
+      "words": [
+        "voc.en.salutations.name",
+        "voc.en.salutations.meet",
+        "voc.en.salutations.nice",
+        "voc.en.salutations.you",
+        "voc.en.salutations.friend"
+      ],
+      "lines": [
+        {
+          "who": "rosie",
+          "text": "Hi! What's your [name]?",
+          "fr": "Salut ! Comment tu t'appelles ?",
+          "refs": [
+            "voc.en.salutations.name"
+          ]
+        },
+        {
+          "who": "olly",
+          "text": "I'm Olly. Are [you] a [friend] of Nan Peggy?",
+          "fr": "Je suis Olly. Tu es une amie de Nan Peggy ?",
+          "refs": [
+            "voc.en.salutations.you",
+            "voc.en.salutations.friend"
+          ]
+        },
+        {
+          "who": "rosie",
+          "text": "Yes, I'm Rosie. [Nice] to [meet] you!",
+          "fr": "Oui, je suis Rosie. Enchantée !",
+          "refs": [
+            "voc.en.salutations.nice",
+            "voc.en.salutations.meet"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.en.daytime",
+      "title": "Time of day",
+      "where": {
+        "fr": "Sur le marché de Windsor"
+      },
+      "words": [
+        "voc.en.salutations.morning",
+        "voc.en.salutations.afternoon",
+        "voc.en.salutations.evening",
+        "voc.en.salutations.today",
+        "voc.en.salutations.tomorrow"
+      ],
+      "lines": [
+        {
+          "who": "dev",
+          "text": "Good [morning]! Are you busy [today]?",
+          "fr": "Bonjour ! Tu es occupée aujourd'hui ?",
+          "refs": [
+            "voc.en.salutations.morning",
+            "voc.en.salutations.today"
+          ]
+        },
+        {
+          "who": "rosie",
+          "text": "I'm not busy this [afternoon]. I'm free after lunch.",
+          "fr": "Je ne suis pas occupée cet après-midi. Je suis libre après le déjeuner.",
+          "refs": [
+            "voc.en.salutations.afternoon"
+          ]
+        },
+        {
+          "who": "dev",
+          "text": "Great. Do you want to come for dinner this [evening]?",
+          "fr": "Super. Tu veux venir dîner ce soir ?",
+          "refs": [
+            "voc.en.salutations.evening"
+          ]
+        },
+        {
+          "who": "rosie",
+          "text": "I can't tonight, but I'm free [tomorrow].",
+          "fr": "Pas ce soir, mais je suis libre demain.",
+          "refs": [
+            "voc.en.salutations.tomorrow"
+          ],
+          "mood": "pensif"
+        }
+      ]
+    },
+    {
+      "id": "scene.en.fine",
+      "title": "How are you?",
+      "where": {
+        "fr": "Dans le train pour Sherwood"
+      },
+      "words": [
+        "voc.en.salutations.fine",
+        "voc.en.salutations.good",
+        "voc.en.salutations.great",
+        "voc.en.salutations.understand",
+        "voc.en.salutations.repeat"
+      ],
+      "lines": [
+        {
+          "who": "hamish",
+          "text": "You look tired. Are you [fine]?",
+          "fr": "Tu vas bien ? Tu as l'air fatigué.",
+          "refs": [
+            "voc.en.salutations.fine"
+          ]
+        },
+        {
+          "who": "dev",
+          "text": "I'm [good], thanks. It's a [great] day!",
+          "fr": "Je vais bien, merci. C'est une belle journée !",
+          "refs": [
+            "voc.en.salutations.good",
+            "voc.en.salutations.great"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "hamish",
+          "text": "Sorry, I don't [understand]. Can you [repeat] that?",
+          "fr": "Désolé, je ne comprends pas. Tu peux répéter ?",
+          "refs": [
+            "voc.en.salutations.understand",
+            "voc.en.salutations.repeat"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "dev",
+          "text": "I said it's a great day. I'm very happy.",
+          "fr": "J'ai dit que c'est une belle journée. Je suis très content.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "scene.en.languages",
+      "title": "Which language?",
+      "where": {
+        "fr": "Au café de la gare"
+      },
+      "words": [
+        "voc.en.salutations.speak",
+        "voc.en.salutations.english",
+        "voc.en.salutations.french",
+        "voc.en.salutations.yes",
+        "voc.en.salutations.no"
+      ],
+      "lines": [
+        {
+          "who": "morwenna",
+          "text": "Do you [speak] [French], Olly?",
+          "fr": "Tu parles français, Olly ?",
+          "refs": [
+            "voc.en.salutations.speak",
+            "voc.en.salutations.french"
+          ]
+        },
+        {
+          "who": "olly",
+          "text": "[Yes], a little. And you?",
+          "fr": "Oui, un peu. Et vous ?",
+          "refs": [
+            "voc.en.salutations.yes"
+          ]
+        },
+        {
+          "who": "morwenna",
+          "text": "I speak [English] and a little French. But my husband says [no] to French!",
+          "fr": "Je parle anglais et un peu français. Mais mon mari dit non au français !",
+          "refs": [
+            "voc.en.salutations.english",
+            "voc.en.salutations.no"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.en.greetings",
+      "title": "Polite phrases",
+      "where": {
+        "fr": "À la porte de Morwenna"
+      },
+      "words": [
+        "exp.en.salutations.good-morning",
+        "exp.en.salutations.how-are-you",
+        "exp.en.salutations.im-fine",
+        "exp.en.salutations.and-you",
+        "exp.en.salutations.nice-to-meet-you"
+      ],
+      "lines": [
+        {
+          "who": "olly",
+          "text": "[Good morning.] [How are you?]",
+          "fr": "Bonjour. Comment allez-vous ?",
+          "refs": [
+            "exp.en.salutations.good-morning",
+            "exp.en.salutations.how-are-you"
+          ]
+        },
+        {
+          "who": "morwenna",
+          "text": "[I'm fine, thank you.] [And you?]",
+          "fr": "Je vais bien, merci. Et vous ?",
+          "refs": [
+            "exp.en.salutations.im-fine",
+            "exp.en.salutations.and-you"
+          ]
+        },
+        {
+          "who": "olly",
+          "text": "Very well. I'm Olly, Rosie's friend. [Nice to meet you.]",
+          "fr": "Très bien. Je suis Olly, l'ami de Rosie. Enchanté.",
+          "refs": [
+            "exp.en.salutations.nice-to-meet-you"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "morwenna",
+          "text": "Come in. The kettle is on.",
+          "fr": "Entrez. La bouilloire chauffe.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "scene.en.introductions",
+      "title": "Introductions",
+      "where": {
+        "fr": "Dans un pub de Sherwood"
+      },
+      "words": [
+        "exp.en.salutations.my-name-is",
+        "exp.en.salutations.whats-your-name",
+        "exp.en.salutations.where-from",
+        "exp.en.salutations.im-from",
+        "exp.en.salutations.excuse-me"
+      ],
+      "lines": [
+        {
+          "who": "hamish",
+          "text": "[Excuse me.] [What's your name?]",
+          "fr": "Excusez-moi. Comment vous appelez-vous ?",
+          "refs": [
+            "exp.en.salutations.excuse-me",
+            "exp.en.salutations.whats-your-name"
+          ]
+        },
+        {
+          "who": "dev",
+          "text": "[My name is Dev.] And you?",
+          "fr": "Je m'appelle Dev. Et vous ?",
+          "refs": [
+            "exp.en.salutations.my-name-is"
+          ]
+        },
+        {
+          "who": "hamish",
+          "text": "I'm Hamish. [Where are you from?]",
+          "fr": "Je suis Hamish. D'où venez-vous ?",
+          "refs": [
+            "exp.en.salutations.where-from"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "dev",
+          "text": "[I'm from London.] My family is from India.",
+          "fr": "Je viens de Londres. Ma famille vient d'Inde.",
+          "refs": [
+            "exp.en.salutations.im-from"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.en.family1",
+      "title": "My family",
+      "where": {
+        "fr": "Chez Rosie"
+      },
+      "words": [
+        "voc.en.famille.family",
+        "voc.en.famille.mother",
+        "voc.en.famille.father",
+        "voc.en.famille.brother",
+        "voc.en.famille.sister"
+      ],
+      "lines": [
+        {
+          "who": "rosie",
+          "text": "This is my [family]. Meet my [mother] and my [father].",
+          "fr": "Voici ma famille. Je te présente ma mère et mon père.",
+          "refs": [
+            "voc.en.famille.family",
+            "voc.en.famille.mother",
+            "voc.en.famille.father"
+          ]
+        },
+        {
+          "who": "olly",
+          "text": "Nice! Do you have a [brother]?",
+          "fr": "Sympa ! Tu as un frère ?",
+          "refs": [
+            "voc.en.famille.brother"
+          ]
+        },
+        {
+          "who": "rosie",
+          "text": "Yes, and a [sister]. She's at school.",
+          "fr": "Oui, et une sœur. Elle est à l'école.",
+          "refs": [
+            "voc.en.famille.sister"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.en.family2",
+      "title": "Grandparents and cousins",
+      "where": {
+        "fr": "À la fête de famille"
+      },
+      "words": [
+        "voc.en.famille.grandmother",
+        "voc.en.famille.grandfather",
+        "voc.en.famille.uncle",
+        "voc.en.famille.aunt",
+        "voc.en.famille.cousin"
+      ],
+      "lines": [
+        {
+          "who": "rosie",
+          "text": "My [grandmother] is ninety today!",
+          "fr": "Ma grand-mère a quatre-vingt-dix ans aujourd'hui !",
+          "refs": [
+            "voc.en.famille.grandmother"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "peggy",
+          "text": "And your [grandfather] is making the cake.",
+          "fr": "Et ton grand-père fait le gâteau.",
+          "refs": [
+            "voc.en.famille.grandfather"
+          ]
+        },
+        {
+          "who": "rosie",
+          "text": "My [uncle] and my [aunt] are coming from Leeds.",
+          "fr": "Mon oncle et ma tante viennent de Leeds.",
+          "refs": [
+            "voc.en.famille.uncle",
+            "voc.en.famille.aunt"
+          ]
+        },
+        {
+          "who": "olly",
+          "text": "Is your [cousin] coming too?",
+          "fr": "Ton cousin vient aussi ?",
+          "refs": [
+            "voc.en.famille.cousin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.en.family3",
+      "title": "Little ones",
+      "where": {
+        "fr": "Dans le salon de Nan Peggy"
+      },
+      "words": [
+        "voc.en.famille.husband",
+        "voc.en.famille.wife",
+        "voc.en.famille.son",
+        "voc.en.famille.daughter",
+        "voc.en.famille.baby"
+      ],
+      "lines": [
+        {
+          "who": "peggy",
+          "text": "My [daughter] and her [husband] live in York.",
+          "fr": "Ma fille et son mari habitent à York.",
+          "refs": [
+            "voc.en.famille.daughter",
+            "voc.en.famille.husband"
+          ]
+        },
+        {
+          "who": "peggy",
+          "text": "My [son] and his [wife] have a new [baby].",
+          "fr": "Mon fils et sa femme ont un nouveau bébé.",
+          "refs": [
+            "voc.en.famille.son",
+            "voc.en.famille.wife",
+            "voc.en.famille.baby"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "olly",
+          "text": "A [baby]! Is it a boy or a girl?",
+          "fr": "Un bébé ! C'est un garçon ou une fille ?",
+          "refs": [
+            "voc.en.famille.baby"
+          ],
+          "mood": "surpris"
+        }
+      ]
+    },
+    {
+      "id": "scene.en.drinks",
+      "title": "Tea time",
+      "where": {
+        "fr": "Dans la cuisine de Nan Peggy"
+      },
+      "words": [
+        "voc.en.nourriture.bread",
+        "voc.en.nourriture.milk",
+        "voc.en.nourriture.coffee",
+        "voc.en.nourriture.tea",
+        "voc.en.nourriture.juice"
+      ],
+      "lines": [
+        {
+          "who": "peggy",
+          "text": "Do you want [tea] or [coffee]?",
+          "fr": "Tu veux du thé ou du café ?",
+          "refs": [
+            "voc.en.nourriture.tea",
+            "voc.en.nourriture.coffee"
+          ]
+        },
+        {
+          "who": "olly",
+          "text": "[Tea], please, with [milk].",
+          "fr": "Du thé, s'il te plaît, avec du lait.",
+          "refs": [
+            "voc.en.nourriture.tea",
+            "voc.en.nourriture.milk"
+          ]
+        },
+        {
+          "who": "peggy",
+          "text": "There is also [juice] for Rosie.",
+          "fr": "Il y a aussi du jus pour Rosie.",
+          "refs": [
+            "voc.en.nourriture.juice"
+          ]
+        },
+        {
+          "who": "rosie",
+          "text": "Thanks! And some [bread] with the tea?",
+          "fr": "Merci ! Et un peu de pain avec le thé ?",
+          "refs": [
+            "voc.en.nourriture.bread"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.en.breakfast",
+      "title": "A big breakfast",
+      "where": {
+        "fr": "À l'auberge de Hamish"
+      },
+      "words": [
+        "voc.en.nourriture.cheese",
+        "voc.en.nourriture.egg",
+        "voc.en.nourriture.chicken",
+        "voc.en.nourriture.fish",
+        "voc.en.nourriture.rice"
+      ],
+      "lines": [
+        {
+          "who": "hamish",
+          "text": "Today we have [egg] sandwiches and [cheese].",
+          "fr": "Aujourd'hui nous avons des sandwichs à l'œuf et du fromage.",
+          "refs": [
+            "voc.en.nourriture.egg",
+            "voc.en.nourriture.cheese"
+          ]
+        },
+        {
+          "who": "dev",
+          "text": "I don't eat [chicken] in the morning!",
+          "fr": "Je ne mange pas de poulet le matin !",
+          "refs": [
+            "voc.en.nourriture.chicken"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "hamish",
+          "text": "Then try the [fish]. It comes with [rice].",
+          "fr": "Alors goûte le poisson. Il est servi avec du riz.",
+          "refs": [
+            "voc.en.nourriture.fish",
+            "voc.en.nourriture.rice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.en.restaurant",
+      "title": "At the restaurant",
+      "where": {
+        "fr": "Au restaurant, à Londres"
+      },
+      "words": [
+        "voc.en.nourriture.restaurant",
+        "voc.en.nourriture.menu",
+        "voc.en.nourriture.hungry",
+        "voc.en.nourriture.thirsty",
+        "voc.en.nourriture.bill"
+      ],
+      "lines": [
+        {
+          "who": "dev",
+          "text": "This [restaurant] is lovely. Where is the [menu]?",
+          "fr": "Ce restaurant est agréable. Où est la carte ?",
+          "refs": [
+            "voc.en.nourriture.restaurant",
+            "voc.en.nourriture.menu"
+          ]
+        },
+        {
+          "who": "rosie",
+          "text": "I'm very [hungry] and [thirsty].",
+          "fr": "J'ai très faim et très soif.",
+          "refs": [
+            "voc.en.nourriture.hungry",
+            "voc.en.nourriture.thirsty"
+          ]
+        },
+        {
+          "who": "dev",
+          "text": "Me too. Let's ask for the [bill] later.",
+          "fr": "Moi aussi. On demandera l'addition plus tard.",
+          "refs": [
+            "voc.en.nourriture.bill"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.en.ordering",
+      "title": "Ordering food",
+      "where": {
+        "fr": "Au restaurant, à Londres"
+      },
+      "words": [
+        "exp.en.nourriture.id-like",
+        "exp.en.nourriture.can-i-have",
+        "exp.en.nourriture.the-bill-please",
+        "exp.en.nourriture.its-delicious",
+        "exp.en.nourriture.enjoy-your-meal"
+      ],
+      "lines": [
+        {
+          "who": "rosie",
+          "text": "[I'd like soup, please.]",
+          "fr": "Je voudrais de la soupe, s'il vous plaît.",
+          "refs": [
+            "exp.en.nourriture.id-like"
+          ]
+        },
+        {
+          "who": "dev",
+          "text": "[Can I have a salad, please?]",
+          "fr": "Je peux avoir une salade, s'il vous plaît ?",
+          "refs": [
+            "exp.en.nourriture.can-i-have"
+          ]
+        },
+        {
+          "who": "morwenna",
+          "text": "[Enjoy your meal.]",
+          "fr": "Bon appétit.",
+          "refs": [
+            "exp.en.nourriture.enjoy-your-meal"
+          ]
+        },
+        {
+          "who": "rosie",
+          "text": "[It's delicious.]",
+          "fr": "C'est délicieux.",
+          "refs": [
+            "exp.en.nourriture.its-delicious"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "dev",
+          "text": "[The bill, please.]",
+          "fr": "L'addition, s'il vous plaît.",
+          "refs": [
+            "exp.en.nourriture.the-bill-please"
+          ]
+        }
+      ]
+    }
+  ]
+}

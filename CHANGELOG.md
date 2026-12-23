@@ -1,5 +1,32 @@
 # Changelog
 
+## 0.185.0 — 2026-12-23
+
+Scènes de la session du jour en anglais (A1).
+
+- 14 scènes (`scenes-en-1.json`) : salutations, famille, nourriture ; 5 éléments par scène, alliés anglais (Nan Peggy, Olly, Rosie, Dev, Morwenna, Hamish)
+- Les scènes se chargent selon la langue du monde (`scenesOfLang`) ; roumain inchangé (38 scènes) ; les contrôles des scènes acceptent les alliés anglais
+- Relecture indépendante (non native) faite : 9 corrections appliquées (contexte de la scène des langues, traductions, tutoiement)
+- Test `tests/jour-en.test.ts`
+
+## 0.184.0 — 2026-12-23
+
+Test de niveau en anglais (A1 à B2) dans le parcours d'entrée.
+
+- Nouveau test `test-positionnement.en.json` : 36 questions (vocabulaire, grammaire, expressions), 3 par niveau et par bloc ; même règle adaptative (12 questions, la suite seulement sur un profil au-dessus du plancher)
+- Le moteur (`placement.ts`) accepte A1 à C1 : le test roumain (B1 à C1) donne les mêmes niveaux, paliers et jauges qu'avant (tests inchangés)
+- Parcours d'entrée en anglais : langue, rythme, puis test, puis résultat ; niveau ressenti anglais A1 à B2
+- Limites : un seul `profile.placement` pour toutes les langues ; pas de bloc d'écoute en anglais ; relecture indépendante du test faite (non native)
+
+## 0.183.0 — 2026-12-23
+
+Scène d'intro du premier lancement, juste avant le choix de la langue (demande de Léo).
+
+- **Barza tombe dans l'appli** : il atterrit sur les fesses, rebondit, se frotte de l'aile (bulle avec deux éclairs rouges, comprise dans toutes les langues), nous découvre, puis se présente en quatre bulles et propose de s'entraîner ensemble
+- Jouée une seule fois ; toucher l'écran passe à la bulle suivante. La durée de chaque bulle suit la longueur du texte traduit
+- Dialogue en français et en anglais, les deux langues d'interface d'aujourd'hui ; roumain, espagnol, allemand, italien et russe écrits et relus (passe indépendante, non native), prêts pour l'ouverture de ces langues
+- Images (2 Mo) chargées au premier lancement seulement, hors du cache hors-ligne ; si elles n'arrivent pas, on passe au choix de la langue. Animations réduites : Barza est déjà assis, seules les bulles se suivent
+
 ## 0.182.0 — 2026-12-23
 
 Anglais B2, lot 5 : 4 packs (humour, politique et histoire, énergie et environnement, sport ; ≈ 110 mots et expressions hors doublons).
