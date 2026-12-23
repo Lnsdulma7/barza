@@ -1,12 +1,20 @@
 # Changelog
 
-## 0.168.0 — 2026-12-23
+## 0.169.0 — 2026-12-23
 
 Un nouveau Barza au coin du feu, dans toutes les saisons.
 
 - Le feu de l'accueil a maintenant une scène pour chaque saison et chaque moment : aube, jour, crépuscule et nuit, soit 16 scènes : 9 nouvelles et 7 refaites (avant, seul l'hiver suivait l'heure). Barza est assis contre le noyer, les pattes vers le feu, vu de trois quarts face. Sa tête reste ronde mais en grands pans de papier, sans l'effet « balle de golf », et la lueur du feu se pose sur lui
 - Nouvelle boucle de 12 secondes : il lève une patte vers le feu, reçoit de la neige, une fleur ou une feuille sur la huppe, s'ébroue, tend les ailes quand le feu monte, puis se laisse aller contre le tronc
 - La zone tactile de Barza suit sa nouvelle place ; avec les animations réduites, la scène reste sur sa pose calme
+
+## 0.168.0 — 2026-12-23
+
+Accueil : scène des lavandes refaite avec le nouveau Barza.
+
+- **Champ de lavandes** (été, en journée) : Barza a l'aspect de la nouvelle scène du feu (tête à grands pans de papier, écharpe plissée), debout et de profil. Lavandes, terre, puits et village refaits dans le même rendu ; cadrage, ciel, soleil et nuages inchangés
+- Boucle de 12 s refaite : elle plonge le bec dans la lavande, éternue les yeux plissés, s'ébroue, puis le papillon se pose sur son bec
+- Même poids d’images (185 Ko) et même charge mesurée que la scène précédente
 
 ## 0.167.0 — 2026-12-23
 

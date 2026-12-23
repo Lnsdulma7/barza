@@ -1,6 +1,6 @@
 <script lang="ts">
   // Accueil : scènes de Barza en rotation (v0.66, demande de Léo du 2026-12-21) : feu, Barza assis contre le noyer (calques
-  // WebP rendus depuis la maquette 3D + astre SVG, boucle CSS de 12 s, refaite en v0.168, une par saison et par moment), champ de lavandes l'été, chasse des cigognes au crépuscule et école des cigognes au printemps (même technique), étang gelé, étang sous la pluie, plage,
+  // WebP rendus depuis la maquette 3D + astre SVG, boucle CSS de 12 s, refaite en v0.169, une par saison et par moment), champ de lavandes l'été, chasse des cigognes au crépuscule et école des cigognes au printemps (même technique), étang gelé, étang sous la pluie, plage,
   // étang d’automne (SVG à facettes).
   // bulle de dialogue sobre dessous, puis jauge d'XP « fine et lumineuse » (corail, ocre doré à l'objectif).
   import { t } from '../../i18n'
@@ -65,7 +65,7 @@
     'etang-pluie': [12, 0, 28, 38],
     plage: [12, 0, 28, 38],
     'etang-automne': [12, 0, 28, 38],
-    lavandes: [41, 42, 19, 31],
+    lavandes: [40, 41, 18, 31],
     chasse: [40, 54, 14, 42],
     ecole: [2, 44, 28, 56],
   }
@@ -207,7 +207,7 @@
   :global(:root.reduce-motion) .poke :global(.q-pk), :global(:root.reduce-motion) .poke :global(.bz), :global(:root.reduce-motion) .poke :global(.lvd-pk), :global(:root.reduce-motion) .poke :global(.chs-pk), :global(:root.reduce-motion) .poke :global(.ecl-pk) { animation: none !important; }
   /* Lavandes : réglage « réduire les animations » de l'app (le fragment gère déjà celui du système). */
   :global(:root.reduce-motion .lvd *) { animation: none !important; }
-  :global(:root.reduce-motion .lvd .lvd-ho), :global(:root.reduce-motion .lvd .lvd-b1), :global(:root.reduce-motion .lvd .lvd-pl) { opacity: 0; }
+  :global(:root.reduce-motion .lvd .lvd-hi), :global(:root.reduce-motion .lvd .lvd-he), :global(:root.reduce-motion .lvd .lvd-w1), :global(:root.reduce-motion .lvd .lvd-wv), :global(:root.reduce-motion .lvd i) { opacity: 0; }
   /* Chasse : même chose (pose de départ de chaque cigogne et de Barza, pas de ronds ni de gouttes). */
   :global(:root.reduce-motion .chs *) { animation: none !important; }
   :global(:root.reduce-motion .chs [class*="p0"]), :global(:root.reduce-motion .chs .chsbI) { opacity: 1 !important; }
