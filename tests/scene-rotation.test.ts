@@ -1,3 +1,4 @@
+import { existsSync, readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { SCENES, fichierScene, sceneSuivante, scenesValables, type SceneId } from '../src/engine/scene-rotation'
 import type { Moment } from '../src/engine/moment'
@@ -77,12 +78,22 @@ describe('rotation des scènes de l’accueil', () => {
 
   it('les fichiers des variantes suivent le moment', () => {
     expect(fichierScene('feu', 'hiver', 'soir')).toBe('hiver-soir')
-    expect(fichierScene('feu', 'ete', 'nuit')).toBe('ete-jour')
+    expect(fichierScene('feu', 'ete', 'nuit')).toBe('ete-nuit')
     expect(fichierScene('etang-gele', 'hiver', 'nuit')).toBe('etang-gele-nuit')
     expect(fichierScene('etang-gele', 'hiver', 'aube')).toBe('etang-gele')
     expect(fichierScene('plage', 'ete', 'nuit')).toBe('plage-nuit')
     expect(fichierScene('etang-automne', 'automne', 'soir')).toBe('etang-automne')
     expect(fichierScene('etang-automne', 'automne', 'nuit')).toBe('etang-automne-nuit')
+  })
+
+  it('le feu a son fichier pour chaque saison et chaque moment', () => {
+    for (const s of SAISONS)
+      for (const m of MOMENTS) {
+        const html = readFileSync(`src/ui/home/feu3q/${fichierScene('feu', s, m)}.html`, 'utf8')
+        const images = [...html.matchAll(/src="([^"]+\.webp)"/g)].map((x) => x[1])
+        expect(images.length, `${s} ${m}`).toBeGreaterThan(0)
+        for (const i of images) expect(existsSync(`src/ui/home/feu3q/${i}`), i).toBe(true)
+      }
   })
 
   it('table sans doublon d’identifiant', () => {

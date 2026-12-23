@@ -4,7 +4,7 @@
 
 Un nouveau Barza au coin du feu, dans toutes les saisons.
 
-- Les sept scènes du feu de l'accueil (hiver aube, jour, soir et nuit, printemps, été, automne) sont refaites : Barza est assis contre le noyer, les pattes vers le feu, vu de trois quarts face. Sa tête reste ronde mais en grands pans de papier, sans l'effet « balle de golf », et la lueur du feu se pose sur lui
+- Le feu de l'accueil a maintenant une scène pour chaque saison et chaque moment : aube, jour, crépuscule et nuit, soit 16 scènes : 9 nouvelles et 7 refaites (avant, seul l'hiver suivait l'heure). Barza est assis contre le noyer, les pattes vers le feu, vu de trois quarts face. Sa tête reste ronde mais en grands pans de papier, sans l'effet « balle de golf », et la lueur du feu se pose sur lui
 - Nouvelle boucle de 12 secondes : il lève une patte vers le feu, reçoit de la neige, une fleur ou une feuille sur la huppe, s'ébroue, tend les ailes quand le feu monte, puis se laisse aller contre le tronc
 - La zone tactile de Barza suit sa nouvelle place ; avec les animations réduites, la scène reste sur sa pose calme
 
