@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { getTargetLang } from '../engine/langs'
   import { t } from '../i18n'
   import { tx, type Localized } from '../engine/langs'
   // Blocs pédagogiques communs aux leçons de grammaire (G2) et aux fiches de temps (C3) :
@@ -46,7 +47,7 @@
 {/snippet}
 
 {#snippet roLine(text: string)}
-  <span lang="ro" class="ro">
+  <span lang={getTargetLang()} class="ro">
     {#if onTap}
       {#each text.split(' ') as mot, i}{#if i}{' '}{/if}<button class="w" onclick={() => onTap(mot)}>{mot}</button>{/each}
     {:else}{text}{/if}
@@ -115,7 +116,7 @@
     <div class="md small" onclick={onTermClick}>{@html renderMarkdown(tx(term.explication))}</div>
     {#if term.exemple}
       <div class="row ex">
-        <span class="grow"><span lang="ro" class="ro">{term.exemple.ro}</span><span class="muted fr">{term.exemple.fr}</span></span>
+        <span class="grow"><span lang={getTargetLang()} class="ro">{term.exemple.ro}</span><span class="muted fr">{term.exemple.fr}</span></span>
         {@render listen(term.exemple.ro)}
       </div>
     {/if}

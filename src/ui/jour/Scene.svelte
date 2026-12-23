@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { getTargetLang } from '../../engine/langs'
   import { t } from '../../i18n'
   import { allyShort } from '../../i18n/helpers'
   import { tx } from '../../engine/langs'
@@ -70,7 +71,7 @@
   <Stepper phase={1} onquit={() => { stop(); onquit() }} />
 
   <div class="head">
-    <h1 lang="ro">{scene.title}</h1>
+    <h1 lang={getTargetLang()}>{scene.title}</h1>
     <span class="muted s13">{t('scene.indice', { lieu: tx(scene.where) })}</span>
   </div>
 
@@ -84,7 +85,7 @@
           <span>{allyShort(line.who)}</span>
         </div>
         <div class="bubble" class:on={speaking === i}>
-          <p lang="ro">
+          <p lang={getTargetLang()}>
             {#each lineSegments(line) as seg}
               {#if seg.ref}
                 {@const it = items.get(seg.ref)}
@@ -92,7 +93,7 @@
                   onclick={() => (tip = tip?.line === i && tip.ref === seg.ref ? null : { line: i, ref: seg.ref! })}>{seg.t}</button>
                 {#if tip?.line === i && tip.ref === seg.ref && it}
                   <span class="tip" role="status">
-                    <b lang="ro">{it.text}</b>
+                    <b lang={getTargetLang()}>{it.text}</b>
                     <span>{it.fr}</span>
                     <span class="tip-n">{fresh.includes(seg.ref) ? t('scene.motDuJour') : t('scene.dejaVu')}</span>
                   </span>
@@ -118,7 +119,7 @@
     <div class="chips">
       {#each scene.words.filter((w) => fresh.includes(w)) as w}
         {@const it = items.get(w)}
-        {#if it}<span class="chip" lang="ro" title={shortFr(it.fr)}>{it.text}</span>{/if}
+        {#if it}<span class="chip" lang={getTargetLang()} title={shortFr(it.fr)}>{it.text}</span>{/if}
       {/each}
     </div>
   </div>

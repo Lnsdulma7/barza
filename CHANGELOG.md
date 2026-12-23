@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.196.0 — 2026-12-23
+## 0.197.0 — 2026-12-23
 
 « Bravo ! » entre le test de niveau et son résultat (demande de Léo, animation validée en vidéo).
 
@@ -9,6 +9,13 @@
 - Sons générés en code : coups d'ailes, vent du tour, petite mélodie, claquement de bec (réglage « Sons »)
 - 60 images (1,2 Mo) chargées après un test seulement, hors du cache hors-ligne : si elles n'arrivent pas en 3 s, le résultat s'affiche directement
 - Textes : français et anglais branchés ; roumain, espagnol, allemand, italien et russe prêts (relecture non native)
+
+## 0.196.0 — 2026-12-23
+
+Grammaire anglaise rangée en 5 thèmes : les 50 leçons étaient toutes sous un thème intitulé « en ».
+
+- Thèmes : bases, temps, si et conditions, comparer-compter-relier, passif-discours rapporté-formes (interface française et anglaise ; les autres langues retombent sur l'anglais)
+- L'attribut `lang` des textes de la session du jour et des leçons suit la langue apprise (il était fixé sur le roumain)
 
 ## 0.195.0 — 2026-12-23
 
