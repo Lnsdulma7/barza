@@ -20,10 +20,11 @@ describe('parcours d\'entrée', () => {
     expect(semaine(10)).toEqual({ mots: 28, scenes: 7, phrases: 0 }) // oral fermé (2026-12-24)
     expect(semaine(5)).toEqual({ mots: 21, scenes: 7, phrases: 0 })
   })
-  it('promesse : raisons puis écoute, oral, lecture ; toujours trois lignes', () => {
+  it('promesse : raisons puis écoute, lecture, culture (oral fermé) ; toujours trois lignes', () => {
     expect(capacites(['travail', 'famille'])).toEqual(['famille', 'travail', 'ecoute'])
-    expect(capacites(['voyage'])).toEqual(['voyage', 'ecoute', 'oral'])
-    expect(capacites([])).toEqual(['ecoute', 'oral', 'lecture'])
+    expect(capacites(['voyage'])).toEqual(['voyage', 'ecoute', 'lecture'])
+    expect(capacites([])).toEqual(['ecoute', 'lecture', 'culture'])
+    expect(capacites(['culture'])).toEqual(['culture', 'ecoute', 'lecture'])
     expect(capacites(['famille', 'travail', 'voyage'])).toHaveLength(3)
   })
 })

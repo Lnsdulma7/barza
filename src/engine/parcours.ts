@@ -1,5 +1,6 @@
 // Parcours d'entrée (planche parcours4) : logique pure des écrans « niveau ressenti », « raisons », « encouragement »,
 // « ce que ça représente » et « promesse ». Les textes sont dans i18n (`parcours.*`) ; ici on ne choisit que des clés.
+import { ORAL_OUVERT } from './offre'
 import { planMinutes } from './minutes'
 import { RAISONS, type Raison, type Ressenti } from './placement'
 
@@ -73,15 +74,16 @@ export function semaine(minutes: number): Semaine {
 // ——— Écran 7 : promesse ———
 
 export type Capacite = Raison | 'ecoute' | 'oral' | 'lecture'
-const COMPLEMENTS: readonly Capacite[] = ['ecoute', 'oral', 'lecture']
-export const CAPACITES: readonly Capacite[] = [...RAISONS, ...COMPLEMENTS]
+// L'oral fermé (engine/offre.ts), on ne le promet pas : la culture prend la dernière place libre.
+const COMPLEMENTS: readonly Capacite[] = ORAL_OUVERT ? ['ecoute', 'oral', 'lecture'] : ['ecoute', 'lecture', 'culture']
+export const CAPACITES: readonly Capacite[] = [...new Set<Capacite>([...RAISONS, ...COMPLEMENTS, 'oral'])]
 
 /**
  * Trois capacités « dans un mois, tu pourras… » : celles des (deux premières) raisons choisies, complétées par l'écoute,
- * l'oral puis la lecture. Chacune a trois formulations selon la bande de niveau (jamais plus que ce que le niveau ressenti
+ * la lecture puis la culture. Chacune a trois formulations selon la bande de niveau (jamais plus que ce que le niveau ressenti
  * suppose déjà acquis).
  */
 export function capacites(choix: readonly RaisonChoix[]): Capacite[] {
   const siennes = raisonsDuTest(RAISONS_ORDRE.filter((r) => choix.includes(r))).slice(0, 2)
-  return [...siennes, ...COMPLEMENTS].slice(0, 3)
+  return [...new Set<Capacite>([...siennes, ...COMPLEMENTS])].slice(0, 3)
 }
