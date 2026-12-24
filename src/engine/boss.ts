@@ -5,6 +5,7 @@ import type { GrammarIndex, GramQuestion } from './grammar'
 import { toQuestion } from './grammar'
 import { shuffle, type Rng } from './quiz'
 import { lazyWith, msg } from '../i18n/lazy'
+import { EN_GRAM_BOSSES } from './boss-en'
 
 export { BOSS_LIFE, BOSS_SHIELDS, BOSS_TOTAL, bossEnd, bossRemaining, hitBoss, isVulnerable, startFight } from './boss-fight'
 export type { BossEnd, BossFight, BossHit } from './boss-fight'
@@ -37,6 +38,7 @@ const gramBoss = (base: Omit<GramBoss, 'title' | 'lessonsLabel' | 'intro' | 'win
 }
 
 export const GRAM_BOSSES: GramBoss[] = [
+  ...EN_GRAM_BOSSES,
   gramBoss({
     id: 'zmeu', name: 'Zmeul', stage: 'soroca', stageName: 'Soroca',
     lessons: ['gram.cas.genitif-datif', 'gram.cas.article-possessif', 'gram.cas.datif-personnes'],

@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.201.0 — 2026-12-24
+## 0.202.0 — 2026-12-24
 
 Deux nouvelles scènes où Barza encourage, trois en tout (demande de Léo).
 
@@ -10,6 +10,14 @@ Deux nouvelles scènes où Barza encourage, trois en tout (demande de Léo).
 - Vocabulaire, grammaire et conjugaison de la session du jour ont chacun leur encouragement ; le vocabulaire aussi avec l'objectif de 5 minutes, où il n'apparaissait pas
 - Au clavier, la page d'encouragement ne laisse plus passer les touches vers la carte cachée dessous ; quitter pendant « Parler » ne fait plus perdre l'encouragement
 - Bruitages propres à chaque scène, générés en code ; textes dans les 7 langues (relecture non native)
+
+## 0.201.0 — 2026-12-23
+
+Boss de grammaire anglais jouables : les 8 boss d'Apprendre de la route anglaise (Kelpie, Afanc, Brownie, Knocker, Selkie, Green Man, Boggart, Grendel) ne sont plus « bientôt ».
+
+- Chaque boss tire ses questions des leçons d'anglais les plus proches de sa notion (3 leçons au plus), avec ses répliques d'intro et de victoire en anglais ; mêmes écrans, écus et vies que les boss roumains
+- Les boss comptent dans le chemin de la route, les coffres et les trophées comme ceux du roumain
+- Test `tests/boss-en.test.ts` ; `lang` des écrans de boss suit la langue apprise
 
 ## 0.200.0 — 2026-12-23
 

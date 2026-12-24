@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { getTargetLang } from '../../engine/langs'
   // B0 · Intro d'un boss de grammaire (lot 15, VALIDÉ le 2026-12-11).
   import { t } from '../../i18n'
   import { liveQuery } from 'dexie'
@@ -30,11 +31,11 @@
     <img class="px" src={bossSprite(boss.id, $won ? 'vaincu' : 'defi')} alt="{boss.name}" width="132" height="141" />
     <span class="kicker">{t('bossIntro.kicker', { etape: boss.stageName })}</span>
     <h1>{boss.title}</h1>
-    <span lang="ro" class="muted">„{boss.intro.ro}”</span>
+    <span lang={getTargetLang()} class="muted">„{boss.intro.ro}”</span>
   </div>
   <div class="frise" aria-hidden="true"></div>
   <div class="card facts">
-    <div><span class="muted">{t('bossIntro.lecons')}</span><span class="b" lang="ro">{boss.lessonsLabel}</span></div>
+    <div><span class="muted">{t('bossIntro.lecons')}</span><span class="b" lang={getTargetLang()}>{boss.lessonsLabel}</span></div>
     <div><span class="muted">{t('bossIntro.epreuve')}</span><span class="b">{t('bossIntro.questions', { n: BOSS_QUESTIONS })}</span></div>
     <div><span class="muted">{t('bossIntro.gagner')}</span><span class="b">{t('bossIntro.coups', { ecus: BOSS_SHIELDS, vies: BOSS_LIFE })}</span></div>
     <div><span class="muted">{t('bossIntro.erreur')}</span><span class="b">{t('bossIntro.erreurs')}</span></div>
