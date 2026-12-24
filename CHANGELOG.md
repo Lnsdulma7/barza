@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.210.0 — 2026-12-23
+
+Niveau par langue : la migration reconnaît maintenant la langue d'un ancien résultat à ses traces (blocs mesurés, libellés des compétences fortes et faibles), donc un ancien B1 ou B2 passé en anglais est rangé sous l'anglais. Sans trace, un A1/A2 va à l'anglais, un autre niveau reste au roumain.
+
+- Revue de code : fonction pure testée sur des résultats anglais et roumains
+
 ## 0.209.0 — 2026-12-24
 
 Premier lancement : Vulpita accueille avant le test de niveau, et la page « Dans un mois, tu pourras… » devient une scène animée.
