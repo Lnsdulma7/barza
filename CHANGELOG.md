@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.201.0 — 2026-12-23
+## 0.202.0 — 2026-12-24
 
 - Exercices où l'on parle à voix haute retirés (« Répète avec… » de la session du jour, « Répéter à voix haute » des histoires) : ils reviendront avec la formule payante.
 - Dégel : la glace se brise sur la page « La flamme » elle-même (une seule page de série, plus deux à la suite).
@@ -8,6 +8,15 @@
 - Choix de réponse : quand un libellé est trop long pour tenir côte à côte, les boutons passent les uns sous les autres.
 - Accueil : la flamme au milieu de la jauge d'XP n'est plus coupée.
 - « Comprendre pourquoi » : protection contre le décalage de l'écran vers la gauche.
+- Palier de série à l'ouverture : la flamme est en origami (fini le feu en pixels), les textes sont lisibles sur le thème clair. Revanche : deux restes de flammes en pixels retirés.
+
+## 0.201.0 — 2026-12-23
+
+Boss de grammaire anglais jouables : les 8 boss d'Apprendre de la route anglaise (Kelpie, Afanc, Brownie, Knocker, Selkie, Green Man, Boggart, Grendel) ne sont plus « bientôt ».
+
+- Chaque boss tire ses questions des leçons d'anglais les plus proches de sa notion (3 leçons au plus), avec ses répliques d'intro et de victoire en anglais ; mêmes écrans, écus et vies que les boss roumains
+- Les boss comptent dans le chemin de la route, les coffres et les trophées comme ceux du roumain
+- Test `tests/boss-en.test.ts` ; `lang` des écrans de boss suit la langue apprise
 
 ## 0.200.0 — 2026-12-23
 

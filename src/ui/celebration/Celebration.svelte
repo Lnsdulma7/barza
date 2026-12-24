@@ -23,6 +23,7 @@
   import Trail from './Trail.svelte'
   import Objectif from './objectif/Objectif.svelte'
   import { BRAISES, FLAMME, PASTILLE_FAIT, PASTILLE_GEL } from './flamme'
+  import '../origami/flamme.css'
 
   /** `serie` : page de série ; `objectif` : l'objectif tombe dans la même séance (ligne) ou seul (page). `before` : XP du jour avant la séance. */
   let { serie, objectif, before, degel, onclose }: { serie: boolean; objectif: boolean; before: number; degel?: { variante: DegelVariante; jours: number }; onclose: () => void } = $props()
@@ -86,7 +87,7 @@
       <div class="bubble"><b lang="ro">{degel ? t('degel.ro') : msg.ro}</b> {degel ? t('degel.fr') : msg.fr}</div>
       <div class="scene" class:gelee class:bec={degel?.variante === 'D2'} bind:this={scene}>
         <div class="shadow"></div>
-        <div class="flame">{@html FLAMME}</div>
+        <div class="flame flamme-vive">{@html FLAMME}</div>
         <div class="cig"><Cigogne humeur="fiere" taille={96} /></div>
         {#each [[70, 1.2, -10], [110, 1.6, 14], [94, 2.1, -4], [82, 0.5, 8]] as [l, d, x], i}<i class="ember" aria-hidden="true" style:left="{l}px" style:--d="{d}s" style:--x="{x}px">{@html BRAISES[i % 2]}</i>{/each}
       </div>
@@ -150,12 +151,6 @@
   .scene.gelee .flame { filter: hue-rotate(185deg) saturate(.55) brightness(1.18); }
   /* Coup de bec : une seule cigogne à l'écran, celle de la page arrive quand la vitre cède. */
   .scene.gelee.bec .cig { visibility: hidden; }
-  .flame :global(svg) { display: block; width: 100%; height: auto; overflow: visible; }
-  /* Les trois couches se dépliaient une à une (rouge, orange, jaune), puis se balancent chacune à son rythme. */
-  .flame :global(.lay) { transform-box: view-box; transform-origin: 50% 92%; opacity: 0; animation: layin .5s cubic-bezier(.2, 1.6, .4, 1) both, sway 1.3s ease-in-out infinite; }
-  .flame :global(.lay.a) { animation-delay: .25s, .8s; animation-duration: .5s, 1.6s; }
-  .flame :global(.lay.b) { animation-delay: .4s, .95s; animation-direction: normal, reverse; }
-  .flame :global(.lay.c) { animation-delay: .55s, 1.1s; animation-duration: .5s, 1s; }
   .cig { position: absolute; right: -34px; bottom: 0; width: 92px; animation: hop .6s .55s cubic-bezier(.3, 1.7, .5, 1) both; }
   .shadow { position: absolute; left: 50%; bottom: 6px; width: 150px; height: 18px; margin-left: -75px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255, 140, 26, .45), transparent); }
   .ember { position: absolute; bottom: 60px; width: 10px; height: 10px; opacity: 0; animation: ember 1.7s linear infinite; animation-delay: var(--d); }
@@ -179,15 +174,12 @@
   @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
   @keyframes up { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
   @keyframes flameIn { 0% { transform: scale(.1); } 40% { transform: scale(1.15, .8); } 65% { transform: scale(.9, 1.18); } 100% { transform: scale(1); } }
-  @keyframes layin { 0% { opacity: 0; transform: scaleY(0) rotate(-12deg); } 100% { opacity: 1; transform: none; } }
-  @keyframes sway { 0%, 100% { transform: none; } 50% { transform: skewX(3deg) scaleY(1.04); } }
   @keyframes hop { from { transform: translateY(60px); opacity: 0; } to { transform: none; opacity: 1; } }
   @keyframes ember { 0% { transform: translate(0, 0) rotate(0); opacity: 0; } 15% { opacity: 1; } 100% { transform: translate(var(--x), -150px) rotate(220deg); opacity: 0; } }
   @keyframes dotpop { 0% { transform: scale(.4); } 60% { transform: scale(1.25); } 100% { transform: scale(1); } }
   @keyframes ring { 0% { transform: scale(.6); opacity: 1; } 100% { transform: scale(1.6); opacity: 0; } }
     @media (prefers-reduced-motion: reduce) {
     .ov *, .ov *::before { animation: none !important; transition: none !important; }
-    .flame :global(.lay) { opacity: 1; }
   }
   /* Le bouton « Ouvrir mon coffre » vibre par à-coups (un petit tremblement, puis une pause) pour inviter à toucher. */
   .tremble { animation: tremble 2.6s ease-in-out 1s infinite; }
@@ -199,5 +191,4 @@
   }
   @media (prefers-reduced-motion: reduce) { .tremble { animation: none; } }
   :global(.reduce-motion) .ov *, :global(.reduce-motion) .ov *::before { animation: none !important; transition: none !important; }
-  :global(.reduce-motion) .flame :global(.lay) { opacity: 1; }
 </style>
