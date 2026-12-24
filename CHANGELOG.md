@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.212.0 — 2026-12-23
+
+Deux leçons d'anglais pour coller aux boss : « Possessifs : my, mine, Anna's » (A1, boss Brownie) et « Past perfect » (B1, boss Grendel), avec deux petits packs (A1 possessifs, B1 souvenirs : 22 mots et expressions, 16 exercices). Les boss les utilisent dans leur duel.
+
+- Relecture indépendante (non native) : 7 corrections appliquées ; aller-retour de traduction : 0 sans retraduction
+
 ## 0.211.0 — 2026-12-23
 
 Test de niveau en pause : la carte de l'accueil et la reprise ne comptent que les réponses du test de la langue apprise (un test d'anglais en pause ne se mélange plus au test de roumain).

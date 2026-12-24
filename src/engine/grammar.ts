@@ -18,8 +18,8 @@ export const MASTERY_RATIO = 0.8
 
 /** Thème des leçons d'anglais (`gram.en.<slug>`) : l'anglais n'a pas les thèmes du roumain, ses leçons sont regroupées ici. */
 const EN_THEMES: Record<string, string[]> = {
-  enbase: ['to-be-present', 'have-present', 'there-is', 'can', 'like-want', 'where-is', 'weather-it', 'telling-time', 'by-transport', 'adjectives-place', 'have-to', 'could-requests', 'because-so'],
-  entemps: ['present-continuous', 'past-simple', 'past-continuous', 'going-to', 'present-perfect-for-since', 'simple-past-vs-perfect', 'present-perfect-experience', 'future-perfect', 'used-to', 'future-past'],
+  enbase: ['to-be-present', 'possessives', 'have-present', 'there-is', 'can', 'like-want', 'where-is', 'weather-it', 'telling-time', 'by-transport', 'adjectives-place', 'have-to', 'could-requests', 'because-so'],
+  entemps: ['present-continuous', 'past-perfect', 'past-simple', 'past-continuous', 'going-to', 'present-perfect-for-since', 'simple-past-vs-perfect', 'present-perfect-experience', 'future-perfect', 'used-to', 'future-past'],
   enconditions: ['first-conditional', 'second-conditional', 'third-conditional', 'mixed-conditionals', 'unless-provided', 'wish-if-only', 'subjunctive'],
   envoix: ['passive-culture', 'passive-simple', 'passive-reporting', 'reported-speech', 'causative-verbs', 'causative-have', 'participle-clauses', 'modal-perfect', 'phrasal-verbs'],
 }
