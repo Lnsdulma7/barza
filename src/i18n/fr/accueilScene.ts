@@ -4,7 +4,7 @@
 // Étiquette « Plus que 3 questions » (encouragementTag) et bulle de saison (SAISON_BULLE) : au moteur.
 export const encouragement = {
   bulle: 'Allez, encore un peu\u00a0!',
-  /** Pendu tête en bas à un élastique, le bout du cordon à la main. */
+  /** Pendu tête en bas au bout d’un élastique. */
   bulleElastique: 'Tu tiens le bon bout\u00a0!',
   /** Il montre de l’aile le drapeau d’arrivée. */
   bulleDrapeau: 'L’arrivée est juste là\u00a0!',
