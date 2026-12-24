@@ -129,7 +129,8 @@
   let html = $derived(dessin)
 
   // Toucher Barza : elle saute, claque du bec (cri) et répond dans la bulle quelques secondes.
-  const paire = (cle: string): string[] => [t(`feuReactions.${cle}.ro` as MessageKey), t(`feuReactions.${cle}.fr` as MessageKey)]
+  // Langue apprise : roumain ou anglais ; la traduction suit la langue de l'interface.
+  const paire = (cle: string): string[] => [t(`feuReactions.${cle}.${getTargetLang() === 'en' ? 'en' : 'ro'}` as MessageKey), t(`feuReactions.${cle}.fr` as MessageKey)]
   const PROPRE: Record<SceneId, string> = {
     feu: 'feu',
     'etang-gele': 'etangGele',
@@ -173,7 +174,7 @@
     <button class="hit" style="left:{ZONE[choix.id][0]}%;top:{ZONE[choix.id][1]}%;width:{ZONE[choix.id][2]}%;height:{ZONE[choix.id][3]}%" aria-label={t('feuDeCamp.touche')} onclick={touch}></button>
   </div>
   <div class="rpg" class:bulle-papier={$lookLive.bulle === 'papier'} class:bulle-brodee={$lookLive.bulle === 'brodee'} class:bulle-bois={$lookLive.bulle === 'bois'}>
-    <p aria-live="polite"><b lang={reaction || festive ? 'ro' : getTargetLang()}>{said[0]}</b>{said[1] ? ` ${said[1]}` : ''}</p>
+    <p aria-live="polite"><b lang={festive ? 'ro' : getTargetLang()}>{said[0]}</b>{said[1] ? ` ${said[1]}` : ''}</p>
   </div>
   <div class="xpbox" class:done style="--p:{pct}%">
     <div class="top">

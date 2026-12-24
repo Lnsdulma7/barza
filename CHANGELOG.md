@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.202.0 — 2026-12-24
+## 0.203.0 — 2026-12-24
 
 Deux nouvelles scènes où Barza encourage, trois en tout (demande de Léo).
 
@@ -10,6 +10,13 @@ Deux nouvelles scènes où Barza encourage, trois en tout (demande de Léo).
 - Vocabulaire, grammaire et conjugaison de la session du jour ont chacun leur encouragement ; le vocabulaire aussi avec l'objectif de 5 minutes, où il n'apparaissait pas
 - Au clavier, la page d'encouragement ne laisse plus passer les touches vers la carte cachée dessous ; quitter pendant « Parler » ne fait plus perdre l'encouragement
 - Bruitages propres à chaque scène, générés en code ; textes dans les 7 langues (relecture non native)
+
+## 0.202.0 — 2026-12-23
+
+Deux restes du monde anglais :
+
+- Barza répond en anglais quand on la touche (« You're tickling me! », « Look, a butterfly! »…) au lieu de phrases roumaines ; la traduction suit la langue de l'interface
+- En fin de session, le bonus de l'objet piment s'appelle « Bonus moutarde » (« Mustard bonus ») en anglais, comme l'objet
 
 ## 0.201.0 — 2026-12-23
 
