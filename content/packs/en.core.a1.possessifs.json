@@ -1,0 +1,548 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.a1.possessifs",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Possessifs et propriété"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:possessifs",
+      "gram:possessives"
+    ],
+    "reviewedAt": "2026-12-22",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-22",
+        "note": "Création : mots et expressions sur les possessifs, 1 leçon (possessifs, 's) et 8 exercices. En attente de la relecture indépendante."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-22",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (anglais américain, glosses, exemples, réponses acceptées). À valider par Léo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.possessifs.mine",
+      "level": "A1",
+      "tags": [
+        "theme:possessifs"
+      ],
+      "text": "mine",
+      "fr": "le mien, à moi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "That coat is mine.",
+          "fr": "Ce manteau est à moi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.possessifs.yours",
+      "level": "A1",
+      "tags": [
+        "theme:possessifs"
+      ],
+      "text": "yours",
+      "fr": "le tien, le vôtre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "Is this pen yours?",
+          "fr": "Ce stylo est-il à toi ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.possessifs.hers",
+      "level": "A1",
+      "tags": [
+        "theme:possessifs"
+      ],
+      "text": "hers",
+      "fr": "le sien (à elle)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "The red bag is hers.",
+          "fr": "Le sac rouge est à elle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.possessifs.ours",
+      "level": "A1",
+      "tags": [
+        "theme:possessifs"
+      ],
+      "text": "ours",
+      "fr": "le nôtre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "The house on the corner is ours.",
+          "fr": "La maison du coin est la nôtre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.possessifs.theirs",
+      "level": "A1",
+      "tags": [
+        "theme:possessifs"
+      ],
+      "text": "theirs",
+      "fr": "le leur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "This car is theirs.",
+          "fr": "Cette voiture est la leur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.possessifs.whose",
+      "level": "A1",
+      "tags": [
+        "theme:possessifs"
+      ],
+      "text": "whose",
+      "fr": "à qui, dont",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "Whose keys are these?",
+          "fr": "À qui sont ces clés ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.possessifs.owner",
+      "level": "A1",
+      "tags": [
+        "theme:possessifs"
+      ],
+      "text": "owner",
+      "fr": "propriétaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The owner of the shop is my uncle.",
+          "fr": "Le propriétaire du magasin est mon oncle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.possessifs.own",
+      "level": "A1",
+      "tags": [
+        "theme:possessifs"
+      ],
+      "text": "own",
+      "fr": "propre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "She has her own room.",
+          "fr": "Elle a sa propre chambre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.possessifs.belong",
+      "level": "A1",
+      "tags": [
+        "theme:possessifs"
+      ],
+      "text": "belong",
+      "fr": "appartenir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "This book belongs to Anna.",
+          "fr": "Ce livre appartient à Anna."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.possessifs.whose-is-it",
+      "level": "A1",
+      "tags": [
+        "theme:possessifs"
+      ],
+      "text": "Whose is it?",
+      "fr": "C'est à qui ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Whose is it? It's mine.",
+          "fr": "C'est à qui ? C'est à moi."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.possessifs.its-mine",
+      "level": "A1",
+      "tags": [
+        "theme:possessifs"
+      ],
+      "text": "It's mine.",
+      "fr": "C'est à moi.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Don't touch it. It's mine.",
+          "fr": "N'y touche pas. C'est à moi."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.possessifs.a-friend-of-mine",
+      "level": "A1",
+      "tags": [
+        "theme:possessifs"
+      ],
+      "text": "a friend of mine",
+      "fr": "un de mes amis",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "He is a friend of mine.",
+          "fr": "C'est un de mes amis."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.possessifs.on-my-own",
+      "level": "A1",
+      "tags": [
+        "theme:possessifs"
+      ],
+      "text": "on my own",
+      "fr": "tout seul, par moi-même",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I live on my own.",
+          "fr": "J'habite seul."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.en.possessives",
+      "level": "A1",
+      "tags": [
+        "gram:possessives"
+      ],
+      "fr": "Possessifs : my, mine, Anna's",
+      "title": {
+        "fr": "Possessifs : my, mine, Anna's"
+      },
+      "teaser": "my car · mine · Anna's car",
+      "body": {
+        "fr": "- Devant un nom : **my · your · his · her · our · their** (my car).\n- Sans nom : **mine · yours · his · hers · ours · theirs** (the car is mine).\n- Le propriétaire : **Anna's car**. Pour demander à qui est un objet : **whose**."
+      },
+      "idea": {
+        "fr": "Le français dit *mon, ma, mes* selon l'objet. L'anglais choisit selon le **propriétaire** : *his mother* (à lui) et *her mother* (à elle). Et quand le nom disparaît, la forme change : *my bag* devient *the bag is mine*. Pour une personne, on ajoute **'s** : *Anna's book*."
+      },
+      "examples": [
+        {
+          "text": "It is my bag.",
+          "fr": "C'est mon sac."
+        },
+        {
+          "text": "The bag is mine.",
+          "fr": "Le sac est à moi."
+        },
+        {
+          "text": "This is Tom's car.",
+          "fr": "C'est la voiture de Tom."
+        },
+        {
+          "text": "Whose keys are these?",
+          "fr": "À qui sont ces clés ?"
+        }
+      ],
+      "pitfall": {
+        "fr": "Pas de nom après « mine, yours, hers, ours, theirs » : *the bag is mine*, pas *mine bag*. Et **Whose** (à qui) n'est pas **Who's** (qui est)."
+      },
+      "exercises": [
+        "ex.en.poss-01",
+        "ex.en.poss-02",
+        "ex.en.poss-03",
+        "ex.en.poss-04",
+        "ex.en.poss-05",
+        "ex.en.poss-06",
+        "ex.en.poss-07",
+        "ex.en.poss-08"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.poss-01",
+      "level": "A1",
+      "tags": [
+        "gram:possessives"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « her » ou « hers »."
+      },
+      "prompt": "This is Anna's book, so it is {{hers}}.",
+      "fr": "C'est le livre d'Anna, donc il est à elle.",
+      "accept": {
+        "1": [
+          "hers"
+        ]
+      },
+      "explain": {
+        "fr": "Pronom pour « elle » : hers (sans nom derrière)."
+      },
+      "see": [
+        "gram.en.possessives"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.poss-02",
+      "level": "A1",
+      "tags": [
+        "gram:possessives"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « my » ou « mine »."
+      },
+      "prompt": "That is not my bag. {{Mine}} is blue.",
+      "fr": "Ce n'est pas mon sac. Le mien est bleu.",
+      "accept": {
+        "1": [
+          "mine"
+        ]
+      },
+      "explain": {
+        "fr": "Sans nom derrière, on dit « mine », pas « my »."
+      },
+      "see": [
+        "gram.en.possessives"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.poss-03",
+      "level": "A1",
+      "tags": [
+        "gram:possessives"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « her » ou « hers »."
+      },
+      "prompt": "Tom's sister has a car. It is {{her}} car.",
+      "fr": "La sœur de Tom a une voiture. C'est sa voiture.",
+      "accept": {
+        "1": [
+          "her"
+        ]
+      },
+      "explain": {
+        "fr": "Devant un nom : adjectif possessif (her)."
+      },
+      "see": [
+        "gram.en.possessives"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.poss-04",
+      "level": "A1",
+      "tags": [
+        "gram:possessives"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « Whose » ou « Who's »."
+      },
+      "prompt": "{{Whose}} phone is on the table?",
+      "fr": "À qui est le téléphone sur la table ?",
+      "accept": {
+        "1": [
+          "whose"
+        ]
+      },
+      "explain": {
+        "fr": "« Whose » demande à qui est un objet."
+      },
+      "see": [
+        "gram.en.possessives"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.poss-05",
+      "level": "A1",
+      "tags": [
+        "gram:possessives"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « our » ou « ours »."
+      },
+      "prompt": "We have a house. It is {{ours}}.",
+      "fr": "Nous avons une maison. Elle est à nous.",
+      "accept": {
+        "1": [
+          "ours"
+        ]
+      },
+      "explain": {
+        "fr": "Sans nom : ours."
+      },
+      "see": [
+        "gram.en.possessives"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.poss-06",
+      "level": "A1",
+      "tags": [
+        "gram:possessives"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « his » ou « her »."
+      },
+      "prompt": "The dog is Peter's. It is {{his}} dog.",
+      "fr": "Le chien est à Peter. C'est son chien.",
+      "accept": {
+        "1": [
+          "his"
+        ]
+      },
+      "explain": {
+        "fr": "« His » = à lui, devant un nom ou seul."
+      },
+      "see": [
+        "gram.en.possessives"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.poss-07",
+      "level": "A1",
+      "tags": [
+        "gram:possessives"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « your » ou « yours »."
+      },
+      "prompt": "Is this jacket {{yours}}?",
+      "fr": "Cette veste est-elle à toi ?",
+      "accept": {
+        "1": [
+          "yours"
+        ]
+      },
+      "explain": {
+        "fr": "Sans nom après : yours."
+      },
+      "see": [
+        "gram.en.possessives"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.poss-08",
+      "level": "A1",
+      "tags": [
+        "gram:possessives"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « 's » ou « s' »."
+      },
+      "prompt": "That is Mary{{'s}} coat.",
+      "fr": "C'est le manteau de Mary.",
+      "accept": {
+        "1": [
+          "'s"
+        ]
+      },
+      "explain": {
+        "fr": "On marque le propriétaire avec « 's »."
+      },
+      "see": [
+        "gram.en.possessives"
+      ]
+    }
+  ]
+}

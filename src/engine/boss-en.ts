@@ -11,12 +11,12 @@ interface EnCity { stage: string; apprendreBoss: { id: string; name: string; lin
 const LESSONS: Record<string, { slugs: string[]; label: string }> = {
   kelpie: { slugs: ['past-simple', 'simple-past-vs-perfect', 'present-perfect-experience'], label: 'past simple · present perfect · irregular verbs' },
   afanc: { slugs: ['going-to', 'future-perfect', 'future-past'], label: 'be going to · future perfect · future in the past' },
-  brownie: { slugs: ['have-present', 'adjectives-place', 'to-be-present'], label: 'have · adjectives · to be' },
+  brownie: { slugs: ['possessives', 'have-present', 'adjectives-place', 'to-be-present'], label: 'possessives · have · adjectives' },
   knocker: { slugs: ['telling-time', 'by-transport', 'where-is'], label: 'at, on, in · by · where is' },
   selkie: { slugs: ['reported-speech', 'could-requests'], label: 'said that · asked if · could' },
   greenman: { slugs: ['some-any', 'much-many', 'quantifiers'], label: 'some, any · much, many · a number of' },
   boggart: { slugs: ['phrasal-verbs', 'causative-verbs'], label: 'phrasal verbs · make, let, have, get' },
-  grendel: { slugs: ['third-conditional', 'modal-perfect', 'past-continuous'], label: 'past perfect · third conditional · modals in the past' },
+  grendel: { slugs: ['past-perfect', 'third-conditional', 'modal-perfect', 'past-continuous'], label: 'past perfect · third conditional · modals in the past' },
 }
 
 const stageName = (id: string) => (voyageEn.stages as { id: string; name: string }[]).find((s) => s.id === id)?.name ?? id

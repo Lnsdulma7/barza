@@ -1,8 +1,14 @@
 # Changelog
 
-## 0.211.1 — 2026-12-24
+## 0.212.1 — 2026-12-24
 
 La promesse va deux fois plus vite : Barza demande de l'aide pour son frère après 5,6 s au lieu de 12 (rythme choisi par Léo parmi trois). Les bulles restent affichées, on peut finir de lire à la fin.
+
+## 0.212.0 — 2026-12-23
+
+Deux leçons d'anglais pour coller aux boss : « Possessifs : my, mine, Anna's » (A1, boss Brownie) et « Past perfect » (B1, boss Grendel), avec deux petits packs (A1 possessifs, B1 souvenirs : 22 mots et expressions, 16 exercices). Les boss les utilisent dans leur duel.
+
+- Relecture indépendante (non native) : 7 corrections appliquées ; aller-retour de traduction : 0 sans retraduction
 
 ## 0.211.0 — 2026-12-23
 
