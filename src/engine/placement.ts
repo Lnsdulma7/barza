@@ -5,6 +5,7 @@
 import { shuffle } from './quiz'
 import { tx, type Localized } from './langs'
 import { t } from '../i18n'
+import { langOfPlacement } from './placement-lang'
 
 /** Niveaux du CECR du test : le test roumain va de B1 à C1, le test anglais de A1 à B2. */
 export type Level = 'A1' | 'A2' | 'B1' | 'B2' | 'C1'
@@ -342,13 +343,16 @@ export function withPlacement<T extends PlacementHolder>(profile: T, lang: strin
 }
 
 /**
- * Anciennes sauvegardes : un seul `placement` pour toutes les langues. Un niveau A1 ou A2 ne peut venir que du test anglais
- * (le test roumain commence à B1) : il passe sous `en` et le niveau roumain redevient absent. Limite connue : un ancien B1/B2
- * est indiscernable (même version de test) et reste au roumain ; refaire le test le range sous la bonne langue.
+ * Anciennes sauvegardes : un seul `placement` pour toutes les langues. La langue se lit dans les traces du résultat
+ * (blocs mesurés, libellés des compétences : `langOfPlacement`) ; sans trace, un niveau A1 ou A2 ne peut venir que du test
+ * anglais (le test roumain commence à B1), un autre reste au roumain. Un résultat anglais passe sous `en`, le roumain redevient absent.
  */
 export function migratePlacement<T extends PlacementHolder>(profile: T): T {
-  const lvl = profile.placement?.level?.slice(0, 2)
-  if (!profile.placement || (lvl !== 'A1' && lvl !== 'A2')) return profile
+  const p = profile.placement
+  if (!p) return profile
+  const lvl = p.level?.slice(0, 2)
+  const langue = langOfPlacement({ ...p, level: p.level }) ?? (lvl === 'A1' || lvl === 'A2' ? 'en' : 'ro')
+  if (langue !== 'en') return profile
   const { placement, ...rest } = profile
   return { ...rest, placementLangs: { en: placement, ...profile.placementLangs } } as unknown as T
 }

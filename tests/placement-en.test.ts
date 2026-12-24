@@ -105,6 +105,14 @@ describe('niveau estimé par langue apprise', () => {
     expect(vieux.placementLangs?.en.level).toBe('A2')
     const ro = { placement: r('B1') }
     expect(migratePlacement(ro)).toBe(ro)
+    // Un B2 anglais est reconnu à ses blocs ou aux libellés de ses compétences ; un B2 roumain reste au roumain.
+    const enB2 = migratePlacement<import('../src/engine/placement').PlacementHolder>({ placement: { ...r('B2'), blocs: [{ id: 'vocab', level: 'B2' }, { id: 'expressions', level: 'B1' }] } as never })
+    expect(enB2.placement).toBeUndefined()
+    expect(enB2.placementLangs?.en.level).toBe('B2')
+    const parLibelle = migratePlacement<import('../src/engine/placement').PlacementHolder>({ placement: { ...r('B1'), strengths: ['Basic grammar (be, have, present, past)'] } as never })
+    expect(parLibelle.placementLangs?.en.level).toBe('B1')
+    const roB2 = { placement: { ...r('B2'), blocs: [{ id: 'vocab', level: 'B2' }, { id: 'verbes', level: 'B1' }], weaknesses: ['Subjonctif, conditionnel et imparfait'] } as never }
+    expect(migratePlacement(roB2)).toBe(roB2)
     expect(migratePlacement({})).toEqual({})
   })
   it('savePlacement et le chargement de la base : l’anglais garde le roumain, la migration est rejouable', async () => {
