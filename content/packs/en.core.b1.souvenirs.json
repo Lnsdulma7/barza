@@ -1,0 +1,468 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.b1.souvenirs",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Souvenirs et antériorité"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:souvenirs",
+      "gram:past-perfect"
+    ],
+    "reviewedAt": "2026-12-22",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-22",
+        "note": "Création : mots et expressions sur les souvenirs, 1 leçon (past perfect) et 8 exercices. En attente de la relecture indépendante."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-22",
+        "note": "Relecture indépendante (agent relecteur, non natif), aller-retour de traduction à l'aveugle, grammaire LanguageTool et fréquence : corrections appliquées (anglais américain, glosses, exemples, réponses acceptées). À valider par Léo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.souvenirs.regret",
+      "level": "B1",
+      "tags": [
+        "theme:souvenirs"
+      ],
+      "text": "regret",
+      "fr": "regretter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I regret leaving so early.",
+          "fr": "Je regrette d'être parti si tôt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.souvenirs.remind",
+      "level": "B1",
+      "tags": [
+        "theme:souvenirs"
+      ],
+      "text": "remind",
+      "fr": "rappeler (un souvenir à quelqu'un)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "This song reminds me of home.",
+          "fr": "Cette chanson me rappelle la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.souvenirs.already",
+      "level": "B1",
+      "tags": [
+        "theme:souvenirs"
+      ],
+      "text": "already",
+      "fr": "déjà",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "The film had already started.",
+          "fr": "Le film avait déjà commencé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.souvenirs.by-the-time",
+      "level": "B1",
+      "tags": [
+        "theme:souvenirs"
+      ],
+      "text": "by the time",
+      "fr": "le temps que, quand (déjà)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "By the time we arrived, it was dark.",
+          "fr": "Quand nous sommes arrivés, il faisait nuit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.souvenirs.earlier",
+      "level": "B1",
+      "tags": [
+        "theme:souvenirs"
+      ],
+      "text": "earlier",
+      "fr": "plus tôt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "I had met him earlier that day.",
+          "fr": "Je l'avais rencontré plus tôt ce jour-là."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.souvenirs.afterwards",
+      "level": "B1",
+      "tags": [
+        "theme:souvenirs"
+      ],
+      "text": "afterwards",
+      "fr": "ensuite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "We had dinner and went home afterwards.",
+          "fr": "Nous avons dîné et sommes rentrés ensuite."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.souvenirs.before-that",
+      "level": "B1",
+      "tags": [
+        "theme:souvenirs"
+      ],
+      "text": "before that",
+      "fr": "avant cela",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Before that, I had never been abroad.",
+          "fr": "Avant cela, je n'étais jamais allé à l'étranger."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.souvenirs.it-turned-out",
+      "level": "B1",
+      "tags": [
+        "theme:souvenirs"
+      ],
+      "text": "it turned out",
+      "fr": "il s'est avéré",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "It turned out that he had lied.",
+          "fr": "Il s'est avéré qu'il avait menti."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.souvenirs.for-the-first-time",
+      "level": "B1",
+      "tags": [
+        "theme:souvenirs"
+      ],
+      "text": "for the first time",
+      "fr": "pour la première fois",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "I saw the sea for the first time.",
+          "fr": "J'ai vu la mer pour la première fois."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.en.past-perfect",
+      "level": "B1",
+      "tags": [
+        "gram:past-perfect"
+      ],
+      "fr": "« Past perfect » : « had » + participe passé",
+      "title": {
+        "fr": "« Past perfect » : « had » + participe passé"
+      },
+      "teaser": "I had already left · she had never seen it",
+      "body": {
+        "fr": "- **had + participe passé** : l'action s'est passée **avant** un autre moment du passé.\n- *When I arrived, the film had started.*\n- Négation : **hadn't**. Question : **Had you … ?**\n- Souvent avec **already, just, never, by the time, before**."
+      },
+      "idea": {
+        "fr": "Quand on raconte au passé, il faut parfois dire qu'une chose s'était passée **avant** une autre. Le français dit *j'avais fini*, l'anglais dit **I had finished**. La forme est la même pour toutes les personnes : *I had, she had, they had*. Le participe passé est le même qu'au « present perfect » : *seen, eaten, lost*."
+      },
+      "examples": [
+        {
+          "text": "When I arrived, the train had left.",
+          "fr": "Quand je suis arrivé, le train était parti."
+        },
+        {
+          "text": "She had never seen the sea.",
+          "fr": "Elle n'avait jamais vu la mer."
+        },
+        {
+          "text": "By the time we got there, they had eaten.",
+          "fr": "Quand nous sommes venus, ils avaient mangé."
+        },
+        {
+          "text": "Had you met him before?",
+          "fr": "L'avais-tu déjà rencontré ?"
+        }
+      ],
+      "pitfall": {
+        "fr": "Pas de « past perfect » pour une action sans lien avec l'autre : *I ate breakfast and left* se dit au prétérit (« simple past »). Et « had » reste le même : *she had gone*, pas *she hads gone*."
+      },
+      "exercises": [
+        "ex.en.pperf-01",
+        "ex.en.pperf-02",
+        "ex.en.pperf-03",
+        "ex.en.pperf-04",
+        "ex.en.pperf-05",
+        "ex.en.pperf-06",
+        "ex.en.pperf-07",
+        "ex.en.pperf-08"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.pperf-01",
+      "level": "B1",
+      "tags": [
+        "gram:past-perfect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « had » ou « has »."
+      },
+      "prompt": "When I arrived, the train {{had}} already left.",
+      "fr": "Quand je suis arrivé, le train était déjà parti.",
+      "accept": {
+        "1": [
+          "had"
+        ]
+      },
+      "explain": {
+        "fr": "Action antérieure : « had » + participe passé."
+      },
+      "see": [
+        "gram.en.past-perfect"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.pperf-02",
+      "level": "B1",
+      "tags": [
+        "gram:past-perfect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « had » ou « has »."
+      },
+      "prompt": "She said she {{had}} never seen the sea.",
+      "fr": "Elle a dit qu'elle n'avait jamais vu la mer.",
+      "accept": {
+        "1": [
+          "had"
+        ]
+      },
+      "explain": {
+        "fr": "Dans un récit passé, l'antériorité prend « had »."
+      },
+      "see": [
+        "gram.en.past-perfect"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.pperf-03",
+      "level": "B1",
+      "tags": [
+        "gram:past-perfect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « ate » ou « eaten »."
+      },
+      "prompt": "By the time we got there, they had {{eaten}}.",
+      "fr": "Quand nous y sommes arrivés, ils avaient mangé.",
+      "accept": {
+        "1": [
+          "eaten"
+        ]
+      },
+      "explain": {
+        "fr": "Participe passé de « eat » : eaten."
+      },
+      "see": [
+        "gram.en.past-perfect"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.pperf-04",
+      "level": "B1",
+      "tags": [
+        "gram:past-perfect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « lost » ou « lose »."
+      },
+      "prompt": "He was sad because he had {{lost}} his job.",
+      "fr": "Il était triste parce qu'il avait perdu son travail.",
+      "accept": {
+        "1": [
+          "lost"
+        ]
+      },
+      "explain": {
+        "fr": "Participe passé de « lose » : lost."
+      },
+      "see": [
+        "gram.en.past-perfect"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.pperf-05",
+      "level": "B1",
+      "tags": [
+        "gram:past-perfect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « forgot » ou « forgotten »."
+      },
+      "prompt": "I had {{forgotten}} her name.",
+      "fr": "J'avais oublié son nom.",
+      "accept": {
+        "1": [
+          "forgotten"
+        ]
+      },
+      "explain": {
+        "fr": "Participe passé de « forget » : forgotten."
+      },
+      "see": [
+        "gram.en.past-perfect"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.pperf-06",
+      "level": "B1",
+      "tags": [
+        "gram:past-perfect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « had » ou « have »."
+      },
+      "prompt": "We {{had}} just sat down when the phone rang.",
+      "fr": "Nous venions de nous asseoir quand le téléphone a sonné.",
+      "accept": {
+        "1": [
+          "had"
+        ]
+      },
+      "explain": {
+        "fr": "« Had just » + participe : juste avant l'autre action."
+      },
+      "see": [
+        "gram.en.past-perfect"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.pperf-07",
+      "level": "B1",
+      "tags": [
+        "gram:past-perfect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « finished » ou « finishing »."
+      },
+      "prompt": "After she had {{finished}} the report, she went home.",
+      "fr": "Après avoir terminé le rapport, elle est rentrée.",
+      "accept": {
+        "1": [
+          "finished"
+        ]
+      },
+      "explain": {
+        "fr": "Terminer le rapport précède le départ : « had » + participe passé."
+      },
+      "see": [
+        "gram.en.past-perfect"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.en.pperf-08",
+      "level": "B1",
+      "tags": [
+        "gram:past-perfect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « hadn't » ou « haven't »."
+      },
+      "prompt": "I was worried. Why {{hadn't}} you called me before I left?",
+      "fr": "J'étais inquiet. Pourquoi ne m'avais-tu pas appelé avant mon départ ?",
+      "accept": {
+        "1": [
+          "hadn't"
+        ]
+      },
+      "explain": {
+        "fr": "Négation du « past perfect » : hadn't, l'appel devait précéder le départ."
+      },
+      "see": [
+        "gram.en.past-perfect"
+      ]
+    }
+  ]
+}
