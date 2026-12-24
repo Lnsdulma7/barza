@@ -14,6 +14,7 @@
  * ne change jamais, ni pour les jours passés ni pour la suite (`legacy`). Au-delà de ~21 min, `CAPS` est atteint :
  * « Encore 5 mots » complète la session.
  */
+import { ORAL_OUVERT } from './offre'
 export const LADDER = [
   { minutes: 5, xp: 200 },
   { minutes: 10, xp: 400 },
@@ -108,7 +109,7 @@ export interface MinutesPlan {
 }
 
 /** Plafonds par bloc : au-delà, c'est « Encore 5 mots » qui prend le relais. */
-export const CAPS = { due: 20, fresh: 5, exercises: 15, compr: 3, parlerLines: 2 } as const
+export const CAPS = { due: 20, fresh: 5, exercises: 15, compr: 3, parlerLines: ORAL_OUVERT ? 2 : 0 } as const
 /** Part de chaque bloc dans le temps variable (cartes dues, exercices, compréhension, parler). */
 const SHARE = { due: 0.35, exercises: 0.45, compr: 0.1, parlerLines: 0.1 } as const
 const COST = { due: SEC.card, exercises: SEC.exercise, compr: SEC.compr, parlerLines: SEC.parlerLine } as const
@@ -125,11 +126,11 @@ export function planSeconds(p: Pick<MinutesPlan, 'due' | 'exercises' | 'compr' |
 
 /**
  * Répartit le budget entre les blocs : on ajoute, un par un, le bloc le plus en retard sur sa part du temps variable,
- * tant que le total reste dans le budget (à la moitié d'une unité près). Compréhension et parler ont au moins 1.
+ * tant que le total reste dans le budget (à la moitié d'une unité près). Compréhension a au moins 1, parler aussi s'il est ouvert.
  */
 export function planMinutes(minutes: number): MinutesPlan {
   const budget = minutes * 60
-  const p = { due: 0, exercises: 0, compr: 1, parlerLines: 1 }
+  const p = { due: 0, exercises: 0, compr: 1, parlerLines: Math.min(1, CAPS.parlerLines) }
   const spent = (b: Block) => p[b] * COST[b]
   const blocks = Object.keys(SHARE) as Block[]
   for (;;) {

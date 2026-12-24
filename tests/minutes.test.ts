@@ -41,8 +41,8 @@ describe('répartition du budget', () => {
   })
   it('valeurs retenues (à recalibrer avec les temps mesurés)', () => {
     const rows = MINUTES_CHOICES.map((m) => { const p = planMinutes(m); return [m, p.due, p.fresh, p.exercises, p.compr, p.parlerLines] })
-    // [minutes, cartes dues, mots nouveaux, exercices, compréhension, répliques]
-    expect(rows).toEqual([[5, 3, 3, 3, 2, 1], [10, 8, 4, 6, 3, 2], [15, 14, 5, 10, 3, 2], [30, 20, 5, 15, 3, 2]])
+    // [minutes, cartes dues, mots nouveaux, exercices, compréhension, répliques] — oral fermé (2026-12-24) : aucune réplique
+    expect(rows).toEqual([[5, 4, 3, 3, 2, 0], [10, 9, 4, 7, 3, 0], [15, 14, 5, 11, 3, 0], [30, 20, 5, 15, 3, 0]])
   })
   it('mots nouveaux : 3, 4 puis 5', () => {
     expect([5, 10, 15, 20, 30].map(freshFor)).toEqual([3, 4, 5, 5, 5])

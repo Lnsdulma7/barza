@@ -2,6 +2,7 @@
 
 ## 0.201.0 — 2026-12-23
 
+- Exercices où l'on parle à voix haute retirés (« Répète avec… » de la session du jour, « Répéter à voix haute » des histoires) : ils reviendront avec la formule payante.
 - Dégel : la glace se brise sur la page « La flamme » elle-même (une seule page de série, plus deux à la suite).
 - « Excellent » retrouve son son et ses confettis dans les marches de la session du jour et à la fin d'une vendange sans faute.
 - Choix de réponse : quand un libellé est trop long pour tenir côte à côte, les boutons passent les uns sous les autres.

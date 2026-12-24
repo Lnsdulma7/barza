@@ -30,6 +30,7 @@
   import { startApprendre } from './apprendre'
   import { startJour } from './jourSince'
   import { clearJour, readJour, saveJour, type ExercicesProgress, type ParlerProgress, type TrousProgress, type VendangeProgress } from './reprise'
+  import { ORAL_OUVERT } from '../../engine/offre'
   import { loadReviewContext } from '../../db/review-data'
   import type { SessionState } from '../../engine/queue'
   import { t } from '../../i18n'
@@ -121,8 +122,8 @@
     plan = { ...s.plan, due: s.plan.due.filter((c) => !reviewed.has(c.id)) }
     cartesIds = s.cartesIds.filter((id) => !reviewed.has(id))
     phase = s.phase
-    // Mode silencieux activé entre-temps : « Parler » est passé.
-    if (phase === 'parler' && silentMode) await endParler(0)
+    // « Parler » n'est plus proposé (ou le mode silencieux a été activé entre-temps) : une session gardée là passe à la suite.
+    if (phase === 'parler' && (!ORAL_OUVERT || silentMode)) await endParler(0)
   }
 
   onMount(async () => {
@@ -201,7 +202,7 @@
       await gradeFresh(plan.fresh.filter((id) => r.missed.has(id) && !elsewhere.includes(cardId(id, 'rec'))), r.missed, retention)
       if (plan.scene) await markSceneDone(plan.scene.id)
     }
-    phase = speakLines.length && !noSpeak && !silentMode ? 'parler' : afterExercises()
+    phase = ORAL_OUVERT && speakLines.length && !noSpeak && !silentMode ? 'parler' : afterExercises()
     if (phase === 'bilan') await toBilan()
     // Les exercices finis, il reste les cartes et le bilan : Barza encourage une fois (≈ les trois quarts du chemin),
     // dans la pause entre deux temps, jamais au milieu d'une question. Sauté si la série d'exercices est très courte.

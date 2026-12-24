@@ -17,8 +17,8 @@ describe('parcours d\'entrée', () => {
     expect(encouragement(['autre'])).toMatchObject({ kind: 'une', raison: 'autre' })
   })
   it('chiffres de la semaine : ceux du moteur', () => {
-    expect(semaine(10)).toEqual({ mots: 28, scenes: 7, phrases: 14 })
-    expect(semaine(5)).toEqual({ mots: 21, scenes: 7, phrases: 7 })
+    expect(semaine(10)).toEqual({ mots: 28, scenes: 7, phrases: 0 }) // oral fermé (2026-12-24)
+    expect(semaine(5)).toEqual({ mots: 21, scenes: 7, phrases: 0 })
   })
   it('promesse : raisons puis écoute, oral, lecture ; toujours trois lignes', () => {
     expect(capacites(['travail', 'famille'])).toEqual(['famille', 'travail', 'ecoute'])
