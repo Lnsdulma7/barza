@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.203.0 — 2026-12-23
+
+12 scènes anglaises B1 pour la session du jour (santé, opinions, médias, environnement, voyage, travail, relations, argent, récits). L'anglais compte maintenant 38 scènes.
+
+- Relecture indépendante (non native) : 10 corrections appliquées
+
 ## 0.202.0 — 2026-12-23
 
 Deux restes du monde anglais :
