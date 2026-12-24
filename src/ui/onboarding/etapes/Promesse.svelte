@@ -23,10 +23,7 @@
   const promesses = capacites(raisons).map((c) => ({
     titre: msg(`parcours.cap.${c}.${bande}.t`), detail: msg(`parcours.cap.${c}.${bande}.s`), picto: urlPicto(PICTOS[c][bande]), fond: FONDS[c],
   }))
-  // Le temps de lire le titre et, quand l'écran a la place de le montrer, une partie du détail (les bulles restent affichées ensuite).
-  const detaille = window.matchMedia('(min-height: 741px)').matches
-  const aLire = promesses.map((p) => (detaille ? p.titre + p.detail.slice(0, p.detail.length / 2) : p.titre))
-  const d = deroulerPromesse([t('parcours.promesse.titre'), ...aLire])
+  const d = deroulerPromesse()
   const film = new Film({ charger: chargerPromesse, image: imagesPromesse(d), sons: sonsPromesse(d), fixe: d.supplie, gardees: 64 })
   const PIXELS = 720
   /** La dernière bulle : la demande de Barza. */

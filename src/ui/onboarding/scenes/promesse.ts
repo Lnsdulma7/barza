@@ -3,9 +3,9 @@
 // horloge ; fonctions pures, sans affichage.
 import paquetUrl from '../../../assets/onboarding/promesse.bin?url'
 import paquet from '../../../assets/onboarding/promesse.json'
-import { boucles, lireImages, type Mouvement, type Segments } from '../../encourager/scene'
+import { lireImages, type Mouvement, type Segments } from '../../encourager/scene'
 import { chargerPaquet } from '../../film/pellicule'
-import { FPS, lecture } from '../../film/temps'
+import { FPS } from '../../film/temps'
 import type { Repere } from '../../intro/sons'
 
 export type Geste = 'annonce' | 'parle0' | 'compte1' | 'parle1' | 'compte2' | 'parle2' | 'compte3' | 'parle3' | 'joint' | 'yeux' | 'supplie'
@@ -17,20 +17,22 @@ const DEBUT = 0.25
 /** La bulle s'ouvre quand la plume se déplie. */
 const DEPLI = 0.14
 
-/** `textes` : ce que Barza annonce, puis les trois promesses. */
-export function deroulerPromesse(textes: readonly string[]) {
+/** Combien de fois Barza ouvre le bec : l'annonce, puis chaque promesse. Rythme rapide : les bulles restent affichées, on finit de lire à la fin. */
+const TOURS = [1, 1, 1, 1]
+
+export function deroulerPromesse() {
   const mouvements: Mouvement<Geste>[] = []
   /** Début de chaque prise de parole (l'annonce, un, deux, trois, la demande), et ouverture de sa bulle. */
   const paroles: number[] = []
   let t = DEBUT
-  textes.forEach((texte, i) => {
+  TOURS.forEach((tours, i) => {
     const geste = (i ? `compte${i}` : 'annonce') as Geste
     const parle = `parle${i}` as Geste
     paroles.push(t)
     mouvements.push({ nom: geste, debut: t })
     t += duree(geste)
     mouvements.push({ nom: parle, debut: t, boucle: true })
-    t += duree(parle) * boucles(lecture(texte, 1.3) - duree(geste), duree(parle))
+    t += duree(parle) * tours
   })
   const joint = t
   const yeux = joint + duree('joint')
