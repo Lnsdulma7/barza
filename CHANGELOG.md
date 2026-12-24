@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.202.0 — 2026-12-23
+
+Deux restes du monde anglais :
+
+- Barza répond en anglais quand on la touche (« You're tickling me! », « Look, a butterfly! »…) au lieu de phrases roumaines ; la traduction suit la langue de l'interface
+- En fin de session, le bonus de l'objet piment s'appelle « Bonus moutarde » (« Mustard bonus ») en anglais, comme l'objet
+
 ## 0.201.0 — 2026-12-23
 
 Boss de grammaire anglais jouables : les 8 boss d'Apprendre de la route anglaise (Kelpie, Afanc, Brownie, Knocker, Selkie, Green Man, Boggart, Grendel) ne sont plus « bientôt ».
