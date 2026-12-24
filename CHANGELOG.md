@@ -1,10 +1,21 @@
 # Changelog
 
-## 0.204.0 — 2026-12-23
+## 0.205.0 — 2026-12-23
 
 12 scènes anglaises B1 (santé, opinions, médias, environnement, voyage, travail, relations, argent, récits) et 4 histoires anglaises B1 (rhume, débat, ville verte, nuit dans les bois). L anglais compte 38 scènes et 10 histoires.
 
 - Relecture indépendante (non native) : 10 corrections sur les scènes, 7 sur les histoires
+
+## 0.204.0 — 2026-12-24
+
+Deux nouvelles scènes où Barza encourage, trois en tout (demande de Léo).
+
+- « Le saut à l'élastique » : il tombe du haut de l'écran, pendu par les pattes, rebondit en vrille et nous encourage la tête en bas (« Tu tiens le bon bout ! »), puis l'élastique le remporte
+- « Le drapeau d'arrivée » : il entre à reculons, une corde dans le bec, et tire le drapeau d'arrivée jusqu'à nous (« L'arrivée est juste là ! »)
+- Les trois scènes passent dans un ordre tiré au hasard, puis un nouveau tour commence ; jamais deux fois la même de suite. L'ordre est gardé d'une étape et d'un jour à l'autre
+- Vocabulaire, grammaire et conjugaison de la session du jour ont chacun leur encouragement ; le vocabulaire aussi avec l'objectif de 5 minutes, où il n'apparaissait pas
+- Au clavier, la page d'encouragement ne laisse plus passer les touches vers la carte cachée dessous ; quitter pendant « Parler » ne fait plus perdre l'encouragement
+- Bruitages propres à chaque scène, générés en code ; textes dans les 7 langues (relecture non native)
 
 ## 0.203.0 — 2026-12-24
 

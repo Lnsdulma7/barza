@@ -2,7 +2,8 @@
   // Bulle de papier d'une scène en images. La scène la place et l'anime ; ici, seulement le papier, le texte et la pointe.
   // `titre` : première ligne, en gras.
   // `pointe` : position horizontale de la pointe (longueur CSS, depuis le bord gauche de la bulle).
-  let { texte, titre = '', forte = false, pointe = '50%' }: { texte: string; titre?: string; forte?: boolean; pointe?: string } = $props()
+  // `versHaut` : la bulle est sous celui qui parle, sa pointe est en haut.
+  let { texte, titre = '', forte = false, pointe = '50%', versHaut = false }: { texte: string; titre?: string; forte?: boolean; pointe?: string; versHaut?: boolean } = $props()
 
   /** La bulle épouse ses lignes : sans cela, un texte sur deux lignes laisse du vide sur les côtés. */
   function ajuster(p: HTMLElement) {
@@ -22,7 +23,7 @@
 <p class:forte {@attach ajuster}>
   {#if titre}<b>{titre}</b>{/if}
   <span>{texte}</span>
-  <svg viewBox="0 0 26 14" aria-hidden="true" style:left={pointe}>
+  <svg class:haut={versHaut} viewBox="0 0 26 14" aria-hidden="true" style:left={pointe}>
     <path d="M2 0L13 12L24 0" fill="#fffdf8" stroke="#e0d5c0" stroke-width="1.5" stroke-linejoin="round" />
     <path d="M1 -1H25V.6H1z" fill="#fffdf8" />
   </svg>
@@ -36,6 +37,7 @@
   .forte { font-size: 21px; font-weight: 800; line-height: 1.25; }
   b { display: block; margin-bottom: 2px; font-size: 1.3em; font-weight: 800; line-height: 1.25; }
   svg { position: absolute; top: calc(100% - 1.5px); width: 26px; height: 14px; margin-left: -13px; overflow: visible; }
+  svg.haut { top: auto; bottom: calc(100% - 1.5px); rotate: 180deg; }
   /* Petits écrans : le conteneur est la scène (container-type: size). */
   @container (max-height: 700px) {
     p { font-size: 16px; padding: 11px 16px; }

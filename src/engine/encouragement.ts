@@ -28,3 +28,34 @@ export function encouragementTag(reste?: number): string {
   if (reste === undefined) return msg('rappelsMoteur.tagFin')
   return msg('rappelsMoteur.tagReste', { n: reste })
 }
+
+/** Les trois scènes (demande de Léo, 2026-12-24). */
+export const SCENES_ENCOURAGEMENT = ['roulade', 'elastique', 'drapeau'] as const
+export type SceneEncouragement = (typeof SCENES_ENCOURAGEMENT)[number]
+/** Ce qui est gardé entre deux encouragements : les scènes à venir dans ce tour, et la dernière montrée. */
+export interface SuiteEncouragement { reste: SceneEncouragement[]; derniere?: SceneEncouragement }
+
+const estScene = (x: unknown): x is SceneEncouragement => SCENES_ENCOURAGEMENT.includes(x as SceneEncouragement)
+
+/**
+ * Prochaine scène : les trois passent dans un ordre tiré au hasard, puis un nouveau tour commence, sans fin.
+ * Jamais deux fois la même de suite, même d'un tour à l'autre. `gardee` vient du stockage : tout ce qui est invalide est ignoré.
+ */
+export function tirerScene(gardee: unknown, alea: () => number): { scene: SceneEncouragement; suite: SuiteEncouragement } {
+  const { reste, derniere } = (gardee ?? {}) as { reste?: unknown; derniere?: unknown }
+  let tour = Array.isArray(reste) ? [...new Set(reste.filter(estScene))] : []
+  if (!tour.length) {
+    tour = [...SCENES_ENCOURAGEMENT]
+    for (let i = tour.length - 1; i > 0; i--) {
+      const j = Math.floor(alea() * (i + 1))
+      ;[tour[i], tour[j]] = [tour[j], tour[i]]
+    }
+    // La dernière du tour précédent ne repasse pas en premier : elle échange sa place avec une des suivantes.
+    if (tour[0] === derniere) {
+      const j = 1 + Math.floor(alea() * (tour.length - 1))
+      ;[tour[0], tour[j]] = [tour[j], tour[0]]
+    }
+  }
+  const [scene, ...suivantes] = tour
+  return { scene, suite: { reste: suivantes, derniere: scene } }
+}

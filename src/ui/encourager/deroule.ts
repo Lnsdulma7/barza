@@ -62,9 +62,6 @@ export function imageA(segments: Segments, d: Deroule, instant: number): number 
   return t < d.depart ? boucler('surplace', t - d.course) : boucler('file', t - d.depart)
 }
 
-/** Pose fixe, quand les animations sont réduites : l'aile levée, il encourage. */
-export const imageFixe = (segments: Segments): number => segments.scande[0]
-
 /** Position de Barza, en unités depuis le milieu de l'écran ; `demi` : demi-largeur de l'écran dans la même unité. */
 export function positionA(d: Deroule, t: number, demi: number): number {
   const dehors = demi + DEMI_BARZA
