@@ -1,3 +1,4 @@
+import 'fake-indexeddb/auto'
 import { describe, expect, it } from 'vitest'
 import dataEn from '../content/placement/test-positionnement.en.json'
 import {
@@ -84,5 +85,73 @@ describe('niveau estimé en anglais', () => {
   it('niveau par bloc : A1 au plancher, jamais en dessous', () => {
     const blocs = niveauxParBloc(test_, answersFor({}))
     expect(blocs.map((b) => b.level)).toEqual(['A1', 'A1', 'A1', 'A1'])
+  })
+})
+
+describe('niveau estimé par langue apprise', () => {
+  const r = (level: string) => ({ level, at: new Date('2026-12-23T10:00:00Z') })
+  it('range chaque langue à part sans écraser l’autre', async () => {
+    const { placementFor, withPlacement } = await import('../src/engine/placement')
+    let p = withPlacement({}, 'ro', r('B2'))
+    p = withPlacement(p, 'en', r('A2'))
+    expect(placementFor(p, 'ro')?.level).toBe('B2')
+    expect(placementFor(p, 'en')?.level).toBe('A2')
+    expect(placementFor(p, 'it')).toBeUndefined()
+  })
+  it('migration : un ancien A1/A2 passe sous l’anglais, B1 et plus restent au roumain', async () => {
+    const { migratePlacement } = await import('../src/engine/placement')
+    const vieux = migratePlacement<import('../src/engine/placement').PlacementHolder>({ placement: r('A2') })
+    expect(vieux.placement).toBeUndefined()
+    expect(vieux.placementLangs?.en.level).toBe('A2')
+    const ro = { placement: r('B1') }
+    expect(migratePlacement(ro)).toBe(ro)
+    expect(migratePlacement({})).toEqual({})
+  })
+  it('savePlacement et le chargement de la base : l’anglais garde le roumain, la migration est rejouable', async () => {
+    const { BarzaDB } = await import('../src/db/db')
+    const { savePlacement } = await import('../src/db/onboarding')
+    const db = new BarzaDB('niveau-par-langue-test')
+    await db.profile.put({ id: 'me', rank: 'B1', journeyStage: 'chisinau', streakDays: 5, freezes: 1, dailyGoal: 20, placement: r('B1') } as never)
+    await savePlacement(scorePlacement(test_, answersFor({ A1: 12 })), 'en', db)
+    const p = await db.profile.get('me')
+    expect(p?.placement?.level).toBe('B1')
+    expect(p?.placementLangs?.en.level).toBeDefined()
+    expect(p?.streakDays).toBe(5)
+    await db.delete()
+  })
+  it('ouverture de la base : un ancien A2 quitte le roumain, le reste du profil est intact, et une 2e ouverture ne change rien', async () => {
+    const { BarzaDB } = await import('../src/db/db')
+    const nom = 'niveau-par-langue-ready'
+    const avant = new BarzaDB(nom)
+    await avant.open()
+    await avant.profile.put({ id: 'me', rank: 'B1', journeyStage: 'chisinau', streakDays: 7, freezes: 2, dailyGoal: 20, wish: 'x', placement: r('A2') } as never)
+    avant.close()
+    const ouverte = new BarzaDB(nom)
+    await ouverte.open()
+    const p = await ouverte.profile.get('me')
+    expect(p?.placement).toBeUndefined()
+    expect(p?.placementLangs?.en.level).toBe('A2')
+    expect(p).toMatchObject({ streakDays: 7, freezes: 2, wish: 'x', rank: 'B1' })
+    ouverte.close()
+    const encore = new BarzaDB(nom)
+    await encore.open()
+    expect(await encore.profile.get('me')).toEqual(p)
+    await encore.delete()
+  })
+  it('import d’une ancienne sauvegarde : le niveau A2 est rangé sous l’anglais', async () => {
+    const { BarzaDB } = await import('../src/db/db')
+    const { exportAll, importAll } = await import('../src/db/backup-io')
+    const src = new BarzaDB('niveau-par-langue-src')
+    await src.profile.put({ id: 'me', rank: 'B1', journeyStage: 'chisinau', streakDays: 3, freezes: 0, dailyGoal: 20, placement: r('A1') } as never)
+    // Sauvegarde faite avant le rangement par langue : on écrit l'ancien champ à la main.
+    const ancienne = await exportAll('test', 'manual', src)
+    const cible = new BarzaDB('niveau-par-langue-dst')
+    await cible.open()
+    await importAll(JSON.stringify(ancienne), cible)
+    const p = await cible.profile.get('me')
+    expect(p?.placement).toBeUndefined()
+    expect(p?.placementLangs?.en.level).toBe('A1')
+    await src.delete()
+    await cible.delete()
   })
 })

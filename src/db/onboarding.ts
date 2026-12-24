@@ -4,7 +4,7 @@
 import { db, DEFAULT_PROFILE, DEFAULT_SETTINGS, type BarzaDB, type Profile, type Settings } from './db'
 import { dayKey } from '../engine/xp'
 import { frozenHistory, MINUTES_CUTOVER, minutesFor, streakSeconds, xpGoalFor, minutesFromXpGoal, withMinutes, type Minutes } from '../engine/minutes'
-import { ONBOARDING_VERSION, shouldShowOnboarding, type PlacementResult } from '../engine/placement'
+import { ONBOARDING_VERSION, shouldShowOnboarding, withPlacement, type PlacementResult } from '../engine/placement'
 
 /** Fusionne un changement dans le profil (créé avec les valeurs par défaut s'il n'existe pas). */
 export async function patchProfile(patch: Partial<Omit<Profile, 'id'>>, base: BarzaDB = db) {
@@ -43,8 +43,12 @@ export async function saveDailyGoal(goalXp: number, base: BarzaDB = db, now = ne
   })
 }
 
-export async function savePlacement(result: PlacementResult, base: BarzaDB = db) {
-  await patchProfile({ placement: result }, base)
+/** Range le niveau estimé sous sa langue : tester l'anglais n'efface jamais le niveau de roumain. */
+export async function savePlacement(result: PlacementResult, lang: string = 'ro', base: BarzaDB = db) {
+  await base.transaction('rw', base.profile, async () => {
+    const cur = { ...DEFAULT_PROFILE, ...(await base.profile.get('me')) }
+    await base.profile.put({ ...withPlacement(cur, lang, result), id: 'me' })
+  })
 }
 
 /** Fin du parcours (terminé ou passé) : il ne s'affichera plus. */

@@ -325,3 +325,30 @@ export function initialGoal(current: number | undefined, hasProgress: boolean): 
   if (hasProgress && current && (GOAL_CHOICES as readonly number[]).includes(current)) return current
   return RECOMMENDED_GOAL
 }
+
+// ——— Niveau estimé par langue apprise ———
+/** Résultat du test rangé dans le profil. */
+export type StoredPlacement = { level: string; at: Date } & Partial<Omit<PlacementResult, 'level' | 'at'>>
+export interface PlacementHolder { placement?: StoredPlacement; placementLangs?: Record<string, StoredPlacement> }
+
+/** Niveau estimé pour une langue : le roumain garde le champ historique `placement`, les autres langues ont le leur. */
+export function placementFor(profile: PlacementHolder | undefined, lang: string): StoredPlacement | undefined {
+  return lang === 'ro' ? profile?.placement : profile?.placementLangs?.[lang]
+}
+
+/** Profil avec le résultat rangé sous sa langue (sans toucher aux autres). */
+export function withPlacement<T extends PlacementHolder>(profile: T, lang: string, result: StoredPlacement): T {
+  return lang === 'ro' ? { ...profile, placement: result } : { ...profile, placementLangs: { ...profile.placementLangs, [lang]: result } }
+}
+
+/**
+ * Anciennes sauvegardes : un seul `placement` pour toutes les langues. Un niveau A1 ou A2 ne peut venir que du test anglais
+ * (le test roumain commence à B1) : il passe sous `en` et le niveau roumain redevient absent. Limite connue : un ancien B1/B2
+ * est indiscernable (même version de test) et reste au roumain ; refaire le test le range sous la bonne langue.
+ */
+export function migratePlacement<T extends PlacementHolder>(profile: T): T {
+  const lvl = profile.placement?.level?.slice(0, 2)
+  if (!profile.placement || (lvl !== 'A1' && lvl !== 'A2')) return profile
+  const { placement, ...rest } = profile
+  return { ...rest, placementLangs: { en: placement, ...profile.placementLangs } } as unknown as T
+}

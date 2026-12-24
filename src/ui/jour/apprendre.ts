@@ -2,6 +2,8 @@
 // puis un de conjugaison, sans passer par l'onglet Apprendre. Le fil est gardé le temps de l'onglet (sessionStorage)
 // pour enchaîner grammaire → conjugaison → accueil.
 import { t } from '../../i18n'
+import { getTargetLang } from '../../engine/langs'
+import { placementFor } from '../../engine/placement'
 import { loadGrammarContext } from '../../db/grammar-data'
 import { recommendLesson } from '../../engine/grammar'
 import { loadConjContext } from '../../db/conj-data'
@@ -42,7 +44,7 @@ export async function startConj() {
 /** Ancienne façon de faire (leçon conseillée + tableaux), gardée pour « Refaire une leçon entière ». */
 export async function startGramLecon() {
   const c = await loadGrammarContext()
-  const reco = recommendLesson(c.idx, c.progress, c.misses, c.profile?.placement?.level)
+  const reco = recommendLesson(c.idx, c.progress, c.misses, placementFor(c.profile, getTargetLang())?.level)
   const lesson = reco?.lesson ?? c.idx.lessons.find((l) => c.progress.get(l.id)?.state === 'acquise')
   if (!lesson) return startConj()
   const recall = ['arevoir', 'acquise'].includes(c.progress.get(lesson.id)?.state ?? '')

@@ -9,6 +9,7 @@
   import { minutesFor } from '../../engine/minutes'
   import MinutesSheet from '../xp/MinutesSheet.svelte'
   import VoiceSheet from '../VoiceSheet.svelte'
+  import { placementFor } from '../../engine/placement'
   import { openPlacementTest } from '../onboarding/state.svelte'
   import { exportAll, downloadBackup, importAll } from '../../db/backup-io'
   import { clearJour } from '../jour/reprise'
@@ -234,7 +235,7 @@
 
   <h2>{t('reglages.niveau')}</h2>
   <button class="btn secondary block" onclick={openPlacementTest}>
-    {$profile?.placement ? t('reglages.refaireTest') : t('reglages.faireTest')}
+    {placementFor($profile, getTargetLang()) ? t('reglages.refaireTest') : t('reglages.faireTest')}
   </button>
 
   <p class="muted note center">{t('reglages.version', { version: __APP_VERSION__ })}</p>
