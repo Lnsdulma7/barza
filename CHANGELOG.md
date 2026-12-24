@@ -1,8 +1,12 @@
 # Changelog
 
-## 0.210.1 — 2026-12-24
+## 0.211.1 — 2026-12-24
 
 La promesse va deux fois plus vite : Barza demande de l'aide pour son frère après 5,6 s au lieu de 12 (rythme choisi par Léo parmi trois). Les bulles restent affichées, on peut finir de lire à la fin.
+
+## 0.211.0 — 2026-12-23
+
+Test de niveau en pause : la carte de l'accueil et la reprise ne comptent que les réponses du test de la langue apprise (un test d'anglais en pause ne se mélange plus au test de roumain).
 
 ## 0.210.0 — 2026-12-23
 

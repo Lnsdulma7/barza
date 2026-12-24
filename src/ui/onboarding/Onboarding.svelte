@@ -5,6 +5,7 @@
   import './onboarding.css'
   import { onMount } from 'svelte'
   import PlacementTest from './PlacementTest.svelte'
+  import { pauseOf } from './placement-data'
   import Bravo from '../bravo/Bravo.svelte'
   import PlacementResult from './PlacementResult.svelte'
   import Haut from './etapes/Haut.svelte'
@@ -64,7 +65,7 @@
     if (progress && profile) minutes = minutesFor({ ...DEFAULT_PROFILE, ...profile }, dayKey(new Date()))
     if (profile?.ressenti) ressenti = profile.ressenti
     if (profile?.raisons) raisons = profile.raisons
-    if (profile?.testEnPause) reprise = profile.testEnPause
+    if (profile?.testEnPause) reprise = pauseOf(chosenTarget, profile.testEnPause)
     pret = true
   })
 
