@@ -3,7 +3,7 @@ import Dexie, { type EntityTable } from 'dexie'
 import type { Pack } from '../engine/content-types'
 import type { ReviewLogEntry, StoredCard } from '../engine/srs'
 import type { QuizConfig } from '../engine/quiz'
-import type { PlacementResult } from '../engine/placement'
+import { migratePlacement, type PlacementResult } from '../engine/placement'
 import type { Skill } from '../engine/skills'
 import type { LangCode } from '../engine/langs'
 import { convertPack } from '../engine/content-convert'
@@ -70,6 +70,8 @@ export interface Profile {
   wish?: string
   /** Résultat du dernier test de positionnement (O5). Les champs détaillés arrivent en v0.4. */
   placement?: { level: string; at: Date } & Partial<Omit<PlacementResult, 'level' | 'at'>>
+  /** Niveaux estimés des autres langues apprises (clé = code de langue) ; `placement` reste celui du roumain. */
+  placementLangs?: Record<string, { level: string; at: Date } & Partial<Omit<PlacementResult, 'level' | 'at'>>>
   /** Niveau ressenti (1 à 5) déclaré au parcours d'entrée : choisit seulement par où le test commence. */
   /** Temps actif crédité le jour où le test d'entrée est terminé (moitié du temps prévu) : la toute première série démarre validée. */
   /** Réponses déjà données d'un test de niveau quitté en cours : on le reprend où on s'était arrêté. */
@@ -252,6 +254,14 @@ export class BarzaDB extends Dexie {
           if (r.data && typeof r.data === 'object' && Array.isArray((r.data as { items?: unknown }).items)) r.data = convertPack(r.data as Record<string, unknown>)
         }))
         .catch((err) => console.error('Conversion des packs au format 3 impossible', err)))
+    // Un niveau estimé par langue apprise : un ancien résultat A1/A2 (test anglais) quitte le champ du roumain.
+    this.on('ready', (vip) =>
+      vip.transaction('rw', ['profile'], (tx) =>
+        tx.table('profile').toCollection().modify((r: Record<string, unknown>) => {
+          const next = migratePlacement(r as { placement?: never })
+          if (next !== r) { for (const k of Object.keys(r)) if (!(k in next)) delete r[k]; Object.assign(r, next) }
+        }))
+        .catch((err) => console.error('Rangement du niveau par langue impossible', err)))
     // Une version plus récente de l'app ouvre la base dans un autre onglet : on lâche la base et on
     // recharge, pour ne jamais écrire avec du code périmé (le service worker, lui, s'arrête seulement).
     this.on('versionchange', () => {

@@ -1,5 +1,6 @@
 <script lang="ts">
   import { getTargetLang } from '../../engine/langs'
+  import { placementFor } from '../../engine/placement'
   import { BOOT_TARGET_LANG } from '../../engine/langs'
   import { liveQuery } from 'dexie'
   import { db } from '../../db/db'
@@ -39,7 +40,7 @@
     if (!c) return null
     const now = new Date()
     // Le test de niveau anglais (A1-B2) ne dit rien des objectifs CECR du roumain : l'onglet reste B1.
-    const lvl = getTargetLang() === 'ro' ? c.profile.placement?.level?.slice(0, 2) : undefined
+    const lvl = placementFor(c.profile, getTargetLang())?.level?.slice(0, 2)
     const level = (lvl === 'B2' || lvl === 'C1' ? lvl : 'B1') as 'B1' | 'B2' | 'C1'
     return {
       seen: wordsSeen(c.cards, c.liveItems),

@@ -99,7 +99,7 @@
       return testOnly ? close() : void terminer()
     }
     result = r
-    await savePlacement(r)
+    await savePlacement(r, chosenTarget)
     await patchProfile({ testEnPause: undefined })
     etape = 'bravo'
   }

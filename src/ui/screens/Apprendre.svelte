@@ -1,6 +1,7 @@
 <script lang="ts">
   import { t } from '../../i18n'
-  import { tx } from '../../engine/langs'
+  import { getTargetLang, tx } from '../../engine/langs'
+  import { placementFor } from '../../engine/placement'
   import { endFlow } from '../jour/apprendre'
   // L0 · Apprendre en « escalier » (choisi par Léo le 2026-12-19, planche « Réviser et Apprendre ») :
   // sélecteur Grammaire / Conjugaisons, puis la leçon du jour en 3 marches (comprendre, s'exercer, défi du thème).
@@ -39,7 +40,7 @@
       levels: levelRange(th.lessons.map((l) => l.level)),
     }))
     const acquired = themes.reduce((n, th) => n + th.states.filter((s) => s === 'acquise' || s === 'arevoir').length, 0)
-    const reco = recommendLesson(c.idx, c.progress, c.misses, c.profile.placement?.level)
+    const reco = recommendLesson(c.idx, c.progress, c.misses, placementFor(c.profile, getTargetLang())?.level)
     const id = lessonOfDay(escalier.lesson, today(), reco?.lesson.id, (x) => c.idx.lessonById.has(x))
     const lesson = id ? c.idx.lessonById.get(id) : undefined
     return {

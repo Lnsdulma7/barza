@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.208.0 — 2026-12-23
+
+Niveau estimé par langue apprise : le test d'anglais n'écrase plus le niveau de roumain (`placementLangs`, le roumain garde `placement`). Les pages Niveau, Profil, Apprendre et Réglages lisent le niveau de la langue apprise. Migration à l'ouverture de la base et à l'import d'une sauvegarde : un ancien niveau A1/A2 (test anglais) passe sous l'anglais ; un ancien B1/B2 reste au roumain (indiscernable).
+
+- Revue de code senior : pas de perte de données, 3 corrections appliquées (import de sauvegarde, tests d'ouverture et d'import)
+
 ## 0.207.0 — 2026-12-23
 
 Test de niveau anglais : bloc d'écoute (12 phrases A1-B2 lues par la voix anglaise ; le bouton « Je ne peux pas écouter » et l'absence de voix l'écartent). Le test pose 10 questions réparties sur 4 blocs.

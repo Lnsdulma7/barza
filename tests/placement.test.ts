@@ -128,7 +128,7 @@ describe('premier lancement', () => {
 
     expect(await needsOnboarding(db)).toBe(true)
     await saveDailyGoal(400, db)
-    await savePlacement(scorePlacement(test_, answersFor({ B1: 12, B2: 5 })), db)
+    await savePlacement(scorePlacement(test_, answersFor({ B1: 12, B2: 5 })), 'ro', db)
     await finishOnboarding(db)
     expect(await needsOnboarding(db)).toBe(false)
 

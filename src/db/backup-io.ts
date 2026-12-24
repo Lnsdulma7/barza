@@ -1,7 +1,8 @@
 // Lien entre la base Dexie et le fichier de sauvegarde.
 import Dexie from 'dexie'
 import { buildBackup, parseBackup, type BackupFile } from './backup'
-import { db, type BarzaDB, type InstalledPack } from './db'
+import { db, type BarzaDB, type InstalledPack, type Profile } from './db'
+import { migratePlacement } from '../engine/placement'
 import { convertPack } from '../engine/content-convert'
 import { saveFile } from '../platform/native'
 
@@ -33,7 +34,7 @@ export async function importAll(text: string, base: BarzaDB = db) {
     async () => {
       for (const t of [base.profile, base.settings, base.cards, base.reviewLog, base.attempts, base.errors, base.xpLog, base.achievements, base.canDo, base.journal, base.skills])
         await t.clear()
-      await base.profile.bulkPut(rows('profile'))
+      await base.profile.bulkPut(rows<Profile>('profile').map((p) => migratePlacement(p)))
       await base.settings.bulkPut(rows('settings'))
       await base.cards.bulkPut(rows('cards'))
       await base.reviewLog.bulkPut(rows('reviewLog'))
