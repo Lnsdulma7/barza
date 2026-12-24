@@ -56,7 +56,7 @@
     <div class="foyer" aria-hidden="true">
       <div class="feu" style="--ech:{big}">
         <div class="flamme-vive">{@html FLAMME}</div>
-        {#if !rm}{#each braises as [x, d, dx], i (i)}<i class="braise" style="--x0:{x}px; --d:{d}s; --x:{dx}px">{@html BRAISES[i % 2]}</i>{/each}{/if}
+        {#if !rm}{#each braises as [x, d, dx], i (i)}<i class="etincelle" style="--x0:{x}px; --d:{d}s; --x:{dx}px">{@html BRAISES[i % 2]}</i>{/each}{/if}
       </div>
     </div>
     <canvas class="ar-cv" bind:this={cfCv} aria-hidden="true"></canvas>
@@ -91,10 +91,10 @@
   .foyer { position: absolute; left: 0; right: 0; top: calc(80px + env(safe-area-inset-top)); bottom: 8px; display: flex; justify-content: center; align-items: flex-end; }
   .feu { position: relative; height: 100%; max-height: 340px; aspect-ratio: 100 / 112; max-width: 86%; display: flex; align-items: flex-end; transform: scale(var(--ech)); transform-origin: 50% 100%; animation: grandir 1.7s .4s cubic-bezier(.3, 1.3, .5, 1) backwards; }
   .flamme-vive { width: 100%; }
-  .braise { position: absolute; left: calc(50% + var(--x0)); bottom: 30%; width: 12px; height: 12px; opacity: 0; animation: braise 1.8s var(--d) linear infinite; }
-  .braise :global(svg) { display: block; width: 100%; height: 100%; }
+  .etincelle { position: absolute; left: calc(50% + var(--x0)); bottom: 30%; width: 12px; height: 12px; opacity: 0; animation: etincelle 1.8s var(--d) linear infinite; }
+  .etincelle :global(svg) { display: block; width: 100%; height: 100%; }
   @keyframes grandir { from { transform: scale(.3); } }
-  @keyframes braise { 0% { transform: translate(0, 0) rotate(0); opacity: 0; } 15% { opacity: 1; } 100% { transform: translate(var(--x), -170px) rotate(220deg); opacity: 0; } }
+  @keyframes etincelle { 0% { transform: translate(0, 0) rotate(0); opacity: 0; } 15% { opacity: 1; } 100% { transform: translate(var(--x), -170px) rotate(220deg); opacity: 0; } }
   .low { flex: none; padding: 6px 18px calc(16px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; align-items: center; text-align: center; position: relative; z-index: 4; }
   .num { font-size: 84px; font-weight: 800; line-height: .95; color: var(--flamme); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
   .num.pop { animation: pop .5s cubic-bezier(.2, 1.4, .4, 1); }
@@ -106,12 +106,12 @@
   .d b { display: block; font-size: 12px; font-weight: 800; color: var(--text-2); margin-top: 3px; }
   .c { display: block; width: 36px; height: 36px; border-radius: 50%; background: var(--surface-2); }
   .c.plein { background: none; }
-  .c.auj { box-shadow: 0 0 0 3px var(--flamme-coeur); }
+  .c.auj { box-shadow: 0 0 0 3px var(--flamme); }
   .c :global(svg) { display: block; width: 36px; height: 36px; }
   .gp { display: block; }
   .stats { font-size: 14px; color: var(--text-2); margin: 10px 0 0; font-weight: 600; }
   .stats b { color: var(--text); }
   .g { color: color-mix(in srgb, #3d9fd0 62%, var(--text)); margin-left: 4px; }
-  @media (prefers-reduced-motion: reduce) { .num.pop, .feu, .braise { animation: none; } }
-  :global(.reduce-motion) .feu, :global(.reduce-motion) .braise { animation: none; }
+  @media (prefers-reduced-motion: reduce) { .num.pop, .feu, .etincelle { animation: none; } }
+  :global(.reduce-motion) .feu, :global(.reduce-motion) .etincelle { animation: none; }
 </style>
