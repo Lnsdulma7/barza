@@ -10,8 +10,8 @@ for (const f of readdirSync('content/packs').filter((n) => n.startsWith('en.core
 
 describe('histoires anglaises', () => {
   const stories = storiesOfLang('en')
-  it('6 histoires valides (mots, renvois, questions, preuves)', () => {
-    expect(stories).toHaveLength(6)
+  it('10 histoires valides (mots, renvois, questions, preuves)', () => {
+    expect(stories).toHaveLength(10)
     expect(checkStories({ version: '1.0.0', stories } as never, ids)).toEqual([])
   })
   it('textes courts et un renvoi de pack par mot connu', () => {
