@@ -98,6 +98,7 @@ export const xpFin = {
   rappel: 'Rappel de leçon réussi',
   combo: 'Bonus de combo',
   piment: 'Bonus piment',
+  moutarde: 'Bonus moutarde',
   reduite: 'XP réduite : déjà vus aujourd’hui ou maîtrisés ({n})',
   erreurs: 'Erreurs ({n})',
   total: 'Total',

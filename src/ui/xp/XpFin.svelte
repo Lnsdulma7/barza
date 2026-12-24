@@ -2,6 +2,7 @@
   // S3 · Fin de session, partie XP (maquette validée, lot 8) : XP détaillée, objectif du jour, série.
   // Commune aux révisions, quiz, leçons et conjugaisons. `since` : début de la session.
   import { t } from '../../i18n'
+  import { getTargetLang } from '../../engine/langs'
   import type { MessageKey } from '../../i18n'
   import { summarizeSession } from '../../engine/xp'
   import { declencher } from '../celebration/host.svelte'
@@ -36,7 +37,7 @@
     {/each}
     {#if bonus}<div class="line"><span class="muted">{t('xpFin.rappel')}</span><span class="v">+{bonus}</span></div>{/if}
     {#if sum.comboXp}<div class="line"><span class="muted">{t('xpFin.combo')}</span><span class="v">+{sum.comboXp}</span></div>{/if}
-    {#if sum.boostXp}<div class="line"><span class="muted">{t('xpFin.piment')}</span><span class="v">+{sum.boostXp}</span></div>{/if}
+    {#if sum.boostXp}<div class="line"><span class="muted">{t(getTargetLang() === 'en' ? 'xpFin.moutarde' : 'xpFin.piment')}</span><span class="v">+{sum.boostXp}</span></div>{/if}
     {#if sum.reduced.count}
       <div class="line"><span class="muted">{t('xpFin.reduite', { n: sum.reduced.count })}</span><span class="v dim">+{sum.reduced.xp}</span></div>
     {/if}

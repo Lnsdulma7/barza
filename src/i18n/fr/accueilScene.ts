@@ -47,15 +47,15 @@ export const feuDeCamp = {
 
 // Réactions de Barza quand on la touche (roumain + traduction française).
 export const feuReactions = {
-  gadili: { ro: 'Mă gâdili!', fr: 'Tu me chatouilles !' },
-  au: { ro: 'Au!', fr: 'Aïe, pas si fort !' },
-  fraza: { ro: 'Încă o frază?', fr: 'Encore une phrase ?' },
-  feu: { ro: 'Ce bine e lângă foc!', fr: 'Qu’on est bien près du feu !' },
-  etangGele: { ro: 'Gheața e tare!', fr: 'La glace est solide !' },
-  etangPluie: { ro: 'Ce frumos plouă!', fr: 'Qu’il pleut joliment !' },
-  plage: { ro: 'Ce cald e nisipul!', fr: 'Que le sable est chaud !' },
-  etangAutomne: { ro: 'Câte frunze!', fr: 'Que de feuilles !' },
-  lavandes: { ro: 'Ce bine miroase levănțica!', fr: 'Que la lavande sent bon !' },
-  chasse: { ro: 'Ce frumos apune soarele!', fr: 'Que le coucher de soleil est beau !' },
-  ecole: { ro: 'Uite, un fluture!', fr: 'Regarde, un papillon !' },
+  gadili: { ro: 'Mă gâdili!', en: 'You’re tickling me!', fr: 'Tu me chatouilles !' },
+  au: { ro: 'Au!', en: 'Ouch!', fr: 'Aïe, pas si fort !' },
+  fraza: { ro: 'Încă o frază?', en: 'One more sentence?', fr: 'Encore une phrase ?' },
+  feu: { ro: 'Ce bine e lângă foc!', en: 'It’s so nice by the fire!', fr: 'Qu’on est bien près du feu !' },
+  etangGele: { ro: 'Gheața e tare!', en: 'The ice is solid!', fr: 'La glace est solide !' },
+  etangPluie: { ro: 'Ce frumos plouă!', en: 'How lovely the rain is!', fr: 'Qu’il pleut joliment !' },
+  plage: { ro: 'Ce cald e nisipul!', en: 'The sand is so warm!', fr: 'Que le sable est chaud !' },
+  etangAutomne: { ro: 'Câte frunze!', en: 'So many leaves!', fr: 'Que de feuilles !' },
+  lavandes: { ro: 'Ce bine miroase levănțica!', en: 'The lavender smells so good!', fr: 'Que la lavande sent bon !' },
+  chasse: { ro: 'Ce frumos apune soarele!', en: 'What a beautiful sunset!', fr: 'Que le coucher de soleil est beau !' },
+  ecole: { ro: 'Uite, un fluture!', en: 'Look, a butterfly!', fr: 'Regarde, un papillon !' },
 } as const

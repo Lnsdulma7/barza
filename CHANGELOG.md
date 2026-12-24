@@ -1,6 +1,8 @@
 # Changelog
 
-## 0.202.0 — 2026-12-24
+## 0.203.0 — 2026-12-24
+
+Accueil en version « avec IA » (maquette validée, demande de Léo) : carte « Pour toi maintenant » (conversation avec Lilia) et « Ton niveau » par compétence. Ces deux blocs sont des vitrines : le bouton ne fait rien encore et les niveaux ne sont pas mesurés.
 
 Nouvelle Vulpița en papier plié et nouvelle clairière animée (demande de Léo, maquette validée).
 
@@ -9,6 +11,13 @@ Nouvelle Vulpița en papier plié et nouvelle clairière animée (demande de Lé
 - Carte de l'accueil, Vendange, Marché, écrans de fin, test de niveau et médailles des jeux : nouvelle Vulpița, 4 humeurs
 - Animations en pause hors écran et pendant le défilement ; image fixe si les animations sont réduites
 - Anciens dessins retirés (4 Mo de fichiers), dont 4 illustrations qui ne servaient plus
+
+## 0.202.0 — 2026-12-23
+
+Deux restes du monde anglais :
+
+- Barza répond en anglais quand on la touche (« You're tickling me! », « Look, a butterfly! »…) au lieu de phrases roumaines ; la traduction suit la langue de l'interface
+- En fin de session, le bonus de l'objet piment s'appelle « Bonus moutarde » (« Mustard bonus ») en anglais, comme l'objet
 
 ## 0.201.0 — 2026-12-23
 
