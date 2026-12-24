@@ -112,7 +112,7 @@
 
   <div class="stand">
     {#key reaction?.id ?? -1}
-      <img class="px fox" class:hop={verdict === 'juste'} class:sad={verdict === 'faux'} src={vulpita(mood)} alt={t('marcheJeu.vulpitaAlt')} width="78" height="84" />
+      <img class="fox" class:hop={verdict === 'juste'} class:sad={verdict === 'faux'} src={vulpita(mood)} alt={t('marcheJeu.vulpitaAlt')} width="78" height="85" />
     {/key}
     <div class="bubble">
       <span class="who">{t('marcheJeu.vulpitaAlt')}</span>
