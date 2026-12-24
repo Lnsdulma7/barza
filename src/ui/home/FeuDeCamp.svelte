@@ -190,7 +190,8 @@
 </div>
 
 <style>
-  .scenes { display: flex; flex-direction: column; padding: 2px 0 4px; }
+  /* Le bas laisse la place à la flamme de la jauge (26 px de haut sur une piste de 8 px) : sinon l'accueil la coupe. */
+  .scenes { display: flex; flex-direction: column; padding: 2px 0 12px; }
   /* Réserve la hauteur pendant le chargement de la scène (pas de saut de page). */
   /* Scène épurée (v0.56) : plus de cadre ni de fond, elle est posée sur le fond de l'accueil. Format 1,3 / 1 réservé pendant le chargement. */
   .scn { position: relative; line-height: 0; overflow: hidden; aspect-ratio: 260 / 182; border-radius: var(--radius); }

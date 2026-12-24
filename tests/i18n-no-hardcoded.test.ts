@@ -36,7 +36,6 @@ const EXTRACTED = ['src/ui/celebration/objectif/Objectif.svelte', 'src/ui/TabBar
   'src/ui/celebration/LootList.svelte',
   'src/ui/celebration/Trail.svelte',
   'src/ui/gel/Degel.svelte',
-  'src/ui/gel/FilJours.svelte',
   'src/ui/calendrier/Serie.svelte',
   'src/ui/trophees/Etagere.svelte',
   'src/ui/trophees/TropheeGagne.svelte',

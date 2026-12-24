@@ -1,18 +1,10 @@
 // Dégel de la série, fil des 7 jours et calendrier de série.
-// (gel/Degel.svelte, gel/FilJours.svelte, calendrier/Serie.svelte)
+// (gel/Degel.svelte, calendrier/Serie.svelte)
 export const degel = {
   aria: 'Ta série repart',
   // Texte roumain (contenu), gardé ici avec la page.
-  kick: 'Seria continuă',
-  sr: { one: 'Ta série repart à {n} jour.', other: 'Ta série repart à {n} jours.' },
-  sub: { one: 'jour d’affilée', other: 'jours d’affilée' },
   ro: 'Flacăra arde din nou',
   fr: 'Ta flamme repart.',
-  continuer: 'Continuer',
-} as const
-
-export const filJours = {
-  aria: 'Les 7 derniers jours',
 } as const
 
 export const serieCal = {

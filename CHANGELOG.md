@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.206.0 — 2026-12-24
+
+- Exercices où l'on parle à voix haute retirés (« Répète avec… » de la session du jour, « Répéter à voix haute » des histoires) : ils reviendront avec la formule payante.
+- Dégel : la glace se brise sur la page « La flamme » elle-même (une seule page de série, plus deux à la suite).
+- « Excellent » retrouve son son et ses confettis dans les marches de la session du jour et à la fin d'une vendange sans faute.
+- Choix de réponse : quand un libellé est trop long pour tenir côte à côte, les boutons passent les uns sous les autres.
+- Accueil : la flamme au milieu de la jauge d'XP n'est plus coupée.
+- « Comprendre pourquoi » : protection contre le décalage de l'écran vers la gauche.
+- Palier de série à l'ouverture : la flamme est en origami (fini le feu en pixels), les textes sont lisibles sur le thème clair. Revanche : deux restes de flammes en pixels retirés.
+
 ## 0.205.0 — 2026-12-23
 
 12 scènes anglaises B1 (santé, opinions, médias, environnement, voyage, travail, relations, argent, récits) et 4 histoires anglaises B1 (rhume, débat, ville verte, nuit dans les bois). L anglais compte 38 scènes et 10 histoires.

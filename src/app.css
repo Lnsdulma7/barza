@@ -43,6 +43,9 @@
 
 * { box-sizing: border-box; }
 html, body { margin: 0; height: 100%; }
+/* Rien ne doit pouvoir élargir la page : sur Android, un seul élément qui dépasse décale tout l'écran vers la gauche,
+   feuilles fixes comprises. `clip` ne crée pas de zone de défilement (les bandeaux collants restent collants). */
+html, #app { overflow-x: clip; }
 body {
   background: var(--bg);
   color: var(--text);
@@ -58,7 +61,12 @@ p { margin: 0 0 .75em; }
 /* Liens en couleur du texte, soulignés : l'ocre est réservé aux mots à toucher, aux lei et aux récompenses. */
 a { color: var(--text); text-decoration-color: color-mix(in srgb, var(--text) 45%, transparent); text-underline-offset: 2px; }
 
-button { font: inherit; color: inherit; }
+/* Un mot plus long que son bouton passe à la ligne au lieu de déborder. */
+button { font: inherit; color: inherit; overflow-wrap: break-word; }
+/* Choix de réponse en ligne (ui/fx/choix.ts) : `mesure` le temps de vérifier que tout tient sur une ligne, sinon `pile`. */
+.mesure > * { white-space: nowrap !important; min-width: 0 !important; }
+.pile { flex-direction: column !important; }
+.pile > * { flex: none !important; width: 100%; white-space: normal !important; }
 /* Boutons « Plat moderne » (choisi par Léo le 2026-12-18) : pilule pleine, sans relief, sans ombre ni reflet.
    La réaction au toucher vient des animations (ui/fx/press.ts) : Braise sur les boutons marqués `braise`,
    Pli de papier sur tous les autres. Un seul composant : ne pas lui ajouter d'ombre ou d'état désactivé dans les écrans. */
