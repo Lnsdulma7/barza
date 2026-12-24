@@ -16,7 +16,7 @@
   import CoeursLigne from './CoeursLigne.svelte'
   import { objetIcon } from './store'
   import { COEUR_FERMEE, incitation } from '../incitations.svelte'
-  import './pages/art.css'
+  import VulpScene from '../minijeu/VulpScene.svelte'
 
   const KEY = 'barza.coeurpages'
   const read = (): PageMemory | undefined => { try { return JSON.parse(localStorage.getItem(KEY) ?? 'null') ?? undefined } catch { return undefined } }
@@ -33,9 +33,7 @@
     return VULP(t('coeurPages.marche.titre'), t('coeurPages.marche.ro'), t('coeurPages.marche.fr'), t('coeurPages.marche.apprend'), BG.marche)
   }
 
-  const arts = import.meta.glob<string>('./pages/*.svg', { query: '?raw', import: 'default' })
-
-  let page = $state<{ game: PageGame; count: number; svg: string } | undefined>()
+  let page = $state<{ game: PageGame; count: number } | undefined>()
   let box = $state<HTMLElement>()
 
   // Sortie d'exercice = on passe d'un écran d'exercice à un écran qui n'en est pas un (jamais depuis un jeu).
@@ -57,8 +55,7 @@
     write(r.memory)
     if (!r.game) return
     await apresPages()
-    const svg = (await arts[`./pages/${r.game}.svg`]?.())?.replace('class="art ', 'class="art go ') ?? ''
-    page = { game: r.game, count: h.count, svg }
+    page = { game: r.game, count: h.count }
     incitation.coeur = true
   }
 
@@ -99,7 +96,7 @@
   <div class="coeurpage" role="dialog" aria-modal="true" aria-label={t('coeurPages.aria', { kind: f.kind, titre: f.title })} bind:this={box} style="background:{f.bg}"
     onkeydown={(e) => { if (e.key === 'Escape') close() }} tabindex="-1">
     <div class="top"><CoeursLigne count={page.count} size={22} /><span class="why">{t('coeurPages.plusQue', { n: page.count })}</span></div>
-    <div class="ill" aria-hidden="true">{@html page.svg}</div>
+    <div class="ill"><VulpScene /></div>
     <div class="k">{t('coeurPages.kicker', { kind: f.kind, titre: f.title })} <span class="chip"><img src={objetIcon('coeur')} alt="" width="14" height="14" />+2</span></div>
     <div class="ro" lang="ro">{f.ro}</div>
     <div class="fr">{f.fr}</div>
@@ -116,7 +113,9 @@
   .coeurpage { position: fixed; inset: 0; z-index: 70; display: flex; flex-direction: column; color: #fffdf8; padding: calc(18px + env(safe-area-inset-top)) 18px calc(22px + env(safe-area-inset-bottom)); overflow: auto; outline: none; }
   .top { display: flex; justify-content: space-between; align-items: center; min-height: 36px; }
   .why { font-size: 13px; font-weight: 700; }
-  .ill { border-radius: 20px; overflow: hidden; line-height: 0; margin-top: 12px; box-shadow: 0 6px 18px rgba(0, 0, 0, .18); }
+  /* Petits écrans : la clairière rétrécit pour que « Jouer » reste visible, Vulpița toujours en entier. */
+  .ill :global(.vscene) { aspect-ratio: auto !important; height: clamp(120px, min(calc(min(100vw - 36px, 560px) / 1.3), calc(50dvh - 140px)), 420px); }
+  .ill { flex: none; align-self: center; width: min(100%, 560px, max(228px, calc((50dvh - 140px) * 1.9))); border-radius: 20px; overflow: hidden; line-height: 0; margin-top: 12px; box-shadow: 0 6px 18px rgba(0, 0, 0, .18); }
   .k { font-size: 13px; font-weight: 800; letter-spacing: .02em; margin-top: 16px; opacity: .9; }
   .chip { display: inline-flex; align-items: center; gap: 6px; background: rgba(255, 253, 248, .2); border-radius: 999px; padding: 3px 10px; font-size: 13px; font-weight: 800; }
   .ro { font-size: 26px; font-weight: 800; line-height: 1.15; margin-top: 4px; }

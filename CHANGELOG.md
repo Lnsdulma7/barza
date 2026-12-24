@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.203.0 — 2026-12-24
+## 0.204.0 — 2026-12-24
 
 Deux nouvelles scènes où Barza encourage, trois en tout (demande de Léo).
 
@@ -10,6 +10,18 @@ Deux nouvelles scènes où Barza encourage, trois en tout (demande de Léo).
 - Vocabulaire, grammaire et conjugaison de la session du jour ont chacun leur encouragement ; le vocabulaire aussi avec l'objectif de 5 minutes, où il n'apparaissait pas
 - Au clavier, la page d'encouragement ne laisse plus passer les touches vers la carte cachée dessous ; quitter pendant « Parler » ne fait plus perdre l'encouragement
 - Bruitages propres à chaque scène, générés en code ; textes dans les 7 langues (relecture non native)
+
+## 0.203.0 — 2026-12-24
+
+Accueil en version « avec IA » (maquette validée, demande de Léo) : carte « Pour toi maintenant » (conversation avec Lilia) et « Ton niveau » par compétence. Ces deux blocs sont des vitrines : le bouton ne fait rien encore et les niveaux ne sont pas mesurés.
+
+Nouvelle Vulpița en papier plié et nouvelle clairière animée (demande de Léo, maquette validée).
+
+- Clairière refaite en 3D, en boucle de 12 s : Vulpița lance un grain de raisin et l'attrape. Quatre moments : aube, jour, soir, nuit. Jeu du jour fait : elle dort au terrier, l'étal est bâché
+- Page du Jeu du jour : la scène remonte sous la croix. Même clairière sur les pages « regagner un cœur » (à la place des deux anciennes illustrations) et en fond de la vendange de la session
+- Carte de l'accueil, Vendange, Marché, écrans de fin, test de niveau et médailles des jeux : nouvelle Vulpița, 4 humeurs
+- Animations en pause hors écran et pendant le défilement ; image fixe si les animations sont réduites
+- Anciens dessins retirés (4 Mo de fichiers), dont 4 illustrations qui ne servaient plus
 
 ## 0.202.0 — 2026-12-23
 
