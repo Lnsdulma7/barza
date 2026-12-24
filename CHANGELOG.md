@@ -1,12 +1,23 @@
 # Changelog
 
-## 0.200.0 — 2026-12-23
+## 0.201.0 — 2026-12-23
 
 Boss de grammaire anglais jouables : les 8 boss d'Apprendre de la route anglaise (Kelpie, Afanc, Brownie, Knocker, Selkie, Green Man, Boggart, Grendel) ne sont plus « bientôt ».
 
 - Chaque boss tire ses questions des leçons d'anglais les plus proches de sa notion (3 leçons au plus), avec ses répliques d'intro et de victoire en anglais ; mêmes écrans, écus et vies que les boss roumains
 - Les boss comptent dans le chemin de la route, les coffres et les trophées comme ceux du roumain
 - Test `tests/boss-en.test.ts` ; `lang` des écrans de boss suit la langue apprise
+
+## 0.200.0 — 2026-12-23
+
+Parcours d'entrée et test de niveau.
+
+- Test de niveau : une seule salve de 10 questions, chacune choisie selon les réponses précédentes (plus de suite « affiner »), pour toutes les langues
+- Une seule jauge continue, sans numéro de question ; la carte « test en pause » de l'accueil n'en affiche plus non plus
+- Sans voix pour l'écoute, les 10 questions sont prises dans les autres blocs
+- La barre d'étapes du premier lancement ne passe plus de 7 à 2 crans quand on touche « English » : l'anglais suit le même parcours que le roumain
+- « Pourquoi apprends-tu cette langue ? » (évite « le anglais »)
+- Le thème de base est l’Ivoire (clair). Qui a déjà un thème enregistré le garde (Profil → Vestiaire pour changer)
 
 ## 0.199.0 — 2026-12-23
 

@@ -72,7 +72,7 @@ export interface Profile {
   placement?: { level: string; at: Date } & Partial<Omit<PlacementResult, 'level' | 'at'>>
   /** Niveau ressenti (1 à 5) déclaré au parcours d'entrée : choisit seulement par où le test commence. */
   /** Temps actif crédité le jour où le test d'entrée est terminé (moitié du temps prévu) : la toute première série démarre validée. */
-  /** Réponses déjà données d'un test de niveau quitté avant la fin du cœur : on le reprend où on s'était arrêté. */
+  /** Réponses déjà données d'un test de niveau quitté en cours : on le reprend où on s'était arrêté. */
   testEnPause?: Record<string, import('../engine/placement').Outcome>
   creditTest?: { day: string; seconds: number }
   ressenti?: import('../engine/placement').Ressenti

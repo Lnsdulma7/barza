@@ -5,10 +5,8 @@ import {
   levelsOfTest,
   niveauxParBloc,
   normalizePlacementTest,
-  placementContinuation,
-  placementCore,
+  nextQuestion,
   scorePlacement,
-  shouldContinuePlacement,
   startLevelFromRessenti,
   type Outcome,
   type PlacementTest,
@@ -42,14 +40,16 @@ describe('test de positionnement anglais', () => {
       expect(shown.includes(q.answer.toLowerCase()), q.id).toBe(false)
     }
   })
-  it('le cœur pose une question par niveau et par bloc (12 questions)', () => {
-    const core = placementCore(test_, 'A1')
-    expect(core.blocks.reduce((n, b) => n + b.questions.length, 0)).toBe(12)
-    expect(placementContinuation(test_, core).blocks.reduce((n, b) => n + b.questions.length, 0)).toBe(24)
-  })
-  it('un niveau de départ absent du test retombe sur le plus bas', () => {
-    const core = placementCore(test_, 'C1')
-    expect(core.blocks[0].questions[0].level).toBe('A1')
+  it('pose 10 questions, réparties 4, 3, 3, et commence au plus bas si le niveau de départ est absent', () => {
+    const answers: Record<string, Outcome> = {}
+    const blocs: string[] = []
+    for (let n = nextQuestion(test_, answers); n; n = nextQuestion(test_, answers)) {
+      blocs.push(n.block.id)
+      answers[n.question.id] = 'juste'
+    }
+    expect(test_.blocks.map((b) => blocs.filter((id) => id === b.id).length)).toEqual([4, 3, 3])
+    expect(scorePlacement(test_, answers).level).toBe('B2')
+    expect(nextQuestion(test_, {}, { startLevel: 'C1' })!.question.level).toBe('A1')
   })
   it('mappe le niveau ressenti vers A1-B2 pour l’anglais, B1-C1 pour le roumain', () => {
     expect([1, 2, 3, 4, 5].map((r) => startLevelFromRessenti(r as 1, 'en'))).toEqual(['A1', 'A2', 'B1', 'B2', 'B2'])
@@ -84,11 +84,5 @@ describe('niveau estimé en anglais', () => {
   it('niveau par bloc : A1 au plancher, jamais en dessous', () => {
     const blocs = niveauxParBloc(test_, answersFor({}))
     expect(blocs.map((b) => b.level)).toEqual(['A1', 'A1', 'A1'])
-  })
-  it('continue après le cœur sur un profil au-dessus du plancher, pas sur un débutant', () => {
-    const core = placementCore(test_, 'A1')
-    const ok = (levels: string[]) => Object.fromEntries(core.blocks.flatMap((b) => b.questions).map((q) => [q.id, levels.includes(q.level) ? 'juste' : 'faux'])) as Record<string, Outcome>
-    expect(shouldContinuePlacement(scorePlacement(core, ok([])), 'A1')).toBe(false)
-    expect(shouldContinuePlacement(scorePlacement(core, ok(['A1', 'A2'])), 'A1')).toBe(true)
   })
 })

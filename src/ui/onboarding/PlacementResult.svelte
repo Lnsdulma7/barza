@@ -4,7 +4,7 @@
   // Résultat du test de positionnement (planche parcours4, écran 13) : niveau de départ, ce que l'apprenant disait savoir,
   // puis une jauge par bloc mesuré. Écrit et oral ne sont pas mesurés : on ne les affiche pas.
   import './onboarding.css'
-  import { RESSENTI_CECR, type NiveauBloc, type PlacementResult, type Ressenti } from '../../engine/placement'
+  import { ressentiCecr, type NiveauBloc, type PlacementResult, type Ressenti } from '../../engine/placement'
 
   let { result, ressenti, lang = 'ro', onNext }: { result: PlacementResult; ressenti?: Ressenti; lang?: string; onNext: () => void } = $props()
 
@@ -21,7 +21,7 @@
 
   {#if ressenti}
     <div class="duo">
-      <span>{t('placementResult.estimais', { niveau: RESSENTI_CECR[ressenti] })}</span>
+      <span>{t('placementResult.estimais', { niveau: ressentiCecr(ressenti, lang) })}</span>
       <span>{t('placementResult.mesure')} <b>{result.level}</b></span>
     </div>
   {/if}

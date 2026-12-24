@@ -9,7 +9,7 @@ export const parcours = {
     niveaux: { '1': 'I’m a beginner in {langue}', '2': 'I know a few words', '3': 'I can hold a simple conversation', '4': 'I can talk about a range of topics', '5': 'I can talk about topics in depth' },
   },
   raisons: {
-    titre: 'Why are you learning {langue}?',
+    titre: 'Why are you learning this language?',
     liste: { famille: 'Family, loved ones', travail: 'Work', voyage: 'Travel', etudes: 'Studies', installer: 'Settling in the country', culture: 'Culture, music, films', plaisir: 'For fun', autre: 'Another reason' },
     court: { famille: 'Family', travail: 'Work', voyage: 'Travel', etudes: 'Studies', installer: 'Settling in', culture: 'Culture', plaisir: 'Fun', autre: 'Your reason' },
   },
