@@ -9,7 +9,7 @@ export const parcours = {
     niveaux: { '1': 'Je débute en {langue}', '2': 'Je connais quelques mots', '3': 'Je tiens une conversation simple', '4': 'Je parle de sujets variés', '5': 'Je parle de sujets approfondis' },
   },
   raisons: {
-    titre: 'Pourquoi apprends-tu le {langue} ?',
+    titre: 'Pourquoi apprends-tu cette langue ?',
     liste: { famille: 'Famille, proches', travail: 'Travail', voyage: 'Voyage', etudes: 'Études', installer: 'M’installer dans le pays', culture: 'Culture, musique, films', plaisir: 'Pour le plaisir', autre: 'Autre raison' },
     court: { famille: 'Famille', travail: 'Travail', voyage: 'Voyage', etudes: 'Études', installer: 'S’installer', culture: 'Culture', plaisir: 'Plaisir', autre: 'Ta raison' },
   },

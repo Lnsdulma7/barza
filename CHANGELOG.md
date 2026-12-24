@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.200.0 — 2026-12-23
+## 0.201.0 — 2026-12-24
 
 Nouvelle Vulpița en papier plié et nouvelle clairière animée (demande de Léo, maquette validée).
 
@@ -9,6 +9,17 @@ Nouvelle Vulpița en papier plié et nouvelle clairière animée (demande de Lé
 - Carte de l'accueil, Vendange, Marché, écrans de fin, test de niveau et médailles des jeux : nouvelle Vulpița, 4 humeurs
 - Animations en pause hors écran et pendant le défilement ; image fixe si les animations sont réduites
 - Anciens dessins retirés (4 Mo de fichiers), dont 4 illustrations qui ne servaient plus
+
+## 0.200.0 — 2026-12-23
+
+Parcours d'entrée et test de niveau.
+
+- Test de niveau : une seule salve de 10 questions, chacune choisie selon les réponses précédentes (plus de suite « affiner »), pour toutes les langues
+- Une seule jauge continue, sans numéro de question ; la carte « test en pause » de l'accueil n'en affiche plus non plus
+- Sans voix pour l'écoute, les 10 questions sont prises dans les autres blocs
+- La barre d'étapes du premier lancement ne passe plus de 7 à 2 crans quand on touche « English » : l'anglais suit le même parcours que le roumain
+- « Pourquoi apprends-tu cette langue ? » (évite « le anglais »)
+- Le thème de base est l’Ivoire (clair). Qui a déjà un thème enregistré le garde (Profil → Vestiaire pour changer)
 
 ## 0.199.0 — 2026-12-23
 
