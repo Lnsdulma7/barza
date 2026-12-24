@@ -97,6 +97,7 @@ export const xpFin = {
   rappel: 'Lesson recall passed',
   combo: 'Combo bonus',
   piment: 'Chili bonus',
+  moutarde: 'Mustard bonus',
   reduite: 'Reduced XP: already seen today or mastered ({n})',
   erreurs: 'Mistakes ({n})',
   total: 'Total',
