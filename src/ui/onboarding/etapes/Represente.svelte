@@ -16,7 +16,8 @@
   <div class="chiffres">
     <div class="ch"><b>{s.mots}</b><span>{t('parcours.represente.mots')}</span></div>
     <div class="ch"><b>{s.scenes}</b><span>{t('parcours.represente.scenes')}</span></div>
-    <div class="ch"><b>{s.phrases}</b><span>{t('parcours.represente.phrases')}</span></div>
+    <!-- Pas de ligne « à voix haute » tant que l'oral est fermé (engine/offre.ts). -->
+    {#if s.phrases}<div class="ch"><b>{s.phrases}</b><span>{t('parcours.represente.phrases')}</span></div>{/if}
   </div>
   <div class="ob-fill"></div>
   <div class="ob-cta"><button class="btn block" onclick={onsuite}>{t('parcours.continuer')}</button></div>

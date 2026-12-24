@@ -3,6 +3,7 @@
   import { summarizeSession } from '../../engine/xp'
   import { xpLive } from '../xp/store'
   import { jourSince } from './jourSince'
+  import { ORAL_OUVERT } from '../../engine/offre'
   import { t } from '../../i18n'
   const xp = xpLive()
   const since = jourSince()
@@ -14,12 +15,14 @@
   let { phase, n = 0, total = 0, name, onquit }: { phase: 0 | 1 | 2 | 3 | 4 | 5; n?: number; total?: number; /** Libellé affiché à la place de celui du segment (cartes retournées, qui partagent le segment « Bilan »). */ name?: string; onquit: () => void } = $props()
   let names = $derived([t('stepper.jeu'), t('stepper.scene'), t('stepper.comprendre'), t('stepper.construire'), t('stepper.parler'), t('stepper.bilan')])
   const FLEX = [3, 2, 2, 3, 2, 2]
+  // Le temps 4 (« Parler ») garde son numéro mais n'a pas de segment quand l'oral est fermé.
+  const TEMPS = [0, 1, 2, 3, 4, 5].filter((i) => i !== 4 || ORAL_OUVERT)
   const fill = (i: number) => (i < phase ? 100 : i === phase ? (total ? Math.min(100, (n / total) * 100) : phase === 5 ? 100 : 0) : 0)
 </script>
 
 <div class="top">
-  <div class="segs" role="progressbar" aria-label={t('stepper.progressAria', { etape: name ?? names[phase] })} aria-valuemin="0" aria-valuemax="6" aria-valuenow={phase + 1}>
-    {#each names as _, i}
+  <div class="segs" role="progressbar" aria-label={t('stepper.progressAria', { etape: name ?? names[phase] })} aria-valuemin="0" aria-valuemax={TEMPS.length} aria-valuenow={TEMPS.indexOf(phase) + 1}>
+    {#each TEMPS as i}
       <div class="seg" style:flex={FLEX[i]}><div style:width="{fill(i)}%"></div></div>
     {/each}
   </div>

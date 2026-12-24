@@ -28,6 +28,7 @@
   import PlusDeCoeurs from '../coeurs/PlusDeCoeurs.svelte'
   import DefiEssais from './DefiEssais.svelte'
   import EncouragementPage from '../EncouragementPage.svelte'
+  import { choixAlignes } from '../fx/choix'
   import ExplicationSheet from './ExplicationSheet.svelte'
   import fichesFile from '../../../content/conjugaisons/fiches-temps.json'
   import { loadLesson } from '../../db/grammar-data'
@@ -155,7 +156,7 @@
     verdict = giveUp ? 'faux' : gradeMarche(q, answer)
     given = answer
     title = verdictTitle(verdict, verdict === 'juste' ? run.combo + 1 : 0, { gaveUp: giveUp })
-    answerFeedback(verdict)
+    answerFeedback(verdict, title.tone)
     if (verdict === 'faux') {
       lost += 1
       reste = await loseHeart()
@@ -412,7 +413,7 @@
           {#each LETTERS as l}<button class="letter" onpointerdown={(e) => e.preventDefault()} onclick={() => insertLetter(l)}>{l}</button>{/each}
         </div>
       {:else if q.choices}
-        <div class="choices" class:long={q.kind === 'error'} role="radiogroup" aria-label={t('marche.propositions')}>
+        <div class="choices" class:long={q.kind === 'error'} use:choixAlignes role="radiogroup" aria-label={t('marche.propositions')}>
           {#each q.choices as c}
             <button role="radio" aria-checked={picked === c} lang={getTargetLang()} class="choice" class:sel={picked === c} onclick={() => (picked = c)}>{c}</button>
           {/each}
@@ -516,8 +517,9 @@
   .prompt { display: flex; flex-direction: column; gap: 8px; padding-top: 12px; }
   .sentence { font-family: var(--font-title); font-size: 28px; font-weight: 700; line-height: 1.3; margin: 4px 0; }
   .hole { display: inline-block; min-width: 80px; text-align: center; border-bottom: 3px solid var(--ocre); color: var(--ocre); }
-  .choices { display: flex; gap: 10px; flex-wrap: wrap; }
-  .choice{ flex: 1; min-width: 90px; min-height: 60px; border-radius: 20px; background: transparent; border: 1px solid var(--chip-line); color: var(--text); font-size: 17px; font-weight: 600; cursor: pointer; box-shadow: none; }
+  /* Côte à côte, à largeur égale ; `choixAlignes` les empile dès qu'un libellé ne tient pas. */
+  .choices { display: flex; gap: 10px; }
+  .choice{ flex: 1 1 0; min-width: 0; padding: 8px 10px; min-height: 60px; border-radius: 20px; background: transparent; border: 1px solid var(--chip-line); color: var(--text); font-size: 17px; font-weight: 600; cursor: pointer; box-shadow: none; }
   .choice.sel{ background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 55%, transparent); }
   .choices.long { flex-direction: column; }
   .choices.long .choice { text-align: left; padding: 12px 16px; font-size: 16px; }

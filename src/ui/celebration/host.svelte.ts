@@ -7,8 +7,8 @@ import { dayKey } from '../../engine/xp'
 import type { XpContext } from '../../db/xp-data'
 
 export const celeb = $state<{
-  degel?: { variante: DegelVariante; jours: number; streak: number }
-  page?: { serie: boolean; objectif: boolean; before: number }
+  /** `degel` : la page de série s'ouvre sous la glace, qui se brise sur elle (une seule page, jamais deux). */
+  page?: { serie: boolean; objectif: boolean; before: number; degel?: { variante: DegelVariante; jours: number } }
 }>({})
 
 const key = (day: string, k: string) => `barza.celeb.${day}.${k}`
@@ -25,7 +25,7 @@ export function enAttente(xp: Pick<XpContext, 'today' | 'goal' | 'streakMin'>, n
 
 /** Montre les pages dues. `before` : XP du jour avant la séance (sert à l'animation de la jauge ; 0 si inconnu). */
 export async function declencher(xp: XpContext, before: number): Promise<void> {
-  if (celeb.page || celeb.degel) return
+  if (celeb.page) return
   const day = dayKey(new Date())
   const c = celebrationsFor(before, xp.today, xp.goal)
   const serie = c.serie && !seen(day, 'serie')
@@ -34,14 +34,15 @@ export async function declencher(xp: XpContext, before: number): Promise<void> {
   if (objectif) mark(day, 'objectif')
   if (!(serie || objectif)) return
   const streak = xp.streak
-  // Dégel (v0.41) : la série vient d'être validée après un gel, la glace se brise juste avant « La flamme ».
+  let degel: { variante: DegelVariante; jours: number } | undefined
+  // Dégel (v0.41) : la série vient d'être validée après un gel, la glace se brise sur la page « La flamme ».
   if (serie && streak.yesterday === 'gel') {
     try {
       const d = await loadDegel(day)
       const jours = degelAJouer(streak, true, d.dejaJoue)
-      if (jours) { celeb.degel = { variante: d.variante, jours, streak: streak.streak }; await markDegel(day) }
+      if (jours) { degel = { variante: d.variante, jours }; await markDegel(day) }
     } catch (err) { console.error('Dégel : lecture impossible', err) }
   }
   // Objectif seul (la série était déjà fêtée) : la jauge repart de la moitié, pas de zéro.
-  celeb.page = { serie, objectif, before: serie ? before : Math.max(before, Math.min(xp.goal, xp.streakMin)) }
+  celeb.page = { serie, objectif, degel, before: serie ? before : Math.max(before, Math.min(xp.goal, xp.streakMin)) }
 }

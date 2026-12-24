@@ -1,6 +1,7 @@
 <script lang="ts">
   // Pages de célébration (v0.28, maquette animée validée par Léo le 2026-12-16) :
   //  - « La flamme » : la série du jour est validée (100 XP), en 2 temps : la série, puis le coffre du jour ;
+  //  - après un gel, la même page s'ouvre sous la glace (ui/gel/Degel), qui se brise sur elle : la série ne s'anime qu'alors ;
   //  - « Objectif atteint » : seulement si l'objectif d'XP tombe sans que la série le fasse ; sinon une ligne sur la page de série.
   // Jamais de reproche, jamais de gain de temps passé. Sons et vibrations suivent les réglages ; animation réduite = sans mouvement.
   import { t } from '../../i18n'
@@ -11,6 +12,8 @@
   import { chestKeyJour, chestKeySerie, chestLook, coffreDuJour, semainePos, type ChestContent } from '../../engine/objets'
   import { dayKey } from '../../engine/xp'
   import Cigogne from '../Cigogne.svelte'
+  import type { DegelVariante } from '../../engine/degel'
+  import Degel from '../gel/Degel.svelte'
   import { objetIcon } from '../coeurs/store'
   import { confetti, reducedMotion } from '../fx/confetti'
   import { feedback, haptic } from '../sfx'
@@ -20,9 +23,17 @@
   import Trail from './Trail.svelte'
   import Objectif from './objectif/Objectif.svelte'
   import { BRAISES, FLAMME, PASTILLE_FAIT, PASTILLE_GEL } from './flamme'
+  import '../origami/flamme.css'
 
   /** `serie` : page de série ; `objectif` : l'objectif tombe dans la même séance (ligne) ou seul (page). `before` : XP du jour avant la séance. */
-  let { serie, objectif, before, onclose }: { serie: boolean; objectif: boolean; before: number; onclose: () => void } = $props()
+  let { serie, objectif, before, degel, onclose }: { serie: boolean; objectif: boolean; before: number; degel?: { variante: DegelVariante; jours: number }; onclose: () => void } = $props()
+  // svelte-ignore state_referenced_locally
+  let glace = $state(!!degel) // la vitre est à l'écran
+  // svelte-ignore state_referenced_locally
+  let gelee = $state(!!degel) // pas encore brisée : flamme bleutée, série immobile
+  // svelte-ignore state_referenced_locally
+  let attente = $state(!!degel) // « Continuer » attend que la vitre ait bien cédé
+  let scene = $state<HTMLElement>()
   const xp = xpLive()
   const now = new Date()
   const today = dayKey(now)
@@ -46,15 +57,19 @@
   onMount(() => {
     // Le coffre est donné avant la page : il est déjà dans le sac si on ferme sans l'ouvrir.
     void syncChests().then(() => (ready = true))
-    if (step === 'serie') playSerie()
+    if (step === 'serie' && !degel) playSerie()
   })
 
-  function playSerie() {
+  /** La glace cède : la page de série s'anime dessous. */
+  function briser() { gelee = false; playSerie(true); at(800, () => (attente = false)) }
+
+  /** `apresDegel` : le dégel joue déjà sa mélodie et ses éclats, on ne les double pas. */
+  function playSerie(apresDegel = false) {
     shown = reduced ? 7 : 0
     rolled = reduced
     at(700, () => (rolled = true))
     for (let i = 0; i < 7; i++) at(950 + i * 160, () => { shown = i + 1; if (week[i]?.statut !== 'vide') void haptic('tic') })
-    at(1300, () => { void feedback('serie'); confetti(undefined, 70, ['#ff8c1a', '#ffd23f', '#ef6a5c', '#fff4c2']) })
+    if (!apresDegel) at(1300, () => { void feedback('serie'); confetti(undefined, 70, ['#ff8c1a', '#ffd23f', '#ef6a5c', '#fff4c2']) })
   }
 
   const label = $derived(coffre.kind === 'petit' ? t('celebration.ouvrirJour') : coffre.kind === 'grand' ? t('celebration.ouvrirSerie') : t('celebration.continuer'))
@@ -69,10 +84,10 @@
 <div class="ov" class:blanc={step === 'objectif'} role="dialog" aria-modal="true" aria-label={step === 'objectif' ? t('celebration.ariaObjectif') : step === 'coffre' ? t('celebration.ariaCoffre') : t('celebration.ariaSerie')}>
   {#if step === 'serie'}
     <section class="page s1">
-      <div class="bubble"><b lang="ro">{msg.ro}</b> {msg.fr}</div>
-      <div class="scene">
+      <div class="bubble"><b lang="ro">{degel ? t('degel.ro') : msg.ro}</b> {degel ? t('degel.fr') : msg.fr}</div>
+      <div class="scene" class:gelee class:bec={degel?.variante === 'D2'} bind:this={scene}>
         <div class="shadow"></div>
-        <div class="flame">{@html FLAMME}</div>
+        <div class="flame flamme-vive">{@html FLAMME}</div>
         <div class="cig"><Cigogne humeur="fiere" taille={96} /></div>
         {#each [[70, 1.2, -10], [110, 1.6, 14], [94, 2.1, -4], [82, 0.5, 8]] as [l, d, x], i}<i class="ember" aria-hidden="true" style:left="{l}px" style:--d="{d}s" style:--x="{x}px">{@html BRAISES[i % 2]}</i>{/each}
       </div>
@@ -92,7 +107,7 @@
         <p class="line"><b>{t('celebration.objectifAussi')}</b> : {t('celebration.objectifAussiSuite', { xp: xpToday, lei: LEI_BONUS.objectif })}</p>
       {/if}
       <div class="grow"></div>
-      <button class="btn block big" class:tremble={!!chestKey && ready} onclick={next} disabled={!ready && !!chestKey}>
+      <button class="btn block big" class:tremble={!!chestKey && ready && !attente} onclick={next} disabled={attente || (!ready && !!chestKey)}>
         {#if chestKey}<img class="px" src={objetIcon('coffre')} alt="" width="28" height="28" />{/if}{label}
       </button>
     </section>
@@ -111,6 +126,10 @@
   {/if}
 </div>
 
+{#if degel && glace && scene}
+  <Degel variante={degel.variante} jours={degel.jours} cible={scene} onbreak={briser} ondone={() => (glace = false)} />
+{/if}
+
 <style>
   .ov { position: fixed; inset: 0; z-index: 48; background: var(--bg); overflow-y: auto; animation: fade .25s ease-out both; }
   .page { min-height: 100dvh; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px; padding: calc(30px + env(safe-area-inset-top)) 20px calc(20px + env(safe-area-inset-bottom)); max-width: 460px; margin: 0 auto; }
@@ -128,12 +147,10 @@
   .bubble::after { content: ''; position: absolute; left: 50%; bottom: -8px; margin-left: -8px; border: 8px solid transparent; border-bottom: 0; border-top-color: var(--surface-2); }
   .scene { position: relative; width: 220px; height: 210px; margin-top: 6px; }
   .flame { position: absolute; left: 50%; bottom: 10px; width: 150px; margin-left: -92px; transform-origin: 50% 100%; animation: flameIn .9s .1s cubic-bezier(.3, 1.6, .5, 1) both; }
-  .flame :global(svg) { display: block; width: 100%; height: auto; overflow: visible; }
-  /* Les trois couches se dépliaient une à une (rouge, orange, jaune), puis se balancent chacune à son rythme. */
-  .flame :global(.lay) { transform-box: view-box; transform-origin: 50% 92%; opacity: 0; animation: layin .5s cubic-bezier(.2, 1.6, .4, 1) both, sway 1.3s ease-in-out infinite; }
-  .flame :global(.lay.a) { animation-delay: .25s, .8s; animation-duration: .5s, 1.6s; }
-  .flame :global(.lay.b) { animation-delay: .4s, .95s; animation-direction: normal, reverse; }
-  .flame :global(.lay.c) { animation-delay: .55s, 1.1s; animation-duration: .5s, 1s; }
+  .scene .flame { transition: filter .5s; }
+  .scene.gelee .flame { filter: hue-rotate(185deg) saturate(.55) brightness(1.18); }
+  /* Coup de bec : une seule cigogne à l'écran, celle de la page arrive quand la vitre cède. */
+  .scene.gelee.bec .cig { visibility: hidden; }
   .cig { position: absolute; right: -34px; bottom: 0; width: 92px; animation: hop .6s .55s cubic-bezier(.3, 1.7, .5, 1) both; }
   .shadow { position: absolute; left: 50%; bottom: 6px; width: 150px; height: 18px; margin-left: -75px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255, 140, 26, .45), transparent); }
   .ember { position: absolute; bottom: 60px; width: 10px; height: 10px; opacity: 0; animation: ember 1.7s linear infinite; animation-delay: var(--d); }
@@ -157,15 +174,12 @@
   @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
   @keyframes up { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
   @keyframes flameIn { 0% { transform: scale(.1); } 40% { transform: scale(1.15, .8); } 65% { transform: scale(.9, 1.18); } 100% { transform: scale(1); } }
-  @keyframes layin { 0% { opacity: 0; transform: scaleY(0) rotate(-12deg); } 100% { opacity: 1; transform: none; } }
-  @keyframes sway { 0%, 100% { transform: none; } 50% { transform: skewX(3deg) scaleY(1.04); } }
   @keyframes hop { from { transform: translateY(60px); opacity: 0; } to { transform: none; opacity: 1; } }
   @keyframes ember { 0% { transform: translate(0, 0) rotate(0); opacity: 0; } 15% { opacity: 1; } 100% { transform: translate(var(--x), -150px) rotate(220deg); opacity: 0; } }
   @keyframes dotpop { 0% { transform: scale(.4); } 60% { transform: scale(1.25); } 100% { transform: scale(1); } }
   @keyframes ring { 0% { transform: scale(.6); opacity: 1; } 100% { transform: scale(1.6); opacity: 0; } }
     @media (prefers-reduced-motion: reduce) {
     .ov *, .ov *::before { animation: none !important; transition: none !important; }
-    .flame :global(.lay) { opacity: 1; }
   }
   /* Le bouton « Ouvrir mon coffre » vibre par à-coups (un petit tremblement, puis une pause) pour inviter à toucher. */
   .tremble { animation: tremble 2.6s ease-in-out 1s infinite; }
@@ -177,5 +191,4 @@
   }
   @media (prefers-reduced-motion: reduce) { .tremble { animation: none; } }
   :global(.reduce-motion) .ov *, :global(.reduce-motion) .ov *::before { animation: none !important; transition: none !important; }
-  :global(.reduce-motion) .flame :global(.lay) { opacity: 1; }
 </style>

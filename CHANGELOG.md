@@ -1,10 +1,20 @@
 # Changelog
 
-## 0.206.0 — 2026-12-23
+## 0.207.0 — 2026-12-23
 
 Test de niveau anglais : bloc d'écoute (12 phrases A1-B2 lues par la voix anglaise ; le bouton « Je ne peux pas écouter » et l'absence de voix l'écartent). Le test pose 10 questions réparties sur 4 blocs.
 
 - Relecture indépendante (non native) : 3 corrections appliquées
+
+## 0.206.0 — 2026-12-24
+
+- Exercices où l'on parle à voix haute retirés (« Répète avec… » de la session du jour, « Répéter à voix haute » des histoires) : ils reviendront avec la formule payante.
+- Dégel : la glace se brise sur la page « La flamme » elle-même (une seule page de série, plus deux à la suite).
+- « Excellent » retrouve son son et ses confettis dans les marches de la session du jour et à la fin d'une vendange sans faute.
+- Choix de réponse : quand un libellé est trop long pour tenir côte à côte, les boutons passent les uns sous les autres.
+- Accueil : la flamme au milieu de la jauge d'XP n'est plus coupée.
+- « Comprendre pourquoi » : protection contre le décalage de l'écran vers la gauche.
+- Palier de série à l'ouverture : la flamme est en origami (fini le feu en pixels), les textes sont lisibles sur le thème clair. Revanche : deux restes de flammes en pixels retirés.
 
 ## 0.205.0 — 2026-12-23
 
