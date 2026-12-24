@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.201.0 — 2026-12-24
+## 0.202.0 — 2026-12-24
 
 Nouvelle Vulpița en papier plié et nouvelle clairière animée (demande de Léo, maquette validée).
 
@@ -9,6 +9,14 @@ Nouvelle Vulpița en papier plié et nouvelle clairière animée (demande de Lé
 - Carte de l'accueil, Vendange, Marché, écrans de fin, test de niveau et médailles des jeux : nouvelle Vulpița, 4 humeurs
 - Animations en pause hors écran et pendant le défilement ; image fixe si les animations sont réduites
 - Anciens dessins retirés (4 Mo de fichiers), dont 4 illustrations qui ne servaient plus
+
+## 0.201.0 — 2026-12-23
+
+Boss de grammaire anglais jouables : les 8 boss d'Apprendre de la route anglaise (Kelpie, Afanc, Brownie, Knocker, Selkie, Green Man, Boggart, Grendel) ne sont plus « bientôt ».
+
+- Chaque boss tire ses questions des leçons d'anglais les plus proches de sa notion (3 leçons au plus), avec ses répliques d'intro et de victoire en anglais ; mêmes écrans, écus et vies que les boss roumains
+- Les boss comptent dans le chemin de la route, les coffres et les trophées comme ceux du roumain
+- Test `tests/boss-en.test.ts` ; `lang` des écrans de boss suit la langue apprise
 
 ## 0.200.0 — 2026-12-23
 

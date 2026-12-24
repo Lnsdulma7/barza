@@ -1,6 +1,6 @@
 import 'fake-indexeddb/auto'
 import { describe, expect, it } from 'vitest'
-import { readFileSync } from 'node:fs'
+import { readFileSync, readdirSync } from 'node:fs'
 import { BarzaDB } from '../src/db/db'
 import { drink, grantChest, openChest, readInventory, syncChests, useObjet, winBoss } from '../src/db/objets-data'
 import { readHearts, loseHeart } from '../src/db/hearts-data'
@@ -79,7 +79,8 @@ describe('objets pendant un exercice', () => {
 
 describe('boss de grammaire', () => {
   const pack = JSON.parse(readFileSync('content/packs/core.b1.grammaire-1.json', 'utf8'))
-  const idx = indexGrammar([pack])
+  const enPacks = readdirSync('content/packs').filter((n) => n.startsWith('en.core.')).map((n) => JSON.parse(readFileSync(`content/packs/${n}`, 'utf8')))
+  const idx = indexGrammar([pack, ...enPacks])
   for (const b of GRAM_BOSSES) {
     it(`${b.name} : jusqu'à 20 questions de ses leçons, sans doublon`, () => {
       for (const l of b.lessons) expect(idx.lessonById.get(l), l).toBeDefined()
