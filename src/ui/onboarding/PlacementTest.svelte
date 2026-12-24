@@ -11,7 +11,7 @@
   import type { LangCode } from '../../engine/langs'
   import { nextQuestion, placementProgress, scorePlacement, shuffledChoices, type Level, type Outcome, type PlacementOptions, type PlacementResult, type PlacementTest, type Raison } from '../../engine/placement'
   import vulpita from '../../assets/minijeu/vulpita-contente.webp'
-  import { romanianVoices, speakTarget } from '../speech'
+  import { speakTarget, voicesOfLang } from '../speech'
   import { db } from '../../db/db'
   import { patchProfile } from '../../db/onboarding'
 
@@ -41,7 +41,7 @@
   async function preparer() {
     if (full.blocks.some((bl) => bl.audio)) {
       const s = await db.settings.get('me')
-      audio = s?.voiceCheck !== 'absente' && (await romanianVoices()).length > 0
+      audio = s?.voiceCheck !== 'absente' && (await voicesOfLang(lang)).length > 0
     } else audio = true
     // Toutes les réponses gardées comptent, même si la voix a disparu depuis.
     if (reprise) answers = { ...reprise }
@@ -61,7 +61,7 @@
   }
 
   function ecouter() {
-    if (current?.block.audio) speakTarget(current.question.ro, { lang: 'ro' })
+    if (current?.block.audio) speakTarget(current.question.ro, { lang })
   }
 
   function commencer() {
@@ -133,10 +133,10 @@
       <span class="muted instr">{tx(question.instruction)}</span>
       {#if block.audio}
         <div class="listen">
-          <button class="spk" aria-label={t('placementTest.reecouterAria')} onclick={() => speakTarget(question.ro, { lang: 'ro' })}>
+          <button class="spk" aria-label={t('placementTest.reecouterAria')} onclick={() => speakTarget(question.ro, { lang })}>
             <SonIcone size={36} />
           </button>
-          <button class="ob-link" onclick={() => speakTarget(question.ro, { slower: true, lang: 'ro' })}>{t('placementTest.plusLentement')}</button>
+          <button class="ob-link" onclick={() => speakTarget(question.ro, { slower: true, lang })}>{t('placementTest.plusLentement')}</button>
         </div>
       {:else}
         <span {lang} class="ro">{#each parts(question.ro) as p}{#if p.strong}<strong>{p.t}</strong>{:else}{p.t}{/if}{/each}</span>

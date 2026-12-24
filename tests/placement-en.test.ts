@@ -27,8 +27,8 @@ function answersFor(okByLevel: Record<string, number>): Record<string, Outcome> 
 }
 
 describe('test de positionnement anglais', () => {
-  it('a 3 blocs de 12 questions, de A1 à B2, sans problème de structure', () => {
-    expect(test_.blocks).toHaveLength(3)
+  it('a 4 blocs de 12 questions, de A1 à B2, sans problème de structure', () => {
+    expect(test_.blocks).toHaveLength(4)
     for (const b of test_.blocks) expect(b.questions).toHaveLength(12)
     expect(levelsOfTest(test_)).toEqual(['A1', 'A2', 'B1', 'B2'])
     expect(checkPlacementTest(test_)).toEqual([])
@@ -40,14 +40,14 @@ describe('test de positionnement anglais', () => {
       expect(shown.includes(q.answer.toLowerCase()), q.id).toBe(false)
     }
   })
-  it('pose 10 questions, réparties 4, 3, 3, et commence au plus bas si le niveau de départ est absent', () => {
+  it('pose 10 questions, réparties 3, 3, 2, 2, et commence au plus bas si le niveau de départ est absent', () => {
     const answers: Record<string, Outcome> = {}
     const blocs: string[] = []
     for (let n = nextQuestion(test_, answers); n; n = nextQuestion(test_, answers)) {
       blocs.push(n.block.id)
       answers[n.question.id] = 'juste'
     }
-    expect(test_.blocks.map((b) => blocs.filter((id) => id === b.id).length)).toEqual([4, 3, 3])
+    expect(test_.blocks.map((b) => blocs.filter((id) => id === b.id).length)).toEqual([3, 3, 2, 2])
     expect(scorePlacement(test_, answers).level).toBe('B2')
     expect(nextQuestion(test_, {}, { startLevel: 'C1' })!.question.level).toBe('A1')
   })
@@ -64,25 +64,25 @@ describe('niveau estimé en anglais', () => {
     expect(r.tier).toBe(1)
   })
   it('A1 maîtrisé seulement : A1 palier 2', () => {
-    const r = scorePlacement(test_, answersFor({ A1: 9 }))
+    const r = scorePlacement(test_, answersFor({ A1: 12 }))
     expect(r.level).toBe('A1')
     expect(r.tier).toBe(2)
   })
   it('A1 et A2 maîtrisés : A2', () => {
-    const r = scorePlacement(test_, answersFor({ A1: 9, A2: 9 }))
+    const r = scorePlacement(test_, answersFor({ A1: 12, A2: 12 }))
     expect(r.level).toBe('A2')
   })
   it('tout juste jusqu’au B1 : B1 ; tout juste : B2 sans palier', () => {
-    expect(scorePlacement(test_, answersFor({ A1: 9, A2: 9, B1: 9 })).level).toBe('B1')
-    const top = scorePlacement(test_, answersFor({ A1: 9, A2: 9, B1: 9, B2: 9 }))
+    expect(scorePlacement(test_, answersFor({ A1: 12, A2: 12, B1: 12 })).level).toBe('B1')
+    const top = scorePlacement(test_, answersFor({ A1: 12, A2: 12, B1: 12, B2: 12 }))
     expect(top.level).toBe('B2')
     expect(top.tier).toBeUndefined()
   })
   it('un niveau haut réussi sans les bases ne compte pas', () => {
-    expect(scorePlacement(test_, answersFor({ B2: 9 })).level).toBe('A1')
+    expect(scorePlacement(test_, answersFor({ B2: 12 })).level).toBe('A1')
   })
   it('niveau par bloc : A1 au plancher, jamais en dessous', () => {
     const blocs = niveauxParBloc(test_, answersFor({}))
-    expect(blocs.map((b) => b.level)).toEqual(['A1', 'A1', 'A1'])
+    expect(blocs.map((b) => b.level)).toEqual(['A1', 'A1', 'A1', 'A1'])
   })
 })

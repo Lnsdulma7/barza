@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.206.0 — 2026-12-23
+
+Test de niveau anglais : bloc d'écoute (12 phrases A1-B2 lues par la voix anglaise ; le bouton « Je ne peux pas écouter » et l'absence de voix l'écartent). Le test pose 10 questions réparties sur 4 blocs.
+
+- Relecture indépendante (non native) : 3 corrections appliquées
+
 ## 0.205.0 — 2026-12-23
 
 12 scènes anglaises B1 (santé, opinions, médias, environnement, voyage, travail, relations, argent, récits) et 4 histoires anglaises B1 (rhume, débat, ville verte, nuit dans les bois). L anglais compte 38 scènes et 10 histoires.
