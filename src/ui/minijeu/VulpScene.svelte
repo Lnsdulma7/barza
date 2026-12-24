@@ -1,22 +1,35 @@
 <script lang="ts">
-  // Scène de Vulpița (v0.45, choix de Léo le 2026-12-18) : clairière très verte, vigne, étal du marché, ruisseau, lanternes, lucioles.
-  // En tête de la page du Jeu du jour et en fond des pages « regagner un cœur » de Vulpița. Suit l'heure (jour, soir, nuit).
-  // `ferme` : jeu du jour fait, Vulpița est rentrée au terrier (vigne vendangée, lanternes éteintes, panier et étal bâchés).
-  import { momentAt } from '../../engine/moment'
+  // Clairière de Vulpița en papier plié (choix de Léo le 2026-12-23) : calques WebP rendus depuis la maquette 3D, boucle CSS de 12 s.
+  // En tête de la page du Jeu du jour, sur les pages « regagner un cœur » et en fond de la vendange de la session. Suit l'heure (aube, jour, soir, nuit).
+  // `ferme` : jeu du jour fait, Vulpița dort au terrier (vigne vendangée, étal bâché).
+  import { momentAt, type Moment } from '../../engine/moment'
+  import { endormir } from '../fx/endormir'
+  import './clairiere/clairiere.css'
 
-  let { ferme = false, moment, ratio = 1.3 }: { ferme?: boolean; moment?: 'jour' | 'soir' | 'nuit'; ratio?: number } = $props()
-  const loaders = import.meta.glob<string>('./scenes/*.svg', { query: '?raw', import: 'default' })
-  const m = (() => { const x = moment ?? momentAt(); return x === 'aube' ? 'jour' : x })()
-  let svg = $state('')
+  let { ferme = false, moment, ratio = 1.3 }: { ferme?: boolean; moment?: Moment; ratio?: number } = $props()
+
+  // Seuls les calques de la scène affichée sont téléchargés par le navigateur.
+  const IMAGES = import.meta.glob<string>('./clairiere/*/*.webp', { query: '?url&no-inline', import: 'default', eager: true })
+  const FRAGMENTS = import.meta.glob<string>('./clairiere/*.html', { query: '?raw', import: 'default' })
+  /** Couleur du ciel pendant le chargement. */
+  const CIEL: Record<Moment, string> = { aube: '#b9a9d0', jour: '#a9c9de', soir: '#7f6da3', nuit: '#0f1430' }
+
+  const maintenant = momentAt()
+  let m = $derived(moment ?? maintenant)
+  let html = $state('')
   $effect(() => {
-    const key = ferme ? 'ferme' : m
-    void loaders[`./scenes/${key}.svg`]?.().then((s) => { svg = s.replace('<svg ', '<svg preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%" ') })
+    let actif = true
+    void FRAGMENTS[`./clairiere/${m}${ferme ? '-ferme' : ''}.html`]?.().then((brut) => {
+      if (actif) html = brut.replace(/src="([\w-]+\/\w+\.webp)"/g, (_, f: string) => `src="${IMAGES[`./clairiere/${f}`]}" decoding="async"`)
+    })
+    return () => { actif = false }
   })
 </script>
 
-<div class="vscene" style="aspect-ratio: {ratio}" aria-hidden="true">{@html svg}</div>
+<div class="vscene" style="aspect-ratio: {ratio}; background: {CIEL[m]}" aria-hidden="true" use:endormir={{ defilement: true }}>{@html html}</div>
 
 <style>
-  .vscene { width: 100%; line-height: 0; overflow: hidden; border-radius: 18px; background: #bfe3c6; }
-  :global(.reduce-motion) .vscene :global(*) { animation: none !important; }
+  .vscene { position: relative; container-type: size; width: 100%; line-height: 0; overflow: hidden; border-radius: 18px; }
+  /* Le dessin (1,3 / 1) couvre toujours le cadre : centré, posé sur le bas, le ciel est coupé en premier. */
+  .vscene :global(.vj) { position: absolute; bottom: 0; left: 50%; width: max(100cqw, 130cqh); transform: translateX(-50%); }
 </style>

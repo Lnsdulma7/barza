@@ -99,10 +99,11 @@
   <section class="cons">
     <div class="top-bar">
       <button class="close" aria-label={t('jeuDuJour.quitter')} onclick={quit}>
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
     </div>
-    <div class="scene"><VulpScene ferme={fait} /></div>
+    <!-- Attend les cœurs : sans cela, Vulpița éveillée apparaîtrait un instant quand le jeu est déjà fait. -->
+    <div class="scene">{#if $hearts}<VulpScene ferme={fait} />{/if}</div>
     <div class="head">
       {#if game === 'vendange'}
         <span class="label">{t('jeuDuJour.jeuDuJourFait', { nom: t('carteJeu.vendange') })}{fait ? ` · ${t('jeuDuJour.fait')}` : ''}</span>
@@ -146,10 +147,12 @@
 
 <style>
   .cons { display: flex; flex-direction: column; gap: 12px; }
-  .top-bar { display: flex; justify-content: flex-end; }
-  .close { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; }
-  .scene { margin: -4px -2px 0; }
-  .scene :global(.vscene) { aspect-ratio: auto !important; height: clamp(100px, 22dvh, 240px); }
+  .top-bar { position: relative; z-index: 3; display: flex; justify-content: flex-end; }
+  .close { width: 44px; height: 44px; display: grid; place-items: center; margin: 2px 4px 0 0; background: radial-gradient(circle, rgb(255 252 244 / .92) 17.5px, transparent 18.5px); border: 0; padding: 0; cursor: pointer; }
+  .close svg { stroke: #3a2a20; }
+  /* La scène remonte sous la croix, posée sur un disque clair pour rester lisible à toute heure. */
+  .scene { margin: -56px -2px 0; height: clamp(150px, calc(22dvh + 52px), 292px); }
+  .scene :global(.vscene) { aspect-ratio: auto !important; height: 100%; }
   .demain { text-align: center; margin: 0; }
   .s13 { font-size: 13px; }
   .head { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; }

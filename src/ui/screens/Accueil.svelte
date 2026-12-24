@@ -47,6 +47,8 @@
   import { lookLive } from '../look'
   import Lettres from '../accueil/Lettres.svelte'
   import TestEnPause from '../accueil/TestEnPause.svelte'
+  import TuileParler from '../accueil/TuileParler.svelte'
+  import TonNiveau from '../accueil/TonNiveau.svelte'
   import { pair, phrase } from '../../engine/phrases-langue'
   import { getTargetLang } from '../../engine/langs'
   // Langue apprise et niveau affichés dans la pastille (B1 : niveau de Léo en roumain ; une langue neuve commence à A1).
@@ -344,6 +346,9 @@
       </a>
     {/if}
 
+    <!-- Offre avec IA (roumain seulement : Lilia et le niveau affiché sont ceux du roumain). -->
+    {#if cible === 'ro'}<TuileParler />{/if}
+
     <div class="tiles" use:reveal>
       <button class="tile rev" onclick={() => go('reviser', counts.due + counts.fresh > 0 ? 'session' : '')}>
         <span class="t-lab">{t('accueil.tuile.aRevoir')}</span>
@@ -354,14 +359,18 @@
     </div>
     <span class="lab" use:reveal>{t('accueil.pourLePlaisir')}</span>
     <div class="sec jeuSec" use:reveal><CarteJeu /></div>
-    <!-- Bientôt (grisé, pas cliquable) : de quoi comprendre où va l'app, sans faux niveaux. -->
-    <div class="soon" aria-label={t('accueil.bientotDisponible')}>
-      <div class="soon-hd"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>{t('accueil.bientot')}</div>
-      <div class="soon-box">
-        <div class="soon-r"><span class="soon-ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.5A8 8 0 1 1 21 12z"/></svg></span><div><b>{t('accueil.parlerAvecLilia')}</b><small>{t('accueil.parlerAvecLiliaSous')}</small></div></div>
-        <div class="soon-r"><span class="soon-ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></span><div><b>{t('accueil.niveauParCompetence')}</b><small>{t('accueil.niveauParCompetenceSous')}</small></div></div>
+    {#if cible === 'ro'}
+      <TonNiveau />
+    {:else}
+      <!-- Bientôt (grisé, pas cliquable) : de quoi comprendre où va l'app, sans faux niveaux. -->
+      <div class="soon" aria-label={t('accueil.bientotDisponible')}>
+        <div class="soon-hd"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>{t('accueil.bientot')}</div>
+        <div class="soon-box">
+          <div class="soon-r"><span class="soon-ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.5A8 8 0 1 1 21 12z"/></svg></span><div><b>{t('accueil.parlerAvecLilia')}</b><small>{t('accueil.parlerAvecLiliaSous')}</small></div></div>
+          <div class="soon-r"><span class="soon-ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></span><div><b>{t('accueil.niveauParCompetence')}</b><small>{t('accueil.niveauParCompetenceSous')}</small></div></div>
+        </div>
       </div>
-    </div>
+    {/if}
     {#if chest}{@render ruban()}{/if}
     <ProchaineFete />
   {/if}

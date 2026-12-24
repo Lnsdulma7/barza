@@ -96,8 +96,6 @@ ${lignes(calques)}}
     for (const id of ['bunica', 'nicu', 'lilia']) for (const m of MOODS) {
       out(`src/assets/allies/tenues/${id}-${m}.svg`, O(`tenue(${JSON.stringify(id)}, ${JSON.stringify(m)})`), 'allies')
     }
-    // Vulpița (jeu du jour) : queue en boule, presque une flamme.
-    for (const m of ['contente', 'decue', 'fiere', 'surprise']) out(`src/assets/minijeu/vulpita-${m}.svg`, O(`vulpitaFlamme(${JSON.stringify(m)})`), 'allies')
   },
   objets() {
     for (const id of O('Object.keys(OBJ)')) out(`src/assets/objets/${id}.svg`, O(`OBJ[${JSON.stringify(id)}]()`), 'objets')
@@ -124,12 +122,8 @@ ${lignes(calques)}}
     const js = `// @ts-nocheck\n// Généré par scripts/origami/gen.mjs depuis scripts/origami/src/lib.js (ne pas modifier à la main).\n// Primitives origami : facettes éclairées en haut à gauche (tri, blob), feuille pliée (oLeaf), bande pliée (oStrip).\n${body.join('\n')}\nexport { ${NAMES.join(', ')} }\n`
     writeFileSync(join(ROOT, 'src/ui/origami/prims.js'), js)
   },
-  // Scène de Vulpița (Jeu du jour, pages cœur), illustrations des pages « regagner un cœur » et emblèmes des suggestions (v0.45).
+  // Emblèmes des suggestions (v0.45). La clairière et les humeurs de Vulpița sont des rendus 3D (src/ui/minijeu/clairiere, src/assets/minijeu/*.webp).
   vulpita() {
-    for (const m of ['jour', 'soir', 'nuit']) out(`src/ui/minijeu/scenes/${m}.svg`, O(`vulpScene(${JSON.stringify(m)})`), 'vulpita')
-    // Jeu du jour fait : rentrée au terrier (choix F2 de Léo), au soir.
-    out('src/ui/minijeu/scenes/ferme.svg', O("vulpScene('soir', 'ferme')"), 'vulpita')
-    for (const g of ['vendange', 'marche', 'drum', 'placinte', 'cosuri', 'hora']) out(`src/ui/coeurs/pages/${g}.svg`, O(`GAME_ART[${JSON.stringify(g)}]()`), 'vulpita')
     for (const c of ['gram', 'conj', 'quiz', 'oral']) out(`src/ui/suggestions/emblemes/${c}.svg`, O(`CAT[${JSON.stringify(c)}].emblem()`), 'vulpita')
   },
   boss() {
