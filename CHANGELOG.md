@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.202.0 — 2026-12-24
+## 0.203.0 — 2026-12-24
 
 - Exercices où l'on parle à voix haute retirés (« Répète avec… » de la session du jour, « Répéter à voix haute » des histoires) : ils reviendront avec la formule payante.
 - Dégel : la glace se brise sur la page « La flamme » elle-même (une seule page de série, plus deux à la suite).
@@ -9,6 +9,13 @@
 - Accueil : la flamme au milieu de la jauge d'XP n'est plus coupée.
 - « Comprendre pourquoi » : protection contre le décalage de l'écran vers la gauche.
 - Palier de série à l'ouverture : la flamme est en origami (fini le feu en pixels), les textes sont lisibles sur le thème clair. Revanche : deux restes de flammes en pixels retirés.
+
+## 0.202.0 — 2026-12-23
+
+Deux restes du monde anglais :
+
+- Barza répond en anglais quand on la touche (« You're tickling me! », « Look, a butterfly! »…) au lieu de phrases roumaines ; la traduction suit la langue de l'interface
+- En fin de session, le bonus de l'objet piment s'appelle « Bonus moutarde » (« Mustard bonus ») en anglais, comme l'objet
 
 ## 0.201.0 — 2026-12-23
 
