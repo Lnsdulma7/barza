@@ -1,38 +1,40 @@
 <script lang="ts">
-  // Barza encourage en plein écran aux trois quarts d'une session (écran 13). Nouvelle scène du 2026-12-23 (demande de Léo),
-  // au niveau de la scène d'intro : fond blanc, roulé-boulé, bulle dans la langue de l'interface, puis il repart en courant.
+  // Barza encourage en plein écran aux trois quarts d'une session (écran 13). Trois scènes sur fond blanc (demande de Léo, 2026-12-24),
+  // tirées dans un ordre aléatoire qui tourne en boucle : la roulade, le saut à l'élastique, le drapeau d'arrivée (ui/encourager/).
   // Le nombre de questions restantes, la jauge et le bouton sont là dès le début : on peut continuer sans attendre.
   // Jamais de gain, jamais de reproche. La page reste jusqu'à ce qu'on touche l'écran ou « On continue ! ».
   import { onMount } from 'svelte'
   import { t } from '../i18n'
-  import { encouragementTag } from '../engine/encouragement'
+  import { encouragementTag, type SceneEncouragement } from '../engine/encouragement'
   import Cigogne from './Cigogne.svelte'
-  import { derouler, imageA, imageFixe, positionA } from './encourager/deroule'
-  import { plume, poussiere } from './encourager/dessins'
-  import { chargerImages, SEGMENTS } from './encourager/images'
+  import { drapeauScene } from './encourager/drapeau'
+  import { elastiqueScene } from './encourager/elastique'
+  import { roulade } from './encourager/roulade'
+  import type { Calque, Scene } from './encourager/scene'
+  import { sceneSuivante } from './encourager/tirage'
   import Bulle from './film/Bulle.svelte'
   import { Pellicule } from './film/pellicule'
   import { borne, doux, FPS, pop } from './film/temps'
   import { reducedMotion } from './fx/confetti'
   import { feedback, motifCoupable } from './sfx'
 
-  /** `reste` : questions restantes (étiquette) ; absent = « Presque au bout ». */
-  let { reste, onclose }: { reste?: number; onclose: () => void } = $props()
+  /** `reste` : questions restantes (étiquette) ; absent = « Presque au bout ». `scene` : imposée (essais), sinon la suivante de la boucle. */
+  let { reste, scene: imposee, onclose }: { reste?: number; scene?: SceneEncouragement; onclose: () => void } = $props()
 
-  const TAILLE_IMAGE = 720
-  /** Côté de l'image et distance entre son milieu et le sol, en unités du modèle (caméra de anim.py). */
-  const COTE = 7
-  const SOL = 2.517
-  /** Images décodées d'avance, et gardées en mémoire (la plus longue boucle en compte 18). */
+  const SCENES: Record<SceneEncouragement, () => Scene> = {
+    roulade: () => roulade(t('encouragement.bulle')),
+    elastique: () => elastiqueScene(t('encouragement.bulleElastique')),
+    drapeau: () => drapeauScene(t('encouragement.bulleDrapeau')),
+  }
+  // La scène est tirée une fois, à l'ouverture.
+  // svelte-ignore state_referenced_locally
+  const scene = SCENES[imposee ?? sceneSuivante()]()
+  const { bulle, calques } = scene
+
+  /** Images décodées d'avance. */
   const AVANCE = 8
-  const GARDEES = 30
   /** Attente maximale des images : au-delà, l'ancienne cigogne tient la bulle. */
   const ATTENTE_MAX = 2500
-  /** Temps que met la plume à se poser, après le départ de Barza. */
-  const REPOS = 2.5
-
-  const texte = t('encouragement.bulle')
-  const deroule = derouler(SEGMENTS, texte)
   const fixe = reducedMotion()
 
   /** L'horloge de la scène, en secondes ; `null` tant que les images ne sont pas prêtes. */
@@ -40,39 +42,41 @@
   /** Images illisibles : l'ancienne cigogne tient la bulle, immobile. */
   let secours = $state(false)
   let page = $state<HTMLDivElement>()
-  let toile = $state<HTMLCanvasElement>()
+  let toiles = $state<HTMLCanvasElement[]>([])
   let largeur = $state(390)
   let unite = $state(60)
   let pellicule: Pellicule | undefined
 
   let immobile = $derived(fixe || secours)
-  let instant = $derived(horloge ?? 0)
+  let instant = $derived(fixe ? scene.fixe : (horloge ?? 0))
   let demi = $derived(largeur / 2 / Math.max(1, unite))
-  let x = $derived(immobile ? 0 : positionA(deroule, instant, demi))
-  /** Il s'étire quand il file. */
-  let etire = $derived(immobile ? 0 : doux((instant - deroule.depart) / 0.2))
+  let bulleDessous = $derived(bulle.dessous && !secours)
   let styleBulle = $derived.by(() => {
     if (immobile) return ''
-    const ouverte = instant - deroule.bulle
-    const presence = 1 - doux((instant - deroule.bond) / 0.12)
+    const ouverte = instant - bulle.ouvre
+    const presence = bulle.ferme === undefined ? 1 : 1 - doux((instant - bulle.ferme) / 0.12)
     const taille = (0.6 + 0.4 * pop(ouverte / 0.24)) * (0.9 + 0.1 * presence)
     return `opacity: ${borne(ouverte / 0.08) * presence}; transform: scale(${taille})`
   })
+  function styleCalque(c: Calque): string {
+    const { x, y = 0, angle = 0, penche = 0, etire = 1 } = c.pose(instant, demi)
+    return `transform: translate(${x * unite}px, ${y * unite}px) rotate(${angle}deg) skewX(${penche}deg) scaleX(${etire})`
+  }
 
-  const imageEn = (x: number) => (fixe ? imageFixe(SEGMENTS) : imageA(SEGMENTS, deroule, x))
-
-  let dessinee = -1
+  /** Dernière image dessinée sur chaque toile. */
+  const dessinees = calques.map(() => -1)
   function dessiner(x: number) {
-    if (!pellicule || !toile) return
-    for (let k = 0; k <= AVANCE; k++) pellicule.prevoir(imageEn(x + k / FPS))
-    const numero = imageEn(x)
-    const image = pellicule.image(numero)
-    if (!image || numero === dessinee) return
-    const ctx = toile.getContext('2d')
-    if (!ctx) return
-    ctx.clearRect(0, 0, TAILLE_IMAGE, TAILLE_IMAGE)
-    ctx.drawImage(image, 0, 0, TAILLE_IMAGE, TAILLE_IMAGE)
-    dessinee = numero
+    if (!pellicule) return
+    for (const [i, calque] of calques.entries()) {
+      for (let k = 0; k <= (fixe ? 0 : AVANCE); k++) pellicule.prevoir(calque.image(x + k / FPS))
+      const numero = calque.image(x)
+      const image = pellicule.image(numero)
+      const ctx = toiles[i]?.getContext('2d')
+      if (!image || !ctx || numero === dessinees[i]) continue
+      ctx.clearRect(0, 0, calque.pixels, calque.pixels)
+      ctx.drawImage(image, 0, 0, calque.pixels, calque.pixels)
+      dessinees[i] = numero
+    }
   }
 
   onMount(() => {
@@ -83,25 +87,24 @@
     /** Fait taire les bruitages encore programmés quand on quitte la page. */
     const taire: (() => void)[] = []
 
-    async function bruiter(son: 'culbute' | 'bulle' | 'bond' | 'detale') {
-      const couper = await motifCoupable(son)
+    async function jouer({ motif }: Scene['sons'][number]) {
+      // Le cri de Barza vibre aussi : il passe par le retour habituel.
+      if (motif === 'encouragement') return feedback(motif)
+      const couper = await motifCoupable(motif)
       if (fermee) couper()
       else taire.push(couper)
     }
     /** Les sons, chacun joué une fois quand l'horloge passe son instant. */
-    const sons = fixe
-      ? [{ a: 0, jouer: () => feedback('encouragement') }]
-      : [
-          { a: 0, jouer: () => bruiter('culbute') },
-          { a: deroule.bulle - 0.08, jouer: () => bruiter('bulle') },
-          { a: deroule.bulle - 0.05, jouer: () => feedback('encouragement') },
-          { a: deroule.bond, jouer: () => bruiter('bond') },
-          { a: deroule.course, jouer: () => bruiter('detale') },
-        ]
+    const sons: Scene['sons'][number][] = fixe ? [{ a: 0, motif: 'encouragement' }] : [...scene.sons]
 
     async function preparer() {
-      const film = new Pellicule(await chargerImages(), GARDEES)
-      await film.preparer(imageEn(0))
+      const film = new Pellicule(await scene.charger(), scene.gardees)
+      try {
+        await Promise.all(calques.map((c) => film.preparer(c.image(fixe ? scene.fixe : 0))))
+      } catch (err) {
+        film.fermer()
+        throw err
+      }
       // Trop tard : la page est fermée, ou l'ancienne cigogne a pris le relais.
       if (fermee || secours) film.fermer()
       else pellicule = film
@@ -121,10 +124,10 @@
         const x = (horloge ?? 0) + Math.min(0.1, (maintenant - avant) / 1000)
         avant = maintenant
         horloge = x
-        while (sons.length && x >= sons[0].a) void sons.shift()!.jouer()
-        dessiner(x)
-        // Une fois la plume posée, plus rien ne bouge : on laisse le téléphone se reposer.
-        const finie = fixe ? dessinee >= 0 : x > deroule.depart + REPOS
+        while (sons.length && x >= sons[0].a) void jouer(sons.shift()!)
+        dessiner(fixe ? scene.fixe : x)
+        // Une fois la scène finie, plus rien ne bouge : on laisse le téléphone se reposer.
+        const finie = fixe ? dessinees.every((numero) => numero >= 0) : x > scene.repos
         if (!finie) trame = requestAnimationFrame(tic)
       }
       trame = requestAnimationFrame(tic)
@@ -157,18 +160,23 @@
 
 <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
 <div class="ov" class:immobile role="dialog" aria-modal="true" aria-labelledby="enc-reste" aria-describedby="enc-bulle" tabindex="-1" onclick={onclose} bind:this={page} bind:clientWidth={largeur}>
-  <span class="tag" id="enc-reste">{encouragementTag(reste)}</span>
+  <span class="tag" class:nette={bulle.dessous} id="enc-reste">{encouragementTag(reste)}</span>
 
   <div class="regle" bind:clientWidth={unite} aria-hidden="true"></div>
   <div class="scene" class:cachee={horloge === null && !secours}>
-    {#if !immobile}<svg class="fx" viewBox="-0.5 -0.5 1 1" aria-hidden="true">{@html poussiere(deroule, instant, demi) + plume(deroule, instant)}</svg>{/if}
     {#if secours}
       <div class="secours"><Cigogne humeur="hourra" taille={Math.min(230, unite * 4.4)} /></div>
     {:else}
-      <canvas bind:this={toile} width={TAILLE_IMAGE} height={TAILLE_IMAGE} style:--cote={COTE} style:--sol={SOL}
-        style:transform="translateX({x * unite}px) skewX({-7 * etire}deg) scaleX({1 + 0.1 * etire})"></canvas>
+      <svg class="fx" viewBox="-0.5 -0.5 1 1" aria-hidden="true">{@html scene.dessous(instant, demi)}</svg>
+      {#each calques as calque, i (i)}
+        <canvas bind:this={toiles[i]} width={calque.pixels} height={calque.pixels} style:--cote={calque.cote} style:--mx={calque.milieu[0]} style:--my={calque.milieu[1]}
+          style:transform-origin={calque.pivot} style={styleCalque(calque)}></canvas>
+      {/each}
+      {#if scene.dessus}<svg class="fx" viewBox="-0.5 -0.5 1 1" aria-hidden="true">{@html scene.dessus(instant, demi)}</svg>{/if}
     {/if}
-    <div class="dit" id="enc-bulle" style={styleBulle}><Bulle {texte} forte pointe="calc(50% - var(--u) * .3)" /></div>
+    <div class="dit" class:dessous={bulleDessous} id="enc-bulle" style:--by={secours ? -4.75 : bulle.y} style={styleBulle}>
+      <Bulle texte={bulle.texte} forte versHaut={bulleDessous} pointe="max(30px, calc(50% + var(--u) * {secours ? -0.3 : bulle.pointe}))" />
+    </div>
   </div>
 
   <div class="jauge" aria-hidden="true"><i></i><b></b></div>
@@ -186,23 +194,28 @@
   .cachee { visibility: hidden; }
   .regle { position: absolute; width: var(--u); height: 0; }
 
+  /* Devant la scène : l'élastique passe derrière. */
   .tag {
-    position: absolute; top: calc(max(24px, 9cqh) + env(safe-area-inset-top)); left: 50%; translate: -50% 0; white-space: nowrap;
+    position: absolute; z-index: 1; top: calc(max(24px, 9cqh) + env(safe-area-inset-top)); left: 50%; translate: -50% 0; white-space: nowrap;
     font-size: 15px; font-weight: 700; background: #f3ecdf; border-radius: 99px; padding: 6px 14px; animation: up .3s .15s both;
   }
+
+  /* Barza passe derrière dès l'ouverture : on ne le voit pas à travers. */
+  .nette { animation: none; }
 
   .scene { position: absolute; left: 50%; top: var(--y); width: 0; height: 0; }
   canvas {
     position: absolute; width: calc(var(--u) * var(--cote)); height: calc(var(--u) * var(--cote)); max-width: none;
-    left: calc(var(--u) * var(--cote) * -.5); top: calc(var(--u) * (var(--sol) * -1 - var(--cote) * .5)); transform-origin: 50% 86%;
+    left: calc(var(--u) * (var(--mx) - var(--cote) * .5)); top: calc(var(--u) * (var(--my) - var(--cote) * .5));
   }
   .fx { position: absolute; width: var(--u); height: var(--u); left: calc(var(--u) * -.5); top: calc(var(--u) * -.5); overflow: visible; pointer-events: none; }
   .secours { position: absolute; bottom: 0; left: 0; translate: -50% 0; }
 
   .dit {
-    position: absolute; bottom: calc(var(--u) * 4.75); left: calc(max(-50cqw + 20px, -186px)); width: min(100cqw - 40px, 372px);
+    position: absolute; bottom: calc(var(--u) * var(--by) * -1); left: calc(max(-50cqw + 20px, -186px)); width: min(100cqw - 40px, 372px);
     display: flex; justify-content: center; transform-origin: 50% calc(100% + 14px);
   }
+  .dit.dessous { bottom: auto; top: calc(var(--u) * var(--by)); transform-origin: 50% -14px; }
 
   .jauge { position: absolute; left: 50%; top: calc(var(--y) + var(--u) * 1.3); width: 240px; height: 14px; margin-left: -120px; border-radius: 8px; background: #efe6d6; animation: up .3s .3s both; }
   /* Jauge brillante, comme sur la carte « Session du jour » (dégradé, lueur) et la jauge d'XP de l'accueil (filet clair, reflet qui passe). */

@@ -27,8 +27,8 @@
   import Stepper from '../jour/Stepper.svelte'
 
   // Session du jour : cartes retournées sur des cartes données (v0.26 : après les exercices), une seule reprise par carte ratée,
-  // pas d'écran de fin (la session du jour enchaîne sur la scène).
-  let { jour, douce = false }: { jour?: { ids: string[]; resume?: SessionState; onsave?: (s: SessionState) => void; onend: (r: { failed: string[]; total: number; firstTry: number }) => void; onquit: () => void }; douce?: boolean } = $props()
+  // pas d'écran de fin (la session du jour enchaîne sur la scène). `pause` : une page est ouverte par-dessus, le clavier est à elle.
+  let { jour, douce = false }: { jour?: { ids: string[]; pause?: boolean; resume?: SessionState; onsave?: (s: SessionState) => void; onend: (r: { failed: string[]; total: number; firstTry: number }) => void; onquit: () => void }; douce?: boolean } = $props()
 
   let loading = $state(true)
   let cards = $state<Record<string, StoredCard>>({})
@@ -158,7 +158,7 @@
   }
 
   function onKey(e: KeyboardEvent) {
-    if (confirmExit || finished || loading) return
+    if (confirmExit || finished || loading || jour?.pause) return
     if (!flipped && (e.key === ' ' || e.key === 'Enter')) {
       e.preventDefault()
       flip()

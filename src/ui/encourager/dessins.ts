@@ -8,7 +8,7 @@ import { CONTACTS, positionA, type Deroule } from './deroule'
 const TRAIT = 0.012
 const pan = (points: readonly Point[], couleur: string) => facette(points, couleur, TRAIT)
 
-interface Nuage {
+export interface Nuage {
   /** Instant et lieu de naissance. */
   t: number
   x: number
@@ -36,7 +36,7 @@ function boule(cx: number, cy: number, rayon: number, angle: number): string {
   }).join('')
 }
 
-function nuage({ t: debut, x, sens, force }: Nuage, rang: number, t: number): string {
+export function nuage({ t: debut, x, sens, force }: Nuage, rang: number, t: number): string {
   const k = (t - debut) / DUREE_NUAGE
   if (k <= 0 || k >= 1) return ''
   const elan = 1 - (1 - k) ** 2.6

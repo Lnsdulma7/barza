@@ -4,5 +4,7 @@ import type { EncouragementTraduit } from '../fr/accueilScene'
 
 export const encouragement: EncouragementTraduit = {
   bulle: 'Dai, ancora un po’!',
+  bulleElastique: 'Tieni duro, ci siamo quasi!',
+  bulleDrapeau: 'Il traguardo è proprio lì!',
   continuer: 'Continuiamo!',
 }
