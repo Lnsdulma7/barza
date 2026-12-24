@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { getTargetLang } from '../../engine/langs'
   import { t } from '../../i18n'
   import { tx } from '../../engine/langs'
   // Intro d'un super boss de ville (v0.19) : il garde la sortie de la ville. jusqu'à 20 questions mélangées (tous les mots,
@@ -37,7 +38,7 @@
   <div class="hero">
     <img class="px" src={bossSprite(bossId, $won ? 'vaincu' : 'defi')} alt={city.superBoss.name} width="150" height="161" />
     <span class="kicker">{t('superBossIntro.kicker', { etape: stage.name })}</span>
-    <h1 lang="ro">{city.superBoss.name}</h1>
+    <h1 lang={getTargetLang()}>{city.superBoss.name}</h1>
     <span class="muted">{t('superBossIntro.garde', { lieu: tx(city.superBoss.place) })}</span>
   </div>
   <div class="frise" aria-hidden="true"></div>
