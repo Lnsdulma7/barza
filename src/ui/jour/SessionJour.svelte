@@ -15,7 +15,6 @@
   import Session from '../screens/Session.svelte'
   import Cigogne from '../Cigogne.svelte'
   import EncouragementPage from '../EncouragementPage.svelte'
-  import { ENCOURAGEMENT_MIN } from '../../engine/encouragement'
   import XpFin from '../xp/XpFin.svelte'
   import { allySprite } from '../voyage/assets'
   import { go } from '../router.svelte'
@@ -78,6 +77,8 @@
     jeuKind: JeuKind; trousRounds: TrousRound[]; vendangeRounds: VendangeRound[]; cartesIds: string[]
     jeu: typeof jeu; warm: typeof warm; spoken: number; skippedWords: string[]; refused: boolean; noSpeak: boolean
     savedAt: string; elsewhere: string[]
+    /** Encouragement gagné, pas encore vu (absent des sessions gardées avant la v0.201). */
+    cheer?: boolean
     compr: { missed: string[]; right: number; total: number }; ex: { missed: string[]; right: number; total: number }
   }
 
@@ -96,7 +97,7 @@
       savedAt: new Date().toISOString(), elsewhere,
       phase, step, since: since.toISOString(), elapsed: Date.now() - t0,
       plan, exercises, comprehension, speakLines, jeuKind, trousRounds, vendangeRounds, cartesIds,
-      jeu, warm, spoken, skippedWords, refused, noSpeak,
+      jeu, warm, spoken, skippedWords, refused, noSpeak, cheer,
       compr: { ...compr, missed: [...compr.missed] }, ex: { ...ex, missed: [...ex.missed] },
     }, since)
   })
@@ -109,6 +110,7 @@
     refused = s.refused
     noListen = refused || silentMode
     noSpeak = s.noSpeak
+    cheer = s.cheer ?? false
     ;({ plan, exercises, comprehension, speakLines, jeuKind, trousRounds, vendangeRounds, cartesIds, jeu, warm, spoken, skippedWords, step } = s)
     compr = { ...s.compr, missed: new Set(s.compr.missed) }
     ex = { ...s.ex, missed: new Set(s.ex.missed) }
@@ -159,6 +161,8 @@
     jeu = { failed: played.filter((id) => (all[id] ?? 0) >= 2), total: r.total, firstTry: r.firstTry }
     phase = afterWarmup()
     if (phase === 'bilan') await toBilan()
+    // Aucun mot nouveau : il ne reste que les cartes, c'est ici que Barza encourage.
+    else if (phase === 'cartes') cheer = true
   }
 
   function afterWarmup(): Phase {
@@ -204,8 +208,8 @@
     phase = speakLines.length && !noSpeak && !silentMode ? 'parler' : afterExercises()
     if (phase === 'bilan') await toBilan()
     // Les exercices finis, il reste les cartes et le bilan : Barza encourage une fois (≈ les trois quarts du chemin),
-    // dans la pause entre deux temps, jamais au milieu d'une question. Sauté si la série d'exercices est très courte.
-    else if (r.total >= ENCOURAGEMENT_MIN) cheer = true
+    // dans la pause entre deux temps, jamais au milieu d'une question : même une session courte (objectif de 5 min) a le sien.
+    else if (r.total) cheer = true
   }
 
   async function toBilan() {
@@ -243,7 +247,7 @@
 {:else if phase === 'parler'}
   <Parler lines={speakLines} resume={resume<ParlerProgress>()} onsave={keep} onend={(r) => endParler(r.said)} onskip={(r) => { noSpeak = true; endParler(r.said) }} onquit={quit} />
 {:else if phase === 'cartes'}
-  <Session jour={{ ids: cartesIds, resume: resume<SessionState>(), onsave: keep, onend: (r) => { warm = r; toBilan() }, onquit: quit }} />
+  <Session jour={{ ids: cartesIds, pause: cheer, resume: resume<SessionState>(), onsave: keep, onend: (r) => { warm = r; toBilan() }, onquit: quit }} />
 {:else if phase === 'bilan'}
   <!-- S6 · Bilan -->
   <section class="end">

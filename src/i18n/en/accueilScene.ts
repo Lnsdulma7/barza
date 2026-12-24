@@ -1,6 +1,8 @@
 // Encouragement screen, lesson blocks and home scene (fire, pond, beach…).
 export const encouragement = {
   bulle: 'Come on, just a little more!',
+  bulleElastique: 'Hang in there!',
+  bulleDrapeau: 'The finish line is right there!',
   continuer: 'Let’s keep going!',
 }
 
