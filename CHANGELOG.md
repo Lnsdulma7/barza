@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.214.0 — 2026-12-24
+
+Espagnol, socle (pas encore proposé dans les Réglages : aucun pack ni monde espagnol n'est branché). Barza a ses phrases en espagnol d'Espagne (salut, bulles, saisons), et les contrôles de contenu ont leurs lexiques espagnols.
+
 ## 0.213.1 — 2026-12-24
 
 La promesse va deux fois plus vite : Barza demande de l'aide pour son frère après 5,6 s au lieu de 12 (rythme choisi par Léo parmi trois). Les bulles restent affichées, on peut finir de lire à la fin.

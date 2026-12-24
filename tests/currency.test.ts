@@ -38,6 +38,8 @@ describe('phrases de la langue apprise', () => {
   it('chaque phrase existe dans chaque langue apprise, et la traduction disparaît quand l\'interface est la langue apprise', async () => {
     const { PHRASE_IDS, phrase, pair } = await import('../src/engine/phrases-langue')
     for (const id of PHRASE_IDS) { expect(phrase(id, 'en')).toBeTruthy(); expect(phrase(id, 'en')).not.toBe(phrase(id, 'ro')) }
+    for (const id of PHRASE_IDS) { expect(phrase(id, 'es')).toBeTruthy(); expect(phrase(id, 'es')).not.toBe(phrase(id, 'ro')) }
+    setTargetLang('es'); setUiLang('fr'); expect(pair('bulleQuiz', 'Un petit quiz ?')).toEqual(['¿Un quiz rápido?', 'Un petit quiz ?'])
     setTargetLang('en'); setUiLang('en'); expect(pair('bulleQuiz', 'x')).toEqual(['A quick quiz?'])
     setUiLang('fr'); expect(pair('bulleQuiz', 'Un petit quiz ?')).toEqual(['A quick quiz?', 'Un petit quiz ?'])
   })
@@ -54,5 +56,6 @@ describe('nom de la langue apprise dans les consignes', () => {
     const { SPECIAL_LETTERS } = await import('../src/engine/langs')
     expect(SPECIAL_LETTERS.ro).toContain('ș')
     expect(SPECIAL_LETTERS.en).toBeUndefined()
+    expect(SPECIAL_LETTERS.es).toContain('ñ')
   })
 })

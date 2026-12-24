@@ -1,5 +1,5 @@
 // Phrases courtes que Barza dit dans la langue APPRISE (salut, bulle de l'accueil, défi, saisons).
-// Le roumain est la référence ; l'anglais les double. Une langue sans phrase retombe sur le roumain.
+// Le roumain est la référence ; l'anglais et l'espagnol (d'Espagne, au « tú ») les doublent. Une langue sans phrase retombe sur le roumain.
 // Chaque phrase garde sa traduction dans la langue de l'interface (catalogue `t()`), sauf si l'interface est
 // déjà la langue apprise : montrer la même phrase deux fois n'aiderait pas, voir `pair()`.
 import { getTargetLang, getUiLang, type LangCode } from './langs'
@@ -31,7 +31,16 @@ const EN: Record<PhraseId, string> = {
   saisonPrintemps: 'Spring has come!', saisonEte: 'Summer is in full swing!', saisonAutomne: 'Autumn has come.', saisonHiver: 'Winter is at the door.',
 }
 
-const PHRASES: Partial<Record<LangCode, Record<PhraseId, string>>> = { ro: RO, en: EN }
+const ES: Record<PhraseId, string> = {
+  salutMatin: 'Buenos días', salutJour: 'Buenas tardes', salutSoir: 'Buenas noches',
+  bulleConjugaison: '¡Bien! ¿Verbos?', bulleGrammaire: '¡Bravo! ¿Gramática?', bulleQuiz: '¿Un quiz rápido?', bulleFini: '¡Por hoy, listo!',
+  bulleFlamme: 'La llama duerme.', bulleRetour: '¡Qué bien verte!', bulleEncore: '¡Venga, un poquito más!', bulleDebut: '¡Venga, empezamos!',
+  defiEssais: '¡Venga, a por todas!',
+  bravoLeo: '¡Bravo, Léo!', bineLeo: '¡Bien, Léo!', nimicAzi: 'Nada hoy',
+  saisonPrintemps: '¡Ha llegado la primavera!', saisonEte: '¡El verano está en su apogeo!', saisonAutomne: 'Ha llegado el otoño.', saisonHiver: 'El invierno llama a la puerta.',
+}
+
+const PHRASES: Partial<Record<LangCode, Record<PhraseId, string>>> = { ro: RO, en: EN, es: ES }
 
 /** La phrase dans la langue apprise (roumain si cette langue n'a pas encore ses phrases). */
 export function phrase(id: PhraseId, lang: LangCode = getTargetLang()): string {
