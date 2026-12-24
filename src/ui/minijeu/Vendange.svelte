@@ -138,7 +138,7 @@
   </div>
 
   <div class="foot">
-    <img class="px" src={vulpita(mood)} alt={t('vendangeJeu.vulpita')} width="64" height="69" />
+    <img src={vulpita(mood)} alt={t('vendangeJeu.vulpita')} width="64" height="70" />
     <img class="px" src={jeuIcon('panier')} alt={t('vendangeJeu.panier')} width="72" height="72" />
     <span style="width: 64px"></span>
   </div>

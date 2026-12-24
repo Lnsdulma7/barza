@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.203.0 — 2026-12-24
+## 0.204.0 — 2026-12-24
 
 - Exercices où l'on parle à voix haute retirés (« Répète avec… » de la session du jour, « Répéter à voix haute » des histoires) : ils reviendront avec la formule payante.
 - Dégel : la glace se brise sur la page « La flamme » elle-même (une seule page de série, plus deux à la suite).
@@ -9,6 +9,18 @@
 - Accueil : la flamme au milieu de la jauge d'XP n'est plus coupée.
 - « Comprendre pourquoi » : protection contre le décalage de l'écran vers la gauche.
 - Palier de série à l'ouverture : la flamme est en origami (fini le feu en pixels), les textes sont lisibles sur le thème clair. Revanche : deux restes de flammes en pixels retirés.
+
+## 0.203.0 — 2026-12-24
+
+Accueil en version « avec IA » (maquette validée, demande de Léo) : carte « Pour toi maintenant » (conversation avec Lilia) et « Ton niveau » par compétence. Ces deux blocs sont des vitrines : le bouton ne fait rien encore et les niveaux ne sont pas mesurés.
+
+Nouvelle Vulpița en papier plié et nouvelle clairière animée (demande de Léo, maquette validée).
+
+- Clairière refaite en 3D, en boucle de 12 s : Vulpița lance un grain de raisin et l'attrape. Quatre moments : aube, jour, soir, nuit. Jeu du jour fait : elle dort au terrier, l'étal est bâché
+- Page du Jeu du jour : la scène remonte sous la croix. Même clairière sur les pages « regagner un cœur » (à la place des deux anciennes illustrations) et en fond de la vendange de la session
+- Carte de l'accueil, Vendange, Marché, écrans de fin, test de niveau et médailles des jeux : nouvelle Vulpița, 4 humeurs
+- Animations en pause hors écran et pendant le défilement ; image fixe si les animations sont réduites
+- Anciens dessins retirés (4 Mo de fichiers), dont 4 illustrations qui ne servaient plus
 
 ## 0.202.0 — 2026-12-23
 

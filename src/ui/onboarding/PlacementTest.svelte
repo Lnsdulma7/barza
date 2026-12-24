@@ -11,7 +11,7 @@
   import { placementOf } from './placement-data'
   import type { LangCode } from '../../engine/langs'
   import { nextQuestion, placementProgress, scorePlacement, shuffledChoices, type Level, type Outcome, type PlacementOptions, type PlacementResult, type PlacementTest, type Raison } from '../../engine/placement'
-  import vulpita from '../../assets/minijeu/vulpita-contente.svg'
+  import vulpita from '../../assets/minijeu/vulpita-contente.webp'
   import { romanianVoices, speakTarget } from '../speech'
   import { db } from '../../db/db'
   import { patchProfile } from '../../db/onboarding'
