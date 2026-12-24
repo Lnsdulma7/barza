@@ -9,6 +9,8 @@
                     (sources : dossier du projet, scene-encouragement-2/src/)
     bravo         : … src/assets/bravo/bravo 78 90          (sources : dossier du projet, scene-bravo/src/)
     retour        : … src/assets/retour/retour                 (sources : dossier du projet, scene-retour/images/ ; deux ombres)
+    promesse      : … src/assets/onboarding/promesse 72 90  (sources : dossier du projet, scene-promesse/src/)
+    vulpita       : … src/assets/onboarding/vulpita 72 90   (sources : dossier du projet, scene-promesse/src/)
 
 Le dossier contient 000.png, 001.png…, meta.json ({ segment: [première image, nombre d'images] })
 et, si les ombres sont à part, ombre.png (ou ombre-dos.png, ombre-face.png… : toutes, par ordre alphabétique).

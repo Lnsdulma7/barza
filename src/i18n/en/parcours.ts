@@ -48,7 +48,7 @@ export const parcours = {
     scenes: 'everyday-life scenes',
     phrases: 'sentences said out loud',
   },
-  promesse: { titre: 'In a month, you’ll be able to…', frere: 'And help me find my brother!' },
+  promesse: { titre: 'In a month, you’ll be able to…', frere: 'And help me find my brother!', engager: 'I’m in' },
   cap: {
     famille: {
       debut: { t: 'Greet people and introduce yourself', s: 'The first words with your loved ones.' },

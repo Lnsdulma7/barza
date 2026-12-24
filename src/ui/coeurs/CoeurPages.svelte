@@ -1,5 +1,5 @@
 <script lang="ts">
-  // Pages « regagner un cœur » (v0.45) : à la sortie d'un exercice, avec moins de 3 cœurs, une page plein écran propose le Jeu du jour de Vulpița (+2 cœurs)
+  // Pages « regagner un cœur » (v0.45) : à la sortie d'un exercice, avec moins de 3 cœurs, une page plein écran propose le Jeu du jour de Vulpita (+2 cœurs)
   // Règles dans engine/coeur-pages.ts. « Jouer » mène à la page de présentation du jeu.
   import { t } from '../../i18n'
   import { untrack } from 'svelte'
@@ -47,7 +47,7 @@
 
   async function sortie() {
     await new Promise((r) => setTimeout(r, 700)) // laisse les cœurs rendus se poser
-    // Entre-temps on est peut-être déjà dans un jeu ou un exercice (bouton « Jouer avec Vulpița » de l'écran « Plus de cœurs ») : pas de page par-dessus.
+    // Entre-temps on est peut-être déjà dans un jeu ou un exercice (bouton « Jouer avec Vulpita » de l'écran « Plus de cœurs ») : pas de page par-dessus.
     if (sessionKind(route.tab, route.sub) !== null) return
     const day = dayKey(new Date())
     const [h, settings] = await Promise.all([readHearts(), db.settings.get('me')])
@@ -113,7 +113,7 @@
   .coeurpage { position: fixed; inset: 0; z-index: 70; display: flex; flex-direction: column; color: #fffdf8; padding: calc(18px + env(safe-area-inset-top)) 18px calc(22px + env(safe-area-inset-bottom)); overflow: auto; outline: none; }
   .top { display: flex; justify-content: space-between; align-items: center; min-height: 36px; }
   .why { font-size: 13px; font-weight: 700; }
-  /* Petits écrans : la clairière rétrécit pour que « Jouer » reste visible, Vulpița toujours en entier. */
+  /* Petits écrans : la clairière rétrécit pour que « Jouer » reste visible, Vulpita toujours en entier. */
   .ill :global(.vscene) { aspect-ratio: auto !important; height: clamp(120px, min(calc(min(100vw - 36px, 560px) / 1.3), calc(50dvh - 140px)), 420px); }
   .ill { flex: none; align-self: center; width: min(100%, 560px, max(228px, calc((50dvh - 140px) * 1.9))); border-radius: 20px; overflow: hidden; line-height: 0; margin-top: 12px; box-shadow: 0 6px 18px rgba(0, 0, 0, .18); }
   .k { font-size: 13px; font-weight: 800; letter-spacing: .02em; margin-top: 16px; opacity: .9; }

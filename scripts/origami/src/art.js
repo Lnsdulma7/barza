@@ -8,7 +8,7 @@ function lbl(x, y, t, c = '#2b1d12', bg = '#fffdf8', fs = 6) { const w = t.lengt
 /* ---------- pages « regagner un cœur » ---------- */
 const GAME_ART = {
   vendange() {
-    // fond : la scène de Vulpița ; des grappes tombent dans le panier, un cœur jaillit à chaque prise
+    // fond : la scène de Vulpita ; des grappes tombent dans le panier, un cœur jaillit à chaque prise
     const bg = vulpScene('jour').replace('<svg ', '<svg width="260" height="182" ');
     const words = ['casă', 'pom', 'carte', 'scaun', 'mamă'];
     let o = '';

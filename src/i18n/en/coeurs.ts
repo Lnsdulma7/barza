@@ -7,7 +7,7 @@ export const coeurPages = {
   jouer: 'Play',
   plusTard: 'Later',
   jeuDuJour: 'Game of the day',
-  vulpita: 'Vulpița',
+  vulpita: 'Vulpita',
   vendange: {
     titre: 'Grape harvest',
     ro: 'Hai la cules! Doar cuvintele neutre.',
@@ -66,7 +66,7 @@ export const sac = {
 }
 
 export const plusDeCoeurs = {
-  jeuVulpita: 'Play with Vulpița · +{n} hearts',
+  jeuVulpita: 'Play with Vulpita · +{n} hearts',
   gardee: {
     quiz: 'Your quiz is saved at question {n}. Win back hearts to finish it.',
     rappel: 'Your refresher is saved at question {n}. Win back hearts to finish it.',

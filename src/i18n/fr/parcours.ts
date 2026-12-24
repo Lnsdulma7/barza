@@ -48,7 +48,7 @@ export const parcours = {
     scenes: 'scènes de la vie quotidienne',
     phrases: 'phrases dites à voix haute',
   },
-  promesse: { titre: 'Dans un mois, tu pourras…', frere: 'Et m’aider à retrouver mon frère !' },
+  promesse: { titre: 'Dans un mois, tu pourras…', frere: 'Et m’aider à retrouver mon frère !', engager: 'S’engager' },
   cap: {
     famille: {
       debut: { t: 'Saluer et te présenter', s: 'Les premiers mots avec les tiens.' },

@@ -1,7 +1,7 @@
 <script lang="ts">
-  // Clairière de Vulpița en papier plié (choix de Léo le 2026-12-23) : calques WebP rendus depuis la maquette 3D, boucle CSS de 12 s.
+  // Clairière de Vulpita en papier plié (choix de Léo le 2026-12-23) : calques WebP rendus depuis la maquette 3D, boucle CSS de 12 s.
   // En tête de la page du Jeu du jour, sur les pages « regagner un cœur » et en fond de la vendange de la session. Suit l'heure (aube, jour, soir, nuit).
-  // `ferme` : jeu du jour fait, Vulpița dort au terrier (vigne vendangée, étal bâché).
+  // `ferme` : jeu du jour fait, Vulpita dort au terrier (vigne vendangée, étal bâché).
   import { momentAt, type Moment } from '../../engine/moment'
   import { endormir } from '../fx/endormir'
   import './clairiere/clairiere.css'

@@ -17,6 +17,8 @@
   import Promesse from './etapes/Promesse.svelte'
   import Intro from '../intro/Intro.svelte'
   import { introDejaVue } from '../intro/vue'
+  import { chargerPromesse } from './scenes/promesse'
+  import { chargerVulpita } from './scenes/vulpita'
   import { onboarding } from './state.svelte'
   import { go } from '../router.svelte'
   import { db, DEFAULT_PROFILE, requestPersistence } from '../../db/db'
@@ -66,10 +68,15 @@
     pret = true
   })
 
+  /** Deux scènes en images arrivent en fin de parcours : on les demande un peu avant, le cache du navigateur les rend ensuite aussitôt. */
+  const AVANT_SCENE: Partial<Record<Etape, () => Promise<unknown>>> = { encour: chargerPromesse, promesse: chargerVulpita }
+
   function suite() {
     window.scrollTo(0, 0)
     const apres = ORDER[index + 1]
     etape = apres ?? 'test'
+    // Sans réseau, la page a son image de secours : rien à signaler ici.
+    AVANT_SCENE[etape]?.().catch(() => undefined)
   }
   function retour() {
     window.scrollTo(0, 0)

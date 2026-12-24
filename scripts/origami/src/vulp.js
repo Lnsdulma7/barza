@@ -1,4 +1,4 @@
-/* Scène de Vulpița en origami à facettes (2026-12-18) : clairière verte, vigne (Vendange), étal du marché (Marché).
+/* Scène de Vulpita en origami à facettes (2026-12-18) : clairière verte, vigne (Vendange), étal du marché (Marché).
    Dépend de lib.js, persos.js, persos2.js, troupe.js, troupe2.js, scene.js, scene2.js (tri, blob, oLeaf, oStrip, hill, cloud, bird, star, poplar, rng, mix, P, f1, ell, vulpitaFlamme). */
 function grapes(x, y, k, c, seed, leaf = '#4f8a3c') {
   const r = rng(seed); let s = oStrip('#6a4a34', [[x, y - 2 * k], [x + .6 * k, y - 4.4 * k]], .35 * k) + oLeaf(leaf, [x, y - 2.6 * k], [x + 4.6 * k, y - 4.8 * k], 1.8 * k);
@@ -43,7 +43,7 @@ function stall(x, y) {
   return s;
 }
 function den(x, y) {
-  // terrier de Vulpița sous les racines : petite porte ronde verte
+  // terrier de Vulpita sous les racines : petite porte ronde verte
   let s = blob('#6a5a3c', [[x - 16, y], [x - 12, y - 10], [x - 4, y - 15], [x + 6, y - 14], [x + 14, y - 8], [x + 18, y]], [x, y - 8], 5, 71, .5);
   s += blob('#2f3a2a', ell(x + 1, y - 4.6, 6.4, 5.6, 0, 10, .2), [x + 1, y - 5], 1, 72, .5);
   s += blob('#3f8a4e', ell(x + 1, y - 4.2, 5.2, 4.6, 0, 10, .2), [x, y - 5], 2.5, 73, .5);
@@ -165,7 +165,7 @@ function vulpScene(moment = 'jour', cl = null) {
   s += `<g ${FILT}>${fg}</g>`;
   // grains qui tombent de la vigne vers le panier (Vendange)
   if (!cl) s += [[130, 128, 0], [136, 125, -1.6], [126, 131, -3.1]].map(([x, y, d]) => `<g class="vdrop" style="animation-delay:${d}s">${blob('#7a4a7e', ell(x, y, 1.3, 1.3, 0, 6, .2), [x - .4, y - .4], 1.2, 90, .5)}</g>`).join('');
-  // Vulpița sur un billot devant son terrier
+  // Vulpita sur un billot devant son terrier
   s += `<g ${FILT}>${blob('#9a6a45', ell(84, 162, 10, 3, 0, 9, .2), [84, 161], 2, 91, .5)}${blob('#8a5a38', [[74, 162], [94, 162], [94, 170], [74, 170]], [84, 165], 2, 92, .5)}<ellipse cx="84" cy="162" rx="6.5" ry="1.9" fill="#d8b88a"/></g>`;
   const fox = vulpitaFlamme('content').replace('<svg ', `<svg x="54" y="96" width="66" height="70" `);
   const zz = (x, y, k = 1) => [['z', 0, 0, 5], ['z', 7, -9, 6.5], ['Z', 15, -19, 8]].map(([t, dx, dy, fs], i) => `<text class="vzz" style="animation-delay:${i * .6}s" x="${x + dx * k}" y="${y + dy * k}" font-family="Plus Jakarta Sans,Arial" font-weight="800" font-size="${fs * k * 1.7}" fill="#fffdf8" stroke="#2f4a5a" stroke-width=".9" paint-order="stroke">${t}</text>`).join('');

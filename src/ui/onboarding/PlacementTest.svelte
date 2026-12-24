@@ -12,6 +12,7 @@
   import type { LangCode } from '../../engine/langs'
   import { nextQuestion, placementProgress, scorePlacement, shuffledChoices, type Level, type Outcome, type PlacementOptions, type PlacementResult, type PlacementTest, type Raison } from '../../engine/placement'
   import vulpita from '../../assets/minijeu/vulpita-contente.webp'
+  import VulpitaAccueil from './scenes/VulpitaAccueil.svelte'
   import { speakTarget, voicesOfLang } from '../speech'
   import { db } from '../../db/db'
   import { patchProfile } from '../../db/onboarding'
@@ -21,6 +22,8 @@
   let { onDone, startLevel = 'B1', raisons = [], reprise, lang = 'ro' }: { onDone: (r: PlacementResult | null) => void; startLevel?: Level; raisons?: Raison[]; reprise?: Record<string, Outcome>; lang?: LangCode } = $props()
   /** Écran d'entrée du test (planche parcours4, écran 8). */
   let entre = $state(false)
+  /** « C'est parti » touché avant que le test soit prêt : il commence dès que possible. */
+  let attendu = $state(false)
 
   // Test de la langue apprise (la langue choisie au premier lancement n'est pas encore appliquée à l'appli).
   const full: PlacementTest = placementOf(lang)
@@ -40,12 +43,12 @@
   let longChoices = $derived(choices.some((c) => c.length > 22))
 
   async function preparer() {
+    // Avant toute attente : quitter tout de suite ne perd pas un test en pause. Toutes les réponses gardées comptent, même si la voix a disparu depuis.
+    if (reprise) answers = { ...reprise }
     if (full.blocks.some((bl) => bl.audio)) {
       const s = await db.settings.get('me')
       audio = s?.voiceCheck !== 'absente' && (await voicesOfLang(lang)).length > 0
     } else audio = true
-    // Toutes les réponses gardées comptent, même si la voix a disparu depuis.
-    if (reprise) answers = { ...reprise }
     current = nextQuestion(full, answers, options())
     // Reprise d'un test en pause : on retombe directement sur la question suivante.
     if (Object.keys(answers).length) {
@@ -53,8 +56,17 @@
       ecouter()
     }
     if (!current) finish()
+    else if (attendu) commencer()
   }
-  onMount(() => void preparer())
+  onMount(() => {
+    preparer().catch((err: unknown) => {
+      // Voix ou réglages illisibles : le test continue sans l'écoute.
+      console.error('Test de niveau : préparation incomplète', err)
+      audio = false
+      current = nextQuestion(full, answers, options())
+      if (attendu) commencer()
+    })
+  })
 
   /** Découpe `**mot**` pour mettre le mot ciblé en valeur. */
   function parts(s: string) {
@@ -66,6 +78,10 @@
   }
 
   function commencer() {
+    if (!current) {
+      attendu = true
+      return
+    }
     entre = true
     ecouter()
   }
@@ -123,10 +139,10 @@
   </div>
   {#if !entre}
     <div class="entree">
-      <img src={vulpita} alt="" width="170" />
+      {#if !reprise}<VulpitaAccueil />{/if}
       <h1>{t('placementTest.entree')}</h1>
     </div>
-    <div class="ob-cta"><button class="btn block" disabled={!current} onclick={commencer}>{t('placementTest.cEstParti')}</button></div>
+    <div class="ob-cta"><button class="btn block" aria-busy={attendu} onclick={commencer}>{t('placementTest.cEstParti')}</button></div>
   {:else if current}
     {@const { block, question } = current}
     <div class="meta"><span class="ob-kicker">{t('placementTest.bloc', { titre: tx(block.title) })}</span></div>
@@ -179,6 +195,6 @@
   .choices button.sel { border-color: var(--text); }
   .btn:disabled { opacity: .45; cursor: default; }
   .entree { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 12px; padding: 0 8px; }
-  .entree h1 { margin: 0; font-size: 22px; font-weight: 800; line-height: 1.25; }
+  .entree h1 { margin: 0; font-size: 22px; font-weight: 800; line-height: 1.25; text-wrap: balance; }
   .transition-txt { text-align: center; font-size: 14px; line-height: 1.45; padding: 0 8px; }
 </style>

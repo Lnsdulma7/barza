@@ -12,7 +12,7 @@ export type SfxEvent =
   | 'fin'
   // Musique d'ouverture, calée sur l'animation « Le pli » (ui/splash/Ouverture.svelte).
   | 'ouverture'
-  // v0.16.3 (retours vivants) : bonne réponse en série « Excellent » (plus long), paire trouvée, cri de Vulpița.
+  // v0.16.3 (retours vivants) : bonne réponse en série « Excellent » (plus long), paire trouvée, cri de Vulpita.
   | 'excellent' | 'paire' | 'vulpita'
   // v0.27 : Barza surgit en plein écran aux trois quarts d'une session (« Claque et élan », choisi par Léo le 2026-12-16).
   | 'encouragement'
@@ -82,7 +82,7 @@ export const MOTIFS: Record<SfxEvent, Motif> = {
   excellent: { notes: [[76, 0, 0.45], [81, 0.08, 0.52], [85, 0.16, 0.6], [88, 0.26, 0.72, 1.8]], bells: [[100, 0.26, 0.4, 1.6]] },
   // Paire trouvée : un seul petit pincement, discret, avant la voix roumaine.
   paire: { notes: [[84, 0, 0.32, 0.6]] },
-  // Vulpița : petit glapissement joueur (clochettes qui sautillent), joué quand elle bondit.
+  // Vulpita : petit glapissement joueur (clochettes qui sautillent), joué quand elle bondit.
   vulpita: { notes: [[69, 0, 0.35], [76, 0.27, 0.4]], bells: [[88, 0, 0.5, 0.5], [93, 0.09, 0.55, 0.5], [91, 0.18, 0.5, 0.5], [96, 0.27, 0.6, 1.2]] },
   // « Claque et élan » (S1, choisi par Léo le 2026-12-16) : deux petites rafales de claquements de bec, puis quatre notes de bois
   // qui montent et restent en suspens (« à suivre »), avec une clochette tenue. Aucun son existant ne lui ressemble.
