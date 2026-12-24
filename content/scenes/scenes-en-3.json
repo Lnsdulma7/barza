@@ -1,0 +1,619 @@
+{
+  "version": "1.0.0",
+  "pack": "core.en.b1",
+  "note": "Scènes de la session du jour en anglais (B1) : 5 éléments par scène, entre crochets ; refs dans l'ordre des crochets. Texte appris sous `text`.",
+  "scenes": [
+    {
+      "id": "scene.en.doctor",
+      "title": "At the doctor",
+      "where": {
+        "fr": "Dans un cabinet médical, à Londres"
+      },
+      "words": [
+        "voc.en.sante.doctor",
+        "voc.en.sante.symptom",
+        "voc.en.sante.fever",
+        "voc.en.sante.prescription",
+        "voc.en.sante.pharmacy"
+      ],
+      "lines": [
+        {
+          "who": "rosie",
+          "text": "Good morning, [doctor]. I feel terrible.",
+          "fr": "Bonjour, docteur. Je me sens très mal.",
+          "refs": [
+            "voc.en.sante.doctor"
+          ]
+        },
+        {
+          "who": "hamish",
+          "text": "What are your [symptom]s? Do you have a [fever]?",
+          "fr": "Quels sont vos symptômes ? Avez-vous de la fièvre ?",
+          "refs": [
+            "voc.en.sante.symptom",
+            "voc.en.sante.fever"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "rosie",
+          "text": "Yes, since yesterday. And my throat hurts.",
+          "fr": "Oui, depuis hier. Et j'ai mal à la gorge.",
+          "refs": [],
+          "mood": "pensif"
+        },
+        {
+          "who": "hamish",
+          "text": "I will write you a [prescription]. Take it to the [pharmacy] today.",
+          "fr": "Je vais vous faire une ordonnance. Allez à la pharmacie aujourd'hui.",
+          "refs": [
+            "voc.en.sante.prescription",
+            "voc.en.sante.pharmacy"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.en.clinic",
+      "title": "Making an appointment",
+      "where": {
+        "fr": "À la réception d'une clinique"
+      },
+      "words": [
+        "voc.en.sante.appointment",
+        "voc.en.sante.insurance",
+        "voc.en.sante.headache",
+        "voc.en.sante.rest",
+        "voc.en.sante.recover"
+      ],
+      "lines": [
+        {
+          "who": "olly",
+          "text": "I need an [appointment], please. I have a bad [headache].",
+          "fr": "Il me faut un rendez-vous, s'il vous plaît. J'ai un gros mal de tête.",
+          "refs": [
+            "voc.en.sante.appointment",
+            "voc.en.sante.headache"
+          ]
+        },
+        {
+          "who": "morwenna",
+          "text": "Do you have [insurance]?",
+          "fr": "Avez-vous une assurance ?",
+          "refs": [
+            "voc.en.sante.insurance"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "olly",
+          "text": "Yes, here is my card.",
+          "fr": "Oui, voici ma carte.",
+          "refs": []
+        },
+        {
+          "who": "morwenna",
+          "text": "The doctor will see you tomorrow. Get some [rest] and you will [recover] soon.",
+          "fr": "Le médecin vous verra demain. Reposez-vous et vous irez vite mieux.",
+          "refs": [
+            "voc.en.sante.rest",
+            "voc.en.sante.recover"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.en.debate",
+      "title": "A friendly debate",
+      "where": {
+        "fr": "Dans un café de Sherwood"
+      },
+      "words": [
+        "voc.en.opinions.opinion",
+        "voc.en.opinions.agree",
+        "voc.en.opinions.disagree",
+        "voc.en.opinions.suggest",
+        "voc.en.opinions.reason"
+      ],
+      "lines": [
+        {
+          "who": "dev",
+          "text": "In my [opinion], cities need fewer cars.",
+          "fr": "À mon avis, les villes ont besoin de moins de voitures.",
+          "refs": [
+            "voc.en.opinions.opinion"
+          ]
+        },
+        {
+          "who": "hamish",
+          "text": "I [disagree]. People need cars for work.",
+          "fr": "Je ne suis pas d'accord. Les gens ont besoin de voitures pour travailler.",
+          "refs": [
+            "voc.en.opinions.disagree"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "dev",
+          "text": "Fair enough, but give me one good [reason].",
+          "fr": "Pas faux, mais donne-moi une bonne raison.",
+          "refs": [
+            "voc.en.opinions.reason"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "hamish",
+          "text": "OK, let me [suggest] a compromise. Fewer cars, more buses.",
+          "fr": "D'accord, laisse-moi suggérer un compromis. Moins de voitures, plus de bus.",
+          "refs": [
+            "voc.en.opinions.suggest"
+          ]
+        },
+        {
+          "who": "dev",
+          "text": "Now I [agree] with you.",
+          "fr": "Là, je suis d'accord avec toi.",
+          "refs": [
+            "voc.en.opinions.agree"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.en.choices",
+      "title": "Hard choices",
+      "where": {
+        "fr": "Chez Rosie"
+      },
+      "words": [
+        "voc.en.opinions.prefer",
+        "voc.en.opinions.decide",
+        "voc.en.opinions.advantage",
+        "voc.en.opinions.disadvantage",
+        "voc.en.opinions.solution"
+      ],
+      "lines": [
+        {
+          "who": "rosie",
+          "text": "I can't [decide]. A small apartment or a big house?",
+          "fr": "Je n'arrive pas à décider. Un petit appartement ou une grande maison ?",
+          "refs": [
+            "voc.en.opinions.decide"
+          ]
+        },
+        {
+          "who": "olly",
+          "text": "What is the main [advantage] of the house?",
+          "fr": "Quel est le principal avantage de la maison ?",
+          "refs": [
+            "voc.en.opinions.advantage"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "rosie",
+          "text": "It has a garden. The [disadvantage] is the price.",
+          "fr": "Elle a un jardin. L'inconvénient, c'est le prix.",
+          "refs": [
+            "voc.en.opinions.disadvantage"
+          ]
+        },
+        {
+          "who": "olly",
+          "text": "I [prefer] the apartment. And I have a [solution]: rent first, buy later.",
+          "fr": "Je préfère l'appartement. Et j'ai une solution : louer d'abord, acheter plus tard.",
+          "refs": [
+            "voc.en.opinions.prefer",
+            "voc.en.opinions.solution"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.en.news",
+      "title": "Reading the news",
+      "where": {
+        "fr": "Dans le métro de Londres"
+      },
+      "words": [
+        "voc.en.medias.news",
+        "voc.en.medias.headline",
+        "voc.en.medias.article",
+        "voc.en.medias.website",
+        "voc.en.medias.reliable"
+      ],
+      "lines": [
+        {
+          "who": "olly",
+          "text": "Did you see the [news] today?",
+          "fr": "Tu as vu les infos aujourd'hui ?",
+          "refs": [
+            "voc.en.medias.news"
+          ]
+        },
+        {
+          "who": "dev",
+          "text": "Only a [headline]. It was about a storm.",
+          "fr": "Seulement un gros titre. Ça parlait d'une tempête.",
+          "refs": [
+            "voc.en.medias.headline"
+          ]
+        },
+        {
+          "who": "olly",
+          "text": "There is a long [article] on this [website].",
+          "fr": "Il y a un long article sur ce site.",
+          "refs": [
+            "voc.en.medias.article",
+            "voc.en.medias.website"
+          ]
+        },
+        {
+          "who": "dev",
+          "text": "Is it a [reliable] source? I don't trust every site.",
+          "fr": "C'est une source fiable ? Je ne fais pas confiance à tous les sites.",
+          "refs": [
+            "voc.en.medias.reliable"
+          ],
+          "mood": "pensif"
+        }
+      ]
+    },
+    {
+      "id": "scene.en.phone",
+      "title": "A dead phone",
+      "where": {
+        "fr": "Chez Nan Peggy"
+      },
+      "words": [
+        "voc.en.medias.battery",
+        "voc.en.medias.charger",
+        "voc.en.medias.password",
+        "voc.en.medias.download",
+        "voc.en.medias.update"
+      ],
+      "lines": [
+        {
+          "who": "peggy",
+          "text": "My phone is dead. The [battery] is empty again.",
+          "fr": "Mon téléphone est éteint. La batterie est encore vide.",
+          "refs": [
+            "voc.en.medias.battery"
+          ]
+        },
+        {
+          "who": "olly",
+          "text": "Here is my [charger], Nan.",
+          "fr": "Voici mon chargeur, mamie.",
+          "refs": [
+            "voc.en.medias.charger"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "peggy",
+          "text": "Now I have forgotten my [password]!",
+          "fr": "Maintenant j'ai oublié mon mot de passe !",
+          "refs": [
+            "voc.en.medias.password"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "olly",
+          "text": "I will help. Let's [update] the old app and [download] the new version.",
+          "fr": "Je vais t'aider. Mettons à jour l'ancienne appli et téléchargeons la nouvelle version.",
+          "refs": [
+            "voc.en.medias.update",
+            "voc.en.medias.download"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.en.green",
+      "title": "A greener town",
+      "where": {
+        "fr": "À la mairie de Windsor"
+      },
+      "words": [
+        "voc.en.environnement.recycle",
+        "voc.en.environnement.plastic",
+        "voc.en.environnement.energy",
+        "voc.en.environnement.protect",
+        "voc.en.environnement.planet"
+      ],
+      "lines": [
+        {
+          "who": "rosie",
+          "text": "We must [protect] our [planet].",
+          "fr": "Nous devons protéger notre planète.",
+          "refs": [
+            "voc.en.environnement.protect",
+            "voc.en.environnement.planet"
+          ]
+        },
+        {
+          "who": "hamish",
+          "text": "Let's start small. We can [recycle] more [plastic].",
+          "fr": "Commençons petit. Nous pouvons recycler plus de plastique.",
+          "refs": [
+            "voc.en.environnement.recycle",
+            "voc.en.environnement.plastic"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "rosie",
+          "text": "And save [energy] at home.",
+          "fr": "Et économiser de l'énergie à la maison.",
+          "refs": [
+            "voc.en.environnement.energy"
+          ]
+        },
+        {
+          "who": "hamish",
+          "text": "Good idea. I will turn off the lights.",
+          "fr": "Bonne idée. J'éteindrai les lumières.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.en.trip",
+      "title": "Planning a trip",
+      "where": {
+        "fr": "À l'agence de voyages"
+      },
+      "words": [
+        "voc.en.voyage2.visa",
+        "voc.en.voyage2.departure",
+        "voc.en.voyage2.arrival",
+        "voc.en.voyage2.hostel",
+        "voc.en.voyage2.sightseeing"
+      ],
+      "lines": [
+        {
+          "who": "dev",
+          "text": "I need a [visa] for this trip.",
+          "fr": "Il me faut un visa pour ce voyage.",
+          "refs": [
+            "voc.en.voyage2.visa"
+          ]
+        },
+        {
+          "who": "morwenna",
+          "text": "Your [departure] is on Monday. Your [arrival] is Tuesday morning.",
+          "fr": "Votre départ est lundi. Votre arrivée est mardi matin.",
+          "refs": [
+            "voc.en.voyage2.departure",
+            "voc.en.voyage2.arrival"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "dev",
+          "text": "Great. Is there a cheap [hostel] near the center?",
+          "fr": "Super. Y a-t-il une auberge de jeunesse bon marché près du centre ?",
+          "refs": [
+            "voc.en.voyage2.hostel"
+          ]
+        },
+        {
+          "who": "morwenna",
+          "text": "Yes. And you can do some [sightseeing] on foot.",
+          "fr": "Oui. Et vous pouvez faire un peu de tourisme à pied.",
+          "refs": [
+            "voc.en.voyage2.sightseeing"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.en.career",
+      "title": "A new career",
+      "where": {
+        "fr": "Dans un bureau, à Windsor"
+      },
+      "words": [
+        "voc.en.travail2.career",
+        "voc.en.travail2.employer",
+        "voc.en.travail2.skill",
+        "voc.en.travail2.training",
+        "voc.en.travail2.improve"
+      ],
+      "lines": [
+        {
+          "who": "dev",
+          "text": "I want to change my [career].",
+          "fr": "Je veux changer de carrière.",
+          "refs": [
+            "voc.en.travail2.career"
+          ]
+        },
+        {
+          "who": "hamish",
+          "text": "What [skills] do you have?",
+          "fr": "Quelles compétences avez-vous ?",
+          "refs": [
+            "voc.en.travail2.skill"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "dev",
+          "text": "I know computers well. I want to [improve] my English too.",
+          "fr": "Je connais bien l'informatique. Je veux aussi améliorer mon anglais.",
+          "refs": [
+            "voc.en.travail2.improve"
+          ]
+        },
+        {
+          "who": "hamish",
+          "text": "Your future [employer] can pay for the [training].",
+          "fr": "Votre futur employeur peut payer la formation.",
+          "refs": [
+            "voc.en.travail2.employer",
+            "voc.en.travail2.training"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.en.friends",
+      "title": "Making up",
+      "where": {
+        "fr": "Dans le jardin de Rosie"
+      },
+      "words": [
+        "voc.en.relations.friendship",
+        "voc.en.relations.apologize",
+        "voc.en.relations.forgive",
+        "voc.en.relations.wedding",
+        "voc.en.relations.engaged"
+      ],
+      "lines": [
+        {
+          "who": "olly",
+          "text": "Rosie, I want to [apologize]. I was rude yesterday.",
+          "fr": "Rosie, je veux m'excuser. J'ai été impoli hier.",
+          "refs": [
+            "voc.en.relations.apologize"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "rosie",
+          "text": "I [forgive] you. Our [friendship] is more important.",
+          "fr": "Je te pardonne. Notre amitié est plus importante.",
+          "refs": [
+            "voc.en.relations.forgive",
+            "voc.en.relations.friendship"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "olly",
+          "text": "Thank you. By the way, are you [engaged] now?",
+          "fr": "Merci. Au fait, tu es fiancée maintenant ?",
+          "refs": [
+            "voc.en.relations.engaged"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "rosie",
+          "text": "Yes! Come to our [wedding] in June.",
+          "fr": "Oui ! Viens à notre mariage en juin.",
+          "refs": [
+            "voc.en.relations.wedding"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.en.money",
+      "title": "Money talk",
+      "where": {
+        "fr": "Dans une banque, à Londres"
+      },
+      "words": [
+        "voc.en.argent.budget",
+        "voc.en.argent.afford",
+        "voc.en.argent.borrow",
+        "voc.en.argent.debt",
+        "voc.en.argent.refund"
+      ],
+      "lines": [
+        {
+          "who": "dev",
+          "text": "I need a better [budget]. I can't [afford] this rent.",
+          "fr": "Il me faut un meilleur budget. Je n'ai pas les moyens de payer ce loyer.",
+          "refs": [
+            "voc.en.argent.budget",
+            "voc.en.argent.afford"
+          ]
+        },
+        {
+          "who": "rosie",
+          "text": "Don't [borrow] more money. You already have [debt].",
+          "fr": "N'emprunte pas plus d'argent. Tu as déjà une dette.",
+          "refs": [
+            "voc.en.argent.borrow",
+            "voc.en.argent.debt"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "dev",
+          "text": "True. I will ask for a [refund] for the course I can't attend.",
+          "fr": "C'est vrai. Je vais demander un remboursement pour le cours auquel je ne peux pas assister.",
+          "refs": [
+            "voc.en.argent.refund"
+          ],
+          "mood": "pensif"
+        }
+      ]
+    },
+    {
+      "id": "scene.en.story",
+      "title": "An unusual night",
+      "where": {
+        "fr": "Autour du feu, à Sherwood"
+      },
+      "words": [
+        "voc.en.recits.suddenly",
+        "voc.en.recits.finally",
+        "voc.en.recits.realize",
+        "voc.en.recits.discover",
+        "voc.en.recits.adventure"
+      ],
+      "lines": [
+        {
+          "who": "hamish",
+          "text": "Last summer I had a real [adventure].",
+          "fr": "L'été dernier, j'ai vécu une vraie aventure.",
+          "refs": [
+            "voc.en.recits.adventure"
+          ]
+        },
+        {
+          "who": "dev",
+          "text": "What happened?",
+          "fr": "Qu'est-ce qui s'est passé ?",
+          "refs": [],
+          "mood": "surpris"
+        },
+        {
+          "who": "hamish",
+          "text": "I did not [realize] how late it was. [Suddenly], the lights went out.",
+          "fr": "Je ne me suis pas rendu compte de l'heure tardive. Soudain, les lumières se sont éteintes.",
+          "refs": [
+            "voc.en.recits.suddenly",
+            "voc.en.recits.realize"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "hamish",
+          "text": "[Finally], I [discovered] an old door in the dark.",
+          "fr": "Finalement, j'ai découvert une vieille porte dans le noir.",
+          "refs": [
+            "voc.en.recits.finally",
+            "voc.en.recits.discover"
+          ],
+          "mood": "content"
+        }
+      ]
+    }
+  ]
+}
