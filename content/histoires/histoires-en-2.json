@@ -1,0 +1,536 @@
+{
+  "version": "1.0.0",
+  "note": "Histoires graduées anglaises B1 (4 histoires). Texte appris sous `text` (lu comme `ro`). Mots touchables entre crochets ; questions : la 1re option est la bonne.",
+  "stories": [
+    {
+      "id": "hist.b1.en-doctor",
+      "level": "B1",
+      "title": "A bad cold",
+      "titleFr": "Un mauvais rhume",
+      "where": {
+        "fr": "Londres"
+      },
+      "ally": "rosie",
+      "tags": [
+        "theme:sante"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Un matin difficile"
+          },
+          "text": "Rosie wakes up with a terrible [headache] and a [fever]. She feels too weak to go to work, so she calls the clinic.",
+          "fr": "Rosie se réveille avec un terrible mal de tête et de la fièvre. Elle se sent trop faible pour aller travailler, alors elle appelle la clinique."
+        },
+        {
+          "who": "rosie",
+          "text": "Hello, I would like an [appointment] today, please. I think I am very sick.",
+          "fr": "Bonjour, je voudrais un rendez-vous aujourd'hui, s'il vous plaît. Je crois que je suis très malade.",
+          "mood": "pensif"
+        },
+        {
+          "title": {
+            "fr": "Chez le médecin"
+          },
+          "text": "In the afternoon, the [doctor] examines her. He says it is only the flu, but Rosie must stay in bed.",
+          "fr": "Dans l'après-midi, le médecin l'examine. Il dit que c'est seulement la grippe, mais Rosie doit rester au lit."
+        },
+        {
+          "who": "rosie",
+          "text": "Do I need any medicine, doctor?",
+          "fr": "Ai-je besoin de médicaments, docteur ?",
+          "mood": "parle"
+        },
+        {
+          "title": {
+            "fr": "À la pharmacie"
+          },
+          "text": "He writes a [prescription]. Rosie takes it to the [pharmacy] on the corner and buys two boxes of pills.",
+          "fr": "Il écrit une ordonnance. Rosie l'apporte à la pharmacie du coin et achète deux boîtes de comprimés."
+        },
+        {
+          "title": {
+            "fr": "Quelques jours après"
+          },
+          "text": "She takes the pills and gets a lot of [rest]. After a week, she starts to [recover] and is ready to work again.",
+          "fr": "Elle prend les comprimés et se repose beaucoup. Au bout d'une semaine, elle commence à se rétablir et est prête à retravailler."
+        }
+      ],
+      "words": {
+        "appointment": {
+          "fr": "rendez-vous",
+          "ref": "voc.en.administration.appointment"
+        },
+        "doctor": {
+          "fr": "médecin",
+          "ref": "voc.en.sante.doctor"
+        },
+        "fever": {
+          "fr": "fièvre",
+          "ref": "voc.en.sante.fever"
+        },
+        "headache": {
+          "fr": "mal de tête",
+          "ref": "voc.en.sante.headache"
+        },
+        "pharmacy": {
+          "fr": "pharmacie",
+          "ref": "voc.en.lieux.pharmacy"
+        },
+        "prescription": {
+          "fr": "ordonnance",
+          "ref": "voc.en.sante.prescription"
+        },
+        "recover": {
+          "fr": "se rétablir",
+          "ref": "voc.en.sante.recover"
+        },
+        "rest": {
+          "fr": "repos, se reposer",
+          "ref": "voc.en.sante.rest"
+        }
+      },
+      "questions": [
+        {
+          "q": "Why does Rosie call the clinic?",
+          "fr": "Pourquoi Rosie appelle-t-elle la clinique ?",
+          "options": [
+            "She wants an appointment today.",
+            "She wants to cancel a visit.",
+            "She needs a new job.",
+            "She lost her prescription."
+          ],
+          "proof": "I would like an appointment today, please."
+        },
+        {
+          "q": "What does the doctor say?",
+          "fr": "Que dit le médecin ?",
+          "options": [
+            "It is only the flu.",
+            "It is a broken leg.",
+            "It is a stomach problem.",
+            "It is an allergy."
+          ],
+          "proof": "He says it is only the flu"
+        },
+        {
+          "q": "Where does Rosie take the prescription?",
+          "fr": "Où Rosie apporte-t-elle l'ordonnance ?",
+          "options": [
+            "To the pharmacy on the corner.",
+            "To the hospital.",
+            "To her office.",
+            "To a supermarket."
+          ],
+          "proof": "Rosie takes it to the pharmacy on the corner"
+        },
+        {
+          "q": "What happens after a week?",
+          "fr": "Que se passe-t-il au bout d'une semaine ?",
+          "options": [
+            "She starts to recover.",
+            "She goes to the hospital.",
+            "She loses her job.",
+            "She feels worse."
+          ],
+          "proof": "After a week, she starts to recover"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    },
+    {
+      "id": "hist.b1.en-debate",
+      "level": "B1",
+      "title": "Cars or buses?",
+      "titleFr": "Voitures ou bus ?",
+      "where": {
+        "fr": "Sherwood"
+      },
+      "ally": "dev",
+      "tags": [
+        "theme:opinions"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Un débat animé"
+          },
+          "text": "In a café in Sherwood, Dev and Hamish are talking about their town. Dev gives his [opinion]: there are too many cars in the center.",
+          "fr": "Dans un café de Sherwood, Dev et Hamish parlent de leur ville. Dev donne son avis : il y a trop de voitures dans le centre."
+        },
+        {
+          "who": "hamish",
+          "text": "I don't agree. Many people need their cars to get to work.",
+          "fr": "Je ne suis pas d'accord. Beaucoup de gens ont besoin de leur voiture pour aller travailler.",
+          "mood": "surpris"
+        },
+        {
+          "who": "dev",
+          "text": "That is a fair point, but there is a big [disadvantage]: the air is dirty and the streets are noisy.",
+          "fr": "C'est un argument juste, mais il y a un gros inconvénient : l'air est sale et les rues sont bruyantes.",
+          "mood": "parle"
+        },
+        {
+          "title": {
+            "fr": "Chercher un compromis"
+          },
+          "text": "Hamish thinks for a moment. He cannot [decide] who is right, but he has an idea.",
+          "fr": "Hamish réfléchit un moment. Il ne peut pas décider qui a raison, mais il a une idée."
+        },
+        {
+          "who": "hamish",
+          "text": "I [suggest] a simple [solution]: free buses on market days.",
+          "fr": "Je suggère une solution simple : des bus gratuits les jours de marché.",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "Un accord"
+          },
+          "text": "Dev smiles. He still [prefer]s the bike, but he agrees that the plan has a clear [advantage]: it costs little and helps everyone.",
+          "fr": "Dev sourit. Il préfère toujours le vélo, mais il admet que le plan a un net avantage : il coûte peu et aide tout le monde."
+        }
+      ],
+      "words": {
+        "advantage": {
+          "fr": "avantage",
+          "ref": "voc.en.opinions.advantage"
+        },
+        "decide": {
+          "fr": "décider",
+          "ref": "voc.en.opinions.decide"
+        },
+        "disadvantage": {
+          "fr": "inconvénient",
+          "ref": "voc.en.opinions.disadvantage"
+        },
+        "opinion": {
+          "fr": "opinion, avis",
+          "ref": "voc.en.opinions.opinion"
+        },
+        "prefer": {
+          "fr": "préférer",
+          "ref": "voc.en.opinions.prefer"
+        },
+        "solution": {
+          "fr": "solution",
+          "ref": "voc.en.opinions.solution"
+        },
+        "suggest": {
+          "fr": "suggérer",
+          "ref": "voc.en.opinions.suggest"
+        }
+      },
+      "questions": [
+        {
+          "q": "What is Dev's opinion?",
+          "fr": "Quelle est l'opinion de Dev ?",
+          "options": [
+            "There are too many cars in the center.",
+            "There are too few buses.",
+            "The town is too small.",
+            "Bikes are dangerous."
+          ],
+          "proof": "there are too many cars in the center"
+        },
+        {
+          "q": "Why does Hamish disagree?",
+          "fr": "Pourquoi Hamish n'est-il pas d'accord ?",
+          "options": [
+            "Many people need cars for work.",
+            "He hates buses.",
+            "He lives far from the town.",
+            "He has no bike."
+          ],
+          "proof": "Many people need their cars to get to work."
+        },
+        {
+          "q": "What does Hamish suggest?",
+          "fr": "Que suggère Hamish ?",
+          "options": [
+            "Free buses on market days.",
+            "No cars at all.",
+            "A new parking lot.",
+            "Higher taxes."
+          ],
+          "proof": "free buses on market days"
+        },
+        {
+          "q": "What does Dev prefer?",
+          "fr": "Que préfère Dev ?",
+          "options": [
+            "The bike.",
+            "The bus.",
+            "The car.",
+            "The train."
+          ],
+          "proof": "He still prefers the bike"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    },
+    {
+      "id": "hist.b1.en-green",
+      "level": "B1",
+      "title": "A greener town",
+      "titleFr": "Une ville plus verte",
+      "where": {
+        "fr": "Windsor"
+      },
+      "ally": "rosie",
+      "tags": [
+        "theme:environnement"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Une idée pour la ville"
+          },
+          "text": "Rosie reads an [article] about the [planet] and pollution. She is worried, so she decides to talk to her neighbors.",
+          "fr": "Rosie lit un article sur la planète et la pollution. Elle est inquiète, alors elle décide d'en parler à ses voisins."
+        },
+        {
+          "who": "rosie",
+          "text": "We throw away too much [plastic]. We should [recycle] more.",
+          "fr": "Nous jetons trop de plastique. Nous devrions recycler davantage.",
+          "mood": "parle"
+        },
+        {
+          "who": "olly",
+          "text": "I agree, but who will organize it?",
+          "fr": "Je suis d'accord, mais qui va organiser ça ?",
+          "mood": "pensif"
+        },
+        {
+          "title": {
+            "fr": "Premier pas"
+          },
+          "text": "Rosie puts big boxes in front of the building. One is for glass, one for paper, and one for [plastic] bottles.",
+          "fr": "Rosie place de grandes boîtes devant l'immeuble. Une pour le verre, une pour le papier et une pour les bouteilles en plastique."
+        },
+        {
+          "title": {
+            "fr": "Des habitudes qui changent"
+          },
+          "text": "After a month, the street is cleaner. People also use less [energy], because they turn off the lights and the heat.",
+          "fr": "Après un mois, la rue est plus propre. Les gens utilisent aussi moins d'énergie, car ils éteignent les lumières et le chauffage."
+        },
+        {
+          "who": "olly",
+          "text": "It was a small idea, but it really helps to [protect] nature.",
+          "fr": "C'était une petite idée, mais elle aide à protéger la nature.",
+          "mood": "content"
+        }
+      ],
+      "words": {
+        "article": {
+          "fr": "article",
+          "ref": "voc.en.medias.article"
+        },
+        "energy": {
+          "fr": "énergie",
+          "ref": "voc.en.environnement.energy"
+        },
+        "planet": {
+          "fr": "planète",
+          "ref": "voc.en.environnement.planet"
+        },
+        "plastic": {
+          "fr": "plastique",
+          "ref": "voc.en.environnement.plastic"
+        },
+        "protect": {
+          "fr": "protéger",
+          "ref": "voc.en.environnement.protect"
+        },
+        "recycle": {
+          "fr": "recycler",
+          "ref": "voc.en.environnement.recycle"
+        }
+      },
+      "questions": [
+        {
+          "q": "What worries Rosie?",
+          "fr": "Qu'est-ce qui inquiète Rosie ?",
+          "options": [
+            "Pollution and the planet.",
+            "Her job.",
+            "Her health.",
+            "The price of food."
+          ],
+          "proof": "Rosie reads an article about the planet and pollution."
+        },
+        {
+          "q": "What does she say people should do?",
+          "fr": "Que dit-elle que les gens devraient faire ?",
+          "options": [
+            "Recycle more.",
+            "Drive more.",
+            "Buy more plastic.",
+            "Move to another town."
+          ],
+          "proof": "We should recycle more."
+        },
+        {
+          "q": "What do the boxes collect?",
+          "fr": "Que collectent les boîtes ?",
+          "options": [
+            "Glass, paper and plastic bottles.",
+            "Food and clothes.",
+            "Batteries and phones.",
+            "Old furniture."
+          ],
+          "proof": "One is for glass, one for paper"
+        },
+        {
+          "q": "What changes after a month?",
+          "fr": "Qu'est-ce qui change au bout d'un mois ?",
+          "options": [
+            "The street is cleaner.",
+            "The street is noisier.",
+            "The street is closed.",
+            "Nothing changes."
+          ],
+          "proof": "After a month, the street is cleaner."
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    },
+    {
+      "id": "hist.b1.en-adventure",
+      "level": "B1",
+      "title": "The night in the woods",
+      "titleFr": "La nuit dans les bois",
+      "where": {
+        "fr": "Sherwood"
+      },
+      "ally": "hamish",
+      "tags": [
+        "theme:recits"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Une promenade"
+          },
+          "text": "Last summer, Hamish went for a walk in Sherwood Forest. He did not [realize] how late it was, and the sun was already low.",
+          "fr": "L'été dernier, Hamish est parti se promener dans la forêt de Sherwood. Il ne s'est pas rendu compte de l'heure tardive, et le soleil était déjà bas."
+        },
+        {
+          "title": {
+            "fr": "Perdu"
+          },
+          "text": "[Suddenly], the path disappeared. Hamish walked in circles for an hour. He was tired and a little afraid.",
+          "fr": "Soudain, le chemin a disparu. Hamish a marché en rond pendant une heure. Il était fatigué et un peu effrayé."
+        },
+        {
+          "who": "hamish",
+          "text": "Hello! Is anybody there?",
+          "fr": "Bonjour ! Il y a quelqu'un ?",
+          "mood": "surpris"
+        },
+        {
+          "title": {
+            "fr": "Une vieille cabane"
+          },
+          "text": "At last, he saw a small light between the trees. He walked toward it and [discover]ed an old wooden cabin.",
+          "fr": "Enfin, il a vu une petite lumière entre les arbres. Il s'est approché et a découvert une vieille cabane en bois."
+        },
+        {
+          "title": {
+            "fr": "Le dénouement"
+          },
+          "text": "A kind farmer lived there. He gave Hamish soup and a bed. [Finally], in the morning, he showed him the way home.",
+          "fr": "Un fermier gentil y vivait. Il a donné de la soupe et un lit à Hamish. Enfin, le matin, il lui a montré le chemin du retour."
+        },
+        {
+          "who": "hamish",
+          "text": "It was a real [adventure]. I will never forget that night.",
+          "fr": "C'était une vraie aventure. Je n'oublierai jamais cette nuit.",
+          "mood": "content"
+        }
+      ],
+      "words": {
+        "adventure": {
+          "fr": "aventure",
+          "ref": "voc.en.recits.adventure"
+        },
+        "discover": {
+          "fr": "découvrir",
+          "ref": "voc.en.recits.discover"
+        },
+        "finally": {
+          "fr": "enfin",
+          "ref": "voc.en.recits.finally"
+        },
+        "realize": {
+          "fr": "se rendre compte",
+          "ref": "voc.en.recits.realize"
+        },
+        "suddenly": {
+          "fr": "soudain",
+          "ref": "voc.en.recits.suddenly"
+        }
+      },
+      "questions": [
+        {
+          "q": "Why was Hamish in trouble?",
+          "fr": "Pourquoi Hamish a-t-il eu des problèmes ?",
+          "options": [
+            "It was late and he lost the path.",
+            "He lost his phone.",
+            "His friend left him.",
+            "The weather was too hot."
+          ],
+          "proof": "the path disappeared"
+        },
+        {
+          "q": "What did he see between the trees?",
+          "fr": "Qu'a-t-il vu entre les arbres ?",
+          "options": [
+            "A small light.",
+            "A big river.",
+            "A road sign.",
+            "A police car."
+          ],
+          "proof": "he saw a small light between the trees"
+        },
+        {
+          "q": "Who helped Hamish?",
+          "fr": "Qui a aidé Hamish ?",
+          "options": [
+            "A kind farmer.",
+            "A police officer.",
+            "A group of tourists.",
+            "His brother."
+          ],
+          "proof": "A kind farmer lived there."
+        },
+        {
+          "q": "What did the farmer do in the morning?",
+          "fr": "Que fait le fermier le matin ?",
+          "options": [
+            "He showed him the way home.",
+            "He called a taxi.",
+            "He sold him a map.",
+            "He asked him to work."
+          ],
+          "proof": "he showed him the way home"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    }
+  ]
+}

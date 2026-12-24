@@ -2,6 +2,7 @@
 // lei de première lecture (xpLog), et ajout des mots touchés aux révisions (cartes « picked »).
 import histoiresB1 from '../../content/histoires/histoires-b1-1.json'
 import histoiresEn1 from '../../content/histoires/histoires-en-1.json'
+import histoiresEn2 from '../../content/histoires/histoires-en-2.json'
 import { BOOT_TARGET_LANG, type LangCode } from '../engine/langs'
 import { addableRefs, questionExercise, storyLei, type ShadowProgress, type StoriesFile, type Story, type StoryProgress } from '../engine/histoires'
 import { cardId, isNew, newCard } from '../engine/srs'
@@ -16,7 +17,7 @@ function storiesOf(files: unknown[]): Story[] {
 }
 
 export const STORIES_RO = storiesOf([histoiresB1])
-export const STORIES_EN = storiesOf([histoiresEn1])
+export const STORIES_EN = storiesOf([histoiresEn1, histoiresEn2])
 export const storiesOfLang = (lang: LangCode): Story[] => (lang === 'en' ? STORIES_EN : lang === 'ro' ? STORIES_RO : [])
 
 /** Histoires du monde actif, dans l'ordre de lecture conseillé. */

@@ -6,6 +6,7 @@ import scenes3 from '../../content/scenes/scenes-3.json'
 import scenes4 from '../../content/scenes/scenes-4.json'
 import scenesEn1 from '../../content/scenes/scenes-en-1.json'
 import scenesEn2 from '../../content/scenes/scenes-en-2.json'
+import scenesEn3 from '../../content/scenes/scenes-en-3.json'
 import { cheminBump, cheminToday, planJour, type CheminState, type ScenesFile } from '../engine/jour'
 import { BOOT_TARGET_LANG, type LangCode } from '../engine/langs'
 import { dayKey } from '../engine/xp'
@@ -29,7 +30,7 @@ function scenesOf(files: unknown[]): ScenesFile['scenes'] {
 }
 
 export const SCENES_RO = scenesOf([scenes1, scenes2, scenes3, scenes4])
-export const SCENES_EN = scenesOf([scenesEn1, scenesEn2])
+export const SCENES_EN = scenesOf([scenesEn1, scenesEn2, scenesEn3])
 export const scenesOfLang = (lang: LangCode) => (lang === 'en' ? SCENES_EN : SCENES_RO)
 
 /** Scènes du monde actif, dans l'ordre de jeu. */
