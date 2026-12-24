@@ -163,3 +163,15 @@ describe('niveau estimé par langue apprise', () => {
     await cible.delete()
   })
 })
+
+describe('test en pause', () => {
+  it('ne reprend que les réponses du test de la langue apprise', async () => {
+    const { pauseOf, placementOf } = await import('../src/ui/onboarding/placement-data')
+    const idEn = placementOf('en').blocks[0].questions[0].id
+    const idRo = placementOf('ro').blocks[0].questions[0].id
+    const pause = { [idEn]: 'juste', [idRo]: 'faux' } as Record<string, Outcome>
+    expect(Object.keys(pauseOf('en', pause))).toEqual([idEn])
+    expect(Object.keys(pauseOf('ro', pause))).toEqual([idRo])
+    expect(pauseOf('en', undefined)).toEqual({})
+  })
+})

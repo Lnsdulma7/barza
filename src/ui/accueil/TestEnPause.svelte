@@ -5,10 +5,12 @@
   import { db } from '../../db/db'
   import { openPlacementTest } from '../onboarding/state.svelte'
   import { NB_QUESTIONS } from '../../engine/placement'
+  import { getTargetLang } from '../../engine/langs'
+  import { pauseOf } from '../onboarding/placement-data'
 
   const pause = liveQuery(async () => {
-    const reponses = (await db.profile.get('me'))?.testEnPause
-    return reponses ? Object.keys(reponses).length : 0
+    // Seulement le test de la langue apprise : celui d'une autre langue attend qu'on y revienne.
+    return Object.keys(pauseOf(getTargetLang(), (await db.profile.get('me'))?.testEnPause)).length
   })
   let faites = $derived($pause ?? 0)
   // Environ 10 s par question restante, arrondi à la minute supérieure.
