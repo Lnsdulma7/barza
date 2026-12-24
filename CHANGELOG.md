@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.209.0 — 2026-12-24
+
+Premier lancement : Vulpita accueille avant le test de niveau, et la page « Dans un mois, tu pourras… » devient une scène animée.
+
+- Entrée du test : la page ne change pas, Vulpita salue, se présente, puis propose de voir où on en est (2 bulles). « C'est parti » est actif dès le début
+- La promesse : Barza compte sur ses plumes, une bulle par avantage avec un dessin adapté (22 nouveaux pictos en papier plié), puis joint les ailes, plumes croisées, avec de grands yeux brillants : « Et m'aider à retrouver mon frère ! ». Toucher la scène l'accélère
+- « Vulpita » s'écrit désormais sans ț partout dans l'appli, dans toutes les langues
+- Test de niveau : le quitter juste après l'ouverture ne perd plus un test en pause
+- Animations réduites : une image fixe et tous les textes ; sans réseau : l'ancienne image
+- Revue designer, revue de code senior, relecture indépendante (non native) des 7 langues
+
 ## 0.208.0 — 2026-12-23
 
 Niveau estimé par langue apprise : le test d'anglais n'écrase plus le niveau de roumain (`placementLangs`, le roumain garde `placement`). Les pages Niveau, Profil, Apprendre et Réglages lisent le niveau de la langue apprise. Migration à l'ouverture de la base et à l'import d'une sauvegarde : un ancien niveau A1/A2 (test anglais) passe sous l'anglais ; un ancien B1/B2 reste au roumain (indiscernable).

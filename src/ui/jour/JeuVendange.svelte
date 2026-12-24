@@ -159,7 +159,7 @@
   .small13 { font-size: 13px; }
   .stage { position: relative; height: 336px; border-radius: 18px; overflow: hidden; background: #1b1210; flex: none; }
   .stage .bg { position: absolute; inset: 0; }
-  /* Décor seul : Vulpița, à moitié cachée par les grappes, gênerait le jeu. Voile de nuit pour faire ressortir les étiquettes. */
+  /* Décor seul : Vulpita, à moitié cachée par les grappes, gênerait le jeu. Voile de nuit pour faire ressortir les étiquettes. */
   .stage .bg :global(:is(.vj-v, .vj-g, .vj-co)) { display: none; }
   .stage .bg::after { content: ''; position: absolute; inset: 0; background: rgb(12 14 36 / .38); }
   .stage .bg :global(.vscene) { aspect-ratio: auto !important; height: 100%; border-radius: 0; }

@@ -28,7 +28,7 @@ describe('pages cœur', () => {
     expect(new Set(seen).size).toBe(seen.length)
     expect(seen.length).toBe(1)
   })
-  it('jeu du jour déjà gagné : pas de page de Vulpița', () => {
+  it('jeu du jour déjà gagné : pas de page de Vulpita', () => {
     expect(choisirPage(ctx({ jeuAvailable: false }), undefined).game).toBeNull()
   })
   it('mode sans écoute : la page propose le Marché, jamais la vendange', () => {

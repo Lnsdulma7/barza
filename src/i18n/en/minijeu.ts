@@ -32,7 +32,7 @@ export const jeuDuJour = {
   soixante: '60 seconds, faster and faster.',
   grappesGoal: '{n} bunches',
   pourGagner: 'to win, {max} mistakes at most (a wrong bunch tapped).',
-  annonce: 'Vulpița announces the price and the customer’s banknote',
+  annonce: 'Vulpita announces the price and the customer’s banknote',
   enLettres: 'spelled out in words',
   ecoute: '. Listen or read.',
   rends: 'Give change: coins and banknotes from 1 to 50 lei.',
@@ -59,7 +59,7 @@ export const vendangeJeu = {
   erreursLabel: 'Mistakes',
   regleA: 'Nouns',
   regleB: 'only',
-  vulpita: 'Vulpița',
+  vulpita: 'Vulpita',
   panier: 'The basket',
 }
 
@@ -82,7 +82,7 @@ export const marcheJeu = {
   kicker: 'Game of the day · Market',
   justes: 'Correct',
   ilEnFaut: 'you need {n}',
-  vulpitaAlt: 'Vulpița, at the stall',
+  vulpitaAlt: 'Vulpita, at the stall',
   ecouter: 'Listen',
   tuRends: 'You give back',
   ilFallait: 'you had to give back {unite}',
@@ -97,8 +97,8 @@ export const marcheJeu = {
 }
 
 export const minijeuFin = {
-  fiere: 'Vulpița, proud',
-  decue: 'Vulpița, disappointed',
+  fiere: 'Vulpita, proud',
+  decue: 'Vulpita, disappointed',
   bravo: 'Bravo, {nom}!',
   pasCetteFois: 'Not this time',
   dejaGagne: 'Your hearts for the day are already won: this game was just for fun.',

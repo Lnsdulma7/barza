@@ -1,4 +1,4 @@
-// Jeu du jour (v0.13.1), avec Vulpița. Règles VALIDÉES par Léo le 2026-12-11 (lot 14, J1-J6) :
+// Jeu du jour (v0.13.1), avec Vulpita. Règles VALIDÉES par Léo le 2026-12-11 (lot 14, J1-J6) :
 // - deux jeux qui alternent un jour sur deux : Vendange (mots qui tombent) et Marché (rendre la monnaie) ;
 // - Vendange : 60 s, toucher les grappes dont le mot suit la règle du jour ; gagné à 12 grappes, 3 erreurs au plus
 //   (une mauvaise grappe touchée compte, une bonne qu'on laisse tomber non) ;
@@ -45,7 +45,7 @@ export interface VendangeRule {
   short: string
   /** « féminin » (accordé avec « grappe », au singulier). */
   adj: string
-  /** Réplique de Vulpița, en roumain. */
+  /** Réplique de Vulpita, en roumain. */
   ro: string
   /** Exemples de la consigne : « o casă, o carte ». */
   sample: string
@@ -207,7 +207,7 @@ export interface Client {
   who: string
   price: number
   paid: number
-  /** Réplique de Vulpița : « Face treizeci și șapte de lei. Doamna plătește cu cincizeci. » */
+  /** Réplique de Vulpita : « Face treizeci și șapte de lei. Doamna plătește cu cincizeci. » */
   line: string
 }
 

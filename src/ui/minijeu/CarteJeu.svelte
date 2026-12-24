@@ -23,7 +23,7 @@
     <img src={vulpita('contente')} alt="" width="26" height="28" />{t('carteJeu.compact')} <img class="px" src={objetIcon('coeur')} alt={t('carteJeu.coeurAlt')} width="18" height="18" />
   </a>
 {:else}
-  <!-- Variante A (choisie par Léo le 2026-12-19) : Vulpița en très grand, son corps chevauche le bord droit du bloc vert. -->
+  <!-- Variante A (choisie par Léo le 2026-12-19) : Vulpita en très grand, son corps chevauche le bord droit du bloc vert. -->
   <div class="zone">
     <div class="jdj" class:fait={!open}>
       {#if open}
@@ -49,7 +49,7 @@
 {/if}
 
 <style>
-  /* Hauteur de Vulpița : 290 px sur un écran de 390, proportionnelle en dessous (81 % de la largeur de colonne). */
+  /* Hauteur de Vulpita : 290 px sur un écran de 390, proportionnelle en dessous (81 % de la largeur de colonne). */
   .zone { container-type: inline-size; width: 100%; }
   .jdj { --H: min(290px, 81cqw); position: relative; width: 100%;
     padding-top: calc(var(--H) * .1667 + 6px); padding-bottom: calc(var(--H) * .0444 + 4px); }

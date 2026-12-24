@@ -122,7 +122,7 @@ ${lignes(calques)}}
     const js = `// @ts-nocheck\n// Généré par scripts/origami/gen.mjs depuis scripts/origami/src/lib.js (ne pas modifier à la main).\n// Primitives origami : facettes éclairées en haut à gauche (tri, blob), feuille pliée (oLeaf), bande pliée (oStrip).\n${body.join('\n')}\nexport { ${NAMES.join(', ')} }\n`
     writeFileSync(join(ROOT, 'src/ui/origami/prims.js'), js)
   },
-  // Emblèmes des suggestions (v0.45). La clairière et les humeurs de Vulpița sont des rendus 3D (src/ui/minijeu/clairiere, src/assets/minijeu/*.webp).
+  // Emblèmes des suggestions (v0.45). La clairière et les humeurs de Vulpita sont des rendus 3D (src/ui/minijeu/clairiere, src/assets/minijeu/*.webp).
   vulpita() {
     for (const c of ['gram', 'conj', 'quiz', 'oral']) out(`src/ui/suggestions/emblemes/${c}.svg`, O(`CAT[${JSON.stringify(c)}].emblem()`), 'vulpita')
   },

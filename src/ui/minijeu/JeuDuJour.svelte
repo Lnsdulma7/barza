@@ -72,11 +72,11 @@
 
   const quit = () => go('accueil')
 
-  // v0.16.3 : Vulpița accueille avec son petit cri et un bond de joie (on arrive ici d'un toucher, le son peut jouer).
-  // Jeu du jour déjà gagné : Vulpița est rentrée au terrier (choix F2 de Léo), la page est fermée jusqu'à demain.
+  // v0.16.3 : Vulpita accueille avec son petit cri et un bond de joie (on arrive ici d'un toucher, le son peut jouer).
+  // Jeu du jour déjà gagné : Vulpita est rentrée au terrier (choix F2 de Léo), la page est fermée jusqu'à demain.
   const hearts = heartsLive
   let fait = $derived(!!$hearts && !minigameAvailable($hearts.state, today))
-  // Vulpița récite sa phrase d'accroche à l'oral, comme l'allié du jeu bonus (500 ms après l'arrivée).
+  // Vulpita récite sa phrase d'accroche à l'oral, comme l'allié du jeu bonus (500 ms après l'arrivée).
   const accroche = game === 'vendange' ? rule.ro : t('jeuDuJour.accrocheMarche')
   onMount(() => {
     void feedback('vulpita')
@@ -102,7 +102,7 @@
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
     </div>
-    <!-- Attend les cœurs : sans cela, Vulpița éveillée apparaîtrait un instant quand le jeu est déjà fait. -->
+    <!-- Attend les cœurs : sans cela, Vulpita éveillée apparaîtrait un instant quand le jeu est déjà fait. -->
     <div class="scene">{#if $hearts}<VulpScene ferme={fait} />{/if}</div>
     <div class="head">
       {#if game === 'vendange'}

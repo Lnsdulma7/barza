@@ -2,7 +2,7 @@
   import { t } from '../../i18n'
   import type { MessageKey } from '../../i18n'
   import SonIcone from '../SonIcone.svelte'
-  // J4 · Marché et J5 · correction (lot 14) : Vulpița tient le stand, 8 clients ; le prix est dit et écrit
+  // J4 · Marché et J5 · correction (lot 14) : Vulpita tient le stand, 8 clients ; le prix est dit et écrit
   // en toutes lettres, jamais en chiffres ; on rend la monnaie en 1, 2, 5, 10, 20, 50 lei. 6 justes pour gagner.
   import { onMount } from 'svelte'
   import { seededRng } from '../../engine/quiz'
@@ -30,7 +30,7 @@
   let sel = $state<Record<number, number>>({})
   let verdict = $state<'juste' | 'faux' | undefined>()
   const misses: Client[] = []
-  // v0.16.3 : corrections variées (praise.ts, plus de « Juste » figé), Vulpița réagit à chaque réponse,
+  // v0.16.3 : corrections variées (praise.ts, plus de « Juste » figé), Vulpita réagit à chaque réponse,
   // tableau des nombres ouvrable sans quitter le client.
   let title = $state<Title | undefined>()
   let combo = 0

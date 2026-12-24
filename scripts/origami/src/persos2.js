@@ -1,4 +1,4 @@
-/* Tour 2 des personnages origami : cous (têtes rattachées), 3 Zmeul, 3 Ursul, 2 Vulpița. Dépend de lib.js et persos.js. */
+/* Tour 2 des personnages origami : cous (têtes rattachées), 3 Zmeul, 3 Ursul, 2 Vulpita. Dépend de lib.js et persos.js. */
 // tête rattachée : un cou de la couleur de la tête passe sous le menton et entre dans le buste
 
 
