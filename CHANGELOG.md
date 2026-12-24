@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.213.0 — 2026-12-23
+
+Grammaire : l'écran d'un thème liste maintenant tous ses boss (avant, seulement le premier), et la page d'une leçon propose le boss dont la leçon fait partie du duel (le boss du même thème à défaut).
+
 ## 0.212.0 — 2026-12-23
 
 Deux leçons d'anglais pour coller aux boss : « Possessifs : my, mine, Anna's » (A1, boss Brownie) et « Past perfect » (B1, boss Grendel), avec deux petits packs (A1 possessifs, B1 souvenirs : 22 mots et expressions, 16 exercices). Les boss les utilisent dans leur duel.

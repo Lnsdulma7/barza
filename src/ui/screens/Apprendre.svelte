@@ -64,7 +64,10 @@
     return lo === hi ? (lo ?? '') : `${lo} → ${hi}`
   }
 
-  let boss = $derived(view?.lesson ? GRAM_BOSSES.find((b) => themeOfLesson(b.lessons[0]) === themeOfLesson(view!.lesson!.id)) : undefined)
+  // Le boss dont la liste de leçons contient celle-ci ; à défaut, un boss du même thème.
+  let boss = $derived(
+    view?.lesson ? (GRAM_BOSSES.find((b) => b.lessons.includes(view!.lesson!.id)) ?? GRAM_BOSSES.find((b) => themeOfLesson(b.lessons[0]) === themeOfLesson(view!.lesson!.id))) : undefined,
+  )
 
   let steps = $derived.by((): Marche[] => {
     const l = view?.lesson
