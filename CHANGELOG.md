@@ -5,7 +5,7 @@
 Premier lancement : Vulpita accueille avant le test de niveau, et la page « Dans un mois, tu pourras… » devient une scène animée.
 
 - Entrée du test : la page ne change pas, Vulpita salue, se présente, puis propose de voir où on en est (2 bulles). « C'est parti » est actif dès le début
-- La promesse : Barza compte sur ses plumes, une bulle par avantage avec un dessin adapté (22 nouveaux pictos en papier plié), puis joint les ailes, plumes croisées, avec de grands yeux brillants : « Et m'aider à retrouver mon frère ! ». Toucher la scène l'accélère
+- La promesse : Barza compte sur ses plumes, une bulle par avantage avec un dessin adapté (22 nouveaux pictos en papier plié), puis joint les ailes, plumes croisées, avec de grands yeux brillants : « Et m'aider à retrouver mon frère ! ». Toucher la scène l'accélère ; le bouton devient « S'engager »
 - « Vulpita » s'écrit désormais sans ț partout dans l'appli, dans toutes les langues
 - Test de niveau : le quitter juste après l'ouverture ne perd plus un test en pause
 - Animations réduites : une image fixe et tous les textes ; sans réseau : l'ancienne image

@@ -1,7 +1,7 @@
 <script lang="ts">
   // Écran 7 : « Dans un mois, tu pourras… » selon les raisons ET le niveau ressenti, puis le frère de Barza.
   // Barza compte sur ses plumes : chaque promesse s'ouvre dans une bulle juste au-dessus de lui et pousse les précédentes vers le haut.
-  // À la fin, il joint les ailes et demande de l'aide. Toucher la scène passe à la suite ; « Continuer » marche dès le début.
+  // À la fin, il joint les ailes et demande de l'aide. Toucher la scène passe à la suite ; « S'engager » marche dès le début.
   import { onMount } from 'svelte'
   import { t } from '../../../i18n'
   import { msg } from '../../../i18n/lazy'
@@ -92,7 +92,7 @@
       <canvas bind:this={toile} width={PIXELS} height={PIXELS} class:cachee={film.horloge === null} aria-hidden="true"></canvas>
     </div>
   </div>
-  <div class="ob-cta"><button class="btn block" onclick={onsuite}>{t('parcours.continuer')}</button></div>
+  <div class="ob-cta"><button class="btn block" onclick={onsuite}>{t('parcours.promesse.engager')}</button></div>
 </div>
 
 <style>
