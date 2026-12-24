@@ -30,7 +30,7 @@
   })
   let theme = $derived(GRAM_THEMES.find((t) => t.id === themeId))
   // v0.14 : boss jouables (Zmeul pour les cas, Păcală pour les pronoms).
-  let boss = $derived(GRAM_BOSSES.find((b) => themeOfLesson(b.lessons[0]) === themeId))
+  let bosses = $derived(GRAM_BOSSES.filter((b) => themeOfLesson(b.lessons[0]) === themeId))
 </script>
 
 <section>
@@ -61,7 +61,7 @@
       </a>
     {/each}
 
-    {#if boss}
+    {#each bosses as boss (boss.id)}
     <a class="boss open" href="#/apprendre/grammaire/boss/{boss.id}">
       <img src={bossSprite(boss.id)} alt="" width="34" height="38" />
       <span class="grow"><span class="t small">{t('gramTheme.boss', { nom: boss.name })}</span><span class="muted xs">{t('gramTheme.bossSous', { etape: boss.stageName })}</span></span>
@@ -73,7 +73,7 @@
       <span class="grow"><span class="t small">{t('gramTheme.bossTheme')}</span><span class="muted xs">{t('gramTheme.bossBientot')}</span></span>
       <span class="badge">{t('gramTheme.bientot')}</span>
     </div>
-    {/if}
+    {/each}
   {/if}
 </section>
 
