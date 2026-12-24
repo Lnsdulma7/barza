@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.213.1 — 2026-12-24
+
+La promesse va deux fois plus vite : Barza demande de l'aide pour son frère après 5,6 s au lieu de 12 (rythme choisi par Léo parmi trois). Les bulles restent affichées, on peut finir de lire à la fin.
+
 ## 0.213.0 — 2026-12-23
 
 Grammaire : l'écran d'un thème liste maintenant tous ses boss (avant, seulement le premier), et la page d'une leçon propose le boss dont la leçon fait partie du duel (le boss du même thème à défaut).

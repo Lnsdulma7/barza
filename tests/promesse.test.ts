@@ -1,4 +1,4 @@
-// « La promesse » et « Vulpita accueille » : un picto différent par promesse, un déroulé qui suit le texte, et des images
+// « La promesse » et « Vulpita accueille » : un picto différent par promesse, un déroulé dans l’ordre, et des images
 // livrées qui correspondent aux déroulés.
 import { execSync } from 'node:child_process'
 import { readFileSync } from 'node:fs'
@@ -39,8 +39,7 @@ describe('pictos de la promesse', () => {
 })
 
 describe('déroulé de la promesse', () => {
-  const textes = ['Dans un mois, tu pourras…', 'Raconter ta journée', 'Te débrouiller au marché et au restaurant', 'Suivre une conversation']
-  const d = deroulerPromesse(textes)
+  const d = deroulerPromesse()
 
   it('ouvre les bulles une à une, la demande en dernier, quand les yeux se rouvrent', () => {
     expect(d.bulles).toHaveLength(5)
@@ -49,8 +48,8 @@ describe('déroulé de la promesse', () => {
     expect(d.paroles).toHaveLength(5)
   })
 
-  it('laisse plus de temps à un texte plus long', () => {
-    expect(d.bulles[3] - d.bulles[2]).toBeGreaterThan(d.bulles[2] - d.bulles[1])
+  it('va vite : moins de 6 secondes avant la demande', () => {
+    expect(d.supplie).toBeLessThan(6)
   })
 
   it('a toujours une image, et finit sur la boucle de la demande', () => {
