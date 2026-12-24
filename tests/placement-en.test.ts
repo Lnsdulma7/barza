@@ -100,7 +100,7 @@ describe('niveau estimé par langue apprise', () => {
   })
   it('migration : un ancien A1/A2 passe sous l’anglais, B1 et plus restent au roumain', async () => {
     const { migratePlacement } = await import('../src/engine/placement')
-    const vieux = migratePlacement({ placement: r('A2') })
+    const vieux = migratePlacement<import('../src/engine/placement').PlacementHolder>({ placement: r('A2') })
     expect(vieux.placement).toBeUndefined()
     expect(vieux.placementLangs?.en.level).toBe('A2')
     const ro = { placement: r('B1') }

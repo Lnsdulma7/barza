@@ -329,7 +329,7 @@ export function initialGoal(current: number | undefined, hasProgress: boolean): 
 // ——— Niveau estimé par langue apprise ———
 /** Résultat du test rangé dans le profil. */
 export type StoredPlacement = { level: string; at: Date } & Partial<Omit<PlacementResult, 'level' | 'at'>>
-interface PlacementHolder { placement?: StoredPlacement; placementLangs?: Record<string, StoredPlacement> }
+export interface PlacementHolder { placement?: StoredPlacement; placementLangs?: Record<string, StoredPlacement> }
 
 /** Niveau estimé pour une langue : le roumain garde le champ historique `placement`, les autres langues ont le leur. */
 export function placementFor(profile: PlacementHolder | undefined, lang: string): StoredPlacement | undefined {
