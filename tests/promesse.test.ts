@@ -1,4 +1,4 @@
-// « La promesse » et « Vulpita accueille » : un picto différent par promesse, un déroulé qui suit le texte, et des images
+// « La promesse » et « Vulpita accueille » : un picto différent par promesse, un déroulé dans l’ordre, et des images
 // livrées qui correspondent aux déroulés.
 import { execSync } from 'node:child_process'
 import { readFileSync } from 'node:fs'

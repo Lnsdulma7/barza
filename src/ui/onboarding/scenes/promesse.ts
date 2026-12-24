@@ -17,23 +17,23 @@ const DEBUT = 0.25
 /** La bulle s'ouvre quand la plume se déplie. */
 const DEPLI = 0.14
 
-/** Combien de fois Barza ouvre le bec : l'annonce, puis chaque promesse. Rythme rapide : les bulles restent affichées, on finit de lire à la fin. */
-const TOURS = [1, 1, 1, 1]
+/** L'annonce, puis les trois promesses. Rythme rapide et fixe : les bulles restent affichées, on finit de lire à la fin. */
+const PAROLES = 4
 
 export function deroulerPromesse() {
   const mouvements: Mouvement<Geste>[] = []
   /** Début de chaque prise de parole (l'annonce, un, deux, trois, la demande), et ouverture de sa bulle. */
   const paroles: number[] = []
   let t = DEBUT
-  TOURS.forEach((tours, i) => {
+  for (let i = 0; i < PAROLES; i++) {
     const geste = (i ? `compte${i}` : 'annonce') as Geste
     const parle = `parle${i}` as Geste
     paroles.push(t)
     mouvements.push({ nom: geste, debut: t })
     t += duree(geste)
     mouvements.push({ nom: parle, debut: t, boucle: true })
-    t += duree(parle) * tours
-  })
+    t += duree(parle)
+  }
   const joint = t
   const yeux = joint + duree('joint')
   const supplie = yeux + duree('yeux')
