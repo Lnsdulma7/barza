@@ -51,6 +51,16 @@
   import TonNiveau from '../accueil/TonNiveau.svelte'
   import { pair, phrase } from '../../engine/phrases-langue'
   import { getTargetLang } from '../../engine/langs'
+  import ExamBadge from '../examen/ExamBadge.svelte'
+  import ExamCard from '../examen/ExamCard.svelte'
+  import ExamTile from '../examen/ExamTile.svelte'
+  import { examLive } from '../../db/examen-data'
+  import { examPhase } from '../../engine/examen'
+  // Préparation d'examen : la session violette remplace le fil du jour (progression normale en pause) ; après la date, on demande des nouvelles.
+  const exam = examLive()
+  let examP = $derived(examPhase($exam?.state, dayKey(new Date())))
+  let examOffert = $derived(!!$exam?.subjects.length && examP === 'aucun')
+  let tuileExamen = $state<HTMLElement>()
   // Langue apprise et niveau affichés dans la pastille (B1 : niveau de Léo en roumain ; une langue neuve commence à A1).
   const cible = getTargetLang()
   const niveauCible = cible === 'ro' ? 'B1' : 'A1'
@@ -99,7 +109,7 @@
   let filRef = $state<{ playH2: () => Promise<void> }>()
   let h2 = $state(false)
   $effect(() => {
-    if (feteVue || feteFin || step !== 'fini' || !duel) return
+    if (feteVue || feteFin || step !== 'fini' || !duel || !$exam || examP !== 'aucun') return
     feteVue = true
     lsSet(`barza.fete.fin.${day}`)
     if (duel.state === 'dispo') feteFin = true
@@ -188,13 +198,16 @@
   // Bulle de Barza : elle annonce l'étape suivante du chemin du jour (le bouton est dans le fil, juste dessous).
   let nudge = $derived<string[] | null>(
     // Phrases courtes : la bulle tient sur UNE ligne, même sur un écran de 360 px (voir FeuDeCamp).
-    step === 'apprendre' && ($chemin?.state.apprendre ?? 0) >= 1 ? pair('bulleConjugaison', t('accueil.bulle.conjugaison'))
+    // Pendant une préparation d'examen, le chemin est en pause : pas d'annonce de son étape.
+    examP !== 'aucun' ? null
+    : step === 'apprendre' && ($chemin?.state.apprendre ?? 0) >= 1 ? pair('bulleConjugaison', t('accueil.bulle.conjugaison'))
     : step === 'apprendre' ? pair('bulleGrammaire', t('accueil.bulle.grammaire'))
     : step === 'quiz' ? pair('bulleQuiz', t('accueil.bulle.quiz'))
     : null,
   )
   let bubble = $derived(
-    step === 'fini' ? pair('bulleFini', t('accueil.bulle.fini'))
+    examP !== 'aucun' ? pair('bulleDebut', t('accueil.bulle.debut'))
+    : step === 'fini' ? pair('bulleFini', t('accueil.bulle.fini'))
     : nudge ? nudge
     : reached ? pair('bulleFini', t('accueil.bulle.objectifAtteint'))
     : menu ? [`${menu.fete.salut.ro}`, menu.fete.salut.fr]
@@ -300,7 +313,7 @@
 
   {#if frost}<HomeFrost />{/if}
 
-  {#if fete && !menu}<FeteCard occ={fete} />{/if}
+  {#if fete && (!menu || examP !== 'aucun')}<FeteCard occ={fete} />{/if}
 
   {#if chest && pause}{@render ruban()}{/if}
 
@@ -331,7 +344,9 @@
   {:else}
     <!-- Accueil « bento » (VALIDÉ le 2026-12-20) : la session du jour d'abord, puis la scène (ciel vide rogné), puis le reste. -->
     {#if feteFin && duel}<FeteFin {duel} onduel={feteDuel} onlater={() => void feteLater()} />{/if}
-    {#if $chemin}
+    {#if examP !== 'aucun' && $exam?.state}
+      <ExamCard ctx={$exam} state={$exam.state} phase={examP} />
+    {:else if $chemin && $exam}
       <FilDuJour state={$chemin.state} {step} jour={jourCta} fete={menuFil}
         apprendre={startApprendreOuFete} quiz={startQuiz}
         {duel} hold={feteFin || h2 || (!feteVue && step === 'fini')} bind:this={filRef} />
@@ -373,6 +388,10 @@
     {/if}
     {#if chest}{@render ruban()}{/if}
     <ProchaineFete />
+    {#if examOffert}
+      <ExamTile bind:el={tuileExamen} />
+      <ExamBadge tile={tuileExamen} />
+    {/if}
   {/if}
 </section>
 
