@@ -28,8 +28,8 @@ const EN_THEMES: Record<string, string[]> = {
 const ES_THEMES: Record<string, string[]> = {
   esbase: ['ser-present', 'tener-present', 'gustar-present', 'hora-ser', 'hay-present', 'poder-present', 'estar-lugar', 'doler-present', 'tiempo-hace', 'ir-presente', 'adjetivos-genero', 'presente-regular', 'comparativos', 'mucho-poco', 'ir-a-infinitivo', 'ser-estar'],
   estiempos: ['perfecto-compuesto', 'preterito-regular', 'imperfecto', 'indefinido-imperfecto', 'futuro-simple', 'condicional'],
-  esmodo: ['imperativo-usted', 'imperativo-tu', 'creo-que-subj'],
-  esestructuras: ['pronombres-od-oi', 'por-para'],
+  esmodo: ['imperativo-usted', 'imperativo-tu', 'creo-que-subj', 'subjuntivo-deseo', 'imperativo-pronombres'],
+  esestructuras: ['pronombres-od-oi', 'por-para', 'se-impersonal', 'gustar-verbos'],
 }
 
 export function themeOfLesson(id: string): string {
