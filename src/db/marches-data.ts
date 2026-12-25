@@ -1,10 +1,11 @@
 // Marches de grammaire et de conjugaison (lot 19) : marche réussie = ligne `achievements` « marche:<id> ».
+import { glossData } from '../engine/gloss'
 import marchesFile from '../../content/marches/marches-1.json'
 import { nextMarche, passFor, type ConjMarche, type GramMarche, type MarchesFile } from '../engine/marches'
 import { db, type BarzaDB } from './db'
 
 // Le JSON est validé par checkMarches (scripts/check-content.ts) : TypeScript ne sait pas inférer les tuples `w`.
-const FILE = marchesFile as unknown as MarchesFile
+const FILE = glossData(marchesFile) as unknown as MarchesFile
 export const GRAM_MARCHES: GramMarche[] = FILE.grammaire
 export const CONJ_MARCHES: ConjMarche[] = FILE.conjugaison
 export const MARCHE_BY_ID = new Map<string, GramMarche | ConjMarche>([...GRAM_MARCHES, ...CONJ_MARCHES].map((m) => [m.id, m]))

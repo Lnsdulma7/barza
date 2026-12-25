@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.229.0 — 2026-12-25
+
+Contenu anglais, lot 7 : les scènes de la session du jour (4 fichiers) et les 8 histoires roumaines ont une version anglaise : répliques, lieux, mots à retenir, questions, notes et titres. Avec une interface en anglais, elles s'affichent en anglais ; le français reste inchangé. Les contenus chargés au démarrage (scènes, histoires, et ceux à venir) suivent maintenant une copie locale de la langue d'interface : la première ouverture après la mise à jour recharge l'appli une fois, comme pour la langue apprise.
+
 ## 0.228.0 — 2026-12-25
 
 Réviser, « le paquet de cartes » (choisi par Léo). La page montre un seul paquet à la fois, avec des onglets Mots, Leçon et Verbes (seulement ceux où il y a quelque chose à revoir), la carte du dessus et un bouton. Les verbes à revoir arrivent enfin dans Réviser. Le maître cigogne de l'école présente la page, avec sa bulle (en roumain, anglais ou espagnol selon la langue apprise, traduite dans la langue de l'interface) ; quand tout est revu, il est fier et la page montre la mémoire (solides, en cours, à découvrir) et la prévision de demain.

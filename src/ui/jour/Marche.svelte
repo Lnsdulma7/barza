@@ -30,6 +30,7 @@
   import EncouragementPage from '../EncouragementPage.svelte'
   import { choixAlignes } from '../fx/choix'
   import ExplicationSheet from './ExplicationSheet.svelte'
+  import { glossData } from '../../engine/gloss'
   import fichesFile from '../../../content/conjugaisons/fiches-temps.json'
   import { loadLesson } from '../../db/grammar-data'
   import { shouldEncourage } from '../../engine/encouragement'
@@ -109,7 +110,7 @@
   })
 
   /** Fiche du temps (conjugaison) : même matière pédagogique que l'onglet Apprendre. */
-  const FICHES = fichesFile.fiches as Record<string, {
+  const FICHES = glossData(fichesFile).fiches as Record<string, {
     idee?: Localized; etapes?: LessonStep[]; retenir?: Localized; scene?: LessonScene; exemples?: { ro: string; fr: string }[]
   }>
   let fiche = $derived(isConj && m ? FICHES[(m as ConjMarche).tense] : undefined)

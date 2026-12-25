@@ -3,6 +3,7 @@
 // gardent les étapes et les boss dans des constantes, et changer de langue recharge l'appli.
 import voyageRo from '../../content/voyage/voyage.json'
 import voyageEn from '../../content/voyage/voyage.en.json'
+import { glossData } from '../engine/gloss'
 import queteRo from '../../content/quete/quete.json'
 import queteEn from '../../content/quete/quete.en.json'
 import { normalizeLearned, normalizeQuete, type QueteFile } from '../engine/quete'
@@ -11,7 +12,7 @@ import { BOOT_TARGET_LANG, type LangCode } from '../engine/langs'
 
 export const VOYAGE_RO = voyageRo as unknown as VoyageFile
 export const VOYAGE_EN = normalizeLearned(voyageEn) as VoyageFile
-export const QUETE_RO = queteRo as unknown as QueteFile
+export const QUETE_RO = glossData(queteRo) as unknown as QueteFile
 export const QUETE_EN = normalizeQuete(queteEn)
 
 export const voyageOf = (lang: LangCode): VoyageFile => (lang === 'en' ? VOYAGE_EN : VOYAGE_RO)

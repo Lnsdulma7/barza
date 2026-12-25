@@ -141,3 +141,11 @@ describe('traductions anglaises des packs', () => {
     expect((pack as unknown as { items: { fr: string }[] }).items[0].fr).toBe('maison')
   })
 })
+
+describe('traductions anglaises des contenus chargés à l’import', () => {
+  it('titleFr prend titleEn quand il existe', async () => {
+    const { swapFrForEn } = await import('../src/engine/gloss')
+    expect(swapFrForEn({ titleFr: 'Le matin', titleEn: 'The morning' })).toEqual({ titleFr: 'The morning', titleEn: 'The morning' })
+    expect(swapFrForEn({ titleFr: 'Le matin' })).toEqual({ titleFr: 'Le matin' })
+  })
+})
