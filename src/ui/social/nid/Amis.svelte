@@ -24,9 +24,9 @@
 <Entete titre={t('social.titre')}>
   {#snippet action()}<BoutonAjouter />{/snippet}
 </Entete>
+<Onglets actif="amis" />
 <Nid amis={['mihai', 'ines', 'ana', 'tomas']} {choisi} bulle={AMIS[choisi].bulle} onchoisir={(a) => (choisi = a)} />
 <div class="corps sous-nid">
-  <Onglets actif="amis" />
   <CarteAmi ami={choisi} onfiche={() => (fiche = true)} />
   <h2 class="titre">{t('socialNid.semaine')}</h2>
   <div class="carte">
@@ -34,7 +34,7 @@
       <div class="li">
         <Avatar foulard={ami.foulard} />
         <span class="g"><b>{texte}</b><small>{nomDeLangue(ami.langue)}</small></span>
-        <button class="mot" class:on={envoyes.includes(ami.id)} aria-pressed={envoyes.includes(ami.id)} onclick={() => (envoyes = [...envoyes, ami.id])}>{mot}</button>
+        <button class="mot" lang={ami.langue} class:on={envoyes.includes(ami.id)} aria-pressed={envoyes.includes(ami.id)} onclick={() => (envoyes = envoyes.includes(ami.id) ? envoyes.filter((x) => x !== ami.id) : [...envoyes, ami.id])}>{mot}</button>
       </div>
     {/each}
   </div>

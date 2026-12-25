@@ -1,5 +1,7 @@
 /* Dimanche soir (montée, descente) et pièces posées par les animations. */
-.social .final { position: relative; flex: 1; display: flex; flex-direction: column; overflow: hidden; margin-bottom: -8px; }
+.social .final { position: relative; flex: 1; display: flex; flex-direction: column; overflow: hidden; }
+/* Plein écran, sans barre d'onglets. */
+.social:has(.final) { min-height: 0; flex: 1; margin-bottom: calc(-1 * var(--focus-pb, 0px)); }
 .social .ciel-final { position: absolute; inset: 0; background: linear-gradient(color-mix(in srgb, var(--r) 42%, var(--bg)), color-mix(in srgb, var(--r) 16%, var(--bg)) 58%, var(--bg)); }
 :root[data-theme="ivoire"] .social .ciel-final { background: linear-gradient(var(--r), color-mix(in srgb, var(--r) 45%, var(--bg)) 58%, var(--bg)); }
 .social .rayons { position: absolute; left: 50%; top: 190px; width: 900px; height: 900px; margin: -450px; background: repeating-conic-gradient(rgba(255, 255, 255, .34) 0 9deg, transparent 9deg 20deg); -webkit-mask: radial-gradient(#000 12%, transparent 62%); mask: radial-gradient(#000 12%, transparent 62%); animation: social-tourne 60s linear infinite; opacity: .5; }

@@ -15,7 +15,8 @@
 .social .zone.montee { background: var(--juste-bg); color: var(--juste-tx); }
 .social .zone.descente { background: var(--faux-bg); color: var(--faux-tx); }
 .social .liste .cl { min-height: 56px; padding: 6px 14px; position: relative; background: var(--surface); }
-.social .liste .cl.moi { background: var(--sel-bg); }
+.social .liste .cl.moi { background: #43362a; }
+:root[data-theme="ivoire"] .social .liste .cl.moi { background: #f3e6cc; }
 .social .liste .cl:last-child { border-radius: 0 0 17px 17px; }
 .social .liste .li + .li.moi { border-top-color: transparent; }
 .social .no { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: 15px; color: var(--text-2); flex: none; }

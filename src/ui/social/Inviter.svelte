@@ -35,6 +35,7 @@
   </div>
   <h2 class="titre">{t('socialNid.codeRecu')}</h2>
   <input class="champ" aria-label={t('socialNid.codeAmi')} placeholder={t('socialNid.codeAmi')} autocomplete="off" />
+  <p class="s">{t('socialNid.sansCompte')}</p>
   {#if demande}
     <h2 class="titre">{t('socialNid.demandes')}</h2>
     <div class="carte">

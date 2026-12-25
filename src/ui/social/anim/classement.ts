@@ -149,9 +149,13 @@ function montrerDepart(p: Partition, basLigne: number, arrivee: number): void {
   const descente = Math.max(0, basLigne - barre + 16)
   if (!descente) return
   window.scrollTo(0, descente)
+  let fini = false
   p.image((t) => {
+    if (fini) return
     const u = Math.max(0, Math.min(1, (t - arrivee - 900) / 700))
-    if (u < 1 || t < p.duree) window.scrollTo(0, descente * (1 - u * u * (3 - 2 * u)))
+    window.scrollTo(0, descente * (1 - u * u * (3 - 2 * u)))
+    // Remontée faite : la personne reprend la main sur le défilement.
+    fini = u === 1
   })
 }
 

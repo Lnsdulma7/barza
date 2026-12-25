@@ -8,6 +8,8 @@ export function jouer(racine: HTMLElement, ecrire: (p: Partition) => void): () =
   const p = partition(racine)
   ecrire(p)
   p.evenements.sort((a, b) => a.t - b.t)
+  // La scène dure au moins jusqu'à son dernier évènement.
+  p.duree = Math.max(p.duree, p.evenements.at(-1)?.t ?? 0)
   const avancer = (t: number) => {
     for (const e of p.evenements) {
       if (!e.fait && t >= e.t) {

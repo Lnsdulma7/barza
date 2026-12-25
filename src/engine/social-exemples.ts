@@ -26,6 +26,7 @@ export interface Ami {
   niveau: 'A2' | 'B1'
   mots: number
   histoires: number
+  /** Nom propre ; « Londres » est traduit à l'affichage. */
   ville: string
   /** Mots d'encouragement, dans la langue que l'ami apprend. */
   bravos: [string, string, string]

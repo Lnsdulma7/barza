@@ -4,7 +4,7 @@
 .social h1, .social h2, .social p, .social ul, .social ol { margin: 0; padding: 0; }
 .social ul, .social ol { list-style: none; }
 .social button { font: inherit; color: inherit; border: 0; background: none; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
-.social button.btn { background: var(--accent-btn); color: #fff; }
+.social button.btn { background: var(--accent-btn); color: #fff; font-weight: 700; }
 .social .corps { padding: 0 16px 20px; position: relative; }
 .social .haut { display: flex; align-items: center; gap: 10px; padding: 16px 16px 0; position: relative; z-index: 5; }
 .social .haut h1 { font-size: 28px; font-weight: 700; }
@@ -37,6 +37,8 @@
 .social .onglets { display: flex; background: var(--surface-2); border-radius: 999px; padding: 4px; margin-top: 14px; position: relative; z-index: 9; }
 .social .onglets a { flex: 1; min-height: 44px; display: grid; place-items: center; border-radius: 999px; font-size: 16px; font-weight: 700; color: var(--text-2); text-decoration: none; }
 .social .onglets a[aria-current='page'] { background: var(--text); color: var(--bg); }
+.social > .onglets { margin: 14px 16px 0; }
+.social > .onglets + .scene .soir { top: -140px; }
 .social .promesses { display: flex; flex-direction: column; gap: 16px; margin-top: 22px; }
 .social .promesses li { display: flex; gap: 14px; align-items: center; font-size: 16px; font-weight: 600; line-height: 1.35; }
 .social .ic { width: 40px; height: 40px; flex: none; border-radius: 12px; display: grid; place-items: center; background: color-mix(in srgb, var(--k) 16%, transparent); color: var(--k); }

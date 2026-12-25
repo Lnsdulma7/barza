@@ -47,12 +47,12 @@
     {#each membres as m (m)}
       {@const p = PLACES[m]}
       {@const foulard = m === 'moi' ? etat.foulard : AMIS[m].foulard}
-      <button class="cigogne" class:on={m === choisi} disabled={m === 'moi'} aria-label={nomDe(m)} style:left="{p.x}px" style:top="{p.y}px" style:width="{p.l}px" style:z-index={p.z} onclick={() => m !== 'moi' && onchoisir?.(m)}>
+      <button class="cigogne" class:on={m === choisi} aria-pressed={m === 'moi' ? undefined : m === choisi} disabled={m === 'moi'} aria-label={nomDe(m)} style:left="{p.x}px" style:top="{p.y}px" style:width="{p.l}px" style:z-index={p.z} onclick={() => m !== 'moi' && onchoisir?.(m)}>
         <Oiseau pose="assis" {foulard} decalage={p.pas} />
       </button>
     {/each}
     {#if libres}
-      {#each [[28, 262], [296, 262]] as [x, y] (x)}
+      {#each [[40, 262], [284, 262]] as [x, y] (x)}
         <a class="libre" href="#/social/inviter" aria-label={t('socialNid.inviter')} style:left="{x}px" style:top="{y}px">+</a>
       {/each}
     {/if}

@@ -12,9 +12,9 @@
 <Entete titre={t('social.titre')}>
   {#snippet action()}<BoutonAjouter />{/snippet}
 </Entete>
+<Onglets actif="amis" />
 <Nid libres />
 <div class="corps sous-nid">
-  <Onglets actif="amis" />
   <h2 class="grand espace">{t('socialNid.videTitre')}</h2>
   <p class="gs">{t('socialNid.videTexte')}</p>
   {#if SOCIAL_APERCU}
