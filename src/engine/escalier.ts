@@ -36,7 +36,7 @@ const VERBE_MIN = 1
 
 /**
  * Ce qu'il y a à revoir aujourd'hui : mots dus, leçons dues, temps de verbes dus, et la durée estimée de l'ensemble.
- * Une seule définition, pour que l'accueil et la page Réviser annoncent les mêmes chiffres.
+ * Utilisé par la page Réviser (total et durée annoncés par le maître).
  */
 export function reviewTotals(words: number, lessons: number, verbs: number): { total: number; minutes: number } {
   const total = words + lessons + verbs

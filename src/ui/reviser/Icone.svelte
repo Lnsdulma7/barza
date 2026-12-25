@@ -14,5 +14,5 @@
 </span>
 
 <style>
-  .ic { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: color-mix(in srgb, var(--accent-btn) 14%, transparent); color: var(--accent-btn); }
+  .ic { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: color-mix(in srgb, var(--accent-soft) 16%, transparent); color: var(--accent-soft); }
 </style>

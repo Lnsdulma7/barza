@@ -1,9 +1,9 @@
 <script lang="ts">
   // Réviser · « Le paquet de cartes » (choisi par Léo le 2026-12-25, maquettes « 9 maquettes »).
   // Un seul paquet à la fois : onglets Mots / Leçon / Verbes, la carte du dessus, un bouton. Le maître de l'école présente la page.
-  // Le total (mots + leçons + verbes dus) est le même sur l'accueil et ici : voir `reviewTotals`.
+  // Le total et la durée (mots + leçons + verbes dus) viennent de `reviewTotals` ; la tuile « À revoir » de l'accueil, elle, ne compte que les mots et leur durée.
   import { liveQuery } from 'dexie'
-  import { getUiLang, tx } from '../../engine/langs'
+  import { getTargetLang, tx } from '../../engine/langs'
   import { t } from '../../i18n'
   import { newStartedToday, queueStats, todayQueue, forecast } from '../../engine/queue'
   import { cardsByState } from '../../engine/progress'
@@ -20,7 +20,6 @@
   import Cigogne from '../Cigogne.svelte'
   import Maitre from '../reviser/Maitre.svelte'
   import Icone from '../reviser/Icone.svelte'
-  import { getTargetLang } from '../../engine/langs'
 
   let quizOpen = $state(false)
   let picked = $state<'mots' | 'lecon' | 'verbes' | null>(null)
@@ -84,15 +83,15 @@
       <h2>{t('reviser.vide.titre')}</h2>
       <p class="muted">{t('reviser.vide.texte')}</p>
     </div>
-  {:else if view}
+  {:else if view && $gram && $conj}
     {#if totaux.total > 0 && tab}
       <Maitre pose="presente" phraseId={tab === 'lecon' ? 'reviseLecon' : tab === 'verbes' ? 'reviseVerbes' : 'reviseDebut'}
         texte={tab === 'lecon' ? t('reviser.maitre.lecon') : tab === 'verbes' ? t('reviser.maitre.verbes') : t('reviser.maitre.debut', { n: totaux.total, min: totaux.minutes })} />
 
       {#if onglets.length > 1}
-        <div class="seg" role="tablist" aria-label={t('reviser.onglets.label')}>
+        <div class="seg" role="group" aria-label={t('reviser.onglets.label')}>
           {#each onglets as [id, n] (id)}
-            <button role="tab" aria-selected={tab === id} class:on={tab === id} onclick={() => (picked = id)}>{tabLabel(id)} <small>{n}</small></button>
+            <button aria-pressed={tab === id} class:on={tab === id} onclick={() => (picked = id)}>{tabLabel(id)} <small>{n}</small></button>
           {/each}
         </div>
       {/if}
@@ -136,9 +135,9 @@
 
     <h2 class="sec">{t('reviser.tuiles.titre')}</h2>
     <nav class="tools" aria-label={t('reviser.tuiles.titre')}>
-      <a class="tool" class:vide={!view.stats.newToday} href={view.stats.newToday ? '#/reviser/nouveaux' : undefined} aria-disabled={!view.stats.newToday}>
+      <button class="tool" disabled={!view.stats.newToday} onclick={() => go('reviser', 'nouveaux')}>
         <Icone nom="nouveaux" /><b>{t('reviser.tuiles.nouveaux')}</b><small>{t('reviser.tuiles.nouveauxSous', { n: view.stats.newToday })}</small>
-      </a>
+      </button>
       <button class="tool" onclick={() => (quizOpen = true)}>
         <Icone nom="quiz" /><b>{t('reviser.tuiles.quiz')}</b><small>{t('reviser.tuiles.quizSous')}</small>
       </button>
@@ -187,6 +186,7 @@
   .seg small { font-size: 14px; opacity: .85; }
 
   .deck { position: relative; isolation: isolate; margin: 22px 0 28px; height: clamp(200px, calc(100dvh - 440px), 256px); }
+  .seg + .deck { height: clamp(176px, calc(100dvh - 500px), 256px); }
   .deck > * { position: absolute; inset: 0; border-radius: 22px; background: var(--surface); border: 1px solid var(--line); }
   .deck:not(.stack) { margin-bottom: 20px; }
   .deck.stack { margin-bottom: 38px; }
@@ -201,13 +201,14 @@
   .ro { font-size: 17px; font-weight: 700; color: var(--ocre); }
   .big { min-height: 56px; }
 
-  .fin { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 8px; margin-top: 4px; padding: 26px 20px; min-height: 180px; border-radius: 22px; background: #397040; color: #fff; }
+  .fin { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 8px; margin-top: 14px; padding: 26px 20px; min-height: 180px; border-radius: 22px; background: #397040; color: #fff; }
   .fin .dk, .fin .dh { color: #fff; }
 
   .sec { font-size: 17px; font-weight: 700; margin: 28px 2px 10px; }
   .tools { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
   .tool { background: var(--surface); border: 1px solid var(--card-line, var(--line)); border-radius: 18px; padding: 12px 6px 10px; display: grid; justify-items: center; align-content: start; gap: 4px; text-decoration: none; color: var(--text); min-height: 96px; font: inherit; cursor: pointer; text-align: center; }
-  .tool.vide { opacity: .55; cursor: default; }
+  .tool:disabled { cursor: default; }
+  .tool:disabled :global(.ic) { opacity: .45; }
   .tool b { font-size: 14px; font-weight: 700; line-height: 1.2; }
   .tool small { font-size: 13px; color: var(--text-2); }
 

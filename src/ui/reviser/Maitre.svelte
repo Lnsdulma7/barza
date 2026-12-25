@@ -22,9 +22,9 @@
 </header>
 
 <style>
-  .maitre { position: relative; height: 166px; margin-bottom: 0; }
+  .maitre { position: relative; min-height: 166px; margin-bottom: 0; }
   .maitre img { position: absolute; right: 0; bottom: 0; width: 184px; height: auto; pointer-events: none; }
-  .mg { position: relative; z-index: 1; width: 176px; }
+  .mg { position: relative; z-index: 1; width: 176px; padding-bottom: 8px; }
   h1 { margin: 0; font-size: 28px; font-weight: 800; line-height: 1.2; }
   .bulle { position: relative; margin: 8px 0 0; padding: 10px 12px; border-radius: 16px; background: var(--surface); border: 1px solid var(--card-line, var(--line)); font-size: 15px; line-height: 1.35; color: var(--text); }
   .bulle b { display: block; color: var(--ocre); font-weight: 700; }
