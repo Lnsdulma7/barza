@@ -1,0 +1,522 @@
+{
+ "version": "0.1.0",
+ "lang": "es",
+ "note": "Quête de Barza dans le monde espagnol (folklore d’Espagne, troupe figée par Léo le 2026-12-23). Répliques en espagnol d’Espagne, tutoiement, niveau A2, relues par un relecteur indépendant (non natif), jamais « natif ».",
+ "review": {
+  "status": "doute",
+  "note": "Relecture indépendante (non native) faite le 2026-12-25, 9 corrections appliquées (traductions anglaises des lieux, notions des alliés, lieu de Finisterre, date de l’Home dels Nassos) ; à confirmer : calle del Hombre de Palo à Tolède."
+ },
+ "formatVersion": 3,
+ "sources": [
+  "fr"
+ ],
+ "story": {
+  "title": {
+   "fr": "Le nid vide",
+   "en": "The empty nest"
+  },
+  "brother": "Cocor",
+  "defiBarza": {
+   "text": "Busco a mi hermano. ¿Me dejas pasar?",
+   "fr": "Je cherche mon frère. Tu me laisses passer ?"
+  },
+  "defiBoss": {
+   "text": "¡Entonces demuestra lo que sabes!",
+   "fr": "Alors montre-moi ce que tu sais !"
+  },
+  "finale": {
+   "text": "¡Has venido! Yo también he aprendido español.",
+   "fr": "Tu es venu ! J’ai appris l’espagnol, moi aussi."
+  }
+ },
+ "cities": [
+  {
+   "stage": "madrid",
+   "superBoss": {
+    "id": "perez",
+    "name": "El Ratón Pérez",
+    "lines": {
+     "defi": {
+      "text": "Soy Pérez. Cambio un diente por una pregunta.",
+      "fr": "Je suis Pérez. J’échange une dent contre une question."
+     },
+     "moqueur": {
+      "text": "Fallaste. Ese diente se queda aquí.",
+      "fr": "Raté. Cette dent reste ici."
+     },
+     "touche": {
+      "text": "¡Vaya! Esa estaba bien.",
+      "fr": "Tiens ! Celle-là était bonne."
+     },
+     "vaincu": {
+      "text": "Toma tu diente. Tu hermano pasó por Toledo.",
+      "fr": "Prends ta dent. Ton frère est passé par Tolède."
+     }
+    },
+    "place": {
+     "fr": "calle Arenal",
+     "en": "Calle Arenal"
+    }
+   },
+   "apprendreBoss": {
+    "id": "trasgu",
+    "name": "El Trasgu",
+    "lines": {
+     "defi": {
+      "text": "Me gusta jugar con tus cosas. ¿Y a ti qué te gusta?",
+      "fr": "J’aime jouer avec tes affaires. Et toi, qu’est-ce que tu aimes ?"
+     },
+     "moqueur": {
+      "text": "¡Fallaste! Dime: ¿me gusta o me gustan?",
+      "fr": "Raté ! Dis-moi : « me gusta » ou « me gustan » ?"
+     },
+     "touche": {
+      "text": "Hm… Eso me encanta.",
+      "fr": "Hm… ça, j’adore."
+     },
+     "vaincu": {
+      "text": "Vale. Me molesta perder, pero me gusta tu respuesta.",
+      "fr": "D’accord. Ça m’embête de perdre, mais ta réponse me plaît."
+     }
+    },
+    "topic": {
+     "fr": "Asturies · gustar et encantar",
+     "en": "Asturias · gustar and encantar"
+    }
+   },
+   "souvenir": {
+    "id": "plume",
+    "title": {
+     "fr": "Une plume brodée"
+    }
+   }
+  },
+  {
+   "stage": "toledo",
+   "superBoss": {
+    "id": "palo",
+    "name": "El Hombre de Palo",
+    "lines": {
+     "defi": {
+      "text": "Tic, tac. Soy de madera, pero no me engañas.",
+      "fr": "Tic, tac. Je suis en bois, mais tu ne me trompes pas."
+     },
+     "moqueur": {
+      "text": "Tic, tac… ¡Error! Inténtalo otra vez.",
+      "fr": "Tic, tac… Erreur ! Réessaie."
+     },
+     "touche": {
+      "text": "Mis engranajes tiemblan…",
+      "fr": "Mes engrenages tremblent…"
+     },
+     "vaincu": {
+      "text": "Mi reloj se para. Tu hermano fue a Granada.",
+      "fr": "Mon horloge s’arrête. Ton frère est allé à Grenade."
+     }
+    },
+    "place": {
+     "fr": "calle del Hombre de Palo",
+     "en": "Calle del Hombre de Palo"
+    }
+   },
+   "apprendreBoss": {
+    "id": "encantada",
+    "name": "La Encantada",
+    "lines": {
+     "defi": {
+      "text": "Me levanto, me peino, me miro… ¿Y tú?",
+      "fr": "Je me lève, je me coiffe, je me regarde… Et toi ?"
+     },
+     "moqueur": {
+      "text": "¡Error! Falta el « me ».",
+      "fr": "Erreur ! Il manque le « me »."
+     },
+     "touche": {
+      "text": "Te levantas bien… Casi.",
+      "fr": "Tu te lèves bien… Presque."
+     },
+     "vaincu": {
+      "text": "Te has ganado el agua. Ya me voy a dormir.",
+      "fr": "Tu as gagné l’eau. Moi, je vais dormir."
+     }
+    },
+    "topic": {
+     "fr": "Murcie · verbes pronominaux",
+     "en": "Murcia · reflexive verbs"
+    }
+   },
+   "souvenir": {
+    "id": "ruban",
+    "title": {
+     "fr": "Un ruban rouge"
+    }
+   }
+  },
+  {
+   "stage": "granada",
+   "superBoss": {
+    "id": "tarasca",
+    "name": "La Tarasca",
+    "lines": {
+     "defi": {
+      "text": "¡Fuera de mi camino! Hoy me ponen un vestido nuevo.",
+      "fr": "Hors de mon chemin ! Aujourd’hui, on m’enfile une robe neuve."
+     },
+     "moqueur": {
+      "text": "¡No! ¿Eso es todo lo que sabes?",
+      "fr": "Non ! C’est tout ce que tu sais ?"
+     },
+     "touche": {
+      "text": "Hum… No está mal.",
+      "fr": "Hum… pas mal."
+     },
+     "vaincu": {
+      "text": "Está bien, pasa. Tu hermano siguió hacia el norte.",
+      "fr": "Bon, passe. Ton frère a continué vers le nord."
+     }
+    },
+    "place": {
+     "fr": "plaza de Bib-Rambla",
+     "en": "Plaza de Bib-Rambla"
+    }
+   },
+   "apprendreBoss": {
+    "id": "cuelebre",
+    "name": "El Cuélebre",
+    "lines": {
+     "defi": {
+      "text": "Este tesoro es mío. ¿Y el tuyo?",
+      "fr": "Ce trésor est à moi. Et le tien ?"
+     },
+     "moqueur": {
+      "text": "No, no. Ese no es tu tesoro, es el mío.",
+      "fr": "Non, non. Ce n’est pas ton trésor, c’est le mien."
+     },
+     "touche": {
+      "text": "Tu respuesta es buena… la mía era mejor.",
+      "fr": "Ta réponse est bonne… la mienne était meilleure."
+     },
+     "vaincu": {
+      "text": "Quédate con tu tesoro. Mi cueva es tuya ahora.",
+      "fr": "Garde ton trésor. Ma grotte est à toi, maintenant."
+     }
+    },
+    "topic": {
+     "fr": "Asturies · possessifs",
+     "en": "Asturias · possessives"
+    }
+   },
+   "souvenir": {
+    "id": "bouton",
+    "title": {
+     "fr": "Un bouton de bois"
+    }
+   }
+  },
+  {
+   "stage": "ripoll",
+   "superBoss": {
+    "id": "arnau",
+    "name": "El Comte Arnau",
+    "lines": {
+     "defi": {
+      "text": "Cabalgo cada noche entre llamas. ¿Quién me detiene?",
+      "fr": "Je chevauche chaque nuit dans les flammes. Qui m’arrête ?"
+     },
+     "moqueur": {
+      "text": "¡Ja! Tus palabras no pagan lo que debes.",
+      "fr": "Ha ! Tes mots ne paient pas ce que tu dois."
+     },
+     "touche": {
+      "text": "Las llamas se apagan un poco…",
+      "fr": "Les flammes baissent un peu…"
+     },
+     "vaincu": {
+      "text": "Descanso al fin. Ve a Zaragoza: tu hermano pasó por allí.",
+      "fr": "Je me repose enfin. Va à Saragosse : ton frère y est passé."
+     }
+    },
+    "place": {
+     "fr": "Mataplana",
+     "en": "Mataplana"
+    }
+   },
+   "apprendreBoss": {
+    "id": "nassos",
+    "name": "L’Home dels Nassos",
+    "lines": {
+     "defi": {
+      "text": "Hoy es siete de marzo. Son las tres y diez. ¿Lo repites?",
+      "fr": "Aujourd’hui, c’est le sept mars. Il est trois heures dix. Tu le répètes ?"
+     },
+     "moqueur": {
+      "text": "¡No! Esa no es la hora ni la fecha.",
+      "fr": "Non ! Ce n’est ni l’heure ni la date."
+     },
+     "touche": {
+      "text": "Los números me hacen cosquillas en la nariz…",
+      "fr": "Les chiffres me chatouillent le nez…"
+     },
+     "vaincu": {
+      "text": "Ya es tarde. Buenas noches, viajero.",
+      "fr": "Il se fait tard. Bonne nuit, voyageur."
+     }
+    },
+    "topic": {
+     "fr": "Barcelone · nombres, dates et heure",
+     "en": "Barcelona · numbers, dates and time"
+    }
+   },
+   "souvenir": {
+    "id": "grelot",
+    "title": {
+     "fr": "Un petit grelot"
+    }
+   }
+  },
+  {
+   "stage": "zaragoza",
+   "superBoss": {
+    "id": "berrugon",
+    "name": "El Berrugón",
+    "lines": {
+     "defi": {
+      "text": "¡Soy el más grande de la fiesta! ¿Y tú?",
+      "fr": "Je suis le plus grand de la fête ! Et toi ?"
+     },
+     "moqueur": {
+      "text": "¡Más pequeño que mi nariz! Inténtalo otra vez.",
+      "fr": "Plus petit que mon nez ! Réessaie."
+     },
+     "touche": {
+      "text": "Vaya, eres más listo que yo.",
+      "fr": "Tiens, tu es plus malin que moi."
+     },
+     "vaincu": {
+      "text": "Tienes razón: el más grande eres tú. Ve al monte Anboto.",
+      "fr": "Tu as raison : le plus grand, c’est toi. Va au mont Anboto."
+     }
+    },
+    "place": {
+     "fr": "plaza del Pilar",
+     "en": "Plaza del Pilar"
+    }
+   },
+   "apprendreBoss": {
+    "id": "serrana",
+    "name": "La Serrana de la Vera",
+    "lines": {
+     "defi": {
+      "text": "Este camino es para mí, y paso por aquí. ¿Y tú, por qué vienes?",
+      "fr": "Ce chemin est pour moi, et je passe par ici. Et toi, pourquoi viens-tu ?"
+     },
+     "moqueur": {
+      "text": "¡Error! ¿Por o para?",
+      "fr": "Erreur ! « por » ou « para » ?"
+     },
+     "touche": {
+      "text": "Hm… Hablas bien para ser un pájaro.",
+      "fr": "Hm… tu parles bien pour un oiseau."
+     },
+     "vaincu": {
+      "text": "Pasa por mi sierra. Este camino es para ti.",
+      "fr": "Passe par ma montagne. Ce chemin est pour toi."
+     }
+    },
+    "topic": {
+     "fr": "Estrémadure · por et para",
+     "en": "Extremadura · por and para"
+    }
+   },
+   "souvenir": {
+    "id": "epingle",
+    "title": {
+     "fr": "Une épingle brodée"
+    }
+   }
+  },
+  {
+   "stage": "anboto",
+   "superBoss": {
+    "id": "mari",
+    "name": "Mari",
+    "lines": {
+     "defi": {
+      "text": "Pregunta con cuidado. Si fallas, llueve granizo.",
+      "fr": "Demande avec soin. Si tu te trompes, il grêle."
+     },
+     "moqueur": {
+      "text": "¡Falso! Ya se oyen los truenos.",
+      "fr": "Faux ! On entend déjà le tonnerre."
+     },
+     "touche": {
+      "text": "El cielo se aclara un poco…",
+      "fr": "Le ciel s’éclaircit un peu…"
+     },
+     "vaincu": {
+      "text": "Basta de tormenta. Tu hermano bajó a Cantabria.",
+      "fr": "Assez d’orage. Ton frère est descendu en Cantabrie."
+     }
+    },
+    "place": {
+     "fr": "cima del Anboto",
+     "en": "Anboto summit"
+    }
+   },
+   "apprendreBoss": {
+    "id": "gamusino",
+    "name": "El Gamusino",
+    "lines": {
+     "defi": {
+      "text": "Nadie me ha visto nunca. ¿Tú me ves?",
+      "fr": "Personne ne m’a jamais vu. Et toi, tu me vois ?"
+     },
+     "moqueur": {
+      "text": "¡Error! Nadie lo sabe, ni tú.",
+      "fr": "Erreur ! Personne ne le sait, toi non plus."
+     },
+     "touche": {
+      "text": "No veo nada… ¡pero lo has dicho bien!",
+      "fr": "Je ne vois rien… mais tu l’as bien dit !"
+     },
+     "vaincu": {
+      "text": "Nadie me había ganado nunca. Ya no me escondo.",
+      "fr": "Personne ne m’avait jamais battu. Je ne me cache plus."
+     }
+    },
+    "topic": {
+     "fr": "Partout · négation et indéfinis",
+     "en": "Everywhere · negation and indefinites"
+    }
+   },
+   "souvenir": {
+    "id": "fil",
+    "title": {
+     "fr": "Un fil d’or"
+    }
+   }
+  },
+  {
+   "stage": "cantabria",
+   "superBoss": {
+    "id": "ojancanu",
+    "name": "El Ojáncanu",
+    "lines": {
+     "defi": {
+      "text": "Un solo ojo, un solo pelo blanco. ¿Te atreves?",
+      "fr": "Un seul œil, un seul poil blanc. Tu oses ?"
+     },
+     "moqueur": {
+      "text": "¡Ja, ja! ¡Qué torpe eres!",
+      "fr": "Ha, ha ! Que tu es maladroit !"
+     },
+     "touche": {
+      "text": "¡Ay! Cuidado con mi pelo.",
+      "fr": "Aïe ! Attention à mon poil."
+     },
+     "vaincu": {
+      "text": "Está bien, pasa. Tu hermano sigue hacia el oeste, hasta el mar.",
+      "fr": "Bon, passe. Ton frère continue vers l’ouest, jusqu’à la mer."
+     }
+    },
+    "place": {
+     "fr": "Cabuérniga",
+     "en": "Cabuérniga"
+    }
+   },
+   "apprendreBoss": {
+    "id": "garoe",
+    "name": "El Garoé",
+    "lines": {
+     "defi": {
+      "text": "Estoy recogiendo la niebla. ¿Qué estás haciendo tú?",
+      "fr": "Je recueille la brume. Et toi, que fais-tu ?"
+     },
+     "moqueur": {
+      "text": "¡Mal! Se dice « estoy hablando ».",
+      "fr": "Raté ! On dit « estoy hablando »."
+     },
+     "touche": {
+      "text": "Sigues aprendiendo… gota a gota.",
+      "fr": "Tu continues d’apprendre… goutte à goutte."
+     },
+     "vaincu": {
+      "text": "Estoy dando agua a todos. Bebe, te la has ganado.",
+      "fr": "Je donne de l’eau à tout le monde. Bois, tu l’as gagnée."
+     }
+    },
+    "topic": {
+     "fr": "El Hierro · estar et le gérondif",
+     "en": "El Hierro · estar and the gerund"
+    }
+   },
+   "souvenir": {
+    "id": "grappe",
+    "title": {
+     "fr": "Un grain de raisin"
+    }
+   }
+  },
+  {
+   "stage": "finisterre",
+   "superBoss": {
+    "id": "compana",
+    "name": "A Santa Compaña",
+    "lines": {
+     "defi": {
+      "text": "De noche nadie pasa. Responde, y la procesión se detiene.",
+      "fr": "La nuit, personne ne passe. Réponds, et la procession s’arrête."
+     },
+     "moqueur": {
+      "text": "Mal. La procesión sigue.",
+      "fr": "Faux. La procession continue."
+     },
+     "touche": {
+      "text": "Las luces tiemblan…",
+      "fr": "Les lumières vacillent…"
+     },
+     "vaincu": {
+      "text": "La noche termina. Tu hermano te espera en el faro.",
+      "fr": "La nuit se termine. Ton frère t’attend au phare."
+     }
+    },
+    "place": {
+     "fr": "cabo de Finisterre",
+     "en": "Cape Finisterre"
+    }
+   },
+   "apprendreBoss": {
+    "id": "meiga",
+    "name": "A Meiga",
+    "lines": {
+     "defi": {
+      "text": "Ha llegado un pájaro. Antes, nadie había llegado. ¿Y tú?",
+      "fr": "Un oiseau est arrivé. Avant, personne n’était arrivé. Et toi ?"
+     },
+     "moqueur": {
+      "text": "No. ¿Había, ha, han? Elige bien.",
+      "fr": "Non. « había », « ha », « han » ? Choisis bien."
+     },
+     "touche": {
+      "text": "Has estudiado, lo noto. Hay magia en tus palabras.",
+      "fr": "Tu as étudié, ça se voit. Il y a de la magie dans tes mots."
+     },
+     "vaincu": {
+      "text": "Hay un camino abierto. Tu hermano ha pasado por aquí.",
+      "fr": "Un chemin est ouvert. Ton frère est passé par ici."
+     }
+    },
+    "topic": {
+     "fr": "Galice · haber, passé composé et plus-que-parfait",
+     "en": "Galicia · haber, perfect and pluperfect"
+    }
+   },
+   "souvenir": {
+    "id": "nid",
+    "title": {
+     "fr": "Un brin du nid"
+    }
+   }
+  }
+ ]
+}

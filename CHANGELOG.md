@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.253.0 — 2026-12-25
+
+Monde espagnol (code, pas encore proposé dans les Réglages) : voyage de 8 étapes et 6 alliés (Carmen, Paco, Lola, Jordi, Nerea, Xoán), quête de 16 boss (8 boss de ville, 8 boss d’Apprendre) avec leurs répliques, 88 dessins (alliés et boss, 4 humeurs chacun) tirés des maquettes figées, choix du monde par la langue apprise.
+
+- Relecture indépendante (non native) des répliques : 9 corrections ; les icônes de culture des étapes réutilisent provisoirement celles du monde anglais (à redessiner)
+- Contrôles : voyage et quête espagnols dans check:content et tests/voyage-es
+
 ## 0.252.0 — 2026-12-25
 
 Traductions anglaises du contenu relues par des agents relecteurs indépendants (non natifs) : 74 erreurs certaines et 495 améliorations corrigées (américain, faux sens, calques, mots roumains cités). Détail et doutes dans docs/relecture/en-traductions-ui.md. Le français est inchangé.
