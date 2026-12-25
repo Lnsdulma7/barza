@@ -1,0 +1,53 @@
+<script lang="ts">
+  // Ce que le sujet contient (tout est inclus). Le 2e et le 3e sujet seront dans la formule Plus, pas encore ouverte.
+  import { t } from '../../i18n'
+  import type { Subject } from '../../engine/examen'
+  import { EXAM_PLUS_OUVERT, MAX_SUBJECTS } from '../../engine/examen'
+  import { go } from '../router.svelte'
+  import { draft } from './draft.svelte'
+
+  let { subjects }: { subjects: Subject[] } = $props()
+  let soon = $state(false)
+
+  function add() {
+    if (!EXAM_PLUS_OUVERT) soon = true
+    else go('accueil', 'examen/sujet')
+  }
+  const next = () => go('accueil', subjects[0].levels.length > 1 ? 'examen/niveau' : 'examen/date')
+</script>
+
+<h1>{subjects.map((s) => s.title).join(' + ')}</h1>
+<p class="muted">{t('examen.notions.inclus')}</p>
+{#each subjects as s (s.id)}
+  <ul>
+    {#each s.notions as n}
+      <li><span class="case" aria-hidden="true">✓</span><span><b>{n.title}</b>{#if n.example}<small>{n.example}</small>{/if}</span></li>
+    {/each}
+  </ul>
+{/each}
+<span class="muted count">{t('examen.notions.sujets', { n: draft.subjects.length })}</span>
+{#each Array.from({ length: MAX_SUBJECTS - 1 }, (_, i) => i + 2) as rang}
+  {#if rang > subjects.length}
+    <button class="opt plus" disabled={rang > subjects.length + 1} onclick={add}>
+      <b>{t('examen.notions.ajouter', { rang })}</b>
+      <small>{rang === 2 ? t('examen.notions.ajouterSous') : t('examen.notions.jusqua')}</small>
+      <em>{t('examen.plus')}</em>
+    </button>
+  {/if}
+{/each}
+{#if soon}<p class="muted" role="status">{t('examen.notions.plusBientot')}</p>{/if}
+<div class="grow"></div>
+<button class="exam-cta" onclick={next}>{t('examen.continuer')}</button>
+
+<style>
+  ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+  li { display: flex; gap: 12px; align-items: center; min-height: 56px; padding: 8px 16px; border-radius: 18px; background: color-mix(in srgb, var(--exam) 12%, var(--surface)); }
+  .case { width: 24px; height: 24px; flex: none; border-radius: 7px; display: grid; place-items: center; background: var(--exam); color: var(--exam-on); font-weight: 800; font-size: 14px; }
+  li b { display: block; }
+  li small { font-size: 13px; color: var(--text-2); }
+  .count { font-size: 14px; margin-top: 8px; }
+  .plus { position: relative; padding-right: 76px !important; }
+  .plus:disabled { opacity: .55; cursor: default; }
+  em { position: absolute; right: 16px; top: 50%; transform: translateY(-50%); font-style: normal; font-size: 12px; font-weight: 800; background: var(--exam); color: var(--exam-on); border-radius: 6px; padding: 2px 6px; }
+  .grow { flex: 1; }
+</style>

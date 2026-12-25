@@ -22,6 +22,7 @@
     answerGram, givenText, gradeGram, isGramRetry, skipGram, lessonQuestions, MASTERY_RATIO, recallQuestions, startGramSession, themeOfLesson,
     type GramQuestion, type GramSession,
   } from '../../engine/grammar'
+  import type { ExamRun } from '../examen/run'
   import type { Skill } from '../../engine/skills'
   import type { LessonItem } from '../../engine/content-types'
   import { seededRng, type Verdict } from '../../engine/quiz'
@@ -63,7 +64,8 @@
 
   /** `rappel` : 3 exercices tirés au hasard, pour la carte de révision de la leçon (« À revoir »). */
   /** `boss` (v0.14) : combat contre un boss de grammaire (`bossId`), sans deuxième essai. */
-  let { lessonId = '', mode = 'lecon', bossId }: { lessonId?: string; mode?: 'lecon' | 'rappel' | 'boss'; bossId?: string } = $props()
+  /** `exam` : série de « Préparer mon examen » (questions déjà choisies, fin gérée par l'écran appelant). */
+  let { lessonId = '', mode = 'lecon', bossId, exam }: { lessonId?: string; mode?: 'lecon' | 'rappel' | 'boss'; bossId?: string; exam?: ExamRun } = $props()
   let recall = $derived(mode === 'rappel')
   const boss = untrack(() => (mode === 'boss' && bossId ? GRAM_BOSS_BY_ID.get(bossId) : undefined))
   // Musique de combat (v0.17) : tout au long de l'épreuve, coupée en fondu à la fin.
@@ -104,7 +106,7 @@
   async function openExplication() {
     const id = q ? (lessonOf.get(q.exerciseId) ?? lessonId) : lessonId
     // La leçon de l'exercice en cours n'est pas toujours celle de la session (rappel, boss).
-    lessonQ = id === lesson?.id ? lesson : ((await loadLesson(id)) ?? lesson)
+    lessonQ = id === lesson?.id ? lesson : (exam?.idx.lessonById.get(id) ?? (await loadLesson(id)) ?? lesson)
     explication = true
   }
   function closeExplication() {
@@ -142,17 +144,18 @@
     bossOver = undefined
     bossMood = 'defi'
     bossRetenir = []
-    const c = await loadGrammarContext()
+    const c = exam ? { idx: exam.idx } : await loadGrammarContext()
     lessonOf = c.idx.lessonOfExercise
-    lesson = c.idx.lessonById.get(boss ? boss.lessons[0] : lessonId)
+    lesson = c.idx.lessonById.get(boss ? boss.lessons[0] : (exam?.lessonId ?? lessonId))
     const rng = seededRng(Date.now())
-    const saved = boss ? undefined : takePaused<Saved>(location.hash)
+    const saved = boss || exam ? undefined : takePaused<Saved>(location.hash)
     if (boss) s = startGramSession(bossQuestions(boss, c.idx, rng))
     else if (saved) {
       s = saved.data.s
       since = new Date(saved.data.since)
       lostHearts = saved.data.lost
-    } else s = startGramSession(lesson ? (recall ? recallQuestions(lesson, c.idx, rng) : lessonQuestions(lesson, c.idx, rng)) : [])
+    } else if (exam) s = startGramSession(exam.questions)
+    else s = startGramSession(lesson ? (recall ? recallQuestions(lesson, c.idx, rng) : lessonQuestions(lesson, c.idx, rng)) : [])
     graded = false
     skill = undefined
     reset()
@@ -172,6 +175,8 @@
     if (finished && s.total > 0 && !graded && !boss) {
       graded = true
       feedback('fin')
+      // Préparation d'examen : ni le chemin du jour ni la carte de rappel des leçons ne bougent.
+      if (exam) return exam.onDone({ firstTry: s.firstTry, total: s.total, lost: lostHearts, since, cap: obj.cap })
       bumpChemin('apprendre')
       recordLessonResult(lessonId, s.firstTry / s.total).then((sk) => (skill = sk))
     }
@@ -277,7 +282,7 @@
   async function next() {
     if (!q || (!verdict && !cut)) return
     stopSpeech()
-    s = cut ? skipGram(s) : answerGram(s, verdict!, !boss)
+    s = cut ? skipGram(s) : answerGram(s, verdict!, !boss && exam?.retry !== false)
     reset()
     // Aux trois quarts, une seule fois, jamais en combat de boss : Barza encourage (pas de gain).
     if (!boss && shouldEncourage(s.answered, s.total, cheered)) { cheered = true; cheer = true }
@@ -307,10 +312,11 @@
   }
 
   // Lancée depuis « Aujourd'hui » : la fin enchaîne sur la conjugaison, quitter ramène à l'accueil.
-  const flow = !boss && inFlow()
+  const flow = !boss && !exam && inFlow()
   function quit() {
     if (flow && !finished) { endFlow(); return go('accueil') }
-    if (boss) go('apprendre', `grammaire/boss/${boss.id}`)
+    if (exam) exam.onQuit()
+    else if (boss) go('apprendre', `grammaire/boss/${boss.id}`)
     else go('apprendre', `grammaire/lecon/${encodeURIComponent(lessonId)}`)
   }
 
@@ -343,6 +349,8 @@
     <!-- Boss vaincu : pas de compte des cœurs restants (demande de Léo, 2026-12-22). -->
     {#if bossOver !== 'gagne'}<CoeursFin lost={lostHearts} />{/if}
   </BossFin>
+{:else if finished && exam}
+  <!-- Fin gérée par ExamSession. -->
 {:else if finished}
   <!-- S3 · Fin de la leçon -->
   <section class="end">
@@ -409,12 +417,12 @@
     {:else}
     <div class="meta">
       <span class="meta-l">
-        <span class="muted small12">{recall ? t('gramSession.rappel') : t('gramSession.lecon')} · {tx(lesson?.title)}{isGramRetry(q) ? ` · ${t('quiz.deuxiemeEssai')}` : ''}</span>
+        <span class="muted small12">{exam ? exam.label : recall ? t('gramSession.rappel') : t('gramSession.lecon')} · {exam ? exam.title : tx(lesson?.title)}{isGramRetry(q) ? ` · ${t('quiz.deuxiemeEssai')}` : ''}</span>
         {#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}
       </span>
       <Combo {since} />
     </div>
-    <div class="ghost-l"><FantomeChip kind="grammaire" {since} tick={s.answered} /></div>
+    <div class="ghost-l">{#if !exam}<FantomeChip kind="grammaire" {since} tick={s.answered} />{/if}</div>
     {/if}
     <ObjetsBarre {obj} qKey={verdict || cut ? undefined : q.key} started={s.answered > 0 || !!verdict} lanternOk={q.kind !== 'error-spot'} onlantern={onLantern}
       onsword={boss ? undefined : onSword} place={boss ? undefined : 'grammaire'} />
@@ -513,7 +521,7 @@
         </button>
         <div class="split" aria-hidden="true"></div>
         <button class="btn block big" onclick={next}>{t('quiz.correction.continuer')}</button>
-        {#if verdict === 'faux' && !isGramRetry(q) && !boss && !prot}
+        {#if verdict === 'faux' && !isGramRetry(q) && !boss && !prot && exam?.retry !== false}
           <span class="muted small12 center">{t('gramSession.reviendra')}</span>
         {/if}
       </div>
@@ -569,7 +577,7 @@
 {/if}
 
 {#if gate && q && !finished}
-  <PlusDeCoeurs question={Math.min(s.answered + 1, s.total)} nom={boss ? 'combat' : recall ? 'rappel' : 'leçon'} keep={!boss} onresume={() => (gate = false)} onquit={leave} />
+  <PlusDeCoeurs question={Math.min(s.answered + 1, s.total)} nom={boss ? 'combat' : recall ? 'rappel' : 'leçon'} keep={!boss && !exam} onresume={() => (gate = false)} onquit={leave} />
 {/if}
 
 <style>

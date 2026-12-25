@@ -102,6 +102,9 @@ Palette « Broderie » : bruns chauds, rouge corail et ocre. Le thème de base e
 ### Named Rules
 **The Verdict Rule.** La couleur d'un résultat remplit le bandeau ; on ne la dessine jamais en contour autour d'une carte.
 
+### Préparation d'examen (violet)
+`--exam` (#6a3fb8), `--exam-ombre`, `--exam-on` (blanc), identiques dans tous les thèmes. Réservé à « Préparer mon examen » : pastille flottante, tuile de l'accueil, carte de session personnalisée, boutons de l'assistant. Toujours en aplat avec du blanc dessus, jamais en couleur de texte sur fond sombre.
+
 ## Typography
 **Font:** Plus Jakarta Sans (repli system-ui), pour les titres comme pour le texte.
 

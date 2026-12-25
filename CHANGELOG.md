@@ -1,12 +1,20 @@
 # Changelog
 
-## 0.222.0 — 2026-12-25
+## 0.224.0 — 2026-12-25
 
 Priorités de l'apprenant. Après le bilan du test, une page demande ce qu'il veut travailler (compréhension écrite et orale, expression écrite et orale, grammaire, conjugaison, vocabulaire, « Tout travailler »), modifiable ensuite dans les Réglages. La session du jour donne environ les deux tiers de ses exercices à ces choix ; les révisions et le reste continuent. Rien de coché : la session ne change pas.
 
 - Grammaire et conjugaison entrent dans la session (leçon où il y a des erreurs, temps le plus raté de la semaine)
 - Expression orale : choix gardé pour la formule Plus, sans effet aujourd'hui
 - La conjugaison n'a pas encore de contenu en anglais : cocher cette case n'y change rien
+
+## 0.223.0 — 2026-12-25
+
+« Préparer mon examen » : on choisit le sujet de son cours et la date de l'examen, et la session du jour devient violette et se concentre dessus (la notion, des exercices, un défi ; contrôle blanc la veille). La progression normale est mise en pause puis reprend au même endroit ; l'XP compte toujours. Accès par une pastille violette et une tuile en bas de l'accueil. Après l'examen, l'app demande comment il s'est passé. Sujets disponibles : le prétérit anglais (8 leçons, 141 exercices) et, en roumain, les thèmes de grammaire déjà dans Apprendre. Plusieurs sujets à la fois : bientôt, avec la formule Plus.
+
+## 0.222.0 — 2026-12-25
+
+Contenu anglais, lot 3 : « L'idée » et « Le piège » des 64 leçons (anglais et roumain) ont une version `en`, sans renvoi au français dans les leçons d'anglais. Restent : corps des leçons, pas à pas, scènes, réponses du test de niveau, gloses.
 
 ## 0.221.0 — 2026-12-25
 

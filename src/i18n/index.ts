@@ -76,7 +76,7 @@ function localizeCurrency(key: string, text: string, ui: LangCode): string {
   if (!/lei/i.test(text)) return text
   const name = currencyName(getTargetLang(), ui)
   if (name === 'lei' || CURRENCY_FIXED_PREFIXES.some((p) => key.startsWith(p))) return text
-  return text.replace(/\blei\b/g, name).replace(/\bLei\b/g, name[0].toUpperCase() + name.slice(1)).replace(/\bLEI\b/g, name.toUpperCase())
+  return text.replace(/(?<!\{)\blei\b/g, name).replace(/\bLei\b/g, name[0].toUpperCase() + name.slice(1)).replace(/\bLEI\b/g, name.toUpperCase())
 }
 
 /** Clés d'un catalogue, pour les contrôles. */
