@@ -8,6 +8,7 @@
   import { allyShort } from '../../i18n/helpers'
   import { dayKey } from '../../engine/xp'
   import { correctedText, countSentences, journalLeft, JOURNAL_MAX_CHARS, parseCorrection, topicOf, verdictOf, type JournalCorrection, type JournalUsage } from '../../engine/journal'
+  import { topicKey } from '../../engine/visites'
   import { simulatedJournalProvider } from '../../engine/journal-ai'
   import { loadConvPrefs, setAiConsent } from '../../db/conversation-data'
   import { addJournalKeep, countJournalUse, getJournalEntry, loadJournalUsage, saveJournalEntry } from '../../db/journal-data'
@@ -176,7 +177,7 @@
   <section class="page">
     <div class="top">
       {@render quit()}
-      <span class="tt">{t(`journal.sujets.${prompt}.titre` as MessageKey)}</span>
+      <span class="tt">{t(`journal.sujets.${topicKey(prompt)}.titre` as MessageKey)}</span>
     </div>
     <textarea bind:value={text} lang="ro" maxlength={JOURNAL_MAX_CHARS} placeholder={t('journal.placeholder')} aria-label={t('journal.zoneAria')} autocapitalize="sentences" autocorrect="off" spellcheck="false"></textarea>
     <p class="meta"><span>{t('journal.phrases', { n: sentences })}</span>{#if aiOn && left <= 1}<span>{t('journal.restantes', { n: left })}</span>{/if}</p>

@@ -41,7 +41,10 @@ export const TOPIC_OF_STORY: Record<string, string> = {
 }
 export const GENERIC_TOPIC = 'vHistoire'
 
-export const topicOfStory = (id: string): string => TOPIC_OF_STORY[id] ?? GENERIC_TOPIC
+/** Sujet propre à l'histoire ; sans sujet dédié : « vHistoire:<id> », unique par histoire (le titre vient de `topicKey`). */
+export const topicOfStory = (id: string): string => TOPIC_OF_STORY[id] ?? `${GENERIC_TOPIC}:${id}`
+/** Clé du catalogue `journal.sujets` pour un sujet. */
+export const topicKey = (topic: string): string => topic.split(':')[0]
 
 export function buildVisit(i: VisitInput): Visit {
   const topic = topicOfStory(i.story.id)

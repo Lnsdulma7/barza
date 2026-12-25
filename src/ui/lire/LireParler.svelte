@@ -9,7 +9,7 @@
   import { listJournal } from '../../db/journal-data'
   import { CONVERSATIONS } from '../../db/conversation-data'
   import { wordCount } from '../../engine/histoires'
-  import { buildVisit, currentVisit, CONV_OF_STORY, type Visit } from '../../engine/visites'
+  import { buildVisit, currentVisit, topicKey, CONV_OF_STORY, type Visit } from '../../engine/visites'
   import { allySprite } from '../voyage/assets'
   import { convLive } from '../conversation/store'
   import { storiesLive } from './store'
@@ -55,7 +55,7 @@
     return s.done ? t('lireParler.visite.ecrireFait') : t('lireParler.visite.ecrireSous')
   }
   const title = (v: Visit, kind: string): string =>
-    kind === 'lire' ? v.story.title : kind === 'parler' ? t('lireParler.visite.parlerTitre', { nom: nom(v) }) : t(`journal.sujets.${v.topic}.titre` as never)
+    kind === 'lire' ? v.story.title : kind === 'parler' ? t('lireParler.visite.parlerTitre', { nom: nom(v) }) : t(`journal.sujets.${topicKey(v.topic)}.titre` as never)
 </script>
 
 <section>
@@ -142,15 +142,15 @@
   .fin { margin: 0; font-size: 15px; }
   ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
   li { display: grid; gap: 10px; }
-  .step { display: flex; align-items: center; gap: 12px; min-height: 64px; padding: 10px 12px; border-radius: 14px; background: var(--surface-2); color: var(--text); text-decoration: none; }
-  li.cur .step { box-shadow: inset 0 0 0 2px var(--accent-btn); }
-  .tn { flex: none; width: 32px; height: 32px; border-radius: 999px; display: grid; place-items: center; font-weight: 800; font-size: 15px; background: var(--surface); color: var(--text-2); }
+  li + li { border-top: 1px solid var(--line); padding-top: 10px; }
+  .step { display: flex; align-items: center; gap: 12px; min-height: 64px; padding: 10px 12px; border-radius: 14px; background: none; color: var(--text); text-decoration: none; }
+  .tn { flex: none; width: 32px; height: 32px; border-radius: 999px; display: grid; place-items: center; font-weight: 800; font-size: 15px; background: var(--surface-2); color: var(--text); }
   li.ok .tn { background: var(--juste, #2f7a28); color: #fff; }
   li.cur .tn { background: var(--accent-btn); color: #fff; }
-  .k { font-size: 13px; font-weight: 700; color: var(--text-2); text-transform: uppercase; letter-spacing: .04em; }
+  .k { font-size: 14px; font-weight: 700; color: var(--accent-soft, var(--text-2)); }
   .t { font-size: 17px; font-weight: 700; line-height: 1.3; }
   .s { font-size: 14px; line-height: 1.4; color: var(--text-2); }
-  .go { min-height: 56px; text-decoration: none; }
+  .go, .go:hover, .go:visited { min-height: 56px; text-decoration: none; }
   .hs { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 4px; scrollbar-width: none; }
   .vis { flex: none; width: 150px; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; padding: 12px; border: 0; border-radius: 18px; background: var(--surface); color: var(--text); font: inherit; text-align: left; cursor: pointer; }
   .vis .t { font-size: 16px; }

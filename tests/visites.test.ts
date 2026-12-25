@@ -16,7 +16,8 @@ describe('visites', () => {
   it('sans conversation : deux temps', () => {
     const v = buildVisit({ ...base, story: story('hist.a1.en-bakery'), progress: undefined, convId: undefined })
     expect(v.steps.map((s) => s.kind)).toEqual(['lire', 'ecrire'])
-    expect(v.topic).toBe(GENERIC_TOPIC)
+    expect(v.topic).toBe(`${GENERIC_TOPIC}:hist.a1.en-bakery`)
+    expect(buildVisit({ ...base, story: story('hist.a2.en-train'), progress: undefined, convId: undefined }).topic).not.toBe(v.topic)
   })
   it('la suite passe de l’histoire à la conversation puis au texte', () => {
     const s = story('hist.b1.placintele-bunicii')
