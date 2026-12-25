@@ -10,6 +10,7 @@
     bravo         : … src/assets/bravo/bravo 78 90          (sources : dossier du projet, scene-bravo/src/)
     retour        : … src/assets/retour/retour                 (sources : dossier du projet, scene-retour/images/ ; deux ombres)
     promesse      : … src/assets/onboarding/promesse 72 90  (sources : dossier du projet, scene-promesse/src/)
+    villes        : … src/assets/villes/film-<1 à 9> 60 100    (sources : dossier du projet, villes-debloquees/film-etape-<n>/images-540x1170.tar)
     vulpita       : … src/assets/onboarding/vulpita 72 90   (sources : dossier du projet, scene-promesse/src/)
 
 Le dossier contient 000.png, 001.png…, meta.json ({ segment: [première image, nombre d'images] })

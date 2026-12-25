@@ -61,6 +61,8 @@
   import Records from './ui/succes/Records.svelte'
   import Martisor from './ui/succes/Martisor.svelte'
   import { journeyLive } from './ui/voyage/store'
+  import FilmVisite from './ui/villes/FilmVisite.svelte'
+  import FilmRevu from './ui/villes/FilmRevu.svelte'
   import Fete from './ui/fetes/Fete.svelte'
   import FeteGram from './ui/fetes/FeteGram.svelte'
   import SuperBossIntro from './ui/boss/SuperBossIntro.svelte'
@@ -90,7 +92,7 @@
   let inSession = $derived(
     onboarding.open ||
       (route.tab === 'reviser' && (route.sub === 'session' || route.sub === 'douce' || route.sub === 'quiz')) ||
-      (route.tab === 'accueil' && /^(jeu|jour|marche|duel)(\/|$)/.test(route.sub)) ||
+      (route.tab === 'accueil' && /^(jeu|jour|marche|duel|film)(\/|$)/.test(route.sub)) ||
       (route.tab === 'profil' && route.sub.startsWith('coffre/')) ||
       (route.tab === 'lire' && (ORAL_OUVERT ? /^(histoire|repeter|conversation|journal)\// : /^(histoire|conversation|journal)\//).test(route.sub)) ||
       (route.tab === 'apprendre' &&
@@ -101,9 +103,14 @@
     document.documentElement.classList.toggle('no-tabbar', inSession)
   })
 
-  // S5 : récompense (étape, palier) montrée hors des sessions, au retour sur un écran calme.
+  // S5 : nouveau palier fêté hors des sessions, au retour sur un écran calme. Une ville ouverte attend la visite de « Ta route ».
   const journey = journeyLive()
-  let reward = $derived(!inSession && $journey?.pending ? $journey.pending : undefined)
+  // « Ta route » : le film qui attend passe à l'ouverture de la page, un seul par visite.
+  let surTaRoute = $derived(route.tab === 'accueil' && route.sub === 'voyage')
+  let filmMontre = $state(false)
+  $effect(() => { if (!surTaRoute) filmMontre = false })
+  let filmEnCours = $derived(surTaRoute && !filmMontre && !!$journey && (!!$journey.film || !!$journey.pendingEtape))
+  let reward = $derived(!inSession && !filmEnCours && $journey?.pending ? $journey.pending : undefined)
 
   const settings = liveQuery(() => db.settings.get('me'))
   // Vestiaire (v0.12.5) : thème, frise et timbre portés.
@@ -173,6 +180,8 @@
       <Duel />
     {:else if route.sub.startsWith('marche/')}
       {#key route.sub}<Marche marcheId={route.sub.slice(7)} />{/key}
+    {:else if route.sub.startsWith('film/')}
+      {#key route.sub}<FilmRevu chemin={route.sub.slice(5)} />{/key}
     {:else if route.sub === 'calendrier'}
       <Serie back="#/accueil" />
     {:else if route.sub === 'trophees'}
@@ -298,7 +307,9 @@
 {#if !inSession}<TabBar />{/if}
 {/if}
 
-{#if reward && $journey}
+{#if filmEnCours && $journey}
+  <FilmVisite ctx={$journey} onfini={() => (filmMontre = true)} />
+{:else if reward && $journey}
   {#key reward.kind + reward.index}<Recompense {reward} ctx={$journey} />{/key}
 {:else if !inSession && route.tab === 'accueil'}
   <Martisor />

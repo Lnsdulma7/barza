@@ -16,6 +16,8 @@ export interface OptionsFilm {
   fixe: number
   /** Images décodées gardées en mémoire : au moins la plus longue boucle et l'avance. */
   gardees: number
+  /** Attente maximale des images, en millisecondes (4 s sans précision). */
+  attente?: number
 }
 
 /** Images décodées d'avance. */
@@ -60,7 +62,7 @@ export class Film {
       this.secours = true
       chargement.abort()
     }
-    const limite = setTimeout(() => abandonner(new Error('Images trop longues à venir')), ATTENTE_MAX)
+    const limite = setTimeout(() => abandonner(new Error('Images trop longues à venir')), this.options.attente ?? ATTENTE_MAX)
 
     const lancer = async () => {
       const pellicule = new Pellicule(await this.options.charger(chargement.signal), this.options.gardees)

@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.217.0 — 2026-12-25
+
+Les films de « Ta route » : un court film par ville, avec les sons de l'appli, où Barza suit la trace de Cocor, et un neuvième pour les retrouvailles. Le premier passe à la toute première visite de « Ta route », les autres quand on y revient après l'ouverture d'une ville (XP et super boss), un seul par visite et toujours dans l'ordre. Sur l'accueil, la tuile du voyage l'annonce avec l'étiquette « Nouvelle ville » (ou « Nouvelle histoire »), qui rebondit doucement trois fois. Le film remplace la page « Nouvelle étape », qui ne s'ouvre plus toute seule : le coffre, le sac et l'allié arrivent à la fin du film. Hors connexion, si les images ne sont pas encore là, l'ancienne page prend le relais et le film attend la prochaine visite.
+
+- Mêmes images pour toutes les langues : seuls les bulles et les noms changent (roumain et anglais prêts)
+- « Revoir l'histoire » sur la page de chaque étape ; « Passer » pendant le film ; animations réduites : dernière image seulement
+- Images hors du précache (2 à 6 Mo par film), préparées d'avance quand un film attend, puis gardées pour les revoir sans réseau
+
 ## 0.216.0 — 2026-12-25
 
 Fêtes du monde anglais : quand on apprend l'anglais, l'appli fête le Nouvel An, Burns Night, la Saint-Valentin, Pancake Day, la Saint-Patrick, Pâques, le 4 juillet, Halloween, Bonfire Night, Remembrance Day (sobre, sans musique ni confettis), Thanksgiving, Noël (carte de la troupe anglaise) et Boxing Day, avec leurs anniversaires. Chaque fête a son icône, ses couleurs, son vœu, son menu de fête (mots, grammaire, quiz) et 3 tenues de fête pour les objets (39 nouveaux dessins origami). Les fêtes roumaines ne s'affichent plus dans le monde anglais. Nouvelles règles de date : Pâques occidental, Pancake Day (Pâques moins 47 jours) et Thanksgiving (4e jeudi de novembre). 15 packs de mots et de culture, à relire par un natif.
