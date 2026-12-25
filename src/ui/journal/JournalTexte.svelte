@@ -17,6 +17,8 @@
   import InfoPage from '../conversation/InfoPage.svelte'
 
   let { id }: { id: string } = $props()
+  // « nouveau~vPiata » : un nouveau texte sur le sujet d'une visite de Lire & parler.
+  const [idBase, sujetVisite] = id.split('~')
   const day = dayKey(new Date())
   const nom = allyShort('bunica')
   const provider = simulatedJournalProvider()
@@ -26,7 +28,7 @@
   type Phase = 'charge' | 'ecrire' | 'consent' | 'reseau' | 'plafond' | 'attente' | 'resultat' | 'absent'
   let phase = $state<Phase>('charge')
   let entryId = $state<string | undefined>()
-  let prompt = $state(topicOf(new Date()))
+  let prompt = $state(sujetVisite ?? topicOf(new Date()))
   let text = $state('')
   let saved = ''
   let usage = $state<JournalUsage | undefined>()
@@ -43,7 +45,7 @@
     aiOn = !!prefs?.sim && prefs.consent !== false
     consent = prefs?.consent
     usage = u
-    entryId = id === 'nouveau' ? undefined : id
+    entryId = idBase === 'nouveau' ? undefined : idBase
     if (entryId) {
       const e = await getJournalEntry(entryId).catch(() => undefined)
       if (!e) { phase = 'absent'; return }

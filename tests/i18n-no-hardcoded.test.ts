@@ -15,7 +15,7 @@ const EXTRACTED = ['src/ui/celebration/objectif/Objectif.svelte', 'src/ui/TabBar
   'src/ui/progress/InfoSheet.svelte', 'src/ui/progress/SubHead.svelte',
   'src/ui/jour/Stepper.svelte', 'src/ui/jour/SessionJour.svelte', 'src/ui/jour/FilDuJour.svelte',
   'src/ui/jour/Scene.svelte', 'src/ui/jour/Ecouter.svelte', 'src/ui/jour/Parler.svelte', 'src/ui/jour/Exercices.svelte', 'src/ui/jour/JeuTrous.svelte', 'src/ui/jour/JeuVendange.svelte', 'src/ui/jour/FeteFin.svelte', 'src/ui/jour/Marche.svelte',
-  'src/ui/lire/LireParler.svelte', 'src/ui/conversation/Conversation.svelte', 'src/ui/conversation/InfoPage.svelte', 'src/ui/screens/Confidentialite.svelte', 'src/ui/conversation/Revue.svelte', 'src/ui/conversation/Fin.svelte', 'src/ui/lire/Histoires.svelte', 'src/ui/lire/Lecteur.svelte', 'src/ui/lire/Repeter.svelte',
+  'src/ui/conversation/Conversation.svelte', 'src/ui/conversation/InfoPage.svelte', 'src/ui/screens/Confidentialite.svelte', 'src/ui/conversation/Revue.svelte', 'src/ui/conversation/Fin.svelte', 'src/ui/lire/LireParler.svelte', 'src/ui/lire/Histoires.svelte', 'src/ui/lire/Lecteur.svelte', 'src/ui/lire/Repeter.svelte',
   'src/ui/intro/Intro.svelte',
   'src/ui/onboarding/Onboarding.svelte', 'src/ui/onboarding/PlacementTest.svelte', 'src/ui/onboarding/PlacementResult.svelte', 'src/ui/accueil/TestEnPause.svelte',
   'src/ui/onboarding/etapes/Haut.svelte', 'src/ui/onboarding/etapes/Bulle.svelte', 'src/ui/onboarding/etapes/Ressenti.svelte', 'src/ui/onboarding/etapes/Raisons.svelte', 'src/ui/onboarding/etapes/Encouragement.svelte', 'src/ui/onboarding/etapes/Rythme.svelte', 'src/ui/onboarding/etapes/Represente.svelte', 'src/ui/onboarding/etapes/Promesse.svelte',
