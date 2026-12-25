@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.252.0 — 2026-12-25
+
+Traductions anglaises du contenu relues par des agents relecteurs indépendants (non natifs) : 74 erreurs certaines et 495 améliorations corrigées (américain, faux sens, calques, mots roumains cités). Détail et doutes dans docs/relecture/en-traductions-ui.md. Le français est inchangé.
+
 ## 0.251.0 — 2026-12-25
 
 Espagnol : quatre packs B2, Presse (futur de probabilité), Art (relatif et subjonctif), Sport (conditionnel passé) et Études supérieures (conjonctions et subjonctif), environ 125 éléments et 24 exercices. Pas encore proposé dans les Réglages.
