@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.247.0 — 2026-12-25
+
+Espagnol : quatre packs B1, Culture et traditions (« se » impersonnel), Environnement (subjonctif de volonté), Ville et directions (impératif et pronoms) et Goûts et sentiments (verbes comme gustar), environ 100 éléments et 24 exercices. Pas encore proposé dans les Réglages.
+
+- Relecture indépendante (non native) : 8 corrections (ids, traductions)
+
 ## 0.246.0 — 2026-12-25
 
 Espagnol : quatre packs B1, Carrière (futur simple), Voyager plus loin (conditionnel), Relations (pronoms compléments) et Argent et banque (por et para), environ 100 éléments et 24 exercices. Pas encore proposé dans les Réglages.
