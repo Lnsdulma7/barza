@@ -17,13 +17,33 @@
   let who = $derived(ALLIES.get(city.stage.greeting.ally))
   let next = $derived(model.cities[city.index + 1])
   let closeBtn = $state<HTMLButtonElement>()
-  onMount(() => closeBtn?.focus())
+  let opener: Element | null = null
+  onMount(() => {
+    opener = document.activeElement
+    closeBtn?.focus()
+    const prev = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
+    return () => {
+      document.body.style.overflow = prev
+      if (opener instanceof HTMLElement) opener.focus()
+    }
+  })
+  let sheetEl = $state<HTMLElement>()
+  function trap(e: KeyboardEvent) {
+    if (e.key === 'Escape') return onclose()
+    if (e.key !== 'Tab' || !sheetEl) return
+    const f = [...sheetEl.querySelectorAll<HTMLElement>('button:not([disabled]), a[href]')]
+    if (!f.length) return
+    const first = f[0], last = f[f.length - 1]
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus() }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus() }
+  }
 </script>
 
-<svelte:window onkeydown={(e) => e.key === 'Escape' && onclose()} />
+<svelte:window onkeydown={trap} />
 <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
 <div class="veil" onclick={onclose}>
-  <div class="sheet" role="dialog" aria-modal="true" aria-label={node.title} tabindex="-1" onclick={(e) => e.stopPropagation()}>
+  <div class="sheet" bind:this={sheetEl} role="dialog" aria-modal="true" aria-label={node.title} tabindex="-1" onclick={(e) => e.stopPropagation()}>
     <div class="head">
       {#if node.kind === 'coffre'}
         <img src={objetIcon(node.state === 'done' ? 'coffre-ouvert' : 'coffre')} alt="" width="72" height="72" />

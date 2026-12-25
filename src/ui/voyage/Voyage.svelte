@@ -79,7 +79,7 @@
     opening = newlyOpened(model, seen) && !reduce()
     try { localStorage.setItem(SEEN(), String(model.openIndex)) } catch { /* stockage indisponible */ }
     const open = model.openIndex
-    tick().then(() => (opening ? scrollTo({ top: (document.getElementById(`v-${open}`)?.offsetTop ?? 0) - 56 }) : toCur(false)))
+    tick().then(() => (opening ? scrollTo({ top: scrollY + (document.getElementById(`v-${open}`)?.getBoundingClientRect().top ?? 0) - 56 }) : toCur(false)))
   })
 </script>
 
@@ -107,13 +107,13 @@
           <section id="v-{k}" class="here">
             <div class="head">
               <div><small>{sub}</small><b>{c.stage.name}</b></div>
-              {#if k !== model.openIndex}<button class="btn secondary pill" onclick={() => (unfolded = null)}>{t('voyage.fermer')}</button>{/if}
+              {#if k !== model.openIndex}<button class="btn secondary pill" onclick={() => { const k0 = unfolded; unfolded = null; tick().then(() => k0 !== null && toCity(k0)) }}>{t('voyage.fermer')}</button>{/if}
             </div>
             <Ile city={c} steps={k === model.openIndex ? hereSteps : isleSteps(c, undefined, false)} opening={opening && k === model.openIndex} onstep={(node) => (sheet = { city: k, node })} />
           </section>
         {:else if k < model.openIndex}
           <section id="v-{k}" class="row" class:right={k % 2 === 1}>
-            <button class="pic" aria-label={c.stage.name} onclick={() => (unfolded = k)}><img src={isleUrl('petite', k)} alt="" /></button>
+            <button class="pic" aria-label={c.stage.name} aria-expanded="false" onclick={() => { unfolded = k; tick().then(() => toCity(k)) }}><img src={isleUrl('petite', k)} alt="" /></button>
             <div class="tx"><small>{sub}</small><b>{c.stage.name}</b><span class="cond">{t('voyage.souvenirTrouve', { souvenir: tx(c.city.souvenir.title).toLowerCase() })}</span></div>
           </section>
         {:else}
