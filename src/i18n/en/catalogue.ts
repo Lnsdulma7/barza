@@ -24,6 +24,12 @@ export const catalogue = {
   accChene: { nom: 'Oak crown', desc: 'A crown of oak leaves and acorns, like the Green Man.' },
   accTasse: { nom: 'Cup of tea', desc: 'A hot cup of tea, just like at Nan Peggy’s.' },
   accMarron: { nom: 'Conker on a string', desc: 'A conker on a string, for the game of conkers.' },
+  accHautdeforme: { nom: 'Blue top hat', desc: 'A blue top hat with an azulejo tile, like the Home dels Nassos in Barcelona.' },
+  accTxapela: { nom: 'Basque beret', desc: 'A black txapela, like Nerea’s at Anboto.' },
+  accSuroit: { nom: 'Sailor’s sou’wester', desc: 'A yellow sou’wester, like Xoán’s at Finisterre.' },
+  accEventail: { nom: 'Folding fan', desc: 'A striped folding fan, like the lady of the Tarasca in Granada.' },
+  accChurros: { nom: 'Cone of churros', desc: 'A cone of hot churros, like at Carmen’s in Madrid.' },
+  accGuitare: { nom: 'Little guitar', desc: 'A little guitar, like Lola’s in Granada.' },
   accSpice: { nom: 'Wheat crown', desc: 'A crown of wheat ears, as at harvest.' },
   gel: { nom: 'Streak freeze', desc: 'Protects your streak on a day you can’t play, after the freezes you earned. Only one bought in reserve.' },
   suffixeTenue: 'Visible in every scene.',
@@ -83,6 +89,12 @@ export const accessoires = {
   chene: { nom: 'Oak crown', avec: 'an oak crown' },
   tasse: { nom: 'Cup of tea', avec: 'a cup of tea' },
   marron: { nom: 'Conker on a string', avec: 'a conker' },
+  hautdeforme: { nom: 'Blue top hat', avec: 'a top hat' },
+  txapela: { nom: 'Basque beret', avec: 'a txapela' },
+  suroit: { nom: 'Sailor’s sou’wester', avec: 'a sou’wester' },
+  eventail: { nom: 'Folding fan', avec: 'a fan' },
+  churros: { nom: 'Cone of churros', avec: 'churros' },
+  guitare: { nom: 'Little guitar', avec: 'a guitar' },
 }
 
 export const objets = {
