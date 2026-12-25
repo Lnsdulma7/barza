@@ -9,6 +9,10 @@ Réviser, « le paquet de cartes » (choisi par Léo). La page montre un seul pa
 - L'escalier à 3 marches et l'anneau quittent Réviser (ils restent dans Apprendre pour l'instant)
 - Limite : la carte se retourne dans la session, pas sur la page
 
+## 0.227.1 — 2026-12-25
+
+Nouvelle musique d'ouverture, « Le bec de Barza » : trois plis au țambal, Barza claque du bec, puis un accord grave. L'ancienne finissait sur la même clochette aiguë que le salut « Bună ziua » de l'accueil, qui ne change pas.
+
 ## 0.227.0 — 2026-12-25
 
 Contenu anglais, lot 6 : les mots, phrases et exemples des packs roumains (famille et quotidien, mots des histoires, 60 verbes et leurs exercices, exercices de grammaire) ont une version anglaise. Avec une interface en anglais, les cartes de révision, les quiz et les exercices montrent des traductions anglaises ; le français reste inchangé pour les autres langues. Le moteur remplace le champ `fr` par `en` quand il existe, au chargement des packs (`withEnglishGlosses`). Correctif important : les packs dont le contenu anglais avait été ajouté sans changer de version (lots 1 à 5) ne se mettaient pas à jour chez les personnes qui avaient déjà l'appli ; les 58 packs concernés ont maintenant une nouvelle version.
