@@ -10,7 +10,8 @@
   import type { CardItem } from '../../engine/packs'
   import { LISTENING_KINDS, plainLine, type JourEx, type Scene } from '../../engine/jour'
   import { recordJourAnswer } from '../../db/jour-data'
-  import { recordGramAnswer } from '../../db/grammar-data'
+  import { recordGramAnswer, recordLessonResult } from '../../db/grammar-data'
+  import { RECALL_SIZE } from '../../engine/grammar'
   import { recordForm } from '../../db/conj-data'
   import { allySprite, speakAlly } from '../voyage/assets'
   import { canSpeak, speakTarget, stopSpeech } from '../speech'
@@ -60,6 +61,7 @@
   let verdict = $state<'juste' | 'faux' | undefined>(undefined)
   const missed = new Set<string>(from?.missed)
   let right = from?.right ?? 0
+  const lessons: Record<string, [number, number]> = { ...from?.lessons }
   // Corrections variées (praise.ts, comme les quiz) : « Excellent » en violet à partir de 5 d'affilée.
   let combo = from?.combo ?? 0
   let title = $state<Title | undefined>(undefined)
@@ -129,9 +131,11 @@
   /** Garde l'avancement. Une question déjà corrigée (ou des paires complètes) reprend à la suivante. */
   function save() {
     const done = !!verdict
-    onsave?.({ i: done ? i + 1 : i, right, missed: [...missed], skipped: [...skipped], skippedCount, refused, combo, found: done ? [] : [...found], pairMiss: done ? false : pairMiss })
+    onsave?.({ i: done ? i + 1 : i, right, missed: [...missed], skipped: [...skipped], skippedCount, refused, combo, found: done ? [] : [...found], pairMiss: done ? false : pairMiss, lessons })
   }
-  function finishAll() {
+  async function finishAll() {
+    // Assez de réponses sur une leçon : son rappel espacé est noté, comme dans Apprendre.
+    for (const [id, [ok, n]] of Object.entries(lessons)) if (n >= RECALL_SIZE) await recordLessonResult(id, ok / n)
     onend({ missed, right, total: exercises.length - skippedCount, skipped: new Set(skipped) })
   }
   // Quitté juste après la dernière réponse : on enchaîne directement.
@@ -165,6 +169,10 @@
     setTitle(verdict)
     answerFeedback(verdict, title?.tone)
     if (verdict === 'juste') right++
+    if (e.source.type === 'gram') {
+      const [ok, n] = lessons[e.source.lessonId] ?? [0, 0]
+      lessons[e.source.lessonId] = [ok + (verdict === 'juste' ? 1 : 0), n + 1]
+    }
     save()
     const ms = chrono.take()
     if (e.source.type === 'gram') await recordGramAnswer(e.source.question, grade, answer, new Date(), undefined, ms)

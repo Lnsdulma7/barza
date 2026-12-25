@@ -28,7 +28,7 @@ async function gramRules(n: number, rng: Rng, now: Date, base: BarzaDB): Promise
       out.push({
         kind: 'regle', key: `regle~${out.length}`, itemId: q.exerciseId, consigne: q.instruction,
         before: q.cloze?.before ?? q.prompt, after: q.cloze?.after ?? '', trou: !!q.cloze, fr: q.translation,
-        choices: q.choices, accepted: q.accepted, answer: q.answer, source: { type: 'gram', question: q },
+        choices: q.choices, accepted: q.accepted, answer: q.answer, source: { type: 'gram', question: q, lessonId: lesson.id },
       })
       if (out.length === n) return out
     }
@@ -60,7 +60,9 @@ async function conjRules(n: number, rng: Rng, now: Date, base: BarzaDB): Promise
 }
 
 export async function loadRules(slotsFor: { gram: number; conj: number }, rng: Rng, now = new Date(), base: BarzaDB = db): Promise<JourEx[]> {
-  const [gram, conj] = await Promise.all([gramRules(slotsFor.gram, rng, now, base), conjRules(slotsFor.conj, rng, now, base)])
+  const conj = await conjRules(slotsFor.conj, rng, now, base)
+  // Langue sans verbes : la grammaire cochée prend les places de la conjugaison.
+  const gram = await gramRules(slotsFor.gram ? slotsFor.gram + slotsFor.conj - conj.length : 0, rng, now, base)
   // Alternance grammaire / conjugaison.
   return Array.from({ length: Math.max(gram.length, conj.length) }, (_, i) => [gram[i], conj[i]]).flat().filter((x): x is JourEx => !!x)
 }

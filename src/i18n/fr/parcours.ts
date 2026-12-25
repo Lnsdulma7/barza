@@ -9,6 +9,8 @@ export const parcours = {
     aide: 'Coche une ou plusieurs cases.',
     liste: { lecture: 'Compréhension écrite', ecoute: 'Compréhension orale', ecrit: 'Expression écrite', oral: 'Expression orale', gram: 'Grammaire', conj: 'Conjugaison', vocab: 'Vocabulaire' },
     plus: 'Avec la formule Plus, bientôt',
+    indisponible: 'Pas encore disponible dans cette langue',
+    enregistrer: 'Enregistrer',
     tout: 'Tout travailler',
     bouton: 'Mes priorités',
     fermer: 'Fermer',

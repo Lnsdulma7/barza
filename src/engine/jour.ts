@@ -160,7 +160,7 @@ export type JourEx =
   | {
       kind: 'regle'; key: string; itemId: string; consigne: string; before: string; after: string; trou: boolean; fr?: string
       choices?: string[]; accepted: string[]; answer: string
-      source: { type: 'gram'; question: GramQuestion } | { type: 'conj'; verbId: string; tense: TenseId }
+      source: { type: 'gram'; question: GramQuestion; lessonId: string } | { type: 'conj'; verbId: string; tense: TenseId }
     }
 
 /** Exercices qui exigent d'écouter : écartés par « Je ne peux pas écouter » et par le mode silencieux. */
@@ -288,7 +288,8 @@ export function buildJourExercises(fresh: CardItem[], pool: CardItem[], rng: Rng
   // Budget plus long que le tour de base : on refait un tour avec d'autres mots (taper, ordre ou QCM, trous, écoute, dictée), sans nouvelle paire.
   const extras: ((it: CardItem) => JourEx | undefined)[] = [taper, (it) => ordre(it) ?? prodQcm(it), (it) => trous(it) ?? prodQcm(it), ecoute, dictee]
   for (let i = 0; count > JOUR_EXERCISES && out.length < count && i < count; i++) {
-    const ex = extras[i % extras.length](at(i + 1))
+    // Décalage à chaque tour : le même couple (type, mot) ne revient pas tous les 5 exercices.
+    const ex = extras[i % extras.length](at(i + 1 + Math.floor(i / extras.length)))
     if (ex) out.push(ex)
   }
   return out.slice(0, count)

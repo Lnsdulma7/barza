@@ -167,7 +167,7 @@
 {:else if etape === 'resultat' && result}
   <PlacementResult {result} {ressenti} lang={chosenTarget} onNext={quitterResultat} />
 {:else if etape === 'priorites'}
-  <Priorites bind:valeur={priorites} onsuite={validerPriorites} />
+  <Priorites bind:valeur={priorites} lang={chosenTarget} onsuite={validerPriorites} />
 {:else if etape === 'ressenti'}
   <Ressenti etape={index + 1} total={ORDER.length} bind:valeur={ressenti} {langue} onretour={retour} onsuite={validerRessenti} />
 {:else if etape === 'raisons'}

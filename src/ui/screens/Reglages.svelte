@@ -248,7 +248,7 @@
   </button>
   <button class="btn secondary block" onclick={() => (priorites = [...($profile?.priorites ?? [])])}>{t('parcours.priorites.bouton')}</button>
   {#if priorites}
-    <div class="plein"><Priorites bind:valeur={priorites} onsuite={savePriorites} onfermer={() => (priorites = null)} /></div>
+    <div class="plein"><Priorites bind:valeur={priorites} lang={getTargetLang()} onsuite={savePriorites} onfermer={() => (priorites = null)} /></div>
   {/if}
 
   <p class="muted note center">{t('reglages.version', { version: __APP_VERSION__ })}</p>

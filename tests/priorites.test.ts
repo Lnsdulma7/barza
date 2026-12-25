@@ -1,5 +1,9 @@
 import { describe, expect, it } from 'vitest'
-import type { JourEx } from '../src/engine/jour'
+import pack from '../content/packs/core.b1.famille-quotidien.json'
+import scenes1 from '../content/scenes/scenes-1.json'
+import { buildJourExercises, type JourEx, type ScenesFile } from '../src/engine/jour'
+import type { CardItem } from '../src/engine/packs'
+import { seededRng } from '../src/engine/quiz'
 import { actives, candidateCount, focusBudget, mixExercises, ruleSlots, PRIORITES } from '../src/engine/priorites'
 
 const ex = (kind: JourEx['kind'], n: number): JourEx => ({ kind, key: `${kind}~${n}`, itemId: `voc.${n % 5}` }) as JourEx
@@ -44,5 +48,17 @@ describe('priorités de la session du jour', () => {
   })
   it('vocabulaire : un mot de plus ; compréhension écrite : trois questions à temps égal', () => {
     expect(focusBudget({ fresh: 4, compr: 1, exercises: 6 }, ['vocab', 'lecture'])).toEqual({ fresh: 5, compr: 3, exercises: 5 })
+  })
+  it('ne répète jamais un type d’exercice sur le même mot, avec de vraies scènes', () => {
+    const items = (pack as { items: CardItem[] }).items
+    for (const scene of (scenes1 as ScenesFile).scenes) {
+      const fresh = scene.words.map((w) => items.find((i) => i.id === w)!)
+      for (const prio of ['lecture', 'ecoute', 'vocab', 'ecrit'] as const) {
+        const out = mixExercises(buildJourExercises(fresh, items, seededRng(7), scene, candidateCount(11)), [], 11, [prio], true)
+        const keys = out.map((e) => (e.kind === 'paires' ? 'paires' : `${e.kind}|${'itemId' in e ? e.itemId : ''}`))
+        expect(new Set(keys).size, `${scene.id} ${prio}`).toBe(keys.length)
+        expect(out.length, `${scene.id} ${prio}`).toBeGreaterThanOrEqual(9)
+      }
+    }
   })
 })

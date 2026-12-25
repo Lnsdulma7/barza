@@ -63,13 +63,17 @@ export function mixExercises(candidates: JourEx[], rules: JourEx[], count: numbe
   const chosen = new Set<JourEx>()
   const used = new Map<string, number>()
   const load = (e: JourEx) => (e.kind === 'paires' ? 0 : (used.get(e.itemId) ?? 0))
+  // Jamais deux fois le même type d'exercice sur le même mot.
+  const id = (e: JourEx) => `${e.kind}|${e.kind === 'paires' ? '' : e.itemId}`
+  const taken = new Set<string>()
   const take = (from: JourEx[], n: number) => {
     for (; n > 0 && chosen.size < words; n--) {
       // Une seule série de paires par session.
-      const free = from.filter((e) => !chosen.has(e))
+      const free = from.filter((e) => !taken.has(id(e)))
       if (!free.length) return
       const next = free.reduce((best, e) => (load(e) < load(best) ? e : best))
       chosen.add(next)
+      taken.add(id(next))
       if (next.kind !== 'paires') used.set(next.itemId, load(next) + 1)
     }
   }

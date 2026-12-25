@@ -9,6 +9,8 @@ export const parcours = {
     aide: 'Tick one or more boxes.',
     liste: { lecture: 'Reading', ecoute: 'Listening', ecrit: 'Writing', oral: 'Speaking', gram: 'Grammar', conj: 'Verb conjugation', vocab: 'Vocabulary' },
     plus: 'With the Plus plan, coming soon',
+    indisponible: 'Not available in this language yet',
+    enregistrer: 'Save',
     tout: 'Work on everything',
     bouton: 'My priorities',
     fermer: 'Close',
