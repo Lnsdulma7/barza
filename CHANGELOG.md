@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.242.0 — 2026-12-25
+
+Page « Abonnement » (Plus, Famille, Gratuit) et étiquette « Plus » violette, la même que l'étiquette « IA » de l'accueil. La vente reste fermée : la page dit « Bientôt disponible », sans prix ni bouton.
+
+- Accueil : le bouton « Plus » prend la place du profil en haut à droite ; Profil devient le 5e onglet de la barre du bas
+- Parcours prêt mais caché (drapeau `PLUS_OUVERT`) : rappel de fin d'essai (2 ou 3 jours avant), comparaison Gratuit / Plus, choix de l'abonnement avec prix, animation « Bienvenue dans Plus »
+- L'achat dans le store est un point d'accroche (`acheter()` dans `engine/abonnement.ts`), à brancher plus tard
+
 ## 0.240.0 — 2026-12-25
 
 Espagnol : deux packs A2, Travail et métiers (leçon présent des verbes réguliers) et Études et école (leçon passé composé), 80 éléments et 12 exercices. Pas encore proposé dans les Réglages.

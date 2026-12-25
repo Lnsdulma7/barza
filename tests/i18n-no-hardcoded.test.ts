@@ -4,7 +4,8 @@
 import { describe, expect, it } from 'vitest'
 import { readFileSync } from 'node:fs'
 
-const EXTRACTED = ['src/ui/celebration/objectif/Objectif.svelte', 'src/ui/TabBar.svelte', 'src/ui/screens/Accueil.svelte', 'src/ui/screens/Reviser.svelte', 'src/ui/screens/Quiz.svelte', 'src/ui/QuizSheet.svelte',
+const EXTRACTED = [
+  'src/ui/plus/Abonnement.svelte', 'src/ui/plus/Rappel.svelte', 'src/ui/plus/Comparaison.svelte', 'src/ui/plus/Choix.svelte', 'src/ui/plus/Bienvenue.svelte', 'src/ui/plus/Parcours.svelte', 'src/ui/plus/Retour.svelte', 'src/ui/plus/BarzaFilm.svelte', 'src/ui/Plus.svelte', 'src/ui/Etiquette.svelte', 'src/ui/celebration/objectif/Objectif.svelte', 'src/ui/TabBar.svelte', 'src/ui/screens/Accueil.svelte', 'src/ui/screens/Reviser.svelte', 'src/ui/screens/Quiz.svelte', 'src/ui/QuizSheet.svelte',
   'src/ui/screens/Session.svelte', 'src/ui/screens/MesCartes.svelte', 'src/ui/screens/PointsFaibles.svelte',
   'src/ui/screens/FicheCarte.svelte', 'src/ui/screens/Erreurs.svelte', 'src/ui/screens/Memo.svelte',
   'src/ui/apprendre/Portes.svelte', 'src/ui/apprendre/PorteGrammaire.svelte', 'src/ui/apprendre/PorteConjugaison.svelte', 'src/ui/apprendre/Ligne.svelte', 'src/ui/screens/Lecon.svelte', 'src/ui/screens/GramTheme.svelte',
