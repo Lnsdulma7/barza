@@ -4,12 +4,13 @@
   import { t } from '../../i18n'
   import { allySprite } from '../voyage/assets'
   import { reveal } from '../reveal'
+  import Etiquette from '../Etiquette.svelte'
 </script>
 
 <h2 class="lab" use:reveal>{t('accueil.pourToi')}</h2>
 <div class="carte" use:reveal>
   <div class="txt">
-    <span class="kicker">{t('accueil.parlerKicker')} <span class="ia">{t('accueil.ia')}</span></span>
+    <span class="kicker">{t('accueil.parlerKicker')} <Etiquette>{t('accueil.ia')}</Etiquette></span>
     <span class="titre">{t('accueil.parlerTitre')}</span>
     <span class="sous">{t('accueil.parlerAvecLiliaSous')}</span>
     <button type="button" class="go">{t('accueil.parler')}</button>
@@ -22,7 +23,6 @@
   .carte { display: flex; align-items: center; gap: 12px; padding: 16px; border-radius: 18px; background: var(--surface); }
   .txt { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
   .kicker { display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 800; color: var(--juste); }
-  .ia { padding: 2px 7px; border-radius: 6px; background: color-mix(in srgb, #7c4dcc 18%, transparent); color: color-mix(in srgb, #7c4dcc 65%, var(--text)); }
   .titre { font-size: 19px; font-weight: 800; line-height: 1.2; }
   .sous { font-size: 14px; color: var(--text-2); }
   .go { margin-top: 4px; min-height: 44px; padding: 0 22px; border: 0; border-radius: 999px; background: var(--vigne-text); color: var(--vigne-bg); font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; }
