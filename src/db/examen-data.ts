@@ -17,9 +17,16 @@ export async function loadExam(base: BarzaDB = db): Promise<ExamContext> {
   // Lecture de la base avant tout `await` hors Dexie, pour que liveQuery suive le profil.
   const profile = await base.profile.get('me')
   const state = profile?.examen?.[lang]
-  if (lang === 'en') return { state, subjects: EN_SUBJECTS.map(subjectFromConfig), idx: indexGrammar(await Dexie.waitFor(loadExamPacks())) }
-  const idx = indexGrammar(packsOfLang((await base.packs.toArray()).map((p) => p.data)))
-  return { state, subjects: lang === 'ro' ? subjectsFromGrammar(idx, t('examen.grammaire')) : [], idx }
+  try {
+    if (lang === 'en') return { state, subjects: EN_SUBJECTS.map(subjectFromConfig), idx: indexGrammar(await Dexie.waitFor(loadExamPacks())) }
+    const idx = indexGrammar(packsOfLang((await base.packs.toArray()).map((p) => p.data)))
+    return { state, subjects: lang === 'ro' ? subjectsFromGrammar(idx, t('examen.grammaire')) : [], idx }
+  } catch (e) {
+    // Contenu illisible (fichier manquant après une mise à jour…) : l'accueil garde sa session normale.
+    // La préparation reste enregistrée et reviendra au prochain chargement réussi.
+    console.error(e)
+    return { subjects: [], idx: indexGrammar([]) }
+  }
 }
 
 export const examLive = () => liveQuery(() => loadExam())

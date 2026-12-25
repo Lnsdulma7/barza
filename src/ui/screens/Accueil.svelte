@@ -198,13 +198,16 @@
   // Bulle de Barza : elle annonce l'étape suivante du chemin du jour (le bouton est dans le fil, juste dessous).
   let nudge = $derived<string[] | null>(
     // Phrases courtes : la bulle tient sur UNE ligne, même sur un écran de 360 px (voir FeuDeCamp).
-    step === 'apprendre' && ($chemin?.state.apprendre ?? 0) >= 1 ? pair('bulleConjugaison', t('accueil.bulle.conjugaison'))
+    // Pendant une préparation d'examen, le chemin est en pause : pas d'annonce de son étape.
+    examP !== 'aucun' ? null
+    : step === 'apprendre' && ($chemin?.state.apprendre ?? 0) >= 1 ? pair('bulleConjugaison', t('accueil.bulle.conjugaison'))
     : step === 'apprendre' ? pair('bulleGrammaire', t('accueil.bulle.grammaire'))
     : step === 'quiz' ? pair('bulleQuiz', t('accueil.bulle.quiz'))
     : null,
   )
   let bubble = $derived(
-    step === 'fini' ? pair('bulleFini', t('accueil.bulle.fini'))
+    examP !== 'aucun' ? pair('bulleDebut', t('accueil.bulle.debut'))
+    : step === 'fini' ? pair('bulleFini', t('accueil.bulle.fini'))
     : nudge ? nudge
     : reached ? pair('bulleFini', t('accueil.bulle.objectifAtteint'))
     : menu ? [`${menu.fete.salut.ro}`, menu.fete.salut.fr]
@@ -310,7 +313,7 @@
 
   {#if frost}<HomeFrost />{/if}
 
-  {#if fete && !menu}<FeteCard occ={fete} />{/if}
+  {#if fete && (!menu || examP !== 'aucun')}<FeteCard occ={fete} />{/if}
 
   {#if chest && pause}{@render ruban()}{/if}
 

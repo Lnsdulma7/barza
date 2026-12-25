@@ -10,11 +10,11 @@
   import { seededRng } from '../../engine/quiz'
   import { heartsRefund } from '../../engine/hearts'
   import { dayKey } from '../../engine/xp'
-  import { go, replace } from '../router.svelte'
+  import { replace } from '../router.svelte'
   import GramSession from '../screens/GramSession.svelte'
   import XpFin from '../xp/XpFin.svelte'
   import CoeursFin from '../coeurs/CoeursFin.svelte'
-  import type { ExamResult, ExamRun } from './run'
+  import { combineResults, type ExamResult, type ExamRun } from './run'
 
   type Phase = 'notions' | 'exercices' | 'intro' | 'defi' | 'fin'
   let ctx = $state.raw<ExamContext>()
@@ -51,6 +51,9 @@
     phase = 'exercices'
   }
 
+  /** Quitter remplace l'entrée de la session : « retour » ne la rouvre pas. */
+  const leave = () => replace('accueil')
+
   function run(kind: 'exercices' | 'defi'): ExamRun {
     return {
       idx: ctx!.idx, lessonId: plan!.lessonId, title,
@@ -62,10 +65,11 @@
         void markExamStep(kind)
         phase = kind === 'exercices' ? 'intro' : 'fin'
       },
-      onQuit: () => go('accueil'),
+      onQuit: leave,
     }
   }
   let last = $derived(results.at(-1))
+  let all = $derived(results.length ? combineResults(results) : undefined)
 </script>
 
 {#if ctx && plan && lesson}
@@ -75,7 +79,7 @@
     <GramSession exam={run('defi')} />
   {:else if phase === 'notions'}
     <section class="page">
-      <div class="top"><span class="sur">{t('examen.session.notions')} · {title}</span><button class="x" aria-label={t('examen.fermer')} onclick={() => go('accueil')}>×</button></div>
+      <div class="top"><span class="sur">{t('examen.session.notions')} · {title}</span><button class="x" aria-label={t('examen.fermer')} onclick={leave}>×</button></div>
       <h1>{tx(lesson.title)}</h1>
       {#if lesson.idea}<div class="card md">{@html renderMarkdown(tx(lesson.idea))}</div>{/if}
       <div class="md">{@html renderMarkdown(tx(lesson.body))}</div>
@@ -84,7 +88,7 @@
         {#each lesson.examples as ex}<div class="card ex"><b lang={getTargetLang()}>{ex.text}</b><span class="muted">{ex.fr}</span></div>{/each}
       {/if}
       {#if lesson.pitfall}<div class="card md"><b>{t('examen.session.piege')}</b>{@html renderMarkdown(tx(lesson.pitfall))}</div>{/if}
-      <button class="cta" onclick={readNotion}>{t('examen.session.auxExercices')}</button>
+      <div class="pied"><button class="cta" onclick={readNotion}>{t('examen.session.auxExercices')}</button></div>
     </section>
   {:else if phase === 'intro'}
     <section class="page center">
@@ -94,7 +98,7 @@
       </div>
       <div class="grow"></div>
       <button class="cta" onclick={() => (phase = 'defi')}>{t('examen.session.relever')}</button>
-      <button class="btn secondary block" onclick={() => go('accueil')}>{t('examen.session.accueil')}</button>
+      <button class="btn secondary block" onclick={leave}>{t('examen.session.accueil')}</button>
     </section>
   {:else if last}
     <section class="page center">
@@ -102,10 +106,12 @@
         <h1>{t('examen.session.fin')}</h1>
         <p>{plan.mock ? t('examen.session.scoreBlanc', { n: last.firstTry, total: last.total }) : t('examen.session.score', { n: last.firstTry, total: last.total })}</p>
       </div>
-      <XpFin since={results[0].since} cap={last.cap} />
-      <CoeursFin lost={last.lost} refund={heartsRefund(last.firstTry, last.total, last.lost)} key="exam:{last.since.getTime()}" />
+      {#if all}
+        <XpFin since={all.since} cap={all.cap} />
+        <CoeursFin lost={all.lost} refund={heartsRefund(all.firstTry, all.total, all.lost)} key="exam:{all.since.getTime()}" />
+      {/if}
       <div class="grow"></div>
-      <button class="cta" onclick={() => go('accueil')}>{t('examen.session.accueil')}</button>
+      <button class="cta" onclick={leave}>{t('examen.session.accueil')}</button>
     </section>
   {/if}
 {/if}
@@ -122,5 +128,6 @@
   .hero { padding: 24px 18px; border-radius: 26px; background: var(--exam); color: var(--exam-on); text-align: center; }
   .hero h1, .hero p { margin: 0; }
   .grow { flex: 1; }
-  .cta { position: sticky; bottom: 0; flex: none; min-height: 58px; border: 0; border-radius: 999px; background: var(--exam); color: var(--exam-on); font: inherit; font-size: 18px; font-weight: 800; cursor: pointer; box-shadow: 0 4px 0 var(--exam-ombre); }
+  .pied { position: sticky; bottom: calc(-1 * var(--focus-pb, 0px)); margin: auto -16px calc(-1 * var(--focus-pb, 0px)); padding: 10px 16px var(--focus-pb, 16px); background: var(--bg); display: flex; flex-direction: column; }
+  .cta { flex: none; min-height: 58px; border: 0; border-radius: 999px; background: var(--exam); color: var(--exam-on); font: inherit; font-size: 18px; font-weight: 800; cursor: pointer; box-shadow: 0 4px 0 var(--exam-ombre); }
 </style>

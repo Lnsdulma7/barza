@@ -17,13 +17,14 @@
   let done = $derived(stepsDone(exam, today))
   let finished = $derived(done.includes('defi'))
   const STEPS: ExamStep[] = ['notions', 'exercices', 'defi']
+  let current = $derived(STEPS.find((st) => !done.includes(st)))
   let sheet = $state<'menu' | 'stop'>()
   let jour = $derived(new Date(`${exam.date}T12:00`).toLocaleDateString(localeOf(), { day: 'numeric', month: 'long' }))
 
   /** Reprend les choix en cours, pour changer la date ou le sujet. */
   function edit(step: 'date' | 'sujet') {
     resetDraft()
-    Object.assign(draft, { subjects: [...exam.subjects], level: exam.level, date: days >= 0 ? exam.date : '', keep: step === 'date' })
+    Object.assign(draft, { subjects: [...exam.subjects], level: exam.level, date: days >= 0 ? exam.date : '' })
     sheet = undefined
     go('accueil', `examen/${step}`)
   }
@@ -31,18 +32,19 @@
 </script>
 
 {#if phase === 'actif'}
-  <div class="carte">
+  <!-- Maquette 5 : même forme que la session rouge (flèche blanche, trois puces), en violet. -->
+  <button class="carte seance" onclick={() => go('accueil', 'examen/session')}>
     <span class="sur">{t('examen.carte.surtitre')}</span>
-    <h2>{titre}</h2>
+    <span class="titre">{titre}</span>
     <span class="quand">{days === 0 ? t('examen.carte.aujourdhui') : days === 1 ? t('examen.carte.demain') : t('examen.carte.jours', { n: days })} · {finished ? t('examen.carte.faite') : '≈ 10 min'}</span>
-    <ol>
-      {#each STEPS as st, i}
-        <li class:ok={done.includes(st)}><span class="n" aria-hidden="true">{done.includes(st) ? '✓' : i + 1}</span>{st === 'defi' && days <= 1 ? t('examen.carte.blanc') : t(`examen.carte.${st}`)}</li>
+    <span class="fleche" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+    <span class="puces">
+      {#each STEPS as st}
+        <span class:on={st === current}>{done.includes(st) ? '✓ ' : ''}{st === 'defi' && days <= 1 ? t('examen.carte.blanc') : t(`examen.carte.${st}`)}</span>
       {/each}
-    </ol>
-    <button class="go" onclick={() => go('accueil', 'examen/session')}>{finished ? t('examen.carte.refaire') : done.length ? t('examen.continuer') : t('examen.commencer')}</button>
-    <button class="link" onclick={() => (sheet = 'menu')}>{t('examen.carte.modifier')}</button>
-  </div>
+    </span>
+  </button>
+  <button class="link" onclick={() => (sheet = 'menu')}>{t('examen.carte.modifier')}</button>
 {:else}
   <div class="carte">
     <div class="hd"><span class="sur">{titre} · {jour}</span><button class="x" aria-label={t('examen.fermer')} onclick={end}>×</button></div>
@@ -71,13 +73,15 @@
   .carte { margin-top: 10px; padding: 18px; border-radius: 26px; background: var(--exam); color: var(--exam-on); display: flex; flex-direction: column; gap: 10px; }
   .sur { font-size: 12px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; opacity: .9; }
   h2 { margin: 0; font-size: 26px; font-weight: 700; }
-  .quand { font-size: 14px; font-weight: 600; opacity: .9; }
-  ol { list-style: none; margin: 0; padding: 0; display: flex; gap: 8px; }
-  li { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 8px 4px; border-radius: 14px; background: rgba(255, 255, 255, .12); font-size: 13px; font-weight: 700; text-align: center; }
-  .n { width: 26px; height: 26px; border-radius: 999px; display: grid; place-items: center; border: 2px solid rgba(255, 255, 255, .85); }
-  li.ok .n { background: #fff; color: #4a2a86; }
-  .go { min-height: 56px; border: 0; border-radius: 999px; background: #fff; color: #4a2a86; font: inherit; font-size: 18px; font-weight: 800; cursor: pointer; }
-  .link { min-height: 48px; border: 0; background: none; color: var(--exam-on); font: inherit; font-size: 14px; text-decoration: underline; cursor: pointer; }
+  .seance { position: relative; width: 100%; text-align: left; border: 0; font: inherit; cursor: pointer; gap: 4px; padding: 14px 18px; border-radius: 22px; box-shadow: 0 4px 0 var(--exam-ombre); -webkit-tap-highlight-color: transparent; }
+  .seance:active { transform: translateY(3px); box-shadow: none; }
+  .titre { font-family: var(--font-title); font-size: 24px; font-weight: 700; line-height: 1.15; padding-right: 56px; }
+  .quand { font-size: 14px; font-weight: 600; opacity: .9; padding-right: 56px; }
+  .fleche { position: absolute; right: 16px; top: 28px; width: 44px; height: 44px; border-radius: 999px; background: #fff; color: #4a2a86; display: grid; place-items: center; }
+  .puces { display: flex; gap: 6px; margin-top: 8px; }
+  .puces > span { flex: 1; text-align: center; white-space: nowrap; font-size: 12px; font-weight: 700; background: rgba(255, 255, 255, .15); border-radius: 10px; padding: 6px 4px; }
+  .puces > span.on { background: #fff; color: #4a2a86; }
+  .link { min-height: 48px; margin-bottom: -10px; border: 0; background: none; color: var(--text-2); font: inherit; font-size: 14px; text-decoration: underline; cursor: pointer; }
   .hd { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
   .x { width: 48px; height: 48px; margin: -10px -10px -10px 0; flex: none; border: 0; background: none; color: var(--exam-on); font-size: 26px; cursor: pointer; }
   .rep { min-height: 56px; display: flex; flex-direction: column; gap: 2px; text-align: left; padding: 10px 16px; border-radius: 16px; border: 0; background: #fff; color: #2a1d16; font: inherit; cursor: pointer; }

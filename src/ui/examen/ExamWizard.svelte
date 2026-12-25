@@ -24,10 +24,11 @@
   let title = $state<HTMLElement>()
 
   // Étape ouverte sans choix (rechargement, retour après « C'est parti ») : on revient à l'accueil.
-  $effect(() => { if (ctx && step !== '' && step !== 'sujet' && !chosen.length) replace('accueil') })
+  // De même pour l'entrée et le choix du sujet quand une préparation est déjà en cours.
+  $effect(() => { if (ctx && !chosen.length && ((step !== '' && step !== 'sujet') || ctx.state)) replace('accueil') })
   $effect(() => { void step; confirm = false; title?.focus() })
 
-  let progress = $derived(step === 'sujet' || step === 'notions' ? 1 : step === 'niveau' || step === 'test' ? 2 : 3)
+  let progress = $derived(step === 'sujet' ? 1 : step === 'date' ? 3 : 2)
   const leave = () => { resetDraft(); go('accueil') }
   const close = () => { if (draft.subjects.length) confirm = true; else leave() }
 </script>
@@ -93,6 +94,6 @@
   .wiz :global(.exam-cta) { position: sticky; bottom: 0; width: 100%; min-height: 58px; flex: none; border: 0; border-radius: 999px; background: var(--exam); color: var(--exam-on); font: inherit; font-size: 18px; font-weight: 800; cursor: pointer; box-shadow: 0 4px 0 var(--exam-ombre); }
   .wiz :global(.exam-cta:disabled) { background: var(--surface-2); color: color-mix(in srgb, var(--text-2) 70%, var(--surface-2)); box-shadow: none; cursor: default; }
   .wiz :global(.opt) { display: flex; flex-direction: column; gap: 4px; min-height: 56px; justify-content: center; text-align: left; padding: 12px 16px; border-radius: 18px; border: 2px solid var(--line); background: var(--surface); color: var(--text); font: inherit; cursor: pointer; }
-  .wiz :global(.opt[aria-checked='true']) { border-color: var(--exam); box-shadow: inset 0 0 0 1px var(--exam); }
+  .wiz :global(.opt[aria-checked='true']) { background: color-mix(in srgb, var(--exam) 12%, var(--surface)); border-color: var(--exam); box-shadow: inset 0 0 0 1px var(--exam); }
   .wiz :global(.opt small) { font-size: 13px; color: var(--text-2); }
 </style>

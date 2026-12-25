@@ -15,9 +15,9 @@ const previous: string[] = existsSync('content/published-ids.json')
   ? JSON.parse(readFileSync('content/published-ids.json', 'utf8'))
   : []
 
-const problems = checkPacks(packs, previous)
-// Préparation d'examen : packs à part, vérifiés avec les mêmes règles.
-for (const f of readdirSync('content/examen')) problems.push(...checkPacks([JSON.parse(readFileSync(`content/examen/${f}`, 'utf8'))]))
+// Préparation d'examen : packs à part (jamais installés), vérifiés avec les mêmes règles et les mêmes IDs publiés.
+const exam = readdirSync('content/examen').map((f) => JSON.parse(readFileSync(`content/examen/${f}`, 'utf8')))
+const problems = checkPacks([...packs, ...exam], previous)
 if (problems.length) {
   for (const p of problems) console.error(`✗ [${p.pack}]${p.item ? ` ${p.item}` : ''} : ${p.message}`)
   console.error(`\n${problems.length} problème(s) dans ${files.length} pack(s).`)

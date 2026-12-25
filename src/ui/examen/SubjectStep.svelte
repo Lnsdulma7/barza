@@ -32,7 +32,6 @@
 
   function pick(s: Subject) {
     if (draft.subjects[0] !== s.id) Object.assign(draft, { subjects: [s.id], level: 1 })
-    draft.keep = false
     go('accueil', 'examen/notions')
   }
 </script>

@@ -170,7 +170,8 @@ export function levelTest(subject: Subject, idx: GrammarIndex, rng: Rng, size = 
   const pools = subject.levels.map((l) =>
     shuffle(l.lessonIds.flatMap((id) => idx.lessonById.get(id)?.exercises ?? []), rng)
       .map((e) => idx.exercises.get(e))
-      .filter((e): e is ExerciseItem => !!e && !!e.options && (e.kind === 'choice' || e.kind === 'cloze')))
+      // Pas les questions de prononciation (« /t/ ») : elles ne disent rien du niveau de grammaire.
+      .filter((e): e is ExerciseItem => !!e && !!e.options && (e.kind === 'choice' || e.kind === 'cloze') && !/\/[^/ ]+\//.test(e.prompt)))
   const out: ExerciseItem[] = []
   for (let i = 0; out.length < size && pools.some((p) => i < p.length); i++)
     for (const p of pools) if (p[i] && out.length < size) out.push(p[i])
