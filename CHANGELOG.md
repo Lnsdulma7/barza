@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.260.0 — 2026-12-25 — Fêtes d’Espagne
+
+- Calendrier des fêtes espagnol (11 fêtes d’Espagne + anniversaire et Ziua Barza), 13 packs de fête (culture, vocabulaire, expressions), skins pour les deux fêtes partagées, textes de fête (courts, grammaire, cartes postales). Relecture indépendante (non native) faite. L’espagnol reste masqué dans l’app.
+
 ## 0.259.0 — 2026-12-25
 
 Espagnol (toujours caché dans les Réglages) : test de niveau A1 à B2 (48 questions : vocabulaire, grammaire, expressions, écoute), avec choix en anglais pour l'interface anglaise.
