@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.243.0 — 2026-12-25
+
+Espagnol : quatre packs B1, Santé (impératif tú), Opinions (indicatif ou subjonctif), Médias et technologie (imparfait) et Souvenirs et récits (passé et imparfait), environ 130 éléments et 24 exercices. Pas encore proposé dans les Réglages.
+
+- Relecture indépendante (non native) : 12 corrections (formes du présent, exemples)
+
 ## 0.242.0 — 2026-12-25
 
 Espagnol : quatre packs A2, Loisirs (passé régulier), Voyage (futur proche), Émotions (ser et estar) et Administration (impératif poli), environ 130 éléments et 24 exercices. Pas encore proposé dans les Réglages.

@@ -1,0 +1,885 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "es",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "es.core.b1.sante",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Santé et médecin"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:sante",
+      "gram:imperativo"
+    ],
+    "reviewedAt": "2026-12-25",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-25",
+        "note": "Création : 31 mots et expressions de la santé (espagnol d'Espagne), 1 leçon (impératif tú) et 6 exercices. Relecture indépendante (non native) : formes du présent et exemples corrigés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.es.sante.medico",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "médico",
+      "fr": "médecin (« médica »)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "El médico me receta unas pastillas.",
+          "fr": "Le médecin me prescrit des comprimés."
+        }
+      ],
+      "forms": {
+        "f": "médica"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sante.enfermero",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "enfermero",
+      "fr": "infirmier (« enfermera »)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "El enfermero me toma la tensión.",
+          "fr": "L'infirmier me prend la tension."
+        }
+      ],
+      "forms": {
+        "f": "enfermera"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sante.hospital",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "hospital",
+      "fr": "hôpital",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mi abuela está en el hospital.",
+          "fr": "Ma grand-mère est à l'hôpital."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sante.farmacia",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "farmacia",
+      "fr": "pharmacie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La farmacia está abierta toda la noche.",
+          "fr": "La pharmacie est ouverte toute la nuit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sante.receta",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "receta",
+      "fr": "ordonnance ; recette",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Necesito una receta para este medicamento.",
+          "fr": "J'ai besoin d'une ordonnance pour ce médicament."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sante.medicamento",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "medicamento",
+      "fr": "médicament",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Tomo este medicamento dos veces al día.",
+          "fr": "Je prends ce médicament deux fois par jour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sante.sintoma",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "síntoma",
+      "fr": "symptôme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Tengo varios síntomas de gripe.",
+          "fr": "J'ai plusieurs symptômes de grippe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sante.fiebre",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "fiebre",
+      "fr": "fièvre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Tienes fiebre, descansa en la cama.",
+          "fr": "Tu as de la fièvre, repose-toi au lit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sante.tos",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "tos",
+      "fr": "toux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Tengo tos desde ayer.",
+          "fr": "J'ai de la toux depuis hier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sante.resfriado",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "resfriado",
+      "fr": "rhume",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Tengo un resfriado muy fuerte.",
+          "fr": "J'ai un très gros rhume."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sante.gripe",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "gripe",
+      "fr": "grippe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Mi hermano tiene la gripe.",
+          "fr": "Mon frère a la grippe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sante.alergia",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "alergia",
+      "fr": "allergie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Tengo alergia al polen.",
+          "fr": "Je suis allergique au pollen."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sante.herida",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "herida",
+      "fr": "blessure, plaie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La herida no es grave.",
+          "fr": "La blessure n'est pas grave."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sante.dolor",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "dolor",
+      "fr": "douleur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Siento un dolor en la espalda.",
+          "fr": "Je ressens une douleur dans le dos."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sante.descansar",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "descansar",
+      "fr": "se reposer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Descanso los domingos.",
+          "fr": "Je me repose le dimanche."
+        }
+      ],
+      "forms": {
+        "present": "descanso"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sante.curar",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "curar",
+      "fr": "soigner, guérir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Curo la tos con miel.",
+          "fr": "Je soigne la toux avec du miel."
+        }
+      ],
+      "forms": {
+        "present": "curo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sante.recuperarse",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "recuperarse",
+      "fr": "se rétablir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Me recupero poco a poco.",
+          "fr": "Je me rétablis petit à petit."
+        }
+      ],
+      "forms": {
+        "present": "recupero"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sante.dormir",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "dormir",
+      "fr": "dormir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Duermo ocho horas cada noche.",
+          "fr": "Je dors huit heures chaque nuit."
+        }
+      ],
+      "forms": {
+        "present": "duermo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sante.mareado",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "mareado",
+      "fr": "qui a la nausée, étourdi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Estoy un poco mareado.",
+          "fr": "J'ai un peu la tête qui tourne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sante.enfermo",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "enfermo",
+      "fr": "malade",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Mi hijo está enfermo hoy.",
+          "fr": "Mon fils est malade aujourd'hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sante.sano",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "sano",
+      "fr": "sain, en bonne santé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "La fruta es muy sana.",
+          "fr": "Les fruits sont très sains."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sante.grave",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "grave",
+      "fr": "grave, sérieux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "No es nada grave.",
+          "fr": "Ce n'est rien de grave."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sante.urgencias",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "urgencias",
+      "fr": "urgences",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Voy a urgencias ahora mismo.",
+          "fr": "Je vais aux urgences tout de suite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sante.seguro-medico",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "seguro médico",
+      "fr": "assurance maladie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Tengo seguro médico privado.",
+          "fr": "J'ai une assurance maladie privée."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.sante.no-me-encuentro",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "No me encuentro bien.",
+      "fr": "Je ne me sens pas bien.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Hoy no me encuentro bien.",
+          "fr": "Aujourd'hui, je ne me sens pas bien."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.sante.me-duele",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Me duele la garganta.",
+      "fr": "J'ai mal à la gorge.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Tengo fiebre y me duele la garganta.",
+          "fr": "J'ai de la fièvre et j'ai mal à la gorge."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.sante.desde-cuando",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "¿Desde cuándo tienes la tos?",
+      "fr": "Depuis quand as-tu cette toux ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Dime, ¿desde cuándo tienes la tos?",
+          "fr": "Dis-moi, depuis quand as-tu cette toux ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.sante.que-mejores",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "¡Que te mejores!",
+      "fr": "Rétablis-toi vite !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Adiós, ¡que te mejores!",
+          "fr": "Au revoir, rétablis-toi vite !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.sante.deberias",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Deberías ir al médico.",
+      "fr": "Tu devrais aller chez le médecin.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Con esa fiebre, deberías ir al médico.",
+          "fr": "Avec cette fièvre, tu devrais aller chez le médecin."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.sante.no-es-grave",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "No es nada grave.",
+      "fr": "Ce n'est rien de grave.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Tranquilo, no es nada grave.",
+          "fr": "Du calme, ce n'est rien de grave."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.sante.soy-alergico",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Soy alérgico a la penicilina.",
+      "fr": "Je suis allergique à la pénicilline.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Doctor, soy alérgico a la penicilina.",
+          "fr": "Docteur, je suis allergique à la pénicilline."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.es.imperativo-tu",
+      "level": "B1",
+      "tags": [
+        "gram:imperativo"
+      ],
+      "fr": "L'impératif avec tu",
+      "title": {
+        "fr": "L'impératif avec tu"
+      },
+      "teaser": "Descansa · Bebe agua · Toma esto",
+      "body": {
+        "fr": "- Pour donner un conseil à un ami, on emploie l'impératif **tú**. Il est identique à la 3e personne du présent : *descansar → descansa*, *beber → bebe*, *escribir → escribe*.\n- Huit verbes très courants ont une forme à part : *venir → ven*, *poner → pon*, *decir → di*, *hacer → haz*, *salir → sal*, *tener → ten*, *ir → ve*, *ser → sé*.\n- Pour interdire, on change : **no** + subjonctif : *No bebas tanto café.* *No salgas hoy.*\n- Exemples : *Descansa un poco. Toma esto cada ocho horas. Ven al médico mañana.*"
+      },
+      "idea": {
+        "fr": "En français : « Repose-toi, bois de l'eau ». En espagnol, c'est la forme du présent à la 3e personne, sans *tú* : *descansa*, *bebe*. À l'oral, le conseil se dit très souvent à l'impératif."
+      },
+      "examples": [
+        {
+          "text": "Descansa un poco.",
+          "fr": "Repose-toi un peu."
+        },
+        {
+          "text": "Bebe mucha agua.",
+          "fr": "Bois beaucoup d'eau."
+        },
+        {
+          "text": "Ven al médico mañana.",
+          "fr": "Viens chez le médecin demain."
+        },
+        {
+          "text": "No bebas tanto café.",
+          "fr": "Ne bois pas tant de café."
+        }
+      ],
+      "pitfall": {
+        "fr": "L'impératif négatif n'est pas le même que l'impératif positif : on dit *come* (mange) mais *no comas* (ne mange pas). Et *ven*, *pon*, *haz*… sont irréguliers : *vene* ou *haze* n'existent pas."
+      },
+      "exercises": [
+        "ex.es.imptu-01",
+        "ex.es.imptu-02",
+        "ex.es.imptu-03",
+        "ex.es.imptu-04",
+        "ex.es.imptu-05",
+        "ex.es.imptu-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.imptu-01",
+      "level": "B1",
+      "tags": [
+        "gram:imperativo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'impératif de *descansar*."
+      },
+      "prompt": "{{Descansa}} un poco.",
+      "fr": "Repose-toi un peu.",
+      "accept": {
+        "1": [
+          "descansa"
+        ]
+      },
+      "explain": {
+        "fr": "À l'impératif *tú*, *descansar* donne *descansa*."
+      },
+      "see": [
+        "gram.es.imperativo-tu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.imptu-02",
+      "level": "B1",
+      "tags": [
+        "gram:imperativo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'impératif de *beber*."
+      },
+      "prompt": "{{Bebe}} mucha agua.",
+      "fr": "Bois beaucoup d'eau.",
+      "accept": {
+        "1": [
+          "bebe"
+        ]
+      },
+      "explain": {
+        "fr": "Verbe en *-er* : *bebe*, comme la 3e personne du présent."
+      },
+      "see": [
+        "gram.es.imperativo-tu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.imptu-03",
+      "level": "B1",
+      "tags": [
+        "gram:imperativo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'impératif de *venir*."
+      },
+      "prompt": "{{Ven}} al médico mañana.",
+      "fr": "Viens chez le médecin demain.",
+      "accept": {
+        "1": [
+          "ven"
+        ]
+      },
+      "explain": {
+        "fr": "*Venir* est irrégulier à l'impératif : *ven*."
+      },
+      "see": [
+        "gram.es.imperativo-tu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.imptu-04",
+      "level": "B1",
+      "tags": [
+        "gram:imperativo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'impératif de *hacer*."
+      },
+      "prompt": "{{Haz}} ejercicio cada día.",
+      "fr": "Fais de l'exercice chaque jour.",
+      "accept": {
+        "1": [
+          "haz"
+        ]
+      },
+      "explain": {
+        "fr": "*Hacer* est irrégulier à l'impératif : *haz*."
+      },
+      "see": [
+        "gram.es.imperativo-tu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.imptu-05",
+      "level": "B1",
+      "tags": [
+        "gram:imperativo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'impératif de *decir*."
+      },
+      "prompt": "{{Di}} la verdad.",
+      "fr": "Dis la vérité.",
+      "accept": {
+        "1": [
+          "di"
+        ]
+      },
+      "explain": {
+        "fr": "*Decir* est irrégulier à l'impératif : *di*."
+      },
+      "see": [
+        "gram.es.imperativo-tu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.imptu-06",
+      "level": "B1",
+      "tags": [
+        "gram:imperativo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'impératif négatif de *beber*."
+      },
+      "prompt": "No {{bebas}} tanto café.",
+      "fr": "Ne bois pas tant de café.",
+      "accept": {
+        "1": [
+          "bebas"
+        ]
+      },
+      "explain": {
+        "fr": "Impératif négatif : *no* + subjonctif : *no bebas*."
+      },
+      "see": [
+        "gram.es.imperativo-tu"
+      ]
+    }
+  ]
+}
