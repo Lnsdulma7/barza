@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.259.0 — 2026-12-25
+
+Espagnol (toujours caché dans les Réglages) : test de niveau A1 à B2 (48 questions : vocabulaire, grammaire, expressions, écoute), avec choix en anglais pour l'interface anglaise.
+
+- Relecture indépendante (non native) : 4 corrections (distracteur ambigu, deux traductions)
+
 ## 0.258.0 — 2026-12-25
 
 Espagnol (toujours caché dans les Réglages) : 18 scènes de la session du jour et 4 histoires A1 (Léo en Espagne), avec les six alliés.

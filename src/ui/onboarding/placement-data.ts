@@ -1,11 +1,12 @@
 // Test de positionnement de la langue apprise : roumain (B1 à C1) ou anglais (A1 à B2).
 import dataRo from '../../../content/placement/test-positionnement.json'
+import dataEs from '../../../content/placement/test-positionnement.es.json'
 import dataEn from '../../../content/placement/test-positionnement.en.json'
 import { inUiLang, normalizePlacementTest, type Outcome, type PlacementTest } from '../../engine/placement'
 import { getUiLang, type LangCode } from '../../engine/langs'
 
 export function placementOf(lang: LangCode): PlacementTest {
-  const test = lang === 'en' ? normalizePlacementTest(dataEn) : (dataRo as unknown as PlacementTest)
+  const test = lang === 'en' ? normalizePlacementTest(dataEn) : lang === 'es' ? normalizePlacementTest(dataEs) : (dataRo as unknown as PlacementTest)
   return inUiLang(test, getUiLang())
 }
 

@@ -38,7 +38,7 @@ export const RAISONS: Raison[] = ['famille', 'voyage', 'travail', 'etudes', 'ins
 
 /** Mapping décidé avec ce fil : 1-3 → B1, 4 → B2, 5 → C1 (roumain) ; en anglais 1 → A1, 2 → A2, 3 → B1, 4-5 → B2. Le ressenti ne fait que choisir par où commencer. */
 export function startLevelFromRessenti(r: Ressenti, lang: string = 'ro'): Level {
-  if (lang === 'en') return (['A1', 'A2', 'B1', 'B2', 'B2'] as Level[])[r - 1]
+  if (lang === 'en' || lang === 'es') return (['A1', 'A2', 'B1', 'B2', 'B2'] as Level[])[r - 1]
   return r <= 3 ? 'B1' : r === 4 ? 'B2' : 'C1'
 }
 
@@ -242,7 +242,7 @@ export function niveauxParBloc(test: PlacementTest, answers: Record<string, Outc
 
 /** Ce que l'apprenant disait savoir (niveau ressenti 1 à 5), en niveaux du CECR : « Tu estimais … ». */
 export function ressentiCecr(r: Ressenti, lang: string = 'ro'): string {
-  const bandes = lang === 'en' ? ['A1', 'A1–A2', 'A2–B1', 'B1–B2', 'B2'] : ['A1', 'A1–A2', 'A2–B1', 'B1–B2', 'B2–C1']
+  const bandes = lang === 'en' || lang === 'es' ? ['A1', 'A1–A2', 'A2–B1', 'B1–B2', 'B2'] : ['A1', 'A1–A2', 'A2–B1', 'B1–B2', 'B2–C1']
   return bandes[r - 1]
 }
 
