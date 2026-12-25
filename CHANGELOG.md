@@ -9,6 +9,8 @@ Lire & parler, « la visite en trois temps » (choisi par Léo). La page propose
 - Une visite est finie quand l'histoire est lue, la conversation faite (s'il y en a une) et un texte écrit ; on peut choisir une autre visite à tout moment, rien n'est bloqué
 - Les tuiles « bientôt » (Jeux de rôle, Culture) quittent la page
 
+Contenu anglais, lot 10 : les 15 fêtes roumaines (texte de la fête, mots, phrases et exemples), le calendrier des fêtes et les 45 skins de fête ont une version anglaise. Avec une interface en anglais, ils s'affichent en anglais ; le français reste inchangé. Les 15 packs de fête passent à la version suivante pour que les installations existantes reçoivent la traduction.
+
 ## 0.232.0 — 2026-12-25
 
 Apprendre, « deux portes » (choisi par Léo). La page ne montre plus que deux cartes, Grammaire et Conjugaison, chacune avec sa progression et son bouton (reprendre la leçon, s'entraîner au verbe du jour), puis trois raccourcis (mémo des tableaux, jeux de conjugaison, tous les verbes). Derrière la porte Grammaire : la leçon du jour en carte rouge et le programme par thèmes, le thème en cours ouvert avec ses leçons et son défi. Derrière la porte Conjugaison : le verbe du jour, les 7 temps de base avec leur avancement, les temps avancés, le boss, les jeux et tous les verbes.
