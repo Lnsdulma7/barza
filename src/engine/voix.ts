@@ -17,26 +17,31 @@ export function savedVoice<V extends { voiceURI: string }>(list: V[], saved: str
   return saved ? list.find((v) => v.voiceURI === saved) : undefined
 }
 
-/** Accents de l'anglais proposés dans le sélecteur de voix (région du code `en-XX` de la voix). */
-export const EN_ACCENTS = [
-  { id: 'US', flag: '🇺🇸' },
-  { id: 'GB', flag: '🇬🇧' },
-  { id: 'AU', flag: '🇦🇺' },
-  { id: 'IN', flag: '🇮🇳' },
-] as const
-export type EnAccent = (typeof EN_ACCENTS)[number]['id']
+/** Régions proposées comme « accents » pour chaque langue apprise (code région du `lang` de la voix, ex. `en-GB`). */
+export const ACCENTS: Partial<Record<LangCode, string[]>> = {
+  en: ['US', 'GB', 'AU', 'IN'],
+  es: ['ES', 'MX', 'AR', 'US'],
+  fr: ['FR', 'CA', 'BE', 'CH'],
+  de: ['DE', 'AT', 'CH'],
+  it: ['IT', 'CH'],
+  ro: ['RO', 'MD'],
+}
 
-/** Région d'une voix anglaise (`en_GB` ou `en-GB` donne `GB`), `undefined` si elle n'est pas proposée. */
-export function accentOf(voice: { lang: string }): EnAccent | undefined {
+/** Région d'une voix si elle fait partie des accents proposés pour la langue (`en_GB` ou `en-GB` donne `GB`). */
+export function accentOf(voice: { lang: string }, lang: LangCode): string | undefined {
   const region = voice.lang.replace('_', '-').split('-')[1]?.toUpperCase()
-  return EN_ACCENTS.find((a) => a.id === region)?.id
+  return region && ACCENTS[lang]?.includes(region) ? region : undefined
 }
 
-/** Accents réellement présents parmi les voix de l'appareil, dans l'ordre d'affichage. */
-export function accentsAvailable(list: { lang: string }[]): EnAccent[] {
-  const found = new Set(list.map(accentOf))
-  return EN_ACCENTS.map((a) => a.id).filter((id) => found.has(id))
+/** Accents réellement présents parmi les voix de l'appareil, dans l'ordre d'affichage. Moins de deux : rien à choisir. */
+export function accentsAvailable(list: { lang: string }[], lang: LangCode): string[] {
+  const found = new Set(list.map((v) => accentOf(v, lang)))
+  const dispo = (ACCENTS[lang] ?? []).filter((r) => found.has(r))
+  return dispo.length > 1 ? dispo : []
 }
+
+/** Drapeau d'une région (deux lettres indicatrices régionales). */
+export const flagOf = (region: string) => String.fromCodePoint(...[...region].map((c) => 0x1f1a5 + c.charCodeAt(0)))
 
 const MALE_NAME = /\b(male|man)\b|#male/i
 const FEMALE_NAME = /\b(female|woman)\b|#female/i
@@ -49,6 +54,6 @@ export function voiceKind(v: { name: string; voiceURI: string }): 'f' | 'm' | un
 }
 
 /** Voix de l'accent voulu : la première, ou `undefined` si l'appareil n'en a pas. */
-export function firstOfAccent<V extends { lang: string }>(list: V[], accent: string | undefined): V | undefined {
-  return accent ? list.find((v) => accentOf(v) === accent) : undefined
+export function firstOfAccent<V extends { lang: string }>(list: V[], accent: string | undefined, lang: LangCode): V | undefined {
+  return accent ? list.find((v) => accentOf(v, lang) === accent) : undefined
 }

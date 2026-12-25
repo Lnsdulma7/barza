@@ -4,8 +4,8 @@
   import { t } from '../i18n'
   import { db } from '../db/db'
   import { patchSettings } from '../db/onboarding'
-  import { LANG_NAMES, type LangCode } from '../engine/langs'
-  import { PHRASE_VOIX, savedVoice, EN_ACCENTS, accentOf, accentsAvailable, voiceKind, firstOfAccent, type EnAccent } from '../engine/voix'
+  import { LANG_NAMES, getUiLang, type LangCode } from '../engine/langs'
+  import { PHRASE_VOIX, savedVoice, accentOf, accentsAvailable, flagOf, voiceKind } from '../engine/voix'
   import { canSpeak, speakTarget, voicesOfLang } from './speech'
   import SonIcone from './SonIcone.svelte'
 
@@ -14,10 +14,11 @@
 
   let voices = $state<SpeechSynthesisVoice[] | null>(null)
   let choisie = $state<string>('')
-  let accent = $state<EnAccent | ''>('')
-  // Les accents ne concernent que l'anglais ; les autres langues gardent la liste simple.
-  const accents = $derived(lang === 'en' && voices ? accentsAvailable(voices) : [])
-  const visibles = $derived(voices && accents.length && accent ? voices.filter((v) => accentOf(v) === accent) : (voices ?? []))
+  let accent = $state('')
+  // Pastilles d'accent seulement si l'appareil a des voix d'au moins deux régions pour cette langue.
+  const accents = $derived(voices ? accentsAvailable(voices, lang) : [])
+  const regionNames = new Intl.DisplayNames([getUiLang()], { type: 'region' })
+  const visibles = $derived(voices && accents.length && accent ? voices.filter((v) => accentOf(v, lang) === accent) : (voices ?? []))
 
   async function charger() {
     voices = null
@@ -25,9 +26,9 @@
     const me = await db.settings.get('me')
     choisie = savedVoice(list, me?.voices?.[lang])?.voiceURI ?? ''
     const voixChoisie = list.find((v) => v.voiceURI === choisie)
-    const dispo = lang === 'en' ? accentsAvailable(list) : []
+    const dispo = accentsAvailable(list, lang)
     const prefere = me?.accents?.[lang]
-    accent = ((voixChoisie && accentOf(voixChoisie)) || dispo.find((a) => a === prefere) || dispo[0] || '') as EnAccent | ''
+    accent = ((voixChoisie && accentOf(voixChoisie, lang)) || dispo.find((a) => a === prefere) || dispo[0] || '') 
     voices = list
   }
   onMount(charger)
@@ -35,13 +36,13 @@
   function essayer() {
     speakTarget(PHRASE_VOIX[lang], { lang })
   }
-  async function choisirAccent(a: EnAccent) {
+  async function choisirAccent(a: string) {
     accent = a
     const me = await db.settings.get('me')
     const voixChoisie = voices?.find((v) => v.voiceURI === choisie)
     const patch: { accents: Record<string, string>; voices?: Record<string, string> } = { accents: { ...me?.accents, [lang]: a } }
     // Une voix d'un autre accent ne reste pas choisie : « Automatique » prend la première de ce nouvel accent.
-    if (voixChoisie && accentOf(voixChoisie) !== a) {
+    if (voixChoisie && accentOf(voixChoisie, lang) !== a) {
       const rest = { ...me?.voices }
       delete rest[lang]
       patch.voices = rest
@@ -73,8 +74,8 @@
   {:else if voices.length}
     {#if accents.length}
       <div class="chips" role="group" aria-label={t('voix.accentAria')}>
-        {#each EN_ACCENTS.filter((a) => accents.includes(a.id)) as a}
-          <button class="chip" class:on={accent === a.id} aria-pressed={accent === a.id} onclick={() => choisirAccent(a.id)}>{a.flag} {t(`voix.accent${a.id}`)}</button>
+        {#each accents as a}
+          <button class="chip" class:on={accent === a} aria-pressed={accent === a} onclick={() => choisirAccent(a)}>{flagOf(a)} {regionNames.of(a)}</button>
         {/each}
       </div>
     {/if}
