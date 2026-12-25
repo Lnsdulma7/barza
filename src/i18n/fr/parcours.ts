@@ -4,6 +4,15 @@ export const parcours = {
   continuer: 'Continuer',
   passer: 'Passer',
   retour: 'Retour',
+  priorites: {
+    titre: 'Que veux-tu travailler en priorité ?',
+    aide: 'Coche une ou plusieurs cases.',
+    liste: { lecture: 'Compréhension écrite', ecoute: 'Compréhension orale', ecrit: 'Expression écrite', oral: 'Expression orale', gram: 'Grammaire', conj: 'Conjugaison', vocab: 'Vocabulaire' },
+    enregistrer: 'Enregistrer',
+    tout: 'Tout travailler',
+    bouton: 'Mes priorités',
+    fermer: 'Fermer',
+  },
   ressenti: {
     titre: 'Tu as déjà des bases en {langue} ?',
     niveaux: { '1': 'Je débute en {langue}', '2': 'Je connais quelques mots', '3': 'Je tiens une conversation simple', '4': 'Je parle de sujets variés', '5': 'Je parle de sujets approfondis' },

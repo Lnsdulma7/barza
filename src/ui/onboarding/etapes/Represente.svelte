@@ -27,6 +27,6 @@
   .chiffres { background: var(--surface); border: 1.5px solid var(--line); border-radius: 18px; padding: 4px 16px; }
   .ch { display: flex; align-items: center; gap: 16px; min-height: 72px; }
   .ch + .ch { box-shadow: inset 0 1px 0 var(--line); }
-  .ch b { min-width: 64px; font-family: var(--font-title); font-size: 40px; font-weight: 800; color: #b35f00; text-shadow: 0 0 12px #ffd66b, 0 0 4px #ffe9a0; }
+  .ch b { display: grid; place-items: center; width: 56px; height: 56px; flex: none; border-radius: 16px; background: color-mix(in srgb, var(--ocre) 14%, transparent); font-family: var(--font-title); font-size: 26px; font-weight: 800; color: var(--ocre); }
   .ch span { flex: 1; font-size: 15px; font-weight: 600; }
 </style>

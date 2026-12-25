@@ -10,6 +10,9 @@
   import type { CardItem } from '../../engine/packs'
   import { LISTENING_KINDS, plainLine, type JourEx, type Scene } from '../../engine/jour'
   import { recordJourAnswer } from '../../db/jour-data'
+  import { recordGramAnswer, recordLessonResult } from '../../db/grammar-data'
+  import { RECALL_SIZE } from '../../engine/grammar'
+  import { recordForm } from '../../db/conj-data'
   import { allySprite, speakAlly } from '../voyage/assets'
   import { canSpeak, speakTarget, stopSpeech } from '../speech'
   import { answerFeedback, feedback, pairFeedback } from '../sfx'
@@ -58,6 +61,7 @@
   let verdict = $state<'juste' | 'faux' | undefined>(undefined)
   const missed = new Set<string>(from?.missed)
   let right = from?.right ?? 0
+  const lessons: Record<string, [number, number]> = { ...from?.lessons }
   // Corrections variées (praise.ts, comme les quiz) : « Excellent » en violet à partir de 5 d'affilée.
   let combo = from?.combo ?? 0
   let title = $state<Title | undefined>(undefined)
@@ -112,31 +116,36 @@
     if (!ex) return false
     if (ex.kind === 'ordre') return placed.length === ex.tiles.length
     if (ex.kind === 'paires') return false
-    if (ex.kind === 'taper' || ex.kind === 'dictee') return typed.trim().length > 0
+    if (ex.kind === 'taper' || ex.kind === 'dictee' || (ex.kind === 'regle' && !ex.choices)) return typed.trim().length > 0
     return picked !== undefined
   })
 
   function expected(e: JourEx): string {
     if (e.kind === 'ordre') return e.words.join(' ')
     if (e.kind === 'paires') return ''
-    if (e.kind === 'taper' || e.kind === 'dictee') return e.answer
+    if (e.kind === 'taper' || e.kind === 'dictee' || e.kind === 'regle') return e.answer
     return e.choices[e.answerIndex]
   }
-  const EXERCISE: Record<JourEx['kind'], string> = { ecoute: 'qcm-rec', 'qcm-prod': 'qcm-prod', paires: 'qcm-rec', trous: 'trous', ordre: 'ordre', compr: 'qcm-rec', taper: 'taper', dictee: 'taper' }
+  const EXERCISE: Record<Exclude<JourEx['kind'], 'regle'>, string> = { ecoute: 'qcm-rec', 'qcm-prod': 'qcm-prod', paires: 'qcm-rec', trous: 'trous', ordre: 'ordre', compr: 'qcm-rec', taper: 'taper', dictee: 'taper' }
 
   /** Garde l'avancement. Une question déjà corrigée (ou des paires complètes) reprend à la suivante. */
   function save() {
     const done = !!verdict
-    onsave?.({ i: done ? i + 1 : i, right, missed: [...missed], skipped: [...skipped], skippedCount, refused, combo, found: done ? [] : [...found], pairMiss: done ? false : pairMiss })
+    onsave?.({ i: done ? i + 1 : i, right, missed: [...missed], skipped: [...skipped], skippedCount, refused, combo, found: done ? [] : [...found], pairMiss: done ? false : pairMiss, lessons })
   }
-  function finishAll() {
+  async function finishAll() {
+    // Assez de réponses sur une leçon : son rappel espacé est noté, comme dans Apprendre.
+    for (const [id, [ok, n]] of Object.entries(lessons)) if (n >= RECALL_SIZE) await recordLessonResult(id, ok / n)
     onend({ missed, right, total: exercises.length - skippedCount, skipped: new Set(skipped) })
   }
   // Quitté juste après la dernière réponse : on enchaîne directement.
   onMount(() => { if (i >= exercises.length) finishAll() })
 
+  const isAnswer = (e: JourEx, c: string, k: number) => (e.kind === 'regle' ? e.accepted.map(normalize).includes(normalize(c)) : 'answerIndex' in e && k === e.answerIndex)
+
   async function validate() {
     if (!ex || !ready || verdict || ex.kind === 'paires') return
+    if (ex.kind === 'regle') return validateRule(ex)
     const typedKind = ex.kind === 'taper' || ex.kind === 'dictee'
     const grade = typedKind ? gradeText(typed, ex.accepted) : undefined
     const answer = typedKind ? typed.trim() : ex.kind === 'ordre' ? placed.map((k) => ex.tiles[k]).join(' ') : ex.choices[picked!]
@@ -149,6 +158,25 @@
     else missed.add(ex.itemId)
     save()
     await recordJourAnswer({ itemId: ex.itemId, exercise: EXERCISE[ex.kind], correct: ok, answer, expected: expected(ex), ms: chrono.take() })
+  }
+
+  /** Grammaire ou conjugaison : la réponse rejoint le suivi de la leçon ou du verbe, pas celui des mots. */
+  async function validateRule(e: Extract<JourEx, { kind: 'regle' }>) {
+    const answer = e.choices ? e.choices[picked!] : typed.trim()
+    const grade = e.choices ? (e.accepted.map(normalize).includes(normalize(answer)) ? 'juste' : 'faux') : gradeText(answer, e.accepted)
+    almost = grade === 'presque'
+    verdict = grade === 'faux' ? 'faux' : 'juste'
+    setTitle(verdict)
+    answerFeedback(verdict, title?.tone)
+    if (verdict === 'juste') right++
+    if (e.source.type === 'gram') {
+      const [ok, n] = lessons[e.source.lessonId] ?? [0, 0]
+      lessons[e.source.lessonId] = [ok + (verdict === 'juste' ? 1 : 0), n + 1]
+    }
+    save()
+    const ms = chrono.take()
+    if (e.source.type === 'gram') await recordGramAnswer(e.source.question, grade, answer, new Date(), undefined, ms)
+    else await recordForm({ verbId: e.source.verbId, tense: e.source.tense, expected: e.answer }, 'session', grade, answer, new Date(), undefined, ms)
   }
 
   async function tapRight(r: number) {
@@ -202,7 +230,7 @@
   function skip(e: JourEx) {
     noListen = true
     skippedCount++
-    if (e.kind !== 'paires') skipped.add(e.itemId)
+    if (e.kind !== 'paires' && e.kind !== 'regle') skipped.add(e.itemId)
     chrono.take()
     next()
   }
@@ -229,7 +257,7 @@
   }
   const TITLES: Record<JourEx['kind'], () => string> = {
     taper: () => t('exercices.ecris'), dictee: () => t('exercices.ecoutEcris'),
-    ecoute: () => t('exercices.ecouteChoisis'), 'qcm-prod': () => t('exercices.commentDit'), paires: () => t('exercices.associe'), trous: () => t('exercices.complete'), ordre: () => t('exercices.remets'), compr: () => t('exercices.comprends'),
+    ecoute: () => t('exercices.ecouteChoisis'), 'qcm-prod': () => t('exercices.commentDit'), paires: () => t('exercices.associe'), trous: () => t('exercices.complete'), ordre: () => t('exercices.remets'), compr: () => t('exercices.comprends'), regle: () => t('exercices.complete'),
   }
 </script>
 
@@ -240,7 +268,7 @@
 {#if ex}
   <section class="ex">
     <Stepper phase={temps} n={i + (verdict ? 1 : 0)} total={exercises.length} onquit={onquit} />
-    <Consigne text={ex.kind === 'ecoute' && ex.who ? t('exercices.ecouteEt', { nom: allyShort(ex.who) }) : TITLES[ex.kind]()} />
+    <Consigne text={ex.kind === 'regle' ? ex.consigne : ex.kind === 'ecoute' && ex.who ? t('exercices.ecouteEt', { nom: allyShort(ex.who) }) : TITLES[ex.kind]()} />
 
     {#if ex.kind === 'ecoute' || ex.kind === 'dictee'}
       <div class="listen-row">
@@ -272,6 +300,11 @@
       {/if}
     {:else if ex.kind === 'qcm-prod'}
       <p class="big">{ex.prompt}</p>
+    {:else if ex.kind === 'regle'}
+      <div class="line">
+        <p class="bubble" lang={getTargetLang()}>{ex.before}{#if ex.trou}<span class="hole">{ex.choices && picked !== undefined ? ex.choices[picked] : ' '}</span>{ex.after}{/if}</p>
+      </div>
+      {#if ex.fr}<p class="muted small13">{ex.fr}</p>{/if}
     {:else if ex.kind === 'trous'}
       <div class="line">
         {#if ex.who}
@@ -300,7 +333,7 @@
             disabled={found.includes(r) || !!verdict} onclick={() => tapRight(k)}>{ex.pairs[r].fr}</button>
         {/each}
       </div>
-    {:else if ex.kind === 'taper' || ex.kind === 'dictee'}
+    {:else if ex.kind === 'taper' || ex.kind === 'dictee' || (ex.kind === 'regle' && !ex.choices)}
       <input class="typed" class:ok={verdict === 'juste'} class:ko={verdict === 'faux'} lang={getTargetLang()} type="text" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="done"
         aria-label={t('exercices.tape')} placeholder={t('exercices.tape')} bind:value={typed} disabled={!!verdict} />
     {:else if ex.kind === 'ordre'}
@@ -318,9 +351,9 @@
       </div>
     {:else}
       <div class="choices" role="radiogroup" aria-label={t('exercices.propositions')}>
-        {#each ex.choices as c, k}
+        {#each ex.choices ?? [] as c, k}
           <button role="radio" aria-checked={picked === k} class="choice" lang={ex.kind === 'ecoute' || ex.kind === 'compr' ? undefined : 'ro'}
-            class:sel={picked === k && !verdict} class:ok={!!verdict && k === ex.answerIndex} class:ko={verdict === 'faux' && picked === k}
+            class:sel={picked === k && !verdict} class:ok={!!verdict && isAnswer(ex, c, k)} class:ko={verdict === 'faux' && picked === k}
             disabled={!!verdict} onclick={() => (picked = k)}>{c}</button>
         {/each}
       </div>

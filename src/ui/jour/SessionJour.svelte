@@ -12,6 +12,8 @@
   import { bumpChemin, doneScenes, gradeFresh, gradeJeu, loadJour, markSceneDone, SCENES } from '../../db/jour-data'
   import { dayKey } from '../../engine/xp'
   import { db } from '../../db/db'
+  import { actives, candidateCount, mixExercises, ruleSlots } from '../../engine/priorites'
+  import { loadRules } from '../../db/priorites-data'
   import Session from '../screens/Session.svelte'
   import Cigogne from '../Cigogne.svelte'
   import EncouragementPage from '../EncouragementPage.svelte'
@@ -40,6 +42,8 @@
   let items = $state<Map<string, CardItem>>(new Map())
   let exercises = $state<JourEx[]>([])
   let comprehension = $state<JourEx[]>([])
+  /** Priorités : les exercices composés sans écoute, pris si « Je ne peux pas écouter » est dit sur la scène. */
+  let silentExercises: JourEx[] | undefined
   let speakLines = $state<SceneLine[]>([])
   /** Oral : répliques dites (auto-évaluation), pour le bilan. */
   let spoken = $state(0)
@@ -74,6 +78,7 @@
 
   interface Snapshot {
     phase: Phase; step?: { phase: Phase; data: Step }; since: string; elapsed: number
+    silentExercises?: JourEx[]
     plan: JourPlan; exercises: JourEx[]; comprehension: JourEx[]; speakLines: SceneLine[]
     jeuKind: JeuKind; trousRounds: TrousRound[]; vendangeRounds: VendangeRound[]; cartesIds: string[]
     jeu: typeof jeu; warm: typeof warm; spoken: number; skippedWords: string[]; refused: boolean; noSpeak: boolean
@@ -97,7 +102,7 @@
     saveJour<Snapshot>({
       savedAt: new Date().toISOString(), elsewhere,
       phase, step, since: since.toISOString(), elapsed: Date.now() - t0,
-      plan, exercises, comprehension, speakLines, jeuKind, trousRounds, vendangeRounds, cartesIds,
+      plan, exercises, silentExercises, comprehension, speakLines, jeuKind, trousRounds, vendangeRounds, cartesIds,
       jeu, warm, spoken, skippedWords, refused, noSpeak, cheer,
       compr: { ...compr, missed: [...compr.missed] }, ex: { ...ex, missed: [...ex.missed] },
     }, since)
@@ -116,6 +121,7 @@
     compr = { ...s.compr, missed: new Set(s.compr.missed) }
     ex = { ...s.ex, missed: new Set(s.ex.missed) }
     since = new Date(s.since)
+    silentExercises = s.silentExercises
     startJour(since)
     t0 = Date.now() - s.elapsed
     const savedAt = new Date(s.savedAt).getTime()
@@ -132,14 +138,20 @@
     const saved = readJour<Snapshot>()
     if (saved) return restore(saved)
     startJour(since)
-    const { ctx, plan: p, budget } = await loadJour(true)
+    const { ctx, plan: p, budget, priorites } = await loadJour(true)
     plan = p
     items = ctx.items
     retention = ctx.settings.retention
     noListen = ctx.settings.silent === true
     silentMode = noListen
     const fresh = p.fresh.map((id) => ctx.items.get(id)).filter((x): x is CardItem => !!x)
-    exercises = buildJourExercises(fresh, [...ctx.items.values()], seededRng(Date.now()), p.scene, budget.exercises)
+    const pool = [...ctx.items.values()]
+    if (actives(priorites).length) {
+      const rules = await loadRules(ruleSlots(budget.exercises, priorites), seededRng(Date.now() + 3))
+      const candidates = buildJourExercises(fresh, pool, seededRng(Date.now()), p.scene, candidateCount(budget.exercises))
+      exercises = mixExercises(candidates, rules, budget.exercises, priorites, !noListen)
+      silentExercises = mixExercises(candidates, rules, budget.exercises, priorites, false)
+    } else exercises = buildJourExercises(fresh, pool, seededRng(Date.now()), p.scene, budget.exercises)
     speakLines = p.scene ? pickSpeakLines(p.scene, p.fresh, budget.parlerLines) : []
     comprehension = p.scene ? buildComprehension(p.scene, p.fresh, seededRng(Date.now() + 2), budget.compr) : []
     const ids = selectJeuItems(p.due, ctx.items)
@@ -167,6 +179,7 @@
   }
 
   function afterWarmup(): Phase {
+    if (!plan?.fresh.length && exercises.length) return 'exercices'
     if (!plan?.fresh.length) return afterExercises() === 'cartes' ? 'cartes' : 'bilan'
     return plan.scene ? 'ecoute' : 'exercices'
   }
@@ -240,7 +253,7 @@
 {:else if phase === 'scene' && plan?.scene}
   <Scene scene={plan.scene} fresh={plan.fresh} {items} onnext={() => (phase = comprehension.length ? 'comprendre' : 'exercices')} onquit={quit} />
 {:else if phase === 'ecoute' && plan?.scene}
-  <Ecouter scene={plan.scene} silent={noListen} onnext={() => (phase = 'scene')} onskip={() => { refused = noListen = true; phase = 'scene' }} onquit={quit} />
+  <Ecouter scene={plan.scene} silent={noListen} onnext={() => (phase = 'scene')} onskip={() => { refused = noListen = true; exercises = silentExercises ?? exercises; phase = 'scene' }} onquit={quit} />
 {:else if phase === 'comprendre'}
   <Exercices exercises={comprehension} resume={resume<ExercicesProgress>()} onsave={keep} {items} temps={2} scene={plan?.scene} onend={endCompr} onquit={quit} />
 {:else if phase === 'exercices'}
