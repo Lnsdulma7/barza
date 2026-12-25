@@ -2,6 +2,7 @@
 export const calendrierFetes = {
   titre: 'Holiday calendar',
   sous: 'Moldovan holidays and birthdays',
+  sousEn: 'Holidays of the English-speaking world and birthdays',
   souvenirs: { one: 'keepsake', other: 'keepsakes' },
   parAn: 'holidays per year',
   prochaine: 'next',
@@ -9,6 +10,7 @@ export const calendrierFetes = {
   afaire: 'to do',
   rejouable: 'replayable',
   note: 'Christmas is celebrated twice, on 25 December and 7 January; the other religious holidays follow the old calendar, like most families in Moldova. Easter changes date every year.',
+  noteEn: 'The holidays come from the UK, Ireland and the US. Easter, Pancake Day and Thanksgiving change date every year; Remembrance Day is a quiet, solemn day.',
 }
 
 export const fete = {
@@ -19,7 +21,7 @@ export const fete = {
   tonJour: 'your day',
   ferie: 'Public holiday',
   populaire: 'Folk holiday',
-  niveauMots: '{type} · B1 · {n} words',
+  niveauMots: '{type} · {niveau} · {n} words',
   dejaFaite: 'Already done this year: you can play it again.',
   adire: 'To say today',
   commencer: 'Start · 12 exercises',
@@ -73,8 +75,6 @@ export const feteJour = {
   tonAnniversaire: 'your birthday',
   tonJour: 'Your day',
   aujourdhui: 'Today · {date}',
-  doubleRo: 'Dublă sărbătoare!',
-  attendRo: 'Ai primit o felicitare!',
   carteAttend: 'A card is waiting for you',
   doubleFr: 'Two holidays on the same day: two cards are waiting for you.',
   gardee: 'Barza kept it for you.',
@@ -82,13 +82,8 @@ export const feteJour = {
   ouvrirAria: 'Open {nom}’s card',
   toucher: 'Tap to open it',
   retourner: 'Flip the card',
-  salutari: 'Salutări din Moldova!',
-  poste: 'CHIȘINĂU',
-  catre: 'Către: {nom}',
-  acasa: 'Acasă',
   voirRecto: 'See the front',
   voirVerso: 'See the back',
-  prietenii: 'Prietenii tăi îți urează:',
   suivante: 'Next card ({n}/{total})',
   feter: 'Celebrate with Barza',
   plusTard: 'Later',

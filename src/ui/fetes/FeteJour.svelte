@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { getTargetLang } from '../../engine/langs'
+  import { phrase } from '../../engine/phrases-langue'
   import { t } from '../../i18n'
   import { tx } from '../../engine/langs'
   // Page « jour de fête » (v0.36, VALIDÉE par Léo le 2026-12-17) : à l'ouverture de l'app, une enveloppe scellée ;
@@ -12,7 +14,7 @@
   import { onDestroy, tick } from 'svelte'
   import type { Occurrence } from '../../engine/fetes'
   import { daysUntil } from '../../engine/fetes'
-  import { carteOf, couleursOf, musiqueOf, pagesAOuvrir, postale, retardTexte, TROUPE } from '../../engine/fete-jour'
+  import { carteOf, couleursOf, estSobre, musiqueOf, pagesAOuvrir, postale, retardTexte, TROUPE } from '../../engine/fete-jour'
   import { habillageAt } from '../../engine/saison'
   import { feteCulture, feteItems, markFeteVue } from '../../db/fetes-data'
   import { holdFete, finPageFete } from '../splash/fin'
@@ -96,14 +98,15 @@
   async function open() {
     if (!fete || opening) return
     opening = true
-    void playFeteMusic(musiqueOf(fete.id))
+    const musique = musiqueOf(fete.id)
+    if (musique) void playFeteMusic(musique)
     if (carte === 'postale') {
       const k = `../home/scenes/${habillageAt()}-soir.svg`
       recto = (await scenes[k]?.()) ?? ''
     }
     timers.push(setTimeout(async () => {
       opened = true
-      burst()
+      if (!estSobre(fete.id)) burst()
       if (carte === 'postale') flip = rm ? true : false
       if (carte === 'postale' && !rm) timers.push(setTimeout(() => { flip = true }, 1800))
       if (carte === 'troupe') {
@@ -194,7 +197,7 @@
       {#if !opened}
         <div class="envz">
           <p class="when" id="fj-t" tabindex="-1">
-            {#if pages.length > 1 && idx === 0}{t('feteJour.doubleRo')}{:else if late > 0}{t('feteJour.carteAttend')}{:else}{t('feteJour.attendRo')}{/if}
+            {#if pages.length > 1 && idx === 0}{phrase('feteDouble')}{:else if late > 0}{t('feteJour.carteAttend')}{:else}{phrase('feteAttend')}{/if}
           </p>
           <p class="ffr">
             {#if pages.length > 1 && idx === 0}{t('feteJour.doubleFr')}{:else if late > 0}{t('feteJour.gardee')}{:else}{t('feteJour.recue')}{/if}
@@ -213,10 +216,10 @@
             {/each}
             <div class="med"><img src={feteIcon(fete.icone)} alt="" width="64" height="64" /></div>
             <p class="when">{quand}</p>
-            <h2 class="rib" lang="ro" id="fj-t" tabindex="-1">{fete.salut.ro}</h2>
+            <h2 class="rib" lang={getTargetLang()} id="fj-t" tabindex="-1">{fete.salut.ro}</h2>
             <p class="ffr">{fete.salut.fr}</p>
             {#if retard}<p class="late">{retard}</p>{/if}
-            <div class="tags">{#each mots as m (m.id)}<span><b lang="ro">{m.text}</b> · {m.fr}</span>{/each}</div>
+            <div class="tags">{#each mots as m (m.id)}<span><b lang={getTargetLang()}>{m.text}</b> · {m.fr}</span>{/each}</div>
             {#if cult}<p class="cult">{cult}</p>{/if}
             <img class="stork" src={fiere} alt="" />
           </div>
@@ -228,24 +231,24 @@
               <span class="rsc">{@html recto}</span>
               <span class="garl" aria-hidden="true">{#each Array(10) as _, i (i)}<i style="left:{3 + i * 10}%;top:{6 + Math.sin((i / 9) * Math.PI) * 16}px;background:{cols[i % 4]};animation-delay:{-(i % 3) * 0.4}s"></i>{/each}</span>
               <img class="big" src={feteIcon(fete.icone)} alt="" />
-              <span class="hello" lang="ro">{t('feteJour.salutari')}</span>
+              <span class="hello" lang={getTargetLang()}>{phrase('feteSalutari')}</span>
             </button>
             <button class="ver" onclick={() => (flip = !flip)} aria-label={t('feteJour.retourner')} tabindex={flip ? 0 : -1} aria-hidden={!flip}>
-              <span class="msg"><span lang="ro">{pc.ro}</span><span class="sig">{pc.signe}</span><i>{pc.fr}</i></span>
+              <span class="msg"><span lang={getTargetLang()}>{pc.ro}</span><span class="sig">{pc.signe}</span><i>{pc.fr}</i></span>
               <span class="rt" aria-hidden="true">
                 <span class="stamp"><span><img src={feteIcon(fete.icone)} alt="" /></span></span>
-                <span class="pm">{t('feteJour.poste')}<br />{dayMonth(occ.date).toUpperCase()}<br />{occ.date.getFullYear()}</span>
-                <span class="addr"><span>{t('feteJour.catre', { nom: t('profil.nom') })}</span><span>{t('feteJour.acasa')}</span></span>
+                <span class="pm">{phrase('fetePoste')}<br />{dayMonth(occ.date).toUpperCase()}<br />{occ.date.getFullYear()}</span>
+                <span class="addr"><span>{phrase('feteCatre').replace('{nom}', t('profil.nom'))}</span><span>{phrase('feteAcasa')}</span></span>
               </span>
             </button>
           </div>
           {#if rm}<button class="voir" onclick={() => (flip = !flip)}>{flip ? t('feteJour.voirRecto') : t('feteJour.voirVerso')}</button>{/if}
           <div class="under">
             <p class="when">{quand}</p>
-            <h2 class="fro" lang="ro" id="fj-t" tabindex="-1">{fete.salut.ro}</h2>
+            <h2 class="fro" lang={getTargetLang()} id="fj-t" tabindex="-1">{fete.salut.ro}</h2>
             <p class="ffr">{fete.salut.fr}</p>
             {#if retard}<p class="late">{retard}</p>{/if}
-            <div class="tags">{#each mots as m (m.id)}<span><b lang="ro">{m.text}</b> · {m.fr}</span>{/each}</div>
+            <div class="tags">{#each mots as m (m.id)}<span><b lang={getTargetLang()}>{m.text}</b> · {m.fr}</span>{/each}</div>
           </div>
         </div>
       {:else}
@@ -253,15 +256,15 @@
           <div class="fan" aria-hidden="true">{#each Array(12) as _, i (i)}<i style="background:{cols[i % 4]};animation-delay:{-(i % 4) * 0.3}s"></i>{/each}</div>
           <img class="ficon" src={feteIcon(fete.icone)} alt="" />
           <p class="when">{quand}</p>
-          <h2 class="gold" lang="ro" id="fj-t" tabindex="-1">{fete.salut.ro}</h2>
+          <h2 class="gold" lang={getTargetLang()} id="fj-t" tabindex="-1">{fete.salut.ro}</h2>
           <p class="ffr">{fete.salut.fr}</p>
           {#if retard}<p class="late">{retard}</p>{/if}
-          <div class="tags">{#each mots as m (m.id)}<span><b lang="ro">{m.text}</b> · {m.fr}</span>{/each}</div>
-          <p class="pr" lang="ro">{t('feteJour.prietenii')}</p>
+          <div class="tags">{#each mots as m (m.id)}<span><b lang={getTargetLang()}>{m.text}</b> · {m.fr}</span>{/each}</div>
+          <p class="pr" lang={getTargetLang()}>{phrase('fetePrietenii')}</p>
           <div class="troupe">
             {#each TROUPE as [a, txt], i (a)}
               <div class="al {i === 0 ? 'l' : i === 2 ? 'r' : 'm'}" class:in={allies > i}>
-                <span class="bb" lang="ro">{txt}</span>
+                <span class="bb" lang={getTargetLang()}>{txt}</span>
                 <img src={allySprite(a as AllyId, 'content')} alt="" width="56" height="62" />
               </div>
             {/each}

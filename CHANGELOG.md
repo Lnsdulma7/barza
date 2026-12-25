@@ -1,6 +1,22 @@
 # Changelog
 
+## 0.218.0 — 2026-12-25
+
+Premier lot de contenu anglais pour l'interface en anglais : les 64 titres de leçons (54 anglais, 10 roumains) et les 252 consignes d'exercices ont une version `en`. Quand l'interface est dans la langue apprise (anglais appris en anglais), la traduction française sous la phrase à compléter disparaît. Restent à traduire : textes des leçons, explications des corrections, réponses du test de niveau, gloses.
+
+Réglages > Voix : pour l’anglais, l’espagnol, le français, l’allemand, l’italien et le roumain, on choisit d’abord l’accent (États-Unis, Royaume-Uni, Moldavie…, selon les voix du téléphone), puis la voix, avec des noms lisibles (« Voix 2 · féminine »). « Automatique » prend la première voix de l'accent choisi.
+
+## 0.217.0 — 2026-12-25
+
+« Ta route » refaite en « îles » : la ville en cours est une grande île de couleur où Barza t'attend avec ses étapes (coffre, boss, super boss) posées sur des socles et ses empreintes qui guident. Les villes finies sont de petites îles à rouvrir au toucher, la suivante est une île blanche « Ensuite », les autres restent en papier blanc avec leurs conditions. Une ville qui s'ouvre prend sa couleur depuis Barza (sobre si les animations sont réduites). Huit taches en haut pour changer de ville, barre du bas avec l'étape en cours, fiche d'étape au toucher. Le bouton « L'histoire » (films) et les fiches culture « bientôt » ne sont pas encore affichés.
+
+## 0.216.0 — 2026-12-25
+
+Fêtes du monde anglais : quand on apprend l'anglais, l'appli fête le Nouvel An, Burns Night, la Saint-Valentin, Pancake Day, la Saint-Patrick, Pâques, le 4 juillet, Halloween, Bonfire Night, Remembrance Day (sobre, sans musique ni confettis), Thanksgiving, Noël (carte de la troupe anglaise) et Boxing Day, avec leurs anniversaires. Chaque fête a son icône, ses couleurs, son vœu, son menu de fête (mots, grammaire, quiz) et 3 tenues de fête pour les objets (39 nouveaux dessins origami). Les fêtes roumaines ne s'affichent plus dans le monde anglais. Nouvelles règles de date : Pâques occidental, Pancake Day (Pâques moins 47 jours) et Thanksgiving (4e jeudi de novembre). 15 packs de mots et de culture, à relire par un natif.
+
 ## 0.215.0 — 2026-12-25
+
+Écrans anglais corrigés après la passe du designer : guillemets de citation selon la langue (“ ” en anglais, plus de „), « Stage London » devient « London », « hits » au lieu de « lives » pour le boss, « Coming soon », « 5 min » aéré. La fiche d'un boss garde le bouton visible au-dessus de la barre d'onglets, le nom du boss fait le titre et son sujet le sous-titre, deux lignes de règles en moins. Un thème de grammaire liste tous les boss dont une leçon lui appartient (Grendel apparaît aussi dans « If and conditions »), le faux boss « bientôt » disparaît, et chaque boss est une vraie carte. Reste : le contenu (leçons, consignes, réponses du test) n'a pas de version anglaise.
 
 Espagnol : premier pack, Salutations (49 mots et expressions d'Espagne, leçon « ser au présent », 6 exercices) et nouveaux thèmes de grammaire espagnols. Pas encore proposé dans les Réglages.
 

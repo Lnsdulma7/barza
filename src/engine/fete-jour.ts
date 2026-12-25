@@ -5,18 +5,26 @@
 // Fanfare pour les autres. Une page par fête, rattrapable jusqu'à la fête suivante (seule la plus récente).
 import type { Occurrence } from './fetes'
 import { lazyObject, msg } from '../i18n/lazy'
+import { BOOT_TARGET_LANG } from './langs'
+
+/** Le monde anglais a ses propres fêtes (content/fetes/calendrier.en.json) : mêmes mécanismes, autres identifiants. */
+const EN = BOOT_TARGET_LANG === 'en'
 
 export type Carte = 'brodee' | 'postale' | 'troupe'
 export type FeteMusique = 'fanfare' | 'colinda'
 
 export function carteOf(feteId: string): Carte {
-  if (feteId === 'craciun') return 'troupe'
+  if (feteId === 'craciun' || feteId === 'christmas') return 'troupe'
   if (feteId === 'anniversaire' || feteId === 'ziua-barza') return 'postale'
   return 'brodee'
 }
 
-const HIVER = new Set(['ziua-barza', 'craciun', 'anul-nou', 'craciun-vechi', 'boboteaza'])
-export const musiqueOf = (feteId: string): FeteMusique => (HIVER.has(feteId) ? 'colinda' : 'fanfare')
+const HIVER = new Set(['ziua-barza', 'craciun', 'anul-nou', 'craciun-vechi', 'boboteaza', 'new-year', 'christmas', 'boxing'])
+/** Fêtes sobres du monde anglais : pas de musique, pas de confettis (Remembrance Day). */
+const SANS_MUSIQUE = new Set(['remembrance'])
+/** Fête sobre : ni musique ni confettis. */
+export const estSobre = (feteId: string): boolean => SANS_MUSIQUE.has(feteId)
+export const musiqueOf = (feteId: string): FeteMusique | undefined => (SANS_MUSIQUE.has(feteId) ? undefined : HIVER.has(feteId) ? 'colinda' : 'fanfare')
 
 /** Couleurs de la fête : fond (texte blanc lisible dessus, ≥ 4,5:1), motif, accent, clair. */
 export const FETE_COULEURS: Record<string, [string, string, string, string]> = {
@@ -35,14 +43,32 @@ export const FETE_COULEURS: Record<string, [string, string, string, string]> = {
   'hram-chisinau': ['#2a6a5a', '#e9b872', '#d62828', '#ffffff'],
   'ziua-barza': ['#a8402c', '#e9b872', '#ffffff', '#86b4dc'],
   craciun: ['#9e1f24', '#2a8a3a', '#ffd23f', '#ffffff'],
+  // Monde anglais (planche figée par Léo le 2026-12-25).
+  'new-year': ['#2a3f8a', '#e9b872', '#ffd23f', '#ffffff'],
+  burns: ['#1f4a5a', '#e9b872', '#c8433d', '#ffffff'],
+  valentine: ['#a1306a', '#f3b9cc', '#ffd23f', '#ffffff'],
+  pancake: ['#8a6410', '#f6d26a', '#ffd23f', '#ffffff'],
+  patrick: ['#1f6a34', '#ffd23f', '#f2c94e', '#ffffff'],
+  easter: ['#6a4aa0', '#ffe08a', '#f6d26a', '#ffffff'],
+  independence: ['#1f4fa0', '#ffffff', '#d62828', '#ffffff'],
+  halloween: ['#3a2a4a', '#ef8a1f', '#ef8a1f', '#ffffff'],
+  bonfire: ['#5c3510', '#ef8a1f', '#f6c94e', '#ffffff'],
+  remembrance: ['#7a1f24', '#e9b872', '#ffffff', '#ffffff'],
+  thanksgiving: ['#9a4416', '#e9b872', '#f2c94e', '#ffffff'],
+  christmas: ['#9e1f24', '#2a8a3a', '#ffd23f', '#ffffff'],
+  boxing: ['#1f5a36', '#e9b872', '#c8433d', '#ffffff'],
 }
 export const couleursOf = (feteId: string) => FETE_COULEURS[feteId] ?? ['#c4402f', '#e9b872', '#ef6a5c', '#ffffff']
 
 const camel = (id: string) => id.replace(/-(\w)/g, (_, c: string) => c.toUpperCase())
-const FETE_IDS = ["anul-nou", "craciun-vechi", "boboteaza", "martisor", "ziua-femeii", "paste", "blajini", "ziua-victoriei", "anniversaire", "independenta", "limba-noastra", "ziua-vinului", "hram-chisinau", "ziua-barza", "craciun"]
+const FETE_IDS_RO = ["anul-nou", "craciun-vechi", "boboteaza", "martisor", "ziua-femeii", "paste", "blajini", "ziua-victoriei", "anniversaire", "independenta", "limba-noastra", "ziua-vinului", "hram-chisinau", "ziua-barza", "craciun"]
+const FETE_IDS_EN = ["new-year", "burns", "valentine", "pancake", "patrick", "easter", "independence", "halloween", "bonfire", "remembrance", "thanksgiving", "christmas", "boxing", "anniversaire", "ziua-barza"]
+const FETE_IDS = EN ? FETE_IDS_EN : FETE_IDS_RO
+/** Clés des catalogues : le monde anglais a ses sections `courtEn` et `gramEn` (feteMoteur). */
+const SEC = EN ? 'En' : ''
 
 /** Nom court pour les boutons (2 lignes au plus). */
-export const FETE_COURT: Record<string, string> = lazyObject(Object.fromEntries(FETE_IDS.map((id) => [id, () => msg(`feteMoteur.court.${camel(id)}`)])))
+export const FETE_COURT: Record<string, string> = lazyObject(Object.fromEntries(FETE_IDS.map((id) => [id, () => msg(`feteMoteur.court${SEC}.${camel(id)}`)])))
 
 /** Point de grammaire de la fête (étape 2 du menu de fête). */
 export interface FeteGram {
@@ -55,7 +81,7 @@ export interface FeteGram {
 }
 
 const feteGram = (id: string): FeteGram => {
-  const k = `feteMoteur.gram.${camel(id)}`
+  const k = `feteMoteur.gram${SEC}.${camel(id)}`
   return lazyObject<FeteGram>({
     titre: () => msg(`${k}.titre`),
     ro: () => msg(`${k}.ro`),
@@ -68,11 +94,13 @@ const feteGram = (id: string): FeteGram => {
 export const FETE_GRAM: Record<string, FeteGram> = Object.fromEntries(FETE_IDS.map((id) => [id, feteGram(id)]))
 
 /** Vœux de la troupe (carte K3, Crăciun). */
-export const TROUPE: [string, string][] = [['bunica', 'Crăciun fericit!'], ['lilia', 'Colindăm?'], ['nanas', 'Sărbători fericite!']]
+export const TROUPE: [string, string][] = EN
+  ? [['peggy', 'Merry Christmas, love!'], ['olly', 'Pull a cracker with me!'], ['hamish', 'Happy Christmas, my friend.']]
+  : [['bunica', 'Crăciun fericit!'], ['lilia', 'Colindăm?'], ['nanas', 'Sărbători fericite!']]
 
 /** Mot de la carte postale (K2). */
 export function postale(feteId: string, nom: string): { ro: string; fr: string; signe: string } {
-  const k = feteId === 'ziua-barza' ? 'feteMoteur.postaleBarza' : 'feteMoteur.postaleAnniv'
+  const k = (feteId === 'ziua-barza' ? 'feteMoteur.postaleBarza' : 'feteMoteur.postaleAnniv') + SEC
   return { ro: msg(`${k}.ro`, { nom }), fr: msg(`${k}.fr`, { nom }), signe: msg(`${k}.signe`) }
 }
 

@@ -1,5 +1,6 @@
 <script lang="ts">
   // Skins sortis d'un coffre de fête (v0.37) : appliqués d'office ; un toucher les garde « pour plus tard », dans le sac.
+  import { getTargetLang } from '../../engine/langs'
   import { t } from '../../i18n'
   import { OBJETS } from '../../engine/objets'
   import { SKIN_USES } from '../../engine/skins'
@@ -25,7 +26,7 @@
     {@const on = inv.skins?.worn?.[d.objet]?.id === d.id}
     <div class="it" class:on>
       <span class="ico"><img class="px" src={skinIcon(d.id)} alt="" width="34" height="34" /><img class="mini px" src={objetIcon(d.objet)} alt="" width="16" height="16" /></span>
-      <span class="t"><b lang="ro">{d.ro}</b><span class="muted">{t('skinsLoot.ligne', { fr: d.fr, nom: OBJETS[d.objet].nom, n: SKIN_USES })}</span></span>
+      <span class="t"><b lang={getTargetLang()}>{d.ro}</b><span class="muted">{t('skinsLoot.ligne', { fr: d.fr, nom: OBJETS[d.objet].nom, n: SKIN_USES })}</span></span>
       <button class="tog" class:on aria-pressed={on} onclick={() => toggle(d.id)}>{on ? t('skinsLoot.applique') : t('skinsLoot.plusTard')}</button>
     </div>
   {/each}

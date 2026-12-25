@@ -1,6 +1,7 @@
 <script lang="ts">
   // E3 · Fête accomplie (maquette E3-fin, lot 10) : la fête est marquée faite dès cet écran, souvenir
   // rangé dans le calendrier, XP de la session, et proposition d'ajouter ses mots aux révisions.
+  import { getTargetLang } from '../../engine/langs'
   import { t } from '../../i18n'
   import { feteTrophee, type TropheeUp } from '../../db/trophees-data'
   import TropheeGagne from '../trophees/TropheeGagne.svelte'
@@ -51,7 +52,7 @@
   <section class="fin">
     <div class="head">
       <span class="label ocre">{t('feteFinFetes.accomplie')}</span>
-      <h1 lang="ro">{fete.salut.ro}</h1>
+      <h1 lang={getTargetLang()}>{fete.salut.ro}</h1>
       <span class="muted s14">{t('feteFinFetes.bonnes', { n: firstTry, total })}</span>
     </div>
     {#if tropheeUps.length}<TropheeGagne ups={tropheeUps} />{/if}
@@ -80,7 +81,7 @@
       <button class="btn block big" onclick={() => go('accueil')}>{t('feteFinFetes.continuer')}</button>
     {:else}
       <div class="card words"><b>{t('feteFinFetes.motsFete', { n: words.length })}</b>
-        <span class="muted s13" lang="ro">{words.slice(0, 5).map((w) => w.text).join(', ')}…</span>
+        <span class="muted s13" lang={getTargetLang()}>{words.slice(0, 5).map((w) => w.text).join(', ')}…</span>
         <span class="muted s13">{t('feteFinFetes.ajouterQ')}</span></div>
       <div class="spacer"></div>
       <button class="btn block big" onclick={add}>{t('feteFinFetes.ajouter')}</button>

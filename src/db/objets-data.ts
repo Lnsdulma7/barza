@@ -16,14 +16,21 @@ import { CONJ_BOSS_TEMPS } from '../engine/conj-boss'
 import { STAGES } from './journey-data'
 import { WORLD_QUETE as queteFile } from './world'
 import { loadXpContext } from './xp-data'
-import skinsFile from '../../content/fetes/skins.json'
+import skinsRo from '../../content/fetes/skins.json'
+import skinsEn from '../../content/fetes/skins.en.json'
+import { BOOT_TARGET_LANG } from '../engine/langs'
 import { applySkin, chestKeyFete, feteReussie, grantSkins, parseFeteChest, rollFeteChest, skinsOf, skinsOfFete, storeSkin, type SkinDef } from '../engine/skins'
 import { feteChestOpen } from '../engine/fetes'
 import { DEFAULT_BIRTHDAY, FETES, parseOccurrence } from './fetes-data'
 
-/** Les 45 skins de fête (content/fetes/skins.json). */
-export const SKIN_DEFS = skinsFile.skins as SkinDef[]
-export const SKIN_BY_ID = new Map(SKIN_DEFS.map((d) => [d.id, d]))
+/** Les 45 skins de fête du monde choisi (content/fetes/skins.json, ou skins.en.json pour l'anglais). */
+export const SKIN_DEFS = (BOOT_TARGET_LANG === 'en' ? skinsEn.skins : skinsRo.skins) as SkinDef[]
+/**
+ * Tous les skins des deux mondes : un skin gagné dans l'autre monde garde son icône et son nom. Le monde courant passe en
+ * dernier : pour les six identifiants partagés (anniversaire, Ziua Barzei), c'est son nom qui s'affiche.
+ */
+const AUTRE_MONDE = (BOOT_TARGET_LANG === 'en' ? skinsRo.skins : skinsEn.skins) as SkinDef[]
+export const SKIN_BY_ID = new Map([...AUTRE_MONDE, ...SKIN_DEFS].map((d) => [d.id, d]))
 
 const SUPER = queteFile.cities.map((c) => c.superBoss)
 export const BOSS_NAMES: Record<string, string> = { spiridus: 'Spiridușul', ...Object.fromEntries(SUPER.map((b) => [b.id, b.name])), ...Object.fromEntries([...GRAM_BOSS_BY_ID].map(([k, b]) => [k, b.name])), ...Object.fromEntries(CONJ_BOSS_TEMPS.map((b) => [b.id, b.name])) }
