@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.235.0 — 2026-12-25
+
+Espagnol : pack A1 Famille (50 mots et expressions d'Espagne, leçon « tener au présent », 6 exercices). Pas encore proposé dans les Réglages.
+
+- Relecture indépendante (non native) : 9 corrections appliquées ; aller-retour de traduction : 0 écart
+
 ## 0.233.0 — 2026-12-25
 
 Lire & parler, « la visite en trois temps » (choisi par Léo). La page propose une visite à la fois : lire l'histoire, parler avec le même personnage, puis écrire un texte sur le même sujet. Le bouton rouge est toujours la suite. Les visites suivantes et celles déjà faites sont à portée de pouce ; « Toutes les histoires » et « Mon journal » restent à un tap.

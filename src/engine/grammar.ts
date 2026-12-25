@@ -26,7 +26,7 @@ const EN_THEMES: Record<string, string[]> = {
 
 /** Thème des leçons d'espagnol (`gram.es.<slug>`), regroupées comme celles de l'anglais. */
 const ES_THEMES: Record<string, string[]> = {
-  esbase: ['ser-present'],
+  esbase: ['ser-present', 'tener-present'],
   estiempos: [],
   esmodo: [],
 }
