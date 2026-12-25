@@ -3,6 +3,7 @@
   // Vendange et Marché alternent un jour sur deux. Victoire = +2 cœurs une fois par jour, même au-delà de 5.
   // Rejouable sans limite ; jamais de cœur perdu ; ni XP ni lei.
   import { t } from '../../i18n'
+  import { quoted } from '../../engine/langs'
   import { loadReviewContext } from '../../db/review-data'
   import { winMinigame } from '../../db/hearts-data'
   import { winTrophee, type TropheeUp } from '../../db/trophees-data'
@@ -108,11 +109,11 @@
       {#if game === 'vendange'}
         <span class="label">{t('jeuDuJour.jeuDuJourFait', { nom: t('carteJeu.vendange') })}{fait ? ` · ${t('jeuDuJour.fait')}` : ''}</span>
         <h1>{rule.title}</h1>
-        <span lang="ro" class="muted s15">„{fait ? t('jeuDuJour.gataRo') : rule.ro}”</span>
+        <span lang="ro" class="muted s15">{quoted(fait ? t('jeuDuJour.gataRo') : rule.ro, 'ro')}</span>
       {:else}
         <span class="label">{t('jeuDuJour.jeuDuJourFait', { nom: t('carteJeu.marche') })}{fait ? ` · ${t('jeuDuJour.fait')}` : ''}</span>
         <h1>{t('jeuDuJour.titreMarche')}</h1>
-        <span lang="ro" class="muted s15">„{fait ? t('jeuDuJour.gataRo') : t('jeuDuJour.accrocheMarche')}”</span>
+        <span lang="ro" class="muted s15">{quoted(fait ? t('jeuDuJour.gataRo') : t('jeuDuJour.accrocheMarche'), 'ro')}</span>
       {/if}
       {#if fait}<span class="muted s13">{t('jeuDuJour.finiAujourdhui')}</span>{/if}
     </div>

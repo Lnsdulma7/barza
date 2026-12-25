@@ -1,0 +1,1221 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "es",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "es.core.a1.salutations",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Salutations"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:salutations",
+      "gram:verbe-etre"
+    ],
+    "reviewedAt": "2026-12-25",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-25",
+        "note": "Création : 49 mots et expressions de salutations (espagnol d'Espagne), 1 leçon (ser au présent) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-25",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 9 corrections (registres, glose de nombre et salud, tutoiement de por favor, ¡Que aproveche! pour l'Espagne, leçon : usted/ustedes) ; doutes consignés. Aller-retour de traduction (traducteur à l'aveugle) : 0 écart de sens."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.es.salutations.hola",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "hola",
+      "fr": "bonjour, salut",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "interjection",
+      "examples": [
+        {
+          "text": "¡Hola, Ana!",
+          "fr": "Bonjour, Ana !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.salutations.adios",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "adiós",
+      "fr": "au revoir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "interjection",
+      "examples": [
+        {
+          "text": "¡Adiós, hasta mañana!",
+          "fr": "Au revoir, à demain !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.buenos-dias",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "Buenos días.",
+      "fr": "Bonjour (le matin).",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Buenos días a todos.",
+          "fr": "Bonjour à tous."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.buenas-tardes",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "Buenas tardes.",
+      "fr": "Bonjour (l'après-midi) ; bonsoir (en fin de journée).",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Buenas tardes, señora López.",
+          "fr": "Bonjour, madame López."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.buenas-noches",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "Buenas noches.",
+      "fr": "Bonsoir ; bonne nuit.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Buenas noches y hasta mañana.",
+          "fr": "Bonne nuit et à demain."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.hasta-luego",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "Hasta luego.",
+      "fr": "À tout à l'heure ; à plus tard.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Hasta luego, nos vemos en casa.",
+          "fr": "À tout à l'heure, on se voit à la maison."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.hasta-manana",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "Hasta mañana.",
+      "fr": "À demain.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Gracias por todo. Hasta mañana.",
+          "fr": "Merci pour tout. À demain."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.hasta-pronto",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "Hasta pronto.",
+      "fr": "À bientôt.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ha sido un placer. Hasta pronto.",
+          "fr": "Ça a été un plaisir. À bientôt."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.por-favor",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "Por favor.",
+      "fr": "S'il te plaît ; s'il vous plaît.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Un café, por favor.",
+          "fr": "Un café, s'il te plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.salutations.gracias",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "gracias",
+      "fr": "merci",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "interjection",
+      "examples": [
+        {
+          "text": "Gracias por la ayuda.",
+          "fr": "Merci pour l'aide."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.muchas-gracias",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "Muchas gracias.",
+      "fr": "Merci beaucoup.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Muchas gracias por la cena.",
+          "fr": "Merci beaucoup pour le dîner."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.de-nada",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "De nada.",
+      "fr": "De rien.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "—Gracias. —De nada.",
+          "fr": "— Merci. — De rien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.salutations.perdon",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "perdón",
+      "fr": "pardon, excuse-moi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "interjection",
+      "examples": [
+        {
+          "text": "Perdón, ¿tienes hora?",
+          "fr": "Pardon, tu as l'heure ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.lo-siento",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "Lo siento.",
+      "fr": "Je suis désolé(e) ; désolé(e).",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Lo siento mucho, llego tarde.",
+          "fr": "Je suis vraiment désolé, j'arrive en retard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.salutations.disculpe",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "disculpe",
+      "fr": "excusez-moi (à une personne qu'on vouvoie)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "interjection",
+      "examples": [
+        {
+          "text": "Disculpe, ¿dónde está la estación?",
+          "fr": "Excusez-moi, où est la gare ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.con-permiso",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "Con permiso.",
+      "fr": "Pardon, permettez (pour passer).",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Con permiso, voy a pasar.",
+          "fr": "Pardon, je vais passer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.salutations.si",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "sí",
+      "fr": "oui",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Sí, claro.",
+          "fr": "Oui, bien sûr."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.salutations.no",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "no",
+      "fr": "non ; ne… pas",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "No, gracias.",
+          "fr": "Non, merci."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.salutations.vale",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "vale",
+      "fr": "d'accord, OK (Espagne, familier)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "interjection",
+      "examples": [
+        {
+          "text": "Vale, nos vemos a las ocho.",
+          "fr": "D'accord, on se voit à huit heures."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.como-estas",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "¿Cómo estás?",
+      "fr": "Comment vas-tu ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Hola, Pablo, ¿cómo estás?",
+          "fr": "Salut, Pablo, comment vas-tu ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.como-esta-usted",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "¿Cómo está usted?",
+      "fr": "Comment allez-vous ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Buenos días, señor Ruiz, ¿cómo está usted?",
+          "fr": "Bonjour, monsieur Ruiz, comment allez-vous ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.que-tal",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "¿Qué tal?",
+      "fr": "Ça va ? Comment ça va ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Hola, ¿qué tal?",
+          "fr": "Salut, ça va ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.estoy-bien",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "Estoy bien, gracias.",
+      "fr": "Je vais bien, merci.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Estoy bien, gracias. ¿Y tú?",
+          "fr": "Je vais bien, merci. Et toi ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.y-tu",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "¿Y tú?",
+      "fr": "Et toi ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Yo estoy bien. ¿Y tú?",
+          "fr": "Moi, je vais bien. Et toi ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.mas-o-menos",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "Más o menos.",
+      "fr": "Comme ci, comme ça.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "—¿Qué tal? —Más o menos.",
+          "fr": "— Ça va ? — Comme ci, comme ça."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.mucho-gusto",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "Mucho gusto.",
+      "fr": "Enchanté(e).",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Mucho gusto, me llamo Laura.",
+          "fr": "Enchantée, je m'appelle Laura."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.salutations.encantado",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "encantado",
+      "fr": "enchanté (une femme dit « encantada »)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Encantado de conocerte.",
+          "fr": "Enchanté de te rencontrer."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.como-te-llamas",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "¿Cómo te llamas?",
+      "fr": "Comment t'appelles-tu ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Hola, ¿cómo te llamas?",
+          "fr": "Salut, comment t'appelles-tu ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.me-llamo",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "Me llamo Carmen.",
+      "fr": "Je m'appelle Carmen.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Me llamo Carmen y soy de Madrid.",
+          "fr": "Je m'appelle Carmen et je suis de Madrid."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.de-donde-eres",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "¿De dónde eres?",
+      "fr": "D'où viens-tu ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "—¿De dónde eres? —Soy de Sevilla.",
+          "fr": "— D'où viens-tu ? — Je suis de Séville."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.soy-de",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "Soy de Francia.",
+      "fr": "Je suis de France ; je viens de France.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Soy de Francia, pero vivo en Madrid.",
+          "fr": "Je suis de France, mais je vis à Madrid."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.salutations.nombre",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "nombre",
+      "fr": "nom ; prénom",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "¿Cuál es tu nombre?",
+          "fr": "Quel est ton nom ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.salutations.amigo",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "amigo",
+      "fr": "ami (une amie : « amiga »)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Pablo es mi amigo.",
+          "fr": "Pablo est mon ami."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.salutations.senor",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "señor",
+      "fr": "monsieur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Buenos días, señor García.",
+          "fr": "Bonjour, monsieur García."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.salutations.senora",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "señora",
+      "fr": "madame ; dame",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La señora López es mi vecina.",
+          "fr": "Madame López est ma voisine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.salutations.tu",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "tú",
+      "fr": "tu, toi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "Tú eres mi amiga.",
+          "fr": "Tu es mon amie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.salutations.usted",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "usted",
+      "fr": "vous (politesse, une seule personne)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "Usted es muy amable.",
+          "fr": "Vous êtes très aimable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.salutations.bienvenido",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "bienvenido",
+      "fr": "bienvenu ; bienvenue (« bienvenida » pour une femme)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "¡Bienvenido a Madrid!",
+          "fr": "Bienvenue à Madrid !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.que-aproveche",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "¡Que aproveche!",
+      "fr": "Bon appétit !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "¡Que aproveche, chicos!",
+          "fr": "Bon appétit, les gars !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.salutations.salud",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "salud",
+      "fr": "santé ; à la vôtre, à la tienne (toast)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "¡Salud! Por los amigos.",
+          "fr": "Santé ! Aux amis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.salutations.felicidades",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "felicidades",
+      "fr": "félicitations",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "interjection",
+      "examples": [
+        {
+          "text": "¡Felicidades por el trabajo nuevo!",
+          "fr": "Félicitations pour le nouveau travail !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.feliz-cumpleanos",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "¡Feliz cumpleaños!",
+      "fr": "Joyeux anniversaire !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "¡Feliz cumpleaños, abuela!",
+          "fr": "Joyeux anniversaire, mamie !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.feliz-navidad",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "¡Feliz Navidad!",
+      "fr": "Joyeux Noël !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "¡Feliz Navidad a toda la familia!",
+          "fr": "Joyeux Noël à toute la famille !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.buen-viaje",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "¡Buen viaje!",
+      "fr": "Bon voyage !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "¡Buen viaje y buena suerte!",
+          "fr": "Bon voyage et bonne chance !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.buen-dia",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "¡Que tengas un buen día!",
+      "fr": "Bonne journée !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Adiós, ¡que tengas un buen día!",
+          "fr": "Au revoir, bonne journée !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.no-entiendo",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "No entiendo.",
+      "fr": "Je ne comprends pas.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Lo siento, no entiendo.",
+          "fr": "Désolé, je ne comprends pas."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.puedes-repetir",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "¿Puedes repetir, por favor?",
+      "fr": "Peux-tu répéter, s'il te plaît ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "No he oído bien. ¿Puedes repetir, por favor?",
+          "fr": "Je n'ai pas bien entendu. Peux-tu répéter, s'il te plaît ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.mas-despacio",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "Más despacio, por favor.",
+      "fr": "Plus lentement, s'il te plaît.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Más despacio, por favor, estoy aprendiendo.",
+          "fr": "Plus lentement, s'il te plaît, j'apprends."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.salutations.hablas-ingles",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "¿Hablas inglés?",
+      "fr": "Parles-tu anglais ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Perdón, ¿hablas inglés?",
+          "fr": "Pardon, parles-tu anglais ?"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.es.ser-present",
+      "level": "A1",
+      "tags": [
+        "gram:verbe-etre"
+      ],
+      "fr": "« Ser » au présent : soy, eres, es",
+      "title": {
+        "fr": "« Ser » au présent : soy, eres, es"
+      },
+      "teaser": "yo soy · tú eres · ella es",
+      "body": {
+        "fr": "- *Ser* = être (qui on est, d'où on vient, ce qu'on fait).\n- **yo soy** · **tú eres** · **él / ella / usted es**\n- **nosotros somos** · **vosotros sois** · **ellos / ustedes son**\n- Le pronom sujet (yo, tú…) s'omet presque toujours : la fin du verbe dit déjà qui parle.\n- *Usted* = « vous » de politesse (une personne), *ustedes* = le pluriel : ils se conjuguent comme « él » et « ellos ».\n\n| | *ser* |\n|---|---|\n| *yo* | *soy* |\n| *tú* | *eres* |\n| *él / ella / usted* | *es* |\n| *nosotros* | *somos* |\n| *vosotros* | *sois* |\n| *ellos / ustedes* | *son* |"
+      },
+      "idea": {
+        "fr": "En français, on dit *je suis, tu es, il est*. En espagnol, c'est la même idée, mais on ne dit pas le pronom : **soy** veut déjà dire « je suis ». Attention : l'espagnol a un deuxième verbe « être », *estar* (pour l'état et le lieu), vu plus tard."
+      },
+      "examples": [
+        {
+          "text": "Soy profesora.",
+          "fr": "Je suis professeure."
+        },
+        {
+          "text": "Eres mi amigo.",
+          "fr": "Tu es mon ami."
+        },
+        {
+          "text": "Ella es de Madrid.",
+          "fr": "Elle est de Madrid."
+        },
+        {
+          "text": "Somos de España.",
+          "fr": "Nous sommes d'Espagne."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne traduis pas « je » par *yo* à chaque phrase : *Soy Ana* suffit. Et pour dire d'où l'on vient ou son métier, c'est *ser*, jamais *estar*."
+      },
+      "exercises": [
+        "ex.es.ser-01",
+        "ex.es.ser-02",
+        "ex.es.ser-03",
+        "ex.es.ser-04",
+        "ex.es.ser-05",
+        "ex.es.ser-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.ser-01",
+      "level": "A1",
+      "tags": [
+        "gram:verbe-etre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « ser »."
+      },
+      "prompt": "Yo {{soy}} estudiante.",
+      "fr": "Je suis étudiant(e).",
+      "accept": {
+        "1": [
+          "soy"
+        ]
+      },
+      "explain": {
+        "fr": "Avec « yo », on emploie *soy* ; le pronom est omis."
+      },
+      "see": [
+        "gram.es.ser-present"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.ser-02",
+      "level": "A1",
+      "tags": [
+        "gram:verbe-etre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « ser »."
+      },
+      "prompt": "Tú {{eres}} mi amiga.",
+      "fr": "Tu es mon amie.",
+      "accept": {
+        "1": [
+          "eres"
+        ]
+      },
+      "explain": {
+        "fr": "Avec « tú », on emploie *eres*."
+      },
+      "see": [
+        "gram.es.ser-present"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.ser-03",
+      "level": "A1",
+      "tags": [
+        "gram:verbe-etre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « ser »."
+      },
+      "prompt": "Ella {{es}} de Sevilla.",
+      "fr": "Elle est de Séville.",
+      "accept": {
+        "1": [
+          "es"
+        ]
+      },
+      "explain": {
+        "fr": "Avec « él / ella / usted », on emploie *es*."
+      },
+      "see": [
+        "gram.es.ser-present"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.ser-04",
+      "level": "A1",
+      "tags": [
+        "gram:verbe-etre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « ser »."
+      },
+      "prompt": "Nosotros {{somos}} amigos.",
+      "fr": "Nous sommes amis.",
+      "accept": {
+        "1": [
+          "somos"
+        ]
+      },
+      "explain": {
+        "fr": "Avec « nosotros », on emploie *somos*."
+      },
+      "see": [
+        "gram.es.ser-present"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.ser-05",
+      "level": "A1",
+      "tags": [
+        "gram:verbe-etre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « ser »."
+      },
+      "prompt": "Vosotros {{sois}} de Francia.",
+      "fr": "Vous êtes de France.",
+      "accept": {
+        "1": [
+          "sois"
+        ]
+      },
+      "explain": {
+        "fr": "Avec « vosotros » (vous, plusieurs amis, en Espagne), on emploie *sois*."
+      },
+      "see": [
+        "gram.es.ser-present"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.ser-06",
+      "level": "A1",
+      "tags": [
+        "gram:verbe-etre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « ser »."
+      },
+      "prompt": "Ellos {{son}} profesores.",
+      "fr": "Ils sont professeurs.",
+      "accept": {
+        "1": [
+          "son"
+        ]
+      },
+      "explain": {
+        "fr": "Avec « ellos / ustedes », on emploie *son*."
+      },
+      "see": [
+        "gram.es.ser-present"
+      ]
+    }
+  ]
+}
