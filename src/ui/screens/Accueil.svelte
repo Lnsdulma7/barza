@@ -16,7 +16,6 @@
   import { MINI_BOSS_BY_ID, type DuelState } from '../../engine/duel'
   import Cigogne from '../Cigogne.svelte'
   import FeuDeCamp from '../home/FeuDeCamp.svelte'
-  import HomeFrost from '../gel/HomeFrost.svelte'
   import ProchaineFete from '../home/ProchaineFete.svelte'
   import { go } from '../router.svelte'
   import { GIVRE, xpLive } from '../xp/store'
@@ -308,7 +307,6 @@
 
   <TestEnPause />
 
-  {#if frost}<HomeFrost />{/if}
 
   {#if fete && (!menu || examP !== 'aucun')}<FeteCard occ={fete} />{/if}
 
@@ -397,7 +395,7 @@
   .home { display: flex; flex-direction: column; gap: 14px; padding-bottom: 24px; min-height: calc(100dvh - var(--tabbar-h) - 48px - env(safe-area-inset-top)); }
   .head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 2px; min-height: 44px; }
   .head .plus { order: 3; }
-  .plus { min-width: 44px; height: 44px; flex: none; display: grid; place-items: center; transition: transform .08s, opacity .08s; }
+  .plus { text-decoration: none; min-width: 44px; height: 44px; flex: none; display: grid; place-items: center; transition: transform .08s, opacity .08s; }
   .plus:active { transform: scale(.9); opacity: .7; }
   .hello { display: flex; flex-direction: column; gap: 2px; min-width: 0; margin: 14px 0 6px; }
   .lab { margin-top: 34px; margin-bottom: -4px; font-size: 17px; font-weight: 700; color: var(--text); }

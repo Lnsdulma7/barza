@@ -4,6 +4,7 @@
   import { t } from '../../i18n'
   import { localeOf, tSplit } from '../../i18n/helpers'
   import { acheter, finEssai, FORMULES, ORDRE_FORMULES, prixParMois, type Formule } from '../../engine/abonnement'
+  import { PLUS_OUVERT } from '../../engine/offre'
   import { go } from '../router.svelte'
   import Plus from '../Plus.svelte'
   import Retour from './Retour.svelte'
@@ -29,7 +30,8 @@
     envoi = true
     parcours.formule = formule
     try {
-      const achat = await acheter(formule)
+      // Vente fermée : aperçu du parcours, on passe à la suite sans rien acheter.
+      const achat = PLUS_OUVERT ? await acheter(formule) : 'ok'
       if (achat === 'ok') go('accueil', 'plus/bienvenue')
       else indisponible = true
     } catch {
@@ -60,7 +62,7 @@
       <div><span>{t('plus.choix.aujourdhui')}</span><b>{euros(0)}</b></div>
       <div><span>{t('plus.choix.le', { date })}</span><b>{euros(FORMULES[formule].prix)}</b></div>
     </div>
-    <p class="info" role="status">{indisponible ? t('plus.choix.indisponible') : ''}</p>
+    <p class="info" role="status">{indisponible ? t('plus.choix.indisponible') : PLUS_OUVERT ? '' : t('plus.choix.apercu')}</p>
   </div>
   <div class="pied">
     <button class="btn block" onclick={essayer} disabled={envoi}>{t('plus.choix.essayer')}</button>

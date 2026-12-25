@@ -28,8 +28,12 @@
       .then((blobs) => {
         if (ferme) return
         for (let k = 0; k < IMAGES; k++) urls.push(URL.createObjectURL(blobs[NUAGES + Math.min(debut, 112 - 1 - (IMAGES - 1) * PAS) + k * PAS]))
-        adresses = urls
-        if (!reducedMotion()) minuteur = window.setInterval(() => (n = (n + 1) % IMAGES), 150)
+        // On attend que toutes les images soient décodées : sinon l'image change avant d'être prête et Barza clignote.
+        return Promise.all(urls.map((u) => { const i = new Image(); i.src = u; return i.decode().catch(() => undefined) })).then(() => {
+          if (ferme) return
+          adresses = urls
+          if (!reducedMotion()) minuteur = window.setInterval(() => (n = (n + 1) % IMAGES), 150)
+        })
       })
       .catch(() => undefined)
     return () => {
@@ -41,11 +45,16 @@
 </script>
 
 {#if adresses.length}
-  <img src={adresses[n]} alt="" width={taille} height={taille} decoding="async" />
+  <!-- Toutes les images sont empilées et on n'affiche que la bonne : aucun rechargement, donc aucun clignotement. -->
+  <span class="pile" style:width="{taille}px" style:height="{taille}px">
+    {#each adresses as a, k (a)}<img src={a} alt="" width={taille} height={taille} style:visibility={k === n ? 'visible' : 'hidden'} />{/each}
+  </span>
 {:else}
   <span style:width="{taille}px" style:height="{taille}px"></span>
 {/if}
 
 <style>
   img, span { display: block; object-fit: contain; }
+  .pile { position: relative; }
+  .pile img { position: absolute; inset: 0; }
 </style>

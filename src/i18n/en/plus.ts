@@ -81,6 +81,7 @@ export const plus = {
     restaurer: 'Restore purchases',
     conditions: 'Terms',
     confidentialite: 'Privacy',
+    apercu: 'Preview: no payment is taken and nothing is activated.',
     indisponible: 'Payment is not open yet. Please try again soon.',
   },
   bienvenue: {

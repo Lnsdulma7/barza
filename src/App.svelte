@@ -84,7 +84,7 @@
   import Ouverture from './ui/splash/Ouverture.svelte'
   import FeteJour from './ui/fetes/FeteJour.svelte'
   import Parcours from './ui/plus/Parcours.svelte'
-  import { PLUS_OUVERT } from './engine/offre'
+  import { PLUS_PARCOURS_ACCESSIBLE } from './engine/offre'
   import Arrivee from './ui/arrivee/Arrivee.svelte'
   import { checkOnboarding, onboarding } from './ui/onboarding/state.svelte'
   import { refundRetired } from './db/lei-data'
@@ -99,7 +99,7 @@
     onboarding.open ||
       (route.tab === 'reviser' && (route.sub === 'session' || route.sub === 'revoir' || route.sub === 'nouveaux' || route.sub === 'douce' || route.sub === 'quiz')) ||
       (route.tab === 'accueil' && /^(jeu|jour|marche|duel|examen|film)(\/|$)/.test(route.sub)) ||
-      (route.tab === 'accueil' && /^plus\/(rappel|compare|choisir|bienvenue)$/.test(route.sub) && PLUS_OUVERT) ||
+      (route.tab === 'accueil' && /^plus\/(rappel|compare|choisir|bienvenue)$/.test(route.sub) && PLUS_PARCOURS_ACCESSIBLE) ||
       (route.tab === 'profil' && route.sub.startsWith('coffre/')) ||
       (route.tab === 'lire' && (ORAL_OUVERT ? /^(histoire|repeter|conversation|journal)\// : /^(histoire|conversation|journal)\//).test(route.sub)) ||
       (route.tab === 'apprendre' &&

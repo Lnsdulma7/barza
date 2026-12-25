@@ -1,9 +1,9 @@
 <script lang="ts">
   // Page « Abonnement » : une carte par formule (Plus, Famille, Gratuit), dans l'esprit de la page de Duolingo (maquette validée le 2026-12-25).
-  // Tant que la vente n'est pas ouverte (PLUS_OUVERT), les cartes disent « Bientôt disponible » : aucun prix, aucun bouton.
+  // Si le parcours n'est pas accessible, les cartes disent « Bientôt disponible » : aucun bouton. En aperçu, les boutons mènent au parcours (aucun paiement).
   import { t } from '../../i18n'
   import { tSplit } from '../../i18n/helpers'
-  import { PLUS_OUVERT } from '../../engine/offre'
+  import { PLUS_PARCOURS_ACCESSIBLE as OUVERT } from '../../engine/offre'
   import { go } from '../router.svelte'
   import { allySprite } from '../voyage/assets'
   import { cigogneUrl } from '../cigogne-url'
@@ -34,12 +34,12 @@
     <div class="ruban">{t('plus.page.recommande')}</div>
     <div class="in">
       <h3><Plus taille="24px" /></h3>
-      <p class="pp">{PLUS_OUVERT ? t('plus.page.essai') : t('plus.page.bientot')}</p>
+      <p class="pp">{OUVERT ? t('plus.page.essai') : t('plus.page.bientot')}</p>
       <div class="img film"><BarzaFilm taille={128} /></div>
       <ul>
         {#each AVANTAGES_PLUS as a}<li>{@render coche()}<span>{t(`plus.avantages.${a}`)}</span></li>{/each}
       </ul>
-      {#if PLUS_OUVERT}
+      {#if OUVERT}
         <button class="btn block" onclick={() => essayer('annuel')}>{t('plus.page.essayer')}</button>
         <p class="res">{t('plus.resilie')}</p>
       {/if}
@@ -49,7 +49,7 @@
   <section class="ab">
     <div class="in">
       <h3>{t('plus.page.famille')}</h3>
-      <p class="pp">{PLUS_OUVERT ? t('plus.page.essai') : t('plus.page.bientot')}</p>
+      <p class="pp">{OUVERT ? t('plus.page.essai') : t('plus.page.bientot')}</p>
       <div class="img">
         <span class="av av1"><img src={allySprite('bunica', 'content')} alt="" /></span>
         <span class="av av2"><img src={allySprite('nicu', 'content')} alt="" /></span>
@@ -60,7 +60,7 @@
         <li>{@render coche()}<span>{t('plus.avantages.personnes')}</span></li>
         <li>{@render coche()}<span>{t('plus.avantages.chacun')}</span></li>
       </ul>
-      {#if PLUS_OUVERT}<button class="btn block secondary" onclick={() => essayer('famille')}>{t('plus.page.essayer')}</button>{/if}
+      {#if OUVERT}<button class="btn block secondary" onclick={() => essayer('famille')}>{t('plus.page.essayer')}</button>{/if}
     </div>
   </section>
 
