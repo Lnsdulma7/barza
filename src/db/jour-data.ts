@@ -7,6 +7,7 @@ import scenes4 from '../../content/scenes/scenes-4.json'
 import scenesEn1 from '../../content/scenes/scenes-en-1.json'
 import scenesEn2 from '../../content/scenes/scenes-en-2.json'
 import scenesEn3 from '../../content/scenes/scenes-en-3.json'
+import { themesDesRaisons } from '../engine/themes-raisons'
 import { cheminBump, cheminToday, planJour, type CheminState, type ScenesFile } from '../engine/jour'
 import { BOOT_TARGET_LANG, type LangCode } from '../engine/langs'
 import { dayKey } from '../engine/xp'
@@ -22,15 +23,16 @@ import { recordReview } from './reviews'
 
 /** Scènes d'une langue apprise : le texte appris est sous `text` (format neutre) ou `ro` (roumain), lu comme `ro`. */
 function scenesOf(files: unknown[]): ScenesFile['scenes'] {
-  return (files as { scenes: Record<string, unknown>[] }[]).flatMap((f) =>
+  return (files as { scenes: Record<string, unknown>[] }[]).flatMap((f, bande) =>
     f.scenes.map((s) => ({
       ...s,
+      bande,
       lines: (s.lines as Record<string, unknown>[]).map((l) => ({ ...l, ro: (l.ro ?? l.text) as string })),
     })),
   ) as unknown as ScenesFile['scenes']
 }
 
-export const SCENES_RO = scenesOf([scenes1, scenes2, scenes3, scenes4])
+export const SCENES_RO = scenesOf([scenes1, scenes2, scenes3, scenes4]).map((s) => ({ ...s, bande: 0 })) // tout est B1 : un seul palier
 export const SCENES_EN = scenesOf([scenesEn1, scenesEn2, scenesEn3])
 export const scenesOfLang = (lang: LangCode) => (lang === 'en' ? SCENES_EN : SCENES_RO)
 
@@ -48,7 +50,7 @@ export async function loadJour(warmup: boolean, now = new Date()) {
   // Budget du jour en minutes : nombre de cartes dues, de mots nouveaux, d'exercices, de compréhension et de répliques à dire.
   const priorites = profile?.priorites
   const budget = focusBudget(planMinutes(minutesFor({ ...DEFAULT_PROFILE, ...profile }, dayKey(now))), priorites)
-  const plan = planJour(ctx.cards, now, { scenes: SCENES, doneScenes: done, liveItems: ctx.liveItems, warmup, dueMax: budget.due, freshMax: budget.fresh })
+  const plan = planJour(ctx.cards, now, { scenes: SCENES, doneScenes: done, liveItems: ctx.liveItems, warmup, dueMax: budget.due, freshMax: budget.fresh, themes: themesDesRaisons(profile?.raisons) })
   return { ctx, plan, budget, priorites }
 }
 

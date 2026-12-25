@@ -26,7 +26,7 @@
   import { go } from '../router.svelte'
   import { db, DEFAULT_PROFILE, requestPersistence } from '../../db/db'
   import { finishOnboarding, hasProgress, patchProfile, saveDailyMinutes, savePlacement, crediterTestEntree } from '../../db/onboarding'
-  import { celeb } from '../celebration/host.svelte'
+  import { feterTest } from '../celebration/host.svelte'
   import { startLevelFromRessenti, type PlacementResult as Result, type Ressenti as RessentiNiveau } from '../../engine/placement'
   import { raisonsDuTest, type RaisonChoix } from '../../engine/parcours'
   import { DEFAULT_MINUTES, minutesFor, type Minutes } from '../../engine/minutes'
@@ -136,10 +136,12 @@
 
   /** Fin du parcours, terminé ou passé (✕ de la première étape) : il ne s'affichera plus, la langue choisie s'applique. */
   async function terminer() {
-    if (testOnly) return close()
+    if (testOnly) {
+      await crediterSiTestFini()
+      return close()
+    }
     await finishOnboarding()
-    // Premier test d'un nouvel apprenant : la série du jour est validée, on montre la page de série juste après.
-    if (result && !dejaProgresse && (await crediterTestEntree())) celeb.page = { serie: true, objectif: false, before: 0 }
+    await crediterSiTestFini()
     // Stockage durable demandé sans bruit : la sauvegarde exportée reste dans Profil > Réglages.
     requestPersistence().catch(() => undefined)
     if (chosenTarget !== getTargetLang()) {
@@ -148,6 +150,10 @@
       return changeTargetLang(chosenTarget)
     }
     close()
+  }
+  /** Premier test terminé : la série du jour est validée (une seule fois), on montre la page de série juste après. */
+  async function crediterSiTestFini() {
+    if (result && (await crediterTestEntree())) feterTest()
   }
   function close() {
     onboarding.open = false

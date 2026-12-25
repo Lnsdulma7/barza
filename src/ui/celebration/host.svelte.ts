@@ -6,14 +6,34 @@ import { celebrationsFor } from '../../engine/celebration'
 import { dayKey } from '../../engine/xp'
 import type { XpContext } from '../../db/xp-data'
 
+const APRES_TEST = 'barza.celeb.apresTest'
+const testEnAttente = () => { try { return sessionStorage.getItem(APRES_TEST) === '1' } catch { return false } }
+
 export const celeb = $state<{
+  apresTest: boolean
   /** `degel` : la page de série s'ouvre sous la glace, qui se brise sur elle (une seule page, jamais deux). */
   page?: { serie: boolean; objectif: boolean; before: number; degel?: { variante: DegelVariante; jours: number } }
-}>({})
+}>({ apresTest: testEnAttente() })
 
 const key = (day: string, k: string) => `barza.celeb.${day}.${k}`
 const seen = (day: string, k: string) => { try { return localStorage.getItem(key(day, k)) === '1' } catch { return false } }
 const mark = (day: string, k: string) => { try { localStorage.setItem(key(day, k), '1') } catch { /* stockage indisponible */ } }
+
+/** Le test de niveau vient de valider la série : la page est due (gardé aussi si l'appli redémarre pour changer de langue). */
+export function feterTest(): void {
+  try { sessionStorage.setItem(APRES_TEST, '1') } catch { /* stockage indisponible */ }
+  celeb.apresTest = true
+}
+
+/** Montre la page due après le test, une seule fois par jour comme les autres. */
+export function montrerFeteTest(now = new Date()): void {
+  try { sessionStorage.removeItem(APRES_TEST) } catch { /* stockage indisponible */ }
+  celeb.apresTest = false
+  const day = dayKey(now)
+  if (seen(day, 'serie')) return
+  mark(day, 'serie')
+  celeb.page = { serie: true, objectif: false, before: 0 }
+}
 
 /** Y a-t-il une page à montrer aujourd'hui ? (sans rien marquer) */
 export function enAttente(xp: Pick<XpContext, 'today' | 'goal' | 'streakMin'>, now = new Date()): boolean {

@@ -7,6 +7,10 @@ Priorités de l'apprenant. Après le bilan du test, une page demande ce qu'il ve
 - Grammaire et conjugaison entrent dans la session (leçon où il y a des erreurs, temps le plus raté de la semaine)
 - Expression orale : choix gardé pour la formule Plus, sans effet aujourd'hui
 - La conjugaison n'a pas encore de contenu en anglais : cocher cette case n'y change rien
+- « Tes raisons d'apprendre » orientent aussi le vocabulaire de la session du jour : scènes et mots nouveaux des thèmes correspondants servis en premier, sans sauter de niveau.
+- La page de série s'affiche après le premier test de niveau terminé, y compris pour un apprenant qui avait déjà commencé ou après un changement de langue.
+- Accueil : un drapeau pour chaque langue apprise (plus de « EN » écrit).
+- Chiffres de « En une semaine » redessinés, et mention retirée sous « Expression orale ».
 
 ## 0.223.0 — 2026-12-25
 

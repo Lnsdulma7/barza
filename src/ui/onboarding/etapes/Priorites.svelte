@@ -33,7 +33,7 @@
         <span class="picto" style:background={PICTO[p].fond} aria-hidden="true">
           <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#6a5444" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d={PICTO[p].trace} /></svg>
         </span>
-        <span class="nom">{t(`parcours.priorites.liste.${p}`)}{#if p === 'oral'} <span class="ia">{t('accueil.ia')}</span><small>{t('parcours.priorites.plus')}</small>{:else if p === 'conj' && lang !== 'ro'}<small>{t('parcours.priorites.indisponible')}</small>{/if}</span>
+        <span class="nom">{t(`parcours.priorites.liste.${p}`)}{#if p === 'oral'} <span class="ia">{t('accueil.ia')}</span>{:else if p === 'conj' && lang !== 'ro'}<small>{t('parcours.priorites.indisponible')}</small>{/if}</span>
         <input type="checkbox" class="sq" value={p} bind:group={valeur} />
       </label>
     {/each}

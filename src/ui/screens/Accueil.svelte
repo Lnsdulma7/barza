@@ -50,6 +50,7 @@
   import TuileParler from '../accueil/TuileParler.svelte'
   import TonNiveau from '../accueil/TonNiveau.svelte'
   import { pair, phrase } from '../../engine/phrases-langue'
+  import { FLAGS } from '../flags'
   import { getTargetLang } from '../../engine/langs'
   import ExamBadge from '../examen/ExamBadge.svelte'
   import ExamCard from '../examen/ExamCard.svelte'
@@ -270,12 +271,7 @@
 <section class="home" bind:this={homeEl}>
   <div class="head">
     <span class="langue" aria-label={t('accueil.langueApprise', { langue: t(`langues.${cible}`), niveau: niveauCible })}>
-      {#if cible === 'ro'}
-        <svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true"><rect width="7.34" height="16" fill="#0b3d91"/><rect x="7.34" width="7.34" height="16" fill="#f4c20d"/><rect x="14.68" width="7.34" height="16" fill="#cc1126"/></svg>
-      {:else}
-        <!-- Pas de drapeau pour l'anglais (britannique ou américain ? la langue n'est pas un pays) : le code de langue. -->
-        <svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true"><rect width="22" height="16" rx="3" fill="#2f4a7a"/><text x="11" y="11.6" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="system-ui, sans-serif">{cible.toUpperCase()}</text></svg>
-      {/if}
+      <span class="drapeau">{@html FLAGS[cible]}</span>
       <span class="niv">{niveauCible}</span>
     </span>
     <a class="avatar" class:cadre-brode={$lookLive.cadre === 'brode'} class:cadre-dore={$lookLive.cadre === 'dore'} class:cadre-vigne={$lookLive.cadre === 'vigne'} href="#/profil" aria-label={t('nav.profil')}><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.2 3.6-7 8-7s8 2.8 8 7"/></svg></a>
@@ -407,6 +403,8 @@
   .sec { display: flex; flex-direction: column; }
   .jeuSec { overflow-x: clip; }
   .langue { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 12px; border-radius: 999px; background: var(--surface); color: var(--text); font-size: 15px; }
+  .drapeau { display: flex; width: 22px; height: 16px; border-radius: 3px; overflow: hidden; }
+  .drapeau :global(svg) { width: 100%; height: 100%; }
   .langue .niv { font-size: 12px; font-weight: 800; background: color-mix(in srgb, var(--juste) 18%, transparent); color: var(--juste); border-radius: 6px; padding: 2px 6px; }
   .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 6px; }
   .tiles .tile { min-height: 108px; padding: 14px; display: flex; flex-direction: column; gap: 6px; box-sizing: border-box; border-radius: 18px; background: var(--surface); color: var(--text); text-align: left; border: 0; font: inherit; cursor: pointer; text-decoration: none; }

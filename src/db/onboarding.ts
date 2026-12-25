@@ -72,7 +72,7 @@ export async function saveDailyMinutes(value: Minutes, opts: { immediate?: boole
 }
 
 /**
- * Fin du test d'entrée d'un nouvel apprenant : crédite l'équivalent en temps actif de la moitié du temps prévu aujourd'hui,
+ * Fin du premier test de niveau : crédite l'équivalent en temps actif de la moitié du temps prévu aujourd'hui,
  * donc la série du jour est validée. Une seule fois (le crédit est écrit une fois, jamais cumulé). Renvoie vrai si crédité.
  */
 export async function crediterTestEntree(now = new Date(), base: BarzaDB = db): Promise<boolean> {

@@ -3,21 +3,29 @@
   // est atteinte et qu'aucune page n'a été vue, elle s'ouvre dès qu'on est hors d'un exercice. On n'a pas besoin de finir la session.
   import { xpLive } from '../xp/store'
   import Celebration from './Celebration.svelte'
-  import { celeb, declencher, enAttente } from './host.svelte'
+  import { celeb, declencher, enAttente, montrerFeteTest } from './host.svelte'
 
   let { inSession }: { inSession: boolean } = $props()
   const xp = xpLive()
 
-  $effect(() => {
-    const ctx = $xp
-    if (!ctx || inSession || celeb.page || !enAttente(ctx)) return
-    // Attendre que les autres pages plein écran soient fermées (arrivée, fête, ouverture), puis laisser l'écran se poser.
+  /** Attendre que les autres pages plein écran soient fermées (arrivée, fête, ouverture), puis laisser l'écran se poser. */
+  function quandLibre(suite: () => void): () => void {
     const t = setInterval(() => {
       if (document.querySelector('[aria-modal="true"], .ouv, .arrivee')) return
       clearInterval(t)
-      void declencher(ctx, 0)
+      suite()
     }, 700)
     return () => clearInterval(t)
+  }
+
+  $effect(() => {
+    if (celeb.apresTest && !inSession && !celeb.page) return quandLibre(() => montrerFeteTest())
+  })
+
+  $effect(() => {
+    const ctx = $xp
+    if (!ctx || inSession || celeb.page || celeb.apresTest || !enAttente(ctx)) return
+    return quandLibre(() => void declencher(ctx, 0))
   })
 </script>
 

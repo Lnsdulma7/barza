@@ -13,6 +13,8 @@ import {
   buildComprehension, buildJourExercises, pickSpeakLines, PARLER_LINES, checkScenes, COMPR_MAX, LISTENING_KINDS, cheminBump, cheminStep, cheminToday, exItems, JOUR_DUE_MAX, JOUR_EXERCISES,
   lineSegments, pickScene, plainLine, planJour, shortFr, type ScenesFile,
 } from '../src/engine/jour'
+import { themeOf, themesDesRaisons } from '../src/engine/themes-raisons'
+import { SCENES_EN, SCENES_RO } from '../src/db/jour-data'
 
 const items = (pack as { items: CardItem[] }).items
 const byId = new Map(items.map((i) => [i.id, i]))
@@ -242,5 +244,27 @@ describe('Parler : répliques à répéter (temps 5)', () => {
   })
   it('sans mot du jour, des répliques quelconques', () => {
     expect(pickSpeakLines(file.scenes[0], []).length).toBe(PARLER_LINES)
+  })
+})
+
+const scenesCards = (scenes: { words: string[] }[]) => [...new Set(scenes.flatMap((s) => s.words))].map((id) => newCard(id, 'rec', now))
+
+describe('raisons d\'apprendre → vocabulaire', () => {
+  const themes = themesDesRaisons(['voyage'])
+  it('lit le thème d\'un élément', () => {
+    expect(themeOf('voc.famille.nas')).toBe('famille')
+    expect(themeOf('voc.en.travail.boss')).toBe('travail')
+  })
+  it('choisit d\'abord une scène du thème aimé', () => {
+    const p = pickScene(SCENES_RO, scenesCards(SCENES_RO), new Set(), undefined, themes)
+    expect(p?.scene.id.split('.')[1]).toBe('marche')
+  })
+  it('ne saute jamais de palier', () => {
+    const p = pickScene(SCENES_EN, scenesCards(SCENES_EN), new Set(), undefined, themesDesRaisons(['travail']))
+    expect(p?.scene.bande).toBe(0)
+    expect(p?.scene.id).toBe(SCENES_EN[0].id)
+  })
+  it('sans raisons, rien ne change', () => {
+    expect(pickScene(SCENES_RO, scenesCards(SCENES_RO), new Set(), undefined, themesDesRaisons([]))?.scene.id).toBe(SCENES_RO[0].id)
   })
 })

@@ -2,6 +2,7 @@
 // scène des alliés (5 mots nouveaux en contexte), exercices variés sur ces mots, bilan.
 // Une carte ratée à l'échauffement revient UNE seule fois ; « Encore 5 mots » relance scène + exercices.
 // Logique pure, testée dans tests/jour.test.ts.
+import { themeOf } from './themes-raisons'
 import type { CardItem } from './packs'
 import type { AllyId } from './journey'
 import type { GramQuestion } from './grammar'
@@ -26,6 +27,8 @@ export interface Scene {
   where: Localized
   words: string[]
   lines: SceneLine[]
+  /** Palier de difficulté (rang du fichier) : la préférence de thème ne fait jamais sauter de palier. */
+  bande?: number
   review?: { status: 'ok' | 'doute' | 'natif-requis'; note?: string }
 }
 export interface ScenesFile { version: string; pack: string; scenes: Scene[] }
@@ -111,31 +114,37 @@ function unseenItems(cards: StoredCard[], liveItems?: Set<string>): Set<string> 
 }
 
 /** Prochaine scène : la première, dans l'ordre du fichier, pas encore faite et avec assez de mots jamais vus. */
-export function pickScene(scenes: Scene[], cards: StoredCard[], done: Set<string>, liveItems?: Set<string>): { scene: Scene; fresh: string[] } | undefined {
+export function pickScene(scenes: Scene[], cards: StoredCard[], done: Set<string>, liveItems?: Set<string>, themes?: ReadonlySet<string>): { scene: Scene; fresh: string[] } | undefined {
   const unseen = unseenItems(cards, liveItems)
+  let premiere: { scene: Scene; fresh: string[] } | undefined
   for (const scene of scenes) {
     if (done.has(scene.id)) continue
     const fresh = scene.words.filter((w) => unseen.has(w))
-    if (fresh.length >= SCENE_MIN_FRESH) return { scene, fresh }
+    if (fresh.length < SCENE_MIN_FRESH) continue
+    if (premiere && scene.bande !== premiere.scene.bande) break
+    if (!themes?.size || themes.has(themeOf(scene.words[0]))) return { scene, fresh }
+    premiere ??= { scene, fresh }
   }
-  return undefined
+  return premiere
 }
 
 export function planJour(
   cards: StoredCard[],
   now: Date,
-  opts: { scenes: Scene[]; doneScenes: Set<string>; liveItems?: Set<string>; warmup?: boolean; dueMax?: number; freshMax?: number },
+  opts: { scenes: Scene[]; doneScenes: Set<string>; liveItems?: Set<string>; warmup?: boolean; dueMax?: number; freshMax?: number; themes?: ReadonlySet<string> },
 ): JourPlan {
   const { due } = todayQueue(cards, now, { liveItems: opts.liveItems, newPerDay: 0 })
   const dueMax = opts.dueMax ?? JOUR_DUE_MAX
   const freshMax = opts.freshMax ?? JOUR_NEW
   const warm = opts.warmup === false ? [] : due.filter((c) => !c.suspended).slice(0, dueMax)
-  const picked = pickScene(opts.scenes, cards, opts.doneScenes, opts.liveItems)
+  const picked = pickScene(opts.scenes, cards, opts.doneScenes, opts.liveItems, opts.themes)
   if (picked) return { due: warm, scene: picked.scene, fresh: picked.fresh.slice(0, freshMax) }
   // Plus de scène disponible : les 5 prochains mots nouveaux, sans scène.
   const { fresh } = todayQueue(cards, now, { liveItems: opts.liveItems, newPerDay: 1000 })
   const ids: string[] = []
-  for (const c of fresh) {
+  // Les mots des thèmes préférés passent devant (tri stable : l'ordre d'origine reste dans chaque groupe).
+  const aime = (c: StoredCard) => (opts.themes?.has(themeOf(c.itemId)) ? 0 : 1)
+  for (const c of [...fresh].sort((a, b) => aime(a) - aime(b))) {
     if (c.direction === 'rec' && !ids.includes(c.itemId)) ids.push(c.itemId)
     if (ids.length === freshMax) break
   }
