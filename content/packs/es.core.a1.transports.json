@@ -1,0 +1,1204 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "es",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "es.core.a1.transports",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Transports et voyage"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:transports",
+      "gram:ir"
+    ],
+    "reviewedAt": "2026-12-25",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-25",
+        "note": "Création : 46 mots et expressions des transports et du voyage (espagnol d'Espagne), 1 leçon (ir) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-25",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 10 corrections (formes conjuguées, billete para, cojo, leçon ir, parada ajouté) ; aller-retour de traduction : 0 écart de sens."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.autobus",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "autobús",
+      "fr": "bus",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Voy al trabajo en autobús.",
+          "fr": "Je vais au travail en bus."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.tren",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "tren",
+      "fr": "train",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "El tren sale a las nueve.",
+          "fr": "Le train part à neuf heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.metro",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "metro",
+      "fr": "métro",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Cojo el metro todos los días.",
+          "fr": "Je prends le métro tous les jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.tranvia",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "tranvía",
+      "fr": "tramway",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "El tranvía pasa cada diez minutos.",
+          "fr": "Le tramway passe toutes les dix minutes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.taxi",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "taxi",
+      "fr": "taxi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Cojo un taxi a casa.",
+          "fr": "Je prends un taxi pour rentrer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.coche",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "coche",
+      "fr": "voiture (Espagne)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mi padre conduce el coche.",
+          "fr": "Mon père conduit la voiture."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.bicicleta",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "bicicleta",
+      "fr": "vélo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Voy al parque en bicicleta.",
+          "fr": "Je vais au parc en vélo."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.avion",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "avión",
+      "fr": "avion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "El avión llega a las ocho.",
+          "fr": "L'avion arrive à huit heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.barco",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "barco",
+      "fr": "bateau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Vamos a la isla en barco.",
+          "fr": "Nous allons sur l'île en bateau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.billete",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "billete",
+      "fr": "billet (de transport)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Un billete para Sevilla, por favor.",
+          "fr": "Un billet pour Séville, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.pasaporte",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "pasaporte",
+      "fr": "passeport",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Necesito mi pasaporte.",
+          "fr": "J'ai besoin de mon passeport."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.equipaje",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "equipaje",
+      "fr": "bagages",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mi equipaje es pequeño.",
+          "fr": "Mes bagages sont petits."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.maleta",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "maleta",
+      "fr": "valise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La maleta es muy pesada.",
+          "fr": "La valise est très lourde."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.anden",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "andén",
+      "fr": "quai",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "El tren sale del andén dos.",
+          "fr": "Le train part du quai deux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.vuelo",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "vuelo",
+      "fr": "vol",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mi vuelo sale a las diez.",
+          "fr": "Mon vol part à dix heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.viaje",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "viaje",
+      "fr": "voyage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Nuestro viaje dura tres horas.",
+          "fr": "Notre voyage dure trois heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.carretera",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "carretera",
+      "fr": "route",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La carretera está cortada.",
+          "fr": "La route est coupée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.trafico",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "tráfico",
+      "fr": "circulation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Hay mucho tráfico por la mañana.",
+          "fr": "Il y a beaucoup de circulation le matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.conductor",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "conductor",
+      "fr": "conducteur, chauffeur (« conductora » : conductrice)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "El conductor del autobús es amable.",
+          "fr": "Le chauffeur du bus est aimable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.viajero",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "viajero",
+      "fr": "voyageur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Los viajeros esperan en el andén.",
+          "fr": "Les voyageurs attendent sur le quai."
+        }
+      ],
+      "forms": {
+        "pl": "viajeros"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.asiento",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "asiento",
+      "fr": "siège, place",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Tengo el asiento junto a la ventana.",
+          "fr": "J'ai la place près de la fenêtre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.horario",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "horario",
+      "fr": "horaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mira el horario de trenes.",
+          "fr": "Regarde l'horaire des trains."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.retraso",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "retraso",
+      "fr": "retard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "El tren lleva retraso.",
+          "fr": "Le train a du retard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.rapido",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "rápido",
+      "fr": "rapide",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "El AVE es muy rápido.",
+          "fr": "L'AVE est très rapide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.lento",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "lento",
+      "fr": "lent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "El autobús es lento.",
+          "fr": "Le bus est lent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.lleno",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "lleno",
+      "fr": "plein",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "El autobús está lleno.",
+          "fr": "Le bus est plein."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.libre",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "libre",
+      "fr": "libre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "¿Está libre este asiento?",
+          "fr": "Cette place est-elle libre ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.salir",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "salir",
+      "fr": "sortir ; partir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Salgo de casa a las ocho.",
+          "fr": "Je sors de chez moi à huit heures."
+        }
+      ],
+      "forms": {
+        "present": "salgo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.llegar",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "llegar",
+      "fr": "arriver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Llego a casa a las siete.",
+          "fr": "J'arrive à la maison à sept heures."
+        }
+      ],
+      "forms": {
+        "present": "llego"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.viajar",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "viajar",
+      "fr": "voyager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Me gusta viajar en tren.",
+          "fr": "J'aime voyager en train."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.conducir",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "conducir",
+      "fr": "conduire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Conduzco un coche pequeño.",
+          "fr": "Je conduis une petite voiture."
+        }
+      ],
+      "forms": {
+        "present": "conduzco"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.coger",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "coger",
+      "fr": "prendre (un bus, un train) (Espagne)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Cojo el autobús a las ocho.",
+          "fr": "Je prends le bus à huit heures."
+        }
+      ],
+      "forms": {
+        "present": "cojo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.perder",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "perder",
+      "fr": "rater ; perdre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Corre, que pierdo el tren.",
+          "fr": "Cours, je vais rater le train."
+        }
+      ],
+      "forms": {
+        "present": "pierdo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.parada",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "parada",
+      "fr": "arrêt (de bus)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La parada está cerca de mi casa.",
+          "fr": "L'arrêt est près de chez moi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.subir",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "subir",
+      "fr": "monter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Subo al autobús en la plaza.",
+          "fr": "Je monte dans le bus sur la place."
+        }
+      ],
+      "forms": {
+        "present": "subo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.transports.bajar",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "bajar",
+      "fr": "descendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Bajo en la próxima parada.",
+          "fr": "Je descends au prochain arrêt."
+        }
+      ],
+      "forms": {
+        "present": "bajo"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.transports.en-coche",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "En coche.",
+      "fr": "En voiture.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Voy a Valencia en coche.",
+          "fr": "Je vais à Valence en voiture."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.transports.un-billete",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "Un billete, por favor.",
+      "fr": "Un billet, s'il vous plaît.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Un billete para Madrid, por favor.",
+          "fr": "Un billet pour Madrid, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.transports.ida-vuelta",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "¿Ida o ida y vuelta?",
+      "fr": "Aller simple ou aller-retour ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "¿Ida o ida y vuelta, señor?",
+          "fr": "Aller simple ou aller-retour, monsieur ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.transports.a-que-hora-sale",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "¿A qué hora sale?",
+      "fr": "À quelle heure part-il ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "¿A qué hora sale el tren?",
+          "fr": "À quelle heure part le train ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.transports.a-que-hora-llega",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "¿A qué hora llega?",
+      "fr": "À quelle heure arrive-t-il ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "¿A qué hora llega el avión?",
+          "fr": "À quelle heure arrive l'avion ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.transports.que-anden",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "¿Qué andén?",
+      "fr": "Quel quai ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Perdone, ¿qué andén es para Sevilla?",
+          "fr": "Excusez-moi, quel est le quai pour Séville ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.transports.esta-libre",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "¿Está libre este asiento?",
+      "fr": "Cette place est-elle libre ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Perdona, ¿está libre este asiento?",
+          "fr": "Excuse-moi, cette place est-elle libre ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.transports.lleva-retraso",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "El tren lleva retraso.",
+      "fr": "Le train a du retard.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Hoy el autobús lleva retraso.",
+          "fr": "Aujourd'hui, le bus a du retard."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.transports.buen-viaje2",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "¡Buen viaje!",
+      "fr": "Bon voyage !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Adiós, ¡buen viaje!",
+          "fr": "Au revoir, bon voyage !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.transports.proxima-parada",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "Próxima parada…",
+      "fr": "Prochain arrêt…",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Próxima parada: Atocha.",
+          "fr": "Prochain arrêt : Atocha."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.es.ir-presente",
+      "level": "A1",
+      "tags": [
+        "gram:ir"
+      ],
+      "fr": "« Ir » : voy, vas, va",
+      "title": {
+        "fr": "« Ir » : voy, vas, va"
+      },
+      "teaser": "voy · vas · va",
+      "body": {
+        "fr": "- *Ir* = aller. Il est très irrégulier : ses formes sont très différentes de l'infinitif.\n- **yo voy** · **tú vas** · **él / ella / usted va**\n- **nosotros vamos** · **vosotros vais** · **ellos / ustedes van**\n- Destination : **a** (*voy a Madrid*). Moyen de transport : **en** (*voy en tren*). À pied : **a pie**.\n- Futur proche : **ir a** + infinitif (*voy a comer*).\n\n| | *ir* |\n|---|---|\n| *yo* | *voy* |\n| *tú* | *vas* |\n| *él / ella / usted* | *va* |\n| *nosotros* | *vamos* |\n| *vosotros* | *vais* |\n| *ellos / ustedes* | *van* |"
+      },
+      "idea": {
+        "fr": "En français, « aller » est aussi irrégulier : « je vais, tu vas, nous allons ». En espagnol, *ir* a des formes très différentes de l'infinitif, à connaître par cœur : *voy, vas, va, vamos, vais, van*. Pour un transport, on dit « en » : *voy en tren*, *voy en coche* (mais *voy a pie*, à pied)."
+      },
+      "examples": [
+        {
+          "text": "Voy a Madrid.",
+          "fr": "Je vais à Madrid."
+        },
+        {
+          "text": "Vas en tren.",
+          "fr": "Tu vas en train."
+        },
+        {
+          "text": "Mi madre va en coche.",
+          "fr": "Ma mère va en voiture."
+        },
+        {
+          "text": "Vamos a pie.",
+          "fr": "Nous y allons à pied."
+        }
+      ],
+      "pitfall": {
+        "fr": "Pour un transport, jamais *con* ni *por* : *Voy con tren* est faux. On dit *Voy en tren*, *en autobús*, *en coche* ; sauf à pied : *a pie*."
+      },
+      "exercises": [
+        "ex.es.ir-01",
+        "ex.es.ir-02",
+        "ex.es.ir-03",
+        "ex.es.ir-04",
+        "ex.es.ir-05",
+        "ex.es.ir-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.ir-01",
+      "level": "A1",
+      "tags": [
+        "gram:ir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « ir »."
+      },
+      "prompt": "{{Voy}} a Madrid.",
+      "fr": "Je vais à Madrid.",
+      "accept": {
+        "1": [
+          "voy"
+        ]
+      },
+      "explain": {
+        "fr": "Avec « yo », on emploie *voy*."
+      },
+      "see": [
+        "gram.es.ir-presente"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.ir-02",
+      "level": "A1",
+      "tags": [
+        "gram:ir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « ir »."
+      },
+      "prompt": "Tú {{vas}} en tren.",
+      "fr": "Tu vas en train.",
+      "accept": {
+        "1": [
+          "vas"
+        ]
+      },
+      "explain": {
+        "fr": "Avec « tú », on emploie *vas*."
+      },
+      "see": [
+        "gram.es.ir-presente"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.ir-03",
+      "level": "A1",
+      "tags": [
+        "gram:ir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « ir »."
+      },
+      "prompt": "Mi madre {{va}} en coche.",
+      "fr": "Ma mère va en voiture.",
+      "accept": {
+        "1": [
+          "va"
+        ]
+      },
+      "explain": {
+        "fr": "Avec « él / ella », on emploie *va*."
+      },
+      "see": [
+        "gram.es.ir-presente"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.ir-04",
+      "level": "A1",
+      "tags": [
+        "gram:ir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « ir »."
+      },
+      "prompt": "Nosotros {{vamos}} a pie.",
+      "fr": "Nous y allons à pied.",
+      "accept": {
+        "1": [
+          "vamos"
+        ]
+      },
+      "explain": {
+        "fr": "Avec « nosotros », on emploie *vamos*."
+      },
+      "see": [
+        "gram.es.ir-presente"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.ir-05",
+      "level": "A1",
+      "tags": [
+        "gram:ir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « ir »."
+      },
+      "prompt": "Mis padres {{van}} en autobús.",
+      "fr": "Mes parents vont en bus.",
+      "accept": {
+        "1": [
+          "van"
+        ]
+      },
+      "explain": {
+        "fr": "Avec « ellos », on emploie *van*."
+      },
+      "see": [
+        "gram.es.ir-presente"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.ir-06",
+      "level": "A1",
+      "tags": [
+        "gram:ir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque."
+      },
+      "prompt": "Voy {{en}} tren.",
+      "fr": "Je vais en train.",
+      "accept": {
+        "1": [
+          "en"
+        ]
+      },
+      "explain": {
+        "fr": "Pour un transport, on emploie *en*."
+      },
+      "see": [
+        "gram.es.ir-presente"
+      ]
+    }
+  ]
+}

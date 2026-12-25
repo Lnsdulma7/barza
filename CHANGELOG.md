@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.239.0 — 2026-12-25
+
+Espagnol : quatre packs A1, Corps et santé (leçon « doler »), Météo et saisons (leçon « hace, llueve »), Vêtements et couleurs (leçon sur l'accord de l'adjectif) et Transports et voyage (leçon « ir »), environ 190 mots et expressions d'Espagne et 24 exercices. L'espagnol a maintenant ses 11 packs A1. Pas encore proposé dans les Réglages.
+
+- Relecture indépendante (non native) : 30 corrections appliquées ; aller-retour de traduction : 0 écart
+
 ## 0.238.0 — 2026-12-25
 
 Espagnol : trois packs A1, Maison (leçon « hay »), Verbes de base (leçon « poder ») et Lieux et directions (leçon « estar »), environ 150 mots et expressions d'Espagne et 18 exercices. Pas encore proposé dans les Réglages.
