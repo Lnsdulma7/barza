@@ -2,6 +2,11 @@
 
 ## 0.235.0 — 2026-12-25
 
+Les visites de Lire & parler ont toutes leurs trois temps : sept nouvelles conversations roumaines guidées (10 échanges chacune, trois réponses : juste, presque, faux), une par histoire. Lilia au marché, Nea Nicu dans la rutieră et sur la route de Soroca, le nașul au pețit et à la nuntă, Tania à la cafea, Andrei aux vendanges.
+
+- Relues par une passe indépendante de roumain (pas de natif) : corrigées sur le naturel des réponses, les pièges des réponses « presque » et les notes
+- Les visites en anglais restent à deux temps (lire, écrire) : pas de conversation dans cette langue
+
 Espagnol : pack A1 Famille (50 mots et expressions d'Espagne, leçon « tener au présent », 6 exercices). Pas encore proposé dans les Réglages.
 
 - Relecture indépendante (non native) : 9 corrections appliquées ; aller-retour de traduction : 0 écart

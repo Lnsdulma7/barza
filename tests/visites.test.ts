@@ -33,3 +33,15 @@ describe('visites', () => {
     expect(currentVisit([a])?.story.id).toBe('a')
   })
 })
+
+describe('conversations des visites', () => {
+  it('chaque conversation liée existe et le fichier est valide', async () => {
+    const { readFileSync } = await import('node:fs')
+    const { validateConversations } = await import('../src/engine/conversation')
+    const { CONV_OF_STORY } = await import('../src/engine/visites')
+    const file = JSON.parse(readFileSync('content/conversations/visites-a2.json', 'utf8'))
+    expect(validateConversations(file)).toEqual([])
+    const ids = new Set([...file.conversations.map((c: { id: string }) => c.id), 'conv.bunica.visite'])
+    for (const id of Object.values(CONV_OF_STORY)) expect(ids.has(id)).toBe(true)
+  })
+})
