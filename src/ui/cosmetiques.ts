@@ -16,6 +16,13 @@ export const NOUVEAUX_ACCESSOIRES = {
   chene: lazyFields({}, { nom: () => msg('accessoires.chene.nom'), avec: () => msg('accessoires.chene.avec') }),
   tasse: lazyFields({}, { nom: () => msg('accessoires.tasse.nom'), avec: () => msg('accessoires.tasse.avec') }),
   marron: lazyFields({}, { nom: () => msg('accessoires.marron.nom'), avec: () => msg('accessoires.marron.avec') }),
+  hautdeforme: lazyFields({}, { nom: () => msg('accessoires.hautdeforme.nom'), avec: () => msg('accessoires.hautdeforme.avec') }),
+  txapela: lazyFields({}, { nom: () => msg('accessoires.txapela.nom'), avec: () => msg('accessoires.txapela.avec') }),
+  suroit: lazyFields({}, { nom: () => msg('accessoires.suroit.nom'), avec: () => msg('accessoires.suroit.avec') }),
+  eventail: lazyFields({}, { nom: () => msg('accessoires.eventail.nom'), avec: () => msg('accessoires.eventail.avec') }),
+  churros: lazyFields({}, { nom: () => msg('accessoires.churros.nom'), avec: () => msg('accessoires.churros.avec') }),
+  guitare: lazyFields({}, { nom: () => msg('accessoires.guitare.nom'), avec: () => msg('accessoires.guitare.avec') }),
+  // Monde espagnol : haut-de-forme, txapela, suroît, éventail, churros, guitare.
   // Monde britannique : casquette, bonnet, houx, couronne de chêne, tasse de thé, marron (boutique anglaise).
 }
 

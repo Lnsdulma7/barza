@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.257.0 — 2026-12-25
+
+Monde espagnol (toujours caché dans les Réglages) : les six accessoires de Barza en boutique (haut-de-forme bleu, béret basque, suroît, éventail, cornet de churros, petite guitare), à 350 doblones chacun, tirés des maquettes figées.
+
 ## 0.256.0 — 2026-12-25
 
 Page Social (maquettes validées) : nouvel onglet « Social » (trophée) dans la barre, qui passe à 6 onglets ; « Lire & parler » s’y appelle « Parler ».

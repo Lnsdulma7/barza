@@ -25,6 +25,12 @@ export const catalogue = {
   accChene: { nom: 'Couronne de chêne', desc: 'Une couronne de feuilles et de glands, comme le Green Man.' },
   accTasse: { nom: 'Tasse de thé', desc: 'Une tasse de thé bien chaud, comme chez Nan Peggy.' },
   accMarron: { nom: 'Marron sur ficelle', desc: 'Un marron au bout d’une ficelle, pour le jeu des conkers.' },
+  accHautdeforme: { nom: 'Haut-de-forme bleu', desc: 'Un haut-de-forme bleu à azulejo, comme l’Home dels Nassos à Barcelone.' },
+  accTxapela: { nom: 'Béret basque', desc: 'Une txapela noire, comme celle de Nerea à Anboto.' },
+  accSuroit: { nom: 'Suroît de marin', desc: 'Un suroît jaune, comme celui de Xoán à Finisterre.' },
+  accEventail: { nom: 'Éventail', desc: 'Un éventail à rayures, comme la dame de la Tarasca à Grenade.' },
+  accChurros: { nom: 'Cornet de churros', desc: 'Un cornet de churros tout chauds, comme chez Carmen à Madrid.' },
+  accGuitare: { nom: 'Petite guitare', desc: 'Une petite guitare, comme celle de Lola à Grenade.' },
   accSpice: { nom: 'Coroniță d’épis', desc: 'Une couronne d’épis de blé, comme à la moisson.' },
   gel: { nom: 'Gel de série', desc: 'Protège ta série un jour où tu ne peux pas jouer, après les gels gagnés. Un seul acheté en réserve.' },
   suffixeTenue: 'Visible dans toutes les scènes.',
@@ -84,6 +90,12 @@ export const accessoires = {
   chene: { nom: 'Couronne de chêne', avec: 'sa couronne de chêne' },
   tasse: { nom: 'Tasse de thé', avec: 'sa tasse de thé' },
   marron: { nom: 'Marron sur ficelle', avec: 'son marron' },
+  hautdeforme: { nom: 'Haut-de-forme bleu', avec: 'son haut-de-forme' },
+  txapela: { nom: 'Béret basque', avec: 'sa txapela' },
+  suroit: { nom: 'Suroît de marin', avec: 'son suroît' },
+  eventail: { nom: 'Éventail', avec: 'son éventail' },
+  churros: { nom: 'Cornet de churros', avec: 'ses churros' },
+  guitare: { nom: 'Petite guitare', avec: 'sa guitare' },
 } as const
 
 export const objets = {

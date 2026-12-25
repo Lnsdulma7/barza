@@ -33,7 +33,7 @@ export interface Objet {
   nuancier?: string[]
   lang?: 'ro'
   /** Objet d'un seul monde (absent = tous les mondes). */
-  monde?: 'en'
+  monde?: 'en' | 'es'
 }
 
 /** Objet de la boutique dont le nom et la description sont lus dans le catalogue (`catalogue.<clé>.nom`). */
@@ -76,8 +76,14 @@ const CATALOGUE_TOUS: Objet[] = [
   std({ id: 'acc:chene', rayon: 'cigogne', slot: 'accessoire', value: 'chene', prix: 350, icone: 'chene', monde: 'en' }, 'accChene'),
   std({ id: 'acc:tasse', rayon: 'cigogne', slot: 'accessoire', value: 'tasse', prix: 350, icone: 'tasse', monde: 'en' }, 'accTasse'),
   std({ id: 'acc:marron', rayon: 'cigogne', slot: 'accessoire', value: 'marron', prix: 350, icone: 'marron', monde: 'en' }, 'accMarron'),
+  // Monde espagnol : les six accessoires de Barza.
+  std({ id: 'acc:hautdeforme', rayon: 'cigogne', slot: 'accessoire', value: 'hautdeforme', prix: 350, icone: 'hautdeforme', monde: 'es' }, 'accHautdeforme'),
+  std({ id: 'acc:txapela', rayon: 'cigogne', slot: 'accessoire', value: 'txapela', prix: 350, icone: 'txapela', monde: 'es' }, 'accTxapela'),
+  std({ id: 'acc:suroit', rayon: 'cigogne', slot: 'accessoire', value: 'suroit', prix: 350, icone: 'suroit', monde: 'es' }, 'accSuroit'),
+  std({ id: 'acc:eventail', rayon: 'cigogne', slot: 'accessoire', value: 'eventail', prix: 350, icone: 'eventail', monde: 'es' }, 'accEventail'),
+  std({ id: 'acc:churros', rayon: 'cigogne', slot: 'accessoire', value: 'churros', prix: 350, icone: 'churros', monde: 'es' }, 'accChurros'),
+  std({ id: 'acc:guitare', rayon: 'cigogne', slot: 'accessoire', value: 'guitare', prix: 350, icone: 'guitare', monde: 'es' }, 'accGuitare'),
 ]
-
 /** Catalogue du monde actif : les objets des autres mondes n'y sont pas. */
 export const CATALOGUE: Objet[] = CATALOGUE_TOUS.filter((o) => !o.monde || o.monde === BOOT_TARGET_LANG)
 
