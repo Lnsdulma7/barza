@@ -1,6 +1,7 @@
 <script lang="ts">
   // Album des fêtes (v0.37, VALIDÉ par Léo le 2026-12-17) : les skins portés jusqu'au bout restent en souvenir. Les skins
   // pas encore gagnés sont des silhouettes « à gagner », sans grisé triste. Chaque fête redonne ses skins l'année suivante.
+  import { getTargetLang } from '../../engine/langs'
   import { t } from '../../i18n'
   import SubHead from '../progress/SubHead.svelte'
   import { FETES } from '../../db/fetes-data'
@@ -17,7 +18,8 @@
   const today = new Date()
   const next = $derived(new Map(occurrencesBetween(FETES, today, new Date(today.getFullYear() + 1, today.getMonth(), today.getDate()), $ctx?.birthday).reverse().map((o) => [o.fete.id, o.date])))
   const fetes = $derived(FETES.filter((f) => skinsOfFete(SKIN_DEFS, f.id).length))
-  let portes = $derived(new Set(st.album.map((a) => a.id)).size)
+  // Seuls les skins du monde courant comptent : ceux de l'autre monde sont gardés mais pas affichés ici.
+  let portes = $derived(new Set(st.album.map((a) => a.id).filter((id) => SKIN_DEFS.some((d) => d.id === id))).size)
 </script>
 
 <section class="album">
@@ -25,13 +27,13 @@
   <p class="muted s14 intro">{t('album.intro', { portes, total: SKIN_DEFS.length })}</p>
   {#each fetes as f (f.id)}
     {@const d = next.get(f.id)}
-    <div class="fh"><img class="px" src={feteIcon(f.icone)} alt="" width="24" height="24" /><b lang="ro">{f.ro}</b><span class="muted s13">· {f.fr}</span></div>
+    <div class="fh"><img class="px" src={feteIcon(f.icone)} alt="" width="24" height="24" /><b lang={getTargetLang()}>{f.ro}</b><span class="muted s13">· {f.fr}</span></div>
     <div class="grid">
       {#each skinsOfFete(SKIN_DEFS, f.id) as s (s.id)}
         {@const a = albumState(st, s)}
         <div class="cell" class:sil={a.kind === 'a-gagner'}>
           <img class="px" src={skinIcon(s.id)} alt={a.kind === 'a-gagner' ? t('album.aGagnerAlt', { nom: OBJETS[s.objet].nom }) : s.fr} width="40" height="40" />
-          <b lang="ro">{a.kind === 'a-gagner' ? OBJETS[s.objet].nom : s.ro}</b>
+          <b lang={getTargetLang()}>{a.kind === 'a-gagner' ? OBJETS[s.objet].nom : s.ro}</b>
           <span class="muted">
             {#if a.kind === 'fini'}{t('album.fini', { n: SKIN_USES, annees: a.years.join(', ') })}
             {:else if a.kind === 'porte'}{t('album.porte', { left: a.left, n: SKIN_USES })}

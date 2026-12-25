@@ -1,6 +1,6 @@
 import 'fake-indexeddb/auto'
 import { describe, expect, it } from 'vitest'
-import { carteOf, couleursOf, FETE_COULEURS, FETE_COURT, FETE_GRAM, musiqueOf, pagesAOuvrir, postale, retardTexte, vueKey } from '../src/engine/fete-jour'
+import { carteOf, couleursOf, estSobre, FETE_COULEURS, FETE_COURT, FETE_GRAM, musiqueOf, pagesAOuvrir, postale, retardTexte, vueKey } from '../src/engine/fete-jour'
 import { FETE_TRACKS, trackSeconds } from '../src/engine/fete-music'
 import { latestFeteDay, type Fete, type Occurrence } from '../src/engine/fetes'
 import { BarzaDB } from '../src/db/db'
@@ -106,5 +106,26 @@ describe('jour de fête en base locale', () => {
       { id: 'b', ro: 'b', fr: 'b', salut: { ro: '', fr: '' }, date: { type: 'fixe', mois: 12, jour: 25 }, icone: 'b', pack: 'p', ferie: true },
     ] as Fete[]
     expect(latestFeteDay(fetes, new Date(2026, 11, 27), new Date(2026, 0, 1))).toHaveLength(2)
+  })
+})
+
+describe('monde anglais : couleurs et musique', () => {
+  const EN_IDS = ['new-year', 'burns', 'valentine', 'pancake', 'patrick', 'easter', 'independence', 'halloween', 'bonfire', 'remembrance', 'thanksgiving', 'christmas', 'boxing']
+  it('chaque fête a ses couleurs, avec un texte blanc lisible (≥ 4,5:1) sur le fond', () => {
+    const lum = (h: string) => {
+      const c = [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255).map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4))
+      return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]
+    }
+    for (const id of EN_IDS) {
+      expect(FETE_COULEURS[id], id).toBeTruthy()
+      expect(1.05 / (lum(FETE_COULEURS[id][0]) + 0.05), id).toBeGreaterThanOrEqual(4.5)
+    }
+  })
+  it('Christmas a la carte de la troupe, Remembrance est sobre (ni musique ni confettis)', () => {
+    expect(carteOf('christmas')).toBe('troupe')
+    expect(musiqueOf('remembrance')).toBeUndefined()
+    expect(estSobre('remembrance')).toBe(true)
+    for (const id of ['new-year', 'christmas', 'boxing']) expect(musiqueOf(id)).toBe('colinda')
+    for (const id of ['halloween', 'easter', 'thanksgiving']) expect(musiqueOf(id)).toBe('fanfare')
   })
 })

@@ -11,7 +11,7 @@ import { barzaProfil, POSES } from './src/barza/profil.mjs'
 
 const HERE = dirname(fileURLToPath(import.meta.url))
 const ROOT = join(HERE, '..', '..')
-const FILES = ['lib', 'scene', 'scene2', 'scene3', 'persos', 'persos2', 'troupe', 'troupe2', 'britannique', 'calques', 'vulp', 'art']
+const FILES = ['lib', 'scene', 'scene2', 'scene3', 'persos', 'persos2', 'troupe', 'troupe2', 'britannique', 'fetes-en', 'calques', 'vulp', 'art']
 const ctx = vm.createContext({ console, Math })
 for (const f of FILES) vm.runInContext(readFileSync(join(HERE, 'src', f + '.js'), 'utf8'), ctx, { filename: f + '.js' })
 const O = (expr) => vm.runInContext(expr, ctx)
@@ -103,9 +103,12 @@ ${lignes(calques)}}
     for (const k of O('Object.keys(COFFRE_CALQUES)')) out(`src/assets/objets/coffre/${k}.svg`, O(`COFFRE_CALQUES[${JSON.stringify(k)}]()`), 'objets')
     // Skins de fête : <fête>--<objet>.svg
     for (const k of O('Object.keys(SKIN)')) out(`src/assets/skins/${k.replace(':', '--')}.svg`, O(`SKIN[${JSON.stringify(k)}]()`), 'skins')
+    // Skins des fêtes du monde anglais (planche figée le 2026-12-25) : 39, les anniversaires gardent ceux du monde roumain.
+    for (const k of O('Object.keys(SKIN_EN)')) out(`src/assets/skins/${k.replace(':', '--')}.svg`, O(`SKIN_EN[${JSON.stringify(k)}]()`), 'skins')
   },
   icones() {
     for (const id of O('Object.keys(FETE_ICON)')) out(`src/assets/fetes/${id}.svg`, O(`FETE_ICON[${JSON.stringify(id)}]()`), 'icones')
+    for (const id of O('Object.keys(FETE_ICON_EN)')) out(`src/assets/fetes/${id}.svg`, O(`FETE_ICON_EN[${JSON.stringify(id)}]()`), 'icones')
     for (const fam of O('Object.keys(EMBLEM)')) for (const t of O('Object.keys(TIER)')) out(`src/assets/succes/badge-${fam}-${t}.svg`, O(`badge(${JSON.stringify(fam)}, ${JSON.stringify(t)})`), 'icones')
     for (const id of O('Object.keys(SHOP)')) out(`src/assets/icones/${id}.svg`, O(`noGrain(wrapO(SHOP[${JSON.stringify(id)}](), '0 0 40 40'))`), 'icones')
     for (const id of O('Object.keys(JEU)')) out(`src/assets/minijeu/${id}.svg`, O(`noGrain(wrapO(JEU[${JSON.stringify(id)}](), '0 0 40 40'))`), 'icones')

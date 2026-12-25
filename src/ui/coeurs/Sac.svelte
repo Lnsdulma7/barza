@@ -1,5 +1,6 @@
 <script lang="ts">
   // H6 / O4 / N7 · Cœurs et objets : coffres pas encore ouverts, objets bonus rangés par famille (v0.16.3), potions à boire ici.
+  import { getTargetLang } from '../../engine/langs'
   import { t } from '../../i18n'
   import { onMount } from 'svelte'
   import SubHead from '../progress/SubHead.svelte'
@@ -61,7 +62,7 @@
         {#if d}
           <div class="wcard">
             <img src={skinIcon(g.id)} alt="" width="40" height="40" />
-            <span class="s13"><b lang="ro">{d.ro}</b><br /><span class="muted">{t('sac.pourObjet', { objet: OBJETS[d.objet].nom, n: usesLeft(g), total: SKIN_USES })}</span></span>
+            <span class="s13"><b lang={getTargetLang()}>{d.ro}</b><br /><span class="muted">{t('sac.pourObjet', { objet: OBJETS[d.objet].nom, n: usesLeft(g), total: SKIN_USES })}</span></span>
             <button class="tog" onclick={() => applySkinNow(g.id)}>{t('sac.appliquer')}</button>
           </div>
         {/if}
@@ -77,7 +78,7 @@
         <span class="ico"><img src={lookOf(inv, id)} alt="" width="30" height="30" /></span>
         <span class="txt"><b>{OBJETS[id].nom} <span class="ocre">×{n}</span>{#if RARES.includes(id)}<span class="pill">{t('sac.rare')}</span>{/if}</b>
           {#if w}
-            <span class="sk"><span lang="ro">{SKIN_BY_ID.get(w.id)?.ro}</span>{t('sac.skinDeFete')}</span>
+            <span class="sk"><span lang={getTargetLang()}>{SKIN_BY_ID.get(w.id)?.ro}</span>{t('sac.skinDeFete')}</span>
             <span class="pips" role="img" aria-label={t('sac.pips', { n: usesLeft(w), total: SKIN_USES })}>{#each Array(SKIN_USES) as _, i}<i class:f={i < usesLeft(w)}></i>{/each}</span>
           {:else}
             <span class="s13">{OBJETS[id].effet}</span>

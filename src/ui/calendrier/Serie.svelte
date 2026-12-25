@@ -2,6 +2,7 @@
   // K1 · Calendrier de série (maquettes K1-calendrier et K1-fete, lot 13). S'ouvre depuis la flamme de
   // l'accueil, la carte « 7 prochains jours » de Réviser et la case Série du Profil.
   // Jours passés : série validée (moitié de l’objectif), révisé sous le seuil, gel. Jours à venir : cartes prévues.
+  import { getTargetLang } from '../../engine/langs'
   import { t } from '../../i18n'
   import { liveQuery } from 'dexie'
   import SubHead from '../progress/SubHead.svelte'
@@ -134,7 +135,7 @@
           <img src={feteIcon(o.fete.icone)} alt="" width="40" height="40" />
           <span class="f-t">
             <span class="label">{longDate(selected.date)}</span>
-            <b lang="ro" class="f-ro">{o.fete.ro}</b>
+            <b lang={getTargetLang()} class="f-ro">{o.fete.ro}</b>
             <span class="muted s13">{o.fete.fr}{o.fete.ferie ? ` · ${t('serieCal.ferie')}` : ''}{feteOpen(o) ? '' : ` · ${t('serieCal.attendra')}`}</span>
           </span>
           {#if feteOpen(o)}<a class="go" href="#/profil/fete/{o.key}">{$fetes?.done.has(o.key) ? t('serieCal.rejouer') : t('serieCal.ouvrir')}</a>{/if}

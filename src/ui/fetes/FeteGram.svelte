@@ -1,6 +1,7 @@
 <script lang="ts">
   // Grammaire de fête (v0.36, menu de fête C2) : un point de grammaire tiré d'une phrase de la fête, une petite question,
   // puis on enchaîne sur l'exercice de grammaire habituel (étape « Apprendre » du chemin du jour).
+  import { getTargetLang, gloss } from '../../engine/langs'
   import { t } from '../../i18n'
   import SonIcone from '../SonIcone.svelte'
   import SubHead from '../progress/SubHead.svelte'
@@ -29,19 +30,19 @@
       <span class="muted s13">{FETE_COURT[feteId] ?? fete.fr}</span>
     </div>
     <div class="card phrase">
-      <span class="row"><b lang="ro">{g.ro}</b>
+      <span class="row"><b lang={getTargetLang()}>{g.ro}</b>
         {#if canSpeak()}<button class="play" aria-label={t('feteGram.ecouterPhrase')} onclick={() => speakTarget(g.ro)}><SonIcone size={16} /></button>{/if}
       </span>
-      <span class="muted">{g.fr}</span>
+      {#if gloss({ fr: g.fr })}<span class="muted">{gloss({ fr: g.fr })}</span>{/if}
     </div>
     <p class="expl">{g.explication}</p>
     <div class="card quest">
       <span class="label">{t('feteGram.atoi')}</span>
-      <p class="q" lang="ro">{avant}<span class="blank" class:good={ok} class:bad={picked !== undefined && !ok}>{picked ?? '___'}</span>{apres}</p>
-      <p class="muted s13">{g.q.fr}</p>
+      <p class="q" lang={getTargetLang()}>{avant}<span class="blank" class:good={ok} class:bad={picked !== undefined && !ok}>{picked ?? '___'}</span>{apres}</p>
+      {#if gloss({ fr: g.q.fr })}<p class="muted s13">{gloss({ fr: g.q.fr })}</p>{/if}
       <div class="choices" role="group" aria-label={t('feteGram.reponses')}>
         {#each choix as c (c)}
-          <button class="ch" class:good={picked !== undefined && c === g.q.choix[0]} class:bad={picked === c && !ok} disabled={ok} lang="ro" onclick={() => (picked = c)}>{c}</button>
+          <button class="ch" class:good={picked !== undefined && c === g.q.choix[0]} class:bad={picked === c && !ok} disabled={ok} lang={getTargetLang()} onclick={() => (picked = c)}>{c}</button>
         {/each}
       </div>
       <p class="fb" role="status">{#if ok}{t('feteGram.exact')}{:else if picked !== undefined}{t('feteGram.pasTout')}{/if}</p>

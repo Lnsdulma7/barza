@@ -1,4 +1,4 @@
-// Fêtes du calendrier moldave et anniversaires (v0.13). Logique pure, testée dans tests/fetes.test.ts.
+// Fêtes du calendrier moldave et anniversaires (v0.13) ; calendrier anglais (content/fetes/calendrier.en.json, dates vérifiées le 2026-12-24). Logique pure, testée dans tests/fetes.test.ts.
 // Une fête « en attente » reste en tête de l'accueil tant qu'elle n'est pas faite, jusqu'à la fête suivante.
 // Dates vérifiées le 2026-12-10 (timeanddate, officeholidays, Moldpres) : voir content/fetes/calendrier.json.
 
@@ -12,6 +12,10 @@ export type DateRule =
   | { type: 'paques'; decalage: number }
   /** Premier samedi du mois (Ziua Vinului : premier week-end d'octobre). */
   | { type: 'premier-samedi'; mois: number }
+  /** Pâques occidental (calendrier grégorien) + décalage en jours (Pancake Day = -47). Monde anglais. */
+  | { type: 'paques-occ'; decalage: number }
+  /** Ne-ième jour de la semaine d'un mois (`jour` : 0 dimanche … 6 samedi). Thanksgiving = 4e jeudi de novembre. Monde anglais. */
+  | { type: 'jour-du-mois'; mois: number; jour: number; rang: number }
   /** Anniversaire de l'utilisateur, date du profil (« MM-JJ »). */
   | { type: 'anniversaire' }
 
@@ -59,6 +63,31 @@ export function orthodoxEaster(year: number): Date {
   return new Date(year, month - 1, day + 13)
 }
 
+/** Pâques occidental (dimanche), algorithme grégorien anonyme (Meeus/Jones/Butcher), valable pour toute année grégorienne. */
+export function westernEaster(year: number): Date {
+  const a = year % 19
+  const b = Math.floor(year / 100)
+  const c = year % 100
+  const d = Math.floor(b / 4)
+  const e = b % 4
+  const f = Math.floor((b + 8) / 25)
+  const g = Math.floor((b - f + 1) / 3)
+  const h = (19 * a + b - d - g + 15) % 30
+  const i = Math.floor(c / 4)
+  const k = c % 4
+  const l = (32 + 2 * e + 2 * i - h - k) % 7
+  const m = Math.floor((a + 11 * h + 22 * l) / 451)
+  const month = Math.floor((h + l - 7 * m + 114) / 31)
+  const day = ((h + l - 7 * m + 114) % 31) + 1
+  return new Date(year, month - 1, day)
+}
+
+/** Ne-ième `weekday` (0 dimanche … 6 samedi) d'un mois : 4e jeudi de novembre, etc. */
+function nthWeekday(year: number, month: number, weekday: number, rank: number): Date {
+  const first = new Date(year, month - 1, 1)
+  return new Date(year, month - 1, 1 + ((weekday - first.getDay() + 7) % 7) + (rank - 1) * 7)
+}
+
 function firstSaturday(year: number, month: number): Date {
   const d = new Date(year, month - 1, 1)
   d.setDate(1 + ((6 - d.getDay() + 7) % 7))
@@ -78,6 +107,12 @@ export function dateOf(fete: Fete, year: number, birthday?: string): Date | unde
     }
     case 'premier-samedi':
       return firstSaturday(year, r.mois)
+    case 'paques-occ': {
+      const e = westernEaster(year)
+      return new Date(year, e.getMonth(), e.getDate() + r.decalage)
+    }
+    case 'jour-du-mois':
+      return nthWeekday(year, r.mois, r.jour, r.rang)
     case 'anniversaire': {
       const m = birthday?.match(/^(\d{2})-(\d{2})$/)
       return m ? new Date(year, Number(m[1]) - 1, Number(m[2])) : undefined
@@ -158,6 +193,7 @@ export function validateCalendrier(file: CalendrierFile, packIds: Set<string>): 
     const r = f.date
     if (r.type === 'fixe' && (r.mois < 1 || r.mois > 12 || r.jour < 1 || r.jour > 31)) errs.push(`${f.id} : date invalide`)
     if (r.type === 'premier-samedi' && (r.mois < 1 || r.mois > 12)) errs.push(`${f.id} : mois invalide`)
+    if (r.type === 'jour-du-mois' && (r.mois < 1 || r.mois > 12 || r.jour < 0 || r.jour > 6 || r.rang < 1 || r.rang > 5)) errs.push(`${f.id} : règle jour-du-mois invalide`)
     for (const s of [f.ro, f.salut.ro]) if (/[şţŞŢ]/.test(s)) errs.push(`${f.id} : cédille au lieu de la virgule dans « ${s} »`)
   }
   return errs

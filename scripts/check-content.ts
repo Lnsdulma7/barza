@@ -81,6 +81,13 @@ if (calErrs.length) {
   process.exit(1)
 }
 console.log(`✓ calendrier des fêtes valide : ${calendrier.fetes.length} fête(s).`)
+const calendrierEn: CalendrierFile = JSON.parse(readFileSync(join(FETES, 'calendrier.en.json'), 'utf8'))
+const calEnErrs = validateCalendrier(calendrierEn, new Set(packs.map((p) => p.pack.id)))
+if (calEnErrs.length) {
+  for (const e of calEnErrs) console.error(`✗ [fêtes en] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ calendrier des fêtes anglais valide : ${calendrierEn.fetes.length} fête(s).`)
 
 // Skins de fête des objets (v0.37) : 3 par fête, objets connus et distincts, une icône chacun.
 import { validateSkins, type SkinDef } from '../src/engine/skins.ts'
@@ -93,6 +100,15 @@ if (skinErrs.length) {
   process.exit(1)
 }
 console.log(`✓ skins de fête valides : ${skinDefs.length} skin(s).`)
+const skinDefsEn: SkinDef[] = JSON.parse(readFileSync(join(FETES, 'skins.en.json'), 'utf8')).skins
+const skinEnErrs = validateSkins(skinDefsEn, calendrierEn.fetes.map((f) => f.id), OBJET_IDS)
+for (const d of skinDefsEn) if (!existsSync(`src/assets/skins/${d.fete}--${d.objet}.svg`)) skinEnErrs.push(`icône manquante : ${d.id}`)
+for (const f of calendrierEn.fetes) if (!existsSync(`src/assets/fetes/${f.icone}.svg`)) skinEnErrs.push(`icône de fête manquante : ${f.id}`)
+if (skinEnErrs.length) {
+  for (const e of skinEnErrs) console.error(`✗ [skins en] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ skins de fête anglais valides : ${skinDefsEn.length} skin(s).`)
 
 // Glossaire (v0.13) : chaque [[terme]] d'une leçon ou d'une fiche de temps existe.
 import { checkGlossary, GLOSSARY } from '../src/engine/glossary.ts'

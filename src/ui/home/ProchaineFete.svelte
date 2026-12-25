@@ -1,6 +1,7 @@
 <script lang="ts">
   // Accueil, tout en bas : aperçu de la prochaine fête (VALIDÉ par Léo le 2026-12-16). Compte à rebours doux,
   // pas d'XP. Depuis v0.63 : seulement la veille (bandeau) ; le calendrier complet est dans le Profil.
+  import { getTargetLang } from '../../engine/langs'
   import { t } from '../../i18n'
   import { FETES, feteItems } from '../../db/fetes-data'
   import { dansLabel, daysUntil, nextFete } from '../../engine/fetes'
@@ -18,7 +19,7 @@
   <a class="card" use:reveal href="#/accueil/fete/{next.key}">
     <img src={feteIcon(next.fete.icone)} alt="" width="64" height="64" />
     <span class="t">
-      <b lang="ro">{next.fete.ro}</b>
+      <b lang={getTargetLang()}>{next.fete.ro}</b>
       <i>{dansLabel(daysUntil(next.date, now))} · {dayMonth(next.date)}</i>
       <span class="s">« {next.fete.salut.ro} »{n ? ` · ${t('prochaineFete.mots', { n })}` : ''}</span>
     </span>

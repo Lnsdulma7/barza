@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.215.0 — 2026-12-25
+
+Fêtes du monde anglais : quand on apprend l'anglais, l'appli fête le Nouvel An, Burns Night, la Saint-Valentin, Pancake Day, la Saint-Patrick, Pâques, le 4 juillet, Halloween, Bonfire Night, Remembrance Day (sobre, sans musique ni confettis), Thanksgiving, Noël (carte de la troupe anglaise) et Boxing Day, avec leurs anniversaires. Chaque fête a son icône, ses couleurs, son vœu, son menu de fête (mots, grammaire, quiz) et 3 tenues de fête pour les objets (39 nouveaux dessins origami). Les fêtes roumaines ne s'affichent plus dans le monde anglais. Nouvelles règles de date : Pâques occidental, Pancake Day (Pâques moins 47 jours) et Thanksgiving (4e jeudi de novembre). 15 packs de mots et de culture, à relire par un natif.
+
 ## 0.214.0 — 2026-12-24
 
 Espagnol, socle (pas encore proposé dans les Réglages : aucun pack ni monde espagnol n'est branché). La monnaie du monde espagnol sera les doblones (choix de Léo). Barza a ses phrases en espagnol d'Espagne (salut, bulles, saisons), et les contrôles de contenu ont leurs lexiques espagnols.
