@@ -1,0 +1,3115 @@
+{
+  "$comment": "Conversations guidées anglaises (Lire & parler, visites A1-B1). Texte appris sous `text` (lu comme `ro`), comme les histoires. Une seule réponse juste par tour.",
+  "conversations": [
+    {
+      "id": "conv.olly.friend",
+      "ally": "olly",
+      "level": "A1",
+      "title": {
+        "fr": "Un nouvel ami",
+        "en": "A new friend"
+      },
+      "turns": [
+        {
+          "say": {
+            "text": "Hello! Is this seat free?",
+            "fr": "Bonjour ! Cette place est libre ?"
+          },
+          "choices": [
+            {
+              "text": "Yes, it is free. Please sit down!",
+              "quality": "juste"
+            },
+            {
+              "text": "Yes, is free. Please sit down!",
+              "quality": "presque",
+              "fix": "Yes, it is free. Please sit down!",
+              "note": {
+                "fr": "En anglais, la phrase a toujours un sujet : « it is free », pas « is free ».",
+                "en": "English sentences always need a subject: “it is free”, not “is free”."
+              }
+            },
+            {
+              "text": "Goodbye, see you tomorrow!",
+              "quality": "faux",
+              "fix": "Yes, it is free. Please sit down!",
+              "note": {
+                "fr": "« Goodbye » se dit en partant. Ici, Olly te demande si la place est libre.",
+                "en": "“Goodbye” is said when leaving. Here, Olly asks if the seat is free."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Nice to meet you. My name is Olly. What is your name?",
+            "fr": "Enchanté. Je m'appelle Olly. Comment tu t'appelles ?"
+          },
+          "choices": [
+            {
+              "text": "Nice to meet you. I am Léo.",
+              "quality": "juste"
+            },
+            {
+              "text": "Nice to meet you. I call Léo.",
+              "quality": "presque",
+              "fix": "Nice to meet you. I am Léo.",
+              "note": {
+                "fr": "Pour te présenter, dis « I am Léo » ou « My name is Léo ». « I call » ne marche pas.",
+                "en": "To introduce yourself, say “I am Léo” or “My name is Léo”. “I call” does not work."
+              }
+            },
+            {
+              "text": "I am fine, thanks.",
+              "quality": "faux",
+              "fix": "Nice to meet you. I am Léo.",
+              "note": {
+                "fr": "Olly demande ton prénom. « I am fine » répond à « How are you? ».",
+                "en": "Olly asks your name. “I am fine” answers “How are you?”."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Where are you from, Léo?",
+            "fr": "D'où viens-tu, Léo ?"
+          },
+          "choices": [
+            {
+              "text": "I am from France.",
+              "quality": "juste"
+            },
+            {
+              "text": "I am of France.",
+              "quality": "presque",
+              "fix": "I am from France.",
+              "note": {
+                "fr": "Pour dire d'où on vient : « I am from » + le pays.",
+                "en": "To say where you come from: “I am from” + the country."
+              }
+            },
+            {
+              "text": "I am twenty-five.",
+              "quality": "faux",
+              "fix": "I am from France.",
+              "note": {
+                "fr": "Olly demande d'où tu viens, pas ton âge.",
+                "en": "Olly asks where you are from, not your age."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Are you here on holiday?",
+            "fr": "Tu es ici en vacances ?"
+          },
+          "choices": [
+            {
+              "text": "Yes, I am on holiday.",
+              "quality": "juste"
+            },
+            {
+              "text": "Yes, I am in holidays.",
+              "quality": "presque",
+              "fix": "Yes, I am on holiday.",
+              "note": {
+                "fr": "On dit « on holiday » (au singulier), pas « in holidays ».",
+                "en": "We say “on holiday” (singular), not “in holidays”."
+              }
+            },
+            {
+              "text": "My coffee is cold.",
+              "quality": "faux",
+              "fix": "Yes, I am on holiday.",
+              "note": {
+                "fr": "Olly demande si tu es en vacances. Ta phrase parle de ton café.",
+                "en": "Olly asks if you are on holiday. Your sentence is about your coffee."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Do you have a family?",
+            "fr": "Tu as de la famille ?"
+          },
+          "choices": [
+            {
+              "text": "Yes, I have a brother and a sister.",
+              "quality": "juste"
+            },
+            {
+              "text": "Yes, I has a brother and a sister.",
+              "quality": "presque",
+              "fix": "Yes, I have a brother and a sister.",
+              "note": {
+                "fr": "Avec « I », on dit « have ». « Has » va avec he, she, it.",
+                "en": "With “I” we say “have”. “Has” goes with he, she, it."
+              }
+            },
+            {
+              "text": "The train is late.",
+              "quality": "faux",
+              "fix": "Yes, I have a brother and a sister.",
+              "note": {
+                "fr": "Olly parle de ta famille. « The train is late » veut dire « le train est en retard ».",
+                "en": "Olly is asking about your family. “The train is late” is about a train."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Do you speak English every day?",
+            "fr": "Tu parles anglais tous les jours ?"
+          },
+          "choices": [
+            {
+              "text": "No, only a little.",
+              "quality": "juste"
+            },
+            {
+              "text": "No, only little.",
+              "quality": "presque",
+              "fix": "No, only a little.",
+              "note": {
+                "fr": "« A little » = un peu. « Little » seul veut dire presque pas.",
+                "en": "“A little” means some. “Little” alone means almost none."
+              }
+            },
+            {
+              "text": "It is ten o'clock.",
+              "quality": "faux",
+              "fix": "No, only a little.",
+              "note": {
+                "fr": "Olly demande si tu parles anglais chaque jour. Ta réponse donne l'heure.",
+                "en": "Olly asks if you speak English every day. Your answer gives the time."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Your English is good!",
+            "fr": "Ton anglais est bon !"
+          },
+          "choices": [
+            {
+              "text": "Thank you! I want to learn.",
+              "quality": "juste"
+            },
+            {
+              "text": "Thank you! I want learn.",
+              "quality": "presque",
+              "fix": "Thank you! I want to learn.",
+              "note": {
+                "fr": "Après « want », on met « to » + verbe : « I want to learn ».",
+                "en": "After “want”, use “to” + verb: “I want to learn”."
+              }
+            },
+            {
+              "text": "I am from France.",
+              "quality": "faux",
+              "fix": "Thank you! I want to learn.",
+              "note": {
+                "fr": "Olly te fait un compliment : on dit merci.",
+                "en": "Olly gives you a compliment: say thank you."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Sorry, am I speaking too fast?",
+            "fr": "Pardon, je parle trop vite ?"
+          },
+          "choices": [
+            {
+              "text": "A little. Can you speak slowly, please?",
+              "quality": "juste"
+            },
+            {
+              "text": "A little. Can you speak slow, please?",
+              "quality": "presque",
+              "fix": "A little. Can you speak slowly, please?",
+              "note": {
+                "fr": "« Slowly » est l'adverbe : il dit comment on parle.",
+                "en": "“Slowly” is the adverb: it says how you speak."
+              }
+            },
+            {
+              "text": "No, I have a sister.",
+              "quality": "faux",
+              "fix": "A little. Can you speak slowly, please?",
+              "note": {
+                "fr": "Olly demande s'il parle trop vite. Ta phrase parle de ta sœur.",
+                "en": "Olly asks if he speaks too fast. Your sentence is about your sister."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Of course! Come to Nan Peggy's house tomorrow. She loves new friends.",
+            "fr": "Bien sûr ! Viens chez Nan Peggy demain. Elle adore les nouveaux amis."
+          },
+          "choices": [
+            {
+              "text": "Thank you! What time?",
+              "quality": "juste"
+            },
+            {
+              "text": "Thank you! What hour?",
+              "quality": "presque",
+              "fix": "Thank you! What time?",
+              "note": {
+                "fr": "Pour demander l'heure d'un rendez-vous : « What time? ».",
+                "en": "To ask the time of a meeting: “What time?”."
+              }
+            },
+            {
+              "text": "I do not like tea.",
+              "quality": "faux",
+              "fix": "Thank you! What time?",
+              "note": {
+                "fr": "Olly t'invite. Il faut répondre à l'invitation, par exemple en demandant l'heure.",
+                "en": "Olly invites you. Answer the invitation, for example by asking the time."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "At four o'clock. See you tomorrow, Léo!",
+            "fr": "À quatre heures. À demain, Léo !"
+          },
+          "choices": [
+            {
+              "text": "See you tomorrow, Olly! Goodbye!",
+              "quality": "juste"
+            },
+            {
+              "text": "See you tomorrow, Olly! Good bye you!",
+              "quality": "presque",
+              "fix": "See you tomorrow, Olly! Goodbye!",
+              "note": {
+                "fr": "On dit simplement « Goodbye », sans « you ».",
+                "en": "Just say “Goodbye”, without “you”."
+              }
+            },
+            {
+              "text": "Yes, I have a brother.",
+              "quality": "faux",
+              "fix": "See you tomorrow, Olly! Goodbye!",
+              "note": {
+                "fr": "Olly te dit au revoir : réponds-lui au revoir.",
+                "en": "Olly says goodbye: say goodbye back."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conv.peggy.lunch",
+      "ally": "peggy",
+      "level": "A1",
+      "title": {
+        "fr": "Déjeuner chez Nan Peggy",
+        "en": "Lunch at Nan Peggy's"
+      },
+      "turns": [
+        {
+          "say": {
+            "text": "Come in, dear! You must be Léo.",
+            "fr": "Entre, mon chéri ! Tu dois être Léo."
+          },
+          "choices": [
+            {
+              "text": "Hello, Nan Peggy! It is a pleasure to meet you.",
+              "quality": "juste"
+            },
+            {
+              "text": "Hello, Nan Peggy! I am pleasure to meet you.",
+              "quality": "presque",
+              "fix": "Hello, Nan Peggy! It is a pleasure to meet you.",
+              "note": {
+                "fr": "« Pleasure » est un nom : on dit « It is a pleasure to meet you ».",
+                "en": "“Pleasure” is a noun: we say “It is a pleasure to meet you”."
+              }
+            },
+            {
+              "text": "Goodbye, Nan Peggy!",
+              "quality": "faux",
+              "fix": "Hello, Nan Peggy! It is a pleasure to meet you.",
+              "note": {
+                "fr": "« Goodbye » se dit en partant, pas en arrivant.",
+                "en": "“Goodbye” is said when leaving, not when arriving."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Are you hungry?",
+            "fr": "Tu as faim ?"
+          },
+          "choices": [
+            {
+              "text": "Yes, I am hungry. It smells delicious!",
+              "quality": "juste"
+            },
+            {
+              "text": "Yes, I have hungry. It smells delicious!",
+              "quality": "presque",
+              "fix": "Yes, I am hungry. It smells delicious!",
+              "note": {
+                "fr": "En anglais, la faim se dit avec « to be » : « I am hungry ».",
+                "en": "In English, hunger uses “to be”: “I am hungry”."
+              }
+            },
+            {
+              "text": "My brother is tall.",
+              "quality": "faux",
+              "fix": "Yes, I am hungry. It smells delicious!",
+              "note": {
+                "fr": "Nan Peggy demande si tu as faim. Ta phrase parle de ton frère.",
+                "en": "Nan Peggy asks if you are hungry. Your sentence is about your brother."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Sit at the table. There is soup, chicken and bread. Do you want some soup?",
+            "fr": "Assieds-toi à table. Il y a de la soupe, du poulet et du pain. Tu veux de la soupe ?"
+          },
+          "choices": [
+            {
+              "text": "Yes, please. I like soup very much.",
+              "quality": "juste"
+            },
+            {
+              "text": "Yes, please. I like very much soup.",
+              "quality": "presque",
+              "fix": "Yes, please. I like soup very much.",
+              "note": {
+                "fr": "Le complément suit le verbe : « I like soup very much ».",
+                "en": "The object comes right after the verb: “I like soup very much”."
+              }
+            },
+            {
+              "text": "Yes, I live in London.",
+              "quality": "faux",
+              "fix": "Yes, please. I like soup very much.",
+              "note": {
+                "fr": "Nan Peggy te propose de la soupe. Réponds à la proposition.",
+                "en": "Nan Peggy offers you soup. Answer her offer."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Do you want milk in your tea?",
+            "fr": "Tu veux du lait dans ton thé ?"
+          },
+          "choices": [
+            {
+              "text": "Yes, please. Just a little.",
+              "quality": "juste"
+            },
+            {
+              "text": "Yes, please. Only few.",
+              "quality": "presque",
+              "fix": "Yes, please. Only a little.",
+              "note": {
+                "fr": "Le lait ne se compte pas : on dit « a little », pas « few ».",
+                "en": "Milk cannot be counted: say “a little”, not “few”."
+              }
+            },
+            {
+              "text": "Yes, it is a big kitchen.",
+              "quality": "faux",
+              "fix": "Yes, please. Just a little.",
+              "note": {
+                "fr": "Nan Peggy parle du lait dans ton thé. Ta phrase parle de la cuisine.",
+                "en": "Nan Peggy asks about milk in your tea. Your sentence is about the kitchen."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "How is the chicken?",
+            "fr": "Comment est le poulet ?"
+          },
+          "choices": [
+            {
+              "text": "It is very good. Thank you!",
+              "quality": "juste"
+            },
+            {
+              "text": "It is very good. Thanks you!",
+              "quality": "presque",
+              "fix": "It is very good. Thank you!",
+              "note": {
+                "fr": "On dit « Thank you » ou « Thanks », jamais « thanks you ».",
+                "en": "We say “Thank you” or “Thanks”, never “thanks you”."
+              }
+            },
+            {
+              "text": "I have a sister.",
+              "quality": "faux",
+              "fix": "It is very good. Thank you!",
+              "note": {
+                "fr": "Nan Peggy te demande ton avis sur le poulet.",
+                "en": "Nan Peggy asks what you think of the chicken."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Do you cook at home, Léo?",
+            "fr": "Tu cuisines chez toi, Léo ?"
+          },
+          "choices": [
+            {
+              "text": "Yes, I cook every Sunday.",
+              "quality": "juste"
+            },
+            {
+              "text": "Yes, I cook every Sundays.",
+              "quality": "presque",
+              "fix": "Yes, I cook every Sunday.",
+              "note": {
+                "fr": "Après « every », le nom reste au singulier : « every Sunday ».",
+                "en": "After “every”, the noun stays singular: “every Sunday”."
+              }
+            },
+            {
+              "text": "No, thank you, I am full.",
+              "quality": "faux",
+              "fix": "Yes, I cook every Sunday.",
+              "note": {
+                "fr": "Nan Peggy demande si tu cuisines. Ta réponse refuse un plat.",
+                "en": "Nan Peggy asks if you cook. Your answer refuses food."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "What do you like to cook?",
+            "fr": "Qu'est-ce que tu aimes cuisiner ?"
+          },
+          "choices": [
+            {
+              "text": "I like cooking pasta.",
+              "quality": "juste"
+            },
+            {
+              "text": "I like cooking a pasta.",
+              "quality": "presque",
+              "fix": "I like cooking pasta.",
+              "note": {
+                "fr": "Ici « pasta » ne prend pas d'article : « I like cooking pasta ».",
+                "en": "Here “pasta” takes no article: “I like cooking pasta”."
+              }
+            },
+            {
+              "text": "It is Friday.",
+              "quality": "faux",
+              "fix": "I like cooking pasta.",
+              "note": {
+                "fr": "Nan Peggy demande ce que tu aimes cuisiner, pas le jour.",
+                "en": "Nan Peggy asks what you like to cook, not the day."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Now, cake! Do you want a piece?",
+            "fr": "Maintenant, le gâteau ! Tu en veux une part ?"
+          },
+          "choices": [
+            {
+              "text": "Yes, please. It looks delicious!",
+              "quality": "juste"
+            },
+            {
+              "text": "Yes, please. It looks deliciously!",
+              "quality": "presque",
+              "fix": "Yes, please. It looks delicious!",
+              "note": {
+                "fr": "Après « look », on met un adjectif : « delicious », pas « deliciously ».",
+                "en": "After “look”, use an adjective: “delicious”, not “deliciously”."
+              }
+            },
+            {
+              "text": "I am from Paris.",
+              "quality": "faux",
+              "fix": "Yes, please. It looks delicious!",
+              "note": {
+                "fr": "Nan Peggy te propose du gâteau. Réponds à la proposition.",
+                "en": "Nan Peggy offers you cake. Answer her offer."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Do you want another piece?",
+            "fr": "Tu veux une autre part ?"
+          },
+          "choices": [
+            {
+              "text": "Yes, please. Just one more.",
+              "quality": "juste"
+            },
+            {
+              "text": "Yes, please. Just one other.",
+              "quality": "presque",
+              "fix": "Yes, please. Just one more.",
+              "note": {
+                "fr": "« One more » = encore une. « One other » = une différente.",
+                "en": "“One more” means an extra one. “One other” means a different one."
+              }
+            },
+            {
+              "text": "Goodbye.",
+              "quality": "faux",
+              "fix": "Yes, please. Just one more.",
+              "note": {
+                "fr": "Nan Peggy propose une deuxième part : réponds oui ou non.",
+                "en": "Nan Peggy offers a second piece: say yes or no."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Come again soon, dear.",
+            "fr": "Reviens bientôt, mon chéri."
+          },
+          "choices": [
+            {
+              "text": "Thank you for lunch, Nan Peggy!",
+              "quality": "juste"
+            },
+            {
+              "text": "Thank you to lunch, Nan Peggy!",
+              "quality": "presque",
+              "fix": "Thank you for lunch, Nan Peggy!",
+              "note": {
+                "fr": "On remercie quelqu'un « for » quelque chose : « thank you for lunch ».",
+                "en": "We thank someone “for” something: “thank you for lunch”."
+              }
+            },
+            {
+              "text": "I am hungry.",
+              "quality": "faux",
+              "fix": "Thank you for lunch, Nan Peggy!",
+              "note": {
+                "fr": "Nan Peggy te dit au revoir. Remercie-la pour le déjeuner.",
+                "en": "Nan Peggy says goodbye. Thank her for lunch."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conv.rosie.bakery",
+      "ally": "rosie",
+      "level": "A1",
+      "title": {
+        "fr": "À la boulangerie",
+        "en": "At the bakery"
+      },
+      "turns": [
+        {
+          "say": {
+            "text": "Good morning! Can I help you?",
+            "fr": "Bonjour ! Je peux vous aider ?"
+          },
+          "choices": [
+            {
+              "text": "Good morning! I want a sandwich and a coffee, please.",
+              "quality": "juste"
+            },
+            {
+              "text": "Good morning! I am want a sandwich and a coffee, please.",
+              "quality": "presque",
+              "fix": "Good morning! I want a sandwich and a coffee, please.",
+              "note": {
+                "fr": "« Want » est le verbe : on ne met pas « am » devant.",
+                "en": "“Want” is the verb: do not put “am” before it."
+              }
+            },
+            {
+              "text": "Good night!",
+              "quality": "faux",
+              "fix": "Good morning! I want a sandwich and a coffee, please.",
+              "note": {
+                "fr": "« Good night » se dit avant de dormir. Ici, Rosie te demande ce que tu veux.",
+                "en": "“Good night” is said before bed. Here, Rosie asks what you want."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Sure. What kind of sandwich? We have cheese, ham and egg.",
+            "fr": "Bien sûr. Quel sandwich ? Nous avons fromage, jambon et œuf."
+          },
+          "choices": [
+            {
+              "text": "Cheese and ham, please. I do not like egg.",
+              "quality": "juste"
+            },
+            {
+              "text": "Cheese and ham, please. I no like egg.",
+              "quality": "presque",
+              "fix": "Cheese and ham, please. I do not like egg.",
+              "note": {
+                "fr": "La négation se fait avec « do not » : « I do not like egg ».",
+                "en": "Make a negative with “do not”: “I do not like egg”."
+              }
+            },
+            {
+              "text": "I am a student.",
+              "quality": "faux",
+              "fix": "Cheese and ham, please. I do not like egg.",
+              "note": {
+                "fr": "Rosie demande quel sandwich tu veux. Ta phrase parle de ton métier.",
+                "en": "Rosie asks which sandwich you want. Your sentence is about your job."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Do you want your coffee hot or iced?",
+            "fr": "Tu veux ton café chaud ou glacé ?"
+          },
+          "choices": [
+            {
+              "text": "Hot, please. It is cold outside.",
+              "quality": "juste"
+            },
+            {
+              "text": "Hot, please. It makes cold outside.",
+              "quality": "presque",
+              "fix": "Hot, please. It is cold outside.",
+              "note": {
+                "fr": "Pour le temps qu'il fait, on dit « It is cold ». Pas « it makes ».",
+                "en": "For the weather, say “It is cold”, not “it makes”."
+              }
+            },
+            {
+              "text": "Yes, my brother is tall.",
+              "quality": "faux",
+              "fix": "Hot, please. It is cold outside.",
+              "note": {
+                "fr": "Rosie demande chaud ou glacé. Ta phrase parle de ton frère.",
+                "en": "Rosie asks hot or iced. Your sentence is about your brother."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Do you want sugar?",
+            "fr": "Tu veux du sucre ?"
+          },
+          "choices": [
+            {
+              "text": "No, thank you. I do not want sugar.",
+              "quality": "juste"
+            },
+            {
+              "text": "No, thank you. I do not wants sugar.",
+              "quality": "presque",
+              "fix": "No, thank you. I do not want sugar.",
+              "note": {
+                "fr": "Après « do not », le verbe reste à la forme de base : « want », sans « s ».",
+                "en": "After “do not”, the verb stays in its base form: “want”, without “s”."
+              }
+            },
+            {
+              "text": "It is five pounds.",
+              "quality": "faux",
+              "fix": "No, thank you. I do not want sugar.",
+              "note": {
+                "fr": "Rosie demande si tu veux du sucre. Ta phrase donne un prix.",
+                "en": "Rosie asks if you want sugar. Your sentence gives a price."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "That is six pounds fifty, please.",
+            "fr": "Ça fait six livres cinquante, s'il vous plaît."
+          },
+          "choices": [
+            {
+              "text": "Here you are. Keep the change!",
+              "quality": "juste"
+            },
+            {
+              "text": "Here you are. Keep the changes!",
+              "quality": "presque",
+              "fix": "Here you are. Keep the change!",
+              "note": {
+                "fr": "« Change » (la monnaie) ne prend pas de « s ».",
+                "en": "“Change” (coins) takes no “s”."
+              }
+            },
+            {
+              "text": "Hello, nice to meet you.",
+              "quality": "faux",
+              "fix": "Here you are. Keep the change!",
+              "note": {
+                "fr": "Rosie demande de payer. Donne l'argent.",
+                "en": "Rosie asks you to pay. Hand over the money."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Thank you! Do you want a bag?",
+            "fr": "Merci ! Tu veux un sac ?"
+          },
+          "choices": [
+            {
+              "text": "No, thank you. I have a bag.",
+              "quality": "juste"
+            },
+            {
+              "text": "No, thank you. I have bag.",
+              "quality": "presque",
+              "fix": "No, thank you. I have a bag.",
+              "note": {
+                "fr": "Un nom qui se compte, au singulier, a besoin de « a » : « a bag ».",
+                "en": "A singular countable noun needs “a”: “a bag”."
+              }
+            },
+            {
+              "text": "Yes, it is hot.",
+              "quality": "faux",
+              "fix": "No, thank you. I have a bag.",
+              "note": {
+                "fr": "Rosie propose un sac. Réponds oui ou non.",
+                "en": "Rosie offers a bag. Say yes or no."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Take a seat. I will bring your coffee.",
+            "fr": "Installe-toi. Je t'apporte ton café."
+          },
+          "choices": [
+            {
+              "text": "Thank you. Can I sit near the window?",
+              "quality": "juste"
+            },
+            {
+              "text": "Thank you. Can I sit near of the window?",
+              "quality": "presque",
+              "fix": "Thank you. Can I sit near the window?",
+              "note": {
+                "fr": "« Near » s'emploie sans « of » : « near the window ».",
+                "en": "“Near” is used without “of”: “near the window”."
+              }
+            },
+            {
+              "text": "It costs six pounds.",
+              "quality": "faux",
+              "fix": "Thank you. Can I sit near the window?",
+              "note": {
+                "fr": "Rosie t'invite à t'asseoir. Remercie-la ou demande une place.",
+                "en": "Rosie invites you to sit. Thank her or ask for a seat."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Of course. Is the coffee OK?",
+            "fr": "Bien sûr. Le café est bon ?"
+          },
+          "choices": [
+            {
+              "text": "Yes, it is very good. I like it very much.",
+              "quality": "juste"
+            },
+            {
+              "text": "Yes, it is very good. I like much it.",
+              "quality": "presque",
+              "fix": "Yes, it is very good. I like it very much.",
+              "note": {
+                "fr": "On dit « I like it very much » : « very much » se place à la fin.",
+                "en": "We say “I like it very much”: “very much” goes at the end."
+              }
+            },
+            {
+              "text": "No, I am from France.",
+              "quality": "faux",
+              "fix": "Yes, it is very good. I like it very much.",
+              "note": {
+                "fr": "Rosie demande si le café est bon. Donne ton avis.",
+                "en": "Rosie asks if the coffee is OK. Give your opinion."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "And how is the sandwich?",
+            "fr": "Et le sandwich ?"
+          },
+          "choices": [
+            {
+              "text": "It is delicious. I like this place.",
+              "quality": "juste"
+            },
+            {
+              "text": "It is delicious. I like this places.",
+              "quality": "presque",
+              "fix": "It is delicious. I like this place.",
+              "note": {
+                "fr": "« This » va avec un singulier : « this place ». Pour le pluriel : « these places ».",
+                "en": "“This” goes with a singular: “this place”. For plural: “these places”."
+              }
+            },
+            {
+              "text": "I am tired.",
+              "quality": "faux",
+              "fix": "It is delicious. I like this place.",
+              "note": {
+                "fr": "Rosie demande ton avis sur le sandwich.",
+                "en": "Rosie asks what you think of the sandwich."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Come back tomorrow. I have a new cake!",
+            "fr": "Reviens demain. J'ai un nouveau gâteau !"
+          },
+          "choices": [
+            {
+              "text": "Great! See you tomorrow, Rosie!",
+              "quality": "juste"
+            },
+            {
+              "text": "Great! See you the tomorrow, Rosie!",
+              "quality": "presque",
+              "fix": "Great! See you tomorrow, Rosie!",
+              "note": {
+                "fr": "On dit « tomorrow » sans « the ».",
+                "en": "Say “tomorrow” without “the”."
+              }
+            },
+            {
+              "text": "It is six pounds fifty.",
+              "quality": "faux",
+              "fix": "Great! See you tomorrow, Rosie!",
+              "note": {
+                "fr": "Rosie te dit à demain. Réponds-lui.",
+                "en": "Rosie says see you tomorrow. Answer her."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conv.dev.train",
+      "ally": "dev",
+      "level": "A2",
+      "title": {
+        "fr": "Le train pour Sherwood",
+        "en": "The train to Sherwood"
+      },
+      "turns": [
+        {
+          "say": {
+            "text": "Hurry up, Léo! The train leaves in five minutes.",
+            "fr": "Dépêche-toi, Léo ! Le train part dans cinq minutes."
+          },
+          "choices": [
+            {
+              "text": "Don't worry. We are not late.",
+              "quality": "juste"
+            },
+            {
+              "text": "Don't worry. We aren't in late.",
+              "quality": "presque",
+              "fix": "Don't worry. We are not late.",
+              "note": {
+                "fr": "« Late » est un adjectif : « we are late », sans « in ».",
+                "en": "“Late” is an adjective: “we are late”, without “in”."
+              }
+            },
+            {
+              "text": "Yesterday I visited the museum.",
+              "quality": "faux",
+              "fix": "Don't worry. We are not late.",
+              "note": {
+                "fr": "Dev te presse de monter dans le train. Ta phrase parle d'hier.",
+                "en": "Dev tells you to hurry. Your sentence is about yesterday."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Which platform is it?",
+            "fr": "C'est quel quai ?"
+          },
+          "choices": [
+            {
+              "text": "Platform four. I have bought the tickets.",
+              "quality": "juste"
+            },
+            {
+              "text": "Platform four. I have buyed the tickets.",
+              "quality": "presque",
+              "fix": "Platform four. I have bought the tickets.",
+              "note": {
+                "fr": "« Buy » est irrégulier : buy, bought, bought.",
+                "en": "“Buy” is irregular: buy, bought, bought."
+              }
+            },
+            {
+              "text": "My sister lives in Paris.",
+              "quality": "faux",
+              "fix": "Platform four. I have bought the tickets.",
+              "note": {
+                "fr": "Dev demande le quai. Donne le numéro.",
+                "en": "Dev asks for the platform. Give the number."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Great. Let's find seats.",
+            "fr": "Super. Cherchons des places."
+          },
+          "choices": [
+            {
+              "text": "Look, there are two seats by the window.",
+              "quality": "juste"
+            },
+            {
+              "text": "Look, there are two seat by the window.",
+              "quality": "presque",
+              "fix": "Look, there are two seats by the window.",
+              "note": {
+                "fr": "Après « two », le nom prend un « s » : « two seats ».",
+                "en": "After “two”, the noun takes an “s”: “two seats”."
+              }
+            },
+            {
+              "text": "I am sorry, I do not know.",
+              "quality": "faux",
+              "fix": "Look, there are two seats by the window.",
+              "note": {
+                "fr": "Dev propose de chercher des places. Montre-lui une place.",
+                "en": "Dev suggests finding seats. Point out a seat."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "How long is the journey to Sherwood?",
+            "fr": "Combien de temps dure le trajet jusqu'à Sherwood ?"
+          },
+          "choices": [
+            {
+              "text": "It takes about two hours, I think.",
+              "quality": "juste"
+            },
+            {
+              "text": "It makes about two hours, I think.",
+              "quality": "presque",
+              "fix": "It takes about two hours, I think.",
+              "note": {
+                "fr": "Pour la durée d'un trajet, on dit « it takes ».",
+                "en": "For the length of a trip, say “it takes”."
+              }
+            },
+            {
+              "text": "At eight o'clock in the morning.",
+              "quality": "faux",
+              "fix": "It takes about two hours, I think.",
+              "note": {
+                "fr": "Dev demande la durée, pas l'heure du départ.",
+                "en": "Dev asks how long it takes, not the departure time."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Look outside. Do you like the countryside?",
+            "fr": "Regarde dehors. Tu aimes la campagne ?"
+          },
+          "choices": [
+            {
+              "text": "Yes, it is beautiful. I love the green fields.",
+              "quality": "juste"
+            },
+            {
+              "text": "Yes, it is beautiful. I love the greens fields.",
+              "quality": "presque",
+              "fix": "Yes, it is beautiful. I love the green fields.",
+              "note": {
+                "fr": "En anglais, l'adjectif ne prend jamais de « s » : « green fields ».",
+                "en": "In English, adjectives never take an “s”: “green fields”."
+              }
+            },
+            {
+              "text": "No, we are not late.",
+              "quality": "faux",
+              "fix": "Yes, it is beautiful. I love the green fields.",
+              "note": {
+                "fr": "Dev te demande si tu aimes la campagne.",
+                "en": "Dev asks if you like the countryside."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Is your family in France?",
+            "fr": "Ta famille est en France ?"
+          },
+          "choices": [
+            {
+              "text": "Yes, my parents live in Lyon.",
+              "quality": "juste"
+            },
+            {
+              "text": "Yes, my parents lives in Lyon.",
+              "quality": "presque",
+              "fix": "Yes, my parents live in Lyon.",
+              "note": {
+                "fr": "« Parents » est pluriel : le verbe n'a pas de « s ».",
+                "en": "“Parents” is plural: the verb takes no “s”."
+              }
+            },
+            {
+              "text": "Yes, the train is fast.",
+              "quality": "faux",
+              "fix": "Yes, my parents live in Lyon.",
+              "note": {
+                "fr": "Dev parle de ta famille. Ta phrase parle du train.",
+                "en": "Dev asks about your family. Your sentence is about the train."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "My family has a house near Sherwood. We can eat dinner there tonight.",
+            "fr": "Ma famille a une maison près de Sherwood. On peut y dîner ce soir."
+          },
+          "choices": [
+            {
+              "text": "That sounds great. Do I need to bring anything?",
+              "quality": "juste"
+            },
+            {
+              "text": "That sounds great. Do I need bring anything?",
+              "quality": "presque",
+              "fix": "That sounds great. Do I need to bring anything?",
+              "note": {
+                "fr": "Après « need », on met « to » + verbe : « need to bring ».",
+                "en": "After “need”, use “to” + verb: “need to bring”."
+              }
+            },
+            {
+              "text": "Yes, I like soup.",
+              "quality": "faux",
+              "fix": "That sounds great. Do I need to bring anything?",
+              "note": {
+                "fr": "Dev t'invite à dîner. Remercie-le ou demande ce qu'il faut apporter.",
+                "en": "Dev invites you to dinner. Thank him or ask what to bring."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Just yourself. My mother loves to cook for guests.",
+            "fr": "Juste toi. Ma mère adore cuisiner pour les invités."
+          },
+          "choices": [
+            {
+              "text": "That is very kind. What does she cook?",
+              "quality": "juste"
+            },
+            {
+              "text": "That is very kind. What she cooks?",
+              "quality": "presque",
+              "fix": "That is very kind. What does she cook?",
+              "note": {
+                "fr": "Une question a besoin de « does » : « What does she cook? ».",
+                "en": "A question needs “does”: “What does she cook?”."
+              }
+            },
+            {
+              "text": "I am from France.",
+              "quality": "faux",
+              "fix": "That is very kind. What does she cook?",
+              "note": {
+                "fr": "Dev parle de sa mère. Pose-lui une question sur elle ou remercie-le.",
+                "en": "Dev talks about his mother. Ask about her or thank him."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Usually roast chicken. You will love it.",
+            "fr": "En général du poulet rôti. Tu vas adorer."
+          },
+          "choices": [
+            {
+              "text": "I am sure I will. I am looking forward to it.",
+              "quality": "juste"
+            },
+            {
+              "text": "I am sure I will. I am looking forward the dinner.",
+              "quality": "presque",
+              "fix": "I am sure I will. I am looking forward to the dinner.",
+              "note": {
+                "fr": "On dit « look forward to » : le « to » est obligatoire.",
+                "en": "We say “look forward to”: the “to” is required."
+              }
+            },
+            {
+              "text": "No, we are not late.",
+              "quality": "faux",
+              "fix": "I am sure I will. I am looking forward to it.",
+              "note": {
+                "fr": "Dev décrit le repas. Réagis à ce qu'il dit.",
+                "en": "Dev describes the meal. React to what he says."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Next stop is Sherwood!",
+            "fr": "Le prochain arrêt est Sherwood !"
+          },
+          "choices": [
+            {
+              "text": "Already? Let's get our bags.",
+              "quality": "juste"
+            },
+            {
+              "text": "Already? Let's to get our bags.",
+              "quality": "presque",
+              "fix": "Already? Let's get our bags.",
+              "note": {
+                "fr": "Après « let's », le verbe est sans « to ».",
+                "en": "After “let's”, the verb has no “to”."
+              }
+            },
+            {
+              "text": "Yesterday was Monday.",
+              "quality": "faux",
+              "fix": "Already? Let's get our bags.",
+              "note": {
+                "fr": "Dev annonce l'arrivée. Prépare-toi à descendre.",
+                "en": "Dev announces the arrival. Get ready to get off."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conv.hamish.lost",
+      "ally": "hamish",
+      "level": "A2",
+      "title": {
+        "fr": "Perdu en ville",
+        "en": "Lost in the city"
+      },
+      "turns": [
+        {
+          "say": {
+            "text": "Hello! You look worried. Are you OK?",
+            "fr": "Bonjour ! Tu as l'air inquiet. Ça va ?"
+          },
+          "choices": [
+            {
+              "text": "Excuse me, I am lost. Can you help me?",
+              "quality": "juste"
+            },
+            {
+              "text": "Excuse me, I lost. Can you help me?",
+              "quality": "presque",
+              "fix": "Excuse me, I am lost. Can you help me?",
+              "note": {
+                "fr": "« I am lost » = je suis perdu. « I lost » veut dire « j'ai perdu » (un objet).",
+                "en": "“I am lost” means you do not know where you are. “I lost” means you lost something."
+              }
+            },
+            {
+              "text": "Yes, I like football.",
+              "quality": "faux",
+              "fix": "Excuse me, I am lost. Can you help me?",
+              "note": {
+                "fr": "Hamish te demande si ça va. Explique que tu es perdu.",
+                "en": "Hamish asks if you are OK. Explain that you are lost."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Of course. Where do you want to go?",
+            "fr": "Bien sûr. Où veux-tu aller ?"
+          },
+          "choices": [
+            {
+              "text": "I want to go to the bus station.",
+              "quality": "juste"
+            },
+            {
+              "text": "I want to go at the bus station.",
+              "quality": "presque",
+              "fix": "I want to go to the bus station.",
+              "note": {
+                "fr": "Avec « go », la direction se dit avec « to ».",
+                "en": "With “go”, direction uses “to”."
+              }
+            },
+            {
+              "text": "I am from France.",
+              "quality": "faux",
+              "fix": "I want to go to the bus station.",
+              "note": {
+                "fr": "Hamish demande où tu veux aller.",
+                "en": "Hamish asks where you want to go."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Go straight and turn left at the market.",
+            "fr": "Va tout droit et tourne à gauche au marché."
+          },
+          "choices": [
+            {
+              "text": "Sorry, can you say that again, please?",
+              "quality": "juste"
+            },
+            {
+              "text": "Sorry, can you say me that again, please?",
+              "quality": "presque",
+              "fix": "Sorry, can you say that again, please?",
+              "note": {
+                "fr": "« Say » ne prend pas « me » directement : « say it to me » ou « say that again ».",
+                "en": "“Say” does not take “me” directly: “say it to me” or “say that again”."
+              }
+            },
+            {
+              "text": "Thank you, goodbye!",
+              "quality": "faux",
+              "fix": "Sorry, can you say that again, please?",
+              "note": {
+                "fr": "Tu n'as pas tout compris : demande de répéter.",
+                "en": "You did not catch it all: ask him to repeat."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Go straight, then turn left at the market.",
+            "fr": "Va tout droit, puis tourne à gauche au marché."
+          },
+          "choices": [
+            {
+              "text": "Is it far? I do not understand well.",
+              "quality": "juste"
+            },
+            {
+              "text": "Is it far? I do not understand good.",
+              "quality": "presque",
+              "fix": "Is it far? I do not understand well.",
+              "note": {
+                "fr": "« Well » est l'adverbe de « good ».",
+                "en": "“Well” is the adverb of “good”."
+              }
+            },
+            {
+              "text": "I have a map.",
+              "quality": "faux",
+              "fix": "Is it far? I do not understand well.",
+              "note": {
+                "fr": "Hamish t'explique le chemin. Dis que tu n'as pas compris ou demande la distance.",
+                "en": "Hamish explains the way. Say you did not understand or ask the distance."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "No, it is ten minutes on foot. I am going there too.",
+            "fr": "Non, c'est à dix minutes à pied. J'y vais aussi."
+          },
+          "choices": [
+            {
+              "text": "Thank you! Can I walk with you?",
+              "quality": "juste"
+            },
+            {
+              "text": "Thank you! Can I to walk with you?",
+              "quality": "presque",
+              "fix": "Thank you! Can I walk with you?",
+              "note": {
+                "fr": "Après « can », le verbe est sans « to ».",
+                "en": "After “can”, the verb has no “to”."
+              }
+            },
+            {
+              "text": "It is Tuesday today.",
+              "quality": "faux",
+              "fix": "Thank you! Can I walk with you?",
+              "note": {
+                "fr": "Hamish y va aussi. Propose de marcher avec lui.",
+                "en": "Hamish is going there too. Offer to walk with him."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Sure. Where are you from?",
+            "fr": "Bien sûr. D'où viens-tu ?"
+          },
+          "choices": [
+            {
+              "text": "I am from France. I am here for a week.",
+              "quality": "juste"
+            },
+            {
+              "text": "I am from France. I am here since a week.",
+              "quality": "presque",
+              "fix": "I am from France. I am here for a week.",
+              "note": {
+                "fr": "« For » + une durée ; « since » + un point de départ.",
+                "en": "“For” + a length of time; “since” + a starting point."
+              }
+            },
+            {
+              "text": "Go straight, please.",
+              "quality": "faux",
+              "fix": "I am from France. I am here for a week.",
+              "note": {
+                "fr": "Hamish demande d'où tu viens.",
+                "en": "Hamish asks where you are from."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "That is nice. We are at the park now.",
+            "fr": "C'est bien. Nous sommes au parc maintenant."
+          },
+          "choices": [
+            {
+              "text": "It is a beautiful park. Do you come here often?",
+              "quality": "juste"
+            },
+            {
+              "text": "It is a beautiful park. How many time do you come here?",
+              "quality": "presque",
+              "fix": "It is a beautiful park. How often do you come here?",
+              "note": {
+                "fr": "Pour la fréquence : « How often ».",
+                "en": "For frequency: “How often”."
+              }
+            },
+            {
+              "text": "I do not like pizza.",
+              "quality": "faux",
+              "fix": "It is a beautiful park. Do you come here often?",
+              "note": {
+                "fr": "Hamish te montre le parc. Fais un commentaire ou pose une question.",
+                "en": "Hamish shows you the park. Comment or ask a question."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Yes, every weekend with my dog.",
+            "fr": "Oui, tous les week-ends avec mon chien."
+          },
+          "choices": [
+            {
+              "text": "I like dogs. What is his name?",
+              "quality": "juste"
+            },
+            {
+              "text": "I like dogs. How is he called?",
+              "quality": "presque",
+              "fix": "I like dogs. What is his name?",
+              "note": {
+                "fr": "Pour demander un nom : « What is his name? ».",
+                "en": "To ask a name: “What is his name?”."
+              }
+            },
+            {
+              "text": "I am lost.",
+              "quality": "faux",
+              "fix": "I like dogs. What is his name?",
+              "note": {
+                "fr": "Hamish parle de son chien. Pose une question sur lui.",
+                "en": "Hamish talks about his dog. Ask about it."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Look, the bus station is that big building on the right.",
+            "fr": "Regarde, la gare routière est ce grand bâtiment à droite."
+          },
+          "choices": [
+            {
+              "text": "Great, I see it now! Thank you so much!",
+              "quality": "juste"
+            },
+            {
+              "text": "Great, I see him now! Thank you so much!",
+              "quality": "presque",
+              "fix": "Great, I see it now! Thank you so much!",
+              "note": {
+                "fr": "Un bâtiment est une chose : « it », pas « him ».",
+                "en": "A building is a thing: “it”, not “him”."
+              }
+            },
+            {
+              "text": "It is far from here.",
+              "quality": "faux",
+              "fix": "Great, I see it now! Thank you so much!",
+              "note": {
+                "fr": "Hamish te montre la gare routière. Remercie-le.",
+                "en": "Hamish points to the bus station. Thank him."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "You are welcome. Have a nice trip!",
+            "fr": "Je t'en prie. Bon voyage !"
+          },
+          "choices": [
+            {
+              "text": "Thank you, you are very kind. Goodbye!",
+              "quality": "juste"
+            },
+            {
+              "text": "Thank you, you are very kindly. Goodbye!",
+              "quality": "presque",
+              "fix": "Thank you, you are very kind. Goodbye!",
+              "note": {
+                "fr": "« Kind » est un adjectif : après « are », pas de « -ly ».",
+                "en": "“Kind” is an adjective: after “are”, no “-ly”."
+              }
+            },
+            {
+              "text": "Excuse me, where is the station?",
+              "quality": "faux",
+              "fix": "Thank you, you are very kind. Goodbye!",
+              "note": {
+                "fr": "Hamish te souhaite bon voyage. Dis au revoir.",
+                "en": "Hamish wishes you a good trip. Say goodbye."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conv.morwenna.weekend",
+      "ally": "morwenna",
+      "level": "A2",
+      "title": {
+        "fr": "Projets de week-end",
+        "en": "Weekend plans"
+      },
+      "turns": [
+        {
+          "say": {
+            "text": "Hi Léo! Are you free on Saturday? I want to go for a walk.",
+            "fr": "Salut Léo ! Tu es libre samedi ? J'aimerais aller me promener."
+          },
+          "choices": [
+            {
+              "text": "Yes, I am free. A walk sounds great!",
+              "quality": "juste"
+            },
+            {
+              "text": "Yes, I am free. A walk sound great!",
+              "quality": "presque",
+              "fix": "Yes, I am free. A walk sounds great!",
+              "note": {
+                "fr": "Un sujet au singulier (« a walk ») prend « -s » : « sounds ».",
+                "en": "A singular subject (“a walk”) takes “-s”: “sounds”."
+              }
+            },
+            {
+              "text": "No, I have a brother.",
+              "quality": "faux",
+              "fix": "Yes, I am free. A walk sounds great!",
+              "note": {
+                "fr": "Morwenna te propose une promenade. Accepte ou refuse.",
+                "en": "Morwenna suggests a walk. Accept or decline."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Where would you like to go?",
+            "fr": "Où aimerais-tu aller ?"
+          },
+          "choices": [
+            {
+              "text": "Maybe along the river. Is it far?",
+              "quality": "juste"
+            },
+            {
+              "text": "Maybe along to the river. Is it far?",
+              "quality": "presque",
+              "fix": "Maybe along the river. Is it far?",
+              "note": {
+                "fr": "« Along » s'emploie sans « to » : « along the river ».",
+                "en": "“Along” is used without “to”: “along the river”."
+              }
+            },
+            {
+              "text": "I am sorry, I am late.",
+              "quality": "faux",
+              "fix": "Maybe along the river. Is it far?",
+              "note": {
+                "fr": "Morwenna demande où aller. Propose un endroit.",
+                "en": "Morwenna asks where to go. Suggest a place."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "The forecast says it will be sunny in the morning.",
+            "fr": "La météo dit qu'il fera beau le matin."
+          },
+          "choices": [
+            {
+              "text": "Great! How will the weather be in the evening?",
+              "quality": "juste"
+            },
+            {
+              "text": "Great! How will be the weather in the evening?",
+              "quality": "presque",
+              "fix": "Great! How will the weather be in the evening?",
+              "note": {
+                "fr": "Dans une question, le sujet vient avant le verbe « be » : « will the weather be ».",
+                "en": "In a question, the subject comes before “be”: “will the weather be”."
+              }
+            },
+            {
+              "text": "I like pizza.",
+              "quality": "faux",
+              "fix": "Great! How will the weather be in the evening?",
+              "note": {
+                "fr": "Morwenna parle de la météo. Pose une question sur le soir.",
+                "en": "Morwenna talks about the weather. Ask about the evening."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "There will be rain in the evening.",
+            "fr": "Il y aura de la pluie le soir."
+          },
+          "choices": [
+            {
+              "text": "Then I will bring my umbrella and a coat.",
+              "quality": "juste"
+            },
+            {
+              "text": "Then I bring my umbrella and a coat.",
+              "quality": "presque",
+              "fix": "Then I will bring my umbrella and a coat.",
+              "note": {
+                "fr": "Pour une décision prise maintenant, on dit « I will ».",
+                "en": "For a decision made now, say “I will”."
+              }
+            },
+            {
+              "text": "Yes, I am free on Saturday.",
+              "quality": "faux",
+              "fix": "Then I will bring my umbrella and a coat.",
+              "note": {
+                "fr": "Morwenna annonce de la pluie. Dis ce que tu emporteras.",
+                "en": "Morwenna says it will rain. Say what you will bring."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Good idea. What time shall we meet?",
+            "fr": "Bonne idée. À quelle heure se retrouve-t-on ?"
+          },
+          "choices": [
+            {
+              "text": "Let's meet at nine o'clock.",
+              "quality": "juste"
+            },
+            {
+              "text": "Let's meet to nine o'clock.",
+              "quality": "presque",
+              "fix": "Let's meet at nine o'clock.",
+              "note": {
+                "fr": "Une heure se dit avec « at » : « at nine o'clock ».",
+                "en": "A time uses “at”: “at nine o'clock”."
+              }
+            },
+            {
+              "text": "It will rain tomorrow.",
+              "quality": "faux",
+              "fix": "Let's meet at nine o'clock.",
+              "note": {
+                "fr": "Morwenna demande l'heure du rendez-vous. Propose-en une.",
+                "en": "Morwenna asks the meeting time. Suggest one."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Nine is a bit early for me! How about ten?",
+            "fr": "Neuf heures, c'est un peu tôt pour moi ! Dix heures ?"
+          },
+          "choices": [
+            {
+              "text": "OK, ten is fine. I agree.",
+              "quality": "juste"
+            },
+            {
+              "text": "OK, ten is fine. I am agree.",
+              "quality": "presque",
+              "fix": "OK, ten is fine. I agree.",
+              "note": {
+                "fr": "« Agree » est un verbe : on dit « I agree », sans « am ».",
+                "en": "“Agree” is a verb: say “I agree”, without “am”."
+              }
+            },
+            {
+              "text": "No, I cannot swim.",
+              "quality": "faux",
+              "fix": "OK, ten is fine. I agree.",
+              "note": {
+                "fr": "Morwenna propose dix heures. Accepte ou refuse.",
+                "en": "Morwenna suggests ten o'clock. Accept or decline."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "I will wait for you at the station at ten o'clock.",
+            "fr": "Je t'attendrai à la gare à dix heures."
+          },
+          "choices": [
+            {
+              "text": "Perfect. I will be there on time.",
+              "quality": "juste"
+            },
+            {
+              "text": "Perfect. I will be there in time.",
+              "quality": "presque",
+              "fix": "Perfect. I will be there on time.",
+              "note": {
+                "fr": "« On time » = à l'heure. « In time » = à temps (avant que ce soit trop tard).",
+                "en": "“On time” means at the right hour. “In time” means early enough."
+              }
+            },
+            {
+              "text": "I am tired.",
+              "quality": "faux",
+              "fix": "Perfect. I will be there on time.",
+              "note": {
+                "fr": "Morwenna fixe le rendez-vous. Confirme.",
+                "en": "Morwenna sets the meeting. Confirm it."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "After the walk, come to my house for lunch. I will make pasta.",
+            "fr": "Après la promenade, viens déjeuner chez moi. Je ferai des pâtes."
+          },
+          "choices": [
+            {
+              "text": "Thank you! That is very kind of you.",
+              "quality": "juste"
+            },
+            {
+              "text": "Thank you! That is very kind from you.",
+              "quality": "presque",
+              "fix": "Thank you! That is very kind of you.",
+              "note": {
+                "fr": "On dit « kind of you » pour remercier une gentillesse.",
+                "en": "We say “kind of you” to thank someone's kindness."
+              }
+            },
+            {
+              "text": "No, it will be sunny.",
+              "quality": "faux",
+              "fix": "Thank you! That is very kind of you.",
+              "note": {
+                "fr": "Morwenna t'invite à déjeuner. Remercie-la.",
+                "en": "Morwenna invites you to lunch. Thank her."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "What are you doing on Sunday?",
+            "fr": "Qu'est-ce que tu fais dimanche ?"
+          },
+          "choices": [
+            {
+              "text": "I am going to visit Nan Peggy.",
+              "quality": "juste"
+            },
+            {
+              "text": "I will to visit Nan Peggy.",
+              "quality": "presque",
+              "fix": "I am going to visit Nan Peggy.",
+              "note": {
+                "fr": "Pour un projet : « be going to » + verbe.",
+                "en": "For a plan: “be going to” + verb."
+              }
+            },
+            {
+              "text": "I am free on Saturday.",
+              "quality": "faux",
+              "fix": "I am going to visit Nan Peggy.",
+              "note": {
+                "fr": "Morwenna demande ton programme de dimanche.",
+                "en": "Morwenna asks about your Sunday."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Give her my love! See you on Saturday.",
+            "fr": "Embrasse-la pour moi ! À samedi."
+          },
+          "choices": [
+            {
+              "text": "I will. See you on Saturday, Morwenna!",
+              "quality": "juste"
+            },
+            {
+              "text": "I will. See you in Saturday, Morwenna!",
+              "quality": "presque",
+              "fix": "I will. See you on Saturday, Morwenna!",
+              "note": {
+                "fr": "Avec un jour de la semaine : « on Saturday ».",
+                "en": "With a day of the week: “on Saturday”."
+              }
+            },
+            {
+              "text": "Yes, it will rain.",
+              "quality": "faux",
+              "fix": "I will. See you on Saturday, Morwenna!",
+              "note": {
+                "fr": "Morwenna te dit à samedi. Réponds-lui.",
+                "en": "Morwenna says see you Saturday. Answer her."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conv.rosie.doctor",
+      "ally": "rosie",
+      "level": "B1",
+      "title": {
+        "fr": "Un gros rhume",
+        "en": "A bad cold"
+      },
+      "turns": [
+        {
+          "say": {
+            "text": "Hello? Oh, Léo. Sorry, I feel terrible.",
+            "fr": "Allô ? Oh, Léo. Désolée, je me sens horriblement mal."
+          },
+          "choices": [
+            {
+              "text": "Oh no! What is the matter?",
+              "quality": "juste"
+            },
+            {
+              "text": "Oh no! What is the matter for you?",
+              "quality": "presque",
+              "fix": "Oh no! What is the matter?",
+              "note": {
+                "fr": "On dit « What is the matter? » (ou « with you »), pas « for you ».",
+                "en": "We say “What is the matter?” (or “with you”), not “for you”."
+              }
+            },
+            {
+              "text": "Great! I am happy to hear that.",
+              "quality": "faux",
+              "fix": "Oh no! What is the matter?",
+              "note": {
+                "fr": "Rosie dit qu'elle va mal. Montre ton inquiétude.",
+                "en": "Rosie says she feels terrible. Show concern."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "I have a terrible headache and a fever.",
+            "fr": "J'ai un terrible mal de tête et de la fièvre."
+          },
+          "choices": [
+            {
+              "text": "I am sorry to hear that. Have you called a doctor?",
+              "quality": "juste"
+            },
+            {
+              "text": "I am sorry to hear that. Do you have called a doctor?",
+              "quality": "presque",
+              "fix": "I am sorry to hear that. Have you called a doctor?",
+              "note": {
+                "fr": "Le present perfect se forme avec « have » + participe : « Have you called ».",
+                "en": "The present perfect is “have” + participle: “Have you called”."
+              }
+            },
+            {
+              "text": "That is great news!",
+              "quality": "faux",
+              "fix": "I am sorry to hear that. Have you called a doctor?",
+              "note": {
+                "fr": "Rosie est malade : ce ne sont pas de bonnes nouvelles.",
+                "en": "Rosie is ill: this is not good news."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Not yet. I am too weak to go to work, so I will call the clinic.",
+            "fr": "Pas encore. Je suis trop faible pour aller travailler, alors j'appelle la clinique."
+          },
+          "choices": [
+            {
+              "text": "Good idea. You should ask for an appointment today.",
+              "quality": "juste"
+            },
+            {
+              "text": "Good idea. You should asking for an appointment today.",
+              "quality": "presque",
+              "fix": "Good idea. You should ask for an appointment today.",
+              "note": {
+                "fr": "Après « should », le verbe reste à l'infinitif sans « to ».",
+                "en": "After “should”, the verb stays in its base form."
+              }
+            },
+            {
+              "text": "Yesterday I worked all day.",
+              "quality": "faux",
+              "fix": "Good idea. You should ask for an appointment today.",
+              "note": {
+                "fr": "Rosie va appeler la clinique. Donne ton avis.",
+                "en": "Rosie will call the clinic. Give your opinion."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "The doctor says it is only the flu, but I must stay in bed.",
+            "fr": "Le médecin dit que c'est juste la grippe, mais je dois rester au lit."
+          },
+          "choices": [
+            {
+              "text": "At least it is not serious. Do you need any medicine?",
+              "quality": "juste"
+            },
+            {
+              "text": "At least it is not serious. Do you needs any medicine?",
+              "quality": "presque",
+              "fix": "At least it is not serious. Do you need any medicine?",
+              "note": {
+                "fr": "Après « do you », le verbe reste à la forme de base : « need », sans « s ».",
+                "en": "After “do you”, the verb stays in its base form: “need”, without “s”."
+              }
+            },
+            {
+              "text": "I am happy you are going to work.",
+              "quality": "faux",
+              "fix": "At least it is not serious. Do you need any medicine?",
+              "note": {
+                "fr": "Rosie doit rester au lit : elle n'ira pas travailler.",
+                "en": "Rosie must stay in bed: she will not go to work."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "He wrote a prescription. I will go to the pharmacy on the corner.",
+            "fr": "Il a fait une ordonnance. J'irai à la pharmacie du coin."
+          },
+          "choices": [
+            {
+              "text": "Would you like me to go for you?",
+              "quality": "juste"
+            },
+            {
+              "text": "Do you like that I go for you?",
+              "quality": "presque",
+              "fix": "Would you like me to go for you?",
+              "note": {
+                "fr": "Pour proposer de l'aide : « Would you like me to + verbe ? ».",
+                "en": "To offer help: “Would you like me to + verb?”."
+              }
+            },
+            {
+              "text": "The weather is nice today.",
+              "quality": "faux",
+              "fix": "Would you like me to go for you?",
+              "note": {
+                "fr": "Rosie va à la pharmacie. Propose-lui ton aide.",
+                "en": "Rosie is going to the pharmacy. Offer your help."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "That is kind, but I can manage. Could you bring me some soup tomorrow?",
+            "fr": "C'est gentil, mais je me débrouille. Pourrais-tu m'apporter de la soupe demain ?"
+          },
+          "choices": [
+            {
+              "text": "Of course. I will bring it after work.",
+              "quality": "juste"
+            },
+            {
+              "text": "Of course. I will bring it after the work.",
+              "quality": "presque",
+              "fix": "Of course. I will bring it after work.",
+              "note": {
+                "fr": "On dit « after work » sans « the ».",
+                "en": "Say “after work” without “the”."
+              }
+            },
+            {
+              "text": "No, I do not know what he said.",
+              "quality": "faux",
+              "fix": "Of course. I will bring it after work.",
+              "note": {
+                "fr": "Rosie demande de la soupe. Accepte ou refuse.",
+                "en": "Rosie asks for soup. Accept or decline."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "The doctor says I must rest for a week. That is so long!",
+            "fr": "Le médecin dit que je dois me reposer une semaine. C'est si long !"
+          },
+          "choices": [
+            {
+              "text": "Yes, but it is better to rest than to get worse.",
+              "quality": "juste"
+            },
+            {
+              "text": "Yes, but it is better to rest that to get worse.",
+              "quality": "presque",
+              "fix": "Yes, but it is better to rest than to get worse.",
+              "note": {
+                "fr": "Pour comparer : « better … than ».",
+                "en": "To compare: “better … than”."
+              }
+            },
+            {
+              "text": "I am going to work tomorrow.",
+              "quality": "faux",
+              "fix": "Yes, but it is better to rest than to get worse.",
+              "note": {
+                "fr": "Rosie trouve la semaine de repos longue. Rassure-la.",
+                "en": "Rosie finds a week of rest long. Reassure her."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "You are right. I just hate staying at home.",
+            "fr": "Tu as raison. Je déteste rester chez moi."
+          },
+          "choices": [
+            {
+              "text": "I know. Why don't you read a book or watch a film?",
+              "quality": "juste"
+            },
+            {
+              "text": "I know. Why you do not read a book or watch a film?",
+              "quality": "presque",
+              "fix": "I know. Why don't you read a book or watch a film?",
+              "note": {
+                "fr": "Pour suggérer : « Why don't you + verbe ? ».",
+                "en": "To suggest: “Why don't you + verb?”."
+              }
+            },
+            {
+              "text": "I know. I have a headache too.",
+              "quality": "faux",
+              "fix": "I know. Why don't you read a book or watch a film?",
+              "note": {
+                "fr": "Rosie déteste rester chez elle. Propose une idée.",
+                "en": "Rosie hates staying home. Suggest something."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Good idea. I have a new series to watch. Will you call me again?",
+            "fr": "Bonne idée. J'ai une nouvelle série à regarder. Tu m'appelleras encore ?"
+          },
+          "choices": [
+            {
+              "text": "Yes, I will call you on Friday. Drink a lot of water!",
+              "quality": "juste"
+            },
+            {
+              "text": "Yes, I will call you on Friday. Drink many water!",
+              "quality": "presque",
+              "fix": "Yes, I will call you on Friday. Drink a lot of water!",
+              "note": {
+                "fr": "« Water » ne se compte pas : « a lot of water » ou « much water ».",
+                "en": "“Water” is uncountable: “a lot of water”."
+              }
+            },
+            {
+              "text": "No, the doctor is on the corner.",
+              "quality": "faux",
+              "fix": "Yes, I will call you on Friday. Drink a lot of water!",
+              "note": {
+                "fr": "Rosie demande si tu rappelleras. Réponds.",
+                "en": "Rosie asks if you will call again. Answer."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Thanks for calling, Léo. You are a good friend.",
+            "fr": "Merci d'avoir appelé, Léo. Tu es un bon ami."
+          },
+          "choices": [
+            {
+              "text": "It is nothing. Get well soon, Rosie!",
+              "quality": "juste"
+            },
+            {
+              "text": "It is nothing. Get good soon, Rosie!",
+              "quality": "presque",
+              "fix": "It is nothing. Get well soon, Rosie!",
+              "note": {
+                "fr": "L'expression est « Get well soon ».",
+                "en": "The set phrase is “Get well soon”."
+              }
+            },
+            {
+              "text": "Yes, I have a fever too.",
+              "quality": "faux",
+              "fix": "It is nothing. Get well soon, Rosie!",
+              "note": {
+                "fr": "Rosie te remercie. Souhaite-lui un bon rétablissement.",
+                "en": "Rosie thanks you. Wish her a quick recovery."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conv.dev.debate",
+      "ally": "dev",
+      "level": "B1",
+      "title": {
+        "fr": "Voitures ou bus ?",
+        "en": "Cars or buses?"
+      },
+      "turns": [
+        {
+          "say": {
+            "text": "Léo, in my opinion there are too many cars in the center of Sherwood. What do you think?",
+            "fr": "Léo, à mon avis il y a trop de voitures au centre de Sherwood. Qu'en penses-tu ?"
+          },
+          "choices": [
+            {
+              "text": "I see your point, but many people need their cars.",
+              "quality": "juste"
+            },
+            {
+              "text": "I see your point, but many peoples need their cars.",
+              "quality": "presque",
+              "fix": "I see your point, but many people need their cars.",
+              "note": {
+                "fr": "« People » est déjà un pluriel : pas de « s ».",
+                "en": "“People” is already plural: no “s”."
+              }
+            },
+            {
+              "text": "I think the café is closed.",
+              "quality": "faux",
+              "fix": "I see your point, but many people need their cars.",
+              "note": {
+                "fr": "Dev demande ton avis sur les voitures. Donne-le.",
+                "en": "Dev asks your opinion on cars. Give it."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "But the air is dirty and the streets are noisy.",
+            "fr": "Mais l'air est sale et les rues sont bruyantes."
+          },
+          "choices": [
+            {
+              "text": "That is true. But how will people get to work?",
+              "quality": "juste"
+            },
+            {
+              "text": "That is true. But how people will get to work?",
+              "quality": "presque",
+              "fix": "That is true. But how will people get to work?",
+              "note": {
+                "fr": "Dans une question, le mot interrogatif est suivi de « will » puis du sujet.",
+                "en": "In a question, the question word is followed by “will” then the subject."
+              }
+            },
+            {
+              "text": "I drink tea every day.",
+              "quality": "faux",
+              "fix": "That is true. But how will people get to work?",
+              "note": {
+                "fr": "Dev parle de pollution. Réponds à son argument.",
+                "en": "Dev mentions pollution. Respond to his argument."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "They can take the bus. It is cheaper than a car.",
+            "fr": "Ils peuvent prendre le bus. C'est moins cher qu'une voiture."
+          },
+          "choices": [
+            {
+              "text": "Maybe, but the buses are not frequent enough.",
+              "quality": "juste"
+            },
+            {
+              "text": "Maybe, but the buses are not enough frequent.",
+              "quality": "presque",
+              "fix": "Maybe, but the buses are not frequent enough.",
+              "note": {
+                "fr": "« Enough » se place après l'adjectif : « frequent enough ».",
+                "en": "“Enough” goes after the adjective: “frequent enough”."
+              }
+            },
+            {
+              "text": "I went to London last year.",
+              "quality": "faux",
+              "fix": "Maybe, but the buses are not frequent enough.",
+              "note": {
+                "fr": "Dev parle des bus. Donne ton avis sur eux.",
+                "en": "Dev talks about buses. Give your opinion about them."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Then the town should add more buses.",
+            "fr": "Alors la ville devrait ajouter des bus."
+          },
+          "choices": [
+            {
+              "text": "I agree. It would help if tickets were cheaper.",
+              "quality": "juste"
+            },
+            {
+              "text": "I agree. It would help if tickets would be cheaper.",
+              "quality": "presque",
+              "fix": "I agree. It would help if tickets were cheaper.",
+              "note": {
+                "fr": "Après « if », on utilise le prétérit : « if tickets were ».",
+                "en": "After “if”, use the past: “if tickets were”."
+              }
+            },
+            {
+              "text": "My brother is a doctor.",
+              "quality": "faux",
+              "fix": "I agree. It would help if tickets were cheaper.",
+              "note": {
+                "fr": "Dev propose d'ajouter des bus. Réagis.",
+                "en": "Dev suggests more buses. React."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Also, a lot of people do not have a car at all.",
+            "fr": "En plus, beaucoup de gens n'ont pas de voiture du tout."
+          },
+          "choices": [
+            {
+              "text": "That is a fair point. I did not think about that.",
+              "quality": "juste"
+            },
+            {
+              "text": "That is a fair point. I did not thought about that.",
+              "quality": "presque",
+              "fix": "That is a fair point. I did not think about that.",
+              "note": {
+                "fr": "Après « did not », le verbe est à la forme de base : « think ».",
+                "en": "After “did not”, use the base form: “think”."
+              }
+            },
+            {
+              "text": "Yes, I will have a coffee.",
+              "quality": "faux",
+              "fix": "That is a fair point. I did not think about that.",
+              "note": {
+                "fr": "Dev avance un argument. Reconnais-le ou réponds-y.",
+                "en": "Dev makes a point. Acknowledge or answer it."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "I prefer cycling. It is healthy and free.",
+            "fr": "Je préfère le vélo. C'est sain et gratuit."
+          },
+          "choices": [
+            {
+              "text": "I like cycling too, but it is difficult when it rains.",
+              "quality": "juste"
+            },
+            {
+              "text": "I like cycling too, but it is difficult when it will rain.",
+              "quality": "presque",
+              "fix": "I like cycling too, but it is difficult when it rains.",
+              "note": {
+                "fr": "Après « when », on utilise le présent, pas « will ».",
+                "en": "After “when”, use the present, not “will”."
+              }
+            },
+            {
+              "text": "Yes, I have two sisters.",
+              "quality": "faux",
+              "fix": "I like cycling too, but it is difficult when it rains.",
+              "note": {
+                "fr": "Dev préfère le vélo. Donne ton avis.",
+                "en": "Dev prefers cycling. Give your view."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "True. What is the biggest disadvantage of the bike?",
+            "fr": "Vrai. Quel est le plus gros inconvénient du vélo ?"
+          },
+          "choices": [
+            {
+              "text": "The weather. Also, it is not safe on busy roads.",
+              "quality": "juste"
+            },
+            {
+              "text": "The weather. Also, it is not safe in busy roads.",
+              "quality": "presque",
+              "fix": "The weather. Also, it is not safe on busy roads.",
+              "note": {
+                "fr": "On dit « on the road », « on busy roads ».",
+                "en": "We say “on the road”, “on busy roads”."
+              }
+            },
+            {
+              "text": "I have never been to Sherwood.",
+              "quality": "faux",
+              "fix": "The weather. Also, it is not safe on busy roads.",
+              "note": {
+                "fr": "Dev demande l'inconvénient du vélo. Donne-en un.",
+                "en": "Dev asks the disadvantage of the bike. Give one."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Fair enough. So what do you suggest?",
+            "fr": "D'accord. Alors que proposes-tu ?"
+          },
+          "choices": [
+            {
+              "text": "I suggest free buses on market days.",
+              "quality": "juste"
+            },
+            {
+              "text": "I suggest to have free buses on market days.",
+              "quality": "presque",
+              "fix": "I suggest having free buses on market days.",
+              "note": {
+                "fr": "Après « suggest », on met « -ing » : « I suggest having ».",
+                "en": "After “suggest”, use “-ing”: “I suggest having”."
+              }
+            },
+            {
+              "text": "I am very tired today.",
+              "quality": "faux",
+              "fix": "I suggest free buses on market days.",
+              "note": {
+                "fr": "Dev demande ta proposition. Fais-en une.",
+                "en": "Dev asks for your proposal. Make one."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Free buses? Who will pay for that?",
+            "fr": "Des bus gratuits ? Qui paiera ?"
+          },
+          "choices": [
+            {
+              "text": "The shops, perhaps. They will earn more if more customers come.",
+              "quality": "juste"
+            },
+            {
+              "text": "The shops, perhaps. They will earn more if more customers will come.",
+              "quality": "presque",
+              "fix": "The shops, perhaps. They will earn more if more customers come.",
+              "note": {
+                "fr": "Pas de « will » après « if » : on dit « if customers come ».",
+                "en": "No “will” after “if”: say “if customers come”."
+              }
+            },
+            {
+              "text": "No, I never go to the market.",
+              "quality": "faux",
+              "fix": "The shops, perhaps. They will earn more if more customers come.",
+              "note": {
+                "fr": "Dev demande qui paiera. Propose une réponse.",
+                "en": "Dev asks who will pay. Suggest an answer."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Interesting! I still prefer the bike, but I like your plan.",
+            "fr": "Intéressant ! Je préfère toujours le vélo, mais ton plan me plaît."
+          },
+          "choices": [
+            {
+              "text": "Thanks! It is a simple idea that helps everyone.",
+              "quality": "juste"
+            },
+            {
+              "text": "Thanks! It is a simple idea that help everyone.",
+              "quality": "presque",
+              "fix": "Thanks! It is a simple idea that helps everyone.",
+              "note": {
+                "fr": "« That » remplace « idea », un singulier : « helps ».",
+                "en": "“That” stands for “idea”, singular: “helps”."
+              }
+            },
+            {
+              "text": "Yes, I am hungry now.",
+              "quality": "faux",
+              "fix": "Thanks! It is a simple idea that helps everyone.",
+              "note": {
+                "fr": "Dev aime ton plan. Remercie-le.",
+                "en": "Dev likes your plan. Thank him."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conv.rosie.green",
+      "ally": "rosie",
+      "level": "B1",
+      "title": {
+        "fr": "Une ville plus verte",
+        "en": "A greener town"
+      },
+      "turns": [
+        {
+          "say": {
+            "text": "Léo, I read an article about plastic pollution. I am really worried.",
+            "fr": "Léo, j'ai lu un article sur la pollution plastique. Je suis vraiment inquiète."
+          },
+          "choices": [
+            {
+              "text": "I understand. What do you want to do about it?",
+              "quality": "juste"
+            },
+            {
+              "text": "I understand. What you want to do about it?",
+              "quality": "presque",
+              "fix": "I understand. What do you want to do about it?",
+              "note": {
+                "fr": "La question prend « do » : « What do you want to do ».",
+                "en": "The question needs “do”: “What do you want to do”."
+              }
+            },
+            {
+              "text": "I bought a new phone yesterday.",
+              "quality": "faux",
+              "fix": "I understand. What do you want to do about it?",
+              "note": {
+                "fr": "Rosie est inquiète. Demande-lui ce qu'elle veut faire.",
+                "en": "Rosie is worried. Ask what she wants to do."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "I want to talk to our neighbors. We throw away too much plastic.",
+            "fr": "Je veux parler à nos voisins. Nous jetons trop de plastique."
+          },
+          "choices": [
+            {
+              "text": "You are right. We should recycle more plastic.",
+              "quality": "juste"
+            },
+            {
+              "text": "You are right. We should recycle more plastics.",
+              "quality": "presque",
+              "fix": "You are right. We should recycle more plastic.",
+              "note": {
+                "fr": "Ici « plastic » est indénombrable : pas de « s ».",
+                "en": "Here “plastic” is uncountable: no “s”."
+              }
+            },
+            {
+              "text": "I think it is too expensive.",
+              "quality": "faux",
+              "fix": "You are right. We should recycle more plastic.",
+              "note": {
+                "fr": "Rosie veut jeter moins de plastique. Donne ton avis.",
+                "en": "Rosie wants to throw away less plastic. Give your view."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "I agree, but who will organize it?",
+            "fr": "Je suis d'accord, mais qui va organiser ça ?"
+          },
+          "choices": [
+            {
+              "text": "I can help. I could make a list of the neighbors.",
+              "quality": "juste"
+            },
+            {
+              "text": "I can help. I could make a list from the neighbors.",
+              "quality": "presque",
+              "fix": "I can help. I could make a list of the neighbors.",
+              "note": {
+                "fr": "On dit « a list of » quelque chose.",
+                "en": "We say “a list of” something."
+              }
+            },
+            {
+              "text": "I organized a party last year.",
+              "quality": "faux",
+              "fix": "I can help. I could make a list of the neighbors.",
+              "note": {
+                "fr": "Rosie demande qui va organiser. Propose ton aide.",
+                "en": "Rosie asks who will organize it. Offer help."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Great. I will buy three big boxes: one for glass, one for paper, one for plastic bottles.",
+            "fr": "Super. J'achèterai trois grandes boîtes : verre, papier et bouteilles en plastique."
+          },
+          "choices": [
+            {
+              "text": "Good idea. Where are you going to put them?",
+              "quality": "juste"
+            },
+            {
+              "text": "Good idea. Where are you going to put it?",
+              "quality": "presque",
+              "fix": "Good idea. Where are you going to put them?",
+              "note": {
+                "fr": "Plusieurs boîtes = « them », pas « it ».",
+                "en": "Several boxes = “them”, not “it”."
+              }
+            },
+            {
+              "text": "I do not eat glass.",
+              "quality": "faux",
+              "fix": "Good idea. Where are you going to put them?",
+              "note": {
+                "fr": "Rosie parle de ses boîtes. Demande où les mettre.",
+                "en": "Rosie talks about her boxes. Ask where to put them."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "In front of the building, near the door.",
+            "fr": "Devant l'immeuble, près de la porte."
+          },
+          "choices": [
+            {
+              "text": "People will see them every day, so they will use them.",
+              "quality": "juste"
+            },
+            {
+              "text": "People will see them every day, so they will used them.",
+              "quality": "presque",
+              "fix": "People will see them every day, so they will use them.",
+              "note": {
+                "fr": "Après « will », le verbe est à la forme de base : « use ».",
+                "en": "After “will”, use the base form: “use”."
+              }
+            },
+            {
+              "text": "I live in a flat.",
+              "quality": "faux",
+              "fix": "People will see them every day, so they will use them.",
+              "note": {
+                "fr": "Rosie dit où elle mettra les boîtes. Réagis.",
+                "en": "Rosie says where the boxes will go. React."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Some neighbors may not care. What if they do not use the boxes?",
+            "fr": "Certains voisins s'en moqueront peut-être. Et s'ils n'utilisent pas les boîtes ?"
+          },
+          "choices": [
+            {
+              "text": "We could put a sign on each box to explain.",
+              "quality": "juste"
+            },
+            {
+              "text": "We could put a sign on each box for explain.",
+              "quality": "presque",
+              "fix": "We could put a sign on each box to explain.",
+              "note": {
+                "fr": "Pour exprimer le but : « to + verbe », pas « for + verbe ».",
+                "en": "To express purpose: “to + verb”, not “for + verb”."
+              }
+            },
+            {
+              "text": "They are in front of the building.",
+              "quality": "faux",
+              "fix": "We could put a sign on each box to explain.",
+              "note": {
+                "fr": "Rosie craint que les voisins ne trient pas. Propose une idée.",
+                "en": "Rosie worries neighbors will not sort. Suggest an idea."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Good. Also, we use too much energy at home.",
+            "fr": "Bien. Aussi, nous utilisons trop d'énergie à la maison."
+          },
+          "choices": [
+            {
+              "text": "True. We could turn off the lights when we leave a room.",
+              "quality": "juste"
+            },
+            {
+              "text": "True. We could extinguish the lights when we leave a room.",
+              "quality": "presque",
+              "fix": "True. We could turn off the lights when we leave a room.",
+              "note": {
+                "fr": "On dit « turn off the lights » pour éteindre la lumière ; « extinguish » se dit d'un feu.",
+                "en": "We say “turn off the lights”; “extinguish” is used for fires."
+              }
+            },
+            {
+              "text": "True, I bought a lamp yesterday.",
+              "quality": "faux",
+              "fix": "True. We could turn off the lights when we leave a room.",
+              "note": {
+                "fr": "Rosie parle d'énergie. Propose un geste.",
+                "en": "Rosie talks about energy. Suggest an action."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "And the heating is always on.",
+            "fr": "Et le chauffage est toujours allumé."
+          },
+          "choices": [
+            {
+              "text": "We should not heat empty rooms. It is a waste of money.",
+              "quality": "juste"
+            },
+            {
+              "text": "We should not heat empty rooms. It is waste of money.",
+              "quality": "presque",
+              "fix": "We should not heat empty rooms. It is a waste of money.",
+              "note": {
+                "fr": "On dit « a waste of money », avec « a ».",
+                "en": "We say “a waste of money”, with “a”."
+              }
+            },
+            {
+              "text": "My room is very small.",
+              "quality": "faux",
+              "fix": "We should not heat empty rooms. It is a waste of money.",
+              "note": {
+                "fr": "Rosie parle du chauffage. Réagis.",
+                "en": "Rosie mentions the heating. React."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "After one month, the street is cleaner. I am so happy!",
+            "fr": "Après un mois, la rue est plus propre. Je suis si contente !"
+          },
+          "choices": [
+            {
+              "text": "Me too! It was a small idea, but it really helps.",
+              "quality": "juste"
+            },
+            {
+              "text": "Me too! It was a small idea, but it helps really.",
+              "quality": "presque",
+              "fix": "Me too! It was a small idea, but it really helps.",
+              "note": {
+                "fr": "L'adverbe se place avant le verbe : « really helps ».",
+                "en": "The adverb goes before the verb: “really helps”."
+              }
+            },
+            {
+              "text": "Yes, I am going to the shop.",
+              "quality": "faux",
+              "fix": "Me too! It was a small idea, but it really helps.",
+              "note": {
+                "fr": "Rosie est contente. Partage sa joie.",
+                "en": "Rosie is happy. Share her joy."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Thank you for your help, Léo.",
+            "fr": "Merci pour ton aide, Léo."
+          },
+          "choices": [
+            {
+              "text": "You are welcome. We can protect nature together.",
+              "quality": "juste"
+            },
+            {
+              "text": "You are welcome. We can protect the nature together.",
+              "quality": "presque",
+              "fix": "You are welcome. We can protect nature together.",
+              "note": {
+                "fr": "« Nature » en général s'emploie sans « the ».",
+                "en": "“Nature” in general takes no “the”."
+              }
+            },
+            {
+              "text": "No, I did not see it.",
+              "quality": "faux",
+              "fix": "You are welcome. We can protect nature together.",
+              "note": {
+                "fr": "Rosie te remercie. Réponds poliment.",
+                "en": "Rosie thanks you. Reply politely."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conv.hamish.woods",
+      "ally": "hamish",
+      "level": "B1",
+      "title": {
+        "fr": "La nuit dans les bois",
+        "en": "The night in the woods"
+      },
+      "turns": [
+        {
+          "say": {
+            "text": "Léo, I must tell you about last summer. I went for a walk in Sherwood Forest.",
+            "fr": "Léo, je dois te raconter l'été dernier. Je suis allé me promener dans la forêt de Sherwood."
+          },
+          "choices": [
+            {
+              "text": "Really? What happened?",
+              "quality": "juste"
+            },
+            {
+              "text": "Really? What was happened?",
+              "quality": "presque",
+              "fix": "Really? What happened?",
+              "note": {
+                "fr": "« Happen » ne se met pas au passif : « What happened? ».",
+                "en": "“Happen” is not used in the passive: “What happened?”."
+              }
+            },
+            {
+              "text": "I will go there next summer.",
+              "quality": "faux",
+              "fix": "Really? What happened?",
+              "note": {
+                "fr": "Hamish commence une histoire passée. Demande la suite.",
+                "en": "Hamish starts a story. Ask what happened."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "I did not realize how late it was. The sun was already low.",
+            "fr": "Je n'ai pas vu l'heure passer. Le soleil était déjà bas."
+          },
+          "choices": [
+            {
+              "text": "That sounds dangerous. Did you have a map?",
+              "quality": "juste"
+            },
+            {
+              "text": "That sounds dangerous. Did you had a map?",
+              "quality": "presque",
+              "fix": "That sounds dangerous. Did you have a map?",
+              "note": {
+                "fr": "Avec « have » (posséder), la question prend « did » : « Did you have ».",
+                "en": "With “have” (own), the question needs “did”: “Did you have”."
+              }
+            },
+            {
+              "text": "Yes, it is a sunny day.",
+              "quality": "faux",
+              "fix": "That sounds dangerous. Did you have a map?",
+              "note": {
+                "fr": "Hamish raconte qu'il était tard. Pose une question.",
+                "en": "Hamish says it was late. Ask a question."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "No map, and my phone was dead. Suddenly the path disappeared.",
+            "fr": "Pas de carte, et mon téléphone était déchargé. Soudain, le sentier a disparu."
+          },
+          "choices": [
+            {
+              "text": "Oh no! What did you do?",
+              "quality": "juste"
+            },
+            {
+              "text": "Oh no! What you did?",
+              "quality": "presque",
+              "fix": "Oh no! What did you do?",
+              "note": {
+                "fr": "Dans une question, on met « did » avant le sujet : « What did you do? ».",
+                "en": "In a question, put “did” before the subject: “What did you do?”."
+              }
+            },
+            {
+              "text": "I love walking.",
+              "quality": "faux",
+              "fix": "Oh no! What did you do?",
+              "note": {
+                "fr": "Hamish est perdu. Demande ce qu'il a fait.",
+                "en": "Hamish is lost. Ask what he did."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "I walked in circles for an hour. I was tired and a bit afraid.",
+            "fr": "J'ai tourné en rond pendant une heure. J'étais fatigué et un peu effrayé."
+          },
+          "choices": [
+            {
+              "text": "I understand. I would be afraid too.",
+              "quality": "juste"
+            },
+            {
+              "text": "I understand. I will be afraid too.",
+              "quality": "presque",
+              "fix": "I understand. I would be afraid too.",
+              "note": {
+                "fr": "Pour imaginer une situation, on utilise « would ».",
+                "en": "To imagine a situation, use “would”."
+              }
+            },
+            {
+              "text": "I walk in circles every day.",
+              "quality": "faux",
+              "fix": "I understand. I would be afraid too.",
+              "note": {
+                "fr": "Hamish a eu peur. Montre ta compréhension.",
+                "en": "Hamish was afraid. Show understanding."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Then I shouted, \"Hello! Is anybody there?\"",
+            "fr": "Alors j'ai crié : « Bonjour ! Il y a quelqu'un ? »"
+          },
+          "choices": [
+            {
+              "text": "Did anybody answer?",
+              "quality": "juste"
+            },
+            {
+              "text": "Did anybody answered?",
+              "quality": "presque",
+              "fix": "Did anybody answer?",
+              "note": {
+                "fr": "Après « did », le verbe est à la forme de base : « answer ».",
+                "en": "After “did”, use the base form: “answer”."
+              }
+            },
+            {
+              "text": "I am in the forest.",
+              "quality": "faux",
+              "fix": "Did anybody answer?",
+              "note": {
+                "fr": "Hamish a crié. Demande si quelqu'un a répondu.",
+                "en": "Hamish shouted. Ask if anybody answered."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "At last I saw a small light between the trees. It was an old wooden cabin.",
+            "fr": "Enfin, j'ai vu une petite lumière entre les arbres. C'était une vieille cabane en bois."
+          },
+          "choices": [
+            {
+              "text": "What a relief! Did you walk toward the light?",
+              "quality": "juste"
+            },
+            {
+              "text": "What a relief! Did you walk in direction of the light?",
+              "quality": "presque",
+              "fix": "What a relief! Did you walk in the direction of the light?",
+              "note": {
+                "fr": "On dit « in the direction of » (avec « the ») ou simplement « toward ».",
+                "en": "We say “in the direction of” (with “the”) or simply “toward”."
+              }
+            },
+            {
+              "text": "I live in a cabin too.",
+              "quality": "faux",
+              "fix": "What a relief! Did you walk toward the light?",
+              "note": {
+                "fr": "Hamish a vu une lumière. Réagis.",
+                "en": "Hamish saw a light. React."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Yes. A kind farmer lived there. He gave me soup and a bed.",
+            "fr": "Oui. Un fermier gentil y vivait. Il m'a donné de la soupe et un lit."
+          },
+          "choices": [
+            {
+              "text": "He was very generous. Did you thank him?",
+              "quality": "juste"
+            },
+            {
+              "text": "He was very generous. Did you say him thank you?",
+              "quality": "presque",
+              "fix": "He was very generous. Did you thank him?",
+              "note": {
+                "fr": "On dit « thank him » ou « say thank you to him ».",
+                "en": "We say “thank him” or “say thank you to him”."
+              }
+            },
+            {
+              "text": "I am going to the forest tomorrow.",
+              "quality": "faux",
+              "fix": "He was very generous. Did you thank him?",
+              "note": {
+                "fr": "Le fermier a aidé Hamish. Réagis.",
+                "en": "The farmer helped Hamish. React."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "Of course. In the morning he showed me the way home.",
+            "fr": "Bien sûr. Le matin, il m'a montré le chemin du retour."
+          },
+          "choices": [
+            {
+              "text": "You were lucky. It could have been much worse.",
+              "quality": "juste"
+            },
+            {
+              "text": "You were lucky. It could been much worse.",
+              "quality": "presque",
+              "fix": "You were lucky. It could have been much worse.",
+              "note": {
+                "fr": "Pour le passé : « could have been ».",
+                "en": "For the past: “could have been”."
+              }
+            },
+            {
+              "text": "I live in a big city.",
+              "quality": "faux",
+              "fix": "You were lucky. It could have been much worse.",
+              "note": {
+                "fr": "Hamish est rentré. Fais un commentaire.",
+                "en": "Hamish got home. Make a comment."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "I learned a lesson. Now I always check the time.",
+            "fr": "J'ai appris une leçon. Maintenant, je vérifie toujours l'heure."
+          },
+          "choices": [
+            {
+              "text": "That is a good habit. I always take a map when I go for a hike.",
+              "quality": "juste"
+            },
+            {
+              "text": "That is a good habit. I always take a map when I go for hike.",
+              "quality": "presque",
+              "fix": "That is a good habit. I always take a map when I go for a hike.",
+              "note": {
+                "fr": "« Hike » se compte : « a hike ».",
+                "en": "“Hike” is countable: “a hike”."
+              }
+            },
+            {
+              "text": "I did not take a map yesterday.",
+              "quality": "faux",
+              "fix": "That is a good habit. I always take a map when I go for a hike.",
+              "note": {
+                "fr": "Hamish a appris une leçon. Parle de tes habitudes.",
+                "en": "Hamish learned a lesson. Talk about your habits."
+              }
+            }
+          ]
+        },
+        {
+          "say": {
+            "text": "It was a real adventure. I will never forget that night.",
+            "fr": "C'était une vraie aventure. Je n'oublierai jamais cette nuit."
+          },
+          "choices": [
+            {
+              "text": "I believe you. It is a great story, Hamish!",
+              "quality": "juste"
+            },
+            {
+              "text": "I believe you. It is a great history, Hamish!",
+              "quality": "presque",
+              "fix": "I believe you. It is a great story, Hamish!",
+              "note": {
+                "fr": "« History » = l'Histoire. Un récit se dit « story ».",
+                "en": "“History” means the past of nations. A tale is a “story”."
+              }
+            },
+            {
+              "text": "Yes, I forgot my map.",
+              "quality": "faux",
+              "fix": "I believe you. It is a great story, Hamish!",
+              "note": {
+                "fr": "Hamish conclut son récit. Dis ce que tu en penses.",
+                "en": "Hamish ends his tale. Say what you think."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
