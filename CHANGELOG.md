@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.220.0 — 2026-12-25
+
+Contenu anglais, lot 2 : les 423 explications de corrections (426 exercices, anglais et roumain) ont une version `en`, affichée quand l'interface est en anglais. Restent : textes des leçons, réponses du test de niveau, gloses.
+
 ## 0.218.0 — 2026-12-25
 
 Premier lot de contenu anglais pour l'interface en anglais : les 64 titres de leçons (54 anglais, 10 roumains) et les 252 consignes d'exercices ont une version `en`. Quand l'interface est dans la langue apprise (anglais appris en anglais), la traduction française sous la phrase à compléter disparaît. Restent à traduire : textes des leçons, explications des corrections, réponses du test de niveau, gloses.
