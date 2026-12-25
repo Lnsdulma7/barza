@@ -12,3 +12,9 @@ export const PLUS_OUVERT: boolean = false
 export const PLUS_PARCOURS_APERCU: boolean = true
 /** Le parcours est atteignable : vente ouverte, ou aperçu. */
 export const PLUS_PARCOURS_ACCESSIBLE: boolean = PLUS_OUVERT || PLUS_PARCOURS_APERCU
+
+// Page Social (maquettes validées par Léo, 2026-12-25). Les comptes et le serveur viennent avec la version 1.1 : ce drapeau,
+// faux, garde fermé tout ce qui demanderait de vrais joueurs.
+export const SOCIAL_OUVERT: boolean = false
+// En attendant, la page se parcourt avec des joueurs d'exemple, signalés « Aperçu » : aucun envoi, rien dans la sauvegarde.
+export const SOCIAL_APERCU: boolean = true

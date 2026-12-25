@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.256.0 — 2026-12-25
+
+Page Social (maquettes validées) : nouvel onglet « Social » (trophée) dans la barre, qui passe à 6 onglets ; « Lire & parler » s’y appelle « Parler ».
+
+- Amis : « Le nid » (cigognes au foulard de chacun, mots d’encouragement, défi à deux, invitation par code)
+- Ligue : 6 rangs, groupes de 20, XP de la semaine, zones de promotion et de descente, animations (places gagnées ou perdues, montée, descente)
+- Aperçu seulement : joueurs d’exemple, aucun compte ni envoi ; rien n’est ajouté à la sauvegarde (les comptes viendront avec la 1.1)
+
 ## 0.255.0 — 2026-12-25
 
 Monde espagnol (toujours caché dans les Réglages) : coffres (azulejos, damasquiné, verbena), boîte de pimentón qui remplace le piment, médailles des 8 boss d'Apprendre (cadrage figé) et duel du jour contre ces 8 boss.

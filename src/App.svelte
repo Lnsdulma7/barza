@@ -19,6 +19,7 @@
   import Journal from './ui/journal/Journal.svelte'
   import JournalTexte from './ui/journal/JournalTexte.svelte'
   import Profil from './ui/screens/Profil.svelte'
+  import Social from './ui/social/Social.svelte'
   import Reviser from './ui/screens/Reviser.svelte'
   import Session from './ui/screens/Session.svelte'
   import Quiz from './ui/screens/Quiz.svelte'
@@ -101,6 +102,7 @@
       (route.tab === 'accueil' && /^(jeu|jour|marche|duel|examen|film)(\/|$)/.test(route.sub)) ||
       (route.tab === 'accueil' && /^plus\/(rappel|compare|choisir|bienvenue)$/.test(route.sub) && PLUS_PARCOURS_ACCESSIBLE) ||
       (route.tab === 'profil' && route.sub.startsWith('coffre/')) ||
+      (route.tab === 'social' && /^(montee|descente)$/.test(route.sub)) ||
       (route.tab === 'lire' && (ORAL_OUVERT ? /^(histoire|repeter|conversation|journal)\// : /^(histoire|conversation|journal)\//).test(route.sub)) ||
       (route.tab === 'apprendre' &&
         (route.sub.startsWith('grammaire/exercices/') || route.sub.startsWith('grammaire/rappel/') || /^grammaire\/boss\/[^/]+\/combat/.test(route.sub) || /^conjugaisons\/(session|boss)/.test(route.sub))),
@@ -285,6 +287,8 @@
     {:else}
       <LireParler />
     {/if}
+  {:else if route.tab === 'social'}
+    {#key route.sub}<Social sub={route.sub} />{/key}
   {:else if route.sub === 'stats'}
     <Stats />
   {:else if route.sub === 'calendrier'}

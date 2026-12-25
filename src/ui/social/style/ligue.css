@@ -1,0 +1,50 @@
+/* Classement, rangs et première entrée dans la ligue. */
+.social .fond { position: absolute; inset: 0 0 auto; height: 392px; background: linear-gradient(color-mix(in srgb, var(--r) 42%, var(--bg)), color-mix(in srgb, var(--r) 16%, var(--bg)) 58%, var(--bg)); }
+:root[data-theme="ivoire"] .social .fond { background: linear-gradient(var(--r), color-mix(in srgb, var(--r) 45%, var(--bg)) 58%, var(--bg)); }
+.social .ligue { position: relative; flex: 1; display: flex; flex-direction: column; }
+.social .embleme { display: block; line-height: 0; }
+.social .emb { display: block; overflow: visible; max-width: 100%; }
+.social .rangs { display: flex; align-items: center; justify-content: center; margin-top: 10px; }
+.social .rangs .pale { opacity: .5; }
+.social .titre-ligue { text-align: center; margin-bottom: 12px; }
+.social .titre-ligue h2 { font-size: 28px; font-weight: 800; }
+.social .titre-ligue p { font-weight: 600; font-size: 16px; }
+.social .liste .bande { display: block; }
+.social .liste .bande:first-child .zone { border-radius: 17px 17px 0 0; }
+.social .zone { display: flex; align-items: center; justify-content: center; gap: 7px; font-size: 14px; font-weight: 700; min-height: 40px; padding: 6px 10px; }
+.social .zone.montee { background: var(--juste-bg); color: var(--juste-tx); }
+.social .zone.descente { background: var(--faux-bg); color: var(--faux-tx); }
+.social .liste .cl { min-height: 56px; padding: 6px 14px; position: relative; background: var(--surface); }
+.social .liste .cl.moi { background: #43362a; }
+:root[data-theme="ivoire"] .social .liste .cl.moi { background: #f3e6cc; }
+.social .liste .cl:last-child { border-radius: 0 0 17px 17px; }
+.social .liste .li + .li.moi { border-top-color: transparent; }
+.social .no { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: 15px; color: var(--text-2); flex: none; }
+.social .no.m1 { background: #f3c84c; color: #5a3b00; }
+.social .no.m2 { background: #ccd4dd; color: #38404c; }
+.social .no.m3 { background: #e0a06a; color: #4d2608; }
+.social .xp { font-weight: 700; font-size: 16px; white-space: nowrap; }
+.social .cl .tt { width: 40px; height: 40px; }
+.social .semaine { padding: 16px; margin-top: 14px; }
+.social .total { display: flex; justify-content: space-between; font-size: 16px; }
+.social .batons { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; align-items: end; margin-top: 12px; text-align: center; }
+.social .batons i { display: block; border-radius: 7px; background: #e0a33f; margin: 2px 0 6px; }
+.social .batons i.vide { background: var(--surface-2); }
+.social .batons .auj i { background: #a06a10; }
+.social .batons small { font-size: 13px; color: var(--text-2); font-weight: 600; }
+.social .batons span { display: block; font-size: 14px; font-weight: 600; color: var(--text-2); }
+.social .batons .auj span { color: var(--text); font-weight: 800; }
+.social .colle { position: sticky; bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom)); display: flex; align-items: center; gap: 12px; padding: 10px 16px; background: var(--surface); border-top: 1px solid var(--line); z-index: 8; margin-top: auto; }
+.social .colle b { display: block; font-size: 20px; font-weight: 800; line-height: 1.2; transform-origin: 0 50%; }
+.social .colle small { display: block; font-size: 14px; line-height: 1.35; color: var(--text-2); transform-origin: 0 50%; }
+.social .colle .btn { padding: 0 24px; white-space: nowrap; }
+.social .echelle { display: flex; flex-direction: column; gap: 8px; margin-top: 16px; }
+.social .echelle li { display: flex; align-items: center; gap: 12px; min-height: 84px; padding: 8px 14px 8px 8px; border-radius: 18px; background: var(--surface); border: 1px solid var(--card-line, var(--line)); }
+.social .echelle b { display: block; font-size: 18px; }
+.social .echelle small { display: block; font-size: 14px; color: var(--text-2); line-height: 1.4; }
+.social .echelle li.ici { background: color-mix(in srgb, var(--r) 22%, var(--surface)); }
+:root[data-theme="ivoire"] .social .echelle li.ici { background: color-mix(in srgb, var(--r) 40%, var(--surface)); }
+.social .echelle em { font-style: normal; font-size: 14px; font-weight: 700; white-space: nowrap; }
+.social .entree-embleme { display: grid; place-items: center; margin: 12px 0 6px; }
+.social .identite { margin-top: 18px; }
+.social .modifier { font-weight: 700; }
