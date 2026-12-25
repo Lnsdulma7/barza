@@ -10,7 +10,7 @@ import { Rating } from './skills'
 import { lazyFields, lazyObject, msg } from '../i18n/lazy'
 
 /** Thèmes de grammaire, dans l'ordre d'affichage. La clé est le 2e segment de l'ID (`gram.<thème>.<slug>`). */
-export const GRAM_THEMES: { id: string; title: string; summary: string; topics: string }[] = (['noms', 'cas', 'pronoms', 'adjectifs', 'nombres', 'syntaxe', 'enbase', 'entemps', 'enconditions', 'enstructures', 'envoix'] as const).map((id) =>
+export const GRAM_THEMES: { id: string; title: string; summary: string; topics: string }[] = (['noms', 'cas', 'pronoms', 'adjectifs', 'nombres', 'syntaxe', 'enbase', 'entemps', 'enconditions', 'enstructures', 'envoix', 'esbase', 'estiempos', 'esmodo', 'esestructuras'] as const).map((id) =>
   lazyFields({ id }, { title: () => msg(`grammaireMoteur.themes.${id}.title`), summary: () => msg(`grammaireMoteur.themes.${id}.summary`), topics: () => msg(`grammaireMoteur.themes.${id}.topics`) }),
 )
 
@@ -24,9 +24,17 @@ const EN_THEMES: Record<string, string[]> = {
   envoix: ['passive-culture', 'passive-simple', 'passive-reporting', 'reported-speech', 'causative-verbs', 'causative-have', 'participle-clauses', 'modal-perfect', 'phrasal-verbs'],
 }
 
+/** Thème des leçons d'espagnol (`gram.es.<slug>`), regroupées comme celles de l'anglais. */
+const ES_THEMES: Record<string, string[]> = {
+  esbase: ['ser-present'],
+  estiempos: [],
+  esmodo: [],
+}
+
 export function themeOfLesson(id: string): string {
   const [, theme, slug] = id.split('.')
   if (theme === 'en') return Object.entries(EN_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'enstructures'
+  if (theme === 'es') return Object.entries(ES_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'esestructuras'
   return theme ?? 'divers'
 }
 
