@@ -28,8 +28,8 @@ const EN_THEMES: Record<string, string[]> = {
 const ES_THEMES: Record<string, string[]> = {
   esbase: ['ser-present', 'tener-present', 'gustar-present', 'hora-ser', 'hay-present', 'poder-present', 'estar-lugar', 'doler-present', 'tiempo-hace', 'ir-presente', 'adjetivos-genero', 'presente-regular', 'comparativos', 'mucho-poco', 'ir-a-infinitivo', 'ser-estar'],
   estiempos: ['perfecto-compuesto', 'preterito-regular', 'imperfecto', 'indefinido-imperfecto', 'futuro-simple', 'condicional'],
-  esmodo: ['imperativo-usted', 'imperativo-tu', 'creo-que-subj', 'subjuntivo-deseo', 'imperativo-pronombres', 'dudar-negar', 'aunque'],
-  esestructuras: ['pronombres-od-oi', 'por-para', 'se-impersonal', 'gustar-verbos', 'pasiva-ser', 'si-condicional', 'pluscuamperfecto', 'perifrasis', 'estilo-indirecto'],
+  esmodo: ['imperativo-usted', 'imperativo-tu', 'creo-que-subj', 'subjuntivo-deseo', 'imperativo-pronombres', 'dudar-negar', 'aunque', 'relativo-subjuntivo', 'conjunciones-subj'],
+  esestructuras: ['pronombres-od-oi', 'por-para', 'se-impersonal', 'gustar-verbos', 'pasiva-ser', 'si-condicional', 'pluscuamperfecto', 'perifrasis', 'estilo-indirecto', 'futuro-probabilidad', 'condicional-perfecto'],
 }
 
 export function themeOfLesson(id: string): string {

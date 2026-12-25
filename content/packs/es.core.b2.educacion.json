@@ -1,0 +1,781 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "es",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "es.core.b2.educacion",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Études supérieures"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:educacion",
+      "gram:subjuntivo"
+    ],
+    "reviewedAt": "2026-12-25",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-25",
+        "note": "Création : 26 mots et expressions des études (espagnol d'Espagne), 1 leçon (conjonctions et subjonctif) et 6 exercices. Relecture indépendante (non native) : 9 corrections (leçons, ids, consignes)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.es.educacion.titulacion",
+      "level": "B2",
+      "tags": [
+        "theme:educacion"
+      ],
+      "text": "titulación",
+      "fr": "diplôme (ensemble des études)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Tengo una titulación en física.",
+          "fr": "J'ai un diplôme de physique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.educacion.beca",
+      "level": "B2",
+      "tags": [
+        "theme:educacion"
+      ],
+      "text": "beca",
+      "fr": "bourse (d'études)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Me dieron una beca.",
+          "fr": "On m'a donné une bourse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.educacion.matricula",
+      "level": "B2",
+      "tags": [
+        "theme:educacion"
+      ],
+      "text": "matrícula",
+      "fr": "inscription",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La matrícula cuesta mil euros.",
+          "fr": "L'inscription coûte mille euros."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.educacion.carrera-u",
+      "level": "B2",
+      "tags": [
+        "theme:educacion"
+      ],
+      "text": "carrera",
+      "fr": "études supérieures",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Estudio la carrera de derecho.",
+          "fr": "Je fais des études de droit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.educacion.tesis",
+      "level": "B2",
+      "tags": [
+        "theme:educacion"
+      ],
+      "text": "tesis",
+      "fr": "thèse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Escribo mi tesis.",
+          "fr": "J'écris ma thèse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.educacion.conferencia",
+      "level": "B2",
+      "tags": [
+        "theme:educacion"
+      ],
+      "text": "conferencia",
+      "fr": "conférence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Asisto a una conferencia.",
+          "fr": "J'assiste à une conférence."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.educacion.catedratico",
+      "level": "B2",
+      "tags": [
+        "theme:educacion"
+      ],
+      "text": "catedrático",
+      "fr": "professeur titulaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "El catedrático explica la teoría.",
+          "fr": "Le professeur titulaire explique la théorie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.educacion.aula",
+      "level": "B2",
+      "tags": [
+        "theme:educacion"
+      ],
+      "text": "aula",
+      "fr": "salle de classe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "El aula está llena.",
+          "fr": "La salle de classe est pleine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.educacion.trabajo-fin",
+      "level": "B2",
+      "tags": [
+        "theme:educacion"
+      ],
+      "text": "trabajo",
+      "fr": "devoir, travail à rendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Entrego el trabajo mañana.",
+          "fr": "Je rends le devoir demain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.educacion.suspenso",
+      "level": "B2",
+      "tags": [
+        "theme:educacion"
+      ],
+      "text": "suspenso",
+      "fr": "échec (note insuffisante)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Saqué un suspenso en física.",
+          "fr": "J'ai eu une note insuffisante en physique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.educacion.sobresaliente",
+      "level": "B2",
+      "tags": [
+        "theme:educacion"
+      ],
+      "text": "sobresaliente",
+      "fr": "mention très bien (note)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Saqué un sobresaliente.",
+          "fr": "J'ai eu la mention très bien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.educacion.matricularse",
+      "level": "B2",
+      "tags": [
+        "theme:educacion"
+      ],
+      "text": "matricularse",
+      "fr": "s'inscrire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Me matriculo en la universidad.",
+          "fr": "Je m'inscris à l'université."
+        }
+      ],
+      "forms": {
+        "present": "matriculo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.educacion.licenciarse",
+      "level": "B2",
+      "tags": [
+        "theme:educacion"
+      ],
+      "text": "licenciarse",
+      "fr": "obtenir sa licence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Me licencio en junio.",
+          "fr": "J'obtiens ma licence en juin."
+        }
+      ],
+      "forms": {
+        "present": "licencio"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.educacion.asistir",
+      "level": "B2",
+      "tags": [
+        "theme:educacion"
+      ],
+      "text": "asistir",
+      "fr": "assister (à)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Asisto a clase cada día.",
+          "fr": "J'assiste au cours chaque jour."
+        }
+      ],
+      "forms": {
+        "present": "asisto"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.educacion.resumir",
+      "level": "B2",
+      "tags": [
+        "theme:educacion"
+      ],
+      "text": "resumir",
+      "fr": "résumer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Resumo el texto.",
+          "fr": "Je résume le texte."
+        }
+      ],
+      "forms": {
+        "present": "resumo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.educacion.exponer",
+      "level": "B2",
+      "tags": [
+        "theme:educacion"
+      ],
+      "text": "exponer",
+      "fr": "exposer, présenter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Expongo mi trabajo.",
+          "fr": "Je présente mon travail."
+        }
+      ],
+      "forms": {
+        "present": "expongo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.educacion.repasar",
+      "level": "B2",
+      "tags": [
+        "theme:educacion"
+      ],
+      "text": "repasar",
+      "fr": "réviser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Repaso antes del examen.",
+          "fr": "Je révise avant l'examen."
+        }
+      ],
+      "forms": {
+        "present": "repaso"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.educacion.obligatorio",
+      "level": "B2",
+      "tags": [
+        "theme:educacion"
+      ],
+      "text": "obligatorio",
+      "fr": "obligatoire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "La asistencia es obligatoria.",
+          "fr": "La présence est obligatoire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.educacion.optativo",
+      "level": "B2",
+      "tags": [
+        "theme:educacion"
+      ],
+      "text": "optativo",
+      "fr": "optionnel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Es una asignatura optativa.",
+          "fr": "C'est une matière optionnelle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.educacion.riguroso",
+      "level": "B2",
+      "tags": [
+        "theme:educacion"
+      ],
+      "text": "riguroso",
+      "fr": "rigoureux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Es un profesor muy riguroso.",
+          "fr": "C'est un professeur très rigoureux."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.educacion.con-tal-de-que",
+      "level": "B2",
+      "tags": [
+        "theme:educacion"
+      ],
+      "text": "Con tal de que estudies.",
+      "fr": "À condition que tu étudies.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Te ayudo con tal de que estudies.",
+          "fr": "Je t'aide à condition que tu étudies."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.educacion.a-menos-que",
+      "level": "B2",
+      "tags": [
+        "theme:educacion"
+      ],
+      "text": "A menos que estudies, no aprobarás.",
+      "fr": "À moins que tu étudies, tu ne réussiras pas.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "A menos que estudies, no aprobarás.",
+          "fr": "À moins que tu étudies, tu ne réussiras pas."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.educacion.en-cuanto",
+      "level": "B2",
+      "tags": [
+        "theme:educacion"
+      ],
+      "text": "En cuanto termine, te llamo.",
+      "fr": "Dès que j'aurai fini, je t'appelle.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "En cuanto termine, te llamo.",
+          "fr": "Dès que j'aurai fini, je t'appelle."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.educacion.antes-de-que",
+      "level": "B2",
+      "tags": [
+        "theme:educacion"
+      ],
+      "text": "Antes de que empiece la clase…",
+      "fr": "Avant que le cours commence…",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Antes de que empiece la clase, repaso.",
+          "fr": "Avant que le cours commence, je révise."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.educacion.hasta-que",
+      "level": "B2",
+      "tags": [
+        "theme:educacion"
+      ],
+      "text": "Hasta que no apruebe, seguiré.",
+      "fr": "Tant que je n'aurai pas réussi, je continuerai.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Hasta que no apruebe, seguiré estudiando.",
+          "fr": "Tant que je n'aurai pas réussi, je continuerai d'étudier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.educacion.apuntes",
+      "level": "B2",
+      "tags": [
+        "theme:educacion"
+      ],
+      "text": "apuntes",
+      "fr": "notes de cours",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Te presto mis apuntes.",
+          "fr": "Je te prête mes notes de cours."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.es.conjunciones-subj",
+      "level": "B2",
+      "tags": [
+        "gram:subjuntivo"
+      ],
+      "fr": "Conjonctions et subjonctif",
+      "title": {
+        "fr": "Conjonctions et subjonctif"
+      },
+      "teaser": "en cuanto termine · antes de que empiece",
+      "body": {
+        "fr": "- **Toujours le subjonctif** après : *antes de que* (avant que), *para que* (pour que), *sin que* (sans que), *con tal de que* (à condition que), *a menos que* (à moins que), *a no ser que* (à moins que).\n- **Subjonctif si l'action est future ; indicatif si elle est habituelle ou passée** après : *cuando, en cuanto* (dès que), *hasta que* (jusqu'à ce que), *mientras* (tant que), *después de que* (après que).\n- Futur : *En cuanto termine, te llamo.* (subjonctif) ; habituel : *En cuanto termino, te llamo siempre.* (indicatif) ; passé : *En cuanto terminé, te llamé.* (indicatif)\n- Même sujet : on emploie la préposition + infinitif : *antes de salir*, *para aprobar*."
+      },
+      "idea": {
+        "fr": "En français : « avant que » demande le subjonctif ; « dès que » demande le futur ou l'indicatif. En espagnol, pour le futur, on prend le subjonctif après *cuando* et *en cuanto*."
+      },
+      "examples": [
+        {
+          "text": "Antes de que empiece la clase, repaso.",
+          "fr": "Avant que le cours commence, je révise."
+        },
+        {
+          "text": "En cuanto termine, te llamo.",
+          "fr": "Dès qu'il aura fini, je t'appelle."
+        },
+        {
+          "text": "A menos que estudies, no aprobarás.",
+          "fr": "À moins que tu étudies, tu ne réussiras pas."
+        },
+        {
+          "text": "Cuando llegue, te aviso.",
+          "fr": "Quand il arrivera, je te préviens."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne mets pas le futur après *cuando* : *cuando llegará* est faux, dis *cuando llegue*. Et si le sujet est le même, garde l'infinitif : *antes de salir*, pas une phrase avec *que*."
+      },
+      "exercises": [
+        "ex.es.conjsubj-01",
+        "ex.es.conjsubj-02",
+        "ex.es.conjsubj-03",
+        "ex.es.conjsubj-04",
+        "ex.es.conjsubj-05",
+        "ex.es.conjsubj-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.conjsubj-01",
+      "level": "B2",
+      "tags": [
+        "gram:subjuntivo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le subjonctif de *empezar*."
+      },
+      "prompt": "Antes de que {{empiece}} la clase, repaso.",
+      "fr": "Avant que le cours commence, je révise.",
+      "accept": {
+        "1": [
+          "empiece"
+        ]
+      },
+      "explain": {
+        "fr": "Après *antes de que* : subjonctif."
+      },
+      "see": [
+        "gram.es.conjunciones-subj"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.conjsubj-02",
+      "level": "B2",
+      "tags": [
+        "gram:subjuntivo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le subjonctif de *terminar* (futur)."
+      },
+      "prompt": "En cuanto {{termine}}, te llamo.",
+      "fr": "Dès que j'aurai fini, je t'appelle.",
+      "accept": {
+        "1": [
+          "termine"
+        ]
+      },
+      "explain": {
+        "fr": "Action future après *en cuanto* : subjonctif."
+      },
+      "see": [
+        "gram.es.conjunciones-subj"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.conjsubj-03",
+      "level": "B2",
+      "tags": [
+        "gram:subjuntivo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'indicatif de *terminar* (passé)."
+      },
+      "prompt": "En cuanto {{terminé}}, te llamé.",
+      "fr": "Dès que j'ai fini, je t'ai appelé.",
+      "accept": {
+        "1": [
+          "terminé"
+        ]
+      },
+      "explain": {
+        "fr": "Action passée : indicatif."
+      },
+      "see": [
+        "gram.es.conjunciones-subj"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.conjsubj-04",
+      "level": "B2",
+      "tags": [
+        "gram:subjuntivo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le subjonctif de *estudiar*."
+      },
+      "prompt": "A menos que {{estudies}}, no aprobarás.",
+      "fr": "À moins que tu étudies, tu ne réussiras pas.",
+      "accept": {
+        "1": [
+          "estudies"
+        ]
+      },
+      "explain": {
+        "fr": "Après *a menos que* : subjonctif."
+      },
+      "see": [
+        "gram.es.conjunciones-subj"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.conjsubj-05",
+      "level": "B2",
+      "tags": [
+        "gram:subjuntivo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le subjonctif de *llegar* (futur)."
+      },
+      "prompt": "Cuando {{llegue}}, te aviso.",
+      "fr": "Quand il arrivera, je te préviens.",
+      "accept": {
+        "1": [
+          "llegue"
+        ]
+      },
+      "explain": {
+        "fr": "Action future après *cuando* : subjonctif."
+      },
+      "see": [
+        "gram.es.conjunciones-subj"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.conjsubj-06",
+      "level": "B2",
+      "tags": [
+        "gram:subjuntivo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'indicatif de *llegar* (habitude)."
+      },
+      "prompt": "Cuando {{llega}}, siempre me saluda.",
+      "fr": "Quand il arrive, il me salue toujours.",
+      "accept": {
+        "1": [
+          "llega"
+        ]
+      },
+      "explain": {
+        "fr": "Action habituelle : indicatif."
+      },
+      "see": [
+        "gram.es.conjunciones-subj"
+      ]
+    }
+  ]
+}

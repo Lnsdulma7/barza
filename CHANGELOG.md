@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.251.0 — 2026-12-25
+
+Espagnol : quatre packs B2, Presse (futur de probabilité), Art (relatif et subjonctif), Sport (conditionnel passé) et Études supérieures (conjonctions et subjonctif), environ 125 éléments et 24 exercices. Pas encore proposé dans les Réglages.
+
+- Relecture indépendante (non native) : 9 corrections (leçons, ids, consignes)
+
 ## 0.250.0 — 2026-12-25
 
 Lire & parler en anglais : dix conversations guidées (A1 à B1), une par histoire anglaise. Les visites anglaises passent de deux à trois temps (lire, parler, écrire). La traduction française est masquée quand l'interface est en anglais.
