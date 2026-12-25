@@ -1,0 +1,1027 @@
+{
+ "version": "1.0.0",
+ "pack": "core.es.a1",
+ "note": "Scènes de la session du jour en espagnol : 5 éléments par scène, entre crochets ; refs dans l'ordre des crochets. Texte appris sous `text`. Relecture indépendante (non native) faite.",
+ "scenes": [
+  {
+   "id": "scene.es.hola",
+   "title": "Un buen comienzo",
+   "where": {
+    "fr": "Chez Carmen, à Madrid"
+   },
+   "words": [
+    "voc.es.salutations.hola",
+    "voc.es.salutations.gracias",
+    "voc.es.salutations.perdon",
+    "exp.es.salutations.por-favor",
+    "voc.es.salutations.adios"
+   ],
+   "lines": [
+    {
+     "who": "carmen",
+     "text": "¡[Hola], Paco! Pasa, pasa.",
+     "fr": "Salut, Paco ! Entre, entre.",
+     "refs": [
+      "voc.es.salutations.hola"
+     ]
+    },
+    {
+     "who": "paco",
+     "text": "[Hola], Carmen. [Perdón], llego un poco tarde.",
+     "fr": "Salut, Carmen. Pardon, j’arrive un peu en retard.",
+     "refs": [
+      "voc.es.salutations.hola",
+      "voc.es.salutations.perdon"
+     ],
+     "mood": "pensif"
+    },
+    {
+     "who": "carmen",
+     "text": "No pasa nada. ¿Quieres un café? [Por favor], siéntate.",
+     "fr": "Pas de souci. Tu veux un café ? Je t’en prie, assieds-toi.",
+     "refs": [
+      "exp.es.salutations.por-favor"
+     ]
+    },
+    {
+     "who": "paco",
+     "text": "[Gracias], Carmen. Eres muy amable.",
+     "fr": "Merci, Carmen. Tu es très aimable.",
+     "refs": [
+      "voc.es.salutations.gracias"
+     ],
+     "mood": "content"
+    },
+    {
+     "who": "carmen",
+     "text": "Y ahora, ¡[adiós]! Hasta pronto.",
+     "fr": "Et maintenant, au revoir ! À bientôt.",
+     "refs": [
+      "voc.es.salutations.adios"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scene.es.nombres",
+   "title": "Nuevos amigos",
+   "where": {
+    "fr": "Sur la plaza Mayor, à Madrid"
+   },
+   "words": [
+    "voc.es.salutations.nombre",
+    "voc.es.salutations.amigo",
+    "exp.es.salutations.mucho-gusto",
+    "exp.es.salutations.como-te-llamas",
+    "exp.es.salutations.de-donde-eres"
+   ],
+   "lines": [
+    {
+     "who": "carmen",
+     "text": "Hola, ¿[cómo te llamas]?",
+     "fr": "Salut, comment tu t’appelles ?",
+     "refs": [
+      "exp.es.salutations.como-te-llamas"
+     ]
+    },
+    {
+     "who": "lola",
+     "text": "Me llamo Lola. Mi [nombre] es largo: Dolores.",
+     "fr": "Je m’appelle Lola. Mon prénom est long : Dolores.",
+     "refs": [
+      "voc.es.salutations.nombre"
+     ]
+    },
+    {
+     "who": "carmen",
+     "text": "[Mucho gusto], Lola. Soy [amiga] de Paco.",
+     "fr": "Enchantée, Lola. Je suis une amie de Paco.",
+     "refs": [
+      "exp.es.salutations.mucho-gusto",
+      "voc.es.salutations.amigo"
+     ]
+    },
+    {
+     "who": "lola",
+     "text": "¡Qué bien! ¿[De dónde eres]?",
+     "fr": "Super ! Tu viens d’où ?",
+     "refs": [
+      "exp.es.salutations.de-donde-eres"
+     ],
+     "mood": "content"
+    },
+    {
+     "who": "carmen",
+     "text": "Soy de Madrid, pero mi familia es de Toledo.",
+     "fr": "Je suis de Madrid, mais ma famille est de Tolède.",
+     "refs": []
+    }
+   ]
+  },
+  {
+   "id": "scene.es.familia",
+   "title": "La familia de Paco",
+   "where": {
+    "fr": "Chez Paco, à Tolède"
+   },
+   "words": [
+    "voc.es.famille.familia",
+    "voc.es.famille.madre",
+    "voc.es.famille.hermano",
+    "voc.es.famille.abuela",
+    "voc.es.famille.vivir"
+   ],
+   "lines": [
+    {
+     "who": "lola",
+     "text": "Paco, háblame de tu [familia].",
+     "fr": "Paco, parle-moi de ta famille.",
+     "refs": [
+      "voc.es.famille.familia"
+     ]
+    },
+    {
+     "who": "paco",
+     "text": "Mi [madre] es profesora. Tengo un [hermano] pequeño.",
+     "fr": "Ma mère est professeure. J’ai un petit frère.",
+     "refs": [
+      "voc.es.famille.madre",
+      "voc.es.famille.hermano"
+     ]
+    },
+    {
+     "who": "lola",
+     "text": "¿Y tu [abuela]?",
+     "fr": "Et ta grand-mère ?",
+     "refs": [
+      "voc.es.famille.abuela"
+     ]
+    },
+    {
+     "who": "paco",
+     "text": "Mi [abuela] [vive] con nosotros. Cocina muy bien.",
+     "fr": "Ma grand-mère vit avec nous. Elle cuisine très bien.",
+     "refs": [
+      "voc.es.famille.abuela",
+      "voc.es.famille.vivir"
+     ],
+     "mood": "content"
+    },
+    {
+     "who": "lola",
+     "text": "¡Qué suerte!",
+     "fr": "Quelle chance !",
+     "refs": []
+    }
+   ]
+  },
+  {
+   "id": "scene.es.parientes",
+   "title": "Una comida con la familia",
+   "where": {
+    "fr": "Chez Paco, à Tolède"
+   },
+   "words": [
+    "voc.es.famille.padre",
+    "voc.es.famille.hermana",
+    "voc.es.famille.tio",
+    "voc.es.famille.primo",
+    "voc.es.famille.casado"
+   ],
+   "lines": [
+    {
+     "who": "paco",
+     "text": "Este es mi [padre] y esta es mi [hermana].",
+     "fr": "Voici mon père et voici ma sœur.",
+     "refs": [
+      "voc.es.famille.padre",
+      "voc.es.famille.hermana"
+     ]
+    },
+    {
+     "who": "nerea",
+     "text": "Encantada. ¿Y quién es ese señor?",
+     "fr": "Enchantée. Et qui est ce monsieur ?",
+     "refs": []
+    },
+    {
+     "who": "paco",
+     "text": "Es mi [tío] Juan. Está [casado] con la tía Rosa.",
+     "fr": "C’est mon oncle Juan. Il est marié avec la tante Rosa.",
+     "refs": [
+      "voc.es.famille.tio",
+      "voc.es.famille.casado"
+     ]
+    },
+    {
+     "who": "nerea",
+     "text": "¿Y el chico de la camiseta azul?",
+     "fr": "Et le garçon au t-shirt bleu ?",
+     "refs": []
+    },
+    {
+     "who": "paco",
+     "text": "Es mi [primo] Pablo. Tiene diez años.",
+     "fr": "C’est mon cousin Pablo. Il a dix ans.",
+     "refs": [
+      "voc.es.famille.primo"
+     ],
+     "mood": "parle"
+    }
+   ]
+  },
+  {
+   "id": "scene.es.desayuno",
+   "title": "El desayuno",
+   "where": {
+    "fr": "Dans la cuisine de Carmen, à Madrid"
+   },
+   "words": [
+    "voc.es.nourriture.desayuno",
+    "voc.es.nourriture.pan",
+    "voc.es.nourriture.cafe",
+    "voc.es.nourriture.leche",
+    "voc.es.nourriture.azucar"
+   ],
+   "lines": [
+    {
+     "who": "carmen",
+     "text": "¡Buenos días! El [desayuno] está listo.",
+     "fr": "Bonjour ! Le petit-déjeuner est prêt.",
+     "refs": [
+      "voc.es.nourriture.desayuno"
+     ]
+    },
+    {
+     "who": "paco",
+     "text": "Huele muy bien. ¿Hay [pan]?",
+     "fr": "Ça sent très bon. Il y a du pain ?",
+     "refs": [
+      "voc.es.nourriture.pan"
+     ]
+    },
+    {
+     "who": "carmen",
+     "text": "Sí, [pan] con tomate. ¿Quieres [café]?",
+     "fr": "Oui, du pain à la tomate. Tu veux du café ?",
+     "refs": [
+      "voc.es.nourriture.pan",
+      "voc.es.nourriture.cafe"
+     ]
+    },
+    {
+     "who": "paco",
+     "text": "Sí, con [leche] y sin [azúcar], por favor.",
+     "fr": "Oui, avec du lait et sans sucre, s’il te plaît.",
+     "refs": [
+      "voc.es.nourriture.leche",
+      "voc.es.nourriture.azucar"
+     ],
+     "mood": "content"
+    },
+    {
+     "who": "carmen",
+     "text": "Aquí tienes.",
+     "fr": "Tiens, voilà.",
+     "refs": []
+    }
+   ]
+  },
+  {
+   "id": "scene.es.comida",
+   "title": "La comida del domingo",
+   "where": {
+    "fr": "Chez Lola, à Grenade"
+   },
+   "words": [
+    "voc.es.nourriture.comida",
+    "voc.es.nourriture.jamon",
+    "voc.es.nourriture.queso",
+    "voc.es.nourriture.agua",
+    "voc.es.nourriture.vino"
+   ],
+   "lines": [
+    {
+     "who": "lola",
+     "text": "La [comida] es a las dos. Hoy hay [jamón] y [queso].",
+     "fr": "Le déjeuner est à deux heures. Aujourd’hui, il y a du jambon et du fromage.",
+     "refs": [
+      "voc.es.nourriture.comida",
+      "voc.es.nourriture.jamon",
+      "voc.es.nourriture.queso"
+     ]
+    },
+    {
+     "who": "jordi",
+     "text": "¡Qué rico! ¿Hay [vino]?",
+     "fr": "Que c’est bon ! Il y a du vin ?",
+     "refs": [
+      "voc.es.nourriture.vino"
+     ]
+    },
+    {
+     "who": "lola",
+     "text": "Sí, pero también hay [agua]. Hace mucho calor.",
+     "fr": "Oui, mais il y a aussi de l’eau. Il fait très chaud.",
+     "refs": [
+      "voc.es.nourriture.agua"
+     ]
+    },
+    {
+     "who": "jordi",
+     "text": "Un poco de [vino] y mucha [agua].",
+     "fr": "Un peu de vin et beaucoup d’eau.",
+     "refs": [
+      "voc.es.nourriture.vino",
+      "voc.es.nourriture.agua"
+     ],
+     "mood": "content"
+    },
+    {
+     "who": "lola",
+     "text": "¡A la mesa!",
+     "fr": "À table !",
+     "refs": []
+    }
+   ]
+  },
+  {
+   "id": "scene.es.restaurante",
+   "title": "En el restaurante",
+   "where": {
+    "fr": "Dans un restaurant de Saragosse"
+   },
+   "words": [
+    "voc.es.nourriture.pollo",
+    "voc.es.nourriture.ensalada",
+    "voc.es.nourriture.postre",
+    "exp.es.nourriture.tengo-hambre",
+    "exp.es.nourriture.la-cuenta"
+   ],
+   "lines": [
+    {
+     "who": "nerea",
+     "text": "¡[Tengo hambre]! ¿Qué pedimos?",
+     "fr": "J’ai faim ! On commande quoi ?",
+     "refs": [
+      "exp.es.nourriture.tengo-hambre"
+     ]
+    },
+    {
+     "who": "xoan",
+     "text": "Yo quiero [pollo] con [ensalada].",
+     "fr": "Moi, je veux du poulet avec de la salade.",
+     "refs": [
+      "voc.es.nourriture.pollo",
+      "voc.es.nourriture.ensalada"
+     ]
+    },
+    {
+     "who": "nerea",
+     "text": "Yo también. ¿Y de [postre]?",
+     "fr": "Moi aussi. Et comme dessert ?",
+     "refs": [
+      "voc.es.nourriture.postre"
+     ]
+    },
+    {
+     "who": "xoan",
+     "text": "Un flan, por favor.",
+     "fr": "Un flan, s’il te plaît.",
+     "refs": []
+    },
+    {
+     "who": "nerea",
+     "text": "Perfecto. Y después, [la cuenta], por favor.",
+     "fr": "Parfait. Et ensuite, l’addition, s’il vous plaît.",
+     "refs": [
+      "exp.es.nourriture.la-cuenta"
+     ],
+     "mood": "content"
+    }
+   ]
+  },
+  {
+   "id": "scene.es.hora",
+   "title": "¿Qué hora es?",
+   "where": {
+    "fr": "À la gare de Saragosse"
+   },
+   "words": [
+    "exp.es.nombres-temps.que-hora",
+    "exp.es.nombres-temps.son-las",
+    "voc.es.nombres-temps.hoy",
+    "voc.es.nombres-temps.manana-adv",
+    "voc.es.nombres-temps.semana"
+   ],
+   "lines": [
+    {
+     "who": "jordi",
+     "text": "Perdona, ¿[qué hora es]?",
+     "fr": "Excuse-moi, quelle heure est-il ?",
+     "refs": [
+      "exp.es.nombres-temps.que-hora"
+     ]
+    },
+    {
+     "who": "nerea",
+     "text": "[Son las] tres y media.",
+     "fr": "Il est trois heures et demie.",
+     "refs": [
+      "exp.es.nombres-temps.son-las"
+     ]
+    },
+    {
+     "who": "jordi",
+     "text": "¡Uf! [Hoy] llego tarde.",
+     "fr": "Ouf ! Aujourd’hui, j’arrive en retard.",
+     "refs": [
+      "voc.es.nombres-temps.hoy"
+     ],
+     "mood": "surpris"
+    },
+    {
+     "who": "nerea",
+     "text": "No pasa nada. [Mañana] hay otro tren.",
+     "fr": "Ce n’est pas grave. Demain, il y a un autre train.",
+     "refs": [
+      "voc.es.nombres-temps.manana-adv"
+     ]
+    },
+    {
+     "who": "jordi",
+     "text": "Esta [semana] tengo mucho trabajo.",
+     "fr": "Cette semaine, j’ai beaucoup de travail.",
+     "refs": [
+      "voc.es.nombres-temps.semana"
+     ],
+     "mood": "pensif"
+    }
+   ]
+  },
+  {
+   "id": "scene.es.dias",
+   "title": "Los días de la semana",
+   "where": {
+    "fr": "Dans le village de Ripoll"
+   },
+   "words": [
+    "voc.es.nombres-temps.lunes",
+    "voc.es.nombres-temps.viernes",
+    "voc.es.nombres-temps.sabado",
+    "voc.es.nombres-temps.domingo",
+    "voc.es.nombres-temps.fin-semana"
+   ],
+   "lines": [
+    {
+     "who": "jordi",
+     "text": "El [lunes] voy al colegio y el [viernes] también.",
+     "fr": "Le lundi, je vais à l’école, et le vendredi aussi.",
+     "refs": [
+      "voc.es.nombres-temps.lunes",
+      "voc.es.nombres-temps.viernes"
+     ]
+    },
+    {
+     "who": "nerea",
+     "text": "Yo trabajo el [sábado].",
+     "fr": "Moi, je travaille le samedi.",
+     "refs": [
+      "voc.es.nombres-temps.sabado"
+     ]
+    },
+    {
+     "who": "jordi",
+     "text": "¡Qué pena! ¿Y el [domingo]?",
+     "fr": "Quel dommage ! Et le dimanche ?",
+     "refs": [
+      "voc.es.nombres-temps.domingo"
+     ]
+    },
+    {
+     "who": "nerea",
+     "text": "El [domingo] descanso. Es mi [fin de semana].",
+     "fr": "Le dimanche, je me repose. C’est mon week-end.",
+     "refs": [
+      "voc.es.nombres-temps.domingo",
+      "voc.es.nombres-temps.fin-semana"
+     ],
+     "mood": "content"
+    },
+    {
+     "who": "jordi",
+     "text": "Entonces, el domingo comemos juntos.",
+     "fr": "Alors, dimanche, on mange ensemble.",
+     "refs": []
+    }
+   ]
+  },
+  {
+   "id": "scene.es.casa",
+   "title": "Mi casa",
+   "where": {
+    "fr": "Chez Carmen, à Madrid"
+   },
+   "words": [
+    "voc.es.maison.casa",
+    "voc.es.maison.cocina",
+    "voc.es.maison.puerta",
+    "voc.es.maison.ventana",
+    "voc.es.maison.llave"
+   ],
+   "lines": [
+    {
+     "who": "carmen",
+     "text": "Esta es mi [casa]. Aquí tienes la [llave].",
+     "fr": "Voici ma maison. Voilà la clé.",
+     "refs": [
+      "voc.es.maison.casa",
+      "voc.es.maison.llave"
+     ]
+    },
+    {
+     "who": "paco",
+     "text": "Abro la [puerta]. ¡Qué luz!",
+     "fr": "J’ouvre la porte. Quelle lumière !",
+     "refs": [
+      "voc.es.maison.puerta"
+     ]
+    },
+    {
+     "who": "carmen",
+     "text": "Es por la [ventana] grande de la [cocina].",
+     "fr": "C’est à cause de la grande fenêtre de la cuisine.",
+     "refs": [
+      "voc.es.maison.ventana",
+      "voc.es.maison.cocina"
+     ]
+    },
+    {
+     "who": "paco",
+     "text": "Me gusta mucho tu [cocina].",
+     "fr": "J’aime beaucoup ta cuisine.",
+     "refs": [
+      "voc.es.maison.cocina"
+     ],
+     "mood": "content"
+    },
+    {
+     "who": "carmen",
+     "text": "Gracias. Cocino todos los días.",
+     "fr": "Merci. Je cuisine tous les jours.",
+     "refs": []
+    }
+   ]
+  },
+  {
+   "id": "scene.es.piso",
+   "title": "Un piso nuevo",
+   "where": {
+    "fr": "Dans un appartement de Grenade"
+   },
+   "words": [
+    "voc.es.maison.dormitorio",
+    "voc.es.maison.cama",
+    "exp.es.maison.donde-esta-bano",
+    "voc.es.maison.escaleras",
+    "voc.es.maison.vecino"
+   ],
+   "lines": [
+    {
+     "who": "lola",
+     "text": "Este es el [dormitorio]. Hay una [cama] grande.",
+     "fr": "Voici la chambre. Il y a un grand lit.",
+     "refs": [
+      "voc.es.maison.dormitorio",
+      "voc.es.maison.cama"
+     ]
+    },
+    {
+     "who": "jordi",
+     "text": "Muy bien. ¿[Dónde está el baño]?",
+     "fr": "Très bien. Où sont les toilettes ?",
+     "refs": [
+      "exp.es.maison.donde-esta-bano"
+     ]
+    },
+    {
+     "who": "lola",
+     "text": "Al final del pasillo. No hay [escaleras] aquí.",
+     "fr": "Au bout du couloir. Il n’y a pas d’escaliers ici.",
+     "refs": [
+      "voc.es.maison.escaleras"
+     ]
+    },
+    {
+     "who": "jordi",
+     "text": "¿Y los [vecinos]?",
+     "fr": "Et les voisins ?",
+     "refs": [
+      "voc.es.maison.vecino"
+     ]
+    },
+    {
+     "who": "lola",
+     "text": "Son muy simpáticos. Te van a gustar.",
+     "fr": "Ils sont très sympathiques. Tu vas les aimer.",
+     "refs": [],
+     "mood": "content"
+    }
+   ]
+  },
+  {
+   "id": "scene.es.ciudad",
+   "title": "Una ciudad bonita",
+   "where": {
+    "fr": "Sur la plaza de Zocodover, à Tolède"
+   },
+   "words": [
+    "voc.es.lieux.ciudad",
+    "voc.es.lieux.plaza",
+    "voc.es.lieux.estacion",
+    "exp.es.lieux.donde-esta",
+    "voc.es.lieux.cerca"
+   ],
+   "lines": [
+    {
+     "who": "paco",
+     "text": "Bienvenida a mi [ciudad]. Esta es la [plaza].",
+     "fr": "Bienvenue dans ma ville. Voici la place.",
+     "refs": [
+      "voc.es.lieux.ciudad",
+      "voc.es.lieux.plaza"
+     ]
+    },
+    {
+     "who": "lola",
+     "text": "Es preciosa. Perdona, ¿[dónde está] la [estación]?",
+     "fr": "Elle est magnifique. Pardon, où est la gare ?",
+     "refs": [
+      "exp.es.lieux.donde-esta",
+      "voc.es.lieux.estacion"
+     ]
+    },
+    {
+     "who": "paco",
+     "text": "Está muy [cerca]. A cinco minutos.",
+     "fr": "C’est tout près. À cinq minutes.",
+     "refs": [
+      "voc.es.lieux.cerca"
+     ]
+    },
+    {
+     "who": "lola",
+     "text": "Perfecto. Mi tren sale a las seis.",
+     "fr": "Parfait. Mon train part à six heures.",
+     "refs": []
+    },
+    {
+     "who": "paco",
+     "text": "Entonces tenemos tiempo. ¿Un café?",
+     "fr": "Alors on a le temps. Un café ?",
+     "refs": [],
+     "mood": "content"
+    }
+   ]
+  },
+  {
+   "id": "scene.es.direcciones",
+   "title": "Estoy perdida",
+   "where": {
+    "fr": "Dans les rues de Grenade"
+   },
+   "words": [
+    "voc.es.lieux.izquierda",
+    "voc.es.lieux.derecha",
+    "exp.es.lieux.sigue-recto",
+    "exp.es.lieux.esta-lejos",
+    "voc.es.lieux.perdido"
+   ],
+   "lines": [
+    {
+     "who": "nerea",
+     "text": "Perdona, estoy [perdida]. ¿Cómo llego al museo?",
+     "fr": "Excuse-moi, je suis perdue. Comment j’arrive au musée ?",
+     "refs": [
+      "voc.es.lieux.perdido"
+     ],
+     "mood": "surpris"
+    },
+    {
+     "who": "lola",
+     "text": "[Sigue todo recto] y gira a la [derecha].",
+     "fr": "Continue tout droit et tourne à droite.",
+     "refs": [
+      "exp.es.lieux.sigue-recto",
+      "voc.es.lieux.derecha"
+     ]
+    },
+    {
+     "who": "nerea",
+     "text": "¿[Está lejos]?",
+     "fr": "C’est loin ?",
+     "refs": [
+      "exp.es.lieux.esta-lejos"
+     ]
+    },
+    {
+     "who": "lola",
+     "text": "No, está a cinco minutos. El museo queda a la [izquierda] de la plaza.",
+     "fr": "Non, c’est à cinq minutes. Le musée est à gauche de la place.",
+     "refs": [
+      "voc.es.lieux.izquierda"
+     ]
+    },
+    {
+     "who": "nerea",
+     "text": "Muchas gracias.",
+     "fr": "Merci beaucoup.",
+     "refs": [],
+     "mood": "content"
+    }
+   ]
+  },
+  {
+   "id": "scene.es.tiempo",
+   "title": "¿Qué tiempo hace?",
+   "where": {
+    "fr": "Au sommet de l’Anboto"
+   },
+   "words": [
+    "voc.es.meteo.tiempo",
+    "voc.es.meteo.sol",
+    "voc.es.meteo.lluvia",
+    "voc.es.meteo.frio-m",
+    "exp.es.meteo.hace-calor"
+   ],
+   "lines": [
+    {
+     "who": "nerea",
+     "text": "Hoy hay [sol]. ¡Qué buen [tiempo]!",
+     "fr": "Aujourd’hui, il y a du soleil. Quel beau temps !",
+     "refs": [
+      "voc.es.meteo.sol",
+      "voc.es.meteo.tiempo"
+     ]
+    },
+    {
+     "who": "xoan",
+     "text": "Aquí arriba hace [frío], ¿no?",
+     "fr": "Ici en haut, il fait froid, non ?",
+     "refs": [
+      "voc.es.meteo.frio-m"
+     ]
+    },
+    {
+     "who": "nerea",
+     "text": "Un poco. Abajo [hace calor].",
+     "fr": "Un peu. En bas, il fait chaud.",
+     "refs": [
+      "exp.es.meteo.hace-calor"
+     ]
+    },
+    {
+     "who": "xoan",
+     "text": "Mañana habrá [lluvia].",
+     "fr": "Demain, il y aura de la pluie.",
+     "refs": [
+      "voc.es.meteo.lluvia"
+     ],
+     "mood": "pensif"
+    },
+    {
+     "who": "nerea",
+     "text": "Entonces vamos a casa hoy.",
+     "fr": "Alors on rentre aujourd’hui.",
+     "refs": []
+    }
+   ]
+  },
+  {
+   "id": "scene.es.tren",
+   "title": "En la estación",
+   "where": {
+    "fr": "À la gare d’Atocha, à Madrid"
+   },
+   "words": [
+    "voc.es.transports.tren",
+    "voc.es.transports.billete",
+    "voc.es.transports.anden",
+    "exp.es.transports.a-que-hora-sale",
+    "exp.es.transports.lleva-retraso"
+   ],
+   "lines": [
+    {
+     "who": "carmen",
+     "text": "Un [billete] para Toledo, por favor.",
+     "fr": "Un billet pour Tolède, s’il vous plaît.",
+     "refs": [
+      "voc.es.transports.billete"
+     ]
+    },
+    {
+     "who": "paco",
+     "text": "Aquí tiene. El [tren] sale del [andén] tres.",
+     "fr": "Voilà. Le train part du quai trois.",
+     "refs": [
+      "voc.es.transports.tren",
+      "voc.es.transports.anden"
+     ]
+    },
+    {
+     "who": "carmen",
+     "text": "¿[A qué hora sale]?",
+     "fr": "À quelle heure part-il ?",
+     "refs": [
+      "exp.es.transports.a-que-hora-sale"
+     ]
+    },
+    {
+     "who": "paco",
+     "text": "A las diez. Pero hoy el tren [lleva retraso].",
+     "fr": "À dix heures. Mais aujourd’hui, le train a du retard.",
+     "refs": [
+      "exp.es.transports.lleva-retraso"
+     ],
+     "mood": "pensif"
+    },
+    {
+     "who": "carmen",
+     "text": "No importa. Esperamos aquí.",
+     "fr": "Ça ne fait rien. On attend ici.",
+     "refs": []
+    }
+   ]
+  },
+  {
+   "id": "scene.es.medico",
+   "title": "En el médico",
+   "where": {
+    "fr": "Dans un cabinet médical de Santander"
+   },
+   "words": [
+    "voc.es.corps.cabeza",
+    "exp.es.corps.me-duele",
+    "voc.es.corps.medico",
+    "voc.es.corps.fiebre",
+    "voc.es.corps.enfermo"
+   ],
+   "lines": [
+    {
+     "who": "xoan",
+     "text": "Buenos días, doctora. Estoy [enfermo].",
+     "fr": "Bonjour, docteur. Je suis malade.",
+     "refs": [
+      "voc.es.corps.enfermo"
+     ],
+     "mood": "triste"
+    },
+    {
+     "who": "lola",
+     "text": "¿Qué te pasa?",
+     "fr": "Qu’est-ce qui t’arrive ?",
+     "refs": []
+    },
+    {
+     "who": "xoan",
+     "text": "[Me duele] la [cabeza] y tengo [fiebre].",
+     "fr": "J’ai mal à la tête et j’ai de la fièvre.",
+     "refs": [
+      "exp.es.corps.me-duele",
+      "voc.es.corps.cabeza",
+      "voc.es.corps.fiebre"
+     ]
+    },
+    {
+     "who": "lola",
+     "text": "Soy [médica]. Necesito mirarte la garganta.",
+     "fr": "Je suis médecin. J’ai besoin de regarder ta gorge.",
+     "refs": [
+      "voc.es.corps.medico"
+     ]
+    },
+    {
+     "who": "xoan",
+     "text": "Vale.",
+     "fr": "D’accord.",
+     "refs": [],
+     "mood": "pensif"
+    }
+   ]
+  },
+  {
+   "id": "scene.es.ropa",
+   "title": "De compras",
+   "where": {
+    "fr": "Dans une boutique de Madrid"
+   },
+   "words": [
+    "voc.es.vetements.chaqueta",
+    "voc.es.vetements.azul",
+    "voc.es.vetements.talla",
+    "exp.es.vetements.te-queda-bien",
+    "exp.es.vetements.me-lo-llevo"
+   ],
+   "lines": [
+    {
+     "who": "carmen",
+     "text": "Me gusta esta [chaqueta] [azul].",
+     "fr": "J’aime bien cette veste bleue.",
+     "refs": [
+      "voc.es.vetements.chaqueta",
+      "voc.es.vetements.azul"
+     ]
+    },
+    {
+     "who": "paco",
+     "text": "¿Qué [talla] tienes?",
+     "fr": "Quelle taille fais-tu ?",
+     "refs": [
+      "voc.es.vetements.talla"
+     ]
+    },
+    {
+     "who": "carmen",
+     "text": "La treinta y ocho. ¿Qué tal?",
+     "fr": "La trente-huit. Alors, comment c’est ?",
+     "refs": []
+    },
+    {
+     "who": "paco",
+     "text": "¡[Te queda bien]!",
+     "fr": "Elle te va bien !",
+     "refs": [
+      "exp.es.vetements.te-queda-bien"
+     ],
+     "mood": "content"
+    },
+    {
+     "who": "carmen",
+     "text": "Entonces, [me la llevo].",
+     "fr": "Alors je la prends.",
+     "refs": [
+      "exp.es.vetements.me-lo-llevo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scene.es.ayuda",
+   "title": "Necesito ayuda",
+   "where": {
+    "fr": "Dans la rue, à Saragosse"
+   },
+   "words": [
+    "exp.es.verbes.puedo-pasar",
+    "exp.es.salutations.no-entiendo",
+    "exp.es.verbes.un-momento",
+    "voc.es.verbes.ayudar",
+    "exp.es.verbes.necesito-ayuda"
+   ],
+   "lines": [
+    {
+     "who": "nerea",
+     "text": "Perdona, [necesito ayuda].",
+     "fr": "Excuse-moi, j’ai besoin d’aide.",
+     "refs": [
+      "exp.es.verbes.necesito-ayuda"
+     ],
+     "mood": "surpris"
+    },
+    {
+     "who": "jordi",
+     "text": "Claro. ¿Puedo [ayudar]te?",
+     "fr": "Bien sûr. Je peux t’aider ?",
+     "refs": [
+      "voc.es.verbes.ayudar"
+     ]
+    },
+    {
+     "who": "nerea",
+     "text": "[No entiendo] este mapa.",
+     "fr": "Je ne comprends pas cette carte.",
+     "refs": [
+      "exp.es.salutations.no-entiendo"
+     ]
+    },
+    {
+     "who": "jordi",
+     "text": "[Un momento]. A ver…",
+     "fr": "Un instant. Voyons…",
+     "refs": [
+      "exp.es.verbes.un-momento"
+     ],
+     "mood": "pensif"
+    },
+    {
+     "who": "nerea",
+     "text": "¿[Puedo pasar] por aquí?",
+     "fr": "Je peux passer par ici ?",
+     "refs": [
+      "exp.es.verbes.puedo-pasar"
+     ]
+    }
+   ]
+  }
+ ]
+}

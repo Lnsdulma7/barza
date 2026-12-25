@@ -1,0 +1,17 @@
+import { describe, expect, it } from 'vitest'
+import { readdirSync, readFileSync } from 'node:fs'
+import { checkScenes } from '../src/engine/jour'
+import { scenesOfLang } from '../src/db/jour-data'
+
+const items = new Map<string, { id: string }>()
+for (const f of readdirSync('content/packs').filter((n) => n.startsWith('es.core.'))) {
+  for (const it of JSON.parse(readFileSync(`content/packs/${f}`, 'utf8')).items as { id: string }[]) items.set(it.id, it)
+}
+
+describe('scènes espagnoles de la session du jour', () => {
+  const scenes = scenesOfLang('es')
+  it('passent les contrôles des scènes (éléments existants, crochets, couverture)', () => {
+    expect(scenes.length).toBeGreaterThanOrEqual(18)
+    expect(checkScenes({ version: '1.0.0', pack: 'core.es.a1', scenes } as never, items)).toEqual([])
+  })
+})
