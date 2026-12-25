@@ -63,6 +63,9 @@
   import Records from './ui/succes/Records.svelte'
   import Martisor from './ui/succes/Martisor.svelte'
   import { journeyLive } from './ui/voyage/store'
+  import { pliFini } from './ui/splash/fin'
+  import FilmVisite from './ui/villes/FilmVisite.svelte'
+  import FilmRevu from './ui/villes/FilmRevu.svelte'
   import Fete from './ui/fetes/Fete.svelte'
   import FeteGram from './ui/fetes/FeteGram.svelte'
   import SuperBossIntro from './ui/boss/SuperBossIntro.svelte'
@@ -92,7 +95,11 @@
   let inSession = $derived(
     onboarding.open ||
       (route.tab === 'reviser' && (route.sub === 'session' || route.sub === 'douce' || route.sub === 'quiz')) ||
+<<<<<<< HEAD
       (route.tab === 'accueil' && /^(jeu|jour|marche|duel|examen)(\/|$)/.test(route.sub)) ||
+=======
+      (route.tab === 'accueil' && /^(jeu|jour|marche|duel|film)(\/|$)/.test(route.sub)) ||
+>>>>>>> origin/main
       (route.tab === 'profil' && route.sub.startsWith('coffre/')) ||
       (route.tab === 'lire' && (ORAL_OUVERT ? /^(histoire|repeter|conversation|journal)\// : /^(histoire|conversation|journal)\//).test(route.sub)) ||
       (route.tab === 'apprendre' &&
@@ -103,9 +110,16 @@
     document.documentElement.classList.toggle('no-tabbar', inSession)
   })
 
-  // S5 : récompense (étape, palier) montrée hors des sessions, au retour sur un écran calme.
+  // S5 : nouveau palier fêté hors des sessions, au retour sur un écran calme. Une ville ouverte attend la visite de « Ta route ».
   const journey = journeyLive()
-  let reward = $derived(!inSession && $journey?.pending ? $journey.pending : undefined)
+  // « Ta route » : le film qui attend passe à l'ouverture de la page, un seul par visite.
+  let surTaRoute = $derived(route.tab === 'accueil' && route.sub === 'voyage')
+  let filmMontre = $state(false)
+  // « Revoir l'histoire » ouvert depuis la page : au retour, c'est toujours la même visite.
+  let quitteLaRoute = $derived(!surTaRoute && !(route.tab === 'accueil' && route.sub.startsWith('film/')))
+  $effect(() => { if (quitteLaRoute) filmMontre = false })
+  let filmEnCours = $derived(surTaRoute && !onboarding.open && !filmMontre && !!$journey && (!!$journey.film || !!$journey.pendingEtape))
+  let reward = $derived(!inSession && !filmEnCours && $journey?.pending ? $journey.pending : undefined)
 
   const settings = liveQuery(() => db.settings.get('me'))
   // Vestiaire (v0.12.5) : thème, frise et timbre portés.
@@ -158,7 +172,7 @@
 
 <Ouverture />
 <SkinFini />
-{#if !onboarding.open}<FeteJour /><Arrivee /><CoeurPages /><SuggestionPages /><CelebrationHost {inSession} />{/if}
+{#if !onboarding.open}<FeteJour /><Arrivee /><CoeurPages /><SuggestionPages /><CelebrationHost inSession={inSession || filmEnCours} />{/if}
 
 {#if onboarding.open}
   <Onboarding />
@@ -166,7 +180,8 @@
 <main class:focus={inSession}>
   {#if route.tab === 'accueil'}
     {#if route.sub === 'voyage'}
-      <Voyage />
+      <!-- Après le film : c'est là que la page montre la nouvelle ville prendre sa couleur. -->
+      {#if $journey && !filmEnCours}<Voyage />{/if}
     {:else if route.sub === 'jeu' || route.sub.startsWith('jeu/')}
       {#key route.sub}<JeuDuJour force={route.sub.slice(4)} />{/key}
     {:else if route.sub === 'jour' || route.sub.startsWith('jour/')}
@@ -179,6 +194,8 @@
       <Duel />
     {:else if route.sub.startsWith('marche/')}
       {#key route.sub}<Marche marcheId={route.sub.slice(7)} />{/key}
+    {:else if route.sub.startsWith('film/')}
+      {#key route.sub}<FilmRevu chemin={route.sub.slice(5)} />{/key}
     {:else if route.sub === 'calendrier'}
       <Serie back="#/accueil" />
     {:else if route.sub === 'trophees'}
@@ -301,10 +318,13 @@
   {/if}
 </main>
 
-{#if !inSession}<TabBar />{/if}
+{#if !inSession && !filmEnCours}<TabBar />{/if}
 {/if}
 
-{#if reward && $journey}
+{#if filmEnCours && $journey}
+  <!-- Appli ouverte directement sur « Ta route » : le film ne commence pas derrière l'écran d'ouverture. -->
+  {#await pliFini then}<FilmVisite ctx={$journey} onfini={() => (filmMontre = true)} />{/await}
+{:else if reward && $journey}
   {#key reward.kind + reward.index}<Recompense {reward} ctx={$journey} />{/key}
 {:else if !inSession && route.tab === 'accueil'}
   <Martisor />

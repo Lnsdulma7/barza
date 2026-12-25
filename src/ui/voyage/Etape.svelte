@@ -6,6 +6,7 @@
   // A2 · Étape du voyage (maquette A2-etape, lot 9) : l'allié qui t'accueille, le lieu, ce qui est débloqué.
   import SubHead from '../progress/SubHead.svelte'
   import { ALLIES, STAGES } from '../../db/journey-data'
+  import { RETROUVAILLES } from '../../engine/films-ville'
   import { allySprite, bossSprite, iconUrl, speakAlly } from './assets'
   import { journeyLive } from './store'
 
@@ -35,6 +36,9 @@
         </div>
       </div>
       <p class="intro muted">{tx(s.intro)}</p>
+      {#each $j.filmsVus.filter((f) => f.etape === s.id) as f (f.numero)}
+        <a class="btn secondary revoir" href="#/accueil/film/{s.id}{f.numero === RETROUVAILLES ? '/fin' : ''}">{f.numero === RETROUVAILLES ? t('filmsVille.revoirFin') : t('filmsVille.revoir')}</a>
+      {/each}
 
       <div class="card list">
         <span class="label">{t('etapeVoyage.debloqueA', { ville: s.name })}</span>
@@ -72,6 +76,7 @@
   .s13 { font-size: 13px; }
   .s12 { font-size: 12px; }
   .listen { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 12px; border-radius: 999px; background: var(--surface-2); border: 0; color: var(--text); font-size: 13px; font-weight: 600; cursor: pointer; }
+  .revoir { min-height: 48px; text-decoration: none; }
   .intro { margin: 0; font-size: 14px; line-height: 1.45; }
   .list { padding: 4px 14px; display: flex; flex-direction: column; }
   .label { display: block; padding-top: 8px; font-size: 13px; font-weight: 700; color: var(--text-2); }
@@ -82,5 +87,5 @@
   .r-t { flex: 1; display: flex; flex-direction: column; gap: 2px; font-size: 15px; }
   .r-t b { font-weight: 600; }
   .tag { font-size: 11px; font-weight: 700; color: var(--text-2); border: 0; border-radius: 10px; padding: 1px 6px; white-space: nowrap; }
-  .tag.ok { color: #1c140c; background: var(--ocre); }
+  .tag.ok { color: var(--bg); background: var(--ocre); }
 </style>

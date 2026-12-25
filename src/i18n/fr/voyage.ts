@@ -106,3 +106,20 @@ export const stageStrip = {
   boutVoyageMin: 'bout du voyage',
   titreVille: 'Étape {n} · {ville}',
 } as const
+
+/** Films des villes (villes/FilmVille.svelte), étiquette de la tuile de l’accueil et « Revoir l’histoire ». */
+export const filmsVille = {
+  aria: 'L’histoire : {ville}',
+  etape: 'Étape {n}',
+  retrouvailles: 'Les retrouvailles',
+  passer: 'Passer',
+  sac: 'Sac de voyage débloqué',
+  rejoint: '{nom} rejoint ton carnet',
+  nouvelleVille: 'Nouvelle ville',
+  nouvelleHistoire: 'Nouvelle histoire',
+  voirHistoire: 'Voir l’histoire',
+  tuileAria: '{annonce}, {ville} : voir l’histoire',
+  histoire: 'L’histoire',
+  revoir: 'Revoir l’histoire',
+  revoirFin: 'Revoir les retrouvailles',
+} as const

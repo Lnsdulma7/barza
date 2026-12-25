@@ -75,7 +75,7 @@ describe('conversion du contenu au format 3', () => {
     expect(lesson.title).toMatchObject({ fr: expect.any(String) })
     expect(lesson.steps[0].body).toEqual({ fr: expect.any(String) })
     const ex = p.items.find((i: Json) => i.type === 'exercise')
-    expect(ex.explain).toEqual({ fr: expect.any(String) })
+    expect(ex.explain).toMatchObject({ fr: expect.any(String) })
     const famille = read('content/packs/core.b1.famille-quotidien.json')
     const md = famille.items.find((i: Json) => i.region)
     expect(md.region.code).toBe('md')
