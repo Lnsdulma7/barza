@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.248.0 — 2026-12-25
+
+Espagnol : quatre packs B2, Société (doute et négation), Science (voix passive), Affaires (phrases avec si) et Débat (aunque), environ 115 éléments et 24 exercices. Pas encore proposé dans les Réglages.
+
+- Relecture indépendante (non native) : 9 corrections (leçons, exemples, réponses acceptées)
+
 ## 0.247.0 — 2026-12-25
 
 Espagnol : quatre packs B1, Culture et traditions (« se » impersonnel), Environnement (subjonctif de volonté), Ville et directions (impératif et pronoms) et Goûts et sentiments (verbes comme gustar), environ 100 éléments et 24 exercices. Pas encore proposé dans les Réglages.
