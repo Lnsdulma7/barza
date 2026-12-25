@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.241.0 — 2026-12-25
+
+Corrections : flèche et animation Braise sur « Commencer » de la tuile Préparer mon examen ; pictos de Réviser, Apprendre et Lire & parler en couleurs différentes ; la feuille du gel de série propose « Geler ma série » à partir des gels en réserve (plus d'achat direct, un lien vers la boutique s'il n'y en a plus) ; interrupteurs et curseur des Réglages redessinés (bouton rond centré, curseur lisible).
+
 ## 0.240.0 — 2026-12-25
 
 Espagnol : deux packs A2, Travail et métiers (leçon présent des verbes réguliers) et Études et école (leçon passé composé), 80 éléments et 12 exercices. Pas encore proposé dans les Réglages.
