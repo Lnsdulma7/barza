@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.222.0 — 2026-12-25
+
+Priorités de l'apprenant. Après le bilan du test, une page demande ce qu'il veut travailler (compréhension écrite et orale, expression écrite et orale, grammaire, conjugaison, vocabulaire, « Tout travailler »), modifiable ensuite dans les Réglages. La session du jour donne environ les deux tiers de ses exercices à ces choix ; les révisions et le reste continuent. Rien de coché : la session ne change pas.
+
+- Grammaire et conjugaison entrent dans la session (leçon où il y a des erreurs, temps le plus raté de la semaine)
+- Expression orale : choix gardé pour la formule Plus, sans effet aujourd'hui
+- La conjugaison n'a pas encore de contenu en anglais : cocher cette case n'y change rien
+
 ## 0.221.0 — 2026-12-25
 
 Les films de « Ta route » : un court film par ville, avec les sons de l'appli, où Barza suit la trace de Cocor, et un neuvième pour les retrouvailles. Le premier passe à la toute première visite de « Ta route », les autres quand on y revient après l'ouverture d'une ville (XP et super boss), un seul par visite et toujours dans l'ordre. Sur l'accueil, la tuile du voyage l'annonce avec l'étiquette « Nouvelle ville » (ou « Nouvelle histoire »), qui rebondit doucement trois fois. Le film remplace la page « Nouvelle étape », qui ne s'ouvre plus toute seule : le coffre, le sac et l'allié arrivent à la fin du film. Hors connexion, si les images ne sont pas encore là, l'ancienne page prend le relais et le film attend la prochaine visite.

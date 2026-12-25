@@ -4,6 +4,15 @@ export const parcours = {
   continuer: 'Continue',
   passer: 'Skip',
   retour: 'Back',
+  priorites: {
+    titre: 'What do you want to work on first?',
+    aide: 'Tick one or more boxes.',
+    liste: { lecture: 'Reading', ecoute: 'Listening', ecrit: 'Writing', oral: 'Speaking', gram: 'Grammar', conj: 'Verb conjugation', vocab: 'Vocabulary' },
+    plus: 'With the Plus plan, coming soon',
+    tout: 'Work on everything',
+    bouton: 'My priorities',
+    fermer: 'Close',
+  },
   ressenti: {
     titre: 'Do you already know some {langue}?',
     niveaux: { '1': 'I’m a beginner in {langue}', '2': 'I know a few words', '3': 'I can hold a simple conversation', '4': 'I can talk about a range of topics', '5': 'I can talk about topics in depth' },

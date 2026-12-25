@@ -12,6 +12,8 @@
   import { bumpChemin, doneScenes, gradeFresh, gradeJeu, loadJour, markSceneDone, SCENES } from '../../db/jour-data'
   import { dayKey } from '../../engine/xp'
   import { db } from '../../db/db'
+  import { actives, candidateCount, mixExercises, ruleSlots } from '../../engine/priorites'
+  import { loadRules } from '../../db/priorites-data'
   import Session from '../screens/Session.svelte'
   import Cigogne from '../Cigogne.svelte'
   import EncouragementPage from '../EncouragementPage.svelte'
@@ -132,14 +134,19 @@
     const saved = readJour<Snapshot>()
     if (saved) return restore(saved)
     startJour(since)
-    const { ctx, plan: p, budget } = await loadJour(true)
+    const { ctx, plan: p, budget, priorites } = await loadJour(true)
     plan = p
     items = ctx.items
     retention = ctx.settings.retention
     noListen = ctx.settings.silent === true
     silentMode = noListen
     const fresh = p.fresh.map((id) => ctx.items.get(id)).filter((x): x is CardItem => !!x)
-    exercises = buildJourExercises(fresh, [...ctx.items.values()], seededRng(Date.now()), p.scene, budget.exercises)
+    const pool = [...ctx.items.values()]
+    if (actives(priorites).length) {
+      const rules = await loadRules(ruleSlots(budget.exercises, priorites), seededRng(Date.now() + 3))
+      const candidates = buildJourExercises(fresh, pool, seededRng(Date.now()), p.scene, candidateCount(budget.exercises))
+      exercises = mixExercises(candidates, rules, budget.exercises, priorites, !noListen)
+    } else exercises = buildJourExercises(fresh, pool, seededRng(Date.now()), p.scene, budget.exercises)
     speakLines = p.scene ? pickSpeakLines(p.scene, p.fresh, budget.parlerLines) : []
     comprehension = p.scene ? buildComprehension(p.scene, p.fresh, seededRng(Date.now() + 2), budget.compr) : []
     const ids = selectJeuItems(p.due, ctx.items)
@@ -167,6 +174,7 @@
   }
 
   function afterWarmup(): Phase {
+    if (!plan?.fresh.length && exercises.length) return 'exercices'
     if (!plan?.fresh.length) return afterExercises() === 'cartes' ? 'cartes' : 'bilan'
     return plan.scene ? 'ecoute' : 'exercices'
   }

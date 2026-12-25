@@ -80,6 +80,8 @@ export interface Profile {
   ressenti?: import('../engine/placement').Ressenti
   /** Raisons d'apprendre choisies au parcours d'entrée (plusieurs possibles) ; servent au test et aux messages d'accueil. */
   raisons?: import('../engine/parcours').RaisonChoix[]
+  /** Ce que l'apprenant veut travailler en priorité : oriente les exercices de la session du jour. */
+  priorites?: import('../engine/priorites').Priorite[]
   /** Premier lancement terminé ou passé (O1-O6). Absent = parcours à proposer. */
   onboarding?: { version: number; at: Date }
   /** Date d'anniversaire « MM-JJ » (fêtes, v0.13). Absente = celle de Léo, 08-07. */

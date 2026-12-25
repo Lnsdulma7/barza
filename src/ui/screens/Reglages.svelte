@@ -11,6 +11,9 @@
   import VoiceSheet from '../VoiceSheet.svelte'
   import { placementFor } from '../../engine/placement'
   import { openPlacementTest } from '../onboarding/state.svelte'
+  import Priorites from '../onboarding/etapes/Priorites.svelte'
+  import type { Priorite } from '../../engine/priorites'
+  import { patchProfile } from '../../db/onboarding'
   import { exportAll, downloadBackup, importAll } from '../../db/backup-io'
   import { clearJour } from '../jour/reprise'
   import { isNativeApp } from '../../platform/native'
@@ -42,6 +45,12 @@
   let minutesNow = $derived(minutesFor({ ...DEFAULT_PROFILE, ...($profile ?? {}) }, dayKey(new Date())))
   let minutesOpen = $state(false)
   let voiceLang = $state<LangCode | null>(null)
+  /** Page des priorités, ouverte par-dessus les réglages. */
+  let priorites = $state<Priorite[] | null>(null)
+  async function savePriorites() {
+    await patchProfile({ priorites: $state.snapshot(priorites) ?? [] })
+    priorites = null
+  }
   let s = $derived<Settings>({ ...DEFAULT_SETTINGS, ...($settings ?? {}) })
 
   let persisted = $state<boolean | null>(null)
@@ -237,6 +246,10 @@
   <button class="btn secondary block" onclick={openPlacementTest}>
     {placementFor($profile, getTargetLang()) ? t('reglages.refaireTest') : t('reglages.faireTest')}
   </button>
+  <button class="btn secondary block" onclick={() => (priorites = [...($profile?.priorites ?? [])])}>{t('parcours.priorites.bouton')}</button>
+  {#if priorites}
+    <div class="plein"><Priorites bind:valeur={priorites} onsuite={savePriorites} onfermer={() => (priorites = null)} /></div>
+  {/if}
 
   <p class="muted note center">{t('reglages.version', { version: __APP_VERSION__ })}</p>
 </section>
@@ -246,6 +259,7 @@
 {#if langOpen}<LangSheet onpick={(c) => { langOpen = false; switchTarget(c) }} onclose={() => (langOpen = false)} />{/if}
 
 <style>
+  .plein { position: fixed; inset: 0; z-index: 60; overflow: auto; background: var(--bg); }
   section { display: grid; gap: 12px; padding-bottom: 12px; }
   h2 { margin: 20px 0 0; font-size: 1.15rem; font-weight: 700; }
   .group { padding: 4px 16px; display: grid; }

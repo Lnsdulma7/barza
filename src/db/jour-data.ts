@@ -11,6 +11,7 @@ import { cheminBump, cheminToday, planJour, type CheminState, type ScenesFile } 
 import { BOOT_TARGET_LANG, type LangCode } from '../engine/langs'
 import { dayKey } from '../engine/xp'
 import { minutesFor, planMinutes } from '../engine/minutes'
+import { focusBudget } from '../engine/priorites'
 import { DEFAULT_PROFILE } from './db'
 import { jeuNote } from '../engine/jeu'
 import { cardId, type StoredCard } from '../engine/srs'
@@ -45,9 +46,10 @@ export async function doneScenes(base: BarzaDB = db): Promise<Set<string>> {
 export async function loadJour(warmup: boolean, now = new Date()) {
   const [ctx, done, profile] = await Promise.all([loadReviewContext(now), doneScenes(), db.profile.get('me')])
   // Budget du jour en minutes : nombre de cartes dues, de mots nouveaux, d'exercices, de compréhension et de répliques à dire.
-  const budget = planMinutes(minutesFor({ ...DEFAULT_PROFILE, ...profile }, dayKey(now)))
+  const priorites = profile?.priorites
+  const budget = focusBudget(planMinutes(minutesFor({ ...DEFAULT_PROFILE, ...profile }, dayKey(now))), priorites)
   const plan = planJour(ctx.cards, now, { scenes: SCENES, doneScenes: done, liveItems: ctx.liveItems, warmup, dueMax: budget.due, freshMax: budget.fresh })
-  return { ctx, plan, budget }
+  return { ctx, plan, budget, priorites }
 }
 
 /** Réponse à un exercice : tentative (XP, note de fin) et journal d'erreurs. Le planning est noté en fin d'exercices. */

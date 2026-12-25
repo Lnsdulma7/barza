@@ -4,6 +4,8 @@
 // Logique pure, testée dans tests/jour.test.ts.
 import type { CardItem } from './packs'
 import type { AllyId } from './journey'
+import type { GramQuestion } from './grammar'
+import type { TenseId } from './conj'
 import { acceptedForms, normalize, sentenceTiles, shuffle, type Rng } from './quiz'
 import { revealsAnswer } from './leak'
 import { isActive, todayQueue } from './queue'
@@ -154,6 +156,12 @@ export type JourEx =
   | { kind: 'dictee'; key: string; itemId: string; speak: string; who?: AllyId; accepted: string[]; answer: string }
   /** Compréhension de la scène (temps 3) : une réplique roumaine, on choisit sa traduction. `itemId` = un mot du jour de la réplique. */
   | { kind: 'compr'; key: string; itemId: string; who: AllyId; ro: string; choices: string[]; answerIndex: number }
+  /** Grammaire ou conjugaison, seulement si l'apprenant l'a cochée en priorité. Sans `choices`, la réponse se tape. */
+  | {
+      kind: 'regle'; key: string; itemId: string; consigne: string; before: string; after: string; trou: boolean; fr?: string
+      choices?: string[]; accepted: string[]; answer: string
+      source: { type: 'gram'; question: GramQuestion } | { type: 'conj'; verbId: string; tense: TenseId }
+    }
 
 /** Exercices qui exigent d'écouter : écartés par « Je ne peux pas écouter » et par le mode silencieux. */
 export const LISTENING_KINDS: JourEx['kind'][] = ['ecoute', 'dictee']

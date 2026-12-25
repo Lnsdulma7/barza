@@ -8,6 +8,8 @@
   import { pauseOf } from './placement-data'
   import Bravo from '../bravo/Bravo.svelte'
   import PlacementResult from './PlacementResult.svelte'
+  import Priorites from './etapes/Priorites.svelte'
+  import type { Priorite } from '../../engine/priorites'
   import Haut from './etapes/Haut.svelte'
   import Bulle from './etapes/Bulle.svelte'
   import Ressenti from './etapes/Ressenti.svelte'
@@ -33,7 +35,7 @@
   import { getTargetLang, getUiLang, isLangCode, LANG_NAMES, LEARN_LANGS, UI_LANGS, type LangCode } from '../../engine/langs'
   import { changeTargetLang, changeUiLang } from '../../i18n/ui-lang'
 
-  type Etape = 'langue' | 'ressenti' | 'raisons' | 'encour' | 'rythme' | 'represente' | 'promesse' | 'test' | 'bravo' | 'resultat'
+  type Etape = 'langue' | 'ressenti' | 'raisons' | 'encour' | 'rythme' | 'represente' | 'promesse' | 'test' | 'bravo' | 'resultat' | 'priorites'
   const testOnly = onboarding.mode === 'test'
 
   // Langue apprise choisie à la première étape (appliquée à la fin : changer de langue recharge l'appli).
@@ -53,6 +55,7 @@
   let ressenti = $state<RessentiNiveau | undefined>(undefined)
   let raisons = $state<RaisonChoix[]>([])
   let minutes = $state<Minutes>(DEFAULT_MINUTES)
+  let priorites = $state<Priorite[]>([])
   /** Le « Refaire le test » du Profil attend d'avoir relu le niveau ressenti et les raisons déjà enregistrés. */
   let pret = $state(!testOnly)
   /** Y a-t-il déjà de la progression ? Alors le rythme choisi ne change rien au jour en cours (il s'applique dès demain). */
@@ -65,6 +68,7 @@
     if (progress && profile) minutes = minutesFor({ ...DEFAULT_PROFILE, ...profile }, dayKey(new Date()))
     if (profile?.ressenti) ressenti = profile.ressenti
     if (profile?.raisons) raisons = profile.raisons
+    if (profile?.priorites) priorites = profile.priorites
     if (profile?.testEnPause) reprise = pauseOf(chosenTarget, profile.testEnPause)
     pret = true
   })
@@ -121,7 +125,13 @@
     resultatDepuis = performance.now()
   }
   function quitterResultat() {
-    if (performance.now() - resultatDepuis > DOUBLE_APPUI) void terminer()
+    if (performance.now() - resultatDepuis <= DOUBLE_APPUI) return
+    window.scrollTo(0, 0)
+    etape = 'priorites'
+  }
+  async function validerPriorites() {
+    await patchProfile({ priorites: $state.snapshot(priorites) })
+    await terminer()
   }
 
   /** Fin du parcours, terminé ou passé (✕ de la première étape) : il ne s'affichera plus, la langue choisie s'applique. */
@@ -156,6 +166,8 @@
   <Bravo onfin={montrerResultat} />
 {:else if etape === 'resultat' && result}
   <PlacementResult {result} {ressenti} lang={chosenTarget} onNext={quitterResultat} />
+{:else if etape === 'priorites'}
+  <Priorites bind:valeur={priorites} onsuite={validerPriorites} />
 {:else if etape === 'ressenti'}
   <Ressenti etape={index + 1} total={ORDER.length} bind:valeur={ressenti} {langue} onretour={retour} onsuite={validerRessenti} />
 {:else if etape === 'raisons'}
