@@ -2,6 +2,8 @@
 export const calendrierFetes = {
   titre: 'Holiday calendar',
   sous: 'Moldovan holidays and birthdays',
+  sousEs: 'Holidays of Spain and birthdays',
+  noteEs: 'The holidays come from Spain. Easter changes date every year; All Saints’ Day is a quiet, solemn day.',
   sousEn: 'Holidays of the English-speaking world and birthdays',
   souvenirs: { one: 'keepsake', other: 'keepsakes' },
   parAn: 'holidays per year',

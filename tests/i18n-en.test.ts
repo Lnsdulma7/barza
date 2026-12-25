@@ -42,6 +42,8 @@ describe('catalogue anglais', () => {
   it('ne laisse pas de lettres accentuées françaises (le roumain ă â î ș ț reste permis)', () => {
     // « Léo » (nom du joueur) et « Genève/Montréal » sont permis ; le roumain (ă â î ș ț) n’est pas du français.
     for (const k of enKeys) {
+      // Textes de fête appris en espagnol (accents espagnols permis), comme le roumain.
+      if (/\.(gramEs|courtEs|postaleBarzaEs|postaleAnnivEs)\b/.test(k)) continue
       for (const x of texts(findMessage(en as never, k))) {
         const sans = x.replace(/Léo/g, '')
         expect(sans, k).not.toMatch(/[éèêëàùçôûœ]/)

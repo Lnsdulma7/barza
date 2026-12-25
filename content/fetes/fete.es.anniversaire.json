@@ -1,0 +1,241 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "es",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "es.fete.anniversaire",
+    "version": "1.0.0",
+    "title": {
+      "fr": "Fête : Ton anniversaire"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:fete-es-anniversaire"
+    ],
+    "reviewedAt": "2026-12-25",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-25",
+        "note": "Création du pack de la fête du monde espagnol (espagnol d’Espagne). Relecture indépendante (non native) faite : corrections appliquées."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.es.fete-anniversaire",
+      "level": "A2",
+      "tags": [
+        "theme:fete-es-anniversaire"
+      ],
+      "fr": "Le cumpleaños, une fête en famille",
+      "title": {
+        "fr": "Le cumpleaños, une fête en famille"
+      },
+      "body": {
+        "fr": "En Espagne, on fête son **cumpleaños** avec un gâteau (la **tarta**), des bougies et la chanson « **Cumpleaños feliz** ». Avant de souffler les **velas**, on **pide un deseo**. Chez les enfants, on décore avec des **globos** et on invite les copains au parc ou à la maison."
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.fete-anniversaire.cumpleanos",
+      "level": "A2",
+      "tags": [
+        "theme:fete-es-anniversaire"
+      ],
+      "text": "cumpleaños",
+      "fr": "anniversaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Mi cumpleaños es en agosto.",
+          "fr": "Mon anniversaire est en août."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.fete-anniversaire.tarta",
+      "level": "A2",
+      "tags": [
+        "theme:fete-es-anniversaire"
+      ],
+      "text": "tarta",
+      "fr": "gâteau, tarte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "La tarta tiene diez velas.",
+          "fr": "Le gâteau a dix bougies."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.fete-anniversaire.vela",
+      "level": "A2",
+      "tags": [
+        "theme:fete-es-anniversaire"
+      ],
+      "text": "vela",
+      "fr": "bougie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Soplo las velas.",
+          "fr": "Je souffle les bougies."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.fete-anniversaire.deseo",
+      "level": "A2",
+      "tags": [
+        "theme:fete-es-anniversaire"
+      ],
+      "text": "deseo",
+      "fr": "souhait, vœu",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Pido un deseo.",
+          "fr": "Je fais un vœu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.fete-anniversaire.globo",
+      "level": "A2",
+      "tags": [
+        "theme:fete-es-anniversaire"
+      ],
+      "text": "globo",
+      "fr": "ballon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "El globo es rojo.",
+          "fr": "Le ballon est rouge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.fete-anniversaire.soplar",
+      "level": "A2",
+      "tags": [
+        "theme:fete-es-anniversaire"
+      ],
+      "text": "soplar",
+      "fr": "souffler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Sopla las velas, por favor.",
+          "fr": "Souffle les bougies, s’il te plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.fete-anniversaire.edad",
+      "level": "A2",
+      "tags": [
+        "theme:fete-es-anniversaire"
+      ],
+      "text": "edad",
+      "fr": "âge",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "¿Qué edad tienes?",
+          "fr": "Quel âge as-tu ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.fete-anniversaire.feliz-cumpleanos",
+      "level": "A2",
+      "tags": [
+        "theme:fete-es-anniversaire"
+      ],
+      "text": "¡Feliz cumpleaños!",
+      "fr": "Joyeux anniversaire !",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "¡Feliz cumpleaños, hermana!",
+          "fr": "Joyeux anniversaire, ma sœur !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.fete-anniversaire.cuantos-anos-tienes",
+      "level": "A2",
+      "tags": [
+        "theme:fete-es-anniversaire"
+      ],
+      "text": "¿Cuántos años tienes?",
+      "fr": "Quel âge as-tu ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "¿Cuántos años tienes hoy?",
+          "fr": "Quel âge as-tu aujourd’hui ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.fete-anniversaire.pide-un-deseo",
+      "level": "A2",
+      "tags": [
+        "theme:fete-es-anniversaire"
+      ],
+      "text": "¡Pide un deseo!",
+      "fr": "Fais un vœu !",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "¡Sopla y pide un deseo!",
+          "fr": "Souffle et fais un vœu !"
+        }
+      ]
+    }
+  ]
+}
