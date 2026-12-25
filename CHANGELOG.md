@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.230.0 — 2026-12-25
+
+Contenu anglais, lot 8 : les marches roumaines (grammaire et conjugaison pas à pas de la session du jour) ont une version anglaise : titres, idées, exemples, astuces, explications, exercices et justifications. Avec une interface en anglais, elles s'affichent en anglais ; le français reste inchangé.
+
 ## 0.229.0 — 2026-12-25
 
 Contenu anglais, lot 7 : les scènes de la session du jour (4 fichiers) et les 8 histoires roumaines ont une version anglaise : répliques, lieux, mots à retenir, questions, notes et titres. Avec une interface en anglais, elles s'affichent en anglais ; le français reste inchangé. Les contenus chargés au démarrage (scènes, histoires, et ceux à venir) suivent maintenant une copie locale de la langue d'interface : la première ouverture après la mise à jour recharge l'appli une fois, comme pour la langue apprise.
