@@ -82,6 +82,7 @@ export const plus = {
     restaurer: 'Restaurer mes achats',
     conditions: 'Conditions',
     confidentialite: 'Confidentialité',
+    apercu: 'Aperçu : aucun paiement n’est demandé, rien n’est activé.',
     indisponible: 'Le paiement n’est pas encore ouvert. Réessaie bientôt.',
   },
   bienvenue: {
