@@ -6,7 +6,7 @@
   import { PRIORITES, type Priorite } from '../../../engine/priorites'
   import Bulle from './Bulle.svelte'
 
-  let { valeur = $bindable(), lang, onsuite, onfermer }: { valeur: Priorite[]; /** Langue apprise : la conjugaison n'a de verbes qu'en roumain. */ lang: string; onsuite: () => void; onfermer?: () => void } = $props()
+  let { valeur = $bindable(), onsuite, onfermer }: { valeur: Priorite[]; onsuite: () => void; onfermer?: () => void } = $props()
 
   /** Un fond de couleur et un dessin par sujet, comme à l'écran des raisons. */
   const PICTO: Record<Priorite, { fond: string; trace: string }> = {
@@ -33,7 +33,7 @@
         <span class="picto" style:background={PICTO[p].fond} aria-hidden="true">
           <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#6a5444" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d={PICTO[p].trace} /></svg>
         </span>
-        <span class="nom">{t(`parcours.priorites.liste.${p}`)}{#if p === 'oral'} <span class="ia">{t('accueil.ia')}</span>{:else if p === 'conj' && lang !== 'ro'}<small>{t('parcours.priorites.indisponible')}</small>{/if}</span>
+        <span class="nom">{t(`parcours.priorites.liste.${p}`)}{#if p === 'oral'} <span class="ia">{t('accueil.ia')}</span>{/if}</span>
         <input type="checkbox" class="sq" value={p} bind:group={valeur} />
       </label>
     {/each}
@@ -54,7 +54,6 @@
   .nom { flex: 1; font-size: 16px; font-weight: 700; line-height: 1.2; }
   /* La même pastille que sur l'accueil (« Parler avec Lilia »). */
   .ia { display: inline-block; vertical-align: 1px; margin-left: 4px; padding: 2px 7px; border-radius: 6px; font-size: 12px; font-weight: 800; background: color-mix(in srgb, #7c4dcc 18%, transparent); color: color-mix(in srgb, #7c4dcc 65%, var(--text)); }
-  .nom small { display: block; font-size: 12px; font-weight: 600; color: var(--text-2); }
   .tout { margin-top: 8px; }
   /* Le bouton reste visible sur un petit téléphone. */
   .ob-cta { position: sticky; bottom: 0; background: var(--bg); padding-bottom: 8px; }

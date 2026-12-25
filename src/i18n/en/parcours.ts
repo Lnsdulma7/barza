@@ -8,7 +8,6 @@ export const parcours = {
     titre: 'What do you want to work on first?',
     aide: 'Tick one or more boxes.',
     liste: { lecture: 'Reading', ecoute: 'Listening', ecrit: 'Writing', oral: 'Speaking', gram: 'Grammar', conj: 'Verb conjugation', vocab: 'Vocabulary' },
-    indisponible: 'Not available in this language yet',
     enregistrer: 'Save',
     tout: 'Work on everything',
     bouton: 'My priorities',
