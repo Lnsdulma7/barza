@@ -1,7 +1,7 @@
 <script lang="ts">
   import { choixAlignes } from '../fx/choix'
   import { t } from '../../i18n'
-  import { tx } from '../../engine/langs'
+  import { getUiLang, tx } from '../../engine/langs'
   import SonIcone from '../SonIcone.svelte'
   // O4 : test de positionnement, en 4 blocs. Pas de correction affichée pendant le test :
   // le bilan arrive en O5. « Je ne sais pas » compte comme une erreur, sans pénalité de plus.
@@ -164,7 +164,7 @@
     {#key current.question.id}
       <div class="choices" class:long={longChoices} use:choixAlignes role="radiogroup" aria-label={t('placementTest.reponsesAria')}>
         {#each choices as c}
-          <button role="radio" aria-checked={selected === c} class:sel={selected === c} lang={current.block.id === 'grammaire' || current.block.id === 'verbes' ? lang : 'fr'} onclick={() => (selected = c)}>{c}</button>
+          <button role="radio" aria-checked={selected === c} class:sel={selected === c} lang={current.block.id === 'grammaire' || current.block.id === 'verbes' ? lang : getUiLang()} onclick={() => (selected = c)}>{c}</button>
         {/each}
       </div>
     {/key}

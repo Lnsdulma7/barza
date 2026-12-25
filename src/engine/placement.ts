@@ -19,8 +19,13 @@ export interface PlacementQuestion {
   /** Phrase roumaine : `____` = trou, `**mot**` = mot ciblé. */
   ro: string
   fr?: string
+  /** Traduction anglaise de la phrase d'aide, pour une interface en anglais. */
+  en?: string
   answer: string
   distractors: string[]
+  /** Choix rédigés en anglais, utilisés quand l'interface est en anglais (le français sert sinon). */
+  answerEn?: string
+  distractorsEn?: string[]
   /** Thème(s) de la question (voyage, travail…), pour préférer un item au contenu demandé (écran « pourquoi j'apprends »). */
   theme?: Raison[]
 }
@@ -48,6 +53,26 @@ export function normalizePlacementTest(raw: unknown): PlacementTest {
         const { text, ...rest } = q as PlacementQuestion & { text?: string }
         return { ...rest, ro: text ?? q.ro }
       }),
+    })),
+  }
+}
+
+/**
+ * Le test dans la langue de l'interface : en anglais, les choix et la phrase d'aide sont ceux de `answerEn`,
+ * `distractorsEn` et `en` (sans `en`, la phrase d'aide disparaît). Les autres langues gardent le français.
+ */
+export function inUiLang(test: PlacementTest, uiLang: string): PlacementTest {
+  if (uiLang !== 'en') return test
+  return {
+    ...test,
+    blocks: test.blocks.map((b) => ({
+      ...b,
+      questions: b.questions.map((q) => ({
+        ...q,
+        answer: q.answerEn ?? q.answer,
+        distractors: q.distractorsEn ?? q.distractors,
+        fr: q.en,
+      })),
     })),
   }
 }
@@ -234,6 +259,11 @@ export function checkPlacementTest(test: PlacementTest): string[] {
       if (q.distractors.length !== 3) out.push(`${q.id} : il faut 3 distracteurs`)
       const all = [q.answer, ...q.distractors]
       if (new Set(all).size !== all.length) out.push(`${q.id} : choix en double`)
+      if (q.answerEn || q.distractorsEn) {
+        const allEn = [q.answerEn ?? '', ...(q.distractorsEn ?? [])]
+        if (!q.answerEn || q.distractorsEn?.length !== 3) out.push(`${q.id} : il faut answerEn et 3 distractorsEn`)
+        else if (new Set(allEn).size !== allEn.length) out.push(`${q.id} : choix anglais en double`)
+      }
       for (const s of [q.ro, q.answer, ...q.distractors, q.fr ?? ''])
         if (/[şţŞŢ]/u.test(s)) out.push(`${q.id} : cédille interdite dans « ${s} »`)
       if (!b.audio && !q.ro.includes('____') && !q.ro.includes('**') && !tx(q.instruction).includes('phrase') && !tx(q.instruction).includes('expression'))

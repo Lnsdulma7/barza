@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.225.0 — 2026-12-25
+## 0.226.0 — 2026-12-25
 
 Priorités de l'apprenant. Après le bilan du test, une page demande ce qu'il veut travailler (compréhension écrite et orale, expression écrite et orale, grammaire, conjugaison, vocabulaire, « Tout travailler »), modifiable ensuite dans les Réglages. La session du jour donne environ les deux tiers de ses exercices à ces choix ; les révisions et le reste continuent. Rien de coché : la session ne change pas.
 
@@ -10,7 +10,11 @@ Priorités de l'apprenant. Après le bilan du test, une page demande ce qu'il ve
 - « Tes raisons d'apprendre » orientent aussi le vocabulaire de la session du jour : scènes et mots nouveaux des thèmes correspondants servis en premier, sans sauter de niveau.
 - La page de série s'affiche après le premier test de niveau terminé, y compris pour un apprenant qui avait déjà commencé ou après un changement de langue.
 - Accueil : un drapeau pour chaque langue apprise (plus de « EN » écrit).
-- Chiffres de « En une semaine » redessinés, et mention retirée sous « Expression orale ».
+- Chiffres de « En une semaine » redessinés, et mentions retirées sous « Expression orale » et « Conjugaison ».
+
+## 0.225.0 — 2026-12-25
+
+Contenu anglais, lot 5 : le test de niveau a une version pour l'interface en anglais. Les choix du test d'anglais (vocabulaire, expressions, écoute) sont rédigés en anglais, sous forme de définitions et de paraphrases, au lieu d'être des traductions françaises ; les choix et phrases d'aide du test de roumain ont aussi une version anglaise. Les autres langues d'interface gardent les choix français. Correction : la version du `package.json` n'avait pas suivi la 0.224.0.
 
 ## 0.224.0 — 2026-12-25
 
