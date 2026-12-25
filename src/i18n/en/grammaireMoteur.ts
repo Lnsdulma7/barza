@@ -13,6 +13,10 @@ export const grammaireMoteur = {
     enconditions: { title: 'If and conditions', summary: 'Hypotheses, wishes and regrets.', topics: 'conditionals, wish, unless, subjunctive' },
     enstructures: { title: 'Compare, count, connect', summary: 'Comparisons, quantities, relative clauses and linking words.', topics: 'comparatives, some/any, who/which, although' },
     envoix: { title: 'Passive, reported speech, forms', summary: 'Saying who does what another way: passive, reporting, causatives.', topics: 'passive, reported speech, make/let/have/get, phrasal verbs' },
+    esbase: { title: 'Spanish basics', summary: 'Ser, estar, tener, hay, gustar, the time, places.', topics: 'ser, estar, tener, hay, gustar' },
+    estiempos: { title: 'Tenses', summary: 'Present, past, future: when and how things happen.', topics: 'past tenses, imperfect, future, perfect' },
+    esmodo: { title: 'If, subjunctive and imperative', summary: 'Commands, wishes and hypotheses.', topics: 'imperative, subjunctive, conditional' },
+    esestructuras: { title: 'Comparing, linking, pronouns', summary: 'Comparisons, pronouns, por and para, linking words.', topics: 'comparativos, pronombres, por/para' },
   },
   instructions: {
     cloze: 'Complete the sentence',
