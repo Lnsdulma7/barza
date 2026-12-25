@@ -1,0 +1,2252 @@
+{
+ "$comment": "Conversations guidées des visites de Lire & parler (une par histoire, hors Bunica). Une seule réponse juste par tour. Voir src/engine/conversation.ts.",
+ "conversations": [
+  {
+   "id": "conv.lilia.piata",
+   "ally": "lilia",
+   "level": "A2",
+   "title": {
+    "fr": "À la piață",
+    "en": "At the market"
+   },
+   "turns": [
+    {
+     "say": {
+      "ro": "Bună dimineața! Ce îți pot oferi?",
+      "fr": "Bonjour ! Qu'est-ce que je peux te proposer ?",
+      "en": "Good morning! What can I offer you?"
+     },
+     "choices": [
+      {
+       "ro": "Bună dimineața! Aș vrea niște roșii.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Bună dimineața! Aș vrea niște roșie.",
+       "quality": "presque",
+       "fix": "Bună dimineața! Aș vrea niște roșii.",
+       "note": {
+        "fr": "Au pluriel on dit « roșii » (des tomates). « Roșie » est le singulier.",
+        "en": "In the plural you say “roșii” (tomatoes). “Roșie” is the singular."
+       }
+      },
+      {
+       "ro": "Mulțumesc, am mâncat deja.",
+       "quality": "faux",
+       "fix": "Bună dimineața! Aș vrea niște roșii.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Bonjour ! Qu'est-ce que je peux te proposer ? ». Ta phrase veut dire « Merci, j'ai déjà mangé. ».",
+        "en": "Here, the character says: “Good morning! What can I offer you?”. Your sentence means “Thank you, I have already eaten.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Câte kilograme vrei?",
+      "fr": "Combien de kilos veux-tu ?",
+      "en": "How many kilos do you want?"
+     },
+     "choices": [
+      {
+       "ro": "Două kilograme, te rog.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Doi kilograme, te rog.",
+       "quality": "presque",
+       "fix": "Două kilograme, te rog.",
+       "note": {
+        "fr": "« Kilogram » prend au pluriel les formes du féminin : « două kilograme » (deux kilos), pas « doi ».",
+        "en": "“Kilogram” takes feminine plural forms: “două kilograme” (two kilos), not “doi”."
+       }
+      },
+      {
+       "ro": "Ieri a plouat mult.",
+       "quality": "faux",
+       "fix": "Două kilograme, te rog.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Combien de kilos veux-tu ? ». Ta phrase veut dire « Hier, il a beaucoup plu. ».",
+        "en": "Here, the character says: “How many kilos do you want?”. Your sentence means “Yesterday it rained a lot.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Mai dorești ceva? Am castraveți buni.",
+      "fr": "Tu désires autre chose ? J'ai de bons concombres.",
+      "en": "Do you want anything else? I have good cucumbers."
+     },
+     "choices": [
+      {
+       "ro": "Da, o jumătate de kilogram de castraveți.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Da, o jumătate kilogram de castraveți.",
+       "quality": "presque",
+       "fix": "Da, o jumătate de kilogram de castraveți.",
+       "note": {
+        "fr": "Après « jumătate », on met « de » : « o jumătate de kilogram » (un demi-kilo).",
+        "en": "After “jumătate” you put “de”: “o jumătate de kilogram” (half a kilo)."
+       }
+      },
+      {
+       "ro": "Nu știu unde e stația.",
+       "quality": "faux",
+       "fix": "Da, o jumătate de kilogram de castraveți.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Tu désires autre chose ? J'ai de bons concombres. ». Ta phrase veut dire « Je ne sais pas où est l'arrêt. ».",
+        "en": "Here, the character says: “Do you want anything else? I have good cucumbers.”. Your sentence means “I do not know where the stop is.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Sunt proaspeți, din grădina mea. Îți place mărarul?",
+      "fr": "Ils sont frais, de mon jardin. Tu aimes l'aneth ?",
+      "en": "They are fresh, from my garden. Do you like dill?"
+     },
+     "choices": [
+      {
+       "ro": "Da, îmi place mărarul.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Da, mă place mărarul.",
+       "quality": "presque",
+       "fix": "Da, îmi place mărarul.",
+       "note": {
+        "fr": "Avec « a plăcea », la personne qui aime est au datif : « îmi place » (j'aime), pas « mă place ».",
+        "en": "With “a plăcea”, the person who likes is in the dative: “îmi place” (I like), not “mă place”."
+       }
+      },
+      {
+       "ro": "Eu sunt de la Chișinău.",
+       "quality": "faux",
+       "fix": "Da, îmi place mărarul.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Ils sont frais, de mon jardin. Tu aimes l'aneth ? ». Ta phrase veut dire « Je suis de Chișinău. ».",
+        "en": "Here, the character says: “They are fresh, from my garden. Do you like dill?”. Your sentence means “I am from Chișinău.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Poftim! Mărarul e un cadou de la mine.",
+      "fr": "Voilà ! L'aneth est un cadeau de ma part.",
+      "en": "Here you are! The dill is a gift from me."
+     },
+     "choices": [
+      {
+       "ro": "Vă mulțumesc mult, sunteți foarte amabilă!",
+       "quality": "juste"
+      },
+      {
+       "ro": "Vă mulțumesc mult, ești foarte amabilă!",
+       "quality": "presque",
+       "fix": "Vă mulțumesc mult, sunteți foarte amabilă!",
+       "note": {
+        "fr": "Avec « doamna Lilia », on vouvoie du début à la fin : « sunteți » (vous êtes), pas « ești ».",
+        "en": "With “doamna Lilia” you stay formal from start to finish: “sunteți” (you are), not “ești”."
+       }
+      },
+      {
+       "ro": "Nu, mulțumesc, nu vreau.",
+       "quality": "faux",
+       "fix": "Vă mulțumesc mult, sunteți foarte amabilă!",
+       "note": {
+        "fr": "Ici, le personnage dit : « Voilà ! L'aneth est un cadeau de ma part. ». Ta phrase veut dire « Non merci, je ne veux pas. ».",
+        "en": "Here, the character says: “Here you are! The dill is a gift from me.”. Your sentence means “No thanks, I do not want it.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "În total fac optzeci și cinci de lei.",
+      "fr": "Au total, ça fait quatre-vingt-cinq lei.",
+      "en": "In total it comes to eighty-five lei."
+     },
+     "choices": [
+      {
+       "ro": "Poftiți o sută de lei.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Poftiți o sută lei.",
+       "quality": "presque",
+       "fix": "Poftiți o sută de lei.",
+       "note": {
+        "fr": "Après « sută », on met « de » devant le nom : « o sută de lei ».",
+        "en": "After “sută” you put “de” before the noun: “o sută de lei”."
+       }
+      },
+      {
+       "ro": "Mâine merg la Soroca.",
+       "quality": "faux",
+       "fix": "Poftiți o sută de lei.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Au total, ça fait quatre-vingt-cinq lei. ». Ta phrase veut dire « Demain, je vais à Soroca. ».",
+        "en": "Here, the character says: “In total it comes to eighty-five lei.”. Your sentence means “Tomorrow I am going to Soroca.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Și iată restul: cincisprezece lei. Vrei și o pungă?",
+      "fr": "Et voici la monnaie : quinze lei. Tu veux aussi un sac ?",
+      "en": "And here is your change: fifteen lei. Do you also want a bag?"
+     },
+     "choices": [
+      {
+       "ro": "Da, vă rog, o pungă.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Da, vă rog, un pungă.",
+       "quality": "presque",
+       "fix": "Da, vă rog, o pungă.",
+       "note": {
+        "fr": "« Pungă » est féminin : « o pungă » (un sac).",
+        "en": "“Pungă” is feminine: “o pungă” (a bag)."
+       }
+      },
+      {
+       "ro": "Am doi frați.",
+       "quality": "faux",
+       "fix": "Da, vă rog, o pungă.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Et voici la monnaie : quinze lei. Tu veux aussi un sac ? ». Ta phrase veut dire « J'ai deux frères. ».",
+        "en": "Here, the character says: “And here is your change: fifteen lei. Do you also want a bag?”. Your sentence means “I have two brothers.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Pentru cine cumperi toate astea?",
+      "fr": "Pour qui achètes-tu tout ça ?",
+      "en": "Who are you buying all this for?"
+     },
+     "choices": [
+      {
+       "ro": "Pentru cină. Vine toată familia.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Pentru cină. Vine tot familia.",
+       "quality": "presque",
+       "fix": "Pentru cină. Vine toată familia.",
+       "note": {
+        "fr": "« Familia » est féminin : « toată familia » (toute la famille).",
+        "en": "“Familia” is feminine: “toată familia” (the whole family)."
+       }
+      },
+      {
+       "ro": "Nu mă doare capul.",
+       "quality": "faux",
+       "fix": "Pentru cină. Vine toată familia.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Pour qui achètes-tu tout ça ? ». Ta phrase veut dire « Je n'ai pas mal à la tête. ».",
+        "en": "Here, the character says: “Who are you buying all this for?”. Your sentence means “My head does not hurt.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Ce frumos! Și ce ai de gând să gătești?",
+      "fr": "Comme c'est bien ! Et que comptes-tu cuisiner ?",
+      "en": "How nice! And what are you planning to cook?"
+     },
+     "choices": [
+      {
+       "ro": "Vreau să fac o salată și plăcinte.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Vreau fac o salată și plăcinte.",
+       "quality": "presque",
+       "fix": "Vreau să fac o salată și plăcinte.",
+       "note": {
+        "fr": "Après « vreau », on met « să » puis le verbe : « vreau să fac » (je veux faire).",
+        "en": "After “vreau” you put “să” and the verb: “vreau să fac” (I want to make)."
+       }
+      },
+      {
+       "ro": "Piața e foarte mare.",
+       "quality": "faux",
+       "fix": "Vreau să fac o salată și plăcinte.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Comme c'est bien ! Et que comptes-tu cuisiner ? ». Ta phrase veut dire « Le marché est très grand. ».",
+        "en": "Here, the character says: “How nice! And what are you planning to cook?”. Your sentence means “The market is very big.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Poftă bună! Și spune-i bună ziua lui Andrei din partea mea!",
+      "fr": "Bon appétit ! Et dis bonjour à Andrei de ma part !",
+      "en": "Enjoy your meal! And say hello to Andrei from me!"
+     },
+     "choices": [
+      {
+       "ro": "Mulțumesc, o să-i spun! La revedere!",
+       "quality": "juste"
+      },
+      {
+       "ro": "Mulțumesc, o să spun-i! La revedere!",
+       "quality": "presque",
+       "fix": "Mulțumesc, o să-i spun! La revedere!",
+       "note": {
+        "fr": "Le petit mot « -i » (lui) se place avant le verbe : « o să-i spun » (je lui dirai).",
+        "en": "The little word “-i” (to him) goes before the verb: “o să-i spun” (I will tell him)."
+       }
+      },
+      {
+       "ro": "Bună dimineața, doamnă!",
+       "quality": "faux",
+       "fix": "Mulțumesc, o să-i spun! La revedere!",
+       "note": {
+        "fr": "Ici, le personnage dit : « Bon appétit ! Et dis bonjour à Andrei de ma part ! ». Ta phrase veut dire « Bonjour, madame ! ».",
+        "en": "Here, the character says: “Enjoy your meal! And say hello to Andrei from me!”. Your sentence means “Good morning, madam!”."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conv.nicu.rutiera",
+   "ally": "nicu",
+   "level": "A2",
+   "title": {
+    "fr": "Dans la rutieră",
+    "en": "On the minibus"
+   },
+   "turns": [
+    {
+     "say": {
+      "ro": "Bună dimineața, tinere! Urcă, urcă!",
+      "fr": "Bonjour, jeune homme ! Monte, monte !",
+      "en": "Good morning, young man! Get in, get in!"
+     },
+     "choices": [
+      {
+       "ro": "Bună dimineața! Mă duc în centru.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Bună dimineața! Mă merg în centru.",
+       "quality": "presque",
+       "fix": "Bună dimineața! Mă duc în centru.",
+       "note": {
+        "fr": "On dit « mă duc » ou « merg » (je vais), pas « mă merg ».",
+        "en": "You say “mă duc” or “merg” (I am going), not “mă merg”."
+       }
+      },
+      {
+       "ro": "Am o pisică acasă.",
+       "quality": "faux",
+       "fix": "Bună dimineața! Mă duc în centru.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Bonjour, jeune homme ! Monte, monte ! ». Ta phrase veut dire « J'ai un chat à la maison. ».",
+        "en": "Here, the character says: “Good morning, young man! Get in, get in!”. Your sentence means “I have a cat at home.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Ajungem în douăzeci de minute. Ai bani mărunți?",
+      "fr": "On arrive dans vingt minutes. Tu as de la petite monnaie ?",
+      "en": "We arrive in twenty minutes. Do you have small change?"
+     },
+     "choices": [
+      {
+       "ro": "Da, am zece lei.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Da, am zece leu.",
+       "quality": "presque",
+       "fix": "Da, am zece lei.",
+       "note": {
+        "fr": "Le pluriel de « leu » est « lei » : « zece lei » (dix lei).",
+        "en": "The plural of “leu” is “lei”: “zece lei” (ten lei)."
+       }
+      },
+      {
+       "ro": "Nu mi-e frig.",
+       "quality": "faux",
+       "fix": "Da, am zece lei.",
+       "note": {
+        "fr": "Ici, le personnage dit : « On arrive dans vingt minutes. Tu as de la petite monnaie ? ». Ta phrase veut dire « Je n'ai pas froid. ».",
+        "en": "Here, the character says: “We arrive in twenty minutes. Do you have small change?”. Your sentence means “I am not cold.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Nu poți ajunge la mine. Dă banii doamnei din față!",
+      "fr": "Tu ne peux pas m'atteindre. Donne l'argent à la dame de devant !",
+      "en": "You cannot reach me. Give the money to the lady in front!"
+     },
+     "choices": [
+      {
+       "ro": "Doamnă, vă rog, dați banii lui nea Nicu.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Doamnă, vă rog, dați banii la nea Nicu.",
+       "quality": "presque",
+       "fix": "Doamnă, vă rog, dați banii lui nea Nicu.",
+       "note": {
+        "fr": "Pour dire « à quelqu'un » avec un nom de personne, on met « lui » : « lui nea Nicu ».",
+        "en": "To say “to someone” with a person's name, use “lui”: “lui nea Nicu”."
+       }
+      },
+      {
+       "ro": "Mi-e foame.",
+       "quality": "faux",
+       "fix": "Doamnă, vă rog, dați banii lui nea Nicu.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Tu ne peux pas m'atteindre. Donne l'argent à la dame de devant ! ». Ta phrase veut dire « J'ai faim. ».",
+        "en": "Here, the character says: “You cannot reach me. Give the money to the lady in front!”. Your sentence means “I am hungry.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Ai grijă, frânez! Ține-te de bară!",
+      "fr": "Attention, je freine ! Tiens-toi à la barre !",
+      "en": "Careful, I am braking! Hold on to the bar!"
+     },
+     "choices": [
+      {
+       "ro": "Mulțumesc, mă țin bine!",
+       "quality": "juste"
+      },
+      {
+       "ro": "Mulțumesc, mă ține bine!",
+       "quality": "presque",
+       "fix": "Mulțumesc, mă țin bine!",
+       "note": {
+        "fr": "Tu parles de toi : « mă țin » (je me tiens). « Mă ține » voudrait dire « il me tient ».",
+        "en": "You are talking about yourself: “mă țin” (I hold on). “Mă ține” would mean “he holds me”."
+       }
+      },
+      {
+       "ro": "Nu, mulțumesc, nu beau cafea.",
+       "quality": "faux",
+       "fix": "Mulțumesc, mă țin bine!",
+       "note": {
+        "fr": "Ici, le personnage dit : « Attention, je freine ! Tiens-toi à la barre ! ». Ta phrase veut dire « Non merci, je ne bois pas de café. ».",
+        "en": "Here, the character says: “Careful, I am braking! Hold on to the bar!”. Your sentence means “No thanks, I do not drink coffee.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Unde cobori? La Piața Centrală sau mai departe?",
+      "fr": "Où descends-tu ? À la Piața Centrală ou plus loin ?",
+      "en": "Where are you getting off? At Piața Centrală or further?"
+     },
+     "choices": [
+      {
+       "ro": "Cobor la Piața Centrală, vă rog.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Cobor la Piața Centrală, te rog.",
+       "quality": "presque",
+       "fix": "Cobor la Piața Centrală, vă rog.",
+       "note": {
+        "fr": "Nea Nicu est plus âgé : on le vouvoie, « vă rog » (je vous prie).",
+        "en": "Nea Nicu is older: you address him formally, “vă rog” (please)."
+       }
+      },
+      {
+       "ro": "Rutiera e galbenă.",
+       "quality": "faux",
+       "fix": "Cobor la Piața Centrală, vă rog.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Où descends-tu ? À la Piața Centrală ou plus loin ? ». Ta phrase veut dire « Le minibus est jaune. ».",
+        "en": "Here, the character says: “Where are you getting off? At Piața Centrală or further?”. Your sentence means “The minibus is yellow.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Bine. Cu Andrei ai întâlnire?",
+      "fr": "D'accord. Tu as rendez-vous avec Andrei ?",
+      "en": "All right. Are you meeting Andrei?"
+     },
+     "choices": [
+      {
+       "ro": "Da, bem o cafea împreună.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Da, bem un cafea împreună.",
+       "quality": "presque",
+       "fix": "Da, bem o cafea împreună.",
+       "note": {
+        "fr": "« Cafea » est féminin : « o cafea » (un café).",
+        "en": "“Cafea” is feminine: “o cafea” (a coffee)."
+       }
+      },
+      {
+       "ro": "Eu vin de la Soroca.",
+       "quality": "faux",
+       "fix": "Da, bem o cafea împreună.",
+       "note": {
+        "fr": "Ici, le personnage dit : « D'accord. Tu as rendez-vous avec Andrei ? ». Ta phrase veut dire « Je viens de Soroca. ».",
+        "en": "Here, the character says: “All right. Are you meeting Andrei?”. Your sentence means “I come from Soroca.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Andrei e băiat bun. Îl știu de mic.",
+      "fr": "Andrei est un bon garçon. Je le connais depuis petit.",
+      "en": "Andrei is a good lad. I have known him since he was little."
+     },
+     "choices": [
+      {
+       "ro": "Și eu îl cunosc de un an.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Și eu cunosc el de un an.",
+       "quality": "presque",
+       "fix": "Și eu îl cunosc de un an.",
+       "note": {
+        "fr": "Le pronom « îl » (le) se place avant le verbe : « îl cunosc » (je le connais).",
+        "en": "The pronoun “îl” (him) goes before the verb: “îl cunosc” (I know him)."
+       }
+      },
+      {
+       "ro": "Nu știu să înot.",
+       "quality": "faux",
+       "fix": "Și eu îl cunosc de un an.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Andrei est un bon garçon. Je le connais depuis petit. ». Ta phrase veut dire « Je ne sais pas nager. ».",
+        "en": "Here, the character says: “Andrei is a good lad. I have known him since he was little.”. Your sentence means “I cannot swim.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Ține minte: în rutieră, restul vine mereu înapoi!",
+      "fr": "Retiens : dans la rutieră, la monnaie revient toujours !",
+      "en": "Remember: on the minibus, the change always comes back!"
+     },
+     "choices": [
+      {
+       "ro": "Am văzut! Am primit restul, mulțumesc.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Am văzut! Am primit rest, mulțumesc.",
+       "quality": "presque",
+       "fix": "Am văzut! Am primit restul, mulțumesc.",
+       "note": {
+        "fr": "On parle de la monnaie précise qu'on te rend : « restul » (la monnaie), avec l'article collé au nom.",
+        "en": "You mean the specific change you are given back: “restul” (the change), with the article attached."
+       }
+      },
+      {
+       "ro": "Eu nu merg la muncă.",
+       "quality": "faux",
+       "fix": "Am văzut! Am primit restul, mulțumesc.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Retiens : dans la rutieră, la monnaie revient toujours ! ». Ta phrase veut dire « Je ne vais pas au travail. ».",
+        "en": "Here, the character says: “Remember: on the minibus, the change always comes back!”. Your sentence means “I am not going to work.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Mă opresc la semafor. Ți-e cald? Deschid geamul?",
+      "fr": "Je m'arrête au feu. Tu as chaud ? J'ouvre la fenêtre ?",
+      "en": "I am stopping at the lights. Are you hot? Shall I open the window?"
+     },
+     "choices": [
+      {
+       "ro": "Da, deschideți geamul, vă rog.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Da, deschide geamul, vă rog.",
+       "quality": "presque",
+       "fix": "Da, deschideți geamul, vă rog.",
+       "note": {
+        "fr": "Avec « vă rog », on reste poli jusqu'au bout : « deschideți » (ouvrez).",
+        "en": "With “vă rog” you stay polite all the way: “deschideți” (open)."
+       }
+      },
+      {
+       "ro": "Nu, mulțumesc, am mâncat.",
+       "quality": "faux",
+       "fix": "Da, deschideți geamul, vă rog.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Je m'arrête au feu. Tu as chaud ? J'ouvre la fenêtre ? ». Ta phrase veut dire « Non merci, j'ai mangé. ».",
+        "en": "Here, the character says: “I am stopping at the lights. Are you hot? Shall I open the window?”. Your sentence means “No thanks, I have eaten.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Gata, am ajuns! Mergi cu bine, tinere!",
+      "fr": "Voilà, on est arrivés ! Bonne route, jeune homme !",
+      "en": "Here we are! Go well, young man!"
+     },
+     "choices": [
+      {
+       "ro": "Mulțumesc, la revedere, nea Nicu!",
+       "quality": "juste"
+      },
+      {
+       "ro": "Mulțumesc, la revederea, nea Nicu!",
+       "quality": "presque",
+       "fix": "Mulțumesc, la revedere, nea Nicu!",
+       "note": {
+        "fr": "L'expression est figée : « la revedere » (au revoir), sans « a » à la fin.",
+        "en": "The expression is fixed: “la revedere” (goodbye), with no “a” at the end."
+       }
+      },
+      {
+       "ro": "Bună dimineața, nea Nicu!",
+       "quality": "faux",
+       "fix": "Mulțumesc, la revedere, nea Nicu!",
+       "note": {
+        "fr": "Ici, le personnage dit : « Voilà, on est arrivés ! Bonne route, jeune homme ! ». Ta phrase veut dire « Bonjour, nea Nicu ! ».",
+        "en": "Here, the character says: “Here we are! Go well, young man!”. Your sentence means “Good morning, nea Nicu!”."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conv.nanas.petitul",
+   "ally": "nanas",
+   "level": "A2",
+   "title": {
+    "fr": "Le pețit",
+    "en": "The proposal visit"
+   },
+   "turns": [
+    {
+     "say": {
+      "ro": "Léo, ești gata? Mergem la Strășeni, la părinții Irinei.",
+      "fr": "Léo, tu es prêt ? On va à Strășeni, chez les parents d'Irina.",
+      "en": "Léo, are you ready? We are going to Strășeni, to Irina's parents."
+     },
+     "choices": [
+      {
+       "ro": "Da, sunt gata. Ce facem acolo?",
+       "quality": "juste"
+      },
+      {
+       "ro": "Da, eu gata. Ce facem acolo?",
+       "quality": "presque",
+       "fix": "Da, sunt gata. Ce facem acolo?",
+       "note": {
+        "fr": "Il faut le verbe « a fi » : « sunt gata » (je suis prêt).",
+        "en": "You need the verb “a fi”: “sunt gata” (I am ready)."
+       }
+      },
+      {
+       "ro": "Am o mașină nouă.",
+       "quality": "faux",
+       "fix": "Da, sunt gata. Ce facem acolo?",
+       "note": {
+        "fr": "Ici, le personnage dit : « Léo, tu es prêt ? On va à Strășeni, chez les parents d'Irina. ». Ta phrase veut dire « J'ai une voiture neuve. ».",
+        "en": "Here, the character says: “Léo, are you ready? We are going to Strășeni, to Irina's parents.”. Your sentence means “I have a new car.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Azi e pețitul. Eu vorbesc în numele familiei lui Andrei.",
+      "fr": "Aujourd'hui, c'est le pețit. Je parle au nom de la famille d'Andrei.",
+      "en": "Today is the pețit. I speak on behalf of Andrei's family."
+     },
+     "choices": [
+      {
+       "ro": "Înțeleg. Eu ce trebuie să fac?",
+       "quality": "juste"
+      },
+      {
+       "ro": "Înțeleg. Eu ce trebuie fac?",
+       "quality": "presque",
+       "fix": "Înțeleg. Eu ce trebuie să fac?",
+       "note": {
+        "fr": "Après « trebuie », on met « să » puis le verbe : « trebuie să fac » (je dois faire).",
+        "en": "After “trebuie” you put “să” and the verb: “trebuie să fac” (I must do)."
+       }
+      },
+      {
+       "ro": "Îmi place vinul roșu.",
+       "quality": "faux",
+       "fix": "Înțeleg. Eu ce trebuie să fac?",
+       "note": {
+        "fr": "Ici, le personnage dit : « Aujourd'hui, c'est le pețit. Je parle au nom de la famille d'Andrei. ». Ta phrase veut dire « J'aime le vin rouge. ».",
+        "en": "Here, the character says: “Today is the pețit. I speak on behalf of Andrei's family.”. Your sentence means “I like red wine.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Tu stai liniștit lângă Andrei și saluți frumos. Cum o saluți pe mama Irinei?",
+      "fr": "Toi, tu restes tranquille près d'Andrei et tu salues poliment. Comment salues-tu la mère d'Irina ?",
+      "en": "You stay calm next to Andrei and greet politely. How do you greet Irina's mother?"
+     },
+     "choices": [
+      {
+       "ro": "Bună seara, doamnă! Mă bucur să vă cunosc.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Bună seara, doamnă! Mă bucur să te cunosc.",
+       "quality": "presque",
+       "fix": "Bună seara, doamnă! Mă bucur să vă cunosc.",
+       "note": {
+        "fr": "Avec une dame que tu ne connais pas, on dit « vă » (vous), pas « te ».",
+        "en": "With a lady you do not know, you say “vă” (formal you), not “te”."
+       }
+      },
+      {
+       "ro": "La mulți ani, doamnă!",
+       "quality": "faux",
+       "fix": "Bună seara, doamnă! Mă bucur să vă cunosc.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Toi, tu restes tranquille près d'Andrei et tu salues poliment. Comment salues-tu la mère d'Irina ? ». Ta phrase veut dire « Joyeux anniversaire, madame ! ».",
+        "en": "Here, the character says: “You stay calm next to Andrei and greet politely. How do you greet Irina's mother?”. Your sentence means “Happy birthday, madam!”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Bravo. Domnul Petru, tatăl Irinei, e mai serios. Ce-i spui când îți strânge mâna?",
+      "fr": "Bravo. Monsieur Petru, le père d'Irina, est plus sérieux. Que lui dis-tu quand il te serre la main ?",
+      "en": "Well done. Mr Petru, Irina's father, is more serious. What do you say when he shakes your hand?"
+     },
+     "choices": [
+      {
+       "ro": "Îmi pare bine, domnule Petru.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Îmi pare bine, domnul Petru.",
+       "quality": "presque",
+       "fix": "Îmi pare bine, domnule Petru.",
+       "note": {
+        "fr": "Quand on s'adresse à quelqu'un, le nom change : « domnule Petru » (vocatif).",
+        "en": "When you speak to someone, the noun changes: “domnule Petru” (vocative)."
+       }
+      },
+      {
+       "ro": "Nu mai am bani.",
+       "quality": "faux",
+       "fix": "Îmi pare bine, domnule Petru.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Bravo. Monsieur Petru, le père d'Irina, est plus sérieux. Que lui dis-tu quand il te serre la main ? ». Ta phrase veut dire « Je n'ai plus d'argent. ».",
+        "en": "Here, the character says: “Well done. Mr Petru, Irina's father, is more serious. What do you say when he shakes your hand?”. Your sentence means “I have no more money.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Foarte bine. Intrăm. Masa e pusă. Ce spui despre sarmale?",
+      "fr": "Très bien. On entre. La table est mise. Que dis-tu des sarmale ?",
+      "en": "Very good. We go in. The table is set. What do you say about the sarmale?"
+     },
+     "choices": [
+      {
+       "ro": "Sarmalele miros minunat!",
+       "quality": "juste"
+      },
+      {
+       "ro": "Sarmalele miroși minunat!",
+       "quality": "presque",
+       "fix": "Sarmalele miros minunat!",
+       "note": {
+        "fr": "Le sujet « sarmalele » est au pluriel : « miros » (elles sentent), pas « miroși » (tu sens).",
+        "en": "The subject “sarmalele” is plural: “miros” (they smell), not “miroși” (you smell)."
+       }
+      },
+      {
+       "ro": "Eu merg la culcare.",
+       "quality": "faux",
+       "fix": "Sarmalele miros minunat!",
+       "note": {
+        "fr": "Ici, le personnage dit : « Très bien. On entre. La table est mise. Que dis-tu des sarmale ? ». Ta phrase veut dire « Je vais me coucher. ».",
+        "en": "Here, the character says: “Very good. We go in. The table is set. What do you say about the sarmale?”. Your sentence means “I am going to bed.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Acum Andrei o întreabă pe Irina. Ea spune: «Da». Ce spui tu?",
+      "fr": "Maintenant Andrei interroge Irina. Elle dit : « Oui ». Que dis-tu ?",
+      "en": "Now Andrei asks Irina. She says: “Yes”. What do you say?"
+     },
+     "choices": [
+      {
+       "ro": "Felicitări! Vă urez multă fericire!",
+       "quality": "juste"
+      },
+      {
+       "ro": "Felicitări! Te urez multă fericire!",
+       "quality": "presque",
+       "fix": "Felicitări! Vă urez multă fericire!",
+       "note": {
+        "fr": "Tu parles aux deux fiancés : « vă urez » (je vous souhaite).",
+        "en": "You are speaking to both of them: “vă urez” (I wish you)."
+       }
+      },
+      {
+       "ro": "Pa, pa, ne vedem mâine!",
+       "quality": "faux",
+       "fix": "Felicitări! Vă urez multă fericire!",
+       "note": {
+        "fr": "Ici, le personnage dit : « Maintenant Andrei interroge Irina. Elle dit : « Oui ». Que dis-tu ? ». Ta phrase veut dire « Salut, à demain ! ».",
+        "en": "Here, the character says: “Now Andrei asks Irina. She says: “Yes”. What do you say?”. Your sentence means “Bye bye, see you tomorrow!”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Mama Irinei plânge de bucurie. Ce-i spui?",
+      "fr": "La mère d'Irina pleure de joie. Que lui dis-tu ?",
+      "en": "Irina's mother is crying with joy. What do you say to her?"
+     },
+     "choices": [
+      {
+       "ro": "Nu plângeți, doamnă, e o zi frumoasă!",
+       "quality": "juste"
+      },
+      {
+       "ro": "Nu plângi, doamnă, e o zi frumoasă!",
+       "quality": "presque",
+       "fix": "Nu plângeți, doamnă, e o zi frumoasă!",
+       "note": {
+        "fr": "Pour dire « ne pleurez pas » à une dame, on emploie « nu plângeți ».",
+        "en": "To tell a lady “do not cry”, use “nu plângeți”."
+       }
+      },
+      {
+       "ro": "Mi-e sete, dați-mi apă.",
+       "quality": "faux",
+       "fix": "Nu plângeți, doamnă, e o zi frumoasă!",
+       "note": {
+        "fr": "Ici, le personnage dit : « La mère d'Irina pleure de joie. Que lui dis-tu ? ». Ta phrase veut dire « J'ai soif, donnez-moi de l'eau. ».",
+        "en": "Here, the character says: “Irina's mother is crying with joy. What do you say to her?”. Your sentence means “I am thirsty, give me some water.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Acum familiile vorbesc despre nuntă. Când ar fi mai frumos?",
+      "fr": "Maintenant les familles parlent du mariage. Quand serait-ce le plus beau ?",
+      "en": "Now the families talk about the wedding. When would it be nicest?"
+     },
+     "choices": [
+      {
+       "ro": "Cred că toamna e cea mai frumoasă.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Cred că toamna e cel mai frumoasă.",
+       "quality": "presque",
+       "fix": "Cred că toamna e cea mai frumoasă.",
+       "note": {
+        "fr": "« Toamna » est féminin : « cea mai frumoasă » (la plus belle).",
+        "en": "“Toamna” is feminine: “cea mai frumoasă” (the most beautiful)."
+       }
+      },
+      {
+       "ro": "Eu am un câine.",
+       "quality": "faux",
+       "fix": "Cred că toamna e cea mai frumoasă.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Maintenant les familles parlent du mariage. Quand serait-ce le plus beau ? ». Ta phrase veut dire « J'ai un chien. ».",
+        "en": "Here, the character says: “Now the families talk about the wedding. When would it be nicest?”. Your sentence means “I have a dog.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Și unde ar fi frumos să facem nunta?",
+      "fr": "Et où serait-ce bien de faire le mariage ?",
+      "en": "And where would it be nice to hold the wedding?"
+     },
+     "choices": [
+      {
+       "ro": "Într-un restaurant mare, cu multă muzică.",
+       "quality": "juste"
+      },
+      {
+       "ro": "În un restaurant mare, cu multă muzică.",
+       "quality": "presque",
+       "fix": "Într-un restaurant mare, cu multă muzică.",
+       "note": {
+        "fr": "« În » et « un » se soudent : « într-un » (dans un).",
+        "en": "“În” and “un” join together: “într-un” (in a)."
+       }
+      },
+      {
+       "ro": "Nu mă pricep la fotbal.",
+       "quality": "faux",
+       "fix": "Într-un restaurant mare, cu multă muzică.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Et où serait-ce bien de faire le mariage ? ». Ta phrase veut dire « Je ne m'y connais pas en foot. ».",
+        "en": "Here, the character says: “And where would it be nice to hold the wedding?”. Your sentence means “I do not know much about football.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Mulțumesc, Léo. Te-ai purtat frumos azi. Mergem acasă?",
+      "fr": "Merci, Léo. Tu t'es bien tenu aujourd'hui. On rentre ?",
+      "en": "Thank you, Léo. You behaved well today. Shall we go home?"
+     },
+     "choices": [
+      {
+       "ro": "Da, mergem. A fost o seară frumoasă!",
+       "quality": "juste"
+      },
+      {
+       "ro": "Da, mergem. A fost un seară frumoasă!",
+       "quality": "presque",
+       "fix": "Da, mergem. A fost o seară frumoasă!",
+       "note": {
+        "fr": "« Seară » est féminin : « o seară » (une soirée).",
+        "en": "“Seară” is feminine: “o seară” (an evening)."
+       }
+      },
+      {
+       "ro": "Nu, nu am mâncat nimic.",
+       "quality": "faux",
+       "fix": "Da, mergem. A fost o seară frumoasă!",
+       "note": {
+        "fr": "Ici, le personnage dit : « Merci, Léo. Tu t'es bien tenu aujourd'hui. On rentre ? ». Ta phrase veut dire « Non, je n'ai rien mangé. ».",
+        "en": "Here, the character says: “Thank you, Léo. You behaved well today. Shall we go home?”. Your sentence means “No, I have eaten nothing.”."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conv.nicu.soroca",
+   "ally": "nicu",
+   "level": "A2",
+   "title": {
+    "fr": "À la gare routière",
+    "en": "At the bus station"
+   },
+   "turns": [
+    {
+     "say": {
+      "ro": "Bună dimineața! Ai bilet pentru cursa spre Soroca?",
+      "fr": "Bonjour ! Tu as un billet pour le bus de Soroca ?",
+      "en": "Good morning! Do you have a ticket for the Soroca bus?"
+     },
+     "choices": [
+      {
+       "ro": "Bună dimineața! Da, am un bilet.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Bună dimineața! Da, am o bilet.",
+       "quality": "presque",
+       "fix": "Bună dimineața! Da, am un bilet.",
+       "note": {
+        "fr": "« Bilet » est masculin : « un bilet » (un billet).",
+        "en": "“Bilet” is masculine: “un bilet” (a ticket)."
+       }
+      },
+      {
+       "ro": "Nu, nu mi-e frig.",
+       "quality": "faux",
+       "fix": "Bună dimineața! Da, am un bilet.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Bonjour ! Tu as un billet pour le bus de Soroca ? ». Ta phrase veut dire « Non, je n'ai pas froid. ».",
+        "en": "Here, the character says: “Good morning! Do you have a ticket for the Soroca bus?”. Your sentence means “No, I am not cold.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Bine. Ai bagaj?",
+      "fr": "D'accord. Tu as des bagages ?",
+      "en": "All right. Do you have luggage?"
+     },
+     "choices": [
+      {
+       "ro": "Am un bagaj mic și un borcan.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Am o bagaj mic și un borcan.",
+       "quality": "presque",
+       "fix": "Am un bagaj mic și un borcan.",
+       "note": {
+        "fr": "« Bagaj » est masculin : « un bagaj mic » (un petit bagage).",
+        "en": "“Bagaj” is masculine: “un bagaj mic” (a small bag)."
+       }
+      },
+      {
+       "ro": "Eu merg acasă.",
+       "quality": "faux",
+       "fix": "Am un bagaj mic și un borcan.",
+       "note": {
+        "fr": "Ici, le personnage dit : « D'accord. Tu as des bagages ? ». Ta phrase veut dire « Je rentre à la maison. ».",
+        "en": "Here, the character says: “All right. Do you have luggage?”. Your sentence means “I am going home.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Ce ai în borcan?",
+      "fr": "Qu'est-ce que tu as dans le bocal ?",
+      "en": "What do you have in the jar?"
+     },
+     "choices": [
+      {
+       "ro": "E dulceață de caise pentru cumătra Tania.",
+       "quality": "juste"
+      },
+      {
+       "ro": "E dulceață pentru cumătra Tania, ea e de caise.",
+       "quality": "presque",
+       "fix": "E dulceață de caise pentru cumătra Tania.",
+       "note": {
+        "fr": "Dis simplement « dulceață de caise » (confiture d'abricots) ; la phrase du milieu est trop lourde.",
+        "en": "Simply say “dulceață de caise” (apricot jam); the middle sentence is clumsy."
+       }
+      },
+      {
+       "ro": "Borcanul e foarte scump.",
+       "quality": "faux",
+       "fix": "E dulceață de caise pentru cumătra Tania.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Qu'est-ce que tu as dans le bocal ? ». Ta phrase veut dire « Le bocal est très cher. ».",
+        "en": "Here, the character says: “What do you have in the jar?”. Your sentence means “The jar is very expensive.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Tania se bucură mult de dulceață. Știi cât durează drumul?",
+      "fr": "Tania est ravie de la confiture. Tu sais combien de temps dure le trajet ?",
+      "en": "Tania loves jam. Do you know how long the trip takes?"
+     },
+     "choices": [
+      {
+       "ro": "Cred că durează trei ore.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Cred că durează trei oră.",
+       "quality": "presque",
+       "fix": "Cred că durează trei ore.",
+       "note": {
+        "fr": "Après « trei », le nom est au pluriel : « trei ore » (trois heures).",
+        "en": "After “trei” the noun is plural: “trei ore” (three hours)."
+       }
+      },
+      {
+       "ro": "Cred că e ora șase.",
+       "quality": "faux",
+       "fix": "Cred că durează trei ore.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Tania est ravie de la confiture. Tu sais combien de temps dure le trajet ? ». Ta phrase veut dire « Je crois qu'il est six heures. ».",
+        "en": "Here, the character says: “Tania loves jam. Do you know how long the trip takes?”. Your sentence means “I think it is six o'clock.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Așa e. Te așezi la geam sau lângă ușă?",
+      "fr": "C'est ça. Tu t'assieds près de la fenêtre ou près de la porte ?",
+      "en": "That is right. Do you sit by the window or by the door?"
+     },
+     "choices": [
+      {
+       "ro": "Mă așez la geam, să văd dealurile.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Mă așez la geam, să văz dealurile.",
+       "quality": "presque",
+       "fix": "Mă așez la geam, să văd dealurile.",
+       "note": {
+        "fr": "Avec « să », le verbe « a vedea » donne « să văd » (pour que je voie).",
+        "en": "With “să”, the verb “a vedea” becomes “să văd” (so that I see)."
+       }
+      },
+      {
+       "ro": "Mi-e foame acum.",
+       "quality": "faux",
+       "fix": "Mă așez la geam, să văd dealurile.",
+       "note": {
+        "fr": "Ici, le personnage dit : « C'est ça. Tu t'assieds près de la fenêtre ou près de la porte ? ». Ta phrase veut dire « J'ai faim maintenant. ».",
+        "en": "Here, the character says: “That is right. Do you sit by the window or by the door?”. Your sentence means “I am hungry now.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Uite, urcă o bătrână cu un coș de ouă. Nu mai e niciun loc liber! Ce faci?",
+      "fr": "Regarde, une vieille dame monte avec un panier d'œufs. Plus aucune place libre ! Que fais-tu ?",
+      "en": "Look, an old lady gets on with a basket of eggs. There is no free seat left! What do you do?"
+     },
+     "choices": [
+      {
+       "ro": "Mă ridic și îi dau locul.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Mă ridic și dau ei locul.",
+       "quality": "presque",
+       "fix": "Mă ridic și îi dau locul.",
+       "note": {
+        "fr": "« Lui / ei » se dit « îi » et se place avant le verbe : « îi dau » (je lui donne).",
+        "en": "“To him / to her” is “îi” and goes before the verb: “îi dau” (I give her)."
+       }
+      },
+      {
+       "ro": "Mă așez și dorm.",
+       "quality": "faux",
+       "fix": "Mă ridic și îi dau locul.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Regarde, une vieille dame monte avec un panier d'œufs. Plus aucune place libre ! Que fais-tu ? ». Ta phrase veut dire « Je m'assois et je dors. ».",
+        "en": "Here, the character says: “Look, an old lady gets on with a basket of eggs. There is no free seat left! What do you do?”. Your sentence means “I sit down and sleep.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Bravo! Bătrâna zâmbește și întreabă: «De unde ești, tinere?»",
+      "fr": "Bravo ! La vieille dame sourit et demande : « D'où es-tu, jeune homme ? »",
+      "en": "Well done! The old lady smiles and asks: “Where are you from, young man?”"
+     },
+     "choices": [
+      {
+       "ro": "Sunt din Franța, dar vin des în Moldova.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Sunt din Franța, dar vin des la Moldova.",
+       "quality": "presque",
+       "fix": "Sunt din Franța, dar vin des în Moldova.",
+       "note": {
+        "fr": "Avec un pays, on dit « în » : « în Moldova » (en Moldavie).",
+        "en": "With a country you say “în”: “în Moldova” (to Moldova)."
+       }
+      },
+      {
+       "ro": "Coșul e plin de ouă.",
+       "quality": "faux",
+       "fix": "Sunt din Franța, dar vin des în Moldova.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Bravo ! La vieille dame sourit et demande : « D'où es-tu, jeune homme ? » ». Ta phrase veut dire « Le panier est plein d'œufs. ».",
+        "en": "Here, the character says: “Well done! The old lady smiles and asks: “Where are you from, young man?””. Your sentence means “The basket is full of eggs.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Uite pe deal! Vezi ceva alb și înalt?",
+      "fr": "Regarde sur la colline ! Tu vois quelque chose de blanc et de haut ?",
+      "en": "Look on the hill! Can you see something white and tall?"
+     },
+     "choices": [
+      {
+       "ro": "Da, văd o biserică albă.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Da, văd un biserică albă.",
+       "quality": "presque",
+       "fix": "Da, văd o biserică albă.",
+       "note": {
+        "fr": "« Biserică » est féminin : « o biserică » (une église).",
+        "en": "“Biserică” is feminine: “o biserică” (a church)."
+       }
+      },
+      {
+       "ro": "Nu mi-e somn.",
+       "quality": "faux",
+       "fix": "Da, văd o biserică albă.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Regarde sur la colline ! Tu vois quelque chose de blanc et de haut ? ». Ta phrase veut dire « Je n'ai pas sommeil. ».",
+        "en": "Here, the character says: “Look on the hill! Can you see something white and tall?”. Your sentence means “I am not sleepy.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Am ajuns la Soroca! Unde mergi mai departe?",
+      "fr": "On est arrivés à Soroca ! Où vas-tu ensuite ?",
+      "en": "We have arrived in Soroca! Where are you going next?"
+     },
+     "choices": [
+      {
+       "ro": "Merg la cetate, apoi la cumătra Tania.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Merg la cetate, apoi pe cumătra Tania.",
+       "quality": "presque",
+       "fix": "Merg la cetate, apoi la cumătra Tania.",
+       "note": {
+        "fr": "Pour aller chez quelqu'un on dit « la » : « la cumătra Tania » (chez Tania).",
+        "en": "To go to someone's place you say “la”: “la cumătra Tania” (to Tania's)."
+       }
+      },
+      {
+       "ro": "Mâncăm sarmale.",
+       "quality": "faux",
+       "fix": "Merg la cetate, apoi la cumătra Tania.",
+       "note": {
+        "fr": "Ici, le personnage dit : « On est arrivés à Soroca ! Où vas-tu ensuite ? ». Ta phrase veut dire « Nous mangeons des sarmale. ».",
+        "en": "Here, the character says: “We have arrived in Soroca! Where are you going next?”. Your sentence means “We are eating sarmale.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Drum bun, Léo! Ultima cursă spre Chișinău pleacă la cinci.",
+      "fr": "Bonne route, Léo ! Le dernier bus pour Chișinău part à cinq heures.",
+      "en": "Safe trip, Léo! The last bus to Chișinău leaves at five."
+     },
+     "choices": [
+      {
+       "ro": "Mulțumesc! Voi fi la timp.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Mulțumesc! Voi fi în timp.",
+       "quality": "presque",
+       "fix": "Mulțumesc! Voi fi la timp.",
+       "note": {
+        "fr": "« La timp » veut dire « à l'heure ».",
+        "en": "“La timp” means “on time”."
+       }
+      },
+      {
+       "ro": "Nu am bilet pentru mâine.",
+       "quality": "faux",
+       "fix": "Mulțumesc! Voi fi la timp.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Bonne route, Léo ! Le dernier bus pour Chișinău part à cinq heures. ». Ta phrase veut dire « Je n'ai pas de billet pour demain. ».",
+        "en": "Here, the character says: “Safe trip, Léo! The last bus to Chișinău leaves at five.”. Your sentence means “I have no ticket for tomorrow.”."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conv.cumatra.cafea",
+   "ally": "cumatra",
+   "level": "A2",
+   "title": {
+    "fr": "Un café chez Tania",
+    "en": "Coffee at Tania's"
+   },
+   "turns": [
+    {
+     "say": {
+      "ro": "Ah, Léo! Intră, intră! Bunica ți-a dat ceva pentru mine?",
+      "fr": "Ah, Léo ! Entre, entre ! Mamie t'a donné quelque chose pour moi ?",
+      "en": "Ah, Léo! Come in, come in! Did Grandma give you something for me?"
+     },
+     "choices": [
+      {
+       "ro": "Da, v-am adus dulceață de caise.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Da, te-am adus dulceață de caise.",
+       "quality": "presque",
+       "fix": "Da, v-am adus dulceață de caise.",
+       "note": {
+        "fr": "Avec une dame plus âgée, on vouvoie : « v-am adus » (je vous ai apporté).",
+        "en": "With an older lady you stay formal: “v-am adus” (I brought you)."
+       }
+      },
+      {
+       "ro": "Nu, am venit cu mașina.",
+       "quality": "faux",
+       "fix": "Da, v-am adus dulceață de caise.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Ah, Léo ! Entre, entre ! Mamie t'a donné quelque chose pour moi ? ». Ta phrase veut dire « Non, je suis venu en voiture. ».",
+        "en": "Here, the character says: “Ah, Léo! Come in, come in! Did Grandma give you something for me?”. Your sentence means “No, I came by car.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Ce bunică minunată! Stai jos. Vrei o cafea?",
+      "fr": "Quelle merveilleuse grand-mère ! Assieds-toi. Tu veux un café ?",
+      "en": "What a wonderful grandmother! Sit down. Would you like a coffee?"
+     },
+     "choices": [
+      {
+       "ro": "Da, o cafea, vă rog.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Da, un cafea, vă rog.",
+       "quality": "presque",
+       "fix": "Da, o cafea, vă rog.",
+       "note": {
+        "fr": "« Cafea » est féminin : « o cafea » (un café).",
+        "en": "“Cafea” is feminine: “o cafea” (a coffee)."
+       }
+      },
+      {
+       "ro": "Poarta e verde.",
+       "quality": "faux",
+       "fix": "Da, o cafea, vă rog.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Quelle merveilleuse grand-mère ! Assieds-toi. Tu veux un café ? ». Ta phrase veut dire « Le portail est vert. ».",
+        "en": "Here, the character says: “What a wonderful grandmother! Sit down. Would you like a coffee?”. Your sentence means “The gate is green.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Cu zahăr sau fără?",
+      "fr": "Avec du sucre ou sans ?",
+      "en": "With sugar or without?"
+     },
+     "choices": [
+      {
+       "ro": "Fără zahăr, vă rog.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Fără zahărul, vă rog.",
+       "quality": "presque",
+       "fix": "Fără zahăr, vă rog.",
+       "note": {
+        "fr": "Après « fără », pas d'article : « fără zahăr » (sans sucre).",
+        "en": "After “fără” there is no article: “fără zahăr” (without sugar)."
+       }
+      },
+      {
+       "ro": "Zahărul e dulce.",
+       "quality": "faux",
+       "fix": "Fără zahăr, vă rog.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Avec du sucre ou sans ? ». Ta phrase veut dire « Le sucre est sucré. ».",
+        "en": "Here, the character says: “With sugar or without?”. Your sentence means “Sugar is sweet.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Cum e viața la Chișinău? Lucrezi mult?",
+      "fr": "Comment est la vie à Chișinău ? Tu travailles beaucoup ?",
+      "en": "How is life in Chișinău? Do you work a lot?"
+     },
+     "choices": [
+      {
+       "ro": "Lucrez destul de mult, dar sunt mulțumit.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Lucrez destul de mult, dar sunt mulțumită.",
+       "quality": "presque",
+       "fix": "Lucrez destul de mult, dar sunt mulțumit.",
+       "note": {
+        "fr": "Tu es un homme : « mulțumit » (satisfait). « Mulțumită » est le féminin.",
+        "en": "You are a man: “mulțumit” (satisfied). “Mulțumită” is the feminine."
+       }
+      },
+      {
+       "ro": "Eu am doi frați și o soră.",
+       "quality": "faux",
+       "fix": "Lucrez destul de mult, dar sunt mulțumit.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Comment est la vie à Chișinău ? Tu travailles beaucoup ? ». Ta phrase veut dire « J'ai deux frères et une sœur. ».",
+        "en": "Here, the character says: “How is life in Chișinău? Do you work a lot?”. Your sentence means “I have two brothers and a sister.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Am o veste! Andrei a cerut-o în căsătorie pe Irina. Știai?",
+      "fr": "J'ai une nouvelle ! Andrei a demandé Irina en mariage. Tu le savais ?",
+      "en": "I have news! Andrei asked Irina to marry him. Did you know?"
+     },
+     "choices": [
+      {
+       "ro": "Da, am fost la pețit! Am mâncat multe sarmale.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Da, am fost la pețit! Am mâncat mult sarmale.",
+       "quality": "presque",
+       "fix": "Da, am fost la pețit! Am mâncat multe sarmale.",
+       "note": {
+        "fr": "« Sarmale » est au pluriel : « multe sarmale » (beaucoup de sarmale).",
+        "en": "“Sarmale” is plural: “multe sarmale” (a lot of sarmale)."
+       }
+      },
+      {
+       "ro": "Am o soră mai mică.",
+       "quality": "faux",
+       "fix": "Da, am fost la pețit! Am mâncat multe sarmale.",
+       "note": {
+        "fr": "Ici, le personnage dit : « J'ai une nouvelle ! Andrei a demandé Irina en mariage. Tu le savais ? ». Ta phrase veut dire « J'ai une petite sœur. ».",
+        "en": "Here, the character says: “I have news! Andrei asked Irina to marry him. Did you know?”. Your sentence means “I have a younger sister.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Știu totul, bineînțeles! Și Olga, sora Irinei, ce fată drăguță! Ți-a plăcut?",
+      "fr": "Je sais tout, bien sûr ! Et Olga, la sœur d'Irina, quelle gentille fille ! Elle t'a plu ?",
+      "en": "I know everything, of course! And Olga, Irina's sister, what a lovely girl! Did you like her?"
+     },
+     "choices": [
+      {
+       "ro": "Da, mi-a plăcut mult, e foarte simpatică.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Da, mi-a plăcut mult, e foarte simpatic.",
+       "quality": "presque",
+       "fix": "Da, mi-a plăcut mult, e foarte simpatică.",
+       "note": {
+        "fr": "On parle d'Olga, une fille : « simpatică » (au féminin).",
+        "en": "You are talking about Olga, a girl: “simpatică” (feminine)."
+       }
+      },
+      {
+       "ro": "Da, merg la serviciu mâine.",
+       "quality": "faux",
+       "fix": "Da, mi-a plăcut mult, e foarte simpatică.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Je sais tout, bien sûr ! Et Olga, la sœur d'Irina, quelle gentille fille ! Elle t'a plu ? ». Ta phrase veut dire « Oui, je vais au travail demain. ».",
+        "en": "Here, the character says: “I know everything, of course! And Olga, Irina's sister, what a lovely girl! Did you like her?”. Your sentence means “Yes, I am going to work tomorrow.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Hai, mai ia o prăjitură. Eu am făcut-o azi dimineață.",
+      "fr": "Allez, reprends un gâteau. Je l'ai fait ce matin.",
+      "en": "Go on, have another cake. I made it this morning."
+     },
+     "choices": [
+      {
+       "ro": "Mulțumesc, e foarte bună! Cum ați făcut-o?",
+       "quality": "juste"
+      },
+      {
+       "ro": "Mulțumesc, e foarte bun! Cum ați făcut-o?",
+       "quality": "presque",
+       "fix": "Mulțumesc, e foarte bună! Cum ați făcut-o?",
+       "note": {
+        "fr": "« Prăjitură » est féminin : « bună » (bonne).",
+        "en": "“Prăjitură” is feminine: “bună” (good)."
+       }
+      },
+      {
+       "ro": "Nu, nu am ceas.",
+       "quality": "faux",
+       "fix": "Mulțumesc, e foarte bună! Cum ați făcut-o?",
+       "note": {
+        "fr": "Ici, le personnage dit : « Allez, reprends un gâteau. Je l'ai fait ce matin. ». Ta phrase veut dire « Non, je n'ai pas de montre. ».",
+        "en": "Here, the character says: “Go on, have another cake. I made it this morning.”. Your sentence means “No, I do not have a watch.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Cu nuci și miere. Îți dau rețeta. Dar spune-mi, tu gătești?",
+      "fr": "Avec des noix et du miel. Je te donne la recette. Mais dis-moi, toi, tu cuisines ?",
+      "en": "With walnuts and honey. I will give you the recipe. But tell me, do you cook?"
+     },
+     "choices": [
+      {
+       "ro": "Gătesc puțin: știu să fac o omletă.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Gătesc puțin: știu să face o omletă.",
+       "quality": "presque",
+       "fix": "Gătesc puțin: știu să fac o omletă.",
+       "note": {
+        "fr": "Après « știu să », le verbe est à la 1re personne : « să fac » (que je fasse).",
+        "en": "After “știu să” the verb is in the first person: “să fac” (that I make)."
+       }
+      },
+      {
+       "ro": "Nu, bunica mi-a dat o pungă.",
+       "quality": "faux",
+       "fix": "Gătesc puțin: știu să fac o omletă.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Avec des noix et du miel. Je te donne la recette. Mais dis-moi, toi, tu cuisines ? ». Ta phrase veut dire « Non, mamie m'a donné un sac. ».",
+        "en": "Here, the character says: “With walnuts and honey. I will give you the recipe. But tell me, do you cook?”. Your sentence means “No, Grandma gave me a bag.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Haide, mai bem o cafea! Sau ești grăbit?",
+      "fr": "Allez, buvons un autre café ! Ou tu es pressé ?",
+      "en": "Come on, let's have another coffee! Or are you in a hurry?"
+     },
+     "choices": [
+      {
+       "ro": "Nu sunt grăbit, mai beau o cafea.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Nu sunt grăbit, mai bea o cafea.",
+       "quality": "presque",
+       "fix": "Nu sunt grăbit, mai beau o cafea.",
+       "note": {
+        "fr": "Je = « beau » (je bois). « Bea » voudrait dire « il boit ».",
+        "en": "I = “beau” (I drink). “Bea” would mean “he drinks”."
+       }
+      },
+      {
+       "ro": "Da, sunt la Chișinău.",
+       "quality": "faux",
+       "fix": "Nu sunt grăbit, mai beau o cafea.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Allez, buvons un autre café ! Ou tu es pressé ? ». Ta phrase veut dire « Oui, je suis à Chișinău. ».",
+        "en": "Here, the character says: “Come on, let's have another coffee! Or are you in a hurry?”. Your sentence means “Yes, I am in Chișinău.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Când pleci, îți dau o pungă cu nuci pentru bunica. Ce spui?",
+      "fr": "Quand tu partiras, je te donne un sac de noix pour mamie. Que dis-tu ?",
+      "en": "When you leave, I will give you a bag of walnuts for Grandma. What do you say?"
+     },
+     "choices": [
+      {
+       "ro": "Vă mulțumesc! La revedere, doamnă Tania!",
+       "quality": "juste"
+      },
+      {
+       "ro": "Vă mulțumesc! La revedere, doamna Tania!",
+       "quality": "presque",
+       "fix": "Vă mulțumesc! La revedere, doamnă Tania!",
+       "note": {
+        "fr": "Quand on s'adresse à quelqu'un : « doamnă Tania » (vocatif).",
+        "en": "When you speak to someone: “doamnă Tania” (vocative)."
+       }
+      },
+      {
+       "ro": "Bună ziua, doamnă Tania!",
+       "quality": "faux",
+       "fix": "Vă mulțumesc! La revedere, doamnă Tania!",
+       "note": {
+        "fr": "Ici, le personnage dit : « Quand tu partiras, je te donne un sac de noix pour mamie. Que dis-tu ? ». Ta phrase veut dire « Bonjour, madame Tania ! ».",
+        "en": "Here, the character says: “When you leave, I will give you a bag of walnuts for Grandma. What do you say?”. Your sentence means “Good day, Mrs Tania!”."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conv.nanas.nunta",
+   "ally": "nanas",
+   "level": "A2",
+   "title": {
+    "fr": "À la nuntă",
+    "en": "At the wedding"
+   },
+   "turns": [
+    {
+     "say": {
+      "ro": "Bine ai venit la nuntă, Léo! Ce frumos ești îmbrăcat!",
+      "fr": "Bienvenue au mariage, Léo ! Comme tu es bien habillé !",
+      "en": "Welcome to the wedding, Léo! You look very smart!"
+     },
+     "choices": [
+      {
+       "ro": "Mulțumesc, nașule! Și dumneavoastră arătați bine.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Mulțumesc, nașule! Și tu arăți bine.",
+       "quality": "presque",
+       "fix": "Mulțumesc, nașule! Și dumneavoastră arătați bine.",
+       "note": {
+        "fr": "Avec le parrain, on vouvoie : « dumneavoastră arătați » (vous avez bonne mine).",
+        "en": "With the godfather you stay formal: “dumneavoastră arătați” (you look well)."
+       }
+      },
+      {
+       "ro": "Mi-e foame, nașule.",
+       "quality": "faux",
+       "fix": "Mulțumesc, nașule! Și dumneavoastră arătați bine.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Bienvenue au mariage, Léo ! Comme tu es bien habillé ! ». Ta phrase veut dire « J'ai faim, parrain. ».",
+        "en": "Here, the character says: “Welcome to the wedding, Léo! You look very smart!”. Your sentence means “I am hungry, godfather.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Uite, sala e plină: o sută cincizeci de invitați! Îi vezi pe lăutari?",
+      "fr": "Regarde, la salle est pleine : cent cinquante invités ! Tu vois les lăutari ?",
+      "en": "Look, the hall is full: a hundred and fifty guests! Can you see the lăutari?"
+     },
+     "choices": [
+      {
+       "ro": "Da, îi văd! Cântă foarte frumos.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Da, îi văd! Cântă foarte frumoși.",
+       "quality": "presque",
+       "fix": "Da, îi văd! Cântă foarte frumos.",
+       "note": {
+        "fr": "Après un verbe, on dit « frumos » : l'adverbe ne s'accorde pas.",
+        "en": "After a verb you say “frumos”: the adverb does not agree."
+       }
+      },
+      {
+       "ro": "Nu, nu plouă.",
+       "quality": "faux",
+       "fix": "Da, îi văd! Cântă foarte frumos.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Regarde, la salle est pleine : cent cinquante invités ! Tu vois les lăutari ? ». Ta phrase veut dire « Non, il ne pleut pas. ».",
+        "en": "Here, the character says: “Look, the hall is full: a hundred and fifty guests! Can you see the lăutari?”. Your sentence means “No, it is not raining.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Toată sala strigă «Casă de piatră!». Știi ce înseamnă?",
+      "fr": "Toute la salle crie « Casă de piatră ! ». Tu sais ce que ça veut dire ?",
+      "en": "The whole hall shouts “Casă de piatră!”. Do you know what it means?"
+     },
+     "choices": [
+      {
+       "ro": "Da, le urăm o casă trainică.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Da, le urăm o casă trainic.",
+       "quality": "presque",
+       "fix": "Da, le urăm o casă trainică.",
+       "note": {
+        "fr": "« Casă » est féminin : « trainică » (durable, solide).",
+        "en": "“Casă” is feminine: “trainică” (lasting, solid)."
+       }
+      },
+      {
+       "ro": "Nu știu unde e casa mea.",
+       "quality": "faux",
+       "fix": "Da, le urăm o casă trainică.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Toute la salle crie « Casă de piatră ! ». Tu sais ce que ça veut dire ? ». Ta phrase veut dire « Je ne sais pas où est ma maison. ».",
+        "en": "Here, the character says: “The whole hall shouts “Casă de piatră!”. Do you know what it means?”. Your sentence means “I do not know where my house is.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Așa e. Acum lăutarii încep o horă. Te prinzi în joc?",
+      "fr": "C'est ça. Maintenant les lăutari lancent une horă. Tu te joins à la danse ?",
+      "en": "That is right. Now the lăutari start a horă. Will you join in?"
+     },
+     "choices": [
+      {
+       "ro": "Da, dar nu știu pașii!",
+       "quality": "juste"
+      },
+      {
+       "ro": "Da, dar nu știi pașii!",
+       "quality": "presque",
+       "fix": "Da, dar nu știu pașii!",
+       "note": {
+        "fr": "Tu parles de toi : « nu știu » (je ne sais pas).",
+        "en": "You are talking about yourself: “nu știu” (I do not know)."
+       }
+      },
+      {
+       "ro": "Nu, nu am mașină.",
+       "quality": "faux",
+       "fix": "Da, dar nu știu pașii!",
+       "note": {
+        "fr": "Ici, le personnage dit : « C'est ça. Maintenant les lăutari lancent une horă. Tu te joins à la danse ? ». Ta phrase veut dire « Non, je n'ai pas de voiture. ».",
+        "en": "Here, the character says: “That is right. Now the lăutari start a horă. Will you join in?”. Your sentence means “No, I do not have a car.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Nu-i nimic, Tania te învață: doi la dreapta, unul la stânga. Hai!",
+      "fr": "Ce n'est rien, Tania t'apprend : deux à droite, un à gauche. Allez !",
+      "en": "Never mind, Tania will teach you: two to the right, one to the left. Come on!"
+     },
+     "choices": [
+      {
+       "ro": "Doi la dreapta, unul la stânga. Am înțeles!",
+       "quality": "juste"
+      },
+      {
+       "ro": "Două la dreapta, unul la stânga. Am înțeles!",
+       "quality": "presque",
+       "fix": "Doi la dreapta, unul la stânga. Am înțeles!",
+       "note": {
+        "fr": "On compte des pași (masculin) : « doi » (deux), pas « două ».",
+        "en": "You are counting steps (masculine): “doi” (two), not “două”."
+       }
+      },
+      {
+       "ro": "Ieri am cumpărat pâine.",
+       "quality": "faux",
+       "fix": "Doi la dreapta, unul la stânga. Am înțeles!",
+       "note": {
+        "fr": "Ici, le personnage dit : « Ce n'est rien, Tania t'apprend : deux à droite, un à gauche. Allez ! ». Ta phrase veut dire « Hier, j'ai acheté du pain. ».",
+        "en": "Here, the character says: “Never mind, Tania will teach you: two to the right, one to the left. Come on!”. Your sentence means “Yesterday I bought bread.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Bravo! E miezul nopții: vine momentul darului. Tu ce dăruiești?",
+      "fr": "Bravo ! Il est minuit : c'est le moment du cadeau. Toi, que donnes-tu ?",
+      "en": "Well done! It is midnight: time for the gift. What do you give?"
+     },
+     "choices": [
+      {
+       "ro": "Eu dau un plic cu bani și o felicitare.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Eu dă un plic cu bani și o felicitare.",
+       "quality": "presque",
+       "fix": "Eu dau un plic cu bani și o felicitare.",
+       "note": {
+        "fr": "Je = « dau » (je donne). « Dă » voudrait dire « il donne ».",
+        "en": "I = “dau” (I give). “Dă” would mean “he gives”."
+       }
+      },
+      {
+       "ro": "Nu am timp, plec la Soroca.",
+       "quality": "faux",
+       "fix": "Eu dau un plic cu bani și o felicitare.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Bravo ! Il est minuit : c'est le moment du cadeau. Toi, que donnes-tu ? ». Ta phrase veut dire « Je n'ai pas le temps, je pars pour Soroca. ».",
+        "en": "Here, the character says: “Well done! It is midnight: time for the gift. What do you give?”. Your sentence means “I have no time, I am leaving for Soroca.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Foarte frumos. Mireasa te privește. Ce îi spui Irinei?",
+      "fr": "Très bien. La mariée te regarde. Que dis-tu à Irina ?",
+      "en": "Very nice. The bride is looking at you. What do you say to Irina?"
+     },
+     "choices": [
+      {
+       "ro": "Irina, ești o mireasă foarte frumoasă!",
+       "quality": "juste"
+      },
+      {
+       "ro": "Irina, ești un mireasă foarte frumoasă!",
+       "quality": "presque",
+       "fix": "Irina, ești o mireasă foarte frumoasă!",
+       "note": {
+        "fr": "« Mireasă » est féminin : « o mireasă » (une mariée).",
+        "en": "“Mireasă” is feminine: “o mireasă” (a bride)."
+       }
+      },
+      {
+       "ro": "Irina, unde e baia?",
+       "quality": "faux",
+       "fix": "Irina, ești o mireasă foarte frumoasă!",
+       "note": {
+        "fr": "Ici, le personnage dit : « Très bien. La mariée te regarde. Que dis-tu à Irina ? ». Ta phrase veut dire « Irina, où sont les toilettes ? ».",
+        "en": "Here, the character says: “Very nice. The bride is looking at you. What do you say to Irina?”. Your sentence means “Irina, where is the bathroom?”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Și lui Andrei, ce-i spui?",
+      "fr": "Et à Andrei, que lui dis-tu ?",
+      "en": "And to Andrei, what do you say?"
+     },
+     "choices": [
+      {
+       "ro": "Andrei, îți doresc multă fericire!",
+       "quality": "juste"
+      },
+      {
+       "ro": "Andrei, te doresc multă fericire!",
+       "quality": "presque",
+       "fix": "Andrei, îți doresc multă fericire!",
+       "note": {
+        "fr": "On dit « îți doresc » (je te souhaite) : « îți » est le datif, avant le verbe.",
+        "en": "You say “îți doresc” (I wish you): “îți” is the dative, before the verb."
+       }
+      },
+      {
+       "ro": "Andrei, pleacă acasă.",
+       "quality": "faux",
+       "fix": "Andrei, îți doresc multă fericire!",
+       "note": {
+        "fr": "Ici, le personnage dit : « Et à Andrei, que lui dis-tu ? ». Ta phrase veut dire « Andrei, rentre chez toi. ».",
+        "en": "Here, the character says: “And to Andrei, what do you say?”. Your sentence means “Andrei, go home.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Uite, vin sarmalele și vinul. Cum ți se pare mâncarea?",
+      "fr": "Regarde, voilà les sarmale et le vin. Comment trouves-tu la nourriture ?",
+      "en": "Look, here come the sarmale and the wine. What do you think of the food?"
+     },
+     "choices": [
+      {
+       "ro": "Mâncarea e foarte bună, nașule!",
+       "quality": "juste"
+      },
+      {
+       "ro": "Mâncarea e foarte bun, nașule!",
+       "quality": "presque",
+       "fix": "Mâncarea e foarte bună, nașule!",
+       "note": {
+        "fr": "« Mâncarea » est féminin : « bună » (bonne).",
+        "en": "“Mâncarea” is feminine: “bună” (good)."
+       }
+      },
+      {
+       "ro": "Nu mă doare nimic.",
+       "quality": "faux",
+       "fix": "Mâncarea e foarte bună, nașule!",
+       "note": {
+        "fr": "Ici, le personnage dit : « Regarde, voilà les sarmale et le vin. Comment trouves-tu la nourriture ? ». Ta phrase veut dire « Je n'ai mal nulle part. ».",
+        "en": "Here, the character says: “Look, here come the sarmale and the wine. What do you think of the food?”. Your sentence means “Nothing hurts.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "A fost o seară frumoasă. Ce urare le faci tinerilor când pleci?",
+      "fr": "Ce fut une belle soirée. Quel vœu fais-tu aux mariés en partant ?",
+      "en": "It was a lovely evening. What wish do you make the newlyweds when you leave?"
+     },
+     "choices": [
+      {
+       "ro": "Să fiți fericiți împreună!",
+       "quality": "juste"
+      },
+      {
+       "ro": "Să fii fericiți împreună!",
+       "quality": "presque",
+       "fix": "Să fiți fericiți împreună!",
+       "note": {
+        "fr": "Tu parles aux deux mariés : « să fiți » (soyez), pas « să fii » (sois).",
+        "en": "You are speaking to both of them: “să fiți” (be, plural), not “să fii” (be, singular)."
+       }
+      },
+      {
+       "ro": "Bună dimineața, Irina!",
+       "quality": "faux",
+       "fix": "Să fiți fericiți împreună!",
+       "note": {
+        "fr": "Ici, le personnage dit : « Ce fut une belle soirée. Quel vœu fais-tu aux mariés en partant ? ». Ta phrase veut dire « Bonjour, Irina ! ».",
+        "en": "Here, the character says: “It was a lovely evening. What wish do you make the newlyweds when you leave?”. Your sentence means “Good morning, Irina!”."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conv.andrei.vie",
+   "ally": "andrei",
+   "level": "A2",
+   "title": {
+    "fr": "Aux vendanges",
+    "en": "At the grape harvest"
+   },
+   "turns": [
+    {
+     "say": {
+      "ro": "Bună dimineața, Léo! Ai haine vechi pentru vie?",
+      "fr": "Bonjour, Léo ! Tu as de vieux vêtements pour la vigne ?",
+      "en": "Good morning, Léo! Do you have old clothes for the vineyard?"
+     },
+     "choices": [
+      {
+       "ro": "Da, am haine vechi, ca să nu mă murdăresc.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Da, am haine veche, ca să nu mă murdăresc.",
+       "quality": "presque",
+       "fix": "Da, am haine vechi, ca să nu mă murdăresc.",
+       "note": {
+        "fr": "« Haine » est un pluriel : « haine vechi » (de vieux vêtements).",
+        "en": "“Haine” is plural: “haine vechi” (old clothes)."
+       }
+      },
+      {
+       "ro": "Nu, am ajuns ieri.",
+       "quality": "faux",
+       "fix": "Da, am haine vechi, ca să nu mă murdăresc.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Bonjour, Léo ! Tu as de vieux vêtements pour la vigne ? ». Ta phrase veut dire « Non, je suis arrivé hier. ».",
+        "en": "Here, the character says: “Good morning, Léo! Do you have old clothes for the vineyard?”. Your sentence means “No, I arrived yesterday.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Perfect! În vie sunt deja vecinii și verii. Salută-i!",
+      "fr": "Parfait ! Dans la vigne, il y a déjà les voisins et les cousins. Salue-les !",
+      "en": "Perfect! The neighbours and cousins are already in the vineyard. Say hello!"
+     },
+     "choices": [
+      {
+       "ro": "Bună dimineața tuturor! Vă pot ajuta?",
+       "quality": "juste"
+      },
+      {
+       "ro": "Bună dimineața tuturor! Te pot ajuta?",
+       "quality": "presque",
+       "fix": "Bună dimineața tuturor! Vă pot ajuta?",
+       "note": {
+        "fr": "Tu parles à plusieurs personnes : « vă » (vous), pas « te ».",
+        "en": "You are speaking to several people: “vă” (you, plural), not “te”."
+       }
+      },
+      {
+       "ro": "Eu locuiesc la Chișinău.",
+       "quality": "faux",
+       "fix": "Bună dimineața tuturor! Vă pot ajuta?",
+       "note": {
+        "fr": "Ici, le personnage dit : « Parfait ! Dans la vigne, il y a déjà les voisins et les cousins. Salue-les ! ». Ta phrase veut dire « J'habite à Chișinău. ».",
+        "en": "Here, the character says: “Perfect! The neighbours and cousins are already in the vineyard. Say hello!”. Your sentence means “I live in Chișinău.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Uite, ia o foarfecă și o găleată. Știi cum se taie strugurii?",
+      "fr": "Tiens, prends des ciseaux et un seau. Tu sais comment on coupe le raisin ?",
+      "en": "Here, take scissors and a bucket. Do you know how to cut grapes?"
+     },
+     "choices": [
+      {
+       "ro": "Nu prea știu. Mă poți învăța?",
+       "quality": "juste"
+      },
+      {
+       "ro": "Nu prea știu. Mă poți a învăța?",
+       "quality": "presque",
+       "fix": "Nu prea știu. Mă poți învăța?",
+       "note": {
+        "fr": "Après « poți », on met le verbe sans « a » : « poți învăța » (tu peux m'apprendre).",
+        "en": "After “poți” the verb comes without “a”: “poți învăța” (you can teach me)."
+       }
+      },
+      {
+       "ro": "Da, am un televizor nou.",
+       "quality": "faux",
+       "fix": "Nu prea știu. Mă poți învăța?",
+       "note": {
+        "fr": "Ici, le personnage dit : « Tiens, prends des ciseaux et un seau. Tu sais comment on coupe le raisin ? ». Ta phrase veut dire « Oui, j'ai une nouvelle télévision. ».",
+        "en": "Here, the character says: “Here, take scissors and a bucket. Do you know how to cut grapes?”. Your sentence means “Yes, I have a new television.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Ușor: tai strugurii cu foarfeca și îi pui în găleată. Încearcă!",
+      "fr": "Facile : tu coupes le raisin avec les ciseaux et tu le mets dans le seau. Essaie !",
+      "en": "Easy: cut the grapes with the scissors and put them in the bucket. Try!"
+     },
+     "choices": [
+      {
+       "ro": "Gata, am tăiat primii struguri!",
+       "quality": "juste"
+      },
+      {
+       "ro": "Gata, am tăiat primele struguri!",
+       "quality": "presque",
+       "fix": "Gata, am tăiat primii struguri!",
+       "note": {
+        "fr": "« Struguri » est masculin pluriel : « primii » (les premiers).",
+        "en": "“Struguri” is masculine plural: “primii” (the first)."
+       }
+      },
+      {
+       "ro": "Nu mă tăia, te rog!",
+       "quality": "faux",
+       "fix": "Gata, am tăiat primii struguri!",
+       "note": {
+        "fr": "Ici, le personnage dit : « Facile : tu coupes le raisin avec les ciseaux et tu le mets dans le seau. Essaie ! ». Ta phrase veut dire « Ne me coupe pas, s'il te plaît ! ».",
+        "en": "Here, the character says: “Easy: cut the grapes with the scissors and put them in the bucket. Try!”. Your sentence means “Do not cut me, please!”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Bravo! Gustă un strugure. Cum e?",
+      "fr": "Bravo ! Goûte un grain de raisin. Comment est-il ?",
+      "en": "Well done! Taste a grape. How is it?"
+     },
+     "choices": [
+      {
+       "ro": "E dulce și foarte bun!",
+       "quality": "juste"
+      },
+      {
+       "ro": "E dulce și foarte bună!",
+       "quality": "presque",
+       "fix": "E dulce și foarte bun!",
+       "note": {
+        "fr": "« Strugure » est masculin : « bun » (bon).",
+        "en": "“Strugure” is masculine: “bun” (good)."
+       }
+      },
+      {
+       "ro": "Mi-e frig la mâini.",
+       "quality": "faux",
+       "fix": "E dulce și foarte bun!",
+       "note": {
+        "fr": "Ici, le personnage dit : « Bravo ! Goûte un grain de raisin. Comment est-il ? ». Ta phrase veut dire « J'ai froid aux mains. ».",
+        "en": "Here, the character says: “Well done! Taste a grape. How is it?”. Your sentence means “My hands are cold.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Uite, albinele zboară peste tot. Nu-ți fie teamă, nu te înțeapă.",
+      "fr": "Regarde, les abeilles volent partout. N'aie pas peur, elles ne te piquent pas.",
+      "en": "Look, the bees are flying everywhere. Do not be afraid, they will not sting you."
+     },
+     "choices": [
+      {
+       "ro": "Nu mi-e teamă, dar sunt multe!",
+       "quality": "juste"
+      },
+      {
+       "ro": "Nu mi-e teamă, dar sunt mulți!",
+       "quality": "presque",
+       "fix": "Nu mi-e teamă, dar sunt multe!",
+       "note": {
+        "fr": "« Albine » est féminin pluriel : « multe » (nombreuses).",
+        "en": "“Albine” is feminine plural: “multe” (many)."
+       }
+      },
+      {
+       "ro": "Mă doare capul, plec acasă.",
+       "quality": "faux",
+       "fix": "Nu mi-e teamă, dar sunt multe!",
+       "note": {
+        "fr": "Ici, le personnage dit : « Regarde, les abeilles volent partout. N'aie pas peur, elles ne te piquent pas. ». Ta phrase veut dire « J'ai mal à la tête, je rentre. ».",
+        "en": "Here, the character says: “Look, the bees are flying everywhere. Do not be afraid, they will not sting you.”. Your sentence means “My head hurts, I am going home.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Până la prânz am umplut treizeci de găleți! Ești obosit?",
+      "fr": "Avant midi, on a rempli trente seaux ! Tu es fatigué ?",
+      "en": "By lunchtime we filled thirty buckets! Are you tired?"
+     },
+     "choices": [
+      {
+       "ro": "Puțin, dar sunt fericit.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Puțin, dar am fericit.",
+       "quality": "presque",
+       "fix": "Puțin, dar sunt fericit.",
+       "note": {
+        "fr": "Pour dire comment on se sent, on utilise « sunt » (je suis) : « sunt fericit ».",
+        "en": "To say how you feel, use “sunt” (I am): “sunt fericit”."
+       }
+      },
+      {
+       "ro": "Nu, găleata e albastră.",
+       "quality": "faux",
+       "fix": "Puțin, dar sunt fericit.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Avant midi, on a rempli trente seaux ! Tu es fatigué ? ». Ta phrase veut dire « Non, le seau est bleu. ».",
+        "en": "Here, the character says: “By lunchtime we filled thirty buckets! Are you tired?”. Your sentence means “No, the bucket is blue.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Acum ducem strugurii la teasc. Ajuți la căratul găleților?",
+      "fr": "Maintenant on porte le raisin au pressoir. Tu aides à porter les seaux ?",
+      "en": "Now we take the grapes to the press. Will you help carry the buckets?"
+     },
+     "choices": [
+      {
+       "ro": "Sigur, ajut cu plăcere.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Sigur, ajutam cu plăcere.",
+       "quality": "presque",
+       "fix": "Sigur, ajut cu plăcere.",
+       "note": {
+        "fr": "On répond au présent : « ajut » (j'aide), pas à l'imparfait « ajutam ».",
+        "en": "You answer in the present: “ajut” (I help), not the past “ajutam”."
+       }
+      },
+      {
+       "ro": "Nu, nu am mers la teasc ieri.",
+       "quality": "faux",
+       "fix": "Sigur, ajut cu plăcere.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Maintenant on porte le raisin au pressoir. Tu aides à porter les seaux ? ». Ta phrase veut dire « Non, je ne suis pas allé au pressoir hier. ».",
+        "en": "Here, the character says: “Now we take the grapes to the press. Will you help carry the buckets?”. Your sentence means “No, I did not go to the press yesterday.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Gustă mustul! E dulce și tulbure. Îți place?",
+      "fr": "Goûte le moût ! Il est doux et trouble. Il te plaît ?",
+      "en": "Taste the must! It is sweet and cloudy. Do you like it?"
+     },
+     "choices": [
+      {
+       "ro": "Da, îmi place mult mustul.",
+       "quality": "juste"
+      },
+      {
+       "ro": "Da, mă place mult mustul.",
+       "quality": "presque",
+       "fix": "Da, îmi place mult mustul.",
+       "note": {
+        "fr": "Avec « a plăcea », on dit « îmi place » (j'aime), pas « mă place ».",
+        "en": "With “a plăcea” you say “îmi place” (I like), not “mă place”."
+       }
+      },
+      {
+       "ro": "Nu, nu am bilet.",
+       "quality": "faux",
+       "fix": "Da, îmi place mult mustul.",
+       "note": {
+        "fr": "Ici, le personnage dit : « Goûte le moût ! Il est doux et trouble. Il te plaît ? ». Ta phrase veut dire « Non, je n'ai pas de billet. ».",
+        "en": "Here, the character says: “Taste the must! It is sweet and cloudy. Do you like it?”. Your sentence means “No, I have no ticket.”."
+       }
+      }
+     ]
+    },
+    {
+     "say": {
+      "ro": "Seara stăm toți la masă: mămăligă, brânză, sarmale. Ce spui la toast?",
+      "fr": "Le soir, on est tous à table : mămăligă, fromage, sarmale. Que dis-tu pour le toast ?",
+      "en": "In the evening we all sit at the table: mămăligă, cheese, sarmale. What do you say for the toast?"
+     },
+     "choices": [
+      {
+       "ro": "Noroc și sănătate tuturor!",
+       "quality": "juste"
+      },
+      {
+       "ro": "Noroc și sănătos tuturor!",
+       "quality": "presque",
+       "fix": "Noroc și sănătate tuturor!",
+       "note": {
+        "fr": "On dit « sănătate » (la santé) : c'est un nom, pas un adjectif.",
+        "en": "You say “sănătate” (health): it is a noun, not an adjective."
+       }
+      },
+      {
+       "ro": "Bună dimineața, vecine!",
+       "quality": "faux",
+       "fix": "Noroc și sănătate tuturor!",
+       "note": {
+        "fr": "Ici, le personnage dit : « Le soir, on est tous à table : mămăligă, fromage, sarmale. Que dis-tu pour le toast ? ». Ta phrase veut dire « Bonjour, voisin ! ».",
+        "en": "Here, the character says: “In the evening we all sit at the table: mămăligă, cheese, sarmale. What do you say for the toast?”. Your sentence means “Good morning, neighbour!”."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

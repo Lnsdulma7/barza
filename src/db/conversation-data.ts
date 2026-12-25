@@ -1,9 +1,10 @@
 // Conversations avec un allié (Storklang v8) côté base locale : progression, plafond du jour de l'IA, accord de l'apprenant.
 import conversationsA2 from '../../content/conversations/bunica-visite-a2.json'
+import conversationsVisites from '../../content/conversations/visites-a2.json'
 import { addAiExchange, recordFinished, type AiUsage, type ConvProgress, type Conversation, type ConversationsFile } from '../engine/conversation'
 import { db, DEFAULT_PROFILE, DEFAULT_SETTINGS, type BarzaDB } from './db'
 
-export const CONVERSATIONS: Conversation[] = [conversationsA2].flatMap((f) => (f as unknown as ConversationsFile).conversations)
+export const CONVERSATIONS: Conversation[] = [conversationsA2, conversationsVisites].flatMap((f) => (f as unknown as ConversationsFile).conversations)
 export const conversationById = (id: string) => CONVERSATIONS.find((c) => c.id === id)
 
 export interface ConvPrefs {

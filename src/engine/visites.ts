@@ -25,8 +25,17 @@ export interface Visit {
   started: boolean
 }
 
-/** Conversation liée à chaque histoire (une seule existe pour l'instant : Bunica). */
-export const CONV_OF_STORY: Record<string, string> = { 'hist.b1.placintele-bunicii': 'conv.bunica.visite' }
+/** Conversation liée à chaque histoire roumaine (une conversation par visite). */
+export const CONV_OF_STORY: Record<string, string> = {
+  'hist.b1.placintele-bunicii': 'conv.bunica.visite',
+  'hist.b1.sambata-la-piata': 'conv.lilia.piata',
+  'hist.b1.rutiera-de-dimineata': 'conv.nicu.rutiera',
+  'hist.b1.petitul': 'conv.nanas.petitul',
+  'hist.b1.drumul-spre-soroca': 'conv.nicu.soroca',
+  'hist.b1.la-cumatra-la-cafea': 'conv.cumatra.cafea',
+  'hist.b1.nunta-lui-andrei': 'conv.nanas.nunta',
+  'hist.b1.culesul-viei': 'conv.andrei.vie',
+}
 
 /** Sujet du journal lié à chaque histoire ; les autres histoires utilisent le sujet générique. */
 export const TOPIC_OF_STORY: Record<string, string> = {
