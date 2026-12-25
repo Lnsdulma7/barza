@@ -95,6 +95,7 @@ export const objets = {
   epee: { nom: 'Sword', effet: 'Skips a question: it doesn’t come back, no XP, no heart. Not in boss fights.' },
   sablier: { nom: 'Hourglass', court: 'A timer per question (9 s for multiple choice, 22 s for typing). Time out = mistake.', effet: 'A timer per question (9 s for multiple choice, 22 s for typing). Time out = mistake. +50% XP.' },
   ardei: { nom: 'Ardei iute', court: 'Everything typed, no choices offered.', effet: 'Everything typed, no choices offered. +50% XP.' },
+  pimenton: { nom: 'Pimentón tin', court: 'Everything typed, no choices offered.', effet: 'Everything typed, no choices offered. +50% XP.' },
   moutarde: { nom: 'Mustard pot', court: 'Everything typed, no choices offered.', effet: 'Everything typed, no choices offered. +50% XP.' },
   clochette: { nom: 'Little bell', court: 'Voice only: the {cible} word isn’t written.', effet: 'Voice only: the {cible} word isn’t written. +30% XP.' },
   aiguille: { nom: 'Needle', court: 'Diacritics required: “almost right” counts wrong.', effet: 'Diacritics required: “almost right” counts wrong. +30% XP.' },

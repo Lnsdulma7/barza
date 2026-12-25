@@ -37,7 +37,7 @@
     {/each}
     {#if bonus}<div class="line"><span class="muted">{t('xpFin.rappel')}</span><span class="v">+{bonus}</span></div>{/if}
     {#if sum.comboXp}<div class="line"><span class="muted">{t('xpFin.combo')}</span><span class="v">+{sum.comboXp}</span></div>{/if}
-    {#if sum.boostXp}<div class="line"><span class="muted">{t(getTargetLang() === 'en' ? 'xpFin.moutarde' : 'xpFin.piment')}</span><span class="v">+{sum.boostXp}</span></div>{/if}
+    {#if sum.boostXp}<div class="line"><span class="muted">{t(getTargetLang() === 'en' ? 'xpFin.moutarde' : getTargetLang() === 'es' ? 'xpFin.pimenton' : 'xpFin.piment')}</span><span class="v">+{sum.boostXp}</span></div>{/if}
     {#if sum.reduced.count}
       <div class="line"><span class="muted">{t('xpFin.reduite', { n: sum.reduced.count })}</span><span class="v dim">+{sum.reduced.xp}</span></div>
     {/if}
