@@ -1,8 +1,20 @@
 # Changelog
 
-## 0.241.0 — 2026-12-25
+## 0.243.0 — 2026-12-25
 
 Corrections : flèche et animation Braise sur « Commencer » de la tuile Préparer mon examen ; pictos de Réviser, Apprendre et Lire & parler en couleurs différentes ; la feuille du gel de série propose « Geler ma série » à partir des gels en réserve (plus d'achat direct, un lien vers la boutique s'il n'y en a plus) ; interrupteurs et curseur des Réglages redessinés (bouton rond centré, curseur lisible).
+
+## 0.242.0 — 2026-12-25
+
+Espagnol : quatre packs A2, Loisirs (passé régulier), Voyage (futur proche), Émotions (ser et estar) et Administration (impératif poli), environ 130 éléments et 24 exercices. Pas encore proposé dans les Réglages.
+
+- Relecture indépendante (non native) : 8 corrections (formes, exemples, leçons)
+
+## 0.241.0 — 2026-12-25
+
+Espagnol : deux packs A2, Logement et quartier (leçon comparatif) et Achats et magasins (leçon quantité), 75 éléments et 12 exercices. Pas encore proposé dans les Réglages.
+
+- Relecture indépendante (non native) : 5 corrections (id d'exercices, traductions, catégories)
 
 ## 0.240.0 — 2026-12-25
 

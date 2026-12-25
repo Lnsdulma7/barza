@@ -1,0 +1,999 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "es",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "es.core.a2.achats",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Achats et magasins"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:achats",
+      "gram:cantidad"
+    ],
+    "reviewedAt": "2026-12-25",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-25",
+        "note": "Création : 37 mots et expressions des achats (espagnol d'Espagne), 1 leçon (quantité) et 6 exercices. Relecture indépendante (non native) : id des exercices, traductions et catégories corrigés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.tienda",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "tienda",
+      "fr": "magasin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Hay una tienda al lado.",
+          "fr": "Il y a un magasin à côté."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.supermercado",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "supermercado",
+      "fr": "supermarché",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Compro en el supermercado.",
+          "fr": "J'achète au supermarché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.cajero",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "cajero",
+      "fr": "caissier (« cajera »)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "La cajera sonríe.",
+          "fr": "La caissière sourit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.carrito",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "carrito",
+      "fr": "chariot",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Empujo el carrito.",
+          "fr": "Je pousse le chariot."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.cesta",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "cesta",
+      "fr": "panier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Pongo el pan en la cesta.",
+          "fr": "Je mets le pain dans le panier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.ticket",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "ticket",
+      "fr": "ticket de caisse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Guarda el ticket.",
+          "fr": "Garde le ticket."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.cambio",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "cambio",
+      "fr": "monnaie (rendue) ; changement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Me falta el cambio.",
+          "fr": "Il me manque la monnaie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.efectivo",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "efectivo",
+      "fr": "espèces",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Pago en efectivo.",
+          "fr": "Je paie en espèces."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.tarjeta",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "tarjeta",
+      "fr": "carte (bancaire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Pago con tarjeta.",
+          "fr": "Je paie par carte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.descuento",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "descuento",
+      "fr": "réduction",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Hay un descuento del veinte por ciento.",
+          "fr": "Il y a une réduction de vingt pour cent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.rebajas",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "rebajas",
+      "fr": "soldes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "En enero hay rebajas.",
+          "fr": "En janvier, il y a les soldes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.regalo",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "regalo",
+      "fr": "cadeau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Compro un regalo para mi madre.",
+          "fr": "J'achète un cadeau pour ma mère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.panaderia",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "panadería",
+      "fr": "boulangerie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Voy a la panadería.",
+          "fr": "Je vais à la boulangerie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.carniceria",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "carnicería",
+      "fr": "boucherie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La carnicería abre a las nueve.",
+          "fr": "La boucherie ouvre à neuf heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.verduras",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "verduras",
+      "fr": "légumes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Compro verduras frescas.",
+          "fr": "J'achète des légumes frais."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.botella",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "botella",
+      "fr": "bouteille",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Quiero una botella de agua.",
+          "fr": "Je veux une bouteille d'eau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.bolsa",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "bolsa",
+      "fr": "sac",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "¿Quiere una bolsa?",
+          "fr": "Voulez-vous un sac ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.caja",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "caja",
+      "fr": "boîte ; caisse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Dame esa caja.",
+          "fr": "Donne-moi cette boîte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.paquete",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "paquete",
+      "fr": "paquet, colis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Recibo un paquete hoy.",
+          "fr": "Je reçois un colis aujourd'hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.mucho",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "mucho",
+      "fr": "beaucoup",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Compro mucho pan.",
+          "fr": "J'achète beaucoup de pain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.poco",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "poco",
+      "fr": "peu",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Tengo poco dinero.",
+          "fr": "J'ai peu d'argent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.bastante",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "bastante",
+      "fr": "assez",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Tengo bastante pan.",
+          "fr": "J'ai assez de pain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.comprar",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "comprar",
+      "fr": "acheter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Compro fruta en el mercado.",
+          "fr": "J'achète des fruits au marché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.vender",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "vender",
+      "fr": "vendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Vendo mi coche.",
+          "fr": "Je vends ma voiture."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.pagar",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "pagar",
+      "fr": "payer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Pago con tarjeta.",
+          "fr": "Je paie par carte."
+        }
+      ],
+      "forms": {
+        "present": "pago"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.gastar",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "gastar",
+      "fr": "dépenser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Gasto mucho dinero.",
+          "fr": "Je dépense beaucoup d'argent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.ahorrar",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "ahorrar",
+      "fr": "économiser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Ahorro cien euros al mes.",
+          "fr": "J'économise cent euros par mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.devolver",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "devolver",
+      "fr": "rendre, rapporter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Devuelvo la camisa.",
+          "fr": "Je rapporte la chemise."
+        }
+      ],
+      "forms": {
+        "present": "devuelvo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.elegir",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "elegir",
+      "fr": "choisir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Elijo el pan.",
+          "fr": "Je choisis le pain."
+        }
+      ],
+      "forms": {
+        "present": "elijo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.achats.fresco",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "fresco",
+      "fr": "frais",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "El pescado es fresco.",
+          "fr": "Le poisson est frais."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.achats.cuanto-cuesta",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "¿Cuánto cuesta?",
+      "fr": "Combien ça coûte ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "¿Cuánto cuesta esta camisa?",
+          "fr": "Combien coûte cette chemise ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.achats.tiene",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "¿Tiene pan?",
+      "fr": "Avez-vous du pain ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Buenos días, ¿tiene pan?",
+          "fr": "Bonjour, avez-vous du pain ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.achats.quisiera",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Quisiera un kilo de tomates.",
+      "fr": "Je voudrais un kilo de tomates.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Quisiera un kilo de tomates, por favor.",
+          "fr": "Je voudrais un kilo de tomates, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.achats.puedo-tarjeta",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "¿Puedo pagar con tarjeta?",
+      "fr": "Puis-je payer par carte ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "¿Puedo pagar con tarjeta aquí?",
+          "fr": "Puis-je payer par carte ici ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.achats.quedese-cambio",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Quédese con el cambio.",
+      "fr": "Gardez la monnaie.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "soutenu",
+      "examples": [
+        {
+          "text": "Gracias, quédese con el cambio.",
+          "fr": "Merci, gardez la monnaie."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.achats.solo-mirando",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Solo estoy mirando.",
+      "fr": "Je regarde seulement.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "No, gracias, solo estoy mirando.",
+          "fr": "Non merci, je regarde seulement."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.achats.hay-descuento",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "¿Hay algún descuento?",
+      "fr": "Y a-t-il une réduction ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "¿Hay algún descuento hoy?",
+          "fr": "Y a-t-il une réduction aujourd'hui ?"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.es.mucho-poco",
+      "level": "A2",
+      "tags": [
+        "gram:cantidad"
+      ],
+      "fr": "Dire la quantité : mucho, poco, bastante",
+      "title": {
+        "fr": "Dire la quantité : mucho, poco, bastante"
+      },
+      "teaser": "mucho pan · muchas verduras",
+      "body": {
+        "fr": "- **Mucho** (beaucoup), **poco** (peu), **bastante** (assez) s'accordent avec le nom quand ils le précèdent :\n- *mucho pan*, *mucha fruta*, *muchos amigos*, *muchas verduras*\n- *poco dinero*, *pocas tiendas*\n- Après un verbe, ils restent invariables : *Compro mucho.* *Duermo poco.*\n- **Bastante** change seulement au pluriel : *bastantes euros*.\n- Devant un adjectif, on emploie **muy** : *muy caro* (jamais *mucho caro*)."
+      },
+      "idea": {
+        "fr": "En français, « beaucoup de » ne change jamais. En espagnol, *mucho* est un adjectif : il s'accorde avec le nom (*muchas verduras*). Devant un adjectif ou un adverbe, on dit *muy*."
+      },
+      "examples": [
+        {
+          "text": "Compro mucho pan.",
+          "fr": "J'achète beaucoup de pain."
+        },
+        {
+          "text": "Hay muchas tiendas.",
+          "fr": "Il y a beaucoup de magasins."
+        },
+        {
+          "text": "Tengo poco dinero.",
+          "fr": "J'ai peu d'argent."
+        },
+        {
+          "text": "Es muy caro.",
+          "fr": "C'est très cher."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *muy pan* ni *mucho caro* : *muy* va avec un adjectif ou un adverbe, *mucho* avec un nom ou un verbe."
+      },
+      "exercises": [
+        "ex.es.cantidad-01",
+        "ex.es.cantidad-02",
+        "ex.es.cantidad-03",
+        "ex.es.cantidad-04",
+        "ex.es.cantidad-05",
+        "ex.es.cantidad-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.cantidad-01",
+      "level": "A2",
+      "tags": [
+        "gram:cantidad"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « mucho » bien accordé."
+      },
+      "prompt": "Compro {{mucho}} pan.",
+      "fr": "J'achète beaucoup de pain.",
+      "accept": {
+        "1": [
+          "mucho"
+        ]
+      },
+      "explain": {
+        "fr": "*Pan* est masculin singulier : *mucho*."
+      },
+      "see": [
+        "gram.es.mucho-poco"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.cantidad-02",
+      "level": "A2",
+      "tags": [
+        "gram:cantidad"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « mucho » bien accordé."
+      },
+      "prompt": "Hay {{muchas}} tiendas.",
+      "fr": "Il y a beaucoup de magasins.",
+      "accept": {
+        "1": [
+          "muchas"
+        ]
+      },
+      "explain": {
+        "fr": "*Tiendas* est féminin pluriel : *muchas*."
+      },
+      "see": [
+        "gram.es.mucho-poco"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.cantidad-03",
+      "level": "A2",
+      "tags": [
+        "gram:cantidad"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « muy » ou « mucho »."
+      },
+      "prompt": "Este pan es {{muy}} caro.",
+      "fr": "Ce pain est très cher.",
+      "accept": {
+        "1": [
+          "muy"
+        ]
+      },
+      "explain": {
+        "fr": "Devant un adjectif, on emploie *muy*."
+      },
+      "see": [
+        "gram.es.mucho-poco"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.cantidad-04",
+      "level": "A2",
+      "tags": [
+        "gram:cantidad"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « muy » ou « mucho »."
+      },
+      "prompt": "Mi hermano come {{mucho}}.",
+      "fr": "Mon frère mange beaucoup.",
+      "accept": {
+        "1": [
+          "mucho"
+        ]
+      },
+      "explain": {
+        "fr": "Après un verbe, on emploie *mucho*."
+      },
+      "see": [
+        "gram.es.mucho-poco"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.cantidad-05",
+      "level": "A2",
+      "tags": [
+        "gram:cantidad"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « poco » bien accordé."
+      },
+      "prompt": "Tengo {{poco}} dinero.",
+      "fr": "J'ai peu d'argent.",
+      "accept": {
+        "1": [
+          "poco"
+        ]
+      },
+      "explain": {
+        "fr": "*Dinero* est masculin singulier : *poco*."
+      },
+      "see": [
+        "gram.es.mucho-poco"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.cantidad-06",
+      "level": "A2",
+      "tags": [
+        "gram:cantidad"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « bastante » bien accordé."
+      },
+      "prompt": "Tengo {{bastantes}} euros.",
+      "fr": "J'ai assez d'euros.",
+      "accept": {
+        "1": [
+          "bastantes"
+        ]
+      },
+      "explain": {
+        "fr": "*Bastante* prend un *-s* devant un nom pluriel."
+      },
+      "see": [
+        "gram.es.mucho-poco"
+      ]
+    }
+  ]
+}
