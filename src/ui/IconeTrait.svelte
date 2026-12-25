@@ -10,12 +10,16 @@
     liste: '<path d="M9 6h11M9 12h11M9 18h11M4.500 6v.1M4.500 12v.1M4.500 18v.1"/>',
     faibles: '<path d="M7 7v10M17 7v10M3.500 9.500v5M20.500 9.500v5M7 12h10"/>',
   }
+  // Une teinte par icône, pour les repérer d'un coup d'œil (demande de Léo, 2026-12-25).
+  const COULEUR: Record<Nom, string> = {
+    nouveaux: '#3b7dd8', quiz: '#8a55d6', faibles: '#e08a2c', tableau: '#3f9a3f', jeu: '#d4a017', liste: '#1f9aa5',
+  }
 </script>
 
-<span class="ic" aria-hidden="true">
+<span class="ic" style="--ic: {COULEUR[nom]}" aria-hidden="true">
   <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">{@html D[nom]}</svg>
 </span>
 
 <style>
-  .ic { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: color-mix(in srgb, var(--accent-soft) 16%, transparent); color: var(--accent-soft); }
+  .ic { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: color-mix(in srgb, var(--ic) 16%, transparent); color: var(--ic); }
 </style>
