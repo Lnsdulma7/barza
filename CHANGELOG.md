@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.237.0 — 2026-12-25
+
+Espagnol : pack A1 Nombres, jours et heure (66 mots et expressions d'Espagne, leçon « l'heure : es la una, son las dos », 6 exercices). Pas encore proposé dans les Réglages.
+
+- Relecture indépendante (non native) : 10 corrections appliquées ; aller-retour de traduction : 0 écart
+
 ## 0.236.0 — 2026-12-25
 
 Espagnol : pack A1 Nourriture (49 mots et expressions d'Espagne, leçon « gustar : me gusta, me gustan », 6 exercices). Pas encore proposé dans les Réglages.
