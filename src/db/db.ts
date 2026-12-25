@@ -132,6 +132,8 @@ export interface Settings {
   uiLang?: LangCode
   /** Voix choisie pour chaque langue apprise (schéma 3 ; avant : `voiceURI`, toujours roumaine). */
   voices?: Partial<Record<LangCode, string>>
+  /** Accent préféré par langue apprise (anglais : US, GB, AU, IN) ; sert tant qu'aucune voix précise n'est choisie. */
+  accents?: Partial<Record<LangCode, string>>
   /** Mode silencieux (Storklang v3) : pas d'écoute ni d'oral ; ces exercices sont écartés d'office, sans perte ni gain. */
   silent?: boolean
   /** Conversation libre avec l'IA (v8) : l'apprenant a accepté l'envoi de ses messages ; false = désactivée. Absent = pas encore demandé. */
