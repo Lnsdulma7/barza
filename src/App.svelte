@@ -61,6 +61,7 @@
   import Records from './ui/succes/Records.svelte'
   import Martisor from './ui/succes/Martisor.svelte'
   import { journeyLive } from './ui/voyage/store'
+  import { pliFini } from './ui/splash/fin'
   import FilmVisite from './ui/villes/FilmVisite.svelte'
   import FilmRevu from './ui/villes/FilmRevu.svelte'
   import Fete from './ui/fetes/Fete.svelte'
@@ -311,7 +312,8 @@
 {/if}
 
 {#if filmEnCours && $journey}
-  <FilmVisite ctx={$journey} onfini={() => (filmMontre = true)} />
+  <!-- Appli ouverte directement sur « Ta route » : le film ne commence pas derrière l'écran d'ouverture. -->
+  {#await pliFini then}<FilmVisite ctx={$journey} onfini={() => (filmMontre = true)} />{/await}
 {:else if reward && $journey}
   {#key reward.kind + reward.index}<Recompense {reward} ctx={$journey} />{/key}
 {:else if !inSession && route.tab === 'accueil'}
