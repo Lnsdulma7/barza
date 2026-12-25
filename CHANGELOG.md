@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.231.0 — 2026-12-25
+
+Contenu anglais, lot 9 : la quête de Barza (étapes, défis, réactions des gardiens), les 78 objectifs CECR « je peux… » et les fiches des temps de conjugaison (formation, emplois, exemples, scènes, étapes et tests) ont une version anglaise. Avec une interface en anglais, ils s'affichent en anglais ; le français reste inchangé.
+
 ## 0.230.0 — 2026-12-25
 
 Contenu anglais, lot 8 : les marches roumaines (grammaire et conjugaison pas à pas de la session du jour) ont une version anglaise : titres, idées, exemples, astuces, explications, exercices et justifications. Avec une interface en anglais, elles s'affichent en anglais ; le français reste inchangé.
