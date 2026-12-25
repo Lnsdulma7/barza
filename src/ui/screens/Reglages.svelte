@@ -265,7 +265,11 @@
   .group { padding: 4px 16px; display: grid; }
   .group > :global(* + *) { box-shadow: 0 -1px 0 var(--line); }
   .vol select { min-height: 44px; max-width: 50%; background: var(--surface-2); color: var(--text); border: 0; border-radius: 12px; padding: 0 12px; font: inherit; }
-  .vol input { width: 45%; min-height: 44px; accent-color: var(--sq-on); }
+  .vol input { width: 45%; min-height: 44px; accent-color: var(--sq-on); appearance: none; -webkit-appearance: none; background: transparent; }
+  .vol input::-webkit-slider-runnable-track { height: 8px; border-radius: 4px; background: var(--surface-2); box-shadow: inset 0 0 0 1.5px var(--sq-off); }
+  .vol input::-moz-range-track { height: 8px; border-radius: 4px; background: var(--surface-2); box-shadow: inset 0 0 0 1.5px var(--sq-off); }
+  .vol input::-webkit-slider-thumb { -webkit-appearance: none; width: 26px; height: 26px; margin-top: -9px; border-radius: 50%; background: var(--sq-on); border: 3px solid #fff; box-shadow: 0 1px 3px rgba(0, 0, 0, .35); }
+  .vol input::-moz-range-thumb { width: 20px; height: 20px; border-radius: 50%; background: var(--sq-on); border: 3px solid #fff; box-shadow: 0 1px 3px rgba(0, 0, 0, .35); }
   .row { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; background: none; border: 0; padding: 0; color: var(--text); text-align: left; cursor: pointer; }
   .lbl { display: flex; flex-direction: column; gap: 2px; }
   .lbl small { font-size: 13px; color: var(--text-2); }

@@ -55,13 +55,10 @@ export const gelInfo = {
   reserve: 'En réserve :',
   gels: { one: 'gel', other: 'gels' },
   offert: 'Un gel est offert tous les {every} jours de série, ou trouvé dans un coffre. Tu peux en garder {max} au plus.',
-  ajoute: 'Gel ajouté. Ta série est protégée ❄',
-  ajouter: 'Ajouter un gel',
+  pret: 'Gel prêt. Si tu rates un jour, il se déclenchera tout seul. ❄',
   geler: 'Geler ma série',
-  prix: '{label} · {price} lei',
-  ilManque: 'Il te manque {n} lei.',
-  dejaReserve: 'Gel déjà en réserve',
-  dejaAchete: 'Tu en as déjà un d’acheté : il t’attend.',
+  aucun: 'Aucun gel en réserve. On en gagne dans un coffre ou à la boutique.',
+  boutique: 'Aller à la boutique',
   fermer: 'Fermer',
 } as const
 
