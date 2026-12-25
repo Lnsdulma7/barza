@@ -8,6 +8,7 @@
   // plus de ligne de cœurs (la pastille du haut reste, VALIDÉ).
   import { liveQuery } from 'dexie'
   import { newStartedToday, queueStats } from '../../engine/queue'
+  import { cardsMinutes } from '../../engine/escalier'
   import { loadReviewContext } from '../../db/review-data'
   import { dayKey } from '../../engine/xp'
   import { bossSprite } from '../voyage/assets'
@@ -361,10 +362,10 @@
     {#if cible === 'ro'}<TuileParler />{/if}
 
     <div class="tiles" use:reveal>
-      <button class="tile rev" onclick={() => go('reviser', counts.due + counts.fresh > 0 ? 'session' : '')}>
+      <button class="tile rev" onclick={() => go('reviser', counts.due > 0 ? 'revoir' : counts.fresh > 0 ? 'nouveaux' : '')}>
         <span class="t-lab">{t('accueil.tuile.aRevoir')}</span>
         <span class="t-big"><span class="t-ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M4 16V6a2 2 0 0 1 2-2h10"/></svg></span>{t('accueil.tuile.mots', { n: counts.due })}</span>
-        <span class="t-go">{t('accueil.tuile.reviser', { min: Math.max(1, Math.round(counts.due / 4)) })}</span>
+        <span class="t-go">{t('accueil.tuile.reviser', { min: cardsMinutes(counts.due) })}</span>
       </button>
       <StageStrip tile />
     </div>

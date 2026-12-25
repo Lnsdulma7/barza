@@ -28,7 +28,8 @@
 
   // Session du jour : cartes retournées sur des cartes données (v0.26 : après les exercices), une seule reprise par carte ratée,
   // pas d'écran de fin (la session du jour enchaîne sur la scène). `pause` : une page est ouverte par-dessus, le clavier est à elle.
-  let { jour, douce = false }: { jour?: { ids: string[]; pause?: boolean; resume?: SessionState; onsave?: (s: SessionState) => void; onend: (r: { failed: string[]; total: number; firstTry: number }) => void; onquit: () => void }; douce?: boolean } = $props()
+  // `source` : « dues » = seulement les cartes à revoir, « nouvelles » = seulement les nouvelles (page Réviser) ; absent = les deux.
+  let { jour, douce = false, source }: { jour?: { ids: string[]; pause?: boolean; resume?: SessionState; onsave?: (s: SessionState) => void; onend: (r: { failed: string[]; total: number; firstTry: number }) => void; onquit: () => void }; douce?: boolean; source?: 'dues' | 'nouvelles' } = $props()
 
   let loading = $state(true)
   let cards = $state<Record<string, StoredCard>>({})
@@ -58,7 +59,7 @@
         newStartedToday: newStartedToday(ctx.todayLog, now),
         liveItems: ctx.liveItems,
       })
-      list = [...due, ...fresh]
+      list = source === 'dues' ? due : source === 'nouvelles' ? fresh : [...due, ...fresh]
     }
     cards = Object.fromEntries(list.map((c) => [c.id, c]))
     items = ctx.items

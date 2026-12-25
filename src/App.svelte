@@ -94,7 +94,7 @@
   // Pendant une session de révision, pas de barre d'onglets (maquette R1).
   let inSession = $derived(
     onboarding.open ||
-      (route.tab === 'reviser' && (route.sub === 'session' || route.sub === 'douce' || route.sub === 'quiz')) ||
+      (route.tab === 'reviser' && (route.sub === 'session' || route.sub === 'revoir' || route.sub === 'nouveaux' || route.sub === 'douce' || route.sub === 'quiz')) ||
       (route.tab === 'accueil' && /^(jeu|jour|marche|duel|examen|film)(\/|$)/.test(route.sub)) ||
       (route.tab === 'profil' && route.sub.startsWith('coffre/')) ||
       (route.tab === 'lire' && (ORAL_OUVERT ? /^(histoire|repeter|conversation|journal)\// : /^(histoire|conversation|journal)\//).test(route.sub)) ||
@@ -210,6 +210,10 @@
   {:else if route.tab === 'reviser'}
     {#if route.sub === 'session'}
       <Session />
+    {:else if route.sub === 'revoir'}
+      {#key route.sub}<Session source="dues" />{/key}
+    {:else if route.sub === 'nouveaux'}
+      {#key route.sub}<Session source="nouvelles" />{/key}
     {:else if route.sub === 'douce'}
       {#key route.sub}<Session douce />{/key}
     {:else if route.sub === 'quiz'}

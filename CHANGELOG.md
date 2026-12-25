@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.228.0 — 2026-12-25
+
+Réviser, « le paquet de cartes » (choisi par Léo). La page montre un seul paquet à la fois, avec des onglets Mots, Leçon et Verbes (seulement ceux où il y a quelque chose à revoir), la carte du dessus et un bouton. Les verbes à revoir arrivent enfin dans Réviser. Le maître cigogne de l'école présente la page, avec sa bulle (en roumain, anglais ou espagnol selon la langue apprise, traduite dans la langue de l'interface) ; quand tout est revu, il est fier et la page montre la mémoire (solides, en cours, à découvrir) et la prévision de demain.
+
+- Mêmes chiffres partout : la tuile « À revoir » de l'accueil compte les mots dus et la durée suit la même règle que Réviser (`reviewTotals`) ; elle ouvre une session des seules cartes à revoir (`#/reviser/revoir`), les nouvelles ont leur session (`#/reviser/nouveaux`)
+- Icônes de la page au trait, comme la tuile « À revoir » de l'accueil
+- L'escalier à 3 marches et l'anneau quittent Réviser (ils restent dans Apprendre pour l'instant)
+- Limite : la carte se retourne dans la session, pas sur la page
+
 ## 0.227.1 — 2026-12-25
 
 Nouvelle musique d'ouverture, « Le bec de Barza » : trois plis au țambal, Barza claque du bec, puis un accord grave. L'ancienne finissait sur la même clochette aiguë que le salut « Bună ziua » de l'accueil, qui ne change pas.

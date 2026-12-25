@@ -52,6 +52,8 @@ describe('pages cœur', () => {
   })
   it('seuls les exercices comptent, jamais les jeux', () => {
     expect(sessionKind('reviser', 'session')).toBe('exercice')
+    expect(sessionKind('reviser', 'revoir')).toBe('exercice')
+    expect(sessionKind('reviser', 'nouveaux')).toBe('exercice')
     expect(sessionKind('apprendre', 'conjugaisons/session/x')).toBe('exercice')
     expect(sessionKind('accueil', 'jour')).toBe('exercice')
     expect(sessionKind('accueil', 'jeu/vendange')).toBe('jeu')
