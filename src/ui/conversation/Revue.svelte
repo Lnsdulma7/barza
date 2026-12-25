@@ -1,10 +1,11 @@
 <script lang="ts">
   // « Revoir mes erreurs » : chaque échange à revoir, avec la réponse donnée et la bonne.
-  import { tx, getUiLang } from '../../engine/langs'
+  import { tx, getUiLang, getTargetLang } from '../../engine/langs'
   import type { Conversation, Quality } from '../../engine/conversation'
   import { t } from '../../i18n'
   let { conv, mine, onback }: { conv: Conversation; mine: { turn: number; text: string; quality: Quality; fix?: string; note?: string }[]; onback: () => void } = $props()
   const lang = getUiLang()
+  const learned = getTargetLang()
 </script>
 
 <section class="revue">
@@ -16,11 +17,11 @@
   </div>
   {#each mine as m (m.turn)}
     <div class="card item">
-      <p class="q" lang="ro">{conv.turns[m.turn].say.ro}<span class="fr">{tx(conv.turns[m.turn].say, lang)}</span></p>
+      <p class="q" lang={learned}>{conv.turns[m.turn].say.ro}{#if lang !== learned}<span class="fr">{tx(conv.turns[m.turn].say, lang)}</span>{/if}</p>
       <p class="lab">{t('conversation.revue.ta')}</p>
-      <p class="mine" lang="ro">{m.text}</p>
+      <p class="mine" lang={learned}>{m.text}</p>
       <p class="lab">{t('conversation.revue.juste')}</p>
-      <p class="ok" lang="ro">{m.fix}</p>
+      <p class="ok" lang={learned}>{m.fix}</p>
       {#if m.note}<p class="muted note">{m.note}</p>{/if}
     </div>
   {/each}

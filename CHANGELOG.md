@@ -1,8 +1,47 @@
 # Changelog
 
-## 0.245.0 — 2026-12-25
+## 0.251.0 — 2026-12-25
 
 Traductions anglaises du contenu relues par des agents relecteurs indépendants (non natifs) : 74 erreurs certaines et 495 améliorations corrigées (américain, faux sens, calques, mots roumains cités). Détail et doutes dans docs/relecture/en-traductions-ui.md. Le français est inchangé.
+
+## 0.250.0 — 2026-12-25
+
+Lire & parler en anglais : dix conversations guidées (A1 à B1), une par histoire anglaise. Les visites anglaises passent de deux à trois temps (lire, parler, écrire). La traduction française est masquée quand l'interface est en anglais.
+
+- Relecture indépendante (non native) : 10 corrections de fautes « presque » ambiguës et d'une réplique incohérente
+
+## 0.249.0 — 2026-12-25
+
+Espagnol : quatre packs B2, Histoire (plus-que-parfait), Habitudes (périphrases verbales), Caractère (discours rapporté) et Géographie (pronoms relatifs), environ 120 éléments et 24 exercices. Pas encore proposé dans les Réglages.
+
+- Relecture indépendante (non native) : 10 corrections (ids, traductions, exemples)
+
+## 0.248.0 — 2026-12-25
+
+Espagnol : quatre packs B2, Société (doute et négation), Science (voix passive), Affaires (phrases avec si) et Débat (aunque), environ 115 éléments et 24 exercices. Pas encore proposé dans les Réglages.
+
+- Relecture indépendante (non native) : 9 corrections (leçons, exemples, réponses acceptées)
+
+## 0.247.0 — 2026-12-25
+
+Espagnol : quatre packs B1, Culture et traditions (« se » impersonnel), Environnement (subjonctif de volonté), Ville et directions (impératif et pronoms) et Goûts et sentiments (verbes comme gustar), environ 100 éléments et 24 exercices. Pas encore proposé dans les Réglages.
+
+- Relecture indépendante (non native) : 8 corrections (ids, traductions)
+
+## 0.246.0 — 2026-12-25
+
+Espagnol : quatre packs B1, Carrière (futur simple), Voyager plus loin (conditionnel), Relations (pronoms compléments) et Argent et banque (por et para), environ 100 éléments et 24 exercices. Pas encore proposé dans les Réglages.
+
+- Relecture indépendante (non native) : 6 corrections (formes, ids, exemples)
+
+## 0.245.0 — 2026-12-25
+
+Page « Abonnement » (Plus, Famille, Gratuit) et étiquette « Plus » violette, la même que l'étiquette « IA » de l'accueil. La vente reste fermée : la page dit « Bientôt disponible », sans prix ni bouton.
+
+- Accueil : le bouton « Plus » prend la place du profil en haut à droite ; Profil devient le 5e onglet de la barre du bas
+- Parcours prêt mais caché (drapeau `PLUS_OUVERT`) : rappel de fin d'essai (2 ou 3 jours avant), comparaison Gratuit / Plus, choix de l'abonnement avec prix, animation « Bienvenue dans Plus »
+- L'achat dans le store est un point d'accroche (`acheter()` dans `engine/abonnement.ts`), à brancher plus tard
+
 
 ## 0.244.0 — 2026-12-25
 

@@ -1,0 +1,632 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "es",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "es.core.b1.ciudad",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Ville et directions"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:ciudad",
+      "gram:imperativo"
+    ],
+    "reviewedAt": "2026-12-25",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-25",
+        "note": "Création : 19 mots et expressions de la ville (espagnol d'Espagne), 1 leçon (impératif et pronoms) et 6 exercices. Relecture indépendante (non native) : 8 corrections (ids, traductions)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.es.ciudad.calle",
+      "level": "B1",
+      "tags": [
+        "theme:ciudad"
+      ],
+      "text": "calle",
+      "fr": "rue",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Vivo en esta calle.",
+          "fr": "Je vis dans cette rue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.ciudad.esquina",
+      "level": "B1",
+      "tags": [
+        "theme:ciudad"
+      ],
+      "text": "esquina",
+      "fr": "coin (de rue)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Nos vemos en la esquina.",
+          "fr": "On se retrouve au coin de la rue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.ciudad.semaforo",
+      "level": "B1",
+      "tags": [
+        "theme:ciudad"
+      ],
+      "text": "semáforo",
+      "fr": "feu de signalisation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Gira a la derecha en el semáforo.",
+          "fr": "Tourne à droite au feu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.ciudad.cruce",
+      "level": "B1",
+      "tags": [
+        "theme:ciudad"
+      ],
+      "text": "cruce",
+      "fr": "carrefour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Hay un cruce peligroso.",
+          "fr": "Il y a un carrefour dangereux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.ciudad.plaza",
+      "level": "B1",
+      "tags": [
+        "theme:ciudad"
+      ],
+      "text": "plaza",
+      "fr": "place",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Quedamos en la plaza mayor.",
+          "fr": "Nous nous retrouvons sur la place principale."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.ciudad.puente",
+      "level": "B1",
+      "tags": [
+        "theme:ciudad"
+      ],
+      "text": "puente",
+      "fr": "pont",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Cruza el puente.",
+          "fr": "Traverse le pont."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.ciudad.acera",
+      "level": "B1",
+      "tags": [
+        "theme:ciudad"
+      ],
+      "text": "acera",
+      "fr": "trottoir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Camina por la acera.",
+          "fr": "Marche sur le trottoir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.ciudad.girar",
+      "level": "B1",
+      "tags": [
+        "theme:ciudad"
+      ],
+      "text": "girar",
+      "fr": "tourner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Gira a la izquierda.",
+          "fr": "Tourne à gauche."
+        }
+      ],
+      "forms": {
+        "present": "gira"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.ciudad.cruzar",
+      "level": "B1",
+      "tags": [
+        "theme:ciudad"
+      ],
+      "text": "cruzar",
+      "fr": "traverser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Cruzo la calle.",
+          "fr": "Je traverse la rue."
+        }
+      ],
+      "forms": {
+        "present": "cruzo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.ciudad.seguir-recto",
+      "level": "B1",
+      "tags": [
+        "theme:ciudad"
+      ],
+      "text": "seguir recto",
+      "fr": "continuer tout droit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Sigue recto hasta la plaza.",
+          "fr": "Continue tout droit jusqu'à la place."
+        }
+      ],
+      "forms": {
+        "present": "sigue"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.ciudad.perderse",
+      "level": "B1",
+      "tags": [
+        "theme:ciudad"
+      ],
+      "text": "perderse",
+      "fr": "se perdre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Me pierdo en esta ciudad.",
+          "fr": "Je me perds dans cette ville."
+        }
+      ],
+      "forms": {
+        "present": "pierdo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.ciudad.derecha",
+      "level": "B1",
+      "tags": [
+        "theme:ciudad"
+      ],
+      "text": "derecha",
+      "fr": "droite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Está a la derecha.",
+          "fr": "C'est à droite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.ciudad.izquierda",
+      "level": "B1",
+      "tags": [
+        "theme:ciudad"
+      ],
+      "text": "izquierda",
+      "fr": "gauche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Está a la izquierda.",
+          "fr": "C'est à gauche."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.ciudad.todo-recto",
+      "level": "B1",
+      "tags": [
+        "theme:ciudad"
+      ],
+      "text": "Todo recto.",
+      "fr": "Tout droit.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Siga todo recto, es la segunda calle.",
+          "fr": "Allez tout droit, c'est la deuxième rue."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.ciudad.al-final",
+      "level": "B1",
+      "tags": [
+        "theme:ciudad"
+      ],
+      "text": "Al final de la calle.",
+      "fr": "Au bout de la rue.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "La farmacia está al final de la calle.",
+          "fr": "La pharmacie est au bout de la rue."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.ciudad.me-he-perdido",
+      "level": "B1",
+      "tags": [
+        "theme:ciudad"
+      ],
+      "text": "Me he perdido.",
+      "fr": "Je me suis perdu.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Perdone, me he perdido.",
+          "fr": "Excusez-moi, je me suis perdu."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.ciudad.como-llego",
+      "level": "B1",
+      "tags": [
+        "theme:ciudad"
+      ],
+      "text": "¿Cómo llego a la plaza?",
+      "fr": "Comment aller à la place ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Perdone, ¿cómo llego a la plaza?",
+          "fr": "Excusez-moi, comment j'arrive à la place ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.ciudad.esta-lejos",
+      "level": "B1",
+      "tags": [
+        "theme:ciudad"
+      ],
+      "text": "¿Está lejos de aquí?",
+      "fr": "C'est loin d'ici ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "¿Está lejos de aquí la estación?",
+          "fr": "La gare est-elle loin d'ici ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.ciudad.a-cinco-minutos",
+      "level": "B1",
+      "tags": [
+        "theme:ciudad"
+      ],
+      "text": "Está a cinco minutos.",
+      "fr": "C'est à cinq minutes.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Está a cinco minutos andando.",
+          "fr": "C'est à cinq minutes à pied."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.es.imperativo-pronombres",
+      "level": "B1",
+      "tags": [
+        "gram:imperativo"
+      ],
+      "fr": "Donner un chemin",
+      "title": {
+        "fr": "Donner un chemin"
+      },
+      "teaser": "gira · cruza · sigue recto",
+      "body": {
+        "fr": "- Pour indiquer un chemin, on emploie l'impératif. Avec un inconnu, on emploie la forme polie ; avec un ami, le tutoiement.\n- Tutoiement : *Gira a la derecha. Cruza la calle. Sigue recto.*\n- Forme polie : *Gire a la derecha. Cruce la calle. Siga recto.*\n- On place le pronom **après** l'impératif affirmatif, soudé au verbe : *Dímelo. Dame la dirección. Cógela.* ; on ajoute un accent si le verbe s'allonge : *Dime → Dímelo*.\n- Avec **no**, le pronom passe devant : *No me lo digas.*"
+      },
+      "idea": {
+        "fr": "En français : « donne-le-moi », avec des traits d'union. En espagnol, tout est soudé : *dámelo*. Et à la forme négative, le pronom passe devant : *no me lo des*."
+      },
+      "examples": [
+        {
+          "text": "Gira a la derecha.",
+          "fr": "Tourne à droite."
+        },
+        {
+          "text": "Siga recto hasta la plaza.",
+          "fr": "Continuez tout droit jusqu'à la place."
+        },
+        {
+          "text": "Dime dónde está.",
+          "fr": "Dis-moi où c'est."
+        },
+        {
+          "text": "No me lo digas.",
+          "fr": "Ne me le dis pas."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne sépare pas le pronom à l'impératif affirmatif : *dime* (jamais *di me*), *dámelo*. Et n'oublie pas l'accent écrit sur *dámelo*, *dímelo*."
+      },
+      "exercises": [
+        "ex.es.impron-01",
+        "ex.es.impron-02",
+        "ex.es.impron-03",
+        "ex.es.impron-04",
+        "ex.es.impron-05",
+        "ex.es.impron-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.impron-01",
+      "level": "B1",
+      "tags": [
+        "gram:imperativo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'impératif de *girar* (tutoiement)."
+      },
+      "prompt": "{{Gira}} a la derecha.",
+      "fr": "Tourne à droite.",
+      "accept": {
+        "1": [
+          "gira"
+        ]
+      },
+      "explain": {
+        "fr": "Impératif *tú* : 3e personne du présent : *gira*."
+      },
+      "see": [
+        "gram.es.imperativo-pronombres"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.impron-02",
+      "level": "B1",
+      "tags": [
+        "gram:imperativo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'impératif poli de *seguir*."
+      },
+      "prompt": "{{Siga}} recto hasta la plaza.",
+      "fr": "Continuez tout droit jusqu'à la place.",
+      "accept": {
+        "1": [
+          "siga"
+        ]
+      },
+      "explain": {
+        "fr": "Forme polie de *seguir* : *siga*."
+      },
+      "see": [
+        "gram.es.imperativo-pronombres"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.impron-03",
+      "level": "B1",
+      "tags": [
+        "gram:imperativo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'impératif poli de *cruzar*."
+      },
+      "prompt": "{{Cruce}} la calle.",
+      "fr": "Traversez la rue.",
+      "accept": {
+        "1": [
+          "cruce"
+        ]
+      },
+      "explain": {
+        "fr": "Verbe en *-ar*, forme polie : *cruce*."
+      },
+      "see": [
+        "gram.es.imperativo-pronombres"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.impron-04",
+      "level": "B1",
+      "tags": [
+        "gram:imperativo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'impératif de *decir* + pronom."
+      },
+      "prompt": "{{Dime}} dónde está.",
+      "fr": "Dis-moi où c'est.",
+      "accept": {
+        "1": [
+          "dime"
+        ]
+      },
+      "explain": {
+        "fr": "*Decir* : *di* + *me* : *dime*."
+      },
+      "see": [
+        "gram.es.imperativo-pronombres"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.impron-05",
+      "level": "B1",
+      "tags": [
+        "gram:imperativo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'impératif négatif de *decir*."
+      },
+      "prompt": "No me lo {{digas}}.",
+      "fr": "Ne me le dis pas.",
+      "accept": {
+        "1": [
+          "digas"
+        ]
+      },
+      "explain": {
+        "fr": "Impératif négatif : *no* + subjonctif : *digas*."
+      },
+      "see": [
+        "gram.es.imperativo-pronombres"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.impron-06",
+      "level": "B1",
+      "tags": [
+        "gram:imperativo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'impératif de *dar* + pronom."
+      },
+      "prompt": "{{Dame}} la dirección.",
+      "fr": "Donne-moi l'adresse.",
+      "accept": {
+        "1": [
+          "dame"
+        ]
+      },
+      "explain": {
+        "fr": "*Dar* : *da* + *me* : *dame*."
+      },
+      "see": [
+        "gram.es.imperativo-pronombres"
+      ]
+    }
+  ]
+}

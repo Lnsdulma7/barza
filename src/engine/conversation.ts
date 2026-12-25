@@ -29,6 +29,25 @@ export interface Conversation {
 }
 export interface ConversationsFile { conversations: Conversation[] }
 
+/**
+ * Fichier de conversations d'une langue autre que le roumain : le texte appris est sous `text` (comme les histoires),
+ * il est lu comme `ro` par le reste de l'appli.
+ */
+export function fromNeutralFile(file: unknown): ConversationsFile {
+  type Raw = { say: { text: string }; choices: { text: string }[] }
+  const raw = file as { conversations: (Omit<Conversation, 'turns'> & { turns: Raw[] })[] }
+  return {
+    conversations: raw.conversations.map((c) => ({
+      ...c,
+      turns: c.turns.map((t) => ({
+        ...t,
+        say: { ...t.say, ro: t.say.text },
+        choices: t.choices.map((ch) => ({ ...ch, ro: ch.text })),
+      })) as unknown as ConvTurn[],
+    })),
+  }
+}
+
 /** Nombre d'échanges d'une conversation : la barre du haut a autant de segments. */
 export const EXCHANGES = 10
 

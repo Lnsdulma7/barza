@@ -42,6 +42,19 @@ describe('conversations des visites', () => {
     const file = JSON.parse(readFileSync('content/conversations/visites-a2.json', 'utf8'))
     expect(validateConversations(file)).toEqual([])
     const ids = new Set([...file.conversations.map((c: { id: string }) => c.id), 'conv.bunica.visite'])
-    for (const id of Object.values(CONV_OF_STORY)) expect(ids.has(id)).toBe(true)
+    for (const [story, id] of Object.entries(CONV_OF_STORY)) if (!story.includes('.en-')) expect(ids.has(id)).toBe(true)
+  })
+  it('les conversations anglaises sont valides et liées aux histoires anglaises', async () => {
+    const { readFileSync } = await import('node:fs')
+    const { validateConversations, fromNeutralFile } = await import('../src/engine/conversation')
+    const { CONV_OF_STORY } = await import('../src/engine/visites')
+    const file = fromNeutralFile(JSON.parse(readFileSync('content/conversations/visites-en.json', 'utf8')))
+    expect(validateConversations(file)).toEqual([])
+    const ids = new Set(file.conversations.map((c) => c.id))
+    for (const f of ['histoires-en-1', 'histoires-en-2']) {
+      const stories = JSON.parse(readFileSync(`content/histoires/${f}.json`, 'utf8')).stories as { id: string }[]
+      for (const s of stories) expect(ids.has(CONV_OF_STORY[s.id])).toBe(true)
+    }
+    expect(ids.size).toBe(10)
   })
 })

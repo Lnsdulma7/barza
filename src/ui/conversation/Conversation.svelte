@@ -5,7 +5,7 @@
   import { onDestroy, onMount, tick } from 'svelte'
   import { t } from '../../i18n'
   import { allyShort } from '../../i18n/helpers'
-  import { getUiLang, tx } from '../../engine/langs'
+  import { getTargetLang, getUiLang, tx } from '../../engine/langs'
   import { dayKey } from '../../engine/xp'
   import { answer, answered, chooseMode, aiLeft, EXCHANGES, newConversation, rightCount, shuffledChoices, type ConvChoice, type ConvMode, type ConvState, type Quality } from '../../engine/conversation'
   import { simulatedProvider, type AiMessage } from '../../engine/conversation-ai'
@@ -28,6 +28,9 @@
   let { id }: { id: string } = $props()
   const conv = conversationById(id)
   const lang = getUiLang()
+  /** Langue de la conversation (celle du monde actif) et traduction masquée si l'interface est dans cette langue. */
+  const learned = getTargetLang()
+  const gloss = (say: Parameters<typeof tx>[0]) => (lang === learned ? '' : tx(say, lang))
   const day = dayKey(new Date())
   const nom = conv ? allyShort(conv.ally) : ''
   const provider = simulatedProvider()
@@ -114,7 +117,7 @@
   /** Bunica dit la réplique de l'échange `i` ; en mode guidé, les trois réponses apparaissent ensuite. */
   function ask(i: number) {
     const say = conv!.turns[i].say
-    log.push({ kind: 'ally', ro: say.ro, fr: tx(say, lang) })
+    log.push({ kind: 'ally', ro: say.ro, fr: gloss(say) })
     history.push({ role: 'ally', text: say.ro })
     if (mode === 'guide') options = shuffledChoices(conv!.turns[i], rng)
     busy = false
@@ -259,15 +262,15 @@
           <div class="ally" class:last={i === lastAlly}>
             <div class="gutter">{#if i === lastAlly}<img src={allySprite(conv.ally, mood)} alt="" width="104" height="117" />{/if}</div>
             <div class="bub">
-              <p lang="ro">{e.ro}</p>
-              <small>{e.fr}</small>
+              <p lang={learned}>{e.ro}</p>
+              {#if e.fr}<small>{e.fr}</small>{/if}
               {#if canSpeak() && i === lastAlly}<button class="hear" aria-label={t('conversation.ecouter', { nom })} onclick={() => hear(e.ro)}><SonIcone size={18} /></button>{/if}
             </div>
           </div>
         {:else if e.kind === 'me'}
-          <div class="me" lang="ro">{e.text}</div>
+          <div class="me" lang={learned}>{e.text}</div>
         {:else}
-          <div class="fix" class:good={e.good} lang="ro">{e.text}</div>
+          <div class="fix" class:good={e.good} lang={learned}>{e.text}</div>
         {/if}
       {/each}
       {#if thinking}<p class="think" role="status">{t('conversation.reflechit', { nom })}</p>{/if}
@@ -279,11 +282,11 @@
         {#if mode === 'guide'}
           <p class="choose">{t('conversation.choisis')}</p>
           {#each options as c (c.ro)}
-            <button class="choice" disabled={busy} lang="ro" onclick={() => pick(c)}>{c.ro}</button>
+            <button class="choice" disabled={busy} lang={learned} onclick={() => pick(c)}>{c.ro}</button>
           {/each}
         {:else}
           <form class="field" onsubmit={send}>
-            <input bind:value={draft} lang="ro" readonly={listening} placeholder={listening ? t('conversation.micEcoute') : t('conversation.ecris')} aria-label={t('conversation.ecris')} autocomplete="off" autocapitalize="sentences" autocorrect="off" spellcheck="false" disabled={busy} />
+            <input bind:value={draft} lang={learned} readonly={listening} placeholder={listening ? t('conversation.micEcoute') : t('conversation.ecris')} aria-label={t('conversation.ecris')} autocomplete="off" autocapitalize="sentences" autocorrect="off" spellcheck="false" disabled={busy} />
             {#if dictable}
               <button type="button" class="mic" class:on={listening} aria-pressed={listening} aria-label={t('conversation.micDicter')} disabled={busy || mic === 'starting'} onclick={toggleMic}>
                 {#if listening}
@@ -304,7 +307,7 @@
     {#if verdict}
       <div class="feedback" class:presque={verdict.quality === 'presque'} class:faux={verdict.quality === 'faux'} role="status" use:eclatVerdict={eclatPourTon(verdict.quality)}>
         <span class="v-title">{titleVerdict}</span>
-        {#if verdict.fix}<div class="explain fixline" lang="ro">{verdict.fix}</div>{/if}
+        {#if verdict.fix}<div class="explain fixline" lang={learned}>{verdict.fix}</div>{/if}
         <p>{verdict.note ?? t('conversation.accents')}</p>
         <button class="btn block" onclick={continuer}>{t('conversation.continuer')}</button>
       </div>
