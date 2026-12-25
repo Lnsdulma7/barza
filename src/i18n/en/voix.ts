@@ -16,4 +16,12 @@ export const voix = {
   reessayer: 'Try again',
   fermer: 'Close',
   aria: 'Voice',
+  accentAria: 'Accent',
+  accentUS: 'American',
+  accentGB: 'British',
+  accentAU: 'Australian',
+  accentIN: 'Indian',
+  voixN: 'Voice {n}',
+  feminine: 'female',
+  masculine: 'male',
 } as const

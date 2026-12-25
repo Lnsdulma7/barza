@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.214.0 — 2026-12-25
+
+Réglages > Voix anglaise : on choisit d'abord l'accent (américain, britannique, australien, indien, selon les voix du téléphone), puis la voix, avec des noms lisibles (« Voix 2 · féminine »). « Automatique » prend la première voix de l'accent choisi.
+
 ## 0.213.1 — 2026-12-24
 
 La promesse va deux fois plus vite : Barza demande de l'aide pour son frère après 5,6 s au lieu de 12 (rythme choisi par Léo parmi trois). Les bulles restent affichées, on peut finir de lire à la fin.

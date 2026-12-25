@@ -13,3 +13,26 @@ describe('choix de la voix', () => {
     expect(savedVoice(list, undefined)).toBeUndefined()
   })
 })
+
+import { accentOf, accentsAvailable, firstOfAccent, voiceKind } from '../src/engine/voix'
+describe('accents de l\'anglais', () => {
+  const list = [{ lang: 'en_GB', name: 'a', voiceURI: 'a' }, { lang: 'en-US', name: 'b', voiceURI: 'b' }, { lang: 'en-ZA', name: 'c', voiceURI: 'c' }]
+  it('reconnaît la région, avec tiret ou souligné', () => {
+    expect(accentOf(list[0])).toBe('GB')
+    expect(accentOf(list[1])).toBe('US')
+    expect(accentOf(list[2])).toBeUndefined()
+  })
+  it('liste les accents présents dans l\'ordre d\'affichage', () => {
+    expect(accentsAvailable(list)).toEqual(['US', 'GB'])
+  })
+  it('prend la première voix de l\'accent préféré', () => {
+    expect(firstOfAccent(list, 'GB')?.voiceURI).toBe('a')
+    expect(firstOfAccent(list, 'AU')).toBeUndefined()
+    expect(firstOfAccent(list, undefined)).toBeUndefined()
+  })
+  it('devine féminine ou masculine par le nom', () => {
+    expect(voiceKind({ name: 'English female', voiceURI: 'x' })).toBe('f')
+    expect(voiceKind({ name: 'x', voiceURI: 'en-us-x-iom-local#male_1' })).toBe('m')
+    expect(voiceKind({ name: 'English', voiceURI: 'x' })).toBeUndefined()
+  })
+})
