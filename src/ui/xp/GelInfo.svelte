@@ -8,28 +8,15 @@
   import { FREEZE_EVERY, FREEZE_MAX } from '../../engine/xp'
   import { GIVRE } from './store'
   import { gelSheet, closeGel } from '../gel.svelte'
-  import { BY_ID, canBuy } from '../../engine/boutique'
-  import { buy } from '../../db/boutique-data'
-  import { shopLive } from '../boutique/store'
   import { feedback } from '../sfx'
 
   const xp = liveQuery(() => loadXpContext())
   let have = $derived($xp ? $xp.streak.freezes + $xp.streak.boughtLeft : 0)
-  const shop = shopLive()
-  let check = $derived($shop ? canBuy(BY_ID.get('gel')!, $shop.balance, $shop.owned, $shop.gelReserve, $shop.sale) : undefined)
-  let busy = $state(false)
   let done = $state(false)
-  let error = $state('')
-  async function freeze() {
-    if (busy) return
-    busy = true
-    error = ''
-    try {
-      await buy('gel')
-      done = true
-      void feedback('objectif')
-    } catch (e) { error = (e as Error).message }
-    busy = false
+  // Les gels en réserve se déclenchent d'eux-mêmes un jour manqué : ce bouton confirme seulement qu'un gel est prêt. Aucun achat ici.
+  function freeze() {
+    done = true
+    void feedback('objectif')
   }
   let btn: HTMLButtonElement | undefined = $state()
   onMount(() => {
@@ -49,17 +36,14 @@
     {#if $xp}<p class="stock">{t('gelInfo.reserve')} <b style:color={GIVRE}>{have}</b> {t('gelInfo.gels', { n: have })}</p>{/if}
     <p class="muted s13">{t('gelInfo.offert', { every: FREEZE_EVERY, max: FREEZE_MAX })}</p>
     {#if done}
-      <p class="ok" role="status">{t('gelInfo.ajoute')}</p>
-    {:else if check?.ok}
-      <button class="btn block" bind:this={btn} onclick={freeze} disabled={busy}>{t('gelInfo.prix', { label: have > 0 ? t('gelInfo.ajouter') : t('gelInfo.geler'), price: check.price })}</button>
-    {:else if check?.why === 'solde'}
-      <button class="btn block cta-off" disabled>{t('gelInfo.prix', { label: t('gelInfo.geler'), price: check.price })}</button>
-      <p class="muted s13 center">{t('gelInfo.ilManque', { n: check.price - ($shop?.balance ?? 0) })}</p>
-    {:else if check?.why === 'reserve'}
-      <button class="btn block cta-off" disabled>{t('gelInfo.dejaReserve')}</button>
-      <p class="muted s13 center">{t('gelInfo.dejaAchete')}</p>
+      <p class="ok" role="status">{t('gelInfo.pret')}</p>
+    {:else if have > 0}
+      <button class="btn block" bind:this={btn} onclick={freeze}>{t('gelInfo.geler')}</button>
+    {:else}
+      <button class="btn block cta-off" disabled>{t('gelInfo.geler')}</button>
+      <p class="muted s13 center">{t('gelInfo.aucun')}</p>
+      <a class="btn secondary block" href="#/profil/boutique" onclick={closeGel}>{t('gelInfo.boutique')}</a>
     {/if}
-    {#if error}<p class="err" role="alert">{error}</p>{/if}
     <button class="btn secondary block" onclick={closeGel}>{t('gelInfo.fermer')}</button>
   </div>
 {/if}
@@ -74,7 +58,6 @@
   .s13 { font-size: 13px; }
   .center { text-align: center; }
   .ok { color: var(--ocre); font-weight: 700; text-align: center; }
-  .err { color: var(--accent); font-size: 13px; text-align: center; }
   .btn.block { text-align: center; text-decoration: none; box-sizing: border-box; flex: none; }
   /* Bouton inactif mais lisible : il reste le CTA de la feuille. */
   .btn.cta-off { background: color-mix(in srgb, var(--accent-btn) 30%, var(--surface)); color: var(--text); }
