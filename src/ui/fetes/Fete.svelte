@@ -1,11 +1,12 @@
 <script lang="ts">
+  import { getTargetLang } from '../../engine/langs'
   import { t } from '../../i18n'
   import { tx } from '../../engine/langs'
   import SonIcone from '../SonIcone.svelte'
   // E1 · Fiche de la fête (maquette E1-fiche, lot 10) : courte explication, note MD, phrases du jour,
   // puis la session de fête (12 exercices sur ses mots). Aussi rejouable depuis le calendrier (E4).
   import SubHead from '../progress/SubHead.svelte'
-  import { feteCulture, feteItems, parseOccurrence } from '../../db/fetes-data'
+  import { feteCulture, feteItems, packOf, parseOccurrence } from '../../db/fetes-data'
   import { renderMarkdown } from '../../engine/markdown'
   import { practice } from '../practice.svelte'
   import { go } from '../router.svelte'
@@ -43,7 +44,7 @@
       <span class="ico festive"><img src={feteIcon(fete.icone)} alt="" width="64" height="64" /></span>
       <span class="i-t">
         <b>{fete.fr} · {fete.id === 'anniversaire' ? t('fete.tonJour') : dayMonth(occ.date)}</b>
-        <span class="muted s13">{t('fete.niveauMots', { type: fete.ferie ? t('fete.ferie') : t('fete.populaire'), n: items.length })}</span>
+        <span class="muted s13">{t('fete.niveauMots', { type: fete.ferie ? t('fete.ferie') : t('fete.populaire'), n: items.length, niveau: packOf(fete)?.pack.level ?? 'B1' })}</span>
         {#if done}<span class="ocre s13">{t('fete.dejaFaite')}</span>{/if}
       </span>
     </div>
@@ -56,7 +57,7 @@
     <div class="card say">
       <span class="label">{t('fete.adire')}</span>
       {#each [{ text: fete.salut.ro, fr: fete.salut.fr }, ...phrases] as p (p.text)}
-        <div class="row"><span class="r-t"><b lang="ro">{p.text}</b><span class="muted s13">{p.fr}</span></span>{@render listen(p.text)}</div>
+        <div class="row"><span class="r-t"><b lang={getTargetLang()}>{p.text}</b><span class="muted s13">{p.fr}</span></span>{@render listen(p.text)}</div>
       {/each}
     </div>
     <div class="spacer"></div>

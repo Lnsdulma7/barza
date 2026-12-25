@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.216.0 — 2026-12-25
+
+Fêtes du monde anglais : quand on apprend l'anglais, l'appli fête le Nouvel An, Burns Night, la Saint-Valentin, Pancake Day, la Saint-Patrick, Pâques, le 4 juillet, Halloween, Bonfire Night, Remembrance Day (sobre, sans musique ni confettis), Thanksgiving, Noël (carte de la troupe anglaise) et Boxing Day, avec leurs anniversaires. Chaque fête a son icône, ses couleurs, son vœu, son menu de fête (mots, grammaire, quiz) et 3 tenues de fête pour les objets (39 nouveaux dessins origami). Les fêtes roumaines ne s'affichent plus dans le monde anglais. Nouvelles règles de date : Pâques occidental, Pancake Day (Pâques moins 47 jours) et Thanksgiving (4e jeudi de novembre). 15 packs de mots et de culture, à relire par un natif.
+
 ## 0.215.0 — 2026-12-25
 
 Écrans anglais corrigés après la passe du designer : guillemets de citation selon la langue (“ ” en anglais, plus de „), « Stage London » devient « London », « hits » au lieu de « lives » pour le boss, « Coming soon », « 5 min » aéré. La fiche d'un boss garde le bouton visible au-dessus de la barre d'onglets, le nom du boss fait le titre et son sujet le sous-titre, deux lignes de règles en moins. Un thème de grammaire liste tous les boss dont une leçon lui appartient (Grendel apparaît aussi dans « If and conditions »), le faux boss « bientôt » disparaît, et chaque boss est une vraie carte. Reste : le contenu (leçons, consignes, réponses du test) n'a pas de version anglaise.

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { dateOf, occurrencesBetween, orthodoxEaster, pendingFete, validateCalendrier, type Fete } from '../src/engine/fetes'
+import { dateOf, occurrencesBetween, orthodoxEaster, pendingFete, validateCalendrier, westernEaster, type Fete } from '../src/engine/fetes'
 
 const ymd = (d?: Date) => (d ? `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}` : undefined)
 
@@ -141,5 +141,32 @@ describe('fêtes en base locale', () => {
     // Les packs des fêtes ne créent pas de cartes d'office.
     await syncEmbeddedPacks([], base)
     expect(await base.cards.where('itemId').startsWith('voc.fete-anul-nou.').count()).toBe(0)
+  })
+})
+
+describe('fêtes du monde anglais', () => {
+  // Pâques occidental publié : 2026-04-05, 2027-03-28, 2028-04-16.
+  it.each([[2026, '2026-04-05'], [2027, '2027-03-28'], [2028, '2028-04-16']])('Pâques occidental %i', (y, want) => {
+    const d = westernEaster(y)
+    expect(ymd(d)).toBe(want)
+    expect(d.getDay()).toBe(0)
+  })
+  const pancake = f('pancake', { type: 'paques-occ', decalage: -47 })
+  const thanks = f('thanksgiving', { type: 'jour-du-mois', mois: 11, jour: 4, rang: 4 })
+  it('Pancake Day : mardi, 47 jours avant Pâques (2027-02-09)', () => {
+    const d = dateOf(pancake, 2027)!
+    expect(ymd(d)).toBe('2027-02-09')
+    expect(d.getDay()).toBe(2)
+  })
+  it('Thanksgiving : 4e jeudi de novembre (2026-11-26, 2027-11-25, 2028-11-23)', () => {
+    for (const [y, want] of [[2026, '2026-11-26'], [2027, '2027-11-25'], [2028, '2028-11-23']] as const) {
+      const d = dateOf(thanks, y)!
+      expect(ymd(d)).toBe(want)
+      expect(d.getDay()).toBe(4)
+    }
+  })
+  it('refuse une règle jour-du-mois invalide', () => {
+    const bad = f('x', { type: 'jour-du-mois', mois: 11, jour: 9, rang: 4 }, { pack: 'p' })
+    expect(validateCalendrier({ fetes: [bad] }, new Set(['p']))).toEqual(['x : règle jour-du-mois invalide'])
   })
 })

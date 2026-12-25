@@ -10,6 +10,7 @@ export const PHRASE_IDS = [
   'defiEssais',
   'bravoLeo', 'bineLeo', 'nimicAzi',
   'saisonPrintemps', 'saisonEte', 'saisonAutomne', 'saisonHiver',
+  'feteDouble', 'feteAttend', 'feteSalutari', 'fetePoste', 'feteCatre', 'feteAcasa', 'fetePrietenii',
 ] as const
 export type PhraseId = (typeof PHRASE_IDS)[number]
 
@@ -20,6 +21,8 @@ const RO: Record<PhraseId, string> = {
   defiEssais: 'Hai, le prindem pe toate!',
   bravoLeo: 'Bravo, Léo!', bineLeo: 'Bine, Léo!', nimicAzi: 'Nimic azi',
   saisonPrintemps: 'A venit primăvara!', saisonEte: 'Vara e în toi!', saisonAutomne: 'A venit toamna.', saisonHiver: 'Iarna bate la ușă.',
+  feteDouble: 'Dublă sărbătoare!', feteAttend: 'Ai primit o felicitare!', feteSalutari: 'Salutări din Moldova!', fetePoste: 'CHIȘINĂU',
+  feteCatre: 'Către: {nom}', feteAcasa: 'Acasă', fetePrietenii: 'Prietenii tăi îți urează:',
 }
 
 const EN: Record<PhraseId, string> = {
@@ -29,6 +32,8 @@ const EN: Record<PhraseId, string> = {
   defiEssais: 'Come on, let’s catch them all!',
   bravoLeo: 'Great job, Léo!', bineLeo: 'Good, Léo!', nimicAzi: 'Nothing today',
   saisonPrintemps: 'Spring has come!', saisonEte: 'Summer is in full swing!', saisonAutomne: 'Autumn has come.', saisonHiver: 'Winter is at the door.',
+  feteDouble: 'Double celebration!', feteAttend: 'You’ve got a card!', feteSalutari: 'Greetings from Barza’s pond!', fetePoste: 'LONDON',
+  feteCatre: 'To: {nom}', feteAcasa: 'Home', fetePrietenii: 'Your friends wish you:',
 }
 
 const ES: Record<PhraseId, string> = {
@@ -38,6 +43,8 @@ const ES: Record<PhraseId, string> = {
   defiEssais: '¡Venga, a por todas!',
   bravoLeo: '¡Bravo, Léo!', bineLeo: '¡Bien, Léo!', nimicAzi: 'Nada hoy',
   saisonPrintemps: '¡Ha llegado la primavera!', saisonEte: '¡El verano está en su apogeo!', saisonAutomne: 'Ha llegado el otoño.', saisonHiver: 'El invierno llama a la puerta.',
+  feteDouble: '¡Doble fiesta!', feteAttend: '¡Has recibido una felicitación!', feteSalutari: '¡Saludos desde Moldavia!', fetePoste: 'MADRID',
+  feteCatre: 'Para: {nom}', feteAcasa: 'En casa', fetePrietenii: 'Tus amigos te desean:',
 }
 
 const PHRASES: Partial<Record<LangCode, Record<PhraseId, string>>> = { ro: RO, en: EN, es: ES }
