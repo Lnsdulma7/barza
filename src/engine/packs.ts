@@ -1,6 +1,6 @@
 // Packs de contenu → cartes de révision. Logique pure, testée dans tests/packs.test.ts.
 import type { ContentItem, Pack, PhraseItem, VocabItem } from './content-types'
-import { getTargetLang, type LangCode } from './langs'
+import { getTargetLang, getUiLang, type LangCode } from './langs'
 import { cardId, newCard, type StoredCard } from './srs'
 
 export type CardItem = VocabItem | PhraseItem
@@ -15,7 +15,47 @@ export function isCardItem(item: ContentItem): item is CardItem {
  * packs-là : les packs d'une autre langue restent installés mais n'apparaissent ni dans les cartes, ni dans les quiz.
  */
 export function packsOfLang(packs: Pack[], lang: LangCode = getTargetLang()): Pack[] {
-  return packs.filter((p) => p.lang === lang)
+  const own = packs.filter((p) => p.lang === lang)
+  return getUiLang() === 'en' && lang !== 'en' ? own.map(withEnglishGlosses) : own
+}
+
+/**
+ * Pack dont les traductions `fr` sont remplacées par leur version `en` quand elle existe : une interface en anglais
+ * montre alors des réponses, des consignes et des exemples en anglais, sans que le moteur ait à choisir une langue
+ * (la saisie, les choix et les recherches lisent les mêmes champs). Un pack sans `en` est rendu tel quel.
+ */
+const glossed = new WeakMap<Pack, Pack>()
+export function withEnglishGlosses(pack: Pack): Pack {
+  let out = glossed.get(pack)
+  if (!out) {
+    out = swapFrForEn(pack) as Pack
+    glossed.set(pack, out)
+  }
+  return out
+}
+
+/** Copie seulement ce qui change : un objet qui a `fr` et `en` en chaînes prend `en` à la place de `fr`. */
+function swapFrForEn(node: unknown): unknown {
+  if (Array.isArray(node)) {
+    let changed: unknown[] | undefined
+    node.forEach((v, i) => {
+      const r = swapFrForEn(v)
+      if (r !== v) (changed ??= node.slice())[i] = r
+    })
+    return changed ?? node
+  }
+  if (node && typeof node === 'object') {
+    const obj = node as Record<string, unknown>
+    let changed: Record<string, unknown> | undefined
+    for (const [k, v] of Object.entries(obj)) {
+      const r = swapFrForEn(v)
+      if (r !== v) (changed ??= { ...obj })[k] = r
+    }
+    const base = changed ?? obj
+    if (typeof base.fr === 'string' && typeof base.en === 'string' && base.en) return { ...base, fr: base.en }
+    return changed ?? node
+  }
+  return node
 }
 
 /** Compare deux versions semver simples (x.y.z). */

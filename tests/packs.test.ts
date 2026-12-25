@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest'
 import { readFileSync } from 'node:fs'
 import { Rating } from 'ts-fsrs'
 import type { Pack } from '../src/engine/content-types'
-import { cardsToCreate, compareSemver, indexItems, packsOfLang, themeOf } from '../src/engine/packs'
+import { cardsToCreate, compareSemver, indexItems, packsOfLang, themeOf, withEnglishGlosses } from '../src/engine/packs'
 import { setTargetLang } from '../src/engine/langs'
 import { checkPacks } from '../scripts/content-check'
 import { BarzaDB } from '../src/db/db'
@@ -122,5 +122,22 @@ describe('IDs de pack par langue', () => {
     const p = JSON.parse(JSON.stringify(demo)) as Pack
     p.lang = 'en'
     expect(checkPacks([p]).map((x) => x.message).join()).toMatch(/doit commencer par « en\. »/)
+  })
+})
+
+describe('traductions anglaises des packs', () => {
+  const pack = {
+    lang: 'ro',
+    items: [{ type: 'vocab', id: 'v1', fr: 'maison', en: 'house', examples: [{ text: 'Casa.', fr: 'La maison.', en: 'The house.' }] }, { type: 'vocab', id: 'v2', fr: 'chat', examples: [] }],
+  } as unknown as Pack
+  it('remplace fr par en quand il existe, jusque dans les exemples, et laisse le reste', () => {
+    const out = withEnglishGlosses(pack) as unknown as { items: { fr: string; examples: { fr: string }[] }[] }
+    expect(out.items[0].fr).toBe('house')
+    expect(out.items[0].examples[0].fr).toBe('The house.')
+    expect(out.items[1]).toBe((pack as unknown as { items: unknown[] }).items[1])
+  })
+  it('ne modifie pas le pack d’origine', () => {
+    withEnglishGlosses(pack)
+    expect((pack as unknown as { items: { fr: string }[] }).items[0].fr).toBe('maison')
   })
 })

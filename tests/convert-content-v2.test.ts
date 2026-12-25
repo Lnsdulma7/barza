@@ -9,6 +9,13 @@ type Json = Record<string, any> // contenu JSON brut
 const read = (f: string): Json => JSON.parse(readFileSync(f, 'utf8'))
 /** Retire les traductions ajoutées après la conversion (clé « en ») : le test ne compare que le texte français d'origine. */
 const withoutEn = (v: unknown): unknown => Array.isArray(v) ? v.map(withoutEn) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).filter(([k]) => k !== 'en').map(([k, x]) => [k, withoutEn(x)])) : v
+/** Retire aussi la montée de version qui publie les traductions anglaises (entrée de changelog « Traductions anglaises »). */
+const withoutEnRelease = (v: Json): Json => {
+  const out = withoutEn(v) as Json
+  const log = (out.pack?.changelog ?? []).filter((c: Json) => !String(c.note).startsWith('Traductions anglaises'))
+  if (out.pack) out.pack = { ...out.pack, changelog: log, version: log[log.length - 1].version }
+  return out
+}
 const V1 = 'tests/fixtures/content-v1'
 const isLoc = (v: unknown): v is Record<string, string> => !!v && typeof v === 'object' && !Array.isArray(v) && Object.keys(v).every((k) => k === 'fr')
 
@@ -64,7 +71,7 @@ describe('conversion du contenu au format 3', () => {
     const fixtures = new Map(readdirSync(V1).map((f) => [f, read(join(V1, f))]))
     for (const f of packFiles()) {
       const name = f.split('/').pop()!
-      if (fixtures.has(name)) expect(withoutEn(read(f)), f).toEqual(convertPack(fixtures.get(name)!))
+      if (fixtures.has(name)) expect(withoutEnRelease(read(f)), f).toEqual(convertPack(fixtures.get(name)!))
       expect(read(f).formatVersion, f).toBe(3)
     }
   })
