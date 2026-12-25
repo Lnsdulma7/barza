@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.254.0 — 2026-12-25
+
+Espagnol : boss de grammaire jouables (8, un par ville) et 3 nouveaux packs A2 (routine avec les verbes pronominaux, possession, négation et indéfinis, 3 leçons et 18 exercices).
+
+- Relecture indépendante (non native) : 12 corrections (formes du présent, traductions, consignes)
+- Espagnol toujours caché dans les Réglages
+
 ## 0.253.0 — 2026-12-25
 
 Monde espagnol (code, pas encore proposé dans les Réglages) : voyage de 8 étapes et 6 alliés (Carmen, Paco, Lola, Jordi, Nerea, Xoán), quête de 16 boss (8 boss de ville, 8 boss d’Apprendre) avec leurs répliques, 88 dessins (alliés et boss, 4 humeurs chacun) tirés des maquettes figées, choix du monde par la langue apprise.
