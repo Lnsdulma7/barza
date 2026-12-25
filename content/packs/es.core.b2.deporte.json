@@ -1,0 +1,851 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "es",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "es.core.b2.deporte",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Sport et compétition"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:deporte",
+      "gram:condicional"
+    ],
+    "reviewedAt": "2026-12-25",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-25",
+        "note": "Création : 29 mots et expressions du sport (espagnol d'Espagne), 1 leçon (conditionnel passé) et 6 exercices. Relecture indépendante (non native) : 9 corrections (leçons, ids, consignes)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.es.deporte.equipo-d",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "equipo",
+      "fr": "équipe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mi equipo ganó ayer.",
+          "fr": "Mon équipe a gagné hier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.deporte.jugador",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "jugador",
+      "fr": "joueur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Es un jugador muy rápido.",
+          "fr": "C'est un joueur très rapide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.deporte.entrenador",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "entrenador",
+      "fr": "entraîneur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "El entrenador cambia de táctica.",
+          "fr": "L'entraîneur change de tactique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.deporte.aficionado",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "aficionado",
+      "fr": "supporter, fan",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Los aficionados cantan en el estadio.",
+          "fr": "Les supporters chantent dans le stade."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.deporte.estadio",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "estadio",
+      "fr": "stade",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "El estadio está lleno.",
+          "fr": "Le stade est plein."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.deporte.liga",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "liga",
+      "fr": "championnat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Nuestro equipo lidera la liga.",
+          "fr": "Notre équipe mène le championnat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.deporte.gol",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "gol",
+      "fr": "but",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Marcó un gol en el último minuto.",
+          "fr": "Il a marqué un but à la dernière minute."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.deporte.empate",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "empate",
+      "fr": "match nul",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "El partido terminó en empate.",
+          "fr": "Le match s'est terminé sur un match nul."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.deporte.victoria",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "victoria",
+      "fr": "victoire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Fue una gran victoria.",
+          "fr": "Ce fut une grande victoire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.deporte.derrota",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "derrota",
+      "fr": "défaite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La derrota fue dolorosa.",
+          "fr": "La défaite fut douloureuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.deporte.entrenamiento",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "entrenamiento",
+      "fr": "entraînement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "El entrenamiento empieza a las seis.",
+          "fr": "L'entraînement commence à six heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.deporte.carrera",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "carrera",
+      "fr": "course ; carrière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Corro una carrera el domingo.",
+          "fr": "Je cours une course dimanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.deporte.maraton",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "maratón",
+      "fr": "marathon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Hizo un maratón en cuatro horas.",
+          "fr": "Il a couru un marathon en quatre heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.deporte.lesion",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "lesión",
+      "fr": "blessure (sport)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Tiene una lesión en la rodilla.",
+          "fr": "Il a une blessure au genou."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.deporte.marcar",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "marcar",
+      "fr": "marquer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Marco un gol cada partido.",
+          "fr": "Je marque un but à chaque match."
+        }
+      ],
+      "forms": {
+        "present": "marco"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.deporte.entrenar",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "entrenar",
+      "fr": "s'entraîner ; entraîner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Entreno tres veces por semana.",
+          "fr": "Je m'entraîne trois fois par semaine."
+        }
+      ],
+      "forms": {
+        "present": "entreno"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.deporte.vencer",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "vencer",
+      "fr": "vaincre, gagner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Vencemos al equipo rival.",
+          "fr": "Nous battons l'équipe adverse."
+        }
+      ],
+      "forms": {
+        "present": "vencemos"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.deporte.empatar",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "empatar",
+      "fr": "faire match nul",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Empatamos en casa.",
+          "fr": "Nous faisons match nul à domicile."
+        }
+      ],
+      "forms": {
+        "present": "empatamos"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.deporte.correr",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "correr",
+      "fr": "courir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Corro todas las mañanas.",
+          "fr": "Je cours tous les matins."
+        }
+      ],
+      "forms": {
+        "present": "corro"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.deporte.nadar",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "nadar",
+      "fr": "nager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Nado en la piscina.",
+          "fr": "Je nage à la piscine."
+        }
+      ],
+      "forms": {
+        "present": "nado"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.deporte.lesionarse",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "lesionarse",
+      "fr": "se blesser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Me lesiono con facilidad.",
+          "fr": "Je me blesse facilement."
+        }
+      ],
+      "forms": {
+        "present": "lesiono"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.deporte.animar",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "animar",
+      "fr": "encourager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Animo a mi equipo.",
+          "fr": "J'encourage mon équipe."
+        }
+      ],
+      "forms": {
+        "present": "animo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.deporte.deportivo",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "deportivo",
+      "fr": "sportif",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Es un chico muy deportivo.",
+          "fr": "C'est un garçon très sportif."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.deporte.agotado",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "agotado",
+      "fr": "épuisé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Termino la carrera agotado.",
+          "fr": "Je termine la course épuisé."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.deporte.si-hubieramos-ganado",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "Si hubiéramos ganado…",
+      "fr": "Si nous avions gagné…",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Si hubiéramos ganado, estaríamos primeros.",
+          "fr": "Si nous avions gagné, nous serions premiers."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.deporte.habria-ganado",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "Habríamos ganado con un gol más.",
+      "fr": "Nous aurions gagné avec un but de plus.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Habríamos ganado con un gol más.",
+          "fr": "Nous aurions gagné avec un but de plus."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.deporte.vamos-a-ganar",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "¡Vamos a ganar!",
+      "fr": "On va gagner !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "¡Vamos, vamos a ganar!",
+          "fr": "Allez, on va gagner !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.deporte.fuera-de-juego",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "Fuera de juego.",
+      "fr": "Hors-jeu.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "El árbitro pita fuera de juego.",
+          "fr": "L'arbitre siffle hors-jeu."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.deporte.empatamos",
+      "level": "B2",
+      "tags": [
+        "theme:deporte"
+      ],
+      "text": "Empatamos a uno.",
+      "fr": "Nous faisons un à un.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "El partido terminó: empatamos a uno.",
+          "fr": "Le match s'est terminé : nous avons fait un à un."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.es.condicional-perfecto",
+      "level": "B2",
+      "tags": [
+        "gram:condicional"
+      ],
+      "fr": "Les regrets : si j'avais…",
+      "title": {
+        "fr": "Les regrets : si j'avais…"
+      },
+      "teaser": "si hubiéramos ganado, estaríamos primeros · habríamos ganado",
+      "body": {
+        "fr": "- Pour parler d'un regret ou d'une hypothèse sur le passé : **si** + **plus-que-parfait du subjonctif** + **conditionnel passé** : *Si hubiéramos ganado, habríamos pasado.*\n- Plus-que-parfait du subjonctif : *hubiera / hubiese* + participe.\n- Conditionnel passé (*condicional compuesto*) : *habría, habrías, habría, habríamos, habríais, habrían* + participe : *Habríamos ganado con un gol más.*\n- Mélange possible : *Si hubiéramos ganado, estaríamos primeros.* (passé → présent).\n- Pour un regret simple : *Ojalá hubiera venido.* (si seulement il était venu)."
+      },
+      "idea": {
+        "fr": "En français : « si nous avions gagné, nous aurions passé ». En espagnol : *si hubiéramos ganado, habríamos pasado*. Même mécanique, avec *haber* aux deux endroits."
+      },
+      "examples": [
+        {
+          "text": "Si hubiéramos ganado, habríamos pasado.",
+          "fr": "Si nous avions gagné, nous serions passés."
+        },
+        {
+          "text": "Habríamos ganado con un gol más.",
+          "fr": "Nous aurions gagné avec un but de plus."
+        },
+        {
+          "text": "Si hubiéramos ganado, estaríamos primeros.",
+          "fr": "Si nous avions gagné, nous serions premiers."
+        },
+        {
+          "text": "Ojalá hubiera venido.",
+          "fr": "Si seulement il était venu."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne mets jamais *habría* après *si* (*si habría ganado* est faux) : dis *si hubiera ganado*. Et accentue *hubiéramos* (avec l'accent sur le *e*)."
+      },
+      "exercises": [
+        "ex.es.condperf-01",
+        "ex.es.condperf-02",
+        "ex.es.condperf-03",
+        "ex.es.condperf-04",
+        "ex.es.condperf-05",
+        "ex.es.condperf-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.condperf-01",
+      "level": "B2",
+      "tags": [
+        "gram:condicional"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le subjonctif de *haber*."
+      },
+      "prompt": "Si {{hubiéramos}} ganado, habríamos pasado.",
+      "fr": "Si nous avions gagné, nous serions passés.",
+      "accept": {
+        "1": [
+          "hubiéramos",
+          "hubiésemos"
+        ]
+      },
+      "explain": {
+        "fr": "Pour *nosotros* : *hubiéramos*."
+      },
+      "see": [
+        "gram.es.condicional-perfecto"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.condperf-02",
+      "level": "B2",
+      "tags": [
+        "gram:condicional"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le conditionnel de *haber*."
+      },
+      "prompt": "Si hubiéramos ganado, {{habríamos}} pasado.",
+      "fr": "Si nous avions gagné, nous serions passés.",
+      "accept": {
+        "1": [
+          "habríamos"
+        ]
+      },
+      "explain": {
+        "fr": "Pour *nosotros* : *habríamos* + participe."
+      },
+      "see": [
+        "gram.es.condicional-perfecto"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.condperf-03",
+      "level": "B2",
+      "tags": [
+        "gram:condicional"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le participe de *ganar*."
+      },
+      "prompt": "Habríamos {{ganado}} con un gol más.",
+      "fr": "Nous aurions gagné avec un but de plus.",
+      "accept": {
+        "1": [
+          "ganado"
+        ]
+      },
+      "explain": {
+        "fr": "Verbe en *-ar* : *-ado*."
+      },
+      "see": [
+        "gram.es.condicional-perfecto"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.condperf-04",
+      "level": "B2",
+      "tags": [
+        "gram:condicional"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le subjonctif de *haber*."
+      },
+      "prompt": "Si {{hubiera}} entrenado más, habría ganado.",
+      "fr": "S'il s'était davantage entraîné, il aurait gagné.",
+      "accept": {
+        "1": [
+          "hubiera",
+          "hubiese"
+        ]
+      },
+      "explain": {
+        "fr": "Pour *él* : *hubiera*."
+      },
+      "see": [
+        "gram.es.condicional-perfecto"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.condperf-05",
+      "level": "B2",
+      "tags": [
+        "gram:condicional"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le conditionnel de *estar*."
+      },
+      "prompt": "Si hubiéramos ganado, {{estaríamos}} primeros.",
+      "fr": "Si nous avions gagné, nous serions premiers.",
+      "accept": {
+        "1": [
+          "estaríamos"
+        ]
+      },
+      "explain": {
+        "fr": "Conséquence au présent : conditionnel simple."
+      },
+      "see": [
+        "gram.es.condicional-perfecto"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.condperf-06",
+      "level": "B2",
+      "tags": [
+        "gram:condicional"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le participe de *venir*."
+      },
+      "prompt": "Ojalá hubiera {{venido}}.",
+      "fr": "Si seulement il était venu.",
+      "accept": {
+        "1": [
+          "venido"
+        ]
+      },
+      "explain": {
+        "fr": "*Venir* : *-ir* donne *-ido*."
+      },
+      "see": [
+        "gram.es.condicional-perfecto"
+      ]
+    }
+  ]
+}
