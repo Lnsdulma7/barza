@@ -24,7 +24,13 @@ describe('monnaie selon la langue apprise', () => {
     expect(t('tableauNombres.direLei')).toContain('lei')
     expect(t('minijeuMoteur.nombres.unAdix.note' as never)).toContain('doi lei')
   })
-  it('donne lei par défaut', () => { expect(currencyName('ro', 'fr')).toBe('lei'); expect(currencyName('es', 'fr')).toBe('lei') })
+  it('passe aux doblones en espagnol', () => {
+    setTargetLang('es'); setUiLang('fr')
+    expect(t('objetFiche.acheter', { n: 300 })).toBe('Acheter pour 300 doblones')
+    setUiLang('en')
+    expect(t('objetFiche.acheter', { n: 300 })).toBe('Buy for 300 doubloons')
+  })
+  it('donne lei par défaut', () => { expect(currencyName('ro', 'fr')).toBe('lei'); expect(currencyName('de', 'fr')).toBe('lei') })
 })
 
 describe('phrases de la langue apprise', () => {

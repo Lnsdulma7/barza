@@ -2,7 +2,7 @@
 
 ## 0.214.0 — 2026-12-24
 
-Espagnol, socle (pas encore proposé dans les Réglages : aucun pack ni monde espagnol n'est branché). Barza a ses phrases en espagnol d'Espagne (salut, bulles, saisons), et les contrôles de contenu ont leurs lexiques espagnols.
+Espagnol, socle (pas encore proposé dans les Réglages : aucun pack ni monde espagnol n'est branché). La monnaie du monde espagnol sera les doblones (choix de Léo). Barza a ses phrases en espagnol d'Espagne (salut, bulles, saisons), et les contrôles de contenu ont leurs lexiques espagnols.
 
 ## 0.213.1 — 2026-12-24
 
