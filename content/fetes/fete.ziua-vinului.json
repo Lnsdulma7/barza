@@ -7,9 +7,10 @@
   ],
   "pack": {
     "id": "fete.ziua-vinului",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "title": {
-      "fr": "Fête : Ziua Vinului (octobre)"
+      "fr": "Fête : Ziua Vinului (octobre)",
+      "en": "Festival: Ziua Vinului (October)"
     },
     "level": "B1",
     "tags": [
@@ -21,6 +22,11 @@
         "version": "1.0.0",
         "date": "2026-12-10",
         "note": "Création du pack de la fête. Relecture indépendante (agent relecteur, 2026-12-10) : « Să vă fie de bine! » remis dans son vrai usage, ajout de « Să fim sănătoși! », note « beci », longueur des caves."
+      },
+      {
+        "version": "1.0.1",
+        "date": "2026-12-25",
+        "note": "Traductions anglaises (champ `en`) pour une interface en anglais : consignes, explications, leçons, mots, phrases et exemples selon le pack. Le français est inchangé."
       }
     ]
   },
@@ -33,11 +39,14 @@
         "theme:fete-ziua-vinului"
       ],
       "fr": "Ziua Națională a Vinului",
+      "en": "Ziua Națională a Vinului",
       "title": {
-        "fr": "Ziua Națională a Vinului"
+        "fr": "Ziua Națională a Vinului",
+        "en": "Ziua Națională a Vinului"
       },
       "body": {
-        "fr": "Depuis 2002, le premier week-end d’octobre, la Moldavie fête son vin. Sur la place centrale de Chișinău, des dizaines de **crame** (domaines viticoles) installent leurs stands : on y fait des **degustări** (dégustations) des vins de l’année, on danse et on mange.\n\nLa vigne est partout dans le pays : presque chaque famille de village a sa **vie** (vigne) et fait son **vin de casă**. Les grandes caves souterraines de Cricova et de Mileștii Mici, longues de plus de cent kilomètres, se visitent."
+        "fr": "Depuis 2002, le premier week-end d’octobre, la Moldavie fête son vin. Sur la place centrale de Chișinău, des dizaines de **crame** (domaines viticoles) installent leurs stands : on y fait des **degustări** (dégustations) des vins de l’année, on danse et on mange.\n\nLa vigne est partout dans le pays : presque chaque famille de village a sa **vie** (vigne) et fait son **vin de casă**. Les grandes caves souterraines de Cricova et de Mileștii Mici, longues de plus de cent kilomètres, se visitent.",
+        "en": "Since 2002, on the first weekend of October, Moldova celebrates its wine. On the central square of Chișinău, dozens of **crame** (wineries) set up their stalls: people hold **degustări** (tastings) of the year's wines, dance and eat.\n\nVines are everywhere in the country: almost every village family has its own **vie** (vineyard) and makes its own **vin de casă** (home wine). The huge underground cellars of Cricova and Mileștii Mici, more than a hundred kilometres long, can be visited."
       },
       "vocab": [
         "voc.fete-ziua-vinului.vin",
@@ -62,7 +71,8 @@
       "region": {
         "code": "md",
         "note": {
-          "fr": "Le **must** (moût, vin nouveau à peine fermenté) se boit à l’automne, juste après les **vendanges** (« culesul viilor »)."
+          "fr": "Le **must** (moût, vin nouveau à peine fermenté) se boit à l’automne, juste après les **vendanges** (« culesul viilor »).",
+          "en": "The **must** (new wine, barely fermented) is drunk in autumn, just after the **grape harvest** (“culesul viilor”)."
         }
       },
       "review": {
@@ -78,6 +88,7 @@
       ],
       "text": "vin",
       "fr": "vin",
+      "en": "wine",
       "review": {
         "status": "ok"
       },
@@ -91,7 +102,8 @@
       "examples": [
         {
           "text": "Preferi vinul roșu sau alb?",
-          "fr": "Tu préfères le vin rouge ou le blanc ?"
+          "fr": "Tu préfères le vin rouge ou le blanc ?",
+          "en": "Do you prefer red or white wine?"
         }
       ]
     },
@@ -104,6 +116,7 @@
       ],
       "text": "vie",
       "fr": "vigne",
+      "en": "vine",
       "review": {
         "status": "ok"
       },
@@ -117,7 +130,8 @@
       "examples": [
         {
           "text": "Bunelul are o vie mică în spatele casei.",
-          "fr": "Grand-père a une petite vigne derrière la maison."
+          "fr": "Grand-père a une petite vigne derrière la maison.",
+          "en": "Grandpa has a small vineyard behind the house."
         }
       ]
     },
@@ -130,6 +144,7 @@
       ],
       "text": "cramă",
       "fr": "cave, domaine viticole",
+      "en": "winery, wine estate",
       "review": {
         "status": "ok"
       },
@@ -143,7 +158,8 @@
       "examples": [
         {
           "text": "Am vizitat o cramă lângă Ialoveni.",
-          "fr": "On a visité un domaine viticole près de Ialoveni."
+          "fr": "On a visité un domaine viticole près de Ialoveni.",
+          "en": "We visited a winery near Ialoveni."
         }
       ]
     },
@@ -156,10 +172,12 @@
       ],
       "text": "pivniță",
       "fr": "cave",
+      "en": "cellar",
       "region": {
         "code": "md",
         "note": {
-          "fr": "En Moldavie, on dit très souvent « beci » pour la cave de la maison."
+          "fr": "En Moldavie, on dit très souvent « beci » pour la cave de la maison.",
+          "en": "In Moldova, people very often say “beci” for the cellar of the house."
         }
       },
       "review": {
@@ -175,7 +193,8 @@
       "examples": [
         {
           "text": "Vinul de casă îl ținem în pivniță.",
-          "fr": "Le vin maison, on le garde à la cave."
+          "fr": "Le vin maison, on le garde à la cave.",
+          "en": "The home-made wine is kept in the cellar."
         }
       ]
     },
@@ -188,6 +207,7 @@
       ],
       "text": "must",
       "fr": "moût, vin nouveau",
+      "en": "must, new wine",
       "review": {
         "status": "ok"
       },
@@ -201,7 +221,8 @@
       "examples": [
         {
           "text": "Toamna bem must dulce, direct din butoi.",
-          "fr": "À l’automne, on boit du moût sucré, directement au tonneau."
+          "fr": "À l’automne, on boit du moût sucré, directement au tonneau.",
+          "en": "In autumn, we drink the sweet must straight from the barrel."
         }
       ]
     },
@@ -214,6 +235,7 @@
       ],
       "text": "butoi",
       "fr": "tonneau",
+      "en": "barrel",
       "review": {
         "status": "ok"
       },
@@ -227,7 +249,8 @@
       "examples": [
         {
           "text": "În beci sunt trei butoaie de vin.",
-          "fr": "Dans la cave, il y a trois tonneaux de vin."
+          "fr": "Dans la cave, il y a trois tonneaux de vin.",
+          "en": "In the cellar, there are three barrels of wine."
         }
       ]
     },
@@ -240,6 +263,7 @@
       ],
       "text": "culesul viilor",
       "fr": "les vendanges",
+      "en": "the grape harvest",
       "review": {
         "status": "ok"
       },
@@ -251,7 +275,8 @@
       "examples": [
         {
           "text": "La culesul viilor vine toată familia să ajute.",
-          "fr": "Aux vendanges, toute la famille vient aider."
+          "fr": "Aux vendanges, toute la famille vient aider.",
+          "en": "At the grape harvest, the whole family comes to help."
         }
       ]
     },
@@ -265,6 +290,7 @@
       ],
       "text": "a degusta",
       "fr": "déguster",
+      "en": "to taste",
       "review": {
         "status": "ok"
       },
@@ -277,7 +303,8 @@
       "examples": [
         {
           "text": "Am degustat zece vinuri în două ore.",
-          "fr": "On a dégusté dix vins en deux heures."
+          "fr": "On a dégusté dix vins en deux heures.",
+          "en": "We tasted ten wines in two hours."
         }
       ]
     },
@@ -290,6 +317,7 @@
       ],
       "text": "degustare",
       "fr": "dégustation",
+      "en": "tasting",
       "review": {
         "status": "ok"
       },
@@ -303,7 +331,8 @@
       "examples": [
         {
           "text": "Biletul include o degustare de cinci vinuri.",
-          "fr": "Le billet comprend une dégustation de cinq vins."
+          "fr": "Le billet comprend une dégustation de cinq vins.",
+          "en": "The ticket includes a tasting of five wines."
         }
       ]
     },
@@ -316,6 +345,7 @@
       ],
       "text": "pahar de vin",
       "fr": "verre de vin",
+      "en": "glass of wine",
       "review": {
         "status": "ok"
       },
@@ -329,7 +359,8 @@
       "examples": [
         {
           "text": "Mai vrei un pahar de vin?",
-          "fr": "Tu veux encore un verre de vin ?"
+          "fr": "Tu veux encore un verre de vin ?",
+          "en": "Would you like another glass of wine?"
         }
       ]
     },
@@ -342,6 +373,7 @@
       ],
       "text": "sec",
       "fr": "sec",
+      "en": "dry",
       "review": {
         "status": "ok"
       },
@@ -354,7 +386,8 @@
       "examples": [
         {
           "text": "Prefer un vin sec, nu dulce.",
-          "fr": "Je préfère un vin sec, pas sucré."
+          "fr": "Je préfère un vin sec, pas sucré.",
+          "en": "I prefer a dry wine, not a sweet one."
         }
       ]
     },
@@ -367,6 +400,7 @@
       ],
       "text": "demidulce",
       "fr": "demi-doux, moelleux",
+      "en": "medium-sweet, mellow",
       "review": {
         "status": "ok"
       },
@@ -379,7 +413,8 @@
       "examples": [
         {
           "text": "Mama bea doar vin demidulce.",
-          "fr": "Maman ne boit que du vin moelleux."
+          "fr": "Maman ne boit que du vin moelleux.",
+          "en": "Mum only drinks mellow wine."
         }
       ]
     },
@@ -392,6 +427,7 @@
       ],
       "text": "vin de casă",
       "fr": "vin maison",
+      "en": "home-made wine",
       "review": {
         "status": "ok"
       },
@@ -404,7 +440,8 @@
       "examples": [
         {
           "text": "Socrul ne-a dat cinci litri de vin de casă.",
-          "fr": "Mon beau-père nous a donné cinq litres de vin maison."
+          "fr": "Mon beau-père nous a donné cinq litres de vin maison.",
+          "en": "My father-in-law gave us five litres of home-made wine."
         }
       ]
     },
@@ -417,6 +454,7 @@
       ],
       "text": "podgorie",
       "fr": "vignoble",
+      "en": "vineyard",
       "review": {
         "status": "ok"
       },
@@ -430,7 +468,8 @@
       "examples": [
         {
           "text": "Pe drum spre Purcari sunt podgorii cât vezi cu ochii.",
-          "fr": "Sur la route de Purcari, il y a des vignobles à perte de vue."
+          "fr": "Sur la route de Purcari, il y a des vignobles à perte de vue.",
+          "en": "On the road to Purcari, there are vineyards as far as the eye can see."
         }
       ]
     },
@@ -443,13 +482,15 @@
       ],
       "text": "Noroc!",
       "fr": "Santé ! (en trinquant)",
+      "en": "Cheers! (when clinking glasses)",
       "review": {
         "status": "ok"
       },
       "examples": [
         {
           "text": "Noroc și sănătate! — Noroc!",
-          "fr": "À ta santé ! — Santé !"
+          "fr": "À ta santé ! — Santé !",
+          "en": "To your health! — Cheers!"
         }
       ]
     },
@@ -462,13 +503,15 @@
       ],
       "text": "Să fim sănătoși!",
       "fr": "À notre santé ! (toast)",
+      "en": "To our health! (toast)",
       "review": {
         "status": "ok"
       },
       "examples": [
         {
           "text": "Hai, să fim sănătoși și să ne vedem la anul!",
-          "fr": "Allez, à notre santé, et à l’année prochaine !"
+          "fr": "Allez, à notre santé, et à l’année prochaine !",
+          "en": "Come on, to our health, and see you next year!"
         }
       ]
     },
@@ -481,13 +524,15 @@
       ],
       "text": "Să vă fie de bine!",
       "fr": "Je vous en prie, bon appétit ! (réponse à « merci pour le repas »)",
+      "en": "You're welcome, enjoy your meal! (reply to “thanks for the meal”)",
       "review": {
         "status": "ok"
       },
       "examples": [
         {
           "text": "— Mulțumim pentru masă! — Să vă fie de bine!",
-          "fr": "— Merci pour le repas ! — Je vous en prie, avec plaisir !"
+          "fr": "— Merci pour le repas ! — Je vous en prie, avec plaisir !",
+          "en": "— Thank you for the meal! — You're welcome, with pleasure!"
         }
       ]
     },
@@ -500,13 +545,15 @@
       ],
       "text": "Ce vin îmi recomandați?",
       "fr": "Quel vin me conseillez-vous ?",
+      "en": "Which wine do you recommend?",
       "review": {
         "status": "ok"
       },
       "examples": [
         {
           "text": "Ce vin îmi recomandați la friptură?",
-          "fr": "Quel vin me conseillez-vous avec la viande rôtie ?"
+          "fr": "Quel vin me conseillez-vous avec la viande rôtie ?",
+          "en": "Which wine do you recommend with roast meat?"
         }
       ]
     }
