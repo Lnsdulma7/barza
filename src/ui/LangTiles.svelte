@@ -30,5 +30,6 @@
   .fl { width: 46px; height: 31px; border-radius: 6px; overflow: hidden; box-shadow: 0 0 0 1px color-mix(in srgb, var(--text) 18%, transparent); display: block; }
   .fl :global(svg) { width: 100%; height: 100%; display: block; }
   b { font: 700 18px var(--font-title); }
-  small { font: 500 13px var(--font-text); color: var(--text-2); margin-top: -4px; text-transform: capitalize; }
+  small { font: 500 13px var(--font-text); color: var(--text-2); margin-top: -4px; }
+  small::first-letter { text-transform: uppercase; }
 </style>

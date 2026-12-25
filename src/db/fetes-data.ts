@@ -3,13 +3,16 @@
 // première ouverture de la v0.13) : aucune fête plus ancienne n'est proposée.
 // Les packs des fêtes ne donnent pas de cartes d'office : ils ne sont installés (table `packs`) que si
 // j'ajoute leurs mots à mes révisions, ce qui crée alors les cartes, en tête des nouveaux mots.
-import calendrierFile from '../../content/fetes/calendrier.json'
+import calendrierRo from '../../content/fetes/calendrier.json'
+import calendrierEn from '../../content/fetes/calendrier.en.json'
+import { BOOT_TARGET_LANG } from '../engine/langs'
 import type { Pack } from '../engine/content-types'
 import { feteAchievement, latestFeteDay, occurrencesBetween, pendingFete, type CalendrierFile, type Fete, type Occurrence } from '../engine/fetes'
 import { cardsToCreate, compareSemver, isCardItem, type CardItem } from '../engine/packs'
 import { db, type BarzaDB } from './db'
 
-export const CALENDRIER = calendrierFile as CalendrierFile
+/** Calendrier du monde choisi au démarrage (l'appli se recharge quand on change de langue apprise) : roumain, ou anglais. */
+export const CALENDRIER = (BOOT_TARGET_LANG === 'en' ? calendrierEn : calendrierRo) as CalendrierFile
 export const FETES: Fete[] = CALENDRIER.fetes
 
 const files = import.meta.glob<Pack>('/content/fetes/fete.*.json', { eager: true, import: 'default' })
@@ -66,7 +69,8 @@ export async function loadFetesContext(now = new Date(), base: BarzaDB = db): Pr
   const [achievements, profile, packs] = await Promise.all([
     base.achievements.where('id').startsWith('fete').toArray(),
     base.profile.get('me'),
-    base.packs.where('id').startsWith('fete.').primaryKeys(),
+    // Packs des fêtes : « fete.<id> » (roumain) et « en.fete.<id> » (anglais).
+    Promise.all([base.packs.where('id').startsWith('fete.').primaryKeys(), base.packs.where('id').startsWith('en.fete.').primaryKeys()]).then(([a, b]) => [...a, ...b]),
   ])
   const start = achievements.find((a) => a.id === START_KEY)
   const since = start?.at ?? now

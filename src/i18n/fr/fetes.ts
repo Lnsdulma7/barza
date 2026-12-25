@@ -3,6 +3,7 @@
 export const calendrierFetes = {
   titre: 'Calendrier des fêtes',
   sous: 'Fêtes moldaves et anniversaires',
+  sousEn: 'Fêtes du monde anglais et anniversaires',
   souvenirs: { one: 'souvenir', other: 'souvenirs' },
   parAn: 'fêtes par an',
   prochaine: 'prochaine',
@@ -10,6 +11,7 @@ export const calendrierFetes = {
   afaire: 'à faire',
   rejouable: 'rejouable',
   note: 'Noël se fête deux fois, le 25 décembre et le 7 janvier ; les autres fêtes religieuses suivent l’ancien calendrier, comme la majorité des familles en Moldavie. Pâques change de date chaque année.',
+  noteEn: 'Les fêtes viennent du Royaume-Uni, d’Irlande et des États-Unis. Pâques, Mardi gras (Pancake Day) et Thanksgiving changent de date chaque année ; Remembrance Day est une fête sobre.',
 } as const
 
 export const fete = {
@@ -20,7 +22,7 @@ export const fete = {
   tonJour: 'ton jour',
   ferie: 'Jour férié',
   populaire: 'Fête populaire',
-  niveauMots: '{type} · B1 · {n} mots',
+  niveauMots: '{type} · {niveau} · {n} mots',
   dejaFaite: 'Déjà faite cette année : tu peux la rejouer.',
   adire: 'À dire aujourd’hui',
   commencer: 'Commencer · 12 exercices',
@@ -74,8 +76,6 @@ export const feteJour = {
   tonAnniversaire: 'ton anniversaire',
   tonJour: 'Ton jour',
   aujourdhui: 'Aujourd’hui · {date}',
-  doubleRo: 'Dublă sărbătoare!',
-  attendRo: 'Ai primit o felicitare!',
   carteAttend: 'Une carte t’attend',
   doubleFr: 'Deux fêtes le même jour : deux cartes t’attendent.',
   gardee: 'Barza l’a gardée pour toi.',
@@ -83,13 +83,8 @@ export const feteJour = {
   ouvrirAria: 'Ouvrir la carte de {nom}',
   toucher: 'Touche pour l’ouvrir',
   retourner: 'Retourner la carte',
-  salutari: 'Salutări din Moldova!',
-  poste: 'CHIȘINĂU',
-  catre: 'Către: {nom}',
-  acasa: 'Acasă',
   voirRecto: 'Voir le recto',
   voirVerso: 'Voir le verso',
-  prietenii: 'Prietenii tăi îți urează:',
   suivante: 'Carte suivante ({n}/{total})',
   feter: 'Fêter avec Barza',
   plusTard: 'Plus tard',

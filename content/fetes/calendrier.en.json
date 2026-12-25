@@ -1,0 +1,266 @@
+{
+  "fetes": [
+    {
+      "id": "new-year",
+      "ro": "New Year's Day",
+      "fr": "Jour de l’An",
+      "salut": {
+        "ro": "Happy New Year!",
+        "fr": "Bonne année !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 1,
+        "jour": 1
+      },
+      "icone": "new-year",
+      "pack": "en.fete.new-year",
+      "ferie": true
+    },
+    {
+      "id": "burns",
+      "ro": "Burns Night",
+      "fr": "Nuit de Burns (Écosse)",
+      "salut": {
+        "ro": "Happy Burns Night!",
+        "fr": "Bonne soirée de Burns !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 1,
+        "jour": 25
+      },
+      "icone": "burns",
+      "pack": "en.fete.burns",
+      "ferie": false
+    },
+    {
+      "id": "valentine",
+      "ro": "Valentine's Day",
+      "fr": "Saint-Valentin",
+      "salut": {
+        "ro": "Happy Valentine's Day!",
+        "fr": "Joyeuse Saint-Valentin !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 2,
+        "jour": 14
+      },
+      "icone": "valentine",
+      "pack": "en.fete.valentine",
+      "ferie": false
+    },
+    {
+      "id": "pancake",
+      "ro": "Pancake Day",
+      "fr": "Mardi gras (jour des crêpes)",
+      "salut": {
+        "ro": "Happy Pancake Day!",
+        "fr": "Joyeux Mardi gras !"
+      },
+      "date": {
+        "type": "paques-occ",
+        "decalage": -47
+      },
+      "icone": "pancake",
+      "pack": "en.fete.pancake",
+      "ferie": false,
+      "quand": {
+        "fr": "mardi gras, date mobile"
+      }
+    },
+    {
+      "id": "patrick",
+      "ro": "St Patrick's Day",
+      "fr": "Saint-Patrick (Irlande)",
+      "salut": {
+        "ro": "Happy St Patrick's Day!",
+        "fr": "Bonne Saint-Patrick !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 3,
+        "jour": 17
+      },
+      "icone": "patrick",
+      "pack": "en.fete.patrick",
+      "ferie": false
+    },
+    {
+      "id": "easter",
+      "ro": "Easter",
+      "fr": "Pâques",
+      "salut": {
+        "ro": "Happy Easter!",
+        "fr": "Joyeuses Pâques !"
+      },
+      "date": {
+        "type": "paques-occ",
+        "decalage": 0
+      },
+      "icone": "easter",
+      "pack": "en.fete.easter",
+      "ferie": true,
+      "quand": {
+        "fr": "dimanche, date mobile"
+      }
+    },
+    {
+      "id": "independence",
+      "ro": "Independence Day",
+      "fr": "Fête nationale américaine",
+      "salut": {
+        "ro": "Happy Fourth of July!",
+        "fr": "Joyeux 4 juillet !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 7,
+        "jour": 4
+      },
+      "icone": "independence",
+      "pack": "en.fete.independence",
+      "ferie": true
+    },
+    {
+      "id": "halloween",
+      "ro": "Halloween",
+      "fr": "Halloween",
+      "salut": {
+        "ro": "Happy Halloween!",
+        "fr": "Joyeux Halloween !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 10,
+        "jour": 31
+      },
+      "icone": "halloween",
+      "pack": "en.fete.halloween",
+      "ferie": false
+    },
+    {
+      "id": "bonfire",
+      "ro": "Bonfire Night",
+      "fr": "Nuit de Guy Fawkes (Royaume-Uni)",
+      "salut": {
+        "ro": "Happy Bonfire Night!",
+        "fr": "Bonne nuit des feux de joie !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 11,
+        "jour": 5
+      },
+      "icone": "bonfire",
+      "pack": "en.fete.bonfire",
+      "ferie": false
+    },
+    {
+      "id": "remembrance",
+      "ro": "Remembrance Day",
+      "fr": "Jour du Souvenir",
+      "salut": {
+        "ro": "We will remember them.",
+        "fr": "Nous nous souviendrons d'eux."
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 11,
+        "jour": 11
+      },
+      "icone": "remembrance",
+      "pack": "en.fete.remembrance",
+      "ferie": false
+    },
+    {
+      "id": "thanksgiving",
+      "ro": "Thanksgiving",
+      "fr": "Thanksgiving (États-Unis)",
+      "salut": {
+        "ro": "Happy Thanksgiving!",
+        "fr": "Joyeux Thanksgiving !"
+      },
+      "date": {
+        "type": "jour-du-mois",
+        "mois": 11,
+        "jour": 4,
+        "rang": 4
+      },
+      "icone": "thanksgiving",
+      "pack": "en.fete.thanksgiving",
+      "ferie": true,
+      "quand": {
+        "fr": "4e jeudi de novembre"
+      }
+    },
+    {
+      "id": "christmas",
+      "ro": "Christmas Day",
+      "fr": "Noël",
+      "salut": {
+        "ro": "Merry Christmas!",
+        "fr": "Joyeux Noël !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 12,
+        "jour": 25
+      },
+      "icone": "christmas",
+      "pack": "en.fete.christmas",
+      "ferie": true
+    },
+    {
+      "id": "boxing",
+      "ro": "Boxing Day",
+      "fr": "Lendemain de Noël (Royaume-Uni)",
+      "salut": {
+        "ro": "Happy Boxing Day!",
+        "fr": "Joyeux Boxing Day !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 12,
+        "jour": 26
+      },
+      "icone": "boxing",
+      "pack": "en.fete.boxing",
+      "ferie": true
+    },
+    {
+      "id": "anniversaire",
+      "ro": "Your birthday",
+      "fr": "Ton anniversaire",
+      "salut": {
+        "ro": "Happy birthday, Léo!",
+        "fr": "Joyeux anniversaire, Léo !"
+      },
+      "date": {
+        "type": "anniversaire"
+      },
+      "icone": "anniversaire",
+      "pack": "en.fete.anniversaire",
+      "ferie": false
+    },
+    {
+      "id": "ziua-barza",
+      "ro": "Barza's Birthday",
+      "fr": "Anniversaire de Barza",
+      "salut": {
+        "ro": "Happy birthday, Barza!",
+        "fr": "Joyeux anniversaire, Barza !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 12,
+        "jour": 9
+      },
+      "icone": "ziua-barza",
+      "pack": "en.fete.ziua-barza",
+      "ferie": false,
+      "depuis": 2027
+    }
+  ]
+}

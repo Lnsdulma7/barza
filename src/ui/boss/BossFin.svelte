@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { getTargetLang } from '../../engine/langs'
+  import { getTargetLang, quoted } from '../../engine/langs'
   // B2 · Boss vaincu (butin) et B3 · boss raté (À retenir), lot 15. La cigogne est triste seulement ici (boss raté).
   import { t } from '../../i18n'
   import { onMount } from 'svelte'
@@ -55,7 +55,7 @@
     </div>
     <span class="kicker">{won ? t('bossFin.kickerVaincu', { etape: boss.stageName }) : t('bossFin.kicker', { etape: boss.stageName })}</span>
     <h1>{won ? t('bossFin.sIncline', { nom: boss.name }) : t('bossFin.gagne', { nom: boss.name })}</h1>
-    {#if won}<span lang={getTargetLang()} class="muted s15">„{boss.win.ro}”</span>{/if}
+    {#if won}<span lang={getTargetLang()} class="muted s15">{quoted(boss.win.ro)}</span>{/if}
     <span class="muted s14">{sub}</span>
   </div>
 
