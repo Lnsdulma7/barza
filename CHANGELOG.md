@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.241.0 — 2026-12-25
+
+Espagnol : deux packs A2, Logement et quartier (leçon comparatif) et Achats et magasins (leçon quantité), 75 éléments et 12 exercices. Pas encore proposé dans les Réglages.
+
+- Relecture indépendante (non native) : 5 corrections (id d'exercices, traductions, catégories)
+
 ## 0.240.0 — 2026-12-25
 
 Espagnol : deux packs A2, Travail et métiers (leçon présent des verbes réguliers) et Études et école (leçon passé composé), 80 éléments et 12 exercices. Pas encore proposé dans les Réglages.

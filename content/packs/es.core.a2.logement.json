@@ -1,0 +1,947 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "es",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "es.core.a2.logement",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Logement et quartier"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:logement",
+      "gram:comparatif"
+    ],
+    "reviewedAt": "2026-12-25",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-25",
+        "note": "Création : 34 mots et expressions du logement (espagnol d'Espagne), 1 leçon (comparatif) et 6 exercices. Relecture indépendante (non native) : id des exercices, traductions et catégories corrigés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.es.logement.alquiler",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "alquiler",
+      "fr": "loyer ; location",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "El alquiler es de seiscientos euros.",
+          "fr": "Le loyer est de six cents euros."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.logement.propietario",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "propietario",
+      "fr": "propriétaire (« propietaria »)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "El propietario vive en el primer piso.",
+          "fr": "Le propriétaire vit au premier étage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.logement.inquilino",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "inquilino",
+      "fr": "locataire (« inquilina »)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "El inquilino paga el alquiler.",
+          "fr": "Le locataire paie le loyer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.logement.fianza",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "fianza",
+      "fr": "caution, dépôt de garantie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La fianza es de un mes.",
+          "fr": "La caution est d'un mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.logement.factura",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "factura",
+      "fr": "facture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Pago la factura de la luz.",
+          "fr": "Je paie la facture d'électricité."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.logement.calefaccion",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "calefacción",
+      "fr": "chauffage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La calefacción no funciona.",
+          "fr": "Le chauffage ne marche pas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.logement.muebles",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "muebles",
+      "fr": "meubles",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Los muebles son nuevos.",
+          "fr": "Les meubles sont neufs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.logement.amueblado",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "amueblado",
+      "fr": "meublé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "El piso está amueblado.",
+          "fr": "L'appartement est meublé."
+        }
+      ],
+      "forms": {
+        "f": "amueblada"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.logement.barrio",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "barrio",
+      "fr": "quartier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Vivo en un barrio tranquilo.",
+          "fr": "Je vis dans un quartier calme."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.logement.centro",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "centro",
+      "fr": "centre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "El piso está en el centro.",
+          "fr": "L'appartement est dans le centre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.logement.afueras",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "afueras",
+      "fr": "banlieue, périphérie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Vivimos en las afueras.",
+          "fr": "Nous vivons en périphérie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.logement.direccion",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "dirección",
+      "fr": "adresse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "¿Cuál es tu dirección?",
+          "fr": "Quelle est ton adresse ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.logement.ascensor",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "ascensor",
+      "fr": "ascenseur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "El edificio tiene ascensor.",
+          "fr": "L'immeuble a un ascenseur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.logement.balcon",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "balcón",
+      "fr": "balcon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Tomo el café en el balcón.",
+          "fr": "Je prends le café sur le balcon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.logement.garaje",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "garaje",
+      "fr": "garage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "El coche está en el garaje.",
+          "fr": "La voiture est dans le garage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.logement.mudarse",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "mudarse",
+      "fr": "déménager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Me mudo a Valencia en mayo.",
+          "fr": "Je déménage à Valence en mai."
+        }
+      ],
+      "forms": {
+        "present": "mudo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.logement.reparar",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "reparar",
+      "fr": "réparer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Reparo la puerta.",
+          "fr": "Je répare la porte."
+        }
+      ],
+      "forms": {
+        "present": "reparo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.logement.limpiar",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "limpiar",
+      "fr": "nettoyer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Limpio la casa los sábados.",
+          "fr": "Je nettoie la maison le samedi."
+        }
+      ],
+      "forms": {
+        "present": "limpio"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.logement.compartir",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "compartir",
+      "fr": "partager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Comparto piso con dos amigos.",
+          "fr": "Je partage un appartement avec deux amis."
+        }
+      ],
+      "forms": {
+        "present": "comparto"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.logement.companero-piso",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "compañero de piso",
+      "fr": "colocataire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mi compañero de piso es muy limpio.",
+          "fr": "Mon colocataire est très propre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.logement.mas-grande",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "más grande",
+      "fr": "plus grand",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Mi piso nuevo es más grande.",
+          "fr": "Mon nouvel appartement est plus grand."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.logement.mas-barato",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "más barato",
+      "fr": "moins cher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Este piso es más barato.",
+          "fr": "Cet appartement est moins cher."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.logement.mas-tranquilo",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "más tranquilo",
+      "fr": "plus calme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Mi barrio es más tranquilo.",
+          "fr": "Mon quartier est plus calme."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.logement.ruidoso",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "ruidoso",
+      "fr": "bruyant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "La calle es muy ruidosa.",
+          "fr": "La rue est très bruyante."
+        }
+      ],
+      "forms": {
+        "f": "ruidosa"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.logement.luminoso",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "luminoso",
+      "fr": "lumineux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "El salón es muy luminoso.",
+          "fr": "Le salon est très lumineux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.logement.caro",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "caro",
+      "fr": "cher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "El alquiler es caro.",
+          "fr": "Le loyer est cher."
+        }
+      ],
+      "forms": {
+        "f": "cara"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.logement.busco-piso",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "Busco un piso.",
+      "fr": "Je cherche un appartement.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Busco un piso cerca del metro.",
+          "fr": "Je cherche un appartement près du métro."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.logement.cuanto-alquiler",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "¿Cuánto es el alquiler?",
+      "fr": "Combien coûte le loyer ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Perdone, ¿cuánto es el alquiler?",
+          "fr": "Excusez-moi, combien coûte le loyer ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.logement.esta-amueblado",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "¿Está amueblado?",
+      "fr": "Est-il meublé ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "¿El piso está amueblado?",
+          "fr": "L'appartement est-il meublé ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.logement.gastos-incluidos",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "¿Están incluidos los gastos?",
+      "fr": "Les charges sont-elles comprises ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "¿Están incluidos los gastos en el alquiler?",
+          "fr": "Les charges sont-elles comprises dans le loyer ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.logement.puedo-ver",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "¿Puedo ver el piso?",
+      "fr": "Puis-je visiter l'appartement ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "¿Puedo ver el piso mañana?",
+          "fr": "Puis-je visiter l'appartement demain ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.logement.muy-caro",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "Es demasiado caro.",
+      "fr": "C'est trop cher.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "No lo quiero, es demasiado caro.",
+          "fr": "Je n'en veux pas, c'est trop cher."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.logement.cerca-metro",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "Está cerca del metro.",
+      "fr": "C'est près du métro.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "El piso está cerca del metro.",
+          "fr": "L'appartement est près du métro."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.logement.bienvenido-casa",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "Bienvenido a tu nueva casa.",
+      "fr": "Bienvenue dans ta nouvelle maison.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Pasa, bienvenido a tu nueva casa.",
+          "fr": "Entre, bienvenue dans ta nouvelle maison."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.es.comparativos",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "fr": "Le comparatif : más… que",
+      "title": {
+        "fr": "Le comparatif : más… que"
+      },
+      "teaser": "más grande que · menos caro que",
+      "body": {
+        "fr": "- Pour comparer, on met **más** (plus) ou **menos** (moins) devant l'adjectif, puis **que** :\n- *Mi piso es más grande que el tuyo.*\n- *Este barrio es menos ruidoso que el centro.*\n- Pour dire « aussi… que » : **tan… como** : *Es tan caro como el otro.*\n- Quelques comparatifs irréguliers : *mejor* (meilleur), *peor* (pire), *mayor* (plus âgé), *menor* (plus jeune).\n- Avec un nombre, on emploie **de** : *más de mil euros*."
+      },
+      "idea": {
+        "fr": "En français : « plus grand **que** ». En espagnol, c'est la même construction : *más grande **que***. Un seul mot change : « aussi… que » se dit *tan… como*."
+      },
+      "examples": [
+        {
+          "text": "Mi piso es más grande que el tuyo.",
+          "fr": "Mon appartement est plus grand que le tien."
+        },
+        {
+          "text": "Este barrio es menos ruidoso que el centro.",
+          "fr": "Ce quartier est moins bruyant que le centre."
+        },
+        {
+          "text": "El alquiler es tan caro como en Madrid.",
+          "fr": "Le loyer est aussi cher qu'à Madrid."
+        },
+        {
+          "text": "Esta casa es mejor que la otra.",
+          "fr": "Cette maison est meilleure que l'autre."
+        }
+      ],
+      "pitfall": {
+        "fr": "On ne dit pas *más bueno* : « meilleur » se dit *mejor*. Et la comparaison utilise *que*, pas *de* (sauf devant un nombre)."
+      },
+      "exercises": [
+        "ex.es.comp-01",
+        "ex.es.comp-02",
+        "ex.es.comp-03",
+        "ex.es.comp-04",
+        "ex.es.comp-05",
+        "ex.es.comp-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.comp-01",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la comparaison."
+      },
+      "prompt": "Mi piso es {{más}} grande que el tuyo.",
+      "fr": "Mon appartement est plus grand que le tien.",
+      "accept": {
+        "1": [
+          "más"
+        ]
+      },
+      "explain": {
+        "fr": "« Plus » se dit *más*."
+      },
+      "see": [
+        "gram.es.comparativos"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.comp-02",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la comparaison."
+      },
+      "prompt": "Este barrio es {{menos}} ruidoso que el centro.",
+      "fr": "Ce quartier est moins bruyant que le centre.",
+      "accept": {
+        "1": [
+          "menos"
+        ]
+      },
+      "explain": {
+        "fr": "« Moins » se dit *menos*."
+      },
+      "see": [
+        "gram.es.comparativos"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.comp-03",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la comparaison."
+      },
+      "prompt": "Mi piso es más grande {{que}} el tuyo.",
+      "fr": "Mon appartement est plus grand que le tien.",
+      "accept": {
+        "1": [
+          "que"
+        ]
+      },
+      "explain": {
+        "fr": "Après *más* ou *menos*, le second terme est introduit par *que*."
+      },
+      "see": [
+        "gram.es.comparativos"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.comp-04",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la comparaison."
+      },
+      "prompt": "El alquiler es {{tan}} caro como en Madrid.",
+      "fr": "Le loyer est aussi cher qu'à Madrid.",
+      "accept": {
+        "1": [
+          "tan"
+        ]
+      },
+      "explain": {
+        "fr": "« Aussi… que » se dit *tan… como*."
+      },
+      "see": [
+        "gram.es.comparativos"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.comp-05",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la comparaison."
+      },
+      "prompt": "El alquiler es tan caro {{como}} en Madrid.",
+      "fr": "Le loyer est aussi cher qu'à Madrid.",
+      "accept": {
+        "1": [
+          "como"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *tan*, on emploie *como*."
+      },
+      "see": [
+        "gram.es.comparativos"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.comp-06",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « meilleur »."
+      },
+      "prompt": "Esta casa es {{mejor}} que la otra.",
+      "fr": "Cette maison est meilleure que l'autre.",
+      "accept": {
+        "1": [
+          "mejor"
+        ]
+      },
+      "explain": {
+        "fr": "« Meilleur » se dit *mejor*, jamais *más bueno*."
+      },
+      "see": [
+        "gram.es.comparativos"
+      ]
+    }
+  ]
+}
