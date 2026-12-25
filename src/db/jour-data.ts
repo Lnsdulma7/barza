@@ -10,6 +10,7 @@ import scenesEn3 from '../../content/scenes/scenes-en-3.json'
 import { themesDesRaisons } from '../engine/themes-raisons'
 import { cheminBump, cheminToday, planJour, type CheminState, type ScenesFile } from '../engine/jour'
 import { BOOT_TARGET_LANG, type LangCode } from '../engine/langs'
+import { glossData } from '../engine/gloss'
 import { dayKey } from '../engine/xp'
 import { minutesFor, planMinutes } from '../engine/minutes'
 import { focusBudget } from '../engine/priorites'
@@ -32,7 +33,7 @@ function scenesOf(files: unknown[]): ScenesFile['scenes'] {
   ) as unknown as ScenesFile['scenes']
 }
 
-export const SCENES_RO = scenesOf([scenes1, scenes2, scenes3, scenes4]).map((s) => ({ ...s, bande: 0 })) // tout est B1 : un seul palier
+export const SCENES_RO = scenesOf(glossData([scenes1, scenes2, scenes3, scenes4])).map((s) => ({ ...s, bande: 0 })) // tout est B1 : un seul palier
 export const SCENES_EN = scenesOf([scenesEn1, scenesEn2, scenesEn3])
 export const scenesOfLang = (lang: LangCode) => (lang === 'en' ? SCENES_EN : SCENES_RO)
 
