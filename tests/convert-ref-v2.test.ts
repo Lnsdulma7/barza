@@ -84,6 +84,6 @@ describe('fichiers de référence au format 2', () => {
     const goals = JSON.parse(readFileSync('content/cecr/objectifs-cecr.json', 'utf8')).goals
     for (const g of goals) expect(typeof g.text, g.id).toBe('object')
     expect(tx(goals[0].text)).toMatch(/^Je peux /)
-    expect(allTexts(goals[0].text)).toHaveLength(1)
+    expect(allTexts(goals[0].text)).toHaveLength(2) // fr + en
   })
 })
