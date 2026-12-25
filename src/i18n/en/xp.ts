@@ -54,13 +54,10 @@ export const gelInfo = {
   reserve: 'In reserve:',
   gels: { one: 'freeze', other: 'freezes' },
   offert: 'A freeze is given every {every} streak days, or found in a chest. You can keep {max} at most.',
-  ajoute: 'Freeze added. Your streak is protected ❄',
-  ajouter: 'Add a freeze',
+  pret: 'Freeze ready. If you miss a day, it triggers on its own. ❄',
   geler: 'Freeze my streak',
-  prix: '{label} · {price} lei',
-  ilManque: 'You need {n} more lei.',
-  dejaReserve: 'Freeze already in reserve',
-  dejaAchete: 'You already have one bought: it’s waiting for you.',
+  aucun: 'No freeze in reserve. You can get one from a chest or in the shop.',
+  boutique: 'Go to the shop',
   fermer: 'Close',
 }
 

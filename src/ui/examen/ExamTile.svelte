@@ -9,7 +9,10 @@
 <div class="tuile" bind:this={el}>
   <div class="hd"><CapIcon size={34} /><h2>{t('examen.titre')}</h2></div>
   <p>{t('examen.accroche')}</p>
-  <button onclick={() => go('accueil', 'examen')}>{t('examen.commencer')}</button>
+  <button class="braise" style="--braise: #8a55d6" onclick={() => go('accueil', 'examen')}>
+    <span>{t('examen.commencer')}</span>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+  </button>
 </div>
 
 <style>
@@ -17,5 +20,5 @@
   .hd { display: flex; align-items: center; gap: 12px; }
   h2 { margin: 0; font-size: 21px; font-weight: 700; }
   p { margin: 0; font-size: 14px; line-height: 1.45; opacity: .9; }
-  button { min-height: 52px; border: 0; border-radius: 999px; background: #fff; color: #4a2a86; font: inherit; font-weight: 800; cursor: pointer; }
+  button { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; border: 0; border-radius: 999px; background: #fff; color: #4a2a86; font: inherit; font-weight: 800; cursor: pointer; }
 </style>
