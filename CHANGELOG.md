@@ -10,6 +10,8 @@ Les films de « Ta route » : un court film par ville, avec les sons de l'appli,
 
 ## 0.218.0 — 2026-12-25
 
+Premier lot de contenu anglais pour l'interface en anglais : les 64 titres de leçons (54 anglais, 10 roumains) et les 252 consignes d'exercices ont une version `en`. Quand l'interface est dans la langue apprise (anglais appris en anglais), la traduction française sous la phrase à compléter disparaît. Restent à traduire : textes des leçons, explications des corrections, réponses du test de niveau, gloses.
+
 Réglages > Voix : pour l’anglais, l’espagnol, le français, l’allemand, l’italien et le roumain, on choisit d’abord l’accent (États-Unis, Royaume-Uni, Moldavie…, selon les voix du téléphone), puis la voix, avec des noms lisibles (« Voix 2 · féminine »). « Automatique » prend la première voix de l'accent choisi.
 
 ## 0.217.0 — 2026-12-25
