@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.244.0 — 2026-12-25
+
+Traductions anglaises du contenu relues par des agents relecteurs indépendants (non natifs) : 74 erreurs certaines et 495 améliorations corrigées (américain, faux sens, calques, mots roumains cités). Détail et doutes dans docs/relecture/en-traductions-ui.md. Le français est inchangé.
+
 ## 0.243.0 — 2026-12-25
 
 Corrections : flèche et animation Braise sur « Commencer » de la tuile Préparer mon examen ; pictos de Réviser, Apprendre et Lire & parler en couleurs différentes ; la feuille du gel de série propose « Geler ma série » à partir des gels en réserve (plus d'achat direct, un lien vers la boutique s'il n'y en a plus) ; interrupteurs et curseur des Réglages redessinés (bouton rond centré, curseur lisible).
