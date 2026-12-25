@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.255.0 — 2026-12-25
+
+Monde espagnol (toujours caché dans les Réglages) : coffres (azulejos, damasquiné, verbena), boîte de pimentón qui remplace le piment, médailles des 8 boss d'Apprendre (cadrage figé) et duel du jour contre ces 8 boss.
+
+- Dessins tirés des maquettes figées par Léo (coffres, objet, trophées)
+- Reste à brancher : accessoires de Barza (boutique), skins de fête, scènes, histoires, test de niveau, fêtes
+
 ## 0.254.0 — 2026-12-25
 
 Espagnol : boss de grammaire jouables (8, un par ville) et 3 nouveaux packs A2 (routine avec les verbes pronominaux, possession, négation et indéfinis, 3 leçons et 18 exercices).

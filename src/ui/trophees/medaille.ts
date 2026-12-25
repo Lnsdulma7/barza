@@ -31,6 +31,10 @@ export const CADRAGE_EN: Record<string, Cadrage> = {
   kelpie: { s: 1.25, cx: 44, cy: 32 }, afanc: { s: 1.2, cx: 42, cy: 36 }, brownie: { s: 1.1, cx: 40, cy: 42 }, knocker: { s: 1.1, cx: 40, cy: 40 },
   selkie: { s: 1.0, cx: 40, cy: 44 }, greenman: { s: 0.95, cx: 40, cy: 40 }, boggart: { s: 1.15, cx: 40, cy: 40 }, grendel: { s: 1.0, cx: 38, cy: 38 },
 }
+/** Cadrage d'effigie des boss espagnols (planche des trophées espagnols, figée). */
+export const CADRAGE_ES: Record<string, Cadrage> = {
+  perez: { s: 1.05, cx: 38, cy: 38 }, palo: { s: 0.88, cx: 38, cy: 42 }, tarasca: { s: 0.8, cx: 40, cy: 50 }, arnau: { s: 0.82, cx: 40, cy: 42 }, berrugon: { s: 1.1, cx: 36, cy: 32 }, mari: { s: 0.86, cx: 40, cy: 48 }, ojancanu: { s: 0.84, cx: 43, cy: 43 }, compana: { s: 0.84, cx: 40, cy: 42 }, trasgu: { s: 0.86, cx: 41, cy: 44 }, nassos: { s: 0.74, cx: 37, cy: 43 }, encantada: { s: 0.95, cx: 40, cy: 46 }, cuelebre: { s: 0.85, cx: 40, cy: 44 }, garoe: { s: 0.85, cx: 40, cy: 42 }, serrana: { s: 0.88, cx: 47, cy: 40 }, gamusino: { s: 0.84, cx: 40, cy: 45 }, meiga: { s: 0.8, cx: 43, cy: 50 },
+}
 /** Position et taille du dessin d'une effigie dans la médaille (disque centré en 50, 66). */
 export function placement(c: Cadrage | undefined, ew = 66): { x: number; y: number; w: number; h: number } {
   if (!c) return { x: 17, y: 34, w: ew, h: (ew * 90) / 80 }
@@ -117,7 +121,7 @@ export function medaille(def: TropheeDef, p: Palier, w = 86): string {
   s += ring(k)
   s += `<polygon points="${P(INN)}" fill="url(#trg-${k})"/>`
   s += circ(50, 66, 39.6, 20, -Math.PI / 2 + Math.PI / 20).map(([x, y]) => `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r=".9" fill="${MET[k][0]}" opacity=".55"/>`).join('')
-  const pl = placement(def.cat === 'boss' || def.cat === 'super' ? CADRAGE_EN[def.id] : undefined), ew = 66, eh = (ew * 90) / 80
+  const pl = placement(def.cat === 'boss' || def.cat === 'super' ? (CADRAGE_EN[def.id] ?? CADRAGE_ES[def.id]) : undefined), ew = 66, eh = (ew * 90) / 80
   s += `<g clip-path="url(#trci)"><image href="${img}" x="${pl.x.toFixed(2)}" y="${pl.y.toFixed(2)}" width="${pl.w.toFixed(2)}" height="${pl.h.toFixed(2)}" filter="${f}"/>${ic ? `<image href="${ic}" x="${17 + ew * 0.58}" y="${34 + eh * 0.5}" width="${ew * 0.38}" height="${ew * 0.38}" filter="${f}"/>` : ''}</g>`
   for (let i = 0; i < p; i++) { const x = 50 + (i - (p - 1) / 2) * 9; s += loz(x, 96, 3.6, MET[k][0]) + loz(x, 96, 2.6, MET[k][2]) }
   if (p === 3) s += `<g clip-path="url(#trco)" style="mix-blend-mode:screen"><rect class="tr-sheen" x="-40" y="-20" width="34" height="160" fill="url(#trsheen)" transform="rotate(18 50 60)"/></g>`
