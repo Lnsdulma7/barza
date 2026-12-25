@@ -44,8 +44,9 @@ export default defineConfig({
       },
       injectManifest: {
         globPatterns: ['**/*.{js,css,html,svg,png,webp,woff2,json,pack}', '**/encourager-*.bin'],
-        // Le paquet principal dépasse 2 Mio (v0.36) : il doit rester dans le cache hors-ligne.
-        maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
+        // Le paquet principal dépasse 2 Mio (v0.36), puis 4 Mio (v0.222 : le contenu des packs y est embarqué) :
+        // il doit rester dans le cache hors-ligne. À terme, sortir les packs dans des morceaux chargés à la demande.
+        maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
       },
     }),
   ],
