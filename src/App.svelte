@@ -111,7 +111,7 @@
   // « Revoir l'histoire » ouvert depuis la page : au retour, c'est toujours la même visite.
   let quitteLaRoute = $derived(!surTaRoute && !(route.tab === 'accueil' && route.sub.startsWith('film/')))
   $effect(() => { if (quitteLaRoute) filmMontre = false })
-  let filmEnCours = $derived(surTaRoute && !filmMontre && !!$journey && (!!$journey.film || !!$journey.pendingEtape))
+  let filmEnCours = $derived(surTaRoute && !onboarding.open && !filmMontre && !!$journey && (!!$journey.film || !!$journey.pendingEtape))
   let reward = $derived(!inSession && !filmEnCours && $journey?.pending ? $journey.pending : undefined)
 
   const settings = liveQuery(() => db.settings.get('me'))
@@ -165,7 +165,7 @@
 
 <Ouverture />
 <SkinFini />
-{#if !onboarding.open}<FeteJour /><Arrivee /><CoeurPages /><SuggestionPages /><CelebrationHost {inSession} />{/if}
+{#if !onboarding.open}<FeteJour /><Arrivee /><CoeurPages /><SuggestionPages /><CelebrationHost inSession={inSession || filmEnCours} />{/if}
 
 {#if onboarding.open}
   <Onboarding />
@@ -307,7 +307,7 @@
   {/if}
 </main>
 
-{#if !inSession}<TabBar />{/if}
+{#if !inSession && !filmEnCours}<TabBar />{/if}
 {/if}
 
 {#if filmEnCours && $journey}

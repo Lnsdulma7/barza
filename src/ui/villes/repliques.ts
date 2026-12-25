@@ -4,8 +4,8 @@
 import { getTargetLang, getUiLang, tx, type Localized } from '../../engine/langs'
 
 export const REPLIQUES = {
-  ouEsTu: { ro: 'Unde ești, frate?', en: 'Where are you, brother?', fr: 'Où es-tu, mon frère ?' },
-  aPied: { ro: 'Merge pe jos!', en: 'He’s on foot!', fr: 'Il est à pied !' },
+  ouEsTu: { ro: 'Unde ești, frate?', en: 'Where are you, brother?', fr: 'Où es-tu, mon\u00a0frère\u00a0?' },
+  aPied: { ro: 'Merge pe jos!', en: 'He’s on foot!', fr: 'Il est à\u00a0pied\u00a0!' },
   biscuit: { ro: 'L-a mâncat fratele\u00a0meu!', en: 'My brother ate\u00a0it!', fr: 'C’est\u00a0mon\u00a0frère qui\u00a0l’a\u00a0mangé\u00a0!' },
   cocor: { ro: 'Cocor?', en: 'Cocor?', fr: 'Cocor\u00a0?' },
   pasLui: { ro: 'Ah… nu e el.', en: 'Oh… it’s not him.', fr: 'Ah… ce n’est pas lui.' },
@@ -22,9 +22,14 @@ export const REPLIQUES = {
   ensemble: { ro: 'Împreună', en: 'Together', fr: 'Ensemble' },
 } as const satisfies Record<string, Localized>
 
+/** Traduction affichée, quand elle doit s'écarter de la réplique : l'anglais traduit aussi une autre langue que l'anglais. */
+const TRADUCTIONS: Partial<Record<keyof typeof REPLIQUES, Localized>> = {
+  appris: { en: 'I\u00a0learned the\u00a0language\u00a0too.', fr: REPLIQUES.appris.fr },
+}
+
 export type Replique = keyof typeof REPLIQUES
 
 /** La réplique dans la langue apprise. */
 export const dite = (r: Replique): string => tx(REPLIQUES[r], getTargetLang())
 /** Sa traduction, dans la langue de l'interface ; rien à traduire quand c'est la langue apprise. */
-export const traduite = (r: Replique): string => (getUiLang() === getTargetLang() ? '' : tx(REPLIQUES[r]))
+export const traduite = (r: Replique): string => (getUiLang() === getTargetLang() ? '' : tx(TRADUCTIONS[r] ?? REPLIQUES[r]))

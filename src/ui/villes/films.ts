@@ -19,6 +19,8 @@ export interface BulleFilm {
   bas: number
   /** Décalage de la bulle par rapport à sa pointe, en px pour une image large de 390 px. */
   dx: number
+  /** Bulle sous celui qui parle, pointe en haut : elle laisse voir ce qu'il regarde. */
+  dessous?: true
   /** Elle s'ouvre, elle se ferme (secondes). */
   de: number
   a: number
@@ -53,7 +55,7 @@ export const FILMS: readonly FilmDeVille[] = [
   { bulles: [{ texte: 'dessin', x: 25, bas: 61, dx: 44, de: 5.55, a: 7 }], titre: 10.9, haut: 6.5, couleur: '#7a60b8', sons: SONS_4 },
   {
     bulles: [
-      { texte: 'cigognes', x: 42, bas: 47, dx: 14, de: 2.05, a: 4 },
+      { texte: 'cigognes', x: 44, bas: 25, dx: 10, dessous: true, de: 2.05, a: 4 },
       { texte: 'pasSansLui', x: 50, bas: 53, dx: 0, de: 5, a: 6.6 },
     ],
     titre: 10.7, haut: 6.5, couleur: '#b9620f', sons: SONS_5,

@@ -14,6 +14,7 @@
   import { readInventory } from '../../db/objets-data'
   import { GRAM_BOSS_BY_ID } from '../../engine/boss'
   import { CONJ_BOSS_TEMPS_BY_ID } from '../../engine/conj-boss'
+  import { RETROUVAILLES } from '../../engine/films-ville'
   import { buildPath, xpMissing, type PathNode } from '../../engine/route-chemin'
   import { isleSteps, newlyOpened } from '../../engine/route-iles'
   import Cigogne from '../Cigogne.svelte'
@@ -161,7 +162,7 @@
 
     {#if sheet}
       {@const c = model.cities[sheet.city]}
-      <FicheEtape city={c} node={sheet.node} {model} {xp} current={sheet.node.key === barNode?.key} onclose={() => (sheet = null)} />
+      <FicheEtape city={c} node={sheet.node} {model} {xp} current={sheet.node.key === barNode?.key} finVue={$j.filmsVus.some((f) => f.numero === RETROUVAILLES)} onclose={() => (sheet = null)} />
     {/if}
   {/if}
 </section>

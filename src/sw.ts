@@ -43,10 +43,15 @@ registerRoute(
     if (garde) return garde
     const reponse = await fetch(request)
     if (reponse.ok) {
-      await cache.put(request, reponse.clone())
-      // Une seule version par film : le nom du fichier change quand ses images changent.
-      const film = (url: string) => /\/film-(\d)-/.exec(url)?.[1]
-      for (const autre of await cache.keys()) if (autre.url !== request.url && film(autre.url) === film(request.url)) await cache.delete(autre)
+      const copie = reponse.clone()
+      try {
+        await cache.put(request, copie)
+        // Une seule version par film : le nom du fichier change quand ses images changent.
+        const film = (url: string) => /\/film-(\d)-/.exec(url)?.[1]
+        for (const autre of await cache.keys()) if (autre.url !== request.url && film(autre.url) === film(request.url)) await cache.delete(autre)
+      } catch {
+        // Stockage plein : le film passe quand même, il sera rechargé la prochaine fois.
+      }
     }
     return reponse
   },

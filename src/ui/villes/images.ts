@@ -9,9 +9,13 @@ const cle = (numero: number, type: 'bin' | 'json') => `../../assets/villes/film-
 
 export const nombreImages = (numero: number): number => paquets[cle(numero, 'json')].tailles.length
 
+/** Paquets en train d'arriver d'avance : le film attend le sien au lieu de le demander une deuxième fois. */
+const enRoute = new Map<number, Promise<unknown>>()
+
 export async function chargerFilm(numero: number, signal?: AbortSignal): Promise<Blob[]> {
   // Les graisses des bulles doivent être là avant de mesurer leurs lignes.
   const polices = Promise.allSettled([600, 700, 800].map((g) => document.fonts.load(`${g} 18px 'Plus Jakarta Sans'`)))
+  await enRoute.get(numero)
   const images = await chargerPaquet(urls[cle(numero, 'bin')], paquets[cle(numero, 'json')].tailles, signal)
   await polices
   return images
@@ -19,7 +23,12 @@ export async function chargerFilm(numero: number, signal?: AbortSignal): Promise
 
 /** Sur l'accueil, quand un film attend : son paquet arrive d'avance, sans gêner le reste. Une erreur ne compte pas, le film réessaiera. */
 export function preparerFilm(numero: number): void {
-  fetch(urls[cle(numero, 'bin')], { priority: 'low' })
-    .then((r) => r.arrayBuffer())
-    .catch(() => undefined)
+  if (enRoute.has(numero)) return
+  enRoute.set(
+    numero,
+    fetch(urls[cle(numero, 'bin')], { priority: 'low' })
+      .then((r) => r.arrayBuffer())
+      .catch(() => undefined)
+      .finally(() => enRoute.delete(numero)),
+  )
 }

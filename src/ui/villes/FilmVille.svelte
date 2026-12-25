@@ -50,6 +50,7 @@
 
   let toile = $state<HTMLCanvasElement>()
   let bouton = $state<HTMLButtonElement>()
+  let ecran = $state<HTMLElement>()
   let largeur = $state(REPERE)
 
   let fin = $derived(numero === RETROUVAILLES)
@@ -70,18 +71,22 @@
 
   $effect(() => { if (lecteur.secours) onechec() })
   $effect(() => { if (termine) bouton?.focus({ preventScroll: true }) })
-  onMount(() => (toile ? lecteur.monter(toile) : undefined))
+  onMount(() => {
+    // Le clavier entre dans le film ; « Passer » est sa première étape.
+    ecran?.focus({ preventScroll: true })
+    return toile ? lecteur.monter(toile) : undefined
+  })
 </script>
 
-<div class="film" role="dialog" aria-modal="true" aria-label={t('filmsVille.aria', { ville })} style:--teinte={film.couleur} out:fade|global={{ duration: lecteur.fixe ? 0 : 200 }}>
+<div bind:this={ecran} class="film" tabindex="-1" role="dialog" aria-modal="true" aria-label={t('filmsVille.aria', { ville })} style:--teinte={film.couleur} out:fade|global={{ duration: lecteur.fixe ? 0 : 200 }}>
   <div class="cadre" bind:clientWidth={largeur}>
     <canvas bind:this={toile} width={LARGEUR} height={HAUTEUR} aria-hidden="true"></canvas>
     {#each bulles as b (b.texte)}
       {@const p = place(b)}
-      <div class="dit" style:left="{b.x}%" style:bottom="{b.bas}%" style:opacity={borne((instant - b.de) / 0.08) * (1 - borne((instant - b.a) / 0.14))}
+      <div class="dit" class:dessous={b.dessous} style:left="{b.x}%" style:bottom="{b.bas}%" style:opacity={borne((instant - b.de) / 0.08) * (1 - borne((instant - b.a) / 0.14))}
         style:transform="scale({(0.6 + 0.4 * pop((instant - b.de) / 0.26)) * (1 - 0.1 * borne((instant - b.a) / 0.14))})">
         <div class="corps" style:left="{p.gauche}px" style:width="{p.large}px" lang={getTargetLang()}>
-          <Bulle titre={dite(b.texte)} texte={traduite(b.texte)} pointe="calc(50% + {p.pointe}px)" />
+          <Bulle titre={dite(b.texte)} texte={traduite(b.texte)} pointe="calc(50% + {p.pointe}px)" versHaut={b.dessous} />
         </div>
       </div>
     {/each}
@@ -93,6 +98,7 @@
     {/if}
   </div>
 
+  {#if !pret}<div class="attente" aria-hidden="true"><i></i><i></i><i></i></div>{/if}
   {#if !termine}
     <button class="passer" onclick={() => (pret ? lecteur.aller(film.titre) : onechec())}>{t('filmsVille.passer')}</button>
   {/if}
@@ -104,7 +110,7 @@
 
 <style>
   .film {
-    position: fixed; inset: 0; z-index: 60; overflow: hidden; container-type: size; background: #fff; color: #2a1d16;
+    position: fixed; inset: 0; z-index: 60; overflow: hidden; outline: 0; container-type: size; background: #fff; color: #2a1d16;
     user-select: none; -webkit-user-select: none; touch-action: manipulation; overscroll-behavior: contain;
   }
   /* L'image garde ses proportions, centrée ; son fond blanc se fond dans celui de l'écran. */
@@ -114,6 +120,8 @@
   @container (min-aspect-ratio: 47 / 100) { canvas { mask-image: linear-gradient(90deg, #0000, #000 9%, #000 91%, #0000); } }
   .dit { position: absolute; width: 0; transform-origin: 0 calc(100% + 14px); }
   .corps { position: absolute; bottom: 0; display: flex; justify-content: center; }
+  .dit.dessous { transform-origin: 0 -14px; }
+  .dessous .corps { bottom: auto; top: 0; }
   h1 { position: absolute; left: 0; right: 0; margin: 0; text-align: center; color: var(--teinte); font-family: 'Plus Jakarta Sans', sans-serif; font-size: 50px; font-weight: 800; line-height: 1.15; letter-spacing: -.02em; }
   h1 small { display: block; font-size: 19px; font-weight: 700; letter-spacing: 0; }
   .passer {
@@ -123,6 +131,13 @@
   .fin { position: absolute; left: 20px; right: 20px; bottom: calc(20px + env(safe-area-inset-bottom)); max-width: 520px; margin: auto; display: flex; flex-direction: column; align-items: center; gap: 6px; }
   .fin .btn { min-height: 60px; margin-top: 6px; font-family: var(--font-title); font-size: 19px; }
   .gain { padding: 5px 12px; border-radius: 999px; background: #fffdf8; border: 1.5px solid #e0d5c0; color: #2a1d16; font-size: 14px; font-weight: 700; }
+  /* Images encore en route : trois points, seulement si l'attente se remarque. */
+  .attente { position: absolute; inset: 0; margin: auto; width: fit-content; height: 12px; display: flex; gap: 10px; opacity: 0; animation: venir .3s .6s forwards; }
+  .attente i { width: 12px; height: 12px; border-radius: 50%; background: var(--teinte); animation: battre 1s infinite alternate ease-in-out; }
+  .attente i:nth-child(2) { animation-delay: .2s; }
+  .attente i:nth-child(3) { animation-delay: .4s; }
+  @keyframes venir { to { opacity: 1; } }
+  @keyframes battre { from { opacity: .3; } }
   .cachee { visibility: hidden; }
-  @container (max-height: 700px) { h1 { font-size: 40px; } h1 small { font-size: 16px; } }
+  @container (max-height: 700px) { h1 { font-size: 40px; } h1 small { font-size: 16px; } .fin { bottom: calc(12px + env(safe-area-inset-bottom)); gap: 4px; } .fin .btn { min-height: 54px; } .gain { padding: 3px 10px; font-size: 13px; } }
 </style>

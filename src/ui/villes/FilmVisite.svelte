@@ -2,6 +2,7 @@
   // Pendant une visite de « Ta route » : le film qui attend passe tout seul, un seul par visite, et la ville ouverte est fêtée avec lui.
   // Images indisponibles (hors connexion) : la page S5 fête la ville comme avant, et le film attend la prochaine visite.
   import { acknowledgeReward, ALLIES, marquerFilmVu, STAGES, type JourneyContext } from '../../db/journey-data'
+  import { syncChests } from '../../db/objets-data'
   import { t } from '../../i18n'
   import Recompense from '../voyage/Recompense.svelte'
   import FilmVille from './FilmVille.svelte'
@@ -15,7 +16,8 @@
   const etape = ctx.pendingEtape
   const stage = STAGES.find((s) => s.id === film?.etape)
 
-  const gains = etape && film?.nouvelleVille
+  // Un film plus ancien peut passer en premier : ce que la ville débloque est annoncé quand même, il ne le sera plus ensuite.
+  const gains = etape
     ? [...(etape.stage.accessory ? [t('filmsVille.sac')] : []), ...etape.stage.allies.map((a) => t('filmsVille.rejoint', { nom: ALLIES.get(a)?.name ?? '' }))]
     : []
 
@@ -25,9 +27,16 @@
   async function terminer() {
     if (occupe || !film) return
     occupe = true
-    if (etape) await acknowledgeReward(etape)
-    await marquerFilmVu(film)
-    onfini()
+    try {
+      if (etape) {
+        await acknowledgeReward(etape)
+        // Le coffre de la ville, pour que la page le montre tout de suite à ouvrir.
+        await syncChests()
+      }
+      await marquerFilmVu(film)
+    } finally {
+      onfini()
+    }
   }
   function echouer() {
     sansImages = true
