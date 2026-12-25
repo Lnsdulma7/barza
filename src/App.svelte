@@ -30,12 +30,13 @@
   import Confidentialite from './ui/screens/Confidentialite.svelte'
   import Cecr from './ui/screens/Cecr.svelte'
   import Erreurs from './ui/screens/Erreurs.svelte'
-  import Apprendre from './ui/screens/Apprendre.svelte'
+  import Portes from './ui/apprendre/Portes.svelte'
+  import PorteGrammaire from './ui/apprendre/PorteGrammaire.svelte'
+  import PorteConjugaison from './ui/apprendre/PorteConjugaison.svelte'
   import GramTheme from './ui/screens/GramTheme.svelte'
   import Lecon from './ui/screens/Lecon.svelte'
   import GramSession from './ui/screens/GramSession.svelte'
   import Memo from './ui/screens/Memo.svelte'
-  import ConjAccueil from './ui/conj/ConjAccueil.svelte'
   import ConjVerbes from './ui/conj/ConjVerbes.svelte'
   import ConjVerbe from './ui/conj/ConjVerbe.svelte'
   import ConjTemps from './ui/conj/ConjTemps.svelte'
@@ -256,10 +257,12 @@
       {#key route.sub}<BossTemps bossId={route.sub.slice(24)} />{/key}
     {:else if route.sub.startsWith('conjugaisons/boss')}
       <BossIntro />
+    {:else if route.sub === 'grammaire'}
+      <PorteGrammaire />
+    {:else if route.sub === 'conjugaisons'}
+      <PorteConjugaison />
     {:else}
-      <Apprendre side={route.sub.startsWith('conjugaisons') ? 'conjugaisons' : 'grammaire'}>
-        {#snippet conjugaisons()}<ConjAccueil />{/snippet}
-      </Apprendre>
+      <Portes />
     {/if}
   {:else if route.tab === 'lire'}
     {#if route.sub === 'histoires'}

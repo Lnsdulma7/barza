@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.232.0 — 2026-12-25
+
+Apprendre, « deux portes » (choisi par Léo). La page ne montre plus que deux cartes, Grammaire et Conjugaison, chacune avec sa progression et son bouton (reprendre la leçon, s'entraîner au verbe du jour), puis trois raccourcis (mémo des tableaux, jeux de conjugaison, tous les verbes). Derrière la porte Grammaire : la leçon du jour en carte rouge et le programme par thèmes, le thème en cours ouvert avec ses leçons et son défi. Derrière la porte Conjugaison : le verbe du jour, les 7 temps de base avec leur avancement, les temps avancés, le boss, les jeux et tous les verbes.
+
+- Les couples verbe + temps à revoir ne sont plus ici : ils sont dans Réviser (onglet Verbes, v0.228.0)
+- Sans verbes dans la langue apprise (anglais), la porte Conjugaison disparaît
+- « Verbe solide » = verbe dont le présent est maîtrisé ; l'avancement d'un temps = verbes dont ce temps est maîtrisé
+- L'escalier à 3 marches, son anneau et l'écran « bientôt » sont retirés (plus utilisés)
+
 ## 0.231.0 — 2026-12-25
 
 Contenu anglais, lot 9 : la quête de Barza (étapes, défis, réactions des gardiens), les 78 objectifs CECR « je peux… » et les fiches des temps de conjugaison (formation, emplois, exemples, scènes, étapes et tests) ont une version anglaise. Avec une interface en anglais, ils s'affichent en anglais ; le français reste inchangé.

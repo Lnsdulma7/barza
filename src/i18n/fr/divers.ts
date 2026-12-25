@@ -1,5 +1,5 @@
-// Petits composants partagés : cigogne, feuille de choix, mise à jour, album de skins, escalier, aperçu de fête, ouverture.
-// (Cigogne.svelte, PickSheet.svelte, UpdatePrompt.svelte, skins/*, escalier/*, home/ProchaineFete.svelte, splash/Ouverture.svelte)
+// Petits composants partagés : cigogne, feuille de choix, mise à jour, album de skins, aperçu de fête, ouverture.
+// (Cigogne.svelte, PickSheet.svelte, UpdatePrompt.svelte, skins/*, home/ProchaineFete.svelte, splash/Ouverture.svelte)
 // Noms d'objets, d'accessoires et libellés d'« avec » : au moteur / aux accessoires (PR « messages du moteur »).
 export const cigogne = {
   contente: 'La cigogne est contente',
@@ -47,16 +47,6 @@ export const skinsLoot = {
   applique: 'Appliqué',
   plusTard: 'Plus tard',
   note: 'Un toucher garde un skin pour plus tard : il t’attend dans ton sac, sans limite de temps. Le skin ne change que l’apparence de l’objet.',
-} as const
-
-export const anneau = {
-  aria: { one: '{n} étape faite sur {total}', other: '{n} étapes faites sur {total}' },
-} as const
-
-export const escalier = {
-  fait: 'Fait',
-  refaire: 'Refaire',
-  etape: 'Étape {n} sur {total}',
 } as const
 
 export const prochaineFete = {
