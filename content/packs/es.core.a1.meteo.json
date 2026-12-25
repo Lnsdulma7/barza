@@ -1,0 +1,1104 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "es",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "es.core.a1.meteo",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Météo et saisons"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:meteo",
+      "gram:hace"
+    ],
+    "reviewedAt": "2026-12-25",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-25",
+        "note": "Création : 42 mots et expressions de la météo et des saisons (espagnol d'Espagne), 1 leçon (hace, llueve, está nublado) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-25",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 6 corrections (calor, previsión sans futur, tiempo, leçon hace) ; aller-retour de traduction : 0 écart de sens."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.tiempo",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "tiempo",
+      "fr": "temps (météo) ; temps (durée)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Hoy hace muy buen tiempo.",
+          "fr": "Il fait très beau aujourd'hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.sol",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "sol",
+      "fr": "soleil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Hoy hace sol.",
+          "fr": "Aujourd'hui, il y a du soleil."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.lluvia",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "lluvia",
+      "fr": "pluie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La lluvia no para.",
+          "fr": "La pluie ne s'arrête pas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.nieve",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "nieve",
+      "fr": "neige",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Hay mucha nieve en la montaña.",
+          "fr": "Il y a beaucoup de neige en montagne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.viento",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "viento",
+      "fr": "vent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Hoy hace mucho viento.",
+          "fr": "Aujourd'hui, il y a beaucoup de vent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.nube",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "nube",
+      "fr": "nuage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Hay una nube en el cielo.",
+          "fr": "Il y a un nuage dans le ciel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.tormenta",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "tormenta",
+      "fr": "orage, tempête",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Esta noche hay tormenta.",
+          "fr": "Ce soir, il y a de l'orage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.niebla",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "niebla",
+      "fr": "brouillard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Hay niebla por la mañana.",
+          "fr": "Il y a du brouillard le matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.temperatura",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "temperatura",
+      "fr": "température",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La temperatura baja por la noche.",
+          "fr": "La température baisse la nuit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.grado",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "grado",
+      "fr": "degré",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Hace veinte grados.",
+          "fr": "Il fait vingt degrés."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.cielo",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "cielo",
+      "fr": "ciel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "El cielo está azul.",
+          "fr": "Le ciel est bleu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.paraguas",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "paraguas",
+      "fr": "parapluie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Lleva el paraguas, llueve.",
+          "fr": "Prends le parapluie, il pleut."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.soleado",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "soleado",
+      "fr": "ensoleillé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "El día está soleado.",
+          "fr": "La journée est ensoleillée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.nublado",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "nublado",
+      "fr": "nuageux, couvert",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Hoy está nublado.",
+          "fr": "Aujourd'hui, c'est nuageux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.lluvioso",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "lluvioso",
+      "fr": "pluvieux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Es un día lluvioso.",
+          "fr": "C'est une journée pluvieuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.calor",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "calor",
+      "fr": "chaleur (« hace calor » : il fait chaud)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "En verano hace mucho calor.",
+          "fr": "En été, il fait très chaud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.frio-m",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "frío",
+      "fr": "froid (« hace frío » : il fait froid)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "En invierno hace frío.",
+          "fr": "En hiver, il fait froid."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.mojado",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "mojado",
+      "fr": "mouillé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Tengo los zapatos mojados.",
+          "fr": "J'ai les chaussures mouillées."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.seco",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "seco",
+      "fr": "sec",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "El clima aquí es seco.",
+          "fr": "Le climat ici est sec."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.llover",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "llover",
+      "fr": "pleuvoir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Hoy llueve todo el día.",
+          "fr": "Aujourd'hui, il pleut toute la journée."
+        }
+      ],
+      "forms": {
+        "present": "llueve"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.nevar",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "nevar",
+      "fr": "neiger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "En enero nieva mucho.",
+          "fr": "En janvier, il neige beaucoup."
+        }
+      ],
+      "forms": {
+        "present": "nieva"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.estacion-ano",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "estación",
+      "fr": "saison (« estación del año » ; aussi : gare, station)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Mi estación favorita es el verano.",
+          "fr": "Ma saison préférée est l'été."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.primavera",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "primavera",
+      "fr": "printemps",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La primavera es muy bonita.",
+          "fr": "Le printemps est très beau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.verano",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "verano",
+      "fr": "été",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "En verano voy a la playa.",
+          "fr": "En été, je vais à la plage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.otono",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "otoño",
+      "fr": "automne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "En otoño hace fresco.",
+          "fr": "En automne, il fait frais."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.invierno",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "invierno",
+      "fr": "hiver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "El invierno es frío.",
+          "fr": "L'hiver est froid."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.prevision",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "previsión",
+      "fr": "prévision (météo)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La previsión dice que va a llover.",
+          "fr": "La météo dit qu'il va pleuvoir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.fuera",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "fuera",
+      "fr": "dehors",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Fuera hace frío.",
+          "fr": "Dehors, il fait froid."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.dentro",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "dentro",
+      "fr": "dedans, à l'intérieur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Dentro hace calor.",
+          "fr": "Dedans, il fait chaud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.playa",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "playa",
+      "fr": "plage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Voy a la playa en verano.",
+          "fr": "Je vais à la plage en été."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.meteo.montana",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "montaña",
+      "fr": "montagne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Hay nieve en la montaña.",
+          "fr": "Il y a de la neige en montagne."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.meteo.que-tiempo",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "¿Qué tiempo hace?",
+      "fr": "Quel temps fait-il ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "¿Qué tiempo hace hoy en Madrid?",
+          "fr": "Quel temps fait-il aujourd'hui à Madrid ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.meteo.hace-sol",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "Hace sol.",
+      "fr": "Il y a du soleil.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Hoy hace sol y calor.",
+          "fr": "Aujourd'hui, il y a du soleil et il fait chaud."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.meteo.llueve",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "Llueve.",
+      "fr": "Il pleut.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "En Sevilla casi no llueve en verano.",
+          "fr": "À Séville, il ne pleut presque pas en été."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.meteo.nieva",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "Nieva.",
+      "fr": "Il neige.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "En la sierra nieva mucho.",
+          "fr": "Dans la sierra, il neige beaucoup."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.meteo.hace-frio",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "Hace frío.",
+      "fr": "Il fait froid.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Hace frío, ponte el abrigo.",
+          "fr": "Il fait froid, mets ton manteau."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.meteo.hace-calor",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "Hace calor.",
+      "fr": "Il fait chaud.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Hace calor en julio.",
+          "fr": "Il fait chaud en juillet."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.meteo.que-temperatura",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "¿Qué temperatura hace?",
+      "fr": "Quelle température fait-il ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "¿Qué temperatura hace en la playa?",
+          "fr": "Quelle température fait-il à la plage ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.meteo.que-buen-dia",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "¡Qué buen día!",
+      "fr": "Quelle belle journée !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "¡Qué buen día para ir a la playa!",
+          "fr": "Quelle belle journée pour aller à la plage !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.meteo.va-a-llover",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "Va a llover.",
+      "fr": "Il va pleuvoir.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Mira las nubes: va a llover.",
+          "fr": "Regarde les nuages : il va pleuvoir."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.meteo.me-encanta-verano",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "Me encanta el verano.",
+      "fr": "J'adore l'été.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Me encanta el verano porque hace sol.",
+          "fr": "J'adore l'été parce qu'il y a du soleil."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.meteo.esta-nublado",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "Está nublado.",
+      "fr": "C'est nuageux.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Está nublado, pero no llueve.",
+          "fr": "C'est nuageux, mais il ne pleut pas."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.es.tiempo-hace",
+      "level": "A1",
+      "tags": [
+        "gram:hace"
+      ],
+      "fr": "Le temps : hace sol, llueve, está nublado",
+      "title": {
+        "fr": "Le temps : hace sol, llueve, está nublado"
+      },
+      "teaser": "hace sol · llueve · está nublado",
+      "body": {
+        "fr": "- Pour le beau temps, le froid, le chaud, on emploie **hace** (de *hacer*) : *hace sol*, *hace frío*, *hace calor*, *hace viento*.\n- Pour la pluie et la neige, un verbe seul : **llueve** (llover), **nieva** (nevar).\n- Pour le ciel, on emploie *estar* : **está nublado**, **está soleado**.\n- Pour demander : **¿qué tiempo hace?**\n- Pour parler du futur proche : **va a llover**, **va a nevar**.\n\n| | |\n|---|---|\n| *Hace sol.* | Il y a du soleil. |\n| *Hace frío.* | Il fait froid. |\n| *Llueve.* | Il pleut. |\n| *Está nublado.* | C'est nuageux. |"
+      },
+      "idea": {
+        "fr": "En français, « il fait chaud, il pleut ». En espagnol, *hace* se traduit tantôt par « il fait » (*hace frío*, *hace calor*), tantôt par « il y a » (*hace sol*, *hace viento*). Et la pluie se dit avec un verbe seul : *llueve*. Pas besoin de sujet."
+      },
+      "examples": [
+        {
+          "text": "Hace sol.",
+          "fr": "Il y a du soleil."
+        },
+        {
+          "text": "Hace mucho frío.",
+          "fr": "Il fait très froid."
+        },
+        {
+          "text": "Llueve en Bilbao.",
+          "fr": "Il pleut à Bilbao."
+        },
+        {
+          "text": "Está nublado.",
+          "fr": "C'est nuageux."
+        }
+      ],
+      "pitfall": {
+        "fr": "Pour la température, jamais *es* ni *está* : *Es calor* est faux. On dit *Hace calor* (le temps) ; mais *Tengo calor* (j'ai chaud, moi)."
+      },
+      "exercises": [
+        "ex.es.tiempo-01",
+        "ex.es.tiempo-02",
+        "ex.es.tiempo-03",
+        "ex.es.tiempo-04",
+        "ex.es.tiempo-05",
+        "ex.es.tiempo-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.tiempo-01",
+      "level": "A1",
+      "tags": [
+        "gram:hace"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque."
+      },
+      "prompt": "{{Hace}} sol.",
+      "fr": "Il y a du soleil.",
+      "accept": {
+        "1": [
+          "hace"
+        ]
+      },
+      "explain": {
+        "fr": "Pour le soleil, on dit *hace sol*."
+      },
+      "see": [
+        "gram.es.tiempo-hace"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.tiempo-02",
+      "level": "A1",
+      "tags": [
+        "gram:hace"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque."
+      },
+      "prompt": "Hace mucho {{frío}}.",
+      "fr": "Il fait très froid.",
+      "accept": {
+        "1": [
+          "frío"
+        ]
+      },
+      "explain": {
+        "fr": "« Il fait froid » se dit *hace frío*."
+      },
+      "see": [
+        "gram.es.tiempo-hace"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.tiempo-03",
+      "level": "A1",
+      "tags": [
+        "gram:hace"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque."
+      },
+      "prompt": "En Bilbao {{llueve}} mucho.",
+      "fr": "À Bilbao, il pleut beaucoup.",
+      "accept": {
+        "1": [
+          "llueve"
+        ]
+      },
+      "explain": {
+        "fr": "« Il pleut » se dit *llueve*."
+      },
+      "see": [
+        "gram.es.tiempo-hace"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.tiempo-04",
+      "level": "A1",
+      "tags": [
+        "gram:hace"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque."
+      },
+      "prompt": "Hoy {{está}} nublado.",
+      "fr": "Aujourd'hui, c'est nuageux.",
+      "accept": {
+        "1": [
+          "está"
+        ]
+      },
+      "explain": {
+        "fr": "Pour le ciel, on emploie *estar* : *está nublado*."
+      },
+      "see": [
+        "gram.es.tiempo-hace"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.tiempo-05",
+      "level": "A1",
+      "tags": [
+        "gram:hace"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque."
+      },
+      "prompt": "En verano {{hace}} calor.",
+      "fr": "En été, il fait chaud.",
+      "accept": {
+        "1": [
+          "hace"
+        ]
+      },
+      "explain": {
+        "fr": "« Il fait chaud » se dit *hace calor*."
+      },
+      "see": [
+        "gram.es.tiempo-hace"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.tiempo-06",
+      "level": "A1",
+      "tags": [
+        "gram:hace"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque."
+      },
+      "prompt": "Mira las nubes: {{va}} a llover.",
+      "fr": "Regarde les nuages : il va pleuvoir.",
+      "accept": {
+        "1": [
+          "va"
+        ]
+      },
+      "explain": {
+        "fr": "Le futur proche se dit *va a* + infinitif."
+      },
+      "see": [
+        "gram.es.tiempo-hace"
+      ]
+    }
+  ]
+}
