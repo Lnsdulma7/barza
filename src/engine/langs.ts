@@ -129,6 +129,13 @@ export function allTexts(text: Localized | string | undefined | null): string[] 
  */
 const CURRENCY: Partial<Record<LangCode, Partial<Record<LangCode, string>>>> = { en: { en: 'crowns', fr: 'couronnes' } }
 
+/** Guillemets d'une citation écrite dans la langue `lang` : „ ” en roumain et allemand, « » en français, espagnol, italien et russe, “ ” en anglais. */
+export function quoted(text: string, lang: LangCode = currentTargetLang): string {
+  const q: Partial<Record<LangCode, [string, string]>> = { ro: ['„', '”'], de: ['„', '“'], fr: ['« ', ' »'], es: ['«', '»'], it: ['«', '»'], ru: ['«', '»'] }
+  const [open, close] = q[lang] ?? ['“', '”']
+  return `${open}${text}${close}`
+}
+
 /** Textes qui restent en lei quelle que soit la langue apprise : le Marché, les leçons et le contenu du roumain. */
 export const CURRENCY_FIXED_PREFIXES = [
   'marcheJeu.', 'tableauNombres.', 'minijeuMoteur.', 'apprendre.', 'lecon.', 'gramTheme.', 'coeurPages.',
