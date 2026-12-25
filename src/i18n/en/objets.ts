@@ -55,6 +55,7 @@ export const pimenter = {
   pas: 'Not this time',
   nomSablier: 'hourglass',
   nomArdei: 'ardei iute',
+  nomPimenton: 'pimentón tin',
   nomMoutarde: 'mustard pot',
   nomClochette: 'little bell',
   nomAiguille: 'needle',

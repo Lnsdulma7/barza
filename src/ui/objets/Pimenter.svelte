@@ -17,7 +17,7 @@
   let on = $state<PimentId[]>([])
   let busy = $state(false)
   let pct = $derived(boostPct(on))
-  const nom = (p: PimentId) => ({ sablier: t('pimenter.nomSablier'), ardei: t(BOOT_TARGET_LANG === 'en' ? 'pimenter.nomMoutarde' : 'pimenter.nomArdei'), clochette: t('pimenter.nomClochette'), aiguille: t('pimenter.nomAiguille'), miroir: t('pimenter.nomMiroir') })[p]
+  const nom = (p: PimentId) => ({ sablier: t('pimenter.nomSablier'), ardei: t(BOOT_TARGET_LANG === 'en' ? 'pimenter.nomMoutarde' : BOOT_TARGET_LANG === 'es' ? 'pimenter.nomPimenton' : 'pimenter.nomArdei'), clochette: t('pimenter.nomClochette'), aiguille: t('pimenter.nomAiguille'), miroir: t('pimenter.nomMiroir') })[p]
 
   function toggle(p: PimentId) {
     if (on.includes(p)) on = on.filter((x) => x !== p)

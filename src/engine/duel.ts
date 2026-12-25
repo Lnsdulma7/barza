@@ -42,8 +42,19 @@ const MINI_BOSSES_EN: MiniBoss[] = [
   { id: 'kelpie', name: 'The Kelpie' }, { id: 'afanc', name: 'The Afanc' }, { id: 'brownie', name: 'The Brownie' }, { id: 'knocker', name: 'The Knocker' },
   { id: 'selkie', name: 'The Selkie' }, { id: 'greenman', name: 'The Green Man' }, { id: 'boggart', name: 'The Boggart' }, { id: 'grendel', name: 'Grendel' },
 ]
+/** Monde espagnol : les 8 boss d'Apprendre de la quête espagnole. */
+const MINI_BOSSES_ES: MiniBoss[] = [
+  { id: 'trasgu', name: 'El Trasgu' },
+  { id: 'encantada', name: 'La Encantada' },
+  { id: 'cuelebre', name: 'El Cuélebre' },
+  { id: 'nassos', name: 'L’Home dels Nassos' },
+  { id: 'serrana', name: 'La Serrana de la Vera' },
+  { id: 'gamusino', name: 'El Gamusino' },
+  { id: 'garoe', name: 'El Garoé' },
+  { id: 'meiga', name: 'A Meiga' },
+]
 /** Mini boss du monde actif ; le cycle du duel s'adapte à leur nombre et ignore les identifiants de l'autre monde. */
-export const MINI_BOSSES: MiniBoss[] = BOOT_TARGET_LANG === 'en' ? MINI_BOSSES_EN : MINI_BOSSES_RO
+export const MINI_BOSSES: MiniBoss[] = BOOT_TARGET_LANG === 'en' ? MINI_BOSSES_EN : BOOT_TARGET_LANG === 'es' ? MINI_BOSSES_ES : MINI_BOSSES_RO
 export const MINI_BOSS_BY_ID = new Map(MINI_BOSSES.map((b) => [b.id, b]))
 
 /** État gardé dans le profil. `cycle` : ordre mélangé en cours ; `pos` : prochain boss à tirer. */
