@@ -33,6 +33,9 @@ export const voyage = {
   souvenirTrouve: 'Souvenir trouvé : {souvenir}',
   ensuite: 'Ensuite : {ville}',
   revenirAria: 'Revenir à ma position',
+  etapeN: 'Étape {n} sur {total}',
+  ensuiteCourt: 'Ensuite',
+  fermer: 'Fermer',
   profil: 'Profil',
 } as const
 

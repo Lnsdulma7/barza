@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.217.0 — 2026-12-25
+
+« Ta route » refaite en « îles » : la ville en cours est une grande île de couleur où Barza t'attend avec ses étapes (coffre, boss, super boss) posées sur des socles et ses empreintes qui guident. Les villes finies sont de petites îles à rouvrir au toucher, la suivante est une île blanche « Ensuite », les autres restent en papier blanc avec leurs conditions. Une ville qui s'ouvre prend sa couleur depuis Barza (sobre si les animations sont réduites). Huit taches en haut pour changer de ville, barre du bas avec l'étape en cours, fiche d'étape au toucher. Le bouton « L'histoire » (films) et les fiches culture « bientôt » ne sont pas encore affichés.
+
 ## 0.216.0 — 2026-12-25
 
 Fêtes du monde anglais : quand on apprend l'anglais, l'appli fête le Nouvel An, Burns Night, la Saint-Valentin, Pancake Day, la Saint-Patrick, Pâques, le 4 juillet, Halloween, Bonfire Night, Remembrance Day (sobre, sans musique ni confettis), Thanksgiving, Noël (carte de la troupe anglaise) et Boxing Day, avec leurs anniversaires. Chaque fête a son icône, ses couleurs, son vœu, son menu de fête (mots, grammaire, quiz) et 3 tenues de fête pour les objets (39 nouveaux dessins origami). Les fêtes roumaines ne s'affichent plus dans le monde anglais. Nouvelles règles de date : Pâques occidental, Pancake Day (Pâques moins 47 jours) et Thanksgiving (4e jeudi de novembre). 15 packs de mots et de culture, à relire par un natif.
