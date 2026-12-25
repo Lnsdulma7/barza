@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.228.0 — 2026-12-25
+
+Réviser, « le paquet de cartes » (choisi par Léo). La page montre un seul paquet à la fois, avec des onglets Mots, Leçon et Verbes (seulement ceux où il y a quelque chose à revoir), la carte du dessus et un bouton. Les verbes à revoir arrivent enfin dans Réviser. Le maître cigogne de l'école présente la page, avec sa bulle (en roumain, anglais ou espagnol selon la langue apprise, traduite dans la langue de l'interface) ; quand tout est revu, il est fier et la page montre la mémoire (solides, en cours, à découvrir) et la prévision de demain.
+
+- Mêmes chiffres partout : la tuile « À revoir » de l'accueil compte les mots dus et la durée suit la même règle que Réviser (`reviewTotals`) ; elle ouvre une session des seules cartes à revoir (`#/reviser/revoir`), les nouvelles ont leur session (`#/reviser/nouveaux`)
+- Icônes de la page au trait, comme la tuile « À revoir » de l'accueil
+- L'escalier à 3 marches et l'anneau quittent Réviser (ils restent dans Apprendre pour l'instant)
+- Limite : la carte se retourne dans la session, pas sur la page
+
 ## 0.227.0 — 2026-12-25
 
 Contenu anglais, lot 6 : les mots, phrases et exemples des packs roumains (famille et quotidien, mots des histoires, 60 verbes et leurs exercices, exercices de grammaire) ont une version anglaise. Avec une interface en anglais, les cartes de révision, les quiz et les exercices montrent des traductions anglaises ; le français reste inchangé pour les autres langues. Le moteur remplace le champ `fr` par `en` quand il existe, au chargement des packs (`withEnglishGlosses`). Correctif important : les packs dont le contenu anglais avait été ajouté sans changer de version (lots 1 à 5) ne se mettaient pas à jour chez les personnes qui avaient déjà l'appli ; les 58 packs concernés ont maintenant une nouvelle version.

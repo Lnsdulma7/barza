@@ -49,7 +49,7 @@ export const routeOf = (g: PageGame): string => `jeu/${g}`
 export function sessionKind(tab: string, sub: string): 'exercice' | 'jeu' | null {
   if (tab === 'accueil' && /^(jeu|duel)(\/|$)/.test(sub)) return 'jeu'
   if (tab === 'accueil' && /^(jour|marche)(\/|$)/.test(sub)) return 'exercice'
-  if (tab === 'reviser' && (sub === 'session' || sub === 'douce' || sub === 'quiz')) return 'exercice'
+  if (tab === 'reviser' && (sub === 'session' || sub === 'revoir' || sub === 'nouveaux' || sub === 'douce' || sub === 'quiz')) return 'exercice'
   if (tab === 'apprendre' && (sub.startsWith('grammaire/exercices/') || sub.startsWith('grammaire/rappel/') || /^grammaire\/boss\/[^/]+\/combat/.test(sub) || /^conjugaisons\/(session|boss)/.test(sub))) return 'exercice'
   return null
 }

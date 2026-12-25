@@ -29,3 +29,17 @@ export function lessonOfDay(lock: LessonLock | undefined, today: string, recoId:
 export function cardsMinutes(n: number): number {
   return Math.max(1, Math.round((n * 25) / 60))
 }
+
+/** Minutes pour revoir `n` leçons (3 exercices chacune) et `n` temps de verbes (un tableau chacun). */
+const LECON_MIN = 2
+const VERBE_MIN = 1
+
+/**
+ * Ce qu'il y a à revoir aujourd'hui : mots dus, leçons dues, temps de verbes dus, et la durée estimée de l'ensemble.
+ * Une seule définition, pour que l'accueil et la page Réviser annoncent les mêmes chiffres.
+ */
+export function reviewTotals(words: number, lessons: number, verbs: number): { total: number; minutes: number } {
+  const total = words + lessons + verbs
+  if (total === 0) return { total: 0, minutes: 0 }
+  return { total, minutes: Math.max(1, Math.round((words * 25) / 60 + lessons * LECON_MIN + verbs * VERBE_MIN)) }
+}

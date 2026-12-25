@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { cardsMinutes, currentStep, lessonOfDay, stepsDone } from '../src/engine/escalier'
+import { cardsMinutes, currentStep, lessonOfDay, reviewTotals, stepsDone } from '../src/engine/escalier'
 
 describe('escalier', () => {
   it('ouvre la première marche non faite', () => {
@@ -25,5 +25,11 @@ describe('escalier', () => {
   it('estime la durée des cartes', () => {
     expect(cardsMinutes(0)).toBe(1)
     expect(cardsMinutes(22)).toBe(9)
+  })
+
+  it('annonce le même total sur l\u2019accueil et sur Réviser', () => {
+    expect(reviewTotals(14, 1, 3)).toEqual({ total: 18, minutes: 11 })
+    expect(reviewTotals(0, 0, 0)).toEqual({ total: 0, minutes: 0 })
+    expect(reviewTotals(1, 0, 0).minutes).toBe(1)
   })
 })

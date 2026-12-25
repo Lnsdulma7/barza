@@ -1,115 +1,172 @@
 <script lang="ts">
+  // Réviser · « Le paquet de cartes » (choisi par Léo le 2026-12-25, maquettes « 9 maquettes »).
+  // Un seul paquet à la fois : onglets Mots / Leçon / Verbes, la carte du dessus, un bouton. Le maître de l'école présente la page.
+  // Le total (mots + leçons + verbes dus) est le même sur l'accueil et ici : voir `reviewTotals`.
+  import { liveQuery } from 'dexie'
   import { getUiLang, tx } from '../../engine/langs'
   import { t } from '../../i18n'
-  // R0 · Réviser en « escalier » (choisi par Léo le 2026-12-19, planche « Réviser et Apprendre ») :
-  // 3 marches (cartes du jour, leçon à revoir, quiz mélangé), seule la marche du moment est dépliée.
-  // Les outils passent dessous en 3 tuiles ; la prévision des 7 jours reste dans Calendrier.
-  import { liveQuery } from 'dexie'
-  import { newStartedToday, queueStats } from '../../engine/queue'
+  import { newStartedToday, queueStats, todayQueue, forecast } from '../../engine/queue'
+  import { cardsByState } from '../../engine/progress'
+  import { reviewTotals } from '../../engine/escalier'
+  import { duePairs, TENSE_BY_ID } from '../../engine/conj'
   import { loadReviewContext } from '../../db/review-data'
   import { loadGrammarContext } from '../../db/grammar-data'
-  import { go } from '../router.svelte'
+  import { loadConjContext } from '../../db/conj-data'
   import { themeSlugs } from '../../engine/quiz'
-  import { cardsMinutes, stepsDone } from '../../engine/escalier'
-  import QuizSheet from '../QuizSheet.svelte'
+  import { go } from '../router.svelte'
   import { listView } from '../cards-filter.svelte'
+  import { conjSession } from '../conj/state.svelte'
+  import QuizSheet from '../QuizSheet.svelte'
   import Cigogne from '../Cigogne.svelte'
-  import Escalier, { type Marche } from '../escalier/Escalier.svelte'
-  import Anneau from '../escalier/Anneau.svelte'
-  import PliIco from '../escalier/PliIco.svelte'
-  import { isMarked } from '../escalier/jour.svelte'
+  import Maitre from '../reviser/Maitre.svelte'
+  import Icone from '../reviser/Icone.svelte'
+  import { getTargetLang } from '../../engine/langs'
 
   let quizOpen = $state(false)
+  let picked = $state<'mots' | 'lecon' | 'verbes' | null>(null)
 
   const ctx = liveQuery(() => loadReviewContext())
-  // Leçons de grammaire dont le rappel espacé est dû (une carte FSRS par leçon, validé le 2026-12-09).
   const gram = liveQuery(() => loadGrammarContext())
-  let dueLessons = $derived($gram?.dueLessons ?? [])
+  const conj = liveQuery(() => loadConjContext())
+  const langue = getTargetLang()
 
   let view = $derived.by(() => {
     const c = $ctx
     if (!c) return null
     const now = new Date()
-    const stats = queueStats(c.cards, now, {
-      newPerDay: c.settings.newPerDay,
-      newStartedToday: newStartedToday(c.todayLog, now),
-      liveItems: c.liveItems,
-    })
-    return { stats, reviewedToday: c.todayLog.length, streak: c.profile.streakDays ?? 0, themes: themeSlugs(c.items.values()) }
+    const opts = { newPerDay: c.settings.newPerDay, newStartedToday: newStartedToday(c.todayLog, now), liveItems: c.liveItems }
+    const stats = queueStats(c.cards, now, opts)
+    const first = todayQueue(c.cards, now, opts).due[0]
+    return {
+      stats,
+      first,
+      item: first ? c.items.get(first.itemId) : undefined,
+      reviewedToday: c.todayLog.length,
+      themes: themeSlugs(c.items.values()),
+      tomorrow: forecast(c.cards, now, 2, c.liveItems)[1] ?? 0,
+      etat: cardsByState(c.cards, c.liveItems, now),
+    }
   })
+  let lesson = $derived($gram?.dueLessons[0])
+  let pairs = $derived($conj ? duePairs([...$conj.skills.values()], new Date()) : [])
+  let verbOf = $derived(pairs[0] && $conj ? $conj.byId.get(pairs[0].verbId) : undefined)
 
-  let todo = $derived(view ? view.stats.due + view.stats.newToday : 0)
+  let nMots = $derived(view?.stats.due ?? 0)
+  let nLecons = $derived($gram?.dueLessons.length ?? 0)
+  let nVerbes = $derived(pairs.length)
+  let totaux = $derived(reviewTotals(nMots, nLecons, nVerbes))
+  /** Les onglets qui ont quelque chose à revoir (« Mots » seul : pas d'onglets). */
+  let onglets = $derived(([['mots', nMots], ['lecon', nLecons], ['verbes', nVerbes]] as const).filter(([, n]) => n > 0))
+  let tab = $derived(onglets.some(([id]) => id === picked) ? picked : (onglets[0]?.[0] ?? null))
 
-  let steps = $derived.by((): Marche[] => {
-    if (!view) return []
-    const s = view.stats
-    const lesson = dueLessons[0]
-    return [
-      {
-        title: t('reviser.cartes.titre'),
-        sub: [s.due && t('reviser.cartes.aRevoir', { n: s.due }), s.newToday && t('reviser.cartes.nouvelles', { n: s.newToday })].filter(Boolean).join(' · '),
-        doneSub: view.reviewedToday ? t('reviser.cartes.faites', { n: view.reviewedToday }) : t('reviser.cartes.rien'),
-        done: todo === 0,
-        body: cardsBody,
-        cta: t('reviser.cartes.cta', { n: todo }),
-        minutes: t('reviser.minutes', { min: cardsMinutes(todo) }),
-        onGo: () => go('reviser', 'session'),
-      },
-      {
-        title: t('reviser.lecons.titre', { n: dueLessons.length }),
-        sub: lesson ? t('reviser.lecons.sous', { titre: tx(lesson.title).split(' : ')[0] }) : '',
-        doneSub: t('reviser.lecons.aucune'),
-        done: !lesson,
-        body: lessonBody,
-        cta: t('reviser.lecons.cta'),
-        minutes: t('reviser.minutes', { min: 2 }),
-        onGo: () => lesson && go('apprendre', `grammaire/rappel/${encodeURIComponent(lesson.id)}`),
-      },
-      {
-        title: t('reviser.quiz.titre'),
-        sub: t('reviser.quiz.sous'),
-        done: isMarked('quiz'),
-        body: quizBody,
-        cta: t('reviser.quiz.cta'),
-        minutes: t('reviser.minutes', { min: 4 }),
-        onGo: () => (quizOpen = true),
-      },
-    ]
-  })
-  let k = $derived(stepsDone(steps.map((s) => s.done)))
+  function startVerbs() {
+    if (!pairs.length) return
+    conjSession.current = { mode: 'tableau', title: t('conj.accueil.aRevoir'), verbIds: [], tenses: [], length: Math.min(10, pairs.length), pairs: pairs.slice(0, 10) }
+    go('apprendre', 'conjugaisons/session')
+  }
+  function start() {
+    if (tab === 'mots') go('reviser', 'revoir')
+    else if (tab === 'lecon' && lesson) go('apprendre', `grammaire/rappel/${encodeURIComponent(lesson.id)}`)
+    else if (tab === 'verbes') startVerbs()
+  }
+  const tabLabel = (id: string) => t(`reviser.onglets.${id as 'mots'}`)
+
+  let resume = $derived(
+    [view?.reviewedToday ? t('reviser.cartes.faites', { n: view.reviewedToday }) : ''].filter(Boolean).join(' · '),
+  )
 </script>
 
 <section>
   {#if view && view.stats.total === 0}
-    <header><h1>{t('reviser.titre')}</h1></header>
+    <header class="vide-h"><h1>{t('reviser.titre')}</h1></header>
     <div class="empty">
       <Cigogne humeur="endormie" taille={96} />
       <h2>{t('reviser.vide.titre')}</h2>
       <p class="muted">{t('reviser.vide.texte')}</p>
     </div>
   {:else if view}
-    <header class="top">
-      <div>
-        <h1>{t('reviser.titre')}</h1>
-        <p class="sub muted">{k >= steps.length ? t('reviser.sousTitre.fait') : t('reviser.sousTitre.etapes', { n: steps.length })}</p>
+    {#if totaux.total > 0 && tab}
+      <Maitre pose="presente" phraseId={tab === 'lecon' ? 'reviseLecon' : tab === 'verbes' ? 'reviseVerbes' : 'reviseDebut'}
+        texte={tab === 'lecon' ? t('reviser.maitre.lecon') : tab === 'verbes' ? t('reviser.maitre.verbes') : t('reviser.maitre.debut', { n: totaux.total, min: totaux.minutes })} />
+
+      {#if onglets.length > 1}
+        <div class="seg" role="tablist" aria-label={t('reviser.onglets.label')}>
+          {#each onglets as [id, n] (id)}
+            <button role="tab" aria-selected={tab === id} class:on={tab === id} onclick={() => (picked = id)}>{tabLabel(id)} <small>{n}</small></button>
+          {/each}
+        </div>
+      {/if}
+
+      <div class="deck" class:stack={tab !== 'lecon'}>
+        {#if tab !== 'lecon'}<i aria-hidden="true"></i><i aria-hidden="true"></i>{/if}
+        <button class="face" onclick={start}>
+          {#if tab === 'mots' && view.item && view.first}
+            <span class="dk">{view.first.direction === 'rec' ? t('reviser.paquet.mot') : t('reviser.paquet.motProd')}</span>
+            {#if view.first.direction === 'rec'}<span lang={langue} class="dw">{view.item.text}</span>{:else}<span class="dw">{view.item.fr}</span>{/if}
+            <span class="dh">{t('reviser.paquet.indice')}</span>
+          {:else if tab === 'lecon' && lesson}
+            <span class="dk">{t('reviser.paquet.lecon')}</span>
+            <span class="dw petit">{tx(lesson.title).split(' : ')[0]}</span>
+            {#if lesson.teaser}<span lang={langue} class="ro">{lesson.teaser}</span>{/if}
+            <span class="dh">{t('reviser.paquet.leconIndice')}</span>
+          {:else if tab === 'verbes' && verbOf && pairs[0]}
+            <span class="dk">{TENSE_BY_ID[pairs[0].tense].label}</span>
+            <span lang={langue} class="dw">{verbOf.inf}</span>
+            <span class="dh">{t('reviser.paquet.verbeIndice')}</span>
+          {/if}
+        </button>
       </div>
-      <Anneau {k} n={steps.length} />
-    </header>
 
-    <Escalier {steps} {fini} />
+      <button class="btn block big" onclick={start}>
+        {tab === 'mots' ? t('reviser.paquet.ctaMots', { n: nMots }) : tab === 'lecon' ? t('reviser.paquet.ctaLecon') : t('reviser.paquet.ctaVerbes', { n: nVerbes })}
+      </button>
+    {:else}
+      <Maitre pose="fier" phraseId="reviseFin" texte={t('reviser.maitre.fin')} />
+      <div class="fin">
+        {#if view.tomorrow}
+          <span class="dk">{t('reviser.fait.titre')}</span>
+          <span class="dw petit">{t('reviser.fait.demain', { n: view.tomorrow })}</span>
+        {:else}
+          <span class="dw petit">{t('reviser.fait.titre')}</span>
+          <span class="dh">{t('reviser.fait.repos')}</span>
+        {/if}
+        {#if resume}<span class="dh">{resume}</span>{/if}
+      </div>
+    {/if}
 
-    <h2 class="sec">{t('reviser.outils.titre')}</h2>
-    <nav class="tools" aria-label={t('reviser.outils.titre')}>
+    <h2 class="sec">{t('reviser.tuiles.titre')}</h2>
+    <nav class="tools" aria-label={t('reviser.tuiles.titre')}>
+      <a class="tool" class:vide={!view.stats.newToday} href={view.stats.newToday ? '#/reviser/nouveaux' : undefined} aria-disabled={!view.stats.newToday}>
+        <Icone nom="nouveaux" /><b>{t('reviser.tuiles.nouveaux')}</b><small>{t('reviser.tuiles.nouveauxSous', { n: view.stats.newToday })}</small>
+      </a>
+      <button class="tool" onclick={() => (quizOpen = true)}>
+        <Icone nom="quiz" /><b>{t('reviser.tuiles.quiz')}</b><small>{t('reviser.tuiles.quizSous')}</small>
+      </button>
       <a class="tool" href="#/reviser/points-faibles">
-        <PliIco name="faible" size={28} /><b>{t('reviser.outils.pointsFaibles')}</b><small>{view.stats.leeches || t('reviser.outils.aucun')}</small>
-      </a>
-      <a class="tool" href="#/reviser/cartes" onclick={() => (listView.from = 'reviser')}>
-        <PliIco name="cartes2" size={28} /><b>{t('reviser.outils.mesCartes')}</b><small>{view.stats.total}</small>
-      </a>
-      <a class="tool" href="#/reviser/calendrier">
-        <PliIco name="cal" size={28} /><b>{t('reviser.outils.calendrier')}</b><small>{view.streak ? t('reviser.outils.serie', { n: view.streak }) : t('reviser.outils.aVenir')}</small>
+        <Icone nom="faibles" /><b>{t('reviser.tuiles.faibles')}</b><small>{t('reviser.tuiles.faiblesSous', { n: view.stats.leeches })}</small>
       </a>
     </nav>
+
+    {#if totaux.total === 0}
+      <h2 class="sec">{t('reviser.memoire.titre')}</h2>
+      <a class="card mem" href="#/reviser/cartes" onclick={() => (listView.from = 'reviser')}>
+        <span class="membar" aria-hidden="true">
+          <i style:flex={view.etat.maitrisees || 0.001} style="background:var(--juste)"></i>
+          <i style:flex={view.etat.enCours || 0.001} style="background:var(--ocre-2, #e0a33f)"></i>
+          <i style:flex={view.etat.nouvelles || 0.001} style="background:var(--piste, var(--surface-2))"></i>
+        </span>
+        <span class="leg">
+          <span><b>{view.etat.maitrisees}</b><small><i style="background:var(--juste)"></i>{t('reviser.memoire.solides')}</small></span>
+          <span><b>{view.etat.enCours}</b><small><i style="background:var(--ocre-2, #e0a33f)"></i>{t('reviser.memoire.enCours')}</small></span>
+          <span><b>{view.etat.nouvelles}</b><small><i style="background:var(--piste, var(--surface-2))"></i>{t('reviser.memoire.aDecouvrir')}</small></span>
+        </span>
+      </a>
+    {/if}
+
+    <div class="liens">
+      <a href="#/reviser/cartes" onclick={() => (listView.from = 'reviser')}>{t('reviser.voirCartes', { n: view.stats.total })}<span aria-hidden="true">›</span></a>
+      <a href="#/reviser/calendrier">{t('reviser.calendrier')}<span aria-hidden="true">›</span></a>
+    </div>
   {/if}
 </section>
 
@@ -117,46 +174,54 @@
   <QuizSheet themes={view.themes} hasWeak={view.stats.leeches > 0} onclose={() => (quizOpen = false)} />
 {/if}
 
-{#snippet cardsBody()}
-  <p class="lt">{t('reviser.cartes.attendent', { n: todo })}</p>
-  {#if view?.stats.newTodayProduction}<p class="muted note">{t('reviser.cartes.dontProduction', { n: view.stats.newTodayProduction, source: getUiLang().toUpperCase(), cible: 'RO' })}</p>{/if}
-{/snippet}
-
-{#snippet lessonBody()}
-  {#if dueLessons[0]}
-    <p class="lt">{tx(dueLessons[0].title)}</p>
-    {#if dueLessons[0].teaser}<p lang="ro" class="ro">{dueLessons[0].teaser}</p>{/if}
-  {/if}
-{/snippet}
-
-{#snippet quizBody()}
-  <p class="lt">{t('reviser.quiz.corps')}</p>
-  <p class="muted note">{t('reviser.quiz.types')}</p>
-{/snippet}
-
-{#snippet fini()}
-  <Cigogne humeur="fiere" taille={96} />
-  <b class="bravo">{t('reviser.fini.bravo')}</b>
-  <p class="muted note">{t('reviser.fini.suite')} <a href="#/reviser/calendrier">{t('reviser.fini.calendrier')}</a></p>
-  <button class="btn secondary again" onclick={() => (quizOpen = true)}>{t('reviser.quiz.encore')}</button>
-{/snippet}
-
 <style>
   section { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; }
-  header h1 { margin: 0; font-size: 28px; font-weight: 800; }
-  .top { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
-  .sub { margin: 2px 0 0; font-size: 14px; }
-  .lt { margin: 0; font-size: 19px; font-weight: 800; line-height: 1.25; }
-  .ro { margin: 0; font-size: 14px; font-weight: 700; color: var(--ocre); }
-  .note { margin: 0; font-size: 14px; }
-  .sec { font-size: 13px; font-weight: 800; color: var(--text-2); margin: 26px 2px 8px; }
-  .tools { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-  .tool { background: var(--surface); border: 1px solid var(--card-line, var(--line)); border-radius: 18px; padding: 12px 6px 10px; display: grid; justify-items: center; gap: 4px; text-decoration: none; color: var(--text); min-height: 88px; }
-  .tool b { font-size: 13px; font-weight: 700; text-align: center; line-height: 1.2; }
-  .tool small { font-size: 12px; color: var(--text-2); font-weight: 600; }
-  .bravo { font-size: 19px; }
-  .again { min-height: 44px; margin-top: 6px; }
+  .vide-h h1 { margin: 0; font-size: 28px; font-weight: 800; }
   .empty { display: grid; justify-items: center; text-align: center; gap: 6px; padding: 8px 24px 4px; }
   .empty h2 { margin: 0; font-size: 22px; }
   .empty p { margin: 0; }
+
+  .seg { display: flex; background: var(--surface-2); border-radius: 999px; padding: 4px; margin-bottom: 12px; position: relative; z-index: 1; }
+  .seg button { flex: 1; min-height: 44px; border: 0; background: none; border-radius: 999px; font: inherit; font-size: 15px; font-weight: 700; color: var(--text-2); cursor: pointer; }
+  .seg button.on { background: var(--text); color: var(--bg); }
+  .seg small { font-size: 14px; opacity: .85; }
+
+  .deck { position: relative; isolation: isolate; margin: 22px 0 28px; height: clamp(200px, calc(100dvh - 440px), 256px); }
+  .deck > * { position: absolute; inset: 0; border-radius: 22px; background: var(--surface); border: 1px solid var(--line); }
+  .deck:not(.stack) { margin-bottom: 20px; }
+  .deck.stack { margin-bottom: 38px; }
+  .deck i:nth-child(1) { transform: translateY(38px) scale(.88); background: var(--surface-2); }
+  .deck i:nth-child(2) { transform: translateY(19px) scale(.94); }
+  .face { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 10px; padding: 24px; font: inherit; color: var(--text); cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .face:active { transform: scale(.99); }
+  .dk { font-size: 15px; color: var(--text-2); }
+  .dw { font-family: var(--font-title); font-size: 36px; font-weight: 800; line-height: 1.15; overflow-wrap: anywhere; }
+  .dw.petit { font-size: 28px; text-wrap: balance; }
+  .dh { font-size: 15px; color: var(--text-2); max-width: 24ch; }
+  .ro { font-size: 17px; font-weight: 700; color: var(--ocre); }
+  .big { min-height: 56px; }
+
+  .fin { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 8px; margin-top: 4px; padding: 26px 20px; min-height: 180px; border-radius: 22px; background: #397040; color: #fff; }
+  .fin .dk, .fin .dh { color: #fff; }
+
+  .sec { font-size: 17px; font-weight: 700; margin: 28px 2px 10px; }
+  .tools { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .tool { background: var(--surface); border: 1px solid var(--card-line, var(--line)); border-radius: 18px; padding: 12px 6px 10px; display: grid; justify-items: center; align-content: start; gap: 4px; text-decoration: none; color: var(--text); min-height: 96px; font: inherit; cursor: pointer; text-align: center; }
+  .tool.vide { opacity: .55; cursor: default; }
+  .tool b { font-size: 14px; font-weight: 700; line-height: 1.2; }
+  .tool small { font-size: 13px; color: var(--text-2); }
+
+  .mem { display: grid; gap: 12px; padding: 16px; text-decoration: none; color: var(--text); }
+  .membar { display: flex; gap: 3px; height: 12px; }
+  .membar i { border-radius: 4px; }
+  .membar i:first-child { border-radius: 999px 4px 4px 999px; }
+  .membar i:last-child { border-radius: 4px 999px 999px 4px; }
+  .leg { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; }
+  .leg b { display: block; font-size: 20px; font-weight: 800; line-height: 1.2; }
+  .leg small { display: flex; align-items: center; gap: 6px; font-size: 14px; color: var(--text-2); }
+  .leg small i { width: 9px; height: 9px; border-radius: 3px; }
+
+  .liens { margin-top: 14px; }
+  .liens a { display: flex; justify-content: space-between; align-items: center; min-height: 52px; padding: 0 14px 0 4px; font-size: 16px; font-weight: 700; color: var(--text); text-decoration: none; }
+  .liens a + a { border-top: 1px solid var(--line); }
 </style>
