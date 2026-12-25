@@ -19,6 +19,7 @@
   import Journal from './ui/journal/Journal.svelte'
   import JournalTexte from './ui/journal/JournalTexte.svelte'
   import Profil from './ui/screens/Profil.svelte'
+  import Social from './ui/social/Social.svelte'
   import Reviser from './ui/screens/Reviser.svelte'
   import Session from './ui/screens/Session.svelte'
   import Quiz from './ui/screens/Quiz.svelte'
@@ -285,6 +286,8 @@
     {:else}
       <LireParler />
     {/if}
+  {:else if route.tab === 'social'}
+    {#key route.sub}<Social sub={route.sub} />{/key}
   {:else if route.sub === 'stats'}
     <Stats />
   {:else if route.sub === 'calendrier'}

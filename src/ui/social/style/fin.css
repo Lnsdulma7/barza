@@ -1,0 +1,21 @@
+/* Dimanche soir (montée, descente) et pièces posées par les animations. */
+.social .final { position: relative; flex: 1; display: flex; flex-direction: column; overflow: hidden; margin-bottom: -8px; }
+.social .ciel-final { position: absolute; inset: 0; background: linear-gradient(color-mix(in srgb, var(--r) 42%, var(--bg)), color-mix(in srgb, var(--r) 16%, var(--bg)) 58%, var(--bg)); }
+:root[data-theme="ivoire"] .social .ciel-final { background: linear-gradient(var(--r), color-mix(in srgb, var(--r) 45%, var(--bg)) 58%, var(--bg)); }
+.social .rayons { position: absolute; left: 50%; top: 190px; width: 900px; height: 900px; margin: -450px; background: repeating-conic-gradient(rgba(255, 255, 255, .34) 0 9deg, transparent 9deg 20deg); -webkit-mask: radial-gradient(#000 12%, transparent 62%); mask: radial-gradient(#000 12%, transparent 62%); animation: social-tourne 60s linear infinite; opacity: .5; }
+@keyframes social-tourne { to { rotate: 360deg; } }
+.social .flash, .social .onde { position: absolute; visibility: hidden; left: 50%; top: 200px; width: 160px; height: 160px; margin: -80px; border-radius: 50%; opacity: 0; pointer-events: none; }
+.social .flash { background: radial-gradient(#fff 35%, rgba(255, 255, 255, 0) 72%); }
+.social .onde { border: 5px solid #fff; }
+.social .resultat { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 380px; }
+.social .socle { position: relative; width: 310px; max-width: 100%; }
+.social .vieux { position: absolute; inset: 0; opacity: 1; visibility: hidden; }
+.social .ancienne { position: absolute; visibility: hidden; top: calc(50% + 6px); left: 0; right: 0; text-align: center; font-size: 24px; font-weight: 800; }
+.social .porteur { position: relative; z-index: 2; width: 216px; margin-top: -6px; }
+.social .porteur.vole { width: 200px; margin-top: -22px; }
+.social .final .pied { position: relative; bottom: auto; background: none; padding-bottom: 8px; }
+.social .gain { display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 18px; color: var(--text-2); font-size: 15px; }
+.social .gain img { width: 32px; }
+.social .papier { position: absolute; pointer-events: none; opacity: 0; z-index: 20; }
+.social .envol { position: absolute; left: 40px; top: -12px; width: 62px; opacity: 0; pointer-events: none; }
+.social .gain-places { position: absolute; left: 176px; top: 50%; margin-top: -13px; opacity: 0; background: var(--juste); color: var(--juste-on); font-size: 14px; font-weight: 800; line-height: 26px; padding: 0 10px; border-radius: 99px; }

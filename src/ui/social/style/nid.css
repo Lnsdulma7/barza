@@ -1,0 +1,53 @@
+/* Le nid, la carte de l'ami, sa fiche et le défi à deux. */
+:root { --soir1: #33241f; --soir2: #5a3a2a; }
+:root[data-theme="ivoire"] { --soir1: #f9c877; --soir2: #fdeccb; }
+.social .scene { position: relative; height: 390px; }
+.social .soir { position: absolute; inset: -80px 0 -62px; overflow: hidden; background: linear-gradient(var(--soir1), var(--soir2) 78%, var(--bg)); }
+.social .astre { position: absolute; width: 210px; height: 210px; border-radius: 50%; background: #fff3c9; left: calc(50% - 105px); top: 100px; opacity: .2; }
+.social .nuage { position: absolute; opacity: .16; }
+.social .nuage.gauche { left: -60px; top: 196px; width: 150px; }
+.social .nuage.droite { right: -60px; top: 118px; width: 170px; }
+:root[data-theme="ivoire"] .social .astre { opacity: .75; }
+:root[data-theme="ivoire"] .social .nuage { opacity: .75; }
+.social .nid { position: absolute; left: 50%; margin-left: -195px; top: -62px; width: 390px; height: 452px; z-index: 3; }
+.social .paille { position: absolute; left: -15px; width: 420px; pointer-events: none; }
+.social .paille.devant { z-index: 4; }
+.social .nid { filter: none; }
+.social .paille { filter: brightness(.62); }
+:root[data-theme="ivoire"] .social .paille { filter: none; }
+.social .cigogne { position: absolute; transition: transform .3s cubic-bezier(.3, 1.6, .5, 1); }
+.social .cigogne:disabled { pointer-events: none; }
+.social .cigogne.on { transform: translateY(-14px) scale(1.08); }
+.social .bulle { position: absolute; z-index: 8; background: var(--surface); border-radius: 16px; padding: 8px 14px; font-weight: 700; font-size: 16px; line-height: 1.3; transform: translateX(-50%); white-space: nowrap; }
+.social .bulle::after { content: ''; position: absolute; left: 50%; bottom: -7px; width: 16px; height: 16px; background: inherit; transform: translateX(-50%) rotate(45deg); border-radius: 3px; }
+.social .nom { position: absolute; z-index: 6; transform: translateX(-50%); background: var(--surface); border-radius: 999px; font-size: 13px; font-weight: 700; line-height: 1.5; padding: 1px 9px; pointer-events: none; }
+.social .nom.on { background: var(--text); color: var(--bg); }
+.social .libre { position: absolute; z-index: 3; width: 82px; height: 82px; border-radius: 50%; border: 2.5px dashed var(--ocre); color: var(--ocre); background: color-mix(in srgb, var(--surface) 82%, transparent); display: grid; place-items: center; font-size: 34px; text-decoration: none; }
+.social .sous-nid { z-index: 5; }
+.social .ami { position: relative; margin-top: 14px; padding: 18px 16px 16px; }
+.social .ami .li { padding: 0; min-height: 0; }
+.social .ami .centre { display: block; margin-top: 10px; }
+.social .mots { display: grid; grid-template-columns: repeat(3, auto); gap: 8px; margin: 16px 0 14px; }
+.social .mots .mot { padding: 0 6px; }
+.social .inviter { margin-top: 18px; text-decoration: none; }
+.social .espace { margin-top: 24px; }
+.social .voile { position: fixed; inset: 0; background: rgba(20, 12, 8, .5); z-index: 20; }
+.social .feuille { position: fixed; left: 0; right: 0; bottom: 0; z-index: 21; max-width: 560px; margin: 0 auto; background: var(--surface); border-radius: 28px 28px 0 0; padding: 24px 16px calc(20px + env(safe-area-inset-bottom)); }
+.social .feuille .tt { width: 88px; height: 88px; margin: -68px auto 10px; box-shadow: 0 0 0 5px var(--surface); background: color-mix(in srgb, var(--c) 32%, #fff); }
+.social .feuille h2 { font-size: 22px; font-weight: 700; }
+.social .chiffres { display: grid; grid-template-columns: repeat(3, 1fr); text-align: center; margin: 18px 0; padding: 12px 0; border-radius: 18px; background: var(--bg); }
+.social .chiffres b { display: block; font-size: 22px; font-weight: 800; }
+.social .chiffres small { font-size: 14px; color: var(--text-2); }
+.social .feuille .mots { margin-top: 0; }
+.social .liens { display: flex; justify-content: center; gap: 6px; margin-top: 10px; }
+.social .liens button { min-height: 44px; padding: 0 12px; font-size: 15px; font-weight: 600; color: var(--text-2); text-decoration: underline; text-underline-offset: 3px; }
+.social .grande { position: absolute; top: 172px; width: 182px; z-index: 2; }
+.social .grande.gauche { left: 20px; }
+.social .grande.droite { left: 190px; transform: scaleX(-1); }
+.social .sous-duo { z-index: 5; margin-top: 6px; }
+.social .coffre { display: block; width: 120px; margin: 0 auto; }
+.social .oeufs { display: grid; grid-template-columns: repeat(5, 42px); gap: 8px 12px; justify-content: center; }
+.social .oeufs i { width: 42px; height: 48px; border-radius: 50% / 60% 60% 40% 40%; background: var(--surface-2); display: grid; place-items: center; color: var(--juste-on); }
+.social .oeufs .ok { background: var(--juste); }
+.social .oeufs .but { box-shadow: 0 0 0 3px #e0a33f; }
+.social .oeufs img { width: 26px; }

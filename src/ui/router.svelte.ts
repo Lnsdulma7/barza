@@ -6,6 +6,7 @@ export const TABS = [
   { id: 'reviser' },
   { id: 'apprendre' },
   { id: 'lire' },
+  { id: 'social' },
   { id: 'profil' },
 ] as const
 

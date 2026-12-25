@@ -3,7 +3,8 @@ export const nav = {
   accueil: 'Home',
   reviser: 'Review',
   apprendre: 'Learn',
-  lire: 'Read & speak',
+  lire: 'Speak',
+  social: 'Social',
   profil: 'Profile',
 }
 
