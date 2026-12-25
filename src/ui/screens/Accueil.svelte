@@ -45,7 +45,7 @@
   import { syncSucces } from '../../db/succes-data'
   import { chestLabel, chestOrigin, count, PLUME_GAIN } from '../../engine/objets'
   import { reveal } from '../reveal'
-  import { lookLive } from '../look'
+  import Plus from '../Plus.svelte'
   import Lettres from '../accueil/Lettres.svelte'
   import TestEnPause from '../accueil/TestEnPause.svelte'
   import TuileParler from '../accueil/TuileParler.svelte'
@@ -275,7 +275,7 @@
       <span class="drapeau">{@html FLAGS[cible]}</span>
       <span class="niv">{niveauCible}</span>
     </span>
-    <a class="avatar" class:cadre-brode={$lookLive.cadre === 'brode'} class:cadre-dore={$lookLive.cadre === 'dore'} class:cadre-vigne={$lookLive.cadre === 'vigne'} href="#/profil" aria-label={t('nav.profil')}><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.2 3.6-7 8-7s8 2.8 8 7"/></svg></a>
+    <a class="plus" href="#/accueil/plus" aria-label={t('plus.ouvrir')}><Plus taille="15px" /></a>
     {#if streak}
       <div class="pills">
         <a class="pill" href="#/accueil/calendrier" class:hi={streak.todayValidated} aria-label={t(frost ? 'accueil.serie.ouvrirGelee' : 'accueil.serie.ouvrir', { n: streak.streak })}>
@@ -396,9 +396,9 @@
   /* Accueil A « Respiration » (lot 20, VALIDÉ le 2026-12-12) : plus d'espace, un petit titre par bloc, ~2 écrans. */
   .home { display: flex; flex-direction: column; gap: 14px; padding-bottom: 24px; min-height: calc(100dvh - var(--tabbar-h) - 48px - env(safe-area-inset-top)); }
   .head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 2px; min-height: 44px; }
-  .head .avatar { order: 3; }
-  .avatar { width: 44px; height: 44px; flex: none; border-radius: 999px; background: transparent; border: 0; display: grid; place-items: center; transition: transform .08s, opacity .08s; }
-  .avatar:active { transform: scale(.9); opacity: .7; }
+  .head .plus { order: 3; }
+  .plus { min-width: 44px; height: 44px; flex: none; display: grid; place-items: center; transition: transform .08s, opacity .08s; }
+  .plus:active { transform: scale(.9); opacity: .7; }
   .hello { display: flex; flex-direction: column; gap: 2px; min-width: 0; margin: 14px 0 6px; }
   .lab { margin-top: 34px; margin-bottom: -4px; font-size: 17px; font-weight: 700; color: var(--text); }
   .sec { display: flex; flex-direction: column; }

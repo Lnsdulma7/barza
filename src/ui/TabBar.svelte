@@ -2,21 +2,21 @@
   import { TABS, route, type TabId } from './router.svelte'
   import { t } from '../i18n'
 
-  // Barre à 4 onglets (Profil en pastille en haut à gauche de l'accueil). Icônes sobres au trait fin (v0.34, demande de Léo
+  // Barre à 5 onglets, Profil en dernier (demande de Léo, 2026-12-25 : « Plus » prend sa place en haut à droite de l'accueil). Icônes sobres au trait fin (v0.34, demande de Léo
   // du 2026-12-17 : plus de pixel art ici) : maison, cartes, livre ouvert, bulle de dialogue.
-  const ICONS: Record<Exclude<TabId, 'profil'>, string> = {
+  const ICONS: Record<TabId, string> = {
     accueil: 'M4 11 12 4l8 7M6 9.5V20h12V9.5M10 20v-6h4v6',
     reviser: 'M8 4h10a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zM5 8v11a1 1 0 0 0 1 1h10',
     apprendre: 'M12 6.5C10.5 5 8 4.5 4.5 5v12c3.5-.5 6 0 7.5 1.5 1.5-1.5 4-2 7.5-1.5V5C16 4.5 13.5 5 12 6.5zM12 6.5v12',
+    profil: 'M12 4a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM4.5 20.5c0-4 3.4-6.5 7.5-6.5s7.5 2.5 7.5 6.5',
     lire: 'M5 6a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-7l-4 3.5V16H6a1 1 0 0 1-1-1V6zM9 9.5h6M9 12.5h4',
   }
-  const BAR = TABS.filter((tab) => tab.id !== 'profil')
 </script>
 
 <nav aria-label={t('nav.principale')}>
-  {#each BAR as tab (tab.id)}
+  {#each TABS as tab (tab.id)}
     <a href="#/{tab.id}" aria-current={route.tab === tab.id ? 'page' : undefined}>
-      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={ICONS[tab.id as Exclude<TabId, 'profil'>]} /></svg></span>
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={ICONS[tab.id]} /></svg></span>
       <span>{t(`nav.${tab.id}`)}</span>
     </a>
   {/each}
@@ -25,7 +25,7 @@
 <style>
   nav {
     position: fixed; inset: auto 0 0 0; z-index: 10;
-    display: grid; grid-template-columns: repeat(4, 1fr);
+    display: grid; grid-template-columns: repeat(5, 1fr);
     height: calc(var(--tabbar-h) + env(safe-area-inset-bottom));
     padding-bottom: env(safe-area-inset-bottom);
     background: var(--surface); border-top: 1px solid var(--line);
