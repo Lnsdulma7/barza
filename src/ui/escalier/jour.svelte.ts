@@ -54,6 +54,3 @@ export function lockLesson(id: string | undefined) {
   escalier.lesson = id ? { day: escalier.day, id } : undefined
   save()
 }
-
-/** Anneau x/n affiché dans l'en-tête d'Apprendre, tenu par le côté affiché (Grammaire ou Conjugaisons). */
-export const anneau = $state({ k: 0, n: 0, sub: '' })

@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.229.0 — 2026-12-25
+
+Apprendre, « deux portes » (choisi par Léo). La page ne montre plus que deux cartes, Grammaire et Conjugaison, chacune avec sa progression et son bouton (reprendre la leçon, s'entraîner au verbe du jour), puis trois raccourcis (mémo des tableaux, jeux de conjugaison, tous les verbes). Derrière la porte Grammaire : la leçon du jour en carte rouge et le programme par thèmes, le thème en cours ouvert avec ses leçons et son défi. Derrière la porte Conjugaison : le verbe du jour, les 7 temps de base avec leur avancement, les temps avancés, le boss, les jeux et tous les verbes.
+
+- Les couples verbe + temps à revoir ne sont plus ici : ils sont dans Réviser (onglet Verbes, v0.228.0)
+- Sans verbes dans la langue apprise (anglais), la porte Conjugaison disparaît
+- « Verbe solide » = verbe dont le présent est maîtrisé ; l'avancement d'un temps = verbes dont ce temps est maîtrisé
+- L'escalier à 3 marches, son anneau et l'écran « bientôt » sont retirés (plus utilisés)
+
 ## 0.228.0 — 2026-12-25
 
 Réviser, « le paquet de cartes » (choisi par Léo). La page montre un seul paquet à la fois, avec des onglets Mots, Leçon et Verbes (seulement ceux où il y a quelque chose à revoir), la carte du dessus et un bouton. Les verbes à revoir arrivent enfin dans Réviser. Le maître cigogne de l'école présente la page, avec sa bulle (en roumain, anglais ou espagnol selon la langue apprise, traduite dans la langue de l'interface) ; quand tout est revu, il est fier et la page montre la mémoire (solides, en cours, à découvrir) et la prévision de demain.

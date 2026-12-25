@@ -19,7 +19,7 @@
   import QuizSheet from '../QuizSheet.svelte'
   import Cigogne from '../Cigogne.svelte'
   import Maitre from '../reviser/Maitre.svelte'
-  import Icone from '../reviser/Icone.svelte'
+  import Icone from '../IconeTrait.svelte'
 
   let quizOpen = $state(false)
   let picked = $state<'mots' | 'lecon' | 'verbes' | null>(null)
