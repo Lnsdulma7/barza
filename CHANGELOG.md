@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.227.0 — 2026-12-25
+
+Contenu anglais, lot 6 : les mots, phrases et exemples des packs roumains (famille et quotidien, mots des histoires, 60 verbes et leurs exercices, exercices de grammaire) ont une version anglaise. Avec une interface en anglais, les cartes de révision, les quiz et les exercices montrent des traductions anglaises ; le français reste inchangé pour les autres langues. Le moteur remplace le champ `fr` par `en` quand il existe, au chargement des packs (`withEnglishGlosses`). Correctif important : les packs dont le contenu anglais avait été ajouté sans changer de version (lots 1 à 5) ne se mettaient pas à jour chez les personnes qui avaient déjà l'appli ; les 58 packs concernés ont maintenant une nouvelle version.
+
 ## 0.226.0 — 2026-12-25
 
 Priorités de l'apprenant. Après le bilan du test, une page demande ce qu'il veut travailler (compréhension écrite et orale, expression écrite et orale, grammaire, conjugaison, vocabulaire, « Tout travailler »), modifiable ensuite dans les Réglages. La session du jour donne environ les deux tiers de ses exercices à ces choix ; les révisions et le reste continuent. Rien de coché : la session ne change pas.
