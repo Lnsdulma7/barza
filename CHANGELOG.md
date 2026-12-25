@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.222.0 — 2026-12-25
+
+« Préparer mon examen » : on choisit le sujet de son cours et la date de l'examen, et la session du jour devient violette et se concentre dessus (la notion, des exercices, un défi ; contrôle blanc la veille). La progression normale est mise en pause puis reprend au même endroit ; l'XP compte toujours. Accès par une pastille violette et une tuile en bas de l'accueil. Après l'examen, l'app demande comment il s'est passé. Sujets disponibles : le prétérit anglais (8 leçons, 141 exercices) et, en roumain, les thèmes de grammaire déjà dans Apprendre. Plusieurs sujets à la fois : bientôt, avec la formule Plus.
+
 ## 0.221.0 — 2026-12-25
 
 Les films de « Ta route » : un court film par ville, avec les sons de l'appli, où Barza suit la trace de Cocor, et un neuvième pour les retrouvailles. Le premier passe à la toute première visite de « Ta route », les autres quand on y revient après l'ouverture d'une ville (XP et super boss), un seul par visite et toujours dans l'ordre. Sur l'accueil, la tuile du voyage l'annonce avec l'étiquette « Nouvelle ville » (ou « Nouvelle histoire »), qui rebondit doucement trois fois. Le film remplace la page « Nouvelle étape », qui ne s'ouvre plus toute seule : le coffre, le sac et l'allié arrivent à la fin du film. Hors connexion, si les images ne sont pas encore là, l'ancienne page prend le relais et le film attend la prochaine visite.

@@ -95,11 +95,7 @@
   let inSession = $derived(
     onboarding.open ||
       (route.tab === 'reviser' && (route.sub === 'session' || route.sub === 'douce' || route.sub === 'quiz')) ||
-<<<<<<< HEAD
-      (route.tab === 'accueil' && /^(jeu|jour|marche|duel|examen)(\/|$)/.test(route.sub)) ||
-=======
-      (route.tab === 'accueil' && /^(jeu|jour|marche|duel|film)(\/|$)/.test(route.sub)) ||
->>>>>>> origin/main
+      (route.tab === 'accueil' && /^(jeu|jour|marche|duel|examen|film)(\/|$)/.test(route.sub)) ||
       (route.tab === 'profil' && route.sub.startsWith('coffre/')) ||
       (route.tab === 'lire' && (ORAL_OUVERT ? /^(histoire|repeter|conversation|journal)\// : /^(histoire|conversation|journal)\//).test(route.sub)) ||
       (route.tab === 'apprendre' &&
