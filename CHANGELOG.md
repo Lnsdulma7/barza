@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.224.0 — 2026-12-25
+
+Contenu anglais, lot 4 : le corps (« À retenir ») des 64 leçons a une version `en`. Les 10 leçons roumaines ont aussi leurs pas à pas (35 étapes et petits tests), leur mini-scène (10 scènes), leurs exemples et les 30 termes du glossaire en anglais. Les traductions des exemples et des répliques passent par `gloss()` : un champ `en` en frère de `fr`, ajouté au schéma. Restent : réponses du test de niveau, gloses des mots et phrases.
+
 ## 0.223.0 — 2026-12-25
 
 « Préparer mon examen » : on choisit le sujet de son cours et la date de l'examen, et la session du jour devient violette et se concentre dessus (la notion, des exercices, un défi ; contrôle blanc la veille). La progression normale est mise en pause puis reprend au même endroit ; l'XP compte toujours. Accès par une pastille violette et une tuile en bas de l'accueil. Après l'examen, l'app demande comment il s'est passé. Sujets disponibles : le prétérit anglais (8 leçons, 141 exercices) et, en roumain, les thèmes de grammaire déjà dans Apprendre. Plusieurs sujets à la fois : bientôt, avec la formule Plus.

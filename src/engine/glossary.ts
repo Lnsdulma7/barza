@@ -9,7 +9,7 @@ export interface GlossaryTerm {
   titre: Localized
   court: Localized
   explication: Localized
-  exemple?: { ro: string; fr: string }
+  exemple?: { ro: string; fr: string; en?: string }
 }
 
 export interface GlossaryFile {

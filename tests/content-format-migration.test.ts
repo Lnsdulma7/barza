@@ -51,7 +51,8 @@ describe('packs déjà installés au format 1', () => {
 describe('contrôles par langue', () => {
   const lesson = () => JSON.parse(readFileSync('content/packs/core.b1.grammaire-1.json', 'utf8')) as Pack
   it('signale une traduction manquante sur n’importe quel champ localisé, y compris imbriqué', () => {
-    const p = lesson()
+    // Le pack porte désormais les traductions anglaises : on les retire pour tester le contrôle.
+    const p = JSON.parse(readFileSync('content/packs/core.b1.grammaire-1.json', 'utf8'), (k, v) => (k === 'en' ? undefined : v)) as Pack
     p.sources = ['fr', 'en']
     expect(checkLanguages(p).filter((m) => m.includes('scene.note')).length).toBeGreaterThan(0)
     expect(checkLanguages(p).some((m) => m.includes('steps[0].check.q') || m.includes('steps[0].body'))).toBe(true)
