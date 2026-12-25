@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.258.0 — 2026-12-25
+
+Espagnol (toujours caché dans les Réglages) : 18 scènes de la session du jour et 4 histoires A1 (Léo en Espagne), avec les six alliés.
+
+- Relecture indépendante (non native) : 9 corrections sur les scènes (tu/vous, cohérence des lieux), 2 sur les histoires
+- Tests : tests/jour-es et tests/histoires-es
+
 ## 0.257.0 — 2026-12-25
 
 Monde espagnol (toujours caché dans les Réglages) : les six accessoires de Barza en boutique (haut-de-forme bleu, béret basque, suroît, éventail, cornet de churros, petite guitare), à 350 doblones chacun, tirés des maquettes figées.

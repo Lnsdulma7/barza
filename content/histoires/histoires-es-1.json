@@ -1,0 +1,617 @@
+{
+ "version": "1.0.0",
+ "note": "Histoires graduées A1 en espagnol (Léo en Espagne). Texte appris sous `text`. Relecture indépendante (non native) faite.",
+ "stories": [
+  {
+   "id": "hist.a1.es-madrid",
+   "level": "A1",
+   "title": "Léo llega a Madrid",
+   "titleFr": "Léo arrive à Madrid",
+   "where": {
+    "fr": "Madrid"
+   },
+   "ally": "carmen",
+   "tags": [
+    "theme:salutations"
+   ],
+   "blocks": [
+    {
+     "title": {
+      "fr": "À la gare"
+     },
+     "text": "Es una mañana de sol en Madrid. Léo llega a la [estación] con una [maleta] grande.",
+     "fr": "C’est un matin de soleil à Madrid. Léo arrive à la gare avec une grande valise."
+    },
+    {
+     "who": "carmen",
+     "text": "¡[Hola]! ¿Eres Léo?",
+     "fr": "Salut ! Tu es Léo ?",
+     "mood": "parle"
+    },
+    {
+     "who": "leo",
+     "text": "Sí, soy Léo. Soy de Francia. [Mucho gusto].",
+     "fr": "Oui, je suis Léo. Je suis de France. Enchanté.",
+     "mood": "content"
+    },
+    {
+     "who": "carmen",
+     "text": "Me llamo Carmen. Bienvenido a [Madrid]. ¿Tienes [hambre]?",
+     "fr": "Je m’appelle Carmen. Bienvenue à Madrid. Tu as faim ?",
+     "mood": "content"
+    },
+    {
+     "title": {
+      "fr": "En casa de Carmen"
+     },
+     "text": "Carmen vive en un [piso] pequeño, cerca de la plaza. Prepara un [café] con [leche] para Léo.",
+     "fr": "Carmen vit dans un petit appartement, près de la place. Elle prépare un café au lait pour Léo."
+    },
+    {
+     "who": "leo",
+     "text": "Muchas [gracias], Carmen. Eres muy amable.",
+     "fr": "Merci beaucoup, Carmen. Tu es très aimable.",
+     "mood": "content"
+    },
+    {
+     "who": "carmen",
+     "text": "De nada. Hoy descansas. [Mañana] vamos a Toledo.",
+     "fr": "Je t’en prie. Aujourd’hui tu te reposes. Demain, on va à Tolède.",
+     "mood": "parle"
+    }
+   ],
+   "words": {
+    "estación": {
+     "fr": "gare",
+     "ref": "voc.es.lieux.estacion"
+    },
+    "maleta": {
+     "fr": "valise",
+     "ref": "voc.es.transports.maleta"
+    },
+    "hola": {
+     "fr": "salut, bonjour",
+     "ref": "voc.es.salutations.hola"
+    },
+    "mucho gusto": {
+     "fr": "enchanté",
+     "ref": "exp.es.salutations.mucho-gusto"
+    },
+    "madrid": {
+     "fr": "Madrid"
+    },
+    "hambre": {
+     "fr": "faim"
+    },
+    "piso": {
+     "fr": "appartement",
+     "ref": "voc.es.maison.piso"
+    },
+    "café": {
+     "fr": "café",
+     "ref": "voc.es.nourriture.cafe"
+    },
+    "leche": {
+     "fr": "lait",
+     "ref": "voc.es.nourriture.leche"
+    },
+    "gracias": {
+     "fr": "merci",
+     "ref": "voc.es.salutations.gracias"
+    },
+    "mañana": {
+     "fr": "demain",
+     "ref": "voc.es.nombres-temps.manana-adv"
+    }
+   },
+   "questions": [
+    {
+     "q": "¿Dónde llega Léo?",
+     "fr": "Où arrive Léo ?",
+     "options": [
+      "A la estación de Madrid.",
+      "Al aeropuerto.",
+      "A un hotel.",
+      "A Toledo."
+     ],
+     "proof": "Léo llega a la estación"
+    },
+    {
+     "q": "¿De dónde es Léo?",
+     "fr": "D’où vient Léo ?",
+     "options": [
+      "De Francia.",
+      "De Madrid.",
+      "De Toledo.",
+      "De Granada."
+     ],
+     "proof": "Soy de Francia"
+    },
+    {
+     "q": "¿Cómo se llama la amiga de Léo?",
+     "fr": "Comment s’appelle l’amie de Léo ?",
+     "options": [
+      "Carmen.",
+      "Lola.",
+      "Nerea.",
+      "Paco."
+     ],
+     "proof": "Me llamo Carmen"
+    },
+    {
+     "q": "¿Adónde van mañana?",
+     "fr": "Où vont-ils demain ?",
+     "options": [
+      "A Toledo.",
+      "A Granada.",
+      "A Barcelona.",
+      "A casa de Lola."
+     ],
+     "proof": "vamos a Toledo"
+    }
+   ],
+   "review": {
+    "status": "relu-independant",
+    "note": "Relecture indépendante (non native)."
+   }
+  },
+  {
+   "id": "hist.a1.es-desayuno",
+   "level": "A1",
+   "title": "Un desayuno español",
+   "titleFr": "Un petit-déjeuner espagnol",
+   "where": {
+    "fr": "Madrid"
+   },
+   "ally": "carmen",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "blocks": [
+    {
+     "title": {
+      "fr": "En la cocina"
+     },
+     "text": "Carmen prepara el [desayuno]. Hay [pan] con tomate, [zumo] de naranja y [café].",
+     "fr": "Carmen prépare le petit-déjeuner. Il y a du pain à la tomate, du jus d’orange et du café."
+    },
+    {
+     "who": "leo",
+     "text": "¡Qué [rico]! En Francia desayuno [pan] con [mantequilla].",
+     "fr": "Que c’est bon ! En France, je prends du pain avec du beurre au petit-déjeuner.",
+     "mood": "content"
+    },
+    {
+     "who": "carmen",
+     "text": "¿Quieres [azúcar]?",
+     "fr": "Tu veux du sucre ?",
+     "mood": "parle"
+    },
+    {
+     "who": "leo",
+     "text": "No, gracias. El café está [caliente] y muy bueno.",
+     "fr": "Non, merci. Le café est chaud et très bon."
+    },
+    {
+     "title": {
+      "fr": "Los planes del día"
+     },
+     "text": "Después del desayuno, Carmen lava los platos. Léo mira el [mapa] de Toledo.",
+     "fr": "Après le petit-déjeuner, Carmen lave les assiettes. Léo regarde la carte de Tolède."
+    },
+    {
+     "who": "carmen",
+     "text": "Hoy tenemos tiempo. Vamos a pasear por el [centro].",
+     "fr": "Aujourd’hui, on a le temps. On va se promener dans le centre.",
+     "mood": "parle"
+    },
+    {
+     "who": "leo",
+     "text": "¡[Vale]! Me gusta andar por la ciudad.",
+     "fr": "D’accord ! J’aime marcher dans la ville.",
+     "mood": "content"
+    }
+   ],
+   "words": {
+    "desayuno": {
+     "fr": "petit-déjeuner",
+     "ref": "voc.es.nourriture.desayuno"
+    },
+    "pan": {
+     "fr": "pain",
+     "ref": "voc.es.nourriture.pan"
+    },
+    "zumo": {
+     "fr": "jus",
+     "ref": "voc.es.nourriture.zumo"
+    },
+    "café": {
+     "fr": "café",
+     "ref": "voc.es.nourriture.cafe"
+    },
+    "rico": {
+     "fr": "bon, délicieux",
+     "ref": "voc.es.nourriture.rico"
+    },
+    "mantequilla": {
+     "fr": "beurre"
+    },
+    "azúcar": {
+     "fr": "sucre",
+     "ref": "voc.es.nourriture.azucar"
+    },
+    "caliente": {
+     "fr": "chaud",
+     "ref": "voc.es.nourriture.caliente"
+    },
+    "mapa": {
+     "fr": "carte, plan",
+     "ref": "voc.es.lieux.mapa"
+    },
+    "centro": {
+     "fr": "centre"
+    },
+    "vale": {
+     "fr": "d’accord",
+     "ref": "voc.es.salutations.vale"
+    }
+   },
+   "questions": [
+    {
+     "q": "¿Qué prepara Carmen?",
+     "fr": "Que prépare Carmen ?",
+     "options": [
+      "El desayuno.",
+      "La cena.",
+      "Una ensalada.",
+      "Una sopa."
+     ],
+     "proof": "Carmen prepara el desayuno"
+    },
+    {
+     "q": "¿Qué hay para desayunar?",
+     "fr": "Qu’y a-t-il pour le petit-déjeuner ?",
+     "options": [
+      "Pan con tomate, zumo y café.",
+      "Queso y vino.",
+      "Pescado y arroz.",
+      "Solo agua."
+     ],
+     "proof": "Hay pan con tomate"
+    },
+    {
+     "q": "¿Qué mira Léo?",
+     "fr": "Que regarde Léo ?",
+     "options": [
+      "El mapa de Toledo.",
+      "La televisión.",
+      "Un libro.",
+      "El teléfono."
+     ],
+     "proof": "Léo mira el mapa"
+    },
+    {
+     "q": "¿Qué hacen después?",
+     "fr": "Que font-ils ensuite ?",
+     "options": [
+      "Pasean por el centro.",
+      "Duermen.",
+      "Van al médico.",
+      "Trabajan."
+     ],
+     "proof": "pasear por el centro"
+    }
+   ],
+   "review": {
+    "status": "relu-independant",
+    "note": "Relecture indépendante (non native)."
+   }
+  },
+  {
+   "id": "hist.a1.es-lola",
+   "level": "A1",
+   "title": "La casa de Lola",
+   "titleFr": "La maison de Lola",
+   "where": {
+    "fr": "Granada"
+   },
+   "ally": "lola",
+   "tags": [
+    "theme:maison"
+   ],
+   "blocks": [
+    {
+     "title": {
+      "fr": "Una casa con patio"
+     },
+     "text": "Lola vive en Granada, en una [casa] blanca con [patio]. Tiene una [cocina] pequeña y un [salón] grande.",
+     "fr": "Lola vit à Grenade, dans une maison blanche avec un patio. Elle a une petite cuisine et un grand salon."
+    },
+    {
+     "who": "lola",
+     "text": "¡Pasa, Léo! Esta es mi [casa].",
+     "fr": "Entre, Léo ! Voici ma maison.",
+     "mood": "parle"
+    },
+    {
+     "who": "leo",
+     "text": "¡Qué bonita! ¿Dónde está el [baño], por favor?",
+     "fr": "Qu’elle est jolie ! Où sont les toilettes, s’il te plaît ?",
+     "mood": "content"
+    },
+    {
+     "who": "lola",
+     "text": "Al final del [pasillo], a la [derecha].",
+     "fr": "Au bout du couloir, à droite."
+    },
+    {
+     "title": {
+      "fr": "En el patio"
+     },
+     "text": "Después, Lola y Léo se sientan en el patio. Hace [calor]. Lola trae [agua] fría.",
+     "fr": "Ensuite, Lola et Léo s’assoient dans le patio. Il fait chaud. Lola apporte de l’eau fraîche."
+    },
+    {
+     "who": "lola",
+     "text": "En verano vivo en el patio. Tengo una [mesa], dos [sillas] y muchas flores.",
+     "fr": "En été, je vis dans le patio. J’ai une table, deux chaises et beaucoup de fleurs.",
+     "mood": "content"
+    },
+    {
+     "who": "leo",
+     "text": "¡Qué patio tan bonito! Es perfecto.",
+     "fr": "Quel beau patio ! C’est parfait.",
+     "mood": "content"
+    },
+    {
+     "who": "lola",
+     "text": "Aquí estás en [tu casa].",
+     "fr": "Ici, tu es chez toi.",
+     "mood": "content"
+    }
+   ],
+   "words": {
+    "casa": {
+     "fr": "maison",
+     "ref": "voc.es.maison.casa"
+    },
+    "patio": {
+     "fr": "patio, cour"
+    },
+    "cocina": {
+     "fr": "cuisine",
+     "ref": "voc.es.maison.cocina"
+    },
+    "salón": {
+     "fr": "salon",
+     "ref": "voc.es.maison.salon"
+    },
+    "baño": {
+     "fr": "salle de bain, toilettes",
+     "ref": "voc.es.maison.bano"
+    },
+    "pasillo": {
+     "fr": "couloir"
+    },
+    "derecha": {
+     "fr": "droite",
+     "ref": "voc.es.lieux.derecha"
+    },
+    "calor": {
+     "fr": "chaud, chaleur",
+     "ref": "voc.es.meteo.calor"
+    },
+    "agua": {
+     "fr": "eau",
+     "ref": "voc.es.nourriture.agua"
+    },
+    "mesa": {
+     "fr": "table",
+     "ref": "voc.es.maison.mesa"
+    },
+    "sillas": {
+     "fr": "chaises"
+    },
+    "tu casa": {
+     "fr": "chez toi"
+    }
+   },
+   "questions": [
+    {
+     "q": "¿Dónde vive Lola?",
+     "fr": "Où vit Lola ?",
+     "options": [
+      "En Granada.",
+      "En Madrid.",
+      "En Toledo.",
+      "En Sevilla."
+     ],
+     "proof": "Lola vive en Granada"
+    },
+    {
+     "q": "¿Cómo es la casa de Lola?",
+     "fr": "Comment est la maison de Lola ?",
+     "options": [
+      "Blanca y con patio.",
+      "Grande y moderna.",
+      "Roja y sin jardín.",
+      "Pequeña y negra."
+     ],
+     "proof": "casa blanca con patio"
+    },
+    {
+     "q": "¿Dónde está el baño?",
+     "fr": "Où sont les toilettes ?",
+     "options": [
+      "Al final del pasillo.",
+      "En la cocina.",
+      "Al lado del salón.",
+      "En el patio."
+     ],
+     "proof": "Al final del pasillo"
+    },
+    {
+     "q": "¿Qué trae Lola?",
+     "fr": "Qu’apporte Lola ?",
+     "options": [
+      "Agua fría.",
+      "Café caliente.",
+      "Vino.",
+      "Pan."
+     ],
+     "proof": "agua fría"
+    }
+   ],
+   "review": {
+    "status": "relu-independant",
+    "note": "Relecture indépendante (non native)."
+   }
+  },
+  {
+   "id": "hist.a1.es-tiempo",
+   "level": "A1",
+   "title": "Un día de lluvia",
+   "titleFr": "Un jour de pluie",
+   "where": {
+    "fr": "Finisterre"
+   },
+   "ally": "xoan",
+   "tags": [
+    "theme:meteo"
+   ],
+   "blocks": [
+    {
+     "title": {
+      "fr": "En Galicia"
+     },
+     "text": "Es [lunes] en Fisterra. Hace [frío] y [llueve] mucho. Léo mira por la [ventana].",
+     "fr": "On est lundi à Fisterra. Il fait froid et il pleut beaucoup. Léo regarde par la fenêtre."
+    },
+    {
+     "who": "xoan",
+     "text": "¡Buenos días, Léo! ¿Qué [tiempo] hace en Francia?",
+     "fr": "Bonjour, Léo ! Quel temps fait-il en France ?",
+     "mood": "parle"
+    },
+    {
+     "who": "leo",
+     "text": "Hoy hace sol, pero en [invierno] también hace frío.",
+     "fr": "Aujourd’hui, il y a du soleil, mais en hiver aussi il fait froid."
+    },
+    {
+     "who": "xoan",
+     "text": "Aquí, en invierno, [llueve] casi todos los días.",
+     "fr": "Ici, en hiver, il pleut presque tous les jours.",
+     "mood": "pensif"
+    },
+    {
+     "title": {
+      "fr": "Un paraguas para dos"
+     },
+     "text": "Xoan tiene un [paraguas] grande. Léo no tiene paraguas.",
+     "fr": "Xoan a un grand parapluie. Léo n’a pas de parapluie."
+    },
+    {
+     "who": "xoan",
+     "text": "Toma, comparte mi paraguas. ¿Vamos a la [playa]?",
+     "fr": "Tiens, partage mon parapluie. On va à la plage ?",
+     "mood": "content"
+    },
+    {
+     "who": "leo",
+     "text": "¡Vamos! Me gusta la playa con [lluvia].",
+     "fr": "Allons-y ! J’aime la plage sous la pluie.",
+     "mood": "content"
+    }
+   ],
+   "words": {
+    "lunes": {
+     "fr": "lundi",
+     "ref": "voc.es.nombres-temps.lunes"
+    },
+    "frío": {
+     "fr": "froid",
+     "ref": "voc.es.meteo.frio-m"
+    },
+    "llueve": {
+     "fr": "il pleut",
+     "ref": "exp.es.meteo.llueve"
+    },
+    "ventana": {
+     "fr": "fenêtre",
+     "ref": "voc.es.maison.ventana"
+    },
+    "tiempo": {
+     "fr": "temps",
+     "ref": "voc.es.meteo.tiempo"
+    },
+    "invierno": {
+     "fr": "hiver",
+     "ref": "voc.es.meteo.invierno"
+    },
+    "paraguas": {
+     "fr": "parapluie",
+     "ref": "voc.es.meteo.paraguas"
+    },
+    "playa": {
+     "fr": "plage",
+     "ref": "voc.es.meteo.playa"
+    },
+    "lluvia": {
+     "fr": "pluie",
+     "ref": "voc.es.meteo.lluvia"
+    }
+   },
+   "questions": [
+    {
+     "q": "¿Qué día es?",
+     "fr": "Quel jour est-ce ?",
+     "options": [
+      "Lunes.",
+      "Martes.",
+      "Sábado.",
+      "Domingo."
+     ],
+     "proof": "Es lunes en Fisterra"
+    },
+    {
+     "q": "¿Qué tiempo hace en Fisterra?",
+     "fr": "Quel temps fait-il à Fisterra ?",
+     "options": [
+      "Hace frío y llueve.",
+      "Hace calor.",
+      "Hace sol.",
+      "Hay niebla."
+     ],
+     "proof": "Hace frío y llueve mucho"
+    },
+    {
+     "q": "¿Quién tiene un paraguas grande?",
+     "fr": "Qui a un grand parapluie ?",
+     "options": [
+      "Xoan.",
+      "Léo.",
+      "Lola.",
+      "Carmen."
+     ],
+     "proof": "Xoan tiene un paraguas grande"
+    },
+    {
+     "q": "¿Adónde van?",
+     "fr": "Où vont-ils ?",
+     "options": [
+      "A la playa.",
+      "Al museo.",
+      "A la estación.",
+      "A casa."
+     ],
+     "proof": "¿Vamos a la playa?"
+    }
+   ],
+   "review": {
+    "status": "relu-independant",
+    "note": "Relecture indépendante (non native)."
+   }
+  }
+ ]
+}
