@@ -1,0 +1,679 @@
+{
+ "version": "0.1.0",
+ "lang": "es",
+ "title": "Le voyage à travers l’Espagne",
+ "note": "Voyage du monde espagnol (folklore d’Espagne, 8 étapes et 6 alliés tirés des maquettes figées par Léo le 2026-12-23). Répliques en espagnol d’Espagne, tutoiement, niveau A2, relues par un relecteur indépendant (non natif). Les seuils d’XP sont ceux du voyage roumain.",
+ "reviewedAt": "2026-12-25",
+ "formatVersion": 3,
+ "sources": [
+  "fr"
+ ],
+ "stages": [
+  {
+   "id": "madrid",
+   "name": "Madrid",
+   "xp": 0,
+   "tagline": {
+    "fr": "la ville où tout commence",
+    "en": "where it all begins"
+   },
+   "intro": {
+    "fr": "Madrid, ses toits et la calle Arenal. Carmen t’offre un chocolat chaud : par ici commence la recherche de ton frère.",
+    "en": "Madrid, its rooftops and Calle Arenal. Carmen offers you hot chocolate: this is where the search for your brother begins."
+   },
+   "allies": [
+    "carmen"
+   ],
+   "greeting": {
+    "text": "Buenos días, cariño. Pasa, que hace frío.",
+    "fr": "Bonjour, mon chéri. Entre, il fait froid.",
+    "ally": "carmen"
+   },
+   "culture": {
+    "icon": "horloge",
+    "title": {
+     "fr": "L’horloge de la Puerta del Sol",
+     "en": "The Puerta del Sol clock"
+    },
+    "sub": {
+     "fr": "Madrid, les douze coups et les raisins du Nouvel An",
+     "en": "Madrid, the twelve chimes and New Year grapes"
+    }
+   },
+   "boss": {
+    "id": "trasgu",
+    "name": "El Trasgu",
+    "topic": {
+     "fr": "Asturies · gustar et encantar",
+     "en": "Asturias · gustar and encantar"
+    }
+   }
+  },
+  {
+   "id": "toledo",
+   "name": "Toledo",
+   "xp": 1500,
+   "tagline": {
+    "fr": "la ville des épées et des horloges",
+    "en": "the city of swords and clocks"
+   },
+   "intro": {
+    "fr": "Tolède, ses ruelles étroites et ses ateliers. Paco te montre une lame damasquinée : ton frère est passé par ici.",
+    "en": "Toledo, its narrow lanes and workshops. Paco shows you a damascened blade: your brother came through here."
+   },
+   "allies": [
+    "paco"
+   ],
+   "greeting": {
+    "text": "Buenas, viajero. Aquí trabajamos el acero desde hace siglos.",
+    "fr": "Bonjour, voyageur. Ici, on travaille l’acier depuis des siècles.",
+    "ally": "paco"
+   },
+   "culture": {
+    "icon": "pont",
+    "title": {
+     "fr": "Le pont d’Alcántara",
+     "en": "The Alcántara bridge"
+    },
+    "sub": {
+     "fr": "Tolède, le Tage et les ponts de pierre",
+     "en": "Toledo, the Tagus and the stone bridges"
+    }
+   },
+   "boss": {
+    "id": "encantada",
+    "name": "La Encantada",
+    "topic": {
+     "fr": "Murcie · verbes pronominaux",
+     "en": "Murcia · reflexive verbs"
+    }
+   }
+  },
+  {
+   "id": "granada",
+   "name": "Granada",
+   "xp": 4000,
+   "tagline": {
+    "fr": "la ville aux guitares et aux grenades",
+    "en": "the city of guitars and pomegranates"
+   },
+   "intro": {
+    "fr": "Grenade, l’Alhambra et l’Albaicín. Lola accorde une guitare : elle a vu un grand oiseau à l’écharpe rouge.",
+    "en": "Granada, the Alhambra and the Albaicín. Lola is tuning a guitar: she saw a big bird in a red scarf."
+   },
+   "allies": [
+    "lola"
+   ],
+   "greeting": {
+    "text": "¡Hola! Soy Lola. Hago guitarras en el Albaicín.",
+    "fr": "Salut ! Je suis Lola. Je fabrique des guitares dans l’Albaicín.",
+    "ally": "lola"
+   },
+   "culture": {
+    "icon": "arc",
+    "title": {
+     "fr": "Les arcs de l’Alhambra",
+     "en": "The Alhambra arches"
+    },
+    "sub": {
+     "fr": "l’Alhambra, ses arcs et ses fontaines",
+     "en": "the Alhambra, its arches and fountains"
+    }
+   },
+   "boss": {
+    "id": "cuelebre",
+    "name": "El Cuélebre",
+    "topic": {
+     "fr": "Asturies · possessifs",
+     "en": "Asturias · possessives"
+    }
+   }
+  },
+  {
+   "id": "ripoll",
+   "name": "Ripoll",
+   "xp": 8000,
+   "tagline": {
+    "fr": "le monastère et le comte maudit",
+    "en": "the monastery and the cursed count"
+   },
+   "intro": {
+    "fr": "Ripoll et les ruines de Mataplana. Jordi te guide dans le monastère : ici, un comte galope encore dans les flammes.",
+    "en": "Ripoll and the ruins of Mataplana. Jordi guides you through the monastery: here, a count still gallops in the flames."
+   },
+   "allies": [
+    "jordi"
+   ],
+   "greeting": {
+    "text": "Hola, soy Jordi. Hago visitas guiadas por el monasterio.",
+    "fr": "Salut, je suis Jordi. Je fais des visites guidées du monastère.",
+    "ally": "jordi"
+   },
+   "culture": {
+    "icon": "mur",
+    "title": {
+     "fr": "Le porche roman",
+     "en": "The Romanesque portal"
+    },
+    "sub": {
+     "fr": "le monastère de Santa María et ses sculptures",
+     "en": "Santa María monastery and its carvings"
+    }
+   },
+   "boss": {
+    "id": "nassos",
+    "name": "L’Home dels Nassos",
+    "topic": {
+     "fr": "Barcelone · nombres, dates et heure",
+     "en": "Barcelona · numbers, dates and time"
+    }
+   }
+  },
+  {
+   "id": "zaragoza",
+   "name": "Zaragoza",
+   "xp": 13000,
+   "tagline": {
+    "fr": "la fête et les grosses têtes",
+    "en": "the festival and the big heads"
+   },
+   "intro": {
+    "fr": "Saragosse, ses fêtes et ses grosses têtes. Jordi est descendu avec toi : le Berrugón défile avec sa canne à rubans.",
+    "en": "Zaragoza, its festivals and big heads. Jordi came down with you: the Berrugón parades with his ribboned cane."
+   },
+   "allies": [],
+   "greeting": {
+    "text": "Zaragoza es más grande que Ripoll, ¿verdad?",
+    "fr": "Saragosse est plus grande que Ripoll, n’est-ce pas ?",
+    "ally": "jordi"
+   },
+   "culture": {
+    "icon": "pont",
+    "title": {
+     "fr": "Le pont de Pierre",
+     "en": "The Stone Bridge"
+    },
+    "sub": {
+     "fr": "l’Èbre, la basilique du Pilar et la fête",
+     "en": "the Ebro, the Pilar basilica and the festival"
+    }
+   },
+   "boss": {
+    "id": "serrana",
+    "name": "La Serrana de la Vera",
+    "topic": {
+     "fr": "Estrémadure · por et para",
+     "en": "Extremadura · por and para"
+    }
+   }
+  },
+  {
+   "id": "anboto",
+   "name": "Anboto",
+   "xp": 19000,
+   "tagline": {
+    "fr": "la montagne de Mari",
+    "en": "Mari’s mountain"
+   },
+   "intro": {
+    "fr": "Le mont Anboto, au pays basque. Nerea fait du fromage de brebis ; la nuit, on dit que Mari y traverse le ciel.",
+    "en": "Mount Anboto, in the Basque Country. Nerea makes sheep’s cheese; they say Mari crosses the sky here at night."
+   },
+   "allies": [
+    "nerea"
+   ],
+   "greeting": {
+    "text": "Hola, soy Nerea. Hago queso de oveja.",
+    "fr": "Salut, je suis Nerea. Je fais du fromage de brebis.",
+    "ally": "nerea"
+   },
+   "culture": {
+    "icon": "bois",
+    "title": {
+     "fr": "La forêt du mont",
+     "en": "The mountain forest"
+    },
+    "sub": {
+     "fr": "Anboto, les orages et les légendes basques",
+     "en": "Anboto, storms and Basque legends"
+    }
+   },
+   "boss": {
+    "id": "gamusino",
+    "name": "El Gamusino",
+    "topic": {
+     "fr": "Partout · négation et indéfinis",
+     "en": "Everywhere · negation and indefinites"
+    }
+   }
+  },
+  {
+   "id": "cantabria",
+   "name": "Cantabria",
+   "xp": 26000,
+   "tagline": {
+    "fr": "le vallon de l’Ojáncanu",
+    "en": "the Ojáncanu’s valley"
+   },
+   "intro": {
+    "fr": "Cabuérniga, en Cantabrie. Nerea t’a suivi avec ses vaches : la cloche sonne, l’Ojáncanu n’est pas loin.",
+    "en": "Cabuérniga, in Cantabria. Nerea followed you with her cows: the bell rings, the Ojáncanu is near."
+   },
+   "allies": [],
+   "greeting": {
+    "text": "Escucha la campana de las vacas. Aquí no te pierdes.",
+    "fr": "Écoute la cloche des vaches. Ici, tu ne te perds pas.",
+    "ally": "nerea"
+   },
+   "culture": {
+    "icon": "mur",
+    "title": {
+     "fr": "Le muret de pierre",
+     "en": "The stone wall"
+    },
+    "sub": {
+     "fr": "les cabanes pasiegas et les prés de montagne",
+     "en": "pasiegas huts and mountain meadows"
+    }
+   },
+   "boss": {
+    "id": "garoe",
+    "name": "El Garoé",
+    "topic": {
+     "fr": "El Hierro · estar et le gérondif",
+     "en": "El Hierro · estar and the gerund"
+    }
+   }
+  },
+  {
+   "id": "finisterre",
+   "name": "Finisterre",
+   "xp": 34000,
+   "tagline": {
+    "fr": "le bout du monde",
+    "en": "the end of the world"
+   },
+   "intro": {
+    "fr": "Finisterre, face à l’océan. Xoán, vieux marin, regarde l’horizon ; ici, la nuit, la procession des âmes passe.",
+    "en": "Finisterre, facing the ocean. Xoán, an old sailor, watches the horizon; here, at night, the procession of souls passes."
+   },
+   "allies": [
+    "xoan"
+   ],
+   "greeting": {
+    "text": "Hola, viajero. Llevo cuarenta años pescando aquí.",
+    "fr": "Salut, voyageur. Je pêche ici depuis quarante ans.",
+    "ally": "xoan"
+   },
+   "culture": {
+    "icon": "phare",
+    "title": {
+     "fr": "Le phare",
+     "en": "The lighthouse"
+    },
+    "sub": {
+     "fr": "le bout de la terre, les marées et la coquille",
+     "en": "land’s end, tides and the shell"
+    }
+   },
+   "boss": {
+    "id": "meiga",
+    "name": "A Meiga",
+    "topic": {
+     "fr": "Galice · haber, passé composé et plus-que-parfait",
+     "en": "Galicia · haber, perfect and pluperfect"
+    }
+   }
+  }
+ ],
+ "allies": [
+  {
+   "id": "carmen",
+   "name": "Carmen",
+   "age": {
+    "fr": "58 ans",
+    "en": "58 years old"
+   },
+   "place": {
+    "fr": "la churrería de la calle Arenal, Madrid",
+    "en": "the churrería on Calle Arenal, Madrid"
+   },
+   "bio": {
+    "fr": "Elle fait les churros du quartier depuis trente ans et offre un chocolat chaud à qui a froid. Chaleureuse et bavarde.",
+    "en": "She has made the neighborhood churros for thirty years and offers hot chocolate to anyone who is cold. Warm and chatty."
+   },
+   "register": {
+    "fr": "Oral familier, « cariño » comme petit nom",
+    "en": "Informal speech, “cariño” as a pet name"
+   },
+   "grammar": {
+    "fr": "Présent, estar",
+    "en": "Present tense, estar"
+   },
+   "themes": {
+    "fr": "Churros, chocolat, quartier, accueil",
+    "en": "Churros, chocolate, neighborhood, welcome"
+   },
+   "voice": {
+    "pitch": 1.1,
+    "rate": 0.88,
+    "gender": "f"
+   },
+   "lines": [
+    {
+     "text": "Buenos días, cariño. Pasa, que hace frío.",
+     "fr": "Bonjour, mon chéri. Entre, il fait froid."
+    },
+    {
+     "text": "¿Quieres unos churros con chocolate? Están recién hechos.",
+     "fr": "Tu veux des churros au chocolat ? Ils viennent d’être faits."
+    },
+    {
+     "text": "Aquí en Madrid todo el mundo madruga por los churros.",
+     "fr": "Ici, à Madrid, tout le monde se lève tôt pour les churros."
+    },
+    {
+     "text": "Repítelo despacio, que te escucho.",
+     "fr": "Répète-le doucement, je t’écoute."
+    },
+    {
+     "text": "¿Tu hermano? Un pájaro grande como tú… Estuvo aquí esta mañana.",
+     "fr": "Ton frère ? Un grand oiseau comme toi… Il est passé ce matin."
+    }
+   ],
+   "review": {
+    "status": "doute"
+   }
+  },
+  {
+   "id": "paco",
+   "name": "Paco",
+   "age": {
+    "fr": "45 ans",
+    "en": "45 years old"
+   },
+   "place": {
+    "fr": "l’atelier de damasquinage, Tolède",
+    "en": "the damascening workshop, Toledo"
+   },
+   "bio": {
+    "fr": "Il incruste l’or dans l’acier comme son grand-père et ne se presse jamais. Calme et fier de son métier.",
+    "en": "He inlays gold into steel like his grandfather and never hurries. Calm and proud of his craft."
+   },
+   "register": {
+    "fr": "Oral posé, phrases courtes",
+    "en": "Calm speech, short sentences"
+   },
+   "grammar": {
+    "fr": "Présent, il y a (hay), nombres",
+    "en": "Present tense, hay, numbers"
+   },
+   "themes": {
+    "fr": "Atelier, métal, ruelles, patience",
+    "en": "Workshop, metal, lanes, patience"
+   },
+   "voice": {
+    "pitch": 0.85,
+    "rate": 0.85,
+    "gender": "m"
+   },
+   "lines": [
+    {
+     "text": "Buenas, viajero. Aquí trabajamos el acero desde hace siglos.",
+     "fr": "Bonjour, voyageur. Ici, on travaille l’acier depuis des siècles."
+    },
+    {
+     "text": "Esta pieza es de oro y acero. Tarda dos semanas.",
+     "fr": "Cette pièce est en or et en acier. Elle prend deux semaines."
+    },
+    {
+     "text": "Toledo es un laberinto. Hay mil calles estrechas.",
+     "fr": "Tolède est un labyrinthe. Il y a mille rues étroites."
+    },
+    {
+     "text": "No tengas prisa. El buen trabajo necesita tiempo.",
+     "fr": "Ne te presse pas. Le bon travail demande du temps."
+    },
+    {
+     "text": "¿Un pájaro grande? Sí, pasó hacia el sur.",
+     "fr": "Un grand oiseau ? Oui, il est passé vers le sud."
+    }
+   ],
+   "review": {
+    "status": "doute"
+   }
+  },
+  {
+   "id": "lola",
+   "name": "Lola",
+   "age": {
+    "fr": "24 ans",
+    "en": "24 years old"
+   },
+   "place": {
+    "fr": "l’atelier de guitares, l’Albaicín, Grenade",
+    "en": "the guitar workshop, the Albaicín, Granada"
+   },
+   "bio": {
+    "fr": "Elle fabrique des guitares dans le quartier de l’Albaicín et joue toute la nuit. Vive et rieuse.",
+    "en": "She makes guitars in the Albaicín quarter and plays all night. Lively and cheerful."
+   },
+   "register": {
+    "fr": "Oral jeune et vif",
+    "en": "Young, lively speech"
+   },
+   "grammar": {
+    "fr": "gustar et encantar, goûts",
+    "en": "gustar and encantar, tastes"
+   },
+   "themes": {
+    "fr": "Guitare, flamenco, musique, nuit",
+    "en": "Guitar, flamenco, music, night"
+   },
+   "voice": {
+    "pitch": 1.15,
+    "rate": 1.05,
+    "gender": "f"
+   },
+   "lines": [
+    {
+     "text": "¡Hola! Soy Lola. Hago guitarras en el Albaicín.",
+     "fr": "Salut ! Je suis Lola. Je fabrique des guitares dans l’Albaicín."
+    },
+    {
+     "text": "¿Te gusta la música? A mí me encanta el flamenco.",
+     "fr": "Tu aimes la musique ? Moi, j’adore le flamenco."
+    },
+    {
+     "text": "Esta guitarra suena mejor por la noche.",
+     "fr": "Cette guitare sonne mieux la nuit."
+    },
+    {
+     "text": "¿Cómo se dice « guitar » en tu idioma?",
+     "fr": "Comment dit-on « guitar » dans ta langue ?"
+    },
+    {
+     "text": "He visto un pájaro con una bufanda roja. Iba hacia el norte.",
+     "fr": "J’ai vu un oiseau avec une écharpe rouge. Il allait vers le nord."
+    }
+   ],
+   "review": {
+    "status": "doute"
+   }
+  },
+  {
+   "id": "jordi",
+   "name": "Jordi",
+   "age": {
+    "fr": "36 ans",
+    "en": "36 years old"
+   },
+   "place": {
+    "fr": "le monastère de Ripoll, Catalogne",
+    "en": "Ripoll monastery, Catalonia"
+   },
+   "bio": {
+    "fr": "Guide du monastère, il connaît chaque pierre et chaque légende, surtout celle du comte Arnau. Curieux et patient.",
+    "en": "Monastery guide, he knows every stone and every legend, especially the Count Arnau one. Curious and patient."
+   },
+   "register": {
+    "fr": "Oral clair, bon pour comparer",
+    "en": "Clear speech, good for comparing"
+   },
+   "grammar": {
+    "fr": "Comparatifs, présent",
+    "en": "Comparatives, present tense"
+   },
+   "themes": {
+    "fr": "Monastère, légendes, histoire, visites",
+    "en": "Monastery, legends, history, tours"
+   },
+   "voice": {
+    "pitch": 1,
+    "rate": 0.95,
+    "gender": "m"
+   },
+   "lines": [
+    {
+     "text": "Hola, soy Jordi. Hago visitas guiadas por el monasterio.",
+     "fr": "Salut, je suis Jordi. Je fais des visites guidées du monastère."
+    },
+    {
+     "text": "Este monasterio es más antiguo que mi pueblo.",
+     "fr": "Ce monastère est plus ancien que mon village."
+    },
+    {
+     "text": "Zaragoza es más grande que Ripoll, pero Ripoll es más tranquila.",
+     "fr": "Saragosse est plus grande que Ripoll, mais Ripoll est plus calme."
+    },
+    {
+     "text": "Cuéntame, ¿de dónde vienes?",
+     "fr": "Raconte-moi, d’où viens-tu ?"
+    },
+    {
+     "text": "Un pájaro grande preguntó por el camino de Zaragoza.",
+     "fr": "Un grand oiseau a demandé le chemin de Saragosse."
+    }
+   ],
+   "review": {
+    "status": "doute"
+   }
+  },
+  {
+   "id": "nerea",
+   "name": "Nerea",
+   "age": {
+    "fr": "31 ans",
+    "en": "31 years old"
+   },
+   "place": {
+    "fr": "la bergerie du mont Anboto, Pays basque",
+    "en": "the sheepfold on Mount Anboto, Basque Country"
+   },
+   "bio": {
+    "fr": "Elle fait un fromage de brebis réputé et garde ses moutons sous les orages. Directe et sûre d’elle.",
+    "en": "She makes a renowned sheep’s cheese and keeps her flock through storms. Direct and self-assured."
+   },
+   "register": {
+    "fr": "Oral direct",
+    "en": "Direct speech"
+   },
+   "grammar": {
+    "fr": "Futur, impératif",
+    "en": "Future, imperative"
+   },
+   "themes": {
+    "fr": "Fromage, montagne, orages, bergerie",
+    "en": "Cheese, mountain, storms, sheepfold"
+   },
+   "voice": {
+    "pitch": 1.05,
+    "rate": 0.95,
+    "gender": "f"
+   },
+   "lines": [
+    {
+     "text": "Hola, soy Nerea. Hago queso de oveja.",
+     "fr": "Salut, je suis Nerea. Je fais du fromage de brebis."
+    },
+    {
+     "text": "Esta montaña tiene muchas leyendas. No las olvides.",
+     "fr": "Cette montagne a beaucoup de légendes. Ne les oublie pas."
+    },
+    {
+     "text": "Si hay tormenta, no salgas. Mari se enfada.",
+     "fr": "S’il y a de l’orage, ne sors pas. Mari se fâche."
+    },
+    {
+     "text": "¿Quieres probar el queso? Mañana tendré más.",
+     "fr": "Tu veux goûter le fromage ? Demain, j’en aurai plus."
+    },
+    {
+     "text": "Tu hermano pasó por aquí. Hablaba muy bien español.",
+     "fr": "Ton frère est passé par ici. Il parlait très bien espagnol."
+    }
+   ],
+   "review": {
+    "status": "doute"
+   }
+  },
+  {
+   "id": "xoan",
+   "name": "Xoán",
+   "age": {
+    "fr": "68 ans",
+    "en": "68 years old"
+   },
+   "place": {
+    "fr": "le port de Finisterre, Galice",
+    "en": "Finisterre harbor, Galicia"
+   },
+   "bio": {
+    "fr": "Vieux marin, il pêche depuis quarante ans et connaît chaque légende de la côte de la mort. Lent et sage.",
+    "en": "Old sailor, he has fished for forty years and knows every legend of the Coast of Death. Slow and wise."
+   },
+   "register": {
+    "fr": "Oral lent, tournures anciennes",
+    "en": "Slow speech, old-fashioned phrases"
+   },
+   "grammar": {
+    "fr": "Présent, llevar et gérondif",
+    "en": "Present tense, llevar and the gerund"
+   },
+   "themes": {
+    "fr": "Mer, pêche, phare, marées",
+    "en": "Sea, fishing, lighthouse, tides"
+   },
+   "voice": {
+    "pitch": 0.8,
+    "rate": 0.8,
+    "gender": "m"
+   },
+   "lines": [
+    {
+     "text": "Hola, viajero. Llevo cuarenta años pescando aquí.",
+     "fr": "Salut, voyageur. Je pêche ici depuis quarante ans."
+    },
+    {
+     "text": "El mar está tranquilo hoy. Es buena señal.",
+     "fr": "La mer est calme aujourd’hui. C’est bon signe."
+    },
+    {
+     "text": "En Finisterre se acaba el camino y empieza el mar.",
+     "fr": "À Finisterre, le chemin s’arrête et la mer commence."
+    },
+    {
+     "text": "Cuéntame tu historia. Tengo tiempo.",
+     "fr": "Raconte-moi ton histoire. J’ai le temps."
+    },
+    {
+     "text": "Tu hermano te espera. Lo he visto en el faro.",
+     "fr": "Ton frère t’attend. Je l’ai vu au phare."
+    }
+   ],
+   "review": {
+    "status": "doute"
+   }
+  }
+ ]
+}
