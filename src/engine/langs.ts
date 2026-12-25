@@ -123,11 +123,14 @@ export function allTexts(text: Localized | string | undefined | null): string[] 
 }
 
 /**
- * Monnaie du jeu selon la langue apprise (un monde par langue) : « lei » pour le roumain, « crowns » pour l'anglais.
+ * Monnaie du jeu selon la langue apprise (un monde par langue) : « lei » pour le roumain, « crowns » pour l'anglais, « doblones » pour l'espagnol.
  * Le mot s'écrit dans la langue de l'interface (en français, « couronnes »). Le jeu du Marché et les leçons de roumain
  * parlent de vrais lei : leurs textes ne changent jamais (voir CURRENCY_FIXED_PREFIXES).
  */
-const CURRENCY: Partial<Record<LangCode, Partial<Record<LangCode, string>>>> = { en: { en: 'crowns', fr: 'couronnes' } }
+const CURRENCY: Partial<Record<LangCode, Partial<Record<LangCode, string>>>> = {
+  en: { en: 'crowns', fr: 'couronnes' },
+  es: { en: 'doubloons', fr: 'doblones', es: 'doblones' },
+}
 
 /** Guillemets d'une citation écrite dans la langue `lang` : „ ” en roumain et allemand, « » en français, espagnol, italien et russe, “ ” en anglais. */
 export function quoted(text: string, lang: LangCode = currentTargetLang): string {

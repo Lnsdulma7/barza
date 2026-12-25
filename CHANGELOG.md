@@ -1,8 +1,12 @@
 # Changelog
 
-## 0.214.0 — 2026-12-25
+## 0.215.0 — 2026-12-25
 
 Écrans anglais corrigés après la passe du designer : guillemets de citation selon la langue (“ ” en anglais, plus de „), « Stage London » devient « London », « hits » au lieu de « lives » pour le boss, « Coming soon », « 5 min » aéré. La fiche d'un boss garde le bouton visible au-dessus de la barre d'onglets, le nom du boss fait le titre et son sujet le sous-titre, deux lignes de règles en moins. Un thème de grammaire liste tous les boss dont une leçon lui appartient (Grendel apparaît aussi dans « If and conditions »), le faux boss « bientôt » disparaît, et chaque boss est une vraie carte. Reste : le contenu (leçons, consignes, réponses du test) n'a pas de version anglaise.
+
+## 0.214.0 — 2026-12-24
+
+Espagnol, socle (pas encore proposé dans les Réglages : aucun pack ni monde espagnol n'est branché). La monnaie du monde espagnol sera les doblones (choix de Léo). Barza a ses phrases en espagnol d'Espagne (salut, bulles, saisons), et les contrôles de contenu ont leurs lexiques espagnols.
 
 ## 0.213.1 — 2026-12-24
 
