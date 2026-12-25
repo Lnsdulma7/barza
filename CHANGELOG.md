@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.238.0 — 2026-12-25
+
+Espagnol : trois packs A1, Maison (leçon « hay »), Verbes de base (leçon « poder ») et Lieux et directions (leçon « estar »), environ 150 mots et expressions d'Espagne et 18 exercices. Pas encore proposé dans les Réglages.
+
+- Relecture indépendante (non native) : 19 corrections appliquées ; aller-retour de traduction : 0 écart
+
 ## 0.237.0 — 2026-12-25
 
 Espagnol : pack A1 Nombres, jours et heure (66 mots et expressions d'Espagne, leçon « l'heure : es la una, son las dos », 6 exercices). Pas encore proposé dans les Réglages.
