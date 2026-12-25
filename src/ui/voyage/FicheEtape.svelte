@@ -13,7 +13,7 @@
   import { allySprite, bossSprite, speakAlly } from './assets'
   import { fmt } from './store'
 
-  let { city, node, model, xp, current, onclose }: { city: PathCity; node: PathNode; model: PathModel; xp: number; current: boolean; onclose: () => void } = $props()
+  let { city, node, model, xp, current, finVue, onclose }: { city: PathCity; node: PathNode; model: PathModel; xp: number; current: boolean; /** Le film des retrouvailles a été vu : on peut le revoir. */ finVue: boolean; onclose: () => void } = $props()
   let who = $derived(ALLIES.get(city.stage.greeting.ally))
   let next = $derived(model.cities[city.index + 1])
   let closeBtn = $state<HTMLButtonElement>()
@@ -74,6 +74,8 @@
       {#if node.kind === 'arrivee' && who}
         <button class="btn secondary" onclick={() => speakAlly(who.id, city.stage.greeting.ro)}><SonIcone size={16} /> {t('voyage.ecouter')}</button>
         <a class="btn secondary" href="#/{node.route}">{t('voyage.etape')}</a>
+      {:else if node.kind === 'finale' && node.state === 'open' && finVue}
+        <a class="btn braise" href="#/accueil/film/{city.stage.id}/fin">{t('filmsVille.revoirFin')}</a>
       {:else if node.state === 'open' && node.route}
         <a class="btn braise" href="#/{node.route}" data-fx={node.kind === 'coffre' ? 'recompense' : undefined}>{node.kind === 'coffre' ? t('voyage.ouvrirCoffre') : node.kind === 'super' ? t('voyage.defier') : t('voyage.combattre')}</a>
       {:else if node.state === 'done' && node.route && node.bossId}

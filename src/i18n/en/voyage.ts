@@ -105,3 +105,20 @@ export const stageStrip = {
   boutVoyageMin: 'end of the journey',
   titreVille: 'Stage {n} · {ville}',
 }
+
+// City films, home tile label and replay.
+export const filmsVille = {
+  aria: 'The story: {ville}',
+  etape: 'Stage {n}',
+  retrouvailles: 'Reunited',
+  passer: 'Skip',
+  sac: 'Travel bag unlocked',
+  rejoint: '{nom} joins your notebook',
+  nouvelleVille: 'New town',
+  nouvelleHistoire: 'New story',
+  voirHistoire: 'Watch the story',
+  tuileAria: '{annonce}, {ville}: watch the story',
+  histoire: 'The story',
+  revoir: 'Watch the story again',
+  revoirFin: 'Watch the reunion again',
+}

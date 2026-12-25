@@ -34,6 +34,29 @@ registerRoute(
   },
 )
 
+// Films de « Ta route » (2 à 6 Mo chacun, hors précache) : gardés dès leur premier chargement, pour les voir et les revoir sans réseau.
+registerRoute(
+  ({ url }) => /\/film-\d-[\w-]+\.bin$/.test(url.pathname),
+  async ({ request }) => {
+    const cache = await caches.open('films-ta-route')
+    const garde = await cache.match(request)
+    if (garde) return garde
+    const reponse = await fetch(request)
+    if (reponse.ok) {
+      const copie = reponse.clone()
+      try {
+        await cache.put(request, copie)
+        // Une seule version par film : le nom du fichier change quand ses images changent.
+        const film = (url: string) => /\/film-(\d)-/.exec(url)?.[1]
+        for (const autre of await cache.keys()) if (autre.url !== request.url && film(autre.url) === film(request.url)) await cache.delete(autre)
+      } catch {
+        // Stockage plein : le film passe quand même, il sera rechargé la prochaine fois.
+      }
+    }
+    return reponse
+  },
+)
+
 self.addEventListener('message', (event) => {
   if (event.data?.type === 'SKIP_WAITING') self.skipWaiting()
 })

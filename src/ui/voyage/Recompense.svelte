@@ -7,6 +7,7 @@
   import Cigogne from '../Cigogne.svelte'
   import Confetti from './Confetti.svelte'
   import { acknowledgeReward, ALLIES, STAGES, type JourneyContext, type Reward } from '../../db/journey-data'
+  import { syncChests } from '../../db/objets-data'
   import { palierLabel } from '../../engine/rank'
   import { feedback } from '../sfx'
   import { go } from '../router.svelte'
@@ -27,6 +28,7 @@
     if (busy) return
     busy = true
     await acknowledgeReward(reward)
+    await syncChests()
     if (thenStage) go('accueil', `etape/${thenStage}`)
   }
 

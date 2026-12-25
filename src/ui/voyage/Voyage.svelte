@@ -14,6 +14,7 @@
   import { readInventory } from '../../db/objets-data'
   import { GRAM_BOSS_BY_ID } from '../../engine/boss'
   import { CONJ_BOSS_TEMPS_BY_ID } from '../../engine/conj-boss'
+  import { RETROUVAILLES } from '../../engine/films-ville'
   import { buildPath, xpMissing, type PathNode } from '../../engine/route-chemin'
   import { isleSteps, newlyOpened } from '../../engine/route-iles'
   import Cigogne from '../Cigogne.svelte'
@@ -107,6 +108,7 @@
           <section id="v-{k}" class="here">
             <div class="head">
               <div><small>{sub}</small><b>{c.stage.name}</b></div>
+              {#if $j.filmsVus.some((f) => f.numero === k + 1)}<a class="btn secondary pill" href="#/accueil/film/{c.stage.id}" aria-label={t('filmsVille.revoir')}>{t('filmsVille.histoire')}</a>{/if}
               {#if k !== model.openIndex}<button class="btn secondary pill" onclick={() => { const k0 = unfolded; unfolded = null; tick().then(() => k0 !== null && toCity(k0)) }}>{t('voyage.fermer')}</button>{/if}
             </div>
             <Ile city={c} steps={k === model.openIndex ? hereSteps : isleSteps(c, undefined, false)} opening={opening && k === model.openIndex} onstep={(node) => (sheet = { city: k, node })} />
@@ -160,7 +162,7 @@
 
     {#if sheet}
       {@const c = model.cities[sheet.city]}
-      <FicheEtape city={c} node={sheet.node} {model} {xp} current={sheet.node.key === barNode?.key} onclose={() => (sheet = null)} />
+      <FicheEtape city={c} node={sheet.node} {model} {xp} current={sheet.node.key === barNode?.key} finVue={$j.filmsVus.some((f) => f.numero === RETROUVAILLES)} onclose={() => (sheet = null)} />
     {/if}
   {/if}
 </section>
@@ -181,7 +183,8 @@
   .head div { display: flex; flex-direction: column; min-width: 0; }
   small { font-size: 13px; font-weight: 600; color: var(--text-2); line-height: 1.35; }
   .head b { font-family: var(--font-title); font-size: 30px; line-height: 1.1; font-weight: 800; }
-  .pill { min-height: 44px; padding: 0 16px; font-size: 14px; flex: none; }
+  .head div { flex: 1; }
+  .pill { min-height: 44px; padding: 0 16px; font-size: 14px; flex: none; text-decoration: none; }
   .row { display: flex; align-items: center; gap: 2px; min-height: 176px; padding: 0 6px; }
   .row.right { flex-direction: row-reverse; }
   .pic { flex: none; width: min(242px, 60%); aspect-ratio: 242 / 168; border: 0; background: none; padding: 0; }
