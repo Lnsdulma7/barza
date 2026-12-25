@@ -2,6 +2,7 @@
 import { db, DEFAULT_SETTINGS } from '../db/db'
 import { afterSfx } from './sfx'
 import { chrono } from '../engine/chrono'
+import { firstOfAccent } from '../engine/voix'
 import { getTargetLang, type LangCode } from '../engine/langs'
 
 /** Code de langue demandé à la synthèse vocale pour chaque langue apprise. */
@@ -67,7 +68,7 @@ export async function speakTarget(text: string, opts: { slower?: boolean; pitch?
   const gendered = opts.gender ? voiceForGender(voices, opts.gender, lang) : undefined
   const pitch = opts.gender ? allyPitch(opts.pitch ?? 1, opts.gender, !!gendered) : opts.pitch
   if (pitch) u.pitch = pitch
-  const voice = gendered ?? voices.find((v) => v.voiceURI === s.voices?.[lang]) ?? voices.find((v) => isLang(v, lang))
+  const voice = gendered ?? voices.find((v) => v.voiceURI === s.voices?.[lang]) ?? firstOfAccent(voices.filter((v) => isLang(v, lang)), s.accents?.[lang], lang) ?? voices.find((v) => isLang(v, lang))
   if (voice) u.voice = voice
   // Le temps d'écoute ne compte pas dans le rythme de la note de fin d'exercice.
   u.onstart = () => { chrono.pause(); speechHooks.start() }

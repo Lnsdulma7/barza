@@ -1,12 +1,20 @@
 # Changelog
 
-## 0.217.0 — 2026-12-25
+## 0.219.0 — 2026-12-25
 
 Les films de « Ta route » : un court film par ville, avec les sons de l'appli, où Barza suit la trace de Cocor, et un neuvième pour les retrouvailles. Le premier passe à la toute première visite de « Ta route », les autres quand on y revient après l'ouverture d'une ville (XP et super boss), un seul par visite et toujours dans l'ordre. Sur l'accueil, la tuile du voyage l'annonce avec l'étiquette « Nouvelle ville » (ou « Nouvelle histoire »), qui rebondit doucement trois fois. Le film remplace la page « Nouvelle étape », qui ne s'ouvre plus toute seule : le coffre, le sac et l'allié arrivent à la fin du film. Hors connexion, si les images ne sont pas encore là, l'ancienne page prend le relais et le film attend la prochaine visite.
 
 - Mêmes images pour toutes les langues : seuls les bulles et les noms changent (roumain et anglais prêts)
-- « Revoir l'histoire » sur la page de chaque étape ; « Passer » pendant le film ; animations réduites : dernière image seulement
+- « L'histoire » sur l'île de chaque ville et sur la page de chaque étape, pour revoir son film ; « Passer » pendant le film ; animations réduites : dernière image seulement
 - Images hors du précache (2 à 6 Mo par film), préparées d'avance quand un film attend, puis gardées pour les revoir sans réseau
+
+## 0.218.0 — 2026-12-25
+
+Réglages > Voix : pour l’anglais, l’espagnol, le français, l’allemand, l’italien et le roumain, on choisit d’abord l’accent (États-Unis, Royaume-Uni, Moldavie…, selon les voix du téléphone), puis la voix, avec des noms lisibles (« Voix 2 · féminine »). « Automatique » prend la première voix de l'accent choisi.
+
+## 0.217.0 — 2026-12-25
+
+« Ta route » refaite en « îles » : la ville en cours est une grande île de couleur où Barza t'attend avec ses étapes (coffre, boss, super boss) posées sur des socles et ses empreintes qui guident. Les villes finies sont de petites îles à rouvrir au toucher, la suivante est une île blanche « Ensuite », les autres restent en papier blanc avec leurs conditions. Une ville qui s'ouvre prend sa couleur depuis Barza (sobre si les animations sont réduites). Huit taches en haut pour changer de ville, barre du bas avec l'étape en cours, fiche d'étape au toucher. Le bouton « L'histoire » (films) et les fiches culture « bientôt » ne sont pas encore affichés.
 
 ## 0.216.0 — 2026-12-25
 

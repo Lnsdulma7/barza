@@ -12,7 +12,7 @@
   let fin = $derived(chemin.endsWith('/fin'))
   let film = $derived($j?.filmsVus.find((f) => f.etape === etape && (f.numero === RETROUVAILLES) === fin))
   let ville = $derived(STAGES.find((s) => s.id === etape)?.name ?? '')
-  const retour = () => go('accueil', STAGES.some((s) => s.id === etape) ? `etape/${etape}` : 'voyage')
+  const retour = () => go('accueil', 'voyage')
   $effect(() => { if ($j && !film) retour() })
 </script>
 

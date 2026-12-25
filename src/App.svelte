@@ -108,7 +108,9 @@
   // « Ta route » : le film qui attend passe à l'ouverture de la page, un seul par visite.
   let surTaRoute = $derived(route.tab === 'accueil' && route.sub === 'voyage')
   let filmMontre = $state(false)
-  $effect(() => { if (!surTaRoute) filmMontre = false })
+  // « Revoir l'histoire » ouvert depuis la page : au retour, c'est toujours la même visite.
+  let quitteLaRoute = $derived(!surTaRoute && !(route.tab === 'accueil' && route.sub.startsWith('film/')))
+  $effect(() => { if (quitteLaRoute) filmMontre = false })
   let filmEnCours = $derived(surTaRoute && !filmMontre && !!$journey && (!!$journey.film || !!$journey.pendingEtape))
   let reward = $derived(!inSession && !filmEnCours && $journey?.pending ? $journey.pending : undefined)
 
@@ -171,7 +173,8 @@
 <main class:focus={inSession}>
   {#if route.tab === 'accueil'}
     {#if route.sub === 'voyage'}
-      <Voyage />
+      <!-- Après le film : c'est là que la page montre la nouvelle ville prendre sa couleur. -->
+      {#if $journey && !filmEnCours}<Voyage />{/if}
     {:else if route.sub === 'jeu' || route.sub.startsWith('jeu/')}
       {#key route.sub}<JeuDuJour force={route.sub.slice(4)} />{/key}
     {:else if route.sub === 'jour' || route.sub.startsWith('jour/')}
