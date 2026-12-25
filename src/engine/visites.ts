@@ -25,7 +25,7 @@ export interface Visit {
   started: boolean
 }
 
-/** Conversation liée à chaque histoire roumaine (une conversation par visite). */
+/** Conversation liée à chaque histoire (une conversation par visite). */
 export const CONV_OF_STORY: Record<string, string> = {
   'hist.b1.placintele-bunicii': 'conv.bunica.visite',
   'hist.b1.sambata-la-piata': 'conv.lilia.piata',
@@ -35,6 +35,17 @@ export const CONV_OF_STORY: Record<string, string> = {
   'hist.b1.la-cumatra-la-cafea': 'conv.cumatra.cafea',
   'hist.b1.nunta-lui-andrei': 'conv.nanas.nunta',
   'hist.b1.culesul-viei': 'conv.andrei.vie',
+  // Anglais
+  'hist.a1.en-new-friend': 'conv.olly.friend',
+  'hist.a1.en-nan-peggy': 'conv.peggy.lunch',
+  'hist.a1.en-bakery': 'conv.rosie.bakery',
+  'hist.a2.en-train': 'conv.dev.train',
+  'hist.a2.en-lost': 'conv.hamish.lost',
+  'hist.a2.en-weekend': 'conv.morwenna.weekend',
+  'hist.b1.en-doctor': 'conv.rosie.doctor',
+  'hist.b1.en-debate': 'conv.dev.debate',
+  'hist.b1.en-green': 'conv.rosie.green',
+  'hist.b1.en-adventure': 'conv.hamish.woods',
 }
 
 /** Sujet du journal lié à chaque histoire ; les autres histoires utilisent le sujet générique. */

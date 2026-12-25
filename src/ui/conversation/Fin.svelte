@@ -8,8 +8,12 @@
   import { confetti, originOf, reducedMotion } from '../fx/confetti'
   import { feedback } from '../sfx'
   import { t } from '../../i18n'
+  import { getTargetLang } from '../../engine/langs'
   import { isAbort, OUT, pause, play, SPRING } from './anim'
 
+  /** Les mots de fin sont dans la langue du monde actif (roumain par défaut). */
+  const learned = getTargetLang()
+  const en = learned === 'en'
   let { ally, marks, rects, instant = false, onquit, onreview, ondone }: {
     ally: AllyId; /** Retour de « Revoir mes erreurs » : le résultat s'affiche tout de suite. */ instant?: boolean; marks: Quality[]; /** Position écran de chaque segment de la barre, juste avant le changement d'écran. */ rects: DOMRect[]
     onquit: () => void; onreview: () => void; ondone: () => void
@@ -110,7 +114,7 @@
     <button class="x" aria-label={t('conversation.quitter')} onclick={(e) => { e.stopPropagation(); onquit() }}>
       <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
     </button>
-    <h1 lang="ro" bind:this={nodes.titre}>{good ? t('conversation.fin.titreRo') : t('conversation.fin.essaiRo')}</h1>
+    <h1 lang={learned} bind:this={nodes.titre}>{good ? t(en ? 'conversation.fin.titreEn' : 'conversation.fin.titreRo') : t(en ? 'conversation.fin.essaiEn' : 'conversation.fin.essaiRo')}</h1>
     <p class="sub" bind:this={nodes.sous}>{good ? t('conversation.fin.titre') : t('conversation.fin.essai')}</p>
 
     <div class="ring" bind:this={ring}>
@@ -127,7 +131,7 @@
 
     <div class="duo" bind:this={nodes.duo}>
       <img src={allySprite(ally, mood)} alt="" width="156" height="175" />
-      <div class="bub" bind:this={nodes.bye}><p lang="ro">{t('conversation.fin.adieuRo')}</p><small>{t('conversation.fin.adieu')}</small></div>
+      <div class="bub" bind:this={nodes.bye}><p lang={learned}>{t(en ? 'conversation.fin.adieuEn' : 'conversation.fin.adieuRo')}</p><small>{t('conversation.fin.adieu')}</small></div>
     </div>
 
     <div class="foot" bind:this={nodes.cta}>

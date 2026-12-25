@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.250.0 — 2026-12-25
+
+Lire & parler en anglais : dix conversations guidées (A1 à B1), une par histoire anglaise. Les visites anglaises passent de deux à trois temps (lire, parler, écrire). La traduction française est masquée quand l'interface est en anglais.
+
+- Relecture indépendante (non native) : 10 corrections de fautes « presque » ambiguës et d'une réplique incohérente
+
 ## 0.249.0 — 2026-12-25
 
 Espagnol : quatre packs B2, Histoire (plus-que-parfait), Habitudes (périphrases verbales), Caractère (discours rapporté) et Géographie (pronoms relatifs), environ 120 éléments et 24 exercices. Pas encore proposé dans les Réglages.
