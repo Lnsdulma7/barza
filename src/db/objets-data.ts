@@ -16,12 +16,15 @@ import { CONJ_BOSS_TEMPS } from '../engine/conj-boss'
 import { STAGES } from './journey-data'
 import { WORLD_QUETE as queteFile } from './world'
 import { loadXpContext } from './xp-data'
-import skinsRo from '../../content/fetes/skins.json'
+import skinsRoFile from '../../content/fetes/skins.json'
 import skinsEn from '../../content/fetes/skins.en.json'
 import { BOOT_TARGET_LANG } from '../engine/langs'
+import { glossData } from '../engine/gloss'
 import { applySkin, chestKeyFete, feteReussie, grantSkins, parseFeteChest, rollFeteChest, skinsOf, skinsOfFete, storeSkin, type SkinDef } from '../engine/skins'
 import { feteChestOpen } from '../engine/fetes'
 import { DEFAULT_BIRTHDAY, FETES, parseOccurrence } from './fetes-data'
+
+const skinsRo = glossData(skinsRoFile) // interface anglaise : noms en anglais
 
 /** Les 45 skins de fête du monde choisi (content/fetes/skins.json, ou skins.en.json pour l'anglais). */
 export const SKIN_DEFS = (BOOT_TARGET_LANG === 'en' ? skinsEn.skins : skinsRo.skins) as SkinDef[]
