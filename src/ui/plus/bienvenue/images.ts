@@ -1,6 +1,7 @@
 // Images de « Bienvenue dans Plus » : un seul fichier (scripts/film/paquet.py) avec les deux bancs de nuages en premier, puis les 119 images de Barza.
-// Extension .pack : gardé dans le cache hors-ligne, comme les autres scènes qui reviennent.
-import paquetUrl from '../../../assets/plus/film.pack?url'
+// Extension .bin : hors du cache hors-ligne, pour ne pas alourdir l'appli tant que la vente est fermée.
+// À l'ouverture de la vente, passer en .pack (le cache hors-ligne en garde les .pack).
+import paquetUrl from '../../../assets/plus/film.bin?url'
 import paquet from '../../../assets/plus/film.json'
 import { chargerPaquet } from '../../film/pellicule'
 import type { Segments } from './deroule'

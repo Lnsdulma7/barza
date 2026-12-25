@@ -25,7 +25,7 @@
   <div class="corps">
     <Retour vers="#/accueil/plus" />
     <div class="haut">
-      <BarzaFilm debut={76} taille={128} />
+      <BarzaFilm taille={128} />
       <h1>{t('plus.rappel.titre')}</h1>
       <p class="sous">{t('plus.rappel.sous')}</p>
     </div>

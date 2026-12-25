@@ -28,10 +28,15 @@
     if (envoi) return
     envoi = true
     parcours.formule = formule
-    const achat = await acheter(formule)
-    envoi = false
-    if (achat === 'ok') go('accueil', 'plus/bienvenue')
-    else indisponible = true
+    try {
+      const achat = await acheter(formule)
+      if (achat === 'ok') go('accueil', 'plus/bienvenue')
+      else indisponible = true
+    } catch {
+      indisponible = true
+    } finally {
+      envoi = false
+    }
   }
 </script>
 
@@ -55,7 +60,7 @@
       <div><span>{t('plus.choix.aujourdhui')}</span><b>{euros(0)}</b></div>
       <div><span>{t('plus.choix.le', { date })}</span><b>{euros(FORMULES[formule].prix)}</b></div>
     </div>
-    {#if indisponible}<p class="info" role="status">{t('plus.choix.indisponible')}</p>{/if}
+    <p class="info" role="status">{indisponible ? t('plus.choix.indisponible') : ''}</p>
   </div>
   <div class="pied">
     <button class="btn block" onclick={essayer} disabled={envoi}>{t('plus.choix.essayer')}</button>
@@ -80,11 +85,10 @@
   .zero div { display: flex; justify-content: space-between; align-items: center; min-height: 46px; font-size: 16px; }
   .zero div + div { border-top: 1px solid var(--line); }
   .zero b { font-weight: 800; }
-  .info { margin: 14px 0 0; font-size: 15px; color: var(--text-2); text-align: center; }
+  .info { margin: 14px 0 0; min-height: 1.4em; font-size: 15px; color: var(--text-2); text-align: center; }
   .pied { display: flex; flex-direction: column; gap: 10px; padding-top: 16px; }
   .leg { margin: 0; font-size: 14px; line-height: 1.45; text-align: center; white-space: pre-line; text-wrap: balance; }
   .leg + .leg { color: var(--text-2); }
-  .links { display: flex; justify-content: center; gap: 4px; white-space: nowrap; }
-  .links button { background: none; border: 0; font: inherit; font-size: 13px; color: var(--text-2); text-decoration: underline; text-underline-offset: 3px; padding: 6px 5px; cursor: pointer; position: relative; }
-  .links button::after { content: ''; position: absolute; inset: -7px 0; }
+  .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 4px; }
+  .links button { background: none; border: 0; font: inherit; font-size: 14px; color: var(--text-2); text-decoration: underline; text-underline-offset: 3px; min-height: 44px; padding: 0 8px; cursor: pointer; }
 </style>

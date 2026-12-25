@@ -27,7 +27,7 @@
     lire()
       .then((blobs) => {
         if (ferme) return
-        for (let k = 0; k < IMAGES; k++) urls.push(URL.createObjectURL(blobs[NUAGES + debut + k * PAS]))
+        for (let k = 0; k < IMAGES; k++) urls.push(URL.createObjectURL(blobs[NUAGES + Math.min(debut, 112 - 1 - (IMAGES - 1) * PAS) + k * PAS]))
         adresses = urls
         if (!reducedMotion()) minuteur = window.setInterval(() => (n = (n + 1) % IMAGES), 150)
       })

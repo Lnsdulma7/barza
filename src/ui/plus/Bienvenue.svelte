@@ -10,16 +10,17 @@
   import { Orchestre } from '../intro/orchestre'
   import Plus from '../Plus.svelte'
   import { tSplit } from '../../i18n/helpers'
-  import { borne, doux, imageA, T } from './bienvenue/deroule'
+  import { doux, imageA, T } from './bienvenue/deroule'
   import { chargerImages, PIEDS, SEGMENTS } from './bienvenue/images'
   import { dessiner, type Images } from './bienvenue/scene'
   import { composer } from './bienvenue/sons'
 
   const fixe = reducedMotion()
-  /** Une fois tout posé, la scène n'a plus rien de neuf : on la fige là. */
+  /** Après cet instant tout est posé ; seuls la danse de Barza, les confettis et la lumière continuent. */
   const CALME = T.bouton + 0.6
   const NETTETE_MAX = 2
 
+  const orchestre = fixe ? undefined : new Orchestre(composer())
   let horloge = $state<number | null>(null)
   let toile = $state<HTMLCanvasElement>()
   let instant = $derived(horloge ?? 0)
@@ -41,12 +42,13 @@
   })
 
   function passer() {
-    if (horloge !== null && horloge < CALME) horloge = CALME
+    if (horloge === null || horloge >= CALME) return
+    horloge = CALME
+    orchestre?.avancer(CALME, true)
   }
 
   onMount(() => {
     const annuler = new AbortController()
-    const orchestre = fixe ? undefined : new Orchestre(composer())
     let trame = 0
     let pellicule: Pellicule | undefined
     let demontee = false
@@ -54,8 +56,9 @@
 
     async function lancer() {
       const blobs = await chargerImages(annuler.signal)
-      bancs = await Promise.all(blobs.bancs.map((b) => createImageBitmap(b)))
-      if (demontee) return
+      const prets = await Promise.all(blobs.bancs.map((b) => createImageBitmap(b)))
+      if (demontee) return prets.forEach((b) => b.close())
+      bancs = prets
       const p = (pellicule = new Pellicule(blobs.barza, 70))
       let derniere: ImageBitmap | undefined
       const images: Images = { segments: SEGMENTS, pieds: PIEDS, bancs, barza: (i) => (derniere = p.image(i) ?? derniere) }

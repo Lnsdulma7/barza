@@ -41,7 +41,7 @@
     <div class="barza"><BarzaFilm taille={240} /></div>
     <img class="banc" src={banc} alt="" />
   </div>
-  <div class="tb" role="table">
+  <div class="tb">
     <div class="l"></div><div class="g h">{t('plus.compare.gratuit')}</div><div class="p h"><Plus taille="15px" /></div>
     {#each LIGNES as r}
       <div class="l">{t(`plus.compare.${r.l}` as 'plus.compare.coeurs')}</div>
@@ -77,6 +77,6 @@
   .v { font-weight: 800; font-size: 17px; }
   .g .v { font-weight: 700; }
   .p .v { color: var(--text); }
-  .non { width: 14px; height: 2.5px; border-radius: 2px; background: #a89a84; }
+  .non { width: 14px; height: 2.5px; border-radius: 2px; background: var(--text-2); }
   .pied { flex: none; padding: 16px 20px calc(18px + env(safe-area-inset-bottom)); }
 </style>
