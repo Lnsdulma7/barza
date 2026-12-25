@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.225.0 — 2026-12-25
+
+Contenu anglais, lot 5 : le test de niveau a une version pour l'interface en anglais. Les choix du test d'anglais (vocabulaire, expressions, écoute) sont rédigés en anglais, sous forme de définitions et de paraphrases, au lieu d'être des traductions françaises ; les choix et phrases d'aide du test de roumain ont aussi une version anglaise. Les autres langues d'interface gardent les choix français. Correction : la version du `package.json` n'avait pas suivi la 0.224.0.
+
 ## 0.224.0 — 2026-12-25
 
 Contenu anglais, lot 4 : le corps (« À retenir ») des 64 leçons a une version `en`. Les 10 leçons roumaines ont aussi leurs pas à pas (35 étapes et petits tests), leur mini-scène (10 scènes), leurs exemples et les 30 termes du glossaire en anglais. Les traductions des exemples et des répliques passent par `gloss()` : un champ `en` en frère de `fr`, ajouté au schéma. Restent : réponses du test de niveau, gloses des mots et phrases.

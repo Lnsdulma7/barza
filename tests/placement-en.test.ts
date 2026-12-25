@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest'
 import dataEn from '../content/placement/test-positionnement.en.json'
 import {
   checkPlacementTest,
+  inUiLang,
   levelsOfTest,
   niveauxParBloc,
   normalizePlacementTest,
@@ -26,6 +27,25 @@ function answersFor(okByLevel: Record<string, number>): Record<string, Outcome> 
   }
   return out
 }
+
+describe('test de positionnement anglais, interface en anglais', () => {
+  const en = inUiLang(test_, 'en')
+  it('propose des choix en anglais, sans trace de français, et sans phrase d’aide', () => {
+    for (const q of en.blocks.flatMap((b) => b.questions)) {
+      expect(q.fr, q.id).toBeUndefined()
+      for (const c of [q.answer, ...q.distractors]) expect(/\b(le|la|les|une|du|des)\b/i.test(c), `${q.id} : ${c}`).toBe(false)
+    }
+  })
+  it('ne trahit jamais la réponse anglaise dans la phrase', () => {
+    for (const q of en.blocks.flatMap((b) => b.questions)) {
+      if (q.ro.includes('____')) continue
+      expect(q.ro.toLowerCase().includes(q.answer.toLowerCase()), q.id).toBe(false)
+    }
+  })
+  it('laisse le test inchangé pour une autre langue d’interface', () => {
+    expect(inUiLang(test_, 'fr')).toBe(test_)
+  })
+})
 
 describe('test de positionnement anglais', () => {
   it('a 4 blocs de 12 questions, de A1 à B2, sans problème de structure', () => {
