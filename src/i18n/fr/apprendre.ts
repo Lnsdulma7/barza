@@ -1,4 +1,4 @@
-// Onglet Apprendre : accueil grammaire/conjugaisons, leçon, thème (Apprendre, Lecon, GramTheme, Bientot).
+// Onglet Apprendre : accueil grammaire/conjugaisons, leçon, thème (Portes, PorteGrammaire, PorteConjugaison, Lecon, GramTheme).
 export const apprendre = {
   titre: 'Apprendre',
   portes: {

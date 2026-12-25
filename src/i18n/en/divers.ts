@@ -47,16 +47,6 @@ export const skinsLoot = {
   note: 'A tap keeps a skin for later: it waits in your bag, with no time limit. The skin only changes how the item looks.',
 }
 
-export const anneau = {
-  aria: { one: '{n} step done out of {total}', other: '{n} steps done out of {total}' },
-}
-
-export const escalier = {
-  fait: 'Done',
-  refaire: 'Redo',
-  etape: 'Step {n} of {total}',
-}
-
 export const prochaineFete = {
   titre: 'Next holiday',
   mots: { one: '{n} word to discover', other: '{n} words to discover' },

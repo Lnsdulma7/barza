@@ -94,12 +94,12 @@
   section { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; }
   .empty { margin-top: 14px; padding: 16px; }
   .vdj { display: flex; align-items: center; gap: 12px; margin-top: 16px; padding: 14px 16px; }
-  .vdj-t { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+  .vdj-t { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
   .vdj-k { font-size: 14px; color: var(--text-2); }
   .vdj-inf { font-size: 21px; font-weight: 800; line-height: 1.3; color: var(--text); text-decoration: none; }
-  .vdj-inf small { font-size: 16px; font-weight: 500; color: var(--text-2); }
+  .vdj-inf small { font-size: 16px; font-weight: 500; color: var(--text-2); display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .vdj-f { font-size: 14px; font-weight: 600; color: var(--ocre); }
-  .vdj-go { flex: none; min-height: 44px; padding: 0 16px; border: 0; border-radius: 999px; background: none; box-shadow: inset 0 0 0 1.5px var(--text); color: var(--text); font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; }
+  .vdj-go { flex: none; white-space: nowrap; min-height: 44px; padding: 0 16px; border: 0; border-radius: 999px; background: none; box-shadow: inset 0 0 0 1.5px var(--text); color: var(--text); font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; }
   .sec { font-size: 17px; font-weight: 700; margin: 28px 2px 10px; }
   .list { padding: 0; overflow: hidden; }
   .list.sp { margin-top: 14px; }
