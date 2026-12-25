@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.240.0 — 2026-12-25
+
+Espagnol : deux packs A2, Travail et métiers (leçon présent des verbes réguliers) et Études et école (leçon passé composé), 80 éléments et 12 exercices. Pas encore proposé dans les Réglages.
+
+- Relecture indépendante (non native) : consignes d'exercices précisées, leçon du passé composé clarifiée
+
 ## 0.239.0 — 2026-12-25
 
 Espagnol : quatre packs A1, Corps et santé (leçon « doler »), Météo et saisons (leçon « hace, llueve »), Vêtements et couleurs (leçon sur l'accord de l'adjectif) et Transports et voyage (leçon « ir »), environ 190 mots et expressions d'Espagne et 24 exercices. L'espagnol a maintenant ses 11 packs A1. Pas encore proposé dans les Réglages.
