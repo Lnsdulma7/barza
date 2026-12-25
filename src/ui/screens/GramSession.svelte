@@ -1,8 +1,10 @@
 <script lang="ts">
-  import { getTargetLang, SPECIAL_LETTERS } from '../../engine/langs'
+  import { getTargetLang, getUiLang, SPECIAL_LETTERS } from '../../engine/langs'
   import { phrase } from '../../engine/phrases-langue'
   // Langue apprise : attribut `lang` du texte appris (lecteurs d'écran, correcteur du clavier).
   const langue = getTargetLang()
+  /** Interface et langue apprise identiques (anglais appris en anglais) : la traduction française n'aurait rien à dire. */
+  const memeLangue = getUiLang() === langue
   import { t } from '../../i18n'
   import { localeOf } from '../../i18n/helpers'
   import { tx } from '../../engine/langs'
@@ -424,21 +426,21 @@
       <Consigne text={q.instruction} />
       {#if q.cloze}
         <p lang={langue} class="sentence">{q.cloze.before}<span class="hole">{(q.choices ? picked : typed) || '…'}</span>{q.cloze.after}</p>
-        <span class="muted small14">{q.translation}</span>
+        {#if !memeLangue}<span class="muted small14">{q.translation}</span>{/if}
       {:else if q.kind === 'error-spot'}
         <div class="tokens">
           {#each q.tokens! as tok, i}
             <button lang={langue} class="tok" class:sel={tokenPicked === i} disabled={!!verdict} onclick={() => (tokenPicked = i)}>{tok}</button>
           {/each}
         </div>
-        <span class="muted small14">{q.translation}</span>
+        {#if !memeLangue}<span class="muted small14">{q.translation}</span>{/if}
       {:else if q.kind === 'order'}
         <span class="big-prompt fr">{q.translation}</span>
       {:else if q.kind === 'choice'}
         <span class="big-prompt fr">{q.prompt}</span>
       {:else}
         <span lang={langue} class="big-prompt">{q.prompt}</span>
-        <span class="muted small14 arrow">→ {q.translation}</span>
+        {#if !memeLangue}<span class="muted small14 arrow">→ {q.translation}</span>{/if}
       {/if}
       {#if hint && !verdict}<span class="lhint">{t('quiz.lanterne')} <b lang={langue}>« {hint}… »</b></span>{/if}
     </div>
