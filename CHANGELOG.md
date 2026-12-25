@@ -1,10 +1,18 @@
 # Changelog
 
-## 0.245.0 — 2026-12-25
+## 0.246.0 — 2026-12-25
 
 Lire & parler en anglais : dix conversations guidées (A1 à B1), une par histoire anglaise. Les visites anglaises passent de deux à trois temps (lire, parler, écrire). La traduction française est masquée quand l'interface est en anglais.
 
 - Relecture indépendante (non native) : 10 corrections de fautes « presque » ambiguës et d'une réplique incohérente
+
+## 0.245.0 — 2026-12-25
+
+Page « Abonnement » (Plus, Famille, Gratuit) et étiquette « Plus » violette, la même que l'étiquette « IA » de l'accueil. La vente reste fermée : la page dit « Bientôt disponible », sans prix ni bouton.
+
+- Accueil : le bouton « Plus » prend la place du profil en haut à droite ; Profil devient le 5e onglet de la barre du bas
+- Parcours prêt mais caché (drapeau `PLUS_OUVERT`) : rappel de fin d'essai (2 ou 3 jours avant), comparaison Gratuit / Plus, choix de l'abonnement avec prix, animation « Bienvenue dans Plus »
+- L'achat dans le store est un point d'accroche (`acheter()` dans `engine/abonnement.ts`), à brancher plus tard
 
 ## 0.244.0 — 2026-12-25
 

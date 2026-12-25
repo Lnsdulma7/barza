@@ -122,7 +122,7 @@ Palette « Broderie » : bruns chauds, rouge corail et ocre. Le thème de base e
 **The No Caps Rule.** Pas d'étiquettes en capitales espacées. Seule exception : le nom de l'étape en cours d'un exercice (barre d'étapes de la session du jour).
 
 ## Layout
-Mobile d'abord, une colonne, usage à une main. Barre d'onglets en bas de 64 px (4 onglets). Cartes avec 16 px de marge intérieure. Le bandeau de retour tient compte de la zone sûre du bas d'écran.
+Mobile d'abord, une colonne, usage à une main. Barre d'onglets en bas de 64 px (5 onglets, Profil en dernier). Cartes avec 16 px de marge intérieure. Le bandeau de retour tient compte de la zone sûre du bas d'écran.
 
 ## Elevation & Depth
 Plat et net (Plat moderne, 2026-12-18) : boutons sans ombre, cartes avec un filet fin de 1 px et sans ombre. Seul le bandeau de retour garde une ombre, pour flotter au-dessus du contenu.
@@ -130,7 +130,7 @@ Plat et net (Plat moderne, 2026-12-18) : boutons sans ombre, cartes avec un file
 ### Named Rules
 **The Thin Line Rule** (Plat moderne, 2026-12-18). Cartes, choix et lettres portent un filet fin (1 px) au lieu d'une ombre. Jamais de contour coloré : la couleur d'un verdict reste dans le fond. Restent permis : les filets de séparation de 1 px dans une liste, l'anneau de focus, les champs de saisie, les petites cases à cocher et les cadres achetés à la boutique.
 
-**Sélection.** Un choix sélectionné se montre par un fond plus clair teinté d'ocre (`--sel-bg`) et, si utile, une coche ; jamais par un contour. Un encadré à mettre en avant prend un fond légèrement teinté, jamais une barre de couleur à gauche.
+**Sélection.** Un choix sélectionné se montre par un fond plus clair teinté d'ocre (`--sel-bg`) et, si utile, une coche ; jamais par un contour, sauf dans le choix d'un abonnement et du rappel d'essai (Plus), où Léo a validé le 2026-12-25 un cadre vert de 2 px sur fond vert pâle avec une case carrée verte. Un encadré à mettre en avant prend un fond légèrement teinté, jamais une barre de couleur à gauche.
 
 ## Shapes
 Trois arrondis : **10 px** pour les petits éléments (icônes, champs, puces carrées), **18 px** pour les cartes et tuiles, **20 px** pour les choix de réponse, **pilule** pour les boutons, lettres, mots à remettre, pastilles et interrupteurs ; 28 px pour le bandeau de retour et les grands boutons de la Session du jour. La **frise brodée** (8 px de haut, damier rouge et ocre) sert de séparateur signature ; la boutique en propose des variantes (vigne, étoile, épis). Chaque thème garde deux couleurs de frise distinctes (`--frise-a`, `--frise-b`) : en Vară, l'ocre étant égal à l'accent, la frise prend un brun.

@@ -5,6 +5,7 @@
   import { EXAM_PLUS_OUVERT, MAX_SUBJECTS } from '../../engine/examen'
   import { go } from '../router.svelte'
   import { draft } from './draft.svelte'
+  import Plus from '../Plus.svelte'
 
   let { subjects }: { subjects: Subject[] } = $props()
   let soon = $state(false)
@@ -31,7 +32,7 @@
     <button class="opt plus" disabled={rang > subjects.length + 1} onclick={add}>
       <b>{t('examen.notions.ajouter', { rang })}</b>
       <small>{rang === 2 ? t('examen.notions.ajouterSous') : t('examen.notions.jusqua')}</small>
-      <em>{t('examen.plus')}</em>
+      <span class="etq"><Plus taille="12px" /></span>
     </button>
   {/if}
 {/each}
@@ -48,6 +49,6 @@
   .count { font-size: 14px; margin-top: 8px; }
   .plus { position: relative; padding-right: 76px !important; }
   .plus:disabled { opacity: .55; cursor: default; }
-  em { position: absolute; right: 16px; top: 50%; transform: translateY(-50%); font-style: normal; font-size: 12px; font-weight: 800; background: var(--exam); color: var(--exam-on); border-radius: 6px; padding: 2px 6px; }
+  .etq { position: absolute; right: 16px; top: 50%; transform: translateY(-50%); }
   .grow { flex: 1; }
 </style>

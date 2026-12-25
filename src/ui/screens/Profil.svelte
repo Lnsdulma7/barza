@@ -61,7 +61,6 @@
 
 <section>
   <div class="top">
-    <a class="back" href="#/accueil"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>{t('profil.accueil')}</a>
     <a class="gear" href="#/profil/reglages" aria-label={t('profil.reglagesAria')}>
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
     </a>
@@ -124,8 +123,7 @@
 
 <style>
   section { display: grid; gap: 14px; padding-bottom: 12px; }
-  .top { display: flex; justify-content: space-between; align-items: center; }
-  .back { display: inline-flex; align-items: center; gap: 6px; color: var(--text-2); font-size: 14px; text-decoration: none; min-height: 44px; }
+  .top { display: flex; justify-content: flex-end; align-items: center; }
   .gear { display: grid; place-items: center; width: 48px; height: 48px; margin-right: -8px; color: var(--text-2); border-radius: 999px; }
   .ph { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; }
   .cadre-p { padding: 6px 14px 0; border-radius: 18px; border: 3px solid transparent; }
