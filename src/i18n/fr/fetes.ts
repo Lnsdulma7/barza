@@ -3,6 +3,8 @@
 export const calendrierFetes = {
   titre: 'Calendrier des fêtes',
   sous: 'Fêtes moldaves et anniversaires',
+  sousEs: 'Fêtes d’Espagne et anniversaires',
+  noteEs: 'Les fêtes viennent d’Espagne. Pâques change de date chaque année ; Todos los Santos est une fête sobre.',
   sousEn: 'Fêtes du monde anglais et anniversaires',
   souvenirs: { one: 'souvenir', other: 'souvenirs' },
   parAn: 'fêtes par an',

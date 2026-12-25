@@ -18,6 +18,7 @@ import { WORLD_QUETE as queteFile } from './world'
 import { loadXpContext } from './xp-data'
 import skinsRoFile from '../../content/fetes/skins.json'
 import skinsEn from '../../content/fetes/skins.en.json'
+import skinsEs from '../../content/fetes/skins.es.json'
 import { BOOT_TARGET_LANG } from '../engine/langs'
 import { glossData } from '../engine/gloss'
 import { applySkin, chestKeyFete, feteReussie, grantSkins, parseFeteChest, rollFeteChest, skinsOf, skinsOfFete, storeSkin, type SkinDef } from '../engine/skins'
@@ -27,12 +28,12 @@ import { DEFAULT_BIRTHDAY, FETES, parseOccurrence } from './fetes-data'
 const skinsRo = glossData(skinsRoFile) // interface anglaise : noms en anglais
 
 /** Les 45 skins de fête du monde choisi (content/fetes/skins.json, ou skins.en.json pour l'anglais). */
-export const SKIN_DEFS = (BOOT_TARGET_LANG === 'en' ? skinsEn.skins : skinsRo.skins) as SkinDef[]
+export const SKIN_DEFS = (BOOT_TARGET_LANG === 'en' ? skinsEn.skins : BOOT_TARGET_LANG === 'es' ? skinsEs.skins : skinsRo.skins) as SkinDef[]
 /**
  * Tous les skins des deux mondes : un skin gagné dans l'autre monde garde son icône et son nom. Le monde courant passe en
  * dernier : pour les six identifiants partagés (anniversaire, Ziua Barzei), c'est son nom qui s'affiche.
  */
-const AUTRE_MONDE = (BOOT_TARGET_LANG === 'en' ? skinsRo.skins : skinsEn.skins) as SkinDef[]
+const AUTRE_MONDE = ((BOOT_TARGET_LANG === 'en' ? [...skinsRo.skins, ...skinsEs.skins] : BOOT_TARGET_LANG === 'es' ? [...skinsRo.skins, ...skinsEn.skins] : [...skinsEn.skins, ...skinsEs.skins]) as SkinDef[])
 export const SKIN_BY_ID = new Map([...AUTRE_MONDE, ...SKIN_DEFS].map((d) => [d.id, d]))
 
 const SUPER = queteFile.cities.map((c) => c.superBoss)
