@@ -403,7 +403,7 @@
   .sec { display: flex; flex-direction: column; }
   .jeuSec { overflow-x: clip; }
   .langue { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 12px; border-radius: 999px; background: var(--surface); color: var(--text); font-size: 15px; }
-  .drapeau { display: flex; width: 22px; height: 16px; border-radius: 3px; overflow: hidden; }
+  .drapeau { display: flex; width: 22px; height: 16px; border-radius: 3px; overflow: hidden; box-shadow: 0 0 0 1px color-mix(in srgb, var(--text) 18%, transparent); }
   .drapeau :global(svg) { width: 100%; height: 100%; }
   .langue .niv { font-size: 12px; font-weight: 800; background: color-mix(in srgb, var(--juste) 18%, transparent); color: var(--juste); border-radius: 6px; padding: 2px 6px; }
   .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 6px; }

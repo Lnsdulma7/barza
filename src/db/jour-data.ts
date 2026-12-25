@@ -49,8 +49,10 @@ export async function loadJour(warmup: boolean, now = new Date()) {
   const [ctx, done, profile] = await Promise.all([loadReviewContext(now), doneScenes(), db.profile.get('me')])
   // Budget du jour en minutes : nombre de cartes dues, de mots nouveaux, d'exercices, de compréhension et de répliques à dire.
   const priorites = profile?.priorites
+  const niveaux = new Map<string, string>()
+  for (const { data } of await db.packs.toArray()) for (const i of data.items) niveaux.set(i.id, data.pack.level)
   const budget = focusBudget(planMinutes(minutesFor({ ...DEFAULT_PROFILE, ...profile }, dayKey(now))), priorites)
-  const plan = planJour(ctx.cards, now, { scenes: SCENES, doneScenes: done, liveItems: ctx.liveItems, warmup, dueMax: budget.due, freshMax: budget.fresh, themes: themesDesRaisons(profile?.raisons) })
+  const plan = planJour(ctx.cards, now, { scenes: SCENES, doneScenes: done, liveItems: ctx.liveItems, warmup, dueMax: budget.due, freshMax: budget.fresh, themes: themesDesRaisons(profile?.raisons), niveau: (id) => niveaux.get(id) })
   return { ctx, plan, budget, priorites }
 }
 

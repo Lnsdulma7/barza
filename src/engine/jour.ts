@@ -131,7 +131,7 @@ export function pickScene(scenes: Scene[], cards: StoredCard[], done: Set<string
 export function planJour(
   cards: StoredCard[],
   now: Date,
-  opts: { scenes: Scene[]; doneScenes: Set<string>; liveItems?: Set<string>; warmup?: boolean; dueMax?: number; freshMax?: number; themes?: ReadonlySet<string> },
+  opts: { scenes: Scene[]; doneScenes: Set<string>; liveItems?: Set<string>; warmup?: boolean; dueMax?: number; freshMax?: number; themes?: ReadonlySet<string>; niveau?: (itemId: string) => string | undefined },
 ): JourPlan {
   const { due } = todayQueue(cards, now, { liveItems: opts.liveItems, newPerDay: 0 })
   const dueMax = opts.dueMax ?? JOUR_DUE_MAX
@@ -142,9 +142,10 @@ export function planJour(
   // Plus de scène disponible : les 5 prochains mots nouveaux, sans scène.
   const { fresh } = todayQueue(cards, now, { liveItems: opts.liveItems, newPerDay: 1000 })
   const ids: string[] = []
-  // Les mots des thèmes préférés passent devant (tri stable : l'ordre d'origine reste dans chaque groupe).
-  const aime = (c: StoredCard) => (opts.themes?.has(themeOf(c.itemId)) ? 0 : 1)
-  for (const c of [...fresh].sort((a, b) => aime(a) - aime(b))) {
+  // Les mots ajoutés par l'apprenant restent devant ; puis, au niveau en cours seulement, ceux des thèmes préférés.
+  const palier = opts.niveau?.(fresh.find((c) => !c.picked)?.itemId ?? '')
+  const rang = (c: StoredCard) => (c.picked ? 0 : opts.themes?.has(themeOf(c.itemId)) && opts.niveau?.(c.itemId) === palier ? 1 : 2)
+  for (const c of [...fresh].sort((a, b) => rang(a) - rang(b))) {
     if (c.direction === 'rec' && !ids.includes(c.itemId)) ids.push(c.itemId)
     if (ids.length === freshMax) break
   }

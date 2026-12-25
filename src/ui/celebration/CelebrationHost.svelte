@@ -19,7 +19,8 @@
   }
 
   $effect(() => {
-    if (celeb.apresTest && !inSession && !celeb.page) return quandLibre(() => montrerFeteTest())
+    const ctx = $xp
+    if (ctx && celeb.apresTest && !inSession && !celeb.page) return quandLibre(() => void montrerFeteTest(ctx))
   })
 
   $effect(() => {

@@ -264,6 +264,13 @@ describe('raisons d\'apprendre → vocabulaire', () => {
     expect(p?.scene.bande).toBe(0)
     expect(p?.scene.id).toBe(SCENES_EN[0].id)
   })
+  it('sans scène : thème préféré au niveau en cours seulement, mots ajoutés devant', () => {
+    const carte = (id: string, i: number) => newCard(id, 'rec', new Date(now.getTime() + i))
+    const cartes = [carte('voc.en.maison.a', 0), carte('voc.en.voyage.b', 1), carte('voc.en.travail2.c', 2), carte('voc.en.travail.d', 3), { ...carte('voc.en.corps.e', 4), picked: true }]
+    const niveau = (id: string) => (id.includes('travail2') ? 'B1' : 'A1')
+    const p = planJour(cartes, now, { scenes: [], doneScenes: new Set(), themes: themesDesRaisons(['travail']), niveau })
+    expect(p.fresh).toEqual(['voc.en.corps.e', 'voc.en.travail.d', 'voc.en.maison.a', 'voc.en.voyage.b', 'voc.en.travail2.c'])
+  })
   it('sans raisons, rien ne change', () => {
     expect(pickScene(SCENES_RO, scenesCards(SCENES_RO), new Set(), undefined, themesDesRaisons([]))?.scene.id).toBe(SCENES_RO[0].id)
   })
