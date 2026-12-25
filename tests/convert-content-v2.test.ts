@@ -7,6 +7,8 @@ import { tx } from '../src/engine/langs'
 
 type Json = Record<string, any> // contenu JSON brut
 const read = (f: string): Json => JSON.parse(readFileSync(f, 'utf8'))
+/** Retire les traductions ajoutées après la conversion (clé « en ») : le test ne compare que le texte français d'origine. */
+const withoutEn = (v: unknown): unknown => Array.isArray(v) ? v.map(withoutEn) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).filter(([k]) => k !== 'en').map(([k, x]) => [k, withoutEn(x)])) : v
 const V1 = 'tests/fixtures/content-v1'
 const isLoc = (v: unknown): v is Record<string, string> => !!v && typeof v === 'object' && !Array.isArray(v) && Object.keys(v).every((k) => k === 'fr')
 
@@ -62,7 +64,7 @@ describe('conversion du contenu au format 3', () => {
     const fixtures = new Map(readdirSync(V1).map((f) => [f, read(join(V1, f))]))
     for (const f of packFiles()) {
       const name = f.split('/').pop()!
-      if (fixtures.has(name)) expect(read(f), f).toEqual(convertPack(fixtures.get(name)!))
+      if (fixtures.has(name)) expect(withoutEn(read(f)), f).toEqual(convertPack(fixtures.get(name)!))
       expect(read(f).formatVersion, f).toBe(3)
     }
   })
@@ -70,7 +72,7 @@ describe('conversion du contenu au format 3', () => {
   it('region remplace md, et les consignes, leçons et exercices sont par langue', () => {
     const p = read('content/packs/core.b1.grammaire-1.json')
     const lesson = p.items.find((i: Json) => i.type === 'lesson')
-    expect(lesson.title).toEqual({ fr: expect.any(String) })
+    expect(lesson.title).toMatchObject({ fr: expect.any(String) })
     expect(lesson.steps[0].body).toEqual({ fr: expect.any(String) })
     const ex = p.items.find((i: Json) => i.type === 'exercise')
     expect(ex.explain).toEqual({ fr: expect.any(String) })

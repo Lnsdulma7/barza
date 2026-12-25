@@ -177,7 +177,7 @@ export function qualityReport(packs: Pack[]): QualityReport {
         for (const r of TYPO[f.lang] ?? []) if (r.bad.test(typed)) add(item.id, `${f.path} : ${r.why} (« ${f.text.slice(0, 40)} »)`, f.lang === 'fr' && pack.lang === 'ro' ? 'warn-in-ro' : 'error')
         // Orthographe.
         const bad = [...new Set(misspelled(f.text, f.lang, f.kind === 'source' ? taught : undefined))]
-        if (bad.length) add(item.id, `${f.path} : mot(s) inconnu(s) du dictionnaire ${f.lang} : ${bad.slice(0, 6).join(', ')} (faute, ou à ajouter à content/lexique/${f.lang}.txt)`, f.lang === 'fr' && pack.lang === 'ro' ? 'warn-in-ro' : 'error')
+        if (bad.length) add(item.id, `${f.path} : mot(s) inconnu(s) du dictionnaire ${f.lang} : ${bad.slice(0, 6).join(', ')} (faute, ou à ajouter à content/lexique/${f.lang}.txt)`, (f.lang === 'fr' || f.lang === 'en') && pack.lang === 'ro' ? 'warn-in-ro' : 'error')
         // Phrase : majuscule initiale.
         if (f.kind === 'learned' && f.sentence && /^\p{Ll}/u.test(f.text) && pack.lang !== 'ro') add(item.id, `${f.path} : une phrase commence par une majuscule (« ${f.text.slice(0, 40)} »)`)
       }
