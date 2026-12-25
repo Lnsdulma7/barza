@@ -1,0 +1,655 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "es",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "es.core.b1.dinero",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Argent et banque"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:dinero",
+      "gram:por-para"
+    ],
+    "reviewedAt": "2026-12-25",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-25",
+        "note": "Création : 20 mots et expressions de l'argent (espagnol d'Espagne), 1 leçon (por et para) et 6 exercices. Relecture indépendante (non native) : 6 corrections (formes, ids, exemples)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.es.dinero.dinero",
+      "level": "B1",
+      "tags": [
+        "theme:dinero"
+      ],
+      "text": "dinero",
+      "fr": "argent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "No tengo mucho dinero.",
+          "fr": "Je n'ai pas beaucoup d'argent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.dinero.presupuesto",
+      "level": "B1",
+      "tags": [
+        "theme:dinero"
+      ],
+      "text": "presupuesto",
+      "fr": "budget",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mi presupuesto es limitado.",
+          "fr": "Mon budget est limité."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.dinero.ahorros",
+      "level": "B1",
+      "tags": [
+        "theme:dinero"
+      ],
+      "text": "ahorros",
+      "fr": "économies",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Gasto mis ahorros en el viaje.",
+          "fr": "Je dépense mes économies dans le voyage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.dinero.deuda",
+      "level": "B1",
+      "tags": [
+        "theme:dinero"
+      ],
+      "text": "deuda",
+      "fr": "dette",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Tengo una deuda con el banco.",
+          "fr": "J'ai une dette envers la banque."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.dinero.prestamo",
+      "level": "B1",
+      "tags": [
+        "theme:dinero"
+      ],
+      "text": "préstamo",
+      "fr": "prêt, emprunt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Pido un préstamo al banco.",
+          "fr": "Je demande un prêt à la banque."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.dinero.tarifa",
+      "level": "B1",
+      "tags": [
+        "theme:dinero"
+      ],
+      "text": "tarifa",
+      "fr": "tarif",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La tarifa es muy barata.",
+          "fr": "Le tarif est très bon marché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.dinero.precio",
+      "level": "B1",
+      "tags": [
+        "theme:dinero"
+      ],
+      "text": "precio",
+      "fr": "prix",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "El precio es muy alto.",
+          "fr": "Le prix est très élevé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.dinero.gasto",
+      "level": "B1",
+      "tags": [
+        "theme:dinero"
+      ],
+      "text": "gasto",
+      "fr": "dépense",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Los gastos del piso son altos.",
+          "fr": "Les charges de l'appartement sont élevées."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.dinero.ingresos",
+      "level": "B1",
+      "tags": [
+        "theme:dinero"
+      ],
+      "text": "ingresos",
+      "fr": "revenus",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mis ingresos son bajos.",
+          "fr": "Mes revenus sont bas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.dinero.pagar-plazos",
+      "level": "B1",
+      "tags": [
+        "theme:dinero"
+      ],
+      "text": "pagar a plazos",
+      "fr": "payer en plusieurs fois",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Pago el coche a plazos.",
+          "fr": "Je paie la voiture en plusieurs fois."
+        }
+      ],
+      "forms": {
+        "present": "pago"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.dinero.ingresar",
+      "level": "B1",
+      "tags": [
+        "theme:dinero"
+      ],
+      "text": "ingresar",
+      "fr": "déposer (de l'argent)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Ingreso mi sueldo en el banco.",
+          "fr": "Je dépose mon salaire à la banque."
+        }
+      ],
+      "forms": {
+        "present": "ingreso"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.dinero.sacar",
+      "level": "B1",
+      "tags": [
+        "theme:dinero"
+      ],
+      "text": "sacar",
+      "fr": "retirer (de l'argent) ; sortir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Saco dinero del cajero.",
+          "fr": "Je retire de l'argent au distributeur."
+        }
+      ],
+      "forms": {
+        "present": "saco"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.dinero.prestar",
+      "level": "B1",
+      "tags": [
+        "theme:dinero"
+      ],
+      "text": "prestar",
+      "fr": "prêter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Te presto mil euros.",
+          "fr": "Je te prête mille euros."
+        }
+      ],
+      "forms": {
+        "present": "presto"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.dinero.costar",
+      "level": "B1",
+      "tags": [
+        "theme:dinero"
+      ],
+      "text": "costar",
+      "fr": "coûter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Esta casa cuesta mucho.",
+          "fr": "Cette maison coûte cher."
+        }
+      ],
+      "forms": {
+        "present": "cuesta"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.dinero.por-que-precio",
+      "level": "B1",
+      "tags": [
+        "theme:dinero"
+      ],
+      "text": "¿Por cuánto sale?",
+      "fr": "Combien ça fait ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "¿Por cuánto sale el billete?",
+          "fr": "Combien coûte le billet ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.dinero.es-para-ti",
+      "level": "B1",
+      "tags": [
+        "theme:dinero"
+      ],
+      "text": "Es para ti.",
+      "fr": "C'est pour toi.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Este regalo es para ti.",
+          "fr": "Ce cadeau est pour toi."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.dinero.lo-hago-por-ti",
+      "level": "B1",
+      "tags": [
+        "theme:dinero"
+      ],
+      "text": "Lo hago por ti.",
+      "fr": "Je le fais pour toi (à cause de toi).",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Lo hago por ti, no por mí.",
+          "fr": "Je le fais pour toi, pas pour moi."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.dinero.pagar-en-efectivo",
+      "level": "B1",
+      "tags": [
+        "theme:dinero"
+      ],
+      "text": "Pago en efectivo.",
+      "fr": "Je paie en espèces.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Si pago en efectivo, ¿hay descuento?",
+          "fr": "Si je paie en espèces, y a-t-il une réduction ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.dinero.no-me-llega",
+      "level": "B1",
+      "tags": [
+        "theme:dinero"
+      ],
+      "text": "No me llega el dinero.",
+      "fr": "Je n'ai pas assez d'argent.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "A fin de mes no me llega el dinero.",
+          "fr": "En fin de mois, je n'ai pas assez d'argent."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.dinero.merece-la-pena",
+      "level": "B1",
+      "tags": [
+        "theme:dinero"
+      ],
+      "text": "Merece la pena.",
+      "fr": "Ça vaut la peine.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Es caro, pero merece la pena.",
+          "fr": "C'est cher, mais ça vaut la peine."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.es.por-para",
+      "level": "B1",
+      "tags": [
+        "gram:por-para"
+      ],
+      "fr": "Por ou para ?",
+      "title": {
+        "fr": "Por ou para ?"
+      },
+      "teaser": "para ti · por ti",
+      "body": {
+        "fr": "- **Para** indique le **but**, la destination, le destinataire ou une date limite : *Es para ti. Estudio para aprobar. Es para mañana.*\n- **Por** indique la **cause**, le moyen, le lieu de passage ou le prix : *Lo hago por ti. Hablo por teléfono. Paseo por el parque. Pago veinte euros por el billete.*\n- **Por** aussi pour la durée vague et les fréquences : *por la mañana, dos veces por semana*.\n- Pour retenir : **para = vers où / pour quoi** ; **por = à cause de / à travers / en échange de**."
+      },
+      "idea": {
+        "fr": "En français, « pour » fait les deux. En espagnol, on choisit : *para* regarde vers l'avant (le but), *por* regarde vers l'arrière (la cause)."
+      },
+      "examples": [
+        {
+          "text": "Este regalo es para ti.",
+          "fr": "Ce cadeau est pour toi."
+        },
+        {
+          "text": "Lo hago por ti.",
+          "fr": "Je le fais pour toi (à cause de toi)."
+        },
+        {
+          "text": "Pago veinte euros por el billete.",
+          "fr": "Je paie vingt euros pour le billet."
+        },
+        {
+          "text": "Estudio para aprobar.",
+          "fr": "J'étudie pour réussir."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *estudio por aprobar* : le but se dit *para*. Et ne confonds pas *gracias por* (merci pour) avec *para*."
+      },
+      "exercises": [
+        "ex.es.porpara-01",
+        "ex.es.porpara-02",
+        "ex.es.porpara-03",
+        "ex.es.porpara-04",
+        "ex.es.porpara-05",
+        "ex.es.porpara-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.porpara-01",
+      "level": "B1",
+      "tags": [
+        "gram:por-para"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis « por » ou « para » (destinataire)."
+      },
+      "prompt": "Este regalo es {{para}} ti.",
+      "fr": "Ce cadeau est pour toi.",
+      "accept": {
+        "1": [
+          "para"
+        ]
+      },
+      "explain": {
+        "fr": "Le destinataire : *para*."
+      },
+      "see": [
+        "gram.es.por-para"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.porpara-02",
+      "level": "B1",
+      "tags": [
+        "gram:por-para"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis « por » ou « para » (cause)."
+      },
+      "prompt": "Lo hago {{por}} ti.",
+      "fr": "Je le fais pour toi (à cause de toi).",
+      "accept": {
+        "1": [
+          "por"
+        ]
+      },
+      "explain": {
+        "fr": "La cause, le motif : *por*."
+      },
+      "see": [
+        "gram.es.por-para"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.porpara-03",
+      "level": "B1",
+      "tags": [
+        "gram:por-para"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis « por » ou « para » (prix)."
+      },
+      "prompt": "Pago veinte euros {{por}} el billete.",
+      "fr": "Je paie vingt euros pour le billet.",
+      "accept": {
+        "1": [
+          "por"
+        ]
+      },
+      "explain": {
+        "fr": "Le prix, l'échange : *por*."
+      },
+      "see": [
+        "gram.es.por-para"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.porpara-04",
+      "level": "B1",
+      "tags": [
+        "gram:por-para"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis « por » ou « para » (but)."
+      },
+      "prompt": "Estudio {{para}} aprobar.",
+      "fr": "J'étudie pour réussir.",
+      "accept": {
+        "1": [
+          "para"
+        ]
+      },
+      "explain": {
+        "fr": "Le but : *para*."
+      },
+      "see": [
+        "gram.es.por-para"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.porpara-05",
+      "level": "B1",
+      "tags": [
+        "gram:por-para"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis « por » ou « para » (lieu de passage)."
+      },
+      "prompt": "Paseo {{por}} el parque.",
+      "fr": "Je me promène dans le parc.",
+      "accept": {
+        "1": [
+          "por"
+        ]
+      },
+      "explain": {
+        "fr": "Un lieu de passage : *por*."
+      },
+      "see": [
+        "gram.es.por-para"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.porpara-06",
+      "level": "B1",
+      "tags": [
+        "gram:por-para"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis « por » ou « para » (date limite)."
+      },
+      "prompt": "Necesito el informe {{para}} mañana.",
+      "fr": "J'ai besoin du rapport pour demain.",
+      "accept": {
+        "1": [
+          "para"
+        ]
+      },
+      "explain": {
+        "fr": "Une date limite : *para*."
+      },
+      "see": [
+        "gram.es.por-para"
+      ]
+    }
+  ]
+}

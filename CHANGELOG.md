@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.245.0 — 2026-12-25
+
+Espagnol : quatre packs B1, Carrière (futur simple), Voyager plus loin (conditionnel), Relations (pronoms compléments) et Argent et banque (por et para), environ 100 éléments et 24 exercices. Pas encore proposé dans les Réglages.
+
+- Relecture indépendante (non native) : 6 corrections (formes, ids, exemples)
+
 ## 0.244.0 — 2026-12-25
 
 Espagnol : quatre packs B1, Santé (impératif tú), Opinions (indicatif ou subjonctif), Médias et technologie (imparfait) et Souvenirs et récits (passé et imparfait), environ 130 éléments et 24 exercices. Pas encore proposé dans les Réglages.
