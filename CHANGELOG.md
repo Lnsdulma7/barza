@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.215.0 — 2026-12-25
+
+Espagnol : premier pack, Salutations (49 mots et expressions d'Espagne, leçon « ser au présent », 6 exercices) et nouveaux thèmes de grammaire espagnols. Pas encore proposé dans les Réglages.
+
+- Relecture indépendante (non native) : 9 corrections appliquées ; aller-retour de traduction : 0 écart
+
 ## 0.214.0 — 2026-12-24
 
 Espagnol, socle (pas encore proposé dans les Réglages : aucun pack ni monde espagnol n'est branché). La monnaie du monde espagnol sera les doblones (choix de Léo). Barza a ses phrases en espagnol d'Espagne (salut, bulles, saisons), et les contrôles de contenu ont leurs lexiques espagnols.
