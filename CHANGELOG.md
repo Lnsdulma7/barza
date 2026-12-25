@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.222.0 — 2026-12-25
+
+Contenu anglais, lot 3 : « L'idée » et « Le piège » des 64 leçons (anglais et roumain) ont une version `en`, sans renvoi au français dans les leçons d'anglais. Restent : corps des leçons, pas à pas, scènes, réponses du test de niveau, gloses.
+
 ## 0.221.0 — 2026-12-25
 
 Les films de « Ta route » : un court film par ville, avec les sons de l'appli, où Barza suit la trace de Cocor, et un neuvième pour les retrouvailles. Le premier passe à la toute première visite de « Ta route », les autres quand on y revient après l'ouverture d'une ville (XP et super boss), un seul par visite et toujours dans l'ordre. Sur l'accueil, la tuile du voyage l'annonce avec l'étiquette « Nouvelle ville » (ou « Nouvelle histoire »), qui rebondit doucement trois fois. Le film remplace la page « Nouvelle étape », qui ne s'ouvre plus toute seule : le coffre, le sac et l'allié arrivent à la fin du film. Hors connexion, si les images ne sont pas encore là, l'ancienne page prend le relais et le film attend la prochaine visite.
