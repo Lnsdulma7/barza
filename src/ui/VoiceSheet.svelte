@@ -66,8 +66,10 @@
   <div class="handle" aria-hidden="true"></div>
   <h1 id="voix-titre">{t('voix.titre', { langue })}</h1>
   <p class="muted">{t('voix.intro')}</p>
-  <button class="spk" aria-label={t('voix.ecouterAria')} onclick={essayer} disabled={!canSpeak()}><SonIcone size={36} /></button>
-  <span class="phrase" {lang}>{PHRASE_VOIX[lang]}</span>
+  <div class="essai">
+    <button class="listen" aria-label={t('voix.ecouterAria')} onclick={essayer} disabled={!canSpeak()}><SonIcone size={24} /></button>
+    <span class="phrase" {lang}>{PHRASE_VOIX[lang]}</span>
+  </div>
 
   {#if voices === null}
     <p class="muted" role="status">{t('voix.recherche')}</p>
@@ -116,9 +118,10 @@
   .handle { width: 44px; height: 5px; border-radius: 999px; background: var(--line); align-self: center; }
   h1 { margin: 0; font-size: 24px; font-weight: 700; }
   p { margin: 0; font-size: 14px; }
-  .spk { align-self: center; width: 84px; height: 84px; border-radius: 999px; border: 0; background: var(--accent-btn); color: #fff; display: grid; place-items: center; cursor: pointer; }
-  .spk:disabled { opacity: .4; }
-  .phrase { text-align: center; font-size: 18px; font-weight: 700; }
+  .essai { display: flex; align-items: center; gap: 12px; padding: 10px 14px; background: var(--bg); border: 2px solid var(--line); border-radius: 16px; }
+  .listen { flex: none; width: 48px; height: 48px; border-radius: 999px; border: 0; background: var(--surface-2); color: var(--accent); display: grid; place-items: center; cursor: pointer; }
+  .listen:disabled { opacity: .4; }
+  .phrase { font-size: 17px; font-weight: 700; }
   .liste { display: flex; flex-direction: column; gap: 8px; }
   .v { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; padding: 6px 14px; background: var(--bg); border: 2px solid var(--line); border-radius: 16px; font-size: 15px; font-weight: 600; cursor: pointer; }
   .chips { display: flex; gap: 6px; flex-wrap: wrap; }
