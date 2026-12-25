@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.244.0 — 2026-12-25
+## 0.245.0 — 2026-12-25
 
 Page « Abonnement » (Plus, Famille, Gratuit) et étiquette « Plus » violette, la même que l'étiquette « IA » de l'accueil. La vente reste fermée : la page dit « Bientôt disponible », sans prix ni bouton.
 
@@ -8,9 +8,16 @@ Page « Abonnement » (Plus, Famille, Gratuit) et étiquette « Plus » violette
 - Parcours prêt mais caché (drapeau `PLUS_OUVERT`) : rappel de fin d'essai (2 ou 3 jours avant), comparaison Gratuit / Plus, choix de l'abonnement avec prix, animation « Bienvenue dans Plus »
 - L'achat dans le store est un point d'accroche (`acheter()` dans `engine/abonnement.ts`), à brancher plus tard
 
+## 0.244.0 — 2026-12-25
+
+Espagnol : quatre packs B1, Santé (impératif tú), Opinions (indicatif ou subjonctif), Médias et technologie (imparfait) et Souvenirs et récits (passé et imparfait), environ 130 éléments et 24 exercices. Pas encore proposé dans les Réglages.
+
+- Relecture indépendante (non native) : 12 corrections (formes du présent, exemples)
+
 ## 0.243.0 — 2026-12-25
 
 Corrections : flèche et animation Braise sur « Commencer » de la tuile Préparer mon examen ; pictos de Réviser, Apprendre et Lire & parler en couleurs différentes ; la feuille du gel de série propose « Geler ma série » à partir des gels en réserve (plus d'achat direct, un lien vers la boutique s'il n'y en a plus) ; interrupteurs et curseur des Réglages redessinés (bouton rond centré, curseur lisible).
+
 
 ## 0.242.0 — 2026-12-25
 
