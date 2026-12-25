@@ -1,14 +1,21 @@
 # Changelog
 
-## 0.244.0 — 2026-12-25
+## 0.245.0 — 2026-12-25
 
 Lire & parler en anglais : dix conversations guidées (A1 à B1), une par histoire anglaise. Les visites anglaises passent de deux à trois temps (lire, parler, écrire). La traduction française est masquée quand l'interface est en anglais.
 
 - Relecture indépendante (non native) : 10 corrections de fautes « presque » ambiguës et d'une réplique incohérente
 
+## 0.244.0 — 2026-12-25
+
+Espagnol : quatre packs B1, Santé (impératif tú), Opinions (indicatif ou subjonctif), Médias et technologie (imparfait) et Souvenirs et récits (passé et imparfait), environ 130 éléments et 24 exercices. Pas encore proposé dans les Réglages.
+
+- Relecture indépendante (non native) : 12 corrections (formes du présent, exemples)
+
 ## 0.243.0 — 2026-12-25
 
 Corrections : flèche et animation Braise sur « Commencer » de la tuile Préparer mon examen ; pictos de Réviser, Apprendre et Lire & parler en couleurs différentes ; la feuille du gel de série propose « Geler ma série » à partir des gels en réserve (plus d'achat direct, un lien vers la boutique s'il n'y en a plus) ; interrupteurs et curseur des Réglages redessinés (bouton rond centré, curseur lisible).
+
 
 ## 0.242.0 — 2026-12-25
 
