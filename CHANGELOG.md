@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.236.0 — 2026-12-25
+
+Espagnol : pack A1 Nourriture (49 mots et expressions d'Espagne, leçon « gustar : me gusta, me gustan », 6 exercices). Pas encore proposé dans les Réglages.
+
+- Relecture indépendante (non native) : 11 corrections appliquées ; aller-retour de traduction : 0 écart
+
 ## 0.235.0 — 2026-12-25
 
 Les visites de Lire & parler ont toutes leurs trois temps : sept nouvelles conversations roumaines guidées (10 échanges chacune, trois réponses : juste, presque, faux), une par histoire. Lilia au marché, Nea Nicu dans la rutieră et sur la route de Soroca, le nașul au pețit et à la nuntă, Tania à la cafea, Andrei aux vendanges.
