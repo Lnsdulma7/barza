@@ -47,11 +47,29 @@ export function isLangCode(x: unknown): x is LangCode {
  */
 export type Localized = Partial<Record<LangCode, string>>
 
-let currentUiLang: LangCode = DEFAULT_UI_LANG
+/** Copie de la langue d'interface lisible tout de suite : les contenus chargés à l'import (scènes, histoires…) s'y règlent. */
+const UI_MIRROR_KEY = 'storklang.uiLang'
+export function bootUiLang(): LangCode {
+  try {
+    const v = globalThis.localStorage?.getItem(UI_MIRROR_KEY)
+    return isLangCode(v) ? v : DEFAULT_UI_LANG
+  } catch {
+    return DEFAULT_UI_LANG
+  }
+}
+/** Langue d'interface au démarrage de l'appli : celle des contenus traduits à l'import. */
+export const BOOT_UI_LANG: LangCode = bootUiLang()
+
+let currentUiLang: LangCode = BOOT_UI_LANG
 
 /** Langue de l'interface en cours (lue dans les réglages au démarrage ; français tant que rien d'autre n'existe). */
 export function setUiLang(lang: LangCode) {
   currentUiLang = lang
+  try {
+    globalThis.localStorage?.setItem(UI_MIRROR_KEY, lang)
+  } catch {
+    /* stockage indisponible : les contenus gardent leurs traductions françaises */
+  }
 }
 export function getUiLang(): LangCode {
   return currentUiLang

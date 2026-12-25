@@ -1,5 +1,6 @@
 // Packs de contenu → cartes de révision. Logique pure, testée dans tests/packs.test.ts.
 import type { ContentItem, Pack, PhraseItem, VocabItem } from './content-types'
+import { swapFrForEn } from './gloss'
 import { getTargetLang, getUiLang, type LangCode } from './langs'
 import { cardId, newCard, type StoredCard } from './srs'
 
@@ -32,30 +33,6 @@ export function withEnglishGlosses(pack: Pack): Pack {
     glossed.set(pack, out)
   }
   return out
-}
-
-/** Copie seulement ce qui change : un objet qui a `fr` et `en` en chaînes prend `en` à la place de `fr`. */
-function swapFrForEn(node: unknown): unknown {
-  if (Array.isArray(node)) {
-    let changed: unknown[] | undefined
-    node.forEach((v, i) => {
-      const r = swapFrForEn(v)
-      if (r !== v) (changed ??= node.slice())[i] = r
-    })
-    return changed ?? node
-  }
-  if (node && typeof node === 'object') {
-    const obj = node as Record<string, unknown>
-    let changed: Record<string, unknown> | undefined
-    for (const [k, v] of Object.entries(obj)) {
-      const r = swapFrForEn(v)
-      if (r !== v) (changed ??= { ...obj })[k] = r
-    }
-    const base = changed ?? obj
-    if (typeof base.fr === 'string' && typeof base.en === 'string' && base.en) return { ...base, fr: base.en }
-    return changed ?? node
-  }
-  return node
 }
 
 /** Compare deux versions semver simples (x.y.z). */

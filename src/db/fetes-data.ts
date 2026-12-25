@@ -8,15 +8,16 @@ import calendrierEn from '../../content/fetes/calendrier.en.json'
 import { BOOT_TARGET_LANG } from '../engine/langs'
 import type { Pack } from '../engine/content-types'
 import { feteAchievement, latestFeteDay, occurrencesBetween, pendingFete, type CalendrierFile, type Fete, type Occurrence } from '../engine/fetes'
+import { glossData } from '../engine/gloss'
 import { cardsToCreate, compareSemver, isCardItem, type CardItem } from '../engine/packs'
 import { db, type BarzaDB } from './db'
 
 /** Calendrier du monde choisi au démarrage (l'appli se recharge quand on change de langue apprise) : roumain, ou anglais. */
-export const CALENDRIER = (BOOT_TARGET_LANG === 'en' ? calendrierEn : calendrierRo) as CalendrierFile
+export const CALENDRIER = (BOOT_TARGET_LANG === 'en' ? calendrierEn : glossData(calendrierRo)) as CalendrierFile
 export const FETES: Fete[] = CALENDRIER.fetes
 
 const files = import.meta.glob<Pack>('/content/fetes/fete.*.json', { eager: true, import: 'default' })
-export const FETE_PACKS = new Map<string, Pack>(Object.values(files).map((p) => [p.pack.id, p]))
+export const FETE_PACKS = new Map<string, Pack>(Object.values(files).map((p) => [p.pack.id, glossData(p)]))
 
 /** Anniversaire de Léo (VALIDÉ : 7 août) quand le profil n'en a pas d'autre. */
 export const DEFAULT_BIRTHDAY = '08-07'

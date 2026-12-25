@@ -1,6 +1,7 @@
 <script lang="ts">
   // C3 · Fiche temps ou mode : formation, emplois, exemples. Maquette validée le 2026-12-09.
   import { t } from '../../i18n'
+  import { glossData } from '../../engine/gloss'
   import fichesFile from '../../../content/conjugaisons/fiches-temps.json'
   import { liveQuery } from 'dexie'
   import { tx, type Localized } from '../../engine/langs'
@@ -25,7 +26,7 @@
     etapes?: LessonStep[]
     retenir?: Localized
   }
-  const FICHES = fichesFile.fiches as Record<TenseId, Fiche>
+  const FICHES = glossData(fichesFile).fiches as Record<TenseId, Fiche>
 
   let { tense }: { tense: string } = $props()
   let tid = $derived((tense in TENSE_BY_ID ? tense : 'prezent') as TenseId)
