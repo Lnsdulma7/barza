@@ -2,6 +2,13 @@
 
 ## 0.233.0 — 2026-12-25
 
+Lire & parler, « la visite en trois temps » (choisi par Léo). La page propose une visite à la fois : lire l'histoire, parler avec le même personnage, puis écrire un texte sur le même sujet. Le bouton rouge est toujours la suite. Les visites suivantes et celles déjà faites sont à portée de pouce ; « Toutes les histoires » et « Mon journal » restent à un tap.
+
+- Seule l'histoire de Bunica a une conversation pour l'instant : les autres visites ont deux temps (lire, écrire), et l'anglais aussi. Les six autres conversations roumaines viendront dans une prochaine version
+- Chaque histoire roumaine a son sujet de journal (le journal ouvre `nouveau~sujet`) ; les autres histoires utilisent « Raconte l'histoire »
+- Une visite est finie quand l'histoire est lue, la conversation faite (s'il y en a une) et un texte écrit ; on peut choisir une autre visite à tout moment, rien n'est bloqué
+- Les tuiles « bientôt » (Jeux de rôle, Culture) quittent la page
+
 Contenu anglais, lot 10 : les 15 fêtes roumaines (texte de la fête, mots, phrases et exemples), le calendrier des fêtes et les 45 skins de fête ont une version anglaise. Avec une interface en anglais, ils s'affichent en anglais ; le français reste inchangé. Les 15 packs de fête passent à la version suivante pour que les installations existantes reçoivent la traduction.
 
 ## 0.232.0 — 2026-12-25

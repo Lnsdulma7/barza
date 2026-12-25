@@ -8,6 +8,7 @@
   import { allyShort } from '../../i18n/helpers'
   import { dayKey } from '../../engine/xp'
   import { correctedText, countSentences, journalLeft, JOURNAL_MAX_CHARS, parseCorrection, topicOf, verdictOf, type JournalCorrection, type JournalUsage } from '../../engine/journal'
+  import { topicKey } from '../../engine/visites'
   import { simulatedJournalProvider } from '../../engine/journal-ai'
   import { loadConvPrefs, setAiConsent } from '../../db/conversation-data'
   import { addJournalKeep, countJournalUse, getJournalEntry, loadJournalUsage, saveJournalEntry } from '../../db/journal-data'
@@ -17,6 +18,8 @@
   import InfoPage from '../conversation/InfoPage.svelte'
 
   let { id }: { id: string } = $props()
+  // « nouveau~vPiata » : un nouveau texte sur le sujet d'une visite de Lire & parler.
+  const [idBase, sujetVisite] = id.split('~')
   const day = dayKey(new Date())
   const nom = allyShort('bunica')
   const provider = simulatedJournalProvider()
@@ -26,7 +29,7 @@
   type Phase = 'charge' | 'ecrire' | 'consent' | 'reseau' | 'plafond' | 'attente' | 'resultat' | 'absent'
   let phase = $state<Phase>('charge')
   let entryId = $state<string | undefined>()
-  let prompt = $state(topicOf(new Date()))
+  let prompt = $state(sujetVisite ?? topicOf(new Date()))
   let text = $state('')
   let saved = ''
   let usage = $state<JournalUsage | undefined>()
@@ -43,7 +46,7 @@
     aiOn = !!prefs?.sim && prefs.consent !== false
     consent = prefs?.consent
     usage = u
-    entryId = id === 'nouveau' ? undefined : id
+    entryId = idBase === 'nouveau' ? undefined : idBase
     if (entryId) {
       const e = await getJournalEntry(entryId).catch(() => undefined)
       if (!e) { phase = 'absent'; return }
@@ -174,7 +177,7 @@
   <section class="page">
     <div class="top">
       {@render quit()}
-      <span class="tt">{t(`journal.sujets.${prompt}.titre` as MessageKey)}</span>
+      <span class="tt">{t(`journal.sujets.${topicKey(prompt)}.titre` as MessageKey)}</span>
     </div>
     <textarea bind:value={text} lang="ro" maxlength={JOURNAL_MAX_CHARS} placeholder={t('journal.placeholder')} aria-label={t('journal.zoneAria')} autocapitalize="sentences" autocorrect="off" spellcheck="false"></textarea>
     <p class="meta"><span>{t('journal.phrases', { n: sentences })}</span>{#if aiOn && left <= 1}<span>{t('journal.restantes', { n: left })}</span>{/if}</p>
