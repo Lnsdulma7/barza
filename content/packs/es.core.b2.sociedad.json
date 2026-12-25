@@ -1,0 +1,858 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "es",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "es.core.b2.sociedad",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Société et citoyenneté"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:sociedad",
+      "gram:subjuntivo"
+    ],
+    "reviewedAt": "2026-12-25",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-25",
+        "note": "Création : 30 mots et expressions de la société (espagnol d'Espagne), 1 leçon (doute et négation) et 6 exercices. Relecture indépendante (non native) : 9 corrections (leçons, exemples, réponses acceptées)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.es.sociedad.sociedad",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "sociedad",
+      "fr": "société",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La sociedad española ha cambiado mucho.",
+          "fr": "La société espagnole a beaucoup changé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sociedad.ciudadano",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "ciudadano",
+      "fr": "citoyen",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Los ciudadanos exigen cambios.",
+          "fr": "Les citoyens exigent des changements."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sociedad.gobierno",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "gobierno",
+      "fr": "gouvernement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "El gobierno aprobó una nueva ley.",
+          "fr": "Le gouvernement a approuvé une nouvelle loi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sociedad.ley",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "ley",
+      "fr": "loi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La ley entra en vigor mañana.",
+          "fr": "La loi entre en vigueur demain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sociedad.derecho",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "derecho",
+      "fr": "droit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Todos tenemos derecho a la educación.",
+          "fr": "Nous avons tous droit à l'éducation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sociedad.desigualdad",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "desigualdad",
+      "fr": "inégalité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La desigualdad preocupa a muchos.",
+          "fr": "L'inégalité préoccupe beaucoup de gens."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sociedad.inmigrante",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "inmigrante",
+      "fr": "immigré",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Muchos inmigrantes viven en la ciudad.",
+          "fr": "Beaucoup d'immigrés vivent dans la ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sociedad.vivienda",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "vivienda",
+      "fr": "logement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "El precio de la vivienda es altísimo.",
+          "fr": "Le prix du logement est très élevé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sociedad.sindicato",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "sindicato",
+      "fr": "syndicat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "El sindicato convoca una huelga.",
+          "fr": "Le syndicat appelle à la grève."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sociedad.huelga",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "huelga",
+      "fr": "grève",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Hay huelga de transporte mañana.",
+          "fr": "Il y a grève des transports demain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sociedad.eleccion",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "elección",
+      "fr": "élection",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Las elecciones son en noviembre.",
+          "fr": "Les élections ont lieu en novembre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sociedad.voto",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "voto",
+      "fr": "vote",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Cada voto cuenta.",
+          "fr": "Chaque voix compte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sociedad.votar",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "votar",
+      "fr": "voter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Voto en las elecciones locales.",
+          "fr": "Je vote aux élections locales."
+        }
+      ],
+      "forms": {
+        "present": "voto"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sociedad.reclamar",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "reclamar",
+      "fr": "réclamer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Reclamo mis derechos.",
+          "fr": "Je réclame mes droits."
+        }
+      ],
+      "forms": {
+        "present": "reclamo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sociedad.manifestarse",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "manifestarse",
+      "fr": "manifester",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Me manifiesto contra la reforma.",
+          "fr": "Je manifeste contre la réforme."
+        }
+      ],
+      "forms": {
+        "present": "manifiesto"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sociedad.aprobar-ley",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "aprobar",
+      "fr": "adopter (une loi)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "El Congreso aprueba la ley.",
+          "fr": "Le Congrès adopte la loi."
+        }
+      ],
+      "forms": {
+        "present": "aprueba"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sociedad.denunciar",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "denunciar",
+      "fr": "dénoncer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Denuncio una injusticia.",
+          "fr": "Je dénonce une injustice."
+        }
+      ],
+      "forms": {
+        "present": "denuncio"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sociedad.integrar",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "integrar",
+      "fr": "intégrer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Quieren integrar a los recién llegados.",
+          "fr": "Ils veulent intégrer les nouveaux arrivants."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sociedad.justo",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "justo",
+      "fr": "juste, équitable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Es un reparto justo.",
+          "fr": "C'est un partage équitable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sociedad.injusto",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "injusto",
+      "fr": "injuste",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Me parece muy injusto.",
+          "fr": "Cela me semble très injuste."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sociedad.igualitario",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "igualitario",
+      "fr": "égalitaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Queremos una sociedad más igualitaria.",
+          "fr": "Nous voulons une société plus égalitaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.sociedad.publico",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "público",
+      "fr": "public",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "La sanidad pública es gratuita.",
+          "fr": "La santé publique est gratuite."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.sociedad.a-mi-modo-de-ver",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "A mi modo de ver…",
+      "fr": "À mon sens…",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "A mi modo de ver, la ley es injusta.",
+          "fr": "À mon sens, la loi est injuste."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.sociedad.no-dudo-que",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "No dudo que tienes razón.",
+      "fr": "Je ne doute pas que tu as raison.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "No dudo que tienes razón en esto.",
+          "fr": "Je ne doute pas que tu as raison là-dessus."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.sociedad.dudo-que",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "Dudo que lo consigan.",
+      "fr": "Je doute qu'ils y arrivent.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Dudo que lo consigan este año.",
+          "fr": "Je doute qu'ils y arrivent cette année."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.sociedad.es-cierto-que",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "Es cierto que…",
+      "fr": "Il est vrai que…",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Es cierto que la vida es cara.",
+          "fr": "Il est vrai que la vie est chère."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.sociedad.no-es-cierto",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "No es cierto que sea fácil.",
+      "fr": "Il n'est pas vrai que ce soit facile.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "No es cierto que sea fácil encontrar piso.",
+          "fr": "Il n'est pas vrai qu'il soit facile de trouver un appartement."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.sociedad.es-necesario-que",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "Es necesario que cambie.",
+      "fr": "Il faut que cela change.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "soutenu",
+      "examples": [
+        {
+          "text": "Es necesario que cambie la ley.",
+          "fr": "Il faut que la loi change."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.sociedad.a-favor",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "Estoy a favor.",
+      "fr": "Je suis pour.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Yo estoy a favor de la reforma.",
+          "fr": "Moi, je suis pour la réforme."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.sociedad.en-contra",
+      "level": "B2",
+      "tags": [
+        "theme:sociedad"
+      ],
+      "text": "Estoy en contra.",
+      "fr": "Je suis contre.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Yo estoy en contra de la reforma.",
+          "fr": "Moi, je suis contre la réforme."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.es.dudar-negar",
+      "level": "B2",
+      "tags": [
+        "gram:subjuntivo"
+      ],
+      "fr": "Douter ou nier : le subjonctif",
+      "title": {
+        "fr": "Douter ou nier : le subjonctif"
+      },
+      "teaser": "dudo que · no creo que · es cierto que",
+      "body": {
+        "fr": "- **Doute, négation, jugement** : on emploie le subjonctif après : *dudo que*, *no creo que*, *no pienso que*, *no es cierto que*, *es posible que*, *es raro que*, *me sorprende que*, *es una pena que*.\n- **Certitude** : indicatif après *es cierto que*, *está claro que*, *no dudo que*, *creo que*, *pienso que* : *Es cierto que la vida es cara.* *No dudo que tienes razón.*\n- *Dudo que* + subjonctif (*Dudo que lo consigan.*), mais *no dudo que* + indicatif.\n- Pour un jugement ou une émotion : *Me alegro de que vengas. Es una pena que no puedas.* (subjonctif).\n- **Aucun** subjonctif si le sujet reste le même : *Dudo poder ir.*"
+      },
+      "idea": {
+        "fr": "En français, « je doute qu'il vienne » demande le subjonctif, comme « je ne crois pas qu'il vienne ». En espagnol, la même logique : le doute et la négation appellent le subjonctif ; la certitude, l'indicatif."
+      },
+      "examples": [
+        {
+          "text": "Dudo que lo consigan.",
+          "fr": "Je doute qu'ils y arrivent."
+        },
+        {
+          "text": "No dudo que tienes razón.",
+          "fr": "Je ne doute pas que tu as raison."
+        },
+        {
+          "text": "Es cierto que la vida es cara.",
+          "fr": "Il est vrai que la vie est chère."
+        },
+        {
+          "text": "Me alegro de que vengas.",
+          "fr": "Je suis content que tu viennes."
+        }
+      ],
+      "pitfall": {
+        "fr": "On compare *dudo que* (+ subjonctif) et *no dudo que* (+ indicatif) : le sens s'inverse avec la négation. Et *es verdad que* se construit avec l'indicatif, mais *no es verdad que* avec le subjonctif."
+      },
+      "exercises": [
+        "ex.es.dudar-01",
+        "ex.es.dudar-02",
+        "ex.es.dudar-03",
+        "ex.es.dudar-04",
+        "ex.es.dudar-05",
+        "ex.es.dudar-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.dudar-01",
+      "level": "B2",
+      "tags": [
+        "gram:subjuntivo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le subjonctif de *conseguir*."
+      },
+      "prompt": "Dudo que lo {{consigan}}.",
+      "fr": "Je doute qu'ils y arrivent.",
+      "accept": {
+        "1": [
+          "consigan"
+        ]
+      },
+      "explain": {
+        "fr": "Après *dudo que* : subjonctif."
+      },
+      "see": [
+        "gram.es.dudar-negar"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.dudar-02",
+      "level": "B2",
+      "tags": [
+        "gram:subjuntivo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'indicatif de *tener*."
+      },
+      "prompt": "No dudo que {{tienes}} razón.",
+      "fr": "Je ne doute pas que tu as raison.",
+      "accept": {
+        "1": [
+          "tienes"
+        ]
+      },
+      "explain": {
+        "fr": "Après *no dudo que* : indicatif."
+      },
+      "see": [
+        "gram.es.dudar-negar"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.dudar-03",
+      "level": "B2",
+      "tags": [
+        "gram:subjuntivo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'indicatif de *ser*."
+      },
+      "prompt": "Es cierto que la vida {{es}} cara.",
+      "fr": "Il est vrai que la vie est chère.",
+      "accept": {
+        "1": [
+          "es"
+        ]
+      },
+      "explain": {
+        "fr": "Après *es cierto que* : indicatif."
+      },
+      "see": [
+        "gram.es.dudar-negar"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.dudar-04",
+      "level": "B2",
+      "tags": [
+        "gram:subjuntivo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le subjonctif de *ser*."
+      },
+      "prompt": "No es cierto que {{sea}} fácil.",
+      "fr": "Il n'est pas vrai que ce soit facile.",
+      "accept": {
+        "1": [
+          "sea"
+        ]
+      },
+      "explain": {
+        "fr": "Après *no es cierto que* : subjonctif."
+      },
+      "see": [
+        "gram.es.dudar-negar"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.dudar-05",
+      "level": "B2",
+      "tags": [
+        "gram:subjuntivo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le subjonctif de *venir*."
+      },
+      "prompt": "Me alegro de que {{vengas}}.",
+      "fr": "Je suis content que tu viennes.",
+      "accept": {
+        "1": [
+          "vengas"
+        ]
+      },
+      "explain": {
+        "fr": "Après une émotion + *que* : subjonctif."
+      },
+      "see": [
+        "gram.es.dudar-negar"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.dudar-06",
+      "level": "B2",
+      "tags": [
+        "gram:subjuntivo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le subjonctif de *poder*."
+      },
+      "prompt": "Es una pena que no {{puedas}}.",
+      "fr": "C'est dommage que tu ne puisses pas.",
+      "accept": {
+        "1": [
+          "puedas"
+        ]
+      },
+      "explain": {
+        "fr": "Après un jugement : subjonctif ; *poder* → *puedas*."
+      },
+      "see": [
+        "gram.es.dudar-negar"
+      ]
+    }
+  ]
+}
