@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.242.0 — 2026-12-25
+
+Espagnol : quatre packs A2, Loisirs (passé régulier), Voyage (futur proche), Émotions (ser et estar) et Administration (impératif poli), environ 130 éléments et 24 exercices. Pas encore proposé dans les Réglages.
+
+- Relecture indépendante (non native) : 8 corrections (formes, exemples, leçons)
+
 ## 0.241.0 — 2026-12-25
 
 Espagnol : deux packs A2, Logement et quartier (leçon comparatif) et Achats et magasins (leçon quantité), 75 éléments et 12 exercices. Pas encore proposé dans les Réglages.

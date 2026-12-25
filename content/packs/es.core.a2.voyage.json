@@ -1,0 +1,789 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "es",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "es.core.a2.voyage",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Voyage et hôtel"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:voyage",
+      "gram:futuro-proximo"
+    ],
+    "reviewedAt": "2026-12-25",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-25",
+        "note": "Création : 27 mots et expressions du voyage (espagnol d'Espagne), 1 leçon (ir a + infinitif) et 6 exercices. Relecture indépendante (non native) : formes du présent harmonisées, leçons précisées."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.es.voyage.viaje",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "viaje",
+      "fr": "voyage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mi viaje a Sevilla es en mayo.",
+          "fr": "Mon voyage à Séville est en mai."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.voyage.maleta",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "maleta",
+      "fr": "valise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Preparo la maleta.",
+          "fr": "Je prépare la valise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.voyage.billete",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "billete",
+      "fr": "billet (de transport)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Compro un billete de tren.",
+          "fr": "J'achète un billet de train."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.voyage.reserva",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "reserva",
+      "fr": "réservation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Tengo una reserva para dos noches.",
+          "fr": "J'ai une réservation pour deux nuits."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.voyage.pasaporte",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "pasaporte",
+      "fr": "passeport",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "No encuentro mi pasaporte.",
+          "fr": "Je ne trouve pas mon passeport."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.voyage.aeropuerto",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "aeropuerto",
+      "fr": "aéroport",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Voy al aeropuerto en taxi.",
+          "fr": "Je vais à l'aéroport en taxi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.voyage.vuelo",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "vuelo",
+      "fr": "vol",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mi vuelo sale a las siete.",
+          "fr": "Mon vol part à sept heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.voyage.estacion",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "estación",
+      "fr": "gare ; station",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La estación está cerca.",
+          "fr": "La gare est proche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.voyage.hotel",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "hotel",
+      "fr": "hôtel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Reservo un hotel en el centro.",
+          "fr": "Je réserve un hôtel dans le centre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.voyage.habitacion",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "habitación",
+      "fr": "chambre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La habitación tiene vistas al mar.",
+          "fr": "La chambre a vue sur la mer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.voyage.mapa",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "mapa",
+      "fr": "carte, plan",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Miro el mapa del metro.",
+          "fr": "Je regarde le plan du métro."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.voyage.turista",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "turista",
+      "fr": "touriste (« el / la turista »)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Hay muchos turistas en Granada.",
+          "fr": "Il y a beaucoup de touristes à Grenade."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.voyage.guia",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "guía",
+      "fr": "guide (personne)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "El guía habla francés.",
+          "fr": "Le guide parle français."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.voyage.equipaje",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "equipaje",
+      "fr": "bagages",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mi equipaje es pequeño.",
+          "fr": "Mes bagages sont petits."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.voyage.retraso",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "retraso",
+      "fr": "retard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "El tren lleva retraso.",
+          "fr": "Le train est en retard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.voyage.visitar",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "visitar",
+      "fr": "visiter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Visitamos la Alhambra.",
+          "fr": "Nous visitons l'Alhambra."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.voyage.reservar",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "reservar",
+      "fr": "réserver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Reservo una mesa para dos.",
+          "fr": "Je réserve une table pour deux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.voyage.llegar",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "llegar",
+      "fr": "arriver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Llegamos a las ocho.",
+          "fr": "Nous arrivons à huit heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.voyage.perder",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "perder",
+      "fr": "perdre ; rater",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Pierdo el tren.",
+          "fr": "Je rate le train."
+        }
+      ],
+      "forms": {
+        "present": "pierdo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.voyage.lejos",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "lejos",
+      "fr": "loin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "El hotel está lejos.",
+          "fr": "L'hôtel est loin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.voyage.cerca",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "cerca",
+      "fr": "près",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "La playa está cerca.",
+          "fr": "La plage est proche."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.voyage.voy-a-viajar",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "Voy a viajar a Barcelona.",
+      "fr": "Je vais voyager à Barcelone.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "El mes que viene voy a viajar a Barcelona.",
+          "fr": "Le mois prochain, je vais voyager à Barcelone."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.voyage.una-habitacion",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "Quisiera una habitación doble.",
+      "fr": "Je voudrais une chambre double.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Buenas tardes, quisiera una habitación doble.",
+          "fr": "Bonsoir, je voudrais une chambre double."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.voyage.a-que-hora-sale",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "¿A qué hora sale el tren?",
+      "fr": "À quelle heure part le train ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Perdone, ¿a qué hora sale el tren?",
+          "fr": "Excusez-moi, à quelle heure part le train ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.voyage.donde-estacion",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "¿Dónde está la estación?",
+      "fr": "Où est la gare ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Perdone, ¿dónde está la estación?",
+          "fr": "Excusez-moi, où est la gare ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.voyage.buen-viaje",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "¡Buen viaje!",
+      "fr": "Bon voyage !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Adiós, ¡buen viaje!",
+          "fr": "Au revoir, bon voyage !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.voyage.cuanto-tarda",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "¿Cuánto se tarda?",
+      "fr": "Combien de temps faut-il ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "¿Cuánto se tarda en llegar al centro?",
+          "fr": "Combien de temps faut-il pour arriver au centre ?"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.es.ir-a-infinitivo",
+      "level": "A2",
+      "tags": [
+        "gram:futuro-proximo"
+      ],
+      "fr": "Le futur proche",
+      "title": {
+        "fr": "Le futur proche"
+      },
+      "teaser": "voy a viajar · vamos a comer",
+      "body": {
+        "fr": "- Pour parler de ce qu'on va faire : **ir** (au présent) + **a** + infinitif.\n- *Voy a viajar a Barcelona.* (Je vais voyager à Barcelone.)\n- *¿Vas a comer aquí?* (Tu vas manger ici ?)\n- *Mañana vamos a visitar el museo.* (Demain, nous allons visiter le musée.)\n- On garde toujours **a** entre *ir* et l'infinitif."
+      },
+      "idea": {
+        "fr": "En français : « je vais + infinitif ». En espagnol, c'est presque pareil, avec un petit mot en plus : *voy **a** + infinitif*. Ce *a* est obligatoire."
+      },
+      "examples": [
+        {
+          "text": "Voy a viajar a Barcelona.",
+          "fr": "Je vais voyager à Barcelone."
+        },
+        {
+          "text": "¿Vas a comer aquí?",
+          "fr": "Tu vas manger ici ?"
+        },
+        {
+          "text": "Ella va a reservar un hotel.",
+          "fr": "Elle va réserver un hôtel."
+        },
+        {
+          "text": "Vamos a visitar el museo.",
+          "fr": "Nous allons visiter le musée."
+        }
+      ],
+      "pitfall": {
+        "fr": "N'oublie pas **a** : *voy viajar* est faux. Ne le confonds pas avec « aller quelque part » : *voy a Madrid* (je vais à Madrid) et *voy a viajar* (je vais voyager)."
+      },
+      "exercises": [
+        "ex.es.iraf-01",
+        "ex.es.iraf-02",
+        "ex.es.iraf-03",
+        "ex.es.iraf-04",
+        "ex.es.iraf-05",
+        "ex.es.iraf-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.iraf-01",
+      "level": "A2",
+      "tags": [
+        "gram:futuro-proximo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète le futur proche."
+      },
+      "prompt": "{{Voy}} a viajar a Barcelona.",
+      "fr": "Je vais voyager à Barcelone.",
+      "accept": {
+        "1": [
+          "voy"
+        ]
+      },
+      "explain": {
+        "fr": "« Yo » avec *ir* : *voy*."
+      },
+      "see": [
+        "gram.es.ir-a-infinitivo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.iraf-02",
+      "level": "A2",
+      "tags": [
+        "gram:futuro-proximo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète le futur proche."
+      },
+      "prompt": "¿{{Vas}} a comer aquí?",
+      "fr": "Tu vas manger ici ?",
+      "accept": {
+        "1": [
+          "vas"
+        ]
+      },
+      "explain": {
+        "fr": "« Tú » avec *ir* : *vas*."
+      },
+      "see": [
+        "gram.es.ir-a-infinitivo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.iraf-03",
+      "level": "A2",
+      "tags": [
+        "gram:futuro-proximo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète le futur proche."
+      },
+      "prompt": "Ella va {{a}} reservar un hotel.",
+      "fr": "Elle va réserver un hôtel.",
+      "accept": {
+        "1": [
+          "a"
+        ]
+      },
+      "explain": {
+        "fr": "Entre *ir* et l'infinitif, on met *a*."
+      },
+      "see": [
+        "gram.es.ir-a-infinitivo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.iraf-04",
+      "level": "A2",
+      "tags": [
+        "gram:futuro-proximo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète le futur proche."
+      },
+      "prompt": "{{Vamos}} a visitar el museo.",
+      "fr": "Nous allons visiter le musée.",
+      "accept": {
+        "1": [
+          "vamos"
+        ]
+      },
+      "explain": {
+        "fr": "« Nosotros » avec *ir* : *vamos*."
+      },
+      "see": [
+        "gram.es.ir-a-infinitivo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.iraf-05",
+      "level": "A2",
+      "tags": [
+        "gram:futuro-proximo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète le futur proche."
+      },
+      "prompt": "Ellos van a {{salir}} mañana.",
+      "fr": "Ils vont sortir demain.",
+      "accept": {
+        "1": [
+          "salir"
+        ]
+      },
+      "explain": {
+        "fr": "Après *ir a*, le verbe reste à l'infinitif."
+      },
+      "see": [
+        "gram.es.ir-a-infinitivo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.iraf-06",
+      "level": "A2",
+      "tags": [
+        "gram:futuro-proximo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète le futur proche."
+      },
+      "prompt": "Vosotros {{vais}} a llegar tarde.",
+      "fr": "Vous allez arriver en retard.",
+      "accept": {
+        "1": [
+          "vais"
+        ]
+      },
+      "explain": {
+        "fr": "« Vosotros » avec *ir* : *vais*."
+      },
+      "see": [
+        "gram.es.ir-a-infinitivo"
+      ]
+    }
+  ]
+}

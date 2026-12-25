@@ -26,9 +26,9 @@ const EN_THEMES: Record<string, string[]> = {
 
 /** Thème des leçons d'espagnol (`gram.es.<slug>`), regroupées comme celles de l'anglais. */
 const ES_THEMES: Record<string, string[]> = {
-  esbase: ['ser-present', 'tener-present', 'gustar-present', 'hora-ser', 'hay-present', 'poder-present', 'estar-lugar', 'doler-present', 'tiempo-hace', 'ir-presente', 'adjetivos-genero', 'presente-regular', 'comparativos', 'mucho-poco'],
-  estiempos: ['perfecto-compuesto'],
-  esmodo: [],
+  esbase: ['ser-present', 'tener-present', 'gustar-present', 'hora-ser', 'hay-present', 'poder-present', 'estar-lugar', 'doler-present', 'tiempo-hace', 'ir-presente', 'adjetivos-genero', 'presente-regular', 'comparativos', 'mucho-poco', 'ir-a-infinitivo', 'ser-estar'],
+  estiempos: ['perfecto-compuesto', 'preterito-regular'],
+  esmodo: ['imperativo-usted'],
 }
 
 export function themeOfLesson(id: string): string {
