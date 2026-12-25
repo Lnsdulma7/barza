@@ -7,9 +7,12 @@ import type { Localized } from './langs'
 export type RoAllyId = 'bunica' | 'nanas' | 'cumatra' | 'andrei' | 'nicu' | 'lilia'
 /** Alliés du monde anglais (voyage.en.json). */
 export type EnAllyId = 'peggy' | 'olly' | 'rosie' | 'dev' | 'morwenna' | 'hamish'
-export type AllyId = RoAllyId | EnAllyId
+/** Alliés du monde espagnol (voyage.es.json). */
+export type EsAllyId = 'carmen' | 'paco' | 'lola' | 'jordi' | 'nerea' | 'xoan'
+export type AllyId = RoAllyId | EnAllyId | EsAllyId
 export const ALLY_IDS: AllyId[] = ['andrei', 'nicu', 'lilia', 'bunica', 'cumatra', 'nanas']
 export const EN_ALLY_IDS: EnAllyId[] = ['peggy', 'olly', 'rosie', 'dev', 'morwenna', 'hamish']
+export const ES_ALLY_IDS: EsAllyId[] = ['carmen', 'paco', 'lola', 'jordi', 'nerea', 'xoan']
 export type IconId = 'sac' | 'carnet' | 'bol' | 'parchemin'
 /** Icônes de culture du monde anglais (assets/icones/en-<nom>.svg). */
   | 'horloge' | 'bois' | 'arc' | 'peniche' | 'pont' | 'phare' | 'mur' | 'chardon'
@@ -87,7 +90,7 @@ const RO_SPACE = /\s[!?:;]/
 export function validateVoyage(v: VoyageFile): string[] {
   const errs: string[] = []
   const allyIds = new Set(v.allies.map((a) => a.id))
-  const expected = v.allies.some((a) => (EN_ALLY_IDS as string[]).includes(a.id)) ? EN_ALLY_IDS : ALLY_IDS
+  const expected: AllyId[] = v.allies.some((a) => (EN_ALLY_IDS as string[]).includes(a.id)) ? EN_ALLY_IDS : v.allies.some((a) => (ES_ALLY_IDS as string[]).includes(a.id)) ? ES_ALLY_IDS : ALLY_IDS
   for (const id of expected) if (!allyIds.has(id)) errs.push(`allié manquant : ${id}`)
   if (v.stages[0]?.xp !== 0) errs.push('la première étape doit être à 0 XP')
   const seen = new Set<string>()
