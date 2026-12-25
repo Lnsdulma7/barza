@@ -1,6 +1,6 @@
 <script lang="ts">
   import { t } from '../../i18n'
-  import { getTargetLang, tx } from '../../engine/langs'
+  import { getTargetLang, quoted, tx } from '../../engine/langs'
   import { placementFor } from '../../engine/placement'
   import { endFlow } from '../jour/apprendre'
   // L0 · Apprendre en « escalier » (choisi par Léo le 2026-12-19, planche « Réviser et Apprendre ») :
@@ -213,7 +213,7 @@
   {#if boss}
     <div class="boss">
       <img src={bossSprite(boss.id, $bossWins?.has(boss.id) ? 'vaincu' : 'defi')} alt="" width="64" height="68" />
-      <span><b>{boss.title}</b><span lang="ro" class="ro">„{boss.intro.ro}”</span></span>
+      <span><b>{boss.title}</b><span lang="ro" class="ro">{quoted(boss.intro.ro)}</span></span>
     </div>
   {/if}
 {/snippet}

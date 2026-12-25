@@ -21,6 +21,7 @@
 <style>
   .mins { display: flex; flex-direction: column; gap: 8px; }
   .min { display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 6px 14px; background: var(--surface); border: 2px solid var(--line); border-radius: 16px; cursor: pointer; }
+  .n small { margin-left: 3px; }
   .n { font-family: var(--font-title); font-size: 22px; font-weight: 800; min-width: 62px; }
   .n small { font-size: 12px; font-weight: 600; color: var(--text-2); }
   .d { flex: 1; font-size: 14px; color: var(--text-2); }
