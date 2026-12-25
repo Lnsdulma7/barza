@@ -102,6 +102,8 @@ export interface Profile {
   journalAi?: import('../engine/journal').JournalUsage
   /** Salle des trophées (v0.47) : victoires comptées par trophée, revanches, duels parfaits, fêtes par année. */
   trophees?: import('../engine/trophees').TropheesState
+  /** « Préparer mon examen » : préparation en cours, par langue apprise. Absent = aucune. */
+  examen?: import('../engine/examen').ExamStates
 }
 export interface Achievement { id: string; at: Date }
 /** Objectif « je peux… » (M2). `by` : qui l'a coché ; `off` : décoché par moi (l'app ne le recoche plus). */

@@ -52,6 +52,8 @@
   import SessionJour from './ui/jour/SessionJour.svelte'
   import Marche from './ui/jour/Marche.svelte'
   import Duel from './ui/duel/Duel.svelte'
+  import ExamSession from './ui/examen/ExamSession.svelte'
+  import ExamWizard from './ui/examen/ExamWizard.svelte'
   import Recompense from './ui/voyage/Recompense.svelte'
   import Sac from './ui/coeurs/Sac.svelte'
   import JeuDuJour from './ui/minijeu/JeuDuJour.svelte'
@@ -90,7 +92,7 @@
   let inSession = $derived(
     onboarding.open ||
       (route.tab === 'reviser' && (route.sub === 'session' || route.sub === 'douce' || route.sub === 'quiz')) ||
-      (route.tab === 'accueil' && /^(jeu|jour|marche|duel)(\/|$)/.test(route.sub)) ||
+      (route.tab === 'accueil' && /^(jeu|jour|marche|duel|examen)(\/|$)/.test(route.sub)) ||
       (route.tab === 'profil' && route.sub.startsWith('coffre/')) ||
       (route.tab === 'lire' && (ORAL_OUVERT ? /^(histoire|repeter|conversation|journal)\// : /^(histoire|conversation|journal)\//).test(route.sub)) ||
       (route.tab === 'apprendre' &&
@@ -169,6 +171,10 @@
       {#key route.sub}<JeuDuJour force={route.sub.slice(4)} />{/key}
     {:else if route.sub === 'jour' || route.sub.startsWith('jour/')}
       {#key route.sub}<SessionJour />{/key}
+    {:else if route.sub === 'examen/session'}
+      <ExamSession />
+    {:else if route.sub === 'examen' || route.sub.startsWith('examen/')}
+      <ExamWizard step={route.sub.slice(7)} />
     {:else if route.sub === 'duel'}
       <Duel />
     {:else if route.sub.startsWith('marche/')}

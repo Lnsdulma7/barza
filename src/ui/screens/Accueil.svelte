@@ -51,6 +51,16 @@
   import TonNiveau from '../accueil/TonNiveau.svelte'
   import { pair, phrase } from '../../engine/phrases-langue'
   import { getTargetLang } from '../../engine/langs'
+  import ExamBadge from '../examen/ExamBadge.svelte'
+  import ExamCard from '../examen/ExamCard.svelte'
+  import ExamTile from '../examen/ExamTile.svelte'
+  import { examLive } from '../../db/examen-data'
+  import { examPhase } from '../../engine/examen'
+  // Préparation d'examen : la session violette remplace le fil du jour (progression normale en pause) ; après la date, on demande des nouvelles.
+  const exam = examLive()
+  let examP = $derived(examPhase($exam?.state, dayKey(new Date())))
+  let examOffert = $derived(!!$exam?.subjects.length && examP === 'aucun')
+  let tuileExamen = $state<HTMLElement>()
   // Langue apprise et niveau affichés dans la pastille (B1 : niveau de Léo en roumain ; une langue neuve commence à A1).
   const cible = getTargetLang()
   const niveauCible = cible === 'ro' ? 'B1' : 'A1'
@@ -99,7 +109,7 @@
   let filRef = $state<{ playH2: () => Promise<void> }>()
   let h2 = $state(false)
   $effect(() => {
-    if (feteVue || feteFin || step !== 'fini' || !duel) return
+    if (feteVue || feteFin || step !== 'fini' || !duel || !$exam || examP !== 'aucun') return
     feteVue = true
     lsSet(`barza.fete.fin.${day}`)
     if (duel.state === 'dispo') feteFin = true
@@ -331,7 +341,9 @@
   {:else}
     <!-- Accueil « bento » (VALIDÉ le 2026-12-20) : la session du jour d'abord, puis la scène (ciel vide rogné), puis le reste. -->
     {#if feteFin && duel}<FeteFin {duel} onduel={feteDuel} onlater={() => void feteLater()} />{/if}
-    {#if $chemin}
+    {#if examP !== 'aucun' && $exam?.state}
+      <ExamCard ctx={$exam} state={$exam.state} phase={examP} />
+    {:else if $chemin && $exam}
       <FilDuJour state={$chemin.state} {step} jour={jourCta} fete={menuFil}
         apprendre={startApprendreOuFete} quiz={startQuiz}
         {duel} hold={feteFin || h2 || (!feteVue && step === 'fini')} bind:this={filRef} />
@@ -373,6 +385,10 @@
     {/if}
     {#if chest}{@render ruban()}{/if}
     <ProchaineFete />
+    {#if examOffert}
+      <ExamTile bind:el={tuileExamen} />
+      <ExamBadge tile={tuileExamen} />
+    {/if}
   {/if}
 </section>
 
