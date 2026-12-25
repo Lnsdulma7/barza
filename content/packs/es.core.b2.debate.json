@@ -1,0 +1,793 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "es",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "es.core.b2.debate",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Débat et argumentation"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:debate",
+      "gram:concesivas"
+    ],
+    "reviewedAt": "2026-12-25",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-25",
+        "note": "Création : 27 mots et expressions du débat (espagnol d'Espagne), 1 leçon (aunque) et 6 exercices. Relecture indépendante (non native) : 9 corrections (leçons, exemples, réponses acceptées)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.es.debate.argumento",
+      "level": "B2",
+      "tags": [
+        "theme:debate"
+      ],
+      "text": "argumento",
+      "fr": "argument",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Es un argumento muy sólido.",
+          "fr": "C'est un argument très solide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.debate.punto-de-vista",
+      "level": "B2",
+      "tags": [
+        "theme:debate"
+      ],
+      "text": "punto de vista",
+      "fr": "point de vue",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Cada uno tiene su punto de vista.",
+          "fr": "Chacun a son point de vue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.debate.postura",
+      "level": "B2",
+      "tags": [
+        "theme:debate"
+      ],
+      "text": "postura",
+      "fr": "position, posture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Mantengo mi postura.",
+          "fr": "Je maintiens ma position."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.debate.conclusion",
+      "level": "B2",
+      "tags": [
+        "theme:debate"
+      ],
+      "text": "conclusión",
+      "fr": "conclusion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Llego a la misma conclusión.",
+          "fr": "J'arrive à la même conclusion."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.debate.prejuicio",
+      "level": "B2",
+      "tags": [
+        "theme:debate"
+      ],
+      "text": "prejuicio",
+      "fr": "préjugé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Tiene muchos prejuicios.",
+          "fr": "Il a beaucoup de préjugés."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.debate.polemica",
+      "level": "B2",
+      "tags": [
+        "theme:debate"
+      ],
+      "text": "polémica",
+      "fr": "polémique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Hay mucha polémica sobre este tema.",
+          "fr": "Il y a beaucoup de polémique sur ce sujet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.debate.malentendido",
+      "level": "B2",
+      "tags": [
+        "theme:debate"
+      ],
+      "text": "malentendido",
+      "fr": "malentendu",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Fue un malentendido.",
+          "fr": "Ce fut un malentendu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.debate.defender",
+      "level": "B2",
+      "tags": [
+        "theme:debate"
+      ],
+      "text": "defender",
+      "fr": "défendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Defiendo mi opinión.",
+          "fr": "Je défends mon opinion."
+        }
+      ],
+      "forms": {
+        "present": "defiendo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.debate.rebatir",
+      "level": "B2",
+      "tags": [
+        "theme:debate"
+      ],
+      "text": "rebatir",
+      "fr": "réfuter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Rebato tu argumento.",
+          "fr": "Je réfute ton argument."
+        }
+      ],
+      "forms": {
+        "present": "rebato"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.debate.admitir",
+      "level": "B2",
+      "tags": [
+        "theme:debate"
+      ],
+      "text": "admitir",
+      "fr": "admettre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Admito que me equivoqué.",
+          "fr": "J'admets que je me suis trompé."
+        }
+      ],
+      "forms": {
+        "present": "admito"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.debate.convencer",
+      "level": "B2",
+      "tags": [
+        "theme:debate"
+      ],
+      "text": "convencer",
+      "fr": "convaincre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Intento convencerlo.",
+          "fr": "J'essaie de le convaincre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.debate.insistir",
+      "level": "B2",
+      "tags": [
+        "theme:debate"
+      ],
+      "text": "insistir",
+      "fr": "insister",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Insisto en que vengas.",
+          "fr": "J'insiste pour que tu viennes."
+        }
+      ],
+      "forms": {
+        "present": "insisto"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.debate.equivocarse",
+      "level": "B2",
+      "tags": [
+        "theme:debate"
+      ],
+      "text": "equivocarse",
+      "fr": "se tromper",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Me equivoco muchas veces.",
+          "fr": "Je me trompe souvent."
+        }
+      ],
+      "forms": {
+        "present": "equivoco"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.debate.aclarar",
+      "level": "B2",
+      "tags": [
+        "theme:debate"
+      ],
+      "text": "aclarar",
+      "fr": "clarifier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Quiero aclarar una cosa.",
+          "fr": "Je veux clarifier une chose."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.debate.razonable",
+      "level": "B2",
+      "tags": [
+        "theme:debate"
+      ],
+      "text": "razonable",
+      "fr": "raisonnable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Es una propuesta razonable.",
+          "fr": "C'est une proposition raisonnable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.debate.discutible",
+      "level": "B2",
+      "tags": [
+        "theme:debate"
+      ],
+      "text": "discutible",
+      "fr": "discutable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Es una idea muy discutible.",
+          "fr": "C'est une idée très discutable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.debate.obvio",
+      "level": "B2",
+      "tags": [
+        "theme:debate"
+      ],
+      "text": "obvio",
+      "fr": "évident",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Es obvio que tienes razón.",
+          "fr": "Il est évident que tu as raison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.debate.cabezota",
+      "level": "B2",
+      "tags": [
+        "theme:debate"
+      ],
+      "text": "cabezota",
+      "fr": "têtu (familier)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Mi hermano es muy cabezota.",
+          "fr": "Mon frère est très têtu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.debate.aunque",
+      "level": "B2",
+      "tags": [
+        "theme:debate"
+      ],
+      "text": "aunque",
+      "fr": "bien que, même si",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Aunque llueva, saldré.",
+          "fr": "Même s'il pleut, je sortirai."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.debate.no-obstante",
+      "level": "B2",
+      "tags": [
+        "theme:debate"
+      ],
+      "text": "no obstante",
+      "fr": "néanmoins",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Es caro; no obstante, lo compro.",
+          "fr": "C'est cher ; néanmoins, je l'achète."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.es.debate.por-eso",
+      "level": "B2",
+      "tags": [
+        "theme:debate"
+      ],
+      "text": "por eso",
+      "fr": "c'est pourquoi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Estaba cansado; por eso me fui.",
+          "fr": "J'étais fatigué ; c'est pourquoi je suis parti."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.debate.aunque-indic",
+      "level": "B2",
+      "tags": [
+        "theme:debate"
+      ],
+      "text": "Aunque es caro, lo compro.",
+      "fr": "Bien que ce soit cher, je l'achète.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Aunque es caro, lo compro.",
+          "fr": "Bien que ce soit cher, je l'achète."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.debate.de-todos-modos",
+      "level": "B2",
+      "tags": [
+        "theme:debate"
+      ],
+      "text": "De todos modos…",
+      "fr": "De toute façon…",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "De todos modos, tienes razón.",
+          "fr": "De toute façon, tu as raison."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.debate.en-cualquier-caso",
+      "level": "B2",
+      "tags": [
+        "theme:debate"
+      ],
+      "text": "En cualquier caso…",
+      "fr": "En tout cas…",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "En cualquier caso, hablaremos mañana.",
+          "fr": "En tout cas, nous en reparlerons demain."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.debate.en-resumen",
+      "level": "B2",
+      "tags": [
+        "theme:debate"
+      ],
+      "text": "En resumen…",
+      "fr": "En résumé…",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "En resumen, estoy de acuerdo.",
+          "fr": "En résumé, je suis d'accord."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.debate.dicho-esto",
+      "level": "B2",
+      "tags": [
+        "theme:debate"
+      ],
+      "text": "Dicho esto…",
+      "fr": "Cela dit…",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Dicho esto, tengo una duda.",
+          "fr": "Cela dit, j'ai un doute."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.es.debate.tienes-razon-pero",
+      "level": "B2",
+      "tags": [
+        "theme:debate"
+      ],
+      "text": "Tienes razón, pero…",
+      "fr": "Tu as raison, mais…",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Tienes razón, pero hay otro problema.",
+          "fr": "Tu as raison, mais il y a un autre problème."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.es.aunque",
+      "level": "B2",
+      "tags": [
+        "gram:concesivas"
+      ],
+      "fr": "Les concessives : aunque",
+      "title": {
+        "fr": "Les concessives : aunque"
+      },
+      "teaser": "aunque es caro · aunque sea caro",
+      "body": {
+        "fr": "- **Aunque** (« même si, bien que ») : deux constructions.\n- **Indicatif** quand le fait est **réel et connu** : *Aunque es caro, lo compro.* (c'est cher, c'est un fait)\n- **Subjonctif** quand le fait est **hypothétique ou sans importance** : *Aunque sea caro, lo compraré.* (même si c'est cher, peu importe)\n- Avec le passé : *Aunque llovía, salimos.* (indicatif : il pleuvait réellement) ; *Aunque lloviera, saldríamos.* (hypothèse).\n- Autres connecteurs concessifs : *a pesar de que* et *pese a que* (+ indicatif), *por mucho que* et *por más que* (+ subjonctif)."
+      },
+      "idea": {
+        "fr": "En français, « bien que » appelle toujours le subjonctif, mais « même si » prend l'indicatif. L'espagnol choisit selon le sens : fait réel (*es*) ou hypothèse (*sea*)."
+      },
+      "examples": [
+        {
+          "text": "Aunque es caro, lo compro.",
+          "fr": "Bien que ce soit cher, je l'achète."
+        },
+        {
+          "text": "Aunque sea caro, lo compraré.",
+          "fr": "Même si c'est cher, je l'achèterai."
+        },
+        {
+          "text": "Aunque llovía, salimos.",
+          "fr": "Il pleuvait, mais nous sommes sortis."
+        },
+        {
+          "text": "Por mucho que insistas, no iré.",
+          "fr": "Tu auras beau insister, je n'irai pas."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne mets pas toujours le subjonctif après *aunque* : si le fait est réel, l'indicatif est correct (*aunque es caro*). Et après *a pesar de que*, c'est l'indicatif."
+      },
+      "exercises": [
+        "ex.es.aunque-01",
+        "ex.es.aunque-02",
+        "ex.es.aunque-03",
+        "ex.es.aunque-04",
+        "ex.es.aunque-05",
+        "ex.es.aunque-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.aunque-01",
+      "level": "B2",
+      "tags": [
+        "gram:concesivas"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'indicatif de *ser* (fait réel)."
+      },
+      "prompt": "Aunque {{es}} caro, lo compro.",
+      "fr": "Bien que ce soit cher, je l'achète.",
+      "accept": {
+        "1": [
+          "es"
+        ]
+      },
+      "explain": {
+        "fr": "Fait réel et connu : indicatif."
+      },
+      "see": [
+        "gram.es.aunque"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.aunque-02",
+      "level": "B2",
+      "tags": [
+        "gram:concesivas"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le subjonctif de *ser* (hypothèse)."
+      },
+      "prompt": "Aunque {{sea}} caro, lo compraré.",
+      "fr": "Même si c'est cher, je l'achèterai.",
+      "accept": {
+        "1": [
+          "sea"
+        ]
+      },
+      "explain": {
+        "fr": "Hypothèse : subjonctif."
+      },
+      "see": [
+        "gram.es.aunque"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.aunque-03",
+      "level": "B2",
+      "tags": [
+        "gram:concesivas"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'imparfait de *llover* (fait réel passé)."
+      },
+      "prompt": "Aunque {{llovía}}, salimos.",
+      "fr": "Il pleuvait, mais nous sommes sortis.",
+      "accept": {
+        "1": [
+          "llovía"
+        ]
+      },
+      "explain": {
+        "fr": "Fait passé réel : indicatif."
+      },
+      "see": [
+        "gram.es.aunque"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.aunque-04",
+      "level": "B2",
+      "tags": [
+        "gram:concesivas"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le subjonctif de *insistir*."
+      },
+      "prompt": "Por mucho que {{insistas}}, no iré.",
+      "fr": "Tu auras beau insister, je n'irai pas.",
+      "accept": {
+        "1": [
+          "insistas"
+        ]
+      },
+      "explain": {
+        "fr": "*Por mucho que* : subjonctif."
+      },
+      "see": [
+        "gram.es.aunque"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.aunque-05",
+      "level": "B2",
+      "tags": [
+        "gram:concesivas"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le subjonctif de *tener*."
+      },
+      "prompt": "Aunque {{tengas}} razón, no lo haré.",
+      "fr": "Même si tu as raison, je ne le ferai pas.",
+      "accept": {
+        "1": [
+          "tengas"
+        ]
+      },
+      "explain": {
+        "fr": "Concession hypothétique : subjonctif."
+      },
+      "see": [
+        "gram.es.aunque"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.aunque-06",
+      "level": "B2",
+      "tags": [
+        "gram:concesivas"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'indicatif de *estar*."
+      },
+      "prompt": "A pesar de que {{estoy}} cansado, voy.",
+      "fr": "Bien que je sois fatigué, j'y vais.",
+      "accept": {
+        "1": [
+          "estoy"
+        ]
+      },
+      "explain": {
+        "fr": "Après *a pesar de que* : indicatif."
+      },
+      "see": [
+        "gram.es.aunque"
+      ]
+    }
+  ]
+}
