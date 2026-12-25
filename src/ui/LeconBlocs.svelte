@@ -1,7 +1,7 @@
 <script lang="ts">
   import { getTargetLang } from '../engine/langs'
   import { t } from '../i18n'
-  import { tx, type Localized } from '../engine/langs'
+  import { gloss, tx, type Localized } from '../engine/langs'
   // Blocs pédagogiques communs aux leçons de grammaire (G2) et aux fiches de temps (C3) :
   // l'idée, une scène de la vraie vie, la règle pas à pas avec petits tests, à retenir.
   // Les mots de grammaire soulignés ([[terme]]) ouvrent leur explication (glossaire).
@@ -70,7 +70,7 @@
         <div class="line">
           {#if l.who}<span class="who">{l.who}</span>{/if}
           <div class="row">
-            <span class="grow">{@render roLine(l.ro)}<span class="muted fr">{l.fr}</span></span>
+            <span class="grow">{@render roLine(l.ro)}<span class="muted fr">{gloss(l)}</span></span>
             {@render listen(l.ro)}
           </div>
         </div>
@@ -116,7 +116,7 @@
     <div class="md small" onclick={onTermClick}>{@html renderMarkdown(tx(term.explication))}</div>
     {#if term.exemple}
       <div class="row ex">
-        <span class="grow"><span lang={getTargetLang()} class="ro">{term.exemple.ro}</span><span class="muted fr">{term.exemple.fr}</span></span>
+        <span class="grow"><span lang={getTargetLang()} class="ro">{term.exemple.ro}</span><span class="muted fr">{gloss(term.exemple)}</span></span>
         {@render listen(term.exemple.ro)}
       </div>
     {/if}

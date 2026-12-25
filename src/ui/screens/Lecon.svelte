@@ -1,6 +1,6 @@
 <script lang="ts">
   import { t } from '../../i18n'
-  import { tx } from '../../engine/langs'
+  import { gloss, tx } from '../../engine/langs'
   import { endFlow } from '../jour/apprendre'
   // G2 · Leçon (maquette validée le 2026-12-09, version pédagogique v0.13) : à voir avant, l'idée,
   // une scène de la vraie vie, la règle pas à pas avec petits tests, à retenir, exemples avec audio
@@ -105,7 +105,7 @@
         <div class="ex">
           <span class="grow">
             {@render roLine(ex.text)}
-            <span class="muted fr">{ex.fr}</span>
+            <span class="muted fr">{gloss(ex)}</span>
           </span>
           {@render listen(ex.text)}
         </div>

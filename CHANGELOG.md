@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.224.0 — 2026-12-25
+## 0.225.0 — 2026-12-25
 
 Priorités de l'apprenant. Après le bilan du test, une page demande ce qu'il veut travailler (compréhension écrite et orale, expression écrite et orale, grammaire, conjugaison, vocabulaire, « Tout travailler »), modifiable ensuite dans les Réglages. La session du jour donne environ les deux tiers de ses exercices à ces choix ; les révisions et le reste continuent. Rien de coché : la session ne change pas.
 
@@ -11,6 +11,10 @@ Priorités de l'apprenant. Après le bilan du test, une page demande ce qu'il ve
 - La page de série s'affiche après le premier test de niveau terminé, y compris pour un apprenant qui avait déjà commencé ou après un changement de langue.
 - Accueil : un drapeau pour chaque langue apprise (plus de « EN » écrit).
 - Chiffres de « En une semaine » redessinés, et mention retirée sous « Expression orale ».
+
+## 0.224.0 — 2026-12-25
+
+Contenu anglais, lot 4 : le corps (« À retenir ») des 64 leçons a une version `en`. Les 10 leçons roumaines ont aussi leurs pas à pas (35 étapes et petits tests), leur mini-scène (10 scènes), leurs exemples et les 30 termes du glossaire en anglais. Les traductions des exemples et des répliques passent par `gloss()` : un champ `en` en frère de `fr`, ajouté au schéma. Restent : réponses du test de niveau, gloses des mots et phrases.
 
 ## 0.223.0 — 2026-12-25
 

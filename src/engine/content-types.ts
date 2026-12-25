@@ -10,6 +10,8 @@ export interface Example {
   /** Texte dans la langue apprise du pack. */
   text: string
   fr: string
+  /** Traduction anglaise, affichée à la place du français quand l'interface est en anglais. */
+  en?: string
 }
 
 interface ItemBase {
@@ -66,7 +68,7 @@ export interface ExerciseItem extends ItemBase {
 export interface LessonScene {
   /** Lieu et personnages (« Chez bunica, à Orhei »). */
   where: Localized
-  lines: { who?: string; ro: string; fr: string }[]
+  lines: { who?: string; ro: string; fr: string; en?: string }[]
   /** Markdown : ce que la règle apporte dans cette scène. */
   note: Localized
 }
