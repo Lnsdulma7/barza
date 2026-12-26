@@ -130,7 +130,7 @@
 
   // Toucher Barza : elle saute, claque du bec (cri) et répond dans la bulle quelques secondes.
   // Langue apprise : roumain ou anglais ; la traduction suit la langue de l'interface.
-  const paire = (cle: string): string[] => [t(`feuReactions.${cle}.${getTargetLang() === 'en' ? 'en' : 'ro'}` as MessageKey), t(`feuReactions.${cle}.fr` as MessageKey)]
+  const paire = (cle: string): string[] => [t(`feuReactions.${cle}.${getTargetLang() === 'en' ? 'en' : getTargetLang() === 'es' ? 'es' : 'ro'}` as MessageKey), t(`feuReactions.${cle}.fr` as MessageKey)]
   const PROPRE: Record<SceneId, string> = {
     feu: 'feu',
     'etang-gele': 'etangGele',

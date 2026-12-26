@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.261.0 — 2026-12-26 — L’espagnol devient disponible
+
+- L’espagnol apparaît dans « Je veux apprendre » (Réglages et premier lancement) : packs A1-B2, monde espagnol, boss, coffres, scènes, histoires, test de niveau, fêtes, voix es-ES.
+- Défis des alliés, réactions de Barza au feu de camp et carnet du Profil en espagnol (plus de roumain).
+- Audit des langues : combinaisons fr/es et en/es.
+
 ## 0.260.0 — 2026-12-25 — Fêtes d’Espagne
 
 - Calendrier des fêtes espagnol (11 fêtes d’Espagne + anniversaire et Ziua Barza), 13 packs de fête (culture, vocabulaire, expressions), skins pour les deux fêtes partagées, textes de fête (courts, grammaire, cartes postales). Relecture indépendante (non native) faite. L’espagnol reste masqué dans l’app.

@@ -14,6 +14,7 @@ export const UI_LANGS: { code: LangCode; name: string }[] = [
 export const LEARN_LANGS: { code: LangCode; name: string }[] = [
   { code: 'ro', name: 'Română' },
   { code: 'en', name: 'English' },
+  { code: 'es', name: 'Español' },
 ]
 
 /** Nom de chaque langue dans sa propre langue (jamais traduit). */

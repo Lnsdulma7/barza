@@ -45,15 +45,15 @@ export const feuDeCamp = {
 
 // Barza’s reactions when you tap her (Romanian + English translation).
 export const feuReactions = {
-  gadili: { ro: 'Mă gâdili!', en: 'You’re tickling me!', fr: 'You’re tickling me!' },
-  au: { ro: 'Au!', en: 'Ouch!', fr: 'Ouch, not so hard!' },
-  fraza: { ro: 'Încă o frază?', en: 'One more sentence?', fr: 'One more sentence?' },
-  feu: { ro: 'Ce bine e lângă foc!', en: 'It’s so nice by the fire!', fr: 'How nice it is by the fire!' },
-  etangGele: { ro: 'Gheața e tare!', en: 'The ice is solid!', fr: 'The ice is solid!' },
-  etangPluie: { ro: 'Ce frumos plouă!', en: 'How lovely the rain is!', fr: 'What lovely rain!' },
-  plage: { ro: 'Ce cald e nisipul!', en: 'The sand is so warm!', fr: 'How warm the sand is!' },
-  etangAutomne: { ro: 'Câte frunze!', en: 'So many leaves!', fr: 'So many leaves!' },
-  lavandes: { ro: 'Ce bine miroase levănțica!', en: 'The lavender smells so good!', fr: 'How good the lavender smells!' },
-  chasse: { ro: 'Ce frumos apune soarele!', en: 'What a beautiful sunset!', fr: 'What a beautiful sunset!' },
-  ecole: { ro: 'Uite, un fluture!', en: 'Look, a butterfly!', fr: 'Look, a butterfly!' },
+  gadili: { ro: 'Mă gâdili!', en: 'You’re tickling me!', fr: 'You’re tickling me!', es: '¡Me haces cosquillas!' },
+  au: { ro: 'Au!', en: 'Ouch!', fr: 'Ouch, not so hard!', es: '¡Ay!' },
+  fraza: { ro: 'Încă o frază?', en: 'One more sentence?', fr: 'One more sentence?', es: '¿Otra frase más?' },
+  feu: { ro: 'Ce bine e lângă foc!', en: 'It’s so nice by the fire!', fr: 'How nice it is by the fire!', es: '¡Qué bien se está junto al fuego!' },
+  etangGele: { ro: 'Gheața e tare!', en: 'The ice is solid!', fr: 'The ice is solid!', es: '¡El hielo es fuerte!' },
+  etangPluie: { ro: 'Ce frumos plouă!', en: 'How lovely the rain is!', fr: 'What lovely rain!', es: '¡Qué bonito llueve!' },
+  plage: { ro: 'Ce cald e nisipul!', en: 'The sand is so warm!', fr: 'How warm the sand is!', es: '¡Qué caliente está la arena!' },
+  etangAutomne: { ro: 'Câte frunze!', en: 'So many leaves!', fr: 'So many leaves!', es: '¡Cuántas hojas!' },
+  lavandes: { ro: 'Ce bine miroase levănțica!', en: 'The lavender smells so good!', fr: 'How good the lavender smells!', es: '¡Qué bien huele la lavanda!' },
+  chasse: { ro: 'Ce frumos apune soarele!', en: 'What a beautiful sunset!', fr: 'What a beautiful sunset!', es: '¡Qué bonita puesta de sol!' },
+  ecole: { ro: 'Uite, un fluture!', en: 'Look, a butterfly!', fr: 'Look, a butterfly!', es: '¡Mira, una mariposa!' },
 }
