@@ -1,10 +1,14 @@
 # Changelog
 
-## 0.262.0 — 2026-12-26 — « Plus activé » sur l’accueil
+## 0.263.0 — 2026-12-26 — « Plus activé » sur l’accueil
 
 - Avec l’abonnement Plus, la barre du haut de l’accueil devient une barre violette pleine : drapeau et niveau sans pastille, « Plus activé », trois fines ceintures où tournent des étoiles.
 - Au premier retour sur l’accueil après la souscription, la barre se découvre (3 s, une seule fois ; rien si les animations sont réduites).
 - La vente reste fermée : l’aperçu du parcours allume cette barre, sans paiement ; « Arrêter l’aperçu » (page Abonnement) l’éteint.
+
+## 0.262.0 — 2026-12-26 — Scènes et histoires A2 en espagnol
+
+- 12 scènes A2 de la session du jour et 4 histoires A2 (entretien, train jusqu’à Grenade, recherche d’appartement, match de football). Relecture indépendante (non native) faite.
 
 ## 0.261.0 — 2026-12-26 — L’espagnol devient disponible
 
