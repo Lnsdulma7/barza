@@ -6,6 +6,7 @@
 - Accueil en mode examen : la carte de fête ne s'affiche plus en tête.
 - « Petit pronom » devient « pronom » partout dans l'app.
 - Profil : la phrase « Prochain palier… » est supprimée (la jauge reste).
+- Ligue : la bande verte « Zone de promotion » est entre le 5e et le 6e du classement.
 
 ## 0.268.0 — 2026-12-26 — Scènes et histoires B1 en espagnol
 
