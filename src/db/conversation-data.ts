@@ -1,4 +1,5 @@
 // Conversations avec un allié (Storklang v8) côté base locale : progression, plafond du jour de l'IA, accord de l'apprenant.
+import { iaSimuleeOuverte } from '../engine/offre'
 import conversationsA2 from '../../content/conversations/bunica-visite-a2.json'
 import conversationsVisites from '../../content/conversations/visites-a2.json'
 import conversationsEn from '../../content/conversations/visites-en.json'
@@ -16,13 +17,13 @@ export interface ConvPrefs {
   usage?: AiUsage
   /** true = accepté, false = désactivé, absent = pas encore demandé. */
   consent?: boolean
-  /** TEST : IA simulée (voir Settings.aiSim). */
+  /** IA simulée : avec Plus tant que la vente est fermée, ou par l'interrupteur de test des Réglages (Settings.aiSim). */
   sim: boolean
 }
 
 export async function loadConvPrefs(base: BarzaDB = db): Promise<ConvPrefs> {
   const [p, s] = await Promise.all([base.profile.get('me'), base.settings.get('me')])
-  return { progress: p?.conversations ?? {}, usage: p?.aiUsage, consent: s?.aiConsent, sim: s?.aiSim === true }
+  return { progress: p?.conversations ?? {}, usage: p?.aiUsage, consent: s?.aiConsent, sim: s?.aiSim === true || iaSimuleeOuverte() }
 }
 
 /** L'apprenant accepte (true) ou désactive (false) l'envoi de ses messages à l'IA. */

@@ -1,12 +1,26 @@
 // Cœurs (v0.13), règles VALIDÉES par Léo le 2026-12-10 :
 // - 5 cœurs ; une erreur en exercice (quiz, grammaire, conjugaisons, boss) en coûte un, jamais en révision ;
 // - recharge seule : +1 toutes les 4 h, jusqu'à 5 ;
+// - avec Plus (décision de Léo du 2026-12-25) : 10 cœurs au lieu de 5, +1 toutes les 2 h, et 15 au plus avec les gains ;
 // - à 0 : UN quiz de récupération par jour (5 questions, 1 faute permise) = +2 cœurs (Storklang v3, choix de Léo du 2026-12-20) ;
 // - au-delà de 5 seulement par le Jeu du jour (+2, une fois par jour) et les objets (v0.14), jusqu'à 10.
 // Les jeux bonus n'existent plus : `bonusDay` n'est conservé que pour lire les anciennes sauvegardes.
-export const BASE = 5
-export const MAX = 10
-export const REGEN_MS = 4 * 60 * 60 * 1000
+import { plusActif } from './offre'
+
+export interface Regles {
+  /** Cœurs pleins : la recharge s'arrête là. */
+  base: number
+  /** Plafond avec les gains (Jeu du jour, objets). */
+  max: number
+  /** Heures pour regagner un cœur. */
+  heures: number
+}
+export const REGLES_GRATUIT: Regles = { base: 5, max: 10, heures: 4 }
+export const REGLES_PLUS: Regles = { base: 10, max: 15, heures: 2 }
+/** Règles de la formule en cours. */
+export const regles = (): Regles => (plusActif() ? REGLES_PLUS : REGLES_GRATUIT)
+const regenMs = (r: Regles) => r.heures * 60 * 60 * 1000
+
 export const RECOVERY_GAIN = 2
 export const RECOVERY_TRIES = 1
 export const RECOVERY_QUESTIONS = 5
@@ -14,7 +28,7 @@ export const RECOVERY_FAULTS = 1
 
 export interface HeartsState {
   count: number
-  /** Départ (ms) du compte à rebours de la recharge ; utile seulement sous 5 cœurs. */
+  /** Départ (ms) du compte à rebours de la recharge ; utile seulement quand les cœurs ne sont pas pleins. */
   anchor: number
   /** Jour local (AAAA-MM-JJ) et nombre d'essais de récupération ce jour-là. */
   recoveryDay?: string
@@ -26,37 +40,50 @@ export interface HeartsState {
 }
 
 export function initial(now: number): HeartsState {
-  return { count: BASE, anchor: now }
+  return { count: regles().base, anchor: now }
 }
 
 /** Applique la recharge écoulée jusqu'à `now`. */
-export function regen(s: HeartsState, now: number): HeartsState {
-  if (s.count >= BASE) return s
-  const n = Math.floor(Math.max(0, now - s.anchor) / REGEN_MS)
+export function regen(s: HeartsState, now: number, r = regles()): HeartsState {
+  if (s.count >= r.base) return s
+  const n = Math.floor(Math.max(0, now - s.anchor) / regenMs(r))
   if (n === 0) return s
-  const count = Math.min(BASE, s.count + n)
-  return { ...s, count, anchor: count >= BASE ? now : s.anchor + n * REGEN_MS }
+  const count = Math.min(r.base, s.count + n)
+  return { ...s, count, anchor: count >= r.base ? now : s.anchor + n * regenMs(r) }
 }
 
-/** Heure (ms) du prochain cœur rechargé, ou undefined à 5 et plus. */
+/** Heure (ms) du prochain cœur rechargé, ou undefined quand les cœurs sont pleins. */
 export function nextRegenAt(s: HeartsState, now: number): number | undefined {
-  const r = regen(s, now)
-  return r.count >= BASE ? undefined : r.anchor + REGEN_MS
+  const r = regles()
+  const h = regen(s, now, r)
+  return h.count >= r.base ? undefined : h.anchor + regenMs(r)
 }
 
 /** Une erreur en exercice. Sous bouclier, rien n'est perdu. */
 export function lose(s: HeartsState, now: number, shield = false): HeartsState {
-  const r = regen(s, now)
-  if (shield || r.count <= 0) return r
-  // En passant sous 5, le compte à rebours démarre maintenant.
-  const anchor = r.count >= BASE ? now : r.anchor
-  return { ...r, count: r.count - 1, anchor }
+  const r = regles()
+  const h = regen(s, now, r)
+  if (shield || h.count <= 0) return h
+  // Au premier cœur manquant, le compte à rebours démarre maintenant.
+  const anchor = h.count >= r.base ? now : h.anchor
+  return { ...h, count: h.count - 1, anchor }
 }
 
+/** Gagne `n` cœurs, sans dépasser le plafond. Des cœurs déjà au-dessus (gardés après Plus) ne sont jamais retirés. */
 export function add(s: HeartsState, n: number, now: number): HeartsState {
-  const r = regen(s, now)
-  const count = Math.min(MAX, r.count + n)
-  return { ...r, count, anchor: count >= BASE ? now : r.anchor }
+  const r = regles()
+  const h = regen(s, now, r)
+  const count = Math.max(h.count, Math.min(r.max, h.count + n))
+  return { ...h, count, anchor: count >= r.base ? now : h.anchor }
+}
+
+/**
+ * Passage d'une formule à l'autre. La recharge déjà écoulée est comptée aux anciennes règles. En entrant dans Plus, les cœurs
+ * sont remplis ; en revenant à Gratuit, ceux qu'on a restent.
+ */
+export function changerRegles(s: HeartsState, avant: Regles, apres: Regles, now: number): HeartsState {
+  const h = regen(s, now, avant)
+  return apres.base > avant.base ? { ...h, count: Math.max(h.count, apres.base), anchor: now } : h
 }
 
 export function triesLeft(s: HeartsState, day: string): number {

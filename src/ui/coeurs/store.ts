@@ -3,7 +3,7 @@ import { liveQuery } from 'dexie'
 import { readable } from 'svelte/store'
 import { db } from '../../db/db'
 import { BOOT_TARGET_LANG } from '../../engine/langs'
-import { BASE, initial, nextRegenAt, regen, triesLeft, type HeartsState } from '../../engine/hearts'
+import { initial, nextRegenAt, regen, triesLeft, type HeartsState } from '../../engine/hearts'
 import { dayKey } from '../../engine/xp'
 
 export interface HeartsView {
@@ -37,7 +37,6 @@ export const heartsLive = readable<HeartsView | undefined>(undefined, (set) => {
 })
 
 export const hhmm = (d: Date) => `${d.getHours()} h ${String(d.getMinutes()).padStart(2, '0')}`
-export { BASE }
 
 const ICONS = Object.fromEntries(
   Object.entries(import.meta.glob('../../assets/objets/*.svg', { eager: true, query: '?url', import: 'default' }) as Record<string, string>)

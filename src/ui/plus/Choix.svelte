@@ -9,7 +9,12 @@
   import Plus from '../Plus.svelte'
   import Retour from './Retour.svelte'
   import { parcours } from './parcours.svelte'
-  import { activerPlus } from './actif.svelte'
+  import { abonnement } from './actif.svelte'
+  import { souscrire } from './souscrire'
+
+  /** Déjà abonné : on change de formule, sans nouvel essai ni page de bienvenue. */
+  const actuelle = abonnement.formule
+  const change = actuelle !== undefined
 
   const euros = (n: number) => new Intl.NumberFormat(localeOf(), { style: 'currency', currency: 'EUR' }).format(n)
   const date = new Intl.DateTimeFormat(localeOf(), { day: 'numeric', month: 'long' }).format(finEssai(new Date()))
@@ -17,7 +22,7 @@
   let indisponible = $state(false)
   let envoi = $state(false)
   const periode = (f: Formule) => t(FORMULES[f].periode === 'an' ? 'plus.choix.parAn' : 'plus.choix.parMoisCourt')
-  let legal = $derived(t('plus.choix.legal', { prix: euros(FORMULES[formule].prix), periode: periode(formule) }))
+  let legal = $derived(t(change ? 'plus.choix.legalChange' : 'plus.choix.legal', { prix: euros(FORMULES[formule].prix), periode: periode(formule) }))
 
   const NOMS = { annuel: tSplit('plus.choix.annuel', 'plus'), mensuel: tSplit('plus.choix.mensuel', 'plus') }
   const SOUS: Record<Formule, () => string> = {
@@ -34,8 +39,8 @@
       // Vente fermée : aperçu du parcours, on passe à la suite sans rien acheter.
       const achat = PLUS_OUVERT ? await acheter(formule) : 'ok'
       if (achat === 'ok') {
-        activerPlus()
-        go('accueil', 'plus/bienvenue')
+        await souscrire(formule)
+        go('accueil', change ? 'plus' : 'plus/bienvenue')
       } else indisponible = true
     } catch {
       indisponible = true
@@ -47,28 +52,28 @@
 
 <div class="etape">
   <div class="corps">
-    <Retour vers="#/accueil/plus/compare" />
-    <h1>{t('plus.choix.titre')}</h1>
+    <Retour vers={change ? '#/accueil/plus' : '#/accueil/plus/compare'} />
+    <h1>{t(change ? 'plus.choix.changer' : 'plus.choix.titre')}</h1>
     <div class="choix" role="radiogroup" aria-label={t('plus.choix.aria')}>
       {#each ORDRE_FORMULES as f}
         <label class="cj sq-row">
           <span class="g">
             <b>{#if f === 'famille'}{t('plus.choix.famille')}{:else}{NOMS[f][0]}<Plus taille="15px" />{NOMS[f][1]}{/if}</b>
-            <small>{SOUS[f]()}</small>
+            <small>{change && f === actuelle ? t('plus.page.actuelle') : SOUS[f]()}</small>
           </span>
           <span class="pr"><b>{euros(FORMULES[f].prix)}</b><small>{periode(f)}</small></span>
           <input type="radio" class="sq" name="formule" value={f} bind:group={formule} />
         </label>
       {/each}
     </div>
-    <div class="zero">
+    {#if !change}<div class="zero">
       <div><span>{t('plus.choix.aujourdhui')}</span><b>{euros(0)}</b></div>
       <div><span>{t('plus.choix.le', { date })}</span><b>{euros(FORMULES[formule].prix)}</b></div>
-    </div>
+    </div>{/if}
     <p class="info" role="status">{indisponible ? t('plus.choix.indisponible') : PLUS_OUVERT ? '' : t('plus.choix.apercu')}</p>
   </div>
   <div class="pied">
-    <button class="btn block" onclick={essayer} disabled={envoi}>{t('plus.choix.essayer')}</button>
+    <button class="btn block" onclick={essayer} disabled={envoi || formule === actuelle}>{t(change ? 'plus.page.choisir' : 'plus.choix.essayer')}</button>
     <p class="leg">{legal}</p>
     <p class="leg">{t('plus.resilie')}</p>
     <div class="links"><button>{t('plus.choix.restaurer')}</button><button>{t('plus.choix.conditions')}</button><button>{t('plus.choix.confidentialite')}</button></div>

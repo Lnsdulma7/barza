@@ -43,7 +43,7 @@ export const perteCoeur = {
 export const sac = {
   titre: 'Cœurs et objets',
   bonus: '{n} cœurs, bonus compris',
-  surCinq: '{n} sur 5',
+  surBase: '{n} sur {base}',
   prochain: '+1 à {heure}',
   essais: {
     one: '{n} essai de récupération aujourd’hui',
@@ -108,7 +108,7 @@ export const plusDeCoeurs = {
   pause: 'Exercices en pause',
   repriseA: 'Reprise à {heure}',
   repriseBientot: 'Reprise bientôt',
-  rechargeAuto: '+1 cœur toutes les 4 h',
+  rechargeAuto: '+1 cœur toutes les {h} h',
   pause1: 'Le quiz de récupération du jour est utilisé.',
   pause2: 'Tes révisions « À revoir », la lecture des leçons et Mes cartes restent ouvertes.',
 } as const

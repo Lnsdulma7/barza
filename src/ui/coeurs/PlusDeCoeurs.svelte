@@ -1,7 +1,7 @@
 <script lang="ts">
   // H2 · Plus de cœurs, H3 · quiz de récupération, H4 · cœurs regagnés, H5 · pause (maquettes du lot 11).
   // Règles VALIDÉES par Léo : 5 questions, 1 faute permise, +2 cœurs, un seul essai par jour (v3) ; ensuite pause
-  // jusqu'à la recharge (+1 toutes les 4 h), les révisions restant ouvertes. Cigogne triste ici (demande de Léo).
+  // jusqu'à la recharge (+1 toutes les 4 h, 2 h avec Plus), les révisions restant ouvertes. Cigogne triste ici (demande de Léo).
   import { t } from '../../i18n'
   import Consigne from '../Consigne.svelte'
   import Cigogne from '../Cigogne.svelte'
@@ -10,7 +10,7 @@
   import { buildRecovery, finishRecovery, recordRecoveryAnswer, type RecoveryQuestion } from '../../db/hearts-data'
   import { loadReviewContext } from '../../db/review-data'
   import { grade, type Verdict } from '../../engine/quiz'
-  import { MINIGAME_GAIN, minigameAvailable, RECOVERY_FAULTS, RECOVERY_GAIN, RECOVERY_QUESTIONS, RECOVERY_TRIES } from '../../engine/hearts'
+  import { MINIGAME_GAIN, minigameAvailable, RECOVERY_FAULTS, RECOVERY_GAIN, RECOVERY_QUESTIONS, RECOVERY_TRIES, regles } from '../../engine/hearts'
   import { gameFor } from '../../engine/minijeu'
   import { silentLive } from '../silent'
   import { routeOf } from '../../engine/coeur-pages'
@@ -207,7 +207,7 @@
       <Cigogne humeur="triste" taille={120} />
       <span class="label">{t('plusDeCoeurs.pause')}</span>
       <h1 id="gate-title">{h?.nextAt ? t('plusDeCoeurs.repriseA', { heure: hhmm(h.nextAt) }) : t('plusDeCoeurs.repriseBientot')}</h1>
-      <span class="muted s13">{t('plusDeCoeurs.rechargeAuto')}</span>
+      <span class="muted s13">{t('plusDeCoeurs.rechargeAuto', { h: regles().heures })}</span>
       <span class="muted s14 txt">{t('plusDeCoeurs.pause1')}{keep ? ` ${gardé}` : ''} {t('plusDeCoeurs.pause2')}</span>
       <CoeursLigne count={0} size={18} />
       <div class="grow"></div>

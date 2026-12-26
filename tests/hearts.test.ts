@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest'
-import { add, initial, lose, minigameAvailable, minigameWin, nextRegenAt, recoveryAttempt, recoveryPassed, regen, REGEN_MS, triesLeft } from '../src/engine/hearts'
+import { add, initial, lose, minigameAvailable, minigameWin, nextRegenAt, recoveryAttempt, recoveryPassed, regen, triesLeft } from '../src/engine/hearts'
+
+const REGEN_MS = 4 * 60 * 60 * 1000
 
 const H = REGEN_MS
 describe('cœurs', () => {

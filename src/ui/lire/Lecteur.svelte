@@ -10,7 +10,7 @@
   import { addStoryWords, finishStory, loadStoriesProgress, recordStoryAnswer, saveStoryPos, storyById, touchWord, wordStates, type WordState } from '../../db/histoires-data'
   import { collectEvents } from '../../db/xp-data'
   import { ALLIES } from '../../db/journey-data'
-  import { ORAL_OUVERT } from '../../engine/offre'
+  import { oralOuvert } from '../../engine/offre'
   import { addableRefs, frNb, plain, prepareQuestions, sectionTitles, segments, shadowLines, wordCount, type Story, type StoryBlock } from '../../engine/histoires'
   import { startOfDay } from '../../engine/queue'
   import { scoreDay, dayKey } from '../../engine/xp'
@@ -388,7 +388,7 @@
       <div class="gain"><span class="g-n xp">{t('lecteur.xp', { n: xp })}</span><span class="muted s12">{xp ? t('lecteur.xpBonnes') : t('lecteur.xpAucun')}</span></div>
       <div class="gain"><span class="g-n"><Leu size={22} /> {t('lecteur.lei', { n: lei })}</span><span class="muted s12">{lei ? t('lecteur.premiereLecture') : t('lecteur.dejaLue')}</span></div>
     </div>
-    {#if ORAL_OUVERT}
+    {#if oralOuvert()}
     <a class="rep" href={`#/lire/repeter/${encodeURIComponent(story.id)}`}>
       <span class="rmic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg></span>
       <span class="col"><span class="r-t">{t('lecteur.repeter')}</span><span class="muted s13">{t('lecteur.repeterSous', { n: shadowLines(story).length })}</span><span class="muted s12">{t('lecteur.repeterPrive')}</span></span>

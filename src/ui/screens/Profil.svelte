@@ -25,6 +25,7 @@
   import { leiBalance, syncLeiBonuses } from '../../db/lei-data'
   import { openSeenWords } from '../cards-filter.svelte'
   import { t } from '../../i18n'
+  import { regles } from '../../engine/hearts'
   import { localeOf } from '../../i18n/helpers'
 
   // Profil (audit UX/UI 2026-12-16) : trois parties nettes. En haut Barza, le rang et 3 chiffres ;
@@ -107,7 +108,7 @@
     <a href="#/profil/carnet"><span class="gi"><img class="px" src={allySprite(BOOT_TARGET_LANG === 'en' ? 'peggy' : BOOT_TARGET_LANG === 'es' ? 'carmen' : 'bunica')} alt="" width="24" height="26" /></span><span class="grow"><b>{t('profil.famille.titre')}</b><span>{$journey ? t('profil.famille.sous', { n: $journey.met.length, total: ALLIES.size }) : t('profil.famille.sousVide')}</span></span>{@render chevron()}</a>
     <a href="#/profil/fetes"><span class="gi"><Icone objet={{ icone: 'martisor' }} size={30} /></span><span class="grow"><b>{t('profil.fetes.titre')}</b><span>{t('profil.fetes.sous')}</span></span>{@render chevron()}</a>
     <a href="#/profil/album"><span class="gi"><img class="px" src={skinIcon('craciun:potion')} alt="" width="24" height="24" /></span><span class="grow"><b>{t('profil.album.titre')}</b><span>{t('profil.album.sous')}</span></span>{@render chevron()}</a>
-    <a href="#/profil/coeurs"><span class="gi"><img class="px" src={objetIcon('coeur')} alt="" width="22" height="22" /></span><span class="grow"><b>{t('profil.coeurs.titre')}</b><span>{$heartsLive ? `${t('profil.coeurs.sous', { n: $heartsLive.count })}${$heartsLive.nextAt ? t('profil.coeurs.prochain', { heure: hhmm($heartsLive.nextAt) }) : ''}` : t('profil.coeurs.sousVide')}</span></span>{@render chevron()}</a>
+    <a href="#/profil/coeurs"><span class="gi"><img class="px" src={objetIcon('coeur')} alt="" width="22" height="22" /></span><span class="grow"><b>{t('profil.coeurs.titre')}</b><span>{$heartsLive ? `${t('profil.coeurs.sous', { n: $heartsLive.count, base: regles().base })}${$heartsLive.nextAt ? t('profil.coeurs.prochain', { heure: hhmm($heartsLive.nextAt) }) : ''}` : t('profil.coeurs.sousVide')}</span></span>{@render chevron()}</a>
     <button onclick={() => (leiOpen = true)} aria-haspopup="dialog"><span class="gi"><Leu size={22} /></span><span class="grow"><b>{t('profil.lei.titre')}</b><span>{t('profil.lei.sous', { n: ($lei ?? 0).toLocaleString(localeOf()) })}</span></span>{@render chevron()}</button>
   </nav>
 

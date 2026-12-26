@@ -26,7 +26,8 @@
     resetDraft()
     Object.assign(draft, { subjects: [...exam.subjects], level: exam.level, date: days >= 0 ? exam.date : '' })
     sheet = undefined
-    go('accueil', `examen/${step}`)
+    // Plusieurs sujets : on en retire ou en ajoute depuis leur liste, sans perdre les autres.
+    go('accueil', step === 'sujet' && exam.subjects.length > 1 ? 'examen/notions' : `examen/${step}`)
   }
   const end = () => { sheet = undefined; void saveExam(undefined) }
 </script>

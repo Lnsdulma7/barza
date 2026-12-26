@@ -5,6 +5,7 @@
   import { onMount } from 'svelte'
   import SubHead from '../progress/SubHead.svelte'
   import CoeursLigne from './CoeursLigne.svelte'
+  import { regles } from '../../engine/hearts'
   import { heartsLive, hhmm, objetIcon } from './store'
   import { inventoryLive } from '../objets/session.svelte'
   import { drink, syncChests } from '../../db/objets-data'
@@ -15,6 +16,7 @@
   import { usesLeft, SKIN_USES } from '../../engine/skins'
   import { lookOf, skinIcon } from '../skins/store'
 
+  const { base, max } = regles()
   let h = $derived($heartsLive)
   let inv = $derived($inventoryLive)
   let busy = $state(false)
@@ -43,7 +45,7 @@
   {#if h}
     <div class="card top">
       <CoeursLigne count={h.count} size={22} />
-      <span class="muted s13">{[h.count > 5 ? t('sac.bonus', { n: h.count }) : t('sac.surCinq', { n: h.count }), h.nextAt ? t('sac.prochain', { heure: hhmm(h.nextAt) }) : '', h.count <= 0 ? t('sac.essais', { n: h.tries }) : ''].filter(Boolean).join(' · ')}</span>
+      <span class="muted s13">{[h.count > base ? t('sac.bonus', { n: h.count }) : t('sac.surBase', { n: h.count, base }), h.nextAt ? t('sac.prochain', { heure: hhmm(h.nextAt) }) : '', h.count <= 0 ? t('sac.essais', { n: h.tries }) : ''].filter(Boolean).join(' · ')}</span>
     </div>
   {/if}
   {#if msg}<p class="ok s13" role="status">{msg}</p>{/if}
@@ -84,7 +86,7 @@
             <span class="s13">{OBJETS[id].effet}</span>
           {/if}
         </span>
-        {#if (id === 'potion' || id === 'potion-verte') && n > 0 && h && h.count >= 1 && h.count < 10}
+        {#if (id === 'potion' || id === 'potion-verte') && n > 0 && h && h.count >= 1 && h.count < max}
           <button class="btn primary act" disabled={busy} onclick={(e) => boire(id as 'potion' | 'potion-verte', e)}>{t('sac.boire')}</button>
         {/if}
       </div>
@@ -95,7 +97,7 @@
 
 <style>
   .sac { display: flex; flex-direction: column; gap: 10px; }
-  .top { display: flex; align-items: center; gap: 14px; padding: 12px 14px; }
+  .top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; padding: 12px 14px; }
   .obj { display: flex; gap: 12px; align-items: center; padding: 12px 14px; }
   .obj.off .txt { opacity: .55; }
   .ico { width: 48px; height: 48px; flex: none; display: grid; place-items: center; background: var(--surface-2); border-radius: 10px; }

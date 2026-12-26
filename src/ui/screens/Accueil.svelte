@@ -1,6 +1,7 @@
 <script lang="ts">
   import { lookOf } from '../skins/store'
   import { t } from '../../i18n'
+  import { regles } from '../../engine/hearts'
   // A0 · Accueil (maquettes validées A0-xp, A0-atteint, A0-gel du lot 8) : objectif du jour en XP,
   // série et gels (bleu givre), cigogne, « Session du jour ». v0.12 : étape du voyage (A0-voyage, lot 9).
   // v0.15.1 : accueil repensé, plus aéré (lot 17, proposition A « Le fil du jour » VALIDÉE) : Barza dans l'anneau,
@@ -301,7 +302,7 @@
         <div class="p-txt">
           <span class="label">{t('accueil.pause.titre')}</span>
           <span class="p-big">{h.nextAt ? t('accueil.pause.reprise', { heure: hhmm(h.nextAt) }) : t('accueil.pause.repriseBientot')}</span>
-          <span class="muted s13">{t('accueil.pause.coeurRegagne')}</span>
+          <span class="muted s13">{t('accueil.pause.coeurRegagne', { h: regles().heures })}</span>
         </div>
       </div>
       <span class="muted s14">{t('accueil.pause.essaisUtilises')}{paused ? ` ${t(`accueil.pause.garde.${pausedType}`, { question: paused.question })}` : ''}</span>
