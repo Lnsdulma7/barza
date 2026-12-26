@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.267.0 — 2026-12-26 — Plus ouvre vraiment ses avantages
+
+- À la fin du parcours d’abonnement (aperçu sans paiement), les avantages de Plus s’ouvrent sur l’appareil : 10 cœurs rechargés toutes les 2 h (15 au plus avec les gains), exercices à voix haute, conversation libre et textes corrigés (IA simulée, rien n’est envoyé), jusqu’à 3 sujets d’examen, bouton « Parler » de Lilia.
+- Page Abonnement : la formule choisie est encadrée, avec « Se désabonner » en un appui ; on peut passer de Plus à Famille. Revenir à Gratuit referme les avantages, garde les cœurs et la progression.
+- Réglages : la conversation avec l’IA, une fois désactivée, peut être réactivée.
+
 ## 0.266.0 — 2026-12-26 — « Plus activé » sur l’accueil
 
 - Avec l’abonnement Plus, la barre du haut de l’accueil devient une barre violette pleine : drapeau et niveau sans pastille, « Plus activé », trois petites ceintures çà et là où tournent des étoiles.

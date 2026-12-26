@@ -27,7 +27,7 @@ export const accueil = {
     titre: 'Exercices en pause',
     reprise: 'Reprise à {heure}',
     repriseBientot: 'Reprise bientôt',
-    coeurRegagne: '+1 cœur toutes les 4 h',
+    coeurRegagne: '+1 cœur toutes les {h} h',
     essaisUtilises: 'Le quiz de récupération du jour est utilisé.',
     garde: {
       quiz: 'Ton quiz reste gardé à la question {question}.',

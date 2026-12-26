@@ -57,6 +57,8 @@
     <button class="exam-cta" onclick={() => { resetDraft(); go('accueil', 'examen/sujet') }}>{t('examen.commencer')}</button>
   {:else if step === 'sujet'}
     <SubjectStep subjects={ctx.subjects} />
+  {:else if step === 'ajout' && chosen.length}
+    <SubjectStep subjects={ctx.subjects} ajout />
   {:else if step === 'notions' && chosen.length}
     <NotionsStep subjects={chosen} />
   {:else if step === 'niveau' && chosen.length}

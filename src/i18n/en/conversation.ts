@@ -36,6 +36,7 @@ export const conversation = {
     titre: 'Chat freely with {nom}',
     texte: '{nom} answers you thanks to Claude, Anthropic’s AI, which receives your written messages.',
     doux: 'Your first name is not sent. You can turn this option off in the settings.',
+    simule: 'For now, replies are simulated: nothing is sent.',
     accepter: 'Accept and continue',
     plusTard: 'Later',
   },

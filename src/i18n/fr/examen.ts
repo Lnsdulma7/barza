@@ -18,7 +18,7 @@ export const examen = {
     defi: '3 · Un défi chaque jour', defiSous: 'Et un contrôle blanc la veille',
     pause: 'Ta progression normale est mise en pause, puis reprend là où tu en étais. Tu gagnes quand même de l’XP.',
   },
-  sujet: { titre: 'Quel sujet ?', chercher: 'Chercher un sujet', vide: 'Aucun sujet trouvé.', effacer: 'Effacer la recherche', aucunContenu: 'Aucun sujet disponible pour cette langue.' },
+  sujet: { ajouter: 'Ajouter un sujet', titre: 'Quel sujet ?', chercher: 'Chercher un sujet', vide: 'Aucun sujet trouvé.', effacer: 'Effacer la recherche', aucunContenu: 'Aucun sujet disponible pour cette langue.' },
   notions: {
     inclus: 'Tout le sujet est inclus.',
     sujets: 'Tes sujets : {n} sur 3',

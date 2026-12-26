@@ -4,7 +4,8 @@ import { readFileSync } from 'node:fs'
 import { BarzaDB } from '../src/db/db'
 import { winMinigame, buildRecovery, finishRecovery, loseHeart, readHearts, recordRecoveryAnswer } from '../src/db/hearts-data'
 import { indexItems } from '../src/engine/packs'
-import { REGEN_MS } from '../src/engine/hearts'
+
+const REGEN_MS = 4 * 60 * 60 * 1000
 
 let n = 0
 const fresh = async () => {

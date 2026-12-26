@@ -1,27 +1,62 @@
 <script lang="ts">
   // Page « Abonnement » : une carte par formule (Plus, Famille, Gratuit), dans l'esprit de la page de Duolingo (maquette validée le 2026-12-25).
   // Si le parcours n'est pas accessible, les cartes disent « Bientôt disponible » : aucun bouton. En aperçu, les boutons mènent au parcours (aucun paiement).
+  import { tick } from 'svelte'
   import { t } from '../../i18n'
   import { tSplit } from '../../i18n/helpers'
-  import { PLUS_OUVERT, PLUS_PARCOURS_ACCESSIBLE as OUVERT } from '../../engine/offre'
+  import { PLUS_PARCOURS_ACCESSIBLE as OUVERT } from '../../engine/offre'
   import { go } from '../router.svelte'
+  import { reducedMotion } from '../fx/confetti'
   import { allySprite } from '../voyage/assets'
   import { cigogneUrl } from '../cigogne-url'
   import Plus from '../Plus.svelte'
   import BarzaFilm from './BarzaFilm.svelte'
   import { parcours } from './parcours.svelte'
-  import { abonnement, arreterPlus } from './actif.svelte'
+  import { abonnement } from './actif.svelte'
+  import { seDesabonner } from './souscrire'
   import type { Formule } from '../../engine/abonnement'
 
   const essayer = (formule: Formule) => {
     parcours.formule = formule
     go('accueil', 'plus/rappel')
   }
+  // Déjà abonné : pas de nouvel essai, on va droit au choix de la formule.
+  const changer = (formule: Formule) => {
+    parcours.formule = formule
+    go('accueil', 'plus/choisir')
+  }
+  // Un seul appui, sans page pour retenir : c'est la promesse « en 1 clic » (décision de Léo, 2026-12-25).
+  let desabonne = $state(false)
+  let etat = $state<HTMLElement>()
+  async function arreter() {
+    await seDesabonner()
+    desabonne = true
+    await tick()
+    etat?.scrollIntoView({ block: 'center', behavior: reducedMotion() ? 'auto' : 'smooth' })
+    etat?.focus({ preventScroll: true })
+  }
+  let plusChoisi = $derived(abonnement.formule === 'annuel' || abonnement.formule === 'mensuel')
+  let familleChoisie = $derived(abonnement.formule === 'famille')
   const [toutAvant, toutApres] = tSplit('plus.avantages.toutPlus', 'plus')
   const AVANTAGES_PLUS = ['conversation', 'textes', 'voix', 'coeurs', 'langues', 'examens'] as const
   const AVANTAGES_GRATUIT = ['lecons', 'guidees', 'coeursGratuit', 'deuxLangues', 'unExamen', 'sansPub'] as const
 </script>
 
+{#snippet offre(choisie: boolean)}
+  {#if choisie}<p class="pp">{t(abonnement.formule === 'mensuel' ? 'plus.page.mensuelle' : 'plus.page.annuelle')}</p>
+  {:else if !OUVERT}<p class="pp">{t('plus.page.bientot')}</p>
+  {:else if !abonnement.actif}<p class="pp">{t('plus.page.essai')}</p>{/if}
+{/snippet}
+{#snippet bouton(choisie: boolean, formule: Formule, secondaire: boolean)}
+  {#if choisie}
+    <p class="act">{t('plus.page.actuelle')}</p>
+    <button class="btn block secondary stop" onclick={arreter}>{t('plus.page.desabonner')}</button>
+  {:else if abonnement.actif}
+    <button class="btn block secondary" onclick={() => changer(formule)}>{t('plus.page.choisir')}</button>
+  {:else if OUVERT}
+    <button class="btn block" class:secondary={secondaire} onclick={() => essayer(formule)}>{t('plus.page.essayer')}</button>
+  {/if}
+{/snippet}
 {#snippet coche()}<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>{/snippet}
 
 <div class="abo">
@@ -31,29 +66,24 @@
   </div>
   <h2 class="sous">{t('plus.page.comparer')}</h2>
 
-  <section class="ab reco">
-    <div class="ruban">{t('plus.page.recommande')}</div>
+  <section class="ab reco" class:choisie={plusChoisi}>
+    {#if !abonnement.actif}<div class="ruban">{t('plus.page.recommande')}</div>{/if}
     <div class="in">
       <h3><Plus taille="24px" /></h3>
-      <p class="pp">{OUVERT ? t('plus.page.essai') : t('plus.page.bientot')}</p>
+      {@render offre(plusChoisi)}
       <div class="img film"><BarzaFilm taille={128} /></div>
       <ul>
         {#each AVANTAGES_PLUS as a}<li>{@render coche()}<span>{t(`plus.avantages.${a}`)}</span></li>{/each}
       </ul>
-      {#if abonnement.actif}
-        <p class="act">{t('plus.page.actuelle')}</p>
-        {#if !PLUS_OUVERT}<button class="btn block secondary" onclick={arreterPlus}>{t('plus.page.arreterApercu')}</button>{/if}
-      {:else if OUVERT}
-        <button class="btn block" onclick={() => essayer('annuel')}>{t('plus.page.essayer')}</button>
-        <p class="res">{t('plus.resilie')}</p>
-      {/if}
+      {@render bouton(plusChoisi, 'annuel', false)}
+      {#if OUVERT && !abonnement.actif}<p class="res">{t('plus.resilie')}</p>{/if}
     </div>
   </section>
 
-  <section class="ab">
+  <section class="ab" class:choisie={familleChoisie}>
     <div class="in">
       <h3>{t('plus.page.famille')}</h3>
-      <p class="pp">{OUVERT ? t('plus.page.essai') : t('plus.page.bientot')}</p>
+      {@render offre(familleChoisie)}
       <div class="img">
         <span class="av av1"><img src={allySprite('bunica', 'content')} alt="" /></span>
         <span class="av av2"><img src={allySprite('nicu', 'content')} alt="" /></span>
@@ -64,7 +94,7 @@
         <li>{@render coche()}<span>{t('plus.avantages.personnes')}</span></li>
         <li>{@render coche()}<span>{t('plus.avantages.chacun')}</span></li>
       </ul>
-      {#if OUVERT}<button class="btn block secondary" onclick={() => essayer('famille')}>{t('plus.page.essayer')}</button>{/if}
+      {@render bouton(familleChoisie, 'famille', true)}
     </div>
   </section>
 
@@ -76,6 +106,7 @@
         {#each AVANTAGES_GRATUIT as a}<li>{@render coche()}<span>{t(`plus.avantages.${a}`)}</span></li>{/each}
       </ul>
       {#if !abonnement.actif}<p class="act">{t('plus.page.actuelle')}</p>{/if}
+      {#if desabonne && !abonnement.actif}<p class="fait" role="status" tabindex="-1" bind:this={etat}>{t('plus.page.desabonne')}</p>{/if}
     </div>
   </section>
 </div>
@@ -93,11 +124,18 @@
   .pp { margin: 4px 0 0; font-size: 15px; line-height: 1.45; color: var(--text-2); }
   ul { list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-direction: column; gap: 9px; }
   .reco ul { margin-top: 30px; }
+  /* Sans ligne sous le nom, la liste descend d'autant : elle ne passe pas sous l'image. */
+  h3 + .img:not(.gratuit) + ul { margin-top: 40px; }
+  .reco h3 + .img + ul { margin-top: 56px; }
   li { display: flex; gap: 10px; font-size: 16px; font-weight: 500; line-height: 1.4; }
   li :global(svg) { color: var(--juste); flex: none; }
   .in :global(.btn) { margin-top: 18px; }
   .res { margin: 12px 0 0; font-size: 14px; line-height: 1.45; color: var(--text-2); text-align: center; text-wrap: balance; }
   .act { margin: 18px 0 0; min-height: 44px; display: grid; place-items: center; font-size: 15px; font-weight: 700; color: var(--text-2); }
+  .act + .stop { margin-top: 0; }
+  .choisie { border: 2px solid #7c4dcc; }
+  .fait { margin: 0; font-size: 15px; line-height: 1.45; color: var(--text-2); text-align: center; text-wrap: balance; }
+  .fait:focus { outline: none; }
   .img { position: absolute; right: 10px; top: 8px; width: 120px; height: 112px; }
   .img.film { right: 6px; top: 2px; }
   .gratuit img { position: absolute; right: 6px; top: 4px; height: 98px; }

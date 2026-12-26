@@ -18,7 +18,7 @@ export const examen = {
     defi: '3 · A challenge every day', defiSous: 'And a mock test the day before',
     pause: 'Your usual progress is paused, then resumes where you left it. You still earn XP.',
   },
-  sujet: { titre: 'Which topic?', chercher: 'Search a topic', vide: 'No topic found.', effacer: 'Clear search', aucunContenu: 'No topic available for this language yet.' },
+  sujet: { ajouter: 'Add a topic', titre: 'Which topic?', chercher: 'Search a topic', vide: 'No topic found.', effacer: 'Clear search', aucunContenu: 'No topic available for this language yet.' },
   notions: {
     inclus: 'The whole topic is included.',
     sujets: 'Your topics: {n} of 3',

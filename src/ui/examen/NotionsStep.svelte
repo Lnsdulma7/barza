@@ -1,8 +1,9 @@
 <script lang="ts">
-  // Ce que le sujet contient (tout est inclus). Le 2e et le 3e sujet seront dans la formule Plus, pas encore ouverte.
+  // Ce que le sujet contient (tout est inclus). Le 2e et le 3e sujet sont dans la formule Plus.
   import { t } from '../../i18n'
   import type { Subject } from '../../engine/examen'
-  import { EXAM_PLUS_OUVERT, MAX_SUBJECTS } from '../../engine/examen'
+  import { MAX_SUBJECTS } from '../../engine/examen'
+  import { examensPlusOuverts } from '../../engine/offre'
   import { go } from '../router.svelte'
   import { draft } from './draft.svelte'
   import Plus from '../Plus.svelte'
@@ -11,8 +12,8 @@
   let soon = $state(false)
 
   function add() {
-    if (!EXAM_PLUS_OUVERT) soon = true
-    else go('accueil', 'examen/sujet')
+    if (examensPlusOuverts()) go('accueil', 'examen/ajout')
+    else soon = true
   }
   const next = () => go('accueil', subjects[0].levels.length > 1 ? 'examen/niveau' : 'examen/date')
 </script>
@@ -20,6 +21,12 @@
 <h1>{subjects.map((s) => s.title).join(' + ')}</h1>
 <p class="muted">{t('examen.notions.inclus')}</p>
 {#each subjects as s (s.id)}
+  {#if subjects.length > 1}
+    <div class="suj">
+      <h2>{s.title}</h2>
+      <button class="oter" aria-label={t('examen.notions.retirer', { sujet: s.title })} onclick={() => (draft.subjects = draft.subjects.filter((id) => id !== s.id))}>×</button>
+    </div>
+  {/if}
   <ul>
     {#each s.notions as n}
       <li><span class="case" aria-hidden="true">✓</span><span><b>{n.title}</b>{#if n.example}<small>{n.example}</small>{/if}</span></li>
@@ -43,6 +50,9 @@
 <style>
   ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
   li { display: flex; gap: 12px; align-items: center; min-height: 56px; padding: 8px 16px; border-radius: 18px; background: color-mix(in srgb, var(--exam) 12%, var(--surface)); }
+  .suj { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .suj h2 { margin: 0; font-size: 17px; }
+  .oter { width: 44px; height: 44px; flex: none; margin-right: -8px; border: 0; background: none; color: var(--text-2); font: inherit; font-size: 24px; cursor: pointer; }
   .case { width: 24px; height: 24px; flex: none; border-radius: 7px; display: grid; place-items: center; background: var(--exam); color: var(--exam-on); font-weight: 800; font-size: 14px; }
   li b { display: block; }
   li small { font-size: 13px; color: var(--text-2); }

@@ -14,7 +14,7 @@
   import Histoires from './ui/lire/Histoires.svelte'
   import Lecteur from './ui/lire/Lecteur.svelte'
   import Repeter from './ui/lire/Repeter.svelte'
-  import { ORAL_OUVERT } from './engine/offre'
+  import { oralOuvert } from './engine/offre'
   import Conversation from './ui/conversation/Conversation.svelte'
   import Journal from './ui/journal/Journal.svelte'
   import JournalTexte from './ui/journal/JournalTexte.svelte'
@@ -103,7 +103,7 @@
       (route.tab === 'accueil' && /^plus\/(rappel|compare|choisir|bienvenue)$/.test(route.sub) && PLUS_PARCOURS_ACCESSIBLE) ||
       (route.tab === 'profil' && route.sub.startsWith('coffre/')) ||
       (route.tab === 'social' && /^(montee|descente)$/.test(route.sub)) ||
-      (route.tab === 'lire' && (ORAL_OUVERT ? /^(histoire|repeter|conversation|journal)\// : /^(histoire|conversation|journal)\//).test(route.sub)) ||
+      (route.tab === 'lire' && (oralOuvert() ? /^(histoire|repeter|conversation|journal)\// : /^(histoire|conversation|journal)\//).test(route.sub)) ||
       (route.tab === 'apprendre' &&
         (route.sub.startsWith('grammaire/exercices/') || route.sub.startsWith('grammaire/rappel/') || /^grammaire\/boss\/[^/]+\/combat/.test(route.sub) || /^conjugaisons\/(session|boss)/.test(route.sub))),
   )
@@ -282,7 +282,7 @@
       {#key route.sub}<JournalTexte id={decodeURIComponent(route.sub.slice(8))} />{/key}
     {:else if route.sub.startsWith('conversation/')}
       {#key route.sub}<Conversation id={decodeURIComponent(route.sub.slice(13))} />{/key}
-    {:else if ORAL_OUVERT && route.sub.startsWith('repeter/')}
+    {:else if oralOuvert() && route.sub.startsWith('repeter/')}
       {#key route.sub}<Repeter id={decodeURIComponent(route.sub.slice(8))} />{/key}
     {:else}
       <LireParler />

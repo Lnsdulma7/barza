@@ -37,6 +37,7 @@ export const conversation = {
     titre: 'Discute librement avec {nom}',
     texte: '{nom} te répond grâce à Claude, l’IA d’Anthropic, qui reçoit tes messages écrits.',
     doux: 'Ton prénom n’est pas transmis. Tu peux désactiver cette option dans les réglages.',
+    simule: 'Pour l’instant, les réponses sont simulées : rien n’est envoyé.',
     accepter: 'Accepter et continuer',
     plusTard: 'Plus tard',
   },

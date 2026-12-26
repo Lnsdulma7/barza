@@ -44,7 +44,7 @@ export const profil = {
   album: { titre: 'Holiday album', sous: 'Holiday skins worn and to earn' },
   coeurs: {
     titre: 'Hearts and items',
-    sous: { one: '{n} heart out of 5', other: '{n} hearts out of 5' },
+    sous: { one: '{n} heart out of {base}', other: '{n} hearts out of {base}' },
     prochain: ' · +1 at {heure}',
     sousVide: 'Your bag',
   },

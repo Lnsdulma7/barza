@@ -7,7 +7,6 @@ import { shuffle, type Rng } from './quiz'
 
 /** Jusqu'à 3 sujets combinés ; le 2e et le 3e sont réservés à la formule Plus, qui n'existe pas encore. */
 export const MAX_SUBJECTS = 3
-export const EXAM_PLUS_OUVERT: boolean = false
 export const EXERCISES_PER_DAY = 10
 export const DEFI_SIZE = 5
 export const MOCK_SIZE = 10

@@ -42,7 +42,7 @@ export const perteCoeur = {
 export const sac = {
   titre: 'Hearts and items',
   bonus: '{n} hearts, bonuses included',
-  surCinq: '{n} of 5',
+  surBase: '{n} of {base}',
   prochain: '+1 at {heure}',
   essais: {
     one: '{n} recovery try today',
@@ -107,7 +107,7 @@ export const plusDeCoeurs = {
   pause: 'Exercises paused',
   repriseA: 'Back at {heure}',
   repriseBientot: 'Back soon',
-  rechargeAuto: '+1 heart every 4 h',
+  rechargeAuto: '+1 heart every {h} h',
   pause1: 'Today’s recovery quiz has been used.',
   pause2: 'Your “To review” reviews, lesson reading and My cards stay open.',
 }
