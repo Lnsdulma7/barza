@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.265.0 — 2026-12-26 — Vocabulaire B2 espagnol : 2 000 mots
+
+- 11 packs B2 espagnols (politique, corps, animaux, mer, gastronomie, ville, études, sport, voyage, expressions de temps, connecteurs) : l’espagnol atteint 2 000 mots et expressions uniques ; relecture indépendante faite.
+
 ## 0.264.0 — 2026-12-26 — Vocabulaire B2 espagnol, lots 7 et 8
 
 - 7 packs B2 espagnols (technologie, émotions, nature, circulation, communication, loisirs, commerce) : environ 180 mots et expressions ; relecture indépendante faite.
