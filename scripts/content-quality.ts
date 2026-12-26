@@ -34,10 +34,14 @@ function lexicon(lang: LangCode, name: string = lang): string[] {
   return readFileSync(file, 'utf8').split('\n').map((l) => l.replace(/#.*$/, '').trim()).filter(Boolean)
 }
 
+/** Nodehun transmet le dictionnaire à Hunspell sans sa longueur : sans octet nul à la fin, il lit au-delà et, de temps en temps,
+ *  tout le dictionnaire devient faux (« flores », « tiene » inconnus). */
+const termine = (d: Uint8Array) => Buffer.concat([d, Buffer.from([0])])
+
 function speller(lang: LangCode): Speller | null {
   if (spellers.has(lang)) return spellers.get(lang)!
   const dict = DICTIONARIES[lang]
-  const s = dict ? new Nodehun(Buffer.from(dict.aff), Buffer.from(dict.dic)) : null
+  const s = dict ? new Nodehun(termine(dict.aff), termine(dict.dic)) : null
   if (s) for (const w of lexicon(lang)) s.addSync(w)
   spellers.set(lang, s)
   return s

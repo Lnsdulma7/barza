@@ -105,6 +105,9 @@ Palette « Broderie » : bruns chauds, rouge corail et ocre. Le thème de base e
 ### Préparation d'examen (violet)
 `--exam` (#6a3fb8), `--exam-ombre`, `--exam-on` (blanc), identiques dans tous les thèmes. Réservé à « Préparer mon examen » : pastille flottante, tuile de l'accueil, carte de session personnalisée, boutons de l'assistant. Toujours en aplat avec du blanc dessus, jamais en couleur de texte sur fond sombre.
 
+### Abonnement Plus (violet clair)
+Barre du haut de l’accueil quand Plus est actif : aplat #7c4dcc à 18 % sur le fond, texte violet, trois petites ceintures (`ui/accueil/Ceinture.svelte`) qui serrent la barre entre les blocs, jamais sur un texte. Seule décoration animée en continu hors de la scène ; en pause pendant le défilement.
+
 ## Typography
 **Font:** Plus Jakarta Sans (repli system-ui), pour les titres comme pour le texte.
 

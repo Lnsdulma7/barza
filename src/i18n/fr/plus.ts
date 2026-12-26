@@ -2,6 +2,7 @@
 // Les prix ne viennent pas d'ici : engine/abonnement.ts les fixe, l'affichage les met en forme selon la langue.
 export const plus = {
   etiquette: 'Plus',
+  actif: '{plus} activé',
   ouvrir: 'Abonnement Plus',
   fermer: 'Fermer',
   retour: 'Retour',
@@ -14,6 +15,7 @@ export const plus = {
     essai: '7 jours gratuits',
     essayer: 'Essayer',
     actuelle: 'Ta formule actuelle',
+    arreterApercu: 'Arrêter l’aperçu',
     famille: 'Famille',
     gratuit: 'Gratuit',
   },
@@ -82,7 +84,7 @@ export const plus = {
     restaurer: 'Restaurer mes achats',
     conditions: 'Conditions',
     confidentialite: 'Confidentialité',
-    apercu: 'Aperçu : aucun paiement n’est demandé, rien n’est activé.',
+    apercu: 'Aperçu : aucun paiement n’est demandé, seule la barre de l’accueil change.',
     indisponible: 'Le paiement n’est pas encore ouvert. Réessaie bientôt.',
   },
   bienvenue: {

@@ -18,7 +18,7 @@
   import FeuDeCamp from '../home/FeuDeCamp.svelte'
   import ProchaineFete from '../home/ProchaineFete.svelte'
   import { go } from '../router.svelte'
-  import { GIVRE, xpLive } from '../xp/store'
+  import { xpLive } from '../xp/store'
   import StageStrip from '../voyage/StageStrip.svelte'
   import { feedback } from '../sfx'
   import FeteCard from '../fetes/FeteCard.svelte'
@@ -44,13 +44,12 @@
   import { syncSucces } from '../../db/succes-data'
   import { chestLabel, chestOrigin, count, PLUME_GAIN } from '../../engine/objets'
   import { reveal } from '../reveal'
-  import Plus from '../Plus.svelte'
+  import BarreHaut from '../accueil/BarreHaut.svelte'
   import Lettres from '../accueil/Lettres.svelte'
   import TestEnPause from '../accueil/TestEnPause.svelte'
   import TuileParler from '../accueil/TuileParler.svelte'
   import TonNiveau from '../accueil/TonNiveau.svelte'
   import { pair, phrase } from '../../engine/phrases-langue'
-  import { FLAGS } from '../flags'
   import { getTargetLang } from '../../engine/langs'
   import ExamBadge from '../examen/ExamBadge.svelte'
   import ExamCard from '../examen/ExamCard.svelte'
@@ -154,6 +153,7 @@
   // session finie : « terminée » se dore et Barza claque du bec, une fois.
   let homeEl = $state<HTMLElement>()
   let greetEl = $state<HTMLElement>()
+  let barreRef = $state<{ prete: () => Promise<void> }>()
   let cheminReady = $derived(!!$chemin)
   // Le chemin peut d'abord répondre avec l'ancienne valeur (retour d'une session : la base vient d'être mise à jour, l'écran
   // affiche un instant l'étape d'avant). On rejoue donc le déclenchement à chaque changement d'étape, en annulant l'essai précédent.
@@ -164,6 +164,8 @@
     let cancelled = false
     void (async () => {
       await apresPages()
+      // Premier retour après l'abonnement : la nouvelle barre se découvre d'abord, seule.
+      await barreRef?.prete()
       if (off || cancelled) return
       let salue = false
       if (greetEl && premiereFois(`barza.accueil.salut.${day}`)) { salue = true; await salut(greetEl) }
@@ -269,28 +271,8 @@
 {/snippet}
 
 <section class="home" bind:this={homeEl}>
-  <div class="head">
-    <span class="langue" aria-label={t('accueil.langueApprise', { langue: t(`langues.${cible}`), niveau: niveauCible })}>
-      <span class="drapeau">{@html FLAGS[cible]}</span>
-      <span class="niv">{niveauCible}</span>
-    </span>
-    <a class="plus" href="#/accueil/plus" aria-label={t('plus.ouvrir')}><Plus taille="15px" /></a>
-    {#if streak}
-      <div class="pills">
-        <a class="pill" href="#/accueil/calendrier" class:hi={streak.todayValidated} aria-label={t(frost ? 'accueil.serie.ouvrirGelee' : 'accueil.serie.ouvrir', { n: streak.streak })}>
-          <svg class:gele={frost} width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="var(--flamme)" d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4-1-6 1-9z"/><path fill="var(--flamme-coeur)" d="M12 11c.6 2 3 3 3 6a3 3 0 0 1-6 0c0-1.5 1-2.5 1.5-3 .2 1 .8 1.5 1.5 1.5 0-2-.6-3 0-4.5z"/></svg>{streak.streak}
-        </a>
-        {#if h}
-          <a class="pill" href="#/profil/coeurs" aria-label={h.nextAt ? t('accueil.coeurs.ouvrirProchain', { n: h.count, heure: hhmm(h.nextAt) }) : t('accueil.coeurs.ouvrir', { n: h.count })}>
-            <img src={objetIcon(h.count > 0 ? 'coeur' : 'coeur-vide')} alt="" width="16" height="16" class="px" />{h.count}
-          </a>
-        {/if}
-        <button class="pill gelp" class:vide={gels === 0} data-gel type="button" aria-label={t('accueil.gels', { n: gels })}>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke={GIVRE} stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M3 7l18 10M21 7L3 17"/></svg>{gels}
-        </button>
-      </div>
-    {/if}
-  </div>
+  <BarreHaut bind:this={barreRef} {cible} niveau={niveauCible} gele={frost} coeurs={h}
+    serie={streak ? { jours: streak.streak, gels } : undefined} />
   <div class="hello">
     <h1 lang={getTargetLang()} bind:this={greetEl}><span class="w1"><Lettres t="{greet}," /></span> <span class="name"><Lettres t="Léo" /></span></h1>
   </div>
@@ -393,18 +375,10 @@
 <style>
   /* Accueil A « Respiration » (lot 20, VALIDÉ le 2026-12-12) : plus d'espace, un petit titre par bloc, ~2 écrans. */
   .home { display: flex; flex-direction: column; gap: 14px; padding-bottom: 24px; min-height: calc(100dvh - var(--tabbar-h) - 48px - env(safe-area-inset-top)); }
-  .head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 2px; min-height: 44px; }
-  .head .plus { order: 3; }
-  .plus { text-decoration: none; min-width: 44px; height: 44px; flex: none; display: grid; place-items: center; transition: transform .08s, opacity .08s; }
-  .plus:active { transform: scale(.9); opacity: .7; }
   .hello { display: flex; flex-direction: column; gap: 2px; min-width: 0; margin: 14px 0 6px; }
   .lab { margin-top: 34px; margin-bottom: -4px; font-size: 17px; font-weight: 700; color: var(--text); }
   .sec { display: flex; flex-direction: column; }
   .jeuSec { overflow-x: clip; }
-  .langue { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 12px; border-radius: 999px; background: var(--surface); color: var(--text); font-size: 15px; }
-  .drapeau { display: flex; width: 22px; height: 16px; border-radius: 3px; overflow: hidden; box-shadow: 0 0 0 1px color-mix(in srgb, var(--text) 18%, transparent); }
-  .drapeau :global(svg) { width: 100%; height: 100%; }
-  .langue .niv { font-size: 12px; font-weight: 800; background: color-mix(in srgb, var(--juste) 18%, transparent); color: var(--juste); border-radius: 6px; padding: 2px 6px; }
   .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 6px; }
   .tiles .tile { min-height: 108px; padding: 14px; display: flex; flex-direction: column; gap: 6px; box-sizing: border-box; border-radius: 18px; background: var(--surface); color: var(--text); text-align: left; border: 0; font: inherit; cursor: pointer; text-decoration: none; }
   .tiles :global(a.tile) { background: var(--surface); }
@@ -430,13 +404,6 @@
   .hello h1 :global(.name) { display: inline-block; position: relative; transition: color .25s; }
   .hello h1 :global(.name.red) { color: var(--accent); }
   .hello h1 { margin: 0; font-size: clamp(26px, 8.4vw, 34px); line-height: 1.08; font-weight: 700; letter-spacing: -.01em; }
-  /* Feu, cœur et glace collés au profil (à droite), la pastille de langue reste à gauche. */
-  .pills { display: flex; gap: 8px; flex: none; margin-left: auto; }
-  .gelp { color: var(--text); font-family: inherit; cursor: pointer; }
-  .gelp.vide { opacity: .5; }
-  .pill svg.gele { filter: hue-rotate(170deg) saturate(.5) brightness(1.2); }
-  .pill { display: flex; align-items: center; gap: 4px; background: transparent; border: 0; border-radius: 999px; padding: 6px 4px; font-weight: 700; font-size: 14px; }
-    a.pill { color: var(--text); text-decoration: none; min-height: 36px; box-sizing: border-box; }
   .s13 { font-size: 13px; line-height: 1.4; }
   .s14 { font-size: 14px; line-height: 1.45; }
   .notice { display: flex; gap: 12px; align-items: flex-start; background: color-mix(in srgb, var(--ocre) 10%, var(--surface)); border: 0; border-radius: var(--radius-s); padding: 12px 14px; }

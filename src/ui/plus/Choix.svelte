@@ -9,6 +9,7 @@
   import Plus from '../Plus.svelte'
   import Retour from './Retour.svelte'
   import { parcours } from './parcours.svelte'
+  import { activerPlus } from './actif.svelte'
 
   const euros = (n: number) => new Intl.NumberFormat(localeOf(), { style: 'currency', currency: 'EUR' }).format(n)
   const date = new Intl.DateTimeFormat(localeOf(), { day: 'numeric', month: 'long' }).format(finEssai(new Date()))
@@ -32,8 +33,10 @@
     try {
       // Vente fermée : aperçu du parcours, on passe à la suite sans rien acheter.
       const achat = PLUS_OUVERT ? await acheter(formule) : 'ok'
-      if (achat === 'ok') go('accueil', 'plus/bienvenue')
-      else indisponible = true
+      if (achat === 'ok') {
+        activerPlus()
+        go('accueil', 'plus/bienvenue')
+      } else indisponible = true
     } catch {
       indisponible = true
     } finally {
