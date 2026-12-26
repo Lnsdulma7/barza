@@ -17,6 +17,8 @@ export type ExamStep = 'notions' | 'exercices' | 'defi'
 export interface ExamState {
   subjects: string[]
   level: Level
+  /** Niveau choisi pour chaque sujet (absent : `level`). */
+  levels?: Record<string, Level>
   /** Jour de l'examen, AAAA-MM-JJ (heure locale). */
   date: string
   /** Jour de début de la préparation. */
@@ -118,9 +120,10 @@ export function completeStep(state: ExamState, step: ExamStep, today: string): E
  * Leçons dans l'ordre de travail : celles du niveau choisi, puis les plus difficiles, puis les plus faciles
  * (tout le sujet est vu). Plusieurs sujets sont entrelacés.
  */
-export function lessonOrder(subjects: Subject[], level: Level): string[] {
+export function lessonOrder(subjects: Subject[], level: Level, levels: Record<string, Level> = {}): string[] {
   const perSubject = subjects.map((s) => {
-    const rank = (l: LevelChoice) => (l.level >= level ? l.level - level : 10 + level - l.level)
+    const own = levels[s.id] ?? level
+    const rank = (l: LevelChoice) => (l.level >= own ? l.level - own : 10 + own - l.level)
     const ordered = [...s.levels].sort((a, b) => rank(a) - rank(b)).flatMap((l) => l.lessonIds)
     return [...new Set([...ordered, ...s.lessonIds])]
   })
@@ -128,6 +131,11 @@ export function lessonOrder(subjects: Subject[], level: Level): string[] {
   for (let i = 0; perSubject.some((p) => i < p.length); i++)
     for (const p of perSubject) if (p[i]) out.push(p[i])
   return out
+}
+
+/** Premier sujet, à partir de `from`, pour lequel on demande un niveau (au moins deux niveaux possibles). */
+export function nextLevelIndex(subjects: Subject[], from: number): number {
+  return subjects.findIndex((s, i) => i >= from && s.levels.length > 1)
 }
 
 /** Dernière réponse par exercice : true = juste. */
@@ -148,7 +156,7 @@ export interface DayPlan {
 }
 
 export function planDay(state: ExamState, subjects: Subject[], idx: GrammarIndex, results: Results, today: string, rng: Rng): DayPlan | undefined {
-  const order = lessonOrder(subjects, state.level).filter((id) => idx.lessonById.has(id))
+  const order = lessonOrder(subjects, state.level, state.levels).filter((id) => idx.lessonById.has(id))
   if (!order.length) return undefined
   // Étapes déjà faites aujourd'hui (session rejouée) : on reste sur la leçon du jour.
   const replay = stepsDone(state, today).includes('defi')

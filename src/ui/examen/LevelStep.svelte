@@ -2,16 +2,18 @@
   // Le niveau sans âge ni classe : on choisit l'exercice qui ressemble à ceux de son cours (réponses en vert).
   import { t } from '../../i18n'
   import { getTargetLang } from '../../engine/langs'
-  import { splitForms, type Level, type Subject } from '../../engine/examen'
+  import { nextLevelIndex, splitForms, type Level, type Subject } from '../../engine/examen'
   import { go } from '../router.svelte'
-  import { draft } from './draft.svelte'
+  import { setSubjectLevel } from './draft.svelte'
 
-  let { subject }: { subject: Subject } = $props()
+  let { subjects, index }: { subjects: Subject[]; index: number } = $props()
+  let subject = $derived(subjects[index] ?? subjects[0])
   let picked = $state<Level | 'inconnu' | undefined>(undefined)
   const next = () => {
-    if (picked === 'inconnu') return go('accueil', 'examen/test')
-    draft.level = picked!
-    go('accueil', 'examen/date')
+    if (picked === 'inconnu') return go('accueil', `examen/test/${index}`)
+    setSubjectLevel(subject.id, picked!, index === 0)
+    const i = nextLevelIndex(subjects, index + 1)
+    go('accueil', i >= 0 ? `examen/niveau/${i}` : 'examen/date')
   }
 </script>
 

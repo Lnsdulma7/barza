@@ -73,13 +73,7 @@
     {#if $profile?.look?.titre}<span class="tit" lang="ro">« {$profile.look.titre} »</span>{/if}
     {#if $journey}
       <span class="rang">{palierLabel($journey.palier)}</span>
-      {#if $journey.next}
-        {@const n = $journey.next}
-        <span class="bar" aria-hidden="true"><span style:width="{Math.round(n.ratio * 100)}%"></span></span>
-        <span class="muted small">{t('profil.prochainPalier', { condition: n.canDo ? t('profil.prochainCondition', { n: n.canDo.needed, niveau: n.canDo.level }) : '', xp: n.xp.needed.toLocaleString(localeOf()) })}</span>
-      {:else}
-        <span class="muted small">{t('profil.dernierPalier')}</span>
-      {/if}
+      {#if $journey.next}<span class="bar" aria-hidden="true"><span style:width="{Math.round($journey.next.ratio * 100)}%"></span></span>{/if}
     {/if}
   </div>
 
