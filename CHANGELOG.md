@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.262.0 — 2026-12-26 — Scènes et histoires A2 en espagnol
+
+- 12 scènes A2 de la session du jour et 4 histoires A2 (entretien, train jusqu’à Grenade, recherche d’appartement, match de football). Relecture indépendante (non native) faite.
+
 ## 0.261.0 — 2026-12-26 — L’espagnol devient disponible
 
 - L’espagnol apparaît dans « Je veux apprendre » (Réglages et premier lancement) : packs A1-B2, monde espagnol, boss, coffres, scènes, histoires, test de niveau, fêtes, voix es-ES.

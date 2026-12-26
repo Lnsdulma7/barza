@@ -11,7 +11,7 @@ for (const f of readdirSync('content/packs').filter((n) => n.startsWith('es.core
 describe('histoires espagnoles', () => {
   const stories = storiesOfLang('es')
   it('4 histoires valides (mots, renvois, questions, preuves)', () => {
-    expect(stories).toHaveLength(4)
+    expect(stories).toHaveLength(8)
     expect(checkStories({ version: '1.0.0', stories } as never, ids)).toEqual([])
   })
   it('textes courts et un renvoi de pack par mot connu', () => {
