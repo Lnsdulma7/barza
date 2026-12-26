@@ -11,7 +11,7 @@
   import { reducedMotion } from '../fx/confetti'
   import { abonnement, barreDecouverte } from '../plus/actif.svelte'
   import Plus from '../Plus.svelte'
-  import Ceintures from './Ceintures.svelte'
+  import Ceinture from './Ceinture.svelte'
   import { apresPages, eclats } from './anim'
   import { jouer } from './sons'
 
@@ -87,14 +87,13 @@
 
 <div class="barre" class:abonne={abonnement.actif} class:active class:decouverte={phase === 'decouverte'} bind:this={barre}>
   {#if active}
-    <Ceintures cote="arriere" />
     <span class="fond" aria-hidden="true"></span>
-    <Ceintures cote="avant" />
   {/if}
   <span class="langue" role="img" aria-label={t('accueil.langueApprise', { langue: t(`langues.${cible}`), niveau })}>
     <span class="drapeau">{@html FLAGS[cible]}</span>
     <span class="niv">{niveau}</span>
   </span>
+  {#if active}<Ceinture n={0} />{/if}
   {#if serie}
     <div class="pills">
       <a class="pill" href="#/accueil/calendrier" aria-label={t(gele ? 'accueil.serie.ouvrirGelee' : 'accueil.serie.ouvrir', { n: serie.jours })}>
@@ -111,7 +110,9 @@
     </div>
   {/if}
   {#if active}
+    <Ceinture n={1} />
     <a class="plus" href="#/accueil/plus"><span class="actif">{avantPlus}{t('plus.etiquette')}<span class="mot">{apresPlus}</span></span></a>
+    <span class="bout"><Ceinture n={2} /></span>
   {:else}
     <a class="plus" href="#/accueil/plus" aria-label={t('plus.ouvrir')}><Plus taille="15px" /></a>
   {/if}
@@ -137,13 +138,18 @@
   /* Même hauteur avant et après la découverte : la page ne bouge pas. */
   .barre.abonne { min-height: 48px; margin: 4px 0; padding-top: 0; }
   /* Abonnement en cours : barre pleine, du violet de l'étiquette « Plus » posé sur le fond de l'app. */
-  .barre.active { --fond: color-mix(in srgb, var(--violet) 18%, var(--bg)); --ceinture: color-mix(in srgb, var(--violet) 72%, var(--text)); --etoile: color-mix(in srgb, var(--violet) 88%, var(--text)); padding: 0 14px; gap: 8px; }
-  .fond { position: absolute; inset: 0; border-radius: 999px; background: var(--fond); overflow: hidden; }
+  .barre.active { --fond: color-mix(in srgb, var(--violet) 18%, var(--bg)); --ceinture: color-mix(in srgb, var(--violet) 72%, var(--text)); --etoile: color-mix(in srgb, var(--violet) 88%, var(--text)); padding: 0 14px; gap: 4px; isolation: isolate; }
+  /* Décalées pour que le trait avant, et non le centre de l'ellipse, tombe au milieu du vide entre deux blocs. */
+  .active > :global(.ceinture) { margin: 0 -10px 0 10px; }
+  .active .pills + :global(.ceinture) { margin: 0 8px 0 -8px; }
+  /* La dernière ceinture serre l'extrémité droite, là où la barre s'arrondit. */
+  .bout { position: absolute; right: 9px; top: 50%; }
+  .fond { position: absolute; z-index: 0; inset: 0; border-radius: 999px; background: var(--fond); overflow: hidden; }
   /* Halo de la couleur de la barre : les ceintures s'effacent autour des lettres au lieu de les barrer. */
-  .active .langue, .active .pills, .active .plus { position: relative; text-shadow: 0 0 2px var(--fond), 0 0 2px var(--fond), 0 0 3px var(--fond), 0 0 4px var(--fond), 0 0 5px var(--fond), 0 0 6px var(--fond); }
+  .active .langue, .active .pills, .active .plus { position: relative; z-index: 2; text-shadow: 0 0 2px var(--fond), 0 0 2px var(--fond), 0 0 3px var(--fond), 0 0 4px var(--fond), 0 0 5px var(--fond), 0 0 6px var(--fond); }
   .active .langue { background: none; padding: 0; }
   .active .niv { background: none; padding: 0; font-size: 14px; color: var(--text); }
-  .active .pills { gap: 6px; margin: 0 auto; }
+  .active .pills { gap: 6px; margin: 0; }
   /* Le bleu givre et l'état « vide » restent lisibles sur le violet. */
   .active .gelp.vide { opacity: .8; }
   .active .gelp svg { stroke: color-mix(in srgb, #3f9fd6 75%, var(--text)); }
@@ -156,11 +162,12 @@
   .decouverte .fond::after { content: ''; position: absolute; inset: 0 auto 0 0; width: 34%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.6), transparent); animation: barre-reflet .9s .7s cubic-bezier(.5,0,.3,1) both; }
   .decouverte .langue::before { content: ''; position: absolute; z-index: -1; inset: 0 -14px; border-radius: 999px; background: var(--surface); animation: barre-pastille .5s both; }
   .decouverte .mot { overflow: hidden; animation: barre-mot .5s .5s cubic-bezier(.3,.8,.3,1) backwards; }
-  .decouverte :global(.ceinture) { animation: barre-ceinture .8s calc(1.15s + var(--i) * .28s) cubic-bezier(.2,.9,.3,1.15) backwards; }
+  .decouverte :global(.ceinture .moitie) { animation: barre-ceinture .7s calc(1.15s + var(--i) * .28s) cubic-bezier(.2,.9,.3,1.15) backwards; }
   @keyframes barre-remplir { from { clip-path: inset(6px 6px 6px calc(100% - 60px) round 999px); } to { clip-path: inset(0 0 0 0 round 999px); } }
   @keyframes barre-pastille { to { opacity: 0; } }
   @keyframes barre-rebond { 35% { transform: scale(1.035); } 70% { transform: scale(.99); } }
   @keyframes barre-reflet { from { transform: translateX(-110%) skewX(-18deg); } to { transform: translateX(320%) skewX(-18deg); } }
   @keyframes barre-mot { from { max-width: 0; opacity: 0; } to { max-width: 90px; opacity: 1; } }
-  @keyframes barre-ceinture { from { opacity: 0; transform: rotate(-8deg) scale(.88); } 45% { opacity: 1; } to { opacity: 1; transform: none; } }
+  /* La ceinture arrive grande et se serre sur la barre. */
+  @keyframes barre-ceinture { from { opacity: 0; transform: rotate(-40deg) scale(1.7); } 40% { opacity: 1; } to { opacity: 1; transform: none; } }
 </style>
