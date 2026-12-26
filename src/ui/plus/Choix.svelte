@@ -13,7 +13,8 @@
   import { souscrire } from './souscrire'
 
   /** Déjà abonné : on change de formule, sans nouvel essai ni page de bienvenue. */
-  const change = abonnement.actif
+  const actuelle = abonnement.formule
+  const change = actuelle !== undefined
 
   const euros = (n: number) => new Intl.NumberFormat(localeOf(), { style: 'currency', currency: 'EUR' }).format(n)
   const date = new Intl.DateTimeFormat(localeOf(), { day: 'numeric', month: 'long' }).format(finEssai(new Date()))
@@ -52,13 +53,13 @@
 <div class="etape">
   <div class="corps">
     <Retour vers={change ? '#/accueil/plus' : '#/accueil/plus/compare'} />
-    <h1>{t('plus.choix.titre')}</h1>
+    <h1>{t(change ? 'plus.choix.changer' : 'plus.choix.titre')}</h1>
     <div class="choix" role="radiogroup" aria-label={t('plus.choix.aria')}>
       {#each ORDRE_FORMULES as f}
         <label class="cj sq-row">
           <span class="g">
             <b>{#if f === 'famille'}{t('plus.choix.famille')}{:else}{NOMS[f][0]}<Plus taille="15px" />{NOMS[f][1]}{/if}</b>
-            <small>{SOUS[f]()}</small>
+            <small>{change && f === actuelle ? t('plus.page.actuelle') : SOUS[f]()}</small>
           </span>
           <span class="pr"><b>{euros(FORMULES[f].prix)}</b><small>{periode(f)}</small></span>
           <input type="radio" class="sq" name="formule" value={f} bind:group={formule} />
@@ -72,7 +73,7 @@
     <p class="info" role="status">{indisponible ? t('plus.choix.indisponible') : PLUS_OUVERT ? '' : t('plus.choix.apercu')}</p>
   </div>
   <div class="pied">
-    <button class="btn block" onclick={essayer} disabled={envoi}>{t(change ? 'plus.page.choisir' : 'plus.choix.essayer')}</button>
+    <button class="btn block" onclick={essayer} disabled={envoi || formule === actuelle}>{t(change ? 'plus.page.choisir' : 'plus.choix.essayer')}</button>
     <p class="leg">{legal}</p>
     <p class="leg">{t('plus.resilie')}</p>
     <div class="links"><button>{t('plus.choix.restaurer')}</button><button>{t('plus.choix.conditions')}</button><button>{t('plus.choix.confidentialite')}</button></div>

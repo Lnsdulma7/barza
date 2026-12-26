@@ -1,7 +1,7 @@
 <script lang="ts">
   // H2 · Plus de cœurs, H3 · quiz de récupération, H4 · cœurs regagnés, H5 · pause (maquettes du lot 11).
   // Règles VALIDÉES par Léo : 5 questions, 1 faute permise, +2 cœurs, un seul essai par jour (v3) ; ensuite pause
-  // jusqu'à la recharge (+1 toutes les 4 h), les révisions restant ouvertes. Cigogne triste ici (demande de Léo).
+  // jusqu'à la recharge (+1 toutes les 4 h, 2 h avec Plus), les révisions restant ouvertes. Cigogne triste ici (demande de Léo).
   import { t } from '../../i18n'
   import Consigne from '../Consigne.svelte'
   import Cigogne from '../Cigogne.svelte'

@@ -4,7 +4,7 @@
   import { tick } from 'svelte'
   import { t } from '../../i18n'
   import { tSplit } from '../../i18n/helpers'
-  import { PLUS_PARCOURS_ACCESSIBLE as OUVERT } from '../../engine/offre'
+  import { PLUS_OUVERT, PLUS_PARCOURS_ACCESSIBLE as OUVERT } from '../../engine/offre'
   import { go } from '../router.svelte'
   import { reducedMotion } from '../fx/confetti'
   import { allySprite } from '../voyage/assets'
@@ -12,8 +12,8 @@
   import Plus from '../Plus.svelte'
   import BarzaFilm from './BarzaFilm.svelte'
   import { parcours } from './parcours.svelte'
-  import { abonnement } from './actif.svelte'
-  import { seDesabonner } from './souscrire'
+  import { abonnement, barreDecouverte } from './actif.svelte'
+  import { seDesabonner, souscrire } from './souscrire'
   import type { Formule } from '../../engine/abonnement'
 
   const essayer = (formule: Formule) => {
@@ -27,13 +27,23 @@
   }
   // Un seul appui, sans page pour retenir : c'est la promesse « en 1 clic » (décision de Léo, 2026-12-25).
   let desabonne = $state(false)
+  /** Formule quittée à l'instant, pour revenir sur un appui par erreur. */
+  let quittee = $state<Formule>()
   let etat = $state<HTMLElement>()
   async function arreter() {
+    quittee = abonnement.formule
     await seDesabonner()
     desabonne = true
     await tick()
     etat?.scrollIntoView({ block: 'center', behavior: reducedMotion() ? 'auto' : 'smooth' })
     etat?.focus({ preventScroll: true })
+  }
+  // Aperçu seulement : à l'ouverture de la vente, reprendre un abonnement passera par le store.
+  async function reprendre() {
+    if (!quittee) return
+    await souscrire(quittee)
+    barreDecouverte()
+    desabonne = false
   }
   let plusChoisi = $derived(abonnement.formule === 'annuel' || abonnement.formule === 'mensuel')
   let familleChoisie = $derived(abonnement.formule === 'famille')
@@ -50,6 +60,8 @@
 {#snippet bouton(choisie: boolean, formule: Formule, secondaire: boolean)}
   {#if choisie}
     <p class="act">{t('plus.page.actuelle')}</p>
+    {#if abonnement.formule === 'mensuel'}<button class="btn block secondary suite" onclick={() => changer('annuel')}>{t('plus.page.versAnnuel')}</button>
+    {:else if abonnement.formule === 'annuel'}<button class="btn block secondary suite" onclick={() => changer('mensuel')}>{t('plus.page.versMensuel')}</button>{/if}
     <button class="btn block secondary stop" onclick={arreter}>{t('plus.page.desabonner')}</button>
   {:else if abonnement.actif}
     <button class="btn block secondary" onclick={() => changer(formule)}>{t('plus.page.choisir')}</button>
@@ -106,7 +118,8 @@
         {#each AVANTAGES_GRATUIT as a}<li>{@render coche()}<span>{t(`plus.avantages.${a}`)}</span></li>{/each}
       </ul>
       {#if !abonnement.actif}<p class="act">{t('plus.page.actuelle')}</p>{/if}
-      {#if desabonne && !abonnement.actif}<p class="fait" role="status" tabindex="-1" bind:this={etat}>{t('plus.page.desabonne')}</p>{/if}
+      {#if desabonne && !abonnement.actif}<p class="fait" role="status" tabindex="-1" bind:this={etat}>{t('plus.page.desabonne')}</p>
+        {#if !PLUS_OUVERT}<button class="annuler" onclick={reprendre}>{t('plus.page.annuler')}</button>{/if}{/if}
     </div>
   </section>
 </div>
@@ -132,8 +145,12 @@
   .in :global(.btn) { margin-top: 18px; }
   .res { margin: 12px 0 0; font-size: 14px; line-height: 1.45; color: var(--text-2); text-align: center; text-wrap: balance; }
   .act { margin: 18px 0 0; min-height: 44px; display: grid; place-items: center; font-size: 15px; font-weight: 700; color: var(--text-2); }
-  .act + .stop { margin-top: 0; }
-  .choisie { border: 2px solid #7c4dcc; }
+  .in :global(.btn.suite) { margin-top: 0; }
+  /* Plus discret que « Choisir cette formule », pour ne pas les confondre. */
+  .in :global(.btn.stop) { margin-top: 10px; color: var(--text-2); box-shadow: inset 0 0 0 1px var(--line); }
+  .act + :global(.btn.stop) { margin-top: 0; }
+  .choisie { background: color-mix(in srgb, #7c4dcc 8%, var(--surface)); }
+  .annuler { display: block; margin: 2px auto 0; min-height: 44px; padding: 0 14px; border: 0; background: none; color: var(--text); font: inherit; font-size: 15px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
   .fait { margin: 0; font-size: 15px; line-height: 1.45; color: var(--text-2); text-align: center; text-wrap: balance; }
   .fait:focus { outline: none; }
   .img { position: absolute; right: 10px; top: 8px; width: 120px; height: 112px; }

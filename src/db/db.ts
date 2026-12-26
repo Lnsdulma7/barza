@@ -86,7 +86,7 @@ export interface Profile {
   onboarding?: { version: number; at: Date }
   /** Date d'anniversaire « MM-JJ » (fêtes, v0.13). Absente = celle de Léo, 08-07. */
   birthday?: string
-  /** Cœurs (v0.13) : état brut, la recharge se calcule à la lecture (engine/hearts.ts). Absent = 5 cœurs. */
+  /** Cœurs (v0.13) : état brut, la recharge se calcule à la lecture (engine/hearts.ts). Absent = cœurs pleins. */
   hearts?: import('../engine/hearts').HeartsState
   /** Chemin du jour (session du jour → 2 leçons → quiz), remis à zéro chaque jour. */
   chemin?: import('../engine/jour').CheminState

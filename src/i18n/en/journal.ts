@@ -44,6 +44,8 @@ export const journal = {
     titre: '{nom} corrects your text',
     texte: '{nom} reads it with Claude, the AI from Anthropic, which receives the text you send.',
     doux: 'Your first name is not sent. You can turn this option off in the settings.',
+    simule: 'For now, the correction is simulated: nothing is sent.',
+    simulePlusTard: 'Later, {nom} will read your text using Claude, Anthropic’s AI, which will receive it. You can turn this off in the settings.',
     accepter: 'Accept and continue',
     plusTard: 'Later',
   },

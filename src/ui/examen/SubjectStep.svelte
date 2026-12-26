@@ -3,7 +3,7 @@
   // Avec `ajout` (formule Plus), le sujet choisi s'ajoute à ceux de la préparation, qui ne sont plus proposés.
   import { t } from '../../i18n'
   import { tx, getTargetLang } from '../../engine/langs'
-  import { MAX_SUBJECTS, type Subject } from '../../engine/examen'
+  import type { Subject } from '../../engine/examen'
   import { EN_SOON } from '../../content/examen'
   import { go } from '../router.svelte'
   import { draft } from './draft.svelte'
@@ -33,8 +33,8 @@
   const isOpen = (name: string, i: number) => !!search.trim() || (open[name] ?? i === 0)
 
   function pick(s: Subject) {
-    if (ajout) draft.subjects = [...draft.subjects, s.id].slice(0, MAX_SUBJECTS)
-    else if (draft.subjects[0] !== s.id) Object.assign(draft, { subjects: [s.id], level: 1 })
+    if (ajout) draft.subjects = [...draft.subjects, s.id]
+    else if (!draft.subjects.includes(s.id)) Object.assign(draft, { subjects: [s.id], level: 1 })
     go('accueil', 'examen/notions')
   }
 </script>

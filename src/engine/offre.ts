@@ -45,7 +45,10 @@ export const plusActif = (): boolean => formule !== undefined
 export const oralOuvert = plusActif
 /** Deuxième et troisième sujets d'examen : réservés à Plus. */
 export const examensPlusOuverts = plusActif
-/** Conversation libre et correction des textes. Tant que la vente est fermée, il n'y a pas de serveur : Plus ouvre une IA simulée, sans aucun envoi. */
+/**
+ * Conversation libre et correction des textes. Tant que la vente est fermée, il n'y a pas de serveur : Plus ouvre une IA simulée,
+ * sans aucun envoi. À l'arrivée du vrai serveur, redemander l'accord : celui de la simulation disait que rien n'est envoyé.
+ */
 export const iaSimuleeOuverte = (): boolean => !PLUS_OUVERT && plusActif()
 
 // Page Social (maquettes validées par Léo, 2026-12-25). Les comptes et le serveur viennent avec la version 1.1 : ce drapeau,

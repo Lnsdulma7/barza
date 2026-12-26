@@ -8,7 +8,7 @@
   import { draft } from './draft.svelte'
   import Plus from '../Plus.svelte'
 
-  let { subjects }: { subjects: Subject[] } = $props()
+  let { subjects, disponibles }: { subjects: Subject[]; /** Nombre de sujets écrits dans cette langue : on n'en propose pas plus. */ disponibles: number } = $props()
   let soon = $state(false)
 
   function add() {
@@ -18,8 +18,8 @@
   const next = () => go('accueil', subjects[0].levels.length > 1 ? 'examen/niveau' : 'examen/date')
 </script>
 
-<h1>{subjects.map((s) => s.title).join(' + ')}</h1>
-<p class="muted">{t('examen.notions.inclus')}</p>
+<h1>{subjects.length > 1 ? t('examen.notions.titre') : subjects[0].title}</h1>
+<p class="muted">{subjects.length > 1 ? t('examen.notions.inclusTous', { n: subjects.length }) : t('examen.notions.inclus')}</p>
 {#each subjects as s (s.id)}
   {#if subjects.length > 1}
     <div class="suj">
@@ -34,7 +34,7 @@
   </ul>
 {/each}
 <span class="muted count">{t('examen.notions.sujets', { n: draft.subjects.length })}</span>
-{#each Array.from({ length: MAX_SUBJECTS - 1 }, (_, i) => i + 2) as rang}
+{#each Array.from({ length: Math.min(MAX_SUBJECTS, disponibles) - 1 }, (_, i) => i + 2) as rang}
   {#if rang > subjects.length}
     <button class="opt plus" disabled={rang > subjects.length + 1} onclick={add}>
       <b>{t('examen.notions.ajouter', { rang })}</b>
@@ -43,7 +43,7 @@
     </button>
   {/if}
 {/each}
-{#if soon}<p class="muted" role="status">{t('examen.notions.plusBientot')}</p>{/if}
+{#if soon}<p class="muted" role="status">{t('examen.notions.plusSeulement')}</p>{/if}
 <div class="grow"></div>
 <button class="exam-cta" onclick={next}>{t('examen.continuer')}</button>
 

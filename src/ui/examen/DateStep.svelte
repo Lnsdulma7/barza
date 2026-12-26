@@ -23,8 +23,8 @@
     if (!valid || busy) return
     busy = true
     error = false
-    // Changer la date garde l'avancement ; un autre sujet repart de zéro.
-    const same = previous && previous.subjects.join() === draft.subjects.join()
+    // Changer la date, ajouter ou retirer un sujet garde l'avancement ; un tout autre sujet repart de zéro.
+    const same = previous && previous.subjects.some((id) => draft.subjects.includes(id))
     try {
       await saveExam({
         subjects: [...draft.subjects], level: draft.level, date: draft.date,
