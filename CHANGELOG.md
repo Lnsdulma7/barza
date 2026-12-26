@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.267.0 — 2026-12-26 — Scènes et histoires B1 en espagnol
+
+- 12 scènes B1 et 4 histoires B1 en espagnol (pharmacie, opinions, souvenirs, emploi, banque, traditions, environnement…) ; relecture indépendante faite.
+
 ## 0.266.0 — 2026-12-26 — « Plus activé » sur l’accueil
 
 - Avec l’abonnement Plus, la barre du haut de l’accueil devient une barre violette pleine : drapeau et niveau sans pastille, « Plus activé », trois petites ceintures çà et là où tournent des étoiles.
