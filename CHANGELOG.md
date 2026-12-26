@@ -1,10 +1,14 @@
 # Changelog
 
-## 0.263.0 — 2026-12-26 — « Plus activé » sur l’accueil
+## 0.264.0 — 2026-12-26 — « Plus activé » sur l’accueil
 
 - Avec l’abonnement Plus, la barre du haut de l’accueil devient une barre violette pleine : drapeau et niveau sans pastille, « Plus activé », trois fines ceintures où tournent des étoiles.
 - Au premier retour sur l’accueil après la souscription, la barre se découvre (3 s, une seule fois ; rien si les animations sont réduites).
 - La vente reste fermée : l’aperçu du parcours allume cette barre, sans paiement ; « Arrêter l’aperçu » (page Abonnement) l’éteint.
+
+## 0.263.0 — 2026-12-26 — Vocabulaire B2 espagnol, lots 4 à 6
+
+- 8 packs B2 espagnols (santé, cuisine, mode, famille, logement, travail, justice, économie) : environ 210 mots et expressions ; relecture indépendante faite.
 
 ## 0.262.0 — 2026-12-26 — Scènes et histoires A2 en espagnol
 
