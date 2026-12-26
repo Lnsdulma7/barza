@@ -44,6 +44,8 @@ export const journal = {
     titre: '{nom} corrige ton texte',
     texte: '{nom} le relit grâce à Claude, l’IA d’Anthropic, qui reçoit le texte que tu envoies.',
     doux: 'Ton prénom n’est pas transmis. Tu peux désactiver cette option dans les réglages.',
+    simule: 'Pour l’instant, la correction est simulée : rien n’est envoyé.',
+    simulePlusTard: 'Plus tard, {nom} relira ton texte grâce à Claude, l’IA d’Anthropic, qui le recevra. Tu peux désactiver cette option dans les réglages.',
     accepter: 'Accepter et continuer',
     plusTard: 'Plus tard',
   },

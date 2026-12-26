@@ -1,6 +1,6 @@
 // Cœurs (v0.13) côté base : état dans `profile.hearts` (pas de nouvelle version Dexie ni de sauvegarde).
 // Les révisions FSRS ne coûtent jamais de cœur (VALIDÉ par Léo) : seuls quiz, grammaire, conjugaisons et boss appellent loseHeart.
-import { add, initial, lose, minigameAvailable, minigameWin, recoveryAttempt, regen, type HeartsState } from '../engine/hearts'
+import { add, changerRegles, initial, lose, minigameAvailable, minigameWin, recoveryAttempt, regen, type HeartsState, type Regles } from '../engine/hearts'
 import { buildQuiz, DEFAULT_QUIZ_CONFIG, shuffle, seededRng, addToReviews, type Question, type Verdict } from '../engine/quiz'
 import { dayKey } from '../engine/xp'
 import type { CardItem } from '../engine/packs'
@@ -25,6 +25,14 @@ async function update(fn: (s: HeartsState) => HeartsState, now: number, base: Ba
 export async function loseHeart(now = Date.now(), base: BarzaDB = db): Promise<number> {
   const { count } = await update((s) => lose(s, now), now, base)
   return count
+}
+
+/** Après un changement de formule : remplit les cœurs en entrant dans Plus, garde ceux qu'on a en revenant à Gratuit. */
+export async function coeursDeLaFormule(avant: Regles, apres: Regles, now = Date.now(), base: BarzaDB = db): Promise<void> {
+  await base.transaction('rw', base.profile, async () => {
+    const p = await base.profile.get('me')
+    if (p) await base.profile.update('me', { hearts: changerRegles(p.hearts ?? { count: avant.base, anchor: now }, avant, apres, now) })
+  })
 }
 
 export async function addHearts(n: number, now = Date.now(), base: BarzaDB = db): Promise<number> {

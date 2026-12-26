@@ -11,26 +11,44 @@ describe('Plus activé', () => {
 
   it('est éteint par défaut', async () => {
     const m = await lancement()
-    expect(m.abonnement).toEqual({ actif: false, aDecouvrir: false })
+    expect(m.abonnement).toMatchObject({ actif: false, aDecouvrir: false })
   })
 
   it('reste allumé au lancement suivant, avec la découverte encore à montrer', async () => {
-    ;(await lancement()).activerPlus()
-    expect((await lancement()).abonnement).toEqual({ actif: true, aDecouvrir: true })
+    ;(await lancement()).activerPlus('annuel')
+    expect((await lancement()).abonnement).toMatchObject({ actif: true, aDecouvrir: true })
   })
 
   it('ne rejoue pas la découverte une fois vue, même si le parcours est refait', async () => {
     const m = await lancement()
-    m.activerPlus()
+    m.activerPlus('annuel')
     m.barreDecouverte()
-    m.activerPlus()
-    expect((await lancement()).abonnement).toEqual({ actif: true, aDecouvrir: false })
+    m.activerPlus('annuel')
+    expect((await lancement()).abonnement).toMatchObject({ actif: true, aDecouvrir: false })
   })
 
   it('s’éteint complètement', async () => {
     const m = await lancement()
-    m.activerPlus()
+    m.activerPlus('annuel')
     m.arreterPlus()
-    expect((await lancement()).abonnement).toEqual({ actif: false, aDecouvrir: false })
+    expect((await lancement()).abonnement).toMatchObject({ actif: false, aDecouvrir: false })
+  })
+
+  it('retient la formule, et en change sans rejouer la découverte', async () => {
+    const m = await lancement()
+    m.activerPlus('mensuel')
+    m.barreDecouverte()
+    m.activerPlus('famille')
+    expect((await lancement()).abonnement).toMatchObject({ formule: 'famille', aDecouvrir: false })
+  })
+
+  it('reprend un aperçu lancé avant que la formule soit retenue', async () => {
+    stock.set('storklang.plus.apercu', '1')
+    expect((await lancement()).abonnement).toMatchObject({ actif: true, formule: 'annuel' })
+  })
+
+  it('ignore une valeur inconnue', async () => {
+    stock.set('storklang.plus.apercu', 'platine')
+    expect((await lancement()).abonnement.actif).toBe(false)
   })
 })

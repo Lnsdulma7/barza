@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { ORAL_OUVERT } from '../../engine/offre'
+  import { oralOuvert } from '../../engine/offre'
   import { getTargetLang } from '../../engine/langs'
   import { t } from '../../i18n'
   import { tx } from '../../engine/langs'
@@ -37,7 +37,7 @@
         <span class="enc">{t('histoires.enCours')}</span>
       {/if}
     </a>
-    {#if ORAL_OUVERT && state === 'lu'}
+    {#if oralOuvert() && state === 'lu'}
       <a class="again" href={`#/lire/repeter/${encodeURIComponent(s.id)}`} aria-label={t('histoires.repeterAria', { titre: s.title })}>
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--ocre)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg>
       </a>

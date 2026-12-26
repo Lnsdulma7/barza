@@ -3,7 +3,7 @@ import { tx } from '../engine/langs'
 import { indexGrammar, recentMisses } from '../engine/grammar'
 import { TENSE_BY_ID } from '../engine/conj'
 import { indexItems, themeOf, packsOfLang } from '../engine/packs'
-import { ORAL_OUVERT } from '../engine/offre'
+import { oralOuvert } from '../engine/offre'
 import { conjSignal, gramSignal, oralSignal, quizSignal, WINDOW_DAYS, type Signal } from '../engine/suggestions'
 import { db } from './db'
 
@@ -36,7 +36,7 @@ export async function loadSignals(now = new Date(), base = db): Promise<Signal[]
   if (q) out.push(q)
 
   // Pas de rappel « répète à voix haute » tant que l'oral est fermé.
-  const o = ORAL_OUVERT ? oralSignal(recs, now) : undefined
+  const o = oralOuvert() ? oralSignal(recs, now) : undefined
   if (o) out.push(o)
   return out
 }

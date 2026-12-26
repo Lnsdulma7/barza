@@ -14,7 +14,7 @@
  * ne change jamais, ni pour les jours passés ni pour la suite (`legacy`). Au-delà de ~21 min, `CAPS` est atteint :
  * « Encore 5 mots » complète la session.
  */
-import { ORAL_OUVERT } from './offre'
+import { oralOuvert } from './offre'
 export const LADDER = [
   { minutes: 5, xp: 200 },
   { minutes: 10, xp: 400 },
@@ -109,7 +109,11 @@ export interface MinutesPlan {
 }
 
 /** Plafonds par bloc : au-delà, c'est « Encore 5 mots » qui prend le relais. */
-export const CAPS = { due: 20, fresh: 5, exercises: 15, compr: 3, parlerLines: ORAL_OUVERT ? 2 : 0 } as const
+export const CAPS = {
+  due: 20, fresh: 5, exercises: 15, compr: 3,
+  /** Répliques à répéter à voix haute : avec Plus seulement. */
+  get parlerLines() { return oralOuvert() ? 2 : 0 },
+}
 /** Part de chaque bloc dans le temps variable (cartes dues, exercices, compréhension, parler). */
 const SHARE = { due: 0.35, exercises: 0.45, compr: 0.1, parlerLines: 0.1 } as const
 const COST = { due: SEC.card, exercises: SEC.exercise, compr: SEC.compr, parlerLines: SEC.parlerLine } as const

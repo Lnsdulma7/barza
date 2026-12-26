@@ -3,7 +3,7 @@
   import { summarizeSession } from '../../engine/xp'
   import { xpLive } from '../xp/store'
   import { jourSince } from './jourSince'
-  import { ORAL_OUVERT } from '../../engine/offre'
+  import { oralOuvert } from '../../engine/offre'
   import { t } from '../../i18n'
   const xp = xpLive()
   const since = jourSince()
@@ -16,7 +16,7 @@
   let names = $derived([t('stepper.jeu'), t('stepper.scene'), t('stepper.comprendre'), t('stepper.construire'), t('stepper.parler'), t('stepper.bilan')])
   const FLEX = [3, 2, 2, 3, 2, 2]
   // Le temps 4 (« Parler ») garde son numéro mais n'a pas de segment quand l'oral est fermé.
-  const TEMPS = [0, 1, 2, 3, 4, 5].filter((i) => i !== 4 || ORAL_OUVERT)
+  const TEMPS = [0, 1, 2, 3, 4, 5].filter((i) => i !== 4 || oralOuvert())
   const fill = (i: number) => (i < phase ? 100 : i === phase ? (total ? Math.min(100, (n / total) * 100) : phase === 5 ? 100 : 0) : 0)
 </script>
 

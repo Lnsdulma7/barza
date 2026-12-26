@@ -132,7 +132,7 @@
 {#if phase === 'absent'}
   <InfoPage ally="bunica" title={t('journal.introuvable')} text="" cta={t('journal.retour')} onquit={leave} onconfirm={leave} />
 {:else if phase === 'consent'}
-  <InfoPage ally="bunica" mood="parle" title={t('journal.consentement.titre', { nom })} text={t('journal.consentement.texte', { nom })} soft={t('journal.consentement.doux')}
+  <InfoPage ally="bunica" mood="parle" title={t('journal.consentement.titre', { nom })} text={t(aiOn ? 'journal.consentement.simule' : 'journal.consentement.texte', { nom })} soft={aiOn ? t('journal.consentement.simulePlusTard', { nom }) : t('journal.consentement.doux')}
     link={t('confidentialite.lien')} onlink={() => go('profil', 'confidentialite')} cta={t('journal.consentement.accepter')} ctaGhost={t('journal.consentement.plusTard')} onquit={leave} onconfirm={accept} onghost={leave} />
 {:else if phase === 'reseau'}
   <InfoPage ally="bunica" mood="surpris" title={t('journal.reseau.titre')} text={t('journal.reseau.texte', { nom })} cta={t('journal.reseau.cta')} ctaGhost={t('journal.quitter')} onquit={leave} onconfirm={leave} onghost={() => (phase = 'ecrire')} />

@@ -2,6 +2,8 @@
   // Assistant « Préparer mon examen » : entrée, sujet, notions, niveau, petit test, date. Une entrée d'historique par étape.
   import { t } from '../../i18n'
   import { examLive, loadExam, type ExamContext } from '../../db/examen-data'
+  import { MAX_SUBJECTS } from '../../engine/examen'
+  import { examensPlusOuverts } from '../../engine/offre'
   import { onMount } from 'svelte'
   import { go, replace } from '../router.svelte'
   import { draft, resetDraft } from './draft.svelte'
@@ -26,6 +28,8 @@
   // Étape ouverte sans choix (rechargement, retour après « C'est parti ») : on revient à l'accueil.
   // De même pour l'entrée et le choix du sujet quand une préparation est déjà en cours.
   $effect(() => { if (ctx && !chosen.length && ((step !== '' && step !== 'sujet') || ctx.state)) replace('accueil') })
+  // Ajouter un sujet : avec Plus, et tant qu'il reste de la place.
+  $effect(() => { if (step === 'ajout' && (!examensPlusOuverts() || chosen.length >= MAX_SUBJECTS)) replace('accueil', 'examen/notions') })
   $effect(() => { void step; confirm = false; title?.focus() })
 
   let progress = $derived(step === 'sujet' ? 1 : step === 'date' ? 3 : 2)
@@ -57,8 +61,10 @@
     <button class="exam-cta" onclick={() => { resetDraft(); go('accueil', 'examen/sujet') }}>{t('examen.commencer')}</button>
   {:else if step === 'sujet'}
     <SubjectStep subjects={ctx.subjects} />
+  {:else if step === 'ajout' && chosen.length}
+    <SubjectStep subjects={ctx.subjects} ajout />
   {:else if step === 'notions' && chosen.length}
-    <NotionsStep subjects={chosen} />
+    <NotionsStep subjects={chosen} disponibles={ctx.subjects.length} />
   {:else if step === 'niveau' && chosen.length}
     <LevelStep subject={chosen[0]} />
   {:else if step === 'test' && chosen.length}
