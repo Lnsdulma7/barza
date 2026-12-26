@@ -24,7 +24,7 @@
   /** Reprend les choix en cours, pour changer la date ou le sujet. */
   function edit(step: 'date' | 'sujet') {
     resetDraft()
-    Object.assign(draft, { subjects: [...exam.subjects], level: exam.level, date: days >= 0 ? exam.date : '' })
+    Object.assign(draft, { subjects: [...exam.subjects], level: exam.level, levels: { ...exam.levels }, date: days >= 0 ? exam.date : '' })
     sheet = undefined
     // Plusieurs sujets : on en retire ou en ajoute depuis leur liste, sans perdre les autres.
     go('accueil', step === 'sujet' && exam.subjects.length > 1 ? 'examen/notions' : `examen/${step}`)

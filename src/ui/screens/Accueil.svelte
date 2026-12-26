@@ -291,7 +291,7 @@
   <TestEnPause />
 
 
-  {#if fete && (!menu || examP !== 'aucun')}<FeteCard occ={fete} />{/if}
+  {#if fete && !menu && examP === 'aucun'}<FeteCard occ={fete} />{/if}
 
   {#if chest && pause}{@render ruban()}{/if}
 
