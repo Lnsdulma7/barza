@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.271.0 — 2026-12-26 — Examen, profil et ligue : corrections
+
+- Préparation d'examen : avec plusieurs sujets, on choisit son niveau (exercice qui ressemble au cours, ou test) pour chaque sujet, une page par sujet. Le plan du jour suit le niveau de chaque sujet.
+- Accueil en mode examen : la carte de fête ne s'affiche plus en tête.
+- « Petit pronom » devient « pronom » partout dans l'app.
+- Profil : la phrase « Prochain palier… » est supprimée (la jauge reste).
+- Ligue : la bande verte « Zone de promotion » est entre le 5e et le 6e du classement.
+
 ## 0.270.0 — 2026-12-26 — Quatre leçons de grammaire en espagnol
 
 - 4 leçons de grammaire espagnole (passé simple irrégulier, être en train de, deux pronoms à la suite, subjonctif imparfait) avec 20 exercices ; relecture indépendante faite.

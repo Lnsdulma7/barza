@@ -67,8 +67,8 @@
         <p>{restants ? t('socialLigue.encore', { n: restants }) : t('socialLigue.dernierJour')}</p>
       </div>
       <ol class="carte liste">
-        <li class="bande"><Zone zone="montee" /></li>
         {#each joueurs as j, k (j.id)}
+          {#if montent > 0 && k === montent}<li class="bande"><Zone zone="montee" /></li>{/if}
           {#if k === TAILLE_GROUPE - descendent}<li class="bande"><Zone zone="descente" /></li>{/if}
           <Ligne joueur={j} place={k + 1} />
         {/each}

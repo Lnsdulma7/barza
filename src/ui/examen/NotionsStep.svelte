@@ -2,7 +2,7 @@
   // Ce que le sujet contient (tout est inclus). Le 2e et le 3e sujet sont dans la formule Plus.
   import { t } from '../../i18n'
   import type { Subject } from '../../engine/examen'
-  import { MAX_SUBJECTS } from '../../engine/examen'
+  import { MAX_SUBJECTS, nextLevelIndex } from '../../engine/examen'
   import { examensPlusOuverts } from '../../engine/offre'
   import { go } from '../router.svelte'
   import { draft } from './draft.svelte'
@@ -15,7 +15,10 @@
     if (examensPlusOuverts()) go('accueil', 'examen/ajout')
     else soon = true
   }
-  const next = () => go('accueil', subjects[0].levels.length > 1 ? 'examen/niveau' : 'examen/date')
+  const next = () => {
+    const i = nextLevelIndex(subjects, 0)
+    go('accueil', i >= 0 ? `examen/niveau/${i}` : 'examen/date')
+  }
 </script>
 
 <h1>{subjects.length > 1 ? t('examen.notions.titre') : subjects[0].title}</h1>

@@ -1,5 +1,5 @@
 <script lang="ts">
-  // Assistant « Préparer mon examen » : entrée, sujet, notions, niveau, petit test, date. Une entrée d'historique par étape.
+  // Assistant « Préparer mon examen » : entrée, sujet, notions, niveau (un par sujet), test, date. Une entrée d'historique par étape.
   import { t } from '../../i18n'
   import { examLive, loadExam, type ExamContext } from '../../db/examen-data'
   import { MAX_SUBJECTS } from '../../engine/examen'
@@ -15,7 +15,10 @@
   import TestStep from './TestStep.svelte'
   import DateStep from './DateStep.svelte'
 
-  let { step }: { step: string } = $props()
+  let { step: path }: { step: string } = $props()
+  // « niveau/2 » : le niveau du 3e sujet choisi.
+  let step = $derived(path.split('/')[0])
+  let index = $derived(Number(path.split('/')[1]) || 0)
 
   const live = examLive()
   let first = $state<ExamContext>()
@@ -66,9 +69,9 @@
   {:else if step === 'notions' && chosen.length}
     <NotionsStep subjects={chosen} disponibles={ctx.subjects.length} />
   {:else if step === 'niveau' && chosen.length}
-    <LevelStep subject={chosen[0]} />
+    {#key index}<LevelStep subjects={chosen} {index} />{/key}
   {:else if step === 'test' && chosen.length}
-    <TestStep subject={chosen[0]} idx={ctx.idx} />
+    {#key index}<TestStep subjects={chosen} {index} idx={ctx.idx} />{/key}
   {:else if step === 'date' && chosen.length}
     <DateStep previous={ctx.state} />
   {/if}

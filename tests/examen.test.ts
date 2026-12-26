@@ -50,6 +50,13 @@ describe('plan du jour', () => {
     expect(order[0]).toBe('gram.en.exam.pret-continu')
     expect([...order].sort()).toEqual([...preterit.lessonIds].sort())
   })
+  it('un niveau par sujet quand il y en a plusieurs', () => {
+    const autre = { ...preterit, id: 'autre', levels: preterit.levels.map((l) => ({ ...l, level: l.level })) }
+    const order = lessonOrder([preterit, autre], 1, { autre: 3 })
+    // Intercalé : la première leçon de chaque sujet, chacune à son propre niveau.
+    expect(order[0]).toBe(lessonOrder([preterit], 1)[0])
+    expect(order[1]).toBe(lessonOrder([autre], 3)[0])
+  })
   it('une leçon, 10 exercices et un défi de 5 sans doublon', () => {
     const p = planDay(state, [preterit], idx, new Map(), '2026-12-28', seededRng(3))!
     expect(p.exercises).toHaveLength(10)

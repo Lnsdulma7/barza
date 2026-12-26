@@ -27,7 +27,7 @@
     const same = previous && previous.subjects.some((id) => draft.subjects.includes(id))
     try {
       await saveExam({
-        subjects: [...draft.subjects], level: draft.level, date: draft.date,
+        subjects: [...draft.subjects], level: draft.level, levels: Object.fromEntries(Object.entries($state.snapshot(draft.levels)).filter(([id]) => draft.subjects.includes(id))), date: draft.date,
         started: same ? previous.started : today, sessions: same ? previous.sessions : 0, day: same ? $state.snapshot(previous.day) : undefined,
       })
       resetDraft()

@@ -3,13 +3,14 @@
   import { onMount } from 'svelte'
   import { t } from '../../i18n'
   import { getTargetLang } from '../../engine/langs'
-  import { levelFromScore, levelTest, type Subject } from '../../engine/examen'
+  import { levelFromScore, levelTest, nextLevelIndex, type Subject } from '../../engine/examen'
   import { gradeGram, toQuestion, type GramQuestion, type GrammarIndex } from '../../engine/grammar'
   import { seededRng } from '../../engine/quiz'
   import { replace } from '../router.svelte'
-  import { draft } from './draft.svelte'
+  import { setSubjectLevel } from './draft.svelte'
 
-  let { subject, idx }: { subject: Subject; idx: GrammarIndex } = $props()
+  let { subjects, index, idx }: { subjects: Subject[]; index: number; idx: GrammarIndex } = $props()
+  let subject = $derived(subjects[index] ?? subjects[0])
   let questions = $state<GramQuestion[]>([])
   let n = $state(0)
   let good = 0
@@ -28,8 +29,9 @@
     picked = undefined
     if (n + 1 < questions.length) n++
     else {
-      draft.level = levelFromScore(good, questions.length, subject.levels.length)
-      replace('accueil', 'examen/date')
+      setSubjectLevel(subject.id, levelFromScore(good, questions.length, subject.levels.length), index === 0)
+      const i = nextLevelIndex(subjects, index + 1)
+      replace('accueil', i >= 0 ? `examen/niveau/${i}` : 'examen/date')
     }
   }
 </script>
