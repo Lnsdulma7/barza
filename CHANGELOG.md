@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.268.0 — 2026-12-26 — Scènes et histoires B1 en espagnol
+
+- 12 scènes B1 et 4 histoires B1 en espagnol (pharmacie, opinions, souvenirs, emploi, banque, traditions, environnement…) ; relecture indépendante faite.
+
 ## 0.267.0 — 2026-12-26 — Plus ouvre vraiment ses avantages
 
 - À la fin du parcours d’abonnement (aperçu sans paiement), les avantages de Plus s’ouvrent sur l’appareil : 10 cœurs rechargés toutes les 2 h (15 au plus avec les gains), exercices à voix haute, conversation libre et textes corrigés (IA simulée, rien n’est envoyé), jusqu’à 3 sujets d’examen, bouton « Parler » de Lilia.
