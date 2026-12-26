@@ -1,0 +1,386 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "es",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "es.core.b2.gramatica-2",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Grammaire B2 : pronoms doubles et subjonctif imparfait"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:gramatica",
+      "gram:pronombres",
+      "gram:subjuntivo"
+    ],
+    "reviewedAt": "2026-12-25",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-25",
+        "note": "Création : 2 leçons (deux pronoms à la suite, subjonctif imparfait) et 10 exercices. Relecture indépendante (non native) faite."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "lesson",
+      "id": "gram.es.pronombres-dobles",
+      "level": "B2",
+      "tags": [
+        "gram:pronombres"
+      ],
+      "fr": "Deux pronoms à la suite",
+      "title": {
+        "fr": "Deux pronoms à la suite"
+      },
+      "teaser": "se lo doy · me lo trae",
+      "body": {
+        "fr": "- Quand le complément d’objet indirect (*me, te, le, nos, os, les*) et le complément d’objet direct (*lo, la, los, las*) se suivent, l’**indirect** passe **d’abord** : *Me lo da.* (il me le donne).\n- Devant *lo/la/los/las*, *le* et *les* deviennent **se** : *Se lo doy.* (je le lui donne), jamais *Le lo doy*.\n- À l’infinitif, à l’impératif et au gérondif, les pronoms se collent au verbe et on ajoute un accent si besoin : *Dámelo.* (donne-le-moi), *Voy a dárselo.* (je vais le lui donner)."
+      },
+      "idea": {
+        "fr": "On enchaîne les deux pronoms dans l’ordre « à qui » puis « quoi ». Et *le/les* devient *se* devant *lo, la, los, las* : c’est la règle à retenir."
+      },
+      "examples": [
+        {
+          "text": "Me lo dijo ayer.",
+          "fr": "Il me l’a dit hier."
+        },
+        {
+          "text": "Se lo doy mañana.",
+          "fr": "Je le lui donne demain."
+        },
+        {
+          "text": "Voy a dárselo.",
+          "fr": "Je vais le lui donner."
+        },
+        {
+          "text": "Dámelo, por favor.",
+          "fr": "Donne-le-moi, s’il te plaît."
+        }
+      ],
+      "pitfall": {
+        "fr": "Il ne faut jamais écrire *le lo* ni *les las* : on dit *se lo, se las*. Et *se* ne dit rien du genre ni du nombre de la personne : le contexte précise (*a Ana, a ellos*)."
+      },
+      "exercises": [
+        "ex.es.pron2-01",
+        "ex.es.pron2-02",
+        "ex.es.pron2-03",
+        "ex.es.pron2-04",
+        "ex.es.pron2-05"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "lesson",
+      "id": "gram.es.subjuntivo-imperfecto",
+      "level": "B2",
+      "tags": [
+        "gram:subjuntivo"
+      ],
+      "fr": "Le subjonctif imparfait",
+      "title": {
+        "fr": "Le subjonctif imparfait"
+      },
+      "teaser": "si tuviera · quería que vinieras",
+      "body": {
+        "fr": "- Le subjonctif imparfait se forme à partir de la 3e personne du pluriel du passé simple : on enlève *-ron* et on ajoute *-ra, -ras, -ra, -ramos, -rais, -ran* (avec un accent à la 1re personne du pluriel : *habláramos, tuviéramos*) : *hablaron → hablara*, *tuvieron → tuviera*, *fueron → fuera*.\n- Il existe une variante en *-se* (*hablase, tuviese*), possible partout, plus littéraire.\n- On l’emploie après un verbe au passé qui demande le subjonctif : *Quería que vinieras.* (je voulais que tu viennes).\n- Il sert aussi pour l’hypothèse irréelle : *Si tuviera tiempo, viajaría.* (si j’avais le temps, je voyagerais)."
+      },
+      "idea": {
+        "fr": "C’est le subjonctif « du passé » : on le choisit quand le verbe principal est au passé ou au conditionnel, ou dans une hypothèse irréelle après *si*."
+      },
+      "examples": [
+        {
+          "text": "Quería que vinieras a la fiesta.",
+          "fr": "Je voulais que tu viennes à la fête."
+        },
+        {
+          "text": "Si tuviera tiempo, viajaría más.",
+          "fr": "Si j’avais le temps, je voyagerais davantage."
+        },
+        {
+          "text": "Me pidió que le ayudara.",
+          "fr": "Il m’a demandé de l’aider."
+        },
+        {
+          "text": "Ojalá fuera más fácil.",
+          "fr": "Si seulement c’était plus facile."
+        }
+      ],
+      "pitfall": {
+        "fr": "Après *si*, on n’emploie jamais le conditionnel pour l’hypothèse : *Si tuviera dinero, compraría* (et non *Si tendría*). Et le radical vient du passé simple : *dijeron → dijera*, *pudieron → pudiera*."
+      },
+      "exercises": [
+        "ex.es.subimp-01",
+        "ex.es.subimp-02",
+        "ex.es.subimp-03",
+        "ex.es.subimp-04",
+        "ex.es.subimp-05"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.pron2-01",
+      "level": "B2",
+      "tags": [
+        "gram:pronombres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon pronom (le + lo)."
+      },
+      "prompt": "Mi hermano necesita el libro; {{se}} lo doy hoy.",
+      "fr": "Mon frère a besoin du livre ; je le lui donne aujourd’hui.",
+      "accept": {
+        "1": [
+          "se"
+        ]
+      },
+      "explain": {
+        "fr": "*Le + lo* devient *se lo*."
+      },
+      "see": [
+        "gram.es.pronombres-dobles"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.pron2-02",
+      "level": "B2",
+      "tags": [
+        "gram:pronombres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon pronom (à moi + la)."
+      },
+      "prompt": "Es mi llave; ¿puedes dár{{mela}}?",
+      "fr": "C’est ma clé ; tu peux me la donner ?",
+      "accept": {
+        "1": [
+          "mela"
+        ]
+      },
+      "explain": {
+        "fr": "Objet indirect d’abord : *me* + *la* → *dármela*."
+      },
+      "see": [
+        "gram.es.pronombres-dobles"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.pron2-03",
+      "level": "B2",
+      "tags": [
+        "gram:pronombres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le pronom d’objet indirect (à nous)."
+      },
+      "prompt": "El camarero {{nos}} lo trae enseguida.",
+      "fr": "Le serveur nous l’apporte tout de suite.",
+      "accept": {
+        "1": [
+          "nos"
+        ]
+      },
+      "explain": {
+        "fr": "Ordre : *nos* (à qui) puis *lo* (quoi)."
+      },
+      "see": [
+        "gram.es.pronombres-dobles"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.pron2-04",
+      "level": "B2",
+      "tags": [
+        "gram:pronombres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le pronom (à elles + las)."
+      },
+      "prompt": "Tengo las fotos; {{se}} las envío mañana.",
+      "fr": "J’ai les photos ; je les leur envoie demain.",
+      "accept": {
+        "1": [
+          "se"
+        ]
+      },
+      "explain": {
+        "fr": "*Les + las* devient *se las*."
+      },
+      "see": [
+        "gram.es.pronombres-dobles"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.pron2-05",
+      "level": "B2",
+      "tags": [
+        "gram:pronombres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le pronom d’objet indirect (à toi)."
+      },
+      "prompt": "Si quieres el regalo, {{te}} lo compro.",
+      "fr": "Si tu veux le cadeau, je te l’achète.",
+      "accept": {
+        "1": [
+          "te"
+        ]
+      },
+      "explain": {
+        "fr": "*Te* (à toi) passe avant *lo*."
+      },
+      "see": [
+        "gram.es.pronombres-dobles"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.subimp-01",
+      "level": "B2",
+      "tags": [
+        "gram:subjuntivo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le subjonctif imparfait de *tener*."
+      },
+      "prompt": "Si {{tuviera}} más tiempo, leería más.",
+      "fr": "Si j’avais plus de temps, je lirais plus.",
+      "accept": {
+        "1": [
+          "tuviera",
+          "tuviese"
+        ]
+      },
+      "explain": {
+        "fr": "*Tuvieron → tuviera* : on garde le radical du passé simple."
+      },
+      "see": [
+        "gram.es.subjuntivo-imperfecto"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.subimp-02",
+      "level": "B2",
+      "tags": [
+        "gram:subjuntivo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le subjonctif imparfait de *venir*."
+      },
+      "prompt": "Quería que {{vinieras}} a mi casa.",
+      "fr": "Je voulais que tu viennes chez moi.",
+      "accept": {
+        "1": [
+          "vinieras",
+          "vinieses"
+        ]
+      },
+      "explain": {
+        "fr": "*Vinieron → vinieras* pour *tú*."
+      },
+      "see": [
+        "gram.es.subjuntivo-imperfecto"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.subimp-03",
+      "level": "B2",
+      "tags": [
+        "gram:subjuntivo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le subjonctif imparfait de *ser* (si j’étais)."
+      },
+      "prompt": "Si {{fuera}} rico, viajaría por el mundo.",
+      "fr": "Si j’étais riche, je voyagerais autour du monde.",
+      "accept": {
+        "1": [
+          "fuera",
+          "fuese"
+        ]
+      },
+      "explain": {
+        "fr": "*Fueron → fuera*."
+      },
+      "see": [
+        "gram.es.subjuntivo-imperfecto"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.subimp-04",
+      "level": "B2",
+      "tags": [
+        "gram:subjuntivo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le subjonctif imparfait de *poder*."
+      },
+      "prompt": "Me alegré de que {{pudieras}} venir.",
+      "fr": "J’étais content que tu aies pu venir.",
+      "accept": {
+        "1": [
+          "pudieras",
+          "pudieses"
+        ]
+      },
+      "explain": {
+        "fr": "*Pudieron → pudieras*."
+      },
+      "see": [
+        "gram.es.subjuntivo-imperfecto"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.subimp-05",
+      "level": "B2",
+      "tags": [
+        "gram:subjuntivo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le subjonctif imparfait de *decir*."
+      },
+      "prompt": "Le pedí que me {{dijera}} la verdad.",
+      "fr": "Je lui ai demandé de me dire la vérité.",
+      "accept": {
+        "1": [
+          "dijera",
+          "dijese"
+        ]
+      },
+      "explain": {
+        "fr": "*Dijeron → dijera* : après *j*, pas de *i* avant *-era*."
+      },
+      "see": [
+        "gram.es.subjuntivo-imperfecto"
+      ]
+    }
+  ]
+}

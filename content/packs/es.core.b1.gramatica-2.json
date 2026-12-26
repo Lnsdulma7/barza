@@ -1,0 +1,381 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "es",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "es.core.b1.gramatica-2",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Grammaire B1 : passé simple et gérondif"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:gramatica",
+      "gram:indefinido",
+      "gram:gerundio"
+    ],
+    "reviewedAt": "2026-12-25",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-25",
+        "note": "Création : 2 leçons (passé simple irrégulier, être en train de) et 10 exercices. Relecture indépendante (non native) faite."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "lesson",
+      "id": "gram.es.indefinido-irregular",
+      "level": "B1",
+      "tags": [
+        "gram:indefinido"
+      ],
+      "fr": "Le passé simple irrégulier",
+      "title": {
+        "fr": "Le passé simple irrégulier"
+      },
+      "teaser": "fui · tuve · hice · dije",
+      "body": {
+        "fr": "- Beaucoup de verbes très courants ont un passé simple (*pretérito indefinido*) **irrégulier** : *ser/ir* → *fui*, *estar* → *estuve*, *tener* → *tuve*, *hacer* → *hice*, *decir* → *dije*, *poder* → *pude*, *venir* → *vine*.\n- Les terminaisons de ces verbes sont toujours les mêmes, **sans accent** : *-e, -iste, -o, -imos, -isteis, -ieron*.\n- *Ser* et *ir* ont la même forme : *fui, fuiste, fue, fuimos, fuisteis, fueron*. Le contexte dit lequel c’est.\n- Après un radical en *j* (*decir → dij-*), on écrit *-eron* et non *-ieron* : *dijeron*."
+      },
+      "idea": {
+        "fr": "On raconte un événement terminé. Comme en français : « hier je suis allé, j’ai eu, j’ai fait ». Il faut apprendre les radicaux irréguliers, puis les terminaisons sont connues."
+      },
+      "examples": [
+        {
+          "text": "Ayer fui al mercado.",
+          "fr": "Hier je suis allé au marché."
+        },
+        {
+          "text": "Tuve mucho trabajo el lunes.",
+          "fr": "J’ai eu beaucoup de travail lundi."
+        },
+        {
+          "text": "Hicimos una tarta para Carmen.",
+          "fr": "Nous avons fait un gâteau pour Carmen."
+        },
+        {
+          "text": "Dijeron la verdad.",
+          "fr": "Ils ont dit la vérité."
+        }
+      ],
+      "pitfall": {
+        "fr": "Pas d’accent écrit sur *tuve, hice, dije, fue*. Et *fue* peut venir de *ser* ou de *ir* : *Fue un día genial* (c’était) contre *Fue a Madrid* (il est allé)."
+      },
+      "exercises": [
+        "ex.es.indef-01",
+        "ex.es.indef-02",
+        "ex.es.indef-03",
+        "ex.es.indef-04",
+        "ex.es.indef-05"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "lesson",
+      "id": "gram.es.estar-gerundio",
+      "level": "B1",
+      "tags": [
+        "gram:gerundio"
+      ],
+      "fr": "Être en train de : le gérondif",
+      "title": {
+        "fr": "Être en train de : le gérondif"
+      },
+      "teaser": "estoy comiendo · está lloviendo",
+      "body": {
+        "fr": "- Pour dire qu’une action est **en cours**, on emploie *estar* + **gérondif** : *Estoy comiendo.* (je suis en train de manger).\n- Le gérondif se forme avec *-ando* pour les verbes en *-ar* (*hablar → hablando*) et *-iendo* pour ceux en *-er* et *-ir* (*comer → comiendo*, *vivir → viviendo*).\n- Quelques irréguliers : *leer → leyendo*, *dormir → durmiendo*, *decir → diciendo*, *ir → yendo*.\n- Le gérondif ne change jamais : ni genre, ni nombre."
+      },
+      "idea": {
+        "fr": "C’est notre « être en train de ». On l’emploie pour ce qui se passe maintenant, plus souvent qu’en français où le présent suffit."
+      },
+      "examples": [
+        {
+          "text": "Estoy estudiando español.",
+          "fr": "Je suis en train d’étudier l’espagnol."
+        },
+        {
+          "text": "Mi madre está cocinando.",
+          "fr": "Ma mère est en train de cuisiner."
+        },
+        {
+          "text": "Está lloviendo mucho.",
+          "fr": "Il pleut beaucoup en ce moment."
+        },
+        {
+          "text": "Estamos esperando el tren.",
+          "fr": "Nous attendons le train."
+        }
+      ],
+      "pitfall": {
+        "fr": "Avec *estar*, on garde le gérondif **invariable** : *Mis hermanas están durmiendo*. Et on ne l’emploie pas pour parler du futur proche : *Mañana viajo*, pas *Mañana estoy viajando*."
+      },
+      "exercises": [
+        "ex.es.gerun-01",
+        "ex.es.gerun-02",
+        "ex.es.gerun-03",
+        "ex.es.gerun-04",
+        "ex.es.gerun-05"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.indef-01",
+      "level": "B1",
+      "tags": [
+        "gram:indefinido"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le passé simple de *ir* (je)."
+      },
+      "prompt": "Ayer {{fui}} al cine.",
+      "fr": "Hier je suis allé au cinéma.",
+      "accept": {
+        "1": [
+          "fui"
+        ]
+      },
+      "explain": {
+        "fr": "*Ir* au passé simple, 1re personne : *fui*."
+      },
+      "see": [
+        "gram.es.indefinido-irregular"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.indef-02",
+      "level": "B1",
+      "tags": [
+        "gram:indefinido"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le passé simple de *tener* (je)."
+      },
+      "prompt": "El lunes {{tuve}} un examen.",
+      "fr": "Lundi j’ai eu un examen.",
+      "accept": {
+        "1": [
+          "tuve"
+        ]
+      },
+      "explain": {
+        "fr": "*Tener* → radical *tuv-* : *tuve*."
+      },
+      "see": [
+        "gram.es.indefinido-irregular"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.indef-03",
+      "level": "B1",
+      "tags": [
+        "gram:indefinido"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le passé simple de *hacer* (nous)."
+      },
+      "prompt": "Anoche {{hicimos}} la cena juntos.",
+      "fr": "Hier soir nous avons préparé le dîner ensemble.",
+      "accept": {
+        "1": [
+          "hicimos"
+        ]
+      },
+      "explain": {
+        "fr": "*Hacer* → *hic-* : *hicimos*."
+      },
+      "see": [
+        "gram.es.indefinido-irregular"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.indef-04",
+      "level": "B1",
+      "tags": [
+        "gram:indefinido"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le passé simple de *decir* (ils)."
+      },
+      "prompt": "Los vecinos {{dijeron}} que sí.",
+      "fr": "Les voisins ont dit oui.",
+      "accept": {
+        "1": [
+          "dijeron"
+        ]
+      },
+      "explain": {
+        "fr": "*Decir* → *dij-* ; après *j*, on écrit *-eron* : *dijeron*."
+      },
+      "see": [
+        "gram.es.indefinido-irregular"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.indef-05",
+      "level": "B1",
+      "tags": [
+        "gram:indefinido"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le passé simple de *estar* (tu)."
+      },
+      "prompt": "Ayer {{estuviste}} en casa de Paco.",
+      "fr": "Hier tu as été chez Paco.",
+      "accept": {
+        "1": [
+          "estuviste"
+        ]
+      },
+      "explain": {
+        "fr": "*Estar* → *estuv-* : *estuviste*."
+      },
+      "see": [
+        "gram.es.indefinido-irregular"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.gerun-01",
+      "level": "B1",
+      "tags": [
+        "gram:gerundio"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le gérondif de *hablar*."
+      },
+      "prompt": "Estoy {{hablando}} con mi madre.",
+      "fr": "Je suis en train de parler avec ma mère.",
+      "accept": {
+        "1": [
+          "hablando"
+        ]
+      },
+      "explain": {
+        "fr": "Verbes en *-ar* : *-ando*."
+      },
+      "see": [
+        "gram.es.estar-gerundio"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.gerun-02",
+      "level": "B1",
+      "tags": [
+        "gram:gerundio"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le gérondif de *comer*."
+      },
+      "prompt": "Los niños están {{comiendo}}.",
+      "fr": "Les enfants sont en train de manger.",
+      "accept": {
+        "1": [
+          "comiendo"
+        ]
+      },
+      "explain": {
+        "fr": "Verbes en *-er* : *-iendo*."
+      },
+      "see": [
+        "gram.es.estar-gerundio"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.gerun-03",
+      "level": "B1",
+      "tags": [
+        "gram:gerundio"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le gérondif de *escribir*."
+      },
+      "prompt": "Estoy {{escribiendo}} un correo.",
+      "fr": "Je suis en train d’écrire un courriel.",
+      "accept": {
+        "1": [
+          "escribiendo"
+        ]
+      },
+      "explain": {
+        "fr": "Verbes en *-ir* : *-iendo*."
+      },
+      "see": [
+        "gram.es.estar-gerundio"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.gerun-04",
+      "level": "B1",
+      "tags": [
+        "gram:gerundio"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le gérondif de *leer*."
+      },
+      "prompt": "Mi padre está {{leyendo}} el periódico.",
+      "fr": "Mon père est en train de lire le journal.",
+      "accept": {
+        "1": [
+          "leyendo"
+        ]
+      },
+      "explain": {
+        "fr": "*Leer* → *leyendo* (le *i* devient *y* entre voyelles)."
+      },
+      "see": [
+        "gram.es.estar-gerundio"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.es.gerun-05",
+      "level": "B1",
+      "tags": [
+        "gram:gerundio"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le gérondif de *dormir*."
+      },
+      "prompt": "El bebé está {{durmiendo}}.",
+      "fr": "Le bébé est en train de dormir.",
+      "accept": {
+        "1": [
+          "durmiendo"
+        ]
+      },
+      "explain": {
+        "fr": "*Dormir* → *durmiendo* : le *o* devient *u*."
+      },
+      "see": [
+        "gram.es.estar-gerundio"
+      ]
+    }
+  ]
+}
