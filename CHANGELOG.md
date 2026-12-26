@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.270.0 — 2026-12-26 — Quatre leçons de grammaire en espagnol
+
+- 4 leçons de grammaire espagnole (passé simple irrégulier, être en train de, deux pronoms à la suite, subjonctif imparfait) avec 20 exercices ; relecture indépendante faite.
+
 ## 0.269.0 — 2026-12-26 — Scènes et histoires B2 en espagnol
 
 - 12 scènes B2 et 4 histoires B2 en espagnol (société, science, affaires, débat, histoire, presse, art, sport, université) ; relecture indépendante faite.
