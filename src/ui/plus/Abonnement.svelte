@@ -3,13 +3,14 @@
   // Si le parcours n'est pas accessible, les cartes disent « Bientôt disponible » : aucun bouton. En aperçu, les boutons mènent au parcours (aucun paiement).
   import { t } from '../../i18n'
   import { tSplit } from '../../i18n/helpers'
-  import { PLUS_PARCOURS_ACCESSIBLE as OUVERT } from '../../engine/offre'
+  import { PLUS_OUVERT, PLUS_PARCOURS_ACCESSIBLE as OUVERT } from '../../engine/offre'
   import { go } from '../router.svelte'
   import { allySprite } from '../voyage/assets'
   import { cigogneUrl } from '../cigogne-url'
   import Plus from '../Plus.svelte'
   import BarzaFilm from './BarzaFilm.svelte'
   import { parcours } from './parcours.svelte'
+  import { abonnement, arreterPlus } from './actif.svelte'
   import type { Formule } from '../../engine/abonnement'
 
   const essayer = (formule: Formule) => {
@@ -39,7 +40,10 @@
       <ul>
         {#each AVANTAGES_PLUS as a}<li>{@render coche()}<span>{t(`plus.avantages.${a}`)}</span></li>{/each}
       </ul>
-      {#if OUVERT}
+      {#if abonnement.actif}
+        <p class="act">{t('plus.page.actuelle')}</p>
+        {#if !PLUS_OUVERT}<button class="btn block secondary" onclick={arreterPlus}>{t('plus.page.arreterApercu')}</button>{/if}
+      {:else if OUVERT}
         <button class="btn block" onclick={() => essayer('annuel')}>{t('plus.page.essayer')}</button>
         <p class="res">{t('plus.resilie')}</p>
       {/if}
@@ -71,7 +75,7 @@
       <ul>
         {#each AVANTAGES_GRATUIT as a}<li>{@render coche()}<span>{t(`plus.avantages.${a}`)}</span></li>{/each}
       </ul>
-      <p class="act">{t('plus.page.actuelle')}</p>
+      {#if !abonnement.actif}<p class="act">{t('plus.page.actuelle')}</p>{/if}
     </div>
   </section>
 </div>

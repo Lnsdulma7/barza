@@ -1,6 +1,7 @@
 // Plus subscription (ui/plus/): plans page, trial reminder, comparison, plan choice, welcome.
 export const plus = {
   etiquette: 'Plus',
+  actif: '{plus} active',
   ouvrir: 'Plus subscription',
   fermer: 'Close',
   retour: 'Back',
@@ -13,6 +14,7 @@ export const plus = {
     essai: '7 days free',
     essayer: 'Try it',
     actuelle: 'Your current plan',
+    arreterApercu: 'Stop the preview',
     famille: 'Family',
     gratuit: 'Free',
   },
@@ -81,7 +83,7 @@ export const plus = {
     restaurer: 'Restore purchases',
     conditions: 'Terms',
     confidentialite: 'Privacy',
-    apercu: 'Preview: no payment is taken and nothing is activated.',
+    apercu: 'Preview: no payment is taken, only the bar on the home screen changes.',
     indisponible: 'Payment is not open yet. Please try again soon.',
   },
   bienvenue: {

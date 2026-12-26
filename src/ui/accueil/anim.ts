@@ -105,7 +105,7 @@ export async function salut(h1: HTMLElement): Promise<void> {
   await wait(900)
 }
 
-function eclats(r: DOMRect, n: number, colors: string[], spread: number) {
+export function eclats(r: DOMRect, n: number, colors: string[], spread: number) {
   for (let i = 0; i < n; i++) {
     const c = colors[i % colors.length]
     const dx = (Math.random() - 0.5) * spread, dy = -(30 + Math.random() * 70) * (Math.random() < 0.3 ? -1 : 1)
