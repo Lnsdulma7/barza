@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.269.0 — 2026-12-26 — Scènes et histoires B2 en espagnol
+
+- 12 scènes B2 et 4 histoires B2 en espagnol (société, science, affaires, débat, histoire, presse, art, sport, université) ; relecture indépendante faite.
+
 ## 0.268.0 — 2026-12-26 — Scènes et histoires B1 en espagnol
 
 - 12 scènes B1 et 4 histoires B1 en espagnol (pharmacie, opinions, souvenirs, emploi, banque, traditions, environnement…) ; relecture indépendante faite.
