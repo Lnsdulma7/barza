@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.264.0 — 2026-12-26 — Vocabulaire B2 espagnol, lots 7 et 8
+
+- 7 packs B2 espagnols (technologie, émotions, nature, circulation, communication, loisirs, commerce) : environ 180 mots et expressions ; relecture indépendante faite.
+
 ## 0.263.0 — 2026-12-26 — Vocabulaire B2 espagnol, lots 4 à 6
 
 - 8 packs B2 espagnols (santé, cuisine, mode, famille, logement, travail, justice, économie) : environ 210 mots et expressions ; relecture indépendante faite.
