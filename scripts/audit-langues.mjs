@@ -10,7 +10,7 @@ import { readFileSync, existsSync, writeFileSync } from 'node:fs'
 const BASE = process.env.AUDIT_URL ?? 'http://localhost:4173/barza/'
 const ROUTES = ['', 'reviser', 'apprendre', 'lire', 'profil', 'accueil/voyage', 'accueil/calendrier', 'accueil/trophees', 'profil/boutique',
   'profil/reglages', 'reviser/quiz', 'apprendre/grammaire', 'apprendre/conjugaisons', 'lire/journal']
-const COMBOS = [['fr', 'ro'], ['en', 'ro'], ['fr', 'en'], ['en', 'en']]
+const COMBOS = [['fr', 'ro'], ['en', 'ro'], ['fr', 'en'], ['en', 'en'], ['fr', 'es'], ['en', 'es']]
 const allow = existsSync(new URL('./audit-langues.allow.txt', import.meta.url))
   ? readFileSync(new URL('./audit-langues.allow.txt', import.meta.url), 'utf8').split('\n').map((l) => l.replace(/#.*$/, '').trim()).filter(Boolean) : []
 
