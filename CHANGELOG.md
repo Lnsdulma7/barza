@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.272.0 — 2026-12-27 — Chargement plus rapide
+
+- Le fichier principal de l'app passe de 5,8 Mo à 2,6 Mo : les packs de contenu (≈ 3 Mo) et les écrans se chargent à la demande, depuis le cache hors-ligne. Aucun changement de design ni de données.
+- Lighthouse (mobile, test sans cache) : premier affichage 5,1 s → 2,9 s, plus grand affichage 20,7 s → 12,5 s.
+
 ## 0.271.0 — 2026-12-26 — Examen, profil et ligue : corrections
 
 - Préparation d'examen : avec plusieurs sujets, on choisit son niveau (exercice qui ressemble au cours, ou test) pour chaque sujet, une page par sujet. Le plan du jour suit le niveau de chaque sujet.
