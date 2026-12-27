@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.7 — 2026-12-27 — Italien : packs B1 Culture, Technologie et Imprévus en voyage
+
+- Trois packs B1 en italien (64 entrées) avec deux leçons (plus-que-parfait, « ci » et « ne ») ; relus par un agent indépendant. L'italien reste caché.
+
 ## 0.285.6 — 2026-12-27 — Italien : packs B1 Médias et Environnement
 
 - Deux packs B1 en italien (45 entrées) avec deux leçons (le passif, les pronoms relatifs) ; relus par un agent indépendant. L'italien reste caché.
