@@ -1,0 +1,504 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b2.garten",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Jardin et plantes (B2)"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:garten"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 20 mot. Relecture indépendante (agent relecteur, non natif) : genres, pluriels et formes verbales vérifiés ; exemples ramenés à la forme de base (Blume, Samen, schreiben, sich melden)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.garten.blume",
+      "level": "B2",
+      "tags": [
+        "theme:garten"
+      ],
+      "text": "die Blume",
+      "fr": "fleur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Blumen"
+      },
+      "examples": [
+        {
+          "text": "Die Blume steht auf dem Tisch.",
+          "fr": "La fleur est sur la table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.garten.baum",
+      "level": "B2",
+      "tags": [
+        "theme:garten"
+      ],
+      "text": "der Baum",
+      "fr": "arbre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Bäume"
+      },
+      "examples": [
+        {
+          "text": "Der Baum ist über hundert Jahre alt.",
+          "fr": "L’arbre a plus de cent ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.garten.strauch",
+      "level": "B2",
+      "tags": [
+        "theme:garten"
+      ],
+      "text": "der Strauch",
+      "fr": "arbuste",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Sträucher"
+      },
+      "examples": [
+        {
+          "text": "Der Strauch blüht im Mai.",
+          "fr": "L’arbuste fleurit en mai."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.garten.gemuesebeet",
+      "level": "B2",
+      "tags": [
+        "theme:garten"
+      ],
+      "text": "das Gemüsebeet",
+      "fr": "carré de légumes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Gemüsebeete"
+      },
+      "examples": [
+        {
+          "text": "Im Gemüsebeet wachsen Tomaten.",
+          "fr": "Dans le carré de légumes poussent des tomates."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.garten.erde",
+      "level": "B2",
+      "tags": [
+        "theme:garten"
+      ],
+      "text": "die Erde",
+      "fr": "terre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Erde ist feucht.",
+          "fr": "La terre est humide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.garten.rasen",
+      "level": "B2",
+      "tags": [
+        "theme:garten"
+      ],
+      "text": "der Rasen",
+      "fr": "pelouse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Der Rasen muss gemäht werden.",
+          "fr": "La pelouse doit être tondue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.garten.unkraut",
+      "level": "B2",
+      "tags": [
+        "theme:garten"
+      ],
+      "text": "das Unkraut",
+      "fr": "mauvaises herbes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Er zieht das Unkraut aus dem Beet.",
+          "fr": "Il arrache les mauvaises herbes du massif."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.garten.samen",
+      "level": "B2",
+      "tags": [
+        "theme:garten"
+      ],
+      "text": "der Samen",
+      "fr": "graine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Samen"
+      },
+      "examples": [
+        {
+          "text": "Der Samen keimt nach einer Woche.",
+          "fr": "La graine germe après une semaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.garten.giesskanne",
+      "level": "B2",
+      "tags": [
+        "theme:garten"
+      ],
+      "text": "die Gießkanne",
+      "fr": "arrosoir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Gießkannen"
+      },
+      "examples": [
+        {
+          "text": "Die Gießkanne steht neben dem Haus.",
+          "fr": "L’arrosoir est à côté de la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.garten.hecke",
+      "level": "B2",
+      "tags": [
+        "theme:garten"
+      ],
+      "text": "die Hecke",
+      "fr": "haie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Hecken"
+      },
+      "examples": [
+        {
+          "text": "Er schneidet die Hecke.",
+          "fr": "Il taille la haie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.garten.zaun",
+      "level": "B2",
+      "tags": [
+        "theme:garten"
+      ],
+      "text": "der Zaun",
+      "fr": "clôture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Zäune"
+      },
+      "examples": [
+        {
+          "text": "Der Zaun ist neu gestrichen.",
+          "fr": "La clôture est fraîchement peinte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.garten.schrebergarten",
+      "level": "B2",
+      "tags": [
+        "theme:garten"
+      ],
+      "text": "der Schrebergarten",
+      "fr": "jardin ouvrier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Schrebergärten"
+      },
+      "examples": [
+        {
+          "text": "Sie haben einen Schrebergarten am Stadtrand.",
+          "fr": "Ils ont un jardin ouvrier en périphérie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.garten.giessen",
+      "level": "B2",
+      "tags": [
+        "theme:garten"
+      ],
+      "text": "gießen",
+      "fr": "arroser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "gieße",
+        "pres3sg": "gießt",
+        "pres2sg": "gießt",
+        "partizip": "gegossen"
+      },
+      "examples": [
+        {
+          "text": "Ich gieße die Pflanzen.",
+          "fr": "J’arrose les plantes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.garten.saeen",
+      "level": "B2",
+      "tags": [
+        "theme:garten"
+      ],
+      "text": "säen",
+      "fr": "semer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "säe",
+        "pres3sg": "sät",
+        "pres2sg": "säst",
+        "partizip": "gesät"
+      },
+      "examples": [
+        {
+          "text": "Im April sät man die Möhren.",
+          "fr": "En avril, on sème les carottes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.garten.maehen",
+      "level": "B2",
+      "tags": [
+        "theme:garten"
+      ],
+      "text": "mähen",
+      "fr": "tondre, faucher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "mähe",
+        "pres3sg": "mäht",
+        "pres2sg": "mähst",
+        "partizip": "gemäht"
+      },
+      "examples": [
+        {
+          "text": "Er mäht den Rasen am Samstag.",
+          "fr": "Il tond la pelouse le samedi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.garten.jaeten",
+      "level": "B2",
+      "tags": [
+        "theme:garten"
+      ],
+      "text": "jäten",
+      "fr": "désherber",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "jäte",
+        "pres3sg": "jätet",
+        "pres2sg": "jätest",
+        "partizip": "gejätet"
+      },
+      "examples": [
+        {
+          "text": "Sie jätet das Unkraut im Beet.",
+          "fr": "Elle désherbe le massif."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.garten.umgraben",
+      "level": "B2",
+      "tags": [
+        "theme:garten"
+      ],
+      "text": "umgraben",
+      "fr": "bêcher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "grabe um",
+        "pres3sg": "gräbt um",
+        "pres2sg": "gräbst um",
+        "partizip": "umgegraben"
+      },
+      "examples": [
+        {
+          "text": "Im Herbst gräbt er das Beet um.",
+          "fr": "À l’automne, il bêche le massif."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.garten.duengen",
+      "level": "B2",
+      "tags": [
+        "theme:garten"
+      ],
+      "text": "düngen",
+      "fr": "fertiliser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "dünge",
+        "pres3sg": "düngt",
+        "pres2sg": "düngst",
+        "partizip": "gedüngt"
+      },
+      "examples": [
+        {
+          "text": "Man düngt die Rosen im Frühling.",
+          "fr": "On fertilise les rosiers au printemps."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.garten.gepflegt",
+      "level": "B2",
+      "tags": [
+        "theme:garten"
+      ],
+      "text": "gepflegt",
+      "fr": "soigné",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Der Garten ist sehr gepflegt.",
+          "fr": "Le jardin est très soigné."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.garten.trocken",
+      "level": "B2",
+      "tags": [
+        "theme:garten"
+      ],
+      "text": "trocken",
+      "fr": "sec",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Der Sommer war trocken.",
+          "fr": "L’été était sec."
+        }
+      ]
+    }
+  ]
+}
