@@ -2,7 +2,7 @@
 
 ## 0.275.1 — 2026-12-27 — Signalements dans la sauvegarde
 
-- La sauvegarde exportée contient maintenant les erreurs signalées (schéma 4). À l'import, elles s'ajoutent à celles du téléphone, sans doublon ; une ancienne sauvegarde ne supprime rien.
+- La sauvegarde exportée contient maintenant les erreurs signalées (schéma 4). À l'import, elles s'ajoutent à celles du téléphone, sans doublon ; une ancienne sauvegarde ne supprime rien (dans la limite de 200 signalements).
 - Les sauvegardes des schémas 1 à 3 restent lisibles (migration testée sur des fichiers figés).
 
 ## 0.275.0 — 2026-12-27 — Chargement plus rapide

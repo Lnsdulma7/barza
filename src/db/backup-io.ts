@@ -55,7 +55,7 @@ export async function importAll(text: string, base: BarzaDB = db) {
   // Les signalements s'ajoutent à ceux de l'appareil (jamais d'écrasement).
   const locaux = lire()
   const fusion = fusionner(locaux, rows('signalements'))
-  if (fusion.length !== locaux.length) ecrire(fusion)
+  if (JSON.stringify(fusion) !== JSON.stringify(locaux)) ecrire(fusion)
   return summary
 }
 
