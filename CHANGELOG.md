@@ -1,9 +1,13 @@
 # Changelog
 
-## 0.285.8 — 2026-12-27 — Russe : packs A2 Loisirs, Voyage, Émotions, Administration (langue encore cachée)
+## 0.285.9 — 2026-12-27 — Russe : packs A2 Loisirs, Voyage, Émotions, Administration (langue encore cachée)
 
 - Quatre packs A2 (loisirs, voyage, émotions et sentiments, administration et démarches), 103 entrées, relus par deux passes indépendantes (non natives) et vérifiés par aller-retour de traduction à l'aveugle.
 - Quatre leçons : « мне нравится », из + génitif, « мне грустно », можно / нельзя / нужно / надо. Exercices : 24.
+
+## 0.285.8 — 2026-12-27 — Allemand B2 : travail et culture
+
+- Allemand B2 lot 3 : 2 packs (monde du travail, culture et médias), 45 entrées (masqué).
 
 ## 0.285.7 — 2026-12-27 — Allemand B2 : médecine, habitat, alimentation, caractère
 
