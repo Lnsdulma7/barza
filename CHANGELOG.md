@@ -1,8 +1,16 @@
 # Changelog
 
-## 0.287.17 — 2026-12-27 — Roumain A2 et B1 : vocabulaire complété
+## 0.287.19 — 2026-12-27 — Roumain A2, B1 et B2 : vocabulaire complété
 
-- Vocabulaire roumain : A2 (13 packs, 610 entrées) et B1 (6 packs de plus, 620 entrées au total), relus par des agents indépendants.
+- Vocabulaire roumain : A2 (610), B1 (620) et B2 (619) entrées, relus par des agents indépendants.
+
+## 0.287.18 — 2026-12-27 — Italien B1 : 12 packs de plus (B1 à 620 mots)
+
+- Italien B1 : travail, société, sentiments, voiture, jardin, mode, histoire, verbes, expressions, adjectifs, ville, temps (+335 mots, relecture indépendante)
+
+## 0.287.17 — 2026-12-27 — Allemand A1 et A2 : phrases de tous les jours
+
+- Allemand A1 et A2 : 4 packs de phrases toutes faites (présentations, courses, projets, téléphone et administration), 145 entrées, relus par un agent indépendant.
 
 ## 0.287.16 — 2026-12-27 — Roumain A1 : 17 packs de vocabulaire
 
