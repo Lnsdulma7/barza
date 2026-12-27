@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.287.11 — 2026-12-27 — Italien A1 : 10 packs de plus (A1 à 611 mots)
+
+- Italien A1 : animaux, fruits et légumes, mois, métiers, adjectifs, objets, verbes, en ville, expressions, à table (+170 mots, relecture indépendante)
+
 ## 0.287.10 — 2026-12-27 — Carte « Parler » : « Découvrir avec Plus »
 
 - La carte « Parler avec Lilia » est voilée sans Plus (« Découvrir avec » + étiquette violette « Plus », 7 langues) ; en activant Plus, le voile tombe et la conversation s'ouvre (IA simulée).
