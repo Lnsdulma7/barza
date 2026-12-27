@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.15 — 2026-12-27 — Italien : packs B2 Arts, Climat et Discours rapporté
+
+- Trois packs B2 en italien (62 entrées) avec une leçon (discours rapporté) ; relus par un agent indépendant. L'italien reste caché.
+
 ## 0.285.14 — 2026-12-27 — Italien : packs B2 Politique, Justice et Profession
 
 - Trois packs B2 en italien (69 entrées) avec une leçon (subjonctif imparfait) ; relus par un agent indépendant. L'italien reste caché.
