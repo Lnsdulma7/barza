@@ -22,6 +22,15 @@ export const conversation = {
   laBonne: 'La bonne réponse',
   introuvable: 'Cette conversation n’existe plus.',
   erreurReseau: 'Le message n’est pas parti. Vérifie ta connexion et réessaie.',
+  oral: {
+    parler: 'Appuie et réponds',
+    parle: '{nom} parle…',
+    envoyer: 'Appuie pour envoyer',
+    pret: 'Appuie pour envoyer ton message',
+    recommencer: 'Recommencer',
+    peuxPas: 'Je ne peux pas parler',
+    lireCorrection: 'Écouter la bonne phrase',
+  },
   reseau: {
     titre: 'Tu es hors connexion',
     texte: 'Tu peux quand même parler avec {nom} : elle te propose des réponses à choisir.',
@@ -35,7 +44,7 @@ export const conversation = {
   },
   consentement: {
     titre: 'Discute librement avec {nom}',
-    texte: '{nom} te répond grâce à Claude, l’IA d’Anthropic, qui reçoit tes messages écrits.',
+    texte: '{nom} te répond grâce à Claude, l’IA d’Anthropic, qui reçoit tes messages écrits ou dictés.',
     doux: 'Ton prénom n’est pas transmis. Tu peux désactiver cette option dans les réglages.',
     simule: 'Pour l’instant, les réponses de {nom} sont simulées : rien n’est envoyé.',
     simulePlusTard: 'Plus tard, {nom} répondra grâce à Claude, l’IA d’Anthropic, qui recevra tes messages écrits. Tu peux désactiver cette option dans les réglages.',

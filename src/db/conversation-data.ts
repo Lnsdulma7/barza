@@ -19,11 +19,13 @@ export interface ConvPrefs {
   consent?: boolean
   /** IA simulée : avec Plus tant que la vente est fermée, ou par l'interrupteur de test des Réglages (Settings.aiSim). */
   sim: boolean
+  /** Mode silencieux : pas d'oral, on garde le clavier. */
+  silent: boolean
 }
 
 export async function loadConvPrefs(base: BarzaDB = db): Promise<ConvPrefs> {
   const [p, s] = await Promise.all([base.profile.get('me'), base.settings.get('me')])
-  return { progress: p?.conversations ?? {}, usage: p?.aiUsage, consent: s?.aiConsent, sim: s?.aiSim === true || iaSimuleeOuverte() }
+  return { progress: p?.conversations ?? {}, usage: p?.aiUsage, consent: s?.aiConsent, sim: s?.aiSim === true || iaSimuleeOuverte(), silent: s?.silent === true }
 }
 
 /** L'apprenant accepte (true) ou désactive (false) l'envoi de ses messages à l'IA. */

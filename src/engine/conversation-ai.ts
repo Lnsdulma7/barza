@@ -12,6 +12,8 @@ export interface AiReply {
   /** Forme correcte et courte explication, si la réponse n'était pas juste. */
   fix?: string
   note?: string
+  /** Question de l'apprenant en français : aide de l'allié, sans verdict ni échange consommé. */
+  help?: { ro: string; fr: string }
   /** Réplique suivante de l'allié (absente après le dernier échange). */
   next?: { ro: string; fr: string }
 }
@@ -19,6 +21,9 @@ export interface AiProvider {
   /** `turn` : indice de l'échange auquel l'apprenant vient de répondre (0 à 9). */
   reply(conversation: Conversation, turn: number, history: AiMessage[], lang: LangCode, signal?: AbortSignal): Promise<AiReply>
 }
+
+/** Question posée en français (« Comment on dit… ? ») : l'IA simulée y répond par un coup de pouce. */
+const FRENCH_QUESTION = /^\s*(comment|que |qu['’]est|c['’]est quoi|ça veut dire|je ne sais pas)/i
 
 /** Délai d'une réponse simulée : assez long pour voir Bunica réfléchir. */
 const SIMULATED_DELAY_MS = 900
@@ -33,6 +38,10 @@ export function simulatedProvider(rng: Rng = Math.random, delayMs = SIMULATED_DE
         const timer = setTimeout(() => { signal?.removeEventListener('abort', onAbort); resolve() }, delayMs * (0.8 + rng() * 0.4))
         signal?.addEventListener('abort', onAbort, { once: true })
       })
+      if (FRENCH_QUESTION.test(history.filter((m) => m.role === 'me').at(-1)?.text ?? '')) {
+        const hint = conv.turns[turn].choices.find((c) => c.quality === 'juste')!.ro
+        return { verdict: 'juste', help: { ro: hint, fr: '' } }
+      }
       const mine = history.filter((m) => m.role === 'me').at(-1)?.text ?? ''
       const here = conv.turns[turn]
       const right = here.choices.find((c) => c.quality === 'juste')!
