@@ -7,6 +7,14 @@
 - Reconstituer une phrase : les mots se posent sur un grand plateau. Réponse choisie en beige (le rouge est réservé à l'erreur).
 - Tailles calées sur la hauteur de l'écran, avec des réglages pour les petits téléphones et le clavier ouvert (src/ui/exercice/).
 
+## 0.287.23 — 2026-12-27 — Allemand A1 : mots et phrases en plus
+
+- Allemand A1 : 3 packs (objets du quotidien, verbes, heure et dates), 70 entrées, relus par un agent indépendant ; A1 dépasse 600 entrées.
+
+## 0.287.22 — 2026-12-27 — Italien C1 : 16 packs (C1 à 616 mots)
+
+- Italien C1 : droit, économie, abstrait, lexique soutenu, science, lettres, politique internationale, psychologie, management, art, idiomes, traditions, presse, adjectifs, société (616 mots, relecture indépendante)
+
 ## 0.287.21 — 2026-12-27 — Roumain C1 : vocabulaire
 
 - Vocabulaire roumain C1 : 8 packs, environ 630 entrées, relus par un agent indépendant.

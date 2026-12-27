@@ -1,0 +1,629 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.a1.uhrzeit2",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Uhrzeit, Datum und Zahlen (A1)"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:uhrzeit2"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 30 mot. Relecture indépendante (agent relecteur, non natif) : genres, pluriels, formes verbales et traductions vérifiés ; faux-amis juridiques et nuances corrigés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.es-ist-viertel-nach-drei",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Es ist Viertel nach drei",
+      "fr": "il est trois heures et quart",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Es ist Viertel nach drei.",
+          "fr": "Il est trois heures et quart."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.es-ist-viertel-vor-vier",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Es ist Viertel vor vier",
+      "fr": "il est quatre heures moins le quart",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Es ist Viertel vor vier.",
+          "fr": "Il est quatre heures moins le quart."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.es-ist-fuenf-vor-zwoelf",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Es ist fünf vor zwölf",
+      "fr": "il est midi moins cinq",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Es ist fünf vor zwölf.",
+          "fr": "Il est midi moins cinq."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.es-ist-zehn-nach-acht",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Es ist zehn nach acht",
+      "fr": "il est huit heures dix",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Es ist zehn nach acht.",
+          "fr": "Il est huit heures dix."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.um-wie-viel-uhr",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Um wie viel Uhr",
+      "fr": "à quelle heure",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Um wie viel Uhr beginnt der Film?",
+          "fr": "À quelle heure le film commence-t-il ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.um-halb-sieben",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Um halb sieben",
+      "fr": "à six heures et demie",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Um halb sieben stehe ich auf.",
+          "fr": "À six heures et demie, je me lève."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.von-montag-bis-freitag",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Von Montag bis Freitag",
+      "fr": "du lundi au vendredi",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Von Montag bis Freitag arbeite ich.",
+          "fr": "Du lundi au vendredi, je travaille."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.am-ersten-mai",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Am ersten Mai",
+      "fr": "le premier mai",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Am ersten Mai haben wir frei.",
+          "fr": "Le premier mai, nous sommes en congé."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.welches-datum-ist-heute",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Welches Datum ist heute",
+      "fr": "quelle est la date aujourd’hui",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Welches Datum ist heute?",
+          "fr": "Quelle est la date aujourd’hui ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.heute-ist-der-zehnte-juni",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Heute ist der zehnte Juni",
+      "fr": "aujourd’hui, nous sommes le dix juin",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Heute ist der zehnte Juni.",
+          "fr": "Aujourd’hui, nous sommes le dix juin."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.in-einer-woche",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "In einer Woche",
+      "fr": "dans une semaine",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "In einer Woche fahre ich nach Hause.",
+          "fr": "Dans une semaine, je rentre chez moi."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.vor-einer-stunde",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Vor einer Stunde",
+      "fr": "il y a une heure",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Vor einer Stunde war ich noch im Büro.",
+          "fr": "Il y a une heure, j’étais encore au bureau."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.jeden-morgen",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Jeden Morgen",
+      "fr": "chaque matin",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Jeden Morgen trinke ich Kaffee.",
+          "fr": "Chaque matin, je bois du café."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.heute-abend",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Heute Abend",
+      "fr": "ce soir",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Heute Abend gehe ich ins Kino.",
+          "fr": "Ce soir, je vais au cinéma."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.heute-morgen",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Heute Morgen",
+      "fr": "ce matin",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Heute Morgen war es kalt.",
+          "fr": "Ce matin, il faisait froid."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.morgen-frueh",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Morgen früh",
+      "fr": "demain matin",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Morgen früh fahre ich ab.",
+          "fr": "Demain matin, je pars."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.uebermorgen",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Übermorgen",
+      "fr": "après-demain",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Übermorgen habe ich Zeit.",
+          "fr": "Après-demain, j’ai le temps."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.vorgestern",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Vorgestern",
+      "fr": "avant-hier",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Vorgestern war ich krank.",
+          "fr": "Avant-hier, j’étais malade."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.hundert-euro",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Hundert Euro",
+      "fr": "cent euros",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Das kostet hundert Euro.",
+          "fr": "Cela coûte cent euros."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.tausend-menschen",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Tausend Menschen",
+      "fr": "mille personnes",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Tausend Menschen waren dort.",
+          "fr": "Mille personnes étaient là."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.die-nummer",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Die Nummer",
+      "fr": "le numéro",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Die Nummer ist 123.",
+          "fr": "Le numéro est le 123."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.meine-telefonnummer-ist",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Meine Telefonnummer ist",
+      "fr": "mon numéro de téléphone est",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Meine Telefonnummer ist null eins sieben.",
+          "fr": "Mon numéro de téléphone est zéro un sept."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.meine-adresse-ist",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Meine Adresse ist",
+      "fr": "mon adresse est",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Meine Adresse ist Hauptstraße zwölf.",
+          "fr": "Mon adresse est Hauptstraße douze."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.das-ist-die-haelfte",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Das ist die Hälfte",
+      "fr": "c’est la moitié",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Das ist die Hälfte vom Preis.",
+          "fr": "C’est la moitié du prix."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.zweimal-pro-woche",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Zweimal pro Woche",
+      "fr": "deux fois par semaine",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ich gehe zweimal pro Woche schwimmen.",
+          "fr": "Je vais nager deux fois par semaine."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.einmal-im-monat",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Einmal im Monat",
+      "fr": "une fois par mois",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Wir treffen uns einmal im Monat.",
+          "fr": "Nous nous retrouvons une fois par mois."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.rund-um-die-uhr",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Rund um die Uhr",
+      "fr": "vingt-quatre heures sur vingt-quatre",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Der Laden ist rund um die Uhr geöffnet.",
+          "fr": "Le magasin est ouvert vingt-quatre heures sur vingt-quatre."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.der-erste",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Der Erste",
+      "fr": "le premier",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Der Erste in der Reihe bekommt ein Ticket.",
+          "fr": "Le premier de la file reçoit un billet."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.das-erste-mal",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Das erste Mal",
+      "fr": "la première fois",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Das ist das erste Mal.",
+          "fr": "C’est la première fois."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.uhrzeit2.zum-ersten-mal",
+      "level": "A1",
+      "tags": [
+        "theme:uhrzeit2"
+      ],
+      "text": "Zum ersten Mal",
+      "fr": "pour la première fois",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ich bin zum ersten Mal hier.",
+          "fr": "Je suis ici pour la première fois."
+        }
+      ]
+    }
+  ]
+}
