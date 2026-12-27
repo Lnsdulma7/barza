@@ -1,0 +1,797 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "it",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "it.core.a2.direzioni",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Directions et ville"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:direzioni",
+      "gram:imperatif"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 26 mots et expressions des directions (italien standard, Lei), 1 leçon (l’impératif de politesse) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : 5 erreurs corrigées (scusi régulier, verbes en -isc-, ids, compte), améliorations notées ; doute consigné : lontano / vicino aussi adverbes."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.it.direzioni.strada",
+      "level": "A2",
+      "tags": [
+        "theme:direzioni"
+      ],
+      "text": "strada",
+      "fr": "route, rue",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La strada è lunga.",
+          "fr": "La rue est longue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.direzioni.via",
+      "level": "A2",
+      "tags": [
+        "theme:direzioni"
+      ],
+      "text": "via",
+      "fr": "rue (dans une adresse)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Abito in via Roma.",
+          "fr": "J’habite rue de Rome."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.direzioni.incrocio",
+      "level": "A2",
+      "tags": [
+        "theme:direzioni"
+      ],
+      "text": "incrocio",
+      "fr": "carrefour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Giri a destra all'incrocio.",
+          "fr": "Tournez à droite au carrefour."
+        }
+      ],
+      "forms": {
+        "article": "all'incrocio"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.direzioni.semaforo",
+      "level": "A2",
+      "tags": [
+        "theme:direzioni"
+      ],
+      "text": "semaforo",
+      "fr": "feu (de circulation)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Al semaforo giri a sinistra.",
+          "fr": "Au feu, tournez à gauche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.direzioni.angolo",
+      "level": "A2",
+      "tags": [
+        "theme:direzioni"
+      ],
+      "text": "angolo",
+      "fr": "coin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il bar è all'angolo.",
+          "fr": "Le bar est au coin de la rue."
+        }
+      ],
+      "forms": {
+        "article": "all'angolo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.direzioni.ponte",
+      "level": "A2",
+      "tags": [
+        "theme:direzioni"
+      ],
+      "text": "ponte",
+      "fr": "pont",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Attraversi il ponte.",
+          "fr": "Traversez le pont."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.direzioni.fermata",
+      "level": "A2",
+      "tags": [
+        "theme:direzioni"
+      ],
+      "text": "fermata",
+      "fr": "arrêt (de bus)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La fermata è vicina.",
+          "fr": "L’arrêt est proche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.direzioni.destra",
+      "level": "A2",
+      "tags": [
+        "theme:direzioni"
+      ],
+      "text": "destra",
+      "fr": "droite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Giri a destra.",
+          "fr": "Tournez à droite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.direzioni.sinistra",
+      "level": "A2",
+      "tags": [
+        "theme:direzioni"
+      ],
+      "text": "sinistra",
+      "fr": "gauche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La banca è a sinistra.",
+          "fr": "La banque est à gauche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.direzioni.chiesa",
+      "level": "A2",
+      "tags": [
+        "theme:direzioni"
+      ],
+      "text": "chiesa",
+      "fr": "église",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La chiesa è molto antica.",
+          "fr": "L’église est très ancienne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.direzioni.museo",
+      "level": "A2",
+      "tags": [
+        "theme:direzioni"
+      ],
+      "text": "museo",
+      "fr": "musée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il museo apre alle dieci.",
+          "fr": "Le musée ouvre à dix heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.direzioni.parco",
+      "level": "A2",
+      "tags": [
+        "theme:direzioni"
+      ],
+      "text": "parco",
+      "fr": "parc",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il parco è vicino al museo.",
+          "fr": "Le parc est près du musée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.direzioni.piazza",
+      "level": "A2",
+      "tags": [
+        "theme:direzioni"
+      ],
+      "text": "piazza",
+      "fr": "place",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La piazza è piena di gente.",
+          "fr": "La place est pleine de monde."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.direzioni.girare",
+      "level": "A2",
+      "tags": [
+        "theme:direzioni"
+      ],
+      "text": "girare",
+      "fr": "tourner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Giro a destra.",
+          "fr": "Je tourne à droite."
+        }
+      ],
+      "forms": {
+        "present": "giro"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.direzioni.attraversare",
+      "level": "A2",
+      "tags": [
+        "theme:direzioni"
+      ],
+      "text": "attraversare",
+      "fr": "traverser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Attraverso la strada.",
+          "fr": "Je traverse la rue."
+        }
+      ],
+      "forms": {
+        "present": "attraverso"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.direzioni.seguire",
+      "level": "A2",
+      "tags": [
+        "theme:direzioni"
+      ],
+      "text": "seguire",
+      "fr": "suivre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Seguo la mappa.",
+          "fr": "Je suis le plan."
+        }
+      ],
+      "forms": {
+        "present": "seguo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.direzioni.continuare",
+      "level": "A2",
+      "tags": [
+        "theme:direzioni"
+      ],
+      "text": "continuare",
+      "fr": "continuer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Continuo dritto.",
+          "fr": "Je continue tout droit."
+        }
+      ],
+      "forms": {
+        "present": "continuo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.direzioni.trovare",
+      "level": "A2",
+      "tags": [
+        "theme:direzioni"
+      ],
+      "text": "trovare",
+      "fr": "trouver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Non trovo la fermata.",
+          "fr": "Je ne trouve pas l’arrêt."
+        }
+      ],
+      "forms": {
+        "present": "trovo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.direzioni.dritto",
+      "level": "A2",
+      "tags": [
+        "theme:direzioni"
+      ],
+      "text": "dritto",
+      "fr": "tout droit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Vada sempre dritto.",
+          "fr": "Allez toujours tout droit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.direzioni.lontano",
+      "level": "A2",
+      "tags": [
+        "theme:direzioni"
+      ],
+      "text": "lontano",
+      "fr": "loin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "La stazione è lontana.",
+          "fr": "La gare est loin."
+        }
+      ],
+      "forms": {
+        "f": "lontana"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.direzioni.vicino",
+      "level": "A2",
+      "tags": [
+        "theme:direzioni"
+      ],
+      "text": "vicino",
+      "fr": "proche, près",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Il museo è vicino.",
+          "fr": "Le musée est proche."
+        }
+      ],
+      "forms": {
+        "f": "vicina"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.direzioni.dov-e",
+      "level": "A2",
+      "tags": [
+        "theme:direzioni"
+      ],
+      "text": "Dov'è la stazione?",
+      "fr": "Où est la gare ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Scusi, dov'è la stazione?",
+          "fr": "Excusez-moi, où est la gare ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.direzioni.come-arrivo",
+      "level": "A2",
+      "tags": [
+        "theme:direzioni"
+      ],
+      "text": "Come arrivo al museo?",
+      "fr": "Comment arriver au musée ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Scusi, come arrivo al museo?",
+          "fr": "Excusez-moi, comment j’arrive au musée ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.direzioni.e-lontano",
+      "level": "A2",
+      "tags": [
+        "theme:direzioni"
+      ],
+      "text": "È lontano da qui?",
+      "fr": "Est-ce loin d’ici ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Scusi, è lontano da qui?",
+          "fr": "Excusez-moi, est-ce loin d’ici ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.direzioni.vada-dritto",
+      "level": "A2",
+      "tags": [
+        "theme:direzioni"
+      ],
+      "text": "Vada sempre dritto.",
+      "fr": "Allez toujours tout droit.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Vada sempre dritto, poi giri a destra.",
+          "fr": "Allez toujours tout droit, puis tournez à droite."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.direzioni.e-a-cinque-minuti",
+      "level": "A2",
+      "tags": [
+        "theme:direzioni"
+      ],
+      "text": "È a cinque minuti a piedi.",
+      "fr": "C’est à cinq minutes à pied.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "La stazione è a cinque minuti a piedi.",
+          "fr": "La gare est à cinq minutes à pied."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.it.imperativo-lei",
+      "level": "A2",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "fr": "L’impératif de politesse : « giri », « vada », « scusi »",
+      "title": {
+        "fr": "L’impératif de politesse : « giri », « vada », « scusi »"
+      },
+      "teaser": "giri a destra · vada dritto · scusi",
+      "body": {
+        "fr": "- Avec **Lei** (politesse), on donne une direction ou un ordre avec le **présent du subjonctif**, identique à la forme **lui / lei** :\n- Verbes en **-are** : **giri** (tournez), **attraversi** (traversez), **continui** (continuez).\n- Verbes en **-ere / -ire** : **prenda** (prenez), **segua** (suivez), **senta** (écoutez).\n- Verbes en **-isc-** : **finisca**, **capisca**, **preferisca**. Quelques irréguliers très utiles : **vada** (allez), **faccia** (faites), **dica** (dites). **Scusi** (excusez-moi) vient de *scusare*, régulier en **-are**.\n- Au **tu**, l’impératif est différent : **gira, vai, scusa**.\n- Pour interdire : **non** + forme **Lei** : **non giri qui**."
+      },
+      "idea": {
+        "fr": "En français, on dit *tournez, allez, excusez-moi* avec « vous ». L’italien fait pareil avec **Lei**, mais la forme n’est pas celle du présent de l’indicatif : **giri**, **vada**. C’est celle qu’on emploie pour demander son chemin ou donner des indications."
+      },
+      "examples": [
+        {
+          "text": "Giri a destra al semaforo.",
+          "fr": "Tournez à droite au feu."
+        },
+        {
+          "text": "Vada sempre dritto.",
+          "fr": "Allez toujours tout droit."
+        },
+        {
+          "text": "Attraversi il ponte.",
+          "fr": "Traversez le pont."
+        },
+        {
+          "text": "Prenda la seconda a sinistra.",
+          "fr": "Prenez la deuxième à gauche."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *gira a destra* à un inconnu : **gira** est la forme du *tu*. Avec **Lei**, on dit **giri**. Et ne dis pas *vai*, mais **vada**."
+      },
+      "exercises": [
+        "ex.it.imp-01",
+        "ex.it.imp-02",
+        "ex.it.imp-03",
+        "ex.it.imp-04",
+        "ex.it.imp-05",
+        "ex.it.imp-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.imp-01",
+      "level": "A2",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l’impératif de politesse (Lei)."
+      },
+      "prompt": "{{Giri}} a destra al semaforo. (girare)",
+      "fr": "Tournez à droite au feu.",
+      "accept": {
+        "1": [
+          "Giri",
+          "giri"
+        ]
+      },
+      "explain": {
+        "fr": "*-are* devient *-i* : *giri*."
+      },
+      "see": [
+        "gram.it.imperativo-lei"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.imp-02",
+      "level": "A2",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l’impératif de politesse (Lei)."
+      },
+      "prompt": "{{Vada}} sempre dritto. (andare)",
+      "fr": "Allez toujours tout droit.",
+      "accept": {
+        "1": [
+          "Vada",
+          "vada"
+        ]
+      },
+      "explain": {
+        "fr": "Irrégulier : *vada*."
+      },
+      "see": [
+        "gram.it.imperativo-lei"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.imp-03",
+      "level": "A2",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l’impératif de politesse (Lei)."
+      },
+      "prompt": "{{Attraversi}} il ponte. (attraversare)",
+      "fr": "Traversez le pont.",
+      "accept": {
+        "1": [
+          "Attraversi",
+          "attraversi"
+        ]
+      },
+      "explain": {
+        "fr": "*-are* devient *-i* : *attraversi*."
+      },
+      "see": [
+        "gram.it.imperativo-lei"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.imp-04",
+      "level": "A2",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l’impératif de politesse (Lei)."
+      },
+      "prompt": "{{Prenda}} la seconda a sinistra. (prendere)",
+      "fr": "Prenez la deuxième à gauche.",
+      "accept": {
+        "1": [
+          "Prenda",
+          "prenda"
+        ]
+      },
+      "explain": {
+        "fr": "*-ere* devient *-a* : *prenda*."
+      },
+      "see": [
+        "gram.it.imperativo-lei"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.imp-05",
+      "level": "A2",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l’impératif de politesse (Lei)."
+      },
+      "prompt": "{{Segua}} la strada principale. (seguire)",
+      "fr": "Suivez la rue principale.",
+      "accept": {
+        "1": [
+          "Segua",
+          "segua"
+        ]
+      },
+      "explain": {
+        "fr": "*-ire* devient *-a* : *segua*."
+      },
+      "see": [
+        "gram.it.imperativo-lei"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.imp-06",
+      "level": "A2",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l’impératif de politesse (Lei)."
+      },
+      "prompt": "{{Continui}} per cento metri. (continuare)",
+      "fr": "Continuez sur cent mètres.",
+      "accept": {
+        "1": [
+          "Continui",
+          "continui"
+        ]
+      },
+      "explain": {
+        "fr": "*-are* devient *-i* : *continui*."
+      },
+      "see": [
+        "gram.it.imperativo-lei"
+      ]
+    }
+  ]
+}
