@@ -1,8 +1,12 @@
 # Changelog
 
-## 0.285.40 — 2026-12-27 — Allemand B2 : temps, quantités, propriétés
+## 0.285.41 — 2026-12-27 — Allemand B2 : temps, quantités, propriétés
 
 - Allemand B2 lot 15 : 3 packs (temps et fréquence, quantités, propriétés), 68 entrées.
+
+## 0.285.40 — 2026-12-27 — Italien : boss de grammaire, pack Grammaire A2 et monnaie lire
+
+- Les 8 boss d'Apprendre du monde italien deviennent jouables (liés aux leçons), 3 leçons nouvelles (verbes modaux, prépositions articulées, impératif de tu) avec 18 exercices, et la monnaie du monde italien est la lire. Italien toujours masqué.
 
 ## 0.285.39 — 2026-12-27 — Allemand B2 : meubles, plein air, train, courses
 

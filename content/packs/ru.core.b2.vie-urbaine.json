@@ -1,0 +1,633 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.b2.vie-urbaine",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Services et vie en ville"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:vie-urbaine"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : services urbains et démarches de niveau B2 (russe standard), sans leçon."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : exemples reformulés et traductions précisées ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.vie-urbaine.pochta",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "почта",
+      "fr": "poste",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Почта открыта до шести.",
+          "fr": "La poste est ouverte jusqu'à six heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vie-urbaine.posylka",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "посылка",
+      "fr": "colis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я отправил посылку.",
+          "fr": "J'ai envoyé un colis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vie-urbaine.bankomat",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "банкомат",
+      "fr": "distributeur de billets",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Банкомат не работает.",
+          "fr": "Le distributeur est en panne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vie-urbaine.ochered",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "очередь",
+      "fr": "file d'attente",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Здесь длинная очередь.",
+          "fr": "Il y a une longue file d'attente ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vie-urbaine.apteka",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "аптека",
+      "fr": "pharmacie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Аптека рядом с домом.",
+          "fr": "La pharmacie est près de la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vie-urbaine.poliklinika",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "поликлиника",
+      "fr": "policlinique (centre de santé public)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я иду в поликлинику.",
+          "fr": "Je vais au centre médical."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vie-urbaine.prachechnaya",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "прачечная",
+      "fr": "laverie, blanchisserie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Прачечная работает до девяти.",
+          "fr": "La laverie est ouverte jusqu'à neuf heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vie-urbaine.khimchistka",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "химчистка",
+      "fr": "pressing",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я сдал пальто в химчистку.",
+          "fr": "J'ai déposé mon manteau au pressing."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vie-urbaine.atele",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "ателье",
+      "fr": "atelier de couture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Мне подшили брюки в ателье.",
+          "fr": "On m'a fait l'ourlet de mon pantalon à l'atelier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vie-urbaine.zhilets",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "жилец",
+      "fr": "habitant, résident (d'un immeuble)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Жильцы дома собрались.",
+          "fr": "Les habitants de l'immeuble se sont réunis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vie-urbaine.sosed",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "сосед",
+      "fr": "voisin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мой сосед играет на гитаре.",
+          "fr": "Mon voisin joue de la guitare."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vie-urbaine.dvor",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "двор",
+      "fr": "cour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Дети играют во дворе.",
+          "fr": "Les enfants jouent dans la cour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vie-urbaine.podezd",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "подъезд",
+      "fr": "entrée, cage d'escalier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мы встретились в подъезде.",
+          "fr": "Nous nous sommes rencontrés dans la cage d'escalier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vie-urbaine.lift",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "лифт",
+      "fr": "ascenseur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Лифт не работает.",
+          "fr": "L'ascenseur ne fonctionne pas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vie-urbaine.domofon",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "домофон",
+      "fr": "interphone",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Позвони в домофон.",
+          "fr": "Sonne à l'interphone."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vie-urbaine.kvitantsiya",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "квитанция",
+      "fr": "reçu, facture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я оплатил квитанцию.",
+          "fr": "J'ai payé la facture."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vie-urbaine.schetchik",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "счётчик",
+      "fr": "compteur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Я записал показания счётчика.",
+          "fr": "J'ai noté le relevé du compteur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vie-urbaine.kommunalnye-uslugi",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "коммунальные услуги",
+      "fr": "charges (eau, gaz, électricité)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Коммунальные услуги подорожали.",
+          "fr": "Les charges ont augmenté."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vie-urbaine.upravlyayushchaya-kompaniya",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "управляющая компания",
+      "fr": "syndic",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Позвоните в управляющую компанию.",
+          "fr": "Appelez le syndic."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vie-urbaine.spravka",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "справка",
+      "fr": "attestation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мне нужна справка.",
+          "fr": "J'ai besoin d'une attestation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vie-urbaine.zayavka",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "заявка",
+      "fr": "demande",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я оставил заявку.",
+          "fr": "J'ai déposé une demande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vie-urbaine.oplachivat",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "оплачивать",
+      "fr": "payer (une facture)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "оплачиваю"
+      },
+      "examples": [
+        {
+          "text": "Я оплачиваю квитанции.",
+          "fr": "Je paie les factures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vie-urbaine.otpravlyat",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "отправлять",
+      "fr": "envoyer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "отправляю"
+      },
+      "examples": [
+        {
+          "text": "Я отправляю письмо.",
+          "fr": "J'envoie une lettre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vie-urbaine.poluchat",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "получать",
+      "fr": "recevoir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "получаю"
+      },
+      "examples": [
+        {
+          "text": "Я получаю посылку.",
+          "fr": "Je reçois un colis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vie-urbaine.snimat",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "снимать",
+      "fr": "louer (un logement, comme locataire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "снимаю"
+      },
+      "examples": [
+        {
+          "text": "Я снимаю квартиру.",
+          "fr": "Je loue un appartement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vie-urbaine.sdavat",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "сдавать",
+      "fr": "louer (à un locataire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "сдаю",
+        "p1": "сдаём"
+      },
+      "examples": [
+        {
+          "text": "Мы сдаём комнату.",
+          "fr": "Nous louons une chambre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vie-urbaine.zhalovatsya",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "жаловаться",
+      "fr": "se plaindre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "жалуюсь"
+      },
+      "examples": [
+        {
+          "text": "Я жалуюсь на шум.",
+          "fr": "Je me plains du bruit."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.vie-urbaine.podskazhite-pozhaluysta",
+      "level": "B2",
+      "tags": [
+        "theme:vie-urbaine"
+      ],
+      "text": "Подскажите, пожалуйста",
+      "fr": "Pouvez-vous m'indiquer, s'il vous plaît",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Подскажите, пожалуйста, где аптека?",
+          "fr": "Pouvez-vous m'indiquer où se trouve la pharmacie ?"
+        }
+      ]
+    }
+  ]
+}

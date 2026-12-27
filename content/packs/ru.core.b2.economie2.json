@@ -1,0 +1,659 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.b2.economie2",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Argent et finance personnelle"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:economie2"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : finances personnelles de niveau B2 (russe standard), sans leçon."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : exemples reformulés et traductions précisées ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.byudzhet",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "бюджет",
+      "fr": "budget",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "У нас маленький бюджет.",
+          "fr": "Nous avons un petit budget."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.dokhod",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "доход",
+      "fr": "revenu",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "У него хороший доход.",
+          "fr": "Il a un bon revenu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.raskhod",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "расход",
+      "fr": "dépense",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Расходы выросли.",
+          "fr": "Les dépenses ont augmenté."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.nakopleniya",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "накопления",
+      "fr": "économies",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "У меня есть накопления.",
+          "fr": "J'ai des économies."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.vklad",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "вклад",
+      "fr": "dépôt (bancaire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Я открыл вклад в банке.",
+          "fr": "J'ai ouvert un dépôt à la banque."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.kredit",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "кредит",
+      "fr": "crédit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мы взяли кредит.",
+          "fr": "Nous avons pris un crédit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.ipoteka",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "ипотека",
+      "fr": "prêt immobilier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мы платим ипотеку.",
+          "fr": "Nous remboursons un prêt immobilier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.protsentnaya-stavka",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "процентная ставка",
+      "fr": "taux d'intérêt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Процентная ставка выросла.",
+          "fr": "Le taux d'intérêt a augmenté."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.dolg",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "долг",
+      "fr": "dette",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "У него большой долг.",
+          "fr": "Il a une grosse dette."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.nalog",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "налог",
+      "fr": "impôt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мы платим налоги.",
+          "fr": "Nous payons des impôts."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.zarplata",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "зарплата",
+      "fr": "salaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Зарплату повысили.",
+          "fr": "Le salaire a été augmenté."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.pensiya",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "пенсия",
+      "fr": "retraite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Он вышел на пенсию.",
+          "fr": "Il est parti à la retraite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.strakhovka",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "страховка",
+      "fr": "assurance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "У меня есть страховка.",
+          "fr": "J'ai une assurance."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.skidka",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "скидка",
+      "fr": "réduction",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мне дали скидку.",
+          "fr": "On m'a fait une réduction."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.chek",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "чек",
+      "fr": "ticket de caisse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Сохраните чек.",
+          "fr": "Gardez le ticket de caisse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.sdacha",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "сдача",
+      "fr": "monnaie (rendue)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Возьмите сдачу.",
+          "fr": "Prenez la monnaie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.nalichnye",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "наличные",
+      "fr": "espèces",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Я плачу наличными.",
+          "fr": "Je paie en espèces."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.karta",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "карта",
+      "fr": "carte (bancaire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Можно оплатить картой?",
+          "fr": "Peut-on payer par carte ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.kurs",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "курс",
+      "fr": "taux de change",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Какой сегодня курс?",
+          "fr": "Quel est le taux de change aujourd'hui ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.vygodnyy",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "выгодный",
+      "fr": "avantageux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "выгодная"
+      },
+      "examples": [
+        {
+          "text": "Это выгодное предложение.",
+          "fr": "C'est une offre avantageuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.dorogoy",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "дорогой",
+      "fr": "cher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "дорогая"
+      },
+      "examples": [
+        {
+          "text": "Это дорогой подарок.",
+          "fr": "C'est un cadeau cher."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.deshevyy",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "дешёвый",
+      "fr": "bon marché",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "дешёвая"
+      },
+      "examples": [
+        {
+          "text": "Это дешёвая ткань.",
+          "fr": "C'est un tissu bon marché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.kopit",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "копить",
+      "fr": "épargner, mettre de côté",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "копю"
+      },
+      "examples": [
+        {
+          "text": "Я коплю на отпуск.",
+          "fr": "J'économise pour mes vacances."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.tratit",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "тратить",
+      "fr": "dépenser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "трачу"
+      },
+      "examples": [
+        {
+          "text": "Я трачу много денег.",
+          "fr": "Je dépense beaucoup d'argent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.zanimat",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "занимать",
+      "fr": "emprunter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "занимаю"
+      },
+      "examples": [
+        {
+          "text": "Я занимаю деньги у друга.",
+          "fr": "J'emprunte de l'argent à un ami."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.odalzhivat",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "одалживать",
+      "fr": "prêter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "одалживаю"
+      },
+      "examples": [
+        {
+          "text": "Я одалживаю деньги брату.",
+          "fr": "Je prête de l'argent à mon frère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.ekonomit",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "экономить",
+      "fr": "économiser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "экономлю",
+        "p1": "экономим"
+      },
+      "examples": [
+        {
+          "text": "Мы экономим электричество.",
+          "fr": "Nous économisons l'électricité."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.economie2.pereplachivat",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "переплачивать",
+      "fr": "payer trop cher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "переплачиваю"
+      },
+      "examples": [
+        {
+          "text": "Я не люблю переплачивать.",
+          "fr": "Je n'aime pas payer trop cher."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.economie2.eto-mne-ne-po-karmanu",
+      "level": "B2",
+      "tags": [
+        "theme:economie2"
+      ],
+      "text": "Это мне не по карману.",
+      "fr": "Je n'ai pas les moyens.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Это мне не по карману.",
+          "fr": "Je n'ai pas les moyens."
+        }
+      ]
+    }
+  ]
+}

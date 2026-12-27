@@ -1,0 +1,645 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "it",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "it.core.a2.grammatica",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Grammaire pour les boss"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:grammatica",
+      "gram:modaux",
+      "gram:prepositions-articulees",
+      "gram:imperatif-tu"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : pack de 3 leçons (verbes modaux, prépositions articulées, impératif de tu) et 18 exercices pour les boss de grammaire du monde italien, sans mot de vocabulaire (0 mot). Relecture indépendante (agent relecteur, non natif) : 2 doutes pris en compte (tableau des prépositions articulées complété avec gli et les élisions, accept de fa’), indices de conjugaison laissés à la traduction française affichée avec la phrase."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "lesson",
+      "id": "gram.it.verbi-modali",
+      "level": "A2",
+      "tags": [
+        "gram:modaux"
+      ],
+      "fr": "Les verbes modaux : « posso, voglio, devo »",
+      "title": {
+        "fr": "Les verbes modaux : « posso, voglio, devo »"
+      },
+      "teaser": "posso uscire · voglio mangiare · devo lavorare",
+      "body": {
+        "fr": "- Trois verbes modaux très courants : **potere** (pouvoir), **volere** (vouloir), **dovere** (devoir).\n- Ils sont suivis de l’**infinitif**, sans préposition : **posso uscire**, **voglio mangiare**, **devo lavorare**.\n- Présent de **potere** : **posso, puoi, può, possiamo, potete, possono**.\n- Présent de **volere** : **voglio, vuoi, vuole, vogliamo, volete, vogliono**.\n- Présent de **dovere** : **devo, devi, deve, dobbiamo, dovete, devono**.\n- Le verbe **sapere** + infinitif veut dire « savoir (faire quelque chose) » : **so nuotare**."
+      },
+      "idea": {
+        "fr": "En français aussi, on dit *je peux sortir*, *je veux manger*, *je dois travailler* : le verbe modal est conjugué et le second verbe reste à l’infinitif."
+      },
+      "examples": [
+        {
+          "text": "Posso uscire stasera?",
+          "fr": "Je peux sortir ce soir ?"
+        },
+        {
+          "text": "Voglio mangiare una pizza.",
+          "fr": "Je veux manger une pizza."
+        },
+        {
+          "text": "Devi studiare di più.",
+          "fr": "Tu dois étudier davantage."
+        },
+        {
+          "text": "Non possiamo parlare adesso.",
+          "fr": "Nous ne pouvons pas parler maintenant."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne conjugue pas le second verbe : on dit **voglio mangiare**, pas *voglio mangio*."
+      },
+      "exercises": [
+        "ex.it.mod-01",
+        "ex.it.mod-02",
+        "ex.it.mod-03",
+        "ex.it.mod-04",
+        "ex.it.mod-05",
+        "ex.it.mod-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.mod-01",
+      "level": "A2",
+      "tags": [
+        "gram:modaux"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe modal."
+      },
+      "prompt": "{{Posso}} uscire stasera?",
+      "fr": "Je peux sortir ce soir ?",
+      "accept": {
+        "1": [
+          "Posso",
+          "posso"
+        ]
+      },
+      "explain": {
+        "fr": "Première personne de *potere* : *posso*."
+      },
+      "see": [
+        "gram.it.verbi-modali"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.mod-02",
+      "level": "A2",
+      "tags": [
+        "gram:modaux"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe modal."
+      },
+      "prompt": "Marco {{vuole}} mangiare una pizza.",
+      "fr": "Marco veut manger une pizza.",
+      "accept": {
+        "1": [
+          "vuole"
+        ]
+      },
+      "explain": {
+        "fr": "Troisième personne de *volere* : *vuole*."
+      },
+      "see": [
+        "gram.it.verbi-modali"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.mod-03",
+      "level": "A2",
+      "tags": [
+        "gram:modaux"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe modal."
+      },
+      "prompt": "Tu {{devi}} studiare di più.",
+      "fr": "Tu dois étudier davantage.",
+      "accept": {
+        "1": [
+          "devi"
+        ]
+      },
+      "explain": {
+        "fr": "Deuxième personne de *dovere* : *devi*."
+      },
+      "see": [
+        "gram.it.verbi-modali"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.mod-04",
+      "level": "A2",
+      "tags": [
+        "gram:modaux"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe modal."
+      },
+      "prompt": "Noi non {{possiamo}} parlare adesso.",
+      "fr": "Nous ne pouvons pas parler maintenant.",
+      "accept": {
+        "1": [
+          "possiamo"
+        ]
+      },
+      "explain": {
+        "fr": "Première personne du pluriel de *potere* : *possiamo*."
+      },
+      "see": [
+        "gram.it.verbi-modali"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.mod-05",
+      "level": "A2",
+      "tags": [
+        "gram:modaux"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe modal."
+      },
+      "prompt": "Loro {{vogliono}} partire domani.",
+      "fr": "Ils veulent partir demain.",
+      "accept": {
+        "1": [
+          "vogliono"
+        ]
+      },
+      "explain": {
+        "fr": "Troisième personne du pluriel de *volere* : *vogliono*."
+      },
+      "see": [
+        "gram.it.verbi-modali"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.mod-06",
+      "level": "A2",
+      "tags": [
+        "gram:modaux"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe modal."
+      },
+      "prompt": "Voi {{dovete}} aspettare qui.",
+      "fr": "Vous devez attendre ici.",
+      "accept": {
+        "1": [
+          "dovete"
+        ]
+      },
+      "explain": {
+        "fr": "Deuxième personne du pluriel de *dovere* : *dovete*."
+      },
+      "see": [
+        "gram.it.verbi-modali"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.it.preposizioni-articolate",
+      "level": "A2",
+      "tags": [
+        "gram:prepositions-articulees"
+      ],
+      "fr": "Les prépositions articulées : « nel, sul, dal »",
+      "title": {
+        "fr": "Les prépositions articulées : « nel, sul, dal »"
+      },
+      "teaser": "sul tavolo · alla stazione · dal mercato",
+      "body": {
+        "fr": "- Quand une préposition (**di**, **a**, *da*, **in**, **su**) est suivie de l’article défini, elles se **soudent** : **in + il = nel**, **su + il = sul**, **a + la = alla**, **da + la = dalla**.\n- Avec **il** : **del, al, dal, nel, sul**.\n- Avec **lo** : **dello, allo, dallo, nello, sullo**.\n- Avec **la** : **della, alla, dalla, nella, sulla**.\n- Avec **gli** : **degli, agli, dagli, negli, sugli**. Devant une voyelle, on élide : **nell’**, **dall’**, **all’**, **sull’**, **dell’**.\n- Avec **i** : **dei**, **ai**, *dai*, *nei*, **sui**. Avec **le** : *delle*, *alle*, **dalle**, *nelle*, *sulle*.\n- Avec **con** et **per**, on écrit normalement : **con il**, **per la**."
+      },
+      "idea": {
+        "fr": "En français aussi, *à + le* devient *au* et *de + les* devient *des*. L’italien fait la même chose, mais avec cinq prépositions : *di*, *a*, *da*, *in*, *su*."
+      },
+      "examples": [
+        {
+          "text": "Il libro è sul tavolo.",
+          "fr": "Le livre est sur la table."
+        },
+        {
+          "text": "Vado alla stazione.",
+          "fr": "Je vais à la gare."
+        },
+        {
+          "text": "Vengo dal mercato.",
+          "fr": "Je viens du marché."
+        },
+        {
+          "text": "Vivo nel centro di Roma.",
+          "fr": "J’habite dans le centre de Rome."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *in il bosco* : on dit **nel bosco**. Mais on garde **con il** et **per la**."
+      },
+      "exercises": [
+        "ex.it.prart-01",
+        "ex.it.prart-02",
+        "ex.it.prart-03",
+        "ex.it.prart-04",
+        "ex.it.prart-05",
+        "ex.it.prart-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.prart-01",
+      "level": "A2",
+      "tags": [
+        "gram:prepositions-articulees"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la préposition articulée."
+      },
+      "prompt": "Il libro è {{sul}} tavolo.",
+      "fr": "Le livre est sur la table.",
+      "accept": {
+        "1": [
+          "sul"
+        ]
+      },
+      "explain": {
+        "fr": "*Su + il* donne *sul*."
+      },
+      "see": [
+        "gram.it.preposizioni-articolate"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.prart-02",
+      "level": "A2",
+      "tags": [
+        "gram:prepositions-articulees"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la préposition articulée."
+      },
+      "prompt": "Vado {{alla}} stazione.",
+      "fr": "Je vais à la gare.",
+      "accept": {
+        "1": [
+          "alla"
+        ]
+      },
+      "explain": {
+        "fr": "*A + la* donne *alla*."
+      },
+      "see": [
+        "gram.it.preposizioni-articolate"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.prart-03",
+      "level": "A2",
+      "tags": [
+        "gram:prepositions-articulees"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la préposition articulée."
+      },
+      "prompt": "Vengo {{dal}} mercato.",
+      "fr": "Je viens du marché.",
+      "accept": {
+        "1": [
+          "dal"
+        ]
+      },
+      "explain": {
+        "fr": "*Da + il* donne *dal*."
+      },
+      "see": [
+        "gram.it.preposizioni-articolate"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.prart-04",
+      "level": "A2",
+      "tags": [
+        "gram:prepositions-articulees"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la préposition articulée."
+      },
+      "prompt": "Vivo {{nel}} centro di Roma.",
+      "fr": "J’habite dans le centre de Rome.",
+      "accept": {
+        "1": [
+          "nel"
+        ]
+      },
+      "explain": {
+        "fr": "*In + il* donne *nel*."
+      },
+      "see": [
+        "gram.it.preposizioni-articolate"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.prart-05",
+      "level": "A2",
+      "tags": [
+        "gram:prepositions-articulees"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la préposition articulée."
+      },
+      "prompt": "Il gatto dorme {{sulla}} sedia.",
+      "fr": "Le chat dort sur la chaise.",
+      "accept": {
+        "1": [
+          "sulla"
+        ]
+      },
+      "explain": {
+        "fr": "*Su + la* donne *sulla*."
+      },
+      "see": [
+        "gram.it.preposizioni-articolate"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.prart-06",
+      "level": "A2",
+      "tags": [
+        "gram:prepositions-articulees"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la préposition articulée."
+      },
+      "prompt": "Parlo {{dei}} miei amici.",
+      "fr": "Je parle de mes amis.",
+      "accept": {
+        "1": [
+          "dei"
+        ]
+      },
+      "explain": {
+        "fr": "*Di + i* donne *dei*."
+      },
+      "see": [
+        "gram.it.preposizioni-articolate"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.it.imperativo-tu",
+      "level": "A2",
+      "tags": [
+        "gram:imperatif-tu"
+      ],
+      "fr": "L’impératif avec « tu » : « vieni, guarda, prendi »",
+      "title": {
+        "fr": "L’impératif avec « tu » : « vieni, guarda, prendi »"
+      },
+      "teaser": "vieni qui · guarda · prendi questo",
+      "body": {
+        "fr": "- Avec les verbes en **-are**, l’impératif de **tu** prend la forme en **-a** : **parla**, **guarda**, **aspetta**.\n- Avec les verbes en **-ere** et **-ire**, c’est la forme du présent : **prendi**, **vieni**, **senti**, **apri**.\n- Quelques verbes courants sont irréguliers : **va’** (*andare*), *dai* (*dare*), **fai** (*fare*), **di’** (*dire*), **sii** (*essere*), **abbi** (*avere*).\n- Pour dire non, on emploie **non** + l’**infinitif** : **non parlare**, **non toccare**.\n- Avec **voi**, la forme est celle du présent : **venite**, **guardate**."
+      },
+      "idea": {
+        "fr": "En français, l’impératif de *tu* perd son *s* : *tu parles* devient *parle*. L’italien est proche pour les verbes en **-are** : **parla**."
+      },
+      "examples": [
+        {
+          "text": "Vieni qui!",
+          "fr": "Viens ici !"
+        },
+        {
+          "text": "Guarda questa foto.",
+          "fr": "Regarde cette photo."
+        },
+        {
+          "text": "Prendi un caffè.",
+          "fr": "Prends un café."
+        },
+        {
+          "text": "Non toccare!",
+          "fr": "Ne touche pas !"
+        }
+      ],
+      "pitfall": {
+        "fr": "L’impératif négatif de **tu** n’est pas **non parla** : on dit **non parlare** (**non** + infinitif)."
+      },
+      "exercises": [
+        "ex.it.imptu-01",
+        "ex.it.imptu-02",
+        "ex.it.imptu-03",
+        "ex.it.imptu-04",
+        "ex.it.imptu-05",
+        "ex.it.imptu-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.imptu-01",
+      "level": "A2",
+      "tags": [
+        "gram:imperatif-tu"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l’impératif de « tu »."
+      },
+      "prompt": "{{Vieni}} qui!",
+      "fr": "Viens ici !",
+      "accept": {
+        "1": [
+          "Vieni",
+          "vieni"
+        ]
+      },
+      "explain": {
+        "fr": "Verbe en *-ire* : l’impératif de *tu* est la forme du présent, *vieni*."
+      },
+      "see": [
+        "gram.it.imperativo-tu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.imptu-02",
+      "level": "A2",
+      "tags": [
+        "gram:imperatif-tu"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l’impératif de « tu »."
+      },
+      "prompt": "{{Guarda}} questa foto.",
+      "fr": "Regarde cette photo.",
+      "accept": {
+        "1": [
+          "Guarda",
+          "guarda"
+        ]
+      },
+      "explain": {
+        "fr": "Verbe en *-are* : forme en *-a*, *guarda*."
+      },
+      "see": [
+        "gram.it.imperativo-tu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.imptu-03",
+      "level": "A2",
+      "tags": [
+        "gram:imperatif-tu"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l’impératif de « tu »."
+      },
+      "prompt": "{{Prendi}} un caffè.",
+      "fr": "Prends un café.",
+      "accept": {
+        "1": [
+          "Prendi",
+          "prendi"
+        ]
+      },
+      "explain": {
+        "fr": "Verbe en *-ere* : forme du présent, *prendi*."
+      },
+      "see": [
+        "gram.it.imperativo-tu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.imptu-04",
+      "level": "A2",
+      "tags": [
+        "gram:imperatif-tu"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l’impératif de « tu »."
+      },
+      "prompt": "{{Aspetta}} un momento!",
+      "fr": "Attends un instant !",
+      "accept": {
+        "1": [
+          "Aspetta",
+          "aspetta"
+        ]
+      },
+      "explain": {
+        "fr": "Verbe en *-are* : *aspetta*."
+      },
+      "see": [
+        "gram.it.imperativo-tu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.imptu-05",
+      "level": "A2",
+      "tags": [
+        "gram:imperatif-tu"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l’impératif de « tu »."
+      },
+      "prompt": "Non {{toccare}}!",
+      "fr": "Ne touche pas !",
+      "accept": {
+        "1": [
+          "toccare"
+        ]
+      },
+      "explain": {
+        "fr": "Impératif négatif de *tu* : *non* + infinitif."
+      },
+      "see": [
+        "gram.it.imperativo-tu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.imptu-06",
+      "level": "A2",
+      "tags": [
+        "gram:imperatif-tu"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l’impératif de « tu »."
+      },
+      "prompt": "{{Fai}} presto!",
+      "fr": "Fais vite !",
+      "accept": {
+        "1": [
+          "Fai",
+          "fai",
+          "Fa'",
+          "fa'",
+          "Fa’",
+          "fa’"
+        ]
+      },
+      "explain": {
+        "fr": "*Fare* est irrégulier à l’impératif : *fai* (ou *fa’*)."
+      },
+      "see": [
+        "gram.it.imperativo-tu"
+      ]
+    }
+  ]
+}

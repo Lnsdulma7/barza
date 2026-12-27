@@ -49,9 +49,9 @@ const DE_THEMES: Record<string, string[]> = {
 
 /** Thèmes des leçons d'italien (`gram.it.<slug>`) ; ajouter chaque nouvelle leçon à son thème. */
 const IT_THEMES: Record<string, string[]> = {
-  itbase: ['essere-presente', 'avere-presente', 'piacere-presente', 'che-ore-sono', 'c-e-ci-sono', 'andare-presente', 'presente-are', 'mi-fa-male', 'tempo-fa', 'colori-accordo', 'in-treno', 'pronomi-diretti', 'possessivi', 'verbi-riflessivi', 'indefiniti-negazione', 'pronomi-indiretti', 'pronomi-relativi'],
+  itbase: ['essere-presente', 'avere-presente', 'piacere-presente', 'che-ore-sono', 'c-e-ci-sono', 'andare-presente', 'presente-are', 'mi-fa-male', 'tempo-fa', 'colori-accordo', 'in-treno', 'pronomi-diretti', 'possessivi', 'verbi-riflessivi', 'indefiniti-negazione', 'pronomi-indiretti', 'pronomi-relativi', 'verbi-modali', 'preposizioni-articolate'],
   ittempi: ['passato-prossimo-avere','passato-prossimo-essere','futuro-semplice', 'imperfetto', 'forma-passiva', 'trapassato-prossimo', 'stare-gerundio', 'passato-remoto', 'discorso-indiretto', 'gerundio-participio'],
-  itmodo: ['imperativo-lei', 'condizionale-presente', 'congiuntivo-presente', 'periodo-ipotetico', 'congiuntivo-imperfetto', 'periodo-ipotetico-passato'],
+  itmodo: ['imperativo-lei', 'imperativo-tu', 'condizionale-presente', 'congiuntivo-presente', 'periodo-ipotetico', 'congiuntivo-imperfetto', 'periodo-ipotetico-passato'],
 }
 
 export function themeOfLesson(id: string): string {
