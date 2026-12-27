@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.282.10 — 2026-12-27 — Italien : packs Maison, Lieux, Verbes et Corps A1
+
+- Quatre packs A1 en italien : Maison (37 entrées, leçon « c'è / ci sono »), Lieux de la ville (38, « andare »), Verbes courants (31, verbes en -are) et Corps et santé (34, « j'ai mal ») ; relus par un agent indépendant. L'italien reste caché.
+
 ## 0.282.9 — 2026-12-27 — Italien : packs Nourriture et Nombres A1
 
 - Deux packs A1 en italien : Nourriture (49 entrées, leçon « piacere ») et Nombres, jours et heure (56 entrées, leçon sur l'heure) ; relus par un agent indépendant. L'italien reste caché.
