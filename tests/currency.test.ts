@@ -30,6 +30,12 @@ describe('monnaie selon la langue apprise', () => {
     setUiLang('en')
     expect(t('objetFiche.acheter', { n: 300 })).toBe('Buy for 300 doubloons')
   })
+  it('passe aux roubles en russe', () => {
+    setTargetLang('ru'); setUiLang('fr')
+    expect(t('objetFiche.acheter', { n: 300 })).toBe('Acheter pour 300 roubles')
+    setUiLang('en')
+    expect(t('objetFiche.acheter', { n: 300 })).toBe('Buy for 300 roubles')
+  })
   it('donne lei par défaut', () => { expect(currencyName('ro', 'fr')).toBe('lei'); expect(currencyName('de', 'fr')).toBe('lei') })
 })
 
