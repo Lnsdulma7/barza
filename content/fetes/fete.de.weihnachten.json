@@ -1,0 +1,219 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.fete.weihnachten",
+    "version": "1.0.0",
+    "title": {
+      "fr": "Fête : Weihnachten (25 décembre)"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:fete-weihnachten"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-27",
+        "note": "Création du pack de la fête du monde allemand. Relecture indépendante (non native) faite : corrections appliquées."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.de.fete-weihnachten",
+      "level": "A2",
+      "tags": [
+        "theme:fete-weihnachten"
+      ],
+      "fr": "Weihnachten : Noël allemand",
+      "title": {
+        "fr": "Weihnachten : Noël allemand"
+      },
+      "body": {
+        "fr": "En Allemagne, on fête surtout le **Heiligabend**, le soir du 24 : on allume le **Weihnachtsbaum**, on chante et on ouvre les **Geschenke**. Pendant l’**Advent**, on visite les **Weihnachtsmärkte** et l’on boit du **Glühwein**. Le 25 et le 26 sont des jours fériés."
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-weihnachten.heiligabend",
+      "level": "A2",
+      "tags": [
+        "theme:fete-weihnachten"
+      ],
+      "text": "der Heiligabend",
+      "fr": "soir du 24 décembre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Am Heiligabend essen wir Kartoffelsalat.",
+          "fr": "Le soir du 24, nous mangeons de la salade de pommes de terre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-weihnachten.weihnachtsmarkt",
+      "level": "A2",
+      "tags": [
+        "theme:fete-weihnachten"
+      ],
+      "text": "der Weihnachtsmarkt",
+      "fr": "marché de Noël",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Weihnachtsmärkte"
+      },
+      "examples": [
+        {
+          "text": "Wir gehen auf den Weihnachtsmarkt.",
+          "fr": "Nous allons au marché de Noël."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-weihnachten.gluehwein",
+      "level": "A2",
+      "tags": [
+        "theme:fete-weihnachten"
+      ],
+      "text": "der Glühwein",
+      "fr": "vin chaud",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Auf dem Markt trinken wir Glühwein.",
+          "fr": "Au marché, nous buvons du vin chaud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-weihnachten.advent",
+      "level": "A2",
+      "tags": [
+        "theme:fete-weihnachten"
+      ],
+      "text": "der Advent",
+      "fr": "Avent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Im Advent zünden wir vier Kerzen an.",
+          "fr": "Pendant l’Avent, nous allumons quatre bougies."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-weihnachten.lied",
+      "level": "A2",
+      "tags": [
+        "theme:fete-weihnachten"
+      ],
+      "text": "das Lied",
+      "fr": "chanson",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Lieder"
+      },
+      "examples": [
+        {
+          "text": "Wir singen ein Lied.",
+          "fr": "Nous chantons une chanson."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-weihnachten.einladen",
+      "level": "A2",
+      "tags": [
+        "theme:fete-weihnachten"
+      ],
+      "text": "einladen",
+      "fr": "inviter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "lade ein",
+        "pres3sg": "lädt ein",
+        "pres2sg": "lädst ein",
+        "partizip": "eingeladen"
+      },
+      "examples": [
+        {
+          "text": "Wir laden die ganze Familie ein.",
+          "fr": "Nous invitons toute la famille."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.fete-weihnachten.frohe-weihnachten",
+      "level": "A2",
+      "tags": [
+        "theme:fete-weihnachten"
+      ],
+      "text": "Frohe Weihnachten!",
+      "fr": "Joyeux Noël !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Frohe Weihnachten und ein gutes neues Jahr!",
+          "fr": "Joyeux Noël et bonne année !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.fete-weihnachten.o-tannenbaum",
+      "level": "A2",
+      "tags": [
+        "theme:fete-weihnachten"
+      ],
+      "text": "O Tannenbaum",
+      "fr": "Début d’un chant de Noël célèbre : « Ô sapin »",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Wir singen „O Tannenbaum“ am Heiligabend.",
+          "fr": "Nous chantons « O Tannenbaum » le soir du 24."
+        }
+      ]
+    }
+  ]
+}

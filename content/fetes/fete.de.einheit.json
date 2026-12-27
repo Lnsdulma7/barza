@@ -1,0 +1,223 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.fete.einheit",
+    "version": "1.0.0",
+    "title": {
+      "fr": "Fête : Tag der Deutschen Einheit (3 octobre)"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:fete-einheit"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-27",
+        "note": "Création du pack de la fête du monde allemand. Relecture indépendante (non native) faite : corrections appliquées."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.de.fete-einheit",
+      "level": "A2",
+      "tags": [
+        "theme:fete-einheit"
+      ],
+      "fr": "Le 3 octobre, l’unité allemande",
+      "title": {
+        "fr": "Le 3 octobre, l’unité allemande"
+      },
+      "body": {
+        "fr": "Le **3. Oktober** est le **Tag der Deutschen Einheit**, jour férié. Il rappelle la **Wiedervereinigung** de l’Allemagne en 1990, après la chute du Mur (**die Mauer**) à Berlin en 1989. Chaque année, une grande fête a lieu dans une ville différente."
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-einheit.einheit",
+      "level": "A2",
+      "tags": [
+        "theme:fete-einheit"
+      ],
+      "text": "die Einheit",
+      "fr": "unité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Am dritten Oktober feiern wir die Einheit.",
+          "fr": "Le trois octobre, nous fêtons l’unité."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-einheit.mauer",
+      "level": "A2",
+      "tags": [
+        "theme:fete-einheit"
+      ],
+      "text": "die Mauer",
+      "fr": "mur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Mauern"
+      },
+      "examples": [
+        {
+          "text": "Die Mauer stand in Berlin.",
+          "fr": "Le mur se trouvait à Berlin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-einheit.grenze",
+      "level": "A2",
+      "tags": [
+        "theme:fete-einheit"
+      ],
+      "text": "die Grenze",
+      "fr": "frontière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Grenzen"
+      },
+      "examples": [
+        {
+          "text": "Es gab eine Grenze mitten durch Deutschland.",
+          "fr": "Il y avait une frontière au milieu de l’Allemagne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-einheit.freiheit",
+      "level": "A2",
+      "tags": [
+        "theme:fete-einheit"
+      ],
+      "text": "die Freiheit",
+      "fr": "liberté",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Freiheit ist sehr wichtig.",
+          "fr": "La liberté est très importante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-einheit.flagge",
+      "level": "A2",
+      "tags": [
+        "theme:fete-einheit"
+      ],
+      "text": "die Flagge",
+      "fr": "drapeau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Flaggen"
+      },
+      "examples": [
+        {
+          "text": "Die Flagge ist schwarz, rot und golden.",
+          "fr": "Le drapeau est noir, rouge et or."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-einheit.vereinigen",
+      "level": "A2",
+      "tags": [
+        "theme:fete-einheit"
+      ],
+      "text": "vereinigen",
+      "fr": "réunifier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "vereinige",
+        "pres3sg": "vereinigt",
+        "pres2sg": "vereinigst",
+        "partizip": "vereinigt"
+      },
+      "examples": [
+        {
+          "text": "Im Jahr 1990 vereinigt sich Deutschland.",
+          "fr": "En 1990, l’Allemagne se réunifie."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.fete-einheit.alles-gute-zum-feiertag",
+      "level": "A2",
+      "tags": [
+        "theme:fete-einheit"
+      ],
+      "text": "Schönen Feiertag!",
+      "fr": "Bon jour férié !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Schönen Feiertag und viel Spaß!",
+          "fr": "Bon jour de fête et amusez-vous bien !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.fete-einheit.es-ist-der-dritte-oktober",
+      "level": "A2",
+      "tags": [
+        "theme:fete-einheit"
+      ],
+      "text": "Es ist der dritte Oktober.",
+      "fr": "C’est le trois octobre.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Heute ist ein Feiertag: Es ist der dritte Oktober.",
+          "fr": "Aujourd’hui, c’est un jour férié : c’est le trois octobre."
+        }
+      ]
+    }
+  ]
+}
