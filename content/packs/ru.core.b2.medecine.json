@@ -1,0 +1,639 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.b2.medecine",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Médecine et soins"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:medecine"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : lexique de médecine et de soins (russe standard), sans leçon."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : exemples reformulés et traductions précisées (voir les remarques de relecture) ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.medecine.diagnoz",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "диагноз",
+      "fr": "diagnostic",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Врач поставил диагноз.",
+          "fr": "Le médecin a posé un diagnostic."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medecine.simptom",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "симптом",
+      "fr": "symptôme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это обычный симптом.",
+          "fr": "C'est un symptôme courant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medecine.operatsiya",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "операция",
+      "fr": "opération",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Операция прошла хорошо.",
+          "fr": "L'opération s'est bien passée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medecine.khirurg",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "хирург",
+      "fr": "chirurgien",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Хирург очень опытный.",
+          "fr": "Le chirurgien est très expérimenté."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medecine.medsestra",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "медсестра",
+      "fr": "infirmière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Медсестра измеряет давление.",
+          "fr": "L'infirmière prend la tension."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medecine.davlenie",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "давление",
+      "fr": "pression, tension",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "У него высокое давление.",
+          "fr": "Il a une tension élevée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medecine.puls",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "пульс",
+      "fr": "pouls",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Пульс нормальный.",
+          "fr": "Le pouls est normal."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medecine.analiz",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "анализ",
+      "fr": "analyse (médicale)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Я сдал анализ крови.",
+          "fr": "J'ai fait une prise de sang."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medecine.krov",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "кровь",
+      "fr": "sang",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Кровь идёт из раны.",
+          "fr": "Le sang coule de la blessure."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medecine.rana",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "рана",
+      "fr": "blessure, plaie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Рана быстро заживает.",
+          "fr": "La plaie guérit vite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medecine.bol",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "боль",
+      "fr": "douleur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "У меня сильная боль.",
+          "fr": "J'ai une forte douleur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medecine.privivka",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "прививка",
+      "fr": "vaccin, piqûre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мне сделали прививку.",
+          "fr": "On m'a fait une piqûre de vaccin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medecine.tabletka",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "таблетка",
+      "fr": "comprimé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Принимайте таблетку утром.",
+          "fr": "Prenez un comprimé le matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medecine.lechenie",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "лечение",
+      "fr": "traitement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Лечение длится месяц.",
+          "fr": "Le traitement dure un mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medecine.vyzdorovlenie",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "выздоровление",
+      "fr": "guérison",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Выздоровление идёт медленно.",
+          "fr": "La guérison est lente."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medecine.allergiya",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "аллергия",
+      "fr": "allergie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "У меня аллергия на пыль.",
+          "fr": "Je suis allergique à la poussière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medecine.infektsiya",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "инфекция",
+      "fr": "infection",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это вирусная инфекция.",
+          "fr": "C'est une infection virale."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medecine.skoraya-pomoshch",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "скорая помощь",
+      "fr": "ambulance, SAMU",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Скорая помощь приехала быстро.",
+          "fr": "L'ambulance est arrivée vite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medecine.khronicheskiy",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "хронический",
+      "fr": "chronique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "хроническая"
+      },
+      "examples": [
+        {
+          "text": "У него хроническая болезнь.",
+          "fr": "Il a une maladie chronique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medecine.sereznyy",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "серьёзный",
+      "fr": "grave, sérieux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "серьёзная"
+      },
+      "examples": [
+        {
+          "text": "Это серьёзная проблема.",
+          "fr": "C'est un problème sérieux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medecine.zaraznyy",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "заразный",
+      "fr": "contagieux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "заразная"
+      },
+      "examples": [
+        {
+          "text": "Эта болезнь заразная.",
+          "fr": "Cette maladie est contagieuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medecine.bolet",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "болеть",
+      "fr": "être malade",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "болею"
+      },
+      "examples": [
+        {
+          "text": "Я часто болею зимой.",
+          "fr": "Je suis souvent malade l'hiver."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medecine.vyzdoravlivat",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "выздоравливать",
+      "fr": "guérir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "выздоравливаю"
+      },
+      "examples": [
+        {
+          "text": "Я постепенно выздоравливаю.",
+          "fr": "Je guéris peu à peu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medecine.obsledovat",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "обследовать",
+      "fr": "examiner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "обследую"
+      },
+      "examples": [
+        {
+          "text": "Врач обследует больного.",
+          "fr": "Le médecin examine le malade."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medecine.naznachat",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "назначать",
+      "fr": "prescrire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "назначаю"
+      },
+      "examples": [
+        {
+          "text": "Врач назначает лекарство.",
+          "fr": "Le médecin prescrit un médicament."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medecine.merit",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "мерить",
+      "fr": "mesurer, prendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "мерю"
+      },
+      "examples": [
+        {
+          "text": "Я мерю температуру.",
+          "fr": "Je prends ma température."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medecine.kashlyat",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "кашлять",
+      "fr": "tousser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "кашляю"
+      },
+      "examples": [
+        {
+          "text": "Я сильно кашляю.",
+          "fr": "Je tousse beaucoup."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.medecine.gde-u-vas-bolit",
+      "level": "B2",
+      "tags": [
+        "theme:medecine"
+      ],
+      "text": "Где у вас болит?",
+      "fr": "Où avez-vous mal ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Скажите, где у вас болит?",
+          "fr": "Dites-moi, où avez-vous mal ?"
+        }
+      ]
+    }
+  ]
+}
