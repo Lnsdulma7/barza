@@ -6,6 +6,10 @@
 - Traductions faites par Claude puis relues par une passe indépendante par langue : pas de relecture par un locuteur natif. Interface roumaine : pas encore de glose roumaine (elle lit l'anglais).
 - Outil `scripts/gloss_tool.py` (extraire, injecter, monter la version des packs) pour les lots suivants.
 
+## 0.280.4 — 2026-12-27 — Allemand : packs Logement et Administration A2
+
+- Packs A2 allemand Logement (27 entrées, prépositions à deux cas) et Administration (23, possessifs) avec 12 exercices ; relecture indépendante et aller-retour de traduction faits.
+
 ## 0.280.3 — 2026-12-27 — Allemand : packs Achats, Voyage et Émotions A2
 
 - Packs A2 allemand Achats (24 entrées, leçon du comparatif), Voyage (20, passé composé avec sein) et Émotions (22, weil + verbe final) avec 18 exercices ; relecture indépendante et aller-retour de traduction faits.

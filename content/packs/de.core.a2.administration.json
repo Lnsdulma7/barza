@@ -1,0 +1,768 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.a2.administration",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Administration"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:administration",
+      "gram:possessifs"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 23 mots et expressions d’administration et de courrier, 1 leçon (possessifs) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : 3 erreurs corrigées (français « ma adresse », réponses multiples de poss-04 et poss-06), 7 améliorations appliquées (Pass ajouté, participes, sens de sich anmelden) ; aller-retour de traduction à l'aveugle fait."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.administration.formular",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "das Formular",
+      "fr": "formulaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Formulare"
+      },
+      "examples": [
+        {
+          "text": "Bitte füllen Sie das Formular aus.",
+          "fr": "Veuillez remplir le formulaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.administration.name",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "der Name",
+      "fr": "nom",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Namen"
+      },
+      "examples": [
+        {
+          "text": "Wie heißen Sie? – Mein Name ist Weber.",
+          "fr": "Comment vous appelez-vous ? – Mon nom est Weber."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.administration.vorname",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "der Vorname",
+      "fr": "prénom",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Vornamen"
+      },
+      "examples": [
+        {
+          "text": "Mein Vorname ist Anna.",
+          "fr": "Mon prénom est Anna."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.administration.nachname",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "der Nachname",
+      "fr": "nom de famille",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Nachnamen"
+      },
+      "examples": [
+        {
+          "text": "Mein Nachname ist Weber.",
+          "fr": "Mon nom de famille est Weber."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.administration.adresse",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "die Adresse",
+      "fr": "adresse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Adressen"
+      },
+      "examples": [
+        {
+          "text": "Wie ist Ihre Adresse?",
+          "fr": "Quelle est votre adresse ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.administration.telefonnummer",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "die Telefonnummer",
+      "fr": "numéro de téléphone",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Telefonnummern"
+      },
+      "examples": [
+        {
+          "text": "Meine Telefonnummer ist neu.",
+          "fr": "Mon numéro de téléphone est nouveau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.administration.geburtsdatum",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "das Geburtsdatum",
+      "fr": "date de naissance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Geburtsdaten"
+      },
+      "examples": [
+        {
+          "text": "Wie lautet Ihr Geburtsdatum?",
+          "fr": "Quelle est votre date de naissance ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.administration.unterschrift",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "die Unterschrift",
+      "fr": "signature",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Unterschriften"
+      },
+      "examples": [
+        {
+          "text": "Hier fehlt Ihre Unterschrift.",
+          "fr": "Il manque votre signature ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.administration.ausweis",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "der Ausweis",
+      "fr": "pièce d’identité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Ausweise"
+      },
+      "examples": [
+        {
+          "text": "Haben Sie Ihren Ausweis dabei?",
+          "fr": "Avez-vous votre pièce d’identité sur vous ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.administration.pass",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "der Pass",
+      "fr": "passeport",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Pässe"
+      },
+      "examples": [
+        {
+          "text": "Der Pass ist noch gültig.",
+          "fr": "Le passeport est encore valable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.administration.amt",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "das Amt",
+      "fr": "administration, bureau officiel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Ämter"
+      },
+      "examples": [
+        {
+          "text": "Das Amt öffnet um acht Uhr.",
+          "fr": "L’administration ouvre à huit heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.administration.brief",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "der Brief",
+      "fr": "lettre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Briefe"
+      },
+      "examples": [
+        {
+          "text": "Ich schreibe einen Brief.",
+          "fr": "J’écris une lettre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.administration.paket",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "das Paket",
+      "fr": "colis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Pakete"
+      },
+      "examples": [
+        {
+          "text": "Das Paket kommt morgen an.",
+          "fr": "Le colis arrive demain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.administration.versicherung",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "die Versicherung",
+      "fr": "assurance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Versicherungen"
+      },
+      "examples": [
+        {
+          "text": "Die Versicherung zahlt die Reparatur.",
+          "fr": "L’assurance paie la réparation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.administration.ausfuellen",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "ausfüllen",
+      "fr": "remplir (un formulaire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "fülle aus",
+        "pres3sg": "füllt aus"
+      },
+      "examples": [
+        {
+          "text": "Ich fülle das Formular aus.",
+          "fr": "Je remplis le formulaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.administration.unterschreiben",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "unterschreiben",
+      "fr": "signer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "unterschreibe",
+        "pres3sg": "unterschreibt",
+        "partizip": "unterschrieben"
+      },
+      "examples": [
+        {
+          "text": "Bitte unterschreiben Sie hier.",
+          "fr": "Veuillez signer ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.administration.anmelden",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "sich anmelden",
+      "fr": "déclarer son domicile ; s’inscrire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "melde mich an",
+        "pres3sg": "meldet sich an"
+      },
+      "examples": [
+        {
+          "text": "Ich melde mich im Rathaus an.",
+          "fr": "Je m’inscris à la mairie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.administration.beantragen",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "beantragen",
+      "fr": "demander (officiellement)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "beantrage",
+        "pres3sg": "beantragt"
+      },
+      "examples": [
+        {
+          "text": "Er beantragt einen neuen Pass.",
+          "fr": "Il demande un nouveau passeport."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.administration.schicken",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "schicken",
+      "fr": "envoyer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "schicke",
+        "pres3sg": "schickt"
+      },
+      "examples": [
+        {
+          "text": "Ich schicke dir eine Nachricht.",
+          "fr": "Je t’envoie un message."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.administration.gueltig",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "gültig",
+      "fr": "valable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Meine Kreditkarte ist noch gültig.",
+          "fr": "Ma carte bancaire est encore valable."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.administration.wie-schreibt-man",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "Wie schreibt man das?",
+      "fr": "Comment ça s’écrit ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Wie schreibt man Ihren Namen?",
+          "fr": "Comment écrit-on votre nom ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.administration.moment-bitte",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "Einen Moment, bitte.",
+      "fr": "Un instant, s’il vous plaît.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Einen Moment, bitte, ich komme gleich.",
+          "fr": "Un instant, s’il vous plaît, j’arrive tout de suite."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.administration.wo-muss-ich",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "Wo muss ich unterschreiben?",
+      "fr": "Où dois-je signer ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Entschuldigung, wo muss ich unterschreiben?",
+          "fr": "Excusez-moi, où dois-je signer ?"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.de.possessiv",
+      "level": "A2",
+      "tags": [
+        "gram:possessifs"
+      ],
+      "fr": "Les possessifs : « mein », « dein », « sein », « ihr »",
+      "title": {
+        "fr": "Les possessifs : « mein », « dein », « sein », « ihr »"
+      },
+      "teaser": "mein Name · meine Adresse",
+      "body": {
+        "fr": "- **mein** (mon), **dein** (ton), **sein** (son, à lui), **ihr** (son, à elle), **unser** (notre), **euer** (votre), **ihr** (leur), **Ihr** (votre, politesse).\n- *unser* et *euer* perdent souvent leur *e* devant une terminaison : *unsere*, *eure*, *euren*.\n- Ils s’accordent avec le **nom possédé**, comme *ein* : *mein Name* (m), *meine Adresse* (f), *mein Formular* (n), *meine Namen* (pluriel).\n- À l’accusatif masculin : **meinen** : *Ich suche meinen Ausweis.*\n\n| | masculin | féminin | neutre | pluriel |\n|---|---|---|---|---|\n| nominatif | *mein Name* | *meine Adresse* | *mein Formular* | *meine Namen* |\n| accusatif | *meinen Namen* | *meine Adresse* | *mein Formular* | *meine Namen* |"
+      },
+      "idea": {
+        "fr": "En français, *mon, ma, mes* s’accordent avec ce qui est possédé : *mon nom, ma signature*. En allemand aussi : **mein Name**, **meine Adresse**. Mais *sein* / *ihr* dépendent du **possesseur** : *sein Name* (celui d’un homme), *ihr Name* (celui d’une femme)."
+      },
+      "examples": [
+        {
+          "text": "Mein Name ist Weber.",
+          "fr": "Mon nom est Weber."
+        },
+        {
+          "text": "Meine Adresse ist neu.",
+          "fr": "Mon adresse est nouvelle."
+        },
+        {
+          "text": "Ich suche meinen Ausweis.",
+          "fr": "Je cherche ma pièce d’identité."
+        },
+        {
+          "text": "Das ist sein Pass.",
+          "fr": "C’est son passeport (à lui)."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *mein Adresse* : *Adresse* est féminin, donc **meine Adresse**. Et ne confonds pas *sein* (à lui) et *ihr* (à elle) : le possesseur décide, pas l’objet."
+      },
+      "exercises": [
+        "ex.de.poss-01",
+        "ex.de.poss-02",
+        "ex.de.poss-03",
+        "ex.de.poss-04",
+        "ex.de.poss-05",
+        "ex.de.poss-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.poss-01",
+      "level": "A2",
+      "tags": [
+        "gram:possessifs"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon possessif."
+      },
+      "prompt": "{{Mein}} Name ist Weber.",
+      "fr": "Mon nom est Weber.",
+      "accept": {
+        "1": [
+          "Mein"
+        ]
+      },
+      "explain": {
+        "fr": "*Name* est masculin : *mein*."
+      },
+      "see": [
+        "gram.de.possessiv"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.poss-02",
+      "level": "A2",
+      "tags": [
+        "gram:possessifs"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon possessif."
+      },
+      "prompt": "{{Meine}} Adresse ist neu.",
+      "fr": "Mon adresse est nouvelle.",
+      "accept": {
+        "1": [
+          "Meine"
+        ]
+      },
+      "explain": {
+        "fr": "*Adresse* est féminin : *meine*."
+      },
+      "see": [
+        "gram.de.possessiv"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.poss-03",
+      "level": "A2",
+      "tags": [
+        "gram:possessifs"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon possessif."
+      },
+      "prompt": "Ich suche {{meinen}} Ausweis.",
+      "fr": "Je cherche ma pièce d’identité.",
+      "accept": {
+        "1": [
+          "meinen"
+        ]
+      },
+      "explain": {
+        "fr": "*Ausweis* est masculin et complément : *meinen*."
+      },
+      "see": [
+        "gram.de.possessiv"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.poss-04",
+      "level": "A2",
+      "tags": [
+        "gram:possessifs"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon possessif."
+      },
+      "prompt": "Er zeigt {{seinen}} Pass.",
+      "fr": "Il montre son passeport (à lui).",
+      "accept": {
+        "1": [
+          "seinen"
+        ]
+      },
+      "explain": {
+        "fr": "*Pass* est masculin et complément : *seinen*."
+      },
+      "see": [
+        "gram.de.possessiv"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.poss-05",
+      "level": "A2",
+      "tags": [
+        "gram:possessifs"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon possessif."
+      },
+      "prompt": "Das ist {{ihre}} Telefonnummer.",
+      "fr": "C’est son numéro de téléphone (à elle).",
+      "accept": {
+        "1": [
+          "ihre"
+        ]
+      },
+      "explain": {
+        "fr": "*Telefonnummer* est féminin ; possesseur féminin : *ihre*."
+      },
+      "see": [
+        "gram.de.possessiv"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.poss-06",
+      "level": "A2",
+      "tags": [
+        "gram:possessifs"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon possessif."
+      },
+      "prompt": "Wie ist {{Ihr}} Name?",
+      "fr": "Quel est votre nom (politesse) ?",
+      "accept": {
+        "1": [
+          "Ihr"
+        ]
+      },
+      "explain": {
+        "fr": "*Ihr* avec majuscule = « votre » de politesse."
+      },
+      "see": [
+        "gram.de.possessiv"
+      ]
+    }
+  ]
+}
