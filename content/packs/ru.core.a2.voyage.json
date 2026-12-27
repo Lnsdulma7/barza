@@ -7,7 +7,7 @@
   ],
   "pack": {
     "id": "ru.core.a2.voyage",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "title": {
       "fr": "Voyage",
       "it": "Viaggio",
@@ -36,6 +36,11 @@
         "version": "0.1.2",
         "date": "2026-12-27",
         "note": "Traductions : packs italien et russe en anglais, espagnol, allemand, italien et russe"
+      },
+      {
+        "version": "0.1.3",
+        "date": "2026-12-27",
+        "note": "Doublons retirés (mots déjà présents dans un pack de niveau inférieur) : 11."
       }
     ]
   },
@@ -66,64 +71,6 @@
           "de": "Das ist meine erste Reise.",
           "es": "Es mi primer viaje.",
           "en": "This is my first trip."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ru.voyage.bilet",
-      "level": "A2",
-      "tags": [
-        "theme:voyage"
-      ],
-      "text": "билет",
-      "fr": "billet, ticket",
-      "it": "biglietto",
-      "de": "Fahrkarte, Ticket",
-      "es": "boleto, pasaje",
-      "en": "ticket",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "gender": "m",
-      "examples": [
-        {
-          "text": "Где мой билет?",
-          "fr": "Où est mon billet ?",
-          "it": "Dov'è il mio biglietto?",
-          "de": "Wo ist meine Fahrkarte?",
-          "es": "¿Dónde está mi boleto?",
-          "en": "Where is my ticket?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ru.voyage.pasport",
-      "level": "A2",
-      "tags": [
-        "theme:voyage"
-      ],
-      "text": "паспорт",
-      "fr": "passeport",
-      "it": "passaporto",
-      "de": "Reisepass",
-      "es": "pasaporte",
-      "en": "passport",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "gender": "m",
-      "examples": [
-        {
-          "text": "Вот мой паспорт.",
-          "fr": "Voici mon passeport.",
-          "it": "Ecco il mio passaporto.",
-          "de": "Hier ist mein Reisepass.",
-          "es": "Aquí está mi pasaporte.",
-          "en": "Here is my passport."
         }
       ]
     },
@@ -245,93 +192,6 @@
     },
     {
       "type": "vocab",
-      "id": "voc.ru.voyage.aeroport",
-      "level": "A2",
-      "tags": [
-        "theme:voyage"
-      ],
-      "text": "аэропорт",
-      "fr": "aéroport",
-      "it": "aeroporto",
-      "de": "Flughafen",
-      "es": "aeropuerto",
-      "en": "airport",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "gender": "m",
-      "examples": [
-        {
-          "text": "Аэропорт далеко.",
-          "fr": "L'aéroport est loin.",
-          "it": "L'aeroporto è lontano.",
-          "de": "Der Flughafen ist weit weg.",
-          "es": "El aeropuerto está lejos.",
-          "en": "The airport is far away."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ru.voyage.vokzal",
-      "level": "A2",
-      "tags": [
-        "theme:voyage"
-      ],
-      "text": "вокзал",
-      "fr": "gare",
-      "it": "stazione",
-      "de": "Bahnhof",
-      "es": "estación",
-      "en": "train station",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "gender": "m",
-      "examples": [
-        {
-          "text": "Вокзал рядом.",
-          "fr": "La gare est tout près.",
-          "it": "La stazione è vicinissima.",
-          "de": "Der Bahnhof ist ganz in der Nähe.",
-          "es": "La estación está muy cerca.",
-          "en": "The station is very close."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ru.voyage.karta",
-      "level": "A2",
-      "tags": [
-        "theme:voyage"
-      ],
-      "text": "карта",
-      "fr": "carte (géographique), plan",
-      "it": "mappa (geografica), pianta",
-      "de": "Karte (Landkarte), Plan",
-      "es": "mapa, plano",
-      "en": "map",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "gender": "f",
-      "examples": [
-        {
-          "text": "У меня есть карта города.",
-          "fr": "J'ai un plan de la ville.",
-          "it": "Ho una piantina della città.",
-          "de": "Ich habe einen Stadtplan.",
-          "es": "Tengo un mapa de la ciudad.",
-          "en": "I have a map of the city."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
       "id": "voc.ru.voyage.strana",
       "level": "A2",
       "tags": [
@@ -361,35 +221,6 @@
     },
     {
       "type": "vocab",
-      "id": "voc.ru.voyage.gorod",
-      "level": "A2",
-      "tags": [
-        "theme:voyage"
-      ],
-      "text": "город",
-      "fr": "ville",
-      "it": "città",
-      "de": "Stadt",
-      "es": "ciudad",
-      "en": "city",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "gender": "m",
-      "examples": [
-        {
-          "text": "Это большой город.",
-          "fr": "C'est une grande ville.",
-          "it": "È una grande città.",
-          "de": "Das ist eine große Stadt.",
-          "es": "Es una gran ciudad.",
-          "en": "It's a big city."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
       "id": "voc.ru.voyage.poezdka",
       "level": "A2",
       "tags": [
@@ -414,37 +245,6 @@
           "de": "Die Fahrt ist lang.",
           "es": "El trayecto es largo.",
           "en": "The trip is long."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ru.voyage.ekhat",
-      "level": "A2",
-      "tags": [
-        "theme:voyage"
-      ],
-      "text": "ехать",
-      "fr": "aller (en véhicule)",
-      "it": "andare (con un veicolo)",
-      "de": "fahren (mit einem Fahrzeug)",
-      "es": "ir (en vehículo)",
-      "en": "to go (by vehicle)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "forms": {
-        "present": "еду"
-      },
-      "examples": [
-        {
-          "text": "Я еду в Москву.",
-          "fr": "Je vais à Moscou.",
-          "it": "Vado a Mosca.",
-          "de": "Ich fahre nach Moskau.",
-          "es": "Voy a Moscú.",
-          "en": "I'm going to Moscow."
         }
       ]
     },
@@ -507,121 +307,6 @@
           "de": "Ich reise gern.",
           "es": "Me gusta viajar.",
           "en": "I like to travel."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ru.voyage.zhit",
-      "level": "A2",
-      "tags": [
-        "theme:voyage"
-      ],
-      "text": "жить",
-      "fr": "habiter, vivre",
-      "it": "abitare, vivere",
-      "de": "wohnen, leben",
-      "es": "vivir, habitar",
-      "en": "to live",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "forms": {
-        "present": "живу"
-      },
-      "examples": [
-        {
-          "text": "Я живу в Париже.",
-          "fr": "J'habite à Paris.",
-          "it": "Abito a Parigi.",
-          "de": "Ich wohne in Paris.",
-          "es": "Vivo en París.",
-          "en": "I live in Paris."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ru.voyage.daleko",
-      "level": "A2",
-      "tags": [
-        "theme:voyage"
-      ],
-      "text": "далеко",
-      "fr": "loin",
-      "it": "lontano",
-      "de": "weit",
-      "es": "lejos",
-      "en": "far",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "Это далеко.",
-          "fr": "C'est loin.",
-          "it": "È lontano.",
-          "de": "Das ist weit.",
-          "es": "Está lejos.",
-          "en": "It's far."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ru.voyage.ya-iz-frantsii",
-      "level": "A2",
-      "tags": [
-        "theme:voyage"
-      ],
-      "text": "Я из Франции.",
-      "fr": "Je viens de France.",
-      "it": "Vengo dalla Francia.",
-      "de": "Ich komme aus Frankreich.",
-      "es": "Soy de Francia.",
-      "en": "I'm from France.",
-      "review": {
-        "status": "ok"
-      },
-      "register": "courant",
-      "examples": [
-        {
-          "text": "Здравствуйте! Я из Франции.",
-          "fr": "Bonjour ! Je viens de France.",
-          "it": "Buongiorno! Vengo dalla Francia.",
-          "de": "Guten Tag! Ich komme aus Frankreich.",
-          "es": "¡Buenos días! Soy de Francia.",
-          "en": "Hello! I'm from France."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ru.voyage.otkuda-vy",
-      "level": "A2",
-      "tags": [
-        "theme:voyage"
-      ],
-      "text": "Откуда вы?",
-      "fr": "D'où venez-vous ?",
-      "it": "Di dov'è?",
-      "de": "Woher kommen Sie?",
-      "es": "¿De dónde es usted?",
-      "en": "Where are you from?",
-      "review": {
-        "status": "ok"
-      },
-      "register": "courant",
-      "examples": [
-        {
-          "text": "Извините, откуда вы?",
-          "fr": "Excusez-moi, d'où venez-vous ?",
-          "it": "Mi scusi, di dov'è?",
-          "de": "Entschuldigung, woher kommen Sie?",
-          "es": "Disculpe, ¿de dónde es usted?",
-          "en": "Excuse me, where are you from?"
         }
       ]
     },

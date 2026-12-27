@@ -1,0 +1,646 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.b1.environnement",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Nature et environnement"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:environnement",
+      "gram:futur"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 19 mots et expressions de nature et d'environnement (russe standard), 1 leçon (futur perfectif) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 6 corrections (formulation du futur perfectif, paires affichées dans les exercices, ids, doublon d'exemple) ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.environnement.priroda",
+      "level": "B1",
+      "tags": [
+        "theme:environnement"
+      ],
+      "text": "природа",
+      "fr": "nature",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я люблю природу.",
+          "fr": "J'aime la nature."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.environnement.les",
+      "level": "B1",
+      "tags": [
+        "theme:environnement"
+      ],
+      "text": "лес",
+      "fr": "forêt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "loc": "лесу"
+      },
+      "examples": [
+        {
+          "text": "Мы гуляем в лесу.",
+          "fr": "Nous nous promenons dans la forêt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.environnement.reka",
+      "level": "B1",
+      "tags": [
+        "theme:environnement"
+      ],
+      "text": "река",
+      "fr": "rivière, fleuve",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Река широкая.",
+          "fr": "La rivière est large."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.environnement.ozero",
+      "level": "B1",
+      "tags": [
+        "theme:environnement"
+      ],
+      "text": "озеро",
+      "fr": "lac",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Мы были на озере.",
+          "fr": "Nous avons été au lac."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.environnement.more",
+      "level": "B1",
+      "tags": [
+        "theme:environnement"
+      ],
+      "text": "море",
+      "fr": "mer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Я люблю море.",
+          "fr": "J'aime la mer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.environnement.gora",
+      "level": "B1",
+      "tags": [
+        "theme:environnement"
+      ],
+      "text": "гора",
+      "fr": "montagne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это высокая гора.",
+          "fr": "C'est une haute montagne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.environnement.zhivotnoe",
+      "level": "B1",
+      "tags": [
+        "theme:environnement"
+      ],
+      "text": "животное",
+      "fr": "animal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Это дикое животное.",
+          "fr": "C'est un animal sauvage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.environnement.rastenie",
+      "level": "B1",
+      "tags": [
+        "theme:environnement"
+      ],
+      "text": "растение",
+      "fr": "plante",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Это редкое растение.",
+          "fr": "C'est une plante rare."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.environnement.klimat",
+      "level": "B1",
+      "tags": [
+        "theme:environnement"
+      ],
+      "text": "климат",
+      "fr": "climat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Климат здесь мягкий.",
+          "fr": "Le climat est doux ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.environnement.musor",
+      "level": "B1",
+      "tags": [
+        "theme:environnement"
+      ],
+      "text": "мусор",
+      "fr": "déchets, ordures",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Здесь много мусора.",
+          "fr": "Il y a beaucoup de déchets ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.environnement.zagryaznenie",
+      "level": "B1",
+      "tags": [
+        "theme:environnement"
+      ],
+      "text": "загрязнение",
+      "fr": "pollution",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Загрязнение воздуха — проблема.",
+          "fr": "La pollution de l'air est un problème."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.environnement.energiya",
+      "level": "B1",
+      "tags": [
+        "theme:environnement"
+      ],
+      "text": "энергия",
+      "fr": "énergie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мы экономим энергию.",
+          "fr": "Nous économisons de l'énergie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.environnement.chistyy",
+      "level": "B1",
+      "tags": [
+        "theme:environnement"
+      ],
+      "text": "чистый",
+      "fr": "propre, pur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "чистая"
+      },
+      "examples": [
+        {
+          "text": "Река чистая.",
+          "fr": "La rivière est propre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.environnement.gryaznyy",
+      "level": "B1",
+      "tags": [
+        "theme:environnement"
+      ],
+      "text": "грязный",
+      "fr": "sale",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "грязная"
+      },
+      "examples": [
+        {
+          "text": "Река грязная.",
+          "fr": "La rivière est sale."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.environnement.zashchishchat",
+      "level": "B1",
+      "tags": [
+        "theme:environnement"
+      ],
+      "text": "защищать",
+      "fr": "protéger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "защищаю"
+      },
+      "examples": [
+        {
+          "text": "Мы защищаем природу.",
+          "fr": "Nous protégeons la nature."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.environnement.sazhat",
+      "level": "B1",
+      "tags": [
+        "theme:environnement"
+      ],
+      "text": "сажать",
+      "fr": "planter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "сажаю"
+      },
+      "examples": [
+        {
+          "text": "Я сажаю деревья.",
+          "fr": "Je plante des arbres."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.environnement.berech",
+      "level": "B1",
+      "tags": [
+        "theme:environnement"
+      ],
+      "text": "беречь",
+      "fr": "ménager, préserver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "берегу"
+      },
+      "examples": [
+        {
+          "text": "Надо беречь природу.",
+          "fr": "Il faut préserver la nature."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.environnement.davayte-berech",
+      "level": "B1",
+      "tags": [
+        "theme:environnement"
+      ],
+      "text": "Давайте беречь природу!",
+      "fr": "Préservons la nature !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Давайте беречь природу!",
+          "fr": "Préservons la nature !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.environnement.chistyy-vozdukh",
+      "level": "B1",
+      "tags": [
+        "theme:environnement"
+      ],
+      "text": "Здесь чистый воздух.",
+      "fr": "L'air est pur ici.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Какой красивый лес! Здесь чистый воздух.",
+          "fr": "Quelle belle forêt ! L'air est pur ici."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.buduschee-sov",
+      "level": "B1",
+      "tags": [
+        "gram:futur"
+      ],
+      "fr": "Le futur d'une action terminée : купить, сделать",
+      "title": {
+        "fr": "Le futur d'une action terminée : купить, сделать"
+      },
+      "teaser": "куплю · сделаю · прочитаю",
+      "body": {
+        "fr": "- Les verbes **perfectifs** (action terminée) ont un futur simple : on les conjugue avec les terminaisons du présent, mais le sens est celui du **futur**.\n- *купить* → *Завтра я **куплю** хлеб.* (« Demain j'achèterai du pain. »)\n- *сделать* → *Я **сделаю** это завтра.* ; *прочитать* → *Я **прочитаю** книгу.*\n- Pour une action qui **dure** ou se **répète**, on utilise *буду* + infinitif imperfectif : *Я буду читать весь вечер.*\n\n| action terminée | action qui dure |\n|---|---|\n| *куплю* | *буду покупать* |\n| *сделаю* | *буду делать* |\n| *прочитаю* | *буду читать* |\n| *напишу* | *буду писать* |"
+      },
+      "idea": {
+        "fr": "En français, *j'achèterai* convient pour tout. En russe, on distingue : *куплю* (j'achèterai, une fois, jusqu'au bout) et *буду покупать* (je serai en train d'acheter, ou j'achèterai régulièrement)."
+      },
+      "examples": [
+        {
+          "text": "Завтра я куплю хлеб.",
+          "fr": "Demain, j'achèterai du pain."
+        },
+        {
+          "text": "Я сделаю это завтра.",
+          "fr": "Je ferai cela demain."
+        },
+        {
+          "text": "Я прочитаю книгу за неделю.",
+          "fr": "Je lirai le livre en une semaine."
+        },
+        {
+          "text": "Я буду читать весь вечер.",
+          "fr": "Je lirai toute la soirée."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne combine pas *буду* avec un verbe perfectif : *буду купить* est faux. On dit *куплю* ou *буду покупать*."
+      },
+      "exercises": [
+        "ex.ru.bs-01",
+        "ex.ru.bs-02",
+        "ex.ru.bs-03",
+        "ex.ru.bs-04",
+        "ex.ru.bs-05",
+        "ex.ru.bs-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.bs-01",
+      "level": "B1",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis la bonne forme du futur, perfectif ou imperfectif."
+      },
+      "prompt": "Завтра я {{куплю}} хлеб. (купить / покупать)",
+      "fr": "Demain, j'achèterai du pain.",
+      "accept": {
+        "1": [
+          "куплю"
+        ]
+      },
+      "explain": {
+        "fr": "Action unique et terminée : futur perfectif."
+      },
+      "see": [
+        "gram.ru.buduschee-sov"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.bs-02",
+      "level": "B1",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis la bonne forme du futur, perfectif ou imperfectif."
+      },
+      "prompt": "Я {{сделаю}} это завтра. (сделать / делать)",
+      "fr": "Je ferai cela demain.",
+      "accept": {
+        "1": [
+          "сделаю"
+        ]
+      },
+      "explain": {
+        "fr": "Action unique et terminée : futur perfectif."
+      },
+      "see": [
+        "gram.ru.buduschee-sov"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.bs-03",
+      "level": "B1",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis la bonne forme du futur, perfectif ou imperfectif."
+      },
+      "prompt": "Я {{прочитаю}} книгу за неделю. (прочитать / читать)",
+      "fr": "Je lirai le livre en une semaine.",
+      "accept": {
+        "1": [
+          "прочитаю"
+        ]
+      },
+      "explain": {
+        "fr": "« En une semaine » : action terminée, perfectif."
+      },
+      "see": [
+        "gram.ru.buduschee-sov"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.bs-04",
+      "level": "B1",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis la bonne forme du futur, perfectif ou imperfectif."
+      },
+      "prompt": "Я {{буду читать}} весь вечер. (прочитать / читать)",
+      "fr": "Je lirai toute la soirée.",
+      "accept": {
+        "1": [
+          "буду читать"
+        ]
+      },
+      "explain": {
+        "fr": "« Toute la soirée » : action qui dure, *буду* + infinitif."
+      },
+      "see": [
+        "gram.ru.buduschee-sov"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.bs-05",
+      "level": "B1",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis la bonne forme du futur, perfectif ou imperfectif."
+      },
+      "prompt": "Завтра я {{напишу}} письмо. (написать / писать)",
+      "fr": "Demain, j'écrirai la lettre.",
+      "accept": {
+        "1": [
+          "напишу"
+        ]
+      },
+      "explain": {
+        "fr": "Action unique et terminée : perfectif."
+      },
+      "see": [
+        "gram.ru.buduschee-sov"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.bs-06",
+      "level": "B1",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis la bonne forme du futur, perfectif ou imperfectif."
+      },
+      "prompt": "Каждый день я {{буду делать}} зарядку. (сделать / делать)",
+      "fr": "Chaque jour, je ferai de la gymnastique.",
+      "accept": {
+        "1": [
+          "буду делать"
+        ]
+      },
+      "explain": {
+        "fr": "« Chaque jour » : action répétée, *буду* + infinitif."
+      },
+      "see": [
+        "gram.ru.buduschee-sov"
+      ]
+    }
+  ]
+}
