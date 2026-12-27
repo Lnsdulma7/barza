@@ -7,7 +7,7 @@
   ],
   "pack": {
     "id": "core.b1.conjugaisons-1",
-    "version": "1.1.2",
+    "version": "1.1.3",
     "title": {
       "fr": "Conjugaisons : 60 verbes fréquents",
       "en": "Conjugations: 60 frequent verbs"
@@ -37,6 +37,11 @@
         "version": "1.1.2",
         "date": "2026-12-25",
         "note": "Traductions anglaises : relecture indépendante (non native) du champ `en`, orthographe américaine, faux sens et calques corrigés. Le français est inchangé."
+      },
+      {
+        "version": "1.1.3",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (2026-12-27) : 3 exercices du futur rendus univoques (ancrage temporel ajouté, distracteurs devenus corrects), 3 améliorations de traduction."
       }
     ]
   },
@@ -6580,7 +6585,7 @@
       ],
       "kind": "choice",
       "prompt": "Acum {{1}} la piață, te sun mai târziu.",
-      "fr": "Là, je vais au marché, je t’appelle plus tard.",
+      "fr": "Maintenant, je vais au marché, je t’appelle plus tard.",
       "accept": {
         "1": [
           "merg"
@@ -7245,8 +7250,8 @@
         "gram:temps-futur"
       ],
       "kind": "choice",
-      "prompt": "Sâmbătă {{1}} nunta vărului meu.",
-      "fr": "Samedi, c’est le mariage de mon cousin.",
+      "prompt": "Sâmbăta viitoare {{1}} nunta vărului meu.",
+      "fr": "Samedi prochain, c’est le mariage de mon cousin.",
       "accept": {
         "1": [
           "o să fie",
@@ -7261,8 +7266,8 @@
         "ar fi"
       ],
       "explain": {
-        "fr": "Événement à venir : futur (ou présent : « sâmbătă e nunta »).",
-        "en": "An upcoming event: future (or present: “sâmbătă e nunta”)."
+        "fr": "Événement à venir : futur (ou présent : « sâmbăta viitoare e nunta »).",
+        "en": "An upcoming event: future (or present: “sâmbăta viitoare e nunta”)."
       },
       "see": [
         "verb.conj.fi"
@@ -7270,7 +7275,7 @@
       "review": {
         "status": "ok"
       },
-      "en": "On Saturday it's my cousin's wedding."
+      "en": "Next Saturday it's my cousin's wedding."
     },
     {
       "type": "exercise",
@@ -7280,8 +7285,8 @@
         "gram:temps-futur"
       ],
       "kind": "choice",
-      "prompt": "Nu-ți face griji, {{1}} noi totul.",
-      "fr": "Ne t’en fais pas, c’est nous qui paierons tout.",
+      "prompt": "Nu-ți face griji, mâine {{1}} noi totul.",
+      "fr": "Ne t’en fais pas, demain c’est nous qui paierons tout.",
       "accept": {
         "1": [
           "o să plătim",
@@ -7293,7 +7298,7 @@
         "o să plătim",
         "plăteam",
         "am plătit",
-        "am plăti"
+        "plătisem"
       ],
       "explain": {
         "fr": "Engagement pour l’avenir : futur.",
@@ -7305,7 +7310,7 @@
       "review": {
         "status": "ok"
       },
-      "en": "Don't worry, we're the ones who will pay for everything."
+      "en": "Don't worry, tomorrow we're the ones who will pay for everything."
     },
     {
       "type": "exercise",
@@ -7315,8 +7320,8 @@
         "gram:temps-futur"
       ],
       "kind": "choice",
-      "prompt": "Ce {{1}} la petrecere?",
-      "fr": "Qu’est-ce que tu mettras pour la fête ?",
+      "prompt": "Ce {{1}} mâine la petrecere?",
+      "fr": "Qu’est-ce que tu mettras demain à la fête ?",
       "accept": {
         "1": [
           "o să porți",
@@ -7340,7 +7345,7 @@
       "review": {
         "status": "ok"
       },
-      "en": "What will you wear for the party?"
+      "en": "What will you wear to the party tomorrow?"
     },
     {
       "type": "exercise",
@@ -7637,7 +7642,7 @@
       "review": {
         "status": "ok"
       },
-      "en": "Don't talk so loudly, the baby is sleeping!"
+      "en": "Don't talk so loudly, the child is sleeping!"
     },
     {
       "type": "exercise",

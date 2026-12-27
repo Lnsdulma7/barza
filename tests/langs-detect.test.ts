@@ -7,7 +7,7 @@ describe('detectUiLang', () => {
     expect(detectUiLang(['en-GB'])).toBe('en')
     expect(detectUiLang(['pt-BR', 'fr'])).toBe('fr')
   })
-  it('reconnaît les cinq langues ajoutées en v0.273.0, avec leur région', () => {
+  it('reconnaît les cinq langues ajoutées en v0.274.0, avec leur région', () => {
     expect(detectUiLang(['de-CH', 'fr'])).toBe('de')
     expect(detectUiLang(['es-MX'])).toBe('es')
     expect(detectUiLang(['it'])).toBe('it')

@@ -1,7 +1,7 @@
 // Monde anglais : le calendrier, les skins et les textes de fêtes sont choisis à l'import d'après la langue apprise
 // (copie dans localStorage). On recharge les modules avec l'anglais pour vérifier qu'ils sont complets.
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 
 const store = new Map<string, string>()
 beforeEach(() => {
@@ -25,6 +25,16 @@ describe('monde espagnol', () => {
       expect(g.q.ro, `trou ${f.id}`).toContain('___')
       expect(g.q.choix, `choix ${f.id}`).toHaveLength(3)
       expect(couleursOf(f.id)[0], `couleur ${f.id}`).not.toBe('#c4402f')
+    }
+  })
+  it('chaque fête a sa propre icône, dessinée, sans emprunt aux fêtes des autres mondes', async () => {
+    const { CALENDRIER } = await import('../src/db/fetes-data')
+    const communes = ['valentine', 'anniversaire', 'ziua-barza']
+    const icones = CALENDRIER.fetes.map((f) => f.icone)
+    expect(new Set(icones).size).toBe(icones.length)
+    for (const i of icones) {
+      expect(i.startsWith('es-') || communes.includes(i), i).toBe(true)
+      expect(existsSync(`src/assets/fetes/${i}.svg`), i).toBe(true)
     }
   })
   it('les skins sont ceux du monde espagnol, et les identifiants partagés gardent le nom anglais', async () => {

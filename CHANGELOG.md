@@ -1,10 +1,14 @@
 # Changelog
 
-## 0.273.0 — 2026-12-27 — Interface en espagnol, allemand, italien, russe et roumain
+## 0.274.0 — 2026-12-27 — Interface en espagnol, allemand, italien, russe et roumain
 
 - Les 4 032 textes de l'interface existent maintenant en espagnol, allemand, italien, russe et roumain ; la langue se choisit dans Réglages et au premier lancement. Seule la langue choisie est téléchargée.
 - Traduits par Claude puis relus par une passe indépendante par langue : ce ne sont PAS des textes relus par un locuteur natif. Le bouton de signalement d'erreur reste la voie de correction.
 - Le contenu d'apprentissage (cartes, leçons, histoires) n'est pas concerné : il reste dans sa langue propre.
+
+## 0.273.0 — 2026-12-27 — Icônes des fêtes espagnoles
+
+- Fêtes espagnoles : dix fêtes ont leur propre icône (raisins de Nochevieja, roscón des Rois, ninot des Fallas, tambour de Pâques, feu de San Juan, foulard de San Fermín, drapeau espagnol, chrysanthème de la Toussaint, livre de la Constitution, crèche de Navidad). Avant, elles reprenaient des icônes d’autres pays, dont le drapeau américain et les couleurs roumaines.
 
 ## 0.272.0 — 2026-12-27 — Icônes de culture du voyage espagnol
 
