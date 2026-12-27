@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.25 — 2026-12-27 — Allemand B2 : politique, science, émotions, consommation
+
+- Allemand B2 lot 8 : 4 packs (politique, science, émotions, consommation), 88 entrées.
+
 ## 0.285.24 — 2026-12-27 — Allemand B2 : voiture, langues, histoire, animaux
 
 - Allemand B2 lot 7 : 4 packs (voiture, langues, histoire, animaux), 81 entrées.
