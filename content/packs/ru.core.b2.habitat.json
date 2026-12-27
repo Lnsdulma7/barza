@@ -1,0 +1,638 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.b2.habitat",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Habitat et bricolage"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:habitat"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : lexique d'habitat et de bricolage (russe standard), sans leçon."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : exemples reformulés et traductions précisées (voir les remarques de relecture) ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.habitat.remont",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "ремонт",
+      "fr": "travaux, rénovation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "У нас идёт ремонт.",
+          "fr": "Nous sommes en travaux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.habitat.instrument",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "инструмент",
+      "fr": "outil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Где мой инструмент?",
+          "fr": "Où est mon outil ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.habitat.molotok",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "молоток",
+      "fr": "marteau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Дай мне молоток.",
+          "fr": "Donne-moi le marteau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.habitat.gvozd",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "гвоздь",
+      "fr": "clou",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Я вбил гвоздь в стену.",
+          "fr": "J'ai enfoncé un clou dans le mur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.habitat.otvertka",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "отвёртка",
+      "fr": "tournevis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мне нужна отвёртка.",
+          "fr": "J'ai besoin d'un tournevis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.habitat.drel",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "дрель",
+      "fr": "perceuse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Дрель сильно шумит.",
+          "fr": "La perceuse fait beaucoup de bruit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.habitat.kraska",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "краска",
+      "fr": "peinture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мы выбрали белую краску.",
+          "fr": "Nous avons choisi de la peinture blanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.habitat.oboi",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "обои",
+      "fr": "papier peint",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Мы поклеили новые обои.",
+          "fr": "Nous avons posé un nouveau papier peint."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.habitat.plitka",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "плитка",
+      "fr": "carrelage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "На кухне новая плитка.",
+          "fr": "La cuisine a un nouveau carrelage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.habitat.rozetka",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "розетка",
+      "fr": "prise électrique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Розетка не работает.",
+          "fr": "La prise ne fonctionne pas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.habitat.kran",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "кран",
+      "fr": "robinet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Кран течёт.",
+          "fr": "Le robinet fuit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.habitat.truba",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "труба",
+      "fr": "tuyau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Труба лопнула.",
+          "fr": "Le tuyau a éclaté."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.habitat.otoplenie",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "отопление",
+      "fr": "chauffage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Отопление включено.",
+          "fr": "Le chauffage est allumé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.habitat.santekhnik",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "сантехник",
+      "fr": "plombier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мы вызвали сантехника.",
+          "fr": "Nous avons appelé un plombier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.habitat.elektrik",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "электрик",
+      "fr": "électricien",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Электрик пришёл вечером.",
+          "fr": "L'électricien est venu le soir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.habitat.master",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "мастер",
+      "fr": "artisan, réparateur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мастер починил кран.",
+          "fr": "L'artisan a réparé le robinet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.habitat.garazh",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "гараж",
+      "fr": "garage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Машина стоит в гараже.",
+          "fr": "La voiture est dans le garage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.habitat.balkon",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "балкон",
+      "fr": "balcon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "На балконе стоят цветы.",
+          "fr": "Il y a des fleurs sur le balcon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.habitat.slomannyy",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "сломанный",
+      "fr": "cassé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "сломанная"
+      },
+      "examples": [
+        {
+          "text": "Это сломанный замок.",
+          "fr": "C'est une serrure cassée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.habitat.novyy",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "новый",
+      "fr": "nouveau, neuf",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "новая"
+      },
+      "examples": [
+        {
+          "text": "Это новая розетка.",
+          "fr": "C'est une nouvelle prise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.habitat.chinit",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "чинить",
+      "fr": "réparer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "чиню"
+      },
+      "examples": [
+        {
+          "text": "Я чиню кран.",
+          "fr": "Je répare le robinet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.habitat.krasit",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "красить",
+      "fr": "peindre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "крашу"
+      },
+      "examples": [
+        {
+          "text": "Я крашу стены.",
+          "fr": "Je peins les murs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.habitat.sverlit",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "сверлить",
+      "fr": "percer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "сверлю"
+      },
+      "examples": [
+        {
+          "text": "Я сверлю стену.",
+          "fr": "Je perce le mur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.habitat.veshat",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "вешать",
+      "fr": "accrocher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "вешаю"
+      },
+      "examples": [
+        {
+          "text": "Я вешаю картину.",
+          "fr": "J'accroche un tableau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.habitat.protekat",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "протекать",
+      "fr": "fuir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "протекаю"
+      },
+      "examples": [
+        {
+          "text": "Крыша протекает.",
+          "fr": "Le toit fuit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.habitat.ubirat",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "убирать",
+      "fr": "ranger, faire le ménage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "убираю"
+      },
+      "examples": [
+        {
+          "text": "Я убираю квартиру.",
+          "fr": "Je fais le ménage dans l'appartement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.habitat.pereezzhat",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "переезжать",
+      "fr": "déménager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "переезжаю"
+      },
+      "examples": [
+        {
+          "text": "Мы переезжаем в новую квартиру.",
+          "fr": "Nous déménageons dans un nouvel appartement."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.habitat.nuzhno-vyzvat-mastera",
+      "level": "B2",
+      "tags": [
+        "theme:habitat"
+      ],
+      "text": "Нужно вызвать мастера.",
+      "fr": "Il faut appeler un réparateur.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Кран течёт. Нужно вызвать мастера.",
+          "fr": "Le robinet fuit. Il faut appeler un réparateur."
+        }
+      ]
+    }
+  ]
+}

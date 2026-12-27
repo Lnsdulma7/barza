@@ -1,0 +1,644 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.b2.gastronomie",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Gastronomie et cuisine"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:gastronomie"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : lexique de gastronomie et de cuisine (russe standard), sans leçon."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : exemples reformulés et traductions précisées (voir les remarques de relecture) ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.gastronomie.blyudo",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "блюдо",
+      "fr": "plat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Это традиционное блюдо.",
+          "fr": "C'est un plat traditionnel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gastronomie.retsept",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "рецепт",
+      "fr": "recette",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Дайте мне рецепт этого пирога.",
+          "fr": "Donnez-moi la recette de cette tarte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gastronomie.ingredient",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "ингредиент",
+      "fr": "ingrédient",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Главный ингредиент — картофель.",
+          "fr": "L'ingrédient principal est la pomme de terre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gastronomie.spetsiya",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "специя",
+      "fr": "épice",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я добавляю специи в суп.",
+          "fr": "J'ajoute des épices à la soupe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gastronomie.zakuska",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "закуска",
+      "fr": "entrée, amuse-bouche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "На закуску подали салат.",
+          "fr": "En entrée, on a servi une salade."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gastronomie.garnir",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "гарнир",
+      "fr": "accompagnement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "К мясу подают рис на гарнир.",
+          "fr": "Avec la viande, on sert du riz en accompagnement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gastronomie.sous",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "соус",
+      "fr": "sauce",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Соус слишком острый.",
+          "fr": "La sauce est trop épicée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gastronomie.vypechka",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "выпечка",
+      "fr": "pâtisserie, viennoiserie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "В этой булочной свежая выпечка.",
+          "fr": "Cette boulangerie a des viennoiseries fraîches."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gastronomie.desert",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "десерт",
+      "fr": "dessert",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мы заказали десерт.",
+          "fr": "Nous avons commandé un dessert."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gastronomie.menyu",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "меню",
+      "fr": "menu, carte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Покажите, пожалуйста, меню.",
+          "fr": "Montrez-moi le menu, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gastronomie.ofitsiant",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "официант",
+      "fr": "serveur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Официант принёс счёт.",
+          "fr": "Le serveur a apporté l'addition."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gastronomie.chaevye",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "чаевые",
+      "fr": "pourboire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Мы оставили чаевые.",
+          "fr": "Nous avons laissé un pourboire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gastronomie.kukhnya",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "кухня",
+      "fr": "cuisine (art culinaire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мне нравится грузинская кухня.",
+          "fr": "J'aime la cuisine géorgienne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gastronomie.portsiya",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "порция",
+      "fr": "portion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Порция очень большая.",
+          "fr": "La portion est très grande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gastronomie.appetit",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "аппетит",
+      "fr": "appétit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "У меня хороший аппетит.",
+          "fr": "J'ai bon appétit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gastronomie.ostryy",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "острый",
+      "fr": "épicé, piquant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "острая"
+      },
+      "examples": [
+        {
+          "text": "Этот суп очень острый.",
+          "fr": "Cette soupe est très épicée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gastronomie.solenyy",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "солёный",
+      "fr": "salé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "солёная"
+      },
+      "examples": [
+        {
+          "text": "Рыба слишком солёная.",
+          "fr": "Le poisson est trop salé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gastronomie.sladkiy",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "сладкий",
+      "fr": "sucré",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "сладкая"
+      },
+      "examples": [
+        {
+          "text": "Я не люблю сладкий чай.",
+          "fr": "Je n'aime pas le thé sucré."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gastronomie.svezhiy",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "свежий",
+      "fr": "frais",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "свежая"
+      },
+      "examples": [
+        {
+          "text": "Хлеб свежий.",
+          "fr": "Le pain est frais."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gastronomie.zharenyy",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "жареный",
+      "fr": "frit, sauté",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "жареная"
+      },
+      "examples": [
+        {
+          "text": "Я люблю жареную картошку.",
+          "fr": "J'aime les pommes de terre sautées."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gastronomie.vegetarianskiy",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "вегетарианский",
+      "fr": "végétarien",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "вегетарианская"
+      },
+      "examples": [
+        {
+          "text": "У нас есть вегетарианское меню.",
+          "fr": "Nous avons un menu végétarien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gastronomie.gotovit",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "готовить",
+      "fr": "cuisiner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "готовлю"
+      },
+      "examples": [
+        {
+          "text": "Я готовлю ужин.",
+          "fr": "Je prépare le dîner."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gastronomie.zharit",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "жарить",
+      "fr": "faire frire, faire revenir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "жарю"
+      },
+      "examples": [
+        {
+          "text": "Я жарю мясо.",
+          "fr": "Je fais revenir de la viande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gastronomie.varit",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "варить",
+      "fr": "faire bouillir, cuire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "варю"
+      },
+      "examples": [
+        {
+          "text": "Я варю суп.",
+          "fr": "Je fais cuire une soupe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gastronomie.pech",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "печь",
+      "fr": "cuire au four",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "пеку"
+      },
+      "examples": [
+        {
+          "text": "Я пеку хлеб.",
+          "fr": "Je fais cuire du pain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gastronomie.rezat",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "резать",
+      "fr": "couper",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "режу"
+      },
+      "examples": [
+        {
+          "text": "Я режу овощи.",
+          "fr": "Je coupe des légumes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gastronomie.probovat",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "пробовать",
+      "fr": "goûter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "пробую"
+      },
+      "examples": [
+        {
+          "text": "Я пробую новое блюдо.",
+          "fr": "Je goûte un nouveau plat."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.gastronomie.priyatnogo-appetita",
+      "level": "B2",
+      "tags": [
+        "theme:gastronomie"
+      ],
+      "text": "Приятного аппетита!",
+      "fr": "Bon appétit !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ужин готов. Приятного аппетита!",
+          "fr": "Le dîner est prêt. Bon appétit !"
+        }
+      ]
+    }
+  ]
+}
