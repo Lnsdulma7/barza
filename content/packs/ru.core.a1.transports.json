@@ -1,0 +1,566 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.a1.transports",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Transports"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:transports",
+      "gram:transport"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 16 mots et expressions de transports (russe standard), 1 leçon (на + moyen de transport) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 7 corrections (летят pour l'avion, Когда отправляется поезд, exemples, pitfall в/на, cas nommé) ; aller-retour : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.transports.avtobus",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "автобус",
+      "fr": "bus, car",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Автобус большой.",
+          "fr": "Le bus est grand."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transports.tramvay",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "трамвай",
+      "fr": "tramway",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Трамвай новый.",
+          "fr": "Le tramway est neuf."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transports.trolleybus",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "троллейбус",
+      "fr": "trolleybus",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Троллейбус старый.",
+          "fr": "Le trolleybus est vieux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transports.samolyot",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "самолёт",
+      "fr": "avion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Самолёт большой.",
+          "fr": "L'avion est grand."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transports.mashina",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "машина",
+      "fr": "voiture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Моя машина новая.",
+          "fr": "Ma voiture est neuve."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transports.velosiped",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "велосипед",
+      "fr": "vélo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мой велосипед новый.",
+          "fr": "Mon vélo est neuf."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transports.marshrutka",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "маршрутка",
+      "fr": "minibus collectif (marshrutka)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Маршрутка рядом.",
+          "fr": "La marshrutka est tout près."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transports.stantsiya",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "станция",
+      "fr": "station",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Станция рядом.",
+          "fr": "La station est tout près."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transports.passazhir",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "пассажир",
+      "fr": "passager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Пассажир в автобусе.",
+          "fr": "Le passager est dans le bus."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transports.marshrut",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "маршрут",
+      "fr": "itinéraire, ligne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Маршрут длинный.",
+          "fr": "L'itinéraire est long."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transports.daleko",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "далеко",
+      "fr": "loin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Вокзал далеко.",
+          "fr": "La gare est loin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transports.blizko",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "близко",
+      "fr": "près",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Школа близко.",
+          "fr": "L'école est près."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.transports.odin-bilet-do",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "Один билет до Москвы, пожалуйста.",
+      "fr": "Un billet pour Moscou, s'il vous plaît.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Здравствуйте! Один билет до Москвы, пожалуйста.",
+          "fr": "Bonjour ! Un billet pour Moscou, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.transports.etot-avtobus",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "Этот автобус идёт до вокзала?",
+      "fr": "Ce bus va-t-il jusqu'à la gare ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Извините, этот автобус идёт до вокзала?",
+          "fr": "Excusez-moi, ce bus va-t-il jusqu'à la gare ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.transports.ya-edu-na",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "Я еду на автобусе.",
+      "fr": "Je vais en bus.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Я еду на автобусе, а ты?",
+          "fr": "Je vais en bus, et toi ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.transports.kogda-poezd",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "Когда отправляется поезд?",
+      "fr": "Quand part le train ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Извините, когда отправляется поезд?",
+          "fr": "Excusez-moi, quand part le train ?"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.na-transporte",
+      "level": "A1",
+      "tags": [
+        "gram:transport"
+      ],
+      "fr": "En bus, en train : на + le nom en -е",
+      "title": {
+        "fr": "En bus, en train : на + le nom en -е"
+      },
+      "teaser": "на автобусе · на поезде · на метро",
+      "body": {
+        "fr": "- Pour dire **avec quel moyen de transport** on voyage, le russe utilise **на** + le nom au cas prépositionnel (terminaison **-е**) : *на автобусе, на поезде, на машине*.\n- *Я еду на автобусе.* = « Je vais en bus. »\n- Noms qui ne changent pas : *на метро*, *на такси* (mots étrangers, jamais modifiés).\n- Pour demander *comment* : *Как ты едешь?* ; pour demander *avec quoi* : *На чём?*\n\n| Transport | Avec quoi ? |\n|---|---|\n| *автобус* | *на автобусе* |\n| *трамвай* | *на трамвае* |\n| *поезд* | *на поезде* |\n| *машина* | *на машине* |\n| *самолёт* | *на самолёте* |\n| *метро* | *на метро* |"
+      },
+      "idea": {
+        "fr": "En français, on dit *en bus*, *en train*, *en voiture* (mais *à vélo*, *à pied*). En russe, on utilise presque toujours *на* + le nom avec la terminaison *-е*, exactement comme pour « sur la table » (*на столе*) : *на автобусе*, *на поезде*, *на машине*."
+      },
+      "examples": [
+        {
+          "text": "Я еду на автобусе.",
+          "fr": "Je vais en bus."
+        },
+        {
+          "text": "Мама едет на машине.",
+          "fr": "Maman va en voiture."
+        },
+        {
+          "text": "Мы едем на поезде.",
+          "fr": "Nous allons en train."
+        },
+        {
+          "text": "Он едет на метро.",
+          "fr": "Il va en métro."
+        }
+      ],
+      "pitfall": {
+        "fr": "Pour le moyen de transport, on dit *на автобусе*. *В автобусе* indique où l'on se trouve, à l'intérieur : *В автобусе жарко.*"
+      },
+      "exercises": [
+        "ex.ru.transp-01",
+        "ex.ru.transp-02",
+        "ex.ru.transp-03",
+        "ex.ru.transp-04",
+        "ex.ru.transp-05",
+        "ex.ru.transp-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.transp-01",
+      "level": "A1",
+      "tags": [
+        "gram:transport"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Я еду на {{автобусе}}.",
+      "fr": "Je vais en bus.",
+      "accept": {
+        "1": [
+          "автобусе"
+        ]
+      },
+      "explain": {
+        "fr": "*Автобус* → *на автобусе*."
+      },
+      "see": [
+        "gram.ru.na-transporte"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.transp-02",
+      "level": "A1",
+      "tags": [
+        "gram:transport"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Мама едет на {{машине}}.",
+      "fr": "Maman va en voiture.",
+      "accept": {
+        "1": [
+          "машине"
+        ]
+      },
+      "explain": {
+        "fr": "*Машина* → *на машине*."
+      },
+      "see": [
+        "gram.ru.na-transporte"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.transp-03",
+      "level": "A1",
+      "tags": [
+        "gram:transport"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Мы едем на {{поезде}}.",
+      "fr": "Nous allons en train.",
+      "accept": {
+        "1": [
+          "поезде"
+        ]
+      },
+      "explain": {
+        "fr": "*Поезд* → *на поезде*."
+      },
+      "see": [
+        "gram.ru.na-transporte"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.transp-04",
+      "level": "A1",
+      "tags": [
+        "gram:transport"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Он едет на {{метро}}.",
+      "fr": "Il va en métro.",
+      "accept": {
+        "1": [
+          "метро"
+        ]
+      },
+      "explain": {
+        "fr": "*Метро* ne change jamais : *на метро*."
+      },
+      "see": [
+        "gram.ru.na-transporte"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.transp-05",
+      "level": "A1",
+      "tags": [
+        "gram:transport"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Они летят на {{самолёте}}.",
+      "fr": "Ils vont en avion.",
+      "accept": {
+        "1": [
+          "самолёте"
+        ]
+      },
+      "explain": {
+        "fr": "*Самолёт* → *на самолёте* (on dit *летят* pour l'avion)."
+      },
+      "see": [
+        "gram.ru.na-transporte"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.transp-06",
+      "level": "A1",
+      "tags": [
+        "gram:transport"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Я еду {{на}} трамвае.",
+      "fr": "Je vais en tramway.",
+      "accept": {
+        "1": [
+          "на"
+        ]
+      },
+      "explain": {
+        "fr": "Pour le moyen de transport, on dit *на*. (*В трамвае* = à l'intérieur du tramway.)"
+      },
+      "see": [
+        "gram.ru.na-transporte"
+      ]
+    }
+  ]
+}

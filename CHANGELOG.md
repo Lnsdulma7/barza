@@ -1,8 +1,9 @@
 # Changelog
 
-## 0.284.0 — 2026-12-27 — Russe : packs A1 Verbes et Lieux (langue encore cachée)
+## 0.284.0 — 2026-12-27 — Russe : packs A1 Verbes, Lieux, Corps, Météo, Vêtements et Transports (langue encore cachée)
 
 - Deux packs A1 relus par une passe indépendante (non native) et vérifiés par aller-retour de traduction : « Verbes courants » (21 entrées, leçons verbes en -ать et en -ить) et « Lieux et directions » (24 entrées, leçon « aller quelque part »). Exercices : 19.
+- Quatre autres packs A1 : « Corps et santé » (leçon « j'ai mal à »), « Météo et saisons » (leçon холодно / мне холодно), « Vêtements et couleurs » (leçon sur l'accord des adjectifs), « Transports » (leçon на + moyen de transport). Exercices : 24.
 
 ## 0.283.0 — 2026-12-27 — Russe : packs A1 Nourriture, Nombres et Maison (langue encore cachée)
 

@@ -1,0 +1,808 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.a1.vetements",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Vêtements et couleurs"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:vetements",
+      "gram:adjectif"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 27 mots et expressions de vêtements et de couleurs (russe standard), 1 leçon (accord des adjectifs) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 4 corrections (règle des adjectifs -ий, pluriels, phrase du vendeur) ; aller-retour : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.vetements.odezhda",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "одежда",
+      "fr": "vêtements (en général)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Моя одежда дома.",
+          "fr": "Mes vêtements sont à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vetements.kurtka",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "куртка",
+      "fr": "veste",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Куртка новая.",
+          "fr": "La veste est neuve."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vetements.palto",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "пальто",
+      "fr": "manteau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Пальто тёплое.",
+          "fr": "Le manteau est chaud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vetements.shapka",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "шапка",
+      "fr": "bonnet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Шапка тёплая.",
+          "fr": "Le bonnet est chaud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vetements.sharf",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "шарф",
+      "fr": "écharpe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Шарф красный.",
+          "fr": "L'écharpe est rouge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vetements.perchatki",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "перчатки",
+      "fr": "gants",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Перчатки чёрные.",
+          "fr": "Les gants sont noirs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vetements.platye",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "платье",
+      "fr": "robe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Платье красное.",
+          "fr": "La robe est rouge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vetements.yubka",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "юбка",
+      "fr": "jupe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Юбка синяя.",
+          "fr": "La jupe est bleue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vetements.rubashka",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "рубашка",
+      "fr": "chemise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Рубашка белая.",
+          "fr": "La chemise est blanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vetements.futbolka",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "футболка",
+      "fr": "tee-shirt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Футболка жёлтая.",
+          "fr": "Le tee-shirt est jaune."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vetements.bryuki",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "брюки",
+      "fr": "pantalon (toujours au pluriel en russe)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Брюки чёрные.",
+          "fr": "Le pantalon est noir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vetements.dzhinsy",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "джинсы",
+      "fr": "jean (toujours au pluriel en russe)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Джинсы синие.",
+          "fr": "Le jean est bleu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vetements.sviter",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "свитер",
+      "fr": "pull",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Свитер серый.",
+          "fr": "Le pull est gris."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vetements.botinki",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "ботинки",
+      "fr": "chaussures (montantes)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Ботинки новые.",
+          "fr": "Les chaussures sont neuves."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vetements.krossovki",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "кроссовки",
+      "fr": "baskets",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Кроссовки белые.",
+          "fr": "Les baskets sont blanches."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vetements.noski",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "носки",
+      "fr": "chaussettes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Носки серые.",
+          "fr": "Les chaussettes sont grises."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vetements.sumka",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "сумка",
+      "fr": "sac",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Сумка чёрная.",
+          "fr": "Le sac est noir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vetements.krasnyy",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "красный",
+      "fr": "rouge",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "красная"
+      },
+      "examples": [
+        {
+          "text": "Шарф красный.",
+          "fr": "L'écharpe est rouge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vetements.siniy",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "синий",
+      "fr": "bleu",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "синяя"
+      },
+      "examples": [
+        {
+          "text": "Свитер синий.",
+          "fr": "Le pull est bleu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vetements.zelyonyy",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "зелёный",
+      "fr": "vert",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "зелёная"
+      },
+      "examples": [
+        {
+          "text": "Шарф зелёный.",
+          "fr": "L'écharpe est verte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vetements.zhyoltyy",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "жёлтый",
+      "fr": "jaune",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "жёлтая"
+      },
+      "examples": [
+        {
+          "text": "Свитер жёлтый.",
+          "fr": "Le pull est jaune."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vetements.belyy",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "белый",
+      "fr": "blanc",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "белая"
+      },
+      "examples": [
+        {
+          "text": "Шарф белый.",
+          "fr": "L'écharpe est blanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vetements.chyornyy",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "чёрный",
+      "fr": "noir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "чёрная"
+      },
+      "examples": [
+        {
+          "text": "Шарф чёрный.",
+          "fr": "L'écharpe est noire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.vetements.seryy",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "серый",
+      "fr": "gris",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "серая"
+      },
+      "examples": [
+        {
+          "text": "Свитер серый.",
+          "fr": "Le pull est gris."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.vetements.mne-nuzhno",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "Мне нужна куртка.",
+      "fr": "J'ai besoin d'une veste.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Зимой мне нужна куртка.",
+          "fr": "En hiver, j'ai besoin d'une veste."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.vetements.mozhno-primerit",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "Можно примерить?",
+      "fr": "Puis-je essayer ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Здравствуйте! Можно примерить?",
+          "fr": "Bonjour ! Puis-je essayer ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.vetements.kakoy-razmer",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "Какой у вас размер?",
+      "fr": "Quelle est votre taille ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Здравствуйте! Какой у вас размер?",
+          "fr": "Bonjour ! Quelle est votre taille ?"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.kakoy-tsvet",
+      "level": "A1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "fr": "Les couleurs et l'accord : красный, красная",
+      "title": {
+        "fr": "Les couleurs et l'accord : красный, красная"
+      },
+      "teaser": "красный шарф · красная куртка",
+      "body": {
+        "fr": "- En russe, **l'adjectif s'accorde en genre et en nombre** avec le nom, comme en français.\n- Masculin : *красный шарф* · Féminin : *красная куртка* · Neutre : *красное платье* · Pluriel : *красные перчатки*.\n- Les terminaisons : **-ый / -ая / -ое / -ые**. Quelques adjectifs, comme *синий*, ont les terminaisons **-ий / -яя / -ее / -ие** : *синий, синяя, синее, синие*.\n- Avec *это* : *Это красный шарф.* Sans *это*, on peut dire *Шарф красный.* (« L'écharpe est rouge. ») : l'adjectif s'accorde toujours.\n\n| | masculin | féminin | neutre | pluriel |\n|---|---|---|---|---|\n| rouge | *красный* | *красная* | *красное* | *красные* |\n| bleu | *синий* | *синяя* | *синее* | *синие* |"
+      },
+      "idea": {
+        "fr": "En français, *rouge* ne change pas entre masculin et féminin, mais *vert* devient *verte*. En russe, tous les adjectifs changent : la terminaison dit le genre du nom. *Шарф* est masculin, donc *красный*. *Куртка* est féminin, donc *красная*."
+      },
+      "examples": [
+        {
+          "text": "Это красный шарф.",
+          "fr": "C'est une écharpe rouge."
+        },
+        {
+          "text": "Это красная куртка.",
+          "fr": "C'est une veste rouge."
+        },
+        {
+          "text": "Это красное платье.",
+          "fr": "C'est une robe rouge."
+        },
+        {
+          "text": "Это красные перчатки.",
+          "fr": "Ce sont des gants rouges."
+        }
+      ],
+      "pitfall": {
+        "fr": "Le genre du nom commande l'adjectif : *красная шарф* est faux. *Шарф* est masculin : *красный шарф*."
+      },
+      "exercises": [
+        "ex.ru.tsvet-01",
+        "ex.ru.tsvet-02",
+        "ex.ru.tsvet-03",
+        "ex.ru.tsvet-04",
+        "ex.ru.tsvet-05",
+        "ex.ru.tsvet-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.tsvet-01",
+      "level": "A1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon adjectif."
+      },
+      "prompt": "Это {{красный}} шарф.",
+      "fr": "C'est une écharpe rouge.",
+      "accept": {
+        "1": [
+          "красный"
+        ]
+      },
+      "explain": {
+        "fr": "*Шарф* est masculin : *красный*."
+      },
+      "see": [
+        "gram.ru.kakoy-tsvet"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.tsvet-02",
+      "level": "A1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon adjectif."
+      },
+      "prompt": "Это {{красная}} куртка.",
+      "fr": "C'est une veste rouge.",
+      "accept": {
+        "1": [
+          "красная"
+        ]
+      },
+      "explain": {
+        "fr": "*Куртка* est féminin : *красная*."
+      },
+      "see": [
+        "gram.ru.kakoy-tsvet"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.tsvet-03",
+      "level": "A1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon adjectif."
+      },
+      "prompt": "Это {{красное}} платье.",
+      "fr": "C'est une robe rouge.",
+      "accept": {
+        "1": [
+          "красное"
+        ]
+      },
+      "explain": {
+        "fr": "*Платье* est neutre : *красное*."
+      },
+      "see": [
+        "gram.ru.kakoy-tsvet"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.tsvet-04",
+      "level": "A1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon adjectif."
+      },
+      "prompt": "Это {{красные}} перчатки.",
+      "fr": "Ce sont des gants rouges.",
+      "accept": {
+        "1": [
+          "красные"
+        ]
+      },
+      "explain": {
+        "fr": "*Перчатки* est un pluriel : *красные*."
+      },
+      "see": [
+        "gram.ru.kakoy-tsvet"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.tsvet-05",
+      "level": "A1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon adjectif."
+      },
+      "prompt": "Это {{синяя}} юбка.",
+      "fr": "C'est une jupe bleue.",
+      "accept": {
+        "1": [
+          "синяя"
+        ]
+      },
+      "explain": {
+        "fr": "*Юбка* est féminin : *синяя*."
+      },
+      "see": [
+        "gram.ru.kakoy-tsvet"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.tsvet-06",
+      "level": "A1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon adjectif."
+      },
+      "prompt": "Это {{чёрный}} свитер.",
+      "fr": "C'est un pull noir.",
+      "accept": {
+        "1": [
+          "чёрный"
+        ]
+      },
+      "explain": {
+        "fr": "*Свитер* est masculin : *чёрный*."
+      },
+      "see": [
+        "gram.ru.kakoy-tsvet"
+      ]
+    }
+  ]
+}
