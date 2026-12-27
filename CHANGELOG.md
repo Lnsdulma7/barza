@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.283.2 — 2026-12-27 — Italien : packs Météo, Vêtements et Transports A1
+
+- Trois packs A1 en italien : Météo et saisons (29 entrées, leçon « parler du temps »), Vêtements et couleurs (34, accord des couleurs) et Transports (31, « in treno / a piedi ») ; relus par un agent indépendant. Avec eux, l'A1 italien est complet (11 packs). L'italien reste caché.
+
 ## 0.283.1 — 2026-12-27 — Italien : packs Maison, Lieux, Verbes et Corps A1
 
 - Quatre packs A1 en italien : Maison (37 entrées, leçon « c'è / ci sono »), Lieux de la ville (38, « andare »), Verbes courants (31, verbes en -are) et Corps et santé (34, « j'ai mal ») ; relus par un agent indépendant. L'italien reste caché.

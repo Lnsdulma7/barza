@@ -1,0 +1,845 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "it",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "it.core.a1.meteo",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Météo et saisons"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:meteo",
+      "gram:fare-meteo"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 29 mots et expressions de la météo et des saisons (italien standard), 1 leçon (parler du temps) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : 1 erreur corrigée (décompte), 8 améliorations (exemples de pioggia, primavera, gradi ; accord de nuvoloso ; idée de la leçon)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.it.meteo.tempo",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "tempo",
+      "fr": "temps (météo)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Che tempo fa oggi?",
+          "fr": "Quel temps fait-il aujourd’hui ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.meteo.sole",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "sole",
+      "fr": "soleil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "C'è il sole oggi.",
+          "fr": "Il y a du soleil aujourd’hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.meteo.pioggia",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "pioggia",
+      "fr": "pluie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Prendo un ombrello per la pioggia.",
+          "fr": "Je prends un parapluie à cause de la pluie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.meteo.neve",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "neve",
+      "fr": "neige",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "In montagna c'è molta neve.",
+          "fr": "En montagne, il y a beaucoup de neige."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.meteo.vento",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "vento",
+      "fr": "vent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Oggi c'è molto vento.",
+          "fr": "Aujourd’hui, il y a beaucoup de vent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.meteo.nuvola",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "nuvola",
+      "fr": "nuage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Non c'è neanche una nuvola.",
+          "fr": "Il n’y a pas un seul nuage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.meteo.temporale",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "temporale",
+      "fr": "orage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Stasera c'è un temporale.",
+          "fr": "Ce soir, il y a un orage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.meteo.nebbia",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "nebbia",
+      "fr": "brouillard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "C'è molta nebbia stamattina.",
+          "fr": "Il y a beaucoup de brouillard ce matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.meteo.temperatura",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "temperatura",
+      "fr": "température",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La temperatura è bassa.",
+          "fr": "La température est basse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.meteo.gradi",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "gradi",
+      "fr": "degrés",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Fuori ci sono 20 gradi.",
+          "fr": "Il fait 20 degrés dehors."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.meteo.primavera",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "primavera",
+      "fr": "printemps",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "In primavera piove spesso.",
+          "fr": "Au printemps, il pleut souvent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.meteo.estate",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "estate",
+      "fr": "été",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "In estate vado al mare.",
+          "fr": "En été, je vais à la mer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.meteo.autunno",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "autunno",
+      "fr": "automne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "In autunno piove spesso.",
+          "fr": "En automne, il pleut souvent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.meteo.inverno",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "inverno",
+      "fr": "hiver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "In inverno nevica.",
+          "fr": "En hiver, il neige."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.meteo.stagione",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "stagione",
+      "fr": "saison",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Quale stagione preferisci?",
+          "fr": "Quelle saison préfères-tu ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.meteo.mese",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "mese",
+      "fr": "mois",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il mese di agosto è caldo.",
+          "fr": "Le mois d’août est chaud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.meteo.ombrello",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "ombrello",
+      "fr": "parapluie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Prendo un ombrello, piove.",
+          "fr": "Je prends un parapluie, il pleut."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.meteo.piovere",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "piovere",
+      "fr": "pleuvoir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Oggi piove molto.",
+          "fr": "Aujourd’hui, il pleut beaucoup."
+        }
+      ],
+      "forms": {
+        "present": "piove"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.meteo.nevicare",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "nevicare",
+      "fr": "neiger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "A gennaio nevica.",
+          "fr": "En janvier, il neige."
+        }
+      ],
+      "forms": {
+        "present": "nevica"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.meteo.bello",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "bello",
+      "fr": "beau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Oggi è una bella giornata.",
+          "fr": "Aujourd’hui, c’est une belle journée."
+        }
+      ],
+      "forms": {
+        "f": "bella"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.meteo.brutto",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "brutto",
+      "fr": "laid ; mauvais (temps)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Il tempo è brutto.",
+          "fr": "Le temps est mauvais."
+        }
+      ],
+      "forms": {
+        "f": "brutta"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.meteo.nuvoloso",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "nuvoloso",
+      "fr": "nuageux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Il cielo è nuvoloso.",
+          "fr": "Le ciel est nuageux."
+        }
+      ],
+      "forms": {
+        "f": "nuvolosa"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.meteo.che-tempo-fa",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "Che tempo fa?",
+      "fr": "Quel temps fait-il ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Che tempo fa a Napoli? — Fa bel tempo.",
+          "fr": "Quel temps fait-il à Naples ? — Il fait beau."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.meteo.fa-caldo",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "Fa caldo.",
+      "fr": "Il fait chaud.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Oggi fa molto caldo.",
+          "fr": "Aujourd’hui, il fait très chaud."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.meteo.fa-freddo",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "Fa freddo.",
+      "fr": "Il fait froid.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Stamattina fa freddo.",
+          "fr": "Ce matin, il fait froid."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.meteo.piove",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "Piove.",
+      "fr": "Il pleut.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Piove da stamattina.",
+          "fr": "Il pleut depuis ce matin."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.meteo.c-e-il-sole",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "C'è il sole.",
+      "fr": "Il y a du soleil.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Andiamo fuori: c'è il sole.",
+          "fr": "Sortons : il y a du soleil."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.meteo.ho-caldo",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "Ho caldo.",
+      "fr": "J’ai chaud.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Apri la finestra, ho caldo.",
+          "fr": "Ouvre la fenêtre, j’ai chaud."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.meteo.ho-freddo",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "Ho freddo.",
+      "fr": "J’ai froid.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Chiudi la porta, ho freddo.",
+          "fr": "Ferme la porte, j’ai froid."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.it.tempo-fa",
+      "level": "A1",
+      "tags": [
+        "gram:fare-meteo"
+      ],
+      "fr": "Parler du temps : « fa caldo », « piove », « c’è il sole »",
+      "title": {
+        "fr": "Parler du temps : « fa caldo », « piove », « c’è il sole »"
+      },
+      "teaser": "fa caldo · piove · c'è il sole",
+      "body": {
+        "fr": "- Avec **fare** (3e personne) : **fa caldo**, **fa freddo**, **fa bel tempo**, **fa brutto tempo**.\n- Avec **c’è** : **c’è il sole**, **c’è vento**, **c’è nebbia**.\n- Avec un verbe sans sujet : **piove**, **nevica**.\n- Pour demander : **che tempo fa?**\n- Pour soi, on dit **ho caldo** / **ho freddo** (comme en français : *j’ai chaud*)."
+      },
+      "idea": {
+        "fr": "Comme en français, on parle du temps avec le verbe *faire* ou *il y a* : **fa caldo** (*il fait chaud*), **c’è il sole** (*il y a du soleil*) et **piove** (*il pleut*). La différence : en italien, il n’y a jamais de sujet (pas de « il »). On dit **fa bel tempo** (*bel* est la forme courte de *bello* devant un nom masculin). Attention : *il fait chaud* (météo) = **fa caldo**, mais *j’ai chaud* = **ho caldo**."
+      },
+      "examples": [
+        {
+          "text": "Fa caldo.",
+          "fr": "Il fait chaud."
+        },
+        {
+          "text": "Piove.",
+          "fr": "Il pleut."
+        },
+        {
+          "text": "C'è vento.",
+          "fr": "Il y a du vent."
+        },
+        {
+          "text": "Ho freddo.",
+          "fr": "J’ai froid."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *è caldo* pour la météo : on dit **fa caldo**. Et ne confonds pas **fa caldo** (il fait chaud dehors) et **ho caldo** (je ressens la chaleur)."
+      },
+      "exercises": [
+        "ex.it.tempo-01",
+        "ex.it.tempo-02",
+        "ex.it.tempo-03",
+        "ex.it.tempo-04",
+        "ex.it.tempo-05",
+        "ex.it.tempo-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.tempo-01",
+      "level": "A1",
+      "tags": [
+        "gram:fare-meteo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète pour parler du temps."
+      },
+      "prompt": "Oggi {{fa}} caldo.",
+      "fr": "Aujourd’hui, il fait chaud.",
+      "accept": {
+        "1": [
+          "fa"
+        ]
+      },
+      "explain": {
+        "fr": "La météo se dit avec *fare* : *fa caldo*."
+      },
+      "see": [
+        "gram.it.tempo-fa"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.tempo-02",
+      "level": "A1",
+      "tags": [
+        "gram:fare-meteo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète pour parler du temps."
+      },
+      "prompt": "{{Piove}} da ieri.",
+      "fr": "Il pleut depuis hier.",
+      "accept": {
+        "1": [
+          "Piove",
+          "piove"
+        ]
+      },
+      "explain": {
+        "fr": "« Il pleut » = *piove*, sans sujet."
+      },
+      "see": [
+        "gram.it.tempo-fa"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.tempo-03",
+      "level": "A1",
+      "tags": [
+        "gram:fare-meteo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète pour parler du temps."
+      },
+      "prompt": "{{C'è}} il sole.",
+      "fr": "Il y a du soleil.",
+      "accept": {
+        "1": [
+          "C'è",
+          "c'è"
+        ]
+      },
+      "explain": {
+        "fr": "« Il y a du soleil » = *c’è il sole*."
+      },
+      "see": [
+        "gram.it.tempo-fa"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.tempo-04",
+      "level": "A1",
+      "tags": [
+        "gram:fare-meteo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète pour parler du temps."
+      },
+      "prompt": "Io {{ho}} freddo.",
+      "fr": "J’ai froid.",
+      "accept": {
+        "1": [
+          "ho"
+        ]
+      },
+      "explain": {
+        "fr": "Pour soi-même, on dit *ho freddo* avec *avere*."
+      },
+      "see": [
+        "gram.it.tempo-fa"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.tempo-05",
+      "level": "A1",
+      "tags": [
+        "gram:fare-meteo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète pour parler du temps."
+      },
+      "prompt": "In inverno {{nevica}}.",
+      "fr": "En hiver, il neige.",
+      "accept": {
+        "1": [
+          "nevica"
+        ]
+      },
+      "explain": {
+        "fr": "« Il neige » = *nevica*, sans sujet."
+      },
+      "see": [
+        "gram.it.tempo-fa"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.tempo-06",
+      "level": "A1",
+      "tags": [
+        "gram:fare-meteo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète pour parler du temps."
+      },
+      "prompt": "Che tempo {{fa}}?",
+      "fr": "Quel temps fait-il ?",
+      "accept": {
+        "1": [
+          "fa"
+        ]
+      },
+      "explain": {
+        "fr": "On demande le temps avec *che tempo fa?*"
+      },
+      "see": [
+        "gram.it.tempo-fa"
+      ]
+    }
+  ]
+}
