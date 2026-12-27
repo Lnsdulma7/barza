@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.286.1 — 2026-12-27 — Allemand C1 : premiers mots
+
+- Allemand C1 lot 1 : 2 packs (vocabulaire abstrait, expressions), 35 entrées, relus par un agent indépendant.
+
 ## 0.286.0 — 2026-12-27 — Conversation orale avec Lilia (Android) et champ de saisie amélioré
 
 - Conversation libre (IA toujours simulée) : en oral, Lilia parle, un gros micro dicte la réponse, la correction peut être écoutée ; « Je ne peux pas parler » revient au clavier, le mode silencieux garde le clavier.
