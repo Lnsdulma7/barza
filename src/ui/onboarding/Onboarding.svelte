@@ -167,7 +167,7 @@
 {#if !pret || intro}
   <div class="ob"></div>
 {:else if etape === 'test'}
-  <PlacementTest onDone={testFini} {reprise} lang={chosenTarget} startLevel={ressenti ? startLevelFromRessenti(ressenti, chosenTarget) : chosenTarget === 'en' || chosenTarget === 'es' || chosenTarget === 'de' ? 'A1' : 'B1'} raisons={raisonsDuTest(raisons)} />
+  <PlacementTest onDone={testFini} {reprise} lang={chosenTarget} startLevel={ressenti ? startLevelFromRessenti(ressenti, chosenTarget) : chosenTarget === 'en' || chosenTarget === 'es' || chosenTarget === 'de' || chosenTarget === 'it' ? 'A1' : 'B1'} raisons={raisonsDuTest(raisons)} />
 {:else if etape === 'bravo'}
   <Bravo onfin={montrerResultat} />
 {:else if etape === 'resultat' && result}
