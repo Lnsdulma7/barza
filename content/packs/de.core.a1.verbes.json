@@ -1,0 +1,968 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.a1.verbes",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Verbes courants"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:verbes",
+      "gram:present"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 30 verbes courants (présent, formes irrégulières), 1 leçon (présent régulier) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : 5 améliorations appliquées (-st devient -t après s/ß/z, piège de la leçon, forme de antworten) ; aller-retour de traduction à l'aveugle fait."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.machen",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "machen",
+      "fr": "faire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "mache",
+        "pres3sg": "macht",
+        "pres2sg": "machst"
+      },
+      "examples": [
+        {
+          "text": "Was machst du heute?",
+          "fr": "Que fais-tu aujourd’hui ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.gehen",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "gehen",
+      "fr": "aller (à pied), marcher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "gehe",
+        "pres3sg": "geht"
+      },
+      "examples": [
+        {
+          "text": "Wir gehen nach Hause.",
+          "fr": "Nous rentrons à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.kommen",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "kommen",
+      "fr": "venir, arriver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "komme",
+        "pres3sg": "kommt"
+      },
+      "examples": [
+        {
+          "text": "Er kommt aus Spanien.",
+          "fr": "Il vient d’Espagne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.sagen",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "sagen",
+      "fr": "dire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "sage",
+        "pres3sg": "sagt",
+        "pres2sg": "sagst"
+      },
+      "examples": [
+        {
+          "text": "Was sagst du?",
+          "fr": "Que dis-tu ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.lernen",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "lernen",
+      "fr": "apprendre, étudier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "lerne",
+        "pres3sg": "lernt"
+      },
+      "examples": [
+        {
+          "text": "Ich lerne Deutsch.",
+          "fr": "J’apprends l’allemand."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.arbeiten",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "arbeiten",
+      "fr": "travailler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "arbeite",
+        "pres3sg": "arbeitet",
+        "pres2sg": "arbeitest"
+      },
+      "examples": [
+        {
+          "text": "Sie arbeitet in einem Büro.",
+          "fr": "Elle travaille dans un bureau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.spielen",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "spielen",
+      "fr": "jouer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "spiele",
+        "pres3sg": "spielt"
+      },
+      "examples": [
+        {
+          "text": "Die Kinder spielen im Garten.",
+          "fr": "Les enfants jouent dans le jardin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.kaufen",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "kaufen",
+      "fr": "acheter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "kaufe",
+        "pres3sg": "kauft"
+      },
+      "examples": [
+        {
+          "text": "Ich kaufe Brot.",
+          "fr": "J’achète du pain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.kochen",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "kochen",
+      "fr": "cuisiner, faire cuire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "koche",
+        "pres3sg": "kocht"
+      },
+      "examples": [
+        {
+          "text": "Mein Vater kocht gern.",
+          "fr": "Mon père aime cuisiner."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.lesen",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "lesen",
+      "fr": "lire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "lese",
+        "pres3sg": "liest",
+        "pres2sg": "liest"
+      },
+      "examples": [
+        {
+          "text": "Sie liest ein Buch.",
+          "fr": "Elle lit un livre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.sehen",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "sehen",
+      "fr": "voir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "sehe",
+        "pres3sg": "sieht",
+        "pres2sg": "siehst"
+      },
+      "examples": [
+        {
+          "text": "Ich sehe einen Vogel.",
+          "fr": "Je vois un oiseau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.hoeren",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "hören",
+      "fr": "entendre, écouter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "höre",
+        "pres3sg": "hört"
+      },
+      "examples": [
+        {
+          "text": "Wir hören Musik.",
+          "fr": "Nous écoutons de la musique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.sprechen",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "sprechen",
+      "fr": "parler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "spreche",
+        "pres3sg": "spricht",
+        "pres2sg": "sprichst"
+      },
+      "examples": [
+        {
+          "text": "Er spricht gut Deutsch.",
+          "fr": "Il parle bien allemand."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.fahren",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "fahren",
+      "fr": "aller (en véhicule), conduire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "fahre",
+        "pres3sg": "fährt",
+        "pres2sg": "fährst"
+      },
+      "examples": [
+        {
+          "text": "Wir fahren nach München.",
+          "fr": "Nous allons à Munich."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.nehmen",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "nehmen",
+      "fr": "prendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "nehme",
+        "pres3sg": "nimmt",
+        "pres2sg": "nimmst"
+      },
+      "examples": [
+        {
+          "text": "Ich nehme einen Kaffee.",
+          "fr": "Je prends un café."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.geben",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "geben",
+      "fr": "donner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "gebe",
+        "pres3sg": "gibt",
+        "pres2sg": "gibst"
+      },
+      "examples": [
+        {
+          "text": "Er gibt mir das Buch.",
+          "fr": "Il me donne le livre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.wissen",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "wissen",
+      "fr": "savoir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "weiß",
+        "pres3sg": "weiß",
+        "pres2sg": "weißt"
+      },
+      "examples": [
+        {
+          "text": "Ich weiß es nicht.",
+          "fr": "Je ne le sais pas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.brauchen",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "brauchen",
+      "fr": "avoir besoin de",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "brauche",
+        "pres3sg": "braucht"
+      },
+      "examples": [
+        {
+          "text": "Ich brauche Hilfe.",
+          "fr": "J’ai besoin d’aide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.suchen",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "suchen",
+      "fr": "chercher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "suche",
+        "pres3sg": "sucht"
+      },
+      "examples": [
+        {
+          "text": "Ich suche meinen Schlüssel.",
+          "fr": "Je cherche ma clé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.finden",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "finden",
+      "fr": "trouver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "finde",
+        "pres3sg": "findet",
+        "pres2sg": "findest"
+      },
+      "examples": [
+        {
+          "text": "Ich finde das Buch nicht.",
+          "fr": "Je ne trouve pas le livre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.fragen",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "fragen",
+      "fr": "demander (une question)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "frage",
+        "pres3sg": "fragt"
+      },
+      "examples": [
+        {
+          "text": "Darf ich etwas fragen?",
+          "fr": "Puis-je poser une question ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.antworten",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "antworten",
+      "fr": "répondre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "antworte",
+        "pres3sg": "antwortet",
+        "pres2sg": "antwortest"
+      },
+      "examples": [
+        {
+          "text": "Sie antwortet sofort.",
+          "fr": "Elle répond tout de suite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.verstehen",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "verstehen",
+      "fr": "comprendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "verstehe",
+        "pres3sg": "versteht"
+      },
+      "examples": [
+        {
+          "text": "Ich verstehe dich gut.",
+          "fr": "Je te comprends bien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.helfen",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "helfen",
+      "fr": "aider",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "helfe",
+        "pres3sg": "hilft",
+        "pres2sg": "hilfst"
+      },
+      "examples": [
+        {
+          "text": "Kannst du mir helfen?",
+          "fr": "Peux-tu m’aider ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.warten",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "warten",
+      "fr": "attendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "warte",
+        "pres3sg": "wartet",
+        "pres2sg": "wartest"
+      },
+      "examples": [
+        {
+          "text": "Wir warten auf den Bus.",
+          "fr": "Nous attendons le bus."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.tanzen",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "tanzen",
+      "fr": "danser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "tanze",
+        "pres3sg": "tanzt",
+        "pres2sg": "tanzt"
+      },
+      "examples": [
+        {
+          "text": "Sie tanzen auf dem Fest.",
+          "fr": "Ils dansent à la fête."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.heissen",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "heißen",
+      "fr": "s’appeler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "heiße",
+        "pres3sg": "heißt",
+        "pres2sg": "heißt"
+      },
+      "examples": [
+        {
+          "text": "Wie heißt du?",
+          "fr": "Comment t’appelles-tu ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.lieben",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "lieben",
+      "fr": "aimer (d’amour)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "liebe",
+        "pres3sg": "liebt"
+      },
+      "examples": [
+        {
+          "text": "Ich liebe meine Familie.",
+          "fr": "J’aime ma famille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.moegen",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "mögen",
+      "fr": "aimer bien",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "mag",
+        "pres3sg": "mag",
+        "pres2sg": "magst"
+      },
+      "examples": [
+        {
+          "text": "Ich mag Schokolade.",
+          "fr": "J’aime bien le chocolat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.verbes.singen",
+      "level": "A1",
+      "tags": [
+        "theme:verbes"
+      ],
+      "text": "singen",
+      "fr": "chanter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "singe",
+        "pres3sg": "singt"
+      },
+      "examples": [
+        {
+          "text": "Sie singt sehr schön.",
+          "fr": "Elle chante très bien."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.de.praesens-regulaer",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "fr": "Le présent des verbes réguliers",
+      "title": {
+        "fr": "Le présent des verbes réguliers"
+      },
+      "teaser": "ich lerne · du lernst · er lernt",
+      "body": {
+        "fr": "- On enlève **-en** de l’infinitif (*lernen* → *lern-*) et on ajoute la terminaison : **ich -e** · **du -st** · **er / sie / es -t**\n- **wir -en** · **ihr -t** · **sie / Sie -en**\n- Après *-t* ou *-d* du radical (*arbeiten*, *finden*), on ajoute un **-e-** : *du arbeitest*, *er arbeitet*.\n- Après *-s*, *-ß* ou *-z* du radical, le *-st* de « du » devient *-t* : *du tanzt*, *du heißt*.\n\n| | *lernen* | *arbeiten* |\n|---|---|---|\n| *ich* | *lerne* | *arbeite* |\n| *du* | *lernst* | *arbeitest* |\n| *er / sie / es* | *lernt* | *arbeitet* |\n| *wir* | *lernen* | *arbeiten* |\n| *ihr* | *lernt* | *arbeitet* |\n| *sie / Sie* | *lernen* | *arbeiten* |"
+      },
+      "idea": {
+        "fr": "En français, les terminaisons changent aussi : *je parle, tu parles*. En allemand, c’est le même principe, mais plus simple : une seule série de terminaisons pour presque tous les verbes. Il suffit de retirer *-en* et d’ajouter *-e, -st, -t, -en, -t, -en*."
+      },
+      "examples": [
+        {
+          "text": "Ich lerne Deutsch.",
+          "fr": "J’apprends l’allemand."
+        },
+        {
+          "text": "Du kaufst Brot.",
+          "fr": "Tu achètes du pain."
+        },
+        {
+          "text": "Er arbeitet heute.",
+          "fr": "Il travaille aujourd’hui."
+        },
+        {
+          "text": "Wir wohnen in Wien.",
+          "fr": "Nous habitons à Vienne."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne garde pas la terminaison française : **er lernt**, pas *er lernet*. Et certains verbes très courants (*lesen* → *er liest*, *fahren* → *er fährt*) changent de voyelle : on les apprend un par un."
+      },
+      "exercises": [
+        "ex.de.praes-01",
+        "ex.de.praes-02",
+        "ex.de.praes-03",
+        "ex.de.praes-04",
+        "ex.de.praes-05",
+        "ex.de.praes-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.praes-01",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Ich {{lerne}} Deutsch. (lernen)",
+      "fr": "J’apprends l’allemand.",
+      "accept": {
+        "1": [
+          "lerne"
+        ]
+      },
+      "explain": {
+        "fr": "Radical *lern-* + *-e* pour « ich »."
+      },
+      "see": [
+        "gram.de.praesens-regulaer"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.praes-02",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Du {{kaufst}} Brot. (kaufen)",
+      "fr": "Tu achètes du pain.",
+      "accept": {
+        "1": [
+          "kaufst"
+        ]
+      },
+      "explain": {
+        "fr": "Radical *kauf-* + *-st* pour « du »."
+      },
+      "see": [
+        "gram.de.praesens-regulaer"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.praes-03",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Er {{kocht}} heute. (kochen)",
+      "fr": "Il cuisine aujourd’hui.",
+      "accept": {
+        "1": [
+          "kocht"
+        ]
+      },
+      "explain": {
+        "fr": "Radical *koch-* + *-t* pour « er »."
+      },
+      "see": [
+        "gram.de.praesens-regulaer"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.praes-04",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Wir {{spielen}} im Garten. (spielen)",
+      "fr": "Nous jouons dans le jardin.",
+      "accept": {
+        "1": [
+          "spielen"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « wir », la forme est celle de l’infinitif."
+      },
+      "see": [
+        "gram.de.praesens-regulaer"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.praes-05",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Ihr {{wohnt}} in Berlin. (wohnen)",
+      "fr": "Vous habitez à Berlin (plusieurs amis).",
+      "accept": {
+        "1": [
+          "wohnt"
+        ]
+      },
+      "explain": {
+        "fr": "Radical *wohn-* + *-t* pour « ihr »."
+      },
+      "see": [
+        "gram.de.praesens-regulaer"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.praes-06",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Sie {{arbeitet}} im Büro. (arbeiten)",
+      "fr": "Elle travaille au bureau.",
+      "accept": {
+        "1": [
+          "arbeitet"
+        ]
+      },
+      "explain": {
+        "fr": "Après *-t* du radical, on ajoute *-e-* : *arbeitet*."
+      },
+      "see": [
+        "gram.de.praesens-regulaer"
+      ]
+    }
+  ]
+}
