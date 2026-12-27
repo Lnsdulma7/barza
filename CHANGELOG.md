@@ -20,6 +20,10 @@
 ## 0.288.2 — 2026-12-27 — Italien C2 : 9 packs (C2 à 620 mots)
 
 - Italien C2 : lexique littéraire, latinismes, philosophie, adjectifs et verbes rares, noms soutenus, sciences, locutions, histoire et opéra (620 mots, relecture indépendante)
+- Pages de compte : entrée (Barza assis salue), connexion par code reçu par e-mail ou Google (Apple sur iPhone), création, « Te revoilà », Mon compte, déconnexion et suppression. En aperçu : simulées sur le téléphone, rien n'est envoyé (`COMPTE_OUVERT`).
+- Premier lancement inchangé : la scène d'intro d'abord, avec un lien discret « J'ai déjà un compte » à la fin.
+- Se déconnecter ou supprimer le compte ne touche jamais à la progression.
+- Le prénom « Léo » n'est plus écrit pour tout le monde : c'est celui du compte, ou rien.
 
 ## 0.288.1 — 2026-12-27 — Allemand B1 : lot 6
 
