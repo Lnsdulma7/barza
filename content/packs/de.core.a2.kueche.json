@@ -1,0 +1,569 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.a2.kueche",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Cuisine et repas"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:cuisine"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 23 mot. Relecture indépendante (agent relecteur, non natif) : un agent relecteur a corrigé gast (lemme), Torte, Umzug, Weg, Hase, rühren et des traductions d’exemples ; aller-retour non fait (relecteur seul). Doute : formules de vœux (Frohes neues Jahr, Guten Rutsch)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.kueche.zutat",
+      "level": "A2",
+      "tags": [
+        "theme:kueche"
+      ],
+      "text": "die Zutat",
+      "fr": "ingrédient",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Zutaten"
+      },
+      "examples": [
+        {
+          "text": "Wir brauchen noch eine Zutat.",
+          "fr": "Il nous faut encore un ingrédient."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kueche.topf",
+      "level": "A2",
+      "tags": [
+        "theme:kueche"
+      ],
+      "text": "der Topf",
+      "fr": "casserole, marmite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Töpfe"
+      },
+      "examples": [
+        {
+          "text": "Die Suppe kocht im Topf.",
+          "fr": "La soupe cuit dans la casserole."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kueche.pfanne",
+      "level": "A2",
+      "tags": [
+        "theme:kueche"
+      ],
+      "text": "die Pfanne",
+      "fr": "poêle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Pfannen"
+      },
+      "examples": [
+        {
+          "text": "Ich brate das Ei in der Pfanne.",
+          "fr": "Je fais cuire l’œuf à la poêle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kueche.messer",
+      "level": "A2",
+      "tags": [
+        "theme:kueche"
+      ],
+      "text": "das Messer",
+      "fr": "couteau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Messer"
+      },
+      "examples": [
+        {
+          "text": "Das Messer ist sehr scharf.",
+          "fr": "Le couteau est très tranchant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kueche.gabel",
+      "level": "A2",
+      "tags": [
+        "theme:kueche"
+      ],
+      "text": "die Gabel",
+      "fr": "fourchette",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Gabeln"
+      },
+      "examples": [
+        {
+          "text": "Ich esse mit Messer und Gabel.",
+          "fr": "Je mange avec un couteau et une fourchette."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kueche.loeffel",
+      "level": "A2",
+      "tags": [
+        "theme:kueche"
+      ],
+      "text": "der Löffel",
+      "fr": "cuillère",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Löffel"
+      },
+      "examples": [
+        {
+          "text": "Nimm einen Löffel für die Suppe.",
+          "fr": "Prends une cuillère pour la soupe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kueche.teller",
+      "level": "A2",
+      "tags": [
+        "theme:kueche"
+      ],
+      "text": "der Teller",
+      "fr": "assiette",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Teller"
+      },
+      "examples": [
+        {
+          "text": "Der Teller ist noch leer.",
+          "fr": "L’assiette est encore vide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kueche.glas",
+      "level": "A2",
+      "tags": [
+        "theme:kueche"
+      ],
+      "text": "das Glas",
+      "fr": "verre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Gläser"
+      },
+      "examples": [
+        {
+          "text": "Ich trinke ein Glas Wasser.",
+          "fr": "Je bois un verre d’eau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kueche.tasse",
+      "level": "A2",
+      "tags": [
+        "theme:kueche"
+      ],
+      "text": "die Tasse",
+      "fr": "tasse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Tassen"
+      },
+      "examples": [
+        {
+          "text": "Möchtest du eine Tasse Tee?",
+          "fr": "Veux-tu une tasse de thé ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kueche.ofen",
+      "level": "A2",
+      "tags": [
+        "theme:kueche"
+      ],
+      "text": "der Ofen",
+      "fr": "four",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Öfen"
+      },
+      "examples": [
+        {
+          "text": "Der Kuchen ist im Ofen.",
+          "fr": "Le gâteau est au four."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kueche.zwiebel",
+      "level": "A2",
+      "tags": [
+        "theme:kueche"
+      ],
+      "text": "die Zwiebel",
+      "fr": "oignon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Zwiebeln"
+      },
+      "examples": [
+        {
+          "text": "Ich schneide die Zwiebel klein.",
+          "fr": "Je coupe l’oignon en petits morceaux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kueche.tomate",
+      "level": "A2",
+      "tags": [
+        "theme:kueche"
+      ],
+      "text": "die Tomate",
+      "fr": "tomate",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Tomaten"
+      },
+      "examples": [
+        {
+          "text": "Die Tomaten sind schön rot.",
+          "fr": "Les tomates sont bien rouges."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kueche.reis",
+      "level": "A2",
+      "tags": [
+        "theme:kueche"
+      ],
+      "text": "der Reis",
+      "fr": "riz",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Zum Fisch esse ich Reis.",
+          "fr": "Avec le poisson, je mange du riz."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kueche.nudeln",
+      "level": "A2",
+      "tags": [
+        "theme:kueche"
+      ],
+      "text": "die Nudeln",
+      "fr": "pâtes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "die Nudeln"
+      },
+      "examples": [
+        {
+          "text": "Heute gibt es Nudeln mit Tomatensoße.",
+          "fr": "Aujourd’hui, il y a des pâtes à la sauce tomate."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kueche.oel",
+      "level": "A2",
+      "tags": [
+        "theme:kueche"
+      ],
+      "text": "das Öl",
+      "fr": "huile",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Öle"
+      },
+      "examples": [
+        {
+          "text": "Gib etwas Öl in die Pfanne.",
+          "fr": "Mets un peu d’huile dans la poêle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kueche.schneiden",
+      "level": "A2",
+      "tags": [
+        "theme:kueche"
+      ],
+      "text": "schneiden",
+      "fr": "couper",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "schneide",
+        "pres3sg": "schneidet",
+        "pres2sg": "schneidest",
+        "partizip": "geschnitten"
+      },
+      "examples": [
+        {
+          "text": "Ich schneide das Brot.",
+          "fr": "Je coupe le pain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kueche.braten",
+      "level": "A2",
+      "tags": [
+        "theme:kueche"
+      ],
+      "text": "braten",
+      "fr": "faire cuire à la poêle, rôtir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "brate",
+        "pres3sg": "brät",
+        "pres2sg": "brätst",
+        "partizip": "gebraten"
+      },
+      "examples": [
+        {
+          "text": "Er brät das Fleisch in der Pfanne.",
+          "fr": "Il fait cuire la viande à la poêle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kueche.ruehren",
+      "level": "A2",
+      "tags": [
+        "theme:kueche"
+      ],
+      "text": "rühren",
+      "fr": "remuer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "rühre",
+        "pres3sg": "rührt",
+        "pres2sg": "rührst",
+        "partizip": "gerührt"
+      },
+      "examples": [
+        {
+          "text": "Ich rühre die Suppe.",
+          "fr": "Je remue la soupe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kueche.wuerzen",
+      "level": "A2",
+      "tags": [
+        "theme:kueche"
+      ],
+      "text": "würzen",
+      "fr": "assaisonner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "würze",
+        "pres3sg": "würzt",
+        "pres2sg": "würzt",
+        "partizip": "gewürzt"
+      },
+      "examples": [
+        {
+          "text": "Sie würzt den Salat mit Salz.",
+          "fr": "Elle assaisonne la salade avec du sel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kueche.scharf",
+      "level": "A2",
+      "tags": [
+        "theme:kueche"
+      ],
+      "text": "scharf",
+      "fr": "épicé ; tranchant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das Essen ist mir zu scharf.",
+          "fr": "Ce plat est trop épicé pour moi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kueche.frisch",
+      "level": "A2",
+      "tags": [
+        "theme:kueche"
+      ],
+      "text": "frisch",
+      "fr": "frais",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Der Fisch ist ganz frisch.",
+          "fr": "Le poisson est tout frais."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.kueche.der-tisch-ist-gedeckt",
+      "level": "A2",
+      "tags": [
+        "theme:kueche"
+      ],
+      "text": "Der Tisch ist gedeckt.",
+      "fr": "La table est mise.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Kommt alle her! Der Tisch ist gedeckt.",
+          "fr": "Venez tous ! La table est mise."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.kueche.das-essen-ist-fertig",
+      "level": "A2",
+      "tags": [
+        "theme:kueche"
+      ],
+      "text": "Das Essen ist fertig!",
+      "fr": "Le repas est prêt !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Das Essen ist fertig! Kommt an den Tisch.",
+          "fr": "Le repas est prêt ! Venez à table."
+        }
+      ]
+    }
+  ]
+}

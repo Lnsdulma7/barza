@@ -1,0 +1,522 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.a2.schule",
+    "version": "0.1.0",
+    "title": {
+      "fr": "École et études"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:ecole"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 21 mot. Relecture indépendante (agent relecteur, non natif) : un agent relecteur a corrigé gast (lemme), Torte, Umzug, Weg, Hase, rühren et des traductions d’exemples ; aller-retour non fait (relecteur seul). Doute : formules de vœux (Frohes neues Jahr, Guten Rutsch)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.schule.klasse",
+      "level": "A2",
+      "tags": [
+        "theme:schule"
+      ],
+      "text": "die Klasse",
+      "fr": "classe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Klassen"
+      },
+      "examples": [
+        {
+          "text": "Meine Klasse hat zwanzig Schüler.",
+          "fr": "Ma classe a vingt élèves."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.schule.lehrerin",
+      "level": "A2",
+      "tags": [
+        "theme:schule"
+      ],
+      "text": "die Lehrerin",
+      "fr": "professeure, enseignante",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Lehrerinnen"
+      },
+      "examples": [
+        {
+          "text": "Unsere Lehrerin ist sehr freundlich.",
+          "fr": "Notre professeure est très aimable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.schule.schueler",
+      "level": "A2",
+      "tags": [
+        "theme:schule"
+      ],
+      "text": "der Schüler",
+      "fr": "élève",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Schüler"
+      },
+      "examples": [
+        {
+          "text": "Die Schüler schreiben einen Test.",
+          "fr": "Les élèves écrivent un test."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.schule.student",
+      "level": "A2",
+      "tags": [
+        "theme:schule"
+      ],
+      "text": "der Student",
+      "fr": "étudiant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Studenten"
+      },
+      "examples": [
+        {
+          "text": "Mein Bruder ist Student in Köln.",
+          "fr": "Mon frère est étudiant à Cologne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.schule.pruefung",
+      "level": "A2",
+      "tags": [
+        "theme:schule"
+      ],
+      "text": "die Prüfung",
+      "fr": "examen",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Prüfungen"
+      },
+      "examples": [
+        {
+          "text": "Morgen habe ich eine Prüfung.",
+          "fr": "Demain, j’ai un examen."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.schule.note",
+      "level": "A2",
+      "tags": [
+        "theme:schule"
+      ],
+      "text": "die Note",
+      "fr": "note (scolaire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Noten"
+      },
+      "examples": [
+        {
+          "text": "Ich habe eine gute Note bekommen.",
+          "fr": "J’ai eu une bonne note."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.schule.hausaufgabe",
+      "level": "A2",
+      "tags": [
+        "theme:schule"
+      ],
+      "text": "die Hausaufgabe",
+      "fr": "devoir (à la maison)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Hausaufgaben"
+      },
+      "examples": [
+        {
+          "text": "Die Hausaufgabe ist nicht schwer.",
+          "fr": "Le devoir n’est pas difficile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.schule.fach",
+      "level": "A2",
+      "tags": [
+        "theme:schule"
+      ],
+      "text": "das Fach",
+      "fr": "matière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Fächer"
+      },
+      "examples": [
+        {
+          "text": "Welches Fach hast du heute?",
+          "fr": "Quelle matière as-tu aujourd’hui ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.schule.pause",
+      "level": "A2",
+      "tags": [
+        "theme:schule"
+      ],
+      "text": "die Pause",
+      "fr": "pause, récréation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Pausen"
+      },
+      "examples": [
+        {
+          "text": "In der Pause essen wir ein Brötchen.",
+          "fr": "À la récréation, nous mangeons un petit pain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.schule.unterricht",
+      "level": "A2",
+      "tags": [
+        "theme:schule"
+      ],
+      "text": "der Unterricht",
+      "fr": "cours, enseignement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Der Unterricht beginnt um acht Uhr.",
+          "fr": "Le cours commence à huit heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.schule.heft",
+      "level": "A2",
+      "tags": [
+        "theme:schule"
+      ],
+      "text": "das Heft",
+      "fr": "cahier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Hefte"
+      },
+      "examples": [
+        {
+          "text": "Ich schreibe es in mein Heft.",
+          "fr": "Je l’écris dans mon cahier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.schule.stift",
+      "level": "A2",
+      "tags": [
+        "theme:schule"
+      ],
+      "text": "der Stift",
+      "fr": "stylo, crayon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Stifte"
+      },
+      "examples": [
+        {
+          "text": "Hast du einen Stift für mich?",
+          "fr": "As-tu un stylo pour moi ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.schule.tafel",
+      "level": "A2",
+      "tags": [
+        "theme:schule"
+      ],
+      "text": "die Tafel",
+      "fr": "tableau (noir)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Tafeln"
+      },
+      "examples": [
+        {
+          "text": "Der Lehrer schreibt an die Tafel.",
+          "fr": "Le professeur écrit au tableau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.schule.ueben",
+      "level": "A2",
+      "tags": [
+        "theme:schule"
+      ],
+      "text": "üben",
+      "fr": "s’exercer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "übe",
+        "pres3sg": "übt",
+        "pres2sg": "übst",
+        "partizip": "geübt"
+      },
+      "examples": [
+        {
+          "text": "Ich übe jeden Tag Deutsch.",
+          "fr": "Je m’exerce à l’allemand chaque jour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.schule.wiederholen",
+      "level": "A2",
+      "tags": [
+        "theme:schule"
+      ],
+      "text": "wiederholen",
+      "fr": "répéter, réviser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wiederhole",
+        "pres3sg": "wiederholt",
+        "pres2sg": "wiederholst",
+        "partizip": "wiederholt"
+      },
+      "examples": [
+        {
+          "text": "Wir wiederholen die Wörter.",
+          "fr": "Nous révisons les mots."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.schule.erklaeren",
+      "level": "A2",
+      "tags": [
+        "theme:schule"
+      ],
+      "text": "erklären",
+      "fr": "expliquer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "erkläre",
+        "pres3sg": "erklärt",
+        "pres2sg": "erklärst",
+        "partizip": "erklärt"
+      },
+      "examples": [
+        {
+          "text": "Kannst du mir das erklären?",
+          "fr": "Peux-tu me l’expliquer ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.schule.bestehen",
+      "level": "A2",
+      "tags": [
+        "theme:schule"
+      ],
+      "text": "bestehen",
+      "fr": "réussir (un examen)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "bestehe",
+        "pres3sg": "besteht",
+        "pres2sg": "bestehst",
+        "partizip": "bestanden"
+      },
+      "examples": [
+        {
+          "text": "Ich bestehe die Prüfung bestimmt.",
+          "fr": "Je réussirai sûrement l’examen."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.schule.schwierig",
+      "level": "A2",
+      "tags": [
+        "theme:schule"
+      ],
+      "text": "schwierig",
+      "fr": "difficile",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Aufgabe ist sehr schwierig.",
+          "fr": "L’exercice est très difficile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.schule.einfach",
+      "level": "A2",
+      "tags": [
+        "theme:schule"
+      ],
+      "text": "einfach",
+      "fr": "simple, facile",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Frage ist ganz einfach.",
+          "fr": "La question est toute simple."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.schule.ich-habe-eine-frage",
+      "level": "A2",
+      "tags": [
+        "theme:schule"
+      ],
+      "text": "Ich habe eine Frage.",
+      "fr": "J’ai une question.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Entschuldigung, ich habe eine Frage.",
+          "fr": "Excusez-moi, j’ai une question."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.schule.wie-war-die-pruefung",
+      "level": "A2",
+      "tags": [
+        "theme:schule"
+      ],
+      "text": "Wie war die Prüfung?",
+      "fr": "Comment était l’examen ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Wie war die Prüfung? – Gar nicht so schwer.",
+          "fr": "Comment était l’examen ? – Pas si difficile."
+        }
+      ]
+    }
+  ]
+}

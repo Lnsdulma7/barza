@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.282.4 — 2026-12-27 — Allemand A2 : animaux, école, sport, cuisine, ville, fêtes
+
+- Allemand : 6 packs A2 (animaux, école, sport, cuisine, ville, fêtes), relecture indépendante.
+
 ## 0.282.3 — 2026-12-27 — Allemand : boss de grammaire et pack Grammaire A2
 
 - Allemand (caché) : 8 boss de grammaire jouables et 4 leçons (impératif, questions en W-, négation, verbes réfléchis), relecture indépendante
