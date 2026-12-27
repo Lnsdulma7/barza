@@ -1,0 +1,667 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.b2.science",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Science et recherche"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:science",
+      "gram:gerondif"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 20 mots et expressions de science (russe standard), 1 leçon (le gérondif) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 3 corrections (ordre des mots, exceptions du gérondif) ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.science.nauka",
+      "level": "B2",
+      "tags": [
+        "theme:science"
+      ],
+      "text": "наука",
+      "fr": "science",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Наука развивается быстро.",
+          "fr": "La science progresse vite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.science.uchenyy",
+      "level": "B2",
+      "tags": [
+        "theme:science"
+      ],
+      "text": "учёный",
+      "fr": "savant, chercheur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Учёный проводит эксперимент.",
+          "fr": "Le chercheur mène une expérience."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.science.issledovanie",
+      "level": "B2",
+      "tags": [
+        "theme:science"
+      ],
+      "text": "исследование",
+      "fr": "recherche, étude",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Исследование показало важный результат.",
+          "fr": "L'étude a montré un résultat important."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.science.eksperiment",
+      "level": "B2",
+      "tags": [
+        "theme:science"
+      ],
+      "text": "эксперимент",
+      "fr": "expérience",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Эксперимент длился неделю.",
+          "fr": "L'expérience a duré une semaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.science.rezultat",
+      "level": "B2",
+      "tags": [
+        "theme:science"
+      ],
+      "text": "результат",
+      "fr": "résultat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Результат неожиданный.",
+          "fr": "Le résultat est inattendu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.science.gipoteza",
+      "level": "B2",
+      "tags": [
+        "theme:science"
+      ],
+      "text": "гипотеза",
+      "fr": "hypothèse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "У меня есть гипотеза.",
+          "fr": "J'ai une hypothèse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.science.otkrytie",
+      "level": "B2",
+      "tags": [
+        "theme:science"
+      ],
+      "text": "открытие",
+      "fr": "découverte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Это важное открытие.",
+          "fr": "C'est une découverte importante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.science.izobretenie",
+      "level": "B2",
+      "tags": [
+        "theme:science"
+      ],
+      "text": "изобретение",
+      "fr": "invention",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Это полезное изобретение.",
+          "fr": "C'est une invention utile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.science.tekhnologiya",
+      "level": "B2",
+      "tags": [
+        "theme:science"
+      ],
+      "text": "технология",
+      "fr": "technologie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Новые технологии меняют жизнь.",
+          "fr": "Les nouvelles technologies changent la vie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.science.laboratoriya",
+      "level": "B2",
+      "tags": [
+        "theme:science"
+      ],
+      "text": "лаборатория",
+      "fr": "laboratoire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Он работает в лаборатории.",
+          "fr": "Il travaille dans un laboratoire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.science.dokazatelstvo",
+      "level": "B2",
+      "tags": [
+        "theme:science"
+      ],
+      "text": "доказательство",
+      "fr": "preuve",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "У нас нет доказательств.",
+          "fr": "Nous n'avons pas de preuves."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.science.teoriya",
+      "level": "B2",
+      "tags": [
+        "theme:science"
+      ],
+      "text": "теория",
+      "fr": "théorie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это интересная теория.",
+          "fr": "C'est une théorie intéressante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.science.formula",
+      "level": "B2",
+      "tags": [
+        "theme:science"
+      ],
+      "text": "формула",
+      "fr": "formule",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это простая формула.",
+          "fr": "C'est une formule simple."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.science.tochnyy",
+      "level": "B2",
+      "tags": [
+        "theme:science"
+      ],
+      "text": "точный",
+      "fr": "précis, exact",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "точная"
+      },
+      "examples": [
+        {
+          "text": "Нужен точный ответ.",
+          "fr": "Il faut une réponse précise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.science.nauchnyy",
+      "level": "B2",
+      "tags": [
+        "theme:science"
+      ],
+      "text": "научный",
+      "fr": "scientifique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "научная"
+      },
+      "examples": [
+        {
+          "text": "Это научная статья.",
+          "fr": "C'est un article scientifique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.science.izuchat",
+      "level": "B2",
+      "tags": [
+        "theme:science"
+      ],
+      "text": "изучать",
+      "fr": "étudier, examiner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "изучаю"
+      },
+      "examples": [
+        {
+          "text": "Он изучает физику.",
+          "fr": "Il étudie la physique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.science.otkryvat",
+      "level": "B2",
+      "tags": [
+        "theme:science"
+      ],
+      "text": "открывать",
+      "fr": "découvrir, ouvrir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "открываю"
+      },
+      "examples": [
+        {
+          "text": "Учёные открывают новое.",
+          "fr": "Les chercheurs découvrent du nouveau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.science.dokazyvat",
+      "level": "B2",
+      "tags": [
+        "theme:science"
+      ],
+      "text": "доказывать",
+      "fr": "prouver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "доказываю"
+      },
+      "examples": [
+        {
+          "text": "Я доказываю свою идею.",
+          "fr": "Je prouve mon idée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.science.izmeryat",
+      "level": "B2",
+      "tags": [
+        "theme:science"
+      ],
+      "text": "измерять",
+      "fr": "mesurer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "измеряю"
+      },
+      "examples": [
+        {
+          "text": "Мы измеряем температуру.",
+          "fr": "Nous mesurons la température."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.science.kak-pokazali",
+      "level": "B2",
+      "tags": [
+        "theme:science"
+      ],
+      "text": "Как показало исследование…",
+      "fr": "Comme l'a montré l'étude…",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Как показало исследование, спорт полезен.",
+          "fr": "Comme l'a montré l'étude, le sport est bénéfique."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.deeprichastie",
+      "level": "B2",
+      "tags": [
+        "gram:gerondif"
+      ],
+      "fr": "Le gérondif : читая, говоря",
+      "title": {
+        "fr": "Le gérondif : читая, говоря"
+      },
+      "teaser": "читая книгу · слушая музыку",
+      "body": {
+        "fr": "- Le **gérondif imperfectif** exprime une action **simultanée** à celle du verbe principal : **Читая книгу, я слушаю музыку.** (« En lisant un livre, j'écoute de la musique. »)\n- Formation : on prend la forme **они**, on enlève **-ут/-ют** (ou **-ат/-ят**) et on ajoute **-я** (ou **-а** après ж, ч, ш, щ) : *читают* → *читая*, *говорят* → *говоря*, *слышат* → *слыша*.\n- Le **sujet** du gérondif est le même que celui du verbe principal.\n- Il est invariable et séparé par des virgules.\n- Les verbes en *-ся* donnent *-ясь* / *-ась* (*учась*). Quelques verbes n'ont pas de gérondif imperfectif (*мочь*, *петь*).\n\n| verbe | gérondif |\n|---|---|\n| *читать* | *читая* |\n| *слушать* | *слушая* |\n| *говорить* | *говоря* |\n| *работать* | *работая* |"
+      },
+      "idea": {
+        "fr": "En français, *en lisant* se dit en deux mots et reste invariable. En russe, *читая* fait la même chose : un mot, invariable. Les deux actions ont le même sujet."
+      },
+      "examples": [
+        {
+          "text": "Читая книгу, я слушаю музыку.",
+          "fr": "En lisant un livre, j'écoute de la musique."
+        },
+        {
+          "text": "Работая, он думает о доме.",
+          "fr": "En travaillant, il pense à la maison."
+        },
+        {
+          "text": "Говоря по телефону, она ходит по комнате.",
+          "fr": "En parlant au téléphone, elle marche dans la pièce."
+        },
+        {
+          "text": "Слушая музыку, мы гуляем в парке.",
+          "fr": "En écoutant de la musique, nous nous promenons dans le parc."
+        }
+      ],
+      "pitfall": {
+        "fr": "Les deux actions doivent avoir le même sujet. Ne mets pas le gérondif si deux personnes différentes agissent."
+      },
+      "exercises": [
+        "ex.ru.dp-01",
+        "ex.ru.dp-02",
+        "ex.ru.dp-03",
+        "ex.ru.dp-04",
+        "ex.ru.dp-05",
+        "ex.ru.dp-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.dp-01",
+      "level": "B2",
+      "tags": [
+        "gram:gerondif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Forme le gérondif."
+      },
+      "prompt": "{{Читая}} книгу, я слушаю музыку. (читать)",
+      "fr": "En lisant un livre, j'écoute de la musique.",
+      "accept": {
+        "1": [
+          "Читая"
+        ]
+      },
+      "explain": {
+        "fr": "*Читают* → *читая*."
+      },
+      "see": [
+        "gram.ru.deeprichastie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.dp-02",
+      "level": "B2",
+      "tags": [
+        "gram:gerondif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Forme le gérondif."
+      },
+      "prompt": "{{Работая}}, он думает о доме. (работать)",
+      "fr": "En travaillant, il pense à la maison.",
+      "accept": {
+        "1": [
+          "Работая"
+        ]
+      },
+      "explain": {
+        "fr": "*Работают* → *работая*."
+      },
+      "see": [
+        "gram.ru.deeprichastie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.dp-03",
+      "level": "B2",
+      "tags": [
+        "gram:gerondif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Forme le gérondif."
+      },
+      "prompt": "{{Говоря}} по телефону, она ходит по комнате. (говорить)",
+      "fr": "En parlant au téléphone, elle marche dans la pièce.",
+      "accept": {
+        "1": [
+          "Говоря"
+        ]
+      },
+      "explain": {
+        "fr": "*Говорят* → *говоря*."
+      },
+      "see": [
+        "gram.ru.deeprichastie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.dp-04",
+      "level": "B2",
+      "tags": [
+        "gram:gerondif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Forme le gérondif."
+      },
+      "prompt": "{{Слушая}} музыку, мы гуляем в парке. (слушать)",
+      "fr": "En écoutant de la musique, nous nous promenons dans le parc.",
+      "accept": {
+        "1": [
+          "Слушая"
+        ]
+      },
+      "explain": {
+        "fr": "*Слушают* → *слушая*."
+      },
+      "see": [
+        "gram.ru.deeprichastie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.dp-05",
+      "level": "B2",
+      "tags": [
+        "gram:gerondif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Forme le gérondif."
+      },
+      "prompt": "{{Играя}} во дворе, дети смеются. (играть)",
+      "fr": "En jouant dans la cour, les enfants rient.",
+      "accept": {
+        "1": [
+          "Играя"
+        ]
+      },
+      "explain": {
+        "fr": "*Играют* → *играя*."
+      },
+      "see": [
+        "gram.ru.deeprichastie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.dp-06",
+      "level": "B2",
+      "tags": [
+        "gram:gerondif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Forme le gérondif."
+      },
+      "prompt": "{{Изучая}} русский язык, я много читаю. (изучать)",
+      "fr": "En étudiant le russe, je lis beaucoup.",
+      "accept": {
+        "1": [
+          "Изучая"
+        ]
+      },
+      "explain": {
+        "fr": "*Изучают* → *изучая*."
+      },
+      "see": [
+        "gram.ru.deeprichastie"
+      ]
+    }
+  ]
+}
