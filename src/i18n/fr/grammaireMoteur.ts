@@ -25,6 +25,10 @@ export const grammaireMoteur = {
     ittempi: { title: 'Les temps', summary: 'Présent, passés, futur : quand et comment dire ce qui se passe.', topics: 'passato prossimo, imperfetto, futuro' },
     itmodo: { title: 'Si, subjonctif et impératif', summary: 'Les ordres, les souhaits et les hypothèses.', topics: 'imperativo, congiuntivo, condizionale' },
     itstrutture: { title: 'Pronoms, ordre des mots, liaisons', summary: 'Pronoms, ci et ne, accord du participe, relatives et mots de liaison.', topics: 'pronomi, ci/ne, relative' },
+    rubase: { title: 'Les bases du russe', summary: 'L’alphabet, ne pas dire « être », ty et vy.', topics: 'cyrillique, ты/вы' },
+    rutemps: { title: 'Les temps', summary: 'Présent, passé, futur : quand et comment dire ce qui se passe.', topics: 'présent, passé, futur' },
+    rumodo: { title: 'Ordres, souhaits, hypothèses', summary: 'L’impératif, le conditionnel et le subjonctif.', topics: 'impératif, бы' },
+    rustructures: { title: 'Cas, aspects, relier', summary: 'Les six cas, les aspects des verbes et les mots de liaison.', topics: 'cas, aspects, который' },
   },
   instructions: {
     cloze: 'Complète la phrase',

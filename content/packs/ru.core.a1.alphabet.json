@@ -1,0 +1,866 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.a1.alphabet",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Lire le cyrillique"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:alphabet",
+      "gram:alphabet"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 30 mots internationaux (russe standard), 1 leçon (l'alphabet) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 5 corrections (Е sorti des lettres « comme en français », Ы reclassé voyelle, formulations de la régularité, de Й et de И) ; doutes consignés (genre de « я опоздал », sensibilité à la casse, registres)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.kafe",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "кафе",
+      "fr": "café (le lieu)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Мы в кафе.",
+          "fr": "Nous sommes au café."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.taksi",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "такси",
+      "fr": "taxi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Мне нужно такси.",
+          "fr": "J'ai besoin d'un taxi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.metro",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "метро",
+      "fr": "métro",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Метро рядом.",
+          "fr": "Le métro est tout près."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.bank",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "банк",
+      "fr": "banque",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Банк открыт.",
+          "fr": "La banque est ouverte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.park",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "парк",
+      "fr": "parc",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Парк большой.",
+          "fr": "Le parc est grand."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.teatr",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "театр",
+      "fr": "théâtre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Театр рядом.",
+          "fr": "Le théâtre est tout près."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.muzey",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "музей",
+      "fr": "musée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Музей закрыт.",
+          "fr": "Le musée est fermé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.restoran",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "ресторан",
+      "fr": "restaurant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Ресторан открыт.",
+          "fr": "Le restaurant est ouvert."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.futbol",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "футбол",
+      "fr": "football",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Я люблю футбол.",
+          "fr": "J'aime le football."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.banan",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "банан",
+      "fr": "banane",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Я хочу банан.",
+          "fr": "Je veux une banane."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.pasport",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "паспорт",
+      "fr": "passeport",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Где мой паспорт?",
+          "fr": "Où est mon passeport ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.telefon",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "телефон",
+      "fr": "téléphone",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Телефон на столе.",
+          "fr": "Le téléphone est sur la table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.kompyuter",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "компьютер",
+      "fr": "ordinateur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мой компьютер дома.",
+          "fr": "Mon ordinateur est à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.shokolad",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "шоколад",
+      "fr": "chocolat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Я люблю шоколад.",
+          "fr": "J'aime le chocolat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.radio",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "радио",
+      "fr": "radio",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Радио работает.",
+          "fr": "La radio marche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.kino",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "кино",
+      "fr": "cinéma ; film (au cinéma)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Мы идём в кино.",
+          "fr": "Nous allons au cinéma."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.viza",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "виза",
+      "fr": "visa",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мне нужна виза?",
+          "fr": "Ai-je besoin d'un visa ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.bilet",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "билет",
+      "fr": "billet, ticket",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Один билет, пожалуйста.",
+          "fr": "Un billet, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.muzyka",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "музыка",
+      "fr": "musique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это красивая музыка.",
+          "fr": "C'est une belle musique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.sok",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "сок",
+      "fr": "jus",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Апельсиновый сок, пожалуйста.",
+          "fr": "Un jus d'orange, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.vino",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "вино",
+      "fr": "vin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Это хорошее вино.",
+          "fr": "C'est un bon vin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.chay",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "чай",
+      "fr": "thé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Чай или кофе?",
+          "fr": "Du thé ou du café ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.kofe",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "кофе",
+      "fr": "café (la boisson)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Кофе горячий.",
+          "fr": "Le café est chaud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.sup",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "суп",
+      "fr": "soupe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Суп горячий.",
+          "fr": "La soupe est chaude."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.salat",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "салат",
+      "fr": "salade",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Салат свежий.",
+          "fr": "La salade est fraîche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.otel",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "отель",
+      "fr": "hôtel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Отель рядом.",
+          "fr": "L'hôtel est tout près."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.universitet",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "университет",
+      "fr": "université",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Университет большой.",
+          "fr": "L'université est grande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.limon",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "лимон",
+      "fr": "citron",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Лимон кислый.",
+          "fr": "Le citron est acide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.internet",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "интернет",
+      "fr": "internet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Интернет не работает.",
+          "fr": "Internet ne marche pas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.alphabet.supermarket",
+      "level": "A1",
+      "tags": [
+        "theme:alphabet"
+      ],
+      "text": "супермаркет",
+      "fr": "supermarché",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Супермаркет открыт.",
+          "fr": "Le supermarché est ouvert."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.alphabet-lire",
+      "level": "A1",
+      "tags": [
+        "gram:alphabet"
+      ],
+      "fr": "Lire le cyrillique : 33 lettres",
+      "title": {
+        "fr": "Lire le cyrillique : 33 lettres"
+      },
+      "teaser": "В = v · Н = n · Р = r · С = s",
+      "body": {
+        "fr": "- L'alphabet russe (le cyrillique) a 33 lettres. Beaucoup ressemblent à des lettres latines, mais **attention aux fausses amies**.\n- **Comme en français** : *А* (a), *К* (k), *М* (m), *О* (o), *Т* (t).\n- **Fausses amies** (elles ressemblent au latin mais se lisent autrement) : *В* = v, *Н* = n, *Р* = r, *С* = s, *У* = « ou », *Х* = « kh » (comme la jota espagnole).\n- **Lettres nouvelles** : *Б* = b, *Г* = g, *Д* = d, *Ж* = j (comme dans « jour »), *З* = z, *И* = i, *Л* = l, *П* = p, *Ф* = f, *Ц* = « ts », *Ч* = « tch », *Ш* = ch (comme dans « chat »), *Е* = « ié » (comme dans « hier »), *Ё* = « io », *Щ* = « chtch », *Э* = è, *Ю* = « iou », *Я* = « ia ».\n- *Й* = y (comme dans « crayon » : *музей*).\n- Deux signes sans son propre : *Ь* (signe mou, il adoucit la consonne) et *Ъ* (signe dur, rare). Et une voyelle particulière : *Ы*, un « i » prononcé avec la langue reculée.\n\n| Lettre | Son |\n|---|---|\n| *В в* | v |\n| *Н н* | n |\n| *Р р* | r (roulé) |\n| *С с* | s |\n| *У у* | ou |\n| *Х х* | « kh » |\n| *Ж ж* | j |\n| *Ш ш* | ch |\n| *Я я* | « ia » |\n\n- *Ё* (« io ») est écrite avec ses deux points dans cette application, pour que tu saches la lire : *идём*, *всё*. Dans un texte russe courant, on l'écrit souvent *Е*."
+      },
+      "idea": {
+        "fr": "Le russe s'écrit avec un autre alphabet, mais il est plus simple qu'il n'en a l'air : l'écriture est beaucoup plus régulière que celle du français. Trente mots internationaux t'attendent juste après : *кафе*, *банк*, *такси*… Tu en lis déjà la plupart."
+      },
+      "examples": [
+        {
+          "text": "Кафе",
+          "fr": "Café"
+        },
+        {
+          "text": "Банк",
+          "fr": "Banque"
+        },
+        {
+          "text": "Такси",
+          "fr": "Taxi"
+        },
+        {
+          "text": "Метро",
+          "fr": "Métro"
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne lis pas les fausses amies comme en latin : *В* ne se lit pas « b », *Н* ne se lit pas « h », *Р* ne se lit pas « p » et *С* ne se lit pas « k ». Dis-toi : *В* = v, *Н* = n, *Р* = r, *С* = s."
+      },
+      "exercises": [
+        "ex.ru.alphabet-01",
+        "ex.ru.alphabet-02",
+        "ex.ru.alphabet-03",
+        "ex.ru.alphabet-04",
+        "ex.ru.alphabet-05",
+        "ex.ru.alphabet-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.alphabet-01",
+      "level": "A1",
+      "tags": [
+        "gram:alphabet"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la lettre qui manque."
+      },
+      "prompt": "Это ка{{ф}}е.",
+      "fr": "Café.",
+      "accept": {
+        "1": [
+          "ф"
+        ]
+      },
+      "explain": {
+        "fr": "*Ф* se lit « f » : *ка-фе*."
+      },
+      "see": [
+        "gram.ru.alphabet-lire"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.alphabet-02",
+      "level": "A1",
+      "tags": [
+        "gram:alphabet"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la lettre qui manque."
+      },
+      "prompt": "Это те{{а}}тр.",
+      "fr": "Théâtre.",
+      "accept": {
+        "1": [
+          "а"
+        ]
+      },
+      "explain": {
+        "fr": "*А* se lit « a » : *те-атр*."
+      },
+      "see": [
+        "gram.ru.alphabet-lire"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.alphabet-03",
+      "level": "A1",
+      "tags": [
+        "gram:alphabet"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la lettre qui manque."
+      },
+      "prompt": "Это бан{{к}}.",
+      "fr": "Banque.",
+      "accept": {
+        "1": [
+          "к"
+        ]
+      },
+      "explain": {
+        "fr": "*К* se lit « k » : *банк*."
+      },
+      "see": [
+        "gram.ru.alphabet-lire"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.alphabet-04",
+      "level": "A1",
+      "tags": [
+        "gram:alphabet"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la lettre qui manque."
+      },
+      "prompt": "Это такс{{и}}.",
+      "fr": "Taxi.",
+      "accept": {
+        "1": [
+          "и"
+        ]
+      },
+      "explain": {
+        "fr": "*И* se lit « i » : *такси*."
+      },
+      "see": [
+        "gram.ru.alphabet-lire"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.alphabet-05",
+      "level": "A1",
+      "tags": [
+        "gram:alphabet"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la lettre qui manque."
+      },
+      "prompt": "Это {{р}}есторан.",
+      "fr": "Restaurant.",
+      "accept": {
+        "1": [
+          "р"
+        ]
+      },
+      "explain": {
+        "fr": "*Р* est une fausse amie : elle se lit « r » (roulé), comme dans *ресторан*."
+      },
+      "see": [
+        "gram.ru.alphabet-lire"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.alphabet-06",
+      "level": "A1",
+      "tags": [
+        "gram:alphabet"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la lettre qui manque."
+      },
+      "prompt": "Это {{п}}аспорт.",
+      "fr": "Passeport.",
+      "accept": {
+        "1": [
+          "п"
+        ]
+      },
+      "explain": {
+        "fr": "*П* se lit « p » : *паспорт*."
+      },
+      "see": [
+        "gram.ru.alphabet-lire"
+      ]
+    }
+  ]
+}

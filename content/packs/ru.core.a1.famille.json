@@ -1,0 +1,1187 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.a1.famille",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Famille"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:famille",
+      "gram:possessif",
+      "gram:avoir"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 36 mots et expressions de la famille (russe standard), 2 leçons (мой/моя/мои ; у меня есть) et 12 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif, avec vérification web des doutes) : 8 corrections (quatre formes de possessifs, н après у, « au présent » pour есть, « je vous présente », forme féminine de старший, gloss de подруга, exemple plus naturel). Aller-retour de traduction à l'aveugle : 0 écart de sens."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.semya",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "семья",
+      "fr": "famille",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Моя семья большая.",
+          "fr": "Ma famille est grande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.mama",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "мама",
+      "fr": "maman",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мама дома.",
+          "fr": "Maman est à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.papa",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "папа",
+      "fr": "papa",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Папа дома.",
+          "fr": "Papa est à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.mat",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "мать",
+      "fr": "mère (plus formel que « мама »)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Моя мать врач.",
+          "fr": "Ma mère est médecin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.otets",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "отец",
+      "fr": "père (plus formel que « папа »)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мой отец врач.",
+          "fr": "Mon père est médecin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.roditeli",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "родители",
+      "fr": "parents (père et mère)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Мои родители дома.",
+          "fr": "Mes parents sont à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.brat",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "брат",
+      "fr": "frère",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это мой брат.",
+          "fr": "C'est mon frère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.sestra",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "сестра",
+      "fr": "sœur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это моя сестра.",
+          "fr": "C'est ma sœur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.syn",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "сын",
+      "fr": "fils",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это мой сын.",
+          "fr": "C'est mon fils."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.doch",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "дочь",
+      "fr": "fille (par rapport aux parents)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это моя дочь.",
+          "fr": "C'est ma fille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.babushka",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "бабушка",
+      "fr": "grand-mère",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Бабушка дома.",
+          "fr": "Grand-mère est à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.dedushka",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "дедушка",
+      "fr": "grand-père",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Дедушка здесь.",
+          "fr": "Grand-père est ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.vnuk",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "внук",
+      "fr": "petit-fils",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это мой внук.",
+          "fr": "C'est mon petit-fils."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.vnuchka",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "внучка",
+      "fr": "petite-fille",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это моя внучка.",
+          "fr": "C'est ma petite-fille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.muzh",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "муж",
+      "fr": "mari",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это мой муж.",
+          "fr": "C'est mon mari."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.zhena",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "жена",
+      "fr": "épouse, femme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это моя жена.",
+          "fr": "C'est ma femme."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.rebyonok",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "ребёнок",
+      "fr": "enfant (un seul)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это мой ребёнок.",
+          "fr": "C'est mon enfant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.deti",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "дети",
+      "fr": "enfants (plusieurs)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Дети дома.",
+          "fr": "Les enfants sont à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.dyadya",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "дядя",
+      "fr": "oncle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это мой дядя.",
+          "fr": "C'est mon oncle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.tyotya",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "тётя",
+      "fr": "tante",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это моя тётя.",
+          "fr": "C'est ma tante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.drug",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "друг",
+      "fr": "ami",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это мой друг.",
+          "fr": "C'est mon ami."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.podruga",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "подруга",
+      "fr": "amie ; copine (selon le contexte)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это моя подруга.",
+          "fr": "C'est mon amie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.starshiy",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "старший",
+      "fr": "aîné, plus âgé (dans la fratrie)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "старшая"
+      },
+      "examples": [
+        {
+          "text": "Мой старший брат врач.",
+          "fr": "Mon frère aîné est médecin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.mladshiy",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "младший",
+      "fr": "cadet, plus jeune (dans la fratrie)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "младшая"
+      },
+      "examples": [
+        {
+          "text": "Моя младшая сестра дома.",
+          "fr": "Ma sœur cadette est à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.zhenat",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "женат",
+      "fr": "marié (pour un homme)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Мой брат женат.",
+          "fr": "Mon frère est marié."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.zamuzhem",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "замужем",
+      "fr": "mariée (pour une femme)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Моя сестра замужем.",
+          "fr": "Ma sœur est mariée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.zhit",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "жить",
+      "fr": "habiter, vivre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "живу"
+      },
+      "examples": [
+        {
+          "text": "Я живу с родителями.",
+          "fr": "J'habite avec mes parents."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.moy",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "мой",
+      "fr": "mon (devant un nom masculin)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "Это мой брат.",
+          "fr": "C'est mon frère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.moya",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "моя",
+      "fr": "ma (devant un nom féminin)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "Это моя сестра.",
+          "fr": "C'est ma sœur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.moi",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "мои",
+      "fr": "mes (devant un pluriel)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "Это мои родители.",
+          "fr": "Ce sont mes parents."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.tvoy",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "твой",
+      "fr": "ton (devant un nom masculin)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "Это твой брат?",
+          "fr": "C'est ton frère ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.famille.tvoya",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "твоя",
+      "fr": "ta (devant un nom féminin)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "Это твоя сестра?",
+          "fr": "C'est ta sœur ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.famille.eto-moya-semya",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "Это моя семья.",
+      "fr": "Voici ma famille.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Это моя семья: мама, папа и брат.",
+          "fr": "Voici ma famille : maman, papa et mon frère."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.famille.poznakomtes",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "Познакомьтесь, это…",
+      "fr": "Je vous présente… (littéralement : faites connaissance)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Познакомьтесь, это мой брат.",
+          "fr": "Faites connaissance, voici mon frère."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.famille.skolko-tebe-let",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "Сколько тебе лет?",
+      "fr": "Quel âge as-tu ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Привет! Сколько тебе лет?",
+          "fr": "Salut ! Quel âge as-tu ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.famille.u-tebya-est-brat",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "У тебя есть брат?",
+      "fr": "As-tu un frère ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "У тебя есть брат или сестра?",
+          "fr": "As-tu un frère ou une sœur ?"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.moy-moya",
+      "level": "A1",
+      "tags": [
+        "gram:possessif"
+      ],
+      "fr": "Mon, ma, mes : мой, моя, мои",
+      "title": {
+        "fr": "Mon, ma, mes : мой, моя, мои"
+      },
+      "teaser": "мой брат · моя сестра · мои родители",
+      "body": {
+        "fr": "- Un possessif s'accorde avec **le nom possédé** (son genre), pas avec le possesseur.\n- Masculin : *мой* (mon), *твой* (ton) : *мой брат*, *твой отец*.\n- Féminin : *моя* (ma), *твоя* (ta) : *моя сестра*, *твоя мама*.\n- Pluriel : *мои* (mes), *твои* (tes) : *мои родители*, *твои дети*.\n- Neutre : *моё*, *твоё* : *моё кафе*.\n\n| | masculin | féminin | pluriel |\n|---|---|---|---|\n| mon, ma, mes | *мой* | *моя* | *мои* |\n| ton, ta, tes | *твой* | *твоя* | *твои* |"
+      },
+      "idea": {
+        "fr": "En français aussi, *mon* ou *ma* dépend du nom qui suit (*mon frère*, *ma sœur*). En russe c'est pareil, avec quatre formes au lieu de trois : *мой*, *моя*, *моё* (neutre) et *мои* pour le pluriel."
+      },
+      "examples": [
+        {
+          "text": "Это мой брат.",
+          "fr": "C'est mon frère."
+        },
+        {
+          "text": "Это моя сестра.",
+          "fr": "C'est ma sœur."
+        },
+        {
+          "text": "Это мои родители.",
+          "fr": "Ce sont mes parents."
+        },
+        {
+          "text": "Это твоя мама?",
+          "fr": "C'est ta maman ?"
+        }
+      ],
+      "pitfall": {
+        "fr": "Le genre du nom compte, pas le sexe de celui qui parle : *мама* est féminin (*моя мама*). Et *папа* se termine par -а mais désigne un homme : on dit *мой папа*."
+      },
+      "exercises": [
+        "ex.ru.moy-01",
+        "ex.ru.moy-02",
+        "ex.ru.moy-03",
+        "ex.ru.moy-04",
+        "ex.ru.moy-05",
+        "ex.ru.moy-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.u-menya-est",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "fr": "« Avoir » : у меня есть",
+      "title": {
+        "fr": "« Avoir » : у меня есть"
+      },
+      "teaser": "у меня есть · у тебя есть · у него есть",
+      "body": {
+        "fr": "- Pour dire « avoir » (posséder, avoir de la famille), le russe dit « chez moi il y a » : *У меня есть* + le nom.\n- *У меня есть брат.* = « J'ai un frère. »\n- **У меня** (moi) · **у тебя** (toi) · **у него** (lui) · **у неё** (elle) · **у нас** (nous) · **у вас** (vous) · **у них** (eux)\n- Au présent, *есть* ne change jamais. Après *у*, *он/она/они* prennent un *н* : *у него*, *у неё*, *у них* (jamais « у его »). Dans une question, on garde la même phrase : *У тебя есть сестра?*\n\n| | *У … есть* |\n|---|---|\n| je | *У меня есть брат.* |\n| tu | *У тебя есть сестра?* |\n| il | *У него есть сын.* |\n| elle | *У неё есть дочь.* |\n| nous | *У нас есть дети.* |\n| ils | *У них есть дом.* |"
+      },
+      "idea": {
+        "fr": "Il n'y a pas de verbe « avoir » courant comme en français. Le russe dit « chez moi il y a un frère » : *у меня есть брат*. Le possesseur est dans *у меня* (chez moi), et *есть* veut dire « il y a »."
+      },
+      "examples": [
+        {
+          "text": "У меня есть брат.",
+          "fr": "J'ai un frère."
+        },
+        {
+          "text": "У тебя есть сестра?",
+          "fr": "As-tu une sœur ?"
+        },
+        {
+          "text": "У него есть сын.",
+          "fr": "Il a un fils."
+        },
+        {
+          "text": "У нас есть дети.",
+          "fr": "Nous avons des enfants."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *Я имею брата* : c'est un verbe trop formel, qui sonne bizarre ici. Pour dire « je n'ai pas », on utilise *нет* avec une autre forme du nom (vue plus tard)."
+      },
+      "exercises": [
+        "ex.ru.uest-01",
+        "ex.ru.uest-02",
+        "ex.ru.uest-03",
+        "ex.ru.uest-04",
+        "ex.ru.uest-05",
+        "ex.ru.uest-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.moy-01",
+      "level": "A1",
+      "tags": [
+        "gram:possessif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon possessif."
+      },
+      "prompt": "Это {{моя}} сестра.",
+      "fr": "C'est ma sœur.",
+      "accept": {
+        "1": [
+          "моя"
+        ]
+      },
+      "explain": {
+        "fr": "*Сестра* est féminin : on dit *моя*."
+      },
+      "see": [
+        "gram.ru.moy-moya"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.moy-02",
+      "level": "A1",
+      "tags": [
+        "gram:possessif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon possessif."
+      },
+      "prompt": "Это {{мой}} брат.",
+      "fr": "C'est mon frère.",
+      "accept": {
+        "1": [
+          "мой"
+        ]
+      },
+      "explain": {
+        "fr": "*Брат* est masculin : on dit *мой*."
+      },
+      "see": [
+        "gram.ru.moy-moya"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.moy-03",
+      "level": "A1",
+      "tags": [
+        "gram:possessif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon possessif."
+      },
+      "prompt": "Это {{мои}} родители.",
+      "fr": "Ce sont mes parents.",
+      "accept": {
+        "1": [
+          "мои"
+        ]
+      },
+      "explain": {
+        "fr": "*Родители* est un pluriel : on dit *мои*."
+      },
+      "see": [
+        "gram.ru.moy-moya"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.moy-04",
+      "level": "A1",
+      "tags": [
+        "gram:possessif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon possessif."
+      },
+      "prompt": "Это {{твоя}} мама?",
+      "fr": "C'est ta maman ?",
+      "accept": {
+        "1": [
+          "твоя"
+        ]
+      },
+      "explain": {
+        "fr": "*Мама* est féminin : *твоя*."
+      },
+      "see": [
+        "gram.ru.moy-moya"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.moy-05",
+      "level": "A1",
+      "tags": [
+        "gram:possessif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon possessif."
+      },
+      "prompt": "Это {{твой}} отец?",
+      "fr": "C'est ton père ?",
+      "accept": {
+        "1": [
+          "твой"
+        ]
+      },
+      "explain": {
+        "fr": "*Отец* est masculin : *твой*."
+      },
+      "see": [
+        "gram.ru.moy-moya"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.moy-06",
+      "level": "A1",
+      "tags": [
+        "gram:possessif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon possessif."
+      },
+      "prompt": "Это {{мой}} папа.",
+      "fr": "C'est mon papa.",
+      "accept": {
+        "1": [
+          "мой"
+        ]
+      },
+      "explain": {
+        "fr": "*Папа* se termine par -а mais désigne un homme : on dit *мой папа*."
+      },
+      "see": [
+        "gram.ru.moy-moya"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.uest-01",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "У {{меня}} есть брат.",
+      "fr": "J'ai un frère.",
+      "accept": {
+        "1": [
+          "меня"
+        ]
+      },
+      "explain": {
+        "fr": "« J'ai » = *у меня есть*."
+      },
+      "see": [
+        "gram.ru.u-menya-est"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.uest-02",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "У {{тебя}} есть сестра?",
+      "fr": "As-tu une sœur ?",
+      "accept": {
+        "1": [
+          "тебя"
+        ]
+      },
+      "explain": {
+        "fr": "« Tu as » = *у тебя есть*."
+      },
+      "see": [
+        "gram.ru.u-menya-est"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.uest-03",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "У {{нас}} есть дети.",
+      "fr": "Nous avons des enfants.",
+      "accept": {
+        "1": [
+          "нас"
+        ]
+      },
+      "explain": {
+        "fr": "« Nous avons » = *у нас есть*."
+      },
+      "see": [
+        "gram.ru.u-menya-est"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.uest-04",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "У {{него}} есть сын.",
+      "fr": "Il a un fils.",
+      "accept": {
+        "1": [
+          "него"
+        ]
+      },
+      "explain": {
+        "fr": "« Il a » = *у него есть*."
+      },
+      "see": [
+        "gram.ru.u-menya-est"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.uest-05",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "У {{неё}} есть дочь.",
+      "fr": "Elle a une fille.",
+      "accept": {
+        "1": [
+          "неё"
+        ]
+      },
+      "explain": {
+        "fr": "« Elle a » = *у неё есть*."
+      },
+      "see": [
+        "gram.ru.u-menya-est"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.uest-06",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "У меня {{есть}} сестра.",
+      "fr": "J'ai une sœur.",
+      "accept": {
+        "1": [
+          "есть"
+        ]
+      },
+      "explain": {
+        "fr": "*Есть* signifie « il y a » : *у меня есть*."
+      },
+      "see": [
+        "gram.ru.u-menya-est"
+      ]
+    }
+  ]
+}
