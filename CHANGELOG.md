@@ -1,8 +1,12 @@
 # Changelog
 
-## 0.285.7 — 2026-12-27 — Italien : packs B1 Culture, Technologie et Imprévus en voyage
+## 0.285.8 — 2026-12-27 — Italien : packs B1 Culture, Technologie et Imprévus en voyage
 
 - Trois packs B1 en italien (64 entrées) avec deux leçons (plus-que-parfait, « ci » et « ne ») ; relus par un agent indépendant. L'italien reste caché.
+
+## 0.285.7 — 2026-12-27 — Allemand B2 : médecine, habitat, alimentation, caractère
+
+- Allemand B2 lot 2 : 4 packs (médecine, habitat, alimentation, caractère), 88 entrées (masqué).
 
 ## 0.285.6 — 2026-12-27 — Italien : packs B1 Médias et Environnement
 

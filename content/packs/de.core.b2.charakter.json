@@ -1,0 +1,615 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b2.charakter",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Caractère et comportement (B2)"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:charakter"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 27 mot. Relecture indépendante (agent relecteur, non natif) : traduction de l’exemple de sich ernähren corrigée, bäckt, das Gewürz (neutre), würzig = relevé (≠ piquant), niveau B2 des items."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.charakter.charakter",
+      "level": "B2",
+      "tags": [
+        "theme:charakter"
+      ],
+      "text": "der Charakter",
+      "fr": "caractère",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Charaktere"
+      },
+      "examples": [
+        {
+          "text": "Er hat einen starken Charakter.",
+          "fr": "Il a un caractère fort."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.charakter.eigenschaft",
+      "level": "B2",
+      "tags": [
+        "theme:charakter"
+      ],
+      "text": "die Eigenschaft",
+      "fr": "qualité, propriété",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Eigenschaften"
+      },
+      "examples": [
+        {
+          "text": "Geduld ist eine wichtige Eigenschaft.",
+          "fr": "La patience est une qualité importante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.charakter.geduld",
+      "level": "B2",
+      "tags": [
+        "theme:charakter"
+      ],
+      "text": "die Geduld",
+      "fr": "patience",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Mit Kindern braucht man viel Geduld.",
+          "fr": "Avec les enfants, il faut beaucoup de patience."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.charakter.ehrgeiz",
+      "level": "B2",
+      "tags": [
+        "theme:charakter"
+      ],
+      "text": "der Ehrgeiz",
+      "fr": "ambition",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Ihr Ehrgeiz hat sie weit gebracht.",
+          "fr": "Son ambition l’a menée loin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.charakter.selbstvertrauen",
+      "level": "B2",
+      "tags": [
+        "theme:charakter"
+      ],
+      "text": "das Selbstvertrauen",
+      "fr": "confiance en soi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Ihm fehlt das Selbstvertrauen.",
+          "fr": "Il manque de confiance en lui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.charakter.zuverlaessigkeit",
+      "level": "B2",
+      "tags": [
+        "theme:charakter"
+      ],
+      "text": "die Zuverlässigkeit",
+      "fr": "fiabilité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Zuverlässigkeit ist für mich sehr wichtig.",
+          "fr": "La fiabilité est très importante pour moi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.charakter.verhalten",
+      "level": "B2",
+      "tags": [
+        "theme:charakter"
+      ],
+      "text": "das Verhalten",
+      "fr": "comportement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Sein Verhalten war unmöglich.",
+          "fr": "Son comportement était inadmissible."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.charakter.gewohnheit",
+      "level": "B2",
+      "tags": [
+        "theme:charakter"
+      ],
+      "text": "die Gewohnheit",
+      "fr": "habitude",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Gewohnheiten"
+      },
+      "examples": [
+        {
+          "text": "Das Rauchen ist eine schlechte Gewohnheit.",
+          "fr": "Fumer est une mauvaise habitude."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.charakter.laune",
+      "level": "B2",
+      "tags": [
+        "theme:charakter"
+      ],
+      "text": "die Laune",
+      "fr": "humeur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Launen"
+      },
+      "examples": [
+        {
+          "text": "Heute hat er schlechte Laune.",
+          "fr": "Aujourd’hui, il est de mauvaise humeur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.charakter.humor",
+      "level": "B2",
+      "tags": [
+        "theme:charakter"
+      ],
+      "text": "der Humor",
+      "fr": "humour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Sie hat viel Humor.",
+          "fr": "Elle a beaucoup d’humour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.charakter.geduldig",
+      "level": "B2",
+      "tags": [
+        "theme:charakter"
+      ],
+      "text": "geduldig",
+      "fr": "patient",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Lehrerin ist immer geduldig.",
+          "fr": "La professeure est toujours patiente."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.charakter.ehrgeizig",
+      "level": "B2",
+      "tags": [
+        "theme:charakter"
+      ],
+      "text": "ehrgeizig",
+      "fr": "ambitieux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Er ist jung und ehrgeizig.",
+          "fr": "Il est jeune et ambitieux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.charakter.selbstbewusst",
+      "level": "B2",
+      "tags": [
+        "theme:charakter"
+      ],
+      "text": "selbstbewusst",
+      "fr": "sûr de soi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Sie tritt selbstbewusst auf.",
+          "fr": "Elle se montre sûre d’elle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.charakter.schuechtern",
+      "level": "B2",
+      "tags": [
+        "theme:charakter"
+      ],
+      "text": "schüchtern",
+      "fr": "timide",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das Kind ist noch schüchtern.",
+          "fr": "L’enfant est encore timide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.charakter.hilfsbereit",
+      "level": "B2",
+      "tags": [
+        "theme:charakter"
+      ],
+      "text": "hilfsbereit",
+      "fr": "serviable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Unsere Nachbarn sind sehr hilfsbereit.",
+          "fr": "Nos voisins sont très serviables."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.charakter.bescheiden",
+      "level": "B2",
+      "tags": [
+        "theme:charakter"
+      ],
+      "text": "bescheiden",
+      "fr": "modeste",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Trotz seines Erfolgs bleibt er bescheiden.",
+          "fr": "Malgré son succès, il reste modeste."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.charakter.grosszuegig",
+      "level": "B2",
+      "tags": [
+        "theme:charakter"
+      ],
+      "text": "großzügig",
+      "fr": "généreux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Meine Tante ist sehr großzügig.",
+          "fr": "Ma tante est très généreuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.charakter.stur",
+      "level": "B2",
+      "tags": [
+        "theme:charakter"
+      ],
+      "text": "stur",
+      "fr": "têtu",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Mein Vater ist manchmal stur.",
+          "fr": "Mon père est parfois têtu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.charakter.faul",
+      "level": "B2",
+      "tags": [
+        "theme:charakter"
+      ],
+      "text": "faul",
+      "fr": "paresseux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Sei nicht so faul!",
+          "fr": "Ne sois pas si paresseux !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.charakter.fleissig",
+      "level": "B2",
+      "tags": [
+        "theme:charakter"
+      ],
+      "text": "fleißig",
+      "fr": "travailleur, assidu",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Schüler sind sehr fleißig.",
+          "fr": "Les élèves sont très assidus."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.charakter.unhoeflich",
+      "level": "B2",
+      "tags": [
+        "theme:charakter"
+      ],
+      "text": "unhöflich",
+      "fr": "impoli",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Es ist unhöflich, nicht zu grüßen.",
+          "fr": "Il est impoli de ne pas saluer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.charakter.neugierig",
+      "level": "B2",
+      "tags": [
+        "theme:charakter"
+      ],
+      "text": "neugierig",
+      "fr": "curieux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Kinder sind von Natur aus neugierig.",
+          "fr": "Les enfants sont curieux par nature."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.charakter.sich-verhalten",
+      "level": "B2",
+      "tags": [
+        "theme:charakter"
+      ],
+      "text": "sich verhalten",
+      "fr": "se comporter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "verhalte mich",
+        "pres3sg": "verhält sich",
+        "pres2sg": "verhältst dich",
+        "partizip": "verhalten"
+      },
+      "examples": [
+        {
+          "text": "Wie soll man sich in einer solchen Situation verhalten?",
+          "fr": "Comment doit-on se comporter dans une telle situation ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.charakter.sich-beherrschen",
+      "level": "B2",
+      "tags": [
+        "theme:charakter"
+      ],
+      "text": "sich beherrschen",
+      "fr": "se maîtriser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "beherrsche mich",
+        "pres3sg": "beherrscht sich",
+        "pres2sg": "beherrschst dich",
+        "partizip": "beherrscht"
+      },
+      "examples": [
+        {
+          "text": "Ich muss mich beherrschen.",
+          "fr": "Je dois me maîtriser."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.charakter.loben",
+      "level": "B2",
+      "tags": [
+        "theme:charakter"
+      ],
+      "text": "loben",
+      "fr": "louer, féliciter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "lobe",
+        "pres3sg": "lobt",
+        "pres2sg": "lobst",
+        "partizip": "gelobt"
+      },
+      "examples": [
+        {
+          "text": "Die Lehrerin lobt den Schüler.",
+          "fr": "La professeure félicite l’élève."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.charakter.kritisieren",
+      "level": "B2",
+      "tags": [
+        "theme:charakter"
+      ],
+      "text": "kritisieren",
+      "fr": "critiquer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "kritisiere",
+        "pres3sg": "kritisiert",
+        "pres2sg": "kritisierst",
+        "partizip": "kritisiert"
+      },
+      "examples": [
+        {
+          "text": "Er kritisiert immer alles.",
+          "fr": "Il critique toujours tout."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.charakter.er-hat-gute-nerven",
+      "level": "B2",
+      "tags": [
+        "theme:charakter"
+      ],
+      "text": "Er hat gute Nerven.",
+      "fr": "Il a les nerfs solides.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Bei der Prüfung hat er gute Nerven.",
+          "fr": "À l’examen, il a les nerfs solides."
+        }
+      ]
+    }
+  ]
+}
