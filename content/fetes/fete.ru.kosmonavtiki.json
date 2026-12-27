@@ -1,0 +1,221 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ru",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ru.fete.kosmonavtiki",
+  "version": "1.0.1",
+  "title": {
+   "fr": "Fête : День космонавтики (12 avril)"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-kosmonavtiki"
+  ],
+  "reviewedAt": "2026-12-27",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-27",
+    "note": "Création du pack de la fête du monde russe. Relecture indépendante (non native) faite : corrections appliquées."
+   },
+   {
+    "version": "1.0.1",
+    "date": "2026-12-27",
+    "note": "Relecture indépendante : traductions, exemples et questions corrigés."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.ru.fete-kosmonavtiki",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kosmonavtiki"
+   ],
+   "fr": "La journée de la conquête spatiale",
+   "title": {
+    "fr": "La journée de la conquête spatiale"
+   },
+   "body": {
+    "fr": "Le 12 avril, on se souvient du premier vol d’un être humain dans l’**космос**, en 1961 : celui de **Юрий Гагарин**. Dans les écoles, les enfants dessinent des **ракеты** et des **планеты**, et regardent les **звёзды** avec un **телескоп**. C’est une fête de la science et de la curiosité."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-kosmonavtiki.kosmos",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kosmonavtiki"
+   ],
+   "text": "космос",
+   "fr": "espace (cosmos)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "examples": [
+    {
+     "text": "Ракета летит в космос.",
+     "fr": "La fusée vole vers l’espace."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-kosmonavtiki.raketa",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kosmonavtiki"
+   ],
+   "text": "ракета",
+   "fr": "fusée",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "examples": [
+    {
+     "text": "Ракета очень быстрая.",
+     "fr": "La fusée est très rapide."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-kosmonavtiki.planeta",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kosmonavtiki"
+   ],
+   "text": "планета",
+   "fr": "planète",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "examples": [
+    {
+     "text": "Земля — это планета.",
+     "fr": "La Terre est une planète."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-kosmonavtiki.teleskop",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kosmonavtiki"
+   ],
+   "text": "телескоп",
+   "fr": "télescope",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "examples": [
+    {
+     "text": "Мы смотрим в телескоп.",
+     "fr": "Nous regardons dans le télescope."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-kosmonavtiki.uchenyy",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kosmonavtiki"
+   ],
+   "text": "учёный",
+   "fr": "scientifique",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "учёные"
+   },
+   "examples": [
+    {
+     "text": "Учёный изучает звёзды.",
+     "fr": "Le scientifique étudie les étoiles."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-kosmonavtiki.letat",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kosmonavtiki"
+   ],
+   "text": "летать",
+   "fr": "voler (se déplacer dans les airs)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "летаю",
+    "p3": "летают"
+   },
+   "examples": [
+    {
+     "text": "Птицы летают высоко.",
+     "fr": "Les oiseaux volent haut."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ru.fete-kosmonavtiki.s-dnem-kosmonavtiki",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kosmonavtiki"
+   ],
+   "text": "С Днём космонавтики!",
+   "fr": "Bonne journée de la conquête spatiale !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Учитель говорит: «С Днём космонавтики!»",
+     "fr": "Le professeur dit : « Bonne journée de la conquête spatiale ! »"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ru.fete-kosmonavtiki.poekhali",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kosmonavtiki"
+   ],
+   "text": "Поехали!",
+   "fr": "En route !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Перед стартом все говорят: «Поехали!»",
+     "fr": "Avant le départ, tout le monde dit : « En route ! »"
+    }
+   ]
+  }
+ ]
+}

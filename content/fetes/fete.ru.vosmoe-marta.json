@@ -1,0 +1,230 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ru",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ru.fete.vosmoe-marta",
+  "version": "1.0.1",
+  "title": {
+   "fr": "Fête : 8 Марта (8 mars)"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-vosmoe-marta"
+  ],
+  "reviewedAt": "2026-12-27",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-27",
+    "note": "Création du pack de la fête du monde russe. Relecture indépendante (non native) faite : corrections appliquées."
+   },
+   {
+    "version": "1.0.1",
+    "date": "2026-12-27",
+    "note": "Relecture indépendante : traductions, exemples et questions corrigés."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.ru.fete-vosmoe-marta",
+   "level": "A2",
+   "tags": [
+    "theme:fete-vosmoe-marta"
+   ],
+   "fr": "Le 8 mars, la fête des femmes",
+   "title": {
+    "fr": "Le 8 mars, la fête des femmes"
+   },
+   "body": {
+    "fr": "Le 8 mars, on offre des fleurs aux femmes de la famille : à sa **мама**, à sa **бабушка**, à ses sœurs et à ses amies. On offre souvent des **тюльпаны** ou des **мимозы**, jaunes comme le premier soleil du printemps. On prépare un gâteau et on dit **С 8 Марта!**"
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-vosmoe-marta.mama",
+   "level": "A2",
+   "tags": [
+    "theme:fete-vosmoe-marta"
+   ],
+   "text": "мама",
+   "fr": "maman",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "dat": "маме"
+   },
+   "examples": [
+    {
+     "text": "Я дарю цветы маме.",
+     "fr": "J’offre des fleurs à maman."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-vosmoe-marta.babushka",
+   "level": "A2",
+   "tags": [
+    "theme:fete-vosmoe-marta"
+   ],
+   "text": "бабушка",
+   "fr": "grand-mère",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "dat": "бабушке"
+   },
+   "examples": [
+    {
+     "text": "Бабушка печёт пирог.",
+     "fr": "Grand-mère fait une tarte."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-vosmoe-marta.tsvetok",
+   "level": "A2",
+   "tags": [
+    "theme:fete-vosmoe-marta"
+   ],
+   "text": "цветок",
+   "fr": "fleur",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "цветы"
+   },
+   "examples": [
+    {
+     "text": "Это красивый цветок.",
+     "fr": "C’est une belle fleur."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-vosmoe-marta.tyulpan",
+   "level": "A2",
+   "tags": [
+    "theme:fete-vosmoe-marta"
+   ],
+   "text": "тюльпан",
+   "fr": "tulipe",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "тюльпаны"
+   },
+   "examples": [
+    {
+     "text": "Мы купили тюльпаны.",
+     "fr": "Nous avons acheté des tulipes."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-vosmoe-marta.vesna",
+   "level": "A2",
+   "tags": [
+    "theme:fete-vosmoe-marta"
+   ],
+   "text": "весна",
+   "fr": "printemps",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "examples": [
+    {
+     "text": "Весна пришла.",
+     "fr": "Le printemps est arrivé."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-vosmoe-marta.darit",
+   "level": "A2",
+   "tags": [
+    "theme:fete-vosmoe-marta"
+   ],
+   "text": "дарить",
+   "fr": "offrir",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "дарю",
+    "p1": "дарим"
+   },
+   "examples": [
+    {
+     "text": "Мы дарим подарки.",
+     "fr": "Nous offrons des cadeaux."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ru.fete-vosmoe-marta.s-8-marta",
+   "level": "A2",
+   "tags": [
+    "theme:fete-vosmoe-marta"
+   ],
+   "text": "С 8 Марта!",
+   "fr": "Bonne Journée des femmes !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Папа говорит маме: «С 8 Марта!»",
+     "fr": "Papa dit à maman : « Bonne Journée des femmes ! »"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ru.fete-vosmoe-marta.spasibo-za-tsvety",
+   "level": "A2",
+   "tags": [
+    "theme:fete-vosmoe-marta"
+   ],
+   "text": "Спасибо за цветы!",
+   "fr": "Merci pour les fleurs !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Мама говорит: «Спасибо за цветы!»",
+     "fr": "Maman dit : « Merci pour les fleurs ! »"
+    }
+   ]
+  }
+ ]
+}
