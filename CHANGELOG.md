@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.288.13 — 2026-12-27 — Allemand C1 : verbes avec préposition
+
+- Allemand : 63 entrées C1 (verbes avec préposition, régimes soutenus). Relecture indépendante (agent relecteur, non natif).
+
 ## 0.288.12 — 2026-12-27 — Allemand B1 : modèles de phrases
 
 - Allemand : 68 phrases B1 (Konjunktiv, passif, propositions relatives, tournures impersonnelles). Relecture indépendante (agent relecteur, non natif).
