@@ -11,11 +11,14 @@ export type EnAllyId = 'peggy' | 'olly' | 'rosie' | 'dev' | 'morwenna' | 'hamish
 export type EsAllyId = 'carmen' | 'paco' | 'lola' | 'jordi' | 'nerea' | 'xoan'
 /** Alliés du monde allemand (voyage.de.json). */
 export type DeAllyId = 'greta' | 'emre' | 'ingrid' | 'milena' | 'jochen' | 'vroni'
-export type AllyId = RoAllyId | EnAllyId | EsAllyId | DeAllyId
+/** Alliés du monde italien (voyage.it.json). */
+export type ItAllyId = 'tommaso' | 'elda' | 'samira' | 'gennaro' | 'efisio' | 'rosalia'
+export type AllyId = RoAllyId | EnAllyId | EsAllyId | DeAllyId | ItAllyId
 export const ALLY_IDS: AllyId[] = ['andrei', 'nicu', 'lilia', 'bunica', 'cumatra', 'nanas']
 export const EN_ALLY_IDS: EnAllyId[] = ['peggy', 'olly', 'rosie', 'dev', 'morwenna', 'hamish']
 export const ES_ALLY_IDS: EsAllyId[] = ['carmen', 'paco', 'lola', 'jordi', 'nerea', 'xoan']
 export const DE_ALLY_IDS: DeAllyId[] = ['greta', 'emre', 'ingrid', 'milena', 'jochen', 'vroni']
+export const IT_ALLY_IDS: ItAllyId[] = ['tommaso', 'elda', 'samira', 'gennaro', 'efisio', 'rosalia']
 export type IconId = 'sac' | 'carnet' | 'bol' | 'parchemin'
 /** Icônes de culture du monde anglais (assets/icones/en-<nom>.svg). */
   | 'horloge' | 'bois' | 'arc' | 'peniche' | 'pont' | 'phare' | 'mur' | 'chardon'
@@ -23,6 +26,8 @@ export type IconId = 'sac' | 'carnet' | 'bol' | 'parchemin'
   | 'es-horloge' | 'es-pont' | 'es-alhambra' | 'es-porche' | 'es-pilar' | 'es-foret' | 'es-cabane' | 'es-phare'
 /** Icônes de culture du monde allemand (assets/icones/de-<nom>.svg), tirées de la maquette figée le 2026-12-23. */
   | 'de-musikanten' | 'de-ratten' | 'de-hexe' | 'de-holle' | 'de-krabat' | 'de-michel' | 'de-wolper' | 'de-watzmann'
+/** Icônes de culture du monde italien (assets/icones/it-<nom>.svg), tirées de la maquette figée le 2026-12-23. */
+  | 'it-arlecchino' | 'it-laurino' | 'it-befana' | 'it-pasquino' | 'it-pulcinella' | 'it-jana' | 'it-liotru' | 'it-colapesce'
 
 export interface Line { ro: string; fr: string; region?: { code: string; note: Localized } }
 export interface Stage {
@@ -97,7 +102,7 @@ const RO_SPACE = /\s[!?:;]/
 export function validateVoyage(v: VoyageFile): string[] {
   const errs: string[] = []
   const allyIds = new Set(v.allies.map((a) => a.id))
-  const expected: AllyId[] = v.allies.some((a) => (EN_ALLY_IDS as string[]).includes(a.id)) ? EN_ALLY_IDS : v.allies.some((a) => (ES_ALLY_IDS as string[]).includes(a.id)) ? ES_ALLY_IDS : v.allies.some((a) => (DE_ALLY_IDS as string[]).includes(a.id)) ? DE_ALLY_IDS : ALLY_IDS
+  const expected: AllyId[] = v.allies.some((a) => (EN_ALLY_IDS as string[]).includes(a.id)) ? EN_ALLY_IDS : v.allies.some((a) => (ES_ALLY_IDS as string[]).includes(a.id)) ? ES_ALLY_IDS : v.allies.some((a) => (DE_ALLY_IDS as string[]).includes(a.id)) ? DE_ALLY_IDS : v.allies.some((a) => (IT_ALLY_IDS as string[]).includes(a.id)) ? IT_ALLY_IDS : ALLY_IDS
   for (const id of expected) if (!allyIds.has(id)) errs.push(`allié manquant : ${id}`)
   if (v.stages[0]?.xp !== 0) errs.push('la première étape doit être à 0 XP')
   const seen = new Set<string>()

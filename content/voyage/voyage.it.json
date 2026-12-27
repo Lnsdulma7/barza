@@ -1,0 +1,717 @@
+{
+  "version": "0.1.0",
+  "lang": "it",
+  "title": "Le voyage à travers l’Italie",
+  "note": "Voyage du monde italien (folklore d’Italie, 8 étapes et 6 alliés tirés des maquettes figées par Léo le 2026-12-23). Répliques en italien standard, tutoiement, niveau A2, relues par un relecteur indépendant (non natif). Les seuils d’XP sont ceux du voyage roumain.",
+  "reviewedAt": "2026-12-27",
+  "formatVersion": 3,
+  "sources": [
+    "fr"
+  ],
+  "stages": [
+    {
+      "id": "bergamo",
+      "name": "Bergame",
+      "xp": 0,
+      "tagline": {
+        "fr": "la ville haute et ses glaciers",
+        "en": "the upper town and its ice-cream makers"
+      },
+      "intro": {
+        "fr": "Bergame, la ville haute, ses remparts et ses ruelles. Tommaso te tend une glace : par ici commence la recherche de ton frère.",
+        "en": "Bergamo, the upper town, its walls and lanes. Tommaso hands you an ice cream: this is where the search for your brother begins."
+      },
+      "allies": [
+        "tommaso"
+      ],
+      "greeting": {
+        "text": "Ciao, sono Tommaso. Faccio il gelato in Città Alta.",
+        "fr": "Salut, je suis Tommaso. Je fais des glaces dans la ville haute.",
+        "en": "Hi, I'm Tommaso. I make ice cream in the upper town.",
+        "ally": "tommaso"
+      },
+      "culture": {
+        "icon": "it-arlecchino",
+        "title": {
+          "fr": "Le masque d’Arlequin",
+          "en": "Harlequin’s mask"
+        },
+        "sub": {
+          "fr": "la ville haute, les remparts et la glace au citron",
+          "en": "the upper town, the walls and lemon ice cream"
+        }
+      },
+      "boss": {
+        "id": "linchetto",
+        "name": "Il Linchetto",
+        "topic": {
+          "fr": "Lucques · nombres et heure",
+          "en": "Lucca · numbers and time"
+        }
+      }
+    },
+    {
+      "id": "dolomiti",
+      "name": "Dolomites",
+      "xp": 1500,
+      "tagline": {
+        "fr": "les montagnes qui rosissent",
+        "en": "the mountains that turn pink"
+      },
+      "intro": {
+        "fr": "Les Dolomites, le Catinaccio et ses roches roses. Elda sculpte un animal dans le bois et t’invite à t’asseoir.",
+        "en": "The Dolomites, the Catinaccio and its pink rocks. Elda is carving an animal from wood and invites you to sit down."
+      },
+      "allies": [
+        "elda"
+      ],
+      "greeting": {
+        "text": "Buongiorno! Sono Elda e scolpisco animali nel legno.",
+        "fr": "Bonjour ! Je suis Elda et je sculpte des animaux dans le bois.",
+        "en": "Good morning! I'm Elda and I carve animals out of wood.",
+        "ally": "elda"
+      },
+      "culture": {
+        "icon": "it-laurino",
+        "title": {
+          "fr": "La rose du roi Laurin",
+          "en": "King Laurin’s rose"
+        },
+        "sub": {
+          "fr": "le Catinaccio rosit au coucher du soleil",
+          "en": "the Catinaccio turns pink at sunset"
+        }
+      },
+      "boss": {
+        "id": "salvadego",
+        "name": "L’Homo Salvadego",
+        "topic": {
+          "fr": "Valteline · verbes modaux",
+          "en": "Valtellina · modal verbs"
+        }
+      }
+    },
+    {
+      "id": "urbania",
+      "name": "Urbania",
+      "xp": 4000,
+      "tagline": {
+        "fr": "le village de la Befana",
+        "en": "the Befana’s village"
+      },
+      "intro": {
+        "fr": "Urbania, dans les Marches : ici vit la Befana, et Samira peint des assiettes de céramique.",
+        "en": "Urbania, in the Marche region: the Befana lives here, and Samira paints ceramic plates."
+      },
+      "allies": [
+        "samira"
+      ],
+      "greeting": {
+        "text": "Ciao! Sono Samira. Dipingo piatti e tazze di ceramica.",
+        "fr": "Salut ! Je suis Samira. Je peins des assiettes et des tasses en céramique.",
+        "en": "Hi! I'm Samira. I paint ceramic plates and cups.",
+        "ally": "samira"
+      },
+      "culture": {
+        "icon": "it-befana",
+        "title": {
+          "fr": "La chaussette de la Befana",
+          "en": "The Befana’s stocking"
+        },
+        "sub": {
+          "fr": "la nuit du 5 au 6 janvier, les cadeaux et le charbon sucré",
+          "en": "the night of 5 to 6 January, the gifts and the sugar coal"
+        }
+      },
+      "boss": {
+        "id": "mbriana",
+        "name": "La Bella 'Mbriana",
+        "topic": {
+          "fr": "Naples · le verbe piacere",
+          "en": "Naples · the verb piacere"
+        }
+      }
+    },
+    {
+      "id": "roma",
+      "name": "Rome",
+      "xp": 8000,
+      "tagline": {
+        "fr": "la ville aux statues qui parlent",
+        "en": "the city of talking statues"
+      },
+      "intro": {
+        "fr": "Rome, ses places et ses fontaines. Samira est venue t’y retrouver : sur la place Pasquino, une statue cassée parle par billets.",
+        "en": "Rome, its squares and fountains. Samira has come to meet you: on Piazza Pasquino, a broken statue speaks through notes."
+      },
+      "allies": [],
+      "greeting": {
+        "text": "Ciao! Sono Samira. Dipingo piatti e tazze di ceramica.",
+        "fr": "Salut ! Je suis Samira. Je peins des assiettes et des tasses en céramique.",
+        "en": "Hi! I'm Samira. I paint ceramic plates and cups.",
+        "ally": "samira"
+      },
+      "culture": {
+        "icon": "it-pasquino",
+        "title": {
+          "fr": "Les billets de Pasquino",
+          "en": "Pasquino’s notes"
+        },
+        "sub": {
+          "fr": "la statue qui parle, les places et les fontaines",
+          "en": "the talking statue, the squares and the fountains"
+        }
+      },
+      "boss": {
+        "id": "gatto",
+        "name": "Il Gatto Mammone",
+        "topic": {
+          "fr": "toute l’Italie · comparatifs et superlatifs",
+          "en": "all over Italy · comparatives and superlatives"
+        }
+      }
+    },
+    {
+      "id": "napoli",
+      "name": "Naples",
+      "xp": 13000,
+      "tagline": {
+        "fr": "le café, le masque et les ruelles",
+        "en": "the café, the mask and the lanes"
+      },
+      "intro": {
+        "fr": "Naples, ses ruelles et son vieux centre. Gennaro tient un café où tout le monde se connaît.",
+        "en": "Naples, its lanes and old town. Gennaro runs a café where everybody knows everybody."
+      },
+      "allies": [
+        "gennaro"
+      ],
+      "greeting": {
+        "text": "Buongiorno! Sono Gennaro. Il mio caffè è il più buono di Napoli.",
+        "fr": "Bonjour ! Je suis Gennaro. Mon café est le meilleur de Naples.",
+        "en": "Good morning! I'm Gennaro. My coffee is the best in Naples.",
+        "ally": "gennaro"
+      },
+      "culture": {
+        "icon": "it-pulcinella",
+        "title": {
+          "fr": "Le tambourin de Pulcinella",
+          "en": "Pulcinella’s tambourine"
+        },
+        "sub": {
+          "fr": "le café, le masque et le théâtre de rue",
+          "en": "the café, the mask and the street theater"
+        }
+      },
+      "boss": {
+        "id": "giufa",
+        "name": "Giufà",
+        "topic": {
+          "fr": "Sicile · l’impératif",
+          "en": "Sicily · the imperative"
+        }
+      }
+    },
+    {
+      "id": "sardegna",
+      "name": "Sardaigne",
+      "xp": 19000,
+      "tagline": {
+        "fr": "l’île des maisons de fées",
+        "en": "the island of the fairy houses"
+      },
+      "intro": {
+        "fr": "La Sardaigne, ses pierres et son vent. Efisio joue des launeddas, la flûte à trois tuyaux.",
+        "en": "Sardinia, its stones and its wind. Efisio plays the launeddas, the three-pipe flute."
+      },
+      "allies": [
+        "efisio"
+      ],
+      "greeting": {
+        "text": "Salve! Sono Efisio e suono le launeddas.",
+        "fr": "Salut ! Je suis Efisio et je joue des launeddas.",
+        "en": "Hello! I'm Efisio and I play the launeddas.",
+        "ally": "efisio"
+      },
+      "culture": {
+        "icon": "it-jana",
+        "title": {
+          "fr": "La maison de fée",
+          "en": "The fairy house"
+        },
+        "sub": {
+          "fr": "les domus de janas, tombes préhistoriques, et les launeddas",
+          "en": "the domus de janas, prehistoric tombs, and the launeddas"
+        }
+      },
+      "boss": {
+        "id": "marabbecca",
+        "name": "A Marabbecca",
+        "topic": {
+          "fr": "Sicile · prépositions articulées",
+          "en": "Sicily · articulated prepositions"
+        }
+      }
+    },
+    {
+      "id": "catania",
+      "name": "Catane",
+      "xp": 26000,
+      "tagline": {
+        "fr": "au pied de l’Etna",
+        "en": "at the foot of Etna"
+      },
+      "intro": {
+        "fr": "Catane, la pierre noire de lave et l’Etna qui fume. Rosalia cultive des citrons sur ses pentes.",
+        "en": "Catania, the black lava stone and smoking Etna. Rosalia grows lemons on its slopes."
+      },
+      "allies": [
+        "rosalia"
+      ],
+      "greeting": {
+        "text": "Ciao! Sono Rosalia. Coltivo limoni vicino all'Etna.",
+        "fr": "Salut ! Je suis Rosalia. Je cultive des citrons près de l’Etna.",
+        "en": "Hi! I'm Rosalia. I grow lemons near Etna.",
+        "ally": "rosalia"
+      },
+      "culture": {
+        "icon": "it-liotru",
+        "title": {
+          "fr": "L’éléphant de lave",
+          "en": "The lava elephant"
+        },
+        "sub": {
+          "fr": "l’Etna, la fontaine de l’éléphant et les citrons",
+          "en": "Etna, the elephant fountain and the lemons"
+        }
+      },
+      "boss": {
+        "id": "anguana",
+        "name": "L’Anguana",
+        "topic": {
+          "fr": "Vénétie · stare + gérondif",
+          "en": "Veneto · stare + gerund"
+        }
+      }
+    },
+    {
+      "id": "messina",
+      "name": "Messine",
+      "xp": 34000,
+      "tagline": {
+        "fr": "le détroit et la légende de Colapesce",
+        "en": "the strait and the legend of Colapesce"
+      },
+      "intro": {
+        "fr": "Messine, le détroit et la mer profonde. Rosalia est là aussi : la légende dit que Colapesce porte la Sicile.",
+        "en": "Messina, the strait and the deep sea. Rosalia is here too: the legend says Colapesce carries Sicily."
+      },
+      "allies": [],
+      "greeting": {
+        "text": "Ciao! Sono Rosalia. Coltivo limoni vicino all'Etna.",
+        "fr": "Salut ! Je suis Rosalia. Je cultive des citrons près de l’Etna.",
+        "en": "Hi! I'm Rosalia. I grow lemons near Etna.",
+        "ally": "rosalia"
+      },
+      "culture": {
+        "icon": "it-colapesce",
+        "title": {
+          "fr": "La queue de Colapesce",
+          "en": "Colapesce’s tail"
+        },
+        "sub": {
+          "fr": "le détroit, la légende et la mer profonde",
+          "en": "the strait, the legend and the deep sea"
+        }
+      },
+      "boss": {
+        "id": "badalisc",
+        "name": "Il Badalisc",
+        "topic": {
+          "fr": "Val Camonica · discours rapporté",
+          "en": "Val Camonica · reported speech"
+        }
+      }
+    }
+  ],
+  "allies": [
+    {
+      "id": "tommaso",
+      "name": "Tommaso",
+      "age": {
+        "fr": "38 ans",
+        "en": "38 years old"
+      },
+      "place": {
+        "fr": "la gelateria, Bergame",
+        "en": "the ice-cream shop, Bergamo"
+      },
+      "bio": {
+        "fr": "Glacier, il fait goûter tout le monde. Jovial et bavard.",
+        "en": "An ice-cream maker, he lets everybody taste. Jovial and chatty."
+      },
+      "register": {
+        "fr": "Oral simple et chaleureux",
+        "en": "Simple, warm speech"
+      },
+      "grammar": {
+        "fr": "Présent, essere et avere",
+        "en": "Present tense, essere and avere"
+      },
+      "themes": {
+        "fr": "Glace, ville haute, goûter, cadeau",
+        "en": "Ice cream, upper town, tasting, gift"
+      },
+      "voice": {
+        "pitch": 1.0,
+        "rate": 1.0,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "Ciao, sono Tommaso. Faccio il gelato in Città Alta.",
+          "fr": "Salut, je suis Tommaso. Je fais des glaces dans la ville haute.",
+          "en": "Hi, I'm Tommaso. I make ice cream in the upper town."
+        },
+        {
+          "text": "Assaggia questo gelato al limone. È ancora freddo!",
+          "fr": "Goûte cette glace au citron. Elle est encore froide !",
+          "en": "Taste this lemon ice cream. It's still cold!"
+        },
+        {
+          "text": "A Bergamo c'è Arlecchino. Porta un abito di toppe colorate.",
+          "fr": "À Bergame, il y a Arlequin. Il porte un habit de pièces de couleur.",
+          "en": "In Bergamo there is Harlequin. He wears a suit of colorful patches."
+        },
+        {
+          "text": "Il mio gelato è per tutti. Prendine uno, è un regalo.",
+          "fr": "Ma glace est pour tout le monde. Prends-en une, c'est un cadeau.",
+          "en": "My ice cream is for everyone. Take one, it's a gift."
+        },
+        {
+          "text": "Un grande uccello vola verso le montagne. Ha fretta.",
+          "fr": "Un grand oiseau vole vers les montagnes. Il est pressé.",
+          "en": "A big bird is flying toward the mountains. He is in a hurry."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "elda",
+      "name": "Elda",
+      "age": {
+        "fr": "67 ans",
+        "en": "67 years old"
+      },
+      "place": {
+        "fr": "l’atelier de bois, Dolomites",
+        "en": "the wood workshop, Dolomites"
+      },
+      "bio": {
+        "fr": "Sculptrice sur bois, elle taille des animaux avec patience. Calme et douce.",
+        "en": "A wood carver, she patiently shapes animals. Calm and gentle."
+      },
+      "register": {
+        "fr": "Oral posé, phrases courtes",
+        "en": "Calm speech, short sentences"
+      },
+      "grammar": {
+        "fr": "Présent, verbes en -isc-",
+        "en": "Present tense, verbs in -isc-"
+      },
+      "themes": {
+        "fr": "Bois, montagne, roses, animaux",
+        "en": "Wood, mountain, roses, animals"
+      },
+      "voice": {
+        "pitch": 0.9,
+        "rate": 0.9,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "Buongiorno! Sono Elda e scolpisco animali nel legno.",
+          "fr": "Bonjour ! Je suis Elda et je sculpte des animaux dans le bois.",
+          "en": "Good morning! I'm Elda and I carve animals out of wood."
+        },
+        {
+          "text": "La montagna diventa rosa al tramonto. È bellissima!",
+          "fr": "La montagne devient rose au coucher du soleil. Elle est magnifique !",
+          "en": "The mountain turns pink at sunset. It's beautiful!"
+        },
+        {
+          "text": "Il re Laurino aveva un giardino di rose. Poi lo ha maledetto.",
+          "fr": "Le roi Laurin avait un jardin de roses. Puis il l’a maudit.",
+          "en": "King Laurin had a garden of roses. Then he cursed it."
+        },
+        {
+          "text": "Ti regalo una piccola cicogna di legno. Portala con te.",
+          "fr": "Je t’offre une petite cigogne en bois. Emporte-la avec toi.",
+          "en": "I'm giving you a little wooden stork. Take it with you."
+        },
+        {
+          "text": "Un grande uccello è passato di qui. Andava verso Urbania.",
+          "fr": "Un grand oiseau est passé par ici. Il allait vers Urbania.",
+          "en": "A big bird passed through here. He was heading for Urbania."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "samira",
+      "name": "Samira",
+      "age": {
+        "fr": "22 ans",
+        "en": "22 years old"
+      },
+      "place": {
+        "fr": "l’atelier de céramique, Urbania",
+        "en": "the ceramics studio, Urbania"
+      },
+      "bio": {
+        "fr": "Céramiste, elle peint des assiettes aux motifs de citrons. Jeune et enjouée.",
+        "en": "A ceramist, she paints plates with lemon designs. Young and cheerful."
+      },
+      "register": {
+        "fr": "Oral jeune, phrases courtes",
+        "en": "Young, short sentences"
+      },
+      "grammar": {
+        "fr": "Passé composé",
+        "en": "Passato prossimo"
+      },
+      "themes": {
+        "fr": "Céramique, couleurs, fêtes, statue",
+        "en": "Ceramics, colors, festivals, statue"
+      },
+      "voice": {
+        "pitch": 1.15,
+        "rate": 1.05,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "Ciao! Sono Samira. Dipingo piatti e tazze di ceramica.",
+          "fr": "Salut ! Je suis Samira. Je peins des assiettes et des tasses en céramique.",
+          "en": "Hi! I'm Samira. I paint ceramic plates and cups."
+        },
+        {
+          "text": "A Urbania abita la Befana. Porta i regali il sei gennaio.",
+          "fr": "À Urbania habite la Befana. Elle apporte les cadeaux le six janvier.",
+          "en": "The Befana lives in Urbania. She brings gifts on the sixth of January."
+        },
+        {
+          "text": "A Roma c'è una statua che parla. Si chiama Pasquino.",
+          "fr": "À Rome, il y a une statue qui parle. Elle s’appelle Pasquino.",
+          "en": "In Rome there is a statue that talks. It's called Pasquino."
+        },
+        {
+          "text": "Ecco un piatto per te. Ho dipinto un limone sopra.",
+          "fr": "Voici une assiette pour toi. J’y ai peint un citron.",
+          "en": "Here is a plate for you. I painted a lemon on it."
+        },
+        {
+          "text": "Un grande uccello vola verso il sud. Napoli è lontana, ma vai!",
+          "fr": "Un grand oiseau vole vers le sud. Naples est loin, mais vas-y !",
+          "en": "A big bird is flying south. Naples is far, but go!"
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "gennaro",
+      "name": "Gennaro",
+      "age": {
+        "fr": "52 ans",
+        "en": "52 years old"
+      },
+      "place": {
+        "fr": "le café, Naples",
+        "en": "the café, Naples"
+      },
+      "bio": {
+        "fr": "Il tient un café et connaît tous ses clients. Chaleureux et blagueur.",
+        "en": "He runs a café and knows all his customers. Warm and joking."
+      },
+      "register": {
+        "fr": "Oral napolitain, chaleureux",
+        "en": "Warm Neapolitan-flavored speech"
+      },
+      "grammar": {
+        "fr": "Présent, vocabulaire du café",
+        "en": "Present tense, café vocabulary"
+      },
+      "themes": {
+        "fr": "Café, clients, ruelles, masque",
+        "en": "Coffee, customers, lanes, mask"
+      },
+      "voice": {
+        "pitch": 0.95,
+        "rate": 1.0,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "Buongiorno! Sono Gennaro. Il mio caffè è il più buono di Napoli.",
+          "fr": "Bonjour ! Je suis Gennaro. Mon café est le meilleur de Naples.",
+          "en": "Good morning! I'm Gennaro. My coffee is the best in Naples."
+        },
+        {
+          "text": "Conosco tutti i clienti. Anche tu sei un cliente, adesso!",
+          "fr": "Je connais tous les clients. Toi aussi, tu es un client, maintenant !",
+          "en": "I know all the customers. You're a customer too, now!"
+        },
+        {
+          "text": "Qui c'è Pulcinella. Parla sempre e non sta mai zitto.",
+          "fr": "Ici, il y a Pulcinella. Il parle toujours et ne se tait jamais.",
+          "en": "Pulcinella is here. He always talks and never keeps quiet."
+        },
+        {
+          "text": "Prendi un caffè. Offro io!",
+          "fr": "Prends un café. C’est moi qui offre !",
+          "en": "Have a coffee. It's on me!"
+        },
+        {
+          "text": "Un grande uccello ha attraversato il mare. È andato in Sardegna.",
+          "fr": "Un grand oiseau a traversé la mer. Il est parti en Sardaigne.",
+          "en": "A big bird crossed the sea. He went to Sardinia."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "efisio",
+      "name": "Efisio",
+      "age": {
+        "fr": "58 ans",
+        "en": "58 years old"
+      },
+      "place": {
+        "fr": "la place du village, Sardaigne",
+        "en": "the village square, Sardinia"
+      },
+      "bio": {
+        "fr": "Il joue des launeddas, la flûte à trois tuyaux. Fier et tranquille.",
+        "en": "He plays the launeddas, the three-pipe flute. Proud and quiet."
+      },
+      "register": {
+        "fr": "Oral lent et clair",
+        "en": "Slow, clear speech"
+      },
+      "grammar": {
+        "fr": "Présent, musique et lieux",
+        "en": "Present tense, music and places"
+      },
+      "themes": {
+        "fr": "Musique, pierres, vent, île",
+        "en": "Music, stones, wind, island"
+      },
+      "voice": {
+        "pitch": 0.85,
+        "rate": 0.9,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "Salve! Sono Efisio e suono le launeddas.",
+          "fr": "Salut ! Je suis Efisio et je joue des launeddas.",
+          "en": "Hello! I'm Efisio and I play the launeddas."
+        },
+        {
+          "text": "Le launeddas hanno tre canne. Sono molto antiche.",
+          "fr": "Les launeddas ont trois tuyaux. Elles sont très anciennes.",
+          "en": "The launeddas have three pipes. They are very old."
+        },
+        {
+          "text": "Le domus de janas sono tombe antiche. Qui si cammina con rispetto.",
+          "fr": "Les domus de janas sont d’anciennes tombes. Ici, on marche avec respect.",
+          "en": "The domus de janas are ancient tombs. Here we walk with respect."
+        },
+        {
+          "text": "Ascolta questa musica. Viene dal cuore dell'isola.",
+          "fr": "Écoute cette musique. Elle vient du cœur de l’île.",
+          "en": "Listen to this music. It comes from the heart of the island."
+        },
+        {
+          "text": "Un grande uccello è volato in Sicilia. Seguilo!",
+          "fr": "Un grand oiseau s’est envolé vers la Sicile. Suis-le !",
+          "en": "A big bird flew to Sicily. Follow him!"
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "rosalia",
+      "name": "Rosalia",
+      "age": {
+        "fr": "44 ans",
+        "en": "44 years old"
+      },
+      "place": {
+        "fr": "le verger de citronniers, Catane",
+        "en": "the lemon grove, Catania"
+      },
+      "bio": {
+        "fr": "Elle cultive des citrons près de l’Etna. Généreuse et sûre d’elle.",
+        "en": "She grows lemons near Etna. Generous and confident."
+      },
+      "register": {
+        "fr": "Oral clair, un peu rapide",
+        "en": "Clear, slightly fast speech"
+      },
+      "grammar": {
+        "fr": "Présent, vocabulaire des fruits",
+        "en": "Present tense, fruit vocabulary"
+      },
+      "themes": {
+        "fr": "Citrons, volcan, mer, légende",
+        "en": "Lemons, volcano, sea, legend"
+      },
+      "voice": {
+        "pitch": 1.05,
+        "rate": 1.0,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "Ciao! Sono Rosalia. Coltivo limoni vicino all'Etna.",
+          "fr": "Salut ! Je suis Rosalia. Je cultive des citrons près de l’Etna.",
+          "en": "Hi! I'm Rosalia. I grow lemons near Etna."
+        },
+        {
+          "text": "I miei limoni sono grandi. Senti che profumo!",
+          "fr": "Mes citrons sont gros. Sens quel parfum !",
+          "en": "My lemons are big. Smell that scent!"
+        },
+        {
+          "text": "A Catania c'è un elefante di lava. Si chiama Liotru.",
+          "fr": "À Catane, il y a un éléphant de lave. Il s’appelle Liotru.",
+          "en": "In Catania there is an elephant made of lava. He's called Liotru."
+        },
+        {
+          "text": "A Messina il mare è profondo. Lì vive Colapesce.",
+          "fr": "À Messine, la mer est profonde. C’est là que vit Colapesce.",
+          "en": "In Messina the sea is deep. Colapesce lives there."
+        },
+        {
+          "text": "Tuo fratello è vicino. Coraggio!",
+          "fr": "Ton frère est proche. Courage !",
+          "en": "Your brother is close. Courage!"
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    }
+  ]
+}
