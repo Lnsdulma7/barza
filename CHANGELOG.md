@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.34 — 2026-12-27 — Italien : packs B2 météo, bureau, bricolage, relations, temps
+
+- Cinq packs B2 italiens (météo, bureau, bricolage, relations, temps), 63 entrées, toujours masqués.
+
 ## 0.285.33 — 2026-12-27 — Italien : packs B2 entreprise, quantités, architecture, mer, école
 
 - Cinq packs B2 italiens (entreprise, quantités, architecture, mer, école), 99 entrées, toujours masqués.
