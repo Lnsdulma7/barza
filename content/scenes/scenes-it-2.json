@@ -1,0 +1,757 @@
+{
+  "version": "1.0.0",
+  "pack": "core.it.a2",
+  "note": "Scènes de la session du jour en italien (A2) : 5 éléments par scène, entre crochets ; refs dans l'ordre des crochets. Texte appris sous `text`. Relecture indépendante (non native) faite et corrigée.",
+  "scenes": [
+    {
+      "id": "scene.it.lavoro",
+      "title": "Che lavoro fai?",
+      "where": {
+        "fr": "Dans le bar d’Efisio, à Cagliari",
+        "en": "In Efisio's bar, Cagliari"
+      },
+      "words": [
+        "exp.it.travail.che-lavoro-fai",
+        "voc.it.travail.cameriere",
+        "voc.it.travail.collega",
+        "voc.it.travail.riunione",
+        "voc.it.travail.stipendio"
+      ],
+      "lines": [
+        {
+          "who": "efisio",
+          "text": "[Che lavoro fai?]",
+          "fr": "Quel travail fais-tu ?",
+          "refs": [
+            "exp.it.travail.che-lavoro-fai"
+          ]
+        },
+        {
+          "who": "gennaro",
+          "text": "Faccio il [cameriere] in un ristorante di Napoli.",
+          "fr": "Je suis serveur dans un restaurant de Naples.",
+          "refs": [
+            "voc.it.travail.cameriere"
+          ]
+        },
+        {
+          "who": "efisio",
+          "text": "E il tuo [collega] com'è?",
+          "fr": "Et comment est ton collègue ?",
+          "refs": [
+            "voc.it.travail.collega"
+          ]
+        },
+        {
+          "who": "gennaro",
+          "text": "È simpatico. Domani abbiamo una [riunione].",
+          "fr": "Il est sympathique. Demain, nous avons une réunion.",
+          "refs": [
+            "voc.it.travail.riunione"
+          ]
+        },
+        {
+          "who": "efisio",
+          "text": "E lo [stipendio]?",
+          "fr": "Et le salaire ?",
+          "refs": [
+            "voc.it.travail.stipendio"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "gennaro",
+          "text": "Non è alto, ma il lavoro mi piace.",
+          "fr": "Il n’est pas élevé, mais j’aime mon travail.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.it.acquisti",
+      "title": "Alla cassa",
+      "where": {
+        "fr": "Dans une boutique de Rome",
+        "en": "In a shop in Rome"
+      },
+      "words": [
+        "voc.it.achats.prezzo",
+        "voc.it.achats.sconto",
+        "exp.it.achats.posso-pagare-con-carta",
+        "voc.it.achats.contanti",
+        "voc.it.achats.scontrino"
+      ],
+      "lines": [
+        {
+          "who": "samira",
+          "text": "Qual è il [prezzo] di questa borsa?",
+          "fr": "Quel est le prix de ce sac ?",
+          "refs": [
+            "voc.it.achats.prezzo"
+          ]
+        },
+        {
+          "who": "gennaro",
+          "text": "Sessanta euro, ma oggi c'è uno [sconto].",
+          "fr": "Soixante euros, mais il y a une remise aujourd’hui.",
+          "refs": [
+            "voc.it.achats.sconto"
+          ]
+        },
+        {
+          "who": "samira",
+          "text": "Bene! [Posso pagare con la carta?]",
+          "fr": "Bien ! Puis-je payer par carte ?",
+          "refs": [
+            "exp.it.achats.posso-pagare-con-carta"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "gennaro",
+          "text": "Certo, signora. Ma se paga in [contanti], è meglio.",
+          "fr": "Bien sûr, madame. Mais si vous payez en liquide, c’est mieux.",
+          "refs": [
+            "voc.it.achats.contanti"
+          ]
+        },
+        {
+          "who": "samira",
+          "text": "Va bene, pago in contanti.",
+          "fr": "D’accord, je paie en liquide.",
+          "refs": []
+        },
+        {
+          "who": "gennaro",
+          "text": "Ecco lo [scontrino]. Arrivederci!",
+          "fr": "Voici le ticket de caisse. Au revoir !",
+          "refs": [
+            "voc.it.achats.scontrino"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.it.affitto",
+      "title": "L'appartamento",
+      "where": {
+        "fr": "Devant un immeuble de Catane",
+        "en": "In front of a building in Catania"
+      },
+      "words": [
+        "voc.it.maison.appartamento",
+        "voc.it.maison.affitto",
+        "voc.it.maison.ascensore",
+        "voc.it.maison.balcone",
+        "voc.it.logement.bolletta"
+      ],
+      "lines": [
+        {
+          "who": "rosalia",
+          "text": "Buongiorno! Cerco un [appartamento] in [affitto].",
+          "fr": "Bonjour ! Je cherche un appartement à louer.",
+          "refs": [
+            "voc.it.maison.appartamento",
+            "voc.it.maison.affitto"
+          ]
+        },
+        {
+          "who": "efisio",
+          "text": "Ce n'è uno al terzo piano, c'è l'[ascensore].",
+          "fr": "Il y en a un au troisième étage, il y a un ascenseur.",
+          "refs": [
+            "voc.it.maison.ascensore"
+          ]
+        },
+        {
+          "who": "rosalia",
+          "text": "Bello! C'è anche un [balcone]?",
+          "fr": "Super ! Y a-t-il aussi un balcon ?",
+          "refs": [
+            "voc.it.maison.balcone"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "efisio",
+          "text": "Sì, è grande e luminoso.",
+          "fr": "Oui, il est grand et lumineux.",
+          "refs": []
+        },
+        {
+          "who": "rosalia",
+          "text": "E la [bolletta] della luce?",
+          "fr": "Et la facture d’électricité ?",
+          "refs": [
+            "voc.it.logement.bolletta"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "efisio",
+          "text": "La paga lei, ma le altre spese sono incluse.",
+          "fr": "C’est vous qui la payez, mais les autres charges sont comprises.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "scene.it.indicazioni",
+      "title": "Dov'è il museo?",
+      "where": {
+        "fr": "Dans une rue d’Urbania",
+        "en": "In a street in Urbania"
+      },
+      "words": [
+        "exp.it.direzioni.e-lontano",
+        "voc.it.lieux.strada",
+        "voc.it.direzioni.incrocio",
+        "voc.it.direzioni.semaforo",
+        "voc.it.lieux.chiesa"
+      ],
+      "lines": [
+        {
+          "who": "gennaro",
+          "text": "Scusi, [è lontano da qui?] Cerco il museo.",
+          "fr": "Excusez-moi, est-ce loin d’ici ? Je cherche le musée.",
+          "refs": [
+            "exp.it.direzioni.e-lontano"
+          ]
+        },
+        {
+          "who": "samira",
+          "text": "No, è vicino. Continui su questa [strada].",
+          "fr": "Non, c’est près. Continuez sur cette rue.",
+          "refs": [
+            "voc.it.lieux.strada"
+          ]
+        },
+        {
+          "who": "samira",
+          "text": "Al primo [incrocio] giri a destra.",
+          "fr": "Au premier carrefour, tournez à droite.",
+          "refs": [
+            "voc.it.direzioni.incrocio"
+          ]
+        },
+        {
+          "who": "gennaro",
+          "text": "E dopo?",
+          "fr": "Et ensuite ?",
+          "refs": []
+        },
+        {
+          "who": "samira",
+          "text": "Dopo il [semaforo] vede la [chiesa]. Il museo è lì.",
+          "fr": "Après le feu, vous voyez l’église. Le musée est là.",
+          "refs": [
+            "voc.it.direzioni.semaforo",
+            "voc.it.lieux.chiesa"
+          ]
+        },
+        {
+          "who": "gennaro",
+          "text": "Grazie mille!",
+          "fr": "Merci beaucoup !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.it.tempo-libero",
+      "title": "Che fai nel tempo libero?",
+      "where": {
+        "fr": "Au parc de Bergame",
+        "en": "In a park in Bergamo"
+      },
+      "words": [
+        "exp.it.loisirs.che-fai-nel-tempo-libero",
+        "voc.it.loisirs.musica",
+        "voc.it.loisirs.concerto",
+        "exp.it.loisirs.ti-va-di",
+        "exp.it.loisirs.volentieri"
+      ],
+      "lines": [
+        {
+          "who": "tommaso",
+          "text": "[Che fai nel tempo libero?]",
+          "fr": "Que fais-tu pendant ton temps libre ?",
+          "refs": [
+            "exp.it.loisirs.che-fai-nel-tempo-libero"
+          ]
+        },
+        {
+          "who": "elda",
+          "text": "Ascolto [musica] e vado ai concerti.",
+          "fr": "J’écoute de la musique et je vais aux concerts.",
+          "refs": [
+            "voc.it.loisirs.musica"
+          ]
+        },
+        {
+          "who": "tommaso",
+          "text": "Sabato c'è un [concerto] in piazza. [Ti va di venire?]",
+          "fr": "Samedi, il y a un concert sur la place. Ça te dit de venir ?",
+          "refs": [
+            "voc.it.loisirs.concerto",
+            "exp.it.loisirs.ti-va-di"
+          ]
+        },
+        {
+          "who": "elda",
+          "text": "[Volentieri!] A che ora?",
+          "fr": "Avec plaisir ! À quelle heure ?",
+          "refs": [
+            "exp.it.loisirs.volentieri"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "tommaso",
+          "text": "Alle otto di sera. Ci vediamo davanti alla fontana.",
+          "fr": "À huit heures du soir. On se retrouve devant la fontaine.",
+          "refs": []
+        },
+        {
+          "who": "elda",
+          "text": "Perfetto, a sabato!",
+          "fr": "Parfait, à samedi !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.it.routine",
+      "title": "Ogni giorno",
+      "where": {
+        "fr": "Dans la cuisine de Samira",
+        "en": "In Samira's kitchen"
+      },
+      "words": [
+        "exp.it.routine.a-che-ora-ti-svegli",
+        "voc.it.routine.sveglia",
+        "exp.it.routine.di-solito",
+        "voc.it.maison.doccia",
+        "voc.it.routine.abitudine"
+      ],
+      "lines": [
+        {
+          "who": "rosalia",
+          "text": "[A che ora ti svegli?]",
+          "fr": "À quelle heure te réveilles-tu ?",
+          "refs": [
+            "exp.it.routine.a-che-ora-ti-svegli"
+          ]
+        },
+        {
+          "who": "samira",
+          "text": "La [sveglia] suona alle sei e mezza.",
+          "fr": "Le réveil sonne à six heures et demie.",
+          "refs": [
+            "voc.it.routine.sveglia"
+          ]
+        },
+        {
+          "who": "samira",
+          "text": "[Di solito mi alzo alle sette.] Poi faccio la [doccia].",
+          "fr": "D’habitude, je me lève à sept heures. Ensuite, je prends une douche.",
+          "refs": [
+            "exp.it.routine.di-solito",
+            "voc.it.maison.doccia"
+          ]
+        },
+        {
+          "who": "rosalia",
+          "text": "Hai qualche [abitudine] strana?",
+          "fr": "As-tu des habitudes étranges ?",
+          "refs": [
+            "voc.it.routine.abitudine"
+          ]
+        },
+        {
+          "who": "samira",
+          "text": "Sì, bevo sempre un bicchiere d'acqua prima del caffè.",
+          "fr": "Oui, je bois toujours un verre d’eau avant le café.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.it.vacanza",
+      "title": "In albergo",
+      "where": {
+        "fr": "À l’hôtel d’Efisio, en Sardaigne",
+        "en": "At Efisio's hotel, Sardinia"
+      },
+      "words": [
+        "voc.it.voyage.prenotazione",
+        "exp.it.voyage.quante-notti",
+        "voc.it.voyage.vacanza",
+        "voc.it.voyage.spiaggia",
+        "voc.it.voyage.isola"
+      ],
+      "lines": [
+        {
+          "who": "elda",
+          "text": "Buonasera! Ho una [prenotazione] a nome Bianchi.",
+          "fr": "Bonsoir ! J’ai une réservation au nom de Bianchi.",
+          "refs": [
+            "voc.it.voyage.prenotazione"
+          ]
+        },
+        {
+          "who": "efisio",
+          "text": "Benvenuta! [Per quante notti?]",
+          "fr": "Bienvenue ! Pour combien de nuits ?",
+          "refs": [
+            "exp.it.voyage.quante-notti"
+          ]
+        },
+        {
+          "who": "elda",
+          "text": "Tre notti. Sono in [vacanza].",
+          "fr": "Trois nuits. Je suis en vacances.",
+          "refs": [
+            "voc.it.voyage.vacanza"
+          ]
+        },
+        {
+          "who": "efisio",
+          "text": "La [spiaggia] è a due minuti a piedi.",
+          "fr": "La plage est à deux minutes à pied.",
+          "refs": [
+            "voc.it.voyage.spiaggia"
+          ]
+        },
+        {
+          "who": "elda",
+          "text": "Che bello! Posso visitare tutta l'[isola]?",
+          "fr": "Super ! Puis-je visiter toute l’île ?",
+          "refs": [
+            "voc.it.voyage.isola"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "efisio",
+          "text": "Certo! Le do una mappa.",
+          "fr": "Bien sûr ! Je vous donne une carte.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.it.banca",
+      "title": "In banca",
+      "where": {
+        "fr": "Dans une banque de Rome",
+        "en": "In a bank in Rome"
+      },
+      "words": [
+        "voc.it.administration.appuntamento",
+        "voc.it.administration.documento",
+        "voc.it.administration.modulo",
+        "voc.it.administration.firma",
+        "exp.it.administration.dove-devo-firmare"
+      ],
+      "lines": [
+        {
+          "who": "rosalia",
+          "text": "Buongiorno, ho un [appuntamento] alle dieci.",
+          "fr": "Bonjour, j’ai un rendez-vous à dix heures.",
+          "refs": [
+            "voc.it.administration.appuntamento"
+          ]
+        },
+        {
+          "who": "gennaro",
+          "text": "Prego, si accomodi. Ha un [documento]?",
+          "fr": "Je vous en prie, asseyez-vous. Avez-vous une pièce d’identité ?",
+          "refs": [
+            "voc.it.administration.documento"
+          ]
+        },
+        {
+          "who": "rosalia",
+          "text": "Sì, ecco il passaporto. Devo compilare un [modulo]?",
+          "fr": "Oui, voici mon passeport. Dois-je remplir un formulaire ?",
+          "refs": [
+            "voc.it.administration.modulo"
+          ]
+        },
+        {
+          "who": "gennaro",
+          "text": "Sì, compili questo. Poi metta la [firma] qui.",
+          "fr": "Oui, remplissez celui-ci. Ensuite, mettez votre signature ici.",
+          "refs": [
+            "voc.it.administration.firma"
+          ]
+        },
+        {
+          "who": "rosalia",
+          "text": "[Dove devo firmare?] Qui?",
+          "fr": "Où dois-je signer ? Ici ?",
+          "refs": [
+            "exp.it.administration.dove-devo-firmare"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "gennaro",
+          "text": "Esatto. Grazie, ha finito.",
+          "fr": "Exact. Merci, vous avez terminé.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.it.emozioni",
+      "title": "Come ti senti?",
+      "where": {
+        "fr": "Dans la maison d’Elda, dans les Dolomites",
+        "en": "In Elda's house, the Dolomites"
+      },
+      "words": [
+        "exp.it.emotions.come-ti-senti",
+        "voc.it.corps.stanco",
+        "voc.it.emotions.preoccupato",
+        "exp.it.emotions.non-ti-preoccupare",
+        "voc.it.emotions.felice"
+      ],
+      "lines": [
+        {
+          "who": "samira",
+          "text": "[Come ti senti?] Hai una faccia triste.",
+          "fr": "Comment te sens-tu ? Tu as l’air triste.",
+          "refs": [
+            "exp.it.emotions.come-ti-senti"
+          ]
+        },
+        {
+          "who": "elda",
+          "text": "Sono [stanca] e anche un po' [preoccupata].",
+          "fr": "Je suis fatiguée et aussi un peu inquiète.",
+          "refs": [
+            "voc.it.corps.stanco",
+            "voc.it.emotions.preoccupato"
+          ]
+        },
+        {
+          "who": "samira",
+          "text": "[Non ti preoccupare!] Domani è un altro giorno.",
+          "fr": "Ne t’inquiète pas ! Demain est un autre jour.",
+          "refs": [
+            "exp.it.emotions.non-ti-preoccupare"
+          ]
+        },
+        {
+          "who": "elda",
+          "text": "Hai ragione. Con te mi sento sempre meglio.",
+          "fr": "Tu as raison. Avec toi, je me sens toujours mieux.",
+          "refs": [],
+          "mood": "content"
+        },
+        {
+          "who": "samira",
+          "text": "Dai, sorridi! Sei [felice] di vedermi?",
+          "fr": "Allez, souris ! Es-tu contente de me voir ?",
+          "refs": [
+            "voc.it.emotions.felice"
+          ]
+        },
+        {
+          "who": "elda",
+          "text": "Sì, tanto!",
+          "fr": "Oui, beaucoup !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.it.universita",
+      "title": "All'università",
+      "where": {
+        "fr": "Devant la bibliothèque, à Bergame",
+        "en": "In front of the library, Bergamo"
+      },
+      "words": [
+        "voc.it.etudes.studente",
+        "voc.it.etudes.esame",
+        "voc.it.etudes.difficile",
+        "voc.it.etudes.biblioteca",
+        "exp.it.etudes.non-ho-capito"
+      ],
+      "lines": [
+        {
+          "who": "tommaso",
+          "text": "Sono [studente] di storia. E tu?",
+          "fr": "Je suis étudiant en histoire. Et toi ?",
+          "refs": [
+            "voc.it.etudes.studente"
+          ]
+        },
+        {
+          "who": "samira",
+          "text": "Anch'io! Domani ho un [esame] molto [difficile].",
+          "fr": "Moi aussi ! Demain, j’ai un examen très difficile.",
+          "refs": [
+            "voc.it.etudes.esame",
+            "voc.it.etudes.difficile"
+          ]
+        },
+        {
+          "who": "tommaso",
+          "text": "Studi nella [biblioteca] qui davanti?",
+          "fr": "Tu étudies à la bibliothèque, juste en face ?",
+          "refs": [
+            "voc.it.etudes.biblioteca"
+          ]
+        },
+        {
+          "who": "samira",
+          "text": "Sì, ma oggi è chiusa.",
+          "fr": "Oui, mais elle est fermée aujourd’hui.",
+          "refs": []
+        },
+        {
+          "who": "tommaso",
+          "text": "Allora studiamo da me.",
+          "fr": "Alors étudions chez moi.",
+          "refs": []
+        },
+        {
+          "who": "samira",
+          "text": "Grazie! Ma [non ho capito] la lezione di ieri. Puoi spiegarmi?",
+          "fr": "Merci ! Mais je n’ai pas compris le cours d’hier. Peux-tu m’expliquer ?",
+          "refs": [
+            "exp.it.etudes.non-ho-capito"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.it.abitudini",
+      "title": "Al bar",
+      "where": {
+        "fr": "Au bar de Tommaso, à Bergame",
+        "en": "At Tommaso's bar, Bergamo"
+      },
+      "words": [
+        "voc.it.indefiniti.sempre",
+        "voc.it.indefiniti.spesso",
+        "voc.it.indefiniti.mai",
+        "voc.it.indefiniti.qualcosa",
+        "voc.it.indefiniti.niente"
+      ],
+      "lines": [
+        {
+          "who": "efisio",
+          "text": "Mangi [sempre] qui?",
+          "fr": "Tu manges toujours ici ?",
+          "refs": [
+            "voc.it.indefiniti.sempre"
+          ]
+        },
+        {
+          "who": "rosalia",
+          "text": "[Spesso]. E tu?",
+          "fr": "Souvent. Et toi ?",
+          "refs": [
+            "voc.it.indefiniti.spesso"
+          ]
+        },
+        {
+          "who": "efisio",
+          "text": "Anch'io, ma non bevo [mai] caffè la sera.",
+          "fr": "Moi aussi, mais je ne bois jamais de café le soir.",
+          "refs": [
+            "voc.it.indefiniti.mai"
+          ]
+        },
+        {
+          "who": "rosalia",
+          "text": "Vuoi [qualcosa]?",
+          "fr": "Tu veux quelque chose ?",
+          "refs": [
+            "voc.it.indefiniti.qualcosa"
+          ]
+        },
+        {
+          "who": "efisio",
+          "text": "No, grazie, [niente].",
+          "fr": "Non, merci, rien.",
+          "refs": [
+            "voc.it.indefiniti.niente"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.it.mercato",
+      "title": "Al mercato",
+      "where": {
+        "fr": "Au marché de Naples",
+        "en": "At the market in Naples"
+      },
+      "words": [
+        "voc.it.achats.chilo",
+        "voc.it.achats.macelleria",
+        "voc.it.achats.sacchetto",
+        "voc.it.achats.resto",
+        "voc.it.achats.panetteria"
+      ],
+      "lines": [
+        {
+          "who": "samira",
+          "text": "Mi dà un [chilo] di carne, per favore?",
+          "fr": "Pouvez-vous me donner un kilo de viande, s’il vous plaît ?",
+          "refs": [
+            "voc.it.achats.chilo"
+          ]
+        },
+        {
+          "who": "gennaro",
+          "text": "Subito! Questa è la migliore [macelleria] del mercato.",
+          "fr": "Tout de suite ! C’est la meilleure boucherie du marché.",
+          "refs": [
+            "voc.it.achats.macelleria"
+          ]
+        },
+        {
+          "who": "gennaro",
+          "text": "Ecco il [sacchetto]. Sono dieci euro.",
+          "fr": "Voici le sac. Ça fait dix euros.",
+          "refs": [
+            "voc.it.achats.sacchetto"
+          ]
+        },
+        {
+          "who": "samira",
+          "text": "Ecco venti euro.",
+          "fr": "Voici vingt euros.",
+          "refs": []
+        },
+        {
+          "who": "gennaro",
+          "text": "Ecco il [resto]. C'è una buona [panetteria] qui accanto!",
+          "fr": "Voici la monnaie. Il y a une bonne boulangerie juste à côté !",
+          "refs": [
+            "voc.it.achats.resto",
+            "voc.it.achats.panetteria"
+          ],
+          "mood": "content"
+        }
+      ]
+    }
+  ]
+}
