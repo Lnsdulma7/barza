@@ -1,0 +1,765 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.a2.menage",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Ménage et vie à la maison"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:menage"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : vocabulaire A2 (russe standard), sans leçon."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (2 relecteurs + rétro-traduction à l’aveugle, non natifs) : corrections appliquées (traductions, exemples, doublons)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.uborka",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "уборка",
+      "fr": "ménage, rangement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Сегодня у нас уборка.",
+          "fr": "Aujourd'hui, c'est le ménage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.pylesos",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "пылесос",
+      "fr": "aspirateur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Пылесос стоит в шкафу.",
+          "fr": "L'aspirateur est dans l'armoire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.shvabra",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "швабра",
+      "fr": "balai à franges",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Швабра стоит в углу.",
+          "fr": "Le balai à franges est dans le coin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.venik",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "веник",
+      "fr": "balai",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Возьми веник и подмети пол.",
+          "fr": "Prends le balai et balaie le sol."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.vedro",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "ведро",
+      "fr": "seau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "В ведре чистая вода.",
+          "fr": "Il y a de l'eau propre dans le seau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.stiralnaya-mashina",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "стиральная машина",
+      "fr": "machine à laver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Стиральная машина сломалась.",
+          "fr": "La machine à laver est en panne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.utyug",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "утюг",
+      "fr": "fer à repasser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Утюг горячий.",
+          "fr": "Le fer est chaud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.posuda",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "посуда",
+      "fr": "vaisselle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я мою посуду.",
+          "fr": "Je fais la vaisselle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.musor",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "мусор",
+      "fr": "ordures",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Вынеси мусор, пожалуйста.",
+          "fr": "Sors les ordures, s'il te plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.pol",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "пол",
+      "fr": "sol, plancher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Пол грязный.",
+          "fr": "Le sol est sale."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.potolok",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "потолок",
+      "fr": "plafond",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Потолок белый.",
+          "fr": "Le plafond est blanc."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.stena",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "стена",
+      "fr": "mur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "На стене висит картина.",
+          "fr": "Un tableau est accroché au mur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.lestnitsa",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "лестница",
+      "fr": "escalier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Лестница очень узкая.",
+          "fr": "L'escalier est très étroit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.podval",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "подвал",
+      "fr": "cave",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "В подвале хранится картошка.",
+          "fr": "Les pommes de terre sont gardées à la cave."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.cherdak",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "чердак",
+      "fr": "grenier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Старые вещи лежат на чердаке.",
+          "fr": "Les vieilles affaires sont au grenier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.krysha",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "крыша",
+      "fr": "toit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Крыша красная.",
+          "fr": "Le toit est rouge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.zabor",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "забор",
+      "fr": "clôture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Вокруг дома забор.",
+          "fr": "Il y a une clôture autour de la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.vorota",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "ворота",
+      "fr": "portail",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Ворота открыты.",
+          "fr": "Le portail est ouvert."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.pechka",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "печка",
+      "fr": "poêle, fourneau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Зимой мы топим печку.",
+          "fr": "En hiver, nous chauffons le poêle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.drova",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "дрова",
+      "fr": "bois de chauffage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Нам нужны дрова.",
+          "fr": "Il nous faut du bois de chauffage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.stirka",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "стирка",
+      "fr": "lessive",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Сегодня стирка.",
+          "fr": "Aujourd'hui, c'est la lessive."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.remont",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "ремонт",
+      "fr": "travaux, réparation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "В квартире ремонт.",
+          "fr": "L'appartement est en travaux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.instrument",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "инструмент",
+      "fr": "outil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Где мои инструменты?",
+          "fr": "Où sont mes outils ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.lampochka",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "лампочка",
+      "fr": "ampoule",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Лампочка перегорела.",
+          "fr": "L'ampoule a grillé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.rozetka",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "розетка",
+      "fr": "prise électrique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Розетка не работает.",
+          "fr": "La prise ne fonctionne pas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.podmetat",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "подметать",
+      "fr": "balayer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "подметаю"
+      },
+      "examples": [
+        {
+          "text": "Я подметаю пол.",
+          "fr": "Je balaie le sol."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.stirat",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "стирать",
+      "fr": "laver (le linge)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "стираю"
+      },
+      "examples": [
+        {
+          "text": "Я стираю рубашки.",
+          "fr": "Je lave des chemises."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.gladit",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "гладить",
+      "fr": "repasser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "глажу"
+      },
+      "examples": [
+        {
+          "text": "Я глажу платье.",
+          "fr": "Je repasse une robe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.chinit",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "чинить",
+      "fr": "réparer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "чиню",
+        "s3": "чинит"
+      },
+      "examples": [
+        {
+          "text": "Папа чинит стул.",
+          "fr": "Papa répare la chaise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.topit",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "топить",
+      "fr": "chauffer (un poêle)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "топлю"
+      },
+      "examples": [
+        {
+          "text": "Я топлю печку.",
+          "fr": "Je chauffe le poêle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.vybrasyvat",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "выбрасывать",
+      "fr": "jeter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "выбрасываю"
+      },
+      "examples": [
+        {
+          "text": "Я выбрасываю старые газеты.",
+          "fr": "Je jette les vieux journaux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.veshat",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "вешать",
+      "fr": "accrocher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "вешаю"
+      },
+      "examples": [
+        {
+          "text": "Я вешаю картину.",
+          "fr": "J'accroche un tableau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.teplyy",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "тёплый",
+      "fr": "chaud, tiède",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "тёплая"
+      },
+      "examples": [
+        {
+          "text": "Это тёплая комната.",
+          "fr": "C'est une pièce bien chauffée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.menage.uyutnyy",
+      "level": "A2",
+      "tags": [
+        "theme:menage"
+      ],
+      "text": "уютный",
+      "fr": "douillet, cosy",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "уютная"
+      },
+      "examples": [
+        {
+          "text": "У нас уютная кухня.",
+          "fr": "Nous avons une cuisine chaleureuse."
+        }
+      ]
+    }
+  ]
+}

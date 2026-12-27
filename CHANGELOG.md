@@ -7,6 +7,14 @@
 - Reconstituer une phrase : les mots se posent sur un grand plateau. Réponse choisie en beige (le rouge est réservé à l'erreur).
 - Tailles calées sur la hauteur de l'écran, avec des réglages pour les petits téléphones et le clavier ouvert (src/ui/exercice/).
 
+## 0.287.21 — 2026-12-27 — Roumain C1 : vocabulaire
+
+- Vocabulaire roumain C1 : 8 packs, environ 630 entrées, relus par un agent indépendant.
+
+## 0.287.20 — 2026-12-27 — Allemand A1, A2 et B1 : plus de phrases
+
+- Allemand A1, A2 et B1 : 7 packs de phrases et de constructions fixes (famille, lieux, questions, passé et futur, comparaisons, verbes à complément, courriers), 244 entrées, relus par un agent indépendant.
+
 ## 0.287.19 — 2026-12-27 — Roumain A2, B1 et B2 : vocabulaire complété
 
 - Vocabulaire roumain : A2 (610), B1 (620) et B2 (619) entrées, relus par des agents indépendants.

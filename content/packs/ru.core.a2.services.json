@@ -1,0 +1,737 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.a2.services",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Banque, poste et services"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:services"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : vocabulaire A2 (russe standard), sans leçon."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (2 relecteurs + rétro-traduction à l’aveugle, non natifs) : corrections appliquées (traductions, exemples, doublons)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.bankomat",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "банкомат",
+      "fr": "distributeur de billets",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Где здесь банкомат?",
+          "fr": "Où y a-t-il un distributeur ici ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.schet",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "счёт",
+      "fr": "compte (bancaire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "У меня есть счёт в банке.",
+          "fr": "J'ai un compte en banque."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.kredit",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "кредит",
+      "fr": "crédit, prêt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мы взяли кредит.",
+          "fr": "Nous avons pris un crédit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.kurs",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "курс",
+      "fr": "taux de change, cours",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Какой сегодня курс?",
+          "fr": "Quel est le taux de change aujourd'hui ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.posylka",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "посылка",
+      "fr": "colis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я отправляю посылку маме.",
+          "fr": "J'envoie un colis à maman."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.konvert",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "конверт",
+      "fr": "enveloppe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Положи письмо в конверт.",
+          "fr": "Mets la lettre dans l'enveloppe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.marka",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "марка",
+      "fr": "timbre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Дайте две марки.",
+          "fr": "Donnez-moi deux timbres."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.otkrytka",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "открытка",
+      "fr": "carte postale",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я пишу открытку другу.",
+          "fr": "J'écris une carte postale à un ami."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.indeks",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "индекс",
+      "fr": "code postal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Напишите индекс.",
+          "fr": "Écrivez le code postal."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.parikmakherskaya",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "парикмахерская",
+      "fr": "salon de coiffure",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я иду в парикмахерскую.",
+          "fr": "Je vais chez le coiffeur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.prachechnaya",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "прачечная",
+      "fr": "laverie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Прачечная рядом с домом.",
+          "fr": "La laverie est à côté de la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.remont-obuvi",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "ремонт обуви",
+      "fr": "cordonnerie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Ремонт обуви закрыт.",
+          "fr": "La cordonnerie est fermée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.khimchistka",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "химчистка",
+      "fr": "pressing",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Куртку нужно сдать в химчистку.",
+          "fr": "La veste doit aller au pressing."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.politsiya",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "полиция",
+      "fr": "police",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Позвони в полицию.",
+          "fr": "Appelle la police."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.telefon",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "телефон",
+      "fr": "téléphone",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мой телефон не работает.",
+          "fr": "Mon téléphone ne marche pas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.spravka",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "справка",
+      "fr": "attestation, renseignement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мне нужна справка.",
+          "fr": "J'ai besoin d'une attestation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.zayavlenie",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "заявление",
+      "fr": "demande écrite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Напишите заявление.",
+          "fr": "Écrivez une demande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.kopiya",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "копия",
+      "fr": "copie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Сделайте копию паспорта.",
+          "fr": "Faites une copie du passeport."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.kseroks",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "ксерокс",
+      "fr": "photocopieuse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Где здесь ксерокс?",
+          "fr": "Où y a-t-il une photocopieuse ici ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.kvitantsiya",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "квитанция",
+      "fr": "reçu, avis de paiement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Вот квитанция об оплате.",
+          "fr": "Voici le reçu de paiement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.nalog",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "налог",
+      "fr": "impôt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мы платим налоги.",
+          "fr": "Nous payons des impôts."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.strakhovka",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "страховка",
+      "fr": "assurance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "У меня есть страховка.",
+          "fr": "J'ai une assurance."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.otpravlyat",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "отправлять",
+      "fr": "envoyer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "отправляю"
+      },
+      "examples": [
+        {
+          "text": "Я отправляю письмо.",
+          "fr": "J'envoie une lettre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.poluchat",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "получать",
+      "fr": "recevoir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "получаю"
+      },
+      "examples": [
+        {
+          "text": "Я получаю посылку.",
+          "fr": "Je reçois un colis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.menyat",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "менять",
+      "fr": "changer, échanger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "меняю"
+      },
+      "examples": [
+        {
+          "text": "Я меняю деньги.",
+          "fr": "Je change de l'argent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.snimat",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "снимать",
+      "fr": "retirer (de l'argent)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "снимаю"
+      },
+      "examples": [
+        {
+          "text": "Я снимаю деньги в банкомате.",
+          "fr": "Je retire de l'argent au distributeur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.oplachivat",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "оплачивать",
+      "fr": "payer (une facture)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "оплачиваю"
+      },
+      "examples": [
+        {
+          "text": "Я оплачиваю счёт.",
+          "fr": "Je règle la facture."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.podpisyvat",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "подписывать",
+      "fr": "signer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "подписываю"
+      },
+      "examples": [
+        {
+          "text": "Я подписываю документ.",
+          "fr": "Je signe un document."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.zapisyvatsya",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "записываться",
+      "fr": "s'inscrire, prendre rendez-vous",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "записываюсь"
+      },
+      "examples": [
+        {
+          "text": "Я записываюсь к врачу.",
+          "fr": "Je prends rendez-vous chez le médecin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.srochno",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "срочно",
+      "fr": "d'urgence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Мне срочно нужен врач.",
+          "fr": "J'ai besoin d'un médecin d'urgence."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.services.besplatno",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "бесплатно",
+      "fr": "gratuitement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Вход бесплатный.",
+          "fr": "L'entrée est gratuite."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.services.mne-nuzhna-spravka",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "Мне нужна справка.",
+      "fr": "J'ai besoin d'une attestation.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Здравствуйте, мне нужна справка.",
+          "fr": "Bonjour, j'ai besoin d'une attestation."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.services.kakoy-segodnya-kurs",
+      "level": "A2",
+      "tags": [
+        "theme:services"
+      ],
+      "text": "Какой сегодня курс?",
+      "fr": "Quel est le taux aujourd'hui ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Скажите, какой сегодня курс?",
+          "fr": "Dites-moi, quel est le taux aujourd'hui ?"
+        }
+      ]
+    }
+  ]
+}

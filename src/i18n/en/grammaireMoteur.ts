@@ -29,6 +29,10 @@ export const grammaireMoteur = {
     rutemps: { title: 'Tenses', summary: 'Present, past, future: when and how to say what happens.', topics: 'present, past, future' },
     rumodo: { title: 'Orders, wishes, conditions', summary: 'The imperative, the conditional and the subjunctive.', topics: 'imperative, бы' },
     rustructures: { title: 'Cases, aspects, linking', summary: 'The six cases, verb aspects and linking words.', topics: 'cases, aspects, который' },
+    frbase: { title: 'French basics', summary: 'Être, avoir, articles, gender, numbers, the time.', topics: 'to be, to have, the, there is' },
+    frtemps: { title: 'Tenses', summary: 'Present, past, future: when and how things happen.', topics: 'perfect tense, imperfect, future' },
+    frmode: { title: 'If, subjunctive and imperative', summary: 'Commands, wishes and hypotheses.', topics: 'imperative, subjunctive, conditional' },
+    frstructures: { title: 'Pronouns, agreement, linking', summary: 'Pronouns, participle agreement, relative clauses and linking words.', topics: 'pronouns, y and en, relatives' },
   },
   instructions: {
     cloze: 'Complete the sentence',
