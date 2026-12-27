@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.276.3 — 2026-12-27 — Allemand : packs Maison, Verbes et Lieux A1
+
+- Packs A1 allemand Maison (31 entrées, leçon des trois genres), Verbes courants (30, leçon du présent régulier) et Lieux et ville (34, leçon « es gibt ») avec 18 exercices ; relecture indépendante et aller-retour de traduction faits.
+
 ## 0.276.2 — 2026-12-27 — Allemand : packs Nourriture et Nombres A1
 
 - Packs A1 allemand Nourriture et boissons (36 entrées, leçon « möchten ») et Nombres et heure (30 entrées, leçon « l’heure ») avec 12 exercices ; relecture indépendante et aller-retour de traduction faits.
