@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.287.13 — 2026-12-27 — Anglais : 600 mots et expressions au moins par niveau
+
+- Vocabulaire anglais complété : A1 +28, A2 +213, B1 +212, C1 630 (8 packs) et C2 627 (8 packs) ; tous les niveaux A1 à C2 dépassent 600 entrées. Packs relus par des agents indépendants.
+
 ## 0.287.12 — 2026-12-27 — Italien A1 : 10 packs de plus (A1 à 611 mots)
 
 - Italien A1 : animaux, fruits et légumes, mois, métiers, adjectifs, objets, verbes, en ville, expressions, à table (+170 mots, relecture indépendante)
