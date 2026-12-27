@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.287.14 — 2026-12-27 — Italien A2 : 14 packs de plus (A2 à 618 mots)
+
+- Italien A2 : nature, cuisine, magasins, école, musique, corps, aéroport, maison, caractère, adverbes, banque, restaurant, numérique, sport, mesures (+310 mots, relecture indépendante)
+
 ## 0.287.13 — 2026-12-27 — Allemand B1 : lot 3
 
 - Allemand B1 lot 3 : 8 packs (déménagement, santé, vacances, loisirs, bureau, cuisine, expressions de conversation), 91 entrées, relus par un agent indépendant.
