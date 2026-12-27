@@ -1,0 +1,1384 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ro",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "core.a1.temps",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Le temps, les jours et l'heure"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:temps"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 62 entrées. Relecture indépendante (agent relecteur, non natif) : accords, diacritiques, naturel, niveau et traductions vérifiés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.temps.zi",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "zi",
+      "fr": "jour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "ziua",
+        "pl": "zile"
+      },
+      "examples": [
+        {
+          "text": "Azi este o zi frumoasă.",
+          "fr": "Aujourd'hui, c'est une belle journée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.saptamana",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "săptămână",
+      "fr": "semaine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "săptămâna",
+        "pl": "săptămâni"
+      },
+      "examples": [
+        {
+          "text": "Lucrez cinci zile pe săptămână.",
+          "fr": "Je travaille cinq jours par semaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.an",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "an",
+      "fr": "an, année",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "anul",
+        "pl": "ani"
+      },
+      "examples": [
+        {
+          "text": "Anul acesta merg în Moldova.",
+          "fr": "Cette année, je vais en Moldavie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.ora",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "oră",
+      "fr": "heure",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "ora",
+        "pl": "ore"
+      },
+      "examples": [
+        {
+          "text": "Ce oră este?",
+          "fr": "Quelle heure est-il ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.minut",
+      "level": "A1",
+      "tags": [
+        "theme:temps",
+        "gram:genre-neutre"
+      ],
+      "text": "minut",
+      "fr": "minute",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "minutul",
+        "pl": "minute"
+      },
+      "examples": [
+        {
+          "text": "Aștept doar zece minute.",
+          "fr": "J'attends seulement dix minutes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.secunda",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "secundă",
+      "fr": "seconde",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "secunda",
+        "pl": "secunde"
+      },
+      "examples": [
+        {
+          "text": "Așteaptă o secundă!",
+          "fr": "Attends une seconde !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.dimineata",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "dimineață",
+      "fr": "matin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "dimineața",
+        "pl": "dimineți"
+      },
+      "examples": [
+        {
+          "text": "Dimineața beau cafea.",
+          "fr": "Le matin, je bois du café."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.seara",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "seară",
+      "fr": "soir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "seara",
+        "pl": "seri"
+      },
+      "examples": [
+        {
+          "text": "Seara mă uit la film.",
+          "fr": "Le soir, je regarde un film."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.noapte",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "noapte",
+      "fr": "nuit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "noaptea",
+        "pl": "nopți"
+      },
+      "examples": [
+        {
+          "text": "Noaptea dorm bine.",
+          "fr": "La nuit, je dors bien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.amiaza",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "amiază",
+      "fr": "midi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "amiaza",
+        "pl": "amiezi"
+      },
+      "examples": [
+        {
+          "text": "La amiază mănânc la cantină.",
+          "fr": "À midi, je mange à la cantine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.dupa-amiaza",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "după-amiază",
+      "fr": "après-midi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "după-amiaza",
+        "pl": "după-amiezi"
+      },
+      "examples": [
+        {
+          "text": "După-amiază merg la piață.",
+          "fr": "L'après-midi, je vais au marché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.weekend",
+      "level": "A1",
+      "tags": [
+        "theme:temps",
+        "gram:genre-neutre"
+      ],
+      "text": "weekend",
+      "fr": "week-end",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "weekendul",
+        "pl": "weekenduri"
+      },
+      "examples": [
+        {
+          "text": "Weekendul acesta merg la bunici.",
+          "fr": "Ce week-end, je vais chez mes grands-parents."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.data",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "dată",
+      "fr": "date",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "data",
+        "pl": "date"
+      },
+      "examples": [
+        {
+          "text": "Care este data de azi?",
+          "fr": "Quelle est la date d'aujourd'hui ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.ceas",
+      "level": "A1",
+      "tags": [
+        "theme:temps",
+        "gram:genre-neutre"
+      ],
+      "text": "ceas",
+      "fr": "montre, horloge",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "ceasul",
+        "pl": "ceasuri"
+      },
+      "examples": [
+        {
+          "text": "Ceasul meu merge bine.",
+          "fr": "Ma montre marche bien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.timp",
+      "level": "A1",
+      "tags": [
+        "theme:temps",
+        "gram:genre-neutre"
+      ],
+      "text": "timp",
+      "fr": "temps",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "timpul",
+        "pl": "timpuri"
+      },
+      "examples": [
+        {
+          "text": "Nu am timp acum.",
+          "fr": "Je n'ai pas le temps maintenant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.luni",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "luni",
+      "fr": "lundi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Luni merg la lucru.",
+          "fr": "Lundi, je vais travailler."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.marti",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "marți",
+      "fr": "mardi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Marți am curs de română.",
+          "fr": "Mardi, j'ai cours de roumain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.miercuri",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "miercuri",
+      "fr": "mercredi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Miercuri merg la piață.",
+          "fr": "Mercredi, je vais au marché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.joi",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "joi",
+      "fr": "jeudi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Joi vine bunica la noi.",
+          "fr": "Jeudi, grand-mère vient chez nous."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.vineri",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "vineri",
+      "fr": "vendredi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Vineri seara ieșim în oraș.",
+          "fr": "Vendredi soir, nous sortons en ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.sambata",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "sâmbătă",
+      "fr": "samedi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "sâmbăta",
+        "pl": "sâmbete"
+      },
+      "examples": [
+        {
+          "text": "Sâmbătă dorm până târziu.",
+          "fr": "Samedi, je dors tard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.duminica",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "duminică",
+      "fr": "dimanche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "duminica",
+        "pl": "duminici"
+      },
+      "examples": [
+        {
+          "text": "Duminică mergem la biserică.",
+          "fr": "Dimanche, nous allons à l'église."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.ianuarie",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ianuarie",
+      "fr": "janvier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "În ianuarie ninge mult.",
+          "fr": "En janvier, il neige beaucoup."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.februarie",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "februarie",
+      "fr": "février",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Februarie este o lună scurtă.",
+          "fr": "Février est un mois court."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.aprilie",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "aprilie",
+      "fr": "avril",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Aprilie este o lună frumoasă.",
+          "fr": "Avril est un beau mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.mai",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "mai",
+      "fr": "mai",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "În mai înfloresc florile.",
+          "fr": "En mai, les fleurs éclosent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.iunie",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "iunie",
+      "fr": "juin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "În iunie încep vacanțele.",
+          "fr": "En juin, les vacances commencent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.iulie",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "iulie",
+      "fr": "juillet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "În iulie este foarte cald.",
+          "fr": "En juillet, il fait très chaud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.august",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "august",
+      "fr": "août",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "În august merg la mare.",
+          "fr": "En août, je vais à la mer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.septembrie",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "septembrie",
+      "fr": "septembre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "În septembrie începe școala.",
+          "fr": "En septembre, l'école commence."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.octombrie",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "octombrie",
+      "fr": "octobre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "În octombrie cad frunzele.",
+          "fr": "En octobre, les feuilles tombent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.noiembrie",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "noiembrie",
+      "fr": "novembre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Noiembrie este o lună ploioasă.",
+          "fr": "Novembre est un mois pluvieux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.decembrie",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "decembrie",
+      "fr": "décembre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "În decembrie sărbătorim Crăciunul.",
+          "fr": "En décembre, nous fêtons Noël."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.vara",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "vară",
+      "fr": "été",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "vara",
+        "pl": "veri"
+      },
+      "examples": [
+        {
+          "text": "Vara merg la mare.",
+          "fr": "L'été, je vais à la mer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.toamna",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "toamnă",
+      "fr": "automne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "toamna",
+        "pl": "toamne"
+      },
+      "examples": [
+        {
+          "text": "Toamna culegem struguri.",
+          "fr": "En automne, nous cueillons les raisins."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.iarna",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "iarnă",
+      "fr": "hiver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "iarna",
+        "pl": "ierni"
+      },
+      "examples": [
+        {
+          "text": "Iarna ninge.",
+          "fr": "En hiver, il neige."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.vacanta",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "vacanță",
+      "fr": "vacances",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "vacanța",
+        "pl": "vacanțe"
+      },
+      "examples": [
+        {
+          "text": "Vara avem vacanță.",
+          "fr": "En été, nous avons des vacances."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.azi",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "azi",
+      "fr": "aujourd'hui",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Azi merg la piață.",
+          "fr": "Aujourd'hui, je vais au marché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.maine",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "mâine",
+      "fr": "demain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Mâine lucrez.",
+          "fr": "Demain, je travaille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.ieri",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ieri",
+      "fr": "hier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Ieri am fost acasă.",
+          "fr": "Hier, j'étais à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.acum",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "acum",
+      "fr": "maintenant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Acum mănânc.",
+          "fr": "Maintenant, je mange."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.devreme",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "devreme",
+      "fr": "tôt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Mă trezesc devreme.",
+          "fr": "Je me réveille tôt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.tarziu",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "târziu",
+      "fr": "tard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Ajung acasă târziu.",
+          "fr": "J'arrive tard à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.mereu",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "mereu",
+      "fr": "toujours",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Sunt mereu acasă duminica.",
+          "fr": "Je suis toujours à la maison le dimanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.niciodata",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "niciodată",
+      "fr": "jamais",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Nu mănânc niciodată carne.",
+          "fr": "Je ne mange jamais de viande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.uneori",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "uneori",
+      "fr": "parfois",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Uneori merg pe jos.",
+          "fr": "Parfois, je vais à pied."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.des",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "des",
+      "fr": "souvent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Merg des la bunici.",
+          "fr": "Je vais souvent chez mes grands-parents."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.apoi",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "apoi",
+      "fr": "ensuite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Mănânc, apoi plec.",
+          "fr": "Je mange, ensuite je pars."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.atunci",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "atunci",
+      "fr": "alors, à ce moment-là",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Atunci eram acasă.",
+          "fr": "À ce moment-là, j'étais à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.deja",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "deja",
+      "fr": "déjà",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Am mâncat deja.",
+          "fr": "J'ai déjà mangé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.inca",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "încă",
+      "fr": "encore, toujours",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Încă dorm.",
+          "fr": "Je dors encore."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.temps.curand",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "curând",
+      "fr": "bientôt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Vin curând.",
+          "fr": "J'arrive bientôt."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.temps.ce-ora-este",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "Ce oră este?",
+      "fr": "Quelle heure est-il ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Scuze, ce oră este?",
+          "fr": "Pardon, quelle heure est-il ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.temps.este-ora-trei",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "Este ora trei.",
+      "fr": "Il est trois heures.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Acum este ora trei.",
+          "fr": "Il est trois heures maintenant."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.temps.ce-zi-este-azi",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "Ce zi este azi?",
+      "fr": "Quel jour sommes-nous ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Ce zi este azi? Marți.",
+          "fr": "Quel jour sommes-nous ? Mardi."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.temps.in-fiecare-zi",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "în fiecare zi",
+      "fr": "tous les jours",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Beau cafea în fiecare zi.",
+          "fr": "Je bois du café tous les jours."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.temps.in-fiecare-dimineata",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "în fiecare dimineață",
+      "fr": "chaque matin",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Alerg în fiecare dimineață.",
+          "fr": "Je cours chaque matin."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.temps.la-pranz",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "la prânz",
+      "fr": "à midi (déjeuner)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "La prânz mănânc supă.",
+          "fr": "À midi, je mange de la soupe."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.temps.in-weekend",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "în weekend",
+      "fr": "le week-end",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "În weekend dorm mult.",
+          "fr": "Le week-end, je dors beaucoup."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.temps.ora-exacta",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ora exactă",
+      "fr": "l'heure exacte",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Care este ora exactă?",
+          "fr": "Quelle est l'heure exacte ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.temps.si-jumatate",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "și jumătate",
+      "fr": "et demie",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Este ora cinci și jumătate.",
+          "fr": "Il est cinq heures et demie."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.temps.fara-un-sfert",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "fără un sfert",
+      "fr": "moins le quart",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Este șase fără un sfert.",
+          "fr": "Il est six heures moins le quart."
+        }
+      ]
+    }
+  ]
+}

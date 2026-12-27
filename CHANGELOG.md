@@ -1,9 +1,29 @@
 # Changelog
 
-## 0.287.15 — 2026-12-27 — Espagnol : 600 mots et plus par niveau, de A1 à C2
+## 0.287.20 — 2026-12-27 — Espagnol : 600 mots et plus par niveau, de A1 à C2
 
 - 37 nouveaux packs de vocabulaire espagnol (espagnol d'Espagne) : A1 630, A2 641, B1 651, B2 995, C1 709 et C2 641 mots et expressions (niveaux C1 et C2 inaugurés). Thèmes : animaux, objets, verbes, adjectifs, technologie, sport, nature, politique, droit, science, médias, philosophie, psychologie, connecteurs, proverbes, idiotismes, registres, histoire, rhétorique, linguistique, argot, lexique scientifique.
 - Relecture indépendante par six relecteurs (non natifs) : erreurs de genre, de forme, de glose et d'exemple corrigées, entrées trop faciles ou douteuses retirées. Le bouton de signalement reste la voie de correction. Traductions dans les autres langues à venir (glossage en cours).
+
+## 0.287.19 — 2026-12-27 — Roumain A2, B1 et B2 : vocabulaire complété
+
+- Vocabulaire roumain : A2 (610), B1 (620) et B2 (619) entrées, relus par des agents indépendants.
+
+## 0.287.18 — 2026-12-27 — Italien B1 : 12 packs de plus (B1 à 620 mots)
+
+- Italien B1 : travail, société, sentiments, voiture, jardin, mode, histoire, verbes, expressions, adjectifs, ville, temps (+335 mots, relecture indépendante)
+
+## 0.287.17 — 2026-12-27 — Allemand A1 et A2 : phrases de tous les jours
+
+- Allemand A1 et A2 : 4 packs de phrases toutes faites (présentations, courses, projets, téléphone et administration), 145 entrées, relus par un agent indépendant.
+
+## 0.287.16 — 2026-12-27 — Roumain A1 : 17 packs de vocabulaire
+
+- Vocabulaire roumain A1 : 17 packs (salutations, nombres, couleurs, temps, famille, nourriture, maison, corps, vêtements, animaux, météo, ville, transports, verbes, mots utiles), 656 entrées, relues par un agent indépendant ; niveaux A1, A2 et C2 ajoutés au filtre de Mes cartes.
+
+## 0.287.15 — 2026-12-27 — Anglais : 600 mots et expressions au moins par niveau
+
+- Vocabulaire anglais complété : A1 +28, A2 +213, B1 +212, C1 630 (8 packs) et C2 627 (8 packs) ; tous les niveaux A1 à C2 dépassent 600 entrées. Packs relus par des agents indépendants.
 
 ## 0.287.14 — 2026-12-27 — Italien A2 : 14 packs de plus (A2 à 618 mots)
 
