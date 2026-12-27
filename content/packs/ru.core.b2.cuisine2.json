@@ -1,0 +1,634 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.b2.cuisine2",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Cuisine : ustensiles et gestes"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:cuisine2"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : cuisine et ustensiles de niveau B2 (russe standard), sans leçon."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : exemples reformulés et traductions précisées ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine2.kastryulya",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "кастрюля",
+      "fr": "casserole",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я ставлю кастрюлю на плиту.",
+          "fr": "Je pose la casserole sur la plaque."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine2.skovoroda",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "сковорода",
+      "fr": "poêle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Сковорода очень горячая.",
+          "fr": "La poêle est très chaude."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine2.dukhovka",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "духовка",
+      "fr": "four",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Пирог в духовке.",
+          "fr": "La tarte est au four."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine2.plita",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "плита",
+      "fr": "cuisinière, plaque",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Плита включена.",
+          "fr": "La plaque est allumée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine2.kholodilnik",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "холодильник",
+      "fr": "réfrigérateur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Молоко в холодильнике.",
+          "fr": "Le lait est au réfrigérateur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine2.miska",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "миска",
+      "fr": "bol, jatte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я наливаю суп в миску.",
+          "fr": "Je verse la soupe dans un bol."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine2.polovnik",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "половник",
+      "fr": "louche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Дай мне половник.",
+          "fr": "Donne-moi la louche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine2.nozh",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "нож",
+      "fr": "couteau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Нож очень острый.",
+          "fr": "Le couteau est très tranchant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine2.razdelochnaya-doska",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "разделочная доска",
+      "fr": "planche à découper",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я режу хлеб на разделочной доске.",
+          "fr": "Je coupe du pain sur la planche à découper."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine2.terka",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "тёрка",
+      "fr": "râpe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мне нужна тёрка.",
+          "fr": "J'ai besoin d'une râpe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine2.venchik",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "венчик",
+      "fr": "fouet de cuisine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Взбей яйца венчиком.",
+          "fr": "Bats les œufs au fouet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine2.testo",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "тесто",
+      "fr": "pâte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Тесто нужно замесить.",
+          "fr": "La pâte doit être pétrie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine2.muka",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "мука",
+      "fr": "farine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мне нужна мука.",
+          "fr": "J'ai besoin de farine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine2.drozhzhi",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "дрожжи",
+      "fr": "levure",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Добавьте дрожжи.",
+          "fr": "Ajoutez de la levure."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine2.smetana",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "сметана",
+      "fr": "crème aigre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Борщ подают со сметаной.",
+          "fr": "Le bortsch se sert avec de la crème aigre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine2.nachinka",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "начинка",
+      "fr": "garniture, farce",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Начинка очень вкусная.",
+          "fr": "La garniture est très bonne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine2.pirozhok",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "пирожок",
+      "fr": "petit pâté",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Бабушка печёт пирожки.",
+          "fr": "Grand-mère cuit des petits pâtés."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine2.pelmeni",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "пельмени",
+      "fr": "pelmenis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Мы лепим пельмени.",
+          "fr": "Nous façonnons des pelmenis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine2.bliny",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "блины",
+      "fr": "blinis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "На завтрак мы едим блины.",
+          "fr": "Au petit-déjeuner, nous mangeons des blinis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine2.mesit",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "месить",
+      "fr": "pétrir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "мешу"
+      },
+      "examples": [
+        {
+          "text": "Я мешу тесто.",
+          "fr": "Je pétris la pâte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine2.vzbivat",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "взбивать",
+      "fr": "battre, fouetter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "взбиваю"
+      },
+      "examples": [
+        {
+          "text": "Я взбиваю яйца.",
+          "fr": "Je bats les œufs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine2.tushit",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "тушить",
+      "fr": "braiser, mijoter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "тушу"
+      },
+      "examples": [
+        {
+          "text": "Я тушу овощи.",
+          "fr": "Je fais mijoter des légumes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine2.natirat",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "натирать",
+      "fr": "râper",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "натираю"
+      },
+      "examples": [
+        {
+          "text": "Я натираю сыр.",
+          "fr": "Je râpe du fromage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine2.solit",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "солить",
+      "fr": "saler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "солю"
+      },
+      "examples": [
+        {
+          "text": "Я солю суп.",
+          "fr": "Je sale la soupe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine2.peremeshivat",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "перемешивать",
+      "fr": "mélanger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "перемешиваю"
+      },
+      "examples": [
+        {
+          "text": "Я перемешиваю салат.",
+          "fr": "Je mélange la salade."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine2.razmorazhivat",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "размораживать",
+      "fr": "décongeler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "размораживаю"
+      },
+      "examples": [
+        {
+          "text": "Я размораживаю мясо.",
+          "fr": "Je décongèle de la viande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine2.nakryvat",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "накрывать",
+      "fr": "mettre (la table)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "накрываю"
+      },
+      "examples": [
+        {
+          "text": "Я накрываю на стол.",
+          "fr": "Je mets la table."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.cuisine2.retsept-ochen-prostoy",
+      "level": "B2",
+      "tags": [
+        "theme:cuisine2"
+      ],
+      "text": "Рецепт очень простой.",
+      "fr": "La recette est très simple.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Не бойтесь, рецепт очень простой.",
+          "fr": "N'ayez pas peur, la recette est très simple."
+        }
+      ]
+    }
+  ]
+}
