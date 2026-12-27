@@ -1,0 +1,852 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.a2.logement",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Logement"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:logement",
+      "gram:datif-accusatif"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 27 mots et expressions du logement et des positions, 1 leçon (prépositions à deux cas) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : aucune erreur certaine côté logement, 7 améliorations appliquées (hängen, contractions, exemples de über et neben, exercice liegt/legt, pluriel de Stock retiré) ; aller-retour de traduction à l'aveugle fait ; doute : Stock est régional (sud) face à Etage."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.logement.balkon",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "der Balkon",
+      "fr": "balcon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Balkone"
+      },
+      "examples": [
+        {
+          "text": "Wir frühstücken auf dem Balkon.",
+          "fr": "Nous prenons le petit-déjeuner sur le balcon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.logement.keller",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "der Keller",
+      "fr": "cave",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Keller"
+      },
+      "examples": [
+        {
+          "text": "Das Fahrrad steht im Keller.",
+          "fr": "Le vélo est à la cave."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.logement.dach",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "das Dach",
+      "fr": "toit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Dächer"
+      },
+      "examples": [
+        {
+          "text": "Auf dem Dach sitzt ein Vogel.",
+          "fr": "Un oiseau est posé sur le toit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.logement.boden",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "der Boden",
+      "fr": "sol, plancher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Böden"
+      },
+      "examples": [
+        {
+          "text": "Das Buch liegt auf dem Boden.",
+          "fr": "Le livre est par terre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.logement.wand",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "die Wand",
+      "fr": "mur (intérieur)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Wände"
+      },
+      "examples": [
+        {
+          "text": "An der Wand hängt ein Bild.",
+          "fr": "Un tableau est accroché au mur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.logement.bild",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "das Bild",
+      "fr": "image, tableau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Bilder"
+      },
+      "examples": [
+        {
+          "text": "Das Bild ist sehr schön.",
+          "fr": "Le tableau est très beau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.logement.regal",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "das Regal",
+      "fr": "étagère",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Regale"
+      },
+      "examples": [
+        {
+          "text": "Die Bücher stehen im Regal.",
+          "fr": "Les livres sont sur l’étagère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.logement.teppich",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "der Teppich",
+      "fr": "tapis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Teppiche"
+      },
+      "examples": [
+        {
+          "text": "Der Teppich liegt vor dem Sofa.",
+          "fr": "Le tapis est devant le canapé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.logement.vorhang",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "der Vorhang",
+      "fr": "rideau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Vorhänge"
+      },
+      "examples": [
+        {
+          "text": "Zieh bitte den Vorhang zu.",
+          "fr": "Tire le rideau, s’il te plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.logement.herd",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "der Herd",
+      "fr": "cuisinière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Herde"
+      },
+      "examples": [
+        {
+          "text": "Die Suppe steht auf dem Herd.",
+          "fr": "La soupe est sur la cuisinière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.logement.waschmaschine",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "die Waschmaschine",
+      "fr": "machine à laver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Waschmaschinen"
+      },
+      "examples": [
+        {
+          "text": "Die Waschmaschine ist kaputt.",
+          "fr": "La machine à laver est cassée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.logement.vermieter",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "der Vermieter",
+      "fr": "propriétaire (qui loue)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Vermieter"
+      },
+      "examples": [
+        {
+          "text": "Der Vermieter wohnt im Erdgeschoss.",
+          "fr": "Le propriétaire habite au rez-de-chaussée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.logement.erdgeschoss",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "das Erdgeschoss",
+      "fr": "rez-de-chaussée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Erdgeschosse"
+      },
+      "examples": [
+        {
+          "text": "Wir wohnen im Erdgeschoss.",
+          "fr": "Nous habitons au rez-de-chaussée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.logement.stock",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "der Stock",
+      "fr": "étage (surtout sud de l’Allemagne, Autriche, Suisse)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Ich wohne im dritten Stock.",
+          "fr": "J’habite au troisième étage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.logement.liegen",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "liegen",
+      "fr": "être couché, se trouver (à plat)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "liege",
+        "pres3sg": "liegt",
+        "partizip": "gelegen"
+      },
+      "examples": [
+        {
+          "text": "Das Buch liegt auf dem Tisch.",
+          "fr": "Le livre est sur la table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.logement.stehen",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "stehen",
+      "fr": "être debout, se trouver (droit)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "stehe",
+        "pres3sg": "steht",
+        "partizip": "gestanden"
+      },
+      "examples": [
+        {
+          "text": "Der Stuhl steht neben dem Tisch.",
+          "fr": "La chaise est à côté de la table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.logement.haengen",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "hängen",
+      "fr": "être suspendu, accroché",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "hänge",
+        "pres3sg": "hängt",
+        "partizip": "gehangen"
+      },
+      "examples": [
+        {
+          "text": "Die Lampe hängt über dem Tisch.",
+          "fr": "La lampe est suspendue au-dessus de la table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.logement.legen",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "legen",
+      "fr": "poser (à plat)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "lege",
+        "pres3sg": "legt"
+      },
+      "examples": [
+        {
+          "text": "Ich lege das Buch auf den Tisch.",
+          "fr": "Je pose le livre sur la table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.logement.stellen",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "stellen",
+      "fr": "poser (debout), mettre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "stelle",
+        "pres3sg": "stellt"
+      },
+      "examples": [
+        {
+          "text": "Er stellt die Flasche auf den Tisch.",
+          "fr": "Il pose la bouteille sur la table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.logement.umziehen",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "umziehen",
+      "fr": "déménager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "ziehe um",
+        "pres3sg": "zieht um",
+        "partizip": "umgezogen"
+      },
+      "examples": [
+        {
+          "text": "Wir ziehen nächsten Monat um.",
+          "fr": "Nous déménageons le mois prochain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.logement.ueber",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "über",
+      "fr": "au-dessus de, sur (au-dessus)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "préposition",
+      "examples": [
+        {
+          "text": "Über uns wohnt eine Familie.",
+          "fr": "Une famille habite au-dessus de nous."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.logement.unter",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "unter",
+      "fr": "sous",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "préposition",
+      "examples": [
+        {
+          "text": "Die Katze schläft unter dem Bett.",
+          "fr": "Le chat dort sous le lit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.logement.neben",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "neben",
+      "fr": "à côté de",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "préposition",
+      "examples": [
+        {
+          "text": "Die Lampe steht neben dem Bett.",
+          "fr": "La lampe est à côté du lit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.logement.zwischen",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "zwischen",
+      "fr": "entre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "préposition",
+      "examples": [
+        {
+          "text": "Das Sofa steht zwischen dem Fenster und der Tür.",
+          "fr": "Le canapé est entre la fenêtre et la porte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.logement.vor",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "vor",
+      "fr": "devant ; avant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "préposition",
+      "examples": [
+        {
+          "text": "Das Auto steht vor dem Haus.",
+          "fr": "La voiture est devant la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.logement.hinter",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "hinter",
+      "fr": "derrière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "préposition",
+      "examples": [
+        {
+          "text": "Der Garten ist hinter dem Haus.",
+          "fr": "Le jardin est derrière la maison."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.logement.wo-liegt",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "Wo liegt das Buch?",
+      "fr": "Où est le livre ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Wo liegt das Buch? – Auf dem Tisch.",
+          "fr": "Où est le livre ? – Sur la table."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.de.wechselpraepositionen",
+      "level": "A2",
+      "tags": [
+        "gram:datif-accusatif"
+      ],
+      "fr": "« Wo ? » ou « wohin ? » : datif ou accusatif",
+      "title": {
+        "fr": "« Wo ? » ou « wohin ? » : datif ou accusatif"
+      },
+      "teaser": "Das Buch liegt auf dem Tisch. Ich lege das Buch auf den Tisch.",
+      "body": {
+        "fr": "- Neuf prépositions (*in, an, auf, über, unter, vor, hinter, neben, zwischen*) se construisent avec **deux cas**.\n- **Wo?** (lieu où l’on est) → **datif** : *Das Buch liegt auf **dem** Tisch.*\n- **Wohin?** (vers où ? mouvement) → **accusatif** : *Ich lege das Buch auf **den** Tisch.*\n- Verbes de position : *liegen, stehen, hängen* (état) ; verbes de mouvement : *legen, stellen, hängen* (action : *Ich hänge das Bild an die Wand*, *hängte, gehängt*).\n- Contractions fréquentes : *in dem → im*, *an dem → am*, *in das → ins*, *an das → ans*, *auf das → aufs*.\n\n| | masculin | féminin | neutre | pluriel |\n|---|---|---|---|---|\n| datif (*wo?*) | *dem Tisch* | *der Lampe* | *dem Bett* | *den Betten* |\n| accusatif (*wohin?*) | *den Tisch* | *die Lampe* | *das Bett* | *die Betten* |"
+      },
+      "idea": {
+        "fr": "En français, *sur la table* ne change pas. En allemand, la même préposition change de cas selon la question : **Wo ?** (le livre est déjà là) → datif ; **Wohin ?** (je le mets là) → accusatif. Un seul mot change : l’article."
+      },
+      "examples": [
+        {
+          "text": "Das Buch liegt auf dem Tisch.",
+          "fr": "Le livre est sur la table."
+        },
+        {
+          "text": "Ich lege das Buch auf den Tisch.",
+          "fr": "Je pose le livre sur la table."
+        },
+        {
+          "text": "Die Lampe hängt über dem Sofa.",
+          "fr": "La lampe est suspendue au-dessus du canapé."
+        },
+        {
+          "text": "Er stellt den Stuhl neben das Bett.",
+          "fr": "Il pose la chaise à côté du lit."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *auf den Tisch liegt* : *liegen* (état) demande le datif : **auf dem Tisch**. Pour *legen* (action), accusatif : **auf den Tisch**. Pose-toi toujours la question : *wo ?* ou *wohin ?*"
+      },
+      "exercises": [
+        "ex.de.wech-01",
+        "ex.de.wech-02",
+        "ex.de.wech-03",
+        "ex.de.wech-04",
+        "ex.de.wech-05",
+        "ex.de.wech-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.wech-01",
+      "level": "A2",
+      "tags": [
+        "gram:datif-accusatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon article."
+      },
+      "prompt": "Das Buch liegt auf {{dem}} Tisch.",
+      "fr": "Le livre est sur la table.",
+      "accept": {
+        "1": [
+          "dem"
+        ]
+      },
+      "explain": {
+        "fr": "*Wo ?* (pas de mouvement) : datif masculin : *dem*."
+      },
+      "see": [
+        "gram.de.wechselpraepositionen"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.wech-02",
+      "level": "A2",
+      "tags": [
+        "gram:datif-accusatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon article."
+      },
+      "prompt": "Ich lege das Buch auf {{den}} Tisch.",
+      "fr": "Je pose le livre sur la table.",
+      "accept": {
+        "1": [
+          "den"
+        ]
+      },
+      "explain": {
+        "fr": "*Wohin ?* (mouvement) : accusatif masculin : *den*."
+      },
+      "see": [
+        "gram.de.wechselpraepositionen"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.wech-03",
+      "level": "A2",
+      "tags": [
+        "gram:datif-accusatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon article."
+      },
+      "prompt": "Die Katze schläft unter {{dem}} Bett.",
+      "fr": "Le chat dort sous le lit.",
+      "accept": {
+        "1": [
+          "dem"
+        ]
+      },
+      "explain": {
+        "fr": "*Wo ?* : datif neutre : *dem*."
+      },
+      "see": [
+        "gram.de.wechselpraepositionen"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.wech-04",
+      "level": "A2",
+      "tags": [
+        "gram:datif-accusatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon article."
+      },
+      "prompt": "Er stellt die Flasche neben {{die}} Lampe.",
+      "fr": "Il pose la bouteille à côté de la lampe.",
+      "accept": {
+        "1": [
+          "die"
+        ]
+      },
+      "explain": {
+        "fr": "*Wohin ?* : accusatif féminin : *die*."
+      },
+      "see": [
+        "gram.de.wechselpraepositionen"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.wech-05",
+      "level": "A2",
+      "tags": [
+        "gram:datif-accusatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon article."
+      },
+      "prompt": "Die Lampe hängt über {{der}} Tür.",
+      "fr": "La lampe est suspendue au-dessus de la porte.",
+      "accept": {
+        "1": [
+          "der"
+        ]
+      },
+      "explain": {
+        "fr": "*Wo ?* : datif féminin : *der*."
+      },
+      "see": [
+        "gram.de.wechselpraepositionen"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.wech-06",
+      "level": "A2",
+      "tags": [
+        "gram:datif-accusatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon article."
+      },
+      "prompt": "Das Buch {{liegt}} auf dem Tisch.",
+      "fr": "Le livre est (couché) sur la table.",
+      "accept": {
+        "1": [
+          "liegt"
+        ]
+      },
+      "explain": {
+        "fr": "*Wo ?* : on utilise le verbe d’état *liegen* : *liegt*."
+      },
+      "see": [
+        "gram.de.wechselpraepositionen"
+      ]
+    }
+  ]
+}
