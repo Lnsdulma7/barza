@@ -143,9 +143,10 @@ const significant = (entry: string): string[] => {
 
 /** Le mot (ou une de ses formes) doit apparaître, entier ou avec une terminaison, dans chacun de ses exemples. */
 function exampleContainsWord(item: { text: string; forms?: Record<string, string>; alt?: { text: string }[] }, example: string): boolean {
-  const tokens = new Set(norm(example).match(WORD) ?? [])
+  // Une élision (« l’eau », « j’aime ») colle le mot à son voisin : on compare aussi les morceaux de part et d'autre de l'apostrophe.
+  const tokens = new Set((norm(example).match(WORD) ?? []).flatMap((t) => [t, ...t.split(/['’]/)]))
   const entries = [item.text, ...Object.values(item.forms ?? {}), ...(item.alt ?? []).map((a) => a.text)]
-  return entries.flatMap(significant).some((w) => tokens.has(w) || (w.length >= 4 && [...tokens].some((t) => t.startsWith(w.slice(0, Math.max(3, w.length - 2))))))
+  return entries.flatMap(significant).flatMap((w) => [w, ...w.split(/['’]/)]).some((w) => tokens.has(w) || (w.length >= 4 && [...tokens].some((t) => t.startsWith(w.slice(0, Math.max(3, w.length - 2))))))
 }
 
 const cognates = new Map<LangCode, Set<string>>()

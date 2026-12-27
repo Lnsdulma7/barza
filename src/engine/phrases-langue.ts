@@ -63,6 +63,18 @@ const RU: Record<PhraseId, string> = {
   feteCatre: 'Кому: {nom}', feteAcasa: 'Дом', fetePrietenii: 'Твои друзья желают тебе:',
 }
 
+const FR: Record<PhraseId, string> = {
+  salutMatin: 'Bonjour', salutJour: 'Bon après-midi', salutSoir: 'Bonsoir',
+  bulleConjugaison: 'Bien ! Les verbes ?', bulleGrammaire: 'Bravo ! La grammaire ?', bulleQuiz: 'Un petit quiz ?', bulleFini: 'C’est tout pour aujourd’hui !',
+  bulleFlamme: 'La flamme dort.', bulleRetour: 'Content de te revoir !', bulleEncore: 'Allez, encore un peu !', bulleDebut: 'On y va !',
+  defiEssais: 'Allez, on y arrive !',
+  reviseDebut: 'On révise !', reviseLecon: 'Et une leçon !', reviseVerbes: 'Place aux verbes !', reviseFin: 'Très bien !',
+  bravo: 'Bravo, {nom} !', bine: 'Bien, Léo !', nimicAzi: 'Rien aujourd’hui',
+  saisonPrintemps: 'Le printemps est arrivé !', saisonEte: 'L’été bat son plein !', saisonAutomne: 'L’automne est arrivé.', saisonHiver: 'L’hiver frappe à la porte.',
+  feteDouble: 'Double fête !', feteAttend: 'Tu as reçu une carte !', feteSalutari: 'Salutations de France !', fetePoste: 'PARIS',
+  feteCatre: 'Pour : {nom}', feteAcasa: 'À la maison', fetePrietenii: 'Tes amis te souhaitent :',
+}
+
 const DE: Record<PhraseId, string> = {
   salutMatin: 'Guten Morgen', salutJour: 'Guten Tag', salutSoir: 'Guten Abend',
   bulleConjugaison: 'Gut! Verben?', bulleGrammaire: 'Bravo! Grammatik?', bulleQuiz: 'Ein kurzes Quiz?', bulleFini: 'Das war’s für heute!',
@@ -87,7 +99,7 @@ const IT: Record<PhraseId, string> = {
   feteCatre: 'Per: {nom}', feteAcasa: 'A casa', fetePrietenii: 'I tuoi amici ti augurano:',
 }
 
-const PHRASES: Partial<Record<LangCode, Record<PhraseId, string>>> = { ro: RO, en: EN, es: ES, de: DE, it: IT, ru: RU }
+const PHRASES: Partial<Record<LangCode, Record<PhraseId, string>>> = { ro: RO, en: EN, es: ES, de: DE, it: IT, ru: RU, fr: FR }
 
 /** La phrase dans la langue apprise (roumain si cette langue n'a pas encore ses phrases). */
 export function phrase(id: PhraseId, lang: LangCode = getTargetLang()): string {
