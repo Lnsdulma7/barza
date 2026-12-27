@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.288.6 — 2026-12-27 — Allemand A2 et B1 : phrases utiles
+
+- Allemand : phrases A2 (restaurant, téléphone, rendez-vous, santé) et B1 (opinion, comparaison, connecteurs). Relecture indépendante (agent relecteur, non natif).
+
 ## 0.288.5 — 2026-12-27 — Allemand C2 : premières locutions soutenues
 
 - Allemand : 54 entrées C2 (locutions, tournures soutenues, connecteurs rares). Relecture indépendante (agent relecteur, non natif).
