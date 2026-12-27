@@ -1,0 +1,224 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ru",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ru.fete.maslenitsa",
+  "version": "1.0.1",
+  "title": {
+   "fr": "Fête : Масленица (semaine des crêpes)"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-maslenitsa"
+  ],
+  "reviewedAt": "2026-12-27",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-27",
+    "note": "Création du pack de la fête du monde russe. Relecture indépendante (non native) faite : corrections appliquées."
+   },
+   {
+    "version": "1.0.1",
+    "date": "2026-12-27",
+    "note": "Relecture indépendante : traductions, exemples et questions corrigés."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.ru.fete-maslenitsa",
+   "level": "A2",
+   "tags": [
+    "theme:fete-maslenitsa"
+   ],
+   "fr": "La semaine des crêpes",
+   "title": {
+    "fr": "La semaine des crêpes"
+   },
+   "body": {
+    "fr": "Avant le Carême, on fête **Масленица** pendant une semaine. On cuisine des **блины**, ronds comme le soleil, avec de la **сметана** ou du **мёд**. On joue dehors, on chante, et le dernier jour on brûle une grande poupée de paille pour dire adieu à l’hiver."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-maslenitsa.blin",
+   "level": "A2",
+   "tags": [
+    "theme:fete-maslenitsa"
+   ],
+   "text": "блин",
+   "fr": "crêpe",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "блины"
+   },
+   "examples": [
+    {
+     "text": "Бабушка печёт блины.",
+     "fr": "Grand-mère fait des crêpes."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-maslenitsa.smetana",
+   "level": "A2",
+   "tags": [
+    "theme:fete-maslenitsa"
+   ],
+   "text": "сметана",
+   "fr": "crème aigre",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "ins": "сметаной"
+   },
+   "examples": [
+    {
+     "text": "Я ем блины со сметаной.",
+     "fr": "Je mange des crêpes avec de la crème aigre."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-maslenitsa.med",
+   "level": "A2",
+   "tags": [
+    "theme:fete-maslenitsa"
+   ],
+   "text": "мёд",
+   "fr": "miel",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "examples": [
+    {
+     "text": "Мёд очень сладкий.",
+     "fr": "Le miel est très sucré."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-maslenitsa.solntse",
+   "level": "A2",
+   "tags": [
+    "theme:fete-maslenitsa"
+   ],
+   "text": "солнце",
+   "fr": "soleil",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "n",
+   "examples": [
+    {
+     "text": "Блин круглый, как солнце.",
+     "fr": "La crêpe est ronde comme le soleil."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-maslenitsa.zima",
+   "level": "A2",
+   "tags": [
+    "theme:fete-maslenitsa"
+   ],
+   "text": "зима",
+   "fr": "hiver",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "examples": [
+    {
+     "text": "Зима скоро закончится.",
+     "fr": "L’hiver va bientôt finir."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-maslenitsa.pech",
+   "level": "A2",
+   "tags": [
+    "theme:fete-maslenitsa"
+   ],
+   "text": "печь",
+   "fr": "faire cuire, cuire au four",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "пеку",
+    "p1": "печём"
+   },
+   "examples": [
+    {
+     "text": "Мы печём блины.",
+     "fr": "Nous faisons des crêpes."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ru.fete-maslenitsa.veseloy-maslenitsy",
+   "level": "A2",
+   "tags": [
+    "theme:fete-maslenitsa"
+   ],
+   "text": "Весёлой Масленицы!",
+   "fr": "Joyeuse semaine des crêpes !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Мы говорим: «Весёлой Масленицы!»",
+     "fr": "Nous disons : « Joyeuse semaine des crêpes ! »"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ru.fete-maslenitsa.prikhodite-na-bliny",
+   "level": "A2",
+   "tags": [
+    "theme:fete-maslenitsa"
+   ],
+   "text": "Приходите на блины!",
+   "fr": "Venez manger des crêpes !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Приходите на блины, мы вас ждём!",
+     "fr": "Venez manger des crêpes, nous vous attendons !"
+    }
+   ]
+  }
+ ]
+}

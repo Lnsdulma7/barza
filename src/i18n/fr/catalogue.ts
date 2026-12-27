@@ -43,6 +43,12 @@ export const catalogue = {
   accGlace: { nom: 'Cornet de glace', desc: 'Un cornet de glace, comme ceux de Tommaso à Bergame.' },
   accMoka: { nom: 'Cafetière moka', desc: 'Une petite cafetière moka, comme chez Gennaro à Naples.' },
   accTambourin: { nom: 'Tambourin', desc: 'Un tambourin de Pulcinella pour battre la mesure dans les ruelles de Naples.' },
+  accKokochnik: { nom: 'Kokochnik de givre', desc: 'Une coiffe de givre brodée de perles, comme celle de la Fille de neige à Kostroma.' },
+  accBonnetarina: { nom: 'Bonnet à pompon', desc: 'Un bonnet à pompon, comme celui d’Arina, la patineuse de Kostroma.' },
+  accBesicles: { nom: 'Lunettes du Chat savant', desc: 'Les petites lunettes du Chat savant de Mikhaïlovskoïe.' },
+  accSamovar: { nom: 'Petit samovar', desc: 'Un petit samovar fumant, comme celui de Zoïa à Koukoboï.' },
+  accPlumefeu: { nom: 'Plume de l’Oiseau de feu', desc: 'Une plume qui brille comme celles de l’Oiseau de feu de Palekh.' },
+  accAccordeon: { nom: 'Accordéon', desc: 'Un accordéon, comme celui de Rinat à Palekh.' },
   accSpice: { nom: 'Coroniță d’épis', desc: 'Une couronne d’épis de blé, comme à la moisson.' },
   gel: { nom: 'Gel de série', desc: 'Protège ta série un jour où tu ne peux pas jouer, après les gels gagnés. Un seul acheté en réserve.' },
   suffixeTenue: 'Visible dans toutes les scènes.',
@@ -120,6 +126,12 @@ export const accessoires = {
   glace: { nom: 'Cornet de glace', avec: 'son cornet de glace' },
   moka: { nom: 'Cafetière moka', avec: 'sa cafetière moka' },
   tambourin: { nom: 'Tambourin', avec: 'son tambourin' },
+  kokochnik: { nom: 'Kokochnik de givre', avec: 'son kokochnik' },
+  bonnetarina: { nom: 'Bonnet à pompon', avec: 'son bonnet à pompon' },
+  besicles: { nom: 'Lunettes du Chat savant', avec: 'ses lunettes' },
+  samovar: { nom: 'Petit samovar', avec: 'son petit samovar' },
+  plumefeu: { nom: 'Plume de l’Oiseau de feu', avec: 'sa plume de feu' },
+  accordeon: { nom: 'Accordéon', avec: 'son accordéon' },
 } as const
 
 export const objets = {
@@ -135,6 +147,7 @@ export const objets = {
   pimenton: { nom: 'Boîte de pimentón', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
   raifort: { nom: 'Pot de raifort', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
   huile: { nom: 'Huile pimentée', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
+  sbiten: { nom: 'Tasse de sbiten', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
   moutarde: { nom: 'Pot de moutarde', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
   clochette: { nom: 'Clochette', court: 'Voix seule : le mot {cible} n’est pas écrit.', effet: 'Voix seule : le mot {cible} n’est pas écrit. +30 % d’XP.' },
   aiguille: { nom: 'Aiguille', court: 'Diacritiques exigés : « presque juste » compte faux.', effet: 'Diacritiques exigés : « presque juste » compte faux. +30 % d’XP.' },

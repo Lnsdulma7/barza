@@ -60,6 +60,12 @@ if (BOOT_TARGET_LANG === 'de' && ICONS.raifort) {
   ICONS.coffre = ICONS['de-coffre']
   ICONS['coffre-ouvert'] = ICONS['de-coffre-ouvert']
 }
+// Monde russe : la tasse de sbiten prend la place du piment.
+if (BOOT_TARGET_LANG === 'ru' && ICONS.sbiten) {
+  ICONS.ardei = ICONS.sbiten
+  ICONS.coffre = ICONS['ru-coffre']
+  ICONS['coffre-ouvert'] = ICONS['ru-coffre-ouvert']
+}
 // Monde italien : l'huile pimentée prend la place du piment.
 if (BOOT_TARGET_LANG === 'it' && ICONS.huile) {
   ICONS.ardei = ICONS.huile

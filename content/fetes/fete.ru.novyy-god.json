@@ -1,0 +1,223 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ru",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ru.fete.novyy-god",
+  "version": "1.0.1",
+  "title": {
+   "fr": "Fête : Новый год (31 décembre)"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-novyy-god"
+  ],
+  "reviewedAt": "2026-12-27",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-27",
+    "note": "Création du pack de la fête du monde russe. Relecture indépendante (non native) faite : corrections appliquées."
+   },
+   {
+    "version": "1.0.1",
+    "date": "2026-12-27",
+    "note": "Relecture indépendante : traductions, exemples et questions corrigés."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.ru.fete-novyy-god",
+   "level": "A2",
+   "tags": [
+    "theme:fete-novyy-god"
+   ],
+   "fr": "Le Nouvel An, la grande fête d’hiver",
+   "title": {
+    "fr": "Le Nouvel An, la grande fête d’hiver"
+   },
+   "body": {
+    "fr": "Le 31 décembre, c’est **Новый год**. Au milieu du salon, il y a une **ёлка** décorée de guirlandes. **Дед Мороз** et sa petite-fille **Снегурочка** apportent les cadeaux. On mange des **мандарины** et de la salade russe, et on se souhaite **С Новым годом!** à minuit."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-novyy-god.elka",
+   "level": "A2",
+   "tags": [
+    "theme:fete-novyy-god"
+   ],
+   "text": "ёлка",
+   "fr": "sapin de fête",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "examples": [
+    {
+     "text": "Мы украшаем ёлку.",
+     "fr": "Nous décorons le sapin."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-novyy-god.podarok",
+   "level": "A2",
+   "tags": [
+    "theme:fete-novyy-god"
+   ],
+   "text": "подарок",
+   "fr": "cadeau",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "подарки"
+   },
+   "examples": [
+    {
+     "text": "Под ёлкой лежит подарок.",
+     "fr": "Sous le sapin, il y a un cadeau."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-novyy-god.mandarin",
+   "level": "A2",
+   "tags": [
+    "theme:fete-novyy-god"
+   ],
+   "text": "мандарин",
+   "fr": "mandarine",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "мандарины"
+   },
+   "examples": [
+    {
+     "text": "Я люблю мандарины.",
+     "fr": "J’aime les mandarines."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-novyy-god.girlyanda",
+   "level": "A2",
+   "tags": [
+    "theme:fete-novyy-god"
+   ],
+   "text": "гирлянда",
+   "fr": "guirlande lumineuse",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "examples": [
+    {
+     "text": "Гирлянда светится.",
+     "fr": "La guirlande brille."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-novyy-god.polnoch",
+   "level": "A2",
+   "tags": [
+    "theme:fete-novyy-god"
+   ],
+   "text": "полночь",
+   "fr": "minuit",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "examples": [
+    {
+     "text": "В полночь мы загадываем желание.",
+     "fr": "À minuit, nous faisons un vœu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-novyy-god.zagadyvat",
+   "level": "A2",
+   "tags": [
+    "theme:fete-novyy-god"
+   ],
+   "text": "загадывать",
+   "fr": "faire (un vœu)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "загадываю"
+   },
+   "examples": [
+    {
+     "text": "Я загадываю желание.",
+     "fr": "Je fais un vœu."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ru.fete-novyy-god.s-novym-godom",
+   "level": "A2",
+   "tags": [
+    "theme:fete-novyy-god"
+   ],
+   "text": "С Новым годом!",
+   "fr": "Bonne année !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Дедушка говорит: «С Новым годом!»",
+     "fr": "Grand-père dit : « Bonne année ! »"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ru.fete-novyy-god.s-novym-schastem",
+   "level": "A2",
+   "tags": [
+    "theme:fete-novyy-god"
+   ],
+   "text": "С новым счастьем!",
+   "fr": "Avec un nouveau bonheur ! (suite de « С Новым годом »)",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Бабушка говорит: «С новым счастьем!»",
+     "fr": "Grand-mère dit : « Bonheur pour la nouvelle année ! »"
+    }
+   ]
+  }
+ ]
+}
