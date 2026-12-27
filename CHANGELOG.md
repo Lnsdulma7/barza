@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.288.4 — 2026-12-27 — Nouvelle icône de l'app
+
+- Icône : Barza en buste sur une tache de papier corail et un fond jaune, comme sur les planches des stores (choix de Léo). PWA, Android et iOS, générées par `npm run icons`.
+- La pastille des notifications ne change pas.
+
 ## 0.288.3 — 2026-12-27 — Allemand A2 : verbes, adjectifs, lieu et politesse
 
 - Allemand : 108 entrées A2 (verbes du quotidien, adjectifs, lieu et direction, modaux et politesse). Relecture indépendante (agent relecteur, non natif).

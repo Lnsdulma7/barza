@@ -1,34 +1,37 @@
-// Icônes de l'app : Barza de profil, découpée dans du papier crème, sur un fond rouge plié.
+// Icônes de l'app : Barza de profil, en buste, sur une tache de papier corail et un fond jaune.
 // Écrit celles de la PWA (public/icons), d'Android et d'iOS. Usage : npm run icons
 // Chromium : celui de Playwright, ou le chemin donné par CHROME_PATH.
 import { mkdirSync, readFileSync } from 'node:fs'
 import { dirname } from 'node:path'
 import { chromium } from 'playwright-core'
 
-const ROUGE = '#b5332c'
-const CREME = '#fbf3e2'
+const JAUNE = '#ffd654'
+const CORAIL = '#ffa595'
+const CORAIL_TRANCHE = '#d78a86'
+const TACHE = 'M102.1,62.5C101.9,66.5 101.9,70.3 101.3,74.2C100.6,78.2 99.8,82.3 98.1,86.0C96.4,89.8 93.9,93.5 91.0,96.6C88.1,99.7 84.4,102.5 80.6,104.6C76.7,106.8 72.3,108.4 68.0,109.3C63.7,110.2 59.0,110.4 54.7,110.0C50.3,109.6 46.0,108.5 42.0,107.1C38.0,105.7 34.3,103.6 30.7,101.5C27.1,99.5 23.7,97.2 20.5,94.6C17.3,92.0 13.9,89.2 11.5,85.9C9.1,82.6 7.1,78.6 6.1,74.7C5.0,70.8 5.2,66.5 5.3,62.5C5.4,58.5 6.1,54.5 6.8,50.4C7.6,46.4 8.4,42.2 10.0,38.2C11.6,34.3 13.5,29.8 16.6,26.7C19.6,23.5 23.9,20.7 28.2,19.3C32.4,17.9 37.7,18.1 42.1,18.3C46.5,18.4 50.6,19.8 54.7,20.2C58.8,20.6 62.4,20.5 66.6,20.7C70.8,20.9 75.6,20.3 80.0,21.3C84.3,22.3 89.4,24.0 92.8,26.7C96.2,29.4 99.0,33.6 100.6,37.6C102.2,41.6 102.3,46.3 102.6,50.4C102.8,54.6 102.3,58.5 102.1,62.5Z'
 
-// Sans son ombre au sol : ici, elle flotte sur le papier rouge.
+// Buste rendu en 3D (même modèle que les planches des stores), détouré.
+const buste = readFileSync('scripts/icone/barza-profil.webp').toString('base64')
+const [LARGEUR_BUSTE, HAUTEUR_BUSTE] = [98.6, 149]
+// Milieu de la tête et du bec dans l’icône pleine : ce point vient au centre quand on réduit.
+const VISAGE = [49, 44]
+
+// La pastille des notifications garde la silhouette entière, sans son ombre au sol.
 const barza = readFileSync('src/assets/cigogne/contente.svg', 'utf8').replace(/<ellipse[^>]*filter[^>]*\/>/, '')
 // Centre et hauteur de Barza dans son dessin (huppe et pied compris).
 const CENTRE = [40.5, 47.5]
 const HAUTEUR = 69
 
-/** Mélange deux couleurs hexadécimales. */
-function melange(a, b, part) {
-  const canal = (i) => Math.round(parseInt(a.slice(i, i + 2), 16) * (1 - part) + parseInt(b.slice(i, i + 2), 16) * part)
-  return `rgb(${canal(1)}, ${canal(3)}, ${canal(5)})`
-}
+const OMBRE = `<defs><filter id="ombre" x="-20%" y="-20%" width="140%" height="140%">
+  <feDropShadow dx=".8" dy="1.7" stdDeviation="1.6" flood-color="#583428" flood-opacity=".28"/></filter></defs>`
 
-/** Fond : huit grands pans pliés autour d'un point, éclairés d'en haut à gauche. */
-function fond() {
-  const bords = ['0,0', '56,0', '100,0', '100,46', '100,100', '44,100', '0,100', '0,52']
-  const lumiere = [0.12, 0.05, -0.02, -0.12, -0.2, -0.12, 0, 0.1]
-  // L'aplat dessous évite un liseré clair entre deux pans.
-  return `<rect width="100" height="100" fill="${ROUGE}"/>` + bords.map((bord, i) => {
-    const couleur = lumiere[i] > 0 ? melange(ROUGE, '#ff8a70', lumiere[i]) : melange(ROUGE, '#3a0a10', -lumiere[i])
-    return `<polygon points="${bord} ${bords[(i + 1) % 8]} 42,40" fill="${couleur}" stroke="${couleur}" stroke-width=".3"/>`
-  }).join('')
+/** Icône entière ; `echelle` réduit la tache et le buste pour que la tête et le bec tiennent dans les découpes rondes. */
+function icone(echelle) {
+  const reduction = `translate(50 50) scale(${echelle}) translate(${-VISAGE[0]} ${-VISAGE[1]})`
+  return `${OMBRE}<rect width="100" height="100" fill="${JAUNE}"/><g transform="${echelle === 1 ? '' : reduction}">
+    <path d="${TACHE}" transform="translate(0 2.1)" fill="${CORAIL_TRANCHE}" filter="url(#ombre)"/>
+    <path d="${TACHE}" fill="${CORAIL}"/>
+    <image href="data:image/webp;base64,${buste}" x="-6.8" y="6.8" width="${LARGEUR_BUSTE}" height="${HAUTEUR_BUSTE}" filter="url(#ombre)"/></g>`
 }
 
 /** Barza centrée, haute de `part` % de l'icône. */
@@ -38,35 +41,28 @@ function placee(part) {
   return barza.replace('<svg ', `<svg x="${x}" y="${y}" width="${80 * echelle}" height="${80 * echelle}" overflow="visible" `)
 }
 
-// Le contour crème : la silhouette élargie, lissée, avec une ombre portée.
-const CONTOUR = `<filter id="contour" x="-20%" y="-20%" width="140%" height="140%">
-  <feMorphology in="SourceAlpha" operator="dilate" radius="1.2"/><feGaussianBlur stdDeviation=".3"/>
-  <feComponentTransfer result="large"><feFuncA type="linear" slope="3" intercept="-1"/></feComponentTransfer>
-  <feFlood flood-color="${CREME}"/><feComposite in2="large" operator="in"/>
-  <feDropShadow dx=".6" dy="1.4" stdDeviation="1.2" flood-color="#2a0508" flood-opacity=".5" result="papier"/>
-  <feMerge><feMergeNode in="papier"/><feMergeNode in="SourceGraphic"/></feMerge></filter>`
 const SILHOUETTE = '<filter id="contour"><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1.6 0"/></filter>'
 
-const icone = (part) => `<defs>${CONTOUR}</defs>${fond()}<g filter="url(#contour)">${placee(part)}</g>`
 const badge = () => `<defs>${SILHOUETTE}</defs><g filter="url(#contour)">${placee(94)}</g>`
 
-const PLEINE = 80
-const MASQUABLE = 70 // tient dans le cercle garanti par les icônes masquables du web (80 %)
-const ADAPTATIVE = 52 // tient dans le cercle garanti par les icônes adaptatives d'Android (61 %)
+const PLEINE = 1
+const MASQUABLE = 0.82 // tient dans le cercle garanti par les icônes masquables du web (80 %)
+const RONDE = 0.9 // déjà découpée en rond, sans marge à prévoir
+const ADAPTATIVE = 0.68 // tient dans le cercle garanti par les icônes adaptatives d'Android (61 %)
 
 const RES = 'android/app/src/main/res'
 const DENSITES = { mdpi: 48, hdpi: 72, xhdpi: 96, xxhdpi: 144, xxxhdpi: 192 }
 const SORTIES = [
-  { fichier: 'public/icons/icon-192-v2.png', taille: 192, dessin: icone(PLEINE) },
-  { fichier: 'public/icons/icon-512-v2.png', taille: 512, dessin: icone(PLEINE) },
-  { fichier: 'public/icons/icon-maskable-512-v2.png', taille: 512, dessin: icone(MASQUABLE) },
-  { fichier: 'public/icons/apple-touch-icon-v2.png', taille: 180, dessin: icone(PLEINE) },
-  { fichier: 'public/icons/favicon-64-v2.png', taille: 64, dessin: icone(90) },
+  { fichier: 'public/icons/icon-192-v3.png', taille: 192, dessin: icone(PLEINE) },
+  { fichier: 'public/icons/icon-512-v3.png', taille: 512, dessin: icone(PLEINE) },
+  { fichier: 'public/icons/icon-maskable-512-v3.png', taille: 512, dessin: icone(MASQUABLE) },
+  { fichier: 'public/icons/apple-touch-icon-v3.png', taille: 180, dessin: icone(PLEINE) },
+  { fichier: 'public/icons/favicon-64-v3.png', taille: 64, dessin: icone(PLEINE) },
   { fichier: 'public/icons/badge-96.png', taille: 96, dessin: badge(), transparent: true },
   { fichier: 'ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png', taille: 1024, dessin: icone(PLEINE) },
   ...Object.entries(DENSITES).flatMap(([densite, taille]) => [
     { fichier: `${RES}/mipmap-${densite}/ic_launcher.png`, taille, dessin: icone(PLEINE) },
-    { fichier: `${RES}/mipmap-${densite}/ic_launcher_round.png`, taille, dessin: icone(MASQUABLE), rond: true, transparent: true },
+    { fichier: `${RES}/mipmap-${densite}/ic_launcher_round.png`, taille, dessin: icone(RONDE), rond: true, transparent: true },
     { fichier: `${RES}/mipmap-${densite}/ic_launcher_foreground.png`, taille: taille * 2.25, dessin: icone(ADAPTATIVE) },
   ]),
 ]
