@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.277.5 — 2026-12-27 — Allemand : packs Travail, Routine et Loisirs A2
+
+- Packs A2 allemand Travail (25 entrées, leçon des modaux), Routine (24, verbes séparables et réfléchis) et Loisirs (27, passé composé avec haben) avec 18 exercices ; relecture indépendante et aller-retour de traduction faits.
+
 ## 0.277.4 — 2026-12-27 — Italien, socle et pack Salutations (masqué)
 
 - L'italien n'est pas encore proposé dans Réglages. Socle : phrases de Barza en italien (au « tu »), thèmes de grammaire, lexique et cognats, premier pack A1 « Salutations » (54 mots et expressions, une leçon sur *essere*, 8 exercices), relu par un agent indépendant.
