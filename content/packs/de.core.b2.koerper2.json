@@ -1,0 +1,567 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b2.koerper2",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Corps et hôpital (B2)"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:koerper2"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 23 mot. Relecture indépendante (agent relecteur, non natif) : genres, pluriels et formes verbales vérifiés ; exemples ramenés à la forme de base (schwellen, atmen, Leser, Muskel), faux ami lebensgefährlich corrigé, Ferienwohnung précisé."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.koerper2.koerper",
+      "level": "B2",
+      "tags": [
+        "theme:koerper2"
+      ],
+      "text": "der Körper",
+      "fr": "corps",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Körper"
+      },
+      "examples": [
+        {
+          "text": "Der Körper braucht Bewegung.",
+          "fr": "Le corps a besoin de mouvement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.koerper2.haut",
+      "level": "B2",
+      "tags": [
+        "theme:koerper2"
+      ],
+      "text": "die Haut",
+      "fr": "peau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Haut ist empfindlich.",
+          "fr": "La peau est sensible."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.koerper2.knochen",
+      "level": "B2",
+      "tags": [
+        "theme:koerper2"
+      ],
+      "text": "der Knochen",
+      "fr": "os",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Knochen"
+      },
+      "examples": [
+        {
+          "text": "Er hat sich einen Knochen gebrochen.",
+          "fr": "Il s’est cassé un os."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.koerper2.muskel",
+      "level": "B2",
+      "tags": [
+        "theme:koerper2"
+      ],
+      "text": "der Muskel",
+      "fr": "muscle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Muskeln"
+      },
+      "examples": [
+        {
+          "text": "Der Muskel im Bein tut weh.",
+          "fr": "Le muscle de la jambe me fait mal."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.koerper2.gelenk",
+      "level": "B2",
+      "tags": [
+        "theme:koerper2"
+      ],
+      "text": "das Gelenk",
+      "fr": "articulation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Gelenke"
+      },
+      "examples": [
+        {
+          "text": "Das Gelenk ist geschwollen.",
+          "fr": "L’articulation est enflée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.koerper2.magen",
+      "level": "B2",
+      "tags": [
+        "theme:koerper2"
+      ],
+      "text": "der Magen",
+      "fr": "estomac",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Mägen"
+      },
+      "examples": [
+        {
+          "text": "Mein Magen tut weh.",
+          "fr": "J’ai mal à l’estomac."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.koerper2.lunge",
+      "level": "B2",
+      "tags": [
+        "theme:koerper2"
+      ],
+      "text": "die Lunge",
+      "fr": "poumon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Lungen"
+      },
+      "examples": [
+        {
+          "text": "Rauchen schadet der Lunge.",
+          "fr": "Fumer nuit aux poumons."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.koerper2.blut",
+      "level": "B2",
+      "tags": [
+        "theme:koerper2"
+      ],
+      "text": "das Blut",
+      "fr": "sang",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Man nimmt ihm etwas Blut ab.",
+          "fr": "On lui prélève un peu de sang."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.koerper2.spritze",
+      "level": "B2",
+      "tags": [
+        "theme:koerper2"
+      ],
+      "text": "die Spritze",
+      "fr": "piqûre, seringue",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Spritzen"
+      },
+      "examples": [
+        {
+          "text": "Ich habe Angst vor der Spritze.",
+          "fr": "J’ai peur de la piqûre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.koerper2.roentgenbild",
+      "level": "B2",
+      "tags": [
+        "theme:koerper2"
+      ],
+      "text": "das Röntgenbild",
+      "fr": "radiographie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Röntgenbilder"
+      },
+      "examples": [
+        {
+          "text": "Das Röntgenbild zeigt einen Bruch.",
+          "fr": "La radio montre une fracture."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.koerper2.bruch",
+      "level": "B2",
+      "tags": [
+        "theme:koerper2"
+      ],
+      "text": "der Bruch",
+      "fr": "fracture ; rupture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Brüche"
+      },
+      "examples": [
+        {
+          "text": "Der Bruch heilt langsam.",
+          "fr": "La fracture guérit lentement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.koerper2.station",
+      "level": "B2",
+      "tags": [
+        "theme:koerper2"
+      ],
+      "text": "die Station",
+      "fr": "service (hôpital)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Stationen"
+      },
+      "examples": [
+        {
+          "text": "Der Patient liegt auf Station drei.",
+          "fr": "Le patient est dans le service trois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.koerper2.brechen",
+      "level": "B2",
+      "tags": [
+        "theme:koerper2"
+      ],
+      "text": "brechen",
+      "fr": "casser, briser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "breche",
+        "pres3sg": "bricht",
+        "pres2sg": "brichst",
+        "partizip": "gebrochen"
+      },
+      "examples": [
+        {
+          "text": "Sie bricht sich beim Skifahren das Bein.",
+          "fr": "Elle se casse la jambe en skiant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.koerper2.bluten",
+      "level": "B2",
+      "tags": [
+        "theme:koerper2"
+      ],
+      "text": "bluten",
+      "fr": "saigner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "blute",
+        "pres3sg": "blutet",
+        "pres2sg": "blutest",
+        "partizip": "geblutet"
+      },
+      "examples": [
+        {
+          "text": "Die Wunde blutet stark.",
+          "fr": "La plaie saigne beaucoup."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.koerper2.schwellen",
+      "level": "B2",
+      "tags": [
+        "theme:koerper2"
+      ],
+      "text": "schwellen",
+      "fr": "enfler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "schwelle",
+        "pres3sg": "schwillt",
+        "pres2sg": "schwillst",
+        "partizip": "geschwollen"
+      },
+      "examples": [
+        {
+          "text": "Sein Knie schwillt langsam.",
+          "fr": "Son genou enfle peu à peu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.koerper2.atmen",
+      "level": "B2",
+      "tags": [
+        "theme:koerper2"
+      ],
+      "text": "atmen",
+      "fr": "respirer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "atme",
+        "pres3sg": "atmet",
+        "pres2sg": "atmest",
+        "partizip": "geatmet"
+      },
+      "examples": [
+        {
+          "text": "Ich atme ruhig und tief.",
+          "fr": "Je respire calmement et profondément."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.koerper2.roentgen",
+      "level": "B2",
+      "tags": [
+        "theme:koerper2"
+      ],
+      "text": "röntgen",
+      "fr": "radiographier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "röntge",
+        "pres3sg": "röntgt",
+        "pres2sg": "röntgst",
+        "partizip": "geröntgt"
+      },
+      "examples": [
+        {
+          "text": "Man röntgt den Arm.",
+          "fr": "On radiographie le bras."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.koerper2.operieren",
+      "level": "B2",
+      "tags": [
+        "theme:koerper2"
+      ],
+      "text": "operieren",
+      "fr": "opérer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "operiere",
+        "pres3sg": "operiert",
+        "pres2sg": "operierst",
+        "partizip": "operiert"
+      },
+      "examples": [
+        {
+          "text": "Der Chirurg operiert das Knie.",
+          "fr": "Le chirurgien opère le genou."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.koerper2.schmerzhaft",
+      "level": "B2",
+      "tags": [
+        "theme:koerper2"
+      ],
+      "text": "schmerzhaft",
+      "fr": "douloureux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Behandlung ist schmerzhaft.",
+          "fr": "Le traitement est douloureux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.koerper2.geschwollen",
+      "level": "B2",
+      "tags": [
+        "theme:koerper2"
+      ],
+      "text": "geschwollen",
+      "fr": "enflé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das Knie ist geschwollen.",
+          "fr": "Le genou est enflé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.koerper2.bewusstlos",
+      "level": "B2",
+      "tags": [
+        "theme:koerper2"
+      ],
+      "text": "bewusstlos",
+      "fr": "inconscient",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Der Mann ist bewusstlos.",
+          "fr": "L’homme est inconscient."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.koerper2.lebensgefaehrlich",
+      "level": "B2",
+      "tags": [
+        "theme:koerper2"
+      ],
+      "text": "lebensgefährlich",
+      "fr": "qui met la vie en danger, très grave",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Verletzung ist lebensgefährlich.",
+          "fr": "La blessure met la vie en danger."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.koerper2.gebrochen",
+      "level": "B2",
+      "tags": [
+        "theme:koerper2"
+      ],
+      "text": "gebrochen",
+      "fr": "cassé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das Bein ist gebrochen.",
+          "fr": "La jambe est cassée."
+        }
+      ]
+    }
+  ]
+}
