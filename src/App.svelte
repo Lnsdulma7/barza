@@ -23,7 +23,7 @@
   import SuggestionPages from './ui/suggestions/SuggestionPages.svelte'
   import Ouverture from './ui/splash/Ouverture.svelte'
   import FeteJour from './ui/fetes/FeteJour.svelte'
-  import { PLUS_PARCOURS_ACCESSIBLE } from './engine/offre'
+  import { PLUS_PARCOURS_ACCESSIBLE, CONVERSATION_IA_OUVERTE, CONVERSATION_GUIDEE_OUVERTE } from './engine/offre'
   import Arrivee from './ui/arrivee/Arrivee.svelte'
   import { checkOnboarding, onboarding } from './ui/onboarding/state.svelte'
   import { refundRetired } from './db/lei-data'
@@ -218,7 +218,7 @@
       {#await import('./ui/journal/Journal.svelte') then m}<m.default  />{/await}
     {:else if route.sub.startsWith('journal/')}
       {#key route.sub}{#await import('./ui/journal/JournalTexte.svelte') then m}<m.default id={decodeURIComponent(route.sub.slice(8))} />{/await}{/key}
-    {:else if route.sub.startsWith('conversation/')}
+    {:else if route.sub.startsWith('conversation/') && (CONVERSATION_IA_OUVERTE || CONVERSATION_GUIDEE_OUVERTE)}
       {#key route.sub}{#await import('./ui/conversation/Conversation.svelte') then m}<m.default id={decodeURIComponent(route.sub.slice(13))} />{/await}{/key}
     {:else if oralOuvert() && route.sub.startsWith('repeter/')}
       {#key route.sub}{#await import('./ui/lire/Repeter.svelte') then m}<m.default id={decodeURIComponent(route.sub.slice(8))} />{/await}{/key}

@@ -1,8 +1,13 @@
 # Changelog
 
-## 0.286.6 — 2026-12-27 — Italien : 10 histoires A2-B2
+## 0.287.1 — 2026-12-27 — Italien : 10 histoires A2-B2
 
 - 10 histoires italiennes (A2 ×4, B1 ×3, B2 ×3), relecture indépendante faite : 14 histoires au total.
+
+## 0.287.0 — 2026-12-27 — Carte « Parler » voilée, conversations guidées débranchées
+
+- Accueil : la carte « Parler avec Lilia » est voilée (« Bientôt disponible ») pour tout le monde, Plus compris, tant que la vraie IA n'est pas branchée (`CONVERSATION_IA_OUVERTE`).
+- Conversations guidées (réponses prévues, sans IA) débranchées de Lire & parler et des routes (`CONVERSATION_GUIDEE_OUVERTE`) ; code et contenu gardés.
 
 ## 0.286.5 — 2026-12-27 — Italien : 12 scènes B2
 

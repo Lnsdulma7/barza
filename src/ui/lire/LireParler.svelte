@@ -7,6 +7,7 @@
   import { tx, getTargetLang } from '../../engine/langs'
   import { STORIES } from '../../db/histoires-data'
   import { listJournal } from '../../db/journal-data'
+  import { CONVERSATION_GUIDEE_OUVERTE } from '../../engine/offre'
   import { CONVERSATIONS } from '../../db/conversation-data'
   import { wordCount } from '../../engine/histoires'
   import { buildVisit, currentVisit, topicKey, CONV_OF_STORY, type Visit } from '../../engine/visites'
@@ -26,7 +27,7 @@
     const written = new Set($journal.map((e) => e.prompt ?? ''))
     return STORIES.map((story) => {
       const convId = CONV_OF_STORY[story.id]
-      return buildVisit({ story, progress: $progress[story.id], convId: CONVERSATIONS.some((c) => c.id === convId) ? convId : undefined, conv: $convs.progress, written })
+      return buildVisit({ story, progress: $progress[story.id], convId: CONVERSATION_GUIDEE_OUVERTE && CONVERSATIONS.some((c) => c.id === convId) ? convId : undefined, conv: $convs.progress, written })
     })
   })
   let cur = $derived(visits ? (visits.find((v) => v.story.id === chosen) ?? currentVisit(visits)) : undefined)
