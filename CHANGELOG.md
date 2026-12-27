@@ -1,9 +1,17 @@
 # Changelog
 
-## 0.288.4 — 2026-12-27 — Espagnol : 600 mots et plus par niveau, de A1 à C2
+## 0.288.6 — 2026-12-27 — Espagnol : 600 mots et plus par niveau, de A1 à C2
 
 - 37 nouveaux packs de vocabulaire espagnol (espagnol d'Espagne) : A1 630, A2 641, B1 651, B2 995, C1 709 et C2 641 mots et expressions (niveaux C1 et C2 inaugurés). Thèmes : animaux, objets, verbes, adjectifs, technologie, sport, nature, politique, droit, science, médias, philosophie, psychologie, connecteurs, proverbes, idiotismes, registres, histoire, rhétorique, linguistique, argot, lexique scientifique.
 - Relecture indépendante par six relecteurs (non natifs) : erreurs de genre, de forme, de glose et d'exemple corrigées, entrées trop faciles ou douteuses retirées. Le bouton de signalement reste la voie de correction. Traductions dans les autres langues à venir (glossage en cours).
+
+## 0.288.5 — 2026-12-27 — Allemand C2 : premières locutions soutenues
+
+- Allemand : 54 entrées C2 (locutions, tournures soutenues, connecteurs rares). Relecture indépendante (agent relecteur, non natif).
+
+## 0.288.4 — 2026-12-27 — Allemand B1 : redewendungen du quotidien
+
+- Allemand : 47 locutions B1 (expressions du quotidien, connecteurs de discours, souhaits). Relecture indépendante (agent relecteur, non natif).
 
 ## 0.288.3 — 2026-12-27 — Allemand A2 : verbes, adjectifs, lieu et politesse
 
