@@ -1,0 +1,984 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.b1.sentiments",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Sentiments, qualités et défauts"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:sentiments"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : vocabulaire B1 (russe standard), sans leçon."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (2 relecteurs + rétro-traduction à l’aveugle, non natifs) : corrections appliquées (traductions, exemples, doublons)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.pechal",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "печаль",
+      "fr": "tristesse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "В её глазах печаль.",
+          "fr": "Il y a de la tristesse dans ses yeux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.toska",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "тоска",
+      "fr": "mélancolie, nostalgie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "На меня напала тоска.",
+          "fr": "La mélancolie m'a gagné."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.skuka",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "скука",
+      "fr": "ennui",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Скука — плохой советчик.",
+          "fr": "L'ennui est mauvais conseiller."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.trevoga",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "тревога",
+      "fr": "inquiétude",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я чувствую тревогу.",
+          "fr": "Je ressens de l'inquiétude."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.panika",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "паника",
+      "fr": "panique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "В зале началась паника.",
+          "fr": "La panique a éclaté dans la salle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.uzhas",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "ужас",
+      "fr": "horreur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Какой ужас!",
+          "fr": "Quelle horreur !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.zlost",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "злость",
+      "fr": "hargne, rage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Он кричал от злости.",
+          "fr": "Il criait de colère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.gnev",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "гнев",
+      "fr": "courroux, colère (soutenu)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Его гнев быстро прошёл.",
+          "fr": "Son courroux est vite passé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.zhalost",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "жалость",
+      "fr": "pitié",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я чувствую жалость к нему.",
+          "fr": "J'éprouve de la pitié pour lui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.sochuvstvie",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "сочувствие",
+      "fr": "compassion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Спасибо за ваше сочувствие.",
+          "fr": "Merci de votre compassion."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.styd",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "стыд",
+      "fr": "honte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Какой стыд!",
+          "fr": "Quelle honte !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.lyubopytstvo",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "любопытство",
+      "fr": "curiosité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Любопытство — не порок.",
+          "fr": "La curiosité n'est pas un vice."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.interes",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "интерес",
+      "fr": "intérêt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "У меня большой интерес к музыке.",
+          "fr": "Je m'intéresse beaucoup à la musique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.vostorg",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "восторг",
+      "fr": "ravissement, enthousiasme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Дети были в восторге.",
+          "fr": "Les enfants étaient ravis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.razocharovanie",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "разочарование",
+      "fr": "déception",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Это было большое разочарование.",
+          "fr": "Ce fut une grande déception."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.oblegchenie",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "облегчение",
+      "fr": "soulagement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Какое облегчение!",
+          "fr": "Quel soulagement !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.somnenie",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "сомнение",
+      "fr": "doute",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "У меня есть сомнения.",
+          "fr": "J'ai des doutes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.podozrenie",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "подозрение",
+      "fr": "soupçon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "У меня есть подозрение, что он лжёт.",
+          "fr": "J'ai le soupçon qu'il ment."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.simpatiya",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "симпатия",
+      "fr": "sympathie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я чувствую симпатию к ней.",
+          "fr": "J'éprouve de la sympathie pour elle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.razdrazhenie",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "раздражение",
+      "fr": "irritation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Он сказал это с раздражением.",
+          "fr": "Il l'a dit avec irritation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.uporstvo",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "упорство",
+      "fr": "persévérance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Упорство ведёт к успеху.",
+          "fr": "La persévérance mène au succès."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.len",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "лень",
+      "fr": "paresse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мне лень вставать.",
+          "fr": "Je n'ai pas envie de me lever."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.khrabrost",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "храбрость",
+      "fr": "bravoure",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это настоящая храбрость.",
+          "fr": "C'est de la vraie bravoure."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.zhadnost",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "жадность",
+      "fr": "avarice",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Жадность до добра не доведёт.",
+          "fr": "L'avarice ne mène à rien de bon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.khitrost",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "хитрость",
+      "fr": "ruse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Лиса знает хитрость.",
+          "fr": "Le renard connaît une ruse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.mudrost",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "мудрость",
+      "fr": "sagesse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мудрость приходит с возрастом.",
+          "fr": "La sagesse vient avec l'âge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.glupost",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "глупость",
+      "fr": "bêtise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Не делай глупостей.",
+          "fr": "Ne fais pas de bêtises."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.zastenchivost",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "застенчивость",
+      "fr": "timidité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Её застенчивость мешает ей говорить.",
+          "fr": "Sa timidité l'empêche de parler."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.otkrovennost",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "откровенность",
+      "fr": "franchise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Спасибо за вашу откровенность.",
+          "fr": "Merci pour votre franchise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.vnimatelnost",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "внимательность",
+      "fr": "attention, vigilance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Нужна внимательность.",
+          "fr": "Il faut de l'attention."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.akkuratnost",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "аккуратность",
+      "fr": "soin, ordre, netteté",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Аккуратность очень важна.",
+          "fr": "L'ordre est très important."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.dovolnyy",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "довольный",
+      "fr": "content, satisfait",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "short": "доволен"
+      },
+      "examples": [
+        {
+          "text": "Я очень доволен.",
+          "fr": "Je suis très content."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.nedovolnyy",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "недовольный",
+      "fr": "mécontent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "short": "недоволен"
+      },
+      "examples": [
+        {
+          "text": "Он недоволен результатом.",
+          "fr": "Il est mécontent du résultat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.neschastnyy",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "несчастный",
+      "fr": "malheureux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "несчастная"
+      },
+      "examples": [
+        {
+          "text": "Он выглядит несчастным.",
+          "fr": "Il a l'air malheureux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.gordyy",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "гордый",
+      "fr": "fier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "гордая"
+      },
+      "examples": [
+        {
+          "text": "Он гордый человек.",
+          "fr": "C'est un homme fier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.smeshnoy",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "смешной",
+      "fr": "drôle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "смешная"
+      },
+      "examples": [
+        {
+          "text": "Это смешная история.",
+          "fr": "C'est une histoire drôle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.razocharovannyy",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "разочарованный",
+      "fr": "déçu",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "short": "разочарован"
+      },
+      "examples": [
+        {
+          "text": "Он разочарован и устал.",
+          "fr": "Il est déçu et fatigué."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.bespokoit",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "беспокоить",
+      "fr": "déranger, inquiéter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "беспокою"
+      },
+      "examples": [
+        {
+          "text": "Не беспокойте меня.",
+          "fr": "Ne me dérangez pas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.ustavat",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "уставать",
+      "fr": "se fatiguer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "устаю"
+      },
+      "examples": [
+        {
+          "text": "Я быстро устаю.",
+          "fr": "Je me fatigue vite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.sporit",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "спорить",
+      "fr": "se disputer, discuter vivement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "спорю"
+      },
+      "examples": [
+        {
+          "text": "Мы часто спорим.",
+          "fr": "Nous nous disputons souvent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.ugovarivat",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "уговаривать",
+      "fr": "persuader, convaincre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "уговариваю"
+      },
+      "examples": [
+        {
+          "text": "Я уговариваю брата.",
+          "fr": "J'essaie de convaincre mon frère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.zabotitsya",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "заботиться",
+      "fr": "prendre soin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "забочусь"
+      },
+      "examples": [
+        {
+          "text": "Я забочусь о моей бабушке.",
+          "fr": "Je prends soin de ma grand-mère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.vospityvat",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "воспитывать",
+      "fr": "élever (un enfant)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "воспитываю"
+      },
+      "examples": [
+        {
+          "text": "Родители воспитывают детей.",
+          "fr": "Les parents élèvent leurs enfants."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sentiments.staret",
+      "level": "B1",
+      "tags": [
+        "theme:sentiments"
+      ],
+      "text": "стареть",
+      "fr": "vieillir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "старею"
+      },
+      "examples": [
+        {
+          "text": "Мой дед стареет.",
+          "fr": "Mon grand-père vieillit."
+        }
+      ]
+    }
+  ]
+}

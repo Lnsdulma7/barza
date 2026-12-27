@@ -1,0 +1,739 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.a2.restaurant",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Au restaurant et au café"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:restaurant"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : vocabulaire A2 (russe standard), sans leçon."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (2 relecteurs + rétro-traduction à l’aveugle, non natifs) : corrections appliquées (traductions, exemples, doublons)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.ofitsiant",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "официант",
+      "fr": "serveur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Официант принёс меню.",
+          "fr": "Le serveur a apporté le menu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.menyu",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "меню",
+      "fr": "menu, carte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Дайте, пожалуйста, меню.",
+          "fr": "Donnez-moi la carte, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.zakaz",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "заказ",
+      "fr": "commande",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Ваш заказ готов.",
+          "fr": "Votre commande est prête."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.stolik",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "столик",
+      "fr": "table (au restaurant)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "У вас есть свободный столик?",
+          "fr": "Avez-vous une table libre ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.blyudo",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "блюдо",
+      "fr": "plat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Это блюдо очень вкусное.",
+          "fr": "Ce plat est très bon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.zakuska",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "закуска",
+      "fr": "entrée, amuse-bouche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "На закуску возьмём салат.",
+          "fr": "En entrée, nous prendrons une salade."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.desert",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "десерт",
+      "fr": "dessert",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Я хочу десерт.",
+          "fr": "Je veux un dessert."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.napitok",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "напиток",
+      "fr": "boisson",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Какие у вас напитки?",
+          "fr": "Quelles boissons avez-vous ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.chaevye",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "чаевые",
+      "fr": "pourboire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Я оставляю чаевые.",
+          "fr": "Je laisse un pourboire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.portsiya",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "порция",
+      "fr": "portion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Порция большая.",
+          "fr": "La portion est grande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.vegetarianets",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "вегетарианец",
+      "fr": "végétarien",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мой брат вегетарианец.",
+          "fr": "Mon frère est végétarien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.allergiya",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "аллергия",
+      "fr": "allergie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "У меня аллергия на орехи.",
+          "fr": "J'ai une allergie aux noix."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.kruzhka",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "кружка",
+      "fr": "chope, grande tasse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Дайте кружку пива.",
+          "fr": "Donnez-moi une chope de bière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.bokal",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "бокал",
+      "fr": "verre à pied",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Бокал вина, пожалуйста.",
+          "fr": "Un verre de vin, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.bulochka",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "булочка",
+      "fr": "petit pain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "К кофе я беру булочку.",
+          "fr": "Avec le café, je prends un petit pain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.zavtrak",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "завтрак",
+      "fr": "petit-déjeuner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Завтрак в гостинице включён.",
+          "fr": "Le petit-déjeuner de l'hôtel est inclus."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.garnir",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "гарнир",
+      "fr": "accompagnement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "На гарнир я хочу рис.",
+          "fr": "En accompagnement, je veux du riz."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.shashlyk",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "шашлык",
+      "fr": "brochettes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мы жарим шашлык.",
+          "fr": "Nous faisons griller des brochettes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.morozhenoe",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "мороженое",
+      "fr": "glace",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Дети любят мороженое.",
+          "fr": "Les enfants aiment la glace."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.gazirovka",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "газировка",
+      "fr": "boisson gazeuse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Газировка слишком сладкая.",
+          "fr": "La boisson gazeuse est trop sucrée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.zakazyvat",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "заказывать",
+      "fr": "commander",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "заказываю"
+      },
+      "examples": [
+        {
+          "text": "Я заказываю суп.",
+          "fr": "Je commande une soupe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.prinosit",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "приносить",
+      "fr": "apporter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "приношу",
+        "s3": "приносит"
+      },
+      "examples": [
+        {
+          "text": "Официант приносит чай.",
+          "fr": "Le serveur apporte du thé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.vybirat",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "выбирать",
+      "fr": "choisir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "выбираю"
+      },
+      "examples": [
+        {
+          "text": "Я выбираю десерт.",
+          "fr": "Je choisis un dessert."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.bronirovat",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "бронировать",
+      "fr": "réserver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "бронирую"
+      },
+      "examples": [
+        {
+          "text": "Я бронирую столик.",
+          "fr": "Je réserve une table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.rekomendovat",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "рекомендовать",
+      "fr": "recommander",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "рекомендую",
+        "s2": "рекомендуете"
+      },
+      "examples": [
+        {
+          "text": "Что вы рекомендуете?",
+          "fr": "Que recommandez-vous ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.vkusnyy",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "вкусный",
+      "fr": "bon (au goût)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "вкусная"
+      },
+      "examples": [
+        {
+          "text": "Это очень вкусный торт.",
+          "fr": "C'est un très bon gâteau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.svobodnyy",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "свободный",
+      "fr": "libre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "short": "свободен"
+      },
+      "examples": [
+        {
+          "text": "Этот столик свободен.",
+          "fr": "Cette table est libre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.restaurant.zanyatyy",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "занятый",
+      "fr": "occupé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "занятая"
+      },
+      "examples": [
+        {
+          "text": "Этот столик занят.",
+          "fr": "Cette table est occupée."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.restaurant.stolik-na-dvoikh",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "Столик на двоих.",
+      "fr": "Une table pour deux.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Столик на двоих, пожалуйста.",
+          "fr": "Une table pour deux, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.restaurant.chto-vy-rekomenduete",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "Что вы рекомендуете?",
+      "fr": "Que recommandez-vous ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Что вы рекомендуете, борщ или суп?",
+          "fr": "Que recommandez-vous, le bortsch ou le potage ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.restaurant.prinesite-schet",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "Принесите счёт.",
+      "fr": "Apportez-moi l'addition.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Принесите счёт, пожалуйста.",
+          "fr": "Apportez-moi l'addition, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.restaurant.ya-budu-sup",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "Я буду суп.",
+      "fr": "Je prendrai la soupe.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Я буду суп и салат.",
+          "fr": "Je prendrai la soupe et la salade."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.restaurant.eto-bez-myasa",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "Это без мяса?",
+      "fr": "C'est sans viande ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Это блюдо без мяса?",
+          "fr": "Ce plat est-il sans viande ?"
+        }
+      ]
+    }
+  ]
+}

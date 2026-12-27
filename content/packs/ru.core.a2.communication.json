@@ -1,0 +1,809 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.a2.communication",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Téléphone et internet"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:communication"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : vocabulaire A2 (russe standard), sans leçon."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (2 relecteurs + rétro-traduction à l’aveugle, non natifs) : corrections appliquées (traductions, exemples, doublons)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.soobshchenie",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "сообщение",
+      "fr": "message",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Я получил сообщение от Анны.",
+          "fr": "J'ai reçu un message d'Anna."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.zvonok",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "звонок",
+      "fr": "appel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мне нужно сделать важный звонок.",
+          "fr": "J'ai un appel important à passer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.nomer-telefona",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "номер телефона",
+      "fr": "numéro de téléphone",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Напишите номер телефона.",
+          "fr": "Écrivez le numéro de téléphone."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.zaryadka",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "зарядка",
+      "fr": "chargeur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "У тебя есть зарядка?",
+          "fr": "As-tu un chargeur ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.ekran",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "экран",
+      "fr": "écran",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Экран разбит.",
+          "fr": "L'écran est cassé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.knopka",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "кнопка",
+      "fr": "bouton",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Нажми на кнопку.",
+          "fr": "Appuie sur le bouton."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.parol",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "пароль",
+      "fr": "mot de passe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Я забыл пароль.",
+          "fr": "J'ai oublié mon mot de passe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.sayt",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "сайт",
+      "fr": "site internet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Этот сайт очень удобный.",
+          "fr": "Ce site est très pratique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.stranitsa",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "страница",
+      "fr": "page",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Открой эту страницу.",
+          "fr": "Ouvre cette page."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.programma",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "программа",
+      "fr": "programme, logiciel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Эта программа бесплатная.",
+          "fr": "Ce logiciel est gratuit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.prilozhenie",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "приложение",
+      "fr": "application",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Я скачал новое приложение.",
+          "fr": "J'ai téléchargé une nouvelle appli."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.fayl",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "файл",
+      "fr": "fichier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Файл находится на рабочем столе.",
+          "fr": "Le fichier est sur le bureau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.fotografiya",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "фотография",
+      "fr": "photo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это фотография моей семьи.",
+          "fr": "C'est la photo de ma famille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.video",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "видео",
+      "fr": "vidéo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Мы смотрим видео.",
+          "fr": "Nous regardons une vidéo."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.elektronnaya-pochta",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "электронная почта",
+      "fr": "courrier électronique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Напиши мне по электронной почте.",
+          "fr": "Écris-moi par courriel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.adres-elektronnoy-pochty",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "адрес электронной почты",
+      "fr": "adresse électronique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Какой у вас адрес электронной почты?",
+          "fr": "Quelle est votre adresse électronique ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.set",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "сеть",
+      "fr": "réseau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Здесь нет сети.",
+          "fr": "Il n'y a pas de réseau ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.naushniki",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "наушники",
+      "fr": "écouteurs",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Мои наушники сломались.",
+          "fr": "Mes écouteurs sont cassés."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.novosti",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "новости",
+      "fr": "actualités, informations",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Что нового в новостях?",
+          "fr": "Quoi de neuf aux informations ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.intervyu",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "интервью",
+      "fr": "interview",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Я читаю интервью с артистом.",
+          "fr": "Je lis une interview avec un artiste."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.zvonit",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "звонить",
+      "fr": "appeler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "звоню"
+      },
+      "examples": [
+        {
+          "text": "Я звоню другу.",
+          "fr": "J'appelle un ami."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.pisat",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "писать",
+      "fr": "écrire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "пишу",
+        "s3": "пишет"
+      },
+      "examples": [
+        {
+          "text": "Я пишу сообщение.",
+          "fr": "J'écris un message."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.nazhimat",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "нажимать",
+      "fr": "appuyer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "нажимаю"
+      },
+      "examples": [
+        {
+          "text": "Я нажимаю на кнопку.",
+          "fr": "J'appuie sur le bouton."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.skachivat",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "скачивать",
+      "fr": "télécharger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "скачиваю"
+      },
+      "examples": [
+        {
+          "text": "Я скачиваю фильм.",
+          "fr": "Je télécharge un film."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.vklyuchat",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "включать",
+      "fr": "allumer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "включаю"
+      },
+      "examples": [
+        {
+          "text": "Я включаю телевизор.",
+          "fr": "J'allume la télévision."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.vyklyuchat",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "выключать",
+      "fr": "éteindre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "выключаю"
+      },
+      "examples": [
+        {
+          "text": "Я выключаю свет.",
+          "fr": "J'éteins la lumière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.fotografirovat",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "фотографировать",
+      "fr": "photographier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "фотографирую"
+      },
+      "examples": [
+        {
+          "text": "Я фотографирую город.",
+          "fr": "Je photographie la ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.razgovarivat",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "разговаривать",
+      "fr": "bavarder, parler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "разговариваю"
+      },
+      "examples": [
+        {
+          "text": "Мы разговариваем по телефону.",
+          "fr": "Nous parlons au téléphone."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.peresylat",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "пересылать",
+      "fr": "transférer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "пересылаю"
+      },
+      "examples": [
+        {
+          "text": "Я пересылаю письмо.",
+          "fr": "Je transfère un message."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.novyy",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "новый",
+      "fr": "nouveau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "новая"
+      },
+      "examples": [
+        {
+          "text": "У меня новый телефон.",
+          "fr": "J'ai un nouveau téléphone."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.udobnyy",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "удобный",
+      "fr": "pratique, confortable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "удобная"
+      },
+      "examples": [
+        {
+          "text": "Это удобное приложение.",
+          "fr": "C'est une appli pratique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.communication.besplatnyy",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "бесплатный",
+      "fr": "gratuit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "бесплатная"
+      },
+      "examples": [
+        {
+          "text": "Это бесплатная программа.",
+          "fr": "C'est un logiciel gratuit."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.communication.allo-eto-anna",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "Алло, это Анна.",
+      "fr": "Allô, c'est Anna.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Алло, это Анна. Кто говорит?",
+          "fr": "Allô, c'est Anna. Qui est à l'appareil ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.communication.perezvonite-mne",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "Перезвоните мне.",
+      "fr": "Rappelez-moi.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Перезвоните мне, пожалуйста.",
+          "fr": "Rappelez-moi, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.communication.ya-vas-plokho-slyshu",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "Я вас плохо слышу.",
+      "fr": "Je vous entends mal.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Алло, я вас плохо слышу.",
+          "fr": "Allô, je vous entends mal."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.communication.net-svyazi",
+      "level": "A2",
+      "tags": [
+        "theme:communication"
+      ],
+      "text": "Нет связи.",
+      "fr": "Il n'y a pas de réseau.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "В горах нет связи.",
+          "fr": "Il n'y a pas de réseau en montagne."
+        }
+      ]
+    }
+  ]
+}
