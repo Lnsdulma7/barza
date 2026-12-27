@@ -11,7 +11,13 @@ import { langOfPlacement } from './placement-lang'
 export type Level = 'A1' | 'A2' | 'B1' | 'B2' | 'C1'
 export const LEVELS: Level[] = ['A1', 'A2', 'B1', 'B2', 'C1']
 
-export interface PlacementQuestion {
+/** Langues d'interface qui ont leurs propres choix : `answerEs`, `distractorsEs`, `es` (phrase d'aide)… (l'anglais garde `answerEn`…). */
+const GLOSS_UI = ['es', 'de', 'it', 'ru'] as const
+type GlossUi = (typeof GLOSS_UI)[number]
+type Cap = Capitalize<GlossUi>
+type Glossed = { [K in `answer${Cap}`]?: string } & { [K in `distractors${Cap}`]?: string[] } & { [K in GlossUi]?: string }
+
+export interface PlacementQuestion extends Glossed {
   id: string
   level: Level
   skill: string
@@ -58,21 +64,28 @@ export function normalizePlacementTest(raw: unknown): PlacementTest {
 }
 
 /**
- * Le test dans la langue de l'interface : en anglais, les choix et la phrase d'aide sont ceux de `answerEn`,
- * `distractorsEn` et `en` (sans `en`, la phrase d'aide disparaît). Les autres langues gardent le français.
+ * Le test dans la langue de l'interface : les choix et la phrase d'aide sont ceux de la langue (`answerEs`, `distractorsEs`, `es`
+ * pour l'espagnol…), à défaut ceux de l'anglais (`answerEn`, `distractorsEn`, `en`), à défaut le français. Sans phrase d'aide
+ * dans la langue (ni en anglais), la phrase d'aide disparaît plutôt que de rester en français.
  */
 export function inUiLang(test: PlacementTest, uiLang: string): PlacementTest {
-  if (uiLang !== 'en') return test
+  const isGloss = (GLOSS_UI as readonly string[]).includes(uiLang)
+  if (uiLang !== 'en' && !isGloss) return test
+  const cap = uiLang.charAt(0).toUpperCase() + uiLang.slice(1)
+  const rec = (q: PlacementQuestion) => q as unknown as Record<string, string | string[] | undefined>
   return {
     ...test,
     blocks: test.blocks.map((b) => ({
       ...b,
-      questions: b.questions.map((q) => ({
-        ...q,
-        answer: q.answerEn ?? q.answer,
-        distractors: q.distractorsEn ?? q.distractors,
-        fr: q.en,
-      })),
+      questions: b.questions.map((q) => {
+        const own = isGloss ? rec(q)[`answer${cap}`] : undefined
+        return {
+          ...q,
+          answer: (own as string | undefined) ?? q.answerEn ?? q.answer,
+          distractors: (own ? (rec(q)[`distractors${cap}`] as string[] | undefined) : undefined) ?? q.distractorsEn ?? q.distractors,
+          fr: (isGloss ? (rec(q)[uiLang] as string | undefined) : undefined) ?? q.en,
+        }
+      }),
     })),
   }
 }
@@ -263,6 +276,15 @@ export function checkPlacementTest(test: PlacementTest): string[] {
         const allEn = [q.answerEn ?? '', ...(q.distractorsEn ?? [])]
         if (!q.answerEn || q.distractorsEn?.length !== 3) out.push(`${q.id} : il faut answerEn et 3 distractorsEn`)
         else if (new Set(allEn).size !== allEn.length) out.push(`${q.id} : choix anglais en double`)
+      }
+      for (const l of GLOSS_UI) {
+        const c = l.charAt(0).toUpperCase() + l.slice(1)
+        const r = q as unknown as Record<string, string | string[] | undefined>
+        const ans = r[`answer${c}`] as string | undefined
+        const dis = r[`distractors${c}`] as string[] | undefined
+        if (!ans && !dis) continue
+        if (!ans || dis?.length !== 3) out.push(`${q.id} : il faut answer${c} et 3 distractors${c}`)
+        else if (new Set([ans, ...dis]).size !== 4) out.push(`${q.id} : choix en double (${l})`)
       }
       for (const s of [q.ro, q.answer, ...q.distractors, q.fr ?? ''])
         if (/[şţŞŢ]/u.test(s)) out.push(`${q.id} : cédille interdite dans « ${s} »`)
