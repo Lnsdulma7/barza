@@ -1,0 +1,358 @@
+{
+  "version": "1.0.0",
+  "note": "Histoires graduées B1 en allemand. Texte appris sous `text`. Relecture indépendante (non native) faite : corrections appliquées.",
+  "stories": [
+    {
+      "id": "hist.b1.de-reise",
+      "level": "B1",
+      "title": "Eine Reise mit Hindernissen",
+      "titleFr": "Un voyage semé d’obstacles",
+      "where": {
+        "fr": "Hanovre, Hambourg"
+      },
+      "ally": "greta",
+      "tags": [
+        "theme:reiseprobleme"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "À la gare"
+          },
+          "text": "Léo und Greta wollen nach Hamburg fahren. Am [Bahnhof] lesen sie eine schlechte Nachricht: Der Zug hat eine große [Verspätung].",
+          "fr": "Léo et Greta veulent aller à Hambourg. À la gare, ils lisent une mauvaise nouvelle : le train a un gros retard."
+        },
+        {
+          "who": "greta",
+          "text": "Wenn wir den [Anschluss] in Hannover verpassen, kommen wir erst morgen an.",
+          "fr": "Si nous ratons la correspondance à Hanovre, nous n’arriverons que demain.",
+          "mood": "pensif"
+        },
+        {
+          "who": "leo",
+          "text": "Dann [buchen] wir eine Übernachtung, nur für den Fall.",
+          "fr": "Alors réservons une nuit, au cas où.",
+          "mood": "parle"
+        },
+        {
+          "title": {
+            "fr": "La solution"
+          },
+          "text": "Am Ende fällt der Zug nicht aus, aber er ist sehr voll. Léo und Greta müssen stehen. Trotzdem kommen sie am Abend in Hamburg an.",
+          "fr": "Finalement, le train n’est pas supprimé, mais il est très plein. Léo et Greta doivent rester debout. Pourtant ils arrivent le soir à Hambourg."
+        },
+        {
+          "who": "greta",
+          "text": "Das war eine lange Reise, aber wir haben es geschafft!",
+          "fr": "C’était un long voyage, mais nous y sommes arrivés !",
+          "mood": "content"
+        }
+      ],
+      "words": {
+        "bahnhof": {
+          "fr": "gare"
+        },
+        "verspätung": {
+          "fr": "retard",
+          "ref": "voc.de.reiseprobleme.verspaetung"
+        },
+        "anschluss": {
+          "fr": "correspondance",
+          "ref": "voc.de.reiseprobleme.anschluss"
+        },
+        "buchen": {
+          "fr": "réservons",
+          "ref": "voc.de.reiseprobleme.buchen"
+        }
+      },
+      "questions": [
+        {
+          "q": "Wohin wollen Léo und Greta fahren?",
+          "fr": "Où veulent aller Léo et Greta ?",
+          "options": [
+            "Nach Hamburg.",
+            "Nach München.",
+            "Nach Berlin.",
+            "Nach Köln."
+          ],
+          "proof": "nach Hamburg fahren"
+        },
+        {
+          "q": "Was ist am Bahnhof das Problem?",
+          "fr": "Quel est le problème à la gare ?",
+          "options": [
+            "Der Zug hat eine Verspätung.",
+            "Es gibt keine Tickets.",
+            "Greta ist krank.",
+            "Der Bahnhof ist geschlossen."
+          ],
+          "proof": "eine große"
+        },
+        {
+          "q": "Was schlägt Léo vor?",
+          "fr": "Que propose Léo ?",
+          "options": [
+            "Eine Übernachtung buchen.",
+            "Zu Fuß gehen.",
+            "Nach Hause fahren.",
+            "Ein Auto mieten."
+          ],
+          "proof": "wir eine Übernachtung"
+        },
+        {
+          "q": "Wann kommen sie in Hamburg an?",
+          "fr": "Quand arrivent-ils à Hambourg ?",
+          "options": [
+            "Am Abend.",
+            "Am Morgen.",
+            "Am nächsten Tag.",
+            "Nie."
+          ],
+          "proof": "am Abend in Hamburg an"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    },
+    {
+      "id": "hist.b1.de-arbeit",
+      "level": "B1",
+      "title": "Die neue Stelle",
+      "titleFr": "Le nouveau poste",
+      "where": {
+        "fr": "Hambourg"
+      },
+      "ally": "emre",
+      "tags": [
+        "theme:bewerbung"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "La candidature"
+          },
+          "text": "Emre sucht eine neue [Stelle]. Er schreibt seinen [Lebenslauf] neu und schickt seine [Bewerbung] an eine Firma in Hamburg.",
+          "fr": "Emre cherche un nouveau poste. Il réécrit son CV et envoie sa candidature à une entreprise de Hambourg."
+        },
+        {
+          "who": "emre",
+          "text": "Ich habe zehn Jahre [Erfahrung] im Verkauf.",
+          "fr": "J’ai dix ans d’expérience dans la vente.",
+          "mood": "parle"
+        },
+        {
+          "title": {
+            "fr": "L’entretien"
+          },
+          "text": "Eine Woche später hat Emre ein [Vorstellungsgespräch]. Er ist nervös, aber die Chefin ist sehr freundlich.",
+          "fr": "Une semaine plus tard, Emre a un entretien d’embauche. Il est nerveux, mais la cheffe est très aimable."
+        },
+        {
+          "who": "milena",
+          "text": "Möchten Sie bei uns anfangen? Der Vertrag ist unbefristet.",
+          "fr": "Voulez-vous commencer chez nous ? Le contrat est à durée indéterminée.",
+          "mood": "content"
+        },
+        {
+          "who": "emre",
+          "text": "Sehr gern! Wann kann ich anfangen?",
+          "fr": "Avec grand plaisir ! Quand puis-je commencer ?",
+          "mood": "surpris"
+        }
+      ],
+      "words": {
+        "stelle": {
+          "fr": "poste",
+          "ref": "voc.de.bewerbung.stelle"
+        },
+        "lebenslauf": {
+          "fr": "CV",
+          "ref": "voc.de.bewerbung.lebenslauf"
+        },
+        "bewerbung": {
+          "fr": "candidature",
+          "ref": "voc.de.bewerbung.bewerbung"
+        },
+        "erfahrung": {
+          "fr": "expérience",
+          "ref": "voc.de.bewerbung.erfahrung"
+        },
+        "vorstellungsgespräch": {
+          "fr": "entretien d’embauche",
+          "ref": "voc.de.bewerbung.vorstellungsgespraech"
+        }
+      },
+      "questions": [
+        {
+          "q": "Was schickt Emre an die Firma?",
+          "fr": "Qu’envoie Emre à l’entreprise ?",
+          "options": [
+            "Seine Bewerbung.",
+            "Ein Paket.",
+            "Eine Einladung.",
+            "Einen Brief an Greta."
+          ],
+          "proof": "schickt seine"
+        },
+        {
+          "q": "Wie viele Jahre Erfahrung hat Emre?",
+          "fr": "Combien d’années d’expérience a Emre ?",
+          "options": [
+            "Zehn.",
+            "Zwei.",
+            "Fünf.",
+            "Zwanzig."
+          ],
+          "proof": "zehn Jahre"
+        },
+        {
+          "q": "Wie ist die Chefin?",
+          "fr": "Comment est la cheffe ?",
+          "options": [
+            "Sehr freundlich.",
+            "Sehr streng.",
+            "Müde.",
+            "Unfreundlich."
+          ],
+          "proof": "sehr freundlich"
+        },
+        {
+          "q": "Wie ist der Vertrag?",
+          "fr": "Comment est le contrat ?",
+          "options": [
+            "Unbefristet.",
+            "Befristet auf ein Jahr.",
+            "Es gibt keinen Vertrag.",
+            "Nur für den Sommer."
+          ],
+          "proof": "unbefristet"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    },
+    {
+      "id": "hist.b1.de-erinnerung",
+      "level": "B1",
+      "title": "Der Apfelbaum",
+      "titleFr": "Le pommier",
+      "where": {
+        "fr": "Près de Hamelin"
+      },
+      "ally": "jochen",
+      "tags": [
+        "theme:souvenirs"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Chez les grands-parents"
+          },
+          "text": "Jochen und seine Schwester Ingrid besuchen das Haus ihrer Großeltern. Hier haben die beiden ihre [Kindheit] verbracht.",
+          "fr": "Jochen et sa sœur Ingrid visitent la maison de leurs grands-parents. C’est ici que les deux ont passé leur enfance."
+        },
+        {
+          "who": "jochen",
+          "text": "[Weißt du noch], wie wir im Garten gespielt haben?",
+          "fr": "Tu te souviens comme nous jouions dans le jardin ?",
+          "mood": "content"
+        },
+        {
+          "who": "ingrid",
+          "text": "Natürlich! [Früher] haben wir jeden Sommer hier verbracht.",
+          "fr": "Bien sûr ! Autrefois, nous passions chaque été ici.",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "L’arbre"
+          },
+          "text": "Im Garten steht noch der alte Apfelbaum. Die beiden setzen sich unter den Baum und [erzählen] sich Geschichten aus alten Zeiten.",
+          "fr": "Dans le jardin, il y a encore le vieux pommier. Les deux s’assoient sous l’arbre et se racontent des histoires d’autrefois."
+        },
+        {
+          "who": "ingrid",
+          "text": "Das ist meine schönste [Erinnerung].",
+          "fr": "C’est mon plus beau souvenir.",
+          "mood": "content"
+        }
+      ],
+      "words": {
+        "kindheit": {
+          "fr": "enfance",
+          "ref": "voc.de.souvenirs.kindheit"
+        },
+        "weißt du noch": {
+          "fr": "Tu te souviens",
+          "ref": "exp.de.souvenirs.weisst-du-noch"
+        },
+        "früher": {
+          "fr": "Autrefois",
+          "ref": "voc.de.souvenirs.frueher"
+        },
+        "erzählen": {
+          "fr": "racontent",
+          "ref": "voc.de.souvenirs.erzaehlen"
+        },
+        "erinnerung": {
+          "fr": "souvenir",
+          "ref": "voc.de.souvenirs.erinnerung"
+        }
+      },
+      "questions": [
+        {
+          "q": "Wessen Haus besuchen Jochen und Ingrid?",
+          "fr": "La maison de qui visitent Jochen et Ingrid ?",
+          "options": [
+            "Das Haus der Großeltern.",
+            "Das Haus von Greta.",
+            "Ein Hotel.",
+            "Ihre eigene Wohnung."
+          ],
+          "proof": "Haus ihrer Großeltern"
+        },
+        {
+          "q": "Was haben sie früher im Garten gemacht?",
+          "fr": "Qu’ont-ils fait autrefois dans le jardin ?",
+          "options": [
+            "Sie haben gespielt.",
+            "Sie haben gearbeitet.",
+            "Sie haben gekocht.",
+            "Sie haben geschlafen."
+          ],
+          "proof": "im Garten gespielt"
+        },
+        {
+          "q": "Was steht noch im Garten?",
+          "fr": "Qu’y a-t-il encore dans le jardin ?",
+          "options": [
+            "Der alte Apfelbaum.",
+            "Ein Auto.",
+            "Ein Zelt.",
+            "Ein Schwimmbad."
+          ],
+          "proof": "alte Apfelbaum"
+        },
+        {
+          "q": "Was machen sie unter dem Baum?",
+          "fr": "Que font-ils sous l’arbre ?",
+          "options": [
+            "Sie erzählen sich Geschichten.",
+            "Sie essen Kuchen.",
+            "Sie lesen Zeitung.",
+            "Sie schlafen."
+          ],
+          "proof": "sich Geschichten"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    }
+  ]
+}

@@ -1,0 +1,453 @@
+{
+  "version": "1.0.0",
+  "pack": "core.de.b1",
+  "note": "Scènes B1 de la session du jour en allemand : 5 éléments par scène, entre crochets ; refs dans l'ordre des crochets. Texte appris sous `text`. Relecture indépendante (non native) faite : corrections appliquées.",
+  "scenes": [
+    {
+      "id": "scene.de.beim-arzt",
+      "title": "Beim Arzt",
+      "where": {
+        "fr": "Dans un cabinet médical, à Brême"
+      },
+      "words": [
+        "voc.de.sante.praxis",
+        "voc.de.sante.fieber",
+        "voc.de.sante.husten",
+        "voc.de.sante.medikament",
+        "exp.de.sante.gute-besserung"
+      ],
+      "lines": [
+        {
+          "who": "milena",
+          "text": "Guten Tag, ich habe seit drei Tagen [Fieber] und starken [Husten].",
+          "fr": "Bonjour, j’ai de la fièvre depuis trois jours et une forte toux.",
+          "refs": [
+            "voc.de.sante.fieber",
+            "voc.de.sante.husten"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "emre",
+          "text": "Sie sind sicher erkältet. Ich schreibe Ihnen ein [Medikament] auf.",
+          "fr": "Vous êtes sûrement enrhumée. Je vous prescris un médicament.",
+          "refs": [
+            "voc.de.sante.medikament"
+          ]
+        },
+        {
+          "who": "milena",
+          "text": "Muss ich in die [Praxis] wiederkommen?",
+          "fr": "Dois-je revenir au cabinet ?",
+          "refs": [
+            "voc.de.sante.praxis"
+          ]
+        },
+        {
+          "who": "emre",
+          "text": "Nur wenn es nach einer Woche nicht besser ist.",
+          "fr": "Seulement si ça ne va pas mieux au bout d’une semaine.",
+          "refs": []
+        },
+        {
+          "who": "milena",
+          "text": "Danke, auf Wiedersehen!",
+          "fr": "Merci, au revoir !",
+          "refs": []
+        },
+        {
+          "who": "emre",
+          "text": "[Gute Besserung!]",
+          "fr": "Rétablissez-vous vite !",
+          "refs": [
+            "exp.de.sante.gute-besserung"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.de.zugausfall",
+      "title": "Der Zug fällt aus",
+      "where": {
+        "fr": "À la gare de Hanovre"
+      },
+      "words": [
+        "voc.de.reiseprobleme.verspaetung",
+        "voc.de.reiseprobleme.anschluss",
+        "voc.de.reiseprobleme.umsteigen",
+        "exp.de.reiseprobleme.der-zug-faellt-aus",
+        "voc.de.reiseprobleme.verpassen"
+      ],
+      "lines": [
+        {
+          "who": "jochen",
+          "text": "Hast du die Durchsage gehört? [Der Zug fällt aus]!",
+          "fr": "Tu as entendu l’annonce ? Le train est supprimé !",
+          "refs": [
+            "exp.de.reiseprobleme.der-zug-faellt-aus"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "greta",
+          "text": "Oh nein. Dann gibt es sicher eine [Verspätung] von mindestens einer Stunde.",
+          "fr": "Oh non. Alors il y aura sûrement au moins une heure de retard.",
+          "refs": [
+            "voc.de.reiseprobleme.verspaetung"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "jochen",
+          "text": "Wir müssen in Hamburg [umsteigen]. Den [Anschluss] verpassen wir bestimmt.",
+          "fr": "Nous devons changer à Hambourg. Nous allons sûrement rater la correspondance.",
+          "refs": [
+            "voc.de.reiseprobleme.umsteigen",
+            "voc.de.reiseprobleme.anschluss"
+          ]
+        },
+        {
+          "who": "greta",
+          "text": "Wir dürfen den letzten Bus nicht [verpassen]. Ich frage am Schalter.",
+          "fr": "Nous ne devons pas rater le dernier bus. Je demande au guichet.",
+          "refs": [
+            "voc.de.reiseprobleme.verpassen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.de.vorstellungsgespraech",
+      "title": "Das Vorstellungsgespräch",
+      "where": {
+        "fr": "Dans un bureau, à Hambourg"
+      },
+      "words": [
+        "voc.de.bewerbung.vorstellungsgespraech",
+        "voc.de.bewerbung.lebenslauf",
+        "voc.de.bewerbung.erfahrung",
+        "voc.de.bewerbung.stelle",
+        "exp.de.bewerbung.ich-freue-mich-auf-ihre-antwort"
+      ],
+      "lines": [
+        {
+          "who": "ingrid",
+          "text": "Willkommen zum [Vorstellungsgespräch]. Ihren [Lebenslauf] habe ich gelesen.",
+          "fr": "Bienvenue à l’entretien d’embauche. J’ai lu votre CV.",
+          "refs": [
+            "voc.de.bewerbung.vorstellungsgespraech",
+            "voc.de.bewerbung.lebenslauf"
+          ]
+        },
+        {
+          "who": "emre",
+          "text": "Danke. Ich habe fünf Jahre [Erfahrung] in dieser Branche.",
+          "fr": "Merci. J’ai cinq ans d’expérience dans ce secteur.",
+          "refs": [
+            "voc.de.bewerbung.erfahrung"
+          ]
+        },
+        {
+          "who": "ingrid",
+          "text": "Warum möchten Sie diese [Stelle]?",
+          "fr": "Pourquoi voulez-vous ce poste ?",
+          "refs": [
+            "voc.de.bewerbung.stelle"
+          ]
+        },
+        {
+          "who": "emre",
+          "text": "Weil ich gern im Team arbeite und neue Aufgaben mag.",
+          "fr": "Parce que j’aime travailler en équipe et que j’aime les nouvelles tâches.",
+          "refs": []
+        },
+        {
+          "who": "ingrid",
+          "text": "Wir melden uns nächste Woche.",
+          "fr": "Nous vous contactons la semaine prochaine.",
+          "refs": []
+        },
+        {
+          "who": "emre",
+          "text": "Danke. [Ich freue mich auf Ihre Antwort.]",
+          "fr": "Merci. J’attends votre réponse avec plaisir.",
+          "refs": [
+            "exp.de.bewerbung.ich-freue-mich-auf-ihre-antwort"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.de.bei-der-bank",
+      "title": "Bei der Bank",
+      "where": {
+        "fr": "Dans une banque, à Brême"
+      },
+      "words": [
+        "voc.de.geld.konto",
+        "voc.de.geld.abheben",
+        "voc.de.geld.ueberweisung",
+        "voc.de.geld.gebuehr",
+        "exp.de.geld.kann-ich-mit-karte-zahlen"
+      ],
+      "lines": [
+        {
+          "who": "milena",
+          "text": "Guten Morgen, ich möchte ein [Konto] eröffnen.",
+          "fr": "Bonjour, je voudrais ouvrir un compte.",
+          "refs": [
+            "voc.de.geld.konto"
+          ]
+        },
+        {
+          "who": "jochen",
+          "text": "Gern. Haben Sie schon eine Wohnung in Deutschland?",
+          "fr": "Avec plaisir. Avez-vous déjà un logement en Allemagne ?",
+          "refs": []
+        },
+        {
+          "who": "milena",
+          "text": "Ja. Und wie hoch ist die [Gebühr] im Monat?",
+          "fr": "Oui. Et à combien s’élèvent les frais par mois ?",
+          "refs": [
+            "voc.de.geld.gebuehr"
+          ]
+        },
+        {
+          "who": "jochen",
+          "text": "Drei Euro. Mit dem Konto können Sie Geld [abheben] und eine [Überweisung] machen.",
+          "fr": "Trois euros. Avec le compte, vous pouvez retirer de l’argent et faire un virement.",
+          "refs": [
+            "voc.de.geld.abheben",
+            "voc.de.geld.ueberweisung"
+          ]
+        },
+        {
+          "who": "milena",
+          "text": "Und im Supermarkt? [Kann ich da mit Karte zahlen?]",
+          "fr": "Et au supermarché ? Puis-je y payer par carte ?",
+          "refs": [
+            "exp.de.geld.kann-ich-mit-karte-zahlen"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.de.nachrichten",
+      "title": "Die Nachrichten",
+      "where": {
+        "fr": "Dans un salon, à Hanovre"
+      },
+      "words": [
+        "voc.de.medias.nachrichten",
+        "voc.de.medias.zeitung",
+        "voc.de.medias.artikel",
+        "voc.de.medias.aktuell",
+        "voc.de.medias.glaubwuerdig"
+      ],
+      "lines": [
+        {
+          "who": "greta",
+          "text": "Hast du die [Nachrichten] heute gesehen?",
+          "fr": "Tu as vu les informations aujourd’hui ?",
+          "refs": [
+            "voc.de.medias.nachrichten"
+          ]
+        },
+        {
+          "who": "emre",
+          "text": "Nein, aber ich habe einen [Artikel] in der [Zeitung] gelesen.",
+          "fr": "Non, mais j’ai lu un article dans le journal.",
+          "refs": [
+            "voc.de.medias.artikel",
+            "voc.de.medias.zeitung"
+          ]
+        },
+        {
+          "who": "greta",
+          "text": "Ist die Quelle [glaubwürdig]?",
+          "fr": "La source est-elle crédible ?",
+          "refs": [
+            "voc.de.medias.glaubwuerdig"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "emre",
+          "text": "Ja, die Informationen sind [aktuell] und genau.",
+          "fr": "Oui, les informations sont actuelles et précises.",
+          "refs": [
+            "voc.de.medias.aktuell"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.de.vorschlag",
+      "title": "Ein Vorschlag",
+      "where": {
+        "fr": "Dans une salle de réunion, à Hambourg"
+      },
+      "words": [
+        "voc.de.opinions.vorschlag",
+        "voc.de.opinions.meinung",
+        "voc.de.opinions.vorteil",
+        "voc.de.opinions.nachteil",
+        "exp.de.opinions.das-sehe-ich-anders"
+      ],
+      "lines": [
+        {
+          "who": "ingrid",
+          "text": "Ich habe einen [Vorschlag]: Wir arbeiten freitags von zu Hause.",
+          "fr": "J’ai une proposition : nous travaillons de chez nous le vendredi.",
+          "refs": [
+            "voc.de.opinions.vorschlag"
+          ]
+        },
+        {
+          "who": "jochen",
+          "text": "Was ist der [Vorteil]?",
+          "fr": "Quel est l’avantage ?",
+          "refs": [
+            "voc.de.opinions.vorteil"
+          ]
+        },
+        {
+          "who": "ingrid",
+          "text": "Wir sparen Zeit und können ruhiger arbeiten.",
+          "fr": "Nous gagnons du temps et pouvons travailler plus calmement.",
+          "refs": []
+        },
+        {
+          "who": "emre",
+          "text": "[Das sehe ich anders]. Der [Nachteil] ist, dass wir uns kaum sehen.",
+          "fr": "Je vois les choses autrement. L’inconvénient est que nous ne nous voyons presque plus.",
+          "refs": [
+            "exp.de.opinions.das-sehe-ich-anders",
+            "voc.de.opinions.nachteil"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "ingrid",
+          "text": "Das ist deine [Meinung]. Lass uns abstimmen.",
+          "fr": "C’est ton opinion. Votons.",
+          "refs": [
+            "voc.de.opinions.meinung"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.de.kindheit",
+      "title": "Weißt du noch?",
+      "where": {
+        "fr": "Chez les grands-parents, près de Hamelin"
+      },
+      "words": [
+        "voc.de.souvenirs.kindheit",
+        "exp.de.souvenirs.weisst-du-noch",
+        "voc.de.souvenirs.frueher",
+        "voc.de.souvenirs.erinnerung",
+        "voc.de.souvenirs.sich-erinnern"
+      ],
+      "lines": [
+        {
+          "who": "ingrid",
+          "text": "[Weißt du noch], wie wir in unserer [Kindheit] hier gespielt haben?",
+          "fr": "Tu te souviens quand nous jouions ici dans notre enfance ?",
+          "refs": [
+            "exp.de.souvenirs.weisst-du-noch",
+            "voc.de.souvenirs.kindheit"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "jochen",
+          "text": "Ja, [früher] war alles anders. Wir hatten keine Handys.",
+          "fr": "Oui, avant tout était différent. Nous n’avions pas de portables.",
+          "refs": [
+            "voc.de.souvenirs.frueher"
+          ]
+        },
+        {
+          "who": "ingrid",
+          "text": "Ich [erinnere mich] noch an den großen Apfelbaum.",
+          "fr": "Je me souviens encore du grand pommier.",
+          "refs": [
+            "voc.de.souvenirs.sich-erinnern"
+          ]
+        },
+        {
+          "who": "jochen",
+          "text": "Das ist meine schönste [Erinnerung].",
+          "fr": "C’est mon plus beau souvenir.",
+          "refs": [
+            "voc.de.souvenirs.erinnerung"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.de.versoehnung",
+      "title": "Ein Streit",
+      "where": {
+        "fr": "Dans un parc, à Brême"
+      },
+      "words": [
+        "voc.de.beziehungen.streit",
+        "voc.de.beziehungen.sich-entschuldigen",
+        "voc.de.beziehungen.missverstaendnis",
+        "voc.de.beziehungen.vertrauen",
+        "exp.de.beziehungen.wir-haben-uns-gestritten"
+      ],
+      "lines": [
+        {
+          "who": "milena",
+          "text": "[Wir haben uns gestritten], und ich bin noch traurig.",
+          "fr": "Nous nous sommes disputés, et je suis encore triste.",
+          "refs": [
+            "exp.de.beziehungen.wir-haben-uns-gestritten"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "greta",
+          "text": "Worum ging es im [Streit] mit deiner Schwester?",
+          "fr": "De quoi s’agissait-il dans la dispute avec ta sœur ?",
+          "refs": [
+            "voc.de.beziehungen.streit"
+          ]
+        },
+        {
+          "who": "milena",
+          "text": "Es war nur ein [Missverständnis], aber ich war sehr wütend.",
+          "fr": "Ce n’était qu’un malentendu, mais j’étais très en colère.",
+          "refs": [
+            "voc.de.beziehungen.missverstaendnis"
+          ]
+        },
+        {
+          "who": "greta",
+          "text": "Du solltest dich [entschuldigen]. Dann kann sie dir wieder [vertrauen].",
+          "fr": "Tu devrais t’excuser. Alors elle pourra de nouveau te faire confiance.",
+          "refs": [
+            "voc.de.beziehungen.sich-entschuldigen",
+            "voc.de.beziehungen.vertrauen"
+          ]
+        },
+        {
+          "who": "milena",
+          "text": "Ja, ich rufe meine Schwester heute Abend an.",
+          "fr": "Oui, j’appelle ma sœur ce soir.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    }
+  ]
+}

@@ -1,9 +1,12 @@
 # Changelog
 
-## 0.285.9 — 2026-12-27 — Russe : packs A2 Loisirs, Voyage, Émotions, Administration (langue encore cachée)
+## 0.285.10 — 2026-12-27 — Allemand : scènes et histoires B1
 
-- Quatre packs A2 (loisirs, voyage, émotions et sentiments, administration et démarches), 103 entrées, relus par deux passes indépendantes (non natives) et vérifiés par aller-retour de traduction à l'aveugle.
-- Quatre leçons : « мне нравится », из + génitif, « мне грустно », можно / нельзя / нужно / надо. Exercices : 24.
+- Allemand B1 : 8 scènes et 3 histoires, relues par un agent indépendant (masqué).
+
+## 0.285.9 — 2026-12-27 — Italien : packs B1 Culture, Technologie et Imprévus en voyage
+
+- Trois packs B1 en italien (64 entrées) avec deux leçons (plus-que-parfait, « ci » et « ne ») ; relus par un agent indépendant. L'italien reste caché.
 
 ## 0.285.8 — 2026-12-27 — Allemand B2 : travail et culture
 
