@@ -9,7 +9,11 @@
     "id": "ru.core.a2.emotions",
     "version": "0.1.2",
     "title": {
-      "fr": "Émotions et sentiments"
+      "fr": "Émotions et sentiments",
+      "it": "Emozioni e sentimenti",
+      "de": "Gefühle und Empfindungen",
+      "es": "Emociones y sentimientos",
+      "en": "Emotions and feelings"
     },
     "level": "A2",
     "tags": [
@@ -31,7 +35,11 @@
       {
         "version": "0.1.2",
         "date": "2026-12-27",
+<<<<<<< HEAD
         "note": "Doublons retirés (mots déjà présents dans un pack de niveau inférieur) : 3."
+=======
+        "note": "Traductions : packs italien et russe en anglais, espagnol, allemand, italien et russe"
+>>>>>>> origin/main
       }
     ]
   },
@@ -45,6 +53,10 @@
       ],
       "text": "радость",
       "fr": "joie",
+      "it": "gioia",
+      "de": "Freude",
+      "es": "alegría",
+      "en": "joy",
       "review": {
         "status": "ok"
       },
@@ -53,7 +65,11 @@
       "examples": [
         {
           "text": "Это большая радость.",
-          "fr": "C'est une grande joie."
+          "fr": "C'est une grande joie.",
+          "it": "È una grande gioia.",
+          "de": "Das ist eine große Freude.",
+          "es": "Es una gran alegría.",
+          "en": "It's a great joy."
         }
       ]
     },
@@ -66,6 +82,10 @@
       ],
       "text": "страх",
       "fr": "peur",
+      "it": "paura",
+      "de": "Angst",
+      "es": "miedo",
+      "en": "fear",
       "review": {
         "status": "ok"
       },
@@ -74,7 +94,11 @@
       "examples": [
         {
           "text": "Я чувствую страх.",
-          "fr": "Je ressens de la peur."
+          "fr": "Je ressens de la peur.",
+          "it": "Provo paura.",
+          "de": "Ich spüre Angst.",
+          "es": "Siento miedo.",
+          "en": "I feel fear."
         }
       ]
     },
@@ -87,6 +111,10 @@
       ],
       "text": "настроение",
       "fr": "humeur",
+      "it": "umore",
+      "de": "Stimmung, Laune",
+      "es": "estado de ánimo, humor",
+      "en": "mood",
       "review": {
         "status": "ok"
       },
@@ -95,12 +123,80 @@
       "examples": [
         {
           "text": "У меня хорошее настроение.",
-          "fr": "Je suis de bonne humeur."
+          "fr": "Je suis de bonne humeur.",
+          "it": "Sono di buon umore.",
+          "de": "Ich habe gute Laune.",
+          "es": "Estoy de buen humor.",
+          "en": "I'm in a good mood."
         }
       ]
     },
     {
       "type": "vocab",
+<<<<<<< HEAD
+=======
+      "id": "voc.ru.emotions.drug",
+      "level": "A2",
+      "tags": [
+        "theme:emotions"
+      ],
+      "text": "друг",
+      "fr": "ami",
+      "it": "amico",
+      "de": "Freund",
+      "es": "amigo",
+      "en": "friend (male)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "f": "подруга"
+      },
+      "examples": [
+        {
+          "text": "Он мой друг.",
+          "fr": "C'est mon ami.",
+          "it": "È il mio amico.",
+          "de": "Er ist mein Freund.",
+          "es": "Es mi amigo.",
+          "en": "He's my friend."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.emotions.podruga",
+      "level": "A2",
+      "tags": [
+        "theme:emotions"
+      ],
+      "text": "подруга",
+      "fr": "amie",
+      "it": "amica",
+      "de": "Freundin",
+      "es": "amiga",
+      "en": "friend (female)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Она моя подруга.",
+          "fr": "C'est mon amie.",
+          "it": "È la mia amica.",
+          "de": "Sie ist meine Freundin.",
+          "es": "Es mi amiga.",
+          "en": "She's my friend."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+>>>>>>> origin/main
       "id": "voc.ru.emotions.lyubov",
       "level": "A2",
       "tags": [
@@ -108,6 +204,10 @@
       ],
       "text": "любовь",
       "fr": "amour",
+      "it": "amore",
+      "de": "Liebe",
+      "es": "amor",
+      "en": "love",
       "review": {
         "status": "ok"
       },
@@ -116,12 +216,48 @@
       "examples": [
         {
           "text": "Это любовь.",
-          "fr": "C'est de l'amour."
+          "fr": "C'est de l'amour.",
+          "it": "È amore.",
+          "de": "Das ist Liebe.",
+          "es": "Es amor.",
+          "en": "It's love."
         }
       ]
     },
     {
       "type": "vocab",
+<<<<<<< HEAD
+=======
+      "id": "voc.ru.emotions.serdce",
+      "level": "A2",
+      "tags": [
+        "theme:emotions"
+      ],
+      "text": "сердце",
+      "fr": "cœur",
+      "it": "cuore",
+      "de": "Herz",
+      "es": "corazón",
+      "en": "heart",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Моё сердце бьётся.",
+          "fr": "Mon cœur bat.",
+          "it": "Il mio cuore batte.",
+          "de": "Mein Herz schlägt.",
+          "es": "Mi corazón late.",
+          "en": "My heart is beating."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+>>>>>>> origin/main
       "id": "voc.ru.emotions.veselo",
       "level": "A2",
       "tags": [
@@ -129,6 +265,10 @@
       ],
       "text": "весело",
       "fr": "amusant, drôle (c'est amusant)",
+      "it": "divertente (ci si diverte)",
+      "de": "lustig (es ist lustig)",
+      "es": "divertido (es divertido)",
+      "en": "fun (it's fun)",
       "review": {
         "status": "ok"
       },
@@ -136,7 +276,11 @@
       "examples": [
         {
           "text": "Нам весело.",
-          "fr": "Nous nous amusons."
+          "fr": "Nous nous amusons.",
+          "it": "Ci divertiamo.",
+          "de": "Wir haben Spaß.",
+          "es": "Nos divertimos.",
+          "en": "We're having fun."
         }
       ]
     },
@@ -149,6 +293,10 @@
       ],
       "text": "грустно",
       "fr": "triste (c'est triste)",
+      "it": "triste (è triste)",
+      "de": "traurig (es ist traurig)",
+      "es": "triste (es triste)",
+      "en": "sad (it's sad)",
       "review": {
         "status": "ok"
       },
@@ -156,7 +304,11 @@
       "examples": [
         {
           "text": "Мне грустно.",
-          "fr": "Je suis triste."
+          "fr": "Je suis triste.",
+          "it": "Sono triste.",
+          "de": "Ich bin traurig.",
+          "es": "Estoy triste.",
+          "en": "I'm sad."
         }
       ]
     },
@@ -169,6 +321,10 @@
       ],
       "text": "страшно",
       "fr": "effrayant (j'ai peur)",
+      "it": "spaventoso (ho paura)",
+      "de": "unheimlich (ich habe Angst)",
+      "es": "da miedo (tengo miedo)",
+      "en": "scary (I'm scared)",
       "review": {
         "status": "ok"
       },
@@ -176,7 +332,11 @@
       "examples": [
         {
           "text": "Мне страшно.",
-          "fr": "J'ai peur."
+          "fr": "J'ai peur.",
+          "it": "Ho paura.",
+          "de": "Ich habe Angst.",
+          "es": "Tengo miedo.",
+          "en": "I'm scared."
         }
       ]
     },
@@ -189,6 +349,10 @@
       ],
       "text": "скучно",
       "fr": "ennuyeux (je m'ennuie)",
+      "it": "noioso (mi annoio)",
+      "de": "langweilig (mir ist langweilig)",
+      "es": "aburrido (me aburro)",
+      "en": "boring (I'm bored)",
       "review": {
         "status": "ok"
       },
@@ -196,7 +360,11 @@
       "examples": [
         {
           "text": "Мне скучно.",
-          "fr": "Je m'ennuie."
+          "fr": "Je m'ennuie.",
+          "it": "Mi annoio.",
+          "de": "Mir ist langweilig.",
+          "es": "Me aburro.",
+          "en": "I'm bored."
         }
       ]
     },
@@ -209,6 +377,10 @@
       ],
       "text": "стыдно",
       "fr": "honteux (j'ai honte)",
+      "it": "vergognoso (mi vergogno)",
+      "de": "peinlich (ich schäme mich)",
+      "es": "vergonzoso (siento vergüenza)",
+      "en": "shameful (I'm ashamed)",
       "review": {
         "status": "ok"
       },
@@ -216,7 +388,11 @@
       "examples": [
         {
           "text": "Мне стыдно.",
-          "fr": "J'ai honte."
+          "fr": "J'ai honte.",
+          "it": "Mi vergogno.",
+          "de": "Ich schäme mich.",
+          "es": "Siento vergüenza.",
+          "en": "I'm ashamed."
         }
       ]
     },
@@ -229,6 +405,10 @@
       ],
       "text": "счастливый",
       "fr": "heureux",
+      "it": "felice",
+      "de": "glücklich",
+      "es": "feliz",
+      "en": "happy",
       "review": {
         "status": "ok"
       },
@@ -239,7 +419,11 @@
       "examples": [
         {
           "text": "Я очень счастлив.",
-          "fr": "Je suis très heureux."
+          "fr": "Je suis très heureux.",
+          "it": "Sono molto felice.",
+          "de": "Ich bin sehr glücklich.",
+          "es": "Estoy muy feliz.",
+          "en": "I'm very happy."
         }
       ]
     },
@@ -252,6 +436,10 @@
       ],
       "text": "злой",
       "fr": "méchant",
+      "it": "cattivo",
+      "de": "böse",
+      "es": "malo, malvado",
+      "en": "mean, evil",
       "review": {
         "status": "ok"
       },
@@ -262,7 +450,11 @@
       "examples": [
         {
           "text": "Он злой человек.",
-          "fr": "C'est un homme méchant."
+          "fr": "C'est un homme méchant.",
+          "it": "È un uomo cattivo.",
+          "de": "Er ist ein böser Mensch.",
+          "es": "Es un hombre malo.",
+          "en": "He's a mean man."
         }
       ]
     },
@@ -275,6 +467,10 @@
       ],
       "text": "усталый",
       "fr": "fatigué",
+      "it": "stanco",
+      "de": "müde",
+      "es": "cansado",
+      "en": "tired",
       "review": {
         "status": "ok"
       },
@@ -285,7 +481,11 @@
       "examples": [
         {
           "text": "У него усталый вид.",
-          "fr": "Il a l'air fatigué."
+          "fr": "Il a l'air fatigué.",
+          "it": "Ha l'aria stanca.",
+          "de": "Er sieht müde aus.",
+          "es": "Se ve cansado.",
+          "en": "He looks tired."
         }
       ]
     },
@@ -298,6 +498,10 @@
       ],
       "text": "спокойный",
       "fr": "calme",
+      "it": "calmo",
+      "de": "ruhig",
+      "es": "tranquilo",
+      "en": "calm",
       "review": {
         "status": "ok"
       },
@@ -308,7 +512,11 @@
       "examples": [
         {
           "text": "Он спокойный человек.",
-          "fr": "C'est un homme calme."
+          "fr": "C'est un homme calme.",
+          "it": "È un uomo calmo.",
+          "de": "Er ist ein ruhiger Mensch.",
+          "es": "Es un hombre tranquilo.",
+          "en": "He's a calm man."
         }
       ]
     },
@@ -321,6 +529,10 @@
       ],
       "text": "радоваться",
       "fr": "se réjouir",
+      "it": "rallegrarsi",
+      "de": "sich freuen",
+      "es": "alegrarse",
+      "en": "to be glad, to rejoice",
       "review": {
         "status": "ok"
       },
@@ -331,7 +543,11 @@
       "examples": [
         {
           "text": "Я радуюсь солнцу.",
-          "fr": "Je me réjouis du soleil."
+          "fr": "Je me réjouis du soleil.",
+          "it": "Mi rallegro per il sole.",
+          "de": "Ich freue mich über die Sonne.",
+          "es": "Me alegra el sol.",
+          "en": "I'm glad about the sun."
         }
       ]
     },
@@ -344,6 +560,10 @@
       ],
       "text": "бояться",
       "fr": "avoir peur",
+      "it": "avere paura",
+      "de": "Angst haben, sich fürchten",
+      "es": "tener miedo",
+      "en": "to be afraid",
       "review": {
         "status": "ok"
       },
@@ -354,7 +574,11 @@
       "examples": [
         {
           "text": "Я боюсь собак.",
-          "fr": "J'ai peur des chiens."
+          "fr": "J'ai peur des chiens.",
+          "it": "Ho paura dei cani.",
+          "de": "Ich habe Angst vor Hunden.",
+          "es": "Tengo miedo a los perros.",
+          "en": "I'm afraid of dogs."
         }
       ]
     },
@@ -367,6 +591,10 @@
       ],
       "text": "Как настроение?",
       "fr": "Comment ça va ? (familier ; littéralement : comment est l'humeur ?)",
+      "it": "Come va? (informale; letteralmente: com'è l'umore?)",
+      "de": "Wie geht's? (umgangssprachlich; wörtlich: wie ist die Stimmung?)",
+      "es": "¿Cómo va todo? (familiar; literalmente: ¿cómo está el ánimo?)",
+      "en": "How's it going? (informal; literally: how's the mood?)",
       "review": {
         "status": "ok"
       },
@@ -374,7 +602,11 @@
       "examples": [
         {
           "text": "Привет! Как настроение?",
-          "fr": "Salut ! Comment ça va ?"
+          "fr": "Salut ! Comment ça va ?",
+          "it": "Ciao! Come va?",
+          "de": "Hallo! Wie geht's?",
+          "es": "¡Hola! ¿Cómo va todo?",
+          "en": "Hi! How's it going?"
         }
       ]
     },
@@ -387,6 +619,10 @@
       ],
       "text": "Не волнуйся.",
       "fr": "Ne t'inquiète pas.",
+      "it": "Non preoccuparti.",
+      "de": "Mach dir keine Sorgen.",
+      "es": "No te preocupes.",
+      "en": "Don't worry.",
       "review": {
         "status": "ok"
       },
@@ -394,7 +630,11 @@
       "examples": [
         {
           "text": "Всё хорошо. Не волнуйся.",
-          "fr": "Tout va bien. Ne t'inquiète pas."
+          "fr": "Tout va bien. Ne t'inquiète pas.",
+          "it": "Va tutto bene. Non preoccuparti.",
+          "de": "Alles gut. Mach dir keine Sorgen.",
+          "es": "Todo va bien. No te preocupes.",
+          "en": "Everything's fine. Don't worry."
         }
       ]
     },
@@ -406,40 +646,80 @@
         "gram:emotions"
       ],
       "fr": "« Мне грустно » : dire comment on se sent",
+      "it": "«Мне грустно»: dire come ci si sente",
+      "de": "»Мне грустно«: sagen, wie man sich fühlt",
+      "es": "«Мне грустно»: decir cómo se siente uno",
+      "en": "«Мне грустно»: saying how you feel",
       "title": {
-        "fr": "« Мне грустно » : dire comment on se sent"
+        "fr": "« Мне грустно » : dire comment on se sent",
+        "it": "«Мне грустно»: dire come ci si sente",
+        "de": "»Мне грустно«: sagen, wie man sich fühlt",
+        "es": "«Мне грустно»: decir cómo se siente uno",
+        "en": "«Мне грустно»: saying how you feel"
       },
       "teaser": "мне грустно · ему весело",
       "body": {
-        "fr": "- Pour dire **comment on se sent**, le russe met la personne au **datif** et un mot en **-о** qui décrit le sentiment : *мне грустно* (« à moi, triste »).\n- Pas de verbe *être* au présent : *Мне весело.* (« Je m'amuse. »)\n- Pour une autre personne : *ему*, *ей*, *нам*, *им* : *Ей скучно.* (« Elle s'ennuie. »)\n- Au passé on ajoute *было* : *Вчера мне было грустно.* ; au futur *будет* : *Завтра нам будет весело.*\n\n| | sens |\n|---|---|\n| *Мне грустно.* | Je suis triste. |\n| *Тебе страшно?* | As-tu peur ? |\n| *Ему скучно.* | Il s'ennuie. |\n| *Нам весело.* | Nous nous amusons. |"
+        "fr": "- Pour dire **comment on se sent**, le russe met la personne au **datif** et un mot en **-о** qui décrit le sentiment : *мне грустно* (« à moi, triste »).\n- Pas de verbe *être* au présent : *Мне весело.* (« Je m'amuse. »)\n- Pour une autre personne : *ему*, *ей*, *нам*, *им* : *Ей скучно.* (« Elle s'ennuie. »)\n- Au passé on ajoute *было* : *Вчера мне было грустно.* ; au futur *будет* : *Завтра нам будет весело.*\n\n| | sens |\n|---|---|\n| *Мне грустно.* | Je suis triste. |\n| *Тебе страшно?* | As-tu peur ? |\n| *Ему скучно.* | Il s'ennuie. |\n| *Нам весело.* | Nous nous amusons. |",
+        "it": "- Per dire **come ci si sente**, il russo mette la persona al **dativo** e una parola in **-о** che descrive il sentimento: *мне грустно* («a me, triste»).\n- Nessun verbo *essere* al presente: *Мне весело.* («Mi diverto.»)\n- Per un'altra persona: *ему*, *ей*, *нам*, *им*: *Ей скучно.* («Si annoia.»)\n- Al passato si aggiunge *было*: *Вчера мне было грустно.*; al futuro *будет*: *Завтра нам будет весело.*\n\n| | significato |\n|---|---|\n| *Мне грустно.* | Sono triste. |\n| *Тебе страшно?* | Hai paura? |\n| *Ему скучно.* | Si annoia. |\n| *Нам весело.* | Ci divertiamo. |",
+        "de": "- Um zu sagen, **wie man sich fühlt**, setzt das Russische die Person in den **Dativ** und ein Wort auf **-о**, das das Gefühl beschreibt: *мне грустно* (»mir traurig«).\n- Kein Verb *sein* im Präsens: *Мне весело.* (»Ich habe Spaß.«)\n- Für eine andere Person: *ему*, *ей*, *нам*, *им*: *Ей скучно.* (»Ihr ist langweilig.«)\n- In der Vergangenheit fügt man *было* hinzu: *Вчера мне было грустно.*; in der Zukunft *будет*: *Завтра нам будет весело.*\n\n| | Bedeutung |\n|---|---|\n| *Мне грустно.* | Ich bin traurig. |\n| *Тебе страшно?* | Hast du Angst? |\n| *Ему скучно.* | Ihm ist langweilig. |\n| *Нам весело.* | Wir haben Spaß. |",
+        "es": "- Para decir **cómo se siente uno**, el ruso pone a la persona en **dativo** y una palabra en **-о** que describe el sentimiento: *мне грустно* («a mí, triste»).\n- No hay verbo *ser/estar* en presente: *Мне весело.* («Me divierto.»)\n- Para otra persona: *ему*, *ей*, *нам*, *им*: *Ей скучно.* («Se aburre.»)\n- En pasado se añade *было*: *Вчера мне было грустно.*; en futuro *будет*: *Завтра нам будет весело.*\n\n| | sentido |\n|---|---|\n| *Мне грустно.* | Estoy triste. |\n| *Тебе страшно?* | ¿Tienes miedo? |\n| *Ему скучно.* | Se aburre. |\n| *Нам весело.* | Nos divertimos. |",
+        "en": "- To say **how you feel**, Russian puts the person in the **dative** and a word in **-о** that describes the feeling: *мне грустно* («to me, sad»).\n- No verb *to be* in the present: *Мне весело.* («I'm having fun.»)\n- For another person: *ему*, *ей*, *нам*, *им*: *Ей скучно.* («She's bored.»)\n- In the past, you add *было*: *Вчера мне было грустно.*; in the future *будет*: *Завтра нам будет весело.*\n\n| | meaning |\n|---|---|\n| *Мне грустно.* | I'm sad. |\n| *Тебе страшно?* | Are you scared? |\n| *Ему скучно.* | He's bored. |\n| *Нам весело.* | We're having fun. |"
       },
       "idea": {
-        "fr": "En français, on dit *je suis triste* avec un adjectif accordé. En russe, on dit plutôt *à moi, triste* : *мне грустно*. Le mot en *-о* ne change jamais, quel que soit le genre de la personne."
+        "fr": "En français, on dit *je suis triste* avec un adjectif accordé. En russe, on dit plutôt *à moi, triste* : *мне грустно*. Le mot en *-о* ne change jamais, quel que soit le genre de la personne.",
+        "it": "In italiano si dice *sono triste* con un aggettivo concordato. In russo si dice piuttosto *a me, triste*: *мне грустно*. La parola in *-о* non cambia mai, qualunque sia il genere della persona.",
+        "de": "Im Deutschen sagt man *ich bin traurig* mit einem Adjektiv. Im Russischen sagt man eher *mir traurig*: *мне грустно*. Das Wort auf *-о* ändert sich nie, egal welches Geschlecht die Person hat.",
+        "es": "En español se dice *estoy triste* con un adjetivo concordado. En ruso se dice más bien *a mí, triste*: *мне грустно*. La palabra en *-о* nunca cambia, sea cual sea el género de la persona.",
+        "en": "In English, you say *I'm sad* with an adjective. In Russian, you say more like *to me, sad*: *мне грустно*. The word in *-о* never changes, whatever the gender of the person."
       },
       "examples": [
         {
           "text": "Завтра нам будет весело.",
-          "fr": "Demain, nous allons nous amuser."
+          "fr": "Demain, nous allons nous amuser.",
+          "it": "Domani ci divertiremo.",
+          "de": "Morgen werden wir Spaß haben.",
+          "es": "Mañana nos vamos a divertir.",
+          "en": "Tomorrow, we're going to have fun."
         },
         {
           "text": "Мне грустно.",
-          "fr": "Je suis triste."
+          "fr": "Je suis triste.",
+          "it": "Sono triste.",
+          "de": "Ich bin traurig.",
+          "es": "Estoy triste.",
+          "en": "I'm sad."
         },
         {
           "text": "Тебе страшно?",
-          "fr": "As-tu peur ?"
+          "fr": "As-tu peur ?",
+          "it": "Hai paura?",
+          "de": "Hast du Angst?",
+          "es": "¿Tienes miedo?",
+          "en": "Are you scared?"
         },
         {
           "text": "Ей скучно.",
-          "fr": "Elle s'ennuie."
+          "fr": "Elle s'ennuie.",
+          "it": "Si annoia.",
+          "de": "Ihr ist langweilig.",
+          "es": "Ella se aburre.",
+          "en": "She's bored."
         },
         {
           "text": "Нам было весело.",
-          "fr": "Nous nous sommes amusés."
+          "fr": "Nous nous sommes amusés.",
+          "it": "Ci siamo divertiti.",
+          "de": "Wir hatten Spaß.",
+          "es": "Nos divertimos.",
+          "en": "We had fun."
         }
       ],
       "pitfall": {
-        "fr": "Le mot en *-о* ne s'accorde pas : une femme dit aussi *мне грустно*. Ne dis pas *я грустно*."
+        "fr": "Le mot en *-о* ne s'accorde pas : une femme dit aussi *мне грустно*. Ne dis pas *я грустно*.",
+        "it": "La parola in *-о* non concorda: anche una donna dice *мне грустно*. Non dire *я грустно*.",
+        "de": "Das Wort auf *-о* wird nicht angeglichen: Auch eine Frau sagt *мне грустно*. Sag nicht *я грустно*.",
+        "es": "La palabra en *-о* no concuerda: una mujer también dice *мне грустно*. No digas *я грустно*.",
+        "en": "The word in *-о* doesn't agree: a woman also says *мне грустно*. Don't say *я грустно*."
       },
       "exercises": [
         "ex.ru.gr-01",
@@ -462,17 +742,29 @@
       ],
       "kind": "cloze",
       "instruction": {
-        "fr": "Complète avec le pronom ou le mot qui convient."
+        "fr": "Complète avec le pronom ou le mot qui convient.",
+        "it": "Completa con il pronome o la parola giusta.",
+        "de": "Ergänze mit dem passenden Pronomen oder Wort.",
+        "es": "Completa con el pronombre o la palabra adecuada.",
+        "en": "Complete with the right pronoun or word."
       },
       "prompt": "{{Мне}} грустно.",
       "fr": "Je suis triste.",
+      "it": "Sono triste.",
+      "de": "Ich bin traurig.",
+      "es": "Estoy triste.",
+      "en": "I'm sad.",
       "accept": {
         "1": [
           "Мне"
         ]
       },
       "explain": {
-        "fr": "« À moi » : *мне*."
+        "fr": "« À moi » : *мне*.",
+        "it": "«A me»: *мне*.",
+        "de": "»Mir«: *мне*.",
+        "es": "«A mí»: *мне*.",
+        "en": "«To me»: *мне*."
       },
       "see": [
         "gram.ru.mne-grustno"
@@ -487,17 +779,29 @@
       ],
       "kind": "cloze",
       "instruction": {
-        "fr": "Complète avec le pronom ou le mot qui convient."
+        "fr": "Complète avec le pronom ou le mot qui convient.",
+        "it": "Completa con il pronome o la parola giusta.",
+        "de": "Ergänze mit dem passenden Pronomen oder Wort.",
+        "es": "Completa con el pronombre o la palabra adecuada.",
+        "en": "Complete with the right pronoun or word."
       },
       "prompt": "Тебе {{страшно}}?",
       "fr": "As-tu peur ?",
+      "it": "Hai paura?",
+      "de": "Hast du Angst?",
+      "es": "¿Tienes miedo?",
+      "en": "Are you scared?",
       "accept": {
         "1": [
           "страшно"
         ]
       },
       "explain": {
-        "fr": "*Страшно* : j'ai peur."
+        "fr": "*Страшно* : j'ai peur.",
+        "it": "*Страшно*: ho paura.",
+        "de": "*Страшно*: Ich habe Angst.",
+        "es": "*Страшно*: tengo miedo.",
+        "en": "*Страшно*: I'm scared."
       },
       "see": [
         "gram.ru.mne-grustno"
@@ -512,17 +816,29 @@
       ],
       "kind": "cloze",
       "instruction": {
-        "fr": "Complète avec le pronom ou le mot qui convient."
+        "fr": "Complète avec le pronom ou le mot qui convient.",
+        "it": "Completa con il pronome o la parola giusta.",
+        "de": "Ergänze mit dem passenden Pronomen oder Wort.",
+        "es": "Completa con el pronombre o la palabra adecuada.",
+        "en": "Complete with the right pronoun or word."
       },
       "prompt": "{{Ей}} скучно.",
       "fr": "Elle s'ennuie.",
+      "it": "Si annoia.",
+      "de": "Ihr ist langweilig.",
+      "es": "Ella se aburre.",
+      "en": "She's bored.",
       "accept": {
         "1": [
           "Ей"
         ]
       },
       "explain": {
-        "fr": "« À elle » : *ей*."
+        "fr": "« À elle » : *ей*.",
+        "it": "«A lei»: *ей*.",
+        "de": "»Ihr«: *ей*.",
+        "es": "«A ella»: *ей*.",
+        "en": "«To her»: *ей*."
       },
       "see": [
         "gram.ru.mne-grustno"
@@ -537,17 +853,29 @@
       ],
       "kind": "cloze",
       "instruction": {
-        "fr": "Complète avec le pronom ou le mot qui convient."
+        "fr": "Complète avec le pronom ou le mot qui convient.",
+        "it": "Completa con il pronome o la parola giusta.",
+        "de": "Ergänze mit dem passenden Pronomen oder Wort.",
+        "es": "Completa con el pronombre o la palabra adecuada.",
+        "en": "Complete with the right pronoun or word."
       },
       "prompt": "Нам {{весело}}.",
       "fr": "Nous nous amusons.",
+      "it": "Ci divertiamo.",
+      "de": "Wir haben Spaß.",
+      "es": "Nos divertimos.",
+      "en": "We're having fun.",
       "accept": {
         "1": [
           "весело"
         ]
       },
       "explain": {
-        "fr": "*Весело* : c'est amusant."
+        "fr": "*Весело* : c'est amusant.",
+        "it": "*Весело*: è divertente.",
+        "de": "*Весело*: Es ist lustig.",
+        "es": "*Весело*: es divertido.",
+        "en": "*Весело*: it's fun."
       },
       "see": [
         "gram.ru.mne-grustno"
@@ -562,17 +890,29 @@
       ],
       "kind": "cloze",
       "instruction": {
-        "fr": "Complète avec le pronom ou le mot qui convient."
+        "fr": "Complète avec le pronom ou le mot qui convient.",
+        "it": "Completa con il pronome o la parola giusta.",
+        "de": "Ergänze mit dem passenden Pronomen oder Wort.",
+        "es": "Completa con el pronombre o la palabra adecuada.",
+        "en": "Complete with the right pronoun or word."
       },
       "prompt": "Мне {{стыдно}}.",
       "fr": "J'ai honte.",
+      "it": "Mi vergogno.",
+      "de": "Ich schäme mich.",
+      "es": "Siento vergüenza.",
+      "en": "I'm ashamed.",
       "accept": {
         "1": [
           "стыдно"
         ]
       },
       "explain": {
-        "fr": "*Стыдно* : j'ai honte."
+        "fr": "*Стыдно* : j'ai honte.",
+        "it": "*Стыдно*: mi vergogno.",
+        "de": "*Стыдно*: Ich schäme mich.",
+        "es": "*Стыдно*: siento vergüenza.",
+        "en": "*Стыдно*: I'm ashamed."
       },
       "see": [
         "gram.ru.mne-grustno"
@@ -587,17 +927,29 @@
       ],
       "kind": "cloze",
       "instruction": {
-        "fr": "Complète avec le pronom ou le mot qui convient."
+        "fr": "Complète avec le pronom ou le mot qui convient.",
+        "it": "Completa con il pronome o la parola giusta.",
+        "de": "Ergänze mit dem passenden Pronomen oder Wort.",
+        "es": "Completa con el pronombre o la palabra adecuada.",
+        "en": "Complete with the right pronoun or word."
       },
       "prompt": "Вчера мне {{было}} грустно.",
       "fr": "Hier, j'étais triste.",
+      "it": "Ieri ero triste.",
+      "de": "Gestern war ich traurig.",
+      "es": "Ayer estaba triste.",
+      "en": "Yesterday, I was sad.",
       "accept": {
         "1": [
           "было"
         ]
       },
       "explain": {
-        "fr": "Au passé on ajoute *было*."
+        "fr": "Au passé on ajoute *было*.",
+        "it": "Al passato si aggiunge *было*.",
+        "de": "In der Vergangenheit fügt man *было* hinzu.",
+        "es": "En pasado se añade *было*.",
+        "en": "In the past, you add *было*."
       },
       "see": [
         "gram.ru.mne-grustno"
