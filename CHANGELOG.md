@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.287.4 — 2026-12-27 — Allemand C1 : lot 3
+
+- Allemand C1 lot 3 : 4 packs (droit, environnement, psychologie, langue et style), 79 entrées, relus par un agent indépendant.
+
 ## 0.287.3 — 2026-12-27 — Italien : fêtes (12 fêtes, calendrier, textes, skins)
 
 - Monde italien : calendrier de 11 fêtes plus anniversaire et Ziua Barzei, 13 packs de fête relus, textes, skins partagés, icônes provisoires à valider par Léo.

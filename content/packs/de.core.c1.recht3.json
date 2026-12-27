@@ -1,0 +1,520 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.c1.recht3",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Recht und Justiz (C1)"
+    },
+    "level": "C1",
+    "tags": [
+      "theme:recht3"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 21 mot. Relecture indépendante (agent relecteur, non natif) : genres, pluriels, formes verbales et traductions vérifiés ; faux-amis juridiques et nuances corrigés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.recht3.tatbestand",
+      "level": "C1",
+      "tags": [
+        "theme:recht3"
+      ],
+      "text": "der Tatbestand",
+      "fr": "état de fait, faits constitutifs",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Tatbestände"
+      },
+      "examples": [
+        {
+          "text": "Der Tatbestand ist eindeutig erfüllt.",
+          "fr": "Les faits constitutifs sont clairement réunis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht3.verjaehrung",
+      "level": "C1",
+      "tags": [
+        "theme:recht3"
+      ],
+      "text": "die Verjährung",
+      "fr": "prescription",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Verjährungen"
+      },
+      "examples": [
+        {
+          "text": "Nach zehn Jahren tritt die Verjährung ein.",
+          "fr": "Après dix ans, la prescription intervient."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht3.klage",
+      "level": "C1",
+      "tags": [
+        "theme:recht3"
+      ],
+      "text": "die Klage",
+      "fr": "action en justice, demande en justice",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Klagen"
+      },
+      "examples": [
+        {
+          "text": "Die Klage wurde abgewiesen.",
+          "fr": "La demande a été rejetée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht3.klaeger",
+      "level": "C1",
+      "tags": [
+        "theme:recht3"
+      ],
+      "text": "der Kläger",
+      "fr": "demandeur, plaignant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Kläger"
+      },
+      "examples": [
+        {
+          "text": "Der Kläger fordert Schadenersatz.",
+          "fr": "Le demandeur réclame des dommages et intérêts."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht3.beklagte",
+      "level": "C1",
+      "tags": [
+        "theme:recht3"
+      ],
+      "text": "der Beklagte",
+      "fr": "défendeur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Beklagten"
+      },
+      "examples": [
+        {
+          "text": "Der Beklagte bestreitet die Vorwürfe.",
+          "fr": "Le défendeur conteste les accusations."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht3.urteil",
+      "level": "C1",
+      "tags": [
+        "theme:recht3"
+      ],
+      "text": "das Urteil",
+      "fr": "jugement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Urteile"
+      },
+      "examples": [
+        {
+          "text": "Das Urteil wird nächste Woche verkündet.",
+          "fr": "Le jugement sera rendu la semaine prochaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht3.berufung",
+      "level": "C1",
+      "tags": [
+        "theme:recht3"
+      ],
+      "text": "die Berufung",
+      "fr": "appel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Berufungen"
+      },
+      "examples": [
+        {
+          "text": "Der Anwalt legte Berufung ein.",
+          "fr": "L’avocat a fait appel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht3.beweislast",
+      "level": "C1",
+      "tags": [
+        "theme:recht3"
+      ],
+      "text": "die Beweislast",
+      "fr": "charge de la preuve",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Beweislast liegt beim Kläger.",
+          "fr": "La charge de la preuve incombe au demandeur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht3.vorsatz",
+      "level": "C1",
+      "tags": [
+        "theme:recht3"
+      ],
+      "text": "der Vorsatz",
+      "fr": "intention (délibérée)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Dem Täter wurde Vorsatz nachgewiesen.",
+          "fr": "L’intention délibérée de l’auteur a été démontrée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht3.haftung",
+      "level": "C1",
+      "tags": [
+        "theme:recht3"
+      ],
+      "text": "die Haftung",
+      "fr": "responsabilité (civile)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Haftungen"
+      },
+      "examples": [
+        {
+          "text": "Die Haftung des Herstellers ist begrenzt.",
+          "fr": "La responsabilité du fabricant est limitée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht3.schadenersatz",
+      "level": "C1",
+      "tags": [
+        "theme:recht3"
+      ],
+      "text": "der Schadenersatz",
+      "fr": "dommages et intérêts",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Sie verlangt Schadenersatz für den Unfall.",
+          "fr": "Elle réclame des dommages et intérêts pour l’accident."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht3.freisprechen",
+      "level": "C1",
+      "tags": [
+        "theme:recht3"
+      ],
+      "text": "freisprechen",
+      "fr": "acquitter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "spreche frei",
+        "pres3sg": "spricht frei",
+        "pres2sg": "sprichst frei",
+        "partizip": "freigesprochen"
+      },
+      "examples": [
+        {
+          "text": "Das Gericht sprach den Angeklagten frei.",
+          "fr": "Le tribunal a acquitté l’accusé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht3.verurteilen",
+      "level": "C1",
+      "tags": [
+        "theme:recht3"
+      ],
+      "text": "verurteilen",
+      "fr": "condamner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "verurteile",
+        "pres3sg": "verurteilt",
+        "pres2sg": "verurteilst",
+        "partizip": "verurteilt"
+      },
+      "examples": [
+        {
+          "text": "Der Täter wurde zu drei Jahren Haft verurteilt.",
+          "fr": "L’auteur a été condamné à trois ans de prison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht3.ermitteln",
+      "level": "C1",
+      "tags": [
+        "theme:recht3"
+      ],
+      "text": "ermitteln",
+      "fr": "enquêter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "ermittle",
+        "pres3sg": "ermittelt",
+        "pres2sg": "ermittelst",
+        "partizip": "ermittelt"
+      },
+      "examples": [
+        {
+          "text": "Die Polizei ermittelt gegen ihn.",
+          "fr": "La police enquête sur lui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht3.vorladen",
+      "level": "C1",
+      "tags": [
+        "theme:recht3"
+      ],
+      "text": "vorladen",
+      "fr": "convoquer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "lade vor",
+        "pres3sg": "lädt vor",
+        "pres2sg": "lädst vor",
+        "partizip": "vorgeladen"
+      },
+      "examples": [
+        {
+          "text": "Der Zeuge wurde vor Gericht vorgeladen.",
+          "fr": "Le témoin a été convoqué devant le tribunal."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht3.belangen",
+      "level": "C1",
+      "tags": [
+        "theme:recht3"
+      ],
+      "text": "belangen",
+      "fr": "poursuivre en justice, rendre responsable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "belange",
+        "pres3sg": "belangt",
+        "pres2sg": "belangst",
+        "partizip": "belangt"
+      },
+      "examples": [
+        {
+          "text": "Niemand konnte für den Schaden belangt werden.",
+          "fr": "Personne n’a pu être tenu responsable du dommage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht3.verjaehren",
+      "level": "C1",
+      "tags": [
+        "theme:recht3"
+      ],
+      "text": "verjähren",
+      "fr": "se prescrire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "-",
+        "pres3sg": "verjährt",
+        "pres2sg": "-",
+        "partizip": "verjährt"
+      },
+      "examples": [
+        {
+          "text": "Der Anspruch verjährt nach drei Jahren.",
+          "fr": "La créance se prescrit au bout de trois ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht3.rechtskraeftig",
+      "level": "C1",
+      "tags": [
+        "theme:recht3"
+      ],
+      "text": "rechtskräftig",
+      "fr": "définitif, exécutoire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das Urteil ist inzwischen rechtskräftig.",
+          "fr": "Le jugement est désormais définitif."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht3.strafbar",
+      "level": "C1",
+      "tags": [
+        "theme:recht3"
+      ],
+      "text": "strafbar",
+      "fr": "punissable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Diese Handlung ist strafbar.",
+          "fr": "Cet acte est punissable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht3.fahrlaessig",
+      "level": "C1",
+      "tags": [
+        "theme:recht3"
+      ],
+      "text": "fahrlässig",
+      "fr": "par négligence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Er handelte grob fahrlässig.",
+          "fr": "Il a agi par négligence grave."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht3.haftbar",
+      "level": "C1",
+      "tags": [
+        "theme:recht3"
+      ],
+      "text": "haftbar",
+      "fr": "responsable (civilement)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Der Eigentümer ist haftbar.",
+          "fr": "Le propriétaire est responsable."
+        }
+      ]
+    }
+  ]
+}
