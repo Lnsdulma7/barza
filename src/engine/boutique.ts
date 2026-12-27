@@ -33,7 +33,7 @@ export interface Objet {
   nuancier?: string[]
   lang?: 'ro'
   /** Objet d'un seul monde (absent = tous les mondes). */
-  monde?: 'en' | 'es' | 'de' | 'it'
+  monde?: 'en' | 'es' | 'de' | 'it' | 'ru'
 }
 
 /** Objet de la boutique dont le nom et la description sont lus dans le catalogue (`catalogue.<clé>.nom`). */
@@ -97,6 +97,13 @@ const CATALOGUE_TOUS: Objet[] = [
   std({ id: 'acc:glace', rayon: 'cigogne', slot: 'accessoire', value: 'glace', prix: 350, icone: 'glace', monde: 'it' }, 'accGlace'),
   std({ id: 'acc:moka', rayon: 'cigogne', slot: 'accessoire', value: 'moka', prix: 350, icone: 'moka', monde: 'it' }, 'accMoka'),
   std({ id: 'acc:tambourin', rayon: 'cigogne', slot: 'accessoire', value: 'tambourin', prix: 350, icone: 'tambourin', monde: 'it' }, 'accTambourin'),
+  // Monde russe : les six accessoires de Barza.
+  std({ id: 'acc:kokochnik', rayon: 'cigogne', slot: 'accessoire', value: 'kokochnik', prix: 350, icone: 'kokochnik', monde: 'ru' }, 'accKokochnik'),
+  std({ id: 'acc:bonnetarina', rayon: 'cigogne', slot: 'accessoire', value: 'bonnetarina', prix: 350, icone: 'bonnetarina', monde: 'ru' }, 'accBonnetarina'),
+  std({ id: 'acc:besicles', rayon: 'cigogne', slot: 'accessoire', value: 'besicles', prix: 350, icone: 'besicles', monde: 'ru' }, 'accBesicles'),
+  std({ id: 'acc:samovar', rayon: 'cigogne', slot: 'accessoire', value: 'samovar', prix: 350, icone: 'samovar', monde: 'ru' }, 'accSamovar'),
+  std({ id: 'acc:plumefeu', rayon: 'cigogne', slot: 'accessoire', value: 'plumefeu', prix: 350, icone: 'plumefeu', monde: 'ru' }, 'accPlumefeu'),
+  std({ id: 'acc:accordeon', rayon: 'cigogne', slot: 'accessoire', value: 'accordeon', prix: 350, icone: 'accordeon', monde: 'ru' }, 'accAccordeon'),
 ]
 /** Catalogue du monde actif : les objets des autres mondes n'y sont pas. */
 export const CATALOGUE: Objet[] = CATALOGUE_TOUS.filter((o) => !o.monde || o.monde === BOOT_TARGET_LANG)
