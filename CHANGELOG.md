@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.286.1 — 2026-12-27 — Italien : 4 histoires A1
+
+- 4 histoires graduées A1 en italien (Bergamo, Dolomites, Urbania, Rome), relecture indépendante faite.
+
 ## 0.286.0 — 2026-12-27 — Conversation orale avec Lilia (Android) et champ de saisie amélioré
 
 - Conversation libre (IA toujours simulée) : en oral, Lilia parle, un gros micro dicte la réponse, la correction peut être écoutée ; « Je ne peux pas parler » revient au clavier, le mode silencieux garde le clavier.
