@@ -11,7 +11,7 @@ for (const f of readdirSync('content/packs').filter((n) => n.startsWith('de.core
 describe('scènes allemandes de la session du jour', () => {
   const scenes = scenesOfLang('de')
   it('passent les contrôles des scènes (éléments existants, crochets, couverture)', () => {
-    expect(scenes.length).toBeGreaterThanOrEqual(34)
+    expect(scenes.length).toBeGreaterThanOrEqual(42)
     expect(checkScenes({ version: '1.0.0', pack: 'core.de.a1', scenes } as never, items)).toEqual([])
   })
 })
