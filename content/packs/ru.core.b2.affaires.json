@@ -1,0 +1,651 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.b2.affaires",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Affaires et gestion"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:affaires",
+      "gram:concession"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 19 mots et expressions d'affaires (russe standard), 1 leçon (хотя, несмотря на) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 9 corrections (несмотря на то что, ids, убытки, registre soutenu, exercices хотя/хоть et accusatif) ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.affaires.predpriyatie",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "предприятие",
+      "fr": "entreprise (de production)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Это крупное предприятие.",
+          "fr": "C'est une grande entreprise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.affaires.konkurentsiya",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "конкуренция",
+      "fr": "concurrence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Конкуренция очень высокая.",
+          "fr": "La concurrence est très forte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.affaires.pribyl",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "прибыль",
+      "fr": "bénéfice",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Прибыль растёт.",
+          "fr": "Le bénéfice augmente."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.affaires.ubytok",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "убыток",
+      "fr": "perte (financière)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "убытки"
+      },
+      "examples": [
+        {
+          "text": "В этом году мы понесли убытки.",
+          "fr": "Cette année, nous avons subi des pertes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.affaires.investitsiya",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "инвестиция",
+      "fr": "investissement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это выгодная инвестиция.",
+          "fr": "C'est un investissement rentable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.affaires.klient",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "клиент",
+      "fr": "client",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Клиент всегда прав.",
+          "fr": "Le client a toujours raison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.affaires.postavshchik",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "поставщик",
+      "fr": "fournisseur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Наш поставщик надёжный.",
+          "fr": "Notre fournisseur est fiable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.affaires.dogovor",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "договор",
+      "fr": "contrat, accord",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мы подписали договор.",
+          "fr": "Nous avons signé le contrat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.affaires.soveshchanie",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "совещание",
+      "fr": "réunion de travail",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Совещание начнётся в десять.",
+          "fr": "La réunion commencera à dix heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.affaires.otchet",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "отчёт",
+      "fr": "rapport",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Я пишу отчёт.",
+          "fr": "J'écris un rapport."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.affaires.strategiya",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "стратегия",
+      "fr": "stratégie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "У компании новая стратегия.",
+          "fr": "L'entreprise a une nouvelle stratégie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.affaires.sotrudnik",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "сотрудник",
+      "fr": "employé, collaborateur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Он ценный сотрудник.",
+          "fr": "C'est un collaborateur précieux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.affaires.vygodnyy",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "выгодный",
+      "fr": "avantageux, rentable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "выгодная"
+      },
+      "examples": [
+        {
+          "text": "Это выгодное предложение.",
+          "fr": "C'est une offre avantageuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.affaires.nadezhnyy",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "надёжный",
+      "fr": "fiable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "надёжная"
+      },
+      "examples": [
+        {
+          "text": "Это надёжный партнёр.",
+          "fr": "C'est un partenaire fiable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.affaires.razvivat",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "развивать",
+      "fr": "développer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "развиваю"
+      },
+      "examples": [
+        {
+          "text": "Мы развиваем бизнес.",
+          "fr": "Nous développons l'entreprise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.affaires.upravlyat",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "управлять",
+      "fr": "diriger, gérer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "управляю"
+      },
+      "examples": [
+        {
+          "text": "Он управляет компанией.",
+          "fr": "Il dirige l'entreprise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.affaires.vesti-peregovory",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "вести",
+      "fr": "mener, conduire (« вести переговоры » : mener des négociations)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "веду"
+      },
+      "examples": [
+        {
+          "text": "Я веду переговоры.",
+          "fr": "Je mène des négociations."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.affaires.planirovat",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "планировать",
+      "fr": "planifier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "планирую"
+      },
+      "examples": [
+        {
+          "text": "Мы планируем рост.",
+          "fr": "Nous planifions la croissance."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.affaires.v-sootvetstvii",
+      "level": "B2",
+      "tags": [
+        "theme:affaires"
+      ],
+      "text": "В соответствии с договором…",
+      "fr": "Conformément au contrat…",
+      "review": {
+        "status": "ok"
+      },
+      "register": "soutenu",
+      "examples": [
+        {
+          "text": "В соответствии с договором оплата производится в июне.",
+          "fr": "Conformément au contrat, le paiement a lieu en juin."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.khotya",
+      "level": "B2",
+      "tags": [
+        "gram:concession"
+      ],
+      "fr": "« Bien que » : хотя, несмотря на",
+      "title": {
+        "fr": "« Bien que » : хотя, несмотря на"
+      },
+      "teaser": "хотя я устал · несмотря на дождь",
+      "body": {
+        "fr": "- **Хотя** (« bien que, même si ») introduit une **concession**. Le verbe suit l'indicatif (pas de subjonctif) : *Хотя я устал, я работаю.*\n- **Но** ou **всё-таки** peut renforcer : *Хотя было холодно, мы всё-таки пошли гулять.*\n- **Несмотря на** (« malgré ») est suivi de l'**accusatif** : *Несмотря на дождь, мы гуляли.*\n- **Несмотря на то что** + verbe = *хотя* : *Несмотря на то что шёл дождь, мы гуляли.* Si la phrase commence par la principale : *Мы гуляли, несмотря на то что шёл дождь.*\n- Une virgule sépare toujours les deux parties."
+      },
+      "idea": {
+        "fr": "En français, *bien que* est suivi du subjonctif. En russe, rien de tel : *хотя* est suivi du verbe normal, au temps voulu. C'est plus simple."
+      },
+      "examples": [
+        {
+          "text": "Хотя я устал, я работаю.",
+          "fr": "Bien que je sois fatigué, je travaille."
+        },
+        {
+          "text": "Хотя было холодно, мы пошли гулять.",
+          "fr": "Bien qu'il ait fait froid, nous sommes allés nous promener."
+        },
+        {
+          "text": "Несмотря на дождь, мы гуляли.",
+          "fr": "Malgré la pluie, nous nous sommes promenés."
+        },
+        {
+          "text": "Несмотря на то что шёл дождь, мы гуляли.",
+          "fr": "Bien qu'il ait plu, nous nous sommes promenés."
+        }
+      ],
+      "pitfall": {
+        "fr": "Après *несмотря на*, un nom à l'accusatif, pas un verbe conjugué : *несмотря на дождь*. Pour un verbe, dis *несмотря на то что* ou *хотя*."
+      },
+      "exercises": [
+        "ex.ru.kh-01",
+        "ex.ru.kh-02",
+        "ex.ru.kh-03",
+        "ex.ru.kh-04",
+        "ex.ru.kh-05",
+        "ex.ru.kh-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.kh-01",
+      "level": "B2",
+      "tags": [
+        "gram:concession"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "{{Хотя}} я устал, я работаю.",
+      "fr": "Bien que je sois fatigué, je travaille.",
+      "accept": {
+        "1": [
+          "Хотя",
+          "Хоть"
+        ]
+      },
+      "explain": {
+        "fr": "« Bien que » : *хотя*."
+      },
+      "see": [
+        "gram.ru.khotya"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.kh-02",
+      "level": "B2",
+      "tags": [
+        "gram:concession"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "{{Несмотря}} на дождь, мы гуляли.",
+      "fr": "Malgré la pluie, nous nous sommes promenés.",
+      "accept": {
+        "1": [
+          "Несмотря"
+        ]
+      },
+      "explain": {
+        "fr": "« Malgré » : *несмотря на*."
+      },
+      "see": [
+        "gram.ru.khotya"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.kh-03",
+      "level": "B2",
+      "tags": [
+        "gram:concession"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Хотя было холодно, мы {{пошли}} гулять. (пойти)",
+      "fr": "Bien qu'il ait fait froid, nous sommes allés nous promener.",
+      "accept": {
+        "1": [
+          "пошли"
+        ]
+      },
+      "explain": {
+        "fr": "Passé pluriel de *пойти* : *пошли*."
+      },
+      "see": [
+        "gram.ru.khotya"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.kh-04",
+      "level": "B2",
+      "tags": [
+        "gram:concession"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Несмотря на то {{что}} шёл дождь, мы гуляли.",
+      "fr": "Bien qu'il ait plu, nous nous sommes promenés.",
+      "accept": {
+        "1": [
+          "что"
+        ]
+      },
+      "explain": {
+        "fr": "*Несмотря на то что* + verbe."
+      },
+      "see": [
+        "gram.ru.khotya"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.kh-05",
+      "level": "B2",
+      "tags": [
+        "gram:concession"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Несмотря на {{погоду}}, мы гуляли. (погода)",
+      "fr": "Malgré le temps, nous nous sommes promenés.",
+      "accept": {
+        "1": [
+          "погоду"
+        ]
+      },
+      "explain": {
+        "fr": "*Погода* → *погоду* à l'accusatif."
+      },
+      "see": [
+        "gram.ru.khotya"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.kh-06",
+      "level": "B2",
+      "tags": [
+        "gram:concession"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "{{Хотя}} было поздно, мы всё-таки разговаривали.",
+      "fr": "Bien qu'il ait été tard, nous avons quand même parlé.",
+      "accept": {
+        "1": [
+          "Хотя",
+          "Хоть"
+        ]
+      },
+      "explain": {
+        "fr": "« Bien que » : *хотя*."
+      },
+      "see": [
+        "gram.ru.khotya"
+      ]
+    }
+  ]
+}
