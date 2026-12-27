@@ -1,0 +1,402 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b2.telefon",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Téléphone et messages (B2)"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:telefon"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 16 mot. Relecture indépendante (agent relecteur, non natif) : genres, pluriels et formes verbales vérifiés ; exemples ramenés à la forme de base (Blume, Samen, schreiben, sich melden)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.telefon.anruf",
+      "level": "B2",
+      "tags": [
+        "theme:telefon"
+      ],
+      "text": "der Anruf",
+      "fr": "appel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Anrufe"
+      },
+      "examples": [
+        {
+          "text": "Ich erwarte einen wichtigen Anruf.",
+          "fr": "J’attends un appel important."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.telefon.vorwahl",
+      "level": "B2",
+      "tags": [
+        "theme:telefon"
+      ],
+      "text": "die Vorwahl",
+      "fr": "indicatif",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Vorwahlen"
+      },
+      "examples": [
+        {
+          "text": "Die Vorwahl von Berlin ist 030.",
+          "fr": "L’indicatif de Berlin est le 030."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.telefon.rufnummer",
+      "level": "B2",
+      "tags": [
+        "theme:telefon"
+      ],
+      "text": "die Rufnummer",
+      "fr": "numéro de téléphone",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Rufnummern"
+      },
+      "examples": [
+        {
+          "text": "Wie ist Ihre Rufnummer?",
+          "fr": "Quel est votre numéro de téléphone ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.telefon.empfang",
+      "level": "B2",
+      "tags": [
+        "theme:telefon"
+      ],
+      "text": "der Empfang",
+      "fr": "réception (signal)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Hier habe ich keinen Empfang.",
+          "fr": "Ici, je n’ai pas de réseau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.telefon.netz",
+      "level": "B2",
+      "tags": [
+        "theme:telefon"
+      ],
+      "text": "das Netz",
+      "fr": "réseau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Netze"
+      },
+      "examples": [
+        {
+          "text": "Das Netz ist heute überlastet.",
+          "fr": "Le réseau est saturé aujourd’hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.telefon.anrufbeantworter",
+      "level": "B2",
+      "tags": [
+        "theme:telefon"
+      ],
+      "text": "der Anrufbeantworter",
+      "fr": "répondeur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Anrufbeantworter"
+      },
+      "examples": [
+        {
+          "text": "Er spricht auf den Anrufbeantworter.",
+          "fr": "Il laisse un message sur le répondeur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.telefon.mailbox",
+      "level": "B2",
+      "tags": [
+        "theme:telefon"
+      ],
+      "text": "die Mailbox",
+      "fr": "messagerie vocale",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Mailboxen"
+      },
+      "examples": [
+        {
+          "text": "Ich spreche dir auf die Mailbox.",
+          "fr": "Je te laisse un message sur la messagerie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.telefon.ladekabel",
+      "level": "B2",
+      "tags": [
+        "theme:telefon"
+      ],
+      "text": "das Ladekabel",
+      "fr": "câble de charge",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Ladekabel"
+      },
+      "examples": [
+        {
+          "text": "Ich habe mein Ladekabel vergessen.",
+          "fr": "J’ai oublié mon câble de charge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.telefon.zurueckrufen",
+      "level": "B2",
+      "tags": [
+        "theme:telefon"
+      ],
+      "text": "zurückrufen",
+      "fr": "rappeler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "rufe zurück",
+        "pres3sg": "ruft zurück",
+        "pres2sg": "rufst zurück",
+        "partizip": "zurückgerufen"
+      },
+      "examples": [
+        {
+          "text": "Kannst du mich später zurückrufen?",
+          "fr": "Peux-tu me rappeler plus tard ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.telefon.auflegen",
+      "level": "B2",
+      "tags": [
+        "theme:telefon"
+      ],
+      "text": "auflegen",
+      "fr": "raccrocher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "lege auf",
+        "pres3sg": "legt auf",
+        "pres2sg": "legst auf",
+        "partizip": "aufgelegt"
+      },
+      "examples": [
+        {
+          "text": "Er legt einfach auf.",
+          "fr": "Il raccroche simplement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.telefon.telefonieren",
+      "level": "B2",
+      "tags": [
+        "theme:telefon"
+      ],
+      "text": "telefonieren",
+      "fr": "téléphoner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "telefoniere",
+        "pres3sg": "telefoniert",
+        "pres2sg": "telefonierst",
+        "partizip": "telefoniert"
+      },
+      "examples": [
+        {
+          "text": "Wir telefonieren jeden Sonntag.",
+          "fr": "Nous téléphonons chaque dimanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.telefon.schreiben",
+      "level": "B2",
+      "tags": [
+        "theme:telefon"
+      ],
+      "text": "schreiben",
+      "fr": "écrire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "schreibe",
+        "pres3sg": "schreibt",
+        "pres2sg": "schreibst",
+        "partizip": "geschrieben"
+      },
+      "examples": [
+        {
+          "text": "Ich schreibe dir später eine Nachricht.",
+          "fr": "Je t’écrirai un message plus tard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.telefon.erreichbar",
+      "level": "B2",
+      "tags": [
+        "theme:telefon"
+      ],
+      "text": "erreichbar",
+      "fr": "joignable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Sie ist immer erreichbar.",
+          "fr": "Elle est toujours joignable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.telefon.besetzt",
+      "level": "B2",
+      "tags": [
+        "theme:telefon"
+      ],
+      "text": "besetzt",
+      "fr": "occupé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Leitung ist besetzt.",
+          "fr": "La ligne est occupée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.telefon.leer",
+      "level": "B2",
+      "tags": [
+        "theme:telefon"
+      ],
+      "text": "leer",
+      "fr": "vide",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Der Akku ist leer.",
+          "fr": "La batterie est vide."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.telefon.hier-spricht",
+      "level": "B2",
+      "tags": [
+        "theme:telefon"
+      ],
+      "text": "Hier spricht …",
+      "fr": "Ici …",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Guten Tag, hier spricht Anna Müller.",
+          "fr": "Bonjour, ici Anna Müller."
+        }
+      ]
+    }
+  ]
+}

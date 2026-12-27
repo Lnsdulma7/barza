@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.36 — 2026-12-27 — Allemand B2 : cuisine, école, téléphone, jardin
+
+- Allemand B2 lot 13 : 4 packs (cuisine, école, téléphone, jardin), 67 entrées.
+
 ## 0.285.35 — 2026-12-27 — Allemand B2 : hôtel, administration, médias, corps
 
 - Allemand B2 lot 12 : 4 packs (hôtel, démarches, médias, corps et hôpital), 66 entrées.

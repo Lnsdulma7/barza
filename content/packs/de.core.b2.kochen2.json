@@ -1,0 +1,402 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b2.kochen2",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Cuisine et recettes (B2)"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:kochen2"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 16 mot. Relecture indépendante (agent relecteur, non natif) : genres, pluriels et formes verbales vérifiés ; exemples ramenés à la forme de base (Blume, Samen, schreiben, sich melden)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.kochen2.zubereitung",
+      "level": "B2",
+      "tags": [
+        "theme:kochen2"
+      ],
+      "text": "die Zubereitung",
+      "fr": "préparation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Zubereitungen"
+      },
+      "examples": [
+        {
+          "text": "Die Zubereitung dauert zwanzig Minuten.",
+          "fr": "La préparation dure vingt minutes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kochen2.teig",
+      "level": "B2",
+      "tags": [
+        "theme:kochen2"
+      ],
+      "text": "der Teig",
+      "fr": "pâte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Teige"
+      },
+      "examples": [
+        {
+          "text": "Der Teig muss eine Stunde ruhen.",
+          "fr": "La pâte doit reposer une heure."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kochen2.mehl",
+      "level": "B2",
+      "tags": [
+        "theme:kochen2"
+      ],
+      "text": "das Mehl",
+      "fr": "farine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Für den Kuchen brauchen wir Mehl.",
+          "fr": "Pour le gâteau, il nous faut de la farine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kochen2.pfeffer",
+      "level": "B2",
+      "tags": [
+        "theme:kochen2"
+      ],
+      "text": "der Pfeffer",
+      "fr": "poivre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Ich nehme gern frischen Pfeffer.",
+          "fr": "Je prends volontiers du poivre frais."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kochen2.backofen",
+      "level": "B2",
+      "tags": [
+        "theme:kochen2"
+      ],
+      "text": "der Backofen",
+      "fr": "four",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Backöfen"
+      },
+      "examples": [
+        {
+          "text": "Heize den Backofen auf zweihundert Grad vor.",
+          "fr": "Préchauffe le four à deux cents degrés."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kochen2.knoblauch",
+      "level": "B2",
+      "tags": [
+        "theme:kochen2"
+      ],
+      "text": "der Knoblauch",
+      "fr": "ail",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Ich mag viel Knoblauch.",
+          "fr": "J’aime beaucoup d’ail."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kochen2.messerspitze",
+      "level": "B2",
+      "tags": [
+        "theme:kochen2"
+      ],
+      "text": "die Messerspitze",
+      "fr": "pointe de couteau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Messerspitzen"
+      },
+      "examples": [
+        {
+          "text": "Eine Messerspitze Salz genügt.",
+          "fr": "Une pointe de sel suffit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kochen2.essloeffel",
+      "level": "B2",
+      "tags": [
+        "theme:kochen2"
+      ],
+      "text": "der Esslöffel",
+      "fr": "cuillère à soupe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Esslöffel"
+      },
+      "examples": [
+        {
+          "text": "Ein Esslöffel Zucker genügt.",
+          "fr": "Une cuillère à soupe de sucre suffit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kochen2.hacken",
+      "level": "B2",
+      "tags": [
+        "theme:kochen2"
+      ],
+      "text": "hacken",
+      "fr": "hacher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "hacke",
+        "pres3sg": "hackt",
+        "pres2sg": "hackst",
+        "partizip": "gehackt"
+      },
+      "examples": [
+        {
+          "text": "Sie hackt die Petersilie.",
+          "fr": "Elle hache le persil."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kochen2.kneten",
+      "level": "B2",
+      "tags": [
+        "theme:kochen2"
+      ],
+      "text": "kneten",
+      "fr": "pétrir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "knete",
+        "pres3sg": "knetet",
+        "pres2sg": "knetest",
+        "partizip": "geknetet"
+      },
+      "examples": [
+        {
+          "text": "Er knetet den Teig.",
+          "fr": "Il pétrit la pâte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kochen2.schaelen",
+      "level": "B2",
+      "tags": [
+        "theme:kochen2"
+      ],
+      "text": "schälen",
+      "fr": "éplucher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "schäle",
+        "pres3sg": "schält",
+        "pres2sg": "schälst",
+        "partizip": "geschält"
+      },
+      "examples": [
+        {
+          "text": "Ich schäle die Äpfel.",
+          "fr": "J’épluche les pommes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kochen2.abschmecken",
+      "level": "B2",
+      "tags": [
+        "theme:kochen2"
+      ],
+      "text": "abschmecken",
+      "fr": "goûter pour rectifier l’assaisonnement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "schmecke ab",
+        "pres3sg": "schmeckt ab",
+        "pres2sg": "schmeckst ab",
+        "partizip": "abgeschmeckt"
+      },
+      "examples": [
+        {
+          "text": "Zum Schluss schmeckt er die Suppe ab.",
+          "fr": "À la fin, il rectifie l’assaisonnement de la soupe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kochen2.duensten",
+      "level": "B2",
+      "tags": [
+        "theme:kochen2"
+      ],
+      "text": "dünsten",
+      "fr": "cuire à l’étuvée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "dünste",
+        "pres3sg": "dünstet",
+        "pres2sg": "dünstest",
+        "partizip": "gedünstet"
+      },
+      "examples": [
+        {
+          "text": "Man dünstet das Gemüse in wenig Wasser.",
+          "fr": "On cuit les légumes à l’étuvée dans peu d’eau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kochen2.gar",
+      "level": "B2",
+      "tags": [
+        "theme:kochen2"
+      ],
+      "text": "gar",
+      "fr": "cuit à point",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Nudeln sind gar.",
+          "fr": "Les pâtes sont cuites."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kochen2.knusprig",
+      "level": "B2",
+      "tags": [
+        "theme:kochen2"
+      ],
+      "text": "knusprig",
+      "fr": "croustillant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das Brot ist frisch und knusprig.",
+          "fr": "Le pain est frais et croustillant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kochen2.zart",
+      "level": "B2",
+      "tags": [
+        "theme:kochen2"
+      ],
+      "text": "zart",
+      "fr": "tendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das Fleisch ist ganz zart.",
+          "fr": "La viande est très tendre."
+        }
+      ]
+    }
+  ]
+}
