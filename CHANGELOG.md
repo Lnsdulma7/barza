@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.288.15 — 2026-12-27 — Allemand C2 : vocabulaire savant
+
+- Allemand : 52 noms C2 (droit, économie, sciences, politique). Relecture indépendante (agent relecteur, non natif).
+
 ## 0.288.14 — 2026-12-27 — Allemand C2 : proverbes et sentences
 
 - Allemand : 53 proverbes C2 (formules connues, équivalents français signalés). Relecture indépendante (agent relecteur, non natif).
