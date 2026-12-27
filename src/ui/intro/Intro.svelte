@@ -193,6 +193,7 @@
   </div>
   <div class="fin" class:cachee={!boutonVisible} style:opacity={entreeBouton} style:transform="translateY({fixe ? 0 : (1 - entreeBouton) * 18}px)">
     <button class="btn block" onclick={terminer}>{t('intro.commencer')}</button>
+    <button class="deja" onclick={terminer}>{t('compte.dejaUnCompte')}</button>
   </div>
 </div>
 
@@ -220,6 +221,8 @@
 
   .fin { position: absolute; left: 20px; right: 20px; bottom: calc(20px + env(safe-area-inset-bottom)); max-width: 520px; margin: auto; }
   .fin .btn { min-height: 60px; font-family: var(--font-title); font-size: 19px; }
+
+  .deja { display: block; margin: 8px auto 0; min-height: 44px; padding: 0 14px; background: none; border: 0; color: #6a5444; font-size: 16px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 
   @container (max-height: 700px) {
     .monde { --s: min(84cqw, 43cqh); --y: 62cqh; }
