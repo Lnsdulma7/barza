@@ -1,10 +1,15 @@
 <script lang="ts">
   // Connexion sur un téléphone qui a déjà une progression différente de celle du compte : l'apprenant choisit, rien ne se mélange.
   import { t } from '../../i18n'
+  import { localeOf } from '../../i18n/helpers'
+  import Apercu from './Apercu.svelte'
+  import { lireNav } from './nav'
+  const nav = lireNav()
   let choix = $state<'telephone' | 'enLigne'>('enLigne')
+  /** Chiffres d'exemple tant que la sauvegarde en ligne n'existe pas. */
   const LIGNES = [
-    { id: 'enLigne', date: 'Aujourd’hui, 20:14', xp: '12 480', mots: 684 },
-    { id: 'telephone', date: '21 décembre, 08:02', xp: '320', mots: 41 },
+    { id: 'enLigne', xp: 12480, mots: 684 },
+    { id: 'telephone', xp: 320, mots: 41 },
   ] as const
 </script>
 
@@ -12,17 +17,18 @@
   <div class="centre">
     <h2>{t('compte.choisir.titre')}</h2>
     <p class="aide">{t('compte.choisir.texte')}</p>
-    <div role="radiogroup" class="deux">
+    <div role="radiogroup" aria-label={t('compte.choisir.titre')} class="deux">
       {#each LIGNES as l}
         <button class="card" class:on={choix === l.id} role="radio" aria-checked={choix === l.id} onclick={() => (choix = l.id)}>
-          <b>{t(`compte.choisir.${l.id}`)}</b><i class="coche" aria-hidden="true"><input type="checkbox" class="sq" tabindex="-1" checked={choix === l.id} /></i><span>{t('compte.choisir.detail', { xp: l.xp, mots: l.mots })}</span><span>{l.date}</span>
+          <b>{t(`compte.choisir.${l.id}`)}</b><i class="coche" aria-hidden="true"><input type="checkbox" class="sq" tabindex="-1" checked={choix === l.id} /></i><span>{t('compte.choisir.detail', { xp: l.xp.toLocaleString(localeOf()), mots: l.mots })}</span>
         </button>
       {/each}
     </div>
     <p class="aide">{t('compte.choisir.copie')}</p>
   </div>
-  <button class="btn block">{t(choix === 'enLigne' ? 'compte.choisir.suiteEnLigne' : 'compte.choisir.suiteTelephone')}</button>
-  <button class="lien discret">{t('compte.choisir.plusTard')}</button>
+  <Apercu />
+  <button class="btn block" onclick={() => nav.aller('compte')}>{t(choix === 'enLigne' ? 'compte.choisir.suiteEnLigne' : 'compte.choisir.suiteTelephone')}</button>
+  <button class="lien discret" onclick={() => nav.aller('compte')}>{t('compte.choisir.plusTard')}</button>
 </div>
 
 <style>

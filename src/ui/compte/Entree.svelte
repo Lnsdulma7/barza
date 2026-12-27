@@ -1,19 +1,22 @@
 <script lang="ts">
   // « Tu as déjà un compte ? » : ouverte depuis le Profil et depuis « Ajouter un autre compte ».
   import { t } from '../../i18n'
-  import Cigogne from '../Cigogne.svelte'
+  import { compte } from './etat.svelte'
   import Haut from './Haut.svelte'
+  import { lireNav } from './nav'
+  import Salut from './Salut.svelte'
+  const nav = lireNav()
 </script>
 
 <div class="cpt">
-  <Haut retour="#/profil" />
+  <Haut onretour={() => (compte.connus.length ? nav.aller('retour') : nav.sortir())} />
   <div class="centre">
-    <div class="barza"><Cigogne humeur="contente" taille={132} accessoire={null} /></div>
+    <Salut />
     <h2>{t('compte.entree.deja')}</h2>
-    <a class="btn block" href="#/profil/compte/connexion">{t('compte.entree.connecter')}</a>
+    <button class="btn block" onclick={() => nav.aller('connexion')}>{t('compte.entree.connecter')}</button>
     <div class="trait"></div>
     <h2>{t('compte.entree.nouveau')}</h2>
-    <a class="btn secondary block" href="#/profil/compte/creer">{t('compte.entree.creer')}</a>
-    <p class="aide">{t('compte.entree.aide')}</p>
+    <button class="btn secondary block" onclick={() => nav.aller('creer')}>{t('compte.entree.creer')}</button>
+    {#if !nav.premier}<p class="aide">{t('compte.entree.aide')}</p>{/if}
   </div>
 </div>

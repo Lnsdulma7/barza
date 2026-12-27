@@ -162,18 +162,25 @@ export const TROUPE: [string, string][] = DE
   ? [['peggy', 'Merry Christmas, love!'], ['olly', 'Pull a cracker with me!'], ['hamish', 'Happy Christmas, my friend.']]
   : [['bunica', 'Crăciun fericit!'], ['lilia', 'Colindăm?'], ['nanas', 'Sărbători fericite!']]
 
+/** « Cher {nom}, joyeux… » ; sans prénom connu, la carte commence directement par le vœu. */
+function adresser(texte: string, nom?: string): string {
+  if (nom) return texte.replace('{nom}', nom)
+  const voeu = texte.replace(/^[^,]*\{nom\},\s*/, '')
+  return voeu.replace(/\p{L}/u, (l) => l.toUpperCase())
+}
+
 /** Mot de la carte postale (K2). */
-export function postale(feteId: string, nom: string): { ro: string; fr: string; signe: string } {
+export function postale(feteId: string, nom?: string): { ro: string; fr: string; signe: string } {
   if (DE) {
     const p = feteId === 'ziua-barza' ? textesDe.postaleBarza : textesDe.postaleAnniv
-    return { ro: p.ro.replace('{nom}', nom), fr: p.fr.replace('{nom}', nom), signe: p.signe }
+    return { ro: adresser(p.ro, nom), fr: adresser(p.fr, nom), signe: p.signe }
   }
   if (IT) {
     const p = feteId === 'ziua-barza' ? textesIt.postaleBarza : textesIt.postaleAnniv
-    return { ro: p.ro.replace('{nom}', nom), fr: p.fr.replace('{nom}', nom), signe: p.signe }
+    return { ro: adresser(p.ro, nom), fr: adresser(p.fr, nom), signe: p.signe }
   }
   const k = (feteId === 'ziua-barza' ? 'feteMoteur.postaleBarza' : 'feteMoteur.postaleAnniv') + SEC
-  return { ro: msg(`${k}.ro`, { nom }), fr: msg(`${k}.fr`, { nom }), signe: msg(`${k}.signe`) }
+  return { ro: adresser(msg(`${k}.ro`), nom), fr: adresser(msg(`${k}.fr`), nom), signe: msg(`${k}.signe`) }
 }
 
 /** Ligne de retard : « Hier, c’était… », « Il y a 4 jours, c’était… ». */

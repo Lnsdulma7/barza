@@ -1,7 +1,7 @@
 /* Pages du compte : plein écran, une colonne, mêmes boutons que le reste de l'appli. */
 .cpt { display: flex; flex-direction: column; gap: 16px; }
 .cpt .haut { display: grid; grid-template-columns: 44px 1fr 44px; align-items: center; margin: 0 -8px; }
-.cpt .haut a, .cpt .haut button { width: 44px; height: 44px; display: grid; place-items: center; color: var(--text); background: none; border: 0; }
+.cpt .haut button { width: 44px; height: 44px; display: grid; place-items: center; color: var(--text); background: none; border: 0; }
 .cpt .haut h1 { margin: 0; font-size: 20px; font-weight: 700; text-align: center; }
 .cpt h2 { margin: 0; font-size: 24px; font-weight: 700; text-align: center; text-wrap: balance; }
 .cpt .barza { align-self: center; }
@@ -14,7 +14,6 @@
 .cpt .champ input { flex: 1; min-width: 0; min-height: 60px; padding: 0 18px; border: 0; background: none; color: var(--text); font: inherit; outline: none; }
 .cpt .champ input::placeholder { color: var(--text-2); opacity: 1; }
 .cpt .champs:focus-within { outline: 3px solid var(--ocre); outline-offset: 2px; }
-.cpt .oeil { width: 52px; height: 52px; display: grid; place-items: center; background: none; border: 0; color: var(--text-2); }
 .cpt .lien { align-self: center; min-height: 44px; padding: 0 14px; background: none; border: 0; color: var(--text); font: inherit; font-size: 16px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; display: inline-grid; place-items: center; }
 .cpt .lien.discret { color: var(--text-2); }
 .cpt .bas { margin-top: auto; display: flex; flex-direction: column; gap: 12px; padding-top: 24px; }

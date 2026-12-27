@@ -1,6 +1,7 @@
 <script lang="ts">
   import { getTargetLang } from '../../engine/langs'
   import { phrase } from '../../engine/phrases-langue'
+  import { prenomJoueur } from '../compte/etat.svelte'
   import { t } from '../../i18n'
   import { tx } from '../../engine/langs'
   // Page « jour de fête » (v0.36, VALIDÉE par Léo le 2026-12-17) : à l'ouverture de l'app, une enveloppe scellée ;
@@ -78,7 +79,7 @@
     const s = b.replace(/\*\*/g, '').replace(/\[\[([^\]|]*)(\|[^\]]*)?\]\]/g, '$1').split(/(?<=[.!?])\s/)[0] ?? ''
     return s.length > 170 ? '' : s
   })
-  let pc = $derived(fete ? postale(fete.id, t('profil.nom')) : undefined)
+  let pc = $derived(fete ? postale(fete.id, prenomJoueur()) : undefined)
 
   function shade(h: string, k: number) {
     const n = parseInt(h.slice(1), 16)
@@ -238,7 +239,7 @@
               <span class="rt" aria-hidden="true">
                 <span class="stamp"><span><img src={feteIcon(fete.icone)} alt="" /></span></span>
                 <span class="pm">{phrase('fetePoste')}<br />{dayMonth(occ.date).toUpperCase()}<br />{occ.date.getFullYear()}</span>
-                <span class="addr"><span>{phrase('feteCatre').replace('{nom}', t('profil.nom'))}</span><span>{phrase('feteAcasa')}</span></span>
+                <span class="addr">{#if prenomJoueur()}<span>{phrase('feteCatre').replace('{nom}', prenomJoueur()!)}</span>{/if}<span>{phrase('feteAcasa')}</span></span>
               </span>
             </button>
           </div>

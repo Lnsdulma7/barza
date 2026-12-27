@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { avecPrenom } from '../compte/etat.svelte'
   import { t } from '../../i18n'
   import { allyShort } from '../../i18n/helpers'
   // Fête de fin de session (F1+ « Les 3 crans », VALIDÉE par Léo le 2026-12-20) : plein écran, une fois par jour quand les 3 étapes
@@ -11,8 +12,7 @@
   import { feedback } from '../sfx'
   import { confetti, reducedMotion } from '../fx/confetti'
 
-  let { prenom = t('profil.nom'), duel, onduel, onlater }: {
-    prenom?: string
+  let { duel, onduel, onlater }: {
     duel: { name: string; sprite: string }
     onduel: () => void
     onlater: () => void
@@ -148,7 +148,7 @@
   <div class="cap" bind:this={cap}>{#if stepTxt}<small>{t('feteFin.etape', { n: stepTxt.n })}</small>{stepTxt.t}{/if}</div>
   <img class="bz" bind:this={bz} src={barzaHourra} alt="" width="118" />
   <div class="ttl" bind:this={titleEl} aria-hidden="true">{#each TITRE as ch}<span>{ch === ' ' ? '\u00a0' : ch}</span>{/each}</div>
-  <div class="sub" bind:this={sub}>{t('feteFin.bravo', { prenom })}</div>
+  <div class="sub" bind:this={sub}>{avecPrenom('feteFin.bravo', 'prenom')}</div>
   <div class="sheet" bind:this={sheet}>
     <img class="zmh" bind:this={zm} src={duel.sprite} alt="" width="104" />
     <div class="k">{t('feteFin.facultatif')} <Leu size={16} /> {t('feteFin.leiAGagner', { n: 15 })}</div>

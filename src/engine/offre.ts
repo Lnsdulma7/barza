@@ -60,3 +60,7 @@ export const iaSimuleeOuverte = (): boolean => !PLUS_OUVERT && plusActif()
 export const SOCIAL_OUVERT: boolean = false
 // En attendant, la page se parcourt avec des joueurs d'exemple, signalés « Aperçu » : aucun envoi, rien dans la sauvegarde.
 export const SOCIAL_APERCU: boolean = true
+
+// Comptes (pages validées par Léo, 2026-12-27) : pas encore de serveur. Ce drapeau, faux, garde fermés les vrais envois et la
+// sauvegarde en ligne ; les pages se parcourent en aperçu, avec un compte simulé sur le téléphone (ui/compte/service.ts).
+export const COMPTE_OUVERT: boolean = false

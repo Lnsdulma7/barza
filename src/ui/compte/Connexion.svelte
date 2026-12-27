@@ -1,26 +1,45 @@
 <script lang="ts">
+  // Connexion ou création : la même page, la création demande aussi le prénom. Pas de mot de passe (choix de Léo) : un code par e-mail.
   import { t } from '../../i18n'
+  import { emailValide } from '../../engine/compte'
+  import Cigogne from '../Cigogne.svelte'
+  import Champ from './Champ.svelte'
+  import { saisie } from './etat.svelte'
   import Haut from './Haut.svelte'
   import Marques from './Marques.svelte'
-  let { variante = 'code' }: { variante?: string } = $props()
-  let email = $state(''), mdp = $state(''), voir = $state(false)
-  const EMAIL = /^\S+@\S+\.\S+$/
+  import { lireNav } from './nav'
+  import { continuerAvec, demanderCode } from './service'
+
+  let { creer = false }: { creer?: boolean } = $props()
+  const nav = lireNav()
+  let pret = $derived(emailValide(saisie.email) && (!creer || saisie.prenom.trim() !== ''))
+
+  async function envoyer(e: SubmitEvent) {
+    e.preventDefault()
+    if (!pret) return
+    saisie.depuis = creer ? 'creer' : 'connexion'
+    await demanderCode(saisie.email)
+    nav.aller('code')
+  }
+  async function marque(m: 'google' | 'apple') {
+    await continuerAvec(m, creer ? saisie.prenom : '')
+    nav.fini()
+  }
 </script>
 
-<div class="cpt">
-  <Haut titre={t('compte.connexion.titre')} retour="#/profil/compte/entree" />
-  {#if variante === 'mdp'}
-    <div class="champs">
-      <div class="champ"><input type="email" autocomplete="email" aria-label={t('compte.email')} placeholder={t('compte.email')} bind:value={email} /></div>
-      <div class="champ"><input type={voir ? 'text' : 'password'} autocomplete="current-password" aria-label={t('compte.motDePasse.champ')} placeholder={t('compte.motDePasse.champ')} bind:value={mdp} />
-        <button class="oeil" aria-label={t('compte.motDePasse.voir')} aria-pressed={voir} onclick={() => (voir = !voir)}><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z" /><circle cx="12" cy="12" r="3" /></svg></button></div>
-    </div>
-    <button class="btn block" disabled={!EMAIL.test(email) || !mdp}>{t('compte.motDePasse.connecter')}</button>
-    <button class="lien">{t('compte.motDePasse.oublie')}</button>
-  {:else}
-    <div class="champs"><div class="champ"><input type="email" autocomplete="email" aria-label={t('compte.email')} placeholder={t('compte.email')} bind:value={email} /></div></div>
-    <button class="btn block" disabled={!EMAIL.test(email)}>{t('compte.connexion.recevoir')}</button>
-    <p class="aide">{t('compte.connexion.aide')}</p>
+<form class="cpt" onsubmit={envoyer} novalidate>
+  <Haut titre={t(creer ? 'compte.creer.titre' : 'compte.connexion.titre')} onretour={() => (nav.premier && !creer ? nav.sortir() : nav.aller('entree'))} />
+  {#if creer}
+    <div class="barza"><Cigogne humeur="encourage" taille={112} accessoire={null} /></div>
+    <p class="aide fort">{t('compte.creer.accroche')}</p>
   {/if}
-  <div class="bas"><div class="ou">{t('compte.connexion.ou')}</div><Marques apple={variante === 'iphone'} /></div>
-</div>
+  <div class="champs">
+    {#if creer}<Champ bind:valeur={saisie.prenom} nom={t('compte.prenom')} remplissage="given-name" />{/if}
+    <Champ bind:valeur={saisie.email} nom={t('compte.email')} type="email" remplissage="email" />
+  </div>
+  <button class="btn block" type="submit" disabled={!pret}>{t('compte.connexion.recevoir')}</button>
+  <p class="aide">{t('compte.connexion.aide')}</p>
+  <div class="bas"><div class="ou">{t('compte.connexion.ou')}</div><Marques onchoix={marque} /></div>
+</form>
+
+<style>.fort { font-size: 17px; font-weight: 600; color: var(--text); }</style>

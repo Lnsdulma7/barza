@@ -1,5 +1,6 @@
 <script lang="ts">
   // M8 · Aperçu d'un objet (maquettes M8-apercu et M8-theme, lot 12, validées) : aperçu, prix, achat, souhait.
+  import { prenomJoueur } from '../compte/etat.svelte'
   import { t } from '../../i18n'
   import { localeOf } from '../../i18n/helpers'
   import { BY_ID, canBuy, OPTIONNELS, daysToEarn, priceOf } from '../../engine/boutique'
@@ -101,7 +102,7 @@
         <Icone objet={o} size={64} />
         <button class="btn secondary" onclick={listen}>{t('objetFiche.ecouter')}</button>
       {:else if o.slot === 'titre'}
-        <span class="ttl"><b>{t('profil.nom')}</b><span lang="ro">« {o.value} »</span></span>
+        <span class="ttl"><b>{prenomJoueur() ?? t('compte.monProfil')}</b><span lang="ro">« {o.value} »</span></span>
       {:else if o.slot === 'confettis'}
         <Icone objet={o} size={64} />
         <button class="btn secondary" onclick={() => confetti({ x: innerWidth / 2, y: innerHeight * 0.4 }, 60, undefined, o!.value)}>{t('objetFiche.voirConfettis')}</button>
