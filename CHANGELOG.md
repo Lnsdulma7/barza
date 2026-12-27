@@ -1,9 +1,8 @@
 # Changelog
 
-## 0.285.22 — 2026-12-27 — Russe : packs B2 Société, Science, Affaires, Débat (langue encore cachée)
+## 0.285.22 — 2026-12-27 — Allemand B2 : éducation, famille, ville, débat
 
-- Quatre packs B2 (société et citoyenneté, science et recherche, affaires et gestion, débat et argumentation), ~107 entrées, leçons sur le participe présent, le gérondif, хотя / несмотря на et le passif ; 25 exercices.
-- Relecture indépendante (non native) et aller-retour de traduction à l'aveugle.
+- Allemand B2 lot 5 : 4 packs (éducation, famille, vie urbaine, communication), 90 entrées.
 
 ## 0.285.21 — 2026-12-27 — Allemand : scènes et histoires B2
 
