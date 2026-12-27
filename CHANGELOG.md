@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.287.5 — 2026-12-27 — Allemand C1 : lot 4
+
+- Allemand C1 lot 4 : 4 packs (culture et médias, administration, technique, histoire), 68 entrées, relus par un agent indépendant.
+
 ## 0.287.4 — 2026-12-27 — Allemand C1 : lot 3
 
 - Allemand C1 lot 3 : 4 packs (droit, environnement, psychologie, langue et style), 79 entrées, relus par un agent indépendant.
