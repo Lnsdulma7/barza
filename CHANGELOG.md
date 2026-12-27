@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.287.3 — 2026-12-27 — Allemand C1 : lot 3
+
+- Allemand C1 lot 3 : 4 packs (droit, environnement, psychologie, langue et style), 79 entrées, relus par un agent indépendant.
+
 ## 0.287.2 — 2026-12-27 — Allemand C1 : lot 2
 
 - Allemand C1 lot 2 : 4 packs (société et politique, science, économie, argumentation), 67 entrées, relus par un agent indépendant.
