@@ -1,0 +1,809 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "it",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "it.core.b1.sante",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Santé et médecin"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:sante",
+      "gram:conditionnel"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 27 mots et expressions de la santé (italien standard, tu et Lei), 1 leçon (le conditionnel présent) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : 3 erreurs corrigées (compte, élision, sens de riposare), améliorations notées (exceptions en -care, -ciare) ; doute consigné : registre des formules de politesse."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.it.sante.medico",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "medico",
+      "fr": "médecin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Devo chiamare il medico.",
+          "fr": "Je dois appeler le médecin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.sante.ospedale",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "ospedale",
+      "fr": "hôpital",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mio padre è in ospedale.",
+          "fr": "Mon père est à l’hôpital."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.sante.farmacia",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "farmacia",
+      "fr": "pharmacie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La farmacia di turno è aperta.",
+          "fr": "La pharmacie de garde est ouverte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.sante.ricetta",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "ricetta",
+      "fr": "ordonnance ; recette",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Il medico mi ha dato una ricetta.",
+          "fr": "Le médecin m’a donné une ordonnance."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.sante.medicina",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "medicina",
+      "fr": "médicament ; médecine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Prendo la medicina due volte al giorno.",
+          "fr": "Je prends le médicament deux fois par jour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.sante.febbre",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "febbre",
+      "fr": "fièvre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ho la febbre da ieri.",
+          "fr": "J’ai de la fièvre depuis hier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.sante.tosse",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "tosse",
+      "fr": "toux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ho una brutta tosse.",
+          "fr": "J’ai une vilaine toux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.sante.raffreddore",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "raffreddore",
+      "fr": "rhume",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Ho il raffreddore.",
+          "fr": "J’ai un rhume."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.sante.influenza",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "influenza",
+      "fr": "grippe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Quest'anno ho avuto una brutta influenza.",
+          "fr": "Cette année, j’ai eu une vilaine grippe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.sante.dolore",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "dolore",
+      "fr": "douleur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Sento un dolore alla schiena.",
+          "fr": "Je sens une douleur dans le dos."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.sante.allergia",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "allergia",
+      "fr": "allergie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ho un'allergia al polline.",
+          "fr": "J’ai une allergie au pollen."
+        }
+      ],
+      "forms": {
+        "article": "un'allergia"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.sante.visita",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "visita",
+      "fr": "consultation, visite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La visita dura mezz'ora.",
+          "fr": "La consultation dure une demi-heure."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.sante.sintomo",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "sintomo",
+      "fr": "symptôme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Questo sintomo è comune.",
+          "fr": "Ce symptôme est courant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.sante.salute",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "salute",
+      "fr": "santé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La salute è la cosa più importante.",
+          "fr": "La santé est la chose la plus importante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.sante.curare",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "curare",
+      "fr": "soigner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Il medico cura i pazienti.",
+          "fr": "Le médecin soigne les patients."
+        }
+      ],
+      "forms": {
+        "present": "curo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.sante.guarire",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "guarire",
+      "fr": "guérir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Spero di guarire presto.",
+          "fr": "J’espère guérir vite."
+        }
+      ],
+      "forms": {
+        "present": "guarisco"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.sante.misurare",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "misurare",
+      "fr": "mesurer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Misuro la febbre ogni mattina.",
+          "fr": "Je prends ma température tous les matins."
+        }
+      ],
+      "forms": {
+        "present": "misuro"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.sante.riposare",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "riposare",
+      "fr": "se reposer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Devo riposare qualche giorno.",
+          "fr": "Je dois me reposer quelques jours."
+        }
+      ],
+      "forms": {
+        "present": "riposo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.sante.malato",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "malato",
+      "fr": "malade",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Mio figlio è malato.",
+          "fr": "Mon fils est malade."
+        }
+      ],
+      "forms": {
+        "f": "malata"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.sante.sano",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "sano",
+      "fr": "sain, en bonne santé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Mangio in modo sano.",
+          "fr": "Je mange sainement."
+        }
+      ],
+      "forms": {
+        "f": "sana"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.sante.ferito",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "ferito",
+      "fr": "blessé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Il ciclista è ferito.",
+          "fr": "Le cycliste est blessé."
+        }
+      ],
+      "forms": {
+        "f": "ferita"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.sante.non-mi-sento-bene",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Non mi sento bene.",
+      "fr": "Je ne me sens pas bien.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Non mi sento bene: ho mal di testa.",
+          "fr": "Je ne me sens pas bien : j’ai mal à la tête."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.sante.dovrebbe-riposare",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Dovrebbe riposare.",
+      "fr": "Vous devriez vous reposer.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "soutenu",
+      "examples": [
+        {
+          "text": "Ha la febbre: dovrebbe riposare qualche giorno.",
+          "fr": "Vous avez de la fièvre : vous devriez vous reposer quelques jours."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.sante.chiami-un-medico",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Chiami un medico!",
+      "fr": "Appelez un médecin !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Presto, chiami un medico!",
+          "fr": "Vite, appelez un médecin !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.sante.ha-qualche-allergia",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Ha qualche allergia?",
+      "fr": "Avez-vous des allergies ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "soutenu",
+      "examples": [
+        {
+          "text": "Prima della cura: ha qualche allergia?",
+          "fr": "Avant le traitement : avez-vous une allergie ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.sante.vorrei-prendere-un-appuntamento",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Vorrei prendere un appuntamento.",
+      "fr": "Je voudrais prendre rendez-vous.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Buongiorno, vorrei prendere un appuntamento col dottore.",
+          "fr": "Bonjour, je voudrais prendre rendez-vous avec le docteur."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.sante.guarisci-presto",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Guarisci presto!",
+      "fr": "Rétablis-toi vite !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Mi dispiace: guarisci presto!",
+          "fr": "Désolé : rétablis-toi vite !"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.it.condizionale-presente",
+      "level": "B1",
+      "tags": [
+        "gram:conditionnel"
+      ],
+      "fr": "Le conditionnel présent : « vorrei, dovrei, potrei »",
+      "title": {
+        "fr": "Le conditionnel présent : « vorrei, dovrei, potrei »"
+      },
+      "teaser": "vorrei · dovrei · potrei",
+      "body": {
+        "fr": "- Le conditionnel présent se forme avec la base du **futur** + **-ei, -esti, -ebbe, -emmo, -este, -ebbero** : **parlerei, parleresti, parlerebbe, parleremmo, parlereste, parlerebbero**.\n- Pour les verbes en **-are**, le **a** devient **e** : **parlare → parlerei** (mais **dare, fare, stare** gardent le a : **farei**). Les verbes en **-care / -gare** prennent un **h** (**cercherei, pagherei**) et ceux en **-ciare / -giare** perdent le **i** (**mangerei**).\n- Irréguliers utiles : **essere → sarei**, **avere → avrei**, **andare → andrei**, **volere → vorrei**, **potere → potrei**, **dovere → dovrei**, **sapere → saprei**, **venire → verrei**, **vedere → vedrei**.\n- Emploi : **demande polie** (**vorrei un caffè**), **conseil** (**dovresti riposare**), **souhait** (**vorrei guarire**), **possibilité** (**potrei venire**)."
+      },
+      "idea": {
+        "fr": "En français, le conditionnel sert aussi à adoucir une demande (*je voudrais*, *tu devrais*). L’italien fait pareil : **vorrei** et **dovresti** sont des formules de tous les jours chez le médecin."
+      },
+      "examples": [
+        {
+          "text": "Vorrei prendere un appuntamento.",
+          "fr": "Je voudrais prendre rendez-vous."
+        },
+        {
+          "text": "Dovresti riposare di più.",
+          "fr": "Tu devrais te reposer davantage."
+        },
+        {
+          "text": "Potrebbe aiutarmi, per favore?",
+          "fr": "Pourriez-vous m’aider, s’il vous plaît ?"
+        },
+        {
+          "text": "Andrei volentieri dal medico.",
+          "fr": "J’irais volontiers chez le médecin."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne confonds pas **vorrei** (je voudrais, poli) et **voglio** (je veux, direct). Chez le médecin ou au magasin, préfère toujours **vorrei**."
+      },
+      "exercises": [
+        "ex.it.cond-01",
+        "ex.it.cond-02",
+        "ex.it.cond-03",
+        "ex.it.cond-04",
+        "ex.it.cond-05",
+        "ex.it.cond-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.cond-01",
+      "level": "B1",
+      "tags": [
+        "gram:conditionnel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au conditionnel présent."
+      },
+      "prompt": "Io {{vorrei}} un appuntamento. (volere)",
+      "fr": "Je voudrais un rendez-vous.",
+      "accept": {
+        "1": [
+          "vorrei"
+        ]
+      },
+      "explain": {
+        "fr": "*Volere* est irrégulier : *vorrei*."
+      },
+      "see": [
+        "gram.it.condizionale-presente"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.cond-02",
+      "level": "B1",
+      "tags": [
+        "gram:conditionnel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au conditionnel présent."
+      },
+      "prompt": "Tu {{dovresti}} riposare di più. (dovere)",
+      "fr": "Tu devrais te reposer davantage.",
+      "accept": {
+        "1": [
+          "dovresti"
+        ]
+      },
+      "explain": {
+        "fr": "*Dovere* est irrégulier : *dovresti*."
+      },
+      "see": [
+        "gram.it.condizionale-presente"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.cond-03",
+      "level": "B1",
+      "tags": [
+        "gram:conditionnel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au conditionnel présent."
+      },
+      "prompt": "Lei {{potrebbe}} aiutarmi? (potere)",
+      "fr": "Pourriez-vous m’aider ?",
+      "accept": {
+        "1": [
+          "potrebbe"
+        ]
+      },
+      "explain": {
+        "fr": "*Potere* : *potrebbe*."
+      },
+      "see": [
+        "gram.it.condizionale-presente"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.cond-04",
+      "level": "B1",
+      "tags": [
+        "gram:conditionnel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au conditionnel présent."
+      },
+      "prompt": "Noi {{andremmo}} volentieri in ospedale. (andare)",
+      "fr": "Nous irions volontiers à l’hôpital.",
+      "accept": {
+        "1": [
+          "andremmo"
+        ]
+      },
+      "explain": {
+        "fr": "*Andare* : *andrei, andresti, andrebbe, andremmo*."
+      },
+      "see": [
+        "gram.it.condizionale-presente"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.cond-05",
+      "level": "B1",
+      "tags": [
+        "gram:conditionnel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au conditionnel présent."
+      },
+      "prompt": "Io {{parlerei}} con il medico. (parlare)",
+      "fr": "Je parlerais avec le médecin.",
+      "accept": {
+        "1": [
+          "parlerei"
+        ]
+      },
+      "explain": {
+        "fr": "*-are* devient *-erei* : *parlerei*."
+      },
+      "see": [
+        "gram.it.condizionale-presente"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.cond-06",
+      "level": "B1",
+      "tags": [
+        "gram:conditionnel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au conditionnel présent."
+      },
+      "prompt": "Loro {{sarebbero}} contenti. (essere)",
+      "fr": "Ils seraient contents.",
+      "accept": {
+        "1": [
+          "sarebbero"
+        ]
+      },
+      "explain": {
+        "fr": "*Essere* : *sarebbero*."
+      },
+      "see": [
+        "gram.it.condizionale-presente"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.2 — 2026-12-27 — Italien : packs B1 Santé, Souvenirs et Opinions
+
+- Trois premiers packs B1 en italien (74 entrées) avec trois leçons (conditionnel présent, imparfait, subjonctif présent) ; relus par un agent indépendant. L'italien reste caché.
+
 ## 0.285.1 — 2026-12-27 — Italien : packs A2 Routine, Indéfinis et Directions
 
 - Trois packs A2 en italien (≈ 80 entrées) avec trois leçons (verbes réfléchis, négation double, impératif de politesse) ; relus par un agent indépendant. L'italien reste caché.
