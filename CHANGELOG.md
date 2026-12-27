@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.285.18 — 2026-12-27 — Russe : packs A2 Loisirs, Voyage, Émotions, Administration et B1 Santé, Opinions, Souvenirs, Médias, Emploi, Problèmes, Relations, Argent (langue encore cachée)
+
+- A2 : quatre packs (loisirs, voyage, émotions, administration) et leçons « мне нравится », из + génitif, « мне грустно », можно / нельзя / нужно / надо.
+- B1 : huit packs (santé, opinions, souvenirs, médias, emploi, problèmes en voyage, relations, argent) et leçons sur l'aspect, что et потому что, который, если et если бы, l'instrumental, l'impératif, les verbes en -ся, le comparatif.
+- Relecture indépendante (non native) et aller-retour de traduction à l'aveugle sur chaque lot. Environ 400 entrées et 96 exercices.
+
 ## 0.285.17 — 2026-12-27 — Italien : packs B2 Urbanisme, Psychologie et Actualité
 
 - Trois packs B2 en italien (61 entrées) avec une leçon (hypothèse irréelle passée) ; relus par un agent indépendant. L'italien reste caché.
