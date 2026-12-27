@@ -1,0 +1,223 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.fete.karneval",
+    "version": "1.0.0",
+    "title": {
+      "fr": "Fête : Karneval (Rosenmontag)"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:fete-karneval"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-27",
+        "note": "Création du pack de la fête du monde allemand. Relecture indépendante (non native) faite : corrections appliquées."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.de.fete-karneval",
+      "level": "A2",
+      "tags": [
+        "theme:fete-karneval"
+      ],
+      "fr": "Karneval, des costumes et des cortèges",
+      "title": {
+        "fr": "Karneval, des costumes et des cortèges"
+      },
+      "body": {
+        "fr": "Dans la région du Rhin (Rhénanie), la saison du **Karneval** culmine à **Rosenmontag**, le lundi avant le carême. Les gens se déguisent, les **Umzüge** défilent et l’on lance des **Konfetti** et des bonbons. À Cologne, on crie « **Alaaf** ! », à Düsseldorf et Mayence « **Helau** ! » ; dans le Sud-Ouest, on parle plutôt de **Fasnet**."
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-karneval.karneval",
+      "level": "A2",
+      "tags": [
+        "theme:fete-karneval"
+      ],
+      "text": "der Karneval",
+      "fr": "carnaval",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Der Karneval beginnt im November.",
+          "fr": "Le carnaval commence en novembre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-karneval.kostuem",
+      "level": "A2",
+      "tags": [
+        "theme:fete-karneval"
+      ],
+      "text": "das Kostüm",
+      "fr": "déguisement, costume",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Kostüme"
+      },
+      "examples": [
+        {
+          "text": "Mein Kostüm ist ein Clown.",
+          "fr": "Mon déguisement, c’est un clown."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-karneval.narr",
+      "level": "A2",
+      "tags": [
+        "theme:fete-karneval"
+      ],
+      "text": "der Narr",
+      "fr": "fou, bouffon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Narren"
+      },
+      "examples": [
+        {
+          "text": "Die Narren tragen bunte Mützen.",
+          "fr": "Les fous portent des bonnets colorés."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-karneval.maske",
+      "level": "A2",
+      "tags": [
+        "theme:fete-karneval"
+      ],
+      "text": "die Maske",
+      "fr": "masque",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Masken"
+      },
+      "examples": [
+        {
+          "text": "Er trägt eine rote Maske.",
+          "fr": "Il porte un masque rouge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-karneval.konfetti",
+      "level": "A2",
+      "tags": [
+        "theme:fete-karneval"
+      ],
+      "text": "das Konfetti",
+      "fr": "confettis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Überall liegt Konfetti auf der Straße.",
+          "fr": "Il y a des confettis partout dans la rue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-karneval.verkleiden",
+      "level": "A2",
+      "tags": [
+        "theme:fete-karneval"
+      ],
+      "text": "verkleiden",
+      "fr": "déguiser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "verkleide",
+        "pres3sg": "verkleidet",
+        "pres2sg": "verkleidest",
+        "partizip": "verkleidet"
+      },
+      "examples": [
+        {
+          "text": "Ich verkleide meine Schwester als Hexe.",
+          "fr": "Je déguise ma sœur en sorcière."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.fete-karneval.helau",
+      "level": "A2",
+      "tags": [
+        "theme:fete-karneval"
+      ],
+      "text": "Helau!",
+      "fr": "Cri de carnaval (Düsseldorf, Mayence)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Helau! Der Umzug kommt!",
+          "fr": "Helau ! Le cortège arrive !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.fete-karneval.alaaf",
+      "level": "A2",
+      "tags": [
+        "theme:fete-karneval"
+      ],
+      "text": "Alaaf!",
+      "fr": "Cri de carnaval (Cologne)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "In Köln ruft man Alaaf!",
+          "fr": "À Cologne, on crie « Alaaf ! »"
+        }
+      ]
+    }
+  ]
+}

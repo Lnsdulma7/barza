@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.282.8 — 2026-12-27 — Allemand : 12 fêtes (calendrier, packs, grammaire)
+
+- Allemand : calendrier de 12 fêtes (Karneval, Ostern, Oktoberfest, Sankt Martin, Nikolaus, Weihnachten…), 12 packs, mini-leçons de grammaire, skins ; icônes provisoires reprises d’autres mondes (à redessiner).
+
 ## 0.282.7 — 2026-12-27 — Allemand : 12 scènes et 4 histoires A2
 
 - Allemand : 12 scènes A2 et 4 histoires A2 (logement, voyage, fêtes, loisirs…), relecture indépendante.

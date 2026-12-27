@@ -1,0 +1,226 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.fete.oktoberfest",
+    "version": "1.0.0",
+    "title": {
+      "fr": "Fête : Oktoberfest (fin septembre)"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:fete-oktoberfest"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-27",
+        "note": "Création du pack de la fête du monde allemand. Relecture indépendante (non native) faite : corrections appliquées."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.de.fete-oktoberfest",
+      "level": "A2",
+      "tags": [
+        "theme:fete-oktoberfest"
+      ],
+      "fr": "Le Oktoberfest de Munich",
+      "title": {
+        "fr": "Le Oktoberfest de Munich"
+      },
+      "body": {
+        "fr": "Le **Oktoberfest** de Munich commence en septembre (un samedi entre le 16 et le 22) et dure environ deux semaines. On boit de la **Maß** de bière dans de grandes **Zelte**, on mange un **Brezel** et un **Hendl** (poulet rôti), et les gens portent le **Dirndl** et la **Lederhose**. La date exacte change chaque année."
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-oktoberfest.oktoberfest",
+      "level": "A2",
+      "tags": [
+        "theme:fete-oktoberfest"
+      ],
+      "text": "das Oktoberfest",
+      "fr": "fête de la bière de Munich",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Das Oktoberfest ist in München.",
+          "fr": "Le Oktoberfest a lieu à Munich."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-oktoberfest.mass",
+      "level": "A2",
+      "tags": [
+        "theme:fete-oktoberfest"
+      ],
+      "text": "die Maß",
+      "fr": "chope d’un litre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Maß"
+      },
+      "examples": [
+        {
+          "text": "Er bestellt eine Maß Bier.",
+          "fr": "Il commande une chope de bière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-oktoberfest.zelt",
+      "level": "A2",
+      "tags": [
+        "theme:fete-oktoberfest"
+      ],
+      "text": "das Zelt",
+      "fr": "tente",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Zelte"
+      },
+      "examples": [
+        {
+          "text": "Im Zelt spielt eine Band.",
+          "fr": "Sous la tente, un groupe joue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-oktoberfest.dirndl",
+      "level": "A2",
+      "tags": [
+        "theme:fete-oktoberfest"
+      ],
+      "text": "das Dirndl",
+      "fr": "dirndl (robe traditionnelle bavaroise)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Dirndl"
+      },
+      "examples": [
+        {
+          "text": "Sie trägt ein blaues Dirndl.",
+          "fr": "Elle porte un dirndl bleu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-oktoberfest.lederhose",
+      "level": "A2",
+      "tags": [
+        "theme:fete-oktoberfest"
+      ],
+      "text": "die Lederhose",
+      "fr": "culotte de cuir (tenue bavaroise)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Lederhosen"
+      },
+      "examples": [
+        {
+          "text": "Er trägt eine Lederhose.",
+          "fr": "Il porte une culotte de cuir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-oktoberfest.anzapfen",
+      "level": "A2",
+      "tags": [
+        "theme:fete-oktoberfest"
+      ],
+      "text": "anzapfen",
+      "fr": "percer (le premier tonneau)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zapfe an",
+        "pres3sg": "zapft an",
+        "pres2sg": "zapfst an",
+        "partizip": "angezapft"
+      },
+      "examples": [
+        {
+          "text": "Der Bürgermeister zapft das erste Fass an.",
+          "fr": "Le maire perce le premier tonneau."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.fete-oktoberfest.o-zapft-is",
+      "level": "A2",
+      "tags": [
+        "theme:fete-oktoberfest"
+      ],
+      "text": "O'zapft is!",
+      "fr": "Cri de l’ouverture : « C’est percé ! » (bavarois)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Der Bürgermeister ruft: „O'zapft is!“",
+          "fr": "Le maire crie : « O’zapft is ! »"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.fete-oktoberfest.prost",
+      "level": "A2",
+      "tags": [
+        "theme:fete-oktoberfest"
+      ],
+      "text": "Prost!",
+      "fr": "Santé !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Prost! Auf die Freundschaft!",
+          "fr": "Santé ! À l’amitié !"
+        }
+      ]
+    }
+  ]
+}

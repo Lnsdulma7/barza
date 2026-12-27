@@ -1,0 +1,214 @@
+{
+  "fetes": [
+    {
+      "id": "valentinstag",
+      "ro": "Valentinstag",
+      "fr": "Saint-Valentin",
+      "salut": {
+        "ro": "Alles Liebe zum Valentinstag!",
+        "fr": "Tout mon amour pour la Saint-Valentin !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 2,
+        "jour": 14
+      },
+      "icone": "valentine",
+      "pack": "de.fete.valentinstag",
+      "ferie": false
+    },
+    {
+      "id": "karneval",
+      "ro": "Rosenmontag",
+      "fr": "Carnaval (Rosenmontag)",
+      "salut": {
+        "ro": "Helau und Alaaf!",
+        "fr": "Helau et Alaaf !"
+      },
+      "date": {
+        "type": "paques-occ",
+        "decalage": -48
+      },
+      "icone": "de-karneval",
+      "pack": "de.fete.karneval",
+      "ferie": false,
+      "quand": {
+        "fr": "lundi, date mobile"
+      }
+    },
+    {
+      "id": "ostern",
+      "ro": "Ostersonntag",
+      "fr": "Pâques",
+      "salut": {
+        "ro": "Frohe Ostern!",
+        "fr": "Joyeuses Pâques !"
+      },
+      "date": {
+        "type": "paques-occ",
+        "decalage": 0
+      },
+      "icone": "de-ostern",
+      "pack": "de.fete.ostern",
+      "ferie": false,
+      "quand": {
+        "fr": "dimanche, date mobile"
+      }
+    },
+    {
+      "id": "maifeiertag",
+      "ro": "Tag der Arbeit",
+      "fr": "Fête du Travail (1er mai)",
+      "salut": {
+        "ro": "Einen schönen ersten Mai!",
+        "fr": "Un beau premier mai !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 5,
+        "jour": 1
+      },
+      "icone": "de-maifeiertag",
+      "pack": "de.fete.maifeiertag",
+      "ferie": true
+    },
+    {
+      "id": "oktoberfest",
+      "ro": "Oktoberfest",
+      "fr": "Oktoberfest de Munich",
+      "salut": {
+        "ro": "Prost zum Oktoberfest!",
+        "fr": "Santé à l’Oktoberfest !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 9,
+        "jour": 19
+      },
+      "icone": "de-oktoberfest",
+      "pack": "de.fete.oktoberfest",
+      "ferie": false,
+      "quand": {
+        "fr": "ouverture entre le 16 et le 22 septembre"
+      }
+    },
+    {
+      "id": "einheit",
+      "ro": "Tag der Deutschen Einheit",
+      "fr": "Jour de l’Unité allemande",
+      "salut": {
+        "ro": "Schönen Tag der Einheit!",
+        "fr": "Bonne fête de l’Unité !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 10,
+        "jour": 3
+      },
+      "icone": "de-einheit",
+      "pack": "de.fete.einheit",
+      "ferie": true
+    },
+    {
+      "id": "martin",
+      "ro": "Sankt Martin",
+      "fr": "Saint-Martin",
+      "salut": {
+        "ro": "Schönes Laternenfest!",
+        "fr": "Belle fête des lanternes !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 11,
+        "jour": 11
+      },
+      "icone": "de-martin",
+      "pack": "de.fete.martin",
+      "ferie": false
+    },
+    {
+      "id": "nikolaus",
+      "ro": "Nikolaus",
+      "fr": "Saint-Nicolas",
+      "salut": {
+        "ro": "Schönen Nikolaustag!",
+        "fr": "Bonne Saint-Nicolas !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 12,
+        "jour": 6
+      },
+      "icone": "de-nikolaus",
+      "pack": "de.fete.nikolaus",
+      "ferie": false
+    },
+    {
+      "id": "weihnachten",
+      "ro": "Weihnachten",
+      "fr": "Noël",
+      "salut": {
+        "ro": "Frohe Weihnachten!",
+        "fr": "Joyeux Noël !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 12,
+        "jour": 25
+      },
+      "icone": "de-weihnachten",
+      "pack": "de.fete.weihnachten",
+      "ferie": true
+    },
+    {
+      "id": "silvester",
+      "ro": "Silvester",
+      "fr": "Saint-Sylvestre",
+      "salut": {
+        "ro": "Guten Rutsch ins neue Jahr!",
+        "fr": "Bon passage dans la nouvelle année !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 12,
+        "jour": 31
+      },
+      "icone": "de-silvester",
+      "pack": "de.fete.silvester",
+      "ferie": false
+    },
+    {
+      "id": "anniversaire",
+      "ro": "Dein Geburtstag",
+      "fr": "Ton anniversaire",
+      "salut": {
+        "ro": "Alles Gute zum Geburtstag, Léo!",
+        "fr": "Joyeux anniversaire, Léo !"
+      },
+      "date": {
+        "type": "anniversaire"
+      },
+      "icone": "anniversaire",
+      "pack": "de.fete.anniversaire",
+      "ferie": false
+    },
+    {
+      "id": "ziua-barza",
+      "ro": "Barzas Geburtstag",
+      "fr": "Anniversaire de Barza",
+      "salut": {
+        "ro": "Alles Gute, Barza!",
+        "fr": "Joyeux anniversaire, Barza !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 12,
+        "jour": 9
+      },
+      "icone": "ziua-barza",
+      "pack": "de.fete.ziua-barza",
+      "ferie": false,
+      "depuis": 2027
+    }
+  ]
+}
