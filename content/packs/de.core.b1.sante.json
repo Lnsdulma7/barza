@@ -1,0 +1,789 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b1.sante",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Santé et médecin"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:sante",
+      "gram:conditionnel"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 25 mots et expressions de santé, 1 leçon (conseils au Konjunktiv II) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : 1 erreur corrigée (ligne ihr du tableau), 6 améliorations appliquées ; aller-retour de traduction à l'aveugle fait ; doute : solltest/könntest admissibles tous deux, la traduction française lève l'ambiguïté."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.sante.gesundheit",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "die Gesundheit",
+      "fr": "santé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Gesundheit ist das Wichtigste.",
+          "fr": "La santé est ce qu’il y a de plus important."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sante.krankheit",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "die Krankheit",
+      "fr": "maladie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Krankheiten"
+      },
+      "examples": [
+        {
+          "text": "Eine lange Krankheit hat ihn geschwächt.",
+          "fr": "Une longue maladie l’a affaibli."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sante.erkaeltung",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "die Erkältung",
+      "fr": "rhume",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Erkältungen"
+      },
+      "examples": [
+        {
+          "text": "Ich habe eine starke Erkältung.",
+          "fr": "J’ai un gros rhume."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sante.fieber",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "das Fieber",
+      "fr": "fièvre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Das Kind hat hohes Fieber.",
+          "fr": "L’enfant a beaucoup de fièvre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sante.husten",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "der Husten",
+      "fr": "toux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Der Husten dauert schon eine Woche.",
+          "fr": "La toux dure déjà une semaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sante.kopfschmerzen",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "die Kopfschmerzen",
+      "fr": "mal de tête (toujours au pluriel en allemand)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "die Kopfschmerzen"
+      },
+      "examples": [
+        {
+          "text": "Seit gestern habe ich Kopfschmerzen.",
+          "fr": "Depuis hier, j’ai mal à la tête."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sante.medikament",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "das Medikament",
+      "fr": "médicament",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Medikamente"
+      },
+      "examples": [
+        {
+          "text": "Nehmen Sie das Medikament dreimal täglich.",
+          "fr": "Prenez le médicament trois fois par jour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sante.tablette",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "die Tablette",
+      "fr": "comprimé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Tabletten"
+      },
+      "examples": [
+        {
+          "text": "Ich nehme eine Tablette gegen die Schmerzen.",
+          "fr": "Je prends un comprimé contre la douleur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sante.rezept",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "das Rezept",
+      "fr": "ordonnance ; recette",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Rezepte"
+      },
+      "examples": [
+        {
+          "text": "Der Arzt schreibt mir ein Rezept.",
+          "fr": "Le médecin me fait une ordonnance."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sante.praxis",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "die Praxis",
+      "fr": "cabinet médical",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Praxen"
+      },
+      "examples": [
+        {
+          "text": "Die Praxis ist montags geschlossen.",
+          "fr": "Le cabinet est fermé le lundi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sante.untersuchung",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "die Untersuchung",
+      "fr": "examen médical",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Untersuchungen"
+      },
+      "examples": [
+        {
+          "text": "Die Untersuchung dauert eine halbe Stunde.",
+          "fr": "L’examen dure une demi-heure."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sante.ernaehrung",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "die Ernährung",
+      "fr": "alimentation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Eine gesunde Ernährung ist wichtig.",
+          "fr": "Une alimentation saine est importante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sante.schlaf",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "der Schlaf",
+      "fr": "sommeil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Ich brauche mehr Schlaf.",
+          "fr": "J’ai besoin de plus de sommeil."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sante.stress",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "der Stress",
+      "fr": "stress",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Der Stress macht mich krank.",
+          "fr": "Le stress me rend malade."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sante.sich-erholen",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "sich erholen",
+      "fr": "récupérer, se remettre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "erhole mich",
+        "pres3sg": "erholt sich"
+      },
+      "examples": [
+        {
+          "text": "Nach der Arbeit erhole ich mich bei einem Spaziergang.",
+          "fr": "Après le travail, je me détends en me promenant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sante.sich-ausruhen",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "sich ausruhen",
+      "fr": "se reposer, faire une pause",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "ruhe mich aus",
+        "pres3sg": "ruht sich aus"
+      },
+      "examples": [
+        {
+          "text": "Du solltest dich ein bisschen ausruhen.",
+          "fr": "Tu devrais te reposer un peu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sante.empfehlen",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "empfehlen",
+      "fr": "recommander, conseiller",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "empfehle",
+        "pres3sg": "empfiehlt",
+        "pres2sg": "empfiehlst"
+      },
+      "examples": [
+        {
+          "text": "Der Arzt empfiehlt mehr Bewegung.",
+          "fr": "Le médecin recommande plus d’activité physique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sante.verletzen",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "sich verletzen",
+      "fr": "se blesser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "verletze mich",
+        "pres3sg": "verletzt sich"
+      },
+      "examples": [
+        {
+          "text": "Er hat sich beim Sport verletzt.",
+          "fr": "Il s’est blessé en faisant du sport."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sante.untersuchen",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "untersuchen",
+      "fr": "examiner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "untersuche",
+        "pres3sg": "untersucht"
+      },
+      "examples": [
+        {
+          "text": "Die Ärztin untersucht den Patienten.",
+          "fr": "La médecin examine le patient."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sante.ungesund",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "ungesund",
+      "fr": "malsain, mauvais pour la santé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Zu viel Zucker ist ungesund.",
+          "fr": "Trop de sucre est mauvais pour la santé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sante.schwach",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "schwach",
+      "fr": "faible",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Nach der Grippe fühle ich mich noch schwach.",
+          "fr": "Après la grippe, je me sens encore faible."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sante.leicht",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "leicht",
+      "fr": "léger ; facile",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Es ist nur eine leichte Erkältung.",
+          "fr": "Ce n’est qu’un rhume léger."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.sante.gute-besserung",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Gute Besserung!",
+      "fr": "Bon rétablissement !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Du bist krank? Gute Besserung!",
+          "fr": "Tu es malade ? Bon rétablissement !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.sante.du-solltest",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Du solltest zum Arzt gehen.",
+      "fr": "Tu devrais aller chez le médecin.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Du hustest seit Tagen. Du solltest zum Arzt gehen.",
+          "fr": "Tu tousses depuis des jours. Tu devrais aller chez le médecin."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.sante.ich-habe-mich-erkaeltet",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Ich habe mich erkältet.",
+      "fr": "Je me suis enrhumé.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ich habe mich im Regen erkältet.",
+          "fr": "Je me suis enrhumé sous la pluie."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.de.konjunktiv-sollte",
+      "level": "B1",
+      "tags": [
+        "gram:conditionnel"
+      ],
+      "fr": "Donner un conseil : « sollte », « könnte », « würde »",
+      "title": {
+        "fr": "Donner un conseil : « sollte », « könnte », « würde »"
+      },
+      "teaser": "Du solltest zum Arzt gehen.",
+      "body": {
+        "fr": "- Pour **conseiller** poliment, on utilise le **« Konjunktiv II »** (forme du conditionnel) : **ich sollte**, **du solltest**, **er sollte**.\n- Même chose pour **könnte** (pourrait) et **würde** + infinitif (ferait).\n- Le verbe principal reste à l’**infinitif en fin de phrase** : *Du solltest mehr schlafen.*\n- Forme fréquente : **Du solltest …** (tu devrais), **Ich würde … gehen** (j’irais), **Wie wäre es mit …?** (et si on …).\n\n| | *sollen* | *können* | *werden* |\n|---|---|---|---|\n| *ich* | *sollte* | *könnte* | *würde* |\n| *du* | *solltest* | *könntest* | *würdest* |\n| *er / sie / es* | *sollte* | *könnte* | *würde* |\n| *wir / sie / Sie* | *sollten* | *könnten* | *würden* |\n| *ihr* | *solltet* | *könntet* | *würdet* |"
+      },
+      "idea": {
+        "fr": "En français, *tu devrais* adoucit le conseil. En allemand, **du solltest** joue le même rôle. Sans cette forme, *du sollst* serait un ordre. Le « Konjunktiv II » de *sollen* est identique au prétérit (*sollte*) ; *können* prend un tréma (*konnte* → *könnte*), et on l’utilise pour les conseils, les politesses et les souhaits."
+      },
+      "examples": [
+        {
+          "text": "Du solltest mehr schlafen.",
+          "fr": "Tu devrais dormir plus."
+        },
+        {
+          "text": "Du könntest zum Arzt gehen.",
+          "fr": "Tu pourrais aller chez le médecin."
+        },
+        {
+          "text": "Ich würde eine Pause machen.",
+          "fr": "Je ferais une pause."
+        },
+        {
+          "text": "Sie sollten Tee trinken.",
+          "fr": "Vous devriez boire du thé."
+        }
+      ],
+      "pitfall": {
+        "fr": "*Du sollst* est un ordre (« tu dois »), *du solltest* un conseil (« tu devrais »). Ne les confonds pas. Et garde l’infinitif à la **fin** : **Du solltest mehr schlafen**."
+      },
+      "exercises": [
+        "ex.de.sollte-01",
+        "ex.de.sollte-02",
+        "ex.de.sollte-03",
+        "ex.de.sollte-04",
+        "ex.de.sollte-05",
+        "ex.de.sollte-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.sollte-01",
+      "level": "B1",
+      "tags": [
+        "gram:conditionnel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot."
+      },
+      "prompt": "Du {{solltest}} mehr schlafen.",
+      "fr": "Tu devrais dormir plus.",
+      "accept": {
+        "1": [
+          "solltest"
+        ]
+      },
+      "explain": {
+        "fr": "Conseil : *du solltest* (« Konjunktiv II » de *sollen*)."
+      },
+      "see": [
+        "gram.de.konjunktiv-sollte"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.sollte-02",
+      "level": "B1",
+      "tags": [
+        "gram:conditionnel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot."
+      },
+      "prompt": "Sie {{sollten}} Tee trinken.",
+      "fr": "Vous devriez boire du thé.",
+      "accept": {
+        "1": [
+          "sollten"
+        ]
+      },
+      "explain": {
+        "fr": "Conseil poli avec *Sie* : *sollten*."
+      },
+      "see": [
+        "gram.de.konjunktiv-sollte"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.sollte-03",
+      "level": "B1",
+      "tags": [
+        "gram:conditionnel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot."
+      },
+      "prompt": "Du {{könntest}} zum Arzt gehen.",
+      "fr": "Tu pourrais aller chez le médecin.",
+      "accept": {
+        "1": [
+          "könntest"
+        ]
+      },
+      "explain": {
+        "fr": "*Du könntest* = tu pourrais (« Konjunktiv II » de *können*)."
+      },
+      "see": [
+        "gram.de.konjunktiv-sollte"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.sollte-04",
+      "level": "B1",
+      "tags": [
+        "gram:conditionnel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot."
+      },
+      "prompt": "Ich {{würde}} eine Pause machen.",
+      "fr": "Je ferais une pause.",
+      "accept": {
+        "1": [
+          "würde"
+        ]
+      },
+      "explain": {
+        "fr": "*Würde* + infinitif = conditionnel : *ich würde … machen*."
+      },
+      "see": [
+        "gram.de.konjunktiv-sollte"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.sollte-05",
+      "level": "B1",
+      "tags": [
+        "gram:conditionnel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot."
+      },
+      "prompt": "Er {{sollte}} im Bett bleiben.",
+      "fr": "Il devrait rester au lit.",
+      "accept": {
+        "1": [
+          "sollte"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *er*, *sollte* est identique à *ich sollte*."
+      },
+      "see": [
+        "gram.de.konjunktiv-sollte"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.sollte-06",
+      "level": "B1",
+      "tags": [
+        "gram:conditionnel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot."
+      },
+      "prompt": "Ihr {{solltet}} früher schlafen gehen.",
+      "fr": "Vous devriez aller dormir plus tôt (plusieurs personnes).",
+      "accept": {
+        "1": [
+          "solltet"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *ihr* : *solltet*."
+      },
+      "see": [
+        "gram.de.konjunktiv-sollte"
+      ]
+    }
+  ]
+}

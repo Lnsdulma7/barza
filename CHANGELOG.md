@@ -6,6 +6,10 @@
 - Traductions faites par Claude puis relues par une passe indépendante par langue : pas de relecture par un locuteur natif. Interface roumaine : pas encore de glose roumaine (elle lit l'anglais).
 - Outil `scripts/gloss_tool.py` (extraire, injecter, monter la version des packs) pour les lots suivants.
 
+## 0.280.5 — 2026-12-27 — Allemand : packs Santé, Souvenirs, Opinions et Médias B1
+
+- Allemand (caché) : 4 packs B1 (santé, souvenirs, opinions, médias) avec leçons Konjunktiv II, prétérit, dass, relatives ; relecture indépendante
+
 ## 0.280.4 — 2026-12-27 — Allemand : packs Logement et Administration A2
 
 - Packs A2 allemand Logement (27 entrées, prépositions à deux cas) et Administration (23, possessifs) avec 12 exercices ; relecture indépendante et aller-retour de traduction faits.
