@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.288.3 — 2026-12-27 — Allemand A2 : verbes, adjectifs, lieu et politesse
+
+- Allemand : 108 entrées A2 (verbes du quotidien, adjectifs, lieu et direction, modaux et politesse). Relecture indépendante (agent relecteur, non natif).
+
 ## 0.288.2 — 2026-12-27 — Italien C2 : 9 packs (C2 à 620 mots)
 
 - Italien C2 : lexique littéraire, latinismes, philosophie, adjectifs et verbes rares, noms soutenus, sciences, locutions, histoire et opéra (620 mots, relecture indépendante)
