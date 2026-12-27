@@ -4,7 +4,7 @@
 
 - Le russe n'apparaît pas encore dans l'app (pas dans les langues à apprendre). Socle : dictionnaire orthographique russe pour le contrôle du contenu, typographie, phrases de Barza en russe, thèmes de grammaire.
 - Monnaie du monde russe : rouble (choix de Léo).
-- Deux packs A1 relus par une passe indépendante (non native) : « Lire le cyrillique » (30 mots internationaux, 1 leçon, 6 exercices) et « Salutations » (46 entrées, 2 leçons, 11 exercices). Barza, Vulpita et Cocor restent des noms propres.
+- Trois packs A1 relus par une passe indépendante (non native) : « Lire le cyrillique » (30 mots internationaux, 1 leçon, 6 exercices) et « Salutations » (46 entrées, 2 leçons, 11 exercices). Et « Famille » (34 entrées, 2 leçons, 12 exercices). Barza, Vulpita et Cocor restent des noms propres.
 
 ## 0.275.0 — 2026-12-27 — Chargement plus rapide
 
