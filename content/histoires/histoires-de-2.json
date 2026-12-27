@@ -1,0 +1,568 @@
+{
+  "version": "1.0.0",
+  "note": "Histoires graduées A2 en allemand (Léo en Allemagne). Texte appris sous `text`. Relecture indépendante (non native) faite : corrections appliquées.",
+  "stories": [
+    {
+      "id": "hist.a2.de-wohnung",
+      "level": "A2",
+      "title": "Léo sucht ein Zimmer",
+      "titleFr": "Léo cherche une chambre",
+      "where": {
+        "fr": "Brême"
+      },
+      "ally": "greta",
+      "tags": [
+        "theme:logement"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Au début"
+          },
+          "text": "Léo möchte in Bremen bleiben. Er braucht ein Zimmer. Greta zeigt ihm eine kleine [Wohnung] im zweiten [Stock].",
+          "fr": "Léo veut rester à Brême. Il lui faut une chambre. Greta lui montre un petit appartement au deuxième étage."
+        },
+        {
+          "who": "leo",
+          "text": "Wie viel kostet das Zimmer?",
+          "fr": "Combien coûte la chambre ?",
+          "mood": "parle"
+        },
+        {
+          "who": "greta",
+          "text": "Es kostet vierhundert Euro im Monat. Es gibt auch einen [Balkon].",
+          "fr": "Elle coûte quatre cents euros par mois. Il y a aussi un balcon.",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "Chez le propriétaire"
+          },
+          "text": "Der [Vermieter] heißt Herr Krause. Er ist freundlich, aber er will einen [Ausweis] sehen.",
+          "fr": "Le propriétaire s’appelle monsieur Krause. Il est aimable, mais il veut voir une pièce d’identité."
+        },
+        {
+          "who": "leo",
+          "text": "Hier ist mein Pass. Muss ich ein [Formular] ausfüllen?",
+          "fr": "Voici mon passeport. Dois-je remplir un formulaire ?",
+          "mood": "pensif"
+        },
+        {
+          "who": "greta",
+          "text": "Ja, und du musst es [unterschreiben].",
+          "fr": "Oui, et tu dois le signer.",
+          "mood": "parle"
+        },
+        {
+          "title": {
+            "fr": "L’emménagement"
+          },
+          "text": "Am Samstag zieht Léo ein. Greta und Emre helfen ihm. Das [Regal] steht neben dem Fenster, und das Bett steht an der Wand.",
+          "fr": "Samedi, Léo emménage. Greta et Emre l’aident. L’étagère est à côté de la fenêtre, et le lit est contre le mur."
+        }
+      ],
+      "words": {
+        "wohnung": {
+          "fr": "appartement",
+          "ref": "voc.de.maison.wohnung"
+        },
+        "stock": {
+          "fr": "étage",
+          "ref": "voc.de.logement.stock"
+        },
+        "balkon": {
+          "fr": "balcon",
+          "ref": "voc.de.logement.balkon"
+        },
+        "vermieter": {
+          "fr": "propriétaire",
+          "ref": "voc.de.logement.vermieter"
+        },
+        "ausweis": {
+          "fr": "pièce d’identité",
+          "ref": "voc.de.administration.ausweis"
+        },
+        "formular": {
+          "fr": "formulaire",
+          "ref": "voc.de.administration.formular"
+        },
+        "unterschreiben": {
+          "fr": "signer",
+          "ref": "voc.de.administration.unterschreiben"
+        },
+        "regal": {
+          "fr": "étagère",
+          "ref": "voc.de.logement.regal"
+        }
+      },
+      "questions": [
+        {
+          "q": "Was braucht Léo?",
+          "fr": "De quoi Léo a-t-il besoin ?",
+          "options": [
+            "Ein Zimmer.",
+            "Ein Auto.",
+            "Eine Arbeit.",
+            "Ein Handy."
+          ],
+          "proof": "Er braucht ein Zimmer"
+        },
+        {
+          "q": "Wie viel kostet das Zimmer im Monat?",
+          "fr": "Combien coûte la chambre par mois ?",
+          "options": [
+            "Vierhundert Euro.",
+            "Hundert Euro.",
+            "Tausend Euro.",
+            "Zweihundert Euro."
+          ],
+          "proof": "vierhundert Euro im Monat"
+        },
+        {
+          "q": "Was muss Léo unterschreiben?",
+          "fr": "Que doit signer Léo ?",
+          "options": [
+            "Ein Formular.",
+            "Einen Brief.",
+            "Ein Paket.",
+            "Eine Karte."
+          ],
+          "proof": "du musst es unterschreiben"
+        },
+        {
+          "q": "Wo steht das Regal?",
+          "fr": "Où se trouve l’étagère ?",
+          "options": [
+            "Neben dem Fenster.",
+            "Auf dem Balkon.",
+            "Im Keller.",
+            "Vor der Tür."
+          ],
+          "proof": "neben dem Fenster"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    },
+    {
+      "id": "hist.a2.de-kuckucksuhr",
+      "level": "A2",
+      "title": "Eine Nacht im Schwarzwald",
+      "titleFr": "Une nuit en Forêt-Noire",
+      "where": {
+        "fr": "Forêt-Noire"
+      },
+      "ally": "jochen",
+      "tags": [
+        "theme:voyage"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "À l’hôtel"
+          },
+          "text": "Léo kommt am Abend in einem kleinen [Hotel] im Schwarzwald an. Er hat eine [Reservierung].",
+          "fr": "Léo arrive le soir dans un petit hôtel en Forêt-Noire. Il a une réservation."
+        },
+        {
+          "who": "jochen",
+          "text": "Guten Abend! Ich bin Jochen. Sie haben ein [Doppelzimmer], richtig?",
+          "fr": "Bonsoir ! Je suis Jochen. Vous avez une chambre double, c’est bien ça ?",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "Ja, danke. Ich bin heute lange [gefahren]. Ich bin müde.",
+          "fr": "Oui, merci. J’ai roulé longtemps aujourd’hui. Je suis fatigué.",
+          "mood": "pensif"
+        },
+        {
+          "title": {
+            "fr": "Le coucou"
+          },
+          "text": "In der Nacht hört Léo ein Geräusch: „Kuckuck, kuckuck!“ Es ist die große [Uhr] im Flur.",
+          "fr": "La nuit, Léo entend un bruit : « Coucou, coucou ! » C’est la grande horloge dans le couloir."
+        },
+        {
+          "who": "leo",
+          "text": "Entschuldigung, ich kann nicht schlafen. Die Uhr ist sehr laut.",
+          "fr": "Excusez-moi, je n’arrive pas à dormir. L’horloge est très bruyante.",
+          "mood": "surpris"
+        },
+        {
+          "who": "jochen",
+          "text": "Das tut mir leid. Sie ist über hundert Jahre alt. Wir haben sie von meinem Opa geerbt.",
+          "fr": "Je suis désolé. Elle a plus de cent ans. Nous l’avons héritée de mon grand-père.",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "Le matin"
+          },
+          "text": "Am Morgen ist Léo nicht mehr müde. Er [erkundet] das Haus und kauft eine kleine Kuckucksuhr als Andenken.",
+          "fr": "Le matin, Léo n’est plus fatigué. Il explore la maison et achète une petite horloge à coucou en souvenir."
+        }
+      ],
+      "words": {
+        "hotel": {
+          "fr": "hôtel",
+          "ref": "voc.de.voyage.hotel"
+        },
+        "reservierung": {
+          "fr": "réservation",
+          "ref": "voc.de.voyage.reservierung"
+        },
+        "doppelzimmer": {
+          "fr": "chambre double",
+          "ref": "voc.de.voyage.doppelzimmer"
+        },
+        "gefahren": {
+          "fr": "roulé",
+          "ref": "exp.de.voyage.ich-bin-gefahren"
+        },
+        "uhr": {
+          "fr": "horloge"
+        },
+        "erkundet": {
+          "fr": "explore"
+        }
+      },
+      "questions": [
+        {
+          "q": "Wo ist das Hotel?",
+          "fr": "Où est l’hôtel ?",
+          "options": [
+            "Im Schwarzwald.",
+            "In Bremen.",
+            "In Hameln.",
+            "In Wien."
+          ],
+          "proof": "im Schwarzwald"
+        },
+        {
+          "q": "Warum kann Léo nicht schlafen?",
+          "fr": "Pourquoi Léo ne peut-il pas dormir ?",
+          "options": [
+            "Die Uhr ist sehr laut.",
+            "Das Bett ist zu klein.",
+            "Es ist zu heiß.",
+            "Er hat Hunger."
+          ],
+          "proof": "Die Uhr ist sehr laut"
+        },
+        {
+          "q": "Wie alt ist die Uhr?",
+          "fr": "Quel âge a l’horloge ?",
+          "options": [
+            "Über hundert Jahre.",
+            "Zehn Jahre.",
+            "Zwei Jahre.",
+            "Fünfzig Jahre."
+          ],
+          "proof": "über hundert Jahre alt"
+        },
+        {
+          "q": "Was kauft Léo am Morgen?",
+          "fr": "Qu’achète Léo le matin ?",
+          "options": [
+            "Eine kleine Kuckucksuhr.",
+            "Ein Brot.",
+            "Eine Karte.",
+            "Einen Hut."
+          ],
+          "proof": "kauft eine kleine Kuckucksuhr"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    },
+    {
+      "id": "hist.a2.de-wanderung",
+      "level": "A2",
+      "title": "Eine Wanderung im Harz",
+      "titleFr": "Une randonnée dans le Harz",
+      "where": {
+        "fr": "Harz"
+      },
+      "ally": "ingrid",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Le matin"
+          },
+          "text": "Ingrid und Léo machen heute eine [Wanderung]. Das Wetter ist schön, aber es ist ein bisschen [kalt].",
+          "fr": "Ingrid et Léo font une randonnée aujourd’hui. Il fait beau, mais un peu froid."
+        },
+        {
+          "who": "ingrid",
+          "text": "Hast du eine Jacke? Auf dem Berg ist es kälter.",
+          "fr": "As-tu une veste ? Sur la montagne, il fait plus froid.",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "Ja, ich habe sie im Rucksack. Wie lange dauert es bis zum Gipfel?",
+          "fr": "Oui, je l’ai dans le sac à dos. Combien de temps jusqu’au sommet ?",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "En chemin"
+          },
+          "text": "Nach zwei Stunden machen sie [Pause]. Ingrid hat Brot, Käse und Tee dabei. Plötzlich sehen sie einen [Fuchs] am Weg.",
+          "fr": "Après deux heures, ils font une pause. Ingrid a apporté du pain, du fromage et du thé. Soudain, ils voient un renard sur le chemin."
+        },
+        {
+          "who": "leo",
+          "text": "Schau mal! Ein Fuchs! Ist er gefährlich?",
+          "fr": "Regarde ! Un renard ! Est-il dangereux ?",
+          "mood": "surpris"
+        },
+        {
+          "who": "ingrid",
+          "text": "Nein, er ist [wild], aber er hat Angst vor uns.",
+          "fr": "Non, il est sauvage, mais il a peur de nous.",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "En haut"
+          },
+          "text": "Um zwei Uhr sind sie oben. Die Aussicht ist wunderschön. Léo macht ein [Foto] und ist sehr [glücklich].",
+          "fr": "À deux heures, ils sont en haut. La vue est magnifique. Léo prend une photo et est très heureux."
+        }
+      ],
+      "words": {
+        "wanderung": {
+          "fr": "randonnée",
+          "ref": "voc.de.loisirs.wandern"
+        },
+        "kalt": {
+          "fr": "froid",
+          "ref": "voc.de.meteo.kalt"
+        },
+        "pause": {
+          "fr": "pause",
+          "ref": "voc.de.schule.pause"
+        },
+        "fuchs": {
+          "fr": "renard",
+          "ref": "voc.de.tiere.fuchs"
+        },
+        "wild": {
+          "fr": "sauvage",
+          "ref": "voc.de.tiere.wild"
+        },
+        "foto": {
+          "fr": "photo",
+          "ref": "voc.de.loisirs.foto"
+        },
+        "glücklich": {
+          "fr": "heureux",
+          "ref": "voc.de.emotions.gluecklich"
+        }
+      },
+      "questions": [
+        {
+          "q": "Was machen Ingrid und Léo heute?",
+          "fr": "Que font Ingrid et Léo aujourd’hui ?",
+          "options": [
+            "Eine Wanderung.",
+            "Einen Kinobesuch.",
+            "Einen Stadtbummel.",
+            "Einen Strandausflug."
+          ],
+          "proof": "eine Wanderung"
+        },
+        {
+          "q": "Was sehen sie am Weg?",
+          "fr": "Que voient-ils sur le chemin ?",
+          "options": [
+            "Einen Fuchs.",
+            "Einen Bären.",
+            "Eine Kuh.",
+            "Einen Hund."
+          ],
+          "proof": "einen Fuchs am Weg"
+        },
+        {
+          "q": "Hat der Fuchs Angst?",
+          "fr": "Le renard a-t-il peur ?",
+          "options": [
+            "Ja, vor ihnen.",
+            "Nein, er will essen.",
+            "Nein, er schläft.",
+            "Er ist nicht da."
+          ],
+          "proof": "er hat Angst vor uns"
+        },
+        {
+          "q": "Wann sind sie oben?",
+          "fr": "Quand arrivent-ils en haut ?",
+          "options": [
+            "Um zwei Uhr.",
+            "Um acht Uhr.",
+            "Um zehn Uhr.",
+            "Um sechs Uhr."
+          ],
+          "proof": "Um zwei Uhr sind sie oben"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    },
+    {
+      "id": "hist.a2.de-geburtstag",
+      "level": "A2",
+      "title": "Ein Geburtstag in Bayern",
+      "titleFr": "Un anniversaire en Bavière",
+      "where": {
+        "fr": "Bavière"
+      },
+      "ally": "vroni",
+      "tags": [
+        "theme:feste"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "L’invitation"
+          },
+          "text": "Vroni hat heute [Geburtstag]. Am Abend kommen viele [Gäste] in ihr Haus in den Bergen.",
+          "fr": "C’est l’anniversaire de Vroni aujourd’hui. Le soir, beaucoup d’invités viennent dans sa maison à la montagne."
+        },
+        {
+          "who": "vroni",
+          "text": "Léo, kannst du mir helfen? Ich muss noch den Tisch decken.",
+          "fr": "Léo, peux-tu m’aider ? Je dois encore mettre la table.",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "Natürlich. Wo sind die [Teller] und die Gabeln?",
+          "fr": "Bien sûr. Où sont les assiettes et les fourchettes ?",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "La fête"
+          },
+          "text": "Um acht Uhr beginnt die [Feier]. Alle singen ein Lied. Dann bringt Vronis Mutter eine große [Torte] mit achtzehn [Kerzen].",
+          "fr": "À huit heures, la fête commence. Tous chantent une chanson. Puis la mère de Vroni apporte un grand gâteau avec dix-huit bougies."
+        },
+        {
+          "who": "leo",
+          "text": "Ich [gratuliere] dir, Vroni! Hier ist dein Geschenk.",
+          "fr": "Je te félicite, Vroni ! Voici ton cadeau.",
+          "mood": "content"
+        },
+        {
+          "who": "vroni",
+          "text": "Oh, danke! Ein Buch über die Berge. Das gefällt mir sehr.",
+          "fr": "Oh, merci ! Un livre sur les montagnes. Il me plaît beaucoup.",
+          "mood": "surpris"
+        },
+        {
+          "title": {
+            "fr": "Tard dans la nuit"
+          },
+          "text": "Die Gäste [feiern] bis spät in die Nacht. Am Ende steht Léo allein in der Küche und räumt auf.",
+          "fr": "Les invités font la fête jusque tard dans la nuit. À la fin, Léo est seul dans la cuisine et range."
+        }
+      ],
+      "words": {
+        "geburtstag": {
+          "fr": "anniversaire",
+          "ref": "voc.de.feste.geburtstag"
+        },
+        "gäste": {
+          "fr": "invités",
+          "ref": "voc.de.feste.gast"
+        },
+        "teller": {
+          "fr": "assiettes",
+          "ref": "voc.de.kueche.teller"
+        },
+        "feier": {
+          "fr": "fête",
+          "ref": "voc.de.feste.feier"
+        },
+        "torte": {
+          "fr": "gâteau",
+          "ref": "voc.de.feste.torte"
+        },
+        "kerzen": {
+          "fr": "bougies",
+          "ref": "voc.de.feste.kerze"
+        },
+        "gratuliere": {
+          "fr": "félicite",
+          "ref": "voc.de.feste.gratulieren"
+        },
+        "feiern": {
+          "fr": "font la fête",
+          "ref": "voc.de.feste.feiern"
+        }
+      },
+      "questions": [
+        {
+          "q": "Wer hat Geburtstag?",
+          "fr": "Qui a son anniversaire ?",
+          "options": [
+            "Vroni.",
+            "Léo.",
+            "Greta.",
+            "Jochen."
+          ],
+          "proof": "Vroni hat heute Geburtstag"
+        },
+        {
+          "q": "Wie viele Kerzen hat die Torte?",
+          "fr": "Combien de bougies a le gâteau ?",
+          "options": [
+            "Achtzehn.",
+            "Zehn.",
+            "Dreißig.",
+            "Zwei."
+          ],
+          "proof": "achtzehn Kerzen"
+        },
+        {
+          "q": "Was schenkt Léo?",
+          "fr": "Que offre Léo ?",
+          "options": [
+            "Ein Buch.",
+            "Eine Torte.",
+            "Einen Hut.",
+            "Eine Kuckucksuhr."
+          ],
+          "proof": "Ein Buch über die Berge"
+        },
+        {
+          "q": "Was macht Léo am Ende?",
+          "fr": "Que fait Léo à la fin ?",
+          "options": [
+            "Er räumt auf.",
+            "Er schläft.",
+            "Er singt.",
+            "Er geht nach Hause."
+          ],
+          "proof": "räumt auf"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    }
+  ]
+}

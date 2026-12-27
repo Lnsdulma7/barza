@@ -12,6 +12,7 @@ import scenesEs2 from '../../content/scenes/scenes-es-2.json'
 import scenesEs3 from '../../content/scenes/scenes-es-3.json'
 import scenesEs4 from '../../content/scenes/scenes-es-4.json'
 import scenesDe1 from '../../content/scenes/scenes-de-1.json'
+import scenesDe2 from '../../content/scenes/scenes-de-2.json'
 import { themesDesRaisons } from '../engine/themes-raisons'
 import { cheminBump, cheminToday, planJour, type CheminState, type ScenesFile } from '../engine/jour'
 import { BOOT_TARGET_LANG, type LangCode } from '../engine/langs'
@@ -41,7 +42,7 @@ function scenesOf(files: unknown[]): ScenesFile['scenes'] {
 export const SCENES_RO = scenesOf(glossData([scenes1, scenes2, scenes3, scenes4])).map((s) => ({ ...s, bande: 0 })) // tout est B1 : un seul palier
 export const SCENES_EN = scenesOf([scenesEn1, scenesEn2, scenesEn3])
 export const SCENES_ES = scenesOf([scenesEs1, scenesEs2, scenesEs3, scenesEs4])
-export const SCENES_DE = scenesOf([scenesDe1])
+export const SCENES_DE = scenesOf([scenesDe1, scenesDe2])
 export const scenesOfLang = (lang: LangCode) => (lang === 'en' ? SCENES_EN : lang === 'es' ? SCENES_ES : lang === 'de' ? SCENES_DE : SCENES_RO)
 
 /** Scènes du monde actif, dans l'ordre de jeu. */

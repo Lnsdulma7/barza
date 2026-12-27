@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.282.7 — 2026-12-27 — Allemand : 12 scènes et 4 histoires A2
+
+- Allemand : 12 scènes A2 et 4 histoires A2 (logement, voyage, fêtes, loisirs…), relecture indépendante.
+
 ## 0.282.6 — 2026-12-27 — Allemand : coffres, pot de raifort, accessoires et trophées
 
 - Monde allemand : 3 coffres, pot de raifort, 6 accessoires de Barza, cadrage et effigies allégées des trophées, mini boss du duel (maquettes figées le 2026-12-24).
