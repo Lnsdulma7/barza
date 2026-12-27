@@ -41,6 +41,13 @@ export function definirFormule(f: Formule | undefined): void {
 /** La formule en cours donne les avantages de Plus (Famille les comprend tous). */
 export const plusActif = (): boolean => formule !== undefined
 
+// Conversation avec l'IA (écrit et oral) : la vraie IA n'est pas branchée, la carte « Parler » de l'accueil reste voilée pour tout le
+// monde, Plus compris (demande de Léo, 2026-12-27). À passer à true quand le serveur d'IA sera en ligne.
+export const CONVERSATION_IA_OUVERTE: boolean = false
+// Conversation guidée (réponses prévues à l'avance, sans IA) : débranchée, Léo ne l'a pas trouvée réussie (2026-12-27).
+// Le code et le contenu restent ; plus aucune entrée ne mène à ces conversations.
+export const CONVERSATION_GUIDEE_OUVERTE: boolean = false
+
 /** Exercices à voix haute (« Répète avec… » de la session du jour, « Répéter à voix haute » des histoires) : réservés à Plus. */
 export const oralOuvert = plusActif
 /** Deuxième et troisième sujets d'examen : réservés à Plus. */

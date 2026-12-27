@@ -1,0 +1,411 @@
+{
+  "version": "1.0.0",
+  "note": "Histoires graduées B1 en italien. Texte appris sous `text`. Relecture indépendante (non native) faite et corrigée.",
+  "stories": [
+    {
+      "id": "hist.b1.it-colloquio",
+      "level": "B1",
+      "title": "Il colloquio di Léo",
+      "titleFr": "L’entretien d’embauche de Léo",
+      "titleEn": "Léo’s job interview",
+      "where": {
+        "fr": "Cagliari",
+        "en": "Cagliari"
+      },
+      "ally": "efisio",
+      "tags": [
+        "theme:candidatura"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "La candidature",
+            "en": "The application"
+          },
+          "text": "Léo ha letto un [annuncio] su internet: l'albergo di Efisio cerca un receptionist. Ha mandato il [curriculum] e oggi ha il [colloquio].",
+          "fr": "Léo a lu une annonce sur internet : l’hôtel d’Efisio cherche un réceptionniste. Il a envoyé son CV et aujourd’hui il a son entretien."
+        },
+        {
+          "who": "efisio",
+          "text": "Buongiorno, Léo. Mi parli della sua [esperienza].",
+          "fr": "Bonjour, Léo. Parlez-moi de votre expérience.",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "Ho lavorato due anni in un ristorante e parlo tre lingue. Mi piacerebbe lavorare con voi.",
+          "fr": "J’ai travaillé deux ans dans un restaurant et je parle trois langues. J’aimerais travailler avec vous.",
+          "mood": "content"
+        },
+        {
+          "who": "efisio",
+          "text": "Quando può cominciare?",
+          "fr": "Quand pouvez-vous commencer ?",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "Sono disponibile da subito.",
+          "fr": "Je suis disponible tout de suite.",
+          "mood": "content"
+        },
+        {
+          "who": "efisio",
+          "text": "Benissimo. Le faremo sapere entro venerdì.",
+          "fr": "Très bien. Nous vous tiendrons au courant d’ici vendredi.",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "La réponse",
+            "en": "The answer"
+          },
+          "text": "Venerdì mattina Léo riceve una telefonata: ha ottenuto il lavoro! Il [contratto] comincia il primo del mese.",
+          "fr": "Le vendredi matin, Léo reçoit un appel : il a le poste ! Le contrat commence le premier du mois."
+        }
+      ],
+      "words": {
+        "annuncio": {
+          "fr": "annonce",
+          "ru": "объявление",
+          "de": "Anzeige",
+          "es": "anuncio",
+          "en": "ad",
+          "ref": "voc.it.candidatura.annuncio"
+        },
+        "curriculum": {
+          "fr": "CV",
+          "ru": "резюме",
+          "de": "Lebenslauf",
+          "es": "currículum",
+          "en": "résumé",
+          "ref": "voc.it.travail.curriculum"
+        },
+        "colloquio": {
+          "fr": "entretien (d’embauche)",
+          "ru": "собеседование (при приёме на работу)",
+          "de": "Vorstellungsgespräch",
+          "es": "entrevista (de trabajo)",
+          "en": "interview (job)",
+          "ref": "voc.it.travail.colloquio"
+        },
+        "esperienza": {
+          "fr": "expérience",
+          "ru": "опыт",
+          "de": "Erfahrung",
+          "es": "experiencia",
+          "en": "experience",
+          "ref": "voc.it.candidatura.esperienza"
+        },
+        "contratto": {
+          "fr": "contrat",
+          "ru": "договор, контракт",
+          "de": "Vertrag",
+          "es": "contrato",
+          "en": "contract",
+          "ref": "voc.it.travail.contratto"
+        }
+      },
+      "questions": [
+        {
+          "q": "Dove ha letto l'annuncio Léo?",
+          "fr": "Où Léo a-t-il lu l’annonce ?",
+          "options": [
+            "Su internet.",
+            "Sul giornale.",
+            "In stazione.",
+            "In albergo."
+          ],
+          "proof": "ha letto un annuncio su internet"
+        },
+        {
+          "q": "Che lavoro cerca l'albergo?",
+          "fr": "Quel travail l’hôtel cherche-t-il ?",
+          "options": [
+            "Un receptionist.",
+            "Un cuoco.",
+            "Un medico.",
+            "Un autista."
+          ],
+          "proof": "cerca un receptionist"
+        },
+        {
+          "q": "Quante lingue parla Léo?",
+          "fr": "Combien de langues parle Léo ?",
+          "options": [
+            "Tre.",
+            "Due.",
+            "Cinque.",
+            "Una."
+          ],
+          "proof": "parlo tre lingue"
+        },
+        {
+          "q": "Quando riceve la telefonata?",
+          "fr": "Quand reçoit-il l’appel ?",
+          "options": [
+            "Venerdì mattina.",
+            "Lunedì sera.",
+            "Sabato.",
+            "Domenica."
+          ],
+          "proof": "Venerdì mattina"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    },
+    {
+      "id": "hist.b1.it-ambiente",
+      "level": "B1",
+      "title": "Un parco da salvare",
+      "titleFr": "Un parc à sauver",
+      "titleEn": "A park to save",
+      "where": {
+        "fr": "Bergamo",
+        "en": "Bergamo"
+      },
+      "ally": "elda",
+      "tags": [
+        "theme:ambiente"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Une promenade",
+            "en": "A walk"
+          },
+          "text": "Elda e Léo passeggiano nel parco di Bergamo. Per terra ci sono molti [rifiuti]: bottiglie, sacchetti, carta.",
+          "fr": "Elda et Léo se promènent dans le parc de Bergame. Par terre, il y a beaucoup de déchets : bouteilles, sacs, papier."
+        },
+        {
+          "who": "elda",
+          "text": "Guarda che disastro! Dobbiamo fare qualcosa.",
+          "fr": "Regarde quel désastre ! Nous devons faire quelque chose.",
+          "mood": "surpris"
+        },
+        {
+          "who": "leo",
+          "text": "È colpa di tutti noi. Io faccio la raccolta differenziata, ma non basta.",
+          "fr": "C’est la faute de nous tous. Moi, je fais le tri sélectif, mais ça ne suffit pas.",
+          "mood": "pensif"
+        },
+        {
+          "who": "elda",
+          "text": "Possiamo organizzare una giornata di pulizia con gli studenti.",
+          "fr": "Nous pouvons organiser une journée de nettoyage avec les étudiants.",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "La journée de nettoyage",
+            "en": "The clean-up day"
+          },
+          "text": "Il sabato successivo, cinquanta volontari puliscono il parco. Alla fine, il parco è [pulito] e tutti sono contenti.",
+          "fr": "Le samedi suivant, cinquante bénévoles nettoient le parc. À la fin, le parc est propre et tout le monde est content."
+        },
+        {
+          "who": "elda",
+          "text": "Se ognuno fa la sua parte, possiamo [proteggere] la natura.",
+          "fr": "Si chacun fait sa part, nous pouvons protéger la nature.",
+          "mood": "content"
+        }
+      ],
+      "words": {
+        "rifiuti": {
+          "fr": "déchets",
+          "ru": "отходы, мусор",
+          "de": "Abfall, Müll",
+          "es": "basura, residuos",
+          "en": "waste",
+          "ref": "voc.it.ambiente.rifiuti"
+        },
+        "pulito": {
+          "fr": "propre",
+          "ru": "чистый",
+          "de": "sauber",
+          "es": "limpio",
+          "en": "clean",
+          "ref": "voc.it.ambiente.pulito"
+        },
+        "proteggere": {
+          "fr": "protéger",
+          "ru": "защищать",
+          "de": "schützen",
+          "es": "proteger",
+          "en": "to protect",
+          "ref": "voc.it.ambiente.proteggere"
+        }
+      },
+      "questions": [
+        {
+          "q": "Dove passeggiano Elda e Léo?",
+          "fr": "Où se promènent Elda et Léo ?",
+          "options": [
+            "In un parco di Bergamo.",
+            "In montagna.",
+            "Al mare.",
+            "In centro a Roma."
+          ],
+          "proof": "nel parco di Bergamo"
+        },
+        {
+          "q": "Che cosa fa Léo?",
+          "fr": "Que fait Léo ?",
+          "options": [
+            "La raccolta differenziata.",
+            "Il giardiniere.",
+            "Il medico.",
+            "Niente."
+          ],
+          "proof": "faccio la raccolta differenziata"
+        },
+        {
+          "q": "Quanti volontari puliscono il parco?",
+          "fr": "Combien de bénévoles nettoient le parc ?",
+          "options": [
+            "Cinquanta.",
+            "Dieci.",
+            "Cento.",
+            "Venti."
+          ],
+          "proof": "cinquanta volontari"
+        },
+        {
+          "q": "Quando c'è la giornata di pulizia?",
+          "fr": "Quand a lieu la journée de nettoyage ?",
+          "options": [
+            "Il sabato successivo.",
+            "Il lunedì.",
+            "Domani.",
+            "Ieri."
+          ],
+          "proof": "Il sabato successivo"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    },
+    {
+      "id": "hist.b1.it-infanzia",
+      "level": "B1",
+      "title": "I ricordi d’infanzia",
+      "titleFr": "Les souvenirs d’enfance",
+      "titleEn": "Childhood memories",
+      "where": {
+        "fr": "Sardinia",
+        "en": "Sardinia"
+      },
+      "ally": "efisio",
+      "tags": [
+        "theme:souvenirs"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Dans la cour",
+            "en": "In the courtyard"
+          },
+          "text": "Efisio e Léo siedono nel [cortile] della vecchia casa di Efisio, in Sardegna. Efisio guarda le foto e sorride.",
+          "fr": "Efisio et Léo sont assis dans la cour de la vieille maison d’Efisio, en Sardaigne. Efisio regarde les photos et sourit."
+        },
+        {
+          "who": "efisio",
+          "text": "Quando ero piccolo, giocavo qui con i miei cugini.",
+          "fr": "Quand j’étais petit, je jouais ici avec mes cousins.",
+          "mood": "content"
+        },
+        {
+          "who": "leo",
+          "text": "E che cosa facevate?",
+          "fr": "Et que faisiez-vous ?",
+          "mood": "content"
+        },
+        {
+          "who": "efisio",
+          "text": "Costruivamo giocattoli di legno e giocavamo a nascondino fino a sera.",
+          "fr": "Nous fabriquions des jouets en bois et jouions à cache-cache jusqu’au soir.",
+          "mood": "content"
+        },
+        {
+          "who": "leo",
+          "text": "Che bei ricordi!",
+          "fr": "Quels beaux souvenirs !",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "La nostalgie",
+            "en": "Nostalgia"
+          },
+          "text": "Efisio resta in silenzio per un momento. Poi dice: «Una volta c'era più tempo per giocare. Che nostalgia!»",
+          "fr": "Efisio reste silencieux un moment. Puis il dit : « Autrefois, on avait plus de temps pour jouer. Quelle nostalgie ! »"
+        }
+      ],
+      "words": {
+        "cortile": {
+          "fr": "cour",
+          "ru": "двор",
+          "de": "Hof",
+          "es": "patio",
+          "en": "courtyard",
+          "ref": "voc.it.souvenirs.cortile"
+        }
+      },
+      "questions": [
+        {
+          "q": "Dove siedono Efisio e Léo?",
+          "fr": "Où sont assis Efisio et Léo ?",
+          "options": [
+            "Nel cortile.",
+            "In cucina.",
+            "In piazza.",
+            "Al mare."
+          ],
+          "proof": "nel cortile della vecchia casa"
+        },
+        {
+          "q": "Con chi giocava Efisio?",
+          "fr": "Avec qui Efisio jouait-il ?",
+          "options": [
+            "Con i cugini.",
+            "Con i nonni.",
+            "Con Léo.",
+            "Da solo."
+          ],
+          "proof": "con i miei cugini"
+        },
+        {
+          "q": "Di che cosa erano i giocattoli?",
+          "fr": "En quoi étaient les jouets ?",
+          "options": [
+            "Di legno.",
+            "Di plastica.",
+            "Di ferro.",
+            "Di carta."
+          ],
+          "proof": "di legno"
+        },
+        {
+          "q": "Che cosa prova Efisio alla fine?",
+          "fr": "Que ressent Efisio à la fin ?",
+          "options": [
+            "Nostalgia.",
+            "Rabbia.",
+            "Paura.",
+            "Noia."
+          ],
+          "proof": "Che nostalgia"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    }
+  ]
+}
