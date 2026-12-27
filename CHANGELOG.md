@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.281.4 — 2026-12-27 — Monde allemand : voyage, quête et 96 dessins
+
+- Monde allemand (caché) : voyage de 8 étapes, 6 alliés, quête de 16 boss, 96 dessins tirés des maquettes figées, relecture indépendante
+
 ## 0.281.3 — 2026-12-27 — Allemand : test de niveau A1 à B2
 
 - Allemand (caché) : test de positionnement A1-B2 (48 questions, vocabulaire, grammaire, expressions, écoute), relecture indépendante
