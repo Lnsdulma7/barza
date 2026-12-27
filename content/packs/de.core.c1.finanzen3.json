@@ -1,0 +1,596 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.c1.finanzen3",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Finanzen und Märkte (C1)"
+    },
+    "level": "C1",
+    "tags": [
+      "theme:finanzen3"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 24 mot. Relecture indépendante (agent relecteur, non natif) : genres, pluriels, formes verbales et traductions vérifiés ; faux-amis juridiques et nuances corrigés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen3.aktienkurs",
+      "level": "C1",
+      "tags": [
+        "theme:finanzen3"
+      ],
+      "text": "der Aktienkurs",
+      "fr": "cours de l’action",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Aktienkurse"
+      },
+      "examples": [
+        {
+          "text": "Der Aktienkurs fiel um fünf Prozent.",
+          "fr": "Le cours de l’action a baissé de cinq pour cent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen3.rendite",
+      "level": "C1",
+      "tags": [
+        "theme:finanzen3"
+      ],
+      "text": "die Rendite",
+      "fr": "rendement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Renditen"
+      },
+      "examples": [
+        {
+          "text": "Die Rendite liegt bei drei Prozent.",
+          "fr": "Le rendement est de trois pour cent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen3.schuldenlast",
+      "level": "C1",
+      "tags": [
+        "theme:finanzen3"
+      ],
+      "text": "die Schuldenlast",
+      "fr": "poids de la dette",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Schuldenlasten"
+      },
+      "examples": [
+        {
+          "text": "Die Schuldenlast des Landes wächst.",
+          "fr": "Le poids de la dette du pays augmente."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen3.zinssatz",
+      "level": "C1",
+      "tags": [
+        "theme:finanzen3"
+      ],
+      "text": "der Zinssatz",
+      "fr": "taux d’intérêt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Zinssätze"
+      },
+      "examples": [
+        {
+          "text": "Die Bank senkt den Zinssatz.",
+          "fr": "La banque baisse le taux d’intérêt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen3.geldanlage",
+      "level": "C1",
+      "tags": [
+        "theme:finanzen3"
+      ],
+      "text": "die Geldanlage",
+      "fr": "placement (financier)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Geldanlagen"
+      },
+      "examples": [
+        {
+          "text": "Diese Geldanlage gilt als sicher.",
+          "fr": "Ce placement est considéré comme sûr."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen3.glaeubiger",
+      "level": "C1",
+      "tags": [
+        "theme:finanzen3"
+      ],
+      "text": "der Gläubiger",
+      "fr": "créancier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Gläubiger"
+      },
+      "examples": [
+        {
+          "text": "Der Gläubiger fordert sein Geld zurück.",
+          "fr": "Le créancier réclame son argent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen3.schuldner",
+      "level": "C1",
+      "tags": [
+        "theme:finanzen3"
+      ],
+      "text": "der Schuldner",
+      "fr": "débiteur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Schuldner"
+      },
+      "examples": [
+        {
+          "text": "Der Schuldner kann nicht zahlen.",
+          "fr": "Le débiteur ne peut pas payer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen3.insolvenz",
+      "level": "C1",
+      "tags": [
+        "theme:finanzen3"
+      ],
+      "text": "die Insolvenz",
+      "fr": "faillite, insolvabilité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Insolvenzen"
+      },
+      "examples": [
+        {
+          "text": "Die Firma meldete Insolvenz an.",
+          "fr": "L’entreprise s’est déclarée en faillite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen3.bilanz",
+      "level": "C1",
+      "tags": [
+        "theme:finanzen3"
+      ],
+      "text": "die Bilanz",
+      "fr": "bilan",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Bilanzen"
+      },
+      "examples": [
+        {
+          "text": "Die Bilanz fiel positiv aus.",
+          "fr": "Le bilan était positif."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen3.steuerlast",
+      "level": "C1",
+      "tags": [
+        "theme:finanzen3"
+      ],
+      "text": "die Steuerlast",
+      "fr": "charge fiscale",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Steuerlasten"
+      },
+      "examples": [
+        {
+          "text": "Die Steuerlast ist für viele zu hoch.",
+          "fr": "La charge fiscale est trop élevée pour beaucoup."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen3.zuschuss",
+      "level": "C1",
+      "tags": [
+        "theme:finanzen3"
+      ],
+      "text": "der Zuschuss",
+      "fr": "subvention, aide",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Zuschüsse"
+      },
+      "examples": [
+        {
+          "text": "Der Staat zahlt einen Zuschuss.",
+          "fr": "L’État verse une aide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen3.kaufkraft",
+      "level": "C1",
+      "tags": [
+        "theme:finanzen3"
+      ],
+      "text": "die Kaufkraft",
+      "fr": "pouvoir d’achat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Inflation schwächt die Kaufkraft.",
+          "fr": "L’inflation affaiblit le pouvoir d’achat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen3.anlegen",
+      "level": "C1",
+      "tags": [
+        "theme:finanzen3"
+      ],
+      "text": "anlegen",
+      "fr": "placer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "lege an",
+        "pres3sg": "legt an",
+        "pres2sg": "legst an",
+        "partizip": "angelegt"
+      },
+      "examples": [
+        {
+          "text": "Sie legt ihr Geld in Aktien an.",
+          "fr": "Elle place son argent en actions."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen3.tilgen",
+      "level": "C1",
+      "tags": [
+        "theme:finanzen3"
+      ],
+      "text": "tilgen",
+      "fr": "rembourser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "tilge",
+        "pres3sg": "tilgt",
+        "pres2sg": "tilgst",
+        "partizip": "getilgt"
+      },
+      "examples": [
+        {
+          "text": "Er tilgt den Kredit in Raten.",
+          "fr": "Il rembourse le crédit par mensualités."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen3.haften",
+      "level": "C1",
+      "tags": [
+        "theme:finanzen3"
+      ],
+      "text": "haften",
+      "fr": "être responsable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "hafte",
+        "pres3sg": "haftet",
+        "pres2sg": "haftest",
+        "partizip": "gehaftet"
+      },
+      "examples": [
+        {
+          "text": "Der Geschäftsführer haftet persönlich.",
+          "fr": "Le gérant est personnellement responsable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen3.buergen",
+      "level": "C1",
+      "tags": [
+        "theme:finanzen3"
+      ],
+      "text": "bürgen",
+      "fr": "se porter garant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "bürge",
+        "pres3sg": "bürgt",
+        "pres2sg": "bürgst",
+        "partizip": "gebürgt"
+      },
+      "examples": [
+        {
+          "text": "Die Eltern bürgen für den Kredit.",
+          "fr": "Les parents se portent garants du prêt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen3.bilanzieren",
+      "level": "C1",
+      "tags": [
+        "theme:finanzen3"
+      ],
+      "text": "bilanzieren",
+      "fr": "dresser le bilan",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "bilanziere",
+        "pres3sg": "bilanziert",
+        "pres2sg": "bilanzierst",
+        "partizip": "bilanziert"
+      },
+      "examples": [
+        {
+          "text": "Das Unternehmen bilanziert jährlich.",
+          "fr": "L’entreprise dresse son bilan chaque année."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen3.spekulieren",
+      "level": "C1",
+      "tags": [
+        "theme:finanzen3"
+      ],
+      "text": "spekulieren",
+      "fr": "spéculer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "spekuliere",
+        "pres3sg": "spekuliert",
+        "pres2sg": "spekulierst",
+        "partizip": "spekuliert"
+      },
+      "examples": [
+        {
+          "text": "Er spekuliert an der Börse.",
+          "fr": "Il spécule en bourse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen3.finanzieren",
+      "level": "C1",
+      "tags": [
+        "theme:finanzen3"
+      ],
+      "text": "finanzieren",
+      "fr": "financer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "finanziere",
+        "pres3sg": "finanziert",
+        "pres2sg": "finanzierst",
+        "partizip": "finanziert"
+      },
+      "examples": [
+        {
+          "text": "Die Bank finanziert das Bauvorhaben.",
+          "fr": "La banque finance le projet de construction."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen3.zahlungsunfaehig",
+      "level": "C1",
+      "tags": [
+        "theme:finanzen3"
+      ],
+      "text": "zahlungsunfähig",
+      "fr": "en cessation de paiements",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Firma ist zahlungsunfähig.",
+          "fr": "L’entreprise est en cessation de paiements."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen3.verschuldet",
+      "level": "C1",
+      "tags": [
+        "theme:finanzen3"
+      ],
+      "text": "verschuldet",
+      "fr": "endetté",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Viele Haushalte sind hoch verschuldet.",
+          "fr": "Beaucoup de foyers sont très endettés."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen3.volatil",
+      "level": "C1",
+      "tags": [
+        "theme:finanzen3"
+      ],
+      "text": "volatil",
+      "fr": "volatil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Märkte sind derzeit volatil.",
+          "fr": "Les marchés sont actuellement volatils."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen3.solvent",
+      "level": "C1",
+      "tags": [
+        "theme:finanzen3"
+      ],
+      "text": "solvent",
+      "fr": "solvable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Der Kunde ist solvent.",
+          "fr": "Le client est solvable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen3.lukrativ",
+      "level": "C1",
+      "tags": [
+        "theme:finanzen3"
+      ],
+      "text": "lukrativ",
+      "fr": "lucratif",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das Geschäft ist äußerst lukrativ.",
+          "fr": "L’affaire est extrêmement lucrative."
+        }
+      ]
+    }
+  ]
+}

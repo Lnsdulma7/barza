@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.287.8 — 2026-12-27 — Allemand C1 : lot 6
+
+- Allemand C1 lot 6 : 3 packs (médecine, finance, nature et géographie), 56 entrées, relus par un agent indépendant.
+
 ## 0.287.7 — 2026-12-27 — Allemand C1 : lot 5
 
 - Allemand C1 lot 5 : 4 packs (connecteurs, direction d’équipe, éthique, expressions), 81 entrées, relus par un agent indépendant.
