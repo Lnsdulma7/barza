@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.29 — 2026-12-27 — Italien : packs B2 Médecine, Tourisme, Famille, Sport, Maison
+
+- Cinq packs B2 en italien (86 entrées : médecine, tourisme, famille, sport, maison) ; relus par un agent indépendant. L'italien reste caché.
+
 ## 0.285.28 — 2026-12-27 — Allemand B2 : énergie, sécurité, arts, restaurant
 
 - Allemand B2 lot 10 : 4 packs (énergie et climat, sécurité, arts et musique, restaurant), 82 entrées.
