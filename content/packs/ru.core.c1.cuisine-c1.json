@@ -1,0 +1,1001 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.c1.cuisine-c1",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Table, cuisine et saveurs"
+    },
+    "level": "C1",
+    "tags": [
+      "theme:cuisine-c1"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : vocabulaire C1 (russe standard, registre soutenu), sans leçon."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (2 relecteurs + rétro-traduction à l’aveugle, non natifs) : corrections appliquées (traductions, exemples, doublons)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.zagotovka",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "заготовка",
+      "fr": "conserve maison",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Бабушка делает заготовки.",
+          "fr": "Grand-mère fait des conserves maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.kvashenie",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "квашение",
+      "fr": "lactofermentation (chou, légumes)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Квашение капусты — старый способ.",
+          "fr": "La fermentation du chou est une vieille méthode."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.zasolka",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "засолка",
+      "fr": "salaison",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Засолка огурцов длится неделю.",
+          "fr": "La salaison des concombres dure une semaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.povidlo",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "повидло",
+      "fr": "confiture épaisse (de pomme…)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Я люблю повидло.",
+          "fr": "J'aime la confiture épaisse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.sdoba",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "сдоба",
+      "fr": "pâte levée sucrée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это сдоба с изюмом.",
+          "fr": "C'est une brioche aux raisins secs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.zakvaska",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "закваска",
+      "fr": "levain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Закваска даёт хлебу вкус.",
+          "fr": "Le levain donne du goût au pain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.myakot",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "мякоть",
+      "fr": "chair (fruit), mie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мякоть арбуза сладкая.",
+          "fr": "La chair de la pastèque est sucrée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.korka",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "корка",
+      "fr": "croûte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "У хлеба хрустящая корка.",
+          "fr": "Le pain a une croûte croustillante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.priprava",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "приправа",
+      "fr": "assaisonnement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Эта приправа острая.",
+          "fr": "Cet assaisonnement est piquant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.pryanost",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "пряность",
+      "fr": "épice",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Корица — пряность.",
+          "fr": "La cannelle est une épice."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.privkus",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "привкус",
+      "fr": "arrière-goût",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "У чая привкус дыма.",
+          "fr": "Le thé a un arrière-goût de fumée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.aromat",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "аромат",
+      "fr": "arôme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Аромат хлеба наполнил дом.",
+          "fr": "L'arôme du pain a rempli la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.vkusovoy-ottenok",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "вкусовой оттенок",
+      "fr": "nuance de goût",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Здесь странный вкусовой оттенок.",
+          "fr": "Il y a ici une nuance de goût étrange."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.ugoshchenie",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "угощение",
+      "fr": "régal, repas offert",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Спасибо за угощение.",
+          "fr": "Merci pour le repas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.zastole",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "застолье",
+      "fr": "banquet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Застолье длилось до ночи.",
+          "fr": "Le banquet a duré jusqu'à la nuit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.khlebosolstvo",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "хлебосольство",
+      "fr": "hospitalité généreuse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Мы знаем её хлебосольство.",
+          "fr": "Nous connaissons son hospitalité généreuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.samovar",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "самовар",
+      "fr": "samovar",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Самовар стоит на столе.",
+          "fr": "Le samovar est sur la table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.zavarka",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "заварка",
+      "fr": "thé infusé concentré",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Налейте заварку в чашку.",
+          "fr": "Versez le thé concentré dans la tasse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.kipyatok",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "кипяток",
+      "fr": "eau bouillante",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Налей кипяток в чайник.",
+          "fr": "Verse l'eau bouillante dans la théière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.mors",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "морс",
+      "fr": "boisson aux fruits",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Я пью клюквенный морс.",
+          "fr": "Je bois une boisson à la canneberge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.sbiten",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "сбитень",
+      "fr": "boisson chaude au miel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Зимой пьют сбитень.",
+          "fr": "En hiver, on boit une boisson chaude au miel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.opyata",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "опята",
+      "fr": "armillaires",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "опята"
+      },
+      "examples": [
+        {
+          "text": "Мы собрали опята.",
+          "fr": "Nous avons cueilli des armillaires."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.solonina",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "солонина",
+      "fr": "viande salée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это солонина с чесноком.",
+          "fr": "C'est de la viande salée à l'ail."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.kopchenost",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "копчёность",
+      "fr": "produit fumé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "копчёности"
+      },
+      "examples": [
+        {
+          "text": "На столе копчёности.",
+          "fr": "Il y a des produits fumés sur la table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.kholodets",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "холодец",
+      "fr": "viande en gelée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Холодец остывает.",
+          "fr": "La viande en gelée refroidit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.blin",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "блин",
+      "fr": "crêpe russe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мы пекли блины.",
+          "fr": "Nous avons fait des crêpes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.sushka",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "сушка",
+      "fr": "petit anneau de pain sec",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мы пили чай с сушками.",
+          "fr": "Nous avons bu du thé avec des petits anneaux de pain sec."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.kvasit",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "квасить",
+      "fr": "faire fermenter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "квашу",
+        "s3": "квасит"
+      },
+      "examples": [
+        {
+          "text": "Мы квасим капусту.",
+          "fr": "Nous faisons fermenter le chou."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.koptit",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "коптить",
+      "fr": "fumer (aliment)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "копчу",
+        "s3": "коптит"
+      },
+      "examples": [
+        {
+          "text": "Мы коптим рыбу.",
+          "fr": "Nous fumons du poisson."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.zavarivat",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "заваривать",
+      "fr": "infuser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "завариваю"
+      },
+      "examples": [
+        {
+          "text": "Я завариваю чай.",
+          "fr": "J'infuse du thé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.zameshivat",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "замешивать",
+      "fr": "pétrir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "замешиваю"
+      },
+      "examples": [
+        {
+          "text": "Я замешиваю тесто.",
+          "fr": "Je pétris la pâte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.raskatyvat",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "раскатывать",
+      "fr": "étaler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "раскатываю"
+      },
+      "examples": [
+        {
+          "text": "Я раскатываю тесто.",
+          "fr": "J'étale la pâte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.zapekat",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "запекать",
+      "fr": "cuire au four",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "запекаю"
+      },
+      "examples": [
+        {
+          "text": "Я запекаю картошку.",
+          "fr": "Je cuis des pommes de terre au four."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.potchevat",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "потчевать",
+      "fr": "régaler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "потчую",
+        "s3": "потчует"
+      },
+      "examples": [
+        {
+          "text": "Бабушка потчует гостей.",
+          "fr": "Grand-mère régale les invités."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.razlivat",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "разливать",
+      "fr": "servir (à la louche)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "разливаю"
+      },
+      "examples": [
+        {
+          "text": "Я разливаю суп.",
+          "fr": "Je sers la soupe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.narezat",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "нарезать",
+      "fr": "couper en tranches",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "нарезаю"
+      },
+      "examples": [
+        {
+          "text": "Я нарезаю хлеб.",
+          "fr": "Je coupe le pain en tranches."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.pryanyy",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "пряный",
+      "fr": "épicé, aromatique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "пряная"
+      },
+      "examples": [
+        {
+          "text": "Это пряный чай.",
+          "fr": "C'est un thé épicé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.khrustyashchiy",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "хрустящий",
+      "fr": "croustillant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "хрустящая"
+      },
+      "examples": [
+        {
+          "text": "Это хрустящее печенье.",
+          "fr": "C'est un biscuit croustillant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.presnyy",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "пресный",
+      "fr": "fade",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "short": "пресен"
+      },
+      "examples": [
+        {
+          "text": "Суп получился пресный.",
+          "fr": "La soupe est fade."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.terpkiy",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "терпкий",
+      "fr": "âpre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "терпкая"
+      },
+      "examples": [
+        {
+          "text": "У вина терпкий вкус.",
+          "fr": "Le vin a un goût âpre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.dushistyy",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "душистый",
+      "fr": "parfumé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "душистая"
+      },
+      "examples": [
+        {
+          "text": "Это душистый мёд.",
+          "fr": "C'est un miel parfumé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.rumyanyy",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "румяный",
+      "fr": "doré, rose",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "румяная"
+      },
+      "examples": [
+        {
+          "text": "Пирог получился румяный.",
+          "fr": "La tarte est bien dorée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.navaristyy",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "наваристый",
+      "fr": "riche (bouillon)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "short": "наварист"
+      },
+      "examples": [
+        {
+          "text": "Борщ очень наваристый.",
+          "fr": "Le bortsch est très riche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine-c1.aromatnyy",
+      "level": "C1",
+      "tags": [
+        "theme:cuisine-c1"
+      ],
+      "text": "ароматный",
+      "fr": "aromatique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "ароматная"
+      },
+      "examples": [
+        {
+          "text": "Это ароматный кофе.",
+          "fr": "C'est un café aromatique."
+        }
+      ]
+    }
+  ]
+}

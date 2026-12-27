@@ -1,0 +1,779 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.c1.medias-c1",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Médias, communication et technique"
+    },
+    "level": "C1",
+    "tags": [
+      "theme:medias-c1"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : vocabulaire C1 (russe standard, registre soutenu), sans leçon."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (2 relecteurs + rétro-traduction à l’aveugle, non natifs) : corrections appliquées (traductions, exemples, doublons)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.zagolovok",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "заголовок",
+      "fr": "titre (article)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Заголовок слишком громкий.",
+          "fr": "Le titre est trop tapageur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.peredovitsa",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "передовица",
+      "fr": "éditorial",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Передовица вышла сегодня.",
+          "fr": "L'éditorial est paru aujourd'hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.reportazh",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "репортаж",
+      "fr": "reportage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Репортаж был интересным.",
+          "fr": "Le reportage était intéressant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.obozrevatel",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "обозреватель",
+      "fr": "chroniqueur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Обозреватель пишет о кино.",
+          "fr": "Le chroniqueur écrit sur le cinéma."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.osveshchenie",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "освещение",
+      "fr": "couverture (médiatique)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Освещение события было полным.",
+          "fr": "La couverture de l'événement était complète."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.dostovernost-istochnika",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "достоверность источника",
+      "fr": "fiabilité de la source",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Проверьте достоверность источника.",
+          "fr": "Vérifiez la fiabilité de la source."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.domysel",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "домысел",
+      "fr": "conjecture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это лишь домысел.",
+          "fr": "Ce n'est qu'une conjecture."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.auditoriya",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "аудитория",
+      "fr": "public, auditoire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "У передачи большая аудитория.",
+          "fr": "L'émission a un large public."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.efir",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "эфир",
+      "fr": "antenne (diffusion)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Передача идёт в эфир вечером.",
+          "fr": "L'émission passe à l'antenne le soir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.translyatsiya",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "трансляция",
+      "fr": "retransmission",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Трансляция началась в семь.",
+          "fr": "La retransmission a commencé à sept heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.veshchanie",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "вещание",
+      "fr": "diffusion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Вещание ведётся круглосуточно.",
+          "fr": "La diffusion se fait jour et nuit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.perepiska",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "переписка",
+      "fr": "correspondance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Наша переписка длится годы.",
+          "fr": "Notre correspondance dure depuis des années."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.rassylka",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "рассылка",
+      "fr": "envoi en masse, newsletter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я отписался от рассылки.",
+          "fr": "Je me suis désabonné de la newsletter."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.uchetnaya-zapis",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "учётная запись",
+      "fr": "compte (utilisateur)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Учётная запись заблокирована.",
+          "fr": "Le compte est bloqué."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.neispravnost",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "неисправность",
+      "fr": "panne, dysfonctionnement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мы устранили неисправность.",
+          "fr": "Nous avons remédié à la panne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.razreshenie-ekrana",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "разрешение экрана",
+      "fr": "résolution d'écran",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "У экрана хорошее разрешение.",
+          "fr": "L'écran a une bonne résolution."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.nakopitel",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "накопитель",
+      "fr": "disque de stockage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Накопитель почти полон.",
+          "fr": "Le disque est presque plein."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.rezervnaya-kopiya",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "резервная копия",
+      "fr": "sauvegarde",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я сделал резервную копию.",
+          "fr": "J'ai fait une sauvegarde."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.algoritm",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "алгоритм",
+      "fr": "algorithme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Алгоритм работает быстро.",
+          "fr": "L'algorithme fonctionne vite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.shifrovanie",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "шифрование",
+      "fr": "chiffrement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Шифрование защищает данные.",
+          "fr": "Le chiffrement protège les données."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.konfidentsialnost",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "конфиденциальность",
+      "fr": "confidentialité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Конфиденциальность важна.",
+          "fr": "La confidentialité est importante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.osveshchat",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "освещать",
+      "fr": "couvrir (médiatiquement)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "освещаю",
+        "s3": "освещает"
+      },
+      "examples": [
+        {
+          "text": "Газета освещает событие.",
+          "fr": "Le journal couvre l'événement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.translirovat",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "транслировать",
+      "fr": "retransmettre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "транслирую",
+        "s3": "транслирует"
+      },
+      "examples": [
+        {
+          "text": "Канал транслирует концерт.",
+          "fr": "La chaîne retransmet un concert."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.zagruzhat",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "загружать",
+      "fr": "charger, téléverser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "загружаю"
+      },
+      "examples": [
+        {
+          "text": "Я загружаю фото.",
+          "fr": "Je téléverse une photo."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.nastraivat",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "настраивать",
+      "fr": "régler, configurer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "настраиваю"
+      },
+      "examples": [
+        {
+          "text": "Я настраиваю приложение.",
+          "fr": "Je configure l'application."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.shifrovat",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "шифровать",
+      "fr": "chiffrer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "шифрую"
+      },
+      "examples": [
+        {
+          "text": "Я шифрую файлы.",
+          "fr": "Je chiffre les fichiers."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.ustranyat-neispravnost",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "устранять неисправность",
+      "fr": "réparer un défaut",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "устраняю",
+        "forms": "неисправность"
+      },
+      "examples": [
+        {
+          "text": "Мастер устраняет неисправность.",
+          "fr": "Le technicien répare la panne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.rasprostranyat",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "распространять",
+      "fr": "diffuser, répandre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "распространяю",
+        "s3": "распространяет"
+      },
+      "examples": [
+        {
+          "text": "Газета распространяет новости.",
+          "fr": "Le journal diffuse des nouvelles."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.oprovergat-slukh",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "опровергать слух",
+      "fr": "démentir une rumeur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "опровергаю",
+        "forms": "слух"
+      },
+      "examples": [
+        {
+          "text": "Он опровергает слух.",
+          "fr": "Il dément une rumeur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.kommentirovat",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "комментировать",
+      "fr": "commenter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "комментирую"
+      },
+      "examples": [
+        {
+          "text": "Я комментирую статью.",
+          "fr": "Je commente l'article."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.dostovernyy",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "достоверный",
+      "fr": "fiable, authentique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "достоверная"
+      },
+      "examples": [
+        {
+          "text": "Это достоверная информация.",
+          "fr": "C'est une information fiable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.setevoy",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "сетевой",
+      "fr": "de réseau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "сетевая"
+      },
+      "examples": [
+        {
+          "text": "Это сетевое устройство.",
+          "fr": "C'est un appareil réseau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.konfidentsialnyy",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "конфиденциальный",
+      "fr": "confidentiel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "конфиденциальная"
+      },
+      "examples": [
+        {
+          "text": "Это конфиденциальная информация.",
+          "fr": "C'est une information confidentielle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias-c1.neispravnyy",
+      "level": "C1",
+      "tags": [
+        "theme:medias-c1"
+      ],
+      "text": "неисправный",
+      "fr": "défectueux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "неисправная"
+      },
+      "examples": [
+        {
+          "text": "Это неисправный прибор.",
+          "fr": "C'est un appareil défectueux."
+        }
+      ]
+    }
+  ]
+}

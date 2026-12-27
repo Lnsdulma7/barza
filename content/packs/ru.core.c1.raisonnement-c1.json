@@ -1,0 +1,1300 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.c1.raisonnement-c1",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Notions abstraites et raisonnement"
+    },
+    "level": "C1",
+    "tags": [
+      "theme:raisonnement-c1"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : vocabulaire C1 (russe standard, registre soutenu), sans leçon."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (2 relecteurs + rétro-traduction à l’aveugle, non natifs) : corrections appliquées (traductions, exemples, doublons)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.predposylka",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "предпосылка",
+      "fr": "prémisse, condition préalable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это важная предпосылка успеха.",
+          "fr": "C'est une condition préalable importante du succès."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.zakonomernost",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "закономерность",
+      "fr": "régularité, loi (tendance)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мы видим здесь закономерность.",
+          "fr": "Nous voyons ici une régularité."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.sut",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "суть",
+      "fr": "essence, fond",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Он сразу понял суть вопроса.",
+          "fr": "Il a tout de suite compris le fond de la question."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.aspekt",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "аспект",
+      "fr": "aspect",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это главный аспект проблемы.",
+          "fr": "C'est l'aspect principal du problème."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.kriteriy",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "критерий",
+      "fr": "critère",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Какой у вас критерий выбора?",
+          "fr": "Quel est votre critère de choix ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.posledstvie",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "последствие",
+      "fr": "conséquence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "У этого решения серьёзные последствия.",
+          "fr": "Cette décision a de graves conséquences."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.prichinnost",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "причинность",
+      "fr": "causalité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Учёный изучает причинность.",
+          "fr": "Le chercheur étudie la causalité."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.obosnovanie",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "обоснование",
+      "fr": "justification",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Нужно обоснование этого решения.",
+          "fr": "Il faut une justification de cette décision."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.dopushchenie",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "допущение",
+      "fr": "hypothèse de travail, supposition",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Это лишь допущение.",
+          "fr": "Ce n'est qu'une supposition."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.umozaklyuchenie",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "умозаключение",
+      "fr": "raisonnement, déduction",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Его умозаключение верно.",
+          "fr": "Sa déduction est juste."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.predrassudok",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "предрассудок",
+      "fr": "préjugé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это старый предрассудок.",
+          "fr": "C'est un vieux préjugé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.zabluzhdenie",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "заблуждение",
+      "fr": "erreur, idée fausse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Это распространённое заблуждение.",
+          "fr": "C'est une idée fausse très répandue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.nyuans",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "нюанс",
+      "fr": "nuance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Здесь важен каждый нюанс.",
+          "fr": "Ici, chaque nuance compte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.dvusmyslennost",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "двусмысленность",
+      "fr": "ambiguïté",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "В ответе есть двусмысленность.",
+          "fr": "Il y a une ambiguïté dans la réponse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.tselostnost",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "целостность",
+      "fr": "intégrité, unité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Важна целостность текста.",
+          "fr": "L'unité du texte est importante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.vzaimosvyaz",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "взаимосвязь",
+      "fr": "lien réciproque, corrélation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мы изучаем взаимосвязь явлений.",
+          "fr": "Nous étudions le lien entre les phénomènes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.sootnoshenie",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "соотношение",
+      "fr": "rapport, proportion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Соотношение сил изменилось.",
+          "fr": "Le rapport de forces a changé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.sovokupnost",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "совокупность",
+      "fr": "ensemble, somme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это совокупность факторов.",
+          "fr": "C'est un ensemble de facteurs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.pervoprichina",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "первопричина",
+      "fr": "cause première",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мы ищем первопричину сбоя.",
+          "fr": "Nous cherchons la cause première de la panne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.nesootvetstvie",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "несоответствие",
+      "fr": "décalage, non-conformité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Между словами и делами видно явное несоответствие.",
+          "fr": "On voit un net décalage entre les paroles et les actes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.preemstvennost",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "преемственность",
+      "fr": "continuité, filiation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Нужна преемственность поколений.",
+          "fr": "La continuité entre les générations est nécessaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.samoobladanie",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "самообладание",
+      "fr": "sang-froid",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Он сохранил самообладание.",
+          "fr": "Il a gardé son sang-froid."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.bespristrastnost",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "беспристрастность",
+      "fr": "impartialité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Судья показал беспристрастность.",
+          "fr": "Le juge a montré de l'impartialité."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.dobrosovestnost",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "добросовестность",
+      "fr": "conscience professionnelle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Её добросовестность все ценят.",
+          "fr": "Tout le monde apprécie sa conscience professionnelle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.dalnovidnost",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "дальновидность",
+      "fr": "clairvoyance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это признак дальновидности.",
+          "fr": "C'est un signe de clairvoyance."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.osmotritelnost",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "осмотрительность",
+      "fr": "prudence, circonspection",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Нужна особая осмотрительность.",
+          "fr": "Une circonspection particulière est nécessaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.nepredvzyatost",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "непредвзятость",
+      "fr": "absence de parti pris",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ценю его непредвзятость.",
+          "fr": "J'apprécie son absence de parti pris."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.obosnovyvat",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "обосновывать",
+      "fr": "justifier, argumenter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "обосновываю"
+      },
+      "examples": [
+        {
+          "text": "Я обосновываю своё мнение.",
+          "fr": "Je justifie mon opinion."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.oprovergat",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "опровергать",
+      "fr": "réfuter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "опровергаю"
+      },
+      "examples": [
+        {
+          "text": "Я опровергаю эту гипотезу.",
+          "fr": "Je réfute cette hypothèse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.podtverzhdat",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "подтверждать",
+      "fr": "confirmer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "подтверждаю"
+      },
+      "examples": [
+        {
+          "text": "Я подтверждаю его слова.",
+          "fr": "Je confirme ses propos."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.uchityvat",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "учитывать",
+      "fr": "prendre en compte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "учитываю"
+      },
+      "examples": [
+        {
+          "text": "Я учитываю все факторы.",
+          "fr": "Je prends en compte tous les facteurs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.podrazumevat",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "подразумевать",
+      "fr": "sous-entendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "подразумеваю"
+      },
+      "examples": [
+        {
+          "text": "Под этим я подразумеваю другое.",
+          "fr": "Par là, j'entends autre chose."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.upuskat",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "упускать",
+      "fr": "laisser échapper, omettre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "упускаю",
+        "s2": "упускаешь"
+      },
+      "examples": [
+        {
+          "text": "Ты упускаешь важную деталь.",
+          "fr": "Tu omets un détail important."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.preuvelichivat",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "преувеличивать",
+      "fr": "exagérer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "преувеличиваю"
+      },
+      "examples": [
+        {
+          "text": "Я не преувеличиваю.",
+          "fr": "Je n'exagère pas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.priumenshat",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "приуменьшать",
+      "fr": "minimiser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "приуменьшаю"
+      },
+      "examples": [
+        {
+          "text": "Я не приуменьшаю проблему.",
+          "fr": "Je ne minimise pas le problème."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.sopostavlyat",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "сопоставлять",
+      "fr": "comparer, confronter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "сопоставляю"
+      },
+      "examples": [
+        {
+          "text": "Я сопоставляю два текста.",
+          "fr": "Je confronte deux textes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.razgranichivat",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "разграничивать",
+      "fr": "délimiter, distinguer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "разграничиваю"
+      },
+      "examples": [
+        {
+          "text": "Я разграничиваю понятия.",
+          "fr": "Je distingue les notions."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.vytekat",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "вытекать",
+      "fr": "découler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "вытекаю",
+        "s3": "вытекает"
+      },
+      "examples": [
+        {
+          "text": "Из этого вытекает вывод.",
+          "fr": "Une conclusion en découle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.neodnoznachnyy",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "неоднозначный",
+      "fr": "ambigu, contrasté",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "неоднозначная"
+      },
+      "examples": [
+        {
+          "text": "Результат неоднозначный.",
+          "fr": "Le résultat est contrasté."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.pravdopodobnyy",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "правдоподобный",
+      "fr": "vraisemblable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "правдоподобная"
+      },
+      "examples": [
+        {
+          "text": "Это правдоподобный рассказ.",
+          "fr": "C'est un récit vraisemblable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.nesostoyatelnyy",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "несостоятельный",
+      "fr": "infondé, insoutenable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "несостоятельная"
+      },
+      "examples": [
+        {
+          "text": "Это несостоятельный довод.",
+          "fr": "C'est un argument insoutenable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.printsipialnyy",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "принципиальный",
+      "fr": "de principe, fondamental",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "принципиальная"
+      },
+      "examples": [
+        {
+          "text": "Это принципиальный вопрос.",
+          "fr": "C'est une question de principe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.kosvennyy",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "косвенный",
+      "fr": "indirect",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "косвенная"
+      },
+      "examples": [
+        {
+          "text": "Это косвенное доказательство.",
+          "fr": "C'est une preuve indirecte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.poverkhnostnyy",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "поверхностный",
+      "fr": "superficiel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "поверхностная"
+      },
+      "examples": [
+        {
+          "text": "У него поверхностное знание.",
+          "fr": "Il a une connaissance superficielle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.vsestoronniy",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "всесторонний",
+      "fr": "approfondi, sous tous les angles",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "всесторонняя"
+      },
+      "examples": [
+        {
+          "text": "Нужен всесторонний анализ.",
+          "fr": "Une analyse complète est nécessaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.obektivnyy",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "объективный",
+      "fr": "objectif",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "объективная"
+      },
+      "examples": [
+        {
+          "text": "Она даёт объективную оценку.",
+          "fr": "Elle donne une évaluation objective."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.nesomnenno",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "несомненно",
+      "fr": "sans aucun doute",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Это несомненно важно.",
+          "fr": "C'est sans aucun doute important."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.po-suti",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "по сути",
+      "fr": "au fond",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "По сути, он прав.",
+          "fr": "Au fond, il a raison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.vsledstvie",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "вследствие",
+      "fr": "à cause de, par suite de",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "préposition",
+      "examples": [
+        {
+          "text": "Вследствие дождя матч отменили.",
+          "fr": "À cause de la pluie, le match a été annulé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.otchasti",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "отчасти",
+      "fr": "en partie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Он отчасти прав.",
+          "fr": "Il a en partie raison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.razumeetsya",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "разумеется",
+      "fr": "bien entendu",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Разумеется, я приду.",
+          "fr": "Bien entendu, je viendrai."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.yakoby",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "якобы",
+      "fr": "soi-disant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Он якобы болен.",
+          "fr": "Il est soi-disant malade."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.raisonnement-c1.poprostu",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "попросту",
+      "fr": "tout simplement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Он попросту забыл.",
+          "fr": "Il a tout simplement oublié."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.raisonnement-c1.prinimat-vo-vnimanie",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "принимать во внимание",
+      "fr": "prendre en considération",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Прошу принять во внимание мои слова.",
+          "fr": "Je vous prie de prendre mes propos en considération."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.raisonnement-c1.iskhodit-iz-togo-chto",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "исходить из того, что",
+      "fr": "partir du principe que",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Я исхожу из того, что он придёт.",
+          "fr": "Je pars du principe qu'il viendra."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.raisonnement-c1.v-silu-obstoyatelstv",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "в силу обстоятельств",
+      "fr": "en raison des circonstances",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "В силу обстоятельств я уезжаю.",
+          "fr": "En raison des circonstances, je pars."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.raisonnement-c1.vo-vsyakom-sluchae",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "во всяком случае",
+      "fr": "en tout cas",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Во всяком случае, я попробую.",
+          "fr": "En tout cas, j'essaierai."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.raisonnement-c1.kak-by-to-ni-bylo",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "как бы то ни было",
+      "fr": "quoi qu'il en soit",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Как бы то ни было, я рад.",
+          "fr": "Quoi qu'il en soit, je suis content."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.raisonnement-c1.rech-idet-o",
+      "level": "C1",
+      "tags": [
+        "theme:raisonnement-c1"
+      ],
+      "text": "речь идёт о",
+      "fr": "il s'agit de",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Речь идёт о важном деле.",
+          "fr": "Il s'agit d'une affaire importante."
+        }
+      ]
+    }
+  ]
+}

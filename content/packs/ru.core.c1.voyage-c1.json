@@ -1,0 +1,656 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.c1.voyage-c1",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Voyage, ville et déplacements avancés"
+    },
+    "level": "C1",
+    "tags": [
+      "theme:voyage-c1"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : vocabulaire C1 (russe standard, registre soutenu), sans leçon."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (2 relecteurs + rétro-traduction à l’aveugle, non natifs) : corrections appliquées (traductions, exemples, doublons)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.otpravlenie",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "отправление",
+      "fr": "départ (train)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Отправление в шесть утра.",
+          "fr": "Le départ est à six heures du matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.pribytie",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "прибытие",
+      "fr": "arrivée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Прибытие поезда в десять.",
+          "fr": "L'arrivée du train est à dix heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.perron",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "перрон",
+      "fr": "quai",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Поезд стоит у перрона.",
+          "fr": "Le train est à quai."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.provodnik",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "проводник",
+      "fr": "chef de voiture (train)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Проводник принёс чай.",
+          "fr": "Le chef de voiture a apporté du thé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.putevka",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "путёвка",
+      "fr": "voyage organisé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мы купили путёвку.",
+          "fr": "Nous avons acheté un voyage organisé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.ekskursovod",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "экскурсовод",
+      "fr": "guide",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Экскурсовод рассказал о соборе.",
+          "fr": "Le guide a parlé de la cathédrale."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.tupik",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "тупик",
+      "fr": "impasse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Улица кончается тупиком.",
+          "fr": "La rue se termine en impasse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.podzemnyy-perekhod",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "подземный переход",
+      "fr": "passage souterrain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мы идём через подземный переход.",
+          "fr": "Nous passons par le passage souterrain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.lestnichnaya-kletka",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "лестничная клетка",
+      "fr": "cage d'escalier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "На лестничной клетке темно.",
+          "fr": "Il fait sombre dans la cage d'escalier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.antresol",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "антресоль",
+      "fr": "placard en hauteur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Вещи лежат на антресоли.",
+          "fr": "Les affaires sont rangées dans le placard du haut."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.kvartplata",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "квартплата",
+      "fr": "loyer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Квартплата растёт.",
+          "fr": "Le loyer augmente."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.prilavok",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "прилавок",
+      "fr": "étal, comptoir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "На прилавке лежат яблоки.",
+          "fr": "Des pommes sont sur l'étal."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.otpravlyatsya",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "отправляться",
+      "fr": "partir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "отправляюсь",
+        "s3": "отправляется"
+      },
+      "examples": [
+        {
+          "text": "Поезд отправляется в шесть.",
+          "fr": "Le train part à six heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.pribyvat",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "прибывать",
+      "fr": "arriver (train)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "прибываю",
+        "s3": "прибывает"
+      },
+      "examples": [
+        {
+          "text": "Поезд прибывает в десять.",
+          "fr": "Le train arrive à dix heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.peresazhivatsya",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "пересаживаться",
+      "fr": "changer (de train)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "пересаживаюсь"
+      },
+      "examples": [
+        {
+          "text": "Я пересаживаюсь в Москве.",
+          "fr": "Je change de train à Moscou."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.orientirovatsya",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "ориентироваться",
+      "fr": "se repérer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "ориентируюсь"
+      },
+      "examples": [
+        {
+          "text": "Я ориентируюсь по карте.",
+          "fr": "Je me repère avec la carte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.bluzhdat",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "блуждать",
+      "fr": "errer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "блуждаю"
+      },
+      "examples": [
+        {
+          "text": "Я блуждаю по улицам.",
+          "fr": "J'erre dans les rues."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.svorachivat",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "сворачивать",
+      "fr": "tourner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "сворачиваю"
+      },
+      "examples": [
+        {
+          "text": "Я сворачиваю направо.",
+          "fr": "Je tourne à droite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.proezzhat",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "проезжать",
+      "fr": "passer (en véhicule)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "проезжаю"
+      },
+      "examples": [
+        {
+          "text": "Я проезжаю мост.",
+          "fr": "Je passe le pont."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.fotografirovatsya",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "фотографироваться",
+      "fr": "se faire photographier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "фотографируюсь"
+      },
+      "examples": [
+        {
+          "text": "Я фотографируюсь у собора.",
+          "fr": "Je me fais photographier devant la cathédrale."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.torgovatsya",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "торговаться",
+      "fr": "marchander",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "торгуюсь"
+      },
+      "examples": [
+        {
+          "text": "Я торгуюсь с продавцом.",
+          "fr": "Je marchande avec le vendeur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.mnogolyudnyy",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "многолюдный",
+      "fr": "très fréquenté",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "многолюдная"
+      },
+      "examples": [
+        {
+          "text": "Это многолюдная улица.",
+          "fr": "C'est une rue très fréquentée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.bezlyudnyy",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "безлюдный",
+      "fr": "désert",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "безлюдная"
+      },
+      "examples": [
+        {
+          "text": "Площадь была безлюдной.",
+          "fr": "La place était déserte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.ozhivlennyy",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "оживлённый",
+      "fr": "animé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "оживлённая"
+      },
+      "examples": [
+        {
+          "text": "Это оживлённая улица.",
+          "fr": "C'est une rue animée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.tsentralnyy",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "центральный",
+      "fr": "central",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "центральная"
+      },
+      "examples": [
+        {
+          "text": "Это центральный вокзал.",
+          "fr": "C'est la gare centrale."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.okrainnyy",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "окраинный",
+      "fr": "excentré",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "окраинная"
+      },
+      "examples": [
+        {
+          "text": "Это окраинный район.",
+          "fr": "C'est un quartier périphérique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.pryamoy",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "прямой",
+      "fr": "direct, droit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "прямая"
+      },
+      "examples": [
+        {
+          "text": "Это прямой поезд.",
+          "fr": "C'est un train direct."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage-c1.gostinichnyy",
+      "level": "C1",
+      "tags": [
+        "theme:voyage-c1"
+      ],
+      "text": "гостиничный",
+      "fr": "d'hôtel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "гостиничная"
+      },
+      "examples": [
+        {
+          "text": "Это гостиничный номер.",
+          "fr": "C'est une chambre d'hôtel."
+        }
+      ]
+    }
+  ]
+}
