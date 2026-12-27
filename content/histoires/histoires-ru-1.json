@@ -1,0 +1,616 @@
+{
+  "version": "1.0.0",
+  "note": "Histoires graduées A1 en russe (Léo en Russie). Texte appris sous `text`. Relecture indépendante (non native) faite et corrigée.",
+  "stories": [
+    {
+      "id": "hist.a1.ru-mikhailovskoe",
+      "level": "A1",
+      "title": "Утро в Михайловском",
+      "titleFr": "Un matin à Mikhaïlovskoïe",
+      "titleEn": "A morning in Mikhailovskoye",
+      "where": {
+        "fr": "Mikhaïlovskoïe",
+        "en": "Mikhailovskoye"
+      },
+      "ally": "timofei",
+      "tags": [
+        "theme:salutations"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Sous le chêne",
+            "en": "Under the oak"
+          },
+          "text": "Утро в Михайловском. Тимофей сидит под большим [дубом] и читает [книгу].",
+          "fr": "C’est le matin à Mikhaïlovskoïe. Timofeï est assis sous un grand chêne et lit un livre."
+        },
+        {
+          "who": "leo",
+          "text": "[Здравствуйте]! [Меня зовут] Лео.",
+          "fr": "Bonjour ! Je m’appelle Léo.",
+          "mood": "content"
+        },
+        {
+          "who": "timofei",
+          "text": "[Привет], Лео! Я Тимофей. [Очень приятно].",
+          "fr": "Salut, Léo ! Je suis Timofeï. Enchanté.",
+          "mood": "content"
+        },
+        {
+          "who": "leo",
+          "text": "Я из Франции. Я немного говорю по-русски.",
+          "fr": "Je viens de France. Je parle un peu russe."
+        },
+        {
+          "who": "timofei",
+          "text": "Хорошо! Это большой дуб. Здесь живёт Кот учёный.",
+          "fr": "Très bien ! C’est un grand chêne. Le Chat savant vit ici.",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "Кот? Это [сказка]?",
+          "fr": "Un chat ? C’est un conte ?",
+          "mood": "surpris"
+        },
+        {
+          "who": "timofei",
+          "text": "Да, это сказка! Здесь все любят книги и чай.",
+          "fr": "Oui, c’est un conte ! Ici, tout le monde aime les livres et le thé.",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "Léo sourit",
+            "en": "Léo smiles"
+          },
+          "text": "Лео улыбается. Ему здесь нравится.",
+          "fr": "Léo sourit. Il se plaît ici."
+        }
+      ],
+      "words": {
+        "дубом": {
+          "fr": "chêne (sous le chêne)",
+          "en": "oak (under the oak)"
+        },
+        "книгу": {
+          "fr": "livre (complément)",
+          "en": "book (object)"
+        },
+        "здравствуйте": {
+          "fr": "bonjour (poli)",
+          "en": "hello (polite)",
+          "ref": "exp.ru.salutations.zdravstvuyte"
+        },
+        "меня зовут": {
+          "fr": "je m’appelle",
+          "en": "my name is",
+          "ref": "exp.ru.salutations.menya-zovut"
+        },
+        "привет": {
+          "fr": "salut",
+          "en": "hi",
+          "ref": "exp.ru.salutations.privet"
+        },
+        "очень приятно": {
+          "fr": "enchanté(e)",
+          "en": "nice to meet you",
+          "ref": "exp.ru.salutations.ochen-priyatno"
+        },
+        "сказка": {
+          "fr": "conte",
+          "en": "tale"
+        }
+      },
+      "questions": [
+        {
+          "q": "Где сидит Тимофей?",
+          "fr": "Où est assis Timofeï ?",
+          "options": [
+            "Под большим дубом.",
+            "В доме.",
+            "На вокзале.",
+            "У озера."
+          ],
+          "proof": "сидит под большим"
+        },
+        {
+          "q": "Что читает Тимофей?",
+          "fr": "Que lit Timofeï ?",
+          "options": [
+            "Книгу.",
+            "Письмо.",
+            "Газету.",
+            "Карту."
+          ],
+          "proof": "читает книгу"
+        },
+        {
+          "q": "Откуда Лео?",
+          "fr": "D’où vient Léo ?",
+          "options": [
+            "Из Франции.",
+            "Из Москвы.",
+            "Из Казани.",
+            "Из Пскова."
+          ],
+          "proof": "Я из Франции"
+        },
+        {
+          "q": "Кто живёт здесь?",
+          "fr": "Qui vit ici ?",
+          "options": [
+            "Кот учёный.",
+            "Баба-яга.",
+            "Домовой.",
+            "Леший."
+          ],
+          "proof": "Здесь живёт Кот учёный"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    },
+    {
+      "id": "hist.a1.ru-chay",
+      "level": "A1",
+      "title": "Чай у Зои",
+      "titleFr": "Le thé chez Zoïa",
+      "titleEn": "Tea at Zoya’s",
+      "where": {
+        "fr": "Koukoboï",
+        "en": "Kukoboy"
+      },
+      "ally": "zoia",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Chez Zoïa",
+            "en": "At Zoya’s"
+          },
+          "text": "Вечер в Кукобое. Лео и Арина идут к Зое. У Зои есть самовар.",
+          "fr": "C’est le soir à Koukoboï. Léo et Arina vont chez Zoïa. Zoïa a un samovar."
+        },
+        {
+          "who": "zoia",
+          "text": "[Добро пожаловать]! Садитесь, пейте [чай].",
+          "fr": "Bienvenue ! Asseyez-vous, buvez du thé.",
+          "mood": "content"
+        },
+        {
+          "who": "arina",
+          "text": "[Спасибо], Зоя! Какой красивый самовар!",
+          "fr": "Merci, Zoïa ! Quel beau samovar !",
+          "mood": "content"
+        },
+        {
+          "who": "zoia",
+          "text": "Вот [хлеб], [сыр] и [пельмени]. Ешьте!",
+          "fr": "Voici du pain, du fromage et des pelmenis. Mangez !"
+        },
+        {
+          "who": "leo",
+          "text": "[Очень вкусно]! Большое спасибо.",
+          "fr": "C’est délicieux ! Merci beaucoup.",
+          "mood": "content"
+        },
+        {
+          "who": "zoia",
+          "text": "Не за что. Приходите ещё.",
+          "fr": "De rien. Revenez bientôt."
+        },
+        {
+          "title": {
+            "fr": "Le thé",
+            "en": "The tea"
+          },
+          "text": "Они пьют чай и говорят. Это хороший вечер.",
+          "fr": "Ils boivent du thé et bavardent. C’est une bonne soirée."
+        },
+        {
+          "title": {
+            "fr": "La nuit",
+            "en": "The night"
+          },
+          "text": "Лео идёт спать. Зоя говорит: [Спокойной ночи]!",
+          "fr": "Léo va dormir. Zoïa dit : « Bonne nuit ! »"
+        }
+      ],
+      "words": {
+        "добро пожаловать": {
+          "fr": "bienvenue",
+          "en": "welcome",
+          "ref": "exp.ru.salutations.dobro-pozhalovat"
+        },
+        "чай": {
+          "fr": "thé",
+          "en": "tea",
+          "ref": "voc.ru.alphabet.chay"
+        },
+        "спасибо": {
+          "fr": "merci",
+          "en": "thank you",
+          "ref": "exp.ru.salutations.spasibo"
+        },
+        "хлеб": {
+          "fr": "pain",
+          "en": "bread",
+          "ref": "voc.ru.nourriture.khleb"
+        },
+        "сыр": {
+          "fr": "fromage",
+          "en": "cheese",
+          "ref": "voc.ru.nourriture.syr"
+        },
+        "пельмени": {
+          "fr": "pelmenis (raviolis russes)",
+          "en": "pelmeni (Russian dumplings)",
+          "ref": "voc.ru.nourriture.pelmeni"
+        },
+        "очень вкусно": {
+          "fr": "c’est délicieux",
+          "en": "it is delicious",
+          "ref": "exp.ru.nourriture.ochen-vkusno"
+        },
+        "спокойной ночи": {
+          "fr": "bonne nuit",
+          "en": "good night",
+          "ref": "exp.ru.salutations.spokoynoy-nochi"
+        }
+      },
+      "questions": [
+        {
+          "q": "К кому идут Лео и Арина?",
+          "fr": "Chez qui vont Léo et Arina ?",
+          "options": [
+            "К Зое.",
+            "К Ринату.",
+            "К Тимофею.",
+            "К Ольге."
+          ],
+          "proof": "идут к Зое"
+        },
+        {
+          "q": "Что у Зои есть?",
+          "fr": "Qu’est-ce que Zoïa a chez elle ?",
+          "options": [
+            "Самовар.",
+            "Телевизор.",
+            "Велосипед.",
+            "Лодка."
+          ],
+          "proof": "У Зои есть самовар"
+        },
+        {
+          "q": "Что пьют Лео и Арина?",
+          "fr": "Que boivent Léo et Arina ?",
+          "options": [
+            "Чай.",
+            "Молоко.",
+            "Воду.",
+            "Сок."
+          ],
+          "proof": "Они пьют чай"
+        },
+        {
+          "q": "Что говорит Лео?",
+          "fr": "Que dit Léo ?",
+          "options": [
+            "Очень вкусно!",
+            "Мне плохо.",
+            "Мне холодно.",
+            "Я не знаю."
+          ],
+          "proof": "Очень вкусно"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    },
+    {
+      "id": "hist.a1.ru-kostroma",
+      "level": "A1",
+      "title": "Холодный день",
+      "titleFr": "Un jour de froid à Kostroma",
+      "titleEn": "A cold day in Kostroma",
+      "where": {
+        "fr": "Kostroma",
+        "en": "Kostroma"
+      },
+      "ally": "arina",
+      "tags": [
+        "theme:meteo"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "La neige",
+            "en": "The snow"
+          },
+          "text": "В Костроме зима. Идёт [снег]. Арина идёт по улице в тёплой [куртке].",
+          "fr": "C’est l’hiver à Kostroma. Il neige. Arina marche dans la rue, vêtue d’une veste chaude."
+        },
+        {
+          "who": "leo",
+          "text": "[Привет], Арина! [Мне холодно].",
+          "fr": "Salut, Arina ! J’ai froid.",
+          "mood": "pensif"
+        },
+        {
+          "who": "arina",
+          "text": "Надень [шапку] и [шарф]. Вот [перчатки].",
+          "fr": "Mets un bonnet et une écharpe. Voici des gants.",
+          "mood": "content"
+        },
+        {
+          "who": "leo",
+          "text": "Спасибо! Теперь мне тепло.",
+          "fr": "Merci ! Maintenant, j’ai chaud.",
+          "mood": "content"
+        },
+        {
+          "who": "arina",
+          "text": "Пойдём на реку! Там лёд, и я катаюсь на коньках.",
+          "fr": "Allons à la rivière ! Il y a de la glace là-bas, et je fais du patin à glace.",
+          "mood": "content"
+        },
+        {
+          "who": "leo",
+          "text": "Мне тоже нравится зима!",
+          "fr": "Moi aussi, j’aime l’hiver !",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "Sur la Volga",
+            "en": "On the Volga"
+          },
+          "text": "Лео и Арина идут на реку. Арина смеётся. Светит [солнце], и снег блестит.",
+          "fr": "Léo et Arina vont à la rivière. Le soleil brille et la neige scintille."
+        }
+      ],
+      "words": {
+        "снег": {
+          "fr": "neige",
+          "en": "snow",
+          "ref": "voc.ru.meteo.sneg"
+        },
+        "куртке": {
+          "fr": "veste (dans une veste)",
+          "en": "jacket (in a jacket)",
+          "ref": "voc.ru.vetements.kurtka"
+        },
+        "привет": {
+          "fr": "salut",
+          "en": "hi",
+          "ref": "exp.ru.salutations.privet"
+        },
+        "мне холодно": {
+          "fr": "j’ai froid",
+          "en": "I am cold",
+          "ref": "exp.ru.meteo.mne-kholodno"
+        },
+        "шапку": {
+          "fr": "bonnet",
+          "en": "hat",
+          "ref": "voc.ru.vetements.shapka"
+        },
+        "шарф": {
+          "fr": "écharpe",
+          "en": "scarf",
+          "ref": "voc.ru.vetements.sharf"
+        },
+        "перчатки": {
+          "fr": "gants",
+          "en": "gloves",
+          "ref": "voc.ru.vetements.perchatki"
+        },
+        "солнце": {
+          "fr": "soleil",
+          "en": "sun",
+          "ref": "voc.ru.meteo.solntse"
+        }
+      },
+      "questions": [
+        {
+          "q": "Какое сейчас время года?",
+          "fr": "Quelle saison est-ce ?",
+          "options": [
+            "Зима.",
+            "Лето.",
+            "Осень.",
+            "Весна."
+          ],
+          "proof": "В Костроме зима"
+        },
+        {
+          "q": "Что говорит Лео?",
+          "fr": "Que dit Léo ?",
+          "options": [
+            "Мне холодно.",
+            "Мне жарко.",
+            "Я хочу есть.",
+            "Мне плохо."
+          ],
+          "proof": "Мне холодно"
+        },
+        {
+          "q": "Что Арина даёт Лео?",
+          "fr": "Que donne Arina à Léo ?",
+          "options": [
+            "Шапку, шарф и перчатки.",
+            "Платье и юбку.",
+            "Футболку и джинсы.",
+            "Только куртку."
+          ],
+          "proof": "Вот перчатки"
+        },
+        {
+          "q": "Куда идут Лео и Арина?",
+          "fr": "Où vont Léo et Arina ?",
+          "options": [
+            "На реку.",
+            "На рынок.",
+            "На вокзал.",
+            "Домой."
+          ],
+          "proof": "идут на реку"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    },
+    {
+      "id": "hist.a1.ru-vokzal",
+      "level": "A1",
+      "title": "Билет до Москвы",
+      "titleFr": "Un billet pour Moscou",
+      "titleEn": "A ticket to Moscow",
+      "where": {
+        "fr": "Iaroslavl",
+        "en": "Yaroslavl"
+      },
+      "ally": "rinat",
+      "tags": [
+        "theme:transports"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "À la gare",
+            "en": "At the station"
+          },
+          "text": "Ринат стоит на вокзале. Он хочет купить билет до Москвы.",
+          "fr": "Rinat est à la gare. Il veut acheter un billet pour Moscou."
+        },
+        {
+          "who": "rinat",
+          "text": "[Здравствуйте]! [Один билет до Москвы], пожалуйста.",
+          "fr": "Bonjour ! Un billet pour Moscou, s’il vous plaît."
+        },
+        {
+          "who": "olga",
+          "text": "Вот ваш [билет]. [Поезд] отправляется в десять часов.",
+          "fr": "Voici votre billet. Le train part à dix heures."
+        },
+        {
+          "who": "rinat",
+          "text": "Спасибо! Где платформа?",
+          "fr": "Merci ! Où est le quai ?",
+          "mood": "pensif"
+        },
+        {
+          "who": "olga",
+          "text": "Платформа номер три. Идите [прямо] и [направо].",
+          "fr": "Quai numéro trois. Allez tout droit, puis à droite."
+        },
+        {
+          "who": "rinat",
+          "text": "Большое спасибо! До свидания!",
+          "fr": "Merci beaucoup ! Au revoir !",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "Sur le quai",
+            "en": "On the platform"
+          },
+          "text": "Ринат идёт на платформу. Он очень рад. Он любит ездить на поезде и смотреть в окно.",
+          "fr": "Rinat va sur le quai. Il est très content. Il aime voyager en train et regarder par la fenêtre."
+        }
+      ],
+      "words": {
+        "здравствуйте": {
+          "fr": "bonjour (poli)",
+          "en": "hello (polite)",
+          "ref": "exp.ru.salutations.zdravstvuyte"
+        },
+        "один билет до москвы": {
+          "fr": "un billet pour Moscou",
+          "en": "one ticket to Moscow",
+          "ref": "exp.ru.transports.odin-bilet-do"
+        },
+        "билет": {
+          "fr": "billet",
+          "en": "ticket",
+          "ref": "voc.ru.alphabet.bilet"
+        },
+        "поезд": {
+          "fr": "train",
+          "en": "train",
+          "ref": "voc.ru.lieux.poezd"
+        },
+        "прямо": {
+          "fr": "tout droit",
+          "en": "straight ahead",
+          "ref": "voc.ru.lieux.pryamo"
+        },
+        "направо": {
+          "fr": "à droite",
+          "en": "to the right",
+          "ref": "voc.ru.lieux.napravo"
+        }
+      },
+      "questions": [
+        {
+          "q": "Где стоит Ринат?",
+          "fr": "Où se tient Rinat ?",
+          "options": [
+            "На вокзале.",
+            "На почте.",
+            "На рынке.",
+            "На площади."
+          ],
+          "proof": "стоит на вокзале"
+        },
+        {
+          "q": "Куда едет Ринат?",
+          "fr": "Où va Rinat ?",
+          "options": [
+            "В Москву.",
+            "В Казань.",
+            "В Кострому.",
+            "В Палех."
+          ],
+          "proof": "билет до Москвы"
+        },
+        {
+          "q": "Во сколько отправляется поезд?",
+          "fr": "À quelle heure part le train ?",
+          "options": [
+            "В десять часов.",
+            "В три часа.",
+            "В пять часов.",
+            "В семь часов."
+          ],
+          "proof": "в десять часов"
+        },
+        {
+          "q": "Какой номер платформы?",
+          "fr": "Quel est le numéro du quai ?",
+          "options": [
+            "Три.",
+            "Пять.",
+            "Два.",
+            "Десять."
+          ],
+          "proof": "номер три"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    }
+  ]
+}
