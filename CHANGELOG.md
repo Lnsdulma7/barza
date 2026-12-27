@@ -1,8 +1,12 @@
 # Changelog
 
-## 0.285.6 — 2026-12-27 — Allemand B2 : médecine, habitat, alimentation, caractère
+## 0.285.7 — 2026-12-27 — Allemand B2 : médecine, habitat, alimentation, caractère
 
 - Allemand B2 lot 2 : 4 packs (médecine, habitat, alimentation, caractère), 88 entrées (masqué).
+
+## 0.285.6 — 2026-12-27 — Italien : packs B1 Médias et Environnement
+
+- Deux packs B1 en italien (45 entrées) avec deux leçons (le passif, les pronoms relatifs) ; relus par un agent indépendant. L'italien reste caché.
 
 ## 0.285.5 — 2026-12-27 — Allemand : icônes de fêtes redessinées
 
