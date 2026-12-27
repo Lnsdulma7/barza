@@ -17,6 +17,10 @@ export const grammaireMoteur = {
     estiempos: { title: 'Tenses', summary: 'Present, past, future: when and how things happen.', topics: 'past tenses, imperfect, future, perfect' },
     esmodo: { title: 'If, subjunctive and imperative', summary: 'Commands, wishes and hypotheses.', topics: 'imperative, subjunctive, conditional' },
     esestructuras: { title: 'Comparing, linking, pronouns', summary: 'Comparisons, pronouns, por and para, linking words.', topics: 'comparativos, pronombres, por/para' },
+    debase: { title: 'German basics', summary: 'Sein, haben, articles, the basic cases, the time, places.', topics: 'sein, haben, der/die/das, accusative' },
+    detiempos: { title: 'Tenses', summary: 'Present, past, future: when and how things happen.', topics: 'Perfekt, Präteritum, Futur' },
+    demodo: { title: 'If, subjunctive and imperative', summary: 'Commands, wishes and hypotheses.', topics: 'Imperativ, Konjunktiv II, conditional' },
+    destructuren: { title: 'Cases, word order, linking', summary: 'Dative, genitive, verb-final clauses, relative clauses and linking words.', topics: 'Dativ, Genitiv, Nebensatz, Relativsatz' },
   },
   instructions: {
     cloze: 'Complete the sentence',

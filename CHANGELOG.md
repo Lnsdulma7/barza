@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.272.0 — 2026-12-27 — Allemand, socle et pack Salutations (masqué)
+
+- Allemand (langue encore cachée : pas dans Réglages) : phrases de Barza en allemand, thèmes de grammaire, lexiques, pack Salutations A1 (50 mots et expressions, leçon « sein », 6 exercices) ; relecture indépendante faite.
+
 ## 0.271.0 — 2026-12-26 — Examen, profil et ligue : corrections
 
 - Préparation d'examen : avec plusieurs sujets, on choisit son niveau (exercice qui ressemble au cours, ou test) pour chaque sujet, une page par sujet. Le plan du jour suit le niveau de chaque sujet.
