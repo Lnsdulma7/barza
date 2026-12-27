@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.288.4 — 2026-12-27 — Allemand B1 : redewendungen du quotidien
+
+- Allemand : 47 locutions B1 (expressions du quotidien, connecteurs de discours, souhaits). Relecture indépendante (agent relecteur, non natif).
+
 ## 0.288.3 — 2026-12-27 — Allemand A2 : verbes, adjectifs, lieu et politesse
 
 - Allemand : 108 entrées A2 (verbes du quotidien, adjectifs, lieu et direction, modaux et politesse). Relecture indépendante (agent relecteur, non natif).
