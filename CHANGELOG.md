@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.21 — 2026-12-27 — Allemand : scènes et histoires B2
+
+- Allemand B2 : 8 scènes et 3 histoires, relues par un agent indépendant.
+
 ## 0.285.20 — 2026-12-27 — Italien : packs B2 Gastronomie et Cinéma
 
 - Deux packs B2 en italien (46 entrées) ; relus par un agent indépendant. L'italien reste caché.
