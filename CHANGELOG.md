@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.272.0 — 2026-12-27 — Signaler une erreur
+
+- Sous « Continuer » dans les exercices (quiz, session du jour, marches, grammaire), un lien « Signaler une erreur » ouvre une feuille : motif, mot facultatif, puis envoi par e-mail ou copie du texte.
+- Le signalement est gardé sur le téléphone ; Réglages > Signalements permet de le renvoyer ou de le supprimer (non inclus dans la sauvegarde).
+
 ## 0.271.0 — 2026-12-26 — Examen, profil et ligue : corrections
 
 - Préparation d'examen : avec plusieurs sujets, on choisit son niveau (exercice qui ressemble au cours, ou test) pour chaque sujet, une page par sujet. Le plan du jour suit le niveau de chaque sujet.

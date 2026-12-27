@@ -1,4 +1,5 @@
 <script lang="ts">
+  import SignalerLien from '../signalement/SignalerLien.svelte'
   import { getTargetLang } from '../../engine/langs'
   import { t } from '../../i18n'
   import { tx, type Localized } from '../../engine/langs'
@@ -401,6 +402,7 @@
         </button>
         <div class="split" aria-hidden="true"></div>
         <button class="btn block big" onclick={next}>{t('commun.continuer')}</button>
+        <SignalerLien ctx={{ ecran: 'marche', itemId: q.itemId, attendu: attendu || undefined, donnee: donne || undefined }} />
         <!-- La perte de cœur passe après la bonne réponse (revue UX/UI) : on ne lit plus la sanction avant l'enseignement. -->
         {#if reste !== undefined}<PerteCoeur {reste} />{/if}
       </div>
