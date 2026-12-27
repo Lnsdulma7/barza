@@ -20,6 +20,7 @@ import skinsRoFile from '../../content/fetes/skins.json'
 import skinsEn from '../../content/fetes/skins.en.json'
 import skinsEs from '../../content/fetes/skins.es.json'
 import skinsDe from '../../content/fetes/skins.de.json'
+import skinsIt from '../../content/fetes/skins.it.json'
 import { BOOT_TARGET_LANG } from '../engine/langs'
 import { glossData } from '../engine/gloss'
 import { applySkin, chestKeyFete, feteReussie, grantSkins, parseFeteChest, rollFeteChest, skinsOf, skinsOfFete, storeSkin, type SkinDef } from '../engine/skins'
@@ -29,12 +30,12 @@ import { DEFAULT_BIRTHDAY, FETES, parseOccurrence } from './fetes-data'
 const skinsRo = glossData(skinsRoFile) // interface anglaise : noms en anglais
 
 /** Les 45 skins de fête du monde choisi (content/fetes/skins.json, ou skins.en.json pour l'anglais). */
-export const SKIN_DEFS = (BOOT_TARGET_LANG === 'en' ? skinsEn.skins : BOOT_TARGET_LANG === 'es' ? skinsEs.skins : BOOT_TARGET_LANG === 'de' ? skinsDe.skins : skinsRo.skins) as SkinDef[]
+export const SKIN_DEFS = (BOOT_TARGET_LANG === 'en' ? skinsEn.skins : BOOT_TARGET_LANG === 'es' ? skinsEs.skins : BOOT_TARGET_LANG === 'de' ? skinsDe.skins : BOOT_TARGET_LANG === 'it' ? skinsIt.skins : skinsRo.skins) as SkinDef[]
 /**
  * Tous les skins des deux mondes : un skin gagné dans l'autre monde garde son icône et son nom. Le monde courant passe en
  * dernier : pour les six identifiants partagés (anniversaire, Ziua Barzei), c'est son nom qui s'affiche.
  */
-const AUTRE_MONDE = ((BOOT_TARGET_LANG === 'en' ? [...skinsRo.skins, ...skinsEs.skins, ...skinsDe.skins] : BOOT_TARGET_LANG === 'es' ? [...skinsRo.skins, ...skinsEn.skins, ...skinsDe.skins] : BOOT_TARGET_LANG === 'de' ? [...skinsRo.skins, ...skinsEn.skins, ...skinsEs.skins] : [...skinsEn.skins, ...skinsEs.skins, ...skinsDe.skins]) as SkinDef[])
+const AUTRE_MONDE = ((BOOT_TARGET_LANG === 'en' ? [...skinsRo.skins, ...skinsEs.skins, ...skinsDe.skins, ...skinsIt.skins] : BOOT_TARGET_LANG === 'es' ? [...skinsRo.skins, ...skinsEn.skins, ...skinsDe.skins, ...skinsIt.skins] : BOOT_TARGET_LANG === 'de' ? [...skinsRo.skins, ...skinsEn.skins, ...skinsEs.skins, ...skinsIt.skins] : BOOT_TARGET_LANG === 'it' ? [...skinsRo.skins, ...skinsEn.skins, ...skinsEs.skins, ...skinsDe.skins] : [...skinsEn.skins, ...skinsEs.skins, ...skinsDe.skins, ...skinsIt.skins]) as SkinDef[])
 export const SKIN_BY_ID = new Map([...AUTRE_MONDE, ...SKIN_DEFS].map((d) => [d.id, d]))
 
 const SUPER = queteFile.cities.map((c) => c.superBoss)

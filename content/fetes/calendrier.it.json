@@ -1,0 +1,227 @@
+{
+  "fetes": [
+    {
+      "id": "befana",
+      "ro": "Epifania",
+      "fr": "Épiphanie (Befana)",
+      "salut": {
+        "ro": "Buona Epifania!",
+        "fr": "Bonne Épiphanie !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 1,
+        "jour": 6
+      },
+      "icone": "it-befana",
+      "pack": "it.fete.befana",
+      "ferie": true
+    },
+    {
+      "id": "sanvalentino",
+      "ro": "San Valentino",
+      "fr": "Saint-Valentin",
+      "salut": {
+        "ro": "Buon San Valentino!",
+        "fr": "Bonne Saint-Valentin !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 2,
+        "jour": 14
+      },
+      "icone": "valentine",
+      "pack": "it.fete.sanvalentino",
+      "ferie": false
+    },
+    {
+      "id": "carnevale",
+      "ro": "Martedì grasso",
+      "fr": "Mardi gras",
+      "salut": {
+        "ro": "Buon Carnevale!",
+        "fr": "Joyeux Carnaval !"
+      },
+      "date": {
+        "type": "paques-occ",
+        "decalage": -47
+      },
+      "icone": "it-carnevale",
+      "pack": "it.fete.carnevale",
+      "ferie": false,
+      "quand": {
+        "fr": "mardi, date mobile"
+      }
+    },
+    {
+      "id": "pasqua",
+      "ro": "Pasqua",
+      "fr": "Pâques",
+      "salut": {
+        "ro": "Buona Pasqua!",
+        "fr": "Joyeuses Pâques !"
+      },
+      "date": {
+        "type": "paques-occ",
+        "decalage": 0
+      },
+      "icone": "it-pasqua",
+      "pack": "it.fete.pasqua",
+      "ferie": true,
+      "quand": {
+        "fr": "dimanche, date mobile"
+      }
+    },
+    {
+      "id": "liberazione",
+      "ro": "Festa della Liberazione",
+      "fr": "Fête de la Libération",
+      "salut": {
+        "ro": "Buon 25 aprile!",
+        "fr": "Bon 25 avril !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 4,
+        "jour": 25
+      },
+      "icone": "it-liberazione",
+      "pack": "it.fete.liberazione",
+      "ferie": true
+    },
+    {
+      "id": "primomaggio",
+      "ro": "Primo Maggio",
+      "fr": "1er mai",
+      "salut": {
+        "ro": "Buon Primo Maggio!",
+        "fr": "Bon Premier Mai !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 5,
+        "jour": 1
+      },
+      "icone": "it-primomaggio",
+      "pack": "it.fete.primomaggio",
+      "ferie": true
+    },
+    {
+      "id": "repubblica",
+      "ro": "Festa della Repubblica",
+      "fr": "Fête de la République",
+      "salut": {
+        "ro": "Buona Festa della Repubblica!",
+        "fr": "Bonne fête de la République !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 6,
+        "jour": 2
+      },
+      "icone": "it-repubblica",
+      "pack": "it.fete.repubblica",
+      "ferie": true
+    },
+    {
+      "id": "ferragosto",
+      "ro": "Ferragosto",
+      "fr": "15 août (Ferragosto)",
+      "salut": {
+        "ro": "Buon Ferragosto!",
+        "fr": "Bon 15 août !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 8,
+        "jour": 15
+      },
+      "icone": "it-ferragosto",
+      "pack": "it.fete.ferragosto",
+      "ferie": true
+    },
+    {
+      "id": "ognissanti",
+      "ro": "Ognissanti",
+      "fr": "Toussaint",
+      "salut": {
+        "ro": "Ricordiamo chi non c'è più.",
+        "fr": "Souvenons-nous de ceux qui ne sont plus là."
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 11,
+        "jour": 1
+      },
+      "icone": "it-ognissanti",
+      "pack": "it.fete.ognissanti",
+      "ferie": true
+    },
+    {
+      "id": "natale",
+      "ro": "Natale",
+      "fr": "Noël",
+      "salut": {
+        "ro": "Buon Natale!",
+        "fr": "Joyeux Noël !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 12,
+        "jour": 25
+      },
+      "icone": "it-natale",
+      "pack": "it.fete.natale",
+      "ferie": true
+    },
+    {
+      "id": "capodanno",
+      "ro": "San Silvestro",
+      "fr": "Saint-Sylvestre",
+      "salut": {
+        "ro": "Buon anno!",
+        "fr": "Bonne année !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 12,
+        "jour": 31
+      },
+      "icone": "it-capodanno",
+      "pack": "it.fete.capodanno",
+      "ferie": false
+    },
+    {
+      "id": "anniversaire",
+      "ro": "Compleanno",
+      "fr": "Ton anniversaire",
+      "salut": {
+        "ro": "Buon compleanno!",
+        "fr": "Joyeux anniversaire !"
+      },
+      "date": {
+        "type": "anniversaire"
+      },
+      "icone": "anniversaire",
+      "pack": "it.fete.anniversaire",
+      "ferie": false
+    },
+    {
+      "id": "ziua-barza",
+      "ro": "Compleanno di Barza",
+      "fr": "Anniversaire de Barza",
+      "salut": {
+        "ro": "Buon compleanno, Barza!",
+        "fr": "Joyeux anniversaire, Barza !"
+      },
+      "date": {
+        "type": "fixe",
+        "mois": 12,
+        "jour": 9
+      },
+      "icone": "ziua-barza",
+      "pack": "it.fete.ziua-barza",
+      "ferie": false
+    }
+  ]
+}
