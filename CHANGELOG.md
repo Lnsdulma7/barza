@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.40 — 2026-12-27 — Allemand B2 : temps, quantités, propriétés
+
+- Allemand B2 lot 15 : 3 packs (temps et fréquence, quantités, propriétés), 68 entrées.
+
 ## 0.285.39 — 2026-12-27 — Allemand B2 : meubles, plein air, train, courses
 
 - Allemand B2 lot 14 : 4 packs (meubles et outils, plein air, train, courses), 72 entrées.
