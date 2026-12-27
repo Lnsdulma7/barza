@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.1 — 2026-12-27 — Italien : packs A2 Routine, Indéfinis et Directions
+
+- Trois packs A2 en italien (≈ 80 entrées) avec trois leçons (verbes réfléchis, négation double, impératif de politesse) ; relus par un agent indépendant. L'italien reste caché.
+
 ## 0.285.0 — 2026-12-27 — Russe : packs A2 Travail, Études, Logement, Achats
 
 - Russe (toujours masqué) : 4 packs A2 (travail, études et langues, logement, achats et paiement), 71 mots et expressions.
