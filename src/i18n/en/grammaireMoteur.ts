@@ -21,6 +21,10 @@ export const grammaireMoteur = {
     detiempos: { title: 'Tenses', summary: 'Present, past, future: when and how things happen.', topics: 'Perfekt, Präteritum, Futur' },
     demodo: { title: 'If, subjunctive and imperative', summary: 'Commands, wishes and hypotheses.', topics: 'Imperativ, Konjunktiv II, conditional' },
     destructuren: { title: 'Cases, word order, linking', summary: 'Dative, genitive, verb-final clauses, relative clauses and linking words.', topics: 'Dativ, Genitiv, Nebensatz, Relativsatz' },
+    itbase: { title: 'Italian basics', summary: 'Essere, avere, articles, articulated prepositions, the time, places.', topics: 'essere, avere, il/la, preposizioni articolate' },
+    ittempi: { title: 'Tenses', summary: 'Present, past, future: when and how things happen.', topics: 'passato prossimo, imperfetto, futuro' },
+    itmodo: { title: 'If, subjunctive and imperative', summary: 'Commands, wishes and hypotheses.', topics: 'imperativo, congiuntivo, condizionale' },
+    itstrutture: { title: 'Pronouns, word order, linking', summary: 'Pronouns, ci and ne, participle agreement, relative clauses and linking words.', topics: 'pronomi, ci/ne, relative' },
   },
   instructions: {
     cloze: 'Complete the sentence',

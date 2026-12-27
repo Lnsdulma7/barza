@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.277.4 — 2026-12-27 — Italien, socle et pack Salutations (masqué)
+
+- L'italien n'est pas encore proposé dans Réglages. Socle : phrases de Barza en italien (au « tu »), thèmes de grammaire, lexique et cognats, premier pack A1 « Salutations » (54 mots et expressions, une leçon sur *essere*, 8 exercices), relu par un agent indépendant.
+
 ## 0.277.3 — 2026-12-27 — Allemand : monnaie du monde allemand, le Mark
 
 - Le monde allemand a sa monnaie : le Mark (« marks » en français et en anglais), choix de Léo ; l’allemand reste masqué.
