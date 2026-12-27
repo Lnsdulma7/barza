@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { frNb } from '../../engine/histoires'
   import SignalerLien from '../signalement/SignalerLien.svelte'
   import { getTargetLang } from '../../engine/langs'
   import { t } from '../../i18n'
@@ -267,9 +268,10 @@
 <ComboFete {fire} />
 
 {#if ex}
-  <section class="ex">
+  <section class="ex gf">
     <Stepper phase={temps} n={i + (verdict ? 1 : 0)} total={exercises.length} onquit={onquit} />
     <Consigne text={ex.kind === 'regle' ? ex.consigne : ex.kind === 'ecoute' && ex.who ? t('exercices.ecouteEt', { nom: allyShort(ex.who) }) : TITLES[ex.kind]()} />
+    <div class="corps" class:court={ex.kind === 'paires'}>
 
     {#if ex.kind === 'ecoute' || ex.kind === 'dictee'}
       <div class="listen-row">
@@ -285,7 +287,7 @@
       </div>
       {#if verdict}<p lang={getTargetLang()} class="said">{ex.speak}</p>{/if}
     {:else if ex.kind === 'taper'}
-      <p class="big">{ex.prompt}</p>
+      <p class="big" class:mot={ex.prompt.length < 15} class:long={ex.prompt.length > 34}>{ex.prompt}</p>
     {:else if ex.kind === 'compr'}
       <div class="line">
         <div class="who"><img src={allySprite(ex.who, 'parle')} alt="" width="40" height="43" /><span>{allyShort(ex.who)}</span></div>
@@ -300,12 +302,12 @@
         {/if}
       {/if}
     {:else if ex.kind === 'qcm-prod'}
-      <p class="big">{ex.prompt}</p>
+      <p class="big" class:mot={ex.prompt.length < 15} class:long={ex.prompt.length > 34}>{ex.prompt}</p>
     {:else if ex.kind === 'regle'}
       <div class="line">
         <p class="bubble" lang={getTargetLang()}>{ex.before}{#if ex.trou}<span class="hole">{ex.choices && picked !== undefined ? ex.choices[picked] : ' '}</span>{ex.after}{/if}</p>
       </div>
-      {#if ex.fr}<p class="muted small13">{ex.fr}</p>{/if}
+      {#if ex.fr}<p class="muted small13">{frNb(ex.fr)}</p>{/if}
     {:else if ex.kind === 'trous'}
       <div class="line">
         {#if ex.who}
@@ -313,18 +315,17 @@
         {/if}
         <p class="bubble" lang={getTargetLang()}>{ex.before}<span class="hole">{picked !== undefined ? ex.choices[picked] : ' '}</span>{ex.after}</p>
       </div>
-      <p class="muted small13 tr">{ex.fr}</p>
+      <p class="muted small13 tr">{frNb(ex.fr)}</p>
     {:else if ex.kind === 'ordre'}
       <div class="line">
         {#if ex.who}<div class="who"><img src={allySprite(ex.who, 'content')} alt="" width="40" height="43" /><span>{allyShort(ex.who)}</span></div>{/if}
-        <p class="prompt-fr">{ex.fr}</p>
+        <p class="prompt-fr">{frNb(ex.fr)}</p>
       </div>
     {/if}
 
-    <div class="spacer"></div>
+    </div>
 
     {#if ex.kind === 'paires'}
-      <p class="muted small13">{t('exercices.touchePaires')}</p>
       <div class="pairs" bind:this={pairsEl}>
         {#each ex.pairs as p, k}
           {@const r = ex.right[k]}
@@ -336,7 +337,7 @@
       </div>
     {:else if ex.kind === 'taper' || ex.kind === 'dictee' || (ex.kind === 'regle' && !ex.choices)}
       <input class="typed" class:ok={verdict === 'juste'} class:ko={verdict === 'faux'} lang={getTargetLang()} type="text" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="done"
-        aria-label={t('exercices.tape')} placeholder={t('exercices.tape')} bind:value={typed} disabled={!!verdict} />
+        aria-label={t('exercices.tape')} placeholder={t('quiz.saisie.taReponse')} bind:value={typed} disabled={!!verdict} />
     {:else if ex.kind === 'ordre'}
       <div class="answer-line">
         {#each placed as k, pos}
@@ -347,7 +348,7 @@
       </div>
       <div class="tiles">
         {#each ex.tiles as tile, k}
-          <button class="tile" lang={getTargetLang()} disabled={placed.includes(k) || !!verdict} onclick={() => (placed = [...placed, k])}>{tile}</button>
+          <button class="tile" class:used={placed.includes(k)} lang={getTargetLang()} disabled={placed.includes(k) || !!verdict} onclick={() => (placed = [...placed, k])}>{tile}</button>
         {/each}
       </div>
     {:else}

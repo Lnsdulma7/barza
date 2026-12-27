@@ -1,7 +1,6 @@
 // Quiz : écran de jeu (src/ui/screens/Quiz.svelte) et préparation (src/ui/QuizSheet.svelte).
 // Les consignes, félicitations et noms de types d'exercices viennent du moteur (messages du moteur : PR suivante).
 export const quiz = {
-  titreParDefaut: 'Quiz',
   preparation: 'Préparation du quiz…',
   progression: 'Progression',
   propositions: 'Propositions',
@@ -50,7 +49,6 @@ export const quiz = {
   },
   saisie: {
     taReponse: 'Ta réponse',
-    diacritiques: 'Les diacritiques comptent : ș et ț avec virgule.',
     lettres: 'Lettres spéciales',
     valider: 'Valider',
     jeNeSaisPas: 'Je ne sais pas',
