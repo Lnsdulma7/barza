@@ -38,7 +38,7 @@ La même app (code Svelte) est emballée pour Android avec Capacitor 8. La PWA G
    - ensuite, soit on signe sur ton ordinateur avec les variables `STORKLANG_KEYSTORE`, `STORKLANG_KEYSTORE_PASSWORD`, `STORKLANG_KEY_ALIAS`, `STORKLANG_KEY_PASSWORD`, soit tu ajoutes la clé en secrets GitHub quand on fera le workflow de publication (étape à valider avec toi).
 4. **Politique de confidentialité** : une page web publique (URL demandée par Play). Contenu à écrire avec toi : données sur le téléphone, micro local, aucun suivi, aucun compte, IA plus tard.
 5. **Formulaire « Sécurité des données »** (console Play) : à ce stade, aucune donnée collectée ni partagée ; à revoir avec l'IA et les abonnements.
-6. **Fiche de store** : nom Storklang, sous-titre « Speak a new language », description, captures, icône 512, classification du contenu (questionnaire), public visé (13+), pays, e-mail de contact public.
+6. **Fiche de store** : nom Barza, sous-titre « Speak a new language », description, captures, icône 512, classification du contenu (questionnaire), public visé (13+), pays, e-mail de contact public.
 7. **Abonnement Plus** (plus tard) : compte marchand/banque et fiscalité à confirmer avec un comptable.
 
 Rien de cela n'est un avis juridique.

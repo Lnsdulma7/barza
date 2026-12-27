@@ -1,5 +1,5 @@
 <script lang="ts">
-  // Barre des temps de la session du jour (jeu, scène, comprendre, construire, parler, bilan ; Storklang v3) : le segment en cours se remplit.
+  // Barre des temps de la session du jour (jeu, scène, comprendre, construire, parler, bilan ; Barza v3) : le segment en cours se remplit.
   import { summarizeSession } from '../../engine/xp'
   import { xpLive } from '../xp/store'
   import { jourSince } from './jourSince'

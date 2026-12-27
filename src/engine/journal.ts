@@ -1,4 +1,4 @@
-// Journal d'écriture (Storklang v8) : logique pure de la correction « avec l'IA », sans écran ni réseau.
+// Journal d'écriture (Barza v8) : logique pure de la correction « avec l'IA », sans écran ni réseau.
 // La correction est SIMULÉE : quelques règles sur des fautes courantes en roumain. Le vrai serveur d'IA viendra
 // remplacer `correctText` (voir journal-ai.ts) ; le format `JournalCorrection` restera le même.
 

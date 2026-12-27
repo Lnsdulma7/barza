@@ -1,4 +1,4 @@
-// Conversations avec un allié (Storklang v8) côté base locale : progression, plafond du jour de l'IA, accord de l'apprenant.
+// Conversations avec un allié (Barza v8) côté base locale : progression, plafond du jour de l'IA, accord de l'apprenant.
 import { iaSimuleeOuverte } from '../engine/offre'
 import conversationsA2 from '../../content/conversations/bunica-visite-a2.json'
 import conversationsVisites from '../../content/conversations/visites-a2.json'

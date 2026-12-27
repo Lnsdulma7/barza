@@ -1,6 +1,6 @@
 <script lang="ts">
   import { getTargetLang } from '../../engine/langs'
-  // Temps 5 de la session du jour, « Parler » (Storklang v3, maquette validée) : 2 répliques de la scène. Pour chacune : écouter le
+  // Temps 5 de la session du jour, « Parler » (Barza v3, maquette validée) : 2 répliques de la scène. Pour chacune : écouter le
   // modèle, s'enregistrer (micro local), réécouter sa voix, s'évaluer. Aucune note automatique, ni XP ni mémorisation ; la voix reste
   // en mémoire le temps de la phrase et n'est jamais gardée. « Je ne peux pas parler » passe tout le temps sans perte (onskip).
   import { onDestroy } from 'svelte'

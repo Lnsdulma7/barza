@@ -1,4 +1,4 @@
-// Textes de l'interface (Storklang v2). Chaque texte a une clé (`accueil.titre`) ; le catalogue français
+// Textes de l'interface (Barza v2). Chaque texte a une clé (`accueil.titre`) ; le catalogue français
 // (src/i18n/fr/) fait référence et fixe le type des clés. Les autres langues sont des catalogues partiels
 // enregistrés avec `registerCatalog` : une clé absente retombe sur l'anglais, puis sur le français.
 // Les textes de CONTENU (leçons, histoires, fêtes…) ne passent pas ici : ils sont dans content/ (voir `tx`).

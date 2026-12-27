@@ -11,7 +11,7 @@ export { Rating, State }
 export type { Grade }
 
 /**
- * Sens d'une carte, neutre en langue depuis le schéma 3 (Storklang v1) :
+ * Sens d'une carte, neutre en langue depuis le schéma 3 (Barza v1) :
  * `rec` = comprendre (ex-RO→FR), `prod` = produire (ex-FR→RO). Ma progression ne dépend donc pas
  * de la langue de l'interface. Les anciens noms ne vivent plus que dans db/migrations.ts.
  */

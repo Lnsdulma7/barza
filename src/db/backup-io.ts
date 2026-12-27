@@ -47,7 +47,7 @@ export async function importAll(text: string, base: BarzaDB = db) {
       await base.achievements.bulkPut(rows('achievements'))
       await base.canDo.bulkPut(rows('canDo'))
       await base.journal.bulkPut(rows('journal'))
-      // Un pack importé au format 1 (sauvegarde d'avant Storklang) est converti à l'entrée.
+      // Un pack importé au format 1 (sauvegarde d'avant Barza) est converti à l'entrée.
       await base.packs.bulkPut(rows<InstalledPack>('importedPacks').map((p) => ({ ...p, data: convertPack(p.data as never) as never })))
       await base.skills.bulkPut(rows('skills'))
     },

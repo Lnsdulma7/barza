@@ -1,4 +1,4 @@
-// Storklang v1 : sauvegarde et base locale passent au schéma 3 (sens de cartes et exercices neutres).
+// Barza v1 : sauvegarde et base locale passent au schéma 3 (sens de cartes et exercices neutres).
 // Le test d'équivalence compare la progression calculée après migration à une photo prise
 // par le code d'avant (v0.66.1) : tests/fixtures/backup-v2-realiste.attendu.json.
 import 'fake-indexeddb/auto'

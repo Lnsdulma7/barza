@@ -1,4 +1,4 @@
-// Textes de l'interface (Storklang v2) : le socle `t()` et le contrôle des catalogues.
+// Textes de l'interface (Barza v2) : le socle `t()` et le contrôle des catalogues.
 import { describe, expect, it } from 'vitest'
 import { catalogs, fill, findMessage, keysOf, registerCatalog, t, varsOf } from '../src/i18n'
 import { fr } from '../src/i18n/fr'

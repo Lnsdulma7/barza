@@ -138,7 +138,7 @@ export interface Settings {
   voices?: Partial<Record<LangCode, string>>
   /** Accent préféré par langue apprise (anglais : US, GB, AU, IN) ; sert tant qu'aucune voix précise n'est choisie. */
   accents?: Partial<Record<LangCode, string>>
-  /** Mode silencieux (Storklang v3) : pas d'écoute ni d'oral ; ces exercices sont écartés d'office, sans perte ni gain. */
+  /** Mode silencieux (Barza v3) : pas d'écoute ni d'oral ; ces exercices sont écartés d'office, sans perte ni gain. */
   silent?: boolean
   /** Conversation libre avec l'IA (v8) : l'apprenant a accepté l'envoi de ses messages ; false = désactivée. Absent = pas encore demandé. */
   aiConsent?: boolean
@@ -227,7 +227,7 @@ export class BarzaDB extends Dexie {
     })
     // Version 2 (v0.7) : suivi FSRS des conjugaisons (verbe + temps) et des leçons de grammaire.
     this.version(2).stores({ skills: 'id, kind, ref, due' })
-    // Version 3 (Storklang v1) : sens de cartes et exercices neutres en langue, langues dans les réglages.
+    // Version 3 (Barza v1) : sens de cartes et exercices neutres en langue, langues dans les réglages.
     // Même transformation que la migration de sauvegarde 2 → 3 (migrations.ts). Tout se passe dans
     // la transaction de mise à niveau : si une étape échoue, la base reste entièrement en version 2.
     this.version(3).stores({ copies: 'id' }).upgrade(async (tx) => {
@@ -251,7 +251,7 @@ export class BarzaDB extends Dexie {
     this.on('ready', (vip) =>
       vip.transaction('rw', ['copies', 'cards', 'reviewLog', 'attempts', 'errors', 'settings'], (tx) => repairLegacyNames(tx))
         .catch((err) => console.error('Rattrapage du schéma 3 impossible', err)))
-    // Storklang v9 : les packs installés au format de contenu 2 passent au format 3 (`text` au lieu de `ro`) dès l'ouverture,
+    // Barza v9 : les packs installés au format de contenu 2 passent au format 3 (`text` au lieu de `ro`) dès l'ouverture,
     // car les écrans lisent les packs avant que la synchronisation de démarrage ne les réinstalle. Pas de nouvelle version
     // Dexie : le numéro de version sert aussi de numéro de schéma de sauvegarde (sw.ts, backup-io.ts).
     this.on('ready', (vip) =>

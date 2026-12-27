@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.282.5 — 2026-12-27 — L'app s'appelle Barza
+
+- Storklang devient Barza : nom de l'app Android et iPhone, texte du micro, objet du mail de signalement, schémas de contenu, documents. Les identifiants de paquet `app.storklang.*` et les clés de stockage `storklang.*` ne changent pas (définitifs à la première publication ; la progression est préservée).
+
 ## 0.282.4 — 2026-12-27 — Allemand A2 : animaux, école, sport, cuisine, ville, fêtes
 
 - Allemand : 6 packs A2 (animaux, école, sport, cuisine, ville, fêtes), relecture indépendante.

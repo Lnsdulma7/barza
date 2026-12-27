@@ -168,7 +168,7 @@ if (glossErrs.length) {
 }
 console.log(`✓ glossaire valide : ${Object.keys(GLOSSARY).length} termes.`)
 
-// Conversations guidées (Storklang v8) : 10 tours, une réponse juste/presque/faux par tour, virgules roumaines, ponctuation.
+// Conversations guidées (Barza v8) : 10 tours, une réponse juste/presque/faux par tour, virgules roumaines, ponctuation.
 import { fromNeutralFile, validateConversations, type ConversationsFile } from '../src/engine/conversation.ts'
 const convFiles = readdirSync('content/conversations').filter((f) => f.endsWith('.json'))
 let convCount = 0
