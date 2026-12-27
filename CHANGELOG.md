@@ -1,5 +1,29 @@
 # Changelog
 
+## 0.285.9 — 2026-12-27 — Italien : packs B1 Culture, Technologie et Imprévus en voyage
+
+- Trois packs B1 en italien (64 entrées) avec deux leçons (plus-que-parfait, « ci » et « ne ») ; relus par un agent indépendant. L'italien reste caché.
+
+## 0.285.8 — 2026-12-27 — Allemand B2 : travail et culture
+
+- Allemand B2 lot 3 : 2 packs (monde du travail, culture et médias), 45 entrées (masqué).
+
+## 0.285.7 — 2026-12-27 — Allemand B2 : médecine, habitat, alimentation, caractère
+
+- Allemand B2 lot 2 : 4 packs (médecine, habitat, alimentation, caractère), 88 entrées (masqué).
+
+## 0.285.6 — 2026-12-27 — Italien : packs B1 Médias et Environnement
+
+- Deux packs B1 en italien (45 entrées) avec deux leçons (le passif, les pronoms relatifs) ; relus par un agent indépendant. L'italien reste caché.
+
+## 0.285.5 — 2026-12-27 — Allemand : icônes de fêtes redessinées
+
+- Allemand : 9 icônes de fêtes redessinées en origami (validées par Léo), à la place des provisoires.
+
+## 0.285.4 — 2026-12-27 — Italien : test de niveau A1 à B2
+
+- Test de positionnement italien (48 questions : vocabulaire, grammaire, expressions, écoute, 3 par niveau et par bloc), avec choix anglais ; relu par un agent indépendant. L'italien reste caché.
+
 ## 0.285.3 — 2026-12-27 — Italien : packs B1 Candidature, Relations et Argent
 
 - Trois packs B1 en italien (61 entrées) avec deux leçons (hypothèse, pronoms indirects) ; relus par un agent indépendant. L'italien reste caché.

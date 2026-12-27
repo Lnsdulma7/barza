@@ -1,0 +1,698 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "it",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "it.core.b1.media",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Médias et actualité"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:media",
+      "gram:passif"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 22 mots et expressions des médias (italien standard, tu), 1 leçon (le passif) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : 3 erreurs corrigées (id, genre de giornalista, emploi de venire), améliorations notées ; doute consigné : si impersonnel de si dice che."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.it.media.notizia",
+      "level": "B1",
+      "tags": [
+        "theme:media"
+      ],
+      "text": "notizia",
+      "fr": "nouvelle, information",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ho letto una notizia interessante.",
+          "fr": "J’ai lu une information intéressante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.media.giornale",
+      "level": "B1",
+      "tags": [
+        "theme:media"
+      ],
+      "text": "giornale",
+      "fr": "journal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Compro il giornale ogni mattina.",
+          "fr": "J’achète le journal tous les matins."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.media.articolo",
+      "level": "B1",
+      "tags": [
+        "theme:media"
+      ],
+      "text": "articolo",
+      "fr": "article",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Questo articolo è molto lungo.",
+          "fr": "Cet article est très long."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.media.telegiornale",
+      "level": "B1",
+      "tags": [
+        "theme:media"
+      ],
+      "text": "telegiornale",
+      "fr": "journal télévisé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Guardo il telegiornale alle otto.",
+          "fr": "Je regarde le journal télévisé à huit heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.media.trasmissione",
+      "level": "B1",
+      "tags": [
+        "theme:media"
+      ],
+      "text": "trasmissione",
+      "fr": "émission",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La trasmissione comincia alle nove.",
+          "fr": "L’émission commence à neuf heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.media.intervista",
+      "level": "B1",
+      "tags": [
+        "theme:media"
+      ],
+      "text": "intervista",
+      "fr": "interview",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Questa intervista è stata bellissima.",
+          "fr": "Cette interview a été magnifique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.media.giornalista",
+      "level": "B1",
+      "tags": [
+        "theme:media"
+      ],
+      "text": "giornalista",
+      "fr": "journaliste (m. et f.)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mia zia è giornalista.",
+          "fr": "Ma tante est journaliste."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.media.pubblicita",
+      "level": "B1",
+      "tags": [
+        "theme:media"
+      ],
+      "text": "pubblicità",
+      "fr": "publicité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Questa pubblicità è divertente.",
+          "fr": "Cette publicité est amusante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.media.social",
+      "level": "B1",
+      "tags": [
+        "theme:media"
+      ],
+      "text": "social",
+      "fr": "réseaux sociaux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Passo troppo tempo sui social.",
+          "fr": "Je passe trop de temps sur les réseaux sociaux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.media.sito",
+      "level": "B1",
+      "tags": [
+        "theme:media"
+      ],
+      "text": "sito",
+      "fr": "site web",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Questo sito è molto utile.",
+          "fr": "Ce site est très utile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.media.titolo",
+      "level": "B1",
+      "tags": [
+        "theme:media"
+      ],
+      "text": "titolo",
+      "fr": "titre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il titolo è ingannevole.",
+          "fr": "Le titre est trompeur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.media.fonte",
+      "level": "B1",
+      "tags": [
+        "theme:media"
+      ],
+      "text": "fonte",
+      "fr": "source",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Qual è la fonte di questa notizia?",
+          "fr": "Quelle est la source de cette information ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.media.pubblicare",
+      "level": "B1",
+      "tags": [
+        "theme:media"
+      ],
+      "text": "pubblicare",
+      "fr": "publier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Pubblico una foto ogni giorno.",
+          "fr": "Je publie une photo chaque jour."
+        }
+      ],
+      "forms": {
+        "present": "pubblico"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.media.informarsi",
+      "level": "B1",
+      "tags": [
+        "theme:media"
+      ],
+      "text": "informarsi",
+      "fr": "s’informer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Mi informo leggendo il giornale.",
+          "fr": "Je m’informe en lisant le journal."
+        }
+      ],
+      "forms": {
+        "present": "mi informo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.media.condividere",
+      "level": "B1",
+      "tags": [
+        "theme:media"
+      ],
+      "text": "condividere",
+      "fr": "partager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Condivido volentieri questo articolo.",
+          "fr": "Je partage volontiers cet article."
+        }
+      ],
+      "forms": {
+        "present": "condivido"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.media.seguire",
+      "level": "B1",
+      "tags": [
+        "theme:media"
+      ],
+      "text": "seguire",
+      "fr": "suivre (un compte, une émission)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Seguo questo giornalista su internet.",
+          "fr": "Je suis ce journaliste sur internet."
+        }
+      ],
+      "forms": {
+        "present": "seguo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.media.scaricare",
+      "level": "B1",
+      "tags": [
+        "theme:media"
+      ],
+      "text": "scaricare",
+      "fr": "télécharger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Scarico un'applicazione nuova.",
+          "fr": "Je télécharge une nouvelle application."
+        }
+      ],
+      "forms": {
+        "present": "scarico"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.media.hai-sentito",
+      "level": "B1",
+      "tags": [
+        "theme:media"
+      ],
+      "text": "Hai sentito la notizia?",
+      "fr": "Tu as entendu la nouvelle ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Hai sentito la notizia? Hanno chiuso il museo.",
+          "fr": "Tu as entendu la nouvelle ? Ils ont fermé le musée."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.media.si-dice-che",
+      "level": "B1",
+      "tags": [
+        "theme:media"
+      ],
+      "text": "Si dice che…",
+      "fr": "On dit que…",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Si dice che domani nevicherà.",
+          "fr": "On dit qu’il neigera demain."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.media.secondo-il-giornale",
+      "level": "B1",
+      "tags": [
+        "theme:media"
+      ],
+      "text": "Secondo il giornale…",
+      "fr": "Selon le journal…",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Secondo il giornale, il traffico è aumentato.",
+          "fr": "Selon le journal, la circulation a augmenté."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.media.non-e-vero",
+      "level": "B1",
+      "tags": [
+        "theme:media"
+      ],
+      "text": "Non è vero!",
+      "fr": "Ce n’est pas vrai !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Hanno chiuso la scuola? Non è vero!",
+          "fr": "Ils ont fermé l’école ? Ce n’est pas vrai !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.media.ultime-notizie",
+      "level": "B1",
+      "tags": [
+        "theme:media"
+      ],
+      "text": "Ultime notizie.",
+      "fr": "Dernières nouvelles.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ultime notizie: il treno è in ritardo.",
+          "fr": "Dernières nouvelles : le train est en retard."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.it.forma-passiva",
+      "level": "B1",
+      "tags": [
+        "gram:passif"
+      ],
+      "fr": "Le passif : « è pubblicato », « è stato scritto »",
+      "title": {
+        "fr": "Le passif : « è pubblicato », « è stato scritto »"
+      },
+      "teaser": "il giornale è letto · questo articolo è stato scritto",
+      "body": {
+        "fr": "- Le passif se forme avec **essere** + **participe passé** : **Il giornale è letto da molti.**\n- Le participe **s’accorde** avec le sujet : **la notizia è letta**, **gli articoli sono letti**.\n- Au passé : **è stato / stata** + participe : **L’articolo è stato scritto da Marco.**\n- L’agent (qui fait l’action) se met avec **da** : **da Marco**.\n- Avec **venire** (aux temps simples, jamais aux temps composés) on peut remplacer **essere** : **Il giornale viene letto da molti.**\n- Autre tour très courant : le **si passivant**, sans agent, où le verbe s’accorde avec le nom : **Si vende un giornale.** **Si vendono giornali.** (On vend des journaux.)"
+      },
+      "idea": {
+        "fr": "Le passif italien ressemble au français : *le journal est lu par beaucoup*. Pour le passé, on dit **è stato scritto**. L’accord est comme en français."
+      },
+      "examples": [
+        {
+          "text": "L'articolo è stato scritto da Marco.",
+          "fr": "L’article a été écrit par Marco."
+        },
+        {
+          "text": "La notizia è letta da molti.",
+          "fr": "La nouvelle est lue par beaucoup de gens."
+        },
+        {
+          "text": "Gli articoli sono pubblicati ogni giorno.",
+          "fr": "Les articles sont publiés tous les jours."
+        },
+        {
+          "text": "Il giornale viene letto da tutti.",
+          "fr": "Le journal est lu par tout le monde."
+        }
+      ],
+      "pitfall": {
+        "fr": "N’oublie pas d’accorder le participe avec le sujet : **la notizia è stata pubblicata**, pas *pubblicato*. Et l’agent prend **da**, pas *per*."
+      },
+      "exercises": [
+        "ex.it.pass-01",
+        "ex.it.pass-02",
+        "ex.it.pass-03",
+        "ex.it.pass-04",
+        "ex.it.pass-05",
+        "ex.it.pass-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.pass-01",
+      "level": "B1",
+      "tags": [
+        "gram:passif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète le passif."
+      },
+      "prompt": "L'articolo è {{stato}} scritto da Marco.",
+      "fr": "L’article a été écrit par Marco.",
+      "accept": {
+        "1": [
+          "stato"
+        ]
+      },
+      "explain": {
+        "fr": "Passé du passif : *è stato* + participe."
+      },
+      "see": [
+        "gram.it.forma-passiva"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.pass-02",
+      "level": "B1",
+      "tags": [
+        "gram:passif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète le passif."
+      },
+      "prompt": "La notizia viene {{letta}} da molti. (leggere)",
+      "fr": "La nouvelle est lue par beaucoup de gens.",
+      "accept": {
+        "1": [
+          "letta"
+        ]
+      },
+      "explain": {
+        "fr": "Participe accordé au féminin : *letta*."
+      },
+      "see": [
+        "gram.it.forma-passiva"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.pass-03",
+      "level": "B1",
+      "tags": [
+        "gram:passif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète le passif."
+      },
+      "prompt": "Gli articoli sono {{pubblicati}} ogni giorno. (pubblicare)",
+      "fr": "Les articles sont publiés tous les jours.",
+      "accept": {
+        "1": [
+          "pubblicati"
+        ]
+      },
+      "explain": {
+        "fr": "Participe accordé au masculin pluriel : *pubblicati*."
+      },
+      "see": [
+        "gram.it.forma-passiva"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.pass-04",
+      "level": "B1",
+      "tags": [
+        "gram:passif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète le passif."
+      },
+      "prompt": "Il quadro è stato dipinto {{da}} un artista.",
+      "fr": "Le tableau a été peint par un artiste.",
+      "accept": {
+        "1": [
+          "da"
+        ]
+      },
+      "explain": {
+        "fr": "L’agent se met avec *da*."
+      },
+      "see": [
+        "gram.it.forma-passiva"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.pass-05",
+      "level": "B1",
+      "tags": [
+        "gram:passif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète le passif."
+      },
+      "prompt": "Il giornale {{viene}} letto da tutti. (venire)",
+      "fr": "Le journal est lu par tout le monde.",
+      "accept": {
+        "1": [
+          "viene"
+        ]
+      },
+      "explain": {
+        "fr": "*Venire* remplace *essere* aux temps simples (ici au présent)."
+      },
+      "see": [
+        "gram.it.forma-passiva"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.pass-06",
+      "level": "B1",
+      "tags": [
+        "gram:passif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète le passif."
+      },
+      "prompt": "La casa è stata {{venduta}} ieri. (vendere)",
+      "fr": "La maison a été vendue hier.",
+      "accept": {
+        "1": [
+          "venduta"
+        ]
+      },
+      "explain": {
+        "fr": "Participe accordé au féminin : *venduta*."
+      },
+      "see": [
+        "gram.it.forma-passiva"
+      ]
+    }
+  ]
+}
