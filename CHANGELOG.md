@@ -1,9 +1,13 @@
 # Changelog
 
-## 0.272.0 — 2026-12-27 — Chargement plus rapide
+## 0.273.0 — 2026-12-27 — Chargement plus rapide
 
 - Le fichier principal de l'app passe de 5,8 Mo à 2,6 Mo : les packs de contenu (≈ 3 Mo) et les écrans se chargent à la demande, depuis le cache hors-ligne. Aucun changement de design ni de données.
 - Lighthouse (mobile, test sans cache) : premier affichage 5,1 s → 2,9 s, plus grand affichage 20,7 s → 12,5 s.
+
+## 0.272.0 — 2026-12-27 — Icônes de culture du voyage espagnol
+
+- Voyage espagnol : chaque étape a sa propre icône de culture (horloge de la Puerta del Sol, pont d’Alcántara, arcs de l’Alhambra, porche de Ripoll, Pilar et pont de Pierre, hêtraie d’Anboto, cabane pasiega, phare de Finisterre), validées par Léo. Elles remplacent les icônes du monde anglais.
 
 ## 0.271.0 — 2026-12-26 — Examen, profil et ligue : corrections
 
