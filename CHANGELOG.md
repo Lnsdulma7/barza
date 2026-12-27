@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.283.1 — 2026-12-27 — Italien : packs Maison, Lieux, Verbes et Corps A1
+
+- Quatre packs A1 en italien : Maison (37 entrées, leçon « c'è / ci sono »), Lieux de la ville (38, « andare »), Verbes courants (31, verbes en -are) et Corps et santé (34, « j'ai mal ») ; relus par un agent indépendant. L'italien reste caché.
+
 ## 0.283.0 — 2026-12-27 — Russe : packs A1 Nourriture, Nombres et Maison (langue encore cachée)
 
 - Trois packs A1 relus par une passe indépendante (non native) avec vérification web des doutes et aller-retour de traduction : « Nourriture » (37 entrées, leçon « хотеть »), « Nombres, jours et heure » (31 entrées, leçon один/одна, два/две), « Maison » (33 entrées, leçon в et на + le nom en -е). Exercices : 18.

@@ -1,0 +1,987 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "it",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "it.core.a1.corps",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Corps et santé"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:corps",
+      "gram:mal"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 34 mots et expressions du corps et de la santé (italien standard, tu et Lei), 1 leçon (dire « j’ai mal ») et 6 exercices. Relecture indépendante (agent relecteur, non natif) : 3 erreurs corrigées (denti, id, instruction), 12 améliorations (pluriels irréguliers, gloses de pancia et male, exemples) ; doutes consignés : mal di + noms, faccia/viso."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.testa",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "testa",
+      "fr": "tête",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ho mal di testa.",
+          "fr": "J’ai mal à la tête."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.faccia",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "faccia",
+      "fr": "visage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Mi lavo la faccia.",
+          "fr": "Je me lave le visage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.occhio",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "occhio",
+      "fr": "œil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Ho gli occhi azzurri.",
+          "fr": "J’ai les yeux bleus."
+        }
+      ],
+      "forms": {
+        "pl": "occhi"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.naso",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "naso",
+      "fr": "nez",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Ho il naso chiuso.",
+          "fr": "J’ai le nez bouché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.bocca",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "bocca",
+      "fr": "bouche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Apri la bocca, per favore.",
+          "fr": "Ouvre la bouche, s’il te plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.orecchio",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "orecchio",
+      "fr": "oreille",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mi fa male un orecchio.",
+          "fr": "J’ai mal à une oreille."
+        }
+      ],
+      "forms": {
+        "pl": "orecchi"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.capelli",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "capelli",
+      "fr": "cheveux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Maria ha i capelli lunghi.",
+          "fr": "Maria a les cheveux longs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.collo",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "collo",
+      "fr": "cou",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mi fa male il collo.",
+          "fr": "J’ai mal au cou."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.spalla",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "spalla",
+      "fr": "épaule",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ho male alla spalla.",
+          "fr": "J’ai mal à l’épaule."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.braccio",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "braccio",
+      "fr": "bras",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Ho male al braccio.",
+          "fr": "J’ai mal au bras."
+        }
+      ],
+      "forms": {
+        "pl": "braccia"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.mano",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "mano",
+      "fr": "main",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Mi lavo le mani.",
+          "fr": "Je me lave les mains."
+        }
+      ],
+      "forms": {
+        "pl": "mani"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.dito",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "dito",
+      "fr": "doigt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mi fa male un dito.",
+          "fr": "J’ai mal à un doigt."
+        }
+      ],
+      "forms": {
+        "pl": "dita"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.schiena",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "schiena",
+      "fr": "dos",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ho mal di schiena.",
+          "fr": "J’ai mal au dos."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.pancia",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "pancia",
+      "fr": "ventre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ho mal di pancia.",
+          "fr": "J’ai mal au ventre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.gamba",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "gamba",
+      "fr": "jambe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ho male alla gamba.",
+          "fr": "J’ai mal à la jambe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.ginocchio",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "ginocchio",
+      "fr": "genou",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mi fa male il ginocchio.",
+          "fr": "J’ai mal au genou."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.piede",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "piede",
+      "fr": "pied",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Ho male al piede.",
+          "fr": "J’ai mal au pied."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.cuore",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "cuore",
+      "fr": "cœur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il cuore batte forte.",
+          "fr": "Le cœur bat fort."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.dente",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "dente",
+      "fr": "dent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Ho mal di denti.",
+          "fr": "J’ai mal aux dents."
+        }
+      ],
+      "forms": {
+        "pl": "denti"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.gola",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "gola",
+      "fr": "gorge",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ho mal di gola.",
+          "fr": "J’ai mal à la gorge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.medico",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "medico",
+      "fr": "médecin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Devo andare dal medico.",
+          "fr": "Je dois aller chez le médecin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.dottore",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "dottore",
+      "fr": "docteur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Buongiorno, dottore.",
+          "fr": "Bonjour, docteur."
+        }
+      ],
+      "forms": {
+        "f": "dottoressa"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.medicina",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "medicina",
+      "fr": "médicament ; médecine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Devo prendere una medicina.",
+          "fr": "Je dois prendre un médicament."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.febbre",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "febbre",
+      "fr": "fièvre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ho la febbre.",
+          "fr": "J’ai de la fièvre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.raffreddore",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "raffreddore",
+      "fr": "rhume",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Ho il raffreddore.",
+          "fr": "J’ai un rhume."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.tosse",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "tosse",
+      "fr": "toux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ho la tosse.",
+          "fr": "J’ai de la toux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.stare",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "stare",
+      "fr": "aller (bien/mal), se porter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Come stai? Sto bene.",
+          "fr": "Comment vas-tu ? Je vais bien."
+        }
+      ],
+      "forms": {
+        "present": "sto"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.male",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "male",
+      "fr": "mal (adverbe) ; douleur (nom)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Sto male oggi.",
+          "fr": "Je ne me sens pas bien aujourd’hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.stanco",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "stanco",
+      "fr": "fatigué",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Sono molto stanco.",
+          "fr": "Je suis très fatigué."
+        }
+      ],
+      "forms": {
+        "f": "stanca"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.corps.malato",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "malato",
+      "fr": "malade",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Mio figlio è malato.",
+          "fr": "Mon fils est malade."
+        }
+      ],
+      "forms": {
+        "f": "malata"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.corps.mi-fa-male",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "Mi fa male la testa.",
+      "fr": "J’ai mal à la tête.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Mi fa male la testa da ieri.",
+          "fr": "J’ai mal à la tête depuis hier."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.corps.ho-mal-di",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "Ho mal di stomaco.",
+      "fr": "J’ai mal à l’estomac.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ho mal di stomaco e un po' di tosse.",
+          "fr": "J’ai mal à l’estomac et un peu de toux."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.corps.non-mi-sento-bene",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "Non mi sento bene.",
+      "fr": "Je ne me sens pas bien.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Non mi sento bene, vado a casa.",
+          "fr": "Je ne me sens pas bien, je rentre."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.corps.ho-bisogno",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "Ho bisogno di un medico.",
+      "fr": "J’ai besoin d’un médecin.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Aiuto! Ho bisogno di un medico.",
+          "fr": "Au secours ! J’ai besoin d’un médecin."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.corps.chiami-medico",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "Chiami un medico!",
+      "fr": "Appelez un médecin !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Presto, chiami un medico!",
+          "fr": "Vite, appelez un médecin !"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.it.mi-fa-male",
+      "level": "A1",
+      "tags": [
+        "gram:mal"
+      ],
+      "fr": "Dire « j’ai mal » : « mi fa male » et « ho mal di »",
+      "title": {
+        "fr": "Dire « j’ai mal » : « mi fa male » et « ho mal di »"
+      },
+      "teaser": "mi fa male · ho mal di",
+      "body": {
+        "fr": "- **Mi fa male** + partie du corps : **mi fa male la testa** (j’ai mal à la tête), **mi fanno male i piedi** (j’ai mal aux pieds).\n- **Ho mal di** + nom (sans article) : **ho mal di testa**, **ho mal di gola**, **ho mal di schiena**.\n- **Ho male a** + partie du corps avec l’article : **ho male alla gamba**, **ho male al braccio**.\n- Au pluriel, le verbe change : **fanno** : **mi fanno male le gambe**."
+      },
+      "idea": {
+        "fr": "En français, on dit *j’ai mal à la tête*. En italien, trois façons correspondent : **ho mal di testa** (douleur courante), **mi fa male la testa** (la tête me fait mal), **ho male alla testa**. Retiens surtout **ho mal di** + nom et **mi fa(nno) male** + article + nom."
+      },
+      "examples": [
+        {
+          "text": "Ho mal di testa.",
+          "fr": "J’ai mal à la tête."
+        },
+        {
+          "text": "Mi fa male il ginocchio.",
+          "fr": "J’ai mal au genou."
+        },
+        {
+          "text": "Mi fanno male i piedi.",
+          "fr": "J’ai mal aux pieds."
+        },
+        {
+          "text": "Ho male alla spalla.",
+          "fr": "J’ai mal à l’épaule."
+        }
+      ],
+      "pitfall": {
+        "fr": "Après **ho mal di**, pas d’article : *ho mal di testa*, pas *ho mal della testa*. Avec **mi fa male**, au contraire, il faut un article : *mi fa male la testa*. **Ho mal di** ne s’emploie qu’avec quelques noms figés (*testa, gola, schiena, pancia, denti, stomaco*)."
+      },
+      "exercises": [
+        "ex.it.male-01",
+        "ex.it.male-02",
+        "ex.it.male-03",
+        "ex.it.male-04",
+        "ex.it.male-05",
+        "ex.it.male-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.male-01",
+      "level": "A1",
+      "tags": [
+        "gram:mal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ho mal di {{testa}}.",
+      "fr": "J’ai mal à la tête.",
+      "accept": {
+        "1": [
+          "testa"
+        ]
+      },
+      "explain": {
+        "fr": "Après *ho mal di*, on met le nom sans article : *testa*."
+      },
+      "see": [
+        "gram.it.mi-fa-male"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.male-02",
+      "level": "A1",
+      "tags": [
+        "gram:mal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Mi {{fa}} male il ginocchio.",
+      "fr": "J’ai mal au genou.",
+      "accept": {
+        "1": [
+          "fa"
+        ]
+      },
+      "explain": {
+        "fr": "Un seul genou : *mi fa male*."
+      },
+      "see": [
+        "gram.it.mi-fa-male"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.male-03",
+      "level": "A1",
+      "tags": [
+        "gram:mal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Mi {{fanno}} male i piedi.",
+      "fr": "J’ai mal aux pieds.",
+      "accept": {
+        "1": [
+          "fanno"
+        ]
+      },
+      "explain": {
+        "fr": "Plusieurs pieds : *mi fanno male*."
+      },
+      "see": [
+        "gram.it.mi-fa-male"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.male-04",
+      "level": "A1",
+      "tags": [
+        "gram:mal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ho male {{alla}} gamba.",
+      "fr": "J’ai mal à la jambe.",
+      "accept": {
+        "1": [
+          "alla"
+        ]
+      },
+      "explain": {
+        "fr": "*a + la* devient *alla* : *ho male alla gamba*."
+      },
+      "see": [
+        "gram.it.mi-fa-male"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.male-05",
+      "level": "A1",
+      "tags": [
+        "gram:mal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ho {{mal}} di schiena.",
+      "fr": "J’ai mal au dos.",
+      "accept": {
+        "1": [
+          "mal"
+        ]
+      },
+      "explain": {
+        "fr": "Dans l’expression *ho mal di…*, *male* devient *mal* : *ho mal di schiena*."
+      },
+      "see": [
+        "gram.it.mi-fa-male"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.male-06",
+      "level": "A1",
+      "tags": [
+        "gram:mal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Non mi sento {{bene}}.",
+      "fr": "Je ne me sens pas bien.",
+      "accept": {
+        "1": [
+          "bene"
+        ]
+      },
+      "explain": {
+        "fr": "« Bien » se dit *bene* (adverbe)."
+      },
+      "see": [
+        "gram.it.mi-fa-male"
+      ]
+    }
+  ]
+}
