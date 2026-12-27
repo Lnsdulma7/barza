@@ -1,8 +1,12 @@
 # Changelog
 
-## 0.285.4 — 2026-12-27 — Allemand : icônes de fêtes redessinées
+## 0.285.5 — 2026-12-27 — Allemand : icônes de fêtes redessinées
 
 - Allemand : 9 icônes de fêtes redessinées en origami (validées par Léo), à la place des provisoires.
+
+## 0.285.4 — 2026-12-27 — Italien : test de niveau A1 à B2
+
+- Test de positionnement italien (48 questions : vocabulaire, grammaire, expressions, écoute, 3 par niveau et par bloc), avec choix anglais ; relu par un agent indépendant. L'italien reste caché.
 
 ## 0.285.3 — 2026-12-27 — Italien : packs B1 Candidature, Relations et Argent
 
