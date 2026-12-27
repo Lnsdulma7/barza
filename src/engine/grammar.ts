@@ -10,7 +10,7 @@ import { Rating } from './skills'
 import { lazyFields, lazyObject, msg } from '../i18n/lazy'
 
 /** Thèmes de grammaire, dans l'ordre d'affichage. La clé est le 2e segment de l'ID (`gram.<thème>.<slug>`). */
-export const GRAM_THEMES: { id: string; title: string; summary: string; topics: string }[] = (['noms', 'cas', 'pronoms', 'adjectifs', 'nombres', 'syntaxe', 'enbase', 'entemps', 'enconditions', 'enstructures', 'envoix', 'esbase', 'estiempos', 'esmodo', 'esestructuras'] as const).map((id) =>
+export const GRAM_THEMES: { id: string; title: string; summary: string; topics: string }[] = (['noms', 'cas', 'pronoms', 'adjectifs', 'nombres', 'syntaxe', 'enbase', 'entemps', 'enconditions', 'enstructures', 'envoix', 'esbase', 'estiempos', 'esmodo', 'esestructuras', 'debase', 'detiempos', 'demodo', 'destructuren'] as const).map((id) =>
   lazyFields({ id }, { title: () => msg(`grammaireMoteur.themes.${id}.title`), summary: () => msg(`grammaireMoteur.themes.${id}.summary`), topics: () => msg(`grammaireMoteur.themes.${id}.topics`) }),
 )
 
@@ -32,10 +32,18 @@ const ES_THEMES: Record<string, string[]> = {
   esestructuras: ['pronombres-od-oi', 'por-para', 'se-impersonal', 'gustar-verbos', 'pasiva-ser', 'si-condicional', 'pluscuamperfecto', 'perifrasis', 'estilo-indirecto', 'futuro-probabilidad', 'condicional-perfecto', 'pronombres-dobles'],
 }
 
+/** Thème des leçons d'allemand (`gram.de.<slug>`) ; ajouter chaque nouvelle leçon à son thème. */
+const DE_THEMES: Record<string, string[]> = {
+  debase: ['sein-present'],
+  detiempos: [],
+  demodo: [],
+}
+
 export function themeOfLesson(id: string): string {
   const [, theme, slug] = id.split('.')
   if (theme === 'en') return Object.entries(EN_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'enstructures'
   if (theme === 'es') return Object.entries(ES_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'esestructuras'
+  if (theme === 'de') return Object.entries(DE_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'destructuren'
   return theme ?? 'divers'
 }
 

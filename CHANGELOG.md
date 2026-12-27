@@ -1,9 +1,13 @@
 # Changelog
 
-## 0.275.1 — 2026-12-27 — Signalements dans la sauvegarde
+## 0.276.1 — 2026-12-27 — Signalements dans la sauvegarde
 
 - La sauvegarde exportée contient maintenant les erreurs signalées (schéma 4). À l'import, elles s'ajoutent à celles du téléphone, sans doublon ; une ancienne sauvegarde ne supprime rien (dans la limite de 200 signalements).
 - Les sauvegardes des schémas 1 à 3 restent lisibles (migration testée sur des fichiers figés).
+
+## 0.276.0 — 2026-12-27 — Allemand, socle et pack Salutations (masqué)
+
+- Allemand (langue encore cachée : pas dans Réglages) : phrases de Barza en allemand, thèmes de grammaire, lexiques, pack Salutations A1 (50 mots et expressions, leçon « sein », 6 exercices) ; relecture indépendante faite.
 
 ## 0.275.0 — 2026-12-27 — Chargement plus rapide
 
@@ -13,7 +17,7 @@
 ## 0.274.0 — 2026-12-27 — Signaler une erreur
 
 - Sous « Continuer » dans les exercices (quiz, session du jour, marches, grammaire), un lien « Signaler une erreur » ouvre une feuille : motif, mot facultatif, puis envoi par e-mail ou copie du texte.
-- Le signalement est gardé sur le téléphone ; Réglages > Signalements permet de le renvoyer ou de le supprimer (inclus dans la sauvegarde depuis la 0.275.1).
+- Le signalement est gardé sur le téléphone ; Réglages > Signalements permet de le renvoyer ou de le supprimer (inclus dans la sauvegarde depuis la 0.276.1).
 
 ## 0.273.0 — 2026-12-27 — Icônes des fêtes espagnoles
 
