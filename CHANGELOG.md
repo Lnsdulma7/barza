@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.287.10 — 2026-12-27 — Allemand C1 : lot 7
+
+- Allemand C1 lot 7 : 3 packs (droit du travail, enseignement supérieur, société), 44 entrées, relus par un agent indépendant.
+
 ## 0.287.9 — 2026-12-27 — Allemand C1 : lot 6
 
 - Allemand C1 lot 6 : 3 packs (médecine, finance, nature et géographie), 56 entrées, relus par un agent indépendant.
