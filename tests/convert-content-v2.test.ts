@@ -8,11 +8,12 @@ import { tx } from '../src/engine/langs'
 type Json = Record<string, any> // contenu JSON brut
 const read = (f: string): Json => JSON.parse(readFileSync(f, 'utf8'))
 /** Retire les traductions ajoutées après la conversion (clé « en ») : le test ne compare que le texte français d'origine. */
-const withoutEn = (v: unknown): unknown => Array.isArray(v) ? v.map(withoutEn) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).filter(([k]) => k !== 'en').map(([k, x]) => [k, withoutEn(x)])) : v
-/** Retire aussi la montée de version qui publie les traductions anglaises (entrée de changelog « Traductions anglaises »). */
+const GLOSS_KEYS = new Set(['en', 'es', 'de', 'it', 'ru', 'titleEn', 'titleEs', 'titleDe', 'titleIt', 'titleRu'])
+const withoutEn = (v: unknown): unknown => Array.isArray(v) ? v.map(withoutEn) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).filter(([k]) => !GLOSS_KEYS.has(k)).map(([k, x]) => [k, withoutEn(x)])) : v
+/** Retire aussi la montée de version qui publie les traductions anglaises (entrée de changelog « Traductions … »). */
 const withoutEnRelease = (v: Json): Json => {
   const out = withoutEn(v) as Json
-  const log = (out.pack?.changelog ?? []).filter((c: Json) => !String(c.note).startsWith('Traductions anglaises'))
+  const log = (out.pack?.changelog ?? []).filter((c: Json) => !String(c.note).startsWith('Traductions'))
   if (out.pack) out.pack = { ...out.pack, changelog: log, version: log[log.length - 1].version }
   return out
 }

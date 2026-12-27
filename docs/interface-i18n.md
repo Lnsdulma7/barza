@@ -39,3 +39,8 @@ Les noms propres (boss, villes, personnages) restent dans le moteur. Les répliq
 - `tests/i18n-langs.test.ts` : pas de clé inconnue, mêmes variables que le français, formes de pluriel valides, pas de cédille roumaine. Ajouter une clé au français : la traduction manquante retombe sur l'anglais, à compléter dans les 5 fichiers.
 - Produits par lots, puis relus par une passe indépendante par langue (checklist : sens, accords, orthographe, naturel, terminologie, langue apprise inchangée). Jamais présentés comme relus par un natif.
 - Limites connues : messages à nombre non pluriel (`succesMoteur.*.mesure`, `feteMoteur.ilYa`, `rappelsMoteur.whyOral`…) faux pour certaines valeurs de n en russe/roumain ; à passer en messages à pluriel côté code.
+
+## Gloses du contenu dans les autres langues (v0.278.0)
+- Le contenu d'apprentissage garde son texte appris (`text`, `ro` des répliques) et ses traductions dans des champs frères de `fr` : `en`, `es`, `de`, `it`, `ru`, `ro` (et `titleEn`, `titleEs`… à côté de `titleFr`). Une interface qui n'est ni le français ni la langue apprise lit la glose de sa langue, sinon l'anglais, sinon `fr` (`swapFrForGloss`, `glossData`, `withGlosses`, `gloss()`).
+- Outil : `python3 scripts/gloss_tool.py extract <langue> sortie.json content/<dossier>` liste les textes sans glose ; `inject <langue> traductions.json` écrit le champ à côté de `fr` ; `bump "Traductions …"` monte la version des packs modifiés (sans bump, les installations existantes ne resynchronisent pas le pack).
+- Un fichier de la langue `<langue>.` (pack espagnol avec l'interface espagnole) n'a pas de glose à écrire.

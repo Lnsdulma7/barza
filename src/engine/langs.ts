@@ -116,9 +116,10 @@ export function getTargetLang(): LangCode {
  * Traduction affichée sous une réplique apprise : le français du contenu, sauf quand l'interface est dans la langue
  * apprise (anglais appris avec l'interface anglaise) : la glose n'aurait alors rien à traduire.
  */
-export function gloss(line: { fr: string; en?: string }): string {
+export function gloss(line: { fr: string; en?: string } & Partial<Record<LangCode, string>>): string {
   if (currentUiLang === currentTargetLang) return ''
-  return currentUiLang === 'en' && line.en ? line.en : line.fr
+  if (currentUiLang === 'fr') return line.fr
+  return line[currentUiLang] || line.en || line.fr
 }
 
 /** Ordre de secours d'un texte manquant : la langue demandée, puis l'anglais, puis le français, puis la première trouvée. */

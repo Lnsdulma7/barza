@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.278.0 — 2026-12-27 — Gloses du contenu dans toutes les langues d'interface
+
+- Mécanisme prêt pour traduire le contenu (scènes, histoires, packs…) dans les 7 langues d'interface : la glose de la langue d'interface est lue, sinon l'anglais, sinon le français. Aucun texte n'a encore changé.
+- Outil `scripts/gloss_tool.py` pour extraire, injecter et publier les gloses (version des packs montée).
+
 ## 0.277.1 — 2026-12-27 — Signalements dans la sauvegarde
 
 - La sauvegarde exportée contient maintenant les erreurs signalées (schéma 4). À l'import, elles s'ajoutent à celles du téléphone, sans doublon ; une ancienne sauvegarde ne supprime rien (dans la limite de 200 signalements).
