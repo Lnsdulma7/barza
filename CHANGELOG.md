@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.287.9 — 2026-12-27 — Allemand C1 : lot 6
+
+- Allemand C1 lot 6 : 3 packs (médecine, finance, nature et géographie), 56 entrées, relus par un agent indépendant.
+
 ## 0.287.8 — 2026-12-27 — Italien exposé : langue à apprendre dans Réglages
 
 - L'italien devient une langue à apprendre (demande de Léo : aller jusqu'au bout) : Réglages, défis, réactions de Barza, échelle du test de niveau, audit des langues.
