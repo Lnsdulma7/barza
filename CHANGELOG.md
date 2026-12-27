@@ -7,6 +7,10 @@
 - Se déconnecter ou supprimer le compte ne touche jamais à la progression.
 - Le prénom « Léo » n'est plus écrit pour tout le monde : c'est celui du compte, ou rien.
 
+## 0.287.17 — 2026-12-27 — Allemand A1 et A2 : phrases de tous les jours
+
+- Allemand A1 et A2 : 4 packs de phrases toutes faites (présentations, courses, projets, téléphone et administration), 145 entrées, relus par un agent indépendant.
+
 ## 0.287.16 — 2026-12-27 — Roumain A1 : 17 packs de vocabulaire
 
 - Vocabulaire roumain A1 : 17 packs (salutations, nombres, couleurs, temps, famille, nourriture, maison, corps, vêtements, animaux, météo, ville, transports, verbes, mots utiles), 656 entrées, relues par un agent indépendant ; niveaux A1, A2 et C2 ajoutés au filtre de Mes cartes.
@@ -375,7 +379,6 @@
 
 - Pack A1 Famille en italien (44 mots et expressions, leçon « avere », 6 exercices) ; relu par un agent indépendant. L'italien reste caché.
 
-
 ## 0.280.1 — 2026-12-27 — Allemand : packs Travail, Routine et Loisirs A2
 
 - Packs A2 allemand Travail (25 entrées, leçon des modaux), Routine (24, verbes séparables et réfléchis) et Loisirs (27, passé composé avec haben) avec 18 exercices ; relecture indépendante et aller-retour de traduction faits.
@@ -597,7 +600,6 @@ Page « Abonnement » (Plus, Famille, Gratuit) et étiquette « Plus » violette
 - Parcours prêt mais caché (drapeau `PLUS_OUVERT`) : rappel de fin d'essai (2 ou 3 jours avant), comparaison Gratuit / Plus, choix de l'abonnement avec prix, animation « Bienvenue dans Plus »
 - L'achat dans le store est un point d'accroche (`acheter()` dans `engine/abonnement.ts`), à brancher plus tard
 
-
 ## 0.244.0 — 2026-12-25
 
 Espagnol : quatre packs B1, Santé (impératif tú), Opinions (indicatif ou subjonctif), Médias et technologie (imparfait) et Souvenirs et récits (passé et imparfait), environ 130 éléments et 24 exercices. Pas encore proposé dans les Réglages.
@@ -607,7 +609,6 @@ Espagnol : quatre packs B1, Santé (impératif tú), Opinions (indicatif ou subj
 ## 0.243.0 — 2026-12-25
 
 Corrections : flèche et animation Braise sur « Commencer » de la tuile Préparer mon examen ; pictos de Réviser, Apprendre et Lire & parler en couleurs différentes ; la feuille du gel de série propose « Geler ma série » à partir des gels en réserve (plus d'achat direct, un lien vers la boutique s'il n'y en a plus) ; interrupteurs et curseur des Réglages redessinés (bouton rond centré, curseur lisible).
-
 
 ## 0.242.0 — 2026-12-25
 
@@ -2141,7 +2142,6 @@ Troisième passe UX/UI.
 
 - **Conjugaisons** : le tableau du verbe du jour passe sur une seule colonne sous 360 px, « el / ea » et « ei / ele » ne se coupent plus
 
-
 ## 0.54.0 — 2026-12-19
 
 Seconde passe UX/UI (suite de la 0.53.0).
@@ -2149,8 +2149,6 @@ Seconde passe UX/UI (suite de la 0.53.0).
 - **Quiz** : « Valider » et « Je ne sais pas » restent collés en bas de l'écran, même sur 320 × 568
 - **Accueil** : le titre « Bună dimineața » s'adapte à la largeur (plus de passage sur 2 lignes sur les petits écrans)
 - **Cibles et textes** : puces de la boutique à 44 px, légendes des personnages (scènes, exercices) et paliers de marche à 12 px minimum, détails des trophées à 12,5 px
-
-
 
 ## 0.53.0 — 2026-12-19
 
