@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.285.5 — 2026-12-27 — Russe : packs A2 Loisirs, Voyage, Émotions, Administration (langue encore cachée)
+
+- Quatre packs A2 (loisirs, voyage, émotions et sentiments, administration et démarches), 103 entrées, relus par deux passes indépendantes (non natives) et vérifiés par aller-retour de traduction à l'aveugle.
+- Quatre leçons : « мне нравится », из + génitif, « мне грустно », можно / нельзя / нужно / надо. Exercices : 24.
+
 ## 0.285.4 — 2026-12-27 — Italien : test de niveau A1 à B2
 
 - Test de positionnement italien (48 questions : vocabulaire, grammaire, expressions, écoute, 3 par niveau et par bloc), avec choix anglais ; relu par un agent indépendant. L'italien reste caché.
