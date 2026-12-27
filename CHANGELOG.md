@@ -1,8 +1,12 @@
 # Changelog
 
-## 0.287.14 — 2026-12-27 — Allemand A1 et A2 : phrases de tous les jours
+## 0.287.15 — 2026-12-27 — Allemand A1 et A2 : phrases de tous les jours
 
 - Allemand A1 et A2 : 4 packs de phrases toutes faites (présentations, courses, projets, téléphone et administration), 145 entrées, relus par un agent indépendant.
+
+## 0.287.14 — 2026-12-27 — Italien A2 : 14 packs de plus (A2 à 618 mots)
+
+- Italien A2 : nature, cuisine, magasins, école, musique, corps, aéroport, maison, caractère, adverbes, banque, restaurant, numérique, sport, mesures (+310 mots, relecture indépendante)
 
 ## 0.287.13 — 2026-12-27 — Allemand B1 : lot 3
 
