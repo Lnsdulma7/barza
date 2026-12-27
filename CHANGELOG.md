@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.287.10 — 2026-12-27 — Carte « Parler » : « À tester sur Plus »
+
+- La pastille du voile de la carte « Parler avec Lilia » dit « À tester sur » suivi de l'étiquette violette « Plus » (7 langues).
+
 ## 0.287.9 — 2026-12-27 — Allemand C1 : lot 6
 
 - Allemand C1 lot 6 : 3 packs (médecine, finance, nature et géographie), 56 entrées, relus par un agent indépendant.

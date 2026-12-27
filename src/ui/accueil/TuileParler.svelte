@@ -6,6 +6,7 @@
   import { allySprite } from '../voyage/assets'
   import { reveal } from '../reveal'
   import Etiquette from '../Etiquette.svelte'
+  import Plus from '../Plus.svelte'
   import { abonnement } from '../plus/actif.svelte'
   import { go } from '../router.svelte'
   import { CONVERSATION_IA_OUVERTE } from '../../engine/offre'
@@ -26,7 +27,7 @@
     <div class="cache" role="note">
       <span class="pastille">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
-        {t('accueil.bientotDisponible')}
+        {t('accueil.parlerATester')} <Plus />
       </span>
     </div>
   {/if}
