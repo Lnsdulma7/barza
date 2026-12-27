@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.12 — 2026-12-27 — Italien : packs B2 Société, Économie et Science
+
+- Trois premiers packs B2 en italien (71 entrées) avec une leçon (passé simple) ; relus par un agent indépendant. L'italien reste caché.
+
 ## 0.285.11 — 2026-12-27 — Italien : packs B1 Cuisine et Sport
 
 - Deux packs B1 en italien (44 entrées) avec deux leçons (pronoms combinés, stare + gérondif) ; relus par un agent indépendant. L'italien reste caché.
