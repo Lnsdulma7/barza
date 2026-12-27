@@ -1,0 +1,432 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.a2.stadt",
+    "version": "0.1.0",
+    "title": {
+      "fr": "La ville et les directions"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:ville"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 17 mot. Relecture indépendante (agent relecteur, non natif) : un agent relecteur a corrigé gast (lemme), Torte, Umzug, Weg, Hase, rühren et des traductions d’exemples ; aller-retour non fait (relecteur seul). Doute : formules de vœux (Frohes neues Jahr, Guten Rutsch)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.stadt.innenstadt",
+      "level": "A2",
+      "tags": [
+        "theme:stadt"
+      ],
+      "text": "die Innenstadt",
+      "fr": "centre-ville",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Innenstädte"
+      },
+      "examples": [
+        {
+          "text": "Die Innenstadt ist am Samstag voll.",
+          "fr": "Le centre-ville est plein le samedi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.stadt.kreuzung",
+      "level": "A2",
+      "tags": [
+        "theme:stadt"
+      ],
+      "text": "die Kreuzung",
+      "fr": "carrefour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Kreuzungen"
+      },
+      "examples": [
+        {
+          "text": "An der Kreuzung gehen Sie rechts.",
+          "fr": "Au carrefour, vous allez à droite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.stadt.ampel",
+      "level": "A2",
+      "tags": [
+        "theme:stadt"
+      ],
+      "text": "die Ampel",
+      "fr": "feu de signalisation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Ampeln"
+      },
+      "examples": [
+        {
+          "text": "Die Ampel ist gerade rot.",
+          "fr": "Le feu est rouge en ce moment."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.stadt.bruecke",
+      "level": "A2",
+      "tags": [
+        "theme:stadt"
+      ],
+      "text": "die Brücke",
+      "fr": "pont",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Brücken"
+      },
+      "examples": [
+        {
+          "text": "Wir gehen über die Brücke.",
+          "fr": "Nous traversons le pont."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.stadt.weg",
+      "level": "A2",
+      "tags": [
+        "theme:stadt"
+      ],
+      "text": "der Weg",
+      "fr": "chemin, trajet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Wege"
+      },
+      "examples": [
+        {
+          "text": "Wie lange dauert der Weg zum Bahnhof?",
+          "fr": "Combien de temps dure le trajet jusqu’à la gare ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.stadt.ecke",
+      "level": "A2",
+      "tags": [
+        "theme:stadt"
+      ],
+      "text": "die Ecke",
+      "fr": "coin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Ecken"
+      },
+      "examples": [
+        {
+          "text": "Die Bäckerei ist um die Ecke.",
+          "fr": "La boulangerie est au coin de la rue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.stadt.gebaeude",
+      "level": "A2",
+      "tags": [
+        "theme:stadt"
+      ],
+      "text": "das Gebäude",
+      "fr": "bâtiment",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Gebäude"
+      },
+      "examples": [
+        {
+          "text": "Das Gebäude ist sehr alt.",
+          "fr": "Le bâtiment est très ancien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.stadt.hochhaus",
+      "level": "A2",
+      "tags": [
+        "theme:stadt"
+      ],
+      "text": "das Hochhaus",
+      "fr": "tour, immeuble",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Hochhäuser"
+      },
+      "examples": [
+        {
+          "text": "Im Zentrum stehen viele Hochhäuser.",
+          "fr": "Au centre, il y a beaucoup de grands immeubles."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.stadt.museum",
+      "level": "A2",
+      "tags": [
+        "theme:stadt"
+      ],
+      "text": "das Museum",
+      "fr": "musée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Museen"
+      },
+      "examples": [
+        {
+          "text": "Das Museum ist montags geschlossen.",
+          "fr": "Le musée est fermé le lundi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.stadt.denkmal",
+      "level": "A2",
+      "tags": [
+        "theme:stadt"
+      ],
+      "text": "das Denkmal",
+      "fr": "monument",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Denkmäler"
+      },
+      "examples": [
+        {
+          "text": "Vor dem Rathaus steht ein Denkmal.",
+          "fr": "Devant la mairie se trouve un monument."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.stadt.verkehr",
+      "level": "A2",
+      "tags": [
+        "theme:stadt"
+      ],
+      "text": "der Verkehr",
+      "fr": "circulation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Heute ist viel Verkehr.",
+          "fr": "Aujourd’hui, il y a beaucoup de circulation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.stadt.fussgaenger",
+      "level": "A2",
+      "tags": [
+        "theme:stadt"
+      ],
+      "text": "der Fußgänger",
+      "fr": "piéton",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Fußgänger"
+      },
+      "examples": [
+        {
+          "text": "Die Fußgänger warten an der Ampel.",
+          "fr": "Les piétons attendent au feu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.stadt.abbiegen",
+      "level": "A2",
+      "tags": [
+        "theme:stadt"
+      ],
+      "text": "abbiegen",
+      "fr": "tourner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "biege ab",
+        "pres3sg": "biegt ab",
+        "pres2sg": "biegst ab",
+        "partizip": "abgebogen"
+      },
+      "examples": [
+        {
+          "text": "Hier müssen Sie links abbiegen.",
+          "fr": "Ici, vous devez tourner à gauche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.stadt.ueberqueren",
+      "level": "A2",
+      "tags": [
+        "theme:stadt"
+      ],
+      "text": "überqueren",
+      "fr": "traverser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "überquere",
+        "pres3sg": "überquert",
+        "pres2sg": "überquerst",
+        "partizip": "überquert"
+      },
+      "examples": [
+        {
+          "text": "Ich überquere die Straße.",
+          "fr": "Je traverse la rue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.stadt.sich-verlaufen",
+      "level": "A2",
+      "tags": [
+        "theme:stadt"
+      ],
+      "text": "sich verlaufen",
+      "fr": "se perdre (à pied)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "verlaufe mich",
+        "pres3sg": "verläuft sich",
+        "pres2sg": "verläufst dich",
+        "partizip": "verlaufen"
+      },
+      "examples": [
+        {
+          "text": "Ich verlaufe mich in jeder neuen Stadt.",
+          "fr": "Je me perds dans chaque nouvelle ville."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.stadt.wie-komme-ich-zum-bahnhof",
+      "level": "A2",
+      "tags": [
+        "theme:stadt"
+      ],
+      "text": "Wie komme ich zum Bahnhof?",
+      "fr": "Comment aller à la gare ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Entschuldigung, wie komme ich zum Bahnhof?",
+          "fr": "Excusez-moi, comment aller à la gare ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.stadt.gehen-sie-hier-links",
+      "level": "A2",
+      "tags": [
+        "theme:stadt"
+      ],
+      "text": "Gehen Sie hier links.",
+      "fr": "Tournez ici à gauche.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Gehen Sie hier links, dann sehen Sie die Kirche.",
+          "fr": "Tournez ici à gauche, puis vous verrez l’église."
+        }
+      ]
+    }
+  ]
+}

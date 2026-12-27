@@ -1,0 +1,515 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.a2.feste",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Fêtes et traditions"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:fetes"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 21 mot. Relecture indépendante (agent relecteur, non natif) : un agent relecteur a corrigé gast (lemme), Torte, Umzug, Weg, Hase, rühren et des traductions d’exemples ; aller-retour non fait (relecteur seul). Doute : formules de vœux (Frohes neues Jahr, Guten Rutsch)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.feste.fest",
+      "level": "A2",
+      "tags": [
+        "theme:feste"
+      ],
+      "text": "das Fest",
+      "fr": "fête",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Feste"
+      },
+      "examples": [
+        {
+          "text": "Im Dorf gibt es ein großes Fest.",
+          "fr": "Dans le village, il y a une grande fête."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.feste.geburtstag",
+      "level": "A2",
+      "tags": [
+        "theme:feste"
+      ],
+      "text": "der Geburtstag",
+      "fr": "anniversaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Geburtstage"
+      },
+      "examples": [
+        {
+          "text": "Morgen habe ich Geburtstag.",
+          "fr": "Demain, c’est mon anniversaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.feste.hochzeit",
+      "level": "A2",
+      "tags": [
+        "theme:feste"
+      ],
+      "text": "die Hochzeit",
+      "fr": "mariage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Hochzeiten"
+      },
+      "examples": [
+        {
+          "text": "Die Hochzeit ist im Juni.",
+          "fr": "Le mariage a lieu en juin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.feste.weihnachten",
+      "level": "A2",
+      "tags": [
+        "theme:feste"
+      ],
+      "text": "Weihnachten",
+      "fr": "Noël",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Zu Weihnachten sind wir bei meinen Eltern.",
+          "fr": "À Noël, nous sommes chez mes parents."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.feste.ostern",
+      "level": "A2",
+      "tags": [
+        "theme:feste"
+      ],
+      "text": "Ostern",
+      "fr": "Pâques",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Zu Ostern suchen die Kinder Eier.",
+          "fr": "À Pâques, les enfants cherchent des œufs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.feste.geschenk",
+      "level": "A2",
+      "tags": [
+        "theme:feste"
+      ],
+      "text": "das Geschenk",
+      "fr": "cadeau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Geschenke"
+      },
+      "examples": [
+        {
+          "text": "Das Geschenk liegt unter dem Weihnachtsbaum.",
+          "fr": "Le cadeau est sous le sapin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.feste.feier",
+      "level": "A2",
+      "tags": [
+        "theme:feste"
+      ],
+      "text": "die Feier",
+      "fr": "fête, célébration",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Feiern"
+      },
+      "examples": [
+        {
+          "text": "Die Feier beginnt um acht Uhr.",
+          "fr": "La fête commence à huit heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.feste.kerze",
+      "level": "A2",
+      "tags": [
+        "theme:feste"
+      ],
+      "text": "die Kerze",
+      "fr": "bougie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Kerzen"
+      },
+      "examples": [
+        {
+          "text": "Auf dem Kuchen brennen drei Kerzen.",
+          "fr": "Trois bougies brûlent sur le gâteau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.feste.weihnachtsbaum",
+      "level": "A2",
+      "tags": [
+        "theme:feste"
+      ],
+      "text": "der Weihnachtsbaum",
+      "fr": "sapin de Noël",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Weihnachtsbäume"
+      },
+      "examples": [
+        {
+          "text": "Wir schmücken den Weihnachtsbaum.",
+          "fr": "Nous décorons le sapin de Noël."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.feste.feuerwerk",
+      "level": "A2",
+      "tags": [
+        "theme:feste"
+      ],
+      "text": "das Feuerwerk",
+      "fr": "feu d’artifice",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Feuerwerke"
+      },
+      "examples": [
+        {
+          "text": "Um Mitternacht gibt es ein Feuerwerk.",
+          "fr": "À minuit, il y a un feu d’artifice."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.feste.tradition",
+      "level": "A2",
+      "tags": [
+        "theme:feste"
+      ],
+      "text": "die Tradition",
+      "fr": "tradition",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Traditionen"
+      },
+      "examples": [
+        {
+          "text": "Das ist bei uns eine alte Tradition.",
+          "fr": "C’est chez nous une vieille tradition."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.feste.umzug",
+      "level": "A2",
+      "tags": [
+        "theme:feste"
+      ],
+      "text": "der Umzug",
+      "fr": "défilé, cortège (≠ déménagement)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Umzüge"
+      },
+      "examples": [
+        {
+          "text": "Der Umzug geht durch die ganze Stadt.",
+          "fr": "Le défilé traverse toute la ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.feste.torte",
+      "level": "A2",
+      "tags": [
+        "theme:feste"
+      ],
+      "text": "die Torte",
+      "fr": "gâteau (à la crème, de fête)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Torten"
+      },
+      "examples": [
+        {
+          "text": "Die Torte schmeckt wunderbar.",
+          "fr": "Le gâteau est délicieux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.feste.gast",
+      "level": "A2",
+      "tags": [
+        "theme:feste"
+      ],
+      "text": "der Gast",
+      "fr": "invité, hôte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Gäste"
+      },
+      "examples": [
+        {
+          "text": "Heute Abend kommt ein Gast zum Essen.",
+          "fr": "Ce soir, un invité vient dîner."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.feste.feiern",
+      "level": "A2",
+      "tags": [
+        "theme:feste"
+      ],
+      "text": "feiern",
+      "fr": "fêter, faire la fête",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "feiere",
+        "pres3sg": "feiert",
+        "pres2sg": "feierst",
+        "partizip": "gefeiert"
+      },
+      "examples": [
+        {
+          "text": "Wir feiern bis in die Nacht.",
+          "fr": "Nous faisons la fête jusque tard dans la nuit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.feste.schenken",
+      "level": "A2",
+      "tags": [
+        "theme:feste"
+      ],
+      "text": "schenken",
+      "fr": "offrir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "schenke",
+        "pres3sg": "schenkt",
+        "pres2sg": "schenkst",
+        "partizip": "geschenkt"
+      },
+      "examples": [
+        {
+          "text": "Ich schenke ihr ein Buch.",
+          "fr": "Je lui offre un livre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.feste.gratulieren",
+      "level": "A2",
+      "tags": [
+        "theme:feste"
+      ],
+      "text": "gratulieren",
+      "fr": "féliciter (+ datif)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "gratuliere",
+        "pres3sg": "gratuliert",
+        "pres2sg": "gratulierst",
+        "partizip": "gratuliert"
+      },
+      "examples": [
+        {
+          "text": "Ich gratuliere dir zum Geburtstag.",
+          "fr": "Je te félicite pour ton anniversaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.feste.festlich",
+      "level": "A2",
+      "tags": [
+        "theme:feste"
+      ],
+      "text": "festlich",
+      "fr": "festif",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Der Saal ist festlich geschmückt.",
+          "fr": "La salle est décorée pour la fête."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.feste.traditionell",
+      "level": "A2",
+      "tags": [
+        "theme:feste"
+      ],
+      "text": "traditionell",
+      "fr": "traditionnel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das ist ein traditionelles Essen.",
+          "fr": "C’est un repas traditionnel."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.feste.frohe-ostern",
+      "level": "A2",
+      "tags": [
+        "theme:feste"
+      ],
+      "text": "Frohe Ostern!",
+      "fr": "Joyeuses Pâques !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Frohe Ostern! Viel Spaß bei der Eiersuche.",
+          "fr": "Joyeuses Pâques ! Amuse-toi bien à chercher les œufs."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.feste.ein-gutes-neues-jahr",
+      "level": "A2",
+      "tags": [
+        "theme:feste"
+      ],
+      "text": "Ein gutes neues Jahr!",
+      "fr": "Bonne année !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Prost! Ein gutes neues Jahr!",
+          "fr": "À la vôtre ! Bonne année !"
+        }
+      ]
+    }
+  ]
+}

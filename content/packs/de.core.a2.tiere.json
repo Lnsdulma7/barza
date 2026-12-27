@@ -1,0 +1,649 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.a2.tiere",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Animaux"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:animaux"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 26 mot. Relecture indépendante (agent relecteur, non natif) : un agent relecteur a corrigé gast (lemme), Torte, Umzug, Weg, Hase, rühren et des traductions d’exemples ; aller-retour non fait (relecteur seul). Doute : formules de vœux (Frohes neues Jahr, Guten Rutsch)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere.tier",
+      "level": "A2",
+      "tags": [
+        "theme:tiere"
+      ],
+      "text": "das Tier",
+      "fr": "animal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Tiere"
+      },
+      "examples": [
+        {
+          "text": "Im Zoo gibt es viele Tiere.",
+          "fr": "Au zoo, il y a beaucoup d’animaux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere.haustier",
+      "level": "A2",
+      "tags": [
+        "theme:tiere"
+      ],
+      "text": "das Haustier",
+      "fr": "animal de compagnie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Haustiere"
+      },
+      "examples": [
+        {
+          "text": "Mein Haustier ist eine Katze.",
+          "fr": "Mon animal de compagnie est un chat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere.hund",
+      "level": "A2",
+      "tags": [
+        "theme:tiere"
+      ],
+      "text": "der Hund",
+      "fr": "chien",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Hunde"
+      },
+      "examples": [
+        {
+          "text": "Der Hund bellt sehr laut.",
+          "fr": "Le chien aboie très fort."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere.katze",
+      "level": "A2",
+      "tags": [
+        "theme:tiere"
+      ],
+      "text": "die Katze",
+      "fr": "chat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Katzen"
+      },
+      "examples": [
+        {
+          "text": "Die Katze schläft auf dem Sofa.",
+          "fr": "Le chat dort sur le canapé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere.pferd",
+      "level": "A2",
+      "tags": [
+        "theme:tiere"
+      ],
+      "text": "das Pferd",
+      "fr": "cheval",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Pferde"
+      },
+      "examples": [
+        {
+          "text": "Das Pferd läuft schnell über die Wiese.",
+          "fr": "Le cheval court vite dans le pré."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere.kuh",
+      "level": "A2",
+      "tags": [
+        "theme:tiere"
+      ],
+      "text": "die Kuh",
+      "fr": "vache",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Kühe"
+      },
+      "examples": [
+        {
+          "text": "Die Kuh gibt jeden Tag Milch.",
+          "fr": "La vache donne du lait chaque jour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere.schwein",
+      "level": "A2",
+      "tags": [
+        "theme:tiere"
+      ],
+      "text": "das Schwein",
+      "fr": "cochon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Schweine"
+      },
+      "examples": [
+        {
+          "text": "Das Schwein liegt im Stroh.",
+          "fr": "Le cochon est couché dans la paille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere.schaf",
+      "level": "A2",
+      "tags": [
+        "theme:tiere"
+      ],
+      "text": "das Schaf",
+      "fr": "mouton, brebis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Schafe"
+      },
+      "examples": [
+        {
+          "text": "Die Schafe stehen auf dem Berg.",
+          "fr": "Les moutons sont sur la montagne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere.huhn",
+      "level": "A2",
+      "tags": [
+        "theme:tiere"
+      ],
+      "text": "das Huhn",
+      "fr": "poule",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Hühner"
+      },
+      "examples": [
+        {
+          "text": "Das Huhn legt jeden Morgen ein Ei.",
+          "fr": "La poule pond un œuf chaque matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere.vogel",
+      "level": "A2",
+      "tags": [
+        "theme:tiere"
+      ],
+      "text": "der Vogel",
+      "fr": "oiseau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Vögel"
+      },
+      "examples": [
+        {
+          "text": "Der Vogel singt im Baum.",
+          "fr": "L’oiseau chante dans l’arbre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere.maus",
+      "level": "A2",
+      "tags": [
+        "theme:tiere"
+      ],
+      "text": "die Maus",
+      "fr": "souris",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Mäuse"
+      },
+      "examples": [
+        {
+          "text": "Die Katze fängt eine Maus.",
+          "fr": "Le chat attrape une souris."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere.hase",
+      "level": "A2",
+      "tags": [
+        "theme:tiere"
+      ],
+      "text": "der Hase",
+      "fr": "lièvre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Hasen"
+      },
+      "examples": [
+        {
+          "text": "Der Hase springt über das Feld.",
+          "fr": "Le lièvre saute par-dessus le champ."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere.fuchs",
+      "level": "A2",
+      "tags": [
+        "theme:tiere"
+      ],
+      "text": "der Fuchs",
+      "fr": "renard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Füchse"
+      },
+      "examples": [
+        {
+          "text": "Der Fuchs wohnt im Wald.",
+          "fr": "Le renard vit dans la forêt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere.baer",
+      "level": "A2",
+      "tags": [
+        "theme:tiere"
+      ],
+      "text": "der Bär",
+      "fr": "ours",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Bären"
+      },
+      "examples": [
+        {
+          "text": "Im Winter schläft der Bär.",
+          "fr": "En hiver, l’ours dort."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere.wolf",
+      "level": "A2",
+      "tags": [
+        "theme:tiere"
+      ],
+      "text": "der Wolf",
+      "fr": "loup",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Wölfe"
+      },
+      "examples": [
+        {
+          "text": "Der Wolf lebt im Wald.",
+          "fr": "Le loup vit dans la forêt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere.ente",
+      "level": "A2",
+      "tags": [
+        "theme:tiere"
+      ],
+      "text": "die Ente",
+      "fr": "canard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Enten"
+      },
+      "examples": [
+        {
+          "text": "Die Enten schwimmen auf dem See.",
+          "fr": "Les canards nagent sur le lac."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere.frosch",
+      "level": "A2",
+      "tags": [
+        "theme:tiere"
+      ],
+      "text": "der Frosch",
+      "fr": "grenouille",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Frösche"
+      },
+      "examples": [
+        {
+          "text": "Der Frosch sitzt am Teich.",
+          "fr": "La grenouille est assise près de l’étang."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere.biene",
+      "level": "A2",
+      "tags": [
+        "theme:tiere"
+      ],
+      "text": "die Biene",
+      "fr": "abeille",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Bienen"
+      },
+      "examples": [
+        {
+          "text": "Die Biene sammelt Honig.",
+          "fr": "L’abeille récolte du miel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere.schmetterling",
+      "level": "A2",
+      "tags": [
+        "theme:tiere"
+      ],
+      "text": "der Schmetterling",
+      "fr": "papillon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Schmetterlinge"
+      },
+      "examples": [
+        {
+          "text": "Ein bunter Schmetterling fliegt vorbei.",
+          "fr": "Un papillon coloré passe en volant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere.bellen",
+      "level": "A2",
+      "tags": [
+        "theme:tiere"
+      ],
+      "text": "bellen",
+      "fr": "aboyer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "belle",
+        "pres3sg": "bellt",
+        "pres2sg": "bellst",
+        "partizip": "gebellt"
+      },
+      "examples": [
+        {
+          "text": "Der Hund bellt nachts.",
+          "fr": "Le chien aboie la nuit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere.fuettern",
+      "level": "A2",
+      "tags": [
+        "theme:tiere"
+      ],
+      "text": "füttern",
+      "fr": "nourrir (un animal)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "füttere",
+        "pres3sg": "füttert",
+        "pres2sg": "fütterst",
+        "partizip": "gefüttert"
+      },
+      "examples": [
+        {
+          "text": "Ich füttere die Katze zweimal am Tag.",
+          "fr": "Je nourris le chat deux fois par jour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere.fangen",
+      "level": "A2",
+      "tags": [
+        "theme:tiere"
+      ],
+      "text": "fangen",
+      "fr": "attraper",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "fange",
+        "pres3sg": "fängt",
+        "pres2sg": "fängst",
+        "partizip": "gefangen"
+      },
+      "examples": [
+        {
+          "text": "Die Katze fängt eine Maus.",
+          "fr": "Le chat attrape une souris."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere.beissen",
+      "level": "A2",
+      "tags": [
+        "theme:tiere"
+      ],
+      "text": "beißen",
+      "fr": "mordre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "beiße",
+        "pres3sg": "beißt",
+        "pres2sg": "beißt",
+        "partizip": "gebissen"
+      },
+      "examples": [
+        {
+          "text": "Der Hund beißt nicht.",
+          "fr": "Le chien ne mord pas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere.wild",
+      "level": "A2",
+      "tags": [
+        "theme:tiere"
+      ],
+      "text": "wild",
+      "fr": "sauvage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Der Wolf ist ein wildes Tier.",
+          "fr": "Le loup est un animal sauvage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere.zahm",
+      "level": "A2",
+      "tags": [
+        "theme:tiere"
+      ],
+      "text": "zahm",
+      "fr": "apprivoisé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Der Vogel ist ganz zahm.",
+          "fr": "L’oiseau est tout à fait apprivoisé."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.tiere.haben-sie-ein-haustier",
+      "level": "A2",
+      "tags": [
+        "theme:tiere"
+      ],
+      "text": "Haben Sie ein Haustier?",
+      "fr": "Avez-vous un animal de compagnie ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Haben Sie ein Haustier? – Ja, einen Hund.",
+          "fr": "Avez-vous un animal de compagnie ? – Oui, un chien."
+        }
+      ]
+    }
+  ]
+}
