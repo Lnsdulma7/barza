@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.8 — 2026-12-27 — Allemand B2 : travail et culture
+
+- Allemand B2 lot 3 : 2 packs (monde du travail, culture et médias), 45 entrées (masqué).
+
 ## 0.285.7 — 2026-12-27 — Allemand B2 : médecine, habitat, alimentation, caractère
 
 - Allemand B2 lot 2 : 4 packs (médecine, habitat, alimentation, caractère), 88 entrées (masqué).
