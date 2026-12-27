@@ -34,6 +34,13 @@ export const NOUVEAUX_ACCESSOIRES = {
   glace: lazyFields({}, { nom: () => msg('accessoires.glace.nom'), avec: () => msg('accessoires.glace.avec') }),
   moka: lazyFields({}, { nom: () => msg('accessoires.moka.nom'), avec: () => msg('accessoires.moka.avec') }),
   tambourin: lazyFields({}, { nom: () => msg('accessoires.tambourin.nom'), avec: () => msg('accessoires.tambourin.avec') }),
+  kokochnik: lazyFields({}, { nom: () => msg('accessoires.kokochnik.nom'), avec: () => msg('accessoires.kokochnik.avec') }),
+  bonnetarina: lazyFields({}, { nom: () => msg('accessoires.bonnetarina.nom'), avec: () => msg('accessoires.bonnetarina.avec') }),
+  besicles: lazyFields({}, { nom: () => msg('accessoires.besicles.nom'), avec: () => msg('accessoires.besicles.avec') }),
+  samovar: lazyFields({}, { nom: () => msg('accessoires.samovar.nom'), avec: () => msg('accessoires.samovar.avec') }),
+  plumefeu: lazyFields({}, { nom: () => msg('accessoires.plumefeu.nom'), avec: () => msg('accessoires.plumefeu.avec') }),
+  accordeon: lazyFields({}, { nom: () => msg('accessoires.accordeon.nom'), avec: () => msg('accessoires.accordeon.avec') }),
+  // Monde russe : kokochnik de givre, bonnet à pompon, lunettes du Chat savant, petit samovar, plume de l'Oiseau de feu, accordéon.
   // Monde italien : béret d'Arlequin, couronne de roses, masque et tuba, cornet de glace, cafetière moka, tambourin.
   // Monde allemand : bonnet à grelots, chapeau à plume, casque de vélo, bretzel, pendule à coucou, oreiller.
   // Monde espagnol : haut-de-forme, txapela, suroît, éventail, churros, guitare.

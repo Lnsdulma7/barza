@@ -75,8 +75,19 @@ const MINI_BOSSES_IT: MiniBoss[] = [
   { id: 'anguana', name: 'L’Anguana' },
   { id: 'badalisc', name: 'Il Badalisc' },
 ]
+/** Monde russe : les 8 boss d'Apprendre de la quête russe. */
+const MINI_BOSSES_RU: MiniBoss[] = [
+  { id: 'leshi', name: 'Le Léchi' },
+  { id: 'domovoi', name: 'Le Domovoï' },
+  { id: 'kikimora', name: 'La Kikimora' },
+  { id: 'morozko', name: 'Morozko' },
+  { id: 'kolobok', name: 'Kolobok' },
+  { id: 'liagouchka', name: 'La Princesse grenouille' },
+  { id: 'emelia', name: 'Émélia' },
+  { id: 'shurale', name: 'Chouralé' },
+]
 /** Mini boss du monde actif ; le cycle du duel s'adapte à leur nombre et ignore les identifiants de l'autre monde. */
-export const MINI_BOSSES: MiniBoss[] = BOOT_TARGET_LANG === 'en' ? MINI_BOSSES_EN : BOOT_TARGET_LANG === 'es' ? MINI_BOSSES_ES : BOOT_TARGET_LANG === 'de' ? MINI_BOSSES_DE : BOOT_TARGET_LANG === 'it' ? MINI_BOSSES_IT : MINI_BOSSES_RO
+export const MINI_BOSSES: MiniBoss[] = BOOT_TARGET_LANG === 'en' ? MINI_BOSSES_EN : BOOT_TARGET_LANG === 'es' ? MINI_BOSSES_ES : BOOT_TARGET_LANG === 'de' ? MINI_BOSSES_DE : BOOT_TARGET_LANG === 'it' ? MINI_BOSSES_IT : BOOT_TARGET_LANG === 'ru' ? MINI_BOSSES_RU : MINI_BOSSES_RO
 export const MINI_BOSS_BY_ID = new Map(MINI_BOSSES.map((b) => [b.id, b]))
 
 /** État gardé dans le profil. `cycle` : ordre mélangé en cours ; `pos` : prochain boss à tirer. */
