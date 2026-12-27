@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.282.0 — 2026-12-27 — Marches et conversations traduites en espagnol, allemand, italien et russe
+
+- Les marches (explications, exercices) et les conversations ont leurs traductions en es, de, it, ru (1 408 textes par langue) ; l'interface dans une de ces langues les lit, sinon l'anglais, sinon le français.
+- Traductions faites par Claude, relues par une passe indépendante par langue : pas de relecture par un locuteur natif. Variante d'espagnol (neutre/péninsulaire) et choix « euch/Ihnen » en allemand à confirmer.
+
 ## 0.281.3 — 2026-12-27 — Allemand : test de niveau A1 à B2
 
 - Allemand (caché) : test de positionnement A1-B2 (48 questions, vocabulaire, grammaire, expressions, écoute), relecture indépendante
