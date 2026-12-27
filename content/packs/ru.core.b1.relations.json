@@ -1,0 +1,645 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.b1.relations",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Relations et amitié"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:relations",
+      "gram:reflechi"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 20 mots et expressions de relations (russe standard), 1 leçon (verbes en -ся) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 3 corrections (ids доверять et ссориться, forme féminine de « enchanté ») ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.relations.druzhba",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "дружба",
+      "fr": "amitié",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Дружба важна.",
+          "fr": "L'amitié est importante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.relations.sosedi",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "соседи",
+      "fr": "voisins",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Наши соседи добрые.",
+          "fr": "Nos voisins sont gentils."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.relations.svidanie",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "свидание",
+      "fr": "rendez-vous (amoureux)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "У нас свидание.",
+          "fr": "Nous avons un rendez-vous."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.relations.svadba",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "свадьба",
+      "fr": "mariage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Свадьба в июне.",
+          "fr": "Le mariage est en juin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.relations.muzh",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "муж",
+      "fr": "mari",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мой муж работает.",
+          "fr": "Mon mari travaille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.relations.zhena",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "жена",
+      "fr": "épouse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Моя жена дома.",
+          "fr": "Ma femme est à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.relations.znakomyy",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "знакомый",
+      "fr": "connaissance, personne connue",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это мой знакомый.",
+          "fr": "C'est une de mes connaissances."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.relations.ssora",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "ссора",
+      "fr": "dispute",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "У нас была ссора.",
+          "fr": "Nous avons eu une dispute."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.relations.doverie",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "доверие",
+      "fr": "confiance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Доверие очень важно.",
+          "fr": "La confiance est très importante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.relations.dobryy",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "добрый",
+      "fr": "gentil, bon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "добрая"
+      },
+      "examples": [
+        {
+          "text": "Он добрый человек.",
+          "fr": "C'est un homme gentil."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.relations.odinokiy",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "одинокий",
+      "fr": "seul, solitaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "одинокая"
+      },
+      "examples": [
+        {
+          "text": "Он чувствует себя одиноким.",
+          "fr": "Il se sent seul."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.relations.znakomitsya",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "знакомиться",
+      "fr": "faire connaissance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "знакомлюсь"
+      },
+      "examples": [
+        {
+          "text": "Я знакомлюсь с соседями.",
+          "fr": "Je fais connaissance avec les voisins."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.relations.vstrechatsya",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "встречаться",
+      "fr": "se voir, se retrouver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "встречаюсь"
+      },
+      "examples": [
+        {
+          "text": "Я встречаюсь с другом.",
+          "fr": "Je retrouve un ami."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.relations.ssoritsya",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "ссориться",
+      "fr": "se disputer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "ссорюсь"
+      },
+      "examples": [
+        {
+          "text": "Я редко ссорюсь с братом.",
+          "fr": "Je me dispute rarement avec mon frère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.relations.obshchatsya",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "общаться",
+      "fr": "communiquer, fréquenter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "общаюсь"
+      },
+      "examples": [
+        {
+          "text": "Я общаюсь с друзьями.",
+          "fr": "Je fréquente des amis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.relations.doveryat",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "доверять",
+      "fr": "faire confiance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "доверяю"
+      },
+      "examples": [
+        {
+          "text": "Я доверяю другу.",
+          "fr": "Je fais confiance à mon ami."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.relations.rad-poznakomitsya",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "Рад познакомиться.",
+      "fr": "Enchanté. (un homme parle ; une femme dit « Рада познакомиться »)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Здравствуйте! Рад познакомиться.",
+          "fr": "Bonjour ! Enchanté."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.relations.davno-ne-videlis",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "Давно не виделись!",
+      "fr": "Ça fait longtemps ! (on ne s'est pas vus depuis longtemps)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Привет! Давно не виделись!",
+          "fr": "Salut ! Ça fait longtemps !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.relations.pozdravlyayu",
+      "level": "B1",
+      "tags": [
+        "theme:relations"
+      ],
+      "text": "Поздравляю!",
+      "fr": "Félicitations !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Поздравляю! Это отличная новость.",
+          "fr": "Félicitations ! C'est une excellente nouvelle."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.sya",
+      "level": "B1",
+      "tags": [
+        "gram:reflechi"
+      ],
+      "fr": "Les verbes en « -ся » : se retrouver, se disputer",
+      "title": {
+        "fr": "Les verbes en « -ся » : se retrouver, se disputer"
+      },
+      "teaser": "встречаться · ссориться",
+      "body": {
+        "fr": "- Beaucoup de verbes russes se terminent par **-ся** (ou **-сь** après une voyelle) : l'action est **réfléchie** ou **réciproque**.\n- *встречаться* (se retrouver), *ссориться* (se disputer), *знакомиться* (faire connaissance), *общаться* (communiquer).\n- Conjugaison : on ajoute **-сь** après une voyelle (*я встречаюсь*, *мы встречаемся*) et **-ся** après une consonne (*он встречается*, *они встречаются*).\n\n| | *встречаться* |\n|---|---|\n| *я* | *встречаюсь* |\n| *ты* | *встречаешься* |\n| *он / она* | *встречается* |\n| *мы* | *встречаемся* |\n| *вы* | *встречаетесь* |\n| *они* | *встречаются* |\n\n- Ces verbes sont souvent **suivis de *с* + instrumental** : *Я встречаюсь с другом.*"
+      },
+      "idea": {
+        "fr": "En français, *se retrouver* et *se disputer* ont un petit mot devant : *se*. En russe, ce petit mot est collé à la fin du verbe : *-ся*. Le verbe se conjugue comme d'habitude, avec *-сь* ou *-ся* en plus."
+      },
+      "examples": [
+        {
+          "text": "Мы встречаемся каждую неделю.",
+          "fr": "Nous nous voyons chaque semaine."
+        },
+        {
+          "text": "Он редко ссорится.",
+          "fr": "Il se dispute rarement."
+        },
+        {
+          "text": "Я общаюсь с друзьями.",
+          "fr": "Je fréquente mes amis."
+        },
+        {
+          "text": "Они знакомятся.",
+          "fr": "Ils font connaissance."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne perds pas le *-ся* : *я встречаю* veut dire « j'accueille », *я встречаюсь* veut dire « je retrouve quelqu'un, nous nous voyons »."
+      },
+      "exercises": [
+        "ex.ru.sya-01",
+        "ex.ru.sya-02",
+        "ex.ru.sya-03",
+        "ex.ru.sya-04",
+        "ex.ru.sya-05",
+        "ex.ru.sya-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.sya-01",
+      "level": "B1",
+      "tags": [
+        "gram:reflechi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Я {{встречаюсь}} с другом. (встречаться)",
+      "fr": "Je retrouve un ami.",
+      "accept": {
+        "1": [
+          "встречаюсь"
+        ]
+      },
+      "explain": {
+        "fr": "*Я* : *-юсь*."
+      },
+      "see": [
+        "gram.ru.sya"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.sya-02",
+      "level": "B1",
+      "tags": [
+        "gram:reflechi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Мы {{встречаемся}} каждую неделю. (встречаться)",
+      "fr": "Nous nous voyons chaque semaine.",
+      "accept": {
+        "1": [
+          "встречаемся"
+        ]
+      },
+      "explain": {
+        "fr": "*Мы* : *-емся*."
+      },
+      "see": [
+        "gram.ru.sya"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.sya-03",
+      "level": "B1",
+      "tags": [
+        "gram:reflechi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Он редко {{ссорится}}. (ссориться)",
+      "fr": "Il se dispute rarement.",
+      "accept": {
+        "1": [
+          "ссорится"
+        ]
+      },
+      "explain": {
+        "fr": "*Он* : *-ится*."
+      },
+      "see": [
+        "gram.ru.sya"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.sya-04",
+      "level": "B1",
+      "tags": [
+        "gram:reflechi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Они {{знакомятся}}. (знакомиться)",
+      "fr": "Ils font connaissance.",
+      "accept": {
+        "1": [
+          "знакомятся"
+        ]
+      },
+      "explain": {
+        "fr": "*Они* : *-ятся*."
+      },
+      "see": [
+        "gram.ru.sya"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.sya-05",
+      "level": "B1",
+      "tags": [
+        "gram:reflechi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Ты {{общаешься}} с друзьями? (общаться)",
+      "fr": "Fréquentes-tu tes amis ?",
+      "accept": {
+        "1": [
+          "общаешься"
+        ]
+      },
+      "explain": {
+        "fr": "*Ты* : *-ешься*."
+      },
+      "see": [
+        "gram.ru.sya"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.sya-06",
+      "level": "B1",
+      "tags": [
+        "gram:reflechi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Вы {{встречаетесь}} в субботу? (встречаться)",
+      "fr": "Vous vous voyez samedi ?",
+      "accept": {
+        "1": [
+          "встречаетесь"
+        ]
+      },
+      "explain": {
+        "fr": "*Вы* : *-етесь*."
+      },
+      "see": [
+        "gram.ru.sya"
+      ]
+    }
+  ]
+}

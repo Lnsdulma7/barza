@@ -1,0 +1,640 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.b1.problemes",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Problèmes en voyage"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:problemes",
+      "gram:imperatif"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 19 mots et expressions de problèmes en voyage (russe standard), 1 leçon (l'impératif) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 7 corrections (ids задержка et находить, exemples опасность, находить et багаж, nuance de l'interdiction) ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.problemes.zaderzhka",
+      "level": "B1",
+      "tags": [
+        "theme:problemes"
+      ],
+      "text": "задержка",
+      "fr": "retard (d'un train, d'un avion)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Поезд идёт с задержкой.",
+          "fr": "Le train a du retard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.problemes.bagazh",
+      "level": "B1",
+      "tags": [
+        "theme:problemes"
+      ],
+      "text": "багаж",
+      "fr": "bagages",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мой багаж потерялся.",
+          "fr": "Mes bagages se sont perdus."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.problemes.avariya",
+      "level": "B1",
+      "tags": [
+        "theme:problemes"
+      ],
+      "text": "авария",
+      "fr": "accident, panne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "На дороге была авария.",
+          "fr": "Il y a eu un accident sur la route."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.problemes.policiya",
+      "level": "B1",
+      "tags": [
+        "theme:problemes"
+      ],
+      "text": "полиция",
+      "fr": "police",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Вызовите полицию!",
+          "fr": "Appelez la police !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.problemes.pomoshch",
+      "level": "B1",
+      "tags": [
+        "theme:problemes"
+      ],
+      "text": "помощь",
+      "fr": "aide, secours",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мне нужна помощь.",
+          "fr": "J'ai besoin d'aide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.problemes.opasnost",
+      "level": "B1",
+      "tags": [
+        "theme:problemes"
+      ],
+      "text": "опасность",
+      "fr": "danger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Осторожно, опасность!",
+          "fr": "Attention, danger !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.problemes.poterya",
+      "level": "B1",
+      "tags": [
+        "theme:problemes"
+      ],
+      "text": "потеря",
+      "fr": "perte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это большая потеря.",
+          "fr": "C'est une grande perte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.problemes.kluch",
+      "level": "B1",
+      "tags": [
+        "theme:problemes"
+      ],
+      "text": "ключ",
+      "fr": "clé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Я потерял ключ.",
+          "fr": "J'ai perdu la clé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.problemes.ochki",
+      "level": "B1",
+      "tags": [
+        "theme:problemes"
+      ],
+      "text": "очки",
+      "fr": "lunettes (pluriel seulement)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Где мои очки?",
+          "fr": "Où sont mes lunettes ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.problemes.sumka",
+      "level": "B1",
+      "tags": [
+        "theme:problemes"
+      ],
+      "text": "сумка",
+      "fr": "sac",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Моя сумка пропала.",
+          "fr": "Mon sac a disparu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.problemes.teryat",
+      "level": "B1",
+      "tags": [
+        "theme:problemes"
+      ],
+      "text": "терять",
+      "fr": "perdre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "теряю"
+      },
+      "examples": [
+        {
+          "text": "Я часто теряю ключи.",
+          "fr": "Je perds souvent mes clés."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.problemes.nakhodit",
+      "level": "B1",
+      "tags": [
+        "theme:problemes"
+      ],
+      "text": "находить",
+      "fr": "trouver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "нахожу"
+      },
+      "examples": [
+        {
+          "text": "Я часто нахожу ключи.",
+          "fr": "Je trouve souvent des clés."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.problemes.pomogat",
+      "level": "B1",
+      "tags": [
+        "theme:problemes"
+      ],
+      "text": "помогать",
+      "fr": "aider",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "помогаю"
+      },
+      "examples": [
+        {
+          "text": "Я помогаю другу.",
+          "fr": "J'aide un ami."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.problemes.opazdyvat",
+      "level": "B1",
+      "tags": [
+        "theme:problemes"
+      ],
+      "text": "опаздывать",
+      "fr": "être en retard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "опаздываю"
+      },
+      "examples": [
+        {
+          "text": "Я часто опаздываю.",
+          "fr": "Je suis souvent en retard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.problemes.zvonit",
+      "level": "B1",
+      "tags": [
+        "theme:problemes"
+      ],
+      "text": "звонить",
+      "fr": "téléphoner, appeler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "звоню"
+      },
+      "examples": [
+        {
+          "text": "Я звоню в полицию.",
+          "fr": "J'appelle la police."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.problemes.pomogite",
+      "level": "B1",
+      "tags": [
+        "theme:problemes"
+      ],
+      "text": "Помогите, пожалуйста!",
+      "fr": "Aidez-moi, s'il vous plaît !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Помогите, пожалуйста! Я потерял сумку.",
+          "fr": "Aidez-moi, s'il vous plaît ! J'ai perdu mon sac."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.problemes.ya-poteryal",
+      "level": "B1",
+      "tags": [
+        "theme:problemes"
+      ],
+      "text": "Я потерял паспорт.",
+      "fr": "J'ai perdu mon passeport.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Извините, я потерял паспорт.",
+          "fr": "Excusez-moi, j'ai perdu mon passeport."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.problemes.chto-sluchilos",
+      "level": "B1",
+      "tags": [
+        "theme:problemes"
+      ],
+      "text": "Что случилось?",
+      "fr": "Que s'est-il passé ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Что случилось? — Я опоздал на поезд.",
+          "fr": "Que s'est-il passé ? — J'ai raté le train."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.problemes.vyzovite-skoruyu",
+      "level": "B1",
+      "tags": [
+        "theme:problemes"
+      ],
+      "text": "Вызовите скорую!",
+      "fr": "Appelez une ambulance !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ему плохо! Вызовите скорую!",
+          "fr": "Il se sent mal ! Appelez une ambulance !"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.imperativ",
+      "level": "B1",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "fr": "Donner un ordre ou demander : l'impératif",
+      "title": {
+        "fr": "Donner un ordre ou demander : l'impératif"
+      },
+      "teaser": "читай · читайте · скажите",
+      "body": {
+        "fr": "- L'**impératif** sert à demander, conseiller ou ordonner. Pour *ты* : **-й** ou **-и**. Pour *вы* (ou plusieurs personnes) : on ajoute **-те**.\n- Si la base de la forme *я* du présent (ou du futur) finit par une **voyelle**, on met **-й** : *читаю* → *читай !*, *читайте !*\n- Si elle finit par une **consonne**, on met **-и** : *скажу* → *скажи !*, *скажите !* ; *помогу* → *помоги !*, *помогите !*\n- Verbes fréquents : *смотри(те) !* (regarde), *слушай(те) !* (écoute), *подожди(те) !* (attends), *извини(те) !* (excuse-moi), *помоги(те) !*\n- **Négatif** : *не* + verbe **imperfectif** : *Не читай !*, *Не волнуйтесь !*\n- Pour être poli, on ajoute *пожалуйста* : *Помогите, пожалуйста !*"
+      },
+      "idea": {
+        "fr": "En français, l'impératif change peu : *regarde*, *regardez*. En russe aussi : *смотри*, *смотрите*. Pour le « vous » (ou plusieurs personnes), on ajoute simplement *-те*."
+      },
+      "examples": [
+        {
+          "text": "Читай книгу!",
+          "fr": "Lis ce livre !"
+        },
+        {
+          "text": "Скажите, пожалуйста!",
+          "fr": "Dites-moi, s'il vous plaît !"
+        },
+        {
+          "text": "Помогите мне!",
+          "fr": "Aidez-moi !"
+        },
+        {
+          "text": "Не волнуйтесь!",
+          "fr": "Ne vous inquiétez pas !"
+        }
+      ],
+      "pitfall": {
+        "fr": "Pour le « vous », n'oublie pas *-те* : *читайте*, pas *читай*. Pour interdire, utilise un verbe imperfectif : *не читай*, en général jamais *не прочитай*."
+      },
+      "exercises": [
+        "ex.ru.imp-01",
+        "ex.ru.imp-02",
+        "ex.ru.imp-03",
+        "ex.ru.imp-04",
+        "ex.ru.imp-05",
+        "ex.ru.imp-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.imp-01",
+      "level": "B1",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à l'impératif."
+      },
+      "prompt": "{{Читай}} книгу! (читать, ты)",
+      "fr": "Lis ce livre !",
+      "accept": {
+        "1": [
+          "Читай"
+        ]
+      },
+      "explain": {
+        "fr": "*Читать* → *читай* (pour *ты*)."
+      },
+      "see": [
+        "gram.ru.imperativ"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.imp-02",
+      "level": "B1",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à l'impératif."
+      },
+      "prompt": "{{Читайте}} книгу! (читать, вы)",
+      "fr": "Lisez ce livre !",
+      "accept": {
+        "1": [
+          "Читайте"
+        ]
+      },
+      "explain": {
+        "fr": "*Читай* + *-те* pour *вы*."
+      },
+      "see": [
+        "gram.ru.imperativ"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.imp-03",
+      "level": "B1",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à l'impératif."
+      },
+      "prompt": "{{Скажите}}, пожалуйста! (сказать, вы)",
+      "fr": "Dites-moi, s'il vous plaît !",
+      "accept": {
+        "1": [
+          "Скажите"
+        ]
+      },
+      "explain": {
+        "fr": "*Сказать* → *скажи* → *скажите*."
+      },
+      "see": [
+        "gram.ru.imperativ"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.imp-04",
+      "level": "B1",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à l'impératif."
+      },
+      "prompt": "{{Помогите}} мне! (помочь, вы)",
+      "fr": "Aidez-moi !",
+      "accept": {
+        "1": [
+          "Помогите"
+        ]
+      },
+      "explain": {
+        "fr": "*Помочь* → *помоги* → *помогите*."
+      },
+      "see": [
+        "gram.ru.imperativ"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.imp-05",
+      "level": "B1",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à l'impératif."
+      },
+      "prompt": "Не {{волнуйтесь}}! (волноваться, вы)",
+      "fr": "Ne vous inquiétez pas !",
+      "accept": {
+        "1": [
+          "волнуйтесь"
+        ]
+      },
+      "explain": {
+        "fr": "Impératif de *волноваться* : *волнуйся(-тесь)*."
+      },
+      "see": [
+        "gram.ru.imperativ"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.imp-06",
+      "level": "B1",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à l'impératif."
+      },
+      "prompt": "{{Слушай}}, это важно! (слушать, ты)",
+      "fr": "Écoute, c'est important !",
+      "accept": {
+        "1": [
+          "Слушай"
+        ]
+      },
+      "explain": {
+        "fr": "*Слушать* → *слушай* (pour *ты*)."
+      },
+      "see": [
+        "gram.ru.imperativ"
+      ]
+    }
+  ]
+}

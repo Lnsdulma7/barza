@@ -1,0 +1,640 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.b1.argent",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Argent et économie"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:argent",
+      "gram:comparatif"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 19 mots et expressions d'argent (russe standard), 1 leçon (le comparatif) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 4 corrections (règle du comparatif complétée, consigne de l'exercice sur чем, gloss d'экономия) ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.argent.zarabotok",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "заработок",
+      "fr": "revenu, gain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "У него хороший заработок.",
+          "fr": "Il a un bon revenu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.argent.byudzhet",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "бюджет",
+      "fr": "budget",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Бюджет маленький.",
+          "fr": "Le budget est petit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.argent.schet",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "счёт",
+      "fr": "compte (bancaire) ; addition",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Я открыл счёт в банке.",
+          "fr": "J'ai ouvert un compte en banque."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.argent.kredit",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "кредит",
+      "fr": "crédit, prêt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Он взял кредит.",
+          "fr": "Il a pris un crédit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.argent.dolg",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "долг",
+      "fr": "dette",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "У меня нет долгов.",
+          "fr": "Je n'ai pas de dettes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.argent.nalog",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "налог",
+      "fr": "impôt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Налоги высокие.",
+          "fr": "Les impôts sont élevés."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.argent.ekonomiya",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "экономия",
+      "fr": "économie (action d'économiser)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Экономия важна.",
+          "fr": "Faire des économies est important."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.argent.raskhody",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "расходы",
+      "fr": "dépenses",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Расходы большие.",
+          "fr": "Les dépenses sont élevées."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.argent.pensiya",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "пенсия",
+      "fr": "retraite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Он на пенсии.",
+          "fr": "Il est à la retraite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.argent.stoimost",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "стоимость",
+      "fr": "coût, valeur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Стоимость высокая.",
+          "fr": "Le coût est élevé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.argent.bogatyy",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "богатый",
+      "fr": "riche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "богатая"
+      },
+      "examples": [
+        {
+          "text": "Он богатый человек.",
+          "fr": "C'est un homme riche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.argent.bednyy",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "бедный",
+      "fr": "pauvre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "бедная"
+      },
+      "examples": [
+        {
+          "text": "Это бедный район.",
+          "fr": "C'est un quartier pauvre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.argent.bolshe",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "больше",
+      "fr": "plus",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Я зарабатываю больше.",
+          "fr": "Je gagne plus."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.argent.menshe",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "меньше",
+      "fr": "moins",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Я трачу меньше.",
+          "fr": "Je dépense moins."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.argent.zarabatyvat",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "зарабатывать",
+      "fr": "gagner (de l'argent)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "зарабатываю"
+      },
+      "examples": [
+        {
+          "text": "Я зарабатываю хорошо.",
+          "fr": "Je gagne bien ma vie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.argent.tratit",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "тратить",
+      "fr": "dépenser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "трачу"
+      },
+      "examples": [
+        {
+          "text": "Я трачу много денег.",
+          "fr": "Je dépense beaucoup d'argent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.argent.kopit",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "копить",
+      "fr": "économiser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "коплю"
+      },
+      "examples": [
+        {
+          "text": "Я коплю деньги.",
+          "fr": "J'économise de l'argent."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.argent.eto-dorogo",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "Это слишком дорого.",
+      "fr": "C'est trop cher.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Это слишком дорого для меня.",
+          "fr": "C'est trop cher pour moi."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.argent.mne-ne-khvataet",
+      "level": "B1",
+      "tags": [
+        "theme:argent"
+      ],
+      "text": "Мне не хватает денег.",
+      "fr": "Il me manque de l'argent.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Извините, мне не хватает денег.",
+          "fr": "Excusez-moi, il me manque de l'argent."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.sravnenie",
+      "level": "B1",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "fr": "Comparer : больше, дороже, чем",
+      "title": {
+        "fr": "Comparer : больше, дороже, чем"
+      },
+      "teaser": "дороже · больше · чем",
+      "body": {
+        "fr": "- Le **comparatif** a une forme simple en **-ее** (*быстро* → *быстрее*), en **-е / -ше** avec changement de consonne (*дорого* → *дороже*, *дёшево* → *дешевле*), ou une forme à connaître (*много* → *больше*).\n- Formes courantes : *больше* (plus), *меньше* (moins), *лучше* (mieux), *хуже* (pire), *дороже* (plus cher), *дешевле* (moins cher), *быстрее* (plus vite).\n- Pour comparer, on emploie **чем** (« que ») précédé d'une virgule : *Это дороже, чем то.* \n- Pour « beaucoup plus » : *гораздо* : *Это гораздо дороже.*\n\n| positif | comparatif |\n|---|---|\n| *дорого* | *дороже* |\n| *дёшево* | *дешевле* |\n| *много* | *больше* |\n| *мало* | *меньше* |\n| *быстро* | *быстрее* |"
+      },
+      "idea": {
+        "fr": "En français, *plus cher que* demande *plus* + *que*. En russe, la forme change : *дорого* devient *дороже*, et *чем* remplace *que*. Les mots *больше* et *меньше* sont à connaître par cœur."
+      },
+      "examples": [
+        {
+          "text": "Это дороже, чем то.",
+          "fr": "C'est plus cher que cela."
+        },
+        {
+          "text": "Я зарабатываю больше, чем раньше.",
+          "fr": "Je gagne plus qu'avant."
+        },
+        {
+          "text": "Здесь дешевле, чем там.",
+          "fr": "Ici, c'est moins cher que là-bas."
+        },
+        {
+          "text": "Мы едем быстрее.",
+          "fr": "Nous roulons plus vite."
+        }
+      ],
+      "pitfall": {
+        "fr": "N'oublie pas la virgule avant *чем*."
+      },
+      "exercises": [
+        "ex.ru.sr-01",
+        "ex.ru.sr-02",
+        "ex.ru.sr-03",
+        "ex.ru.sr-04",
+        "ex.ru.sr-05",
+        "ex.ru.sr-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.sr-01",
+      "level": "B1",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot au comparatif."
+      },
+      "prompt": "Это {{дороже}}, чем то. (дорого)",
+      "fr": "C'est plus cher que cela.",
+      "accept": {
+        "1": [
+          "дороже"
+        ]
+      },
+      "explain": {
+        "fr": "*Дорого* → *дороже*."
+      },
+      "see": [
+        "gram.ru.sravnenie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.sr-02",
+      "level": "B1",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot au comparatif."
+      },
+      "prompt": "Здесь {{дешевле}}, чем там. (дёшево)",
+      "fr": "Ici, c'est moins cher que là-bas.",
+      "accept": {
+        "1": [
+          "дешевле"
+        ]
+      },
+      "explain": {
+        "fr": "*Дёшево* → *дешевле*."
+      },
+      "see": [
+        "gram.ru.sravnenie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.sr-03",
+      "level": "B1",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot au comparatif."
+      },
+      "prompt": "Я зарабатываю {{больше}}, чем раньше. (много)",
+      "fr": "Je gagne plus qu'avant.",
+      "accept": {
+        "1": [
+          "больше"
+        ]
+      },
+      "explain": {
+        "fr": "*Много* → *больше*."
+      },
+      "see": [
+        "gram.ru.sravnenie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.sr-04",
+      "level": "B1",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot au comparatif."
+      },
+      "prompt": "Я трачу {{меньше}}, чем ты. (мало)",
+      "fr": "Je dépense moins que toi.",
+      "accept": {
+        "1": [
+          "меньше"
+        ]
+      },
+      "explain": {
+        "fr": "*Мало* → *меньше*."
+      },
+      "see": [
+        "gram.ru.sravnenie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.sr-05",
+      "level": "B1",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot au comparatif."
+      },
+      "prompt": "Мы едем {{быстрее}}. (быстро)",
+      "fr": "Nous roulons plus vite.",
+      "accept": {
+        "1": [
+          "быстрее"
+        ]
+      },
+      "explain": {
+        "fr": "*Быстро* → *быстрее*."
+      },
+      "see": [
+        "gram.ru.sravnenie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.sr-06",
+      "level": "B1",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot de comparaison."
+      },
+      "prompt": "Это дороже, {{чем}} то.",
+      "fr": "C'est plus cher que cela.",
+      "accept": {
+        "1": [
+          "чем"
+        ]
+      },
+      "explain": {
+        "fr": "« Que » après un comparatif : *чем*."
+      },
+      "see": [
+        "gram.ru.sravnenie"
+      ]
+    }
+  ]
+}
