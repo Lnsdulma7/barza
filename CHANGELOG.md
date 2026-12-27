@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.38 — 2026-12-27 — Monde italien : voyage, quête et 96 dessins
+
+- Monde italien (masqué) : voyage en 8 étapes (Bergame, Dolomites, Urbania, Rome, Naples, Sardaigne, Catane, Messine), 6 alliés, quête de 16 boss et 96 dessins exportés des maquettes figées par Léo. Répliques en italien niveau A2, relues par un relecteur indépendant (non natif) ; corrections appliquées.
+
 ## 0.285.37 — 2026-12-27 — Allemand B2 : cuisine, école, téléphone, jardin
 
 - Allemand B2 lot 13 : 4 packs (cuisine, école, téléphone, jardin), 67 entrées.

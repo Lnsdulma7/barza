@@ -1,0 +1,597 @@
+{
+  "version": "0.1.0",
+  "lang": "it",
+  "note": "Quête de Barza dans le monde italien (folklore d’Italie, troupe figée par Léo le 2026-12-23). Répliques en italien standard, tutoiement, niveau A2, relues par un relecteur indépendant (non natif), jamais « natif ».",
+  "review": {
+    "status": "doute",
+    "note": "Relecture indépendante (non native) à faire ; assets figés par Léo le 2026-12-23."
+  },
+  "formatVersion": 3,
+  "sources": [
+    "fr"
+  ],
+  "story": {
+    "title": {
+      "fr": "Le nid vide",
+      "en": "The empty nest"
+    },
+    "brother": "Cocor",
+    "defiBarza": {
+      "text": "Cerco mio fratello. Mi lasci passare?",
+      "fr": "Je cherche mon frère. Tu me laisses passer ?",
+      "en": "I'm looking for my brother. Will you let me through?"
+    },
+    "defiBoss": {
+      "text": "Allora fammi vedere cosa sai!",
+      "fr": "Alors montre-moi ce que tu sais !",
+      "en": "Then show me what you know!"
+    },
+    "finale": {
+      "text": "Eccoti! Anch'io ho imparato l'italiano.",
+      "fr": "Te voilà ! J’ai appris l’italien, moi aussi.",
+      "en": "There you are! I learned Italian too."
+    }
+  },
+  "cities": [
+    {
+      "stage": "bergamo",
+      "superBoss": {
+        "id": "arlecchino",
+        "name": "Arlecchino",
+        "lines": {
+          "defi": {
+            "text": "Sono Arlecchino, il servo più furbo di Bergamo! Supera il mio quiz.",
+            "fr": "Je suis Arlequin, le valet le plus rusé de Bergame ! Réussis mon quiz.",
+            "en": "I'm Harlequin, the cleverest servant in Bergamo! Pass my quiz."
+          },
+          "moqueur": {
+            "text": "Sbagliato! Hai le idee confuse.",
+            "fr": "Faux ! Tu as les idées confuses.",
+            "en": "Wrong! Your ideas are muddled."
+          },
+          "touche": {
+            "text": "Hm, non male!",
+            "fr": "Hm, pas mal !",
+            "en": "Hm, not bad!"
+          },
+          "vaincu": {
+            "text": "Bravo! Tuo fratello è andato sulle montagne, nelle Dolomiti.",
+            "fr": "Bravo ! Ton frère est parti vers les montagnes, dans les Dolomites.",
+            "en": "Bravo! Your brother went to the mountains, in the Dolomites."
+          }
+        },
+        "place": {
+          "fr": "la ville haute",
+          "en": "the upper town"
+        }
+      },
+      "apprendreBoss": {
+        "id": "linchetto",
+        "name": "Il Linchetto",
+        "lines": {
+          "defi": {
+            "text": "Sono il Linchetto. Che ore sono? Dimmelo, se sai contare.",
+            "fr": "Je suis le Linchetto. Quelle heure est-il ? Dis-le-moi, si tu sais compter.",
+            "en": "I'm the Linchetto. What time is it? Tell me, if you can count."
+          },
+          "moqueur": {
+            "text": "Sbagliato! Sono le tre. Conta ancora: tre, tredici, trenta?",
+            "fr": "Faux ! Il est trois heures. Compte encore une fois : trois, treize, trente ?",
+            "en": "Wrong! It's three o'clock. Count again: three, thirteen, thirty?"
+          },
+          "touche": {
+            "text": "Giusto! Ma io sono più veloce.",
+            "fr": "Juste ! Mais je suis plus rapide.",
+            "en": "Right! But I'm faster."
+          },
+          "vaincu": {
+            "text": "Hai vinto. È ora di ripartire.",
+            "fr": "Tu as gagné. Il est temps de repartir.",
+            "en": "You won. It's time to move on."
+          }
+        },
+        "topic": {
+          "fr": "Lucques · nombres et heure",
+          "en": "Lucca · numbers and time"
+        }
+      },
+      "souvenir": {
+        "id": "toppa",
+        "title": {
+          "fr": "Une pièce de tissu colorée",
+          "en": "A colorful patch of cloth"
+        }
+      }
+    },
+    {
+      "stage": "dolomiti",
+      "superBoss": {
+        "id": "laurino",
+        "name": "Re Laurino",
+        "lines": {
+          "defi": {
+            "text": "Sono il re Laurino. Questo giardino è mio! Rispondi bene, o non passi.",
+            "fr": "Je suis le roi Laurin. Ce jardin est à moi ! Réponds bien, ou tu ne passes pas.",
+            "en": "I'm King Laurin. This garden is mine! Answer well, or you won't pass."
+          },
+          "moqueur": {
+            "text": "Sbagliato! Le rose non ti aiutano.",
+            "fr": "Faux ! Les roses ne t’aident pas.",
+            "en": "Wrong! The roses won't help you."
+          },
+          "touche": {
+            "text": "Giusto... ma non sei ancora al sicuro.",
+            "fr": "Juste… mais tu n’es pas encore en sécurité.",
+            "en": "Right… but you're not safe yet."
+          },
+          "vaincu": {
+            "text": "Hai vinto. Tuo fratello è sceso verso Urbania.",
+            "fr": "Tu as gagné. Ton frère est descendu vers Urbania.",
+            "en": "You won. Your brother went down toward Urbania."
+          }
+        },
+        "place": {
+          "fr": "le Catinaccio",
+          "en": "the Catinaccio"
+        }
+      },
+      "apprendreBoss": {
+        "id": "salvadego",
+        "name": "L’Homo Salvadego",
+        "lines": {
+          "defi": {
+            "text": "Sono l'Homo Salvadego. Nel bosco si può fare molto. E tu, cosa puoi fare?",
+            "fr": "Je suis l’Homo Salvadego. Dans le bois, on peut faire beaucoup de choses. Et toi, que peux-tu faire ?",
+            "en": "I'm the Homo Salvadego. In the woods you can do a lot. And you, what can you do?"
+          },
+          "moqueur": {
+            "text": "Sbagliato! Dopo «posso», «voglio» e «devo» il verbo resta all'infinito.",
+            "fr": "Faux ! Après « posso », « voglio » et « devo », le verbe reste à l’infinitif.",
+            "en": "Wrong! After “posso”, “voglio” and “devo” the verb stays in the infinitive."
+          },
+          "touche": {
+            "text": "Giusto! Sai usare i verbi modali.",
+            "fr": "Juste ! Tu sais utiliser les verbes modaux.",
+            "en": "Right! You know how to use modal verbs."
+          },
+          "vaincu": {
+            "text": "Hai vinto. Il bosco ti lascia passare.",
+            "fr": "Tu as gagné. Le bois te laisse passer.",
+            "en": "You won. The woods let you through."
+          }
+        },
+        "topic": {
+          "fr": "Valteline · verbes modaux",
+          "en": "Valtellina · modal verbs"
+        }
+      },
+      "souvenir": {
+        "id": "rosa",
+        "title": {
+          "fr": "Une rose des Dolomites",
+          "en": "A rose of the Dolomites"
+        }
+      }
+    },
+    {
+      "stage": "urbania",
+      "superBoss": {
+        "id": "befana",
+        "name": "La Befana",
+        "lines": {
+          "defi": {
+            "text": "Sono la Befana. Hai portato una calza? Rispondi alle mie domande!",
+            "fr": "Je suis la Befana. As-tu apporté une chaussette ? Réponds à mes questions !",
+            "en": "I'm the Befana. Did you bring a stocking? Answer my questions!"
+          },
+          "moqueur": {
+            "text": "Sbagliato! Per te c'è solo carbone.",
+            "fr": "Faux ! Pour toi, il n’y a que du charbon.",
+            "en": "Wrong! For you there is only coal."
+          },
+          "touche": {
+            "text": "Bene! Ecco una caramella.",
+            "fr": "Bien ! Voici un bonbon.",
+            "en": "Well done! Here's a candy."
+          },
+          "vaincu": {
+            "text": "Hai vinto! Tuo fratello è andato a Roma.",
+            "fr": "Tu as gagné ! Ton frère est parti pour Rome.",
+            "en": "You won! Your brother has gone to Rome."
+          }
+        },
+        "place": {
+          "fr": "la maison de la Befana",
+          "en": "the Befana’s house"
+        }
+      },
+      "apprendreBoss": {
+        "id": "mbriana",
+        "name": "La Bella 'Mbriana",
+        "lines": {
+          "defi": {
+            "text": "Sono la Bella 'Mbriana. Che bella visita! E a te, cosa piace?",
+            "fr": "Je suis la Bella ’Mbriana. Quelle belle visite ! Et toi, qu’est-ce que tu aimes ?",
+            "en": "I'm the Bella 'Mbriana. What a lovely visit! And what do you like?"
+          },
+          "moqueur": {
+            "text": "Sbagliato! Si dice «mi piace il caffè» e «mi piacciono i dolci».",
+            "fr": "Faux ! On dit « mi piace il caffè » et « mi piacciono i dolci ».",
+            "en": "Wrong! You say “mi piace il caffè” and “mi piacciono i dolci”."
+          },
+          "touche": {
+            "text": "Giusto! Ti piace parlare bene.",
+            "fr": "Juste ! Tu aimes bien t’exprimer.",
+            "en": "Right! You like expressing yourself well."
+          },
+          "vaincu": {
+            "text": "Hai vinto. La casa ti dice arrivederci.",
+            "fr": "Tu as gagné. La maison te dit au revoir.",
+            "en": "You won. The house says goodbye."
+          }
+        },
+        "topic": {
+          "fr": "Naples · le verbe piacere",
+          "en": "Naples · the verb piacere"
+        }
+      },
+      "souvenir": {
+        "id": "calza",
+        "title": {
+          "fr": "Une chaussette de la Befana",
+          "en": "A Befana stocking"
+        }
+      }
+    },
+    {
+      "stage": "roma",
+      "superBoss": {
+        "id": "pasquino",
+        "name": "Pasquino",
+        "lines": {
+          "defi": {
+            "text": "Sono Pasquino. Io parlo, e tutta Roma legge! Rispondi, se sai.",
+            "fr": "Je suis Pasquino. Je parle, et tout Rome lit ! Réponds, si tu sais.",
+            "en": "I'm Pasquino. I speak, and all Rome reads! Answer, if you can."
+          },
+          "moqueur": {
+            "text": "Sbagliato! Scrivo subito un biglietto su di te.",
+            "fr": "Faux ! J’écris tout de suite un billet sur toi.",
+            "en": "Wrong! I'll write a note about you right away."
+          },
+          "touche": {
+            "text": "Corretto. Per questa volta, nessun biglietto.",
+            "fr": "Correct. Pour cette fois, pas de billet.",
+            "en": "Correct. No note this time."
+          },
+          "vaincu": {
+            "text": "Bravo! Tuo fratello è andato a Napoli.",
+            "fr": "Bravo ! Ton frère est parti pour Naples.",
+            "en": "Bravo! Your brother has gone to Naples."
+          }
+        },
+        "place": {
+          "fr": "la place Pasquino",
+          "en": "Piazza Pasquino"
+        }
+      },
+      "apprendreBoss": {
+        "id": "gatto",
+        "name": "Il Gatto Mammone",
+        "lines": {
+          "defi": {
+            "text": "Sono il Gatto Mammone. Sono il più grande, il più nero, il più furbo! E tu?",
+            "fr": "Je suis le Gatto Mammone. Je suis le plus grand, le plus noir, le plus malin ! Et toi ?",
+            "en": "I'm the Gatto Mammone. I'm the biggest, the blackest, the cleverest! And you?"
+          },
+          "moqueur": {
+            "text": "Sbagliato! Si dice «più grande di me», non «più grande che me».",
+            "fr": "Faux ! On dit « più grande di me », pas « più grande che me ».",
+            "en": "Wrong! You say “più grande di me”, not “più grande che me”."
+          },
+          "touche": {
+            "text": "Giusto! Il tuo italiano è migliore di prima.",
+            "fr": "Juste ! Ton italien est meilleur qu’avant.",
+            "en": "Right! Your Italian is better than before."
+          },
+          "vaincu": {
+            "text": "Hai vinto. Per oggi sei più forte di me.",
+            "fr": "Tu as gagné. Aujourd’hui, tu es plus fort que moi.",
+            "en": "You won. Today you're better than me."
+          }
+        },
+        "topic": {
+          "fr": "toute l’Italie · comparatifs et superlatifs",
+          "en": "all over Italy · comparatives and superlatives"
+        }
+      },
+      "souvenir": {
+        "id": "biglietto",
+        "title": {
+          "fr": "Un billet de Pasquino",
+          "en": "A note from Pasquino"
+        }
+      }
+    },
+    {
+      "stage": "napoli",
+      "superBoss": {
+        "id": "pulcinella",
+        "name": "Pulcinella",
+        "lines": {
+          "defi": {
+            "text": "Sono Pulcinella! Parlo, parlo e non mi fermo mai. E tu, sai rispondere?",
+            "fr": "Je suis Pulcinella ! Je parle, je parle et je ne m’arrête jamais. Et toi, tu sais répondre ?",
+            "en": "I'm Pulcinella! I talk and talk and never stop. And you, can you answer?"
+          },
+          "moqueur": {
+            "text": "Sbagliato! Ahahah!",
+            "fr": "Faux ! Hahaha !",
+            "en": "Wrong! Hahaha!"
+          },
+          "touche": {
+            "text": "Giusto! Che bravo, non me l'aspettavo.",
+            "fr": "Juste ! Quel talent, je ne m’y attendais pas.",
+            "en": "Right! How clever, I didn't expect it."
+          },
+          "vaincu": {
+            "text": "Hai vinto! Tuo fratello è partito per mare, verso la Sardegna.",
+            "fr": "Tu as gagné ! Ton frère a pris la mer, vers la Sardaigne.",
+            "en": "You won! Your brother took to the sea, toward Sardinia."
+          }
+        },
+        "place": {
+          "fr": "les ruelles du vieux centre",
+          "en": "the lanes of the old town"
+        }
+      },
+      "apprendreBoss": {
+        "id": "giufa",
+        "name": "Giufà",
+        "lines": {
+          "defi": {
+            "text": "Sono Giufà, e faccio sempre il contrario! Dammi un ordine: cosa devo fare?",
+            "fr": "Je suis Giufà, et je fais toujours le contraire ! Donne-moi un ordre : que dois-je faire ?",
+            "en": "I'm Giufà, and I always do the opposite! Give me an order: what should I do?"
+          },
+          "moqueur": {
+            "text": "Sbagliato! «Vieni» e «guarda» sono comandi: parla chiaro.",
+            "fr": "Faux ! « Vieni » et « guarda » sont des ordres : parle clairement.",
+            "en": "Wrong! “Vieni” and “guarda” are commands: speak clearly."
+          },
+          "touche": {
+            "text": "Giusto! Per una volta ho ubbidito.",
+            "fr": "Juste ! Pour une fois, j’ai obéi.",
+            "en": "Right! For once I obeyed."
+          },
+          "vaincu": {
+            "text": "Hai vinto. Anche Giufà ubbidisce.",
+            "fr": "Tu as gagné. Même Giufà obéit.",
+            "en": "You won. Even Giufà obeys."
+          }
+        },
+        "topic": {
+          "fr": "Sicile · l’impératif",
+          "en": "Sicily · the imperative"
+        }
+      },
+      "souvenir": {
+        "id": "tamburello",
+        "title": {
+          "fr": "Un petit tambourin",
+          "en": "A little tambourine"
+        }
+      }
+    },
+    {
+      "stage": "sardegna",
+      "superBoss": {
+        "id": "jana",
+        "name": "Sa Jana",
+        "lines": {
+          "defi": {
+            "text": "Sono Sa Jana. Tesso fili d'oro. Rispondi, e il filo ti guida.",
+            "fr": "Je suis Sa Jana. Je tisse des fils d’or. Réponds, et le fil te guide.",
+            "en": "I'm Sa Jana. I weave golden threads. Answer, and the thread will guide you."
+          },
+          "moqueur": {
+            "text": "Sbagliato! Il filo si è rotto.",
+            "fr": "Faux ! Le fil s’est cassé.",
+            "en": "Wrong! The thread has broken."
+          },
+          "touche": {
+            "text": "Giusto. Il filo è forte.",
+            "fr": "Juste. Le fil est solide.",
+            "en": "Right. The thread is strong."
+          },
+          "vaincu": {
+            "text": "Hai vinto. Tuo fratello è andato in Sicilia, a Catania.",
+            "fr": "Tu as gagné. Ton frère est parti en Sicile, à Catane.",
+            "en": "You won. Your brother went to Sicily, to Catania."
+          }
+        },
+        "place": {
+          "fr": "les maisons des fées",
+          "en": "the fairy houses"
+        }
+      },
+      "apprendreBoss": {
+        "id": "marabbecca",
+        "name": "A Marabbecca",
+        "lines": {
+          "defi": {
+            "text": "Sono A Marabbecca. Dove vai? Rispondi con «nel», «sul» o «dal»!",
+            "fr": "Je suis A Marabbecca. Où vas-tu ? Réponds avec « nel », « sul » ou « dal » !",
+            "en": "I'm A Marabbecca. Where are you going? Answer with “nel”, “sul” or “dal”!"
+          },
+          "moqueur": {
+            "text": "Sbagliato! «In + il» fa «nel», «su + il» fa «sul».",
+            "fr": "Faux ! « In + il » donne « nel », « su + il » donne « sul ».",
+            "en": "Wrong! “In + il” makes “nel”, “su + il” makes “sul”."
+          },
+          "touche": {
+            "text": "Giusto! Le parole si uniscono bene.",
+            "fr": "Juste ! Les mots s’assemblent bien.",
+            "en": "Right! The words fit together well."
+          },
+          "vaincu": {
+            "text": "Hai vinto. Puoi passare.",
+            "fr": "Tu as gagné. Tu peux passer.",
+            "en": "You won. You may pass."
+          }
+        },
+        "topic": {
+          "fr": "Sicile · prépositions articulées",
+          "en": "Sicily · articulated prepositions"
+        }
+      },
+      "souvenir": {
+        "id": "filo",
+        "title": {
+          "fr": "Un fil d’or",
+          "en": "A golden thread"
+        }
+      }
+    },
+    {
+      "stage": "catania",
+      "superBoss": {
+        "id": "liotru",
+        "name": "U Liotru",
+        "lines": {
+          "defi": {
+            "text": "Sono il Liotru, l'elefante di lava! Il vulcano ascolta le tue risposte.",
+            "fr": "Je suis le Liotru, l’éléphant de lave ! Le volcan écoute tes réponses.",
+            "en": "I'm the Liotru, the lava elephant! The volcano is listening to your answers."
+          },
+          "moqueur": {
+            "text": "Sbagliato! L'Etna borbotta.",
+            "fr": "Faux ! L’Etna gronde.",
+            "en": "Wrong! Etna is rumbling."
+          },
+          "touche": {
+            "text": "Giusto... ma l'Etna è ancora calda.",
+            "fr": "Juste… mais l’Etna est encore chaud.",
+            "en": "Right… but Etna is still hot."
+          },
+          "vaincu": {
+            "text": "Hai vinto! Tuo fratello è a Messina, vicino al mare.",
+            "fr": "Tu as gagné ! Ton frère est à Messine, près de la mer.",
+            "en": "You won! Your brother is in Messina, near the sea."
+          }
+        },
+        "place": {
+          "fr": "au pied de l’Etna",
+          "en": "at the foot of Etna"
+        }
+      },
+      "apprendreBoss": {
+        "id": "anguana",
+        "name": "L’Anguana",
+        "lines": {
+          "defi": {
+            "text": "Sono l'Anguana. Cosa stai facendo? Io sto lavando i panni.",
+            "fr": "Je suis l’Anguana. Que fais-tu ? Moi, je suis en train de laver le linge.",
+            "en": "I'm the Anguana. What are you doing? I'm washing the clothes."
+          },
+          "moqueur": {
+            "text": "Sbagliato! Si dice «sto lavando», non «sono lavando».",
+            "fr": "Faux ! On dit « sto lavando », pas « sono lavando ».",
+            "en": "Wrong! You say “sto lavando”, not “sono lavando”."
+          },
+          "touche": {
+            "text": "Giusto! Stai parlando benissimo.",
+            "fr": "Juste ! Tu parles très bien.",
+            "en": "Right! You're speaking very well."
+          },
+          "vaincu": {
+            "text": "Hai vinto. Il fiume ti lascia passare.",
+            "fr": "Tu as gagné. La rivière te laisse passer.",
+            "en": "You won. The river lets you through."
+          }
+        },
+        "topic": {
+          "fr": "Vénétie · stare + gérondif",
+          "en": "Veneto · stare + gerund"
+        }
+      },
+      "souvenir": {
+        "id": "limone",
+        "title": {
+          "fr": "Un citron de l’Etna",
+          "en": "A lemon from Etna"
+        }
+      }
+    },
+    {
+      "stage": "messina",
+      "superBoss": {
+        "id": "colapesce",
+        "name": "Colapesce",
+        "lines": {
+          "defi": {
+            "text": "Sono Colapesce. Sostengo la Sicilia sul fondo del mare. Se vuoi passare, rispondi!",
+            "fr": "Je suis Colapesce. Je porte la Sicile au fond de la mer. Si tu veux passer, réponds !",
+            "en": "I'm Colapesce. I hold up Sicily at the bottom of the sea. If you want to pass, answer!"
+          },
+          "moqueur": {
+            "text": "Sbagliato! Il mare è profondo.",
+            "fr": "Faux ! La mer est profonde.",
+            "en": "Wrong! The sea is deep."
+          },
+          "touche": {
+            "text": "Giusto. Hai una buona memoria.",
+            "fr": "Juste. Tu as bonne mémoire.",
+            "en": "Right. You have a good memory."
+          },
+          "vaincu": {
+            "text": "Hai vinto! Tuo fratello è qui vicino. Vai a trovarlo!",
+            "fr": "Tu as gagné ! Ton frère est tout près. Va le retrouver !",
+            "en": "You won! Your brother is very close. Go find him!"
+          }
+        },
+        "place": {
+          "fr": "le détroit",
+          "en": "the strait"
+        }
+      },
+      "apprendreBoss": {
+        "id": "badalisc",
+        "name": "Il Badalisc",
+        "lines": {
+          "defi": {
+            "text": "Sono il Badalisc, il mostro della valle! Ripeti: ho detto che ho fame.",
+            "fr": "Je suis le Badalisc, le monstre de la vallée ! Répète : j’ai dit que j’ai faim.",
+            "en": "I'm the Badalisc, the monster of the valley! Repeat: I said that I'm hungry."
+          },
+          "moqueur": {
+            "text": "Sbagliato! Devi dire: «ha detto che ha fame».",
+            "fr": "Faux ! Tu dois dire : « ha detto che ha fame ».",
+            "en": "Wrong! You must say: “ha detto che ha fame”."
+          },
+          "touche": {
+            "text": "Giusto! Hai riportato bene le mie parole.",
+            "fr": "Juste ! Tu as bien rapporté mes paroles.",
+            "en": "Right! You reported my words well."
+          },
+          "vaincu": {
+            "text": "Hai vinto. Le mie parole non ti fermano.",
+            "fr": "Tu as gagné. Mes paroles ne t’arrêtent pas.",
+            "en": "You won. My words don't stop you."
+          }
+        },
+        "topic": {
+          "fr": "Val Camonica · discours rapporté",
+          "en": "Val Camonica · reported speech"
+        }
+      },
+      "souvenir": {
+        "id": "scaglia",
+        "title": {
+          "fr": "Une écaille de Colapesce",
+          "en": "A scale of Colapesce"
+        }
+      }
+    }
+  ]
+}

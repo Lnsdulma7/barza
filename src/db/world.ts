@@ -5,11 +5,13 @@ import voyageRo from '../../content/voyage/voyage.json'
 import voyageEn from '../../content/voyage/voyage.en.json'
 import voyageEs from '../../content/voyage/voyage.es.json'
 import voyageDe from '../../content/voyage/voyage.de.json'
+import voyageIt from '../../content/voyage/voyage.it.json'
 import { glossData } from '../engine/gloss'
 import queteRo from '../../content/quete/quete.json'
 import queteEn from '../../content/quete/quete.en.json'
 import queteEs from '../../content/quete/quete.es.json'
 import queteDe from '../../content/quete/quete.de.json'
+import queteIt from '../../content/quete/quete.it.json'
 import { normalizeLearned, normalizeQuete, type QueteFile } from '../engine/quete'
 import type { VoyageFile } from '../engine/journey'
 import { BOOT_TARGET_LANG, type LangCode } from '../engine/langs'
@@ -18,13 +20,15 @@ export const VOYAGE_RO = voyageRo as unknown as VoyageFile
 export const VOYAGE_EN = normalizeLearned(voyageEn) as VoyageFile
 export const VOYAGE_ES = normalizeLearned(voyageEs) as VoyageFile
 export const VOYAGE_DE = normalizeLearned(voyageDe) as VoyageFile
+export const VOYAGE_IT = normalizeLearned(voyageIt) as VoyageFile
 export const QUETE_RO = glossData(queteRo) as unknown as QueteFile
 export const QUETE_EN = normalizeQuete(queteEn)
 export const QUETE_ES = normalizeQuete(queteEs)
 export const QUETE_DE = normalizeQuete(queteDe)
+export const QUETE_IT = normalizeQuete(queteIt)
 
-export const voyageOf = (lang: LangCode): VoyageFile => (lang === 'en' ? VOYAGE_EN : lang === 'es' ? VOYAGE_ES : lang === 'de' ? VOYAGE_DE : VOYAGE_RO)
-export const queteOfLang = (lang: LangCode): QueteFile => (lang === 'en' ? QUETE_EN : lang === 'es' ? QUETE_ES : lang === 'de' ? QUETE_DE : QUETE_RO)
+export const voyageOf = (lang: LangCode): VoyageFile => (lang === 'en' ? VOYAGE_EN : lang === 'es' ? VOYAGE_ES : lang === 'de' ? VOYAGE_DE : lang === 'it' ? VOYAGE_IT : VOYAGE_RO)
+export const queteOfLang = (lang: LangCode): QueteFile => (lang === 'en' ? QUETE_EN : lang === 'es' ? QUETE_ES : lang === 'de' ? QUETE_DE : lang === 'it' ? QUETE_IT : QUETE_RO)
 
 /** Voyage et quête du monde actif. */
 export const WORLD_VOYAGE = voyageOf(BOOT_TARGET_LANG)
