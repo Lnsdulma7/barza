@@ -1,0 +1,532 @@
+{
+  "version": "1.0.0",
+  "pack": "core.ru.b1",
+  "note": "Scènes de la session du jour en russe (B1) : 5 éléments par scène, entre crochets ; refs dans l’ordre des crochets. Texte appris sous `text`. Relecture indépendante (non native) faite et corrigée.",
+  "scenes": [
+    {
+      "id": "scene.ru.golubtsy",
+      "title": "Обед у Зои",
+      "where": {
+        "fr": "Chez Zoïa, à Kostroma",
+        "en": "At Zoia’s home in Kostroma"
+      },
+      "words": [
+        "voc.ru.plats-russes.golubtsy",
+        "voc.ru.plats-russes.syrniki",
+        "voc.ru.plats-russes.kompot",
+        "voc.ru.plats-russes.pryanik",
+        "voc.ru.plats-russes.kvas"
+      ],
+      "lines": [
+        {
+          "who": "zoia",
+          "text": "Лео, садись за стол! Сегодня я приготовила [голубцы].",
+          "fr": "Léo, assieds-toi à table ! Aujourd’hui, j’ai préparé des feuilles de chou farcies.",
+          "refs": [
+            "voc.ru.plats-russes.golubtsy"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "arina",
+          "text": "А на десерт будут [сырники]?",
+          "fr": "Et au dessert, y aura-t-il des galettes de fromage blanc ?",
+          "refs": [
+            "voc.ru.plats-russes.syrniki"
+          ]
+        },
+        {
+          "who": "zoia",
+          "text": "Конечно. Ещё есть [компот] из вишни и [квас].",
+          "fr": "Bien sûr. Il y a aussi de la compote de cerises et du kvas.",
+          "refs": [
+            "voc.ru.plats-russes.kompot",
+            "voc.ru.plats-russes.kvas"
+          ]
+        },
+        {
+          "who": "arina",
+          "text": "А я принесла [пряники] из Тулы.",
+          "fr": "Et moi, j’ai apporté des pains d’épices de Toula.",
+          "refs": [
+            "voc.ru.plats-russes.pryanik"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "zoia",
+          "text": "Ты всегда знаешь, что нужно к чаю!",
+          "fr": "Tu sais toujours ce qu’il faut pour le thé !",
+          "refs": [],
+          "mood": "parle"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.sobesedovanie",
+      "title": "Собеседование",
+      "where": {
+        "fr": "Dans un bureau de Novgorod",
+        "en": "In an office in Novgorod"
+      },
+      "words": [
+        "voc.ru.emploi.rezyume",
+        "voc.ru.emploi.sobesedovanie",
+        "voc.ru.emploi.vakansiya",
+        "voc.ru.emploi.opyt",
+        "voc.ru.emploi.kommanda"
+      ],
+      "lines": [
+        {
+          "who": "timofei",
+          "text": "Здравствуйте. Я пришёл на [собеседование]. Вот моё [резюме].",
+          "fr": "Bonjour. Je suis venu pour l’entretien. Voici mon CV.",
+          "refs": [
+            "voc.ru.emploi.sobesedovanie",
+            "voc.ru.emploi.rezyume"
+          ]
+        },
+        {
+          "who": "olga",
+          "text": "Спасибо. У нас открыта [вакансия] гида. У вас есть [опыт]?",
+          "fr": "Merci. Nous avons un poste de guide à pourvoir. Avez-vous de l’expérience ?",
+          "refs": [
+            "voc.ru.emploi.vakansiya",
+            "voc.ru.emploi.opyt"
+          ]
+        },
+        {
+          "who": "timofei",
+          "text": "Да, я пять лет водил экскурсии по музею.",
+          "fr": "Oui, j’ai guidé des visites du musée pendant cinq ans.",
+          "refs": [],
+          "mood": "content"
+        },
+        {
+          "who": "olga",
+          "text": "Отлично. Вы любите работать в [команде]?",
+          "fr": "Très bien. Aimez-vous travailler en équipe ?",
+          "refs": [
+            "voc.ru.emploi.kommanda"
+          ]
+        },
+        {
+          "who": "timofei",
+          "text": "Очень люблю. Одному скучно.",
+          "fr": "Beaucoup. Tout seul, on s’ennuie.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.poliklinika",
+      "title": "У врача",
+      "where": {
+        "fr": "À la polyclinique de Palekh",
+        "en": "At the clinic in Palekh"
+      },
+      "words": [
+        "voc.ru.sante.kashel",
+        "voc.ru.sante.nasmork",
+        "voc.ru.sante.prostuda",
+        "voc.ru.sante.retsept",
+        "voc.ru.sante.lekarstvo"
+      ],
+      "lines": [
+        {
+          "who": "rinat",
+          "text": "Доктор, у меня сильный [кашель] и [насморк].",
+          "fr": "Docteur, j’ai une forte toux et le nez qui coule.",
+          "refs": [
+            "voc.ru.sante.kashel",
+            "voc.ru.sante.nasmork"
+          ]
+        },
+        {
+          "who": "olga",
+          "text": "Похоже на [простуду]. Температура есть?",
+          "fr": "On dirait un rhume. Avez-vous de la fièvre ?",
+          "refs": [
+            "voc.ru.sante.prostuda"
+          ]
+        },
+        {
+          "who": "rinat",
+          "text": "Нет, только немного болит горло.",
+          "fr": "Non, j’ai juste un peu mal à la gorge.",
+          "refs": [],
+          "mood": "pensif"
+        },
+        {
+          "who": "olga",
+          "text": "Вот [рецепт]. Это [лекарство] нужно принимать три раза в день.",
+          "fr": "Voici l’ordonnance. Ce médicament doit être pris trois fois par jour.",
+          "refs": [
+            "voc.ru.sante.retsept",
+            "voc.ru.sante.lekarstvo"
+          ]
+        },
+        {
+          "who": "rinat",
+          "text": "Спасибо, доктор. Я скоро поправлюсь?",
+          "fr": "Merci, docteur. Vais-je bientôt guérir ?",
+          "refs": []
+        },
+        {
+          "who": "olga",
+          "text": "Через неделю всё пройдёт.",
+          "fr": "Dans une semaine, ça aura passé.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.bagazh",
+      "title": "Пропал багаж",
+      "where": {
+        "fr": "À l’aéroport de Iakoutsk",
+        "en": "At the airport in Yakutsk"
+      },
+      "words": [
+        "voc.ru.problemes.bagazh",
+        "voc.ru.problemes.zaderzhka",
+        "voc.ru.problemes.poterya",
+        "voc.ru.problemes.pomoshch",
+        "voc.ru.problemes.policiya"
+      ],
+      "lines": [
+        {
+          "who": "aial",
+          "text": "Простите, мой [багаж] не приехал.",
+          "fr": "Excusez-moi, mon bagage n’est pas arrivé.",
+          "refs": [
+            "voc.ru.problemes.bagazh"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "olga",
+          "text": "Рейс прибыл с [задержкой]. Возможно, чемодан прилетит позже.",
+          "fr": "Le vol est arrivé avec du retard. La valise arrivera peut-être plus tard.",
+          "refs": [
+            "voc.ru.problemes.zaderzhka"
+          ]
+        },
+        {
+          "who": "aial",
+          "text": "А если багаж [потерян]? Мне нужна [помощь].",
+          "fr": "Et si le bagage est perdu ? J’ai besoin d’aide.",
+          "refs": [
+            "voc.ru.problemes.poterya",
+            "voc.ru.problemes.pomoshch"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "olga",
+          "text": "Не волнуйтесь. Заполните заявление, а дальше мы позвоним в [полицию], если багаж не найдётся.",
+          "fr": "Ne vous inquiétez pas. Remplissez la déclaration, et ensuite nous appellerons la police si le bagage reste introuvable.",
+          "refs": [
+            "voc.ru.problemes.policiya"
+          ]
+        },
+        {
+          "who": "aial",
+          "text": "Хорошо. Спасибо за помощь.",
+          "fr": "D’accord. Merci pour votre aide.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.dacha",
+      "title": "На даче",
+      "where": {
+        "fr": "Dans un jardin près de Kostroma",
+        "en": "In a garden near Kostroma"
+      },
+      "words": [
+        "voc.ru.maison-3.lopata",
+        "voc.ru.maison-3.grabli",
+        "voc.ru.maison-3.leyka",
+        "voc.ru.maison-3.klumba",
+        "voc.ru.maison-3.sornyak"
+      ],
+      "lines": [
+        {
+          "who": "arina",
+          "text": "Бабушка просит нас поработать в саду.",
+          "fr": "Grand-mère nous demande de travailler dans le jardin.",
+          "refs": []
+        },
+        {
+          "who": "rinat",
+          "text": "Дай мне [лопату]. Я буду копать.",
+          "fr": "Donne-moi la pelle. Je vais creuser.",
+          "refs": [
+            "voc.ru.maison-3.lopata"
+          ]
+        },
+        {
+          "who": "arina",
+          "text": "А я возьму [грабли] и уберу листья. Здесь растёт [сорняк], и он мешает цветам.",
+          "fr": "Et moi, je prends le râteau et je ramasse les feuilles. Ici pousse une mauvaise herbe, et elle gêne les fleurs.",
+          "refs": [
+            "voc.ru.maison-3.grabli",
+            "voc.ru.maison-3.sornyak"
+          ]
+        },
+        {
+          "who": "rinat",
+          "text": "Принеси ещё [лейку]. Надо полить [клумбу].",
+          "fr": "Apporte aussi l’arrosoir. Il faut arroser le massif de fleurs.",
+          "refs": [
+            "voc.ru.maison-3.leyka",
+            "voc.ru.maison-3.klumba"
+          ]
+        },
+        {
+          "who": "arina",
+          "text": "Сейчас. А потом будем пить чай.",
+          "fr": "Tout de suite. Et ensuite, nous boirons du thé.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.zima",
+      "title": "Зимняя одежда",
+      "where": {
+        "fr": "Dans un magasin de Iakoutsk",
+        "en": "In a shop in Yakutsk"
+      },
+      "words": [
+        "voc.ru.habits.shuba",
+        "voc.ru.habits.ushanka",
+        "voc.ru.habits.valenki",
+        "voc.ru.habits.sapogi",
+        "voc.ru.habits.platok"
+      ],
+      "lines": [
+        {
+          "who": "aial",
+          "text": "Лео, в Якутии зимой очень холодно. Тебе нужна тёплая одежда.",
+          "fr": "Léo, en Iakoutie, l’hiver est très froid. Il te faut des vêtements chauds.",
+          "refs": [],
+          "mood": "parle"
+        },
+        {
+          "who": "olga",
+          "text": "Вот хорошая [шуба] и меховая [ушанка].",
+          "fr": "Voici un bon manteau de fourrure et une chapka en fourrure.",
+          "refs": [
+            "voc.ru.habits.shuba",
+            "voc.ru.habits.ushanka"
+          ]
+        },
+        {
+          "who": "aial",
+          "text": "А на ноги лучше взять [валенки], а не [сапоги].",
+          "fr": "Pour les pieds, mieux vaut prendre des bottes de feutre plutôt que des bottes ordinaires.",
+          "refs": [
+            "voc.ru.habits.valenki",
+            "voc.ru.habits.sapogi"
+          ]
+        },
+        {
+          "who": "olga",
+          "text": "И тёплый [платок] на шею!",
+          "fr": "Et un foulard chaud autour du cou !",
+          "refs": [
+            "voc.ru.habits.platok"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "aial",
+          "text": "Теперь ты совсем как настоящий якут.",
+          "fr": "Maintenant, tu es tout à fait comme un vrai Iakoute.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.taiga",
+      "title": "В тайге",
+      "where": {
+        "fr": "Dans la taïga, près de l’Oural",
+        "en": "In the taiga near the Urals"
+      },
+      "words": [
+        "voc.ru.nature-3.tayga",
+        "voc.ru.nature-3.rodnik",
+        "voc.ru.nature-3.mokh",
+        "voc.ru.nature-3.kedr",
+        "voc.ru.nature-3.opushka"
+      ],
+      "lines": [
+        {
+          "who": "olga",
+          "text": "Мы идём через [тайгу]. Смотри под ноги.",
+          "fr": "Nous traversons la taïga. Regarde où tu marches.",
+          "refs": [
+            "voc.ru.nature-3.tayga"
+          ]
+        },
+        {
+          "who": "timofei",
+          "text": "Какой огромный [кедр]!",
+          "fr": "Quel énorme pin de Sibérie !",
+          "refs": [
+            "voc.ru.nature-3.kedr"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "olga",
+          "text": "На стволе растёт [мох]. Он показывает, где север.",
+          "fr": "De la mousse pousse sur le tronc. Elle montre où est le nord.",
+          "refs": [
+            "voc.ru.nature-3.mokh"
+          ]
+        },
+        {
+          "who": "timofei",
+          "text": "Я хочу пить. Где-то здесь есть [родник].",
+          "fr": "J’ai soif. Il y a une source quelque part ici.",
+          "refs": [
+            "voc.ru.nature-3.rodnik"
+          ]
+        },
+        {
+          "who": "olga",
+          "text": "Да, за той [опушкой]. Вода там очень холодная и вкусная.",
+          "fr": "Oui, derrière cette lisière. L’eau y est très froide et bonne.",
+          "refs": [
+            "voc.ru.nature-3.opushka"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.kak-proyti",
+      "title": "Как пройти",
+      "where": {
+        "fr": "Dans une rue de Novgorod",
+        "en": "In a street in Novgorod"
+      },
+      "words": [
+        "voc.ru.ville.prospekt",
+        "voc.ru.ville.pereulok",
+        "voc.ru.ville.trotuar",
+        "voc.ru.ville.naberezhnaya",
+        "voc.ru.ville.vyveska"
+      ],
+      "lines": [
+        {
+          "who": "timofei",
+          "text": "Извините, как пройти к музею?",
+          "fr": "Excusez-moi, comment aller au musée ?",
+          "refs": []
+        },
+        {
+          "who": "zoia",
+          "text": "Идите прямо по [проспекту], потом налево в маленький [переулок].",
+          "fr": "Allez tout droit sur l’avenue, puis à gauche dans la petite ruelle.",
+          "refs": [
+            "voc.ru.ville.prospekt",
+            "voc.ru.ville.pereulok"
+          ]
+        },
+        {
+          "who": "timofei",
+          "text": "А по какой стороне лучше идти?",
+          "fr": "Et de quel côté vaut-il mieux marcher ?",
+          "refs": []
+        },
+        {
+          "who": "zoia",
+          "text": "Идите по [тротуару] слева. Музей на [набережной], там большая [вывеска].",
+          "fr": "Marchez sur le trottoir de gauche. Le musée est sur le quai, il y a une grande enseigne.",
+          "refs": [
+            "voc.ru.ville.trotuar",
+            "voc.ru.ville.naberezhnaya",
+            "voc.ru.ville.vyveska"
+          ]
+        },
+        {
+          "who": "timofei",
+          "text": "Спасибо, вы очень добры!",
+          "fr": "Merci, vous êtes très aimable !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.vospominaniya",
+      "title": "Воспоминания",
+      "where": {
+        "fr": "Au bord de la Volga, à Kostroma",
+        "en": "On the banks of the Volga in Kostroma"
+      },
+      "words": [
+        "voc.ru.souvenirs.detstvo",
+        "voc.ru.souvenirs.kanikuly",
+        "voc.ru.souvenirs.vospominanie",
+        "voc.ru.souvenirs.molodost",
+        "voc.ru.souvenirs.pomnit"
+      ],
+      "lines": [
+        {
+          "who": "arina",
+          "text": "Знаешь, моё [детство] прошло здесь, у реки.",
+          "fr": "Tu sais, mon enfance s’est passée ici, au bord de la rivière.",
+          "refs": [
+            "voc.ru.souvenirs.detstvo"
+          ]
+        },
+        {
+          "who": "rinat",
+          "text": "Правда? А что ты делала на [каникулах]?",
+          "fr": "Vraiment ? Et que faisais-tu pendant les vacances ?",
+          "refs": [
+            "voc.ru.souvenirs.kanikuly"
+          ]
+        },
+        {
+          "who": "arina",
+          "text": "Ловила рыбу с дедом. Это моё лучшее [воспоминание].",
+          "fr": "Je pêchais avec grand-père. C’est mon meilleur souvenir.",
+          "refs": [
+            "voc.ru.souvenirs.vospominanie"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "rinat",
+          "text": "А я [помню] только школу. [Молодость] быстро проходит.",
+          "fr": "Et moi, je ne me souviens que de l’école. La jeunesse passe vite.",
+          "refs": [
+            "voc.ru.souvenirs.pomnit",
+            "voc.ru.souvenirs.molodost"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "arina",
+          "text": "Зато у нас вся жизнь впереди.",
+          "fr": "En revanche, nous avons toute la vie devant nous.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    }
+  ]
+}

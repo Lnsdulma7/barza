@@ -1,9 +1,14 @@
 # Changelog
 
-## 0.288.6 — 2026-12-27 — Espagnol : 600 mots et plus par niveau, de A1 à C2
+## 0.288.7 — 2026-12-27 — Espagnol : 600 mots et plus par niveau, de A1 à C2
 
 - 37 nouveaux packs de vocabulaire espagnol (espagnol d'Espagne) : A1 630, A2 641, B1 651, B2 995, C1 709 et C2 641 mots et expressions (niveaux C1 et C2 inaugurés). Thèmes : animaux, objets, verbes, adjectifs, technologie, sport, nature, politique, droit, science, médias, philosophie, psychologie, connecteurs, proverbes, idiotismes, registres, histoire, rhétorique, linguistique, argot, lexique scientifique.
 - Relecture indépendante par six relecteurs (non natifs) : erreurs de genre, de forme, de glose et d'exemple corrigées, entrées trop faciles ou douteuses retirées. Le bouton de signalement reste la voie de correction. Traductions dans les autres langues à venir (glossage en cours).
+
+## 0.288.6 — 2026-12-27 — Nouvelle icône de l'app
+
+- Icône : Barza en buste sur une tache de papier corail et un fond jaune, comme sur les planches des stores (choix de Léo). PWA, Android et iOS, générées par `npm run icons`.
+- La pastille des notifications ne change pas.
 
 ## 0.288.5 — 2026-12-27 — Allemand C2 : premières locutions soutenues
 
@@ -20,6 +25,10 @@
 ## 0.288.2 — 2026-12-27 — Italien C2 : 9 packs (C2 à 620 mots)
 
 - Italien C2 : lexique littéraire, latinismes, philosophie, adjectifs et verbes rares, noms soutenus, sciences, locutions, histoire et opéra (620 mots, relecture indépendante)
+- Pages de compte : entrée (Barza assis salue), connexion par code reçu par e-mail ou Google (Apple sur iPhone), création, « Te revoilà », Mon compte, déconnexion et suppression. En aperçu : simulées sur le téléphone, rien n'est envoyé (`COMPTE_OUVERT`).
+- Premier lancement inchangé : la scène d'intro d'abord, avec un lien discret « J'ai déjà un compte » à la fin.
+- Se déconnecter ou supprimer le compte ne touche jamais à la progression.
+- Le prénom « Léo » n'est plus écrit pour tout le monde : c'est celui du compte, ou rien.
 
 ## 0.288.1 — 2026-12-27 — Allemand B1 : lot 6
 

@@ -8,6 +8,8 @@ export const calendrierFetes = {
   sousDe: 'Holidays of Germany and birthdays',
   noteDe: 'These holidays come from Germany. Easter and carnival change date every year; the Oktoberfest opens between 16 and 22 September.',
   sousIt: 'Holidays of Italy and birthdays',
+  sousRu: 'Holidays of Russia and birthdays',
+  noteRu: 'These holidays come from Russia. Orthodox Easter and Maslenitsa change date every year; Christmas is on January 7.',
   noteIt: 'These holidays come from Italy. Easter and Shrove Tuesday change date every year; All Saints’ Day and April 25 are quiet, solemn days.',
   souvenirs: { one: 'keepsake', other: 'keepsakes' },
   parAn: 'holidays per year',

@@ -1,0 +1,224 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ru",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ru.fete.rozhdestvo",
+  "version": "1.0.1",
+  "title": {
+   "fr": "Fête : Рождество (7 janvier)"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-rozhdestvo"
+  ],
+  "reviewedAt": "2026-12-27",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-27",
+    "note": "Création du pack de la fête du monde russe. Relecture indépendante (non native) faite : corrections appliquées."
+   },
+   {
+    "version": "1.0.1",
+    "date": "2026-12-27",
+    "note": "Relecture indépendante : traductions, exemples et questions corrigés."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.ru.fete-rozhdestvo",
+   "level": "A2",
+   "tags": [
+    "theme:fete-rozhdestvo"
+   ],
+   "fr": "Noël, le 7 janvier",
+   "title": {
+    "fr": "Noël, le 7 janvier"
+   },
+   "body": {
+    "fr": "Le 7 janvier, c’est **Рождество**. Dans les églises, il y a une longue **служба** à la lumière des **свечи**. Dans les familles, on prépare un repas de fête et on chante des **колядки**, des chants de Noël. On se dit **С Рождеством!**"
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-rozhdestvo.svecha",
+   "level": "A2",
+   "tags": [
+    "theme:fete-rozhdestvo"
+   ],
+   "text": "свеча",
+   "fr": "bougie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "свечи"
+   },
+   "examples": [
+    {
+     "text": "Свеча горит в церкви.",
+     "fr": "Une bougie brûle dans l’église."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-rozhdestvo.tserkov",
+   "level": "A2",
+   "tags": [
+    "theme:fete-rozhdestvo"
+   ],
+   "text": "церковь",
+   "fr": "église",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "gen": "церкви"
+   },
+   "examples": [
+    {
+     "text": "Церковь очень красивая.",
+     "fr": "L’église est très belle."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-rozhdestvo.sluzhba",
+   "level": "A2",
+   "tags": [
+    "theme:fete-rozhdestvo"
+   ],
+   "text": "служба",
+   "fr": "office religieux",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "examples": [
+    {
+     "text": "Служба начинается вечером.",
+     "fr": "L’office commence le soir."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-rozhdestvo.zvezda",
+   "level": "A2",
+   "tags": [
+    "theme:fete-rozhdestvo"
+   ],
+   "text": "звезда",
+   "fr": "étoile",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "examples": [
+    {
+     "text": "На небе горит звезда.",
+     "fr": "Dans le ciel, une étoile brille."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-rozhdestvo.prazdnik",
+   "level": "A2",
+   "tags": [
+    "theme:fete-rozhdestvo"
+   ],
+   "text": "праздник",
+   "fr": "fête",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "examples": [
+    {
+     "text": "Рождество — большой праздник.",
+     "fr": "Noël est une grande fête."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-rozhdestvo.pet",
+   "level": "A2",
+   "tags": [
+    "theme:fete-rozhdestvo"
+   ],
+   "text": "петь",
+   "fr": "chanter",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "пою",
+    "p3": "поют"
+   },
+   "examples": [
+    {
+     "text": "Дети поют песни.",
+     "fr": "Les enfants chantent des chansons."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ru.fete-rozhdestvo.s-rozhdestvom",
+   "level": "A2",
+   "tags": [
+    "theme:fete-rozhdestvo"
+   ],
+   "text": "С Рождеством!",
+   "fr": "Joyeux Noël !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Мы говорим: «С Рождеством!»",
+     "fr": "Nous disons : « Joyeux Noël ! »"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ru.fete-rozhdestvo.mira-i-dobra",
+   "level": "A2",
+   "tags": [
+    "theme:fete-rozhdestvo"
+   ],
+   "text": "Мира и добра!",
+   "fr": "Paix et bonté !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Я желаю вам мира и добра.",
+     "fr": "Je vous souhaite paix et bonté."
+    }
+   ]
+  }
+ ]
+}
