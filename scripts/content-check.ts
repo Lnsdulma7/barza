@@ -121,7 +121,12 @@ export function checkLanguages(pack: Pack): string[] {
     for (const r of LANG_RULES[lang] ?? [])
       if (r.bad.test(text)) out.push(`${path} : ${r.why} (« ${text.slice(0, 40)} »)`)
   }
-  for (const [path, lang, text] of langTexts(pack.items)) rules(lang, path, text)
+  // Les gloses russes d'un pack roumain citent des mots roumains en lettres latines : la règle « cyrillique seul » ne vise
+  // que les textes d'un pack dont la langue apprise est le russe. Les autres règles (cédille…) valent partout.
+  for (const [path, lang, text] of langTexts(pack.items)) {
+    if (lang === 'ru' && pack.lang !== 'ru') continue
+    rules(lang, path, text)
+  }
   // Dans un mot, une expression ou un exemple, la langue apprise du pack s'écrit sous la clé `text`.
   for (const item of pack.items) {
     if (item.type === 'lesson') for (const [i, e] of (item.examples ?? []).entries()) rules(pack.lang, `${item.id}.examples[${i}].text`, e.text)

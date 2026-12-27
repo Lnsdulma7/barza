@@ -81,7 +81,7 @@ def main():
 
 def bump(note):
     import subprocess, datetime
-    changed = subprocess.run(['git', 'diff', '--name-only', '--', 'content/packs'], capture_output=True, text=True).stdout.split()
+    changed = subprocess.run(['git', 'diff', '--name-only', '--', 'content/packs', 'content/fetes'], capture_output=True, text=True).stdout.split()
     for f in changed:
         raw = open(f, encoding='utf-8').read(); d = json.loads(raw)
         pk = d.get('pack')
