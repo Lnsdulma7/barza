@@ -1,7 +1,7 @@
 <script lang="ts">
   // « Pour toi maintenant » (carte T1, état payant de la maquette validée le 2026-12-20) : conversation parlée avec Lilia.
-  // Tant que la vraie IA n'est pas branchée (CONVERSATION_IA_OUVERTE), la carte est voilée pour tout le monde, Plus compris : c'est une vitrine,
-  // le bouton ne fait rien (demandes de Léo des 2026-12-24 et 2026-12-27). Ouverte, « Parler » ouvre la conversation pour les abonnés.
+  // Sans Plus, la carte est voilée (« Découvrir avec Plus »), le bouton ne fait rien ; en activant Plus le voile tombe et « Parler » ouvre
+  // la conversation, avec l'IA simulée tant que la vraie n'est pas branchée (demandes de Léo des 2026-12-24 et 2026-12-27).
   import { t } from '../../i18n'
   import { allySprite } from '../voyage/assets'
   import { reveal } from '../reveal'
@@ -9,25 +9,25 @@
   import Plus from '../Plus.svelte'
   import { abonnement } from '../plus/actif.svelte'
   import { go } from '../router.svelte'
-  import { CONVERSATION_IA_OUVERTE } from '../../engine/offre'
 
-  const parler = () => { if (CONVERSATION_IA_OUVERTE && abonnement.actif) go('lire', 'conversation/conv.lilia.piata') }
+  const ouverte = $derived(abonnement.actif)
+  const parler = () => { if (ouverte) go('lire', 'conversation/conv.lilia.piata') }
 </script>
 
 <h2 class="lab" use:reveal>{t('accueil.pourToi')}</h2>
-<div class="carte" class:voile={!CONVERSATION_IA_OUVERTE} use:reveal>
+<div class="carte" class:voile={!ouverte} use:reveal>
   <div class="txt">
     <span class="kicker">{t('accueil.parlerKicker')} <Etiquette>{t('accueil.ia')}</Etiquette></span>
     <span class="titre">{t('accueil.parlerTitre')}</span>
     <span class="sous">{t('accueil.parlerAvecLiliaSous')}</span>
-    <button type="button" class="go" onclick={parler} disabled={!CONVERSATION_IA_OUVERTE} aria-disabled={!CONVERSATION_IA_OUVERTE} tabindex={CONVERSATION_IA_OUVERTE ? 0 : -1}>{t('accueil.parler')}</button>
+    <button type="button" class="go" onclick={parler} disabled={!ouverte} aria-disabled={!ouverte} tabindex={ouverte ? 0 : -1}>{t('accueil.parler')}</button>
   </div>
   <img src={allySprite('lilia', 'content')} alt="" width="92" height="104" />
-  {#if !CONVERSATION_IA_OUVERTE}
+  {#if !ouverte}
     <div class="cache" role="note">
       <span class="pastille">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
-        {t('accueil.parlerATester')} <Plus />
+        {t('accueil.parlerDecouvrir')} <Plus />
       </span>
     </div>
   {/if}

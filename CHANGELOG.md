@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.287.10 — 2026-12-27 — Carte « Parler » : « À tester sur Plus »
+## 0.287.10 — 2026-12-27 — Carte « Parler » : « Découvrir avec Plus »
 
-- La pastille du voile de la carte « Parler avec Lilia » dit « À tester sur » suivi de l'étiquette violette « Plus » (7 langues).
+- La carte « Parler avec Lilia » est voilée sans Plus (« Découvrir avec » + étiquette violette « Plus », 7 langues) ; en activant Plus, le voile tombe et la conversation s'ouvre (IA simulée).
 
 ## 0.287.9 — 2026-12-27 — Allemand C1 : lot 6
 
