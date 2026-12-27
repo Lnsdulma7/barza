@@ -1,0 +1,642 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.b2.cinema",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Cinéma, théâtre et musique"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:cinema"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : arts du spectacle de niveau B2 (russe standard), sans leçon."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : exemples reformulés et traductions précisées ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.cinema.rezhisser",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "режиссёр",
+      "fr": "réalisateur, metteur en scène",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Режиссёр снял новый фильм.",
+          "fr": "Le réalisateur a tourné un nouveau film."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cinema.stsenariy",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "сценарий",
+      "fr": "scénario",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Сценарий очень интересный.",
+          "fr": "Le scénario est très intéressant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cinema.syuzhet",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "сюжет",
+      "fr": "intrigue",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "У фильма сложный сюжет.",
+          "fr": "Le film a une intrigue complexe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cinema.akter",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "актёр",
+      "fr": "acteur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это известный актёр.",
+          "fr": "C'est un acteur connu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cinema.rol",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "роль",
+      "fr": "rôle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Он сыграл главную роль.",
+          "fr": "Il a joué le rôle principal."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cinema.spektakl",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "спектакль",
+      "fr": "spectacle, pièce",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мы были на спектакле.",
+          "fr": "Nous sommes allés voir une pièce."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cinema.antrakt",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "антракт",
+      "fr": "entracte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Во время антракта мы пили чай.",
+          "fr": "Pendant l'entracte, nous buvions du thé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cinema.zritelnyy-zal",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "зрительный зал",
+      "fr": "salle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Зрительный зал был полон.",
+          "fr": "La salle était pleine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cinema.zritel",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "зритель",
+      "fr": "spectateur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Зрители аплодируют.",
+          "fr": "Les spectateurs applaudissent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cinema.stsena",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "сцена",
+      "fr": "scène",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Актёр вышел на сцену.",
+          "fr": "L'acteur est monté sur scène."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cinema.afisha",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "афиша",
+      "fr": "affiche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я смотрю афишу.",
+          "fr": "Je regarde l'affiche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cinema.premera",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "премьера",
+      "fr": "première",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Завтра премьера фильма.",
+          "fr": "Demain, c'est la première du film."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cinema.orkestr",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "оркестр",
+      "fr": "orchestre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Оркестр играет Чайковского.",
+          "fr": "L'orchestre joue Tchaïkovski."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cinema.dirizher",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "дирижёр",
+      "fr": "chef d'orchestre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Дирижёр поднял руку.",
+          "fr": "Le chef d'orchestre a levé la main."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cinema.pevets",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "певец",
+      "fr": "chanteur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это очень известный певец.",
+          "fr": "C'est un chanteur très connu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cinema.kontsert",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "концерт",
+      "fr": "concert",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Концерт начался вовремя.",
+          "fr": "Le concert a commencé à l'heure."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cinema.albom",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "альбом",
+      "fr": "album",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Новый альбом вышел вчера.",
+          "fr": "Le nouvel album est sorti hier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cinema.aplodismenty",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "аплодисменты",
+      "fr": "applaudissements",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Раздались аплодисменты.",
+          "fr": "Des applaudissements ont retenti."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cinema.zakhvatyvayushchiy",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "захватывающий",
+      "fr": "captivant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "захватывающая"
+      },
+      "examples": [
+        {
+          "text": "Это захватывающий фильм.",
+          "fr": "C'est un film captivant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cinema.skuchnyy",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "скучный",
+      "fr": "ennuyeux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "скучная"
+      },
+      "examples": [
+        {
+          "text": "Спектакль был скучным.",
+          "fr": "La pièce était ennuyeuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cinema.talantlivyy",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "талантливый",
+      "fr": "talentueux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "талантливая"
+      },
+      "examples": [
+        {
+          "text": "Это талантливая актриса.",
+          "fr": "C'est une actrice talentueuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cinema.snimat",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "снимать",
+      "fr": "tourner (un film)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "снимаю"
+      },
+      "examples": [
+        {
+          "text": "Режиссёр снимает фильм.",
+          "fr": "Le réalisateur tourne un film."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cinema.igrat",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "играть",
+      "fr": "jouer (un rôle, au théâtre)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "играю"
+      },
+      "examples": [
+        {
+          "text": "Он играет в театре.",
+          "fr": "Il joue au théâtre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cinema.pet",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "петь",
+      "fr": "chanter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "пою",
+        "s3": "поёт"
+      },
+      "examples": [
+        {
+          "text": "Она поёт в хоре.",
+          "fr": "Elle chante dans une chorale."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cinema.aplodirovat",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "аплодировать",
+      "fr": "applaudir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "аплодирую",
+        "p3": "аплодируют"
+      },
+      "examples": [
+        {
+          "text": "Зрители аплодируют стоя.",
+          "fr": "Les spectateurs applaudissent debout."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cinema.ispolnyat",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "исполнять",
+      "fr": "interpréter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "исполняю",
+        "s3": "исполняет"
+      },
+      "examples": [
+        {
+          "text": "Певец исполняет песню.",
+          "fr": "Le chanteur interprète une chanson."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cinema.vystupat",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "выступать",
+      "fr": "se produire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "выступаю",
+        "s3": "выступает"
+      },
+      "examples": [
+        {
+          "text": "Он выступает на сцене.",
+          "fr": "Il se produit sur scène."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.cinema.bilety-prodany",
+      "level": "B2",
+      "tags": [
+        "theme:cinema"
+      ],
+      "text": "Билеты проданы",
+      "fr": "Il n'y a plus de billets",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "К сожалению, билеты проданы.",
+          "fr": "Malheureusement, il n'y a plus de billets."
+        }
+      ]
+    }
+  ]
+}
