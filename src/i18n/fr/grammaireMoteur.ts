@@ -29,6 +29,10 @@ export const grammaireMoteur = {
     rutemps: { title: 'Les temps', summary: 'Présent, passé, futur : quand et comment dire ce qui se passe.', topics: 'présent, passé, futur' },
     rumodo: { title: 'Ordres, souhaits, hypothèses', summary: 'L’impératif, le conditionnel et le subjonctif.', topics: 'impératif, бы' },
     rustructures: { title: 'Cas, aspects, relier', summary: 'Les six cas, les aspects des verbes et les mots de liaison.', topics: 'cas, aspects, который' },
+    frbase: { title: 'Les bases du français', summary: 'Être, avoir, les articles, le genre, les nombres, l’heure.', topics: 'être, avoir, le/la, il y a' },
+    frtemps: { title: 'Les temps', summary: 'Présent, passés, futur : quand et comment dire ce qui se passe.', topics: 'passé composé, imparfait, futur' },
+    frmode: { title: 'Si, subjonctif et impératif', summary: 'Les ordres, les souhaits et les hypothèses.', topics: 'impératif, subjonctif, conditionnel' },
+    frstructures: { title: 'Pronoms, accords, liaisons', summary: 'Pronoms, accord du participe, relatives et mots de liaison.', topics: 'pronoms, y et en, relatives' },
   },
   instructions: {
     cloze: 'Complète la phrase',

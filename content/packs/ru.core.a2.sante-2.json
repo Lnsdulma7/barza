@@ -1,0 +1,788 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.a2.sante-2",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Santé et médecin"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:sante-2"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : vocabulaire A2 (russe standard), sans leçon."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (2 relecteurs + rétro-traduction à l’aveugle, non natifs) : corrections appliquées (traductions, exemples, doublons)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.bolezn",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "болезнь",
+      "fr": "maladie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это не опасная болезнь.",
+          "fr": "Ce n'est pas une maladie dangereuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.prostuda",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "простуда",
+      "fr": "rhume",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "У меня простуда.",
+          "fr": "J'ai un rhume."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.nasmork",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "насморк",
+      "fr": "nez qui coule",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "У меня сильный насморк.",
+          "fr": "J'ai le nez qui coule beaucoup."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.kashel",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "кашель",
+      "fr": "toux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "У ребёнка кашель.",
+          "fr": "L'enfant a de la toux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.temperatura",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "температура",
+      "fr": "fièvre, température",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "У меня высокая температура.",
+          "fr": "J'ai une forte fièvre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.gripp",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "грипп",
+      "fr": "grippe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Папа лежит с гриппом.",
+          "fr": "Papa est au lit avec la grippe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.bol",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "боль",
+      "fr": "douleur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я чувствую боль в спине.",
+          "fr": "Je ressens une douleur dans le dos."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.lekarstvo",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "лекарство",
+      "fr": "médicament",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Это лекарство от кашля.",
+          "fr": "C'est un médicament contre la toux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.tabletka",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "таблетка",
+      "fr": "comprimé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Принимай таблетку утром.",
+          "fr": "Prends un comprimé le matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.poliklinika",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "поликлиника",
+      "fr": "polyclinique, centre de consultations",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я иду в поликлинику.",
+          "fr": "Je vais à la polyclinique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.priem",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "приём",
+      "fr": "consultation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "У врача приём в десять.",
+          "fr": "Le médecin reçoit à dix heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.medsestra",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "медсестра",
+      "fr": "infirmière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Медсестра очень добрая.",
+          "fr": "L'infirmière est très gentille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.ukol",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "укол",
+      "fr": "piqûre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мне сделали укол.",
+          "fr": "On m'a fait une piqûre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.gradusnik",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "градусник",
+      "fr": "thermomètre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Поставь градусник.",
+          "fr": "Mets le thermomètre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.bint",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "бинт",
+      "fr": "bandage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Нужен бинт.",
+          "fr": "Il faut un bandage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.rana",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "рана",
+      "fr": "plaie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Рана быстро заживает.",
+          "fr": "La plaie guérit vite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.noga",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "нога",
+      "fr": "jambe, pied",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "У меня болит нога.",
+          "fr": "J'ai mal à la jambe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.gorlo",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "горло",
+      "fr": "gorge",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "У меня болит горло.",
+          "fr": "J'ai mal à la gorge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.zdorove",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "здоровье",
+      "fr": "santé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Здоровье важнее денег.",
+          "fr": "La santé compte plus que l'argent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.apteka",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "аптека",
+      "fr": "pharmacie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Аптека работает до девяти.",
+          "fr": "La pharmacie est ouverte jusqu'à neuf heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.krov",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "кровь",
+      "fr": "sang",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Из раны идёт кровь.",
+          "fr": "La plaie saigne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.son",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "сон",
+      "fr": "sommeil, rêve",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Хороший сон полезен.",
+          "fr": "Un bon sommeil est utile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.lechit",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "лечить",
+      "fr": "soigner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "лечу",
+        "s3": "лечит"
+      },
+      "examples": [
+        {
+          "text": "Врач лечит больного.",
+          "fr": "Le médecin soigne le malade."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.bolet",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "болеть",
+      "fr": "être malade",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "болею"
+      },
+      "examples": [
+        {
+          "text": "Я часто болею зимой.",
+          "fr": "Je suis souvent malade en hiver."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.kashlyat",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "кашлять",
+      "fr": "tousser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "кашляю"
+      },
+      "examples": [
+        {
+          "text": "Я кашляю всю ночь.",
+          "fr": "Je tousse toute la nuit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.chikhat",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "чихать",
+      "fr": "éternuer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "чихаю"
+      },
+      "examples": [
+        {
+          "text": "Я чихаю от пыли.",
+          "fr": "J'éternue à cause de la poussière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.prinimat",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "принимать",
+      "fr": "prendre (un médicament)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "принимаю"
+      },
+      "examples": [
+        {
+          "text": "Я принимаю лекарство три раза в день.",
+          "fr": "Je prends le médicament trois fois par jour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.vyzdoravlivat",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "выздоравливать",
+      "fr": "guérir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "выздоравливаю",
+        "s3": "выздоравливает"
+      },
+      "examples": [
+        {
+          "text": "Мой брат выздоравливает.",
+          "fr": "Mon frère est en train de guérir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.opasnyy",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "опасный",
+      "fr": "dangereux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "опасная"
+      },
+      "examples": [
+        {
+          "text": "Это опасная болезнь.",
+          "fr": "C'est une maladie dangereuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.poleznyy",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "полезный",
+      "fr": "utile, bon pour la santé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "полезная"
+      },
+      "examples": [
+        {
+          "text": "Мёд очень полезный.",
+          "fr": "Le miel est très bon pour la santé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.vrednyy",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "вредный",
+      "fr": "nocif",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "вредная"
+      },
+      "examples": [
+        {
+          "text": "Сахар вредный.",
+          "fr": "Le sucre est nocif."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante-2.slabyy",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "слабый",
+      "fr": "faible",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "слабая"
+      },
+      "examples": [
+        {
+          "text": "Я чувствую себя слабым.",
+          "fr": "Je me sens faible."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.sante-2.chto-u-vas-bolit",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "Что у вас болит?",
+      "fr": "Qu'est-ce qui vous fait mal ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Что у вас болит?",
+          "fr": "Qu'est-ce qui vous fait mal ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.sante-2.budte-zdorovy",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "Будьте здоровы!",
+      "fr": "À vos souhaits ! (après un éternuement)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Апчхи! — Будьте здоровы!",
+          "fr": "Atchoum ! — À vos souhaits !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.sante-2.vyzdoravlivay-skoree",
+      "level": "A2",
+      "tags": [
+        "theme:sante-2"
+      ],
+      "text": "Выздоравливай скорее!",
+      "fr": "Rétablis-toi vite !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Выздоравливай скорее!",
+          "fr": "Rétablis-toi vite !"
+        }
+      ]
+    }
+  ]
+}

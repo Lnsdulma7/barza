@@ -30,6 +30,12 @@ describe('monnaie selon la langue apprise', () => {
     setUiLang('en')
     expect(t('objetFiche.acheter', { n: 300 })).toBe('Buy for 300 doubloons')
   })
+  it('passe aux francs en français', () => {
+    setTargetLang('fr'); setUiLang('en')
+    expect(t('objetFiche.acheter', { n: 300 })).toBe('Buy for 300 francs')
+    setUiLang('de')
+    expect(currencyName('fr', 'de')).toBe('Franken')
+  })
   it('passe aux roubles en russe', () => {
     setTargetLang('ru'); setUiLang('fr')
     expect(t('objetFiche.acheter', { n: 300 })).toBe('Acheter pour 300 roubles')
@@ -48,7 +54,7 @@ describe('monnaie selon la langue apprise', () => {
     setUiLang('en')
     expect(t('objetFiche.acheter', { n: 300 })).toBe('Buy for 300 lire')
   })
-  it('donne lei par défaut', () => { expect(currencyName('ro', 'fr')).toBe('lei'); expect(currencyName('fr', 'fr')).toBe('lei') })
+  it('donne lei par défaut', () => { expect(currencyName('ro', 'fr')).toBe('lei'); expect(currencyName('fr', 'fr')).toBe('francs') })
 })
 
 describe('phrases de la langue apprise', () => {
@@ -65,6 +71,7 @@ describe('phrases de la langue apprise', () => {
     for (const id of PHRASE_IDS) { expect(phrase(id, 'es')).toBeTruthy(); expect(phrase(id, 'es')).not.toBe(phrase(id, 'ro')) }
     for (const id of PHRASE_IDS) { expect(phrase(id, 'de')).toBeTruthy(); expect(phrase(id, 'de')).not.toBe(phrase(id, 'ro')) }
     for (const id of PHRASE_IDS) { expect(phrase(id, 'it')).toBeTruthy(); expect(phrase(id, 'it')).not.toBe(phrase(id, 'ro')) }
+    for (const id of PHRASE_IDS) { expect(phrase(id, 'fr')).toBeTruthy(); expect(phrase(id, 'fr')).not.toBe(phrase(id, 'ro')) }
     setTargetLang('es'); setUiLang('fr'); expect(pair('bulleQuiz', 'Un petit quiz ?')).toEqual(['¿Un quiz rápido?', 'Un petit quiz ?'])
     setTargetLang('en'); setUiLang('en'); expect(pair('bulleQuiz', 'x')).toEqual(['A quick quiz?'])
     setUiLang('fr'); expect(pair('bulleQuiz', 'Un petit quiz ?')).toEqual(['A quick quiz?', 'Un petit quiz ?'])
