@@ -1,0 +1,687 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.b2.societe",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Société et citoyenneté"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:societe",
+      "gram:participe"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 20 mots et expressions de société (russe standard), 1 leçon (participe présent) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 3 corrections (ids сообщество et воспитание, limites du participe) ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.societe.obshchestvo",
+      "level": "B2",
+      "tags": [
+        "theme:societe"
+      ],
+      "text": "общество",
+      "fr": "société",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Общество быстро меняется.",
+          "fr": "La société change rapidement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.societe.grazhdanin",
+      "level": "B2",
+      "tags": [
+        "theme:societe"
+      ],
+      "text": "гражданин",
+      "fr": "citoyen",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Каждый гражданин имеет права.",
+          "fr": "Chaque citoyen a des droits."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.societe.pravo",
+      "level": "B2",
+      "tags": [
+        "theme:societe"
+      ],
+      "text": "право",
+      "fr": "droit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "У каждого есть право на образование.",
+          "fr": "Chacun a droit à l'éducation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.societe.zakon",
+      "level": "B2",
+      "tags": [
+        "theme:societe"
+      ],
+      "text": "закон",
+      "fr": "loi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Закон одинаков для всех.",
+          "fr": "La loi est la même pour tous."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.societe.vybory",
+      "level": "B2",
+      "tags": [
+        "theme:societe"
+      ],
+      "text": "выборы",
+      "fr": "élections",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Выборы пройдут весной.",
+          "fr": "Les élections auront lieu au printemps."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.societe.pravitelstvo",
+      "level": "B2",
+      "tags": [
+        "theme:societe"
+      ],
+      "text": "правительство",
+      "fr": "gouvernement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Правительство принимает решение.",
+          "fr": "Le gouvernement prend une décision."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.societe.soobshchestvo",
+      "level": "B2",
+      "tags": [
+        "theme:societe"
+      ],
+      "text": "сообщество",
+      "fr": "communauté",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Это дружное сообщество.",
+          "fr": "C'est une communauté soudée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.societe.neravenstvo",
+      "level": "B2",
+      "tags": [
+        "theme:societe"
+      ],
+      "text": "неравенство",
+      "fr": "inégalité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Неравенство растёт.",
+          "fr": "L'inégalité augmente."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.societe.bezrabotitsa",
+      "level": "B2",
+      "tags": [
+        "theme:societe"
+      ],
+      "text": "безработица",
+      "fr": "chômage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Безработица снижается.",
+          "fr": "Le chômage diminue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.societe.migratsiya",
+      "level": "B2",
+      "tags": [
+        "theme:societe"
+      ],
+      "text": "миграция",
+      "fr": "migration",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Миграция — сложная тема.",
+          "fr": "La migration est un sujet complexe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.societe.vospitanie",
+      "level": "B2",
+      "tags": [
+        "theme:societe"
+      ],
+      "text": "воспитание",
+      "fr": "éducation (des enfants)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Воспитание начинается в семье.",
+          "fr": "L'éducation commence dans la famille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.societe.otvetstvennost",
+      "level": "B2",
+      "tags": [
+        "theme:societe"
+      ],
+      "text": "ответственность",
+      "fr": "responsabilité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это наша общая ответственность.",
+          "fr": "C'est notre responsabilité commune."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.societe.svoboda",
+      "level": "B2",
+      "tags": [
+        "theme:societe"
+      ],
+      "text": "свобода",
+      "fr": "liberté",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Свобода слова очень важна.",
+          "fr": "La liberté d'expression est très importante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.societe.obyazannost",
+      "level": "B2",
+      "tags": [
+        "theme:societe"
+      ],
+      "text": "обязанность",
+      "fr": "devoir, obligation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "У каждого есть обязанности.",
+          "fr": "Chacun a des obligations."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.societe.obshchestvennyy",
+      "level": "B2",
+      "tags": [
+        "theme:societe"
+      ],
+      "text": "общественный",
+      "fr": "public, social",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "общественная"
+      },
+      "examples": [
+        {
+          "text": "Общественный транспорт удобен.",
+          "fr": "Les transports en commun sont pratiques."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.societe.sotsialnyy",
+      "level": "B2",
+      "tags": [
+        "theme:societe"
+      ],
+      "text": "социальный",
+      "fr": "social",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "социальная"
+      },
+      "examples": [
+        {
+          "text": "Это важная социальная проблема.",
+          "fr": "C'est un problème social important."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.societe.uchastvovat",
+      "level": "B2",
+      "tags": [
+        "theme:societe"
+      ],
+      "text": "участвовать",
+      "fr": "participer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "участвую"
+      },
+      "examples": [
+        {
+          "text": "Я участвую в выборах.",
+          "fr": "Je participe aux élections."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.societe.vliyat",
+      "level": "B2",
+      "tags": [
+        "theme:societe"
+      ],
+      "text": "влиять",
+      "fr": "influencer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "влияю"
+      },
+      "examples": [
+        {
+          "text": "Я влияю на решение.",
+          "fr": "J'influence la décision."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.societe.trebovat",
+      "level": "B2",
+      "tags": [
+        "theme:societe"
+      ],
+      "text": "требовать",
+      "fr": "exiger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "требую"
+      },
+      "examples": [
+        {
+          "text": "Я требую ответа.",
+          "fr": "J'exige une réponse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.societe.podderzhivat",
+      "level": "B2",
+      "tags": [
+        "theme:societe"
+      ],
+      "text": "поддерживать",
+      "fr": "soutenir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "поддерживаю"
+      },
+      "examples": [
+        {
+          "text": "Я поддерживаю эту идею.",
+          "fr": "Je soutiens cette idée."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.societe.na-moy-vzglyad",
+      "level": "B2",
+      "tags": [
+        "theme:societe"
+      ],
+      "text": "На мой взгляд, это важно.",
+      "fr": "À mon avis, c'est important.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "На мой взгляд, это важно.",
+          "fr": "À mon avis, c'est important."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.prichastie",
+      "level": "B2",
+      "tags": [
+        "gram:participe"
+      ],
+      "fr": "Le participe présent : человек, читающий книгу",
+      "title": {
+        "fr": "Le participe présent : человек, читающий книгу"
+      },
+      "teaser": "читающий · говорящий",
+      "body": {
+        "fr": "- Le **participe présent actif** remplace *который* + verbe : **человек, читающий книгу** = *человек, который читает книгу*. Il est surtout écrit.\n- Formation : on prend la forme **они** du verbe, on remplace **-т** par **-щий** : *читают* → *читающий*, *говорят* → *говорящий*.\n- Il s'accorde comme un adjectif avec le nom : *читающий* (m.), *читающая* (f.), *читающее* (n.), *читающие* (pl.).\n- Une virgule l'entoure s'il suit le nom : *Человек, читающий книгу, сидит у окна.*\n\n| verbe | participe |\n|---|---|\n| *читать* → *читают* | *читающий* |\n| *говорить* → *говорят* | *говорящий* |\n| *жить* → *живут* | *живущий* |\n\n- Les verbes en *-ся* gardent *-ся* : *учащийся*. Certains verbes n'ont pas de participe présent courant : à l'oral, on dit plutôt *который* + verbe."
+      },
+      "idea": {
+        "fr": "En français, *un homme lisant un livre* est rare à l'oral mais courant à l'écrit. En russe, c'est pareil : *человек, читающий книгу* se lit surtout dans les textes et les articles ; à l'oral on préfère *который читает*."
+      },
+      "examples": [
+        {
+          "text": "Человек, читающий книгу, сидит у окна.",
+          "fr": "L'homme qui lit un livre est assis près de la fenêtre."
+        },
+        {
+          "text": "Девушка, говорящая по телефону, моя сестра.",
+          "fr": "La jeune fille qui parle au téléphone est ma sœur."
+        },
+        {
+          "text": "Люди, живущие здесь, добрые.",
+          "fr": "Les gens qui vivent ici sont gentils."
+        },
+        {
+          "text": "Студент, изучающий русский язык, много читает.",
+          "fr": "L'étudiant qui étudie le russe lit beaucoup."
+        }
+      ],
+      "pitfall": {
+        "fr": "Le participe s'accorde avec le nom, pas avec le complément : *девушка, говорящая…*, pas *девушка, говорящий…*."
+      },
+      "exercises": [
+        "ex.ru.pr-01",
+        "ex.ru.pr-02",
+        "ex.ru.pr-03",
+        "ex.ru.pr-04",
+        "ex.ru.pr-05",
+        "ex.ru.pr-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.pr-01",
+      "level": "B2",
+      "tags": [
+        "gram:participe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Forme le participe présent."
+      },
+      "prompt": "Человек, {{читающий}} книгу, сидит у окна. (читать)",
+      "fr": "L'homme qui lit un livre est assis près de la fenêtre.",
+      "accept": {
+        "1": [
+          "читающий"
+        ]
+      },
+      "explain": {
+        "fr": "*Читают* → *читающий*."
+      },
+      "see": [
+        "gram.ru.prichastie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.pr-02",
+      "level": "B2",
+      "tags": [
+        "gram:participe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Forme le participe présent."
+      },
+      "prompt": "Девушка, {{говорящая}} по телефону, моя сестра. (говорить)",
+      "fr": "La jeune fille qui parle au téléphone est ma sœur.",
+      "accept": {
+        "1": [
+          "говорящая"
+        ]
+      },
+      "explain": {
+        "fr": "*Говорят* → *говорящ-*, féminin : *говорящая*."
+      },
+      "see": [
+        "gram.ru.prichastie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.pr-03",
+      "level": "B2",
+      "tags": [
+        "gram:participe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Forme le participe présent."
+      },
+      "prompt": "Люди, {{живущие}} здесь, добрые. (жить)",
+      "fr": "Les gens qui vivent ici sont gentils.",
+      "accept": {
+        "1": [
+          "живущие"
+        ]
+      },
+      "explain": {
+        "fr": "*Живут* → *живущ-*, pluriel : *живущие*."
+      },
+      "see": [
+        "gram.ru.prichastie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.pr-04",
+      "level": "B2",
+      "tags": [
+        "gram:participe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Forme le participe présent."
+      },
+      "prompt": "Студент, {{изучающий}} русский язык, много читает. (изучать)",
+      "fr": "L'étudiant qui étudie le russe lit beaucoup.",
+      "accept": {
+        "1": [
+          "изучающий"
+        ]
+      },
+      "explain": {
+        "fr": "*Изучают* → *изучающий*."
+      },
+      "see": [
+        "gram.ru.prichastie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.pr-05",
+      "level": "B2",
+      "tags": [
+        "gram:participe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Forme le participe présent."
+      },
+      "prompt": "Женщина, {{работающая}} в банке, моя мама. (работать)",
+      "fr": "La femme qui travaille à la banque est ma mère.",
+      "accept": {
+        "1": [
+          "работающая"
+        ]
+      },
+      "explain": {
+        "fr": "*Работают* → *работающ-*, féminin : *работающая*."
+      },
+      "see": [
+        "gram.ru.prichastie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.pr-06",
+      "level": "B2",
+      "tags": [
+        "gram:participe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Forme le participe présent."
+      },
+      "prompt": "Дети, {{играющие}} во дворе, шумят. (играть)",
+      "fr": "Les enfants qui jouent dans la cour font du bruit.",
+      "accept": {
+        "1": [
+          "играющие"
+        ]
+      },
+      "explain": {
+        "fr": "*Играют* → *играющ-*, pluriel : *играющие*."
+      },
+      "see": [
+        "gram.ru.prichastie"
+      ]
+    }
+  ]
+}
