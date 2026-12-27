@@ -69,7 +69,7 @@ const FR: Record<PhraseId, string> = {
   bulleFlamme: 'La flamme dort.', bulleRetour: 'Content de te revoir !', bulleEncore: 'Allez, encore un peu !', bulleDebut: 'On y va !',
   defiEssais: 'Allez, on y arrive !',
   reviseDebut: 'On révise !', reviseLecon: 'Et une leçon !', reviseVerbes: 'Place aux verbes !', reviseFin: 'Très bien !',
-  bravo: 'Bravo, {nom} !', bine: 'Bien, Léo !', nimicAzi: 'Rien aujourd’hui',
+  bravo: 'Bravo, {nom} !', bine: 'Bien, {nom} !', nimicAzi: 'Rien aujourd’hui',
   saisonPrintemps: 'Le printemps est arrivé !', saisonEte: 'L’été bat son plein !', saisonAutomne: 'L’automne est arrivé.', saisonHiver: 'L’hiver frappe à la porte.',
   feteDouble: 'Double fête !', feteAttend: 'Tu as reçu une carte !', feteSalutari: 'Salutations de France !', fetePoste: 'PARIS',
   feteCatre: 'Pour : {nom}', feteAcasa: 'À la maison', fetePrietenii: 'Tes amis te souhaitent :',
