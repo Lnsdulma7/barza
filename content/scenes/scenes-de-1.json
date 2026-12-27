@@ -1,0 +1,803 @@
+{
+  "version": "1.0.0",
+  "pack": "core.de.a1",
+  "note": "Scènes de la session du jour en allemand : 5 éléments par scène, entre crochets ; refs dans l'ordre des crochets. Texte appris sous `text`. Relecture indépendante (non native) faite.",
+  "scenes": [
+    {
+      "id": "scene.de.hallo",
+      "title": "Ein guter Anfang",
+      "where": {
+        "fr": "Chez Greta, à Brême"
+      },
+      "words": [
+        "voc.de.salutations.hallo",
+        "exp.de.salutations.entschuldigung",
+        "voc.de.salutations.bitte",
+        "voc.de.salutations.danke",
+        "voc.de.salutations.tschuess"
+      ],
+      "lines": [
+        {
+          "who": "greta",
+          "text": "[Hallo], Emre! Komm rein.",
+          "fr": "Salut, Emre ! Entre.",
+          "refs": [
+            "voc.de.salutations.hallo"
+          ]
+        },
+        {
+          "who": "emre",
+          "text": "[Entschuldigung], ich bin ein bisschen spät.",
+          "fr": "Excuse-moi, je suis un peu en retard.",
+          "refs": [
+            "exp.de.salutations.entschuldigung"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "greta",
+          "text": "Kein Problem. Möchtest du einen Kaffee? [Bitte], setz dich.",
+          "fr": "Pas de souci. Tu veux un café ? Je t’en prie, assieds-toi.",
+          "refs": [
+            "voc.de.salutations.bitte"
+          ]
+        },
+        {
+          "who": "emre",
+          "text": "[Danke], Greta. Du bist sehr nett.",
+          "fr": "Merci, Greta. Tu es très gentille.",
+          "refs": [
+            "voc.de.salutations.danke"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "greta",
+          "text": "Und jetzt muss ich zur Arbeit. [Tschüss]! Bis später.",
+          "fr": "Et maintenant, je dois aller travailler. Salut ! À plus tard.",
+          "refs": [
+            "voc.de.salutations.tschuess"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.de.namen",
+      "title": "Neue Freunde",
+      "where": {
+        "fr": "Sur la place du marché, à Brême"
+      },
+      "words": [
+        "exp.de.salutations.wie-heisst-du",
+        "exp.de.salutations.ich-heisse",
+        "exp.de.salutations.freut-mich",
+        "exp.de.salutations.woher-kommst-du",
+        "exp.de.salutations.ich-komme-aus"
+      ],
+      "lines": [
+        {
+          "who": "greta",
+          "text": "[Wie heißt du?]",
+          "fr": "Comment tu t’appelles ?",
+          "refs": [
+            "exp.de.salutations.wie-heisst-du"
+          ]
+        },
+        {
+          "who": "milena",
+          "text": "[Ich heiße Milena.] Und du?",
+          "fr": "Je m’appelle Milena. Et toi ?",
+          "refs": [
+            "exp.de.salutations.ich-heisse"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "greta",
+          "text": "Ich bin Greta. [Freut mich.]",
+          "fr": "Je suis Greta. Enchantée.",
+          "refs": [
+            "exp.de.salutations.freut-mich"
+          ]
+        },
+        {
+          "who": "milena",
+          "text": "[Woher kommst du?]",
+          "fr": "D’où viens-tu ?",
+          "refs": [
+            "exp.de.salutations.woher-kommst-du"
+          ]
+        },
+        {
+          "who": "greta",
+          "text": "[Ich komme aus Bremen.] Und du?",
+          "fr": "Je viens de Brême. Et toi ?",
+          "refs": [
+            "exp.de.salutations.ich-komme-aus"
+          ]
+        },
+        {
+          "who": "milena",
+          "text": "Ich komme aus der Lausitz. Das ist weit weg.",
+          "fr": "Je viens de Lusace. C’est loin.",
+          "refs": [],
+          "mood": "pensif"
+        }
+      ]
+    },
+    {
+      "id": "scene.de.familie",
+      "title": "Die Familie von Emre",
+      "where": {
+        "fr": "Chez Emre, à Hamelin"
+      },
+      "words": [
+        "voc.de.famille.familie",
+        "voc.de.famille.bruder",
+        "voc.de.famille.schwester",
+        "voc.de.famille.mutter",
+        "voc.de.famille.vater"
+      ],
+      "lines": [
+        {
+          "who": "greta",
+          "text": "Das ist ein schönes Bild. Ist das deine [Familie]?",
+          "fr": "C’est une belle photo. C’est ta famille ?",
+          "refs": [
+            "voc.de.famille.familie"
+          ]
+        },
+        {
+          "who": "emre",
+          "text": "Ja! Das ist meine [Mutter] und das ist mein [Vater].",
+          "fr": "Oui ! Voici ma mère et voici mon père.",
+          "refs": [
+            "voc.de.famille.mutter",
+            "voc.de.famille.vater"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "greta",
+          "text": "Hast du Geschwister?",
+          "fr": "Tu as des frères et sœurs ?",
+          "refs": []
+        },
+        {
+          "who": "emre",
+          "text": "Ja, ich habe einen [Bruder] und eine [Schwester].",
+          "fr": "Oui, j’ai un frère et une sœur.",
+          "refs": [
+            "voc.de.famille.bruder",
+            "voc.de.famille.schwester"
+          ]
+        },
+        {
+          "who": "greta",
+          "text": "Wie schön! Ich habe keine Geschwister.",
+          "fr": "Comme c’est beau ! Je n’ai pas de frères et sœurs.",
+          "refs": [],
+          "mood": "pensif"
+        }
+      ]
+    },
+    {
+      "id": "scene.de.verwandte",
+      "title": "Ein Essen mit der Familie",
+      "where": {
+        "fr": "Dans le jardin, au Harz"
+      },
+      "words": [
+        "voc.de.famille.oma",
+        "voc.de.famille.opa",
+        "voc.de.famille.onkel",
+        "voc.de.famille.tante",
+        "voc.de.famille.kind"
+      ],
+      "lines": [
+        {
+          "who": "ingrid",
+          "text": "Heute kommt die ganze Familie. Meine [Oma] ist schon hier.",
+          "fr": "Aujourd’hui, toute la famille vient. Ma grand-mère est déjà là.",
+          "refs": [
+            "voc.de.famille.oma"
+          ]
+        },
+        {
+          "who": "vroni",
+          "text": "Und dein [Opa]?",
+          "fr": "Et ton grand-père ?",
+          "refs": [
+            "voc.de.famille.opa"
+          ]
+        },
+        {
+          "who": "ingrid",
+          "text": "Er kommt später. Mein [Onkel] bringt ihn mit.",
+          "fr": "Il vient plus tard. Mon oncle l’amène.",
+          "refs": [
+            "voc.de.famille.onkel"
+          ]
+        },
+        {
+          "who": "vroni",
+          "text": "Und deine [Tante]?",
+          "fr": "Et ta tante ?",
+          "refs": [
+            "voc.de.famille.tante"
+          ]
+        },
+        {
+          "who": "ingrid",
+          "text": "Sie kommt mit dem Zug. Und das [Kind] von meiner Tante ist auch hier.",
+          "fr": "Elle vient en train. Et l’enfant de ma tante est aussi là.",
+          "refs": [
+            "voc.de.famille.kind"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.de.fruehstueck",
+      "title": "Das Frühstück",
+      "where": {
+        "fr": "À la boulangerie d’Emre, à Hamelin"
+      },
+      "words": [
+        "voc.de.nourriture.fruehstueck",
+        "voc.de.nourriture.brot",
+        "voc.de.nourriture.butter",
+        "voc.de.nourriture.kaffee",
+        "voc.de.nourriture.milch"
+      ],
+      "lines": [
+        {
+          "who": "emre",
+          "text": "Guten Morgen! Möchtest du ein [Frühstück]?",
+          "fr": "Bonjour ! Tu veux un petit-déjeuner ?",
+          "refs": [
+            "voc.de.nourriture.fruehstueck"
+          ]
+        },
+        {
+          "who": "greta",
+          "text": "Ja, gern. Ich esse ein [Brot] mit [Butter].",
+          "fr": "Oui, volontiers. Je mange du pain avec du beurre.",
+          "refs": [
+            "voc.de.nourriture.brot",
+            "voc.de.nourriture.butter"
+          ]
+        },
+        {
+          "who": "emre",
+          "text": "Und zu trinken?",
+          "fr": "Et pour boire ?",
+          "refs": []
+        },
+        {
+          "who": "greta",
+          "text": "Einen [Kaffee] mit [Milch], bitte.",
+          "fr": "Un café au lait, s’il te plaît.",
+          "refs": [
+            "voc.de.nourriture.kaffee",
+            "voc.de.nourriture.milch"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "emre",
+          "text": "Kommt sofort!",
+          "fr": "Tout de suite !",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "scene.de.mittagessen",
+      "title": "Das Mittagessen",
+      "where": {
+        "fr": "Au restaurant, à Brême"
+      },
+      "words": [
+        "voc.de.nourriture.mittagessen",
+        "voc.de.nourriture.suppe",
+        "voc.de.nourriture.salat",
+        "voc.de.nourriture.kuchen",
+        "exp.de.nourriture.die-rechnung"
+      ],
+      "lines": [
+        {
+          "who": "greta",
+          "text": "Es ist zwölf Uhr. Zeit für das [Mittagessen]!",
+          "fr": "Il est midi. C’est l’heure du déjeuner !",
+          "refs": [
+            "voc.de.nourriture.mittagessen"
+          ]
+        },
+        {
+          "who": "milena",
+          "text": "Ich nehme eine [Suppe]. Und du?",
+          "fr": "Je prends une soupe. Et toi ?",
+          "refs": [
+            "voc.de.nourriture.suppe"
+          ]
+        },
+        {
+          "who": "greta",
+          "text": "Ich möchte einen [Salat].",
+          "fr": "Je voudrais une salade.",
+          "refs": [
+            "voc.de.nourriture.salat"
+          ]
+        },
+        {
+          "who": "milena",
+          "text": "Und danach ein Stück [Kuchen]!",
+          "fr": "Et après, un morceau de gâteau !",
+          "refs": [
+            "voc.de.nourriture.kuchen"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "greta",
+          "text": "Das war lecker. [Die Rechnung, bitte.]",
+          "fr": "C’était délicieux. L’addition, s’il vous plaît.",
+          "refs": [
+            "exp.de.nourriture.die-rechnung"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.de.uhrzeit",
+      "title": "Wie spät ist es?",
+      "where": {
+        "fr": "À l’atelier de Jochen, en Forêt-Noire"
+      },
+      "words": [
+        "exp.de.nombres.wie-spaet",
+        "voc.de.nombres.uhr",
+        "exp.de.nombres.es-ist-uhr",
+        "exp.de.nombres.halb",
+        "exp.de.nombres.um-wie-viel-uhr"
+      ],
+      "lines": [
+        {
+          "who": "jochen",
+          "text": "Im Laden hängen viele [Uhren].",
+          "fr": "Dans la boutique, il y a beaucoup d’horloges.",
+          "refs": [
+            "voc.de.nombres.uhr"
+          ]
+        },
+        {
+          "who": "milena",
+          "text": "[Wie spät ist es?]",
+          "fr": "Quelle heure est-il ?",
+          "refs": [
+            "exp.de.nombres.wie-spaet"
+          ]
+        },
+        {
+          "who": "jochen",
+          "text": "[Es ist drei Uhr.] Nein, [es ist halb vier.]",
+          "fr": "Il est trois heures. Non, il est trois heures et demie.",
+          "refs": [
+            "exp.de.nombres.es-ist-uhr",
+            "exp.de.nombres.halb"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "milena",
+          "text": "[Um wie viel Uhr] kommt der Bus?",
+          "fr": "À quelle heure arrive le bus ?",
+          "refs": [
+            "exp.de.nombres.um-wie-viel-uhr"
+          ]
+        },
+        {
+          "who": "jochen",
+          "text": "Um vier Uhr. Du hast noch Zeit.",
+          "fr": "À quatre heures. Tu as encore le temps.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "scene.de.tage",
+      "title": "Tag, Woche, Monat, Jahr",
+      "where": {
+        "fr": "Dans l’atelier de Jochen, en Forêt-Noire"
+      },
+      "words": [
+        "voc.de.nombres.tag",
+        "voc.de.nombres.woche",
+        "voc.de.nombres.monat",
+        "voc.de.nombres.jahr",
+        "voc.de.nombres.stunde"
+      ],
+      "lines": [
+        {
+          "who": "jochen",
+          "text": "Ein [Tag] hat vierundzwanzig Stunden.",
+          "fr": "Une journée a vingt-quatre heures.",
+          "refs": [
+            "voc.de.nombres.tag"
+          ]
+        },
+        {
+          "who": "milena",
+          "text": "Und eine [Woche] hat sieben Tage.",
+          "fr": "Et une semaine a sept jours.",
+          "refs": [
+            "voc.de.nombres.woche"
+          ]
+        },
+        {
+          "who": "jochen",
+          "text": "Ein [Monat] hat dreißig oder einunddreißig Tage.",
+          "fr": "Un mois a trente ou trente et un jours.",
+          "refs": [
+            "voc.de.nombres.monat"
+          ]
+        },
+        {
+          "who": "milena",
+          "text": "Und ein [Jahr] hat zwölf Monate.",
+          "fr": "Et une année a douze mois.",
+          "refs": [
+            "voc.de.nombres.jahr"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "jochen",
+          "text": "Genau. Eine gute Uhr zeigt jede [Stunde].",
+          "fr": "Exactement. Une bonne horloge indique chaque heure.",
+          "refs": [
+            "voc.de.nombres.stunde"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.de.wohnung",
+      "title": "Meine Wohnung",
+      "where": {
+        "fr": "Chez Ingrid, dans le Harz"
+      },
+      "words": [
+        "voc.de.maison.wohnung",
+        "voc.de.maison.zimmer",
+        "voc.de.maison.kueche",
+        "voc.de.maison.tisch",
+        "voc.de.maison.stuhl"
+      ],
+      "lines": [
+        {
+          "who": "ingrid",
+          "text": "Das ist meine [Wohnung]. Sie ist klein, aber schön.",
+          "fr": "Voici mon appartement. Il est petit, mais beau.",
+          "refs": [
+            "voc.de.maison.wohnung"
+          ]
+        },
+        {
+          "who": "vroni",
+          "text": "Wie viele [Zimmer] hast du?",
+          "fr": "Combien de pièces as-tu ?",
+          "refs": [
+            "voc.de.maison.zimmer"
+          ]
+        },
+        {
+          "who": "ingrid",
+          "text": "Zwei. Und die [Küche] ist groß.",
+          "fr": "Deux. Et la cuisine est grande.",
+          "refs": [
+            "voc.de.maison.kueche"
+          ]
+        },
+        {
+          "who": "vroni",
+          "text": "Ein großer [Tisch] und vier [Stühle]!",
+          "fr": "Une grande table et quatre chaises !",
+          "refs": [
+            "voc.de.maison.tisch",
+            "voc.de.maison.stuhl"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "ingrid",
+          "text": "Ja, die Gäste kommen gern zu mir.",
+          "fr": "Oui, les invités aiment venir chez moi.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.de.stadt",
+      "title": "Eine schöne Stadt",
+      "where": {
+        "fr": "Dans une petite ville de Bavière"
+      },
+      "words": [
+        "voc.de.lieux.stadt",
+        "voc.de.lieux.strasse",
+        "voc.de.lieux.platz",
+        "voc.de.lieux.bahnhof",
+        "exp.de.lieux.wo-ist"
+      ],
+      "lines": [
+        {
+          "who": "vroni",
+          "text": "Das ist meine [Stadt]. Sie ist klein, aber sehr schön.",
+          "fr": "Voici ma ville. Elle est petite, mais très belle.",
+          "refs": [
+            "voc.de.lieux.stadt"
+          ]
+        },
+        {
+          "who": "milena",
+          "text": "Die [Straße] ist ruhig.",
+          "fr": "La rue est calme.",
+          "refs": [
+            "voc.de.lieux.strasse"
+          ]
+        },
+        {
+          "who": "vroni",
+          "text": "Und hier ist der [Platz] mit dem Markt.",
+          "fr": "Et voici la place avec le marché.",
+          "refs": [
+            "voc.de.lieux.platz"
+          ]
+        },
+        {
+          "who": "milena",
+          "text": "[Wo ist der Bahnhof?] Ich muss zum [Bahnhof].",
+          "fr": "Où est la gare ? Je dois aller à la gare.",
+          "refs": [
+            "exp.de.lieux.wo-ist",
+            "voc.de.lieux.bahnhof"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "vroni",
+          "text": "Geradeaus und dann links.",
+          "fr": "Tout droit, puis à gauche.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "scene.de.wetter",
+      "title": "Wie ist das Wetter?",
+      "where": {
+        "fr": "Au refuge de Vroni, en Bavière"
+      },
+      "words": [
+        "voc.de.meteo.wetter",
+        "voc.de.meteo.regen",
+        "voc.de.meteo.sonne",
+        "voc.de.meteo.kalt",
+        "exp.de.meteo.wie-ist-wetter"
+      ],
+      "lines": [
+        {
+          "who": "vroni",
+          "text": "[Wie ist das Wetter?]",
+          "fr": "Quel temps fait-il ?",
+          "refs": [
+            "exp.de.meteo.wie-ist-wetter"
+          ]
+        },
+        {
+          "who": "ingrid",
+          "text": "Heute gibt es [Regen]. Das [Wetter] ist nicht gut.",
+          "fr": "Aujourd’hui, il y a de la pluie. Le temps n’est pas bon.",
+          "refs": [
+            "voc.de.meteo.regen",
+            "voc.de.meteo.wetter"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "vroni",
+          "text": "Und morgen?",
+          "fr": "Et demain ?",
+          "refs": []
+        },
+        {
+          "who": "ingrid",
+          "text": "Morgen scheint die [Sonne]. Aber es ist [kalt].",
+          "fr": "Demain, le soleil brille. Mais il fait froid.",
+          "refs": [
+            "voc.de.meteo.sonne",
+            "voc.de.meteo.kalt"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "vroni",
+          "text": "Dann trinken wir heißen Tee.",
+          "fr": "Alors on boira du thé chaud.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "scene.de.bahnhof",
+      "title": "Am Bahnhof",
+      "where": {
+        "fr": "À la gare de Brême"
+      },
+      "words": [
+        "voc.de.transports.zug",
+        "voc.de.transports.fahrkarte",
+        "voc.de.transports.gleis",
+        "exp.de.transports.wann-faehrt",
+        "voc.de.transports.koffer"
+      ],
+      "lines": [
+        {
+          "who": "greta",
+          "text": "Du fährst nach Hameln? Hier ist deine [Fahrkarte].",
+          "fr": "Tu vas à Hamelin ? Voici ton billet.",
+          "refs": [
+            "voc.de.transports.fahrkarte"
+          ]
+        },
+        {
+          "who": "milena",
+          "text": "Danke! [Wann fährt der Zug?]",
+          "fr": "Merci ! Quand part le train ?",
+          "refs": [
+            "exp.de.transports.wann-faehrt"
+          ]
+        },
+        {
+          "who": "greta",
+          "text": "Um zehn Uhr, auf [Gleis] vier. Dort steht der [Zug].",
+          "fr": "À dix heures, voie quatre. Le train est là-bas.",
+          "refs": [
+            "voc.de.transports.gleis",
+            "voc.de.transports.zug"
+          ]
+        },
+        {
+          "who": "milena",
+          "text": "Ich habe nur einen [Koffer].",
+          "fr": "Je n’ai qu’une valise.",
+          "refs": [
+            "voc.de.transports.koffer"
+          ]
+        },
+        {
+          "who": "greta",
+          "text": "Gute Reise!",
+          "fr": "Bon voyage !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.de.arzt",
+      "title": "Beim Arzt",
+      "where": {
+        "fr": "Chez la médecin, à Hamelin"
+      },
+      "words": [
+        "voc.de.corps.aerztin",
+        "voc.de.corps.kopf",
+        "exp.de.corps.tut-weh",
+        "voc.de.corps.krank",
+        "exp.de.corps.was-fehlt"
+      ],
+      "lines": [
+        {
+          "who": "emre",
+          "text": "Guten Tag. Ich bin [krank].",
+          "fr": "Bonjour. Je suis malade.",
+          "refs": [
+            "voc.de.corps.krank"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "ingrid",
+          "text": "Guten Tag. Ich bin die [Ärztin]. [Was fehlt Ihnen?]",
+          "fr": "Bonjour. Je suis la médecin. Qu’avez-vous ?",
+          "refs": [
+            "voc.de.corps.aerztin",
+            "exp.de.corps.was-fehlt"
+          ]
+        },
+        {
+          "who": "emre",
+          "text": "Mein [Kopf] [tut weh.] Und ich habe Fieber.",
+          "fr": "Ma tête me fait mal. Et j’ai de la fièvre.",
+          "refs": [
+            "voc.de.corps.kopf",
+            "exp.de.corps.tut-weh"
+          ]
+        },
+        {
+          "who": "ingrid",
+          "text": "Ich sehe. Bleiben Sie heute im Bett.",
+          "fr": "Je vois. Restez au lit aujourd’hui.",
+          "refs": []
+        },
+        {
+          "who": "emre",
+          "text": "Danke schön.",
+          "fr": "Merci beaucoup.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "scene.de.einkaufen",
+      "title": "Einkaufen",
+      "where": {
+        "fr": "Dans un magasin de vêtements, à Brême"
+      },
+      "words": [
+        "voc.de.vetements.jacke",
+        "voc.de.vetements.hose",
+        "voc.de.vetements.schuh",
+        "exp.de.vetements.wie-viel-kostet",
+        "exp.de.vetements.passt"
+      ],
+      "lines": [
+        {
+          "who": "greta",
+          "text": "Ich brauche eine neue [Jacke].",
+          "fr": "J’ai besoin d’une nouvelle veste.",
+          "refs": [
+            "voc.de.vetements.jacke"
+          ]
+        },
+        {
+          "who": "milena",
+          "text": "Und eine [Hose]? Die hier ist schön.",
+          "fr": "Et un pantalon ? Celui-ci est joli.",
+          "refs": [
+            "voc.de.vetements.hose"
+          ]
+        },
+        {
+          "who": "greta",
+          "text": "[Wie viel kostet die Jacke?]",
+          "fr": "Combien coûte la veste ?",
+          "refs": [
+            "exp.de.vetements.wie-viel-kostet"
+          ]
+        },
+        {
+          "who": "milena",
+          "text": "Hier steht: fünfzig Euro. Probier sie an!",
+          "fr": "C’est écrit : cinquante euros. Essaie-la !",
+          "refs": []
+        },
+        {
+          "who": "greta",
+          "text": "Sie [passt mir gut.] Jetzt brauche ich noch [Schuhe].",
+          "fr": "Elle me va bien. Maintenant, il me faut encore des chaussures.",
+          "refs": [
+            "exp.de.vetements.passt",
+            "voc.de.vetements.schuh"
+          ],
+          "mood": "content"
+        }
+      ]
+    }
+  ]
+}
