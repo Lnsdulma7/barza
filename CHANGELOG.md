@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.10 — 2026-12-27 — Italien : packs B1 Cuisine et Sport
+
+- Deux packs B1 en italien (44 entrées) avec deux leçons (pronoms combinés, stare + gérondif) ; relus par un agent indépendant. L'italien reste caché.
+
 ## 0.285.9 — 2026-12-27 — Italien : packs B1 Culture, Technologie et Imprévus en voyage
 
 - Trois packs B1 en italien (64 entrées) avec deux leçons (plus-que-parfait, « ci » et « ne ») ; relus par un agent indépendant. L'italien reste caché.
