@@ -1,5 +1,5 @@
 // Phrases courtes que Barza dit dans la langue APPRISE (salut, bulle de l'accueil, défi, saisons).
-// Le roumain est la référence ; l'anglais, l'espagnol (d'Espagne, au « tú ») et l'italien (au « tu ») les doublent. Une langue sans phrase retombe sur le roumain.
+// Le roumain est la référence ; l'anglais, l'espagnol (d'Espagne, au « tú ») l'allemand (au « du ») et l'italien (au « tu ») les doublent. Une langue sans phrase retombe sur le roumain.
 // Chaque phrase garde sa traduction dans la langue de l'interface (catalogue `t()`), sauf si l'interface est
 // déjà la langue apprise : montrer la même phrase deux fois n'aiderait pas, voir `pair()`.
 import { getTargetLang, getUiLang, type LangCode } from './langs'
@@ -51,6 +51,18 @@ const ES: Record<PhraseId, string> = {
   feteCatre: 'Para: {nom}', feteAcasa: 'En casa', fetePrietenii: 'Tus amigos te desean:',
 }
 
+const DE: Record<PhraseId, string> = {
+  salutMatin: 'Guten Morgen', salutJour: 'Guten Tag', salutSoir: 'Guten Abend',
+  bulleConjugaison: 'Gut! Verben?', bulleGrammaire: 'Bravo! Grammatik?', bulleQuiz: 'Ein kurzes Quiz?', bulleFini: 'Das war’s für heute!',
+  bulleFlamme: 'Die Flamme schläft.', bulleRetour: 'Schön, dass du wieder da bist!', bulleEncore: 'Komm, noch ein bisschen!', bulleDebut: 'Los geht’s!',
+  defiEssais: 'Komm, wir schaffen alle!',
+  reviseDebut: 'Wir wiederholen!', reviseLecon: 'Und eine Lektion!', reviseVerbes: 'Jetzt die Verben!', reviseFin: 'Sehr gut!',
+  bravoLeo: 'Super, Léo!', bineLeo: 'Gut, Léo!', nimicAzi: 'Heute nichts',
+  saisonPrintemps: 'Der Frühling ist da!', saisonEte: 'Der Sommer steht in voller Blüte!', saisonAutomne: 'Der Herbst ist da.', saisonHiver: 'Der Winter klopft an die Tür.',
+  feteDouble: 'Doppeltes Fest!', feteAttend: 'Du hast eine Karte bekommen!', feteSalutari: 'Grüße aus Moldau!', fetePoste: 'BREMEN',
+  feteCatre: 'An: {nom}', feteAcasa: 'Zu Hause', fetePrietenii: 'Deine Freunde wünschen dir:',
+}
+
 const IT: Record<PhraseId, string> = {
   salutMatin: 'Buongiorno', salutJour: 'Buon pomeriggio', salutSoir: 'Buonasera',
   bulleConjugaison: 'Bene! I verbi?', bulleGrammaire: 'Bravo! La grammatica?', bulleQuiz: 'Un quiz veloce?', bulleFini: 'Per oggi è tutto!',
@@ -63,7 +75,7 @@ const IT: Record<PhraseId, string> = {
   feteCatre: 'Per: {nom}', feteAcasa: 'A casa', fetePrietenii: 'I tuoi amici ti augurano:',
 }
 
-const PHRASES: Partial<Record<LangCode, Record<PhraseId, string>>> = { ro: RO, en: EN, es: ES, it: IT }
+const PHRASES: Partial<Record<LangCode, Record<PhraseId, string>>> = { ro: RO, en: EN, es: ES, de: DE, it: IT }
 
 /** La phrase dans la langue apprise (roumain si cette langue n'a pas encore ses phrases). */
 export function phrase(id: PhraseId, lang: LangCode = getTargetLang()): string {

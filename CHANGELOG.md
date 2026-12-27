@@ -1,8 +1,16 @@
 # Changelog
 
-## 0.276.0 — 2026-12-27 — Italien, socle et pack Salutations (masqué)
+## 0.276.2 — 2026-12-27 — Italien, socle et pack Salutations (masqué)
 
 - L'italien n'est pas encore proposé dans Réglages. Socle : phrases de Barza en italien (au « tu »), thèmes de grammaire, lexique et cognats, premier pack A1 « Salutations » (54 mots et expressions, une leçon sur *essere*, 8 exercices), relu par un agent indépendant.
+
+## 0.276.1 — 2026-12-27 — Allemand : pack Famille A1
+
+- Pack A1 Famille en allemand (35 mots et expressions, leçon « haben », 6 exercices) ; relecture indépendante et aller-retour de traduction faits.
+
+## 0.276.0 — 2026-12-27 — Allemand, socle et pack Salutations (masqué)
+
+- Allemand (langue encore cachée : pas dans Réglages) : phrases de Barza en allemand, thèmes de grammaire, lexiques, pack Salutations A1 (50 mots et expressions, leçon « sein », 6 exercices) ; relecture indépendante faite.
 
 ## 0.275.0 — 2026-12-27 — Chargement plus rapide
 
