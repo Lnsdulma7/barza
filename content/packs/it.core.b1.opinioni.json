@@ -1,0 +1,747 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "it",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "it.core.b1.opinioni",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Opinions et accords"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:opinioni",
+      "gram:subjonctif"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 24 mots et expressions des opinions (italien standard, tu), 1 leçon (le subjonctif présent) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : 3 erreurs corrigées (féminin de possibile, élision, exemple), améliorations notées (verbes en -isc-, è possibile che) ; doute consigné : niveau B1 de idea et problema."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.it.opinioni.opinione",
+      "level": "B1",
+      "tags": [
+        "theme:opinioni"
+      ],
+      "text": "opinione",
+      "fr": "opinion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ho un'opinione diversa.",
+          "fr": "J’ai une opinion différente."
+        }
+      ],
+      "forms": {
+        "article": "un'opinione"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.opinioni.idea",
+      "level": "B1",
+      "tags": [
+        "theme:opinioni"
+      ],
+      "text": "idea",
+      "fr": "idée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Che bella idea!",
+          "fr": "Quelle bonne idée !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.opinioni.parere",
+      "level": "B1",
+      "tags": [
+        "theme:opinioni"
+      ],
+      "text": "parere",
+      "fr": "avis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Secondo il mio parere è giusto.",
+          "fr": "À mon avis, c’est juste."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.opinioni.problema",
+      "level": "B1",
+      "tags": [
+        "theme:opinioni"
+      ],
+      "text": "problema",
+      "fr": "problème",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Questo è un grosso problema.",
+          "fr": "C’est un gros problème."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.opinioni.soluzione",
+      "level": "B1",
+      "tags": [
+        "theme:opinioni"
+      ],
+      "text": "soluzione",
+      "fr": "solution",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Esiste una soluzione facile.",
+          "fr": "Il existe une solution facile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.opinioni.motivo",
+      "level": "B1",
+      "tags": [
+        "theme:opinioni"
+      ],
+      "text": "motivo",
+      "fr": "raison, motif",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Qual è il motivo?",
+          "fr": "Quelle est la raison ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.opinioni.differenza",
+      "level": "B1",
+      "tags": [
+        "theme:opinioni"
+      ],
+      "text": "differenza",
+      "fr": "différence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "C'è una grande differenza.",
+          "fr": "Il y a une grande différence."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.opinioni.vantaggio",
+      "level": "B1",
+      "tags": [
+        "theme:opinioni"
+      ],
+      "text": "vantaggio",
+      "fr": "avantage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il vantaggio è il prezzo.",
+          "fr": "L’avantage, c’est le prix."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.opinioni.svantaggio",
+      "level": "B1",
+      "tags": [
+        "theme:opinioni"
+      ],
+      "text": "svantaggio",
+      "fr": "inconvénient",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Lo svantaggio è la distanza.",
+          "fr": "L’inconvénient, c’est la distance."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.opinioni.pensare",
+      "level": "B1",
+      "tags": [
+        "theme:opinioni"
+      ],
+      "text": "pensare",
+      "fr": "penser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Penso che sia una buona idea.",
+          "fr": "Je pense que c’est une bonne idée."
+        }
+      ],
+      "forms": {
+        "present": "penso"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.opinioni.credere",
+      "level": "B1",
+      "tags": [
+        "theme:opinioni"
+      ],
+      "text": "credere",
+      "fr": "croire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Credo che tu abbia ragione.",
+          "fr": "Je crois que tu as raison."
+        }
+      ],
+      "forms": {
+        "present": "credo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.opinioni.sperare",
+      "level": "B1",
+      "tags": [
+        "theme:opinioni"
+      ],
+      "text": "sperare",
+      "fr": "espérer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Spero che venga anche lui.",
+          "fr": "J’espère qu’il viendra aussi."
+        }
+      ],
+      "forms": {
+        "present": "spero"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.opinioni.sembrare",
+      "level": "B1",
+      "tags": [
+        "theme:opinioni"
+      ],
+      "text": "sembrare",
+      "fr": "sembler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Mi sembra giusto.",
+          "fr": "Cela me semble juste."
+        }
+      ],
+      "forms": {
+        "present": "sembro"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.opinioni.immaginare",
+      "level": "B1",
+      "tags": [
+        "theme:opinioni"
+      ],
+      "text": "immaginare",
+      "fr": "imaginer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Immagino che sia stanco.",
+          "fr": "J’imagine qu’il est fatigué."
+        }
+      ],
+      "forms": {
+        "present": "immagino"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.opinioni.dubitare",
+      "level": "B1",
+      "tags": [
+        "theme:opinioni"
+      ],
+      "text": "dubitare",
+      "fr": "douter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Dubito che arrivi in tempo.",
+          "fr": "Je doute qu’il arrive à temps."
+        }
+      ],
+      "forms": {
+        "present": "dubito"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.opinioni.giusto",
+      "level": "B1",
+      "tags": [
+        "theme:opinioni"
+      ],
+      "text": "giusto",
+      "fr": "juste",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "La tua idea è giusta.",
+          "fr": "Ton idée est juste."
+        }
+      ],
+      "forms": {
+        "f": "giusta"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.opinioni.sbagliato",
+      "level": "B1",
+      "tags": [
+        "theme:opinioni"
+      ],
+      "text": "sbagliato",
+      "fr": "faux, erroné",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Questa risposta è sbagliata.",
+          "fr": "Cette réponse est fausse."
+        }
+      ],
+      "forms": {
+        "f": "sbagliata"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.opinioni.possibile",
+      "level": "B1",
+      "tags": [
+        "theme:opinioni"
+      ],
+      "text": "possibile",
+      "fr": "possible",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "È possibile che piova.",
+          "fr": "Il est possible qu’il pleuve."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.opinioni.secondo-me",
+      "level": "B1",
+      "tags": [
+        "theme:opinioni"
+      ],
+      "text": "Secondo me…",
+      "fr": "À mon avis…",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Secondo me è troppo caro.",
+          "fr": "À mon avis, c’est trop cher."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.opinioni.sono-d-accordo",
+      "level": "B1",
+      "tags": [
+        "theme:opinioni"
+      ],
+      "text": "Sono d'accordo.",
+      "fr": "Je suis d’accord.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Sono d'accordo con te.",
+          "fr": "Je suis d’accord avec toi."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.opinioni.non-sono-d-accordo",
+      "level": "B1",
+      "tags": [
+        "theme:opinioni"
+      ],
+      "text": "Non sono d'accordo.",
+      "fr": "Je ne suis pas d’accord.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Mi dispiace, non sono d'accordo.",
+          "fr": "Désolé, je ne suis pas d’accord."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.opinioni.hai-ragione",
+      "level": "B1",
+      "tags": [
+        "theme:opinioni"
+      ],
+      "text": "Hai ragione.",
+      "fr": "Tu as raison.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Hai ragione, è meglio aspettare.",
+          "fr": "Tu as raison, il vaut mieux attendre."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.opinioni.hai-torto",
+      "level": "B1",
+      "tags": [
+        "theme:opinioni"
+      ],
+      "text": "Hai torto.",
+      "fr": "Tu as tort.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Su questo hai torto.",
+          "fr": "Là-dessus, tu as tort."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.opinioni.dipende",
+      "level": "B1",
+      "tags": [
+        "theme:opinioni"
+      ],
+      "text": "Dipende.",
+      "fr": "Ça dépend.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ti piace? — Dipende dal prezzo.",
+          "fr": "Ça te plaît ? — Ça dépend du prix."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.it.congiuntivo-presente",
+      "level": "B1",
+      "tags": [
+        "gram:subjonctif"
+      ],
+      "fr": "Le subjonctif présent : « penso che sia », « spero che venga »",
+      "title": {
+        "fr": "Le subjonctif présent : « penso che sia », « spero che venga »"
+      },
+      "teaser": "credo che sia · spero che venga · penso che abbia",
+      "body": {
+        "fr": "- Après **penso che, credo che, spero che, dubito che, immagino che, è possibile che**, on emploie le **subjonctif** : **Penso che sia giusto.**\n- Formes régulières (3 personnes du singulier identiques) : **-are** → **-i** (**parli**) ; **-ere / -ire** → **-a** (**prenda, dorma**). Au pluriel : **-iamo, -iate, -ino / -ano**.\n- Irréguliers : **essere → sia**, **avere → abbia**, **andare → vada**, **venire → venga**, **fare → faccia**, **potere → possa**, **volere → voglia**.\n- Les verbes en **-ire** en **-isc-** font **finisca, capisca**. On utilise **che** + subjonctif quand les deux verbes ont des sujets **différents** : **Spero che tu venga.** Quand le sujet est le même, on met l’infinitif : **Spero di venire.** (mais **è possibile che** est impersonnel : toujours **che** + subjonctif).\n- Avec **secondo me**, on reste à l’indicatif : **Secondo me è giusto.**"
+      },
+      "idea": {
+        "fr": "En français aussi : *je pense qu’il vienne* est faux, mais *je doute qu’il vienne* demande le subjonctif. En italien, **penso che** et **credo che** prennent le subjonctif, ce qui est différent du français."
+      },
+      "examples": [
+        {
+          "text": "Penso che sia una buona idea.",
+          "fr": "Je pense que c’est une bonne idée."
+        },
+        {
+          "text": "Credo che tu abbia ragione.",
+          "fr": "Je crois que tu as raison."
+        },
+        {
+          "text": "Spero che venga anche lui.",
+          "fr": "J’espère qu’il viendra aussi."
+        },
+        {
+          "text": "Dubito che arrivi in tempo.",
+          "fr": "Je doute qu’il arrive à temps."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne mets pas l’indicatif après **penso che** : *penso che è giusto* est une erreur fréquente (même chez les Italiens à l’oral). À l’écrit, on dit **penso che sia giusto**."
+      },
+      "exercises": [
+        "ex.it.cong-01",
+        "ex.it.cong-02",
+        "ex.it.cong-03",
+        "ex.it.cong-04",
+        "ex.it.cong-05",
+        "ex.it.cong-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.cong-01",
+      "level": "B1",
+      "tags": [
+        "gram:subjonctif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le subjonctif présent."
+      },
+      "prompt": "Penso che {{sia}} una buona idea. (essere)",
+      "fr": "Je pense que c’est une bonne idée.",
+      "accept": {
+        "1": [
+          "sia"
+        ]
+      },
+      "explain": {
+        "fr": "*Essere* : *sia*."
+      },
+      "see": [
+        "gram.it.congiuntivo-presente"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.cong-02",
+      "level": "B1",
+      "tags": [
+        "gram:subjonctif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le subjonctif présent."
+      },
+      "prompt": "Credo che tu {{abbia}} ragione. (avere)",
+      "fr": "Je crois que tu as raison.",
+      "accept": {
+        "1": [
+          "abbia"
+        ]
+      },
+      "explain": {
+        "fr": "*Avere* : *abbia*."
+      },
+      "see": [
+        "gram.it.congiuntivo-presente"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.cong-03",
+      "level": "B1",
+      "tags": [
+        "gram:subjonctif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le subjonctif présent."
+      },
+      "prompt": "Spero che lui {{venga}} alla festa. (venire)",
+      "fr": "J’espère qu’il viendra à la fête.",
+      "accept": {
+        "1": [
+          "venga"
+        ]
+      },
+      "explain": {
+        "fr": "*Venire* : *venga*."
+      },
+      "see": [
+        "gram.it.congiuntivo-presente"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.cong-04",
+      "level": "B1",
+      "tags": [
+        "gram:subjonctif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le subjonctif présent."
+      },
+      "prompt": "Dubito che lei {{arrivi}} in tempo. (arrivare)",
+      "fr": "Je doute qu’elle arrive à temps.",
+      "accept": {
+        "1": [
+          "arrivi"
+        ]
+      },
+      "explain": {
+        "fr": "*-are* : *arrivi*."
+      },
+      "see": [
+        "gram.it.congiuntivo-presente"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.cong-05",
+      "level": "B1",
+      "tags": [
+        "gram:subjonctif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le subjonctif présent."
+      },
+      "prompt": "Immagino che tu {{prenda}} il treno. (prendere)",
+      "fr": "J’imagine que tu prends le train.",
+      "accept": {
+        "1": [
+          "prenda"
+        ]
+      },
+      "explain": {
+        "fr": "*-ere* : *prenda*."
+      },
+      "see": [
+        "gram.it.congiuntivo-presente"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.cong-06",
+      "level": "B1",
+      "tags": [
+        "gram:subjonctif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le subjonctif présent."
+      },
+      "prompt": "È possibile che {{piova}} domani. (piovere)",
+      "fr": "Il est possible qu’il pleuve demain.",
+      "accept": {
+        "1": [
+          "piova"
+        ]
+      },
+      "explain": {
+        "fr": "*Piovere* : *piova*."
+      },
+      "see": [
+        "gram.it.congiuntivo-presente"
+      ]
+    }
+  ]
+}
