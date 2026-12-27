@@ -1,10 +1,18 @@
 # Changelog
 
-## 0.278.0 — 2026-12-27 — Russe : socle et premiers packs (langue encore cachée)
+## 0.279.0 — 2026-12-27 — Russe : socle et premiers packs (langue encore cachée)
 
 - Le russe n'apparaît pas encore dans l'app (pas dans les langues à apprendre). Socle : dictionnaire orthographique russe pour le contrôle du contenu, typographie, phrases de Barza en russe, thèmes de grammaire.
 - Monnaie du monde russe : rouble (choix de Léo).
 - Trois packs A1 relus par une passe indépendante (non native) : « Lire le cyrillique » (30 mots internationaux, 1 leçon, 6 exercices) et « Salutations » (46 entrées, 2 leçons, 11 exercices). Et « Famille » (34 entrées, 2 leçons, 12 exercices). Barza, Vulpita et Cocor restent des noms propres.
+
+## 0.277.3 — 2026-12-27 — Allemand : monnaie du monde allemand, le Mark
+
+- Le monde allemand a sa monnaie : le Mark (« marks » en français et en anglais), choix de Léo ; l’allemand reste masqué.
+
+## 0.277.2 — 2026-12-27 — Allemand : packs Corps, Météo, Vêtements et Transports A1
+
+- Fin de l’A1 allemand : Corps et santé (25 entrées, leçon « wehtun »), Météo et saisons (23, leçon « es »), Vêtements et couleurs (25, adjectif après sein), Transports (25, « mit » + datif), avec 24 exercices ; relecture indépendante et aller-retour de traduction faits.
 
 ## 0.277.1 — 2026-12-27 — Signalements dans la sauvegarde
 

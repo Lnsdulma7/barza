@@ -42,7 +42,7 @@ const RU_THEMES: Record<string, string[]> = {
 
 /** Thème des leçons d'allemand (`gram.de.<slug>`) ; ajouter chaque nouvelle leçon à son thème. */
 const DE_THEMES: Record<string, string[]> = {
-  debase: ['sein-present', 'haben-present', 'moechten', 'uhrzeit', 'artikel-genus', 'praesens-regulaer', 'es-gibt'],
+  debase: ['sein-present', 'haben-present', 'moechten', 'uhrzeit', 'artikel-genus', 'praesens-regulaer', 'es-gibt', 'wehtun', 'es-wetter', 'farben', 'mit-dativ'],
   detiempos: [],
   demodo: [],
 }

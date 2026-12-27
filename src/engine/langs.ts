@@ -147,13 +147,14 @@ export function allTexts(text: Localized | string | undefined | null): string[] 
 }
 
 /**
- * Monnaie du jeu selon la langue apprise (un monde par langue) : « lei » pour le roumain, « crowns » pour l'anglais, « doblones » pour l'espagnol, « roubles » pour le russe.
+ * Monnaie du jeu selon la langue apprise (un monde par langue) : « lei » pour le roumain, « crowns » pour l'anglais, « doblones » pour l'espagnol, « Mark » pour l'allemand, « roubles » pour le russe.
  * Le mot s'écrit dans la langue de l'interface (en français, « couronnes »). Le jeu du Marché et les leçons de roumain
  * parlent de vrais lei : leurs textes ne changent jamais (voir CURRENCY_FIXED_PREFIXES).
  */
 const CURRENCY: Partial<Record<LangCode, Partial<Record<LangCode, string>>>> = {
   en: { en: 'crowns', fr: 'couronnes', es: 'coronas', de: 'Kronen', it: 'corone', ru: 'короны', ro: 'coroane' },
   es: { en: 'doubloons', fr: 'doblones', es: 'doblones', de: 'Dublonen', it: 'dobloni', ru: 'дублоны', ro: 'dublone' },
+  de: { en: 'marks', fr: 'marks', es: 'marcos', de: 'Mark', it: 'marchi', ru: 'марки', ro: 'mărci' },
   ru: { en: 'roubles', fr: 'roubles', es: 'rublos', de: 'Rubel', it: 'rubli', ru: 'рублей', ro: 'ruble' },
 }
 

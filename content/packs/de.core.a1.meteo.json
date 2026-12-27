@@ -1,0 +1,726 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.a1.meteo",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Météo et saisons"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:meteo",
+      "gram:meteo"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 23 mots et expressions de météo et de saisons, 1 leçon (es + météo) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : 6 erreurs corrigées (comptes, tag, calque « Der Zug ist spät », exercice à réponse non unique, formulation de la leçon, genre de Schmerzen), 7 améliorations appliquées ; aller-retour de traduction à l'aveugle fait."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.meteo.wetter",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "das Wetter",
+      "fr": "temps (météo)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Das Wetter ist heute schön.",
+          "fr": "Il fait beau aujourd’hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.meteo.sonne",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "die Sonne",
+      "fr": "soleil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Sonne scheint.",
+          "fr": "Le soleil brille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.meteo.regen",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "der Regen",
+      "fr": "pluie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Der Regen hört nicht auf.",
+          "fr": "La pluie ne s’arrête pas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.meteo.schnee",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "der Schnee",
+      "fr": "neige",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Im Winter gibt es viel Schnee.",
+          "fr": "En hiver, il y a beaucoup de neige."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.meteo.wind",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "der Wind",
+      "fr": "vent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Winde"
+      },
+      "examples": [
+        {
+          "text": "Der Wind ist stark.",
+          "fr": "Le vent est fort."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.meteo.wolke",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "die Wolke",
+      "fr": "nuage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Wolken"
+      },
+      "examples": [
+        {
+          "text": "Am Himmel sind viele Wolken.",
+          "fr": "Dans le ciel, il y a beaucoup de nuages."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.meteo.himmel",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "der Himmel",
+      "fr": "ciel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Der Himmel ist blau.",
+          "fr": "Le ciel est bleu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.meteo.grad",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "das Grad",
+      "fr": "degré",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Grad"
+      },
+      "examples": [
+        {
+          "text": "Heute sind es zwanzig Grad.",
+          "fr": "Aujourd’hui, il fait vingt degrés."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.meteo.fruehling",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "der Frühling",
+      "fr": "printemps",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Im Frühling blühen die Blumen.",
+          "fr": "Au printemps, les fleurs fleurissent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.meteo.sommer",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "der Sommer",
+      "fr": "été",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Sommer"
+      },
+      "examples": [
+        {
+          "text": "Im Sommer ist es heiß.",
+          "fr": "En été, il fait chaud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.meteo.herbst",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "der Herbst",
+      "fr": "automne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Im Herbst fallen die Blätter.",
+          "fr": "En automne, les feuilles tombent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.meteo.winter",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "der Winter",
+      "fr": "hiver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Winter"
+      },
+      "examples": [
+        {
+          "text": "Der Winter ist lang.",
+          "fr": "L’hiver est long."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.meteo.warm",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "warm",
+      "fr": "chaud (agréable), tiède",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Heute ist es warm.",
+          "fr": "Aujourd’hui, il fait doux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.meteo.heiss",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "heiß",
+      "fr": "très chaud",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Der Sommer ist heiß.",
+          "fr": "L’été est chaud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.meteo.kalt",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "kalt",
+      "fr": "froid",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Im Winter ist es kalt.",
+          "fr": "En hiver, il fait froid."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.meteo.kuehl",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "kühl",
+      "fr": "frais",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Am Abend wird es kühl.",
+          "fr": "Le soir, il fait frais."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.meteo.sonnig",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "sonnig",
+      "fr": "ensoleillé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Morgen wird es sonnig.",
+          "fr": "Demain, il y aura du soleil."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.meteo.windig",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "windig",
+      "fr": "venteux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Heute ist es windig.",
+          "fr": "Aujourd’hui, il y a du vent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.meteo.regnen",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "regnen",
+      "fr": "pleuvoir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "regne",
+        "pres3sg": "regnet"
+      },
+      "examples": [
+        {
+          "text": "Es regnet seit heute Morgen.",
+          "fr": "Il pleut depuis ce matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.meteo.schneien",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "schneien",
+      "fr": "neiger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "schneie",
+        "pres3sg": "schneit"
+      },
+      "examples": [
+        {
+          "text": "Im Januar schneit es oft.",
+          "fr": "En janvier, il neige souvent."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.meteo.wie-ist-wetter",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "Wie ist das Wetter?",
+      "fr": "Quel temps fait-il ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Wie ist das Wetter heute? – Es regnet.",
+          "fr": "Quel temps fait-il aujourd’hui ? – Il pleut."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.meteo.es-ist-kalt",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "Es ist kalt.",
+      "fr": "Il fait froid.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Es ist kalt, nimm eine Jacke mit.",
+          "fr": "Il fait froid, prends une veste."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.meteo.die-sonne-scheint",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "Die Sonne scheint.",
+      "fr": "Il y a du soleil.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Die Sonne scheint, wir gehen raus.",
+          "fr": "Il y a du soleil, nous sortons."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.de.es-wetter",
+      "level": "A1",
+      "tags": [
+        "gram:meteo"
+      ],
+      "fr": "« Es » et le temps : es regnet, es ist kalt",
+      "title": {
+        "fr": "« Es » et le temps : es regnet, es ist kalt"
+      },
+      "teaser": "Es regnet. Es ist kalt.",
+      "body": {
+        "fr": "- Pour les verbes de météo (*regnen*, *schneien*) et pour « il fait + adjectif », le sujet est **es** :\n- **Es regnet** (il pleut) · **Es schneit** (il neige)\n- **Es ist kalt / warm / heiß / windig / sonnig**\n- Pour demander : **Wie ist das Wetter?**\n- Ailleurs, le sujet est un vrai nom : *Die Sonne scheint*, *Der Wind ist stark*."
+      },
+      "idea": {
+        "fr": "En français, *il* pleut, *il* fait froid. En allemand, **es** joue le même rôle : *es regnet*, *es ist kalt*. Le verbe reste à la 3e personne du singulier, car le sujet est *es*."
+      },
+      "examples": [
+        {
+          "text": "Es regnet.",
+          "fr": "Il pleut."
+        },
+        {
+          "text": "Es schneit.",
+          "fr": "Il neige."
+        },
+        {
+          "text": "Es ist kalt.",
+          "fr": "Il fait froid."
+        },
+        {
+          "text": "Es ist sonnig.",
+          "fr": "Il y a du soleil."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *Ist kalt* ni *Regnet* seul : il faut **es**. Et *heiß* (très chaud) n’est pas *warm* (agréable) : *Der Tee ist heiß*, *der Tag ist warm*."
+      },
+      "exercises": [
+        "ex.de.wetter-01",
+        "ex.de.wetter-02",
+        "ex.de.wetter-03",
+        "ex.de.wetter-04",
+        "ex.de.wetter-05",
+        "ex.de.wetter-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.wetter-01",
+      "level": "A1",
+      "tags": [
+        "gram:meteo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot."
+      },
+      "prompt": "{{Es}} regnet heute.",
+      "fr": "Il pleut aujourd’hui.",
+      "accept": {
+        "1": [
+          "Es"
+        ]
+      },
+      "explain": {
+        "fr": "Pour le temps, le sujet est toujours *es*."
+      },
+      "see": [
+        "gram.de.es-wetter"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.wetter-02",
+      "level": "A1",
+      "tags": [
+        "gram:meteo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot."
+      },
+      "prompt": "{{Es}} ist kalt.",
+      "fr": "Il fait froid.",
+      "accept": {
+        "1": [
+          "Es"
+        ]
+      },
+      "explain": {
+        "fr": "Le sujet impersonnel se dit *es*."
+      },
+      "see": [
+        "gram.de.es-wetter"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.wetter-03",
+      "level": "A1",
+      "tags": [
+        "gram:meteo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot."
+      },
+      "prompt": "Im Winter {{schneit}} es.",
+      "fr": "En hiver, il neige.",
+      "accept": {
+        "1": [
+          "schneit"
+        ]
+      },
+      "explain": {
+        "fr": "*Schneien* à la 3e personne : *schneit*."
+      },
+      "see": [
+        "gram.de.es-wetter"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.wetter-04",
+      "level": "A1",
+      "tags": [
+        "gram:meteo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot."
+      },
+      "prompt": "Der Tee ist {{heiß}}.",
+      "fr": "Le thé est brûlant.",
+      "accept": {
+        "1": [
+          "heiß"
+        ]
+      },
+      "explain": {
+        "fr": "Très chaud (brûlant) : *heiß*. *Warm* serait seulement tiède."
+      },
+      "see": [
+        "gram.de.es-wetter"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.wetter-05",
+      "level": "A1",
+      "tags": [
+        "gram:meteo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot."
+      },
+      "prompt": "Wie ist das {{Wetter}}?",
+      "fr": "Quel temps fait-il ?",
+      "accept": {
+        "1": [
+          "Wetter"
+        ]
+      },
+      "explain": {
+        "fr": "On demande *Wie ist das Wetter?*"
+      },
+      "see": [
+        "gram.de.es-wetter"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.wetter-06",
+      "level": "A1",
+      "tags": [
+        "gram:meteo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot."
+      },
+      "prompt": "Die {{Sonne}} scheint.",
+      "fr": "Il y a du soleil.",
+      "accept": {
+        "1": [
+          "Sonne"
+        ]
+      },
+      "explain": {
+        "fr": "*Die Sonne scheint* : le soleil brille."
+      },
+      "see": [
+        "gram.de.es-wetter"
+      ]
+    }
+  ]
+}
