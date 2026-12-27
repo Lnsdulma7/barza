@@ -1,0 +1,693 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.a2.voyage",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Voyage et vacances"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:voyage",
+      "gram:perfekt"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 20 mots et expressions de voyage, 1 leçon (passé composé avec sein) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : Ferien traité comme pluriel, genre (allé·e) et gloss de abreisen corrigés ; aller-retour de traduction à l'aveugle fait ; doute : Brötchen est un régionalisme (Nord et Centre)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.voyage.ferien",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "die Ferien",
+      "fr": "vacances (scolaires ; toujours au pluriel)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "die Ferien"
+      },
+      "examples": [
+        {
+          "text": "In den Ferien fahren wir ans Meer.",
+          "fr": "Pendant les vacances, nous allons à la mer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.voyage.hotel",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "das Hotel",
+      "fr": "hôtel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Hotels"
+      },
+      "examples": [
+        {
+          "text": "Das Hotel liegt direkt am Strand.",
+          "fr": "L’hôtel est directement sur la plage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.voyage.doppelzimmer",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "das Doppelzimmer",
+      "fr": "chambre double",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Doppelzimmer"
+      },
+      "examples": [
+        {
+          "text": "Ich möchte ein Doppelzimmer buchen.",
+          "fr": "Je voudrais réserver une chambre double."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.voyage.reservierung",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "die Reservierung",
+      "fr": "réservation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Reservierungen"
+      },
+      "examples": [
+        {
+          "text": "Ich habe eine Reservierung auf den Namen Weber.",
+          "fr": "J’ai une réservation au nom de Weber."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.voyage.strand",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "der Strand",
+      "fr": "plage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Strände"
+      },
+      "examples": [
+        {
+          "text": "Der Strand ist sehr lang.",
+          "fr": "La plage est très longue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.voyage.reisepass",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "der Reisepass",
+      "fr": "passeport",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Reisepässe"
+      },
+      "examples": [
+        {
+          "text": "Vergiss deinen Reisepass nicht.",
+          "fr": "N’oublie pas ton passeport."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.voyage.stadtplan",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "der Stadtplan",
+      "fr": "plan de la ville",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Stadtpläne"
+      },
+      "examples": [
+        {
+          "text": "Hast du einen Stadtplan?",
+          "fr": "As-tu un plan de la ville ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.voyage.sehenswuerdigkeit",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "die Sehenswürdigkeit",
+      "fr": "curiosité, site à visiter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Sehenswürdigkeiten"
+      },
+      "examples": [
+        {
+          "text": "Der Dom ist eine Sehenswürdigkeit.",
+          "fr": "La cathédrale est un site à visiter."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.voyage.verspaetung",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "die Verspätung",
+      "fr": "retard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Verspätungen"
+      },
+      "examples": [
+        {
+          "text": "Der Zug hat zehn Minuten Verspätung.",
+          "fr": "Le train a dix minutes de retard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.voyage.abreisen",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "abreisen",
+      "fr": "partir (quitter un lieu après un séjour)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "reise ab",
+        "pres3sg": "reist ab",
+        "partizip": "abgereist"
+      },
+      "examples": [
+        {
+          "text": "Wir reisen morgen früh ab.",
+          "fr": "Nous repartons demain matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.voyage.buchen",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "buchen",
+      "fr": "réserver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "buche",
+        "pres3sg": "bucht"
+      },
+      "examples": [
+        {
+          "text": "Wir buchen ein Zimmer.",
+          "fr": "Nous réservons une chambre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.voyage.besichtigen",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "besichtigen",
+      "fr": "visiter (un monument)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "besichtige",
+        "pres3sg": "besichtigt"
+      },
+      "examples": [
+        {
+          "text": "Wir besichtigen das Schloss.",
+          "fr": "Nous visitons le château."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.voyage.packen",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "packen",
+      "fr": "faire ses valises, emballer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "packe",
+        "pres3sg": "packt"
+      },
+      "examples": [
+        {
+          "text": "Ich packe meinen Koffer.",
+          "fr": "Je fais ma valise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.voyage.bleiben",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "bleiben",
+      "fr": "rester",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "bleibe",
+        "pres3sg": "bleibt",
+        "partizip": "geblieben"
+      },
+      "examples": [
+        {
+          "text": "Wir bleiben eine Woche hier.",
+          "fr": "Nous restons ici une semaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.voyage.uebernachten",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "übernachten",
+      "fr": "passer la nuit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "übernachte",
+        "pres3sg": "übernachtet",
+        "pres2sg": "übernachtest"
+      },
+      "examples": [
+        {
+          "text": "Wir übernachten in einem kleinen Hotel.",
+          "fr": "Nous passons la nuit dans un petit hôtel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.voyage.gestern",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "gestern",
+      "fr": "hier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Gestern waren wir am Strand.",
+          "fr": "Hier, nous étions à la plage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.voyage.letzte-woche",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "letzte Woche",
+      "fr": "la semaine dernière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Letzte Woche bin ich nach Wien gefahren.",
+          "fr": "La semaine dernière, je suis allé à Vienne."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.voyage.ich-bin-gefahren",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "Ich bin nach Berlin gefahren.",
+      "fr": "Je suis allé(e) à Berlin (en véhicule).",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Letzten Sommer bin ich nach Berlin gefahren.",
+          "fr": "L’été dernier, je suis allé(e) à Berlin."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.voyage.wie-war-reise",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "Wie war die Reise?",
+      "fr": "Comment était le voyage ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Wie war die Reise? – Sehr schön!",
+          "fr": "Comment était le voyage ? – Très bien !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.voyage.ein-zimmer-bitte",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "Haben Sie ein Zimmer frei?",
+      "fr": "Avez-vous une chambre de libre ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Guten Abend, haben Sie ein Zimmer frei?",
+          "fr": "Bonsoir, avez-vous une chambre de libre ?"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.de.perfekt-sein",
+      "level": "A2",
+      "tags": [
+        "gram:perfekt"
+      ],
+      "fr": "Le passé composé avec « sein »",
+      "title": {
+        "fr": "Le passé composé avec « sein »"
+      },
+      "teaser": "Ich bin nach Berlin gefahren.",
+      "body": {
+        "fr": "- Avec les verbes de **mouvement** (*gehen, fahren, kommen, fliegen*) et de **changement d’état** (*aufstehen, einschlafen*), on utilise **sein** : *Ich bin gefahren.*\n- Aussi avec **bleiben** et **sein** : *Ich bin geblieben.*\n- Le participe passé va à la fin : *Wir sind nach Wien gefahren.*\n\n| | *fahren* |\n|---|---|\n| *ich* | *bin gefahren* |\n| *du* | *bist gefahren* |\n| *er / sie / es* | *ist gefahren* |\n| *wir / sie / Sie* | *sind gefahren* |\n| *ihr* | *seid gefahren* |\n\n| Infinitif | Participe |\n|---|---|\n| *gehen* | *gegangen* |\n| *kommen* | *gekommen* |\n| *fliegen* | *geflogen* |\n| *bleiben* | *geblieben* |"
+      },
+      "idea": {
+        "fr": "En français aussi, certains verbes prennent *être* : *je suis allé, je suis venu*. L’allemand en a **plus** : tous les verbes de déplacement, même *fahren* (*je suis allé en voiture*). Dès qu’on **bouge d’un endroit à un autre**, on prend **sein**."
+      },
+      "examples": [
+        {
+          "text": "Ich bin nach Berlin gefahren.",
+          "fr": "Je suis allé à Berlin."
+        },
+        {
+          "text": "Wir sind gestern angekommen.",
+          "fr": "Nous sommes arrivés hier."
+        },
+        {
+          "text": "Sie ist zu Hause geblieben.",
+          "fr": "Elle est restée à la maison."
+        },
+        {
+          "text": "Er ist früh aufgestanden.",
+          "fr": "Il s’est levé tôt."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *Ich habe nach Berlin gefahren* : un déplacement demande **sein** : **Ich bin gefahren**. Seul *fahren* « conduire une voiture » (*Ich habe das Auto gefahren*) prend *haben*."
+      },
+      "exercises": [
+        "ex.de.sein-01",
+        "ex.de.sein-02",
+        "ex.de.sein-03",
+        "ex.de.sein-04",
+        "ex.de.sein-05",
+        "ex.de.sein-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.sein-01",
+      "level": "A2",
+      "tags": [
+        "gram:perfekt"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot."
+      },
+      "prompt": "Ich {{bin}} nach Berlin gefahren.",
+      "fr": "Je suis allé à Berlin.",
+      "accept": {
+        "1": [
+          "bin"
+        ]
+      },
+      "explain": {
+        "fr": "Verbe de mouvement : *sein* : *ich bin*."
+      },
+      "see": [
+        "gram.de.perfekt-sein"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.sein-02",
+      "level": "A2",
+      "tags": [
+        "gram:perfekt"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot."
+      },
+      "prompt": "Wir {{sind}} gestern angekommen.",
+      "fr": "Nous sommes arrivés hier.",
+      "accept": {
+        "1": [
+          "sind"
+        ]
+      },
+      "explain": {
+        "fr": "Verbe de mouvement : *wir sind*."
+      },
+      "see": [
+        "gram.de.perfekt-sein"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.sein-03",
+      "level": "A2",
+      "tags": [
+        "gram:perfekt"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot."
+      },
+      "prompt": "Sie ist zu Hause {{geblieben}}.",
+      "fr": "Elle est restée à la maison.",
+      "accept": {
+        "1": [
+          "geblieben"
+        ]
+      },
+      "explain": {
+        "fr": "*Bleiben* : *geblieben* (avec *sein*)."
+      },
+      "see": [
+        "gram.de.perfekt-sein"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.sein-04",
+      "level": "A2",
+      "tags": [
+        "gram:perfekt"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot."
+      },
+      "prompt": "Er ist früh {{aufgestanden}}.",
+      "fr": "Il s’est levé tôt.",
+      "accept": {
+        "1": [
+          "aufgestanden"
+        ]
+      },
+      "explain": {
+        "fr": "*Aufstehen* : *aufgestanden* (*ge-* au milieu)."
+      },
+      "see": [
+        "gram.de.perfekt-sein"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.sein-05",
+      "level": "A2",
+      "tags": [
+        "gram:perfekt"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot."
+      },
+      "prompt": "Du {{bist}} nach Wien geflogen.",
+      "fr": "Tu es allé à Vienne en avion.",
+      "accept": {
+        "1": [
+          "bist"
+        ]
+      },
+      "explain": {
+        "fr": "Verbe de mouvement : *du bist*."
+      },
+      "see": [
+        "gram.de.perfekt-sein"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.sein-06",
+      "level": "A2",
+      "tags": [
+        "gram:perfekt"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot."
+      },
+      "prompt": "Ihr {{seid}} spät gekommen.",
+      "fr": "Vous êtes arrivés tard (plusieurs personnes).",
+      "accept": {
+        "1": [
+          "seid"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *ihr* : *seid*."
+      },
+      "see": [
+        "gram.de.perfekt-sein"
+      ]
+    }
+  ]
+}

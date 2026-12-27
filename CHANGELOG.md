@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.280.2 — 2026-12-27 — Allemand : packs Achats, Voyage et Émotions A2
+
+- Packs A2 allemand Achats (24 entrées, leçon du comparatif), Voyage (20, passé composé avec sein) et Émotions (22, weil + verbe final) avec 18 exercices ; relecture indépendante et aller-retour de traduction faits.
+
 ## 0.280.1 — 2026-12-27 — Allemand : packs Travail, Routine et Loisirs A2
 
 - Packs A2 allemand Travail (25 entrées, leçon des modaux), Routine (24, verbes séparables et réfléchis) et Loisirs (27, passé composé avec haben) avec 18 exercices ; relecture indépendante et aller-retour de traduction faits.
