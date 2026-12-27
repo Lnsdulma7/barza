@@ -1,0 +1,614 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.a2.logement",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Logement"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:logement",
+      "gram:negation"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 18 mots et expressions du logement (russe standard), 1 leçon (нет + génitif) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 3 corrections (règles du génitif complétées : neutre et -и après к/г/х/ж/ш/ч/щ, gloss de свободный) ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.logement.sosed",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "сосед",
+      "fr": "voisin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "f": "соседка"
+      },
+      "examples": [
+        {
+          "text": "Мой сосед дома.",
+          "fr": "Mon voisin est à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.logement.sosedka",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "соседка",
+      "fr": "voisine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Моя соседка дома.",
+          "fr": "Ma voisine est à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.logement.arenda",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "аренда",
+      "fr": "location (d'un logement), loyer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Аренда дорогая.",
+          "fr": "Le loyer est cher."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.logement.tsena",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "цена",
+      "fr": "prix",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Цена хорошая.",
+          "fr": "Le prix est bon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.logement.rayon",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "район",
+      "fr": "quartier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это хороший район.",
+          "fr": "C'est un bon quartier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.logement.tsentr",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "центр",
+      "fr": "centre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это центр города.",
+          "fr": "C'est le centre-ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.logement.lift",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "лифт",
+      "fr": "ascenseur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Лифт большой.",
+          "fr": "L'ascenseur est grand."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.logement.podezd",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "подъезд",
+      "fr": "entrée d'immeuble, cage d'escalier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Подъезд рядом.",
+          "fr": "L'entrée de l'immeuble est tout près."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.logement.dvor",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "двор",
+      "fr": "cour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Двор маленький.",
+          "fr": "La cour est petite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.logement.adres",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "адрес",
+      "fr": "adresse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это мой адрес.",
+          "fr": "C'est mon adresse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.logement.mebel",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "мебель",
+      "fr": "meubles",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мебель новая.",
+          "fr": "Les meubles sont neufs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.logement.dokument",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "документ",
+      "fr": "document",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это мой документ.",
+          "fr": "C'est mon document."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.logement.dorogo",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "дорого",
+      "fr": "cher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Это очень дорого.",
+          "fr": "C'est très cher."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.logement.deshevo",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "дёшево",
+      "fr": "pas cher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Это дёшево.",
+          "fr": "Ce n'est pas cher."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.logement.svobodnyy",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "свободный",
+      "fr": "libre (« свободна » : forme courte)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "свободна"
+      },
+      "examples": [
+        {
+          "text": "Комната свободна.",
+          "fr": "La chambre est libre."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.logement.skolko-stoit-arenda",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "Сколько стоит аренда?",
+      "fr": "Combien coûte le loyer ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Извините, сколько стоит аренда?",
+          "fr": "Excusez-moi, combien coûte le loyer ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.logement.est-lift",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "В доме есть лифт?",
+      "fr": "Y a-t-il un ascenseur dans l'immeuble ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Скажите, в доме есть лифт?",
+          "fr": "Dites-moi, y a-t-il un ascenseur dans l'immeuble ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.logement.kakoy-adres",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "Какой у вас адрес?",
+      "fr": "Quelle est votre adresse ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Скажите, какой у вас адрес?",
+          "fr": "Dites-moi, quelle est votre adresse ?"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.net-genitif",
+      "level": "A2",
+      "tags": [
+        "gram:negation"
+      ],
+      "fr": "« Il n'y a pas de » : нет + génitif",
+      "title": {
+        "fr": "« Il n'y a pas de » : нет + génitif"
+      },
+      "teaser": "нет лифта · нет сестры · нет окна",
+      "body": {
+        "fr": "- Pour dire **qu'il n'y a pas** quelque chose ou qu'on n'a pas, le russe dit *нет* + le nom au **génitif** : *У меня нет брата.* (« Chez moi il n'y a pas de frère. »)\n- Formes du génitif singulier : **-а → -ы** (*сестра* → *сестры*), **-я → -и** (*неделя* → *недели*), masculin : **ajoute -а** (*лифт* → *лифта*), neutre : **-о → -а** (*окно* → *окна*).\n- Après *к, г, х, ж, ш, ч, щ*, on écrit **-и** et jamais *-ы* : *остановка* → *остановки*, *книга* → *книги*.\n- *Есть* devient *нет* : *У меня есть брат.* → *У меня нет брата.*\n- Dans une phrase locative : *В доме нет лифта.* (« Dans l'immeuble il n'y a pas d'ascenseur. »)\n\n| | *есть* | *нет* |\n|---|---|---|\n| un frère | *есть брат* | *нет брата* |\n| une sœur | *есть сестра* | *нет сестры* |\n| un ascenseur | *есть лифт* | *нет лифта* |\n| une fenêtre | *есть окно* | *нет окна* |"
+      },
+      "idea": {
+        "fr": "En français, *il y a un ascenseur* devient *il n'y a pas d'ascenseur* : le nom ne change pas, on ajoute *pas de*. En russe, *есть* devient *нет* et le nom change de terminaison : *лифт* devient *лифта*. C'est le génitif, un cas que tu vas beaucoup rencontrer."
+      },
+      "examples": [
+        {
+          "text": "У меня нет брата.",
+          "fr": "Je n'ai pas de frère."
+        },
+        {
+          "text": "В доме нет лифта.",
+          "fr": "Il n'y a pas d'ascenseur dans l'immeuble."
+        },
+        {
+          "text": "У нас нет машины.",
+          "fr": "Nous n'avons pas de voiture."
+        },
+        {
+          "text": "В комнате нет окна.",
+          "fr": "Il n'y a pas de fenêtre dans la pièce."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *нет брат* : après *нет*, le nom est au génitif, *нет брата*."
+      },
+      "exercises": [
+        "ex.ru.net-01",
+        "ex.ru.net-02",
+        "ex.ru.net-03",
+        "ex.ru.net-04",
+        "ex.ru.net-05",
+        "ex.ru.net-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.net-01",
+      "level": "A2",
+      "tags": [
+        "gram:negation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom au génitif."
+      },
+      "prompt": "В доме нет {{лифта}}.",
+      "fr": "Il n'y a pas d'ascenseur dans l'immeuble.",
+      "accept": {
+        "1": [
+          "лифта"
+        ]
+      },
+      "explain": {
+        "fr": "*Лифт* → *лифта* (masculin : on ajoute -а)."
+      },
+      "see": [
+        "gram.ru.net-genitif"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.net-02",
+      "level": "A2",
+      "tags": [
+        "gram:negation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom au génitif."
+      },
+      "prompt": "У меня нет {{сестры}}.",
+      "fr": "Je n'ai pas de sœur.",
+      "accept": {
+        "1": [
+          "сестры"
+        ]
+      },
+      "explain": {
+        "fr": "*Сестра* → *сестры* (-а devient -ы)."
+      },
+      "see": [
+        "gram.ru.net-genitif"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.net-03",
+      "level": "A2",
+      "tags": [
+        "gram:negation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom au génitif."
+      },
+      "prompt": "В квартире нет {{балкона}}.",
+      "fr": "Il n'y a pas de balcon dans l'appartement.",
+      "accept": {
+        "1": [
+          "балкона"
+        ]
+      },
+      "explain": {
+        "fr": "*Балкон* → *балкона*."
+      },
+      "see": [
+        "gram.ru.net-genitif"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.net-04",
+      "level": "A2",
+      "tags": [
+        "gram:negation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom au génitif."
+      },
+      "prompt": "У нас нет {{машины}}.",
+      "fr": "Nous n'avons pas de voiture.",
+      "accept": {
+        "1": [
+          "машины"
+        ]
+      },
+      "explain": {
+        "fr": "*Машина* → *машины*."
+      },
+      "see": [
+        "gram.ru.net-genitif"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.net-05",
+      "level": "A2",
+      "tags": [
+        "gram:negation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom au génitif."
+      },
+      "prompt": "В комнате нет {{окна}}.",
+      "fr": "Il n'y a pas de fenêtre dans la pièce.",
+      "accept": {
+        "1": [
+          "окна"
+        ]
+      },
+      "explain": {
+        "fr": "*Окно* → *окна* (neutre : -о devient -а)."
+      },
+      "see": [
+        "gram.ru.net-genitif"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.net-06",
+      "level": "A2",
+      "tags": [
+        "gram:negation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom au génitif."
+      },
+      "prompt": "Там нет {{остановки}}.",
+      "fr": "Il n'y a pas d'arrêt là-bas.",
+      "accept": {
+        "1": [
+          "остановки"
+        ]
+      },
+      "explain": {
+        "fr": "*Остановка* → *остановки* (-а devient -и après к)."
+      },
+      "see": [
+        "gram.ru.net-genitif"
+      ]
+    }
+  ]
+}

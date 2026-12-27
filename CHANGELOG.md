@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.285.0 — 2026-12-27 — Russe : packs A2 Travail, Études, Logement, Achats
+
+- Russe (toujours masqué) : 4 packs A2 (travail, études et langues, logement, achats et paiement), 71 mots et expressions.
+- 4 leçons : le passé, le futur avec « быть », « нет » + génitif, l'accusatif ; 24 exercices.
+- Relecture indépendante et aller-retour de traduction à l'aveugle faits sur chaque lot.
+
 ## 0.284.0 — 2026-12-27 — Russe : packs A1 Verbes, Lieux, Corps, Météo, Vêtements et Transports (langue encore cachée)
 
 - Deux packs A1 relus par une passe indépendante (non native) et vérifiés par aller-retour de traduction : « Verbes courants » (21 entrées, leçons verbes en -ать et en -ить) et « Lieux et directions » (24 entrées, leçon « aller quelque part »). Exercices : 19.
