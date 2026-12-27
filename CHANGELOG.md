@@ -1,8 +1,12 @@
 # Changelog
 
-## 0.285.13 — 2026-12-27 — Italien : packs B2 Politique, Justice et Profession
+## 0.285.14 — 2026-12-27 — Italien : packs B2 Politique, Justice et Profession
 
 - Trois packs B2 en italien (69 entrées) avec une leçon (subjonctif imparfait) ; relus par un agent indépendant. L'italien reste caché.
+
+## 0.285.13 — 2026-12-27 — Allemand B2 : voyages, nature, sport, finances
+
+- Allemand B2 lot 4 : 4 packs (voyages, nature, sport, finances), 80 entrées (masqué).
 
 ## 0.285.12 — 2026-12-27 — Italien : packs B2 Société, Économie et Science
 

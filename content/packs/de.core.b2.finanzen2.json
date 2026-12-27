@@ -1,0 +1,522 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b2.finanzen2",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Finances et économie (B2)"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:finanzen2"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 21 mot. Relecture indépendante (agent relecteur, non natif) : genres, pluriels, formes verbales (séparables, réfléchis) et traductions vérifiés ; nuances précisées (Herberge, steil, siegen)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen2.wirtschaft",
+      "level": "B2",
+      "tags": [
+        "theme:finanzen2"
+      ],
+      "text": "die Wirtschaft",
+      "fr": "économie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Wirtschaft wächst langsam.",
+          "fr": "L’économie croît lentement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen2.inflation",
+      "level": "B2",
+      "tags": [
+        "theme:finanzen2"
+      ],
+      "text": "die Inflation",
+      "fr": "inflation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Inflation macht das Leben teurer.",
+          "fr": "L’inflation rend la vie plus chère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen2.einnahme",
+      "level": "B2",
+      "tags": [
+        "theme:finanzen2"
+      ],
+      "text": "die Einnahme",
+      "fr": "recette, revenu",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Einnahmen"
+      },
+      "examples": [
+        {
+          "text": "Die Einnahmen sind gestiegen.",
+          "fr": "Les recettes ont augmenté."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen2.ausgabe",
+      "level": "B2",
+      "tags": [
+        "theme:finanzen2"
+      ],
+      "text": "die Ausgabe",
+      "fr": "dépense",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Ausgaben"
+      },
+      "examples": [
+        {
+          "text": "Die monatlichen Ausgaben sind hoch.",
+          "fr": "Les dépenses mensuelles sont élevées."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen2.haushalt",
+      "level": "B2",
+      "tags": [
+        "theme:finanzen2"
+      ],
+      "text": "der Haushalt",
+      "fr": "budget ; ménage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Haushalte"
+      },
+      "examples": [
+        {
+          "text": "Der Haushalt muss ausgeglichen sein.",
+          "fr": "Le budget doit être équilibré."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen2.kredit",
+      "level": "B2",
+      "tags": [
+        "theme:finanzen2"
+      ],
+      "text": "der Kredit",
+      "fr": "crédit, prêt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Kredite"
+      },
+      "examples": [
+        {
+          "text": "Wir nehmen einen Kredit für das Haus auf.",
+          "fr": "Nous prenons un prêt pour la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen2.zins",
+      "level": "B2",
+      "tags": [
+        "theme:finanzen2"
+      ],
+      "text": "der Zins",
+      "fr": "intérêt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Zinsen"
+      },
+      "examples": [
+        {
+          "text": "Die Zinsen sind niedrig.",
+          "fr": "Les taux d’intérêt sont bas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen2.rente",
+      "level": "B2",
+      "tags": [
+        "theme:finanzen2"
+      ],
+      "text": "die Rente",
+      "fr": "retraite (pension)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Renten"
+      },
+      "examples": [
+        {
+          "text": "Er bekommt eine kleine Rente.",
+          "fr": "Il touche une petite retraite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen2.aktie",
+      "level": "B2",
+      "tags": [
+        "theme:finanzen2"
+      ],
+      "text": "die Aktie",
+      "fr": "action (bourse)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Aktien"
+      },
+      "examples": [
+        {
+          "text": "Sie kauft Aktien einer Bank.",
+          "fr": "Elle achète des actions d’une banque."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen2.investition",
+      "level": "B2",
+      "tags": [
+        "theme:finanzen2"
+      ],
+      "text": "die Investition",
+      "fr": "investissement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Investitionen"
+      },
+      "examples": [
+        {
+          "text": "Die Investition lohnt sich.",
+          "fr": "L’investissement en vaut la peine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen2.gewinn",
+      "level": "B2",
+      "tags": [
+        "theme:finanzen2"
+      ],
+      "text": "der Gewinn",
+      "fr": "bénéfice, gain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Gewinne"
+      },
+      "examples": [
+        {
+          "text": "Der Gewinn liegt bei zwei Millionen.",
+          "fr": "Le bénéfice est de deux millions."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen2.verlust",
+      "level": "B2",
+      "tags": [
+        "theme:finanzen2"
+      ],
+      "text": "der Verlust",
+      "fr": "perte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Verluste"
+      },
+      "examples": [
+        {
+          "text": "Die Firma macht Verluste.",
+          "fr": "L’entreprise fait des pertes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen2.arbeitslosigkeit",
+      "level": "B2",
+      "tags": [
+        "theme:finanzen2"
+      ],
+      "text": "die Arbeitslosigkeit",
+      "fr": "chômage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Arbeitslosigkeit ist gesunken.",
+          "fr": "Le chômage a baissé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen2.investieren",
+      "level": "B2",
+      "tags": [
+        "theme:finanzen2"
+      ],
+      "text": "investieren",
+      "fr": "investir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "investiere",
+        "pres3sg": "investiert",
+        "pres2sg": "investierst",
+        "partizip": "investiert"
+      },
+      "examples": [
+        {
+          "text": "Sie investiert in erneuerbare Energien.",
+          "fr": "Elle investit dans les énergies renouvelables."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen2.sich-leisten",
+      "level": "B2",
+      "tags": [
+        "theme:finanzen2"
+      ],
+      "text": "sich leisten",
+      "fr": "se permettre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "leiste mir",
+        "pres3sg": "leistet sich",
+        "pres2sg": "leistest dir",
+        "partizip": "geleistet"
+      },
+      "examples": [
+        {
+          "text": "Ich kann mir kein Auto leisten.",
+          "fr": "Je ne peux pas me payer de voiture."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen2.steigen",
+      "level": "B2",
+      "tags": [
+        "theme:finanzen2"
+      ],
+      "text": "steigen",
+      "fr": "augmenter, monter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "steige",
+        "pres3sg": "steigt",
+        "pres2sg": "steigst",
+        "partizip": "gestiegen"
+      },
+      "examples": [
+        {
+          "text": "Die Mieten steigen weiter.",
+          "fr": "Les loyers continuent d’augmenter."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen2.sinken",
+      "level": "B2",
+      "tags": [
+        "theme:finanzen2"
+      ],
+      "text": "sinken",
+      "fr": "baisser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "sinke",
+        "pres3sg": "sinkt",
+        "pres2sg": "sinkst",
+        "partizip": "gesunken"
+      },
+      "examples": [
+        {
+          "text": "Die Zinsen sinken.",
+          "fr": "Les taux baissent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen2.einsparen",
+      "level": "B2",
+      "tags": [
+        "theme:finanzen2"
+      ],
+      "text": "einsparen",
+      "fr": "économiser, réduire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "spare ein",
+        "pres3sg": "spart ein",
+        "pres2sg": "sparst ein",
+        "partizip": "eingespart"
+      },
+      "examples": [
+        {
+          "text": "Wir wollen Energie einsparen.",
+          "fr": "Nous voulons économiser de l’énergie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen2.wirtschaftlich",
+      "level": "B2",
+      "tags": [
+        "theme:finanzen2"
+      ],
+      "text": "wirtschaftlich",
+      "fr": "économique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die wirtschaftliche Lage ist schwierig.",
+          "fr": "La situation économique est difficile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen2.finanziell",
+      "level": "B2",
+      "tags": [
+        "theme:finanzen2"
+      ],
+      "text": "finanziell",
+      "fr": "financier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Sie braucht finanzielle Hilfe.",
+          "fr": "Elle a besoin d’une aide financière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.finanzen2.kostspielig",
+      "level": "B2",
+      "tags": [
+        "theme:finanzen2"
+      ],
+      "text": "kostspielig",
+      "fr": "coûteux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Reparatur ist kostspielig.",
+          "fr": "La réparation est coûteuse."
+        }
+      ]
+    }
+  ]
+}
