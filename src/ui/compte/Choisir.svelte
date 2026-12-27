@@ -19,9 +19,10 @@
     <p class="aide">{t('compte.choisir.texte')}</p>
     <div role="radiogroup" aria-label={t('compte.choisir.titre')} class="deux">
       {#each LIGNES as l}
-        <button class="card" class:on={choix === l.id} role="radio" aria-checked={choix === l.id} onclick={() => (choix = l.id)}>
-          <b>{t(`compte.choisir.${l.id}`)}</b><i class="coche" aria-hidden="true"><input type="checkbox" class="sq" tabindex="-1" checked={choix === l.id} /></i><span>{t('compte.choisir.detail', { xp: l.xp.toLocaleString(localeOf()), mots: l.mots })}</span>
-        </button>
+        <label class="card" class:on={choix === l.id}>
+          <input type="radio" class="sq" name="progression" value={l.id} bind:group={choix} />
+          <b>{t(`compte.choisir.${l.id}`)}</b><span>{t('compte.choisir.detail', { xp: l.xp.toLocaleString(localeOf()), mots: l.mots })}</span>
+        </label>
       {/each}
     </div>
     <p class="aide">{t('compte.choisir.copie')}</p>
@@ -33,8 +34,8 @@
 
 <style>
   .deux { display: grid; gap: 12px; }
-  .deux button { display: flex; flex-direction: column; gap: 4px; text-align: left; position: relative; color: var(--text); cursor: pointer; border-width: 2px; }
+  .deux label { display: flex; flex-direction: column; gap: 4px; text-align: left; position: relative; color: var(--text); cursor: pointer; border-width: 2px; }
   .deux b { font-size: 18px; } .deux span { font-size: 15px; color: var(--text-2); }
-  .coche { position: absolute; right: 16px; top: 16px; pointer-events: none; }
+  .deux input { position: absolute; right: 16px; top: 16px; }
   .deux .on { border-color: var(--sq-line-on); background: var(--sq-card-on); }
 </style>

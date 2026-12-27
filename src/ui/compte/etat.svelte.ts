@@ -1,7 +1,6 @@
 // État du compte à l'écran, gardé dans le stockage local de l'appareil (jamais dans la sauvegarde exportée).
-import { compteActif, lireEtat, type EtatCompte } from '../../engine/compte'
+import { avecNom, compteActif, lireEtat, type EtatCompte } from '../../engine/compte'
 import { t, type MessageKey } from '../../i18n'
-import { tSplit } from '../../i18n/helpers'
 
 const CLE = 'barza.compte.apercu'
 
@@ -19,13 +18,8 @@ export const compte = {
 /** Prénom donné à la création du compte ; absent sans compte. */
 export const prenomJoueur = (): string | undefined => compteActif(etat)?.prenom || undefined
 
-/** « Bravo, {nom} ! » avec le prénom, ou « Bravo ! » quand on ne le connaît pas. */
-export function avecPrenom(cle: MessageKey, variable = 'nom'): string {
-  const prenom = prenomJoueur()
-  if (prenom) return t(cle, { [variable]: prenom })
-  const [avant, apres] = tSplit(cle, variable)
-  return avant.replace(/[\s,]+$/, '') + apres
-}
+/** Un message qui contient {nom}, avec ou sans prénom : « Bravo, Ana ! » ou « Bravo ! ». */
+export const avecPrenom = (cle: MessageKey): string => avecNom(t(cle), prenomJoueur())
 
 export function changerCompte(suite: (e: EtatCompte) => EtatCompte): void {
   etat = suite(etat)

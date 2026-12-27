@@ -157,7 +157,7 @@ export const jeuVendange = {
 
 export const feteFin = {
   etape: 'Step {n}',
-  bravo: 'Well done {prenom}, that’s in the bag for today.',
+  bravo: 'Well done {nom}, that’s in the bag for today.',
   facultatif: 'Optional ·',
   leiAGagner: '{n} lei to earn',
   pourquoiTitre: '5 questions on your words of the day.',

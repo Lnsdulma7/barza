@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { prenomJoueur } from '../compte/etat.svelte'
+  import { avecNom } from '../../engine/compte'
   import SignalerLien from '../signalement/SignalerLien.svelte'
   import { getTargetLang, SPECIAL_LETTERS } from '../../engine/langs'
   import { phrase } from '../../engine/phrases-langue'
@@ -379,7 +381,7 @@
     <div class="end-head">
       <Cigogne humeur={rate >= 0.7 ? 'fiere' : 'encourage'} taille={104} />
       <div class="end-title">
-        <span lang={langue} class="ocre bold small14">{rate >= 0.7 ? phrase('bravoLeo') : phrase('bineLeo')}</span>
+        <span lang={langue} class="ocre bold small14">{rate >= 0.7 ? avecNom(phrase('bravo'), prenomJoueur()) : avecNom(phrase('bine'), prenomJoueur())}</span>
         <h1>{t('quiz.fin.titre')}</h1>
         <span class="muted small14">{t('quiz.fin.reussites', { n: quiz.firstTry, total: quiz.total })}</span>
       </div>

@@ -15,7 +15,7 @@
 <div class="page">
   <SubHead title={t('compte.page.titre')} back="#/profil" />
   {#if compte.actif}
-    <Apercu />
+    <Apercu><button onclick={() => nav.aller('choisir')}>{t('compte.page.voirChoix')}</button></Apercu>
     <div class="card qui"><Ligne compte={compte.actif} taille={64} /></div>
     <div class="card group">
       <p><span>{t('compte.page.connexion')}</span><span class="val">{t(`compte.methodes.${compte.actif.methode}`)}</span></p>
@@ -24,7 +24,6 @@
     </div>
     <button class="btn secondary block" onclick={() => (ouverte = true)}>{t('compte.deconnecter')}</button>
     <button class="suppr" onclick={() => nav.aller('supprimer')}>{t('compte.page.supprimer')}</button>
-    {#if !COMPTE_OUVERT}<button class="suppr voir" onclick={() => nav.aller('choisir')}>{t('compte.page.voirChoix')}</button>{/if}
   {/if}
 </div>
 {#if ouverte}<Deconnexion onclose={() => (ouverte = false)} />{/if}
@@ -38,5 +37,4 @@
   .group p + p { box-shadow: 0 -1px 0 var(--line); }
   .val { color: var(--text-2); font-weight: 600; text-align: right; }
   .suppr { justify-self: center; min-height: 44px; margin-top: 12px; padding: 0 14px; background: none; border: 0; color: var(--text-2); font-size: 15px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
-  .suppr.voir { margin-top: 0; }
 </style>

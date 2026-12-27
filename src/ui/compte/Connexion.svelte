@@ -42,4 +42,13 @@
   <div class="bas"><div class="ou">{t('compte.connexion.ou')}</div><Marques onchoix={marque} /></div>
 </form>
 
-<style>.fort { font-size: 17px; font-weight: 600; color: var(--text); }</style>
+<style>
+  .fort { font-size: 17px; font-weight: 600; color: var(--text); }
+  /* Petit téléphone : tout tient sans défiler. */
+  @media (max-height: 700px) {
+    .barza { height: 72px; }
+    .barza :global(> *) { zoom: .64; }
+    form { gap: 10px; }
+    form .bas { padding-top: 8px; gap: 8px; }
+  }
+</style>

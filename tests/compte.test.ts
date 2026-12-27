@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest'
-import { chiffres, compteActif, connecter, deconnecter, emailValide, lireEtat, retirer, type EtatCompte } from '../src/engine/compte'
-import { postale } from '../src/engine/fete-jour'
+import { avecNom, chiffres, compteActif, connecter, deconnecter, emailValide, lireEtat, retirer, type EtatCompte } from '../src/engine/compte'
+import { adresser, postale } from '../src/engine/fete-jour'
+import { UI_LANGS } from '../src/engine/langs'
+import { t } from '../src/i18n'
 
 const VIDE: EtatCompte = { connus: [] }
 const ana = { prenom: 'Ana', email: 'ana@exemple.fr', methode: 'email' } as const
@@ -45,5 +47,18 @@ describe('carte postale sans prénom', () => {
     expect(postale('anniversaire', 'Ana').ro).toMatch(/^Dragă Ana, la mulți ani!/)
     expect(postale('anniversaire').ro).toMatch(/^La mulți ani!/)
     expect(postale('anniversaire').fr).toMatch(/^Joyeux anniversaire/)
+  })
+  it.each(UI_LANGS.map((l) => l.code))('ne laisse jamais {nom} à l’écran (interface %s)', (code) => {
+    const cles = ['postaleBarza', 'postaleAnniv', 'postaleBarzaEn', 'postaleAnnivEn', 'postaleBarzaEs', 'postaleAnnivEs'] as const
+    for (const cle of cles) for (const face of ['ro', 'fr'] as const) {
+      const texte = adresser(t(`feteMoteur.${cle}.${face}`, undefined, code))
+      expect(texte).not.toMatch(/\{nom\}/)
+      expect(texte).toMatch(/^[¡¿]?\p{Lu}/u)
+    }
+  })
+  it('félicitations avec et sans prénom', () => {
+    expect(avecNom('Bravo, {nom} !', 'Ana')).toBe('Bravo, Ana !')
+    expect(avecNom('Bravo, {nom} !')).toBe('Bravo !')
+    expect(avecNom('¡Bravo, {nom}!')).toBe('¡Bravo!')
   })
 })

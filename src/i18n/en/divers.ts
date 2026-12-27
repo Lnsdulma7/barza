@@ -54,9 +54,9 @@ export const prochaineFete = {
 }
 
 export const ouverture = {
-  salutMatin: 'Good morning, Léo!',
-  salutJour: 'Good afternoon, Léo!',
-  salutSoir: 'Good evening, Léo!',
+  salutMatin: 'Good morning, {nom}!',
+  salutJour: 'Good afternoon, {nom}!',
+  salutSoir: 'Good evening, {nom}!',
 }
 
 // Session titles and holiday menu texts built in the code.

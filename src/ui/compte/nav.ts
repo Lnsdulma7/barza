@@ -3,7 +3,8 @@ import { createContext } from 'svelte'
 
 export type PageCompte = 'compte' | 'entree' | 'connexion' | 'code' | 'creer' | 'retour' | 'depart' | 'gerer' | 'supprimer' | 'choisir'
 export interface NavCompte {
-  aller: (page: PageCompte) => void
+  /** `remplacer` : sans laisser la page courante dans l'historique. */
+  aller: (page: PageCompte, remplacer?: boolean) => void
   /** Quitte les pages du compte sans rien changer (flèche de la première page). */
   sortir: () => void
   /** La personne vient de se connecter, ou choisit de continuer sans compte. */

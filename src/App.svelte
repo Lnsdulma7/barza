@@ -63,7 +63,7 @@
   let reward = $derived(!inSession && !filmEnCours && $journey?.pending ? $journey.pending : undefined)
 
   const navCompte: NavCompte = {
-    aller: (page) => go('profil', page === 'compte' ? 'compte' : `compte/${page}`),
+    aller: (page, remplacer) => (remplacer ? replace : go)('profil', page === 'compte' ? 'compte' : `compte/${page}`),
     sortir: () => go('profil'),
     // Le retour du téléphone ne doit pas ramener à la page du code.
     fini: () => replace('profil'),

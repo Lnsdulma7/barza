@@ -37,8 +37,8 @@ export const compte = {
     champ: '6-digit code',
     refuse: 'Wrong or expired code.',
     valider: 'Confirm',
-    attendre: 'Resend the code in {n} s',
-    renvoyer: 'Resend the code',
+    attendre: 'Resend code in {n}s',
+    renvoyer: 'Resend code',
     changer: 'Change address',
   },
   creer: {
@@ -70,7 +70,7 @@ export const compte = {
     sauvegarde: 'Online backup',
     bientot: 'Coming soon',
     supprimer: 'Delete my account',
-    voirChoix: 'See: two different sets of progress',
+    voirChoix: 'View: two different progress saves',
   },
   deconnexion: {
     titre: 'Sign out?',

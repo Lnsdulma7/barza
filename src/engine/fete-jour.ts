@@ -162,10 +162,10 @@ export const TROUPE: [string, string][] = DE
   ? [['peggy', 'Merry Christmas, love!'], ['olly', 'Pull a cracker with me!'], ['hamish', 'Happy Christmas, my friend.']]
   : [['bunica', 'Crăciun fericit!'], ['lilia', 'Colindăm?'], ['nanas', 'Sărbători fericite!']]
 
-/** « Cher {nom}, joyeux… » ; sans prénom connu, la carte commence directement par le vœu. */
-function adresser(texte: string, nom?: string): string {
-  if (nom) return texte.replace('{nom}', nom)
-  const voeu = texte.replace(/^[^,]*\{nom\},\s*/, '')
+/** « Bonjour {nom}, joyeux… » ; sans prénom connu, la carte commence directement par le vœu. */
+export function adresser(texte: string, nom?: string): string {
+  if (nom) return texte.replace('{nom}', () => nom)
+  const voeu = texte.replace(/^.*?\{nom\}[,:!]?\s*/, '')
   return voeu.replace(/\p{L}/u, (l) => l.toUpperCase())
 }
 

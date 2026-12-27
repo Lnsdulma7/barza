@@ -10,6 +10,7 @@
   import { demanderCode, verifierCode } from './service'
 
   const nav = lireNav()
+  let champ = $state<HTMLInputElement>()
   let code = $state('')
   let refuse = $state(false)
   let envoi = $state(Date.now())
@@ -19,7 +20,8 @@
 
   onMount(() => {
     // Page rechargée : l'adresse tapée est perdue, on la redemande.
-    if (!saisie.email) return revenir()
+    if (!saisie.email) return nav.aller('connexion', true)
+    champ?.focus()
     const tic = setInterval(() => (maintenant = Date.now()), 1000)
     return () => clearInterval(tic)
   })
@@ -37,6 +39,7 @@
     } else {
       code = ''
       refuse = true
+      champ?.focus()
     }
   }
   async function renvoyer() {
@@ -52,8 +55,8 @@
   <Apercu code />
   <!-- Un seul vrai champ (collage et remplissage automatique), dessiné en six cases. Pas de maxlength : « 482 913 » collé resterait coupé. -->
   <label class="cases" class:refuse>
-    <input inputmode="numeric" autocomplete="one-time-code" aria-label={t('compte.code.champ')} aria-invalid={refuse} aria-describedby="code-erreur" value={code} oninput={taper} />
-    {#each { length: LONGUEUR_CODE } as _, i}<span class:ici={i === code.length} aria-hidden="true">{code[i] ?? ''}</span>{/each}
+    <input bind:this={champ} inputmode="numeric" autocomplete="one-time-code" aria-label={t('compte.code.champ')} aria-invalid={refuse} aria-describedby="code-erreur" value={code} oninput={taper} />
+    {#each { length: LONGUEUR_CODE } as _, i}<span class:ici={i === Math.min(code.length, LONGUEUR_CODE - 1)} aria-hidden="true">{code[i] ?? ''}</span>{/each}
   </label>
   <p class="erreur" id="code-erreur" role="alert">{refuse ? t('compte.code.refuse') : ''}</p>
   <button class="btn block" type="submit" disabled={code.length < LONGUEUR_CODE}>{t('compte.code.valider')}</button>
@@ -66,7 +69,7 @@
   .cases { position: relative; display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; margin-top: 8px; border-radius: 10px; }
   .cases input { position: absolute; inset: 0; width: 100%; opacity: 0; font-size: 16px; }
   .cases span { height: 64px; border-radius: 10px; background: var(--surface); border: 1.5px solid var(--line); display: grid; place-items: center; font-size: 28px; font-weight: 700; }
-  .cases:focus-within .ici { border-color: var(--text); }
+  .cases:focus-within .ici { border: 2.5px solid var(--text); }
   .cases.refuse span { background: var(--faux-bg); }
   .erreur { margin: -8px 0 0; min-height: 22px; font-size: 15px; font-weight: 600; text-align: center; color: var(--faux-tx); }
   .attente { min-height: 44px; display: grid; place-items: center; }

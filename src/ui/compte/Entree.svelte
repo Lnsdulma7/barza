@@ -17,6 +17,6 @@
     <div class="trait"></div>
     <h2>{t('compte.entree.nouveau')}</h2>
     <button class="btn secondary block" onclick={() => nav.aller('creer')}>{t('compte.entree.creer')}</button>
-    {#if !nav.premier}<p class="aide">{t('compte.entree.aide')}</p>{/if}
+    <p class="aide">{t('compte.entree.aide')}</p>
   </div>
 </div>

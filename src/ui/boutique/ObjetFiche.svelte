@@ -1,6 +1,6 @@
 <script lang="ts">
   // M8 · Aperçu d'un objet (maquettes M8-apercu et M8-theme, lot 12, validées) : aperçu, prix, achat, souhait.
-  import { prenomJoueur } from '../compte/etat.svelte'
+  import { avecPrenom, prenomJoueur } from '../compte/etat.svelte'
   import { t } from '../../i18n'
   import { localeOf } from '../../i18n/helpers'
   import { BY_ID, canBuy, OPTIONNELS, daysToEarn, priceOf } from '../../engine/boutique'
@@ -90,7 +90,7 @@
         <span class="muted s12">{t('objetFiche.apercuBarza')}</span>
       {:else if o.slot === 'theme'}
         <div class="mini theme-{o.value}" role="img" aria-label={t('objetFiche.apercuTheme', { nom: o.nom })}>
-          <b class="mt">{t('objetFiche.bonsoir')}</b>
+          <b class="mt">{avecPrenom('objetFiche.bonsoir')}</b>
           <div class="frise" aria-hidden="true"></div>
           <div class="mcard"><span class="muted">{t('objetFiche.objectif')}</span><b>{t('objetFiche.xp')}</b><span class="mbar"><span></span></span></div>
           <div class="mbtn">{t('objetFiche.vocabulaire')}</div>
@@ -113,7 +113,7 @@
         <div class="cadre-p cadre-{o.value}"><Cigogne humeur="contente" taille={110} /></div>
         <span class="muted s12">{t('objetFiche.autourProfil')}</span>
       {:else if o.slot === 'bulle'}
-        <div class="bul bulle-{o.value}"><b lang="ro">{t('objetFiche.bulleRo')}</b><span>{t('objetFiche.bulleFr')}</span></div>
+        <div class="bul bulle-{o.value}"><b lang="ro">{avecPrenom('objetFiche.bulleRo')}</b><span>{avecPrenom('objetFiche.bulleFr')}</span></div>
       {:else if o.slot?.startsWith('tenue_')}
         <img class="px" src={tenueSprite(o.value as TenueId)} alt="" width="112" height="120" />
         <span class="muted s12">{t('objetFiche.toutesScenes')}</span>

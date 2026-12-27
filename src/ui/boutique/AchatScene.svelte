@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { avecPrenom } from '../compte/etat.svelte'
   // Animation d'achat en boutique (v0.48, choix de Léo le 2026-12-18) : « Le tampon Cumpărat! » (~1,6 s) ; pour un objet
   // cher (≥ 600 lei) ou souhaité, la version fête s'y ajoute : guirlande, rayons dorés, bandeau « Felicitări! », Barza qui
   // saute, canons de confettis et « Hora de noce ». Calque fixe au-dessus de la fiche (sous la barre d'onglets), animé en
@@ -239,7 +240,7 @@
     <div class="fanions" style:top="{Math.max(0, skipArea.y - 26)}px">{@html fanions}</div>
     <div class="rayons" style:left="{skipArea.x + skipArea.w / 2 - 150}px" style:top="{skipArea.y + skipArea.h / 2 - 150}px" style="opacity:0">{@html rayons}</div>
     <div class="bandeau-w" style:left="{skipArea.x + skipArea.w / 2 - 110}px" style:top="{skipArea.y + skipArea.h - 58}px">
-      <div class="bandeau" style="opacity:0">{@html bandeau}<span class="sub">{t('achatScene.belAchat')}</span></div>
+      <div class="bandeau" style="opacity:0">{@html bandeau}<span class="sub">{avecPrenom('achatScene.belAchat')}</span></div>
     </div>
     <img class="barza" src={hourra} alt="" width="120" height="120" style:right="24px" style:bottom="calc(var(--tabbar-h) + env(safe-area-inset-bottom) + 6px)" />
   {/if}

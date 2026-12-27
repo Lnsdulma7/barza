@@ -1,4 +1,5 @@
 // Petits assistants de formatage pour l'interface : sens d'une carte, locale des dates.
+import { prenomJoueur } from '../ui/compte/etat.svelte'
 import { getTargetLang, getUiLang, type LangCode } from '../engine/langs'
 import { t, type MessageKey } from './index'
 import { fr } from './fr'
@@ -63,6 +64,6 @@ export function allyShort(id: string): string {
 
 /** Nom complet d'un personnage (répétition à voix haute) ; « leo » devient le nom du joueur. */
 export function allyFull(id: string): string {
-  if (id === 'leo') return t('profil.nom')
+  if (id === 'leo') return prenomJoueur() ?? t('profil.nom')
   return id in fr.alliesNom ? t(`alliesNom.${id}` as MessageKey) : id
 }
