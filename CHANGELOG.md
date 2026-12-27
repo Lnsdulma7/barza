@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.28 — 2026-12-27 — Italien : packs B2 Médecine, Tourisme, Famille, Sport, Maison
+
+- Cinq packs B2 en italien (86 entrées : médecine, tourisme, famille, sport, maison) ; relus par un agent indépendant. L'italien reste caché.
+
 ## 0.285.27 — 2026-12-27 — Italien : packs B2 Connecteurs, Adjectifs, Verbes, Abstraits, Expressions
 
 - Cinq packs B2 en italien (98 entrées) ; relus par un agent indépendant. L'italien reste caché.
