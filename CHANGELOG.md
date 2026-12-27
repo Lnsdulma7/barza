@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.10 — 2026-12-27 — Allemand : scènes et histoires B1
+
+- Allemand B1 : 8 scènes et 3 histoires, relues par un agent indépendant (masqué).
+
 ## 0.285.9 — 2026-12-27 — Italien : packs B1 Culture, Technologie et Imprévus en voyage
 
 - Trois packs B1 en italien (64 entrées) avec deux leçons (plus-que-parfait, « ci » et « ne ») ; relus par un agent indépendant. L'italien reste caché.
