@@ -59,7 +59,6 @@ export async function loadTargetLang(): Promise<void> {
 export async function loadUiLang(): Promise<void> {
   registerAllCatalogs()
   const lang = await readUiLang()
-  await loadCatalog(lang)
   setUiLang(lang)
   // Les contenus traduits à l'import suivent la copie locale : en retard (première ouverture après la mise à jour), on recharge une fois.
   try {
@@ -71,6 +70,13 @@ export async function loadUiLang(): Promise<void> {
     }
   } catch {
     /* pas de stockage de session (tests) : pas de rechargement */
+  }
+  // Catalogue de la langue choisie, après le test de rechargement (inutile de le télécharger deux fois). S'il manque
+  // (hors ligne, version changée), les textes retombent sur l'anglais puis le français : l'appli démarre quand même.
+  try {
+    await loadCatalog(lang)
+  } catch (e) {
+    console.warn('Catalogue de la langue indisponible, repli sur l’anglais', e)
   }
   await loadTargetLang()
   document.documentElement.lang = lang

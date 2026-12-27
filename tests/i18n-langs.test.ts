@@ -2,7 +2,7 @@
 // formes de pluriel de la langue, pas de texte vide, pas de cédille roumaine. Une clé absente est permise
 // (elle retombe sur l'anglais) ; une clé en trop ne l'est pas.
 import { describe, expect, it } from 'vitest'
-import { findMessage, keysOf, t, varsOf, type Message } from '../src/i18n'
+import { findMessage, keysOf, registerCatalog, t, varsOf, type Message } from '../src/i18n'
 import { fr } from '../src/i18n/fr'
 import { loadCatalog, unflatten } from '../src/i18n/catalogs'
 import { setUiLang, type LangCode } from '../src/engine/langs'
@@ -11,6 +11,25 @@ import { catalogs } from '../src/i18n'
 const LANGS: LangCode[] = ['es', 'de', 'it', 'ru', 'ro']
 const texts = (m: Message) => (typeof m === 'string' ? [m] : Object.values(m))
 const frKeys = new Set(keysOf(fr))
+
+describe('unflatten', () => {
+  it('rebâtit l’arbre', () => {
+    expect(unflatten({ 'a.b': 'x', 'a.c': { one: '1', other: 'n' } })).toEqual({ a: { b: 'x', c: { one: '1', other: 'n' } } })
+  })
+})
+
+describe('repli et pluriels', () => {
+  it('une clé absente retombe sur l’anglais, puis le français', async () => {
+    registerCatalog('es', { nav: { accueil: 'Inicio' } })
+    expect(t('nav.accueil', undefined, 'es')).toBe('Inicio')
+    expect(t('nav.reviser', undefined, 'es')).toBe(t('nav.reviser', undefined, 'en'))
+  })
+  it('le russe accorde 1, 2, 5 et 21', async () => {
+    await loadCatalog('ru')
+    const forms = [1, 2, 5, 21].map((n) => t('accueil.tuile.mots', { n }, 'ru'))
+    expect(new Set(forms).size).toBeGreaterThan(2)
+  })
+})
 
 describe.each(LANGS)('catalogue d’interface %s', (lang) => {
   it('a des clés connues, les variables du français et les formes de pluriel de la langue', async () => {
@@ -33,10 +52,6 @@ describe.each(LANGS)('catalogue d’interface %s', (lang) => {
       }
       expect(other(m)).toBeTypeOf('string')
     }
-  })
-
-  it('unflatten rebâtit l’arbre', () => {
-    expect(unflatten({ 'a.b': 'x', 'a.c': { one: '1', other: 'n' } })).toEqual({ a: { b: 'x', c: { one: '1', other: 'n' } } })
   })
 
   it('t() lit la langue', async () => {
