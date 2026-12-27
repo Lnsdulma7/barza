@@ -6,6 +6,10 @@
 - Traduits par Claude puis relus par une passe indépendante par langue : ce ne sont PAS des textes relus par un locuteur natif. Le bouton de signalement d'erreur reste la voie de correction.
 - Le contenu d'apprentissage (cartes, leçons, histoires) n'est pas concerné : il reste dans sa langue propre.
 
+## 0.276.1 — 2026-12-27 — Allemand : pack Famille A1
+
+- Pack A1 Famille en allemand (35 mots et expressions, leçon « haben », 6 exercices) ; relecture indépendante et aller-retour de traduction faits.
+
 ## 0.276.0 — 2026-12-27 — Allemand, socle et pack Salutations (masqué)
 
 - Allemand (langue encore cachée : pas dans Réglages) : phrases de Barza en allemand, thèmes de grammaire, lexiques, pack Salutations A1 (50 mots et expressions, leçon « sein », 6 exercices) ; relecture indépendante faite.
