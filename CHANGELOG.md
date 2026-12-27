@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.287.7 — 2026-12-27 — Italien exposé : langue à apprendre dans Réglages
+
+- L'italien devient une langue à apprendre (demande de Léo : aller jusqu'au bout) : Réglages, défis, réactions de Barza, échelle du test de niveau, audit des langues.
+
 ## 0.287.6 — 2026-12-27 — Italien : icônes de fêtes redessinées
 
 - Icônes des fêtes italiennes : tricolore, œillet, parasol, casque, sapin, chaussette de la Befana (les anciennes reprenaient des drapeaux d'autres pays).

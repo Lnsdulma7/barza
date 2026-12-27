@@ -136,7 +136,13 @@
     etangPluie: 'Wie schön der Regen ist!', plage: 'Wie warm der Sand ist!', etangAutomne: 'So viele Blätter!',
     lavandes: 'Der Lavendel riecht so gut!', chasse: 'Was für ein schöner Sonnenuntergang!', ecole: 'Schau, ein Schmetterling!',
   }
-  const paire = (cle: string): string[] => [getTargetLang() === 'de' && DE_REACTIONS[cle] ? DE_REACTIONS[cle] : t(`feuReactions.${cle}.${getTargetLang() === 'en' ? 'en' : getTargetLang() === 'es' ? 'es' : 'ro'}` as MessageKey), t(`feuReactions.${cle}.fr` as MessageKey)]
+  // Italien : même principe.
+  const IT_REACTIONS: Record<string, string> = {
+    gadili: 'Che solletico!', au: 'Ahi!', fraza: "Un'altra frase?", feu: 'Che bello stare vicino al fuoco!', etangGele: 'Il ghiaccio è spesso!',
+    etangPluie: "Com'è bella la pioggia!", plage: "Com'è calda la sabbia!", etangAutomne: 'Quante foglie!',
+    lavandes: 'Che buon profumo di lavanda!', chasse: 'Che bel tramonto!', ecole: 'Guarda, una farfalla!',
+  }
+  const paire = (cle: string): string[] => [getTargetLang() === 'it' && IT_REACTIONS[cle] ? IT_REACTIONS[cle] : getTargetLang() === 'de' && DE_REACTIONS[cle] ? DE_REACTIONS[cle] : t(`feuReactions.${cle}.${getTargetLang() === 'en' ? 'en' : getTargetLang() === 'es' ? 'es' : 'ro'}` as MessageKey), t(`feuReactions.${cle}.fr` as MessageKey)]
   const PROPRE: Record<SceneId, string> = {
     feu: 'feu',
     'etang-gele': 'etangGele',
