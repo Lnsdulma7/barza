@@ -42,7 +42,7 @@ Briefer l'agent avec : le fichier du pack, la checklist commune, la checklist de
 
 ### Par langue apprise
 
-[Anglais](en.md) · [Espagnol](es.md) · [Italien](it.md) · [Allemand](de.md) · [Russe](ru.md)
+[Anglais](en.md) · [Espagnol](es.md) · [Italien](it.md) · [Allemand](de.md) · [Russe](ru.md) · [Roumain (journal du 2026-12-27)](ro.md)
 
 ## Contrôles complémentaires (v0.134.0)
 
