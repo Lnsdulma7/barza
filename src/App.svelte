@@ -7,75 +7,14 @@
   import { route } from './ui/router.svelte'
   import TabBar from './ui/TabBar.svelte'
   import UpdatePrompt from './ui/UpdatePrompt.svelte'
+  import SignalerFeuille from './ui/signalement/SignalerFeuille.svelte'
   import GelInfo from './ui/xp/GelInfo.svelte'
   import { openGel } from './ui/gel.svelte'
   import Accueil from './ui/screens/Accueil.svelte'
-  import LireParler from './ui/lire/LireParler.svelte'
-  import Histoires from './ui/lire/Histoires.svelte'
-  import Lecteur from './ui/lire/Lecteur.svelte'
-  import Repeter from './ui/lire/Repeter.svelte'
   import { oralOuvert } from './engine/offre'
-  import Conversation from './ui/conversation/Conversation.svelte'
-  import Journal from './ui/journal/Journal.svelte'
-  import JournalTexte from './ui/journal/JournalTexte.svelte'
-  import Profil from './ui/screens/Profil.svelte'
-  import Social from './ui/social/Social.svelte'
-  import Reviser from './ui/screens/Reviser.svelte'
-  import Session from './ui/screens/Session.svelte'
-  import Quiz from './ui/screens/Quiz.svelte'
-  import PointsFaibles from './ui/screens/PointsFaibles.svelte'
-  import MesCartes from './ui/screens/MesCartes.svelte'
-  import FicheCarte from './ui/screens/FicheCarte.svelte'
-  import Stats from './ui/screens/Stats.svelte'
-  import Reglages from './ui/screens/Reglages.svelte'
-  import Confidentialite from './ui/screens/Confidentialite.svelte'
-  import Cecr from './ui/screens/Cecr.svelte'
-  import Erreurs from './ui/screens/Erreurs.svelte'
-  import Portes from './ui/apprendre/Portes.svelte'
-  import PorteGrammaire from './ui/apprendre/PorteGrammaire.svelte'
-  import PorteConjugaison from './ui/apprendre/PorteConjugaison.svelte'
-  import GramTheme from './ui/screens/GramTheme.svelte'
-  import Lecon from './ui/screens/Lecon.svelte'
-  import GramSession from './ui/screens/GramSession.svelte'
-  import Memo from './ui/screens/Memo.svelte'
-  import ConjVerbes from './ui/conj/ConjVerbes.svelte'
-  import ConjVerbe from './ui/conj/ConjVerbe.svelte'
-  import ConjTemps from './ui/conj/ConjTemps.svelte'
-  import ConjSession from './ui/conj/ConjSession.svelte'
-  import BossIntro from './ui/conj/BossIntro.svelte'
-  import BossTemps from './ui/conj/BossTemps.svelte'
-  import Voyage from './ui/voyage/Voyage.svelte'
-  import Etape from './ui/voyage/Etape.svelte'
-  import Carnet from './ui/voyage/Carnet.svelte'
-  import Boutique from './ui/boutique/Boutique.svelte'
-  import ObjetFiche from './ui/boutique/ObjetFiche.svelte'
-  import Vestiaire from './ui/boutique/Vestiaire.svelte'
-  import Allie from './ui/voyage/Allie.svelte'
-  import SessionJour from './ui/jour/SessionJour.svelte'
-  import Marche from './ui/jour/Marche.svelte'
-  import Duel from './ui/duel/Duel.svelte'
-  import ExamSession from './ui/examen/ExamSession.svelte'
-  import ExamWizard from './ui/examen/ExamWizard.svelte'
-  import Recompense from './ui/voyage/Recompense.svelte'
-  import Sac from './ui/coeurs/Sac.svelte'
-  import JeuDuJour from './ui/minijeu/JeuDuJour.svelte'
-  import BossGramIntro from './ui/boss/BossIntro.svelte'
-  import Coffre from './ui/objets/Coffre.svelte'
-  import Succes from './ui/succes/Succes.svelte'
-  import Records from './ui/succes/Records.svelte'
-  import Martisor from './ui/succes/Martisor.svelte'
   import { journeyLive } from './ui/voyage/store'
   import { pliFini } from './ui/splash/fin'
-  import FilmVisite from './ui/villes/FilmVisite.svelte'
-  import FilmRevu from './ui/villes/FilmRevu.svelte'
-  import Fete from './ui/fetes/Fete.svelte'
-  import FeteGram from './ui/fetes/FeteGram.svelte'
-  import SuperBossIntro from './ui/boss/SuperBossIntro.svelte'
-  import Calendrier from './ui/fetes/Calendrier.svelte'
-  import Album from './ui/skins/Album.svelte'
   import SkinFini from './ui/skins/SkinFini.svelte'
-  import Serie from './ui/calendrier/Serie.svelte'
-  import Vitrine from './ui/trophees/Vitrine.svelte'
   import './db/startup'
   import { startLook } from './ui/look'
   import Onboarding from './ui/onboarding/Onboarding.svelte'
@@ -84,7 +23,6 @@
   import SuggestionPages from './ui/suggestions/SuggestionPages.svelte'
   import Ouverture from './ui/splash/Ouverture.svelte'
   import FeteJour from './ui/fetes/FeteJour.svelte'
-  import Parcours from './ui/plus/Parcours.svelte'
   import { PLUS_PARCOURS_ACCESSIBLE } from './engine/offre'
   import Arrivee from './ui/arrivee/Arrivee.svelte'
   import { checkOnboarding, onboarding } from './ui/onboarding/state.svelte'
@@ -183,150 +121,150 @@
   {#if route.tab === 'accueil'}
     {#if route.sub === 'voyage'}
       <!-- Après le film : c'est là que la page montre la nouvelle ville prendre sa couleur. -->
-      {#if $journey && !filmEnCours}<Voyage />{/if}
+      {#if $journey && !filmEnCours}{#await import('./ui/voyage/Voyage.svelte') then m}<m.default  />{/await}{/if}
     {:else if route.sub === 'jeu' || route.sub.startsWith('jeu/')}
-      {#key route.sub}<JeuDuJour force={route.sub.slice(4)} />{/key}
+      {#key route.sub}{#await import('./ui/minijeu/JeuDuJour.svelte') then m}<m.default force={route.sub.slice(4)} />{/await}{/key}
     {:else if route.sub === 'jour' || route.sub.startsWith('jour/')}
-      {#key route.sub}<SessionJour />{/key}
+      {#key route.sub}{#await import('./ui/jour/SessionJour.svelte') then m}<m.default  />{/await}{/key}
     {:else if route.sub === 'examen/session'}
-      <ExamSession />
+      {#await import('./ui/examen/ExamSession.svelte') then m}<m.default  />{/await}
     {:else if route.sub === 'examen' || route.sub.startsWith('examen/')}
-      <ExamWizard step={route.sub.slice(7)} />
+      {#await import('./ui/examen/ExamWizard.svelte') then m}<m.default step={route.sub.slice(7)} />{/await}
     {:else if route.sub === 'duel'}
-      <Duel />
+      {#await import('./ui/duel/Duel.svelte') then m}<m.default  />{/await}
     {:else if route.sub === 'plus' || route.sub.startsWith('plus/')}
-      <Parcours etape={route.sub.slice(5)} />
+      {#await import('./ui/plus/Parcours.svelte') then m}<m.default etape={route.sub.slice(5)} />{/await}
     {:else if route.sub.startsWith('marche/')}
-      {#key route.sub}<Marche marcheId={route.sub.slice(7)} />{/key}
+      {#key route.sub}{#await import('./ui/jour/Marche.svelte') then m}<m.default marcheId={route.sub.slice(7)} />{/await}{/key}
     {:else if route.sub.startsWith('film/')}
-      {#key route.sub}<FilmRevu chemin={route.sub.slice(5)} />{/key}
+      {#key route.sub}{#await import('./ui/villes/FilmRevu.svelte') then m}<m.default chemin={route.sub.slice(5)} />{/await}{/key}
     {:else if route.sub === 'calendrier'}
-      <Serie back="#/accueil" />
+      {#await import('./ui/calendrier/Serie.svelte') then m}<m.default back="#/accueil" />{/await}
     {:else if route.sub === 'trophees'}
-      <Vitrine />
+      {#await import('./ui/trophees/Vitrine.svelte') then m}<m.default  />{/await}
     {:else if route.sub.startsWith('fete/')}
-      {#key route.sub}<Fete occKey={decodeURIComponent(route.sub.slice(5))} />{/key}
+      {#key route.sub}{#await import('./ui/fetes/Fete.svelte') then m}<m.default occKey={decodeURIComponent(route.sub.slice(5))} />{/await}{/key}
     {:else if route.sub.startsWith('fetegram/')}
-      {#key route.sub}<FeteGram feteId={route.sub.slice(9)} />{/key}
+      {#key route.sub}{#await import('./ui/fetes/FeteGram.svelte') then m}<m.default feteId={route.sub.slice(9)} />{/await}{/key}
     {:else if route.sub.startsWith('superboss/')}
-      {#key route.sub}<SuperBossIntro bossId={route.sub.slice(10)} />{/key}
+      {#key route.sub}{#await import('./ui/boss/SuperBossIntro.svelte') then m}<m.default bossId={route.sub.slice(10)} />{/await}{/key}
     {:else if route.sub.startsWith('etape/')}
-      {#key route.sub}<Etape stageId={route.sub.slice(6)} />{/key}
+      {#key route.sub}{#await import('./ui/voyage/Etape.svelte') then m}<m.default stageId={route.sub.slice(6)} />{/await}{/key}
     {:else}
       <Accueil />
     {/if}
   {:else if route.tab === 'reviser'}
     {#if route.sub === 'session'}
-      <Session />
+      {#await import('./ui/screens/Session.svelte') then m}<m.default  />{/await}
     {:else if route.sub === 'revoir'}
-      {#key route.sub}<Session source="dues" />{/key}
+      {#key route.sub}{#await import('./ui/screens/Session.svelte') then m}<m.default source="dues" />{/await}{/key}
     {:else if route.sub === 'nouveaux'}
-      {#key route.sub}<Session source="nouvelles" />{/key}
+      {#key route.sub}{#await import('./ui/screens/Session.svelte') then m}<m.default source="nouvelles" />{/await}{/key}
     {:else if route.sub === 'douce'}
-      {#key route.sub}<Session douce />{/key}
+      {#key route.sub}{#await import('./ui/screens/Session.svelte') then m}<m.default douce />{/await}{/key}
     {:else if route.sub === 'quiz'}
-      <Quiz />
+      {#await import('./ui/screens/Quiz.svelte') then m}<m.default  />{/await}
     {:else if route.sub === 'points-faibles'}
-      <PointsFaibles />
+      {#await import('./ui/screens/PointsFaibles.svelte') then m}<m.default  />{/await}
     {:else if route.sub === 'calendrier'}
-      <Serie back="#/reviser" />
+      {#await import('./ui/calendrier/Serie.svelte') then m}<m.default back="#/reviser" />{/await}
     {:else if route.sub === 'cartes'}
-      <MesCartes />
+      {#await import('./ui/screens/MesCartes.svelte') then m}<m.default  />{/await}
     {:else if route.sub.startsWith('carte/')}
-      <FicheCarte itemId={decodeURIComponent(route.sub.slice(6))} />
+      {#await import('./ui/screens/FicheCarte.svelte') then m}<m.default itemId={decodeURIComponent(route.sub.slice(6))} />{/await}
     {:else}
-      <Reviser />
+      {#await import('./ui/screens/Reviser.svelte') then m}<m.default  />{/await}
     {/if}
   {:else if route.tab === 'apprendre'}
     {#if route.sub.startsWith('grammaire/theme/')}
-      <GramTheme themeId={decodeURIComponent(route.sub.slice(16))} />
+      {#await import('./ui/screens/GramTheme.svelte') then m}<m.default themeId={decodeURIComponent(route.sub.slice(16))} />{/await}
     {:else if route.sub.startsWith('grammaire/lecon/')}
-      <Lecon lessonId={decodeURIComponent(route.sub.slice(16))} />
+      {#await import('./ui/screens/Lecon.svelte') then m}<m.default lessonId={decodeURIComponent(route.sub.slice(16))} />{/await}
     {:else if route.sub.startsWith('grammaire/exercices/')}
-      {#key route.sub}<GramSession lessonId={decodeURIComponent(route.sub.slice(20))} />{/key}
+      {#key route.sub}{#await import('./ui/screens/GramSession.svelte') then m}<m.default lessonId={decodeURIComponent(route.sub.slice(20))} />{/await}{/key}
     {:else if route.sub.startsWith('grammaire/rappel/')}
-      {#key route.sub}<GramSession mode="rappel" lessonId={decodeURIComponent(route.sub.slice(17))} />{/key}
+      {#key route.sub}{#await import('./ui/screens/GramSession.svelte') then m}<m.default mode="rappel" lessonId={decodeURIComponent(route.sub.slice(17))} />{/await}{/key}
     {:else if /^grammaire\/boss\/[^/]+\/combat$/.test(route.sub)}
-      {#key route.sub}<GramSession mode="boss" bossId={route.sub.split('/')[2]} />{/key}
+      {#key route.sub}{#await import('./ui/screens/GramSession.svelte') then m}<m.default mode="boss" bossId={route.sub.split('/')[2]} />{/await}{/key}
     {:else if route.sub.startsWith('grammaire/boss/')}
-      {#key route.sub}<BossGramIntro bossId={route.sub.slice(15)} />{/key}
+      {#key route.sub}{#await import('./ui/boss/BossIntro.svelte') then m}<m.default bossId={route.sub.slice(15)} />{/await}{/key}
     {:else if route.sub === 'grammaire/memo'}
-      <Memo />
+      {#await import('./ui/screens/Memo.svelte') then m}<m.default  />{/await}
     {:else if route.sub === 'conjugaisons/verbes'}
-      <ConjVerbes />
+      {#await import('./ui/conj/ConjVerbes.svelte') then m}<m.default  />{/await}
     {:else if route.sub.startsWith('conjugaisons/verbe/')}
-      <ConjVerbe verbId={decodeURIComponent(route.sub.slice(19))} />
+      {#await import('./ui/conj/ConjVerbe.svelte') then m}<m.default verbId={decodeURIComponent(route.sub.slice(19))} />{/await}
     {:else if route.sub.startsWith('conjugaisons/temps')}
-      <ConjTemps tense={route.sub.slice(19)} />
+      {#await import('./ui/conj/ConjTemps.svelte') then m}<m.default tense={route.sub.slice(19)} />{/await}
     {:else if route.sub === 'conjugaisons/session'}
-      <ConjSession />
+      {#await import('./ui/conj/ConjSession.svelte') then m}<m.default  />{/await}
     {:else if route.sub.startsWith('conjugaisons/boss-temps/')}
-      {#key route.sub}<BossTemps bossId={route.sub.slice(24)} />{/key}
+      {#key route.sub}{#await import('./ui/conj/BossTemps.svelte') then m}<m.default bossId={route.sub.slice(24)} />{/await}{/key}
     {:else if route.sub.startsWith('conjugaisons/boss')}
-      <BossIntro />
+      {#await import('./ui/conj/BossIntro.svelte') then m}<m.default  />{/await}
     {:else if route.sub === 'grammaire'}
-      <PorteGrammaire />
+      {#await import('./ui/apprendre/PorteGrammaire.svelte') then m}<m.default  />{/await}
     {:else if route.sub === 'conjugaisons'}
-      <PorteConjugaison />
+      {#await import('./ui/apprendre/PorteConjugaison.svelte') then m}<m.default  />{/await}
     {:else}
-      <Portes />
+      {#await import('./ui/apprendre/Portes.svelte') then m}<m.default  />{/await}
     {/if}
   {:else if route.tab === 'lire'}
     {#if route.sub === 'histoires'}
-      <Histoires />
+      {#await import('./ui/lire/Histoires.svelte') then m}<m.default  />{/await}
     {:else if route.sub.startsWith('histoire/')}
-      {#key route.sub}<Lecteur id={decodeURIComponent(route.sub.slice(9))} />{/key}
+      {#key route.sub}{#await import('./ui/lire/Lecteur.svelte') then m}<m.default id={decodeURIComponent(route.sub.slice(9))} />{/await}{/key}
     {:else if route.sub === 'journal'}
-      <Journal />
+      {#await import('./ui/journal/Journal.svelte') then m}<m.default  />{/await}
     {:else if route.sub.startsWith('journal/')}
-      {#key route.sub}<JournalTexte id={decodeURIComponent(route.sub.slice(8))} />{/key}
+      {#key route.sub}{#await import('./ui/journal/JournalTexte.svelte') then m}<m.default id={decodeURIComponent(route.sub.slice(8))} />{/await}{/key}
     {:else if route.sub.startsWith('conversation/')}
-      {#key route.sub}<Conversation id={decodeURIComponent(route.sub.slice(13))} />{/key}
+      {#key route.sub}{#await import('./ui/conversation/Conversation.svelte') then m}<m.default id={decodeURIComponent(route.sub.slice(13))} />{/await}{/key}
     {:else if oralOuvert() && route.sub.startsWith('repeter/')}
-      {#key route.sub}<Repeter id={decodeURIComponent(route.sub.slice(8))} />{/key}
+      {#key route.sub}{#await import('./ui/lire/Repeter.svelte') then m}<m.default id={decodeURIComponent(route.sub.slice(8))} />{/await}{/key}
     {:else}
-      <LireParler />
+      {#await import('./ui/lire/LireParler.svelte') then m}<m.default  />{/await}
     {/if}
   {:else if route.tab === 'social'}
-    {#key route.sub}<Social sub={route.sub} />{/key}
+    {#key route.sub}{#await import('./ui/social/Social.svelte') then m}<m.default sub={route.sub} />{/await}{/key}
   {:else if route.sub === 'stats'}
-    <Stats />
+    {#await import('./ui/screens/Stats.svelte') then m}<m.default  />{/await}
   {:else if route.sub === 'calendrier'}
-    <Serie back="#/profil" />
+    {#await import('./ui/calendrier/Serie.svelte') then m}<m.default back="#/profil" />{/await}
   {:else if route.sub === 'cecr'}
-    <Cecr />
+    {#await import('./ui/screens/Cecr.svelte') then m}<m.default  />{/await}
   {:else if route.sub === 'erreurs'}
-    <Erreurs />
+    {#await import('./ui/screens/Erreurs.svelte') then m}<m.default  />{/await}
   {:else if route.sub === 'coeurs'}
-    <Sac />
+    {#await import('./ui/coeurs/Sac.svelte') then m}<m.default  />{/await}
   {:else if route.sub === 'succes'}
-    <Succes />
+    {#await import('./ui/succes/Succes.svelte') then m}<m.default  />{/await}
   {:else if route.sub === 'records'}
-    <Records />
+    {#await import('./ui/succes/Records.svelte') then m}<m.default  />{/await}
   {:else if route.sub.startsWith('coffre/')}
-    {#key route.sub}<Coffre chestKey={decodeURIComponent(route.sub.slice(7))} />{/key}
+    {#key route.sub}{#await import('./ui/objets/Coffre.svelte') then m}<m.default chestKey={decodeURIComponent(route.sub.slice(7))} />{/await}{/key}
   {:else if route.sub === 'fetes'}
-    <Calendrier />
+    {#await import('./ui/fetes/Calendrier.svelte') then m}<m.default  />{/await}
   {:else if route.sub === 'album'}
-    <Album />
+    {#await import('./ui/skins/Album.svelte') then m}<m.default  />{/await}
   {:else if route.sub.startsWith('fete/')}
-    {#key route.sub}<Fete occKey={decodeURIComponent(route.sub.slice(5))} from="calendrier" />{/key}
+    {#key route.sub}{#await import('./ui/fetes/Fete.svelte') then m}<m.default occKey={decodeURIComponent(route.sub.slice(5))} from="calendrier" />{/await}{/key}
   {:else if route.sub === 'carnet'}
-    <Carnet />
+    {#await import('./ui/voyage/Carnet.svelte') then m}<m.default  />{/await}
   {:else if route.sub === 'boutique'}
-    <Boutique />
+    {#await import('./ui/boutique/Boutique.svelte') then m}<m.default  />{/await}
   {:else if route.sub.startsWith('boutique/')}
-    {#key route.sub}<ObjetFiche id={decodeURIComponent(route.sub.slice(9))} />{/key}
+    {#key route.sub}{#await import('./ui/boutique/ObjetFiche.svelte') then m}<m.default id={decodeURIComponent(route.sub.slice(9))} />{/await}{/key}
   {:else if route.sub === 'vestiaire'}
-    <Vestiaire />
+    {#await import('./ui/boutique/Vestiaire.svelte') then m}<m.default  />{/await}
   {:else if route.sub === 'reglages'}
-    <Reglages />
+    {#await import('./ui/screens/Reglages.svelte') then m}<m.default  />{/await}
   {:else if route.sub === 'confidentialite'}
-    <Confidentialite />
+    {#await import('./ui/screens/Confidentialite.svelte') then m}<m.default  />{/await}
   {:else if route.sub.startsWith('carnet/')}
-    <Allie allyId={route.sub.slice(7)} />
+    {#await import('./ui/voyage/Allie.svelte') then m}<m.default allyId={route.sub.slice(7)} />{/await}
   {:else}
-    <Profil />
+    {#await import('./ui/screens/Profil.svelte') then m}<m.default  />{/await}
   {/if}
 </main>
 
@@ -335,14 +273,15 @@
 
 {#if filmEnCours && $journey}
   <!-- Appli ouverte directement sur « Ta route » : le film ne commence pas derrière l'écran d'ouverture. -->
-  {#await pliFini then}<FilmVisite ctx={$journey} onfini={() => (filmMontre = true)} />{/await}
+  {#await pliFini then}{#await import('./ui/villes/FilmVisite.svelte') then m}<m.default ctx={$journey} onfini={() => (filmMontre = true)} />{/await}{/await}
 {:else if reward && $journey}
-  {#key reward.kind + reward.index}<Recompense {reward} ctx={$journey} />{/key}
+  {#key reward.kind + reward.index}{#await import('./ui/voyage/Recompense.svelte') then m}<m.default {reward} ctx={$journey} />{/await}{/key}
 {:else if !inSession && route.tab === 'accueil'}
-  <Martisor />
+  {#await import('./ui/succes/Martisor.svelte') then m}<m.default  />{/await}
 {/if}
 
 <UpdatePrompt />
+<SignalerFeuille />
 <GelInfo />
 
 <style>

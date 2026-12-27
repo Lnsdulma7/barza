@@ -1,8 +1,26 @@
 # Changelog
 
-## 0.272.0 — 2026-12-27 — Allemand, socle et pack Salutations (masqué)
+## 0.276.0 — 2026-12-27 — Allemand, socle et pack Salutations (masqué)
 
 - Allemand (langue encore cachée : pas dans Réglages) : phrases de Barza en allemand, thèmes de grammaire, lexiques, pack Salutations A1 (50 mots et expressions, leçon « sein », 6 exercices) ; relecture indépendante faite.
+
+## 0.275.0 — 2026-12-27 — Chargement plus rapide
+
+- Le fichier principal de l'app passe de 5,8 Mo à 2,6 Mo : les packs de contenu (≈ 3 Mo) et les écrans se chargent à la demande, depuis le cache hors-ligne. Aucun changement de design ni de données.
+- Lighthouse (mobile, test sans cache) : premier affichage 5,1 s → 2,9 s, plus grand affichage 20,7 s → 12,5 s.
+
+## 0.274.0 — 2026-12-27 — Signaler une erreur
+
+- Sous « Continuer » dans les exercices (quiz, session du jour, marches, grammaire), un lien « Signaler une erreur » ouvre une feuille : motif, mot facultatif, puis envoi par e-mail ou copie du texte.
+- Le signalement est gardé sur le téléphone ; Réglages > Signalements permet de le renvoyer ou de le supprimer (non inclus dans la sauvegarde).
+
+## 0.273.0 — 2026-12-27 — Icônes des fêtes espagnoles
+
+- Fêtes espagnoles : dix fêtes ont leur propre icône (raisins de Nochevieja, roscón des Rois, ninot des Fallas, tambour de Pâques, feu de San Juan, foulard de San Fermín, drapeau espagnol, chrysanthème de la Toussaint, livre de la Constitution, crèche de Navidad). Avant, elles reprenaient des icônes d’autres pays, dont le drapeau américain et les couleurs roumaines.
+
+## 0.272.0 — 2026-12-27 — Icônes de culture du voyage espagnol
+
+- Voyage espagnol : chaque étape a sa propre icône de culture (horloge de la Puerta del Sol, pont d’Alcántara, arcs de l’Alhambra, porche de Ripoll, Pilar et pont de Pierre, hêtraie d’Anboto, cabane pasiega, phare de Finisterre), validées par Léo. Elles remplacent les icônes du monde anglais.
 
 ## 0.271.0 — 2026-12-26 — Examen, profil et ligue : corrections
 

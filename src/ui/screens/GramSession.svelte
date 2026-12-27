@@ -1,4 +1,5 @@
 <script lang="ts">
+  import SignalerLien from '../signalement/SignalerLien.svelte'
   import { getTargetLang, getUiLang, SPECIAL_LETTERS } from '../../engine/langs'
   import { phrase } from '../../engine/phrases-langue'
   // Langue apprise : attribut `lang` du texte appris (lecteurs d'écran, correcteur du clavier).
@@ -521,6 +522,7 @@
         </button>
         <div class="split" aria-hidden="true"></div>
         <button class="btn block big" onclick={next}>{t('quiz.correction.continuer')}</button>
+        <SignalerLien ctx={{ ecran: 'grammaire', itemId: q.exerciseId, prompt: q.prompt, attendu: q.answer, donnee: given || undefined }} />
         {#if verdict === 'faux' && !isGramRetry(q) && !boss && !prot && exam?.retry !== false}
           <span class="muted small12 center">{t('gramSession.reviendra')}</span>
         {/if}

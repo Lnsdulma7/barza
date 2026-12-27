@@ -33,6 +33,15 @@ describe('voyage espagnol (monde espagnol)', () => {
     for (const c of queteEs.cities) for (const b of [c.superBoss.id, c.apprendreBoss.id]) for (const m of ['defi', 'moqueur', 'touche', 'vaincu']) expect(existsSync(`src/assets/boss/${b}-${m}.svg`)).toBe(true)
   })
 
+  it('chaque étape a sa propre icône de culture espagnole, dessinée', () => {
+    const icons = v.stages.map((s) => s.culture.icon)
+    expect(new Set(icons).size).toBe(8)
+    for (const id of icons) {
+      expect(id).toMatch(/^es-/)
+      expect(existsSync(`src/assets/icones/${id}.svg`)).toBe(true)
+    }
+  })
+
   it('le monde espagnol est choisi par la langue es, sans toucher aux autres', () => {
     expect(voyageOf('es')).toBe(VOYAGE_ES)
     expect(queteOfLang('es')).toBe(QUETE_ES)
