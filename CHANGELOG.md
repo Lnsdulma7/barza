@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.287.7 — 2026-12-27 — Allemand C1 : lot 5
+
+- Allemand C1 lot 5 : 4 packs (connecteurs, direction d’équipe, éthique, expressions), 81 entrées, relus par un agent indépendant.
+
 ## 0.287.6 — 2026-12-27 — Italien : icônes de fêtes redessinées
 
 - Icônes des fêtes italiennes : tricolore, œillet, parasol, casque, sapin, chaussette de la Befana (les anciennes reprenaient des drapeaux d'autres pays).
