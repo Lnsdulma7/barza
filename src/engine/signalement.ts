@@ -46,6 +46,22 @@ export function retirer(liste: readonly Signalement[], id: string): Signalement[
   return liste.filter((s) => s.id !== id)
 }
 
+/**
+ * Fusionne les signalements d'une sauvegarde importée avec ceux de l'appareil, sans doublon (même id).
+ * On n'écrase jamais la liste locale : une ancienne sauvegarde (sans signalements) ne doit rien effacer.
+ */
+export function fusionner(locale: readonly Signalement[], importee: readonly unknown[]): Signalement[] {
+  const valides = importee.filter(estValide)
+  const vus = new Set(locale.map((s) => s.id))
+  const nouveaux = valides.filter((s) => !vus.has(s.id))
+  return [...locale, ...nouveaux].sort((a, b) => b.date.localeCompare(a.date)).slice(0, MAX_SIGNALEMENTS)
+}
+
+function estValide(x: unknown): x is Signalement {
+  const s = x as Partial<Signalement> | null
+  return !!s && typeof s === 'object' && typeof s.id === 'string' && typeof s.date === 'string' && (MOTIFS as readonly string[]).includes(s.motif as string)
+}
+
 export function creer(ctx: Contexte, motif: Motif, note: string, meta: { langue: string; interface: string; version: string }, now = new Date()): Signalement {
   const n = note.trim().slice(0, MAX_NOTE)
   return { ...ctx, prompt: rogner(ctx.prompt), attendu: rogner(ctx.attendu), donnee: rogner(ctx.donnee), id: crypto.randomUUID(), date: now.toISOString(), motif, note: n || undefined, ...meta }
@@ -77,14 +93,14 @@ export function mailto(s: Signalement): string {
   return `mailto:${ADRESSE_SIGNALEMENT}?subject=${encodeURIComponent(sujet(s))}&body=${encodeURIComponent(corps(s))}`
 }
 
-// ---- Stockage local (pas de table Dexie : pas de migration, la progression n'est pas touchée) ----
+// ---- Stockage local (pas de table Dexie ; la sauvegarde exportée les inclut depuis le schéma 4) ----
 
 const CLE = 'barza.signalements'
 
 export function lire(): Signalement[] {
   try {
     const v = JSON.parse(localStorage.getItem(CLE) ?? '[]')
-    return Array.isArray(v) ? v.filter((x) => x && typeof x.id === 'string' && (MOTIFS as readonly string[]).includes(x.motif)) : []
+    return Array.isArray(v) ? v.filter(estValide) : []
   } catch {
     return []
   }

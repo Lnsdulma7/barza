@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { mailto } from '../../engine/signalement'
+  import { mailto, lire as lireSignalements } from '../../engine/signalement'
   import { signalements, supprimer } from '../signalement/etat.svelte'
   // Réglages et sauvegarde (audit UX/UI 2026-12-16) : sortis du bas du Profil vers un écran à part,
   // ouvert par la roue dentée du Profil. Contenu et comportements inchangés.
@@ -131,6 +131,7 @@
     }
     safetyShared = false
     const sum = await importAll(pending.text)
+    signalements.liste = lireSignalements()
     // La session du jour quittée en route appartenait à l'ancienne progression.
     clearJour('ro')
     clearJour('en')
