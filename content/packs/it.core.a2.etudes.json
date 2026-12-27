@@ -1,0 +1,911 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "it",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "it.core.a2.etudes",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Études"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:etudes",
+      "gram:comparatif"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 32 mots et expressions des études (italien standard, tu et Lei), 1 leçon (les comparatifs) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : 2 erreurs corrigées (id et forme de spiegare), 14 améliorations (nervoso → agitato, comparatifs irréguliers, tanto…quanto, exemples dupliqués)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.it.etudes.universita",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "università",
+      "fr": "université",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Questa università è molto antica.",
+          "fr": "Cette université est très ancienne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.etudes.studente",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "studente",
+      "fr": "étudiant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mio fratello è uno studente.",
+          "fr": "Mon frère est étudiant."
+        }
+      ],
+      "forms": {
+        "f": "studentessa"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.etudes.professore",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "professore",
+      "fr": "professeur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il professore spiega la lezione.",
+          "fr": "Le professeur explique la leçon."
+        }
+      ],
+      "forms": {
+        "f": "professoressa"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.etudes.lezione",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "lezione",
+      "fr": "cours, leçon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La lezione comincia alle nove.",
+          "fr": "Le cours commence à neuf heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.etudes.esame",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "esame",
+      "fr": "examen",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Faccio un esame di storia.",
+          "fr": "Je passe un examen d’histoire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.etudes.classe",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "classe",
+      "fr": "classe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La classe è numerosa.",
+          "fr": "La classe est nombreuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.etudes.compito",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "compito",
+      "fr": "devoir (scolaire) ; contrôle en classe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Faccio i compiti dopo cena.",
+          "fr": "Je fais mes devoirs après le dîner."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.etudes.libro",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "libro",
+      "fr": "livre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Questo libro è molto interessante.",
+          "fr": "Ce livre est très intéressant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.etudes.quaderno",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "quaderno",
+      "fr": "cahier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Scrivo sul quaderno.",
+          "fr": "J’écris sur le cahier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.etudes.penna",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "penna",
+      "fr": "stylo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Hai una penna?",
+          "fr": "As-tu un stylo ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.etudes.materia",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "materia",
+      "fr": "matière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La mia materia preferita è la storia.",
+          "fr": "Ma matière préférée est l’histoire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.etudes.storia",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "storia",
+      "fr": "histoire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La storia mi piace molto.",
+          "fr": "J’aime beaucoup l’histoire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.etudes.lingua",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "lingua",
+      "fr": "langue",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Studio una lingua nuova.",
+          "fr": "J’étudie une nouvelle langue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.etudes.domanda",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "domanda",
+      "fr": "question",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ho una domanda.",
+          "fr": "J’ai une question."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.etudes.risposta",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "risposta",
+      "fr": "réponse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La risposta è giusta.",
+          "fr": "La réponse est juste."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.etudes.errore",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "errore",
+      "fr": "erreur, faute",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Ho fatto un errore.",
+          "fr": "J’ai fait une erreur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.etudes.voto",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "voto",
+      "fr": "note (scolaire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Ho preso un bel voto.",
+          "fr": "J’ai eu une bonne note."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.etudes.biblioteca",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "biblioteca",
+      "fr": "bibliothèque",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Studio in biblioteca.",
+          "fr": "J’étudie à la bibliothèque."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.etudes.spiegare",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "spiegare",
+      "fr": "expliquer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Spiego la regola agli studenti.",
+          "fr": "J’explique la règle aux étudiants."
+        }
+      ],
+      "forms": {
+        "present": "spiego"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.etudes.ripetere",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "ripetere",
+      "fr": "répéter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Ripeto le parole nuove.",
+          "fr": "Je répète les mots nouveaux."
+        }
+      ],
+      "forms": {
+        "present": "ripeto"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.etudes.rispondere",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "rispondere",
+      "fr": "répondre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Rispondo alla domanda.",
+          "fr": "Je réponds à la question."
+        }
+      ],
+      "forms": {
+        "present": "rispondo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.etudes.facile",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "facile",
+      "fr": "facile",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "L'esame è facile.",
+          "fr": "L’examen est facile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.etudes.difficile",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "difficile",
+      "fr": "difficile",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Questa lezione è difficile.",
+          "fr": "Cette leçon est difficile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.etudes.interessante",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "interessante",
+      "fr": "intéressant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Il film è molto interessante.",
+          "fr": "Le film est très intéressant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.etudes.giusto",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "giusto",
+      "fr": "juste, correct",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Il tuo voto è giusto.",
+          "fr": "Ta note est juste."
+        }
+      ],
+      "forms": {
+        "f": "giusta"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.etudes.sbagliato",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "sbagliato",
+      "fr": "faux, erroné",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Questa parola è sbagliata.",
+          "fr": "Ce mot est faux."
+        }
+      ],
+      "forms": {
+        "f": "sbagliata"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.etudes.cosa-studi",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "Cosa studi?",
+      "fr": "Qu’étudies-tu ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Cosa studi all'università? — Studio medicina.",
+          "fr": "Que fais-tu comme études à l’université ? — Je fais médecine."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.etudes.non-ho-capito",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "Non ho capito.",
+      "fr": "Je n’ai pas compris.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Scusi, non ho capito la domanda.",
+          "fr": "Excusez-moi, je n’ai pas compris la question."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.etudes.puo-ripetere",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "Può ripetere, per favore?",
+      "fr": "Pouvez-vous répéter, s’il vous plaît ? (politesse)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "soutenu",
+      "examples": [
+        {
+          "text": "Non ho sentito: può ripetere, per favore?",
+          "fr": "Je n’ai pas entendu : pouvez-vous répéter, s’il vous plaît ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.etudes.come-si-scrive",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "Come si scrive?",
+      "fr": "Comment ça s’écrit ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Come si scrive “ciao”?",
+          "fr": "Comment s’écrit « ciao » ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.etudes.che-cosa-significa",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "Che cosa significa?",
+      "fr": "Que signifie… ? ; qu’est-ce que ça veut dire ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Che cosa significa “gelato”?",
+          "fr": "Que signifie « gelato » ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.etudes.ho-un-esame",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "Ho un esame domani.",
+      "fr": "J’ai un examen demain.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ho un esame domani e sono agitato.",
+          "fr": "J’ai un examen demain et je suis stressé."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.it.comparativi",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "fr": "Comparer : « più … di », « meno … di », « come »",
+      "title": {
+        "fr": "Comparer : « più … di », « meno … di », « come »"
+      },
+      "teaser": "più grande di · meno difficile di · bello come",
+      "body": {
+        "fr": "- Supériorité : **più** + adjectif + **di** : **Marco è più alto di Luca**.\n- Infériorité : **meno** + adjectif + **di** : **questo esame è meno difficile del primo**.\n- Égalité : **(tanto) … quanto** ou **come** : **Anna è alta come Sara**.\n- **Di** devant un nom ou un pronom ; **che** pour comparer deux choses de même nature (deux adjectifs, deux verbes, des quantités) : **è più simpatico che bello**, **ho più libri che penne**.\n- Superlatif : **il / la / i / le più** + adjectif : **è la più brava della classe**.\n- Irréguliers : **migliore** (meilleur), **peggiore** (pire), **meglio** (mieux), **peggio** (pire, adverbe)."
+      },
+      "idea": {
+        "fr": "C’est comme *plus grand que* en français : on met **più** devant l’adjectif, et le « que » s’exprime par **di** devant un nom ou un pronom (*più alto di me*). Pour l’égalité, **come** (*alto come me*)."
+      },
+      "examples": [
+        {
+          "text": "Questo libro è più interessante di quello.",
+          "fr": "Ce livre est plus intéressant que celui-là."
+        },
+        {
+          "text": "L'esame è meno difficile del primo.",
+          "fr": "L’examen est moins difficile que le premier."
+        },
+        {
+          "text": "Sono alto come mio fratello.",
+          "fr": "Je suis aussi grand que mon frère."
+        },
+        {
+          "text": "Marta è la più brava della classe.",
+          "fr": "Marta est la plus douée de la classe."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *più alto che me* : devant un nom ou un pronom, c’est **di** : *più alto di me*. **Che** sert seulement pour comparer deux adjectifs, deux verbes ou deux noms avec la même préposition."
+      },
+      "exercises": [
+        "ex.it.comp-01",
+        "ex.it.comp-02",
+        "ex.it.comp-03",
+        "ex.it.comp-04",
+        "ex.it.comp-05",
+        "ex.it.comp-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.comp-01",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la comparaison."
+      },
+      "prompt": "Marco è più alto {{di}} Luca.",
+      "fr": "Marco est plus grand que Luca.",
+      "accept": {
+        "1": [
+          "di"
+        ]
+      },
+      "explain": {
+        "fr": "Devant un nom, « que » = *di*."
+      },
+      "see": [
+        "gram.it.comparativi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.comp-02",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la comparaison."
+      },
+      "prompt": "Questo libro è {{più}} interessante.",
+      "fr": "Ce livre est plus intéressant.",
+      "accept": {
+        "1": [
+          "più"
+        ]
+      },
+      "explain": {
+        "fr": "La supériorité se dit avec *più*."
+      },
+      "see": [
+        "gram.it.comparativi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.comp-03",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la comparaison."
+      },
+      "prompt": "L'esame è {{meno}} difficile del primo.",
+      "fr": "L’examen est moins difficile que le premier.",
+      "accept": {
+        "1": [
+          "meno"
+        ]
+      },
+      "explain": {
+        "fr": "L’infériorité se dit avec *meno*."
+      },
+      "see": [
+        "gram.it.comparativi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.comp-04",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la comparaison."
+      },
+      "prompt": "Anna è alta {{come}} Sara.",
+      "fr": "Anna est aussi grande que Sara.",
+      "accept": {
+        "1": [
+          "come",
+          "quanto"
+        ]
+      },
+      "explain": {
+        "fr": "L’égalité se dit avec *come* (ou *quanto*)."
+      },
+      "see": [
+        "gram.it.comparativi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.comp-05",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la comparaison."
+      },
+      "prompt": "Sono più stanco {{di}} te.",
+      "fr": "Je suis plus fatigué que toi.",
+      "accept": {
+        "1": [
+          "di"
+        ]
+      },
+      "explain": {
+        "fr": "Devant un pronom (*te*), « que » = *di*."
+      },
+      "see": [
+        "gram.it.comparativi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.comp-06",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la comparaison."
+      },
+      "prompt": "Marta è {{la}} più brava della classe.",
+      "fr": "Marta est la plus douée de la classe.",
+      "accept": {
+        "1": [
+          "la"
+        ]
+      },
+      "explain": {
+        "fr": "Le superlatif relatif : *la più brava* (article + più)."
+      },
+      "see": [
+        "gram.it.comparativi"
+      ]
+    }
+  ]
+}

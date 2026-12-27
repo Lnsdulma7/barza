@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.283.3 — 2026-12-27 — Italien : packs A2 Travail, Études, Achats, Loisirs et Voyage
+
+- Cinq packs A2 en italien : Travail (29 entrées, leçon passé composé avec avere), Études (32, comparatifs), Achats (27, pronoms compléments directs), Loisirs (27, passé composé avec essere) et Voyage (29, futur simple) ; relus par un agent indépendant. L'italien reste caché.
+
 ## 0.283.2 — 2026-12-27 — Italien : packs Météo, Vêtements et Transports A1
 
 - Trois packs A1 en italien : Météo et saisons (29 entrées, leçon « parler du temps »), Vêtements et couleurs (34, accord des couleurs) et Transports (31, « in treno / a piedi ») ; relus par un agent indépendant. Avec eux, l'A1 italien est complet (11 packs). L'italien reste caché.

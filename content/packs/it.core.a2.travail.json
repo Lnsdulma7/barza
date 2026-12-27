@@ -1,0 +1,859 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "it",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "it.core.a2.travail",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Travail"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:travail",
+      "gram:passato-prossimo"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 29 mots et expressions du travail (italien standard, tu), 1 leçon (passé composé avec avere) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : 6 erreurs corrigées (ids, genres de insegnante et collega, exercice sans sujet, mention de Lei), 20 améliorations (féminins, participes irréguliers, gloses) ; doute consigné : avvocato / avvocata."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.it.travail.lavoro",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "lavoro",
+      "fr": "travail ; emploi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Cerco un lavoro a Milano.",
+          "fr": "Je cherche un travail à Milan."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.travail.professione",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "professione",
+      "fr": "profession",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Che professione fai?",
+          "fr": "Quelle profession exerces-tu ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.travail.collega",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "collega",
+      "fr": "collègue (même mot au masculin et au féminin)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il mio collega è simpatico.",
+          "fr": "Mon collègue est sympathique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.travail.capo",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "capo",
+      "fr": "chef, patron",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il mio capo è molto gentile.",
+          "fr": "Mon chef est très gentil."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.travail.azienda",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "azienda",
+      "fr": "entreprise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Questa azienda ha cento dipendenti.",
+          "fr": "Cette entreprise a cent employés."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.travail.riunione",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "riunione",
+      "fr": "réunion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La riunione comincia alle dieci.",
+          "fr": "La réunion commence à dix heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.travail.stipendio",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "stipendio",
+      "fr": "salaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Lo stipendio arriva a fine mese.",
+          "fr": "Le salaire arrive à la fin du mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.travail.colloquio",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "colloquio",
+      "fr": "entretien (d’embauche)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Domani ho un colloquio di lavoro.",
+          "fr": "Demain, j’ai un entretien d’embauche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.travail.curriculum",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "curriculum",
+      "fr": "CV",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mando il curriculum a tre aziende.",
+          "fr": "J’envoie mon CV à trois entreprises."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.travail.contratto",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "contratto",
+      "fr": "contrat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il contratto dura un anno.",
+          "fr": "Le contrat dure un an."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.travail.orario",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "orario",
+      "fr": "horaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il mio orario è dalle nove alle cinque.",
+          "fr": "Mes horaires vont de 9 h à 17 h."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.travail.ferie",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "ferie",
+      "fr": "congés (payés), toujours au pluriel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "In agosto sono in ferie.",
+          "fr": "En août, je suis en congé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.travail.insegnante",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "insegnante",
+      "fr": "enseignant(e) (même mot au masculin et au féminin)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mia sorella è insegnante.",
+          "fr": "Ma sœur est enseignante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.travail.cameriere",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "cameriere",
+      "fr": "serveur, serveuse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il cameriere porta il menu.",
+          "fr": "Le serveur apporte la carte."
+        }
+      ],
+      "forms": {
+        "f": "cameriera"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.travail.infermiere",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "infermiere",
+      "fr": "infirmier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mio zio è infermiere.",
+          "fr": "Mon oncle est infirmier."
+        }
+      ],
+      "forms": {
+        "f": "infermiera"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.travail.avvocato",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "avvocato",
+      "fr": "avocat, avocate",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mia cugina è avvocato.",
+          "fr": "Ma cousine est avocate."
+        }
+      ],
+      "forms": {
+        "f": "avvocata"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.travail.operaio",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "operaio",
+      "fr": "ouvrier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mio nonno era operaio.",
+          "fr": "Mon grand-père était ouvrier."
+        }
+      ],
+      "forms": {
+        "f": "operaia"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.travail.commesso",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "commesso",
+      "fr": "vendeur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il commesso mi aiuta.",
+          "fr": "Le vendeur m’aide."
+        }
+      ],
+      "forms": {
+        "f": "commessa"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.travail.guadagnare",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "guadagnare",
+      "fr": "gagner (de l’argent)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Guadagno mille euro al mese.",
+          "fr": "Je gagne mille euros par mois."
+        }
+      ],
+      "forms": {
+        "present": "guadagno"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.travail.smettere",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "smettere",
+      "fr": "arrêter, cesser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Smetto di lavorare alle sei.",
+          "fr": "J’arrête de travailler à six heures."
+        }
+      ],
+      "forms": {
+        "present": "smetto"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.travail.incontrare",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "incontrare",
+      "fr": "rencontrer, retrouver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Incontro i colleghi in mensa.",
+          "fr": "Je retrouve mes collègues à la cantine."
+        }
+      ],
+      "forms": {
+        "present": "incontro"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.travail.occupato",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "occupato",
+      "fr": "occupé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Sono molto occupato oggi.",
+          "fr": "Je suis très occupé aujourd’hui."
+        }
+      ],
+      "forms": {
+        "f": "occupata"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.travail.disoccupato",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "disoccupato",
+      "fr": "au chômage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Mio fratello è disoccupato.",
+          "fr": "Mon frère est au chômage."
+        }
+      ],
+      "forms": {
+        "f": "disoccupata"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.travail.che-lavoro-fai",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "Che lavoro fai?",
+      "fr": "Quel est ton métier ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Che lavoro fai? — Sono infermiera.",
+          "fr": "Quel est ton métier ? — Je suis infirmière."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.travail.lavoro-come",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "Lavoro come cameriere.",
+      "fr": "Je travaille comme serveur.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Lavoro come cameriere in un ristorante.",
+          "fr": "Je travaille comme serveur dans un restaurant."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.travail.sono-in-ferie",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "Sono in ferie.",
+      "fr": "Je suis en congé.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Sono in ferie fino a lunedì.",
+          "fr": "Je suis en congé jusqu’à lundi."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.travail.ho-una-riunione",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "Ho una riunione.",
+      "fr": "J’ai une réunion.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Scusa, ho una riunione alle tre.",
+          "fr": "Excuse-moi, j’ai une réunion à trois heures."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.travail.lavoro-a-tempo-pieno",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "Lavoro a tempo pieno.",
+      "fr": "Je travaille à temps plein.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Lavoro a tempo pieno da due anni.",
+          "fr": "Je travaille à temps plein depuis deux ans."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.travail.buon-lavoro",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "Buon lavoro!",
+      "fr": "Bon travail ! ; bon courage !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Buon lavoro a tutti!",
+          "fr": "Bon travail à tous !"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.it.passato-prossimo-avere",
+      "level": "A2",
+      "tags": [
+        "gram:passato-prossimo"
+      ],
+      "fr": "Le passé composé avec « avere » : « ho lavorato »",
+      "title": {
+        "fr": "Le passé composé avec « avere » : « ho lavorato »"
+      },
+      "teaser": "ho lavorato · hai finito · ha mangiato",
+      "body": {
+        "fr": "- Le passé composé (*passato prossimo*) parle d’un fait **terminé** : **ho lavorato** (j’ai travaillé).\n- Il se forme avec le présent d’**avere** + le **participe passé** : **ho** + *lavorato*.\n- Participe des verbes en **-are** : **-ato** (*lavorare* → *lavorato*) ; en **-ere** : **-uto** (*vendere* → *venduto*) ; en **-ire** : **-ito** (*finire* → *finito*).\n- Avec *avere*, le participe **ne change pas** : **ho comprato la borsa**.\n- Pour nier : **non ho lavorato**.\n\n| | *lavorare* |\n|---|---|\n| *io* | *ho lavorato* |\n| *tu* | *hai lavorato* |\n| *lui / lei* | *ha lavorato* |\n| *noi* | *abbiamo lavorato* |\n| *voi* | *avete lavorato* |\n| *loro* | *hanno lavorato* |"
+      },
+      "idea": {
+        "fr": "C’est le même mécanisme que *j’ai travaillé* en français : *avoir* + participe passé. En italien, on l’emploie pour presque tous les faits passés de la conversation de tous les jours : **ieri ho lavorato** (hier, j’ai travaillé)."
+      },
+      "examples": [
+        {
+          "text": "Ieri ho lavorato tutto il giorno.",
+          "fr": "Hier, j’ai travaillé toute la journée."
+        },
+        {
+          "text": "Hai finito il lavoro?",
+          "fr": "As-tu fini le travail ?"
+        },
+        {
+          "text": "Abbiamo mangiato insieme.",
+          "fr": "Nous avons mangé ensemble."
+        },
+        {
+          "text": "Non ho dormito bene.",
+          "fr": "Je n’ai pas bien dormi."
+        }
+      ],
+      "pitfall": {
+        "fr": "Avec **avere** et un nom complément, le participe reste invariable : *ho comprato la borsa*, pas *ho comprata*. Beaucoup de participes en **-ere** sont irréguliers : *fare* → *fatto*, *prendere* → *preso*, *smettere* → *smesso*. Attention aux verbes de mouvement comme *andare* : ils prennent **essere** (tu le verras plus tard)."
+      },
+      "exercises": [
+        "ex.it.pp-01",
+        "ex.it.pp-02",
+        "ex.it.pp-03",
+        "ex.it.pp-04",
+        "ex.it.pp-05",
+        "ex.it.pp-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.pp-01",
+      "level": "A2",
+      "tags": [
+        "gram:passato-prossimo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète au passé composé."
+      },
+      "prompt": "Ieri io {{ho lavorato}} tutto il giorno. (lavorare)",
+      "fr": "Hier, j’ai travaillé toute la journée.",
+      "accept": {
+        "1": [
+          "ho lavorato"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « io » : *ho* + participe en *-ato* : *ho lavorato*."
+      },
+      "see": [
+        "gram.it.passato-prossimo-avere"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.pp-02",
+      "level": "A2",
+      "tags": [
+        "gram:passato-prossimo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète au passé composé."
+      },
+      "prompt": "Tu {{hai finito}} il lavoro? (finire)",
+      "fr": "As-tu fini le travail ?",
+      "accept": {
+        "1": [
+          "hai finito"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « tu » : *hai* + participe en *-ito* : *hai finito*."
+      },
+      "see": [
+        "gram.it.passato-prossimo-avere"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.pp-03",
+      "level": "A2",
+      "tags": [
+        "gram:passato-prossimo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète au passé composé."
+      },
+      "prompt": "Marta {{ha mangiato}} in mensa. (mangiare)",
+      "fr": "Marta a mangé à la cantine.",
+      "accept": {
+        "1": [
+          "ha mangiato"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « lei » : *ha* + *mangiato*."
+      },
+      "see": [
+        "gram.it.passato-prossimo-avere"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.pp-04",
+      "level": "A2",
+      "tags": [
+        "gram:passato-prossimo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète au passé composé."
+      },
+      "prompt": "Noi {{abbiamo venduto}} la casa. (vendere)",
+      "fr": "Nous avons vendu la maison.",
+      "accept": {
+        "1": [
+          "abbiamo venduto"
+        ]
+      },
+      "explain": {
+        "fr": "Verbe en *-ere* : participe en *-uto*."
+      },
+      "see": [
+        "gram.it.passato-prossimo-avere"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.pp-05",
+      "level": "A2",
+      "tags": [
+        "gram:passato-prossimo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète au passé composé."
+      },
+      "prompt": "Voi {{avete comprato}} il pane? (comprare)",
+      "fr": "Avez-vous acheté le pain ?",
+      "accept": {
+        "1": [
+          "avete comprato"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « voi » : *avete* + *comprato*."
+      },
+      "see": [
+        "gram.it.passato-prossimo-avere"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.pp-06",
+      "level": "A2",
+      "tags": [
+        "gram:passato-prossimo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète au passé composé."
+      },
+      "prompt": "Loro {{hanno dormito}} bene. (dormire)",
+      "fr": "Ils ont bien dormi.",
+      "accept": {
+        "1": [
+          "hanno dormito"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « loro » : *hanno* + participe en *-ito*."
+      },
+      "see": [
+        "gram.it.passato-prossimo-avere"
+      ]
+    }
+  ]
+}
