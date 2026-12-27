@@ -1,0 +1,597 @@
+{
+  "version": "0.1.0",
+  "lang": "ru",
+  "note": "Quête de Barza dans le monde russe (folklore de Russie, troupe figée par Léo le 2026-12-23/24). Répliques en russe standard, tutoiement, niveau A2, à relire par un relecteur indépendant (non natif), jamais « natif ». Répliques écartées par sensibilité : voir mondes/russe/apprendre/apprendre-russe.md.",
+  "review": {
+    "status": "doute",
+    "note": "Relecture indépendante (non native) à faire ; assets figés par Léo le 2026-12-23/24."
+  },
+  "formatVersion": 3,
+  "sources": [
+    "fr"
+  ],
+  "story": {
+    "title": {
+      "fr": "Le nid vide",
+      "en": "The empty nest"
+    },
+    "brother": "Cocor",
+    "defiBarza": {
+      "text": "Я ищу брата. Ты меня пропустишь?",
+      "fr": "Je cherche mon frère. Tu me laisses passer ?",
+      "en": "I am looking for my brother. Will you let me through?"
+    },
+    "defiBoss": {
+      "text": "Тогда покажи, что ты знаешь!",
+      "fr": "Alors montre-moi ce que tu sais !",
+      "en": "Then show me what you know!"
+    },
+    "finale": {
+      "text": "Вот ты где! Я тоже выучил русский.",
+      "fr": "Te voilà ! J’ai appris le russe, moi aussi.",
+      "en": "There you are! I learned Russian too."
+    }
+  },
+  "cities": [
+    {
+      "stage": "mikhailovskoe",
+      "superBoss": {
+        "id": "kot",
+        "name": "Le Chat savant",
+        "lines": {
+          "defi": {
+            "text": "Я Кот учёный. Я пою песни и рассказываю сказки. Ответь на мои вопросы!",
+            "fr": "Je suis le Chat savant. Je chante des chansons et je raconte des contes. Réponds à mes questions !",
+            "en": "I am the Learned Cat. I sing songs and tell tales. Answer my questions!"
+          },
+          "moqueur": {
+            "text": "Неправильно! Это не та буква.",
+            "fr": "Faux ! Ce n’est pas la bonne lettre.",
+            "en": "Wrong! That is not the right letter."
+          },
+          "touche": {
+            "text": "Мур! Неплохо.",
+            "fr": "Mrr ! Pas mal.",
+            "en": "Purr! Not bad."
+          },
+          "vaincu": {
+            "text": "Браво! Твой брат пошёл в Новгород, к озеру.",
+            "fr": "Bravo ! Ton frère est parti à Novgorod, vers le lac.",
+            "en": "Bravo! Your brother went to Novgorod, to the lake."
+          }
+        },
+        "place": {
+          "fr": "le chêne du conte",
+          "en": "the tale oak"
+        }
+      },
+      "apprendreBoss": {
+        "id": "leshi",
+        "name": "Le Léchi",
+        "lines": {
+          "defi": {
+            "text": "В лесу я выше сосны, а в поле ниже травы. Кто хитрее?",
+            "fr": "Dans la forêt je suis plus haut qu’un pin, et dans le champ plus bas que l’herbe. Qui est le plus malin ?",
+            "en": "In the forest I am taller than a pine, and in the field lower than grass. Who is cleverer?"
+          },
+          "moqueur": {
+            "text": "Нет! В лесу я выше, а в поле ниже. Подумай ещё!",
+            "fr": "Non ! Dans la forêt je suis plus haut, dans le champ plus bas. Réfléchis encore !",
+            "en": "No! In the forest I am taller, in the field lower. Think again!"
+          },
+          "touche": {
+            "text": "Верно! Ты хитрее, чем я думал.",
+            "fr": "Exact ! Tu es plus malin que je ne pensais.",
+            "en": "Correct! You are cleverer than I thought."
+          },
+          "vaincu": {
+            "text": "Ты победил! Иди. Лес тебя пропустит.",
+            "fr": "Tu as gagné ! Va. La forêt te laisse passer.",
+            "en": "You won! Go. The forest will let you through."
+          }
+        },
+        "topic": {
+          "fr": "Le Nord · comparatifs",
+          "en": "The North · comparatives"
+        }
+      },
+      "souvenir": {
+        "id": "kniga",
+        "title": {
+          "fr": "Un petit livre de contes",
+          "en": "A little book of tales"
+        }
+      }
+    },
+    {
+      "stage": "novgorod",
+      "superBoss": {
+        "id": "morskoy",
+        "name": "Le Tsar des eaux",
+        "lines": {
+          "defi": {
+            "text": "Я Морской царь. Когда я танцую, поднимаются волны. Пройди мой тест!",
+            "fr": "Je suis le Tsar des eaux. Quand je danse, les vagues se lèvent. Réussis mon test !",
+            "en": "I am the Sea Tsar. When I dance, waves rise. Pass my test!"
+          },
+          "moqueur": {
+            "text": "Мимо! Волна унесла твой ответ.",
+            "fr": "Raté ! Une vague a emporté ta réponse.",
+            "en": "Missed! A wave carried your answer away."
+          },
+          "touche": {
+            "text": "Хм, ты знаешь больше, чем я думал.",
+            "fr": "Hm, tu en sais plus que je ne pensais.",
+            "en": "Hm, you know more than I thought."
+          },
+          "vaincu": {
+            "text": "Ты победил! Твой брат пошёл в лес, к избе на курьих ножках.",
+            "fr": "Tu as gagné ! Ton frère est parti dans la forêt, vers la cabane aux pattes de poule.",
+            "en": "You won! Your brother went into the forest, to the hut on chicken legs."
+          }
+        },
+        "place": {
+          "fr": "le lac Ilmen",
+          "en": "Lake Ilmen"
+        }
+      },
+      "apprendreBoss": {
+        "id": "domovoi",
+        "name": "Le Domovoï",
+        "lines": {
+          "defi": {
+            "text": "Это мой лапоть! А где твой?",
+            "fr": "C’est ma chaussure d’écorce ! Et la tienne, où est-elle ?",
+            "en": "This is my bast shoe! And where is yours?"
+          },
+          "moqueur": {
+            "text": "Нет-нет! Это не твой лапоть, а мой!",
+            "fr": "Non non ! Ce n’est pas ta chaussure, c’est la mienne !",
+            "en": "No no! This is not your shoe, it is mine!"
+          },
+          "touche": {
+            "text": "Правильно! А это наш дом.",
+            "fr": "Juste ! Et ça, c’est notre maison.",
+            "en": "Correct! And this is our house."
+          },
+          "vaincu": {
+            "text": "Ладно, ты победил. Мой дом — твой дом.",
+            "fr": "D’accord, tu as gagné. Ma maison est ta maison.",
+            "en": "All right, you won. My home is your home."
+          }
+        },
+        "topic": {
+          "fr": "Partout · possessifs",
+          "en": "Everywhere · possessives"
+        }
+      },
+      "souvenir": {
+        "id": "gusli",
+        "title": {
+          "fr": "Une corde de gousli",
+          "en": "A gusli string"
+        }
+      }
+    },
+    {
+      "stage": "koukoboi",
+      "superBoss": {
+        "id": "yaga",
+        "name": "Baba Yaga",
+        "lines": {
+          "defi": {
+            "text": "Я Баба-яга. Моя изба стоит на курьих ножках. Ответь на мои вопросы!",
+            "fr": "Je suis Baba Yaga. Ma cabane est sur des pattes de poule. Réponds à mes questions !",
+            "en": "I am Baba Yaga. My hut stands on chicken legs. Answer my questions!"
+          },
+          "moqueur": {
+            "text": "Нет! Изба смеётся над тобой.",
+            "fr": "Non ! La cabane se moque de toi.",
+            "en": "No! The hut is laughing at you."
+          },
+          "touche": {
+            "text": "Правильно! Но изба ещё не повернулась.",
+            "fr": "Juste ! Mais la cabane ne s’est pas encore retournée.",
+            "en": "Correct! But the hut has not turned yet."
+          },
+          "vaincu": {
+            "text": "Ладно, ты прошёл. Твой брат пошёл к реке, в Кострому.",
+            "fr": "D’accord, tu as réussi. Ton frère est parti vers la rivière, à Kostroma.",
+            "en": "All right, you passed. Your brother went to the river, to Kostroma."
+          }
+        },
+        "place": {
+          "fr": "la cabane aux pattes de poule",
+          "en": "the hut on chicken legs"
+        }
+      },
+      "apprendreBoss": {
+        "id": "kikimora",
+        "name": "La Kikimora",
+        "lines": {
+          "defi": {
+            "text": "Нитки путаются, а я смеюсь!",
+            "fr": "Les fils s’emmêlent, et moi, je ris !",
+            "en": "The threads get tangled, and I laugh!"
+          },
+          "moqueur": {
+            "text": "Ха-ха! Нитки опять путаются!",
+            "fr": "Ha ha ! Les fils s’emmêlent encore !",
+            "en": "Ha ha! The threads are tangled again!"
+          },
+          "touche": {
+            "text": "Правильно! Но я ещё смеюсь.",
+            "fr": "Juste ! Mais je ris encore.",
+            "en": "Correct! But I am still laughing."
+          },
+          "vaincu": {
+            "text": "Ты победил! Я не сержусь. Спокойной ночи!",
+            "fr": "Tu as gagné ! Je ne suis pas fâchée. Bonne nuit !",
+            "en": "You won! I am not angry. Good night!"
+          }
+        },
+        "topic": {
+          "fr": "Viatka · verbes en -ся",
+          "en": "Vyatka · verbs in -ся"
+        }
+      },
+      "souvenir": {
+        "id": "lapa",
+        "title": {
+          "fr": "Une patte de bois peint",
+          "en": "A painted wooden leg"
+        }
+      }
+    },
+    {
+      "stage": "kostroma",
+      "superBoss": {
+        "id": "snegurka",
+        "name": "La Fille de neige",
+        "lines": {
+          "defi": {
+            "text": "Я Снегурочка. Я люблю снег и холод. Ответь на мои вопросы!",
+            "fr": "Je suis la Fille de neige. J’aime la neige et le froid. Réponds à mes questions !",
+            "en": "I am the Snow Maiden. I love snow and cold. Answer my questions!"
+          },
+          "moqueur": {
+            "text": "Ой, ты ошибся! Мне стало жарко.",
+            "fr": "Oh, tu t’es trompé ! J’ai chaud maintenant.",
+            "en": "Oh, you made a mistake! Now I am hot."
+          },
+          "touche": {
+            "text": "Хорошо! Ты знаешь ответ.",
+            "fr": "Bien ! Tu connais la réponse.",
+            "en": "Good! You know the answer."
+          },
+          "vaincu": {
+            "text": "Ты победил! Твой брат пошёл в Палех. Там расписывают красивые шкатулки.",
+            "fr": "Tu as gagné ! Ton frère est parti à Palekh. On y peint de belles boîtes.",
+            "en": "You won! Your brother went to Palekh. They paint beautiful boxes there."
+          }
+        },
+        "place": {
+          "fr": "le bord de la Volga",
+          "en": "the Volga shore"
+        }
+      },
+      "apprendreBoss": {
+        "id": "morozko",
+        "name": "Morozko",
+        "lines": {
+          "defi": {
+            "text": "Мне весело. А тебе не скучно?",
+            "fr": "Moi, je m’amuse. Et toi, tu ne t’ennuies pas ?",
+            "en": "I am having fun. And you, are you not bored?"
+          },
+          "moqueur": {
+            "text": "Нет. Мне холодно, а тебе грустно.",
+            "fr": "Non. J’ai froid, et toi, tu es triste.",
+            "en": "No. I am cold, and you are sad."
+          },
+          "touche": {
+            "text": "Правильно! Тебе тепло?",
+            "fr": "Juste ! Tu as chaud ?",
+            "en": "Correct! Are you warm?"
+          },
+          "vaincu": {
+            "text": "Молодец! Ты вежливый. Вот подарок.",
+            "fr": "Bravo ! Tu es poli. Voici un cadeau.",
+            "en": "Well done! You are polite. Here is a gift."
+          }
+        },
+        "topic": {
+          "fr": "Vologda · phrases sans sujet",
+          "en": "Vologda · subjectless sentences"
+        }
+      },
+      "souvenir": {
+        "id": "kokoshnik",
+        "title": {
+          "fr": "Une perle de kokochnik",
+          "en": "A kokoshnik pearl"
+        }
+      }
+    },
+    {
+      "stage": "palekh",
+      "superBoss": {
+        "id": "jar",
+        "name": "L’Oiseau de feu",
+        "lines": {
+          "defi": {
+            "text": "Я Жар-птица. Мои перья горят, как огонь. Ответь на мои вопросы!",
+            "fr": "Je suis l’Oiseau de feu. Mes plumes brûlent comme le feu. Réponds à mes questions !",
+            "en": "I am the Firebird. My feathers burn like fire. Answer my questions!"
+          },
+          "moqueur": {
+            "text": "Нет! Моё перо упало. Попробуй ещё.",
+            "fr": "Non ! Ma plume est tombée. Essaie encore.",
+            "en": "No! My feather fell. Try again."
+          },
+          "touche": {
+            "text": "Верно! Но я лечу быстрее.",
+            "fr": "Exact ! Mais je vole plus vite.",
+            "en": "Correct! But I fly faster."
+          },
+          "vaincu": {
+            "text": "Ты победил! Твой брат ушёл на Урал, в горы.",
+            "fr": "Tu as gagné ! Ton frère est parti dans l’Oural, vers les montagnes.",
+            "en": "You won! Your brother left for the Urals, to the mountains."
+          }
+        },
+        "place": {
+          "fr": "les boîtes de laque",
+          "en": "the lacquer boxes"
+        }
+      },
+      "apprendreBoss": {
+        "id": "kolobok",
+        "name": "Kolobok",
+        "lines": {
+          "defi": {
+            "text": "Я от волка ушёл, и от тебя убегу!",
+            "fr": "J’ai échappé au loup, et je t’échapperai aussi !",
+            "en": "I got away from the wolf, and I will run away from you!"
+          },
+          "moqueur": {
+            "text": "Ха! Ты не поймал меня! Я убежал!",
+            "fr": "Ha ! Tu ne m’as pas attrapé ! Je me suis enfui !",
+            "en": "Ha! You did not catch me! I ran away!"
+          },
+          "touche": {
+            "text": "Верно! Но я ещё убегу.",
+            "fr": "Exact ! Mais je m’enfuirai encore.",
+            "en": "Correct! But I will run away again."
+          },
+          "vaincu": {
+            "text": "Ты меня поймал! Ты быстрый.",
+            "fr": "Tu m’as attrapé ! Tu es rapide.",
+            "en": "You caught me! You are fast."
+          }
+        },
+        "topic": {
+          "fr": "La Volga · préfixes de mouvement",
+          "en": "The Volga · motion prefixes"
+        }
+      },
+      "souvenir": {
+        "id": "pero",
+        "title": {
+          "fr": "Une plume dorée",
+          "en": "A golden feather"
+        }
+      }
+    },
+    {
+      "stage": "oural",
+      "superBoss": {
+        "id": "khoziaika",
+        "name": "La Maîtresse de la montagne",
+        "lines": {
+          "defi": {
+            "text": "Я Хозяйка Медной горы. Я храню медь и малахит. Ответь на мои вопросы!",
+            "fr": "Je suis la Maîtresse de la montagne. Je garde le cuivre et la malachite. Réponds à mes questions !",
+            "en": "I am the Mistress of the Copper Mountain. I guard copper and malachite. Answer my questions!"
+          },
+          "moqueur": {
+            "text": "Нет. Мои ящерицы смеются над тобой.",
+            "fr": "Non. Mes lézards se moquent de toi.",
+            "en": "No. My lizards are laughing at you."
+          },
+          "touche": {
+            "text": "Хорошо. Ты идёшь вперёд.",
+            "fr": "Bien. Tu avances.",
+            "en": "Good. You are moving forward."
+          },
+          "vaincu": {
+            "text": "Ты победил! Твой брат пошёл на север, в Якутию.",
+            "fr": "Tu as gagné ! Ton frère est parti vers le nord, en Iakoutie.",
+            "en": "You won! Your brother went north, to Yakutia."
+          }
+        },
+        "place": {
+          "fr": "la mine de Polevskoï",
+          "en": "the Polevskoy mine"
+        }
+      },
+      "apprendreBoss": {
+        "id": "liagouchka",
+        "name": "La Princesse grenouille",
+        "lines": {
+          "defi": {
+            "text": "Сегодня я сплю, а завтра испеку хлеб. А ты что будешь делать?",
+            "fr": "Aujourd’hui je dors, et demain je ferai du pain. Et toi, que feras-tu ?",
+            "en": "Today I sleep, and tomorrow I will bake bread. And what will you do?"
+          },
+          "moqueur": {
+            "text": "Неправильно! Это было вчера, а не завтра.",
+            "fr": "Faux ! C’était hier, pas demain.",
+            "en": "Wrong! That was yesterday, not tomorrow."
+          },
+          "touche": {
+            "text": "Правильно! Завтра я испеку пирог.",
+            "fr": "Juste ! Demain je ferai une tarte.",
+            "en": "Correct! Tomorrow I will bake a pie."
+          },
+          "vaincu": {
+            "text": "Ты победил! Завтра я тебе помогу.",
+            "fr": "Tu as gagné ! Demain, je t’aiderai.",
+            "en": "You won! Tomorrow I will help you."
+          }
+        },
+        "topic": {
+          "fr": "Chadrinsk · futur",
+          "en": "Shadrinsk · future tense"
+        }
+      },
+      "souvenir": {
+        "id": "malakhit",
+        "title": {
+          "fr": "Un éclat de malachite",
+          "en": "A chip of malachite"
+        }
+      }
+    },
+    {
+      "stage": "iakoutie",
+      "superBoss": {
+        "id": "byk",
+        "name": "Le Taureau du froid",
+        "lines": {
+          "defi": {
+            "text": "Я Бык Холода. Зимой я дышу, и река замерзает. Ответь на мои вопросы!",
+            "fr": "Je suis le Taureau du froid. En hiver, je souffle, et la rivière gèle. Réponds à mes questions !",
+            "en": "I am the Bull of Cold. In winter I breathe, and the river freezes. Answer my questions!"
+          },
+          "moqueur": {
+            "text": "Неверно! Стало ещё холоднее.",
+            "fr": "Faux ! Il fait encore plus froid.",
+            "en": "Wrong! It got even colder."
+          },
+          "touche": {
+            "text": "Верно! Мой рог треснул.",
+            "fr": "Exact ! Ma corne s’est fendue.",
+            "en": "Correct! My horn cracked."
+          },
+          "vaincu": {
+            "text": "Ты победил! Мой рог сломался, зима кончилась. Твой брат на острове.",
+            "fr": "Tu as gagné ! Ma corne est cassée, l’hiver est fini. Ton frère est sur l’île.",
+            "en": "You won! My horn is broken, winter is over. Your brother is on the island."
+          }
+        },
+        "place": {
+          "fr": "Oïmiakon",
+          "en": "Oymyakon"
+        }
+      },
+      "apprendreBoss": {
+        "id": "emelia",
+        "name": "Émélia",
+        "lines": {
+          "defi": {
+            "text": "Я не хочу идти пешком. Я могу поехать на печке!",
+            "fr": "Je ne veux pas aller à pied. Je peux y aller sur mon poêle !",
+            "en": "I do not want to walk. I can go on my stove!"
+          },
+          "moqueur": {
+            "text": "Нет! Я не хочу так, я хочу лежать на печке.",
+            "fr": "Non ! Je ne veux pas ça, je veux rester couché sur le poêle.",
+            "en": "No! I do not want that, I want to lie on the stove."
+          },
+          "touche": {
+            "text": "Верно! Я могу и ехать, и лежать.",
+            "fr": "Exact ! Je peux aussi bien voyager que rester couché.",
+            "en": "Correct! I can both travel and lie down."
+          },
+          "vaincu": {
+            "text": "Ты победил! Хочешь поехать со мной на печке?",
+            "fr": "Tu as gagné ! Tu veux venir avec moi sur le poêle ?",
+            "en": "You won! Do you want to ride with me on the stove?"
+          }
+        },
+        "topic": {
+          "fr": "Iaroslavl · vouloir et pouvoir",
+          "en": "Yaroslavl · wanting and being able"
+        }
+      },
+      "souvenir": {
+        "id": "rog",
+        "title": {
+          "fr": "Un éclat de corne de glace",
+          "en": "A shard of ice horn"
+        }
+      }
+    },
+    {
+      "stage": "bouiane",
+      "superBoss": {
+        "id": "kochtchei",
+        "name": "Kochtcheï l’Immortel",
+        "lines": {
+          "defi": {
+            "text": "Я Кощей Бессмертный. Моя смерть спрятана в игле. Ответь на мои вопросы!",
+            "fr": "Je suis Kochtcheï l’Immortel. Ma mort est cachée dans une aiguille. Réponds à mes questions !",
+            "en": "I am Koschei the Deathless. My death is hidden in a needle. Answer my questions!"
+          },
+          "moqueur": {
+            "text": "Неправильно! Ты никогда не найдёшь иглу.",
+            "fr": "Faux ! Tu ne trouveras jamais l’aiguille.",
+            "en": "Wrong! You will never find the needle."
+          },
+          "touche": {
+            "text": "Хм. Ты знаешь слишком много.",
+            "fr": "Hm. Tu en sais trop.",
+            "en": "Hm. You know too much."
+          },
+          "vaincu": {
+            "text": "Ты победил! Твой брат здесь рядом. Иди к нему!",
+            "fr": "Tu as gagné ! Ton frère est tout près. Va le retrouver !",
+            "en": "You won! Your brother is right here. Go to him!"
+          }
+        },
+        "place": {
+          "fr": "l’île des contes",
+          "en": "the island of tales"
+        }
+      },
+      "apprendreBoss": {
+        "id": "shurale",
+        "name": "Chouralé",
+        "lines": {
+          "defi": {
+            "text": "Уже два часа ночи, а я тут с прошлого года!",
+            "fr": "Il est déjà deux heures du matin, et moi, je suis là depuis l’an dernier !",
+            "en": "It is already two in the morning, and I have been here since last year!"
+          },
+          "moqueur": {
+            "text": "Нет! Сейчас не три, а два часа.",
+            "fr": "Non ! Il n’est pas trois heures, mais deux.",
+            "en": "No! It is not three, it is two o’clock."
+          },
+          "touche": {
+            "text": "Верно! Но я тут уже с прошлого года.",
+            "fr": "Exact ! Mais je suis là depuis l’an dernier.",
+            "en": "Correct! But I have been here since last year."
+          },
+          "vaincu": {
+            "text": "Ты победил! Теперь я свободен. Который час?",
+            "fr": "Tu as gagné ! Maintenant je suis libre. Quelle heure est-il ?",
+            "en": "You won! Now I am free. What time is it?"
+          }
+        },
+        "topic": {
+          "fr": "Tatarstan · heure et dates",
+          "en": "Tatarstan · time and dates"
+        }
+      },
+      "souvenir": {
+        "id": "igla",
+        "title": {
+          "fr": "Une aiguille brillante",
+          "en": "A shining needle"
+        }
+      }
+    }
+  ]
+}
