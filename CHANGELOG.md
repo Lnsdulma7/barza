@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.288.10 — 2026-12-27 — Allemand C2 : noms abstraits
+
+- Allemand : 59 noms C2 (rhétorique, société, littérature, usages). Relecture indépendante (agent relecteur, non natif).
+
 ## 0.288.9 — 2026-12-27 — Allemand C2 : verbes soutenus
 
 - Allemand : 58 verbes C2 (argumentation, critique, rhétorique, société). Relecture indépendante (agent relecteur, non natif).
