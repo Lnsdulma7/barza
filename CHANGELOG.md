@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.285.13 — 2026-12-27 — Russe : packs A2 Loisirs, Voyage, Émotions, Administration et B1 Santé, Opinions, Souvenirs, Médias (langue encore cachée)
+
+- A2 : quatre packs (loisirs, voyage, émotions et sentiments, administration et démarches), leçons « мне нравится », из + génitif, « мне грустно », можно / нельзя / нужно / надо.
+- B1 : quatre packs (santé, opinions, souvenirs, médias), leçons sur l'aspect (imperfectif et perfectif), что et потому что, который, если et если бы.
+- Tous relus par des passes indépendantes (non natives) et vérifiés par aller-retour de traduction à l'aveugle. Environ 200 entrées et 48 exercices.
+
 ## 0.285.12 — 2026-12-27 — Italien : packs B2 Société, Économie et Science
 
 - Trois premiers packs B2 en italien (71 entrées) avec une leçon (passé simple) ; relus par un agent indépendant. L'italien reste caché.

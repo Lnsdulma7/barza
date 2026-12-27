@@ -1,0 +1,644 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.b1.opinions",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Opinions et décisions"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:opinions",
+      "gram:subordonnee"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 19 mots et expressions d'opinions (russe standard), 1 leçon (что, потому что) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 6 corrections (exemples de возможный et соглашаться, discours indirect, ponctuation de la leçon, gloss de считать) ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.opinions.mnenie",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "мнение",
+      "fr": "opinion, avis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Это моё мнение.",
+          "fr": "C'est mon opinion."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.opinions.ideya",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "идея",
+      "fr": "idée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это хорошая идея.",
+          "fr": "C'est une bonne idée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.opinions.prichina",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "причина",
+      "fr": "raison, cause",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Какая причина?",
+          "fr": "Quelle est la raison ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.opinions.problema",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "проблема",
+      "fr": "problème",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это не проблема.",
+          "fr": "Ce n'est pas un problème."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.opinions.reshenie",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "решение",
+      "fr": "décision, solution",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Это правильное решение.",
+          "fr": "C'est la bonne décision."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.opinions.vybor",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "выбор",
+      "fr": "choix",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Выбор трудный.",
+          "fr": "Le choix est difficile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.opinions.pravda",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "правда",
+      "fr": "vérité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я говорю правду.",
+          "fr": "Je dis la vérité."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.opinions.prav",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "прав",
+      "fr": "qui a raison",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "права"
+      },
+      "examples": [
+        {
+          "text": "Ты прав.",
+          "fr": "Tu as raison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.opinions.soglasen",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "согласен",
+      "fr": "d'accord",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "согласна"
+      },
+      "examples": [
+        {
+          "text": "Я с вами согласен.",
+          "fr": "Je suis d'accord avec vous."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.opinions.vazhnyy",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "важный",
+      "fr": "important",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "важная"
+      },
+      "examples": [
+        {
+          "text": "Это важный вопрос.",
+          "fr": "C'est une question importante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.opinions.vozmozhnyy",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "возможный",
+      "fr": "possible",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "возможная"
+      },
+      "examples": [
+        {
+          "text": "Это возможный вариант.",
+          "fr": "C'est une option possible."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.opinions.luchshe",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "лучше",
+      "fr": "mieux, meilleur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Так лучше.",
+          "fr": "C'est mieux comme ça."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.opinions.khuzhe",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "хуже",
+      "fr": "pire, moins bien",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Это хуже.",
+          "fr": "C'est pire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.opinions.dumat",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "думать",
+      "fr": "penser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "думаю"
+      },
+      "examples": [
+        {
+          "text": "Я думаю, что это хорошая идея.",
+          "fr": "Je pense que c'est une bonne idée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.opinions.schitat",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "считать",
+      "fr": "considérer, estimer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "считаю"
+      },
+      "examples": [
+        {
+          "text": "Я считаю, что ты прав.",
+          "fr": "Je considère que tu as raison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.opinions.soglashatsya",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "соглашаться",
+      "fr": "être d'accord",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "соглашаюсь"
+      },
+      "examples": [
+        {
+          "text": "Я часто соглашаюсь с ним.",
+          "fr": "Je suis souvent d'accord avec lui."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.opinions.po-moemu",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "По-моему, это хорошо.",
+      "fr": "À mon avis, c'est bien.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "По-моему, это хорошо.",
+          "fr": "À mon avis, c'est bien."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.opinions.ya-ne-soglasen",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "Я не согласен.",
+      "fr": "Je ne suis pas d'accord. (un homme parle)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Извините, я не согласен.",
+          "fr": "Excusez-moi, je ne suis pas d'accord."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.opinions.potomu-chto",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "Потому что это важно.",
+      "fr": "Parce que c'est important.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Почему? Потому что это важно.",
+          "fr": "Pourquoi ? Parce que c'est important."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.dumayu-chto",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "fr": "Relier deux idées : что et потому что",
+      "title": {
+        "fr": "Relier deux idées : что et потому что"
+      },
+      "teaser": "я думаю, что… · потому что…",
+      "body": {
+        "fr": "- Pour **rapporter une pensée ou un fait**, on met **что** (que) après la virgule : *Я думаю, **что** это хорошая идея.*\n- **Toujours une virgule** devant *что*, contrairement au français.\n- Pour **donner la raison** : *Почему?* → *Потому **что**…* (parce que). Une virgule précède aussi *потому что* au milieu d'une phrase. *Я дома, **потому что** я болен.*\n- Après un verbe au passé, le russe garde le temps de la phrase d'origine : *Он сказал, что работает.* (« Il a dit qu'il travaillait. »). Le français, lui, met l'imparfait.\n\n| début | exemple |\n|---|---|\n| *Я думаю, что…* | *Я думаю, что это правда.* |\n| *Я знаю, что…* | *Я знаю, что ты дома.* |\n| *потому что…* | *Я дома, потому что я болен.* |"
+      },
+      "idea": {
+        "fr": "En français, on dit *je pense que c'est vrai*, sans virgule. En russe, la virgule est obligatoire avant *что* : *я думаю, что это правда*. Pour répondre à *pourquoi*, on dit *потому что*."
+      },
+      "examples": [
+        {
+          "text": "Я думаю, что это хорошая идея.",
+          "fr": "Je pense que c'est une bonne idée."
+        },
+        {
+          "text": "Я знаю, что ты дома.",
+          "fr": "Je sais que tu es à la maison."
+        },
+        {
+          "text": "Я дома, потому что я болен.",
+          "fr": "Je suis à la maison parce que je suis malade."
+        },
+        {
+          "text": "Он сказал, что работает.",
+          "fr": "Il a dit qu'il travaillait."
+        }
+      ],
+      "pitfall": {
+        "fr": "N'oublie pas la virgule : *Я думаю, что…*. Et n'écris pas *потому* tout seul : *потому что* va ensemble."
+      },
+      "exercises": [
+        "ex.ru.chto-01",
+        "ex.ru.chto-02",
+        "ex.ru.chto-03",
+        "ex.ru.chto-04",
+        "ex.ru.chto-05",
+        "ex.ru.chto-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.chto-01",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase avec le mot qui convient."
+      },
+      "prompt": "Я думаю, {{что}} это правда.",
+      "fr": "Je pense que c'est vrai.",
+      "accept": {
+        "1": [
+          "что"
+        ]
+      },
+      "explain": {
+        "fr": "« Que » après *думать* : *что*."
+      },
+      "see": [
+        "gram.ru.dumayu-chto"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.chto-02",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase avec le mot qui convient."
+      },
+      "prompt": "Я знаю, {{что}} ты дома.",
+      "fr": "Je sais que tu es à la maison.",
+      "accept": {
+        "1": [
+          "что"
+        ]
+      },
+      "explain": {
+        "fr": "« Que » après *знать* : *что*."
+      },
+      "see": [
+        "gram.ru.dumayu-chto"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.chto-03",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase avec le mot qui convient."
+      },
+      "prompt": "Я дома, потому {{что}} я болен.",
+      "fr": "Je suis à la maison parce que je suis malade.",
+      "accept": {
+        "1": [
+          "что"
+        ]
+      },
+      "explain": {
+        "fr": "« Parce que » : *потому что*."
+      },
+      "see": [
+        "gram.ru.dumayu-chto"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.chto-04",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase avec le mot qui convient."
+      },
+      "prompt": "Он сказал, {{что}} работает.",
+      "fr": "Il a dit qu'il travaillait.",
+      "accept": {
+        "1": [
+          "что"
+        ]
+      },
+      "explain": {
+        "fr": "« Que » après *сказать* : *что*."
+      },
+      "see": [
+        "gram.ru.dumayu-chto"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.chto-05",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase avec le mot qui convient."
+      },
+      "prompt": "Я считаю, {{что}} ты прав.",
+      "fr": "Je considère que tu as raison.",
+      "accept": {
+        "1": [
+          "что"
+        ]
+      },
+      "explain": {
+        "fr": "« Que » après *считать* : *что*."
+      },
+      "see": [
+        "gram.ru.dumayu-chto"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.chto-06",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase avec le mot qui convient."
+      },
+      "prompt": "Почему ты дома? — {{Потому}} что я устал.",
+      "fr": "Pourquoi es-tu à la maison ? — Parce que je suis fatigué.",
+      "accept": {
+        "1": [
+          "Потому"
+        ]
+      },
+      "explain": {
+        "fr": "« Parce que » : *потому что*."
+      },
+      "see": [
+        "gram.ru.dumayu-chto"
+      ]
+    }
+  ]
+}

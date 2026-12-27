@@ -1,0 +1,616 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.b1.medias",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Médias et communication"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:medias",
+      "gram:condition"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 18 mots et expressions de médias (russe standard), 1 leçon (если, если бы) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 5 corrections (place de бы, если + futur nuancé, exercice avec « завтра », gloss de телевизор, passé irréel) ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias.novosti",
+      "level": "B1",
+      "tags": [
+        "theme:medias"
+      ],
+      "text": "новости",
+      "fr": "nouvelles, actualités",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Я читаю новости каждый день.",
+          "fr": "Je lis les nouvelles chaque jour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias.gazeta",
+      "level": "B1",
+      "tags": [
+        "theme:medias"
+      ],
+      "text": "газета",
+      "fr": "journal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Папа читает газету.",
+          "fr": "Papa lit le journal."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias.zhurnal",
+      "level": "B1",
+      "tags": [
+        "theme:medias"
+      ],
+      "text": "журнал",
+      "fr": "magazine, revue",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это интересный журнал.",
+          "fr": "C'est un magazine intéressant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias.statya",
+      "level": "B1",
+      "tags": [
+        "theme:medias"
+      ],
+      "text": "статья",
+      "fr": "article",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я прочитал эту статью.",
+          "fr": "J'ai lu cet article."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias.internet",
+      "level": "B1",
+      "tags": [
+        "theme:medias"
+      ],
+      "text": "интернет",
+      "fr": "internet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "В интернете много информации.",
+          "fr": "Il y a beaucoup d'informations sur internet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias.soobshchenie",
+      "level": "B1",
+      "tags": [
+        "theme:medias"
+      ],
+      "text": "сообщение",
+      "fr": "message",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Я получил сообщение.",
+          "fr": "J'ai reçu un message."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias.televizor",
+      "level": "B1",
+      "tags": [
+        "theme:medias"
+      ],
+      "text": "телевизор",
+      "fr": "téléviseur, poste de télévision",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Телевизор стоит в комнате.",
+          "fr": "Le téléviseur est dans la pièce."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias.peredacha",
+      "level": "B1",
+      "tags": [
+        "theme:medias"
+      ],
+      "text": "передача",
+      "fr": "émission",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это интересная передача.",
+          "fr": "C'est une émission intéressante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias.kanal",
+      "level": "B1",
+      "tags": [
+        "theme:medias"
+      ],
+      "text": "канал",
+      "fr": "chaîne, canal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Какой это канал?",
+          "fr": "Quelle est cette chaîne ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias.informatsiya",
+      "level": "B1",
+      "tags": [
+        "theme:medias"
+      ],
+      "text": "информация",
+      "fr": "information",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это важная информация.",
+          "fr": "C'est une information importante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias.radio",
+      "level": "B1",
+      "tags": [
+        "theme:medias"
+      ],
+      "text": "радио",
+      "fr": "radio",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Мы слушаем радио.",
+          "fr": "Nous écoutons la radio."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias.sayt",
+      "level": "B1",
+      "tags": [
+        "theme:medias"
+      ],
+      "text": "сайт",
+      "fr": "site web",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это хороший сайт.",
+          "fr": "C'est un bon site."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias.smotret",
+      "level": "B1",
+      "tags": [
+        "theme:medias"
+      ],
+      "text": "смотреть",
+      "fr": "regarder",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "смотрю"
+      },
+      "examples": [
+        {
+          "text": "Я смотрю передачу.",
+          "fr": "Je regarde une émission."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias.poluchat",
+      "level": "B1",
+      "tags": [
+        "theme:medias"
+      ],
+      "text": "получать",
+      "fr": "recevoir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "получаю"
+      },
+      "examples": [
+        {
+          "text": "Я получаю сообщения.",
+          "fr": "Je reçois des messages."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.medias.otpravlyat",
+      "level": "B1",
+      "tags": [
+        "theme:medias"
+      ],
+      "text": "отправлять",
+      "fr": "envoyer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "отправляю"
+      },
+      "examples": [
+        {
+          "text": "Я отправляю сообщение.",
+          "fr": "J'envoie un message."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.medias.chto-novogo",
+      "level": "B1",
+      "tags": [
+        "theme:medias"
+      ],
+      "text": "Что нового?",
+      "fr": "Quoi de neuf ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Привет! Что нового?",
+          "fr": "Salut ! Quoi de neuf ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.medias.napishi-mne",
+      "level": "B1",
+      "tags": [
+        "theme:medias"
+      ],
+      "text": "Напиши мне!",
+      "fr": "Écris-moi !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Напиши мне завтра!",
+          "fr": "Écris-moi demain !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.medias.ya-prochital",
+      "level": "B1",
+      "tags": [
+        "theme:medias"
+      ],
+      "text": "Я прочитал в газете…",
+      "fr": "J'ai lu dans le journal que…",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Я прочитал в газете, что завтра будет дождь.",
+          "fr": "J'ai lu dans le journal qu'il pleuvra demain."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.esli",
+      "level": "B1",
+      "tags": [
+        "gram:condition"
+      ],
+      "fr": "« Si » : если et если бы",
+      "title": {
+        "fr": "« Si » : если et если бы"
+      },
+      "teaser": "если будет… · если бы я мог…",
+      "body": {
+        "fr": "- **Condition réelle** (possible) : *если* + **futur** : *Если завтра будет дождь, я буду дома.* (Le français met le présent après *si*, le russe garde le futur.)\n- **Condition irréelle** (imaginaire) : *если бы* + **passé**, et dans l'autre partie *бы* + **passé** : *Если бы у меня было время, я бы пошёл в кино.*\n- *Бы* ne change jamais ; il se place après *если*, après le sujet ou près du verbe (*я бы пошёл*, *я пошёл бы*).\n- Cette règle *если* + futur vaut pour un événement futur précis ; pour une habitude, on met le présent : *Если идёт дождь, я сижу дома.*\n- Une virgule sépare toujours les deux parties.\n\n| | exemple |\n|---|---|\n| réel | *Если будет время, я позвоню.* |\n| irréel | *Если бы было время, я бы позвонил.* |"
+      },
+      "idea": {
+        "fr": "En français, *si je peux, je viendrai* utilise le présent après *si*. En russe, on garde le futur : *если смогу, приду*. Pour une condition imaginaire, c'est proche du français : le passé avec *бы* (*si j'avais, je ferais*), mais ce passé russe exprime l'irréel, pas un temps passé."
+      },
+      "examples": [
+        {
+          "text": "Если завтра будет дождь, я буду дома.",
+          "fr": "S'il pleut demain, je serai à la maison."
+        },
+        {
+          "text": "Если будет время, я позвоню.",
+          "fr": "Si j'ai le temps, j'appellerai."
+        },
+        {
+          "text": "Если бы у меня было время, я бы пошёл в кино.",
+          "fr": "Si j'avais le temps, j'irais au cinéma."
+        },
+        {
+          "text": "Я бы купил машину, если бы у меня были деньги.",
+          "fr": "J'achèterais une voiture si j'avais de l'argent."
+        }
+      ],
+      "pitfall": {
+        "fr": "Après *если* réel, mets le futur (*будет*), pas le présent. Et pour l'irréel, n'oublie pas *бы* dans les deux parties."
+      },
+      "exercises": [
+        "ex.ru.esli-01",
+        "ex.ru.esli-02",
+        "ex.ru.esli-03",
+        "ex.ru.esli-04",
+        "ex.ru.esli-05",
+        "ex.ru.esli-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.esli-01",
+      "level": "B1",
+      "tags": [
+        "gram:condition"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "{{Если}} завтра будет дождь, я буду дома.",
+      "fr": "S'il pleut demain, je serai à la maison.",
+      "accept": {
+        "1": [
+          "Если"
+        ]
+      },
+      "explain": {
+        "fr": "« Si » : *если*."
+      },
+      "see": [
+        "gram.ru.esli"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.esli-02",
+      "level": "B1",
+      "tags": [
+        "gram:condition"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Если завтра {{будет}} дождь, я буду дома.",
+      "fr": "S'il pleut demain, je serai à la maison.",
+      "accept": {
+        "1": [
+          "будет"
+        ]
+      },
+      "explain": {
+        "fr": "Condition réelle : le futur *будет*."
+      },
+      "see": [
+        "gram.ru.esli"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.esli-03",
+      "level": "B1",
+      "tags": [
+        "gram:condition"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Если {{бы}} у меня было время, я бы пошёл в кино.",
+      "fr": "Si j'avais le temps, j'irais au cinéma.",
+      "accept": {
+        "1": [
+          "бы"
+        ]
+      },
+      "explain": {
+        "fr": "Condition irréelle : *если бы*."
+      },
+      "see": [
+        "gram.ru.esli"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.esli-04",
+      "level": "B1",
+      "tags": [
+        "gram:condition"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Если бы у меня было время, я {{бы}} пошёл в кино.",
+      "fr": "Si j'avais le temps, j'irais au cinéma.",
+      "accept": {
+        "1": [
+          "бы"
+        ]
+      },
+      "explain": {
+        "fr": "Dans l'autre partie aussi : *бы* + passé."
+      },
+      "see": [
+        "gram.ru.esli"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.esli-05",
+      "level": "B1",
+      "tags": [
+        "gram:condition"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Если завтра {{будет}} время, я позвоню.",
+      "fr": "Si j'ai le temps demain, j'appellerai.",
+      "accept": {
+        "1": [
+          "будет"
+        ]
+      },
+      "explain": {
+        "fr": "Condition réelle : le futur *будет*."
+      },
+      "see": [
+        "gram.ru.esli"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.esli-06",
+      "level": "B1",
+      "tags": [
+        "gram:condition"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Я {{бы}} купил машину, если бы у меня были деньги.",
+      "fr": "J'achèterais une voiture si j'avais de l'argent.",
+      "accept": {
+        "1": [
+          "бы"
+        ]
+      },
+      "explain": {
+        "fr": "Condition irréelle : *бы* + passé."
+      },
+      "see": [
+        "gram.ru.esli"
+      ]
+    }
+  ]
+}
