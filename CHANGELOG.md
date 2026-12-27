@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.286.6 — 2026-12-27 — Allemand C1 : lot 2
+
+- Allemand C1 lot 2 : 4 packs (société et politique, science, économie, argumentation), 67 entrées, relus par un agent indépendant.
+
 ## 0.286.5 — 2026-12-27 — Italien : 12 scènes B2
 
 - 12 scènes B2 italiennes (relecture indépendante faite) : 60 scènes italiennes au total.
