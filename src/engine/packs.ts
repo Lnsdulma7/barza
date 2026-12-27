@@ -1,6 +1,6 @@
 // Packs de contenu → cartes de révision. Logique pure, testée dans tests/packs.test.ts.
 import type { ContentItem, Pack, PhraseItem, VocabItem } from './content-types'
-import { swapFrForEn } from './gloss'
+import { needsGloss, swapFrForGloss } from './gloss'
 import { getTargetLang, getUiLang, type LangCode } from './langs'
 import { cardId, newCard, type StoredCard } from './srs'
 
@@ -17,23 +17,27 @@ export function isCardItem(item: ContentItem): item is CardItem {
  */
 export function packsOfLang(packs: Pack[], lang: LangCode = getTargetLang()): Pack[] {
   const own = packs.filter((p) => p.lang === lang)
-  return getUiLang() === 'en' && lang !== 'en' ? own.map(withEnglishGlosses) : own
+  return needsGloss(getUiLang(), lang) ? own.map((p) => withGlosses(p)) : own
 }
 
 /**
- * Pack dont les traductions `fr` sont remplacées par leur version `en` quand elle existe : une interface en anglais
+ * Pack dont les traductions `fr` sont remplacées par la glose de la langue d'interface (`en`, `es`, `de`…, l'anglais en secours) quand elle existe : une interface en anglais
  * montre alors des réponses, des consignes et des exemples en anglais, sans que le moteur ait à choisir une langue
  * (la saisie, les choix et les recherches lisent les mêmes champs). Un pack sans `en` est rendu tel quel.
  */
-const glossed = new WeakMap<Pack, Pack>()
-export function withEnglishGlosses(pack: Pack): Pack {
-  let out = glossed.get(pack)
+const glossed = new Map<string, WeakMap<Pack, Pack>>()
+export function withGlosses(pack: Pack, ui: string = getUiLang()): Pack {
+  let byPack = glossed.get(ui)
+  if (!byPack) glossed.set(ui, (byPack = new WeakMap()))
+  let out = byPack.get(pack)
   if (!out) {
-    out = swapFrForEn(pack) as Pack
-    glossed.set(pack, out)
+    out = swapFrForGloss(pack, ui) as Pack
+    byPack.set(pack, out)
   }
   return out
 }
+/** Ancien nom (interface anglaise). */
+export const withEnglishGlosses = (pack: Pack): Pack => withGlosses(pack, 'en')
 
 /** Compare deux versions semver simples (x.y.z). */
 export function compareSemver(a: string, b: string): number {
