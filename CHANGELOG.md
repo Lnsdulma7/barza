@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.281.2 — 2026-12-27 — Allemand : packs Société, Environnement, Technique et Droit B2
+
+- Allemand (caché) : 4 packs B2 (société, environnement, technique, droit) avec leçons passif, irréel en wenn, obwohl/trotzdem, génitif ; relecture indépendante
+
 ## 0.281.1 — 2026-12-27 — Allemand : packs Candidature, Voyage, Relations et Argent B1
 
 - Allemand (caché) : 4 packs B1 (candidature, retards de voyage, relations, argent) avec leçons infinitif en zu, futur, wenn/als, adjectifs après ein ; relecture indépendante
