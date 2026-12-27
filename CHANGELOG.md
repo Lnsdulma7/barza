@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.287.12 — 2026-12-27 — Italien A1 : 10 packs de plus (A1 à 611 mots)
+
+- Italien A1 : animaux, fruits et légumes, mois, métiers, adjectifs, objets, verbes, en ville, expressions, à table (+170 mots, relecture indépendante)
+
 ## 0.287.11 — 2026-12-27 — Allemand C1 : lot 7
 
 - Allemand C1 lot 7 : 3 packs (droit du travail, enseignement supérieur, société), 44 entrées, relus par un agent indépendant.
