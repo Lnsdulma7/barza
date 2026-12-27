@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.284.0 — 2026-12-27 — Russe : packs A1 Verbes et Lieux (langue encore cachée)
+
+- Deux packs A1 relus par une passe indépendante (non native) et vérifiés par aller-retour de traduction : « Verbes courants » (21 entrées, leçons verbes en -ать et en -ить) et « Lieux et directions » (24 entrées, leçon « aller quelque part »). Exercices : 19.
+
 ## 0.283.0 — 2026-12-27 — Russe : packs A1 Nourriture, Nombres et Maison (langue encore cachée)
 
 - Trois packs A1 relus par une passe indépendante (non native) avec vérification web des doutes et aller-retour de traduction : « Nourriture » (37 entrées, leçon « хотеть »), « Nombres, jours et heure » (31 entrées, leçon один/одна, два/две), « Maison » (33 entrées, leçon в et на + le nom en -е). Exercices : 18.
