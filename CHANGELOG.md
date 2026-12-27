@@ -1,12 +1,64 @@
 # Changelog
 
-## 0.280.3 — 2026-12-27 — L'app s'appelle Barza
+## 0.282.5 — 2026-12-27 — L'app s'appelle Barza
 
 - Storklang devient Barza : nom de l'app Android et iPhone, texte du micro, objet du mail de signalement, schémas de contenu, documents. Les identifiants de paquet `app.storklang.*` et les clés de stockage `storklang.*` ne changent pas (définitifs à la première publication ; la progression est préservée).
+
+## 0.282.4 — 2026-12-27 — Allemand A2 : animaux, école, sport, cuisine, ville, fêtes
+
+- Allemand : 6 packs A2 (animaux, école, sport, cuisine, ville, fêtes), relecture indépendante.
+
+## 0.282.3 — 2026-12-27 — Allemand : boss de grammaire et pack Grammaire A2
+
+- Allemand (caché) : 8 boss de grammaire jouables et 4 leçons (impératif, questions en W-, négation, verbes réfléchis), relecture indépendante
+
+## 0.282.2 — 2026-12-27 — Allemand : 14 scènes et 4 histoires A1
+
+- Allemand (caché) : 14 scènes de la session du jour et 4 histoires A1 avec les alliés allemands, relecture indépendante
+
+## 0.282.1 — 2026-12-27 — Monde allemand : voyage, quête et 96 dessins
+
+- Monde allemand (caché) : voyage de 8 étapes, 6 alliés, quête de 16 boss, 96 dessins tirés des maquettes figées, relecture indépendante
+
+## 0.282.0 — 2026-12-27 — Marches et conversations traduites en espagnol, allemand, italien et russe
+
+- Les marches (explications, exercices) et les conversations ont leurs traductions en es, de, it, ru (1 408 textes par langue) ; l'interface dans une de ces langues les lit, sinon l'anglais, sinon le français.
+- Traductions faites par Claude, relues par une passe indépendante par langue : pas de relecture par un locuteur natif. Variante d'espagnol (neutre/péninsulaire) et choix « euch/Ihnen » en allemand à confirmer.
+
+## 0.281.3 — 2026-12-27 — Allemand : test de niveau A1 à B2
+
+- Allemand (caché) : test de positionnement A1-B2 (48 questions, vocabulaire, grammaire, expressions, écoute), relecture indépendante
+
+## 0.281.2 — 2026-12-27 — Allemand : packs Société, Environnement, Technique et Droit B2
+
+- Allemand (caché) : 4 packs B2 (société, environnement, technique, droit) avec leçons passif, irréel en wenn, obwohl/trotzdem, génitif ; relecture indépendante
+
+## 0.281.1 — 2026-12-27 — Allemand : packs Candidature, Voyage, Relations et Argent B1
+
+- Allemand (caché) : 4 packs B1 (candidature, retards de voyage, relations, argent) avec leçons infinitif en zu, futur, wenn/als, adjectifs après ein ; relecture indépendante
+
+## 0.281.0 — 2026-12-27 — Scènes et histoires traduites en espagnol, allemand, italien et russe
+
+- Les scènes et les histoires (roumain, anglais, espagnol) ont leurs traductions en espagnol, allemand, italien et russe : une interface dans l'une de ces langues lit la sienne, sinon l'anglais, sinon le français (mécanisme généralisé à toutes les langues d'interface).
+- Traductions faites par Claude puis relues par une passe indépendante par langue : pas de relecture par un locuteur natif. Interface roumaine : pas encore de glose roumaine (elle lit l'anglais).
+- Outil `scripts/gloss_tool.py` (extraire, injecter, monter la version des packs) pour les lots suivants.
+
+## 0.280.5 — 2026-12-27 — Allemand : packs Santé, Souvenirs, Opinions et Médias B1
+
+- Allemand (caché) : 4 packs B1 (santé, souvenirs, opinions, médias) avec leçons Konjunktiv II, prétérit, dass, relatives ; relecture indépendante
+
+## 0.280.4 — 2026-12-27 — Allemand : packs Logement et Administration A2
+
+- Packs A2 allemand Logement (27 entrées, prépositions à deux cas) et Administration (23, possessifs) avec 12 exercices ; relecture indépendante et aller-retour de traduction faits.
+
+## 0.280.3 — 2026-12-27 — Allemand : packs Achats, Voyage et Émotions A2
+
+- Packs A2 allemand Achats (24 entrées, leçon du comparatif), Voyage (20, passé composé avec sein) et Émotions (22, weil + verbe final) avec 18 exercices ; relecture indépendante et aller-retour de traduction faits.
 
 ## 0.280.2 — 2026-12-27 — Italien : pack Famille A1
 
 - Pack A1 Famille en italien (44 mots et expressions, leçon « avere », 6 exercices) ; relu par un agent indépendant. L'italien reste caché.
+
 
 ## 0.280.1 — 2026-12-27 — Allemand : packs Travail, Routine et Loisirs A2
 

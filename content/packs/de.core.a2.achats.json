@@ -1,0 +1,765 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.a2.achats",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Achats"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:achats",
+      "gram:comparatif"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 24 mots et expressions d’achats, 1 leçon (comparatif) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : aucune erreur certaine, 7 améliorations appliquées (hoch → höher, indices de consigne, exemples de offen et haben-sie, nuance de billig) ; aller-retour de traduction à l'aveugle fait."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.achats.preis",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "der Preis",
+      "fr": "prix",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Preise"
+      },
+      "examples": [
+        {
+          "text": "Der Preis ist zu hoch.",
+          "fr": "Le prix est trop élevé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.achats.euro",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "der Euro",
+      "fr": "euro",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Euro"
+      },
+      "examples": [
+        {
+          "text": "Das kostet zehn Euro.",
+          "fr": "Cela coûte dix euros."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.achats.cent",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "der Cent",
+      "fr": "centime (d’euro)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Cent"
+      },
+      "examples": [
+        {
+          "text": "Das Brötchen kostet fünfzig Cent.",
+          "fr": "Le petit pain coûte cinquante centimes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.achats.geld",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "das Geld",
+      "fr": "argent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Ich habe kein Geld dabei.",
+          "fr": "Je n’ai pas d’argent sur moi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.achats.kasse",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "die Kasse",
+      "fr": "caisse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Kassen"
+      },
+      "examples": [
+        {
+          "text": "Bitte zahlen Sie an der Kasse.",
+          "fr": "Veuillez payer à la caisse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.achats.kunde",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "der Kunde",
+      "fr": "client",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Kunden"
+      },
+      "examples": [
+        {
+          "text": "Der Kunde wartet an der Kasse.",
+          "fr": "Le client attend à la caisse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.achats.angebot",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "das Angebot",
+      "fr": "offre, promotion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Angebote"
+      },
+      "examples": [
+        {
+          "text": "Heute gibt es ein gutes Angebot.",
+          "fr": "Aujourd’hui, il y a une bonne offre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.achats.tuete",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "die Tüte",
+      "fr": "sac (en plastique ou papier)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Tüten"
+      },
+      "examples": [
+        {
+          "text": "Brauchen Sie eine Tüte?",
+          "fr": "Avez-vous besoin d’un sac ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.achats.groesse",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "die Größe",
+      "fr": "taille, pointure",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Größen"
+      },
+      "examples": [
+        {
+          "text": "Welche Größe haben Sie?",
+          "fr": "Quelle taille faites-vous ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.achats.kaufhaus",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "das Kaufhaus",
+      "fr": "grand magasin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Kaufhäuser"
+      },
+      "examples": [
+        {
+          "text": "Im Kaufhaus gibt es alles.",
+          "fr": "Au grand magasin, on trouve de tout."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.achats.kosten",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "kosten",
+      "fr": "coûter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "koste",
+        "pres3sg": "kostet"
+      },
+      "examples": [
+        {
+          "text": "Wie viel kostet das Buch?",
+          "fr": "Combien coûte le livre ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.achats.bezahlen",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "bezahlen",
+      "fr": "payer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "bezahle",
+        "pres3sg": "bezahlt",
+        "pres2sg": "bezahlst"
+      },
+      "examples": [
+        {
+          "text": "Ich bezahle mit Karte.",
+          "fr": "Je paie par carte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.achats.verkaufen",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "verkaufen",
+      "fr": "vendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "verkaufe",
+        "pres3sg": "verkauft"
+      },
+      "examples": [
+        {
+          "text": "Sie verkaufen frisches Brot.",
+          "fr": "Elles vendent du pain frais."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.achats.anprobieren",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "anprobieren",
+      "fr": "essayer (un vêtement)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "probiere an",
+        "pres3sg": "probiert an"
+      },
+      "examples": [
+        {
+          "text": "Darf ich die Jacke anprobieren?",
+          "fr": "Puis-je essayer la veste ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.achats.teuer",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "teuer",
+      "fr": "cher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das Kleid ist zu teuer.",
+          "fr": "La robe est trop chère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.achats.billig",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "billig",
+      "fr": "bon marché (peut sonner « bas de gamme » ; plus neutre : günstig)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das Hemd ist billig.",
+          "fr": "La chemise est bon marché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.achats.guenstig",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "günstig",
+      "fr": "avantageux, bon marché",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Der Preis ist sehr günstig.",
+          "fr": "Le prix est très avantageux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.achats.offen",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "offen",
+      "fr": "ouvert",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Tür ist offen.",
+          "fr": "La porte est ouverte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.achats.geschlossen",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "geschlossen",
+      "fr": "fermé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Am Sonntag ist alles geschlossen.",
+          "fr": "Le dimanche, tout est fermé."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.achats.kann-ich-helfen",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Kann ich Ihnen helfen?",
+      "fr": "Puis-je vous aider ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Guten Tag! Kann ich Ihnen helfen?",
+          "fr": "Bonjour ! Puis-je vous aider ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.achats.ich-nehme-es",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Ich nehme es.",
+      "fr": "Je le prends.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Die Jacke gefällt mir. Ich nehme sie.",
+          "fr": "La veste me plaît. Je la prends."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.achats.bar-oder-karte",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Bar oder mit Karte?",
+      "fr": "En liquide ou par carte ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Zahlen Sie bar oder mit Karte?",
+          "fr": "Payez-vous en liquide ou par carte ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.achats.das-ist-zu-teuer",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Das ist mir zu teuer.",
+      "fr": "C’est trop cher pour moi.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Das ist mir zu teuer, danke.",
+          "fr": "C’est trop cher pour moi, merci."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.achats.haben-sie",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Haben Sie das auch in Blau?",
+      "fr": "L’avez-vous aussi en bleu ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Die Jacke ist schön. Haben Sie sie auch in Blau?",
+          "fr": "La veste est jolie. L’avez-vous aussi en bleu ?"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.de.komparativ",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "fr": "Le comparatif : teurer, größer, besser",
+      "title": {
+        "fr": "Le comparatif : teurer, größer, besser"
+      },
+      "teaser": "Das ist teurer als das.",
+      "body": {
+        "fr": "- Comparatif de supériorité : **adjectif + -er** + **als** : *teurer als*, *größer als*.\n- Égalité : **so + adjectif + wie** : *so teuer wie*.\n- Beaucoup d’adjectifs courts prennent un **tréma** : *groß → größer*, *alt → älter*, *jung → jünger*.\n- Trois irréguliers à retenir : **gut → besser**, **viel → mehr**, **gern → lieber** ; et *hoch → höher*.\n- Dans *so … wie*, l’adjectif ne change pas ; *als* sert seulement à la supériorité.\n\n| Adjectif | Comparatif |\n|---|---|\n| *billig* | *billiger* |\n| *teuer* | *teurer* |\n| *groß* | *größer* |\n| *gut* | *besser* |"
+      },
+      "idea": {
+        "fr": "En français, on dit *plus cher que*. En allemand, on **ajoute -er** à l’adjectif et on termine par **als** : *Das Kleid ist teurer als die Hose.* Pas de petit mot *plus* devant."
+      },
+      "examples": [
+        {
+          "text": "Das Hemd ist billiger als die Hose.",
+          "fr": "La chemise est moins chère que le pantalon."
+        },
+        {
+          "text": "Mein Bruder ist größer als ich.",
+          "fr": "Mon frère est plus grand que moi."
+        },
+        {
+          "text": "Das Auto ist so teuer wie das Haus.",
+          "fr": "La voiture est aussi chère que la maison."
+        },
+        {
+          "text": "Dieses Brot ist besser.",
+          "fr": "Ce pain est meilleur."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *mehr billig* : **billiger**. Et n’utilise pas *wie* pour comparer : **teurer als**, **so teuer wie**. Attention : *teuer* perd son *e* : **teurer**."
+      },
+      "exercises": [
+        "ex.de.komp-01",
+        "ex.de.komp-02",
+        "ex.de.komp-03",
+        "ex.de.komp-04",
+        "ex.de.komp-05",
+        "ex.de.komp-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.komp-01",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le comparatif ou le mot de comparaison."
+      },
+      "prompt": "Das Hemd ist {{billiger}} als die Hose. (billig)",
+      "fr": "La chemise est moins chère que le pantalon.",
+      "accept": {
+        "1": [
+          "billiger"
+        ]
+      },
+      "explain": {
+        "fr": "Comparatif : adjectif + *-er* : *billig → billiger*."
+      },
+      "see": [
+        "gram.de.komparativ"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.komp-02",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le comparatif ou le mot de comparaison."
+      },
+      "prompt": "Mein Bruder ist {{größer}} als ich. (groß)",
+      "fr": "Mon frère est plus grand que moi.",
+      "accept": {
+        "1": [
+          "größer"
+        ]
+      },
+      "explain": {
+        "fr": "*Groß* prend un tréma : *größer*."
+      },
+      "see": [
+        "gram.de.komparativ"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.komp-03",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le comparatif ou le mot de comparaison."
+      },
+      "prompt": "Die Jacke ist {{teurer}} als der Mantel. (teuer)",
+      "fr": "La veste est plus chère que le manteau.",
+      "accept": {
+        "1": [
+          "teurer"
+        ]
+      },
+      "explain": {
+        "fr": "*Teuer* perd son *e* : *teurer*."
+      },
+      "see": [
+        "gram.de.komparativ"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.komp-04",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le comparatif ou le mot de comparaison."
+      },
+      "prompt": "Das Brot ist {{besser}} als der Kuchen.",
+      "fr": "Le pain est meilleur que le gâteau.",
+      "accept": {
+        "1": [
+          "besser"
+        ]
+      },
+      "explain": {
+        "fr": "*Gut* est irrégulier : *besser*."
+      },
+      "see": [
+        "gram.de.komparativ"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.komp-05",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le comparatif ou le mot de comparaison."
+      },
+      "prompt": "Das Auto ist teurer {{als}} das Fahrrad.",
+      "fr": "La voiture est plus chère que le vélo.",
+      "accept": {
+        "1": [
+          "als"
+        ]
+      },
+      "explain": {
+        "fr": "Supériorité : *als*."
+      },
+      "see": [
+        "gram.de.komparativ"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.komp-06",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le comparatif ou le mot de comparaison."
+      },
+      "prompt": "Das Kleid ist so schön {{wie}} das Hemd.",
+      "fr": "La robe est aussi belle que la chemise.",
+      "accept": {
+        "1": [
+          "wie"
+        ]
+      },
+      "explain": {
+        "fr": "Égalité : *so … wie*."
+      },
+      "see": [
+        "gram.de.komparativ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,774 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b1.opinions",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Opinions et décisions"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:opinions",
+      "gram:subordonnee"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 24 mots et expressions pour donner son avis, 1 leçon (dass) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : 4 améliorations appliquées (temps composé après dass, sens de sich entscheiden) ; aller-retour de traduction à l'aveugle fait."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.opinions.meinung",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "die Meinung",
+      "fr": "opinion, avis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Meinungen"
+      },
+      "examples": [
+        {
+          "text": "Was ist deine Meinung dazu?",
+          "fr": "Quel est ton avis là-dessus ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.opinions.idee",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "die Idee",
+      "fr": "idée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Ideen"
+      },
+      "examples": [
+        {
+          "text": "Das ist eine gute Idee.",
+          "fr": "C’est une bonne idée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.opinions.vorschlag",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "der Vorschlag",
+      "fr": "proposition",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Vorschläge"
+      },
+      "examples": [
+        {
+          "text": "Ich habe einen Vorschlag.",
+          "fr": "J’ai une proposition."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.opinions.problem",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "das Problem",
+      "fr": "problème",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Probleme"
+      },
+      "examples": [
+        {
+          "text": "Das ist kein Problem.",
+          "fr": "Ce n’est pas un problème."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.opinions.loesung",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "die Lösung",
+      "fr": "solution",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Lösungen"
+      },
+      "examples": [
+        {
+          "text": "Wir suchen eine Lösung.",
+          "fr": "Nous cherchons une solution."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.opinions.vorteil",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "der Vorteil",
+      "fr": "avantage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Vorteile"
+      },
+      "examples": [
+        {
+          "text": "Der Vorteil ist der niedrige Preis.",
+          "fr": "L’avantage est le prix bas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.opinions.nachteil",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "der Nachteil",
+      "fr": "inconvénient",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Nachteile"
+      },
+      "examples": [
+        {
+          "text": "Ein Nachteil ist die lange Fahrzeit.",
+          "fr": "Un inconvénient est la longue durée du trajet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.opinions.entscheidung",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "die Entscheidung",
+      "fr": "décision",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Entscheidungen"
+      },
+      "examples": [
+        {
+          "text": "Das war keine leichte Entscheidung.",
+          "fr": "Ce n’était pas une décision facile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.opinions.meinen",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "meinen",
+      "fr": "penser, estimer ; vouloir dire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "meine",
+        "pres3sg": "meint"
+      },
+      "examples": [
+        {
+          "text": "Ich meine, dass du recht hast.",
+          "fr": "Je pense que tu as raison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.opinions.finden",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "finden",
+      "fr": "trouver, penser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "finde",
+        "pres3sg": "findet",
+        "pres2sg": "findest"
+      },
+      "examples": [
+        {
+          "text": "Ich finde, dass der Film gut ist.",
+          "fr": "Je trouve que le film est bon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.opinions.glauben",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "glauben",
+      "fr": "croire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "glaube",
+        "pres3sg": "glaubt"
+      },
+      "examples": [
+        {
+          "text": "Ich glaube, dass er kommt.",
+          "fr": "Je crois qu’il vient."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.opinions.denken",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "denken",
+      "fr": "penser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "denke",
+        "pres3sg": "denkt",
+        "partizip": "gedacht"
+      },
+      "examples": [
+        {
+          "text": "Ich denke oft an meine Familie.",
+          "fr": "Je pense souvent à ma famille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.opinions.zustimmen",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "zustimmen",
+      "fr": "être d’accord",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "stimme zu",
+        "pres3sg": "stimmt zu"
+      },
+      "examples": [
+        {
+          "text": "Ich stimme dir zu.",
+          "fr": "Je suis d’accord avec toi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.opinions.vorschlagen",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "vorschlagen",
+      "fr": "proposer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "schlage vor",
+        "pres3sg": "schlägt vor",
+        "pres2sg": "schlägst vor"
+      },
+      "examples": [
+        {
+          "text": "Ich schlage vor, dass wir früher anfangen.",
+          "fr": "Je propose que nous commencions plus tôt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.opinions.entscheiden",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "sich entscheiden",
+      "fr": "se décider ; choisir (avec « für »)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "entscheide mich",
+        "pres3sg": "entscheidet sich"
+      },
+      "examples": [
+        {
+          "text": "Ich habe mich für das blaue Kleid entschieden.",
+          "fr": "J’ai choisi la robe bleue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.opinions.wichtig",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "wichtig",
+      "fr": "important",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das ist sehr wichtig für mich.",
+          "fr": "C’est très important pour moi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.opinions.richtig",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "richtig",
+      "fr": "juste, correct",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Antwort ist richtig.",
+          "fr": "La réponse est juste."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.opinions.falsch",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "falsch",
+      "fr": "faux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das ist leider falsch.",
+          "fr": "C’est malheureusement faux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.opinions.moeglich",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "möglich",
+      "fr": "possible",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Ist das möglich?",
+          "fr": "Est-ce possible ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.opinions.deshalb",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "deshalb",
+      "fr": "c’est pourquoi, pour cette raison",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Es regnet, deshalb bleiben wir zu Hause.",
+          "fr": "Il pleut, c’est pourquoi nous restons à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.opinions.trotzdem",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "trotzdem",
+      "fr": "malgré cela, quand même",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Es regnet, trotzdem gehen wir spazieren.",
+          "fr": "Il pleut, mais nous allons quand même nous promener."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.opinions.meiner-meinung",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "Meiner Meinung nach …",
+      "fr": "À mon avis…",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Meiner Meinung nach ist das keine gute Idee.",
+          "fr": "À mon avis, ce n’est pas une bonne idée."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.opinions.da-stimme",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "Da stimme ich dir zu.",
+      "fr": "Là, je suis d’accord avec toi.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Da stimme ich dir völlig zu.",
+          "fr": "Là, je suis tout à fait d’accord avec toi."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.opinions.das-sehe-ich-anders",
+      "level": "B1",
+      "tags": [
+        "theme:opinions"
+      ],
+      "text": "Das sehe ich anders.",
+      "fr": "Je vois les choses autrement.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Das sehe ich anders, ehrlich gesagt.",
+          "fr": "Je vois ça autrement, pour être honnête."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.de.dass-satz",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "fr": "« Dass » : donner son avis, verbe à la fin",
+      "title": {
+        "fr": "« Dass » : donner son avis, verbe à la fin"
+      },
+      "teaser": "Ich finde, dass der Film gut ist.",
+      "body": {
+        "fr": "- **dass** (que) introduit une **subordonnée** : le **verbe conjugué part à la fin**.\n- Une **virgule** précède *dass*.\n- Après *meinen, glauben, finden, denken, wissen, hoffen* : *Ich glaube, dass er kommt.*\n- Avec un temps composé ou un modal, le verbe conjugué reste le dernier mot : *…, dass er das Buch gelesen hat*.\n- Sans *dass*, l’ordre reste normal : *Ich glaube, er kommt.*\n\n| Principale | Subordonnée (*dass*) |\n|---|---|\n| *Ich finde,* | *dass der Film gut ist.* |\n| *Ich glaube,* | *dass er morgen kommt.* |\n| *Sie meint,* | *dass wir früher anfangen sollten.* |"
+      },
+      "idea": {
+        "fr": "En français, *je pense que* est suivi de l’ordre normal. En allemand, avec **dass**, le verbe va **à la fin** : *Ich denke, dass er **kommt***. Pour garder l’ordre normal, on supprime *dass* : *Ich denke, er kommt.*"
+      },
+      "examples": [
+        {
+          "text": "Ich finde, dass der Film gut ist.",
+          "fr": "Je trouve que le film est bon."
+        },
+        {
+          "text": "Ich glaube, dass er morgen kommt.",
+          "fr": "Je crois qu’il vient demain."
+        },
+        {
+          "text": "Sie meint, dass wir früher anfangen sollten.",
+          "fr": "Elle pense que nous devrions commencer plus tôt."
+        },
+        {
+          "text": "Ich denke, er kommt.",
+          "fr": "Je pense qu’il vient."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *dass er kommt morgen* : **dass er morgen kommt**. Et ne confonds pas *dass* (que) avec *das* (le, ce qui) : un seul *s* pour l’article, deux pour la conjonction."
+      },
+      "exercises": [
+        "ex.de.dass-01",
+        "ex.de.dass-02",
+        "ex.de.dass-03",
+        "ex.de.dass-04",
+        "ex.de.dass-05",
+        "ex.de.dass-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.dass-01",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot ou le verbe qui manque."
+      },
+      "prompt": "Ich finde, {{dass}} der Film gut ist.",
+      "fr": "Je trouve que le film est bon.",
+      "accept": {
+        "1": [
+          "dass"
+        ]
+      },
+      "explain": {
+        "fr": "La conjonction *dass* ouvre la subordonnée."
+      },
+      "see": [
+        "gram.de.dass-satz"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.dass-02",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot ou le verbe qui manque."
+      },
+      "prompt": "Ich glaube, dass er morgen {{kommt}}. (kommen)",
+      "fr": "Je crois qu’il vient demain.",
+      "accept": {
+        "1": [
+          "kommt"
+        ]
+      },
+      "explain": {
+        "fr": "Après *dass*, le verbe est à la fin : *kommt*."
+      },
+      "see": [
+        "gram.de.dass-satz"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.dass-03",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le verbe à la bonne place."
+      },
+      "prompt": "Sie meint, dass das Problem wichtig {{ist}}. (sein)",
+      "fr": "Elle pense que le problème est important.",
+      "accept": {
+        "1": [
+          "ist"
+        ]
+      },
+      "explain": {
+        "fr": "Après *dass*, le verbe est à la fin : *wichtig ist*."
+      },
+      "see": [
+        "gram.de.dass-satz"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.dass-04",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot ou le verbe qui manque."
+      },
+      "prompt": "Ich denke, dass du recht {{hast}}. (haben)",
+      "fr": "Je pense que tu as raison.",
+      "accept": {
+        "1": [
+          "hast"
+        ]
+      },
+      "explain": {
+        "fr": "Après *dass*, le verbe est à la fin : *hast*."
+      },
+      "see": [
+        "gram.de.dass-satz"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.dass-05",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot ou le verbe qui manque."
+      },
+      "prompt": "Er sagt, dass er keine Zeit {{hat}}. (haben)",
+      "fr": "Il dit qu’il n’a pas le temps.",
+      "accept": {
+        "1": [
+          "hat"
+        ]
+      },
+      "explain": {
+        "fr": "Après *dass*, le verbe est à la fin : *hat*."
+      },
+      "see": [
+        "gram.de.dass-satz"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.dass-06",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot ou le verbe qui manque."
+      },
+      "prompt": "Ich hoffe, {{dass}} wir bald fahren.",
+      "fr": "J’espère que nous partons bientôt.",
+      "accept": {
+        "1": [
+          "dass"
+        ]
+      },
+      "explain": {
+        "fr": "*Hoffen* + *dass* : le verbe *fahren* part à la fin."
+      },
+      "see": [
+        "gram.de.dass-satz"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.a2.sport",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Sport"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:sport"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 17 mot. Relecture indépendante (agent relecteur, non natif) : un agent relecteur a corrigé gast (lemme), Torte, Umzug, Weg, Hase, rühren et des traductions d’exemples ; aller-retour non fait (relecteur seul). Doute : formules de vœux (Frohes neues Jahr, Guten Rutsch)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.sport.mannschaft",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "die Mannschaft",
+      "fr": "équipe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Mannschaften"
+      },
+      "examples": [
+        {
+          "text": "Unsere Mannschaft spielt heute Abend.",
+          "fr": "Notre équipe joue ce soir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sport.ball",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "der Ball",
+      "fr": "ballon, balle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Bälle"
+      },
+      "examples": [
+        {
+          "text": "Wirf mir den Ball zu!",
+          "fr": "Lance-moi le ballon !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sport.tor",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "das Tor",
+      "fr": "but ; portail",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Tore"
+      },
+      "examples": [
+        {
+          "text": "Er schießt ein Tor.",
+          "fr": "Il marque un but."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sport.training",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "das Training",
+      "fr": "entraînement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Trainings"
+      },
+      "examples": [
+        {
+          "text": "Das Training dauert zwei Stunden.",
+          "fr": "L’entraînement dure deux heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sport.wettkampf",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "der Wettkampf",
+      "fr": "compétition",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Wettkämpfe"
+      },
+      "examples": [
+        {
+          "text": "Der Wettkampf findet im Sommer statt.",
+          "fr": "La compétition a lieu en été."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sport.sieg",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "der Sieg",
+      "fr": "victoire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Siege"
+      },
+      "examples": [
+        {
+          "text": "Das war ein großer Sieg.",
+          "fr": "C’était une grande victoire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sport.niederlage",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "die Niederlage",
+      "fr": "défaite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Niederlagen"
+      },
+      "examples": [
+        {
+          "text": "Die Niederlage war sehr bitter.",
+          "fr": "La défaite était très amère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sport.schwimmbad",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "das Schwimmbad",
+      "fr": "piscine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Schwimmbäder"
+      },
+      "examples": [
+        {
+          "text": "Im Sommer gehen wir ins Schwimmbad.",
+          "fr": "En été, nous allons à la piscine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sport.gewinnen",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "gewinnen",
+      "fr": "gagner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "gewinne",
+        "pres3sg": "gewinnt",
+        "pres2sg": "gewinnst",
+        "partizip": "gewonnen"
+      },
+      "examples": [
+        {
+          "text": "Wir gewinnen das Spiel.",
+          "fr": "Nous gagnons le match."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sport.verlieren",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "verlieren",
+      "fr": "perdre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "verliere",
+        "pres3sg": "verliert",
+        "pres2sg": "verlierst",
+        "partizip": "verloren"
+      },
+      "examples": [
+        {
+          "text": "Du verlierst immer beim Schach.",
+          "fr": "Tu perds toujours aux échecs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sport.trainieren",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "trainieren",
+      "fr": "s’entraîner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "trainiere",
+        "pres3sg": "trainiert",
+        "pres2sg": "trainierst",
+        "partizip": "trainiert"
+      },
+      "examples": [
+        {
+          "text": "Er trainiert dreimal pro Woche.",
+          "fr": "Il s’entraîne trois fois par semaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sport.springen",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "springen",
+      "fr": "sauter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "springe",
+        "pres3sg": "springt",
+        "pres2sg": "springst",
+        "partizip": "gesprungen"
+      },
+      "examples": [
+        {
+          "text": "Das Kind springt ins Wasser.",
+          "fr": "L’enfant saute dans l’eau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sport.werfen",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "werfen",
+      "fr": "lancer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "werfe",
+        "pres3sg": "wirft",
+        "pres2sg": "wirfst",
+        "partizip": "geworfen"
+      },
+      "examples": [
+        {
+          "text": "Er wirft den Ball in die Luft.",
+          "fr": "Il lance le ballon en l’air."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sport.sportlich",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "sportlich",
+      "fr": "sportif",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Meine Schwester ist sehr sportlich.",
+          "fr": "Ma sœur est très sportive."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sport.fit",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "fit",
+      "fr": "en forme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Nach dem Training fühle ich mich fit.",
+          "fr": "Après l’entraînement, je me sens en forme."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.sport.wer-hat-gewonnen",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "Wer hat gewonnen?",
+      "fr": "Qui a gagné ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Das Spiel ist aus. Wer hat gewonnen?",
+          "fr": "Le match est fini. Qui a gagné ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.sport.wie-steht-das-spiel",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "Wie steht das Spiel?",
+      "fr": "Où en est le match ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Wie steht das Spiel? – Zwei zu eins.",
+          "fr": "Où en est le match ? – Deux à un."
+        }
+      ]
+    }
+  ]
+}

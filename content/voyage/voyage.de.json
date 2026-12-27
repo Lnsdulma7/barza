@@ -1,0 +1,679 @@
+{
+  "version": "0.1.0",
+  "lang": "de",
+  "title": "Le voyage à travers l’Allemagne",
+  "note": "Voyage du monde allemand (folklore d’Allemagne, 8 étapes et 6 alliés tirés des maquettes figées par Léo le 2026-12-23). Répliques en allemand standard, tutoiement, niveau A2, relues par un relecteur indépendant (non natif). Les seuils d’XP sont ceux du voyage roumain.",
+  "reviewedAt": "2026-12-27",
+  "formatVersion": 3,
+  "sources": [
+    "fr"
+  ],
+  "stages": [
+    {
+      "id": "bremen",
+      "name": "Bremen",
+      "xp": 0,
+      "tagline": {
+        "fr": "la ville des musiciens",
+        "en": "the city of musicians"
+      },
+      "intro": {
+        "fr": "Brême, la place du marché et les ruelles du port. Greta te tend un colis : par ici commence la recherche de ton frère.",
+        "en": "Bremen, the market square and the harbor lanes. Greta hands you a parcel: this is where the search for your brother begins."
+      },
+      "allies": [
+        "greta"
+      ],
+      "greeting": {
+        "text": "Moin, ich bin Greta. Ich bringe Pakete mit dem Fahrrad.",
+        "fr": "Salut, je suis Greta. Je livre des colis à vélo.",
+        "ally": "greta"
+      },
+      "culture": {
+        "icon": "de-musikanten",
+        "title": {
+          "fr": "La clé de Brême",
+          "en": "The key of Bremen"
+        },
+        "sub": {
+          "fr": "la clé du blason, le port et le marché",
+          "en": "the key on the coat of arms, the harbor and the market"
+        }
+      },
+      "boss": {
+        "id": "igel",
+        "name": "Der Hase und der Igel",
+        "topic": {
+          "fr": "Buxtehude · nombres et heure",
+          "en": "Buxtehude · numbers and time"
+        }
+      }
+    },
+    {
+      "id": "hameln",
+      "name": "Hameln",
+      "xp": 1500,
+      "tagline": {
+        "fr": "la ville du joueur de flûte",
+        "en": "the city of the Pied Piper"
+      },
+      "intro": {
+        "fr": "Hamelin, sur les bords de la Weser. Emre sort ses pains du four : un grand oiseau est passé par ici.",
+        "en": "Hameln, on the banks of the Weser. Emre takes his loaves out of the oven: a big bird came through here."
+      },
+      "allies": [
+        "emre"
+      ],
+      "greeting": {
+        "text": "Guten Morgen! Das Brot ist noch warm.",
+        "fr": "Bonjour ! Le pain est encore chaud.",
+        "ally": "emre"
+      },
+      "culture": {
+        "icon": "de-ratten",
+        "title": {
+          "fr": "La flûte",
+          "en": "The flute"
+        },
+        "sub": {
+          "fr": "Hamelin, les rats et la Weser",
+          "en": "Hameln, the rats and the Weser"
+        }
+      },
+      "boss": {
+        "id": "till",
+        "name": "Till Eulenspiegel",
+        "topic": {
+          "fr": "Brunswick · impératif",
+          "en": "Brunswick · imperative"
+        }
+      }
+    },
+    {
+      "id": "harz",
+      "name": "Harz",
+      "xp": 4000,
+      "tagline": {
+        "fr": "le pays des sorcières",
+        "en": "the land of witches"
+      },
+      "intro": {
+        "fr": "Le Harz et le Brocken dans la brume. Ingrid conduit le petit train à vapeur vers le sommet.",
+        "en": "The Harz and the Brocken in the mist. Ingrid drives the little steam train up to the summit."
+      },
+      "allies": [
+        "ingrid"
+      ],
+      "greeting": {
+        "text": "Guten Tag! Ich fahre den Zug auf den Brocken.",
+        "fr": "Bonjour ! Je conduis le train vers le Brocken.",
+        "ally": "ingrid"
+      },
+      "culture": {
+        "icon": "de-hexe",
+        "title": {
+          "fr": "Le balai",
+          "en": "The broom"
+        },
+        "sub": {
+          "fr": "le Brocken et la nuit de Walpurgis",
+          "en": "the Brocken and Walpurgis Night"
+        }
+      },
+      "boss": {
+        "id": "heinzel",
+        "name": "Die Heinzelmännchen",
+        "topic": {
+          "fr": "Cologne · prétérit",
+          "en": "Cologne · simple past"
+        }
+      }
+    },
+    {
+      "id": "meissner",
+      "name": "Hoher Meißner",
+      "xp": 8000,
+      "tagline": {
+        "fr": "la montagne de Frau Holle",
+        "en": "Frau Holle’s mountain"
+      },
+      "intro": {
+        "fr": "Le Hoher Meißner et l’étang de Frau Holle. Ici, quand on secoue les oreillers, il neige.",
+        "en": "The Hoher Meißner and Frau Holle’s pond. Here, when the pillows are shaken, it snows."
+      },
+      "allies": [],
+      "greeting": {
+        "text": "Im Winter liegt hier viel Schnee. Frau Holle hat gut geschüttelt.",
+        "fr": "En hiver, il y a beaucoup de neige ici. Frau Holle a bien secoué.",
+        "ally": "ingrid"
+      },
+      "culture": {
+        "icon": "de-holle",
+        "title": {
+          "fr": "L’oreiller",
+          "en": "The pillow"
+        },
+        "sub": {
+          "fr": "Frau Holle, la neige et l’étang",
+          "en": "Frau Holle, the snow and the pond"
+        }
+      },
+      "boss": {
+        "id": "loreley",
+        "name": "Die Loreley",
+        "topic": {
+          "fr": "Vallée du Rhin · possessifs",
+          "en": "Rhine Valley · possessives"
+        }
+      }
+    },
+    {
+      "id": "lausitz",
+      "name": "Lausitz",
+      "xp": 13000,
+      "tagline": {
+        "fr": "le pays des Sorabes",
+        "en": "the Sorbian land"
+      },
+      "intro": {
+        "fr": "La Lusace, ses champs de lin et ses moulins. Milena peint des œufs : les corbeaux ne sont pas loin.",
+        "en": "Lusatia, its flax fields and its mills. Milena paints eggs: the ravens are not far."
+      },
+      "allies": [
+        "milena"
+      ],
+      "greeting": {
+        "text": "Hallo! Ich bin Milena und male Ostereier.",
+        "fr": "Salut ! Je suis Milena et je peins des œufs de Pâques.",
+        "ally": "milena"
+      },
+      "culture": {
+        "icon": "de-krabat",
+        "title": {
+          "fr": "Le moulin noir",
+          "en": "The black mill"
+        },
+        "sub": {
+          "fr": "Krabat, les corbeaux et les Sorabes",
+          "en": "Krabat, the ravens and the Sorbs"
+        }
+      },
+      "boss": {
+        "id": "mittag",
+        "name": "Die Mittagsfrau",
+        "topic": {
+          "fr": "Lusace · questions en W-",
+          "en": "Lusatia · W-questions"
+        }
+      }
+    },
+    {
+      "id": "schwarzwald",
+      "name": "Schwarzwald",
+      "xp": 19000,
+      "tagline": {
+        "fr": "la forêt des horloges",
+        "en": "the forest of clocks"
+      },
+      "intro": {
+        "fr": "La Forêt-Noire, ses sapins et ses vallées. Jochen répare un coucou dans son atelier.",
+        "en": "The Black Forest, its firs and its valleys. Jochen is repairing a cuckoo clock in his workshop."
+      },
+      "allies": [
+        "jochen"
+      ],
+      "greeting": {
+        "text": "Guten Tag, ich bin Jochen. Ich repariere Kuckucksuhren.",
+        "fr": "Bonjour, je suis Jochen. Je répare des horloges à coucou.",
+        "ally": "jochen"
+      },
+      "culture": {
+        "icon": "de-michel",
+        "title": {
+          "fr": "Le cœur en bocal",
+          "en": "The heart in a jar"
+        },
+        "sub": {
+          "fr": "le Holländer-Michel et les flotteurs de bois",
+          "en": "Holländer-Michel and the timber rafters"
+        }
+      },
+      "boss": {
+        "id": "krapp",
+        "name": "Der Nachtkrapp",
+        "topic": {
+          "fr": "Allemagne du Sud · nicht et kein",
+          "en": "Southern Germany · nicht and kein"
+        }
+      }
+    },
+    {
+      "id": "bayern",
+      "name": "Bayern",
+      "xp": 26000,
+      "tagline": {
+        "fr": "le pays des refuges",
+        "en": "the land of mountain huts"
+      },
+      "intro": {
+        "fr": "La Bavière, ses forêts et ses sentiers. Vroni t’accueille dans son refuge, où l’on parle du Wolpertinger.",
+        "en": "Bavaria, its forests and its trails. Vroni welcomes you to her hut, where people talk about the Wolpertinger."
+      },
+      "allies": [
+        "vroni"
+      ],
+      "greeting": {
+        "text": "Grüß dich, ich bin Vroni. Ich habe eine Berghütte.",
+        "fr": "Salut, je suis Vroni. J’ai un refuge de montagne.",
+        "ally": "vroni"
+      },
+      "culture": {
+        "icon": "de-wolper",
+        "title": {
+          "fr": "Les bois du Wolpertinger",
+          "en": "The Wolpertinger’s antlers"
+        },
+        "sub": {
+          "fr": "le lièvre à bois, la forêt et les chasseurs",
+          "en": "the antlered hare, the forest and the hunters"
+        }
+      },
+      "boss": {
+        "id": "klabauter",
+        "name": "Der Klabautermann",
+        "topic": {
+          "fr": "Mer du Nord · prépositions à cas fixe",
+          "en": "North Sea · prepositions with a fixed case"
+        }
+      }
+    },
+    {
+      "id": "watzmann",
+      "name": "Watzmann",
+      "xp": 34000,
+      "tagline": {
+        "fr": "le roi de pierre",
+        "en": "the stone king"
+      },
+      "intro": {
+        "fr": "Le Watzmann, face au Königssee. Vroni te montre le sommet : ton frère n’est plus très loin.",
+        "en": "The Watzmann, facing the Königssee. Vroni points to the summit: your brother is not far now."
+      },
+      "allies": [],
+      "greeting": {
+        "text": "Dein Bruder wartet am See. Ich habe ihn heute Morgen gesehen.",
+        "fr": "Ton frère t’attend au lac. Je l’ai vu ce matin.",
+        "ally": "vroni"
+      },
+      "culture": {
+        "icon": "de-watzmann",
+        "title": {
+          "fr": "Le pic couronné",
+          "en": "The crowned peak"
+        },
+        "sub": {
+          "fr": "le roi Watzmann et le Königssee",
+          "en": "King Watzmann and the Königssee"
+        }
+      },
+      "boss": {
+        "id": "butt",
+        "name": "Der Butt",
+        "topic": {
+          "fr": "Mer Baltique · verbes réfléchis",
+          "en": "Baltic Sea · reflexive verbs"
+        }
+      }
+    }
+  ],
+  "allies": [
+    {
+      "id": "greta",
+      "name": "Greta",
+      "age": {
+        "fr": "27 ans",
+        "en": "27 years old"
+      },
+      "place": {
+        "fr": "le bureau de coursiers, Brême",
+        "en": "the courier office, Bremen"
+      },
+      "bio": {
+        "fr": "Elle livre des colis à vélo et connaît chaque ruelle du port. Rapide et rieuse.",
+        "en": "She delivers parcels by bike and knows every lane of the harbor. Quick and cheerful."
+      },
+      "register": {
+        "fr": "Oral jeune et rapide, « Moin » pour saluer",
+        "en": "Young, quick speech, “Moin” as a greeting"
+      },
+      "grammar": {
+        "fr": "Présent, sein et haben",
+        "en": "Present tense, sein and haben"
+      },
+      "themes": {
+        "fr": "Vélo, port, ruelles, colis",
+        "en": "Bike, harbor, lanes, parcels"
+      },
+      "voice": {
+        "pitch": 1.15,
+        "rate": 1.05,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "Moin, ich bin Greta. Ich bringe Pakete mit dem Fahrrad.",
+          "fr": "Salut, je suis Greta. Je livre des colis à vélo."
+        },
+        {
+          "text": "Bremen ist klein, aber ich kenne jede Gasse.",
+          "fr": "Brême est petite, mais je connais chaque ruelle."
+        },
+        {
+          "text": "Ich habe zwei Fahrräder und ein Paket für dich.",
+          "fr": "J’ai deux vélos et un colis pour toi."
+        },
+        {
+          "text": "Wie heißt du? Woher kommst du?",
+          "fr": "Comment tu t’appelles ? D’où viens-tu ?"
+        },
+        {
+          "text": "Dein Bruder? Ein großer Vogel mit einem roten Schal war heute Morgen hier.",
+          "fr": "Ton frère ? Un grand oiseau avec une écharpe rouge était ici ce matin."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "emre",
+      "name": "Emre",
+      "age": {
+        "fr": "41 ans",
+        "en": "41 years old"
+      },
+      "place": {
+        "fr": "la boulangerie, Hamelin",
+        "en": "the bakery, Hameln"
+      },
+      "bio": {
+        "fr": "Boulanger, il se lève quand la ville dort encore. Chaleureux et généreux.",
+        "en": "A baker, he gets up while the town is still asleep. Warm and generous."
+      },
+      "register": {
+        "fr": "Oral chaleureux, phrases simples",
+        "en": "Warm speech, simple sentences"
+      },
+      "grammar": {
+        "fr": "Présent, verbes à particule",
+        "en": "Present tense, separable verbs"
+      },
+      "themes": {
+        "fr": "Pain, boulangerie, rue, matin",
+        "en": "Bread, bakery, street, morning"
+      },
+      "voice": {
+        "pitch": 0.95,
+        "rate": 0.95,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "Guten Morgen! Das Brot ist noch warm.",
+          "fr": "Bonjour ! Le pain est encore chaud."
+        },
+        {
+          "text": "Ich stehe um drei Uhr auf. Die Stadt schläft noch.",
+          "fr": "Je me lève à trois heures. La ville dort encore."
+        },
+        {
+          "text": "In Hameln hört man abends eine Flöte. Komm mit!",
+          "fr": "À Hamelin, on entend une flûte le soir. Viens avec moi !"
+        },
+        {
+          "text": "Nimm ein Stück Brot. Es ist ein Geschenk.",
+          "fr": "Prends un morceau de pain. C’est un cadeau."
+        },
+        {
+          "text": "Ein großer Vogel ist nach Süden geflogen. Er hatte es eilig.",
+          "fr": "Un grand oiseau est parti vers le sud. Il était pressé."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "ingrid",
+      "name": "Ingrid",
+      "age": {
+        "fr": "62 ans",
+        "en": "62 years old"
+      },
+      "place": {
+        "fr": "la gare du Brocken, Harz",
+        "en": "the Brocken station, Harz"
+      },
+      "bio": {
+        "fr": "Elle conduit le petit train à vapeur du Brocken depuis trente ans. Posée et pleine d’histoires.",
+        "en": "She has driven the little steam train to the Brocken for thirty years. Calm and full of stories."
+      },
+      "register": {
+        "fr": "Oral posé, de petites histoires",
+        "en": "Calm speech, little stories"
+      },
+      "grammar": {
+        "fr": "Perfekt, accusatif et datif",
+        "en": "Perfect tense, accusative and dative"
+      },
+      "themes": {
+        "fr": "Train à vapeur, montagne, neige, contes",
+        "en": "Steam train, mountain, snow, tales"
+      },
+      "voice": {
+        "pitch": 0.9,
+        "rate": 0.85,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "Guten Tag! Ich fahre den Zug auf den Brocken.",
+          "fr": "Bonjour ! Je conduis le train vers le Brocken."
+        },
+        {
+          "text": "Die Lokomotive ist sehr alt, aber sie fährt noch.",
+          "fr": "La locomotive est très vieille, mais elle roule encore."
+        },
+        {
+          "text": "Im Winter liegt hier viel Schnee. Frau Holle hat gut geschüttelt.",
+          "fr": "En hiver, il y a beaucoup de neige ici. Frau Holle a bien secoué."
+        },
+        {
+          "text": "Ich habe gestern einen großen Vogel gesehen. Er hat auf dem Bahnsteig gewartet.",
+          "fr": "Hier, j’ai vu un grand oiseau. Il attendait sur le quai."
+        },
+        {
+          "text": "Er hat nach dem Weg gefragt und ist nach Süden gefahren.",
+          "fr": "Il a demandé son chemin et il est parti vers le sud."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "milena",
+      "name": "Milena",
+      "age": {
+        "fr": "22 ans",
+        "en": "22 years old"
+      },
+      "place": {
+        "fr": "l’atelier d’œufs peints, Lusace",
+        "en": "the painted-egg workshop, Lusatia"
+      },
+      "bio": {
+        "fr": "Elle peint des œufs à la manière des Sorabes pour les fêtes de Pâques. Curieuse et enjouée.",
+        "en": "She paints eggs in the Sorbian way for Easter. Curious and playful."
+      },
+      "register": {
+        "fr": "Oral jeune et curieux",
+        "en": "Young, curious speech"
+      },
+      "grammar": {
+        "fr": "werden et verbes modaux",
+        "en": "werden and modal verbs"
+      },
+      "themes": {
+        "fr": "Œufs peints, traditions, Pâques, fêtes",
+        "en": "Painted eggs, traditions, Easter, festivals"
+      },
+      "voice": {
+        "pitch": 1.1,
+        "rate": 1.0,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "Hallo! Ich bin Milena und male Ostereier.",
+          "fr": "Salut ! Je suis Milena et je peins des œufs de Pâques."
+        },
+        {
+          "text": "Jedes Ei hat ein anderes Muster. Das ist Tradition.",
+          "fr": "Chaque œuf a un motif différent. C’est la tradition."
+        },
+        {
+          "text": "Ich will bald eine Ausstellung machen. Du musst kommen!",
+          "fr": "Je veux faire bientôt une exposition. Tu dois venir !"
+        },
+        {
+          "text": "Ich kann dir ein Ei malen. Was für ein Muster willst du?",
+          "fr": "Je peux te peindre un œuf. Quel motif veux-tu ?"
+        },
+        {
+          "text": "Ein großer Vogel ist zur Mühle geflogen. Dort wird er bestimmt warten.",
+          "fr": "Un grand oiseau a volé vers le moulin. Il y attendra sûrement."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "jochen",
+      "name": "Jochen",
+      "age": {
+        "fr": "55 ans",
+        "en": "55 years old"
+      },
+      "place": {
+        "fr": "l’atelier d’horlogerie, Forêt-Noire",
+        "en": "the clockmaker’s workshop, Black Forest"
+      },
+      "bio": {
+        "fr": "Horloger, il répare les coucous de toute la vallée. Précis et patient.",
+        "en": "A clockmaker, he repairs the cuckoo clocks of the whole valley. Precise and patient."
+      },
+      "register": {
+        "fr": "Oral précis et lent",
+        "en": "Precise, slow speech"
+      },
+      "grammar": {
+        "fr": "Adjectifs, comparatif et superlatif",
+        "en": "Adjectives, comparative and superlative"
+      },
+      "themes": {
+        "fr": "Horloges, coucous, atelier, vallée",
+        "en": "Clocks, cuckoos, workshop, valley"
+      },
+      "voice": {
+        "pitch": 0.85,
+        "rate": 0.85,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "Guten Tag, ich bin Jochen. Ich repariere Kuckucksuhren.",
+          "fr": "Bonjour, je suis Jochen. Je répare des horloges à coucou."
+        },
+        {
+          "text": "Diese Uhr ist älter als mein Großvater.",
+          "fr": "Cette horloge est plus vieille que mon grand-père."
+        },
+        {
+          "text": "Mein Kuckuck ist der lauteste im Tal.",
+          "fr": "Mon coucou est le plus bruyant de la vallée."
+        },
+        {
+          "text": "Langsam! Eine gute Uhr braucht Zeit.",
+          "fr": "Doucement ! Une bonne horloge demande du temps."
+        },
+        {
+          "text": "Ein großer Vogel hat nach der Uhrzeit gefragt. Dann ist er nach Süden geflogen.",
+          "fr": "Un grand oiseau a demandé l’heure. Puis il est parti vers le sud."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "vroni",
+      "name": "Vroni",
+      "age": {
+        "fr": "34 ans",
+        "en": "34 years old"
+      },
+      "place": {
+        "fr": "le refuge, Bavière",
+        "en": "the mountain hut, Bavaria"
+      },
+      "bio": {
+        "fr": "Gardienne d’un refuge de montagne, elle connaît chaque sentier et chaque orage. Directe et fiable.",
+        "en": "The keeper of a mountain hut, she knows every trail and every storm. Direct and reliable."
+      },
+      "register": {
+        "fr": "Oral direct de montagne",
+        "en": "Direct mountain speech"
+      },
+      "grammar": {
+        "fr": "Subordonnées, relatives, passif, Konjunktiv II",
+        "en": "Subordinate and relative clauses, passive, Konjunktiv II"
+      },
+      "themes": {
+        "fr": "Refuge, sentiers, météo, sommets",
+        "en": "Hut, trails, weather, summits"
+      },
+      "voice": {
+        "pitch": 1.05,
+        "rate": 0.95,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "Grüß dich, ich bin Vroni. Ich habe eine Berghütte.",
+          "fr": "Salut, je suis Vroni. J’ai un refuge de montagne."
+        },
+        {
+          "text": "Wenn das Wetter schlecht ist, bleibst du besser unten.",
+          "fr": "Quand le temps est mauvais, tu ferais mieux de rester en bas."
+        },
+        {
+          "text": "Die Hütte wurde vor hundert Jahren gebaut.",
+          "fr": "Le refuge a été construit il y a cent ans."
+        },
+        {
+          "text": "Ich wünschte, ich hätte mehr Zeit für die Berge.",
+          "fr": "J’aimerais avoir plus de temps pour les montagnes."
+        },
+        {
+          "text": "Dein Bruder wartet am See. Ich habe ihn heute Morgen gesehen.",
+          "fr": "Ton frère t’attend au lac. Je l’ai vu ce matin."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    }
+  ]
+}
