@@ -1,4 +1,4 @@
-// Conversation with an ally (Storklang v8).
+// Conversation with an ally (Barza v8).
 
 export const conversation = {
   quitter: 'Leave the conversation',

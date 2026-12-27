@@ -1,4 +1,4 @@
-// Fournisseur de la conversation libre (Storklang v8). L'app ne parle qu'à cette interface : le vrai serveur
+// Fournisseur de la conversation libre (Barza v8). L'app ne parle qu'à cette interface : le vrai serveur
 // (qui garde la clé du modèle, applique le plafond et retire tout identifiant) viendra s'y brancher plus tard.
 // En attendant, `simulatedProvider` répond sans réseau ni coût : il suit le script de la conversation guidée.
 import { gradeText, type Rng } from './quiz'

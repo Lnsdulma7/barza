@@ -1,4 +1,4 @@
-// Convertit un pack de contenu du format 1 au format 2 (Storklang v1). Idempotent : un pack déjà au
+// Convertit un pack de contenu du format 1 au format 2 (Barza v1). Idempotent : un pack déjà au
 // format 2 est rendu tel quel. Les textes sont recopiés SANS modification ; seule leur place change
 // (voir content/schema/pack-2.schema.json). Usage : npx tsx scripts/convert-content-v2.ts [fichier…]
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs'

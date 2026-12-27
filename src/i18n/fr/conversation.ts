@@ -1,4 +1,4 @@
-// Conversation avec un allié (Storklang v8) : conversation.* (écran), convReglages.* (Réglages), convTuile.* (accueil de Lire & parler).
+// Conversation avec un allié (Barza v8) : conversation.* (écran), convReglages.* (Réglages), convTuile.* (accueil de Lire & parler).
 // Les répliques de Bunica et les réponses sont du contenu (content/conversations/) ; ici, seulement l'interface.
 
 export const conversation = {

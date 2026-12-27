@@ -2,7 +2,7 @@
 // - 5 cœurs ; une erreur en exercice (quiz, grammaire, conjugaisons, boss) en coûte un, jamais en révision ;
 // - recharge seule : +1 toutes les 4 h, jusqu'à 5 ;
 // - avec Plus (décision de Léo du 2026-12-25) : 10 cœurs au lieu de 5, +1 toutes les 2 h, et 15 au plus avec les gains ;
-// - à 0 : UN quiz de récupération par jour (5 questions, 1 faute permise) = +2 cœurs (Storklang v3, choix de Léo du 2026-12-20) ;
+// - à 0 : UN quiz de récupération par jour (5 questions, 1 faute permise) = +2 cœurs (Barza v3, choix de Léo du 2026-12-20) ;
 // - au-delà de 5 seulement par le Jeu du jour (+2, une fois par jour) et les objets (v0.14), jusqu'à 10.
 // Les jeux bonus n'existent plus : `bonusDay` n'est conservé que pour lire les anciennes sauvegardes.
 import { plusActif } from './offre'

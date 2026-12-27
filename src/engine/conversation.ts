@@ -1,4 +1,4 @@
-// Conversation avec un allié (Storklang v8) : logique pure, sans écran ni réseau.
+// Conversation avec un allié (Barza v8) : logique pure, sans écran ni réseau.
 // Deux modes partagent le même déroulé de 10 échanges : « guidé » (réponses à choisir, hors-ligne, gratuit)
 // et « libre » (réponses écrites, jugées par une IA en ligne, avec un plafond par jour). Le code de l'IA est dans
 // conversation-ai.ts ; ici : le contenu, l'avancement, le mode à proposer et le plafond du jour.

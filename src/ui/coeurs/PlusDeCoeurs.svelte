@@ -50,7 +50,7 @@
 
   let h = $derived($heartsLive)
   const silent = silentLive()
-  // Le Jeu du jour de Vulpita rend aussi des cœurs (+2, une fois par jour) : proposé ici tant qu'il n'est pas gagné (Storklang v3).
+  // Le Jeu du jour de Vulpita rend aussi des cœurs (+2, une fois par jour) : proposé ici tant qu'il n'est pas gagné (Barza v3).
   let jeuOffert = $derived(!!h && minigameAvailable(h.state, dayKey(new Date())))
   /** On quitte l'exercice (la place est gardée comme avec « Quitter ») puis on ouvre le jeu. */
   function jouerJeu() {
@@ -122,7 +122,7 @@
       feedback('fin')
       phase = 'gagne'
     } else {
-      phase = 'pause' // un seul essai par jour (Storklang v3)
+      phase = 'pause' // un seul essai par jour (Barza v3)
     }
   }
 

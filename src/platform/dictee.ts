@@ -1,4 +1,4 @@
-// Dictée (Storklang v8) : reconnaissance vocale du téléphone, app Android seulement pour l'instant.
+// Dictée (Barza v8) : reconnaissance vocale du téléphone, app Android seulement pour l'instant.
 // Dans le navigateur on n'y touche pas : le service de dictée du navigateur peut envoyer l'audio à un tiers (choix de Léo, 2026-12-22).
 // Particularités du plugin Android (8.0.0) : `stop()` ne se résout jamais (on ne l'attend pas) et le service peut s'arrêter seul
 // (silence, erreur) : on surveille `isListening()` en plus de l'événement `listeningState`.

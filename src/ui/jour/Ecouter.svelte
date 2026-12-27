@@ -1,6 +1,6 @@
 <script lang="ts">
   import { getTargetLang } from '../../engine/langs'
-  // Temps 2a de la session du jour (Storklang v3, maquette validée) : la scène écoutée SANS texte, puis « Afficher le texte »
+  // Temps 2a de la session du jour (Barza v3, maquette validée) : la scène écoutée SANS texte, puis « Afficher le texte »
   // mène à la lecture (Scene.svelte). « Je ne peux pas écouter » passe directement à la lecture et le signale (onskip).
   import { onDestroy, onMount } from 'svelte'
   import { t } from '../../i18n'

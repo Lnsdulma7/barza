@@ -1,4 +1,4 @@
-// Journal d'écriture (Storklang v8) : journal.* (écrans du Journal). Les phrases de Bunica en roumain sont dans engine/journal.ts.
+// Journal d'écriture (Barza v8) : journal.* (écrans du Journal). Les phrases de Bunica en roumain sont dans engine/journal.ts.
 
 export const journal = {
   titre: 'Journal',

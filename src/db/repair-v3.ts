@@ -1,4 +1,4 @@
-// Rattrapage après la mise à niveau vers le schéma 3 (Storklang v1).
+// Rattrapage après la mise à niveau vers le schéma 3 (Barza v1).
 // Un onglet resté ouvert sur l'ancienne version peut encore écrire avec les anciens noms
 // (`#ro-fr`, `qcm-fr-ro`…) dans la base déjà convertie : Dexie 4 la rouvre en silence.
 // Pendant REPAIR_DAYS après la mise à niveau, chaque ouverture repasse donc les fonctions de
