@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.11 — 2026-12-27 — Allemand B2 : voyages, nature, sport, finances
+
+- Allemand B2 lot 4 : 4 packs (voyages, nature, sport, finances), 80 entrées (masqué).
+
 ## 0.285.10 — 2026-12-27 — Allemand : scènes et histoires B1
 
 - Allemand B1 : 8 scènes et 3 histoires, relues par un agent indépendant (masqué).
