@@ -1,0 +1,639 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.a2.travail",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Travail"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:travail",
+      "gram:passe"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 18 mots et expressions du travail (russe standard), 1 leçon (le passé) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 7 corrections (collègue m./f., féminin de vendeur, exemples du chef et des congés, règle du passé nuancée, indices d'infinitif dans les exercices) ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.travail.professiya",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "профессия",
+      "fr": "métier, profession",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Какая у тебя профессия?",
+          "fr": "Quel est ton métier ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.travail.uchitel",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "учитель",
+      "fr": "professeur, enseignant (homme)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "f": "учительница"
+      },
+      "examples": [
+        {
+          "text": "Я работаю учителем.",
+          "fr": "Je travaille comme enseignant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.travail.uchitelnitsa",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "учительница",
+      "fr": "professeure, enseignante",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Моя мама учительница.",
+          "fr": "Ma mère est enseignante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.travail.inzhener",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "инженер",
+      "fr": "ingénieur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мой брат инженер.",
+          "fr": "Mon frère est ingénieur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.travail.povar",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "повар",
+      "fr": "cuisinier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мой отец повар.",
+          "fr": "Mon père est cuisinier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.travail.prodavets",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "продавец",
+      "fr": "vendeur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "f": "продавщица"
+      },
+      "examples": [
+        {
+          "text": "Он продавец.",
+          "fr": "Il est vendeur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.travail.voditel",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "водитель",
+      "fr": "chauffeur, conducteur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мой дядя водитель.",
+          "fr": "Mon oncle est chauffeur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.travail.ofis",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "офис",
+      "fr": "bureau (le lieu de travail)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мой офис рядом.",
+          "fr": "Mon bureau est tout près."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.travail.kompaniya",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "компания",
+      "fr": "entreprise, société",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это большая компания.",
+          "fr": "C'est une grande entreprise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.travail.nachalnik",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "начальник",
+      "fr": "chef, supérieur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мой начальник в офисе.",
+          "fr": "Mon chef est au bureau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.travail.kollega",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "коллега",
+      "fr": "collègue (m. ou f.)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это мой коллега.",
+          "fr": "C'est mon collègue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.travail.zarplata",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "зарплата",
+      "fr": "salaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Зарплата хорошая.",
+          "fr": "Le salaire est bon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.travail.vstrecha",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "встреча",
+      "fr": "rendez-vous, réunion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Встреча завтра.",
+          "fr": "La réunion est demain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.travail.otpusk",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "отпуск",
+      "fr": "congés, vacances (du travail)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мой отпуск начинается завтра.",
+          "fr": "Mon congé commence demain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.travail.vchera",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "вчера",
+      "fr": "hier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Вчера я работал дома.",
+          "fr": "Hier, j'ai travaillé à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.travail.zanyat",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "занят",
+      "fr": "occupé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "занята"
+      },
+      "examples": [
+        {
+          "text": "Я сегодня занят.",
+          "fr": "Je suis occupé aujourd'hui."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.travail.kem-rabotaesh",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "Кем ты работаешь?",
+      "fr": "Quel est ton métier ? (littéralement : en tant que qui travailles-tu ?)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Привет! Кем ты работаешь?",
+          "fr": "Salut ! Quel est ton métier ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.travail.gde-rabotaesh",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "Где ты работаешь?",
+      "fr": "Où travailles-tu ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Привет! Где ты работаешь?",
+          "fr": "Salut ! Où travailles-tu ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.travail.ya-zanyat",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "Я сейчас занят.",
+      "fr": "Je suis occupé en ce moment.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Извините, я сейчас занят.",
+          "fr": "Excusez-moi, je suis occupé en ce moment."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.proshedshee",
+      "level": "A2",
+      "tags": [
+        "gram:passe"
+      ],
+      "fr": "Le passé : работал, работала, работали",
+      "title": {
+        "fr": "Le passé : работал, работала, работали"
+      },
+      "teaser": "работал · работала · работали",
+      "body": {
+        "fr": "- Au passé, le verbe russe **s'accorde avec le sujet en genre et en nombre**, comme un adjectif. Il n'y a pas de conjugaison par personne.\n- Pour la plupart des verbes en *-ть*, on retire *-ть* et on ajoute : **-л** (masculin), **-ла** (féminin), **-ло** (neutre), **-ли** (pluriel).\n- *работать* → *я работал* (un homme parle), *я работала* (une femme parle), *мы работали*.\n- *Быть* (être) fait *был, была, было, были* : *Вчера я был дома.*\n\n| | masculin | féminin | neutre | pluriel |\n|---|---|---|---|---|\n| *работать* | *работал* | *работала* | *работало* | *работали* |\n| *быть* | *был* | *была* | *было* | *были* |"
+      },
+      "idea": {
+        "fr": "En français, le passé composé change selon la personne (*j'ai travaillé*, *tu as travaillé*). En russe, c'est plus simple : on ne regarde que le genre et le nombre du sujet. Un homme dit *я работал*, une femme dit *я работала*."
+      },
+      "examples": [
+        {
+          "text": "Вчера я работал дома.",
+          "fr": "Hier, j'ai travaillé à la maison."
+        },
+        {
+          "text": "Мама работала в банке.",
+          "fr": "Maman a travaillé dans une banque."
+        },
+        {
+          "text": "Мы работали вчера.",
+          "fr": "Nous avons travaillé hier."
+        },
+        {
+          "text": "Вчера они были дома.",
+          "fr": "Hier, ils étaient à la maison."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne conjugue pas par personne : *ты работал* et *я работал* ont la même forme. Si c'est une femme qui parle, elle dit *я работала*. Quelques verbes sont irréguliers, comme *идти* (*шёл, шла*) : tu les verras plus tard."
+      },
+      "exercises": [
+        "ex.ru.past-01",
+        "ex.ru.past-02",
+        "ex.ru.past-03",
+        "ex.ru.past-04",
+        "ex.ru.past-05",
+        "ex.ru.past-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.past-01",
+      "level": "A2",
+      "tags": [
+        "gram:passe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au passé."
+      },
+      "prompt": "Мама {{работала}} дома. (работать)",
+      "fr": "Maman a travaillé à la maison.",
+      "accept": {
+        "1": [
+          "работала"
+        ]
+      },
+      "explain": {
+        "fr": "*Мама* est féminin : *работала*."
+      },
+      "see": [
+        "gram.ru.proshedshee"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.past-02",
+      "level": "A2",
+      "tags": [
+        "gram:passe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au passé."
+      },
+      "prompt": "Папа {{работал}} в банке. (работать)",
+      "fr": "Papa a travaillé dans une banque.",
+      "accept": {
+        "1": [
+          "работал"
+        ]
+      },
+      "explain": {
+        "fr": "*Папа* est masculin : *работал*."
+      },
+      "see": [
+        "gram.ru.proshedshee"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.past-03",
+      "level": "A2",
+      "tags": [
+        "gram:passe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au passé."
+      },
+      "prompt": "Мы {{работали}} вчера.",
+      "fr": "Nous avons travaillé hier.",
+      "accept": {
+        "1": [
+          "работали"
+        ]
+      },
+      "explain": {
+        "fr": "Pluriel : *-ли*."
+      },
+      "see": [
+        "gram.ru.proshedshee"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.past-04",
+      "level": "A2",
+      "tags": [
+        "gram:passe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au passé."
+      },
+      "prompt": "Вчера мама {{была}} дома. (быть)",
+      "fr": "Hier, maman était à la maison.",
+      "accept": {
+        "1": [
+          "была"
+        ]
+      },
+      "explain": {
+        "fr": "*Мама* est féminin : *была*."
+      },
+      "see": [
+        "gram.ru.proshedshee"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.past-05",
+      "level": "A2",
+      "tags": [
+        "gram:passe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au passé."
+      },
+      "prompt": "Вчера они {{были}} дома.",
+      "fr": "Hier, ils étaient à la maison.",
+      "accept": {
+        "1": [
+          "были"
+        ]
+      },
+      "explain": {
+        "fr": "Pluriel : *были*."
+      },
+      "see": [
+        "gram.ru.proshedshee"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.past-06",
+      "level": "A2",
+      "tags": [
+        "gram:passe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au passé."
+      },
+      "prompt": "Мой брат {{читал}} дома. (читать)",
+      "fr": "Mon frère a lu à la maison.",
+      "accept": {
+        "1": [
+          "читал"
+        ]
+      },
+      "explain": {
+        "fr": "*Брат* est masculin : *читал*."
+      },
+      "see": [
+        "gram.ru.proshedshee"
+      ]
+    }
+  ]
+}
