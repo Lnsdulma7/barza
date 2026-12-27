@@ -1,0 +1,827 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "it",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "it.core.a2.logement",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Logement"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:logement",
+      "gram:possessifs"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 28 mots et expressions du logement (italien standard, tu et Lei), 1 leçon (les possessifs) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : 3 erreurs corrigées (règle des parents sans article, traduction de sotto casa, id), améliorations notées ; doute consigné : condominio / palazzo."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.it.logement.affitto",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "affitto",
+      "fr": "loyer ; location",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Questo affitto è troppo alto.",
+          "fr": "Le loyer est trop élevé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.logement.appartamento",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "appartamento",
+      "fr": "appartement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Cerco un appartamento in centro.",
+          "fr": "Je cherche un appartement en centre-ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.logement.condominio",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "condominio",
+      "fr": "copropriété, immeuble",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Nel condominio abitano dieci famiglie.",
+          "fr": "Dix familles vivent dans l’immeuble."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.logement.vicino",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "vicino",
+      "fr": "voisin, voisine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il mio vicino è molto gentile.",
+          "fr": "Mon voisin est très gentil."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.logement.piano",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "piano",
+      "fr": "étage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Abito al terzo piano.",
+          "fr": "J’habite au troisième étage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.logement.ascensore",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "ascensore",
+      "fr": "ascenseur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Questo ascensore è rotto.",
+          "fr": "L’ascenseur est en panne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.logement.balcone",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "balcone",
+      "fr": "balcon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il balcone ha una bella vista.",
+          "fr": "Le balcon a une belle vue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.logement.giardino",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "giardino",
+      "fr": "jardin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "I bambini giocano in giardino.",
+          "fr": "Les enfants jouent dans le jardin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.logement.garage",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "garage",
+      "fr": "garage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il garage è sotto casa.",
+          "fr": "Le garage est en bas de chez moi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.logement.riscaldamento",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "riscaldamento",
+      "fr": "chauffage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il riscaldamento è acceso.",
+          "fr": "Le chauffage est allumé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.logement.bolletta",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "bolletta",
+      "fr": "facture (d’eau, d’électricité)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La bolletta della luce è alta.",
+          "fr": "La facture d’électricité est élevée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.logement.chiave",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "chiave",
+      "fr": "clé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ho perso la chiave.",
+          "fr": "J’ai perdu la clé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.logement.porta",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "porta",
+      "fr": "porte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La porta è aperta.",
+          "fr": "La porte est ouverte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.logement.finestra",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "finestra",
+      "fr": "fenêtre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Apro la finestra.",
+          "fr": "J’ouvre la fenêtre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.logement.scala",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "scala",
+      "fr": "escalier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La scala è stretta.",
+          "fr": "L’escalier est étroit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.logement.stanza",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "stanza",
+      "fr": "pièce, chambre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Questa stanza è luminosa.",
+          "fr": "Cette pièce est lumineuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.logement.mobile",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "mobile",
+      "fr": "meuble",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il mobile è di legno.",
+          "fr": "Le meuble est en bois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.logement.lavatrice",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "lavatrice",
+      "fr": "machine à laver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La lavatrice è in bagno.",
+          "fr": "La machine à laver est dans la salle de bains."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.logement.affittare",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "affittare",
+      "fr": "louer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Affitto un appartamento.",
+          "fr": "Je loue un appartement."
+        }
+      ],
+      "forms": {
+        "present": "affitto"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.logement.traslocare",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "traslocare",
+      "fr": "déménager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Trasloco a maggio.",
+          "fr": "Je déménage en mai."
+        }
+      ],
+      "forms": {
+        "present": "trasloco"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.logement.pulire",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "pulire",
+      "fr": "nettoyer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Pulisco la cucina ogni giorno.",
+          "fr": "Je nettoie la cuisine tous les jours."
+        }
+      ],
+      "forms": {
+        "present": "pulisco"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.logement.luminoso",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "luminoso",
+      "fr": "lumineux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "L'appartamento è luminoso.",
+          "fr": "L’appartement est lumineux."
+        }
+      ],
+      "forms": {
+        "f": "luminosa"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.logement.rumoroso",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "rumoroso",
+      "fr": "bruyant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "La strada è rumorosa.",
+          "fr": "La rue est bruyante."
+        }
+      ],
+      "forms": {
+        "f": "rumorosa"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.logement.affittasi",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "Affittasi appartamento.",
+      "fr": "Appartement à louer.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Sul portone c'è scritto: affittasi appartamento.",
+          "fr": "Sur la porte d’entrée, il est écrit : appartement à louer."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.logement.quanto-costa-l-affitto",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "Quanto costa l'affitto?",
+      "fr": "Combien coûte le loyer ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Scusi, quanto costa l'affitto al mese?",
+          "fr": "Excusez-moi, combien coûte le loyer par mois ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.logement.le-spese-sono-incluse",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "Le spese sono incluse?",
+      "fr": "Les charges sont-elles comprises ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "L'affitto è di seicento euro: le spese sono incluse?",
+          "fr": "Le loyer est de six cents euros : les charges sont-elles comprises ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.logement.abito-in-centro",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "Abito in centro.",
+      "fr": "J’habite en centre-ville.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Abito in centro, vicino alla stazione.",
+          "fr": "J’habite en centre-ville, près de la gare."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.logement.benvenuti-a-casa",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "Benvenuti a casa mia!",
+      "fr": "Bienvenue chez moi !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Entrate, benvenuti a casa mia!",
+          "fr": "Entrez, bienvenue chez moi !"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.it.possessivi",
+      "level": "A2",
+      "tags": [
+        "gram:possessifs"
+      ],
+      "fr": "Les possessifs : « il mio, la tua, i miei »",
+      "title": {
+        "fr": "Les possessifs : « il mio, la tua, i miei »"
+      },
+      "teaser": "il mio libro · la tua casa · i nostri amici",
+      "body": {
+        "fr": "- Le possessif **s’accorde avec l’objet possédé**, pas avec le possesseur : **mio, mia, miei, mie** ; **tuo, tua, tuoi, tue** ; **suo, sua, suoi, sue** ; **nostro, nostra, nostri, nostre** ; **vostro, vostra, vostri, vostre** ; **loro** (invariable).\n- Il est **précédé de l’article** : **il mio libro**, **la mia casa**, **i miei amici**, **le mie chiavi**.\n- **Exception** : avec un nom de parent au singulier, non modifié, **pas d’article** : **mia madre**, **tuo fratello**, **mio marito**. L’article revient au pluriel (**i miei fratelli**), avec un diminutif ou un nom qualifié (**la mia sorellina**, **la mia cara madre**) et avec **loro** (**la loro madre**).\n- **Loro** garde toujours l’article : **la loro casa**.\n- **Suo** veut dire « son, sa » (de lui ou d’elle) et aussi « votre » (forme de politesse **Suo / Sua**)."
+      },
+      "idea": {
+        "fr": "En français, *mon, ma, mes* s’accordent aussi avec l’objet (*ma maison*). L’italien fait pareil, avec en plus un article : **la mia casa**. L’article tombe devant un nom de parent au singulier : **mia madre**."
+      },
+      "examples": [
+        {
+          "text": "Questa è la mia casa.",
+          "fr": "Voici ma maison."
+        },
+        {
+          "text": "Mia madre abita qui.",
+          "fr": "Ma mère habite ici."
+        },
+        {
+          "text": "I miei amici arrivano alle otto.",
+          "fr": "Mes amis arrivent à huit heures."
+        },
+        {
+          "text": "Dov'è la tua chiave?",
+          "fr": "Où est ta clé ?"
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *il mio madre* : avec un parent au singulier, on dit **mia madre**. Et *suo* ne s’accorde pas avec le possesseur : **sua madre** = la mère de lui ou d’elle."
+      },
+      "exercises": [
+        "ex.it.pos-01",
+        "ex.it.pos-02",
+        "ex.it.pos-03",
+        "ex.it.pos-04",
+        "ex.it.pos-05",
+        "ex.it.pos-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.pos-01",
+      "level": "A2",
+      "tags": [
+        "gram:possessifs"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le possessif et l’article si besoin."
+      },
+      "prompt": "Questa è {{la mia}} casa.",
+      "fr": "Voici ma maison.",
+      "accept": {
+        "1": [
+          "la mia"
+        ]
+      },
+      "explain": {
+        "fr": "*Casa* est féminin : *la mia*."
+      },
+      "see": [
+        "gram.it.possessivi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.pos-02",
+      "level": "A2",
+      "tags": [
+        "gram:possessifs"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le possessif et l’article si besoin."
+      },
+      "prompt": "{{Mia}} madre abita qui.",
+      "fr": "Ma mère habite ici.",
+      "accept": {
+        "1": [
+          "Mia",
+          "mia"
+        ]
+      },
+      "explain": {
+        "fr": "Sans article avec un parent au singulier : donc *mia* (et non *la mia*)."
+      },
+      "see": [
+        "gram.it.possessivi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.pos-03",
+      "level": "A2",
+      "tags": [
+        "gram:possessifs"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le possessif et l’article si besoin."
+      },
+      "prompt": "{{I miei}} amici arrivano alle otto.",
+      "fr": "Mes amis arrivent à huit heures.",
+      "accept": {
+        "1": [
+          "I miei",
+          "i miei"
+        ]
+      },
+      "explain": {
+        "fr": "*Amici* est masculin pluriel : *i miei*."
+      },
+      "see": [
+        "gram.it.possessivi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.pos-04",
+      "level": "A2",
+      "tags": [
+        "gram:possessifs"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le possessif et l’article si besoin."
+      },
+      "prompt": "Dov'è {{la tua}} chiave?",
+      "fr": "Où est ta clé ?",
+      "accept": {
+        "1": [
+          "la tua"
+        ]
+      },
+      "explain": {
+        "fr": "*Chiave* est féminin : *la tua*."
+      },
+      "see": [
+        "gram.it.possessivi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.pos-05",
+      "level": "A2",
+      "tags": [
+        "gram:possessifs"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le possessif et l’article si besoin."
+      },
+      "prompt": "Il {{nostro}} appartamento è luminoso.",
+      "fr": "Notre appartement est lumineux.",
+      "accept": {
+        "1": [
+          "nostro"
+        ]
+      },
+      "explain": {
+        "fr": "*Appartamento* est masculin singulier : *nostro*."
+      },
+      "see": [
+        "gram.it.possessivi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.pos-06",
+      "level": "A2",
+      "tags": [
+        "gram:possessifs"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le possessif et l’article si besoin."
+      },
+      "prompt": "{{La loro}} casa è grande.",
+      "fr": "Leur maison est grande.",
+      "accept": {
+        "1": [
+          "La loro",
+          "la loro"
+        ]
+      },
+      "explain": {
+        "fr": "*Loro* garde l’article : *la loro*."
+      },
+      "see": [
+        "gram.it.possessivi"
+      ]
+    }
+  ]
+}
