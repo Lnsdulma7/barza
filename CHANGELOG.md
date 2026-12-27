@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.288.2 — 2026-12-27 — Allemand A2 : verbes, adjectifs, lieu et politesse
+
+- Allemand : 108 entrées A2 (verbes du quotidien, adjectifs, lieu et direction, modaux et politesse). Relecture indépendante (agent relecteur, non natif).
+
 ## 0.288.1 — 2026-12-27 — Allemand B1 : lot 6
 
 - Allemand B1 lot 6 : 3 packs (verbes avec préposition, adverbes, qualités et émotions), 88 entrées, relus par un agent indépendant.
