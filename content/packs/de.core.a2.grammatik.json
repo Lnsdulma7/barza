@@ -1,0 +1,841 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.a2.grammatik",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Grammaire : impératif, questions, négation, réfléchis"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:grammaire"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création de 4 leçons (impératif, questions en W-, négation, verbes réfléchis) et 24 exercices. Relecture indépendante (agent relecteur, non natif) : 2 erreurs de règle corrigées (place du pronom réfléchi, impératif de lesen), 6 améliorations appliquées ; doute : plusieurs mots interrogatifs possibles sans la traduction française."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "lesson",
+      "id": "gram.de.imperativ",
+      "level": "A2",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "fr": "L’impératif : « Komm! », « Nimm! »",
+      "title": {
+        "fr": "L’impératif : « Komm! », « Nimm! »"
+      },
+      "teaser": "Komm bitte her!",
+      "body": {
+        "fr": "- À la forme **du**, on prend le verbe sans *-st* et sans pronom : *Komm!* *Mach!*\n- Les verbes qui changent *e* en *i* ou *ie* le gardent : *Nimm!* *Gib!* *Lies!* Pas de tréma : *Fahr!*\n- À la forme **ihr**, le verbe garde sa forme : *Kommt!*\n- À la forme **Sie**, le verbe vient avant le pronom : *Kommen Sie!*\n\n| | *kommen* | *nehmen* | *sein* |\n|---|---|---|---|\n| *du* | *Komm!* | *Nimm!* | *Sei!* |\n| *ihr* | *Kommt!* | *Nehmt!* | *Seid!* |\n| *Sie* | *Kommen Sie!* | *Nehmen Sie!* | *Seien Sie!* |"
+      },
+      "idea": {
+        "fr": "En français, *viens* ou *prends* sont des ordres sans pronom, comme en allemand. Avec **du**, on enlève la terminaison : **Komm!** Avec **Sie**, on garde le pronom après le verbe : **Kommen Sie!**"
+      },
+      "examples": [
+        {
+          "text": "Komm bitte her!",
+          "fr": "Viens ici, s’il te plaît !"
+        },
+        {
+          "text": "Nimm den Zug!",
+          "fr": "Prends le train !"
+        },
+        {
+          "text": "Seid leise!",
+          "fr": "Soyez silencieux !"
+        },
+        {
+          "text": "Kommen Sie herein!",
+          "fr": "Entrez !"
+        }
+      ],
+      "pitfall": {
+        "fr": "Les verbes séparables envoient leur préfixe à la fin : *Mach das Fenster zu!* Et *sein* fait *Sei!* (pas *Bist!*)."
+      },
+      "exercises": [
+        "ex.de.imp-01",
+        "ex.de.imp-02",
+        "ex.de.imp-03",
+        "ex.de.imp-04",
+        "ex.de.imp-05",
+        "ex.de.imp-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.imp-01",
+      "level": "A2",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque (impératif)."
+      },
+      "prompt": "Du bist zu laut. {{Sei}} bitte leise!",
+      "fr": "Tu es trop bruyant. Sois silencieux, s’il te plaît !",
+      "accept": {
+        "1": [
+          "Sei",
+          "sei"
+        ]
+      },
+      "explain": {
+        "fr": "Impératif de *sein* avec *du* : *sei*."
+      },
+      "see": [
+        "gram.de.imperativ"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.imp-02",
+      "level": "A2",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque (impératif)."
+      },
+      "prompt": "Tim, {{nimm}} den Bus, das ist schneller!",
+      "fr": "Tim, prends le bus, c’est plus rapide !",
+      "accept": {
+        "1": [
+          "nimm"
+        ]
+      },
+      "explain": {
+        "fr": "*Nehmen* garde le changement *e* en *i* : *nimm*."
+      },
+      "see": [
+        "gram.de.imperativ"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.imp-03",
+      "level": "A2",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque (impératif)."
+      },
+      "prompt": "Kinder, {{kommt}} bitte zum Essen!",
+      "fr": "Les enfants, venez manger, s’il vous plaît !",
+      "accept": {
+        "1": [
+          "kommt"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *ihr* : *kommt*."
+      },
+      "see": [
+        "gram.de.imperativ"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.imp-04",
+      "level": "A2",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque (impératif)."
+      },
+      "prompt": "{{Kommen}} Sie bitte herein!",
+      "fr": "Entrez, s’il vous plaît !",
+      "accept": {
+        "1": [
+          "Kommen",
+          "kommen"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *Sie*, le verbe est devant le pronom : *Kommen Sie*."
+      },
+      "see": [
+        "gram.de.imperativ"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.imp-05",
+      "level": "A2",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque (impératif)."
+      },
+      "prompt": "Mach das Fenster {{zu}}!",
+      "fr": "Ferme la fenêtre !",
+      "accept": {
+        "1": [
+          "zu"
+        ]
+      },
+      "explain": {
+        "fr": "*Zumachen* est séparable : *zu* part à la fin."
+      },
+      "see": [
+        "gram.de.imperativ"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.imp-06",
+      "level": "A2",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque (impératif)."
+      },
+      "prompt": "Lies den Text und {{sprich}} laut!",
+      "fr": "Lis le texte et parle fort !",
+      "accept": {
+        "1": [
+          "sprich"
+        ]
+      },
+      "explain": {
+        "fr": "*Sprechen* devient *sprich* à l’impératif."
+      },
+      "see": [
+        "gram.de.imperativ"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.de.w-fragen",
+      "level": "A2",
+      "tags": [
+        "gram:question"
+      ],
+      "fr": "Les questions en W-",
+      "title": {
+        "fr": "Les questions en W-"
+      },
+      "teaser": "Wo wohnst du?",
+      "body": {
+        "fr": "- Les questions en **W-** commencent par un mot interrogatif ; le **verbe conjugué** est en **2ᵉ position** : *Wo wohnst du?*\n- Pour une question **oui ou non**, le verbe passe en **1ʳᵉ position** : *Wohnst du in Berlin?*\n\n| mot | sens | exemple |\n|---|---|---|\n| *wer* | qui | *Wer ist das?* |\n| *was* | quoi | *Was machst du?* |\n| *wo* | où (on est) | *Wo wohnst du?* |\n| *woher* | d’où | *Woher kommst du?* |\n| *wohin* | où (on va) | *Wohin gehst du?* |\n| *wann* | quand | *Wann kommst du?* |\n| *wie* | comment | *Wie heißt du?* |\n| *warum* | pourquoi | *Warum lernst du Deutsch?* |"
+      },
+      "idea": {
+        "fr": "Le français dit **où** pour le lieu et pour la direction. L’allemand sépare : **wo** (là où l’on est), **woher** (d’où l’on vient) et **wohin** (là où l’on va). Le verbe conjugué reste en 2ᵉ position."
+      },
+      "examples": [
+        {
+          "text": "Wo wohnst du?",
+          "fr": "Où habites-tu ?"
+        },
+        {
+          "text": "Woher kommst du?",
+          "fr": "D’où viens-tu ?"
+        },
+        {
+          "text": "Wohin gehst du?",
+          "fr": "Où vas-tu ?"
+        },
+        {
+          "text": "Warum lernst du Deutsch?",
+          "fr": "Pourquoi apprends-tu l’allemand ?"
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne confonds pas *wo* (où on est) et *wohin* (vers où on va) : *Wo bist du?* mais *Wohin gehst du?*"
+      },
+      "exercises": [
+        "ex.de.wfrage-01",
+        "ex.de.wfrage-02",
+        "ex.de.wfrage-03",
+        "ex.de.wfrage-04",
+        "ex.de.wfrage-05",
+        "ex.de.wfrage-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.wfrage-01",
+      "level": "A2",
+      "tags": [
+        "gram:question"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot interrogatif."
+      },
+      "prompt": "{{Wo}} wohnst du?",
+      "fr": "Où habites-tu ?",
+      "accept": {
+        "1": [
+          "Wo",
+          "wo"
+        ]
+      },
+      "explain": {
+        "fr": "On demande le lieu où l’on est : *wo*."
+      },
+      "see": [
+        "gram.de.w-fragen"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.wfrage-02",
+      "level": "A2",
+      "tags": [
+        "gram:question"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot interrogatif."
+      },
+      "prompt": "{{Woher}} kommst du?",
+      "fr": "D’où viens-tu ?",
+      "accept": {
+        "1": [
+          "Woher",
+          "woher"
+        ]
+      },
+      "explain": {
+        "fr": "On demande l’origine : *woher*."
+      },
+      "see": [
+        "gram.de.w-fragen"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.wfrage-03",
+      "level": "A2",
+      "tags": [
+        "gram:question"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot interrogatif."
+      },
+      "prompt": "{{Wohin}} gehst du heute?",
+      "fr": "Où vas-tu aujourd’hui ?",
+      "accept": {
+        "1": [
+          "Wohin",
+          "wohin"
+        ]
+      },
+      "explain": {
+        "fr": "On demande la direction : *wohin*."
+      },
+      "see": [
+        "gram.de.w-fragen"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.wfrage-04",
+      "level": "A2",
+      "tags": [
+        "gram:question"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot interrogatif."
+      },
+      "prompt": "{{Wann}} kommt der Zug?",
+      "fr": "Quand le train arrive-t-il ?",
+      "accept": {
+        "1": [
+          "Wann",
+          "wann"
+        ]
+      },
+      "explain": {
+        "fr": "On demande le moment : *wann*."
+      },
+      "see": [
+        "gram.de.w-fragen"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.wfrage-05",
+      "level": "A2",
+      "tags": [
+        "gram:question"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot interrogatif."
+      },
+      "prompt": "{{Warum}} lernst du Deutsch?",
+      "fr": "Pourquoi apprends-tu l’allemand ?",
+      "accept": {
+        "1": [
+          "Warum",
+          "warum"
+        ]
+      },
+      "explain": {
+        "fr": "On demande la raison : *warum*."
+      },
+      "see": [
+        "gram.de.w-fragen"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.wfrage-06",
+      "level": "A2",
+      "tags": [
+        "gram:question"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot interrogatif."
+      },
+      "prompt": "{{Wer}} ist das? – Das ist mein Bruder.",
+      "fr": "Qui est-ce ? – C’est mon frère.",
+      "accept": {
+        "1": [
+          "Wer",
+          "wer"
+        ]
+      },
+      "explain": {
+        "fr": "On demande la personne : *wer*."
+      },
+      "see": [
+        "gram.de.w-fragen"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.de.negation",
+      "level": "A2",
+      "tags": [
+        "gram:negation"
+      ],
+      "fr": "La négation : « nicht » et « kein »",
+      "title": {
+        "fr": "La négation : « nicht » et « kein »"
+      },
+      "teaser": "Ich habe kein Auto.",
+      "body": {
+        "fr": "- **Kein** sert à nier un **nom** introduit par *ein* ou sans article : *Ich habe kein Auto.* On ne dit jamais *nicht ein*.\n- **Nicht** nie le **verbe**, un **adjectif**, un adverbe ou un nom avec **article défini** ou **possessif** : *Ich komme nicht.* *Das ist nicht gut.* *Ich mag das Auto nicht.*\n- *Kein* se décline comme *ein*.\n\n| | masculin | féminin | neutre | pluriel |\n|---|---|---|---|---|\n| nominatif | *kein Hund* | *keine Katze* | *kein Auto* | *keine Kinder* |\n| accusatif | *keinen Hund* | *keine Katze* | *kein Auto* | *keine Kinder* |"
+      },
+      "idea": {
+        "fr": "En français, *ne … pas* et *pas de* sont proches. En allemand, on choisit : **kein** devant un nom sans article défini (*pas de voiture*), **nicht** pour tout le reste (*pas venir*, *pas bon*)."
+      },
+      "examples": [
+        {
+          "text": "Ich habe kein Auto.",
+          "fr": "Je n’ai pas de voiture."
+        },
+        {
+          "text": "Ich komme nicht.",
+          "fr": "Je ne viens pas."
+        },
+        {
+          "text": "Das ist nicht gut.",
+          "fr": "Ce n’est pas bon."
+        },
+        {
+          "text": "Er hat keinen Hund.",
+          "fr": "Il n’a pas de chien."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *nicht ein Auto* : c’est *kein Auto*. Et au masculin accusatif, *kein* devient *keinen* : *Er hat keinen Hund.*"
+      },
+      "exercises": [
+        "ex.de.neg-01",
+        "ex.de.neg-02",
+        "ex.de.neg-03",
+        "ex.de.neg-04",
+        "ex.de.neg-05",
+        "ex.de.neg-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.neg-01",
+      "level": "A2",
+      "tags": [
+        "gram:negation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « nicht » ou la bonne forme de « kein »."
+      },
+      "prompt": "Ich habe {{kein}} Auto.",
+      "fr": "Je n’ai pas de voiture.",
+      "accept": {
+        "1": [
+          "kein"
+        ]
+      },
+      "explain": {
+        "fr": "Un nom neutre sans article : *kein*."
+      },
+      "see": [
+        "gram.de.negation"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.neg-02",
+      "level": "A2",
+      "tags": [
+        "gram:negation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « nicht » ou la bonne forme de « kein »."
+      },
+      "prompt": "Ich komme heute {{nicht}}.",
+      "fr": "Je ne viens pas aujourd’hui.",
+      "accept": {
+        "1": [
+          "nicht"
+        ]
+      },
+      "explain": {
+        "fr": "On nie le verbe : *nicht*."
+      },
+      "see": [
+        "gram.de.negation"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.neg-03",
+      "level": "A2",
+      "tags": [
+        "gram:negation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « nicht » ou la bonne forme de « kein »."
+      },
+      "prompt": "Das ist {{nicht}} gut.",
+      "fr": "Ce n’est pas bon.",
+      "accept": {
+        "1": [
+          "nicht"
+        ]
+      },
+      "explain": {
+        "fr": "On nie un adjectif : *nicht*."
+      },
+      "see": [
+        "gram.de.negation"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.neg-04",
+      "level": "A2",
+      "tags": [
+        "gram:negation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « nicht » ou la bonne forme de « kein »."
+      },
+      "prompt": "Er hat {{keinen}} Hund.",
+      "fr": "Il n’a pas de chien.",
+      "accept": {
+        "1": [
+          "keinen"
+        ]
+      },
+      "explain": {
+        "fr": "*Hund* est masculin à l’accusatif : *keinen*."
+      },
+      "see": [
+        "gram.de.negation"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.neg-05",
+      "level": "A2",
+      "tags": [
+        "gram:negation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « nicht » ou la bonne forme de « kein »."
+      },
+      "prompt": "Wir haben {{keine}} Zeit.",
+      "fr": "Nous n’avons pas de temps.",
+      "accept": {
+        "1": [
+          "keine"
+        ]
+      },
+      "explain": {
+        "fr": "*Zeit* est féminin, sans article : *keine*."
+      },
+      "see": [
+        "gram.de.negation"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.neg-06",
+      "level": "A2",
+      "tags": [
+        "gram:negation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « nicht » ou la bonne forme de « kein »."
+      },
+      "prompt": "Ich mag das Auto {{nicht}}.",
+      "fr": "Je n’aime pas la voiture.",
+      "accept": {
+        "1": [
+          "nicht"
+        ]
+      },
+      "explain": {
+        "fr": "Avec l’article défini *das*, on utilise *nicht*."
+      },
+      "see": [
+        "gram.de.negation"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.de.reflexiv",
+      "level": "A2",
+      "tags": [
+        "gram:reflexif"
+      ],
+      "fr": "Les verbes réfléchis : « sich waschen »",
+      "title": {
+        "fr": "Les verbes réfléchis : « sich waschen »"
+      },
+      "teaser": "Ich wasche mich jeden Morgen.",
+      "body": {
+        "fr": "- Un verbe **réfléchi** a un pronom qui reprend le sujet : *Ich wasche **mich**.*\n- Le pronom suit le verbe conjugué ; si le sujet est un pronom placé après le verbe, le réfléchi vient après ce sujet : *Heute treffen wir uns.*\n\n| sujet | pronom |\n|---|---|\n| *ich* | *mich* |\n| *du* | *dich* |\n| *er / sie / es* | *sich* |\n| *wir* | *uns* |\n| *ihr* | *euch* |\n| *sie / Sie* | *sich* |\n\n- L’infinitif porte *sich* : *sich freuen*, *sich setzen*, *sich treffen*."
+      },
+      "idea": {
+        "fr": "Le français dit *je me lave*, *il s’assoit*. L’allemand fait pareil avec **mich, dich, sich…** Le pronom **change avec la personne** : *ich wasche mich*, *du wäschst dich*, *wir waschen uns*."
+      },
+      "examples": [
+        {
+          "text": "Ich wasche mich jeden Morgen.",
+          "fr": "Je me lave chaque matin."
+        },
+        {
+          "text": "Du freust dich auf den Urlaub.",
+          "fr": "Tu te réjouis des vacances."
+        },
+        {
+          "text": "Wir treffen uns um acht.",
+          "fr": "Nous nous retrouvons à huit heures."
+        },
+        {
+          "text": "Sie setzt sich auf das Sofa.",
+          "fr": "Elle s’assoit sur le canapé."
+        }
+      ],
+      "pitfall": {
+        "fr": "Le pronom réfléchi change avec la personne : *du freust **dich***, pas *du freust sich*. À la 3ᵉ personne, c’est toujours *sich*."
+      },
+      "exercises": [
+        "ex.de.refl-01",
+        "ex.de.refl-02",
+        "ex.de.refl-03",
+        "ex.de.refl-04",
+        "ex.de.refl-05",
+        "ex.de.refl-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.refl-01",
+      "level": "A2",
+      "tags": [
+        "gram:reflexif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon pronom réfléchi."
+      },
+      "prompt": "Ich wasche {{mich}} jeden Morgen.",
+      "fr": "Je me lave chaque matin.",
+      "accept": {
+        "1": [
+          "mich"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *ich* : *mich*."
+      },
+      "see": [
+        "gram.de.reflexiv"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.refl-02",
+      "level": "A2",
+      "tags": [
+        "gram:reflexif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon pronom réfléchi."
+      },
+      "prompt": "Du freust {{dich}} auf den Urlaub.",
+      "fr": "Tu te réjouis des vacances.",
+      "accept": {
+        "1": [
+          "dich"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *du* : *dich*."
+      },
+      "see": [
+        "gram.de.reflexiv"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.refl-03",
+      "level": "A2",
+      "tags": [
+        "gram:reflexif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon pronom réfléchi."
+      },
+      "prompt": "Er setzt {{sich}} aufs Sofa.",
+      "fr": "Il s’assoit sur le canapé.",
+      "accept": {
+        "1": [
+          "sich"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *er* : *sich*."
+      },
+      "see": [
+        "gram.de.reflexiv"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.refl-04",
+      "level": "A2",
+      "tags": [
+        "gram:reflexif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon pronom réfléchi."
+      },
+      "prompt": "Wir treffen {{uns}} um acht Uhr.",
+      "fr": "Nous nous retrouvons à huit heures.",
+      "accept": {
+        "1": [
+          "uns"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *wir* : *uns*."
+      },
+      "see": [
+        "gram.de.reflexiv"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.refl-05",
+      "level": "A2",
+      "tags": [
+        "gram:reflexif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon pronom réfléchi."
+      },
+      "prompt": "Ihr freut {{euch}} auf das Wochenende.",
+      "fr": "Vous vous réjouissez du week-end.",
+      "accept": {
+        "1": [
+          "euch"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *ihr* : *euch*."
+      },
+      "see": [
+        "gram.de.reflexiv"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.refl-06",
+      "level": "A2",
+      "tags": [
+        "gram:reflexif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon pronom réfléchi."
+      },
+      "prompt": "Meine Eltern interessieren {{sich}} für Musik.",
+      "fr": "Mes parents s’intéressent à la musique.",
+      "accept": {
+        "1": [
+          "sich"
+        ]
+      },
+      "explain": {
+        "fr": "Avec un sujet à la 3ᵉ personne : *sich*."
+      },
+      "see": [
+        "gram.de.reflexiv"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.282.3 — 2026-12-27 — Allemand : boss de grammaire et pack Grammaire A2
+
+- Allemand (caché) : 8 boss de grammaire jouables et 4 leçons (impératif, questions en W-, négation, verbes réfléchis), relecture indépendante
+
 ## 0.282.2 — 2026-12-27 — Allemand : 14 scènes et 4 histoires A1
 
 - Allemand (caché) : 14 scènes de la session du jour et 4 histoires A1 avec les alliés allemands, relecture indépendante
