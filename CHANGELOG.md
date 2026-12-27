@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.287.22 — 2026-12-27 — Italien C1 : 16 packs (C1 à 616 mots)
+
+- Italien C1 : droit, économie, abstrait, lexique soutenu, science, lettres, politique internationale, psychologie, management, art, idiomes, traditions, presse, adjectifs, société (616 mots, relecture indépendante)
+
 ## 0.287.21 — 2026-12-27 — Roumain C1 : vocabulaire
 
 - Vocabulaire roumain C1 : 8 packs, environ 630 entrées, relus par un agent indépendant.
