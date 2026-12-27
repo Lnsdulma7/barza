@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.17 — 2026-12-27 — Italien : packs B2 Urbanisme, Psychologie et Actualité
+
+- Trois packs B2 en italien (61 entrées) avec une leçon (hypothèse irréelle passée) ; relus par un agent indépendant. L'italien reste caché.
+
 ## 0.285.16 — 2026-12-27 — Allemand : ouverture dans l'app
 
 - L'allemand devient une langue apprenable (Réglages, premier lancement) : défis des alliés, réactions de Barza, échelle du test de niveau, Profil, audit des langues avec fr/de et en/de. Contenu A1 à B2 relu par un agent indépendant.
