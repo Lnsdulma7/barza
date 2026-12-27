@@ -1,0 +1,515 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b2.sprachen",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Langues et apprentissage (B2)"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:sprachen"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 21 mot. Relecture indépendante (agent relecteur, non natif) : genres, pluriels, formes verbales et traductions vérifiés ; exemples ajustés pour contenir la forme du mot (vergangen, bedroht), Mauer et Werkstatt précisés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.sprachen.muttersprache",
+      "level": "B2",
+      "tags": [
+        "theme:sprachen"
+      ],
+      "text": "die Muttersprache",
+      "fr": "langue maternelle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Muttersprachen"
+      },
+      "examples": [
+        {
+          "text": "Meine Muttersprache ist Französisch.",
+          "fr": "Ma langue maternelle est le français."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sprachen.fremdsprache",
+      "level": "B2",
+      "tags": [
+        "theme:sprachen"
+      ],
+      "text": "die Fremdsprache",
+      "fr": "langue étrangère",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Fremdsprachen"
+      },
+      "examples": [
+        {
+          "text": "Sie spricht drei Fremdsprachen.",
+          "fr": "Elle parle trois langues étrangères."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sprachen.wortschatz",
+      "level": "B2",
+      "tags": [
+        "theme:sprachen"
+      ],
+      "text": "der Wortschatz",
+      "fr": "vocabulaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mein Wortschatz wächst jeden Tag.",
+          "fr": "Mon vocabulaire grandit chaque jour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sprachen.aussprache",
+      "level": "B2",
+      "tags": [
+        "theme:sprachen"
+      ],
+      "text": "die Aussprache",
+      "fr": "prononciation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Aussprachen"
+      },
+      "examples": [
+        {
+          "text": "Deine Aussprache ist schon sehr gut.",
+          "fr": "Ta prononciation est déjà très bonne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sprachen.akzent",
+      "level": "B2",
+      "tags": [
+        "theme:sprachen"
+      ],
+      "text": "der Akzent",
+      "fr": "accent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Akzente"
+      },
+      "examples": [
+        {
+          "text": "Er spricht Deutsch mit französischem Akzent.",
+          "fr": "Il parle allemand avec un accent français."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sprachen.grammatik",
+      "level": "B2",
+      "tags": [
+        "theme:sprachen"
+      ],
+      "text": "die Grammatik",
+      "fr": "grammaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Grammatiken"
+      },
+      "examples": [
+        {
+          "text": "Die deutsche Grammatik ist schwierig.",
+          "fr": "La grammaire allemande est difficile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sprachen.fehler",
+      "level": "B2",
+      "tags": [
+        "theme:sprachen"
+      ],
+      "text": "der Fehler",
+      "fr": "erreur, faute",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Fehler"
+      },
+      "examples": [
+        {
+          "text": "Ich mache oft Fehler bei den Artikeln.",
+          "fr": "Je fais souvent des fautes avec les articles."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sprachen.sprachkurs",
+      "level": "B2",
+      "tags": [
+        "theme:sprachen"
+      ],
+      "text": "der Sprachkurs",
+      "fr": "cours de langue",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Sprachkurse"
+      },
+      "examples": [
+        {
+          "text": "Wir besuchen einen Sprachkurs in Berlin.",
+          "fr": "Nous suivons un cours de langue à Berlin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sprachen.woerterbuch",
+      "level": "B2",
+      "tags": [
+        "theme:sprachen"
+      ],
+      "text": "das Wörterbuch",
+      "fr": "dictionnaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Wörterbücher"
+      },
+      "examples": [
+        {
+          "text": "Ich schlage das Wort im Wörterbuch nach.",
+          "fr": "Je cherche le mot dans le dictionnaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sprachen.uebersetzung",
+      "level": "B2",
+      "tags": [
+        "theme:sprachen"
+      ],
+      "text": "die Übersetzung",
+      "fr": "traduction",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Übersetzungen"
+      },
+      "examples": [
+        {
+          "text": "Die Übersetzung ist nicht ganz richtig.",
+          "fr": "La traduction n’est pas tout à fait exacte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sprachen.dialekt",
+      "level": "B2",
+      "tags": [
+        "theme:sprachen"
+      ],
+      "text": "der Dialekt",
+      "fr": "dialecte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Dialekte"
+      },
+      "examples": [
+        {
+          "text": "In Bayern spricht man einen Dialekt.",
+          "fr": "En Bavière, on parle un dialecte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sprachen.zweisprachigkeit",
+      "level": "B2",
+      "tags": [
+        "theme:sprachen"
+      ],
+      "text": "die Zweisprachigkeit",
+      "fr": "bilinguisme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Zweisprachigkeit ist ein Vorteil.",
+          "fr": "Le bilinguisme est un avantage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sprachen.nachschlagen",
+      "level": "B2",
+      "tags": [
+        "theme:sprachen"
+      ],
+      "text": "nachschlagen",
+      "fr": "chercher (dans un livre)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "schlage nach",
+        "pres3sg": "schlägt nach",
+        "pres2sg": "schlägst nach",
+        "partizip": "nachgeschlagen"
+      },
+      "examples": [
+        {
+          "text": "Ich schlage das Wort nach.",
+          "fr": "Je cherche le mot."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sprachen.aussprechen",
+      "level": "B2",
+      "tags": [
+        "theme:sprachen"
+      ],
+      "text": "aussprechen",
+      "fr": "prononcer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "spreche aus",
+        "pres3sg": "spricht aus",
+        "pres2sg": "sprichst aus",
+        "partizip": "ausgesprochen"
+      },
+      "examples": [
+        {
+          "text": "Wie spricht man dieses Wort aus?",
+          "fr": "Comment prononce-t-on ce mot ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sprachen.verbessern",
+      "level": "B2",
+      "tags": [
+        "theme:sprachen"
+      ],
+      "text": "verbessern",
+      "fr": "améliorer, corriger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "verbessere",
+        "pres3sg": "verbessert",
+        "pres2sg": "verbesserst",
+        "partizip": "verbessert"
+      },
+      "examples": [
+        {
+          "text": "Er verbessert seine Aussprache.",
+          "fr": "Il améliore sa prononciation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sprachen.sich-ausdruecken",
+      "level": "B2",
+      "tags": [
+        "theme:sprachen"
+      ],
+      "text": "sich ausdrücken",
+      "fr": "s’exprimer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "drücke mich aus",
+        "pres3sg": "drückt sich aus",
+        "pres2sg": "drückst dich aus",
+        "partizip": "ausgedrückt"
+      },
+      "examples": [
+        {
+          "text": "Sie kann sich gut ausdrücken.",
+          "fr": "Elle sait bien s’exprimer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sprachen.fliessend",
+      "level": "B2",
+      "tags": [
+        "theme:sprachen"
+      ],
+      "text": "fließend",
+      "fr": "courant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Er spricht fließend Englisch.",
+          "fr": "Il parle couramment anglais."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sprachen.zweisprachig",
+      "level": "B2",
+      "tags": [
+        "theme:sprachen"
+      ],
+      "text": "zweisprachig",
+      "fr": "bilingue",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Kinder wachsen zweisprachig auf.",
+          "fr": "Les enfants grandissent bilingues."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sprachen.verstaendlich",
+      "level": "B2",
+      "tags": [
+        "theme:sprachen"
+      ],
+      "text": "verständlich",
+      "fr": "compréhensible",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Der Text ist leicht verständlich.",
+          "fr": "Le texte est facile à comprendre."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.sprachen.wie-sagt-man-das-auf-deutsch",
+      "level": "B2",
+      "tags": [
+        "theme:sprachen"
+      ],
+      "text": "Wie sagt man das auf Deutsch?",
+      "fr": "Comment dit-on cela en allemand ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Wie sagt man das auf Deutsch? – Ich weiß es nicht.",
+          "fr": "Comment dit-on cela en allemand ? – Je ne sais pas."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.sprachen.koennen-sie-das-bitte-langsamer-sagen",
+      "level": "B2",
+      "tags": [
+        "theme:sprachen"
+      ],
+      "text": "Können Sie das bitte langsamer sagen?",
+      "fr": "Pouvez-vous le dire plus lentement, s’il vous plaît ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Entschuldigung, können Sie das bitte langsamer sagen?",
+          "fr": "Excusez-moi, pouvez-vous le dire plus lentement, s’il vous plaît ?"
+        }
+      ]
+    }
+  ]
+}

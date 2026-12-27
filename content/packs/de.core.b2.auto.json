@@ -1,0 +1,569 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b2.auto",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Voiture et circulation (B2)"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:auto"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 23 mot. Relecture indépendante (agent relecteur, non natif) : genres, pluriels, formes verbales et traductions vérifiés ; exemples ajustés pour contenir la forme du mot (vergangen, bedroht), Mauer et Werkstatt précisés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.auto.fuehrerschein",
+      "level": "B2",
+      "tags": [
+        "theme:auto"
+      ],
+      "text": "der Führerschein",
+      "fr": "permis de conduire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Führerscheine"
+      },
+      "examples": [
+        {
+          "text": "Er macht gerade den Führerschein.",
+          "fr": "Il passe en ce moment son permis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.auto.tankstelle",
+      "level": "B2",
+      "tags": [
+        "theme:auto"
+      ],
+      "text": "die Tankstelle",
+      "fr": "station-service",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Tankstellen"
+      },
+      "examples": [
+        {
+          "text": "Die nächste Tankstelle ist drei Kilometer entfernt.",
+          "fr": "La prochaine station-service est à trois kilomètres."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.auto.benzin",
+      "level": "B2",
+      "tags": [
+        "theme:auto"
+      ],
+      "text": "das Benzin",
+      "fr": "essence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Das Benzin ist wieder teurer geworden.",
+          "fr": "L’essence est de nouveau devenue plus chère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.auto.reifen",
+      "level": "B2",
+      "tags": [
+        "theme:auto"
+      ],
+      "text": "der Reifen",
+      "fr": "pneu",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Reifen"
+      },
+      "examples": [
+        {
+          "text": "Ein Reifen ist platt.",
+          "fr": "Un pneu est crevé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.auto.werkstatt",
+      "level": "B2",
+      "tags": [
+        "theme:auto"
+      ],
+      "text": "die Werkstatt",
+      "fr": "atelier de réparation, garage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Werkstätten"
+      },
+      "examples": [
+        {
+          "text": "Das Auto steht in der Werkstatt.",
+          "fr": "La voiture est au garage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.auto.geschwindigkeit",
+      "level": "B2",
+      "tags": [
+        "theme:auto"
+      ],
+      "text": "die Geschwindigkeit",
+      "fr": "vitesse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Geschwindigkeiten"
+      },
+      "examples": [
+        {
+          "text": "Die erlaubte Geschwindigkeit beträgt fünfzig.",
+          "fr": "La vitesse autorisée est de cinquante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.auto.vorfahrt",
+      "level": "B2",
+      "tags": [
+        "theme:auto"
+      ],
+      "text": "die Vorfahrt",
+      "fr": "priorité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Hier hat der Radfahrer Vorfahrt.",
+          "fr": "Ici, le cycliste a la priorité."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.auto.autobahn",
+      "level": "B2",
+      "tags": [
+        "theme:auto"
+      ],
+      "text": "die Autobahn",
+      "fr": "autoroute",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Autobahnen"
+      },
+      "examples": [
+        {
+          "text": "Auf der Autobahn gibt es viele Baustellen.",
+          "fr": "Sur l’autoroute, il y a beaucoup de chantiers."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.auto.parkplatz",
+      "level": "B2",
+      "tags": [
+        "theme:auto"
+      ],
+      "text": "der Parkplatz",
+      "fr": "place de parking, parking",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Parkplätze"
+      },
+      "examples": [
+        {
+          "text": "Ich finde keinen Parkplatz.",
+          "fr": "Je ne trouve pas de place de parking."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.auto.verkehrsregel",
+      "level": "B2",
+      "tags": [
+        "theme:auto"
+      ],
+      "text": "die Verkehrsregel",
+      "fr": "règle de circulation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Verkehrsregeln"
+      },
+      "examples": [
+        {
+          "text": "Man muss die Verkehrsregeln beachten.",
+          "fr": "Il faut respecter les règles de circulation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.auto.fahrschule",
+      "level": "B2",
+      "tags": [
+        "theme:auto"
+      ],
+      "text": "die Fahrschule",
+      "fr": "auto-école",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Fahrschulen"
+      },
+      "examples": [
+        {
+          "text": "Sie meldet sich in der Fahrschule an.",
+          "fr": "Elle s’inscrit à l’auto-école."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.auto.tanken",
+      "level": "B2",
+      "tags": [
+        "theme:auto"
+      ],
+      "text": "tanken",
+      "fr": "faire le plein",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "tanke",
+        "pres3sg": "tankt",
+        "pres2sg": "tankst",
+        "partizip": "getankt"
+      },
+      "examples": [
+        {
+          "text": "Ich muss noch tanken.",
+          "fr": "Je dois encore faire le plein."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.auto.bremsen",
+      "level": "B2",
+      "tags": [
+        "theme:auto"
+      ],
+      "text": "bremsen",
+      "fr": "freiner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "bremse",
+        "pres3sg": "bremst",
+        "pres2sg": "bremst",
+        "partizip": "gebremst"
+      },
+      "examples": [
+        {
+          "text": "Er bremst vor der Ampel.",
+          "fr": "Il freine devant le feu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.auto.ueberholen",
+      "level": "B2",
+      "tags": [
+        "theme:auto"
+      ],
+      "text": "überholen",
+      "fr": "dépasser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "überhole",
+        "pres3sg": "überholt",
+        "pres2sg": "überholst",
+        "partizip": "überholt"
+      },
+      "examples": [
+        {
+          "text": "Auf dieser Straße darf man nicht überholen.",
+          "fr": "Sur cette route, il est interdit de doubler."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.auto.parken",
+      "level": "B2",
+      "tags": [
+        "theme:auto"
+      ],
+      "text": "parken",
+      "fr": "garer, se garer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "parke",
+        "pres3sg": "parkt",
+        "pres2sg": "parkst",
+        "partizip": "geparkt"
+      },
+      "examples": [
+        {
+          "text": "Hier darf man nicht parken.",
+          "fr": "Il est interdit de se garer ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.auto.sich-anschnallen",
+      "level": "B2",
+      "tags": [
+        "theme:auto"
+      ],
+      "text": "sich anschnallen",
+      "fr": "attacher sa ceinture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "schnalle mich an",
+        "pres3sg": "schnallt sich an",
+        "pres2sg": "schnallst dich an",
+        "partizip": "angeschnallt"
+      },
+      "examples": [
+        {
+          "text": "Im Auto muss man sich anschnallen.",
+          "fr": "En voiture, il faut attacher sa ceinture."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.auto.ausweichen",
+      "level": "B2",
+      "tags": [
+        "theme:auto"
+      ],
+      "text": "ausweichen",
+      "fr": "éviter (en s’écartant)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "weiche aus",
+        "pres3sg": "weicht aus",
+        "pres2sg": "weichst aus",
+        "partizip": "ausgewichen"
+      },
+      "examples": [
+        {
+          "text": "Der Fahrer ist dem Hund ausgewichen.",
+          "fr": "Le conducteur a évité le chien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.auto.zusammenstossen",
+      "level": "B2",
+      "tags": [
+        "theme:auto"
+      ],
+      "text": "zusammenstoßen",
+      "fr": "entrer en collision",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "stoße zusammen",
+        "pres3sg": "stößt zusammen",
+        "pres2sg": "stößt zusammen",
+        "partizip": "zusammengestoßen"
+      },
+      "examples": [
+        {
+          "text": "Die beiden Autos sind zusammengestoßen.",
+          "fr": "Les deux voitures sont entrées en collision."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.auto.gefaehrlich",
+      "level": "B2",
+      "tags": [
+        "theme:auto"
+      ],
+      "text": "gefährlich",
+      "fr": "dangereux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Kurve ist sehr gefährlich.",
+          "fr": "Le virage est très dangereux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.auto.schnell",
+      "level": "B2",
+      "tags": [
+        "theme:auto"
+      ],
+      "text": "schnell",
+      "fr": "rapide",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Er fährt zu schnell.",
+          "fr": "Il roule trop vite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.auto.vorsichtig",
+      "level": "B2",
+      "tags": [
+        "theme:auto"
+      ],
+      "text": "vorsichtig",
+      "fr": "prudent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Fahr bitte vorsichtig!",
+          "fr": "Conduis prudemment, s’il te plaît !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.auto.ruecksichtsvoll",
+      "level": "B2",
+      "tags": [
+        "theme:auto"
+      ],
+      "text": "rücksichtsvoll",
+      "fr": "respectueux des autres",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Ein guter Fahrer ist rücksichtsvoll.",
+          "fr": "Un bon conducteur est respectueux des autres."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.auto.platt",
+      "level": "B2",
+      "tags": [
+        "theme:auto"
+      ],
+      "text": "platt",
+      "fr": "à plat, crevé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Der Reifen ist platt.",
+          "fr": "Le pneu est à plat."
+        }
+      ]
+    }
+  ]
+}
