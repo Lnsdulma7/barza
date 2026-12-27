@@ -49,7 +49,7 @@ const DE_THEMES: Record<string, string[]> = {
 
 /** Thèmes des leçons d'italien (`gram.it.<slug>`) ; ajouter chaque nouvelle leçon à son thème. */
 const IT_THEMES: Record<string, string[]> = {
-  itbase: ['essere-presente'],
+  itbase: ['essere-presente', 'avere-presente'],
   ittempi: [],
   itmodo: [],
 }
