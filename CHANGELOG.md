@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.288.16 — 2026-12-27 — Allemand C2 : collocations soutenues
+
+- Allemand : 55 collocations C2 (droit, jugement, rhétorique, images). Relecture indépendante (agent relecteur, non natif).
+
 ## 0.288.15 — 2026-12-27 — Allemand C2 : vocabulaire savant
 
 - Allemand : 52 noms C2 (droit, économie, sciences, politique). Relecture indépendante (agent relecteur, non natif).
