@@ -1,0 +1,522 @@
+{
+  "version": "0.1.0",
+  "lang": "de",
+  "note": "Quête de Barza dans le monde allemand (folklore d’Allemagne, troupe figée par Léo le 2026-12-23). Répliques en allemand standard, tutoiement, niveau A2, relues par un relecteur indépendant (non natif), jamais « natif ».",
+  "review": {
+    "status": "doute",
+    "note": "Relecture indépendante (non native) à faire ; assets figés par Léo le 2026-12-23."
+  },
+  "formatVersion": 3,
+  "sources": [
+    "fr"
+  ],
+  "story": {
+    "title": {
+      "fr": "Le nid vide",
+      "en": "The empty nest"
+    },
+    "brother": "Cocor",
+    "defiBarza": {
+      "text": "Ich suche meinen Bruder. Lässt du mich vorbei?",
+      "fr": "Je cherche mon frère. Tu me laisses passer ?"
+    },
+    "defiBoss": {
+      "text": "Dann zeig mir, was du kannst!",
+      "fr": "Alors montre-moi ce que tu sais !"
+    },
+    "finale": {
+      "text": "Du bist gekommen! Ich habe auch Deutsch gelernt.",
+      "fr": "Tu es venu ! J’ai appris l’allemand, moi aussi."
+    }
+  },
+  "cities": [
+    {
+      "stage": "bremen",
+      "superBoss": {
+        "id": "musikanten",
+        "name": "Die Bremer Stadtmusikanten",
+        "lines": {
+          "defi": {
+            "text": "Wir sind die Stadtmusikanten! Bestehe unser Quiz, dann darfst du weiter.",
+            "fr": "Nous sommes les musiciens de la ville ! Réussis notre quiz et tu pourras passer."
+          },
+          "moqueur": {
+            "text": "Falsch! Das klingt nicht gut.",
+            "fr": "Faux ! Ça sonne mal."
+          },
+          "touche": {
+            "text": "Hm, das war nicht schlecht.",
+            "fr": "Hm, pas mal."
+          },
+          "vaincu": {
+            "text": "Bravo! Dein Bruder ist nach Hameln gegangen.",
+            "fr": "Bravo ! Ton frère est parti pour Hamelin."
+          }
+        },
+        "place": {
+          "fr": "la place du marché",
+          "en": "the market square"
+        }
+      },
+      "apprendreBoss": {
+        "id": "igel",
+        "name": "Der Hase und der Igel",
+        "lines": {
+          "defi": {
+            "text": "Du läufst, und ich bin schon da! Wie spät ist es?",
+            "fr": "Tu cours, et moi je suis déjà là ! Quelle heure est-il ?"
+          },
+          "moqueur": {
+            "text": "Falsch! Es ist drei Uhr. Zähl noch einmal: drei, dreizehn, dreißig?",
+            "fr": "Faux ! Il est trois heures. Compte encore une fois : trois, treize, trente ?"
+          },
+          "touche": {
+            "text": "Richtig gezählt! Aber ich bin schneller.",
+            "fr": "Bien compté ! Mais je suis plus rapide."
+          },
+          "vaincu": {
+            "text": "Du hast gewonnen. Es ist Zeit weiterzugehen.",
+            "fr": "Tu as gagné. Il est temps de repartir."
+          }
+        },
+        "topic": {
+          "fr": "Buxtehude · nombres et heure",
+          "en": "Buxtehude · numbers and time"
+        }
+      },
+      "souvenir": {
+        "id": "plume",
+        "title": {
+          "fr": "Une plume brodée"
+        }
+      }
+    },
+    {
+      "stage": "hameln",
+      "superBoss": {
+        "id": "ratten",
+        "name": "Der Rattenfänger",
+        "lines": {
+          "defi": {
+            "text": "Meine Flöte spielt, und alle kommen mit. Kommst du auch mit?",
+            "fr": "Ma flûte joue, et tout le monde me suit. Tu viens aussi ?"
+          },
+          "moqueur": {
+            "text": "Falsch! Die Ratten lachen schon.",
+            "fr": "Faux ! Les rats rient déjà."
+          },
+          "touche": {
+            "text": "Oh, du hörst gut zu.",
+            "fr": "Oh, tu écoutes bien."
+          },
+          "vaincu": {
+            "text": "Genug gespielt. Dein Bruder ist durch den Harz gegangen.",
+            "fr": "Assez joué. Ton frère est passé par le Harz."
+          }
+        },
+        "place": {
+          "fr": "les bords de la Weser",
+          "en": "the banks of the Weser"
+        }
+      },
+      "apprendreBoss": {
+        "id": "till",
+        "name": "Till Eulenspiegel",
+        "lines": {
+          "defi": {
+            "text": "Nimm mich beim Wort! Back mir eine Eule!",
+            "fr": "Prends-moi au mot ! Fais-moi une chouette au four !"
+          },
+          "moqueur": {
+            "text": "Falsch! Ich habe gesagt: Komm, nicht geh!",
+            "fr": "Faux ! J’ai dit : viens, pas va-t’en !"
+          },
+          "touche": {
+            "text": "Ha! Gut gemacht. Mach weiter!",
+            "fr": "Ha ! Bien joué. Continue !"
+          },
+          "vaincu": {
+            "text": "Gut, du hast gewonnen. Geh nur weiter!",
+            "fr": "Bon, tu as gagné. Va, poursuis ta route !"
+          }
+        },
+        "topic": {
+          "fr": "Brunswick · impératif",
+          "en": "Brunswick · imperative"
+        }
+      },
+      "souvenir": {
+        "id": "ruban",
+        "title": {
+          "fr": "Un ruban rouge"
+        }
+      }
+    },
+    {
+      "stage": "harz",
+      "superBoss": {
+        "id": "hexe",
+        "name": "Die Brockenhexe",
+        "lines": {
+          "defi": {
+            "text": "Heute Nacht fliege ich zum Brocken. Wohin bist du gegangen, und was hast du gemacht?",
+            "fr": "Cette nuit, je vole vers le Brocken. Où es-tu allé, et qu’as-tu fait ?"
+          },
+          "moqueur": {
+            "text": "Falsch! Es heißt: ich bin gegangen, nicht ich habe gegangen.",
+            "fr": "Faux ! On dit : « ich bin gegangen », pas « ich habe gegangen »."
+          },
+          "touche": {
+            "text": "Gut! Du hast gelernt.",
+            "fr": "Bien ! Tu as appris."
+          },
+          "vaincu": {
+            "text": "Der Weg ist frei. Dein Bruder ist nach Süden gegangen.",
+            "fr": "Le chemin est libre. Ton frère est parti vers le sud."
+          }
+        },
+        "place": {
+          "fr": "le plateau des sorcières",
+          "en": "the witches’ plateau"
+        }
+      },
+      "apprendreBoss": {
+        "id": "heinzel",
+        "name": "Die Heinzelmännchen",
+        "lines": {
+          "defi": {
+            "text": "Alle schliefen, nur wir arbeiteten. Das war schön!",
+            "fr": "Tout le monde dormait, nous seuls travaillions. C’était bien !"
+          },
+          "moqueur": {
+            "text": "Falsch! Im Präteritum sagt man: er war, er hatte.",
+            "fr": "Faux ! Au prétérit, on dit : « er war », « er hatte »."
+          },
+          "touche": {
+            "text": "Gut! Genau so war es.",
+            "fr": "Bien ! C’était exactement comme ça."
+          },
+          "vaincu": {
+            "text": "Das war gute Arbeit. Geh weiter, ich schaue nicht zu.",
+            "fr": "C’était du bon travail. Continue, je ne regarde pas."
+          }
+        },
+        "topic": {
+          "fr": "Cologne · prétérit",
+          "en": "Cologne · simple past"
+        }
+      },
+      "souvenir": {
+        "id": "bouton",
+        "title": {
+          "fr": "Un bouton de bois"
+        }
+      }
+    },
+    {
+      "stage": "meissner",
+      "superBoss": {
+        "id": "holle",
+        "name": "Frau Holle",
+        "lines": {
+          "defi": {
+            "text": "Ich schüttle meine Kissen, und es schneit. Wohin legst du das Kissen? Wo liegt es?",
+            "fr": "Je secoue mes oreillers, et il neige. Où poses-tu l’oreiller ? Où est-il ?"
+          },
+          "moqueur": {
+            "text": "Falsch! Auf das Bett oder auf dem Bett?",
+            "fr": "Faux ! « auf das Bett » ou « auf dem Bett » ?"
+          },
+          "touche": {
+            "text": "Gut! Das Kissen liegt richtig.",
+            "fr": "Bien ! L’oreiller est bien placé."
+          },
+          "vaincu": {
+            "text": "Du hast fleißig gelernt. Der Weg nach Osten ist offen.",
+            "fr": "Tu as bien travaillé. Le chemin vers l’est est ouvert."
+          }
+        },
+        "place": {
+          "fr": "l’étang de Frau Holle",
+          "en": "Frau Holle’s pond"
+        }
+      },
+      "apprendreBoss": {
+        "id": "loreley",
+        "name": "Die Loreley",
+        "lines": {
+          "defi": {
+            "text": "Mein Lied, dein Schiff, unser Fluss. Hör gut zu!",
+            "fr": "Mon chant, ton bateau, notre fleuve. Écoute bien !"
+          },
+          "moqueur": {
+            "text": "Falsch! Mein oder meine? Das Wort muss passen.",
+            "fr": "Faux ! « mein » ou « meine » ? Le mot doit s’accorder."
+          },
+          "touche": {
+            "text": "Gut! Dein Schiff fährt weiter.",
+            "fr": "Bien ! Ton bateau poursuit sa route."
+          },
+          "vaincu": {
+            "text": "Du hast mein Lied gehört. Dein Weg ist frei.",
+            "fr": "Tu as entendu mon chant. Ton chemin est libre."
+          }
+        },
+        "topic": {
+          "fr": "Vallée du Rhin · possessifs",
+          "en": "Rhine Valley · possessives"
+        }
+      },
+      "souvenir": {
+        "id": "grelot",
+        "title": {
+          "fr": "Un petit grelot"
+        }
+      }
+    },
+    {
+      "stage": "lausitz",
+      "superBoss": {
+        "id": "krabat",
+        "name": "Krabat",
+        "lines": {
+          "defi": {
+            "text": "Ich bin Krabat. Wer in dieser Mühle lernt, muss viel können. Willst du es versuchen?",
+            "fr": "Je suis Krabat. Qui apprend dans mon moulin doit savoir beaucoup de choses. Veux-tu essayer ?"
+          },
+          "moqueur": {
+            "text": "Falsch! Du musst mehr lernen.",
+            "fr": "Faux ! Tu dois apprendre davantage."
+          },
+          "touche": {
+            "text": "Nicht schlecht. Du kannst das schon.",
+            "fr": "Pas mal. Tu sais déjà le faire."
+          },
+          "vaincu": {
+            "text": "Du kannst gehen. Dein Bruder wird im Schwarzwald sein.",
+            "fr": "Tu peux partir. Ton frère sera dans la Forêt-Noire."
+          }
+        },
+        "place": {
+          "fr": "le moulin de Schwarzkollm",
+          "en": "the Schwarzkollm mill"
+        }
+      },
+      "apprendreBoss": {
+        "id": "mittag",
+        "name": "Die Mittagsfrau",
+        "lines": {
+          "defi": {
+            "text": "Wer bist du? Woher kommst du? Und warum arbeitest du mittags?",
+            "fr": "Qui es-tu ? D’où viens-tu ? Et pourquoi travailles-tu à midi ?"
+          },
+          "moqueur": {
+            "text": "Falsch! Wo fragt nach dem Ort, nicht nach dem Namen.",
+            "fr": "Faux ! « wo » demande le lieu, pas le nom."
+          },
+          "touche": {
+            "text": "Gut, weiter. Noch eine Frage!",
+            "fr": "Bien, poursuivons. Encore une question !"
+          },
+          "vaincu": {
+            "text": "Du hast alle Fragen beantwortet. Du darfst gehen.",
+            "fr": "Tu as répondu à toutes les questions. Tu peux partir."
+          }
+        },
+        "topic": {
+          "fr": "Lusace · questions en W-",
+          "en": "Lusatia · W-questions"
+        }
+      },
+      "souvenir": {
+        "id": "epingle",
+        "title": {
+          "fr": "Une épingle brodée"
+        }
+      }
+    },
+    {
+      "stage": "schwarzwald",
+      "superBoss": {
+        "id": "michel",
+        "name": "Der Holländer-Michel",
+        "lines": {
+          "defi": {
+            "text": "Ich bin der Holländer-Michel. Wer ist größer, stärker, schneller als ich?",
+            "fr": "Je suis Holländer-Michel. Qui est plus grand, plus fort, plus rapide que moi ?"
+          },
+          "moqueur": {
+            "text": "Falsch! Größer, nicht groß. Das Wort braucht -er.",
+            "fr": "Faux ! « größer », pas « groß ». Le mot prend « -er »."
+          },
+          "touche": {
+            "text": "Gut! Das war der beste Satz bisher.",
+            "fr": "Bien ! C’était la meilleure phrase jusqu’ici."
+          },
+          "vaincu": {
+            "text": "Du hast gewonnen. Dein Herz bleibt bei dir. Geh weiter nach Süden.",
+            "fr": "Tu as gagné. Ton cœur reste avec toi. Va vers le sud."
+          }
+        },
+        "place": {
+          "fr": "la rivière des flotteurs",
+          "en": "the rafters’ river"
+        }
+      },
+      "apprendreBoss": {
+        "id": "krapp",
+        "name": "Der Nachtkrapp",
+        "lines": {
+          "defi": {
+            "text": "Du schläfst noch nicht? Kein Licht, kein Wort!",
+            "fr": "Tu ne dors pas encore ? Pas de lumière, pas un mot !"
+          },
+          "moqueur": {
+            "text": "Falsch! Ich habe kein Licht. Ich bin nicht müde.",
+            "fr": "Faux ! Je n’ai pas de lumière. Je ne suis pas fatigué."
+          },
+          "touche": {
+            "text": "Gut gesagt! Kein Problem.",
+            "fr": "Bien dit ! Aucun problème."
+          },
+          "vaincu": {
+            "text": "Gute Nacht. Du hast keine Angst vor mir.",
+            "fr": "Bonne nuit. Tu n’as pas peur de moi."
+          }
+        },
+        "topic": {
+          "fr": "Allemagne du Sud · nicht et kein",
+          "en": "Southern Germany · nicht and kein"
+        }
+      },
+      "souvenir": {
+        "id": "fil",
+        "title": {
+          "fr": "Un fil d’or"
+        }
+      }
+    },
+    {
+      "stage": "bayern",
+      "superBoss": {
+        "id": "wolper",
+        "name": "Der Wolpertinger",
+        "lines": {
+          "defi": {
+            "text": "Ich bin ein Wolpertinger. Ich bin ein Tier, das Flügel hat. Weißt du, was das ist?",
+            "fr": "Je suis un Wolpertinger. Je suis un animal qui a des ailes. Sais-tu ce que c’est ?"
+          },
+          "moqueur": {
+            "text": "Falsch! Im Nebensatz steht das Verb am Ende: …, das Flügel hat.",
+            "fr": "Faux ! Dans la subordonnée, le verbe est à la fin : « …, das Flügel hat »."
+          },
+          "touche": {
+            "text": "Richtig! Ein Tier, das du kennst.",
+            "fr": "Exact ! Un animal que tu connais."
+          },
+          "vaincu": {
+            "text": "Du hast mich gefunden. Dein Bruder wartet dort, wo der Berg ein König ist.",
+            "fr": "Tu m’as trouvé. Ton frère attend là où la montagne est un roi."
+          }
+        },
+        "place": {
+          "fr": "la forêt des chasseurs",
+          "en": "the hunters’ forest"
+        }
+      },
+      "apprendreBoss": {
+        "id": "klabauter",
+        "name": "Der Klabautermann",
+        "lines": {
+          "defi": {
+            "text": "Mit mir geht das Schiff nicht unter. Ohne mich schon!",
+            "fr": "Avec moi, le navire ne coule pas. Sans moi, si !"
+          },
+          "moqueur": {
+            "text": "Falsch! Nach „mit“ kommt der Dativ, nach „ohne“ der Akkusativ.",
+            "fr": "Faux ! Après « mit » vient le datif, après « ohne » l’accusatif."
+          },
+          "touche": {
+            "text": "Gut! Das Schiff schwimmt noch.",
+            "fr": "Bien ! Le navire flotte encore."
+          },
+          "vaincu": {
+            "text": "Gut gemacht. Mit dir fährt das Schiff weiter.",
+            "fr": "Bien joué. Avec toi, le navire continue sa route."
+          }
+        },
+        "topic": {
+          "fr": "Mer du Nord · prépositions à cas fixe",
+          "en": "North Sea · prepositions with a fixed case"
+        }
+      },
+      "souvenir": {
+        "id": "houblon",
+        "title": {
+          "fr": "Un brin de houblon"
+        }
+      }
+    },
+    {
+      "stage": "watzmann",
+      "superBoss": {
+        "id": "watzmann",
+        "name": "König Watzmann",
+        "lines": {
+          "defi": {
+            "text": "Ich bin König Watzmann. Hier kommt niemand vorbei, wenn er nicht antwortet.",
+            "fr": "Je suis le roi Watzmann. Ici, personne ne passe sans répondre."
+          },
+          "moqueur": {
+            "text": "Falsch! Antworte zuerst, dann gehst du weiter.",
+            "fr": "Faux ! Réponds d’abord, tu avanceras ensuite."
+          },
+          "touche": {
+            "text": "Der Stein bewegt sich…",
+            "fr": "La pierre bouge…"
+          },
+          "vaincu": {
+            "text": "Der Berg schweigt. Dein Bruder wartet am See.",
+            "fr": "La montagne se tait. Ton frère t’attend au lac."
+          }
+        },
+        "place": {
+          "fr": "le Königssee",
+          "en": "Lake Königssee"
+        }
+      },
+      "apprendreBoss": {
+        "id": "butt",
+        "name": "Der Butt",
+        "lines": {
+          "defi": {
+            "text": "Was wünschst du dir heute? Überleg dir das gut!",
+            "fr": "Que souhaites-tu aujourd’hui ? Réfléchis bien !"
+          },
+          "moqueur": {
+            "text": "Falsch! Man sagt: ich wünsche mir etwas.",
+            "fr": "Faux ! On dit : « ich wünsche mir etwas »."
+          },
+          "touche": {
+            "text": "Gut! Das Wasser wird ruhig.",
+            "fr": "Bien ! L’eau devient calme."
+          },
+          "vaincu": {
+            "text": "Dein Wunsch ist erfüllt. Du hast gut gelernt.",
+            "fr": "Ton vœu est exaucé. Tu as bien appris."
+          }
+        },
+        "topic": {
+          "fr": "Mer Baltique · verbes réfléchis",
+          "en": "Baltic Sea · reflexive verbs"
+        }
+      },
+      "souvenir": {
+        "id": "nid",
+        "title": {
+          "fr": "Un brin du nid"
+        }
+      }
+    }
+  ]
+}

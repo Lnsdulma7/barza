@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.282.1 — 2026-12-27 — Monde allemand : voyage, quête et 96 dessins
+
+- Monde allemand (caché) : voyage de 8 étapes, 6 alliés, quête de 16 boss, 96 dessins tirés des maquettes figées, relecture indépendante
+
 ## 0.282.0 — 2026-12-27 — Marches et conversations traduites en espagnol, allemand, italien et russe
 
 - Les marches (explications, exercices) et les conversations ont leurs traductions en es, de, it, ru (1 408 textes par langue) ; l'interface dans une de ces langues les lit, sinon l'anglais, sinon le français.
