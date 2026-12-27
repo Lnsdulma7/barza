@@ -1,9 +1,10 @@
 # Changelog
 
-## 0.278.0 — 2026-12-27 — Gloses du contenu dans toutes les langues d'interface
+## 0.278.0 — 2026-12-27 — Scènes et histoires traduites en espagnol, allemand, italien et russe
 
-- Mécanisme prêt pour traduire le contenu (scènes, histoires, packs…) dans les 7 langues d'interface : la glose de la langue d'interface est lue, sinon l'anglais, sinon le français. Aucun texte n'a encore changé.
-- Outil `scripts/gloss_tool.py` pour extraire, injecter et publier les gloses (version des packs montée).
+- Les scènes et les histoires (roumain, anglais, espagnol) ont leurs traductions en espagnol, allemand, italien et russe : une interface dans l'une de ces langues lit la sienne, sinon l'anglais, sinon le français (mécanisme généralisé à toutes les langues d'interface).
+- Traductions faites par Claude puis relues par une passe indépendante par langue : pas de relecture par un locuteur natif. Interface roumaine : pas encore de glose roumaine (elle lit l'anglais).
+- Outil `scripts/gloss_tool.py` (extraire, injecter, monter la version des packs) pour les lots suivants.
 
 ## 0.277.4 — 2026-12-27 — Italien, socle et pack Salutations (masqué)
 

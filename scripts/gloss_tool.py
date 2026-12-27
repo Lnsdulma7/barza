@@ -47,6 +47,8 @@ def collect(lang, paths):
 
 def main():
     cmd, lang = sys.argv[1], sys.argv[2]
+    if lang == 'ro':
+        sys.exit("ro : pas de glose roumaine pour l'instant (la clé `ro` sert déjà de texte dans les scènes et les conversations) ; voir docs/interface-i18n.md")
     if cmd == 'extract':
         res = collect(lang, sys.argv[4:])
         json.dump(res, open(sys.argv[3], 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

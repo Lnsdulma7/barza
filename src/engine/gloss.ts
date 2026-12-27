@@ -4,7 +4,8 @@ import { BOOT_TARGET_LANG, BOOT_UI_LANG, type LangCode } from './langs'
 
 /** Langues dont on cherche la glose, dans l'ordre : celle de l'interface, puis l'anglais. */
 function glossChain(ui: string): string[] {
-  return ui === 'en' ? ['en'] : [ui, 'en']
+  // Pas de glose `ro` pour l'instant : la clé `ro` sert de texte appris dans les scènes et les conversations.
+  return ui === 'en' || ui === 'ro' ? ['en'] : [ui, 'en']
 }
 
 const cap = (s: string) => s[0].toUpperCase() + s.slice(1)

@@ -119,7 +119,7 @@ export function getTargetLang(): LangCode {
 export function gloss(line: { fr: string; en?: string } & Partial<Record<LangCode, string>>): string {
   if (currentUiLang === currentTargetLang) return ''
   if (currentUiLang === 'fr') return line.fr
-  return line[currentUiLang] || line.en || line.fr
+  return (currentUiLang !== 'ro' && line[currentUiLang]) || line.en || line.fr
 }
 
 /** Ordre de secours d'un texte manquant : la langue demandée, puis l'anglais, puis le français, puis la première trouvée. */
