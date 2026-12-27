@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.31 — 2026-12-27 — Italien : packs B2 Mode, Valeurs, Amitié, Émotions, Langue
+
+- Cinq packs B2 en italien (109 entrées : mode, valeurs, amitié, émotions, langue) ; relus par un agent indépendant. L'italien reste caché.
+
 ## 0.285.30 — 2026-12-27 — Italien : packs B2 Banque, Administration, Littérature, Nature, Mobilité
 
 - Cinq packs B2 en italien (97 entrées : banque, administration, littérature, nature, mobilité) ; relus par un agent indépendant. L'italien reste caché.
