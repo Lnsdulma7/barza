@@ -1,0 +1,532 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b2.laender",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Pays, peuples et voyages (B2)"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:laender"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 22 mot. Relecture indépendante (agent relecteur, non natif) : genres, pluriels et formes verbales vérifiés ; exemples ramenés à la forme de base (singulier, adjectifs non fléchis, présent actif)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.laender.ausland",
+      "level": "B2",
+      "tags": [
+        "theme:laender"
+      ],
+      "text": "das Ausland",
+      "fr": "étranger (hors du pays)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Sie arbeitet im Ausland.",
+          "fr": "Elle travaille à l’étranger."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.laender.auslaender",
+      "level": "B2",
+      "tags": [
+        "theme:laender"
+      ],
+      "text": "der Ausländer",
+      "fr": "étranger (personne)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Ausländer"
+      },
+      "examples": [
+        {
+          "text": "Viele Ausländer leben in dieser Stadt.",
+          "fr": "Beaucoup d’étrangers vivent dans cette ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.laender.staatsangehoerigkeit",
+      "level": "B2",
+      "tags": [
+        "theme:laender"
+      ],
+      "text": "die Staatsangehörigkeit",
+      "fr": "nationalité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Staatsangehörigkeiten"
+      },
+      "examples": [
+        {
+          "text": "Welche Staatsangehörigkeit haben Sie?",
+          "fr": "Quelle nationalité avez-vous ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.laender.heimatland",
+      "level": "B2",
+      "tags": [
+        "theme:laender"
+      ],
+      "text": "das Heimatland",
+      "fr": "pays d’origine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Heimatländer"
+      },
+      "examples": [
+        {
+          "text": "Er vermisst sein Heimatland.",
+          "fr": "Son pays d’origine lui manque."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.laender.auswanderung",
+      "level": "B2",
+      "tags": [
+        "theme:laender"
+      ],
+      "text": "die Auswanderung",
+      "fr": "émigration",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Auswanderung nahm im 19. Jahrhundert zu.",
+          "fr": "L’émigration a augmenté au dix-neuvième siècle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.laender.einwanderung",
+      "level": "B2",
+      "tags": [
+        "theme:laender"
+      ],
+      "text": "die Einwanderung",
+      "fr": "immigration",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Einwanderung verändert die Gesellschaft.",
+          "fr": "L’immigration change la société."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.laender.kontinent",
+      "level": "B2",
+      "tags": [
+        "theme:laender"
+      ],
+      "text": "der Kontinent",
+      "fr": "continent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Kontinente"
+      },
+      "examples": [
+        {
+          "text": "Afrika ist ein riesiger Kontinent.",
+          "fr": "L’Afrique est un continent immense."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.laender.bevoelkerung",
+      "level": "B2",
+      "tags": [
+        "theme:laender"
+      ],
+      "text": "die Bevölkerung",
+      "fr": "population",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Bevölkerung wächst schnell.",
+          "fr": "La population croît vite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.laender.hauptstadt",
+      "level": "B2",
+      "tags": [
+        "theme:laender"
+      ],
+      "text": "die Hauptstadt",
+      "fr": "capitale",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Hauptstädte"
+      },
+      "examples": [
+        {
+          "text": "Berlin ist die Hauptstadt von Deutschland.",
+          "fr": "Berlin est la capitale de l’Allemagne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.laender.sprache",
+      "level": "B2",
+      "tags": [
+        "theme:laender"
+      ],
+      "text": "die Sprache",
+      "fr": "langue",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Sprachen"
+      },
+      "examples": [
+        {
+          "text": "Welche Sprache sprechen Sie zu Hause?",
+          "fr": "Quelle langue parlez-vous à la maison ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.laender.kultur",
+      "level": "B2",
+      "tags": [
+        "theme:laender"
+      ],
+      "text": "die Kultur",
+      "fr": "culture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Kulturen"
+      },
+      "examples": [
+        {
+          "text": "Die deutsche Kultur interessiert mich.",
+          "fr": "La culture allemande m’intéresse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.laender.integration",
+      "level": "B2",
+      "tags": [
+        "theme:laender"
+      ],
+      "text": "die Integration",
+      "fr": "intégration",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Integration braucht Zeit.",
+          "fr": "L’intégration prend du temps."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.laender.auswandern",
+      "level": "B2",
+      "tags": [
+        "theme:laender"
+      ],
+      "text": "auswandern",
+      "fr": "émigrer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wandere aus",
+        "pres3sg": "wandert aus",
+        "pres2sg": "wanderst aus",
+        "partizip": "ausgewandert"
+      },
+      "examples": [
+        {
+          "text": "Seine Familie ist nach Kanada ausgewandert.",
+          "fr": "Sa famille a émigré au Canada."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.laender.einwandern",
+      "level": "B2",
+      "tags": [
+        "theme:laender"
+      ],
+      "text": "einwandern",
+      "fr": "immigrer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wandere ein",
+        "pres3sg": "wandert ein",
+        "pres2sg": "wanderst ein",
+        "partizip": "eingewandert"
+      },
+      "examples": [
+        {
+          "text": "Viele Menschen wandern nach Deutschland ein.",
+          "fr": "Beaucoup de gens immigrent en Allemagne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.laender.sich-integrieren",
+      "level": "B2",
+      "tags": [
+        "theme:laender"
+      ],
+      "text": "sich integrieren",
+      "fr": "s’intégrer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "integriere mich",
+        "pres3sg": "integriert sich",
+        "pres2sg": "integrierst dich",
+        "partizip": "integriert"
+      },
+      "examples": [
+        {
+          "text": "Er hat sich schnell integriert.",
+          "fr": "Il s’est rapidement intégré."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.laender.stammen",
+      "level": "B2",
+      "tags": [
+        "theme:laender"
+      ],
+      "text": "stammen",
+      "fr": "venir (de), être originaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "stamme",
+        "pres3sg": "stammt",
+        "pres2sg": "stammst",
+        "partizip": "gestammt"
+      },
+      "examples": [
+        {
+          "text": "Sie stammt aus Österreich.",
+          "fr": "Elle est originaire d’Autriche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.laender.sich-anpassen",
+      "level": "B2",
+      "tags": [
+        "theme:laender"
+      ],
+      "text": "sich anpassen",
+      "fr": "s’adapter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "passe mich an",
+        "pres3sg": "passt sich an",
+        "pres2sg": "passt dich an",
+        "partizip": "angepasst"
+      },
+      "examples": [
+        {
+          "text": "Man muss sich an die neue Kultur anpassen.",
+          "fr": "Il faut s’adapter à la nouvelle culture."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.laender.auslaendisch",
+      "level": "B2",
+      "tags": [
+        "theme:laender"
+      ],
+      "text": "ausländisch",
+      "fr": "d’un autre pays, étranger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Der Film ist ausländisch.",
+          "fr": "Le film est étranger."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.laender.einheimisch",
+      "level": "B2",
+      "tags": [
+        "theme:laender"
+      ],
+      "text": "einheimisch",
+      "fr": "local, indigène",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Pflanze ist hier einheimisch.",
+          "fr": "Cette plante est indigène ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.laender.international",
+      "level": "B2",
+      "tags": [
+        "theme:laender"
+      ],
+      "text": "international",
+      "fr": "international",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das Festival ist international bekannt.",
+          "fr": "Le festival est connu dans le monde entier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.laender.fremd",
+      "level": "B2",
+      "tags": [
+        "theme:laender"
+      ],
+      "text": "fremd",
+      "fr": "étranger, inconnu",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Stadt war mir fremd.",
+          "fr": "La ville m’était inconnue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.laender.mehrsprachig",
+      "level": "B2",
+      "tags": [
+        "theme:laender"
+      ],
+      "text": "mehrsprachig",
+      "fr": "plurilingue",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Schweiz ist mehrsprachig.",
+          "fr": "La Suisse est plurilingue."
+        }
+      ]
+    }
+  ]
+}

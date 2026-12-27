@@ -1,0 +1,477 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b2.gebaeude",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Bâtiments et architecture (B2)"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:gebaeude"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 19 mot. Relecture indépendante (agent relecteur, non natif) : genres, pluriels et formes verbales vérifiés ; exemples ramenés à la forme de base (singulier, adjectifs non fléchis, présent actif)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.gebaeude.schloss",
+      "level": "B2",
+      "tags": [
+        "theme:gebaeude"
+      ],
+      "text": "das Schloss",
+      "fr": "château",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Schlösser"
+      },
+      "examples": [
+        {
+          "text": "Das Schloss liegt auf einem Hügel.",
+          "fr": "Le château est sur une colline."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gebaeude.burg",
+      "level": "B2",
+      "tags": [
+        "theme:gebaeude"
+      ],
+      "text": "die Burg",
+      "fr": "forteresse, château fort",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Burgen"
+      },
+      "examples": [
+        {
+          "text": "Die Burg stammt aus dem Mittelalter.",
+          "fr": "La forteresse date du Moyen Âge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gebaeude.turm",
+      "level": "B2",
+      "tags": [
+        "theme:gebaeude"
+      ],
+      "text": "der Turm",
+      "fr": "tour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Türme"
+      },
+      "examples": [
+        {
+          "text": "Vom Turm hat man eine schöne Aussicht.",
+          "fr": "De la tour, on a une belle vue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gebaeude.rathaus",
+      "level": "B2",
+      "tags": [
+        "theme:gebaeude"
+      ],
+      "text": "das Rathaus",
+      "fr": "mairie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Rathäuser"
+      },
+      "examples": [
+        {
+          "text": "Das Rathaus steht am Marktplatz.",
+          "fr": "La mairie se trouve sur la place du marché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gebaeude.fassade",
+      "level": "B2",
+      "tags": [
+        "theme:gebaeude"
+      ],
+      "text": "die Fassade",
+      "fr": "façade",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Fassaden"
+      },
+      "examples": [
+        {
+          "text": "Die Fassade wird renoviert.",
+          "fr": "La façade est rénovée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gebaeude.fundament",
+      "level": "B2",
+      "tags": [
+        "theme:gebaeude"
+      ],
+      "text": "das Fundament",
+      "fr": "fondations",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Fundamente"
+      },
+      "examples": [
+        {
+          "text": "Das Fundament ist aus Beton.",
+          "fr": "Les fondations sont en béton."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gebaeude.baustil",
+      "level": "B2",
+      "tags": [
+        "theme:gebaeude"
+      ],
+      "text": "der Baustil",
+      "fr": "style architectural",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Baustile"
+      },
+      "examples": [
+        {
+          "text": "Der Baustil ist gotisch.",
+          "fr": "Le style architectural est gothique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gebaeude.grundriss",
+      "level": "B2",
+      "tags": [
+        "theme:gebaeude"
+      ],
+      "text": "der Grundriss",
+      "fr": "plan (d’un bâtiment)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Grundrisse"
+      },
+      "examples": [
+        {
+          "text": "Der Grundriss der Wohnung ist praktisch.",
+          "fr": "Le plan de l’appartement est pratique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gebaeude.bauen",
+      "level": "B2",
+      "tags": [
+        "theme:gebaeude"
+      ],
+      "text": "bauen",
+      "fr": "construire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "baue",
+        "pres3sg": "baut",
+        "pres2sg": "baust",
+        "partizip": "gebaut"
+      },
+      "examples": [
+        {
+          "text": "Sie bauen ein Haus am Stadtrand.",
+          "fr": "Ils construisent une maison en périphérie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gebaeude.errichten",
+      "level": "B2",
+      "tags": [
+        "theme:gebaeude"
+      ],
+      "text": "errichten",
+      "fr": "ériger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "errichte",
+        "pres3sg": "errichtet",
+        "pres2sg": "errichtest",
+        "partizip": "errichtet"
+      },
+      "examples": [
+        {
+          "text": "Man errichtet hier ein neues Rathaus.",
+          "fr": "On érige ici une nouvelle mairie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gebaeude.abreissen",
+      "level": "B2",
+      "tags": [
+        "theme:gebaeude"
+      ],
+      "text": "abreißen",
+      "fr": "démolir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "reiße ab",
+        "pres3sg": "reißt ab",
+        "pres2sg": "reißt ab",
+        "partizip": "abgerissen"
+      },
+      "examples": [
+        {
+          "text": "Sie reißen das alte Haus ab.",
+          "fr": "Ils démolissent la vieille maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gebaeude.umbauen",
+      "level": "B2",
+      "tags": [
+        "theme:gebaeude"
+      ],
+      "text": "umbauen",
+      "fr": "transformer (travaux)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "baue um",
+        "pres3sg": "baut um",
+        "pres2sg": "baust um",
+        "partizip": "umgebaut"
+      },
+      "examples": [
+        {
+          "text": "Wir bauen die Scheune zu einer Wohnung um.",
+          "fr": "Nous transformons la grange en appartement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gebaeude.erweitern",
+      "level": "B2",
+      "tags": [
+        "theme:gebaeude"
+      ],
+      "text": "erweitern",
+      "fr": "agrandir, élargir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "erweitere",
+        "pres3sg": "erweitert",
+        "pres2sg": "erweiterst",
+        "partizip": "erweitert"
+      },
+      "examples": [
+        {
+          "text": "Sie erweitern das Museum.",
+          "fr": "Ils agrandissent le musée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gebaeude.sanieren",
+      "level": "B2",
+      "tags": [
+        "theme:gebaeude"
+      ],
+      "text": "sanieren",
+      "fr": "rénover (assainir)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "saniere",
+        "pres3sg": "saniert",
+        "pres2sg": "sanierst",
+        "partizip": "saniert"
+      },
+      "examples": [
+        {
+          "text": "Die Stadt saniert das alte Rathaus.",
+          "fr": "La ville rénove l’ancienne mairie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gebaeude.hoch",
+      "level": "B2",
+      "tags": [
+        "theme:gebaeude"
+      ],
+      "text": "hoch",
+      "fr": "haut",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Der Turm ist sehr hoch.",
+          "fr": "La tour est très haute."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gebaeude.gotisch",
+      "level": "B2",
+      "tags": [
+        "theme:gebaeude"
+      ],
+      "text": "gotisch",
+      "fr": "gothique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Kirche ist gotisch.",
+          "fr": "L’église est gothique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gebaeude.modern",
+      "level": "B2",
+      "tags": [
+        "theme:gebaeude"
+      ],
+      "text": "modern",
+      "fr": "moderne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das Museum ist sehr modern.",
+          "fr": "Le musée est très moderne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gebaeude.denkmalgeschuetzt",
+      "level": "B2",
+      "tags": [
+        "theme:gebaeude"
+      ],
+      "text": "denkmalgeschützt",
+      "fr": "classé monument historique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das Haus ist denkmalgeschützt.",
+          "fr": "La maison est classée monument historique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gebaeude.baufaellig",
+      "level": "B2",
+      "tags": [
+        "theme:gebaeude"
+      ],
+      "text": "baufällig",
+      "fr": "délabré, menaçant ruine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Scheune ist baufällig.",
+          "fr": "La grange menace ruine."
+        }
+      ]
+    }
+  ]
+}
