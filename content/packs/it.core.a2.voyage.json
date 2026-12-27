@@ -1,0 +1,846 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "it",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "it.core.a2.voyage",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Voyage"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:voyage",
+      "gram:futur-simple"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 29 mots et expressions du voyage (italien standard, tu et Lei), 1 leçon (le futur simple) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : 5 erreurs corrigées (étiquette de grammaire, ids, sujet des exercices) ; doute consigné : verbes en -care/-ciare au futur."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.it.voyage.vacanza",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "vacanza",
+      "fr": "vacances (une période)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Quest'anno facciamo una vacanza al mare.",
+          "fr": "Cette année, nous partons en vacances à la mer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.voyage.prenotazione",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "prenotazione",
+      "fr": "réservation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ho una prenotazione a nome Rossi.",
+          "fr": "J’ai une réservation au nom de Rossi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.voyage.camera-v",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "camera singola",
+      "fr": "chambre simple",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Vorrei una camera singola.",
+          "fr": "Je voudrais une chambre simple."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.voyage.hotel",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "hotel",
+      "fr": "hôtel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Questo hotel ha una bella piscina.",
+          "fr": "Cet hôtel a une belle piscine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.voyage.pensione",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "pensione",
+      "fr": "pension (hôtel)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La pensione completa costa di più.",
+          "fr": "La pension complète coûte plus cher."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.voyage.mappa",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "mappa",
+      "fr": "plan, carte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Hai una mappa della città?",
+          "fr": "As-tu un plan de la ville ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.voyage.turista",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "turista",
+      "fr": "touriste",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Ci sono molti turisti a Venezia.",
+          "fr": "Il y a beaucoup de touristes à Venise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.voyage.spiaggia",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "spiaggia",
+      "fr": "plage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La spiaggia è piena di gente.",
+          "fr": "La plage est pleine de monde."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.voyage.montagna",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "montagna",
+      "fr": "montagne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "In inverno andiamo in montagna.",
+          "fr": "En hiver, nous allons à la montagne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.voyage.lago",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "lago",
+      "fr": "lac",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il lago è molto tranquillo.",
+          "fr": "Le lac est très calme."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.voyage.isola",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "isola",
+      "fr": "île",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Questa isola è bellissima.",
+          "fr": "Cette île est magnifique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.voyage.foto",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "foto",
+      "fr": "photo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Faccio molte foto.",
+          "fr": "Je prends beaucoup de photos."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.voyage.ricordo",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "ricordo",
+      "fr": "souvenir (objet)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Compro un ricordo per mia madre.",
+          "fr": "J’achète un souvenir pour ma mère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.voyage.dogana",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "dogana",
+      "fr": "douane",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Alla dogana controllano il passaporto.",
+          "fr": "À la douane, on contrôle le passeport."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.voyage.bagaglio",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "bagaglio",
+      "fr": "bagage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il mio bagaglio è pesante.",
+          "fr": "Mon bagage est lourd."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.voyage.partenza",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "partenza",
+      "fr": "départ",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La partenza è alle sette.",
+          "fr": "Le départ est à sept heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.voyage.ritorno",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "ritorno",
+      "fr": "retour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il ritorno è domenica.",
+          "fr": "Le retour est dimanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.voyage.prenotare",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "prenotare",
+      "fr": "réserver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Prenoto una camera doppia.",
+          "fr": "Je réserve une chambre double."
+        }
+      ],
+      "forms": {
+        "present": "prenoto"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.voyage.visitare",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "visitare",
+      "fr": "visiter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Visito la città domani.",
+          "fr": "Je visite la ville demain."
+        }
+      ],
+      "forms": {
+        "present": "visito"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.voyage.restare",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "restare",
+      "fr": "rester",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Resto tre giorni a Roma.",
+          "fr": "Je reste trois jours à Rome."
+        }
+      ],
+      "forms": {
+        "present": "resto"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.voyage.tornare",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "tornare",
+      "fr": "revenir, rentrer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Torno a casa domenica.",
+          "fr": "Je rentre à la maison dimanche."
+        }
+      ],
+      "forms": {
+        "present": "torno"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.voyage.famoso",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "famoso",
+      "fr": "célèbre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Il Colosseo è famoso.",
+          "fr": "Le Colisée est célèbre."
+        }
+      ],
+      "forms": {
+        "f": "famosa"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.voyage.tranquillo",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "tranquillo",
+      "fr": "calme, tranquille",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Il paese è molto tranquillo.",
+          "fr": "Le village est très calme."
+        }
+      ],
+      "forms": {
+        "f": "tranquilla"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.voyage.ho-prenotato",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "Ho prenotato una camera.",
+      "fr": "J’ai réservé une chambre.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Buonasera, ho prenotato una camera per due notti.",
+          "fr": "Bonsoir, j’ai réservé une chambre pour deux nuits."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.voyage.quante-notti",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "Per quante notti?",
+      "fr": "Pour combien de nuits ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Per quante notti? — Per tre notti.",
+          "fr": "Pour combien de nuits ? — Pour trois nuits."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.voyage.la-colazione-e-inclusa",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "La colazione è inclusa?",
+      "fr": "Le petit-déjeuner est-il compris ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Scusi, la colazione è inclusa?",
+          "fr": "Excusez-moi, le petit-déjeuner est-il compris ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.voyage.dove-posso-comprare",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "Dove posso comprare un biglietto?",
+      "fr": "Où puis-je acheter un billet ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Scusi, dove posso comprare un biglietto?",
+          "fr": "Excusez-moi, où puis-je acheter un billet ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.voyage.vado-in-vacanza",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "Vado in vacanza.",
+      "fr": "Je pars en vacances.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ad agosto vado in vacanza in Sicilia.",
+          "fr": "En août, je pars en vacances en Sicile."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.voyage.buone-vacanze",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "Buone vacanze!",
+      "fr": "Bonnes vacances !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Buone vacanze e a presto!",
+          "fr": "Bonnes vacances et à bientôt !"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.it.futuro-semplice",
+      "level": "A2",
+      "tags": [
+        "gram:futur-simple"
+      ],
+      "fr": "Parler de l’avenir : le futur simple (« andrò, prenoterò »)",
+      "title": {
+        "fr": "Parler de l’avenir : le futur simple (« andrò, prenoterò »)"
+      },
+      "teaser": "parlerò · andrò · sarò",
+      "body": {
+        "fr": "- Le futur simple se forme avec l’**infinitif sans le -e final** + **-ò, -ai, -à, -emo, -ete, -anno** : **parlerò, parlerai, parlerà, parleremo, parlerete, parleranno**.\n- Les verbes en **-are** changent le **a** en **e** : **parlare → parlerò**, **prenotare → prenoterò**.\n- Quelques verbes courants sont **irréguliers** : **essere → sarò**, **avere → avrò**, **andare → andrò**, **fare → farò**.\n- En italien, on emploie aussi le **présent** pour un futur proche : **domani parto** (je pars demain).\n- Le futur peut aussi exprimer une supposition : **sarà a casa** (il doit être à la maison)."
+      },
+      "idea": {
+        "fr": "Comme en français, il existe un futur simple (*je parlerai*, *j’irai*). Mais, comme en français parlé, on utilise très souvent le présent avec une indication de temps : **domani parto**. Le futur simple sert surtout pour les plans plus lointains ou les suppositions."
+      },
+      "examples": [
+        {
+          "text": "L'anno prossimo andrò in Italia.",
+          "fr": "L’année prochaine, j’irai en Italie."
+        },
+        {
+          "text": "Prenoterò un albergo.",
+          "fr": "Je réserverai un hôtel."
+        },
+        {
+          "text": "Domani parto presto.",
+          "fr": "Demain, je pars tôt."
+        },
+        {
+          "text": "Sarà un bel viaggio.",
+          "fr": "Ce sera un beau voyage."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne confonds pas **parlerò** (futur, avec *-ò* accentué) et **parlo** (présent). Et retiens que **andare, essere, avere** sont irréguliers : **andrò, sarò, avrò**."
+      },
+      "exercises": [
+        "ex.it.fut-01",
+        "ex.it.fut-02",
+        "ex.it.fut-03",
+        "ex.it.fut-04",
+        "ex.it.fut-05",
+        "ex.it.fut-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.fut-01",
+      "level": "A2",
+      "tags": [
+        "gram:futur-simple"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au futur."
+      },
+      "prompt": "L'anno prossimo io {{andrò}} in Italia. (andare)",
+      "fr": "L’année prochaine, j’irai en Italie.",
+      "accept": {
+        "1": [
+          "andrò"
+        ]
+      },
+      "explain": {
+        "fr": "*Andare* est irrégulier : *andrò*."
+      },
+      "see": [
+        "gram.it.futuro-semplice"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.fut-02",
+      "level": "A2",
+      "tags": [
+        "gram:futur-simple"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au futur."
+      },
+      "prompt": "Domani io {{prenoterò}} un albergo. (prenotare)",
+      "fr": "Demain, je réserverai un hôtel.",
+      "accept": {
+        "1": [
+          "prenoterò"
+        ]
+      },
+      "explain": {
+        "fr": "*-are* devient *-erò* : *prenoterò*."
+      },
+      "see": [
+        "gram.it.futuro-semplice"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.fut-03",
+      "level": "A2",
+      "tags": [
+        "gram:futur-simple"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au futur."
+      },
+      "prompt": "Tu {{sarai}} a casa domani? (essere)",
+      "fr": "Seras-tu chez toi demain ?",
+      "accept": {
+        "1": [
+          "sarai"
+        ]
+      },
+      "explain": {
+        "fr": "*Essere* est irrégulier : *sarai*."
+      },
+      "see": [
+        "gram.it.futuro-semplice"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.fut-04",
+      "level": "A2",
+      "tags": [
+        "gram:futur-simple"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au futur."
+      },
+      "prompt": "Marta {{partirà}} presto. (partire)",
+      "fr": "Marta partira tôt.",
+      "accept": {
+        "1": [
+          "partirà"
+        ]
+      },
+      "explain": {
+        "fr": "Verbe en *-ire* : *partirà*."
+      },
+      "see": [
+        "gram.it.futuro-semplice"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.fut-05",
+      "level": "A2",
+      "tags": [
+        "gram:futur-simple"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au futur."
+      },
+      "prompt": "Noi {{visiteremo}} Roma. (visitare)",
+      "fr": "Nous visiterons Rome.",
+      "accept": {
+        "1": [
+          "visiteremo"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « noi » : *-eremo*."
+      },
+      "see": [
+        "gram.it.futuro-semplice"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.fut-06",
+      "level": "A2",
+      "tags": [
+        "gram:futur-simple"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au futur."
+      },
+      "prompt": "Loro {{avranno}} un bel viaggio. (avere)",
+      "fr": "Ils auront un beau voyage.",
+      "accept": {
+        "1": [
+          "avranno"
+        ]
+      },
+      "explain": {
+        "fr": "*Avere* est irrégulier : *avranno*."
+      },
+      "see": [
+        "gram.it.futuro-semplice"
+      ]
+    }
+  ]
+}

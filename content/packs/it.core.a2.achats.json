@@ -1,0 +1,806 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "it",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "it.core.a2.achats",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Achats"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:achats",
+      "gram:pronom-cod"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 27 mots et expressions des achats (italien standard, Lei), 1 leçon (pronoms compléments directs) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : 5 erreurs corrigées (ids, explication, élision), améliorations notées ; doute consigné : taglia / misura pour les vêtements."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.it.achats.prezzo",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "prezzo",
+      "fr": "prix",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Qual è il prezzo di questa borsa?",
+          "fr": "Quel est le prix de ce sac ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.achats.saldi",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "saldi",
+      "fr": "soldes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "A gennaio ci sono i saldi.",
+          "fr": "En janvier, il y a les soldes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.achats.sconto",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "sconto",
+      "fr": "réduction, remise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "C'è uno sconto del dieci per cento.",
+          "fr": "Il y a une réduction de dix pour cent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.achats.scontrino",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "scontrino",
+      "fr": "ticket de caisse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mi dà lo scontrino, per favore?",
+          "fr": "Pouvez-vous me donner le ticket, s’il vous plaît ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.achats.cassa",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "cassa",
+      "fr": "caisse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La cassa è là in fondo.",
+          "fr": "La caisse est tout au fond."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.achats.carta",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "carta",
+      "fr": "carte (de crédit) ; papier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Pago con la carta.",
+          "fr": "Je paie par carte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.achats.contanti",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "contanti",
+      "fr": "espèces, liquide",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Pago in contanti.",
+          "fr": "Je paie en espèces."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.achats.resto",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "resto",
+      "fr": "monnaie (rendue)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Tenga pure il resto.",
+          "fr": "Gardez la monnaie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.achats.sacchetto",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "sacchetto",
+      "fr": "sac (en plastique ou papier)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Vuole un sacchetto?",
+          "fr": "Voulez-vous un sac ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.achats.regalo",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "regalo",
+      "fr": "cadeau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Cerco un regalo per mia madre.",
+          "fr": "Je cherche un cadeau pour ma mère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.achats.misura",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "misura",
+      "fr": "taille, mesure",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Che misura porta?",
+          "fr": "Quelle taille faites-vous ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.achats.chilo",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "chilo",
+      "fr": "kilo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Un chilo di pomodori, per favore.",
+          "fr": "Un kilo de tomates, s’il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.achats.etto",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "etto",
+      "fr": "cent grammes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Due etti di prosciutto, per favore.",
+          "fr": "Deux cents grammes de jambon, s’il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.achats.bottiglia",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "bottiglia",
+      "fr": "bouteille",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Vorrei una bottiglia d'acqua.",
+          "fr": "Je voudrais une bouteille d’eau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.achats.euro",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "euro",
+      "fr": "euro",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Costa venti euro.",
+          "fr": "Ça coûte vingt euros."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.achats.panetteria",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "panetteria",
+      "fr": "boulangerie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La panetteria apre alle sette.",
+          "fr": "La boulangerie ouvre à sept heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.achats.macelleria",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "macelleria",
+      "fr": "boucherie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La macelleria è chiusa il lunedì.",
+          "fr": "La boucherie est fermée le lundi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.achats.pagare",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "pagare",
+      "fr": "payer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Pago con la carta.",
+          "fr": "Je paie par carte."
+        }
+      ],
+      "forms": {
+        "present": "pago"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.achats.spendere",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "spendere",
+      "fr": "dépenser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Spendo troppo al supermercato.",
+          "fr": "Je dépense trop au supermarché."
+        }
+      ],
+      "forms": {
+        "present": "spendo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.achats.caro",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "caro",
+      "fr": "cher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Questa borsa è troppo cara.",
+          "fr": "Ce sac est trop cher."
+        }
+      ],
+      "forms": {
+        "f": "cara"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.achats.economico",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "economico",
+      "fr": "bon marché, économique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Questo negozio è economico.",
+          "fr": "Ce magasin est bon marché."
+        }
+      ],
+      "forms": {
+        "f": "economica"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.achats.quanto-costa-a",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Quanto costa?",
+      "fr": "Combien ça coûte ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Scusi, quanto costa questa borsa?",
+          "fr": "Excusez-moi, combien coûte ce sac ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.achats.posso-pagare-con-carta",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Posso pagare con la carta?",
+      "fr": "Puis-je payer par carte ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Posso pagare con la carta o solo in contanti?",
+          "fr": "Puis-je payer par carte ou seulement en espèces ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.achats.e-troppo-caro",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "È troppo caro.",
+      "fr": "C’est trop cher.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Mi piace, ma è troppo caro.",
+          "fr": "Il me plaît, mais c’est trop cher."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.achats.c-e-uno-sconto",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "C'è uno sconto?",
+      "fr": "Y a-t-il une réduction ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Scusi, c'è uno sconto per studenti?",
+          "fr": "Excusez-moi, y a-t-il une réduction pour les étudiants ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.achats.sto-solo-guardando",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Sto solo guardando.",
+      "fr": "Je regarde seulement.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Posso aiutarla? — Sto solo guardando, grazie.",
+          "fr": "Puis-je vous aider ? — Je regarde seulement, merci."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.achats.mi-da",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Mi dà un chilo di mele?",
+      "fr": "Pouvez-vous me donner un kilo de pommes ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Buongiorno, mi dà un chilo di mele?",
+          "fr": "Bonjour, pouvez-vous me donner un kilo de pommes ?"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.it.pronomi-diretti",
+      "level": "A2",
+      "tags": [
+        "gram:pronom-cod"
+      ],
+      "fr": "Les pronoms compléments directs : « lo », « la », « li », « le »",
+      "title": {
+        "fr": "Les pronoms compléments directs : « lo », « la », « li », « le »"
+      },
+      "teaser": "lo prendo · la compro · li vedo",
+      "body": {
+        "fr": "- Pour ne pas répéter un nom, on le remplace par un **pronom** placé **avant le verbe**.\n- Les pronoms : **lo** (masculin singulier) · **la** (féminin singulier) · **li** (masculin pluriel) · **le** (féminin pluriel).\n- *il pane* → **lo compro** (je l’achète) ; *la borsa* → **la prendo** ; *gli occhiali* → **li cerco** ; *le scarpe* → **le provo**.\n- **lo** et **la** s’élident devant une voyelle ou un *h* : **l'aspetto**, **l'amo**.\n- Avec **mi**, **ti** : **mi vedi**, **ti vedo**.\n- Avec un infinitif, le pronom se colle à la fin : **voglio comprarlo**."
+      },
+      "idea": {
+        "fr": "En français aussi, le pronom se place avant le verbe : *je le prends, je la vois*. En italien, ce sont **lo, la, li, le** : il faut choisir selon le genre et le nombre du nom remplacé. C’est exactement ce qu’il te faut au magasin : **« La borsa? La prendo. »**"
+      },
+      "examples": [
+        {
+          "text": "Il pane? Lo compro.",
+          "fr": "Le pain ? Je l’achète."
+        },
+        {
+          "text": "La giacca? La prendo.",
+          "fr": "La veste ? Je la prends."
+        },
+        {
+          "text": "Gli occhiali? Li cerco.",
+          "fr": "Les lunettes ? Je les cherche."
+        },
+        {
+          "text": "Le scarpe? Le provo.",
+          "fr": "Les chaussures ? Je les essaie."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne mets pas le pronom après le verbe conjugué : *compro lo* est faux, on dit **lo compro**. Seul l’infinitif (et l’impératif) le garde après : **voglio comprarlo**."
+      },
+      "exercises": [
+        "ex.it.lo-01",
+        "ex.it.lo-02",
+        "ex.it.lo-03",
+        "ex.it.lo-04",
+        "ex.it.lo-05",
+        "ex.it.lo-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.lo-01",
+      "level": "A2",
+      "tags": [
+        "gram:pronom-cod"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Remplace le nom par le pronom."
+      },
+      "prompt": "Il pane? {{Lo}} compro.",
+      "fr": "Le pain ? Je l’achète.",
+      "accept": {
+        "1": [
+          "Lo",
+          "lo"
+        ]
+      },
+      "explain": {
+        "fr": "*Il pane* est masculin singulier : *lo*."
+      },
+      "see": [
+        "gram.it.pronomi-diretti"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.lo-02",
+      "level": "A2",
+      "tags": [
+        "gram:pronom-cod"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Remplace le nom par le pronom."
+      },
+      "prompt": "La borsa? {{La}} prendo.",
+      "fr": "Le sac ? Je le prends.",
+      "accept": {
+        "1": [
+          "La",
+          "la"
+        ]
+      },
+      "explain": {
+        "fr": "*La borsa* est féminin singulier en italien (même si « sac » est masculin en français) : *la*."
+      },
+      "see": [
+        "gram.it.pronomi-diretti"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.lo-03",
+      "level": "A2",
+      "tags": [
+        "gram:pronom-cod"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Remplace le nom par le pronom."
+      },
+      "prompt": "Gli occhiali? {{Li}} cerco.",
+      "fr": "Les lunettes ? Je les cherche.",
+      "accept": {
+        "1": [
+          "Li",
+          "li"
+        ]
+      },
+      "explain": {
+        "fr": "*Gli occhiali* est masculin pluriel : *li*."
+      },
+      "see": [
+        "gram.it.pronomi-diretti"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.lo-04",
+      "level": "A2",
+      "tags": [
+        "gram:pronom-cod"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Remplace le nom par le pronom."
+      },
+      "prompt": "Le scarpe? {{Le}} provo.",
+      "fr": "Les chaussures ? Je les essaie.",
+      "accept": {
+        "1": [
+          "Le",
+          "le"
+        ]
+      },
+      "explain": {
+        "fr": "*Le scarpe* est féminin pluriel : *le*."
+      },
+      "see": [
+        "gram.it.pronomi-diretti"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.lo-05",
+      "level": "A2",
+      "tags": [
+        "gram:pronom-cod"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Remplace le nom par le pronom."
+      },
+      "prompt": "Il biglietto? {{Lo}} compro adesso.",
+      "fr": "Le billet ? Je l’achète maintenant.",
+      "accept": {
+        "1": [
+          "Lo",
+          "lo"
+        ]
+      },
+      "explain": {
+        "fr": "*Il biglietto* est masculin singulier : *lo*."
+      },
+      "see": [
+        "gram.it.pronomi-diretti"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.lo-06",
+      "level": "A2",
+      "tags": [
+        "gram:pronom-cod"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Remplace le nom par le pronom."
+      },
+      "prompt": "Le mele? {{Le}} voglio.",
+      "fr": "Les pommes ? Je les veux.",
+      "accept": {
+        "1": [
+          "Le",
+          "le"
+        ]
+      },
+      "explain": {
+        "fr": "*Le mele* est féminin pluriel : *le*."
+      },
+      "see": [
+        "gram.it.pronomi-diretti"
+      ]
+    }
+  ]
+}
