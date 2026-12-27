@@ -9,6 +9,7 @@ import histoiresEs2 from '../../content/histoires/histoires-es-2.json'
 import histoiresEs3 from '../../content/histoires/histoires-es-3.json'
 import histoiresEs4 from '../../content/histoires/histoires-es-4.json'
 import histoiresDe1 from '../../content/histoires/histoires-de-1.json'
+import histoiresDe2 from '../../content/histoires/histoires-de-2.json'
 import { BOOT_TARGET_LANG, type LangCode } from '../engine/langs'
 import { addableRefs, questionExercise, storyLei, type ShadowProgress, type StoriesFile, type Story, type StoryProgress } from '../engine/histoires'
 import { cardId, isNew, newCard } from '../engine/srs'
@@ -25,7 +26,7 @@ function storiesOf(files: unknown[]): Story[] {
 export const STORIES_RO = storiesOf(glossData([histoiresB1]))
 export const STORIES_EN = storiesOf([histoiresEn1, histoiresEn2])
 export const STORIES_ES = storiesOf([histoiresEs1, histoiresEs2, histoiresEs3, histoiresEs4])
-export const STORIES_DE = storiesOf([histoiresDe1])
+export const STORIES_DE = storiesOf([histoiresDe1, histoiresDe2])
 export const storiesOfLang = (lang: LangCode): Story[] => (lang === 'en' ? STORIES_EN : lang === 'es' ? STORIES_ES : lang === 'de' ? STORIES_DE : lang === 'ro' ? STORIES_RO : [])
 
 /** Histoires du monde actif, dans l'ordre de lecture conseillé. */
