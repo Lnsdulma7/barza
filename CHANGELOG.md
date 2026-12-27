@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.287.25 — 2026-12-27 — Allemand B1 : lot 6
+
+- Allemand B1 lot 6 : 3 packs (verbes avec préposition, adverbes, qualités et émotions), 88 entrées, relus par un agent indépendant.
+
 ## 0.287.24 — 2026-12-27 — Roumain C2 : vocabulaire
 
 - Vocabulaire roumain C2 : 7 packs, environ 629 entrées, relus par un agent indépendant.
