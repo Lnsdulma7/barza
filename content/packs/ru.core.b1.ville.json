@@ -1,0 +1,625 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.b1.ville",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Ville et directions"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:ville",
+      "gram:prepositions"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 18 mots et expressions de ville et d'orientation (russe standard), 1 leçon (prépositions de lieu) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : lexique A1 remplacé par du vocabulaire B1 (12 doublons), exemple et exercice avec « между », ponctuation de la leçon ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.ville.prospekt",
+      "level": "B1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "проспект",
+      "fr": "avenue",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это широкий проспект.",
+          "fr": "C'est une large avenue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.ville.pereulok",
+      "level": "B1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "переулок",
+      "fr": "ruelle, petite rue",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Банк находится в переулке.",
+          "fr": "La banque se trouve dans une ruelle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.ville.trotuar",
+      "level": "B1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "тротуар",
+      "fr": "trottoir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Идите по тротуару.",
+          "fr": "Marchez sur le trottoir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.ville.perekhod",
+      "level": "B1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "переход",
+      "fr": "passage (piéton)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Здесь пешеходный переход.",
+          "fr": "Il y a un passage piéton ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.ville.povorot",
+      "level": "B1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "поворот",
+      "fr": "virage, tournant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Там поворот направо.",
+          "fr": "Là-bas, il y a un virage à droite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.ville.zdanie",
+      "level": "B1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "здание",
+      "fr": "bâtiment",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Это старое здание.",
+          "fr": "C'est un vieux bâtiment."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.ville.rasstoyanie",
+      "level": "B1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "расстояние",
+      "fr": "distance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Расстояние небольшое.",
+          "fr": "La distance est courte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.ville.naberezhnaya",
+      "level": "B1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "набережная",
+      "fr": "quai, front de mer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мы гуляем по набережной.",
+          "fr": "Nous nous promenons sur le quai."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.ville.vyveska",
+      "level": "B1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "вывеска",
+      "fr": "enseigne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Вывеска красная.",
+          "fr": "L'enseigne est rouge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.ville.dostoprimechatelnost",
+      "level": "B1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "достопримечательность",
+      "fr": "curiosité touristique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это известная достопримечательность.",
+          "fr": "C'est une curiosité touristique célèbre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.ville.peshekhodnyy",
+      "level": "B1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "пешеходный",
+      "fr": "piéton",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "пешеходная"
+      },
+      "examples": [
+        {
+          "text": "Это пешеходная улица.",
+          "fr": "C'est une rue piétonne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.ville.nakhoditsya",
+      "level": "B1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "находиться",
+      "fr": "se trouver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "нахожусь"
+      },
+      "examples": [
+        {
+          "text": "Я нахожусь рядом с банком.",
+          "fr": "Je me trouve à côté de la banque."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.ville.dobirat",
+      "level": "B1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "добираться",
+      "fr": "se rendre, arriver (en transport)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "добираюсь"
+      },
+      "examples": [
+        {
+          "text": "Я добираюсь на метро.",
+          "fr": "Je me rends là-bas en métro."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.ville.peresekat",
+      "level": "B1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "пересекать",
+      "fr": "traverser (une frontière, une rue)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "пересекаю"
+      },
+      "examples": [
+        {
+          "text": "Я пересекаю улицу.",
+          "fr": "Je traverse la rue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.ville.prokhodit",
+      "level": "B1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "проходить",
+      "fr": "passer, traverser (à pied)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "прохожу"
+      },
+      "examples": [
+        {
+          "text": "Я прохожу мимо банка.",
+          "fr": "Je passe devant la banque."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.ville.kak-dobratsya",
+      "level": "B1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "Как добраться до центра?",
+      "fr": "Comment se rendre au centre ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Извините, как добраться до центра?",
+          "fr": "Excusez-moi, comment se rendre au centre ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.ville.kak-proyti",
+      "level": "B1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "Как пройти к метро?",
+      "fr": "Comment aller au métro ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Извините, как пройти к метро?",
+          "fr": "Excusez-moi, comment aller au métro ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.ville.v-dvukh-shagakh",
+      "level": "B1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "Это в двух шагах отсюда.",
+      "fr": "C'est à deux pas d'ici.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Банк? Это в двух шагах отсюда.",
+          "fr": "La banque ? C'est à deux pas d'ici."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.predlogi-mesta",
+      "level": "B1",
+      "tags": [
+        "gram:prepositions"
+      ],
+      "fr": "Se repérer : « около », « напротив », « между », « рядом с »",
+      "title": {
+        "fr": "Se repérer : « около », « напротив », « между », « рядом с »"
+      },
+      "teaser": "около банка · напротив парка",
+      "body": {
+        "fr": "- Plusieurs prépositions de lieu se construisent avec le **génitif** : **около** (près de), **напротив** (en face de), **у** (chez, près de), **от** (depuis), **до** (jusqu'à).\n- *Банк около парка.* ; *Магазин напротив метро.*\n- **Рядом с** (à côté de) est suivi de l'**instrumental** : *Банк рядом с парком.* \n- **Между** (entre) : *Кафе между банком и парком.* (instrumental)\n- Pour demander son chemin : *Как пройти к метро?* (*к* + datif : *к метро*, *к банку*, *к школе*)\n\n| préposition | cas | exemple |\n|---|---|---|\n| *около* | génitif | *около парка* |\n| *напротив* | génitif | *напротив банка* |\n| *рядом с* | instrumental | *рядом с парком* |\n| *между* | instrumental | *между банком и парком* |"
+      },
+      "idea": {
+        "fr": "En français, *près de* ou *en face de* suivent le nom tel quel. En russe, la préposition impose un cas : le génitif pour *около* et *напротив*, l'instrumental pour *рядом с* et *между*."
+      },
+      "examples": [
+        {
+          "text": "Кафе между банком и парком.",
+          "fr": "Le café est entre la banque et le parc."
+        },
+        {
+          "text": "Банк около парка.",
+          "fr": "La banque est près du parc."
+        },
+        {
+          "text": "Магазин напротив метро.",
+          "fr": "Le magasin est en face du métro."
+        },
+        {
+          "text": "Банк рядом с парком.",
+          "fr": "La banque est à côté du parc."
+        },
+        {
+          "text": "Как пройти к метро?",
+          "fr": "Comment aller jusqu'au métro ?"
+        }
+      ],
+      "pitfall": {
+        "fr": "Après *около* et *напротив*, ne laisse pas le nom au nominatif : *около парка*, pas *около парк*."
+      },
+      "exercises": [
+        "ex.ru.pm-01",
+        "ex.ru.pm-02",
+        "ex.ru.pm-03",
+        "ex.ru.pm-04",
+        "ex.ru.pm-05",
+        "ex.ru.pm-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.pm-01",
+      "level": "B1",
+      "tags": [
+        "gram:prepositions"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom au bon cas."
+      },
+      "prompt": "Банк около {{парка}}. (парк)",
+      "fr": "La banque est près du parc.",
+      "accept": {
+        "1": [
+          "парка"
+        ]
+      },
+      "explain": {
+        "fr": "*Около* + génitif : *парка*."
+      },
+      "see": [
+        "gram.ru.predlogi-mesta"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.pm-02",
+      "level": "B1",
+      "tags": [
+        "gram:prepositions"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom au bon cas."
+      },
+      "prompt": "Магазин напротив {{банка}}. (банк)",
+      "fr": "Le magasin est en face de la banque.",
+      "accept": {
+        "1": [
+          "банка"
+        ]
+      },
+      "explain": {
+        "fr": "*Напротив* + génitif : *банка*."
+      },
+      "see": [
+        "gram.ru.predlogi-mesta"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.pm-03",
+      "level": "B1",
+      "tags": [
+        "gram:prepositions"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom au bon cas."
+      },
+      "prompt": "Аптека рядом с {{банком}}. (банк)",
+      "fr": "La pharmacie est à côté de la banque.",
+      "accept": {
+        "1": [
+          "банком"
+        ]
+      },
+      "explain": {
+        "fr": "*Рядом с* + instrumental : *банком*."
+      },
+      "see": [
+        "gram.ru.predlogi-mesta"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.pm-04",
+      "level": "B1",
+      "tags": [
+        "gram:prepositions"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom au bon cas."
+      },
+      "prompt": "Остановка около {{школы}}. (школа)",
+      "fr": "L'arrêt est près de l'école.",
+      "accept": {
+        "1": [
+          "школы"
+        ]
+      },
+      "explain": {
+        "fr": "*Около* + génitif : *школы*."
+      },
+      "see": [
+        "gram.ru.predlogi-mesta"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.pm-05",
+      "level": "B1",
+      "tags": [
+        "gram:prepositions"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom au bon cas."
+      },
+      "prompt": "Музей напротив {{площади}}. (площадь)",
+      "fr": "Le musée est en face de la place.",
+      "accept": {
+        "1": [
+          "площади"
+        ]
+      },
+      "explain": {
+        "fr": "*Напротив* + génitif : *площади*."
+      },
+      "see": [
+        "gram.ru.predlogi-mesta"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.pm-06",
+      "level": "B1",
+      "tags": [
+        "gram:prepositions"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom au bon cas."
+      },
+      "prompt": "Кафе между {{банком}} и парком. (банк)",
+      "fr": "Le café est entre la banque et le parc.",
+      "accept": {
+        "1": [
+          "банком"
+        ]
+      },
+      "explain": {
+        "fr": "*Между* + instrumental : *банком*."
+      },
+      "see": [
+        "gram.ru.predlogi-mesta"
+      ]
+    }
+  ]
+}

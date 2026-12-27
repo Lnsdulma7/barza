@@ -1,0 +1,676 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.b1.gouts",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Goûts et préférences"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:gouts",
+      "gram:datif"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 20 mots et expressions de goûts (russe standard), 1 leçon (le datif) et 7 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 9 corrections (doublon подарок retiré, exemples vkus, mode et goûts, proverbe, -ю et pronoms avec н- ajoutés au datif, exercice учитель) ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.gouts.vkus",
+      "level": "B1",
+      "tags": [
+        "theme:gouts"
+      ],
+      "text": "вкус",
+      "fr": "goût, saveur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "У этого сыра приятный вкус.",
+          "fr": "Ce fromage a un goût agréable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gouts.predpochtenie",
+      "level": "B1",
+      "tags": [
+        "theme:gouts"
+      ],
+      "text": "предпочтение",
+      "fr": "préférence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "У меня другие предпочтения.",
+          "fr": "J'ai d'autres préférences."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gouts.stil",
+      "level": "B1",
+      "tags": [
+        "theme:gouts"
+      ],
+      "text": "стиль",
+      "fr": "style",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "У неё красивый стиль.",
+          "fr": "Elle a un beau style."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gouts.moda",
+      "level": "B1",
+      "tags": [
+        "theme:gouts"
+      ],
+      "text": "мода",
+      "fr": "mode",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это уже не в моде.",
+          "fr": "Ce n'est plus à la mode."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gouts.uvlekatsya",
+      "level": "B1",
+      "tags": [
+        "theme:gouts"
+      ],
+      "text": "увлекаться",
+      "fr": "se passionner pour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "увлекаюсь"
+      },
+      "examples": [
+        {
+          "text": "Я увлекаюсь музыкой.",
+          "fr": "Je me passionne pour la musique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gouts.lyubimyy",
+      "level": "B1",
+      "tags": [
+        "theme:gouts"
+      ],
+      "text": "любимый",
+      "fr": "préféré, bien-aimé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "любимая"
+      },
+      "examples": [
+        {
+          "text": "Это мой любимый фильм.",
+          "fr": "C'est mon film préféré."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gouts.vkusnyy",
+      "level": "B1",
+      "tags": [
+        "theme:gouts"
+      ],
+      "text": "вкусный",
+      "fr": "bon (au goût)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "вкусная"
+      },
+      "examples": [
+        {
+          "text": "Этот суп очень вкусный.",
+          "fr": "Cette soupe est délicieuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gouts.modnyy",
+      "level": "B1",
+      "tags": [
+        "theme:gouts"
+      ],
+      "text": "модный",
+      "fr": "à la mode",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "модная"
+      },
+      "examples": [
+        {
+          "text": "Это модная куртка.",
+          "fr": "C'est une veste à la mode."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gouts.krasivyy",
+      "level": "B1",
+      "tags": [
+        "theme:gouts"
+      ],
+      "text": "красивый",
+      "fr": "beau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "красивая"
+      },
+      "examples": [
+        {
+          "text": "Это красивый город.",
+          "fr": "C'est une belle ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gouts.strannyy",
+      "level": "B1",
+      "tags": [
+        "theme:gouts"
+      ],
+      "text": "странный",
+      "fr": "étrange",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "странная"
+      },
+      "examples": [
+        {
+          "text": "Это странная идея.",
+          "fr": "C'est une idée étrange."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gouts.osobenno",
+      "level": "B1",
+      "tags": [
+        "theme:gouts"
+      ],
+      "text": "особенно",
+      "fr": "surtout, particulièrement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Я особенно люблю музыку.",
+          "fr": "J'aime particulièrement la musique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gouts.skoree",
+      "level": "B1",
+      "tags": [
+        "theme:gouts"
+      ],
+      "text": "скорее",
+      "fr": "plutôt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Я скорее люблю чай, чем кофе.",
+          "fr": "J'aime plutôt le thé que le café."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gouts.predpochitat",
+      "level": "B1",
+      "tags": [
+        "theme:gouts"
+      ],
+      "text": "предпочитать",
+      "fr": "préférer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "предпочитаю"
+      },
+      "examples": [
+        {
+          "text": "Я предпочитаю чай.",
+          "fr": "Je préfère le thé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gouts.darit",
+      "level": "B1",
+      "tags": [
+        "theme:gouts"
+      ],
+      "text": "дарить",
+      "fr": "offrir, faire cadeau de",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "дарю"
+      },
+      "examples": [
+        {
+          "text": "Я дарю другу книгу.",
+          "fr": "J'offre un livre à un ami."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gouts.davat",
+      "level": "B1",
+      "tags": [
+        "theme:gouts"
+      ],
+      "text": "давать",
+      "fr": "donner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "даю"
+      },
+      "examples": [
+        {
+          "text": "Я даю другу книгу.",
+          "fr": "Je donne un livre à un ami."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.gouts.pokazyvat",
+      "level": "B1",
+      "tags": [
+        "theme:gouts"
+      ],
+      "text": "показывать",
+      "fr": "montrer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "показываю"
+      },
+      "examples": [
+        {
+          "text": "Я показываю другу фотографии.",
+          "fr": "Je montre des photos à un ami."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.gouts.mne-bolshe-nravitsya",
+      "level": "B1",
+      "tags": [
+        "theme:gouts"
+      ],
+      "text": "Мне больше нравится чай.",
+      "fr": "Je préfère le thé. (littéralement : le thé me plaît davantage)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Мне больше нравится чай.",
+          "fr": "Je préfère le thé."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.gouts.na-vkus-i-tsvet",
+      "level": "B1",
+      "tags": [
+        "theme:gouts"
+      ],
+      "text": "На вкус и цвет товарищей нет.",
+      "fr": "Des goûts et des couleurs, on ne discute pas.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Кому что нравится. На вкус и цвет товарищей нет.",
+          "fr": "À chacun ses goûts. Des goûts et des couleurs, on ne discute pas."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.gouts.eto-v-moem-vkuse",
+      "level": "B1",
+      "tags": [
+        "theme:gouts"
+      ],
+      "text": "Это в моём вкусе.",
+      "fr": "C'est à mon goût.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Мне нравится. Это в моём вкусе.",
+          "fr": "J'aime ça. C'est à mon goût."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.datelnyy",
+      "level": "B1",
+      "tags": [
+        "gram:datif"
+      ],
+      "fr": "À qui ? Le datif : другу, маме",
+      "title": {
+        "fr": "À qui ? Le datif : другу, маме"
+      },
+      "teaser": "дарить другу · показывать маме",
+      "body": {
+        "fr": "- Le **datif** répond à « à qui ? ». On l'emploie après *дарить, давать, показывать, звонить, помогать, писать*.\n- Terminaisons du singulier : masculin **-у / -ю** (*друг* → *другу*, *учитель* → *учителю*), féminin **-е** (*мама* → *маме*, *сестра* → *сестре*), féminin en *-ия* → **-ии**, neutre **-у / -ю** (*окно* → *окну*).\n- *Я дарю **другу** книгу.* (« J'offre un livre à un ami. »)\n- *Я звоню **маме**.* (« J'appelle maman. »)\n- Pronoms au datif : **мне, тебе, ему, ей, нам, вам, им**. *Я даю **ему** книгу.* Après une préposition, ceux de la 3e personne prennent **н-** : *к нему, к ней, к ним*.\n\n| nominatif | datif |\n|---|---|\n| *друг* | *другу* |\n| *мама* | *маме* |\n| *сестра* | *сестре* |\n| *брат* | *брату* |"
+      },
+      "idea": {
+        "fr": "En français, *à* introduit le destinataire : *je donne un livre à un ami*. En russe, c'est la terminaison du nom qui le dit : *другу*. Aucun petit mot devant."
+      },
+      "examples": [
+        {
+          "text": "Я дарю другу книгу.",
+          "fr": "J'offre un livre à un ami."
+        },
+        {
+          "text": "Я звоню маме.",
+          "fr": "J'appelle maman."
+        },
+        {
+          "text": "Я показываю сестре фотографии.",
+          "fr": "Je montre des photos à ma sœur."
+        },
+        {
+          "text": "Я даю ему книгу.",
+          "fr": "Je lui donne un livre."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne laisse pas le destinataire au nominatif : *я звоню мама* est faux, on dit *я звоню маме*."
+      },
+      "exercises": [
+        "ex.ru.dat-01",
+        "ex.ru.dat-02",
+        "ex.ru.dat-03",
+        "ex.ru.dat-04",
+        "ex.ru.dat-05",
+        "ex.ru.dat-06",
+        "ex.ru.dat-07"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.dat-01",
+      "level": "B1",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom ou le pronom au datif."
+      },
+      "prompt": "Я дарю {{другу}} книгу. (друг)",
+      "fr": "J'offre un livre à un ami.",
+      "accept": {
+        "1": [
+          "другу"
+        ]
+      },
+      "explain": {
+        "fr": "*Друг* → *другу*."
+      },
+      "see": [
+        "gram.ru.datelnyy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.dat-02",
+      "level": "B1",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom ou le pronom au datif."
+      },
+      "prompt": "Я звоню {{маме}}. (мама)",
+      "fr": "J'appelle maman.",
+      "accept": {
+        "1": [
+          "маме"
+        ]
+      },
+      "explain": {
+        "fr": "*Мама* → *маме* (-а devient -е)."
+      },
+      "see": [
+        "gram.ru.datelnyy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.dat-03",
+      "level": "B1",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom ou le pronom au datif."
+      },
+      "prompt": "Я показываю {{сестре}} фотографии. (сестра)",
+      "fr": "Je montre des photos à ma sœur.",
+      "accept": {
+        "1": [
+          "сестре"
+        ]
+      },
+      "explain": {
+        "fr": "*Сестра* → *сестре*."
+      },
+      "see": [
+        "gram.ru.datelnyy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.dat-04",
+      "level": "B1",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom ou le pronom au datif."
+      },
+      "prompt": "Я даю {{брату}} ключ. (брат)",
+      "fr": "Je donne une clé à mon frère.",
+      "accept": {
+        "1": [
+          "брату"
+        ]
+      },
+      "explain": {
+        "fr": "*Брат* → *брату*."
+      },
+      "see": [
+        "gram.ru.datelnyy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.dat-05",
+      "level": "B1",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom ou le pronom au datif."
+      },
+      "prompt": "Я даю {{ему}} книгу. (он)",
+      "fr": "Je lui donne un livre.",
+      "accept": {
+        "1": [
+          "ему"
+        ]
+      },
+      "explain": {
+        "fr": "*Он* → *ему* au datif."
+      },
+      "see": [
+        "gram.ru.datelnyy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.dat-06",
+      "level": "B1",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom ou le pronom au datif."
+      },
+      "prompt": "Я пишу {{ей}} письмо. (она)",
+      "fr": "Je lui écris une lettre.",
+      "accept": {
+        "1": [
+          "ей"
+        ]
+      },
+      "explain": {
+        "fr": "*Она* → *ей* au datif."
+      },
+      "see": [
+        "gram.ru.datelnyy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.dat-07",
+      "level": "B1",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom ou le pronom au datif."
+      },
+      "prompt": "Я звоню {{учителю}}. (учитель)",
+      "fr": "J'appelle le professeur.",
+      "accept": {
+        "1": [
+          "учителю"
+        ]
+      },
+      "explain": {
+        "fr": "*Учитель* → *учителю* (-ь devient -ю)."
+      },
+      "see": [
+        "gram.ru.datelnyy"
+      ]
+    }
+  ]
+}
