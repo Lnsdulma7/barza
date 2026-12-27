@@ -1,10 +1,14 @@
 # Changelog
 
-## 0.276.0 — 2026-12-27 — Interface en espagnol, allemand, italien, russe et roumain
+## 0.277.0 — 2026-12-27 — Interface en espagnol, allemand, italien, russe et roumain
 
 - Les 4 032 textes de l'interface existent maintenant en espagnol, allemand, italien, russe et roumain ; la langue se choisit dans Réglages et au premier lancement. Seule la langue choisie est téléchargée.
 - Traduits par Claude puis relus par une passe indépendante par langue : ce ne sont PAS des textes relus par un locuteur natif. Le bouton de signalement d'erreur reste la voie de correction.
 - Le contenu d'apprentissage (cartes, leçons, histoires) n'est pas concerné : il reste dans sa langue propre.
+
+## 0.276.0 — 2026-12-27 — Allemand, socle et pack Salutations (masqué)
+
+- Allemand (langue encore cachée : pas dans Réglages) : phrases de Barza en allemand, thèmes de grammaire, lexiques, pack Salutations A1 (50 mots et expressions, leçon « sein », 6 exercices) ; relecture indépendante faite.
 
 ## 0.275.0 — 2026-12-27 — Chargement plus rapide
 

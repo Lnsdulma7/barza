@@ -34,7 +34,7 @@ Les noms propres (boss, villes, personnages) restent dans le moteur. Les répliq
 - Accords du français « 0 et 1 au singulier » : revoir (`reminderContent(0)`).
 - Pluriels anglais à une seule forme (relecture v5) : « {n} mistakes at most », « {n} days ago », « {n} seconds left »…
 
-## Autres langues d'interface : es, de, it, ru, ro (v0.276.0)
+## Autres langues d'interface : es, de, it, ru, ro (v0.277.0)
 - Un fichier `src/i18n/<langue>/messages.json` par langue : une entrée par clé (`groupe.sous.clé` → texte, ou formes de pluriel `{one, few, many, other}` de `Intl.PluralRules` de la langue). Chargé à la demande par `loadCatalog()` (`catalogs.ts`) avant le premier rendu ; clé absente → anglais → français.
 - `tests/i18n-langs.test.ts` : pas de clé inconnue, mêmes variables que le français, formes de pluriel valides, pas de cédille roumaine. Ajouter une clé au français : la traduction manquante retombe sur l'anglais, à compléter dans les 5 fichiers.
 - Produits par lots, puis relus par une passe indépendante par langue (checklist : sens, accords, orthographe, naturel, terminologie, langue apprise inchangée). Jamais présentés comme relus par un natif.
