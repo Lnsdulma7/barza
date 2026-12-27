@@ -1,0 +1,226 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.fete.anniversaire",
+    "version": "1.0.0",
+    "title": {
+      "fr": "Fête : Ton anniversaire"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:fete-anniversaire"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-27",
+        "note": "Création du pack de la fête du monde allemand. Relecture indépendante (non native) faite : corrections appliquées."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.de.fete-anniversaire",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "fr": "Ton anniversaire en Allemagne",
+      "title": {
+        "fr": "Ton anniversaire en Allemagne"
+      },
+      "body": {
+        "fr": "En Allemagne, on chante « **Happy Birthday** » ou « **Wie schön, dass du geboren bist** » et on souffle les **Kerzen** sur le **Geburtstagskuchen**. Il ne faut pas souhaiter bon anniversaire avant le jour même : cela porte malheur."
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-anniversaire.geburtstag-d",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "text": "der Geburtstag",
+      "fr": "anniversaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Heute ist mein Geburtstag.",
+          "fr": "Aujourd’hui, c’est mon anniversaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-anniversaire.geburtstagskuchen",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "text": "der Geburtstagskuchen",
+      "fr": "gâteau d’anniversaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Geburtstagskuchen"
+      },
+      "examples": [
+        {
+          "text": "Der Geburtstagskuchen schmeckt sehr gut.",
+          "fr": "Le gâteau d’anniversaire est très bon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-anniversaire.kerze-d",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "text": "die Kerze",
+      "fr": "bougie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Kerzen"
+      },
+      "examples": [
+        {
+          "text": "Auf dem Kuchen brennen zehn Kerzen.",
+          "fr": "Sur le gâteau, dix bougies brûlent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-anniversaire.wunsch",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "text": "der Wunsch",
+      "fr": "vœu",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Wünsche"
+      },
+      "examples": [
+        {
+          "text": "Mach einen Wunsch!",
+          "fr": "Fais un vœu !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-anniversaire.luftballon",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "text": "der Luftballon",
+      "fr": "ballon (gonflable)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Luftballons"
+      },
+      "examples": [
+        {
+          "text": "Das Kind hat einen roten Luftballon.",
+          "fr": "L’enfant a un ballon rouge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-anniversaire.auspusten",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "text": "auspusten",
+      "fr": "souffler (une bougie)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "puste aus",
+        "pres3sg": "pustet aus",
+        "pres2sg": "pustest aus",
+        "partizip": "ausgepustet"
+      },
+      "examples": [
+        {
+          "text": "Ich puste die Kerzen aus.",
+          "fr": "Je souffle les bougies."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.fete-anniversaire.alles-gute-zum-geburtstag",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "text": "Alles Gute zum Geburtstag!",
+      "fr": "Joyeux anniversaire !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Alles Gute zum Geburtstag, Léo!",
+          "fr": "Joyeux anniversaire, Léo !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.fete-anniversaire.wie-alt-bist-du",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "text": "Wie alt bist du?",
+      "fr": "Quel âge as-tu ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Wie alt bist du? – Ich bin zehn Jahre alt.",
+          "fr": "Quel âge as-tu ? – J’ai dix ans."
+        }
+      ]
+    }
+  ]
+}

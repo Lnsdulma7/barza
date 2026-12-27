@@ -1,0 +1,226 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.fete.ostern",
+    "version": "1.0.0",
+    "title": {
+      "fr": "Fête : Ostern (Pâques)"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:fete-ostern"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-27",
+        "note": "Création du pack de la fête du monde allemand. Relecture indépendante (non native) faite : corrections appliquées."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.de.fete-ostern",
+      "level": "A2",
+      "tags": [
+        "theme:fete-ostern"
+      ],
+      "fr": "Pâques : œufs, lièvre et feu",
+      "title": {
+        "fr": "Pâques : œufs, lièvre et feu"
+      },
+      "body": {
+        "fr": "À **Ostern**, le **Osterhase** cache des **Eier** dans le jardin et les enfants les cherchent. On peint les œufs, on fait un **Osterfeuer** dans de nombreuses régions et on mange un **Osterlamm**, un gâteau en forme d’agneau. Pâques change de date chaque année."
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-ostern.ostern",
+      "level": "A2",
+      "tags": [
+        "theme:fete-ostern"
+      ],
+      "text": "Ostern",
+      "fr": "Pâques",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Zu Ostern sind wir bei Oma.",
+          "fr": "À Pâques, nous sommes chez mamie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-ostern.osterhase",
+      "level": "A2",
+      "tags": [
+        "theme:fete-ostern"
+      ],
+      "text": "der Osterhase",
+      "fr": "lapin de Pâques",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Osterhasen"
+      },
+      "examples": [
+        {
+          "text": "Der Osterhase versteckt bunte Eier.",
+          "fr": "Le lapin de Pâques cache des œufs colorés."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-ostern.ei",
+      "level": "A2",
+      "tags": [
+        "theme:fete-ostern"
+      ],
+      "text": "das Ei",
+      "fr": "œuf",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Eier"
+      },
+      "examples": [
+        {
+          "text": "Wir malen Eier an.",
+          "fr": "Nous peignons des œufs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-ostern.osterfeuer",
+      "level": "A2",
+      "tags": [
+        "theme:fete-ostern"
+      ],
+      "text": "das Osterfeuer",
+      "fr": "feu de Pâques",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Osterfeuer"
+      },
+      "examples": [
+        {
+          "text": "Am Abend gehen wir zum Osterfeuer.",
+          "fr": "Le soir, nous allons au feu de Pâques."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-ostern.nest",
+      "level": "A2",
+      "tags": [
+        "theme:fete-ostern"
+      ],
+      "text": "das Nest",
+      "fr": "nid",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Nester"
+      },
+      "examples": [
+        {
+          "text": "Im Nest liegen drei Eier.",
+          "fr": "Dans le nid, il y a trois œufs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-ostern.verstecken",
+      "level": "A2",
+      "tags": [
+        "theme:fete-ostern"
+      ],
+      "text": "verstecken",
+      "fr": "cacher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "verstecke",
+        "pres3sg": "versteckt",
+        "pres2sg": "versteckst",
+        "partizip": "versteckt"
+      },
+      "examples": [
+        {
+          "text": "Ich verstecke die Eier im Garten.",
+          "fr": "Je cache les œufs dans le jardin."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.fete-ostern.frohe-ostern-wunsch",
+      "level": "A2",
+      "tags": [
+        "theme:fete-ostern"
+      ],
+      "text": "Frohe Ostern!",
+      "fr": "Joyeuses Pâques !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Frohe Ostern euch allen!",
+          "fr": "Joyeuses Pâques à vous tous !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.fete-ostern.such-die-eier",
+      "level": "A2",
+      "tags": [
+        "theme:fete-ostern"
+      ],
+      "text": "Such die Eier!",
+      "fr": "Cherche les œufs !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Los, such die Eier im Garten!",
+          "fr": "Allez, cherche les œufs dans le jardin !"
+        }
+      ]
+    }
+  ]
+}

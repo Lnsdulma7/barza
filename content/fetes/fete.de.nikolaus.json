@@ -1,0 +1,223 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.fete.nikolaus",
+    "version": "1.0.0",
+    "title": {
+      "fr": "Fête : Nikolaus (6 décembre)"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:fete-nikolaus"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-27",
+        "note": "Création du pack de la fête du monde allemand. Relecture indépendante (non native) faite : corrections appliquées."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.de.fete-nikolaus",
+      "level": "A2",
+      "tags": [
+        "theme:fete-nikolaus"
+      ],
+      "fr": "Le 6 décembre : Nikolaus",
+      "title": {
+        "fr": "Le 6 décembre : Nikolaus"
+      },
+      "body": {
+        "fr": "Le 5 au soir, les enfants cirent leurs **Stiefel** et les posent devant la porte. Le matin du 6 décembre, c’est le **Nikolaustag** : le **Nikolaus** a rempli les bottes de **Nüsse**, de mandarines et de **Schokolade**. Dans certaines familles, il vient en personne avec son livre."
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-nikolaus.nikolaus",
+      "level": "A2",
+      "tags": [
+        "theme:fete-nikolaus"
+      ],
+      "text": "der Nikolaus",
+      "fr": "saint Nicolas",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Der Nikolaus kommt am sechsten Dezember.",
+          "fr": "Saint Nicolas vient le six décembre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-nikolaus.stiefel",
+      "level": "A2",
+      "tags": [
+        "theme:fete-nikolaus"
+      ],
+      "text": "der Stiefel",
+      "fr": "botte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Stiefel"
+      },
+      "examples": [
+        {
+          "text": "Ich putze meinen Stiefel.",
+          "fr": "Je cire ma botte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-nikolaus.nuss",
+      "level": "A2",
+      "tags": [
+        "theme:fete-nikolaus"
+      ],
+      "text": "die Nuss",
+      "fr": "noix",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Nüsse"
+      },
+      "examples": [
+        {
+          "text": "Im Stiefel sind Nüsse.",
+          "fr": "Dans la botte, il y a des noix."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-nikolaus.schokolade",
+      "level": "A2",
+      "tags": [
+        "theme:fete-nikolaus"
+      ],
+      "text": "die Schokolade",
+      "fr": "chocolat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ich mag Schokolade sehr.",
+          "fr": "J’aime beaucoup le chocolat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-nikolaus.mandarine",
+      "level": "A2",
+      "tags": [
+        "theme:fete-nikolaus"
+      ],
+      "text": "die Mandarine",
+      "fr": "mandarine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Mandarinen"
+      },
+      "examples": [
+        {
+          "text": "Die Mandarine ist süß.",
+          "fr": "La mandarine est douce."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-nikolaus.putzen",
+      "level": "A2",
+      "tags": [
+        "theme:fete-nikolaus"
+      ],
+      "text": "putzen",
+      "fr": "nettoyer, cirer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "putze",
+        "pres3sg": "putzt",
+        "pres2sg": "putzt",
+        "partizip": "geputzt"
+      },
+      "examples": [
+        {
+          "text": "Ich putze meine Schuhe.",
+          "fr": "Je nettoie mes chaussures."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.fete-nikolaus.nikolaus-ist-da",
+      "level": "A2",
+      "tags": [
+        "theme:fete-nikolaus"
+      ],
+      "text": "Der Nikolaus war da!",
+      "fr": "Saint Nicolas est passé !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Schau mal, der Nikolaus war da!",
+          "fr": "Regarde, saint Nicolas est passé !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.fete-nikolaus.schoenen-nikolaustag",
+      "level": "A2",
+      "tags": [
+        "theme:fete-nikolaus"
+      ],
+      "text": "Schönen Nikolaustag!",
+      "fr": "Bonne Saint-Nicolas !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Schönen Nikolaustag, ihr Lieben!",
+          "fr": "Bonne Saint-Nicolas, mes chers !"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.fete.martin",
+    "version": "1.0.0",
+    "title": {
+      "fr": "Fête : Sankt Martin (11 novembre)"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:fete-martin"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-27",
+        "note": "Création du pack de la fête du monde allemand. Relecture indépendante (non native) faite : corrections appliquées."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.de.fete-martin",
+      "level": "A2",
+      "tags": [
+        "theme:fete-martin"
+      ],
+      "fr": "Saint-Martin, les lanternes",
+      "title": {
+        "fr": "Saint-Martin, les lanternes"
+      },
+      "body": {
+        "fr": "Le 11 novembre, c’est **Sankt Martin**. Les enfants fabriquent une **Laterne** et défilent le soir en chantant. Souvent, un homme à cheval joue **Sankt Martin**, qui partage son **Mantel** avec un pauvre. On mange ensuite un **Weckmann**, un petit pain en forme de bonhomme."
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-martin.sankt-martin",
+      "level": "A2",
+      "tags": [
+        "theme:fete-martin"
+      ],
+      "text": "Sankt Martin",
+      "fr": "Saint-Martin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Am elften November feiern wir Sankt Martin.",
+          "fr": "Le onze novembre, nous fêtons la Saint-Martin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-martin.laterne",
+      "level": "A2",
+      "tags": [
+        "theme:fete-martin"
+      ],
+      "text": "die Laterne",
+      "fr": "lanterne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Laternen"
+      },
+      "examples": [
+        {
+          "text": "Die Kinder tragen bunte Laternen.",
+          "fr": "Les enfants portent des lanternes colorées."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-martin.mantel",
+      "level": "A2",
+      "tags": [
+        "theme:fete-martin"
+      ],
+      "text": "der Mantel",
+      "fr": "manteau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Mäntel"
+      },
+      "examples": [
+        {
+          "text": "Martin teilt seinen Mantel.",
+          "fr": "Martin partage son manteau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-martin.weckmann",
+      "level": "A2",
+      "tags": [
+        "theme:fete-martin"
+      ],
+      "text": "der Weckmann",
+      "fr": "petit pain en forme de bonhomme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Weckmänner"
+      },
+      "examples": [
+        {
+          "text": "Ich esse einen Weckmann.",
+          "fr": "Je mange un petit pain en forme de bonhomme."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-martin.pferd-martin",
+      "level": "A2",
+      "tags": [
+        "theme:fete-martin"
+      ],
+      "text": "das Pferd",
+      "fr": "cheval",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Pferde"
+      },
+      "examples": [
+        {
+          "text": "Sankt Martin reitet auf einem Pferd.",
+          "fr": "Saint-Martin chevauche un cheval."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-martin.teilen",
+      "level": "A2",
+      "tags": [
+        "theme:fete-martin"
+      ],
+      "text": "teilen",
+      "fr": "partager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "teile",
+        "pres3sg": "teilt",
+        "pres2sg": "teilst",
+        "partizip": "geteilt"
+      },
+      "examples": [
+        {
+          "text": "Wir teilen das Brot.",
+          "fr": "Nous partageons le pain."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.fete-martin.ich-geh-mit-meiner-laterne",
+      "level": "A2",
+      "tags": [
+        "theme:fete-martin"
+      ],
+      "text": "Ich geh mit meiner Laterne.",
+      "fr": "Je marche avec ma lanterne. (début d’une chanson)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ich geh mit meiner Laterne und meine Laterne geht mit mir.",
+          "fr": "Je marche avec ma lanterne et ma lanterne avec moi."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.fete-martin.teile-mit-anderen",
+      "level": "A2",
+      "tags": [
+        "theme:fete-martin"
+      ],
+      "text": "Teile mit anderen!",
+      "fr": "Partage avec les autres !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Teile mit anderen, das ist wichtig!",
+          "fr": "Partage avec les autres, c’est important !"
+        }
+      ]
+    }
+  ]
+}
