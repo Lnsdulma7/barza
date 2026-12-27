@@ -1,0 +1,223 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.fete.valentinstag",
+    "version": "1.0.0",
+    "title": {
+      "fr": "Fête : Valentinstag (14 février)"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:fete-valentinstag"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-27",
+        "note": "Création du pack de la fête du monde allemand. Relecture indépendante (non native) faite : corrections appliquées."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.de.fete-valentinstag",
+      "level": "A2",
+      "tags": [
+        "theme:fete-valentinstag"
+      ],
+      "fr": "Le 14 février en Allemagne",
+      "title": {
+        "fr": "Le 14 février en Allemagne"
+      },
+      "body": {
+        "fr": "Le **Valentinstag** est fêté le 14 février : on offre des **Blumen**, souvent des **Rosen**, et on écrit une **Karte**. Ce n’est pas un jour férié. Beaucoup de fleuristes sont pleins ce jour-là."
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-valentinstag.valentinstag",
+      "level": "A2",
+      "tags": [
+        "theme:fete-valentinstag"
+      ],
+      "text": "der Valentinstag",
+      "fr": "la Saint-Valentin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Am Valentinstag schenke ich dir eine Rose.",
+          "fr": "À la Saint-Valentin, je t’offre une rose."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-valentinstag.rose",
+      "level": "A2",
+      "tags": [
+        "theme:fete-valentinstag"
+      ],
+      "text": "die Rose",
+      "fr": "rose",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Rosen"
+      },
+      "examples": [
+        {
+          "text": "Die Rose ist rot.",
+          "fr": "La rose est rouge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-valentinstag.blume",
+      "level": "A2",
+      "tags": [
+        "theme:fete-valentinstag"
+      ],
+      "text": "die Blume",
+      "fr": "fleur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Blumen"
+      },
+      "examples": [
+        {
+          "text": "Ich kaufe Blumen für meine Mutter.",
+          "fr": "J’achète des fleurs pour ma mère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-valentinstag.karte",
+      "level": "A2",
+      "tags": [
+        "theme:fete-valentinstag"
+      ],
+      "text": "die Karte",
+      "fr": "carte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Karten"
+      },
+      "examples": [
+        {
+          "text": "Ich schreibe eine Karte.",
+          "fr": "J’écris une carte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-valentinstag.liebe",
+      "level": "A2",
+      "tags": [
+        "theme:fete-valentinstag"
+      ],
+      "text": "die Liebe",
+      "fr": "amour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Liebe ist wichtig.",
+          "fr": "L’amour est important."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.fete-valentinstag.lieben",
+      "level": "A2",
+      "tags": [
+        "theme:fete-valentinstag"
+      ],
+      "text": "lieben",
+      "fr": "aimer (d’amour)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "liebe",
+        "pres3sg": "liebt",
+        "pres2sg": "liebst",
+        "partizip": "geliebt"
+      },
+      "examples": [
+        {
+          "text": "Ich liebe dich.",
+          "fr": "Je t’aime."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.fete-valentinstag.ich-liebe-dich",
+      "level": "A2",
+      "tags": [
+        "theme:fete-valentinstag"
+      ],
+      "text": "Ich liebe dich.",
+      "fr": "Je t’aime.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ich liebe dich, Greta.",
+          "fr": "Je t’aime, Greta."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.fete-valentinstag.alles-liebe",
+      "level": "A2",
+      "tags": [
+        "theme:fete-valentinstag"
+      ],
+      "text": "Alles Liebe!",
+      "fr": "Tout mon amour ! (fin de carte)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Alles Liebe zum Valentinstag!",
+          "fr": "Tout mon amour pour la Saint-Valentin !"
+        }
+      ]
+    }
+  ]
+}

@@ -6,22 +6,25 @@
 import type { Occurrence } from './fetes'
 import { lazyObject, msg } from '../i18n/lazy'
 import { BOOT_TARGET_LANG } from './langs'
+import textesDe from '../../content/fetes/textes.de.json'
 
 /** Le monde anglais a ses propres fêtes (content/fetes/calendrier.en.json) : mêmes mécanismes, autres identifiants. */
 const EN = BOOT_TARGET_LANG === 'en'
 /** Le monde espagnol aussi (content/fetes/calendrier.es.json). */
 const ES = BOOT_TARGET_LANG === 'es'
+/** Le monde allemand : textes courts, grammaire et cartes dans content/fetes/textes.de.json (pas dans les catalogues d'interface). */
+const DE = BOOT_TARGET_LANG === 'de'
 
 export type Carte = 'brodee' | 'postale' | 'troupe'
 export type FeteMusique = 'fanfare' | 'colinda'
 
 export function carteOf(feteId: string): Carte {
-  if (feteId === 'craciun' || feteId === 'christmas' || feteId === 'navidad') return 'troupe'
+  if (feteId === 'craciun' || feteId === 'christmas' || feteId === 'navidad' || feteId === 'weihnachten') return 'troupe'
   if (feteId === 'anniversaire' || feteId === 'ziua-barza') return 'postale'
   return 'brodee'
 }
 
-const HIVER = new Set(['ziua-barza', 'craciun', 'anul-nou', 'craciun-vechi', 'boboteaza', 'new-year', 'christmas', 'boxing', 'nochevieja', 'reyes', 'navidad', 'constitucion'])
+const HIVER = new Set(['ziua-barza', 'craciun', 'anul-nou', 'craciun-vechi', 'boboteaza', 'new-year', 'christmas', 'boxing', 'nochevieja', 'reyes', 'navidad', 'constitucion', 'silvester', 'nikolaus', 'weihnachten'])
 /** Fêtes sobres du monde anglais : pas de musique, pas de confettis (Remembrance Day). */
 const SANS_MUSIQUE = new Set(['remembrance', 'todos-santos'])
 /** Fête sobre : ni musique ni confettis. */
@@ -71,6 +74,17 @@ export const FETE_COULEURS: Record<string, [string, string, string, string]> = {
   constitucion: ['#8a1f24', '#ffd23f', '#ffffff', '#ffffff'],
   navidad: ['#9e1f24', '#2a8a3a', '#ffd23f', '#ffffff'],
   boxing: ['#1f5a36', '#e9b872', '#c8433d', '#ffffff'],
+  // Monde allemand (couleurs provisoires, comme les icônes : à faire valider par Léo).
+  silvester: ['#1f2a5a', '#e9b872', '#ffd23f', '#ffffff'],
+  karneval: ['#a1306a', '#ffd23f', '#6fb0a0', '#ffffff'],
+  valentinstag: ['#a1306a', '#f3b9cc', '#ffd23f', '#ffffff'],
+  ostern: ['#6a4aa0', '#ffe08a', '#f6d26a', '#ffffff'],
+  maifeiertag: ['#2a6a3a', '#ffffff', '#d62828', '#ffffff'],
+  oktoberfest: ['#1f4fa0', '#ffffff', '#f2c94e', '#ffffff'],
+  einheit: ['#7a1f24', '#ffd23f', '#ffffff', '#ffffff'],
+  martin: ['#5c3510', '#ef8a1f', '#f6c94e', '#ffffff'],
+  nikolaus: ['#9e1f24', '#e9b872', '#ffffff', '#ffffff'],
+  weihnachten: ['#9e1f24', '#2a8a3a', '#ffd23f', '#ffffff'],
 }
 export const couleursOf = (feteId: string) => FETE_COULEURS[feteId] ?? ['#c4402f', '#e9b872', '#ef6a5c', '#ffffff']
 
@@ -78,12 +92,15 @@ const camel = (id: string) => id.replace(/-(\w)/g, (_, c: string) => c.toUpperCa
 const FETE_IDS_RO = ["anul-nou", "craciun-vechi", "boboteaza", "martisor", "ziua-femeii", "paste", "blajini", "ziua-victoriei", "anniversaire", "independenta", "limba-noastra", "ziua-vinului", "hram-chisinau", "ziua-barza", "craciun"]
 const FETE_IDS_EN = ["new-year", "burns", "valentine", "pancake", "patrick", "easter", "independence", "halloween", "bonfire", "remembrance", "thanksgiving", "christmas", "boxing", "anniversaire", "ziua-barza"]
 const FETE_IDS_ES = ["nochevieja", "reyes", "san-valentin", "fallas", "pascua", "san-juan", "san-fermin", "fiesta-nacional", "todos-santos", "constitucion", "navidad", "anniversaire", "ziua-barza"]
-const FETE_IDS = EN ? FETE_IDS_EN : ES ? FETE_IDS_ES : FETE_IDS_RO
+const FETE_IDS_DE = ["valentinstag", "karneval", "ostern", "maifeiertag", "oktoberfest", "einheit", "martin", "nikolaus", "weihnachten", "silvester", "anniversaire", "ziua-barza"]
+const FETE_IDS = EN ? FETE_IDS_EN : ES ? FETE_IDS_ES : DE ? FETE_IDS_DE : FETE_IDS_RO
 /** Clés des catalogues : le monde anglais a ses sections `courtEn` et `gramEn` (feteMoteur). */
 const SEC = EN ? 'En' : ES ? 'Es' : ''
 
 /** Nom court pour les boutons (2 lignes au plus). */
-export const FETE_COURT: Record<string, string> = lazyObject(Object.fromEntries(FETE_IDS.map((id) => [id, () => msg(`feteMoteur.court${SEC}.${camel(id)}`)])))
+export const FETE_COURT: Record<string, string> = DE
+  ? Object.fromEntries(FETE_IDS.map((id) => [id, (textesDe.court as Record<string, string>)[camel(id)]]))
+  : lazyObject(Object.fromEntries(FETE_IDS.map((id) => [id, () => msg(`feteMoteur.court${SEC}.${camel(id)}`)])))
 
 /** Point de grammaire de la fête (étape 2 du menu de fête). */
 export interface FeteGram {
@@ -96,6 +113,10 @@ export interface FeteGram {
 }
 
 const feteGram = (id: string): FeteGram => {
+  if (DE) {
+    const g = (textesDe.gram as Record<string, Record<string, string>>)[camel(id)]
+    return { titre: g.titre, ro: g.ro, fr: g.fr, explication: g.explication, q: { ro: g.qRo, fr: g.qFr, choix: [g.c1, g.c2, g.c3] } }
+  }
   const k = `feteMoteur.gram${SEC}.${camel(id)}`
   return lazyObject<FeteGram>({
     titre: () => msg(`${k}.titre`),
@@ -109,7 +130,9 @@ const feteGram = (id: string): FeteGram => {
 export const FETE_GRAM: Record<string, FeteGram> = Object.fromEntries(FETE_IDS.map((id) => [id, feteGram(id)]))
 
 /** Vœux de la troupe (carte K3, Crăciun). */
-export const TROUPE: [string, string][] = ES
+export const TROUPE: [string, string][] = DE
+  ? (textesDe.troupe as [string, string][])
+  : ES
   ? [['carmen', '¡Feliz Navidad!'], ['paco', '¡Vamos a cantar villancicos!'], ['lola', '¡Felices fiestas, amigo!']]
   : EN
   ? [['peggy', 'Merry Christmas, love!'], ['olly', 'Pull a cracker with me!'], ['hamish', 'Happy Christmas, my friend.']]
@@ -117,6 +140,10 @@ export const TROUPE: [string, string][] = ES
 
 /** Mot de la carte postale (K2). */
 export function postale(feteId: string, nom: string): { ro: string; fr: string; signe: string } {
+  if (DE) {
+    const p = feteId === 'ziua-barza' ? textesDe.postaleBarza : textesDe.postaleAnniv
+    return { ro: p.ro.replace('{nom}', nom), fr: p.fr.replace('{nom}', nom), signe: p.signe }
+  }
   const k = (feteId === 'ziua-barza' ? 'feteMoteur.postaleBarza' : 'feteMoteur.postaleAnniv') + SEC
   return { ro: msg(`${k}.ro`, { nom }), fr: msg(`${k}.fr`, { nom }), signe: msg(`${k}.signe`) }
 }
