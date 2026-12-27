@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.288.14 — 2026-12-27 — Allemand C2 : proverbes et sentences
+
+- Allemand : 53 proverbes C2 (formules connues, équivalents français signalés). Relecture indépendante (agent relecteur, non natif).
+
 ## 0.288.13 — 2026-12-27 — Allemand C1 : verbes avec préposition
 
 - Allemand : 63 entrées C1 (verbes avec préposition, régimes soutenus). Relecture indépendante (agent relecteur, non natif).
