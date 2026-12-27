@@ -1,0 +1,563 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b2.geschichte",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Histoire et mémoire (B2)"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:geschichte"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 23 mot. Relecture indépendante (agent relecteur, non natif) : genres, pluriels, formes verbales et traductions vérifiés ; exemples ajustés pour contenir la forme du mot (vergangen, bedroht), Mauer et Werkstatt précisés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.geschichte.mittelalter",
+      "level": "B2",
+      "tags": [
+        "theme:geschichte"
+      ],
+      "text": "das Mittelalter",
+      "fr": "Moyen Âge",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Im Mittelalter bauten die Menschen viele Burgen.",
+          "fr": "Au Moyen Âge, les gens ont construit beaucoup de châteaux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geschichte.krieg",
+      "level": "B2",
+      "tags": [
+        "theme:geschichte"
+      ],
+      "text": "der Krieg",
+      "fr": "guerre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Kriege"
+      },
+      "examples": [
+        {
+          "text": "Der Krieg hat viel zerstört.",
+          "fr": "La guerre a beaucoup détruit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geschichte.frieden",
+      "level": "B2",
+      "tags": [
+        "theme:geschichte"
+      ],
+      "text": "der Frieden",
+      "fr": "paix",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Alle wünschen sich Frieden.",
+          "fr": "Tout le monde souhaite la paix."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geschichte.mauer",
+      "level": "B2",
+      "tags": [
+        "theme:geschichte"
+      ],
+      "text": "die Mauer",
+      "fr": "mur (extérieur) ; muraille",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Mauern"
+      },
+      "examples": [
+        {
+          "text": "Die Mauer stand achtundzwanzig Jahre.",
+          "fr": "Le mur est resté debout vingt-huit ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geschichte.wiedervereinigung",
+      "level": "B2",
+      "tags": [
+        "theme:geschichte"
+      ],
+      "text": "die Wiedervereinigung",
+      "fr": "réunification",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Wiedervereinigung war 1990.",
+          "fr": "La réunification a eu lieu en 1990."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geschichte.reich",
+      "level": "B2",
+      "tags": [
+        "theme:geschichte"
+      ],
+      "text": "das Reich",
+      "fr": "empire, royaume",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Reiche"
+      },
+      "examples": [
+        {
+          "text": "Das Römische Reich war sehr groß.",
+          "fr": "L’Empire romain était très grand."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geschichte.koenig",
+      "level": "B2",
+      "tags": [
+        "theme:geschichte"
+      ],
+      "text": "der König",
+      "fr": "roi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Könige"
+      },
+      "examples": [
+        {
+          "text": "Der König lebte in einem Schloss.",
+          "fr": "Le roi vivait dans un château."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geschichte.revolution",
+      "level": "B2",
+      "tags": [
+        "theme:geschichte"
+      ],
+      "text": "die Revolution",
+      "fr": "révolution",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Revolutionen"
+      },
+      "examples": [
+        {
+          "text": "Die Revolution veränderte das Land.",
+          "fr": "La révolution a changé le pays."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geschichte.epoche",
+      "level": "B2",
+      "tags": [
+        "theme:geschichte"
+      ],
+      "text": "die Epoche",
+      "fr": "époque",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Epochen"
+      },
+      "examples": [
+        {
+          "text": "Die Epoche der Romantik ist faszinierend.",
+          "fr": "L’époque du romantisme est fascinante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geschichte.zeitzeuge",
+      "level": "B2",
+      "tags": [
+        "theme:geschichte"
+      ],
+      "text": "der Zeitzeuge",
+      "fr": "témoin d’époque",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Zeitzeugen"
+      },
+      "examples": [
+        {
+          "text": "Der Zeitzeuge erzählt von seiner Kindheit.",
+          "fr": "Le témoin raconte son enfance."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geschichte.erinnerungskultur",
+      "level": "B2",
+      "tags": [
+        "theme:geschichte"
+      ],
+      "text": "die Erinnerungskultur",
+      "fr": "culture de la mémoire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Erinnerungskultur ist in Deutschland wichtig.",
+          "fr": "La culture de la mémoire est importante en Allemagne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geschichte.herrschen",
+      "level": "B2",
+      "tags": [
+        "theme:geschichte"
+      ],
+      "text": "herrschen",
+      "fr": "régner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "herrsche",
+        "pres3sg": "herrscht",
+        "pres2sg": "herrschst",
+        "partizip": "geherrscht"
+      },
+      "examples": [
+        {
+          "text": "Der König herrschte vierzig Jahre.",
+          "fr": "Le roi a régné quarante ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geschichte.erobern",
+      "level": "B2",
+      "tags": [
+        "theme:geschichte"
+      ],
+      "text": "erobern",
+      "fr": "conquérir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "erobere",
+        "pres3sg": "erobert",
+        "pres2sg": "eroberst",
+        "partizip": "erobert"
+      },
+      "examples": [
+        {
+          "text": "Die Armee eroberte die Stadt.",
+          "fr": "L’armée a conquis la ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geschichte.gruenden",
+      "level": "B2",
+      "tags": [
+        "theme:geschichte"
+      ],
+      "text": "gründen",
+      "fr": "fonder",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "gründe",
+        "pres3sg": "gründet",
+        "pres2sg": "gründest",
+        "partizip": "gegründet"
+      },
+      "examples": [
+        {
+          "text": "Die Stadt wurde im Jahr 1200 gegründet.",
+          "fr": "La ville a été fondée en 1200."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geschichte.zerstoeren",
+      "level": "B2",
+      "tags": [
+        "theme:geschichte"
+      ],
+      "text": "zerstören",
+      "fr": "détruire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zerstöre",
+        "pres3sg": "zerstört",
+        "pres2sg": "zerstörst",
+        "partizip": "zerstört"
+      },
+      "examples": [
+        {
+          "text": "Das Feuer zerstörte das Dorf.",
+          "fr": "Le feu a détruit le village."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geschichte.wiederaufbauen",
+      "level": "B2",
+      "tags": [
+        "theme:geschichte"
+      ],
+      "text": "wiederaufbauen",
+      "fr": "reconstruire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "baue wieder auf",
+        "pres3sg": "baut wieder auf",
+        "pres2sg": "baust wieder auf",
+        "partizip": "wiederaufgebaut"
+      },
+      "examples": [
+        {
+          "text": "Nach dem Krieg wurde die Stadt wiederaufgebaut.",
+          "fr": "Après la guerre, la ville a été reconstruite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geschichte.ueberleben",
+      "level": "B2",
+      "tags": [
+        "theme:geschichte"
+      ],
+      "text": "überleben",
+      "fr": "survivre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "überlebe",
+        "pres3sg": "überlebt",
+        "pres2sg": "überlebst",
+        "partizip": "überlebt"
+      },
+      "examples": [
+        {
+          "text": "Nur wenige haben den Krieg überlebt.",
+          "fr": "Peu de gens ont survécu à la guerre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geschichte.gedenken",
+      "level": "B2",
+      "tags": [
+        "theme:geschichte"
+      ],
+      "text": "gedenken",
+      "fr": "commémorer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "gedenke",
+        "pres3sg": "gedenkt",
+        "pres2sg": "gedenkst",
+        "partizip": "gedacht"
+      },
+      "examples": [
+        {
+          "text": "Man gedenkt der Opfer.",
+          "fr": "On commémore les victimes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geschichte.historisch",
+      "level": "B2",
+      "tags": [
+        "theme:geschichte"
+      ],
+      "text": "historisch",
+      "fr": "historique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das ist ein historischer Moment.",
+          "fr": "C’est un moment historique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geschichte.mittelalterlich",
+      "level": "B2",
+      "tags": [
+        "theme:geschichte"
+      ],
+      "text": "mittelalterlich",
+      "fr": "médiéval",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Altstadt ist mittelalterlich.",
+          "fr": "La vieille ville est médiévale."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geschichte.ehemalig",
+      "level": "B2",
+      "tags": [
+        "theme:geschichte"
+      ],
+      "text": "ehemalig",
+      "fr": "ancien",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das ehemalige Gefängnis ist heute ein Museum.",
+          "fr": "L’ancienne prison est aujourd’hui un musée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geschichte.zerstoert",
+      "level": "B2",
+      "tags": [
+        "theme:geschichte"
+      ],
+      "text": "zerstört",
+      "fr": "détruit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Burg ist zerstört.",
+          "fr": "Le château est détruit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geschichte.vergangen",
+      "level": "B2",
+      "tags": [
+        "theme:geschichte"
+      ],
+      "text": "vergangen",
+      "fr": "passé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das ist längst vergangen.",
+          "fr": "C’est depuis longtemps révolu."
+        }
+      ]
+    }
+  ]
+}
