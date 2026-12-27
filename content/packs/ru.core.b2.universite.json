@@ -1,0 +1,662 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.b2.universite",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Université et recherche"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:universite"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : lexique universitaire (russe standard), sans leçon."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : exemples reformulés et traductions précisées (voir les remarques de relecture) ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.universitet",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "университет",
+      "fr": "université",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Я учусь в университете.",
+          "fr": "Je fais mes études à l'université."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.fakultet",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "факультет",
+      "fr": "faculté, département",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Он учится на факультете физики.",
+          "fr": "Il étudie au département de physique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.diplom",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "диплом",
+      "fr": "diplôme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Я получил диплом в июне.",
+          "fr": "J'ai obtenu mon diplôme en juin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.stipendiya",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "стипендия",
+      "fr": "bourse d'études",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Студент получает стипендию.",
+          "fr": "L'étudiant reçoit une bourse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.aspirant",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "аспирант",
+      "fr": "doctorant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мой брат аспирант.",
+          "fr": "Mon frère est doctorant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.dissertatsiya",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "диссертация",
+      "fr": "thèse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Она пишет диссертацию.",
+          "fr": "Elle rédige sa thèse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.nauchnyy-rukovoditel",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "научный руководитель",
+      "fr": "directeur de thèse, encadrant scientifique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мой научный руководитель строгий.",
+          "fr": "Mon directeur de thèse est strict."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.seminar",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "семинар",
+      "fr": "séminaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Семинар начинается в девять.",
+          "fr": "Le séminaire commence à neuf heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.kursovaya-rabota",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "курсовая работа",
+      "fr": "devoir de cours (travail semestriel)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я сдал курсовую работу.",
+          "fr": "J'ai rendu mon devoir de cours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.zachet",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "зачёт",
+      "fr": "validation (épreuve sans note)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Завтра у нас зачёт.",
+          "fr": "Demain, nous avons une validation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.obshchezhitie",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "общежитие",
+      "fr": "résidence universitaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Я живу в общежитии.",
+          "fr": "Je vis en résidence universitaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.biblioteka",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "библиотека",
+      "fr": "bibliothèque",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Библиотека закрывается в десять.",
+          "fr": "La bibliothèque ferme à dix heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.lektsiya",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "лекция",
+      "fr": "cours magistral",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Лекция была очень интересной.",
+          "fr": "Le cours magistral était très intéressant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.konferentsiya",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "конференция",
+      "fr": "conférence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мы едем на конференцию.",
+          "fr": "Nous allons à une conférence."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.publikatsiya",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "публикация",
+      "fr": "publication",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "У неё три публикации.",
+          "fr": "Elle a trois publications."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.retsenziya",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "рецензия",
+      "fr": "compte rendu, critique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я написал рецензию на статью.",
+          "fr": "J'ai écrit un compte rendu de l'article."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.grant",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "грант",
+      "fr": "bourse de recherche, subvention",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Он получил грант на исследование.",
+          "fr": "Il a obtenu une subvention pour sa recherche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.spetsialnost",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "специальность",
+      "fr": "spécialité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Какая у вас специальность?",
+          "fr": "Quelle est votre spécialité ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.gumanitarnyy",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "гуманитарный",
+      "fr": "des sciences humaines",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "гуманитарная"
+      },
+      "examples": [
+        {
+          "text": "Это гуманитарный факультет.",
+          "fr": "C'est une faculté de sciences humaines."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.akademicheskiy",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "академический",
+      "fr": "universitaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "академическая"
+      },
+      "examples": [
+        {
+          "text": "Это академический год.",
+          "fr": "C'est l'année universitaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.obyazatelnyy",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "обязательный",
+      "fr": "obligatoire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "обязательная"
+      },
+      "examples": [
+        {
+          "text": "Лекция обязательная.",
+          "fr": "Le cours est obligatoire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.postupat",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "поступать",
+      "fr": "entrer (à l'université, par admission)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "поступаю"
+      },
+      "examples": [
+        {
+          "text": "Я поступаю в университет.",
+          "fr": "J'entre à l'université (par admission)."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.zashchishchat",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "защищать",
+      "fr": "soutenir (une thèse)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "защищаю"
+      },
+      "examples": [
+        {
+          "text": "Она защищает диссертацию.",
+          "fr": "Elle soutient sa thèse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.sdavat",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "сдавать",
+      "fr": "passer (un examen)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "сдаю"
+      },
+      "examples": [
+        {
+          "text": "Я сдаю экзамен завтра.",
+          "fr": "Je passe l'examen demain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.gotovitsya",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "готовиться",
+      "fr": "se préparer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "готовлюсь"
+      },
+      "examples": [
+        {
+          "text": "Я готовлюсь к экзамену.",
+          "fr": "Je me prépare à l'examen."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.konspektirovat",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "конспектировать",
+      "fr": "prendre des notes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "конспектирую"
+      },
+      "examples": [
+        {
+          "text": "Я конспектирую лекции.",
+          "fr": "Je prends des notes de cours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.ssylatsya",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "ссылаться",
+      "fr": "se référer, citer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "ссылаюсь"
+      },
+      "examples": [
+        {
+          "text": "Я ссылаюсь на эту статью.",
+          "fr": "Je me réfère à cet article."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.universite.publikovat",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "публиковать",
+      "fr": "publier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "публикую"
+      },
+      "examples": [
+        {
+          "text": "Он публикует статьи.",
+          "fr": "Il publie des articles."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.universite.ya-uchus-na-vtorom-kurse",
+      "level": "B2",
+      "tags": [
+        "theme:universite"
+      ],
+      "text": "Я учусь на втором курсе.",
+      "fr": "Je suis en deuxième année.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Привет! Я учусь на втором курсе.",
+          "fr": "Salut ! Je suis en deuxième année."
+        }
+      ]
+    }
+  ]
+}
