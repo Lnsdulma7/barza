@@ -1,8 +1,13 @@
 # Changelog
 
-## 0.283.3 — 2026-12-27 — Italien : packs A2 Travail, Études, Achats, Loisirs et Voyage
+## 0.284.1 — 2026-12-27 — Italien : packs A2 (Travail, Études, Achats, Loisirs, Voyage, Logement, Émotions, Administration)
 
-- Cinq packs A2 en italien : Travail (29 entrées, leçon passé composé avec avere), Études (32, comparatifs), Achats (27, pronoms compléments directs), Loisirs (27, passé composé avec essere) et Voyage (29, futur simple) ; relus par un agent indépendant. L'italien reste caché.
+- Huit packs A2 en italien (≈ 230 entrées) avec 6 leçons (passé composé avere/essere, comparatifs, pronoms directs, futur simple, possessifs) ; relus par un agent indépendant. L'italien reste caché.
+
+## 0.284.0 — 2026-12-27 — Russe : packs A1 Verbes, Lieux, Corps, Météo, Vêtements et Transports (langue encore cachée)
+
+- Deux packs A1 relus par une passe indépendante (non native) et vérifiés par aller-retour de traduction : « Verbes courants » (21 entrées, leçons verbes en -ать et en -ить) et « Lieux et directions » (24 entrées, leçon « aller quelque part »). Exercices : 19.
+- Quatre autres packs A1 : « Corps et santé » (leçon « j'ai mal à »), « Météo et saisons » (leçon холодно / мне холодно), « Vêtements et couleurs » (leçon sur l'accord des adjectifs), « Transports » (leçon на + moyen de transport). Exercices : 24.
 
 ## 0.283.2 — 2026-12-27 — Italien : packs Météo, Vêtements et Transports A1
 

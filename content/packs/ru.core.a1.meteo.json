@@ -1,0 +1,647 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.a1.meteo",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Météo et saisons"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:meteo",
+      "gram:meteo"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 20 mots et expressions de météo et de saisons (russe standard), 1 leçon (холодно, мне холодно) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 2 corrections (exemples de погода et температура) ; aller-retour : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.meteo.pogoda",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "погода",
+      "fr": "temps (météo)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Погода хорошая.",
+          "fr": "Le temps est beau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.meteo.solntse",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "солнце",
+      "fr": "soleil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Солнце красное.",
+          "fr": "Le soleil est rouge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.meteo.dozhd",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "дождь",
+      "fr": "pluie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Дождь холодный.",
+          "fr": "La pluie est froide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.meteo.sneg",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "снег",
+      "fr": "neige",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Снег белый.",
+          "fr": "La neige est blanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.meteo.veter",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "ветер",
+      "fr": "vent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Ветер холодный.",
+          "fr": "Le vent est froid."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.meteo.oblako",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "облако",
+      "fr": "nuage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Облако белое.",
+          "fr": "Le nuage est blanc."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.meteo.temperatura",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "температура",
+      "fr": "température",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Температура высокая.",
+          "fr": "La température est élevée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.meteo.vesna",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "весна",
+      "fr": "printemps",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Весна красивая.",
+          "fr": "Le printemps est beau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.meteo.leto",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "лето",
+      "fr": "été",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Лето жаркое.",
+          "fr": "L'été est chaud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.meteo.osen",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "осень",
+      "fr": "automne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Осень красивая.",
+          "fr": "L'automne est beau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.meteo.zima",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "зима",
+      "fr": "hiver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Зима холодная.",
+          "fr": "L'hiver est froid."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.meteo.kholodno",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "холодно",
+      "fr": "froid (il fait froid)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Сегодня холодно.",
+          "fr": "Aujourd'hui, il fait froid."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.meteo.zharko",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "жарко",
+      "fr": "chaud (il fait très chaud)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Сегодня жарко.",
+          "fr": "Aujourd'hui, il fait très chaud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.meteo.teplo",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "тепло",
+      "fr": "doux, tiède (il fait bon)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Сегодня тепло.",
+          "fr": "Aujourd'hui, il fait doux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.meteo.prokhladno",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "прохладно",
+      "fr": "frais (il fait frais)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Сегодня прохладно.",
+          "fr": "Aujourd'hui, il fait frais."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.meteo.kakaya-pogoda",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "Какая сегодня погода?",
+      "fr": "Quel temps fait-il aujourd'hui ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Привет! Какая сегодня погода?",
+          "fr": "Salut ! Quel temps fait-il aujourd'hui ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.meteo.idyot-dozhd",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "Идёт дождь.",
+      "fr": "Il pleut.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Возьми зонт: идёт дождь.",
+          "fr": "Prends un parapluie : il pleut."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.meteo.idyot-sneg",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "Идёт снег.",
+      "fr": "Il neige.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Смотри, идёт снег!",
+          "fr": "Regarde, il neige !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.meteo.mne-kholodno",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "Мне холодно.",
+      "fr": "J'ai froid.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Закрой окно, мне холодно.",
+          "fr": "Ferme la fenêtre, j'ai froid."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.meteo.mne-zharko",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "Мне жарко.",
+      "fr": "J'ai chaud.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Открой окно, мне жарко.",
+          "fr": "Ouvre la fenêtre, j'ai chaud."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.kholodno",
+      "level": "A1",
+      "tags": [
+        "gram:meteo"
+      ],
+      "fr": "Le temps qu'il fait : холодно, жарко",
+      "title": {
+        "fr": "Le temps qu'il fait : холодно, жарко"
+      },
+      "teaser": "сегодня холодно · мне жарко",
+      "body": {
+        "fr": "- Pour dire le temps qu'il fait, le russe utilise un **mot sans changement** : *Сегодня холодно.* (« Aujourd'hui froid. »). Pas de verbe, pas de « il ».\n- Pour dire « j'ai froid », on met la personne au **datif** : *Мне холодно.* (« À moi froid. »).\n- **Мне** (moi) · **тебе** (toi) · **ему** (lui) · **ей** (elle) · **нам** (nous) · **вам** (vous) · **им** (eux) : *Тебе жарко?*\n- Pour la pluie et la neige, on dit *идёт* (« va ») : *Идёт дождь. Идёт снег.*\n\n| | |\n|---|---|\n| *Сегодня холодно.* | Il fait froid. |\n| *Мне жарко.* | J'ai chaud. |\n| *Тебе холодно?* | As-tu froid ? |\n| *Идёт дождь.* | Il pleut. |"
+      },
+      "idea": {
+        "fr": "En français, on dit « il fait froid » avec un faux sujet *il*. En russe, il n'y a ni sujet ni verbe : on dit *холодно* (« froid »). Pour « j'ai froid », on ajoute *мне* (« à moi ») : *мне холодно*."
+      },
+      "examples": [
+        {
+          "text": "Сегодня холодно.",
+          "fr": "Aujourd'hui, il fait froid."
+        },
+        {
+          "text": "Мне жарко.",
+          "fr": "J'ai chaud."
+        },
+        {
+          "text": "Тебе холодно?",
+          "fr": "As-tu froid ?"
+        },
+        {
+          "text": "Идёт дождь.",
+          "fr": "Il pleut."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *Я холодно* pour « j'ai froid » : on dit *мне холодно*, avec *мне* (« à moi »), jamais *я*."
+      },
+      "exercises": [
+        "ex.ru.holodno-01",
+        "ex.ru.holodno-02",
+        "ex.ru.holodno-03",
+        "ex.ru.holodno-04",
+        "ex.ru.holodno-05",
+        "ex.ru.holodno-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.holodno-01",
+      "level": "A1",
+      "tags": [
+        "gram:meteo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Сегодня {{холодно}}.",
+      "fr": "Aujourd'hui, il fait froid.",
+      "accept": {
+        "1": [
+          "холодно"
+        ]
+      },
+      "explain": {
+        "fr": "*Холодно* = il fait froid."
+      },
+      "see": [
+        "gram.ru.kholodno"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.holodno-02",
+      "level": "A1",
+      "tags": [
+        "gram:meteo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Сегодня {{жарко}}.",
+      "fr": "Aujourd'hui, il fait très chaud.",
+      "accept": {
+        "1": [
+          "жарко"
+        ]
+      },
+      "explain": {
+        "fr": "*Жарко* = il fait très chaud."
+      },
+      "see": [
+        "gram.ru.kholodno"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.holodno-03",
+      "level": "A1",
+      "tags": [
+        "gram:meteo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "{{Мне}} холодно.",
+      "fr": "J'ai froid.",
+      "accept": {
+        "1": [
+          "мне"
+        ]
+      },
+      "explain": {
+        "fr": "« J'ai froid » = *мне холодно*."
+      },
+      "see": [
+        "gram.ru.kholodno"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.holodno-04",
+      "level": "A1",
+      "tags": [
+        "gram:meteo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "{{Тебе}} жарко?",
+      "fr": "As-tu chaud ?",
+      "accept": {
+        "1": [
+          "тебе"
+        ]
+      },
+      "explain": {
+        "fr": "« Tu as chaud » = *тебе жарко*."
+      },
+      "see": [
+        "gram.ru.kholodno"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.holodno-05",
+      "level": "A1",
+      "tags": [
+        "gram:meteo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Идёт {{дождь}}.",
+      "fr": "Il pleut.",
+      "accept": {
+        "1": [
+          "дождь"
+        ]
+      },
+      "explain": {
+        "fr": "On dit *идёт дождь* (la pluie « va »)."
+      },
+      "see": [
+        "gram.ru.kholodno"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.holodno-06",
+      "level": "A1",
+      "tags": [
+        "gram:meteo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Идёт {{снег}}.",
+      "fr": "Il neige.",
+      "accept": {
+        "1": [
+          "снег"
+        ]
+      },
+      "explain": {
+        "fr": "On dit *идёт снег* (la neige « va »)."
+      },
+      "see": [
+        "gram.ru.kholodno"
+      ]
+    }
+  ]
+}

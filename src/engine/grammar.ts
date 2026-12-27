@@ -34,7 +34,7 @@ const ES_THEMES: Record<string, string[]> = {
 
 /** Thème des leçons de russe (`gram.ru.<slug>`). */
 const RU_THEMES: Record<string, string[]> = {
-  rubase: ['alphabet-lire', 'etre-absent', 'ty-vy', 'moy-moya', 'u-menya-est', 'hotet-present', 'odin-dva', 'v-na-lieu'],
+  rubase: ['alphabet-lire', 'etre-absent', 'ty-vy', 'moy-moya', 'u-menya-est', 'hotet-present', 'odin-dva', 'v-na-lieu', 'glagoly-at', 'glagoly-it', 'idti-v-kuda', 'bolit', 'kholodno', 'kakoy-tsvet', 'na-transporte'],
   rutemps: [],
   rumodo: [],
   rustructures: [],
@@ -49,7 +49,7 @@ const DE_THEMES: Record<string, string[]> = {
 
 /** Thèmes des leçons d'italien (`gram.it.<slug>`) ; ajouter chaque nouvelle leçon à son thème. */
 const IT_THEMES: Record<string, string[]> = {
-  itbase: ['essere-presente', 'avere-presente', 'piacere-presente', 'che-ore-sono', 'c-e-ci-sono', 'andare-presente', 'presente-are', 'mi-fa-male', 'tempo-fa', 'colori-accordo', 'in-treno', 'pronomi-diretti'],
+  itbase: ['essere-presente', 'avere-presente', 'piacere-presente', 'che-ore-sono', 'c-e-ci-sono', 'andare-presente', 'presente-are', 'mi-fa-male', 'tempo-fa', 'colori-accordo', 'in-treno', 'pronomi-diretti', 'possessivi'],
   ittempi: ['passato-prossimo-avere','passato-prossimo-essere','futuro-semplice'],
   itmodo: [],
 }

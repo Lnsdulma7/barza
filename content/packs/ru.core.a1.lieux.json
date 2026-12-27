@@ -1,0 +1,758 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.a1.lieux",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Lieux et directions"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:lieux",
+      "gram:destination"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 24 mots et expressions de lieux et de directions (russe standard), 1 leçon (идти en / на + lieu) et 7 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 6 corrections (formulation de la leçon, féminins en -ь, идти/ехать, exercice sur на, phrase du train) ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.lieux.shkola",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "школа",
+      "fr": "école",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Школа рядом.",
+          "fr": "L'école est tout près."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.lieux.magazin",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "магазин",
+      "fr": "magasin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Магазин открыт.",
+          "fr": "Le magasin est ouvert."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.lieux.rynok",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "рынок",
+      "fr": "marché",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Рынок большой.",
+          "fr": "Le marché est grand."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.lieux.apteka",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "аптека",
+      "fr": "pharmacie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Аптека рядом.",
+          "fr": "La pharmacie est tout près."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.lieux.bolnitsa",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "больница",
+      "fr": "hôpital",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Больница большая.",
+          "fr": "L'hôpital est grand."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.lieux.vokzal",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "вокзал",
+      "fr": "gare",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Вокзал рядом.",
+          "fr": "La gare est tout près."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.lieux.aeroport",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "аэропорт",
+      "fr": "aéroport",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Аэропорт большой.",
+          "fr": "L'aéroport est grand."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.lieux.ulitsa",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "улица",
+      "fr": "rue",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Улица большая.",
+          "fr": "La rue est grande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.lieux.gorod",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "город",
+      "fr": "ville",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Город большой.",
+          "fr": "La ville est grande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.lieux.derevnya",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "деревня",
+      "fr": "village",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Деревня маленькая.",
+          "fr": "Le village est petit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.lieux.ploshchad",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "площадь",
+      "fr": "place (d'une ville)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Площадь большая.",
+          "fr": "La place est grande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.lieux.ostanovka",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "остановка",
+      "fr": "arrêt (de bus)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Остановка рядом.",
+          "fr": "L'arrêt est tout près."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.lieux.pochta",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "почта",
+      "fr": "poste",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Почта открыта.",
+          "fr": "La poste est ouverte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.lieux.tserkov",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "церковь",
+      "fr": "église",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Церковь старая.",
+          "fr": "L'église est ancienne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.lieux.rabota",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "работа",
+      "fr": "travail ; lieu de travail",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Моя работа рядом.",
+          "fr": "Mon travail est tout près."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.lieux.poezd",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "поезд",
+      "fr": "train",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Поезд быстрый.",
+          "fr": "Le train est rapide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.lieux.kuda",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "куда",
+      "fr": "où (vers quel endroit)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Куда ты идёшь?",
+          "fr": "Où vas-tu ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.lieux.domoy",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "домой",
+      "fr": "à la maison (vers chez soi)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Я иду домой.",
+          "fr": "Je rentre chez moi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.lieux.pryamo",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "прямо",
+      "fr": "tout droit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Идите прямо.",
+          "fr": "Allez tout droit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.lieux.nalevo",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "налево",
+      "fr": "à gauche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Идите налево.",
+          "fr": "Allez à gauche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.lieux.napravo",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "направо",
+      "fr": "à droite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Идите направо.",
+          "fr": "Allez à droite."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.lieux.kak-projti",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "Как пройти на вокзал?",
+      "fr": "Comment aller à la gare ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Извините, как пройти на вокзал?",
+          "fr": "Excusez-moi, comment aller à la gare ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.lieux.kuda-idyosh",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "Куда ты идёшь?",
+      "fr": "Où vas-tu ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Привет! Куда ты идёшь?",
+          "fr": "Salut ! Où vas-tu ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.lieux.ya-idu-domoy",
+      "level": "A1",
+      "tags": [
+        "theme:lieux"
+      ],
+      "text": "Я иду домой.",
+      "fr": "Je rentre chez moi.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Пока! Я иду домой.",
+          "fr": "À plus ! Je rentre chez moi."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.idti-v-kuda",
+      "level": "A1",
+      "tags": [
+        "gram:destination"
+      ],
+      "fr": "Aller quelque part : « идти » en / на",
+      "title": {
+        "fr": "Aller quelque part : « идти » en / на"
+      },
+      "teaser": "я иду в школу · мы идём на рынок",
+      "body": {
+        "fr": "- *Идти* = aller à pied. Au présent : *я иду, ты идёшь, он идёт, мы идём, вы идёте, они идут*.\n- Pour dire **où l'on va**, on met *в* ou *на* + le nom avec une terminaison qui change : **-а → -у**, **-я → -ю**.\n- *школа* → *в школу* · *аптека* → *в аптеку* · *почта* → *на почту* · *работа* → *на работу* · *деревня* → *в деревню*.\n- Les noms masculins ne changent pas : *в магазин*, *на рынок*, *на вокзал*.\n- Les noms féminins en -ь ne changent pas non plus : *в церковь*, *на площадь*.\n- *Идти* = à pied. Pour un trajet en véhicule (train, avion, voiture), on dit *ехать* : *Я еду на вокзал.*\n- Certains lieux demandent *на* plutôt que *в* : retiens *на работу, на почту, на рынок, на вокзал*.\n\n| Nom | Où vais-je ? |\n|---|---|\n| *школа* | *в школу* |\n| *аптека* | *в аптеку* |\n| *работа* | *на работу* |\n| *магазин* | *в магазин* |\n| *рынок* | *на рынок* |"
+      },
+      "idea": {
+        "fr": "En français, *aller à l'école* ou *aller au marché* ne change pas le nom. En russe, le nom d'un lieu où l'on va change sa terminaison : *школа* devient *школу*. Une forme du nom sert pour « être à » (*в школе*) et une autre pour « aller à » (*в школу*)."
+      },
+      "examples": [
+        {
+          "text": "Я иду в школу.",
+          "fr": "Je vais à l'école."
+        },
+        {
+          "text": "Мы идём на рынок.",
+          "fr": "Nous allons au marché."
+        },
+        {
+          "text": "Она идёт на работу.",
+          "fr": "Elle va au travail."
+        },
+        {
+          "text": "Он идёт в магазин.",
+          "fr": "Il va au magasin."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne confonds pas « où je suis » et « où je vais » : *Я в школе* (je suis à l'école) mais *Я иду в школу* (je vais à l'école)."
+      },
+      "exercises": [
+        "ex.ru.kuda-01",
+        "ex.ru.kuda-02",
+        "ex.ru.kuda-03",
+        "ex.ru.kuda-04",
+        "ex.ru.kuda-05",
+        "ex.ru.kuda-06",
+        "ex.ru.kuda-07"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.kuda-01",
+      "level": "A1",
+      "tags": [
+        "gram:destination"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Я иду в {{школу}}.",
+      "fr": "Je vais à l'école.",
+      "accept": {
+        "1": [
+          "школу"
+        ]
+      },
+      "explain": {
+        "fr": "*Школа* → *школу* (-а devient -у)."
+      },
+      "see": [
+        "gram.ru.idti-v-kuda"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.kuda-02",
+      "level": "A1",
+      "tags": [
+        "gram:destination"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Мы идём в {{магазин}}.",
+      "fr": "Nous allons au magasin.",
+      "accept": {
+        "1": [
+          "магазин"
+        ]
+      },
+      "explain": {
+        "fr": "Un nom masculin ne change pas : *в магазин*."
+      },
+      "see": [
+        "gram.ru.idti-v-kuda"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.kuda-03",
+      "level": "A1",
+      "tags": [
+        "gram:destination"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Он идёт на {{работу}}.",
+      "fr": "Il va au travail.",
+      "accept": {
+        "1": [
+          "работу"
+        ]
+      },
+      "explain": {
+        "fr": "*Работа* → *работу*, avec *на*."
+      },
+      "see": [
+        "gram.ru.idti-v-kuda"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.kuda-04",
+      "level": "A1",
+      "tags": [
+        "gram:destination"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Я иду на {{рынок}}.",
+      "fr": "Je vais au marché.",
+      "accept": {
+        "1": [
+          "рынок"
+        ]
+      },
+      "explain": {
+        "fr": "Un nom masculin ne change pas : *на рынок*."
+      },
+      "see": [
+        "gram.ru.idti-v-kuda"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.kuda-05",
+      "level": "A1",
+      "tags": [
+        "gram:destination"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ты идёшь в {{аптеку}}?",
+      "fr": "Vas-tu à la pharmacie ?",
+      "accept": {
+        "1": [
+          "аптеку"
+        ]
+      },
+      "explain": {
+        "fr": "*Аптека* → *аптеку*."
+      },
+      "see": [
+        "gram.ru.idti-v-kuda"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.kuda-06",
+      "level": "A1",
+      "tags": [
+        "gram:destination"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Они идут на {{вокзал}}.",
+      "fr": "Ils vont à la gare.",
+      "accept": {
+        "1": [
+          "вокзал"
+        ]
+      },
+      "explain": {
+        "fr": "Un nom masculin ne change pas : *на вокзал*."
+      },
+      "see": [
+        "gram.ru.idti-v-kuda"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.kuda-07",
+      "level": "A1",
+      "tags": [
+        "gram:destination"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Я иду {{на}} почту.",
+      "fr": "Je vais à la poste.",
+      "accept": {
+        "1": [
+          "на"
+        ]
+      },
+      "explain": {
+        "fr": "On dit *на почту* (et non *в почту*)."
+      },
+      "see": [
+        "gram.ru.idti-v-kuda"
+      ]
+    }
+  ]
+}

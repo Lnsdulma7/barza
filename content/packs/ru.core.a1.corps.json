@@ -1,0 +1,699 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.a1.corps",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Corps et santé"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:corps",
+      "gram:sante"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 22 mots et expressions du corps et de la santé (russe standard), 1 leçon (у меня болит) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 6 corrections (больной adjectif, glose de болеть, exemples, pitfall) ; aller-retour : 0 écart de sens."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.corps.golova",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "голова",
+      "fr": "tête",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Моя голова большая.",
+          "fr": "Ma tête est grande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.corps.lico",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "лицо",
+      "fr": "visage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Её лицо красное.",
+          "fr": "Son visage est rouge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.corps.glaz",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "глаз",
+      "fr": "œil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мой глаз красный.",
+          "fr": "Mon œil est rouge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.corps.nos",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "нос",
+      "fr": "nez",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мой нос холодный.",
+          "fr": "Mon nez est froid."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.corps.rot",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "рот",
+      "fr": "bouche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мой рот сухой.",
+          "fr": "Ma bouche est sèche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.corps.ukho",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "ухо",
+      "fr": "oreille",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Моё ухо холодное.",
+          "fr": "Mon oreille est froide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.corps.volosy",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "волосы",
+      "fr": "cheveux (toujours au pluriel)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Мои волосы длинные.",
+          "fr": "Mes cheveux sont longs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.corps.ruka",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "рука",
+      "fr": "main ; bras",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Моя рука большая.",
+          "fr": "Ma main est grande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.corps.noga",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "нога",
+      "fr": "jambe ; pied",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Моя нога большая.",
+          "fr": "Ma jambe est grande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.corps.spina",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "спина",
+      "fr": "dos",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Моя спина широкая.",
+          "fr": "Mon dos est large."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.corps.zhivot",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "живот",
+      "fr": "ventre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мой живот большой.",
+          "fr": "Mon ventre est gros."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.corps.serdtse",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "сердце",
+      "fr": "cœur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Моё сердце большое.",
+          "fr": "Mon cœur est grand."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.corps.zub",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "зуб",
+      "fr": "dent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мой зуб белый.",
+          "fr": "Ma dent est blanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.corps.palets",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "палец",
+      "fr": "doigt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мой палец маленький.",
+          "fr": "Mon doigt est petit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.corps.vrach",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "врач",
+      "fr": "médecin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это мой врач.",
+          "fr": "C'est mon médecin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.corps.bolnoy",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "больной",
+      "fr": "malade",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "больная"
+      },
+      "examples": [
+        {
+          "text": "Мой брат больной.",
+          "fr": "Mon frère est malade."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.corps.zdorovyy",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "здоровый",
+      "fr": "en bonne santé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "здоровая"
+      },
+      "examples": [
+        {
+          "text": "Я здоровый.",
+          "fr": "Je suis en bonne santé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.corps.bolet",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "болеть",
+      "fr": "faire mal (une partie du corps)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "болит"
+      },
+      "examples": [
+        {
+          "text": "У меня болит голова.",
+          "fr": "J'ai mal à la tête."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.corps.u-menya-bolit",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "У меня болит голова.",
+      "fr": "J'ai mal à la tête.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Мама, у меня болит голова.",
+          "fr": "Maman, j'ai mal à la tête."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.corps.u-menya-bolit-spina",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "У меня болит спина.",
+      "fr": "J'ai mal au dos.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Извините, у меня болит спина.",
+          "fr": "Excusez-moi, j'ai mal au dos."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.corps.mne-ploho",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "Мне плохо.",
+      "fr": "Je me sens mal.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Мне плохо, позовите врача.",
+          "fr": "Je me sens mal, appelez un médecin."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.corps.vyzovite-vracha",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "Вызовите врача.",
+      "fr": "Appelez un médecin.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Пожалуйста, вызовите врача!",
+          "fr": "Appelez un médecin, s'il vous plaît !"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.bolit",
+      "level": "A1",
+      "tags": [
+        "gram:sante"
+      ],
+      "fr": "J'ai mal à… : у меня болит",
+      "title": {
+        "fr": "J'ai mal à… : у меня болит"
+      },
+      "teaser": "у меня болит голова",
+      "body": {
+        "fr": "- Pour dire « j'ai mal à… », le russe dit « chez moi fait mal + la partie du corps » : *У меня болит голова.*\n- Le verbe *болит* ne change pas si une seule partie fait mal : *болит голова, болит спина, болит рука*.\n- Si plusieurs parties font mal, on dit *болят* : *У меня болят ноги.* (« mes jambes me font mal »).\n- La partie du corps ne prend pas d'article : *голова*, pas « la голова ».\n\n| Français | Russe |\n|---|---|\n| J'ai mal à la tête. | *У меня болит голова.* |\n| Il a mal au dos. | *У него болит спина.* |\n| Elle a mal aux jambes. | *У неё болят ноги.* |"
+      },
+      "idea": {
+        "fr": "Le français dit « j'ai mal à la tête ». Le russe dit plutôt « chez moi fait mal la tête » : *у меня болит голова*. C'est la même structure que *у меня есть* (« chez moi il y a ») : *у меня* + le verbe + la partie du corps."
+      },
+      "examples": [
+        {
+          "text": "У меня болит голова.",
+          "fr": "J'ai mal à la tête."
+        },
+        {
+          "text": "У него болит спина.",
+          "fr": "Il a mal au dos."
+        },
+        {
+          "text": "У неё болят ноги.",
+          "fr": "Elle a mal aux jambes."
+        },
+        {
+          "text": "У тебя болит рука?",
+          "fr": "As-tu mal à la main ?"
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *Я болит голова* : la partie du corps est le sujet du verbe, et la personne est introduite par *у меня*. (*Я болею* existe, mais veut dire « je suis malade »)."
+      },
+      "exercises": [
+        "ex.ru.bolit-01",
+        "ex.ru.bolit-02",
+        "ex.ru.bolit-03",
+        "ex.ru.bolit-04",
+        "ex.ru.bolit-05",
+        "ex.ru.bolit-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.bolit-01",
+      "level": "A1",
+      "tags": [
+        "gram:sante"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "У меня {{болит}} голова.",
+      "fr": "J'ai mal à la tête.",
+      "accept": {
+        "1": [
+          "болит"
+        ]
+      },
+      "explain": {
+        "fr": "Une seule partie du corps : *болит*."
+      },
+      "see": [
+        "gram.ru.bolit"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.bolit-02",
+      "level": "A1",
+      "tags": [
+        "gram:sante"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "У него {{болит}} спина.",
+      "fr": "Il a mal au dos.",
+      "accept": {
+        "1": [
+          "болит"
+        ]
+      },
+      "explain": {
+        "fr": "Une seule partie du corps : *болит*."
+      },
+      "see": [
+        "gram.ru.bolit"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.bolit-03",
+      "level": "A1",
+      "tags": [
+        "gram:sante"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "У неё {{болят}} ноги.",
+      "fr": "Elle a mal aux jambes.",
+      "accept": {
+        "1": [
+          "болят"
+        ]
+      },
+      "explain": {
+        "fr": "Plusieurs parties du corps : *болят*."
+      },
+      "see": [
+        "gram.ru.bolit"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.bolit-04",
+      "level": "A1",
+      "tags": [
+        "gram:sante"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "У {{меня}} болит рука.",
+      "fr": "J'ai mal à la main.",
+      "accept": {
+        "1": [
+          "меня"
+        ]
+      },
+      "explain": {
+        "fr": "« J'ai mal » = *у меня болит*."
+      },
+      "see": [
+        "gram.ru.bolit"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.bolit-05",
+      "level": "A1",
+      "tags": [
+        "gram:sante"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "У {{тебя}} болит живот?",
+      "fr": "As-tu mal au ventre ?",
+      "accept": {
+        "1": [
+          "тебя"
+        ]
+      },
+      "explain": {
+        "fr": "« Tu as mal » = *у тебя болит*."
+      },
+      "see": [
+        "gram.ru.bolit"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.bolit-06",
+      "level": "A1",
+      "tags": [
+        "gram:sante"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "У {{нас}} болят зубы.",
+      "fr": "Nous avons mal aux dents.",
+      "accept": {
+        "1": [
+          "нас"
+        ]
+      },
+      "explain": {
+        "fr": "« Nous avons mal » = *у нас болят*."
+      },
+      "see": [
+        "gram.ru.bolit"
+      ]
+    }
+  ]
+}
