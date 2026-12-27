@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.277.3 — 2026-12-27 — Allemand : monnaie du monde allemand, le Mark
+
+- Le monde allemand a sa monnaie : le Mark (« marks » en français et en anglais), choix de Léo ; l’allemand reste masqué.
+
 ## 0.277.2 — 2026-12-27 — Allemand : packs Corps, Météo, Vêtements et Transports A1
 
 - Fin de l’A1 allemand : Corps et santé (25 entrées, leçon « wehtun »), Météo et saisons (23, leçon « es »), Vêtements et couleurs (25, adjectif après sein), Transports (25, « mit » + datif), avec 24 exercices ; relecture indépendante et aller-retour de traduction faits.
