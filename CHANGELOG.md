@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.280.6 — 2026-12-27 — Allemand : packs Candidature, Voyage, Relations et Argent B1
+
+- Allemand (caché) : 4 packs B1 (candidature, retards de voyage, relations, argent) avec leçons infinitif en zu, futur, wenn/als, adjectifs après ein ; relecture indépendante
+
 ## 0.280.5 — 2026-12-27 — Allemand : packs Santé, Souvenirs, Opinions et Médias B1
 
 - Allemand (caché) : 4 packs B1 (santé, souvenirs, opinions, médias) avec leçons Konjunktiv II, prétérit, dass, relatives ; relecture indépendante
