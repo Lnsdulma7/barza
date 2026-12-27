@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.288.9 — 2026-12-27 — Allemand C2 : verbes soutenus
+
+- Allemand : 58 verbes C2 (argumentation, critique, rhétorique, société). Relecture indépendante (agent relecteur, non natif).
+
 ## 0.288.8 — 2026-12-27 — Allemand A2 et B1 : phrases utiles
 
 - Allemand : phrases A2 (restaurant, téléphone, rendez-vous, santé) et B1 (opinion, comparaison, connecteurs). Relecture indépendante (agent relecteur, non natif).
