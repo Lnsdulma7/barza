@@ -1,9 +1,12 @@
 # Changelog
 
-## 0.272.0 — 2026-12-27 — Signaler une erreur
+## 0.273.0 — 2026-12-27 — Signaler une erreur
 
 - Sous « Continuer » dans les exercices (quiz, session du jour, marches, grammaire), un lien « Signaler une erreur » ouvre une feuille : motif, mot facultatif, puis envoi par e-mail ou copie du texte.
 - Le signalement est gardé sur le téléphone ; Réglages > Signalements permet de le renvoyer ou de le supprimer (non inclus dans la sauvegarde).
+## 0.272.0 — 2026-12-27 — Icônes de culture du voyage espagnol
+
+- Voyage espagnol : chaque étape a sa propre icône de culture (horloge de la Puerta del Sol, pont d’Alcántara, arcs de l’Alhambra, porche de Ripoll, Pilar et pont de Pierre, hêtraie d’Anboto, cabane pasiega, phare de Finisterre), validées par Léo. Elles remplacent les icônes du monde anglais.
 
 ## 0.271.0 — 2026-12-26 — Examen, profil et ligue : corrections
 
