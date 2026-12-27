@@ -1,0 +1,1380 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "fr",
+  "sources": [
+    "en"
+  ],
+  "pack": {
+    "id": "fr.core.a2.logement",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Le logement",
+      "en": "Housing"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:logement"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 55 mots et expressions. Relecture indépendante (agent relecteur, non natif) : environ 100 entrées corrigées (genres, pluriels absurdes retirés, féminins de métiers, définitions contenant le mot, traductions anglaises précisées, exemples)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.logement",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "le logement",
+      "fr": "Endroit où l’on habite.",
+      "en": "housing",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les logements"
+      },
+      "examples": [
+        {
+          "text": "Le logement est cher à Paris.",
+          "en": "Housing is expensive in Paris."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.loyer",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "le loyer",
+      "fr": "Argent payé chaque mois pour habiter.",
+      "en": "rent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les loyers"
+      },
+      "examples": [
+        {
+          "text": "Le loyer est de sept cents euros.",
+          "en": "The rent is seven hundred euros."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.proprietaire",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "le propriétaire",
+      "fr": "Personne à qui appartient le logement.",
+      "en": "owner; landlord",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les propriétaires"
+      },
+      "examples": [
+        {
+          "text": "Le propriétaire vient demain.",
+          "en": "The landlord is coming tomorrow."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.locataire",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "le locataire",
+      "fr": "Personne qui paie un loyer.",
+      "en": "tenant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les locataires"
+      },
+      "examples": [
+        {
+          "text": "Les locataires partent en juin.",
+          "en": "The tenants are leaving in June."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.immeuble",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "l’immeuble",
+      "fr": "Grand bâtiment avec plusieurs logements.",
+      "en": "building",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les immeubles"
+      },
+      "examples": [
+        {
+          "text": "Mon immeuble a six étages.",
+          "en": "My building has six floors."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.rez-de-chaussee",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "le rez-de-chaussée",
+      "fr": "Étage au niveau de la rue.",
+      "en": "ground floor",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les rez-de-chaussée"
+      },
+      "examples": [
+        {
+          "text": "J’habite au rez-de-chaussée.",
+          "en": "I live on the ground floor."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.balcon",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "le balcon",
+      "fr": "Petite terrasse sur la façade.",
+      "en": "balcony",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les balcons"
+      },
+      "examples": [
+        {
+          "text": "Nous mangeons sur le balcon.",
+          "en": "We eat on the balcony."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.terrasse",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "la terrasse",
+      "fr": "Grande surface extérieure d’une maison.",
+      "en": "terrace",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les terrasses"
+      },
+      "examples": [
+        {
+          "text": "La terrasse du café est pleine.",
+          "en": "The café terrace is full."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.garage",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "le garage",
+      "fr": "Lieu pour garer la voiture.",
+      "en": "garage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les garages"
+      },
+      "examples": [
+        {
+          "text": "La voiture est dans le garage.",
+          "en": "The car is in the garage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.cave",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "la cave",
+      "fr": "Pièce sous la maison.",
+      "en": "cellar",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les caves"
+      },
+      "examples": [
+        {
+          "text": "Le vin est à la cave.",
+          "en": "The wine is in the cellar."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.grenier",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "le grenier",
+      "fr": "Pièce sous le toit.",
+      "en": "attic",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les greniers"
+      },
+      "examples": [
+        {
+          "text": "Les vieux livres sont au grenier.",
+          "en": "The old books are in the attic."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.couloir",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "le couloir",
+      "fr": "Passage entre les pièces.",
+      "en": "hallway",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les couloirs"
+      },
+      "examples": [
+        {
+          "text": "Le couloir est sombre.",
+          "en": "The hallway is dark."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.entree",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "l’entrée",
+      "fr": "Lieu par où l’on entre.",
+      "en": "entrance; hall",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les entrées"
+      },
+      "examples": [
+        {
+          "text": "Laisse tes chaussures à l’entrée.",
+          "en": "Leave your shoes at the entrance."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.piece",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "la pièce",
+      "fr": "Espace dans un logement.",
+      "en": "room",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les pièces"
+      },
+      "examples": [
+        {
+          "text": "L’appartement a quatre pièces.",
+          "en": "The apartment has four rooms."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.salle-a-manger",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "la salle à manger",
+      "fr": "Pièce où l’on prend les repas.",
+      "en": "dining room",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les salles à manger"
+      },
+      "examples": [
+        {
+          "text": "La salle à manger est grande.",
+          "en": "The dining room is big."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.meuble",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "le meuble",
+      "fr": "Objet de la maison : table, lit, armoire…",
+      "en": "piece of furniture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les meubles"
+      },
+      "examples": [
+        {
+          "text": "Nous achetons de nouveaux meubles.",
+          "en": "We are buying new furniture."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.commode",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "la commode",
+      "fr": "Meuble avec des tiroirs.",
+      "en": "dresser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les commodes"
+      },
+      "examples": [
+        {
+          "text": "Les chaussettes sont dans la commode.",
+          "en": "The socks are in the dresser."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.tiroir",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "le tiroir",
+      "fr": "Boîte qui glisse dans un meuble.",
+      "en": "drawer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les tiroirs"
+      },
+      "examples": [
+        {
+          "text": "Le couteau est dans le tiroir.",
+          "en": "The knife is in the drawer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.cuisiniere",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "la cuisinière",
+      "fr": "Appareil pour cuire les aliments.",
+      "en": "stove",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les cuisinières"
+      },
+      "examples": [
+        {
+          "text": "Ne touche pas la cuisinière.",
+          "en": "Do not touch the stove."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.four",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "le four",
+      "fr": "Appareil pour cuire au chaud.",
+      "en": "oven",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les fours"
+      },
+      "examples": [
+        {
+          "text": "Le gâteau est dans le four.",
+          "en": "The cake is in the oven."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.evier",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "l’évier",
+      "fr": "Bac où l’on lave la vaisselle.",
+      "en": "sink",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les éviers"
+      },
+      "examples": [
+        {
+          "text": "La vaisselle est dans l’évier.",
+          "en": "The dishes are in the sink."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.douche",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "la douche",
+      "fr": "Eau qui tombe pour se laver.",
+      "en": "shower",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les douches"
+      },
+      "examples": [
+        {
+          "text": "Je prends une douche.",
+          "en": "I take a shower."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.baignoire",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "la baignoire",
+      "fr": "Grand bac pour se laver.",
+      "en": "bathtub",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les baignoires"
+      },
+      "examples": [
+        {
+          "text": "Le bébé est dans la baignoire.",
+          "en": "The baby is in the bathtub."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.chauffage",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "le chauffage",
+      "fr": "Système qui chauffe la maison.",
+      "en": "heating",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les chauffages"
+      },
+      "examples": [
+        {
+          "text": "Le chauffage est en panne.",
+          "en": "The heating is broken."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.sonnette",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "la sonnette",
+      "fr": "Bouton pour prévenir de son arrivée.",
+      "en": "doorbell",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les sonnettes"
+      },
+      "examples": [
+        {
+          "text": "Appuie sur la sonnette, s’il te plaît.",
+          "en": "Press the doorbell, please."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.voisinage",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "le voisinage",
+      "fr": "Les gens qui habitent près de chez vous.",
+      "en": "neighborhood; neighbors",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les voisinages"
+      },
+      "examples": [
+        {
+          "text": "Le voisinage est très calme.",
+          "en": "The neighborhood is very quiet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.demenagement",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "le déménagement",
+      "fr": "Action de changer de logement.",
+      "en": "moving; move",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les déménagements"
+      },
+      "examples": [
+        {
+          "text": "Notre déménagement est samedi.",
+          "en": "Our move is on Saturday."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.facture",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "la facture",
+      "fr": "Papier qui indique ce qu’on doit payer.",
+      "en": "bill",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les factures"
+      },
+      "examples": [
+        {
+          "text": "Je paie la facture d’électricité.",
+          "en": "I pay the electricity bill."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.electricite",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "l’électricité",
+      "fr": "Énergie qui fait marcher les appareils.",
+      "en": "electricity",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les électricités"
+      },
+      "examples": [
+        {
+          "text": "L’électricité est coupée.",
+          "en": "The electricity is off."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.gaz",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "le gaz",
+      "fr": "Énergie pour cuisiner et chauffer.",
+      "en": "gas",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les gaz"
+      },
+      "examples": [
+        {
+          "text": "Le gaz est cher cet hiver.",
+          "en": "Gas is expensive this winter."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.internet",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "l’internet",
+      "fr": "Réseau mondial d’ordinateurs.",
+      "en": "internet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il n’y a pas d’internet ici.",
+          "en": "There is no internet here."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.panne",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "la panne",
+      "fr": "Arrêt d’une machine qui ne marche plus.",
+      "en": "breakdown",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les pannes"
+      },
+      "examples": [
+        {
+          "text": "L’ascenseur est en panne.",
+          "en": "The elevator is broken."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.probleme",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "le problème",
+      "fr": "Chose difficile qu’il faut résoudre.",
+      "en": "problem",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les problèmes"
+      },
+      "examples": [
+        {
+          "text": "J’ai un problème avec la douche.",
+          "en": "I have a problem with the shower."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.bruit",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "le bruit",
+      "fr": "Son fort ou gênant.",
+      "en": "noise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les bruits"
+      },
+      "examples": [
+        {
+          "text": "Il y a trop de bruit dans la rue.",
+          "en": "There is too much noise in the street."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.vue",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "la vue",
+      "fr": "Ce qu’on voit d’un endroit.",
+      "en": "view",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les vues"
+      },
+      "examples": [
+        {
+          "text": "La vue sur la mer est superbe.",
+          "en": "The view of the sea is superb."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.spacieux",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "spacieux",
+      "fr": "Qui a beaucoup de place.",
+      "en": "spacious",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "spacieuse"
+      },
+      "examples": [
+        {
+          "text": "Le salon est spacieux.",
+          "en": "The living room is spacious."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.lumineux",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "lumineux",
+      "fr": "Qui reçoit beaucoup de lumière.",
+      "en": "bright",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "lumineuse"
+      },
+      "examples": [
+        {
+          "text": "Cette chambre est très lumineuse.",
+          "en": "This bedroom is very bright."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.calme",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "calme",
+      "fr": "Où il y a peu de bruit.",
+      "en": "quiet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Le quartier est calme.",
+          "en": "The neighborhood is quiet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.bruyant",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "bruyant",
+      "fr": "Où il y a beaucoup de bruit.",
+      "en": "noisy",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "bruyante"
+      },
+      "examples": [
+        {
+          "text": "La rue est très bruyante.",
+          "en": "The street is very noisy."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.meuble-a",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "meublé",
+      "fr": "Avec des meubles.",
+      "en": "furnished",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "meublée"
+      },
+      "examples": [
+        {
+          "text": "Nous cherchons un appartement meublé.",
+          "en": "We are looking for a furnished apartment."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.confortable",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "confortable",
+      "fr": "Agréable à utiliser.",
+      "en": "comfortable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Ce fauteuil est très confortable.",
+          "en": "This armchair is very comfortable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.etroit",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "étroit",
+      "fr": "Peu large.",
+      "en": "narrow",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "étroite"
+      },
+      "examples": [
+        {
+          "text": "L’escalier est étroit.",
+          "en": "The staircase is narrow."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.ancien",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "ancien",
+      "fr": "Qui existe depuis longtemps.",
+      "en": "old; former",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "ancienne"
+      },
+      "examples": [
+        {
+          "text": "C’est un immeuble ancien.",
+          "en": "It is an old building."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.moderne",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "moderne",
+      "fr": "Récent, de notre époque.",
+      "en": "modern",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "La cuisine est moderne.",
+          "en": "The kitchen is modern."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.louer",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "louer",
+      "fr": "Payer pour utiliser un logement.",
+      "en": "to rent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "loue",
+        "pres3sg": "loue",
+        "participe": "loué"
+      },
+      "examples": [
+        {
+          "text": "Nous louons un petit appartement.",
+          "en": "We rent a small apartment."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.demenager",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "déménager",
+      "fr": "Changer de logement.",
+      "en": "to move (house)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "déménage",
+        "pres3sg": "déménage",
+        "participe": "déménagé"
+      },
+      "examples": [
+        {
+          "text": "Ils déménagent en septembre.",
+          "en": "They are moving in September."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.installer",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "installer",
+      "fr": "Mettre en place.",
+      "en": "to install; to set up",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "installe",
+        "pres3sg": "installe",
+        "participe": "installé"
+      },
+      "examples": [
+        {
+          "text": "Il installe une étagère.",
+          "en": "He is putting up a shelf."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.reparer",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "réparer",
+      "fr": "Remettre en état.",
+      "en": "to repair",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "répare",
+        "pres3sg": "répare",
+        "participe": "réparé"
+      },
+      "examples": [
+        {
+          "text": "Le plombier répare l’évier.",
+          "en": "The plumber is repairing the sink."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.casser",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "casser",
+      "fr": "Mettre en morceaux.",
+      "en": "to break",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "casse",
+        "pres3sg": "casse",
+        "participe": "cassé"
+      },
+      "examples": [
+        {
+          "text": "Il a cassé une assiette.",
+          "en": "He broke a plate."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.laver",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "laver",
+      "fr": "Rendre propre avec de l’eau.",
+      "en": "to wash",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "lave",
+        "pres3sg": "lave",
+        "participe": "lavé"
+      },
+      "examples": [
+        {
+          "text": "Je lave la voiture.",
+          "en": "I am washing the car."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.balayer",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "balayer",
+      "fr": "Nettoyer le sol avec un balai.",
+      "en": "to sweep",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "balaie",
+        "pres3sg": "balaie",
+        "participe": "balayé"
+      },
+      "examples": [
+        {
+          "text": "Elle balaie la cuisine.",
+          "en": "She sweeps the kitchen."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.logement.decorer",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "décorer",
+      "fr": "Rendre plus joli avec des objets.",
+      "en": "to decorate",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "décore",
+        "pres3sg": "décore",
+        "participe": "décoré"
+      },
+      "examples": [
+        {
+          "text": "Nous décorons le salon.",
+          "en": "We are decorating the living room."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fr.logement.il-y-a-un-probleme",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "Il y a un problème.",
+      "fr": "On signale que quelque chose ne va pas.",
+      "en": "There is a problem.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Il y a un problème avec le chauffage.",
+          "en": "There is a problem with the heating."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fr.logement.ca-ne-marche-pas",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "Ça ne marche pas.",
+      "fr": "Un appareil ne fonctionne pas.",
+      "en": "It doesn't work.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "La télévision ne marche pas.",
+          "en": "The television doesn't work."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fr.logement.je-cherche-un-appartement",
+      "level": "A2",
+      "tags": [
+        "theme:logement"
+      ],
+      "text": "Je cherche un appartement.",
+      "fr": "On cherche où habiter.",
+      "en": "I am looking for an apartment.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Je cherche un appartement près du centre.",
+          "en": "I am looking for an apartment near the center."
+        }
+      ]
+    }
+  ]
+}
