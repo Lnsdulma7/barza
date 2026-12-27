@@ -4,7 +4,8 @@
   import { liveQuery } from 'dexie'
   import { setTimbre } from './ui/sfx'
   import { db } from './db/db'
-  import { route } from './ui/router.svelte'
+  import { go, replace, route } from './ui/router.svelte'
+  import type { NavCompte } from './ui/compte/nav'
   import TabBar from './ui/TabBar.svelte'
   import UpdatePrompt from './ui/UpdatePrompt.svelte'
   import SignalerFeuille from './ui/signalement/SignalerFeuille.svelte'
@@ -39,7 +40,7 @@
       (route.tab === 'reviser' && (route.sub === 'session' || route.sub === 'revoir' || route.sub === 'nouveaux' || route.sub === 'douce' || route.sub === 'quiz')) ||
       (route.tab === 'accueil' && /^(jeu|jour|marche|duel|examen|film)(\/|$)/.test(route.sub)) ||
       (route.tab === 'accueil' && /^plus\/(rappel|compare|choisir|bienvenue)$/.test(route.sub) && PLUS_PARCOURS_ACCESSIBLE) ||
-      (route.tab === 'profil' && route.sub.startsWith('coffre/')) ||
+      (route.tab === 'profil' && (route.sub.startsWith('coffre/') || route.sub.startsWith('compte/'))) ||
       (route.tab === 'social' && /^(montee|descente)$/.test(route.sub)) ||
       (route.tab === 'lire' && (oralOuvert() ? /^(histoire|repeter|conversation|journal)\// : /^(histoire|conversation|journal)\//).test(route.sub)) ||
       (route.tab === 'apprendre' &&
@@ -60,6 +61,14 @@
   $effect(() => { if (quitteLaRoute) filmMontre = false })
   let filmEnCours = $derived(surTaRoute && !onboarding.open && !filmMontre && !!$journey && (!!$journey.film || !!$journey.pendingEtape))
   let reward = $derived(!inSession && !filmEnCours && $journey?.pending ? $journey.pending : undefined)
+
+  const navCompte: NavCompte = {
+    aller: (page, remplacer) => (remplacer ? replace : go)('profil', page === 'compte' ? 'compte' : `compte/${page}`),
+    sortir: () => go('profil'),
+    // Le retour du téléphone ne doit pas ramener à la page du code.
+    fini: () => replace('profil'),
+    premier: false,
+  }
 
   const settings = liveQuery(() => db.settings.get('me'))
   // Vestiaire (v0.12.5) : thème, frise et timbre portés.
@@ -257,6 +266,8 @@
     {#key route.sub}{#await import('./ui/boutique/ObjetFiche.svelte') then m}<m.default id={decodeURIComponent(route.sub.slice(9))} />{/await}{/key}
   {:else if route.sub === 'vestiaire'}
     {#await import('./ui/boutique/Vestiaire.svelte') then m}<m.default  />{/await}
+  {:else if route.sub === 'compte' || route.sub.startsWith('compte/')}
+    {#key route.sub}{#await import('./ui/compte/Compte.svelte') then m}<m.default page={route.sub.slice(7) || 'compte'} nav={navCompte} />{/await}{/key}
   {:else if route.sub === 'reglages'}
     {#await import('./ui/screens/Reglages.svelte') then m}<m.default  />{/await}
   {:else if route.sub === 'confidentialite'}

@@ -18,7 +18,12 @@
   import { composer } from './sons'
   import { marquerIntroVue } from './vue'
 
-  let { onfin }: { onfin: () => void } = $props()
+  let { onfin, oncompte, couverte = false }: {
+    onfin: () => void
+    oncompte: () => void
+    /** Les pages du compte sont ouvertes par-dessus : la scène attend, cachée, pour qu'on puisse y revenir. */
+    couverte?: boolean
+  } = $props()
 
   /** Attente maximale des images après l'écran d'ouverture (réseau lent) : au-delà, on passe au choix de la langue. */
   const ATTENTE_MAX = 4000
@@ -93,7 +98,9 @@
     orchestre.avancer(debut, true)
   }
   function touche(e: KeyboardEvent) {
-    if (e.repeat || (e.key !== 'Enter' && e.key !== ' ')) return
+    if (couverte || e.repeat || (e.key !== 'Enter' && e.key !== ' ')) return
+    // Un bouton choisi au clavier fait sa propre action.
+    if (boutonVisible && e.target instanceof HTMLButtonElement) return
     e.preventDefault()
     if (boutonVisible) terminer()
     else suite()
@@ -167,7 +174,7 @@
 
 <!-- Le clavier passe par la fenêtre (Entrée ou Espace) : la scène entière est la zone à toucher. -->
 <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
-<div class="intro" onclick={suite} out:fade|global={{ duration: fixe ? 0 : 250 }}>
+<div class="intro" class:couverte onclick={suite} out:fade|global={{ duration: fixe ? 0 : 250 }}>
   <div class="monde" class:cachee={horloge === null || (!fixe && instant < deroule.chute)} style:transform="translateY({secousse}px)">
     <div class="barza">
       {#if ombre}<img class="ombre" src={ombre} alt="" style:opacity={sol ** 1.6} style:transform="scale({0.6 + 0.4 * sol})" />{/if}
@@ -193,10 +200,12 @@
   </div>
   <div class="fin" class:cachee={!boutonVisible} style:opacity={entreeBouton} style:transform="translateY({fixe ? 0 : (1 - entreeBouton) * 18}px)">
     <button class="btn block" onclick={terminer}>{t('intro.commencer')}</button>
+    <button class="deja" onclick={oncompte}>{t('compte.dejaUnCompte')}</button>
   </div>
 </div>
 
 <style>
+  .couverte { visibility: hidden; }
   /* Fond blanc dans tous les thèmes (demande de Léo) : les couleurs de la scène sont fixes, comme celles de ses images. */
   .intro {
     position: fixed; inset: 0; z-index: 900; background: #fff; color: #2a1d16; overflow: hidden; container-type: size;
@@ -220,6 +229,8 @@
 
   .fin { position: absolute; left: 20px; right: 20px; bottom: calc(20px + env(safe-area-inset-bottom)); max-width: 520px; margin: auto; }
   .fin .btn { min-height: 60px; font-family: var(--font-title); font-size: 19px; }
+
+  .deja { display: block; margin: 8px auto 0; min-height: 44px; padding: 0 14px; background: none; border: 0; color: #6a5444; font-size: 16px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 
   @container (max-height: 700px) {
     .monde { --s: min(84cqw, 43cqh); --y: 62cqh; }
