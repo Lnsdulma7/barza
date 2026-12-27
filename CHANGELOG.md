@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.288.1 — 2026-12-27 — Allemand B1 : lot 6
+
+- Allemand B1 lot 6 : 3 packs (verbes avec préposition, adverbes, qualités et émotions), 88 entrées, relus par un agent indépendant.
+
 ## 0.288.0 — 2026-12-27 — Exercices en grand format
 
 - Tous les écrans d'exercice (scènes, combats de boss, quiz, session du jour, marches, grammaire, conjugaison, duel, jeux, test de niveau, cartes) agrandis pour remplir l'écran, sur le modèle de la page de conversation : 43 écrans, avant/après validés par Léo.
