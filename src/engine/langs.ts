@@ -159,6 +159,7 @@ const CURRENCY: Partial<Record<LangCode, Partial<Record<LangCode, string>>>> = {
   es: { en: 'doubloons', fr: 'doblones', es: 'doblones', de: 'Dublonen', it: 'dobloni', ru: 'дублоны', ro: 'dublone' },
   de: { en: 'marks', fr: 'marks', es: 'marcos', de: 'Mark', it: 'marchi', ru: 'марки', ro: 'mărci' },
   it: { en: 'lire', fr: 'lires', es: 'liras', de: 'Lire', it: 'lire', ru: 'лиры', ro: 'lire' },
+  fr: { en: 'francs', fr: 'francs', es: 'francos', de: 'Franken', it: 'franchi', ru: 'франки', ro: 'franci' },
   ru: { en: 'roubles', fr: 'roubles', es: 'rublos', de: 'Rubel', it: 'rubli', ru: 'рублей', ro: 'ruble' },
 }
 
